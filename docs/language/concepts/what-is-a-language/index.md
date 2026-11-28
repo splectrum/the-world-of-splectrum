@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-05-13
+lastmod: 2026-11-29
 title: "What is a language?"
 description: "SPLectrum's structural definition of a language: a bounded set of concepts and the relations among them, the dynamic view of what vocabulary shows at rest."
 ---
@@ -29,6 +29,6 @@ The borrowing stays legible: we take *language game* from Wittgenstein, identify
 
 The definition doesn't require human speakers. Animal signalling, fungal electrical networks along hyphae, the genetic code — each plausibly has concepts and relations in the structural sense. Whether to count them as languages on this definition is a question to sit with rather than a line to draw; the point here is that the structural minimum is modest enough to keep the question live.
 
-## Category theory grounds the universality
+## Category theory and the universality
 
-If concepts are objects and relations are morphisms, a language is a category. Mappings between languages are functors; refinements across zoom levels are natural transformations. The structure is genuinely the same across these domains — that is what makes the definition usable across human language, formal systems, specialist terminologies, and whatever else turns out to fit.
+If concepts are treated as objects and relations as morphisms, a language can be read as a category. Mappings between languages are functors; refinements across zoom levels are natural transformations. The structure carries across these domains closely enough to make the definition usable across human language, formal systems, specialist terminologies, and whatever else turns out to fit.

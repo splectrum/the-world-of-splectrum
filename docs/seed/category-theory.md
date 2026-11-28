@@ -1,8 +1,8 @@
 ---
 layout: default
-lastmod: 2026-10-12
+lastmod: 2026-11-29
 title: "When category theory and the seed meet"
-description: "The SPLectrum seed and category theory: objects and arrows are P0 and P1 in mathematical form, and from them the theory generates the rest of the seed."
+description: "The SPLectrum seed and category theory: objects and arrows read as P0 and P1 in mathematical form, and the theory's higher levels trace the rest of the seed."
 ---
 
 [Home](/) > [The SPLectrum Seed](/seed/) > When category theory and the seed meet
@@ -11,9 +11,9 @@ description: "The SPLectrum seed and category theory: objects and arrows are P0 
 
 Category theory begins with two primitives. Objects, and arrows (morphisms) between them. An object has no interior — it is known entirely by its arrows.
 
-That starting position is the seed's first two moves. P0: differentiation brings being into existence. P1: the differentiation is relational. From P0 you get the existence of objects and the arrows that distinguish them; from P1 you get the rule that objects are known only through arrows. CT's primitives are not analogous to P0 + P1 — they are P0 + P1 in mathematical form.
+That starting position is the seed's first two moves. P0: differentiation brings being into existence. P1: the differentiation is relational. From P0 you get the existence of objects and the arrows that distinguish them; from P1 you get the rule that objects are known only through arrows. CT's primitives read as P0 + P1 in mathematical form: a close likeness, not an identity.
 
-Hand category theory those two and it does the rest internally.
+Hand category theory those two and its own apparatus carries the likeness further.
 
 ## P2 — Yoneda at the 1-categorical level
 
@@ -21,7 +21,7 @@ The most basic form of category theory is called 1-categorical: objects, and a s
 
 At this level the [Yoneda Lemma](https://en.wikipedia.org/wiki/Yoneda_lemma) states that the totality of an object's relationships fully characterises the object. There is nothing more to know than the relational structure.
 
-That is P2 — the subject is what it is through its full relational engagement — emerging inside CT, produced by the apparatus working on its own terms. We do not put P2 in. CT generates it from P1 together with the categorical structure.
+That is close to P2 — the subject is what it is through its full relational engagement — emerging inside CT, produced by the apparatus working on its own terms. We do not put P2 in. CT generates it from P1 together with the categorical structure.
 
 ## P3, P4, P5 — climbing the dimensions
 
@@ -33,7 +33,7 @@ Each later principle of the seed shows up as a structural feature of some level 
 
 **P3.** Subjects' individual relations to reality are 1-morphisms. Comparisons between subjects — how one subject's relation lines up with another's — are 2-morphisms. Shared reality is the convergent outcome of those higher-level dynamics. 2-categorical structure.
 
-**P4.** Languages with equal standing means no language sits above as meta. Comparisons between languages are themselves linguistic acts that can be compared. Translations between translations, indefinitely up. Full P4 is naturally higher-categorical.
+**P4.** Languages with equal standing means no language sits above the others. Comparisons between languages are themselves linguistic acts that can be compared. Translations between translations, indefinitely up. Full P4 is naturally higher-categorical.
 
 **P5.** Growing complexity is new relations, new relations-between-relations, dynamics across all levels. Higher-dimensional by definition.
 
@@ -47,6 +47,6 @@ P0 is the unit pattern: differentiation produces being, the other, and the relat
 
 P4 is that same unit applied at every level. At each dimension, fresh differentiation produces relata and the relation between them, and those relations become relata at the next level. The tower of P4 is P0 iterated.
 
-Categorify P0 and the next dimensional level appears. Iterate, and the full tower follows. Decategorify P4 and the tower collapses back to the atomic P0 event. The grammar of relation does not change — P0 *is* that grammar. Structural self-similarity at every dimensional level, not approximate the way fractals are approximate, but rigorous.
+Categorify P0 and the next dimensional level appears. Iterate, and the full tower follows. Decategorify P4 and the tower collapses back to the atomic P0 event. The grammar of relation does not change — P0 works as that grammar. Structural self-similarity at every dimensional level, not approximate the way fractals are approximate, but rigorous.
 
-This is what makes the match a match rather than an analogy. CT's higher-dimensional apparatus does not approximate the seed. It generates the seed from its own internal logic, given only P0 and P1 as inputs.
+This is what makes the likeness unusually close. Given only P0 and P1 as inputs, CT's higher-dimensional apparatus traces the rest of the seed from its own internal logic. It remains a likeness, not an identity: the mathematics is one language in which the seed can be read.

@@ -42,7 +42,7 @@ The seed expressed in CAS vocabulary — agents, adaptation, self-organization, 
 SPLectrum's attempt at a seamless translation of the seed into engineering design.
 
 **[When category theory and the seed meet](/seed/category-theory/)**<br>
-P0 and P1 are CT's own primitives. Given those two, CT implements the structural dynamics of the remaining principles.
+P0 and P1 read as CT's own primitives. Given those two, CT's apparatus traces the structural dynamics of the remaining principles.
 
 **[The seed and an attempt at semantic information](/seed/semantic-information/)**<br>
 A physics-side attempt to define meaning in physical terms — the three choices it has to make, and why a partial model set against a partial environment is what language always does.
