@@ -24,7 +24,7 @@ Lives in `plan/`, one folder per topic; discussion captures not yet placed go to
 
 - [ ] **AI** — `plan/ai/`: the AI doorway and the earlier information-field plan.
 
-- [ ] **Language** — `plan/language/`: the language and vocabularies doorways, generative aesthetics (content side), the seed and category theory (formal side), the meaningful-information gathering document (to disentangle). Queued after the 101: the rework of *What is a language?* (concepts as bags of relations, the circle, the wider aperture). Category theory, when taken up, also settles the site review's A3: the seed CT page states identity where the site's stance is is-like, the language page's "a language is a category", and "no language sits above as meta" against the coin's metalanguage (`submissions/site-review-2026-11-23.md`).
+- [ ] **Language** — `plan/language/`: the language and vocabularies doorways, generative aesthetics (content side), the seed and category theory (formal side), the meaningful-information gathering document (to disentangle). Queued after the 101: the rework of *What is a language?* (concepts as bags of relations, the circle, the wider aperture).
 
 - [ ] **Cognition continued** — `plan/cognition-continued/`: knowledge on the coin, common understanding as a shared language, two unwritten cognition-revolution posts.
 
