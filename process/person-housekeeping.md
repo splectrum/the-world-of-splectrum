@@ -21,7 +21,7 @@ Person pages make information available to SPLectrum, so the site is self-contai
 2. **Research.** A research agent (`.claude/agents/researcher.md`) reads each page and everything that links to it, checks against sources, and writes a note under the checks above: what is current or wrong, what detail does not connect, which gaps SPLectrum's references open, what relies on what. Marks [C]/[U] (`process/working-notes.md`); blocked sources listed for Jules.
 3. **Edit** from the note, under `process/working-rules.md` § Delegated editing: cut and replace, no rewording of claims without the source in hand, reliance checked before any cut, quotes stay quotes, exact stays exact. New material goes in from [C] findings only. `lastmod` moves when the page gains or loses substance (`posting-guide.md` § Sitemap lastmod).
 4. **Cold review** of the diffs by the reviewer agent; agreed fixes applied.
-5. **Report** to Jules per round: what changed, what needs his call (content, who earns a page, sources to fetch). Commit on his word.
+5. **Report** to Jules per round: what changed, what needs his call (content, who earns a page, sources to fetch). Commit on his word. The round's research note is deleted once its work is done, in the round's commit; open items it holds for later rounds go to `scheduled-tasks.md` or the next note first.
 
 The first round (Whitehead) was the pilot. Editing stays in the main conversation; handing it to agents is a decision for Jules.
 
