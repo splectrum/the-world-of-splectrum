@@ -49,3 +49,11 @@ Enhanced versions were published as Aguirre, Foster and Merali (eds.), *Wanderin
 | agency-in-physics.pdf | Agency in Physics | Carlo Rovelli | 2020 | arXiv:2007.05300, downloaded 2026-10-12 from arxiv.org/pdf/2007.05300. No journal publication found in OpenAlex (2026-10-12). |
 
 Rovelli's FQXi 2017 essay, "Meaning and Intentionality = Information + Evolution", is in the FQXi section above (`fqxi-2017-wandering-towards-a-goal/rovelli.pdf`).
+
+---
+
+## Stengers
+
+| File (in `stengers/`) | Title | Author | Year | Source |
+|---|---|---|---|---|
+| another-science-is-possible.pdf | *Another Science is Possible: A Manifesto for Slow Science*, trans. Stephen Muecke (Polity, 2018; French: *Une autre science est possible!*, La Découverte, 2013; chapter 4 not in the French) | Isabelle Stengers | 2018 | Full book PDF supplied by Jules, added 2026-11-30; the file name matches the copy linked from Humanities Commons (hcommons.org group document 1003678). ISBN 978-1-5095-2181-4 (pb). Book page = PDF page − 10. |
