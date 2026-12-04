@@ -244,7 +244,7 @@ Individual thinkers referenced across the positioning section. Each page present
 - [Mayr, Ernst (1904–2005)](/positioning/persons/m/mayr/) · evolutionary biologist, systematist<span class="kw">biological species concept, geographic speciation, Modern Synthesis architect, population thinking</span>
 - [Medawar, Peter (1915–1987)](/positioning/persons/m/medawar/) · immunologist, biologist<span class="kw">immunological tolerance, mutation accumulation theory of ageing, transplantation, philosophy of science</span>
 - [Mendel, Gregor (1822–1884)](/positioning/persons/m/mendel/) · friar, naturalist<span class="kw">laws of inheritance, pea plant experiments, discrete hereditary factors, dominance and recessiveness</span>
-- [Merleau-Ponty, Maurice (1908–1961)](/positioning/persons/m/merleau-ponty/) · philosopher<span class="kw">phenomenology of the body, perception, the habitual body, intercorporeality</span>
+- [Merleau-Ponty, Maurice (1908–1961)](/positioning/persons/m/merleau-ponty/) · philosopher<span class="kw">phenomenology of the body, perception, the habitual body, expression, intercorporeality, flesh and chiasm, institution</span>
 - [Mitchell, Melanie](/positioning/persons/m/mitchell/) · computer scientist, complexity researcher<span class="kw">genetic algorithms, analogy-making, the CAS synthesis, complexity's limits and achievements</span>
 - [Moffett, Mark W. (1958–)](/positioning/persons/m/moffett/) · biologist<span class="kw">anonymous societies, identity markers, the ant-human structural comparison, fission-fusion, canopy ecology, definitions as marks not explanations</span>
 - [Mokyr, Joel (1946–)](/positioning/persons/m/mokyr/) · economic historian<span class="kw">The Lever of Riches, macroinventions and microinventions, useful knowledge, the Industrial Enlightenment, A Culture of Growth, technology as an evolutionary process, 2025 Nobel prize</span>
@@ -340,7 +340,7 @@ Individual thinkers referenced across the positioning section. Each page present
 - [Spinoza, Baruch (1632–1677)](/positioning/persons/s/spinoza/) · philosopher<span class="kw">substance monism, determination as negation, conatus</span>
 - [Stebbins, G. Ledyard (1906–2000)](/positioning/persons/s/stebbins/) · botanist, geneticist<span class="kw">Variation and Evolution in Plants, polyploidy, hybridisation, plant speciation, Modern Synthesis</span>
 - [Stein, Edith (1891–1942)](/positioning/persons/s/stein/) · philosopher<span class="kw">empathy as the experience of foreign consciousness, the we that keeps the I, empathy and the shared world</span>
-- [Stengers, Isabelle (1949–)](/positioning/persons/s/stengers/) · philosopher of science<span class="kw">cosmopolitics, ecology of practices, reciprocal capture, Thinking with Whitehead</span>
+- [Stengers, Isabelle (1949–)](/positioning/persons/s/stengers/) · philosopher of science<span class="kw">cosmopolitics, ecology of practices, reciprocal capture, the idiot, Thinking with Whitehead, slow science</span>
 - [Sumner, William Graham (1840–1910)](/positioning/persons/s/sumner/) · sociologist, political economist<span class="kw">Social Darwinism, laissez-faire, What Social Classes Owe to Each Other, Folkways, ethnocentrism</span>
 
 ## T
