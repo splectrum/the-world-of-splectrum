@@ -25,7 +25,7 @@ Replace substance with process. An entity is not a thing that undergoes change �
 
 **[Hegel](/positioning/persons/h/hegel/)** made process the engine of thought. The dialectic — every determination generating its own negation, resolved through sublation — drives thought, history, and reality through stages of increasing concreteness. Nothing is simply negated; everything is preserved and elevated. Whether Hegel belongs to process philosophy or to systematic idealism is itself contested — his process is teleological, aiming at absolute knowing, which sits uneasily alongside the open-ended becoming of the later tradition.
 
-**[Bergson](/positioning/persons/b/bergson/)** made duration the starting point. Lived time is continuous, qualitative, indivisible — not the spatialised time of clocks. Creative evolution produces genuine novelty — not the rearrangement of pre-existing elements but the emergence of what could not have been predicted. The élan vital drives life through matter, splitting into divergent lines. Russell and others charged the concept with vagueness — a vitalistic placeholder rather than an explanation.
+**[Bergson](/positioning/persons/b/bergson/)** made duration the starting point. Lived time is continuous, qualitative, indivisible — not the spatialised time of clocks. Creative evolution produces genuine novelty — not the rearrangement of pre-existing elements but the emergence of what could not have been predicted. The élan vital drives life through matter, splitting into divergent lines. Russell attacked Bergson's as "an anti-intellectual philosophy"; [Julian Huxley](/positioning/persons/h/huxley-j/) compared the élan vital to an "élan locomotif" of a train.
 
 **[William James](/positioning/persons/j/james/)** — radical empiricism, the stream of consciousness, the pluralistic universe. Experience is primary, not the objects abstracted from it. James directly influenced Whitehead; his pluralism and his insistence on the reality of relations are ancestral to the process-relational line.
 
@@ -49,7 +49,7 @@ Replace substance with process. An entity is not a thing that undergoes change �
 
 ## Contestations
 
-The substance-process debate remains live in analytic ontology — whether process metaphysics can account for persistence and identity without smuggling substance back in. Whitehead's eternal objects and God are the most contested features of the systematic version: Platonist residue or necessary apparatus? Bergson's élan vital attracted charges of vitalistic vagueness from Russell and others. Hegel's place is itself disputed — systematic idealist or process thinker?
+The substance-process debate remains live in analytic ontology — whether process metaphysics can account for persistence and identity without smuggling substance back in. Whitehead's eternal objects and God are the most contested features of the systematic version: Platonist residue or necessary apparatus? Bergson drew Russell's charge of anti-intellectualism and Huxley's of explaining by naming. Hegel's place is itself disputed — systematic idealist or process thinker?
 
 ---
 
@@ -57,7 +57,7 @@ The substance-process debate remains live in analytic ontology — whether proce
 
 Process thinkers share the conviction that static categories distort reality. Substance, attribute, fixed essence — these are abstractions drawn from a world that is fundamentally in motion. To understand anything is to understand its history, its relations, and its becoming. Permanence is real, but it is the permanence of pattern, not of stuff.
 
-The tradition's three classical figures diverge on what follows from the core move. Hegel's process reaches absolute knowing; Bergson's remains intuitive and anti-conceptual; Whitehead's is systematic and speculative.
+The tradition's three classical figures diverge on what follows from the core move. Hegel's process reaches absolute knowing; Bergson's proceeds by intuition and "fluid concepts"; Whitehead's is systematic and speculative.
 
 ---
 

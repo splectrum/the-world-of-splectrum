@@ -50,7 +50,7 @@ The analytic wing of the same refusal: intelligent performance does not require 
 
 [Process philosophy](/positioning/subjects/p/process-philosophy/) carried the letting-go the whole way: experience as ongoing process, with cognition-like taking-up reaching far beyond the human case.
 
-- **[Bergson](/positioning/persons/b/bergson/)** held that there is no perception which is not full of memories — the pure, unloaded percept never occurs — and that perception selects what is relevant to action out of a richer whole.
+- **[Bergson](/positioning/persons/b/bergson/)** held that there is no perception which is not full of memories — a "pure perception" "exists in theory rather than in fact" — and that perception selects what is relevant to action out of a richer whole.
 - **[Whitehead](/positioning/persons/w/whitehead/)** generalised furthest: every actual entity *prehends* its world, so experience-like taking-up goes all the way down and human cognition is a highly elaborated case of something utterly general.
 - **[Hegel](/positioning/persons/h/hegel/)** stands behind both as the philosopher of *Erfahrung* — experience as self-transforming, the experiencing reshaping the experiencer.
 

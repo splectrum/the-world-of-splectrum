@@ -75,7 +75,7 @@ Bakhtin holds the three as features of how language works — of the utterance, 
 
 **[Alfred North Whitehead](/positioning/persons/w/whitehead/)** — creativity as the ultimate category. Every actual occasion is a creative synthesis of its world. Whitehead makes creativity cosmological — it is what reality does at every level, not a human capacity but a feature of the cosmos.
 
-**[Henri Bergson](/positioning/persons/b/bergson/)** — the *élan vital*, creative evolution. Life is a creative impulse that diverges and differentiates as it advances. Creativity is not the application of intelligence to inert matter but the fundamental movement of life itself. Creation is irreducible and open-ended, and it belongs to life itself — the framework is vitalist.
+**[Henri Bergson](/positioning/persons/b/bergson/)** — the *élan vital*, creative evolution. Life is a creative impulse that diverges and differentiates as it advances. Creativity is not the application of intelligence to inert matter but the fundamental movement of life itself. Creation is irreducible and open-ended, and it belongs to life itself — the framework is usually called vitalist.
 
 **[Cornelius Castoriadis](/positioning/persons/c/castoriadis/)** — the radical imaginary. Society creates its own forms — its meanings, norms, categories — through a collective creative capacity that cannot be derived from prior conditions. Autonomy is the project of making this self-creation conscious. Creativity, here, is social and ontological, not merely individual or artistic — the radical imagination of the psyche and the social imaginary of the collective held as two poles of one capacity.
 

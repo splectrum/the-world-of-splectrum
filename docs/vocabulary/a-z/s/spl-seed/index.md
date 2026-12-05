@@ -75,7 +75,7 @@ The vocabulary as it appears on [the seed and philosophy](/positioning/seed/phil
 
 <span id="process-philosophy">**Process philosophy**</span> (P5) — Creativity as the ultimate category ([Whitehead](https://plato.stanford.edu/entries/whitehead/)).
 
-<span id="creative-evolution">**Creative evolution**</span> (P5) — Evolution as ongoing creative becoming ([Bergson](https://plato.stanford.edu/entries/bergson/)).
+<span id="creative-evolution">**Creative evolution**</span> (P5) — Evolution as ongoing creative becoming ([Bergson](/positioning/persons/b/bergson/)).
 
 ## Engineering — variant
 
