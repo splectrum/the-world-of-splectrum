@@ -51,7 +51,7 @@ Each threshold compresses the pace. The pattern resembles the physical curve —
 
 Several sciences point at the same structural observation, independently:
 
-- **[Relational quantum mechanics](https://en.wikipedia.org/wiki/Relational_quantum_mechanics)** — properties exist only relative to other systems.
+- **[Relational quantum mechanics](/positioning/subjects/r/relational-quantum-mechanics/)** — properties exist only relative to other systems.
 - **Neuroscience and [embodied cognition](https://en.wikipedia.org/wiki/Embodied_cognition)** — meaning grounded in the body's sensorimotor interaction.
 - **Biology and biosemiotics** — semiosis as fundamental property of all living systems.
 - **AI and neural networks** — meaning entirely in relations between nodes.
