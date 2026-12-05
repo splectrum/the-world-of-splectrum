@@ -22,11 +22,11 @@ docker run -d --name jekyll-tws \
 docker stop jekyll-tws
 ```
 
-The `--rm` flag removes the container automatically on stop.
+The start command has no `--rm`, so a stopped container (`docker ps -a` shows `jekyll-tws` as Exited) is restarted with `docker start jekyll-tws`; run the full start command only if the container is gone. Claude starts it when a page needs checking, without asking.
 
 ## Restart after reboot
 
-The container does not survive a reboot. Run the start command again.
+After a reboot, try `docker start jekyll-tws` first; if the container is gone, run the start command again.
 
 ## Verify
 

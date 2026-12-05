@@ -15,7 +15,7 @@ Publishing is done from local with `./publish.sh` at the repository root:
 
 - `./publish.sh check` — production build into `publish/` and the checks (published posts built, future posts held back, canonical hosts, size limits); nothing is uploaded.
 - `./publish.sh preview` — the same, then serves `publish/` on http://localhost:5000 with Cloudflare's local emulation.
-- `./publish.sh deploy` — the same, asks for confirmation, deploys to Cloudflare Pages (project `splectrum`), then smoke-tests the live site, including any post dated today.
+- `./publish.sh deploy` — the same, asks for confirmation (in a non-interactive shell, including `!` commands in Claude Code, the prompt cannot be answered and the script stops silently: use `./publish.sh deploy --yes`), deploys to Cloudflare Pages (project `splectrum`), then smoke-tests the live site, including any post dated today.
 
 The working tree must be committed first (`--allow-dirty` overrides). Dates are compared in UTC, as the build runs in UTC. Pushing to the Codeberg remote is for archiving only and is done intermittently; it does not publish.
 

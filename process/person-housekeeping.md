@@ -30,3 +30,11 @@ The first round (Whitehead) was the pilot. Editing stays in the main conversatio
 - **Quote with context.** The research note gives each quotation with the sentences around it in the source, not only its words. A passage can be verbatim and still misplaced: the pilot's "It is an example of…" referred, in the source, to a different error than the page made it define.
 - **Check the Wikipedia links.** Research checks every external link on the page, Key works included; three of five were broken in the pilot. A work without an article stays plain text.
 - **A lead rebuild is shown first.** A rebuilt lead goes to Jules written out before it goes on the page, together with the body backing it needs.
+
+## Learned from the later rounds (Stengers, Merleau-Ponty, James, 2026-12-04/05)
+
+- **Reliance by idea, not only by wording.** Check 4 searches the inbound pages for what they attribute to the person (single words like "ambiguity", ideas like "relations are external", slogans like "truth is what works", coinages), not only for phrases of the person page. Two rounds in a row, cuts removed ideas that seven or more sentences elsewhere leaned on; the cold review caught them. Every cut either keeps the idea in checked words or goes to the ripple list.
+- **Quotes stay with their author.** A secondary source's own summary sentence is attributed to it, never presented as the person's words because it sits next to quotes it takes from them.
+- **Verbatim can still mislead.** A quote cut to its convenient half, or placed so that it reads as an answer or an attack it was not, is fixed in the same round.
+- **Proportion.** Rebuilt entries stay at headline length; the cold review checks the longest entry against other person pages.
+- **Ripple that contradicts the edited page** (a misquote now visibly at odds with it) is fixed in the same round when it is a word or a quotation; anything larger goes to `scheduled-tasks.md`.
