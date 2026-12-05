@@ -13,7 +13,7 @@ Each dimension below reaches "many, none privileged" from its own concerns — m
 
 ## Metaphysical pluralism — *there are many kinds of things*
 
-**[William James](/positioning/persons/j/james/) (1909)** — the first self-avowed pluralist. The world as a "pluriverse" — not a block universe, not a chaos, but a patchwork of interconnected, distinct parts. Each part is real, each connection is real, and the whole is never fully given: the pluriverse is open-ended, reality still in the making.
+**[William James](/positioning/persons/j/james/) (1909)** — the first self-avowed pluralist. The world as a "multiverse" that "still makes a 'universe'" — not a block universe, not a chaos, but a patchwork of interconnected, distinct parts. Each part is real, each connection is real, and the whole is never fully given: the pluralistic universe is open-ended, reality still in the making.
 
 **[Whitehead](/positioning/persons/w/whitehead/) (1929)** — a pluralism with an engine. Many actual occasions, prehension as interaction, creativity as the ultimate category: the many do not merely coexist, they keep producing more. His account locates the source of ordered novelty in eternal objects valuated by God, supplied as the initial aim of each occasion.
 

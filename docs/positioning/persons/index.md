@@ -184,7 +184,7 @@ Individual thinkers referenced across the positioning section. Each page present
 ## J
 
 - [Jakobson, Roman (1896–1982)](/positioning/persons/j/jakobson/) · linguist, literary theorist<span class="kw">the six functions of language, the poetic function, metaphor and metonymy, the Prague School, the bridge from Saussure to Peirce</span>
-- [James, William (1842–1910)](/positioning/persons/j/james/) · philosopher, psychologist<span class="kw">pragmatism, radical empiricism, stream of consciousness, pluralism</span>
+- [James, William (1842–1910)](/positioning/persons/j/james/) · philosopher, psychologist<span class="kw">stream of consciousness, habit, theory of emotion, the will to believe, religious experience, pragmatism, pragmatic theory of truth, radical empiricism, pure experience, pluralism</span>
 - [Jonas, Hans (1903–1993)](/positioning/persons/j/jonas/) · philosopher<span class="kw">the phenomenon of life, metabolism as selfhood, inwardness, responsibility</span>
 - [Jung, Carl Gustav (1875–1961)](/positioning/persons/j/jung/) · psychiatrist, founder of analytical psychology<span class="kw">the collective unconscious, archetypes, individuation, the Self and the shadow, psychological types, synchronicity</span>
 

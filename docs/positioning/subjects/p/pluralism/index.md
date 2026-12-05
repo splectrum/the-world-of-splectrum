@@ -13,7 +13,7 @@ Pluralism is less a single doctrine than a recurring conclusion. Across philosop
 
 ## The dimensions
 
-The map of who says what, dimension by dimension — from [James](/positioning/persons/j/james/)'s pluriverse and [Whitehead](/positioning/persons/w/whitehead/)'s actual occasions, through [Feyerabend](/positioning/persons/f/feyerabend/), [Goodman](/positioning/persons/g/goodman/) and [Kuhn](/positioning/persons/k/kuhn/) on knowing, [Wittgenstein](/positioning/persons/w/wittgenstein/) and [Rorty](/positioning/persons/r/rorty/) on language, [Berlin](/positioning/persons/b/berlin/) on value, to [Arendt](/positioning/persons/a/arendt/), [Dahl](/positioning/persons/d/dahl/) and [Laski](/positioning/persons/l/laski/) on politics — is walked in [The dimensions of pluralism](/positioning/subjects/p/pluralism/the-dimensions/).
+The map of who says what, dimension by dimension — from [James](/positioning/persons/j/james/)'s pluralistic universe and [Whitehead](/positioning/persons/w/whitehead/)'s actual occasions, through [Feyerabend](/positioning/persons/f/feyerabend/), [Goodman](/positioning/persons/g/goodman/) and [Kuhn](/positioning/persons/k/kuhn/) on knowing, [Wittgenstein](/positioning/persons/w/wittgenstein/) and [Rorty](/positioning/persons/r/rorty/) on language, [Berlin](/positioning/persons/b/berlin/) on value, to [Arendt](/positioning/persons/a/arendt/), [Dahl](/positioning/persons/d/dahl/) and [Laski](/positioning/persons/l/laski/) on politics — is walked in [The dimensions of pluralism](/positioning/subjects/p/pluralism/the-dimensions/).
 
 ## Pluralism and pluralisation
 
