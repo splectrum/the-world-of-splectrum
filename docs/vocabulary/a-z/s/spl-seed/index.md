@@ -65,7 +65,7 @@ The vocabulary as it appears on [the seed and philosophy](/positioning/seed/phil
 
 <span id="view-from-nowhere">**View from nowhere**</span> (P2) — The perspective the seed denies: no outside view, no observer-free reality.
 
-<span id="community-of-inquirers">**Community of inquirers**</span> (P3) — Truth as long-run convergence of inquiry ([Peirce](https://plato.stanford.edu/entries/peirce/)).
+<span id="community-of-inquirers">**Community of inquirers**</span> (P3) — Truth as long-run convergence of inquiry ([Peirce](/positioning/persons/p/peirce/)).
 
 <span id="communicative-action">**Communicative action**</span> (P3) — Shared understanding emerges through speech oriented to mutual understanding ([Habermas](https://plato.stanford.edu/entries/habermas/)).
 

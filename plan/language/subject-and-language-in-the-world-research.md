@@ -117,7 +117,7 @@ The language in the world:
   - Brinton (1885) gives the definition in English as "Language is the ever-recurring effort of the mind to make the articulate sound capable of expressing thought" [C, S5].
   - Word test settled: the Greek pair is Humboldt's own, in parentheses after the German words [C, S15].
 - **Polanyi.** *The Tacit Dimension* (1966), p. 4: "we can know more than we can tell" [U for the page; the person page already carries the line].
-- **Peirce.** "How to Make Our Ideas Clear" (*Popular Science Monthly*, January 1878): "The opinion which is fated to be ultimately agreed to by all who investigate, is what we mean by the truth, and the object represented in this opinion is the real" [C, S4]. The 1868 "community" wording is [U].
+- **Peirce.** "How to Make Our Ideas Clear" (*Popular Science Monthly*, January 1878): "The opinion which is fated to be ultimately agreed to by all who investigate, is what we mean by the truth, and the object represented in this opinion is the real" [C, S4]. The 1868 "community" wording is now [C] on the Peirce page ("Some Consequences of Four Incapacities", checked in the 2026-12-05 housekeeping round).
 - **Davidson.** The SEP (Malpas, revision of 2023) [C, S9c]:
   - Attitudes can be attributed "only on the basis of a triangular structure that requires interaction between at least two creatures as well as interaction between each creature and a set of common objects in the world". The idea "first appears in 'Rational Animals' [1982]".
   - "In 'Three Varieties of Knowledge', Davidson develops the idea of triangulation as a means to elaborate the three-way conceptual interdependence … between knowledge of oneself, knowledge of others and knowledge of the world".
@@ -146,7 +146,7 @@ The page's sentence "understandable to only a single individual" is loose: it do
 - **Merleau-Ponty.** No material on language. Missing: the speech chapter (speaking and spoken word) and the "no inner man" preface line. The page's "Where Merleau-Ponty stops" section says "the social and the linguistic remain underdeveloped". That sits badly with the speech chapter and *Signs*, so review it when the backing is added.
 - **Saussure.** Carries *langue/parole*. Missing: *parole* as the source of change in *langue* (now [C]). The page's "Where Saussure stops" section says the system "has nothing to say about how the system evolves", and that the living act of speech is set aside. The CLG states the reverse (Intro ch. IV; Part III ch. V) [C, S14], so this sentence needs review before the piece cites Saussure on change.
 - **Quine.** Missing: Neurath's boat (the epigraph and §1, now [C]).
-- **Peirce.** Missing: the 1878 sentence.
+- **Peirce.** Done 2026-12-05: the 1878 sentence is on the page.
 
 ## Placement options (proposals only)
 
@@ -157,7 +157,7 @@ The page's sentence "understandable to only a single individual" is loose: it do
 3. **Merleau-Ponty:** a key-concept entry on expression and speech (speaking and spoken word), plus the "no inner man" line. Review the "stops" section.
 4. **Saussure:** *parole* changing *langue*, with the two CLG passages. Review the "stops" section.
 5. **Quine:** Neurath's boat, the epigraph and §1, and the boat–ladder sentence.
-6. **Peirce:** the 1878 sentence. **Maturana:** optionally, the "living system" line.
+6. **Maturana:** optionally, the "living system" line.
 7. **Person pages, a collaborative call:**
    - **Neurath:** a strong case. He led the Vienna Circle's left wing and the Unity of Science movement, and was central to physicalism and the protocol-sentence debate. He also created Isotype, and the boat is one of the century's most cited images. He is already named on three site pages.
    - **Wilhelm von Humboldt:** a strong case. *Energeia*, the language–worldview thesis that stands behind linguistic relativity, and the founding of the Berlin university. He is named on six site pages. Watch the slug collision with Alexander.
