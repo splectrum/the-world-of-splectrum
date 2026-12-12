@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "The Faces of Creativity"
-date: 2030-01-22
+date: 2026-12-16
 lastmod: 2026-12-12
 labels: [creativity, philosophy]
 description: "Creation, invention, discovery, evolution: the faces newness shows in experience, and underneath them one simple act of uncovering, contingent, that makes everyone a participant in our reality."

@@ -1,12 +1,12 @@
 ---
 layout: post
 title: "What a Scheme Answers To"
-date: 2030-02-09
+date: 2026-12-20
 lastmod: 2026-09-27
 labels: [positioning, philosophy]
 description: "Putnam held that nothing stands above our conceptual schemes and truth is not mere agreement; read one way, what converges is language, not verdicts."
 status: draft
-words: 862
+words: 678
 ---
 
 <img src="https://images.unsplash.com/photo-1620969427101-7a2bb6d83273?q=80&w=700&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="What a Scheme Answers To" />
@@ -21,11 +21,9 @@ Here is one way to read what he left open, and it is a reading of the position I
 
 Putnam's objection lands on convergence of verdicts, not on convergence of the language they are made in. And the second constraint holds, because a shared voice gives claims their meaning and does not settle them. A community that converges on a falsehood is speaking its common language well and being wrong in it, and where it is wrong shows up in the flow: the next experience that does not fit, a wider base, another community's check that crosses over. Being wrong is not a verdict held outside the exchange; it is what lands later. That is the ordinary condition of knowing, not a breakdown of it. The [shared voice](/reality/shared-voice/) is built by the use and exchange Putnam's later realism rested on, and conceptual relativity, the piece he kept, is the ground it stands on: more than one description, none the world's own, and a common language between them strong enough for the describers to disagree.
 
-A second voice on the same seam comes from the other end of the century. [Walter Benjamin](/positioning/persons/b/benjamin/), in the essay on translation, observed that "Brot" and "pain" mean the same thing in different ways of meaning, which is the sharpest statement I know of what a shared voice has to do at the moment of crossing. His account of why they can is a pure language that every tongue intends and none contains, and that is where he places the kinship of languages: messianic, at the end of their history, complete. The position reads the same kinship as dated and partial, found in descent, contact and a shared world: the common concept of bread is as wide as the cultures that share it, for as long as they share it, and no wider. The observation is his and stays. The whole he set behind it is what the shared voice does without.
-
 What the reading keeps is what Putnam kept: nothing above the schemes, truth that is not the vote of the moment, and conceptual relativity as the ground under both.
 
-<small>This post is part of the [positioning series](/blog/label/positioning/). See also <a href="/reality/shared-voice/">The Shared Voice</a>, <a href="/positioning/persons/p/putnam/">Hilary Putnam</a>, <a href="/positioning/persons/b/benjamin/">Walter Benjamin</a> and <a href="/positioning/subjects/t/translation-theory/">Translation Theory</a>.</small>
+<small>This post is part of the [positioning series](/blog/label/positioning/). See also <a href="/reality/shared-voice/">The Shared Voice</a> and <a href="/positioning/persons/p/putnam/">Hilary Putnam</a>.</small>
 
 ---
 <small>Photo: <a href="https://unsplash.com/@joshua_hoehne">Joshua Hoehne</a> / Unsplash</small>

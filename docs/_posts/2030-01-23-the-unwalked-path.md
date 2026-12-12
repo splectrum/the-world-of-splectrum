@@ -10,7 +10,7 @@ words: 961
 ---
 <img src="https://images.unsplash.com/photo-1780951920331-6900f33478c7?q=80&w=700&h=460&auto=format&fit=crop" alt="The Unwalked Path" />
 
-The [previous post](/blog/2030/01/the-faces-of-creativity/) ended on a word and a question. Seen from outside, creativity looks like uncovering. But if what was uncovered could have been different, and now cannot be undone, was it found or was it made? Uncovering what, exactly?
+The [previous post](/blog/2026/12/the-faces-of-creativity/) ended on a word and a question. Seen from outside, creativity looks like uncovering. But if what was uncovered could have been different, and now cannot be undone, was it found or was it made? Uncovering what, exactly?
 
 The answer starts from the SPLectrum [seed](/seed/). Principle P5 says complexity grows in expression, not in power — the full relational power was always there. In [category theory](/positioning/subjects/c/ct/), a functor cannot create morphisms with no structural basis in the source — higher categories add expression about relations already present, not new relational power. And in engineering, the full power of a programming environment sits in the base language. Assembly, substrate operations, raw instruction set. Everything built above it is articulation. The same observation, in different domains: the relational *power* is there from the start — what grows is what gets expressed with it.
 

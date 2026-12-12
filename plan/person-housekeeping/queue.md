@@ -103,7 +103,7 @@ Whitehead (pilot, 2026-11-25), Heidegger, Wittgenstein, Rorty (2026-11-27/28), S
 | 74 | [Bernard Baars (b. 1946)](/positioning/persons/b/baars/) | 1 | 2026-08-20 |  |
 | 75 | [Mark Bedau (1953–)](/positioning/persons/b/bedau/) | 1 | 2026-09-09 |  |
 | 76 | [John Bell (1928–1990)](/positioning/persons/b/bell/) | 1 | 2026-05-28 |  |
-| 77 | [Walter Benjamin (1892–1940)](/positioning/persons/b/benjamin/) | 1 | 2026-09-26 | site review B: unnecessary detail (first targets) |
+| 77 | [Walter Benjamin (1892–1940)](/positioning/persons/b/benjamin/) | 1 | 2026-09-26 | site review B: unnecessary detail (first targets); next, out of order, with the Benjamin work (`plan/benjamin/benjamin-work.md`) |
 | 78 | [Charles Bennett (1943–)](/positioning/persons/b/bennett/) | 1 | 2026-05-27 | site review B: contradiction to resolve: against the thermodynamics subject (with Landauer, Maxwell) |
 | 79 | [Simon Blackburn (1944–)](/positioning/persons/b/blackburn/) | 1 | 2026-07-03 |  |
 | 80 | [David Bohm (1917–1992)](/positioning/persons/b/bohm/) | 1 | 2026-05-28 |  |
