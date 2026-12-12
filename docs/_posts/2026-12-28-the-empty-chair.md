@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "The Empty Chair"
-date: 2030-02-10
+date: 2026-12-28
 lastmod: 2026-10-07
 labels: [positioning, philosophy]
 description: "A definition of meaning built to need no observer still needs a standard of doing well; the word carries two things, and kept apart, neither is a defect."
