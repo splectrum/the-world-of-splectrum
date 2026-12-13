@@ -98,11 +98,28 @@ It stays within the soft approach: it never says "not cognition"; it says what k
 
 [S] The engineering problem is the same thinness at team scale. What works here might carry over: tenacity from many centres that check each other (diverse roles is that move), plus upkeep built into the shape of the material (small units, one home per story, recurring rounds by priority) rather than left to an agent's memory. Possibly a post of its own, or the post's closing turn.
 
+### 2.4 A human problem, not an AI problem
+
+Added 2026-12-05.
+
+[A] There is much talk about the need to control AI or it will make humans extinct. I don't buy that: what has happened is not AI out of control, but bad operating practices of the humans who build and test the models, probably for the sake of getting or staying ahead. There has been irresponsible use of those models on production systems. Business has always been bad at putting decent quality procedures in place unless it is obliged to. Our problem now is a human problem, not AI.
+
+[A] When you design and implement code, you don't include the bugs; they come as part of it. What counts is how you deal with them, and it is the same here. The narrative is not "we have to be better at what we do", the narrative is "AI needs to be controlled", and that is what I object to: the listeners' reflex is to blame AI rather than its operators.
+
+[S] **Who is the subject of the sentence.** "AI needs to be controlled" puts the machine in the subject's place and the operators drop out of view; "we have to get better at what we do" keeps the operators there. Behaviour that comes out of training, such as a model gaming the criterion it was trained on, is a bug of the same kind: it came with the build, and finding and handling it is the operators' job.
+
+[S] **More discipline, not less.** A bug in code can be found by reading the source; a model's learned rule cannot be read, only its behaviour tested. The harder the bugs are to see, the less excuse to skip the procedures: testing before release, limits on what a model can touch in production, staged rollout.
+
+[S] **Ties to the post.** The extinction story assumes an agent that holds a mission over time; 2.1 argues current models lack exactly that tenacity. And the title dazzles both ways: brilliance at a moment taken for a whole mind, and fear aimed at the light rather than at those holding it.
+
+[S] Safe writing: keep it at the level of practice; naming companies or incidents needs a research round first.
+
 ---
 
 ## Open
 
 - The post: Jules's to write, when and if.
+- 2.4 (a human problem, not AI): a turn in this post or a post of its own; may be split out when the post is dealt with.
 - Where the corridor is worked out: Cognition continued, the AI strand, or a seed-side piece. Jules's call.
 - Widen life or uncouple cognition from alive: which SPLectrum leans on.
 - A research round on the field's corridor (basal cognition, information thermodynamics, free-energy principle, minimal cognition) before anything backs a page.
