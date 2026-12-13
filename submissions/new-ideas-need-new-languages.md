@@ -99,7 +99,7 @@ Added 2026-12-13.
 
 [A] Isn't a language game a practice? The algorithm appears as a full unit, concepts plus relations. Although an algorithm offers a solution (which can be an explanation), it needs no insight.
 
-[S] **Practice is the common word.** [C] Wittgenstein: "the speaking of language is part of an activity, or of a form of life" (*Philosophical Investigations* § 23). A language game is a practice in language; an algorithm is a practice laid down so exactly that it runs without insight (the technical sense of "algorithm", an effective procedure, is one that needs no insight to follow) [U]; a protocol is the same on the engineering side. So "practice" is the general term, the other three its kinds; "algorithm" is not a synonym for language game.
+[S] **Practice is the common word.** [U, quoted from memory] Wittgenstein: "the speaking of language is part of an activity, or of a form of life" (*Philosophical Investigations* § 23, Anscombe translation). A language game is a practice in language; an algorithm is a practice laid down so exactly that it runs without insight (the technical sense of "algorithm", an effective procedure, is one that needs no insight to follow) [U]; a protocol is the same on the engineering side. So "practice" is the general term, the other three its kinds; "algorithm" is not a synonym for language game.
 
 [S] **The full unit answers two objections.**
 - Fodor argues that concepts cannot be learned without already being had, since learning a concept one at a time presupposes it [U, from the research round's summary]. If concepts and relations arrive together as one unit, nothing is learned one by one. Brandom's holism points the same way [U]: "one must grasp many such contents in order to grasp any".
