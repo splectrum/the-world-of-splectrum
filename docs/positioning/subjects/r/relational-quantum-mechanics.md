@@ -49,11 +49,11 @@ Rovelli diagnosed the measurement problem as resting on a mistaken assumption: t
 
 **The interaction problem** (Faglia, 2025). RQM claims events occur at interactions but never adequately defines "interaction." Plausible specifications either fail or require new postulates.
 
-**Ontological proposals.** Dorato and Morganti (2022) argued neither priority monism nor ontic structural realism fits RQM — proposed metaphysical coherentism with an event-based ontology. Bitbol (2007, 2010) offered a neo-Kantian reading: transcendental structuralism, metaphysically agnostic. Fano and Sanchioni (2025) constructed an ontology grounded in relational properties.
+**Ontological proposals.** Candiotto (2017) argued for an ontic structural realist reading. Dorato and Morganti (2022) argued neither priority monism nor ontic structural realism fits RQM — proposed metaphysical coherentism with an event-based ontology. Bitbol (2007, 2010) offered a neo-Kantian reading: transcendental structuralism, metaphysically agnostic. Fano and Sanchioni (2025) constructed an ontology grounded in relational properties.
 
 ## Philosophical affinities
 
-Constructive empiricism (van Fraassen), ontic structural realism, and Nagarjuna's relational ontology — see [Rovelli](/positioning/persons/r/rovelli/) for detail. QBism (Fuchs) shares the information-theoretic approach but privileges agents where RQM naturalises the observer. RQM and Rovelli's loop quantum gravity share the same commitment — no fixed background, no absolute structure — and were developed together: background independence in quantum gravity naturally suggests that quantum states should be relational too.
+Constructive empiricism (van Fraassen), ontic structural realism (above), and [Nāgārjuna](/positioning/persons/n/nagarjuna/)'s relational ontology (see [Rovelli](/positioning/persons/r/rovelli/)). QBism (Fuchs) shares the information-theoretic approach but privileges agents where RQM naturalises the observer. RQM and Rovelli's loop quantum gravity share the same commitment — no fixed background, no absolute structure — and were developed together: background independence in quantum gravity naturally suggests that quantum states should be relational too.
 
 ---
 
@@ -86,7 +86,7 @@ RQM is at a crossroads (Calosi and Riedel, 2024 — *Foundations of Physics* spe
 - Riedel, F. "Iteration of Relativity," *Stud. Hist. Phil. Sci.* (2024)
 - Faglia, S. "RQM Does Not Resolve the Problem of Measurement," *Phil. Phys.* (2025)
 - Fano, V. and Sanchioni, M. "Relational Properties and RQM," *Found. Phys.* 55 (2025)
-- Laudisa, F. and Rovelli, C. "Relational Quantum Mechanics," *Stanford Encyclopedia of Philosophy* (2002, revised 2021)
+- Laudisa, F. and Rovelli, C. "Relational Quantum Mechanics," *Stanford Encyclopedia of Philosophy* (2002, revised 2025)
 
 ---
 

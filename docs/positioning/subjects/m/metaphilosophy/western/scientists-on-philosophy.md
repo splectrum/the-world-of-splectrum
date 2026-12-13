@@ -17,7 +17,7 @@ Weinberg's complaint is about philosophy's use to working physicists, and Krauss
 
 - [Tim Maudlin](https://en.wikipedia.org/wiki/Tim_Maudlin) (2012): philosophy of physics "has become seamlessly integrated with the foundations of physics work done by actual physicists".
 - [Massimo Pigliucci](https://en.wikipedia.org/wiki/Massimo_Pigliucci) (2014): asking what philosophy of science has done for science lately is "a category mistake"; it is "epistemology applied to the scientific enterprise".
-- [Carlo Rovelli](/positioning/persons/r/rovelli/) (2018): "Those who deny the utility of philosophy, are doing philosophy", and, the other way round, philosophers who discount science "do a serious disservice to intelligence and civilisation".
+- [Carlo Rovelli](/positioning/persons/r/rovelli/) (2018), with an argument he credits to Aristotle: "Those who deny the utility of philosophy, are doing philosophy", and, the other way round, philosophers who discount science "do a serious disservice to intelligence and civilisation".
 
 Maudlin's point has a history behind it. By the 1960s, as Christian Wüthrich puts it, "most of the people working in fundamental physics had turned away from the foundational problems of quantum mechanics"; a few, among them John Bell, Abner Shimony and [Hilary Putnam](/positioning/persons/p/putnam/), kept at them, and today, in his account, most philosophers and many physicists recognise that a central foundational problem remains.
 
