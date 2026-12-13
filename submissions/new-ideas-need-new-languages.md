@@ -111,6 +111,19 @@ Added 2026-12-13.
 
 [S] **Insight belongs to the finding, not the running.** Insight is the moment the unit appears or is recognised; running it afterwards is mechanical. That is also why it spreads: once found, anyone can run it without the insight, so explanation passes from one subject to another (the cycle above). And it reads the finding that doing is not explaining [U, from the research round: interpretability work reports a model adding by parallel approximate paths while describing the school carrying method when asked]: two units, one the model adds with and one it explains with, need not be the same practice.
 
+**Compiled and explained: automatic is the algorithm.** Added 2026-12-13.
+
+[A] Automatic is the algorithm; the reasoned execution is the step-by-step, explained execution. The algorithm is by definition compiled; training is the activity that converts it into a compiled version. (Jules, correcting a reading that set grokking, memory to rule, against automaticity, rule to memory.)
+
+[S] In programming terms: the explanation is source code, run step by step by interpretation (slow, attended, "conscious"); the algorithm is the compiled form (fast, automatic, needing no insight); training is the compiler. What it resolves:
+- **Doing is not explaining.** The interpretability finding that a model adds by parallel approximate paths while describing the school carrying method when asked [U, from the research round] is this split: the compiled algorithm does the work, the explanation is the source it can recite; the two need not look alike inside.
+- **The beginner.** A learner runs someone else's explanation step by step until training compiles it into an algorithm of their own: the cycle crossing between subjects, one subject's generated explanation becoming the source another compiles.
+- **No opposite directions.** Expert "retrieval" in the skill-learning literature (Logan's instance theory, 1988 [U]) can be read as the compiled algorithm rather than a lookup table; the classic stages (Fitts and Posner, 1967: cognitive, associative, autonomous [U]) and knowledge compilation in Anderson's ACT-R [U] read as compiling. Individual learners switch abruptly, the averaged curve looks smooth (Delaney and others, 1998; Rickard, 1997 [U]), the same pattern as grokking per example against the aggregate.
+
+[S] **Two directions in the cycle.** Compiling: explanation into algorithm, through training (learning from others). Generating: algorithm into explanation, text others can compile. Grokking is a third case: compiling straight from data, with no explanation in between; an explanation comes later, if at all. That may be what insight is: an algorithm compiled from experience rather than from someone else's explanation.
+
+[S] **"Compiled" is not a literal translation.** Training produces something that gives the same results by its own internal route (mental arithmetic does not follow the written method): equivalent to the explanation in what it does, not a copy of its steps. That is why explaining what one does automatically is work: the explanation has to be generated anew, not read off.
+
 [S] **Open: two senses of "concept".** The seed says knowledge is "information the subject turns into concepts", which places concepts with knowledge; the algorithm view places them in understanding, as participants. "Concept" does two jobs: the meaning-bearing unit (its profile) at the knowledge level, and the participant in a procedure (the concept set) at the understanding level. A new concept set: meaning-bearing units taking on roles in a new procedure, often with new units (the vector) and old ones becoming derived. Whether the site needs two words or one word read at two levels: Jules's call, in the site update on concepts, knowledge and understanding.
 
 ## 5. Continuation as the dynamic (Jules)
