@@ -68,6 +68,23 @@ Added 2026-12-13.
 
 [S] **Beyond Bradley.** Her arrows carry a number, not a procedure: meanings exist in her framework, ways of doing things do not. The algorithm view sits above the level she works at (her categories are thin, enriched over [0, 1], with nothing above level one).
 
+**Algorithm first, concepts as participants.** [A] In this way of thinking the algorithm is first and concepts are participants within it. It gets rid of the problem of how to create something static: it isn't created. What falls out is a unit with relations. That then points to concept sets being the static unit.
+
+[S] A concept is a role in a procedure, and its relations are what the procedure makes it do; Bradley's point that a unit is nothing but its relations, with the source of the relations named. The participants make sense only together (a vector means nothing without div, curl and the dot product), so a concept set arrives whole, with its procedure: a second account of the suddenness, beside the compression crossover. Shedding: when a procedure is replaced, its participants become derived or idle. One concept can take part in several procedures (a number in counting, adding, measuring), so concept sets overlap, and a word's relational profile, Bradley's bucket, would be the trace of every procedure it takes part in: her statistics record the participations without seeing the procedures. Two cautions: a concept set is quasi-static, the slow layer, stable while its procedure is still run (a dead language is a set whose procedures nobody runs); and "algorithm" suggests something designed and deterministic, where in brains and cultures it is mostly a practice.
+
+**Several vocabularies.** [A] Do the dual (or multiple) vocabulary game: "language game" on the philosophical side. [S] In the seed, the language game is P1 ("meaning arises from use, not from definitions"), a language is "a language game unit — one specific interaction pattern", and on the engineering side a protocol is "the engineering artefact of a language game" and a persona "a language game role". So: language game (philosophy), algorithm (computing), protocol (engineering); one structure in three languages, P4 in practice. "The game comes first, concepts are moves within it"; new ideas need new languages reads as new language games. What the language game does not carry is the direction: Wittgenstein's games are played, not chosen for being cheaper, and he resisted explanation as a goal; the "easier way to solve a problem" has to be added (a new language game wins when it does the same work more cheaply). "Algorithm" stays the sharp version where the cheapness can be measured (grokking, Heaviside, MDL). Ally [U]: Brandom's inferentialism, to grasp a concept is to know what follows from applying it.
+
+**Information, knowledge, understanding.** [A] Algorithm can be catalogued under understanding, where knowledge sits more under "training data". Knowledge is information that already carries meaning, but not yet understanding.
+
+[S] The three levels:
+- **Information:** what comes in; the training data.
+- **Knowledge:** information that carries meaning, related and weighted, each item with its profile, but nothing yet done with it. In a model: what is held, the memorised part.
+- **Understanding:** the algorithm, a way of doing something with what is held; the rule that ties what is held to what is done.
+
+[S] Grokking read in these terms: memorisation is knowledge without understanding (a lookup table); the algorithm that appears is understanding; the clean-up is the memorised knowledge shed. Bradley's framework is a theory of knowledge in this sense: copresheaves are meanings, relational profiles, with no procedures in them; it has meaning but not understanding. A language model's statistics read the same way: knowledge, rich in meaning, with understanding where procedures have formed.
+
+[S] **Open: two senses of "concept".** The seed says knowledge is "information the subject turns into concepts", which places concepts with knowledge; the algorithm view places them in understanding, as participants. "Concept" does two jobs: the meaning-bearing unit (its profile) at the knowledge level, and the participant in a procedure (the concept set) at the understanding level. A new concept set: meaning-bearing units taking on roles in a new procedure, often with new units (the vector) and old ones becoming derived. Whether the site needs two words or one word read at two levels: Jules's call, in the site update on concepts, knowledge and understanding.
+
 ## 5. Continuation as the dynamic (Jules)
 
 [A] Continuation is important because it adds a dynamic. Concepts and concept families are "static extractions".
