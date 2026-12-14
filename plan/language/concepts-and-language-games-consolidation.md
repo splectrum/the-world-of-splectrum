@@ -165,6 +165,8 @@ Earlier wordings, corrected in discussion, to be read in the later form:
 
 ## 11. Open decisions (Jules)
 
+Decisions 2 to 5 are dealt with during the site work, as each part is reached (Jules, 2026-12-14).
+
 1. Settled 2026-12-14: one concept, two emphases (section 2).
 2. The seed's knowledge sentence ("information the subject turns into concepts") can stay. Proposed: what the seed may need is a sentence making the duality explicit, that understanding is knowledge in play. Where, and in what words: Jules.
 3. Whether "language game" carries SPLectrum's own sense explicitly on the site (bottom line, compiling, levels), and where that is said.
@@ -173,7 +175,7 @@ Earlier wordings, corrected in discussion, to be read in the later form:
 
 ## 12. What it touches, in the order proposed
 
-1. **Settle the remaining open terms above** (decisions 2 to 5).
+1. **The remaining open decisions** (2 to 5) are taken up as the site work reaches them, not settled in advance (Jules, 2026-12-14).
 2. **The seed and the vocabulary:** the knowledge sentence on the seed's original and cognition pages and in the 101; P1 and P3 in the 101; the seed vocabulary entries (language game, language); the structure page's "concepts are bounded units".
 3. **The bottom row as one set:**
    - *What is a language?* (rework): where language games run.
