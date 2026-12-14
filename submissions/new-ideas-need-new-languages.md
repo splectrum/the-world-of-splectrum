@@ -177,6 +177,21 @@ Added 2026-12-13.
 
 [S] **Recognised in research?** [U, from memory; research round running] Partly, in strands: learning as programming in cognitive science ("The Child as Hacker", Rule, Tenenbaum and Piantadosi, 2020; Lake, Salakhutdinov and Tenenbaum, 2015; concepts as programs in a probabilistic language of thought); programming as a tool for thinking (Papert's *Mindstorms*, 1980; Abelson and Sussman's metalinguistic abstraction; Iverson, 1979); library learning in machine learning (DreamCoder, Stitch, LILO; code-skill libraries grown by language-model agents, Voyager 2023, LEGO-Prover), with the caution that learned libraries are rarely reused ("Library Learning Doesn't", 2024); code improving language models' reasoning; domain-driven design (Evans, 2003), a team building a "ubiquitous language" with domain experts around solving their problem and refactoring it as understanding changes, a language game in the literal sense, with refactoring (Fowler) as the shedding. Not seen: work taking programming languages as the place to observe how practices and their concept sets form hierarchically around solving to a specification, as an account of meaning and understanding generally. Each strand treats a part; Jules's framing joins them. To check before claiming.
 
+**The thread: something linear giving rise to something multidimensional.** Added 2026-12-14.
+
+[A] I am exploring at the moment; it is about connecting different aspects together. I think the most important thing coming out of all this is the connection of something linear (continuation) with the creation of something multidimensional (compiled algorithm).
+
+[S] It turns up in every strand:
+- **Language:** speech and text unfold in a line (Saussure's linearity of the signifier [U]); meaning is a web. Understanding builds the web from the line; explaining lays the web out in a line again.
+- **Language models:** the input is a line of tokens; inside, each position becomes a vector of thousands of dimensions and attention relates any position to any other. A many-dimensional structure built from a sequence, by training on nothing but continuation.
+- **Code:** source code is a line of text; the program it stands for is a structure (control flow, call hierarchy, data dependencies). A program library grown by learning is a hierarchy built from linear solutions; in category terms a new library function changes the presentation of the category, not the category: the same power, cheaper expression [C, in a research round on category theory and library learning: extension by definition and Tietze transformations leave the category unchanged].
+- **The brain:** a continuous stream of input; levels of holding built from it, units cut where continuation fails.
+- **Bradley:** the continuation category is close to a line, one thin level of what follows what; the nucleus and its concepts are the structure drawn out of it.
+
+[S] **The cycle in these terms.** Training (compiling) turns the line into the structure: continuation folded into a multidimensional algorithm. Generating (explaining) turns the structure back into a line, unfolded into a sequence someone else can follow and compile. The line is how anything passes between subjects, since only a line can be sent; the structure is what each holds.
+
+[S] **A link to check, not assume.** The seed's levels are dimensional levels, with "the same grammar at every level". Whether the multidimensional structure built from continuation is where those levels come from would join this exploration to the seed's formal core. Held as a question.
+
 [S] **Open: two senses of "concept".** The seed says knowledge is "information the subject turns into concepts", which places concepts with knowledge; the algorithm view places them in understanding, as participants. "Concept" does two jobs: the meaning-bearing unit (its profile) at the knowledge level, and the participant in a procedure (the concept set) at the understanding level. A new concept set: meaning-bearing units taking on roles in a new procedure, often with new units (the vector) and old ones becoming derived. Whether the site needs two words or one word read at two levels: Jules's call, in the site update on concepts, knowledge and understanding.
 
 ## 5. Continuation as the dynamic (Jules)
