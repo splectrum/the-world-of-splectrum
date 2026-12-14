@@ -124,6 +124,28 @@ Added 2026-12-13.
 
 [S] **"Compiled" is not a literal translation.** Training produces something that gives the same results by its own internal route (mental arithmetic does not follow the written method): equivalent to the explanation in what it does, not a copy of its steps. That is why explaining what one does automatically is work: the explanation has to be generated anew, not read off.
 
+**Meaning for the brain is algorithmic.** Added 2026-12-14.
+
+[A] I would bet that meaning for the brain is "algorithmic", that is, a set of concepts and their relations.
+
+[S] [U, from memory; research round running] A strand of neuroscience comes close. The hippocampus and the neighbouring entorhinal cortex (the brain's mapping system) seem to encode the structure of relations apart from what fills them, and reuse it: Behrens and others, "What is a cognitive map?" (2018); grid-like coding of abstract concept spaces (Constantinescu, O'Reilly and Behrens, 2016); the Tolman-Eichenbaum machine (Whittington and others, 2020), a model that learns a relational structure once and applies it to new content. That is close to the algorithm: a structure with roles (the relations) and participants (concepts) that can be swapped in, learned whole. Schemas: rats with an existing learned map absorb related new facts in one trial (Tse and others, 2007); once the structure is there, new participants are cheap. The research round on brain layers points the same way: its evidence argues against word-by-word next-word prediction and for the brain activating and abstracting meaning ahead, with units cut where continuation fails. The main alternative, compatible with it: grounded cognition (Barsalou), meaning partly a re-run of perception and action; if the practice includes action, an algorithm that runs on the senses and the body, not only on words.
+
+[S] **How the bet could be tested.** If meaning is algorithmic: (1) reuse, the same relational structure applied across different contents; (2) generation, meaning producing inferences for cases never seen; (3) acquisition as units, sudden switches when a structure is found.
+
+**The line, the web, the name.** Added 2026-12-14.
+
+[A] Continuation is very important: it allows a flow over a timescale, and that necessarily needs something linear. Once the sampling contains more text, sentences for example, it probably switches to the expression of relations, and concepts drop out of it as a consequence. In the end a few single words may summarise a whole context; what they summarise are the relations they express.
+
+[A] (Correcting a reading that words drop out and concepts stay.) Because of associated meaning the words are concepts: not plain words, but an interpretation of them.
+
+[S] **Linear because it flows in time.** [U] Saussure's principle of the linearity of the signifier: speech and text unfold in one dimension of time, while meaning is a web of relations. Language lays the web out in a line; understanding rebuilds the web from the line. Continuation belongs to the line.
+
+[S] **Three levels.** (1) The surface: sound, spelling, exact order, the signifier; the only part that is "plain words", and it goes almost at once [U, from memory: Sachs, 1967, exact wording forgotten within seconds while meaning is kept]. (2) Concepts: the interpreted words, each with its associated meaning; over a larger stretch they drop out as separate items. (3) Relations: what remains. [U, from memory] Bartlett (1932), stories remembered as gist reshaped by schemas; Kintsch and van Dijk (1978), a text reduced step by step to a "macrostructure" by rules that delete, generalise and construct, ending in a few propositions that summarise the whole.
+
+[S] **A concept dissolves into its relations.** What stays is not a concept held as a thing but a position in the web of relations, which is all a concept is in the Yoneda view: nothing but its relations. Once the practice is held whole, a participant is its place in the practice.
+
+[S] **The name holds the relations.** A summarising word ("Waterloo", "the Reformation", "grokking") does not hold the dropped concepts as items; it is a handle on the pattern of relations among them, and calling it up re-creates the participants as needed, by interpretation again. It is empty for someone who does not hold the structure. In Bradley's terms, the context's structure is a meaning no short text represented; the summarising word becomes the text that represents it (the naming point above). In sum: continuation is the line, running in time; holding is the web, built from the line; naming gives the web a handle. It matches the brain evidence's split between levels of continuing (disputed) and levels of holding (robust).
+
 [S] **Open: two senses of "concept".** The seed says knowledge is "information the subject turns into concepts", which places concepts with knowledge; the algorithm view places them in understanding, as participants. "Concept" does two jobs: the meaning-bearing unit (its profile) at the knowledge level, and the participant in a procedure (the concept set) at the understanding level. A new concept set: meaning-bearing units taking on roles in a new procedure, often with new units (the vector) and old ones becoming derived. Whether the site needs two words or one word read at two levels: Jules's call, in the site update on concepts, knowledge and understanding.
 
 ## 5. Continuation as the dynamic (Jules)
