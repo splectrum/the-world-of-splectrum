@@ -1,6 +1,6 @@
 # Concepts, language games and the move from line to structure: consolidation
 
-Draft, 2026-12-14, for Jules's review. It gathers the positions reached in two days of discussion (2026-12-12 to 2026-12-14) and the research rounds around them, so that the site work can start from one statement rather than from layered notes. Three kinds of entry:
+Draft, 2026-12-14, for Jules's review; updated the same day (concept and knowledge/understanding as dualities). It gathers the positions reached in two days of discussion (2026-12-12 to 2026-12-14) and the research rounds around them, so that the site work can start from one statement rather than from layered notes. Three kinds of entry:
 - **Stated (Jules):** positions Jules put forward, in near-verbatim form.
 - **Proposed (Claude):** readings that fit them, not yet confirmed.
 - **Open:** decisions for Jules, or questions the research left open.
@@ -24,10 +24,14 @@ The line is how anything passes between subjects, since only a line can be sent.
 
 ## 2. Terms
 
-**Information, knowledge, understanding (stated).**
+**Information, knowledge, understanding (stated, 2026-12-14).** Knowledge and understanding have the same duality as a concept: one thing, with the emphasis on the static or the dynamic.
 - **Information:** what comes in; for a model, the training data.
-- **Knowledge:** information that already carries meaning, but not yet understanding.
-- **Understanding:** the algorithm.
+- **Knowledge:** the structure held, concepts wrapped around their relations, at rest. Earlier wording: information that already carries meaning, but not yet understanding.
+- **Understanding:** the same structure in play, the language game running, its relations exercised: the algorithm.
+
+**Proposed.**
+- With the thread, the terms line up with line and structure. Information is the line. Knowledge and understanding are the structure built from it, at rest and in play. Learning (compiling) moves from the line to the structure; explaining (generating) lays the structure back out as a line.
+- "Not yet understanding" then means the structure is not yet able to play, or not being played; not a second, missing thing. The duality comes with a degree. A memorised lookup table is held but cannot run: it gives back what it stored and generates nothing new. A general algorithm is held and runs. A held structure is understanding to the extent it can be put in play. The test: knowledge repeats; understanding generates for cases it has not seen.
 
 **Language game (stated).** The preferred term, over "practice": the crystallised solution is an instance of a set of concepts and their relations, and that is a language game, perhaps not exactly in Wittgenstein's sense. Whether the term matches Wittgenstein exactly is attribution, "is" land, and immaterial. The seed already holds it: the language game under P1, a language as a language game unit.
 
@@ -35,7 +39,13 @@ The line is how anything passes between subjects, since only a line can be sent.
 
 **Concept set (stated).** The algorithm appears as a full unit, concepts plus relations; concepts are participants within it; concept sets are the quasi-static unit.
 
-**Open: two senses of "concept".** The seed says knowledge is "information the subject turns into concepts", which places concepts with knowledge. The algorithm view places them in understanding, as participants. So "concept" does two jobs: the meaning-bearing unit (its relational profile), and the participant in a language game. Two words, or one word read at two levels?
+**Concept (stated, 2026-12-14).** A concept is a static wrapper around relations (the Yoneda point). As a unit it becomes, through its relations, a participant in the language game. What seemed two senses (a meaning-bearing unit at the knowledge level, a participant at the understanding level) is one thing in two contexts, with more emphasis on the static or on the dynamic.
+
+**Proposed.**
+- The Yoneda lemma holds both: it embeds each object as a functor, its whole pattern of relations. The same concept appears as an object (held, named) and as a functor (acting on everything else), and the lemma says nothing is lost between the two.
+- A concept's associations and its role need no separate account: they are the same relations, at rest and in action.
+- The wrapper is what lets a set of relations be handled as one (called up, passed on, combined): naming. A concept whose relations are never exercised is wrapped but idle, as in a dead language.
+- Wording: "static" keeps its quasi-. The wrapper is stable, not inert, and has no inside; it holds relations, nothing else.
 
 ## 3. The language game as a full unit
 
@@ -150,18 +160,20 @@ Earlier wordings, corrected in discussion, to be read in the later form:
 - Insight against automatisation as opposite directions, with grokking going memory to rule and automaticity rule to memory: superseded by compiled against explained (section 4).
 - "Words drop out, concepts stay": superseded by "read words are already concepts; concepts dissolve into their relations".
 - Mechanistic corrections to the protein claim (which molecule stores the line, what does the folding): "is"-level detail, not adopted.
+- "Two senses of concept" (a meaning-bearing unit, a participant), with alternatives of two words, two states or two kinds of relation: superseded by one concept with two emphases, static wrapper and participant.
+- Information, knowledge and understanding as a three-step ladder: superseded by a line and a two-sided structure, knowledge at rest and understanding in play.
 
 ## 11. Open decisions (Jules)
 
-1. "Concept" in two senses: two words, or one read at two levels.
-2. Whether the seed's knowledge sentence ("information the subject turns into concepts") changes, and how.
+1. Settled 2026-12-14: one concept, two emphases (section 2).
+2. The seed's knowledge sentence ("information the subject turns into concepts") can stay. Proposed: what the seed may need is a sentence making the duality explicit, that understanding is knowledge in play. Where, and in what words: Jules.
 3. Whether "language game" carries SPLectrum's own sense explicitly on the site (bottom line, compiling, levels), and where that is said.
 4. Where the cycle (compiling and generating) is first stated on the site: seed, reality, or the bottom row.
 5. The order of the site work.
 
 ## 12. What it touches, in the order proposed
 
-1. **Settle the open terms above.**
+1. **Settle the remaining open terms above** (decisions 2 to 5).
 2. **The seed and the vocabulary:** the knowledge sentence on the seed's original and cognition pages and in the 101; P1 and P3 in the 101; the seed vocabulary entries (language game, language); the structure page's "concepts are bounded units".
 3. **The bottom row as one set:**
    - *What is a language?* (rework): where language games run.
