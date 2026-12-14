@@ -37,7 +37,7 @@ Developed with [Lee Cronin](/positioning/persons/c/cronin/) and his group, from 
 
 Walker's contribution to assembly theory is the theoretical and philosophical framework built on top of Cronin's chemical apparatus. The [conceptual move](/positioning/subjects/a/assembly-theory/the-conceptual-move/) — relocating complexity from object-properties to object-trajectories — is joint work. The [metaphysical extension](/positioning/subjects/a/assembly-theory/time-as-object/) — time as a material property of objects, the positioning against Newton, Einstein, and thermodynamics, the identity claim that time is memory, information, causation, and selection — is primarily Walker's.
 
-Walker's formulation of the core insight: the information is in the path, not in the initial conditions.
+The core insight, to paraphrase Walker: the information is in the path, not in the initial conditions.
 
 The 2023 Aeon essay "Time is an object" (with Cronin) and her book *Life As No One Knows It* (2024) carry the broadest version of these claims. The unification framing — that assembly theory does for time and matter what Einstein did for space and time — is Walker's, and is the version most contested by both sympathetic and hostile readers.
 
