@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-07-04
+lastmod: 2026-12-15
 title: "The seed and Human Reality"
 description: "The SPLectrum seed and human reality — we experience individually but live collectively, reality community-constituted through shared language."
 ---
@@ -18,7 +18,7 @@ When a community comes into existence, it is an act of creation — and like all
 What a language gives access to depends on what it relates to. A language's reach is the relations it holds — different relations, different reach.
 
 **P2 — Language is the medium through which a subject experiences reality.**<br>
-This is the keystone for human reality. We are at the centre of our experience — a body, sensing, in some language from the start. There is no prelinguistic vantage point; language is the condition we find ourselves in, not one we enter. Experience is the dynamic of retention — it creates memory. Knowledge is information turned into concepts, in whatever language holds them; understanding is the insight gained from it. Reality is the totality of what is retained: the world as it has disclosed itself to you.
+This is the keystone for human reality. We are at the centre of our experience — a body, sensing, in some language from the start. There is no prelinguistic vantage point; language is the condition we find ourselves in, not one we enter. Experience leaves its traces; in us, they are memory. Reality is the totality of what is retained, embedded in language: the world as it has disclosed itself to you. Cognition works what is retained into knowledge and understanding, in whatever language holds them.
 
 **P3 — Language is where subjects share knowledge about reality.**<br>
 It follows from P2 that we never interact directly — nothing transfers from one subject to another. What we experience as conversation is emergent: language bringing the subjects' own realities into convergence within a shared context. But no subject lives in only one such context. We share aspects of our reality into many communities — family, profession, neighbourhood, tradition — each its own language, each its own convergence. As languages converge they evolve, and evolved language deepens the knowledge of what was already retained. Each community that forms is itself a new being — this is P0 iterating at scale: its formation is an act of creation that draws a boundary.
