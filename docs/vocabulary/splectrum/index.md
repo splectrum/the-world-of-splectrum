@@ -95,6 +95,8 @@ SPLectrum's own vocabulary, across the [seed](/seed/), [Reality](/reality/), lan
 
 <span id="outside-voice">**Outside voice**</span> *(positioning)* — The voice of the person and subject pages in [positioning](#positioning). SPLectrum stays out, letting the field speak on its own terms. Contrast: SPLectrum's own voice in the rings, the wider landscape and Reality.
 
+<span id="perimeter">**Perimeter**</span> *(seed, reality)* — The view from the perimeter: where what subjects converge on tends towards [objectivity](#objectivity). There is no view from nowhere, but there is a view from the perimeter.
+
 <span id="positioning">**Positioning**</span> *(positioning)* — Outside work that puts SPLectrum in context. It engages external thought languages (thinkers, frameworks, traditions) on [equal standing](#equal-standing), without imposing SPLectrum's framing.
 
 <span id="privacy">**Privacy**</span> *(reality, core value)* — The experience itself is private: no one can look through another's eyes. On the seed side the same ground is called own experience.

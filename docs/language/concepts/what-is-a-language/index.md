@@ -1,34 +1,34 @@
 ---
 layout: default
-lastmod: 2026-11-29
+lastmod: 2026-12-15
 title: "What is a language?"
-description: "SPLectrum's structural definition of a language: a bounded set of concepts and the relations among them, the dynamic view of what vocabulary shows at rest."
+description: "SPLectrum's reading of a language: a carrier encoding, and the totality of the language games played on it, with vocabulary as the same games at rest."
 ---
 
 [Home](/) > [Language](/language/) > [Concepts](/language/concepts/) > What is a language?
 
 # What is a language?
 
-A language, on SPLectrum's reading, is a bounded set of concepts and the relations among them. Concepts are the units — whatever carries meaning as a distinguishable thing. Relations are the ways those units interact: definitional, derivational, cross-referential, idiomatic, narrowing, borrowing, and others.
+The word does two jobs, and they belong together.
 
-Nothing more is required. Natural language qualifies; so does a mathematical formalism, a programming language, Hegel's terminology, a scientific taxonomy, the terms on a specific web page — provided the relations among the concepts are real.
+**The carrier.** As the medium, a language is a carrier encoding: natural language with its grammar, mathematics with its notation, a programming language with its syntax. The carrier is linear. Only a line can be sent, and whatever is expressed travels on it.
 
-## Language and vocabulary — two views
+**The totality of its games.** Language also points to the totality of the language games played on that carrier. English is its grammar, and it is everything that is said in it.
 
-Language is the dynamic view: concepts in relation, operating, producing. [Vocabulary](/vocabulary/concepts/what-is-a-vocabulary/) is the static view of the same substance: concepts that label the relational they represent. Same substance, complementary cuts. A vocabulary without relations is a word list. Relations without labels have nothing to persist through. The two views need each other, and neither is prior.
+## Language games
 
-The distinction justifies the site's two-area architecture — `/language/` and `/vocabulary/` — without implying that language and vocabulary are separate things. They are two ways of looking at one thing.
+A [language game](/vocabulary/splectrum/#language-game) is the unit of language in motion: an [algorithm](/vocabulary/splectrum/#algorithm) in play. An algorithm contains [concepts](/vocabulary/splectrum/#concept) in relation, and the rules by which they interact. A concept identifies a set of relations. It is a label, not a building block: it is what it is by its place among the others.
 
-## Language games — a kind of language
+The term *language game* is Wittgenstein's; the sense here is SPLectrum's.
 
-Wittgenstein's language game is one instance of this definition: a language embedded in a practice, a form of life. SPLectrum borrows the term and treats it as a specialisation. A language game is a language plus a context of use. Other instances — frozen philosophical terminologies, specialist nomenclatures no one actively "speaks" — are also languages on this definition, without the practice dimension.
+## At rest: vocabulary
 
-The borrowing stays legible: we take *language game* from Wittgenstein, identify the structural kernel, and keep that kernel usable on its own.
+Seen at rest, a language game is a [vocabulary](/vocabulary/concepts/what-is-a-vocabulary/): its concepts made explicit. Language and vocabulary are not two things but two ways of looking at one: in motion and at rest. That is why the site has a Language section and a [Vocabulary](/vocabulary/) section.
 
-## A wider aperture
+## How far it reaches
 
-The definition doesn't require human speakers. Animal signalling, fungal electrical networks along hyphae, the genetic code — each plausibly has concepts and relations in the structural sense. Whether to count them as languages on this definition is a question to sit with rather than a line to draw; the point here is that the structural minimum is modest enough to keep the question live.
+[Being implies language](/seed/original/). Wherever something stands apart from its context and relates to it, there is language: animal signalling, a cell finding its way to food, the genetic code, as much as human speech. The carriers differ widely, and so do the games played on them.
 
 ## Category theory and the universality
 
-If concepts are treated as objects and relations as morphisms, a language can be read as a category. Mappings between languages are functors; refinements across zoom levels are natural transformations. The structure carries across these domains closely enough to make the definition usable across human language, formal systems, specialist terminologies, and whatever else turns out to fit.
+If concepts are treated as objects and relations as morphisms, a language can be read as a category. Mappings between languages are functors; refinements across zoom levels are natural transformations. The structure carries across these domains closely enough to make the reading usable across human language, formal systems, specialist terminologies, and whatever else turns out to fit.
