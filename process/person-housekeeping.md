@@ -23,7 +23,7 @@ Person pages make information available to SPLectrum, so the site is self-contai
 4. **Cold review** of the diffs by the reviewer agent; agreed fixes applied.
 5. **Report** to Jules per round: what changed, what needs his call (content, who earns a page, sources to fetch). Commit on his word. The round's research note is deleted once its work is done, in the round's commit; open items it holds for later rounds go to `scheduled-tasks.md` or the next note first.
 
-The first round (Whitehead) was the pilot. Editing stays in the main conversation; handing it to agents is a decision for Jules.
+The first round (Whitehead) was the pilot. Since 2026-12-15 (Jules's decision), as much of the upkeep as possible runs in the background through agents, each piece in its own worktree and cold reviewed before it reaches Jules; the execution plan is `plan/person-housekeeping/background-plan.md`.
 
 ## Learned from the pilot (Whitehead, 2026-11-25)
 

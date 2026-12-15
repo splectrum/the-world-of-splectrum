@@ -40,6 +40,16 @@ The whole page is outside voice — the subject on its own terms, in full breadt
 
 Reference: [Domain Specific Languages](/docs/positioning/subjects/d/domain-specific-languages.md)
 
+### Growing a subject: skeleton hub (2026-12-15)
+
+For a subject that will grow over time (category theory, the AI doorway):
+
+- **The skeleton first, and fixed.** The hub carries every branch as a headed section from the start, in its final order. Later material fills a section in; it does not reshuffle the page.
+- **Short but complete in breadth.** Each section starts as a few lines in the field's voice: what the branch covers, its main names. No "coming soon", no notes about gaps.
+- **A section earns its own page by weight.** When there is enough beneath it, it moves to a piece page; the hub keeps a two-line summary and the link (hub and pieces).
+- **Leaves may sit outside at first.** A name without a person page links externally until a strand needs the page (a joint decision).
+- **Cross-links by aspect.** A leaf may sit under several branches, each saying what that branch brings to it.
+
 ## Index pages
 
 Both persons and subjects have an A–Z index page.
