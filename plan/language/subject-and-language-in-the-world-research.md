@@ -131,30 +131,27 @@ The language in the world:
 
 | Carries now | Missing for the piece |
 |---|---|
-| 5.6 (Ogden, "mean"), 7, 4.0031, 4.111, 4.112, 6.53, the preface "finally solved" line | The solipsism remarks 5.62–5.641 (incl. 5.632 and the eye of 5.633); 6.54 (the ladder); the preface line on the limit; 4.121 |
-| The private language argument in one paragraph, keyed to §202: "A language understandable to only a single individual is impossible" | §243's definition and its in-principle scope; §258; §293; the SEP's "potentially social" against "essentially social"; Kripke's reading and its critics (a contested question about the corpus, so in scope for a person page) |
+| 5.6 (Ogden, "mean"), 7, 4.0031, 4.111, 4.112, 6.53, the preface "finally solved" line | The solipsism remarks 5.62–5.641 (incl. 5.632 and the eye of 5.633); the preface line on the limit; 4.121 |
+| The private language argument from §243, with §258, the in-principle scope and Kripke's reading with its critics | §293; the SEP's "potentially social" against "essentially social" |
 | §§199, 202, 217, 241–242 | — |
 | — | Schopenhauer's influence (one clause); the 5.62 translation point (one clause) |
-
-The page's sentence "understandable to only a single individual" is loose: it does not say whether "only" means in fact or in principle, and the mainstream reading says in principle [C, S9]. Tightening it is the backing page's gap to close.
 
 **The cast pages, briefly:**
 
 - **Schopenhauer.** Carries *Vorstellung* and names Wittgenstein among those he influenced (one word). Missing: the *WWR* §1 opening line.
 - **Heidegger, von Uexküll, von Foerster, Rovelli, Polanyi, Vygotsky.** They back what the piece would need.
 - **Maturana.** Backed. It could add "The observer is a human being, that is, a living system".
-- **Merleau-Ponty.** No material on language. Missing: the speech chapter (speaking and spoken word) and the "no inner man" preface line. The page's "Where Merleau-Ponty stops" section says "the social and the linguistic remain underdeveloped". That sits badly with the speech chapter and *Signs*, so review it when the backing is added.
+- **Merleau-Ponty.** Missing: the "no inner man" preface line.
 - **Saussure.** Carries *langue/parole*. Missing: *parole* as the source of change in *langue* (now [C]). The page's "Where Saussure stops" section says the system "has nothing to say about how the system evolves", and that the living act of speech is set aside. The CLG states the reverse (Intro ch. IV; Part III ch. V) [C, S14], so this sentence needs review before the piece cites Saussure on change.
 - **Quine.** Missing: Neurath's boat (the epigraph and §1, now [C]).
-- **Peirce.** Done 2026-12-05: the 1878 sentence is on the page.
 
 ## Placement options (proposals only)
 
 1. **The Wittgenstein page first.**
-   - Add a short paragraph on the self and the limits to *The early philosophy*: 5.6–5.641 with 5.632 and 5.633, 6.54, the preface line on the limit, and 4.121. Add one clause noting that "which only I understand" is Ogden's 1922 rendering, which Wittgenstein corrected to "the only language that I understand" (Anscombe, after Lewy). Add Schopenhauer in a clause (SEP).
-   - Rewrite the private language paragraph around §243, §258 and §293, with the in-principle scope, and with Kripke and the community view alongside their critics.
+   - Add a short paragraph on the self and the limits to *The early philosophy*: 5.6–5.641 with 5.632 and 5.633, the preface line on the limit, and 4.121. Add one clause noting that "which only I understand" is Ogden's 1922 rendering, which Wittgenstein corrected to "the only language that I understand" (Anscombe, after Lewy). Add Schopenhauer in a clause (SEP).
+   - Add §293 and the community view to the private language paragraph.
 2. **Schopenhauer:** the §1 opening line, with the *Vorstellung* word test.
-3. **Merleau-Ponty:** a key-concept entry on expression and speech (speaking and spoken word), plus the "no inner man" line. Review the "stops" section.
+3. **Merleau-Ponty:** the "no inner man" line.
 4. **Saussure:** *parole* changing *langue*, with the two CLG passages. Review the "stops" section.
 5. **Quine:** Neurath's boat, the epigraph and §1, and the boat–ladder sentence.
 6. **Maturana:** optionally, the "living system" line.

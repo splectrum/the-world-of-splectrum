@@ -187,19 +187,7 @@ Shape of the finding: Chinese chose *Heaven's unfolding*, Japanese *advance-tran
 
 ## 7. Placement proposal (options, not decisions)
 
-1. **Nowhere for the traditions themselves; one place for the word.** The evolution doorway is a doorway on the *word*; none of the traditions used the word, and the sort mostly does not fit them. The defensible minimum is to place nothing about them and to carry only the word's travels (section 5), which is squarely about the word.
-
-2. **The word's travels on the translation-theory bundle.** [The words or the sense](/positioning/subjects/t/translation-theory/the-words-or-the-sense/) already has Yan Fu's three difficulties, stated in the preface of the very book that coined 天演. A paragraph there on *tianyan* versus *jinhua* (Wang Guowei 1905), with *tekâmül* as a second case of a translator's root choice, would be well sourced (Li Dongmu, Kolland). Alternatively [The foreign and the home](/positioning/subjects/t/translation-theory/the-foreign-and-the-home/), since *tekâmül* is a domestication its users then denied. A link from the evolution doorway's see-also already exists (Translation theory).
-
-3. **The word's travels on the evolution page [The word](/positioning/subjects/e/evolution/the-word/).** A closing section, "The word abroad", of 200–300 words: the receiving languages chose the arrow (Heaven's unfolding, advance-transform, perfecting, ascent), with Ōhara's *shinka/shinpo* warning as the mirror of the Western progress argument. This keeps the doorway self-contained on its own subject.
-
-4. **Recurrence material on [Progress and direction](/positioning/subjects/e/evolution/progress-and-direction/).** Its "contrary: recurrence" section currently has Hutton, Lyell and Gould. One paragraph could add that recurrence is the more widely attested shape outside the Western line (yugas/kalpas, Aggañña, Zhang Zai, the Nahua suns), with Aggañña or the yuga decline as the case of an arrow pointing *down* inside the cycle. Guard: keep it short and descriptive; the page is about the arrow's inheritance, not a world survey.
-
-5. **Aurobindo on [Evolution in metaphysics](/positioning/subjects/e/evolution/metaphysics/).** A short entry beside Bergson and Teilhard: involution and evolution, Matter–Life–Mind–Supermind. He uses the word, so the word test is satisfied. Check *The Life Divine* directly before writing.
-
-6. **A new line page, "Anticipations" or "Read back into older texts".** One page on the reception pattern: Draper's "Mohammedan theory of evolution", avataric evolutionism (Blavatsky, Keshub, Monier-Williams), Hu Shi's Zhuangzi, al-Jāḥiẓ via Bayrakdar, each with the textual correction (*maskh*, the Yuyan ring, Legge's parenthesis, avatāra as descent, Ibn Khaldūn's prophecy context). It is strong material and well sourced, but it is a page *about* priority claims and risks reading as adjudication; the site's register would need it to describe the readings and the texts side by side and let the texts' own terms stand. Weigh against option 1.
-
-7. **The scala naturae as a gap in the doorway.** Independently of the non-Western material, the doorway may want to name the ladder (Aristotle, the great chain, the Ikhwān and Ibn Khaldūn) as the thing that most often gets mistaken for evolution's arrow. This is a question for the doorway's own design rather than for this round.
+- **The scala naturae as a gap in the doorway.** Independently of the non-Western material, the doorway may want to name the ladder (Aristotle, the great chain, the Ikhwān and Ibn Khaldūn) as the thing that most often gets mistaken for evolution's arrow. This is a question for the doorway's own design rather than for this round.
 
 Discard list (do not place): Griaule's Dogon cosmology; Sāṃkhya, the Zhuangzi, al-Jāḥiẓ, Ibn Khaldūn, Rūmī, the Daśāvatāra or the Kumulipo as "evolution" in their own terms; any "first" or "before Darwin" framing.
 

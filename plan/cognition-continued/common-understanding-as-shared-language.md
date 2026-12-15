@@ -41,7 +41,3 @@ Two consequences, both worth holding:
 - **Reality side.** Epistemology holds the convergence account. Aesthetics is where expression lives — the working of shared tools into what one has to say — so the mapping-to-language step is aesthetics' territory as much as epistemology's.
 - **Language register.** If the shared language is a game, the register question is which game a given surface is speaking in, and that is already the site's own discipline applied to its subject matter.
 - **RQM and physics.** The decoherence rhyme is the reason the framing arrived: what crosses is what survives coupling with independent others, and redundant uptake across genuinely different languages is stronger than agreement within one. **Held as candidate, not settled** — decoherence is recorded in `scheduled-tasks.md` as a candidate *mechanism* under belonging, to be researched and discussed when that subject is taken up, and the two guards stand (relational/RQM reading only, the many-worlds gloss smuggling back a universal wavefunction; and is-like at full force). The understanding-not-agreement point does not depend on the physics at all, and should not be made to.
-
-## Not for the Putnam post
-
-The 10-08 post is positioning — a portrait of the man and his changes. The position's answer to his regress stays off it: wrong register, and the reference pages do not carry it yet.

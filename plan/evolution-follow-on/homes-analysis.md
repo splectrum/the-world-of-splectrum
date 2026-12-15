@@ -248,16 +248,6 @@ Vantage is a cut of its own, not a restatement of the hub's senses.
 - Assembly theory's landing says nothing on direction and holds its contingency claim on a sub-page.
 - Most homes are silent on what is carried between instances (between civilisations, between stars before galactic chemistry).
 
-## Implications for the proposal
-
-- **Restructure question 2.** Make it "What changes and what does it carry, read from where?" Direction and the carried past are both read from the entity that changes, with the vantage recorded each time.
-- **Direction gets no question of its own.** It is reported under question 2, always with its vantage: as an outcome read along a course or lineage, or as a claim read from the whole, a rule or compared instances. Findings 3 and 10 carry this.
-- **Use the fields' own vantage vocabulary (finding 2),** so that the vantage distinction stays field-owned and plain.
-- **Locate contingency with its constraints in each home (findings 5 and 6).** This replaces the earlier law-and-history cut.
-- **Lead question 2's carrying material with accumulation (finding 7),** with copying as one case among others.
-- **Unit disputes become content under question 2 (finding 4).**
-- **Edges.** Evolutionary computation (rule-built, with contingency located in design), metaphysics (the whole as unit) and the thin traction answers of the law-given and accumulating homes (finding 8).
-
 ## Fidelity notes
 
 - **Boas.** "each culture had to be understood through its own" is the page's wording about Boas, not a quotation from him.

@@ -258,10 +258,7 @@ Sridhar Mahadevan, "A Rose by Any Other Name Would Smell as Sweet: Categorical H
 
 ## 7. Open questions
 
-1. Closed in the verification round (section 2): the 2021 paper does not use "free"; it names non-representable copresheaves once, as new points.
-2. Closed (sections 2 and 5): the gender-neutral pronoun is a suggested application, not a construction.
 3. Half closed (section 1.2): the types paper derives a Lambek-type calculus from an abstract product and measurement. Still open: whether anyone has fed it text statistics, and what the 44 pages prove in detail (only the abstract, the introduction and word searches were read).
-4. Closed (section 1.7): only the proposal, with a proof sketch.
 5. In categorical deep learning, what do the arrows between parametric maps mean in practice, and has anyone used them to compare two trained models?
 6. Can description length be defined for a nucleus or a concept lattice, so that "a new concept set wins" becomes a comparison of two numbers? Is magnitude a candidate? Nothing found.
 7. Is there any work where each speaker or model has its own category and the comparison between them is the object of study? Indra is the only lead.

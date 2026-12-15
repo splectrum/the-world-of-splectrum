@@ -9,7 +9,7 @@
 - Decoherence alone does not settle the measurement problem: the SEP (Bacciagaluppi), Schlosshauer, Adler and Di Biagio–Rovelli all say so. Zurek is the exception: in 2009 he called the measurement problem "largely settled". That disagreement is a headline for any page that carries decoherence.
 - Jules remembered the Ollivier–Poulin–Zurek title correctly: "Objective Properties from Subjective Quantum States: Environment as a Witness", PRL 93, 220401 (2004). Schlosshauer's bibliography adds "Emergence of" to the title, which is wrong.
 - On Nagel: the literature does connect quantum Darwinism's objectivity to philosophical accounts of objectivity and intersubjectivity. Only one source I opened names Nagel: Healey (2013), who quotes *The View from Nowhere* for a criterion of objectivity and argues that quantum Darwinism, taken alone, gives "groupthink", not intersubjective verification. No source I opened links quantum Darwinism to Nagel's view from nowhere as such.
-- Placement: a decoherence subject page under D. Whether Zurek earns a person page is Jules's call; the case is given both ways, together with Zeh's, since the two founded the field together. Draft text is given for the arrow-to-historicity ring, with two rule problems in that page flagged.
+- Placement: a decoherence subject page under D. Whether Zurek earns a person page is Jules's call; the case is given both ways, together with Zeh's, since the two founded the field together.
 
 ---
 
@@ -131,7 +131,7 @@ This section bears most directly on the position.
 
 | Page | What it says | Checked |
 |---|---|---|
-| `subjects/e/evolution/time-evolution.md` l. 26 | decoherence "developed by H. Dieter Zeh and Wojciech Zurek, the spreading of correlations into an environment that makes quantum superpositions effectively irreversible" | Attribution right [C, S1, S2]. Wording: it is the entanglement, the loss of interference, that is effectively irreversible (S2 p. 3), not "superpositions". Proposed fix: "…that makes the loss of quantum interference effectively irreversible". |
+| `subjects/e/evolution/time-evolution.md` l. 26 | decoherence "developed by H. Dieter Zeh and Wojciech Zurek, the spreading of correlations into an environment that makes quantum superpositions effectively irreversible" | Attribution right [C, S1, S2]. Wording: it is the entanglement, the loss of interference, that is effectively irreversible (S2 p. 3), not "superpositions". |
 | `subjects/t/thermodynamics/the-quantum-regime.md` l. 30 | einselection "in Zurek's account, is an open-system story about which basis survives environmental monitoring" | Consistent with S5 p. 1 [C]. The einselection–ETH bridge "a research programme" is not checked [U]. |
 | `subjects/r/relational-quantum-mechanics.md` l. 36 | stable facts; "Stability is a matter of degree"; Wikipedia link for decoherence | Consistent with S8 p. 6 [C]. The link could point to a decoherence subject once one exists. |
 | `persons/e/everett.md` l. 55 | preferred basis, decoherence, "debated" | Consistent [C, S1 §3.1, S2 §7.1]; Kastner is the named presser if one is wanted [C, S13]. |
@@ -183,12 +183,12 @@ The literature does make this connection. One checked source brings in Nagel by 
   The Nagel link belongs only as Healey's, in his words.
 - **Links down from it:** Everett, Bohm, de Broglie, von Neumann, Heisenberg, Bohr, Schrödinger (the cat; entanglement as "the characteristic trait"), Albert, van Fraassen (modal), Rovelli and the RQM subject, Gell-Mann (decoherent histories), John Archibald Wheeler ("It from bit"; co-editor), and Penrose (Hameroff–Penrose, as the SEP's example of a speculative macroscopic quantum effect). Everything else stays external.
 - **Relation to the existing pages.**
-  - Time-evolution l. 26 keeps its sentence, with the wording fix, and links "decoherence" to the subject. Its "Irreversible evolution" section (open quantum systems) is the other natural link point.
+  - Time-evolution l. 26 keeps its sentence and links "decoherence" to the subject. Its "Irreversible evolution" section (open quantum systems) is the other natural link point.
   - The quantum-regime page keeps its einselection–ETH paragraph; the open/closed contrast is its own territory, and it links the subject at "decoherence".
   - The RQM subject, Everett and Bohm switch their decoherence mentions to the internal link.
   - The decoherence page links sideways to time-evolution and the quantum-regime page.
   - Neither existing page should carry the whole story; both are pieces of other bundles.
-- **Backing order.** The ring text below states facts about decoherence and quantum Darwinism that no site page holds yet. The subject page (or at least an expanded time-evolution paragraph) has to come first.
+- **Backing order.** The ring (From Arrow to Historicity) states facts about decoherence and quantum Darwinism that no site page holds yet. The subject page (or at least an expanded time-evolution paragraph) has to come first.
 
 ### Does Zurek earn a person page? (Jules's call)
 
@@ -208,45 +208,10 @@ The literature does make this connection. One checked source brings in Nagel by 
 - Both Zeh and Zurek stay as external markers on the decoherence subject, with Wikipedia links, until the ring rework shows how much weight records and quantum Darwinism carry.
 - If quantum Darwinism becomes the hinge of the record step, Zurek alone is the principal of that piece. That is a case for Zurek without Zeh which does not rest on decoherence.
 
-### From Arrow to Historicity: proposed text
-
-Two rule problems in the page as it stands; both are for Jules.
-- The piece has no opening in SPLectrum's voice. Under the ring format, the position is stated once in the opening, and after that the field is the grammatical subject. So the SPLectrum reading of the open question belongs in the opening, not in "The open question".
-- "Husserl's analysis suggests a threshold: without retention, there is no experience" (l. 50) rests on wording the site's own consistency work has flagged as SPLectrum's, not Husserl's (the Husserl page's "Without retention, there is interaction but no experience"). It needs checking against Husserl before the ring builds on it [U].
-
-**(a) Decoherence step in "From irreversibility to traces".** This would be a new paragraph after the Reichenbach/Albert paragraph and before Rovelli. The alternative is to open the section with it, as the lowest step.
-
-> Beneath the classical trace sits a quantum one. In the decoherence programme founded by H. Dieter Zeh (1970) and developed by Wojciech Zurek from 1981, a system that interacts with its environment becomes entangled with it, and interference between its preferred "pointer" states is suppressed — mostly localised states, since interactions depend on distance. The evolution stays unitary throughout; what makes it one-way is the number of environmental degrees of freedom, so that the entanglement, in Maximilian Schlosshauer's words, is "irreversible for all practical purposes; indeed, this effective irreversibility is a hallmark of decoherence." Zeh set the "virtual decoherence" a microscopic environment can undo, as in quantum-eraser experiments, against the "real" decoherence of the macroscopic world, "characterized by its unavoidability and irreversibility in practice", and tied its arrow, like Boltzmann's, to the absence of special initial correlations. Zurek's quantum Darwinism adds the step from decoherence to record: the environment keeps many copies of the pointer states, so that "many observers can find out the state of S independently, and without perturbing it."
-
-Backing: S1 §1.1; S2 p. 3; S4 pp. 10, 23; S5 pp. 1–2. Every quote above is [C]. Links go to the decoherence subject (when built) and to Boltzmann.
-
-**(b) The reading of the open question.** Two options.
-
-*Option 1 (rule-conforming).* The reading goes into a new opening paragraph, in SPLectrum's own voice, as a reading rather than a claim:
-
-> SPLectrum reads historicity as an anchor with a gradient above it. The world we live in is anchored in irreversibility: processes that leave no trace and can undo themselves turn up only at its fringes, as a limit, and experience and shared tools sit where decoherence has already made records last. Above that line retention comes in degrees — a record held in an environment, a lasting physical or chemical change in a stone, retention an organism actively maintains — and where no active process can be seen taking up what is retained, the retention reads as static. The basic laws stay reversible throughout; the irreversibility is effective. The literature below connects the thermodynamic arrow of time to that phenomenon — the capacity of systems to retain traces, accumulate structure, and become historical.
-
-"The open question" then stays in the field's voice, arranged as a slope, with the threshold voices kept as theirs:
-
-> Where retention begins — at a threshold or along a gradient — is not settled in any of the disciplines involved. The physics lays out a slope. At its foot, decoherence separates what can be undone from what, in practice, cannot (Zeh), and a redundant record is a step beyond decoherence itself: a noisy environment can decohere a system while carrying almost no record of it (Korbicz), and records can be overwritten as the universe's memory fills (Zurek). Reichenbach's branch systems hold their imprint passively; Schrödinger's and Prigogine's systems maintain theirs at a cost. Phenomenology marks a threshold instead, where retention becomes the temporal thickness of experience (Husserl). Whether the threshold is a step on the same slope or a boundary of another kind is the question the disciplines leave open.
-
-*Option 2.* The reading goes as a closing paragraph of "The open question", with SPLectrum as subject. That breaks the "stated once in the opening" rule and the field-as-subject test, and is listed only so the choice is visible.
-
-Register notes:
-- "reads as", "anchor" and "gradient" are the position's own words, used once and in the opening only.
-- No "the seed" without "SPLectrum".
-- The field-voice section carries no grading.
-- The counter-cases that mark the limits of the likeness are in the field's material: shielded SQUIDs, quantum biology and quantum erasure, all at the fringes [C, S1 §1.1, §4.1; S4 p. 23]. The subject page should hold them, not the ring.
-- l. 50, "those conditions are not universally met", reads consistently with an anchor that rests on special initial conditions. Whether it stays is Jules's call.
-- Retention in a stone: the position's "physical or chemical change in a stone" matches the ring's existing fossil and crater examples (Reichenbach's branch systems). The 101 page's "a stone in the sun" is SPLectrum's own and is not backed by anything in this note.
-
-**(c) Seed historicity.** No text is proposed. The seed page starts from the principles and points down to the ring. Its sentence "Without retention, there is interaction but no experience" is the same wording flagged above, and its fate follows the Husserl check.
-
 ---
 
 ## Open checks
 
-- Husserl: whether anything in *On the Phenomenology of the Consciousness of Internal Time* backs "without retention, no experience" or a threshold reading [U]. This gates the ring's open-question paragraph.
 - The page of the Nagel sentence Healey quotes, in *The View from Nowhere* (1986). The site's Nagel page quotes the same words; its own source should give the page.
 - Prigogine: the ring's "the further from equilibrium, the more structured the retention" is a ring paraphrase, not checked [U].
 - Zurek: birthplace, Los Alamos Medal and NAS membership [U, Wikipedia only]; the "quantum discord" coinage [U]; the Maxwell's-demon and algorithmic-entropy work [U].
@@ -255,7 +220,6 @@ Register notes:
 
 ## Blocked sources (for Jules)
 
-- Mason 2025: was blocked by Springer; opened 2026-11-29 from a PDF supplied by Jules (see §4).
 - Los Alamos `public.lanl.gov/whz/` redirects. An archived copy was used (S17), so nothing is lost.
 - Not opened, journal versions behind APS/Nature; arXiv versions were used, so page numbers are the preprints'. If journal pagination is wanted on a page:
   - https://doi.org/10.1103/RevModPhys.75.715

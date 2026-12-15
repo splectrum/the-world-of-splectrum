@@ -2,14 +2,13 @@
 title: Nagel on objectivity, research round
 type: research-note
 status: groundwork
-destinations: Nagel person page first, then the post
 ---
 
 # Nagel on objectivity: research round (2026-11-19)
 
 *Working note, not a site page. Nothing here is a decision.*
 
-**Context, in place.** A post is planned: SPLectrum joins Thomas Nagel on the subjective (irreducible, first-person) but has questions about his objective. Nagel's objectivity is detachment by an individual; SPLectrum's is converged, shared subjectivity ("reachable objectivity"). The claims below were stated from memory in discussion. This round checks them at source. The checked material goes onto the Nagel person page first, then into the post.
+**Context, in place.** A post is planned: SPLectrum joins Thomas Nagel on the subjective (irreducible, first-person) but has questions about his objective. Nagel's objectivity is detachment by an individual; SPLectrum's is converged, shared subjectivity ("reachable objectivity"). The claims below were stated from memory in discussion. This round checks them at source.
 
 **Marks.** [C, S#] = checked against source S#, opened, quoted as found (OCR slips silently corrected, nothing else). [C, as quoted in S#] = verbatim, but second-hand: the primary was not opened. [U] = unverified. "Reading [C]" = Claude's interpretation, not Nagel's words. Verdicts: CONFIRMED / CORRECTED / UNVERIFIED. Sources (S1…) are listed at the end.
 
@@ -115,15 +114,13 @@ destinations: Nagel person page first, then the post
 
 - VfN exact wording and pages: Introduction (pp. 3–5); ch. IV p. 63 (the "converge… intersubjectivity" sentence: "persons" or "people"?); whether the book keeps "unreachable ideal" or similar wording; pp. 90–91 realism.
 - "Subjective and Objective" (*Mortal Questions*, 1979): the page of the intersubjective-agreement passage, checked in the book itself rather than via Fuchs.
-- Wired interview date.
 - The bibliographic data for S2 and S6 come from the scanned OUP editions' own title pages (OUP 1997; OUP 2012). Page numbers come from the running heads of those scans.
 
 ## Sources for the author to fetch
 
 1. *The View from Nowhere* (OUP 1986), archive.org lending copy (login and borrow): https://archive.org/details/viewfromnowhere00nage. Settles the Introduction pages (3–5), the ch. IV wording at p. 63 (intersubjectivity/convergence), the realism passage at pp. 90–91, and whether "unreachable" or "limit" language appears in the book.
 2. *Mortal Questions* (CUP 1979), archive.org lending copy: https://archive.org/details/mortalquestions00nage. Ch. 14, "Subjective and Objective", pp. 196–213: settles the verbatim text and page of "the transition to a more objective viewpoint is not accomplished merely through intersubjective agreement… unreachable ideal".
-3. Wired, Steven Levy, "'Just Ridiculous': A Famed Philosopher Takes on AI Consciousness": https://www.wired.com/story/just-ridiculous-a-famed-philosopher-takes-on-ai-consciousness/. Settles the publication date.
-4. Optional: Clark 2009 full text, https://doi.org/10.1093/mind/fzp110 (paywalled). Only needed if a page quotes beyond the abstract.
+3. Optional: Clark 2009 full text, https://doi.org/10.1093/mind/fzp110 (paywalled). Only needed if a page quotes beyond the abstract.
 
 ## Sources
 
@@ -149,23 +146,6 @@ destinations: Nagel person page first, then the post
 - S21. 3:AM interview with Andy Clark, "Poise is everything": https://3-16am.co.uk/articles/poise-is-everything-surfing-uncertainty
 
 ---
-
-## Placement proposal (options, not decisions)
-
-**Solid enough for the Nagel person page (flows down first):**
-- Objectivity as a method in degrees: step back, include the old view, repeat; "concentric spheres"; limits built in ("Realism… supports them only up to a point"). VfN Introduction, quotable now; pin pages when the book is fetched.
-- The objective self as a capacity in every person, developed "to different degrees in different persons and at different stages of life and civilization" (1983; Tanner 1979). Cite the 1983 essay until the VfN p. 63 wording is checked.
-- His own account of intersubjectivity: "a close connection between objectivity and intersubjectivity", but objectivity is "not accomplished merely through intersubjective agreement"; consensus "arises from the convergence among different individuals, all reasoning to get at the truth" (*The Last Word*, p. 31). This makes the page's "view from nowhere" paragraph more accurate than it is now.
-- *The Last Word*: what the title means (Preface p. vii; p. 34); reason's authority "not merely personal, or societal, but universal"; the "cannot get outside of" argument; Rorty named and answered (pp. 28–30); the closing "individually and collectively, as submitting to the order of reasons rather than creating it."
-- Bat paper: objectivity as less dependence on "individual or species-specific points of view"; the point of view is "a type", not privacy; the closing proposal of an "objective phenomenology".
-- *Mind and Cosmos*: reason as "a collective cultural process" in our species, yet correct "even independent of the community of thinkers to which he belongs".
-- Dated fact: named 2026 laureate of the Berggruen Prize for Philosophy & Culture (announced 17 Nov 2026; ceremony spring 2027). Add the Wired interview with its date once fetched.
-
-**What the post can lean on (once the page carries it):**
-- The join on the subjective: bat paper pp. 441–445, 449.
-- The fork, stated fairly: Nagel *does* give convergence a place, as effect and evidence, explained by reasoning toward a truth independent of all of us. SPLectrum reverses the direction of explanation. That is a sharper and fairer contrast than "Nagel leaves sharing out", which the texts do not support.
-- His own replies to the post's questions (p. 35 "someone would still have to think them"; p. 34 solipsism and "my language"; the bat footnote on "conceptual relativism"; "one thought too many"). In a descriptive register, the post shows his answer before redescribing it.
-- "Reachable objectivity" against his degrees: he already concedes the view from nowhere is never reached (1979, "unreachable ideal") and that objectivity "is developed to different degrees". The open question between them is the ground (*The Last Word*), not reachability.
 
 ## Discard list
 

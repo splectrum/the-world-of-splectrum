@@ -89,10 +89,9 @@ The language in the world (private, shared, fed back):
   - It must keep apart from the Metaphysics piece, which covers "the subject's seat" and "no privileged outside". This piece asks whether the one building the account, and the language they build with, belong to what is described.
 - **[C]** The post is looser and in the author's voice. It is where the struggle can be told: the quote card, the third way, language brewing.
 - **[C]** Order of work:
-  1. Research round: Tractatus quotes at source, the §243 reading, and the cast.
-  2. Backing flows down: 5.62–5.64, 5.632 and 6.54 onto the Wittgenstein page, and the other thinkers' pages as needed.
-  3. The piece.
-  4. The post.
+  1. Backing flows down: 5.62–5.64, 5.632 and 6.54 onto the Wittgenstein page, and the other thinkers' pages as needed.
+  2. The piece.
+  3. The post.
 - **Open:**
   - Person pages for Neurath, Humboldt and Davidson (a collaborative decision).
   - The piece's title.

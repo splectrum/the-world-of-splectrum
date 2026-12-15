@@ -2,7 +2,6 @@
 title: Subjectivity person-page closers, research round
 type: research-note
 status: groundwork
-destinations: closers on the Stein, Zahavi, Henry and Merleau-Ponty person pages; one clause on the Phenomenology subject page; corrections to the Husserl closer
 ---
 
 # Subjectivity closers: research round (2026-11-21)
@@ -13,7 +12,7 @@ destinations: closers on the Stein, Zahavi, Henry and Merleau-Ponty person pages
 
 **Marks.** [C, S#] = checked against source S#, opened this round, quoted as found (OCR slips and long-s silently normalised, nothing else). [C, as quoted in S#] = verbatim but second-hand: the primary was not opened. [U] = unverified. "Reading" = Claude's interpretation. Verdicts: CONFIRMED / CORRECTED / UNVERIFIED. German renderings marked "my rendering" are Claude's, from the original opened at source.
 
-**Site check.** Person pages exist for Stein, Zahavi, Henry (all three new, uncommitted), Merleau-Ponty, Husserl, Habermas, Sartre, Searle, Luckmann, Berger. No page for Schutz; he is named on the Phenomenology subject, the social-construction subject and the Luckmann page, which link out to the SEP. Margaret Gilbert is named on the social-construction subject. No page for Szanto, Schmid, Metzinger, Albahari, Schechtman or Janicaud. No same-surname collisions found.
+**Site check.** Person pages exist for Stein, Zahavi, Henry, Merleau-Ponty, Husserl, Habermas, Sartre, Searle, Luckmann, Berger. No page for Schutz; he is named on the Phenomenology subject, the social-construction subject and the Luckmann page, which link out to the SEP. Margaret Gilbert is named on the social-construction subject. No page for Szanto, Schmid, Metzinger, Albahari, Schechtman or Janicaud. No same-surname collisions found.
 
 ---
 
@@ -170,40 +169,7 @@ destinations: closers on the Stein, Zahavi, Henry and Merleau-Ponty person pages
 
 ## Placement proposal (options, not decisions)
 
-All closers are sketches in the neutral person-page register, with no SPLectrum vocabulary. Jules decides.
-
-**Stein.** Option A, her own tension:
-
-> Stein's account of community reaches far past the face-to-face: communal experience can span generations, a people shares a common world of tales and works, and the state rests on its own sovereignty rather than on any community. What she holds fixed throughout is that the constituting consciousness stays individual. Communal experiences have their origin "in the individual I's" that belong to the community, and "a community subject as analogue of the pure I does not exist". After her conversion she came to criticise Husserl's transcendental philosophy for seeking objectivity from within subjectivity, and her later ontology starts from being instead.
-
-Option B adds a named presser once one is checked (open check). The body first needs a key concept on *Beiträge* and *Staat*, under the backing rule, and dated key works: 1922; 1925; 1950 (written from 1935); 1950 (written 1941–42, unfinished).
-
-**Zahavi.**
-
-> Zahavi grounds every "we", up to communities whose members never meet, in the face-to-face sharing of the I–you relation. Hans Bernhard Schmid denies that the we is founded on an experience of the other at all; communitarians and social constructivists put the community first, which Zahavi rejects. On the self, no-self critics (Metzinger, Albahari) hold that for-me-ness is real but is no self, and relational critics (Higgins) find the minimal self too thin to be the first layer.
-
-Fix in the body: "shame, an emotion that exists only under another's gaze" becomes, for example, "shame, which he holds can be felt alone but carries an irreducible reference to others".
-
-**Henry.**
-
-> Zahavi presses the point from inside phenomenology: Henry never shows how a self-presence so complete can be directed at anything other than itself, recognise other subjects or have a bodily outside. Henry's political writing meets the same edge from the other side: politics can only be a mediation for invisible life, and his commentators name the tension between life as ipseity and public affairs an aporia. Janicaud's "theological turn" charge targets the method itself, for going beyond what appears.
-
-Biography fixes: Lycée Henri-IV, not ENS; thesis under Wahl and Hyppolite, with a five-member jury; the "Kant" code name only from a secondary source.
-
-**Merleau-Ponty.**
-
-> Merleau-Ponty carried the common ground beyond the encounter: institution as the founding of a field of meaning that opens a history, history as a third order of relations inscribed in institutions, and politics in *Humanism and Terror* and *Adventures of the Dialectic*. The ontology meant to hold all this, the flesh, was left as an unfinished manuscript at his death in 1961, and his account of institution survives mainly in course notes.
-
-The body needs the institution and politics backing first.
-
-**Phenomenology subject page.** The proposed clause, "from outside, Schutz and Habermas press that a start from consciousness cannot reach the social", is not accurate as worded. Two options:
-
-- Option A: "From within, Schutz argued that the other cannot be constituted in the transcendental sphere and that intersubjectivity is a given of the everyday life-world; from outside, Habermas charged phenomenology with solipsism and moved the foundation of intersubjectivity to language."
-- Option B: add after A, "Zahavi answers that the charge misreads Husserl."
-
-Backing: no Schutz page exists. An SEP external link is the existing pattern (social-construction subject, Luckmann page). The Habermas page does not yet carry the solipsism charge or "language as foundation", so that line would flow down first, or be sourced on the subject page only.
-
-**Husserl page.** The Sartre quotation needs swapping or re-attributing (§6). Zahavi's reading can now carry its page source (2003, p. 109).
+**Husserl page.** Zahavi's reading can now carry its page source (2003, p. 109).
 
 ## Discard list
 

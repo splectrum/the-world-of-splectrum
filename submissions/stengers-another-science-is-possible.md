@@ -225,7 +225,6 @@ These are shared tools and practices, not oversight.
 Where these are expressed, if they are, is open and Jules's call: the seed side, the rings, a pillar, or a post.
 
 Reference-library side effects, separate and minor:
-- The Stengers page's one-line summary of the book misplaces fast science (section 5). It can be corrected in her housekeeping round.
 - Her vocabulary shift between books (capture as the good case in *Cosmopolitics I*, the failure here) matters if a page cites both.
 
 ## 7. Open

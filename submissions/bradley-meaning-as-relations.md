@@ -75,4 +75,4 @@ Capture, 2026-12-12, from a discussion the same day; split 2026-12-13 into three
 
 ## 5. Where it could go
 
-[S] Jules's call. Candidates: material for the *What is a language?* rework; a line or a short section on the category-theory tools page for Bradley's line, after a research round; a person page or a portrait post for Bradley (section 2, open). A researcher round would check the [U] items above, read the AMS Notices article (another route than the refused URL), the magnitude paper and the 2025 categorical-homotopy paper, and look at Gastaldi. (2026-12-13: the magnitude paper and the 2025 paper have since been opened; see the marks above. The Notices article has not.)
+[S] Jules's call. Candidates: material for the *What is a language?* rework; a line or a short section on the category-theory tools page for Bradley's line, after a research round; a person page or a portrait post for Bradley (section 2, open). A researcher round would check the [U] items above.

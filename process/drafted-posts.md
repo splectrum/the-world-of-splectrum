@@ -8,4 +8,5 @@ Once a blog post is drafted, what happens to it is Jules's call: whether it is w
 - When listing what is left to do, or deciding what comes next, leave drafted posts out. Don't count them as open work or propose them as the next step.
 - Don't suggest dates for posts or point out gaps in the blog schedule.
 - Posts parked on 2030 dates count as drafted.
+- Once a post is drafted, its supporting files (research notes, groundwork captures written for that post) can be deleted; git keeps them. Material in them that serves other open work moves to that work's file first.
 - Touch a post, its tweet or its description only when Jules asks.

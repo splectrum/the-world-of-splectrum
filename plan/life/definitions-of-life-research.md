@@ -445,8 +445,6 @@ Plain reading of the table: the stretches are not uniform. Haeckel and Walker me
 
 ## 9. Placement options (options, not decisions)
 
-- **Doorway:** a "definitions of life" branch sorted by the field's own headings (Mariscal's rows), with the word-check results visible through the page: who defines life, who defines organism or autopoietic system. The field does use the word "life", but several canonical names define something else.
-- **Blog post:** the collection itself, built on the contrasts in §10 and Haeckel's crystals.
 - **A separate page for the stretches:** §7's table, as the boundary-cases branch.
 - **Backing:** new material flows down first. Existing person pages that could carry their definitions: Aristotle, Kant, Lamarck, Spencer, Schrödinger, Haldane, Mayr, Maturana, Varela, Margulis, Lovelock, Kauffman, Langton, Walker, Friston, Bedau, Maynard Smith. Figures without pages are held to this note's checked items if kept external. Who earns a page is a separate, collaborative decision and no proposal is made here.
 

@@ -2,7 +2,7 @@
 title: Subjectivity and its ways out, research round
 type: research-note
 status: groundwork
-destinations: person pages first (backing), then a close-affinity page on subjectivity
+destinations: a close-affinity page on subjectivity
 ---
 
 # Subjectivity and its ways out: research round (2026-11-20)
@@ -13,7 +13,7 @@ destinations: person pages first (backing), then a close-affinity page on subjec
 
 **Marks.** [C, S#] = checked against source S#, opened, quoted as found (OCR slips silently corrected, nothing else). [C, as quoted in S#] = verbatim, but second-hand: the primary was not opened. [U] = unverified. "Reading [C]" = Claude's interpretation. Verdicts: CONFIRMED / CORRECTED / UNVERIFIED. Translations marked "my rendering" are Claude's, from an original opened at source.
 
-**Site check.** Person pages exist for Husserl, Merleau-Ponty, Levinas, Kierkegaard, Sartre, Nagel, Schopenhauer, Heidegger, Habermas, Wittgenstein, Buber. No page for Michel Henry, Dan Zahavi, Edith Stein or Max Scheler (Scheler is named on the social-construction subject and the Berger page). No same-surname collision found for these names. A phenomenology subject page exists.
+**Site check.** Person pages exist for Husserl, Merleau-Ponty, Levinas, Kierkegaard, Sartre, Nagel, Schopenhauer, Heidegger, Habermas, Wittgenstein, Buber. No page for Max Scheler (Scheler is named on the social-construction subject and the Berger page). No same-surname collision found for these names. A phenomenology subject page exists.
 
 ---
 
@@ -135,7 +135,7 @@ Against Sartre's look, explicitly: "the other's gaze transforms me into an objec
 
 **Schopenhauer: CONFIRMED; fits as a type-level case.** (a) "'THE world is my idea:'—this is a truth which holds good for everything that lives and knows" (*WWR* I, §1, Haldane & Kemp, 6th ed. 1907, p. 3) [C, S24]. (b) Theoretical egoism "can never be demonstrably refuted", but "as a serious conviction… it could only be found in a madhouse"; it is "a small frontier fortress. The fortress cannot indeed be taken, but the garrison can never sally forth from it, and therefore we pass it by" (§19, pp. 135–136) [C, S24]; the way past is analogy from the double knowledge of one's own body to the will in all things, and in ethics compassion ("Tat twam asi… 'this living thing art thou'", §44, p. 284) [C, S24]. (c) Kind: the representation-thesis is stated for "everything that lives and knows" [C, S24]. The site's Schopenhauer page already carries representation and compassion.
 
-**Heidegger: CONFIRMED; fits only as the "no inside" posture** (quotes above, S12). The site's Heidegger page does not mention *Mitsein*, although the epistemology and core-values close-affinity pages already credit him with it (backing gap, pre-existing).
+**Heidegger: CONFIRMED; fits only as the "no inside" posture** (quotes above, S12).
 
 **Habermas: UNVERIFIED here.** Language as "the foundation of intersubjectivity" is Zahavi's report (S19), Habermas 1973 not opened. If the page wants a way out through language as such, Habermas is the field's name for it; he has a person page.
 
@@ -210,16 +210,9 @@ Blocked hosts: ophen.org and core.ac.uk (Cloudflare challenge); gutenberg.org (m
 - Sartre: optional and a register question. His way out is real (the other as "the indispensable mediator between myself and me"), but his account of relation ends in conflict and a "we" that is "a purely subjective impression". Under the resonance-only register he can carry one clause (the outside I receive from others) or be left to his person page.
 
 **Backing to flow down first (person pages):**
-- Husserl: add the §42 solipsism objection, the §52 formula in his words, the community of monads and "one Objective world" (§60), "the illusion of a solipsism is dissolved" (§62).
-- Merleau-Ponty: add the *PhP* dialogue and "community of men endowed with speech" passages; date the term "intercorporeality" to *Signs*/late work. Check against the page's closing claim that "the social and the linguistic remain underdeveloped… how shared language emerges from bodily encounter": the *PhP* text gives language "a crucial rôle" and dialogue "a common ground". A correction for the author to weigh, not a trim.
-- Levinas: add "the relation… is language" (p. 39), "Language… first makes [universality] possible" (p. 73), "institutes a common world" (pp. 173–174), and separation as atheism (p. 58). Check the page's line that "plurality and community enter only through the third party" against pp. 173–174.
-- Sartre: add the mediator, original fall, contingent necessity, conflict and We-subject lines; attribute "Hell is other people" to the play's character.
-- Kierkegaard: attribute "subjectivity is truth" to Johannes Climacus with the Danish wording and its scope (essential, existential truth); add double reflection and "setting the other free".
-- Nagel: already carries "a type" and convergence downstream; no change needed for this page.
-- Heidegger: add *Mitsein* ("an isolated 'I' without Others", "the world is always the one that I share with Others"), needed already by the existing epistemology and core-values pages.
 - Schopenhauer (if used): theoretical egoism and the "frontier fortress".
 
-**Candidates with no person page (a collaborative call; listed, not proposed):** Michel Henry; Dan Zahavi; Edith Stein; Max Scheler. If the page uses them before a call is made, external links (SEP for Henry; SEP or publisher pages for Zahavi and Stein) keep the live site free of broken links.
+**Candidates with no person page (a collaborative call; listed, not proposed):** Max Scheler. If the page uses him before a call is made, an external link keeps the live site free of broken links.
 
 ## Discard list
 

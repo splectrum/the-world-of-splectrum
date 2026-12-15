@@ -110,7 +110,7 @@ Two orderings, kept apart: the build sequence below is by dependency (territory 
 
 ### Existing base (verified against sitemap)
 
-Already on-site and reusable: RQM subject page; persons Rovelli, Everett, DeWitt, Bohr, Bell, Wheeler, Heisenberg, Schrödinger, Born, von Neumann, Bohm, Deutsch. The intellectual neighbourhood (Whitehead, James, process philosophy, assembly theory) is in place. Van Fraassen already flagged as a candidate — this discussion converts the flag into a concrete case (the "Rovelli's World" consistency-plus-gap role).
+Already on-site and reusable: RQM subject page; persons Rovelli, Everett, DeWitt, Bohr, Bell, Wheeler, Heisenberg, Schrödinger, Born, von Neumann, Bohm, Deutsch. The intellectual neighbourhood (Whitehead, James, process philosophy, assembly theory) is in place.
 
 ### Persons — new page candidates
 
@@ -120,7 +120,6 @@ Tier 1 (load-bearing for multiple pieces):
 
 - **Zeh** — founder of decoherence; the 1970 paper; the professional-marginalisation story (rhymes with the field's own suppression history); early independent relative-state arriver; the system–environment-split worry voiced from inside. Research: primary papers, the *Decoherence and the Appearance of a Classical World* volume, obituaries/biographical material for the career arc.
 - **Zurek** — pointer basis, einselection, quantum Darwinism; Wheeler student; the witness-environment. Research: the 1981/82 papers, the 1991 Physics Today article, the quantum Darwinism reviews.
-- **van Fraassen** — constructive empiricism as the main body (his importance exceeds the RQM role); "Rovelli's World" as the RQM-relevant contribution. Already a candidate; this settles it.
 - **Wallace** — *The Emergent Multiverse*; worlds as emergent quasiparticle-grade patterns; the decision-theoretic Born rule. The strongest contemporary Everett voice; needed for any honest fence with Everett.
 - **Fuchs** — QBism founder; participatory realism; the Jamesian lineage. Bridge person between quantum information and the experience-side camp.
 - **Adlam** — cross-perspective links; the inherent-and-dynamical relationality line. The active philosophical developer of RQM's sharing story.
@@ -157,7 +156,7 @@ Tier 2 (single-piece or supporting; build as pieces demand):
 ### Sequencing
 
 1. Decoherence subject page + Zeh + Zurek (the territory everything else delegates to).
-2. RQM page revision + Adlam; van Fraassen page.
+2. RQM page revision + Adlam.
 3. Everett subject page + Wallace → unlocks the fence piece.
 4. First close-affinity piece (sedimenting of the shared) — can draft once 1–2 exist; links to 3 added when live.
 5. Quantum information hub + QBism + Fuchs; QEC sub-page.

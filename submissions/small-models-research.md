@@ -176,11 +176,10 @@ All rows are **Proposals**. Figures marked [C] are the source's own; the rest ar
 
 ## Open checks
 
-1. Done in the verification round: the wording is confirmed (section 5).
-2. TinyStories: done except the token count (section 2). "Readability ≠ Learnability" is read at abstract level; its body, on why simple text helps, is still to read.
+2. TinyStories: the token count (section 2). "Readability ≠ Learnability" is read at abstract level; its body, on why simple text helps, is still to read.
 3. Children's word exposure: the first BabyLM call is read (section 2); Gilkerson and others 2017 is still blocked.
 4. Whether TransformerLens 4, SAELens 6 and `circuit-tracer` support Olmicro's architecture.
-5. Licences: all now read from the cards (section 1). Left over: the exact terms behind the "gemma" and LFM "other" licence fields.
+5. Licences: the exact terms behind the "gemma" and LFM "other" licence fields.
 6. Whether the Pile, Pythia's training set, is still downloadable [U: its hosting has been disputed]. Its dataset card at EleutherAI/the_pile still answers; the data files were not tried.
 7. EuroLLM-1.7B: Dutch quality, and whether any checkpoints are published.
 8. Sizes of the BabyLM Dutch data and its sources.

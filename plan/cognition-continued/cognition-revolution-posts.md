@@ -2,7 +2,7 @@
 
 Working note, opened 2026-09-17. Candidates, not drafts: storylines settled far enough to be written, no slots claimed. The pipeline decision stays with Jules.
 
-These come out of *A Revolution in Cognition?* (2026-10-01), which was cut back to an opener. That post ends on a door rather than a conclusion — a revolution in cognition would be a revolution in what we are prepared to count as cognition at all — and three candidates were set out to walk through it. The first, *The Decentralised Cognition Revolution* (the structural argument: cognition decentralised in the brain, in life around us, and in our own implementation), has been written and is scheduled for 2026-11-04; the two below remain.
+These come out of *A Revolution in Cognition?* (2026-10-01), which was cut back to an opener. That post ends on a door rather than a conclusion — a revolution in cognition would be a revolution in what we are prepared to count as cognition at all — and three candidates were set out to walk through it. The first, *The Decentralised Cognition Revolution*, is written; the two below remain.
 
 ## 2. The upward direction
 

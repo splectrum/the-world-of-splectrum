@@ -131,7 +131,6 @@
 - **[C]** Consequences: knowledge sits in relations, not stored as an item in a head — when the relation goes, so may the knowledge; the community scale follows without a second definition (shared relations contain shared knowledge); acting on it is how knowledge shows, the agency link.
 - **[C]** Against the field: the definition replaces the truth condition of justified true belief (which needs the outside view) by "meaningful to the one in the relation"; closest company is acquaintance, Piaget's constructing subject, Peirce's community convergence, the pragmatists' tie of knowing to action.
 - **[A, 2026-11-23]** Knowledge is information turned into concepts; understanding is the insight gained from it (the cognition definition's two terms). Retention stays out of the definition: knowledge is not a fixture, it can be kept and it can be lost.
-- **[C, 2026-11-23]** The P2 gloss now reads "Knowledge is information the subject turns into concepts; understanding is the insight it gains from them", with retention kept on reality's side; the seed pages, the epistemology pillar (its denial gone), the 101 and the SPL Seed vocabulary aligned.
 
 ## 4. Knowledge on the coin
 

@@ -45,7 +45,6 @@ To work out how a neutral meta subject (keyword doorway) for **life** should be 
 - **Dissipative structures** (Prigogine) — convection cells, flames: the classic near-misses.
 - **Smolin's cosmological natural selection** — universes that reproduce.
 - **Meaningful information and agency from physics** — **[C, checked via OpenAlex and the arXiv abstract, 2026-10-11]** Rovelli's "Meaning = Information + Evolution" is cited in the physics-of-life line: Jeffery, Pollack and Rovelli, "On the Statistical Mechanics of Life: Schrödinger Revisited" (2019); Ilan, "The constrained disorder principle defines living organisms…" (2022); synthetic cells extracting semantic information (2023, 2024); and Murray, Marshall and Cronin, "Defining Pathway Assembly and Exploring its Applications" (2018) — an early assembly-theory paper, a direct thread between the essay and the assembly cluster. His "Agency in Physics" (arXiv:2007.05300, 2020) closes: agency "transforms low entropy into information. This may be the general mechanism at the source of the whole information on which biology builds."
-- **The definitions-of-life literature** (to research for rule 5): working definitions (e.g. NASA's), Cleland on the impossibility of defining life, Trifonov's survey of definitions — recalled, not checked.
 
 ### 6.5 Candidate categorisation (SPLectrum-inspired, in the field's words)
 
@@ -67,8 +66,6 @@ To work out how a neutral meta subject (keyword doorway) for **life** should be 
 
 ### 6.7 What needs care
 
-- **Rule 5 — the word check.** The field does use "life" itself (definitions of life, the nature of life, artificial life, astrobiology) — likely the easy case, like emergence and cognition. Confirm in research, including whether the field's stretches are meant literally or as metaphor.
-- **Rule 2 — backing before doorway.** See §9.
 - **Guard: the near-miss cases carry their critics with them.** Gaia's reception is the warning — "living" applied to a planet invited the charge of teleology. The doorway reports the field's stretches; it must not read as building a case.
 - **Sibling, not facet.** Life is a sibling doorway of evolution, cross-linked (as AI is to cognition). Evolution's origin-of-life handover (chemical evolution) is the bridge.
 
@@ -85,20 +82,16 @@ To work out how a neutral meta subject (keyword doorway) for **life** should be 
 
 **Person pages that exist:** Walker, Cronin, Hazen, Schrödinger, Crick, Eigen, Kauffman, Woese, Haldane, Kolchinsky, Wolpert, Solé, Zenil, Lovelock, Margulis, Maturana, Varela, Langton, Prigogine, Smolin, Lyon, Levin.
 
-**No page yet:** Rosen, Cleland, Calvin, Oparin, Miller; no subject on Gaia, artificial life, definitions of life or origin of life.
+**No page yet:** Rosen, Cleland, Calvin, Oparin, Miller; no subject on Gaia, artificial life or origin of life.
 
 Who earns a person page is a collaborative decision, not settled by this list.
 
 ### 6.9a Order of work and origin of life (2026-11-07)
 
-- **[A]** Life meta subject started with a simple landing (the word across its homes) and *Definitions of life* as its first page, set in the sense of "origin of life" as one specific take on the word.
-- **[A]** Next: general research on life across the homes of the word.
-- **[A]** After that, origin of life in the broad sense, as its own subsection of the meta subject and dealt with independently: it includes religious and non-Western accounts, not only the scientific research.
+- **[A]** Origin of life in the broad sense, as its own subsection of the meta subject and dealt with independently: it includes religious and non-Western accounts, not only the scientific research.
 
 ### 6.10 Next steps and open questions
 
-- Research the word and the definitions-of-life literature (rule 5, and whether the field's stretches are reported as literal or metaphorical).
-- Decide the first backing to build.
 - Open: how the boundary-cases branch is framed so it reports without arguing.
 - Open: whether the two origin-of-life posts go ahead before the doorway.
 - Open: whether to restore the 2026-10-05 sequencing dependency to `plan/evolution-follow-on/evolution-follow-on.md`.

@@ -23,7 +23,6 @@
 - **[A]** Other applications get their own place as they arise — an article about beliefs in philosophy could go under a "philosophy" part; another example: "Are humans privileged?". No further structure is set yet, only how it is seen evolving.
 - **[A]** The section will contain longer-form writing — the kind other authors put on a blog.
 - **[C]** This settles open question 1: the applied-domain strand is not a separate strand — applied is what the section is; "talking about the strict sections" is one application, SPLectrum applied to itself.
-- **[A]** The 9-box homepage page needs close scrutiny and potentially a rewrite. The landing page framing needs changing.
 
 - **[A, 2026-10-13]** Tone of voice for the section: the same freedom of expression (form) as the blog — never "dry". Fragments, images and a spoken rhythm belong here.
 - **[A, 2026-10-13]** The `spl/` landing page ("About the Project") is kept but hidden — not in the sitemap, not linked from the landing — until the section has grown big enough to need it.
@@ -37,18 +36,14 @@
 
 ## 3. Candidate pieces
 
-- **SPLectrum 101** — live; rebuilt 2026-09-07 as the coin (part one the common, part two the own voice). Open threads in the 101 discussion capture: disclosure as engagement (the language a subject offers), how far the game imagery carries, the senses without an input pipeline.
 - **SPLectrum from the foundations** — the working draft in this folder: part one the common (three rooms; five how-constraints — being is tension, historicity, mixing, sedimentation, coupling), part two own-voice readings (reality, aliveness, truth/objectivity/correctness, meaning, belonging), the status of the common. Before it can be a Real Life page it must agree with the strict sections:
   - the five how-constraints against the seed principles P0–P5 — two formulations of the same face;
   - its truth/objectivity reading ("truth is what converges") against the 2026-10-12 finding that convergence is belief and knowledge a matter of seat;
   - its meaning reading ("meaning lives in the circulation… the game holds the meaning") against the finding that meaning ends up in concepts;
   - its pending fence links (the Meaning reading, the coupling constraint).
 - **Philosophy, science and belief** — commentary. Material: convergence as the view of the others; philosophy full of beliefs; more languages give more robust convergence, not knowledge.
-- **The start-here page** (`/real-life/spl/start-here/`, "Reading Path") — the site's orientation for new readers; in the section under About the Project, linked from the home page.
-- **The 9-box homepage** — already in the section.
 - **Free will, the strings we don't see, and dealing with harm** (Jules, 2026-10-13 — very interested in writing it) — the discussion is captured in its own document in this folder.
 - **Why HAICC in daily life** (Jules, 2026-10-13) — a piece to create: why human-AI creative collaboration, as practised in the whole project.
-- **The 404 page** (`docs/404.html`) — a plain placeholder since the move to Cloudflare Pages; to become a page that helps a lost reader find their way into the site.
 
 ## 3a. Further Real Life work noted (Jules, 2026-10-13)
 
@@ -58,5 +53,4 @@
 
 1. Does the structural-scale applied analysis of domains (science funding, education, governance) — the section's current description — survive as a second strand, or merge into "talking about the strict sections"?
 2. The section's shape: the current guidance proposes a-z / concepts / types; longer accessible pieces may want a simpler list.
-3. Where start-here sits: moved into the section, or kept at the top level and treated as part of the Real Life work.
-4. The section's tone-of-voice guidance — rewritten once this concept is agreed.
+3. The section's tone-of-voice guidance — rewritten once this concept is agreed.

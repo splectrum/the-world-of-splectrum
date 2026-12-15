@@ -235,52 +235,11 @@ Marking: **[C]** = checked against a source I opened, named by its key in the So
 
 ---
 
-## 3. Proposed outlines (the site's person-page shape)
-
-The shape follows `descartes` and `leibniz`: front matter (layout, lastmod, title with dates, description), breadcrumb, H1, intro paragraph, biography paragraph with an SEP link, **Key concepts** (bold label, then text), **Where X stops**, **Key works**, **See also**. "Where X stops" is the user's synthesis. Below I list only material on each thinker's *own* boundaries, as raw material, not a draft.
-
-### Newton: `/positioning/persons/n/newton/`, "Isaac Newton (1642–1727)"
-
-- **Intro (headline options):** the mathematical natural philosophy that named itself; laws, gravity and method ("hypotheses non fingo", the Rules) beside a natural philosophy that still took in God and final causes; absolute space held against Leibniz.
-- **Biography:** Woolsthorpe, Trinity, plague years, Lucasian chair 1669, 1672 optics and the quarrels, Halley and the *Principia* 1687, Mint and Royal Society, the Leibniz dispute in a clause, the private alchemy and theology, the papers' history.
-- **Key concepts:**
-  1. *The laws of motion* (the three laws in Motte; *vis inertiae*; his credit to Galileo)
-  2. *Universal gravitation* (Prop. VII; "Not that I affirm gravity to be essential"; the Bentley "absurdity" letter)
-  3. *The Rules of Reasoning* (four rules, with edition dates)
-  4. *"Hypotheses non fingo" and experimental philosophy* (Latin, Motte against Cohen–Whitman, his own "feigning"; Q31 analysis and synthesis)
-  5. *Absolute space and time* (the Scholium; the bucket; Corollary V; God "constitutes duration and space"; Leibniz's relational reply in a clause, linking `leibniz`; Mach's critique in a clause, linking `mach`)
-  6. *Optics* (1672 prism and *experimentum crucis*; rays "not coloured"; Goethe's opposition in a clause, linking `goethe`)
-  7. *Natural philosophy including God* (General Scholium with the 1713/1726 word change; Q28; Q31 on moral philosophy; Cunningham's title reading attributed)
-  - The calculus dispute is a clause in the biography, not its own concept.
-- **Material for "Where Newton stops" (his own boundaries):** the cause of gravity "what I do not pretend to know"; the nature of light left a question; absolute space not reachable by the senses ("make no impression on the senses", as SEP quotes) [C as quoted, N2]; the readings that put Newtonian determinism on him while SEP gives it to Laplace.
-- **Key works:** the 1672 paper; *Principia* (1687, 1713, 1726; Motte 1729, Cajori 1934, Cohen–Whitman 1999); *Opticks* (1704 to 1730); the Bentley letters; the theological and chronological works.
-- **See also (options):** `leibniz` · `descartes` · `mach` · `locke` (friendship, under-labourer) · `goethe`. Subject: metaphilosophy *The New Philosophy*.
-
-### Galileo: `/positioning/persons/g/galileo/`, "Galileo Galilei (1564–1642)"
-
-- **Intro (headline options):** the mathematician who claimed the title of philosopher; the book of nature in mathematical characters; the telescope; the condemnation and its afterlife as a symbol.
-- **Biography:** Pisa, medicine dropped, Padua, the telescope and *Sidereus* (1610), the court title, Lincei, sunspots and the Castelli and Christina letters, 1616, the *Assayer*, Urban VIII, the *Dialogo*, the 1633 sentence and abjuration, Arcetri, *Two New Sciences* (1638), re-interment 1737; the 1992 address in a clause.
-- **Key concepts:**
-  1. *The book of nature in mathematics* (§6; Day One on intensive certainty; the *filosofo geometra*)
-  2. *Primary and secondary qualities* (§48 with the *corpo sensitivo* word test; SEP's "out of character")
-  3. *Telescopic observations* (Moon, stars, Medicean planets, Venus, Saturn; the Copernican argument from Jupiter)
-  4. *The law of fall and horizontal motion* (odd numbers, Theorem II, the cause set aside; perpetual horizontal motion, with the inertia word test; Newton's later credit)
-  5. *The relativity of motion: the ship* (Day Two in Italian with English; "senza esperienza son sicuro"; the later name noted)
-  6. *Scripture and nature* (the Christina letter: sense-experiences and necessary demonstrations, two truths, "come si vadia al cielo" with the Baronius attribution as later)
-  7. *The Copernican trial* (1616 and 1633 in his and the court's words; "pura ipotesi matematica"; SEP's disputed points in one clause each)
-- **Material for "Where Galileo stops" (his own boundaries):** essences declared unknowable (*Sunspot Letters*, as SEP quotes); causes of acceleration set aside; the tides argument for the earth's motion, which SEP calls "a mistake to modern eyes" and which did not persuade Bellarmine [C, G1]; the readings' disagreement over whether experiment or a priori demonstration carried his method.
-- **Key works:** as in §2e.
-- **See also (options):** `descartes` · `feyerabend` · `husserl` · `collingwood` · `hobbes` (met him; only if the page mentions it). Subject: metaphilosophy *The New Philosophy*.
-
----
-
 ## Placement proposal (options, not decisions)
 
-- **Person pages, a collaborative call.** The importance case for **Newton** is strong. The site's term "natural philosophy" is anchored on his title, rules and General Scholium; he is mentioned in over thirty site files; and `leibniz`, `mach` and `goethe` each argue against him with no page to land on. **Galileo** is a moderate-to-strong case: he is the first step in the narrowing of nature on the metaphilosophy pages, every reading of the seventeenth century on the site goes through him, and "Galilean relativity" is used on a close-affinity page. Neither is admitted by this note.
-- **If built:**
-  - Backfill links in place of the external Wikipedia/SEP links on `goethe`, `mach`, `dirac`, `hobbes`, `feyerabend` and the DSL piece.
-  - Link the plain-text mentions on `leibniz`, `aristotle` and the metaphilosophy pages.
-  - Add both to the persons index in alphabetical position.
+- **Both pages are built; still open:**
+  - Backfill links in place of the external Wikipedia/SEP links on `feyerabend`.
+  - Link the plain-text mentions on `leibniz` and the metaphilosophy pages.
   - Posts and affinity pieces do not link to person pages, so the close-affinity page's "Galilean relativity" stays unlinked.
 - **Backing elsewhere (optional):** *The New Philosophy* could carry the 1713→1726 "experimental"→"natural" change and Q28 (God and final causes inside natural philosophy) beside the General Scholium line it already quotes. *Philosophy of science* names neither figure; that is noted, not proposed.
 

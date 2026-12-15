@@ -75,11 +75,6 @@ destinations: seed ring, reality (epistemology), positioning (decoherence), post
 
 ## 4. Where it might live
 
-- **[S]** Settled now (A8): no threshold between subject types; the anchor is decoherence, with the reversible as the limit at the fringes. Edits that follow:
-  - `docs/seed/historicity.md` line 23: "Without retention, there is interaction but no experience: things happen and nothing is changed by them" stays (it describes the reversible limit); add, in the principles' vocabulary: "The world we live in is anchored on the other side: interaction that undoes itself and leaves nothing behind is the limit, at its fringes."
-  - `docs/positioning/seed/from-arrow-to-historicity.md`: an opening in SPLectrum's voice stating the reading once (the page has none); line 50 "those conditions are not universally met" replaced; a short decoherence step in "From irreversibility to traces"; "The open question" kept in the field's voice.
-  - Check first: the ring (line 54) and seed historicity give Husserl "without retention, there is no experience"; the site review flagged the wording as SPLectrum's, not Husserl's. Check against Husserl before rewriting.
-  - `docs/positioning/subjects/e/evolution/time-evolution.md` line 26: what becomes effectively irreversible is the entanglement (the loss of interference), not "superpositions".
 - **[S]** The process itself (stability by spreading; the asymmetry) is a statement in SPLectrum's voice. Candidates:
   - the reality side: the epistemology pillar ("converged subjectivity as reachable objectivity") gains the process and the asymmetry; or the planned reality page on objectivity (see the objectivity capture in `scheduled-tasks.md`), which this note feeds directly;
   - the seed: P3 (shared reality as the convergent outcome) is the principle it unfolds; a seed page would state it only in the principles' vocabulary, the thinkers left to the ring;
@@ -102,6 +97,5 @@ destinations: seed ring, reality (epistemology), positioning (decoherence), post
 
 ## 6. Open
 
-- Husserl check (§4).
 - Zurek / Zeh person pages (Jules's call).
 - Where the process statement lives (§4), and the post (§5).

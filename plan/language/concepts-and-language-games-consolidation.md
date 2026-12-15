@@ -165,24 +165,21 @@ Earlier wordings, corrected in discussion, to be read in the later form:
 
 ## 11. Open decisions (Jules)
 
-Decisions 2 to 5 are dealt with during the site work, as each part is reached (Jules, 2026-12-14).
+Decisions 3 to 5 are dealt with during the site work, as each part is reached (Jules, 2026-12-14).
 
-1. Settled 2026-12-14: one concept, two emphases (section 2).
-2. The seed's knowledge sentence ("information the subject turns into concepts") can stay. Proposed: what the seed may need is a sentence making the duality explicit, that understanding is knowledge in play. Where, and in what words: Jules.
 3. Whether "language game" carries SPLectrum's own sense explicitly on the site (bottom line, compiling, levels), and where that is said.
 4. Where the cycle (compiling and generating) is first stated on the site: seed, reality, or the bottom row.
 5. The order of the site work.
 
 ## 12. What it touches, in the order proposed
 
-1. **The remaining open decisions** (2 to 5) are taken up as the site work reaches them, not settled in advance (Jules, 2026-12-14).
-2. **The seed and the vocabulary:** the knowledge sentence on the seed's original and cognition pages and in the 101; P1 and P3 in the 101; the seed vocabulary entries (language game, language); the structure page's "concepts are bounded units".
+1. **The remaining open decisions** (3 to 5) are taken up as the site work reaches them, not settled in advance (Jules, 2026-12-14).
+2. **The seed and the vocabulary:** P1 in the 101.
 3. **The bottom row as one set:**
    - *What is a language?* (rework): where language games run.
-   - *What is a vocabulary?*: the concept set made explicit.
    - A first *What is a tool?*: a language game held for reuse.
    - Then the bottom-row rules.
-4. **The reality pages:** ontology (the structure at rest), aesthetics (the dynamics), the shared voice (explanation crossing between subjects).
+4. **The reality pages:** aesthetics (the dynamics), the shared voice (explanation crossing between subjects).
 5. **Subjects:** algorithmic information theory and minimum description length; categorical and distributional meaning, where the Bradley decision is prepared.
 6. **Persons and housekeeping:**
    - Heaviside, the clearest new page.

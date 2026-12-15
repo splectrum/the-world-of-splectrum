@@ -88,7 +88,6 @@ The discussion started from Carlo Rovelli's essay "Meaning = Information + Evolu
 - **[corrected]** Claude read the point as removing observer interference ("not subjective in the interference sense"; "not a distortion to subtract"). The author: the interference is not removed — it is natural and constitutive. What goes is the picture of interference as distortion of a reality that would exist without it. The subject's interaction is how there is reality at all (P0, P2: "the only way the subject is in"); Rovelli's relational reading is the same — a value exists relative to an interaction, not despite it. Knowledge is context-dependent because reality is interaction-dependent; that is the ground, not a defect.
 - **[C, unchecked]** Field neighbours: Rovelli's reference [1], Huw Price, *Naturalism without Mirrors* (2011) — subject naturalism, modal and other talk traced to the speaker's situated perspective; the field's fullest version of the red flag. Jenann Ismael, thanked in the acknowledgements, on the situated self and modality. The site's `price.md` is George Price; a Huw Price page would need a disambiguated slug.
 - **Placement.**
-  - *Neutral:* the essay's argument (modality, the reversed causal relation of function, the red flag) on the Rovelli person page. (The page's closer is cut, 2026-12-05.)
   - *Tight affinity:* a direct rhyme with P2. Extend `positioning/seed/semantic-information.md` (Rovelli present, this essay absent), or a seed-ring piece on P2 with the essay as its spine.
   - *Reality:* the meaning–modality loop and context-dependent-not-subjective knowledge belong to the evolution core's theory (agnostic stance, subjectivism filing).
 
@@ -185,7 +184,6 @@ Who earns a person page is a collaborative decision, not settled by this list.
 - Research the word: what "language" has been taken to cover across the fields, and when each extension was made — expected to tune the branches.
 - Decide the first backing to build, and whether semantic information is a subject in its own right before the doorway.
 - Open: whether "language games" is a branch or a thread running through several branches.
-- ~~Open: how the doorway's branches relate to the Language section's types~~ — settled by §4a: the kinds branch runs parallel to the section's types; the conceptual side is its own doorway, mirroring the Vocabulary section.
 - Open: where language and thought is held — here or in vocabularies — with the other cross-linking.
 - The literal-extension dispute needs its own research pass before branch 0 is built.
 
@@ -208,7 +206,6 @@ The page (`docs/language/concepts/what-is-a-language/index.md`, last touched 202
   - What a concept is: replace "whatever carries meaning as a distinguishable thing" with the § 7 position — *a* bag of relations with a label, concrete as well as abstract, never a category of one, the cognition-style simplification.
   - Relations within and between concepts, and the circle owned (§ 7): grounded in interaction, a spiral in time.
 - **Alongside**
-  - *Category theory grounds the universality* and "genuinely the same" claim a foundation — out of the is-like register and at odds with "none self-founding". Reword as a formal reading; keep in step with the seed-and-category-theory notes.
   - The dynamic view says only "operating, producing": add a paragraph on language as the medium of experience, personal first, and as meaning, communication and agency (playing the game or changing it), pointing to the seed pages for the full treatment.
 - **Polish**
   - Link Wittgenstein's person page; mention Saussure and structuralism (meaning through differences).
