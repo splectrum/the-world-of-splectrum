@@ -62,10 +62,10 @@ The definitional impasse is not accidental. Part of what the word reaches for is
 
 Whatever appears, appears as new relation among what was already in play. The coupling that instituted the relation is its provenance.
 
-This is the same movement [discovery](/reality/discovery/) describes from the other side. A relational path held in potential is composed of paths already walked, in a different configuration; the walking brings it into reality. Creativity names the act, emergence names the result. The possibility was real, the path was unwalked, and the walking is what made it actual — nothing released from an inventory, and nothing from nowhere.
+This is the same movement uncovering describes from the other side. A relational path held in potential is composed of paths already walked, in a different configuration; the walking brings it into reality. Creativity names the act, emergence names the result. The possibility was real, the path was unwalked, and the walking is what made it actual — nothing released from an inventory, and nothing from nowhere.
 
 ---
 
-Emergence sits with [discovery](/reality/discovery/) and [evolution](/reality/evolution/): the unwalked path, its walking, and the crystallising of the new relation.
+Emergence sits with uncovering and [evolution](/reality/evolution/): the unwalked path, its walking, and the crystallising of the new relation.
 
 See also: [Emergence](/positioning/subjects/e/emergence/) in the reference library — the word across its disciplines, what each definition says, and where each is at home.

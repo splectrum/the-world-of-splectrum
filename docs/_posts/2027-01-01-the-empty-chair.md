@@ -29,7 +29,7 @@ The paper sets its founding idea, that meaningful information is correlation tha
 
 The paper is an example of a more general pattern. A constraint is set, the construction breaks it, and the breach is filed as an engineering problem for later, when the real possibility is that the constraint asked for the wrong thing. Intrinsic did not have to mean independent of any frame, and it did not have to mean known without a scientist. The chair was never empty, and it is not the scientist who fills it: the coupling does. What the scientist does is say what it holds, and stand to be corrected.
 
-<small>This post is part of the [positioning series](/blog/label/positioning/). See also <a href="/positioning/persons/k/kolchinsky/">Artemy Kolchinsky</a>, <a href="/positioning/persons/w/wolpert/">David Wolpert</a>, <a href="/positioning/persons/r/rovelli/">Carlo Rovelli</a>, <a href="/positioning/subjects/r/relational-quantum-mechanics/">Relational quantum mechanics</a> and <a href="/seed/semantic-information/">The seed and an attempt at semantic information</a>.</small>
+<small>This post is part of the [positioning series](/blog/label/positioning/). See also <a href="/positioning/persons/k/kolchinsky/">Artemy Kolchinsky</a>, <a href="/positioning/persons/w/wolpert/">David Wolpert</a>, <a href="/positioning/persons/r/rovelli/">Carlo Rovelli</a> and <a href="/positioning/subjects/r/relational-quantum-mechanics/">Relational quantum mechanics</a>.</small>
 
 ---
 <small>Photo: <a href="https://unsplash.com/@griestprojects">Griest Projects</a> / Unsplash</small>

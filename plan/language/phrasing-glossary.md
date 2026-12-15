@@ -61,6 +61,10 @@ Register throughout: "is like" first. The entries say what each term is like and
 - **Historicity, settled 2026-12-15.** [A] Historicity is leaving traces of what happened before (tied to irreversibility); retention is the act. What is retained is information, which can then travel along the line of meaning, knowledge and so on. Applied to the seed historicity page and the glossary (historicity, retention).
 - **Replaces.** Experience as bare interaction (basal cognition ring); historicity as "the capacity to retain" and the chain "retention becomes memory, memory enables interpretation, interpretation builds reality" (seed historicity page).
 
+### The creation cluster (conflict 3)
+- **Settled 2026-12-15.** [A] Creativity is reality-side (core value), not seed-side; do not mix creativity and creation. Uncovering replaces discovery: creativity as an activity that brings new things to light; the December posts' position (*The Faces of Creativity*, *Uncovering the Unwalked Path*) is the one to hold. The seed discovery page, the reality discovery page and the seed semantic-information page are retired (the subject is to be approached from the language side). Glossary entries added: creativity, uncovering, novelty, emergence, evolution, contingency.
+- **Creation, creational.** [A] Creational is different from creation; the seed uses both acceptably. No glossary entry for either, on purpose, until the language-side work makes the distinction clear.
+
 ### Information, knowledge, understanding
 - **Phrasing.** Information: what comes in, the line. Knowledge: the structure held, at rest. Understanding: the same structure in play. [A] Knowledge and understanding have the same duality as a concept: one thing, with the emphasis on the static or the dynamic. [S] A held structure is understanding to the extent it can be put in play: knowledge repeats, understanding generates for cases it has not seen.
 - **Status.** Settled 2026-12-14.

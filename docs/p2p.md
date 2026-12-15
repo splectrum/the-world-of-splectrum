@@ -9,7 +9,7 @@ description: "Peer-to-peer as interrelational pluralism in engineering — commu
 
 # P2P and Decentralisation
 
-Peer-to-peer (P2P) is what [interrelational pluralism](/seed/interrelational-pluralism/) looks like in engineering. Each subject's experience is its own; communities form between subjects, by what they share — [not under a central command](/seed/privacy-and-decentralisation/). Peer-to-peer technology has the same shape: no centre that everything passes through, peers dealing with each other directly.
+Peer-to-peer (P2P) is what [interrelational pluralism](/seed/interrelational-pluralism/) looks like in engineering. Each subject's experience is its own; communities form between subjects, by what they share — [not under a central command](/seed/decentralisation/). Peer-to-peer technology has the same shape: no centre that everything passes through, peers dealing with each other directly.
 
 That is how real communities work: people share directly with those they know and trust, communities overlap and connect, and no one manages them from a centre. For the privacy of the individual, of our families and of local communities, that matters to me — it keeps diverse communities living together without falling prey to central control.
 

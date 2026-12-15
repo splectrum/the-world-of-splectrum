@@ -29,9 +29,17 @@ SPLectrum's own vocabulary, across the [seed](/seed/), language and cognition, a
 
 <span id="continuation">**Continuation**</span> *(language)* — The step to what comes next, taken again and again, each step weighted by what could follow. The dynamic of language: a well-trodden path where the next step is nearly certain, open ground where many steps could follow.
 
+<span id="contingency">**Contingency**</span> *(seed, reality)* — What came about could have been otherwise. A language is contingent on the differentiation that produced it; what gets uncovered is contingent on the path walked. Not a defect: structural.
+
 <span id="convergence">**Convergence**</span> *(seed, P3)* — Reaching a highly similar state of language across subjects. It creates [shared reality](#shared-reality), the source of subjective objectivity.
 
+<span id="creativity">**Creativity**</span> *(reality, core value)* — The activity that brings new things to light, in the tension between [belonging](/reality/core-values/) and privacy. Underneath its faces runs one act, the same for everyone: [uncovering](#uncovering). A value, but not one to be valued: no verdict attached.
+
+<span id="emergence">**Emergence**</span> *(reality)* — A new language game in a context above its base, connected to that base by construction. Creativity names the act, emergence the result. See [Emergence](/reality/emergence/).
+
 <span id="equal-standing">**Equal standing**</span> *(seed, P4)* — No language has dominion over another. The content of one language is not superior or inferior to another's.
+
+<span id="evolution">**Evolution**</span> *(reality, P5)* — Growth in expression, not in power: the full relational power was always there, and what changes is expression. In the subject's experience, also one of the faces of uncovering: "I have changed". See [Evolution](/reality/evolution/).
 
 <span id="experience">**Experience**</span> *(seed, P2)* — Relations at work, lingering: an interaction that leaves something behind. Reversible interactions, which leave nothing, are relations at work without experience.
 
@@ -50,6 +58,8 @@ SPLectrum's own vocabulary, across the [seed](/seed/), language and cognition, a
 <span id="learning">**Learning**</span> *(seed, language)* — [Retention](#retention) flowing into understanding: what was kept shapes what comes next, the [continuation](#continuation).
 
 <span id="medium">**Medium**</span> *(seed, P2)* — The expression layer of language, most often linear: speech, text, natural language. Like a carrier, it carries whatever is modulated onto it. [Language games](#language-game) ride on it; a voice, own or shared, is a modulation on top of it.
+
+<span id="novelty">**Novelty**</span> *(reality)* — What uncovering yields: new relative to a vocabulary, not already said. The walked path is how it comes to be said.
 
 <span id="outside-voice">**Outside voice**</span> *(positioning)* — The voice of the person and subject pages in [positioning](#positioning). SPLectrum stays out, letting the field speak on its own terms. Contrast: SPLectrum's own voice in the rings, the wider landscape and the core areas.
 
@@ -74,6 +84,8 @@ SPLectrum's own vocabulary, across the [seed](/seed/), language and cognition, a
 <span id="subject">**Subject**</span> *(seed)* — The entity that has the current point of view, holding the reference point for relational interactions.
 
 <span id="understanding">**Understanding**</span> *(seed, P2)* — [Knowledge](#knowledge) in play: the same structure, its relations exercised, the language game running. A held structure is understanding to the extent it can be put in play: knowledge repeats, understanding generates for cases it has not met.
+
+<span id="uncovering">**Uncovering**</span> *(reality)* — The act underneath [creativity](#creativity): bringing to light a relational path that was available but unwalked. The same for everyone. In the subject's experience it shows different faces (creation, invention, discovery, evolution), depending on the subject's relation to the change. What is uncovered is [contingent](#contingency).
 
 <span id="vocabulary">**Vocabulary**</span> *(language)* — Concepts made explicit: the labelled form of a [concept set](#concept-set). A vocabulary is a language game seen at rest. See [What is a vocabulary?](/vocabulary/concepts/what-is-a-vocabulary/).
 

@@ -23,7 +23,7 @@ Belonging, privacy and creativity are the stance the subject lives from. The [co
 - **Privacy** — a subject's experience of reality is always private, the interaction of being with the other.
 - **Creativity** — the interplay of belonging and privacy opens up a dynamic where newness is created.
 
-Creation conforms to [discovery](/reality/discovery/) — the walking of paths that were available but unwalked.
+Underneath creativity runs one act, the same for everyone: uncovering, bringing to light paths that were available but unwalked.
 
 ## The five pillars
 

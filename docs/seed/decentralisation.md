@@ -1,13 +1,13 @@
 ---
 layout: default
 lastmod: 2026-05-08
-title: "The seed, Own Experience and Decentralisation"
+title: "The seed and Decentralisation"
 description: "The SPLectrum seed and decentralisation: what a subject feels and thinks is its own, and a community exists from its subjects' shared reality."
 ---
 
-[Home](/) > [The SPLectrum Seed](/seed/) > The seed, Own Experience and Decentralisation
+[Home](/) > [The SPLectrum Seed](/seed/) > The seed and Decentralisation
 
-# The seed, Own Experience and Decentralisation
+# The seed and Decentralisation
 
 This page builds on the [original principles](/seed/original/) and [historicity](/seed/historicity/). That a subject's experience is its own, and that communities form without a centre, are not policy choices — they are structural consequences of how subjects and communities arise.
 

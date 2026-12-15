@@ -19,7 +19,7 @@ Each of the other three planes becomes a platform of its own, with its own packa
 
 In `myctrans`, processing has no coordinator. A pipeline is woken by data change records and by patterns in the data, never orchestrated from outside. It keeps its working state in a repository of its own, and ends in a proposed change, which the data repository accepts and commits, or refuses and says why. A refusal is the pipeline's to handle: read again, rework, or report. A commit in one repository can start the processing that proposes changes to another, so changes flow through an application with nothing directing them.
 
-Processes can then evolve the way [discovery](/reality/discovery/) does. A change in the data state wakes several independent processes, each following its own lead. What they find comes back as further changes; what yields more sets off more, and what yields little simply stops mattering.
+Processes can then evolve the way uncovering does, along many leads at once. A change in the data state wakes several independent processes, each following its own lead. What they find comes back as further changes; what yields more sets off more, and what yields little simply stops mattering.
 
 ## Across repositories
 

@@ -23,4 +23,4 @@ The dynamic of learning is convergence, and it is nothing exotic. It is the same
 
 ---
 
-See also: [The core values and the metaphysics they disclose](/reality/core-values/) · [Aesthetics — the dynamics of meaning](/reality/aesthetics/) · [Discovery](/reality/discovery/) · [Epistemology (close affinity)](/positioning/close-affinity/epistemology/) — where this account is read across the field
+See also: [The core values and the metaphysics they disclose](/reality/core-values/) · [Aesthetics — the dynamics of meaning](/reality/aesthetics/) · [Epistemology (close affinity)](/positioning/close-affinity/epistemology/) — where this account is read across the field

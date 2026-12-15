@@ -32,7 +32,7 @@ The full dynamic of the seed — where SPLectrum gets its philosophical name.
 **[The Seed, Pluralism and the Coin](/seed/pluralism-and-the-coin/)**<br>
 The seed as a metalanguage of common principles: one approach on the how, equal standing on the what — and the perimeter as the place this can be said from.
 
-**[The seed, Own Experience and Decentralisation](/seed/privacy-and-decentralisation/)**<br>
+**[The seed and Decentralisation](/seed/decentralisation/)**<br>
 A subject's experience as its own, and decentralisation as how communities naturally form.
 
 **[The seed and Complex Adaptive Systems](/seed/complex-adaptive-systems/)**<br>
@@ -43,12 +43,6 @@ SPLectrum's attempt at a seamless translation of the seed into engineering desig
 
 **[When category theory and the seed meet](/seed/category-theory/)**<br>
 P0 and P1 read as CT's own primitives. Given those two, CT's apparatus traces the structural dynamics of the remaining principles.
-
-**[The seed and an attempt at semantic information](/seed/semantic-information/)**<br>
-A physics-side attempt to define meaning in physical terms — the three choices it has to make, and why a partial model set against a partial environment is what language always does.
-
-**[The seed and Discovery](/seed/discovery/)**<br>
-The unwalked relational paths — where creation meets discovery.
 
 ---
 
