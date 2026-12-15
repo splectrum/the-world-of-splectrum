@@ -16,6 +16,7 @@ Register throughout: "is like" first. The entries say what each term is like and
 ### Concept
 - **Phrasing.** A static wrapper around relations: a label. It lets a set of relations be handled as one (called up, passed on, combined). [A] "Concept on its own is rather static; it helps to label." [S] Static, a handle; not "merely" a label. Through its relations it takes part in language games, with a role in each; one concept can take part in many games.
 - **Status.** Settled 2026-12-14 (one thing, two emphases: wrapper and participant); "label" wording 2026-12-15.
+- **Conflict 4 (applied 2026-12-15).** [A] A concept identifies a set of relations; not a building block; exhausted by its place among the others. "A chunk of meaning wrapped into a being/word" retired from both ontology pages; "vocabulary of beings" and "catalogue" become concepts and vocabulary.
 - **Replaces.** "Concepts are bounded units"; "two senses of concept"; "concepts are bags of relations" (101, P1) to be checked against "wrapper".
 
 ### Concept set
@@ -44,8 +45,9 @@ Register throughout: "is like" first. The entries say what each term is like and
 - **Replaces.** "A language's concepts at rest, across all its games" (proposed earlier the same day).
 
 ### Language
-- **Phrasing.** [S] The relational medium: where language games run, and the line through which structure is built and shared (only a line can be sent).
-- **Status.** Proposed 2026-12-15.
+- **Phrasing.** [A] Two senses that belong together. As the medium, a language is the carrier encoding (natural language with its grammar, mathematics with its notation). And language points to the totality of the language games played on that carrier. Only a line can be sent: the carrier is linear.
+- **Status.** Settled 2026-12-15; a note on the original seed page carries it, so the principles' wording stays. Applied to the SPLectrum Glossary (language, medium).
+- **Replaces.** "The relational medium" and "the relational whole" (glossary).
 - **Open.** The seed's original wording calls a language "a language game unit"; the SPLectrum vocabulary entry now reads it as a language at its smallest. Jules's call whether the seed keeps that wording.
 
 ### Medium

@@ -23,7 +23,7 @@ SPLectrum's own vocabulary, across the [seed](/seed/), language and cognition, a
 
 <span id="cognition">**Cognition**</span> *(seed, P2)* — The process of acquiring [knowledge](#knowledge) and [understanding](#understanding) through experience. Always already running: no separation between being in language, experiencing reality and making sense of it; each subject runs its own. See [the seed and cognition](/seed/cognition/).
 
-<span id="concept">**Concept**</span> *(language)* — A static wrapper around relations: a label. It lets a set of relations be handled as one, called up, passed on, combined. Through its relations a concept takes part in [language games](#language-game), with a role in each.
+<span id="concept">**Concept**</span> *(language)* — A static wrapper around relations: a label. It identifies a set of relations and lets them be handled as one, called up, passed on, combined. Not a building block: a concept is exhausted by its place among the others. Through its relations a concept takes part in [language games](#language-game), with a role in each.
 
 <span id="concept-set">**Concept set**</span> *(language)* — The [concepts](#concept) taking part in one [language game](#language-game). Made explicit, a concept set becomes a [vocabulary](#vocabulary).
 
@@ -51,13 +51,13 @@ SPLectrum's own vocabulary, across the [seed](/seed/), language and cognition, a
 
 <span id="knowledge">**Knowledge**</span> *(seed, P2)* — The structure a subject holds, at rest: concepts wrapped around their relations, built from [information](#information). Knowledge and [understanding](#understanding) are one thing with two emphases, the static and the dynamic. Whether it is retained is a separate matter: it can be kept, and it can be lost.
 
-<span id="language">**Language**</span> *(seed, P1)* — The relational whole: its expression layer, the [medium](#medium), and the [language games](#language-game) that run on it. Language carries the linear expression layer; only a line can be sent. In the seed's original wording, a language at its smallest is a language game unit.
+<span id="language">**Language**</span> *(seed, P1)* — Used in two senses that belong together. As the [medium](#medium), a language is the carrier encoding: natural language with its grammar, mathematics with its notation. And language points to the totality of the [language games](#language-game) played on that carrier. Only a line can be sent: the carrier is linear. In the seed's original wording, a language at its smallest is a language game unit.
 
 <span id="language-game">**Language game**</span> *(seed, language)* — The unit of language in motion: a [concept set](#concept-set) and its [algorithm](#algorithm), in play. Like a game, it has pieces, rules and moves, and each move opens some next moves and closes others. A [vocabulary](#vocabulary) is a language game at rest. The term is Wittgenstein's (see [borrowed terms](#language-game-wittgenstein)); the sense here is SPLectrum's.
 
 <span id="learning">**Learning**</span> *(seed, language)* — [Retention](#retention) flowing into understanding: what was kept shapes what comes next, the [continuation](#continuation).
 
-<span id="medium">**Medium**</span> *(seed, P2)* — The expression layer of language, most often linear: speech, text, natural language. Like a carrier, it carries whatever is modulated onto it. [Language games](#language-game) ride on it; a voice, own or shared, is a modulation on top of it.
+<span id="medium">**Medium**</span> *(seed, P2)* — Language as the carrier encoding: the expression layer, most often linear, like natural language with its grammar. It carries whatever is modulated onto it. [Language games](#language-game) ride on it; a voice, own or shared, is a modulation on top of it.
 
 <span id="novelty">**Novelty**</span> *(reality)* — What uncovering yields: new relative to a vocabulary, not already said. The walked path is how it comes to be said.
 

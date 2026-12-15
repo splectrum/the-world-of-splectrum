@@ -11,8 +11,10 @@ description: "The six SPLectrum seed principles in their original form. The foun
 
 The seed principles in their original incarnation — the bare spine. The relational principles came first (P1–P5), last came the creational principle P0. The other seed pages are committed expressions of these principles across different views.
 
+*A note on the word* language. *The principles use it in two senses that belong together. As the medium, a language is the carrier encoding: natural language with its grammar, mathematics with its notation. And language also points to the totality of the language games played on that carrier.*
+
 **P0 — Being implies language.**<br>
-Being is what stands apart from its context — the other. The tension between being and the other is the origin of language. The two come into existence together, neither prior.
+Being is what stands apart from its context — the other. The tension between being and the other is the origin of language as the medium inbetween. The two come into existence together, neither prior.
 
 **P1 — Language is relational.**<br>
 What a language gives access to depends on what it relates to. A language's reach is the relations it holds — different relations, different reach.
