@@ -59,7 +59,7 @@ Capture, 2026-12-12, from a discussion the same day; split 2026-12-13 into three
 
 ## 3. Where it meets SPLectrum
 
-[S] **The closest formal match on record.** Meaning as a relational profile, with nothing inner needed, is what the category-theory tools page says (an object is fully characterised by its relationships) and what the queued rework of *What is a language?* treats as concepts being bags of relations. Here it is done formally, for natural language.
+[S] **The closest formal match on record.** Meaning as a relational profile, with nothing inner needed, is what the category-theory tools page says (an object is fully characterised by its relationships) and what the queued rework of *What is a language?* treats as concepts identifying sets of relations. Here it is done formally, for natural language.
 
 [S] **Context change potential.** Meaning as what a text does to what can follow, not something it carries, fits the exchange picture. The bacterium in *The Demon, SPLectrum and Cognition* (2026-12-12) is a small case of the same thing at the bodily level.
 

@@ -254,4 +254,4 @@ The structure is doing its job if each familiar confusion comes apart into branc
 ## 7. Carried from the task list (2026-10-12)
 
 - **[A, 2026-09-09]** The eventual AI treatment will be an OVERVIEW subject — main characteristics per item, not depth.
-- **Open:** how this doorway relates to the earlier AI information-field build plan — whether the doorway absorbs it or they stay two builds.
+- **[A, 2026-12-15]** The doorway absorbs the earlier AI information-field build plan (built on the fence pages, removed 2026-10-13). Its one finding carried over: the field has converged on a pluralist reading. LLMs and world models do different jobs (language for understanding and goals, world models for physical prediction and planning), and the live direction is hybrid, not replacement; the embodied line has named the union (World Action Models). LeCun's pure-replacement bet (JEPA-only, after leaving Meta) is the outlier. As of June 2026; dates fast.

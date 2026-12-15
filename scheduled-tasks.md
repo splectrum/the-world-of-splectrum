@@ -28,7 +28,7 @@ Lives in `plan/`, one folder per topic; discussion captures not yet placed go to
 
 - [ ] **Life** — active: next deciding which homes get pages and which persons are discussed, then origin of life in the broad sense (religious and non-Western accounts included) as its own subsection. `plan/life/`: the life doorway (`life-meta-subject.md`), the position on life and alive (`life-and-alive-position.md`), the definitions collected (`definitions-of-life-research.md`), the homes of the word (`homes-of-life-research.md`), the aliveness sketch, origin of life with two post candidates.
 
-- [ ] **AI** — `plan/ai/`: the AI doorway and the earlier information-field plan.
+- [ ] **AI** — `plan/ai/`: the AI doorway.
 
 - [ ] **Language** — `plan/language/`: the language and vocabularies doorways, generative aesthetics (content side), the meaningful-information gathering document (to disentangle).
 

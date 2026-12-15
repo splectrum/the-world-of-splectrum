@@ -4,7 +4,7 @@ Planning placeholder. Full proposal to follow when the topic is scoped properly.
 
 ## Topic
 
-A piece on time, sitting in the Reality section alongside discovery, evolution, and relational reading. Time as another aspect of reality the SPLectrum framework articulates, with historicity as the anchoring thread.
+A piece on time, sitting in the Reality section alongside evolution and emergence. Time as another aspect of reality the SPLectrum framework articulates, with historicity as the anchoring thread.
 
 ## Centre of gravity
 
@@ -48,7 +48,7 @@ Not a duplicate of the positioning subject pages. Those carry outside-context en
 - /positioning/persons/r/rovelli
 - /positioning/subjects/r/relational-quantum-mechanics
 - /seed/historicity
-- /reality/discovery, /reality/evolution
+- /reality/evolution
 
 ## Next step
 

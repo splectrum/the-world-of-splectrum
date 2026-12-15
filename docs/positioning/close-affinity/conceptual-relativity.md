@@ -9,7 +9,7 @@ description: "Conceptual relativity as the scheme acting like a reference frame,
 
 # Conceptual Relativity
 
-In SPLectrum's philosophy the subject stands as a frame: reality is disclosed relative to the language a subject offers it — the scheme behaving like a reference frame — objectivity is what cross-frame convergence produces, and no view from nowhere is available or required. That dynamic surfaces across a family of twentieth-century positions that arrived at it separately and never organised under one name. What the relativity means for *entities* — what exists as settled within a vocabulary — is read on the [ontology](/positioning/close-affinity/ontology/) page.
+In SPLectrum's philosophy the subject stands as a frame: reality is disclosed relative to the language a subject offers it — the scheme behaving like a reference frame — objectivity is the limit cross-frame convergence tends towards, and no view from nowhere is available or required. That dynamic surfaces across a family of twentieth-century positions that arrived at it separately and never organised under one name. What the relativity means for *entities* — what exists as settled within a vocabulary — is read on the [ontology](/positioning/close-affinity/ontology/) page.
 
 ---
 

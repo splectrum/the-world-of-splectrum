@@ -42,7 +42,7 @@ The earlier two-picture form is the same joint before the refinement: **headless
 
 - **Emergence** (the round that precedes this one): "intelligence embedded in the landscape" is emergence vocabulary before it is agency vocabulary; direction-in-the-configuration is an emergence claim; degree-as-density-of-relation is machinery this thread would use.
 - **The decoherence programme's** viable-envelope material (the coherent regime; stability without finality).
-- **Discovery/creativity** (reality section): the possibility pre-exists, the walked path comes into reality in the walking — the headless run as how embedded opportunity gets disclosed.
+- **Uncovering/creativity**: the possibility pre-exists, the walked path comes into reality in the walking — the headless run as how embedded opportunity gets disclosed.
 - **Basal cognition**: the continuity of the cognition process across scales — the directed-search half of the joint is already documented there case by case.
 - **The three core values**: creativity as the difference a subject feeds back — the within-lifetime face of the landscape being changed by its runners.
 

@@ -20,7 +20,7 @@ What can be carried along? Anything that has meaning to someone, or comes to. An
 
 The same goes for the languages we tend to call higher: the more abstract ones, like mathematics or physics, or the ones about ways of life, like a religion or a philosophy. They are no different. These artefacts of our culture are made the same way, and nothing puts one above another or gets to dictate what the others can and cannot say. They have equal standing.
 
-Equal standing "in potential" leaves it open to choice. You may rank languages for yourself, or not: nothing forces it one way or the other. SPLectrum calls this interrelational pluralism: related, but different, and with a right to be so.
+Equal standing "in potential" leaves it open to choice. You may rank languages for yourself, or not: nothing forces it one way or the other. Here interrelational pluralism comes in: related, but different, and with a right to be so.
 
 {% include principle-nav.html %}
 

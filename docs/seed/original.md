@@ -23,7 +23,7 @@ What a language gives access to depends on what it relates to. A language's reac
 Language puts the subject in interaction — the only way the subject is in. A subject's reality is the totality of what has been retained, embedded in language. Cognition works what is retained into knowledge and understanding, and it benefits from the complexity of what is retained.
 
 **P3 — Language is where subjects share knowledge about reality.**<br>
-Subjects converge through indirect language interaction. Convergence is the source of shared reality, and of the only objectivity available.
+Subjects converge through indirect language interaction. Convergence is the source of shared reality. There is no view from nowhere, but there is a view from the perimeter that tends towards objectivity.
 
 **P4 — Languages are interrelational and have equal standing in potential.**<br>
 Languages, as committed ways of expressing relation, are not isolated games. They interact, overlap, and inform each other, all having equal standing in potential. None is privileged in principle, however different they are in current reach.

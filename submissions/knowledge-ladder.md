@@ -11,7 +11,7 @@ destinations: positioning, reality
 
 ## Why it came up
 
-Jules's take: knowledge is information turned into concepts; understanding is the insight gained from it. The site defines cognition as "the process of acquiring knowledge and understanding through experience". The take lands close to a known ladder.
+Jules's take (seed P2, 2026-12-15): cognition works what is retained into knowledge and understanding; meaning comes with the embedding in language, before cognition. The site defines cognition as "the process of acquiring knowledge and understanding through experience". The take lands close to a known ladder.
 
 ## The ladder (from memory, unchecked)
 
