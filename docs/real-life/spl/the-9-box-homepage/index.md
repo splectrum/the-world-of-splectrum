@@ -21,7 +21,7 @@ The middle row holds the outside voices in Positioning and the two SPLectrum sid
 
 - The **Seed** contains pages about the principles, each page wears a different set of spectacles. It only deals with what is common to all voices.
 - [Reality](/reality/) is SPLectrum's own voice built from the Seed principles. It builds SPLectrum's metaphysics.
-- [Positioning](/positioning/) holds the neutral ground, the other voices. Outside voices are organised under persons and subjects but it also contains SPLectrum resonance rings. These rings collect information with high affinity to SPLectrum. There are three rings: seed, close affinity and wider landscape. Still neutral, but of special interest to SPLectrum.
+- [Positioning](/positioning/) holds the neutral ground, the other voices. Outside voices are organised under persons and subjects but it also contains SPLectrum resonance rings. These rings collect information with high affinity to SPLectrum. There are two resonance rings, seed and close affinity, and the wider landscape's coloured reports: SPLectrum reading the field, in its own voice.
 
 Within this row, links only run from right to left — from SPLectrum's own voice towards the common and the neutral, never back — so the voices don't mix. A neutral page is only ever linked into, so it stays neutral; the common never leans on what is built from it. And every page in these sections is a standalone unit on a single topic — categorised, not sequenced, so there is no set order to read them in.
 

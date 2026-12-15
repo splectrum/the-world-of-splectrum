@@ -47,4 +47,4 @@ Reality is a process, it is not static. The feedback from the subject's privacy 
 
 **[Evolution](/reality/evolution/)** — the major transitions and what drives them. Thresholds in interaction density producing structurally new expression. The curve, the thresholds, the thinking side.
 
-**[Emergence](/reality/emergence/)** — what it means for something to arrive without visible connection to what it came from. An emergence claim has three places — A emerges from B, within a language — and marks a relation the meaning context cannot yet state.
+**[Emergence](/reality/emergence/)** — a new language game arising in a context above its base, connected to it by construction. An emergence claim has three places: A emerges from B, within a language.

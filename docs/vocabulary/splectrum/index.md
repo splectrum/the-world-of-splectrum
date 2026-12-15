@@ -15,7 +15,7 @@ SPLectrum's own vocabulary, across the [seed](/seed/), language and cognition, a
 
 <span id="algorithm">**Algorithm**</span> *(language)* — The rules and interactions within a [language game](#language-game): rules being carried out, step by step, with no insight needed to run them. Insight belongs to finding a new game, not to running one.
 
-<span id="being">**Being**</span> *(seed, P0)* — That which is different from *the other*: a unit of difference.
+<span id="being">**Being**</span> *(seed, P0)* — What stands apart from its context: *the other*.
 
 <span id="bottom-line">**Bottom line**</span> *(language)* — What every [language game](#language-game) finally runs on: machine code under a programming language; for us, the senses and the body. Relations all the way up, anchored in a bottom line.
 
@@ -31,13 +31,13 @@ SPLectrum's own vocabulary, across the [seed](/seed/), language and cognition, a
 
 <span id="contingency">**Contingency**</span> *(seed, reality)* — What came about could have been otherwise. A language is contingent on the differentiation that produced it; what gets uncovered is contingent on the path walked. Not a defect: structural.
 
-<span id="convergence">**Convergence**</span> *(seed, P3)* — Reaching a highly similar state of language across subjects. It creates [shared reality](#shared-reality), the source of subjective objectivity.
+<span id="convergence">**Convergence**</span> *(seed, P3)* — Reaching a highly similar state of language across subjects. It creates [shared reality](#shared-reality), the source of converged subjectivity, the only objectivity available.
 
 <span id="creativity">**Creativity**</span> *(reality, core value)* — The activity that brings new things to light, in the tension between [belonging](/reality/core-values/) and privacy. Underneath its faces runs one act, the same for everyone: [uncovering](#uncovering). A value, but not one to be valued: no verdict attached.
 
 <span id="emergence">**Emergence**</span> *(reality)* — A new language game in a context above its base, connected to that base by construction. Creativity names the act, emergence the result. See [Emergence](/reality/emergence/).
 
-<span id="equal-standing">**Equal standing**</span> *(seed, P4)* — No language has dominion over another. The content of one language is not superior or inferior to another's.
+<span id="equal-standing">**Equal standing**</span> *(seed, P4)* — Languages have equal standing in potential: none is privileged in principle, however different they are in current reach. No language has dominion over another.
 
 <span id="evolution">**Evolution**</span> *(reality, P5)* — Growth in expression, not in power: the full relational power was always there, and what changes is expression. In the subject's experience, also one of the faces of uncovering: "I have changed". See [Evolution](/reality/evolution/).
 
@@ -61,17 +61,15 @@ SPLectrum's own vocabulary, across the [seed](/seed/), language and cognition, a
 
 <span id="novelty">**Novelty**</span> *(reality)* — What uncovering yields: new relative to a vocabulary, not already said. The walked path is how it comes to be said.
 
-<span id="outside-voice">**Outside voice**</span> *(positioning)* — The voice of the person and subject pages in [positioning](#positioning). SPLectrum stays out, letting the field speak on its own terms. Contrast: SPLectrum's own voice in the rings, the wider landscape and the core areas.
+<span id="outside-voice">**Outside voice**</span> *(positioning)* — The voice of the person and subject pages in [positioning](#positioning). SPLectrum stays out, letting the field speak on its own terms. Contrast: SPLectrum's own voice in the rings, the wider landscape and Reality.
 
 <span id="positioning">**Positioning**</span> *(positioning)* — Outside work that puts SPLectrum in context. It engages external thought languages (thinkers, frameworks, traditions) on [equal standing](#equal-standing), without imposing SPLectrum's framing.
-
-<span id="positioning-piece">**Positioning piece**</span> *(positioning)* — The unit of content in the [positioning](#positioning) area. Each piece engages one thinker, framework, tradition, situational piece or research angle.
 
 <span id="reach">**Reach**</span> *(seed, P1)* — The relations a language holds.
 
 <span id="reality">**Reality**</span> *(seed)* — The totality of what a subject has retained of its [experience](#experience), embedded in language, much of it drawn from the shared tools.
 
-<span id="resonance-and-dissonance">**Resonance and dissonance**</span> *(positioning)* — The canonical pair for the relation between a [positioning piece](#positioning-piece) and SPLectrum. Resonance: structural agreement. Dissonance: structural disagreement. The rings show resonance only; where a line of thought does not resonate, its own account stays on its person or subject page.
+<span id="resonance">**Resonance**</span> *(positioning)* — Structural agreement between a line of thought and SPLectrum. The rings show resonance only; where a line of thought does not resonate, its own account stays on its person or subject page.
 
 <span id="retention">**Retention**</span> *(seed)* — The act of keeping the traces [historicity](#historicity) leaves. What is kept is [information](#information), which can travel on, into meaning, knowledge and understanding. On its own what is kept is static, like [knowledge](#knowledge) not put in play.
 

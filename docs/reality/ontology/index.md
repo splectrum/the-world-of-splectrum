@@ -27,7 +27,7 @@ A concept is a chunk of meaning wrapped into a word, and the wrapping could fall
 
 Because the vocabulary is made, it could have been different. We created it. The concepts a community wraps are its own, and another community wraps others — the ontology of a religion is its own vocabulary of beings, shared in part with its neighbours, the same as none. There is no single vocabulary standing over the languages to which they all answer.
 
-Yet these vocabularies are not sealed. Variations converge on a common catalogue through sharing, and that shared store, held in common and always open to the next concept that does not fit, is how a reality grows richer and across scales [evolves](/reality/evolution/). The vocabulary is contingent at the root and convergent in the holding.
+Yet these vocabularies are not sealed. Variations converge on a common vocabulary through sharing, and that shared store, held in common and always open to the next concept that does not fit, is how a reality grows richer and across scales [evolves](/reality/evolution/). The vocabulary is contingent at the root and convergent in the holding.
 
 ---
 
