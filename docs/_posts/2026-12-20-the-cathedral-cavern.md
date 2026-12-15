@@ -2,7 +2,8 @@
 layout: post
 title: "The Cathedral Cavern"
 description: "How a mathematician's blog and one idea, meaning as the next step in a text, opened a door onto a chamber far bigger than expected."
-date: 2030-01-06
+date: 2026-12-20
+lastmod: 2026-12-15
 labels: [formalisation, philosophy]
 status: draft
 words: 612

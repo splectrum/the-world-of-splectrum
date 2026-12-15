@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "What a Scheme Answers To"
-date: 2026-12-20
+date: 2026-12-28
 lastmod: 2026-09-27
 labels: [positioning, philosophy]
 description: "Putnam held that nothing stands above our conceptual schemes and truth is not mere agreement; read one way, what converges is language, not verdicts."
