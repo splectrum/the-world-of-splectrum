@@ -30,14 +30,14 @@ Register throughout: "is like" first. The entries say what each term is like and
 - **Replaces.** "Algorithm" as the whole unit (consolidation § 3), now the language game.
 
 ### Language game
-- **Phrasing.** [A] The unit of language in motion. [S] Concept set and algorithm in play. Like a game: pieces, rules, play, move by move, each move opening some next moves and closing others.
+- **Phrasing.** [A] The unit of language in motion: an algorithm in play. Like a game: pieces, rules, play, move by move, each move opening some next moves and closing others.
 - **Status.** Settled as the term 2026-12-14 (over "practice"); "unit in motion" 2026-12-15. To be defined once, plainly, on the site.
 - **Register words.** *Language game* in philosophy and on the seed; *algorithm* where cost or measurement matters; *protocol* in engineering (consolidation § 2).
 - **Replaces.** "Practice" as the general term.
 
 ### Concept set and algorithm: one structure
-- **Phrasing.** [S] Not two parts. A concept is its relations, wrapped; the algorithm is the same relations, exercised as rules. The concept set is the game seen at rest, the algorithm the game seen in motion.
-- **Status.** Proposed 2026-12-15.
+- **Phrasing.** [A] An algorithm contains concepts in relation (not "is"); the concept set is the concepts it contains. Still to be worked out; keep the glossary entries short meanwhile.
+- **Status.** 2026-12-15; replaces the [S] "not two parts, the same relations at rest and in motion".
 
 ### Vocabulary
 - **Phrasing.** [S] The concept set of a language game made explicit: one vocabulary per language game (the Vocabulary section's own principle). A vocabulary is the game seen at rest; at rest does not mean inert, labelling is how differentiation becomes durable.
@@ -108,3 +108,6 @@ Register throughout: "is like" first. The entries say what each term is like and
 - **Settled 2026-12-15.** [A] Interrelational pluralism is P4 and the whole dynamic: P4 introduces it. It sits on the seed side (how languages lay themselves out with equal standing is the seed principles); the content side fills it in. Applied: glossary entry; the 101 P4 page ("Here interrelational pluralism comes in"); close-affinity pluralism ("where SPLectrum itself belongs to the family").
 - **Settled 2026-12-15.** [A] Objectivity is only a limit, not something that exists, which converged subjectivity tends towards. There is no view from nowhere, but there is a view from the perimeter that tends towards it. Applied: original P3; glossary (objectivity added; converged subjectivity, convergence); the epistemology pillar, the shared voice, the seed-ring philosophical page and close-affinity conceptual relativity. The 2026-03-07 post ("the only objectivity known") is a dated record and stays.
 - **Note.** "Perimeter" here is the edge of convergence; it is one of the two-sense terms still to settle.
+
+## Emergence
+- **2026-12-15.** [A] Emergence is a sort of classification after the facts, trying to put a hierarchy on explanatory language games; part of a philosophical way of thinking that is not associative. The reality page is trimmed to its safe parts (the new game keeps its standing; every claim within a language; stated or not yet known; where it comes from). The closure claims ("connected by construction", "no third"), the perimeter, the edge and consciousness are cut. A rewrite may follow later, not planned now.
