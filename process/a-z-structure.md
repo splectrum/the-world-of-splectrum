@@ -8,11 +8,11 @@ The A-Z is a flat alphabetical lookup. Every entry lives at its letter: `a-z/{le
 
 Some entries are **hierarchical groups** — a group page with internal structure (sections, sub-entries). Members of a group appear in the flat A-Z at their own letter, pointing back to their position in the group hierarchy.
 
-Example: SPL Seed is a group entry under S. Its members (original, philosophical, engineering) are sections within the group page. If a member warranted its own entry (e.g. a standalone vocabulary), it would appear at its own letter in the A-Z with a pointer back into the group.
+Example: a group entry holds its members as sections within the group page. If a member warranted its own entry (e.g. a standalone vocabulary), it would appear at its own letter in the A-Z with a pointer back into the group.
 
-## Each SPL language is its own entry
+## The Vocabulary section has no A-Z for now
 
-SPL languages (SPL Seed, SPL Engineering, SPL Positioning, HAICC, etc.) are independent languages, not sub-games of each other. Each gets its own A-Z entry. A term from one language (e.g. HAICC is a term in SPL Engineering) belongs in that language's vocabulary — it does not imply a hierarchical relationship between the languages.
+Since 2026-12-15 the Vocabulary section carries a glossary instead of an A-Z (`tone-of-voice/bottom-row-section.md`): SPLectrum's own terms live in the SPLectrum Glossary, `/vocabulary/splectrum/`, each marked with where it is mainly at home (seed, language, positioning), with a section of borrowed terms in the sense SPLectrum uses them. The engineering terms live in the HAICC Platform Glossary, `/vocabulary/haicc-platform/`. All glossaries live in the Vocabulary section, and other sections point to them there rather than holding glossaries of their own; where an engineering term translates a seed term (protocol for language game, data owner for subject), it links across. HAICC itself stays out of the SPLectrum Glossary for now; the HAICC narrative is to be reworked with the engineering update. The two glossaries replaced the separate SPL Seed, SPL Engineering, SPL Positioning, HAICC and Wittgenstein entries, which had let the same term drift between pages. The A-Z returns when vocabularies at the level of language games become worthwhile.
 
 ## Internal structure is not public
 

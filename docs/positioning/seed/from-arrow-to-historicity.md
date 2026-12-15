@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-11-29
+lastmod: 2026-12-15
 title: "From Arrow to Historicity"
 description: "How the thermodynamic arrow of time connects to historicity: decoherence, branch systems, the asymmetry of traces, and how systems retain their structure."
 ---
@@ -9,7 +9,7 @@ description: "How the thermodynamic arrow of time connects to historicity: decoh
 
 # From Arrow to Historicity
 
-SPLectrum reads historicity as anchored in irreversibility, with a gradient above the anchor. The world we live in is anchored in irreversibility: processes that leave no trace and can undo themselves turn up only at its fringes, as a limit, and experience and shared tools sit inside it, in the decoherence, the quantum coupling of the many. Above the anchor retention comes in degrees — a record held in an environment, a lasting physical or chemical change in a stone, retention an organism actively maintains — and where no active process can be seen taking up what is retained, the retention reads as static. The basic laws stay reversible throughout; the irreversibility is effective. The [arrow of time](/positioning/seed/the-arrow-of-time/) shows irreversibility emerging in statistical systems through entropy; the literature below connects that arrow to historicity — the capacity of systems to retain traces, accumulate structure, and become historical.
+SPLectrum reads historicity as anchored in irreversibility. The world we live in is anchored in irreversibility: processes that leave no trace and can undo themselves turn up only at its fringes, as a limit, and experience and shared tools sit inside it, in the decoherence, the quantum coupling of the many. Where an interaction is irreversible, something is retained: a record held in an environment, a lasting physical or chemical change in a stone, the structure an organism maintains. Retention can flow into understanding, a system doing something with what it has retained; how it does so is not yet something to state without speculation. The basic laws stay reversible throughout; the irreversibility is effective. The [arrow of time](/positioning/seed/the-arrow-of-time/) shows irreversibility emerging in statistical systems through entropy; the literature below connects that arrow to historicity — the capacity of systems to retain traces, accumulate structure, and become historical.
 
 ## From irreversibility to traces
 
@@ -21,15 +21,15 @@ Beneath the classical trace sits a quantum one. In the [decoherence](https://pla
 
 Traces are where thermodynamics and information meet. [Carlo Rovelli](/positioning/persons/r/rovelli/) took up how records form in "[Memory and Entropy](https://www.mdpi.com/1099-4300/24/8/1022)" (*Entropy* 24(8):1022, 2022): trace formation needs no more than systems separation, temperature differences and long thermalisation times — "sufficient conditions", he writes, "largely satisfied in our universe". The mechanism, in his words, "transforms low entropy into available information."
 
-## From traces to retention
+## From retention to learning
 
-A trace is passive — it is left behind. Retention is active — it is carried forward. The literature marks the step.
+A fossil retains information about the past because entropy deposited it there. The literature marks a further step: systems that do something with what they retain.
 
 [Schrödinger](/positioning/persons/s/schrodinger/) marked it in *What is Life?* (1944): a living organism avoids equilibrium by feeding on negative entropy. It does not merely carry traces — it actively maintains its own order, importing low entropy from its environment and exporting high entropy in return. The organism is not a branch system drifting toward equilibrium; it is a system that sustains its own distance from equilibrium.
 
 [Prigogine](/positioning/persons/p/prigogine/) generalised the point. Dissipative structures maintain themselves far from equilibrium through continuous entropy exchange. In *From Being to Becoming* (1980), he frames this as the difference between a physics of being — deterministic, time-symmetric, without history — and a physics of becoming, where irreversibility makes structure, novelty, and evolution possible. "It is precisely through irreversible processes associated with the arrow of time that nature achieves its most delicate and complex structures" (*The End of Certainty*, 1997).
 
-The step from trace to retention is the step from passive imprint to active maintenance. A fossil retains information about the past because entropy deposited it there. An organism retains information about its past because it actively sustains the conditions for retention — at thermodynamic cost.
+A fossil retains information about the past because entropy deposited it there. An organism retains information about its past and sustains the conditions for retaining it, at thermodynamic cost; what it retains can feed into what it does next.
 
 ## From retention to historicity
 

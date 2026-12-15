@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-05-12
+lastmod: 2026-12-15
 title: "Vocabulary — Concepts"
 description: "Cross-cutting concepts in SPLectrum's treatment of vocabulary."
 ---
@@ -11,5 +11,5 @@ description: "Cross-cutting concepts in SPLectrum's treatment of vocabulary."
 
 Cross-cutting concepts in SPLectrum's treatment of vocabulary.
 
-- [What is a vocabulary?](/vocabulary/concepts/what-is-a-vocabulary/) — working definition: concepts that label the relational they represent. The static view.
-- [Structure](/vocabulary/concepts/structure/) — concepts, relations, vocabulary, language; the category-theoretic view.
+- [What is a vocabulary?](/vocabulary/concepts/what-is-a-vocabulary/) — working definition: the concepts of a language game made explicit, concepts that label the relational they represent. The game seen at rest.
+- [Structure](/vocabulary/concepts/structure/) — concepts, concept sets, algorithms, vocabulary; the category-theoretic view.

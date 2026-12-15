@@ -21,6 +21,8 @@ All three sections take the same structure:
 
 A-Z is the navigation/orientation layer — brief entries with pointers. Concepts is the discursive treatment of cross-cutting ideas. Types is categorisation overviews. The depth lives in concept and type pages; A-Z entries are short.
 
+**Vocabulary, for now (2026-12-15).** Vocabulary does not take the shared shape yet. It holds a landing page, the SPLectrum Glossary (`/vocabulary/splectrum/`: SPLectrum's own terms in one place, kept for site consistency) and concept pages; and the HAICC Platform Glossary (`/vocabulary/haicc-platform/`): the engineering terms. All glossaries live here; other sections point to them rather than holding their own. Vocabularies at the level of language games, where the specific meanings of concepts live, are the long-run aim; the A-Z and types come back when the language toolkit is developed enough to make that level worthwhile. The A-Z criterion below stays as the rule for that time.
+
 ## A-Z editorial criteria
 
 Each section's A-Z has its own criterion for what earns an entry:

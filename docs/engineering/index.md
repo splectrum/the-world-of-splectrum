@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-11-28
+lastmod: 2026-12-15
 title: "Engineering"
 description: "SPLectrum engineering: the HAICC platform, built for AI autonomy, with Mycelium as its data repository concept and SPLectral for interaction."
 ---
@@ -26,6 +26,8 @@ What is being built now is a family of self-contained packages, **base**, the fi
 **SPLectrum** — the language layer, still to come.
 
 **[Vision](/engineering/vision/)** — where the platform is going: the planes as platforms, data-driven processing, peers and devices, private data, AI inside the platform, the language layer.
+
+**[HAICC Platform Glossary](/vocabulary/haicc-platform/)** — the terms of the platform, Mycelium, and the seed's terms translated into data, in the [Vocabulary](/vocabulary/) section with the other glossaries.
 
 **[Our Software](/engineering/our-software/)** — the GitHub organisations our software lives in and what each is for.
 

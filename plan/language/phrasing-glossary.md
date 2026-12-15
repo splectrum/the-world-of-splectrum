@@ -1,0 +1,91 @@
+# Phrasing glossary: the terms of the line-to-structure work
+
+The published form is the SPLectrum vocabulary on the site (`docs/vocabulary/splectrum/`); this glossary is where terms are settled first.
+
+Working glossary, started 2026-12-15. It holds the terms being settled in discussion, so that the existing pages can be brought into one phrasing before the new material goes in. Each entry gives the current phrasing, its status, and the wordings it replaces.
+
+**Marks:** **[A]** Jules's position, verbatim or near-verbatim; **[S]** Claude's proposal, to be confirmed.
+**Status:** **settled** (agreed in discussion, with the date); **proposed** (on the table, not yet agreed); **open** (a question).
+
+Register throughout: "is like" first. The entries say what each term is like and how the terms hold together, not the exact mechanism.
+
+---
+
+## The terms
+
+### Concept
+- **Phrasing.** A static wrapper around relations: a label. It lets a set of relations be handled as one (called up, passed on, combined). [A] "Concept on its own is rather static; it helps to label." [S] Static, a handle; not "merely" a label. Through its relations it takes part in language games, with a role in each; one concept can take part in many games.
+- **Status.** Settled 2026-12-14 (one thing, two emphases: wrapper and participant); "label" wording 2026-12-15.
+- **Replaces.** "Concepts are bounded units"; "two senses of concept"; "concepts are bags of relations" (101, P1) to be checked against "wrapper".
+
+### Concept set
+- **Phrasing.** [A] The concepts contained within one language game: its participants.
+- **Status.** Settled 2026-12-15.
+- **Replaces.** "Concept set" as the general quasi-static unit (the consolidation's use); that role now goes to vocabulary.
+
+### Algorithm
+- **Phrasing.** [A] The rules and interactions within one language game. [S] Rules being carried out, step by step, needing no insight to run (the technical sense fits: insight belongs to the finding, not the running). Compiled: equivalent in what it does, not a copy of any explanation of it.
+- **Status.** Proposed 2026-12-15.
+- **Replaces.** "Algorithm" as the whole unit (consolidation § 3), now the language game.
+
+### Language game
+- **Phrasing.** [A] The unit of language in motion. [S] Concept set and algorithm in play. Like a game: pieces, rules, play, move by move, each move opening some next moves and closing others.
+- **Status.** Settled as the term 2026-12-14 (over "practice"); "unit in motion" 2026-12-15. To be defined once, plainly, on the site.
+- **Register words.** *Language game* in philosophy and on the seed; *algorithm* where cost or measurement matters; *protocol* in engineering (consolidation § 2).
+- **Replaces.** "Practice" as the general term.
+
+### Concept set and algorithm: one structure
+- **Phrasing.** [S] Not two parts. A concept is its relations, wrapped; the algorithm is the same relations, exercised as rules. The concept set is the game seen at rest, the algorithm the game seen in motion.
+- **Status.** Proposed 2026-12-15.
+
+### Vocabulary
+- **Phrasing.** [S] The concept set of a language game made explicit: one vocabulary per language game (the Vocabulary section's own principle). A vocabulary is the game seen at rest; at rest does not mean inert, labelling is how differentiation becomes durable.
+- **Status.** Proposed 2026-12-15; on the site (SPLectrum vocabulary, *What is a vocabulary?*, *Structure*) for Jules's review.
+- **Replaces.** "A language's concepts at rest, across all its games" (proposed earlier the same day).
+
+### Language
+- **Phrasing.** [S] The relational medium: where language games run, and the line through which structure is built and shared (only a line can be sent).
+- **Status.** Proposed 2026-12-15.
+- **Open.** The seed's original wording calls a language "a language game unit"; the SPLectrum vocabulary entry now reads it as a language at its smallest. Jules's call whether the seed keeps that wording.
+
+### Medium
+- **Phrasing.** [A] Language as medium is the expression layer, most probably the linear expression: like a carrier (natural language and the like). The shared voice is a modulation on top of it. [A] In P2, language is the carrier of that linear expression layer; P2's wording stays.
+- **Status.** Settled 2026-12-15 (conflict 1 of `submissions/glossary-term-inventory.md`); applied to the shared voice page ("A modulation, not a medium") and the SPLectrum Glossary (medium, language).
+- **Replaces.** "A medium is neutral and carries whatever is put through it" as a contrast to language (shared voice); "language: the relational medium" (glossary).
+
+### Experience, retention, learning, reality
+- **Phrasing.** [A] Experience is used in the sense of "relations at work", always with an implicit assumption of lingering; reversible interactions are not experience; something has to be retained for learning to take place, and not only in brains. [S] Experience: relations at work, lingering. Retention: what is kept of an interaction, beginning with irreversibility; static on its own. Learning: retention flowing into understanding. Reality: the totality retained, embedded in language, much of it from the shared tools.
+- **Status.** Settled 2026-12-15 (conflict 2 of `submissions/glossary-term-inventory.md`); entries in the SPLectrum Glossary; page wordings to follow.
+- **Applied 2026-12-15.** Basal cognition ring ("whatever the subject and whatever its language"), the 101 P2 ("Experience is where we live the reality.", Jules's wording), the epistemology pillar ("what it has retained, embedded in language").
+- **Retention, settled 2026-12-15.** [A] Retention is retention, like knowledge not progressing towards understanding; the degree lies on the understanding side, in doing something with the retained. Historicity and retention are anchored in irreversibility; retention can flow into understanding, but the detail is not stated without speculation: non-committal. No degrees narrative, no judging what is taken up. Applied to From Arrow to Historicity (opening; section "From retention to learning") and the glossary (retention, learning, experience).
+- **Historicity, settled 2026-12-15.** [A] Historicity is leaving traces of what happened before (tied to irreversibility); retention is the act. What is retained is information, which can then travel along the line of meaning, knowledge and so on. Applied to the seed historicity page and the glossary (historicity, retention).
+- **Replaces.** Experience as bare interaction (basal cognition ring); historicity as "the capacity to retain" and the chain "retention becomes memory, memory enables interpretation, interpretation builds reality" (seed historicity page).
+
+### Information, knowledge, understanding
+- **Phrasing.** Information: what comes in, the line. Knowledge: the structure held, at rest. Understanding: the same structure in play. [A] Knowledge and understanding have the same duality as a concept: one thing, with the emphasis on the static or the dynamic. [S] A held structure is understanding to the extent it can be put in play: knowledge repeats, understanding generates for cases it has not seen.
+- **Status.** Settled 2026-12-14.
+- **Replaces.** Information, knowledge, understanding as a three-step ladder; knowledge as "information that already carries meaning, not yet understanding" (to be read in the later form); "knowledge is information the subject turns into concepts" (seed original and cognition pages: open whether it stays with a sentence added).
+
+### Continuation
+- **Phrasing.** [S] The dynamic: the step to what comes next, taken again and again, each step weighted by what could follow. Low entropy is the trodden path; high entropy the "could be".
+- **Status.** Proposed.
+
+### The Yoneda lemma, at rest and in motion
+- **Phrasing.** [S] At rest: a concept is known by its relations. In motion: a text is known by where it can go, the relations being continuations. The first is what a concept is like; the second is what meaning does.
+- **Status.** Proposed 2026-12-15.
+
+### Compiling and generating
+- **Phrasing.** Compiling: from explanation (or experience) to algorithm, through training; learning. Generating: from algorithm to explanation, text others can compile. Grokking: compiling straight from experience, which may be what insight is.
+- **Status.** Proposed (consolidation § 4).
+
+### Bottom line
+- **Phrasing.** [A] There is always a bottom line: machine code under a programming language; for us, the senses and the body. [S] Relations all the way up, anchored in a bottom line; never "nothing but relations" (brain research has relations bound to fillers with content of their own).
+- **Status.** Settled as a position; the "anchored" wording proposed 2026-12-15.
+
+---
+
+## Open
+
+- Whether "language game" carries SPLectrum's own sense explicitly on the site (bottom line, compiling, levels), and where it is first defined.
+- Where the cycle of compiling and generating is first stated: seed, reality or the bottom row.
+- Above level one: several subjects each with a language, convergence, translation between languages (P3, P4). No outside work has it; the Benjamin work is the first step in.

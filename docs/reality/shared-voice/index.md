@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-09-27
+lastmod: 2026-12-15
 title: "The Shared Voice"
 description: "Common understanding as a language in its own right: a shared voice built between subjects by interaction, where agreement and disagreement happen."
 ---
@@ -15,11 +15,11 @@ Each of us has a voice of our own. We create, understand and speak in a language
 
 ---
 
-## A language, not a medium
+## A modulation, not a medium
 
-Whatever is understood in common has to be expressible, and the tools of expression are what a language is. There is no intermediate place where understanding is shared but unsaid. So a common understanding maps to a language, implicitly or explicitly, and it is a language game in its own right: with its own moves, its own competence, its own boundaries. Each subject stands to it as to any game it does not wholly own. Nobody speaks the shared voice alone, and nobody speaks only it.
+Whatever is understood in common has to be expressible, and the tools of expression are what a language is. There is no intermediate place where understanding is shared but unsaid. So a common understanding maps to language, implicitly or explicitly: a set of language games in their own right, with their own moves, their own competence, their own boundaries. Each subject stands to them as to any game it does not wholly own. Nobody speaks the shared voice alone, and nobody speaks only it.
 
-That is why it is a voice and not a medium. A medium is neutral and carries whatever is put through it. The shared voice carries content of its own and runs up against edges of its own.
+That is why it is a voice and not a medium. The medium is the expression layer, the line that carries whatever is put on it, like a carrier wave. The shared voice is a modulation on top of it: games played in it, carrying content of their own and running up against edges of their own.
 
 ## Built, not given
 
