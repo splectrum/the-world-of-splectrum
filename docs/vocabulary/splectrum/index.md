@@ -21,7 +21,7 @@ SPLectrum's own vocabulary, across the [seed](/seed/), language and cognition, a
 
 <span id="close-affinity">**Close affinity**</span> *(positioning)* — The resonance ring at one remove from the seed: SPLectrum's own positions (the core values, the pillars) read across the field.
 
-<span id="cognition">**Cognition**</span> *(seed, P2)* — The process of acquiring [knowledge](#knowledge) and [understanding](#understanding) through experience. Always already running: no separation between being in language, experiencing reality and making sense of it; each subject runs its own. See [the seed and cognition](/seed/cognition/).
+<span id="cognition">**Cognition**</span> *(seed, P2)* — The process of acquiring [knowledge](#knowledge) and [understanding](#understanding) through experience. See [the seed and cognition](/seed/cognition/).
 
 <span id="concept">**Concept**</span> *(language)* — A static wrapper around relations: a label. It identifies a set of relations and lets them be handled as one, called up, passed on, combined. Not a building block: a concept is exhausted by its place among the others. Through its relations a concept takes part in [language games](#language-game), with a role in each.
 
