@@ -45,17 +45,9 @@ The anti-fascism was philosophically grounded: "liberty is the form of the moral
 
 **Gramsci** acknowledged being "tendentially somewhat Crocean" early on, adopting Croce's critique of positivism and his emphasis on culture's centrality. But the *Prison Notebooks* constituted an "Anti-Croce" project: Croce wrote about consensual liberal hegemony while erasing class conflict — the violence that actually brought bourgeois society into being. Gramsci absorbed the emphasis on culture and intellectual leadership and turned it into a tool for analysing class power.
 
-**The analytic tradition** largely set Croce aside along with idealism generally. His dogmatic early presentation alienated readers, and the identity of intuition-expression appeared untestable. **Structuralism** challenged from the opposite direction: where Croce located meaning in the individual expressive act, [Saussure](/positioning/persons/s/saussure/) emphasised the system of differential relations that makes individual speech possible.
+**The analytic tradition** largely set Croce aside along with idealism generally. Richard Wollheim's *Art and Its Objects* (1968) characterised the "Croce-Collingwood theory" as claiming the work of art is an inner mental state that may be externalised but need not be. His dogmatic early presentation alienated readers, and the identity of intuition-expression appeared untestable. **Structuralism** challenged from the opposite direction: where Croce located meaning in the individual expressive act, [Saussure](/positioning/persons/s/saussure/) emphasised the system of differential relations that makes individual speech possible.
 
 **The privacy problem.** If works of art are identical with individual intuitions, they become necessarily private. Different spectators cannot access the same artwork but only their respective intuitions, making comparison impossible and rendering art, as one critic put it, "a domain of fancy without any check upon vanity."
-
----
-
-## Where Croce stops
-
-The identification of aesthetics with linguistics genuinely illuminates why a single well-made sentence can have the force of a poem, and why a poorly made poem can have no force at all. It gives aesthetics a philosophical dignity previously reserved for logic. And placing aesthetics first means every concept, every judgment, every moral act rests on a bed of formed images — art is a condition of knowledge, not a supplement to it.
-
-By making the work of art complete at the moment of internal formulation — before any canvas is touched, any word written down — Croce relocates making and reception to the practical domain. The sculptor's encounter with stone, the poet's negotiation with inherited language, the way material constraint shapes expression — these are "externalisation," not aesthetics.
 
 ---
 

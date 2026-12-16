@@ -10,7 +10,7 @@ The working list for `process/person-housekeeping.md`: who is next, and what is 
 
 ## Done, first cycle
 
-Whitehead (pilot, 2026-11-25), Heidegger, Wittgenstein, Rorty (2026-11-27/28), Stengers, Merleau-Ponty, James (2026-12-04/05), Bergson, Husserl, Rovelli, Peirce (2026-12-05/07), Kant (2026-12-16, the first background round), Gadamer, Hegel (2026-12-16). Open on their pages:
+Whitehead (pilot, 2026-11-25), Heidegger, Wittgenstein, Rorty (2026-11-27/28), Stengers, Merleau-Ponty, James (2026-12-04/05), Bergson, Husserl, Rovelli, Peirce (2026-12-05/07), Kant (2026-12-16, the first background round), Gadamer, Hegel, Descartes (2026-12-16). Open on their pages:
 
 - **Alfred North Whitehead (1861–1947)**: the *Process and Reality* preface, "I am also greatly indebted to Bergson, William James, and John Dewey" (pp. vii–viii), to back on the page; it also settles the James flag "James directly influenced Whitehead" (Bergson round).
 - **Martin Heidegger (1889–1976)**: optional, Jules's call: his side of the break with Husserl, the 1923 letter to Löwith (as the SEP quotes it from Sheehan) (Husserl round).
@@ -25,12 +25,12 @@ Whitehead (pilot, 2026-11-25), Heidegger, Wittgenstein, Rorty (2026-11-27/28), S
 - **Immanuel Kant (1724–1804)**: to research when their own pages come up: the shared sense behind the judgment of taste (sensus communis, universal communicability; for sharing and the Arendt reading), the "I think" and the unity of apperception (for the subjectivity piece), time as a form of intuition (for the Time doorway). Jules's call: his antisemitic remarks (*Anthropology*, AA VII 205), left out, context unchecked.
 - **Hans-Georg Gadamer (1900–2002)**: to research when their strand comes up: experience (*Erfahrung*) as openness (*Truth and Method* pp. 350–351); his debt to and criticism of Dilthey, told only on Dilthey's page. For the translation-theory check and the Benjamin work: on untranslatability he grants that a word seems inseparable from its thing, then calls the conclusion specious, since understanding across languages shows "the superior universality with which reason rises above the limitations of any given language" (*Truth and Method*, Continuum 2004, p. 403) [C]. Lending-only: *Reason in the Age of Science* p. 105.
 - **G. W. F. Hegel (1770–1831)**: to add when a source is in hand: "Substance … equally as Subject" (*Phenomenology* § 17) and "I that is We, and We that is I" (§ 177; belonging). Found in his round, for other pages: Spinoza l.12, Hegel calling his principle "of infinite importance", unverified; Schiller l.42/58 gives Houlgate's phrase "the direct sensuous manifestation of freedom" as what Hegel argued; seed ring From arrow to historicity l.42 cites the site's own sentence ("Nothing is simply left behind…") to the *Science of Logic*, the checked Miller quotation on his page can replace it; Heraclitus l.14 says Hegel claimed him as a predecessor, which his page does not back.
+- **René Descartes (1596–1650)**: to add when a source is in hand: the senses' positive role (*Meditations* VI), will and error (*Meditations* IV), Kant and Hume among the critics; for the AI strand the second machine test, reason as a universal instrument; for the language strand the letter of 1629 on a universal language. Jules's call: post 04-06 l.17, a mechanistic world "poses no threat to theologians", against the held-back *World* (1633), Utrecht (1642) and the Index (1663); left as a dated record.
 
 ## Queue (SPLectrum-side inbound links)
 
 | # | Person | Inbound | lastmod | Known flags |
 |---|---|---|---|---|
-| 4 | [René Descartes (1596–1650)](/positioning/persons/d/descartes/) | 6 | 2026-10-27 |  |
 | 5 | [John Dewey (1859–1952)](/positioning/persons/d/dewey/) | 6 | 2026-10-19 |  |
 | 6 | [Bertrand Russell (1872–1970)](/positioning/persons/r/russell/) | 6 | 2026-10-27 | line 22 "inherited"; line 38 "rejected this entirely" and Rorty "took the rejection further": Rorty's own *Mirror* p. 8 sentence is the candidate (Rorty round); silent on James: the truth controversy, *The Analysis of Mind* (James round); silent on *The Philosophy of Bergson* (1912) (Bergson round); does not name Quine (gaps run) |
 | 7 | [Hilary Putnam (1926–2016)](/positioning/persons/p/putnam/) | 5 | 2026-10-19 | "the commonsense realism of James" leans on James with no anchor on his page (James round) |
@@ -50,17 +50,17 @@ Whitehead (pilot, 2026-11-25), Heidegger, Wittgenstein, Rorty (2026-11-27/28), S
 | 21 | [Jürgen Habermas (1929–2026)](/positioning/persons/h/habermas/) | 3 | 2026-11-21 | page-voice grading on line 12 (Rorty round) |
 | 22 | [Stephen Hawking (1942–2018)](/positioning/persons/h/hawking/) | 3 | 2026-10-18 |  |
 | 23 | [Gottfried Wilhelm Leibniz (1646–1716)](/positioning/persons/l/leibniz/) | 3 | 2026-10-24 | lists Rovelli in See also with no body support (Rovelli round); site review B: lead to be selected by SPLectrum's use |
-| 24 | [Pamela Lyon](/positioning/persons/l/lyon/) | 3 | 2026-08-22 | **priority**: l.12 "basal cognition, her coinage" has no source; earliest uses found are Levin's (2019), citing her for the field; settle with Lyon and Cheng 2023 (*Animal Cognition*); the only place on the site that says it (gaps run) |
+| 24 | [Pamela Lyon](/positioning/persons/l/lyon/) | 3 | 2026-08-22 | the coinage is hers (workshop, June 2018; she says so in *Biological Theory* 2025, Lyon and Cheng 2023, *Scientific American*); open: l.24 "familiar with, valuing, exploiting" given to the 2006 paper, found in the 2015 one; l.12 "done more than anyone to convene" and l.28 "lead guest editor", "most basic entry" unsourced; her regret over the label ("it's all cognition", 2025) worth a sentence |
 | 25 | [James Clerk Maxwell (1831–1879)](/positioning/persons/m/maxwell/) | 3 | 2026-05-27 | site review B: contradiction to resolve: against the thermodynamics subject (with Landauer, Bennett) |
 | 26 | [Thomas Nagel (1937–)](/positioning/persons/n/nagel/) | 3 | 2026-11-27 | Rorty readings without a source (Rorty round); site review B: index keywords |
 | 27 | [Isaac Newton (1642–1727)](/positioning/persons/n/newton/) | 3 | 2026-10-27 | site review B: unnecessary detail (first targets) |
 | 28 | [Jean Piaget (1896–1980)](/positioning/persons/p/piaget/) | 3 | 2026-07-03 |  |
-| 29 | [Claude Shannon (1916–2001)](/positioning/persons/s/shannon/) | 3 | 2026-05-28 | site review B: unnecessary detail (first targets) |
+| 29 | [Claude Shannon (1916–2001)](/positioning/persons/s/shannon/) | 3 | 2026-05-28 | site review B: unnecessary detail (first targets); semantic information (Bar-Hillel and Carnap) as reception, unchecked (closer pilot) |
 | 30 | [Michael Tomasello (1950–)](/positioning/persons/t/tomasello/) | 3 | 2026-07-03 | site review B: unnecessary detail (first targets) |
 | 31 | [Lev Vygotsky (1896–1934)](/positioning/persons/v/vygotsky/) | 3 | 2026-06-28 | site review B: unnecessary detail (first targets) |
 | 32 | [Thomas Aquinas (1225–1274)](/positioning/persons/a/aquinas/) | 2 | 2026-10-27 |  |
 | 33 | [Mikhail Bakhtin (1895–1975)](/positioning/persons/b/bakhtin/) | 2 | 2026-06-13 |  |
-| 34 | [Isaiah Berlin (1909–1997)](/positioning/persons/b/berlin/) | 2 | 2026-05-26 |  |
+| 34 | [Isaiah Berlin (1909–1997)](/positioning/persons/b/berlin/) | 2 | 2026-05-26 | Crowder's dilemma: check at source; Taylor's essay without reference (closer pilot) |
 | 35 | [C. D. Broad (1887–1971)](/positioning/persons/b/broad/) | 2 | 2026-09-09 |  |
 | 36 | [Ernst Cassirer (1874–1945)](/positioning/persons/c/cassirer/) | 2 | 2026-05-27 | site review B: contradiction to resolve: internal contradiction |
 | 37 | [R. G. Collingwood (1889–1943)](/positioning/persons/c/collingwood/) | 2 | 2026-10-27 | site review B: contradiction to resolve: internal contradiction; site review A10: report only what he held; the page-voice argument for the subordination thesis goes |
@@ -68,7 +68,7 @@ Whitehead (pilot, 2026-11-25), Heidegger, Wittgenstein, Rorty (2026-11-27/28), S
 | 39 | [Daniel Dennett (1942–2024)](/positioning/persons/d/dennett/) | 2 | 2026-10-12 |  |
 | 40 | [Albert Einstein (1879–1955)](/positioning/persons/e/einstein/) | 2 | 2026-05-28 | silent on 6 April 1922; point to Bergson (Bergson round) |
 | 41 | [Paul Feyerabend (1924–1994)](/positioning/persons/f/feyerabend/) | 2 | 2026-05-15 |  |
-| 42 | [Karl Friston (b. 1959)](/positioning/persons/f/friston/) | 2 | 2026-08-20 |  |
+| 42 | [Karl Friston (b. 1959)](/positioning/persons/f/friston/) | 2 | 2026-08-20 | dark room: name the critics (Klein 2018? Sun and Firestone 2020?) and the reply (Friston, Thornton and Clark 2012?) (closer pilot) |
 | 43 | [Galileo Galilei (1564–1642)](/positioning/persons/g/galileo/) | 2 | 2026-10-27 | site review B: unnecessary detail (first targets) |
 | 44 | [Josiah Willard Gibbs (1839–1903)](/positioning/persons/g/gibbs/) | 2 | 2026-05-27 |  |
 | 45 | [David Hume (1711–1776)](/positioning/persons/h/hume/) | 2 | 2026-10-19 |  |
@@ -116,7 +116,7 @@ Whitehead (pilot, 2026-11-25), Heidegger, Wittgenstein, Rorty (2026-11-27/28), S
 | 87 | [Cornelius Castoriadis (1922–1997)](/positioning/persons/c/castoriadis/) | 1 | 2026-06-13 |  |
 | 88 | [David Chalmers (1966–)](/positioning/persons/c/chalmers/) | 1 | 2026-09-09 |  |
 | 89 | [Noam Chomsky (1928–)](/positioning/persons/c/chomsky/) | 1 | 2026-07-17 |  |
-| 90 | [Benedetto Croce (1866–1952)](/positioning/persons/c/croce/) | 1 | 2026-06-11 | site review A10: report only what he held; the page-voice argument for the subordination thesis goes |
+| 90 | [Benedetto Croce (1866–1952)](/positioning/persons/c/croce/) | 1 | 2026-06-11 | site review A10: report only what he held; the page-voice argument for the subordination thesis goes; "as one critic put it, 'a domain of fancy…'" has no source (closer pilot) |
 | 91 | [Lee Cronin (1973–)](/positioning/persons/c/cronin/) | 1 | 2026-05-26 |  |
 | 92 | [Louis de Broglie (1892–1987)](/positioning/persons/d/de-broglie/) | 1 | 2026-05-28 |  |
 | 93 | [Émile Durkheim (1858–1917)](/positioning/persons/d/durkheim/) | 1 | 2026-09-09 |  |
@@ -152,7 +152,7 @@ Whitehead (pilot, 2026-11-25), Heidegger, Wittgenstein, Rorty (2026-11-27/28), S
 | 123 | [B.F. Skinner (1904–1990)](/positioning/persons/s/skinner/) | 1 | 2026-06-28 | site review B: unnecessary detail (first targets) |
 | 124 | [Herbert Spencer (1820–1903)](/positioning/persons/s/spencer/) | 1 | 2026-09-28 |  |
 | 125 | [Baruch Spinoza (1632–1677)](/positioning/persons/s/spinoza/) | 1 | 2026-05-15 | page-voice verdict "Bergson's creative evolution restored genuine novelty" (Bergson round); site review B: lead to be selected by SPLectrum's use |
-| 126 | [Charles Taylor (1931–)](/positioning/persons/t/taylor/) | 1 | 2026-06-13 |  |
+| 126 | [Charles Taylor (1931–)](/positioning/persons/t/taylor/) | 1 | 2026-06-13 | no reception on the page; his critique of negative liberty, told on Berlin's page, is missing (closer pilot) |
 | 127 | [John B. Watson (1878–1958)](/positioning/persons/w/watson/) | 1 | 2026-06-28 | site review B: unnecessary detail (first targets) |
 | 128 | [Bernard Williams (1929–2003)](/positioning/persons/w/williams-b/) | 1 | 2026-07-03 |  |
 | 129 | [David B. Wong (1949–)](/positioning/persons/w/wong/) | 1 | 2026-10-12 |  |
@@ -189,7 +189,7 @@ Linked only from other person or subject pages. Last in the cycle, or raised und
 | [Francis Crick (1916–2004)](/positioning/persons/c/crick/) | 2026-05-28 |  |
 | [Doug Cutting (1961–)](/positioning/persons/c/cutting/) | 2026-05-29 |  |
 | [Robert Dahl (1915–2014)](/positioning/persons/d/dahl/) | 2026-05-27 |  |
-| [Charles Darwin (1809–1882)](/positioning/persons/d/darwin/) | 2026-05-15 |  |
+| [Charles Darwin (1809–1882)](/positioning/persons/d/darwin/) | 2026-05-15 | pangenesis and *The Variation of Animals and Plants under Domestication* (1868) missing; critics for a closer: Jenkin (blending), Kelvin (age of the Earth), unchecked (closer pilot) |
 | [Richard Dawkins (1941–)](/positioning/persons/d/dawkins/) | 2026-05-26 |  |
 | [Paul de Man (1919–1983)](/positioning/persons/d/de-man/) | 2026-10-12 |  |
 | [Hugo de Vries (1848–1935)](/positioning/persons/d/de-vries/) | 2026-05-28 |  |
@@ -341,5 +341,5 @@ Linked only from other person or subject pages. Last in the cycle, or raised und
 | [Carl Woese (1928–2012)](/positioning/persons/w/woese/) | 2026-05-27 |  |
 | [Stephen Wolfram (1959–)](/positioning/persons/w/wolfram/) | 2026-06-13 |  |
 | [Sewall Wright (1889–1988)](/positioning/persons/w/wright/) | 2026-05-26 | "anticipated" l.62 (gaps run) |
-| [V. C. Wynne-Edwards (1906–1997)](/positioning/persons/w/wynne-edwards/) | 2026-05-26 | site review A9: unlinked; hook: group selection, to be linked from the subject or ring that uses it |
+| [V. C. Wynne-Edwards (1906–1997)](/positioning/persons/w/wynne-edwards/) | 2026-05-26 | site review A9: unlinked; hook: group selection, to be linked from the subject or ring that uses it; Maynard Smith (1964) and Lack as respondents, unchecked; "Wilson person page" links E. O. Wilson, the revival is D. S. Wilson's (closer pilot) |
 | [Hector Zenil (1979–)](/positioning/persons/z/zenil/) | 2026-05-26 |  |

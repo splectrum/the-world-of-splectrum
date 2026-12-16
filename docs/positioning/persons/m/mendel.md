@@ -45,6 +45,8 @@ Why was the 1866 paper ignored? Several factors: it was published in a provincia
 
 The rediscovery came in 1900, when three botanists — [Hugo de Vries](/positioning/persons/d/de-vries/) in the Netherlands, [Carl Correns](https://en.wikipedia.org/wiki/Carl_Correns) in Germany, and [Erich von Tschermak](https://en.wikipedia.org/wiki/Erich_von_Tschermak) in Austria — independently replicated Mendel's results and found his 1866 paper in the literature. Each acknowledged Mendel's priority. [William Bateson](/positioning/persons/b/bateson-w/) in England became Mendel's most vigorous advocate, coining the term "genetics" in 1905.
 
+The identification of chromosomes as the carriers of hereditary information came with Theodor Boveri and Walter Sutton around 1902–03. The identification of DNA as the molecular substrate came in 1944 (Avery, MacLeod, and McCarty) and 1953 (Watson and Crick).
+
 The rediscovery created a problem rather than solving one. Mendelian inheritance appeared to involve discrete, all-or-nothing factors — a pea is either round or wrinkled. Darwinian natural selection seemed to require continuous, graded variation. The Mendelian-biometrician debate that followed (1900–1918, roughly) was bitter, with Bateson's Mendelians and [Karl Pearson's](/positioning/persons/p/pearson/) biometricians each convinced the other's framework was wrong. The resolution came with Fisher's 1918 paper "The correlation between relatives on the supposition of Mendelian inheritance," which demonstrated mathematically that continuous variation arises from the combined effects of many Mendelian genes, each of small effect. The integration is treated fully at [The Integration with Genetics](/positioning/subjects/d/darwinism/integration-with-genetics/).
 
 ---
@@ -52,12 +54,6 @@ The rediscovery created a problem rather than solving one. Mendelian inheritance
 ## The too-good-data question
 
 Fisher, in a 1936 paper, noted that Mendel's reported ratios were suspiciously close to their theoretical expectations — closer than random sampling would typically produce. The statistical probability of obtaining results as good as Mendel's, across all his experiments, was low. Fisher suggested (diplomatically) that an assistant may have unconsciously biased the counts. The question has been debated by historians and statisticians since. Some defend Mendel's data as falling within acceptable limits; others accept that some unconscious or deliberate selection of data likely occurred. The issue does not affect the validity of Mendel's laws — they have been confirmed by thousands of subsequent experiments — but it complicates the historical record.
-
----
-
-## Where Mendel stops
-
-Mendel described the laws of inheritance but could not identify the physical basis of the hereditary factors he postulated. What the factors are, where they reside, how they replicate, and how they produce their effects on the organism — all this lay beyond the reach of 1860s biology. The identification of chromosomes as the carriers of hereditary information came with Theodor Boveri and Walter Sutton around 1902–03. The identification of DNA as the molecular substrate came in 1944 (Avery, MacLeod, and McCarty) and 1953 (Watson and Crick). Mendel's contribution is the logic of inheritance — the combinatorial rules by which factors segregate and assort. The material basis, the mechanism of expression, and the relationship between genotype and phenotype were questions his framework posed but could not answer.
 
 ---
 

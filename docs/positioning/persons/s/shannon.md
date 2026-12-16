@@ -27,6 +27,8 @@ Appointed professor at MIT (1956), where he remained until retirement. Shannon w
 
 Published in two parts in the *Bell System Technical Journal* (July and October 1948). Republished as a book with Warren Weaver's popular introduction (*The Mathematical Theory of Communication*, University of Illinois Press, 1949). The paper declares communication theory "heavily indebted" to [Norbert Wiener](/positioning/persons/w/wiener/), whose wartime report on prediction and filtering gave "the first clear-cut formulation of communication theory as a statistical problem" (Part III, note 4).
 
+From the introduction of the 1948 paper: "The fundamental problem of communication is that of reproducing at one point either exactly or approximately a message selected at another point. Frequently the messages have meaning; that is they refer to or are correlated according to some system with certain physical or conceptual entities. These semantic aspects of communication are irrelevant to the engineering problem." The theory measures how much information a message carries, not what it means.
+
 **The source coding theorem.** The amount of information produced by a source can be quantified by its entropy: H = −Σ p_i log p_i, where p_i is the probability of the i-th message. A source that produces equiprobable messages has maximum entropy (maximum uncertainty, maximum information per message). A source whose output is perfectly predictable has zero entropy (no uncertainty, no information). Shannon adopted John Tukey's term **bit** (binary digit) as the fundamental unit of information — the amount of information gained by learning the outcome of a fair coin flip.
 
 **The channel capacity theorem.** Every communication channel has a maximum rate at which information can be transmitted reliably — the channel capacity. Shannon proved that it is possible to transmit information at any rate below the channel capacity with an arbitrarily low probability of error, by using sufficiently sophisticated encoding. The theorem is an existence proof: it demonstrates that reliable communication is possible but does not specify how to build the codes. The construction of codes approaching the Shannon limit became a major research programme — turbo codes (1993) and low-density parity-check codes eventually came close.
@@ -46,12 +48,6 @@ Whether the connection is merely formal (the same mathematics applied to differe
 ## The master's thesis
 
 "A Symbolic Analysis of Relay and Switching Circuits" (1937). The thesis demonstrated that the design of switching circuits (telephone exchanges, computing circuits) could be systematised using Boolean algebra. Every relay circuit can be described as a Boolean function; every Boolean function can be implemented as a relay circuit. The thesis provided the theoretical foundation for digital circuit design. Howard Gardner later called it "possibly the most important, and also the most noted, master's thesis of the century."
-
----
-
-## Where Shannon stops
-
-Shannon's theory is a theory of information quantity, not information meaning. From the introduction of the 1948 paper: "The fundamental problem of communication is that of reproducing at one point either exactly or approximately a message selected at another point. Frequently the messages have meaning; that is they refer to or are correlated according to some system with certain physical or conceptual entities. These semantic aspects of communication are irrelevant to the engineering problem." The theory measures how much information a message carries, not what it means. Semantic information — the content, reference, and significance of a message — lies outside the framework. Whether a theory of semantic information can be built on Shannon's syntactic foundation, or whether it requires fundamentally different tools, remains an open question in the philosophy of information.
 
 ---
 

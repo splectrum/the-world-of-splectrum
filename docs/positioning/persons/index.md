@@ -93,7 +93,7 @@ Individual thinkers referenced across the positioning section. Each page present
 - [Dennett, Daniel (1942–2024)](/positioning/persons/d/dennett/) · philosopher<span class="kw">the intentional stance, Darwin's Dangerous Idea, consciousness explained, universal Darwinism, memes</span>
 - [DeRose, Steven](/positioning/persons/d/derose/) · computer scientist<span class="kw">descriptive markup theory, the first SGML browser (DynaText), co-editor of XPath and XPointer, XML and hypertext, the Text Encoding Initiative</span>
 - [Derrida, Jacques (1930–2004)](/positioning/persons/d/derrida/) · philosopher<span class="kw">deconstruction, différance, the trace, the metaphysics of presence, writing and difference</span>
-- [Descartes, René (1596–1650)](/positioning/persons/d/descartes/) · philosopher, mathematician<span class="kw">the cogito, the mirror, the mind-body split, method</span>
+- [Descartes, René (1596–1650)](/positioning/persons/d/descartes/) · philosopher, mathematician<span class="kw">doubt as a method, the cogito, clear and distinct ideas, mind and body, the mechanical world, animals and language, analytic geometry</span>
 - [Deutsch, David (1953–)](/positioning/persons/d/deutsch/) · physicist<span class="kw">quantum computing, the universal quantum computer, the Church-Turing-Deutsch principle, constructor theory, many-worlds</span>
 - [Dewey, John (1859–1952)](/positioning/persons/d/dewey/) · philosopher<span class="kw">pragmatism, democracy, inquiry as community problem-solving, experience as transaction</span>
 - [DeWitt, Bryce (1923–2004)](/positioning/persons/d/dewitt/) · physicist<span class="kw">the many-worlds revival, the Wheeler-DeWitt equation, quantum gravity, the effective-action method</span>

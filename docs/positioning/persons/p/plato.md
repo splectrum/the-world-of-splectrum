@@ -100,11 +100,7 @@ The *Timaeus* was the most influential Platonic dialogue in the medieval period,
 
 ## Where Plato stops
 
-The hierarchy — intelligible above sensible, reason above the senses, Forms above particulars — is the most consequential philosophical architecture ever constructed. It is also the most contested. Every major departure in Western philosophy has had to reckon with it.
-
 [Aristotle](/positioning/persons/a/aristotle/), Plato's own student, rejected the separate existence of Forms: universals are *in* things, not in a separate realm. [Heidegger](/positioning/persons/h/heidegger/) argued that the entire history of metaphysics is a history of "Platonism" — the privileging of presence, permanence, and the intelligible — and that overcoming it requires thinking being as event and disclosure rather than as permanent structure. Nietzsche saw Platonism as the origin of the devaluation of life: by placing true reality in an unchanging beyond, Plato made the changing, sensory, bodily world a mere copy and lesser realm. [Dewey](/positioning/persons/d/dewey/) challenged the spectator theory of knowledge — the idea that knowing is looking at unchanging objects — as the deepest Platonic legacy.
-
-The banishment of the poets set the terms for aesthetics' [relationship to philosophy](/positioning/subjects/a/aesthetics-in-philosophy/): art as seductive but unreliable, the senses as a distraction from truth, the aesthetic as subordinate to the rational. The hierarchy Plato established has been contested but never fully dislodged.
 
 ---
 

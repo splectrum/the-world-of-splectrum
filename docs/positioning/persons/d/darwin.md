@@ -47,7 +47,7 @@ The botanical monographs — orchids (1862), climbing plants (1865), insectivoro
 
 ## The theory in summary
 
-Natural selection — the differential survival and reproduction of organisms with heritable variation, acting without foresight or design — is the mechanism Darwin proposed for the origin of species. The theory, its development across his works, its reception, and its subsequent history are treated at the [Darwinism](/positioning/subjects/d/darwinism/) subject page.
+Natural selection — the differential survival and reproduction of organisms with heritable variation, acting without foresight or design — is the mechanism Darwin proposed for the origin of species. How variation arises at the molecular level he could not know (Mendelian genetics was rediscovered only in 1900, the structure of DNA established in 1953). The theory, its development across his works, its reception, and its subsequent history are treated at the [Darwinism](/positioning/subjects/d/darwinism/) subject page.
 
 ## Method
 
@@ -66,10 +66,6 @@ On race, Darwin's record is complicated. He opposed slavery passionately and con
 ## "Survival of the fittest" and Social Darwinism
 
 "Survival of the fittest" was [Herbert Spencer](/positioning/persons/s/spencer/)'s phrase, not Darwin's, though Darwin adopted it in later editions of *Origin*. The label "Social Darwinism" was applied later — [Richard Hofstadter](/positioning/persons/h/hofstadter/) gave it broad currency in the mid-twentieth century. Darwin himself did not advocate the political programmes — laissez-faire economics, eugenics, colonial expansion — that came to bear his name. The reception and misuse history is treated at the [Darwinism](/positioning/subjects/d/darwinism/) subject page.
-
-## Where Darwin stops
-
-Darwin was a Victorian naturalist working with the categories of his time. His mechanism — variation, inheritance, selection — is powerful and specific; the questions it does not address are equally specific. How variation arises at the molecular level he could not know (Mendelian genetics was rediscovered only in 1900, the structure of DNA established in 1953). Whether selection is the only source of biological order is a question that has continued after him. And the extension of evolutionary thinking into culture, economics, and politics, which began in his lifetime and accelerated after it, carries his name but not always his thought.
 
 ---
 

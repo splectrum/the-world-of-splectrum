@@ -45,6 +45,8 @@ Running through Taylor's work is a philosophy of language drawn from Herder, Hum
 
 Taylor calls this the "HHH" tradition — Hamann, Herder, Humboldt — and contrasts it with the "HLC" tradition — Hobbes, Locke, Condillac — in which language is an instrument for designating independently existing ideas.
 
+The theory is about the human linguistic capacity: his late book is *The Language Animal: The Full Shape of the Human Linguistic Capacity* (2016). The constitutive power of language is a claim about what makes human selfhood possible.
+
 ---
 
 ## The communitarian critique
@@ -60,14 +62,6 @@ The practical consequence: politics cannot be merely procedural (neutral rules f
 [*A Secular Age*](https://en.wikipedia.org/wiki/A_Secular_Age) (2007) asks not why people stopped believing in God but how we moved from a society in which belief in God was the default to one in which it is one option among others. The answer is not a subtraction story (science removed the grounds for belief) but a transformation: new frameworks of meaning — humanism, the immanent frame, the buffered self — emerged that made unbelief possible and then normal. Belief and unbelief now exist within a shared "immanent frame" in which the transcendent is neither given nor foreclosed.
 
 The key concept is the "buffered self" — the modern self that experiences itself as bounded, disengaged from a porous world of spirits, signs, and cosmic forces. The pre-modern "porous self" was open to influences the buffered self has sealed off. Taylor does not argue for return to porosity; he describes how the buffering happened and what it costs.
-
----
-
-## Where Taylor stops
-
-Part I's claims about selfhood are general; what the book traces historically is the modern identity. He argues the moral sources are real, and the book's method is to trace how they came to be held.
-
-The philosophy of language — expression as constitutive, not instrumental — is perhaps Taylor's deepest commitment. Taylor draws the scope at the human language animal and means to — his late book is literally *The Language Animal*. The constitutive power of language is a claim about what makes human selfhood possible, not a general principle extended beyond it.
 
 ---
 

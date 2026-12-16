@@ -9,7 +9,7 @@ description: "Australian philosopher of biology: the biogenic approach to cognit
 
 # Pamela Lyon
 
-Lyon reframed the study of cognition by inverting its starting point. The standard route — she named it the *anthropogenic* approach — begins from human cognition and works downward, asking of each simpler creature how much of our kind of thinking it approximates. Her *biogenic* approach (2006) runs the other way: begin from the biological facts of what living systems demonstrably do — sense, evaluate, adjust, persist — and work upward, asking psychological questions as if they were biological questions. The inversion turned out to be generative: it made bacteria, plants and cell collectives legitimate subjects of cognitive science rather than metaphors at its edge, and it gave the research programme that studies them its name — basal cognition, her coinage — and its agenda, which she has done more than anyone to convene.
+Lyon reframed the study of cognition by inverting its starting point. The standard route — she named it the *anthropogenic* approach — begins from human cognition and works downward, asking of each simpler creature how much of our kind of thinking it approximates. Her *biogenic* approach (2006) runs the other way: begin from the biological facts of what living systems demonstrably do — sense, evaluate, adjust, persist — and work upward, asking psychological questions as if they were biological questions. The inversion turned out to be generative: it made bacteria, plants and cell collectives legitimate subjects of cognitive science rather than metaphors at its edge, and it gave the research programme that studies them its name — basal cognition, which she proposed at a workshop in 2018 — and its agenda, which she has done more than anyone to convene.
 
 ---
 
@@ -25,7 +25,7 @@ Australian, and an unusual route in: a career as an investigative and science jo
 
 **The cognitive cell.** "The cognitive cell: bacterial behavior reconsidered" (2015) made the case concrete: bacterial signal transduction — the machinery by which a cell senses gradients, weighs signals, retains a molecular record of the recent past, and adjusts its behaviour — read as a genuine cognitive repertoire in miniature, with the vocabulary earned capacity by capacity rather than borrowed wholesale.
 
-**Framing the field.** The double *Philosophical Transactions of the Royal Society B* theme issue of 2021 — basal cognition's convening document — had Lyon as lead guest editor (with Fred Keijzer, Detlev Arendt and [Michael Levin](/positioning/persons/l/levin/)) and her agenda paper, "Reframing cognition: getting down to biological basics," at its head, including the field's working toolkit: sensing, memory, valence, learning, anticipation, decision-making, communication. Her "Valuing what happens" (2021) develops the valence strand — how organisms register good-for-me and bad-for-me — as the toolkit's most basic entry. The field's later literature traces its lineage through her papers; her public profile is modest beside Levin's, but the conceptual architecture is hers. Her intellectual ancestry runs in part through [Maturana](/positioning/persons/m/maturana/) and the autopoiesis tradition — the earlier widest statement of life and cognition as one process.
+**Framing the field.** The double *Philosophical Transactions of the Royal Society B* theme issue of 2021 — basal cognition's convening document — had Lyon as lead guest editor (with Fred Keijzer, Detlev Arendt and [Michael Levin](/positioning/persons/l/levin/)) and the editors' agenda paper, which she drew together, "Reframing cognition: getting down to biological basics," at its head, including the field's working toolkit: sensing, memory, valence, learning, anticipation, decision-making, communication. "Valuing what happens" (2021, with Franz Kuchling) develops the valence strand — how organisms register good-for-me and bad-for-me — as the toolkit's most basic entry. The field's later literature traces its lineage through her papers; her public profile is modest beside Levin's, but the conceptual architecture is largely hers. Her intellectual ancestry runs in part through [Maturana](/positioning/persons/m/maturana/) and the autopoiesis tradition — the earlier widest statement of life and cognition as one process.
 
 ---
 
@@ -40,7 +40,7 @@ The biogenic approach is a methodological stance, and Lyon keeps it one. It tell
 - Lyon, P., "The biogenic approach to cognition," *Cognitive Processing* (2006) — the inversion stated
 - Lyon, P., "The cognitive cell: bacterial behavior reconsidered," *Frontiers in Microbiology* (2015) — the case study
 - Lyon, P., F. Keijzer, D. Arendt and M. Levin, "Reframing cognition: getting down to biological basics," *Philosophical Transactions of the Royal Society B* (2021) — the field's agenda paper
-- Lyon, P., "Valuing what happens: a biogenic approach to valence," *Philosophical Transactions of the Royal Society B* (2021) — the valence strand
+- Lyon, P. and F. Kuchling, "Valuing what happens: a biogenic approach to valence and (potentially) affect," *Philosophical Transactions of the Royal Society B* (2021) — the valence strand
 
 ---
 

@@ -17,7 +17,13 @@ Pages under an active person round (track B) are left out of the sweeps (track A
 The runs with minor changes (links, See also repeats, labels) are complete (2026-12-16). What follows needs judgement and waits for Jules. Each slice leaves this list when committed.
 
 5. **See also, what is left to judge**: the persons never mentioned on a page are out (329 entries, 2026-12-16), the gaps they showed are on the persons' lines in the queue. Left: 31 person entries, about 13 of them weak (the name only in a title, an award or an adjective), and the subject entries, which mostly read well. Low priority; can go with the person and subject rounds.
-6. **Closers** (~170 person, ~10 subject): keep only named pressers or the thinker's own tension; facts into the body; cut the rest after the reliance check; a closer something relies on is re-backed from the body in checked words or flagged. Pilot first.
+6. **Closers.** Sorted 2026-12-16: 248 on person pages, 33 pass, 140 mixed, 75 fail; pilot of 10 done. About 200 left: some 165 by cutting and moving, 35–40 need a critic named (research); the ~10 subject closers apart, disputes there constitute the subject. Slices of 20–25 with a cold review each. The brief, from the pilot:
+   - Reliance by idea: grep the person's name across docs/, posts and rings included, read each hit, and confirm the page still backs it after the cut (Darwin on inheritance was missed by wording).
+   - Moved means moved: every date, name and work in cut text is placed in the body, or listed in the report with the page that carries it.
+   - Grep the objection itself before cutting: where another page here names the presser (Croce, Wollheim), use that sentence.
+   - The cases settled in `tone-of-voice/positioning-section.md`, "A closer is optional". A single orphan dispute moves into the page's reception entry and the heading goes.
+   - Kept closers are re-read sentence by sentence for page-voice absences; moved sentences carry no orphaned question and repeat nothing on the page; minimal grammatical repairs are listed.
+   - Report per page: cut text in full, moved text with its destination, flags for the queue.
 7. **SPLectrum vocabulary on neutral pages**: the review's list plus a search with the SPLectrum Glossary terms; replaced only with the field's or the thinker's own words from a source, else cut.
 8. **Detail and one home per story**: the review's unnecessary-detail targets and the same-story groups (units of selection, evolutionary psychology, measurement problem and many-worlds, Mendelian–biometrician). The worker proposes the one home per story in its report before cutting elsewhere.
 9. **Leads selected by SPLectrum's use** (Reichenbach, Spinoza, Zhuangzi, Penrose, Renouvier, Leibniz, Nietzsche, Ostrom, Sartre): research, then the rebuilt lead written out in the report; applied only after Jules has seen it (`process/person-housekeeping.md`, lead rebuilds shown first).
@@ -25,7 +31,7 @@ The runs with minor changes (links, See also repeats, labels) are complete (2026
 
 ## Track B: person rounds (from `plan/person-housekeeping/queue.md`)
 
-The full round per person (research, edit, cold review, report), run in the background, up to two persons at a time when they share no story. Next in the queue: Descartes, Dewey, Russell, Putnam, Saussure; Benjamin within the Benjamin work. Open items on the eleven done persons stay in the queue; their source fetches are Jules's.
+The full round per person (research, edit, cold review, report), run in the background, up to two persons at a time when they share no story. Next in the queue: Dewey, Russell, Putnam, Saussure; Benjamin within the Benjamin work. Open items on the eleven done persons stay in the queue; their source fetches are Jules's.
 
 ## To decide at the end
 
@@ -48,4 +54,5 @@ One piece at a time for now (Jules).
   - lines on other pages that now contradict the edited page are corrected in the same round, from the note.
 - **The Gadamer round** held its length from the start. The review caught two lines where the research note had summarised instead of quoting, and a page that quoted more than it explained. In the next brief: page references on direct quotations only, each entry says in plain words what the idea is, and a summary in the note is marked as one.
 - **The Hegel round**: plain words with his own examples worked best of the three; the review still found a quotation attached to the wrong noun and two summaries that read as his statements. Keep asking the reviewer to name each sentence that loses a newcomer.
+- **The Descartes round**: a trim halved a sentence and reversed its sense (ideas as the only access, without "necessarily in the things"). After a trim, re-read each shortened claim against the note.
 - The research note is committed only when the researcher has reported.
