@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-07-03
+lastmod: 2026-12-16
 title: "Enactivism"
 description: "Enactivism, the view that cognition enacts a world through embodied action: The Embodied Mind and the autopoietic, sensorimotor and radical strands."
 ---
@@ -33,9 +33,7 @@ Enactivism's influence has spread well beyond its founding questions — into so
 
 ## Where enactivism stops
 
-The recurring challenge is the *scaling-up* problem: enactivism gives a compelling account of basic, embodied, sensorimotor cognition, but critics doubt it can reach abstract thought, offline reasoning, and language without reintroducing the representations it set out to do without. The autopoietic strand's answer — a graded continuity from biological organisation through sensorimotor engagement and participatory sense-making up to linguistic agency — is a proposal under debate, its dialectical method itself contested, not a settled result. The radical strand's alternative answer, that content simply arrives with language, faces the mirror-image charge of leaving the transition unexplained.
-
-The three strands are also a boundary of a different kind: because they disagree about the anti-representational thesis and its grounding, "enactivism" names a family whose members are not always compatible, and an objection that lands on one strand may leave the others untouched. Whether the family shares enough to count as a single position, or is held together mainly by a common opponent, is a question the field has not closed.
+The recurring challenge is the *scaling-up* problem: enactivism gives a compelling account of basic, embodied, sensorimotor cognition, but critics doubt it can reach abstract thought, offline reasoning, and language without reintroducing the representations it set out to do without. Andy Clark and Josefa Toribio (1994) called such tasks "representation-hungry": thinking about what does not exist or is not the case, which in the *Stanford Encyclopedia*'s words "poses a difficulty for enactivists like Chemero and Hutto and Myin". The autopoietic strand's answer — a graded continuity from biological organisation through sensorimotor engagement and participatory sense-making up to linguistic agency — is a proposal under debate. The radical strand's alternative answer, that content simply arrives with language, faces the mirror-image charge of leaving the transition unexplained.
 
 ---
 

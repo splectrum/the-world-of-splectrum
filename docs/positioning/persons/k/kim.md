@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-09-09
+lastmod: 2026-12-16
 title: "Jaegwon Kim (1934–2019)"
 description: "Korean-American philosopher of mind: the causal exclusion argument, supervenience, the critique of non-reductive physicalism, and functional reduction."
 ---
@@ -28,6 +28,8 @@ Born 12 September 1934 in Daegu, in Japanese-occupied Korea. He began university
 **Functional reduction.** Kim's positive account of how higher-level properties earn their causal keep: functionalise the property (define it by its causal role), find the physical realiser of that role, and identify the property's causal work with the realiser's. Reduction on this model is domain-specific and realiser-relative — not the old dream of law-to-law derivation. His conclusion was deliberately unsettling to both sides: most of the mental reduces and is thereby saved as causal; what resists functionalisation — the qualitative residue of experience — may be causally idle. Hence the title's concession: physicalism, or something *near enough*.
 
 **The critique of emergentism.** Kim wrote directly on emergence, reading the British Emergentists as the honest ancestors of non-reductive physicalism and pressing both with the same fork. Downward causation — the emergent whole acting on its parts — is, on his analysis, exactly where emergentism collides with closure: either the downward influence is redundant with the micro-history, or closure fails. He took emergentism seriously enough to formalise it, which is why friends and foes of emergence alike cite him.
+
+**Against naturalised epistemology.** In "What Is 'Naturalized Epistemology'?" (1988) Kim objected that [Quine](/positioning/persons/q/quine/) "is asking us to set aside the entire framework of justification-centered epistemology". What would remain describes how beliefs arise and no longer asks whether they are justified: "For epistemology to go out of the business of justification is for it to go out of business" (as the *Stanford Encyclopedia* quotes him).
 
 **The live disputes.** The replies form their own literature. Compatibilists (from the counterfactual side — following Loewer, Woodward's interventionism) argue that higher-level causes and their bases do not compete: causation as difference-making licenses both. Overdetermination theorists deny that systematic double-causation is objectionable in the supervenience case. Interventionists argue the exclusion argument trades on a production notion of causation that science does not use. And the "proportionality" line (from Yablo) holds that the higher-level cause is often the *better* cause — proportional to its effect where the micro-base is not. Kim replied in kind through the 2000s; whether any escape succeeds is unsettled, and the argument continues to organise the field either way. The exclusion argument is stated within the layered picture it disciplines: distinct property-levels related by supervenience, with causal work to be apportioned among them; [Jessica Wilson](/positioning/persons/w/wilson-jm/) presses that the layered picture the argument needs is optional, not obligatory.
 

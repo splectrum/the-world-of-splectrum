@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-07-19
+lastmod: 2026-12-16
 title: "Constructivism"
 description: "Constructivism, the epistemology that knowledge is built to fit experience, not to mirror reality, from Piaget and von Glasersfeld to its social variants."
 ---
@@ -33,9 +33,9 @@ The tradition's largest practical influence has been in education, above all in 
 
 ## Where constructivism stops
 
-The charge that shadows the whole tradition, and bites hardest on its radical wing, is that a thoroughgoing constructivism cannot keep its footing between idealism and solipsism. If the knower has no access to anything beyond its own experience, critics ask what stops each knower being sealed in a private world of its own making, and how the constraints that are supposed to eliminate unviable constructions can do their work — since a constraint seems to require something *other* than the construction to push back against it. Radical constructivists answer that experience itself supplies the resistance and that other people are among its most important constraints; whether "viability" can carry that weight without quietly reintroducing the independent reality it disowns is the tradition's permanent internal question.
+The charge that shadows the whole tradition, and bites hardest on its radical wing, is that a thoroughgoing constructivism cannot keep its footing between idealism and solipsism. If the knower has no access to anything beyond its own experience, critics ask what stops each knower being sealed in a private world of its own making, and how the constraints that are supposed to eliminate unviable constructions can do their work — since a constraint seems to require something *other* than the construction to push back against it. Stephen Lerman put it to the radical wing in 1994: "As long as there is a separation between the subject and the world, including other people, one has to go all the way with solipsism, or give it up" (as quoted in Rowlands and Carson, *Philosophy of Mathematics Education Journal* 14). Radical constructivists answer that experience itself supplies the resistance and that other people are among its most important constraints; critics ask whether "viability" can carry that weight without quietly reintroducing the independent reality it disowns.
 
-A second difficulty is reflexive. If no account can claim to mirror reality, constructivism cannot exempt its own claims — it too is a construction, viable at best, not true. Its defenders embrace the consequence; its critics read the embrace as either self-undermining or an evasion, since the view is plainly advanced as a *better* account of knowing than the representationalism it rejects. The dispute is unresolved, and it is one the tradition inherits from its own first premise.
+A second difficulty is reflexive. If no account can claim to mirror reality, constructivism cannot exempt its own claims — it too is a construction, viable at best, not true. Its defenders embrace the consequence; its critics read the embrace as either self-undermining or an evasion, since the view is plainly advanced as a *better* account of knowing than the representationalism it rejects. R. S. D. Thomas, himself writing with "no desire to attack radical constructivism", warned in 1994 that it must not lapse into "a self-contradictory absurdity comparable to that of a proselytizing solipsism" (as reported in the same article).
 
 ---
 

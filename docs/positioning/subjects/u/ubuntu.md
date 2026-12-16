@@ -2,7 +2,7 @@
 layout: default
 title: "Ubuntu"
 description: "Ubuntu, the southern African philosophy of personhood through relation, 'a person is a person through other persons', its elaboration and its disputes."
-lastmod: 2026-06-26
+lastmod: 2026-12-16
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Ubuntu
@@ -35,9 +35,9 @@ Ubuntu entered the world's view largely through post-apartheid South Africa. It 
 
 ## Where the reading stops
 
-Ubuntu carries two standing difficulties, one internal and one about how it travels. The internal one is the tension every communitarian philosophy faces: a doctrine that grounds personhood in the community can be turned against the individual it is meant to dignify — used to enforce conformity, to subordinate the dissenter or the woman to the group's expectations, to make belonging a demand rather than a gift. Critics including Sylvia Tamale have worked to recover an ubuntu that is decolonial and feminist precisely because the tradition can be read either way; the emancipatory reading is a choice within it, not the only one available.
+Ubuntu carries two standing difficulties, one internal and one about how it travels. The internal one is the tension every communitarian philosophy faces: a doctrine that grounds personhood in the community can be turned against the individual it is meant to dignify — used to enforce conformity, to subordinate the dissenter or the woman to the group's expectations, to make belonging a demand rather than a gift. Critics including Sylvia Tamale have worked to recover an ubuntu that is decolonial and feminist precisely because the tradition can be read either way.
 
-The second difficulty is definitional. Because ubuntu lives as much in proverb, practice, and public rhetoric as in treatise, critics charge that its meaning is left conveniently vague — broad enough to bless almost any programme, and so liable to romantic idealisation and political instrumentalisation. Its defenders answer that the demand for a single closed definition is itself a foreign frame imposed on a tradition that is relational and contextual by nature. That dispute — whether ubuntu's openness is a weakness to be tightened or a feature to be defended — is internal to the tradition and unsettled, and it is the point at which a reader coming from outside should be most careful not to mistake their own measure for the tradition's.
+The second difficulty is definitional. Because ubuntu lives as much in proverb, practice, and public rhetoric as in treatise, critics charge that its meaning is left conveniently vague — broad enough to bless almost any programme, and so liable to romantic idealisation and political instrumentalisation. Thaddeus Metz gathers the common objections under three names, 'vagueness', 'collectivism' and 'anachronism', and offers his moral theory as the answer to all three (2011); for the first he quotes the commentator Eusebius McKaiser, for whom ubuntu is "a terribly opaque notion not fit as a normative moral principle that can guide our actions". Its defenders answer that the demand for a single closed definition is itself a foreign frame imposed on a tradition that is relational and contextual by nature. That dispute — whether ubuntu's openness is a weakness to be tightened or a feature to be defended — is internal to the tradition and unsettled.
 
 ---
 

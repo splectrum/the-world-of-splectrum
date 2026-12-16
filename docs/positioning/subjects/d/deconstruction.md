@@ -69,7 +69,7 @@ The same structure governs the later work. *Specters of Marx* (1993) reads the i
 
 ## Where deconstruction stops
 
-Deconstruction is, by its own principle, without a position of its own. It claims no metalanguage and stands on no ground outside the texts and traditions it reads; it proceeds only from within them, with their own terms, displacing their oppositions without erecting a system in their place. This is its rigour and its limit at once. It can show that a settled meaning is less settled than it looks, that an opposition undoes itself, that an institution rests on a foundation it cannot justify — but it offers no construction to put in their place, and on principle refuses to. Its affirmations, when they come, are all cast as the impossible and the *to come*: a justice never present, a hospitality never realised, a democracy never achieved. The result is a thought of unending vigilance and deferral, powerful at keeping every settlement open and reticent, by design, about what should be built — a reticence its critics read as evasion and its practitioners as honesty about what cannot be guaranteed.
+Deconstruction claims no metalanguage and stands on no ground outside the texts and traditions it reads; it proceeds only from within them, with their own terms, displacing their oppositions without erecting a system in their place. It can show that a settled meaning is less settled than it looks, that an opposition undoes itself, that an institution rests on a foundation it cannot justify — but it offers no construction to put in their place, and on principle refuses to: a reticence its critics read as evasion and its practitioners as honesty about what cannot be guaranteed.
 
 ---
 

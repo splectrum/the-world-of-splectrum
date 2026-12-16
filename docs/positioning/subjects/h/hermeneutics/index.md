@@ -24,7 +24,7 @@ On the second question the tradition divides against itself, and the division is
 
 ## Where hermeneutics stops
 
-Hermeneutics is divided against itself on what it is, and the division is not incidental — it is the tradition's open question. Having moved from a method to a mode of being, it cannot easily recover the standard of correctness that the methodological conception promised: once understanding is situated all the way down and no procedure secures it, the criterion that would distinguish a sound interpretation from a wilful one becomes hard to state — the pressure that Betti, Hirsch, and in another register Habermas keep on it. The tradition holds that there is truth in understanding; it has not agreed on how that truth is checked.
+Having moved from a method to a mode of being, hermeneutics cannot easily recover the standard of correctness that the methodological conception promised: once understanding is situated all the way down and no procedure secures it, the criterion that would distinguish a sound interpretation from a wilful one becomes hard to state — the pressure that Betti and Hirsch keep on it. [Habermas](/positioning/persons/h/habermas/) charged that a hermeneutics bound to tradition lacks the critical standpoint to see power and ideology at work in it; critique too, Gadamer replied, speaks from within a tradition. The [ontological turn](/positioning/subjects/h/hermeneutics/the-ontological-turn/) walks the disputes.
 
 ---
 

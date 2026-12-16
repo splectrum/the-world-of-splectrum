@@ -44,7 +44,7 @@ Whitehead (pilot, 2026-11-25), Heidegger, Wittgenstein, Rorty (2026-11-27/28), S
 | 15 | [Robert Brandom (1950–)](/positioning/persons/b/brandom/) | 3 | 2026-05-15 |  |
 | 16 | [Rudolf Carnap (1891–1970)](/positioning/persons/c/carnap/) | 3 | 2026-10-19 | silent on the Vienna Circle's debt to the *Tractatus* (Rorty round); "anticipated Kuhn, Lakatos" in page voice; "realists objected" unnamed (closers 2) |
 | 17 | [Gilles Deleuze (1925–1995)](/positioning/persons/d/deleuze/) | 3 | 2026-10-19 | critics on normativity unnamed; Badiou's and Hallward's works missing; "the virtual" and "the idiot" relied on elsewhere, not explained here (closers 2) |
-| 18 | [Jacques Derrida (1930–2004)](/positioning/persons/d/derrida/) | 3 | 2026-10-19 | Rorty readings without a source (Rorty round); critics unnamed, twice (closers 2) |
+| 18 | [Jacques Derrida (1930–2004)](/positioning/persons/d/derrida/) | 3 | 2026-10-19 | Rorty readings without a source (Rorty round); critics unnamed, twice (closers 2); who says deconstruction only dismantles (Thomas McCarthy? Habermas 1985? unchecked); "justice in itself, if such a thing exists …" on the subject page may drop words without an ellipsis (subject closers) |
 | 19 | [Ezequiel Di Paolo (b. 1970)](/positioning/persons/d/di-paolo/) | 3 | 2026-07-03 | site review B: SPLectrum wording residue |
 | 20 | [Nelson Goodman (1906–1998)](/positioning/persons/g/goodman/) | 3 | 2026-05-15 | both critics unnamed ("Realists", "others") (closers 4) |
 | 21 | [Jürgen Habermas (1929–2026)](/positioning/persons/h/habermas/) | 3 | 2026-11-21 | page-voice grading on line 12 (Rorty round) |
@@ -54,12 +54,12 @@ Whitehead (pilot, 2026-11-25), Heidegger, Wittgenstein, Rorty (2026-11-27/28), S
 | 25 | [James Clerk Maxwell (1831–1879)](/positioning/persons/m/maxwell/) | 3 | 2026-05-27 | site review B: contradiction to resolve: against the thermodynamics subject (with Landauer, Bennett); entry credits Szilard and Landauer jointly with erasure, our pages give measurement to Szilard and the demon to Bennett; the speed of light relative to the aether; Planck 1900 and the ultraviolet catastrophe, check the history (closers 6) |
 | 26 | [Thomas Nagel (1937–)](/positioning/persons/n/nagel/) | 3 | 2026-11-27 | Rorty readings without a source (Rorty round); site review B: index keywords; no reception left beyond unnamed critics of *Mind and Cosmos* (closers 6) |
 | 27 | [Isaac Newton (1642–1727)](/positioning/persons/n/newton/) | 3 | 2026-10-27 | site review B: unnecessary detail (first targets) |
-| 28 | [Jean Piaget (1896–1980)](/positioning/persons/p/piaget/) | 3 | 2026-07-03 | affect as energetics and the epistemic subject unsourced; "kept a foot in realism" (constructivism) not on his page (closers 7) |
+| 28 | [Jean Piaget (1896–1980)](/positioning/persons/p/piaget/) | 3 | 2026-07-03 | affect as energetics and the epistemic subject unsourced; "kept a foot in realism" (constructivism) not on his page (closers 7); "no structure without a construction" not found in a free text (also unquoted in human-ways-of-sharing) (subject closers) |
 | 29 | [Claude Shannon (1916–2001)](/positioning/persons/s/shannon/) | 3 | 2026-05-28 | site review B: unnecessary detail (first targets); semantic information (Bar-Hillel and Carnap) as reception, unchecked (closer pilot) |
 | 30 | [Michael Tomasello (1950–)](/positioning/persons/t/tomasello/) | 3 | 2026-07-03 | site review B: unnecessary detail (first targets); two self-stated limits cut, unsourced; page voice in Disputes (closers 8) |
 | 31 | [Lev Vygotsky (1896–1934)](/positioning/persons/v/vygotsky/) | 3 | 2026-06-28 | site review B: unnecessary detail (first targets); "several Vygotskys" unsourced; a sentence where the page speaks of itself (closers 9) |
 | 32 | [Thomas Aquinas (1225–1274)](/positioning/persons/a/aquinas/) | 2 | 2026-10-27 | presser of the evolutionary objection to natural law; Hume on infinite regress not on Hume's page; critics of the fourth way (closers 1) |
-| 33 | [Mikhail Bakhtin (1895–1975)](/positioning/persons/b/bakhtin/) | 2 | 2026-06-13 | arrested 1929 here, 1928 on the dialogism page (closers 1) |
+| 33 | [Mikhail Bakhtin (1895–1975)](/positioning/persons/b/bakhtin/) | 2 | 2026-06-13 | arrested 1929 here, 1928 on the dialogism page (closers 1); no critic of the ideas themselves beyond François on dialogism; Gasparov's charge of looseness, as Emerson (1997) reports it, to find at source (subject closers) |
 | 34 | [Isaiah Berlin (1909–1997)](/positioning/persons/b/berlin/) | 2 | 2026-05-26 | Crowder's dilemma: check at source; Taylor's essay without reference (closer pilot) |
 | 35 | [C. D. Broad (1887–1971)](/positioning/persons/b/broad/) | 2 | 2026-09-09 | "supplied no way to state the clause" needs a source; "standard history" unnamed (McLaughlin 1992) (closers 2) |
 | 36 | [Ernst Cassirer (1874–1945)](/positioning/persons/c/cassirer/) | 2 | 2026-05-27 | site review B: contradiction to resolve: internal contradiction; critics of the treatment of myth unnamed; Langer levelling the hierarchy (symbolic-forms l.34) missing (closers 2) |
@@ -91,7 +91,7 @@ Whitehead (pilot, 2026-11-25), Heidegger, Wittgenstein, Rorty (2026-11-27/28), S
 | 62 | [Lee Smolin (1955–)](/positioning/persons/s/smolin/) | 2 | 2026-10-27 | "The disagreement is instructive" was page voice (cut in the Rovelli round; check in Smolin's); critics of cosmological natural selection unnamed (Susskind 2004); the 1992 paper and the neutron-star test (cosmic-evolution l.28) missing (closers 8) |
 | 63 | [Edith Stein (1891–1942)](/positioning/persons/s/stein/) | 2 | 2026-11-21 |  |
 | 64 | [Bas van Fraassen (1941–)](/positioning/persons/v/van-fraassen/) | 2 | 2026-09-07 | who charges that voluntarism permits too much; last sentence of the quantum mechanics entry is page voice (closers 8) |
-| 65 | [Francisco Varela (1946–2001)](/positioning/persons/v/varela/) | 2 | 2026-05-15 | scaling-up critics unnamed; revised edition 2016 or 2017 (closers 8) |
+| 65 | [Francisco Varela (1946–2001)](/positioning/persons/v/varela/) | 2 | 2026-05-15 | scaling-up critics unnamed; revised edition 2016 or 2017 (closers 8); Clark and Toribio (1994), now on enactivism.md, can carry the scaling-up objection (subject closers) |
 | 66 | [Jakob von Uexküll (1864–1944)](/positioning/persons/v/von-uexkull/) | 2 | 2026-06-24 | "anticipated" l.22 (gaps run); no scientific critic; merleau-ponty l.38 has a critique (closers 9) |
 | 67 | [David Wolpert](/positioning/persons/w/wolpert/) | 2 | 2026-09-15 | no reception on the site (closers 9) |
 | 68 | [Dan Zahavi (1967–)](/positioning/persons/z/zahavi/) | 2 | 2026-11-21 | could note that he wrote the SEP's Husserl entry (2025); optional, Jules's call (Husserl round) |
@@ -129,10 +129,10 @@ Whitehead (pilot, 2026-11-25), Heidegger, Wittgenstein, Rorty (2026-11-27/28), S
 | 100 | [Allan Gibbard (1942–)](/positioning/persons/g/gibbard/) | 1 | 2026-07-03 | critics unnamed, twice (Schroeder? Dreier? unchecked) (closers 3) |
 | 101 | [Gilbert Harman (1938–2021)](/positioning/persons/h/harman/) | 1 | 2026-07-03 | critics unnamed (Thomson 1996? unchecked) (closers 4) |
 | 102 | [Werner Heisenberg (1901–1976)](/positioning/persons/h/heisenberg/) | 1 | 2026-05-28 | who calls the cut ad hoc; source for the wartime consensus; date of Pauli's withdrawal; albert.md does not carry his "evasion" charge (same on bohr) (closers 4) |
-| 103 | [Jesper Hoffmeyer (1942–2019)](/positioning/persons/h/hoffmeyer/) | 1 | 2026-06-24 | critics unnamed; "his own answer" unsourced; Barbieri's objection missing (closers 4) |
+| 103 | [Jesper Hoffmeyer (1942–2019)](/positioning/persons/h/hoffmeyer/) | 1 | 2026-06-24 | critics unnamed; "his own answer" unsourced; Barbieri's objection missing (closers 4); the biologists' charge against biosemiotics needs a name (subject closers) |
 | 104 | [George Kelly (1905–1967)](/positioning/persons/k/kelly/) | 1 | 2026-06-27 | site review B: SPLectrum wording residue; critics of over-rationalism unnamed (closers 5) |
 | 105 | [Philip Kitcher (1947–)](/positioning/persons/k/kitcher/) | 1 | 2026-05-28 | challengers of *The Ethical Project* unnamed, no body entry; "turn the contemporary conception inside out" used on two pages, missing here (closers 5) |
-| 106 | [Susanne K. Langer (1895–1985)](/positioning/persons/l/langer/) | 1 | 2026-06-22 | no critical reception left (Nagel 1943, Beardsley 1958, Kivy 1989 in the SEP); "unconsummated symbol" and levelling the hierarchy missing (closers 5) |
+| 106 | [Susanne K. Langer (1895–1985)](/positioning/persons/l/langer/) | 1 | 2026-06-22 | no critical reception left (Nagel 1943, Beardsley 1958, Kivy 1989 in the SEP); "unconsummated symbol" and levelling the hierarchy missing (closers 5); "levelled the hierarchy" and "genuinely coequal" (symbolic-forms) not on her page (subject closers) |
 | 107 | [Christopher Langton (1948–)](/positioning/persons/l/langton/) | 1 | 2026-05-25 | critics of the edge of chaos unnamed (closers 5) |
 | 108 | [Bruno Latour (1947–2022)](/positioning/persons/l/latour/) | 1 | 2026-05-28 | critics unnamed (Bloor, "Anti-Latour"? unchecked); Chakrabarty and Haraway unsourced (closers 5) |
 | 109 | [Josef Loschmidt (1821–1895)](/positioning/persons/l/loschmidt/) | 1 | 2026-05-27 | "employer Carl Gerold" looks wrong (publisher Carl Gerold's Sohn); 250 copies unsourced (closers 5) |
@@ -148,7 +148,7 @@ Whitehead (pilot, 2026-11-25), Heidegger, Wittgenstein, Rorty (2026-11-27/28), S
 | 119 | [Hans Reichenbach (1891–1953)](/positioning/persons/r/reichenbach/) | 1 | 2026-05-26 | site review B: lead to be selected by SPLectrum's use |
 | 120 | [Paul Ricoeur (1913–2005)](/positioning/persons/r/ricoeur/) | 1 | 2026-06-13 | "attestation" glossed doubtfully; the dispute is missing on levinas.md (closers 7) |
 | 121 | [Michael Sandel (1953–)](/positioning/persons/s/sandel/) | 1 | 2026-06-13 | "liberals" unnamed (Gutmann 1985? Kymlicka? unchecked) (closers 7) |
-| 122 | [Thomas A. Sebeok (1920–2001)](/positioning/persons/s/sebeok/) | 1 | 2026-06-24 | semiotics.md l.48 "built bridges" now thinly backed; life and semiosis coextensive: the dispute is on hoffmeyer.md, critics unnamed (closers 8) |
+| 122 | [Thomas A. Sebeok (1920–2001)](/positioning/persons/s/sebeok/) | 1 | 2026-06-24 | semiotics.md l.48 "built bridges" now thinly backed; life and semiosis coextensive: the dispute is on hoffmeyer.md, critics unnamed (closers 8); semiotics.md l.48 no longer says he built bridges (subject closers) |
 | 123 | [B.F. Skinner (1904–1990)](/positioning/persons/s/skinner/) | 1 | 2026-06-28 | site review B: unnecessary detail (first targets) |
 | 124 | [Herbert Spencer (1820–1903)](/positioning/persons/s/spencer/) | 1 | 2026-09-28 |  |
 | 125 | [Baruch Spinoza (1632–1677)](/positioning/persons/s/spinoza/) | 1 | 2026-05-15 | page-voice verdict "Bergson's creative evolution restored genuine novelty" (Bergson round); site review B: lead to be selected by SPLectrum's use; no critical reception left: Hegel's objection (*Science of Logic* § 204, Miller), Leibniz (leibniz l.24) (closers 8) |
@@ -326,7 +326,7 @@ Linked only from other person or subject pages. Last in the cycle, or raised und
 | [Valentin Voloshinov (1895–1936)](/positioning/persons/v/voloshinov/) | 2026-06-22 | site review B: unnecessary detail (first targets); no reception of the ideas, only the authorship dispute (closers 9) |
 | [Karl Ernst von Baer (1792–1876)](/positioning/persons/v/von-baer/) | 2026-05-28 | |
 | [Heinz von Foerster (1911–2002)](/positioning/persons/v/von-foerster/) | 2026-07-03 | "anticipated" l.34; he declined the label radical constructivist (Müller) (gaps run) |
-| [Ernst von Glasersfeld (1917–2010)](/positioning/persons/v/von-glasersfeld/) | 2026-07-03 | "research associate at … Biological Computer Laboratory" to be checked (See also review); closer kept whole, critics unnamed (also on constructivism.md) (closers 9) |
+| [Ernst von Glasersfeld (1917–2010)](/positioning/persons/v/von-glasersfeld/) | 2026-07-03 | "research associate at … Biological Computer Laboratory" to be checked (See also review); closer kept whole, critics unnamed (also on constructivism.md) (closers 9); Lerman and Thomas (1994), now on constructivism.md, can name his critics (subject closers) |
 | [John von Neumann (1903–1957)](/positioning/persons/v/von-neumann/) | 2026-05-26 |  |
 | [Elisabeth Vrba (1942–2025)](/positioning/persons/v/vrba/) | 2026-05-28 | site review A9: unlinked; hook: exaptation, turnover pulse, to be linked from the subject or ring that uses it; "anticipated" l.50 (gaps run); who presses biotic interactions; her reply to Behrensmeyer missing (closers 9) |
 | [Alfred Russel Wallace (1823–1913)](/positioning/persons/w/wallace/) | 2026-05-28 | site review B: unnecessary detail (first targets); "a prisoner of scientific parentheses" source not found; Darwin's reply in his own words missing (closers 9) |
@@ -343,3 +343,17 @@ Linked only from other person or subject pages. Last in the cycle, or raised und
 | [Sewall Wright (1889–1988)](/positioning/persons/w/wright/) | 2026-05-26 | "anticipated" l.62 (gaps run); "Defenders argue" unnamed (closers 9) |
 | [V. C. Wynne-Edwards (1906–1997)](/positioning/persons/w/wynne-edwards/) | 2026-05-26 | site review A9: unlinked; hook: group selection, to be linked from the subject or ring that uses it; Maynard Smith (1964) and Lack as respondents, unchecked; "Wilson person page" links E. O. Wilson, the revival is D. S. Wilson's (closer pilot) |
 | [Hector Zenil (1979–)](/positioning/persons/z/zenil/) | 2026-05-26 | "since 2022" in the lead against "since 2024" in the body; the 2025 reply claims more than we give (a different complexity class); paper of 2018 in *Royal Society Open Science* missing (closers 9) |
+
+## Flags on subject pages (for the subject rounds)
+
+From the subject closers (2026-12-16).
+
+- **deconstruction**: the critics who read its reticence as evasion are unnamed; so is the charge of relativism.
+- **structuralism**: the historical and humanist critique and Chomsky are missing as headlines.
+- **ubuntu**: the heading "Where the reading stops" and "one about how it travels" do not fit what follows; what Sylvia Tamale argues, at source.
+- **enactivism**: the question whether the three strands are one family has no name (Ward, Silverman and Villalobos 2017, to read); "the thing any honest account has to hold open" is page voice; the charge against the radical strand is unnamed.
+- **epistemology**: Williamson is unsourced, and "refuses the handover" is our metaphor.
+- **constructivism**: the critics of discovery instruction are unnamed.
+- **biosemiotics**: the biologists' charge of over-extension is unnamed.
+- **phenomenology**: who disputes its naturalisation.
+- **semiotics**: Barbieri's standing in biosemiotics after 2012.

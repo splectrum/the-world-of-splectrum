@@ -11,7 +11,7 @@ description: "Biosemiotics, the study of sign processes in living systems, built
 
 Biosemiotics is the study of sign processes in living systems — the claim that meaning-making, interpretation, and communication are not confined to human language but run through life as such, from the signalling of cells to the perceptual worlds of animals. Its founding wager is that *semiosis and life are coextensive*: to be alive is to interpret, to take something as a sign of something else. On this view biology is, at bottom, a science of meaning, and the line between the living and the merely physical is the line at which signs begin.
 
-The field draws its two main resources from outside biology proper. From [Charles Peirce](/positioning/persons/p/peirce/) it takes a model of the sign — *triadic*, and needing no human in it — general enough to hold wherever one thing stands for another. From [Jakob von Uexküll](/positioning/persons/v/von-uexkull/) it takes the *Umwelt*, the species-specific world an organism builds from what carries meaning for it. [Thomas Sebeok](/positioning/persons/s/sebeok/) joined the two — reviving Uexküll, anchoring the field on Peirce rather than Saussure — and gave the modern discipline its name. The fuller account of the sign-theory it builds on is on the [semiotics](/positioning/subjects/s/semiotics/) subject.
+The field draws its two main resources from outside biology proper. From [Charles Peirce](/positioning/persons/p/peirce/) it takes a model of the sign — *triadic*, and needing no human in it — general enough to hold wherever one thing stands for another. From [Jakob von Uexküll](/positioning/persons/v/von-uexkull/) it takes the *Umwelt*, the species-specific world an organism builds from what carries meaning for it. [Thomas Sebeok](/positioning/persons/s/sebeok/) joined the two, reviving Uexküll and anchoring the field on Peirce rather than Saussure. The fuller account of the sign-theory it builds on is on the [semiotics](/positioning/subjects/s/semiotics/) subject.
 
 ---
 
@@ -38,7 +38,7 @@ A second dispute runs over how far down semiosis goes. Hoffmeyer's "from the cel
 
 ## Where biosemiotics stops
 
-The field's reach is its standing vulnerability. Mainstream biology has largely kept its distance, and the recurring charge is over-extension: that calling molecular signalling "interpretation" reads meaning and intention into processes that physics and chemistry already explain, and that a biology of signs redescribes what it cannot add to. Biosemiotics answers that the sign-relation is exactly what a purely mechanical description leaves out — but the answer is contested, and the field has not won the mainstream over. Its frontier, on its own dominant account, is life: above the cell it claims the whole living world; below it, in non-living matter, it makes no agreed claim, and whether the sign has any pre-biotic floor remains open.
+Mainstream biology has largely kept its distance, and the recurring charge is over-extension: that calling molecular signalling "interpretation" reads meaning and intention into processes that physics and chemistry already explain, and that a biology of signs redescribes what it cannot add to. Biosemiotics answers that the sign-relation is exactly what a purely mechanical description leaves out — but the field has not won the mainstream over.
 
 ---
 

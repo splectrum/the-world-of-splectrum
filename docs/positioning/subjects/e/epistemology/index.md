@@ -2,7 +2,7 @@
 layout: default
 title: "Epistemology — the naturalistic turn"
 description: "The naturalistic turn in epistemology: the analysis of knowledge and its collapse after Gettier, naturalised epistemology, the externalist and social turn."
-lastmod: 2026-06-26
+lastmod: 2026-12-16
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Epistemology — the naturalistic turn
@@ -23,7 +23,7 @@ The cascade's significance is not any single repair but its eventual diagnosis. 
 
 ## The naturalizing move
 
-[W. V. O. Quine](/positioning/persons/q/quine/) made the outward push a programme. His 1969 "[Epistemology Naturalized](https://plato.stanford.edu/entries/epistemology-naturalized/)" proposed that the traditional project — to justify knowledge from a vantage prior to science — be abandoned as a failure on its own terms, and that epistemology "simply fall into place as a chapter of psychology." Stop asking how knowledge *could* be grounded a priori; study how the human animal, given the meagre input of sensory stimulation, actually arrives at its torrential output of theory. The question becomes empirical, and the discipline that answers it is the science of the knower.
+[W. V. O. Quine](/positioning/persons/q/quine/) made the outward push a programme. His 1969 "[Epistemology Naturalized](https://plato.stanford.edu/entries/epistemology-naturalized/)" proposed that the traditional project — to justify knowledge from a vantage prior to science — be abandoned as a failure on its own terms, and that epistemology simply fall into place "as a chapter of psychology and hence of natural science." Stop asking how knowledge *could* be grounded a priori; study how the human animal, given the meagre input of sensory stimulation, actually arrives at its torrential output of theory. The question becomes empirical, and the discipline that answers it is the science of the knower.
 
 Quine deferred to *psychology*; his successors widened the recipient as the science of mind itself widened. [Alvin Goldman](https://en.wikipedia.org/wiki/Alvin_Goldman) located justification in the cognitive processes that produce belief — work that reaches toward [cognitive science](https://en.wikipedia.org/wiki/Cognitive_science) rather than philosophy of the armchair. [Hilary Kornblith](https://en.wikipedia.org/wiki/Hilary_Kornblith) treated knowledge as a *natural kind*, to be investigated the way cognitive ethology and evolutionary biology investigate any natural phenomenon. The common move is the handover: epistemology's questions, or some of them, are surrendered to the empirical disciplines that study cognition, and the philosopher's task shifts from settling them a priori to drawing on what those disciplines find. Not every naturalist goes all the way — the *replacement* reading would dissolve epistemology into psychology entirely, while a *cooperative* reading keeps the normative questions and lets empirical findings inform them — but the border has, either way, been moved.
 
@@ -41,9 +41,9 @@ The other wing pushes further, and its empirical rival is the social and human s
 
 ## Where the turn stops
 
-The turn provoked its own counter-move, and that counter-move is the field's own marking of the edge. [Timothy Williamson](https://en.wikipedia.org/wiki/Timothy_Williamson)'s *knowledge-first* epistemology reads the whole episode — the unfinished analysis, the handover, the long search for the missing fourth condition — as evidence that the project was misconceived from the start. If decades of trying to *build* knowledge out of belief, truth, and a further ingredient have failed, perhaps knowledge is not built out of anything: take it as primitive, the most general factive mental state, and explain belief, evidence, and justification in terms of *it* rather than the reverse. Knowledge-first refuses the handover by refusing the analysis that motivated it.
+The best-known objection to the handover is [Jaegwon Kim](/positioning/persons/k/kim/)'s (1988). Quine, he wrote, "is asking us to set aside the entire framework of justification-centered epistemology"; and: "For epistemology to go out of the business of justification is for it to go out of business" (as the *Stanford Encyclopedia* quotes him).
 
-That is the turn's natural boundary. Upstream sit the perennial enterprise-stances — foundationalism's bedrock, the skeptic's doubt, the pragmatist's dissolution of the problem, situated knowing as a permanent condition — which are postures one can take toward knowledge in any century, and which this page leaves to the [metaphysics map](/positioning/subjects/m/metaphysics/) where they live as stances. The turn begins where those leave off: at the moment the study of knowing acquires an empirical rival and has to decide how much of itself to hand over. Whether the handover was a maturing or a capitulation is the live question, and that the field has not settled it — that knowledge-first re-asserts the armchair just as naturalism was vacating it — is the clearest sign the border is still being drawn, not finally fixed.
+The turn also provoked its own counter-move. [Timothy Williamson](https://en.wikipedia.org/wiki/Timothy_Williamson)'s *knowledge-first* epistemology reads the whole episode — the unfinished analysis, the handover, the long search for the missing fourth condition — as evidence that the project was misconceived from the start. If decades of trying to *build* knowledge out of belief, truth, and a further ingredient have failed, perhaps knowledge is not built out of anything: take it as primitive, the most general factive mental state, and explain belief, evidence, and justification in terms of *it* rather than the reverse. Knowledge-first refuses the handover by refusing the analysis that motivated it.
 
 ---
 

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-10-12
+lastmod: 2026-12-16
 title: "Structuralism"
 description: "Structuralism, meaning as difference: the movement that analysed language, culture and thought as systems of relations, and the post-structuralism it bred."
 ---
@@ -27,7 +27,7 @@ Study the system, not the parts. A sign has no intrinsic content — it means wh
 
 ## Post-structuralism
 
-Structuralism's own logic led beyond it. If meaning is differential, it is also unstable — the play of differences never settles into a fixed structure. [Lyotard](/positioning/persons/l/lyotard/)'s rejection of metanarratives, Derrida's deconstruction (meaning endlessly deferred), Foucault's archaeology (knowledge as historical formation, not timeless structure) — each pushed beyond the idea of a stable underlying system while retaining the insight that meaning is relational.
+Structuralism's own logic led beyond it. If meaning is differential, it is also unstable — the play of differences never settles into a fixed structure. [Lyotard](/positioning/persons/l/lyotard/)'s rejection of metanarratives, [Derrida](/positioning/persons/d/derrida/)'s deconstruction (meaning endlessly deferred), Foucault's archaeology (knowledge as historical formation, not timeless structure) — each pushed beyond the idea of a stable underlying system while retaining the insight that meaning is relational.
 
 ## What holds the tradition together
 
@@ -37,7 +37,7 @@ The commitment to relation over substance. Whether the structure is stable (clas
 
 ## Where structuralism stops
 
-The system structuralism studies is given, stable, synchronic — a snapshot, not a process — and the method that made it powerful, bracketing *parole* to describe *langue*, is also what fixes it; the speaking subject becomes a position in the system rather than a source of it. Post-structuralism pressed exactly on this point: if meaning is pure difference, then the system never finally settles.
+[Valentin Voloshinov](/positioning/persons/v/voloshinov/)'s *Marxism and the Philosophy of Language* (1929) rejected the structural linguistics of Saussure as *abstract objectivism*, which studies language as a fixed system (*langue*) abstracted from the living act of speech, treating the system as primary and the utterance as secondary. In *Structuralism* (1968) [Jean Piaget](/positioning/persons/p/piaget/) sharply distinguished a *genetic*, constructivist structuralism from the static structures of Lévi-Strauss: no system without the activity of the subject. In "Structure, Sign, and Play" (1966) Derrida argued that the centre a structure requires is "within the structure and outside it", so that the concept of centred structure "is contradictorily coherent".
 
 ---
 

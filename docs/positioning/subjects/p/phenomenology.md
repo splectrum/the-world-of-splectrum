@@ -43,9 +43,15 @@ Phenomenology is not a doctrine but a method — and the method has been taken i
 
 ---
 
+## The other and the shared world
+
+On the other and the shared world the tradition divides. Husserl holds that the other is experienced, not inferred, constitutes that experience from the ego's own sphere and declares solipsism dissolved; Stein and Zahavi, with him on empathy, describe a "we" that keeps its "I"s; Heidegger makes being-with as original as the self; Merleau-Ponty holds solitude and communication as two moments of one phenomenon; Sartre and Levinas deny that the other is constituted at all; Henry places community beneath the individuals.
+
+---
+
 ## Where phenomenology stops
 
-On the other and the shared world the tradition divides rather than concludes. Husserl holds that the other is experienced, not inferred, constitutes that experience from the ego's own sphere and declares solipsism dissolved; Stein and Zahavi, with him on empathy, describe a "we" that keeps its "I"s; Heidegger makes being-with as original as the self; Merleau-Ponty holds solitude and communication as two moments of one phenomenon; Sartre and Levinas deny that the other is constituted at all; Henry places community beneath the individuals. From within, Alfred Schutz argued that the other cannot be constituted in the transcendental sphere and that intersubjectivity is a given of the everyday life-world; from outside, [Habermas](/positioning/persons/h/habermas/), as Zahavi reads him, charged phenomenology with solipsism and moved the foundation of intersubjectivity to language. Dominique Janicaud's critique of a "theological turn" (1991), naming Henry, Levinas, Marion and Chrétien, disputes how far the method can stretch. What the tradition holds in common is the starting point, experience as it is lived; whether a shared world has to be reached from there, or is there from the first, is what it disputes. Other disputes run alongside: the realist phenomenologists of Husserl's Göttingen circle against his transcendental idealism, [Derrida](/positioning/persons/d/derrida/)'s critique of presence, and whether phenomenology can be naturalised in the sciences of mind.
+From within, Alfred Schutz argued that the other cannot be constituted in the transcendental sphere and that intersubjectivity is a given of the everyday life-world; from outside, [Habermas](/positioning/persons/h/habermas/), as Zahavi reads him, charged phenomenology with solipsism and moved the foundation of intersubjectivity to language. Dominique Janicaud's critique of a "theological turn" (1991), naming Henry, Levinas, Marion and Chrétien, disputes how far the method can stretch. Other disputes run alongside: the realist phenomenologists of Husserl's Göttingen circle against his transcendental idealism, [Derrida](/positioning/persons/d/derrida/)'s critique of presence, and whether phenomenology can be naturalised in the sciences of mind.
 
 ---
 

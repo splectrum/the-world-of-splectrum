@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-06-22
+lastmod: 2026-12-16
 title: "Dialogism"
 description: "Bakhtin's dialogism and the Bakhtin Circle: the dialogic word, heteroglossia, polyphony, chronotope and carnival, the authorship question, its afterlife."
 ---
@@ -35,7 +35,7 @@ Pavel Medvedev's *The Formal Method in Literary Scholarship* (1928) supplied the
 
 ## Polyphony, chronotope, carnival
 
-Bakhtin's own major work carried dialogism into the theory of literature. In *Problems of Dostoevsky's Poetics* (1929; revised 1963) he found in Dostoevsky a *polyphonic* novel, in which the characters' voices are not subordinated to a controlling authorial truth but sound as a plurality of fully weighted, unmerged consciousnesses. In the essays of the 1930s he developed *heteroglossia* as the defining feature of the novel as a genre, and the *chronotope* — the specific configuration of time and space that a genre projects. And in *Rabelais and His World* (written around 1940, published 1965) he recovered *carnival* and the *carnivalesque*: the festive culture of reversal, laughter, and the grotesque body that suspends official hierarchy and keeps alive a sense that the established order is not the only one possible. These analyses are treated in depth on [Bakhtin](/positioning/persons/b/bakhtin/)'s page; here they matter as the literary face of the dialogic principle.
+Bakhtin's own major work carried dialogism into the theory of literature. In *Problems of Dostoevsky's Poetics* (1929; revised 1963) he found in Dostoevsky a *polyphonic* novel, in which the characters' voices are not subordinated to a controlling authorial truth but sound as a plurality of fully weighted, unmerged consciousnesses. Bakhtin's principle of *unfinalisability* is that no person, and no meaning, can be summed up and closed. In the essays of the 1930s he developed *heteroglossia* as the defining feature of the novel as a genre, and the *chronotope* — the specific configuration of time and space that a genre projects. And in *Rabelais and His World* (written around 1940, published 1965) he recovered *carnival* and the *carnivalesque*: the festive culture of reversal, laughter, and the grotesque body that suspends official hierarchy and keeps alive a sense that the established order is not the only one possible. These analyses are treated in depth on [Bakhtin](/positioning/persons/b/bakhtin/)'s page; here they matter as the literary face of the dialogic principle.
 
 ## The authorship question
 
@@ -43,13 +43,7 @@ The Circle's collective character became, from the 1970s, a genuine scholarly di
 
 ## The afterlife
 
-Bakhtin's rediscovery by younger Soviet scholars in the early 1960s coincided with his discovery in the West. [Julia Kristeva](https://en.wikipedia.org/wiki/Julia_Kristeva) introduced him to French theory in the late 1960s and coined *intertextuality* out of his dialogism — the idea that every text is "a mosaic of quotations," woven from other texts. Tzvetan Todorov's *Mikhail Bakhtin: The Dialogical Principle* (1981) gave the work a synthetic French reading, and the English translations and studies of Michael Holquist, Caryl Emerson, and Gary Saul Morson carried it into the Anglophone academy. From there dialogism, heteroglossia, polyphony, the chronotope, and the carnivalesque passed into literary theory, cultural and media studies, linguistics and discourse analysis, anthropology, and beyond — among the most widely borrowed vocabularies the humanities possess.
-
----
-
-## Where dialogism stops
-
-Dialogism is a tradition of luminous concepts more than a system, and by its own commitments it could hardly be otherwise. Bakhtin's principle of *unfinalisability* — that no person, and no meaning, can be summed up and closed — is turned against the very idea of a finished theory, so the tradition offers a family of richly suggestive, elastic categories rather than a doctrine with fixed definitions and testable claims. This is its ethical signature and the reason it has been taken up almost everywhere; it is also why its key terms, stretched across so many fields, have been applied more often than they have been pinned down.
+Bakhtin's rediscovery by younger Soviet scholars in the early 1960s coincided with his discovery in the West. [Julia Kristeva](https://en.wikipedia.org/wiki/Julia_Kristeva) introduced him to French theory in the late 1960s and coined *intertextuality* out of his dialogism — the idea that every text is "a mosaic of quotations," woven from other texts. Tzvetan Todorov's *Mikhail Bakhtin: The Dialogical Principle* (1981) gave the work a synthetic French reading, and the English translations and studies of Michael Holquist, Caryl Emerson, and Gary Saul Morson carried it into the Anglophone academy. From there dialogism, heteroglossia, polyphony, the chronotope, and the carnivalesque passed into literary theory, cultural and media studies, linguistics and discourse analysis, anthropology, and beyond — among the most widely borrowed vocabularies the humanities possess. The borrowing has its critics: Frédéric François subtitled a 2014 essay "Dialogism, the misfortunes of a concept when it grows too big", stating "a certain reservation with regards to the inflation of the usage of the term".
 
 ---
 

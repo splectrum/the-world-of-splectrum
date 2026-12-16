@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-06-22
+lastmod: 2026-12-16
 title: "Semiotics"
 description: "Semiotics, the theory of signs: Peirce's triadic sign and Saussure's dyadic sign, the semiotics of culture from Barthes and Eco to Lotman, biosemiotics."
 ---
@@ -45,9 +45,9 @@ The Peircean sign — triadic, and needing no human in it — could be carried w
 
 ## Where semiotics stops
 
-The tradition has never unified its two foundations. Peirce's triadic, logical, world-spanning sign and Saussure's dyadic, differential, system-bound sign rest on different metaphysics and answer to different questions, and a century of work has produced no single theory of the sign that both lineages accept — only a field with two centres of gravity, between which figures like Jakobson and Sebeok have built bridges without merging the banks. What semiotics *is* — one science, or two traditions sharing a name — is its own open question, in the way the division between method and ontology is hermeneutics'.
+By taking signification itself as its object, semiotics can describe almost anything — a poem, a meal, a courtship display, a genome — and the breadth that is its ambition is also the standing charge against it: that a discipline of everything that can mean risks explaining the specificity of nothing, and that extending the sign downward into cells and upward into whole cultures stretches the concept until it is unclear what would *not* count as a sign. Eco raised the objection himself in order to answer it: the project "may give the impression of an arrogant 'imperialism' on the part of semioticians", and a discipline that "defines 'everything' as its proper object" is "playing a risky game" (*A Theory of Semiotics*, 0.1.3).
 
-Its reach is also its difficulty. By taking signification itself as its object, semiotics can describe almost anything — a poem, a meal, a courtship display, a genome — and the breadth that is its ambition is also the standing charge against it: that a discipline of everything that can mean risks explaining the specificity of nothing, and that extending the sign downward into cells and upward into whole cultures stretches the concept until it is unclear what would *not* count as a sign. The dyadic line, bracketing the referent and the speaking subject to study the system, was pushed by its own logic toward the instability that [deconstruction](/positioning/subjects/d/deconstruction/) and post-structuralism exposed; the biosemiotic line, extending signhood across all of life, must answer the charge that it reads intention and interpretation into processes that have neither.
+Each line is also pressed on its own ground. Saussure had established that meaning is differential — and then, [Derrida](/positioning/persons/d/derrida/) argues, betrayed his own insight by treating writing as a mere external representation of speech, reimporting the metaphysics of presence his differential principle had undermined; the reading is told under [deconstruction](/positioning/subjects/d/deconstruction/). The biosemiotic line, extending signhood across all of life, must answer the charge that it reads intention and interpretation into processes that have neither. From among the field's own founders, the biologist [Marcello Barbieri](https://en.wikipedia.org/wiki/Marcello_Barbieri) argues for a *code biology*: the organic codes are real, objective, and mechanical, and the study of life's codes needs no Peircean interpretation or subjectivity.
 
 ---
 

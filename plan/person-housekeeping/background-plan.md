@@ -17,7 +17,7 @@ Pages under an active person round (track B) are left out of the sweeps (track A
 The runs with minor changes (links, See also repeats, labels) are complete (2026-12-16). What follows needs judgement and waits for Jules. Each slice leaves this list when committed.
 
 5. **See also, what is left to judge**: the persons never mentioned on a page are out (329 entries, 2026-12-16), the gaps they showed are on the persons' lines in the queue. Left: 31 person entries, about 13 of them weak (the name only in a title, an award or an adjective), and the subject entries, which mostly read well. Low priority; can go with the person and subject rounds.
-6. **Subject closers.** The person pages are done (2026-12-16); critics still to be named are on the persons' lines in the queue. Left: the 10–20 subject closers, run apart and shown to Jules before merging. The rules:
+6. **Subject closers.** The person pages are done (2026-12-16); critics still to be named are on the persons' lines in the queue. Of the 20 subject closers 13 are done; left: the seven metaphysics pages, shown to Jules before merging. Flags on subject pages stand at the end of the queue. The rules:
    - Reliance by idea: grep the person's name across docs/, posts and rings included, read each hit, and confirm the page still backs it after the cut (Darwin on inheritance was missed by wording).
    - Moved means moved: every date, name and work in cut text is placed in the body, or listed in the report with the page that carries it.
    - Grep the objection itself before cutting: where another page here names the presser (Croce, Wollheim), use that sentence.
