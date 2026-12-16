@@ -45,7 +45,7 @@ Whitehead (pilot, 2026-11-25), Heidegger, Wittgenstein, Rorty (2026-11-27/28), S
 | 16 | [Rudolf Carnap (1891–1970)](/positioning/persons/c/carnap/) | 3 | 2026-10-19 | silent on the Vienna Circle's debt to the *Tractatus* (Rorty round); "anticipated Kuhn, Lakatos" in page voice; "realists objected" unnamed (closers 2); "The revisions were honest but cumulative" is page voice (metaphysics closers) |
 | 17 | [Gilles Deleuze (1925–1995)](/positioning/persons/d/deleuze/) | 3 | 2026-10-19 | critics on normativity unnamed; Badiou's and Hallward's works missing; "the virtual" and "the idiot" relied on elsewhere, not explained here (closers 2) |
 | 18 | [Jacques Derrida (1930–2004)](/positioning/persons/d/derrida/) | 3 | 2026-10-19 | Rorty readings without a source (Rorty round); critics unnamed, twice (closers 2); who says deconstruction only dismantles (Thomas McCarthy? Habermas 1985? unchecked); "justice in itself, if such a thing exists …" on the subject page may drop words without an ellipsis (subject closers) |
-| 19 | [Ezequiel Di Paolo (b. 1970)](/positioning/persons/d/di-paolo/) | 3 | 2026-07-03 | site review B: SPLectrum wording residue |
+| 19 | [Ezequiel Di Paolo (b. 1970)](/positioning/persons/d/di-paolo/) | 3 | 2026-07-03 |  |
 | 20 | [Nelson Goodman (1906–1998)](/positioning/persons/g/goodman/) | 3 | 2026-05-15 | both critics unnamed ("Realists", "others") (closers 4) |
 | 21 | [Jürgen Habermas (1929–2026)](/positioning/persons/h/habermas/) | 3 | 2026-11-21 | page-voice grading on line 12 (Rorty round) |
 | 22 | [Stephen Hawking (1942–2018)](/positioning/persons/h/hawking/) | 3 | 2026-10-18 |  |
@@ -64,7 +64,7 @@ Whitehead (pilot, 2026-11-25), Heidegger, Wittgenstein, Rorty (2026-11-27/28), S
 | 35 | [C. D. Broad (1887–1971)](/positioning/persons/b/broad/) | 2 | 2026-09-09 | "supplied no way to state the clause" needs a source; "standard history" unnamed (McLaughlin 1992) (closers 2) |
 | 36 | [Ernst Cassirer (1874–1945)](/positioning/persons/c/cassirer/) | 2 | 2026-05-27 | critics of the treatment of myth unnamed; Langer levelling the hierarchy (symbolic-forms l.34) missing (closers 2); Kinzel (2024) known only by its abstract |
 | 37 | [R. G. Collingwood (1889–1943)](/positioning/persons/c/collingwood/) | 2 | 2026-10-27 | Ridley 1997 and Wollheim 1972 known only through Dönmez |
-| 38 | [William E. Connolly (1938–)](/positioning/persons/c/connolly/) | 2 | 2026-05-15 | site review B: SPLectrum wording residue |
+| 38 | [William E. Connolly (1938–)](/positioning/persons/c/connolly/) | 2 | 2026-05-15 |  |
 | 39 | [Daniel Dennett (1942–2024)](/positioning/persons/d/dennett/) | 2 | 2026-10-12 |  |
 | 40 | [Albert Einstein (1879–1955)](/positioning/persons/e/einstein/) | 2 | 2026-05-28 | silent on 6 April 1922; point to Bergson (Bergson round); lead "fundamentally wrong" against body "incomplete"; principle theories (1919) relied on, missing; "biggest blunder" and the dice quotation unsourced (letter to Born worded differently?) (closers 3) |
 | 41 | [Paul Feyerabend (1924–1994)](/positioning/persons/f/feyerabend/) | 2 | 2026-05-15 |  |
@@ -99,7 +99,7 @@ Whitehead (pilot, 2026-11-25), Heidegger, Wittgenstein, Rorty (2026-11-27/28), S
 | 70 | [David Albert (1954–)](/positioning/persons/a/albert/) | 1 | 2026-05-26 | "some physicists" unnamed (Carroll?); Earman and Price against the Past Hypothesis, carried on the thermodynamics pages, missing here (closers 1) |
 | 71 | [Samuel Alexander (1859–1938)](/positioning/persons/a/alexander-s/) | 1 | 2026-09-30 |  |
 | 72 | [Philip Anderson (1923–2020)](/positioning/persons/a/anderson/) | 1 | 2026-05-27 | Santa Fe caution and funding influence unsourced; "localisation" is given as an example of the 1972 paper and is not in it; "stated but not formalised" to be sourced; the "arrogance" quotation stops before its point |
-| 73 | [Hannah Arendt (1906–1975)](/positioning/persons/a/arendt/) | 1 | 2026-05-26 | site review B: SPLectrum wording residue: "shared reality"; the page defends her on Eichmann in its own voice; critics unnamed (closers 1) |
+| 73 | [Hannah Arendt (1906–1975)](/positioning/persons/a/arendt/) | 1 | 2026-05-26 | critics unnamed (closers 1) |
 | 74 | [Bernard Baars (b. 1946)](/positioning/persons/b/baars/) | 1 | 2026-08-20 | broadcast "is the experience" against a theory of access only; Block's works uncited (closers 1) |
 | 75 | [Mark Bedau (1953–)](/positioning/persons/b/bedau/) | 1 | 2026-09-09 | his own limit, why macro-patterns are robust, cut for want of a source: find where he says it (closers 1) |
 | 76 | [John Bell (1928–1990)](/positioning/persons/b/bell/) | 1 | 2026-05-28 | Hensen et al. 2015 listed under the detection loophole: check, both 2015 tests were loophole-free (closers 1) |
@@ -123,14 +123,14 @@ Whitehead (pilot, 2026-11-25), Heidegger, Wittgenstein, Rorty (2026-11-27/28), S
 | 94 | [Arthur Eddington (1882–1944)](/positioning/persons/e/eddington/) | 1 | 2026-05-27 | Chandrasekhar quotation unsourced, their 1935 dispute missing; critics of the idealism unnamed (closers 3) |
 | 95 | [Gerald Edelman (1929–2014)](/positioning/persons/e/edelman/) | 1 | 2026-10-12 |  |
 | 96 | [Hugh Everett III (1930–1982)](/positioning/persons/e/everett/) | 1 | 2026-05-28 | pressers of the preferred-basis problem unnamed; Albert's work not cited (closers 3) |
-| 97 | [Johann Gottlieb Fichte (1762–1814)](/positioning/persons/f/fichte/) | 1 | 2026-05-15 | site review B: SPLectrum wording residue; Kant linked three times l.12–14 (gaps run); Hegel's objection of 1801 missing; Schelling's work not named (closers 3) |
+| 97 | [Johann Gottlieb Fichte (1762–1814)](/positioning/persons/f/fichte/) | 1 | 2026-05-15 | Kant linked three times l.12–14 (gaps run); Hegel's objection of 1801 missing; Schelling's work not named (closers 3) |
 | 98 | [Jerry Fodor (1935–2017)](/positioning/persons/f/fodor/) | 1 | 2026-05-28 | does not name Kim (gaps run); "First Law" quotation to check against *The Modularity of Mind*; "Elliot Sober" misspelled and linked twice (closers 3) |
 | 99 | [Gottlob Frege (1848–1925)](/positioning/persons/f/frege/) | 1 | 2026-05-15 |  |
 | 100 | [Allan Gibbard (1942–)](/positioning/persons/g/gibbard/) | 1 | 2026-07-03 | critics unnamed, twice (Schroeder? Dreier? unchecked) (closers 3) |
 | 101 | [Gilbert Harman (1938–2021)](/positioning/persons/h/harman/) | 1 | 2026-07-03 | critics unnamed (Thomson 1996? unchecked) (closers 4) |
 | 102 | [Werner Heisenberg (1901–1976)](/positioning/persons/h/heisenberg/) | 1 | 2026-05-28 | who calls the cut ad hoc; source for the wartime consensus; date of Pauli's withdrawal; albert.md does not carry his "evasion" charge (same on bohr) (closers 4) |
 | 103 | [Jesper Hoffmeyer (1942–2019)](/positioning/persons/h/hoffmeyer/) | 1 | 2026-06-24 | critics unnamed; "his own answer" unsourced; Barbieri's objection missing (closers 4); the biologists' charge against biosemiotics needs a name (subject closers) |
-| 104 | [George Kelly (1905–1967)](/positioning/persons/k/kelly/) | 1 | 2026-06-27 | site review B: SPLectrum wording residue; critics of over-rationalism unnamed (closers 5) |
+| 104 | [George Kelly (1905–1967)](/positioning/persons/k/kelly/) | 1 | 2026-06-27 | critics of over-rationalism unnamed (closers 5) |
 | 105 | [Philip Kitcher (1947–)](/positioning/persons/k/kitcher/) | 1 | 2026-05-28 | challengers of *The Ethical Project* unnamed, no body entry; "turn the contemporary conception inside out" used on two pages, missing here (closers 5) |
 | 106 | [Susanne K. Langer (1895–1985)](/positioning/persons/l/langer/) | 1 | 2026-06-22 | no critical reception left (Nagel 1943, Beardsley 1958, Kivy 1989 in the SEP); "unconsummated symbol" and levelling the hierarchy missing (closers 5); "levelled the hierarchy" and "genuinely coequal" (symbolic-forms) not on her page (subject closers) |
 | 107 | [Christopher Langton (1948–)](/positioning/persons/l/langton/) | 1 | 2026-05-25 | critics of the edge of chaos unnamed (closers 5) |
@@ -140,7 +140,7 @@ Whitehead (pilot, 2026-11-25), Heidegger, Wittgenstein, Rorty (2026-11-27/28), S
 | 111 | [Alasdair MacIntyre (1929–2025)](/positioning/persons/m/macintyre/) | 1 | 2026-10-19 | critics on circularity unnamed; the "Marxist conclusions" quotation has no source (closers 6) |
 | 112 | [Lynn Margulis (1938–2011)](/positioning/persons/m/margulis/) | 1 | 2026-05-26 |  |
 | 113 | [Karl Marx (1818–1883)](/positioning/persons/m/marx/) | 1 | 2026-10-19 | Popper's critique (popper l.22, 26) missing; his reading of Darwin (mutualism l.26) missing; "whether the early Marx" unnamed sides (closers 6) |
-| 114 | [Mark W. Moffett (1958–)](/positioning/persons/m/moffett/) | 1 | 2026-09-11 | site review B: SPLectrum wording residue; the supercolony dispute (Gordon and others, in the post of 10-20) missing (closers 6) |
+| 114 | [Mark W. Moffett (1958–)](/positioning/persons/m/moffett/) | 1 | 2026-09-11 |  |
 | 115 | [Conwy Lloyd Morgan (1852–1936)](/positioning/persons/m/morgan-cl/) | 1 | 2026-09-30 |  |
 | 116 | [Nishida Kitarō (1870–1945)](/positioning/persons/n/nishida/) | 1 | 2026-10-19 |  |
 | 117 | [Roger Penrose (1931–)](/positioning/persons/p/penrose/) | 1 | 2026-05-26 | site review B: lead to be selected by SPLectrum's use; site review B: filed under r/ in the index; Weyl curvature hypothesis named on loschmidt, missing here (closers 7) |
@@ -364,3 +364,7 @@ From the subject closers (2026-12-16).
 - **metaphysics, beyond the Western frame**: a named critic of the Western reception of Nagarjuna (Tuck 1990, to read); "anti-foundational" in the body is the import its closer warns of.
 - **metaphysics, index**: sentences that defend the map's own arrangement.
 - **thermodynamics, information and computation**: what Ladyman and Robertson answer Norton ("Landauer defended", 2013) and what Ladyman and others argue (2007), to read; the paper did not open. Szilard is spelled "Leó Szilárd" here and "Leo Szilard" on the person pages.
+- **subordination arc**: Hume is said to treat sensation "not as aesthetics", though he wrote "Of the Standard of Taste".
+- **counter-current**: Nietzsche's "inverted Platonism" is probably an early notebook entry, not from *The Birth of Tragedy*; check.
+- **developmental psychology**: "deep structure" collides with Chomsky's technical term.
+- **SPLectrum Glossary, Differentiation**: "the cut that separates being from not-being" is given as Fichte's, and his page no longer has it.

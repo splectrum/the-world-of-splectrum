@@ -13,7 +13,7 @@ The approaches in core philosophy that hold cognising as something running *with
 
 ## Western philosophy
 
-Within Western philosophy this is one movement, not five. Kant makes the opening move — the turn — and each later angle carries the letting-go further: into constitution, world and body, into practice, into performance, into process. The angles below are stations of that one unfolding.
+The Western angles below follow in historical order from Kant's turn: constitution, world and body; practice; performance; process.
 
 ### The turn
 
@@ -48,18 +48,18 @@ The analytic wing of the same refusal: intelligent performance does not require 
 
 ### The process angle
 
-[Process philosophy](/positioning/subjects/p/process-philosophy/) carried the letting-go the whole way: experience as ongoing process, with cognition-like taking-up reaching far beyond the human case.
+[Process philosophy](/positioning/subjects/p/process-philosophy/) took it furthest: experience as ongoing process, reaching far beyond the human case.
 
 - **[Bergson](/positioning/persons/b/bergson/)** held that there is no perception which is not full of memories — a "pure perception" "exists in theory rather than in fact" — and that perception selects what is relevant to action out of a richer whole.
-- **[Whitehead](/positioning/persons/w/whitehead/)** generalised furthest: every actual entity *prehends* its world, so experience-like taking-up goes all the way down and human cognition is a highly elaborated case of something utterly general.
+- **[Whitehead](/positioning/persons/w/whitehead/)** generalised furthest: every actual entity *prehends* its world, so something like experience goes all the way down and human cognition is a highly elaborated case of something utterly general.
 - **[Hegel](/positioning/persons/h/hegel/)** stands behind both as the philosopher of *Erfahrung* — experience as self-transforming, the experiencing reshaping the experiencer.
 
 ## Eastern philosophy
 
-Several Asian traditions reached the same territory independently, and earlier — not stations of the Western movement but arrivals of their own: the fusion of awareness and what appears, and knowing located in conditioned arising and skilled doing.
+Several Asian traditions reached the same territory independently, and earlier: awareness and what appears held to be inseparable, and knowing located in conditioned arising and skilled doing.
 
 - **[Yogācāra](/positioning/subjects/y/yogacara/)** analysed experience as arising with no split between grasper and grasped, each perception conditioned by the seeds of past experience — the *ālaya-vijñāna*, the storehouse consciousness.
 - **[Candrakīrti](/positioning/persons/c/candrakirti/)** and the Madhyamaka made dependent origination basic: knower, known, and knowing each arise with their conditions, none standing on its own essence.
 - **[Abhinavagupta](/positioning/persons/a/abhinavagupta/)**'s Pratyabhijñā school — the school of *recognition* — held manifestation (*prakāśa*) and reflective awareness (*vimarśa*) strictly inseparable.
 - **[Zhuangzi](/positioning/persons/z/zhuangzi/)**'s craftsman stories locate knowing in skilled doing, with nothing deliberative running behind the knife.
-- **[Nishida Kitarō](/positioning/persons/n/nishida/)**'s "pure experience" — prior to any subject–object split, developed out of his reading of James — carried the fusion into modern philosophy from the Kyoto School.
+- **[Nishida Kitarō](/positioning/persons/n/nishida/)**'s "pure experience" — prior to any subject–object split, developed out of his reading of James — carried the theme into modern philosophy from the Kyoto School.

@@ -27,13 +27,13 @@ The reform was both linguistic and conceptual. The old names carried no structur
 
 ## Linnaeus's binomial nomenclature
 
-[Carl Linnaeus](https://en.wikipedia.org/wiki/Carl_Linnaeus)'s binomial system, established in the 1750s, gives every organism a two-part name: genus and species (*Homo sapiens*, *Quercus robur*, *Escherichia coli*). The system is a classification DSL — a controlled vocabulary with defined rules of formation that makes comparative biology possible.
+[Carl Linnaeus](https://en.wikipedia.org/wiki/Carl_Linnaeus)'s binomial system, established in the 1750s, gives every organism a two-part name: genus and species (*Homo sapiens*, *Quercus robur*, *Escherichia coli*). The system is a controlled vocabulary with defined rules of formation that makes comparative biology possible.
 
 Before Linnaeus, organisms were described with polynomial names — long descriptive phrases that varied between authors and provided no consistent way to determine whether two descriptions referred to the same organism. The binomial system imposed structure: a fixed format, a hierarchical classification, and rules for priority (which name takes precedence when multiple names exist for the same organism). The vocabulary enabled the practice. Comparative biology, biogeography, and evolutionary taxonomy all depend on the ability to name organisms consistently across time and geography, and that ability is a product of the nomenclature.
 
 ## Mathematical notation
 
-The history of mathematical notation is a history of DSL evolution. [Cajori](https://en.wikipedia.org/wiki/Florian_Cajori)'s two-volume *A History of Mathematical Notations* (1928–29) documents the long transition from rhetorical algebra (problems stated in words) through syncopated algebra (abbreviated words) to symbolic algebra (dedicated symbols with rules of combination).
+[Cajori](https://en.wikipedia.org/wiki/Florian_Cajori)'s two-volume *A History of Mathematical Notations* (1928–29) documents the long transition from rhetorical algebra (problems stated in words) through syncopated algebra (abbreviated words) to symbolic algebra (dedicated symbols with rules of combination).
 
 The most famous case of notation shaping a research programme is the divergence between [Leibniz](/positioning/persons/l/leibniz/)'s and [Newton](/positioning/persons/n/newton/)'s calculus notations. Both developed the calculus independently; both invented notations for it. Leibniz's notation (dy/dx, the integral sign ∫) treated differentials as manipulable quantities and made the chain rule, substitution, and multivariate calculus notationally natural. Newton's notation (dots and primes) was adequate for the problems Newton worked on — primarily mechanics — but did not extend as smoothly to the generalised calculus that followed. Continental mathematics, which adopted Leibniz's notation, developed more rapidly in the directions that the notation made easy. The notation was not a cosmetic difference — it shaped what could be seen and pursued.
 
@@ -41,7 +41,7 @@ Modern mathematics continues to develop domain-specific notations. [Category the
 
 ## Musical notation
 
-Western musical notation is a DSL for performance. The five-line staff, note values (whole, half, quarter, eighth), dynamics markings (piano, forte, crescendo), tempo indications (allegro, andante, adagio), articulation marks (staccato, legato, accent) — each is an operator that carries meaning within the practice of musical performance and has no meaning outside it.
+Western musical notation is a language for performance. The five-line staff, note values (whole, half, quarter, eighth), dynamics markings (piano, forte, crescendo), tempo indications (allegro, andante, adagio), articulation marks (staccato, legato, accent) — each is an operator with a defined meaning in musical performance.
 
 The notation evolved alongside the music it served. Neumes (9th–12th centuries) indicated melodic contour without fixed pitch. The four-line staff (Guido d'Arezzo, 11th century) introduced precise pitch representation. Mensural notation (13th century) added rhythmic precision. The system grew as the demands on it grew — polyphony required independent voices, orchestral music required score layout, dynamics required expression marks. Each extension was driven by a compositional or performance need that the existing notation could not express.
 
@@ -53,7 +53,7 @@ Modern chemistry uses several domain-specific notations for molecular structure,
 
 **[SMILES](https://en.wikipedia.org/wiki/Simplified_molecular-input_line-entry_system)** (Simplified Molecular Input Line Entry System) represents molecules as character strings. Benzene is `c1ccccc1`. Ethanol is `CCO`. The notation is compact, machine-parsable, and searchable — designed for databases and computational chemistry rather than human reading.
 
-**[InChI](https://en.wikipedia.org/wiki/International_Chemical_Identifier)** (International Chemical Identifier) provides canonical identifiers — a single unique string for each molecular structure, independent of how the molecule was drawn or named. InChI is a DSL for identity: its purpose is to determine unambiguously whether two descriptions refer to the same molecule.
+**[InChI](https://en.wikipedia.org/wiki/International_Chemical_Identifier)** (International Chemical Identifier) provides canonical identifiers — a single unique string for each molecular structure, independent of how the molecule was drawn or named. Its purpose is to determine unambiguously whether two descriptions refer to the same molecule.
 
 **[IUPAC nomenclature](https://en.wikipedia.org/wiki/IUPAC_nomenclature_of_organic_chemistry)** provides systematic names for organic compounds — names that encode the molecular structure according to defined rules. 2,4,6-trinitrotoluene tells the chemist where the nitro groups are. The nomenclature is Lavoisier's project extended and formalised.
 
@@ -61,15 +61,15 @@ Each notation serves a different purpose. SMILES is for computation. InChI is fo
 
 ## The philosophical strand
 
-Philosophy has repeatedly produced purpose-built vocabularies for domains that ordinary language cannot reach.
+Philosophers have repeatedly built vocabularies of their own, most often on the ground that ordinary language could not say what they needed.
 
 [Heidegger](/positioning/persons/h/heidegger/) built a vocabulary for the question of Being — *Dasein* (being-there), *Zuhandenheit* (readiness-to-hand), *Vorhandenheit* (present-at-hand), *Geworfenheit* (thrownness), *Erschlossenheit* (disclosedness). Each term does specific work that no existing German word could do. The vocabulary is not decoration — it is the means by which Heidegger's analysis proceeds. Without *Zuhandenheit*, the distinction between using a tool transparently and staring at a broken tool as an object cannot be made with the precision the analysis requires.
 
-[Wittgenstein](/positioning/persons/w/wittgenstein/)'s later work runs on its own vocabulary — *Sprachspiel* (language game), *Lebensform* (form of life), *Familienähnlichkeit* (family resemblance), *Regelfolgen* (rule-following). Each term names something that ordinary philosophical language either misses or misdescribes. "Language game" is not a metaphor — it is a technical term for a specific claim about how language works within activities. The vocabulary is the philosophy.
+[Wittgenstein](/positioning/persons/w/wittgenstein/)'s later work runs on its own vocabulary — *Sprachspiel* (language game), *Lebensform* (form of life), *Familienähnlichkeit* (family resemblance), *Regelfolgen* (rule-following). He is the odd case here: he denied that ordinary language falls short, and took philosophy's task to be bringing words back to their everyday use. The terms are tools for describing how words are used, introduced through examples and left without sharp definition.
 
 [Merleau-Ponty](/positioning/persons/m/merleau-ponty/) wrote of *le corps propre* (the lived body, as distinct from the objective body; [Husserl](/positioning/persons/h/husserl/)'s *Leib*), and coined *la chair* (flesh, the element from which both perceiver and perceived are made), and the chiasm (the crossing of touching and being touched, worked out from Husserl's descriptions of the double touch). Each term carves out a phenomenon that the inherited philosophical vocabulary — subject, object, mind, body — could not articulate without distortion.
 
-In each case, the philosopher found that ordinary language, and the inherited technical language of the discipline, could not say what needed saying. The response was to build a purpose-built vocabulary — terms with defined meanings, used consistently within the work, governed by rules of combination, forming a system that makes the domain's structure visible. The parallel with software DSLs is structural: in both cases, expressive gaps produce specialised vocabularies with defined terms, consistent usage, and combinatorial rules that reflect the domain's structure.
+Heidegger and Merleau-Ponty each held that ordinary language, and the inherited technical language of the discipline, could not say what needed saying, and built terms used consistently within the work. Wittgenstein held the opposite and left a vocabulary all the same. The likeness to software DSLs is loose: a gap in what can be said, answered by terms made for the purpose, without the formal grammar a DSL has.
 
 ## The underlying pattern
 

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-05-26
+lastmod: 2026-12-16
 title: "Hannah Arendt (1906–1975)"
 description: "Hannah Arendt, German-born American political theorist, wrote on human plurality, the vita activa, the origins of totalitarianism and the banality of evil."
 ---
@@ -9,7 +9,7 @@ description: "Hannah Arendt, German-born American political theorist, wrote on h
 
 # Hannah Arendt (1906–1975)
 
-Arendt argued that plurality — the fact that we are many, each distinct — is the condition of political life, not merely a feature of it. Action among plural beings creates a web of relationships that no single will controls and no single narrative contains. Her work begins from the observation that the worst political form of the twentieth century — totalitarianism — was an attempt to destroy plurality itself, to make human beings superfluous. The constructive side of her thinking is an account of what plurality makes possible: speech, action, and the shared world that arises between people when they act together.
+Arendt argued that plurality — the fact that we are many, each distinct — is the condition of political life, not merely a feature of it. Action among plural beings creates a web of relationships that no single will controls. Her work begins from the observation that the worst political form of the twentieth century — totalitarianism — was an attempt to destroy plurality itself, to make human beings superfluous. The constructive side of her thinking is an account of what plurality makes possible: speech, action, and the space of appearance that arises between people when they act together.
 
 ---
 
@@ -33,7 +33,7 @@ Professor at the University of Chicago (1963–67), then at the New School for S
 
 **Labour** — the activity that corresponds to the biological process of the body. Metabolism, consumption, the cycle of necessity. Labour produces nothing durable; it sustains life. The *animal laborans* labours because the body demands it. Labour's rhythm is cyclical: production and consumption without remainder.
 
-**Work** — the activity that corresponds to the fabrication of a durable world. The *homo faber* builds things — tables, houses, tools, artworks — that outlast the process of their making. Work creates the stable, objective world that stands between people and provides the setting for their interactions. Without work's products, there is no shared world — only the flux of biological process.
+**Work** — the activity that corresponds to the fabrication of a durable world. The *homo faber* builds things — tables, houses, tools, artworks — that outlast the process of their making. Work creates the stable, objective world that stands between people and provides the setting for their interactions. Without work's products, there is no common world — only the flux of biological process.
 
 **Action** — the activity that corresponds to plurality. Action begins something new among others. It is the only activity that requires the presence of other people — not as objects to be acted upon but as distinct beings who see, hear, judge, and respond. Action is distinguished by two features: its consequences are unpredictable (because the others who receive it are themselves actors) and it is irreversible (because it enters a web of existing relationships and cannot be recalled). Action is the political activity in the strict sense: it is what human beings do when they appear before each other as who, not what, they are.
 
@@ -59,7 +59,7 @@ Plurality is not one value among others in Arendt's framework; it is the conditi
 
 *The Origins of Totalitarianism* (1951) analyses the Nazi and Stalinist regimes not as extreme cases of tyranny but as a new political form. Tyranny rules through fear and the arbitrary will of the tyrant; totalitarianism operates through terror and ideology, aiming to make human beings as such superfluous. The concentration camps are the institution in which this aim is realised: they destroy juridical personhood (by placing inmates outside the law), moral personhood (by making conscience irrelevant to survival), and individuality itself (by reducing inmates to interchangeable specimens). What totalitarianism attacks is not a particular group but the capacity for plurality — the condition under which human beings can act, speak, and appear as distinct persons.
 
-*Eichmann in Jerusalem: A Report on the Banality of Evil* (1963) — Arendt's report on the trial of Adolf Eichmann — introduced the phrase that became her most famous and most misunderstood. The banality of evil is not a theory of evil's nature; it is an observation about a particular man. Eichmann was not a fanatic, not a monster, not driven by deep ideological conviction. He was a bureaucrat who did not think about what he was doing — who followed procedures, used stock phrases, and could not adopt another person's point of view. The controversy was immediate and lasting. Arendt was accused of exonerating Eichmann and of blaming European Jewish leaders for their role in the catastrophe. Neither charge represents what the book says. The deeper argument is about the relationship between thoughtlessness and political evil: that the failure to think — to examine, to judge, to consider the world from the standpoint of others — is itself a political catastrophe.
+*Eichmann in Jerusalem: A Report on the Banality of Evil* (1963) — Arendt's report on the trial of Adolf Eichmann — introduced her most famous phrase. She meant it not as a theory of evil's nature but as a description of the man she saw at the trial, whose deeds she put down less to hatred of Jews than to devotion to Hitler and to thoughtlessness, an "inability ever to look at anything from the other's point of view". She did not take him for a man who merely followed orders: she held him fully responsible and supported the death sentence. The controversy was immediate and has lasted. Many readers objected to the book's irony and to its claim that some members of the Jewish Councils had been collaborators. Later critics, David Cesarani, Deborah Lipstadt and Bettina Stangneth among them, have argued that she mistook a fanatical antisemite for a mere bureaucrat. To Gershom Scholem she wrote that evil "is never 'radical'", only extreme, and "possesses neither depth nor any demonic dimension". The argument she drew from the trial is about the relationship between thoughtlessness and political evil: that the failure to think — to examine, to judge, to consider the world from the standpoint of others — is itself a political catastrophe.
 
 ---
 

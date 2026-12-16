@@ -36,7 +36,7 @@ These are subjects of importance to SPLectrum, referenced within the site.
 
 - [Darwinism](/positioning/subjects/d/darwinism/) · biology, history of science<span class="kw">evolution by natural selection — Darwin's theory, its integration with genetics, its extensions and disputes, and the traditions that bear its name</span>
 - [Deconstruction](/positioning/subjects/d/deconstruction/) · philosophy<span class="kw">Derrida's critique of the metaphysics of presence — différance, the trace, the speech/writing hierarchy, the Searle and de Man disputes, the turn to justice and hospitality</span>
-- [Developmental psychology](/positioning/subjects/d/developmental-psychology/) · psychology<span class="kw">how the acquiring works — behaviourism's shaping from outside, nativism's endowment unfolding, the constructive-social stream (Piaget, Vygotsky, Tomasello), with language acquisition as the arena</span>
+- [Developmental psychology](/positioning/subjects/d/developmental-psychology/) · psychology<span class="kw">how children develop — behaviourism's shaping from outside, nativism's endowment unfolding, the constructive-social stream (Piaget, Vygotsky, Tomasello), with language acquisition as the arena</span>
 - [Dialogism](/positioning/subjects/d/dialogism/) · philosophy, literary theory<span class="kw">Bakhtin and the Bakhtin Circle — the dialogic utterance, heteroglossia, polyphony, the chronotope and carnival, the authorship dispute, the literary-theory afterlife</span>
 - [Domain-specific languages (DSL)](/positioning/subjects/d/domain-specific-languages/) · software engineering, notation<span class="kw">purpose-built vocabularies for specific problem areas — from SQL and regular expressions to musical notation and chemical nomenclature</span>
 

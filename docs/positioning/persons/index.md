@@ -120,7 +120,7 @@ Individual thinkers referenced across the positioning section. Each page present
 
 - [Faraday, Michael (1791–1867)](/positioning/persons/f/faraday/) · physicist, chemist<span class="kw">electromagnetic induction, the field concept, lines of force, electrolysis, diamagnetism, the Faraday effect</span>
 - [Feyerabend, Paul (1924–1994)](/positioning/persons/f/feyerabend/) · philosopher of science<span class="kw">against method, theoretical pluralism, incommensurability</span>
-- [Fichte, Johann Gottlieb (1762–1814)](/positioning/persons/f/fichte/) · philosopher<span class="kw">self-positing I, the not-I, differentiation as origin</span>
+- [Fichte, Johann Gottlieb (1762–1814)](/positioning/persons/f/fichte/) · philosopher<span class="kw">self-positing I, the not-I, striving</span>
 - [Fielding, Roy (1965–)](/positioning/persons/f/fielding/) · computer scientist<span class="kw">REST, HATEOAS, the HTTP and URI specifications, the Apache HTTP Server</span>
 - [Fisher, R. A. (1890–1962)](/positioning/persons/f/fisher/) · statistician, geneticist<span class="kw">population genetics, fundamental theorem of natural selection, ANOVA, experimental design, eugenics</span>
 - [Fodor, Jerry (1935–2017)](/positioning/persons/f/fodor/) · philosopher of mind<span class="kw">the modularity of mind, the language of thought, the critique of adaptationism, computational cognitive science</span>
@@ -246,7 +246,7 @@ Individual thinkers referenced across the positioning section. Each page present
 - [Mendel, Gregor (1822–1884)](/positioning/persons/m/mendel/) · friar, naturalist<span class="kw">laws of inheritance, pea plant experiments, discrete hereditary factors, dominance and recessiveness</span>
 - [Merleau-Ponty, Maurice (1908–1961)](/positioning/persons/m/merleau-ponty/) · philosopher<span class="kw">phenomenology of the body, perception, the habitual body, expression, intercorporeality, flesh and chiasm, institution</span>
 - [Mitchell, Melanie](/positioning/persons/m/mitchell/) · computer scientist, complexity researcher<span class="kw">genetic algorithms, analogy-making, the CAS synthesis, complexity's limits and achievements</span>
-- [Moffett, Mark W. (1958–)](/positioning/persons/m/moffett/) · biologist<span class="kw">anonymous societies, identity markers, the ant-human structural comparison, fission-fusion, canopy ecology, definitions as marks not explanations</span>
+- [Moffett, Mark W. (1958–)](/positioning/persons/m/moffett/) · biologist<span class="kw">anonymous societies, identity markers, the ant-human structural comparison, fission-fusion, canopy ecology, definitions as neutral descriptors</span>
 - [Mokyr, Joel (1946–)](/positioning/persons/m/mokyr/) · economic historian<span class="kw">The Lever of Riches, macroinventions and microinventions, useful knowledge, the Industrial Enlightenment, A Culture of Growth, technology as an evolutionary process, 2025 Nobel prize</span>
 - [Morgan, Conwy Lloyd (1852–1936)](/positioning/persons/m/morgan-cl/) · comparative psychologist, philosopher<span class="kw">Morgan's canon, animal learning by trial and error, organic selection, emergent evolution, resultants and emergents</span>
 - [Morgan, Lewis Henry (1818–1881)](/positioning/persons/m/morgan-lh/) · anthropologist<span class="kw">the League of the Iroquois, systems of consanguinity, classificatory and descriptive kinship, Ancient Society, ethnical periods, Engels</span>

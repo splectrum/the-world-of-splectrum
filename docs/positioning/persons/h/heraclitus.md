@@ -23,7 +23,7 @@ Heraclitus put constancy-through-flux at the centre of thinking two and a half t
 
 **Logos.** The word carries multiple meanings — account, reason, measure, proportion, discourse. For Heraclitus, the *logos* is what holds the flux together: the pattern that makes the world intelligible. "Although this *logos* holds always, humans always prove unable to understand it." It is shared and available to all, yet most people live as though they had a private understanding of their own.
 
-**Fire.** "This world-order, the same for all, no god or human made, but it was always, is, and will be: fire ever-living, kindled in measures, quenched in measures." Fire is the element that exists only by consuming and transforming. It is process, not substance — a way of being that is entirely relational.
+**Fire.** "This world-order, the same for all, no god or human made, but it was always, is, and will be: fire ever-living, kindled in measures, quenched in measures." Fire is the element that exists only by consuming and transforming: a symbol of change more than a stuff.
 
 ---
 

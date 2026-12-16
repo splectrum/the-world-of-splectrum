@@ -19,11 +19,11 @@ Fichte grounded philosophy in an act, not a substance. The I posits itself by po
 
 **The self-positing I (*Ich*).** The I does not exist prior to its own act — it brings itself into being through self-positing (*Tathandlung*). This is not a psychological event but the logical structure of self-consciousness: to be aware is to distinguish oneself from what one is not.
 
-**The not-I (*Nicht-Ich*).** The I cannot posit itself without simultaneously positing what it is not. The not-I is not a second thing — it is the necessary other side of the same act. There is no I without not-I, no being without not-being.
+**The not-I (*Nicht-Ich*).** The I cannot posit itself without simultaneously positing what it is not. The not-I is not a second thing — it is the necessary other side of the same act. There is no I without not-I.
 
 **The three principles.** First: the I posits itself. Second: the I posits the not-I as opposed to itself. Third: the I and not-I limit each other within the same field. Each principle requires the previous one; together they form a dynamic foundation — the ground is an act, not a substance.
 
-**Striving (*Streben*).** The I is never complete. It encounters resistance from the not-I and strives to overcome it — not to eliminate the other, but to expand its own determination. The not-I is both limit and stimulus. Without resistance, there is no activity; without activity, there is no I.
+**Striving (*Streben*).** The I is never complete. It encounters resistance from the not-I and strives to overcome it: an endless striving for a self-determination it never reaches. The not-I is both limit and stimulus. Without resistance, there is no activity; without activity, there is no I.
 
 **The primacy of the practical.** For Fichte, philosophy is ultimately about action, not contemplation. The I is not a thinking substance — it is activity itself. Freedom is self-determination: the moral vocation of the human being is to act according to what reason demands, shaping both self and world. The theoretical structure of the *Wissenschaftslehre* serves this practical end.
 
@@ -31,7 +31,7 @@ Fichte grounded philosophy in an act, not a substance. The I posits itself by po
 
 ## Where Fichte stops
 
-Fichte made being dynamic — an act, not a substance. But the act is the I's act, and the I is absolute. The not-I exists only as posited by the I; the world is ultimately the I's self-limitation; everything is grounded in subjectivity. Schelling answered that nature has its own productivity, not merely the not-I.
+Fichte's ground is an act, not a substance, but the act is the I's act. The not-I exists only as posited by the I; the world is ultimately the I's self-limitation; everything is grounded in subjectivity. Schelling answered that nature has its own productivity, not merely the not-I.
 
 ---
 
