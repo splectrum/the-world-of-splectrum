@@ -4,7 +4,7 @@ Person pages make information available to SPLectrum, so the site is self-contai
 
 ## The checks, per person
 
-1. **Is the comprehensive treatment up to date?** The overview carries all the headlines of the person and their work, including the ones SPLectrum does not use, with current facts.
+1. **Is the comprehensive treatment up to date?** The overview carries all the headlines of the person and their work, including the ones SPLectrum does not use, with current facts. The unused ones are summarised, one to three sentences each (`tone-of-voice/positioning-section.md` § Detail where the site uses it). The research note says for each proposed entry which page leans on it or which SPLectrum theme it matters to, or that neither applies.
 2. **Where there is more detail, does it link in with SPLectrum?** Depth earns its place only where it is useful to SPLectrum. Detail that is neither overview nor useful depth (staged disputes, CV minutiae, edition apparatus, anecdote) is a candidate to cut.
 3. **Do SPLectrum's references to the person need more detail here?** Where a post, ring, reality, seed or Real Life page leans on the person, the page backs it. Gaps are filled from checked sources, in the neutral register (`process/backing-flows-down.md`).
 4. **What relies on the page.** List everything that points to it — posts, rings, reality, seed, subjects, the 101 — and what each uses. Material something relies on is not cut.

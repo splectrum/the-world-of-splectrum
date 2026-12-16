@@ -17,7 +17,7 @@ The philosophical movement that arose in response to Kant's critical philosophy,
 
 ## The core move
 
-Kant's thing-in-itself — the reality beyond all appearance — is itself a product of thought. If it is truly unknowable, we cannot even affirm its existence. The German idealists took this seriously: there is no reality that stands entirely outside the subject's activity. The world is not a given that thought merely receives — it is something thought participates in constituting.
+Kant's thing-in-itself — the reality beyond all appearance — is, in Hegel's words, "still only a product of thought" (*Encyclopaedia Logic* § 44, tr. Wallace). If it is truly unknowable, we cannot even affirm its existence. The German idealists took this seriously: there is no reality that stands entirely outside the subject's activity. The world is not a given that thought merely receives — it is something thought participates in constituting.
 
 ## Key developments
 

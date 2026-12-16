@@ -89,3 +89,8 @@ destinations: positioning, reality
 - The reality page's name: "Objectivity", or "Reachable Objectivity".
 - Where it sits in the reality index: beside the shared voice, or under epistemology.
 - Scope: whether parallel arrival and adoption go on the page or stay as illustration.
+
+## Kant on objectivity (checked 2026-12-16, person round)
+
+- **[C]** For Kant a judgment is objective when it must hold for everyone: "objective validity and necessary universality (for everybody) are equivalent terms" (*Prolegomena* § 19, ed. Carus; §§ 18–20, AA IV 297–302). It is on his page, under The categories.
+- **[C]** A caution for this page: he means necessary validity, resting on a concept of the understanding, not agreement among people; a judgment others share can still be a mere judgment of perception (AA IV 301, note). A contrast to converged subjectivity, not a support for it. His ideas as guides to inquiry that is never completed (regulative use) are the nearer likeness to objectivity as a limit.

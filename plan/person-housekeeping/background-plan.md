@@ -17,7 +17,7 @@ Pages under an active person round (track B) are left out of the sweeps (track A
 In this order; each slice leaves this list when committed.
 
 1. **External links where an internal page exists**: pilot done, ~36 cases on ~33 pages left. Test: the internal page exists and is the same person (traps: Burke, Skinner, Carroll, Hofstadter, Schelling, Deutsch, Wallace, Wheeler, Wilson, White, Watson, Clark, Cohen, Levin, Anderson, Harman). A name linked to a general encyclopedia article is a pointer, also where the sentence reports the person's view; links that source a claim stay. If the person's only internal link is in See also, the body link becomes internal and the See also entry goes. One link covering two people becomes two. All eligible cases on a page are done.
-2. **Unlinked first mentions** of persons and subjects with pages (~40).
+2. **Unlinked first mentions** of persons and subjects with pages (~40). Kant, found in his round: arendt, dilthey, reid, nativism, symbolic-forms, cosmopolitics, science-and-knowledge, cognition/philosophy/index, metaphysics/index, nineteenth-century, new-philosophy, reading-other-traditions/index, meiji, aesthetics-in-philosophy/index, close-affinity/metaphysics, husserl, hawking.
 3. **Labels and front matter**: the misleading label (Hutchinson→Wiener), descriptions that are dash-fragment lists (~100) rewritten as one sentence from the page's own content, title date formats, index labels.
 4. **Simple fixes** from the review (typos, repetitions, broken parenthesis, trailing slash).
 5. **See also clean-up**, two separate sweeps, against `tone-of-voice/positioning-section.md` § See also; in slices of 30:
@@ -31,17 +31,20 @@ In this order; each slice leaves this list when committed.
 
 ## Track B: person rounds (from `plan/person-housekeeping/queue.md`)
 
-The full round per person (research, edit, cold review, report), run in the background, up to two persons at a time when they share no story. Next in the queue: Kant, Gadamer, Hegel, Descartes, Dewey, Russell, Putnam, Saussure; Benjamin within the Benjamin work. Open items on the eleven done persons stay in the queue; their source fetches are Jules's.
+The full round per person (research, edit, cold review, report), run in the background, up to two persons at a time when they share no story. Next in the queue: Gadamer, Hegel, Descartes, Dewey, Russell, Putnam, Saussure; Benjamin within the Benjamin work. Open items on the eleven done persons stay in the queue; their source fetches are Jules's.
 
 ## Stays with Jules
 
 Sources only he can fetch; lead rebuilds before they go on a page; who earns a page; post flags; merges and commits.
 
-## Tomorrow: a few, then evaluate
+## Learned from the first two pieces (2026-12-16)
 
-1. Commit what is pending, so the worktrees start from a clean `main`.
-2. Start two pieces only, in the background: track A slice 1 as a pilot (10 pages) and the track B round for Kant.
-3. Cold review of each as it finishes; report.
-4. **Evaluate with Jules before anything widens**: did the workers keep to the brief, what did the cold review catch and what did it miss, how much checking was left for Jules, did the worktrees merge cleanly. Then decide together: widen, adjust the briefs or slice size, run more in parallel, or bring a kind of work back into the main conversation.
+One piece at a time for now (Jules).
 
-The category-theory work planned for tomorrow runs in the main conversation alongside.
+- **The link sweep pilot** kept to its brief and the review found nothing: ready to widen.
+- **The Kant round** worked, with steering. What to put in the next person brief from the start:
+  - a length: about the present length of the page; detail and summary decided per entry, by use on the site and importance to SPLectrum, already in the research note;
+  - the importance check before the edit, not after the review;
+  - nothing cut as unused on a wording search alone: search by idea (the organisms sentence and "duty" were cut and had to come back);
+  - lines on other pages that now contradict the edited page are corrected in the same round, from the note.
+- The research note is committed only when the researcher has reported.

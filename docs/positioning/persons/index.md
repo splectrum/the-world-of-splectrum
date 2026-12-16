@@ -190,7 +190,7 @@ Individual thinkers referenced across the positioning section. Each page present
 
 ## K
 
-- [Kant, Immanuel (1724–1804)](/positioning/persons/k/kant/) · philosopher<span class="kw">the Copernican revolution, phenomena and noumena, the categories, the moral law</span>
+- [Kant, Immanuel (1724–1804)](/positioning/persons/k/kant/) · philosopher<span class="kw">the Copernican revolution, the categories, things in themselves, the synthetic a priori, the limits of metaphysics, the categorical imperative, the judgment of taste, enlightenment, perpetual peace</span>
 - [Kauffman, Stuart (1939–)](/positioning/persons/k/kauffman/) · theoretical biologist<span class="kw">self-organisation, autocatalytic sets, NK landscapes, the adjacent possible</span>
 - [Kelly, George (1905–1967)](/positioning/persons/k/kelly/) · psychologist<span class="kw">personal construct psychology, constructive alternativism, the person as anticipator, bipolar constructs, the Repertory Grid, fixed-role therapy</span>
 - [Kierkegaard, Søren (1813–1855)](/positioning/persons/k/kierkegaard/) · philosopher<span class="kw">the three stages of existence, the leap of faith, indirect communication, anxiety and despair, the individual</span>

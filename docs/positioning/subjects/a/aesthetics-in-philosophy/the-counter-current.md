@@ -25,7 +25,7 @@ What follows is the counter-current told as a connected history.
 
 "If man is ever to solve the problem of politics in practice he will have to approach it through the problem of the aesthetic."
 
-This radically departs from [Kant](/positioning/persons/k/kant/), who treats aesthetic experience as "propaedeutic" — preparing us for morality without substituting for it. Schiller argues aesthetic experience can actually constitute moral transformation. The aesthetic state is not a bridge to the ethical; it is the ground the ethical stands on. Without wholeness, moral programmes imposed on fragmented ground produce new barbarism, not liberty.
+This radically departs from [Kant](/positioning/persons/k/kant/), for whom taste eases the passage "from the charm of Sense to habitual moral interest" (*Critique of Judgment*, AA V 354, tr. Bernard) — preparing us for morality without substituting for it. Schiller argues aesthetic experience can actually constitute moral transformation. The aesthetic state is not a bridge to the ethical; it is the ground the ethical stands on. Without wholeness, moral programmes imposed on fragmented ground produce new barbarism, not liberty.
 
 ### Schelling — art as the organ of philosophy (1800)
 
