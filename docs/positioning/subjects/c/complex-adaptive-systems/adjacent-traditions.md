@@ -33,7 +33,7 @@ The intellectual neighbours of CAS as present-day traditions, not as historical 
 
 ## Cellular automata
 
-A peer rather than a predecessor. [Wolfram](/positioning/persons/w/wolfram/)'s classification of cellular automaton behaviour; [Conway](https://en.wikipedia.org/wiki/John_Horton_Conway)'s Game of Life; von Neumann's self-reproducing automata.
+A peer rather than a predecessor. [Wolfram](/positioning/persons/w/wolfram/)'s classification of cellular automaton behaviour; [Conway](https://en.wikipedia.org/wiki/John_Horton_Conway)'s Game of Life; [von Neumann](/positioning/persons/v/von-neumann/)'s self-reproducing automata.
 
 **Sharp boundary:** Cellular automata have rules, not strategies. The cells do not adapt, learn, or adjust — they execute the same rule at every step. The richness comes from the interaction topology, not from the components' internal dynamics. CAS agents have internal states that change through experience; CA cells do not.
 
@@ -43,9 +43,9 @@ A peer rather than a predecessor. [Wolfram](/positioning/persons/w/wolfram/)'s c
 
 Ancestral rather than adjacent. [Darwin](/positioning/persons/d/darwin/), population genetics, the modern synthesis — CAS draws on variation-and-selection as its core adaptive mechanism. The relationship is not one of neighbourhood but of inheritance.
 
-Where CAS extends evolutionary dynamics: into cultural evolution (memes, social learning, norm transmission), technological evolution (Arthur's increasing returns, innovation as recombination), and market evolution (competing strategies in economic populations). These extensions generalise the variation-and-selection mechanism beyond biology and into domains where the "agents" are firms, ideas, or technologies rather than organisms.
+Where CAS extends evolutionary dynamics: into cultural evolution (memes, social learning, norm transmission), technological evolution ([Arthur](/positioning/persons/a/arthur/)'s increasing returns, innovation as recombination), and market evolution (competing strategies in economic populations). These extensions generalise the variation-and-selection mechanism beyond biology and into domains where the "agents" are firms, ideas, or technologies rather than organisms.
 
-Where CAS stays close to the biological original: Kauffman's work on gene regulatory networks, NK fitness landscapes, and the order-for-free programme operate directly within evolutionary biology, contesting the sufficiency of selection as the sole source of biological order.
+Where CAS stays close to the biological original: [Kauffman](/positioning/persons/k/kauffman/)'s work on gene regulatory networks, NK fitness landscapes, and the order-for-free programme operate directly within evolutionary biology, contesting the sufficiency of selection as the sole source of biological order.
 
 ## Network science
 

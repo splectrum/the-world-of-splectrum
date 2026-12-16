@@ -29,7 +29,7 @@ Voloshinov's major book, *Marxism and the Philosophy of Language* (1929; second 
 
 **Consciousness is inner speech.** If the sign is social, so is the mind that thinks in signs. Consciousness arises and exists only in the material of signs, and the word is "the semiotic material of inner life." The inner world is not a private theatre later translated into language; it is itself structured as an inward, socially derived speech. A long final part of the book applies this to the problem of *reported speech* — how one utterance quotes, frames, and inflects another, in forms such as "quasi-direct discourse" — as the clearest case of the dialogic interpenetration of voices.
 
-His earlier *Freudianism: A Critical Sketch* (1927) had made a parallel argument against psychoanalysis: that the unconscious and its conflicts are not biological depths but are constituted in the verbal, social interchange between people, so that what Freud took for a private dynamics of the psyche is better read as the play of socially organised speech.
+His earlier *Freudianism: A Critical Sketch* (1927) had made a parallel argument against psychoanalysis: that the unconscious and its conflicts are not biological depths but are constituted in the verbal, social interchange between people, so that what [Freud](/positioning/persons/f/freud/) took for a private dynamics of the psyche is better read as the play of socially organised speech.
 
 ## The authorship question
 

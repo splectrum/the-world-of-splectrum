@@ -19,7 +19,7 @@ Born 14 April 1921 in Oakland, California. BA in economics from the University o
 
 ## Focal points
 
-*The Strategy of Conflict* (Harvard University Press, 1960) reframed game theory. Von Neumann and Morgenstern's tradition treated games as formal structures with mathematically derived solutions. Schelling asked: how do real people coordinate when they have no way to communicate? The answer: focal points — outcomes that are salient, conspicuous, or culturally obvious, even though nothing in the formal structure of the game picks them out.
+*The Strategy of Conflict* (Harvard University Press, 1960) reframed game theory. [Von Neumann](/positioning/persons/v/von-neumann/) and Morgenstern's tradition treated games as formal structures with mathematically derived solutions. Schelling asked: how do real people coordinate when they have no way to communicate? The answer: focal points — outcomes that are salient, conspicuous, or culturally obvious, even though nothing in the formal structure of the game picks them out.
 
 The classic example: two people are told to meet somewhere in New York City on a given day, without being able to communicate. Where do they go? When? Schelling's respondents overwhelmingly chose Grand Central Station at noon — not because it is the optimal meeting point but because it is the obvious one. Coordination succeeds through shared expectations, not through calculation.
 

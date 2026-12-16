@@ -35,7 +35,7 @@ The effect is paradoxical. Beauty ranks high — it is a transcendental, coexten
 
 The Renaissance elevates the visual arts and the artist (Leonardo and Michelangelo as geniuses, not craftsmen), but this happens in artistic culture and art theory, not in philosophy. Philosophical aesthetics does not yet exist as a discipline.
 
-The rationalists (Descartes, Leibniz, Spinoza) organise philosophy around epistemology and metaphysics. The senses are unreliable — clear and distinct ideas come from reason, not perception. Descartes declared that unclear ideas "contain some falsity"; sensation was treated as deficient cognition. Empiricists (Locke, Hume) take sensation seriously but as epistemology, not aesthetics. By the time aesthetics gets a name in 1735, epistemology, logic, ethics, and metaphysics are centuries old as named disciplines. Aesthetics arrives last and has to justify its existence from the start.
+The rationalists (Descartes, Leibniz, Spinoza) organise philosophy around epistemology and metaphysics. The senses are unreliable — clear and distinct ideas come from reason, not perception. [Descartes](/positioning/persons/d/descartes/) declared that unclear ideas "contain some falsity"; sensation was treated as deficient cognition. Empiricists (Locke, Hume) take sensation seriously but as epistemology, not aesthetics. By the time aesthetics gets a name in 1735, epistemology, logic, ethics, and metaphysics are centuries old as named disciplines. Aesthetics arrives last and has to justify its existence from the start.
 
 ## Baumgarten — founded late, seated low (1735/1750)
 

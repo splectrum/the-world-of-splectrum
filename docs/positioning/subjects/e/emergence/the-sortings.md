@@ -33,7 +33,7 @@ Humphreys' handbook chapter sorts the senses of "emergence" into ontological (a 
 
 ## What emerges
 
-The least-stated sorting: the category of the emergent. Properties are the default (the powers and supervenience literatures); Humphreys' fusion account makes the emergent an *entity*, constituents fusing into a new whole; the British tradition's trans-ordinal laws make it a *law*; the complexity sciences' emergents are *patterns and behaviour*; the machine-learning dispute concerns *abilities*; Durkheim's social facts are *institutions and facts*. The sorting is rarely applied explicitly: accounts of "emergence" defined over different categories are not automatically accounts of the same thing.
+The least-stated sorting: the category of the emergent. Properties are the default (the powers and supervenience literatures); Humphreys' fusion account makes the emergent an *entity*, constituents fusing into a new whole; the British tradition's trans-ordinal laws make it a *law*; the complexity sciences' emergents are *patterns and behaviour*; the machine-learning dispute concerns *abilities*; [Durkheim](/positioning/persons/d/durkheim/)'s social facts are *institutions and facts*. The sorting is rarely applied explicitly: accounts of "emergence" defined over different categories are not automatically accounts of the same thing.
 
 ---
 

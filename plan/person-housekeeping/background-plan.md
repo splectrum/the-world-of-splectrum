@@ -14,13 +14,12 @@ Pages under an active person round (track B) are left out of the sweeps (track A
 
 ## Track A: sweeps across pages (from `submissions/site-review-2026-11-23.md`)
 
-In this order; each slice leaves this list when committed.
+First the runs with minor changes, one after the other (Jules, 2026-12-16): the last link run (done), See also repeats (5a), labels and simple fixes (3, 4). These three Claude merges, commits and pushes without asking once the cold review calls them fit and its fixes are in, with a short report each time (Jules, 2026-12-16; only these three, no deploys). Then the ones that need judgement, which wait for Jules. Each slice leaves this list when committed.
 
-2. **Unlinked first mentions**: first run done (58 pages); one last, narrowed run left, about 100–120 of the 267 names found on 158 further pages; then stop, the rest goes with the person rounds. **The test:** take the name out of the sentence; if a claim about that person's idea, work or act goes missing, and the target page carries it, link; if only a label, date, credit or circumstance goes, leave it. Start with the roughly 25 where See also lists the person. Leave: hub entry lines, eponyms and compounds, period and range markers, lists of three or more names sharing one verb, biography circumstance, translator and editor credits, Key works and references, quotations, headings, bold lead-ins. The first suitable mention carries the link; if See also then repeats it, that entry goes. Traps: Burke, Skinner, Carroll, Hofstadter, Schelling, Schiller, Lorenz, Deutsch, Wallace, Wheeler, Wilson, White, Watson, Clark, Cohen, Levin, Anderson, Harman, Everett, Fisher, Huxley, Haldane, Maxwell, Hull.
 3. **Labels and front matter**: the misleading label (Hutchinson→Wiener), descriptions that are dash-fragment lists (~100) rewritten as one sentence from the page's own content, title date formats, index labels.
 4. **Simple fixes** from the review (typos, repetitions, broken parenthesis, trailing slash).
 5. **See also clean-up**, two separate sweeps, against `tone-of-voice/positioning-section.md` § See also; in slices of 30:
-   - **5a. Repeats:** entries that repeat a link the body already has (not yet counted; seen on Arendt and Schopenhauer). Mechanical; after the link sweeps 1 and 2, which add body links.
+   - **5a. Repeats:** entries that repeat a link the body already has (not yet counted; seen on Arendt and Schopenhauer). Counted 2026-12-16: about 1,000 entries on some 370 pages. By script, with a cold review of a sample; after the last link run, which adds body links.
    - **5b. Unsupported:** entries the body does not support (~120 pages). Judgement per entry.
 6. **Closers** (~170 person, ~10 subject): keep only named pressers or the thinker's own tension; facts into the body; cut the rest after the reliance check; a closer something relies on is re-backed from the body in checked words or flagged. Pilot first.
 7. **SPLectrum vocabulary on neutral pages**: the review's list plus a search with the SPLectrum Glossary terms; replaced only with the field's or the thinker's own words from a source, else cut.
@@ -31,6 +30,11 @@ In this order; each slice leaves this list when committed.
 ## Track B: person rounds (from `plan/person-housekeeping/queue.md`)
 
 The full round per person (research, edit, cold review, report), run in the background, up to two persons at a time when they share no story. Next in the queue: Gadamer, Hegel, Descartes, Dewey, Russell, Putnam, Saussure; Benjamin within the Benjamin work. Open items on the eleven done persons stay in the queue; their source fetches are Jules's.
+
+## To decide at the end
+
+- The four persons no page links to (Kenneth Burke, Simard, Vrba, David Wheeler): link, or does each still earn a page? Simard's mother-tree claims to be checked first.
+- The order of the person rounds: 178 of 319 persons have no link from a SPLectrum page, but 157 of them are linked from subject pages (Darwin 15, Lewontin 9, Plato 8, Julian Huxley 8). Proposal: own rounds for the heaviest by either count, the rest together with their subject.
 
 ## Stays with Jules
 

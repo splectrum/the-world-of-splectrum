@@ -21,7 +21,7 @@ Four programmes grew up largely independently in the 1960s. Lawrence Fogel's evo
 
 ## The apparatus by design
 
-What sets this home apart is that the whole process is designed, heredity included. The designer chooses how faithfully a solution is copied, how often and how much it mutates, whether and how solutions recombine, and the fitness function by which they are scored. Turing's identification already put the experimenter's judgement where the environment stands in natural selection. The process has the ingredients Lewontin's conditions name, variation, differential success and heredity, and has them by construction; the field's own questions are about which settings of those ingredients search well. The ingredients themselves are on [the criterion](/positioning/subjects/e/evolution/the-criterion/) page.
+What sets this home apart is that the whole process is designed, heredity included. The designer chooses how faithfully a solution is copied, how often and how much it mutates, whether and how solutions recombine, and the fitness function by which they are scored. Turing's identification already put the experimenter's judgement where the environment stands in natural selection. The process has the ingredients [Lewontin](/positioning/persons/l/lewontin/)'s conditions name, variation, differential success and heredity, and has them by construction; the field's own questions are about which settings of those ingredients search well. The ingredients themselves are on [the criterion](/positioning/subjects/e/evolution/the-criterion/) page.
 
 ---
 

@@ -43,7 +43,7 @@ The thesis grows directly out of [Mayr](/positioning/persons/m/mayr/)'s distinct
 
 *The Economy of Nature and the Evolution of Sex* (California, 1974) is Ghiselin's other major contribution — a wide-ranging theoretical work on why sexual reproduction exists, given its apparent twofold cost (a sexual female passes on only half her genes to each offspring, while an asexual female passes on all of them).
 
-Ghiselin's argument draws on the diversity of sexual systems in nature (hermaphroditism, separate sexes, sex change, parthenogenesis) and proposes that the advantage of sex lies in the production of genetically variable offspring — the "tangled bank" hypothesis (named after Darwin's closing passage in the *Origin*). In a heterogeneous environment, genetically diverse offspring are more likely to find niches they can exploit than genetically uniform clones. The argument predates and partly overlaps with [Hamilton](/positioning/persons/h/hamilton/)'s parasite-driven Red Queen hypothesis and [Maynard Smith](/positioning/persons/m/maynard-smith/)'s analysis of the cost of sex.
+Ghiselin's argument draws on the diversity of sexual systems in nature (hermaphroditism, separate sexes, sex change, parthenogenesis) and proposes that the advantage of sex lies in the production of genetically variable offspring — the "tangled bank" hypothesis (named after [Darwin](/positioning/persons/d/darwin/)'s closing passage in the *Origin*). In a heterogeneous environment, genetically diverse offspring are more likely to find niches they can exploit than genetically uniform clones. The argument predates and partly overlaps with [Hamilton](/positioning/persons/h/hamilton/)'s parasite-driven Red Queen hypothesis and [Maynard Smith](/positioning/persons/m/maynard-smith/)'s analysis of the cost of sex.
 
 ---
 
@@ -64,4 +64,4 @@ The individuality thesis is usually motivated by freeing biology from a pre-Darw
 
 ---
 
-See also: [Hull](/positioning/persons/h/hull/) · [Mayr](/positioning/persons/m/mayr/) · [Darwin](/positioning/persons/d/darwin/) · [Darwinism](/positioning/subjects/d/darwinism/)
+See also: [Hull](/positioning/persons/h/hull/) · [Mayr](/positioning/persons/m/mayr/) · [Darwinism](/positioning/subjects/d/darwinism/)

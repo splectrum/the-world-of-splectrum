@@ -65,7 +65,7 @@ On race, Darwin's record is complicated. He opposed slavery passionately and con
 
 ## "Survival of the fittest" and Social Darwinism
 
-"Survival of the fittest" was [Herbert Spencer](/positioning/persons/s/spencer/)'s phrase, not Darwin's, though Darwin adopted it in later editions of *Origin*. The label "Social Darwinism" was applied later — Richard Hofstadter gave it broad currency in the mid-twentieth century. Darwin himself did not advocate the political programmes — laissez-faire economics, eugenics, colonial expansion — that came to bear his name. The reception and misuse history is treated at the [Darwinism](/positioning/subjects/d/darwinism/) subject page.
+"Survival of the fittest" was [Herbert Spencer](/positioning/persons/s/spencer/)'s phrase, not Darwin's, though Darwin adopted it in later editions of *Origin*. The label "Social Darwinism" was applied later — [Richard Hofstadter](/positioning/persons/h/hofstadter/) gave it broad currency in the mid-twentieth century. Darwin himself did not advocate the political programmes — laissez-faire economics, eugenics, colonial expansion — that came to bear his name. The reception and misuse history is treated at the [Darwinism](/positioning/subjects/d/darwinism/) subject page.
 
 ## Where Darwin stops
 

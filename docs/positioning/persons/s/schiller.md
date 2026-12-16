@@ -33,7 +33,7 @@ Schiller made the case that aesthetic education is the precondition for freedom.
 
 ## The diagnosis of modernity
 
-Schiller's critique of specialisation remains one of the sharpest in the tradition: "Eternally chained to only one single little fragment of the whole, Man himself grew to be only a fragment; having nothing in his ears but the monotonous sound of the perpetually revolving wheel, he never develops the harmony of his being." This directly anticipates Marx's theory of alienation through the division of labour. The play drive articulates what modernity destroys: the capacity to be whole, to move between modes of being without being locked into any one.
+Schiller's critique of specialisation remains one of the sharpest in the tradition: "Eternally chained to only one single little fragment of the whole, Man himself grew to be only a fragment; having nothing in his ears but the monotonous sound of the perpetually revolving wheel, he never develops the harmony of his being." This directly anticipates [Marx](/positioning/persons/m/marx/)'s theory of alienation through the division of labour. The play drive articulates what modernity destroys: the capacity to be whole, to move between modes of being without being locked into any one.
 
 ---
 

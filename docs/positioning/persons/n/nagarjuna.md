@@ -41,7 +41,7 @@ Nāgārjuna's successors developed his analysis into the [Madhyamaka](/positioni
 
 ## Where Nāgārjuna stops
 
-Nāgārjuna's method is dialectical and deconstructive — he demonstrates that every concept presupposing independent self-nature generates contradiction. The result is emptiness and dependent origination. How far a positive account can go on that basis divided the later tradition: Candrakīrti's Prāsaṅgika school maintained that no positive account is possible without reintroducing self-nature; Bhāviveka's Svātantrika school argued that positive philosophical work can be done within the conventional framework without compromising emptiness. The debate is internal to the tradition and unresolved.
+Nāgārjuna's method is dialectical and deconstructive — he demonstrates that every concept presupposing independent self-nature generates contradiction. The result is emptiness and dependent origination. How far a positive account can go on that basis divided the later tradition: [Candrakīrti](/positioning/persons/c/candrakirti/)'s Prāsaṅgika school maintained that no positive account is possible without reintroducing self-nature; Bhāviveka's Svātantrika school argued that positive philosophical work can be done within the conventional framework without compromising emptiness. The debate is internal to the tradition and unresolved.
 
 The relationship between the two truths has generated a parallel problem. If conventional truth is functionally adequate and ultimate truth is the recognition that everything is empty, what difference does ultimate truth make to practice? The question was pressed by Buddhist interlocutors and by Hindu critics (notably [Śaṅkara](/positioning/persons/s/sankara/), who argued that Mādhyamaka emptiness is nihilism under another name). Nāgārjuna's defenders maintain that the charge misunderstands emptiness — that the point is not to abandon the conventional world but to inhabit it without clinging to the illusion of independent existence. Whether this is a coherent practical stance or whether it leaves the relationship between knowledge and action underdeveloped is debated across the tradition.
 
@@ -58,4 +58,4 @@ The modern reception of Nāgārjuna in Western philosophy and physics — throug
 
 ---
 
-See also: [Madhyamaka](/positioning/subjects/m/madhyamaka/) · [Candrakīrti](/positioning/persons/c/candrakirti/) · [Rovelli](/positioning/persons/r/rovelli/) · [Wittgenstein](/positioning/persons/w/wittgenstein/) · [Heraclitus](/positioning/persons/h/heraclitus/)
+See also: [Madhyamaka](/positioning/subjects/m/madhyamaka/) · [Rovelli](/positioning/persons/r/rovelli/) · [Wittgenstein](/positioning/persons/w/wittgenstein/) · [Heraclitus](/positioning/persons/h/heraclitus/)

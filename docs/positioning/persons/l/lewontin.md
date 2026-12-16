@@ -49,7 +49,7 @@ Lewontin's broader theoretical programme, developed with Richard Levins across s
 
 The central claim: organisms do not passively adapt to pre-existing environments. Organisms construct their environments — they select habitats, modify physical conditions, transform the chemical environment, and alter the selective pressures that act on themselves and on other species. The organism and its environment are mutually constitutive; neither exists independently of the other.
 
-This is a direct challenge to the standard picture in which the environment is given and the organism adapts to it. Lewontin argued that the standard picture smuggles in a pre-Darwinian metaphysics — the environment as a fixed stage on which organisms perform — that Darwin's own thinking should have made untenable.
+This is a direct challenge to the standard picture in which the environment is given and the organism adapts to it. Lewontin argued that the standard picture smuggles in a pre-Darwinian metaphysics — the environment as a fixed stage on which organisms perform — that [Darwin](/positioning/persons/d/darwin/)'s own thinking should have made untenable.
 
 The position anticipated niche construction theory (Odling-Smee, Laland, Feldman, 2003) by nearly two decades. Lewontin's framing was philosophical and dialectical; niche construction theory gave it a formal and empirical programme.
 
@@ -88,4 +88,4 @@ Lewontin's programme is critical and dialectical. It identifies what reductionis
 
 ---
 
-See also: [Darwinism](/positioning/subjects/d/darwinism/) · [The criterion](/positioning/subjects/e/evolution/the-criterion/) · [After the Synthesis](/positioning/subjects/d/darwinism/after-the-synthesis/) · [Darwin](/positioning/persons/d/darwin/) · [Dawkins](/positioning/persons/d/dawkins/) · [Mayr](/positioning/persons/m/mayr/) · [Fisher](/positioning/persons/f/fisher/)
+See also: [Darwinism](/positioning/subjects/d/darwinism/) · [The criterion](/positioning/subjects/e/evolution/the-criterion/) · [After the Synthesis](/positioning/subjects/d/darwinism/after-the-synthesis/) · [Dawkins](/positioning/persons/d/dawkins/) · [Mayr](/positioning/persons/m/mayr/) · [Fisher](/positioning/persons/f/fisher/)

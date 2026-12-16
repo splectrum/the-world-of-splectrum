@@ -15,7 +15,7 @@ Baars proposed that consciousness is not a place or a substance but a mode of di
 
 ## Life
 
-Born 1946 in Amsterdam; the family emigrated to California in his childhood. PhD in cognitive psychology at UCLA, trained as a psycholinguist — his early research was on speech errors, including a well-regarded experimental treatment of Freudian slips. Taught at the Wright Institute in Berkeley, where the workspace theory took shape; *A Cognitive Theory of Consciousness* (1988) is its founding statement, published at a time when consciousness was barely respectable as a scientific subject. Later a senior fellow in theoretical neurobiology at the Neurosciences Institute in San Diego — Gerald Edelman's institute — placing the workspace idea alongside the selectionist programme. Co-founded the Association for the Scientific Study of Consciousness and the journal *Consciousness and Cognition*; as much as anyone, he helped build the field in which his theory now competes.
+Born 1946 in Amsterdam; the family emigrated to California in his childhood. PhD in cognitive psychology at UCLA, trained as a psycholinguist — his early research was on speech errors, including a well-regarded experimental treatment of Freudian slips. Taught at the Wright Institute in Berkeley, where the workspace theory took shape; *A Cognitive Theory of Consciousness* (1988) is its founding statement, published at a time when consciousness was barely respectable as a scientific subject. Later a senior fellow in theoretical neurobiology at the Neurosciences Institute in San Diego — [Gerald Edelman](/positioning/persons/e/edelman/)'s institute — placing the workspace idea alongside the selectionist programme. Co-founded the Association for the Scientific Study of Consciousness and the journal *Consciousness and Cognition*; as much as anyone, he helped build the field in which his theory now competes.
 
 ---
 
@@ -53,4 +53,4 @@ The boundary is real either way: what the workspace framework can specify is the
 
 ---
 
-See also: [Edelman](/positioning/persons/e/edelman/) · [Friston](/positioning/persons/f/friston/) · [Dennett](/positioning/persons/d/dennett/) · [Process models of the brain](/positioning/subjects/c/cognition/neuroscience/process-models/)
+See also: [Friston](/positioning/persons/f/friston/) · [Dennett](/positioning/persons/d/dennett/) · [Process models of the brain](/positioning/subjects/c/cognition/neuroscience/process-models/)

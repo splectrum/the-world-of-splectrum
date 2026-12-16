@@ -17,7 +17,7 @@ Beyond the [AIT debate](/positioning/subjects/a/assembly-theory/the-algorithmic-
 
 Johannes Jaeger (2024), *J Mol Evol* 92(2): "Assembly Theory: What It Does and What It Does Not Do."
 
-Jaeger reviews the 2023 *Nature* paper and concludes that assembly theory has merit as a method — a way to quantify complexity via construction history — but is not as novel or revolutionary as the strongest framing claims. The theory's substantive contribution is real and useful; the presentation as a new grounding of biology in physics, or as a sequel to Einstein's spacetime unification, is overhyped.
+Jaeger reviews the 2023 *Nature* paper and concludes that assembly theory has merit as a method — a way to quantify complexity via construction history — but is not as novel or revolutionary as the strongest framing claims. The theory's substantive contribution is real and useful; the presentation as a new grounding of biology in physics, or as a sequel to [Einstein](/positioning/persons/e/einstein/)'s spacetime unification, is overhyped.
 
 This critique is distinct from both the AIT and mineral lines. It does not attack the formal apparatus or the empirical biosignature claim but the framing and the scale of claims being made. The methodological move is accepted; the [metaphysical extension](/positioning/subjects/a/assembly-theory/time-as-object/) is not.
 

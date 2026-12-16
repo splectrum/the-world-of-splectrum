@@ -31,7 +31,7 @@ Consumers are not pushed records; they **pull**, each tracking its own offset. B
 
 ## The log as a unifying abstraction
 
-Kreps' argument — the 2013 essay "[The Log](https://engineering.linkedin.com/distributed-systems/log-what-every-software-engineer-should-know-about-real-time-datas-unifying)," expanded as the short book *I ❤ Logs* — is that this same structure underlies database replication, state-machine replication, and data integration: an ordered log of changes is what keeps independent systems consistent and lets new ones be built by replaying it. Kafka makes that log a first-class, shared piece of infrastructure.
+[Kreps](/positioning/persons/k/kreps/)' argument — the 2013 essay "[The Log](https://engineering.linkedin.com/distributed-systems/log-what-every-software-engineer-should-know-about-real-time-datas-unifying)," expanded as the short book *I ❤ Logs* — is that this same structure underlies database replication, state-machine replication, and data integration: an ordered log of changes is what keeps independent systems consistent and lets new ones be built by replaying it. Kafka makes that log a first-class, shared piece of infrastructure.
 
 ## Sources
 

@@ -9,7 +9,7 @@ description: "The humanists in their own words: Petrarch's will to the good, Era
 
 # The Humanists
 
-The humanists set philosophy against the schools' disputation and measured it by the life it makes. Petrarch, in *On His Own Ignorance*, answered the Aristotelians: "It is better to will the good than to know the truth", *satius est autem bonum velle quam verum nosse*. Aristotle's moral books had left him "more learned … but not better", and "the true moral philosophers and useful teachers of the virtues are those whose first and last intention is to make hearer and reader good" (tr. Nachod).
+The humanists set philosophy against the schools' disputation and measured it by the life it makes. Petrarch, in *On His Own Ignorance*, answered the Aristotelians: "It is better to will the good than to know the truth", *satius est autem bonum velle quam verum nosse*. [Aristotle](/positioning/persons/a/aristotle/)'s moral books had left him "more learned … but not better", and "the true moral philosophers and useful teachers of the virtues are those whose first and last intention is to make hearer and reader good" (tr. Nachod).
 
 Erasmus, in the *Paraclesis* prefaced to his Greek and Latin New Testament of 1516, called Christ's teaching a philosophy and said what kind: "this kind of philosophy doth rather consist in the affects of the mind, than in subtle reasons. It is a life rather than a disputation. It is an inspiration rather than a science. And rather a new transformation, than a reasoning" (anonymous English, 1529).
 

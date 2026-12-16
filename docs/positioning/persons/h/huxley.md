@@ -29,7 +29,7 @@ He produced over twenty memoirs on fossil anatomy. Two lines are particularly no
 
 ## Defence of Darwinian evolution
 
-Huxley reviewed *On the Origin of Species* in *The Times* in December 1859 and became [Darwin](/positioning/persons/d/darwin/)'s most visible public champion: lectures, popular essays, Working Men's College addresses, school board work. He had been a critic of earlier transmutation theories (Lamarck, Robert Chambers's *Vestiges*) on the grounds of insufficient evidence and residual progressionism.
+Huxley reviewed *On the Origin of Species* in *The Times* in December 1859 and became [Darwin](/positioning/persons/d/darwin/)'s most visible public champion: lectures, popular essays, Working Men's College addresses, school board work. He had been a critic of earlier transmutation theories ([Lamarck](/positioning/persons/l/lamarck/), Robert Chambers's *Vestiges*) on the grounds of insufficient evidence and residual progressionism.
 
 His support for Darwin was not uncritical. He doubted gradualism — writing to Darwin before *Origin* was published, "You have loaded yourself with an unnecessary difficulty in adopting *Natura non facit saltum* so unreservedly" — and was uncommitted on natural selection itself, since it had not been demonstrated experimentally. He took on the public role that Darwin, reclusive at Down House, could not.
 

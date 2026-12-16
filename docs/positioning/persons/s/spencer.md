@@ -45,7 +45,7 @@ Oliver Wendell Holmes Jr., dissenting in *Lochner v. New York* (1905): *"The Fou
 
 ## Social Darwinism
 
-The label was applied later — Richard Hofstadter's *Social Darwinism in American Thought* (1944) gave it broad currency. The American reception, especially through William Graham Sumner, hardened Spencer's name into a position more uniform than the work itself. Recent scholarship (Francis, Offer) treats the Social Darwinist reception as a hardening of Spencer's actual positions by later figures. Spencer did argue against state welfare and for laissez-faire — but he also argued against imperialism, militarism, and the concentration of state power, positions that sit uneasily with the Social Darwinist caricature.
+The label was applied later — [Richard Hofstadter](/positioning/persons/h/hofstadter/)'s *Social Darwinism in American Thought* (1944) gave it broad currency. The American reception, especially through [William Graham Sumner](/positioning/persons/s/sumner/), hardened Spencer's name into a position more uniform than the work itself. Recent scholarship (Francis, Offer) treats the Social Darwinist reception as a hardening of Spencer's actual positions by later figures. Spencer did argue against state welfare and for laissez-faire — but he also argued against imperialism, militarism, and the concentration of state power, positions that sit uneasily with the Social Darwinist caricature.
 
 ## Influence and eclipse
 

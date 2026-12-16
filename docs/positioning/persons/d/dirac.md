@@ -9,7 +9,7 @@ description: "British theoretical physicist: the Dirac equation, the prediction 
 
 # Paul Dirac (1902–1984)
 
-Dirac unified quantum mechanics and special relativity. His equation for the electron (1928) — the Dirac equation — was the first quantum theory consistent with Einstein's relativity, and it predicted the existence of antimatter before any antiparticle had been observed: the positron, discovered experimentally by [Carl Anderson](https://en.wikipedia.org/wiki/Carl_David_Anderson) in 1932. Dirac's contributions to the mathematical structure of quantum mechanics — the bra-ket notation, the delta function, the general transformation theory — gave the theory its modern mathematical form. He shared the Nobel Prize in Physics (1933) with [Schrödinger](/positioning/persons/s/schrodinger/), and his textbook *The Principles of Quantum Mechanics* (1930) remained the standard reference for decades.
+Dirac unified quantum mechanics and special relativity. His equation for the electron (1928) — the Dirac equation — was the first quantum theory consistent with [Einstein](/positioning/persons/e/einstein/)'s relativity, and it predicted the existence of antimatter before any antiparticle had been observed: the positron, discovered experimentally by [Carl Anderson](https://en.wikipedia.org/wiki/Carl_David_Anderson) in 1932. Dirac's contributions to the mathematical structure of quantum mechanics — the bra-ket notation, the delta function, the general transformation theory — gave the theory its modern mathematical form. He shared the Nobel Prize in Physics (1933) with [Schrödinger](/positioning/persons/s/schrodinger/), and his textbook *The Principles of Quantum Mechanics* (1930) remained the standard reference for decades.
 
 ---
 

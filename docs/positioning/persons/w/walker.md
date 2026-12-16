@@ -39,7 +39,7 @@ Walker's contribution to assembly theory is the theoretical and philosophical fr
 
 The core insight, to paraphrase Walker: the information is in the path, not in the initial conditions.
 
-The 2023 Aeon essay "Time is an object" (with Cronin) and her book *Life As No One Knows It* (2024) carry the broadest version of these claims. The unification framing — that assembly theory does for time and matter what Einstein did for space and time — is Walker's, and is the version most contested by both sympathetic and hostile readers.
+The 2023 Aeon essay "Time is an object" (with Cronin) and her book *Life As No One Knows It* (2024) carry the broadest version of these claims. The unification framing — that assembly theory does for time and matter what [Einstein](/positioning/persons/e/einstein/) did for space and time — is Walker's, and is the version most contested by both sympathetic and hostile readers.
 
 ---
 

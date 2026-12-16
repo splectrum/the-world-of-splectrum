@@ -19,7 +19,7 @@ Frege sought a logically perfect language, free of the ambiguity, context-depend
 
 **Sense and reference (*Sinn und Bedeutung*).** The morning star and the evening star refer to the same object (Venus) but have different senses — different ways of presenting the object. Meaning has two dimensions: what an expression picks out (reference) and how it presents what it picks out (sense). This distinction remains foundational in philosophy of language.
 
-**The concept-script (*Begriffsschrift*).** A formal notation for logical reasoning — the first system of predicate logic. Frege invented quantifiers (for all, there exists), variables, and the function-argument structure that replaced the subject-predicate logic inherited from Aristotle. Modern logic descends from this.
+**The concept-script (*Begriffsschrift*).** A formal notation for logical reasoning — the first system of predicate logic. Frege invented quantifiers (for all, there exists), variables, and the function-argument structure that replaced the subject-predicate logic inherited from [Aristotle](/positioning/persons/a/aristotle/). Modern logic descends from this.
 
 **The context principle.** "It is only in the context of a sentence that a word has meaning." A word in isolation means nothing; meaning arises from the role the word plays in a complete thought.
 

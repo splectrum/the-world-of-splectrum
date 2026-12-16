@@ -35,7 +35,7 @@ Born 12 September 1934 in Daegu, in Japanese-occupied Korea. He began university
 
 ## Where Kim stops
 
-The exclusion argument is stated within the layered picture it disciplines: distinct property-levels related by supervenience, with causal work to be apportioned among them. Frameworks that decline the layering — process views, accounts on which "levels" are descriptions rather than strata — sit outside the apparatus the argument runs on; whether that is a boundary or an escape is itself argued, with Jessica Wilson pressing the sharpest version: the layered picture the argument needs is optional, not obligatory. And his own settlement leaves its residue standing: the qualitative character of experience, which resists functionalisation, is left real but causally suspect — a concession he made explicitly rather than a gap his critics found. What to do with that residue is the question he handed on.
+The exclusion argument is stated within the layered picture it disciplines: distinct property-levels related by supervenience, with causal work to be apportioned among them. Frameworks that decline the layering — process views, accounts on which "levels" are descriptions rather than strata — sit outside the apparatus the argument runs on; whether that is a boundary or an escape is itself argued, with [Jessica Wilson](/positioning/persons/w/wilson-jm/) pressing the sharpest version: the layered picture the argument needs is optional, not obligatory. And his own settlement leaves its residue standing: the qualitative character of experience, which resists functionalisation, is left real but causally suspect — a concession he made explicitly rather than a gap his critics found. What to do with that residue is the question he handed on.
 
 ---
 
