@@ -2,7 +2,7 @@
 layout: default
 title: "The disclosive branch"
 description: "Phenomenology's relocation of the metaphysical questions: from theories built about reality to how reality shows up to a situated subject."
-lastmod: 2026-11-21
+lastmod: 2026-12-16
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Metaphysics](/positioning/subjects/m/metaphysics/) > The disclosive branch
@@ -29,4 +29,6 @@ The hermeneutic tradition ([hermeneutics](/positioning/subjects/h/hermeneutics/)
 
 ## Where the disclosive stance stops
 
-The disclosive stance begins from the subject to whom the world is given. How a genuinely *shared* world is constituted among many subjects, none of whom occupies another's standpoint, is the question on which the tradition divides: whether the other is constituted from the ego's own field (Husserl), is there with the self from the first (Heidegger, Merleau-Ponty), or approaches from beyond any constitution ([Levinas](/positioning/persons/l/levinas/)). The [phenomenology](/positioning/subjects/p/phenomenology/) page walks the positions. There is a second, internal strain. The stance trades correspondence for disclosure, but it still wants its descriptions to be *faithful* — to get the phenomena right — and what fidelity to appearance means, once the independent standard appearances might be checked against has been set aside, is something the branch debates without settling.
+Truth as unconcealment, Ernst Tugendhat objected, loses what makes truth truth, its opposition to falsehood. Heidegger later granted that it was "misleading" to call unconcealment "truth" ("The End of Philosophy and the Task of Thinking"), though, as the *Stanford Encyclopedia* notes, he never gave up the view itself.
+
+On the shared world the tradition divides, and it has been pressed there from inside and out: Alfred Schutz argued that the other cannot be constituted in the transcendental sphere, and [Habermas](/positioning/persons/h/habermas/), as Zahavi reads him, charged phenomenology with solipsism. The [phenomenology](/positioning/subjects/p/phenomenology/) page walks the positions.

@@ -41,7 +41,7 @@ Two things the stance-cut does not show on its face, and two pages restore. Firs
 
 ## The field's own reckoning
 
-Late in the twentieth century metaphysics turned the question on itself. [Metametaphysics](https://en.wikipedia.org/wiki/Metaontology) asks not what reality is but what metaphysical disputes *are* — whether they track real features of the world or only the choice of a language to describe it in. That the field has had to ask this, and has not settled it, is the clearest sign that the five stances are not a resolved sequence. No stance has prevailed; each recurs; and the discipline's most recent work is the attempt to say whether the disagreement is even substantive. The map below holds them side by side because that is how they have actually persisted.
+Late in the twentieth century metaphysics turned the question on itself. [Metametaphysics](https://en.wikipedia.org/wiki/Metaontology) asks not what reality is but what metaphysical disputes *are* — whether they track real features of the world or only the choice of a language to describe it in. That the field has had to ask this, and has not settled it, is the clearest sign that the five stances are not a resolved sequence. No stance has prevailed; each recurs; and the discipline's most recent work is the attempt to say whether the disagreement is even substantive. The map above holds them side by side because that is how they have actually persisted.
 
 ---
 

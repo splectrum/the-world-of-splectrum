@@ -13,7 +13,7 @@ The working list for `process/person-housekeeping.md`: who is next, and what is 
 Whitehead (pilot, 2026-11-25), Heidegger, Wittgenstein, Rorty (2026-11-27/28), Stengers, Merleau-Ponty, James (2026-12-04/05), Bergson, Husserl, Rovelli, Peirce (2026-12-05/07), Kant (2026-12-16, the first background round), Gadamer, Hegel, Descartes (2026-12-16). Open on their pages:
 
 - **Alfred North Whitehead (1861–1947)**: the *Process and Reality* preface, "I am also greatly indebted to Bergson, William James, and John Dewey" (pp. vii–viii), to back on the page; it also settles the James flag "James directly influenced Whitehead" (Bergson round).
-- **Martin Heidegger (1889–1976)**: optional, Jules's call: his side of the break with Husserl, the 1923 letter to Löwith (as the SEP quotes it from Sheehan) (Husserl round).
+- **Martin Heidegger (1889–1976)**: optional, Jules's call: his side of the break with Husserl, the 1923 letter to Löwith (as the SEP quotes it from Sheehan) (Husserl round). Open: who defends him against Tugendhat (Dahlstrom 2001, Wrathall 2011, named in the SEP; unread).
 - **Richard Rorty (1931–2007)**: "'post-philosophical' culture" (as K. Mom quotes it) on the Rorty page, context-of-the-end-claims and the-end-of-philosophy is unverified: fetch *The Linguistic Turn* (archive.org).
 - **Isabelle Stengers (1949–)**: sources to fetch (Jules): the printed "Cosmopolitical Proposal" (*Making Things Public*, MIT 2005, pp. 994–1003; the page quotes the cosmos and the idiot from the 2004 pre-print), *Cosmopolitics I* (archive.org lending: reciprocal capture pp. 36, 266), *Penser avec Whitehead* (archive.org lending: constructivism, "civiliser", God through the systematic constraint, still unchecked on her page), Faber's NDPR review of *Thinking with Whitehead* (2012).
 - **Maurice Merleau-Ponty (1908–1961)**: sources to fetch (Jules): *The Visible and the Invisible* (Lingis, archive.org lending: flesh, "has no name in any philosophy", the handshake, "indirect ontology"), *Adventures of the Dialectic* (Bien, archive.org lending: the "interworld" p. 200, now as Landes quotes it), *Institution and Passivity*, the Royaumont proceedings (*La philosophie analytique*, 1962, pp. 93–98).
@@ -31,7 +31,7 @@ Whitehead (pilot, 2026-11-25), Heidegger, Wittgenstein, Rorty (2026-11-27/28), S
 
 | # | Person | Inbound | lastmod | Known flags |
 |---|---|---|---|---|
-| 5 | [John Dewey (1859–1952)](/positioning/persons/d/dewey/) | 6 | 2026-10-19 |  |
+| 5 | [John Dewey (1859–1952)](/positioning/persons/d/dewey/) | 6 | 2026-10-19 | Rorty's charge of a backslide into metaphysics and the dispute over "experience" missing (metaphysics, combine) (metaphysics closers) |
 | 6 | [Bertrand Russell (1872–1970)](/positioning/persons/r/russell/) | 6 | 2026-10-27 | line 22 "inherited"; line 38 "rejected this entirely" and Rorty "took the rejection further": Rorty's own *Mirror* p. 8 sentence is the candidate (Rorty round); silent on James: the truth controversy, *The Analysis of Mind* (James round); silent on *The Philosophy of Bergson* (1912) (Bergson round); does not name Quine (gaps run) |
 | 7 | [Hilary Putnam (1926–2016)](/positioning/persons/p/putnam/) | 5 | 2026-10-19 | "the commonsense realism of James" leans on James with no anchor on his page (James round); conceptual relativity kept to the end, internal realism "an error", the unrecoverable past: in the posts, not on the page; "super-spartans" missing; who turned the model-theoretic argument back; closer's last paragraph has no presser (a post leans on it); two editorial notes in page voice (closers 7) |
 | 8 | [Ferdinand de Saussure (1857–1913)](/positioning/persons/s/saussure/) | 5 | 2026-05-15 |  |
@@ -42,7 +42,7 @@ Whitehead (pilot, 2026-11-25), Heidegger, Wittgenstein, Rorty (2026-11-27/28), S
 | 13 | [Abhinavagupta (c. 950 – c. 1016)](/positioning/persons/a/abhinavagupta/) | 3 | 2026-08-20 | site review A10: report only what he held; the page-voice argument for the subordination thesis goes |
 | 14 | [Gregory Bateson (1904–1980)](/positioning/persons/b/bateson/) | 3 | 2026-05-28 |  |
 | 15 | [Robert Brandom (1950–)](/positioning/persons/b/brandom/) | 3 | 2026-05-15 |  |
-| 16 | [Rudolf Carnap (1891–1970)](/positioning/persons/c/carnap/) | 3 | 2026-10-19 | silent on the Vienna Circle's debt to the *Tractatus* (Rorty round); "anticipated Kuhn, Lakatos" in page voice; "realists objected" unnamed (closers 2) |
+| 16 | [Rudolf Carnap (1891–1970)](/positioning/persons/c/carnap/) | 3 | 2026-10-19 | silent on the Vienna Circle's debt to the *Tractatus* (Rorty round); "anticipated Kuhn, Lakatos" in page voice; "realists objected" unnamed (closers 2); "The revisions were honest but cumulative" is page voice (metaphysics closers) |
 | 17 | [Gilles Deleuze (1925–1995)](/positioning/persons/d/deleuze/) | 3 | 2026-10-19 | critics on normativity unnamed; Badiou's and Hallward's works missing; "the virtual" and "the idiot" relied on elsewhere, not explained here (closers 2) |
 | 18 | [Jacques Derrida (1930–2004)](/positioning/persons/d/derrida/) | 3 | 2026-10-19 | Rorty readings without a source (Rorty round); critics unnamed, twice (closers 2); who says deconstruction only dismantles (Thomas McCarthy? Habermas 1985? unchecked); "justice in itself, if such a thing exists …" on the subject page may drop words without an ellipsis (subject closers) |
 | 19 | [Ezequiel Di Paolo (b. 1970)](/positioning/persons/d/di-paolo/) | 3 | 2026-07-03 | site review B: SPLectrum wording residue |
@@ -80,7 +80,7 @@ Whitehead (pilot, 2026-11-25), Heidegger, Wittgenstein, Rorty (2026-11-27/28), S
 | 51 | [John Locke (1632–1704)](/positioning/persons/l/locke/) | 2 | 2026-10-27 | scholars on the tabula rasa unnamed; his own "white paper" (II.i.2); Hume's "Of the Original Contract" missing (closers 5) |
 | 52 | [Niklas Luhmann (1927–1998)](/positioning/persons/l/luhmann/) | 2 | 2026-05-15 | l.24 Maturana's objection as "elements of the same type" is unverified; Maturana's page has a sourced one (gaps run) |
 | 53 | [Humberto Maturana (1928–2021)](/positioning/persons/m/maturana/) | 2 | 2026-05-15 |  |
-| 54 | [Friedrich Nietzsche (1844–1900)](/positioning/persons/n/nietzsche/) | 2 | 2026-10-18 | line 76 "the end of philosophy as mirror of nature" (Rorty rejected the label, *Mirror* p. 394) (Rorty round); site review B: lead to be selected by SPLectrum's use; check at source whether the "inverted Platonism" notebook line (1870–71) reads "the purer, the more beautiful, the better it is": "purer" is missing here, on Plato l.28 and the counter-current l.50 (link sweep review, from memory); who presses the self-undermining charge (Habermas? unchecked); rebuttal of the Nazi reading cut, unsourced (closers 6) |
+| 54 | [Friedrich Nietzsche (1844–1900)](/positioning/persons/n/nietzsche/) | 2 | 2026-10-18 | line 76 "the end of philosophy as mirror of nature" (Rorty rejected the label, *Mirror* p. 394) (Rorty round); site review B: lead to be selected by SPLectrum's use; check at source whether the "inverted Platonism" notebook line (1870–71) reads "the purer, the more beautiful, the better it is": "purer" is missing here, on Plato l.28 and the counter-current l.50 (link sweep review, from memory); who presses the self-undermining charge (Habermas? unchecked); rebuttal of the Nazi reading cut, unsourced (closers 6); "aphorism and mask rather than system" (cut from the genealogical branch) unsourced (metaphysics closers) |
 | 55 | [Karl Popper (1902–1994)](/positioning/persons/p/popper/) | 2 | 2026-09-29 | silent on Bergson's coinage of open and closed (Popper's own Note to the Introduction credits him) (Bergson round) |
 | 56 | [Ilya Prigogine (1917–2003)](/positioning/persons/p/prigogine/) | 2 | 2026-09-14 | "Stengers brought philosophical depth and historical awareness" is page voice; Key works lack *Entre le temps et l'éternité* (1988) and *The End of Certainty* "in collaboration with Stengers" (Stengers round); silent on *Creative Evolution* ("I still remember the spell", Nobel autobiography) (Bergson round); site review B: unnecessary detail (first targets); kauffman.md does not mention him (closers 7) |
 | 57 | [Willard Van Orman Quine (1908–2000)](/positioning/persons/q/quine/) | 2 | 2026-10-19 | Rorty readings without a source (Rorty round); "scientistic" and "would not have followed" are the page's words; his reply to Rorty (closers 7) |
@@ -212,7 +212,7 @@ Linked only from other person or subject pages. Last in the cycle, or raised und
 | [Philippa Foot (1920–2010)](/positioning/persons/f/foot/) | 2026-07-03 | critics of the generics unnamed; Williams's objection without a work, on his page aimed at Aristotle; Thompson "developed independently" yet "Foot draws on" him (closers 3) |
 | [Sigmund Freud (1856–1939)](/positioning/persons/f/freud/) | 2026-06-28 |  |
 | [Francis Galton (1822–1911)](/positioning/persons/g/galton/) | 2026-05-27 | definition quoted as 1883 probably 1904 (unchecked); presser of the pedigree confound; eugenics section keeps a page-voice verdict ("not an aberration but a consequence…") (closers 3) |
-| [Jay Garfield (1955–)](/positioning/persons/g/garfield/) | 2026-10-24 |  |
+| [Jay Garfield (1955–)](/positioning/persons/g/garfield/) | 2026-10-24 | who objects to the Western reading of Nagarjuna (Tuck 1990? Huntington? unchecked) (metaphysics closers) |
 | [Georgy Gause (1910–1986)](/positioning/persons/g/gause/) | 2026-05-28 | site review A9: unlinked; hook: competitive exclusion, to be linked from the subject or ring that uses it; "well-mixed medium" against *P. bursaria* at the bottom; Gause and Witt 1935 as "extensions to predation" to check; closer is one sentence, could join the body (closers 3) |
 | [Murray Gell-Mann (1929–2019)](/positioning/persons/g/gell-mann/) | 2026-05-25 |  |
 | [Michael Ghiselin (1939–2024)](/positioning/persons/g/ghiselin/) | 2026-05-28 | site review A9: unlinked; hook: species as individuals, to be linked from the subject or ring that uses it; cohesion objection unnamed; works of Winsor and Wilkins missing (closers 3) |
@@ -293,7 +293,7 @@ Linked only from other person or subject pages. Last in the cycle, or raised und
 | [Jun Rao](/positioning/persons/r/rao/) | 2026-06-26 |  |
 | [Thomas Reid (1710–1796)](/positioning/persons/r/reid/) | 2026-05-27 | presser of the conservatism charge unnamed (Priestley 1774? Kant's *Prolegomena*? unchecked); "Reid would respond" is conjecture (closers 7) |
 | [Peter Richerson (1943–)](/positioning/persons/r/richerson/) | 2026-05-28 |  |
-| [Śaṅkara (c. 700–750 CE)](/positioning/persons/s/sankara/) | 2026-10-19 | opponents on māyā unnamed (Rāmānuja?); Maṇḍana Miśra as "post-Śaṅkara" doubtful; nihilism charge without place (closers 7) |
+| [Śaṅkara (c. 700–750 CE)](/positioning/persons/s/sankara/) | 2026-10-19 | opponents on māyā unnamed (Rāmānuja?); Maṇḍana Miśra as "post-Śaṅkara" doubtful; nihilism charge without place (closers 7); l.46 has Candrakīrti answering him, but by our dates Candrakīrti came first (metaphysics closers) |
 | [Robert Sapolsky (1957–)](/positioning/persons/s/sapolsky/) | 2026-05-15 |  |
 | [Jean-Paul Sartre (1905–1980)](/positioning/persons/s/sartre/) | 2026-11-20 | omits Beauvoir from the founding of *Les Temps modernes*, and tells the break with Merleau-Ponty (its home is now Merleau-Ponty's page) (Merleau-Ponty round); site review B: lead to be selected by SPLectrum's use; l.14 the Aron conversation "in a Berlin café": probably Paris, check (gaps run) |
 | [Thomas Schelling (1921–2016)](/positioning/persons/s/schelling/) | 2026-05-25 |  |
@@ -357,3 +357,9 @@ From the subject closers (2026-12-16).
 - **biosemiotics**: the biologists' charge of over-extension is unnamed.
 - **phenomenology**: who disputes its naturalisation.
 - **semiotics**: Barbieri's standing in biosemiotics after 2012.
+- **metaphysics, constructive**: Strawson's *Individuals* (1959) against process as basic, with Seibt's answer (SEP, "Process Philosophy"), for "Substance and process" and `process-philosophy.md`; Chakravartty (2003) against underdetermination; "realist and structuralist" as rivals.
+- **metaphysics, critical**: Kant's own answer, the noumenon as "merely a limitative conception" (A255/B310–11, tr. Meiklejohn), for the body.
+- **metaphysics, deflationary**: Eli Hirsch for quantifier variance in the body.
+- **metaphysics, combine**: a named critic for Merleau-Ponty's "flesh".
+- **metaphysics, beyond the Western frame**: a named critic of the Western reception of Nagarjuna (Tuck 1990, to read); "anti-foundational" in the body is the import its closer warns of.
+- **metaphysics, index**: sentences that defend the map's own arrangement.

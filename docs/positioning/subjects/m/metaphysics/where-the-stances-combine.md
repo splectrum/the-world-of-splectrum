@@ -2,7 +2,7 @@
 layout: default
 title: "Where the stances combine"
 description: "Metaphysical positions that combine stances: process philosophy, radical empiricism, phenomenology's constructive reach, enactivism and the Kyoto School."
-lastmod: 2026-06-26
+lastmod: 2026-12-16
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Metaphysics](/positioning/subjects/m/metaphysics/) > Where the stances combine
@@ -15,7 +15,7 @@ The five stances are analytically pure: construct, critique, disclose, deflate, 
 
 ## Process philosophy — construction with representation refused
 
-[Process philosophy](/positioning/subjects/p/process-philosophy/) builds a full speculative metaphysics and, in the same move, refuses representation. [Whitehead](/positioning/persons/w/whitehead/)'s [philosophy of organism](/positioning/subjects/p/philosophy-of-organism/) erects a systematic account of actual occasions while denying any substrate of mind-independent qualities for thought to mirror — the bifurcation of nature is refused at the root. [Bergson](/positioning/persons/b/bergson/) builds an account of duration accessed from within lived time rather than read off a clock. The combination is construction plus anti-representation: a positive system whose contents are relational and processual all the way down, with nothing standing outside the relations to be copied.
+[Process philosophy](/positioning/subjects/p/process-philosophy/) builds a full speculative metaphysics and, in the same move, refuses representation. [Whitehead](/positioning/persons/w/whitehead/)'s [philosophy of organism](/positioning/subjects/p/philosophy-of-organism/) erects a systematic account of actual occasions while denying any substrate of mind-independent qualities for thought to mirror — the bifurcation of nature is refused at the root. [Bergson](/positioning/persons/b/bergson/) builds an account of duration accessed from within lived time rather than read off a clock. The combination is construction plus anti-representation: a positive system in which what is actual is relational and processual, with no substrate standing behind the relations to be copied.
 
 ## Radical empiricism and the constructive pragmatists — building from experience
 
@@ -35,4 +35,6 @@ Across the line the [beyond-the-Western-frame](/positioning/subjects/m/metaphysi
 
 ## Where these positions stop
 
-Combining stances buys reach at the cost of a standing instability, and it is the same instability across the family. Once the outside standpoint is refused — once representation is refused, or knowing relocated into the subject's disclosure — the ground these positions *build from* comes into question. "Pure experience," "the flesh," "sense-making," "the relational" are each offered as the bedrock the positive account rests on; but a stance that has disavowed any privileged access to how things really are owes an account of why *its* bedrock is not itself a posited foundation, smuggled back in under another name. The constructive pragmatists were pressed on whether "experience" does the work asked of it; process philosophy carries an ordering principle (Whitehead's God) to supply what the relations alone do not; enactivism is asked whether sense-making can be specified without quietly reintroducing the represented world it rejects. The recurring difficulty is not that these positions fail, but that holding construction together with disclosure or deflation leaves them owing a justification for the ground they stand on — the very thing the refused standpoint was meant to do without.
+"Pure experience" and "sense-making" are each offered as the ground the positive account rests on, and each has been challenged as a foundation brought back under another name. The constructive pragmatists were pressed on whether "experience" does the work asked of it: [Rorty](/positioning/persons/r/rorty/) criticised Dewey's *Experience and Nature* as a backslide into metaphysics (as the *Stanford Encyclopedia* reports). Enactivism is asked whether sense-making can be specified without quietly reintroducing the represented world it rejects: Daniel Hutto and Erik Myin, enactivists themselves, press the talk of sense-making to say whether it smuggles content back in.
+
+Process philosophy carries an ordering principle, Whitehead's God, which process theology (Hartshorne, Cobb, Griffin) builds on, and which Donald Sherburne's "Whitehead Without God" (1967) argued "introduces incoherence into the scheme" and can be made superfluous. In the Kyoto School the charge came from inside. Tanabe Hajime argued in 1930 that Nishida's place of absolute nothingness rests on mystical intuition, which Nishida denied, and that an absolute nothingness made the unchanging basis of a system "ends up falling back into a metaphysics of being after all" (as the *Stanford Encyclopedia* puts it).

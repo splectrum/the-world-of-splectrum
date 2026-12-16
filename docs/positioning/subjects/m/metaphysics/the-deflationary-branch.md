@@ -2,7 +2,7 @@
 layout: default
 title: "The deflationary branch"
 description: "Deflationary metaphysics, questions dissolved not answered: Hume's fork, logical positivism, pragmatism's test of consequences, metametaphysics."
-lastmod: 2026-06-25
+lastmod: 2026-12-16
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Metaphysics](/positioning/subjects/m/metaphysics/) > The deflationary branch
@@ -23,7 +23,7 @@ The [logical positivists](/positioning/subjects/p/philosophy-of-science/) of the
 
 ## Consequence and conversation
 
-[Pragmatism](/positioning/subjects/p/pragmatism/) reaches a deflationary result by a different road — not the theory of meaning but the test of practical difference. [Peirce](/positioning/persons/p/peirce/)'s pragmatic maxim fixes the content of a conception by its conceivable practical effects, so a dispute in which no difference of effect is at stake is idle. [James](/positioning/persons/j/james/) put metaphysical alternatives to the question "what concrete difference would its being true make in anyone's actual life?" [Rorty](/positioning/persons/r/rorty/) carried the line furthest: there is no *mirror of nature*, no sense in which thought copies a ready-made reality, and metaphysics is one optional vocabulary among others, to be judged by what it lets us do rather than by how faithfully it represents the world. Metaphysical problems are not solved here but set aside as the residue of a picture of knowledge worth abandoning. (Pragmatism also has a constructive wing that builds a positive metaphysics out of experience rather than deflating it — James's radical empiricism, [Dewey](/positioning/persons/d/dewey/)'s metaphysics of experience, Peirce's evolutionary cosmology — which is a straddle, not a pure deflation; see [Where the stances combine](/positioning/subjects/m/metaphysics/where-the-stances-combine/).)
+[Pragmatism](/positioning/subjects/p/pragmatism/) reaches a deflationary result by a different road — not the theory of meaning but the test of practical difference. [Peirce](/positioning/persons/p/peirce/)'s pragmatic maxim fixes the content of a conception by its conceivable practical effects, so a dispute in which no difference of effect is at stake is idle. [James](/positioning/persons/j/james/) called the pragmatic method "primarily a method of settling metaphysical disputes that otherwise might be interminable", by one question: "What difference would it practically make to anyone if this notion rather than that notion were true?" (*Pragmatism*, Lecture II). [Rorty](/positioning/persons/r/rorty/) carried the line furthest: there is no *mirror of nature*, no sense in which thought copies a ready-made reality, and metaphysics is one optional vocabulary among others, to be judged by what it lets us do rather than by how faithfully it represents the world. Metaphysical problems are not solved here but set aside as the residue of a picture of knowledge worth abandoning. (Pragmatism also has a constructive wing that builds a positive metaphysics out of experience rather than deflating it — James's radical empiricism, [Dewey](/positioning/persons/d/dewey/)'s metaphysics of experience, Peirce's evolutionary cosmology — which is a straddle, not a pure deflation; see [Where the stances combine](/positioning/subjects/m/metaphysics/where-the-stances-combine/).)
 
 ## The deflationary turn in metametaphysics
 
@@ -31,4 +31,6 @@ The contemporary form is reflexive. As analytic metaphysics revived, a [metameta
 
 ## Where the deflationary stance stops
 
-The deflationary stance is dogged by a difficulty about its own footing. The verification principle is the clearest case: it is itself neither analytic nor empirically testable, and so by its own standard fails to be cognitively meaningful — a result its critics pressed and its defenders never fully answered. The general form of the problem recurs across the branch: the criterion that disqualifies metaphysics tends to be a substantive commitment about meaning, fact, or language that the metaphysician can ask to see justified, and justifying it looks like doing some metaphysics.
+The verification principle, its critics objected, Hilary Putnam among them, is itself neither analytic nor empirically testable, and so by its own standard fails to be cognitively meaningful. Carnap took up the charge in *Philosophy and Logical Syntax* (1935), and later offered the criterion not as a statement but as a proposal for structuring the language of science (as the *Stanford Encyclopedia* reports).
+
+In its general form the problem is that the criterion that disqualifies metaphysics tends to be a substantive commitment about meaning, fact, or language that the metaphysician can ask to see justified. Theodore Sider says so of quantifier variance, which "itself is a claim about the extent of the world's structure", and so "just more metaphysics" ("Ontological Realism", 2009).

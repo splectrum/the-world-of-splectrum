@@ -2,7 +2,7 @@
 layout: default
 title: "The constructive branch"
 description: "Constructive metaphysics, describing the fundamental structure of reality: Aristotle and the rationalists, the analytic revival, substance and process."
-lastmod: 2026-06-25
+lastmod: 2026-12-16
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Metaphysics](/positioning/subjects/m/metaphysics/) > The constructive branch
@@ -33,4 +33,4 @@ A persistent counter-line reverses the priority and takes process as basic, with
 
 ## Where the constructive stance stops
 
-The constructive stance has always carried its difficulties inside it, and they are the ones its own practitioners argue over. The first is the standing of its starting points: a system derived from first principles is only as secure as the principles, and reason offers no further court in which to settle which axioms, which categories, or which fundamental posits are the right ones — the rationalist systems, each rigorous, reached incompatible results. The second is underdetermination: where science is made the source, the same body of evidence is consistent with rival metaphysical readings of it — realist and structuralist, substance-based and process-based — and the choice between them is not itself fixed by the science. The third is the substance-against-process dispute, which the branch has never resolved from within; each side can account for the other's data and redescribe it as derivative. These are not objections imported from outside the stance. They are the questions a constructive metaphysician inherits along with the project — the points at which describing what fundamentally exists turns out to depend on commitments the description cannot itself underwrite.
+One difficulty is the standing of the starting points: a system derived from first principles is only as secure as the principles, and reason offers no further court in which to settle which axioms, which categories, or which fundamental posits are the right ones — the rationalist systems, each rigorous, reached incompatible results. Kant began from that: reason "falls into confusion and contradictions", and "the arena of these endless contests is called Metaphysic" (*Critique of Pure Reason*, A viii, tr. Meiklejohn). Another is underdetermination: where science is made the source, the same body of evidence is consistent with rival metaphysical readings of it — realist and structuralist, substance-based and process-based — and the choice between them is not itself fixed by the science. Steven French and Michael Redhead (1988) gave the standard case: quantum mechanics leaves open whether its particles are individuals at all.

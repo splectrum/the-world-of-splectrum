@@ -2,7 +2,7 @@
 layout: default
 title: "Beyond the Western frame"
 description: "Metaphysics beyond the Western frame: classical Indian philosophy as another tree with its own disputes, and Nagarjuna's Madhyamaka as counter-case."
-lastmod: 2026-06-25
+lastmod: 2026-12-16
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Metaphysics](/positioning/subjects/m/metaphysics/) > Beyond the Western frame
@@ -25,6 +25,8 @@ Classical Indian philosophy conducted metaphysical argument for well over a mill
 
 The method matches the doctrine. Nagarjuna argues largely by *prasaṅga* — drawing out the contradictions internal to each position an opponent might hold, across the four corners of the *tetralemma* (a thing is, is not, both, neither) — and declines to assert a counter-thesis of his own, on the ground that to assert one would be to claim the very own-being he denies. The apparatus of the [two truths](https://en.wikipedia.org/wiki/Two_truths_doctrine) — a conventional level at which things and distinctions function ordinarily, and an ultimate level at which all are found empty — lets the everyday world stand while the metaphysics of intrinsic natures is dismantled. It is anti-foundational without being constructive, dissolving without resting on a theory of meaning, and systematic without positing a fundamental ground: a configuration none of the five Western stances quite names.
 
+The tradition's own disputes are walked on the [Madhyamaka](/positioning/subjects/m/madhyamaka/) page. [Śaṅkara](/positioning/persons/s/sankara/) argued that Madhyamaka emptiness is nihilism under another name, a charge Madhyamaka's own commentators spent centuries refuting. The later split between those who would argue only by *prasaṅga* ([Candrakīrti](/positioning/persons/c/candrakirti/)) and those who would advance independent inferences (Bhāviveka) turned on exactly how far the refusal of a thesis could be pushed.
+
 ## Where the cross-tradition reading stops
 
-The comparison has a built-in hazard, and it runs in both directions. Read Madhyamaka through European eyes and it is easy to file it as scepticism, or as a mysticism beyond argument, or as a near-relative of some Western deflationism — each of which flattens what the categories of *svabhāva*, dependent origination, and the two truths are actually doing, and most of which Madhyamaka's own commentators spent centuries refuting, the charge of nihilism first among them. The tradition's internal contestation was as fine-grained as anything in the West — the later split between those who would argue only by *prasaṅga* and those who would advance independent inferences turned on exactly how far the refusal of a thesis could be pushed. The honest conclusion is not that this tree is the same as the other under different names, nor that the two are incommensurable and nothing can be said across them, but that the resemblances are real and partial, and that taking either tradition's frame as the measure of the other is how the reading goes wrong. The five-stance map orients a reader inside one inheritance; it does not reach to the edge of the subject.
+The modern reception of Nagarjuna in Western philosophy, through [Jay Garfield](/positioning/persons/g/garfield/)'s translations and philosophical commentary and through comparative projects linking Madhyamaka to [Wittgenstein](/positioning/persons/w/wittgenstein/)'s therapeutic philosophy, is contested: the cross-cultural reading risks importing Western concerns (anti-foundationalism, anti-essentialism) into a tradition that is conducting a specifically Buddhist philosophical project. The five-stance map orients a reader inside one inheritance; it does not reach to the edge of the subject.
