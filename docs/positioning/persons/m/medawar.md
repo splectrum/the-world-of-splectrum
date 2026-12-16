@@ -29,7 +29,7 @@ The problem Medawar addressed: why does the body reject transplanted tissue from
 
 The breakthrough came from a prediction by Frank Macfarlane Burnet and Frank Fenner (*The Production of Antibodies*, 1949): if the immune system learns during embryonic development to distinguish self from non-self, then exposing an embryo to foreign tissue before the immune system matures should teach it to accept that tissue as self. Medawar and his colleagues (Rupert Billingham and Leslie Brent) tested this experimentally. They injected cells from one strain of mouse into embryos of another strain. When the injected mice matured, they accepted skin grafts from the donor strain that would normally have been rejected — acquired immunological tolerance.
 
-The 1953 paper (Billingham, Brent, and Medawar, "Actively acquired tolerance of foreign cells," *Nature* 172) demonstrated that immune tolerance is not hardwired but learned during development, and that the learning can be manipulated. The result confirmed the clonal selection theory (later developed fully by Burnet) and established the immunological foundation for organ transplantation. The Nobel committee cited it as "the gruesome gift that made transplantation possible."
+The 1953 paper (Billingham, Brent, and Medawar, "Actively acquired tolerance of foreign cells," *Nature* 172) demonstrated that immune tolerance is not hardwired but learned during development, and that the learning can be manipulated. The result confirmed the clonal selection theory (later developed fully by Burnet) and established the immunological foundation for organ transplantation.
 
 ---
 
@@ -39,7 +39,7 @@ The 1953 paper (Billingham, Brent, and Medawar, "Actively acquired tolerance of 
 
 Medawar's answer: the force of natural selection declines with age. In any population subject to external mortality (predation, disease, accident), fewer individuals survive to older ages regardless of their intrinsic condition. A gene with harmful effects that manifest only late in life faces weak selection against it — most of its carriers have already reproduced, and many are already dead from other causes. Such genes accumulate in the genome because selection cannot efficiently remove them. Ageing is the cumulative result of this mutation accumulation.
 
-[George C. Williams'](/positioning/persons/w/williams/) antagonistic pleiotropy hypothesis (1957) proposed a complementary mechanism: that selection actively favours genes with early benefits and late costs. Where Medawar's theory is about what selection fails to remove, Williams' is about what selection actively promotes. Together, the two theories form the twin pillars of the evolutionary biology of ageing. They are not mutually exclusive: mutation accumulation and antagonistic pleiotropy may both contribute, and distinguishing their relative importance in particular organisms is an active area of research.
+[George C. Williams'](/positioning/persons/w/williams/) antagonistic pleiotropy hypothesis (1957) proposed a complementary mechanism: that selection actively favours genes with early benefits and late costs. Where Medawar's theory is about what selection fails to remove, Williams' is about what selection actively promotes. Together, the two theories form the twin pillars of the evolutionary biology of ageing. They are not mutually exclusive: mutation accumulation and antagonistic pleiotropy may both contribute, and distinguishing their relative importance in particular organisms is an active area of research. Subsequent work in biogerontology (Michael Rose, Linda Partridge, and others) has built the experimental and comparative programme that tests both theories against data.
 
 ---
 
@@ -48,12 +48,6 @@ Medawar's answer: the force of natural selection declines with age. In any popul
 Medawar was an essayist of unusual range and precision. *The Art of the Soluble* (1967) and *Pluto's Republic* (1982) collected essays on the practice and philosophy of science. *Advice to a Young Scientist* (1979) was a practical and philosophical guide. His book reviews — particularly the review of Teilhard de Chardin's *The Phenomenon of Man* in *Mind* (1961), which held that "the greater part of it, I shall show, is nonsense, tricked out with a variety of metaphysical conceits" — are remembered for their clarity and sharpness.
 
 His philosophical position was broadly [Popperian](/positioning/persons/p/popper/): science advances by conjecture and refutation, not by induction from observation. *The Limits of Science* (1984) explored what science can and cannot address. He was widely regarded as one of the finest scientific prose stylists of his generation; [Dawkins](/positioning/persons/d/dawkins/) dedicated *The Extended Phenotype* to him.
-
----
-
-## Where Medawar stops
-
-Medawar's evolutionary theory of ageing establishes the principle — the declining force of selection with age. Williams' antagonistic pleiotropy proposed a complementary mechanism; subsequent work in biogerontology (Michael Rose, Linda Partridge, and others) has built the experimental and comparative programme that tests both theories against data. Medawar supplied the foundational insight; the research programme that followed built on it rather than within it.
 
 ---
 

@@ -43,10 +43,6 @@ What makes the book distinctive is its combination of technical honesty and read
 
 The position places Mitchell in a specific camp within the AI discourse: neither dismissive of current achievements nor credulous about their implications. She takes seriously what neural networks accomplish and is precise about what they do not.
 
-## Where Mitchell stops
-
-Mitchell's contribution is synthetic and diagnostic — she tells you where the field stands, what it has achieved, what it has not, and what it would need to do next. She does not propose a grand theory of complexity or claim to have solved the definitional problem. The synthesis is the contribution; the honest acknowledgment of limits is what gives it authority.
-
 ---
 
 ## Key works

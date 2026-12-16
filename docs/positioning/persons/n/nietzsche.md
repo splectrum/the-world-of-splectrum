@@ -67,15 +67,7 @@ The *Genealogy of Morality* (1887) is Nietzsche's method at its sharpest. [Genea
 
 The revaluation of all values is the project of reversing this inversion — not returning to master morality (which Nietzsche does not endorse) but creating values that affirm life, the body, creativity, and the earth rather than denying them in the name of a "beyond."
 
----
-
-## Where Nietzsche stops
-
-The refusal of system-building is a strength (it resists the closure Nietzsche diagnoses as philosophy's disease) and a limitation (it leaves the positive content — what values replace the devalued ones? — deliberately unfinished). The *Übermensch* is named but not described. The will to power is asserted but never given systematic treatment in the published works. Eternal recurrence is presented as a thought experiment, not a cosmological thesis. The new values are gestured at, not delivered.
-
 The anti-foundationalist trajectory — no true world, no objective values, no God's-eye view — was taken up by [Heidegger](/positioning/persons/h/heidegger/) (the destruction of metaphysics), [Deleuze](/positioning/persons/d/deleuze/) (difference and affirmation), [Rorty](/positioning/persons/r/rorty/) (the end of philosophy as mirror of nature), and [Foucault](https://plato.stanford.edu/entries/foucault/) (genealogy as method). Each drew different consequences. Whether Nietzsche's own position — perspectivism without relativism, affirmation without ground, creation without criteria — is coherent or performatively self-undermining is the question his reception has never settled.
-
-The Nazi appropriation, facilitated by Elisabeth Nietzsche's editorial distortions, is a reception history Nietzsche's texts resist at every point. The will to power is self-overcoming, not domination; the *Übermensch* is an existential stance, not a racial type; the attack on slave morality targets Christianity's metaphysics, not the weak themselves. The correction is now scholarly consensus, but the damage to his reception lasted decades.
 
 ---
 

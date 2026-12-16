@@ -59,12 +59,6 @@ With Dorion Sagan, Margulis took up [Maturana](/positioning/persons/m/maturana/)
 
 ---
 
-## Where Margulis stops
-
-Margulis' programme demonstrates that symbiosis produced some of the most consequential innovations in the history of life — the eukaryotic cell above all. Most evolutionary biologists accept the cases while treating symbiosis as an important phenomenon within the neo-Darwinian framework rather than a challenge to it.
-
----
-
 ## Key works
 
 - Sagan, L., "On the origin of mitosing cells," *Journal of Theoretical Biology* 14 (1967) — the endosymbiosis paper

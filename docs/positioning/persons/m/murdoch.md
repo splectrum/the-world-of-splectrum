@@ -45,17 +45,11 @@ The novels embody a tension her philosophy does not fully resolve. Murdoch's phi
 
 **The feminist critique.** Lovibond argued that unselfing — with its emphasis on humility, receptiveness, and suppression of the impulse to act — reproduces precisely the qualities historically imposed on women: "selfless attention, attendance, and suppression of the impulse to act are precisely what has traditionally been expected of women." Murdoch's preference for writing "where it doesn't matter whether you're male or female" has been read as evasion rather than universalism.
 
+Critics — [Nussbaum](/positioning/persons/n/nussbaum/) most sharply — press the question of whether the obstacles to moral perception are always intrapsychic (the ego's fantasies) or whether many are socially produced in ways that individual unselfing cannot reach.
+
 [Bernard Williams](/positioning/persons/w/williams-b/) gave Murdoch's "secondary moral words" the name "thick concepts" — simultaneously descriptive and evaluative — and the terminology became standard philosophical vocabulary. Williams shared her scepticism about utilitarian and Kantian moral theories but not her Platonic commitments.
 
 **Analytic philosophy** was slow to take Murdoch seriously. Her insistence on metaphysics, her Platonic commitments, and her reliance on literary and religious categories placed her outside the mainstream. *Metaphysics as a Guide to Morals* (1992), based on her Gifford Lectures, received remarkably little sustained philosophical engagement despite its summative ambitions.
-
----
-
-## Where Murdoch stops
-
-Attention as moral foundation captures something most moral theories miss: the continuous texture of moral life between dramatic choice-moments. And the connection between moral and aesthetic perception — both requiring the same self-forgetful quality — is genuinely productive.
-
-But Murdoch's framework is centred on perception; action is treated as derivative. The gap between seeing clearly and acting on what you see is larger than she acknowledges. Her framework has little to say about weakness of will, structural constraint, or situations where correct perception alone cannot produce correct action. Critics — [Nussbaum](/positioning/persons/n/nussbaum/) most sharply — press the question of whether the obstacles to moral perception are always intrapsychic (the ego's fantasies) or whether many are socially produced in ways that individual unselfing cannot reach. The question remains open.
 
 ---
 

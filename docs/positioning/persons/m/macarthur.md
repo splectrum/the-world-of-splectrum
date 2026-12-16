@@ -69,12 +69,6 @@ Stephen Hubbell's *The Unified Neutral Theory of Biodiversity and Biogeography* 
 
 ---
 
-## Where MacArthur stops
-
-MacArthur's programme is mathematical and equilibrial. It models ecological communities as systems tending toward equilibrium states — species numbers on islands, niche partitioning in saturated habitats, the balance between immigration and extinction. The framework treats the environment as given and the species pool as fixed. Its critics pressed the equilibrium and competition assumptions: Simberloff and Strong with null models, Hubbell with neutral theory.
-
----
-
 ## Key works
 
 - MacArthur, R. H., "Population ecology of some warblers of northeastern coniferous forests," *Ecology* 39 (1958) — the warbler niche study

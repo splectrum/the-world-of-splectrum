@@ -57,10 +57,6 @@ Maynard Smith's early experimental work pioneered the use of *Drosophila* as a m
 
 He was an unusually clear writer. *The Theory of Evolution* (1958, with later editions) and *Evolutionary Genetics* (1989) were widely used textbooks. His expository gift — the use of simple models to illuminate complex problems — is itself part of the contribution; several generations of evolutionary biologists learned the field through his prose. *The Problems of Biology* (1986) puts the question of what life is in evolutionary terms: it reports the suggestion that life be defined by the properties natural selection needs, so that entities with multiplication, variation and heredity are alive.
 
-## Where Maynard Smith stops
-
-The ESS framework models evolution as a game between strategies — powerful for analysing conflict and cooperation, but operating within the assumption that the relevant strategies and payoffs are given.
-
 ---
 
 ## Key works

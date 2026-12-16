@@ -45,13 +45,13 @@ Marx's own term. "Historical materialism" comes from Engels and later writers. T
 
 The fuller passage sets out the picture: human beings enter into relations of production independent of their will; the totality of these relations constitutes the economic structure of society, the foundation on which legal and political superstructures arise. The mode of production of material life conditions the general process of social, political, and intellectual life.
 
-The 1859 Preface formulation is often treated as canonical, but it is also unusually compressed; later readers have read more — and sometimes more determinism — into it than the rest of Marx's writing supports. The *Eighteenth Brumaire* gives the counterweight: *"Men make their own history, but they do not make it as they please; they do not make it under self-selected circumstances, but under circumstances existing already, given and transmitted from the past."*
+The 1859 Preface formulation is often treated as canonical, but it is also unusually compressed; later readers have read more — and sometimes more determinism — into it than the rest of Marx's writing supports. The *Eighteenth Brumaire* gives the counterweight: *"Men make their own history, but they do not make it as they please; they do not make it under self-selected circumstances, but under circumstances existing already, given and transmitted from the past."* The tension between the structural account and the contingent, agent-centred analysis of the political works runs through his own writing, not only through later interpretations.
 
 ## Alienation
 
 Primarily a theme of the *Economic and Philosophic Manuscripts of 1844*. Marx distinguishes four dimensions of estranged labour: the worker is alienated from the product (which belongs to another), from the activity of labour itself, from species-being (the human capacity for free, conscious productive activity), and from other people.
 
-The *1844 Manuscripts* were unpublished in Marx's lifetime. They first appeared in 1932. Twentieth-century reception of Marx — particularly the "humanist Marx" reading of the 1950s and 1960s — was substantially reshaped by their publication. Whether the early Marx of alienation and species-being is continuous with the later Marx of *Capital*, or whether the late work supersedes the early, is a real interpretive question that scholarship has not closed.
+The *1844 Manuscripts* were unpublished in Marx's lifetime. They first appeared in 1932. Twentieth-century reception of Marx — particularly the "humanist Marx" reading of the 1950s and 1960s — was substantially reshaped by their publication. The unpublished status of his most philosophically ambitious work — the *1844 Manuscripts*, *The German Ideology*, the *Grundrisse* — means that the Marx who was read in the nineteenth century and the Marx who was read in the twentieth are substantially different figures, assembled from different portions of the archive. Whether the early Marx of alienation and species-being is continuous with the later Marx of *Capital*, or whether the late work supersedes the early, is a real interpretive question that scholarship has not closed.
 
 ## Critique of ideology
 
@@ -66,10 +66,6 @@ A year before the theses, the *Introduction* to the *Contribution to the Critiqu
 ## Class, communism, and political vision
 
 The *Manifesto* opens: *"The history of all hitherto existing society is the history of class struggles."* Marx's political writings — *The Class Struggles in France* (1850), *The Eighteenth Brumaire of Louis Bonaparte* (1852), *The Civil War in France* (1871) — apply the analysis to specific historical episodes. His positive political vision is comparatively under-articulated, by design — he was wary of writing "recipes for the cook-shops of the future." Where he is explicit, the best-known formulation is from the *Critique of the Gotha Programme* (1875): *"From each according to his ability, to each according to his needs!"*
-
-## Where Marx stops
-
-Marx's critique is more fully developed than his construction. How the transition from capitalism to communism would proceed — and how a communist society would organise production, resolve disputes, and prevent the re-emergence of domination — is sketched rather than specified. His materialist conception of history, in its compressed 1859 form, has been read as more deterministic than his historical and political writings warrant; the tension between the structural account and the contingent, agent-centred analysis of the political works runs through his own writing, not only through later interpretations. And the unpublished status of his most philosophically ambitious early work — the *1844 Manuscripts*, *The German Ideology*, the *Grundrisse* — means that the Marx who was read in the nineteenth century and the Marx who was read in the twentieth are substantially different figures, assembled from different portions of the archive.
 
 ---
 

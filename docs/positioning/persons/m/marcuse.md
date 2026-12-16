@@ -49,9 +49,9 @@ The argument is that advanced industrial society maintains far more repression t
 
 ## Where Marcuse stops
 
-The diagnosis of one-dimensionality is powerful precisely because it is total — the system absorbs everything, including critique. But this totality creates a structural difficulty for the theory: if the system can co-opt all opposition, where does the capacity for the Great Refusal come from? Marcuse's answers shifted over his career — from the working class (early), to marginalised groups and students (1960s), to art (late). Each relocation acknowledges that the previous bearer of refusal has been integrated. The question of whether any social force can sustain the refusal that the theory requires remains the deepest tension in Marcuse's work.
+The diagnosis of one-dimensionality is total — the system absorbs everything, including critique. But this totality creates a structural difficulty for the theory: if the system can co-opt all opposition, where does the capacity for the Great Refusal come from? Marcuse's answers shifted over his career — from the working class (early), to marginalised groups and students (1960s), to art (late). Each relocation acknowledges that the previous bearer of refusal has been integrated.
 
-The aesthetic dimension as the last refuge of non-identity thinking (the formulation is [Adorno's](https://plato.stanford.edu/entries/adorno/), but Marcuse shares it) grants art enormous weight — but at the cost of political effectivity. If art's truth lies in its autonomy, its distance from the given, then the closer art comes to political action the more it risks losing what makes it art. Marcuse held this tension deliberately; whether it is a productive paradox or a counsel of political despair depends on what one expects of critical theory.
+The aesthetic dimension as the last refuge of non-identity thinking (the formulation is [Adorno's](https://plato.stanford.edu/entries/adorno/), but Marcuse shares it) grants art enormous weight. If art's truth lies in its autonomy, its distance from the given, then the closer art comes to political action the more it risks losing what makes it art. Marcuse held this tension deliberately.
 
 ---
 

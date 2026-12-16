@@ -35,12 +35,6 @@ Nagel made the strongest case from within analytic philosophy that subjective ex
 
 ---
 
-## Where Nagel stops
-
-Nagel holds the subjective–objective tension as permanent. The view from nowhere cannot be reached, yet we cannot stop striving toward it; the subjective cannot be captured objectively, yet it cannot be dismissed. His programme stops at the holding — maintaining both sides of the tension in full force rather than resolving it in either direction.
-
----
-
 ## Key works
 
 - [*"What Is It Like to Be a Bat?"*](https://en.wikipedia.org/wiki/What_Is_It_Like_to_Be_a_Bat%3F) (1974) — the essay that framed the problem

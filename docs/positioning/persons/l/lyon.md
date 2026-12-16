@@ -23,15 +23,9 @@ Australian, and an unusual route in: a career as an investigative and science jo
 
 **The inversion.** "The biogenic approach to cognition" (2006) diagnosed cognitive science's inherited habit — taking human cognition as the paradigm and grading everything else against it — and proposed the alternative: start from life. Every organism that persists does so by becoming familiar with its environment, valuing what it encounters, exploiting what helps and avoiding what harms. Those capacities, not human report, are where the study of cognition should begin.
 
-**The cognitive cell.** "The cognitive cell: bacterial behavior reconsidered" (2015) made the case concrete: bacterial signal transduction — the machinery by which a cell senses gradients, weighs signals, retains a molecular record of the recent past, and adjusts its behaviour — read as a genuine cognitive repertoire in miniature, with the vocabulary earned capacity by capacity rather than borrowed wholesale.
+**The cognitive cell.** "The cognitive cell: bacterial behavior reconsidered" (2015) made the case concrete: bacterial signal transduction — the machinery by which a cell senses gradients, weighs signals, retains a molecular record of the recent past, and adjusts its behaviour — read as a genuine cognitive repertoire in miniature, with the vocabulary earned capacity by capacity rather than borrowed wholesale. The paper specifies the concept of cognition it works with and leaves the verdict open: "Whether or not bacterial behavior ultimately should be described as 'cognitive' is a matter for the scientific community to decide, when consensus finally forms around what cognition is." The dispute is told at [Basal cognition](/positioning/subjects/b/basal-cognition/).
 
 **Framing the field.** The double *Philosophical Transactions of the Royal Society B* theme issue of 2021 — basal cognition's convening document — had Lyon as lead guest editor (with Fred Keijzer, Detlev Arendt and [Michael Levin](/positioning/persons/l/levin/)) and the editors' agenda paper, which she drew together, "Reframing cognition: getting down to biological basics," at its head, including the field's working toolkit: sensing, memory, valence, learning, anticipation, decision-making, communication. "Valuing what happens" (2021, with Franz Kuchling) develops the valence strand — how organisms register good-for-me and bad-for-me — as the toolkit's most basic entry. The field's later literature traces its lineage through her papers; her public profile is modest beside Levin's, but the conceptual architecture is largely hers. Her intellectual ancestry runs in part through [Maturana](/positioning/persons/m/maturana/) and the autopoiesis tradition — the earlier widest statement of life and cognition as one process.
-
----
-
-## Where Lyon stops
-
-The biogenic approach is a methodological stance, and Lyon keeps it one. It tells the study of cognition where to begin — with what life does — and supplies an operational toolkit for asking the questions; it does not by itself settle what cognition *is*, and she does not claim it does. The demarcation dispute — whether the toolkit's capacities in a bacterium amount to cognition or to chemistry described in borrowed words — is answered on her programme by accumulation rather than definition: extend the toolkit, case by case, and let the usefulness of the framing carry the argument. Whether usefulness can settle a definitional question, or only defer it, is where her critics take their stand — and the question is pressed on the field she framed more than on any claim of her own.
 
 ---
 
@@ -41,7 +35,3 @@ The biogenic approach is a methodological stance, and Lyon keeps it one. It tell
 - Lyon, P., "The cognitive cell: bacterial behavior reconsidered," *Frontiers in Microbiology* (2015) — the case study
 - Lyon, P., F. Keijzer, D. Arendt and M. Levin, "Reframing cognition: getting down to biological basics," *Philosophical Transactions of the Royal Society B* (2021) — the field's agenda paper
 - Lyon, P. and F. Kuchling, "Valuing what happens: a biogenic approach to valence and (potentially) affect," *Philosophical Transactions of the Royal Society B* (2021) — the valence strand
-
----
-
-See also: [Basal cognition](/positioning/subjects/b/basal-cognition/)

@@ -53,12 +53,6 @@ On the human-social-evolution question he is a contemporary of [Tomasello](/posi
 
 ---
 
-## Where Moffett stops
-
-The framework is a description of how societies are constituted and bounded, and he declines, deliberately, to make it an explanation. The definition marks a society; it does not say why societies arise or what they are for — a restraint he states as method rather than as a gap awaiting filling. And the ant–human comparison is offered as a structural parallel, with the question of how much weight structure alone can bear left, by his own framing, to the argument it has provoked.
-
----
-
 ## Key works
 
 - *The High Frontier: Exploring the Tropical Rainforest Canopy* (Harvard University Press, 1993) — canopy biology.

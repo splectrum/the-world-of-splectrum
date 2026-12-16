@@ -63,13 +63,7 @@ Mayr introduced the distinction between typological thinking (species as fixed t
 
 Mayr maintained throughout his career that the organism, not the gene, is the primary target of natural selection. He argued that genes are selected only in the context of organisms, and that the gene-centric view ([Dawkins](/positioning/persons/d/dawkins/), [Williams](/positioning/persons/w/williams/)) is a bookkeeping device that obscures the biological reality. Selection, in Mayr's account, acts on phenotypes — whole organisms interacting with their environments — not on isolated genes.
 
-The position put him at odds with gene-centrism from the 1970s onward. Mayr argued that gene-centric language mistakes the unit of accounting for the unit of causation: genes may be what is transmitted, but organisms are what is tested. The debate was never fully resolved and remains active in different forms within the extended evolutionary synthesis discussion.
-
----
-
-## Where Mayr stops
-
-Mayr's programme is organismal and populational. Species are populations; speciation is geographic; the organism is the unit of selection. The evo-devo movement and the extended evolutionary synthesis have since pressed the role of development: the constraints it places on what variation is available for selection to act on.
+The position put him at odds with gene-centrism from the 1970s onward. Mayr argued that gene-centric language mistakes the unit of accounting for the unit of causation: genes may be what is transmitted, but organisms are what is tested. The debate was never fully resolved and remains active in different forms within the extended evolutionary synthesis discussion. The evo-devo movement and the extended evolutionary synthesis have since pressed the role of development: the constraints it places on what variation is available for selection to act on.
 
 ---
 

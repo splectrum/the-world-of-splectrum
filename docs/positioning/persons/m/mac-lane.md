@@ -41,13 +41,7 @@ Mac Lane was an explicit philosophical voice for mathematical structuralism — 
 
 The structuralist position connects to broader philosophical debates. In the philosophy of mathematics, it sits alongside the structuralism of [Paul Benacerraf](https://en.wikipedia.org/wiki/Paul_Benacerraf) (who argued that numbers are not particular objects but positions in a structure) and [Stewart Shapiro](https://en.wikipedia.org/wiki/Stewart_Shapiro) (who developed structuralism as a philosophy of mathematics). Mac Lane's version is distinctive in being grounded in categorical practice rather than in philosophical argument: the structuralism is what the mathematics does, not an interpretation imposed on it.
 
----
-
-## Where Mac Lane stops
-
-*Categories for the Working Mathematician* defined the discipline's scope for a generation, but the scope it defined was the scope of the 1970s. The subsequent development of category theory — higher categories, ∞-categories, homotopy type theory, topos theory as a foundation — pushed well beyond the territory the book covers. [Grothendieck](/positioning/persons/g/grothendieck/)'s vision of categories as a foundation for algebraic geometry, and [Lawvere](/positioning/persons/l/lawvere/)'s programme of categorical foundations for mathematics as a whole, were more ambitious than Mac Lane's pragmatic "tools for the working mathematician" framing. Whether Mac Lane's pragmatism was a limitation (he defined the field more narrowly than it needed to be defined) or a strength (he made the tools accessible without the foundational ambitions that divided the community) depends on the perspective. The higher-categorical developments that now dominate the field owe their existence to the framework Mac Lane and Eilenberg built, but they have outgrown the book that taught it.
-
-The foundational question — can category theory serve as the foundation of mathematics, replacing set theory? — was one Mac Lane engaged with but did not resolve. He was sympathetic to the categorical alternative but cautious about claiming it had succeeded. [Lawvere](/positioning/persons/l/lawvere/)'s categorical foundations and the topos-theoretic programme provide a genuine alternative to set-theoretic foundations for much of mathematics, but the set-theoretic tradition remains dominant in practice, and the foundational debate is not settled. Mac Lane's own position was pragmatic: category theory is the right language for much of mathematics, and the foundational question, while interesting, is less important than the mathematical work the language enables.
+The foundational question — can category theory serve as the foundation of mathematics, replacing set theory? — was one Mac Lane engaged with. He was sympathetic to the categorical alternative but cautious about claiming it had succeeded.
 
 ---
 

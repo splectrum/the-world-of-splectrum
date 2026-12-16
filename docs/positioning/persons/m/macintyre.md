@@ -19,7 +19,7 @@ Born 12 January 1929 in Glasgow, Scotland. Educated at Queen Mary College, Unive
 
 Moved to the United States in 1970. Taught at Brandeis University, Boston University, Wellesley College, and Vanderbilt University before settling at the University of Notre Dame (1988), where he was appointed O'Brien Senior Research Professor of Philosophy. The move to Notre Dame was not accidental: MacIntyre had converted to Roman Catholicism in the early 1980s, and the Thomistic tradition — the intellectual inheritance of [Thomas Aquinas](/positioning/persons/a/aquinas/) — became the tradition from which he argued. The conversion is intellectually load-bearing: MacIntyre's defence of tradition-constituted rationality is itself conducted from within a specific tradition, and he was explicit that this is not a weakness but a consequence of his own thesis.
 
-He died on 21 May 2025 in South Bend, Indiana. His career arc — from Marxism in the 1950s and 1960s, through a period of engagement with analytic philosophy, to the Aristotelian-Thomistic position of *After Virtue* onward — is itself an example of the tradition-to-tradition movement his philosophy describes.
+He died on 21 May 2025 in South Bend, Indiana. His career arc — from Marxism in the 1950s and 1960s, through a period of engagement with analytic philosophy, to the Aristotelian-Thomistic position of *After Virtue* onward — is itself an example of the tradition-to-tradition movement his philosophy describes. On politics, he described himself as holding "what I regard as Marxist conclusions but in the very different terms of Thomistic theory," and argued that contemporary politics offers no adequate institutional expression of the tradition-based moral reasoning he defended.
 
 ---
 
@@ -51,9 +51,7 @@ MacIntyre's constructive move: return to a version of the Aristotelian tradition
 
 MacIntyre's thesis — that rationality is tradition-constituted — applies to his own position. He argues from within the Thomistic tradition and defends it as the tradition best able to learn from its rivals (because Aquinas demonstrated the capacity to incorporate Aristotelian and Augustinian resources). Critics have pressed on whether this is a philosophical conclusion or a partisan judgment dressed in philosophical clothing. If the criterion for tradition-superiority is the ability to survive epistemological crises by incorporating rival insights, and the Thomistic tradition is held up as the paradigm of this ability, the argument risks circularity: the tradition that best exemplifies the criterion is the one that formulated the criterion.
 
-The mechanism for learning across traditions — inhabiting a second tradition "as a second first language" — is structurally demanding. It requires individuals who can achieve genuine bilingual competence across incommensurable traditions. [Stephen Mulhall](https://en.wikipedia.org/wiki/Stephen_Mulhall) and [Adam Swift](https://en.wikipedia.org/wiki/Adam_Swift_(political_philosopher)) have argued that recognising liberalism as a tradition does not undermine it — that liberalism can acknowledge its own historicity and continue to function, which is exactly what a tradition is supposed to do.
-
-On politics, he described himself as holding "what I regard as Marxist conclusions but in the very different terms of Thomistic theory," and argued that contemporary politics offers no adequate institutional expression of the tradition-based moral reasoning he defended.
+[Stephen Mulhall](https://en.wikipedia.org/wiki/Stephen_Mulhall) and [Adam Swift](https://en.wikipedia.org/wiki/Adam_Swift_(political_philosopher)) have argued that recognising liberalism as a tradition does not undermine it — that liberalism can acknowledge its own historicity and continue to function, which is exactly what a tradition is supposed to do.
 
 ---
 

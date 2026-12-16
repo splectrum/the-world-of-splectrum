@@ -45,6 +45,8 @@ Oakeshott's counter-argument rests on his distinction between two kinds of knowl
 
 The rationalist mistake is to believe that technical knowledge is the only kind — or that practical knowledge can always be converted into technical knowledge. The consequences are political: the rationalist trusts the blueprint over the tradition, the ideology over the practice, the expert's formula over the practitioner's judgment. Oakeshott saw this error at work equally in socialist planning and in free-market ideology — both attempt to govern complex human arrangements by principles derived in advance, without the practical knowledge that only participation in the arrangement can provide.
 
+[Polanyi](/positioning/persons/p/polanyi/) — whose tacit knowledge parallels Oakeshott's practical knowledge in important respects — acknowledged a gradient: some tacit knowledge can be made explicit through effort, even if a residue always remains.
+
 ---
 
 ## Civil association
@@ -61,11 +63,9 @@ Oakeshott argues that the modern state has been increasingly understood as an en
 
 ## Where Oakeshott stops
 
-The distinction between technical and practical knowledge is Oakeshott's most influential contribution and his most contested. [Polanyi](/positioning/persons/p/polanyi/) — whose tacit knowledge parallels Oakeshott's practical knowledge in important respects — acknowledged a gradient: some tacit knowledge can be made explicit through effort, even if a residue always remains. Oakeshott's formulation sometimes reads as though the two kinds are categorically distinct.
+The "conversation of mankind" — Oakeshott's metaphor (from the 1959 essay "The Voice of Poetry in the Conversation of Mankind") for the plurality of human understanding as a conversation among distinct voices (science, history, poetry, practice) — has been pressed on its terms of admission, as presupposing a shared cultural formation. [David Boucher](https://en.wikipedia.org/wiki/David_Boucher) and others have argued that the conversation is aestheticised — it imagines philosophy as polite exchange among educated voices, smoothing away the political and material stakes of intellectual life.
 
-The "conversation of mankind" — Oakeshott's metaphor (from the 1959 essay "The Voice of Poetry in the Conversation of Mankind") for the plurality of human understanding as a conversation among distinct voices (science, history, poetry, practice) — has been pressed on its terms of admission, as presupposing a shared cultural formation. [David Boucher](https://en.wikipedia.org/wiki/David_Boucher) and others have argued that the conversation is aestheticised — it imagines philosophy as polite exchange among educated voices, smoothing away the political and material stakes of intellectual life. The relationship between the open-ended, purposeless conversation and the rule-bound, purposeless civil association of *On Human Conduct* also pulls in two directions: the two models share a structure (plurality without a shared goal) but operate at different levels (cultural exchange vs. legal framework), and whether they reinforce each other or work against each other is a question Oakeshott leaves open.
-
-The political philosophy has been pressed from both directions. From the left: civil association as Oakeshott describes it presupposes conditions of equality that it does not itself create — if citizens enter the civil condition with radically unequal resources, the formal equality of shared rules masks a substantive inequality. From the right: Oakeshott's resistance to enterprise association sits uneasily with conservative commitments to national purpose, military strength, or cultural preservation, all of which require the state to act as an enterprise. Whether civil association is a viable political form or an ideal type that no actual state can sustain is the open question in his reception.
+The political philosophy has been pressed from both directions. From the left: civil association as Oakeshott describes it presupposes conditions of equality that it does not itself create — if citizens enter the civil condition with radically unequal resources, the formal equality of shared rules masks a substantive inequality. From the right: Oakeshott's resistance to enterprise association sits uneasily with conservative commitments to national purpose, military strength, or cultural preservation, all of which require the state to act as an enterprise.
 
 ---
 

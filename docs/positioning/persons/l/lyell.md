@@ -27,6 +27,8 @@ Three volumes, published by John Murray. The work that made Lyell's reputation a
 
 The principle was not new. Hutton had proposed it in *Theory of the Earth* (1788); the phrase "the present is the key to the past," often attributed to Lyell, is a later slogan whose underlying idea belongs to the Scottish Enlightenment. Nor did Lyell coin the term "uniformitarianism" — that was [William Whewell](https://en.wikipedia.org/wiki/William_Whewell) in an 1832 review, alongside "catastrophism." Lyell's contribution was the systematic synthesis: case-building from Etna and the Tertiary, accumulating evidence from fieldwork across Europe, and presenting the argument in a form that carried conviction.
 
+Lyell's uniformitarianism bundled four commitments: uniformity of natural law, of process, of rate, and of state. The last two are that past processes operated at the same intensity as present ones, and that the Earth's overall condition has remained broadly steady over time. The first two have been absorbed into geology as foundational assumptions.
+
 The *Principles* went through twelve editions in Lyell's lifetime (the last in 1872), each revised to incorporate new evidence. Darwin took the first volume on the Beagle in December 1831 and received the second and third volumes during the voyage. The book shaped how Darwin saw geological time and the accumulation of small changes — "the very first place which I examined ... showed me clearly the wonderful superiority of Lyell's manner of treating geology."
 
 ## The Tertiary classification
@@ -39,13 +41,9 @@ Lyell argued that orogeny — mountain-building, as in the Pyrenees — results 
 
 ## *The Geological Evidences of the Antiquity of Man* (1863)
 
-Published four years after Darwin's *Origin*. The book treated glaciation, deep human prehistory, and — equivocally — Darwinian [evolution](/positioning/subjects/e/evolution/). It was widely received as a disappointment on the last point. Lyell acknowledged natural selection but could not bring himself to apply it fully to the human case — the special status of human reason, grounded in his religious convictions, held him back. The equivocation is part of the record. Darwin was privately hurt; their friendship survived but the intellectual distance was real.
+Published four years after Darwin's *Origin*. The book treated glaciation, deep human prehistory, and — equivocally — Darwinian [evolution](/positioning/subjects/e/evolution/). It was widely received as a disappointment on the last point. Lyell acknowledged natural selection but could not bring himself to apply it fully to the human case — the special status of human reason, grounded in his religious convictions, held him back. The equivocation is part of the record. Darwin was privately hurt; their friendship survived but the intellectual distance was real. The tenth edition of the *Principles* (1867–68) rewrote the chapter on the progressive development of organic life and concluded that the facts point "decidedly towards the theory of progression"; in the sixth edition of the *Origin* (1872) Darwin, having named Lyell among the geologists who had "maintained the immutability of species", added: "But Sir Charles Lyell now gives the support of his high authority to the opposite side."
 
 Lyell was not a secular hero against religious catastrophists. He was himself a religious man with strong views on the distinctiveness of human intellect. The standard science-versus-religion framing distorts both Lyell and the catastrophists he argued against.
-
-## Where Lyell stops
-
-Lyell's uniformitarianism bundled four commitments: uniformity of natural law, of process, of rate, and of state. He never relinquished the last two — that past processes operated at the same intensity as present ones, and that the Earth's overall condition has remained broadly steady over time. The first two have been absorbed into geology as foundational assumptions. The commitment to uniformity of rate and state he held throughout his career, declining to allow for processes more intense or more catastrophic than those currently observed. His stratigraphic method was quantitative and productive; his theoretical framework for Earth history was too steady-state for what it was asked to explain.
 
 ---
 

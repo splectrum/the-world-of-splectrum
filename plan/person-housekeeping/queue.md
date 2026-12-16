@@ -50,9 +50,9 @@ Whitehead (pilot, 2026-11-25), Heidegger, Wittgenstein, Rorty (2026-11-27/28), S
 | 21 | [Jürgen Habermas (1929–2026)](/positioning/persons/h/habermas/) | 3 | 2026-11-21 | page-voice grading on line 12 (Rorty round) |
 | 22 | [Stephen Hawking (1942–2018)](/positioning/persons/h/hawking/) | 3 | 2026-10-18 |  |
 | 23 | [Gottfried Wilhelm Leibniz (1646–1716)](/positioning/persons/l/leibniz/) | 3 | 2026-10-24 | lists Rovelli in See also with no body support (Rovelli round); site review B: lead to be selected by SPLectrum's use; no relational account of rotation: name Clarke, with Leibniz's fifth paper (closers 5) |
-| 24 | [Pamela Lyon](/positioning/persons/l/lyon/) | 3 | 2026-08-22 | the coinage is hers (workshop, June 2018; she says so in *Biological Theory* 2025, Lyon and Cheng 2023, *Scientific American*); open: l.24 "familiar with, valuing, exploiting" given to the 2006 paper, found in the 2015 one; l.12 "done more than anyone to convene" and l.28 "lead guest editor", "most basic entry" unsourced; her regret over the label ("it's all cognition", 2025) worth a sentence |
-| 25 | [James Clerk Maxwell (1831–1879)](/positioning/persons/m/maxwell/) | 3 | 2026-05-27 | site review B: contradiction to resolve: against the thermodynamics subject (with Landauer, Bennett) |
-| 26 | [Thomas Nagel (1937–)](/positioning/persons/n/nagel/) | 3 | 2026-11-27 | Rorty readings without a source (Rorty round); site review B: index keywords |
+| 24 | [Pamela Lyon](/positioning/persons/l/lyon/) | 3 | 2026-08-22 | the coinage is hers (workshop, June 2018; she says so in *Biological Theory* 2025, Lyon and Cheng 2023, *Scientific American*); open: l.24 "familiar with, valuing, exploiting" given to the 2006 paper, found in the 2015 one; l.12 "done more than anyone to convene" and l.28 "lead guest editor", "most basic entry" unsourced; her regret over the label ("it's all cognition", 2025) worth a sentence; closer removed, dispute stays on the subject page; *Adaptive Behavior* paper (2019/2020: "cognition is like respiration: ubiquitously present") deserves an entry; who presses the "mark of the cognitive" on basal cognition (Adams, "Cognition wars" 2018? unchecked), also subject page l.30 (closers 6) |
+| 25 | [James Clerk Maxwell (1831–1879)](/positioning/persons/m/maxwell/) | 3 | 2026-05-27 | site review B: contradiction to resolve: against the thermodynamics subject (with Landauer, Bennett); entry credits Szilard and Landauer jointly with erasure, our pages give measurement to Szilard and the demon to Bennett; the speed of light relative to the aether; Planck 1900 and the ultraviolet catastrophe, check the history (closers 6) |
+| 26 | [Thomas Nagel (1937–)](/positioning/persons/n/nagel/) | 3 | 2026-11-27 | Rorty readings without a source (Rorty round); site review B: index keywords; no reception left beyond unnamed critics of *Mind and Cosmos* (closers 6) |
 | 27 | [Isaac Newton (1642–1727)](/positioning/persons/n/newton/) | 3 | 2026-10-27 | site review B: unnecessary detail (first targets) |
 | 28 | [Jean Piaget (1896–1980)](/positioning/persons/p/piaget/) | 3 | 2026-07-03 |  |
 | 29 | [Claude Shannon (1916–2001)](/positioning/persons/s/shannon/) | 3 | 2026-05-28 | site review B: unnecessary detail (first targets); semantic information (Bar-Hillel and Carnap) as reception, unchecked (closer pilot) |
@@ -80,7 +80,7 @@ Whitehead (pilot, 2026-11-25), Heidegger, Wittgenstein, Rorty (2026-11-27/28), S
 | 51 | [John Locke (1632–1704)](/positioning/persons/l/locke/) | 2 | 2026-10-27 | scholars on the tabula rasa unnamed; his own "white paper" (II.i.2); Hume's "Of the Original Contract" missing (closers 5) |
 | 52 | [Niklas Luhmann (1927–1998)](/positioning/persons/l/luhmann/) | 2 | 2026-05-15 | l.24 Maturana's objection as "elements of the same type" is unverified; Maturana's page has a sourced one (gaps run) |
 | 53 | [Humberto Maturana (1928–2021)](/positioning/persons/m/maturana/) | 2 | 2026-05-15 |  |
-| 54 | [Friedrich Nietzsche (1844–1900)](/positioning/persons/n/nietzsche/) | 2 | 2026-10-18 | line 76 "the end of philosophy as mirror of nature" (Rorty rejected the label, *Mirror* p. 394) (Rorty round); site review B: lead to be selected by SPLectrum's use; check at source whether the "inverted Platonism" notebook line (1870–71) reads "the purer, the more beautiful, the better it is": "purer" is missing here, on Plato l.28 and the counter-current l.50 (link sweep review, from memory) |
+| 54 | [Friedrich Nietzsche (1844–1900)](/positioning/persons/n/nietzsche/) | 2 | 2026-10-18 | line 76 "the end of philosophy as mirror of nature" (Rorty rejected the label, *Mirror* p. 394) (Rorty round); site review B: lead to be selected by SPLectrum's use; check at source whether the "inverted Platonism" notebook line (1870–71) reads "the purer, the more beautiful, the better it is": "purer" is missing here, on Plato l.28 and the counter-current l.50 (link sweep review, from memory); who presses the self-undermining charge (Habermas? unchecked); rebuttal of the Nazi reading cut, unsourced (closers 6) |
 | 55 | [Karl Popper (1902–1994)](/positioning/persons/p/popper/) | 2 | 2026-09-29 | silent on Bergson's coinage of open and closed (Popper's own Note to the Introduction credits him) (Bergson round) |
 | 56 | [Ilya Prigogine (1917–2003)](/positioning/persons/p/prigogine/) | 2 | 2026-09-14 | "Stengers brought philosophical depth and historical awareness" is page voice; Key works lack *Entre le temps et l'éternité* (1988) and *The End of Certainty* "in collaboration with Stengers" (Stengers round); silent on *Creative Evolution* ("I still remember the spell", Nobel autobiography) (Bergson round); site review B: unnecessary detail (first targets) |
 | 57 | [Willard Van Orman Quine (1908–2000)](/positioning/persons/q/quine/) | 2 | 2026-10-19 | Rorty readings without a source (Rorty round) |
@@ -137,10 +137,10 @@ Whitehead (pilot, 2026-11-25), Heidegger, Wittgenstein, Rorty (2026-11-27/28), S
 | 108 | [Bruno Latour (1947–2022)](/positioning/persons/l/latour/) | 1 | 2026-05-28 | critics unnamed (Bloor, "Anti-Latour"? unchecked); Chakrabarty and Haraway unsourced (closers 5) |
 | 109 | [Josef Loschmidt (1821–1895)](/positioning/persons/l/loschmidt/) | 1 | 2026-05-27 | "employer Carl Gerold" looks wrong (publisher Carl Gerold's Sohn); 250 copies unsourced (closers 5) |
 | 110 | [Jean-François Lyotard (1924–1998)](/positioning/persons/l/lyotard/) | 1 | 2026-05-28 | Rorty readings without a source (Rorty round) |
-| 111 | [Alasdair MacIntyre (1929–2025)](/positioning/persons/m/macintyre/) | 1 | 2026-10-19 |  |
+| 111 | [Alasdair MacIntyre (1929–2025)](/positioning/persons/m/macintyre/) | 1 | 2026-10-19 | critics on circularity unnamed; the "Marxist conclusions" quotation has no source (closers 6) |
 | 112 | [Lynn Margulis (1938–2011)](/positioning/persons/m/margulis/) | 1 | 2026-05-26 |  |
-| 113 | [Karl Marx (1818–1883)](/positioning/persons/m/marx/) | 1 | 2026-10-19 |  |
-| 114 | [Mark W. Moffett (1958–)](/positioning/persons/m/moffett/) | 1 | 2026-09-11 | site review B: SPLectrum wording residue |
+| 113 | [Karl Marx (1818–1883)](/positioning/persons/m/marx/) | 1 | 2026-10-19 | Popper's critique (popper l.22, 26) missing; his reading of Darwin (mutualism l.26) missing; "whether the early Marx" unnamed sides (closers 6) |
+| 114 | [Mark W. Moffett (1958–)](/positioning/persons/m/moffett/) | 1 | 2026-09-11 | site review B: SPLectrum wording residue; the supercolony dispute (Gordon and others, in the post of 10-20) missing (closers 6) |
 | 115 | [Conwy Lloyd Morgan (1852–1936)](/positioning/persons/m/morgan-cl/) | 1 | 2026-09-30 |  |
 | 116 | [Nishida Kitarō (1870–1945)](/positioning/persons/n/nishida/) | 1 | 2026-10-19 |  |
 | 117 | [Roger Penrose (1931–)](/positioning/persons/p/penrose/) | 1 | 2026-05-26 | site review B: lead to be selected by SPLectrum's use; site review B: filed under r/ in the index |
@@ -257,28 +257,28 @@ Linked only from other person or subject pages. Last in the cycle, or raised und
 | [Edward Lorenz (1917–2008)](/positioning/persons/l/lorenz/) | 2026-05-25 |  |
 | [James Lovelock (1919–2022)](/positioning/persons/l/lovelock/) | 2026-05-28 | presser of the Daisyworld limit (Kirchner? unchecked); "never claimed" unsourced; Gould's and Doolittle's lines (life/definitions l.62) missing; Amsterdam quotation unchecked (closers 5) |
 | [Thomas Luckmann (1927–2016)](/positioning/persons/l/luckmann/) | 2026-07-19 |  |
-| [Charles Lyell (1797–1875)](/positioning/persons/l/lyell/) | 2026-05-28 |  |
-| [Saunders Mac Lane (1909–2005)](/positioning/persons/m/mac-lane/) | 2026-05-28 |  |
+| [Charles Lyell (1797–1875)](/positioning/persons/l/lyell/) | 2026-05-28 | editions: "twelve in his lifetime (last 1872)" against "died while revising the twelfth" (11th 1872, 12th 1875 posthumous?); the four commitments are Gould's analysis, uncredited; progress-and-direction l.44 gives his steady state without the reversal (closers 6) |
+| [Saunders Mac Lane (1909–2005)](/positioning/persons/m/mac-lane/) | 2026-05-28 | his position on foundations: the SEP has him proposing certain toposes as "a genuine foundation for mathematics" (1986); "sympathetic but cautious" unsourced; check *Form and Function* (closers 6) |
 | [Robert MacArthur (1930–1972)](/positioning/persons/m/macarthur/) | 2026-05-26 | site review A9: unlinked; hook: island biogeography, to be linked from the subject or ring that uses it |
-| [Ernst Mach (1838–1916)](/positioning/persons/m/mach/) | 2026-05-27 | site review A9: unlinked; hook: space and inertia as relations, to be linked from the subject or ring that uses it |
+| [Ernst Mach (1838–1916)](/positioning/persons/m/mach/) | 2026-05-27 | site review A9: unlinked; hook: space and inertia as relations, to be linked from the subject or ring that uses it; einstein.md never mentions him; the lead keeps "wrong side" in page voice (closers 6) |
 | [Thomas Malthus (1766–1834)](/positioning/persons/m/malthus/) | 2026-05-15 |  |
-| [Herbert Marcuse (1898–1979)](/positioning/persons/m/marcuse/) | 2026-06-13 |  |
+| [Herbert Marcuse (1898–1979)](/positioning/persons/m/marcuse/) | 2026-06-13 | "held this tension deliberately" unsourced (introduction to *One-Dimensional Man*?) (closers 6) |
 | [Larry Masinter](/positioning/persons/m/masinter/) | 2026-06-26 |  |
-| [John Maynard Smith (1920–2004)](/positioning/persons/m/maynard-smith/) | 2026-05-26 | names neither Hamilton nor kin selection (gaps run) |
-| [Ernst Mayr (1904–2005)](/positioning/persons/m/mayr/) | 2026-05-26 | names neither Gould nor Eldredge on punctuated equilibrium (gaps run) |
-| [Peter Medawar (1915–1987)](/positioning/persons/m/medawar/) | 2026-05-26 |  |
+| [John Maynard Smith (1920–2004)](/positioning/persons/m/maynard-smith/) | 2026-05-26 | names neither Hamilton nor kin selection (gaps run); no critical reception on the page (closers 6) |
+| [Ernst Mayr (1904–2005)](/positioning/persons/m/mayr/) | 2026-05-26 | names neither Gould nor Eldredge on punctuated equilibrium (gaps run); no critical reception on the page (closers 6) |
+| [Peter Medawar (1915–1987)](/positioning/persons/m/medawar/) | 2026-05-26 | wrong Nobel quotation removed; "confirmed the clonal selection theory" out of order for 1953 (closers 6) |
 | [Gregor Mendel (1822–1884)](/positioning/persons/m/mendel/) | 2026-05-26 |  |
 | [Melanie Mitchell](/positioning/persons/m/mitchell/) | 2026-05-25 |  |
 | [Joel Mokyr (1946–)](/positioning/persons/m/mokyr/) | 2026-09-29 |  |
-| [Thomas Hunt Morgan (1866–1945)](/positioning/persons/m/morgan/) | 2026-05-28 | site review A9: unlinked; hook: the chromosome, to be linked from the subject or ring that uses it |
+| [Thomas Hunt Morgan (1866–1945)](/positioning/persons/m/morgan/) | 2026-05-28 | site review A9: unlinked; hook: the chromosome, to be linked from the subject or ring that uses it; Bateson's "embryological intuition" and Muller's complaint unsourced (closers 6) |
 | [Lewis Henry Morgan (1818–1881)](/positioning/persons/m/morgan-lh/) | 2026-09-30 | l.14 adoption 1847 against 1846 (White) (gaps run) |
 | [Lewis Mumford (1895–1990)](/positioning/persons/m/mumford/) | 2026-09-29 |  |
-| [Iris Murdoch (1919–1999)](/positioning/persons/m/murdoch/) | 2026-07-03 |  |
-| [Nāgārjuna (c. 150–c. 250 CE)](/positioning/persons/n/nagarjuna/) | 2026-10-19 | line 48 "risks importing Western concerns" is page voice; Benson (*Philosophy Now* 175) is the named presser (Rovelli round); site review B: SPLectrum wording residue: "Being is constitutively relational" |
+| [Iris Murdoch (1919–1999)](/positioning/persons/m/murdoch/) | 2026-07-03 | Nussbaum's critique unsourced, nussbaum.md silent (closers 6) |
+| [Nāgārjuna (c. 150–c. 250 CE)](/positioning/persons/n/nagarjuna/) | 2026-10-19 | line 48 "risks importing Western concerns" is page voice; Benson (*Philosophy Now* 175) is the named presser (Rovelli round); site review B: SPLectrum wording residue: "Being is constitutively relational"; who objects to the cross-cultural reading (closers 6) |
 | [Neha Narkhede](/positioning/persons/n/narkhede/) | 2026-06-26 |  |
 | [Richard R. Nelson (1930–2025)](/positioning/persons/n/nelson/) | 2026-09-29 |  |
-| [Martha Nussbaum (1947–)](/positioning/persons/n/nussbaum/) | 2026-06-13 |  |
-| [Michael Oakeshott (1901–1990)](/positioning/persons/o/oakeshott/) | 2026-05-27 | could note Rorty's uptake of "conversation of mankind" (*Mirror* p. 264) (Rorty round); site review A9: unlinked; hook: the conversation of mankind, to be linked from the subject or ring that uses it |
+| [Martha Nussbaum (1947–)](/positioning/persons/n/nussbaum/) | 2026-06-13 | critics of the list's universality unnamed (closers 6) |
+| [Michael Oakeshott (1901–1990)](/positioning/persons/o/oakeshott/) | 2026-05-27 | could note Rorty's uptake of "conversation of mankind" (*Mirror* p. 264) (Rorty round); site review A9: unlinked; hook: the conversation of mankind, to be linked from the subject or ring that uses it; critics from left and right unnamed; Polanyi's "gradient" not on his page (closers 6) |
 | [Tomoko Ohta (1933–)](/positioning/persons/o/ohta/) | 2026-05-28 |  |
 | [Elinor Ostrom (1933–2012)](/positioning/persons/o/ostrom/) | 2026-05-28 | site review B: lead to be selected by SPLectrum's use (successes only); site review B: index label "political economist" |
 | [Wolfgang Pauli (1900–1958)](/positioning/persons/p/pauli/) | 2026-06-28 | site review A9: unlinked; hook: also Jung–Pauli, to be linked from the subject or ring that uses it |
