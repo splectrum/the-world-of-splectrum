@@ -46,4 +46,4 @@ Leibniz's relational view of space stayed a philosophical position. In the Clark
 
 ---
 
-See also: [The constructive branch](/positioning/subjects/m/metaphysics/the-constructive-branch/) · [Spinoza](/positioning/persons/s/spinoza/) · [Rovelli](/positioning/persons/r/rovelli/)
+See also: [The constructive branch](/positioning/subjects/m/metaphysics/the-constructive-branch/)

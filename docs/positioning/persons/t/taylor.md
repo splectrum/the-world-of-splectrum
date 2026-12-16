@@ -79,7 +79,3 @@ The philosophy of language — expression as constitutive, not instrumental — 
 - [*A Secular Age*](https://en.wikipedia.org/wiki/A_Secular_Age) (2007) — how the West moved from default belief to belief as one option among many
 - [*Philosophical Arguments*](https://en.wikipedia.org/wiki/Charles_Taylor_(philosopher)) (1995) — essays on language, agency, recognition, and cross-cultural understanding
 - *The Language Animal: The Full Shape of the Human Linguistic Capacity* (2016) — the constitutive theory of language, the HHH tradition against the HLC tradition
-
----
-
-See also: [Gadamer](/positioning/persons/g/gadamer/)

@@ -38,4 +38,4 @@ Ostrom's commons governance showed communities self-organising to manage shared 
 
 ---
 
-See also: [Connolly](/positioning/persons/c/connolly/) · [Habermas](/positioning/persons/h/habermas/) · [Dewey](/positioning/persons/d/dewey/) · [Mutualism](/positioning/subjects/m/mutualism/)
+See also: [Mutualism](/positioning/subjects/m/mutualism/)

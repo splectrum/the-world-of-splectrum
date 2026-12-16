@@ -65,7 +65,3 @@ The impermanence of the Thou — every Thou becomes an It — is a structural fe
 - *Paths in Utopia* (1949) — communal socialism, the kibbutz, the critique of centralisation
 - [*Eclipse of God*](https://en.wikipedia.org/wiki/Eclipse_of_God) (1952) — the modern loss of the sense of the divine as a Thou; God eclipsed, not dead
 - *The Knowledge of Man* (1965) — the interhuman, the between, dialogue as ontological category
-
----
-
-See also: [Heidegger](/positioning/persons/h/heidegger/) · [Arendt](/positioning/persons/a/arendt/)

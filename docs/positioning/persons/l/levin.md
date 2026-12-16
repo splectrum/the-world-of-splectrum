@@ -51,4 +51,4 @@ His answer to "is it *really* cognition?" is to decline the question's form. On 
 
 ---
 
-See also: [Lyon](/positioning/persons/l/lyon/) · [Dennett](/positioning/persons/d/dennett/) · [Maturana](/positioning/persons/m/maturana/) · [Basal cognition](/positioning/subjects/b/basal-cognition/)
+See also: [Dennett](/positioning/persons/d/dennett/) · [Basal cognition](/positioning/subjects/b/basal-cognition/)

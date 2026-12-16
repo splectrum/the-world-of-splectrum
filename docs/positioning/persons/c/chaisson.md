@@ -43,4 +43,4 @@ The metric has been pressed as a measure of complexity. Ken Solis's "Reexamining
 
 ---
 
-See also: [Evolution](/positioning/subjects/e/evolution/) · [Cosmic evolution](/positioning/subjects/e/evolution/cosmic-evolution/) · [Thermodynamics](/positioning/subjects/t/thermodynamics/) · [Hazen](/positioning/persons/h/hazen/)
+See also: [Evolution](/positioning/subjects/e/evolution/) · [Cosmic evolution](/positioning/subjects/e/evolution/cosmic-evolution/) · [Thermodynamics](/positioning/subjects/t/thermodynamics/)

@@ -44,4 +44,4 @@ Broad reviewed *Space, Time and Deity* at length and critically in *Mind* (1921)
 
 ---
 
-See also: [Evolution](/positioning/subjects/e/evolution/) · [Emergence: the types](/positioning/subjects/e/emergence/the-types/) · [Whitehead](/positioning/persons/w/whitehead/) · [Evolution in metaphysics](/positioning/subjects/e/evolution/metaphysics/)
+See also: [Evolution](/positioning/subjects/e/evolution/) · [Emergence: the types](/positioning/subjects/e/emergence/the-types/) · [Evolution in metaphysics](/positioning/subjects/e/evolution/metaphysics/)

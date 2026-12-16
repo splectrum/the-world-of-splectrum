@@ -40,4 +40,4 @@ Polanyi showed that knowing always exceeds what can be said — and that this is
 
 ---
 
-See also: [Merleau-Ponty](/positioning/persons/m/merleau-ponty/) · [Ostrom](/positioning/persons/o/ostrom/) · [Gadamer](/positioning/persons/g/gadamer/) · [Philosophy of science](/positioning/subjects/p/philosophy-of-science/) · [Cognition](/positioning/subjects/c/cognition/) · [Cognition in Core Philosophy](/positioning/subjects/c/cognition/philosophy/core/)
+See also: [Philosophy of science](/positioning/subjects/p/philosophy-of-science/) · [Cognition](/positioning/subjects/c/cognition/) · [Cognition in Core Philosophy](/positioning/subjects/c/cognition/philosophy/core/)

@@ -68,4 +68,4 @@ The multilevel partition — decomposing selection into within-group and between
 
 ---
 
-See also: [Sober](/positioning/persons/s/sober/) · [Darwinism](/positioning/subjects/d/darwinism/)
+See also: [Darwinism](/positioning/subjects/d/darwinism/)

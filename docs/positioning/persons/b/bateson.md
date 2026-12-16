@@ -38,4 +38,4 @@ Bateson dissolved the boundary between mind and nature by placing mind in the pa
 
 ---
 
-See also: [Autopoiesis](/positioning/subjects/a/autopoiesis/) · [Maturana](/positioning/persons/m/maturana/) · [Varela](/positioning/persons/v/varela/) · [Luhmann](/positioning/persons/l/luhmann/) · [Complex Adaptive Systems](/positioning/subjects/c/complex-adaptive-systems/)
+See also: [Autopoiesis](/positioning/subjects/a/autopoiesis/) · [Complex Adaptive Systems](/positioning/subjects/c/complex-adaptive-systems/)

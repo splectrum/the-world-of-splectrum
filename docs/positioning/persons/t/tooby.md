@@ -50,4 +50,4 @@ The massive-modularity thesis — the mind as a collection of domain-specific mo
 
 ---
 
-See also: [Pinker](/positioning/persons/p/pinker/) · [Sperber](/positioning/persons/s/sperber/) · [Darwinism](/positioning/subjects/d/darwinism/)
+See also: [Darwinism](/positioning/subjects/d/darwinism/)

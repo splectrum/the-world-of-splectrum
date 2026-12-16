@@ -45,4 +45,4 @@ Hanslick's formalism is often read as more absolute than he meant it. He did not
 
 ---
 
-See also: [Music and meaning](/positioning/subjects/m/music-and-meaning/) · [Schopenhauer](/positioning/persons/s/schopenhauer/) · [Langer](/positioning/persons/l/langer/)
+See also: [Music and meaning](/positioning/subjects/m/music-and-meaning/)

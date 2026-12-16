@@ -42,4 +42,4 @@ Barthes is hard to pin because he kept leaving his own positions behind. The ear
 
 ---
 
-See also: [Semiotics](/positioning/subjects/s/semiotics/) · [Structuralism](/positioning/subjects/s/structuralism/) · [Saussure](/positioning/persons/s/saussure/) · [Eco](/positioning/persons/e/eco/) · [Jakobson](/positioning/persons/j/jakobson/)
+See also: [Semiotics](/positioning/subjects/s/semiotics/) · [Structuralism](/positioning/subjects/s/structuralism/)

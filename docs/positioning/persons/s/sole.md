@@ -38,4 +38,4 @@ Solé's work on complex adaptive systems studies how cognition arises without ce
 
 ---
 
-See also: [Maturana](/positioning/persons/m/maturana/) · [Varela](/positioning/persons/v/varela/) · [Whitehead](/positioning/persons/w/whitehead/) · [Peirce](/positioning/persons/p/peirce/) · [Complex Adaptive Systems](/positioning/subjects/c/complex-adaptive-systems/)
+See also: [Complex Adaptive Systems](/positioning/subjects/c/complex-adaptive-systems/)

@@ -44,7 +44,3 @@ Berners-Lee's contribution is the design of a small set of simple, open standard
 - The [World Wide Web](https://en.wikipedia.org/wiki/World_Wide_Web) — HTTP, HTML, URLs (1989–91)
 - The [World Wide Web Consortium](https://www.w3.org/) (1994)
 - The [Solid](https://solidproject.org/) project
-
----
-
-See also: [Roy Fielding](/positioning/persons/f/fielding/)

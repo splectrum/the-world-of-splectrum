@@ -65,7 +65,3 @@ The indeterminacy of translation raises the question of how communication succee
 - ["Epistemology Naturalized"](https://en.wikipedia.org/wiki/Epistemology_Naturalized) (1969) — the replacement of foundational epistemology with empirical psychology
 - *The Web of Belief* (with Joseph Ullian, 1970) — the accessible statement of Quinean holism
 - *Theories and Things* (1981) — essays; reality identified within science, not in a prior philosophy
-
----
-
-See also: [Sellars](/positioning/persons/s/sellars/) · [Russell](/positioning/persons/r/russell/)

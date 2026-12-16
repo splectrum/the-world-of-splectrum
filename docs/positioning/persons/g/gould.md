@@ -82,4 +82,4 @@ Gould's programme is historical and pluralist. It insists that evolution cannot 
 
 ---
 
-See also: [Darwinism](/positioning/subjects/d/darwinism/) · [Progress and Direction](/positioning/subjects/e/evolution/progress-and-direction/) · [After the Synthesis](/positioning/subjects/d/darwinism/after-the-synthesis/) · [Dawkins](/positioning/persons/d/dawkins/) · [Mayr](/positioning/persons/m/mayr/) · [Darwin](/positioning/persons/d/darwin/)
+See also: [Darwinism](/positioning/subjects/d/darwinism/) · [Progress and Direction](/positioning/subjects/e/evolution/progress-and-direction/) · [After the Synthesis](/positioning/subjects/d/darwinism/after-the-synthesis/) · [Darwin](/positioning/persons/d/darwin/)

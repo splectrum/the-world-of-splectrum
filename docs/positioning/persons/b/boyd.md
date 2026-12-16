@@ -52,4 +52,4 @@ The cultural-group-selection claim has faced sustained criticism. [Steven Pinker
 
 ---
 
-See also: [Sperber](/positioning/persons/s/sperber/) · [Wilson (D. S.)](/positioning/persons/w/wilson-ds/) · [Darwinism](/positioning/subjects/d/darwinism/) · [Cultural Extensions](/positioning/subjects/d/darwinism/cultural-extensions/) · [Cultural Evolution](/positioning/subjects/e/evolution/cultural-evolution/)
+See also: [Darwinism](/positioning/subjects/d/darwinism/) · [Cultural Extensions](/positioning/subjects/d/darwinism/cultural-extensions/) · [Cultural Evolution](/positioning/subjects/e/evolution/cultural-evolution/)

@@ -54,4 +54,4 @@ The results are constraints and structural relations: given a network of interac
 
 ---
 
-See also: [Thermodynamics](/positioning/subjects/t/thermodynamics/) · [Wolpert](/positioning/persons/w/wolpert/) · [Landauer](/positioning/persons/l/landauer/)
+See also: [Thermodynamics](/positioning/subjects/t/thermodynamics/)

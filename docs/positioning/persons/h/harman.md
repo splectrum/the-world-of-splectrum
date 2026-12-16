@@ -44,4 +44,4 @@ The explanatory argument has drawn a standing reply that its test is loaded. Cri
 
 ---
 
-See also: [Ethics](/positioning/subjects/e/ethics/) · [Blackburn](/positioning/persons/b/blackburn/) · [Wong](/positioning/persons/w/wong/)
+See also: [Ethics](/positioning/subjects/e/ethics/)

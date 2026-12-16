@@ -39,4 +39,4 @@ Feyerabend made the case for [pluralism](/positioning/subjects/p/pluralism/) fro
 
 ---
 
-See also: [The dimensions of pluralism](/positioning/subjects/p/pluralism/the-dimensions/) · [Connolly](/positioning/persons/c/connolly/)
+See also: [The dimensions of pluralism](/positioning/subjects/p/pluralism/the-dimensions/)

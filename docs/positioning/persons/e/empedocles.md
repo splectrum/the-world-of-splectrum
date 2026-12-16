@@ -62,4 +62,4 @@ No complete works survive. The fragment collection is preserved in:
 
 ---
 
-See also: [The dimensions of pluralism](/positioning/subjects/p/pluralism/the-dimensions/) · [Progress and Direction](/positioning/subjects/e/evolution/progress-and-direction/) · [Heraclitus](/positioning/persons/h/heraclitus/)
+See also: [The dimensions of pluralism](/positioning/subjects/p/pluralism/the-dimensions/) · [Progress and Direction](/positioning/subjects/e/evolution/progress-and-direction/)

@@ -55,7 +55,3 @@ Reichenbach's earlier work addressed the problem of induction — how empirical 
 - *Philosophie der Raum-Zeit-Lehre* (*The Philosophy of Space and Time*, 1928) — the conceptual foundations of relativity
 - *Wahrscheinlichkeitslehre* (*The Theory of Probability*, 1935) — frequentist probability, the pragmatic justification of induction
 - *The Direction of Time* (University of California Press, 1956) — branch systems, the common cause principle, the temporal asymmetry of records
-
----
-
-See also: [Prigogine](/positioning/persons/p/prigogine/) · [Rovelli](/positioning/persons/r/rovelli/)

@@ -44,4 +44,4 @@ Eco's lifelong subject is the tension between openness and constraint, and he ne
 
 ---
 
-See also: [Semiotics](/positioning/subjects/s/semiotics/) · [Barthes](/positioning/persons/b/barthes/) · [Jakobson](/positioning/persons/j/jakobson/)
+See also: [Semiotics](/positioning/subjects/s/semiotics/)

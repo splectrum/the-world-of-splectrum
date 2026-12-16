@@ -42,4 +42,4 @@ The argument connects to the transmission biases: conformist bias is adaptive be
 
 ---
 
-See also: [Dawkins](/positioning/persons/d/dawkins/) · [Sperber](/positioning/persons/s/sperber/) · [Darwinism](/positioning/subjects/d/darwinism/) · [Cultural Evolution](/positioning/subjects/e/evolution/cultural-evolution/) · [Cultural Extensions](/positioning/subjects/d/darwinism/cultural-extensions/)
+See also: [Darwinism](/positioning/subjects/d/darwinism/) · [Cultural Evolution](/positioning/subjects/e/evolution/cultural-evolution/) · [Cultural Extensions](/positioning/subjects/d/darwinism/cultural-extensions/)

@@ -65,4 +65,4 @@ Shannon's theory is a theory of information quantity, not information meaning. F
 
 ---
 
-See also: [Thermodynamics](/positioning/subjects/t/thermodynamics/) · [Wiener](/positioning/persons/w/wiener/) · [Complex Adaptive Systems](/positioning/subjects/c/complex-adaptive-systems/)
+See also: [Thermodynamics](/positioning/subjects/t/thermodynamics/) · [Complex Adaptive Systems](/positioning/subjects/c/complex-adaptive-systems/)

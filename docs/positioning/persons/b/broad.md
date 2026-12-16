@@ -47,4 +47,4 @@ Broad's emergentism is a thesis about deducibility between levels; it offers no 
 
 ---
 
-See also: [The Principals of the Emergence Debate](/positioning/subjects/e/emergence/the-principals/) · [Kim](/positioning/persons/k/kim/) · [Bedau](/positioning/persons/b/bedau/) · [Anderson](/positioning/persons/a/anderson/) · [Whitehead](/positioning/persons/w/whitehead/)
+See also: [The Principals of the Emergence Debate](/positioning/subjects/e/emergence/the-principals/)

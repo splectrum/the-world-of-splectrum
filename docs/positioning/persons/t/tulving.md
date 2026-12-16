@@ -46,7 +46,3 @@ The framework is a taxonomy with a phenomenology — kinds of memory, distinguis
 - *Elements of Episodic Memory* (1983) — the systematic statement
 - "Memory and consciousness," *Canadian Psychology* (1985) — autonoetic, noetic, anoetic; remember/know
 - "Episodic memory: from mind to brain," *Annual Review of Psychology* (2002) — the late survey, mental time travel included
-
----
-
-See also: [Baars](/positioning/persons/b/baars/) · [Edelman](/positioning/persons/e/edelman/)

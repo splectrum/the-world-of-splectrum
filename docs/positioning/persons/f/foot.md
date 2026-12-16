@@ -58,7 +58,3 @@ The framework is naturalistic in a specific sense: it grounds moral evaluation i
 - Foot, P., "The Problem of Abortion and the Doctrine of the Double Effect," *Oxford Review* 5 (1967) — the trolley problem, double effect
 - *Virtues and Vices and Other Essays in Moral Philosophy* (Blackwell, 1978) — the collected essays on virtue, moral psychology, and meta-ethics
 - *Natural Goodness* (Clarendon, 2001) — the natural-teleology argument, the mature statement
-
----
-
-See also: [MacIntyre](/positioning/persons/m/macintyre/)

@@ -55,7 +55,3 @@ The invisible-hand argument assumes competitive markets with many buyers and sel
 
 - *The Theory of Moral Sentiments* (Millar, 1759; 6th ed. 1790) — sympathy, the impartial spectator, moral judgment
 - *An Inquiry into the Nature and Causes of the Wealth of Nations* (Strahan and Cadell, 1776) — the division of labour, the invisible hand, free trade
-
----
-
-See also: [Marx](/positioning/persons/m/marx/)

@@ -72,4 +72,4 @@ The global question is the other boundary Rawls drew. *The Law of Peoples* (1999
 
 ---
 
-See also: [Ethics](/positioning/subjects/e/ethics/) · [Authority, legitimacy, and justice](/positioning/subjects/p/political-philosophy/authority-legitimacy-and-justice/) · [Berlin](/positioning/persons/b/berlin/) · [Arendt](/positioning/persons/a/arendt/)
+See also: [Ethics](/positioning/subjects/e/ethics/) · [Authority, legitimacy, and justice](/positioning/subjects/p/political-philosophy/authority-legitimacy-and-justice/)

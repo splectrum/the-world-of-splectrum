@@ -42,4 +42,4 @@ Dewey moved pragmatism from the individual to the social. Inquiry, on his accoun
 
 ---
 
-See also: [Pragmatism](/positioning/subjects/p/pragmatism/) · [Rorty](/positioning/persons/r/rorty/) · [Process philosophy](/positioning/subjects/p/process-philosophy/) · [The counter-current](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/) · [Cognition](/positioning/subjects/c/cognition/) · [Cognition in Core Philosophy](/positioning/subjects/c/cognition/philosophy/core/)
+See also: [Pragmatism](/positioning/subjects/p/pragmatism/) · [Process philosophy](/positioning/subjects/p/process-philosophy/) · [The counter-current](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/) · [Cognition](/positioning/subjects/c/cognition/) · [Cognition in Core Philosophy](/positioning/subjects/c/cognition/philosophy/core/)

@@ -61,7 +61,3 @@ The aesthetic dimension as the last refuge of non-identity thinking (the formula
 - [*One-Dimensional Man*](https://en.wikipedia.org/wiki/One-Dimensional_Man) (1964) — advanced industrial society as total integration, false needs, the closing of the political universe
 - *An Essay on Liberation* (1969) — the New Left, the Great Refusal, biological and aesthetic foundations of liberation
 - [*The Aesthetic Dimension*](https://en.wikipedia.org/wiki/The_Aesthetic_Dimension) (1978) — art's autonomy as its political truth, against instrumentalisation from both left and right
-
----
-
-See also: [Arendt](/positioning/persons/a/arendt/)

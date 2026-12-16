@@ -63,4 +63,4 @@ The probability problem — what "probability" means in many-worlds, where all o
 
 ---
 
-See also: [Bell](/positioning/persons/b/bell/) · [Relational quantum mechanics](/positioning/subjects/r/relational-quantum-mechanics/)
+See also: [Relational quantum mechanics](/positioning/subjects/r/relational-quantum-mechanics/)

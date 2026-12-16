@@ -51,4 +51,4 @@ The pluralist framework has been pressed on the question of inequality. Dahl's p
 
 ---
 
-See also: [The dimensions of pluralism](/positioning/subjects/p/pluralism/the-dimensions/) · [Laski](/positioning/persons/l/laski/) · [Berlin](/positioning/persons/b/berlin/) · [Ostrom](/positioning/persons/o/ostrom/)
+See also: [The dimensions of pluralism](/positioning/subjects/p/pluralism/the-dimensions/)

@@ -67,4 +67,4 @@ The treatment of myth has drawn the sharpest criticism. Cassirer presents the th
 
 ---
 
-See also: [Symbolic forms](/positioning/subjects/s/symbolic-forms/) · [Langer](/positioning/persons/l/langer/)
+See also: [Symbolic forms](/positioning/subjects/s/symbolic-forms/)

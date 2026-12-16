@@ -75,4 +75,4 @@ The 1919 eclipse confirmation, while vindicated by recent re-analysis, raised me
 
 ---
 
-See also: [Penrose](/positioning/persons/p/penrose/) · [Stellar evolution](/positioning/subjects/e/evolution/stellar-evolution/)
+See also: [Stellar evolution](/positioning/subjects/e/evolution/stellar-evolution/)

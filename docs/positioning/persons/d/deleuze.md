@@ -72,4 +72,4 @@ The reception has been split along disciplinary lines. In continental philosophy
 
 ---
 
-See also: [Whitehead](/positioning/persons/w/whitehead/) · [Connolly](/positioning/persons/c/connolly/) · [Process philosophy](/positioning/subjects/p/process-philosophy/) · [Structuralism](/positioning/subjects/s/structuralism/) · [Philosophy of organism](/positioning/subjects/p/philosophy-of-organism/)
+See also: [Whitehead](/positioning/persons/w/whitehead/) · [Process philosophy](/positioning/subjects/p/process-philosophy/) · [Structuralism](/positioning/subjects/s/structuralism/) · [Philosophy of organism](/positioning/subjects/p/philosophy-of-organism/)

@@ -53,4 +53,4 @@ Within the cybernetics tradition, Ashby represents the formal wing — mathemati
 
 ---
 
-See also: [Maturana](/positioning/persons/m/maturana/) · [Complex Adaptive Systems](/positioning/subjects/c/complex-adaptive-systems/)
+See also: [Complex Adaptive Systems](/positioning/subjects/c/complex-adaptive-systems/)

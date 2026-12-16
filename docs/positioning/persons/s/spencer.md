@@ -59,4 +59,4 @@ Spencer treated evolution as inherently progressive and directional — heteroge
 
 ---
 
-See also: [Malthus](/positioning/persons/m/malthus/) · [Mutualism](/positioning/subjects/m/mutualism/) · [Philosophy of science](/positioning/subjects/p/philosophy-of-science/) · [Darwinism](/positioning/subjects/d/darwinism/) · [Social Darwinism](/positioning/subjects/d/darwinism/social-darwinism/)
+See also: [Mutualism](/positioning/subjects/m/mutualism/) · [Philosophy of science](/positioning/subjects/p/philosophy-of-science/) · [Darwinism](/positioning/subjects/d/darwinism/) · [Social Darwinism](/positioning/subjects/d/darwinism/social-darwinism/)

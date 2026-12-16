@@ -46,7 +46,3 @@ The relationship between the moral sense and reason is underspecified. Hutcheson
 - *An Inquiry into the Original of Our Ideas of Beauty and Virtue* (Darby, 1725) — the moral sense, the internal sense of beauty
 - *An Essay on the Nature and Conduct of the Passions and Affections, with Illustrations on the Moral Sense* (Darby and Browne, 1728) — the passions, the moral sense developed
 - *A System of Moral Philosophy* (2 vols., Millar and Longman, 1755, posthumous) — the systematic treatment
-
----
-
-See also: [Kant](/positioning/persons/k/kant/)

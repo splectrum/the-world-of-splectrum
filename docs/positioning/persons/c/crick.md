@@ -81,4 +81,4 @@ The consciousness programme identified plausible neural correlates but did not s
 
 ---
 
-See also: [Morgan](/positioning/persons/m/morgan/) · [Mendel](/positioning/persons/m/mendel/) · [Darwinism](/positioning/subjects/d/darwinism/)
+See also: [Darwinism](/positioning/subjects/d/darwinism/)

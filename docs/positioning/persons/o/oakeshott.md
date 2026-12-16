@@ -77,7 +77,3 @@ The political philosophy has been pressed from both directions. From the left: c
 - *On Human Conduct* (Clarendon, 1975) — civil and enterprise association, the mature political philosophy
 - *On History and Other Essays* (Blackwell, 1983) — historical understanding as a distinct mode
 - *Rationalism in Politics and Other Essays* (Methuen, 1962; expanded Liberty Fund, 1991) — the collected essays
-
----
-
-See also: [Gadamer](/positioning/persons/g/gadamer/) · [Wittgenstein](/positioning/persons/w/wittgenstein/)

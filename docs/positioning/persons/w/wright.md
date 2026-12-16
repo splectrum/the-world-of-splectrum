@@ -78,4 +78,4 @@ Wright's programme is populational and structural. It works at the level of gene
 
 ---
 
-See also: [Darwinism](/positioning/subjects/d/darwinism/) · [Dobzhansky](/positioning/persons/d/dobzhansky/) · [Mayr](/positioning/persons/m/mayr/) · [Kauffman](/positioning/persons/k/kauffman/)
+See also: [Darwinism](/positioning/subjects/d/darwinism/)

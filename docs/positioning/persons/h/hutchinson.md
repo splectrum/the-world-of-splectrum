@@ -74,4 +74,4 @@ Hutchinson posed the questions and provided the conceptual vocabulary — the hy
 
 ---
 
-See also: [Darwinism](/positioning/subjects/d/darwinism/) · [Wiener](/positioning/persons/w/wiener/) · [Holland](/positioning/persons/h/holland/)
+See also: [Darwinism](/positioning/subjects/d/darwinism/)

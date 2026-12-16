@@ -45,7 +45,3 @@ The "levels of indirection" observation — that abstraction layers solve proble
 
 - Wilkes, M. V., D. J. Wheeler, and S. Gill, *The Preparation of Programs for an Electronic Digital Computer* (Addison-Wesley, 1951) — the first programming textbook; the subroutine library approach
 - Wheeler, D. J., "The use of sub-routines in programmes," *Proceedings of the ACM National Meeting* (1952) — the subroutine mechanism described
-
----
-
-See also: [Von Neumann](/positioning/persons/v/von-neumann/) · [Turing](/positioning/persons/t/turing/) · [Shannon](/positioning/persons/s/shannon/)

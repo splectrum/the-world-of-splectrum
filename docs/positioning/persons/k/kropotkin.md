@@ -62,7 +62,3 @@ Kropotkin's anarchist communism described the form of a free society but left th
 - [*Memoirs of a Revolutionist*](https://en.wikipedia.org/wiki/Memoirs_of_a_Revolutionist_(Kropotkin)) (1899) — autobiography, the principal primary source
 - [*Mutual Aid: A Factor of Evolution*](https://en.wikipedia.org/wiki/Mutual_Aid:_A_Factor_of_Evolution) (1902) — cooperation as a factor in evolution
 - *Ethics: Origin and Development* (1922, posthumous, unfinished) — naturalistic ethics grounded in mutual aid
-
----
-
-See also: [Proudhon](/positioning/persons/p/proudhon/)

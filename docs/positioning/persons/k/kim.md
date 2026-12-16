@@ -49,4 +49,4 @@ The exclusion argument is stated within the layered picture it disciplines: dist
 
 ---
 
-See also: [The Principals of the Emergence Debate](/positioning/subjects/e/emergence/the-principals/) · [Putnam](/positioning/persons/p/putnam/) · [Fodor](/positioning/persons/f/fodor/) · [Broad](/positioning/persons/b/broad/) · [Bedau](/positioning/persons/b/bedau/) · [Dennett](/positioning/persons/d/dennett/) · [Anderson](/positioning/persons/a/anderson/)
+See also: [The Principals of the Emergence Debate](/positioning/subjects/e/emergence/the-principals/) · [Putnam](/positioning/persons/p/putnam/)

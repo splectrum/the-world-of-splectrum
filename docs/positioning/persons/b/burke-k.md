@@ -65,7 +65,3 @@ Burke's framework is powerful as a mode of analysis — the pentad, identificati
 - [*A Grammar of Motives*](https://en.wikipedia.org/wiki/A_Grammar_of_Motives) (1945) — the pentad, dramatism, substance
 - [*A Rhetoric of Motives*](https://en.wikipedia.org/wiki/A_Rhetoric_of_Motives) (1950) — identification and division, the rhetoric of courtship, the hierarchic motive
 - *Language as Symbolic Action* (1966) — the definition of the human being, terministic screens, essays on language
-
----
-
-See also: [Arendt](/positioning/persons/a/arendt/) · [Rorty](/positioning/persons/r/rorty/) · [Wittgenstein](/positioning/persons/w/wittgenstein/)

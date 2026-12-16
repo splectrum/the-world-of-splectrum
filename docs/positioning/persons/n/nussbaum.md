@@ -71,4 +71,4 @@ The fixed list is the source of both the approach's political force and its phil
 
 ---
 
-See also: [Political philosophy](/positioning/subjects/p/political-philosophy/) · [MacIntyre](/positioning/persons/m/macintyre/)
+See also: [Political philosophy](/positioning/subjects/p/political-philosophy/)

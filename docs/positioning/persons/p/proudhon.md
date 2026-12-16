@@ -44,7 +44,3 @@ Mutualism, as Proudhon developed it, kept close to the artisanal economy and did
 ## Legacy
 
 Proudhon's direct influence runs through Mikhail Bakunin and Peter Kropotkin into the broader anarchist tradition, through the French syndicalist movement and the Charter of Amiens (1906), and through twentieth-century federalist thought from Denis de Rougemont onward. His insistence that property is a relation rather than a thing, that political authority and economic exploitation share a single structure of command, and that the alternative is to be built by association rather than seized by revolution, became durable points of reference in libertarian socialism and in the broader anarchist current.
-
----
-
-See also: [Ostrom](/positioning/persons/o/ostrom/)

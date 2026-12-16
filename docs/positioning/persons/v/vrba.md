@@ -71,4 +71,4 @@ The exaptation concept is widely accepted as a useful terminological distinction
 
 ---
 
-See also: [Eldredge](/positioning/persons/e/eldredge/) · [Darwinism](/positioning/subjects/d/darwinism/)
+See also: [Darwinism](/positioning/subjects/d/darwinism/)

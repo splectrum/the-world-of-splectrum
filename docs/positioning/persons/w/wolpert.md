@@ -67,4 +67,4 @@ The No Free Lunch theorems establish that an algorithm's success depends on a ma
 
 ---
 
-See also: [Thermodynamics](/positioning/subjects/t/thermodynamics/) · [Ito](/positioning/persons/i/ito/) · [Shannon](/positioning/persons/s/shannon/) · [Landauer](/positioning/persons/l/landauer/)
+See also: [Thermodynamics](/positioning/subjects/t/thermodynamics/)

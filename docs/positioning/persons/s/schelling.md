@@ -50,7 +50,3 @@ Schelling's early career was in strategic studies — nuclear deterrence, arms c
 - *The Strategy of Conflict* (Harvard University Press, 1960) — focal points, credible commitment, the reframing of game theory.
 - *Arms and Influence* (Yale University Press, 1966) — coercion, deterrence, the power to hurt.
 - *Micromotives and Macrobehavior* (W.W. Norton, 1978) — the segregation model, the gap between individual motives and aggregate outcomes.
-
----
-
-See also: [Holland](/positioning/persons/h/holland/)

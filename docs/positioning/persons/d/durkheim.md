@@ -49,4 +49,4 @@ The programme explains the social by the social, and the constraint face of soci
 
 ---
 
-See also: [Berger](/positioning/persons/b/berger/) · [Luckmann](/positioning/persons/l/luckmann/) · [Social construction of reality](/positioning/subjects/s/social-construction-of-reality/) · [Emergence Under Other Names](/positioning/subjects/e/emergence/under-other-names/) · [Schelling](/positioning/persons/s/schelling/) · [Hayek](/positioning/persons/h/hayek/)
+See also: [Social construction of reality](/positioning/subjects/s/social-construction-of-reality/) · [Emergence Under Other Names](/positioning/subjects/e/emergence/under-other-names/)

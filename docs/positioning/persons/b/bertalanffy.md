@@ -50,7 +50,3 @@ The cross-disciplinary ambition passed to the Santa Fe Institute and CAS researc
 - *Modern Theories of Development: An Introduction to Theoretical Biology* (Oxford University Press, 1933; German original 1928) — the organismic programme.
 - "The Theory of Open Systems in Physics and Biology" (*Science*, 1950) — open systems, steady state, equifinality.
 - *General System Theory: Foundations, Development, Applications* (George Braziller, 1968) — the synthesis.
-
----
-
-See also: [Maturana](/positioning/persons/m/maturana/)

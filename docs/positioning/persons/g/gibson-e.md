@@ -47,7 +47,3 @@ The boundary internal to her own programme surfaced in the reading research, and
 - *The Psychology of Reading* (1975, with Harry Levin) — perceptual learning taken to a cultural skill
 - *An Odyssey in Learning and Perception* (1991) — the retrospective
 - *An Ecological Approach to Perceptual Learning and Development* (2000, with Anne D. Pick) — the culminating statement of the programme
-
----
-
-See also: [Piaget](/positioning/persons/p/piaget/)

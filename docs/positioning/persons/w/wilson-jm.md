@@ -49,4 +49,4 @@ The framework classifies; it does not adjudicate instances. Whether anything act
 
 ---
 
-See also: [The Principals of the Emergence Debate](/positioning/subjects/e/emergence/the-principals/) · [Chalmers](/positioning/persons/c/chalmers/) · [Broad](/positioning/persons/b/broad/)
+See also: [The Principals of the Emergence Debate](/positioning/subjects/e/emergence/the-principals/)

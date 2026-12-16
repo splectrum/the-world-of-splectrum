@@ -44,4 +44,4 @@ A second boundary is the naturalism. Grounding moral judgement in the aptness of
 
 ---
 
-See also: [Ethics](/positioning/subjects/e/ethics/) · [Brandom](/positioning/persons/b/brandom/)
+See also: [Ethics](/positioning/subjects/e/ethics/)

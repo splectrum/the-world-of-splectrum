@@ -58,7 +58,3 @@ Wheeler's role as a supervisor and question-poser was his most consequential con
 - DeWitt, B. S., "Quantum Theory of Gravity. I. The Canonical Theory," *Physical Review* 160 (1967) — the Wheeler-DeWitt equation (DeWitt's formulation of Wheeler's programme)
 - Misner, C. W., Thorne, K. S., & Wheeler, J. A., *Gravitation* (Freeman, 1973) — the textbook
 - Wheeler, J. A., "Information, Physics, Quantum: The Search for Links," in *Proceedings of the 3rd International Symposium on Foundations of Quantum Mechanics* (1989) — "it from bit"
-
----
-
-See also: [Bell](/positioning/persons/b/bell/)

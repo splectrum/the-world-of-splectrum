@@ -70,7 +70,3 @@ He frames shared intentionality as a *hypothesis* about the human difference, an
 - *A Natural History of Human Morality* (2016) — the two-step account of moral psychology
 - *Becoming Human: A Theory of Ontogeny* (2019) — the developmental synthesis
 - *The Evolution of Agency* (2022) — agency and behavioural organisation across the animal kingdom
-
----
-
-See also: [Piaget](/positioning/persons/p/piaget/)

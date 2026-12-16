@@ -55,4 +55,4 @@ The concept has nonetheless become part of the standard vocabulary in statistica
 
 ---
 
-See also: [Kauffman](/positioning/persons/k/kauffman/) · [Complex Adaptive Systems](/positioning/subjects/c/complex-adaptive-systems/) · [Emergence](/positioning/subjects/e/emergence/) · [Emergence Under Other Names](/positioning/subjects/e/emergence/under-other-names/) · [Phase Transitions](/positioning/subjects/p/phase-transitions/)
+See also: [Complex Adaptive Systems](/positioning/subjects/c/complex-adaptive-systems/) · [Emergence](/positioning/subjects/e/emergence/) · [Emergence Under Other Names](/positioning/subjects/e/emergence/under-other-names/) · [Phase Transitions](/positioning/subjects/p/phase-transitions/)

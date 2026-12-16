@@ -41,7 +41,3 @@ Luhmann describes modern plurality with unmatched structural precision: many aut
 - *Die Gesellschaft der Gesellschaft* (1997; English *Theory of Society*, 2 vols, 2012/13) — the full theory of modern society
 - *Ecological Communication* (1986; English 1989) — how society processes ecological risk through its functional subsystems
 - *Law as a Social System* (1993; English 2004) — the legal system as autopoietic
-
----
-
-See also: [Bateson](/positioning/persons/b/bateson/) · [Habermas](/positioning/persons/h/habermas/)

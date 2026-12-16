@@ -29,8 +29,8 @@ Whitehead (pilot, 2026-11-25), Heidegger, Wittgenstein, Rorty (2026-11-27/28), S
 
 | # | Person | Inbound | lastmod | Known flags |
 |---|---|---|---|---|
-| 3 | [Georg Wilhelm Friedrich Hegel (1770–1831)](/positioning/persons/h/hegel/) | 7 | 2026-10-24 | site review B: contradiction to resolve: origin against completion of German idealism; German idealism l.20 and Kant now quote "still only a product of thought" (*Encyclopaedia Logic* § 44, tr. Wallace), which his page does not carry (Kant round) |
-| 4 | [René Descartes (1596–1650)](/positioning/persons/d/descartes/) | 6 | 2026-10-27 |  |
+| 3 | [Georg Wilhelm Friedrich Hegel (1770–1831)](/positioning/persons/h/hegel/) | 7 | 2026-10-24 | site review B: contradiction to resolve: origin against completion of German idealism; German idealism l.20 and Kant now quote "still only a product of thought" (*Encyclopaedia Logic* § 44, tr. Wallace), which his page does not carry (Kant round); gap, not named on the page: Fichte: immediate predecessor; subject of the *Difference* essay (See also review, unresearched) |
+| 4 | [René Descartes (1596–1650)](/positioning/persons/d/descartes/) | 6 | 2026-10-27 | gap, not named on the page: Spinoza: expounded him, then replaced his dualism with one substance (See also review, unresearched) |
 | 5 | [John Dewey (1859–1952)](/positioning/persons/d/dewey/) | 6 | 2026-10-19 |  |
 | 6 | [Bertrand Russell (1872–1970)](/positioning/persons/r/russell/) | 6 | 2026-10-27 | line 22 "inherited"; line 38 "rejected this entirely" and Rorty "took the rejection further": Rorty's own *Mirror* p. 8 sentence is the candidate (Rorty round); silent on James: the truth controversy, *The Analysis of Mind* (James round); silent on *The Philosophy of Bergson* (1912) (Bergson round) |
 | 7 | [Hilary Putnam (1926–2016)](/positioning/persons/p/putnam/) | 5 | 2026-10-19 | "the commonsense realism of James" leans on James with no anchor on his page (James round) |
@@ -47,22 +47,22 @@ Whitehead (pilot, 2026-11-25), Heidegger, Wittgenstein, Rorty (2026-11-27/28), S
 | 18 | [Jacques Derrida (1930–2004)](/positioning/persons/d/derrida/) | 3 | 2026-10-19 | Rorty readings without a source (Rorty round) |
 | 19 | [Ezequiel Di Paolo (b. 1970)](/positioning/persons/d/di-paolo/) | 3 | 2026-07-03 | site review B: SPLectrum wording residue |
 | 20 | [Nelson Goodman (1906–1998)](/positioning/persons/g/goodman/) | 3 | 2026-05-15 |  |
-| 21 | [Jürgen Habermas (1929–2025)](/positioning/persons/h/habermas/) | 3 | 2026-11-21 | page-voice grading on line 12 (Rorty round) |
+| 21 | [Jürgen Habermas (1929–2025)](/positioning/persons/h/habermas/) | 3 | 2026-11-21 | page-voice grading on line 12 (Rorty round); gap, not named on the page: Luhmann: opponent in the 1971 debate on systems theory (See also review, unresearched) |
 | 22 | [Stephen Hawking (1942–2018)](/positioning/persons/h/hawking/) | 3 | 2026-10-18 |  |
-| 23 | [Gottfried Wilhelm Leibniz (1646–1716)](/positioning/persons/l/leibniz/) | 3 | 2026-10-24 | lists Rovelli in See also with no body support (Rovelli round); site review B: lead to be selected by SPLectrum's use |
+| 23 | [Gottfried Wilhelm Leibniz (1646–1716)](/positioning/persons/l/leibniz/) | 3 | 2026-10-24 | lists Rovelli in See also with no body support (Rovelli round); site review B: lead to be selected by SPLectrum's use; gap, not named on the page: Spinoza: met him in 1676; monads and contingency answer the one substance (See also review, unresearched) |
 | 24 | [Pamela Lyon](/positioning/persons/l/lyon/) | 3 | 2026-08-22 |  |
 | 25 | [James Clerk Maxwell (1831–1879)](/positioning/persons/m/maxwell/) | 3 | 2026-05-27 | site review B: contradiction to resolve: against the thermodynamics subject (with Landauer, Bennett) |
 | 26 | [Thomas Nagel (1937–)](/positioning/persons/n/nagel/) | 3 | 2026-11-27 | Rorty readings without a source (Rorty round); site review B: index keywords |
 | 27 | [Isaac Newton (1642–1727)](/positioning/persons/n/newton/) | 3 | 2026-10-27 | site review B: unnecessary detail (first targets) |
-| 28 | [Jean Piaget (1896–1980)](/positioning/persons/p/piaget/) | 3 | 2026-07-03 |  |
-| 29 | [Claude Shannon (1916–2001)](/positioning/persons/s/shannon/) | 3 | 2026-05-28 | site review B: unnecessary detail (first targets) |
+| 28 | [Jean Piaget (1896–1980)](/positioning/persons/p/piaget/) | 3 | 2026-07-03 | gap, not named on the page: Von Glasersfeld: carried his constructivism on as radical constructivism (See also review, unresearched) |
+| 29 | [Claude Shannon (1916–2001)](/positioning/persons/s/shannon/) | 3 | 2026-05-28 | site review B: unnecessary detail (first targets); gap, not named on the page: Wiener: parallel statistical account of information at the same time (See also review, unresearched) |
 | 30 | [Michael Tomasello (1950–)](/positioning/persons/t/tomasello/) | 3 | 2026-07-03 | site review B: unnecessary detail (first targets) |
 | 31 | [Lev Vygotsky (1896–1934)](/positioning/persons/v/vygotsky/) | 3 | 2026-06-28 | site review B: unnecessary detail (first targets) |
 | 32 | [Thomas Aquinas (1225–1274)](/positioning/persons/a/aquinas/) | 2 | 2026-10-27 |  |
 | 33 | [Mikhail Bakhtin (1895–1975)](/positioning/persons/b/bakhtin/) | 2 | 2026-06-13 |  |
 | 34 | [Isaiah Berlin (1909–1997)](/positioning/persons/b/berlin/) | 2 | 2026-05-26 |  |
 | 35 | [C. D. Broad (1887–1971)](/positioning/persons/b/broad/) | 2 | 2026-09-09 |  |
-| 36 | [Ernst Cassirer (1874–1945)](/positioning/persons/c/cassirer/) | 2 | 2026-05-27 | site review B: contradiction to resolve: internal contradiction |
+| 36 | [Ernst Cassirer (1874–1945)](/positioning/persons/c/cassirer/) | 2 | 2026-05-27 | site review B: contradiction to resolve: internal contradiction; gap, not named on the page: Langer: carried symbolic forms into art and feeling (See also review, unresearched) |
 | 37 | [R. G. Collingwood (1889–1943)](/positioning/persons/c/collingwood/) | 2 | 2026-10-27 | site review B: contradiction to resolve: internal contradiction; site review A10: report only what he held; the page-voice argument for the subordination thesis goes |
 | 38 | [William E. Connolly (1938–)](/positioning/persons/c/connolly/) | 2 | 2026-05-15 | site review B: SPLectrum wording residue |
 | 39 | [Daniel Dennett (1942–2024)](/positioning/persons/d/dennett/) | 2 | 2026-10-12 |  |
@@ -75,29 +75,29 @@ Whitehead (pilot, 2026-11-25), Heidegger, Wittgenstein, Rorty (2026-11-27/28), S
 | 46 | [Sosuke Ito](/positioning/persons/i/ito/) | 2 | 2026-09-25 |  |
 | 47 | [Artemy Kolchinsky](/positioning/persons/k/kolchinsky/) | 2 | 2026-09-15 |  |
 | 48 | [Thomas Kuhn (1922–1996)](/positioning/persons/k/kuhn/) | 2 | 2026-09-09 |  |
-| 49 | [Michael Levin (b. 1969)](/positioning/persons/l/levin/) | 2 | 2026-08-22 |  |
-| 50 | [Emmanuel Levinas (1906–1995)](/positioning/persons/l/levinas/) | 2 | 2026-11-20 |  |
+| 49 | [Michael Levin (b. 1969)](/positioning/persons/l/levin/) | 2 | 2026-08-22 | gap, not named on the page: Lyon: coined "basal cognition"; lead editor of the 2021 issues he co-edited (See also review, unresearched) |
+| 50 | [Emmanuel Levinas (1906–1995)](/positioning/persons/l/levinas/) | 2 | 2026-11-20 | gap, not named on the page: Buber: I–Thou, the model he took up and criticised (See also review, unresearched) |
 | 51 | [John Locke (1632–1704)](/positioning/persons/l/locke/) | 2 | 2026-10-27 |  |
-| 52 | [Niklas Luhmann (1927–1998)](/positioning/persons/l/luhmann/) | 2 | 2026-05-15 |  |
-| 53 | [Humberto Maturana (1928–2021)](/positioning/persons/m/maturana/) | 2 | 2026-05-15 |  |
+| 52 | [Niklas Luhmann (1927–1998)](/positioning/persons/l/luhmann/) | 2 | 2026-05-15 | gap, not named on the page: Habermas: opponent in the 1971 debate on systems theory (See also review, unresearched) |
+| 53 | [Humberto Maturana (1928–2021)](/positioning/persons/m/maturana/) | 2 | 2026-05-15 | gap, not named on the page: Luhmann: carried autopoiesis into sociology, against Maturana's objection (See also review, unresearched) |
 | 54 | [Friedrich Nietzsche (1844–1900)](/positioning/persons/n/nietzsche/) | 2 | 2026-10-18 | line 76 "the end of philosophy as mirror of nature" (Rorty rejected the label, *Mirror* p. 394) (Rorty round); site review B: lead to be selected by SPLectrum's use; check at source whether the "inverted Platonism" notebook line (1870–71) reads "the purer, the more beautiful, the better it is": "purer" is missing here, on Plato l.28 and the counter-current l.50 (link sweep review, from memory) |
 | 55 | [Karl Popper (1902–1994)](/positioning/persons/p/popper/) | 2 | 2026-09-29 | silent on Bergson's coinage of open and closed (Popper's own Note to the Introduction credits him) (Bergson round) |
 | 56 | [Ilya Prigogine (1917–2003)](/positioning/persons/p/prigogine/) | 2 | 2026-09-14 | "Stengers brought philosophical depth and historical awareness" is page voice; Key works lack *Entre le temps et l'éternité* (1988) and *The End of Certainty* "in collaboration with Stengers" (Stengers round); silent on *Creative Evolution* ("I still remember the spell", Nobel autobiography) (Bergson round); site review B: unnecessary detail (first targets) |
-| 57 | [Willard Van Orman Quine (1908–2000)](/positioning/persons/q/quine/) | 2 | 2026-10-19 | Rorty readings without a source (Rorty round) |
+| 57 | [Willard Van Orman Quine (1908–2000)](/positioning/persons/q/quine/) | 2 | 2026-10-19 | Rorty readings without a source (Rorty round); gap, not named on the page: Russell: source of his logic and the theory of descriptions (See also review, unresearched) |
 | 58 | [John Rawls (1921–2002)](/positioning/persons/r/rawls/) | 2 | 2026-10-19 |  |
 | 59 | [Charles Renouvier (1815–1903)](/positioning/persons/r/renouvier/) | 2 | 2026-07-27 | "the second of the *Essais*" (James finished "the first part of Renouvier's second 'Essais'", diary, 30 April 1870) (James round); site review B: lead to be selected by SPLectrum's use |
 | 60 | [Gilbert Ryle (1900–1976)](/positioning/persons/r/ryle/) | 2 | 2026-07-03 |  |
-| 61 | [Erwin Schrödinger (1887–1961)](/positioning/persons/s/schrodinger/) | 2 | 2026-10-27 |  |
+| 61 | [Erwin Schrödinger (1887–1961)](/positioning/persons/s/schrodinger/) | 2 | 2026-10-27 | gap, not named on the page: Boltzmann: formative influence through Hasenöhrl; statistical basis of *What Is Life?* (See also review, unresearched) |
 | 62 | [Lee Smolin (1955–)](/positioning/persons/s/smolin/) | 2 | 2026-10-27 | "The disagreement is instructive" was page voice (cut in the Rovelli round; check in Smolin's) |
 | 63 | [Edith Stein (1891–1942)](/positioning/persons/s/stein/) | 2 | 2026-11-21 |  |
 | 64 | [Bas van Fraassen (1941–)](/positioning/persons/v/van-fraassen/) | 2 | 2026-09-07 |  |
 | 65 | [Francisco Varela (1946–2001)](/positioning/persons/v/varela/) | 2 | 2026-05-15 |  |
-| 66 | [Jakob von Uexküll (1864–1944)](/positioning/persons/v/von-uexkull/) | 2 | 2026-06-24 |  |
-| 67 | [David Wolpert](/positioning/persons/w/wolpert/) | 2 | 2026-09-15 |  |
+| 66 | [Jakob von Uexküll (1864–1944)](/positioning/persons/v/von-uexkull/) | 2 | 2026-06-24 | gap, not named on the page: Sebeok: revived *Umwelt* as the foundation of biosemiotics (See also review, unresearched) |
+| 67 | [David Wolpert](/positioning/persons/w/wolpert/) | 2 | 2026-09-15 | gap, not named on the page: Landauer: the erasure bound his programme starts beyond, described unnamed (See also review, unresearched) |
 | 68 | [Dan Zahavi (1967–)](/positioning/persons/z/zahavi/) | 2 | 2026-11-21 | could note that he wrote the SEP's Husserl entry (2025); optional, Jules's call (Husserl round) |
 | 69 | [Zhuangzi (c. 369–286 BCE)](/positioning/persons/z/zhuangzi/) | 2 | 2026-08-22 | site review B: lead to be selected by SPLectrum's use |
 | 70 | [David Albert (1954–)](/positioning/persons/a/albert/) | 1 | 2026-05-26 |  |
-| 71 | [Samuel Alexander (1859–1938)](/positioning/persons/a/alexander-s/) | 1 | 2026-09-30 |  |
+| 71 | [Samuel Alexander (1859–1938)](/positioning/persons/a/alexander-s/) | 1 | 2026-09-30 | gap, not named on the page: Whitehead: acknowledged a debt to *Space, Time and Deity* (low priority) (See also review, unresearched) |
 | 72 | [Philip Anderson (1923–2020)](/positioning/persons/a/anderson/) | 1 | 2026-05-27 | site review B: contradiction to resolve: internal contradiction |
 | 73 | [Hannah Arendt (1906–1975)](/positioning/persons/a/arendt/) | 1 | 2026-05-26 | site review B: SPLectrum wording residue: "shared reality" |
 | 74 | [Bernard Baars (b. 1946)](/positioning/persons/b/baars/) | 1 | 2026-08-20 |  |
@@ -114,16 +114,16 @@ Whitehead (pilot, 2026-11-25), Heidegger, Wittgenstein, Rorty (2026-11-27/28), S
 | 85 | [Candrakīrti (c. 600–c. 650 CE)](/positioning/persons/c/candrakirti/) | 1 | 2026-08-20 |  |
 | 86 | [Sean Carroll (1966–)](/positioning/persons/c/carroll/) | 1 | 2026-05-27 |  |
 | 87 | [Cornelius Castoriadis (1922–1997)](/positioning/persons/c/castoriadis/) | 1 | 2026-06-13 |  |
-| 88 | [David Chalmers (1966–)](/positioning/persons/c/chalmers/) | 1 | 2026-09-09 |  |
+| 88 | [David Chalmers (1966–)](/positioning/persons/c/chalmers/) | 1 | 2026-09-09 | gap, not named on the page: Nagel: "what it is like", used on the page without his name (See also review, unresearched) |
 | 89 | [Noam Chomsky (1928–)](/positioning/persons/c/chomsky/) | 1 | 2026-07-17 |  |
-| 90 | [Benedetto Croce (1866–1952)](/positioning/persons/c/croce/) | 1 | 2026-06-11 | site review A10: report only what he held; the page-voice argument for the subordination thesis goes |
+| 90 | [Benedetto Croce (1866–1952)](/positioning/persons/c/croce/) | 1 | 2026-06-11 | site review A10: report only what he held; the page-voice argument for the subordination thesis goes; gap, not named on the page: Hegel: main interlocutor; *What Is Living and What Is Dead* (See also review, unresearched) |
 | 91 | [Lee Cronin (1973–)](/positioning/persons/c/cronin/) | 1 | 2026-05-26 |  |
 | 92 | [Louis de Broglie (1892–1987)](/positioning/persons/d/de-broglie/) | 1 | 2026-05-28 |  |
 | 93 | [Émile Durkheim (1858–1917)](/positioning/persons/d/durkheim/) | 1 | 2026-09-09 |  |
 | 94 | [Arthur Eddington (1882–1944)](/positioning/persons/e/eddington/) | 1 | 2026-05-27 |  |
 | 95 | [Gerald Edelman (1929–2014)](/positioning/persons/e/edelman/) | 1 | 2026-10-12 |  |
 | 96 | [Hugh Everett III (1930–1982)](/positioning/persons/e/everett/) | 1 | 2026-05-28 |  |
-| 97 | [Johann Gottlieb Fichte (1762–1814)](/positioning/persons/f/fichte/) | 1 | 2026-05-15 | site review B: SPLectrum wording residue |
+| 97 | [Johann Gottlieb Fichte (1762–1814)](/positioning/persons/f/fichte/) | 1 | 2026-05-15 | site review B: SPLectrum wording residue; gap, not named on the page: Spinoza: the consistent "dogmatism" his idealism is set against (See also review, unresearched) |
 | 98 | [Jerry Fodor (1935–2017)](/positioning/persons/f/fodor/) | 1 | 2026-05-28 |  |
 | 99 | [Gottlob Frege (1848–1925)](/positioning/persons/f/frege/) | 1 | 2026-05-15 |  |
 | 100 | [Allan Gibbard (1942–)](/positioning/persons/g/gibbard/) | 1 | 2026-07-03 |  |
@@ -146,13 +146,13 @@ Whitehead (pilot, 2026-11-25), Heidegger, Wittgenstein, Rorty (2026-11-27/28), S
 | 117 | [Roger Penrose (1931–)](/positioning/persons/p/penrose/) | 1 | 2026-05-26 | site review B: lead to be selected by SPLectrum's use; site review B: filed under r/ in the index |
 | 118 | [Max Planck (1858–1947)](/positioning/persons/p/planck/) | 1 | 2026-05-27 |  |
 | 119 | [Hans Reichenbach (1891–1953)](/positioning/persons/r/reichenbach/) | 1 | 2026-05-26 | site review B: lead to be selected by SPLectrum's use |
-| 120 | [Paul Ricoeur (1913–2005)](/positioning/persons/r/ricoeur/) | 1 | 2026-06-13 |  |
+| 120 | [Paul Ricoeur (1913–2005)](/positioning/persons/r/ricoeur/) | 1 | 2026-06-13 | gap, not named on the page: Gadamer: hermeneutic counterpart; Ricoeur mediated the Gadamer–Habermas debate (See also review, unresearched) |
 | 121 | [Michael Sandel (1953–)](/positioning/persons/s/sandel/) | 1 | 2026-06-13 |  |
 | 122 | [Thomas A. Sebeok (1920–2001)](/positioning/persons/s/sebeok/) | 1 | 2026-06-24 |  |
 | 123 | [B.F. Skinner (1904–1990)](/positioning/persons/s/skinner/) | 1 | 2026-06-28 | site review B: unnecessary detail (first targets) |
 | 124 | [Herbert Spencer (1820–1903)](/positioning/persons/s/spencer/) | 1 | 2026-09-28 |  |
 | 125 | [Baruch Spinoza (1632–1677)](/positioning/persons/s/spinoza/) | 1 | 2026-05-15 | page-voice verdict "Bergson's creative evolution restored genuine novelty" (Bergson round); site review B: lead to be selected by SPLectrum's use |
-| 126 | [Charles Taylor (1931–)](/positioning/persons/t/taylor/) | 1 | 2026-06-13 |  |
+| 126 | [Charles Taylor (1931–)](/positioning/persons/t/taylor/) | 1 | 2026-06-13 | gap, not named on the page: Gadamer: fusion of horizons, used in "The Politics of Recognition" (See also review, unresearched) |
 | 127 | [John B. Watson (1878–1958)](/positioning/persons/w/watson/) | 1 | 2026-06-28 | site review B: unnecessary detail (first targets) |
 | 128 | [Bernard Williams (1929–2003)](/positioning/persons/w/williams-b/) | 1 | 2026-07-03 |  |
 | 129 | [David B. Wong (1949–)](/positioning/persons/w/wong/) | 1 | 2026-10-12 |  |
@@ -170,13 +170,13 @@ Linked only from other person or subject pages. Last in the cycle, or raised und
 | [Robert Axelrod (1943–)](/positioning/persons/a/axelrod/) | 2026-05-28 |  |
 | [Per Bak (1948–2002)](/positioning/persons/b/bak/) | 2026-05-25 |  |
 | [Albert-László Barabási (1967–)](/positioning/persons/b/barabasi/) | 2026-05-25 |  |
-| [Roland Barthes (1915–1980)](/positioning/persons/b/barthes/) | 2026-06-26 |  |
+| [Roland Barthes (1915–1980)](/positioning/persons/b/barthes/) | 2026-06-26 | gap, not named on the page: Saussure: source of his semiology, which he extended to culture (See also review, unresearched) |
 | [Frederic Bartlett (1886–1969)](/positioning/persons/b/bartlett/) | 2026-08-24 | site review A9: unlinked; hook: remembering as reconstruction (retention, historicity), to be linked from the subject or ring that uses it |
 | [William Bateson (1861–1926)](/positioning/persons/b/bateson-w/) | 2026-05-28 |  |
 | [Alexander Gottlieb Baumgarten (1714–1762)](/positioning/persons/b/baumgarten/) | 2026-06-13 | site review A10: report only what he held; the page-voice argument for the subordination thesis goes |
-| [Simone de Beauvoir (1908–1986)](/positioning/persons/b/beauvoir/) | 2026-06-22 | silent on *Les Temps modernes* and her 1955 rebuttal (Merleau-Ponty round); site review A9: unlinked; hook: the Other, situated freedom (subjectivity), to be linked from the subject or ring that uses it |
+| [Simone de Beauvoir (1908–1986)](/positioning/persons/b/beauvoir/) | 2026-06-22 | silent on *Les Temps modernes* and her 1955 rebuttal (Merleau-Ponty round); site review A9: unlinked; hook: the Other, situated freedom (subjectivity), to be linked from the subject or ring that uses it; gap, not named on the page: Merleau-Ponty: co-founder with her of *Les Temps modernes* (unmentioned); her 1955 polemic against him (See also review, unresearched) |
 | [Peter L. Berger (1929–2017)](/positioning/persons/b/berger/) | 2026-07-19 |  |
-| [Tim Berners-Lee (1955–)](/positioning/persons/b/berners-lee/) | 2026-05-29 |  |
+| [Tim Berners-Lee (1955–)](/positioning/persons/b/berners-lee/) | 2026-05-29 | gap, not named on the page: Fielding: co-author of the HTTP/1.0 and URI specifications (low priority) (See also review, unresearched) |
 | [Ludwig von Bertalanffy (1901–1972)](/positioning/persons/b/bertalanffy/) | 2026-05-25 |  |
 | [Franz Boas (1858–1942)](/positioning/persons/b/boas/) | 2026-09-30 |  |
 | [Robert Boyd (1948–)](/positioning/persons/b/boyd/) | 2026-05-28 |  |
@@ -207,7 +207,7 @@ Linked only from other person or subject pages. Last in the cycle, or raised und
 | [Niles Eldredge (1943–)](/positioning/persons/e/eldredge/) | 2026-05-26 |  |
 | [Empedocles (c. 494–c. 434 BCE)](/positioning/persons/e/empedocles/) | 2026-10-05 | site review B: contradiction to resolve: contradiction with Democritus |
 | [Michael Faraday (1791–1867)](/positioning/persons/f/faraday/) | 2026-05-28 | site review A9: unlinked; hook: the field, to be linked from the subject or ring that uses it |
-| [Roy Fielding (1965–)](/positioning/persons/f/fielding/) | 2026-05-29 |  |
+| [Roy Fielding (1965–)](/positioning/persons/f/fielding/) | 2026-05-29 | gap, not named on the page: Berners-Lee: the Web whose architecture REST describes; joint specifications (See also review, unresearched) |
 | [R. A. Fisher (1890–1962)](/positioning/persons/f/fisher/) | 2026-05-26 |  |
 | [Philippa Foot (1920–2010)](/positioning/persons/f/foot/) | 2026-07-03 |  |
 | [Sigmund Freud (1856–1939)](/positioning/persons/f/freud/) | 2026-06-28 |  |
@@ -217,16 +217,16 @@ Linked only from other person or subject pages. Last in the cycle, or raised und
 | [Murray Gell-Mann (1929–2019)](/positioning/persons/g/gell-mann/) | 2026-05-25 |  |
 | [Michael Ghiselin (1939–2024)](/positioning/persons/g/ghiselin/) | 2026-05-28 | site review A9: unlinked; hook: species as individuals, to be linked from the subject or ring that uses it |
 | [Eleanor J. Gibson (1910–2002)](/positioning/persons/g/gibson-e/) | 2026-08-24 |  |
-| [James J. Gibson (1904–1979)](/positioning/persons/g/gibson-j/) | 2026-08-24 | links Merleau-Ponty only from See also (Merleau-Ponty round) |
+| [James J. Gibson (1904–1979)](/positioning/persons/g/gibson-j/) | 2026-08-24 | links Merleau-Ponty only from See also (Merleau-Ponty round); gap, not named on the page: Eleanor Gibson: wife and collaborator; perceptual learning (See also review, unresearched) |
 | [Peter Godfrey-Smith (1965–)](/positioning/persons/g/godfrey-smith/) | 2026-09-29 |  |
 | [Johann Wolfgang von Goethe (1749–1832)](/positioning/persons/g/goethe/) | 2026-10-27 |  |
-| [Stephen Jay Gould (1941–2002)](/positioning/persons/g/gould/) | 2026-05-26 |  |
+| [Stephen Jay Gould (1941–2002)](/positioning/persons/g/gould/) | 2026-05-26 | gap, not named on the page: Dawkins: opponent on gene selection and adaptation; Mayr: allopatric speciation, the mechanism of punctuated equilibrium, described unnamed (See also review, unresearched) |
 | [Alexander Grothendieck (1928–2014)](/positioning/persons/g/grothendieck/) | 2026-05-28 |  |
 | [J. B. S. Haldane (1892–1964)](/positioning/persons/h/haldane/) | 2026-05-26 |  |
-| [W. D. Hamilton (1936–2000)](/positioning/persons/h/hamilton/) | 2026-05-26 |  |
+| [W. D. Hamilton (1936–2000)](/positioning/persons/h/hamilton/) | 2026-05-26 | gap, not named on the page: Maynard Smith: named "kin selection"; the 1964 priority friction (See also review, unresearched) |
 | [Eduard Hanslick (1825–1904)](/positioning/persons/h/hanslick/) | 2026-06-24 |  |
 | [Friedrich Hayek (1899–1992)](/positioning/persons/h/hayek/) | 2026-05-27 |  |
-| [Robert Hazen (1948–)](/positioning/persons/h/hazen/) | 2026-05-28 |  |
+| [Robert Hazen (1948–)](/positioning/persons/h/hazen/) | 2026-05-28 | gap, not named on the page: Cronin and Walker: authors of assembly theory, named only as "the assembly theory team" (See also review, unresearched) |
 | [Joseph Henrich](/positioning/persons/h/henrich/) | 2026-05-28 |  |
 | [Michel Henry (1922–2002)](/positioning/persons/h/henry/) | 2026-11-21 |  |
 | [Heraclitus (c. 535–c. 475 BCE)](/positioning/persons/h/heraclitus/) | 2026-10-19 |  |
@@ -244,11 +244,11 @@ Linked only from other person or subject pages. Last in the cycle, or raised und
 | [Carl Gustav Jung (1875–1961)](/positioning/persons/j/jung/) | 2026-06-28 |  |
 | [Stuart Kauffman (1939–)](/positioning/persons/k/kauffman/) | 2026-05-28 |  |
 | [Søren Kierkegaard (1813–1855)](/positioning/persons/k/kierkegaard/) | 2026-11-20 | site review B: contradiction to resolve: body against closer |
-| [Jaegwon Kim (1934–2019)](/positioning/persons/k/kim/) | 2026-09-09 |  |
+| [Jaegwon Kim (1934–2019)](/positioning/persons/k/kim/) | 2026-09-09 | gap, not named on the page: Fodor: the autonomy of the special sciences his reduction argument attacks (See also review, unresearched) |
 | [Motoo Kimura (1924–1994)](/positioning/persons/k/kimura/) | 2026-05-26 |  |
 | [Martin Kleppmann](/positioning/persons/k/kleppmann/) | 2026-05-29 |  |
 | [Jay Kreps](/positioning/persons/k/kreps/) | 2026-05-29 |  |
-| [Peter Kropotkin (1842–1921)](/positioning/persons/k/kropotkin/) | 2026-05-15 |  |
+| [Peter Kropotkin (1842–1921)](/positioning/persons/k/kropotkin/) | 2026-05-15 | gap, not named on the page: Proudhon: anarchist predecessor; his communism is set against mutualism's exchange and wages (See also review, unresearched) |
 | [Jean-Baptiste Lamarck (1744–1829)](/positioning/persons/l/lamarck/) | 2026-10-12 |  |
 | [Harold Laski (1893–1950)](/positioning/persons/l/laski/) | 2026-05-27 |  |
 | [F. William Lawvere (1937–2023)](/positioning/persons/l/lawvere/) | 2026-05-28 |  |
@@ -271,12 +271,12 @@ Linked only from other person or subject pages. Last in the cycle, or raised und
 | [Melanie Mitchell](/positioning/persons/m/mitchell/) | 2026-05-25 |  |
 | [Joel Mokyr (1946–)](/positioning/persons/m/mokyr/) | 2026-09-29 |  |
 | [Thomas Hunt Morgan (1866–1945)](/positioning/persons/m/morgan/) | 2026-05-28 | site review A9: unlinked; hook: the chromosome, to be linked from the subject or ring that uses it |
-| [Lewis Henry Morgan (1818–1881)](/positioning/persons/m/morgan-lh/) | 2026-09-30 |  |
+| [Lewis Henry Morgan (1818–1881)](/positioning/persons/m/morgan-lh/) | 2026-09-30 | gap, not named on the page: L. White: revived his evolutionism against the Boasians (See also review, unresearched) |
 | [Lewis Mumford (1895–1990)](/positioning/persons/m/mumford/) | 2026-09-29 |  |
 | [Iris Murdoch (1919–1999)](/positioning/persons/m/murdoch/) | 2026-07-03 |  |
 | [Nāgārjuna (c. 150–c. 250 CE)](/positioning/persons/n/nagarjuna/) | 2026-10-19 | line 48 "risks importing Western concerns" is page voice; Benson (*Philosophy Now* 175) is the named presser (Rovelli round); site review B: SPLectrum wording residue: "Being is constitutively relational" |
 | [Neha Narkhede](/positioning/persons/n/narkhede/) | 2026-06-26 |  |
-| [Richard R. Nelson (1930–2025)](/positioning/persons/n/nelson/) | 2026-09-29 |  |
+| [Richard R. Nelson (1930–2025)](/positioning/persons/n/nelson/) | 2026-09-29 | gap, not named on the page: Schumpeter: main acknowledged source of the 1982 evolutionary theory (See also review, unresearched) |
 | [Martha Nussbaum (1947–)](/positioning/persons/n/nussbaum/) | 2026-06-13 |  |
 | [Michael Oakeshott (1901–1990)](/positioning/persons/o/oakeshott/) | 2026-05-27 | could note Rorty's uptake of "conversation of mankind" (*Mirror* p. 264) (Rorty round); site review A9: unlinked; hook: the conversation of mankind, to be linked from the subject or ring that uses it |
 | [Tomoko Ohta (1933–)](/positioning/persons/o/ohta/) | 2026-05-28 |  |
@@ -295,19 +295,19 @@ Linked only from other person or subject pages. Last in the cycle, or raised und
 | [Peter Richerson (1943–)](/positioning/persons/r/richerson/) | 2026-05-28 |  |
 | [Śaṅkara (c. 700–750 CE)](/positioning/persons/s/sankara/) | 2026-10-19 |  |
 | [Robert Sapolsky (1957–)](/positioning/persons/s/sapolsky/) | 2026-05-15 |  |
-| [Jean-Paul Sartre (1905–1980)](/positioning/persons/s/sartre/) | 2026-11-20 | omits Beauvoir from the founding of *Les Temps modernes*, and tells the break with Merleau-Ponty (its home is now Merleau-Ponty's page) (Merleau-Ponty round); site review B: lead to be selected by SPLectrum's use |
+| [Jean-Paul Sartre (1905–1980)](/positioning/persons/s/sartre/) | 2026-11-20 | omits Beauvoir from the founding of *Les Temps modernes*, and tells the break with Merleau-Ponty (its home is now Merleau-Ponty's page) (Merleau-Ponty round); site review B: lead to be selected by SPLectrum's use; gap, not named on the page: Heidegger: main source of *Being and Nothingness*; the *Letter on Humanism* rebuttal (See also review, unresearched) |
 | [Thomas Schelling (1921–2016)](/positioning/persons/s/schelling/) | 2026-05-25 |  |
 | [Friedrich Schiller (1759–1805)](/positioning/persons/s/schiller/) | 2026-06-11 |  |
 | [August Schleicher (1821–1868)](/positioning/persons/s/schleicher/) | 2026-09-29 |  |
 | [Friedrich Schleiermacher (1768–1834)](/positioning/persons/s/schleiermacher/) | 2026-06-22 |  |
 | [Arthur Schopenhauer (1788–1860)](/positioning/persons/s/schopenhauer/) | 2026-10-24 | "profound" influence on Bergson unchecked (Bergson round) |
 | [Joseph Schumpeter (1883–1950)](/positioning/persons/s/schumpeter/) | 2026-05-28 |  |
-| [John Searle (1932–2025)](/positioning/persons/s/searle/) | 2026-10-12 |  |
-| [Wilfrid Sellars (1912–1989)](/positioning/persons/s/sellars/) | 2026-10-19 |  |
+| [John Searle (1932–2025)](/positioning/persons/s/searle/) | 2026-10-12 | gap, not named on the page: Turing: the test the Chinese Room is built to defeat; "passes the test" has no referent (See also review, unresearched) |
+| [Wilfrid Sellars (1912–1989)](/positioning/persons/s/sellars/) | 2026-10-19 | gap, not named on the page: Kant: main influence; *Variations on Kantian Themes*; Rorty: carried the attack on the given into neopragmatism (See also review, unresearched) |
 | [Amartya Sen (1933–)](/positioning/persons/s/sen/) | 2026-06-13 |  |
 | [Suzanne Simard (1960–)](/positioning/persons/s/simard/) | 2026-05-28 | site review A9: unlinked; hook: fungal networks between plants, to be linked from the subject or ring that uses it |
 | [George Gaylord Simpson (1902–1984)](/positioning/persons/s/simpson/) | 2026-05-27 |  |
-| [Adam Smith (1723–1790)](/positioning/persons/s/smith-adam/) | 2026-05-27 |  |
+| [Adam Smith (1723–1790)](/positioning/persons/s/smith-adam/) | 2026-05-27 | "not in reason (contra Kant)" is an anachronism for a 1759 book (See also review) |
 | [Elliott Sober (1948–)](/positioning/persons/s/sober/) | 2026-05-28 |  |
 | [Ricard Solé (1962–)](/positioning/persons/s/sole/) | 2026-05-28 | lists Peirce in See also with no body mention (Peirce round); site review A9: unlinked; hook: liquid brains (cognition, complexity), to be linked from the subject or ring that uses it |
 | [Oswald Spengler (1880–1936)](/positioning/persons/s/spengler/) | 2026-09-30 |  |
@@ -325,10 +325,10 @@ Linked only from other person or subject pages. Last in the cycle, or raised und
 | [Thorstein Veblen (1857–1929)](/positioning/persons/v/veblen/) | 2026-05-28 |  |
 | [Valentin Voloshinov (1895–1936)](/positioning/persons/v/voloshinov/) | 2026-06-22 | site review B: unnecessary detail (first targets) |
 | [Karl Ernst von Baer (1792–1876)](/positioning/persons/v/von-baer/) | 2026-05-28 |  |
-| [Heinz von Foerster (1911–2002)](/positioning/persons/v/von-foerster/) | 2026-07-03 |  |
-| [Ernst von Glasersfeld (1917–2010)](/positioning/persons/v/von-glasersfeld/) | 2026-07-03 |  |
+| [Heinz von Foerster (1911–2002)](/positioning/persons/v/von-foerster/) | 2026-07-03 | gap, not named on the page: Von Glasersfeld: radical constructivism, built with him on second-order cybernetics (See also review, unresearched) |
+| [Ernst von Glasersfeld (1917–2010)](/positioning/persons/v/von-glasersfeld/) | 2026-07-03 | "research associate at … Biological Computer Laboratory" to be checked (See also review) |
 | [John von Neumann (1903–1957)](/positioning/persons/v/von-neumann/) | 2026-05-26 |  |
-| [Elisabeth Vrba (1942–2025)](/positioning/persons/v/vrba/) | 2026-05-28 | site review A9: unlinked; hook: exaptation, turnover pulse, to be linked from the subject or ring that uses it |
+| [Elisabeth Vrba (1942–2025)](/positioning/persons/v/vrba/) | 2026-05-28 | site review A9: unlinked; hook: exaptation, turnover pulse, to be linked from the subject or ring that uses it; gap, not named on the page: Eldredge: co-author of the 1984 hierarchy paper (See also review, unresearched) |
 | [Alfred Russel Wallace (1823–1913)](/positioning/persons/w/wallace/) | 2026-05-28 | site review B: unnecessary detail (first targets) |
 | [John Archibald Wheeler (1911–2008)](/positioning/persons/w/wheeler/) | 2026-05-28 | site review A9: unlinked; hook: "it from bit", to be linked from the subject or ring that uses it |
 | [David Wheeler (1927–2004)](/positioning/persons/w/wheeler-d/) | 2026-05-27 |  |
@@ -340,6 +340,6 @@ Linked only from other person or subject pages. Last in the cycle, or raised und
 | [Jessica Wilson (c. 1965–)](/positioning/persons/w/wilson-jm/) | 2026-09-09 |  |
 | [Carl Woese (1928–2012)](/positioning/persons/w/woese/) | 2026-05-27 |  |
 | [Stephen Wolfram (1959–)](/positioning/persons/w/wolfram/) | 2026-06-13 |  |
-| [Sewall Wright (1889–1988)](/positioning/persons/w/wright/) | 2026-05-26 |  |
+| [Sewall Wright (1889–1988)](/positioning/persons/w/wright/) | 2026-05-26 | gap, not named on the page: Dobzhansky: long collaborator, *Genetics of Natural Populations* (See also review, unresearched) |
 | [V. C. Wynne-Edwards (1906–1997)](/positioning/persons/w/wynne-edwards/) | 2026-05-26 | site review A9: unlinked; hook: group selection, to be linked from the subject or ring that uses it |
-| [Hector Zenil (1979–)](/positioning/persons/z/zenil/) | 2026-05-26 |  |
+| [Hector Zenil (1979–)](/positioning/persons/z/zenil/) | 2026-05-26 | gap, not named on the page: Cronin and Walker: authors of assembly theory, the target of his critique (See also review, unresearched) |

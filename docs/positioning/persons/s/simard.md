@@ -52,4 +52,4 @@ The forestry policy implications — that clear-cutting and monoculture plantati
 
 ---
 
-See also: [Margulis](/positioning/persons/m/margulis/) · [Darwin](/positioning/persons/d/darwin/) · [Kropotkin](/positioning/persons/k/kropotkin/) · [Complex Adaptive Systems](/positioning/subjects/c/complex-adaptive-systems/) · [Mutualism](/positioning/subjects/m/mutualism/)
+See also: [Complex Adaptive Systems](/positioning/subjects/c/complex-adaptive-systems/) · [Mutualism](/positioning/subjects/m/mutualism/)

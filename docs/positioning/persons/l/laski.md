@@ -60,7 +60,3 @@ Laski's rapid decline in influence after his death reflects a broader pattern: h
 - *A Grammar of Politics* (Allen & Unwin, 1925; revised 1930, 1938) — the transition from pluralism to democratic socialism
 - *The State in Theory and Practice* (Viking, 1935) — the Marxist-democratic position
 - *Reflections on the Revolution of Our Time* (Viking, 1943) — democracy, capitalism, and the war
-
----
-
-See also: [Dahl](/positioning/persons/d/dahl/) · [Berlin](/positioning/persons/b/berlin/)

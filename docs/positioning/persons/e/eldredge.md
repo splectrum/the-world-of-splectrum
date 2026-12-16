@@ -65,4 +65,4 @@ Eldredge's programme is hierarchical and paleontological. It identifies the leve
 
 ---
 
-See also: [Darwinism](/positioning/subjects/d/darwinism/) · [Evolution](/positioning/subjects/e/evolution/) · [Mineral Evolution: The Word](/positioning/subjects/e/evolution/mineral-evolution/) · [Dobzhansky](/positioning/persons/d/dobzhansky/) · [Darwin](/positioning/persons/d/darwin/)
+See also: [Darwinism](/positioning/subjects/d/darwinism/) · [Evolution](/positioning/subjects/e/evolution/) · [Mineral Evolution: The Word](/positioning/subjects/e/evolution/mineral-evolution/) · [Darwin](/positioning/persons/d/darwin/)

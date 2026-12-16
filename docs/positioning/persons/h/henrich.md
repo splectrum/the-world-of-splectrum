@@ -56,4 +56,4 @@ The cross-cultural experimental programme, while more extensive than any predece
 
 ---
 
-See also: [Pinker](/positioning/persons/p/pinker/) · [Darwinism](/positioning/subjects/d/darwinism/) · [Cultural Evolution](/positioning/subjects/e/evolution/cultural-evolution/)
+See also: [Darwinism](/positioning/subjects/d/darwinism/) · [Cultural Evolution](/positioning/subjects/e/evolution/cultural-evolution/)

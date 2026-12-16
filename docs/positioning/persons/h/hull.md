@@ -60,4 +60,4 @@ The credit-economy model captures the incentive structure of science but not the
 
 ---
 
-See also: [Sober](/positioning/persons/s/sober/) · [Kuhn](/positioning/persons/k/kuhn/) · [Darwinism](/positioning/subjects/d/darwinism/) · [Science and Knowledge](/positioning/subjects/e/evolution/science-and-knowledge/)
+See also: [Darwinism](/positioning/subjects/d/darwinism/) · [Science and Knowledge](/positioning/subjects/e/evolution/science-and-knowledge/)

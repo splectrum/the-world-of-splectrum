@@ -66,4 +66,4 @@ The experimental tests of Bell's inequality have been progressively refined — 
 
 ---
 
-See also: [Born](/positioning/persons/b/born/) · [Relational quantum mechanics](/positioning/subjects/r/relational-quantum-mechanics/)
+See also: [Relational quantum mechanics](/positioning/subjects/r/relational-quantum-mechanics/)

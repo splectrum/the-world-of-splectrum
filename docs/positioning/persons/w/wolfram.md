@@ -60,4 +60,4 @@ The programme's relationship to the rest of science is the other boundary. Wolfr
 
 ---
 
-See also: [Deutsch](/positioning/persons/d/deutsch/) · [Turing](/positioning/persons/t/turing/) · [Holland](/positioning/persons/h/holland/)
+See also: [Turing](/positioning/persons/t/turing/)

@@ -64,7 +64,3 @@ The Dirac sea interpretation of antimatter has been replaced by the modern quant
 - Dirac, P. A. M., "The Quantum Theory of the Emission and Absorption of Radiation," *Proceedings of the Royal Society A* 114 (1927) — the founding paper of quantum field theory
 - Dirac, P. A. M., "The Quantum Theory of the Electron," *Proceedings of the Royal Society A* 117 (1928) — the Dirac equation
 - *The Principles of Quantum Mechanics* (Oxford, 1930; 4th ed. 1958) — the standard reference, transformation theory, bra-ket notation
-
----
-
-See also: [Bohr](/positioning/persons/b/bohr/)

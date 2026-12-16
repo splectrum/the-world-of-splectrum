@@ -56,4 +56,4 @@ Kleppmann's contribution is engineering and exposition rather than a single theo
 
 ---
 
-See also: [Apache Kafka](/positioning/subjects/k/kafka/) · [Doug Cutting](/positioning/persons/c/cutting/)
+See also: [Apache Kafka](/positioning/subjects/k/kafka/)

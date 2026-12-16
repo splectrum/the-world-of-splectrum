@@ -84,4 +84,4 @@ Wilson's programme is biological and synthetic — it seeks to bring behaviour, 
 
 ---
 
-See also: [Darwinism](/positioning/subjects/d/darwinism/) · [Dawkins](/positioning/persons/d/dawkins/) · [Mutualism](/positioning/subjects/m/mutualism/) · [After the Synthesis](/positioning/subjects/d/darwinism/after-the-synthesis/)
+See also: [Darwinism](/positioning/subjects/d/darwinism/) · [Mutualism](/positioning/subjects/m/mutualism/) · [After the Synthesis](/positioning/subjects/d/darwinism/after-the-synthesis/)

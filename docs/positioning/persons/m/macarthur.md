@@ -85,4 +85,4 @@ MacArthur's programme is mathematical and equilibrial. It models ecological comm
 
 ---
 
-See also: [Darwinism](/positioning/subjects/d/darwinism/) · [Holland](/positioning/persons/h/holland/)
+See also: [Darwinism](/positioning/subjects/d/darwinism/)

@@ -58,7 +58,3 @@ The relationship between the encumbered self and pluralism is the underlying ten
 - [*Justice: What's the Right Thing to Do?*](https://en.wikipedia.org/wiki/Justice:_What%27s_the_Right_Thing_to_Do%3F) (2009) — the public-facing treatment: moral dilemmas, competing theories, the case for the common good
 - [*What Money Can't Buy*](https://en.wikipedia.org/wiki/What_Money_Can%27t_Buy) (2012) — the moral limits of markets, corruption versus inequality
 - *The Tyranny of Merit* (2020) — meritocracy as ideology, the erosion of the common good, the politics of humiliation
-
----
-
-See also: [Arendt](/positioning/persons/a/arendt/) · [Berlin](/positioning/persons/b/berlin/)

@@ -61,4 +61,4 @@ The Enlightenment advocacy of the later books has been pressed on its historiogr
 
 ---
 
-See also: [Dawkins](/positioning/persons/d/dawkins/) · [Dennett](/positioning/persons/d/dennett/) · [Darwinism](/positioning/subjects/d/darwinism/)
+See also: [Darwinism](/positioning/subjects/d/darwinism/)

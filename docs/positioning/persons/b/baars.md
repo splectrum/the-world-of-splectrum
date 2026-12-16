@@ -53,4 +53,4 @@ The boundary is real either way: what the workspace framework can specify is the
 
 ---
 
-See also: [Friston](/positioning/persons/f/friston/) · [Process models of the brain](/positioning/subjects/c/cognition/neuroscience/process-models/)
+See also: [Process models of the brain](/positioning/subjects/c/cognition/neuroscience/process-models/)

@@ -48,7 +48,3 @@ The mechanistic materialism — the mind as the motion of matter — was radical
 - *De Cive* (*On the Citizen*, 1642) — the first statement of the political theory
 - *Leviathan, or The Matter, Forme and Power of a Common-Wealth Ecclesiasticall and Civill* (Andrew Crooke, 1651) — the systematic treatment
 - *De Corpore* (*On the Body*, 1655) — the mechanistic physics and metaphysics
-
----
-
-See also: [Spinoza](/positioning/persons/s/spinoza/)

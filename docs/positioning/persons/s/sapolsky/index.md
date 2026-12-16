@@ -36,7 +36,3 @@ Sapolsky's work traces human behaviour across every layer that shapes it — gen
 - [*Behave*](https://en.wikipedia.org/wiki/Behave_(book)) (2017) — the multi-layer explanation applied to aggression, compassion, and everything between
 - [*Determined*](https://en.wikipedia.org/wiki/Determined:_A_Science_of_Life_Without_Free_Will) (2023) — the case against free will from neuroscience and biology
 - [Human Behavioural Biology](/positioning/persons/s/sapolsky/human-behavioural-biology/) — Stanford lecture series (full course, 25 lectures)
-
----
-
-See also: [Maturana](/positioning/persons/m/maturana/) · [Bateson](/positioning/persons/b/bateson/) · [Jonas](/positioning/persons/j/jonas/)

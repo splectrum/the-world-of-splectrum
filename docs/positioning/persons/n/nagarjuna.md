@@ -55,7 +55,3 @@ The modern reception of Nāgārjuna in Western philosophy and physics — throug
 - *Vigrahavyāvartanī* ("Refutation of Objections") — response to the charge that the emptiness thesis is self-refuting
 - *Vaidalyaprakaraṇa* ("Treatise for Pulverising the Categories") — critique of the [Nyāya](https://en.wikipedia.org/wiki/Nyaya) school's epistemological categories
 - *Yuktiṣaṣṭikā* ("Sixty Verses on Reasoning") — further arguments for emptiness and dependent origination
-
----
-
-See also: [Heraclitus](/positioning/persons/h/heraclitus/)

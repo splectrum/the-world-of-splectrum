@@ -74,7 +74,3 @@ Mach's positivism also drew a major attack from Marxism. [Lenin](https://en.wiki
 - *Die Mechanik in ihrer Entwickelung historisch-kritisch dargestellt* (*The Science of Mechanics*, 1883) — the critique of absolute space, Mach's principle, the economy of thought
 - *Beiträge zur Analyse der Empfindungen* (*The Analysis of Sensations*, 1886) — Mach's philosophy of perception
 - *Erkenntnis und Irrtum* (*Knowledge and Error*, 1905) — the mature epistemology
-
----
-
-See also: [Carnap](/positioning/persons/c/carnap/)

@@ -69,4 +69,4 @@ Schrödinger's question in *What is Life?* — how does an organism maintain its
 
 ---
 
-See also: [Boltzmann](/positioning/persons/b/boltzmann/) · [Rovelli](/positioning/persons/r/rovelli/) · [Relational quantum mechanics](/positioning/subjects/r/relational-quantum-mechanics/) · [Evolution](/positioning/subjects/e/evolution/)
+See also: [Relational quantum mechanics](/positioning/subjects/r/relational-quantum-mechanics/) · [Evolution](/positioning/subjects/e/evolution/)

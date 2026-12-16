@@ -67,4 +67,4 @@ On politics, he described himself as holding "what I regard as Marxist conclusio
 
 ---
 
-See also: [Political philosophy](/positioning/subjects/p/political-philosophy/) · [Ethics](/positioning/subjects/e/ethics/) · [Berlin](/positioning/persons/b/berlin/) · [Gadamer](/positioning/persons/g/gadamer/) · [Connolly](/positioning/persons/c/connolly/)
+See also: [Political philosophy](/positioning/subjects/p/political-philosophy/) · [Ethics](/positioning/subjects/e/ethics/)

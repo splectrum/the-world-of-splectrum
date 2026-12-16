@@ -83,4 +83,4 @@ Dennett's programme is deflationary and mechanistic. It takes phenomena that see
 
 ---
 
-See also: [Darwinism](/positioning/subjects/d/darwinism/) · [The Criterion](/positioning/subjects/e/evolution/the-criterion/) · [Rorty](/positioning/persons/r/rorty/)
+See also: [Darwinism](/positioning/subjects/d/darwinism/) · [The Criterion](/positioning/subjects/e/evolution/the-criterion/)

@@ -81,4 +81,4 @@ The tolerance principle anticipated later developments in philosophy of science 
 
 ---
 
-See also: [Mach](/positioning/persons/m/mach/) · [Philosophy of science](/positioning/subjects/p/philosophy-of-science/) · [The deflationary branch](/positioning/subjects/m/metaphysics/the-deflationary-branch/)
+See also: [Philosophy of science](/positioning/subjects/p/philosophy-of-science/) · [The deflationary branch](/positioning/subjects/m/metaphysics/the-deflationary-branch/)

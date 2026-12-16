@@ -47,4 +47,4 @@ Weak emergence is a thesis about derivability, and Bedau keeps it there: it does
 
 ---
 
-See also: [Kim](/positioning/persons/k/kim/) · [Broad](/positioning/persons/b/broad/) · [Langton](/positioning/persons/l/langton/) · [Mitchell](/positioning/persons/m/mitchell/) · [Holland](/positioning/persons/h/holland/) · [Complex adaptive systems](/positioning/subjects/c/complex-adaptive-systems/) · [The Overviews of Emergence](/positioning/subjects/e/emergence/the-overviews/)
+See also: [Complex adaptive systems](/positioning/subjects/c/complex-adaptive-systems/) · [The Overviews of Emergence](/positioning/subjects/e/emergence/the-overviews/)

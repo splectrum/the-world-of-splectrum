@@ -46,4 +46,4 @@ Brian McLaughlin (1992) judged the empirical case of British emergentism, Morgan
 
 ---
 
-See also: [Evolution](/positioning/subjects/e/evolution/) · [Emergence: the types](/positioning/subjects/e/emergence/the-types/) · [Broad](/positioning/persons/b/broad/) · [Evolution in metaphysics](/positioning/subjects/e/evolution/metaphysics/)
+See also: [Evolution](/positioning/subjects/e/evolution/) · [Emergence: the types](/positioning/subjects/e/emergence/the-types/) · [Evolution in metaphysics](/positioning/subjects/e/evolution/metaphysics/)

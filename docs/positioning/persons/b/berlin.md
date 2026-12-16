@@ -86,4 +86,4 @@ Berlin's historical work — the Counter-Enlightenment, the Romantics — establ
 
 ---
 
-See also: [The dimensions of pluralism](/positioning/subjects/p/pluralism/the-dimensions/) · [Political philosophy](/positioning/subjects/p/political-philosophy/) · [Liberty and the self](/positioning/subjects/p/political-philosophy/liberty-and-the-self/) · [James](/positioning/persons/j/james/) · [Connolly](/positioning/persons/c/connolly/) · [Goodman](/positioning/persons/g/goodman/)
+See also: [The dimensions of pluralism](/positioning/subjects/p/pluralism/the-dimensions/) · [Political philosophy](/positioning/subjects/p/political-philosophy/) · [Liberty and the self](/positioning/subjects/p/political-philosophy/liberty-and-the-self/)

@@ -71,4 +71,4 @@ Boltzmann's statistics explain why entropy rises from a low-entropy state: there
 
 ---
 
-See also: [The Laws and the Reduction](/positioning/subjects/t/thermodynamics/the-laws-and-the-reduction/) · [Prigogine](/positioning/persons/p/prigogine/) · [Rovelli](/positioning/persons/r/rovelli/) · [Von Neumann](/positioning/persons/v/von-neumann/)
+See also: [The Laws and the Reduction](/positioning/subjects/t/thermodynamics/the-laws-and-the-reduction/)

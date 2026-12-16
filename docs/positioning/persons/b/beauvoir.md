@@ -59,4 +59,4 @@ Beauvoir's ethics turns on a passage it affirms more firmly than it grounds: tha
 
 ---
 
-See also: [Merleau-Ponty](/positioning/persons/m/merleau-ponty/) · [Phenomenology](/positioning/subjects/p/phenomenology/)
+See also: [Phenomenology](/positioning/subjects/p/phenomenology/)

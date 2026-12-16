@@ -45,4 +45,4 @@ A second difficulty is the accommodation ideal. Critics ask on what footing acco
 
 ---
 
-See also: [Ethics](/positioning/subjects/e/ethics/) · [Harman](/positioning/persons/h/harman/) · [Berlin](/positioning/persons/b/berlin/)
+See also: [Ethics](/positioning/subjects/e/ethics/)

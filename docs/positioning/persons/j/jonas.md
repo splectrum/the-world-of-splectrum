@@ -34,7 +34,3 @@ Jonas extended [phenomenology](/positioning/subjects/p/phenomenology/) into biol
 - [*The Gnostic Religion*](https://en.wikipedia.org/wiki/The_Gnostic_Religion) (1958) — Gnosticism, dualism, the self as alien to matter
 - [*The Phenomenon of Life*](https://en.wikipedia.org/wiki/The_Phenomenon_of_Life) (1966) — metabolism, inwardness, the organism as self-constituting
 - [*The Imperative of Responsibility*](https://en.wikipedia.org/wiki/The_Imperative_of_Responsibility) (1979) — ethics of the future, the precautionary principle
-
----
-
-See also: [Merleau-Ponty](/positioning/persons/m/merleau-ponty/) · [Maturana](/positioning/persons/m/maturana/)

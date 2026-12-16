@@ -39,4 +39,4 @@ Descartes placed the thinking subject at the centre of philosophy. Radical doubt
 
 ---
 
-See also: [The constructive branch](/positioning/subjects/m/metaphysics/the-constructive-branch/) · [Philosophy of organism](/positioning/subjects/p/philosophy-of-organism/) · [Spinoza](/positioning/persons/s/spinoza/)
+See also: [The constructive branch](/positioning/subjects/m/metaphysics/the-constructive-branch/) · [Philosophy of organism](/positioning/subjects/p/philosophy-of-organism/)

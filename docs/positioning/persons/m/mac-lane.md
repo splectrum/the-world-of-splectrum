@@ -61,4 +61,4 @@ The foundational question — can category theory serve as the foundation of mat
 
 ---
 
-See also: [Whitehead](/positioning/persons/w/whitehead/) · [Frege](/positioning/persons/f/frege/) · [Category theory](/positioning/subjects/c/ct/)
+See also: [Category theory](/positioning/subjects/c/ct/)

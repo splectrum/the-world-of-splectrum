@@ -42,7 +42,3 @@ Stein's account of community reaches far past the face-to-face. What she holds f
 - *An Investigation Concerning the State* (*Eine Untersuchung über den Staat*, 1925) — the state as sovereignty, beyond society and community
 - *Finite and Eternal Being* (*Endliches und ewiges Sein*, written from 1935, published 1950) — phenomenology and Thomism; finite being open to eternal being
 - *The Science of the Cross* (*Kreuzeswissenschaft*, written 1941–42, published 1950) — on John of the Cross; her last work, left unfinished at her arrest
-
----
-
-See also: [Zahavi](/positioning/persons/z/zahavi/)

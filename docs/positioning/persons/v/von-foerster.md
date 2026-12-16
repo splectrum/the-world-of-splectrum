@@ -56,7 +56,3 @@ The BCL (1958–76) was von Foerster's institutional creation and his most lasti
 - "Cybernetics of Cybernetics" (1974) — the founding statement of second-order cybernetics.
 - "Ethics and Second-Order Cybernetics" (1992) — the ethical imperative: act so as to increase choices.
 - *Understanding Understanding: Essays on Cybernetics and Cognition* (Springer, 2003) — the late collection, covering the full range.
-
----
-
-See also: [Von Glasersfeld](/positioning/persons/v/von-glasersfeld/)

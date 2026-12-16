@@ -82,4 +82,4 @@ Conceptual relativity faces a parallel pressure. If different schemes carve the 
 
 ---
 
-See also: [The dimensions of pluralism](/positioning/subjects/p/pluralism/the-dimensions/) · [Goodman](/positioning/persons/g/goodman/)
+See also: [The dimensions of pluralism](/positioning/subjects/p/pluralism/the-dimensions/)

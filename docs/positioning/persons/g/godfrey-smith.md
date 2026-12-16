@@ -48,4 +48,4 @@ The space of Darwinian populations leaves the borders as open as it found them. 
 
 ---
 
-See also: [Evolution](/positioning/subjects/e/evolution/) · [The criterion](/positioning/subjects/e/evolution/the-criterion/) · [Dennett](/positioning/persons/d/dennett/) · [Sober](/positioning/persons/s/sober/) · [Maynard Smith](/positioning/persons/m/maynard-smith/) · [Darwinism](/positioning/subjects/d/darwinism/) · [Cultural extensions of Darwinism](/positioning/subjects/d/darwinism/cultural-extensions/)
+See also: [Evolution](/positioning/subjects/e/evolution/) · [The criterion](/positioning/subjects/e/evolution/the-criterion/) · [Darwinism](/positioning/subjects/d/darwinism/) · [Cultural extensions of Darwinism](/positioning/subjects/d/darwinism/cultural-extensions/)

@@ -64,4 +64,4 @@ The relationship between the individual psyche and the social imaginary is the o
 
 ---
 
-See also: [Arendt](/positioning/persons/a/arendt/) · [Marx](/positioning/persons/m/marx/)
+See also: [Marx](/positioning/persons/m/marx/)

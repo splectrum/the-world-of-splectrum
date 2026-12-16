@@ -46,4 +46,4 @@ The companion worry is *creeping minimalism*. To earn back moral truth, knowledg
 
 ---
 
-See also: [Ethics](/positioning/subjects/e/ethics/) · [Gibbard](/positioning/persons/g/gibbard/)
+See also: [Ethics](/positioning/subjects/e/ethics/)

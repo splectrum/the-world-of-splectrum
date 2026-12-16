@@ -71,4 +71,4 @@ BB84 and quantum teleportation are rigorously proven secure and correct given id
 
 ---
 
-See also: [Information and Computation](/positioning/subjects/t/thermodynamics/information-and-computation/) · [Shannon](/positioning/persons/s/shannon/)
+See also: [Information and Computation](/positioning/subjects/t/thermodynamics/information-and-computation/)

@@ -33,7 +33,3 @@ Sellars's critique of the given argued that no content arrives meaningful before
 - *Philosophy and the Scientific Image of Man* (1962) — the manifest and scientific images, the task of reconciliation
 - [*Science, Perception and Reality*](https://en.wikipedia.org/wiki/Science,_Perception_and_Reality) (1963) — collected essays including both of the above
 - *Naturalism and Ontology* (1979) — nominalism, the relation between scientific and manifest frameworks
-
----
-
-See also: [Rorty](/positioning/persons/r/rorty/) · [Kant](/positioning/persons/k/kant/) · [Wittgenstein](/positioning/persons/w/wittgenstein/)

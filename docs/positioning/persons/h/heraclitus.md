@@ -55,4 +55,4 @@ The deliberate obscurity of the prose — aphorism, wordplay, compression — ea
 
 ---
 
-See also: [Bergson](/positioning/persons/b/bergson/) · [Whitehead](/positioning/persons/w/whitehead/) · [Process philosophy](/positioning/subjects/p/process-philosophy/)
+See also: [Process philosophy](/positioning/subjects/p/process-philosophy/)

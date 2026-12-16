@@ -61,4 +61,4 @@ The historical reputation is shaped by Hofstadter's framing, which placed Sumner
 
 ---
 
-See also: [Galton](/positioning/persons/g/galton/) · [Darwinism](/positioning/subjects/d/darwinism/) · [Social Darwinism](/positioning/subjects/d/darwinism/social-darwinism/)
+See also: [Darwinism](/positioning/subjects/d/darwinism/) · [Social Darwinism](/positioning/subjects/d/darwinism/social-darwinism/)

@@ -58,7 +58,3 @@ The policy implication: manage for resilience rather than for optimality. Accept
 - "Resilience and Stability of Ecological Systems" (*Annual Review of Ecology and Systematics*, 1973) — the foundational distinction between engineering and ecological resilience.
 - *Adaptive Environmental Assessment and Management* (Wiley, 1978) — adaptive management as a framework for learning-by-doing in environmental policy.
 - *Panarchy: Understanding Transformations in Human and Natural Systems* (ed. with Gunderson, Island Press, 2002) — the adaptive cycle across scales, cross-scale interactions, the panarchy framework.
-
----
-
-See also: [Kauffman](/positioning/persons/k/kauffman/)

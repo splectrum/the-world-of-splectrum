@@ -40,7 +40,3 @@ Fichte made being dynamic — an act, not a substance. But the act is the I's ac
 - [*Foundations of the Entire Wissenschaftslehre*](https://en.wikipedia.org/wiki/Wissenschaftslehre) (1794/95) — the self-positing I, the not-I, the triadic foundation
 - [*The Vocation of Man*](https://en.wikipedia.org/wiki/The_Vocation_of_Man) (1800) — from doubt through knowledge to faith; the practical consequence
 - *Addresses to the German Nation* (1808) — education and national identity (controversial, later appropriated)
-
----
-
-See also: [Spinoza](/positioning/persons/s/spinoza/)

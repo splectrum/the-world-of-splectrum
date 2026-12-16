@@ -36,7 +36,3 @@ Fielding's contribution is largely architectural — naming and articulating the
 - [REST](https://www.ics.uci.edu/~fielding/pubs/dissertation/top.htm) — "Architectural Styles and the Design of Network-based Software Architectures" (PhD dissertation, 2000)
 - The [HTTP](https://en.wikipedia.org/wiki/HTTP) and [URI](/positioning/subjects/u/uri/) specifications
 - The [Apache HTTP Server](https://en.wikipedia.org/wiki/Apache_HTTP_Server)
-
----
-
-See also: [Tim Berners-Lee](/positioning/persons/b/berners-lee/)

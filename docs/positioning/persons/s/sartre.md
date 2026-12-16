@@ -45,7 +45,3 @@ Sartre and Merleau-Ponty started from the same place — [Husserl](/positioning/
 - [*Existentialism Is a Humanism*](https://en.wikipedia.org/wiki/Existentialism_Is_a_Humanism) (1946) — the public lecture; existence precedes essence, commitment
 - [*Critique of Dialectical Reason*](https://en.wikipedia.org/wiki/Critique_of_Dialectical_Reason) (1960) — the turn to Marxism; history, groups, seriality
 - [*The Words*](https://en.wikipedia.org/wiki/The_Words) (1964) — autobiography of childhood; the making of a writer
-
----
-
-See also: [Heidegger](/positioning/persons/h/heidegger/)

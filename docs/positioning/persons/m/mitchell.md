@@ -57,4 +57,4 @@ Mitchell's contribution is synthetic and diagnostic — she tells you where the 
 
 ---
 
-See also: [Kauffman](/positioning/persons/k/kauffman/) · [Complex Adaptive Systems](/positioning/subjects/c/complex-adaptive-systems/)
+See also: [Complex Adaptive Systems](/positioning/subjects/c/complex-adaptive-systems/)

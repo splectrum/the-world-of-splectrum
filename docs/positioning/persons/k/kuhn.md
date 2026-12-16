@@ -46,4 +46,4 @@ Kuhn affirmed progress in puzzle-solving but denied that paradigm change is prog
 
 ---
 
-See also: [Philosophy of science](/positioning/subjects/p/philosophy-of-science/) · [Evolution](/positioning/subjects/e/evolution/) · [Science and Knowledge](/positioning/subjects/e/evolution/science-and-knowledge/) · [Pluralism](/positioning/subjects/p/pluralism/) · [The dimensions of pluralism](/positioning/subjects/p/pluralism/the-dimensions/) · [Wittgenstein](/positioning/persons/w/wittgenstein/)
+See also: [Philosophy of science](/positioning/subjects/p/philosophy-of-science/) · [Evolution](/positioning/subjects/e/evolution/) · [Science and Knowledge](/positioning/subjects/e/evolution/science-and-knowledge/) · [Pluralism](/positioning/subjects/p/pluralism/) · [The dimensions of pluralism](/positioning/subjects/p/pluralism/the-dimensions/)

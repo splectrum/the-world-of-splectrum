@@ -68,4 +68,4 @@ Chomsky is foundational and contested in equal measure. Within linguistics, the 
 
 ---
 
-See also: [Developmental Psychology](/positioning/subjects/d/developmental-psychology/) · [Tomasello](/positioning/persons/t/tomasello/)
+See also: [Developmental Psychology](/positioning/subjects/d/developmental-psychology/)

@@ -69,7 +69,3 @@ Kierkegaard's religious stage — the absolute relation to the absolute, the sin
 - [*Concluding Unscientific Postscript*](https://en.wikipedia.org/wiki/Concluding_Unscientific_Postscript_to_the_Philosophical_Fragments) (1846) — subjectivity as truth, indirect communication, the critique of Hegelian mediation
 - [*The Sickness Unto Death*](https://en.wikipedia.org/wiki/The_Sickness_Unto_Death) (1849) — despair as misrelation, the self as a relation relating to itself
 - [*Works of Love*](https://en.wikipedia.org/wiki/Works_of_Love) (1847) — the command to love the neighbour, love as duty not feeling
-
----
-
-See also: [Nietzsche](/positioning/persons/n/nietzsche/)

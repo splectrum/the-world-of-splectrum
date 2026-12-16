@@ -72,4 +72,4 @@ Quantum evolution — Simpson's most original idea — was also his weakest. He 
 
 ---
 
-See also: [Darwinism](/positioning/subjects/d/darwinism/) · [Lamarck and the Inheritance of Acquired Characters](/positioning/subjects/e/evolution/lamarck/) · [Dobzhansky](/positioning/persons/d/dobzhansky/)
+See also: [Darwinism](/positioning/subjects/d/darwinism/) · [Lamarck and the Inheritance of Acquired Characters](/positioning/subjects/e/evolution/lamarck/)

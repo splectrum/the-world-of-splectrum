@@ -77,7 +77,3 @@ Penrose's deepest contribution to the arrow-of-time question is the quantificati
 - *Shadows of the Mind* (Oxford, 1994) — the Gödel argument developed, Orch-OR introduced
 - *The Road to Reality* (Jonathan Cape, 2004) — a comprehensive survey of the laws of physics and mathematics
 - *Cycles of Time* (Bodley Head, 2010) — conformal cyclic cosmology
-
----
-
-See also: [Prigogine](/positioning/persons/p/prigogine/) · [Rovelli](/positioning/persons/r/rovelli/)

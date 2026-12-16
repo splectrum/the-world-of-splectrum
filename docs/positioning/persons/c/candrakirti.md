@@ -60,4 +60,4 @@ His dominance in the Tibetan tradition — and the question of whether the Prās
 
 ---
 
-See also: [Cognition in Core Philosophy](/positioning/subjects/c/cognition/philosophy/core/) · [Śaṅkara](/positioning/persons/s/sankara/) · [Garfield](/positioning/persons/g/garfield/)
+See also: [Cognition in Core Philosophy](/positioning/subjects/c/cognition/philosophy/core/)

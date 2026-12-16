@@ -65,7 +65,3 @@ Zenil's programme is computational and formal. The algorithmic information theor
 - Zenil, Kiani, Tegnér, *Algorithmic Information Dynamics: A Computational Approach to Causality with Applications to Living Systems* (Cambridge University Press, 2022)
 - Abrahão, Hernández-Orozco, Kiani, Tegnér, Zenil, "Assembly Theory is an approximation to algorithmic complexity based on LZ compression that does not explain selection or evolution," *PLOS Complex Systems* (2024) — the central assembly theory critique
 - Uthamacumaran, Abrahão, Kiani, Zenil, "On the salient limitations of the methods of assembly theory and their classification of molecular biosignatures," *npj Systems Biology and Applications* (2024)
-
----
-
-See also: [Cronin](/positioning/persons/c/cronin/) · [Walker](/positioning/persons/w/walker/) · [Hazen](/positioning/persons/h/hazen/)

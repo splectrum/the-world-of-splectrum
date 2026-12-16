@@ -52,4 +52,4 @@ On the critics' reading, that is where the principle stops. It specifies a dynam
 
 ---
 
-See also: [Edelman](/positioning/persons/e/edelman/) · [Baars](/positioning/persons/b/baars/) · [Di Paolo](/positioning/persons/d/di-paolo/) · [Enactivism](/positioning/subjects/e/enactivism/) · [Process models of the brain](/positioning/subjects/c/cognition/neuroscience/process-models/)
+See also: [Enactivism](/positioning/subjects/e/enactivism/) · [Process models of the brain](/positioning/subjects/c/cognition/neuroscience/process-models/)

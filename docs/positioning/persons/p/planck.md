@@ -61,7 +61,3 @@ The philosophical question Planck raised — whether the quantum is a real featu
 - *Vorlesungen über die Theorie der Wärmestrahlung* (*Lectures on the Theory of Heat Radiation*, Barth, 1906; 2nd ed. 1913) — the systematic treatment of radiation theory
 - Planck, M., "Die Einheit des physikalischen Weltbildes" ("The unity of the physical world picture"), lecture at Leiden (1908) — the philosophical commitments: realism, determinism, the unity of physics
 - *Wissenschaftliche Selbstbiographie* (*Scientific Autobiography*, Barth, 1948, posthumous) — the intellectual trajectory in Planck's own words
-
----
-
-See also: [Maxwell](/positioning/persons/m/maxwell/)

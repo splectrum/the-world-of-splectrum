@@ -50,4 +50,4 @@ The programme names the problem and defends its reality; it does not solve it, a
 
 ---
 
-See also: [The Principals of the Emergence Debate](/positioning/subjects/e/emergence/the-principals/) · [Kim](/positioning/persons/k/kim/) · [Bedau](/positioning/persons/b/bedau/) · [Broad](/positioning/persons/b/broad/) · [Searle](/positioning/persons/s/searle/) · [Nagel](/positioning/persons/n/nagel/)
+See also: [The Principals of the Emergence Debate](/positioning/subjects/e/emergence/the-principals/)

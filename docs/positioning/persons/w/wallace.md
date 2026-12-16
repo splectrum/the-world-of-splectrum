@@ -65,4 +65,4 @@ The limit Wallace set on natural selection, that it could not account for the hu
 
 ---
 
-See also: [Kropotkin](/positioning/persons/k/kropotkin/) · [Darwinism](/positioning/subjects/d/darwinism/)
+See also: [Darwinism](/positioning/subjects/d/darwinism/)
