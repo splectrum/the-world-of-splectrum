@@ -19,7 +19,7 @@ Born 14 October 1906 in Linden, near Hanover, Germany, to a secular Jewish famil
 
 Studied philosophy at the University of Marburg (1924–26) under [Martin Heidegger](/positioning/persons/h/heidegger/); their relationship was also personal and remained complicated throughout her life. Transferred to Heidelberg, where she completed her doctorate under [Karl Jaspers](https://en.wikipedia.org/wiki/Karl_Jaspers) in 1929, with a dissertation on the concept of love in Augustine.
 
-Briefly arrested by the Gestapo in 1933 while gathering documentation of antisemitic measures for the German Zionist Federation. Fled to Paris, where she worked with Jewish refugee organisations, including Youth Aliyah, which arranged the emigration of Jewish children to Palestine. Met [Walter Benjamin](https://en.wikipedia.org/wiki/Walter_Benjamin); married Heinrich Blücher, a former Communist and self-taught philosopher, in 1940.
+Briefly arrested by the Gestapo in 1933 while gathering documentation of antisemitic measures for the German Zionist Federation. Fled to Paris, where she worked with Jewish refugee organisations, including Youth Aliyah, which arranged the emigration of Jewish children to Palestine. Met [Walter Benjamin](/positioning/persons/b/benjamin/); married Heinrich Blücher, a former Communist and self-taught philosopher, in 1940.
 
 After the fall of France, interned at the [Gurs camp](https://en.wikipedia.org/wiki/Camp_de_Gurs); escaped during the administrative confusion of the French surrender. Fled to New York via Lisbon in 1941. Worked at Schocken Books, the Conference on Jewish Relations, and Jewish Cultural Reconstruction. Published *The Origins of Totalitarianism* in 1951 — the work that established her reputation.
 

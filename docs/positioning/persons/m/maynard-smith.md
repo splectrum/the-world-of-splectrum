@@ -23,7 +23,7 @@ In the early 1960s he was a founding member of the University of Sussex and foun
 
 ## Evolutionary game theory and the ESS
 
-The idea of applying game theory to evolutionary biology had been suggested by [Richard Lewontin](/positioning/persons/l/lewontin/) in a 1961 paper. Maynard Smith developed it into a sustained programme around the concept of the evolutionarily stable strategy. The collaboration began when he encountered [George R. Price](https://en.wikipedia.org/wiki/George_R._Price)'s work while peer-reviewing one of Price's papers; together they mathematically formalised the concept.
+The idea of applying game theory to evolutionary biology had been suggested by [Richard Lewontin](/positioning/persons/l/lewontin/) in a 1961 paper. Maynard Smith developed it into a sustained programme around the concept of the evolutionarily stable strategy. The collaboration began when he encountered [George R. Price](/positioning/persons/p/price/)'s work while peer-reviewing one of Price's papers; together they mathematically formalised the concept.
 
 The ESS was first presented as a verbal argument in the 1972 essay collection *On Evolution*, then published with Price in the 1973 *Nature* paper "The Logic of Animal Conflict," with a full treatment in *Evolution and the Theory of Games* (1982):
 

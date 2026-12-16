@@ -4,7 +4,7 @@ Decided 2026-12-15 (Jules): as much of the upkeep as possible runs in the backgr
 
 ## How every piece runs
 
-1. **Worker agent**, in the background, in its own git worktree (`isolation: "worktree"`), so pieces running at the same time do not touch each other's files. One kind of fix per piece, about 30 pages at most; a new kind starts with a pilot of about 10 pages.
+1. **Worker agent**, in the background, in its own git worktree (`isolation: "worktree"`), so pieces running at the same time do not touch each other's files. One kind of fix per piece and one thing to do per agent (Jules, 2026-12-16), about 30 pages at most; a new kind starts with a pilot of about 10 pages.
 2. **The worker's brief** carries the delegated editing rules in full: cut and replace, don't reword; reliance checked before any cut, by wording and by idea (grep the site, posts included); quotes stay quotes, exact stays exact; new sentences only from a source opened in the piece, marked in the worker's report. The worker does not edit pages outside its slice; ripple it finds goes into its report.
 3. **Cold review** by the reviewer agent on the worker's diff, without the worker's reasoning (`.claude/agents/reviewer.md`). Agreed fixes go back to the worker or are applied in the main conversation.
 4. **Report to Jules**: what changed, what the review caught, what needs his call. Merge of the worktree and commit on his word.
@@ -16,11 +16,13 @@ Pages under an active person round (track B) are left out of the sweeps (track A
 
 In this order; each slice leaves this list when committed.
 
-1. **External links where an internal page exists** (~60). Test: the internal page exists and is the same person (same-surname traps: Hofstadter, Schelling, Deutsch, Wallace, Wheeler, Wilson). Pilot first.
+1. **External links where an internal page exists**: pilot done, ~36 cases on ~33 pages left. Test: the internal page exists and is the same person (traps: Burke, Skinner, Carroll, Hofstadter, Schelling, Deutsch, Wallace, Wheeler, Wilson, White, Watson, Clark, Cohen, Levin, Anderson, Harman). A name linked to a general encyclopedia article is a pointer, also where the sentence reports the person's view; links that source a claim stay. If the person's only internal link is in See also, the body link becomes internal and the See also entry goes. One link covering two people becomes two. All eligible cases on a page are done.
 2. **Unlinked first mentions** of persons and subjects with pages (~40).
 3. **Labels and front matter**: the misleading label (Hutchinson→Wiener), descriptions that are dash-fragment lists (~100) rewritten as one sentence from the page's own content, title date formats, index labels.
 4. **Simple fixes** from the review (typos, repetitions, broken parenthesis, trailing slash).
-5. **See also entries the body does not support** (~120 pages), against `tone-of-voice/positioning-section.md` § See also; in slices of 30.
+5. **See also clean-up**, two separate sweeps, against `tone-of-voice/positioning-section.md` § See also; in slices of 30:
+   - **5a. Repeats:** entries that repeat a link the body already has (not yet counted; seen on Arendt and Schopenhauer). Mechanical; after the link sweeps 1 and 2, which add body links.
+   - **5b. Unsupported:** entries the body does not support (~120 pages). Judgement per entry.
 6. **Closers** (~170 person, ~10 subject): keep only named pressers or the thinker's own tension; facts into the body; cut the rest after the reliance check; a closer something relies on is re-backed from the body in checked words or flagged. Pilot first.
 7. **SPLectrum vocabulary on neutral pages**: the review's list plus a search with the SPLectrum Glossary terms; replaced only with the field's or the thinker's own words from a source, else cut.
 8. **Detail and one home per story**: the review's unnecessary-detail targets and the same-story groups (units of selection, evolutionary psychology, measurement problem and many-worlds, Mendelian–biometrician). The worker proposes the one home per story in its report before cutting elsewhere.
