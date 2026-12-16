@@ -53,7 +53,7 @@ Hume is the most important philosopher to write in English — empiricist episte
 
 **Convention.** Justice, property, promises, and political authority are not products of natural law or deliberate agreement — they are conventions that emerge through repeated interaction as patterns each individual finds useful. The canonical example: two rowers in a boat learn to coordinate their strokes without explicit agreement. Custom makes the conventional feel natural and binding over time.
 
-**Anti-contract argument.** In "Of the Original Contract" (1748), Hume rejects Locke and Hobbes directly. No society was ever founded on a social contract; political authority emerges from habit, custom, force, and acquiescence over long time. Legitimacy is established by usage, not consent.
+**Anti-contract argument.** In "Of the Original Contract" (1748), Hume rejects [Locke](/positioning/persons/l/locke/) and [Hobbes](/positioning/persons/h/hobbes/) directly. No society was ever founded on a social contract; political authority emerges from habit, custom, force, and acquiescence over long time. Legitimacy is established by usage, not consent.
 
 ---
 

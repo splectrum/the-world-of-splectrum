@@ -9,7 +9,7 @@ lastmod: 2026-05-15
 
 # Peter Kropotkin (1842–1921)
 
-Kropotkin was a geographer, naturalist, and the foremost theorist of late-nineteenth-century anarchism. His *Mutual Aid: A Factor of Evolution* (1902) argued from natural history that cooperation is as much a factor in evolution as competition — a direct challenge to the reading of Darwin that [Huxley](/positioning/persons/h/huxley/) had made prominent in Britain. His anarchist communism — voluntary federation, decentralised production, abolition of wage labour — was the constructive programme that followed. He was also a recognised physical geographer whose work on continental glaciation held independently of his politics.
+Kropotkin was a geographer, naturalist, and the foremost theorist of late-nineteenth-century anarchism. His *Mutual Aid: A Factor of Evolution* (1902) argued from natural history that cooperation is as much a factor in evolution as competition — a direct challenge to the reading of [Darwin](/positioning/persons/d/darwin/) that [Huxley](/positioning/persons/h/huxley/) had made prominent in Britain. His anarchist communism — voluntary federation, decentralised production, abolition of wage labour — was the constructive programme that followed. He was also a recognised physical geographer whose work on continental glaciation held independently of his politics.
 
 ---
 
@@ -33,7 +33,7 @@ Originally serialised in *The Nineteenth Century* (1890–96) as a reply to Huxl
 
 The book traces [mutual aid](/positioning/subjects/m/mutualism/) across animals, what Kropotkin called "savages" and "barbarians" (the vocabulary is of its time), medieval guilds and free cities, and contemporary life. His argument was not that nature is benign but that the emphasis on competition alone distorted what was observed: *"There is an immense amount of warfare and extermination going on amidst various species; there is, at the same time, as much, or perhaps even more, of mutual support, mutual aid, and mutual defense."*
 
-Whether *Mutual Aid* is science informed by politics or politics dressed as science is itself a live question. Stephen Jay Gould's essay "Kropotkin Was No Crackpot" (*Natural History*, 1988) rehabilitated the work within mainstream evolutionary biology, drawing on Daniel Todes's research (*Darwin Without Malthus*, 1989): Russian biologists working in subarctic conditions had structural reasons to weight cooperation differently from British naturalists working from tropical and colonial evidence. Gould's defence is one position; older Anglophone readings ran the other way. The dispute is part of the record.
+Whether *Mutual Aid* is science informed by politics or politics dressed as science is itself a live question. [Stephen Jay Gould](/positioning/persons/g/gould/)'s essay "Kropotkin Was No Crackpot" (*Natural History*, 1988) rehabilitated the work within mainstream evolutionary biology, drawing on Daniel Todes's research (*Darwin Without Malthus*, 1989): Russian biologists working in subarctic conditions had structural reasons to weight cooperation differently from British naturalists working from tropical and colonial evidence. Gould's defence is one position; older Anglophone readings ran the other way. The dispute is part of the record.
 
 ## Anarchist communism
 
@@ -65,4 +65,4 @@ Kropotkin's anarchist communism described the form of a free society but left th
 
 ---
 
-See also: [Mutualism](/positioning/subjects/m/mutualism/) · [Proudhon](/positioning/persons/p/proudhon/) · [Darwin](/positioning/persons/d/darwin/) · [Huxley](/positioning/persons/h/huxley/)
+See also: [Mutualism](/positioning/subjects/m/mutualism/) · [Proudhon](/positioning/persons/p/proudhon/) · [Huxley](/positioning/persons/h/huxley/)

@@ -9,7 +9,7 @@ description: "Isabelle Stengers' cosmopolitics, the practice of holding multiple
 
 # Cosmopolitics
 
-Cosmopolitics is [Isabelle Stengers](/positioning/persons/s/stengers/)' concept, and the distinction from cosmopolitanism is sharp. *Cosmos* names the unknown constituted by multiple divergent worlds, not the unified citizen-world of Kantian cosmopolitanism. *Politics* names the question of how practices can coexist without being subordinated to a meta-frame that ranks them. Stengers explicitly disclaims any connection to Kant — the cosmos is not given in advance; it is what cosmopolitical practice makes room for.
+Cosmopolitics is [Isabelle Stengers](/positioning/persons/s/stengers/)' concept, and the distinction from cosmopolitanism is sharp. *Cosmos* names the unknown constituted by multiple divergent worlds, not the unified citizen-world of Kantian cosmopolitanism. *Politics* names the question of how practices can coexist without being subordinated to a meta-frame that ranks them. Stengers explicitly disclaims any connection to [Kant](/positioning/persons/k/kant/) — the cosmos is not given in advance; it is what cosmopolitical practice makes room for.
 
 The body of work: *Cosmopolitiques* in seven volumes (La Découverte, 1996–97), consolidated as two volumes in 2003 and translated as [*Cosmopolitics I*](https://www.upress.umn.edu/9780816656875/cosmopolitics-i/) (Minnesota, 2010) and [*Cosmopolitics II*](https://www.upress.umn.edu/9780816656899/cosmopolitics-ii/) (Minnesota, 2011). The trajectory matters: volumes 1–3 work through the science wars and classical physics, 4–5 through quantum mechanics and time (the Prigogine inheritance), 6 through biology and emergence, 7 (*Pour en finir avec la tolérance*) lands the political payoff. ["The Cosmopolitical Proposal"](https://www.upress.umn.edu/9780262033589/making-things-public/) (2005, in Latour & Weibel eds., *Making Things Public*) is the most distilled statement and the most-cited entry point.
 
@@ -27,7 +27,7 @@ Stengers' cosmopolitics draws on her sustained reading of [Whitehead](/positioni
 
 **Reciprocal capture.** How practices come into symbiotic relation through constraints — "a dual process of identity construction" (*Cosmopolitics I*, p. 36). Neither practice dictates the other's internal organisation; both are changed by the encounter while remaining distinct.
 
-**The idiot.** Borrowed from Deleuze. The conceptual persona who slows the others down — refuses to be authorised too quickly, holds onto a matter of concern that resists being simplified to a common good. Affirmative, not oppositional: the idiot is the one busy with their own concern, not the one resisting for the sake of resistance.
+**The idiot.** Borrowed from [Deleuze](/positioning/persons/d/deleuze/). The conceptual persona who slows the others down — refuses to be authorised too quickly, holds onto a matter of concern that resists being simplified to a common good. Affirmative, not oppositional: the idiot is the one busy with their own concern, not the one resisting for the sake of resistance.
 
 **The cosmopolitical proposal.** Adding a cosmopolitical dimension to political problems. Not the search for answers everyone must accept, but the practice of giving place to the cry of fright or the murmur of the idiot in the assemblage around a political issue.
 

@@ -9,7 +9,7 @@ description: "Nishida Kitarō, founder of the Kyoto School: pure experience befo
 
 # Nishida Kitarō (1870–1945)
 
-Nishida began where the split has not yet happened. Pure experience — *junsui keiken*, the opening move of *An Inquiry into the Good* (1911) — is experience prior to any subject–object split: not a subject receiving a world but the undivided happening from which self and world are later differentiated, with knowing, willing, and feeling still unified inside it. He took the term from William James's writings and radicalised it: where James's pure experience was a neutral stuff, plural and fragmentary, Nishida made it a unifying, systematically developing whole with metaphysical priority. The book made him Japan's first original modern philosopher, and the chair he held at Kyoto became the founding seat of the Kyoto School — the tradition that brought Zen and Mahāyāna thought into rigorous engagement with Western philosophy.
+Nishida began where the split has not yet happened. Pure experience — *junsui keiken*, the opening move of *An Inquiry into the Good* (1911) — is experience prior to any subject–object split: not a subject receiving a world but the undivided happening from which self and world are later differentiated, with knowing, willing, and feeling still unified inside it. He took the term from [William James](/positioning/persons/j/james/)'s writings and radicalised it: where James's pure experience was a neutral stuff, plural and fragmentary, Nishida made it a unifying, systematically developing whole with metaphysical priority. The book made him Japan's first original modern philosopher, and the chair he held at Kyoto became the founding seat of the Kyoto School — the tradition that brought Zen and Mahāyāna thought into rigorous engagement with Western philosophy.
 
 ---
 
@@ -27,7 +27,7 @@ Appointed to Kyoto Imperial University in 1910, full professor from 1914, retire
 
 **Philosophy and the problem of life.** The preface to the *Inquiry* (January 1911) calls religion, the subject of its fourth part, "the conclusion of philosophy" (哲学の終結), and explains the title: although philosophical inquiry fills the book's first half, 「人生の問題が中心であり、終結である」, the problem of life is the centre and the conclusion. It also puts experience before the individual: 「個人あって経験あるにあらず、経験あって個人あるのである」, it is not that there is experience because there is an individual; there is an individual because there is experience. In 1932, as quoted in a University of Tokyo paper, he wrote that the motive of philosophy must be not "wonder" but the deep sorrow of life.
 
-**Self-awareness (*jikaku*).** *Intuition and Reflection in Self-Consciousness* (1917): consciousness mirroring itself within itself, uniting intuition and reflection, worked through Fichte and the neo-Kantians. Nishida's own verdict on the book was that it ended in impasse — "the sword broken, the quiver empty" — and the honesty of that verdict drove the next move.
+**Self-awareness (*jikaku*).** *Intuition and Reflection in Self-Consciousness* (1917): consciousness mirroring itself within itself, uniting intuition and reflection, worked through [Fichte](/positioning/persons/f/fichte/) and the neo-Kantians. Nishida's own verdict on the book was that it ended in impasse — "the sword broken, the quiver empty" — and the honesty of that verdict drove the next move.
 
 **The logic of place (*basho*).** The 1926 essay that re-founded the system: whatever is, is *in* a place. Nested topoi — the place of being, holding nature and objects; the place of relative nothingness, consciousness, which is never itself an object; and the place of absolute nothingness, the final unobjectifiable field in which all the others are located. The move turns the psychology of pure experience into a topological logic.
 
@@ -58,4 +58,4 @@ The school's history carries a harder question. The Kyoto School's wartime "worl
 
 ---
 
-See also: [James](/positioning/persons/j/james/) · [Hegel](/positioning/persons/h/hegel/) · [Fichte](/positioning/persons/f/fichte/) · [Yogācāra](/positioning/subjects/y/yogacara/) · [Cognition](/positioning/subjects/c/cognition/) · [Cognition in Core Philosophy](/positioning/subjects/c/cognition/philosophy/core/)
+See also: [Hegel](/positioning/persons/h/hegel/) · [Yogācāra](/positioning/subjects/y/yogacara/) · [Cognition](/positioning/subjects/c/cognition/) · [Cognition in Core Philosophy](/positioning/subjects/c/cognition/philosophy/core/)

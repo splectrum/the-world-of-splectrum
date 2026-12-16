@@ -41,11 +41,11 @@ The anti-fascism was philosophically grounded: "liberty is the form of the moral
 
 ## Contested receptions
 
-**Collingwood** developed the most significant continuation of Croce's expression theory in *The Principles of Art* (1938). Their theories are "substantially alike on all the most important points," but Collingwood departed in making emotion inchoate — the artist begins with "a vague perturbation" whose nature clarifies through expression — and in emphasising community's role in art, where Croce stayed with individual intuition.
+**Collingwood** developed the most significant continuation of Croce's expression theory in *The Principles of Art* (1938). Their theories are "substantially alike on all the most important points," but [Collingwood](/positioning/persons/c/collingwood/) departed in making emotion inchoate — the artist begins with "a vague perturbation" whose nature clarifies through expression — and in emphasising community's role in art, where Croce stayed with individual intuition.
 
 **Gramsci** acknowledged being "tendentially somewhat Crocean" early on, adopting Croce's critique of positivism and his emphasis on culture's centrality. But the *Prison Notebooks* constituted an "Anti-Croce" project: Croce wrote about consensual liberal hegemony while erasing class conflict — the violence that actually brought bourgeois society into being. Gramsci absorbed the emphasis on culture and intellectual leadership and turned it into a tool for analysing class power.
 
-**The analytic tradition** largely set Croce aside along with idealism generally. His dogmatic early presentation alienated readers, and the identity of intuition-expression appeared untestable. **Structuralism** challenged from the opposite direction: where Croce located meaning in the individual expressive act, Saussure emphasised the system of differential relations that makes individual speech possible.
+**The analytic tradition** largely set Croce aside along with idealism generally. His dogmatic early presentation alienated readers, and the identity of intuition-expression appeared untestable. **Structuralism** challenged from the opposite direction: where Croce located meaning in the individual expressive act, [Saussure](/positioning/persons/s/saussure/) emphasised the system of differential relations that makes individual speech possible.
 
 **The privacy problem.** If works of art are identical with individual intuitions, they become necessarily private. Different spectators cannot access the same artwork but only their respective intuitions, making comparison impossible and rendering art, as one critic put it, "a domain of fancy without any check upon vanity."
 
@@ -70,4 +70,4 @@ By making the work of art complete at the moment of internal formulation — bef
 
 ---
 
-See also: [The standing of aesthetics in philosophy](/positioning/subjects/a/aesthetics-in-philosophy/) · [The counter-current](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/) · [Hegel](/positioning/persons/h/hegel/) · [Collingwood](/positioning/persons/c/collingwood/) · [Gramsci](https://plato.stanford.edu/entries/gramsci/) · [Vico](https://plato.stanford.edu/entries/vico/)
+See also: [The standing of aesthetics in philosophy](/positioning/subjects/a/aesthetics-in-philosophy/) · [The counter-current](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/) · [Hegel](/positioning/persons/h/hegel/) · [Gramsci](https://plato.stanford.edu/entries/gramsci/) · [Vico](https://plato.stanford.edu/entries/vico/)

@@ -37,7 +37,7 @@ The edge-of-chaos concept has been influential and contested. The influence: it 
 
 ## Langton's loops
 
-An early technical contribution. Langton's self-reproducing loops (1984) demonstrated that self-reproduction in cellular automata does not require the full complexity of von Neumann's self-reproducing automaton. A simple loop-shaped structure, governed by a small set of transition rules, can produce copies of itself on a two-dimensional grid. The loops showed that self-reproduction is achievable with minimal machinery — a demonstration that the threshold for lifelike behaviour is lower than von Neumann's construction suggested.
+An early technical contribution. Langton's self-reproducing loops (1984) demonstrated that self-reproduction in cellular automata does not require the full complexity of [von Neumann](/positioning/persons/v/von-neumann/)'s self-reproducing automaton. A simple loop-shaped structure, governed by a small set of transition rules, can produce copies of itself on a two-dimensional grid. The loops showed that self-reproduction is achievable with minimal machinery — a demonstration that the threshold for lifelike behaviour is lower than von Neumann's construction suggested.
 
 ## Where Langton stops
 

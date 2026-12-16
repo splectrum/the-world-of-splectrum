@@ -21,7 +21,7 @@ Experimental basis: [Bell's theorem](https://en.wikipedia.org/wiki/Bell%27s_theo
 
 ## Origin (1996)
 
-Rovelli diagnosed the measurement problem as resting on a mistaken assumption: that systems possess observer-independent states. The key analogy was with special relativity — Einstein dissolved the puzzles of the Lorentz transformations by dropping absolute simultaneity. RQM drops absolute quantum states. The 1996 paper was framed in information-theoretic language: a maximum of relevant information extractable from a system, and new information always acquirable.
+Rovelli diagnosed the measurement problem as resting on a mistaken assumption: that systems possess observer-independent states. The key analogy was with special relativity — [Einstein](/positioning/persons/e/einstein/) dissolved the puzzles of the Lorentz transformations by dropping absolute simultaneity. RQM drops absolute quantum states. The 1996 paper was framed in information-theoretic language: a maximum of relevant information extractable from a system, and new information always acquirable.
 
 ## Evolution
 
@@ -29,7 +29,7 @@ Rovelli diagnosed the measurement problem as resting on a mistaken assumption: t
 
 **Transcendental reading** (Bitbol, 2007, 2010). The first sustained philosophical framework for RQM. Bitbol replaced "physical observers" with functional reference frames and interpreted RQM's relationalism through transcendental philosophy — expressing the conditions of possibility of quantum experience rather than claims about things-in-themselves. His transcendental structuralism occupies a position between naive realism and pure instrumentalism.
 
-**"Rovelli's World"** (van Fraassen, 2010). The central philosophical challenge. If facts are relative, what connects different observers' accounts? Van Fraassen proposed a postulate linking perspectives — without it, observer accounts float free, threatening intersubjectivity. He concluded consistency could be maintained, but the cross-perspective problem became the defining issue for the next decade.
+**"Rovelli's World"** ([van Fraassen](/positioning/persons/v/van-fraassen/), 2010). The central philosophical challenge. If facts are relative, what connects different observers' accounts? Van Fraassen proposed a postulate linking perspectives — without it, observer accounts float free, threatening intersubjectivity. He concluded consistency could be maintained, but the cross-perspective problem became the defining issue for the next decade.
 
 **Wigner's friend sharpened** (Frauchiger and Renner, 2018; Brukner, 2018). Frauchiger-Renner showed that three assumptions — universal quantum mechanics, single outcomes, transferable certainty between agents — cannot all hold. Brukner derived a Bell-type inequality showing that universal QM, locality, freedom of choice, and observer-independent facts are mutually incompatible — stronger than standard Bell. RQM survives both by dropping observer-independent facts. Experimental support: Bong et al. (2020, *Nature Physics*).
 

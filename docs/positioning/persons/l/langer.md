@@ -9,7 +9,7 @@ description: "American philosopher of art and mind: discursive and presentationa
 
 # Susanne K. Langer (1895–1985)
 
-Langer argued that not all meaning is the kind that language carries. Words are a *discursive* symbolism: they have a vocabulary and a grammar, string into sentences, and break down into units with settled meanings. But art, ritual, and myth work differently — they are *presentational* symbolism, apprehended whole, their elements meaning nothing apart from the pattern they compose. What this non-discursive symbolism articulates, Langer held, is the life of feeling: a piece of music or a painting presents the *forms* of feeling — its motion, tension, and resolution — with a precision that words, built for another purpose, cannot reach. She made this the basis of a general theory of art, defining a work of art as "the creation of forms symbolic of human feeling," and late in life extended it downward into a vast, unfinished philosophy of mind that sought the roots of feeling in organic life. She built on Ernst Cassirer's philosophy of symbolic forms but turned it toward the one form Cassirer had left least developed — art — and toward the question of feeling he had not pursued.
+Langer argued that not all meaning is the kind that language carries. Words are a *discursive* symbolism: they have a vocabulary and a grammar, string into sentences, and break down into units with settled meanings. But art, ritual, and myth work differently — they are *presentational* symbolism, apprehended whole, their elements meaning nothing apart from the pattern they compose. What this non-discursive symbolism articulates, Langer held, is the life of feeling: a piece of music or a painting presents the *forms* of feeling — its motion, tension, and resolution — with a precision that words, built for another purpose, cannot reach. She made this the basis of a general theory of art, defining a work of art as "the creation of forms symbolic of human feeling," and late in life extended it downward into a vast, unfinished philosophy of mind that sought the roots of feeling in organic life. She built on [Ernst Cassirer](/positioning/persons/c/cassirer/)'s philosophy of symbolic forms but turned it toward the one form Cassirer had left least developed — art — and toward the question of feeling he had not pursued.
 
 ---
 
@@ -62,4 +62,4 @@ And it is a theory of feeling, not of the other things art carries. By making th
 
 ---
 
-See also: [Symbolic forms](/positioning/subjects/s/symbolic-forms/) · [Music and meaning](/positioning/subjects/m/music-and-meaning/) · [Cassirer](/positioning/persons/c/cassirer/) · [Whitehead](/positioning/persons/w/whitehead/) · [Goodman](/positioning/persons/g/goodman/)
+See also: [Symbolic forms](/positioning/subjects/s/symbolic-forms/) · [Music and meaning](/positioning/subjects/m/music-and-meaning/) · [Whitehead](/positioning/persons/w/whitehead/) · [Goodman](/positioning/persons/g/goodman/)

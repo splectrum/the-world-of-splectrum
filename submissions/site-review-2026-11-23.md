@@ -35,7 +35,7 @@ Unlinked, not unused; drop none. Each page's hook is where its depth goes, shape
 - Same story on many pages: units of selection (6 persons), evolutionary psychology (3), measurement problem / many-worlds (5), Mendelian–biometrician debate (4). One home each; no subject holds the interpretations of quantum mechanics.
 - Review notes and self-narration in prose (~30 pages).
 - See also entries with no body support (~120 pages across slices).
-- External links where an internal page exists (~60); unlinked first mentions with pages (~40); misleading link labels (Hutchinson→Wiener).
+- Unlinked first mentions with pages (~40); misleading link labels (Hutchinson→Wiener).
 - Reserved word "seed" as metaphor (9 places).
 - Descriptions: ~100 are dash-fragment lists, not sentences; title date formats ("b. 1946" vs "1954–"); index labels (Ostrom "political economist", Nagel keywords, dates).
 - Simple fixes listed by each reviewer (typos, repetitions, broken parenthesis, trailing slash).

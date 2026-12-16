@@ -41,7 +41,7 @@ This separates Marcuse from orthodox Marxist aesthetics (which subordinates art 
 
 ## Eros and civilisation
 
-[*Eros and Civilization*](https://en.wikipedia.org/wiki/Eros_and_Civilization) (1955) rereads Freud against Freud. Freud argued that civilisation requires the repression of instinctual drives (Eros, the life instincts) — that the price of culture is permanent renunciation. Marcuse distinguishes between basic repression (the minimum constraint any society requires) and surplus repression (the additional constraint imposed by a particular form of domination — what he calls the "performance principle," the capitalist organisation of labour and pleasure).
+[*Eros and Civilization*](https://en.wikipedia.org/wiki/Eros_and_Civilization) (1955) rereads [Freud](/positioning/persons/f/freud/) against Freud. Freud argued that civilisation requires the repression of instinctual drives (Eros, the life instincts) — that the price of culture is permanent renunciation. Marcuse distinguishes between basic repression (the minimum constraint any society requires) and surplus repression (the additional constraint imposed by a particular form of domination — what he calls the "performance principle," the capitalist organisation of labour and pleasure).
 
 The argument is that advanced industrial society maintains far more repression than is technically necessary. The productive capacity already exists to reduce toil and expand the domain of free activity — but the surplus repression continues because it serves the interests of domination, not the requirements of civilisation. A non-repressive civilisation is not a fantasy but a suppressed possibility.
 

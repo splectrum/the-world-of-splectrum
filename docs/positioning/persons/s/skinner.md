@@ -33,7 +33,7 @@ His deepest and most distinctive idea is **selection by consequences**. Just as 
 
 ## Verbal Behavior
 
-In *Verbal Behavior* (1957) Skinner attempted a full operant account of language, analysing it not by grammatical structure but by its functional relation to circumstances and consequences: *mands* (controlled by need, reinforced by getting what is asked), *tacts* (controlled by an object, reinforced by social agreement), *echoics* (reinforced imitation). Language, on this view, is behaviour shaped by contingencies rather than a system of innate rules. Noam Chomsky's 1959 review attacked it as inadequate to language's structure and productivity — a review that became emblematic of the cognitive turn, and which is taken up on Chomsky's page and the [behaviourism](/positioning/subjects/b/behaviourism/) page rather than here.
+In *Verbal Behavior* (1957) Skinner attempted a full operant account of language, analysing it not by grammatical structure but by its functional relation to circumstances and consequences: *mands* (controlled by need, reinforced by getting what is asked), *tacts* (controlled by an object, reinforced by social agreement), *echoics* (reinforced imitation). Language, on this view, is behaviour shaped by contingencies rather than a system of innate rules. [Noam Chomsky](/positioning/persons/c/chomsky/)'s 1959 review attacked it as inadequate to language's structure and productivity — a review that became emblematic of the cognitive turn, and which is taken up on Chomsky's page and the [behaviourism](/positioning/subjects/b/behaviourism/) page rather than here.
 
 ---
 

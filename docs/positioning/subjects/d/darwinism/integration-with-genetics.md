@@ -9,7 +9,7 @@ lastmod: 2026-05-26
 
 # The Integration with Genetics
 
-Darwin knew that natural selection required inheritance but could not explain how inheritance worked. His own theory of "pangenesis" — circulating particles from every cell contributing to the germ cells — was not borne out. The mechanism he identified was real; the substrate it operated on remained unknown during his lifetime. The integration of Darwinian selection with a working theory of inheritance took six decades, from the rediscovery of Mendel's work in 1900 to the consolidation of the Modern Synthesis by the late 1940s.
+[Darwin](/positioning/persons/d/darwin/) knew that natural selection required inheritance but could not explain how inheritance worked. His own theory of "pangenesis" — circulating particles from every cell contributing to the germ cells — was not borne out. The mechanism he identified was real; the substrate it operated on remained unknown during his lifetime. The integration of Darwinian selection with a working theory of inheritance took six decades, from the rediscovery of Mendel's work in 1900 to the consolidation of the Modern Synthesis by the late 1940s.
 
 ## Mendel and the rediscovery
 
@@ -72,4 +72,4 @@ The molecular era opened evolutionary biology to new kinds of evidence (molecula
 
 ---
 
-See also: [Darwin](/positioning/persons/d/darwin/) · [The mechanism](/positioning/subjects/d/darwinism/the-mechanism/) · [After the Synthesis](/positioning/subjects/d/darwinism/after-the-synthesis/)
+See also: [The mechanism](/positioning/subjects/d/darwinism/the-mechanism/) · [After the Synthesis](/positioning/subjects/d/darwinism/after-the-synthesis/)

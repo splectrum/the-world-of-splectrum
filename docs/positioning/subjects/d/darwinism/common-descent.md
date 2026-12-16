@@ -9,7 +9,7 @@ lastmod: 2026-05-26
 
 # Common Descent
 
-Common descent is the thesis that all living things share historical ancestry — that the diversity of life has arisen through branching from common ancestors, ultimately from a single origin. It is related to but distinct from natural selection. Selection is one mechanism by which descent produces diversity; descent itself is the historical claim about shared kinship. Darwin could have been wrong about the mechanism and right about the kinship, or right about both; the two theses have different evidence bases and different histories of acceptance.
+Common descent is the thesis that all living things share historical ancestry — that the diversity of life has arisen through branching from common ancestors, ultimately from a single origin. It is related to but distinct from natural selection. Selection is one mechanism by which descent produces diversity; descent itself is the historical claim about shared kinship. [Darwin](/positioning/persons/d/darwin/) could have been wrong about the mechanism and right about the kinship, or right about both; the two theses have different evidence bases and different histories of acceptance.
 
 Darwin stated the thesis in the closing pages of *On the Origin of Species* (1859): "I should infer from analogy that probably all the organic beings which have ever lived on this earth have descended from some one primordial form, into which life was first breathed." The claim was radical in 1859. By the early twentieth century it was the consensus of biology. The evidence base has continued to accumulate since, from comparative anatomy through molecular phylogenetics, each new line of evidence independently supporting the same picture.
 
@@ -48,4 +48,4 @@ Darwin stated the thesis in the closing pages of *On the Origin of Species* (185
 
 ---
 
-See also: [Darwin](/positioning/persons/d/darwin/) · [Wallace](/positioning/persons/w/wallace/) · [Lyell](/positioning/persons/l/lyell/) · [The mechanism](/positioning/subjects/d/darwinism/the-mechanism/) · [The integration with genetics](/positioning/subjects/d/darwinism/integration-with-genetics/)
+See also: [Wallace](/positioning/persons/w/wallace/) · [Lyell](/positioning/persons/l/lyell/) · [The mechanism](/positioning/subjects/d/darwinism/the-mechanism/) · [The integration with genetics](/positioning/subjects/d/darwinism/integration-with-genetics/)

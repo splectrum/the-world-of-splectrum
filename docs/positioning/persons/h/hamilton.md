@@ -29,7 +29,7 @@ Died 7 March 2000, aged sixty-three, from complications of malaria contracted du
 
 "The genetical evolution of social behaviour" (I and II, *Journal of Theoretical Biology*, 1964). The two papers that founded the modern study of social evolution.
 
-The problem: how can natural selection favour a behaviour that reduces the actor's own reproductive success? Darwin noted the difficulty with sterile insect castes; Fisher and Haldane had gestured at the answer (Haldane's quip about laying down his life for two brothers or eight cousins), but neither had formalised it.
+The problem: how can natural selection favour a behaviour that reduces the actor's own reproductive success? Darwin noted the difficulty with sterile insect castes; [Fisher](/positioning/persons/f/fisher/) and [Haldane](/positioning/persons/h/haldane/) had gestured at the answer (Haldane's quip about laying down his life for two brothers or eight cousins), but neither had formalised it.
 
 Hamilton's solution: an allele for altruism can spread if the benefit to recipients, weighted by their probability of carrying the same allele (which correlates with relatedness), exceeds the cost to the actor. The rule — rB > C — is exact under certain assumptions and gives a quantitative prediction for when altruism, spite, selfishness, and mutual benefit are each favoured by selection.
 

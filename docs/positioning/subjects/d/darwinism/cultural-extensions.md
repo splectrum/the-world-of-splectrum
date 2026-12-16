@@ -51,7 +51,7 @@ The strongest claim about the scope of Darwinian thinking is universal Darwinism
 
 The opposing view holds that genuine Darwinian dynamics require specific conditions that not all cumulative-change domains meet. Sperber argued that culture lacks the high-fidelity replication that makes biological evolution Darwinian. Lewontin maintained that extending Darwinian logic beyond biology conflates the mechanism with a metaphor. The question is whether the variation-selection-retention pattern picks out a real, substrate-neutral process or whether "selection" in non-biological domains is an analogy that obscures more than it reveals.
 
-Universal Darwinism is a contested philosophical position, not a scientific consensus. Its proponents see it as the natural extension of Darwin's insight; its critics see it as an overextension that flattens important differences between domains.
+Universal Darwinism is a contested philosophical position, not a scientific consensus. Its proponents see it as the natural extension of [Darwin](/positioning/persons/d/darwin/)'s insight; its critics see it as an overextension that flattens important differences between domains.
 
 ## Where the analogies are productive and where they break
 

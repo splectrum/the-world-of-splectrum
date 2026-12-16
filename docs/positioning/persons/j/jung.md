@@ -9,7 +9,7 @@ description: "Carl Jung's analytical psychology: the collective unconscious and 
 
 # Carl Gustav Jung (1875–1961)
 
-Jung founded analytical psychology, a depth psychology that broke from Freud over the nature of the unconscious. Beneath the personal unconscious of a single life, Jung posited a collective unconscious: a shared, inherited substratum whose structuring patterns — the archetypes — surface across the myths, religions, and dreams of all peoples. The work of a life, on his account, is individuation: the integration of conscious and unconscious into a whole centred on the Self.
+Jung founded analytical psychology, a depth psychology that broke from [Freud](/positioning/persons/f/freud/) over the nature of the unconscious. Beneath the personal unconscious of a single life, Jung posited a collective unconscious: a shared, inherited substratum whose structuring patterns — the archetypes — surface across the myths, religions, and dreams of all peoples. The work of a life, on his account, is individuation: the integration of conscious and unconscious into a whole centred on the Self.
 
 [Carl Gustav Jung](https://en.wikipedia.org/wiki/Carl_Jung) was born in Kesswil, in north-eastern Switzerland, the son of a Reformed pastor; the pastoral, theological background left a lasting mark — a lifelong tension between scientific empiricism and symbolic, spiritual inquiry. He took his medical degree at Basel and turned to psychiatry under [Eugen Bleuler](https://en.wikipedia.org/wiki/Eugen_Bleuler) at the Burghölzli clinic in Zürich, where his *word-association experiments* gave empirical grounding to the concept of the *complex*. From 1906 he was Freud's close collaborator and designated heir, and the first president of the International Psychoanalytic Association (1910). The break came in 1912–13, over the libido and much else. There followed an intense, near-psychotic period Jung called his "confrontation with the unconscious," recorded in the visionary manuscript published posthumously as *The Red Book*. From the 1920s he worked as an independent theorist at Küsnacht and at his tower at Bollingen, travelled widely (Africa, the American Southwest, India), and turned his late work toward alchemy, religion, and synchronicity. He died in Zürich in 1961.
 
@@ -73,4 +73,4 @@ Jung's corpus carries several genuine controversies. The **collective unconsciou
 
 ---
 
-See also: [Psychoanalysis](/positioning/subjects/p/psychoanalysis/) · [Freud](/positioning/persons/f/freud/) · [Pauli](/positioning/persons/p/pauli/) · [Kant](/positioning/persons/k/kant/) · [Schopenhauer](/positioning/persons/s/schopenhauer/) · [Nietzsche](/positioning/persons/n/nietzsche/)
+See also: [Psychoanalysis](/positioning/subjects/p/psychoanalysis/) · [Pauli](/positioning/persons/p/pauli/) · [Kant](/positioning/persons/k/kant/) · [Schopenhauer](/positioning/persons/s/schopenhauer/) · [Nietzsche](/positioning/persons/n/nietzsche/)

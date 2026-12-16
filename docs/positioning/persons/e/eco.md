@@ -11,7 +11,7 @@ description: "Umberto Eco, the semiotician who systematised the field and then s
 
 Eco was the rare figure who gave semiotics both one of its most complete theoretical systems and its most influential check against its own excesses — and who then reached an audience far beyond the academy as a novelist. His career describes an arc from the celebration of interpretive openness to the insistence that interpretation has limits.
 
-[Umberto Eco](https://en.wikipedia.org/wiki/Umberto_Eco) (1932–2016), Italian semiotician, philosopher, and novelist, born in Alessandria. He took a doctorate on the aesthetics of Thomas Aquinas at Turin, worked in television and publishing, and became professor of semiotics at the University of Bologna, where he founded its programme in the discipline. *The Name of the Rose* (1980) made him internationally famous; he kept writing fiction and essays — and serious semiotic theory — until his death.
+[Umberto Eco](https://en.wikipedia.org/wiki/Umberto_Eco) (1932–2016), Italian semiotician, philosopher, and novelist, born in Alessandria. He took a doctorate on the aesthetics of [Thomas Aquinas](/positioning/persons/a/aquinas/) at Turin, worked in television and publishing, and became professor of semiotics at the University of Bologna, where he founded its programme in the discipline. *The Name of the Rose* (1980) made him internationally famous; he kept writing fiction and essays — and serious semiotic theory — until his death.
 
 ---
 
@@ -25,7 +25,7 @@ Eco was the rare figure who gave semiotics both one of its most complete theoret
 
 **The model reader.** Eco's *model reader* is the reader a text constructs and presupposes — the competence the text calls for and the standard against which an interpretation answers. It is the device by which he held openness and constraint together: a text invites readings, but not just any reading, because it builds the reader it requires.
 
-**Unlimited semiosis.** Eco named Peirce's endless chain of interpretants "unlimited semiosis" — every sign giving rise to a further sign — and spent much of his later work distinguishing this productive openness of the sign-process from the licence to read a particular text however one likes.
+**Unlimited semiosis.** Eco named [Peirce](/positioning/persons/p/peirce/)'s endless chain of interpretants "unlimited semiosis" — every sign giving rise to a further sign — and spent much of his later work distinguishing this productive openness of the sign-process from the licence to read a particular text however one likes.
 
 ---
 
@@ -44,4 +44,4 @@ Eco's lifelong subject is the tension between openness and constraint, and he ne
 
 ---
 
-See also: [Semiotics](/positioning/subjects/s/semiotics/) · [Peirce](/positioning/persons/p/peirce/) · [Barthes](/positioning/persons/b/barthes/) · [Jakobson](/positioning/persons/j/jakobson/)
+See also: [Semiotics](/positioning/subjects/s/semiotics/) · [Barthes](/positioning/persons/b/barthes/) · [Jakobson](/positioning/persons/j/jakobson/)

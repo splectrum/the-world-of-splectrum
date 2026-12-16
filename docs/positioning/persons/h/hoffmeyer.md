@@ -17,7 +17,7 @@ Hoffmeyer turned biosemiotics from a programme into a developed theory of life. 
 
 ## Key concepts
 
-**Signs from the cell upward.** Hoffmeyer's central claim is that semiosis is not confined to animals with nervous systems but runs through the whole of life, beginning in the molecular signalling of the single cell — life and semiosis are coextensive. It is the most expansive claim the tradition has made, and its most contested. Building on Peirce's triadic sign and Uexküll's Umwelt, he carried Sebeok's programme into a systematic theory (*Signs of Meaning in the Universe*, 1993; English 1996).
+**Signs from the cell upward.** Hoffmeyer's central claim is that semiosis is not confined to animals with nervous systems but runs through the whole of life, beginning in the molecular signalling of the single cell — life and semiosis are coextensive. It is the most expansive claim the tradition has made, and its most contested. Building on [Peirce](/positioning/persons/p/peirce/)'s triadic sign and [Uexküll](/positioning/persons/v/von-uexkull/)'s Umwelt, he carried [Sebeok](/positioning/persons/s/sebeok/)'s programme into a systematic theory (*Signs of Meaning in the Universe*, 1993; English 1996).
 
 **Semiotic freedom.** The depth of meaning a living system can produce and interpret — and the degree to which its responses are open rather than fixed. Hoffmeyer held that semiotic freedom tends to increase over evolutionary time — on his account, the long arc of life runs toward creatures that can mean and read more.
 
@@ -42,4 +42,4 @@ Hoffmeyer's reach is the source of both his influence and the dispute around him
 
 ---
 
-See also: [Semiotics](/positioning/subjects/s/semiotics/) · [Biosemiotics](/positioning/subjects/b/biosemiotics/) · [von Uexküll](/positioning/persons/v/von-uexkull/) · [Sebeok](/positioning/persons/s/sebeok/) · [Peirce](/positioning/persons/p/peirce/) · [Bateson](/positioning/persons/b/bateson/)
+See also: [Semiotics](/positioning/subjects/s/semiotics/) · [Biosemiotics](/positioning/subjects/b/biosemiotics/) · [Bateson](/positioning/persons/b/bateson/)

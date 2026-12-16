@@ -15,7 +15,7 @@ Dennett was a philosopher whose career-long programme was to show that the pheno
 
 ## Life
 
-Born 28 March 1942 in Boston, Massachusetts. His father, Daniel C. Dennett Jr., was a counter-intelligence agent who worked in Beirut during the Second World War (the family lived in Lebanon for part of Dennett's early childhood) and died in a plane crash in Ethiopia in 1947 when Dennett was five. Grew up in the Boston area. BA in philosophy from Harvard (1963), where he studied with W. V. O. Quine. DPhil from the University of Oxford (1965), under Gilbert Ryle — the philosopher whose *The Concept of Mind* (1949) had already attacked the Cartesian "ghost in the machine." Ryle's influence is visible throughout Dennett's work: the strategy of dissolving philosophical problems by showing they rest on a confused picture.
+Born 28 March 1942 in Boston, Massachusetts. His father, Daniel C. Dennett Jr., was a counter-intelligence agent who worked in Beirut during the Second World War (the family lived in Lebanon for part of Dennett's early childhood) and died in a plane crash in Ethiopia in 1947 when Dennett was five. Grew up in the Boston area. BA in philosophy from Harvard (1963), where he studied with W. V. O. Quine. DPhil from the University of Oxford (1965), under [Gilbert Ryle](/positioning/persons/r/ryle/) — the philosopher whose *The Concept of Mind* (1949) had already attacked the Cartesian "ghost in the machine." Ryle's influence is visible throughout Dennett's work: the strategy of dissolving philosophical problems by showing they rest on a confused picture.
 
 Joined Tufts University in 1971 and remained for his entire career — University Professor, Austin B. Fletcher Professor of Philosophy, co-director of the Center for Cognitive Studies. Also held visiting positions at Oxford, the École Normale Supérieure, the London School of Economics, and elsewhere.
 
@@ -39,7 +39,7 @@ The position is instrumentalist about mental states, in a carefully qualified se
 
 Dennett's alternative: the multiple drafts model. There is no central observer and no single stream of consciousness. The brain produces multiple parallel "drafts" of perceptual narrative, none of which is the canonical version. What we experience as a unified stream of consciousness is a retrospective construction — an edited narrative assembled after the fact, not a live broadcast witnessed by an inner audience.
 
-The theory was widely discussed and widely contested. Critics — including [Thomas Nagel](/positioning/persons/n/nagel/), David Chalmers, and [John Searle](/positioning/persons/s/searle/) — argued that Dennett's account explains the functional and behavioural aspects of consciousness but fails to address subjective experience itself: what it is like to be conscious, the "hard problem" (Chalmers' term). Dennett regarded the hard problem as itself a confusion — an artefact of the Cartesian picture rather than a genuine explanatory gap. The dispute remains one of the central divisions in philosophy of mind.
+The theory was widely discussed and widely contested. Critics — including [Thomas Nagel](/positioning/persons/n/nagel/), [David Chalmers](/positioning/persons/c/chalmers/), and [John Searle](/positioning/persons/s/searle/) — argued that Dennett's account explains the functional and behavioural aspects of consciousness but fails to address subjective experience itself: what it is like to be conscious, the "hard problem" (Chalmers' term). Dennett regarded the hard problem as itself a confusion — an artefact of the Cartesian picture rather than a genuine explanatory gap. The dispute remains one of the central divisions in philosophy of mind.
 
 ---
 
@@ -47,7 +47,7 @@ The theory was widely discussed and widely contested. Critics — including [Tho
 
 *Darwin's Dangerous Idea: Evolution and the Meanings of Life* (Simon & Schuster, 1995). The book Dennett considered his most important.
 
-The central claim: natural selection is an algorithmic process — a procedure that, given the right inputs (variation, selection, retention), produces cumulative adaptive change regardless of the substrate. It is substrate-neutral: wherever replicators vary and face differential survival, the algorithm runs. Darwin's idea is "dangerous" because this generality threatens every domain that claims exemption from mechanical explanation — mind, culture, meaning, morality.
+The central claim: natural selection is an algorithmic process — a procedure that, given the right inputs (variation, selection, retention), produces cumulative adaptive change regardless of the substrate. It is substrate-neutral: wherever replicators vary and face differential survival, the algorithm runs. [Darwin](/positioning/persons/d/darwin/)'s idea is "dangerous" because this generality threatens every domain that claims exemption from mechanical explanation — mind, culture, meaning, morality.
 
 Dennett distinguished "cranes" (explanatory devices that work from below, through mechanism) from "skyhooks" (explanatory devices that appeal to something outside the causal order — miracles, vital forces, irreducible consciousness). His programme was systematically anti-skyhook: every apparent skyhook, on examination, turns out to be a crane in disguise.
 

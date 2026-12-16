@@ -11,7 +11,7 @@ description: "Murdoch argued that moral life depends on quality of perception �
 
 Murdoch put perception before action. Moral life is not primarily about dramatic moments of choice but about the continuous, largely invisible quality of how we see other people and the world. "Attention" — a just and loving gaze directed upon an individual reality — is the capacity on which everything else depends. Art trains it. Ego obstructs it. The Good is what you see when the obstructions clear.
 
-[Iris Murdoch](https://plato.stanford.edu/entries/murdoch/) (1919–1999). Philosopher and novelist — twenty-six novels alongside the philosophical works. Born in Dublin, raised in London, studied at Oxford (Somerville College) where she overlapped with Philippa Foot, Elizabeth Anscombe, and Mary Midgley during the war years when many male students were absent. Briefly worked with UNRRA in postwar Europe, where she encountered existentialism firsthand. Fellow of St Anne's College, Oxford, from 1948. Her philosophical career produced a distinctive synthesis of Plato, Simone Weil, and the critique of both existentialism and British moral philosophy. Her fiction won the Booker Prize (*The Sea, The Sea*, 1978).
+[Iris Murdoch](https://plato.stanford.edu/entries/murdoch/) (1919–1999). Philosopher and novelist — twenty-six novels alongside the philosophical works. Born in Dublin, raised in London, studied at Oxford (Somerville College) where she overlapped with [Philippa Foot](/positioning/persons/f/foot/), Elizabeth Anscombe, and Mary Midgley during the war years when many male students were absent. Briefly worked with UNRRA in postwar Europe, where she encountered existentialism firsthand. Fellow of St Anne's College, Oxford, from 1948. Her philosophical career produced a distinctive synthesis of [Plato](/positioning/persons/p/plato/), Simone Weil, and the critique of both existentialism and British moral philosophy. Her fiction won the Booker Prize (*The Sea, The Sea*, 1978).
 
 ---
 
@@ -55,7 +55,7 @@ The novels embody a tension her philosophy does not fully resolve. Murdoch's phi
 
 Attention as moral foundation captures something most moral theories miss: the continuous texture of moral life between dramatic choice-moments. And the connection between moral and aesthetic perception — both requiring the same self-forgetful quality — is genuinely productive.
 
-But Murdoch's framework is centred on perception; action is treated as derivative. The gap between seeing clearly and acting on what you see is larger than she acknowledges. Her framework has little to say about weakness of will, structural constraint, or situations where correct perception alone cannot produce correct action. Critics — Nussbaum most sharply — press the question of whether the obstacles to moral perception are always intrapsychic (the ego's fantasies) or whether many are socially produced in ways that individual unselfing cannot reach. The question remains open.
+But Murdoch's framework is centred on perception; action is treated as derivative. The gap between seeing clearly and acting on what you see is larger than she acknowledges. Her framework has little to say about weakness of will, structural constraint, or situations where correct perception alone cannot produce correct action. Critics — [Nussbaum](/positioning/persons/n/nussbaum/) most sharply — press the question of whether the obstacles to moral perception are always intrapsychic (the ego's fantasies) or whether many are socially produced in ways that individual unselfing cannot reach. The question remains open.
 
 ---
 
@@ -69,4 +69,4 @@ But Murdoch's framework is centred on perception; action is treated as derivativ
 
 ---
 
-See also: [The standing of aesthetics in philosophy](/positioning/subjects/a/aesthetics-in-philosophy/) · [The counter-current](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/) · [Weil](https://plato.stanford.edu/entries/simone-weil/) · [Foot](/positioning/persons/f/foot/) · [Williams](/positioning/persons/w/williams-b/) · [Plato](/positioning/persons/p/plato/)
+See also: [The standing of aesthetics in philosophy](/positioning/subjects/a/aesthetics-in-philosophy/) · [The counter-current](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/) · [Weil](https://plato.stanford.edu/entries/simone-weil/) · [Williams](/positioning/persons/w/williams-b/)

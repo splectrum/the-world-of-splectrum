@@ -9,7 +9,7 @@ description: "Thomas Sebeok made semiotics a science of life: he coined zoosemio
 
 # Thomas A. Sebeok (1920–2001)
 
-Sebeok pulled the study of signs out of its human and linguistic confines and made it a science of life. He coined *zoosemiotics* for the sign-behaviour of animals, then pressed on into *biosemiotics* — sign processes across the whole living world — reviving the half-forgotten biologist Jakob von Uexküll and grounding the field in Peirce's triadic sign rather than Saussure's language-bound one. As much organiser as theorist, he built the institutions a new field needed.
+Sebeok pulled the study of signs out of its human and linguistic confines and made it a science of life. He coined *zoosemiotics* for the sign-behaviour of animals, then pressed on into *biosemiotics* — sign processes across the whole living world — reviving the half-forgotten biologist [Jakob von Uexküll](/positioning/persons/v/von-uexkull/) and grounding the field in [Peirce](/positioning/persons/p/peirce/)'s triadic sign rather than [Saussure](/positioning/persons/s/saussure/)'s language-bound one. As much organiser as theorist, he built the institutions a new field needed.
 
 [Thomas Albert Sebeok](https://en.wikipedia.org/wiki/Thomas_A._Sebeok) (born Sebők Tamás, 1920–2001), Hungarian-born American linguist and semiotician. Born in Budapest, he emigrated to the United States, took a BA at the University of Chicago (1941) and an MA and PhD at Princeton (1943, 1945) in anthropological linguistics — studying under [Roman Jakobson](/positioning/persons/j/jakobson/), with a dissertation on the Finnish and Hungarian case systems. He joined Indiana University in 1943, where he founded the Department of Uralic and Altaic Studies and directed the Research Center for Language and Semiotic Studies until his retirement in 1991; he died in Bloomington. As founding editor of the journal *Semiotica* (1969) and of vast reference series, he did as much to organise semiotics as a discipline as to theorise it.
 
@@ -48,4 +48,4 @@ Sebeok's achievement is breadth — he carried the sign across the whole living 
 
 ---
 
-See also: [Semiotics](/positioning/subjects/s/semiotics/) · [Biosemiotics](/positioning/subjects/b/biosemiotics/) · [von Uexküll](/positioning/persons/v/von-uexkull/) · [Hoffmeyer](/positioning/persons/h/hoffmeyer/) · [Peirce](/positioning/persons/p/peirce/)
+See also: [Semiotics](/positioning/subjects/s/semiotics/) · [Biosemiotics](/positioning/subjects/b/biosemiotics/) · [Hoffmeyer](/positioning/persons/h/hoffmeyer/)

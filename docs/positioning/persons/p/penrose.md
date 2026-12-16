@@ -31,7 +31,7 @@ Hawking extended the technique to cosmology, proving that the expanding universe
 
 ## The low-entropy beginning
 
-Penrose quantified a problem that the arrow of time depends on: the early universe was in a state of extraordinarily low entropy. Boltzmann's statistical mechanics explains why entropy increases — there are more high-entropy configurations than low-entropy ones — but it does not explain why the universe started in so special a state. Without the low-entropy beginning, there would be no gradient for entropy to increase along, and no arrow of time.
+Penrose quantified a problem that the arrow of time depends on: the early universe was in a state of extraordinarily low entropy. [Boltzmann](/positioning/persons/b/boltzmann/)'s statistical mechanics explains why entropy increases — there are more high-entropy configurations than low-entropy ones — but it does not explain why the universe started in so special a state. Without the low-entropy beginning, there would be no gradient for entropy to increase along, and no arrow of time.
 
 In *The Road to Reality* (2004) and earlier in *The Emperor's New Mind* (1989), Penrose estimated the improbability of the initial state. The gravitational entropy of the early universe was vanishingly small: matter was spread nearly uniformly, and gravity had not yet clumped it into stars, galaxies, and black holes. Penrose calculated that the probability of the universe starting in such a state by chance is roughly 1 in 10^{10^{123}} — a number so small that it dwarfs any other improbability in physics. The calculation is contested in its details but the qualitative point is widely accepted: the low-entropy initial condition is a deep puzzle.
 
@@ -80,4 +80,4 @@ Penrose's deepest contribution to the arrow-of-time question is the quantificati
 
 ---
 
-See also: [Boltzmann](/positioning/persons/b/boltzmann/) · [Prigogine](/positioning/persons/p/prigogine/) · [Rovelli](/positioning/persons/r/rovelli/) · [Dennett](/positioning/persons/d/dennett/)
+See also: [Prigogine](/positioning/persons/p/prigogine/) · [Rovelli](/positioning/persons/r/rovelli/) · [Dennett](/positioning/persons/d/dennett/)

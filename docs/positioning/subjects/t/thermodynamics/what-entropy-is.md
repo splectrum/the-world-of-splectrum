@@ -19,11 +19,11 @@ Entropy is not only a thermodynamic quantity: the word does technical work in in
 
 **Boltzmann's entropy** is the logarithm of the number of microscopic configurations compatible with a given macroscopic state — entropy as a count of the ways a macro-description can be realised.
 
-**Gibbs's entropy** is defined over a probability distribution across microstates rather than over a count. It is the version that generalises to cases where Boltzmann's does not apply, and [Rovelli](/positioning/persons/r/rovelli/) among others prefers it for that reason: Boltzmann's construction presupposes a system decomposable into many identical subsystems, which fails for field theory, general relativity, and the universe taken as a whole.
+**Gibbs's entropy** is defined over a probability distribution across microstates rather than over a count. It is the version that generalises to cases where [Boltzmann](/positioning/persons/b/boltzmann/)'s does not apply, and [Rovelli](/positioning/persons/r/rovelli/) among others prefers it for that reason: Boltzmann's construction presupposes a system decomposable into many identical subsystems, which fails for field theory, general relativity, and the universe taken as a whole.
 
 **Shannon's entropy** (1948) measures the uncertainty of a probability distribution over messages. Its formula is **identical to Gibbs's**. Nobody disputes the identity of expression; everything at issue concerns what follows from it.
 
-The relation between these is best stated carefully. Thermodynamic entropy is the *target*: Boltzmann's and Gibbs's quantities are **candidate definitions aiming to recover it**, and whether either succeeds is actively disputed — Foad Dizadji-Bahmani, Frigg and Stephan Hartmann, and separately Wayne Myrvold, have written on when and whether the recovery works. Treating the four as one quantity under four descriptions is a position, not a summary.
+The relation between these is best stated carefully. Thermodynamic entropy is the *target*: Boltzmann's and [Gibbs](/positioning/persons/g/gibbs/)'s quantities are **candidate definitions aiming to recover it**, and whether either succeeds is actively disputed — Foad Dizadji-Bahmani, Frigg and Stephan Hartmann, and separately Wayne Myrvold, have written on when and whether the recovery works. Treating the four as one quantity under four descriptions is a position, not a summary.
 
 ## What it measures — the interpretations
 

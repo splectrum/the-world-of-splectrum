@@ -17,7 +17,7 @@ Bateson was the most vigorous champion of Mendelian heredity in the English-spea
 
 Born 8 August 1861 in Whitby, Yorkshire, England. His father William Henry Bateson was Master of St John's College, Cambridge. Educated at Rugby School and St John's College, Cambridge (BA in natural sciences, 1883). Early research on marine biology and embryology, including fieldwork in the steppe lakes of Central Asia studying the variation of the brine shrimp *Artemia* — work that turned his attention to the problem of variation in natural populations.
 
-*Materials for the Study of Variation* (1894) — Bateson's first major book — catalogued cases of discontinuous variation: cases where organisms differ from each other not by smooth gradations but by distinct, discrete differences (extra digits, reversed symmetry, duplicated segments). The book argued that discontinuous variation, not the continuous variation Darwin emphasised, was the raw material of evolution. This put Bateson on a collision course with the biometricians before Mendel's rediscovery gave the dispute a genetic foundation.
+*Materials for the Study of Variation* (1894) — Bateson's first major book — catalogued cases of discontinuous variation: cases where organisms differ from each other not by smooth gradations but by distinct, discrete differences (extra digits, reversed symmetry, duplicated segments). The book argued that discontinuous variation, not the continuous variation [Darwin](/positioning/persons/d/darwin/) emphasised, was the raw material of evolution. This put Bateson on a collision course with the biometricians before [Mendel](/positioning/persons/m/mendel/)'s rediscovery gave the dispute a genetic foundation.
 
 After the 1900 rediscovery of Mendel's laws, Bateson became Mendel's principal English advocate. He translated Mendel's paper into English, conducted extensive breeding experiments confirming and extending Mendel's results, and defended Mendelian inheritance against the biometricians' objections with sustained, often intemperate, energy. He was appointed the first Professor of Genetics at Cambridge (1908) — the title of the chair reflecting the term he had coined. Resigned from Cambridge to become Director of the [John Innes Horticultural Institution](https://en.wikipedia.org/wiki/John_Innes_Centre) (1910–26), where he continued breeding experiments. Died 8 February 1926 in Merton, London.
 
@@ -56,4 +56,4 @@ Bateson's emphasis on discontinuous variation was prescient in ways he could not
 
 ---
 
-See also: [Mendel](/positioning/persons/m/mendel/) · [Pearson](/positioning/persons/p/pearson/) · [Fisher](/positioning/persons/f/fisher/) · [Darwinism](/positioning/subjects/d/darwinism/)
+See also: [Pearson](/positioning/persons/p/pearson/) · [Fisher](/positioning/persons/f/fisher/) · [Darwinism](/positioning/subjects/d/darwinism/)

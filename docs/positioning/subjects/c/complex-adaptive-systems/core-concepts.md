@@ -15,7 +15,7 @@ The vocabulary CAS has built for adaptive dynamics. The concepts group naturally
 
 ## The population
 
-**Agent.** A locally acting component with internal rules that shape its behaviour. The term spans a wide range — from simple genetic-algorithm bit strings to richly modeled adaptive individuals with internal models, memory, and anticipation. Holland's agent has internal models; Kauffman's emphasis falls less on the individual agent and more on the population dynamics. The range is part of what CAS is; the tradition does not settle on a single agent-definition.
+**Agent.** A locally acting component with internal rules that shape its behaviour. The term spans a wide range — from simple genetic-algorithm bit strings to richly modeled adaptive individuals with internal models, memory, and anticipation. [Holland](/positioning/persons/h/holland/)'s agent has internal models; [Kauffman](/positioning/persons/k/kauffman/)'s emphasis falls less on the individual agent and more on the population dynamics. The range is part of what CAS is; the tradition does not settle on a single agent-definition.
 
 > "An agent interacting with its environment generates internal models: a class of rules that enables the agent to anticipate the future consequences of current actions." — Holland, *Hidden Order* (1995)
 
@@ -35,7 +35,7 @@ The vocabulary CAS has built for adaptive dynamics. The concepts group naturally
 
 **Adaptation.** Agents and populations changing through feedback with environment and one another. Holland distinguishes adaptation (population-level selection of successful strategies) from learning (individual-level adjustment of internal models). Both operate in CAS; neither is primary.
 
-**Coevolution.** Agents and environments shaping each other across time. The distinction from one-sided adaptation matters: in coevolution, the environment is not a fixed backdrop against which agents adapt — it is itself composed of other agents, and their adaptations change the conditions for everyone. The fitness landscape is not static; agents' actions reshape it, and the reshaped landscape alters agents' prospects. Arthur's increasing returns in economics: small initial advantages lock in through positive feedback, producing path-dependent outcomes that are historically contingent rather than convergent.
+**Coevolution.** Agents and environments shaping each other across time. The distinction from one-sided adaptation matters: in coevolution, the environment is not a fixed backdrop against which agents adapt — it is itself composed of other agents, and their adaptations change the conditions for everyone. The fitness landscape is not static; agents' actions reshape it, and the reshaped landscape alters agents' prospects. [Arthur](/positioning/persons/a/arthur/)'s increasing returns in economics: small initial advantages lock in through positive feedback, producing path-dependent outcomes that are historically contingent rather than convergent.
 
 ---
 

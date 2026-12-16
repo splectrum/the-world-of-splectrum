@@ -23,7 +23,7 @@ The authors explicitly set assembly theory against three conceptions of time.
 
 **Newton: time as absolute backdrop.** Time is a fixed, external container in which events happen. It exists independently of the objects in it and flows uniformly. Assembly theory rejects this: time is not external to objects but constitutive of them.
 
-**Einstein: time as block universe.** In special and general relativity, past, present, and future coexist in a four-dimensional block. The flow of time is, in Einstein's phrase, a "stubbornly persistent illusion." Assembly theory rejects this too: the future is not already there, because the combinatorial space of possible constructions has not yet been explored.
+**Einstein: time as block universe.** In special and general relativity, past, present, and future coexist in a four-dimensional block. The flow of time is, in [Einstein](/positioning/persons/e/einstein/)'s phrase, a "stubbornly persistent illusion." Assembly theory rejects this too: the future is not already there, because the combinatorial space of possible constructions has not yet been explored.
 
 **Thermodynamics: time as emergent from entropy.** The arrow of time arises from the second law — the tendency of systems to move from low-entropy to high-entropy states. Time is not fundamental but emergent from statistical mechanics. Assembly theory rejects the reduction: time is fundamental and material, not an epiphenomenon of entropy increase.
 
