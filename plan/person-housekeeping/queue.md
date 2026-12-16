@@ -66,11 +66,11 @@ Whitehead (pilot, 2026-11-25), Heidegger, Wittgenstein, Rorty (2026-11-27/28), S
 | 37 | [R. G. Collingwood (1889–1943)](/positioning/persons/c/collingwood/) | 2 | 2026-10-27 | site review B: contradiction to resolve: internal contradiction; site review A10: report only what he held; the page-voice argument for the subordination thesis goes; "the charges collapse" is the page's verdict against Wollheim (closers 2) |
 | 38 | [William E. Connolly (1938–)](/positioning/persons/c/connolly/) | 2 | 2026-05-15 | site review B: SPLectrum wording residue |
 | 39 | [Daniel Dennett (1942–2024)](/positioning/persons/d/dennett/) | 2 | 2026-10-12 |  |
-| 40 | [Albert Einstein (1879–1955)](/positioning/persons/e/einstein/) | 2 | 2026-05-28 | silent on 6 April 1922; point to Bergson (Bergson round) |
+| 40 | [Albert Einstein (1879–1955)](/positioning/persons/e/einstein/) | 2 | 2026-05-28 | silent on 6 April 1922; point to Bergson (Bergson round); lead "fundamentally wrong" against body "incomplete"; principle theories (1919) relied on, missing; "biggest blunder" and the dice quotation unsourced (letter to Born worded differently?) (closers 3) |
 | 41 | [Paul Feyerabend (1924–1994)](/positioning/persons/f/feyerabend/) | 2 | 2026-05-15 |  |
 | 42 | [Karl Friston (b. 1959)](/positioning/persons/f/friston/) | 2 | 2026-08-20 | dark room: name the critics (Klein 2018? Sun and Firestone 2020?) and the reply (Friston, Thornton and Clark 2012?) (closer pilot) |
 | 43 | [Galileo Galilei (1564–1642)](/positioning/persons/g/galileo/) | 2 | 2026-10-27 | site review B: unnecessary detail (first targets) |
-| 44 | [Josiah Willard Gibbs (1839–1903)](/positioning/persons/g/gibbs/) | 2 | 2026-05-27 |  |
+| 44 | [Josiah Willard Gibbs (1839–1903)](/positioning/persons/g/gibbs/) | 2 | 2026-05-27 | *Vector Analysis* (1901) written by E. B. Wilson from his lectures, check; Planck among his European recognisers (name dropped); Frigg and Werndl, Goldstein missing; energeticists' use unsourced (closers 3) |
 | 45 | [David Hume (1711–1776)](/positioning/persons/h/hume/) | 2 | 2026-10-19 |  |
 | 46 | [Sosuke Ito](/positioning/persons/i/ito/) | 2 | 2026-09-25 |  |
 | 47 | [Artemy Kolchinsky](/positioning/persons/k/kolchinsky/) | 2 | 2026-09-15 |  |
@@ -119,14 +119,14 @@ Whitehead (pilot, 2026-11-25), Heidegger, Wittgenstein, Rorty (2026-11-27/28), S
 | 90 | [Benedetto Croce (1866–1952)](/positioning/persons/c/croce/) | 1 | 2026-06-11 | site review A10: report only what he held; the page-voice argument for the subordination thesis goes; "as one critic put it, 'a domain of fancy…'" has no source (closer pilot) |
 | 91 | [Lee Cronin (1973–)](/positioning/persons/c/cronin/) | 1 | 2026-05-26 | named critics of assembly theory (Zenil, Hazen, Benner, Tour) missing (closers 2) |
 | 92 | [Louis de Broglie (1892–1987)](/positioning/persons/d/de-broglie/) | 1 | 2026-05-28 | Nobel 1929 "three years after" confirmation the page dates to 1927; "biographers" unnamed (closers 2) |
-| 93 | [Émile Durkheim (1858–1917)](/positioning/persons/d/durkheim/) | 1 | 2026-09-09 |  |
-| 94 | [Arthur Eddington (1882–1944)](/positioning/persons/e/eddington/) | 1 | 2026-05-27 |  |
+| 93 | [Émile Durkheim (1858–1917)](/positioning/persons/d/durkheim/) | 1 | 2026-09-09 | who presses structure and agency (Giddens? Archer? unchecked) (closers 3) |
+| 94 | [Arthur Eddington (1882–1944)](/positioning/persons/e/eddington/) | 1 | 2026-05-27 | Chandrasekhar quotation unsourced, their 1935 dispute missing; critics of the idealism unnamed (closers 3) |
 | 95 | [Gerald Edelman (1929–2014)](/positioning/persons/e/edelman/) | 1 | 2026-10-12 |  |
-| 96 | [Hugh Everett III (1930–1982)](/positioning/persons/e/everett/) | 1 | 2026-05-28 |  |
-| 97 | [Johann Gottlieb Fichte (1762–1814)](/positioning/persons/f/fichte/) | 1 | 2026-05-15 | site review B: SPLectrum wording residue; Kant linked three times l.12–14 (gaps run) |
-| 98 | [Jerry Fodor (1935–2017)](/positioning/persons/f/fodor/) | 1 | 2026-05-28 | does not name Kim (gaps run) |
+| 96 | [Hugh Everett III (1930–1982)](/positioning/persons/e/everett/) | 1 | 2026-05-28 | pressers of the preferred-basis problem unnamed; Albert's work not cited (closers 3) |
+| 97 | [Johann Gottlieb Fichte (1762–1814)](/positioning/persons/f/fichte/) | 1 | 2026-05-15 | site review B: SPLectrum wording residue; Kant linked three times l.12–14 (gaps run); Hegel's objection of 1801 missing; Schelling's work not named (closers 3) |
+| 98 | [Jerry Fodor (1935–2017)](/positioning/persons/f/fodor/) | 1 | 2026-05-28 | does not name Kim (gaps run); "First Law" quotation to check against *The Modularity of Mind*; "Elliot Sober" misspelled and linked twice (closers 3) |
 | 99 | [Gottlob Frege (1848–1925)](/positioning/persons/f/frege/) | 1 | 2026-05-15 |  |
-| 100 | [Allan Gibbard (1942–)](/positioning/persons/g/gibbard/) | 1 | 2026-07-03 |  |
+| 100 | [Allan Gibbard (1942–)](/positioning/persons/g/gibbard/) | 1 | 2026-07-03 | critics unnamed, twice (Schroeder? Dreier? unchecked) (closers 3) |
 | 101 | [Gilbert Harman (1938–2021)](/positioning/persons/h/harman/) | 1 | 2026-07-03 |  |
 | 102 | [Werner Heisenberg (1901–1976)](/positioning/persons/h/heisenberg/) | 1 | 2026-05-28 |  |
 | 103 | [Jesper Hoffmeyer (1942–2019)](/positioning/persons/h/hoffmeyer/) | 1 | 2026-06-24 |  |
@@ -197,27 +197,27 @@ Linked only from other person or subject pages. Last in the cycle, or raised und
 | [Steven DeRose](/positioning/persons/d/derose/) | 2026-06-26 |  |
 | [David Deutsch (1953–)](/positioning/persons/d/deutsch/) | 2026-05-28 | works of Kent, Maudlin and Albert missing; supervisor Sciama against DeWitt's page (closers 2) |
 | [Bryce DeWitt (1923–2004)](/positioning/persons/d/dewitt/) | 2026-05-28 | site review A9: unlinked; hook: Wheeler–DeWitt, the timeless universe (time strand), to be linked from the subject or ring that uses it; inner product and operator ordering need a source; Deutsch "among his students" against Deutsch's page; "whether the label helped" unnamed (closers 2) |
-| [Wilhelm Dilthey (1833–1911)](/positioning/persons/d/dilthey/) | 2026-06-22 |  |
-| [Paul Dirac (1902–1984)](/positioning/persons/d/dirac/) | 2026-05-27 | site review A9: unlinked; hook, to be linked from the subject or ring that uses it |
-| [Theodosius Dobzhansky (1900–1975)](/positioning/persons/d/dobzhansky/) | 2026-05-26 |  |
-| [W. Ford Doolittle (1941–)](/positioning/persons/d/doolittle/) | 2026-05-28 |  |
-| [Umberto Eco (1932–2016)](/positioning/persons/e/eco/) | 2026-06-26 |  |
+| [Wilhelm Dilthey (1833–1911)](/positioning/persons/d/dilthey/) | 2026-06-22 | Husserl and Gadamer on him without references (closers 3) |
+| [Paul Dirac (1902–1984)](/positioning/persons/d/dirac/) | 2026-05-27 | site review A9: unlinked; hook, to be linked from the subject or ring that uses it; the beauty quotation and "reportedly considered declining" the Nobel unsourced (closers 3) |
+| [Theodosius Dobzhansky (1900–1975)](/positioning/persons/d/dobzhansky/) | 2026-05-26 | evolution as change in genetic composition (evolution/biology l.16) and his defence of Teilhard (evolution/metaphysics l.32) relied on, not on his page (closers 3) |
+| [W. Ford Doolittle (1941–)](/positioning/persons/d/doolittle/) | 2026-05-28 | defenders of the tree unnamed; his objection to Gaia missing; distance from American biology unsourced (closers 3) |
+| [Umberto Eco (1932–2016)](/positioning/persons/e/eco/) | 2026-06-26 | critics unnamed (Rorty, Culler? unchecked); "everything which can be used in order to lie" (semiotics l.12) not on his page (closers 3) |
 | [Manfred Eigen (1927–2019)](/positioning/persons/e/eigen/) | 2026-09-30 |  |
-| [Samuel Eilenberg (1913–1998)](/positioning/persons/e/eilenberg/) | 2026-05-28 |  |
-| [Niles Eldredge (1943–)](/positioning/persons/e/eldredge/) | 2026-05-26 | does not name Vrba (gaps run) |
-| [Empedocles (c. 494–c. 434 BCE)](/positioning/persons/e/empedocles/) | 2026-10-05 | site review B: contradiction to resolve: contradiction with Democritus |
-| [Michael Faraday (1791–1867)](/positioning/persons/f/faraday/) | 2026-05-28 | site review A9: unlinked; hook: the field, to be linked from the subject or ring that uses it |
+| [Samuel Eilenberg (1913–1998)](/positioning/persons/e/eilenberg/) | 2026-05-28 | critics of "abstract nonsense" unnamed; "known as 'Professor'" looks wrong ("Sammy"? unchecked) (closers 3) |
+| [Niles Eldredge (1943–)](/positioning/persons/e/eldredge/) | 2026-05-26 | does not name Vrba (gaps run); gene-centric critics unnamed (closers 3) |
+| [Empedocles (c. 494–c. 434 BCE)](/positioning/persons/e/empedocles/) | 2026-10-05 | site review B: contradiction to resolve: contradiction with Democritus; two-poems debate "since antiquity" unsourced; no entry on *Purifications* (closers 3) |
+| [Michael Faraday (1791–1867)](/positioning/persons/f/faraday/) | 2026-05-28 | site review A9: unlinked; hook: the field, to be linked from the subject or ring that uses it; Weber's work not cited; "died confident" unsourced (closers 3) |
 | [Roy Fielding (1965–)](/positioning/persons/f/fielding/) | 2026-05-29 | l.18 "coined HATEOAS": the dissertation has the phrase, the acronym was not found in chapters 4–6 (gaps run) |
-| [R. A. Fisher (1890–1962)](/positioning/persons/f/fisher/) | 2026-05-26 |  |
-| [Philippa Foot (1920–2010)](/positioning/persons/f/foot/) | 2026-07-03 |  |
+| [R. A. Fisher (1890–1962)](/positioning/persons/f/fisher/) | 2026-05-26 | "at the invitation of E. A. Grubb" looks wrong (E. A. Cornish? unchecked); "R. A. Fisher Committee"; a work for Mayr's objection (closers 3) |
+| [Philippa Foot (1920–2010)](/positioning/persons/f/foot/) | 2026-07-03 | critics of the generics unnamed; Williams's objection without a work, on his page aimed at Aristotle; Thompson "developed independently" yet "Foot draws on" him (closers 3) |
 | [Sigmund Freud (1856–1939)](/positioning/persons/f/freud/) | 2026-06-28 |  |
-| [Francis Galton (1822–1911)](/positioning/persons/g/galton/) | 2026-05-27 |  |
+| [Francis Galton (1822–1911)](/positioning/persons/g/galton/) | 2026-05-27 | definition quoted as 1883 probably 1904 (unchecked); presser of the pedigree confound; eugenics section keeps a page-voice verdict ("not an aberration but a consequence…") (closers 3) |
 | [Jay Garfield (1955–)](/positioning/persons/g/garfield/) | 2026-10-24 |  |
-| [Georgy Gause (1910–1986)](/positioning/persons/g/gause/) | 2026-05-28 | site review A9: unlinked; hook: competitive exclusion, to be linked from the subject or ring that uses it |
+| [Georgy Gause (1910–1986)](/positioning/persons/g/gause/) | 2026-05-28 | site review A9: unlinked; hook: competitive exclusion, to be linked from the subject or ring that uses it; "well-mixed medium" against *P. bursaria* at the bottom; Gause and Witt 1935 as "extensions to predation" to check; closer is one sentence, could join the body (closers 3) |
 | [Murray Gell-Mann (1929–2019)](/positioning/persons/g/gell-mann/) | 2026-05-25 |  |
-| [Michael Ghiselin (1939–2024)](/positioning/persons/g/ghiselin/) | 2026-05-28 | site review A9: unlinked; hook: species as individuals, to be linked from the subject or ring that uses it |
-| [Eleanor J. Gibson (1910–2002)](/positioning/persons/g/gibson-e/) | 2026-08-24 |  |
-| [James J. Gibson (1904–1979)](/positioning/persons/g/gibson-j/) | 2026-08-24 | links Merleau-Ponty only from See also (Merleau-Ponty round) |
+| [Michael Ghiselin (1939–2024)](/positioning/persons/g/ghiselin/) | 2026-05-28 | site review A9: unlinked; hook: species as individuals, to be linked from the subject or ring that uses it; cohesion objection unnamed; works of Winsor and Wilkins missing (closers 3) |
+| [Eleanor J. Gibson (1910–2002)](/positioning/persons/g/gibson-e/) | 2026-08-24 | differentiation against instruction needs a place in *The Psychology of Reading* (closers 3) |
+| [James J. Gibson (1904–1979)](/positioning/persons/g/gibson-j/) | 2026-08-24 | links Merleau-Ponty only from See also (Merleau-Ponty round); where he names the two boundaries (closers 3) |
 | [Peter Godfrey-Smith (1965–)](/positioning/persons/g/godfrey-smith/) | 2026-09-29 |  |
 | [Johann Wolfgang von Goethe (1749–1832)](/positioning/persons/g/goethe/) | 2026-10-27 |  |
 | [Stephen Jay Gould (1941–2002)](/positioning/persons/g/gould/) | 2026-05-26 | the closer repeats l.56 and states no boundary of its own: rebuild or drop (gaps run) |

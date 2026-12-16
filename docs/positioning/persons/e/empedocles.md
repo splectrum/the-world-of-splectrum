@@ -29,6 +29,8 @@ What survives: approximately 450 lines of verse (out of a total estimated at 5,0
 
 **The cosmic cycle.** The universe oscillates between two extremes. At one extreme, Love dominates completely: all four elements are perfectly mixed into a homogeneous sphere (the *Sphairos*) — a state of total unity, with no differentiation, no separate things, no variety. At the other extreme, Strife dominates completely: the four elements are perfectly separated into four concentric spheres — pure fire, pure air, pure water, pure earth — with no mixing, no composite things, no life. The world as we experience it exists in the intermediate phases: Love and Strife both active, elements partially mixed, the variety of things arising from the ongoing interplay between combination and separation.
 
+The four-element theory was superseded by modern chemistry (which identifies over a hundred elements, none of which are earth, water, air, or fire). The Empedoclean elements are not elements in the modern sense — they are qualitative types, defined by their sensory properties rather than by their atomic structure. The four-element framework persisted in medical theory (the four humours) and in alchemy until the chemical revolution of the eighteenth century.
+
 ---
 
 ## Biology and perception
@@ -45,11 +47,9 @@ The fragments come down as quotations in later writers, [Simplicius](https://en.
 
 ## Where Empedocles stops
 
-The four-element theory was superseded by [Democritus](/positioning/persons/d/democritus/)'s atomism (which reduces matter to atoms and void, without fixed qualitative types) and eventually by modern chemistry (which identifies over a hundred elements, none of which are earth, water, air, or fire). The Empedoclean elements are not elements in the modern sense — they are qualitative types, defined by their sensory properties rather than by their atomic structure. The theory explained the variety of the world through combination and was productive for its time, but it could not generate the quantitative predictions that modern chemistry requires. The four-element framework persisted in medical theory (the four humours) and in alchemy until the chemical revolution of the eighteenth century, long after its physical inadequacy was apparent.
+Love and Strife as cosmic forces raise a philosophical question: what determines the balance between them? [Aristotle](/positioning/persons/a/aristotle/) criticised the account: Empedocles "mentions no cause of the change itself, except that things are so by nature" (*Metaphysics* III.4, trans. Ross).
 
-Love and Strife as cosmic forces raise a philosophical question Empedocles does not answer: what determines the balance between them? The cosmic cycle oscillates, but the mechanism of oscillation — why Love gains and then loses dominance, why Strife advances and then retreats — is not explained. The cycle is described, not accounted for. [Aristotle](/positioning/persons/a/aristotle/) criticised this: "Empedocles... is obliged to make use of Strife as an explanation when it chances to suit him, and similarly Love; but of the reason why he uses one rather than the other he says nothing" (*Metaphysics* I.4). The criticism identifies a structural gap: the forces are posited to explain change, but the alternation of the forces is itself unexplained.
-
-The relationship between the cosmology (*On Nature*) and the religious eschatology (*Purifications*) is the deepest interpretive question. *On Nature* describes a material cosmos governed by impersonal forces; *Purifications* describes the transmigration of the soul, moral injunctions, and the possibility of divine status for purified souls. Whether these represent a coherent worldview (the cosmic cycle as the context within which the soul's journey takes place), a tension between naturalistic and religious commitments, or different phases of Empedocles' thought, has been debated since the nineteenth century and remains unresolved.
+The relationship between the cosmology (*On Nature*) and the religious eschatology (*Purifications*) is the deepest interpretive question. *On Nature* describes a material cosmos governed by impersonal forces; *Purifications* describes the transmigration of the soul, moral injunctions, and the possibility of divine status for purified souls.
 
 ---
 

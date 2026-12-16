@@ -35,13 +35,13 @@ Gause's experimental system was simple and rigorous: pure and mixed cultures of 
 
 *The Struggle for Existence* (Williams & Wilkins, 1934) presented these results alongside a theoretical treatment of the Lotka-Volterra equations and a broader discussion of competition, predation, and the conditions for coexistence. The book was written in English, published in the United States, and addressed an international scientific audience — an unusual accomplishment for a young Soviet biologist.
 
+The competitive exclusion principle is a laboratory result confirmed under controlled conditions — identical temperature, controlled food supply, well-mixed medium. The question that Gause's principle immediately poses — if two species cannot share a niche, how do so many species coexist in nature? — was precisely the question that Hutchinson asked in 1959 ("Why are there so many kinds of animals?") and that MacArthur and a generation of community ecologists spent their careers answering. The answers — niche differentiation, spatial heterogeneity, temporal variability, predation preventing competitive dominance, frequency-dependent selection — all start from Gause's principle and explain why exclusion is the exception rather than the rule in natural communities.
+
 ---
 
 ## Where Gause stops
 
-The competitive exclusion principle is a laboratory result confirmed under controlled conditions — identical temperature, controlled food supply, well-mixed medium. Natural communities are not test tubes. The question that Gause's principle immediately poses — if two species cannot share a niche, how do so many species coexist in nature? — was precisely the question that [Hutchinson](/positioning/persons/h/hutchinson/) asked in 1959 ("Why are there so many kinds of animals?") and that MacArthur and a generation of community ecologists spent their careers answering. The answers — niche differentiation, spatial heterogeneity, temporal variability, predation preventing competitive dominance, frequency-dependent selection — all start from Gause's principle and explain why exclusion is the exception rather than the rule in natural communities. The principle's value is as a null expectation from which the actual mechanisms of coexistence can be identified.
-
-[Hubbell](https://en.wikipedia.org/wiki/Stephen_P._Hubbell)'s unified neutral theory of biodiversity (2001) later challenged the niche framework that Gause's principle underpins, arguing that much of the species diversity in tropical forests and coral reefs can be explained by neutral drift without invoking niche differentiation. Whether the competitive exclusion principle is the right null model for community ecology — or whether neutral theory provides a better baseline — is debated in modern ecology.
+[Hubbell](https://en.wikipedia.org/wiki/Stephen_P._Hubbell)'s unified neutral theory of biodiversity (2001) later challenged the niche framework that Gause's principle underpins, arguing that much of the species diversity in tropical forests and coral reefs can be explained by neutral drift without invoking niche differentiation.
 
 ---
 

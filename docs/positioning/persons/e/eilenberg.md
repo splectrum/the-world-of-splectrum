@@ -33,21 +33,15 @@ The founding papers — "General Theory of Natural Equivalences" (1945, with Mac
 
 **Natural transformations.** The concept that motivated the entire programme. A natural transformation is a systematic family of arrows relating one functor to another, coherent in the way they sit across the source category. Eilenberg and Mac Lane needed natural transformations to make precise a distinction that was felt but not formalised in algebraic topology: the difference between constructions that are "canonical" (natural — they arise from the structure) and constructions that depend on arbitrary choices. The naturality condition turned a vague intuition into a theorem-bearing concept.
 
-The programme was initially regarded by many mathematicians as "abstract nonsense" — a label that was sometimes affectionate and sometimes not. The abstract apparatus proved indispensable: by the 1960s, [Grothendieck](/positioning/persons/g/grothendieck/)'s refounding of algebraic geometry was built on categorical language, and the framework had spread into algebra, logic, topology, and eventually into computer science and theoretical physics.
+Category theory's power is its generality — the same language applies to algebra, topology, logic, and computer science. The generality is also the source of the standard criticism: the framework describes structure at a level of abstraction that can feel removed from the particular mathematical content it organises.
+
+The programme was initially regarded by many mathematicians as "abstract nonsense" — a label that was sometimes affectionate and sometimes not. The abstract apparatus proved indispensable: by the 1960s, [Grothendieck](/positioning/persons/g/grothendieck/)'s refounding of algebraic geometry was built on categorical language, and the framework had spread into algebra, logic, topology, and eventually into computer science and theoretical physics. The foundational question — whether category theory can replace set theory as the foundation of mathematics — was raised by [Lawvere](/positioning/persons/l/lawvere/) in the 1960s.
 
 ---
 
 ## The Eilenberg-Steenrod axioms
 
 *Foundations of Algebraic Topology* (1952, with Norman Steenrod) axiomatised the homology and cohomology theories that algebraic topologists had been developing since [Poincaré](https://en.wikipedia.org/wiki/Henri_Poincaré). Before Eilenberg and Steenrod, there were multiple competing definitions of homology (singular, simplicial, Čech, cellular), each with its own construction and its own proofs. Eilenberg and Steenrod identified the properties that all of these theories share — seven axioms — and proved that any theory satisfying the axioms is essentially unique. The effect was to separate what a homology theory does (its structural properties) from how it is constructed (the particular model). This is the categorical instinct applied to a specific mathematical discipline: characterise by relationships and properties, not by internal construction.
-
----
-
-## Where Eilenberg stops
-
-Category theory's power is its generality — the same language applies to algebra, topology, logic, and computer science. The generality is also the source of the standard criticism: the framework describes structure at a level of abstraction that can feel removed from the particular mathematical content it organises. The "abstract nonsense" charge, though often made in jest, reflects a genuine question: does category theory illuminate the mathematics it describes, or does it provide a language that mathematicians could do without? The answer has shifted over time — the Grothendieck revolution in algebraic geometry could not have been conducted without categorical language, and the same is true of modern homotopy theory and type theory. But the question recurs at each new application: whether the categorical framework adds insight or merely adds notation is a judgment made field by field.
-
-The foundational question — whether category theory can replace set theory as the foundation of mathematics — was raised by [Lawvere](/positioning/persons/l/lawvere/) in the 1960s and remains unresolved. Whether category theory is a language, a framework, or a foundation is debated among mathematicians and philosophers of mathematics, and the question does not have a consensus answer.
 
 ---
 

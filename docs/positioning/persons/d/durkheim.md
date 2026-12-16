@@ -31,11 +31,7 @@ Born 15 April 1858 in Épinal, Lorraine, into a family of rabbis — a lineage h
 
 **The live disputes.** Methodological individualism has contested the programme from the start: social "things," the critics run (from Tarde in Durkheim's own day to rational-choice theory and analytical sociology since), are patterns of individual action, and explanation bottoms out in individuals — the social sciences' own version of the exclusion argument. Durkheim's defenders answer with his own bronze: relational organisation is real and does explanatory work no inventory of individuals replaces. The debate is the discipline's permanent fault line, not a settled episode; every generation restates both sides in its own vocabulary.
 
----
-
-## Where Durkheim stops
-
-The programme explains the social by the social, and the constraint face of social facts drew its permanent question — how the constrained ever change what constrains them — the structure-and-agency problem, left to his heirs.
+The constraint face of social facts drew its permanent question — how the constrained ever change what constrains them — the structure-and-agency problem.
 
 ---
 

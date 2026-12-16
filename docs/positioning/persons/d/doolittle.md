@@ -31,13 +31,9 @@ The consequence: there is no single "tree of life" for prokaryotes. There are ge
 
 Doolittle was careful to distinguish the tree-of-life critique from a challenge to common descent itself. The thesis that all life shares a common ancestor is not threatened by horizontal gene transfer; what is threatened is the image of that ancestry as tree-like. The history of life may be better represented as a web, a network, or a "ring of life" (a phrase [James Lake](https://en.wikipedia.org/wiki/James_A._Lake) used) — images that accommodate both vertical descent and horizontal exchange.
 
----
+Doolittle has argued that the tree is inadequate as the fundamental image, but the mainstream of phylogenetics still uses tree-building methods, supplemented by network-based corrections where horizontal transfer is detected.
 
-## Where Doolittle stops
-
-Whether phylogenetics will converge on a network framework, or whether the tree will be patched (with horizontal transfers added as exceptions to a fundamentally tree-like process), is unresolved. Doolittle has argued for the more radical reading — that the tree is inadequate as the fundamental image — but the mainstream of phylogenetics still uses tree-building methods, supplemented by network-based corrections where horizontal transfer is detected.
-
-The scope of the critique is debated. For prokaryotes, horizontal gene transfer is frequent and phylogenetically consequential — Doolittle's case is strong. For eukaryotes, horizontal transfer is rarer (though not absent — introgressive hybridisation in plants, endosymbiosis, and occasional transfers from bacteria to eukaryotes all complicate the tree). Whether the web-of-life image applies to all of life or primarily to the prokaryotic majority is a question that different researchers answer differently. [Stebbins](/positioning/persons/s/stebbins/) and [Margulis](/positioning/persons/m/margulis/) documented complications in eukaryotes (polyploidy, endosymbiosis) that are consistent with Doolittle's broader picture but were not framed as challenges to the tree when originally published.
+For eukaryotes, horizontal transfer is rarer (though not absent — introgressive hybridisation in plants, endosymbiosis, and occasional transfers from bacteria to eukaryotes all complicate the tree). [Stebbins](/positioning/persons/s/stebbins/) and [Margulis](/positioning/persons/m/margulis/) documented complications in eukaryotes (polyploidy, endosymbiosis) that are consistent with Doolittle's broader picture but were not framed as challenges to the tree when originally published.
 
 ---
 

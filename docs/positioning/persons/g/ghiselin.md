@@ -37,6 +37,8 @@ The thesis grows directly out of [Mayr](/positioning/persons/m/mayr/)'s distinct
 
 **Consequences.** If species are individuals, then generalisations about them are not laws but historical summaries. "All swans are white" is not a law (it is falsified by black swans) because "swan" does not name a natural kind with a definable essence; it names an individual whose members vary. Biological taxonomy is not classification (assigning members to classes by shared properties) but a historical enterprise (tracing the genealogical relationships among lineages). The philosophy of biology cannot be modelled on the philosophy of physics, where laws about natural kinds are the paradigm; it requires its own ontology.
 
+The species-as-individuals thesis raises questions about higher taxa. If species are individuals, are genera, families, and orders also individuals? Ghiselin and Hull both answered yes — monophyletic higher taxa are individuals defined by common descent. But the higher taxa are less cohesive than species (no gene flow holds a genus together). [Kevin de Queiroz](https://en.wikipedia.org/wiki/Kevin_de_Queiroz) and others have developed species concepts that build on the individuality thesis while addressing its unresolved cases.
+
 ---
 
 ## The Economy of Nature and the Evolution of Sex
@@ -49,9 +51,7 @@ Ghiselin's argument draws on the diversity of sexual systems in nature (hermaphr
 
 ## Where Ghiselin stops
 
-The species-as-individuals thesis raises questions about higher taxa. If species are individuals, are genera, families, and orders also individuals? Ghiselin and Hull both answered yes — monophyletic higher taxa are individuals defined by common descent. But the higher taxa are less cohesive than species (no gene flow holds a genus together), and whether the individual concept extends cleanly to these levels is contested. [Kevin de Queiroz](https://en.wikipedia.org/wiki/Kevin_de_Queiroz) and others have developed species concepts that build on the individuality thesis while addressing its unresolved cases.
-
-The individuality thesis is usually motivated by freeing biology from a pre-Darwinian essentialist tradition — the assumption that species have fixed essences. But historians of science — [Mary Winsor](https://en.wikipedia.org/wiki/Mary_Winsor), [John Wilkins](https://en.wikipedia.org/wiki/John_S._Wilkins), and others — have argued that the "essentialism story" is substantially a twentieth-century construction by Mayr, Hull, and [Popper](/positioning/persons/p/popper/), not an accurate account of what pre-Darwinian taxonomists actually believed. If the essentialist tradition the thesis opposes is partly a myth, the contrast that motivates the individuality claim weakens — though the thesis's logical content (species have the structure of individuals, not kinds) stands independently of whether its historical framing is accurate.
+The individuality thesis is usually motivated by freeing biology from a pre-Darwinian essentialist tradition — the assumption that species have fixed essences. But historians of science — [Mary Winsor](https://en.wikipedia.org/wiki/Mary_Winsor), [John Wilkins](https://en.wikipedia.org/wiki/John_S._Wilkins), and others — have argued that the "essentialism story" is substantially a twentieth-century construction by Mayr, Hull, and [Popper](/positioning/persons/p/popper/), not an accurate account of what pre-Darwinian taxonomists actually believed.
 
 ---
 

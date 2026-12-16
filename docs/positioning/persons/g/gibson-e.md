@@ -27,15 +27,9 @@ Born Eleanor Jack in Peoria, Illinois, 1910. Undergraduate and master's work at 
 
 **Learning to detect affordances.** Her later infant work took the programme to the point where it meets her husband's directly: what infants learn to perceive, she argued, is first of all affordances — whether a slope can be descended, a surface supports crossing, a gap is passable — each new action capability opening new affordances to be learned. Perceptual learning and the affordance concept are, in this late statement, one account seen from its two sides: what the environment offers, and how the perceiver comes to detect the offer.
 
-**Reading.** She took the framework to the acquired skill par excellence: *The Psychology of Reading* (1975, with Harry Levin) treats learning to read as perceptual learning — differentiation of the distinctive features of letters, then of the higher-order structure of spelling patterns and words — the same progression from coarse to fine pickup, run on a surface of marks that a culture built.
+**Reading.** She took the framework to the acquired skill par excellence: *The Psychology of Reading* (1975, with Harry Levin) treats learning to read as perceptual learning — differentiation of the distinctive features of letters, then of the higher-order structure of spelling patterns and words — the same progression from coarse to fine pickup, run on a surface of marks that a culture built. Differentiation accounts for the perceptual half of reading — the features of letters, the structure of spelling patterns are there in the marks, waiting to be detected. But that a given spelling pattern maps to a given sound is a fact of a writing system, not a structure of the stimulation, and in her own treatment that half is supplied by instruction and the surrounding practice while differentiation does the rest.
 
 **The programme in development.** Her later work folded perceptual learning into an ecological account of development as a whole: the infant as an active explorer whose developing action capabilities — reaching, sitting, crawling, walking — successively open new information and new affordances to be learned. Development on this picture is not a timetable of internal stages but a spiral of perceiving and acting, each new capability changing what there is to perceive.
-
----
-
-## Where Eleanor Gibson stops
-
-The boundary internal to her own programme surfaced in the reading research, and she worked across it rather than resolving it. Differentiation accounts for the perceptual half of reading — the features of letters, the structure of spelling patterns are there in the marks, waiting to be detected. But that a given spelling pattern maps to a given sound is a fact of a writing system, not a structure of the stimulation, and in her own treatment that half is supplied by instruction and the surrounding practice while differentiation does the rest. The seam between what exposure can teach and what convention must — a live methodological question inside her research, not a limit she conceded — is where her programme's work remained when she left it.
 
 ---
 

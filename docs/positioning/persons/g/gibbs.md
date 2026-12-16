@@ -35,6 +35,10 @@ Maxwell was among the first to recognise Gibbs's importance; he constructed a pl
 
 The ensemble framework proved more durable than Boltzmann's approach for several reasons: it does not depend on specific models of molecular interaction; it extends naturally to quantum systems (Gibbs's formalism was adopted almost unchanged when quantum statistical mechanics was developed in the 1920s); and it provides a direct connection between microscopic states and macroscopic thermodynamics through the partition function — the mathematical object from which all thermodynamic quantities can be derived.
 
+Gibbs's statistical mechanics is a theory of equilibrium — it describes systems that have reached thermal equilibrium and whose macroscopic properties are stable. Boltzmann's H-theorem and transport equation address the approach to equilibrium for gases. Non-equilibrium statistical mechanics was developed by [Onsager](https://en.wikipedia.org/wiki/Lars_Onsager), [Prigogine](/positioning/persons/p/prigogine/), and others in the twentieth century.
+
+During the energeticists' opposition to atomism, Gibbs's abstract framework was sometimes invoked as evidence that the atomic hypothesis was unnecessary (a conclusion Gibbs himself did not draw).
+
 ---
 
 ## Chemical thermodynamics
@@ -46,16 +50,6 @@ The ensemble framework proved more durable than Boltzmann's approach for several
 **Gibbs free energy** (G = H − TS, where H is enthalpy, T is temperature, S is entropy). A reaction proceeds spontaneously if it reduces the Gibbs free energy of the system. The concept is the working tool of chemical thermodynamics: it determines whether a reaction is thermodynamically favourable, and it governs the equilibrium composition of chemical systems.
 
 **The phase rule** (F = C − P + 2, where F is the number of degrees of freedom, C the number of chemical components, and P the number of phases). The rule specifies how many independent variables (temperature, pressure, composition) can be varied without changing the number of phases present. It is one of the most-used results in physical chemistry and materials science.
-
----
-
-## Where Gibbs stops
-
-Gibbs's statistical mechanics is a theory of equilibrium — it describes systems that have reached thermal equilibrium and whose macroscopic properties are stable. It does not describe the approach to equilibrium: how a system that starts out of equilibrium reaches the equilibrium state. The kinetic theory (how fast processes occur, what pathways they follow) is a separate and harder problem. Boltzmann's H-theorem and transport equation address the approach to equilibrium for gases; Gibbs's ensemble framework does not. Non-equilibrium statistical mechanics, developed by [Onsager](https://en.wikipedia.org/wiki/Lars_Onsager), [Prigogine](/positioning/persons/p/prigogine/), and others in the twentieth century, addresses this gap, but it remains less complete than the equilibrium theory Gibbs provided.
-
-The abstractness that makes Gibbs's framework powerful also makes it physically opaque. Boltzmann's approach, with its explicit molecular models and mechanical pictures, gives physical insight into why systems behave as they do. Gibbs's ensembles give correct results but do not always explain what is happening at the molecular level. The two approaches are complementary rather than competing — Boltzmann for physical insight, Gibbs for mathematical generality — but the complementarity was not apparent during the energeticists' opposition to atomism, when Gibbs's abstract framework was sometimes invoked as evidence that the atomic hypothesis was unnecessary (a conclusion Gibbs himself did not draw).
-
-Gibbs's obscurity during his lifetime — publishing in a journal of minimal circulation, making little effort to communicate his results, living his entire life in one city — delayed the reception of his work by a decade or more. Whether this reflects the American scientific community's peripheral status in the late nineteenth century, Gibbs's own temperament, or the difficulty of the work itself is debated by historians. The European recognition (Maxwell, Ostwald, Planck) came despite, not because of, Gibbs's efforts at communication.
 
 ---
 

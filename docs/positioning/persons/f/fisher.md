@@ -33,6 +33,8 @@ Fisher's central achievement was to demonstrate mathematically that the Mendelia
 
 **The Fisher-Wright tension.** Fisher and [Sewall Wright](/positioning/persons/w/wright/) represented two emphases within population genetics. Fisher emphasised large populations, additive gene effects, and the directional power of natural selection. Wright emphasised small populations, gene interaction (epistasis), genetic drift, and the "shifting balance" theory in which drift moves small populations between adaptive peaks. The tension between Fisherian and Wrightian emphases structured population genetics through the mid-twentieth century and has never fully resolved.
 
+[Mayr](/positioning/persons/m/mayr/) and the naturalists pressed their own perspective against Fisher's programme — populations, geographic variation, species formation — and the tension between Fisher's gene-frequency mathematics and their organism-centred biology was a constitutive tension within the Modern Synthesis itself.
+
 ---
 
 ## Statistics
@@ -58,12 +60,6 @@ Fisher was a committed eugenicist throughout his life. He served as chairman of 
 Fisher's eugenics was not incidental to his scientific work. His interest in genetics was motivated from the start by eugenic concerns — understanding the inheritance of human traits in order to improve the human stock. His appointment at UCL was to the Galton Chair of Eugenics, a post explicitly designed around this programme. For the Eugenics Society he sat on the British government's Brock Committee (1932–34), which rejected compulsory sterilisation and recommended legalising voluntary sterilisation; Fisher did its statistical analysis. After the war he wrote a reference for the German human geneticist Otmar von Verschuer, stating that the Nazi Party had "sincerely wished to benefit the German racial stock, especially by the elimination of manifest defectives". Evans (2020) reads the letter as sympathy for Nazi policy; Bodmer and colleagues (2021) dispute that reading.
 
 The post-war reckoning with eugenics has reached Fisher's legacy directly. In 2020, Gonville and Caius College removed Fisher's name from a stained-glass window; the same year, the R. A. Fisher Committee was established to address Fisher's eugenic legacy within the statistical community. UCL's history of eugenics review has examined the institutional context in which Fisher and Pearson worked. How Fisher's scientific contributions stand alongside his eugenic commitments is a live question — debated within statistical societies, addressed by Cambridge colleges, and worked through in the history of biology. The commitments are part of the record either way.
-
----
-
-## Where Fisher stops
-
-Fisher's programme is mathematical and populational. It works at the level of gene frequencies in large populations, with natural selection as the dominant force. [Mayr](/positioning/persons/m/mayr/) and the naturalists pressed their own perspective against it — populations, geographic variation, species formation — and the tension between Fisher's gene-frequency mathematics and their organism-centred biology was a constitutive tension within the Modern Synthesis itself.
 
 ---
 

@@ -47,12 +47,6 @@ The two hierarchies are linked at the level of the organism — organisms are bo
 
 ---
 
-## Where Eldredge stops
-
-Eldredge's programme is hierarchical and paleontological. It identifies the levels — genealogical and ecological — and argues that macroevolutionary patterns emerge from their interaction rather than from the upward extrapolation of microevolutionary processes. Gene-centric critics press that the hierarchy is a descriptive convenience rather than a causal architecture, its levels reducible in principle to gene-level dynamics.
-
----
-
 ## Key works
 
 - Eldredge, N., "The allopatric model and phylogeny in Paleozoic invertebrates," *Evolution* 25 (1971) — the *Phacops* stasis evidence

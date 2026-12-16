@@ -31,7 +31,7 @@ Fichte grounded philosophy in an act, not a substance. The I posits itself by po
 
 ## Where Fichte stops
 
-Fichte made being dynamic — an act, not a substance. But the act is the I's act, and the I is absolute. The not-I exists only as posited by the I; the world is ultimately the I's self-limitation; everything is grounded in subjectivity. Schelling answered that nature has its own productivity, not merely the not-I; [Hegel](/positioning/persons/h/hegel/) historicised what Fichte left static.
+Fichte made being dynamic — an act, not a substance. But the act is the I's act, and the I is absolute. The not-I exists only as posited by the I; the world is ultimately the I's self-limitation; everything is grounded in subjectivity. Schelling answered that nature has its own productivity, not merely the not-I.
 
 ---
 

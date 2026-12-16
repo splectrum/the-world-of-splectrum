@@ -29,13 +29,9 @@ Born 1904 in McConnelsville, Ohio. Graduate work at Princeton, where Edwin Holt 
 
 **Affordances.** The 1979 book's central concept names what perception is *of*. What an animal perceives, Gibson held, is first of all what the environment affords it — surfaces that support walking, objects that permit grasping, gaps that permit passage. An affordance is a real property of the environment, but a relational one: the same surface is walk-on-able for one animal and not another, and the fact is fixed by the relation between the surface and the animal's capabilities. The concept was built to cut across the objective–subjective dichotomy — an affordance "points both ways," to the environment and to the animal. Its considerable afterlife beyond psychology — the design world's borrowed "affordance" among the rest — belongs to [the tradition's page](/positioning/subjects/e/ecological-psychology/).
 
+Gibson named two boundaries of the programme himself, and kept them separate. The first is mechanism: how the nervous system accomplishes pickup he deliberately declined to specify — the perceptual systems "resonate" to information — referring the question to another level of analysis. The second is scale: what an ecological account looks like past perception — the absent, the remembered, the imagined, language — the 1979 book gestures at in its closing chapters.
+
 **What followed.** A research school formed around the approach and formalised it, and a dispute with the computational theory of perception — Fodor and Pylyshyn's 1981 critique, Marr's assessment, and their descendants — has run from his last years to the present. Both are carried on the [ecological psychology](/positioning/subjects/e/ecological-psychology/) page.
-
----
-
-## Where Gibson stops
-
-Gibson named two boundaries of the programme himself, and kept them separate. The first is mechanism: how the nervous system accomplishes pickup he deliberately declined to specify — the perceptual systems "resonate" to information, a metaphor he acknowledged as a placeholder, referring the question to another level of analysis. The second is scale: what an ecological account looks like past perception — the absent, the remembered, the imagined, language — the 1979 book gestures at in its closing chapters but does not develop. He handed both questions on rather than claiming them solved.
 
 ---
 

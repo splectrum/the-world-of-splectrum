@@ -31,7 +31,7 @@ Eco was the rare figure who gave semiotics both one of its most complete theoret
 
 ## Where Eco stops
 
-Eco's lifelong subject is the tension between openness and constraint, and he never dissolved it — he held it. He resisted the temptation, on one side, to fix a single correct meaning, and on the other, the post-structuralist drift toward reading as free play; his *model reader* and his "limits" are attempts to find a defensible middle, where a text neither dictates nor permits everything. Whether that middle is stable is the question his critics press: the line between interpretation and overinterpretation is one he insisted exists but could specify only case by case, through the competence a text presupposes rather than through a rule. He left the field a richer set of distinctions for arguing about interpretation, and an honest admission that the boundary they mark has to be drawn by judgement each time, not read off in advance.
+Eco's lifelong subject is the tension between openness and constraint, and he never dissolved it — he held it. He resisted the temptation, on one side, to fix a single correct meaning, and on the other, the post-structuralist drift toward reading as free play; his *model reader* and his "limits" are attempts to find a defensible middle, where a text neither dictates nor permits everything. Whether that middle is stable is the question his critics press: the line between interpretation and overinterpretation is one he insisted exists but could specify only case by case, through the competence a text presupposes rather than through a rule.
 
 ---
 
