@@ -65,9 +65,9 @@ This is a radical reordering. Aesthetics is not a department of philosophy but i
 
 ### Collingwood — expression as foundation of conscious life (1938)
 
-[R.G. Collingwood's](/positioning/persons/c/collingwood/) *The Principles of Art* (1938) develops Croce's expression theory with a crucial shift. For Collingwood, the artist begins not with a fully formed intuition but with "a vague perturbation" that clarifies through the act of expression. Expression is not communication (which assumes you already know what you want to say) but the process by which confused feeling becomes articulate awareness.
+[R.G. Collingwood's](/positioning/persons/c/collingwood/) *The Principles of Art* (1938) develops Croce's expression theory with a crucial shift. For Collingwood, the artist begins not with a fully formed intuition but with "a perturbation or excitement" that clarifies through the act of expression. Expression is not communication (which assumes you already know what you want to say) but the process by which confused feeling becomes articulate awareness.
 
-"Language and art become interchangeable" because both are the process of moving from inarticulate to articulate consciousness. When expression fails, consciousness itself becomes "corrupt" — not just aesthetically impoverished but fundamentally compromised. This makes the quality of expression a condition of conscious life, not an optional refinement. Collingwood also emphasised community's role in expression, where Croce stayed with the individual — expression is shared, not private.
+"Art must be language", Collingwood concluded: both are the process of moving from inarticulate to articulate consciousness. When expression fails, consciousness itself becomes "corrupt" — not just aesthetically impoverished but fundamentally compromised. This makes the quality of expression a condition of conscious life, not an optional refinement. Collingwood also emphasised community's role in expression, where Croce stayed with the individual — expression is shared, not private.
 
 ---
 

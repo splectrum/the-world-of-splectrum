@@ -17,7 +17,7 @@ The philosophy was a development of [Kant](/positioning/persons/k/kant/) by othe
 
 ## The thesis
 
-Kant had asked how experience of nature is possible and found the answer in the constituting activity of the understanding: the mind does not copy a ready-made world but supplies the forms — space, time, the categories — through which a world can appear at all. Cassirer generalised the move. The categories that make scientific knowledge possible are not the only world-constituting forms; language constitutes a world, myth constitutes a world, art and religion each constitute a world, by their own formative principles. The question shifts from the conditions of knowledge to the conditions of *meaning* in all its kinds, and the answer is a structural pluralism: many forms, each constitutive, none sovereign. Cassirer worked this out across the three volumes of *The Philosophy of Symbolic Forms* (1923–29), taking language, mythical thought, and scientific knowledge each as a distinct mode of objectification; the developed treatment of those volumes belongs to [Cassirer](/positioning/persons/c/cassirer/)'s own page. What defines the tradition is the thesis they share: to understand the human world is to understand the plurality of symbolic forms through which it is built, each on its own terms.
+Kant had asked how experience of nature is possible and found the answer in the constituting activity of the understanding: the mind does not copy a ready-made world but supplies the forms — space, time, the categories — through which a world can appear at all. Cassirer generalised the move. The categories that make scientific knowledge possible are not the only world-constituting forms; language constitutes a world, myth constitutes a world, art and religion each constitute a world, by their own formative principles. The question shifts from the conditions of knowledge to the conditions of *meaning* in all its kinds, and the answer is a structural pluralism: many forms, each constitutive. Cassirer worked this out across the three volumes of *The Philosophy of Symbolic Forms* (1923–29), taking language, mythical thought, and scientific knowledge each as a distinct mode of objectification; the developed treatment of those volumes belongs to [Cassirer](/positioning/persons/c/cassirer/)'s own page. What defines the tradition is the thesis they share: to understand the human world is to understand the plurality of symbolic forms through which it is built, each on its own terms.
 
 ## Sources: neo-Kantianism and Goethe
 
@@ -41,9 +41,9 @@ In March 1929, at a series of university lectures in the Swiss Alps, Cassirer me
 
 ## Where symbolic forms stops
 
-The tradition's pluralism is meant to be non-hierarchical — the forms are coequal, each answerable to its own criteria — yet Cassirer also presents them in a developmental sequence, from the expressive world of myth through language to the abstract objectivity of science, which invites the reading that science is the highest form after all and myth a stage outgrown.
-
 The symbolic forms are constitutive of experience — conditions under which a world can appear to a subject — which roots the whole project in the transcendental tradition and exposes it to the objection Heidegger pressed at Davos: that forms *for a subject* leave the prior question of being untouched.
+
+For Cassirer no form can be reduced to another or derived from it, yet he presents the forms in a developmental sequence, from myth through language to science, and calls science "the highest and most characteristic attainment of human culture" (*An Essay on Man*). Katherina Kinzel (2024) finds the tension unresolved; the attempts to resolve it are on [Cassirer](/positioning/persons/c/cassirer/)'s page.
 
 ---
 

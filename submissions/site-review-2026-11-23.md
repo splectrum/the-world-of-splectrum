@@ -27,7 +27,6 @@ Unlinked, not unused; drop none. Each page's hook is where its depth goes, shape
 - The turn in Western philosophy: a trajectory told as progress ("saves the outside view", "cracked but not abandoned", "closes the gap"). Trajectory pieces are part of the seed ring's brief; whether the progress framing stays is a content call.
 
 **Persons and subjects** (feeds `process/person-housekeeping.md` and `plan/person-housekeeping/queue.md`; persons already done in a housekeeping round are taken out of this list; subjects follow the same pattern after)
-- Internal contradictions to resolve: Kierkegaard (body vs closer), Collingwood, Cassirer, Anderson, Empedocles/Democritus.
 - SPLectrum wording residue: Kelly, Moffett, Connolly, Di Paolo, Democritus, Fichte; developmental psychology "the acquiring" ×15; cognition philosophy core; process-models; DSL pattern-beyond-software; social construction of reality § Convergence; aesthetics-in-philosophy.
 - Leads selected by SPLectrum's use: Reichenbach, Spinoza, Zhuangzi, Penrose, Renouvier, Leibniz, Nietzsche, Ostrom (successes only), Sartre.
 - Unnecessary detail (first targets): Benjamin, Galileo, Newton, Aristotle, Prigogine, Shannon, Watson, Skinner, Wallace, Voloshinov, Vygotsky, Tomasello; subjects RQM (22-item reference list), entropy (von Neumann anecdote), life definitions (93 quotes), assembly theory, CAS (heavy duplication), technical bundles (DSL handbook, Avro spec detail), the twin emergence tables, deconstruction vote counts.

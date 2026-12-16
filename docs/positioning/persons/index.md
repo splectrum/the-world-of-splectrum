@@ -89,7 +89,7 @@ Individual thinkers referenced across the positioning section. Each page present
 - [De Man, Paul (1919–1983)](/positioning/persons/d/de-man/) · literary theorist, critic<span class="kw">the Yale school, rhetoric over grammar, Allegories of Reading, the resistance to theory, the wartime-journalism affair</span>
 - [De Vries, Hugo (1848–1935)](/positioning/persons/d/de-vries/) · botanist<span class="kw">the rediscovery of Mendel, mutation theory, intracellular pangenesis, the concept of the gene</span>
 - [Deleuze, Gilles (1925–1995)](/positioning/persons/d/deleuze/) · philosopher<span class="kw">difference and repetition, the rhizome, assemblages, the fold, immanence</span>
-- [Democritus (c. 460–c. 370 BCE)](/positioning/persons/d/democritus/) · philosopher<span class="kw">atomism, the void, the earliest systematic materialism, plurality of being</span>
+- [Democritus (c. 460–c. 370 BCE)](/positioning/persons/d/democritus/) · philosopher<span class="kw">atomism, the void, the earliest systematic materialism, an early pluralism</span>
 - [Dennett, Daniel (1942–2024)](/positioning/persons/d/dennett/) · philosopher<span class="kw">the intentional stance, Darwin's Dangerous Idea, consciousness explained, universal Darwinism, memes</span>
 - [DeRose, Steven](/positioning/persons/d/derose/) · computer scientist<span class="kw">descriptive markup theory, the first SGML browser (DynaText), co-editor of XPath and XPointer, XML and hypertext, the Text Encoding Initiative</span>
 - [Derrida, Jacques (1930–2004)](/positioning/persons/d/derrida/) · philosopher<span class="kw">deconstruction, différance, the trace, the metaphysics of presence, writing and difference</span>
@@ -113,7 +113,7 @@ Individual thinkers referenced across the positioning section. Each page present
 - [Eilenberg, Samuel (1913–1998)](/positioning/persons/e/eilenberg/) · mathematician<span class="kw">co-founder of category theory, Eilenberg-Steenrod axioms, homological algebra, automata theory</span>
 - [Einstein, Albert (1879–1955)](/positioning/persons/e/einstein/) · physicist<span class="kw">special and general relativity, the photoelectric effect, Brownian motion, the EPR paradox, E = mc²</span>
 - [Eldredge, Niles (1943–)](/positioning/persons/e/eldredge/) · paleontologist<span class="kw">punctuated equilibrium, hierarchy theory, genealogical-ecological duality, stasis</span>
-- [Empedocles (c. 494–c. 434 BCE)](/positioning/persons/e/empedocles/) · philosopher<span class="kw">the four elements, love and strife, the cosmic cycle, the earliest pluralist cosmology</span>
+- [Empedocles (c. 494–c. 434 BCE)](/positioning/persons/e/empedocles/) · philosopher<span class="kw">the four elements, love and strife, the cosmic cycle, an early pluralism</span>
 - [Everett, Hugh III (1930–1982)](/positioning/persons/e/everett/) · physicist<span class="kw">the many-worlds interpretation, the relative-state formulation, the universal wave function</span>
 
 ## F

@@ -41,7 +41,7 @@ The anti-fascism was philosophically grounded: "liberty is the form of the moral
 
 ## Contested receptions
 
-**Collingwood** developed the most significant continuation of Croce's expression theory in *The Principles of Art* (1938). Their theories are "substantially alike on all the most important points," but [Collingwood](/positioning/persons/c/collingwood/) departed in making emotion inchoate — the artist begins with "a vague perturbation" whose nature clarifies through expression — and in emphasising community's role in art, where Croce stayed with individual intuition.
+**Collingwood** developed the most significant continuation of Croce's expression theory in *The Principles of Art* (1938). Their theories are "substantially alike on all the most important points," but [Collingwood](/positioning/persons/c/collingwood/) departed in making emotion inchoate — the artist begins with "a perturbation or excitement" whose nature clarifies through expression — and in emphasising community's role in art, where Croce stayed with individual intuition.
 
 **Gramsci** acknowledged being "tendentially somewhat Crocean" early on, adopting Croce's critique of positivism and his emphasis on culture's centrality. But the *Prison Notebooks* constituted an "Anti-Croce" project: Croce wrote about consensual liberal hegemony while erasing class conflict — the violence that actually brought bourgeois society into being. Gramsci absorbed the emphasis on culture and intellectual leadership and turned it into a tool for analysing class power.
 

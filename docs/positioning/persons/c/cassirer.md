@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-05-27
+lastmod: 2026-12-16
 title: "Ernst Cassirer (1874–1945)"
 description: "Ernst Cassirer, German philosopher of symbolic forms, held that the mind makes its worlds through language, myth, art and science, each on its own terms."
 ---
@@ -9,7 +9,7 @@ description: "Ernst Cassirer, German philosopher of symbolic forms, held that th
 
 # Ernst Cassirer (1874–1945)
 
-Cassirer argued that the human mind does not encounter reality directly; it constitutes its world through symbolic forms. Language, myth, religion, art, science — each is a distinct form of symbolic activity, a distinct way of organising experience into a meaningful world. No form is reducible to another; each has its own internal logic, its own mode of objectification, its own criteria of truth or rightness. The project extends [Kant](/positioning/persons/k/kant/): where Kant asked how the categories of the understanding make experience possible, Cassirer asked how different symbolic forms make different kinds of experience possible. The result is a structural pluralism of symbolic worlds — many forms, each constitutive, none sovereign — that Cassirer developed across three volumes of *The Philosophy of Symbolic Forms* (1923–29) and condensed in *An Essay on Man* (1944), where he defined the human being as the *animal symbolicum*: the animal that creates symbols.
+Cassirer argued that the human mind does not encounter reality directly; it constitutes its world through symbolic forms. Language, myth, religion, art, science — each is a distinct form of symbolic activity, a distinct way of organising experience into a meaningful world. No form is reducible to another; each has its own internal logic, its own mode of objectification, its own criteria of truth or rightness. The project extends [Kant](/positioning/persons/k/kant/): where Kant asked how the categories of the understanding make experience possible, Cassirer asked how different symbolic forms make different kinds of experience possible. The result is a structural pluralism of symbolic worlds — many forms, each constitutive — that Cassirer developed across three volumes of *The Philosophy of Symbolic Forms* (1923–29) and condensed in *An Essay on Man* (1944), where he defined the human being as the *animal symbolicum*: the animal that creates symbols.
 
 ---
 
@@ -33,7 +33,7 @@ The three volumes of *Philosophie der symbolischen Formen* (1923–29) are Cassi
 
 **Volume III: The Phenomenology of Knowledge** (1929). Science constitutes its world through abstraction, law, and mathematical form. The history of science, which Cassirer had studied in *Substance and Function*, shows a progression from substance-concepts (things with fixed properties) to function-concepts (relations, laws, mathematical structures). Modern physics does not describe substances; it describes relational structures. This volume locates science as one symbolic form among others — the most abstract, but not for that reason the most fundamental.
 
-The three volumes together establish a non-hierarchical plurality: language, myth, and science are each constitutive, each with its own internal logic, none reducible to another. Cassirer's framework is explicitly pluralist — "the many symbolic forms cannot be derived from one root, nor reduced to one form" — but the pluralism is structural, not relativist: each form is answerable to its own criteria of coherence, and the philosopher's task is to understand the logic of each, not to rank them.
+The three volumes together set out a plurality: language, myth, and science are each constitutive, each with its own internal logic. Of art and knowledge, myth and religion he writes that none "can simply be reduced to, or derived from, the others" (Introduction to Volume I, trans. Lofts). The pluralism is structural, not relativist: each form is answerable to its own criteria of coherence.
 
 In the Anglophone world, [Susanne Langer](/positioning/persons/l/langer/), who worked with Cassirer in New York and translated his *Language and Myth* (1946), built a theory of art and feeling on symbolic form. [Goodman](/positioning/persons/g/goodman/)'s *Languages of Art* (1968) and *Ways of Worldmaking* (1978) took up the structural pluralism of symbol systems but stripped the neo-Kantian inheritance — Goodman's irrealism has no transcendental subject, no constitutive forms, no developmental trajectory. On the continental side, [Claude Lévi-Strauss](/positioning/persons/l/levi-strauss/)'s structuralism developed accounts of mythical and linguistic systems with surface family-resemblance to Cassirer's symbolic forms but with substantively different commitments — Lévi-Strauss's structures are unconscious and universal, Cassirer's are culturally constituted and historically variable. The Cassirer revival of the 1990s–2000s ([John Michael Krois](https://en.wikipedia.org/wiki/John_Michael_Krois), [Paetzold](https://en.wikipedia.org/wiki/Heinz_Paetzold), Lofts) attempted to recover what both the Anglophone and structuralist lineages had dropped.
 
@@ -53,7 +53,7 @@ The debate was not conclusive — Cassirer and Heidegger were asking different q
 
 The symbolic forms are constitutive — they make experience possible — which places the framework within the transcendental tradition: the forms are conditions of experience, not features of reality in itself. Heidegger's Davos objection — that Cassirer cannot reach the question of Being because his framework presupposes the subject-object structure — has been influential. Krois and others in the Cassirer revival of the 1990s–2000s argued that the symbolic-forms programme can be freed from the transcendental framework by grounding it in embodied expression and gesture rather than in Kantian constitution.
 
-The treatment of myth has drawn the sharpest criticism. Cassirer presents the three volumes as a developmental sequence — from expressive (myth) through representational (language) to purely significative (science) symbolic functions. The sequence is not normative in principle — myth is a genuine symbolic form, not a deficiency — but the developmental framing invites the reading that myth is a primitive stage superseded by science. This tension between structural pluralism (all forms are equal) and developmental teleology (science is the most advanced) runs through the work.
+Whether the forms stand side by side or form an ascent is disputed, and Cassirer's texts give grounds for both. The symbolic functions develop in sequence, from expressive (myth) through representational (language) to purely significative (science), and *An Essay on Man* calls science "the highest and most characteristic attainment of human culture"; the same book ends on powers that "cannot be reduced to a common denominator". Katherina Kinzel (2024) reviews three attempts to resolve the tension, by Sebastian Luft, Samantha Matherne and Simon Truwant, and concludes that it remains.
 
 ---
 

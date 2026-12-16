@@ -19,7 +19,7 @@ Each dimension below reaches "many, none privileged" from its own concerns — m
 
 **[Isabelle Stengers](/positioning/persons/s/stengers/) (1990s–present)** — carries the process-relational line forward into the contemporary moment. A long collaboration with [Ilya Prigogine](/positioning/persons/p/prigogine/) on chaos and self-organisation (*Order Out of Chaos*, 1984) preceded her sustained engagement with Whitehead — *Thinking with Whitehead* (2002, English 2011) reads him as a live resource, not a historical curiosity. *Cosmopolitics* (originally seven volumes, 1996–97; English 2010–11) is the contemporary extension: the practice of bringing different worlds into negotiation without imposing a meta-frame. Multiple practices, multiple worlds, no privileged perspective — pluralism as ongoing activity, not metaphysical state. *In Catastrophic Times* (2009, English 2015) takes the refusal of monoculture — of one science, one rationality — into ecological emergency, as a survival commitment rather than a tolerance principle.
 
-**[Empedocles](/positioning/persons/e/empedocles/)** and **[Democritus](/positioning/persons/d/democritus/)** — the earliest Western pluralists, positioned against Parmenidean monism. Reality is not one substance but many, and the relations between the elements — mixture, strife, collision — do the explanatory work.
+**[Empedocles](/positioning/persons/e/empedocles/)** and **[Democritus](/positioning/persons/d/democritus/)** — early Western pluralists, positioned against Parmenidean monism. Reality is not one substance but many, and the relations between the elements — mixture, strife, collision — do the explanatory work.
 
 ## Epistemological pluralism — *there are many valid ways of knowing*
 

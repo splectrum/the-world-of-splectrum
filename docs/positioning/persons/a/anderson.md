@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-05-27
+lastmod: 2026-12-16
 title: "Philip Anderson (1923–2020)"
 description: "American physicist of 'More Is Different': emergence, new laws at each level of complexity, Anderson localisation, symmetry breaking, Santa Fe."
 ---
@@ -9,7 +9,7 @@ description: "American physicist of 'More Is Different': emergence, new laws at 
 
 # Philip Anderson (1923–2020)
 
-Anderson argued that the laws of physics at each level of complexity are genuinely new — not derivable from the level below, even in principle. "More Is Different" (1972), a two-page paper in *Science*, is the founding statement of modern [emergence](/positioning/subjects/e/emergence/): "The ability to reduce everything to simple fundamental laws does not imply the ability to start from those laws and reconstruct the universe." The claim is not that higher-level phenomena violate lower-level laws, but that they cannot be predicted from them — that at each scale of organisation, new regularities, new symmetries, and new organising principles appear. Anderson's technical work in condensed-matter physics — Anderson localisation, the theory of symmetry breaking, the Anderson model of magnetic impurities — provided the concrete cases from which the philosophical claim was drawn. He was also a co-founder of the Santa Fe Institute, where the emergence programme extended beyond physics into biology, economics, and the social sciences.
+Anderson accepted that everything obeys the same fundamental laws, and denied that the world can be rebuilt from them: "The ability to reduce everything to simple fundamental laws does not imply the ability to start from those laws and reconstruct the universe." At each level of complexity, he wrote, "entirely new properties appear", and understanding them is research "as fundamental in its nature as any other". "More Is Different" (1972), a four-page article in *Science*, is a founding statement of modern [emergence](/positioning/subjects/e/emergence/). Anderson's technical work in condensed-matter physics — Anderson localisation, the theory of symmetry breaking, the Anderson model of magnetic impurities — provided the concrete cases from which the philosophical claim was drawn. He was also a co-founder of the Santa Fe Institute, where the emergence programme extended beyond physics into biology, economics, and the social sciences.
 
 ---
 
@@ -25,17 +25,17 @@ Visiting professor at Cambridge (1961–62, 1967–75). Professor of physics at 
 
 ## More Is Different
 
-"More Is Different: Broken Symmetries and the Nature of the Hierarchical Structure of Science" (*Science*, 1972) is Anderson's most influential paper outside condensed-matter physics. The argument:
+"More Is Different: Broken Symmetry and the Nature of the Hierarchical Structure of Science" (*Science*, 1972) is Anderson's most influential paper outside condensed-matter physics. The argument:
 
-Reductionism is true: the laws of physics at one level are consistent with the laws at the level below, and in principle derivable from them. But the ability to derive does not imply the ability to reconstruct. At each level of complexity — particles, atoms, molecules, cells, organisms, ecosystems, societies — new phenomena appear that are not obvious from the laws of the level below. The laws of chemistry are not derivable from the laws of particle physics in any practical sense; the laws of biology are not derivable from chemistry; the laws of economics are not derivable from biology. Each level has its own regularities, its own organising principles, and its own scientific discipline.
+Anderson starts from reductionism, "which I fully accept": all ordinary matter obeys the same fundamental laws. But the ability to reduce does not imply the ability to reconstruct: the way back up "breaks down when confronted with the twin difficulties of scale and complexity". At each level of complexity — particles, atoms, molecules, cells, organisms, ecosystems, societies — new phenomena appear that are not obvious from the laws of the level below. "Psychology is not applied biology, nor is biology applied chemistry." Building the higher level up from below, he writes, "is expected to be all but impossible", while analysis of the whole into its parts "may be not only possible but fruitful in all kinds of ways".
 
-The concrete mechanism is symmetry breaking. The fundamental equations of physics are highly symmetric — they treat all directions in space equally, all moments in time equally. But the solutions of those equations are not symmetric: a crystal breaks the spatial symmetry of the underlying interactions; a magnet breaks the rotational symmetry; a superconductor breaks a gauge symmetry. The new properties (rigidity, magnetism, superconductivity) are emergent — they exist only in the solution, not in the equation. The equations permit them; they do not require them. And the emergent properties are as real as the fundamental ones: they support their own laws, their own conservation principles, their own experimental signatures. The examples (symmetry breaking, localisation) are specific and well-understood; the general principle is stated but not formalised.
+The concrete mechanism is symmetry breaking. The fundamental equations of physics are highly symmetric — they treat all directions in space equally, all moments in time equally. But the solutions of those equations are not symmetric: a crystal breaks the spatial symmetry of the underlying interactions; a magnet breaks the rotational symmetry; a superconductor breaks a gauge symmetry. The new properties (rigidity, magnetism, superconductivity) are emergent — they exist only in the solution, not in the equation. "The state of a really big system", Anderson writes, "does not at all have to have the symmetry of the laws which govern it; in fact, it usually has less symmetry." And the emergent properties are as real as the fundamental ones: they support their own laws, their own conservation principles, their own experimental signatures. The examples (symmetry breaking, localisation) are specific and well-understood; the general principle is stated but not formalised.
 
 Anderson's target was the reductionist hierarchy in which particle physics sits at the top and everything else is "applied" — a hierarchy he saw embedded in the funding structures and status systems of physics. "The arrogance of the particle physicist and his intensive research may be behind us," he wrote. The claim is not anti-reductionist in the sense of denying that atoms obey quantum mechanics; it is anti-hierarchical in the sense of denying that knowing quantum mechanics tells you what atoms will do when they are many. The stance influenced science funding and departmental organisation.
 
 Anderson was cautious about the Santa Fe Institute programme — extending emergence from physics to biology, economics, and the social sciences. He supported the institution but expressed skepticism about whether the mathematical tools of physics (scaling laws, phase transitions, renormalisation) could be applied to social and biological systems with the same rigour. His own position was that emergence is real, but the form it takes varies by domain, and the assumption that one set of tools fits all is itself a form of the reductionism he criticised.
 
-[Nancy Cartwright](https://en.wikipedia.org/wiki/Nancy_Cartwright_(philosopher))'s *The Dappled World* (1999) develops a related but distinct position, the disunity of science. [Jaegwon Kim](/positioning/persons/k/kim/) and others have argued that the philosophical notion of emergence is either trivially true (complex systems have properties that are hard to predict) or incoherently strong (complex systems have properties that are not even in principle derivable from their constituents).
+[Nancy Cartwright](https://en.wikipedia.org/wiki/Nancy_Cartwright_(philosopher))'s *The Dappled World* (1999) develops a related but distinct position, the disunity of science.
 
 ---
 
@@ -53,7 +53,7 @@ Anderson's technical work provided the cases for the philosophical claim.
 
 - Anderson, P. W., "Absence of Diffusion in Certain Random Lattices," *Physical Review* 109 (1958) — Anderson localisation
 - Anderson, P. W., "Plasmons, Gauge Invariance, and Mass," *Physical Review* 130 (1963) — the Anderson-Higgs mechanism in condensed matter
-- Anderson, P. W., "More Is Different: Broken Symmetries and the Nature of the Hierarchical Structure of Science," *Science* 177 (1972) — emergence, anti-reductionism
+- Anderson, P. W., "More Is Different: Broken Symmetry and the Nature of the Hierarchical Structure of Science," *Science* 177 (1972) — emergence; reduction accepted, "construction" denied
 - *Basic Notions of Condensed Matter Physics* (Benjamin/Cummings, 1984) — the conceptual framework of condensed-matter physics
 - Anderson, P. W., "The Economy as an Evolving Complex System," in *The Economy as an Evolving Complex System* (Addison-Wesley, 1988) — the SFI programme extended to economics
 

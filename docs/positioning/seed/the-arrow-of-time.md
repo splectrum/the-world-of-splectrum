@@ -25,7 +25,7 @@ The derivation is not as clean as that summary suggests, and the objections came
 
 ## Emergence
 
-[Philip Anderson](/positioning/persons/a/anderson/) argued in "[More is Different](https://www.science.org/doi/10.1126/science.177.4047.393)" (1972) that at each level of complexity, new properties appear that cannot be reduced to the level below. Temperature, pressure, viscosity, conductivity — none of these exist at the level of individual particles. They are collective properties, arising when a description coarse-grains over microscopic detail. An individual molecule has kinetic energy; [temperature](https://en.wikipedia.org/wiki/Temperature#Kinetic_theory_approach) is what a large assembly of molecules has.
+[Philip Anderson](/positioning/persons/a/anderson/) argued in "[More is Different](https://www.science.org/doi/10.1126/science.177.4047.393)" (1972) that "at each level of complexity entirely new properties appear". Temperature, pressure, viscosity, conductivity — none of these exist at the level of individual particles. They are collective properties, arising when a description coarse-grains over microscopic detail. An individual molecule has kinetic energy; [temperature](https://en.wikipedia.org/wiki/Temperature#Kinetic_theory_approach) is what a large assembly of molecules has.
 
 Among emergent properties, entropy is distinctive. Temperature and pressure can be defined equally well whether a system runs forward or backward — they are time-symmetric. Entropy alone introduces [asymmetry in time](https://en.wikipedia.org/wiki/Arrow_of_time). Irreversibility is not in the underlying laws; it is in the relationship between what is tracked and what is hidden.
 

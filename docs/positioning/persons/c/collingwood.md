@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-10-27
+lastmod: 2026-12-16
 title: "R. G. Collingwood (1889–1943)"
 description: "Collingwood identified art with expression and language with art — failed expression produces corrupt consciousness, the worst disease of mind."
 ---
@@ -9,7 +9,7 @@ description: "Collingwood identified art with expression and language with art �
 
 # R. G. Collingwood (1889–1943)
 
-Collingwood made expression the foundation of conscious life. Art is not imitation, not craft, not amusement — it is the process by which confused feeling becomes articulate. "Language and art become interchangeable" because both are the same activity: the act of making emotion lucid and intelligible. When expression fails — when a person disowns what they feel — consciousness becomes corrupt. Art is the community's medicine for this corruption.
+Collingwood held that art is expression: not imitation, not craft, not amusement, but the process by which confused feeling becomes articulate, so that a person "becomes conscious of what it is that he is expressing". "Art must be language", he concluded: both are the one activity of making emotion lucid and intelligible. When expression fails, he argued — when a person disowns what they feel — consciousness becomes corrupt, and art is "the community's medicine" for that corruption. He is as well known for his philosophy of history, in which the historian re-enacts past thought, and for treating metaphysics as the historical study of absolute presuppositions.
 
 [R. G. Collingwood](https://plato.stanford.edu/entries/collingwood/) (1889–1943). Philosopher, historian, archaeologist. Born in Cartmel Fell, Lancashire, son of the painter and antiquary W. G. Collingwood (John Ruskin's secretary). Educated at Rugby and University College Oxford; Fellow of Pembroke College from 1912. Spent summers directing excavations of Roman sites in northern England — *The Archaeology of Roman Britain* (1930) and contributions to *Roman Britain and the English Settlements* (1936). The archaeological work was not a hobby alongside philosophy; it was the laboratory in which his [philosophy of history](/positioning/subjects/p/philosophy-of-history/) was forged. Waynflete Professor of Metaphysical Philosophy at Oxford from 1935. A series of strokes from 1938 left him increasingly debilitated; he died at fifty-three.
 
@@ -21,13 +21,13 @@ Collingwood made expression the foundation of conscious life. Art is not imitati
 
 **Art, craft, amusement, magic.** Collingwood distinguishes what art is from what it is not. Craft has a plan, separates means from ends, works with raw material toward a predetermined result. Amusement stimulates emotion and discharges it — the audience leaves satisfied but unchanged. Magic arouses emotions for their practical utility — a war dance instils courage. Art proper is what remains when you strip away the craft-structure, the amusement-function, and the magical-function.
 
-**Corrupt consciousness.** When a person is aware of a feeling but refuses to acknowledge it — disowns it, represses it, projects it — the feeling remains shut up at the psychic level, excluded from conscious articulation. "If he deceives himself in this matter, he has sown in himself a seed which may grow into any kind of wickedness." Corrupt consciousness extends from the individual to the collective. Entertainment that flatters, propaganda that channels, kitsch that provides the feeling of feeling without the labour of genuine expression — all corrupt the community's ability to know what it feels. Art is "the community's medicine for the worst disease of mind."
+**Corrupt consciousness.** When a person is aware of a feeling but refuses to acknowledge it — disowns it, represses it, projects it — the feeling remains shut up at the psychic level, excluded from conscious articulation. "If he deceives himself in this matter, he has sown in himself a seed which, unless he roots it up again, may grow into any kind of wickedness". Corrupt consciousness extends from the individual to the collective: "no community altogether knows its own heart; and by failing in this knowledge a community deceives itself on the one subject concerning which ignorance means death". Art is "the community's medicine for the worst disease of mind."
 
-**Language and art.** Language in its original state is not referential — it does not begin as a system for labelling objects. "In its original or native state, language is imaginative or expressive. Its function is to express emotion." Since all expression is linguistic and all art is expression, every artistic act is a linguistic act and every genuinely expressive linguistic act is an artistic act. "Every utterance is a work of art."
+**Language and art.** Language in its original state is not referential — it does not begin as a system for labelling objects. "In its original or native state, language is imaginative or expressive"; it is "an imaginative activity whose function is to express emotion" (p. 225). Since all expression is linguistic and all art is expression, every artistic act is a linguistic act and every genuinely expressive linguistic act is an artistic act. "Every utterance and every gesture that each one of us makes is a work of art" (p. 285).
 
 **The three levels of mind.** Psychical experience (raw feeling, shared with animals) — consciousness/imagination (where feeling is retained, transformed, and made articulate — where art happens) — intellect (analytical thought, relations between ideas). The crucial transition is from the first level to the second: psychic feelings must be raised to the imaginative level through an act of consciousness.
 
-**The community's role.** This is where Collingwood breaks decisively with [Croce](/positioning/persons/c/croce/). The artist "undertakes his artistic labour not as a personal effort on his own private behalf, but as a public labour on behalf of the community." The audience is collaborative, not receptive — understanding a work means re-performing the expressive act. Artists are formed by their communities and borrow freely from existing achievements. Expression is communal in its source and its destination.
+**The community's role.** This is where Collingwood departs from [Croce](/positioning/persons/c/croce/). The artist "undertakes his artistic labour not as a personal effort on his own private behalf, but as a public labour on behalf of the community." The audience is collaborative, not receptive — understanding a work means re-performing the expressive act. Artists are formed by their communities and borrow freely from existing achievements. Expression is communal in its source and its destination.
 
 ---
 
@@ -45,11 +45,11 @@ Collingwood made expression the foundation of conscious life. Art is not imitati
 
 ## Contested receptions
 
-**Wollheim's critical study.** Richard Wollheim's *Art and Its Objects* (1968) characterised the "Croce-Collingwood theory" as claiming the work of art is an inner mental state that may be externalised but need not be. This reading drew almost entirely on Book I of *The Principles of Art* — the section Collingwood himself described as "avowedly provisional." Book I concedes the medium is practically necessary while maintaining it is theoretically dispensable, the reading Wollheim pressed. When Book III is taken seriously, the charges collapse: Collingwood insists the medium is integral to the creative process and the audience is collaborative. But Wollheim's influence was decisive — it buried the philosopher it claimed to engage with.
+**Wollheim's critical study.** Richard Wollheim's *Art and Its Objects* (1968) read the "Croce-Collingwood theory" as holding that the work of art is an inner mental state that may be externalised but need not be, and he held that Book I of *The Principles of Art*, which says so, contradicts Book III, where the audience is a collaborator. Collingwood called Book I "avowedly provisional", yet Book III repeats that "the painted picture is not the work of art in the proper sense of that phrase" (p. 305). Aaron Ridley (1997) answered that Collingwood never held the ideal theory; Damla Dönmez (2013), who sets out both, that he held it, and consistently.
 
-**The "Croce-Collingwood theory" label.** The label treats the two theories as interchangeable. This is defensible at the level of general orientation but obscures what makes Collingwood distinctive: the philosophy of language, the communal dimension, the role of the material medium, the three-level theory of consciousness. On these points, Collingwood and Croce hold competing commitments.
+**The "Croce-Collingwood theory" label.** The label treats the two theories as interchangeable. The *Stanford Encyclopedia* grants that there are differences but finds that "the established picture is not inaccurate".
 
-**Recent revivals.** Ridley, Davies, Wiltsher, and others have argued that the real Collingwood — the one who wrote Books II and III — has never been properly engaged with by his critics. Davies proposes a "performative" reading: the work of art as an activity rather than the product of an activity.
+**Recent revivals.** Ridley, Davies, Wiltsher, and others have argued that the real Collingwood — the one who wrote Books II and III — has never been properly engaged with by his critics. Davies proposes a performance reading: the work of art as an activity rather than the product of an activity.
 
 ---
 

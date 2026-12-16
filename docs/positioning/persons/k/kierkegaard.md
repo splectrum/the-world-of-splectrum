@@ -9,7 +9,7 @@ description: "Kierkegaard set the individual against the system: three stages of
 
 # Søren Kierkegaard (1813–1855)
 
-Kierkegaard is the philosopher of the individual against the system. His work is an extended argument that the questions that matter most — how to live, what to commit to, who to become — cannot be answered by any philosophical system, including [Hegel's](/positioning/persons/h/hegel/), because they require a decision that no amount of thought can substitute for. The three stages of existence — aesthetic, ethical, religious — are not a theory of human development but a map of fundamentally different ways of being in the world, each with its own coherence and its own failure, and the movement between them is not logical progression but a leap. Kierkegaard wrote under pseudonyms not as a literary device but as a philosophical method: each pseudonym inhabits a stage from within, and no authorial voice stands above them to pronounce the verdict.
+Kierkegaard is the philosopher of the individual against the system. His work is an extended argument that the questions that matter most — how to live, what to commit to, who to become — cannot be answered by any philosophical system, including [Hegel's](/positioning/persons/h/hegel/), because they require a decision that no amount of thought can substitute for. The three stages of existence — aesthetic, ethical, religious — are not a theory of human development but a map of fundamentally different ways of being in the world, each with its own coherence and its own failure, and the movement between them is not logical progression but a leap. Kierkegaard wrote under pseudonyms not as a literary device but as a philosophical method: each pseudonym inhabits a stage from within, and within the pseudonymous works no authorial voice stands above them to pronounce the verdict.
 
 ## Life
 
@@ -33,11 +33,13 @@ The existentialist tradition ([Heidegger](/positioning/persons/h/heidegger/), [S
 
 **The religious stage.** The religious stage is reached not by argument but by a leap — a qualitative break with the logic of the ethical. Abraham's sacrifice of Isaac (*Fear and Trembling*) is the paradigm case: from the standpoint of the ethical, Abraham is a murderer; from the standpoint of faith, he is the knight of faith. The religious stage involves a "teleological suspension of the ethical" — not the abolition of ethics but the recognition that the absolute relation to the absolute cannot be mediated by the universal. The individual stands alone before God.
 
+On the order of the three, the *Stanford Encyclopedia* notes that Kierkegaard "often reads as if the existence-spheres operate in a hierarchy", with the aesthetic lowest and a form of the religious highest, but that even if he sees the movement towards the religious as progress, "it would be a mistake to think of this in a purely linear way".
+
 ---
 
 ## Indirect communication
 
-Kierkegaard's use of pseudonyms is not a disguise but a method. Each pseudonymous author — the aesthete A, Judge Wilhelm, Johannes de Silentio, Johannes Climacus, Anti-Climacus — inhabits a stage from within and presents it with full seriousness. No authorial voice adjudicates between them. The reader is not told which stage to choose; the reader is placed in the position of having to decide.
+Kierkegaard's use of pseudonyms is not a disguise but a method. Each pseudonymous author — the aesthete A, Judge Wilhelm, Johannes de Silentio, Johannes Climacus, Anti-Climacus — inhabits a stage from within and presents it with full seriousness. No authorial voice adjudicates between them. The reader is not told which stage to choose; the reader is placed in the position of having to decide. In *The Point of View for My Work as an Author* (written 1848, published after his death) Kierkegaard claimed in his own voice that he was a religious author from first to last; critics, as the *Stanford Encyclopedia* reports, have contested the claim.
 
 This is "indirect communication" — the technique appropriate to existential questions that cannot be transmitted directly. A mathematical proof can be communicated directly: the conclusion follows from the premises and the reader's situation is irrelevant. But the question "how should I live?" cannot be answered by argument — it requires the reader's own decision, and any direct answer would substitute the author's decision for the reader's. Indirect communication communicates the question without usurping the answer.
 
