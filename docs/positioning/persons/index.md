@@ -205,6 +205,7 @@ Individual thinkers referenced across the positioning section. Each page present
 
 ## L
 
+- [Lakatos, Imre (1922–1974)](/positioning/persons/l/lakatos/) · philosopher of mathematics and science<span class="kw">proofs and refutations, research programmes, hard core and protective belt, progressive and degenerating, science and pseudo-science, rational reconstruction</span>
 - [Lamarck, Jean-Baptiste (1744–1829)](/positioning/persons/l/lamarck/) · naturalist<span class="kw">the first comprehensive theory of the transformation of species, two forces of complexification and adaptation, use and disuse and the inheritance of acquired characters, the invertebrates, Philosophie zoologique</span>
 - [Landauer, Rolf (1927–1999)](/positioning/persons/l/landauer/) · physicist<span class="kw">Landauer's principle, the thermodynamics of computation, information as physical, Maxwell's demon</span>
 - [Langer, Susanne K. (1895–1985)](/positioning/persons/l/langer/) · philosopher<span class="kw">discursive and presentational symbolism, art as the creation of forms symbolic of human feeling, the virtual and the primary illusion, the biology of mind</span>
