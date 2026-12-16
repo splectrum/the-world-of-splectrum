@@ -47,9 +47,7 @@ If time is real, then the laws of physics themselves may evolve — they are not
 
 ## Where Smolin stops
 
-Cosmological natural selection is a bold hypothesis with a specific testable prediction, but the mechanism (black holes producing baby universes with varied constants) is speculative — there is no known physics that produces the variation. The hypothesis stands or falls on the prediction, not on the mechanism, which limits its explanatory power even if the prediction holds. Whether it is best understood as a scientific hypothesis (falsifiable, though not yet falsified) or as a philosophical argument (showing that Darwinian reasoning can in principle explain fine-tuning) is debated.
-
-The reality-of-time thesis puts Smolin at odds with most of theoretical physics and with his own collaborator Rovelli, for whom there is no time variable at the fundamental level: time and its direction emerge thermodynamically, and the arrow, he has conjectured, may be perspectival. Both reject the Newtonian backdrop, but for Rovelli time is emergent while Smolin insists on its irreducibility. Whether time is fundamental or emergent is the point where two close allies diverge.
+The reality-of-time thesis puts Smolin at odds with most of theoretical physics and with his own collaborator Rovelli, for whom there is no time variable at the fundamental level: time and its direction emerge thermodynamically, and the arrow, he has conjectured, may be perspectival. Both reject the Newtonian backdrop, but for Rovelli time is emergent while Smolin insists on its irreducibility.
 
 ---
 

@@ -39,7 +39,7 @@ The equation is time-symmetric: it works equally well run forwards or backwards.
 
 Schrödinger asked: how does a living organism maintain its organisation against the tendency toward equilibrium? The second law of thermodynamics says that entropy increases in isolated systems — disorder grows. Yet living organisms sustain highly ordered structures for the duration of their lives. How?
 
-His answer: an organism "feeds on negative entropy." It imports low-entropy energy from its environment (food, sunlight) and exports high-entropy waste (heat, metabolic by-products). The measure is [Ludwig Boltzmann](/positioning/persons/b/boltzmann/)'s statistical one, entropy as *k* log *D* with *D* for disorder; taken with the negative sign, Schrödinger writes, it "is itself a measure of order" (ch. 6). The organism maintains its internal order by continuously processing free energy — it stays far from equilibrium not by violating the second law but by being an open system coupled to an energy source.
+His answer: an organism "feeds on negative entropy." It imports low-entropy energy from its environment (food, sunlight) and exports high-entropy waste (heat, metabolic by-products). The measure is [Ludwig Boltzmann](/positioning/persons/b/boltzmann/)'s statistical one, entropy as *k* log *D* with *D* for disorder; taken with the negative sign, Schrödinger writes, it "is itself a measure of order" (ch. 6). The organism maintains its internal order by continuously processing free energy — it stays far from equilibrium not by violating the second law but by being an open system coupled to an energy source. [Prigogine's](/positioning/persons/p/prigogine/) dissipative structures later formalised the far-from-equilibrium dynamics; molecular biology supplied the mechanistic detail.
 
 The concept was not entirely new — statistical mechanics had the tools — but Schrödinger's framing made it vivid and accessible to a generation of physicists looking for problems beyond their own discipline. The book also proposed that genetic information must be stored in an "aperiodic crystal" — a molecule whose irregular but non-random structure carries a code. This anticipation of the molecular nature of the gene was widely cited by the founders of molecular biology. [Francis Crick](/positioning/persons/c/crick/), James Watson, and Maurice Wilkins each credited *What is Life?* as formative; Crick noted that the book "looked at the problems of biology in terms of atoms and molecules."
 
@@ -50,12 +50,6 @@ The book's influence was less in its specific claims (the "negative entropy" con
 ## Mind and Matter
 
 In *Mind and Matter* (1958, from his Tarner lectures) Schrödinger names "the principle of objectivation": "a certain simplification which we adopt in order to master the infinitely intricate problem of nature. Without being aware of it and without being rigorously systematic about it, we exclude the Subject of Cognizance from the domain of nature that we endeavor to understand. We step with our own person back into the part of an onlooker who does not belong to the world, which by this very procedure becomes an objective world" (as Tam Hunt quotes it, *Scientific American*, 2020).
-
----
-
-## Where Schrödinger stops
-
-Schrödinger's question in *What is Life?* — how does an organism maintain its order? — is a physicist's question addressed to biology. The answer (negative entropy, open systems, free-energy processing) identifies the thermodynamic conditions that life requires. [Prigogine's](/positioning/persons/p/prigogine/) dissipative structures later formalised the far-from-equilibrium dynamics; molecular biology supplied the mechanistic detail.
 
 ---
 

@@ -17,9 +17,9 @@ Stebbins was a botanist and geneticist whose *Variation and Evolution in Plants*
 
 Born 6 January 1906 in Lawrence, New York. His father was a businessman; the family had a long-standing interest in natural history. Undergraduate at Harvard (BA, 1928), PhD at Harvard (1931), studying the systematics and genetics of flowering plants.
 
-Taught at Colgate University (1931–35), then moved to the University of California, Berkeley (1935–50), where he worked in the Division of Genetics. Appointed professor at the University of California, Davis (1950), where he founded the department of genetics and remained for the rest of his career. Emeritus from 1973 but continued publishing actively. Elected to the National Academy of Sciences (1952). National Medal of Science (1980).
+Taught at Colgate University (1931–35), then moved to the University of California, Berkeley (1935–50), where he worked in the Division of Genetics. Appointed professor at the University of California, Davis (1950), where he founded the department of genetics and remained for the rest of his career. Emeritus from 1973 but continued publishing actively. Elected to the National Academy of Sciences (1952). National Medal of Science (1979).
 
-Stebbins was a field botanist as well as a geneticist — he knew the California flora in detail and conducted extensive fieldwork on grasses, particularly the genus *Crepis* (hawksbeard). His botanical knowledge was not abstract; the theoretical arguments in *Variation and Evolution in Plants* are grounded in specific plant systems he had studied first-hand. Co-authored the widely used textbook *Evolution* (1977) with Dobzhansky, [Francisco Ayala](https://en.wikipedia.org/wiki/Francisco_J._Ayala), and [James Valentine](https://en.wikipedia.org/wiki/James_W._Valentine). Died 19 January 2000 in Davis, California.
+Stebbins was a field botanist as well as a geneticist — he knew the California flora in detail and conducted extensive fieldwork on grasses and on the genus *Crepis* (hawksbeard). His botanical knowledge was not abstract; the theoretical arguments in *Variation and Evolution in Plants* are grounded in specific plant systems he had studied first-hand. Co-authored the widely used textbook *Evolution* (1977) with Dobzhansky, [Francisco Ayala](https://en.wikipedia.org/wiki/Francisco_J._Ayala), and [James Valentine](https://en.wikipedia.org/wiki/James_W._Valentine). Died 19 January 2000 in Davis, California.
 
 ---
 
@@ -37,6 +37,8 @@ The 1950 book — the last of the great Synthesis monographs — did for botany 
 
 *Apomixis* — asexual reproduction through seed. Some plant lineages reproduce without fertilisation, producing offspring that are genetically identical to the mother. Stebbins showed that apomixis is typically derived from sexual reproduction and is often associated with hybridisation and polyploidy. Apomictic lineages blur the biological species concept: they are reproductively isolated by definition (they do not cross), but they lack the genetic recombination that the Synthesis considered essential for adaptive evolution.
 
+Stebbins treated these as additional mechanisms within the framework, not as challenges to it.
+
 ---
 
 ## The Basis of Progressive Evolution
@@ -47,9 +49,9 @@ The 1950 book — the last of the great Synthesis monographs — did for botany 
 
 ## Where Stebbins stops
 
-Stebbins extended the Synthesis to plants and documented complications — polyploidy, hybridisation, apomixis — that the animal-focused Synthesis had not needed to address. He treated these as additional mechanisms within the framework, not as challenges to it. Later work has found that the complications are deeper than Stebbins recognised. Molecular phylogenetics revealed that hybridisation and horizontal gene transfer are far more pervasive than mid-century botany had documented — not only in plants but in bacteria, archaea, and even animals. The tree model of evolution that the Synthesis assumed (and that Stebbins's own work implicitly relied on) is inadequate for large swathes of life's diversity, where the history of genes and the history of species do not coincide. [W. Ford Doolittle](/positioning/persons/d/doolittle/) and others have argued that the "tree of life" is more accurately a network, at least for prokaryotes and for plant lineages where hybridisation is frequent.
+Molecular phylogenetics revealed that hybridisation and horizontal gene transfer are far more pervasive than mid-century botany had documented — not only in plants but in bacteria, archaea, and even animals. The tree model of evolution that the Synthesis assumed (and that Stebbins's own work implicitly relied on) is inadequate for large swathes of life's diversity, where the history of genes and the history of species do not coincide; [W. Ford Doolittle](/positioning/persons/d/doolittle/) and others have argued that the "tree of life" is more accurately a network, at least for prokaryotes and for plant lineages where hybridisation is frequent.
 
-The species concept was the deepest tension. Stebbins adopted the biological species concept but documented case after case where it breaks down in plants — hybridisation blurs boundaries, polyploidy creates instant isolation, apomixis decouples reproduction from sex. Whether the biological species concept can be patched to accommodate these complications or whether plants require a fundamentally different species concept is a question Stebbins raised by implication and did not resolve.
+The species concept was the deepest tension. Stebbins adopted the biological species concept but documented case after case where it breaks down in plants — hybridisation blurs boundaries, polyploidy creates instant isolation, apomixis decouples reproduction from sex.
 
 ---
 

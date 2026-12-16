@@ -47,7 +47,7 @@ Sen's earlier work in [social choice theory](https://plato.stanford.edu/entries/
 
 ## Where Sen stops
 
-Sen's capability approach is deliberately incomplete — he provides the evaluative framework (assess by capabilities) but resists specifying a fixed list of capabilities. [Martha Nussbaum](/positioning/persons/n/nussbaum/) has pushed for a definite list of central human capabilities (life, bodily health, practical reason, affiliation, etc.), arguing that without a list the approach lacks political content. Sen has resisted, arguing that the list should emerge from democratic deliberation, not from philosophical specification — any fixed list risks imposing one conception of the good. The debate is between Sen's procedural openness and Nussbaum's substantive commitment, and both positions have costs: openness risks emptiness; commitment risks paternalism.
+Sen's capability approach is deliberately incomplete — he provides the evaluative framework (assess by capabilities) but resists specifying a fixed list of capabilities. [Martha Nussbaum](/positioning/persons/n/nussbaum/) has pushed for a definite list of central human capabilities (life, bodily health, practical reason, affiliation, etc.), arguing that without a list the approach lacks political content. Sen has resisted, arguing that the list should emerge from democratic deliberation, not from philosophical specification — any fixed list risks imposing one conception of the good. The debate is between Sen's procedural openness and Nussbaum's substantive commitment.
 
 ---
 

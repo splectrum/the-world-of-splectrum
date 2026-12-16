@@ -19,17 +19,11 @@ Varela took the insight he built with [Maturana](/positioning/persons/m/maturana
 
 **Autopoiesis.** See [Autopoiesis](/positioning/subjects/a/autopoiesis/) for the full account. The framework was substantively co-authored with Maturana from the late 1960s. Varela's solo *Principles of Biological Autonomy* (1979) gave autopoiesis its most rigorous formal restatement. Both went philosophical afterward, but divergently: Maturana into an ontology of the observer and a biology of love; Varela into philosophy of mind, phenomenology, and Buddhist epistemology.
 
-**Enactivism.** *The Embodied Mind* (1991, with Evan Thompson and Eleanor Rosch) broke with cognitivism (mind as computation) and pushed past connectionism (mind as pattern in neural networks). Three theses: cognition depends on embodiment; sensorimotor capacities are embedded in a biological, psychological and cultural context; perception is perceptually guided action, not passive reception. The key formulation: cognition is *"the bringing forth of an interdependent world in and through embodied action."* This is not the organism building an internal model — it is the organism and its world arising together through the history of their coupling.
+**Enactivism.** *The Embodied Mind* (1991, with Evan Thompson and Eleanor Rosch) broke with cognitivism (mind as computation) and pushed past connectionism (mind as pattern in neural networks). Three theses: cognition depends on embodiment; sensorimotor capacities are embedded in a biological, psychological and cultural context; perception is perceptually guided action, not passive reception. The key formulation: cognition is *"the bringing forth of an interdependent world in and through embodied action."* This is not the organism building an internal model — it is the organism and its world arising together through the history of their coupling. Enactivism's critics press the scaling-up problem: whether an account built on embodied, sensorimotor coupling can reach abstract thought and language without reintroducing the representations it set out to do without.
 
 **Neurophenomenology.** A research programme bridging first-person experience and brain science. The method: trained phenomenological reporting (drawing on [Husserl](/positioning/persons/h/husserl/) and [Merleau-Ponty](/positioning/persons/m/merleau-ponty/)) paired with neural-dynamics measurement, treating subjective experience as data rather than noise. The 1996 paper *"Neurophenomenology: A Methodological Remedy for the Hard Problem"* proposed that the hard problem of consciousness is not solvable from third-person description alone — and that the alternative to reduction is not mystery but disciplined first-person method.
 
 **Buddhist epistemology.** The Mind and Life Institute dialogues brought Buddhist analysis of experience — impermanence, dependent origination, the constructed nature of self — into contact with cognitive science. Varela did not treat Buddhism as metaphor. He treated it as a mature tradition of first-person investigation with structural insights cognitive science had missed.
-
----
-
-## Where Varela stops
-
-Varela's enactivism places the organism and its world in mutual constitution — they arise together through embodied action. Its critics press the scaling-up problem: whether an account built on embodied, sensorimotor coupling can reach abstract thought and language without reintroducing the representations it set out to do without.
 
 ---
 

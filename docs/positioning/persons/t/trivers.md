@@ -51,10 +51,6 @@ First described in the foreword to [Richard Dawkins](/positioning/persons/d/dawk
 
 With Austin Burt: *Genes in Conflict: The Biology of Selfish Genetic Elements* (Belknap, 2006). Conflicts between genetic elements within a single organism's genome — selfish genetic elements, meiotic drive, transposable elements, genomic imprinting. The book extends the conflict-of-interest framework from the level of organisms to the level of genes.
 
-## Where Trivers stops
-
-Trivers' contributions are individually powerful and share a single method: identify a conflict of interest that earlier accounts had overlooked, model its evolutionary logic, and derive testable predictions. The models operate at the level of the dyad or the gene — two players, one conflict.
-
 ---
 
 ## Key works

@@ -31,12 +31,6 @@ Sebeok pulled the study of signs out of its human and linguistic confines and ma
 
 ---
 
-## Where Sebeok stops
-
-Sebeok's achievement is breadth — he carried the sign across the whole living world and gave the field its institutions. Two boundaries are his own. He held semiosis and life to be coextensive, which sets his frontier at life itself: where the living shades off, his semiotics makes no claim, and whether sign-relations run any lower he left as the field's open edge. And he gathered the tradition more than he unified it — the Peircean and Saussurean foundations he set side by side were never reconciled into a single theory of the sign, and under him semiotics remained a field with two centres of gravity rather than one.
-
----
-
 ## Key works
 
 - *Perspectives in Zoosemiotics* (1972)

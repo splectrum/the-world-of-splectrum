@@ -35,12 +35,6 @@ Born 5 April 1941 in Goes, in the German-occupied Netherlands; his father, a ste
 
 ---
 
-## Where van Fraassen stops
-
-The programme is deliberately austere about what philosophy may demand, and its boundary is the boundary it polices: the refusal to answer questions it regards as badly posed. Constructive empiricism does not say what the world is like behind the phenomena — not because the question is forbidden but because answering it is not science's aim and not belief's obligation. What the position owes on its own terms — an account of observability's epistemic significance, a story about how acceptance-without-belief works in practising scientists, the defence of voluntarism against the charge that permission-rationality permits too much — van Fraassen has supplied in instalments across the corpus, and each remains argued. What he declines to supply, on principle, is the metaphysics: why the phenomena are as they are, what grounds the regularities, which interpretation of quantum mechanics is true. The declining is the position — empiricism as the stance that such demands may be set aside — and whether that is discipline or evasion is precisely what his critics and he dispute.
-
----
-
 ## Key works
 
 - *The Scientific Image* (Oxford, 1980) — constructive empiricism: empirical adequacy, acceptance, the pragmatics of explanation

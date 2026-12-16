@@ -35,17 +35,13 @@ The book is an account of interspecific relations across the animal kingdom, bui
 
 **Commensalism** — newly named. The commensal is an animal that shares the table without taking from the host's provisions: "a simple place on his vessel, and does not partake of his provisions." The image is a guest who needs only a seat, not the food.
 
-**Mutualism** — newly named. Mutualists are "animals which live on each other, without being either parasites or messmates." The category covers a range of arrangements: animals towed by others, animals rendering each other mutual services, animals affording each other asylum.
+**Mutualism** — newly named. Mutualists are "animals which live on each other, without being either parasites or messmates." The category covers a range of arrangements: animals towed by others, animals rendering each other mutual services, animals affording each other asylum. The political and economic uses of *mutualism* — [Proudhon](/positioning/persons/p/proudhon/) from the 1840s, [Kropotkin](/positioning/persons/k/kropotkin/) in 1902 — run parallel to his biological use and are not developments out of his work.
 
 The structural observation that gives the book its conceptual weight is that these categories are not discrete kinds: there is "an almost insensible gradation of differences between parasite, messmate, and free animals." A relationship that is mutualistic under one set of conditions can shade into parasitism under another. The categories name regions on a continuum, and the boundaries between them are not fixed.
 
 ## Paleontology
 
 Van Beneden's paleontological work centred on fossil cetaceans, undertaken with the French zoologist Paul Gervais. Their joint *Ostéographie des Cétacés, vivants et fossiles* was completed in 1880. The interest began with bones of fossil whales exposed during the fortification of Antwerp. He also worked on fossil seals from the Antwerp Miocene.
-
-## Where van Beneden stops
-
-Van Beneden's categories are descriptive — a working zoologist's account of how animals live together, with terms named to make the gradient of relations describable. The political and economic uses of *mutualism* — [Proudhon](/positioning/persons/p/proudhon/) from the 1840s, [Kropotkin](/positioning/persons/k/kropotkin/) in 1902 — run parallel to his biological use and are not developments out of his work. His programme is observational taxonomy, not theory.
 
 ---
 

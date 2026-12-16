@@ -33,12 +33,6 @@ Born 1927 in Petseri, Estonia. The war broke his family in two: sent west in 194
 
 ---
 
-## Where Tulving stops
-
-The framework is a taxonomy with a phenomenology — kinds of memory, distinguished by what they store and the awareness their retrieval carries — and Tulving kept its claims at that level. How the systems are realised, and what mechanism turns an experienced event into semantic knowledge freed of its occasion, are questions the framework poses rather than answers: the interplay he named — episodic memory feeding semantic memory, semantic scaffolding episodic — is a standing research programme, not a settled account. His own criterion for the distinction's core, autonoetic consciousness, is also the piece hardest to carry across the boundaries where the disputes run — into other species, into patients, into imaging — since it is identified in humans by report, and the framework does not say what stands in for report where report is missing.
-
----
-
 ## Key works
 
 - "Episodic and semantic memory," in Tulving and Donaldson (eds.), *Organization of Memory* (1972) — the distinction drawn

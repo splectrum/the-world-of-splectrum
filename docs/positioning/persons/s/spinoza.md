@@ -17,7 +17,7 @@ Spinoza's remark that determination is negation (*determinatio negatio est*, Let
 
 ## Key concepts
 
-**Substance monism.** There is only one substance — God or Nature (*Deus sive Natura*). What we take to be individual things are modifications (modes) of this single substance. The distinction between creator and created collapses.
+**Substance monism.** There is only one substance — God or Nature (*Deus sive Natura*). What we take to be individual things are modifications (modes) of this single substance. The distinction between creator and created collapses. Spinoza's one substance is complete — eternal, infinite, fully determined. Everything that is follows necessarily from God's nature.
 
 **Determination is negation** (*determinatio negatio est*, Letter 50). Every determination — every "this and not that" — works by excluding. To be something specific is to be not everything else. [Hegel](/positioning/persons/h/hegel/) took this principle, in his own formulation *omnis determinatio est negatio*, and made it the engine of the dialectic. For Spinoza it is a structural observation, made in a letter about shape: finite things are defined by their limits.
 
@@ -28,12 +28,6 @@ Spinoza's remark that determination is negation (*determinatio negatio est*, Let
 **The intellectual love of God (*amor intellectualis Dei*).** The highest form of the third kind of knowledge: understanding oneself and all things as expressions of the one substance. Not worship but comprehension — blessedness as the direct consequence of understanding.
 
 **Freedom of thought and democratic government.** In the *Theological-Political Treatise*, Spinoza argues for the separation of philosophy from theology, freedom of thought and expression, and democratic government as the form most compatible with human nature. Religious tolerance is grounded philosophically: coercion cannot produce belief, only hypocrisy. One of the earliest systematic defences of intellectual freedom.
-
----
-
-## Where Spinoza stops
-
-Spinoza's one substance is complete — eternal, infinite, fully determined. There is no genuine novelty, no historical development, no becoming. Everything that is follows necessarily from God's nature. [Hegel](/positioning/persons/h/hegel/) historicised what Spinoza had frozen; [Bergson](/positioning/persons/b/bergson/)'s creative evolution restored genuine novelty.
 
 ---
 
