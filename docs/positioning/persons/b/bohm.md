@@ -37,7 +37,7 @@ The 1952 papers ("A Suggested Interpretation of the Quantum Theory in Terms of '
 
 **No collapse.** The wave function never collapses. What appears as collapse in the Copenhagen picture is explained by the dynamics: after a measurement, the wave function develops branches that are effectively decoupled from each other (decoherence), and the particle follows one branch. The other branches persist in the wave function but have no further effect on the particle's trajectory. The "empty" branches are sometimes called "zombie waves."
 
-[Louis de Broglie](/positioning/persons/d/de-broglie/) had proposed a similar pilot-wave theory in 1927, presented it at the Solvay conference, and abandoned it under criticism from [Pauli](https://en.wikipedia.org/wiki/Wolfgang_Pauli). Bohm independently reinvented the theory in 1952 and developed it further. The theory is now called the de Broglie-Bohm theory to acknowledge the dual lineage.
+[Louis de Broglie](/positioning/persons/d/de-broglie/) had proposed a similar pilot-wave theory in 1927, presented it at the Solvay conference, and abandoned it under criticism from [Pauli](/positioning/persons/p/pauli/). Bohm independently reinvented the theory in 1952 and developed it further. The theory is now called the de Broglie-Bohm theory to acknowledge the dual lineage.
 
 ---
 

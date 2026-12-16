@@ -13,7 +13,7 @@ Baumgarten named the thing and ranked it in one act. His coining of "aesthetics"
 
 ## Life
 
-Born in Berlin in 1714, orphaned young, educated at the University of Halle within the [Leibniz](https://plato.stanford.edu/entries/leibniz/)–[Wolff](https://plato.stanford.edu/entries/wolff-christian/) rationalist tradition. He began lecturing at Halle at twenty-one and later held a professorship at the University of Frankfurt an der Oder, where he spent the rest of his career. His philosophical system was broadly Wolffian — metaphysics, logic, ethics, aesthetics arranged as parts of a rational system — but his distinctive contribution was the elevation of sensory cognition into a domain worthy of systematic philosophical treatment. His *Metaphysica* (1739), a comprehensive textbook of the Wolffian system, was widely adopted in German universities; [Kant](/positioning/persons/k/kant/) lectured from it for decades. He died in 1762 at forty-eight with his major work unfinished.
+Born in Berlin in 1714, orphaned young, educated at the University of Halle within the [Leibniz](/positioning/persons/l/leibniz/)–[Wolff](https://plato.stanford.edu/entries/wolff-christian/) rationalist tradition. He began lecturing at Halle at twenty-one and later held a professorship at the University of Frankfurt an der Oder, where he spent the rest of his career. His philosophical system was broadly Wolffian — metaphysics, logic, ethics, aesthetics arranged as parts of a rational system — but his distinctive contribution was the elevation of sensory cognition into a domain worthy of systematic philosophical treatment. His *Metaphysica* (1739), a comprehensive textbook of the Wolffian system, was widely adopted in German universities; [Kant](/positioning/persons/k/kant/) lectured from it for decades. He died in 1762 at forty-eight with his major work unfinished.
 
 ---
 
@@ -55,4 +55,4 @@ The deeper limitation: Baumgarten's aesthetics is a theory of *cognition*, not o
 
 ---
 
-See also: [Leibniz](/positioning/persons/l/leibniz/) · [Kant](/positioning/persons/k/kant/) · [The standing of aesthetics](/positioning/subjects/a/aesthetics-in-philosophy/)
+See also: [Kant](/positioning/persons/k/kant/) · [The standing of aesthetics](/positioning/subjects/a/aesthetics-in-philosophy/)

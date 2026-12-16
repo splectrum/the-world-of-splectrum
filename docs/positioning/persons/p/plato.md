@@ -25,7 +25,7 @@ The central doctrine of the middle dialogues. Behind the world of particular, ch
 
 Particular things *participate in* or *imitate* their Forms, but they never fully embody them. Every particular bed falls short of the Form of the Bed; every just act is imperfectly just. The gap between the particular and the Form is permanent. Knowledge is of the Forms; opinion is of the particulars. The philosopher ascends from the world of appearances to the intelligible world of Forms.
 
-The theory establishes a hierarchy that runs through the entire subsequent tradition: the intelligible above the sensible, the universal above the particular, the permanent above the changing, reason above the senses. This hierarchy is what [Nietzsche](https://plato.stanford.edu/entries/nietzsche/) later called "Platonism" and set out to invert: "My philosophy is inverted Platonism: the further something is from true being, the more beautiful, the better it is."
+The theory establishes a hierarchy that runs through the entire subsequent tradition: the intelligible above the sensible, the universal above the particular, the permanent above the changing, reason above the senses. This hierarchy is what [Nietzsche](/positioning/persons/n/nietzsche/) later called "Platonism" and set out to invert: "My philosophy is inverted Platonism: the further something is from true being, the more beautiful, the better it is."
 
 Plato himself subjected the theory to critique. The *Parmenides* raises the "third man argument" — if a particular resembles its Form, the resemblance requires a further Form to explain it, generating an infinite regress. Whether the late dialogues abandon, revise, or deepen the theory of Forms is one of the oldest questions in Plato scholarship.
 
@@ -125,4 +125,4 @@ All works are dialogues. The conventional grouping (early, middle, late) is wide
 
 ---
 
-See also: [Aristotle](/positioning/persons/a/aristotle/) · [Nietzsche](/positioning/persons/n/nietzsche/) · [Whitehead](/positioning/persons/w/whitehead/) · [Heidegger](/positioning/persons/h/heidegger/) · [The standing of aesthetics](/positioning/subjects/a/aesthetics-in-philosophy/)
+See also: [Aristotle](/positioning/persons/a/aristotle/) · [Whitehead](/positioning/persons/w/whitehead/) · [Heidegger](/positioning/persons/h/heidegger/) · [The standing of aesthetics](/positioning/subjects/a/aesthetics-in-philosophy/)

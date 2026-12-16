@@ -25,7 +25,7 @@ Emigrated to the United States; professor of economics at Harvard (1932–50), w
 
 ## Creative destruction
 
-*Capitalism, Socialism and Democracy* (1942) — Schumpeter's most influential work — introduced the concept that became his signature. Creative destruction is the "process of industrial mutation... that incessantly revolutionises the economic structure from within, incessantly destroying the old one, incessantly creating a new one." The phrase draws on [Marx](https://en.wikipedia.org/wiki/Karl_Marx)'s analysis of capitalism's self-transforming character but redirects it: where Marx saw the destruction as leading to capitalism's collapse, Schumpeter saw it as capitalism's defining strength.
+*Capitalism, Socialism and Democracy* (1942) — Schumpeter's most influential work — introduced the concept that became his signature. Creative destruction is the "process of industrial mutation... that incessantly revolutionises the economic structure from within, incessantly destroying the old one, incessantly creating a new one." The phrase draws on [Marx](/positioning/persons/m/marx/)'s analysis of capitalism's self-transforming character but redirects it: where Marx saw the destruction as leading to capitalism's collapse, Schumpeter saw it as capitalism's defining strength.
 
 The mechanism is innovation. Not incremental improvement (lowering costs, refining processes) but structural novelty: a new product that displaces the old, a new method that renders the existing one obsolete, a new market that restructures the industry. The railroad destroyed the stagecoach; the automobile destroyed the horse-drawn economy; the digital platform is destroying the retail infrastructure. The destruction is not incidental to the creation; it is constitutive of it.
 
@@ -60,4 +60,4 @@ Schumpeter's entrepreneur is a heroic figure — the visionary who breaks the ex
 
 ---
 
-See also: [Arthur](/positioning/persons/a/arthur/) · [Spencer](/positioning/persons/s/spencer/) · [Marx](/positioning/persons/m/marx/) · [Darwinism](/positioning/subjects/d/darwinism/) · [Evolution](/positioning/subjects/e/evolution/) · [Economic and Institutional Change](/positioning/subjects/e/evolution/economic-change/)
+See also: [Arthur](/positioning/persons/a/arthur/) · [Spencer](/positioning/persons/s/spencer/) · [Darwinism](/positioning/subjects/d/darwinism/) · [Evolution](/positioning/subjects/e/evolution/) · [Economic and Institutional Change](/positioning/subjects/e/evolution/economic-change/)

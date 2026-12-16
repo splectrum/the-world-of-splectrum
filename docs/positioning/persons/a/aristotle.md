@@ -17,7 +17,7 @@ Aristotle built the first comprehensive philosophical system — logic, [metaphy
 
 Born 384 BCE in Stagira, a Greek colony in Chalcidice (northern Greece). His father Nicomachus was physician to [Amyntas III](https://en.wikipedia.org/wiki/Amyntas_III_of_Macedon), king of Macedon — a connection to the Macedonian court that would later bring Aristotle to [Alexander the Great](https://en.wikipedia.org/wiki/Alexander_the_Great). Orphaned early and raised by a guardian.
 
-Entered [Plato](https://en.wikipedia.org/wiki/Plato)'s Academy in Athens at seventeen (367 BCE) and remained for twenty years, until Plato's death in 347 BCE. The relationship with Plato was formative and never fully resolved: Aristotle rejected the theory of Forms (universals existing in a separate realm) but retained Plato's commitment to the intelligibility of nature and the possibility of knowledge.
+Entered [Plato](/positioning/persons/p/plato/)'s Academy in Athens at seventeen (367 BCE) and remained for twenty years, until Plato's death in 347 BCE. The relationship with Plato was formative and never fully resolved: Aristotle rejected the theory of Forms (universals existing in a separate realm) but retained Plato's commitment to the intelligibility of nature and the possibility of knowledge.
 
 Left Athens after Plato's death. Spent years in Asia Minor and Lesbos, where he conducted the biological fieldwork — particularly marine biology on the coast of Lesbos — that produced *Historia Animalium* and the other biological works. Appointed tutor to the young Alexander of Macedon (343 BCE); the tutoring lasted approximately three years and its intellectual content is unknown.
 
@@ -51,7 +51,7 @@ The *Metaphysics* investigates "being qua being" — what it is for anything to 
 
 The distinction between potentiality (*dynamis*) and actuality (*energeia*) runs through the system. An acorn is potentially an oak; an oak is the acorn actualised. Change is the transition from potentiality to actuality. At the limit, the unmoved mover — pure actuality with no potentiality — is the ultimate cause of all motion in the cosmos, not by pushing or creating but by being the object of desire: all things move toward their own actualisation, and the unmoved mover is the fully actualised being toward which the cosmos tends.
 
-Aristotle rejects [Plato's](/positioning/persons/p/plato/) theory of separately existing Forms. Universals are real — horseness, justice — but they exist *in* particular horses and just acts, not in a separate realm. This disagreement with his teacher is the founding dispute of Western metaphysics: are universals transcendent (Plato) or immanent (Aristotle)?
+Aristotle rejects Plato's theory of separately existing Forms. Universals are real — horseness, justice — but they exist *in* particular horses and just acts, not in a separate realm. This disagreement with his teacher is the founding dispute of Western metaphysics: are universals transcendent (Plato) or immanent (Aristotle)?
 
 ---
 
@@ -63,7 +63,7 @@ The classificatory scheme distinguishes animals by blood (roughly: vertebrates a
 
 *De Anima* ("On the Soul") gives the general account of living things. The soul is the form of a living body, and life is defined by self-nutrition and growth, "with its correlative decay". The word "living" has several senses — nutrition and growth, perception, local movement, thinking — and a thing that has any one of them is said to live.
 
-[Charles Darwin](https://en.wikipedia.org/wiki/Charles_Darwin) acknowledged the debt: "Linnaeus and Cuvier have been my two gods, though in very different ways; but they were mere schoolboys to old Aristotle."
+Charles Darwin acknowledged the debt: "Linnaeus and Cuvier have been my two gods, though in very different ways; but they were mere schoolboys to old Aristotle."
 
 Darwin returned to Aristotle in a footnote added to the fourth edition of the *Origin* (1866), quoting the *Physics* II.8 argument in Clair Grece's translation: "We here see the principle of natural selection shadowed forth, but how little Aristotle fully comprehended the principle, is shown by his remarks on the formation of the teeth." The remarks on the teeth belong to the argument Aristotle states in order to reject; the footnote reads it as his own view.
 
@@ -79,7 +79,7 @@ The framework is teleological: the virtues are the excellences needed to fulfil 
 
 ## The Poetics — mimesis, catharsis, and the standing of art
 
-The [*Poetics*](https://plato.stanford.edu/entries/aristotle-poetics/) (c. 335 BCE) is the first systematic work of literary and dramatic theory. It rehabilitates art against [Plato's](/positioning/persons/p/plato/) attack. Where Plato treats mimesis (imitation) as thrice removed from truth, Aristotle argues that mimesis is natural, pleasurable, and a source of learning. Poetry is "more philosophical and more serious than history" because history records what happened — particulars — while poetry represents what *could* happen — universals.
+The [*Poetics*](https://plato.stanford.edu/entries/aristotle-poetics/) (c. 335 BCE) is the first systematic work of literary and dramatic theory. It rehabilitates art against Plato's attack. Where Plato treats mimesis (imitation) as thrice removed from truth, Aristotle argues that mimesis is natural, pleasurable, and a source of learning. Poetry is "more philosophical and more serious than history" because history records what happened — particulars — while poetry represents what *could* happen — universals.
 
 Tragedy is the central case. A well-constructed tragedy produces *catharsis* — the purging or clarification of pity and fear through representation. The meaning of catharsis is among the most debated terms in the history of criticism: emotional release, intellectual clarification, or moral education. What is not in dispute is that Aristotle grants art a cognitive and therapeutic function Plato denied.
 

@@ -33,7 +33,7 @@ The intellectual neighbours of CAS as present-day traditions, not as historical 
 
 ## Cellular automata
 
-A peer rather than a predecessor. [Wolfram](https://en.wikipedia.org/wiki/Stephen_Wolfram)'s classification of cellular automaton behaviour; [Conway](https://en.wikipedia.org/wiki/John_Horton_Conway)'s Game of Life; von Neumann's self-reproducing automata.
+A peer rather than a predecessor. [Wolfram](/positioning/persons/w/wolfram/)'s classification of cellular automaton behaviour; [Conway](https://en.wikipedia.org/wiki/John_Horton_Conway)'s Game of Life; von Neumann's self-reproducing automata.
 
 **Sharp boundary:** Cellular automata have rules, not strategies. The cells do not adapt, learn, or adjust — they execute the same rule at every step. The richness comes from the interaction topology, not from the components' internal dynamics. CAS agents have internal states that change through experience; CA cells do not.
 

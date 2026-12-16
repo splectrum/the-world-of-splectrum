@@ -41,7 +41,7 @@ An early technical contribution. Langton's self-reproducing loops (1984) demonst
 
 ## Where Langton stops
 
-Langton's contribution is foundational and institutional rather than sustained through a body of published work. He created the field, organised the workshops, proposed the edge-of-chaos framework, and demonstrated key technical results (the loops, the lambda parameter for classifying cellular automaton rules). He did not produce a major monograph or develop the framework into a mature theory. The field he founded was built out by others — Ray, Sims, [Bedau](https://en.wikipedia.org/wiki/Mark_Bedau), and the broader artificial life community. Langton's role is closer to a field-founder than to a programme-builder.
+Langton's contribution is foundational and institutional rather than sustained through a body of published work. He created the field, organised the workshops, proposed the edge-of-chaos framework, and demonstrated key technical results (the loops, the lambda parameter for classifying cellular automaton rules). He did not produce a major monograph or develop the framework into a mature theory. The field he founded was built out by others — Ray, Sims, [Bedau](/positioning/persons/b/bedau/), and the broader artificial life community. Langton's role is closer to a field-founder than to a programme-builder.
 
 ---
 

@@ -41,7 +41,7 @@ Schrödinger later acknowledged that de Broglie's thesis was the direct stimulus
 
 At the 1927 Solvay conference, de Broglie presented a "pilot-wave" interpretation of quantum mechanics: particles have definite positions at all times and are guided by a wave (the wave function) that determines their trajectories. The proposal was a realist, deterministic alternative to the Copenhagen interpretation — the particle is always somewhere, and the wave tells it where to go.
 
-The proposal was criticised at Solvay, particularly by [Pauli](https://en.wikipedia.org/wiki/Wolfgang_Pauli), who raised an objection about inelastic scattering that de Broglie could not answer at the time. De Broglie abandoned the theory and adopted the Copenhagen interpretation for the next quarter-century. Bohm independently reinvented the pilot-wave theory in 1952 and developed it further, answering Pauli's objection. De Broglie returned to the pilot-wave programme in his later years, acknowledging Bohm's contribution. The theory is now called the de Broglie-Bohm theory.
+The proposal was criticised at Solvay, particularly by [Pauli](/positioning/persons/p/pauli/), who raised an objection about inelastic scattering that de Broglie could not answer at the time. De Broglie abandoned the theory and adopted the Copenhagen interpretation for the next quarter-century. Bohm independently reinvented the pilot-wave theory in 1952 and developed it further, answering Pauli's objection. De Broglie returned to the pilot-wave programme in his later years, acknowledging Bohm's contribution. The theory is now called the de Broglie-Bohm theory.
 
 ---
 

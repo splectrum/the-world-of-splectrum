@@ -16,8 +16,7 @@ Pages under an active person round (track B) are left out of the sweeps (track A
 
 In this order; each slice leaves this list when committed.
 
-1. **External links where an internal page exists**: pilot done, ~36 cases on ~33 pages left. Test: the internal page exists and is the same person (traps: Burke, Skinner, Carroll, Hofstadter, Schelling, Deutsch, Wallace, Wheeler, Wilson, White, Watson, Clark, Cohen, Levin, Anderson, Harman). A name linked to a general encyclopedia article is a pointer, also where the sentence reports the person's view; links that source a claim stay. If the person's only internal link is in See also, the body link becomes internal and the See also entry goes. One link covering two people becomes two. All eligible cases on a page are done.
-2. **Unlinked first mentions** of persons and subjects with pages (~40). Kant, found in his round: arendt, dilthey, reid, nativism, symbolic-forms, cosmopolitics, science-and-knowledge, cognition/philosophy/index, metaphysics/index, nineteenth-century, new-philosophy, reading-other-traditions/index, meiji, aesthetics-in-philosophy/index, close-affinity/metaphysics, husserl, hawking.
+2. **Unlinked first mentions** of persons and subjects with pages (~40). The first mention in the body carries the link, later ones are plain text; same person checked on the target page (traps: Burke, Skinner, Carroll, Hofstadter, Schelling, Deutsch, Wallace, Wheeler, Wilson, White, Watson, Clark, Cohen, Levin, Anderson, Harman, Everett, Fisher, Huxley). If See also then repeats the new body link, the See also entry goes. Kant, found in his round: arendt, dilthey, reid, nativism, symbolic-forms, cosmopolitics, science-and-knowledge, cognition/philosophy/index, metaphysics/index, nineteenth-century, new-philosophy, reading-other-traditions/index, meiji, aesthetics-in-philosophy/index, close-affinity/metaphysics, husserl, hawking.
 3. **Labels and front matter**: the misleading label (Hutchinson→Wiener), descriptions that are dash-fragment lists (~100) rewritten as one sentence from the page's own content, title date formats, index labels.
 4. **Simple fixes** from the review (typos, repetitions, broken parenthesis, trailing slash).
 5. **See also clean-up**, two separate sweeps, against `tone-of-voice/positioning-section.md` § See also; in slices of 30:
@@ -41,7 +40,7 @@ Sources only he can fetch; lead rebuilds before they go on a page; who earns a p
 
 One piece at a time for now (Jules).
 
-- **The link sweep pilot** kept to its brief and the review found nothing: ready to widen.
+- **The link sweep** (pilot and full run) kept to its brief; the review found one lost reference and one missed case. A link that looks like a pointer can also back a word beside it: keep the reference on that word.
 - **The Kant round** worked, with steering. What to put in the next person brief from the start:
   - a length: about the present length of the page; detail and summary decided per entry, by use on the site and importance to SPLectrum, already in the research note;
   - the importance check before the edit, not after the review;
