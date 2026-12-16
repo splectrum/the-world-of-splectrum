@@ -288,7 +288,7 @@ Linked only from other person or subject pages. Last in the cycle, or raised und
 | [Plato (c. 428–348 BCE)](/positioning/persons/p/plato/) | 2026-10-19 |  |
 | [Michael Polanyi (1891–1976)](/positioning/persons/p/polanyi/) | 2026-05-28 | links Merleau-Ponty only from See also (Merleau-Ponty round) |
 | [George Price (1922–1975)](/positioning/persons/p/price/) | 2026-05-28 | day of birth to confirm (16 October by Wikipedia, 6 October by Wikidata; Harman 2010); Manhattan Project at Chicago by his own CV, page has Argonne; tautology critic unnamed (van Veelen? unchecked); Hamilton's quotation unchecked (closers 7) |
-| [Pierre-Joseph Proudhon (1809–1865)](/positioning/persons/p/proudhon/) | 2026-05-15 | "a gap Marx attacked directly" unsourced; Kropotkin's criticism (kropotkin l.40) missing; industrial scale against *Idée générale* (1851)? (closers 7) |
+| [Pierre-Joseph Proudhon (1809–1865)](/positioning/persons/p/proudhon/) | 2026-05-15 | "a gap Marx attacked directly" unsourced; Kropotkin's criticism (kropotkin l.40) missing; industrial scale against *Idée générale* (1851)? (closers 7); the claim that his antisemitism is "not reflected in his published writings" is cut, to be checked |
 | [Jacques Rancière (b. 1940)](/positioning/persons/r/ranciere/) | 2026-06-11 | Hallward without first name or work; Žižek's critique in page voice (closers 7) |
 | [Jun Rao](/positioning/persons/r/rao/) | 2026-06-26 |  |
 | [Thomas Reid (1710–1796)](/positioning/persons/r/reid/) | 2026-05-27 | presser of the conservatism charge unnamed (Priestley 1774? Kant's *Prolegomena*? unchecked); "Reid would respond" is conjecture (closers 7) |

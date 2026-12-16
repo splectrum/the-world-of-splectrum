@@ -11,7 +11,7 @@ lastmod: 2026-12-16
 
 The five stances mapped in this bundle are the structure of *one* inheritance. Construction, critique, disclosure, deflation, genealogy — these recur across the European tradition because they are moves available on a shared set of questions, framed in a shared vocabulary of substance, being, subject, and representation. That shared frame is not metaphysics as such. Other traditions have asked about the most general features of reality through categories the European tradition does not use, and have run their own long internal disputes — which means they are not further branches on this tree but trees of their own.
 
-This page makes that point with one tradition and one figure. It is not a survey of non-Western metaphysics; the Chinese, Japanese, and Islamic philosophical traditions each have their own architecture, and naming only one here is a limit of this page, not a ranking. The single case is chosen because it is the sharpest reminder that the map could have grown differently.
+This page makes that point with one tradition and one figure. It is not a survey of non-Western metaphysics; the Chinese, Japanese, and Islamic philosophical traditions each have their own architecture.
 
 ---
 

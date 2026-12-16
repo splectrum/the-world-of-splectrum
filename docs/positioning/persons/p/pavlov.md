@@ -41,7 +41,7 @@ Pavlov's objective method and the conditioned reflex became a foundation of twen
 
 ## Contested questions
 
-By present-day standards the animal experimentation — the surgical fistulas and oesophageal diversions, the dogs maintained for years of study — is ethically troubling, though it was accepted practice in the physiology of his time; it is part of the record. The "Pavlov's bell" iconography is a simplification of more varied and precise apparatus. And his posthumous standing is doubly contested: a Tsarist-era scientist claimed by the Soviet state as ideologically congenial, and a physiologist of the brain claimed by a psychology — behaviourism — whose framework he would not fully have owned. How much of "Pavlovian psychology" Pavlov himself would have endorsed is a genuine question.
+The animal experimentation — the surgical fistulas and oesophageal diversions, the dogs maintained for years of study — was accepted practice in the physiology of his time and is ethically troubling by present-day standards. The "Pavlov's bell" iconography is a simplification of more varied and precise apparatus. And his posthumous standing is doubly contested: a Tsarist-era scientist claimed by the Soviet state as ideologically congenial, and a physiologist of the brain claimed by a psychology — behaviourism — whose framework he would not fully have owned. How much of "Pavlovian psychology" Pavlov himself would have endorsed is a genuine question.
 
 ---
 

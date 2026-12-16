@@ -34,7 +34,7 @@ These disagree technically, not merely in emphasis, and unification attempts exi
 
 [Ilya Prigogine](/positioning/persons/p/prigogine/) received the Nobel Prize in Chemistry in 1977 and, through *Order Out of Chaos* with [Isabelle Stengers](/positioning/persons/s/stengers/), became the most widely read figure in this territory. His work is usually received as a single body, and its parts have fared very differently.
 
-**Dissipative structures.** The claim that systems held far from equilibrium by a flow of energy can spontaneously form and maintain ordered structures — convection cells, chemical oscillations, the Brusselator model — is solid, lasting, and the foundation of much subsequent work on pattern formation. Nothing here is in dispute.
+**Dissipative structures.** The claim that systems held far from equilibrium by a flow of energy can spontaneously form and maintain ordered structures — convection cells, chemical oscillations, the Brusselator model — is solid, lasting, and the foundation of much subsequent work on pattern formation.
 
 **Minimum entropy production.** The principle that a system near equilibrium settles into the state of least entropy production has a narrower validity than its fame suggests. It holds in the linear regime and requires the phenomenological coefficients to be constant, a condition critics have argued no real material satisfies. [Landauer](/positioning/persons/l/landauer/) produced a counterexample in 1975 involving simple electrical resistances, and the traditional proof has been argued to be incorrect outright — in *Technical Physics Letters* (2003) and in a critical analysis in the *International Journal of Heat and Mass Transfer* (2007).
 

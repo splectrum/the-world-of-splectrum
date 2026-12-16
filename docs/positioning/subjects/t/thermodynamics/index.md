@@ -54,7 +54,7 @@ One finding cuts across all of these, and Uffink is its source: **there is no si
 
 - **[The working subject](/positioning/subjects/t/thermodynamics/the-working-subject/)** — chemical thermodynamics and the free energies, the engineering cycles the field began with, and bioenergetics: the settled trunk where nearly all use lies, largely untouched by the disputes above.
 
-A note on the arrangement. These divisions are one map among possible ones, not the field's own taxonomy — there is no consensus taxonomy. Two axes cross here: a foundational one running from phenomenological thermodynamics to statistical mechanics, and a regime one running from equilibrium to the small-system limit. The readings above are not a further rung on either but cross-cutting reinterpretations applied at several points at once, and the working subject is largely independent of both.
+These divisions are one map among possible ones, not the field's own taxonomy — there is no consensus taxonomy. Two axes cross here: a foundational one running from phenomenological thermodynamics to statistical mechanics, and a regime one running from equilibrium to the small-system limit. The readings above are not a further rung on either but cross-cutting reinterpretations applied at several points at once, and the working subject is largely independent of both.
 
 ## Principals
 

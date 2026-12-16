@@ -25,7 +25,7 @@ His later popular books shifted from psycholinguistics to broader claims about h
 
 ## The blank slate and evolutionary psychology
 
-*The Blank Slate: The Modern Denial of Human Nature* (2002) is Pinker's most consequential book for the debates the site engages. The argument: three doctrines dominate the intellectual establishment's view of human nature — the Blank Slate (the mind has no innate structure), the Noble Savage (humans are naturally peaceful and cooperative), and the Ghost in the Machine (the mind is a non-physical agent, free from biological influence). All three are empirically false, and their persistence is driven by political anxiety rather than evidence.
+The argument of Pinker's *The Blank Slate: The Modern Denial of Human Nature* (2002): three doctrines dominate the intellectual establishment's view of human nature — the Blank Slate (the mind has no innate structure), the Noble Savage (humans are naturally peaceful and cooperative), and the Ghost in the Machine (the mind is a non-physical agent, free from biological influence). All three, he argues, are empirically false, and their persistence is driven by political anxiety rather than evidence.
 
 The alternative Pinker defends: the mind is a set of evolved computational modules, shaped by natural selection in ancestral environments, producing species-typical patterns of cognition, emotion, and motivation that are not infinitely malleable by culture. The research programme is that of Cosmides and Tooby, systematised in *The Adapted Mind* (1992): domain-specific cognitive adaptations for social exchange, cheater detection, mate preference, kin recognition, fear calibration, and other functions hypothesised to have been selected for in the Pleistocene.
 

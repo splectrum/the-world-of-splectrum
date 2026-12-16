@@ -38,7 +38,7 @@ The ages are approximate and vary across his own statements; the *sequence* is t
 
 **The signature tasks.** Piaget's findings live in a handful of famous experiments: the search for a hidden object (object permanence); the *three-mountains task*, in which the young child reports its own view when asked what a doll sees (egocentrism); and above all the *conservation* tasks — pouring liquid between differently shaped beakers, or rearranging a row of counters, to show that the preoperational child judges quantity by appearance and the concrete-operational child does not. He gathered them with the *méthode clinique*, a flexible, probing, semi-structured interview that followed the child's reasoning rather than scoring it — the method he had taken from the Paris testing room and turned inside out.
 
-**Operations and logical structure.** Piaget modelled the mind's structures in the language of logic and mathematics. The operations of concrete thought he cast as *groupings* — quasi-algebraic structures for classifying and ordering — and those of formal thought as the *INRC group* (identity, negation, reciprocal, correlative), which he identified with a mathematical group. This use of formal logic to model mental structure is a genuine and central commitment of his — and a contested one: critics in the logical literature argue the identification does not hold up. It is best given as Piaget's own theoretical move rather than settled result.
+**Operations and logical structure.** Piaget modelled the mind's structures in the language of logic and mathematics. The operations of concrete thought he cast as *groupings* — quasi-algebraic structures for classifying and ordering — and those of formal thought as the *INRC group* (identity, negation, reciprocal, correlative), which he identified with a mathematical group. This use of formal logic to model mental structure is a genuine and central commitment of his — and a contested one: critics in the logical literature argue the identification does not hold up.
 
 ---
 
@@ -54,7 +54,7 @@ The genuine forerunner is [James Mark Baldwin](https://en.wikipedia.org/wiki/Jam
 
 ## Disputes and afterlife
 
-Piaget's findings have been challenged as thoroughly as they were influential, and the challenges are part of any honest account.
+Piaget's findings have been challenged as thoroughly as they were influential.
 
 The standing contrast is with [Vygotsky](/positioning/persons/v/vygotsky/), who attacked Piaget's reading of *egocentric speech* — for Piaget a symptom of childish egocentrism that fades, for Vygotsky a social tool turning inward into inner speech. Behind the particular dispute lies the larger difference: Piaget's developing mind constructs itself through its own activity, Vygotsky's is formed from the outside in by social and cultural relations. It was never, in fact, a live debate — Vygotsky knew only Piaget's earliest books and died in 1934, and Piaget replied only in 1962, remarking that he was answering a colleague who had since died. Later research on private speech has tended to favour Vygotsky.
 

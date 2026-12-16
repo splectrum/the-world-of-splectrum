@@ -41,7 +41,7 @@ A faunal discontinuity running between Bali and Lombok and northward through the
 
 ## Spiritualism and the limits of natural selection
 
-From the mid-1860s Wallace was a committed spiritualist. He held that natural selection was sufficient to explain the evolution of the human body but not the human intellect, moral sense, or artistic capacities — that some further cause was at work. This put him at odds with Darwin, Huxley, and most evolutionists of his day. The conviction was sincerely held throughout the rest of his life and shaped the kinds of questions he was willing to ask publicly. It belongs in the account of who he was, not as a late-life aberration to be apologised for.
+From the mid-1860s Wallace was a committed spiritualist. He held that natural selection was sufficient to explain the evolution of the human body but not the human intellect, moral sense, or artistic capacities — that some further cause was at work. This put him at odds with Darwin, Huxley, and most evolutionists of his day. The conviction was sincerely held throughout the rest of his life and shaped the kinds of questions he was willing to ask publicly.
 
 ## Social and political life
 

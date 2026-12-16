@@ -19,7 +19,7 @@ The approach was founded in *The Embodied Mind* (1991) by [Francisco Varela](/po
 
 ## The three strands
 
-What looks from outside like one movement is internally a rivalry between three strands that disagree about how far to push the anti-representational claim and where to ground it — the tradition's central structure, and the thing any honest account has to hold open rather than resolve.
+What looks from outside like one movement is internally a rivalry between three strands that disagree about how far to push the anti-representational claim and where to ground it — the tradition's central structure.
 
 **Autopoietic / life–mind continuity.** The strand closest to the founding, developed by Varela, Evan Thompson (in *Mind in Life*), and [Ezequiel Di Paolo](/positioning/persons/d/di-paolo/). It grounds cognition in the self-production of life: a living system, by maintaining itself, already institutes a perspective and a concern, so that mind is continuous with life and sense-making reaches all the way down to the cell. Di Paolo's *adaptivity* and his and Hanne De Jaegher's *participatory sense-making* — social understanding generated in the interaction between agents, not inside either head — extend this strand into the social and the linguistic.
 

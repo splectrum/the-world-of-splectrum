@@ -54,7 +54,7 @@ The word "emergence" names many things. This page catalogues the named types —
 
 ## Aliases and near-misses
 
-Labels that recur without a distinct definition are folded into the rows above: "novel," "systemic," and "holistic" properties (the nominal/weak family); "radical emergence" (the strong family); "supervenient emergence" (the British/Chalmers line); "epistemological" and "diachronic emergence" as bare labels (standing distinctions of [the field's own sortings](/positioning/subjects/e/emergence/the-sortings/), instantiated by the rows that take them). One borderline case is noted rather than folded: second-order emergence in social simulation ([Gilbert](https://en.wikipedia.org/wiki/Nigel_Gilbert), 2002) — the emergent recognised by the agents themselves and thereby fed back — which adds reflexivity to the definition and may earn a row as the literature settles.
+Labels that recur without a distinct definition are folded into the rows above: "novel," "systemic," and "holistic" properties (the nominal/weak family); "radical emergence" (the strong family); "supervenient emergence" (the British/Chalmers line); "epistemological" and "diachronic emergence" as bare labels (standing distinctions of [the field's own sortings](/positioning/subjects/e/emergence/the-sortings/), instantiated by the rows that take them). One case is borderline: second-order emergence in social simulation ([Gilbert](https://en.wikipedia.org/wiki/Nigel_Gilbert), 2002) — the emergent recognised by the agents themselves and thereby fed back — which adds reflexivity to the definition.
 
 ---
 

@@ -37,7 +37,7 @@ Experimental confirmation of the bound and the claim that the bound exorcises th
 
 **Owen Maroney** argued separately (2005) that Landauer's account of erasure is essentially correct, against Earman and Norton, but has been wrongly generalised: a logically irreversible operation can in principle be carried out in a thermodynamically reversible way, information and entropy are conceptually different, and information processing is not needed to resolve the demon.
 
-**Bennett replied in 2003**, conceding a substantial part of the logical point while denying the conclusion: Landauer's principle is, he wrote, "in a sense … a straightforward consequence or restatement of the Second Law", not an independent proof of it — but it retains "considerable pedagogic and explanatory power": it corrects, he argued, the belief that every elementary act of information processing, measurement included, has an intrinsic cost. Note the chronology: Bennett is answering the earlier Earman–Norton papers, and Norton's 2005 paper then argues that Bennett's extension of the account fails in its turn.
+**Bennett replied in 2003**, conceding a substantial part of the logical point while denying the conclusion: Landauer's principle is, he wrote, "in a sense … a straightforward consequence or restatement of the Second Law", not an independent proof of it — but it retains "considerable pedagogic and explanatory power": it corrects, he argued, the belief that every elementary act of information processing, measurement included, has an intrinsic cost. Bennett is answering the earlier Earman–Norton papers, and Norton's 2005 paper then argues that Bennett's extension of the account fails in its turn.
 
 **James Ladyman, Stuart Presnell, Anthony Short and Berry Groisman** (2007) defend a qualitative version of the principle and clarify what it quantitatively asserts, granting the second law as a premise rather than deriving it; **Ladyman and Katie Robertson** replied to Norton directly in 2013. A different constructive route runs through **Takahiro Sagawa and Masahito Ueda**, who formulated a generalised second law incorporating measurement and feedback — treating the demon's information explicitly in the accounting rather than arguing about erasure.
 
@@ -45,7 +45,7 @@ The standard anthology is Harvey Leff and Andrew Rex's *Maxwell's Demon 2* (2003
 
 ## The thermodynamics of computation
 
-A distinct field has grown from the same root, and the distinction is worth keeping. Information thermodynamics in the sense above concerns single bits and single demons. The thermodynamics of computation concerns the entropic costs of *computational structures* — circuits, logically reversible circuits, information ratchets, Turing machines.
+A distinct field has grown from the same root. Information thermodynamics in the sense above concerns single bits and single demons. The thermodynamics of computation concerns the entropic costs of *computational structures* — circuits, logically reversible circuits, information ratchets, Turing machines.
 
 [David Wolpert](/positioning/persons/w/wolpert/)'s "The stochastic thermodynamics of computation" (2019) is the field's programmatic statement, and makes a historical point about why it changed: the pre-2000 thermodynamics of computation was built on equilibrium statistical mechanics because that was the tool available, while the questions were about processes far from equilibrium. Stochastic thermodynamics supplied the machinery the subject had needed all along.
 

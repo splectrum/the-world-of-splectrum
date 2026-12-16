@@ -30,9 +30,7 @@ Unlinked, not unused; drop none. Each page's hook is where its depth goes, shape
 - Leads selected by SPLectrum's use: Reichenbach, Spinoza, Zhuangzi, Penrose, Renouvier, Leibniz, Nietzsche, Ostrom (successes only), Sartre.
 - Unnecessary detail (first targets): Benjamin, Galileo, Newton, Aristotle, Prigogine, Shannon, Watson, Skinner, Wallace, Voloshinov, Vygotsky, Tomasello; subjects RQM (22-item reference list), entropy (von Neumann anecdote), life definitions (93 quotes), assembly theory, CAS (heavy duplication), technical bundles (DSL handbook, Avro spec detail), the twin emergence tables, deconstruction vote counts.
 - Same story on many pages: units of selection (6 persons), evolutionary psychology (3), measurement problem / many-worlds (5), Mendelian–biometrician debate (4). One home each; no subject holds the interpretations of quantum mechanics.
-- Review notes and self-narration in prose (~30 pages).
 - See also: about 13 weak person entries left, and the subject entries.
-- Reserved word "seed" as metaphor (9 places).
 
 ## Breadth
 

@@ -43,7 +43,7 @@ Appointed to Kyoto Imperial University in 1910, full professor from 1914, retire
 
 The system's ground is an unobjectifiable place — absolute nothingness — and the standing question, pressed first by Tanabe from inside the school, is whether a philosophy grounded there is logic or religious intuition wearing logic's clothes. Nishida kept answering with more logic — the dialectical universal, the historical world — and the dispute has never closed.
 
-The school's history carries a harder question. The Kyoto School's wartime "world-historical" symposia were used to rationalise the Greater East Asia Co-Prosperity Sphere, and Nishida's own position is disputed: his 1938 lectures "The Problem of Japanese Culture" and the 1943 draft "Principles of a New World Order" used the regime's vocabulary — defenders read them as arguing against ethnocentrism and for a plurality of cultures under censorship, critics as lending the state legitimacy. The dispute belongs to any honest account of him and remains live in the scholarship.
+The school's history carries a harder question. The Kyoto School's wartime "world-historical" symposia were used to rationalise the Greater East Asia Co-Prosperity Sphere, and Nishida's own position is disputed: his 1938 lectures "The Problem of Japanese Culture" and the 1943 draft "Principles of a New World Order" used the regime's vocabulary — defenders read them as arguing against ethnocentrism and for a plurality of cultures under censorship, critics as lending the state legitimacy. The dispute remains live in the scholarship.
 
 ---
 

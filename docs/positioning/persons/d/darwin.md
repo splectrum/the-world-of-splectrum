@@ -61,7 +61,7 @@ Darwin was vigorously opposed to slavery throughout his life. His experience of 
 
 His loss of religious faith was gradual, deepening especially after Annie's death. He eventually described himself as agnostic — [Huxley](/positioning/persons/h/huxley/)'s term. He was cautious in public and declined invitations to speak as an anti-religious campaigner. Emma remained a believer; the marriage held this difference throughout.
 
-On race, Darwin's record is complicated. He opposed slavery passionately and consistently. Some passages in *The Descent of Man* — ranking of peoples, civilisational-stage thinking, assumptions of racial hierarchy — reflect Victorian categories that his contemporaries shared and that his abolitionism did not displace. Both are part of the record.
+On race, Darwin's record is complicated. He opposed slavery passionately and consistently. Some passages in *The Descent of Man* — ranking of peoples, civilisational-stage thinking, assumptions of racial hierarchy — reflect Victorian categories that his contemporaries shared and that his abolitionism did not displace.
 
 ## "Survival of the fittest" and Social Darwinism
 

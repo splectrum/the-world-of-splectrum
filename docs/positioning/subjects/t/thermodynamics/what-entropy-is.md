@@ -23,7 +23,7 @@ Entropy is not only a thermodynamic quantity: the word does technical work in in
 
 **Shannon's entropy** (1948) measures the uncertainty of a probability distribution over messages. Its formula is **identical to Gibbs's**. Nobody disputes the identity of expression; everything at issue concerns what follows from it.
 
-The relation between these is best stated carefully. Thermodynamic entropy is the *target*: Boltzmann's and [Gibbs](/positioning/persons/g/gibbs/)'s quantities are **candidate definitions aiming to recover it**, and whether either succeeds is actively disputed — Foad Dizadji-Bahmani, Frigg and Stephan Hartmann, and separately Wayne Myrvold, have written on when and whether the recovery works. Treating the four as one quantity under four descriptions is a position, not a summary.
+Thermodynamic entropy is the *target*: Boltzmann's and [Gibbs](/positioning/persons/g/gibbs/)'s quantities are **candidate definitions aiming to recover it**, and whether either succeeds is actively disputed — Foad Dizadji-Bahmani, Frigg and Stephan Hartmann, and separately Wayne Myrvold, have written on when and whether the recovery works. Treating the four as one quantity under four descriptions is a position, not a summary.
 
 ## What it measures — the interpretations
 

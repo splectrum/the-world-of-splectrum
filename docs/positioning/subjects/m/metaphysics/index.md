@@ -13,7 +13,7 @@ Metaphysics is the inquiry into the most general features of reality — what th
 
 This subject is about *how* metaphysics has been approached, not a catalogue of its questions. Those questions branch into fields with their own treatments — ontology, the theory of mind, modality, cosmology, the philosophy of time. What this bundle maps is the longer argument running underneath them all.
 
-Metaphysics is unusual in that its practitioners disagree not only over the answers but over whether, and how, the questions can be asked at all. Its approaches divide less by period than by the stance they take toward the enterprise itself — and the same few stances recur across the centuries. Read as a timeline, metaphysics looks like one developing story converging on the present, in which each critique answers the system before it. Read by stance, it looks like what it is: a small set of distinct moves available on the same ground, taken up and abandoned and taken up again, none of them ever finally winning.
+Metaphysics is unusual in that its practitioners disagree not only over the answers but over whether, and how, the questions can be asked at all. Its approaches divide less by period than by the stance they take toward the enterprise itself — and the same few stances recur across the centuries. Read as a timeline, metaphysics looks like one developing story converging on the present, in which each critique answers the system before it. Read by stance, it looks like a small set of distinct moves available on the same ground, taken up and abandoned and taken up again, none of them ever finally winning.
 
 ## The stances
 
@@ -25,7 +25,7 @@ Five recurring postures toward the metaphysical enterprise. They are not schools
 - **[Deflation](/positioning/subjects/m/metaphysics/the-deflationary-branch/)** — judge the questions ill-formed, idle, or merely verbal, and dissolve rather than answer them.
 - **[Genealogy](/positioning/subjects/m/metaphysics/the-genealogical-branch/)** — treat the questions themselves as artifacts with a history, to be diagnosed rather than asked.
 
-Sorting the field this way is a structural choice, not a neutral one — the field could as well be cut by its basic category (substance against process) or by the standpoint it claims (a view from nowhere against the seat of a subject). What the stance-cut buys is that it privileges no position: *construction* sits as one option among five, not as the default the others react against. A metaphysician working in the constructive stance does not experience their work as a reply to critique or deflation; they are describing what there is. The map holds the five flat, as moves that remain permanently available rather than steps in an arc.
+Sorting the field this way is a structural choice, not a neutral one — the field could as well be cut by its basic category (substance against process) or by the standpoint it claims (a view from nowhere against the seat of a subject). On this sorting, *construction* sits as one option among five, not as the default the others react against. A metaphysician working in the constructive stance does not experience their work as a reply to critique or deflation; they are describing what there is. The map holds the five flat, as moves that remain permanently available rather than steps in an arc.
 
 Two things the stance-cut does not show on its face, and two pages restore. First, the stances are analytically *pure*, but many of the field's most consequential positions *combine* them — and combining is a position in its own right, not fence-sitting, because the stances tend to pull against one another. [Where the stances combine](/positioning/subjects/m/metaphysics/where-the-stances-combine/) holds those straddles. Second, the map is one inheritance's; [Beyond the Western frame](/positioning/subjects/m/metaphysics/beyond-the-western-frame/) sets it beside another. Neither is a sixth stance — both step outside the five.
 
@@ -41,7 +41,7 @@ Two things the stance-cut does not show on its face, and two pages restore. Firs
 
 ## The field's own reckoning
 
-Late in the twentieth century metaphysics turned the question on itself. [Metametaphysics](https://en.wikipedia.org/wiki/Metaontology) asks not what reality is but what metaphysical disputes *are* — whether they track real features of the world or only the choice of a language to describe it in. That the field has had to ask this, and has not settled it, is the clearest sign that the five stances are not a resolved sequence. No stance has prevailed; each recurs; and the discipline's most recent work is the attempt to say whether the disagreement is even substantive. The map above holds them side by side because that is how they have actually persisted.
+Late in the twentieth century metaphysics turned the question on itself. [Metametaphysics](https://en.wikipedia.org/wiki/Metaontology) asks not what reality is but what metaphysical disputes *are* — whether they track real features of the world or only the choice of a language to describe it in. That the field has had to ask this, and has not settled it, is the clearest sign that the five stances are not a resolved sequence. No stance has prevailed; each recurs; and the discipline's most recent work is the attempt to say whether the disagreement is even substantive.
 
 ---
 

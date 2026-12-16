@@ -11,7 +11,7 @@ lastmod: 2026-07-03
 
 Ethics, or moral philosophy, is the inquiry into how one ought to live and act — what is good, what is right, what is owed. It divides by altitude. **Normative ethics** asks the first-order question directly: which actions are right, which traits good, what makes them so. **Metaethics** steps back and asks what the first-order question is *about* — whether moral claims state facts, whether those facts exist, how they could be known, what makes a moral utterance true or even truth-apt. **Applied ethics** takes the first-order theories into particular domains — medicine, war, the environment — where the abstractions meet cases.
 
-The page is weighted toward metaethics, because that is where the most basic disagreement lives — not over which acts are wrong but over what *wrongness is*. The normative theories below are real and contested, but their depth is carried by the [thinkers](/positioning/persons/) who built them and the [encyclopedia](https://plato.stanford.edu/) entries that treat them in full; here they are mapped, not re-walked.
+The page is weighted toward metaethics, where the most basic disagreement lives — not over which acts are wrong but over what *wrongness is*. The normative theories below are real and contested, but their depth is carried by the [thinkers](/positioning/persons/) who built them and the [encyclopedia](https://plato.stanford.edu/) entries that treat them in full; here they are mapped, not re-walked.
 
 ---
 
@@ -45,7 +45,7 @@ Beneath the question of what to do sits the harder one: when someone says an act
 
 ## The field's own arguments
 
-The divisions above are not settled positions in a finished map; they are live fronts. The realism–anti-realism line is the deepest, but several others cut across it. Whether **metaethics is prior to normative ethics** is itself disputed — Anscombe and the virtue revival ran the first-order inquiry without waiting on the metaethical one, reversing the usual priority. The **is–ought gap** [Hume](/positioning/persons/h/hume/) marked — that no "ought" follows from "is" alone — still sorts the field, with the sentimentalist tradition ([Hutcheson](/positioning/persons/h/hutcheson/), [Adam Smith](/positioning/persons/s/smith-adam/)) crossing it through feeling, naturalists denying it is a gap, and expressivists embracing it. The **status of moral intuitions** — whether the gut judgements that theories are tested against are evidence or merely conditioning — has been reopened by empirical moral psychology, which presses on the armchair from a third side.
+The divisions above are live fronts. The realism–anti-realism line is the deepest, but several others cut across it. Whether **metaethics is prior to normative ethics** is itself disputed — Anscombe and the virtue revival ran the first-order inquiry without waiting on the metaethical one, reversing the usual priority. The **is–ought gap** [Hume](/positioning/persons/h/hume/) marked — that no "ought" follows from "is" alone — still sorts the field, with the sentimentalist tradition ([Hutcheson](/positioning/persons/h/hutcheson/), [Adam Smith](/positioning/persons/s/smith-adam/)) crossing it through feeling, naturalists denying it is a gap, and expressivists embracing it. The **status of moral intuitions** — whether the gut judgements that theories are tested against are evidence or merely conditioning — has been reopened by empirical moral psychology, which presses on the armchair from a third side.
 
 ## Where the field's edge runs
 

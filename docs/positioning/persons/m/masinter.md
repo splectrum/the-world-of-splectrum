@@ -25,7 +25,7 @@ Larry Masinter is an American computer scientist and a long-standing contributor
 
 ## Where his work sits
 
-Masinter's contribution is standards authorship: the careful drafting that turns a working idea — addressing on the Web — into a precise, durable specification that independent implementations can agree on. It is co-authored, infrastructural work, named here because the URI subject delegates its depth to the people who wrote the standard rather than to a single inventor.
+Masinter's contribution is standards authorship: the careful drafting that turns a working idea — addressing on the Web — into a precise, durable specification that independent implementations can agree on. It is co-authored, infrastructural work.
 
 ---
 

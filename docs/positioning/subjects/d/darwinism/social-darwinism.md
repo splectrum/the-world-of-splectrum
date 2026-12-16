@@ -16,7 +16,7 @@ The application of evolutionary vocabulary to social and political questions beg
 3. Social Darwinism as a 19th- and early-20th-century political-social movement
 4. The mid-20th-century historiographic naming of Social Darwinism as a category
 
-Most damaging conflations come from collapsing these. The page below tries to keep them apart.
+Most damaging conflations come from collapsing these.
 
 ## Spencer and "survival of the fittest"
 

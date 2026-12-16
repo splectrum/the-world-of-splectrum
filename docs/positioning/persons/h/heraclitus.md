@@ -27,9 +27,9 @@ Heraclitus put constancy-through-flux at the centre of thinking two and a half t
 
 ---
 
-## Fragments worth reading
+## Fragments
 
-Heraclitus is best encountered through his own words ([fragments](https://en.wikisource.org/wiki/Fragments_of_Heraclitus)). Translations below follow Charles H. Kahn, *The Art and Thought of Heraclitus* (Cambridge, 1979). A selection:
+A selection of the [fragments](https://en.wikisource.org/wiki/Fragments_of_Heraclitus). Translations follow Charles H. Kahn, *The Art and Thought of Heraclitus* (Cambridge, 1979).
 
 - *"On those stepping into the same rivers, ever-different waters flow."* (B12)
 - *"The road up and the road down are one and the same."* (B60)

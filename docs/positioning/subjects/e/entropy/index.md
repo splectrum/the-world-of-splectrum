@@ -47,7 +47,7 @@ The deepest connection back to physics runs through the **thermodynamic formalis
 
 ## Contested uses
 
-Some applications of the word are disputed within their own fields, and the disputes are worth separating from the settled uses above.
+Some applications of the word are disputed within their own fields.
 
 The proposal that ageing is driven by a loss of epigenetic information — David Sinclair's information theory of ageing, set out in *Cell* in 2023 — has been challenged in the same journal, in a 2024 correspondence titled "The information theory of aging has not been tested", which attributes the reported phenotype to the cytotoxicity of the experimental system rather than to information loss. Methylation entropy, a distinct and narrower quantity, is a Shannon computation over methylation states that predicts chronological age out of sample. The looser claim that ageing *is* entropy increase in the thermodynamic sense sits outside both: organisms exchange energy with their surroundings, and the second law constrains isolated systems.
 

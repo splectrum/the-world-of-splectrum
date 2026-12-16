@@ -9,7 +9,7 @@ description: "Each definition of emergence beside the case it was built on, from
 
 # The Paradigm Cases of Emergence
 
-Every definition in [the types catalogue](/positioning/subjects/e/emergence/the-types/) was built on a case — the example its founding text works through and returns to. This page tabulates the pairings, each checkable against the founding paper or book. The field's own literature names the reason such a table is worth having: Humphreys' handbook chapter observes that, unlike causation, emergence has no agreed set of core examples against which accounts can be tested, and suggests assembling candidate examples as a useful project.
+Every definition in [the types catalogue](/positioning/subjects/e/emergence/the-types/) was built on a case — the example its founding text works through and returns to. This page tabulates the pairings. Humphreys' handbook chapter observes that, unlike causation, emergence has no agreed set of core examples against which accounts can be tested, and suggests assembling candidate examples as a useful project.
 
 ## The definitions and their cases
 

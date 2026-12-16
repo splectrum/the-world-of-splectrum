@@ -53,13 +53,13 @@ One can hold (1) and deny (3), and several people do.
 
 **On the reductionist side**, Steven Weinberg's *Dreams of a Final Theory* (1992) takes the strong line that higher-level science follows as a corollary once the fundamental level is settled. Albert's *Time and Chance* (2000), and the Mentaculus programme he developed with Loewer, treat statistical mechanics as foundational across the sciences.
 
-**Craig Callender's "Taking Thermodynamics Too Seriously"** (2001) is easy to misread in either direction. His target is not statistical mechanics but the habit of treating thermodynamic laws as literal truths requiring reduction: he argues philosophers should give up part of the reduction project and deny that thermodynamics is "universally true and somehow independent of the statistics of the micro-constituents." The position is deflationary about thermodynamics rather than triumphant about reduction.
+The target of **Craig Callender's "Taking Thermodynamics Too Seriously"** (2001) is not statistical mechanics but the habit of treating thermodynamic laws as literal truths requiring reduction: he argues philosophers should give up part of the reduction project and deny that thermodynamics is "universally true and somehow independent of the statistics of the micro-constituents." The position is deflationary about thermodynamics rather than triumphant about reduction.
 
 **On the anti-reduction side**, [Robert Batterman](https://en.wikipedia.org/wiki/Robert_Batterman)'s *The Devil in the Details* (2002) argues that phase transitions resist reduction because their explanation runs through a singular limit: asymptotic explanation works by *deleting* information rather than supplying more of it, which is a different thing from micro-explanation. [John Norton](https://en.wikipedia.org/wiki/John_D._Norton) answers directly that no actual infinity is required, leaving the reduction route open. The exchange is unresolved.
 
 **A middle route runs through functionalism.** Katie Robertson proposes defining thermodynamic quantities by their nomological role and then asking what plays that role in statistical mechanics — if mean kinetic energy plays the temperature role, temperature functionally reduces to it. The claimed advantage is that functionalism specifies which mismatches between the two theories can be tolerated. David Wallace's "Asymmetry, Abstraction, and Autonomy" (2020) argues on technical grounds that coarse-grained dynamics can be genuinely autonomous rather than merely convenient. David Lavis, Reimer Kühn and Frigg argue that even a successful reduction would not exhaust what thermodynamics does.
 
-Uffink and Frigg are best read as cartographers of this dispute rather than parties to it; Frigg's "A Field Guide to Recent Work on the Foundations of Statistical Mechanics" (2007) is the standard survey.
+Frigg's "A Field Guide to Recent Work on the Foundations of Statistical Mechanics" (2007) is the standard survey.
 
 ---
 

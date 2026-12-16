@@ -59,7 +59,7 @@ The [specification](https://avro.apache.org/docs/) gives the exhaustive byte-lev
 
 ## JSON encoding
 
-Alongside the binary encoding, Avro defines a JSON encoding, useful for debugging and for human-readable interchange. Most values map to their natural JSON form. The exception worth knowing is the **union**: in binary a union value is a numeric branch index, but in JSON a non-null union value is wrapped in a single-member object whose key is the branch type's name — `{"string": "abc"}` for a string branch — while a `null` branch is written as bare JSON `null`. This makes the chosen branch explicit where JSON has no positional index to carry it.
+Alongside the binary encoding, Avro defines a JSON encoding, useful for debugging and for human-readable interchange. Most values map to their natural JSON form. The exception is the **union**: in binary a union value is a numeric branch index, but in JSON a non-null union value is wrapped in a single-member object whose key is the branch type's name — `{"string": "abc"}` for a string branch — while a `null` branch is written as bare JSON `null`. This makes the chosen branch explicit where JSON has no positional index to carry it.
 
 ## Sources
 
