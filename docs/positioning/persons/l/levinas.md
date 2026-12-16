@@ -21,7 +21,7 @@ Levinas reversed the priority of the entire Western philosophical tradition. Whe
 
 **Totality and infinity.** Totality names every system that achieves closure — that accounts for everything by incorporating it. War is its ultimate expression: individuals reduced to forces in a drama that comprehends them. Infinity names what exceeds and overflows any such system. The Other's face manifests infinity — a desire that "cannot be satisfied" because the Desired "does not fulfil it, but deepens it."
 
-**Asymmetric responsibility.** The ethical relation is fundamentally asymmetric. I am infinitely obligated to the person I encounter; I cannot cancel that obligation by appealing to theirs toward me. Responsibility is not chosen — it is imposed by the mere presence of the Other. To demand reciprocity would reduce the ethical relation to economic exchange. "I am ordered towards responsibility for the other, and this is a unique responsibility for which no other could be substituted in my place."
+**Asymmetric responsibility.** The ethical relation is fundamentally asymmetric. I am infinitely obligated to the person I encounter; I cannot cancel that obligation by appealing to theirs toward me. Responsibility is not chosen — it is imposed by the mere presence of the Other. "I am ordered towards responsibility for the other, and this is a unique responsibility for which no other could be substituted in my place." To demand reciprocity would reduce the ethical relation to economic exchange. Here he parts from [Martin Buber](/positioning/persons/b/buber/), whose I–Thou relation inspired him and seemed to him too reciprocal: the difference between them, he told François Poirié in 1987, is the theme of asymmetry.
 
 **Interiority.** Before the face appears, there must be a self capable of receiving it. Levinas's account of interiority — dwelling, nourishment, enjoyment — is among his most original contributions. "We live from 'good soup', air, light, spectacles, work, ideas, sleep... These are not objects of representations. We live from them." The relationship to the world is first of all enjoyment (*jouissance*), not knowledge or anxiety. The home is the site where enjoyment is gathered: hospitality requires a host, the host requires a home. Interiority is not a deficiency to be overcome — it is the condition for ethics. It is also what makes plurality possible: "The inner life is the unique way for the real to exist as a plurality."
 
@@ -68,7 +68,7 @@ Levinas established that the ethical encounter precedes and exceeds ontology, an
 ## Key works
 
 - *The Theory of Intuition in Husserl's Phenomenology* (1930) — doctoral thesis, first major French study of Husserl
-- [*Existence and Existents*](https://en.wikipedia.org/wiki/Existence_and_Existents) (1947) — the *il y a*, the anonymous rumble of being
+- *Existence and Existents* (1947) — the *il y a*, the anonymous rumble of being
 - *Time and the Other* (1947) — alterity, death, eros, fecundity
 - [*Totality and Infinity*](https://en.wikipedia.org/wiki/Totality_and_Infinity) (1961) — the major argument: the face, interiority, infinity exceeding totality
 - [*Otherwise than Being or Beyond Essence*](https://en.wikipedia.org/wiki/Otherwise_than_Being) (1974) — the radicalisation: Saying and Said, substitution, the subject as hostage

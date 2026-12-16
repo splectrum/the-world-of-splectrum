@@ -27,7 +27,7 @@ Kant's thing-in-itself — the reality beyond all appearance — is, in Hegel's 
 
 **Friedrich Schelling** sought to reunify subject and nature. Where Fichte grounded everything in the I, Schelling argued that nature has its own productivity — it is not merely the not-I but a living process that parallels and grounds subjective activity. Nature and spirit are two sides of a single absolute.
 
-**Hegel** completed the system. The dialectic — every determination generating its own negation, resolved through sublation — drives thought, history, and reality through stages of increasing concreteness. Nothing is simply negated; everything is preserved and elevated. The rational is actual, and the actual is rational — not as static fact but as ongoing development.
+**Hegel** gave the movement its most systematic form. The dialectic — every determination generating its own negation, resolved through sublation — drives thought, history, and reality through stages of increasing concreteness. Nothing is simply negated; everything is preserved and elevated. The rational is actual, and the actual is rational — not as static fact but as ongoing development.
 
 ## The legacy
 

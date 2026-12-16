@@ -23,7 +23,7 @@ He was mobilised in 1939, captured in 1940, and spent five years as a prisoner o
 
 Ricoeur's method is defined against two alternatives. Against [Descartes](/positioning/persons/d/descartes/) and the Cartesian tradition: the self is not reached by direct introspection — the cogito is not the starting point but a task, something to be won through interpretation. Against the structuralist dissolution of the subject ([Lévi-Strauss](/positioning/persons/l/levi-strauss/), early [Foucault](https://plato.stanford.edu/entries/foucault/)): the self is not an illusion produced by impersonal structures — it acts, speaks, narrates, and is responsible.
 
-The "long route" is the passage through signs, symbols, texts, metaphors, and narratives by which the self comes to understand itself. There is no short route — no direct self-knowledge that bypasses mediation through language. This makes hermeneutics (the theory of interpretation) the fundamental philosophical method: understanding the self requires interpreting the expressions through which the self appears.
+The "long route" is the passage through signs, symbols, texts, metaphors, and narratives by which the self comes to understand itself. There is no short route — no direct self-knowledge that bypasses mediation through language. This makes hermeneutics (the theory of interpretation) the fundamental philosophical method: understanding the self requires interpreting the expressions through which the self appears. Ricoeur mediated in the debate between [Hans-Georg Gadamer](/positioning/persons/g/gadamer/) and [Jürgen Habermas](/positioning/persons/h/habermas/) (1973), seeking a hermeneutics that does justice to the critique of ideology without giving up the reinterpretation of tradition.
 
 ---
 
@@ -39,7 +39,7 @@ The philosophical consequence: language has a creative capacity to generate new 
 
 ## Narrative identity
 
-[*Time and Narrative*](https://en.wikipedia.org/wiki/Time_and_Narrative) (*Temps et récit*, 1983–85, 3 vols.) and [*Oneself as Another*](https://en.wikipedia.org/wiki/Oneself_as_Another) (*Soi-même comme un autre*, 1990) develop the concept of narrative identity — the idea that the self is not a substance but a story. Personal identity is constituted through the narratives we tell about ourselves and that others tell about us.
+*Time and Narrative* (*Temps et récit*, 1983–85, 3 vols.) and *Oneself as Another* (*Soi-même comme un autre*, 1990) develop the concept of narrative identity — the idea that the self is not a substance but a story. Personal identity is constituted through the narratives we tell about ourselves and that others tell about us.
 
 Ricoeur distinguishes two senses of identity. *Idem*-identity is sameness: the identity of a thing that persists through change (the same ship, the same fingerprint). *Ipse*-identity is selfhood: the identity of a self that maintains itself through time by keeping promises, holding commitments, taking responsibility — not by remaining the same substance but by being faithful to who it is becoming. The self's permanence in time is not the persistence of a thing but the faithfulness of a character.
 
@@ -74,8 +74,8 @@ The relationship to Levinas marks the other boundary. Ricoeur takes seriously Le
 - [*The Symbolism of Evil*](https://en.wikipedia.org/wiki/The_Symbolism_of_Evil) (1960) — guilt, defilement, sin; the hermeneutics of symbols
 - *Freud and Philosophy: An Essay on Interpretation* (1965) — psychoanalysis as a hermeneutics of suspicion
 - [*The Rule of Metaphor*](https://en.wikipedia.org/wiki/The_Rule_of_Metaphor) (*La métaphore vive*, 1975) — metaphor as creative redescription, the event of thought
-- [*Time and Narrative*](https://en.wikipedia.org/wiki/Time_and_Narrative) (*Temps et récit*, 1983–85, 3 vols.) — emplotment, narrative identity, the aporias of time
-- [*Oneself as Another*](https://en.wikipedia.org/wiki/Oneself_as_Another) (*Soi-même comme un autre*, 1990) — the capable human being, ipse vs idem, the self and the other
+- *Time and Narrative* (*Temps et récit*, 1983–85, 3 vols.) — emplotment, narrative identity, the aporias of time
+- *Oneself as Another* (*Soi-même comme un autre*, 1990) — the capable human being, ipse vs idem, the self and the other
 - *Memory, History, Forgetting* (2000) — memory, the archive, forgetting, forgiveness
 
 ---

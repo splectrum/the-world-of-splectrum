@@ -25,7 +25,7 @@ Appointed professor at MIT (1956), where he remained until retirement. Shannon w
 
 ## A Mathematical Theory of Communication
 
-Published in two parts in the *Bell System Technical Journal* (July and October 1948). Republished as a book with Warren Weaver's popular introduction (*The Mathematical Theory of Communication*, University of Illinois Press, 1949).
+Published in two parts in the *Bell System Technical Journal* (July and October 1948). Republished as a book with Warren Weaver's popular introduction (*The Mathematical Theory of Communication*, University of Illinois Press, 1949). The paper declares communication theory "heavily indebted" to [Norbert Wiener](/positioning/persons/w/wiener/), whose wartime report on prediction and filtering gave "the first clear-cut formulation of communication theory as a statistical problem" (Part III, note 4).
 
 **The source coding theorem.** The amount of information produced by a source can be quantified by its entropy: H = −Σ p_i log p_i, where p_i is the probability of the i-th message. A source that produces equiprobable messages has maximum entropy (maximum uncertainty, maximum information per message). A source whose output is perfectly predictable has zero entropy (no uncertainty, no information). Shannon adopted John Tukey's term **bit** (binary digit) as the fundamental unit of information — the amount of information gained by learning the outcome of a fair coin flip.
 

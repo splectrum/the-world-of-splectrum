@@ -19,7 +19,7 @@ Maturana turned neurobiology into philosophy by taking one observation seriously
 
 **Biology of [cognition](/positioning/subjects/c/cognition/).** *"Living systems are cognitive systems, and living as a process is a process of cognition."* The 1970 paper that preceded autopoiesis. The claim is not that organisms think — it is that the maintenance of viability through interaction *is* cognition, all the way down. A bacterium swimming up a chemical gradient is knowing. Cognition is not a faculty added to life; it is what life does.
 
-**Autopoiesis.** See [Autopoiesis](/positioning/subjects/a/autopoiesis/) for the full account. Maturana coined the term and originated the core insight: a living system is a network of processes that produces the components that constitute the network. The defining move is that organisation, not substance, is what matters — the same molecules cycle through, but the organisation maintains itself.
+**Autopoiesis.** See [Autopoiesis](/positioning/subjects/a/autopoiesis/) for the full account. Maturana coined the term and originated the core insight: a living system is a network of processes that produces the components that constitute the network. The defining move is that organisation, not substance, is what matters — the same molecules cycle through, but the organisation maintains itself. [Niklas Luhmann](/positioning/persons/l/luhmann/) carried the concept into sociology, with communications as the elements; Maturana objected that a system which leaves human beings in its environment is not what everyday life calls social.
 
 **The observer.** *"Anything said is said by an observer."* This is Maturana's most-quoted line, what [Heinz von Foerster](/positioning/persons/v/von-foerster/) called *"Maturana's Theorem Number One."* There is no description of the world that is not also a description by someone. The observer is not a flaw in the account — the observer is part of the account. This is not relativism; it is the recognition that observation is an operation performed by an operationally closed system.
 
@@ -35,9 +35,9 @@ Maturana turned neurobiology into philosophy by taking one observation seriously
 
 - *"What the Frog's Eye Tells the Frog's Brain"* (1959, with Lettvin, McCulloch and Pitts) — the landmark paper on feature detection in the frog retina
 - *Biology of Cognition* (1970) — the foundational paper: living is knowing
-- [*Autopoiesis and Cognition*](https://en.wikipedia.org/wiki/Autopoiesis_and_Cognition) (with Varela, 1980) — the formal statement of autopoiesis
+- [*Autopoiesis and Cognition*](https://en.wikipedia.org/wiki/Autopoiesis_and_Cognition:_The_Realization_of_the_Living) (with Varela, 1980) — the formal statement of autopoiesis
 - "Reality: The Search for Objectivity or the Quest for a Compelling Argument," *Irish Journal of Psychology* 9 (1988) — objectivity in parentheses; languaging and the observer
-- [*The Tree of Knowledge*](https://en.wikipedia.org/wiki/The_Tree_of_Knowledge_(book)) (with Varela, 1987) — accessible presentation of the theory
+- *The Tree of Knowledge* (with Varela, 1987) — accessible presentation of the theory
 - *The Origin of Humanness in the Biology of Love* (with Verden-Zöller, 2008/12) — the later work on love and human sociality
 
 ---

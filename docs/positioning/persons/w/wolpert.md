@@ -31,7 +31,7 @@ Physicist by training, with a career that has moved between physics, computer sc
 
 ## The thermodynamics of computation
 
-Wolpert's current programme, and a distinct field from information thermodynamics narrowly construed. Where the older literature concerned the cost of erasing a single bit, his "The stochastic thermodynamics of computation" (2019) treats the entropic costs of computational *structures* — circuits, logically reversible circuits, information ratchets, Turing machines — asking what a given computation must dissipate given how it is implemented.
+Wolpert's current programme, and a distinct field from information thermodynamics narrowly construed. Where the older literature, from [Rolf Landauer](/positioning/persons/l/landauer/) (1961) on, concerned the cost of erasing a single bit, Wolpert's "The stochastic thermodynamics of computation" (2019) treats the entropic costs of computational *structures* — circuits, logically reversible circuits, information ratchets, Turing machines — asking what a given computation must dissipate given how it is implemented.
 
 He makes a historical argument about why the field changed. The thermodynamics of computation before about 2000 was built on equilibrium statistical mechanics, because that was the machinery available, while the processes it described are far from equilibrium. Stochastic thermodynamics — fluctuation theorems, trajectory-level definitions of heat and work — supplied the tools the subject had needed from the start, and the questions could then be posed properly.
 

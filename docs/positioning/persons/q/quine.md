@@ -13,7 +13,7 @@ Quine dismantled two pillars of the empiricist tradition and rebuilt [epistemolo
 
 ## Life
 
-Born in Akron, Ohio, in 1908. He studied mathematics and philosophy at Oberlin College and completed his doctorate at Harvard under Alfred North Whitehead in 1932, writing on the foundations of [*Principia Mathematica*](https://en.wikipedia.org/wiki/Principia_Mathematica). A travelling fellowship took him to Vienna (where he attended meetings of the [Vienna Circle](https://en.wikipedia.org/wiki/Vienna_Circle), though briefly) and to Prague, where he worked intensively with [Rudolf Carnap](/positioning/persons/c/carnap/) — the single most important intellectual relationship of his career, and the one he spent decades working against.
+Born in Akron, Ohio, in 1908. He studied mathematics and philosophy at Oberlin College and completed his doctorate at Harvard under Alfred North Whitehead in 1932, writing on the foundations of Whitehead and Russell's [*Principia Mathematica*](https://en.wikipedia.org/wiki/Principia_Mathematica). A travelling fellowship took him to Vienna (where he attended meetings of the [Vienna Circle](https://en.wikipedia.org/wiki/Vienna_Circle), though briefly) and to Prague, where he worked intensively with [Rudolf Carnap](/positioning/persons/c/carnap/) — the single most important intellectual relationship of his career, and the one he spent decades working against.
 
 He spent his entire academic career at Harvard (1936–2000), becoming Edgar Pierce Professor of Philosophy. He was the dominant figure in American analytic philosophy from the 1950s through the 1980s — the philosopher other philosophers had to address. His writing is compressed, precise, and occasionally witty; his personal style was austere and systematic. He died in Boston in 2000.
 
@@ -35,7 +35,7 @@ The positive alternative is **holism**: the unit of empirical significance is no
 
 *Word and Object* (1960) develops the **indeterminacy of [translation](/positioning/subjects/t/translation-theory/)**: given all possible evidence (the totality of speech dispositions of a linguistic community), there is no fact of the matter about which translation of a foreign language is the correct one. Multiple incompatible translation manuals can fit all the evidence equally well. This is not a practical limitation (translation is hard) but a principled indeterminacy (there is no fact to be right about).
 
-The consequence is **ontological relativity** — what there is (the ontology of a theory) is relative to a background language. "To be is to be the value of a variable," Quine's famous slogan, means that ontological commitments are read off from the variables a theory quantifies over. But since translation between theories is indeterminate, ontology is not absolute but always relative to a choice of interpretive framework.
+The consequence is **ontological relativity** — what there is (the ontology of a theory) is relative to a background language. "To be is to be the value of a variable," Quine's famous slogan, means that ontological commitments are read off from the variables a theory quantifies over. The criterion builds on [Bertrand Russell](/positioning/persons/r/russell/)'s theory of descriptions, by which, Quine argued in "On What There Is" (1948), any name can be recast as a description, leaving only bound variables to refer. But since translation between theories is indeterminate, ontology is not absolute but always relative to a choice of interpretive framework.
 
 ---
 
@@ -62,6 +62,6 @@ The indeterminacy of translation raises the question of how communication succee
 - ["Two Dogmas of Empiricism"](https://en.wikipedia.org/wiki/Two_Dogmas_of_Empiricism) (1951) — the attack on analyticity and reductionism, the web of belief
 - *From a Logical Point of View* (1953) — "On What There Is," "Two Dogmas," and other essays
 - [*Word and Object*](https://en.wikipedia.org/wiki/Word_and_Object) (1960) — radical translation, indeterminacy, ontological relativity, the inscrutability of reference
-- ["Epistemology Naturalized"](https://en.wikipedia.org/wiki/Epistemology_Naturalized) (1969) — the replacement of foundational epistemology with empirical psychology
+- ["Epistemology Naturalized"](https://en.wikipedia.org/wiki/Naturalized_epistemology) (1969) — the replacement of foundational epistemology with empirical psychology
 - *The Web of Belief* (with Joseph Ullian, 1970) — the accessible statement of Quinean holism
 - *Theories and Things* (1981) — essays; reality identified within science, not in a prior philosophy

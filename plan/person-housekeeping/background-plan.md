@@ -25,7 +25,7 @@ The runs with minor changes (links, See also repeats, labels) are complete (2026
 
 ## Track B: person rounds (from `plan/person-housekeeping/queue.md`)
 
-The full round per person (research, edit, cold review, report), run in the background, up to two persons at a time when they share no story. Next in the queue: Hegel, Descartes, Dewey, Russell, Putnam, Saussure; Benjamin within the Benjamin work. Open items on the eleven done persons stay in the queue; their source fetches are Jules's.
+The full round per person (research, edit, cold review, report), run in the background, up to two persons at a time when they share no story. Next in the queue: Descartes, Dewey, Russell, Putnam, Saussure; Benjamin within the Benjamin work. Open items on the eleven done persons stay in the queue; their source fetches are Jules's.
 
 ## To decide at the end
 
@@ -47,4 +47,5 @@ One piece at a time for now (Jules).
   - nothing cut as unused on a wording search alone: search by idea (the organisms sentence and "duty" were cut and had to come back);
   - lines on other pages that now contradict the edited page are corrected in the same round, from the note.
 - **The Gadamer round** held its length from the start. The review caught two lines where the research note had summarised instead of quoting, and a page that quoted more than it explained. In the next brief: page references on direct quotations only, each entry says in plain words what the idea is, and a summary in the note is marked as one.
+- **The Hegel round**: plain words with his own examples worked best of the three; the review still found a quotation attached to the wrong noun and two summaries that read as his statements. Keep asking the reviewer to name each sentence that loses a newcomer.
 - The research note is committed only when the researcher has reported.

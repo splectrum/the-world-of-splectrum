@@ -55,7 +55,7 @@ A 2023 *PNAS* paper, "On the roles of function and selection in evolving systems
 
 ## The assembly theory exchange
 
-Hazen and collaborators challenged assembly theory's biosignature threshold by calculating assembly indices for inorganic mineral subunits — ewingite, ilmajokite, and others — and finding values up to 21, above the threshold of 15 that assembly theory proposes as the cut between biotic and abiotic complexity. The [mineral exchange](/positioning/subjects/a/assembly-theory/the-mineral-exchange/) carries the full three-round debate.
+Hazen and collaborators challenged the biosignature threshold of assembly theory, developed by [Lee Cronin](/positioning/persons/c/cronin/) and [Sara Walker](/positioning/persons/w/walker/), by calculating assembly indices for inorganic mineral subunits — ewingite, ilmajokite, and others — and finding values up to 21, above the threshold of 15 that assembly theory proposes as the cut between biotic and abiotic complexity. The [mineral exchange](/positioning/subjects/a/assembly-theory/the-mineral-exchange/) carries the full three-round debate.
 
 The exchange is productive rather than merely adversarial. Hazen's evolutionary mineralogy and assembly theory share the structural claim that construction history is materially significant for complex objects. They disagree on where the biosignature cut falls and whether the threshold transfers across chemical regimes (organic covalent molecules vs inorganic mineral structures). The deeper question — whether geological processes can produce complexity on the same scale as biological selection — remains open.
 

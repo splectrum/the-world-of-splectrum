@@ -31,7 +31,7 @@ Alexander built a metaphysics of emergence on an evolutionary scale. In *Space, 
 
 Brian McLaughlin's "The Rise and Fall of British Emergentism" (1992) argued that British emergentism, the tradition Alexander shared with Lloyd Morgan and [C. D. Broad](/positioning/persons/b/broad/), lost its empirical footing when quantum mechanics explained chemical bonding: its central case, chemical and biological properties that could not in principle be derived from physics, was undercut. The debate over emergence that followed is set out under [Emergence](/positioning/subjects/e/emergence/).
 
-Broad reviewed *Space, Time and Deity* at length and critically in *Mind* (1921), and, as Emily Thomas has shown, took from it the conviction that time has a direction, which became his theory of a growing block universe.
+Broad reviewed *Space, Time and Deity* at length and critically in *Mind* (1921), and, as Emily Thomas has shown, took from it the conviction that time has a direction, which became his theory of a growing block universe. [Whitehead](/positioning/persons/w/whitehead/) wrote in the preface to *Science and the Modern World* (1925) that he was "especially indebted to Alexander's great work".
 
 ---
 

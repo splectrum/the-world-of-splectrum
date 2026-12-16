@@ -11,7 +11,7 @@ description: "Luhmann built a theory of society from communications, not people 
 
 Luhmann built a general theory of society. Society is not made of people — it is made of communications that connect to further communications. It differentiates into autonomous functional subsystems — law, economy, science, politics, art — each operating by its own code, none speaking for the whole.
 
-[Niklas Luhmann](https://en.wikipedia.org/wiki/Niklas_Luhmann) (1927–1998). Law at Freiburg; civil-service career in the state administration of Lower Saxony (1954–62) — his theoretical interest in administration begins here. Sabbatical year at Harvard with Talcott Parsons (1960–61), the encounter that reoriented him toward systems theory. Habilitation under Helmut Schelsky; founding chair in sociology at the University of Bielefeld (1968), where he stayed for the rest of his career. On appointment he announced his research programme: *"The subject of my research is the theory of society. Duration: 30 years. Costs: none."* He delivered the magnum opus *Die Gesellschaft der Gesellschaft* (*The Society of Society*) in 1997, the year before his death.
+[Niklas Luhmann](https://en.wikipedia.org/wiki/Niklas_Luhmann) (1927–1998). Law at Freiburg; civil-service career in the state administration of Lower Saxony (1954–62) — his theoretical interest in administration begins here. Sabbatical year at Harvard with Talcott Parsons (1960–61), the encounter that reoriented him toward systems theory. Habilitation under Helmut Schelsky; founding chair in sociology at the University of Bielefeld (1968), where he stayed for the rest of his career. On appointment he announced his research programme: *"The subject of my research is the theory of society. Duration: 30 years. Costs: none."* A controversy with [Jürgen Habermas](/positioning/persons/h/habermas/) over what systems theory can do for a theory of society, published as their joint volume *Theorie der Gesellschaft oder Sozialtechnologie* (1971), made him widely known. He delivered the magnum opus *Die Gesellschaft der Gesellschaft* (*The Society of Society*) in 1997, the year before his death.
 
 ---
 
@@ -37,7 +37,7 @@ Luhmann describes modern plurality with unmatched structural precision: many aut
 
 ## Key works
 
-- [*Soziale Systeme*](https://en.wikipedia.org/wiki/Social_Systems_(book)) (1984; English *Social Systems*, 1995) — the autopoietic turn in social theory
+- *Soziale Systeme* (1984; English *Social Systems*, 1995) — the autopoietic turn in social theory
 - *Die Gesellschaft der Gesellschaft* (1997; English *Theory of Society*, 2 vols, 2012/13) — the full theory of modern society
 - *Ecological Communication* (1986; English 1989) — how society processes ecological risk through its functional subsystems
 - *Law as a Social System* (1993; English 2004) — the legal system as autopoietic

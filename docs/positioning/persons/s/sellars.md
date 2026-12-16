@@ -9,9 +9,9 @@ description: "Sellars dismantled the myth of the given — no content arrives pr
 
 # Wilfrid Sellars (1912–1989)
 
-Sellars's critique of the given argued that no content arrives meaningful before conceptual work has been done: experience is always already conceptually shaped, and awareness of sorts, resemblances and facts is, on his account, a linguistic affair. [Brandom](/positioning/persons/b/brandom/) built his inferentialism directly on Sellars's foundations.
+Sellars's critique of the given argued that no content arrives meaningful before conceptual work has been done: experience is always already conceptually shaped, and awareness of sorts, resemblances and facts is, on his account, a linguistic affair. [Brandom](/positioning/persons/b/brandom/) built his inferentialism directly on Sellars's foundations, and [Richard Rorty](/positioning/persons/r/rorty/), in *Philosophy and the Mirror of Nature* (1979), joined the attack on the given to [Quine](/positioning/persons/q/quine/)'s "Two Dogmas" in a case against knowledge as representation.
 
-[Wilfrid Sellars](https://plato.stanford.edu/entries/sellars/) (1912–1989). Philosopher at the University of Minnesota and later the University of Pittsburgh, where he established the tradition that Brandom would continue. Son of the philosopher Roy Wood Sellars. His work bridged the analytic and pragmatist traditions, combining rigorous logical analysis with a deep concern for the normative structure of knowledge. His influence was slow to build — *Empiricism and the Philosophy of Mind* (1956) was decades ahead of its reception — but it reshaped the landscape of epistemology and philosophy of language.
+[Wilfrid Sellars](https://plato.stanford.edu/entries/sellars/) (1912–1989). Philosopher at the University of Minnesota and later the University of Pittsburgh, where he established the tradition that Brandom would continue. Son of the philosopher Roy Wood Sellars. He returned to [Immanuel Kant](/positioning/persons/k/kant/) throughout, from an unfinished Oxford dissertation to *Science and Metaphysics: Variations on Kantian Themes* (1968), and kept Kant's sharp distinction between thought and sense. His work bridged the analytic and pragmatist traditions, combining rigorous logical analysis with a deep concern for the normative structure of knowledge. His influence was slow to build — *Empiricism and the Philosophy of Mind* (1956) was decades ahead of its reception — but it reshaped the landscape of epistemology and philosophy of language.
 
 ---
 
@@ -31,5 +31,5 @@ Sellars's critique of the given argued that no content arrives meaningful before
 
 - [*Empiricism and the Philosophy of Mind*](https://en.wikipedia.org/wiki/Empiricism_and_the_Philosophy_of_Mind) (1956) — the myth of the given, the space of reasons
 - *Philosophy and the Scientific Image of Man* (1962) — the manifest and scientific images, the task of reconciliation
-- [*Science, Perception and Reality*](https://en.wikipedia.org/wiki/Science,_Perception_and_Reality) (1963) — collected essays including both of the above
+- *Science, Perception and Reality* (1963) — collected essays including both of the above
 - *Naturalism and Ontology* (1979) — nominalism, the relation between scientific and manifest frameworks

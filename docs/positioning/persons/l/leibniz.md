@@ -19,7 +19,7 @@ Leibniz gave the earliest clear articulation of the relational view — space is
 
 **The relational view of space.** Space is not an absolute container — it is the ordering of things that coexist. No things, no space. Time, likewise, is the ordering of things that succeed one another. This was Leibniz's position in the famous correspondence with Clarke (Newton's proxy).
 
-**Monads.** The basic units of reality — simple substances without parts, without extension, without windows. Each monad mirrors the entire universe from its own perspective. There is no interaction between monads — their apparent coordination is pre-established by God. A closed, determined, hierarchical system: each perspective irreducibly its own, and no perspective acting on another.
+**Monads.** The basic units of reality — simple substances without parts, without extension, without windows. Each monad mirrors the entire universe from its own perspective. There is no interaction between monads — their apparent coordination is pre-established by God. A closed, determined, hierarchical system: each perspective irreducibly its own, and no perspective acting on another. [Spinoza](/positioning/persons/s/spinoza/), whom he met in 1676, admits only one substance; "he would be right", Leibniz wrote, "if there were no monads" (to Bourguet, December 1714; English rendered from the French).
 
 **Pre-established harmony.** Monads don't interact — they only appear to. God arranged their internal programmes at creation so that they unfold in perfect coordination. This solves the mind-body problem by eliminating interaction altogether: everything that happens to a monad unfolds from its own nature.
 

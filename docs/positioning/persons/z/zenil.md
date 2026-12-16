@@ -9,7 +9,7 @@ description: "Hector Zenil, complexity researcher: algorithmic information theor
 
 # Hector Zenil (1979–)
 
-Zenil is a computer scientist and complexity researcher whose work centres on algorithmic information theory (AIT) and its applications to biology, network science, and causality. His programme applies Kolmogorov-Solomonoff-Chaitin complexity — the theoretical minimum description length of an object — to real-world systems, developing computable approximations that make algorithmic complexity practically usable. Since 2024 he has led a sustained formal critique of [assembly theory](/positioning/subjects/a/assembly-theory/), arguing that the assembly index is mathematically subsumed by existing complexity measures and that the theory's empirical findings are reproducible with standard compression algorithms.
+Zenil is a computer scientist and complexity researcher whose work centres on algorithmic information theory (AIT) and its applications to biology, network science, and causality. His programme applies Kolmogorov-Solomonoff-Chaitin complexity — the theoretical minimum description length of an object — to real-world systems, developing computable approximations that make algorithmic complexity practically usable. Since 2022 he has led a sustained formal critique of [assembly theory](/positioning/subjects/a/assembly-theory/), the framework of [Lee Cronin](/positioning/persons/c/cronin/) and [Sara Imari Walker](/positioning/persons/w/walker/); he argues that the assembly index is mathematically subsumed by existing complexity measures and that the theory's empirical findings are reproducible with standard compression algorithms.
 
 ---
 

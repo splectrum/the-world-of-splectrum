@@ -29,7 +29,7 @@ Morgan made kinship an object of comparative study and wrote *Ancient Society*, 
 
 ## Where Morgan stops
 
-The kinship argument was contested from the start. John Ferguson McLennan, whose *Primitive Marriage* (1865) had proposed a different history of the family, argued in *Studies in Ancient History* (1876) that classificatory terms were forms of address rather than records of past marriage, so that no history of the family could be read from them. The stages were the target of the next generation. [Franz Boas](/positioning/persons/b/boas/)'s "The Limitations of the Comparative Method of Anthropology" (1896) argued that the ethnographic record did not show a single sequence and that the comparative method assumed the unity of development it claimed to find.
+The kinship argument was contested from the start. John Ferguson McLennan, whose *Primitive Marriage* (1865) had proposed a different history of the family, argued in *Studies in Ancient History* (1876) that classificatory terms were forms of address rather than records of past marriage, so that no history of the family could be read from them. The stages were the target of the next generation. [Franz Boas](/positioning/persons/b/boas/)'s "The Limitations of the Comparative Method of Anthropology" (1896) argued that the ethnographic record did not show a single sequence and that the comparative method assumed the unity of development it claimed to find. From the 1930s [Leslie White](/positioning/persons/w/white-l/) took Morgan's side against the Boasians, defending evolutionary theory and editing his journals and a new edition of *Ancient Society* (1964).
 
 ---
 

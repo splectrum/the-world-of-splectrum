@@ -161,7 +161,7 @@ Terms from other thinkers that the seed leans on, as they are used on [the seed 
 
 <span id="process-philosophy">**Process philosophy**</span> *(P5)* — Creativity as the ultimate category ([Whitehead](https://plato.stanford.edu/entries/whitehead/)).
 
-<span id="sublation">**Sublation**</span> *(P0)* — The dialectical mechanism through which each new determination supersedes and preserves prior ones ([Hegel](https://plato.stanford.edu/entries/hegel/)).
+<span id="sublation">**Sublation**</span> *(P0)* — The dialectical mechanism through which each new determination supersedes and preserves prior ones ([Hegel](/positioning/persons/h/hegel/)).
 
 <span id="view-from-nowhere">**View from nowhere**</span> *(P2)* — The perspective the seed denies: no outside view, no observer-free reality.
 

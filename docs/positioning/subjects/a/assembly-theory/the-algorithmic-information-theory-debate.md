@@ -17,7 +17,7 @@ The debate is active across multiple peer-reviewed venues and is not resolved.
 
 ## The critique
 
-[Hector Zenil](/positioning/persons/z/zenil/) and collaborators — Felipe Abrahão, Santiago Hernández-Orozco, Narsis Kiani, Jesper Tegnér, Allen Uthamacumaran — have pursued the subsumption claim through multiple papers since 2024.
+[Hector Zenil](/positioning/persons/z/zenil/) and collaborators — Felipe Abrahão, Santiago Hernández-Orozco, Narsis Kiani, Jesper Tegnér, Allen Uthamacumaran — have pursued the subsumption claim through multiple papers since 2022.
 
 The central paper: Abrahão et al. (2024), *PLOS Complex Systems*: "Assembly Theory is an approximation to algorithmic complexity based on LZ compression that does not explain selection or evolution." Further papers: Uthamacumaran, Abrahão, Kiani, Zenil (2024), *npj Systems Biology and Applications*: "On the salient limitations of the methods of assembly theory and their classification of molecular biosignatures." Earlier work appeared in *Parallel Processing Letters*.
 
