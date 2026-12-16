@@ -1,15 +1,15 @@
 ---
 layout: default
-lastmod: 2026-05-27
+lastmod: 2026-12-16
 title: "Charles Bennett (1943–)"
-description: "American physicist Charles Bennett: reversible computation, Maxwell's demon resolved, quantum teleportation and cryptography, logical depth."
+description: "American physicist Charles Bennett: reversible computation, Maxwell's demon, quantum teleportation and cryptography, logical depth."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Bennett
 
 # Charles Bennett (1943–)
 
-Bennett showed that computation need not be thermodynamically irreversible. His 1973 proof — that any computation can be performed using only logically reversible operations — established that the fundamental thermodynamic cost of computation lies not in the computation itself but in the erasure of information: the clearing of memory, the discarding of intermediate results. The result completed the resolution of [Maxwell](/positioning/persons/m/maxwell/)'s demon paradox that [Landauer](/positioning/persons/l/landauer/) had begun, and it placed the [thermodynamics](/positioning/subjects/t/thermodynamics/) of information on a rigorous footing. Bennett later became a founding figure of quantum information science, contributing to the development of quantum teleportation, quantum key distribution, and the theory of quantum error correction.
+Bennett showed that computation need not be thermodynamically irreversible. His 1973 proof — that any computation can be performed using only logically reversible operations — placed the thermodynamic cost of computation, on Landauer's principle, not in the computation itself but in the erasure of information: the clearing of memory, the discarding of intermediate results. In 1982 he used [Landauer](/positioning/persons/l/landauer/)'s principle to answer [Maxwell](/positioning/persons/m/maxwell/)'s demon paradox: what saves the second law of [thermodynamics](/positioning/subjects/t/thermodynamics/) is the cost of erasing the demon's memory, not the cost of measurement. The answer became the standard one; John Earman and John Norton contest it. Bennett later became a founding figure of quantum information science, contributing to the development of quantum teleportation, quantum key distribution, and the theory of quantum error correction.
 
 ---
 
@@ -23,11 +23,13 @@ Bennett's early work was in the thermodynamics of computation, extending Landaue
 
 ## Reversible computation and Maxwell's demon
 
-**Landauer's principle** (1961) established that erasing one bit of information dissipates at least k_B T ln 2 of energy. [Landauer](/positioning/persons/l/landauer/) showed that logically irreversible operations — operations that lose information (an AND gate, for example, takes two input bits and produces one output bit; the input cannot be recovered from the output) — must generate heat. The question left open: is computation inherently irreversible, or is the irreversibility a feature only of specific logical operations?
+**Landauer's principle** (1961) holds that erasing one bit of information dissipates at least k_B T ln 2 of energy. [Landauer](/positioning/persons/l/landauer/) argued that logically irreversible operations — operations that lose information (an AND gate, for example, takes two input bits and produces one output bit; the input cannot be recovered from the output) — must generate heat. The question left open: is computation inherently irreversible, or is the irreversibility a feature only of specific logical operations?
 
 **Bennett's answer** (1973): computation is not inherently irreversible. Any computation that can be performed by a Turing machine can also be performed by a reversible Turing machine — one that never erases information and therefore need not dissipate energy. The construction is explicit: run the computation forward, copy the output, then run the computation backward (undoing all intermediate steps), leaving only the input and the output. The intermediate results are uncomputed rather than erased. The overhead of uncomputing intermediate results — running the computation backward — adds time and space costs.
 
-The implication for [Maxwell](/positioning/persons/m/maxwell/)'s demon: the demon's observation of molecules (gathering information) can in principle be done reversibly and without thermodynamic cost. But the demon's memory is finite. Eventually the demon must erase its accumulated records to make room for new observations — and that erasure, by Landauer's principle, generates at least as much entropy as the demon's sorting saved. The second law of thermodynamics is preserved. The critical step is not measurement (as [Leo Szilard](https://en.wikipedia.org/wiki/Leo_Szilard) had proposed in 1929) but erasure. Bennett's analysis identified the exact point where the demon fails.
+Bennett drew the implication for [Maxwell](/positioning/persons/m/maxwell/)'s demon in 1982: the demon's observation of molecules (gathering information) can in principle be done reversibly and without thermodynamic cost. But the demon's memory is finite. Eventually the demon must erase its accumulated records to make room for new observations — and that erasure, by Landauer's principle, generates at least as much entropy as the demon's sorting saved. On this argument the second law of thermodynamics is preserved, and the critical step is not measurement (as [Leo Szilard](https://en.wikipedia.org/wiki/Leo_Szilard) had proposed in 1929) but erasure.
+
+John Earman and John Norton contested the argument in "Exorcist XIV: The Wrath of Maxwell's Demon" (in two parts, 1998 and 1999): if the demon is a system already governed by the second law, nothing about information is needed to save the law; if it is not, no cost of processing information can save it. Bennett replied in 2003 that they make the point "with some justice", and that Landauer's principle is "in a sense" a "straightforward consequence or restatement of the Second Law", but that it "still has considerable pedagogic and explanatory power". Norton answered in 2005 that Bennett's extension of the principle to the merging of computational paths fails for the same reasons as the original.
 
 ---
 
@@ -54,7 +56,7 @@ Logical depth was proposed as a formal counterpart to the intuitive notion of "o
 ## Key works
 
 - Bennett, C. H., "Logical Reversibility of Computation," *IBM Journal of Research and Development* 17 (1973) — reversible computation, uncomputing
-- Bennett, C. H., "The Thermodynamics of Computation — A Review," *International Journal of Theoretical Physics* 21 (1982) — Maxwell's demon resolved via erasure
+- Bennett, C. H., "The Thermodynamics of Computation — A Review," *International Journal of Theoretical Physics* 21 (1982) — Maxwell's demon and the cost of erasure
 - Bennett, C. H., "Dissipation, Information, Computational Complexity and the Definition of Organization," in *Emerging Syntheses in Science* (Addison-Wesley, 1988) — logical depth
 - Bennett, C. H., & G. Brassard, "Quantum Cryptography: Public Key Distribution and Coin Tossing," *Proceedings of IEEE International Conference on Computers, Systems and Signal Processing* (1984) — BB84
 - Bennett, C. H., et al., "Teleporting an Unknown Quantum State via Dual Classical and Einstein-Podolsky-Rosen Channels," *Physical Review Letters* 70 (1993) — quantum teleportation

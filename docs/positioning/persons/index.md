@@ -40,7 +40,7 @@ Individual thinkers referenced across the positioning section. Each page present
 - [Bedau, Mark (1953–)](/positioning/persons/b/bedau/) · philosopher<span class="kw">weak emergence, derivable only by simulation, artificial life, open-ended evolution, protocells, living technology</span>
 - [Bell, John (1928–1990)](/positioning/persons/b/bell/) · physicist<span class="kw">Bell's theorem, Bell inequalities, the impossibility of local hidden variables, the measurement problem</span>
 - [Benjamin, Walter (1892–1940)](/positioning/persons/b/benjamin/) · philosopher, critic, translator<span class="kw">aura and technological reproducibility, the task of the translator, Ideas as constellations, the Arcades Project, the concept of history</span>
-- [Bennett, Charles (1943–)](/positioning/persons/b/bennett/) · physicist<span class="kw">reversible computation, Maxwell's demon resolved via erasure, quantum teleportation, quantum key distribution</span>
+- [Bennett, Charles (1943–)](/positioning/persons/b/bennett/) · physicist<span class="kw">reversible computation, Maxwell's demon and erasure, quantum teleportation, quantum key distribution</span>
 - [Berger, Peter L. (1929–2017)](/positioning/persons/b/berger/) · sociologist<span class="kw">The Social Construction of Reality, the sociology of everyday knowledge, the sacred canopy and sociology of religion, the recanted secularisation thesis, pluralisation</span>
 - [Bergson, Henri (1859–1941)](/positioning/persons/b/bergson/) · philosopher<span class="kw">duration, intuition, creative evolution, the élan vital, open and closed morality, the Einstein debate</span>
 - [Berlin, Isaiah (1909–1997)](/positioning/persons/b/berlin/) · philosopher, historian of ideas<span class="kw">value pluralism, incommensurability of values, two concepts of liberty, the Counter-Enlightenment</span>
@@ -206,7 +206,7 @@ Individual thinkers referenced across the positioning section. Each page present
 ## L
 
 - [Lamarck, Jean-Baptiste (1744–1829)](/positioning/persons/l/lamarck/) · naturalist<span class="kw">the first comprehensive theory of the transformation of species, two forces of complexification and adaptation, use and disuse and the inheritance of acquired characters, the invertebrates, Philosophie zoologique</span>
-- [Landauer, Rolf (1927–1999)](/positioning/persons/l/landauer/) · physicist<span class="kw">Landauer's principle, the thermodynamics of computation, information as physical, Maxwell's demon resolved</span>
+- [Landauer, Rolf (1927–1999)](/positioning/persons/l/landauer/) · physicist<span class="kw">Landauer's principle, the thermodynamics of computation, information as physical, Maxwell's demon</span>
 - [Langer, Susanne K. (1895–1985)](/positioning/persons/l/langer/) · philosopher<span class="kw">discursive and presentational symbolism, art as the creation of forms symbolic of human feeling, the virtual and the primary illusion, the biology of mind</span>
 - [Langton, Christopher (1948–)](/positioning/persons/l/langton/) · computer scientist<span class="kw">artificial life, edge of chaos, self-reproducing loops, the artificial life workshops</span>
 - [Laski, Harold (1893–1950)](/positioning/persons/l/laski/) · political theorist<span class="kw">political pluralism, the sovereignty critique, the state as one association among many, democratic socialism</span>

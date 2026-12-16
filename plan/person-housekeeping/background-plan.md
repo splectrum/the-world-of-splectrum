@@ -20,7 +20,7 @@ The runs with minor changes (links, See also repeats, labels) are complete (2026
 7. **SPLectrum vocabulary on neutral pages**: the review's list plus a search with the SPLectrum Glossary terms; replaced only with the field's or the thinker's own words from a source, else cut.
 8. **Detail and one home per story**: the review's unnecessary-detail targets and the same-story groups (units of selection, evolutionary psychology, measurement problem and many-worlds, Mendelian–biometrician). The worker proposes the one home per story in its report before cutting elsewhere.
 9. **Leads selected by SPLectrum's use** (Reichenbach, Spinoza, Zhuangzi, Penrose, Renouvier, Leibniz, Nietzsche, Ostrom, Sartre): research, then the rebuilt lead written out in the report; applied only after Jules has seen it (`process/person-housekeeping.md`, lead rebuilds shown first).
-10. **Internal contradictions** (Kierkegaard, Collingwood, Cassirer, Anderson, Empedocles/Democritus, Landauer/Maxwell/Bennett against the thermodynamics subject): research-backed fix per page.
+10. **Internal contradictions** (Kierkegaard, Collingwood, Cassirer, Anderson, Empedocles/Democritus): research-backed fix per page.
 
 ## Track B: person rounds (from `plan/person-housekeeping/queue.md`)
 

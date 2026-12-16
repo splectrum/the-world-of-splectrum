@@ -77,7 +77,7 @@ This has a consequence for the question of what the field's default is. The Stan
 
 ## The bearing on information
 
-Whether the Gibbs–Shannon identity of formula licenses an identity of subject matter is the question underneath the whole [information thermodynamics](/positioning/subjects/t/thermodynamics/) literature. Jaynes's answer is that it does, which is why his reading and information theory arrived together. **Owen Maroney argues the opposite** — that thermodynamic and information-theoretic entropy are conceptually different, and that generalisations of Landauer's principle fail accordingly.
+Whether the Gibbs–Shannon identity of formula licenses an identity of subject matter is the question underneath the whole [information thermodynamics](/positioning/subjects/t/thermodynamics/) literature. Jaynes's answer is that it does, which is why his reading and information theory arrived together. **Owen Maroney argues the opposite** — that the two, "while having the same form, are conceptually different", which he shows from logically irreversible operations that can be carried out in a thermodynamically reversible way.
 
 The practical consequence for anyone writing about entropy is that the familiar glosses each take a side. "Entropy is disorder" and "entropy is missing information" are not neutral paraphrases; they are the objective and epistemic readings respectively, stated as though the dispute were over.
 

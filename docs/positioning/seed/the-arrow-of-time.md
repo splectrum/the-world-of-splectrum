@@ -31,7 +31,7 @@ Among emergent properties, entropy is distinctive. Temperature and pressure can 
 
 ## Information and trace
 
-Entropy connects to information. [Claude Shannon](/positioning/persons/s/shannon/) showed in *[A Mathematical Theory of Communication](https://en.wikipedia.org/wiki/A_Mathematical_Theory_of_Communication)* (1948) that information and thermodynamic entropy share the same mathematical form — whether they are therefore the same quantity is disputed. [Rolf Landauer](/positioning/persons/l/landauer/) made it physical in "[Irreversibility and Heat Generation in the Computing Process](https://en.wikipedia.org/wiki/Landauer%27s_principle)" (1961): erasing a bit of information requires a minimum dissipation of energy. Information has thermodynamic cost.
+Entropy connects to information. [Claude Shannon](/positioning/persons/s/shannon/) showed in *[A Mathematical Theory of Communication](https://en.wikipedia.org/wiki/A_Mathematical_Theory_of_Communication)* (1948) that information and thermodynamic entropy share the same mathematical form — whether they are therefore the same quantity is disputed. [Rolf Landauer](/positioning/persons/l/landauer/) argued that it is physical in "[Irreversibility and Heat Generation in the Computing Process](https://en.wikipedia.org/wiki/Landauer%27s_principle)" (1961): erasing a bit of information requires a minimum dissipation of energy. On this principle, erasing information has a thermodynamic cost.
 
 ## The three arrows
 
