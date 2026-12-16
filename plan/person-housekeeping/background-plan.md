@@ -23,12 +23,20 @@ The runs with minor changes (links, See also repeats, labels) are complete (2026
 
 ## Track B: person rounds (from `plan/person-housekeeping/queue.md`)
 
-The full round per person (research, edit, cold review, report), run in the background, up to two persons at a time when they share no story. Next in the queue: Dewey, Russell, Putnam, Saussure; Benjamin within the Benjamin work. Open items on the eleven done persons stay in the queue; their source fetches are Jules's.
+The full round per person (research, edit, cold review, report), run in the background, up to two persons at a time when they share no story.
+
+**Who gets one (Jules, 2026-12-16):** about 30 persons, not all 305 in the queue.
+- The 27 with three or more links from SPLectrum's own pages (the top of the queue, down to Vygotsky): next Dewey, Russell, Putnam, Saussure.
+- A few the subject pages lean on most: Darwin (15 subject pages), Lewontin (9), Plato and Julian Huxley (8 each).
+- Anyone a post or a new strand needs: Benjamin is running (2026-12-16), ahead of his post.
+
+**The rest go with their subject:** when a subject has its round, its persons are read along in one piece and checked against each other. Their flags stay in the queue until then. This needs the subject process first (`scheduled-tasks.md`).
+
+Open items on the persons already done stay in the queue; their source fetches are Jules's.
 
 ## To decide at the end
 
-- The four persons no page links to (Kenneth Burke, Simard, Vrba, David Wheeler): link, or does each still earn a page?
-- The order of the person rounds: 178 of 319 persons have no link from a SPLectrum page, but 157 of them are linked from subject pages (Darwin 15, Lewontin 9, Plato 8, Julian Huxley 8). Proposal: own rounds for the heaviest by either count, the rest together with their subject.
+- David Wheeler: no page links to him and the site review gives no hook for him. (Kenneth Burke, Simard and Vrba keep their pages, site review A9; their link comes with their subject.)
 
 ## Stays with Jules
 

@@ -2,6 +2,8 @@
 
 Person pages make information available to SPLectrum, so the site is self-contained (`tone-of-voice/positioning-section.md` § What person and subject pages are for). As the site evolves they need regular upkeep: the overview kept current, depth kept where it is useful, gaps filled where SPLectrum's pages lean on the person. This is the regular research update the positioning rules count on. It is recurring work, done one person at a time, not a one-off sweep. Subject pages follow the same pattern after the person pilot, in three kinds (ordinary, meta and technical subjects), with breadth in place of the person-and-work scope.
 
+**A round of its own, or with the subject (Jules, 2026-12-16).** A person gets a round alone when SPLectrum's own pages lean on them (three links or more), when many subject pages do, or when a post needs them. Everyone else is read along when their subject has its round, so the persons of one story are checked against each other.
+
 ## The checks, per person
 
 1. **Is the comprehensive treatment up to date?** The overview carries all the headlines of the person and their work, including the ones SPLectrum does not use, with current facts. The unused ones are summarised, one to three sentences each (`tone-of-voice/positioning-section.md` § Detail where the site uses it). The research note says for each proposed entry which page leans on it or which SPLectrum theme it matters to, or that neither applies.
