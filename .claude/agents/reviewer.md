@@ -30,7 +30,7 @@ Read the rules that govern the pages you were given:
 4. **Accuracy signals.** Claims that look unsupported, from memory, or contradicted elsewhere on the site (grep for the name or claim). Where a research note backs the page, check each quotation traces to an item marked checked, and that it is attached to the claim its source made. Flag; don't research.
 5. **Links.** Broken internal links (check the target file exists), upward links from person/subject pages.
 6. **Closers.** A "Where X stops" names who presses the gap or rests on the thinker's own tension; flag any absence stated in page voice on nobody's authority, and any boundary that reads as pressed only because of where SPLectrum sits.
-7. **Front matter.** Description: one sentence, 120–155 characters, matching the page as it now stands. `lastmod` moved only for a substantial update. The index entry's label and keywords match.
+7. **Front matter.** Description: one sentence, 120–155 characters, matching the page as it now stands. `lastmod` moved only for a substantial update. The index entry's label and keywords (for persons in the new form: the one- or two-sentence summary, `process/page-structure.md`) match.
 8. **Ripple.** For a new or reworked page, look outward too: grep for the page's subject and names, and flag existing pages that the new material now refines (pages that say less than, or something at odds with, what it carries). Give page, current text, what changes, and a wording sketch.
 
 ## Discipline

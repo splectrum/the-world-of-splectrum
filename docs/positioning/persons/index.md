@@ -307,7 +307,7 @@ Individual thinkers referenced across the positioning section. Each page present
 - [Rorty, Richard (1931–2007)](/positioning/persons/r/rorty/) · philosopher<span class="kw">mirror of nature, epistemological behaviorism, philosophy and Philosophy, edification, contingency, liberal ironist, private and public, solidarity, ethnocentrism, pragmatism</span>
 - [Rovelli, Carlo (1956–)](/positioning/persons/r/rovelli/) · theoretical physicist, writer<span class="kw">loop quantum gravity, relational QM, thermal time, the perspectival arrow, entropy, meaning, Nāgārjuna, physics and philosophy</span>
 - [Russell, Bertrand (1872–1970)](/positioning/persons/r/russell/) · logician, philosopher<span class="kw">Principia Mathematica, logical atomism, the theory of descriptions, Russell's paradox</span>
-- [Ryle, Gilbert (1900–1976)](/positioning/persons/r/ryle/) · philosopher<span class="kw">The Concept of Mind, the ghost in the machine, the category mistake, knowing-how vs knowing-that, ordinary-language philosophy, logical behaviourism</span>
+- [Ryle, Gilbert (1900–1976)](/positioning/persons/r/ryle/) · philosopher<span class="kw">A central figure of Oxford philosophy. *The Concept of Mind* attacked the picture of the mind as a "ghost in the machine" living inside the body; philosophy, for him, was drawing the map of our concepts.</span>
 
 ## S
 

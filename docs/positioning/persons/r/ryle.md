@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-07-03
+lastmod: 2026-12-16
 title: "Gilbert Ryle (1900–1976)"
 description: "Gilbert Ryle's The Concept of Mind: Cartesian dualism as a category mistake, mental concepts as dispositions, and knowing-how versus knowing-that."
 ---
@@ -9,9 +9,7 @@ description: "Gilbert Ryle's The Concept of Mind: Cartesian dualism as a categor
 
 # Gilbert Ryle (1900–1976)
 
-Ryle was a central figure of mid-twentieth-century Oxford philosophy, best known for *The Concept of Mind* (1949), which reshaped the philosophy of mind by diagnosing Cartesian dualism not as a false theory but as a *category mistake* — a confusion about the logic of mental language. He analysed mental concepts as dispositions to behave rather than reports of an inner theatre, drew the lasting distinction between knowing-how and knowing-that, and practised philosophy as the mapping of the "logical geography" of concepts.
-
-[Gilbert Ryle](https://plato.stanford.edu/entries/ryle/) (1900–1976) was born in Brighton and read Classics and then philosophy at Queen's College, Oxford, spending his career at the university and holding the Waynflete Professorship of Metaphysical Philosophy from 1945. His early work was unusual in Anglophone philosophy for taking Continental thought seriously: he reviewed [Heidegger](/positioning/persons/h/heidegger/)'s *Being and Time* and lectured on [Husserl](/positioning/persons/h/husserl/), Bolzano, and Meinong, before the analytic turn that came to define him. He served in intelligence during the war. As editor of *Mind* from 1947 to 1971 he held a powerful gatekeeping role in British philosophy, and with [J.L. Austin](/positioning/persons/a/austin-jl/) he was central to the Oxford "ordinary-language" school. He taught and supervised widely — Daniel [Dennett](/positioning/persons/d/dennett/) among his students — and died in 1976.
+[Gilbert Ryle](https://plato.stanford.edu/entries/ryle/), the Oxford philosopher of *The Concept of Mind* (1949), was born in Brighton in 1900. He read Classics and then philosophy at Queen's College, Oxford, spent his career at the university and held the Waynflete Professorship of Metaphysical Philosophy from 1945. His early work was unusual in Anglophone philosophy for taking Continental thought seriously: he reviewed [Heidegger](/positioning/persons/h/heidegger/)'s *Being and Time* and lectured on [Husserl](/positioning/persons/h/husserl/), Bolzano, and Meinong, before the analytic turn that came to define him. He served in intelligence during the war. As editor of *Mind* from 1947 to 1971 he held a powerful gatekeeping role in British philosophy, and with [J.L. Austin](/positioning/persons/a/austin-jl/) he was central to the Oxford "ordinary-language" school. He taught and supervised widely — Daniel [Dennett](/positioning/persons/d/dennett/) among his students — and died in 1976.
 
 ---
 
@@ -38,12 +36,6 @@ Ryle was a leading figure of the Oxford "ordinary-language" movement, alongside 
 Because *The Concept of Mind* analyses mental concepts in terms of dispositions to behave, it was widely labelled **behaviourist** — and the label needs care, because it names something quite distinct from the behaviourism of psychology. Ryle's "logical" or "analytical" behaviourism is a thesis in the **philosophy of language and mind**: that statements about mental states can be analysed as statements about dispositions to behave. It concerns the *meaning* of mental talk. The psychological [behaviourism](/positioning/subjects/b/behaviourism/) of [Watson](/positioning/persons/w/watson/) and [Skinner](/positioning/persons/s/skinner/) is a different kind of thing — a research programme and method for the science of behaviour, a claim about how psychology should be done. Ryle was analysing concepts, not proposing a laboratory science, and he resisted the behaviourist label; his dispositions, he stressed, are not mere muscular twitches, and his point left room for dreams, imaginings, and silent thinking.
 
 His position also differed from the reductive logical behaviourism of the Vienna Circle ([Carnap](/positioning/persons/c/carnap/), Hempel), which sought to translate mental sentences into physical-thing language: Ryle did not aim to eliminate mental vocabulary, holding it irreducibly dispositional. The standard objections that later told against logical behaviourism — that the felt quality of experience (qualia) exceeds any disposition; [Putnam](/positioning/persons/p/putnam/)'s "super-spartan" and perfect-actor cases, where the dispositions and the mental state come apart; and the circularity that a disposition can only be specified by reference to further mental states — helped move the philosophy of mind on toward identity theory and then functionalism. That later turn runs partly through his own student [Dennett](/positioning/persons/d/dennett/). His positive doctrine is largely rejected today; his critique of dualism and his diagnostic method are not.
-
----
-
-## Place and influence
-
-Ryle's standing rests on several things at once: the reshaping of philosophy of mind away from Cartesian dualism through the category-mistake critique; two decades of editorial influence at *Mind*; his part in establishing Oxford ordinary-language philosophy; and, earlier, his role in bringing phenomenology to Anglophone attention. The knowing-how/knowing-that distinction remains a working tool in epistemology, the theory of action, and cognitive science, and the notion of mapping the logical geography of concepts endures in conceptual analysis. *The Concept of Mind* is regarded as a classic of the field even where its positive account is set aside — its diagnosis of dualism widely accepted, its dispositionalism widely rejected, and "logical behaviourism" one contested facet of a wider philosophy rather than its whole.
 
 ---
 

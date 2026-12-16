@@ -14,7 +14,7 @@ Person pages make information available to SPLectrum, so the site is self-contai
 6. **One home per story.** A debate told on several pages is told once, on the page where it lives; the others point there (`process/page-structure.md` § Conventions across person pages).
 7. **The link network.** Who links to the person (and whether nothing does); internal links where pages exist; labels that name their target; same-surname slugs checked; See also supported by the body and not repeating its links.
 8. **Against the rules.** The tone of voice and the positioning rules: the field's voice, no SPLectrum vocabulary, no page-voice verdicts or self-narration, closer only in its safe modes, headlines not details.
-9. **Index entry and front matter** match the page: label, keywords, dates, description.
+9. **Index entry and front matter** match the page: label, summary (keywords on entries not yet changed), dates, description.
 10. **Does the person still earn a page?** Raised with Jules for discussion when doubtful, never decided alone (positioning-section, on who earns a person page).
 
 ## How it runs
@@ -31,7 +31,7 @@ The first round (Whitehead) was the pilot. Since 2026-12-15 (Jules's decision), 
 
 - **Quote with context.** The research note gives each quotation with the sentences around it in the source, not only its words. A passage can be verbatim and still misplaced: the pilot's "It is an example of…" referred, in the source, to a different error than the page made it define.
 - **Check the Wikipedia links.** Research checks every external link on the page, Key works included; three of five were broken in the pilot. A work without an article stays plain text.
-- **A lead rebuild is shown first.** A rebuilt lead goes to Jules written out before it goes on the page, together with the body backing it needs.
+- **A lead rebuild is shown first.** (Since 2026-12-16 the lead of a person page is its summary on the persons page, `process/page-structure.md`; the same holds for that.) A rebuilt lead goes to Jules written out before it goes on the page, together with the body backing it needs.
 
 ## Learned from the later rounds (Stengers, Merleau-Ponty, James, 2026-12-04/05)
 

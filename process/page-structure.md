@@ -9,10 +9,10 @@ This doc covers structure only. The voice discipline these pages follow — outs
 1. **Front matter**: title as "Firstname Lastname (born–died)", description, layout
 2. **Breadcrumb**: Home > Positioning > Persons > Name
 3. **Heading**: full name with dates
-4. **Intro paragraph**: what the thinker did and why it matters, in their own terms. Let the thinker speak first — no seed connection, no quiet pointer, no SPLectrum vocabulary, no P-tags. Report the work, don't adjudicate it ("argued", "developed an account of", not "established", "proved"). Internal links to other persons and related subjects
-5. **Biographical paragraph**: external SEP link, life and career, one paragraph
+4. **Life, first** (Jules, 2026-12-16): the page opens with one biographical paragraph: external SEP link, life and career. Its first sentence says in half a sentence who this is, for the reader who comes straight from a link ("Gilbert Ryle, the Oxford philosopher of *The Concept of Mind* (1949), was born in …"). There is no opening paragraph that sums up the ideas: the summary stands on the persons page (see Index pages), and the ideas are told once, below. Model: Ryle. Pages in the older form, with an intro paragraph, are changed as `plan/person-housekeeping/background-plan.md` reaches them.
+5. **Report, don't adjudicate**, on the whole page: "argued", "developed an account of", not "established", "proved". The thinker speaks first; no seed connection, no quiet pointer, no SPLectrum vocabulary, no P-tags. Internal links to other persons and related subjects
 6. **Key concepts**: bold term + explanation, one paragraph each. Outside voice — no seed references
-7. **Closer** (optional, "where X stops"): only when there is something worth carrying, and then only in one of the two safe modes in `tone-of-voice/positioning-section.md` (a named presser of the gap, or a tension in the thinker's own work). Never an absence stated in page voice; never the gap with SPLectrum. No P-tags, no seed vocabulary; keep it compact
+7. **No section that sums the page up again** ("Place and influence", "Legacy" as a repeat). **Closer** (optional, "where X stops"): only when there is something worth carrying, and then only in one of the two safe modes in `tone-of-voice/positioning-section.md` (a named presser of the gap, or a tension in the thinker's own work). Never an absence stated in page voice; never the gap with SPLectrum. No P-tags, no seed vocabulary; keep it compact
 8. **Key works**: list with Wikipedia links, at the end before See also
 9. **See also**: only pages in direct relation to what this page says, never links found by looking for neighbours, and not pages the body already links. If nothing relates directly, there is no See also. Within-positioning only — persons and subjects. No SPLectrum-side or blog links. The criteria are in `tone-of-voice/positioning-section.md` § See also on person/subject pages
 
@@ -54,7 +54,7 @@ For a subject that will grow over time (category theory, the AI doorway):
 
 Both persons and subjects have an A–Z index page.
 
-- **Persons**: Surname, Firstname (born–died) link · person type `<br>` keywords
+- **Persons**: Surname, Firstname (born–died) link · person type, then a summary of one or two sentences: who they are and what they are known for, in plain words, naming the ideas a reader would search for without explaining them (Jules, 2026-12-16; it replaces the keywords, page by page). The letter sections open on click (`_includes/az-collapse.html`)
 - **Subjects**: Name (abbreviation) link · field `<br>` keywords
 - Entries within a letter section get `li + li` spacing (handled by CSS)
 - New entries are inserted in their correct alphabetical position, not prepended. A new person or subject page does not exist for readers until it is linked from its A–Z index.
