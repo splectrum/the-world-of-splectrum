@@ -23,6 +23,8 @@ The collaboration with Guattari — a psychoanalyst and political activist — b
 
 Deleuze suffered from a respiratory illness that worsened through the 1980s and 1990s. He committed suicide on 4 November 1995 in Paris.
 
+The reception has been split along disciplinary lines. In continental philosophy, Deleuze is a central figure — one of the most influential philosophers of the second half of the twentieth century. In analytic philosophy, he is largely ignored or dismissed as obscure.
+
 ---
 
 ## Difference and repetition
@@ -53,11 +55,9 @@ The philosophical targets are [Hegel](/positioning/persons/h/hegel/) (who subord
 
 ## Where Deleuze stops
 
-The philosophy of difference has been criticised for its resistance to critical evaluation. If identity is always derivative and difference is always primary, it becomes difficult to say when one configuration is better than another — the framework generates descriptions of how things differ and change but is less equipped to generate normative judgments about when change is for the better. [Alain Badiou](https://en.wikipedia.org/wiki/Alain_Badiou) — Deleuze's most sustained philosophical critic — argued that Deleuze's philosophy of difference is ultimately a philosophy of the One disguised as a philosophy of the Many: the single plane of immanence, the univocity of being, is itself a totalising principle that absorbs all differences into a single ontological register. Whether this critique is fair (Deleuze would deny that immanence is totalising) or whether it identifies a genuine structural problem in the philosophy is debated.
+The philosophy of difference has been criticised for its resistance to critical evaluation. If identity is always derivative and difference is always primary, it becomes difficult to say when one configuration is better than another. [Alain Badiou](https://en.wikipedia.org/wiki/Alain_Badiou) — Deleuze's most sustained philosophical critic — argued that Deleuze's philosophy of difference is ultimately a philosophy of the One disguised as a philosophy of the Many: the single plane of immanence, the univocity of being, is itself a totalising principle that absorbs all differences into a single ontological register.
 
-The Guattari collaboration produced work of extraordinary range and invention — *Anti-Oedipus* and *A Thousand Plateaus* are among the most ambitious philosophical works of the twentieth century — but the density and inventiveness of the writing has been a barrier to critical engagement. The texts generate concepts (rhizome, assemblage, deterritorialisation, body without organs, war machine, smooth and striated space) at a rate that outpaces their systematic development. [Peter Hallward](https://en.wikipedia.org/wiki/Peter_Hallward) has argued that Deleuze's philosophy, taken to its conclusions, is a philosophy of "creation" that has no adequate account of situated, embodied, political action — that the emphasis on flows, becomings, and virtual potentials leaves the actual and the concrete undertheorised.
-
-The reception has been split along disciplinary lines. In continental philosophy, Deleuze is a central figure — one of the most influential philosophers of the second half of the twentieth century. In analytic philosophy, he is largely ignored or dismissed as obscure. Whether this reflects a genuine disciplinary limitation in Deleuze's work or a limitation in the analytic tradition's capacity to engage with it depends on which side of the divide is asking.
+[Peter Hallward](https://en.wikipedia.org/wiki/Peter_Hallward) has argued that Deleuze's philosophy, taken to its conclusions, is a philosophy of "creation" that has no adequate account of situated, embodied, political action — that the emphasis on flows, becomings, and virtual potentials leaves the actual and the concrete undertheorised.
 
 ---
 

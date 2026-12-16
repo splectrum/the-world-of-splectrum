@@ -42,9 +42,9 @@ Whitehead (pilot, 2026-11-25), Heidegger, Wittgenstein, Rorty (2026-11-27/28), S
 | 13 | [Abhinavagupta (c. 950 – c. 1016)](/positioning/persons/a/abhinavagupta/) | 3 | 2026-08-20 | site review A10: report only what he held; the page-voice argument for the subordination thesis goes |
 | 14 | [Gregory Bateson (1904–1980)](/positioning/persons/b/bateson/) | 3 | 2026-05-28 |  |
 | 15 | [Robert Brandom (1950–)](/positioning/persons/b/brandom/) | 3 | 2026-05-15 |  |
-| 16 | [Rudolf Carnap (1891–1970)](/positioning/persons/c/carnap/) | 3 | 2026-10-19 | silent on the Vienna Circle's debt to the *Tractatus* (Rorty round) |
-| 17 | [Gilles Deleuze (1925–1995)](/positioning/persons/d/deleuze/) | 3 | 2026-10-19 |  |
-| 18 | [Jacques Derrida (1930–2004)](/positioning/persons/d/derrida/) | 3 | 2026-10-19 | Rorty readings without a source (Rorty round) |
+| 16 | [Rudolf Carnap (1891–1970)](/positioning/persons/c/carnap/) | 3 | 2026-10-19 | silent on the Vienna Circle's debt to the *Tractatus* (Rorty round); "anticipated Kuhn, Lakatos" in page voice; "realists objected" unnamed (closers 2) |
+| 17 | [Gilles Deleuze (1925–1995)](/positioning/persons/d/deleuze/) | 3 | 2026-10-19 | critics on normativity unnamed; Badiou's and Hallward's works missing; "the virtual" and "the idiot" relied on elsewhere, not explained here (closers 2) |
+| 18 | [Jacques Derrida (1930–2004)](/positioning/persons/d/derrida/) | 3 | 2026-10-19 | Rorty readings without a source (Rorty round); critics unnamed, twice (closers 2) |
 | 19 | [Ezequiel Di Paolo (b. 1970)](/positioning/persons/d/di-paolo/) | 3 | 2026-07-03 | site review B: SPLectrum wording residue |
 | 20 | [Nelson Goodman (1906–1998)](/positioning/persons/g/goodman/) | 3 | 2026-05-15 |  |
 | 21 | [Jürgen Habermas (1929–2026)](/positioning/persons/h/habermas/) | 3 | 2026-11-21 | page-voice grading on line 12 (Rorty round) |
@@ -61,9 +61,9 @@ Whitehead (pilot, 2026-11-25), Heidegger, Wittgenstein, Rorty (2026-11-27/28), S
 | 32 | [Thomas Aquinas (1225–1274)](/positioning/persons/a/aquinas/) | 2 | 2026-10-27 | presser of the evolutionary objection to natural law; Hume on infinite regress not on Hume's page; critics of the fourth way (closers 1) |
 | 33 | [Mikhail Bakhtin (1895–1975)](/positioning/persons/b/bakhtin/) | 2 | 2026-06-13 | arrested 1929 here, 1928 on the dialogism page (closers 1) |
 | 34 | [Isaiah Berlin (1909–1997)](/positioning/persons/b/berlin/) | 2 | 2026-05-26 | Crowder's dilemma: check at source; Taylor's essay without reference (closer pilot) |
-| 35 | [C. D. Broad (1887–1971)](/positioning/persons/b/broad/) | 2 | 2026-09-09 |  |
-| 36 | [Ernst Cassirer (1874–1945)](/positioning/persons/c/cassirer/) | 2 | 2026-05-27 | site review B: contradiction to resolve: internal contradiction |
-| 37 | [R. G. Collingwood (1889–1943)](/positioning/persons/c/collingwood/) | 2 | 2026-10-27 | site review B: contradiction to resolve: internal contradiction; site review A10: report only what he held; the page-voice argument for the subordination thesis goes |
+| 35 | [C. D. Broad (1887–1971)](/positioning/persons/b/broad/) | 2 | 2026-09-09 | "supplied no way to state the clause" needs a source; "standard history" unnamed (McLaughlin 1992) (closers 2) |
+| 36 | [Ernst Cassirer (1874–1945)](/positioning/persons/c/cassirer/) | 2 | 2026-05-27 | site review B: contradiction to resolve: internal contradiction; critics of the treatment of myth unnamed; Langer levelling the hierarchy (symbolic-forms l.34) missing (closers 2) |
+| 37 | [R. G. Collingwood (1889–1943)](/positioning/persons/c/collingwood/) | 2 | 2026-10-27 | site review B: contradiction to resolve: internal contradiction; site review A10: report only what he held; the page-voice argument for the subordination thesis goes; "the charges collapse" is the page's verdict against Wollheim (closers 2) |
 | 38 | [William E. Connolly (1938–)](/positioning/persons/c/connolly/) | 2 | 2026-05-15 | site review B: SPLectrum wording residue |
 | 39 | [Daniel Dennett (1942–2024)](/positioning/persons/d/dennett/) | 2 | 2026-10-12 |  |
 | 40 | [Albert Einstein (1879–1955)](/positioning/persons/e/einstein/) | 2 | 2026-05-28 | silent on 6 April 1922; point to Bergson (Bergson round) |
@@ -111,14 +111,14 @@ Whitehead (pilot, 2026-11-25), Heidegger, Wittgenstein, Rorty (2026-11-27/28), S
 | 82 | [Max Born (1882–1970)](/positioning/persons/b/born/) | 1 | 2026-05-27 | "many felt" unnamed; no See also (closers 1) |
 | 83 | [F. H. Bradley (1846–1924)](/positioning/persons/b/bradley/) | 1 | 2026-10-12 | *Essays on Truth and Reality* answering James unchecked (James round) |
 | 84 | [Martin Buber (1878–1965)](/positioning/persons/b/buber/) | 1 | 2026-06-13 |  |
-| 85 | [Candrakīrti (c. 600–c. 650 CE)](/positioning/persons/c/candrakirti/) | 1 | 2026-08-20 |  |
-| 86 | [Sean Carroll (1966–)](/positioning/persons/c/carroll/) | 1 | 2026-05-27 |  |
-| 87 | [Cornelius Castoriadis (1922–1997)](/positioning/persons/c/castoriadis/) | 1 | 2026-06-13 |  |
-| 88 | [David Chalmers (1966–)](/positioning/persons/c/chalmers/) | 1 | 2026-09-09 |  |
+| 85 | [Candrakīrti (c. 600–c. 650 CE)](/positioning/persons/c/candrakirti/) | 1 | 2026-08-20 | presser of the "parasitic" objection; Ruegg on the two-school division is on madhyamaka, missing here (closers 2) |
+| 86 | [Sean Carroll (1966–)](/positioning/persons/c/carroll/) | 1 | 2026-05-27 | testability as a spectrum, his reply and acknowledgement unsourced; Albert on parsimony unsourced (closers 2) |
+| 87 | [Cornelius Castoriadis (1922–1997)](/positioning/persons/c/castoriadis/) | 1 | 2026-06-13 | critics unnamed, twice (Habermas, *Philosophical Discourse of Modernity*? unchecked); where he names the question (closers 2) |
+| 88 | [David Chalmers (1966–)](/positioning/persons/c/chalmers/) | 1 | 2026-09-09 | where he states the price of the position (*The Conscious Mind*? unchecked) (closers 2) |
 | 89 | [Noam Chomsky (1928–)](/positioning/persons/c/chomsky/) | 1 | 2026-07-17 |  |
 | 90 | [Benedetto Croce (1866–1952)](/positioning/persons/c/croce/) | 1 | 2026-06-11 | site review A10: report only what he held; the page-voice argument for the subordination thesis goes; "as one critic put it, 'a domain of fancy…'" has no source (closer pilot) |
-| 91 | [Lee Cronin (1973–)](/positioning/persons/c/cronin/) | 1 | 2026-05-26 |  |
-| 92 | [Louis de Broglie (1892–1987)](/positioning/persons/d/de-broglie/) | 1 | 2026-05-28 |  |
+| 91 | [Lee Cronin (1973–)](/positioning/persons/c/cronin/) | 1 | 2026-05-26 | named critics of assembly theory (Zenil, Hazen, Benner, Tour) missing (closers 2) |
+| 92 | [Louis de Broglie (1892–1987)](/positioning/persons/d/de-broglie/) | 1 | 2026-05-28 | Nobel 1929 "three years after" confirmation the page dates to 1927; "biographers" unnamed (closers 2) |
 | 93 | [Émile Durkheim (1858–1917)](/positioning/persons/d/durkheim/) | 1 | 2026-09-09 |  |
 | 94 | [Arthur Eddington (1882–1944)](/positioning/persons/e/eddington/) | 1 | 2026-05-27 |  |
 | 95 | [Gerald Edelman (1929–2014)](/positioning/persons/e/edelman/) | 1 | 2026-10-12 |  |
@@ -180,23 +180,23 @@ Linked only from other person or subject pages. Last in the cycle, or raised und
 | [Ludwig von Bertalanffy (1901–1972)](/positioning/persons/b/bertalanffy/) | 2026-05-25 |  |
 | [Franz Boas (1858–1942)](/positioning/persons/b/boas/) | 2026-09-30 |  |
 | [Robert Boyd (1948–)](/positioning/persons/b/boyd/) | 2026-05-28 | Sterelny's and West's claims without works (closers 1) |
-| [Kenneth Burke (1897–1993)](/positioning/persons/b/burke-k/) | 2026-06-13 | site review A9: unlinked; hook: terministic screens, to be linked from the subject or ring that uses it |
+| [Kenneth Burke (1897–1993)](/positioning/persons/b/burke-k/) | 2026-06-13 | site review A9: unlinked; hook: terministic screens, to be linked from the subject or ring that uses it; "resisted building a closed theory" unsourced (closers 2) |
 | [Donald T. Campbell (1916–1996)](/positioning/persons/c/campbell/) | 2026-09-29 |  |
 | [Eric Chaisson (1946–)](/positioning/persons/c/chaisson/) | 2026-10-12 |  |
 | [James Clark (1964–)](/positioning/persons/c/clark/) | 2026-05-29 |  |
-| [Hermann Cohen (1842–1918)](/positioning/persons/c/cohen/) | 2026-05-27 |  |
-| [Leda Cosmides (1957–)](/positioning/persons/c/cosmides/) | 2026-05-28 |  |
-| [Francis Crick (1916–2004)](/positioning/persons/c/crick/) | 2026-05-28 |  |
+| [Hermann Cohen (1842–1918)](/positioning/persons/c/cohen/) | 2026-05-27 | which Southwest neo-Kantians, which analytic philosophers (closers 2) |
+| [Leda Cosmides (1957–)](/positioning/persons/c/cosmides/) | 2026-05-28 | Fodor's objection is in his 2000 book, only 1983 cited; PhD "under Roger Shepard" at Harvard to check; "co-direct" present tense; Buller given objections Pinker's page gives to Lewontin and Gould (closers 2) |
+| [Francis Crick (1916–2004)](/positioning/persons/c/crick/) | 2026-05-28 | Woese on the frozen accident and "Neural Edelmanism" (1989) missing; "40 Hz not confirmed" unsourced (closers 2) |
 | [Doug Cutting (1961–)](/positioning/persons/c/cutting/) | 2026-05-29 |  |
-| [Robert Dahl (1915–2014)](/positioning/persons/d/dahl/) | 2026-05-27 |  |
+| [Robert Dahl (1915–2014)](/positioning/persons/d/dahl/) | 2026-05-27 | source for his reply to the critics; Schattschneider's work not named (closers 2) |
 | [Charles Darwin (1809–1882)](/positioning/persons/d/darwin/) | 2026-05-15 | pangenesis and *The Variation of Animals and Plants under Domestication* (1868) missing; critics for a closer: Jenkin (blending), Kelvin (age of the Earth), unchecked (closer pilot) |
-| [Richard Dawkins (1941–)](/positioning/persons/d/dawkins/) | 2026-05-26 |  |
-| [Paul de Man (1919–1983)](/positioning/persons/d/de-man/) | 2026-10-12 |  |
-| [Hugo de Vries (1848–1935)](/positioning/persons/d/de-vries/) | 2026-05-28 |  |
-| [Democritus (c. 460–c. 370 BCE)](/positioning/persons/d/democritus/) | 2026-05-27 | site review B: contradiction to resolve: contradiction with Empedocles; site review B: SPLectrum wording residue |
+| [Richard Dawkins (1941–)](/positioning/persons/d/dawkins/) | 2026-05-26 | proponents of the extended synthesis can be named (after-the-synthesis l.76); "universal Darwinism" coined 1983 (the-criterion l.22) (closers 2) |
+| [Paul de Man (1919–1983)](/positioning/persons/d/de-man/) | 2026-10-12 | critics unnamed, twice (closers 2) |
+| [Hugo de Vries (1848–1935)](/positioning/persons/d/de-vries/) | 2026-05-28 | fuller acknowledgement "only under pressure from Correns": cut, needs a source if wanted (closers 2) |
+| [Democritus (c. 460–c. 370 BCE)](/positioning/persons/d/democritus/) | 2026-05-27 | site review B: contradiction to resolve: contradiction with Empedocles; site review B: SPLectrum wording residue; how qualities arise from atoms: DK68 B125, Theophrastus *De sensibus* (unchecked) (closers 2) |
 | [Steven DeRose](/positioning/persons/d/derose/) | 2026-06-26 |  |
-| [David Deutsch (1953–)](/positioning/persons/d/deutsch/) | 2026-05-28 |  |
-| [Bryce DeWitt (1923–2004)](/positioning/persons/d/dewitt/) | 2026-05-28 | site review A9: unlinked; hook: Wheeler–DeWitt, the timeless universe (time strand), to be linked from the subject or ring that uses it |
+| [David Deutsch (1953–)](/positioning/persons/d/deutsch/) | 2026-05-28 | works of Kent, Maudlin and Albert missing; supervisor Sciama against DeWitt's page (closers 2) |
+| [Bryce DeWitt (1923–2004)](/positioning/persons/d/dewitt/) | 2026-05-28 | site review A9: unlinked; hook: Wheeler–DeWitt, the timeless universe (time strand), to be linked from the subject or ring that uses it; inner product and operator ordering need a source; Deutsch "among his students" against Deutsch's page; "whether the label helped" unnamed (closers 2) |
 | [Wilhelm Dilthey (1833–1911)](/positioning/persons/d/dilthey/) | 2026-06-22 |  |
 | [Paul Dirac (1902–1984)](/positioning/persons/d/dirac/) | 2026-05-27 | site review A9: unlinked; hook, to be linked from the subject or ring that uses it |
 | [Theodosius Dobzhansky (1900–1975)](/positioning/persons/d/dobzhansky/) | 2026-05-26 |  |

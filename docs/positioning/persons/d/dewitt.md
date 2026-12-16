@@ -43,15 +43,9 @@ The result is the **Wheeler-DeWitt equation**: HΨ = 0, where H is the Hamiltoni
 
 The equation's most striking feature: it contains no time variable. The wave function of the universe does not evolve in time; it simply is. The appearance of time — the experience of change, succession, history — must emerge from within the timeless framework, not be imposed from outside. How time emerges from a timeless equation is the "problem of time" in quantum gravity, and it remains one of the deepest open problems in theoretical physics.
 
+The inner product on the space of solutions — which would determine what the equation predicts — is not specified; the operator-ordering problem (how to turn the classical Hamiltonian constraint into a quantum operator) is not resolved. [Loop quantum gravity](https://en.wikipedia.org/wiki/Loop_quantum_gravity) ([Rovelli](/positioning/persons/r/rovelli/), [Ashtekar](https://en.wikipedia.org/wiki/Abhay_Ashtekar), [Smolin](/positioning/persons/s/smolin/)) can be understood as one attempt to give the Wheeler-DeWitt equation a well-defined mathematical setting; string theory takes a different route entirely.
+
 DeWitt also made major contributions to quantum field theory in curved spacetime — the study of quantum fields on a classical gravitational background — including the development of the background-field method and the effective-action approach, tools that are now standard in quantum field theory and in the study of Hawking radiation and the cosmological constant.
-
----
-
-## Where DeWitt stops
-
-The Wheeler-DeWitt equation is a formal equation without a well-defined mathematical framework. The inner product on the space of solutions — which would determine what the equation predicts — is not specified; the operator-ordering problem (how to turn the classical Hamiltonian constraint into a quantum operator) is not resolved; and the equation's relationship to the full theory of quantum gravity (if one exists) is unclear. The equation is a starting point for canonical quantum gravity, not a completed theory. [Loop quantum gravity](https://en.wikipedia.org/wiki/Loop_quantum_gravity) ([Rovelli](/positioning/persons/r/rovelli/), [Ashtekar](https://en.wikipedia.org/wiki/Abhay_Ashtekar), [Smolin](/positioning/persons/s/smolin/)) can be understood as one attempt to give the Wheeler-DeWitt equation a well-defined mathematical setting; string theory takes a different route entirely.
-
-DeWitt's role as the reviver and namer of many-worlds raises a question about the relationship between an idea and its populariser. Everett had the original insight; DeWitt made it visible and gave it the label under which it became famous. The relative-state formulation and the many-worlds interpretation may or may not be the same proposal — Everett's austere formalism does not commit to the ontological picture of "many worlds" that DeWitt's label suggests. The question of what Everett actually proposed, as distinct from what DeWitt said he proposed, is a live question in the history of quantum mechanics.
 
 ---
 

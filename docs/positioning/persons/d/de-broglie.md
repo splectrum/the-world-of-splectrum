@@ -45,12 +45,6 @@ The proposal was criticised at Solvay, particularly by [Pauli](/positioning/pers
 
 ---
 
-## Where De Broglie stops
-
-De Broglie's post-thesis career illustrates a pattern that his biographers have noted: the thesis was a single, decisive insight, and the decades that followed did not produce a second one of comparable importance. The pilot-wave theory, abandoned in 1927 and revived by Bohm in 1952, might have been de Broglie's second major contribution — but the abandonment under pressure at Solvay, and the quarter-century gap before Bohm's reinvention, meant that the credit and the development went to Bohm rather than to de Broglie. Whether the abandonment was premature (Bohm later showed Pauli's objection could be answered) or reasonable given the state of the theory in 1927 is debated in the history of quantum mechanics.
-
----
-
 ## Key works
 
 - De Broglie, L., "Recherches sur la théorie des quanta" ("Research on quantum theory"), PhD thesis, University of Paris (1924) — the de Broglie hypothesis; matter waves

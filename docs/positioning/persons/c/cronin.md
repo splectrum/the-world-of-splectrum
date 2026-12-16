@@ -47,12 +47,6 @@ The collaboration with Walker extended the framework beyond a measurement tool f
 
 ---
 
-## Where Cronin stops
-
-Cronin's work is grounded in chemistry — in making, measuring, and automating molecular synthesis. The programme is materially specific: it works with real molecules, real reactions, real instruments. The extensions of assembly theory beyond chemistry — to language, cultural evolution, cosmology — are proposed framings rather than developed applications, and they sit further from Cronin's own expertise and published work than from Walker's. The question of whether the chemical grounding is what gives assembly theory its substance or whether the broader claims stand independently is part of the active debate.
-
----
-
 ## Key works
 
 - Cronin group, numerous papers on polyoxometalate chemistry (2002–present) — the inorganic-cluster work

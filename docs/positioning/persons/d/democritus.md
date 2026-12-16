@@ -31,13 +31,7 @@ The atomic theory, developed by Leucippus and Democritus (the two are difficult 
 
 **Mechanism.** Atoms move through the void, collide, and form aggregates. The aggregation and separation of atoms produces all the things we observe — worlds, stars, living things. The process is mechanical: there is no purpose, no design, no directing intelligence. [Aristotle](/positioning/persons/a/aristotle/) criticised the atomists for eliminating final causes — for explaining everything through material and efficient causes alone. The criticism was accurate: the atomist programme is explicitly anti-teleological.
 
----
-
-## Where Democritus stops
-
-The atomic theory as Democritus formulated it is qualitative and philosophical, not quantitative or experimental. Whether Democritean atomism is a genuine ancestor of modern atomic physics or merely shares a vocabulary is debated among historians of science — the structural similarity is real, but the inferential methods are entirely different.
-
-The primary/secondary quality distinction — atoms have shape and size but not colour or warmth — was sharp and prescient, but it created a problem Democritus did not solve: how does the interaction between colourless, tasteless atoms and the perceiving soul produce the experience of colour and taste? The problem was inherited by every subsequent materialist philosophy.
+The atomic theory as Democritus formulated it is qualitative and philosophical, not quantitative or experimental.
 
 ---
 

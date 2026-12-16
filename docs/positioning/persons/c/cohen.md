@@ -33,6 +33,8 @@ Cohen's philosophical system is developed across three "critiques" that parallel
 
 **Science as the model.** Cohen's neo-Kantianism takes mathematical natural science — not ordinary perception — as the paradigm of knowledge. The categories are not the conditions of everyday experience (seeing tables, hearing sounds) but the formal conditions of scientific theory-construction. This narrows Kant's scope but sharpens it: Cohen's question is not "How is experience in general possible?" but "How is mathematical physics possible?" — and the answer is that thought produces the objects of physics through the logical and mathematical operations that constitute physical theory.
 
+Cassirer transformed Cohen's programme rather than continuing it. The move from the logic of pure cognition (thought constitutes the objects of science) to the philosophy of symbolic forms (multiple symbolic activities — language, myth, art, science — constitute multiple domains of experience) broadened Cohen's framework. Cohen's system is monistic — thought is one, and science is its paradigm; Cassirer's is pluralist — there are many constitutive symbolic forms, and science is one among them.
+
 ---
 
 ## Ethics and Judaism
@@ -45,9 +47,7 @@ Cohen's ethics is Kantian in structure — duty, autonomy, the moral law — but
 
 ## Where Cohen stops
 
-The elimination of the given is Cohen's most powerful and most contested move. If thought produces its objects entirely through its own operations, what constrains thought? What prevents the system from becoming self-enclosed — a logical machine that generates objects without contact with anything outside itself? Cohen's answer is that mathematical natural science provides the constraint: the operations of thought are accountable to the methods and results of the sciences. But this answer pushes the question one level up: what constrains the sciences? If the answer is "thought's own operations," the circle closes. The problem of the given — whether knowledge requires some input that thought does not produce — was the point on which the Marburg programme was challenged by the Southwest neo-Kantians, by [Husserl](/positioning/persons/h/husserl/)'s phenomenology (which insisted on the givenness of phenomena), and later by the analytic tradition.
-
-Cassirer transformed Cohen's programme rather than continuing it. The move from the logic of pure cognition (thought constitutes the objects of science) to the philosophy of symbolic forms (multiple symbolic activities — language, myth, art, science — constitute multiple domains of experience) broadened Cohen's framework beyond recognition. Cohen's system is monistic — thought is one, and science is its paradigm; Cassirer's is pluralist — there are many constitutive symbolic forms, and science is one among them. Whether Cassirer's extension preserves what was distinctive about Cohen or departs from it is debated in the literature on Marburg neo-Kantianism. What is clear is that without Cohen's constitutive reading of Kant — the insistence that thought produces rather than discovers — the symbolic-forms project would not have been conceivable.
+The elimination of the given is Cohen's most powerful and most contested move. If thought produces its objects entirely through its own operations, what constrains thought? What prevents the system from becoming self-enclosed — a logical machine that generates objects without contact with anything outside itself? Cohen's answer is that mathematical natural science provides the constraint: the operations of thought are accountable to the methods and results of the sciences. The problem of the given — whether knowledge requires some input that thought does not produce — was the point on which the Marburg programme was challenged by the Southwest neo-Kantians, by [Husserl](/positioning/persons/h/husserl/)'s phenomenology (which insisted on the givenness of phenomena), and later by the analytic tradition.
 
 ---
 

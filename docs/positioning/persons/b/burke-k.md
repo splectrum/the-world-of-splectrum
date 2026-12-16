@@ -15,7 +15,7 @@ Burke's central claim is that language is not a tool for describing reality but 
 
 Born in Pittsburgh in 1897. Largely self-educated — he attended Columbia and Ohio State but did not complete a degree. He lived by freelance writing, translating, and occasional teaching, spending most of his life at a farm in Andover, New Jersey. He was associated with the literary avant-garde of the 1920s–30s (the magazine *The Dial*, friendships with William Carlos Williams, Hart Crane, Allen Tate) and with the left-wing intellectual scene of the Depression era — his address to the American Writers' Congress in 1935, arguing for "the people" over "the workers" as the key term of identification, was shouted down by the Marxist majority.
 
-His academic career was late and peripheral — he held no permanent university position until his sixties, teaching at Bennington College and as a visiting professor elsewhere. His work crossed literary criticism, philosophy, rhetoric, sociology, and linguistics in ways that made him difficult to place institutionally. He was recognised with the National Medal for Literature (1981) and elected to the American Academy of Arts and Letters. He died in 1993 at ninety-six.
+His academic career was late and peripheral — he held no permanent university position until his sixties, teaching at Bennington College and as a visiting professor elsewhere. His work crossed literary criticism, philosophy, rhetoric, sociology, and linguistics in ways that made him difficult to place institutionally. He resisted building his insights into a closed theory, preferring suggestive frameworks, neologisms, and what he called "perspective by incongruity" (juxtaposing incompatible frames to reveal what each conceals). He was recognised with the National Medal for Literature (1981) and elected to the American Academy of Arts and Letters. He died in 1993 at ninety-six.
 
 ---
 
@@ -48,12 +48,6 @@ The analytical power is in the ratios — the way different accounts weight the 
 *A Rhetoric of Motives* (1950) redefines rhetoric around the concept of identification. Classical rhetoric is the art of persuasion — changing someone's mind. Burke argues that persuasion is a special case of a more fundamental process: identification, the way in which one person comes to share the substance (attitudes, values, language, situation) of another. "You persuade a man only insofar as you can talk his language by speech, gesture, tonality, order, image, attitude, idea, identifying your ways with his."
 
 Identification always implies its counterpart — division. To identify with one group is to be divided from another. The two are structurally inseparable: "If men were not apart from one another, there would be no need for the rhetorician to proclaim their unity." Burke's rhetoric is therefore a study of how human communities are constituted and fractured through symbolic action — not a technique for winning arguments but an inquiry into the symbolic foundations of social life.
-
----
-
-## Where Burke stops
-
-Burke's framework is powerful as a mode of analysis — the pentad, identification, symbolic action as constitutive — but it is deliberately anti-systematic. He resisted building his insights into a closed theory, preferring suggestive frameworks, neologisms, and what he called "perspective by incongruity" (juxtaposing incompatible frames to reveal what each conceals). The result is a body of work that is extraordinarily generative for readers who work with it but difficult to summarise, teach, or apply methodically. The absence of a systematic theory is both the strength (it resists premature closure) and the limitation (it leaves later users to do the systematising Burke declined to do).
 
 ---
 

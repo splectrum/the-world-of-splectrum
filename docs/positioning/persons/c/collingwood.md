@@ -45,19 +45,11 @@ Collingwood made expression the foundation of conscious life. Art is not imitati
 
 ## Contested receptions
 
-**Wollheim's critical study.** Richard Wollheim's *Art and Its Objects* (1968) characterised the "Croce-Collingwood theory" as claiming the work of art is an inner mental state that may be externalised but need not be. This reading drew almost entirely on Book I of *The Principles of Art* — the section Collingwood himself described as "avowedly provisional." When Book III is taken seriously, the charges collapse: Collingwood insists the medium is integral to the creative process and the audience is collaborative. But Wollheim's influence was decisive — it buried the philosopher it claimed to engage with.
+**Wollheim's critical study.** Richard Wollheim's *Art and Its Objects* (1968) characterised the "Croce-Collingwood theory" as claiming the work of art is an inner mental state that may be externalised but need not be. This reading drew almost entirely on Book I of *The Principles of Art* — the section Collingwood himself described as "avowedly provisional." Book I concedes the medium is practically necessary while maintaining it is theoretically dispensable, the reading Wollheim pressed. When Book III is taken seriously, the charges collapse: Collingwood insists the medium is integral to the creative process and the audience is collaborative. But Wollheim's influence was decisive — it buried the philosopher it claimed to engage with.
 
 **The "Croce-Collingwood theory" label.** The label treats the two theories as interchangeable. This is defensible at the level of general orientation but obscures what makes Collingwood distinctive: the philosophy of language, the communal dimension, the role of the material medium, the three-level theory of consciousness. On these points, Collingwood and Croce hold competing commitments.
 
 **Recent revivals.** Ridley, Davies, Wiltsher, and others have argued that the real Collingwood — the one who wrote Books II and III — has never been properly engaged with by his critics. Davies proposes a "performative" reading: the work of art as an activity rather than the product of an activity.
-
----
-
-## Where Collingwood stops
-
-The expression theory illuminates the phenomenology of artistic creation — why artists report not knowing what they are making until the work reveals it, why technique alone does not produce art, why the same form can be art or entertainment depending on the process that generated it. Corrupt consciousness gives an account of cultural pathology that connects [aesthetics](/positioning/subjects/a/aesthetics-in-philosophy/), ethics, and politics without reducing one to another.
-
-But Book I concedes the medium is practically necessary while maintaining it is theoretically dispensable, the reading Wollheim pressed. Whether Book III's insistence on the medium fully answers that concession remains an open question.
 
 ---
 

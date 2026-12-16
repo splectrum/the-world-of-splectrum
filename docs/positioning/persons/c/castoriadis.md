@@ -45,13 +45,13 @@ Most societies in history have been heteronomous: their self-institution is conc
 
 Autonomy is not a state but a project — an ongoing activity of self-institution. It requires citizens who are capable of questioning their society's norms, which in turn requires institutions (education, public deliberation, political participation) that cultivate this capacity. The autonomous society is not the society that has found the right answers but the one that keeps the questions open.
 
+The concept of the radical imaginary — society creates forms that cannot be derived from prior conditions — raises a question Castoriadis names: if new forms are genuinely created (not determined), what makes one creation better than another? Autonomy is the value that orients the project, but autonomy itself is a creation of the radical imaginary — one possible self-institution among others. Castoriadis insists autonomy is not arbitrary (it has the unique property of reflexively endorsing its own conditions — it is the self-institution that knows itself as self-institution).
+
 ---
 
 ## Where Castoriadis stops
 
-The concept of the radical imaginary — society creates forms that cannot be derived from prior conditions — is powerful but raises a question Castoriadis names without fully resolving: if new forms are genuinely created (not determined), what makes one creation better than another? Autonomy is the value that orients the project, but autonomy itself is a creation of the radical imaginary — one possible self-institution among others. Castoriadis insists autonomy is not arbitrary (it has the unique property of reflexively endorsing its own conditions — it is the self-institution that knows itself as self-institution), but whether this reflexive endorsement is sufficient grounding for a political programme is debated.
-
-The relationship between the individual psyche and the social imaginary is the other persistent difficulty. Castoriadis argues neither reduces to the other, but the mechanism of their interaction — how individual imagination becomes social institution, how social institution shapes individual imagination — is described rather than theorised with the precision his critics have wanted. [Taylor's](/positioning/persons/t/taylor/) hermeneutic approach to shared meanings and [Habermas's](/positioning/persons/h/habermas/) communicative rationality offer more specified accounts of the same interface, though at the cost of what Castoriadis would regard as premature rationalisation of a fundamentally creative process.
+The relationship between the individual psyche and the social imaginary is a persistent difficulty. Castoriadis argues neither reduces to the other, but the mechanism of their interaction — how individual imagination becomes social institution, how social institution shapes individual imagination — is described rather than theorised with the precision his critics have wanted.
 
 ---
 

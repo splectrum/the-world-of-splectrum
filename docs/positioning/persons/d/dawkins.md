@@ -63,15 +63,11 @@ The public atheism brought a far larger audience than evolutionary biology alone
 
 Dawkins' gene-centric view has been contested since its articulation. [Gould](/positioning/persons/g/gould/) and [Lewontin](/positioning/persons/l/lewontin/)'s "Spandrels of San Marco" (1979) argued that the adaptationist programme — the assumption that every trait is an adaptation shaped by selection — overestimates the power of natural selection and neglects structural, developmental, and historical constraints. The critique was broader than gene-centrism, but the gene-centric framework became one of its primary targets. [Mayr](/positioning/persons/m/mayr/) maintained throughout this period that the organism, not the gene, is the proper unit of selection — a disagreement with Dawkins that was never resolved between them.
 
+Dawkins' framework is gene-centric and replicator-based. Selection requires a replicator; the gene is the replicator; the organism is the vehicle. Cultural evolution, if it exists, requires cultural replicators — memes. Proponents of the Extended Evolutionary Synthesis press that the framework does not easily accommodate processes that are cumulative and adaptive but not replicator-based, niche construction and developmental plasticity among them; [Margulis](/positioning/persons/m/margulis/) pressed the same for the mergers and incorporations between lineages that her endosymbiosis programme centres.
+
 Dawkins' popular science writing has been widely praised for clarity and rhetorical force. Critics — including some who share his scientific positions — have noted a tendency to present the gene-centric view as more settled than the ongoing scientific debate warrants.
 
 For the broader contested reception of gene-centrism as a tradition — multi-level selection, the extended evolutionary synthesis, the meme critique — see [Darwinism: After the Synthesis](/positioning/subjects/d/darwinism/after-the-synthesis/) and [Darwinism: Cultural Extensions](/positioning/subjects/d/darwinism/cultural-extensions/).
-
----
-
-## Where Dawkins stops
-
-Dawkins' framework is gene-centric and replicator-based. Selection requires a replicator; the gene is the replicator; the organism is the vehicle. Cultural evolution, if it exists, requires cultural replicators — memes. Proponents of the [Extended Evolutionary Synthesis](/positioning/subjects/d/darwinism/after-the-synthesis/) press that the framework does not easily accommodate processes that are cumulative and adaptive but not replicator-based, niche construction and developmental plasticity among them; [Margulis](/positioning/persons/m/margulis/) pressed the same for the mergers and incorporations between lineages that her endosymbiosis programme centres. The boundary of the programme is the boundary of the replicator concept.
 
 ---
 

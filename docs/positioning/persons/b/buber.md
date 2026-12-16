@@ -53,8 +53,6 @@ This gives Buber a distinctive political and educational philosophy. Education i
 
 The I-Thou relation is dyadic — it names what happens between two. [Levinas](/positioning/persons/l/levinas/) took the encounter further into ethics — making the face of the Other the source of infinite obligation — while criticising Buber's Thou as too symmetrical, too reciprocal, not sufficiently attentive to the asymmetry of ethical demand.
 
-The impermanence of the Thou — every Thou becomes an It — is a structural feature Buber accepts. But it means the philosophy of meeting is also a philosophy of loss: the highest mode of existence is the one that cannot be sustained. Whether this impermanence is a profound insight about the nature of relation or a limitation of the dyadic model is an open question.
-
 ---
 
 ## Key works
