@@ -99,9 +99,9 @@ Heidegger explicitly rejects "aesthetics" as a discipline — a product, he argu
 
 [Hans-Georg Gadamer's](/positioning/persons/g/gadamer/) *Truth and Method* (1960) opens with Part I: "The question of truth as it emerges in the experience of art." Art is the paradigmatic case for his hermeneutic philosophy — not an illustration but the entry point.
 
-Gadamer directly opposes Kant's separation of aesthetic experience from truth and knowledge: art "is not separated from truth and knowledge but rather our experience of art as event discloses truth." The artwork is an *Ereignis* (event) with ontological significance: "A work of art belongs so closely to what it is related to that it enriches the being of that as if through a new event of being." A work's disappearance diminishes the reality of that which presents itself through it.
+Gadamer directly opposes Kant's separation of aesthetic experience from truth and knowledge: "Is there to be no knowledge in art?" (*Truth and Method*, Continuum 2004, p. 84); the experience of art makes a claim to truth different from that of science and not inferior to it. The artwork is an *Ereignis* (event) with ontological significance: "A work of art belongs so closely to what it is related to that it enriches the being of that as if through a new event of being" (p. 141). A work's disappearance diminishes the reality of that which presents itself through it.
 
-Gadamer's own formulation is that "aesthetics is absorbed into hermeneutics" — integration rather than strict foundation-laying. But the architecture speaks: art occupies Part I, and the hermeneutic enterprise enters through it.
+Gadamer's own formulation is that "aesthetics has to be absorbed into hermeneutics" (p. 157) — integration rather than strict foundation-laying. But the architecture speaks: art occupies Part I, and the hermeneutic enterprise enters through it.
 
 ---
 
@@ -145,4 +145,4 @@ No single thinker makes all of these moves simultaneously. Each reaches toward t
 
 ---
 
-See also: [The subordination arc](/positioning/subjects/a/aesthetics-in-philosophy/the-subordination-arc/) · [Schiller](/positioning/persons/s/schiller/) · [Schopenhauer](/positioning/persons/s/schopenhauer/) · [Nietzsche](/positioning/persons/n/nietzsche/) · [Croce](/positioning/persons/c/croce/) · [Gadamer](/positioning/persons/g/gadamer/) · [Phenomenology](/positioning/subjects/p/phenomenology/) · [German idealism](/positioning/subjects/g/german-idealism/)
+See also: [Phenomenology](/positioning/subjects/p/phenomenology/) · [German idealism](/positioning/subjects/g/german-idealism/)

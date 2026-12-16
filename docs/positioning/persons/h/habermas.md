@@ -1,17 +1,17 @@
 ---
 layout: default
 lastmod: 2026-11-21
-title: "Jürgen Habermas (1929–2025)"
+title: "Jürgen Habermas (1929–2026)"
 description: "Habermas relocated rationality from the individual to the space between subjects — communicative action, discourse ethics, the public sphere."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Habermas
 
-# Jürgen Habermas (1929–2025)
+# Jürgen Habermas (1929–2026)
 
 Habermas placed rationality in the space between subjects — not in the individual mind but in communication itself. His discourse ethics made norms valid only if accepted by all affected in rational discourse. His diagnosis of the system colonising the lifeworld named what happens when money and administrative power displace understanding. And his disagreement with [Rorty](/positioning/persons/r/rorty/) — Habermas thought you need universal standards to ground communication; Rorty thought the conversation is all you get — marks one of the defining tensions in twentieth-century philosophy.
 
-[Jürgen Habermas](https://plato.stanford.edu/entries/habermas/) (1929–2025). Philosopher, social theorist, and one of the most prominent public intellectuals in post-war Europe. Assistant to Adorno at the Frankfurt Institute for Social Research, he became the central figure of the second generation of critical theory. Where his predecessors — Horkheimer and Adorno — saw reason as irredeemably instrumental, Habermas argued that a different kind of reason was available: communicative, intersubjective, grounded in the structures of language use. He relocated rationality from the individual subject to the space between subjects.
+[Jürgen Habermas](https://plato.stanford.edu/entries/habermas/) (1929–2026). Philosopher, social theorist, and one of the most prominent public intellectuals in post-war Europe. Assistant to Adorno at the Frankfurt Institute for Social Research, he became the central figure of the second generation of critical theory. Where his predecessors — Horkheimer and Adorno — saw reason as irredeemably instrumental, Habermas argued that a different kind of reason was available: communicative, intersubjective, grounded in the structures of language use. He relocated rationality from the individual subject to the space between subjects.
 
 ---
 
@@ -49,4 +49,4 @@ Habermas grounded communication in universal validity claims — truth, rightnes
 
 ---
 
-See also: [Hermeneutics](/positioning/subjects/h/hermeneutics/) · [Hermeneutics: the ontological turn and the disputes](/positioning/subjects/h/hermeneutics/the-ontological-turn/) · [Rorty](/positioning/persons/r/rorty/) · [Luhmann](/positioning/persons/l/luhmann/) · [Dewey](/positioning/persons/d/dewey/) · [Ostrom](/positioning/persons/o/ostrom/) · [Lyotard](/positioning/persons/l/lyotard/) · [Phenomenology](/positioning/subjects/p/phenomenology/) · [Zahavi](/positioning/persons/z/zahavi/)
+See also: [Hermeneutics](/positioning/subjects/h/hermeneutics/) · [Hermeneutics: the ontological turn and the disputes](/positioning/subjects/h/hermeneutics/the-ontological-turn/) · [Luhmann](/positioning/persons/l/luhmann/) · [Dewey](/positioning/persons/d/dewey/) · [Ostrom](/positioning/persons/o/ostrom/)

@@ -10,7 +10,7 @@ The working list for `process/person-housekeeping.md`: who is next, and what is 
 
 ## Done, first cycle
 
-Whitehead (pilot, 2026-11-25), Heidegger, Wittgenstein, Rorty (2026-11-27/28), Stengers, Merleau-Ponty, James (2026-12-04/05), Bergson, Husserl, Rovelli, Peirce (2026-12-05/07), Kant (2026-12-16, the first background round). Open on their pages:
+Whitehead (pilot, 2026-11-25), Heidegger, Wittgenstein, Rorty (2026-11-27/28), Stengers, Merleau-Ponty, James (2026-12-04/05), Bergson, Husserl, Rovelli, Peirce (2026-12-05/07), Kant (2026-12-16, the first background round), Gadamer (2026-12-16). Open on their pages:
 
 - **Alfred North Whitehead (1861–1947)**: the *Process and Reality* preface, "I am also greatly indebted to Bergson, William James, and John Dewey" (pp. vii–viii), to back on the page; it also settles the James flag "James directly influenced Whitehead" (Bergson round).
 - **Martin Heidegger (1889–1976)**: optional, Jules's call: his side of the break with Husserl, the 1923 letter to Löwith (as the SEP quotes it from Sheehan) (Husserl round).
@@ -23,12 +23,12 @@ Whitehead (pilot, 2026-11-25), Heidegger, Wittgenstein, Rorty (2026-11-27/28), S
 - **Carlo Rovelli (1956–)**: open: emeritus or still directing the CPT quantum gravity group (Wikipedia against the 2026 Penguin bio); whether the "Time Is Ignorance" chapter of *The Order of Time* is the thermal-time chapter; whether the 2019 paper's "speculative and open ended" part is what the person page and What Entropy Is say it is, and what "Point (i)" is; books to fetch (Jules): *Helgoland* (the "formidable conceptual tool" Nāgārjuna quote, with page), *The Order of Time* (the "basic grammar" wording), *On the Equality of All Things* (the preface's van Fraassen credit, the lecture structure, the Wittgenstein–Nāgārjuna–Zhuangzi anchoring, the moral claim; capture in `plan/rovelli/`), *Anaximander* ("learned rebellion").
 - **Charles Sanders Peirce (1839–1914)**: Jules's call: realism about generals (scholastic realism, anti-nominalism), an SEP headline the page carries only as "Real things… independent of our opinions"; sources to fetch (Jules): Brent, *Charles Sanders Peirce: A Life* (James's yearly fund from 1907, Newcomb), or Perry for the fund; *The Essential Peirce* vol. 2 (whether Lecture VII of 1903 was given); the Peirce Edition Project site (TLS error) for the state of the *Writings* and the *Collected Papers* years.
 - **Immanuel Kant (1724–1804)**: to research when their own pages come up: the shared sense behind the judgment of taste (sensus communis, universal communicability; for sharing and the Arendt reading), the "I think" and the unity of apperception (for the subjectivity piece), time as a form of intuition (for the Time doorway). Jules's call: his antisemitic remarks (*Anthropology*, AA VII 205), left out, context unchecked.
+- **Hans-Georg Gadamer (1900–2002)**: to research when their strand comes up: experience (*Erfahrung*) as openness (*Truth and Method* pp. 350–351); his debt to and criticism of Dilthey, told only on Dilthey's page. For the translation-theory check and the Benjamin work: on untranslatability he grants that a word seems inseparable from its thing, then calls the conclusion specious, since understanding across languages shows "the superior universality with which reason rises above the limitations of any given language" (*Truth and Method*, Continuum 2004, p. 403) [C]. Lending-only: *Reason in the Age of Science* p. 105.
 
 ## Queue (SPLectrum-side inbound links)
 
 | # | Person | Inbound | lastmod | Known flags |
 |---|---|---|---|---|
-| 2 | [Hans-Georg Gadamer (1900–2002)](/positioning/persons/g/gadamer/) | 7 | 2026-10-19 | site review B: SPLectrum wording residue: "no view from outside" |
 | 3 | [Georg Wilhelm Friedrich Hegel (1770–1831)](/positioning/persons/h/hegel/) | 7 | 2026-10-24 | site review B: contradiction to resolve: origin against completion of German idealism; German idealism l.20 and Kant now quote "still only a product of thought" (*Encyclopaedia Logic* § 44, tr. Wallace), which his page does not carry (Kant round) |
 | 4 | [René Descartes (1596–1650)](/positioning/persons/d/descartes/) | 6 | 2026-10-27 |  |
 | 5 | [John Dewey (1859–1952)](/positioning/persons/d/dewey/) | 6 | 2026-10-19 |  |

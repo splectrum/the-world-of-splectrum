@@ -1,51 +1,57 @@
 ---
 layout: default
-lastmod: 2026-10-19
+lastmod: 2026-12-16
 title: "Hans-Georg Gadamer (1900–2002)"
-description: "Hans-Georg Gadamer's philosophical hermeneutics: all understanding is historically situated, and prejudice is the ground of knowledge, not its enemy."
+description: "Gadamer's philosophical hermeneutics: understanding starts from prejudice and tradition, works as a conversation, and has language as its medium."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Gadamer
 
 # Hans-Georg Gadamer (1900–2002)
 
-Gadamer made the case that understanding is never neutral — it is always already shaped by what came before. His philosophical [hermeneutics](/positioning/subjects/h/hermeneutics/) turned the Enlightenment's suspicion of prejudice on its head: what we carry forward from tradition is not an obstacle to knowledge but its precondition. Understanding is historical all the way down.
+Gadamer asked what happens when we understand something, and held that method alone does not secure it. Against the Enlightenment's suspicion of prejudice he argued that what tradition hands down to us is not simply an obstacle to knowledge but its precondition. Understanding has the form of a conversation, between an interpreter and a text or between persons, and its medium is language. *Truth and Method* (1960) made philosophical [hermeneutics](/positioning/subjects/h/hermeneutics/) an account of what understanding is, not a set of rules for interpreting.
 
-[Hans-Georg Gadamer](https://plato.stanford.edu/entries/gadamer/) (1900–2002). German philosopher, student of [Heidegger](/positioning/persons/h/heidegger/), professor at Leipzig and Heidelberg. His masterwork *Truth and Method* (1960) established philosophical hermeneutics as a major field. Where Heidegger asked what it means to be, Gadamer asked what it means to understand — and arrived at the same conclusion: we are always inside the situation we are trying to grasp. Understanding always stands within the history it seeks to understand. Late in life he engaged in extended dialogue with Derrida, defending hermeneutics against deconstruction while acknowledging common ground. He published actively into his nineties.
+[Hans-Georg Gadamer](https://plato.stanford.edu/entries/gadamer/) (1900–2002). Born in Marburg, he took his doctorate there in 1922 with a dissertation on Plato and became a student of [Heidegger](/positioning/persons/h/heidegger/), the strongest influence on his thought. He was professor at Leipzig from 1939 and at Heidelberg from 1949 until he retired in 1968. Under National Socialism he never joined the party, but he belonged to its teachers' union and in 1933 signed a declaration in support of Hitler; whether he only accommodated himself or supported the regime is disputed.
 
 ---
 
 ## Key concepts
 
-**Prejudice (*Vorurteil*).** Literally a pre-judgement — what we bring to the encounter before we begin. The Enlightenment treated prejudice as error to be eliminated. Gadamer reversed this: prejudice is the condition of understanding, not its corruption. We always approach the new with what we already carry. The question is not how to remove prejudice but how to distinguish productive prejudices from those that distort.
+**Prejudice (*Vorurteil*).** Literally a pre-judgement. The Enlightenment gave the word its negative sense, in a "prejudice against prejudice itself" (*Truth and Method*, tr. Weinsheimer and Marshall, Continuum 2004, p. 273). For Gadamer "all understanding inevitably involves some prejudice" (p. 272): it is the condition of understanding, not its corruption. Critical reason still has to overcome the illegitimate ones, but they cannot be sorted out in advance; they show when a text or another person puts ours at risk.
 
-**Effective history (*Wirkungsgeschichte*).** We stand inside the effects of the history we seek to understand. A reader of Plato does not access Plato directly — two and a half thousand years of reception, commentary, and transformation are already in the room. Effective history is not a bias to correct for; it is the medium through which understanding happens. Gadamer coined *wirkungsgeschichtliches Bewußtsein* — historically effected consciousness — for the awareness that one's own understanding is shaped by this history.
+**Effective history (*Wirkungsgeschichte*).** We stand inside the effects of the history we seek to understand: "history does not belong to us; we belong to it" (p. 278). *Historically effected consciousness* (*wirkungsgeschichtliches Bewußtsein*) is both the consciousness so formed and the awareness of it, an awareness never complete, since "we are not standing outside" our situation (p. 301). To accept an authority's better insight is itself an act of reason.
 
-**The hermeneutic circle.** Understanding moves between part and whole. You cannot understand a sentence without the paragraph, the paragraph without the text, the text without the tradition. But neither can you understand the whole without the parts. The circle is not vicious — it is productive. Each pass deepens both the grasp of the part and the sense of the whole. Understanding is not completed; it is always underway. In *Reason in the Age of Science* (English 1981): "The very idea of a definitive interpretation [of anything] seems to be intrinsically contradictory" (as the *Internet Encyclopedia of Philosophy* quotes it).
+**The hermeneutic circle.** To understand a sentence or a book we go back and forth: an expectation of the whole guides our reading of the parts, and the parts correct it. Older theory let this end in perfect understanding; for Gadamer, following Heidegger, it does not end, because what we expect comes from a tradition that goes on forming as we understand. "The very idea of a definitive interpretation [of anything] seems to be intrinsically contradictory" (*Reason in the Age of Science*, p. 105, as the *Internet Encyclopedia of Philosophy* quotes it).
 
-**Fusion of horizons (*Horizontverschmelzung*).** Every act of understanding takes place from a horizon — the range of what is visible from a particular standpoint. Understanding happens when horizons merge: the interpreter's and the text's (or the other's). The fusion is not agreement — it is a new horizon that incorporates both. Neither party remains unaffected. The familiar and the alien meet, and meaning forms in the encounter.
+**Fusion of horizons (*Horizontverschmelzung*).** A horizon is what can be seen from a particular vantage point. In understanding, the interpreter's and the text's, or the other person's, fuse into a new one, and neither is left unaffected; what is then expressed is "not only mine or my author's, but common" (p. 390). Against [Schleiermacher](/positioning/persons/s/schleiermacher/), the aim is not to enter the author's mind but to agree about the subject matter, *die Sache*. Understanding does not require assent, but what we understand has a power to convince that we can only partly hold off.
 
-**Dialogue.** Gadamer modelled understanding on genuine conversation. In real dialogue, neither party controls the outcome — the subject matter leads. Questions open up what is being discussed; answers are provisional, inviting further questions. The back-and-forth is constitutive: understanding is not something one party has and transmits, it is something that emerges between participants.
+**Conversation.** The model is genuine dialogue, as in [Plato](/positioning/persons/p/plato/): questions open the matter up, and the partners are "far less the leaders of it than the led" (p. 385). A conversation "presupposes a common language, or better, creates a common language", and to reach an understanding in it is to be "transformed into a communion in which we do not remain what we were" (p. 371).
 
-**Linguisticality (*Sprachlichkeit*).** The third part of *Truth and Method* holds that all understanding is linguistically mediated: language is the medium in which tradition is handed down and conversation takes place, which is why hermeneutics claims universality. Its dictum is "being that can be understood is language". Readers have taken it in strong and weak senses; in later comments Gadamer leaned to the weaker one, that whatever can be understood can be brought into language.
+**Language (*Sprachlichkeit*).** Language is "the universal medium in which understanding occurs" (p. 390), hence hermeneutics' claim to universality. "Being that can be understood is language" (p. 470) can be read strongly, as if language settled what can be understood at all, or modestly: whatever can be understood can be brought to language. His later comments favour the second. There is "no point of view outside the experience of the world in language" (p. 449), but this does not shut us in: each view of the world "can be extended into every other" (p. 445). Concepts go on forming in use: the general concept a word means "is enriched by any given perception of a thing" (p. 427). "Every translation is at the same time an interpretation" (p. 386).
 
-**Application.** Understanding always involves application to one's own situation. Gadamer rejected the idea that interpretation comes first and application follows as a separate step. To understand a text is already to apply it — to bring it into relation with the questions and concerns one carries. This is not a distortion of the text; it is what understanding consists in.
+**Play (*Spiel*).** A game draws its players in and carries them along: "all playing is a being-played" (p. 106). Gadamer describes art in this way, and then understanding and language; [Wittgenstein](/positioning/persons/w/wittgenstein/)'s "language games" seemed to him "quite natural" (p. xxxvi).
+
+**Application.** Understanding, interpretation and application are "one unified process" (p. 307): to understand a text is to relate it to one's own situation, as a judge does with a law. The model is *phronesis*, practical wisdom in [Aristotle](/positioning/persons/a/aristotle/); Gadamer counted hermeneutics as practical philosophy.
+
+**Art and truth.** "Is there to be no knowledge in art?" (p. 84). Against [Kant](/positioning/persons/k/kant/), who tied the judgment of beauty to the subject, Gadamer held that art conveys a truth different from that of science but not inferior to it. A work "enriches the being" of what it is related to "as if through a new event of being" (p. 141).
+
+**Wider work.** He also wrote on Greek philosophy, Hegel, poetry and medicine.
 
 ---
 
 ## Where Gadamer stops
 
-Gadamer's hermeneutics is deeply historical and deeply social: understanding is always situated, always shaped by tradition, always a dialogue. Its disputes press on both flanks of that claim. Emilio Betti and E. D. Hirsch defended interpretation as a method with objective standards, against what they saw as Gadamer's surrender of them; [Habermas](/positioning/persons/h/habermas/) charged that granting tradition such authority forfeits the critical distance needed to see the domination it can carry; and [Derrida](/positioning/persons/d/derrida/) questioned the good will to understanding that the dialogue presupposes. The [ontological turn](/positioning/subjects/h/hermeneutics/the-ontological-turn/) walks the disputes.
+Emilio Betti and E. D. Hirsch defended interpretation as the recovery of the author's meaning, with objective standards; "I am not proposing a method", Gadamer answered Betti, "I am describing what is the case" (p. 512). [Habermas](/positioning/persons/h/habermas/) charged that a hermeneutics bound to tradition lacks the critical standpoint to see power and ideology at work in it; critique too, Gadamer replied, speaks from within a tradition. [Derrida](/positioning/persons/d/derrida/), in Paris in 1981, questioned the good will to understand that dialogue presupposes. The [ontological turn](/positioning/subjects/h/hermeneutics/the-ontological-turn/) walks the disputes.
 
 ---
 
 ## Key works
 
-- [*Truth and Method*](https://en.wikipedia.org/wiki/Truth_and_Method) (1960) — the founding work of philosophical hermeneutics: prejudice, effective history, fusion of horizons, the rehabilitation of tradition
-- *Philosophical Hermeneutics* (1976) — collected essays on understanding, language, and method
-- *Reason in the Age of Science* (1981) — hermeneutics and the natural sciences, the limits of method
-- *The Relevance of the Beautiful* (1986) — art, play, and the hermeneutic experience
+- [*Truth and Method*](https://en.wikipedia.org/wiki/Truth_and_Method) (1960; English 1975) — art, history, language
+- *Philosophical Hermeneutics* (English 1976) — collected essays
+- *Reason in the Age of Science* (1976; English 1981)
+- *The Relevance of the Beautiful* (1977; English 1986) — art as play, symbol and festival
 
 ---
 
-See also: [Hermeneutics](/positioning/subjects/h/hermeneutics/) · [Hermeneutics: the ontological turn and the disputes](/positioning/subjects/h/hermeneutics/the-ontological-turn/) · [The standing of aesthetics in philosophy](/positioning/subjects/a/aesthetics-in-philosophy/) · [The counter-current](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/) · [Cognition](/positioning/subjects/c/cognition/) · [Cognition in Core Philosophy](/positioning/subjects/c/cognition/philosophy/core/) · [Philosophy of History](/positioning/subjects/p/philosophy-of-history/) · [The Critical Tradition](/positioning/subjects/p/philosophy-of-history/the-critical-tradition/) · [Heidegger](/positioning/persons/h/heidegger/) · [Husserl](/positioning/persons/h/husserl/) · [Rorty](/positioning/persons/r/rorty/)
+See also: [The disclosive branch](/positioning/subjects/m/metaphysics/the-disclosive-branch/) · [Cognition in Core Philosophy](/positioning/subjects/c/cognition/philosophy/core/) · [The Critical Tradition](/positioning/subjects/p/philosophy-of-history/the-critical-tradition/) · [The counter-current](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/)

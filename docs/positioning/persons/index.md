@@ -131,7 +131,7 @@ Individual thinkers referenced across the positioning section. Each page present
 
 ## G
 
-- [Gadamer, Hans-Georg (1900–2002)](/positioning/persons/g/gadamer/) · philosopher<span class="kw">philosophical hermeneutics, prejudice, effective history, fusion of horizons</span>
+- [Gadamer, Hans-Georg (1900–2002)](/positioning/persons/g/gadamer/) · philosopher<span class="kw">philosophical hermeneutics, prejudice, effective history, fusion of horizons, language as the medium of understanding, art and truth</span>
 - [Galilei, Galileo (1564–1642)](/positioning/persons/g/galileo/) · astronomer, natural philosopher<span class="kw">the book of nature written in mathematics, the telescope and the Sidereus Nuncius, the law of fall, the ship and the relativity of motion, the qualities in the sensing body, Scripture and nature, the 1633 trial</span>
 - [Galton, Francis (1822–1911)](/positioning/persons/g/galton/) · polymath, statistician<span class="kw">eugenics, regression to the mean, correlation, the biometric programme, hereditary genius</span>
 - [Garfield, Jay (1955–)](/positioning/persons/g/garfield/) · philosopher<span class="kw">Nāgārjuna translation and commentary, cross-cultural philosophy, Madhyamaka and Western philosophy</span>
@@ -150,7 +150,7 @@ Individual thinkers referenced across the positioning section. Each page present
 
 ## H
 
-- [Habermas, Jürgen (1929–2025)](/positioning/persons/h/habermas/) · philosopher, social theorist<span class="kw">communicative action, discourse ethics, lifeworld and system</span>
+- [Habermas, Jürgen (1929–2026)](/positioning/persons/h/habermas/) · philosopher, social theorist<span class="kw">communicative action, discourse ethics, lifeworld and system</span>
 - [Haldane, J. B. S. (1892–1964)](/positioning/persons/h/haldane/) · geneticist, polymath<span class="kw">population genetics, cost of natural selection, enzyme kinetics, origin of life, Marxism</span>
 - [Hamilton, W. D. (1936–2000)](/positioning/persons/h/hamilton/) · evolutionary biologist<span class="kw">inclusive fitness, Hamilton's rule, kin selection, sex and parasites, gene's-eye view</span>
 - [Hanslick, Eduard (1825–1904)](/positioning/persons/h/hanslick/) · music critic, aesthetician<span class="kw">musical formalism, On the Musically Beautiful, "tonally moving forms", absolute music, the Wagner feud, the War of the Romantics</span>
