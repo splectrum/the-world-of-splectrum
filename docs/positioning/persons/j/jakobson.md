@@ -29,12 +29,6 @@ Jakobson was among the most wide-ranging linguists of the century — a founder 
 
 ---
 
-## Where Jakobson stops
-
-Jakobson's gift was for structure — for finding the small set of contrasts and axes underlying an apparently endless variety of speech, verse, and sign. His model of the functions is among the most durable tools in the study of language precisely because it is a grid: clean, general, and applicable anywhere.
-
----
-
 ## Key works
 
 - "Linguistics and Poetics" (1960) — the six functions and the poetic function

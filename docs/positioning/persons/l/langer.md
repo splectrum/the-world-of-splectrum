@@ -43,14 +43,6 @@ For decades after her death Langer was undercited in professional philosophy —
 
 ---
 
-## Where Langer stops
-
-Langer's theory is built on a boundary it cannot itself cross. The art symbol, she holds, presents what discursive language cannot say; its import is non-discursive by definition. This gives her account its reach — it secures a region of meaning that propositional analysis misses — but it also fixes the point at which the analysis must stop. The philosopher can show *that* a work articulates a form of feeling, and can describe the virtual object in which it does so, but cannot translate that import into discourse, because to do so would be to deny the very distinction the theory rests on. The account arrives at the threshold of the non-discursive and, by its own logic, can only point across it.
-
-And it is a theory of feeling, not of the other things art carries. By making the import of every art symbol a form of *feeling*, Langer sets to one side the ideas art advances, the world it refers to, the historical and social conditions it answers — the discursive and propositional dimensions of art that other traditions place at the centre. The reach toward the inner life was bought at the cost of the outer one. Her final attempt to underwrite the whole structure with a biology of feeling — to show how the symbolic mind grows out of organic process — was the natural completion of the project, and it was left unfinished at her death.
-
----
-
 ## Key works
 
 - *An Introduction to Symbolic Logic* (1937) — an early English textbook of modern symbolic logic

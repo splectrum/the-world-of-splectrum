@@ -59,12 +59,6 @@ The political critique: can infinite, non-reciprocal responsibility generate a p
 
 ---
 
-## Where Levinas stops
-
-Levinas established that the ethical encounter precedes and exceeds ontology, and that the quality of address — the Saying — is prior to propositional content. The political critique asks whether infinite, non-reciprocal responsibility can generate a political order; Levinas acknowledges the necessity of institutions and politics and holds them to the ethical demand. And art remains under suspicion: "Reality and Its Shadow" treats it as irresponsible, caught in the image, evading the face's demand.
-
----
-
 ## Key works
 
 - *The Theory of Intuition in Husserl's Phenomenology* (1930) — doctoral thesis, first major French study of Husserl

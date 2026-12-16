@@ -19,6 +19,8 @@ He studied theology and philosophy at the University of Copenhagen, where he enc
 
 He published prolifically in the 1840s — the pseudonymous works (*Either/Or*, *Fear and Trembling*, *The Concept of Anxiety*, *Concluding Unscientific Postscript*) alongside signed devotional and ethical works (*Edifying Discourses*, *Works of Love*). In 1854–55 he launched a public attack on the Danish state church, arguing that institutional Christianity had betrayed the Christianity of the New Testament. He collapsed on the street in October 1855 and died six weeks later, at forty-two.
 
+The existentialist tradition ([Heidegger](/positioning/persons/h/heidegger/), [Sartre](/positioning/persons/s/sartre/), Camus) took the analysis of anxiety and decision and dropped the religious stage; the theological tradition (Barth, Tillich) took the religious stage and dropped the anti-institutional radicalism.
+
 ---
 
 ## The three stages of existence
@@ -50,14 +52,6 @@ In *Concluding Unscientific Postscript* (1846) the thesis behind it is put in th
 Anxiety (*Angest*) is not fear of a specific threat but the dizziness of freedom — the awareness that I can, that my existence is not determined, that I must choose. "Anxiety is the dizziness of freedom." It arises from the self's relation to its own possibility and is the precondition for both sin and authentic selfhood.
 
 Despair (*Fortvivlelse*) is a misrelation within the self — the self's failure to be itself. The self is "a relation that relates itself to itself" and can fail in two directions: by not willing to be itself (despair of weakness — running from one's own selfhood) or by defiantly willing to be itself on its own terms (despair of defiance — the self that refuses to accept its dependence on the power that established it). Both are forms of the "sickness unto death" — not physical death but the spiritual death of a self that cannot rest in itself.
-
----
-
-## Where Kierkegaard stops
-
-The three-stage framework places the aesthetic at the bottom — the life of sensation and imagination as immature, to be overcome by commitment (the ethical) and faith (the religious). This is the strongest philosophical argument for the subordination of the aesthetic: not [Plato](/positioning/persons/p/plato/)'s argument that art is thrice removed from truth, but the existential argument that a life organised around aesthetic experience is a life that avoids the seriousness of commitment. The aesthetic is coherent, seductive, and insufficient — it fails on its own terms, through despair, not through an external critique.
-
-Kierkegaard's religious stage — the absolute relation to the absolute, the single individual before God — is the culmination of his thought and its most difficult boundary. The leap of faith is non-rational, non-universalisable, non-communicable except indirectly. Whether this makes the religious stage the highest achievement of human existence or a retreat from the shared, communicable world is the question that divides Kierkegaard's inheritors. The existentialist tradition ([Heidegger](/positioning/persons/h/heidegger/), [Sartre](/positioning/persons/s/sartre/), Camus) took the analysis of anxiety and decision and dropped the religious stage; the theological tradition (Barth, Tillich) took the religious stage and dropped the anti-institutional radicalism. Neither inherits the whole.
 
 ---
 

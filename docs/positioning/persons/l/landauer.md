@@ -33,21 +33,17 @@ Landauer showed that this logical irreversibility has a thermodynamic consequenc
 
 The converse is also significant: logically reversible operations (operations that do not erase information) need not dissipate energy in principle. [Charles Bennett](/positioning/persons/b/bennett/) extended this in 1973, showing that any computation can be performed using only logically reversible operations (reversible computing), and that the fundamental thermodynamic cost of computation is therefore not in the computation itself but in the erasure — the act of clearing the tape, resetting the register, discarding intermediate results.
 
+In quantum information theory, information is carried by quantum states whose properties (superposition, entanglement, no-cloning) have no classical analogue. Whether Landauer's classical analysis extends straightforwardly to quantum information processing, or whether the quantum case requires fundamentally different principles, has been explored by Bennett, [David Deutsch](/positioning/persons/d/deutsch/), and others, with results that are partly confirmatory and partly revisionary. The thermodynamics of quantum computation is an active field that builds on Landauer.
+
 ---
 
-## Maxwell's demon resolved
+## Maxwell's demon
 
 [Maxwell](/positioning/persons/m/maxwell/)'s demon (1867) appeared to violate the second law of thermodynamics: a being that could observe individual molecules and sort them by speed could reduce entropy without doing work. [Leo Szilard](https://en.wikipedia.org/wiki/Leo_Szilard) (1929) reformulated the problem in information-theoretic terms: the demon acquires information about each molecule, and this acquisition must have a thermodynamic cost. Landauer's principle completed the resolution: the critical step is not the acquisition of information but its erasure. The demon must eventually erase its memory (its storage is finite), and the erasure — by Landauer's principle — dissipates at least as much entropy as the demon's sorting saves. The second law is preserved.
 
 The resolution was not immediately accepted — the thermodynamics-of-information programme was regarded as speculative by some physicists through the 1980s and 1990s. Experimental confirmation of Landauer's principle came in 2012, when [Antoine Bérut](https://en.wikipedia.org/wiki/Antoine_B%C3%A9rut) and colleagues measured the heat dissipated when a single bit of information was erased in a colloidal system, finding agreement with the Landauer bound. The experiment confirmed that the connection between information and thermodynamics is not merely formal but physical.
 
----
-
-## Where Landauer stops
-
-The Landauer bound is a lower limit, and current computing technology operates many orders of magnitude above it. Whether the bound will ever be practically relevant — whether future technologies will approach the thermodynamic minimum — depends on engineering developments that Landauer's physics cannot predict. Some researchers in reversible computing and quantum computing work toward the bound; others regard it as a theoretical limit with no practical consequence. The significance of the principle is conceptual (it establishes that erasing information has an irreducible physical cost) rather than immediately technological.
-
-Landauer's methodological stance — "information is physical," the insistence on material substrates — is productive but leaves open the question of what counts as a physical substrate. In quantum information theory, information is carried by quantum states whose properties (superposition, entanglement, no-cloning) have no classical analogue. Whether Landauer's classical analysis extends straightforwardly to quantum information processing, or whether the quantum case requires fundamentally different principles, has been explored by Bennett, [David Deutsch](/positioning/persons/d/deutsch/), and others, with results that are partly confirmatory and partly revisionary. The thermodynamics of quantum computation is an active field that builds on Landauer but extends beyond him.
+Experimental confirmation of the bound and the claim that the bound exorcises the demon are different claims, and the second is contested. John Earman and John Norton argued in "Exorcist XIV: The Wrath of Maxwell's Demon" (in two parts, 1998 and 1999) that Landauer's principle is neither necessary nor sufficient for the exorcism. Their charge is circularity in the standard derivations: the erasure cost is derived by assuming the second law holds, and the cost is then invoked to explain why the second law holds. Bennett replied in 2003, conceding a substantial part of the logical point while denying the conclusion.
 
 ---
 

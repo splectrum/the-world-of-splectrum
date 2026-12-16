@@ -23,7 +23,7 @@ Langton organised the first Artificial Life workshop at Los Alamos in September 
 
 The framing was distinctive. Where biology studies life-as-we-know-it — carbon-based, DNA-encoded, evolved on Earth — artificial life studies life-as-it-could-be: the broader class of possible systems that exhibit self-reproduction, adaptation, evolution, and autonomous behaviour. The claim is not that digital organisms are alive (though some in the field make that claim) but that the principles governing living systems are substrate-independent and can be studied through synthesis.
 
-The workshops continued through the early 1990s and attracted researchers across disciplines: [Tom Ray](https://en.wikipedia.org/wiki/Thomas_S._Ray) (Tierra — self-replicating programs evolving in a digital ecosystem), [Karl Sims](https://en.wikipedia.org/wiki/Karl_Sims) (evolved virtual creatures with morphology and behaviour co-evolving), [Kristian Lindgren](https://en.wikipedia.org/wiki/Kristian_Lindgren) (evolutionary game theory in spatial settings), and many others. The workshops established artificial life as a recognised field with its own conferences, journals (*Artificial Life*, MIT Press, from 1993), and research community.
+The workshops continued through the early 1990s and attracted researchers across disciplines: [Tom Ray](https://en.wikipedia.org/wiki/Thomas_S._Ray) (Tierra — self-replicating programs evolving in a digital ecosystem), [Karl Sims](https://en.wikipedia.org/wiki/Karl_Sims) (evolved virtual creatures with morphology and behaviour co-evolving), [Kristian Lindgren](https://en.wikipedia.org/wiki/Kristian_Lindgren) (evolutionary game theory in spatial settings), and many others. The workshops established artificial life as a recognised field with its own conferences, journals (*Artificial Life*, MIT Press, from 1993), and research community. The field he founded was built out by others — Ray, Sims, [Bedau](/positioning/persons/b/bedau/), and the broader artificial life community.
 
 ## The edge of chaos
 
@@ -38,10 +38,6 @@ The edge-of-chaos concept has been influential and contested. The influence: it 
 ## Langton's loops
 
 An early technical contribution. Langton's self-reproducing loops (1984) demonstrated that self-reproduction in cellular automata does not require the full complexity of [von Neumann](/positioning/persons/v/von-neumann/)'s self-reproducing automaton. A simple loop-shaped structure, governed by a small set of transition rules, can produce copies of itself on a two-dimensional grid. The loops showed that self-reproduction is achievable with minimal machinery — a demonstration that the threshold for lifelike behaviour is lower than von Neumann's construction suggested.
-
-## Where Langton stops
-
-Langton's contribution is foundational and institutional rather than sustained through a body of published work. He created the field, organised the workshops, proposed the edge-of-chaos framework, and demonstrated key technical results (the loops, the lambda parameter for classifying cellular automaton rules). He did not produce a major monograph or develop the framework into a mature theory. The field he founded was built out by others — Ray, Sims, [Bedau](/positioning/persons/b/bedau/), and the broader artificial life community. Langton's role is closer to a field-founder than to a programme-builder.
 
 ---
 

@@ -37,7 +37,7 @@ Whether *Mutual Aid* is science informed by politics or politics dressed as scie
 
 ## Anarchist communism
 
-Kropotkin's political programme was a distinctive synthesis: anarchism without the individualism, communism without the state. *The Conquest of Bread* (1892) set out the vision — voluntary federation, decentralised production, the abolition of wage labour, distribution according to need. He distinguished his position from Marxism by its anti-statism (the revolutionary seizure of state power would reproduce domination under a new name) and from individualist anarchism by its communist economics (production held in common, not by isolated producers). [Proudhon](/positioning/persons/p/proudhon/), whom he credited with first giving the name anarchy to a society without government, he criticised for keeping private property and payment by labour cheques.
+Kropotkin's political programme was a distinctive synthesis: anarchism without the individualism, communism without the state. *The Conquest of Bread* (1892) set out the vision — voluntary federation, decentralised production, the abolition of wage labour, distribution according to need. He distinguished his position from Marxism by its anti-statism (the revolutionary seizure of state power would reproduce domination under a new name) and from individualist anarchism by its communist economics (production held in common, not by isolated producers). [Proudhon](/positioning/persons/p/proudhon/), whom he credited with first giving the name anarchy to a society without government, he criticised for keeping private property and payment by labour cheques. How existing states and economies dissolve into voluntary federation without a period of coercion was the standing challenge from Marxists.
 
 *Fields, Factories and Workshops* (1899) developed the economic dimension: integration of agriculture and industry, decentralised production, regional self-sufficiency. The book influenced the garden city movement through [Ebenezer Howard](https://en.wikipedia.org/wiki/Ebenezer_Howard) and the regional planning tradition through [Patrick Geddes](https://en.wikipedia.org/wiki/Patrick_Geddes).
 
@@ -48,10 +48,6 @@ In 1914 Kropotkin supported the Allied cause, viewing German militarism as the g
 ## *Ethics* (unfinished, 1922)
 
 The project of his final years: a naturalistic ethics grounded in mutual aid, with sociability as the biological root of moral feeling. Published posthumously and incomplete. The work attempted to carry the argument of *Mutual Aid* — that cooperation is natural — into an account of how moral systems arise from the social instincts observable across species.
-
-## Where Kropotkin stops
-
-Kropotkin's anarchist communism described the form of a free society but left the transition underspecified — how existing states and economies dissolve into voluntary federation without a period of coercion was the standing challenge from Marxists, and Kropotkin's responses stayed at the level of principle rather than mechanism. And the vocabulary of "savages" and "barbarians," inherited from his century, sits uneasily against the egalitarian commitments of his own programme.
 
 ---
 

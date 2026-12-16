@@ -47,12 +47,6 @@ Kelly built a psychology around a single image: the person as an anticipator, re
 
 ---
 
-## Where Kelly stops
-
-Kelly's system is largely articulate and predictive by design, and the standard critique presses there: that the theory is over-rationalist, light on emotion, the body, and the unconscious.
-
----
-
 ## Key works
 
 - [*The Psychology of Personal Constructs*](https://en.wikipedia.org/wiki/George_Kelly_(psychologist)) (1955, two volumes) — constructive alternativism, the Fundamental Postulate and eleven corollaries, the Repertory Grid, fixed-role therapy

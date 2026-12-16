@@ -59,10 +59,6 @@ From *Investigations* (2000) onward, Kauffman's work takes a philosophical turn.
 
 Kauffman's central framing — that self-organisation does much of the work conventionally attributed to natural selection — has not been absorbed by mainstream evolutionary biology in the wholesale way the framing suggests. The claim is not that natural selection is unimportant but that order arises spontaneously from the dynamics of complex networks, and that selection works on material that is already substantially organised. The mainstream response has ranged from cautious interest to sharp criticism; the position remains open rather than settled.
 
-## Where Kauffman stops
-
-Kauffman's programme describes the conditions under which order arises spontaneously — Boolean networks at criticality, autocatalytic sets reaching closure, fitness landscapes with tunable ruggedness. The models are structural: they show that order can emerge without selection, that collectively autocatalytic sets can reproduce without a self-replicator, that landscape topology governs the difficulty of adaptation.
-
 ---
 
 ## Key works

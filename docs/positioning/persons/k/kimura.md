@@ -53,12 +53,6 @@ The debate was partly resolved, partly dissolved. The neutral theory is now acce
 
 ---
 
-## Where Kimura stops
-
-Kimura's programme addresses molecular variation — substitution rates, polymorphism levels, fixation probabilities. It provides the null model for molecular evolution and a mathematical framework of exceptional elegance. What it does not address is the adaptive evolution of organisms — the features, forms, and behaviours that natural selection shapes. Kimura never claimed otherwise; the neutral theory was explicitly about the molecular level. The boundary of the programme is the boundary between molecular bookkeeping and phenotypic adaptation — between the variation that selection is indifferent to and the variation it acts on.
-
----
-
 ## Key works
 
 - Kimura, M., "Evolutionary rate at the molecular level," *Nature* 217 (1968) — the founding paper of neutral theory

@@ -45,8 +45,6 @@ Kitcher's model sits within a broader field of social epistemology — [Alvin Go
 
 ## Where Kitcher stops
 
-The critique of sociobiology was powerful on methodological grounds but did not settle the substantive question of whether evolutionary approaches to human behaviour are productive. The subsequent development of evolutionary psychology — with more rigorous testing standards, cross-cultural data, and experimental methods — has addressed some of Kitcher's objections while leaving others open. Whether the field has matured into a legitimate science or merely refined its just-so stories is debated.
-
 The naturalistic ethics programme (*The Ethical Project*, 2011) argues that ethical concepts emerged through a historical process of social problem-solving and that ethical progress is real but contingent. If ethics is a product of social negotiation, what grounds the claim that some outcomes are genuinely better than others? Kitcher's answer — that ethical progress consists in expanding the capacity for sympathetic responsiveness — has been challenged as importing a substantive moral commitment (sympathy matters) into a framework that claims to be merely naturalistic.
 
 ---

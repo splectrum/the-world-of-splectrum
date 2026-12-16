@@ -51,7 +51,7 @@ The central claim: organisms do not passively adapt to pre-existing environments
 
 This is a direct challenge to the standard picture in which the environment is given and the organism adapts to it. Lewontin argued that the standard picture smuggles in a pre-Darwinian metaphysics — the environment as a fixed stage on which organisms perform — that [Darwin](/positioning/persons/d/darwin/)'s own thinking should have made untenable.
 
-The position anticipated niche construction theory (Odling-Smee, Laland, Feldman, 2003) by nearly two decades. Lewontin's framing was philosophical and dialectical; niche construction theory gave it a formal and empirical programme.
+The position anticipated niche construction theory (Odling-Smee, Laland, Feldman, 2003) by nearly two decades. Lewontin's framing was philosophical and dialectical; niche construction theory gave it a formal and empirical programme; developmental systems theory supplied more.
 
 ---
 
@@ -68,12 +68,6 @@ Lewontin was among the most prominent scientist-critics of biological determinis
 Wilson and other sociobiologists rejected the determinism characterisation, framing the programme as a research project on the evolutionary origins of behaviour rather than a political claim about its inevitability. Whether the critique's framing was fair has been debated since.
 
 Lewontin's position was not that biology is irrelevant to human behaviour but that the reductionist move — from genes to traits to social arrangements — systematically obscures the role of environment, development, and social organisation. His Marxism was explicit: he understood science as situated within social relations, and the claim that human behaviour is genetically determined as serving particular political interests.
-
----
-
-## Where Lewontin stops
-
-Lewontin's programme is critical and dialectical. It identifies what reductionist accounts leave out — what adaptationism overlooks, what gene-centrism abstracts away, what the standard environment-as-given picture conceals — and names the alternative structure: the organism-environment dialectic, the mutual constitution of organism and world. The formal and empirical apparatus for that alternative sits outside Lewontin's own work. Niche construction theory later supplied some of it; developmental systems theory supplied more. Lewontin's territory is the diagnostic move and the philosophical framing, not the constructive programme that follows.
 
 ---
 

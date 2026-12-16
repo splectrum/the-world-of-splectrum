@@ -43,10 +43,6 @@ The 1963 paper was published in a meteorology journal and went largely unnoticed
 
 [James Gleick](https://en.wikipedia.org/wiki/James_Gleick)'s *Chaos: Making a New Science* (1987) brought the subject to a wide audience and made Lorenz a public figure. The popularisation was effective but contributed to the confusion between chaos theory and [complex adaptive systems](/positioning/subjects/c/complex-adaptive-systems/) — a conflation that persists in popular treatments. The technical distinction is clear: chaos describes deterministic systems with sensitive dependence; CAS describes adaptive populations whose agents change their strategies. The overlap is in non-linearity; the difference is in adaptation.
 
-## Where Lorenz stops
-
-Lorenz's discovery is about deterministic systems — systems whose rules are fixed and whose behaviour, though unpredictable, is fully determined by initial conditions.
-
 ---
 
 ## Key works
