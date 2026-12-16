@@ -39,7 +39,7 @@ Schiller's critique of specialisation remains one of the sharpest in the traditi
 
 ## Contested receptions
 
-**[Hegel](/positioning/persons/h/hegel/)** credited Schiller with surpassing Kant's limitations but diverged crucially: where Schiller held that freedom merely *appears* in beautiful objects, Hegel argued beauty is the *direct sensuous manifestation* of spiritual freedom — not simulation but actual presence.
+**[Hegel](/positioning/persons/h/hegel/)** credited Schiller with surpassing Kant's limitations but diverged crucially: where Schiller held that freedom merely *appears* in beautiful objects, for Hegel, in the *Stanford Encyclopedia*'s words, beauty is "the direct sensuous manifestation of freedom, not merely the appearance or imitation of freedom".
 
 **Marx** praised Schiller's diagnosis of fragmentation but criticised the idealism: Schiller frames the problem as metaphysical (sense versus form) rather than material (who owns what, who labours for whom). His dramatic heroes become "abstract declaimers of certain ideas" rather than concrete historical individuals.
 
@@ -53,9 +53,9 @@ Schiller's critique of specialisation remains one of the sharpest in the traditi
 
 ## Where Schiller stops
 
-Schiller's architecture depends on the Kantian split between sense and form. Hegel already pushed back here: if the split is misconceived, the reconciliation addresses a problem the framework itself constructs. The play drive mediates between two poles — and Schiller's [aesthetics](/positioning/subjects/a/aesthetics-in-philosophy/) stays mediational throughout: beauty mediates sense and form, the aesthetic state mediates the natural and the moral.
+Schiller's architecture depends on the Kantian split between sense and form. Hegel already pushed back here: if the split is misconceived, the reconciliation addresses a problem the framework itself constructs.
 
-"Beauty is freedom in appearance" leaves the relationship between semblance and truth permanently unstable. Schiller simultaneously claims aesthetic semblance is "independent from truth" and that "truth lives on in the illusion of art." Hegel argued that beauty is not the appearance of freedom but its direct sensuous manifestation — and that disagreement remains unresolved within the tradition.
+Schiller simultaneously claims aesthetic semblance is "independent from truth" and that "truth lives on in the illusion of art."
 
 ---
 

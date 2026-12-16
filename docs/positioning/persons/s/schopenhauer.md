@@ -67,9 +67,7 @@ The denial is not suicide — which Schopenhauer explicitly rejects as an affirm
 
 ## Where Schopenhauer stops
 
-The metaphysics of the will is monistic — one force, endlessly self-dividing. This gives the system its power (everything is connected; suffering has a structural explanation) and its limitation (difference, plurality, and novelty are hard to account for as anything other than the will's blind fragmentation). [Nietzsche](/positioning/persons/n/nietzsche/) drew the decisive line: Schopenhauer's pessimism still operates within a moral framework that judges life and finds it wanting. Nietzsche's will to power is not Schopenhauer's will — it is creative, affirmative, and does not seek release from itself.
-
-The aesthetic theory depends on the Platonic Ideas as a metaphysical layer between the will and its phenomena. Without that layer, the account of aesthetic contemplation as perception of the Ideas loses its object. Whether aesthetic experience can be understood as Schopenhauer describes it — will-less, disinterested, perceiving essential forms — without the specific metaphysical scaffolding is a question his successors have continued to work through.
+[Nietzsche](/positioning/persons/n/nietzsche/) drew the decisive line: Schopenhauer's pessimism still operates within a moral framework that judges life and finds it wanting. Nietzsche's will to power is not Schopenhauer's will — it is creative, affirmative, and does not seek release from itself.
 
 ---
 

@@ -77,14 +77,6 @@ The relation ran both ways. Renouvier acted as James's translator — the older 
 
 ---
 
-## Where Renouvier stops
-
-Renouvier defines freedom as the sustaining of a thought and stops there: the *Essais* give no account of what the sustaining consists in — no mechanism, no psychology of the holding. It was James, not Renouvier, who carried the definition into a working psychology of attention and effort; in Renouvier's own texts the operation that bears the whole system remains a primitive.
-
-The law of number tied the system to a mathematics that failed. Cantor's transfinite arithmetic gave completed infinities a consistent treatment, and the argument that an infinite number is a contradiction lost its footing in Renouvier's own lifetime. What survives the failure — whether the finitist motive can stand without the finitist proof — is a question his system never had to face and his successors did not resolve on his behalf.
-
----
-
 ## Key works
 
 - *Essais de critique générale* (1854–64) — four essays: logic, psychology, the principles of nature, the philosophy of history; the system

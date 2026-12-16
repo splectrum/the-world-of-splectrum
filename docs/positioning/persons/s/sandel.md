@@ -23,7 +23,9 @@ Born in Minneapolis in 1953, raised in a Jewish family. Educated at Brandeis Uni
 
 Sandel argues this self is an illusion. We do not first exist as choosing beings and then acquire our commitments; our commitments partly constitute who we are. A person's membership in a community, a family, a tradition, a faith — these are not chosen from a prior standpoint but are the standpoint from which choosing becomes possible. The self is "encumbered" — situated, constituted, embedded — and any political theory that requires an unencumbered self builds on a fiction.
 
-The consequence is not that Rawls's principles of justice are wrong but that their grounding is inadequate. Justice cannot be derived from the choices of abstract agents stripped of their situation. It requires engagement with the substantive conceptions of the good that communities actually hold.
+The consequence is not that Rawls's principles of justice are wrong but that their grounding is inadequate. Justice cannot be derived from the choices of abstract agents stripped of their situation. It requires engagement with the substantive conceptions of the good that communities actually hold. [MacIntyre](/positioning/persons/m/macintyre/) pushes further into tradition-based rationality.
+
+Rawls's *Political Liberalism* (1993) can be read as conceding part of the charge — dropping the comprehensive picture for a strictly political conception that asks only for an overlapping consensus among divergent doctrines — while liberals reply that the communitarian, pressed, either collapses into relativism (each community just to its own lights) or smuggles back the universal standards it denied. The communitarians, in turn, deny both.
 
 ---
 
@@ -40,14 +42,6 @@ Sandel's alternative to liberal neutrality is a revival of [civic republicanism]
 *What Money Can't Buy: The Moral Limits of Markets* (2012) argues that market logic has expanded beyond the economic sphere into domains where it does not belong — education, health, civic life, personal relations. The problem is not merely inequality (that the rich can buy more) but corruption: some goods change their nature when they are bought and sold. A purchased apology is not an apology. A for-profit prison changes the meaning of punishment. A market in citizenship degrades civic membership. The market is a tool, not a framework for all human relations, and its expansion into non-market domains erodes the shared meanings on which civic life depends.
 
 This extends Sandel's communitarian critique into economic territory: liberal neutrality about the good life makes it difficult to argue that any domain should be exempt from market logic, because such an argument requires a substantive claim about what the domain is *for* — exactly the kind of claim liberal neutrality tries to avoid.
-
----
-
-## Where Sandel stops
-
-The communitarian critique is diagnostic — it identifies what is wrong with the liberal self — but the positive alternative is less determinate. Sandel argues for engagement with the common good, but whose common good, and how competing visions are adjudicated within a pluralistic society, is where the framework faces its hardest question. [MacIntyre](/positioning/persons/m/macintyre/) pushes further into tradition-based rationality; Sandel's civic republicanism gestures toward shared deliberation without fully specifying its institutional form.
-
-The relationship between the encumbered self and pluralism is the underlying tension. If the self is constituted by its community's values, and communities hold different and sometimes incompatible values, the framework needs an account of how encumbered selves from different communities meet, negotiate, and share political space. Sandel's answer — civic virtue, deliberation about the common good — assumes a shared civic space that may itself be one of the things in question. Taylor's work on recognition and multiculturalism addresses the same problem.
 
 ---
 

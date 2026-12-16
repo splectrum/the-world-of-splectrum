@@ -35,11 +35,7 @@ Ohta's resolution: many mutations are not strictly neutral but nearly neutral �
 
 The framework was developed across a series of papers: "Slightly deleterious mutant substitutions in evolution" (*Nature*, 1973) was the foundational statement. Subsequent papers extended the theory to include slightly advantageous mutations, developed the mathematical treatment, and applied it to protein and DNA sequence data.
 
----
-
-## Where Ohta stops
-
-The nearly neutral theory extended the neutral framework but retained its fundamental orientation: molecular evolution is primarily a stochastic process, with the great majority of substitutions being neutral or nearly neutral. Genomic studies since the 2000s have revealed that positive selection at the molecular level is more common than either the strict neutral theory or the nearly neutral theory predicted, particularly in species with large effective population sizes and in regulatory regions of the genome. The nearly neutral theory provides the null model against which adaptive evolution is measured, but the fraction of the genome subject to adaptive evolution — and the relative contributions of drift and positive selection to molecular divergence — is an empirical question the theory frames rather than answers.
+The nearly neutral theory extended the neutral framework but retained its fundamental orientation: molecular evolution is primarily a stochastic process, with the great majority of substitutions being neutral or nearly neutral. Genomic studies since the 2000s have revealed that positive selection at the molecular level is more common than either the strict neutral theory or the nearly neutral theory predicted, particularly in species with large effective population sizes and in regulatory regions of the genome. The nearly neutral theory provides the null model against which adaptive evolution is measured.
 
 ---
 

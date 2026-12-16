@@ -33,7 +33,7 @@ Whitehead (pilot, 2026-11-25), Heidegger, Wittgenstein, Rorty (2026-11-27/28), S
 |---|---|---|---|---|
 | 5 | [John Dewey (1859–1952)](/positioning/persons/d/dewey/) | 6 | 2026-10-19 |  |
 | 6 | [Bertrand Russell (1872–1970)](/positioning/persons/r/russell/) | 6 | 2026-10-27 | line 22 "inherited"; line 38 "rejected this entirely" and Rorty "took the rejection further": Rorty's own *Mirror* p. 8 sentence is the candidate (Rorty round); silent on James: the truth controversy, *The Analysis of Mind* (James round); silent on *The Philosophy of Bergson* (1912) (Bergson round); does not name Quine (gaps run) |
-| 7 | [Hilary Putnam (1926–2016)](/positioning/persons/p/putnam/) | 5 | 2026-10-19 | "the commonsense realism of James" leans on James with no anchor on his page (James round) |
+| 7 | [Hilary Putnam (1926–2016)](/positioning/persons/p/putnam/) | 5 | 2026-10-19 | "the commonsense realism of James" leans on James with no anchor on his page (James round); conceptual relativity kept to the end, internal realism "an error", the unrecoverable past: in the posts, not on the page; "super-spartans" missing; who turned the model-theoretic argument back; closer's last paragraph has no presser (a post leans on it); two editorial notes in page voice (closers 7) |
 | 8 | [Ferdinand de Saussure (1857–1913)](/positioning/persons/s/saussure/) | 5 | 2026-05-15 |  |
 | 9 | [Aristotle (384–322 BCE)](/positioning/persons/a/aristotle/) | 4 | 2026-10-27 | site review B: unnecessary detail (first targets); site review A10: report only what he held; the page-voice argument for the subordination thesis goes; no entry on the logic or the politics; who presses the exclusions (women, slaves) (closers 1) |
 | 10 | [Ludwig Boltzmann (1844–1906)](/positioning/persons/b/boltzmann/) | 4 | 2026-05-26 |  |
@@ -54,7 +54,7 @@ Whitehead (pilot, 2026-11-25), Heidegger, Wittgenstein, Rorty (2026-11-27/28), S
 | 25 | [James Clerk Maxwell (1831–1879)](/positioning/persons/m/maxwell/) | 3 | 2026-05-27 | site review B: contradiction to resolve: against the thermodynamics subject (with Landauer, Bennett); entry credits Szilard and Landauer jointly with erasure, our pages give measurement to Szilard and the demon to Bennett; the speed of light relative to the aether; Planck 1900 and the ultraviolet catastrophe, check the history (closers 6) |
 | 26 | [Thomas Nagel (1937–)](/positioning/persons/n/nagel/) | 3 | 2026-11-27 | Rorty readings without a source (Rorty round); site review B: index keywords; no reception left beyond unnamed critics of *Mind and Cosmos* (closers 6) |
 | 27 | [Isaac Newton (1642–1727)](/positioning/persons/n/newton/) | 3 | 2026-10-27 | site review B: unnecessary detail (first targets) |
-| 28 | [Jean Piaget (1896–1980)](/positioning/persons/p/piaget/) | 3 | 2026-07-03 |  |
+| 28 | [Jean Piaget (1896–1980)](/positioning/persons/p/piaget/) | 3 | 2026-07-03 | affect as energetics and the epistemic subject unsourced; "kept a foot in realism" (constructivism) not on his page (closers 7) |
 | 29 | [Claude Shannon (1916–2001)](/positioning/persons/s/shannon/) | 3 | 2026-05-28 | site review B: unnecessary detail (first targets); semantic information (Bar-Hillel and Carnap) as reception, unchecked (closer pilot) |
 | 30 | [Michael Tomasello (1950–)](/positioning/persons/t/tomasello/) | 3 | 2026-07-03 | site review B: unnecessary detail (first targets) |
 | 31 | [Lev Vygotsky (1896–1934)](/positioning/persons/v/vygotsky/) | 3 | 2026-06-28 | site review B: unnecessary detail (first targets) |
@@ -82,9 +82,9 @@ Whitehead (pilot, 2026-11-25), Heidegger, Wittgenstein, Rorty (2026-11-27/28), S
 | 53 | [Humberto Maturana (1928–2021)](/positioning/persons/m/maturana/) | 2 | 2026-05-15 |  |
 | 54 | [Friedrich Nietzsche (1844–1900)](/positioning/persons/n/nietzsche/) | 2 | 2026-10-18 | line 76 "the end of philosophy as mirror of nature" (Rorty rejected the label, *Mirror* p. 394) (Rorty round); site review B: lead to be selected by SPLectrum's use; check at source whether the "inverted Platonism" notebook line (1870–71) reads "the purer, the more beautiful, the better it is": "purer" is missing here, on Plato l.28 and the counter-current l.50 (link sweep review, from memory); who presses the self-undermining charge (Habermas? unchecked); rebuttal of the Nazi reading cut, unsourced (closers 6) |
 | 55 | [Karl Popper (1902–1994)](/positioning/persons/p/popper/) | 2 | 2026-09-29 | silent on Bergson's coinage of open and closed (Popper's own Note to the Introduction credits him) (Bergson round) |
-| 56 | [Ilya Prigogine (1917–2003)](/positioning/persons/p/prigogine/) | 2 | 2026-09-14 | "Stengers brought philosophical depth and historical awareness" is page voice; Key works lack *Entre le temps et l'éternité* (1988) and *The End of Certainty* "in collaboration with Stengers" (Stengers round); silent on *Creative Evolution* ("I still remember the spell", Nobel autobiography) (Bergson round); site review B: unnecessary detail (first targets) |
-| 57 | [Willard Van Orman Quine (1908–2000)](/positioning/persons/q/quine/) | 2 | 2026-10-19 | Rorty readings without a source (Rorty round) |
-| 58 | [John Rawls (1921–2002)](/positioning/persons/r/rawls/) | 2 | 2026-10-19 |  |
+| 56 | [Ilya Prigogine (1917–2003)](/positioning/persons/p/prigogine/) | 2 | 2026-09-14 | "Stengers brought philosophical depth and historical awareness" is page voice; Key works lack *Entre le temps et l'éternité* (1988) and *The End of Certainty* "in collaboration with Stengers" (Stengers round); silent on *Creative Evolution* ("I still remember the spell", Nobel autobiography) (Bergson round); site review B: unnecessary detail (first targets); kauffman.md does not mention him (closers 7) |
+| 57 | [Willard Van Orman Quine (1908–2000)](/positioning/persons/q/quine/) | 2 | 2026-10-19 | Rorty readings without a source (Rorty round); "scientistic" and "would not have followed" are the page's words; his reply to Rorty (closers 7) |
+| 58 | [John Rawls (1921–2002)](/positioning/persons/r/rawls/) | 2 | 2026-10-19 | critics of the political conception unnamed (Sandel 1994? unchecked) (closers 7) |
 | 59 | [Charles Renouvier (1815–1903)](/positioning/persons/r/renouvier/) | 2 | 2026-07-27 | "the second of the *Essais*" (James finished "the first part of Renouvier's second 'Essais'", diary, 30 April 1870) (James round); site review B: lead to be selected by SPLectrum's use |
 | 60 | [Gilbert Ryle (1900–1976)](/positioning/persons/r/ryle/) | 2 | 2026-07-03 |  |
 | 61 | [Erwin Schrödinger (1887–1961)](/positioning/persons/s/schrodinger/) | 2 | 2026-10-27 | "anticipated" l.44 (gaps run) |
@@ -143,11 +143,11 @@ Whitehead (pilot, 2026-11-25), Heidegger, Wittgenstein, Rorty (2026-11-27/28), S
 | 114 | [Mark W. Moffett (1958–)](/positioning/persons/m/moffett/) | 1 | 2026-09-11 | site review B: SPLectrum wording residue; the supercolony dispute (Gordon and others, in the post of 10-20) missing (closers 6) |
 | 115 | [Conwy Lloyd Morgan (1852–1936)](/positioning/persons/m/morgan-cl/) | 1 | 2026-09-30 |  |
 | 116 | [Nishida Kitarō (1870–1945)](/positioning/persons/n/nishida/) | 1 | 2026-10-19 |  |
-| 117 | [Roger Penrose (1931–)](/positioning/persons/p/penrose/) | 1 | 2026-05-26 | site review B: lead to be selected by SPLectrum's use; site review B: filed under r/ in the index |
-| 118 | [Max Planck (1858–1947)](/positioning/persons/p/planck/) | 1 | 2026-05-27 |  |
+| 117 | [Roger Penrose (1931–)](/positioning/persons/p/penrose/) | 1 | 2026-05-26 | site review B: lead to be selected by SPLectrum's use; site review B: filed under r/ in the index; Weyl curvature hypothesis named on loschmidt, missing here (closers 7) |
+| 118 | [Max Planck (1858–1947)](/positioning/persons/p/planck/) | 1 | 2026-05-27 | realism against Copenhagen unsourced (closers 7) |
 | 119 | [Hans Reichenbach (1891–1953)](/positioning/persons/r/reichenbach/) | 1 | 2026-05-26 | site review B: lead to be selected by SPLectrum's use |
-| 120 | [Paul Ricoeur (1913–2005)](/positioning/persons/r/ricoeur/) | 1 | 2026-06-13 |  |
-| 121 | [Michael Sandel (1953–)](/positioning/persons/s/sandel/) | 1 | 2026-06-13 |  |
+| 120 | [Paul Ricoeur (1913–2005)](/positioning/persons/r/ricoeur/) | 1 | 2026-06-13 | "attestation" glossed doubtfully; the dispute is missing on levinas.md (closers 7) |
+| 121 | [Michael Sandel (1953–)](/positioning/persons/s/sandel/) | 1 | 2026-06-13 | "liberals" unnamed (Gutmann 1985? Kymlicka? unchecked) (closers 7) |
 | 122 | [Thomas A. Sebeok (1920–2001)](/positioning/persons/s/sebeok/) | 1 | 2026-06-24 |  |
 | 123 | [B.F. Skinner (1904–1990)](/positioning/persons/s/skinner/) | 1 | 2026-06-28 | site review B: unnecessary detail (first targets) |
 | 124 | [Herbert Spencer (1820–1903)](/positioning/persons/s/spencer/) | 1 | 2026-09-28 |  |
@@ -279,28 +279,28 @@ Linked only from other person or subject pages. Last in the cycle, or raised und
 | [Richard R. Nelson (1930–2025)](/positioning/persons/n/nelson/) | 2026-09-29 |  |
 | [Martha Nussbaum (1947–)](/positioning/persons/n/nussbaum/) | 2026-06-13 | critics of the list's universality unnamed (closers 6) |
 | [Michael Oakeshott (1901–1990)](/positioning/persons/o/oakeshott/) | 2026-05-27 | could note Rorty's uptake of "conversation of mankind" (*Mirror* p. 264) (Rorty round); site review A9: unlinked; hook: the conversation of mankind, to be linked from the subject or ring that uses it; critics from left and right unnamed; Polanyi's "gradient" not on his page (closers 6) |
-| [Tomoko Ohta (1933–)](/positioning/persons/o/ohta/) | 2026-05-28 |  |
+| [Tomoko Ohta (1933–)](/positioning/persons/o/ohta/) | 2026-05-28 | genomic-studies claim unsourced; kimura.md has another null model (closers 7) |
 | [Elinor Ostrom (1933–2012)](/positioning/persons/o/ostrom/) | 2026-05-28 | site review B: lead to be selected by SPLectrum's use (successes only); site review B: index label "political economist" |
 | [Wolfgang Pauli (1900–1958)](/positioning/persons/p/pauli/) | 2026-06-28 | site review A9: unlinked; hook: also Jung–Pauli, to be linked from the subject or ring that uses it |
 | [Ivan Pavlov (1849–1936)](/positioning/persons/p/pavlov/) | 2026-06-28 |  |
-| [Karl Pearson (1857–1936)](/positioning/persons/p/pearson/) | 2026-05-28 |  |
-| [Steven Pinker (1954–)](/positioning/persons/p/pinker/) | 2026-05-28 | does not carry his objection to group selection (Boyd's page has it) (closers 1) |
+| [Karl Pearson (1857–1936)](/positioning/persons/p/pearson/) | 2026-05-28 | what Fisher "argued" (inefficiency, "stubbornness") unsourced (closers 7) |
+| [Steven Pinker (1954–)](/positioning/persons/p/pinker/) | 2026-05-28 | does not carry his objection to group selection (Boyd's page has it) (closers 1); straw-man critics and the historians of the Enlightenment unnamed; group selection (2012), Pinker and Bloom (1990) and his replies (Fodor 2005?) missing; "for the debates the site engages" is our phrase on a neutral page (closers 7) |
 | [Plato (c. 428–348 BCE)](/positioning/persons/p/plato/) | 2026-10-19 |  |
 | [Michael Polanyi (1891–1976)](/positioning/persons/p/polanyi/) | 2026-05-28 | links Merleau-Ponty only from See also (Merleau-Ponty round) |
-| [George Price (1922–1975)](/positioning/persons/p/price/) | 2026-05-28 |  |
-| [Pierre-Joseph Proudhon (1809–1865)](/positioning/persons/p/proudhon/) | 2026-05-15 |  |
-| [Jacques Rancière (b. 1940)](/positioning/persons/r/ranciere/) | 2026-06-11 |  |
+| [George Price (1922–1975)](/positioning/persons/p/price/) | 2026-05-28 | day of birth to confirm (16 October by Wikipedia, 6 October by Wikidata; Harman 2010); Manhattan Project at Chicago by his own CV, page has Argonne; tautology critic unnamed (van Veelen? unchecked); Hamilton's quotation unchecked (closers 7) |
+| [Pierre-Joseph Proudhon (1809–1865)](/positioning/persons/p/proudhon/) | 2026-05-15 | "a gap Marx attacked directly" unsourced; Kropotkin's criticism (kropotkin l.40) missing; industrial scale against *Idée générale* (1851)? (closers 7) |
+| [Jacques Rancière (b. 1940)](/positioning/persons/r/ranciere/) | 2026-06-11 | Hallward without first name or work; Žižek's critique in page voice (closers 7) |
 | [Jun Rao](/positioning/persons/r/rao/) | 2026-06-26 |  |
-| [Thomas Reid (1710–1796)](/positioning/persons/r/reid/) | 2026-05-27 |  |
+| [Thomas Reid (1710–1796)](/positioning/persons/r/reid/) | 2026-05-27 | presser of the conservatism charge unnamed (Priestley 1774? Kant's *Prolegomena*? unchecked); "Reid would respond" is conjecture (closers 7) |
 | [Peter Richerson (1943–)](/positioning/persons/r/richerson/) | 2026-05-28 |  |
-| [Śaṅkara (c. 700–750 CE)](/positioning/persons/s/sankara/) | 2026-10-19 |  |
+| [Śaṅkara (c. 700–750 CE)](/positioning/persons/s/sankara/) | 2026-10-19 | opponents on māyā unnamed (Rāmānuja?); Maṇḍana Miśra as "post-Śaṅkara" doubtful; nihilism charge without place (closers 7) |
 | [Robert Sapolsky (1957–)](/positioning/persons/s/sapolsky/) | 2026-05-15 |  |
 | [Jean-Paul Sartre (1905–1980)](/positioning/persons/s/sartre/) | 2026-11-20 | omits Beauvoir from the founding of *Les Temps modernes*, and tells the break with Merleau-Ponty (its home is now Merleau-Ponty's page) (Merleau-Ponty round); site review B: lead to be selected by SPLectrum's use; l.14 the Aron conversation "in a Berlin café": probably Paris, check (gaps run) |
 | [Thomas Schelling (1921–2016)](/positioning/persons/s/schelling/) | 2026-05-25 |  |
-| [Friedrich Schiller (1759–1805)](/positioning/persons/s/schiller/) | 2026-06-11 |  |
+| [Friedrich Schiller (1759–1805)](/positioning/persons/s/schiller/) | 2026-06-11 | "independent from truth" and "truth lives on in the illusion of art": wording untraced (Letters XXVI and IX); Hegel's "if the split is misconceived" unsourced (closers 7) |
 | [August Schleicher (1821–1868)](/positioning/persons/s/schleicher/) | 2026-09-29 |  |
-| [Friedrich Schleiermacher (1768–1834)](/positioning/persons/s/schleiermacher/) | 2026-06-22 |  |
-| [Arthur Schopenhauer (1788–1860)](/positioning/persons/s/schopenhauer/) | 2026-10-24 | "profound" influence on Bergson unchecked (Bergson round) |
+| [Friedrich Schleiermacher (1768–1834)](/positioning/persons/s/schleiermacher/) | 2026-06-22 | critics of Gadamer's reading unnamed (Frank? Kimmerle? unchecked) (closers 7) |
+| [Arthur Schopenhauer (1788–1860)](/positioning/persons/s/schopenhauer/) | 2026-10-24 | "profound" influence on Bergson unchecked (Bergson round); Nietzsche's "standpoint of the spectator" (nietzsche l.58) missing (closers 7) |
 | [Joseph Schumpeter (1883–1950)](/positioning/persons/s/schumpeter/) | 2026-05-28 |  |
 | [John Searle (1932–2025)](/positioning/persons/s/searle/) | 2026-10-12 |  |
 | [Wilfrid Sellars (1912–1989)](/positioning/persons/s/sellars/) | 2026-10-19 | l.24 "did not choose one over the other" against his primacy of the scientific image (SEP); Iowa and Yale missing l.14 (gaps run) |

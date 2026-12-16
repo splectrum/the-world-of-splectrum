@@ -55,8 +55,6 @@ The relationship between Śaṅkara's Advaita and the Buddhist traditions he cri
 
 The status of māyā is the persistent difficulty. Māyā is the principle by which Brahman appears as the world — but what is māyā's own status? It is not real (it cannot exist independently of Brahman) and not unreal (it produces the empirical world). It is *anirvacanīya* — indeterminable, neither being nor non-being. Śaṅkara's opponents — both Buddhist and Hindu — have pressed the question: if māyā is indeterminable, the system has an unexplained element at its core. The post-Śaṅkara Advaita tradition (Maṇḍana Miśra, Sureśvara, Padmapāda, Prakāśātman) developed competing accounts of māyā's relation to Brahman, but no consensus has been reached within the tradition itself.
 
-The relationship between liberation (*mokṣa*) and the empirical world raises a parallel difficulty. If liberation is the recognition that the self always was Brahman, what changes? The world does not change (it continues to appear as before); the self does not change (it was always Brahman). What changes is understanding — but understanding is itself an event in the empirical world, which is the domain of māyā. The question of how liberation is possible within the framework it is supposed to dissolve — whether the framework is self-undermining or self-transcending — is a structural problem that Śaṅkara's commentators have addressed in different ways without resolution.
-
 ---
 
 ## Key works

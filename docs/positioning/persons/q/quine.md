@@ -29,11 +29,13 @@ He spent his entire academic career at Harvard (1936–2000), becoming Edgar Pie
 
 The positive alternative is **holism**: the unit of empirical significance is not the individual statement but the whole of science. Beliefs form an interconnected web; experience impinges at the edges; revisions propagate inward. Statements near the centre (logic, mathematics) are more resistant to revision than those at the periphery (particular empirical claims), but none is in principle unrevisable.
 
+Quine's holism is scientistic: the web is the web of science, and the tribunal of experience is sensory experience. Rorty took the holism and dropped the scientism: if no statement is immune to revision and the web is revised by pragmatic criteria (what works, what helps us cope), then there is no principled distinction between science and other forms of inquiry. Quine would not have followed — he maintained that natural science is the final arbiter of ontology.
+
 ---
 
 ## Ontological relativity
 
-*Word and Object* (1960) develops the **indeterminacy of [translation](/positioning/subjects/t/translation-theory/)**: given all possible evidence (the totality of speech dispositions of a linguistic community), there is no fact of the matter about which translation of a foreign language is the correct one. Multiple incompatible translation manuals can fit all the evidence equally well. This is not a practical limitation (translation is hard) but a principled indeterminacy (there is no fact to be right about).
+*Word and Object* (1960) develops the **indeterminacy of [translation](/positioning/subjects/t/translation-theory/)**: given all possible evidence (the totality of speech dispositions of a linguistic community), there is no fact of the matter about which translation of a foreign language is the correct one. Multiple incompatible translation manuals can fit all the evidence equally well. This is not a practical limitation (translation is hard) but a principled indeterminacy (there is no fact to be right about). [Davidson](https://plato.stanford.edu/entries/davidson/) took the indeterminacy of translation in a different direction — radical interpretation rather than radical translation.
 
 The consequence is **ontological relativity** — what there is (the ontology of a theory) is relative to a background language. "To be is to be the value of a variable," Quine's famous slogan, means that ontological commitments are read off from the variables a theory quantifies over. The criterion builds on [Bertrand Russell](/positioning/persons/r/russell/)'s theory of descriptions, by which, Quine argued in "On What There Is" (1948), any name can be recast as a description, leaving only bound variables to refer. But since translation between theories is indeterminate, ontology is not absolute but always relative to a choice of interpretive framework.
 
@@ -46,14 +48,6 @@ The consequence is **ontological relativity** — what there is (the ontology of
 This was controversial: critics (notably [Putnam](/positioning/persons/p/putnam/) and Kim) argued it confuses the question of how we *do* form beliefs with the question of how we *should* — it eliminates the normative dimension of epistemology. Quine's response was that the normative survives within science: we evaluate beliefs by their predictive success, coherence, and simplicity, but we do so from within the web, not from outside it.
 
 On ontology, *From a Logical Point of View* has "Ontological questions … are on a par with questions of natural science", and in *Theories and Things* (1981) "it is only within science itself, and not in some prior philosophy, that reality is to be identified and described" (both as the *Internet Encyclopedia of Philosophy* quotes them).
-
----
-
-## Where Quine stops
-
-The web of belief is holistic — no statement is immune to revision, no statement faces experience alone. But Quine's holism is scientistic: the web is the web of science, and the tribunal of experience is sensory experience. [Rorty](/positioning/persons/r/rorty/) took the holism and dropped the scientism: if no statement is immune to revision and the web is revised by pragmatic criteria (what works, what helps us cope), then there is no principled distinction between science and other forms of inquiry. Quine would not have followed — he maintained that natural science is the final arbiter of ontology.
-
-The indeterminacy of translation raises the question of how communication succeeds at all. If there is no fact of the matter about correct translation, then mutual understanding is underdetermined by all possible evidence. [Davidson](https://plato.stanford.edu/entries/davidson/) took the problem in a different direction — radical interpretation rather than radical translation — and arrived at a more charitable account of how understanding is possible.
 
 ---
 

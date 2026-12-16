@@ -43,7 +43,7 @@ The conceptual move: the second law of thermodynamics says that entropy increase
 
 The collaboration with Stengers is significant. Stengers brought philosophical depth and historical awareness; the book traces the dialogue between physics and philosophy from Newton through Boltzmann to the present, arguing that non-equilibrium thermodynamics recovers a picture of nature in which time, creativity, and becoming are real — not illusions produced by coarse-graining over time-symmetric micro-dynamics.
 
-The book appeared in 1984, coincidentally the year the Santa Fe Institute was founded. The overlap is more than chronological: Prigogine's demonstration that order arises from non-equilibrium dynamics is one of the intellectual conditions that made [CAS](/positioning/subjects/c/complex-adaptive-systems/) research possible.
+The book appeared in 1984, coincidentally the year the Santa Fe Institute was founded. The overlap is more than chronological: Prigogine's demonstration that order arises from non-equilibrium dynamics is one of the intellectual conditions that made [CAS](/positioning/subjects/c/complex-adaptive-systems/) research possible. [Kauffman](/positioning/persons/k/kauffman/)'s "order for free" programme inherits the self-organisation insight and develops it in the direction of adaptive systems.
 
 ## The arrow of time
 
@@ -54,10 +54,6 @@ The key works: *From Being to Becoming: Time and Complexity in the Physical Scie
 The reception is mixed. Within non-equilibrium statistical mechanics, Prigogine's technical contributions (the Brussels-Austin school's work on Poincaré resonances, Λ-transformations, and intrinsic irreversibility) are respected but not universally adopted. The broader philosophical claim — that irreversibility is fundamental and that being must give way to becoming — has been more influential in philosophy of science and in process-philosophical circles than in mainstream physics.
 
 The sustained critique is Jean Bricmont's "Science of Chaos or Chaos in Science?" (1996), which defends the classical statistical-mechanical account of irreversibility and argues that the case for fundamental irreversibility rests on misreadings of what the mathematics establishes. A reply literature exists, including Näpinen and Müürsepp in *Foundations of Science* (2002), arguing that Bricmont's treatment understates the conceptual problem Prigogine was addressing.
-
-## Where Prigogine stops
-
-Prigogine's programme shows how order arises from non-equilibrium dynamics — how the throughflow of energy can produce and sustain organised structures. Its further claim, that irreversibility is fundamental, is the one Jean Bricmont contested. [Kauffman](/positioning/persons/k/kauffman/)'s "order for free" programme inherits the self-organisation insight and develops it in the direction of adaptive systems.
 
 ---
 
