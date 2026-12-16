@@ -27,7 +27,7 @@ The move was to identify an entire domain of human cognition — the sensory, th
 
 ## The *Aesthetica* (1750/1758)
 
-Baumgarten's major work, [*Aesthetica*](https://germanhistory-intersections.org/en/knowledge-and-education/ghis:document-136), appeared in two volumes (1750 and 1758) and was left incomplete at his death. It defines aesthetics as "the systematic knowledge of sensorial cognition" and beauty as "the perfection of sensible cognition as such." Beauty is not pleasure, decoration, or subjective preference — it is the perfection of a form of knowing.
+Baumgarten's major work, [*Aesthetica*](https://germanhistory-intersections.org/en/knowledge-and-education/ghis:document-136), appeared in two volumes (1750 and 1758) and was left incomplete at his death. It defines aesthetics as "the systematic knowledge of sensorial cognition" and beauty as "the perfection of sensible cognition as such." Beauty is not pleasure, decoration, or subjective preference — it is the perfection of a form of knowing, wherever it occurs: in nature, in poetry, in rhetoric, in everyday perception. Baumgarten's aesthetics is a theory of *cognition*, not of *art*.
 
 The hierarchical positioning is explicit. Aesthetics is *gnoseologia inferior* — the science of the lower cognitive faculties (sensation, imagination, memory, wit), as distinct from logic, the science of the higher faculties (understanding, reason). Logic is called aesthetics' "older sister" — a familial metaphor that implies kinship but also seniority.
 
@@ -35,15 +35,7 @@ Yet Baumgarten simultaneously defended the new discipline against ten objections
 
 The ambivalence is structural. Baumgarten was working within a rationalist framework (the Leibniz-Wolff system) in which clarity and distinctness are the measures of cognitive achievement, and sensory cognition is by definition *confused* — not erroneous, but presenting many representations at once without distinguishing them. He argued that this confusion has its own perfection — that richness, vividness, and liveliness are cognitive virtues, not defects. But the framework's own vocabulary made the argument sound like special pleading for a lesser form of knowledge.
 
-Baumgarten "remained more a Moses who glimpsed the new theory from the shores of Wolffianism than a Joshua who conquered the new aesthetic territory," as [the SEP's account](https://plato.stanford.edu/entries/aesthetics-18th-german/) of his reception puts it. The territory he named was claimed by [Kant](/positioning/persons/k/kant/) thirty years later.
-
----
-
-## Where Baumgarten stops
-
-Baumgarten named and defended sensory cognition but could not free it from the hierarchy he inherited. The Wolffian framework classifies cognitive faculties as higher and lower; placing aesthetics within that framework as the science of the lower faculties made subordination a feature of the definition, not just an institutional accident. [Kant's](/positioning/persons/k/kant/) *Critique of Judgment* (1790) gave aesthetics its own autonomous principle — the judgment of taste is not a confused form of logic but a distinct kind of judgment with its own validity — and in doing so broke with Baumgarten's rationalist framing. But Kant kept aesthetics regulative, not constitutive, and the [subordination](/positioning/subjects/a/aesthetics-in-philosophy/the-subordination-arc/) continued in a different form.
-
-The deeper limitation: Baumgarten's aesthetics is a theory of *cognition*, not of *art*. Beauty is perfection of sensory knowing, wherever it occurs — in nature, in poetry, in rhetoric, in everyday perception. This breadth was lost when later aesthetics narrowed the field to the philosophy of art, a narrowing that contributed to aesthetics' marginalisation as a niche concern rather than a fundamental inquiry into how human beings know the world.
+Baumgarten "remained more a Moses who glimpsed the new theory from the shores of Wolffianism than a Joshua who conquered the new aesthetic territory," as [the SEP's account](https://plato.stanford.edu/entries/aesthetics-18th-german/) of his reception puts it. The territory he named was claimed by [Kant](/positioning/persons/k/kant/) thirty years later. The *Critique of Judgment* (1790) gave aesthetics its own autonomous principle — the judgment of taste is not a confused form of logic but a distinct kind of judgment with its own validity — and in doing so broke with Baumgarten's rationalist framing.
 
 ---
 
@@ -55,4 +47,4 @@ The deeper limitation: Baumgarten's aesthetics is a theory of *cognition*, not o
 
 ---
 
-See also: [The standing of aesthetics](/positioning/subjects/a/aesthetics-in-philosophy/)
+See also: [The standing of aesthetics](/positioning/subjects/a/aesthetics-in-philosophy/) · [The subordination of aesthetics](/positioning/subjects/a/aesthetics-in-philosophy/the-subordination-arc/)

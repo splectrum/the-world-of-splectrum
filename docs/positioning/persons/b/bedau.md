@@ -31,12 +31,6 @@ Born 1953. BA in philosophy at Reed College (1977); PhD at Berkeley (1985). He r
 
 ---
 
-## Where Bedau stops
-
-Weak emergence is a thesis about derivability, and Bedau keeps it there: it does not explain why certain macro-patterns are *robust* — why the same jam, flock, or crash re-forms across wildly different micro-configurations — a question he acknowledges and leaves to the sciences of universality. The strong-emergence question is closed by his lights rather than answered: the position rules irreducible causal powers scientifically idle by argument, and consciousness — the one case where many insist something more is at stake — he sets aside rather than treats. And the open-endedness of evolution, by his own measures, remains unachieved in any artificial system — the programme's standing boundary, recorded in his own results.
-
----
-
 ## Key works
 
 - "Weak Emergence," *Philosophical Perspectives* 11 (1997) — the definition

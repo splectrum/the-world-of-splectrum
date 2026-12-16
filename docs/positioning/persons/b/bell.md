@@ -39,6 +39,8 @@ Bell's contribution was to make the dispute empirically testable. He derived an 
 
 The theorem is silent on which option is correct. Its power is negative: it eliminates an entire class of theories (local hidden variables) and forces the remaining options into the open.
 
+The experimental tests of Bell's inequality have been progressively refined — closing the "locality loophole" (Aspect, 1982), the "detection loophole" (Giustina et al., Hensen et al., 2015), and finally both simultaneously in "loophole-free" tests. The superdeterminism loophole — the possibility that the choice of measurement settings is correlated with the hidden variables — remains in principle unclosable by experiment, since any experimental test must assume that the settings are freely chosen.
+
 ---
 
 ## The measurement problem
@@ -46,14 +48,6 @@ The theorem is silent on which option is correct. Its power is negative: it elim
 Bell was equally concerned with the measurement problem — the question of how and when quantum superpositions (a particle in a superposition of being here and there) become definite outcomes (the particle is found here). The Copenhagen interpretation invokes "collapse" — the wave function collapses upon measurement — but does not specify what constitutes a measurement or when collapse occurs. Bell regarded this as a fundamental incoherence, not a minor gap.
 
 His 1990 paper "Against 'Measurement'" — one of his last — argued that the word "measurement" has no precise meaning in quantum mechanics and should not appear in the fundamental formulation of the theory. A fundamental theory should specify what happens in all circumstances, not only when a "measurement" is performed. The paper advocated for theories that avoid the measurement problem entirely: Bohm's mechanics (which has definite particle positions at all times), spontaneous collapse theories (GRW), or other approaches that replace the vague notion of measurement with precise physical processes.
-
----
-
-## Where Bell stops
-
-Bell's theorem is a no-go result — it tells you what cannot be the case (local realism) but does not tell you what is the case. The theorem is compatible with every major interpretation of quantum mechanics: Copenhagen, Bohm, many-worlds, relational QM, GRW. The choice among these interpretations is not resolved by Bell's work; it depends on further philosophical and physical considerations (the role of locality, the reality of the wave function, the acceptability of non-locality or branching). Bell personally favoured Bohm's approach and was sympathetic to GRW, but he recognised that his theorem did not settle the interpretation question.
-
-The experimental tests of Bell's inequality have been progressively refined — closing the "locality loophole" ([Aspect](https://en.wikipedia.org/wiki/Alain_Aspect), 1982), the "detection loophole" (Giustina et al., Hensen et al., 2015), and finally both simultaneously in "loophole-free" tests. The superdeterminism loophole — the possibility that the choice of measurement settings is correlated with the hidden variables — remains in principle unclosable by experiment, since any experimental test must assume that the settings are freely chosen. Whether superdeterminism is a live option or a philosophical dead end is debated.
 
 ---
 

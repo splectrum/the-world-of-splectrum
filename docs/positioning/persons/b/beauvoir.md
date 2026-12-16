@@ -41,9 +41,7 @@ For much of the twentieth century Beauvoir was filed as Sartre's disciple — a 
 
 ## Where Beauvoir stops
 
-Beauvoir's ethics turns on a passage it affirms more firmly than it grounds: that to will my own freedom is already to will the freedom of all. The claim is the moral heart of the book, but the step from my freedom to an obligation binding me to others is asserted as a structural necessity more than it is demonstrated, and the difficulty of deriving a duty to others from a freedom that has no foundation is one existentialist ethics never fully resolved. The account names oppression powerfully; how exactly freedom obliges remains its open seam.
-
-*The Second Sex*, too, speaks from a standpoint more particular than its universal address. The "woman" whose situation it analyses is drawn substantially from a Western, white, bourgeois experience, and later feminists — materialist, postcolonial, Black — pressed that the category is less uniform than the book allows. And its central frame, valuing *transcendence* over *immanence*, the project over the repetition, risks taking the masculine model of a free life as the standard of liberation and devaluing the bodily, domestic, and caring activity it files under immanence — a tension feminist thought after her has worked to rebalance. Beauvoir showed, more clearly than anyone before her, that woman had been made the Other; what a liberation not measured against the existing image of the free man would look like she left for others to imagine.
+The "woman" whose situation *The Second Sex* analyses is drawn substantially from a Western, white, bourgeois experience, and later feminists — materialist, postcolonial, Black — pressed that the category is less uniform than the book allows. The book's central frame, valuing *transcendence* over *immanence*, the project over the repetition, risks taking the masculine model of a free life as the standard of liberation and devaluing the bodily, domestic, and caring activity it files under immanence — a tension feminist thought after her has worked to rebalance.
 
 ---
 

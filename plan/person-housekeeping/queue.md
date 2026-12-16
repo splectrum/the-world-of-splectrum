@@ -35,7 +35,7 @@ Whitehead (pilot, 2026-11-25), Heidegger, Wittgenstein, Rorty (2026-11-27/28), S
 | 6 | [Bertrand Russell (1872–1970)](/positioning/persons/r/russell/) | 6 | 2026-10-27 | line 22 "inherited"; line 38 "rejected this entirely" and Rorty "took the rejection further": Rorty's own *Mirror* p. 8 sentence is the candidate (Rorty round); silent on James: the truth controversy, *The Analysis of Mind* (James round); silent on *The Philosophy of Bergson* (1912) (Bergson round); does not name Quine (gaps run) |
 | 7 | [Hilary Putnam (1926–2016)](/positioning/persons/p/putnam/) | 5 | 2026-10-19 | "the commonsense realism of James" leans on James with no anchor on his page (James round) |
 | 8 | [Ferdinand de Saussure (1857–1913)](/positioning/persons/s/saussure/) | 5 | 2026-05-15 |  |
-| 9 | [Aristotle (384–322 BCE)](/positioning/persons/a/aristotle/) | 4 | 2026-10-27 | site review B: unnecessary detail (first targets); site review A10: report only what he held; the page-voice argument for the subordination thesis goes |
+| 9 | [Aristotle (384–322 BCE)](/positioning/persons/a/aristotle/) | 4 | 2026-10-27 | site review B: unnecessary detail (first targets); site review A10: report only what he held; the page-voice argument for the subordination thesis goes; no entry on the logic or the politics; who presses the exclusions (women, slaves) (closers 1) |
 | 10 | [Ludwig Boltzmann (1844–1906)](/positioning/persons/b/boltzmann/) | 4 | 2026-05-26 |  |
 | 11 | [Rolf Landauer (1927–1999)](/positioning/persons/l/landauer/) | 4 | 2026-05-27 | site review B: contradiction to resolve: against the thermodynamics subject (with Maxwell, Bennett); does not name Wolpert (gaps run) |
 | 12 | [Sara Imari Walker](/positioning/persons/w/walker/) | 4 | 2026-11-08 |  |
@@ -58,8 +58,8 @@ Whitehead (pilot, 2026-11-25), Heidegger, Wittgenstein, Rorty (2026-11-27/28), S
 | 29 | [Claude Shannon (1916–2001)](/positioning/persons/s/shannon/) | 3 | 2026-05-28 | site review B: unnecessary detail (first targets); semantic information (Bar-Hillel and Carnap) as reception, unchecked (closer pilot) |
 | 30 | [Michael Tomasello (1950–)](/positioning/persons/t/tomasello/) | 3 | 2026-07-03 | site review B: unnecessary detail (first targets) |
 | 31 | [Lev Vygotsky (1896–1934)](/positioning/persons/v/vygotsky/) | 3 | 2026-06-28 | site review B: unnecessary detail (first targets) |
-| 32 | [Thomas Aquinas (1225–1274)](/positioning/persons/a/aquinas/) | 2 | 2026-10-27 |  |
-| 33 | [Mikhail Bakhtin (1895–1975)](/positioning/persons/b/bakhtin/) | 2 | 2026-06-13 |  |
+| 32 | [Thomas Aquinas (1225–1274)](/positioning/persons/a/aquinas/) | 2 | 2026-10-27 | presser of the evolutionary objection to natural law; Hume on infinite regress not on Hume's page; critics of the fourth way (closers 1) |
+| 33 | [Mikhail Bakhtin (1895–1975)](/positioning/persons/b/bakhtin/) | 2 | 2026-06-13 | arrested 1929 here, 1928 on the dialogism page (closers 1) |
 | 34 | [Isaiah Berlin (1909–1997)](/positioning/persons/b/berlin/) | 2 | 2026-05-26 | Crowder's dilemma: check at source; Taylor's essay without reference (closer pilot) |
 | 35 | [C. D. Broad (1887–1971)](/positioning/persons/b/broad/) | 2 | 2026-09-09 |  |
 | 36 | [Ernst Cassirer (1874–1945)](/positioning/persons/c/cassirer/) | 2 | 2026-05-27 | site review B: contradiction to resolve: internal contradiction |
@@ -96,19 +96,19 @@ Whitehead (pilot, 2026-11-25), Heidegger, Wittgenstein, Rorty (2026-11-27/28), S
 | 67 | [David Wolpert](/positioning/persons/w/wolpert/) | 2 | 2026-09-15 |  |
 | 68 | [Dan Zahavi (1967–)](/positioning/persons/z/zahavi/) | 2 | 2026-11-21 | could note that he wrote the SEP's Husserl entry (2025); optional, Jules's call (Husserl round) |
 | 69 | [Zhuangzi (c. 369–286 BCE)](/positioning/persons/z/zhuangzi/) | 2 | 2026-08-22 | site review B: lead to be selected by SPLectrum's use |
-| 70 | [David Albert (1954–)](/positioning/persons/a/albert/) | 1 | 2026-05-26 |  |
+| 70 | [David Albert (1954–)](/positioning/persons/a/albert/) | 1 | 2026-05-26 | "some physicists" unnamed (Carroll?); Earman and Price against the Past Hypothesis, carried on the thermodynamics pages, missing here (closers 1) |
 | 71 | [Samuel Alexander (1859–1938)](/positioning/persons/a/alexander-s/) | 1 | 2026-09-30 |  |
-| 72 | [Philip Anderson (1923–2020)](/positioning/persons/a/anderson/) | 1 | 2026-05-27 | site review B: contradiction to resolve: internal contradiction |
-| 73 | [Hannah Arendt (1906–1975)](/positioning/persons/a/arendt/) | 1 | 2026-05-26 | site review B: SPLectrum wording residue: "shared reality" |
-| 74 | [Bernard Baars (b. 1946)](/positioning/persons/b/baars/) | 1 | 2026-08-20 |  |
-| 75 | [Mark Bedau (1953–)](/positioning/persons/b/bedau/) | 1 | 2026-09-09 |  |
-| 76 | [John Bell (1928–1990)](/positioning/persons/b/bell/) | 1 | 2026-05-28 |  |
+| 72 | [Philip Anderson (1923–2020)](/positioning/persons/a/anderson/) | 1 | 2026-05-27 | site review B: contradiction to resolve: internal contradiction; Kim's "trivially true / incoherently strong" dilemma has no source; Santa Fe caution and funding influence unsourced; "not derivable even in principle" (lead) against "in principle derivable" (body); "stated but not formalised" to be sourced (closers 1) |
+| 73 | [Hannah Arendt (1906–1975)](/positioning/persons/a/arendt/) | 1 | 2026-05-26 | site review B: SPLectrum wording residue: "shared reality"; the page defends her on Eichmann in its own voice; critics unnamed (closers 1) |
+| 74 | [Bernard Baars (b. 1946)](/positioning/persons/b/baars/) | 1 | 2026-08-20 | broadcast "is the experience" against a theory of access only; Block's works uncited (closers 1) |
+| 75 | [Mark Bedau (1953–)](/positioning/persons/b/bedau/) | 1 | 2026-09-09 | his own limit, why macro-patterns are robust, cut for want of a source: find where he says it (closers 1) |
+| 76 | [John Bell (1928–1990)](/positioning/persons/b/bell/) | 1 | 2026-05-28 | Hensen et al. 2015 listed under the detection loophole: check, both 2015 tests were loophole-free (closers 1) |
 | 77 | [Walter Benjamin (1892–1940)](/positioning/persons/b/benjamin/) | 1 | 2026-09-26 | site review B: unnecessary detail (first targets); next, out of order, with the Benjamin work (`plan/benjamin/benjamin-work.md`) |
-| 78 | [Charles Bennett (1943–)](/positioning/persons/b/bennett/) | 1 | 2026-05-27 | site review B: contradiction to resolve: against the thermodynamics subject (with Landauer, Maxwell) |
-| 79 | [Simon Blackburn (1944–)](/positioning/persons/b/blackburn/) | 1 | 2026-07-03 |  |
-| 80 | [David Bohm (1917–1992)](/positioning/persons/b/bohm/) | 1 | 2026-05-28 |  |
-| 81 | [Niels Bohr (1885–1962)](/positioning/persons/b/bohr/) | 1 | 2026-05-28 |  |
-| 82 | [Max Born (1882–1970)](/positioning/persons/b/born/) | 1 | 2026-05-27 |  |
+| 78 | [Charles Bennett (1943–)](/positioning/persons/b/bennett/) | 1 | 2026-05-27 | site review B: contradiction to resolve: against the thermodynamics subject (with Landauer, Maxwell); Earman and Norton, Maroney and Bennett's 2003 concession are on information-and-computation, missing here (closers 1) |
+| 79 | [Simon Blackburn (1944–)](/positioning/persons/b/blackburn/) | 1 | 2026-07-03 | critics unnamed, twice (creeping minimalism: Dreier? Dworkin? Wright? unchecked) (closers 1) |
+| 80 | [David Bohm (1917–1992)](/positioning/persons/b/bohm/) | 1 | 2026-05-28 | critics of non-locality unnamed (closers 1) |
+| 81 | [Niels Bohr (1885–1962)](/positioning/persons/b/bohr/) | 1 | 2026-05-28 | the Popper quotation and Albert's charge have no source (closers 1) |
+| 82 | [Max Born (1882–1970)](/positioning/persons/b/born/) | 1 | 2026-05-27 | "many felt" unnamed; no See also (closers 1) |
 | 83 | [F. H. Bradley (1846–1924)](/positioning/persons/b/bradley/) | 1 | 2026-10-12 | *Essays on Truth and Reality* answering James unchecked (James round) |
 | 84 | [Martin Buber (1878–1965)](/positioning/persons/b/buber/) | 1 | 2026-06-13 |  |
 | 85 | [Candrakīrti (c. 600–c. 650 CE)](/positioning/persons/c/candrakirti/) | 1 | 2026-08-20 |  |
@@ -166,20 +166,20 @@ Linked only from other person or subject pages. Last in the cycle, or raised und
 |---|---|---|
 | [W. Brian Arthur (1945–)](/positioning/persons/a/arthur/) | 2026-09-29 |  |
 | [W. Ross Ashby (1903–1972)](/positioning/persons/a/ashby/) | 2026-05-25 |  |
-| [J. L. Austin (1911–1960)](/positioning/persons/a/austin-jl/) | 2026-07-03 |  |
+| [J. L. Austin (1911–1960)](/positioning/persons/a/austin-jl/) | 2026-07-03 | critics of ordinary usage unnamed; who pressed how illocutionary force is conventionally fixed (Strawson? unchecked) (closers 1) |
 | [Robert Axelrod (1943–)](/positioning/persons/a/axelrod/) | 2026-05-28 |  |
 | [Per Bak (1948–2002)](/positioning/persons/b/bak/) | 2026-05-25 |  |
 | [Albert-László Barabási (1967–)](/positioning/persons/b/barabasi/) | 2026-05-25 |  |
 | [Roland Barthes (1915–1980)](/positioning/persons/b/barthes/) | 2026-06-26 |  |
 | [Frederic Bartlett (1886–1969)](/positioning/persons/b/bartlett/) | 2026-08-24 | site review A9: unlinked; hook: remembering as reconstruction (retention, historicity), to be linked from the subject or ring that uses it |
-| [William Bateson (1861–1926)](/positioning/persons/b/bateson-w/) | 2026-05-28 |  |
-| [Alexander Gottlieb Baumgarten (1714–1762)](/positioning/persons/b/baumgarten/) | 2026-06-13 | site review A10: report only what he held; the page-voice argument for the subordination thesis goes |
-| [Simone de Beauvoir (1908–1986)](/positioning/persons/b/beauvoir/) | 2026-06-22 | silent on *Les Temps modernes* and her 1955 rebuttal (Merleau-Ponty round); site review A9: unlinked; hook: the Other, situated freedom (subjectivity), to be linked from the subject or ring that uses it |
+| [William Bateson (1861–1926)](/positioning/persons/b/bateson-w/) | 2026-05-28 | feud with Pearson delaying Fisher's synthesis: cut, needs a source if wanted (closers 1) |
+| [Alexander Gottlieb Baumgarten (1714–1762)](/positioning/persons/b/baumgarten/) | 2026-06-13 | site review A10: report only what he held; the page-voice argument for the subordination thesis goes; "a theory of cognition, not of art": check against *Aesthetica* § 1 (theory of the liberal arts) (closers 1) |
+| [Simone de Beauvoir (1908–1986)](/positioning/persons/b/beauvoir/) | 2026-06-22 | silent on *Les Temps modernes* and her 1955 rebuttal (Merleau-Ponty round); site review A9: unlinked; hook: the Other, situated freedom (subjectivity), to be linked from the subject or ring that uses it; later feminist critics unnamed; the step from my freedom to everyone's needs a presser (closers 1) |
 | [Peter L. Berger (1929–2017)](/positioning/persons/b/berger/) | 2026-07-19 |  |
 | [Tim Berners-Lee (1955–)](/positioning/persons/b/berners-lee/) | 2026-05-29 |  |
 | [Ludwig von Bertalanffy (1901–1972)](/positioning/persons/b/bertalanffy/) | 2026-05-25 |  |
 | [Franz Boas (1858–1942)](/positioning/persons/b/boas/) | 2026-09-30 |  |
-| [Robert Boyd (1948–)](/positioning/persons/b/boyd/) | 2026-05-28 |  |
+| [Robert Boyd (1948–)](/positioning/persons/b/boyd/) | 2026-05-28 | Sterelny's and West's claims without works (closers 1) |
 | [Kenneth Burke (1897–1993)](/positioning/persons/b/burke-k/) | 2026-06-13 | site review A9: unlinked; hook: terministic screens, to be linked from the subject or ring that uses it |
 | [Donald T. Campbell (1916–1996)](/positioning/persons/c/campbell/) | 2026-09-29 |  |
 | [Eric Chaisson (1946–)](/positioning/persons/c/chaisson/) | 2026-10-12 |  |
@@ -284,7 +284,7 @@ Linked only from other person or subject pages. Last in the cycle, or raised und
 | [Wolfgang Pauli (1900–1958)](/positioning/persons/p/pauli/) | 2026-06-28 | site review A9: unlinked; hook: also Jung–Pauli, to be linked from the subject or ring that uses it |
 | [Ivan Pavlov (1849–1936)](/positioning/persons/p/pavlov/) | 2026-06-28 |  |
 | [Karl Pearson (1857–1936)](/positioning/persons/p/pearson/) | 2026-05-28 |  |
-| [Steven Pinker (1954–)](/positioning/persons/p/pinker/) | 2026-05-28 |  |
+| [Steven Pinker (1954–)](/positioning/persons/p/pinker/) | 2026-05-28 | does not carry his objection to group selection (Boyd's page has it) (closers 1) |
 | [Plato (c. 428–348 BCE)](/positioning/persons/p/plato/) | 2026-10-19 |  |
 | [Michael Polanyi (1891–1976)](/positioning/persons/p/polanyi/) | 2026-05-28 | links Merleau-Ponty only from See also (Merleau-Ponty round) |
 | [George Price (1922–1975)](/positioning/persons/p/price/) | 2026-05-28 |  |

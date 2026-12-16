@@ -57,11 +57,7 @@ I cannot see myself as others see me. My own life, from the inside, is open, unf
 
 The ethical consequence: I owe the other the gift of my outsideness — the perspective on their life that only I, from my position, can provide. And they owe me the same. Neither perspective is complete; neither is dispensable. Understanding is the meeting of two non-coinciding perspectives, not the reduction of one to the other.
 
----
-
-## Where Bakhtin stops
-
-The "unfinalisability" of the self — the insistence that no person can be fully known, contained, or summed up — is Bakhtin's deepest ethical commitment. It resists every system that claims to capture what a person is. But it also resists systematic development: if no account of a person is ever final, the philosophy of the self is itself interminable. Whether this openness is a strength (the ethical commitment to the other's inexhaustibility) or a limitation (the framework that cannot deliver conclusions) depends on what one asks of philosophy. [Ricoeur's](/positioning/persons/r/ricoeur/) narrative identity offers a more structured account of how the self holds together through time; Bakhtin would likely see the structure as a premature closure of what should remain open.
+The "unfinalisability" of the self — the insistence that no person can be fully known, contained, or summed up — is Bakhtin's deepest ethical commitment. It resists every system that claims to capture what a person is.
 
 ---
 

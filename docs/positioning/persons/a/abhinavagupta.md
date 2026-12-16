@@ -41,12 +41,6 @@ Here his two enterprises meet. The generalised, egoless relish of rasa resembles
 
 ---
 
-## Where Abhinavagupta stops
-
-In Abhinavagupta's system the aesthetic is never quite autonomous. Its dignity is measured by its nearness to liberation: rasa is precious because it is the twin of the bliss of the Self, a foretaste of what recognition completes. The worth of art is settled by reference to a goal outside art.
-
----
-
 ## Key works
 
 **Aesthetics**

@@ -33,13 +33,7 @@ Born 1946 in Amsterdam; the family emigrated to California in his childhood. PhD
 
 **The live disputes.** The ignition signature is under attack at its most load-bearing point. Tsuchiya, Wilke, Frässle and Lamme (2015) argued that the late frontal component may index the act of reporting rather than awareness itself, and no-report paradigms have found that consciously seen but task-irrelevant stimuli can fail to produce the signature at all; workspace theorists reply that task-irrelevant contents may simply not be accessed. A large adversarial collaboration published in *Nature* in 2025, testing the neuronal workspace against integrated information theory, found prefrontal content present but weaker than the theory predicted, and the predicted second ignition at stimulus offset largely absent; both camps have published their own readings of how much damage was done.
 
----
-
-## Where Baars stops
-
-Global Workspace Theory is, by its own construction, a theory of access: of which contents get distributed, and what their distribution does. Whether that is the whole of consciousness is the question the theory does not answer, and Baars does not claim it does. Ned Block made the gap canonical: access consciousness (a content's availability for use in reasoning, report, and action) and phenomenal consciousness (what the experience is like) may come apart, and Sperling-style experiments — where subjects seem to see more than they can report — have been read as phenomenal experience overflowing workspace access. On that reading, the theory describes the doorway and not the room. Dehaene's response is that reportable access is the only scientifically tractable notion; Block's is that this defines the hard part away.
-
-The boundary is real either way: what the workspace framework can specify is the traffic — competition, threshold, broadcast, availability. What it is like to be the system the traffic runs through is a question the programme hands on, to philosophy or to some future science, and the theory's standing does not settle it.
+Global Workspace Theory is, by its own construction, a theory of access: of which contents get distributed, and what their distribution does. Ned Block made the distinction canonical: access consciousness (a content's availability for use in reasoning, report, and action) and phenomenal consciousness (what the experience is like) may come apart, and Sperling-style experiments — where subjects seem to see more than they can report — have been read as phenomenal experience overflowing workspace access. On that reading, the theory describes the doorway and not the room. Dehaene's response is that reportable access is the only scientifically tractable notion; Block's is that this defines the hard part away.
 
 ---
 

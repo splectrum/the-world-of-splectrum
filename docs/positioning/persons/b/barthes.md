@@ -23,13 +23,7 @@ Barthes was the writer who carried semiology onto the whole surface of modern cu
 
 **The death of the author.** In his 1967 essay he argued that a text's meaning is not anchored in its author's intention or biography but produced at the point of reading: "the birth of the reader must be at the cost of the death of the Author." Writing is a tissue of quotations drawn from culture, not the expression of a single interior.
 
-**From work to text, and toward pleasure.** Barthes's late turn — *S/Z* (1970), *The Pleasure of the Text* (1973), *Camera Lucida* (1980) — moved from the analysis of stable structures toward the reader's activity, the erotics of reading, and finally, in his book on photography, toward the singular detail that pierces the viewer, the *punctum*, which no code accounts for.
-
----
-
-## Where Barthes stops
-
-Barthes is hard to pin because he kept leaving his own positions behind. The early Barthes of *Mythologies* writes as if a rigorous semiology could expose ideology from a vantage outside it; the later Barthes doubts that any such vantage exists and writes instead from inside desire, taste, and grief. He gave the analysis of culture some of its sharpest tools — myth, connotation, the constructed reader — and then declined to treat them as a system that closes, turning toward exactly the singular and unsystematic experience his early method had bracketed. What he never resolved, and seems not to have wanted to, is whether the critic stands above the signs they read or is simply another reader among them; the trajectory of his work is the steady abandonment of the first answer for the second.
+**From work to text, and toward pleasure.** Barthes's late turn — *S/Z* (1970), *The Pleasure of the Text* (1973), *Camera Lucida* (1980) — moved from the analysis of stable structures toward the reader's activity, the erotics of reading, and finally, in his book on photography, toward the singular detail that pierces the viewer, the *punctum*, which no code accounts for. The early Barthes of *Mythologies* writes as if a rigorous semiology could expose ideology from a vantage outside it; the later Barthes doubts that any such vantage exists and writes instead from inside desire, taste, and grief.
 
 ---
 
