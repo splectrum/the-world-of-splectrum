@@ -1,25 +1,8 @@
 # Walter Benjamin — the next piece of work
 
-Collected 2026-12-12, on Jules's word: everything that needs doing on Benjamin, done together as one piece of work. The person page is `docs/positioning/persons/b/benjamin.md` (lastmod 2026-09-26).
+Collected 2026-12-12, on Jules's word: everything that needs doing on Benjamin, done together as one piece of work. The person page is `docs/positioning/persons/b/benjamin.md`.
 
-## Order
-
-1. Person housekeeping round first. It checks the quotes and paraphrases the post will lean on.
-2. Then the post, drafted only after the discussion that settles its shape.
-3. The ripple and the translation-theory consistency check run with the person round.
-
-## 1. Person housekeeping round
-
-Process: `process/person-housekeeping.md` (the ten checks, reliance by idea, quotes stay with their author, verbatim can still mislead, proportion; a lead rebuild is shown to Jules first). Research note to go in this folder.
-
-- **Flag already known.** `plan/person-housekeeping/queue.md` row 77, from the site review of 2026-11-23 (`submissions/site-review-2026-11-23.md`, batch B): unnecessary detail, Benjamin among the first targets. The page is about 2,300 words; proportion is the main test.
-- **Quotes and paraphrases to check against the texts**, the ones the post needs first:
-  - "Brot" and "pain": the same thing meant, different ways of meaning ("The Task of the Translator", 1923).
-  - The pure language and the kinship of languages; translation as the original's afterlife (*Fortleben*); "no poem is meant for the reader"; literalness and the interlinear version.
-  - "On Language as Such and on the Language of Man" (1916): no event or thing, animate or inanimate, that does not in some way partake of language.
-  - Then the rest of the page: aura as the unique appearance of a distance, the theses on the concept of history (the document of culture and barbarism, the ninth thesis), Convolute N's "I have nothing to say, only to show", the Adorno letter of March 1936, the Schmitt citation and the dispute over it.
-- **Inbound pages for the ripple:** translation theory (index, the foreign and the home, the original and the untranslatable, machine translation), philosophy of history (index, critiques of progress), evolution: progress and direction, mutualism: social and economic thought, psychoanalysis, Arendt, the persons index.
-- **Translation-theory consistency.** The subject's pieces describe the 1923 essay and Derrida's "Des Tours de Babel" reading of it; person page and subject must agree once the round has checked the text.
+The person page, the translation pages and Critiques of progress were done on 2026-12-16. What is left is the post, drafted only after the discussion that settles its shape.
 
 ## 2. The post
 
@@ -40,22 +23,24 @@ Nothing drafted. The shape under discussion replaces "the kinship of languages" 
 **The line:**
 1. "Brot" and "pain": his own small example. What is meant is the same, the way of meaning is not.
 2. The pure language: where all ways of meaning come together. Jules: it points to the exhaustion of any type of relation one can imagine. Both senses are in the text, complete and used up.
-3. What happens there: no tension, and silence. For SPLectrum being is tension, so this is a limit, like objectivity: one can point to it, nobody can speak it.
+3. What happens there: sense and intention go out (*erlöschen*, extinguished, his word), and the language of truth, if there is one, keeps the last secrets "without tension and even silently". For SPLectrum being is tension, so this is a limit, like objectivity: one can point to it, nobody can speak it. That the language itself falls silent is our step, not his text.
 4. Why it is never reached. Jules: the shifting ground opens up new horizons for the relational types. Not only new relations but new kinds of relation, so there is no "all" to exhaust. (Yoneda holds within a given category; when new kinds of arrows appear, it is another category.)
 5. The turn comes from Benjamin himself, on technology. Jules: bread is maybe not the best example for evolution. The camera opens ground nobody could have listed beforehand.
 
-**To say fairly:** he sees the ground move (meaning "in constant change", languages growing, the original changing in its afterlife); what is fixed in 1923 is where it goes. The later Benjamin distrusts progress. He never draws the conclusion about the pure language himself, as far as we know, so the two are put side by side, not told as a change of mind. Open: is the camera the turn Jules wants?
+**To say fairly:** he sees the ground move (the thing meant "in constant change", languages growing, the original changing in its afterlife); what is fixed in 1923 is where it goes. The later Benjamin distrusts progress. He never draws the conclusion about the pure language himself, and the research found no scholar who joins the two (several books not opened), so the two are put side by side, not told as a change of mind. Open: is the camera the turn Jules wants?
 
 **Quotations, checked 2026-12-16** (our translations unless noted):
 - "Die Aufgabe des Übersetzers" (1923, textlog.de): the "suprahistorical kinship" of languages ("alle überhistorische Verwandtschaft der Sprachen") lies in one and the same thing meant by each as a whole, reachable by none singly, "sondern nur der Allheit ihrer einander ergänzenden Intentionen … : die reine Sprache". So he sets it apart from historical kinship, and does not deny the latter.
 - Same: "bis ans messianische Ende ihrer Geschichte". Same: the two words for bread are "nicht vertauschbar", and "sich letzten Endes auszuschließen streben".
-- Same: the pure language "nichts mehr meint und nichts mehr ausdrückt"; all communication, sense and intention meet there a layer "in der sie zu erlöschen bestimmt sind". The language of truth keeps the last secrets "spannungslos und selbst schweigend".
+- Same: the pure language "nichts mehr meint und nichts mehr ausdrückt"; all communication, sense and intention meet there a layer "in der sie zu erlöschen bestimmt sind". Of the language of truth, under an "if": the last secrets are kept in it "spannungslos und selbst schweigend", in both published translations "tensionless and even silent".
 - Same: shards of a vessel, original and translation as fragments "einer größeren Sprache"; he quotes Mallarmé, "Les langues imparfaites en cela que plusieurs, manque la suprême".
 - *One-Way Street* (1928), in the English of *Selected Writings* 1, p. 487, as the *Stanford Encyclopedia* gives it (translation amended there): "technology is not the mastery of nature but of the relation between nature and humanity".
 - "Das Kunstwerk …", third version (de.wikisource): the medium of perception is "nicht nur natürlich sondern auch geschichtlich bedingt" (III); slow motion discovers in known movements "ganz unbekannte"; "daß es eine andere Natur ist, die zu der Kamera als die zum Auge spricht".
 - Technology as "a fetish of doom" and "a key to happiness": *Selected Writings* 2, p. 321, as the *Stanford Encyclopedia* quotes it.
 
-**Not checked:** the 1916 essay (the language of naming, lost with the Fall); the Japanese *pan* from Portuguese *pão*; "companion" from sharing bread.
+**Added by the research** (`benjamin-research.md`, kept until the post is written): *unerschöpflich*, inexhaustible, is his own word for play and the second technology, against *erlöschen* in 1923; a truly new shape of nature needs new images, and children discover them (locomotives for his generation, motor cars for the next); film opens a room in which we do not yet know our way about; in notes of 1940 he returns to one language into which every text could be translated. Open for Jules: only the camera as the turn, or new images for a new nature, with the camera as the example?
+
+**Not checked:** the Japanese *pan* from Portuguese *pão*; "companion" from sharing bread.
 
 ## 3. The thread to plant, not carry
 

@@ -10,7 +10,7 @@ The working list for `process/person-housekeeping.md`: who is next, and what is 
 
 ## Done, first cycle
 
-Whitehead (pilot, 2026-11-25), Heidegger, Wittgenstein, Rorty (2026-11-27/28), Stengers, Merleau-Ponty, James (2026-12-04/05), Bergson, Husserl, Rovelli, Peirce (2026-12-05/07), Kant (2026-12-16, the first background round), Gadamer, Hegel, Descartes (2026-12-16). Open on their pages:
+Whitehead (pilot, 2026-11-25), Heidegger, Wittgenstein, Rorty (2026-11-27/28), Stengers, Merleau-Ponty, James (2026-12-04/05), Bergson, Husserl, Rovelli, Peirce (2026-12-05/07), Kant (2026-12-16, the first background round), Gadamer, Hegel, Descartes, Benjamin (2026-12-16). Open on their pages:
 
 - **Alfred North Whitehead (1861–1947)**: the *Process and Reality* preface, "I am also greatly indebted to Bergson, William James, and John Dewey" (pp. vii–viii), to back on the page; it also settles the James flag "James directly influenced Whitehead" (Bergson round).
 - **Martin Heidegger (1889–1976)**: optional, Jules's call: his side of the break with Husserl, the 1923 letter to Löwith (as the SEP quotes it from Sheehan) (Husserl round). Open: who defends him against Tugendhat (Dahlstrom 2001, Wrathall 2011, named in the SEP; unread).
@@ -44,7 +44,7 @@ Whitehead (pilot, 2026-11-25), Heidegger, Wittgenstein, Rorty (2026-11-27/28), S
 | 15 | [Robert Brandom (1950–)](/positioning/persons/b/brandom/) | 3 | 2026-05-15 |  |
 | 16 | [Rudolf Carnap (1891–1970)](/positioning/persons/c/carnap/) | 3 | 2026-10-19 | silent on the Vienna Circle's debt to the *Tractatus* (Rorty round); "anticipated Kuhn, Lakatos" in page voice; "realists objected" unnamed (closers 2); "The revisions were honest but cumulative" is page voice (metaphysics closers) |
 | 17 | [Gilles Deleuze (1925–1995)](/positioning/persons/d/deleuze/) | 3 | 2026-10-19 | critics on normativity unnamed; Badiou's and Hallward's works missing; "the virtual" and "the idiot" relied on elsewhere, not explained here (closers 2) |
-| 18 | [Jacques Derrida (1930–2004)](/positioning/persons/d/derrida/) | 3 | 2026-10-19 | Rorty readings without a source (Rorty round); critics unnamed, twice (closers 2); who says deconstruction only dismantles (Thomas McCarthy? Habermas 1985? unchecked); "justice in itself, if such a thing exists …" on the subject page may drop words without an ellipsis (subject closers) |
+| 18 | [Jacques Derrida (1930–2004)](/positioning/persons/d/derrida/) | 3 | 2026-10-19 | Rorty readings without a source (Rorty round); critics unnamed, twice (closers 2); who says deconstruction only dismantles (Thomas McCarthy? Habermas 1985? unchecked); "justice in itself, if such a thing exists …" on the subject page may drop words without an ellipsis (subject closers); "Des Tours de Babel" (1985) is on the Benjamin and translation pages, not here |
 | 19 | [Ezequiel Di Paolo (b. 1970)](/positioning/persons/d/di-paolo/) | 3 | 2026-07-03 |  |
 | 20 | [Nelson Goodman (1906–1998)](/positioning/persons/g/goodman/) | 3 | 2026-05-15 | both critics unnamed ("Realists", "others") (closers 4) |
 | 21 | [Jürgen Habermas (1929–2026)](/positioning/persons/h/habermas/) | 3 | 2026-11-21 | page-voice grading on line 12 (Rorty round) |
@@ -103,7 +103,6 @@ Whitehead (pilot, 2026-11-25), Heidegger, Wittgenstein, Rorty (2026-11-27/28), S
 | 74 | [Bernard Baars (b. 1946)](/positioning/persons/b/baars/) | 1 | 2026-08-20 | broadcast "is the experience" against a theory of access only; Block's works uncited (closers 1) |
 | 75 | [Mark Bedau (1953–)](/positioning/persons/b/bedau/) | 1 | 2026-09-09 | his own limit, why macro-patterns are robust, cut for want of a source: find where he says it (closers 1) |
 | 76 | [John Bell (1928–1990)](/positioning/persons/b/bell/) | 1 | 2026-05-28 | Hensen et al. 2015 listed under the detection loophole: check, both 2015 tests were loophole-free (closers 1) |
-| 77 | [Walter Benjamin (1892–1940)](/positioning/persons/b/benjamin/) | 1 | 2026-09-26 | site review B: unnecessary detail (first targets); next, out of order, with the Benjamin work (`plan/benjamin/benjamin-work.md`) |
 | 78 | [Charles Bennett (1943–)](/positioning/persons/b/bennett/) | 1 | 2026-05-27 | a clause on Oliver Penrose (1970), who had the answer first |
 | 79 | [Simon Blackburn (1944–)](/positioning/persons/b/blackburn/) | 1 | 2026-07-03 | critics unnamed, twice (creeping minimalism: Dreier? Dworkin? Wright? unchecked) (closers 1) |
 | 80 | [David Bohm (1917–1992)](/positioning/persons/b/bohm/) | 1 | 2026-05-28 | critics of non-locality unnamed (closers 1) |
@@ -191,7 +190,7 @@ Linked only from other person or subject pages. Last in the cycle, or raised und
 | [Robert Dahl (1915–2014)](/positioning/persons/d/dahl/) | 2026-05-27 | source for his reply to the critics; Schattschneider's work not named (closers 2) |
 | [Charles Darwin (1809–1882)](/positioning/persons/d/darwin/) | 2026-05-15 | pangenesis and *The Variation of Animals and Plants under Domestication* (1868) missing; critics for a closer: Jenkin (blending), Kelvin (age of the Earth), unchecked (closer pilot) |
 | [Richard Dawkins (1941–)](/positioning/persons/d/dawkins/) | 2026-05-26 | proponents of the extended synthesis can be named (after-the-synthesis l.76); "universal Darwinism" coined 1983 (the-criterion l.22) (closers 2) |
-| [Paul de Man (1919–1983)](/positioning/persons/d/de-man/) | 2026-10-12 | critics unnamed, twice (closers 2) |
+| [Paul de Man (1919–1983)](/positioning/persons/d/de-man/) | 2026-10-12 | critics unnamed, twice (closers 2); his 1983 lecture on Benjamin's "The Task of the Translator" is on the Benjamin and translation pages, not here |
 | [Hugo de Vries (1848–1935)](/positioning/persons/d/de-vries/) | 2026-05-28 | fuller acknowledgement "only under pressure from Correns": cut, needs a source if wanted (closers 2) |
 | [Democritus (c. 460–c. 370 BCE)](/positioning/persons/d/democritus/) | 2026-05-27 | how qualities arise from atoms: DK68 B125, Theophrastus *De sensibus* (unchecked) (closers 2); the fragment is shortened without an ellipsis (SEP, trans. Taylor); Mourelatos 2004 or 2005 |
 | [Steven DeRose](/positioning/persons/d/derose/) | 2026-06-26 |  |

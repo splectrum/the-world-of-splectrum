@@ -28,7 +28,7 @@ The full round per person (research, edit, cold review, report), run in the back
 **Who gets one (Jules, 2026-12-16):** about 30 persons, not all 305 in the queue.
 - The 27 with three or more links from SPLectrum's own pages (the top of the queue, down to Vygotsky): next Dewey, Russell, Putnam, Saussure.
 - A few the subject pages lean on most: Darwin (15 subject pages), Lewontin (9), Plato and Julian Huxley (8 each).
-- Anyone a post or a new strand needs: Benjamin is running (2026-12-16), ahead of his post.
+- Anyone a post or a new strand needs: Benjamin is done (2026-12-16), ahead of his post.
 
 **The rest go with their subject:** when a subject has its round, its persons are read along in one piece and checked against each other. Their flags stay in the queue until then. This needs the subject process first (`scheduled-tasks.md`).
 
