@@ -401,3 +401,5 @@ Individual thinkers referenced across the positioning section. Each page present
 - [Zermelo, Ernst (1871–1953)](/positioning/persons/z/zermelo/) · mathematician<span class="kw">the recurrence objection to Boltzmann, the axiom of choice, Zermelo-Fraenkel set theory, the well-ordering theorem</span>
 - [Zhuangzi (c. 369–286 BCE)](/positioning/persons/z/zhuangzi/) · Daoist philosopher<span class="kw">knowing in skilled doing, Cook Ding, wu-wei, the equality of things, the butterfly dream, words as fish traps</span>
 
+
+{% include az-collapse.html %}

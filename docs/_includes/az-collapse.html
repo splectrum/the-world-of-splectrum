@@ -1,0 +1,27 @@
+{%- comment -%}
+Collapses the letter sections of an A–Z index page: put {% raw %}{% include az-collapse.html %}{% endraw %} at the end of the page.
+The page itself stays plain headings and lists; without JavaScript everything is simply visible.
+A link to a letter (/positioning/persons/#k) opens that letter.
+{%- endcomment -%}
+<script>
+(function () {
+  var sections = {};
+  document.querySelectorAll('main h2[id]').forEach(function (h) {
+    if (h.textContent.trim().length !== 1) return;
+    var d = document.createElement('details'), s = document.createElement('summary');
+    d.className = 'az';
+    h.parentNode.insertBefore(d, h);
+    var n = h.nextElementSibling;
+    s.appendChild(h);
+    d.appendChild(s);
+    while (n && n.tagName === 'UL') { var next = n.nextElementSibling; d.appendChild(n); n = next; }
+    sections[h.id] = d;
+  });
+  function openFromHash() {
+    var d = sections[decodeURIComponent(location.hash.slice(1))];
+    if (d) { d.open = true; d.scrollIntoView(); }
+  }
+  window.addEventListener('hashchange', openFromHash);
+  openFromHash();
+})();
+</script>
