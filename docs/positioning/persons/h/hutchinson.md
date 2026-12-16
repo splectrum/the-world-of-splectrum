@@ -57,12 +57,6 @@ His biogeochemical work, particularly "The biogeochemistry of vertebrate excreti
 
 ---
 
-## Where Hutchinson stops
-
-Hutchinson posed the questions and provided the conceptual vocabulary — the hypervolume niche, the fundamental/realised distinction, the body-size ratio, the diversity question — but did not build the mathematical theory that his framework invited. That work fell to his students and successors, above all MacArthur, who supplied the equilibrium models, the species-packing theory, and the island biogeography framework. Hutchinson's own contributions are more often conceptual and empirical (the niche formalisation, the limnological treatise, the biogeochemistry) than theoretical in the model-building sense. He defined what ecology's questions were; his students built the apparatus for answering them.
-
----
-
 ## Key works
 
 - "The biogeochemistry of vertebrate excretion," *Transactions of the American Philosophical Society* 40 (1950) — the guano monograph

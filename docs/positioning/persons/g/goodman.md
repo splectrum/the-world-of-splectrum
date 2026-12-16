@@ -31,7 +31,7 @@ Goodman built a rigorous case for the claim that there is no version-free world.
 
 ## Where Goodman stops
 
-Goodman's pluralism is constructive: he does not just tear down one world, he shows how many are built, and versions answer to rightness of fit. Its critics press from two sides. Realists answer that one world with many descriptions is merely perspectivism, and that a pluralism claiming more owes an account of what the many versions are versions *of*; others reply that plural standards with no standard between them is relativism postponed by one step. The [disputes](/positioning/subjects/p/pluralism/the-disputes/) of pluralism carry both.
+The critics of Goodman's pluralism press from two sides. Realists answer that one world with many descriptions is merely perspectivism, and that a pluralism claiming more owes an account of what the many versions are versions *of*; others reply that plural standards with no standard between them is relativism postponed by one step. The [disputes](/positioning/subjects/p/pluralism/the-disputes/) of pluralism carry both.
 
 ---
 

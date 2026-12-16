@@ -49,10 +49,4 @@ Heraclitus is best encountered through his own words ([fragments](https://en.wik
 
 ---
 
-## Where Heraclitus stops
-
-The deliberate obscurity of the prose — aphorism, wordplay, compression — earned him the name "the Obscure" in antiquity, and it is itself a philosophical stance: Heraclitus shows; he does not explain.
-
----
-
 See also: [Process philosophy](/positioning/subjects/p/process-philosophy/)

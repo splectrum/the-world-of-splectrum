@@ -35,9 +35,9 @@ Died 8 August 1746 in Dublin, on his fifty-second birthday.
 
 ## Where Hutcheson stops
 
-The moral-sense theory faces the diversity objection: if the moral sense is universal and natural, why do moral judgments vary across cultures? Hutcheson acknowledged variation but attributed it to differences in circumstance and information, not to differences in the moral sense itself — everyone has the sense, but what it is applied to varies. Whether this response is adequate — whether the degree of moral diversity across cultures can be explained by variation in circumstances alone, without variation in the faculty — is contested. Hume modified the theory by replacing the moral sense with sympathy (a more flexible and socially mediated mechanism), partly in response to this pressure.
+The moral-sense theory faces the diversity objection: if the moral sense is universal and natural, why do moral judgments vary across cultures? Hutcheson acknowledged variation but attributed it to differences in circumstance and information, not to differences in the moral sense itself — everyone has the sense, but what it is applied to varies. Hume modified the theory by replacing the moral sense with sympathy (a more flexible and socially mediated mechanism), partly in response to this pressure.
 
-The relationship between the moral sense and reason is underspecified. Hutcheson insists that moral perception is immediate — not a conclusion of reasoning — but he also allows that reason plays a role in determining the consequences of actions (which the moral sense then evaluates). Where the boundary between perception and inference falls — at what point moral judgment becomes calculation rather than perception — is unclear in Hutcheson's account and was pressed by both Hume and the rationalists.
+Hutcheson insists that moral perception is immediate — not a conclusion of reasoning — but he also allows that reason plays a role in determining the consequences of actions (which the moral sense then evaluates). Where the boundary between perception and inference falls — at what point moral judgment becomes calculation rather than perception — was pressed by both Hume and the rationalists.
 
 ---
 

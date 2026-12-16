@@ -59,10 +59,6 @@ The X Club (1864–93), an informal dining society of nine evolution-sympathetic
 
 The Romanes Lecture, delivered at Oxford on 18 May 1893. The argument: ethical conduct is not derivable from the evolutionary process. *"Ethical nature, while born of cosmic nature, is necessarily at enmity with its parent."* Against [Spencer](/positioning/persons/s/spencer/)'s attempts to ground morality in the workings of evolution, Huxley insisted that the cosmic process of struggle and the ethical process of cooperation pull in opposite directions, and that human moral progress consists precisely in setting itself against the natural process from which it arose. The lecture was widely influential, particularly in China through Yan Fu's 1898 translation, which transformed the reception of [Darwinism](/positioning/subjects/d/darwinism/) there.
 
-## Where Huxley stops
-
-Huxley was a polemicist as much as a scientist — the public defence of Darwinism, the coining of agnosticism, the confrontation with Owen and Wilberforce were all acts of institutional combat as much as intellectual contribution. His agnosticism is a method of intellectual restraint, not a positive epistemology — it says what cannot be claimed, not what can be known. And *Evolution and Ethics*, his most philosophically ambitious work, insists on the opposition of nature and morality without developing an account of how they came to diverge or what the relationship between them might be. He identified the problem sharply; the constructive work was left to others.
-
 ---
 
 ## Key works

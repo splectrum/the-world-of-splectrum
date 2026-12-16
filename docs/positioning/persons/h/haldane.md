@@ -61,12 +61,6 @@ His popular science writing — *Daedalus* (1924), *Possible Worlds* (1927), the
 
 ---
 
-## Where Haldane stops
-
-Haldane's programme is mathematical and case-specific. He worked through the genetics of selection scenario by scenario, producing exact results for particular conditions. His breadth — biochemistry, the origin of life, respiratory physiology, popular writing, politics — meant that population genetics was one programme among several, not the single edifice it was for Fisher or Wright.
-
----
-
 ## Key works
 
 - Haldane, J. B. S., "A mathematical theory of natural and artificial selection" (series, 1924–34) — the mathematical foundations, ten papers

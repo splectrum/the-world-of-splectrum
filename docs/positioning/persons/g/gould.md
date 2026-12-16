@@ -65,12 +65,6 @@ The essays made Gould the most visible evolutionary biologist of his generation.
 
 ---
 
-## Where Gould stops
-
-Gould's programme is historical and pluralist. It insists that evolution cannot be reduced to a single mechanism (natural selection on organisms) operating at a single level, and that contingency, constraint, and hierarchy are as important as adaptation in shaping the history of life. *The Structure of Evolutionary Theory* attempted to integrate them, and was received as ambitious and uneven: praised for its historical scholarship, criticised for its length and for arguments many in the field considered insufficiently supported.
-
----
-
 ## Key works
 
 - Eldredge, N., & Gould, S. J., "Punctuated equilibria: An alternative to phyletic gradualism," in *Models in Paleobiology* (1972) — the founding statement

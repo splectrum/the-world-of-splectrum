@@ -19,7 +19,7 @@ Born 22 June 1887 in London. Grandson of [Thomas Henry Huxley](/positioning/pers
 
 Educated at Eton and Balliol College, Oxford (first in zoology, 1909). Taught at Rice Institute in Houston, Texas (1912–16), then returned to Oxford (1919–25). Professor of zoology at King's College London (1925–27), but resigned to devote himself to writing and research. Secretary of the Zoological Society of London (1935–42), effectively running London Zoo and transforming it as an institution of public education and scientific research.
 
-During the Second World War, Huxley served on various government advisory bodies. Appointed first Director-General of UNESCO in 1946; wrote the organisation's founding philosophical statement, *UNESCO: Its Purpose and Its Philosophy* (1946), arguing for a "scientific humanism" as the intellectual basis for international cooperation. The document was controversial — member states objected to its ideological character — and Huxley served only one term (1946–48), not reappointed.
+During the Second World War, Huxley served on various government advisory bodies. Appointed first Director-General of UNESCO in 1946; wrote the organisation's founding philosophical statement, *UNESCO: Its Purpose and Its Philosophy* (1946), arguing for a "scientific humanism" as the intellectual basis for international cooperation. The document was controversial — member states objected to its ideological character, and it was diluted — and Huxley served only one term (1946–48), not reappointed.
 
 Knighted 1958. Fellow of the Royal Society (1938). Published prolifically throughout his life — popular science, textbooks, essays, edited volumes. Co-authored *The Science of Life* (1929–30) with [H. G. Wells](https://en.wikipedia.org/wiki/H._G._Wells) and G. P. Wells, a major popular biology. Died 14 February 1975 in London.
 
@@ -54,16 +54,6 @@ Huxley introduced the term *cline* in 1938: a gradual, continuous change in a me
 Huxley was a committed eugenicist throughout his career — vice-president of the British Eugenics Society (1937–44), and an advocate for what he called "reform eugenics" as distinct from the "mainline eugenics" of the early twentieth century. He opposed Nazi racial eugenics and co-authored *We Europeans* (1935, with [A. C. Haddon](https://en.wikipedia.org/wiki/Alfred_Cort_Haddon)) arguing against racial classification as scientifically groundless. But he continued to advocate for voluntary eugenic measures, including the encouragement of reproduction among the "gifted" and the discouragement (sometimes through voluntary sterilisation) of reproduction among those he considered hereditarily disadvantaged.
 
 The distinction between "reform" and "mainline" eugenics has been pressed by historians. [Diane Paul](https://en.wikipedia.org/wiki/Diane_B._Paul) and others have argued that the reform version shared more with the mainline programme than its advocates acknowledged — that the underlying logic of selective breeding for human improvement was continuous across the supposed divide, and that the "reform" label functioned partly as a postwar rebranding. Huxley's eugenics is not a footnote to his career; it was woven into his scientific humanism, his UNESCO vision, and his public advocacy. The field's reckoning with this history, and with the overlap between population genetics and eugenic ideology, is ongoing.
-
----
-
-## Where Huxley stops
-
-Huxley's Synthesis overview was comprehensive but architecturally dependent on others' results. He narrated the convergence; he did not produce the key proofs (Fisher's theorem, Wright's landscapes, Dobzhansky's field genetics, Mayr's species concept). The question this raises — whether the Synthesis was a genuine intellectual unification or a coalition held together by a shared narrative — has been pressed by historians of biology and was never fully answered by the Synthesis's participants. Huxley's book was both the movement's most visible statement and, possibly, its most effective act of persuasion that a unified movement existed.
-
-His institutional career raises a parallel question. The UNESCO directorship was an attempt to extend the scientific-humanist programme from biology to international governance. Member states resisted the ideological framing; Huxley's founding document was diluted; he was not reappointed. Whether scientific humanism could ground an international institution — whether a biological worldview could do the political work Huxley asked of it — was tested and found wanting within two years.
-
-The eugenics advocacy remains the most contested element. Huxley's "reform eugenics" positioned itself against racial eugenics and Nazi ideology, but the underlying commitment to directed human breeding persisted throughout his career. The question of whether reform eugenics was a genuinely different programme or a rhetorical repositioning of the same logic has not been settled in his favour.
 
 ---
 

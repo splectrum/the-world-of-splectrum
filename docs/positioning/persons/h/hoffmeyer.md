@@ -17,19 +17,13 @@ Hoffmeyer turned biosemiotics from a programme into a developed theory of life. 
 
 ## Key concepts
 
-**Signs from the cell upward.** Hoffmeyer's central claim is that semiosis is not confined to animals with nervous systems but runs through the whole of life, beginning in the molecular signalling of the single cell — life and semiosis are coextensive. It is the most expansive claim the tradition has made, and its most contested. Building on [Peirce](/positioning/persons/p/peirce/)'s triadic sign and [Uexküll](/positioning/persons/v/von-uexkull/)'s Umwelt, he carried [Sebeok](/positioning/persons/s/sebeok/)'s programme into a systematic theory (*Signs of Meaning in the Universe*, 1993; English 1996).
+**Signs from the cell upward.** Hoffmeyer's central claim is that semiosis is not confined to animals with nervous systems but runs through the whole of life, beginning in the molecular signalling of the single cell — life and semiosis are coextensive. It is the most expansive claim the tradition has made, and its most contested: critics charge that it over-extends the sign — that calling molecular signalling "interpretation" reads meaning into chemistry where cause and effect would do. His own answer kept the frontier exactly at life: semiosis is coextensive with the living, so below life — in non-living chemistry and physics — he made no claim. Building on [Peirce](/positioning/persons/p/peirce/)'s triadic sign and [Uexküll](/positioning/persons/v/von-uexkull/)'s Umwelt, he carried [Sebeok](/positioning/persons/s/sebeok/)'s programme into a systematic theory (*Signs of Meaning in the Universe*, 1993; English 1996).
 
 **Semiotic freedom.** The depth of meaning a living system can produce and interpret — and the degree to which its responses are open rather than fixed. Hoffmeyer held that semiotic freedom tends to increase over evolutionary time — on his account, the long arc of life runs toward creatures that can mean and read more.
 
 **Code-duality.** With [Claus Emmeche](https://en.wikipedia.org/wiki/Claus_Emmeche), the proposal that life runs on two interlocking codes — a *digital* code (the reproducible genetic record) and an *analog* code (the living organism itself, in its behaviour and form). The two are continually translated into each other across the generations, and their interplay is what makes a lineage at once stable and able to change.
 
 **Semiotic scaffolding.** Living systems steady and sharpen their activity by leaning on networks of signs — cues, habits, regularities — within the organism and between organisms and their surroundings. Semiosis is not only interpretation in the moment but a built-up scaffold that shapes what comes next.
-
----
-
-## Where Hoffmeyer stops
-
-Hoffmeyer's reach is the source of both his influence and the dispute around him. Running semiosis down to the cell is the tradition's boldest move, and critics charge that it over-extends the sign — that calling molecular signalling "interpretation" reads meaning into chemistry where cause and effect would do. The charge is unsettled. His own answer kept the frontier exactly at life: semiosis is coextensive with the living, so below life — in non-living chemistry and physics — he made no claim.
 
 ---
 

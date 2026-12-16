@@ -43,13 +43,9 @@ Echo was Holland's agent-based model of ecological and evolutionary dynamics —
 
 ## Emergence
 
-*Emergence: From Chaos to Order* (1998) addressed emergence directly — how macro-level regularities arise from micro-level interaction without being designed or imposed. Holland's approach was constructive: rather than debating whether emergence is "real," he built models that exhibit it and studied the mechanisms. His central claim: emergent phenomena in CAS are "almost by definition, parsing-resistant" — you cannot read the macro-level pattern off the micro-level rules.
+*Emergence: From Chaos to Order* (1998) addressed emergence directly — how macro-level regularities arise from micro-level interaction without being designed or imposed. Holland's approach was constructive: rather than debating whether emergence is "real," he built models that exhibit it and studied the mechanisms. His central claim: emergent phenomena in CAS are "almost by definition, parsing-resistant" — you cannot read the macro-level pattern off the micro-level rules. Holland treated the irreducibility of the macro to the micro as a feature of CAS, not as a problem to be solved by finding the right reduction.
 
 The book also introduced constrained generating procedures (CGPs) as a formal framework for emergence — a way of specifying how local rules generate global patterns through iterated application under constraints. The framework remains more suggestive than settled.
-
-## Where Holland stops
-
-Holland's programme gives CAS its micro-level — the adaptive agent with internal models, interacting locally, producing emergent macro-patterns. Holland treated the irreducibility of the macro to the micro as a feature of CAS, not as a problem to be solved by finding the right reduction.
 
 ---
 

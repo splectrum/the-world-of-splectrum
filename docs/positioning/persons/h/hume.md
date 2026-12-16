@@ -19,7 +19,7 @@ Hume is the most important philosopher to write in English — empiricist episte
 
 **Impressions and ideas.** All mental content derives from experience. Impressions are the vivid deliverances of sense and feeling; ideas are their faint copies. Any idea that cannot be traced back to an impression is empty — a word without content. This is Hume's empiricist criterion of meaning.
 
-**The problem of causation.** We never observe causation itself — only constant conjunction. One billiard ball strikes another; we see the sequence but not the connection. Causation is a habit of the mind, not a feature of reality. This demolished the rationalist claim that reason alone can discover necessary truths about the world.
+**The problem of causation.** We never observe causation itself — only constant conjunction. One billiard ball strikes another; we see the sequence but not the connection. Causation is a habit of the mind, not a feature of reality. This demolished the rationalist claim that reason alone can discover necessary truths about the world. [Kant](/positioning/persons/k/kant/), woken by Hume's scepticism about causation, answered that the mind imposes conditions on experience.
 
 **The bundle theory of self.** There is no enduring self behind the flow of experience. The self is a bundle of perceptions — "I always stumble on some particular perception or other" — not a substance.
 
@@ -54,12 +54,6 @@ Hume is the most important philosopher to write in English — empiricist episte
 **Convention.** Justice, property, promises, and political authority are not products of natural law or deliberate agreement — they are conventions that emerge through repeated interaction as patterns each individual finds useful. The canonical example: two rowers in a boat learn to coordinate their strokes without explicit agreement. Custom makes the conventional feel natural and binding over time.
 
 **Anti-contract argument.** In "Of the Original Contract" (1748), Hume rejects [Locke](/positioning/persons/l/locke/) and [Hobbes](/positioning/persons/h/hobbes/) directly. No society was ever founded on a social contract; political authority emerges from habit, custom, force, and acquiescence over long time. Legitimacy is established by usage, not consent.
-
----
-
-## Where Hume stops
-
-Hume stayed within sense-impression empiricism: the mind receives impressions and forms habits from their conjunction. [Kant](/positioning/persons/k/kant/), woken by Hume's scepticism about causation, answered that the mind imposes conditions on experience.
 
 ---
 

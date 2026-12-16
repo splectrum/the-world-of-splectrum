@@ -29,9 +29,9 @@ Harman gave moral relativism its sharpest modern statement — not as the loose 
 
 ## Where Harman stops
 
-Harman's relativism is a thesis about one class of "ought" — the reason-implying, agreement-relative kind. He grants that other moral language survives outside any shared framework: we can still call an outsider's acts evil, dangerous, or to be resisted. Critics press that this concedes much of what the objectivist wanted — that the evaluations which do cross frameworks are carrying the weight the relativised "ought" was meant to bear — and dispute whether the semantic thesis, once these exceptions are admitted, marks as deep a break with objectivity as it announces. The scope of the relativity, and how much it actually withdraws, is contested in his reception.
+Harman's relativism is a thesis about one class of "ought" — the reason-implying, agreement-relative kind. He grants that other moral language survives outside any shared framework: we can still call an outsider's acts evil, dangerous, or to be resisted. Critics press that this concedes much of what the objectivist wanted — that the evaluations which do cross frameworks are carrying the weight the relativised "ought" was meant to bear — and dispute whether the semantic thesis, once these exceptions are admitted, marks as deep a break with objectivity as it announces.
 
-The explanatory argument has drawn a standing reply that its test is loaded. Critics (Nicholas Sturgeon among them) argue that moral facts *do* enter our best explanations — that a society's injustice explains its unrest, or a person's cruelty their acts — and that Harman's test, applied evenhandedly, does not single out moral facts as uniquely idle. Whether moral facts are explanatorily dispensable is left as a live dispute, not a settled result, by the argument that raised it.
+The explanatory argument has drawn a standing reply that its test is loaded. Critics (Nicholas Sturgeon among them) argue that moral facts *do* enter our best explanations — that a society's injustice explains its unrest, or a person's cruelty their acts — and that Harman's test, applied evenhandedly, does not single out moral facts as uniquely idle.
 
 ---
 

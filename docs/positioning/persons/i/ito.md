@@ -39,12 +39,6 @@ The programme he is currently best known for within the field. Stochastic thermo
 
 ---
 
-## Where Ito stops
-
-The results are constraints and structural relations: given a network of interacting systems, what the second law becomes; given a required precision, what must be dissipated; given a transformation, what it costs at minimum.
-
----
-
 ## Key works
 
 - Ito, S. & Sagawa, T., "Information Thermodynamics on Causal Networks," *Physical Review Letters* 111:180603 (2013) — the second law and fluctuation theorem on Bayesian networks.
