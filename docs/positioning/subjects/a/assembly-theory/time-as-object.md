@@ -53,4 +53,4 @@ This is assembly theory's account of determinism-vs-contingency: deterministic l
 
 The authors' own framing in the Aeon essay and in Walker's *Life As No One Knows It* (2024) positions assembly theory as a sequel to Einstein's unification of space with time. Einstein showed that space and time are aspects of the same geometric structure. Assembly theory proposes to show that time and matter are aspects of the same construction-historical structure.
 
-This framing is contested even by sympathetic readers. Jaeger's [middle-ground critique](/positioning/subjects/a/assembly-theory/other-reception/) accepts the theory's methodological contribution while pushing back on the scale of the metaphysical claims. The broader reception ranges from interest in the formal apparatus to scepticism that the metaphysical framing is warranted by the evidence.
+This framing is contested even by sympathetic readers. The reception ranges from interest in the formal apparatus to scepticism that the metaphysical framing is warranted by the evidence.

@@ -19,17 +19,17 @@ Born 30 July 1857 in Cato, Wisconsin, to Norwegian immigrant parents. The family
 
 Undergraduate at Carleton College, Minnesota (BA, 1880), then Johns Hopkins and Yale (PhD in philosophy, 1884, under [William Graham Sumner](/positioning/persons/s/sumner/) — the Social Darwinist whose politics Veblen would later oppose). Unable to find an academic position for seven years after his PhD. Finally appointed at the University of Chicago (1892), where he edited the *Journal of Political Economy* and wrote *The Theory of the Leisure Class*. The book was a success — partly as economics, partly as social satire — and established Veblen's reputation.
 
-Forced to leave Chicago (1906) due to personal scandals (extramarital affairs, a troubled marriage). Taught at Stanford (1906–09, also forced out), the University of Missouri (1911–18), and the New School for Social Research in New York (1919–26). Never promoted beyond associate professor at any institution. "The penalty for being different is always great," he wrote. Died 3 August 1929 in Menlo Park, California — months before the stock-market crash that would have vindicated many of his criticisms of speculative capitalism.
+Forced to leave Chicago (1906) due to personal scandals (extramarital affairs, a troubled marriage). Taught at Stanford (1906–09, also forced out), the University of Missouri (1911–18), and the New School for Social Research in New York (1919–26). Never promoted beyond associate professor at any institution. Died 3 August 1929 in Menlo Park, California — months before the stock-market crash that would have vindicated many of his criticisms of speculative capitalism.
 
 ---
 
 ## Institutional economics
 
-Veblen's central claim: economic behaviour is not the product of rational calculation by autonomous individuals but of institutions — "settled habits of thought common to the generality of men" (*The Theory of the Leisure Class*, 1899). Institutions are not just the rules of the game; they are the habits of mind that shape what people want, what they regard as valuable, and how they pursue it. An economy is a set of evolving institutions, not a system of prices tending toward equilibrium.
+Veblen's central claim: economic behaviour is not the product of rational calculation by autonomous individuals but of institutions — "settled habits of thought common to the generality of men" ("The Limitations of Marginal Utility", 1909). Institutions are not just the rules of the game; they are the habits of mind that shape what people want, what they regard as valuable, and how they pursue it. An economy is a set of evolving institutions, not a system of prices tending toward equilibrium.
 
 **Cumulative causation.** Economic change is not a movement toward a stable equilibrium that is disturbed by external shocks. It is a cumulative process: each state of the economy is the product of the previous state, path-dependent and irreversible. Technology creates new habits; new habits reshape institutions; reshaped institutions direct further technological change. The process has no natural resting point.
 
-**The instinct of workmanship.** Veblen distinguished between productive and acquisitive activities. The "instinct of workmanship" — the human disposition to make things well, to value craftsmanship, to take satisfaction in productive work — is the constructive drive. It is opposed by the "pecuniary" habits of the leisure class, which value acquisition, display, and status over production. "The opposition between the two is not merely personal or temperamental; it is institutional — built into the structure of modern capitalism."
+**The instinct of workmanship.** Veblen distinguished between productive and acquisitive activities. The "instinct of workmanship" — the human disposition to make things well, to value craftsmanship, to take satisfaction in productive work — is the constructive drive. It is opposed by the "pecuniary" habits of the leisure class, which value acquisition, display, and status over production. The opposition between the two is not merely personal or temperamental; it is institutional — built into the structure of modern capitalism.
 
 **Conspicuous consumption.** The leisure class does not consume in order to satisfy needs; it consumes in order to display status. The goods consumed are valuable not for their utility but for their expensiveness — "conspicuous waste" is the mechanism by which social position is established and maintained. The pattern cascades down the social hierarchy: each class emulates the consumption patterns of the class above it.
 
@@ -49,7 +49,7 @@ The question was prescient. The evolutionary economics that [Nelson and Winter](
 
 The social satire in *The Theory of the Leisure Class* has proved more durable than the institutional economics — the book is still read for its observations about status, consumption, and display, while Veblen's formal economic contributions are studied mainly by historians of economics. [John Kenneth Galbraith](https://en.wikipedia.org/wiki/John_Kenneth_Galbraith), who championed Veblen, regarded him as the most important American economist; most mainstream economists regard him as a sociologist of capitalism rather than a contributor to economic theory.
 
-[C. Wright Mills](https://en.wikipedia.org/wiki/C._Wright_Mills) observed that "Veblen is the best critic of America that America has produced" but also that his work "contains too much jargon and precious phrasing."
+[C. Wright Mills](https://en.wikipedia.org/wiki/C._Wright_Mills) observed that "Veblen is the best critic of America that America has produced."
 
 ---
 

@@ -29,6 +29,8 @@ Born around 1965 (estimated from her 1987 BA; no published birth year). Her rout
 
 **Hume's Dictum and the wider metaphysics.** The emergence work sits inside a larger programme assessing Hume's Dictum — the principle that there are no metaphysically necessary connections between distinct entities — which underwrites much contemporary metaphysics unexamined. Her sustained case: the Dictum lacks the justification its uses assume, and with it loosened, necessary connections between distinct existents (emergence among them) are not ruled out from the armchair. Alongside: fundamental determinables (the argument that determinable properties can be fundamental — against the orthodoxy that only maximally specific properties are), and work on indeterminacy and the metaphysics of science.
 
+**What is strongly emergent.** In *Metaphysical Emergence* she argues that for most phenomena strong emergence is at best an open empirical possibility, and that there is "presently good reason to think that there is libertarian free will of a Strongly emergent variety."
+
 **The live disputes.** Bedau's side replies that underivability-without-simulation is an objective structural fact and the one the sciences use — the exchange is standing. Friends of strong emergence press that the proper-subset condition makes weak emergence too easy (every determinable would qualify) or not emergence at all (mere abstraction from the base); Wilson's reply distinguishes the cases by the role of the special sciences' own taxonomies. And whether the powers framework itself is metaphysically innocent — or smuggles in a contested theory of properties — is pressed by categoricalists about laws. The taxonomy organises the debate; it has not closed it.
 
 ---

@@ -17,7 +17,7 @@ Pages under an active person round (track B) are left out of the sweeps (track A
 The runs with minor changes (links, See also repeats, labels) are complete (2026-12-16). What follows needs judgement and waits for Jules. Each slice leaves this list when committed.
 
 5. **See also, what is left to judge**: the persons never mentioned on a page are out (329 entries, 2026-12-16), the gaps they showed are on the persons' lines in the queue. Left: 31 person entries, about 13 of them weak (the name only in a title, an award or an adjective), and the subject entries, which mostly read well. Low priority; can go with the person and subject rounds.
-6. **Subject closers.** The person pages are done (2026-12-16); critics still to be named are on the persons' lines in the queue. Left: the 10–20 subject closers, run apart and shown to Jules before merging. Corrections that wait for Jules: `corrections-slice-8.md` and `corrections-slice-9.md`. The rules:
+6. **Subject closers.** The person pages are done (2026-12-16); critics still to be named are on the persons' lines in the queue. Left: the 10–20 subject closers, run apart and shown to Jules before merging. The rules:
    - Reliance by idea: grep the person's name across docs/, posts and rings included, read each hit, and confirm the page still backs it after the cut (Darwin on inheritance was missed by wording).
    - Moved means moved: every date, name and work in cut text is placed in the body, or listed in the report with the page that carries it.
    - Grep the objection itself before cutting: where another page here names the presser (Croce, Wollheim), use that sentence.
@@ -44,7 +44,7 @@ The full round per person (research, edit, cold review, report), run in the back
 
 ## To decide at the end
 
-- The four persons no page links to (Kenneth Burke, Simard, Vrba, David Wheeler): link, or does each still earn a page? Simard's mother-tree claims to be checked first.
+- The four persons no page links to (Kenneth Burke, Simard, Vrba, David Wheeler): link, or does each still earn a page?
 - The order of the person rounds: 178 of 319 persons have no link from a SPLectrum page, but 157 of them are linked from subject pages (Darwin 15, Lewontin 9, Plato 8, Julian Huxley 8). Proposal: own rounds for the heaviest by either count, the rest together with their subject.
 
 ## Stays with Jules

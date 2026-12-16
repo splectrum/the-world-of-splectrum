@@ -2,14 +2,14 @@
 layout: default
 title: "Pierre-Joseph van Beneden (1809–1894)"
 description: "Belgian zoologist who introduced the terms commensalism and mutualism into biology — categories on a continuum, not discrete kinds."
-lastmod: 2026-05-15
+lastmod: 2026-12-16
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Van Beneden
 
 # Pierre-Joseph van Beneden (1809–1894)
 
-Van Beneden was a working zoologist whose career ran through parasitology, marine biology, and paleontology — and who, in his 1875 book on interspecific relations, named the categories of [commensalism and mutualism](/positioning/subjects/m/mutualism/) and observed an "almost insensible gradation of differences" between them and the parasitic and free-living kinds.
+Van Beneden was a working zoologist whose career ran through parasitology, marine biology, and paleontology — and who, in his 1875 book on interspecific relations, named the categories of [commensalism and mutualism](/positioning/subjects/m/mutualism/) and observed "almost insensible gradations of difference between parasites, messmates, and free animals".
 
 ---
 
@@ -33,11 +33,11 @@ The book is an account of interspecific relations across the animal kingdom, bui
 
 **Parasitism** — already in use as a term, but worked through systematically across taxa. One organism benefits at the expense of the other.
 
-**Commensalism** — newly named. The commensal is an animal that shares the table without taking from the host's provisions: "a simple place on his vessel, and does not partake of his provisions." The image is a guest who needs only a seat, not the food.
+**Commensalism** — newly named. The commensal, or messmate, "is he who is received at the table of his neighbour to partake with him of the produce of his day's fishing". He "does not live at the expense of his host; all that he desires is a home or his friend's superfluities" (ch. I).
 
 **Mutualism** — newly named. Mutualists are "animals which live on each other, without being either parasites or messmates." The category covers a range of arrangements: animals towed by others, animals rendering each other mutual services, animals affording each other asylum. The political and economic uses of *mutualism* — [Proudhon](/positioning/persons/p/proudhon/) from the 1840s, [Kropotkin](/positioning/persons/k/kropotkin/) in 1902 — run parallel to his biological use and are not developments out of his work.
 
-The structural observation that gives the book its conceptual weight is that these categories are not discrete kinds: there is "an almost insensible gradation of differences between parasite, messmate, and free animals." A relationship that is mutualistic under one set of conditions can shade into parasitism under another. The categories name regions on a continuum, and the boundaries between them are not fixed.
+The structural observation that gives the book its conceptual weight is that these categories are not discrete kinds: "there exist almost insensible gradations of difference between parasites, messmates, and free animals" (ch. III), more especially, he says, among the crustacean messmates. The categories name regions on a continuum, and the boundaries between them are not fixed.
 
 ## Paleontology
 

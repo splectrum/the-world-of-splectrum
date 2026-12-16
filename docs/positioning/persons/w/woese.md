@@ -39,7 +39,7 @@ Elected to the National Academy of Sciences (1988). [Crafoord Prize](https://en.
 
 Woese's later work addressed the origin of the translation machinery itself. In a series of papers from the 1990s and 2000s, he argued that the genetic code — the mapping between nucleotide triplets and amino acids — was not a frozen accident (as [Francis Crick](/positioning/persons/c/crick/) had suggested) but evolved through a process of optimisation. The code's structure — its redundancy patterns, the assignment of chemically similar amino acids to similar codons — reflects selection for error minimisation.
 
-He also developed the concept of the **progenote**: the last common ancestor of all three domains was not a fully formed cell with a fixed genetic code but a community of primitive entities with imprecise translation and extensive horizontal gene transfer. In this picture, the modern cell — with its accurate ribosome and stable genetic code — is not the starting point but the product of an evolutionary process in which the translation machinery itself was refined. The progenote hypothesis remains speculative but has influenced thinking about the earliest stages of life.
+The concept of the **progenote** is older. Woese and George Fox introduced it in "The concept of cellular evolution" (1977) for a primitive entity that "had not yet completed evolving the link between genotype and phenotype". In "The universal ancestor" (1998) the last common ancestor of all three domains was not a fully formed cell with a fixed genetic code but a community of primitive entities with imprecise translation and extensive horizontal gene transfer. In this picture, the modern cell — with its accurate ribosome and stable genetic code — is not the starting point but the product of an evolutionary process in which the translation machinery itself was refined. The progenote hypothesis remains speculative but has influenced thinking about the earliest stages of life.
 
 ---
 
@@ -54,8 +54,9 @@ The placement of Archaea within the tree has itself been contested. The [eocyte 
 ## Key works
 
 - Woese, C. R. and G. E. Fox, "Phylogenetic structure of the prokaryotic domain: The primary kingdoms," *Proceedings of the National Academy of Sciences* 74 (1977) — the discovery of the Archaea
+- Woese, C. R. and G. E. Fox, "The concept of cellular evolution," *Journal of Molecular Evolution* 10 (1977) — the progenote
 - Woese, C. R., O. Kandler, and M. L. Wheelis, "Towards a natural system of organisms: Proposal for the domains Archaea, Bacteria, and Eucarya," *Proceedings of the National Academy of Sciences* 87 (1990) — the three-domain classification
-- Woese, C. R., "The universal ancestor," *Proceedings of the National Academy of Sciences* 95 (1998) — the progenote, the community-based model of early life
+- Woese, C. R., "The universal ancestor," *Proceedings of the National Academy of Sciences* 95 (1998) — the community-based model of early life
 - Woese, C. R., "A new biology for a new century," *Microbiology and Molecular Biology Reviews* 68 (2004) — the argument for a broader biology beyond reductionism
 
 ---

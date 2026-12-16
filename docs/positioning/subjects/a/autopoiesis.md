@@ -33,7 +33,7 @@ Three lines extended autopoiesis beyond its biological origin.
 
 **Social systems.** [Niklas Luhmann](/positioning/persons/l/luhmann/) imported autopoiesis into sociology from the early 1980s. Social systems are self-reproducing networks of *communications* — not actions, not people. This is the most consequential extension and the most contested. Maturana himself argued that autopoiesis applies only where elements produce elements of the same type, and that communications do not produce communications except through living beings. Luhmann countered that communication is operationally closed at its own level — human bodies and consciousness make it possible but do not determine its operations.
 
-**Enactivist cognitive science.** Varela, with Evan Thompson and Eleanor Rosch, developed the enactive approach in *The Embodied Mind* (1991): cognition as the bringing forth of an interdependent world in and through embodied action. This founded the enactive strand of 4E cognitive science (embodied, embedded, enacted, extended) and drew on phenomenology (Husserl, Merleau-Ponty) and Buddhist meditative psychology.
+**Enactivist cognitive science.** Varela, with Evan Thompson and Eleanor Rosch, developed the enactive approach in *The Embodied Mind* (1991): cognition as the bringing forth of a world in and through embodied action. This founded the enactive strand of 4E cognitive science (embodied, embedded, enacted, extended) and drew on phenomenology (Husserl, Merleau-Ponty) and Buddhist meditative psychology.
 
 **Legal and organisational theory.** Gunther Teubner applied autopoiesis to law as a self-reproducing system of legal communications. Applications in organisational sociology followed.
 

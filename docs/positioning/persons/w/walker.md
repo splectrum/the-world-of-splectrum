@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-11-08
+lastmod: 2026-12-16
 title: "Sara Imari Walker"
 description: "Sara Imari Walker on the physics of life: assembly theory with Lee Cronin, the split between life and alive, and time as a material property of objects."
 ---
@@ -40,6 +40,8 @@ Walker's contribution to assembly theory is the theoretical and philosophical fr
 The core insight, to paraphrase Walker: the information is in the path, not in the initial conditions.
 
 The 2023 Aeon essay "Time is an object" (with Cronin) and her book *Life As No One Knows It* (2024) carry the broadest version of these claims. The unification framing — that assembly theory does for time and matter what [Einstein](/positioning/persons/e/einstein/) did for space and time — is Walker's, and is the version most contested by both sympathetic and hostile readers.
+
+The theory itself has named critics. [Hector Zenil](/positioning/persons/z/zenil/) argues that the assembly index is mathematically subsumed by existing complexity measures and that the empirical findings are reproducible with standard compression algorithms. Walker, with Christopher Kempes, Michael Lachmann, Cronin and others, replied (*npj Complexity*, 2025) that the measure is mechanistically grounded in physical joining operations, not in abstract symbol manipulation. [Robert Hazen](/positioning/persons/h/hazen/) and collaborators calculated assembly indices of up to 21 for inorganic mineral subunits, above the threshold of 15 proposed as the cut between biotic and abiotic complexity; Walker, Mathis, Marshall and Cronin replied (2024) that these values are theoretical, where the threshold rests on experimentally measured indices, and Hazen's group maintained the challenge. Johannes Jaeger (2024) concludes that the theory "has merit but is not nearly as novel or revolutionary as claimed".
 
 ---
 
