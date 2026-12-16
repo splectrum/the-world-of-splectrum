@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-05-28
 title: "Joseph Henrich"
-description: "Canadian-American anthropologist — cumulative culture, the WEIRDest people, cultural evolution applied to human cognition, gene-culture coevolution."
+description: "Joseph Henrich, anthropologist, argues that cumulative culture, not individual intelligence, is what made humans ecologically dominant."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Henrich

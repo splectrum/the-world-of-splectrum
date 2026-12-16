@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-05-27
 title: "Max Planck (1858–1947)"
-description: "German physicist — the quantum of action, the resolution of the ultraviolet catastrophe, the origin of quantum physics, Planck's constant."
+description: "Max Planck, German physicist, showed in resolving the ultraviolet catastrophe that energy comes in quanta, the origin of quantum physics."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Planck

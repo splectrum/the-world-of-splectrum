@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-07-03
 title: "Philippa Foot (1920–2010)"
-description: "British philosopher — neo-Aristotelian naturalism, natural goodness, the trolley problem, moral realism grounded in human nature, virtue ethics revived."
+description: "Philippa Foot, British philosopher, revived virtue ethics, grounded moral goodness in human nature and introduced the trolley problem."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Foot

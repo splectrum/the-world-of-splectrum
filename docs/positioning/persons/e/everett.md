@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-05-28
 title: "Hugh Everett III (1930–1982)"
-description: "American physicist — the many-worlds interpretation of quantum mechanics, the relative-state formulation, the universal wave function."
+description: "Hugh Everett III, American physicist, proposed the relative-state formulation of quantum mechanics, later named the many-worlds interpretation."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Everett

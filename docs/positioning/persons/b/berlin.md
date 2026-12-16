@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-05-26
 title: "Isaiah Berlin (1909–1997)"
-description: "British philosopher and historian of ideas — value pluralism, the incommensurability of values, two concepts of liberty, the Counter-Enlightenment."
+description: "Isaiah Berlin, British philosopher and historian of ideas, argued for value pluralism and two concepts of liberty and wrote on the Counter-Enlightenment."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Berlin

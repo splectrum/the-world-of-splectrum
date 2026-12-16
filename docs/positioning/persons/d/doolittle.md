@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-05-28
 title: "W. Ford Doolittle (1941–)"
-description: "Canadian biochemist — the tree-of-life critique, horizontal gene transfer, the web of life, the challenge to universal-tree phylogenetics."
+description: "W. Ford Doolittle, Canadian biochemist, argued that horizontal gene transfer makes the early history of life a web rather than a universal tree."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Doolittle

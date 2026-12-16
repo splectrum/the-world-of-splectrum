@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-10-27
 title: "Aristotle (384–322 BCE)"
-description: "Greek philosopher — teleology, the four causes, virtue ethics, the first systematic biology, the syllogism, substance and form."
+description: "Aristotle, Greek philosopher, gave philosophy its first comprehensive system, from the syllogism and the four causes to biology and virtue ethics."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Aristotle

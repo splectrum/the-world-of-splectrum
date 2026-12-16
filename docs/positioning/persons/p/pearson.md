@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-05-28
 title: "Karl Pearson (1857–1936)"
-description: "British statistician — the correlation coefficient, chi-squared test, the biometric programme, the Galton Laboratory, eugenics."
+description: "Karl Pearson, British statistician, devised the correlation coefficient and chi-squared test and directed the Galton Laboratory for National Eugenics."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Pearson

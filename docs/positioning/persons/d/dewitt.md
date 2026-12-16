@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-05-28
 title: "Bryce DeWitt (1923–2004)"
-description: "American physicist — the revival of many-worlds, the Wheeler-DeWitt equation, quantum gravity, the effective-action method, the many-worlds label."
+description: "Bryce DeWitt, American physicist, revived and named the many-worlds interpretation and gave quantum gravity the Wheeler-DeWitt equation."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > DeWitt

@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-10-18
 title: "Stephen Hawking (1942–2018)"
-description: "Theoretical physicist — singularity theorems, Hawking radiation, the information paradox, the no-boundary proposal, arrows of time, 'philosophy is dead'."
+description: "Stephen Hawking, theoretical physicist, worked on singularities, Hawking radiation and the no-boundary proposal, and wrote that 'philosophy is dead'."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Hawking

@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-05-27
 title: "Rolf Landauer (1927–1999)"
-description: "German-American physicist — Landauer's principle, the thermodynamics of computation, information as physical, the resolution of Maxwell's demon."
+description: "Rolf Landauer, German-American physicist, held that information is physical and that erasing a bit has a minimum energy cost, Landauer's principle."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Landauer

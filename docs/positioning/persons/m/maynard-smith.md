@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "John Maynard Smith (1920–2004)"
-description: "British evolutionary biologist — evolutionary game theory, the evolutionarily stable strategy, and the major transitions in evolution."
+description: "John Maynard Smith, British evolutionary biologist, developed evolutionary game theory, the evolutionarily stable strategy and the major transitions."
 lastmod: 2026-05-26
 ---
 

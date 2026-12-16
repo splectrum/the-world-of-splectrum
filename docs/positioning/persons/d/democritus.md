@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-05-27
 title: "Democritus (c. 460–c. 370 BCE)"
-description: "Greek philosopher — atomism, the void, the earliest systematic materialism, the plurality of being as fundamental."
+description: "Democritus, Greek atomist philosopher, argued that reality is nothing but atoms and the void, the earliest systematic materialism and an early pluralism."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Democritus

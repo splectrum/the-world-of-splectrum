@@ -1,13 +1,13 @@
 ---
 layout: default
 lastmod: 2026-08-20
-title: "Karl Friston (b. 1959)"
+title: "Karl Friston (1959–)"
 description: "British neuroscientist of the free energy principle, active inference and predictive coding, and earlier of brain-imaging statistics: SPM, VBM and DCM."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Friston
 
-# Karl Friston (b. 1959)
+# Karl Friston (1959–)
 
 Friston proposed that everything a brain does — perceiving, learning, acting — is one process: minimising the gap between what its model of the world predicts and what actually arrives. The free energy principle states it at full generality: any self-organising system that persists must act as if it minimises variational free energy, an information-theoretic bound on surprise. On the principle, the brain maintains a generative model — a model of the world that projects predictions of incoming signals; predictions descend the cortical hierarchy, prediction errors ascend, and the system revises itself continuously toward better prediction. Action gets the same treatment inverted: rather than updating the model to match the input, the organism moves so that the input matches the model — active inference, perception and action as two ways of closing one gap. Before any of this, Friston built the statistical infrastructure that modern brain imaging runs on — which is why his standing in neuroscience does not depend on how the free energy principle fares.
 

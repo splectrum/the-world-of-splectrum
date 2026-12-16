@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-08-20
 title: "Cognition — Philosophy"
-description: "Philosophy's angle on cognition: the pages under this facet."
+description: "Philosophy's angle on cognition, in two pages: cognition in core philosophy, from Kant to the pragmatists, and cognition as a property of life."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Cognition](/positioning/subjects/c/cognition/) > Philosophy

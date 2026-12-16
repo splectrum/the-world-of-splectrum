@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-10-19
 title: "Śaṅkara (c. 700–750 CE)"
-description: "Indian philosopher — Advaita Vedānta, non-duality, māyā, Brahman, the commentaries on the Upaniṣads and Brahma Sūtras, the critique of Buddhist emptiness."
+description: "Śaṅkara, Indian philosopher of Advaita Vedānta, taught that only Brahman is ultimately real, the self is not different from it, and plurality is māyā."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Śaṅkara

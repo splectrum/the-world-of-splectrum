@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-10-12
 title: "William Graham Sumner (1840–1910)"
-description: "American sociologist and political economist — Social Darwinism in its American form, laissez-faire, What Social Classes Owe to Each Other, Folkways."
+description: "William Graham Sumner, American sociologist, argued for laissez-faire in evolutionary terms later called Social Darwinism and studied customs in Folkways."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Sumner

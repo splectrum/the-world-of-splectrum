@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-10-27
 title: "Lee Smolin (1955–)"
-description: "American-Canadian theoretical physicist — loop quantum gravity, cosmological natural selection, the reality of time, The Trouble with Physics."
+description: "Lee Smolin, American-Canadian theoretical physicist, works on loop quantum gravity, cosmological natural selection and the reality of time."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Smolin

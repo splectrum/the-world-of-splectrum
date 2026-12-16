@@ -7,7 +7,7 @@ description: "The fa tradition on philosophy: Shang Yang and Han Fei against lea
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Metaphilosophy](/positioning/subjects/m/metaphilosophy/) > [Philosophy in China](/positioning/subjects/m/metaphilosophy/china/) > The *fa* tradition
 
-# The *Fa* Tradition
+# The *fa* Tradition
 
 *Fa* means standard, model, law. Sima Tan grouped as the *fa* school (*fajia*) the statesmen and writers who would order a state by law, reward and punishment: Shang Yang (d. 338 BCE), Shen Buhai (d. 337 BCE) and Han Fei (d. 233 BCE), who presented himself as joining the other two. The English "Legalists" renders Sima Tan's label; none of them used it of himself.
 

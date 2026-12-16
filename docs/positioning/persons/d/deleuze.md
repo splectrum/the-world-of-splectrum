@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-10-19
 title: "Gilles Deleuze (1925–1995)"
-description: "French philosopher — difference and repetition, the rhizome, multiplicity, the fold, assemblages, and the philosophy of immanence."
+description: "Gilles Deleuze, French philosopher of immanence, put difference before identity and wrote of the rhizome, assemblages, deterritorialisation and the fold."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Deleuze

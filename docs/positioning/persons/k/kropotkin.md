@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Peter Kropotkin (1842–1921)"
-description: "Russian geographer and anarchist communist — Mutual Aid as a factor of evolution, anarchism without the state, decentralised production."
+description: "Peter Kropotkin, Russian geographer and anarchist communist, argued that mutual aid is a factor of evolution and that society can do without the state."
 lastmod: 2026-05-15
 ---
 

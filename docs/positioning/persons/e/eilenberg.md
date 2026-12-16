@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-05-28
 title: "Samuel Eilenberg (1913–1998)"
-description: "Polish-American mathematician — co-founder of category theory (with Mac Lane), the Eilenberg-Steenrod axioms, homological algebra, automata theory."
+description: "Samuel Eilenberg, Polish-American mathematician, created category theory with Mac Lane and worked on homological algebra and automata theory."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Eilenberg

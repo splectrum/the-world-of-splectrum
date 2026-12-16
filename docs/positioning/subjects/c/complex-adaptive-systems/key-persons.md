@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-05-25
 title: "CAS — Key persons"
-description: "The people who shaped complex adaptive systems research — Holland, Kauffman, Gell-Mann, Mitchell, Arthur, Bak, Langton."
+description: "The people who shaped complex adaptive systems research and what each brought to it: Holland, Kauffman, Gell-Mann, Mitchell, Arthur, Bak and Langton."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Complex Adaptive Systems](/positioning/subjects/c/complex-adaptive-systems/) > Key persons

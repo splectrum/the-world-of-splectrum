@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-06-13
 title: "Martin Buber (1878–1965)"
-description: "Austrian-Israeli philosopher — I and Thou, the dialogical principle, relation as primary, the I-It and I-Thou attitudes, Hasidism, education as encounter."
+description: "Martin Buber, Austrian-Israeli philosopher of dialogue, put relation first in I and Thou and set the I-Thou attitude apart from the I-It."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Buber

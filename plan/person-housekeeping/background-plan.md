@@ -14,10 +14,8 @@ Pages under an active person round (track B) are left out of the sweeps (track A
 
 ## Track A: sweeps across pages (from `submissions/site-review-2026-11-23.md`)
 
-First the runs with minor changes, one after the other (Jules, 2026-12-16): the last link run (done), See also repeats (done), labels and simple fixes (3, 4). These three Claude merges, commits and pushes without asking once the cold review calls them fit and its fixes are in, with a short report each time (Jules, 2026-12-16; only these three, no deploys). Then the ones that need judgement, which wait for Jules. Each slice leaves this list when committed.
+The runs with minor changes (links, See also repeats, labels) are complete (2026-12-16). What follows needs judgement and waits for Jules. Each slice leaves this list when committed.
 
-3. **Labels and front matter**: the misleading label (Hutchinson→Wiener), descriptions that are dash-fragment lists (~100) rewritten as one sentence from the page's own content, title date formats, index labels.
-4. **Simple fixes** from the review (typos, repetitions, broken parenthesis, trailing slash).
 5. **See also, unsupported entries**, against `tone-of-voice/positioning-section.md` § See also; judgement per entry, in slices of 30. After the repeats were cleared (2026-12-16), 267 of the 299 person entries left on person pages name someone the page never mentions; on 38 pages nothing else remains (sartre → Heidegger, kierkegaard → Nietzsche, mach → Carnap). Start there. An entry whose link text in the body does not name the target stays.
 6. **Closers** (~170 person, ~10 subject): keep only named pressers or the thinker's own tension; facts into the body; cut the rest after the reliance check; a closer something relies on is re-backed from the body in checked words or flagged. Pilot first.
 7. **SPLectrum vocabulary on neutral pages**: the review's list plus a search with the SPLectrum Glossary terms; replaced only with the field's or the thinker's own words from a source, else cut.

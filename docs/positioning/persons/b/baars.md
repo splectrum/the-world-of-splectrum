@@ -1,13 +1,13 @@
 ---
 layout: default
 lastmod: 2026-08-20
-title: "Bernard Baars (b. 1946)"
+title: "Bernard Baars (1946–)"
 description: "Dutch-American cognitive scientist of Global Workspace Theory: unconscious processes compete and the winner is broadcast across the brain."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Baars
 
-# Bernard Baars (b. 1946)
+# Bernard Baars (1946–)
 
 Baars proposed that consciousness is not a place or a substance but a mode of distribution. Global Workspace Theory holds that the mind is a crowd of specialised processors running in parallel, none of them conscious; they compete for access to a limited-capacity global workspace, and whatever wins is broadcast brain-wide — made globally available to attention, memory, verbal report, and action. That global availability, on the theory, is what being conscious of something amounts to. The image he made famous is the theatre: a spotlight on a stage, a vast unconscious audience, and stagehands working in the dark. The architecture came from artificial intelligence — the blackboard systems of the 1970s, in which independent specialist programs shared one common data structure — carried into psychology and, in other hands, into the scanner.
 

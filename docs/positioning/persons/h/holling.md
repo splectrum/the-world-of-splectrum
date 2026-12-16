@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "C.S. Holling (1930–2019)"
-description: "Canadian ecologist — ecological resilience, the adaptive cycle, panarchy, and the argument that stability and resilience are different things."
+description: "C.S. Holling, Canadian ecologist, set resilience apart from stability and described how ecosystems change through the adaptive cycle and panarchy."
 lastmod: 2026-05-25
 ---
 

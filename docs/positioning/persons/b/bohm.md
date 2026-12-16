@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-05-28
 title: "David Bohm (1917–1992)"
-description: "American-British physicist — Bohmian mechanics, the pilot-wave interpretation of quantum mechanics, the implicate order, wholeness and fragmentation."
+description: "David Bohm, American-British physicist, gave quantum mechanics a deterministic pilot-wave theory and wrote on wholeness and the implicate order."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Bohm

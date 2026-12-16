@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-05-27
 title: "Ernst Cassirer (1874–1945)"
-description: "German philosopher — the philosophy of symbolic forms, the animal symbolicum, neo-Kantianism, substance and function, the Davos debate with Heidegger."
+description: "Ernst Cassirer, German philosopher of symbolic forms, held that the mind makes its worlds through language, myth, art and science, each on its own terms."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Cassirer

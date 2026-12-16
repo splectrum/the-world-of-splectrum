@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-05-27
 title: "Francis Hutcheson (1694–1746)"
-description: "Irish-Scottish philosopher — moral sense theory, the internal sense of beauty, the greatest happiness principle, the teacher of Adam Smith."
+description: "Francis Hutcheson, Irish-Scottish philosopher and teacher of Adam Smith, grounded moral judgement in a moral sense and beauty in an internal sense."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Hutcheson

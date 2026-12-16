@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-05-15
 title: "Humberto Maturana (1928–2021)"
-description: "Maturana placed cognition inside the organism — perception is not representation but the maintenance of viability. Co-originator of autopoiesis."
+description: "Maturana, co-originator of autopoiesis, placed cognition inside the organism: perception is not representation but the maintenance of viability."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Maturana

@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-06-13
 title: "Mikhail Bakhtin (1895–1975)"
-description: "Russian philosopher and literary theorist — dialogism, the utterance, polyphony, carnival, outsideness, the unfinalisability of the self."
+description: "Mikhail Bakhtin, Russian philosopher and literary theorist, took the utterance as the unit of meaning and wrote on dialogism, polyphony and carnival."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Bakhtin

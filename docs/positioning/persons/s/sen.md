@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-06-13
 title: "Amartya Sen (1933–)"
-description: "Indian economist and philosopher — the capability approach, development as freedom, social choice theory, famine and democracy, the idea of justice."
+description: "Amartya Sen, Indian economist and philosopher, developed the capability approach and wrote on social choice, famine, freedom and the idea of justice."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Sen

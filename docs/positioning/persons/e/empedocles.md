@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-10-05
 title: "Empedocles (c. 494–c. 434 BCE)"
-description: "Greek philosopher — the four elements, love and strife as cosmic forces, the cycle of separation and reunion, the earliest pluralist cosmology."
+description: "Empedocles, Greek philosopher, explained the world as four elements drawn together by Love and driven apart by Strife, in cycles of union and separation."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Empedocles

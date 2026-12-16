@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-05-28
 title: "Peter Richerson (1943–)"
-description: "American evolutionary biologist — dual-inheritance theory (with Boyd), gene-culture coevolution, the ecological basis of cultural evolution."
+description: "Peter Richerson, American evolutionary biologist, developed dual-inheritance theory with Boyd and gave cultural evolution its ecological grounding."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Richerson

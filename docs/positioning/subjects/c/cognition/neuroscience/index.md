@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-08-20
 title: "Cognition — Neuroscience"
-description: "Neuroscience's angle on cognition: the pages under this facet."
+description: "Neuroscience's angle on cognition: three process models of the brain, read as selection over time, workspace competition and a generative model."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Cognition](/positioning/subjects/c/cognition/) > Neuroscience

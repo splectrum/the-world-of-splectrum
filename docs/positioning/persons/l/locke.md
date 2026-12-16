@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-10-27
 title: "John Locke (1632–1704)"
-description: "English philosopher — empiricism, the Essay Concerning Human Understanding, the social contract, natural rights, the tabula rasa."
+description: "John Locke, English empiricist, held that all knowledge comes from experience and that government rests on consent and exists to protect natural rights."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Locke

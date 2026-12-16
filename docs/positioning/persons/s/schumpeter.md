@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-05-28
 title: "Joseph Schumpeter (1883–1950)"
-description: "Austrian-American economist — creative destruction, the entrepreneur as innovator, business cycles, capitalism's self-undermining dynamics."
+description: "Joseph Schumpeter, Austrian-American economist, saw creative destruction by entrepreneurs as the engine of a capitalism that undermines itself."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Schumpeter

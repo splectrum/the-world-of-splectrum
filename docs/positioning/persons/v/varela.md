@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-05-15
 title: "Francisco Varela (1946–2001)"
-description: "Varela moved cognition from representation to enaction — the bringing forth of a world through embodied action. Co-originator of autopoiesis."
+description: "Varela, co-originator of autopoiesis, moved cognition from representation to enaction, the bringing forth of a world through embodied action."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Varela

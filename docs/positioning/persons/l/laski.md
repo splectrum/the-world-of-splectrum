@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-05-27
 title: "Harold Laski (1893–1950)"
-description: "British political theorist — political pluralism, the sovereignty critique, the state as one association among many, democratic socialism."
+description: "Harold Laski, British pluralist political theorist, criticised state sovereignty and saw the state as one association among many, later turning to Marxism."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Laski

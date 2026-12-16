@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-06-13
 title: "Herbert Marcuse (1898–1979)"
-description: "German-American philosopher — one-dimensional man, the Great Refusal, the aesthetic dimension, Eros and civilisation, critical theory."
+description: "Herbert Marcuse, German-American philosopher of critical theory, criticised one-dimensional society and saw in art the refusal of what is."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Marcuse

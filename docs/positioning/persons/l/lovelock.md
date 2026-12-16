@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-05-28
 title: "James Lovelock (1919–2022)"
-description: "British independent scientist — the Gaia hypothesis, Earth system science, the electron capture detector, atmospheric chemistry, planetary self-regulation."
+description: "James Lovelock, British independent scientist, proposed the Gaia hypothesis of a self-regulating Earth and invented the electron capture detector."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Lovelock

@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-10-24
 title: "Arthur Schopenhauer (1788–1860)"
-description: "German philosopher — the world as will and representation, structural pessimism, aesthetic contemplation, music, compassion, the denial of the will."
+description: "Arthur Schopenhauer, German philosopher, saw the world as will and representation, with release in art, compassion and the denial of the will."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Schopenhauer

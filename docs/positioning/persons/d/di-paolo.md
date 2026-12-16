@@ -1,13 +1,13 @@
 ---
 layout: default
 lastmod: 2026-07-03
-title: "Ezequiel Di Paolo (b. 1970)"
+title: "Ezequiel Di Paolo (1970–)"
 description: "Ezequiel Di Paolo's enactive approach to mind and life: adaptivity added to autopoiesis, and participatory sense-making, developed with Hanne De Jaegher."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Di Paolo
 
-# Ezequiel Di Paolo (b. 1970)
+# Ezequiel Di Paolo (1970–)
 
 Di Paolo is one of the leading developers of the [enactive approach](/positioning/subjects/e/enactivism/) to cognition — the view, founded by [Varela](/positioning/persons/v/varela/), Thompson, and Rosch, that the mind is not a representation of a pre-given world but the sense-making activity of an autonomous, living, embodied agent in dynamic coupling with its environment. He did not found the tradition; he deepened it, in three directions that have become reference points. He argued that the self-production of life (autopoiesis) is not by itself enough to ground meaning, and added *adaptivity*. With Hanne De Jaegher he developed *participatory sense-making*, the claim that social understanding is generated in the interaction between agents rather than inside either of their heads. And with De Jaegher and Elena Cuffari he extended the same continuum up into language, the *linguistic body*.
 

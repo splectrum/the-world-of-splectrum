@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-05-26
 title: "Hannah Arendt (1906–1975)"
-description: "German-born American political theorist — plurality as the human condition, the vita activa, the origins of totalitarianism, the banality of evil."
+description: "Hannah Arendt, German-born American political theorist, wrote on human plurality, the vita activa, the origins of totalitarianism and the banality of evil."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Arendt

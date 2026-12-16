@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-10-24
 title: "Jay Garfield (1955–)"
-description: "American philosopher — Nāgārjuna translation and commentary, cross-cultural philosophy, Madhyamaka and Western philosophy, the philosophy of emptiness."
+description: "Jay Garfield, American philosopher, translates and comments on Nāgārjuna and brings Madhyamaka into conversation with Western philosophy."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Garfield

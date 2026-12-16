@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-05-28
 title: "E. O. Wilson (1929–2021)"
-description: "American biologist — Sociobiology, island biogeography, the ants, biodiversity advocacy, and a late-career turn to group selection."
+description: "E. O. Wilson, American biologist, worked on ants, island biogeography and sociobiology, championed biodiversity and turned late to group selection."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Wilson

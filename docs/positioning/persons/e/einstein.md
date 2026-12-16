@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-05-28
 title: "Albert Einstein (1879–1955)"
-description: "German-born physicist — special and general relativity, the photoelectric effect, Brownian motion, the EPR paradox, and the debate over quantum mechanics."
+description: "Albert Einstein, German-born physicist, developed special and general relativity, explained the photoelectric effect and disputed quantum mechanics."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Einstein

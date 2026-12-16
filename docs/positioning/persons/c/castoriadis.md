@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-06-13
 title: "Cornelius Castoriadis (1922–1997)"
-description: "Greek-French philosopher — the imaginary institution of society, radical imagination, autonomy as conscious self-institution, the social imaginary."
+description: "Cornelius Castoriadis, Greek-French philosopher, held that societies create themselves through the imaginary, and that autonomy is doing so consciously."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Castoriadis

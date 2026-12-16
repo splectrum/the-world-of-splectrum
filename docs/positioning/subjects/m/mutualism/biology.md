@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-05-17
 title: "Mutualism in biology"
-description: "Mutualism in biology — the ecological concept, game-theoretic and evolutionary framings, complex adaptive systems perspectives, and current research."
+description: "Mutualism in biology, from the ecological concept through game theory and evolutionary biology to complex adaptive systems and current research."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Mutualism](/positioning/subjects/m/mutualism/) > Biology

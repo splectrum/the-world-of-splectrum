@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-08-22
 title: "Zhuangzi (c. 369–286 BCE)"
-description: "Daoist philosopher — the craftsman stories and knowing in skilled doing, wu-wei, the equality of things, the butterfly dream, words as fish traps."
+description: "Zhuangzi, Daoist philosopher, located knowing in skilled doing through his craftsman stories, and wrote of the butterfly dream and the equality of things."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Zhuangzi

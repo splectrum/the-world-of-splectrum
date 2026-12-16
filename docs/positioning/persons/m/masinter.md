@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-06-26
 title: "Larry Masinter"
-description: "American computer scientist — co-author of the URI specifications and a long-standing contributor to internet and web standards at Xerox PARC and Adobe."
+description: "Larry Masinter, American computer scientist at Xerox PARC and Adobe, co-authored the URI specifications and contributed for decades to web standards."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Masinter

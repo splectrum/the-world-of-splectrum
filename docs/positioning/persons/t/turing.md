@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-07-03
 title: "Alan Turing (1912–1954)"
-description: "British mathematician — the Turing machine, computability, the Entscheidungsproblem, the Turing test, codebreaking, morphogenesis."
+description: "Alan Turing, British mathematician, defined computability with the Turing machine and worked on codebreaking, the Turing test and morphogenesis."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Turing

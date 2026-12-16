@@ -1,13 +1,13 @@
 ---
 layout: default
 lastmod: 2026-08-22
-title: "Michael Levin (b. 1969)"
+title: "Michael Levin (1969–)"
 description: "American developmental biologist: the bioelectric code, pattern memory in planaria, xenobots, and the TAME framework of cognition as a scale of agency."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Levin
 
-# Michael Levin (b. 1969)
+# Michael Levin (1969–)
 
 Levin studies how bodies know what shape to be. His central finding is that resting membrane-voltage patterns across ordinary, non-neural tissue act as instructive signals for growth and form — a bioelectric layer of control above the genome, readable and rewritable. From that base his lab has produced some of the most striking results in modern biology: flatworms whose target anatomy is rewritten so that they regenerate two heads, and keep doing so when re-cut, with the genome untouched; a voltage "prepattern" of the future face visible on a frog embryo before any facial structure forms; and living constructs — xenobots from frog cells, anthrobots from adult human cells — that assemble, move, and in one case replicate, without any genetic modification. Around the experiments he has built a theoretical frame in which cognition is not a binary owned by brains but a continuous scale of agency, with tissues navigating anatomical space the way animals navigate physical space.
 

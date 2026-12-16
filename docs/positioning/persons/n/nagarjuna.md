@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-10-19
 title: "Nāgārjuna (c. 150–c. 250 CE)"
-description: "Indian Buddhist philosopher — śūnyatā (emptiness), dependent origination, the Mūlamadhyamakakārikā, the founding of the Madhyamaka school."
+description: "Nāgārjuna, Indian Buddhist philosopher and founder of Madhyamaka, argued that all things are empty of self-nature because they arise dependently."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Nāgārjuna

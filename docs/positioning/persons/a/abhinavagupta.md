@@ -1,13 +1,13 @@
 ---
 layout: default
 lastmod: 2026-08-20
-title: "Abhinavagupta (c. 950 – c. 1016)"
+title: "Abhinavagupta (c. 950–c. 1016)"
 description: "Kashmiri Shaiva philosopher and aesthetician: the rasa theory of aesthetic experience, sadharanikarana, the Tantraloka, and non-dual recognition."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Abhinavagupta
 
-# Abhinavagupta (c. 950 – c. 1016)
+# Abhinavagupta (c. 950–c. 1016)
 
 Abhinavagupta was the great synthesiser of non-dual Kashmir Shaivism and, in the same lifetime and often the same breath, the thinker who gave Indian aesthetics its most influential form. His two enterprises are continuous. As a Shaiva philosopher he held that all reality is the self-manifestation of a single consciousness that knows itself; as an aesthetician he held that the savouring of art is a generalised, depersonalised state of consciousness — a relish so close to the bliss of recognising that ultimate consciousness that he called it its twin. His commentaries fixed the terms in which the theory of *rasa*, aesthetic flavour, was discussed for the next thousand years, and his vast *Tantraloka* remains the central summa of the Trika system. He worked in Kashmir around the turn of the eleventh century; his dates are not documented but reconstructed from the dated colophons of his own works, which record literary activity from roughly 990 to 1015.
 

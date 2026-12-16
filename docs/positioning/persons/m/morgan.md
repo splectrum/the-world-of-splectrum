@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-05-28
 title: "Thomas Hunt Morgan (1866–1945)"
-description: "American geneticist — the chromosome theory of heredity, Drosophila genetics, sex-linked inheritance, chromosome mapping, the fly room, Nobel Prize 1933."
+description: "Thomas Hunt Morgan, American geneticist, gave the chromosome theory of heredity its experimental proof with Drosophila in the fly room at Columbia."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Morgan

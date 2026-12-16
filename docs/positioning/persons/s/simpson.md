@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-05-27
 title: "George Gaylord Simpson (1902–1984)"
-description: "American paleontologist — Tempo and Mode in Evolution, the integration of paleontology into the Modern Synthesis, adaptive zones, rates of evolution."
+description: "George Gaylord Simpson, American paleontologist, brought the fossil record into the Modern Synthesis with Tempo and Mode in Evolution."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Simpson

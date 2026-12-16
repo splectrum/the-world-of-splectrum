@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Thomas Malthus (1766–1834)"
-description: "English political economist and demographer — the principle of population, moral restraint, and a thirty-year career on rent, demand, and the Corn Laws."
+description: "Thomas Robert Malthus, English political economist, wrote the Essay on the Principle of Population and worked on rent, demand and the Corn Laws."
 lastmod: 2026-05-15
 ---
 

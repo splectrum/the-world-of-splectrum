@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-10-18
 title: "Friedrich Nietzsche (1844–1900)"
-description: "German philosopher — the death of God, the will to power, eternal recurrence, perspectivism, inverted Platonism, the revaluation of all values."
+description: "Friedrich Nietzsche, German philosopher, called for a revaluation of all values through perspectivism, the will to power and eternal recurrence."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Nietzsche

@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-05-26
 title: "David Albert (1954–)"
-description: "American philosopher of physics — the Past Hypothesis, the foundations of statistical mechanics, the measurement problem in quantum mechanics."
+description: "David Albert, American philosopher of physics, works on the Past Hypothesis, the foundations of statistical mechanics and the quantum measurement problem."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Albert

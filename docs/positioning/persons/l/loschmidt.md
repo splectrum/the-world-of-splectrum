@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-05-27
 title: "Josef Loschmidt (1821–1895)"
-description: "Austrian physicist, chemist — the reversibility objection to Boltzmann, Loschmidt's number, molecular size estimation, structural chemistry."
+description: "Josef Loschmidt, Austrian physicist and chemist, raised the reversibility objection to Boltzmann and made the first reliable estimate of molecular size."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Loschmidt

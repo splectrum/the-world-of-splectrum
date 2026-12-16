@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-05-28
 title: "David Deutsch (1953–)"
-description: "British physicist — quantum computing, the universal quantum computer, the Church-Turing-Deutsch principle, constructor theory, the defence of many-worlds."
+description: "David Deutsch, British physicist, described the universal quantum computer, proposed constructor theory and defends the many-worlds interpretation."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Deutsch

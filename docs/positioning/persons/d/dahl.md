@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-05-27
 title: "Robert Dahl (1915–2014)"
-description: "American political scientist — pluralist democracy, polyarchy, Who Governs?, the dispersal of power, the critique of elite theory."
+description: "Robert Dahl, American theorist of pluralist democracy, argued in Who Governs? that power is dispersed among groups and called real democracies polyarchies."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Dahl

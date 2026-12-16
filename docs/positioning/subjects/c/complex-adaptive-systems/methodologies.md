@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-05-25
 title: "CAS — Methodologies"
-description: "The methodologies of complex adaptive systems research — agent-based modeling, genetic algorithms, network analysis, generative simulation."
+description: "How complex adaptive systems are studied from the bottom up, with agent-based models, genetic algorithms, network analysis and generative simulation."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Complex Adaptive Systems](/positioning/subjects/c/complex-adaptive-systems/) > Methodologies

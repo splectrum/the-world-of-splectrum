@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-05-27
 title: "Thomas Hobbes (1588–1679)"
-description: "English philosopher — Leviathan, the social contract, the state of nature, mechanistic materialism, sovereignty."
+description: "Thomas Hobbes, English philosopher, argued in Leviathan from a mechanistic view of human nature to the social contract and an absolute sovereign."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Hobbes

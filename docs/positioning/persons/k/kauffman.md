@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Stuart Kauffman (1939–)"
-description: "American theoretical biologist — self-organisation and 'order for free', autocatalytic sets, NK fitness landscapes, and the adjacent possible."
+description: "Stuart Kauffman, American theoretical biologist, argues that self-organisation gives 'order for free', from autocatalytic sets to the adjacent possible."
 lastmod: 2026-05-28
 ---
 

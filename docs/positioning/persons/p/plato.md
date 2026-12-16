@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-10-19
 title: "Plato (c. 428–348 BCE)"
-description: "Greek philosopher — the theory of Forms, the Republic, the cave, the divided line, mimesis, the banishment of the poets, the Academy."
+description: "Plato, Greek philosopher and founder of the Academy, set out the theory of Forms and, in the Republic, the cave and the banishment of the poets."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Plato

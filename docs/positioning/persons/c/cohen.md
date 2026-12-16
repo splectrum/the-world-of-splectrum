@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-05-27
 title: "Hermann Cohen (1842–1918)"
-description: "German philosopher — Marburg neo-Kantianism, the logic of pure cognition, the productive role of thought, ethical socialism, the philosophy of religion."
+description: "Hermann Cohen, German philosopher and founder of Marburg neo-Kantianism, wrote on the productive role of thought, ethical socialism and religion."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Cohen

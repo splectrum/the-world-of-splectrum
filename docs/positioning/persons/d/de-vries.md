@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-05-28
 title: "Hugo de Vries (1848–1935)"
-description: "Dutch botanist — the rediscovery of Mendel, mutation theory, the concept of the gene as a discrete unit, intracellular pangenesis."
+description: "Hugo de Vries, Dutch botanist, was one of the three rediscoverers of Mendel's laws and argued that new species arise by sudden mutation."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > De Vries

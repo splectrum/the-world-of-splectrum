@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-05-28
 title: "Georgy Gause (1910–1986)"
-description: "Soviet biologist — the competitive exclusion principle (Gause's law), experimental population ecology, The Struggle for Existence, antibiotic discovery."
+description: "Georgy Gause, Soviet biologist, showed by experiment that two species cannot share one limiting resource for long, the competitive exclusion principle."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Gause

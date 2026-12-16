@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-10-27
 title: "Erwin Schrödinger (1887–1961)"
-description: "Austrian physicist — the Schrödinger equation, wave mechanics, What is Life?, negative entropy, and the physicist's question that shaped molecular biology."
+description: "Erwin Schrödinger, Austrian physicist, gave quantum mechanics its wave equation and in What is Life? asked the question that shaped molecular biology."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Schrödinger

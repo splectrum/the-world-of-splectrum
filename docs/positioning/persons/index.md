@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-10-12
 title: "Persons A–Z"
-description: "Thinkers referenced across the positioning section — from Aquinas and Aristotle to Whitehead and Wittgenstein"
+description: "The thinkers referenced across the positioning section, listed from A to Z with their fields and themes, from Aquinas and Aristotle to Wittgenstein."
 ---
 
 [Home](/) > [Positioning](/positioning/) > Persons
@@ -13,7 +13,7 @@ Individual thinkers referenced across the positioning section. Each page present
 
 ## A
 
-- [Abhinavagupta (c. 950–1016)](/positioning/persons/a/abhinavagupta/) · philosopher, aesthetician<span class="kw">rasa as aesthetic experience, sadharanikarana, dhvani and suggestion, non-dual Kashmir Shaivism, the Tantraloka, recognition</span>
+- [Abhinavagupta (c. 950–c. 1016)](/positioning/persons/a/abhinavagupta/) · philosopher, aesthetician<span class="kw">rasa as aesthetic experience, sadharanikarana, dhvani and suggestion, non-dual Kashmir Shaivism, the Tantraloka, recognition</span>
 - [Albert, David (1954–)](/positioning/persons/a/albert/) · philosopher of physics<span class="kw">the Past Hypothesis, foundations of statistical mechanics, the measurement problem, GRW</span>
 - [Alexander, Samuel (1859–1938)](/positioning/persons/a/alexander-s/) · philosopher<span class="kw">Space, Time and Deity, space-time as the stuff of the world, emergent qualities, levels of matter, life and mind, deity, natural piety, emergent evolution</span>
 - [Anderson, Philip (1923–2020)](/positioning/persons/a/anderson/) · physicist<span class="kw">"More is Different", emergence, Anderson localisation, symmetry breaking, Santa Fe Institute</span>
@@ -88,7 +88,7 @@ Individual thinkers referenced across the positioning section. Each page present
 - [De Broglie, Louis (1892–1987)](/positioning/persons/d/de-broglie/) · physicist<span class="kw">wave-particle duality, the de Broglie hypothesis, matter waves, the pilot-wave theory</span>
 - [De Man, Paul (1919–1983)](/positioning/persons/d/de-man/) · literary theorist, critic<span class="kw">the Yale school, rhetoric over grammar, Allegories of Reading, the resistance to theory, the wartime-journalism affair</span>
 - [De Vries, Hugo (1848–1935)](/positioning/persons/d/de-vries/) · botanist<span class="kw">the rediscovery of Mendel, mutation theory, intracellular pangenesis, the concept of the gene</span>
-- [Deleuze, Gilles (1925–1995)](/positioning/persons/d/deleuze/) · philosopher<span class="kw">difference and repetition, the rhizome, multiplicity, assemblages, the fold, immanence</span>
+- [Deleuze, Gilles (1925–1995)](/positioning/persons/d/deleuze/) · philosopher<span class="kw">difference and repetition, the rhizome, assemblages, the fold, immanence</span>
 - [Democritus (c. 460–c. 370 BCE)](/positioning/persons/d/democritus/) · philosopher<span class="kw">atomism, the void, the earliest systematic materialism, plurality of being</span>
 - [Dennett, Daniel (1942–2024)](/positioning/persons/d/dennett/) · philosopher<span class="kw">the intentional stance, Darwin's Dangerous Idea, consciousness explained, universal Darwinism, memes</span>
 - [DeRose, Steven](/positioning/persons/d/derose/) · computer scientist<span class="kw">descriptive markup theory, the first SGML browser (DynaText), co-editor of XPath and XPointer, XML and hypertext, the Text Encoding Initiative</span>
@@ -97,8 +97,8 @@ Individual thinkers referenced across the positioning section. Each page present
 - [Deutsch, David (1953–)](/positioning/persons/d/deutsch/) · physicist<span class="kw">quantum computing, the universal quantum computer, the Church-Turing-Deutsch principle, constructor theory, many-worlds</span>
 - [Dewey, John (1859–1952)](/positioning/persons/d/dewey/) · philosopher<span class="kw">pragmatism, democracy, inquiry as community problem-solving, experience as transaction</span>
 - [DeWitt, Bryce (1923–2004)](/positioning/persons/d/dewitt/) · physicist<span class="kw">the many-worlds revival, the Wheeler-DeWitt equation, quantum gravity, the effective-action method</span>
+- [Di Paolo, Ezequiel (1970–)](/positioning/persons/d/di-paolo/) · cognitive scientist, philosopher<span class="kw">the enactive approach to mind and life, autonomy and sense-making, adaptivity as the addition to autopoiesis, participatory sense-making and interactional autonomy, the linguistic body and the life–language continuity</span>
 - [Dilthey, Wilhelm (1833–1911)](/positioning/persons/d/dilthey/) · philosopher<span class="kw">the human sciences, Verstehen versus Erklären, lived experience and expression, the critique of historical reason, objective spirit</span>
-- [Di Paolo, Ezequiel (b. 1970)](/positioning/persons/d/di-paolo/) · cognitive scientist, philosopher<span class="kw">the enactive approach to mind and life, autonomy and sense-making, adaptivity as the addition to autopoiesis, participatory sense-making and interactional autonomy, the linguistic body and the life–language continuity</span>
 - [Dirac, Paul (1902–1984)](/positioning/persons/d/dirac/) · physicist<span class="kw">the Dirac equation, quantum field theory, antimatter, bra-ket notation, the Principles of Quantum Mechanics</span>
 - [Dobzhansky, Theodosius (1900–1975)](/positioning/persons/d/dobzhansky/) · geneticist, evolutionary biologist<span class="kw">Genetics and the Origin of Species, Modern Synthesis bridge, isolating mechanisms, nothing in biology</span>
 - [Doolittle, W. Ford (1941–)](/positioning/persons/d/doolittle/) · biochemist<span class="kw">the tree-of-life critique, horizontal gene transfer, the web of life, pattern pluralism</span>
@@ -161,7 +161,7 @@ Individual thinkers referenced across the positioning section. Each page present
 - [Hegel, Georg Wilhelm Friedrich (1770–1831)](/positioning/persons/h/hegel/) · philosopher<span class="kw">dialectic, sublation, determinate negation, historical development</span>
 - [Heidegger, Martin (1889–1976)](/positioning/persons/h/heidegger/) · philosopher<span class="kw">the question of being, Dasein, being-in-the-world, disclosure, technology</span>
 - [Heisenberg, Werner (1901–1976)](/positioning/persons/h/heisenberg/) · physicist<span class="kw">matrix mechanics, the uncertainty principle, the Copenhagen interpretation, nuclear physics</span>
-- [Henrich, Joseph](/positioning/persons/h/henrich/) · anthropologist<span class="kw">cumulative culture, the WEIRDest people, cultural evolution, the cultural brain, gene-culture coevolution</span>
+- [Henrich, Joseph](/positioning/persons/h/henrich/) · anthropologist<span class="kw">cumulative culture, the WEIRDest people, cultural evolution, the cultural brain</span>
 - [Henry, Michel (1922–2002)](/positioning/persons/h/henry/) · philosopher<span class="kw">radical immanence, life as self-revelation, material phenomenology, the subjective body, invisible community</span>
 - [Heraclitus (c. 535–c. 475 BCE)](/positioning/persons/h/heraclitus/) · philosopher<span class="kw">flux and constancy, unity of opposites, logos, fire</span>
 - [Hobbes, Thomas (1588–1679)](/positioning/persons/h/hobbes/) · philosopher<span class="kw">Leviathan, the social contract, the state of nature, mechanistic materialism, sovereignty</span>
@@ -295,7 +295,7 @@ Individual thinkers referenced across the positioning section. Each page present
 
 ## R
 
-- [Rancière, Jacques (b. 1940)](/positioning/persons/r/ranciere/) · philosopher<span class="kw">the distribution of the sensible, aesthetics and politics, equality as presupposition, the ignorant schoolmaster, dissensus</span>
+- [Rancière, Jacques (1940–)](/positioning/persons/r/ranciere/) · philosopher<span class="kw">the distribution of the sensible, aesthetics and politics, equality as presupposition, the ignorant schoolmaster, dissensus</span>
 - [Rao, Jun](/positioning/persons/r/rao/) · software engineer<span class="kw">co-creator of Apache Kafka, the distributed-systems core, co-founder of Confluent, Apache committer</span>
 - [Rawls, John (1921–2002)](/positioning/persons/r/rawls/) · political philosopher<span class="kw">A Theory of Justice, the original position, the veil of ignorance, justice as fairness, the difference principle, political liberalism</span>
 - [Reichenbach, Hans (1891–1953)](/positioning/persons/r/reichenbach/) · philosopher of science<span class="kw">the direction of time, branch systems, common cause principle, probability and induction</span>
@@ -358,7 +358,7 @@ Individual thinkers referenced across the positioning section. Each page present
 ## V
 
 - [Van Beneden, Pierre-Joseph (1809–1894)](/positioning/persons/v/van-beneden/) · zoologist, paleontologist<span class="kw">commensalism, mutualism, parasitology, interspecific relations as gradient</span>
-- [van Fraassen, Bas (1941–)](/positioning/persons/v/van-fraassen/) · philosopher of science<span class="kw">constructive empiricism, empirical adequacy, acceptance without belief, the empirical stance, the bad-lot argument, the modal interpretation of quantum mechanics</span>
+- [Van Fraassen, Bas (1941–)](/positioning/persons/v/van-fraassen/) · philosopher of science<span class="kw">constructive empiricism, empirical adequacy, acceptance without belief, the empirical stance, the bad-lot argument, the modal interpretation of quantum mechanics</span>
 - [Varela, Francisco (1946–2001)](/positioning/persons/v/varela/) · biologist, cognitive scientist<span class="kw">autopoiesis, enactivism, neurophenomenology, the embodied mind</span>
 - [Veblen, Thorstein (1857–1929)](/positioning/persons/v/veblen/) · economist, sociologist<span class="kw">institutional economics, conspicuous consumption, the leisure class, "Why is economics not an evolutionary science?"</span>
 - [Voloshinov, Valentin (1895–1936)](/positioning/persons/v/voloshinov/) · linguist, Marxist theorist<span class="kw">the sign as social and ideological, multiaccentuality, Marxism and the Philosophy of Language, the Bakhtin Circle and the authorship dispute</span>

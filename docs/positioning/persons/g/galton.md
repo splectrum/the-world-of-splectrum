@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-05-27
 title: "Francis Galton (1822–1911)"
-description: "British polymath — coined 'eugenics', regression to the mean, correlation, the biometric programme, hereditary genius, fingerprint identification."
+description: "Francis Galton, British polymath, coined the word 'eugenics' and developed regression to the mean and correlation to measure human heredity."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Galton
