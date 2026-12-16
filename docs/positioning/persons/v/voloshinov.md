@@ -37,10 +37,6 @@ Voloshinov's name carries a dispute that has shadowed his work since the 1970s. 
 
 The question is genuinely unresolved, and the evidence on each side is thin. The case for Bakhtin's authorship rests largely on later testimony and anecdote (Ivanov's reported conversations; an alleged copyright declaration); the manuscripts are lost. Against it, Gary Saul Morson and Caryl Emerson, among others, have argued that there is no real case to answer and that Voloshinov and Medvedev should be read as the authors of their own books — a view now widely held — while a middle position treats the disputed texts as the collaborative product of the Circle, written up by their signatories. What is not in doubt is that the works belong to a shared intellectual world; what form Voloshinov's authorship took within it is the open question.
 
-## Where Voloshinov stops
-
-Voloshinov made the sign irreducibly social: meaning is an event between people, not a possession of either the system or the individual mind. His Marxism then binds that tightly to a single axis: the life of the sign is read as the conflict of *class* accents, the word as an arena of the *class* struggle. The binding is the boundary. And the account stayed a programme rather than a system: Voloshinov died at forty with the project a sketch, its fuller development left to others in the Circle and, after them, to the long argument over who had written what.
-
 ---
 
 ## Key works

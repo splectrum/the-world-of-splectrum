@@ -63,12 +63,6 @@ Path analysis is a precursor to modern structural equation modelling. Wright's i
 
 ---
 
-## Where Wright stops
-
-Wright's programme is populational and structural. It works at the level of gene frequencies in subdivided populations, with the interaction of drift, selection, and migration as the driving forces. Like Fisher's programme, it abstracts away the organism — the developmental and ecological reality between genotype and fitness is not part of the formal framework. The distinctive limitation is the shifting balance theory's dependence on specific population-structural conditions (small demes, partial isolation) that may not be typical of the species where most adaptation occurs. Whether population structure plays the creative role Wright assigned it remains the open question his programme leaves behind.
-
----
-
 ## Key works
 
 - Wright, S., "Correlation and causation," *Journal of Agricultural Research* 20 (1921) — path analysis

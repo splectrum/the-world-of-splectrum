@@ -38,7 +38,7 @@ Whitehead (pilot, 2026-11-25), Heidegger, Wittgenstein, Rorty (2026-11-27/28), S
 | 9 | [Aristotle (384–322 BCE)](/positioning/persons/a/aristotle/) | 4 | 2026-10-27 | site review B: unnecessary detail (first targets); site review A10: report only what he held; the page-voice argument for the subordination thesis goes; no entry on the logic or the politics; who presses the exclusions (women, slaves) (closers 1) |
 | 10 | [Ludwig Boltzmann (1844–1906)](/positioning/persons/b/boltzmann/) | 4 | 2026-05-26 |  |
 | 11 | [Rolf Landauer (1927–1999)](/positioning/persons/l/landauer/) | 4 | 2026-05-27 | site review B: contradiction to resolve: against the thermodynamics subject (with Maxwell, Bennett); does not name Wolpert (gaps run); lead, "completed the resolution" and the index keyword still say resolved, against Earman and Norton; the demon consequence is Bennett's on the subject page, Landauer's on maxwell l.46 (closers 5) |
-| 12 | [Sara Imari Walker](/positioning/persons/w/walker/) | 4 | 2026-11-08 |  |
+| 12 | [Sara Imari Walker](/positioning/persons/w/walker/) | 4 | 2026-11-08 | critics' paragraph proposed (corrections-slice-9.md); no named critic of the Einstein and time framing on the site (closers 9) |
 | 13 | [Abhinavagupta (c. 950 – c. 1016)](/positioning/persons/a/abhinavagupta/) | 3 | 2026-08-20 | site review A10: report only what he held; the page-voice argument for the subordination thesis goes |
 | 14 | [Gregory Bateson (1904–1980)](/positioning/persons/b/bateson/) | 3 | 2026-05-28 |  |
 | 15 | [Robert Brandom (1950–)](/positioning/persons/b/brandom/) | 3 | 2026-05-15 |  |
@@ -57,7 +57,7 @@ Whitehead (pilot, 2026-11-25), Heidegger, Wittgenstein, Rorty (2026-11-27/28), S
 | 28 | [Jean Piaget (1896–1980)](/positioning/persons/p/piaget/) | 3 | 2026-07-03 | affect as energetics and the epistemic subject unsourced; "kept a foot in realism" (constructivism) not on his page (closers 7) |
 | 29 | [Claude Shannon (1916–2001)](/positioning/persons/s/shannon/) | 3 | 2026-05-28 | site review B: unnecessary detail (first targets); semantic information (Bar-Hillel and Carnap) as reception, unchecked (closer pilot) |
 | 30 | [Michael Tomasello (1950–)](/positioning/persons/t/tomasello/) | 3 | 2026-07-03 | site review B: unnecessary detail (first targets); quotation waiting for Jules (corrections-slice-8.md); two self-stated limits cut, unsourced; page voice in Disputes (closers 8) |
-| 31 | [Lev Vygotsky (1896–1934)](/positioning/persons/v/vygotsky/) | 3 | 2026-06-28 | site review B: unnecessary detail (first targets) |
+| 31 | [Lev Vygotsky (1896–1934)](/positioning/persons/v/vygotsky/) | 3 | 2026-06-28 | site review B: unnecessary detail (first targets); Kozulin misquoted, waiting for Jules (corrections-slice-9.md); "several Vygotskys" unsourced; a sentence where the page speaks of itself (closers 9) |
 | 32 | [Thomas Aquinas (1225–1274)](/positioning/persons/a/aquinas/) | 2 | 2026-10-27 | presser of the evolutionary objection to natural law; Hume on infinite regress not on Hume's page; critics of the fourth way (closers 1) |
 | 33 | [Mikhail Bakhtin (1895–1975)](/positioning/persons/b/bakhtin/) | 2 | 2026-06-13 | arrested 1929 here, 1928 on the dialogism page (closers 1) |
 | 34 | [Isaiah Berlin (1909–1997)](/positioning/persons/b/berlin/) | 2 | 2026-05-26 | Crowder's dilemma: check at source; Taylor's essay without reference (closer pilot) |
@@ -92,10 +92,10 @@ Whitehead (pilot, 2026-11-25), Heidegger, Wittgenstein, Rorty (2026-11-27/28), S
 | 63 | [Edith Stein (1891–1942)](/positioning/persons/s/stein/) | 2 | 2026-11-21 |  |
 | 64 | [Bas van Fraassen (1941–)](/positioning/persons/v/van-fraassen/) | 2 | 2026-09-07 | who charges that voluntarism permits too much; last sentence of the quantum mechanics entry is page voice (closers 8) |
 | 65 | [Francisco Varela (1946–2001)](/positioning/persons/v/varela/) | 2 | 2026-05-15 | quotation waiting for Jules (corrections-slice-8.md); scaling-up critics unnamed; revised edition 2016 or 2017 (closers 8) |
-| 66 | [Jakob von Uexküll (1864–1944)](/positioning/persons/v/von-uexkull/) | 2 | 2026-06-24 | "anticipated" l.22 (gaps run) |
-| 67 | [David Wolpert](/positioning/persons/w/wolpert/) | 2 | 2026-09-15 |  |
+| 66 | [Jakob von Uexküll (1864–1944)](/positioning/persons/v/von-uexkull/) | 2 | 2026-06-24 | "anticipated" l.22 (gaps run); date of *Bedeutungslehre* waiting for Jules (corrections-slice-9.md); no scientific critic; merleau-ponty l.38 has a critique (closers 9) |
+| 67 | [David Wolpert](/positioning/persons/w/wolpert/) | 2 | 2026-09-15 | no reception on the site (closers 9) |
 | 68 | [Dan Zahavi (1967–)](/positioning/persons/z/zahavi/) | 2 | 2026-11-21 | could note that he wrote the SEP's Husserl entry (2025); optional, Jules's call (Husserl round) |
-| 69 | [Zhuangzi (c. 369–286 BCE)](/positioning/persons/z/zhuangzi/) | 2 | 2026-08-22 | site review B: lead to be selected by SPLectrum's use |
+| 69 | [Zhuangzi (c. 369–286 BCE)](/positioning/persons/z/zhuangzi/) | 2 | 2026-08-22 | site review B: lead to be selected by SPLectrum's use; no critic; Xunzi's "blinkered by Heaven" is on confucians.md l.20 (closers 9) |
 | 70 | [David Albert (1954–)](/positioning/persons/a/albert/) | 1 | 2026-05-26 | "some physicists" unnamed (Carroll?); Earman and Price against the Past Hypothesis, carried on the thermodynamics pages, missing here (closers 1) |
 | 71 | [Samuel Alexander (1859–1938)](/positioning/persons/a/alexander-s/) | 1 | 2026-09-30 |  |
 | 72 | [Philip Anderson (1923–2020)](/positioning/persons/a/anderson/) | 1 | 2026-05-27 | site review B: contradiction to resolve: internal contradiction; Kim's "trivially true / incoherently strong" dilemma has no source; Santa Fe caution and funding influence unsourced; "not derivable even in principle" (lead) against "in principle derivable" (body); "stated but not formalised" to be sourced (closers 1) |
@@ -117,7 +117,7 @@ Whitehead (pilot, 2026-11-25), Heidegger, Wittgenstein, Rorty (2026-11-27/28), S
 | 88 | [David Chalmers (1966–)](/positioning/persons/c/chalmers/) | 1 | 2026-09-09 | where he states the price of the position (*The Conscious Mind*? unchecked) (closers 2) |
 | 89 | [Noam Chomsky (1928–)](/positioning/persons/c/chomsky/) | 1 | 2026-07-17 |  |
 | 90 | [Benedetto Croce (1866–1952)](/positioning/persons/c/croce/) | 1 | 2026-06-11 | site review A10: report only what he held; the page-voice argument for the subordination thesis goes; "as one critic put it, 'a domain of fancy…'" has no source (closer pilot) |
-| 91 | [Lee Cronin (1973–)](/positioning/persons/c/cronin/) | 1 | 2026-05-26 | named critics of assembly theory (Zenil, Hazen, Benner, Tour) missing (closers 2) |
+| 91 | [Lee Cronin (1973–)](/positioning/persons/c/cronin/) | 1 | 2026-05-26 | named critics of assembly theory (Zenil, Hazen, Benner, Tour) missing (closers 2); no critic named on the page (closers 9) |
 | 92 | [Louis de Broglie (1892–1987)](/positioning/persons/d/de-broglie/) | 1 | 2026-05-28 | Nobel 1929 "three years after" confirmation the page dates to 1927; "biographers" unnamed (closers 2) |
 | 93 | [Émile Durkheim (1858–1917)](/positioning/persons/d/durkheim/) | 1 | 2026-09-09 | who presses structure and agency (Giddens? Archer? unchecked) (closers 3) |
 | 94 | [Arthur Eddington (1882–1944)](/positioning/persons/e/eddington/) | 1 | 2026-05-27 | Chandrasekhar quotation unsourced, their 1935 dispute missing; critics of the idealism unnamed (closers 3) |
@@ -154,9 +154,9 @@ Whitehead (pilot, 2026-11-25), Heidegger, Wittgenstein, Rorty (2026-11-27/28), S
 | 125 | [Baruch Spinoza (1632–1677)](/positioning/persons/s/spinoza/) | 1 | 2026-05-15 | page-voice verdict "Bergson's creative evolution restored genuine novelty" (Bergson round); site review B: lead to be selected by SPLectrum's use; Hegel's phrase waiting for Jules (corrections-slice-8.md); no critical reception left: Hegel's objection (*Science of Logic* § 204, Miller), Leibniz (leibniz l.24) (closers 8) |
 | 126 | [Charles Taylor (1931–)](/positioning/persons/t/taylor/) | 1 | 2026-06-13 | no reception on the page; his critique of negative liberty, told on Berlin's page, is missing (closer pilot) |
 | 127 | [John B. Watson (1878–1958)](/positioning/persons/w/watson/) | 1 | 2026-06-28 | site review B: unnecessary detail (first targets) |
-| 128 | [Bernard Williams (1929–2003)](/positioning/persons/w/williams-b/) | 1 | 2026-07-03 |  |
+| 128 | [Bernard Williams (1929–2003)](/positioning/persons/w/williams-b/) | 1 | 2026-07-03 | critics of "no constructive alternative" unnamed; Korsgaard lumped with McDowell; McDowell linked twice (closers 9) |
 | 129 | [David B. Wong (1949–)](/positioning/persons/w/wong/) | 1 | 2026-10-12 |  |
-| 130 | [Ernst Zermelo (1871–1953)](/positioning/persons/z/zermelo/) | 1 | 2026-05-27 |  |
+| 130 | [Ernst Zermelo (1871–1953)](/positioning/persons/z/zermelo/) | 1 | 2026-05-27 | his 1896 rejoinder to Boltzmann and his post with Planck missing (closers 9) |
 
 ## No SPLectrum-side inbound
 
@@ -322,24 +322,24 @@ Linked only from other person or subject pages. Last in the cycle, or raised und
 | [Peter Turchin (1957–)](/positioning/persons/t/turchin/) | 2026-09-30 |  |
 | [Alan Turing (1912–1954)](/positioning/persons/t/turing/) | 2026-07-03 | "no public recognition" against OBE and FRS; those who dispute Penrose can be named from penrose.md (closers 8) |
 | [Pierre-Joseph van Beneden (1809–1894)](/positioning/persons/v/van-beneden/) | 2026-05-15 | two misquotations waiting for Jules (corrections-slice-8.md); no critical reception; mutualism index l.20 dates the English edition 1875 (1876) (closers 8) |
-| [Thorstein Veblen (1857–1929)](/positioning/persons/v/veblen/) | 2026-05-28 |  |
-| [Valentin Voloshinov (1895–1936)](/positioning/persons/v/voloshinov/) | 2026-06-22 | site review B: unnecessary detail (first targets) |
-| [Karl Ernst von Baer (1792–1876)](/positioning/persons/v/von-baer/) | 2026-05-28 |  |
+| [Thorstein Veblen (1857–1929)](/positioning/persons/v/veblen/) | 2026-05-28 | quotations waiting for Jules (corrections-slice-9.md); mainstream economists and Galbraith's words unsourced (closers 9) |
+| [Valentin Voloshinov (1895–1936)](/positioning/persons/v/voloshinov/) | 2026-06-22 | site review B: unnecessary detail (first targets); no reception of the ideas, only the authorship dispute (closers 9) |
+| [Karl Ernst von Baer (1792–1876)](/positioning/persons/v/von-baer/) | 2026-05-28 | Haeckel anachronism waiting for Jules (corrections-slice-9.md) (closers 9) |
 | [Heinz von Foerster (1911–2002)](/positioning/persons/v/von-foerster/) | 2026-07-03 | "anticipated" l.34; he declined the label radical constructivist (Müller) (gaps run) |
-| [Ernst von Glasersfeld (1917–2010)](/positioning/persons/v/von-glasersfeld/) | 2026-07-03 | "research associate at … Biological Computer Laboratory" to be checked (See also review) |
+| [Ernst von Glasersfeld (1917–2010)](/positioning/persons/v/von-glasersfeld/) | 2026-07-03 | "research associate at … Biological Computer Laboratory" to be checked (See also review); closer kept whole, critics unnamed (also on constructivism.md) (closers 9) |
 | [John von Neumann (1903–1957)](/positioning/persons/v/von-neumann/) | 2026-05-26 |  |
-| [Elisabeth Vrba (1942–2025)](/positioning/persons/v/vrba/) | 2026-05-28 | site review A9: unlinked; hook: exaptation, turnover pulse, to be linked from the subject or ring that uses it; "anticipated" l.50 (gaps run) |
-| [Alfred Russel Wallace (1823–1913)](/positioning/persons/w/wallace/) | 2026-05-28 | site review B: unnecessary detail (first targets) |
+| [Elisabeth Vrba (1942–2025)](/positioning/persons/v/vrba/) | 2026-05-28 | site review A9: unlinked; hook: exaptation, turnover pulse, to be linked from the subject or ring that uses it; "anticipated" l.50 (gaps run); opening and preadaptation waiting for Jules (corrections-slice-9.md); who presses biotic interactions; her reply to Behrensmeyer missing (closers 9) |
+| [Alfred Russel Wallace (1823–1913)](/positioning/persons/w/wallace/) | 2026-05-28 | site review B: unnecessary detail (first targets); "a prisoner of scientific parentheses" source not found; Darwin's reply in his own words missing (closers 9) |
 | [John Archibald Wheeler (1911–2008)](/positioning/persons/w/wheeler/) | 2026-05-28 | site review A9: unlinked; hook: "it from bit", to be linked from the subject or ring that uses it |
-| [David Wheeler (1927–2004)](/positioning/persons/w/wheeler-d/) | 2026-05-27 |  |
+| [David Wheeler (1927–2004)](/positioning/persons/w/wheeler-d/) | 2026-05-27 | no reception; Burrows–Wheeler transform and TEA missing; "first assembler" unqualified (closers 9) |
 | [Leslie White (1900–1975)](/positioning/persons/w/white-l/) | 2026-09-30 |  |
 | [Norbert Wiener (1894–1964)](/positioning/persons/w/wiener/) | 2026-05-26 |  |
 | [George C. Williams (1926–2010)](/positioning/persons/w/williams/) | 2026-05-26 |  |
-| [E. O. Wilson (1929–2021)](/positioning/persons/w/wilson/) | 2026-05-28 |  |
-| [David Sloan Wilson (1949–)](/positioning/persons/w/wilson-ds/) | 2026-05-28 |  |
-| [Jessica Wilson (c. 1965–)](/positioning/persons/w/wilson-jm/) | 2026-09-09 |  |
-| [Carl Woese (1928–2012)](/positioning/persons/w/woese/) | 2026-05-27 |  |
-| [Stephen Wolfram (1959–)](/positioning/persons/w/wolfram/) | 2026-06-13 |  |
-| [Sewall Wright (1889–1988)](/positioning/persons/w/wright/) | 2026-05-26 | "anticipated" l.62 (gaps run) |
+| [E. O. Wilson (1929–2021)](/positioning/persons/w/wilson/) | 2026-05-28 | Kitcher's critique (kitcher l.40) missing (closers 9) |
+| [David Sloan Wilson (1949–)](/positioning/persons/w/wilson-ds/) | 2026-05-28 | opening waiting for Jules (corrections-slice-9.md); Joseph Heath as critic not confirmed; critics of cultural group selection unnamed (closers 9) |
+| [Jessica Wilson (c. 1965–)](/positioning/persons/w/wilson-jm/) | 2026-09-09 | her position on free will missing, proposed (corrections-slice-9.md) (closers 9) |
+| [Carl Woese (1928–2012)](/positioning/persons/w/woese/) | 2026-05-27 | date of the progenote waiting for Jules (corrections-slice-9.md); his reply on horizontal transfer unsourced (closers 9) |
+| [Stephen Wolfram (1959–)](/positioning/persons/w/wolfram/) | 2026-06-13 | critics unnamed throughout (closers 9) |
+| [Sewall Wright (1889–1988)](/positioning/persons/w/wright/) | 2026-05-26 | "anticipated" l.62 (gaps run); "Defenders argue" unnamed (closers 9) |
 | [V. C. Wynne-Edwards (1906–1997)](/positioning/persons/w/wynne-edwards/) | 2026-05-26 | site review A9: unlinked; hook: group selection, to be linked from the subject or ring that uses it; Maynard Smith (1964) and Lack as respondents, unchecked; "Wilson person page" links E. O. Wilson, the revival is D. S. Wilson's (closer pilot) |
-| [Hector Zenil (1979–)](/positioning/persons/z/zenil/) | 2026-05-26 |  |
+| [Hector Zenil (1979–)](/positioning/persons/z/zenil/) | 2026-05-26 | "since 2022" in the lead against "since 2024" in the body; the 2025 reply claims more than we give (a different complexity class); paper of 2018 in *Royal Society Open Science* missing (closers 9) |

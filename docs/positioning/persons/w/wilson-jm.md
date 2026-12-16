@@ -33,12 +33,6 @@ Born around 1965 (estimated from her 1987 BA; no published birth year). Her rout
 
 ---
 
-## Where Wilson stops
-
-The framework classifies; it does not adjudicate instances. Whether anything actual is strongly emergent — whether consciousness, in particular, has a power its base lacks — the framework poses as an empirical-cum-philosophical question and deliberately does not settle; *Metaphysical Emergence* surveys the candidate cases and leaves the strongest contested. And the framework's reach is bounded by its currency: features individuated by their powers. What a powers-vocabulary cannot capture — if anything — falls outside the taxonomy by construction, a boundary she treats as the framework's discipline rather than a defect.
-
----
-
 ## Key works
 
 - "How Superduper Does a Physicalist Supervenience Need to Be?" *Philosophical Quarterly* (1999) — the early statement of the more-than-supervenience demand

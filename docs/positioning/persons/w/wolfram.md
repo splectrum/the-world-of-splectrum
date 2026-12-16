@@ -15,7 +15,7 @@ Wolfram's central claim is that the universe is a computation — that simple ru
 
 Born in London in 1959. He published his first physics paper at fifteen, earned a PhD in theoretical physics from Caltech at twenty, and received a MacArthur Fellowship at twenty-one. His early academic work on cellular automata and complexity — conducted at Caltech and the Institute for Advanced Study in Princeton — established the research programme he has pursued since.
 
-In 1987 he founded Wolfram Research and created [Mathematica](https://en.wikipedia.org/wiki/Mathematica), a computational software system that became a standard tool across science and engineering. The commercial success of Wolfram Research gave him the independence to pursue his research outside the academic system — *A New Kind of Science* was self-published after a decade of largely solitary work. He later developed the Wolfram Language and Wolfram Alpha. The combination of genuine technical achievement, commercial ambition, and sweeping claims has made him a polarising figure: admired for the tools, contested on the science.
+In 1987 he founded Wolfram Research and created [Mathematica](https://en.wikipedia.org/wiki/Mathematica), a computational software system that became a standard tool across science and engineering. The commercial success of Wolfram Research gave him the independence to pursue his research outside the academic system — *A New Kind of Science* was self-published after a decade of largely solitary work. He later developed the Wolfram Language and Wolfram Alpha. The combination of genuine technical achievement, commercial ambition, and sweeping claims has made him a polarising figure: admired for the tools, contested on the science. Wolfram positions *A New Kind of Science* as a paradigm shift — a replacement for equation-based science. Most working scientists have treated it as an addition — cellular automata and computational models as useful tools alongside, not replacing, differential equations, statistical mechanics, and evolutionary theory. The tools (Mathematica, the Wolfram Language) have been widely adopted; the paradigm claim has not.
 
 ---
 
@@ -40,14 +40,6 @@ If computational irreducibility is widespread in nature, it has consequences for
 The [Wolfram Physics Project](https://en.wikipedia.org/wiki/Wolfram_Physics_Project) (2020–) proposes a specific computational model of fundamental physics. The universe is a hypergraph — a network of abstract relations — rewritten by simple rules. Space emerges from the large-scale structure of the hypergraph. Time emerges from the sequence of rule applications. Causal structure emerges from the dependencies between updates. Wolfram claims that general relativity emerges from the large-scale curvature of the hypergraph, and that quantum mechanics emerges from the branching structure of the multiway graph (the graph of all possible rule applications).
 
 The project is ambitious and contested. Sympathetic physicists (notably Jonathan Gorard) have developed some of the mathematical connections to established physics. Critics have questioned whether the claimed derivations of general relativity and quantum mechanics are rigorous, whether the framework makes testable predictions, and whether the "simple rule" claim is meaningful (the simplicity of the rule may be offset by the complexity of the initial conditions or the interpretation).
-
----
-
-## Where Wolfram stops
-
-The computational universe thesis — nature as computation — faces a boundary question: is it an ontological claim (the universe really is a computation) or a methodological one (computation is a useful way to model nature)? Wolfram tends toward the ontological reading, but the evidence — that simple programs produce complex behaviour — supports the methodological reading equally well. The question is whether "the universe computes" adds explanatory content beyond "the universe can be modelled computationally," and this remains open.
-
-The programme's relationship to the rest of science is the other boundary. Wolfram positions *A New Kind of Science* as a paradigm shift — a replacement for equation-based science. Most working scientists have treated it as an addition — cellular automata and computational models as useful tools alongside, not replacing, differential equations, statistical mechanics, and evolutionary theory. The tools (Mathematica, the Wolfram Language) have been widely adopted; the paradigm claim has not. Whether this reflects the conservatism of established science or the gap between the programme's ambition and its delivered results is assessed differently depending on where one stands.
 
 ---
 

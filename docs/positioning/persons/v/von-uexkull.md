@@ -23,13 +23,7 @@ Uexküll reconceived the organism's relation to its world. Against a biology tha
 
 **The tick.** His best-known illustration. The tick, waiting on a stem, lives in a world of three signs: the butyric acid in mammalian sweat, which makes it drop; warmth at around 37°C, telling it it has landed on a host; and bare skin, which it searches out to bore in. A whole, sufficient world built from three cues — the Umwelt at its starkest.
 
-**A theory of meaning (*Bedeutungslehre*).** In the essay appended to the 1934 *Foray*, Uexküll generalised the Umwelt into a doctrine of meaning: organism and world are tuned to each other like the two halves of a duet, and nature is composed as a meaningful whole — a "Plan." On this basis he rejected Darwinism, holding that natural selection could not account for the planful fit between creature and world.
-
----
-
-## Where von Uexküll stops
-
-The Umwelt is built one organism at a time. And the fit he describes rests on a designed "Plan"; how such fit could arise without one he answered by rejecting the question rather than replacing it. Later workers kept the Umwelt and the functional circle while setting the Plan aside, carrying sign-relations across the whole of the living world in the [biosemiotics](/positioning/subjects/b/biosemiotics/) his work seeded.
+**A theory of meaning (*Bedeutungslehre*).** In the essay appended to the 1934 *Foray*, Uexküll generalised the Umwelt into a doctrine of meaning: organism and world are tuned to each other like the two halves of a duet, and nature is composed as a meaningful whole — a "Plan." On this basis he rejected Darwinism, holding that natural selection could not account for the planful fit between creature and world. Later workers kept the Umwelt and the functional circle while setting the Plan aside, carrying sign-relations across the whole of the living world in the [biosemiotics](/positioning/subjects/b/biosemiotics/) his work seeded.
 
 ---
 

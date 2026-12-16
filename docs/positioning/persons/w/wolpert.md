@@ -51,12 +51,6 @@ With [Kolchinsky](/positioning/persons/k/kolchinsky/) he co-authored the 2018 de
 
 ---
 
-## Where Wolpert stops
-
-The No Free Lunch theorems establish that an algorithm's success depends on a match between its assumptions and the problems it meets, and are silent on the question that follows: which assumptions are the right ones for the world we are actually in. That is not an oversight but the shape of the result — a theorem proved by averaging over all possible worlds cannot tell you about this one. What the theorems do is make the question unavoidable; what they do not do is answer it, and the working machine-learning practice of choosing architectures by what happens to work on benchmarks is the field proceeding without an answer.
-
----
-
 ## Key works
 
 - Wolpert, D. H., "The Lack of A Priori Distinctions Between Learning Algorithms," *Neural Computation* 8(7) (1996).

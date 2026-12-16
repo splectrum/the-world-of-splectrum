@@ -33,14 +33,6 @@ Fellow of the Royal Society (1981). Died 13 December 2004 in Cambridge.
 
 ---
 
-## Where Wheeler stops
-
-Wheeler's contributions are foundational but infrastructural — they created the conditions for programming as a practical activity without determining what programmes would be written or how programming would develop as a discipline. The assembler and the subroutine are so thoroughly absorbed into the practice of computing that they are invisible: no modern programmer thinks of the subroutine as an invention, because it is part of the conceptual furniture. Whether this invisibility reflects the depth of the contribution (it is so foundational that it disappears into the background) or its narrowness (it is a technique, not a theory) depends on what counts as a contribution to computer science.
-
-The "levels of indirection" observation — that abstraction layers solve problems in computer science — is productive as a design principle but creates its own problems. Each additional layer adds complexity, potential for error, and performance cost. The tension between abstraction (which makes systems manageable) and transparency (which makes systems understandable) is a recurring theme in software engineering. Wheeler's own work was characterised by attention to both: the initial orders were an abstraction layer, but a minimal one — 31 instructions, as close to the machine as possible while still being useful.
-
----
-
 ## Key works
 
 - Wilkes, M. V., D. J. Wheeler, and S. Gill, *The Preparation of Programs for an Electronic Digital Computer* (Addison-Wesley, 1951) — the first programming textbook; the subroutine library approach

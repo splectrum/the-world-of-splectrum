@@ -65,12 +65,6 @@ The shortened term "biodiversity" was introduced by Walter G. Rosen, who conceiv
 
 ---
 
-## Where Wilson stops
-
-Wilson's programme is biological and synthetic — it seeks to bring behaviour, ecology, and social organisation under the umbrella of evolutionary biology. The extension to human societies assumes that the same evolutionary logic that explains ant colonies and bird flocks applies, in principle, to human cultures. That extension is what [Lewontin](/positioning/persons/l/lewontin/), [Gould](/positioning/persons/g/gould/) and the Sociobiology Study Group pressed, and the boundary between biological and cultural explanation is where the sociobiology debate has always sat.
-
----
-
 ## Key works
 
 - Wilson, E. O., & [MacArthur, R. H.](/positioning/persons/m/macarthur/), *The Theory of Island Biogeography* (Princeton, 1967) — the mathematical framework for species equilibrium

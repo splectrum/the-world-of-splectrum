@@ -33,6 +33,8 @@ The parsimony argument was not Williams' invention — [Fisher](/positioning/per
 
 The book also introduced a distinction between adaptation and fortuitous benefit. A trait is an adaptation only if it was shaped by selection for its current function. Many useful features of organisms are by-products of other adaptations or consequences of physical and developmental constraints — useful, but not designed. The distinction anticipated debates that [Gould](/positioning/persons/g/gould/) and [Lewontin](/positioning/persons/l/lewontin/) later sharpened in the Spandrels critique (1979), though Williams remained more firmly adaptationist than either.
 
+The revival of multilevel selection theory ([Sober](/positioning/persons/s/sober/) and [D. S. Wilson](/positioning/persons/w/wilson-ds/) 1998, and later including [E. O. Wilson's](/positioning/persons/w/wilson/) own late-career turn to group selection) reopened the question Williams had largely closed, arguing that the issue is not which level is real but how selection at multiple levels interacts in particular cases.
+
 ---
 
 ## The evolution of senescence
@@ -56,12 +58,6 @@ Williams approached the question from a gene-level perspective. If sex exists, i
 With Randolph Nesse, Williams co-founded the field of evolutionary medicine. Their 1991 paper "The Dawn of Darwinian Medicine" (*Quarterly Review of Biology* 66) argued that many features of disease and vulnerability — fever, pain, nausea, anxiety — are not malfunctions but evolved defences whose logic becomes visible only when understood in evolutionary terms. *Why We Get Sick: The New Science of Darwinian Medicine* (1994, with Nesse) brought the argument to a general audience.
 
 The programme does not claim that all disease has an adaptive explanation. It claims that evolutionary thinking — why has selection left this vulnerability in place? — is a necessary complement to the proximate, mechanistic explanations that dominate clinical medicine.
-
----
-
-## Where Williams stops
-
-Williams' framework is gene-centric and methodologically adaptationist: it demands that every claim of adaptation meet a gene-level selectionist standard. The parsimony principle — do not invoke group selection when individual selection suffices — is a rule of argument. It tells you how to evaluate claims, not what processes exist. The revival of multilevel selection theory ([Sober](/positioning/persons/s/sober/) and [D. S. Wilson](/positioning/persons/w/wilson-ds/) 1998, and later including [E. O. Wilson's](/positioning/persons/w/wilson/) own late-career turn to group selection) reopened the question Williams had largely closed, arguing that the issue is not which level is real but how selection at multiple levels interacts in particular cases. Williams' programme provides the critical standard but not the multi-level framework that subsequent work has built around it.
 
 ---
 

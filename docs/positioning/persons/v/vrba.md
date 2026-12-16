@@ -53,11 +53,9 @@ Vrba's effect hypothesis (1980) proposed that macroevolutionary patterns — tre
 
 ## Where Vrba stops
 
-The turnover pulse hypothesis makes a strong empirical prediction: speciation and extinction events should cluster in time and correlate with documented environmental changes. Testing this prediction requires high-resolution stratigraphic data, accurate dating of both fossil first/last appearances and paleoclimatic events, and careful controls for sampling biases in the fossil record. Critics — including [Anna K. Behrensmeyer](https://en.wikipedia.org/wiki/Anna_K._Behrensmeyer) and others working on the East African record — have argued that some of the apparent clustering in bovid turnover may reflect variations in the quality and density of fossil sampling rather than genuine biological pulses. The temporal resolution of the African fossil record is improving but is not yet sufficient to distinguish confidently between a coordinated pulse and a period of generally elevated (but not synchronised) turnover.
+The turnover pulse hypothesis makes a strong empirical prediction: speciation and extinction events should cluster in time and correlate with documented environmental changes. Testing this prediction requires high-resolution stratigraphic data, accurate dating of both fossil first/last appearances and paleoclimatic events, and careful controls for sampling biases in the fossil record. Critics — including [Anna K. Behrensmeyer](https://en.wikipedia.org/wiki/Anna_K._Behrensmeyer) and others working on the East African record — have argued that some of the apparent clustering in bovid turnover may reflect variations in the quality and density of fossil sampling rather than genuine biological pulses.
 
 Habitat theory predicts that environmental change is the dominant driver of speciation, but biotic interactions — competition, predation, sexual selection, coevolution — are well-documented drivers of speciation in living taxa. Whether Vrba's environmental forcing is the primary driver of speciation in the African mammalian record or one driver among several is an empirical question that the paleontological record alone may not be able to resolve.
-
-The exaptation concept is widely accepted as a useful terminological distinction, but drawing the line between adaptation and exaptation in specific cases is often difficult. The historical origin of a trait is not always recoverable from the available evidence (fossil, phylogenetic, or developmental), and the distinction can be clearer in principle than in practice.
 
 ---
 

@@ -69,12 +69,6 @@ This gives assembly theory a practical application beyond its theoretical ambiti
 
 ---
 
-## Where Walker stops
-
-Walker's programme is theoretical. The empirical apparatus — mass spectrometry, laboratory chemistry, the actual measurement of assembly indices — is Cronin's laboratory's work. The extensions of assembly theory beyond chemistry — to language, technology, cultural evolution, cosmology — are proposed framings that Walker has articulated but that lack the formal and empirical development of the molecular case. The question of whether the metaphysical claims (time as material, the Einstein-sequel unification) can be grounded in the same way the biosignature claim is grounded in laboratory measurement is open.
-
----
-
 ## Key works
 
 - Walker and Davies, "The algorithmic origins of life," *J. R. Soc. Interface* 10 (2013)

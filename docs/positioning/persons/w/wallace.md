@@ -47,9 +47,7 @@ From the mid-1860s Wallace was a committed spiritualist. He held that natural se
 
 Wallace was publicly active across a wider range of causes than most Victorian naturalists. He founded the Land Nationalisation Society in 1881, arguing that land was a common inheritance, not a commodity. He opposed compulsory vaccination, eugenics, and vivisection. He supported women's rights and women's suffrage. He identified as a socialist in later life. He speculated publicly on the habitability of Mars, arguing against [Percival Lowell](https://en.wikipedia.org/wiki/Percival_Lowell)'s canal hypothesis in *Is Mars Habitable?* (1907).
 
-## Where Wallace stops
-
-The limit Wallace set on natural selection, that it could not account for the human intellect, was pressed against him by Darwin, Huxley and most of his scientific contemporaries. The range of his public interests — land reform, vaccination, Mars, spiritualism — gave his later career a breadth that cost him focus in the eyes of scientific contemporaries and contributed to the parenthetical reception Berry describes.
+The range of his public interests — land reform, vaccination, Mars, spiritualism — gave his later career a breadth that cost him focus in the eyes of scientific contemporaries and contributed to the parenthetical reception Berry describes.
 
 ---
 

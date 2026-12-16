@@ -47,19 +47,13 @@ The critique operates on three levels:
 
 **Framing.** Assembly theory makes broad unification claims that are not warranted by the formal novelty of the framework, and relies on definitions from complexity theory used without attribution.
 
-The defenders have replied in *npj Complexity* (2025). The exchange is ongoing.
-
----
-
-## Where Zenil stops
-
-Zenil's programme is computational and formal. The algorithmic information theory framework provides measures of complexity, tools for causal inference, and methods for classifying objects by their generative depth. Assembly theory's defenders reply that their measure is mechanistically grounded in physical joining operations, not in abstract symbol manipulation, and that Zenil's critique does not engage that distinction on its own terms. Whether the physical grounding matters — whether a materially grounded measure does different scientific work from a formally equivalent but physically ungrounded one — is the open question at the centre of the debate.
+Christopher Kempes and Michael Lachmann of the Santa Fe Institute led the formal response, with Iannaccone, Fricke, Chowdhury, Walker and Cronin, in "Assembly theory and its relationship with computational complexity" (*npj Complexity*, 2025). Assembly theory's defenders reply that their measure is mechanistically grounded in physical joining operations, not in abstract symbol manipulation, and that Zenil's critique does not engage that distinction on its own terms. Whether the physical grounding matters — whether a materially grounded measure does different scientific work from a formally equivalent but physically ungrounded one — is the open question at the centre of the debate. The exchange is ongoing.
 
 ---
 
 ## Key works
 
-- Zenil, *Algorithmically Probable Mutations Reproduce Aspects of Evolution* (2011) — PhD thesis
+- Zenil, *Une approche expérimentale à la théorie algorithmique de la complexité* (Université de Lille 1, 2011) — PhD thesis
 - Soler-Toscano, Zenil, Delahaye, Gauvrit, "Calculating Kolmogorov complexity from the output frequency distributions of small Turing machines," *PLOS ONE* 9 (2014) — the Coding Theorem Method
 - Zenil, Hernández-Orozco, Kiani, Soler-Toscano, Rueda-Toicen, Tegnér, "A decomposition method for global evaluation of Shannon entropy and local estimations of algorithmic complexity," *Entropy* 20 (2018) — the Block Decomposition Method
 - Zenil, Kiani, Tegnér, *Algorithmic Information Dynamics: A Computational Approach to Causality with Applications to Living Systems* (Cambridge University Press, 2022)
