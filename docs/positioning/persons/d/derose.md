@@ -34,7 +34,3 @@ DeRose's contribution runs from the theory of marked-up text down to the standar
 - "Markup Systems and the Future of Scholarly Text Processing" (with Coombs and Renear, 1987) — a founding statement of markup theory
 - DynaText (Electronic Book Technologies) — the first SGML browser and retrieval system
 - [XPath 1.0](https://www.w3.org/TR/1999/REC-xpath-19991116/) (co-editor, 1999) and [XPointer](https://en.wikipedia.org/wiki/XPointer) (lead designer)
-
----
-
-See also: [XPath](/positioning/subjects/x/xpath/) · [James Clark](/positioning/persons/c/clark/) · [URI](/positioning/subjects/u/uri/)

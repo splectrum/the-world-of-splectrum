@@ -74,4 +74,4 @@ But Book I concedes the medium is practically necessary while maintaining it is 
 
 ---
 
-See also: [The standing of aesthetics in philosophy](/positioning/subjects/a/aesthetics-in-philosophy/) · [The counter-current](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/) · [Philosophy of History](/positioning/subjects/p/philosophy-of-history/) · [Croce](/positioning/persons/c/croce/) · [Hegel](/positioning/persons/h/hegel/) · [Dewey](/positioning/persons/d/dewey/)
+See also: [The counter-current](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/) · [Hegel](/positioning/persons/h/hegel/) · [Dewey](/positioning/persons/d/dewey/)

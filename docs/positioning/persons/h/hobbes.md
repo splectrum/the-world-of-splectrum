@@ -51,4 +51,4 @@ The mechanistic materialism — the mind as the motion of matter — was radical
 
 ---
 
-See also: [Hume](/positioning/persons/h/hume/) · [Locke](/positioning/persons/l/locke/) · [Spinoza](/positioning/persons/s/spinoza/)
+See also: [Spinoza](/positioning/persons/s/spinoza/)

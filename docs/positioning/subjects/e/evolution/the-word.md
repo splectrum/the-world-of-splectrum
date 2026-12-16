@@ -47,4 +47,4 @@ Where the word was translated, the receiving languages chose words with a direct
 
 ---
 
-See also: [Evolution](/positioning/subjects/e/evolution/) (the subject landing) · [Progress and direction](/positioning/subjects/e/evolution/progress-and-direction/) · [The criterion](/positioning/subjects/e/evolution/the-criterion/) · [Darwinism](/positioning/subjects/d/darwinism/) · [Spencer](/positioning/persons/s/spencer/) · [Huxley](/positioning/persons/h/huxley/) · [Lyell](/positioning/persons/l/lyell/) · [Darwin](/positioning/persons/d/darwin/)
+See also: [Evolution](/positioning/subjects/e/evolution/) (the subject landing) · [The criterion](/positioning/subjects/e/evolution/the-criterion/) · [Darwinism](/positioning/subjects/d/darwinism/)

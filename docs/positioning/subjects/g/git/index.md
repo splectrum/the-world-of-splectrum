@@ -38,7 +38,3 @@ On the name, Torvalds: "I'm an egotistical bastard, and I name all my projects a
 
 - [Git](https://git-scm.com/) and the [Pro Git](https://git-scm.com/book) book — the canonical documentation.
 - [Git](https://en.wikipedia.org/wiki/Git) — Wikipedia, for overview and history.
-
----
-
-See also: [Linus Torvalds](/positioning/persons/t/torvalds/)

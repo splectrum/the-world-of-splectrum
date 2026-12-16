@@ -54,7 +54,3 @@ Lorenz's discovery is about deterministic systems — systems whose rules are fi
 - "Deterministic Nonperiodic Flow" (*Journal of the Atmospheric Sciences*, 1963) — the founding paper: sensitive dependence, the Lorenz attractor, deterministic chaos.
 - "Predictability: Does the Flap of a Butterfly's Wings in Brazil Set Off a Tornado in Texas?" (talk, American Association for the Advancement of Science, 1972) — the butterfly-effect formulation.
 - *The Essence of Chaos* (University of Washington Press, 1993) — Lorenz's own accessible account of chaos, written three decades after the discovery.
-
----
-
-See also: [Complex Adaptive Systems](/positioning/subjects/c/complex-adaptive-systems/)

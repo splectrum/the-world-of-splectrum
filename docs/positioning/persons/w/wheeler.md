@@ -61,4 +61,4 @@ Wheeler's role as a supervisor and question-poser was his most consequential con
 
 ---
 
-See also: [Everett](/positioning/persons/e/everett/) · [Bohr](/positioning/persons/b/bohr/) · [Bell](/positioning/persons/b/bell/) · [Landauer](/positioning/persons/l/landauer/)
+See also: [Bell](/positioning/persons/b/bell/)

@@ -43,4 +43,4 @@ Connolly turned [pluralism](/positioning/subjects/p/pluralism/) from a noun into
 
 ---
 
-See also: [Pluralism](/positioning/subjects/p/pluralism/) · [Political philosophy](/positioning/subjects/p/political-philosophy/) · [Power, critique, and the radical traditions](/positioning/subjects/p/political-philosophy/power-critique-and-the-radical-traditions/) · [Whitehead](/positioning/persons/w/whitehead/) · [James](/positioning/persons/j/james/) · [Lyotard](/positioning/persons/l/lyotard/)
+See also: [Political philosophy](/positioning/subjects/p/political-philosophy/) · [Power, critique, and the radical traditions](/positioning/subjects/p/political-philosophy/power-critique-and-the-radical-traditions/) · [Lyotard](/positioning/persons/l/lyotard/)

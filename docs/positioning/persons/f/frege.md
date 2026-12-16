@@ -39,7 +39,3 @@ Frege's project was a logically perfect language, free of the ambiguity and cont
 - [*The Foundations of Arithmetic*](https://en.wikipedia.org/wiki/The_Foundations_of_Arithmetic) (1884) — the logicist programme; deriving arithmetic from logic
 - [*On Sense and Reference*](https://en.wikipedia.org/wiki/%C3%9Cber_Sinn_und_Bedeutung) (1892) — sense and reference; the morning star and the evening star
 - [*Basic Laws of Arithmetic*](https://en.wikipedia.org/wiki/Grundgesetze_der_Arithmetik) (1893/1903) — the formal system; destroyed by Russell's paradox
-
----
-
-See also: [Russell](/positioning/persons/r/russell/) · [Wittgenstein](/positioning/persons/w/wittgenstein/) · [Husserl](/positioning/persons/h/husserl/)

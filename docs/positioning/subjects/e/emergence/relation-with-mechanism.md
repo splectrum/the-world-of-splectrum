@@ -47,4 +47,4 @@ The alignment is close but not exact, and the exceptions are among the catalogue
 
 ---
 
-See also: [Emergence](/positioning/subjects/e/emergence/) (the subject landing) · [The types of emergence](/positioning/subjects/e/emergence/the-types/) · [The overviews](/positioning/subjects/e/emergence/the-overviews/)
+See also: [Emergence](/positioning/subjects/e/emergence/) (the subject landing) · [The overviews](/positioning/subjects/e/emergence/the-overviews/)

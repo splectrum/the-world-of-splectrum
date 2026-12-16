@@ -58,4 +58,4 @@ Reichenbach's earlier work addressed the problem of induction — how empirical 
 
 ---
 
-See also: [Boltzmann](/positioning/persons/b/boltzmann/) · [Prigogine](/positioning/persons/p/prigogine/) · [Rovelli](/positioning/persons/r/rovelli/) · [Kant](/positioning/persons/k/kant/)
+See also: [Prigogine](/positioning/persons/p/prigogine/) · [Rovelli](/positioning/persons/r/rovelli/)

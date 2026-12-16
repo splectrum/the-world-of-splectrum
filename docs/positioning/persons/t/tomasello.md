@@ -73,4 +73,4 @@ He frames shared intentionality as a *hypothesis* about the human difference, an
 
 ---
 
-See also: [Nativism](/positioning/subjects/n/nativism/) · [Developmental Psychology](/positioning/subjects/d/developmental-psychology/) · [Vygotsky](/positioning/persons/v/vygotsky/) · [Chomsky](/positioning/persons/c/chomsky/) · [Piaget](/positioning/persons/p/piaget/) · [Searle](/positioning/persons/s/searle/)
+See also: [Piaget](/positioning/persons/p/piaget/)

@@ -36,4 +36,4 @@ Rao's contribution is the systems engineering beneath a durable, replicated log:
 
 ---
 
-See also: [Apache Kafka](/positioning/subjects/k/kafka/) · [Jay Kreps](/positioning/persons/k/kreps/) · [Apache Avro](/positioning/subjects/a/avro/)
+See also: [Apache Avro](/positioning/subjects/a/avro/)

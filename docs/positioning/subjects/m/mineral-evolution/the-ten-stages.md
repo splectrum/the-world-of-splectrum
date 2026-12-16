@@ -50,7 +50,3 @@ Through the Proterozoic and into the Phanerozoic, ocean and atmospheric chemistr
 ## 10. Anthropogenic mineralogy
 
 Human activity creates mineral species that would not otherwise exist on Earth — corrosion products on industrial structures, phases formed in mine waste, synthetic compounds that meet the formal criteria for natural mineral status. Hazen and Edward Grew have documented several hundred such species, formed in contexts ranging from ancient slag heaps to active mine tailings. The stage formalises the recognition that human industrial activity is now a mineral-forming process at planetary scale.
-
----
-
-See also: [Mineral evolution](/positioning/subjects/m/mineral-evolution/) · [Hazen](/positioning/persons/h/hazen/)

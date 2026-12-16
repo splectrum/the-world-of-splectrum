@@ -48,4 +48,4 @@ Sartre and Merleau-Ponty started from the same place — [Husserl](/positioning/
 
 ---
 
-See also: [Phenomenology](/positioning/subjects/p/phenomenology/) · [Merleau-Ponty](/positioning/persons/m/merleau-ponty/) · [Husserl](/positioning/persons/h/husserl/) · [Heidegger](/positioning/persons/h/heidegger/)
+See also: [Heidegger](/positioning/persons/h/heidegger/)

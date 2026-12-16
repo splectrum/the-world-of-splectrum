@@ -57,4 +57,4 @@ Lyell's uniformitarianism bundled four commitments: uniformity of natural law, o
 
 ---
 
-See also: [Darwin](/positioning/persons/d/darwin/) · [Philosophy of science](/positioning/subjects/p/philosophy-of-science/) · [Darwinism](/positioning/subjects/d/darwinism/) · [Evolution](/positioning/subjects/e/evolution/) · [Progress and Direction](/positioning/subjects/e/evolution/progress-and-direction/)
+See also: [Philosophy of science](/positioning/subjects/p/philosophy-of-science/) · [Darwinism](/positioning/subjects/d/darwinism/) · [Progress and Direction](/positioning/subjects/e/evolution/progress-and-direction/)

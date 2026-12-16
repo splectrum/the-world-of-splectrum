@@ -33,4 +33,4 @@ Steward's multilinear evolution and Sahlins and Service's specific evolution spe
 
 ---
 
-See also: [Evolution](/positioning/subjects/e/evolution/) (the subject landing) · [Deep time and evolution](/positioning/subjects/p/philosophy-of-history/deep-time-and-evolution/) · [Progress and direction](/positioning/subjects/e/evolution/progress-and-direction/) · [Cultural evolution](/positioning/subjects/e/evolution/cultural-evolution/) · [L. H. Morgan](/positioning/persons/m/morgan-lh/) · [Boas](/positioning/persons/b/boas/) · [L. White](/positioning/persons/w/white-l/) · [Spencer](/positioning/persons/s/spencer/)
+See also: [Evolution](/positioning/subjects/e/evolution/) (the subject landing) · [Progress and direction](/positioning/subjects/e/evolution/progress-and-direction/)

@@ -65,4 +65,4 @@ The cosmological constant is Einstein's most instructive error. He introduced it
 
 ---
 
-See also: [Maxwell](/positioning/persons/m/maxwell/) · [Planck](/positioning/persons/p/planck/) · [Rovelli](/positioning/persons/r/rovelli/) · [Relational quantum mechanics](/positioning/subjects/r/relational-quantum-mechanics/)
+See also: [Relational quantum mechanics](/positioning/subjects/r/relational-quantum-mechanics/)

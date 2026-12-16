@@ -33,4 +33,4 @@ Walter Baade divided the stars of the Andromeda galaxy and our own in 1944 into 
 
 ---
 
-See also: [Evolution](/positioning/subjects/e/evolution/) (the subject landing) · [Cosmic evolution](/positioning/subjects/e/evolution/cosmic-evolution/) · [Civilisation as morphology](/positioning/subjects/e/evolution/civilisation-as-morphology/) · [Eddington](/positioning/persons/e/eddington/)
+See also: [Evolution](/positioning/subjects/e/evolution/) (the subject landing) · [Cosmic evolution](/positioning/subjects/e/evolution/cosmic-evolution/) · [Civilisation as morphology](/positioning/subjects/e/evolution/civilisation-as-morphology/)

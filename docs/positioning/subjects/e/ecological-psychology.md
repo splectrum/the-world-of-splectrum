@@ -63,4 +63,4 @@ The dispute's current form is with predictive processing and the free-energy lin
 
 [James J. Gibson](/positioning/persons/g/gibson-j/) · [Eleanor J. Gibson](/positioning/persons/g/gibson-e/)
 
-See also: [Enactivism](/positioning/subjects/e/enactivism/) · [Constructivism](/positioning/subjects/c/constructivism/) · [Behaviourism](/positioning/subjects/b/behaviourism/) · [Phenomenology](/positioning/subjects/p/phenomenology/) · [Merleau-Ponty](/positioning/persons/m/merleau-ponty/) · [von Uexküll](/positioning/persons/v/von-uexkull/) · [Reid](/positioning/persons/r/reid/)
+See also: [Constructivism](/positioning/subjects/c/constructivism/) · [Behaviourism](/positioning/subjects/b/behaviourism/) · [Phenomenology](/positioning/subjects/p/phenomenology/) · [Merleau-Ponty](/positioning/persons/m/merleau-ponty/) · [von Uexküll](/positioning/persons/v/von-uexkull/)

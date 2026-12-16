@@ -67,4 +67,4 @@ Political philosophy does not close cleanly. Along one edge it runs into **ethic
 
 ---
 
-See also: [Cosmopolitics](/positioning/subjects/c/cosmopolitics/) · [Mutualism](/positioning/subjects/m/mutualism/) · [Ethics](/positioning/subjects/e/ethics/) · [Metaphysics](/positioning/subjects/m/metaphysics/)
+See also: [Mutualism](/positioning/subjects/m/mutualism/) · [Ethics](/positioning/subjects/e/ethics/) · [Metaphysics](/positioning/subjects/m/metaphysics/)

@@ -51,4 +51,4 @@ Popper drew the criterion from what he met as a young man in Vienna. [Einstein](
 
 ---
 
-See also: [Philosophy of science](/positioning/subjects/p/philosophy-of-science/) · [Science and knowledge](/positioning/subjects/e/evolution/science-and-knowledge/) · [Philosophy of History](/positioning/subjects/p/philosophy-of-history/) · [Psychoanalysis](/positioning/subjects/p/psychoanalysis/) · [Kuhn](/positioning/persons/k/kuhn/) · [Feyerabend](/positioning/persons/f/feyerabend/) · [Campbell](/positioning/persons/c/campbell/)
+See also: [Science and knowledge](/positioning/subjects/e/evolution/science-and-knowledge/) · [Philosophy of History](/positioning/subjects/p/philosophy-of-history/) · [Psychoanalysis](/positioning/subjects/p/psychoanalysis/)

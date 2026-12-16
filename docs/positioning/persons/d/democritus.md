@@ -49,4 +49,4 @@ No complete works survive. The fragment collection is preserved in:
 
 ---
 
-See also: [Pluralism](/positioning/subjects/p/pluralism/) · [The dimensions of pluralism](/positioning/subjects/p/pluralism/the-dimensions/) · [Heraclitus](/positioning/persons/h/heraclitus/) · [Aristotle](/positioning/persons/a/aristotle/) · [Spinoza](/positioning/persons/s/spinoza/)
+See also: [The dimensions of pluralism](/positioning/subjects/p/pluralism/the-dimensions/) · [Spinoza](/positioning/persons/s/spinoza/)

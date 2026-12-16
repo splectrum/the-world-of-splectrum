@@ -52,7 +52,3 @@ Newton set his own limits and said so. The cause of gravity was "what I do not p
 - *A Treatise of the Method of Fluxions and Infinite Series* (1737) — the calculus
 - Letters to Richard Bentley (1692–93; printed 1756) — gravity, its cause, the design of the system
 - *The Chronology of Ancient Kingdoms Amended* (1728) and *Observations upon the Prophecies of Daniel and the Apocalypse of St. John* (1733) — the private Newton
-
----
-
-See also: [Galileo](/positioning/persons/g/galileo/) · [Leibniz](/positioning/persons/l/leibniz/) · [Descartes](/positioning/persons/d/descartes/) · [Mach](/positioning/persons/m/mach/) · [Locke](/positioning/persons/l/locke/) · [Goethe](/positioning/persons/g/goethe/)

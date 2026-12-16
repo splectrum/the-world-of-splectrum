@@ -57,4 +57,4 @@ Frigg and Werndl's instrument applies to these cases as it does to the others. W
 
 ---
 
-See also: [Thermodynamics](/positioning/subjects/t/thermodynamics/) — and [what entropy is](/positioning/subjects/t/thermodynamics/what-entropy-is/) for the thermodynamic quantity and its competing readings · [Shannon](/positioning/persons/s/shannon/) · [Boltzmann](/positioning/persons/b/boltzmann/) · [Gibbs](/positioning/persons/g/gibbs/) · [Emergence](/positioning/subjects/e/emergence/) — a word in a comparable situation
+See also: [Thermodynamics](/positioning/subjects/t/thermodynamics/) — and [what entropy is](/positioning/subjects/t/thermodynamics/what-entropy-is/) for the thermodynamic quantity and its competing readings · [Boltzmann](/positioning/persons/b/boltzmann/) · [Gibbs](/positioning/persons/g/gibbs/) · [Emergence](/positioning/subjects/e/emergence/) — a word in a comparable situation

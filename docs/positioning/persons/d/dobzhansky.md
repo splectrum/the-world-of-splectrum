@@ -64,4 +64,4 @@ Dobzhansky's programme is empirical population genetics applied to the species p
 
 ---
 
-See also: [Darwinism](/positioning/subjects/d/darwinism/) · [Evolution](/positioning/subjects/e/evolution/) · [Evolution in Metaphysics](/positioning/subjects/e/evolution/metaphysics/) · [Lewontin](/positioning/persons/l/lewontin/) · [Mayr](/positioning/persons/m/mayr/) · [Fisher](/positioning/persons/f/fisher/) · [Gould](/positioning/persons/g/gould/)
+See also: [Darwinism](/positioning/subjects/d/darwinism/) · [Evolution in Metaphysics](/positioning/subjects/e/evolution/metaphysics/)

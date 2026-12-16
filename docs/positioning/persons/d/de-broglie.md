@@ -60,4 +60,4 @@ De Broglie's post-thesis career illustrates a pattern that his biographers have 
 
 ---
 
-See also: [Planck](/positioning/persons/p/planck/) · [Bohm](/positioning/persons/b/bohm/) · [Schrödinger](/positioning/persons/s/schrodinger/) · [Relational quantum mechanics](/positioning/subjects/r/relational-quantum-mechanics/)
+See also: [Relational quantum mechanics](/positioning/subjects/r/relational-quantum-mechanics/)

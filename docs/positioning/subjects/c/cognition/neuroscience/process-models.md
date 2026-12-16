@@ -37,4 +37,4 @@ The three insights stand alongside one another: capability grown by selection ov
 
 ---
 
-See also: [Edelman](/positioning/persons/e/edelman/) · [Baars](/positioning/persons/b/baars/) · [Friston](/positioning/persons/f/friston/) · [Enactivism](/positioning/subjects/e/enactivism/) · [Complex adaptive systems](/positioning/subjects/c/complex-adaptive-systems/)
+See also: [Enactivism](/positioning/subjects/e/enactivism/) · [Complex adaptive systems](/positioning/subjects/c/complex-adaptive-systems/)

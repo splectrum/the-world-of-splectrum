@@ -67,4 +67,4 @@ Textual questions remain live. The Work of Art essay and the theses on history e
 
 ---
 
-See also: [Arendt](/positioning/persons/a/arendt/) · [Derrida](/positioning/persons/d/derrida/) · [de Man](/positioning/persons/d/de-man/) · [Habermas](/positioning/persons/h/habermas/) · [Kant](/positioning/persons/k/kant/) · [Goethe](/positioning/persons/g/goethe/) · [Fichte](/positioning/persons/f/fichte/) · [Translation theory](/positioning/subjects/t/translation-theory/) · [Philosophy of history](/positioning/subjects/p/philosophy-of-history/) · [Deconstruction](/positioning/subjects/d/deconstruction/) · [Hermeneutics](/positioning/subjects/h/hermeneutics/) · [Aesthetics in philosophy](/positioning/subjects/a/aesthetics-in-philosophy/) · [Political philosophy](/positioning/subjects/p/political-philosophy/)
+See also: [Philosophy of history](/positioning/subjects/p/philosophy-of-history/) · [Hermeneutics](/positioning/subjects/h/hermeneutics/) · [Aesthetics in philosophy](/positioning/subjects/a/aesthetics-in-philosophy/) · [Political philosophy](/positioning/subjects/p/political-philosophy/)

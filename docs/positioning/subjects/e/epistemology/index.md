@@ -47,4 +47,4 @@ That is the turn's natural boundary. Upstream sit the perennial enterprise-stanc
 
 ---
 
-See also: [Metaphysics](/positioning/subjects/m/metaphysics/) (the perennial enterprise-stances, upstream) · [Philosophy of science](/positioning/subjects/p/philosophy-of-science/) · [Pragmatism](/positioning/subjects/p/pragmatism/) · [Phenomenology](/positioning/subjects/p/phenomenology/)
+See also: [Philosophy of science](/positioning/subjects/p/philosophy-of-science/) · [Pragmatism](/positioning/subjects/p/pragmatism/) · [Phenomenology](/positioning/subjects/p/phenomenology/)

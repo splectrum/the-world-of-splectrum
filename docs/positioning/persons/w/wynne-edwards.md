@@ -55,4 +55,4 @@ Wynne-Edwards' programme assumes that group-level benefits can explain individua
 
 ---
 
-See also: [Darwinism](/positioning/subjects/d/darwinism/) · [Williams](/positioning/persons/w/williams/) · [Hamilton](/positioning/persons/h/hamilton/) · [Dawkins](/positioning/persons/d/dawkins/) · [Wilson](/positioning/persons/w/wilson/)
+See also: [Darwinism](/positioning/subjects/d/darwinism/)

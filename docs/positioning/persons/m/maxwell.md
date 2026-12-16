@@ -68,4 +68,4 @@ Maxwell's demon posed a problem that Maxwell himself did not solve — he intend
 
 ---
 
-See also: [Thermodynamics](/positioning/subjects/t/thermodynamics/) · [Information and Computation](/positioning/subjects/t/thermodynamics/information-and-computation/) · [Boltzmann](/positioning/persons/b/boltzmann/) · [Shannon](/positioning/persons/s/shannon/) · [Prigogine](/positioning/persons/p/prigogine/)
+See also: [Information and Computation](/positioning/subjects/t/thermodynamics/information-and-computation/) · [Prigogine](/positioning/persons/p/prigogine/)

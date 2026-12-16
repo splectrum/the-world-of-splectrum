@@ -46,7 +46,3 @@ The charge of conservatism — that common-sense philosophy immunises existing b
 - *An Inquiry into the Human Mind on the Principles of Common Sense* (Millar, Kincaid & Bell, 1764) — the rejection of the theory of ideas, direct realism
 - *Essays on the Intellectual Powers of Man* (Bell & Robinson, 1785) — perception, memory, conception, abstraction, judgment, reasoning
 - *Essays on the Active Powers of the Human Mind* (Bell & Robinson, 1788) — the will, moral principles, liberty and necessity
-
----
-
-See also: [Hume](/positioning/persons/h/hume/) · [Locke](/positioning/persons/l/locke/) · [Wittgenstein](/positioning/persons/w/wittgenstein/)

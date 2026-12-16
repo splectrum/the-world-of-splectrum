@@ -62,4 +62,4 @@ The species concept was the deepest tension. Stebbins adopted the biological spe
 
 ---
 
-See also: [Darwinism](/positioning/subjects/d/darwinism/) · [Dobzhansky](/positioning/persons/d/dobzhansky/) · [Mayr](/positioning/persons/m/mayr/) · [Mendel](/positioning/persons/m/mendel/)
+See also: [Darwinism](/positioning/subjects/d/darwinism/) · [Mendel](/positioning/persons/m/mendel/)

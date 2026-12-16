@@ -71,4 +71,4 @@ The action-at-a-distance tradition was not immediately displaced. [Wilhelm Weber
 
 ---
 
-See also: [Maxwell](/positioning/persons/m/maxwell/) · [Einstein](/positioning/persons/e/einstein/)
+See also: [Einstein](/positioning/persons/e/einstein/)

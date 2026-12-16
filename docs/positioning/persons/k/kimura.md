@@ -69,4 +69,4 @@ Kimura's programme addresses molecular variation — substitution rates, polymor
 
 ---
 
-See also: [Darwinism](/positioning/subjects/d/darwinism/) · [Wright](/positioning/persons/w/wright/) · [Haldane](/positioning/persons/h/haldane/) · [Lewontin](/positioning/persons/l/lewontin/) · [Fisher](/positioning/persons/f/fisher/)
+See also: [Darwinism](/positioning/subjects/d/darwinism/) · [Fisher](/positioning/persons/f/fisher/)

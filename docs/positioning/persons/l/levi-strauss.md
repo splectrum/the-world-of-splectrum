@@ -61,4 +61,4 @@ The binary-opposition framework — nature/culture, raw/cooked, same/different �
 
 ---
 
-See also: [Structuralism](/positioning/subjects/s/structuralism/) · [Saussure](/positioning/persons/s/saussure/) · [Derrida](/positioning/persons/d/derrida/) · [Deleuze](/positioning/persons/d/deleuze/) · [Sartre](/positioning/persons/s/sartre/)
+See also: [Deleuze](/positioning/persons/d/deleuze/)

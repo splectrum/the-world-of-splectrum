@@ -36,4 +36,4 @@ Saussure was the first to treat language as a system of relations rather than a 
 
 ---
 
-See also: [Structuralism](/positioning/subjects/s/structuralism/) · [Semiotics](/positioning/subjects/s/semiotics/) · [Deconstruction](/positioning/subjects/d/deconstruction/) · [Evolution](/positioning/subjects/e/evolution/) · [Language Change](/positioning/subjects/e/evolution/language-change/) · [Wittgenstein](/positioning/persons/w/wittgenstein/) · [Merleau-Ponty](/positioning/persons/m/merleau-ponty/)
+See also: [Semiotics](/positioning/subjects/s/semiotics/) · [Deconstruction](/positioning/subjects/d/deconstruction/) · [Language Change](/positioning/subjects/e/evolution/language-change/) · [Wittgenstein](/positioning/persons/w/wittgenstein/) · [Merleau-Ponty](/positioning/persons/m/merleau-ponty/)

@@ -49,4 +49,4 @@ The relationship between the moral sense and reason is underspecified. Hutcheson
 
 ---
 
-See also: [Ethics](/positioning/subjects/e/ethics/) · [Hume](/positioning/persons/h/hume/) · [Smith (Adam)](/positioning/persons/s/smith-adam/) · [Kant](/positioning/persons/k/kant/)
+See also: [Kant](/positioning/persons/k/kant/)

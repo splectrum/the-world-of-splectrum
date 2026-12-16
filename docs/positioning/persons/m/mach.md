@@ -77,4 +77,4 @@ Mach's positivism also drew a major attack from Marxism. [Lenin](https://en.wiki
 
 ---
 
-See also: [Boltzmann](/positioning/persons/b/boltzmann/) · [Einstein](/positioning/persons/e/einstein/) · [Carnap](/positioning/persons/c/carnap/) · [Popper](/positioning/persons/p/popper/)
+See also: [Carnap](/positioning/persons/c/carnap/)

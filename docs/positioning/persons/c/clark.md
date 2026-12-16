@@ -43,4 +43,4 @@ Clark's contribution is the design of clean, widely adopted standards and tools 
 
 ---
 
-See also: [XPath](/positioning/subjects/x/xpath/) · [URI](/positioning/subjects/u/uri/)
+See also: [URI](/positioning/subjects/u/uri/)

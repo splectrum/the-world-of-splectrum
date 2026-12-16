@@ -76,4 +76,4 @@ Levinas established that the ethical encounter precedes and exceeds ontology, an
 
 ---
 
-See also: [Husserl](/positioning/persons/h/husserl/) · [Heidegger](/positioning/persons/h/heidegger/) · [Derrida](/positioning/persons/d/derrida/) · [Buber](/positioning/persons/b/buber/) · [Phenomenology](/positioning/subjects/p/phenomenology/)
+See also: [Buber](/positioning/persons/b/buber/) · [Phenomenology](/positioning/subjects/p/phenomenology/)

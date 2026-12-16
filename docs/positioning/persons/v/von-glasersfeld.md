@@ -42,7 +42,3 @@ A second difficulty concerns the status of the theory itself. If no account can 
 - [*Radical Constructivism: A Way of Knowing and Learning*](https://en.wikipedia.org/wiki/Radical_constructivism) (1995) — the systematic statement of the position
 - "An Introduction to Radical Constructivism" (1984), in Watzlawick's *The Invented Reality* — the widely read early manifesto
 - *The Construction of Knowledge* (1987) — collected essays on cognition, language, and epistemology
-
----
-
-See also: [Constructivism](/positioning/subjects/c/constructivism/) · [Piaget](/positioning/persons/p/piaget/) · [Von Foerster](/positioning/persons/v/von-foerster/) · [Maturana](/positioning/persons/m/maturana/) · [Varela](/positioning/persons/v/varela/)

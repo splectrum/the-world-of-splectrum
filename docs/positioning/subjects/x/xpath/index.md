@@ -34,4 +34,4 @@ XPath was defined by the [W3C](https://www.w3.org/) in 1999, with [James Clark](
 
 ---
 
-See also: [James Clark](/positioning/persons/c/clark/) · [Steven DeRose](/positioning/persons/d/derose/) · [URI](/positioning/subjects/u/uri/) · [Domain-Specific Languages](/positioning/subjects/d/domain-specific-languages/)
+See also: [URI](/positioning/subjects/u/uri/) · [Domain-Specific Languages](/positioning/subjects/d/domain-specific-languages/)

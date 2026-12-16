@@ -54,4 +54,4 @@ Langton's contribution is foundational and institutional rather than sustained t
 
 ---
 
-See also: [Holland](/positioning/persons/h/holland/) · [Kauffman](/positioning/persons/k/kauffman/) · [Complex Adaptive Systems](/positioning/subjects/c/complex-adaptive-systems/)
+See also: [Complex Adaptive Systems](/positioning/subjects/c/complex-adaptive-systems/)

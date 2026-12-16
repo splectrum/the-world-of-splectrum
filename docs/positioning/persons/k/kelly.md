@@ -61,4 +61,4 @@ Kelly's system is largely articulate and predictive by design, and the standard 
 
 ---
 
-See also: [Saussure](/positioning/persons/s/saussure/) · [Pragmatism](/positioning/subjects/p/pragmatism/) · [Phenomenology](/positioning/subjects/p/phenomenology/)
+See also: [Pragmatism](/positioning/subjects/p/pragmatism/) · [Phenomenology](/positioning/subjects/p/phenomenology/)

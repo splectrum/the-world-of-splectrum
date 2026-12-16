@@ -50,4 +50,4 @@ The scope of the critique is debated. For prokaryotes, horizontal gene transfer 
 
 ---
 
-See also: [Woese](/positioning/persons/w/woese/) · [Margulis](/positioning/persons/m/margulis/) · [Darwin](/positioning/persons/d/darwin/) · [Darwinism](/positioning/subjects/d/darwinism/)
+See also: [Darwinism](/positioning/subjects/d/darwinism/)

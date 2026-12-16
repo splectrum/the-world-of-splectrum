@@ -68,4 +68,4 @@ Zenil's programme is computational and formal. The algorithmic information theor
 
 ---
 
-See also: [Assembly theory](/positioning/subjects/a/assembly-theory/) · [Cronin](/positioning/persons/c/cronin/) · [Walker](/positioning/persons/w/walker/) · [Hazen](/positioning/persons/h/hazen/)
+See also: [Cronin](/positioning/persons/c/cronin/) · [Walker](/positioning/persons/w/walker/) · [Hazen](/positioning/persons/h/hazen/)

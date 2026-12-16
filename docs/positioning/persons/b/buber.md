@@ -68,4 +68,4 @@ The impermanence of the Thou — every Thou becomes an It — is a structural fe
 
 ---
 
-See also: [Levinas](/positioning/persons/l/levinas/) · [Heidegger](/positioning/persons/h/heidegger/) · [Arendt](/positioning/persons/a/arendt/)
+See also: [Heidegger](/positioning/persons/h/heidegger/) · [Arendt](/positioning/persons/a/arendt/)

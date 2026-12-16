@@ -37,4 +37,4 @@ Underneath these traditions runs a disagreement about the boundary of the subjec
 
 ---
 
-See also: [The one and the many](/positioning/subjects/p/political-philosophy/the-one-and-the-many/) · [Authority, legitimacy, and justice](/positioning/subjects/p/political-philosophy/authority-legitimacy-and-justice/) · [Mutualism](/positioning/subjects/m/mutualism/) · [Political philosophy](/positioning/subjects/p/political-philosophy/) (the bundle)
+See also: [Authority, legitimacy, and justice](/positioning/subjects/p/political-philosophy/authority-legitimacy-and-justice/) · [Political philosophy](/positioning/subjects/p/political-philosophy/) (the bundle)

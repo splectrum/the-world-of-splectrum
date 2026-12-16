@@ -79,4 +79,4 @@ It is interesting to contemplate an entangled bank, clothed with many plants of 
 
 ---
 
-See also: [Darwinism](/positioning/subjects/d/darwinism/) · [Mutualism](/positioning/subjects/m/mutualism/) · [Evolution](/positioning/subjects/e/evolution/) · [Progress and Direction](/positioning/subjects/e/evolution/progress-and-direction/) · [Social Darwinism](/positioning/subjects/d/darwinism/social-darwinism/) · [Van Beneden](/positioning/persons/v/van-beneden/)
+See also: [Mutualism](/positioning/subjects/m/mutualism/) · [Progress and Direction](/positioning/subjects/e/evolution/progress-and-direction/) · [Social Darwinism](/positioning/subjects/d/darwinism/social-darwinism/) · [Van Beneden](/positioning/persons/v/van-beneden/)

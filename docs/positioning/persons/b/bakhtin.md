@@ -76,4 +76,4 @@ The "unfinalisability" of the self — the insistence that no person can be full
 
 ---
 
-See also: [Dialogism](/positioning/subjects/d/dialogism/) · [Ricoeur](/positioning/persons/r/ricoeur/) · [Levinas](/positioning/persons/l/levinas/) · [Gadamer](/positioning/persons/g/gadamer/)
+See also: [Dialogism](/positioning/subjects/d/dialogism/) · [Levinas](/positioning/persons/l/levinas/) · [Gadamer](/positioning/persons/g/gadamer/)

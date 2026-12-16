@@ -58,4 +58,4 @@ The invisible-hand argument assumes competitive markets with many buyers and sel
 
 ---
 
-See also: [Hume](/positioning/persons/h/hume/) · [Hayek](/positioning/persons/h/hayek/) · [Marx](/positioning/persons/m/marx/)
+See also: [Marx](/positioning/persons/m/marx/)

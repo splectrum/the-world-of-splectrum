@@ -67,4 +67,4 @@ The synthesis itself — Aristotelian philosophy integrated with Christian theol
 
 ---
 
-See also: [Ethics](/positioning/subjects/e/ethics/) · [Metaphysics](/positioning/subjects/m/metaphysics/) · [The constructive branch](/positioning/subjects/m/metaphysics/the-constructive-branch/) · [Aristotle](/positioning/persons/a/aristotle/) · [MacIntyre](/positioning/persons/m/macintyre/) · [Hume](/positioning/persons/h/hume/)
+See also: [The constructive branch](/positioning/subjects/m/metaphysics/the-constructive-branch/)

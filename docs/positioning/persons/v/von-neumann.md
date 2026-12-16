@@ -59,4 +59,4 @@ Beyond the applied work, von Neumann made pure mathematical contributions of the
 
 ---
 
-See also: [Holland](/positioning/persons/h/holland/) · [Langton](/positioning/persons/l/langton/) · [Complex Adaptive Systems](/positioning/subjects/c/complex-adaptive-systems/) · [Entropy](/positioning/subjects/e/entropy/)
+See also: [Holland](/positioning/persons/h/holland/) · [Complex Adaptive Systems](/positioning/subjects/c/complex-adaptive-systems/)

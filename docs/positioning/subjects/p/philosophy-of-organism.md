@@ -93,4 +93,4 @@ Harman has argued that there is a substantive divide within the contemporary rev
 
 [Whitehead](/positioning/persons/w/whitehead/) · [Stengers](/positioning/persons/s/stengers/) · [Bergson](/positioning/persons/b/bergson/)
 
-See also: [Process philosophy](/positioning/subjects/p/process-philosophy/) · [Phenomenology](/positioning/subjects/p/phenomenology/) · [Pragmatism](/positioning/subjects/p/pragmatism/)
+See also: [Phenomenology](/positioning/subjects/p/phenomenology/) · [Pragmatism](/positioning/subjects/p/pragmatism/)

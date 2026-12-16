@@ -45,4 +45,4 @@ Spinoza's one substance is complete — eternal, infinite, fully determined. The
 
 ---
 
-See also: [German idealism](/positioning/subjects/g/german-idealism/) · [Fichte](/positioning/persons/f/fichte/) · [Hegel](/positioning/persons/h/hegel/) · [Jonas](/positioning/persons/j/jonas/)
+See also: [German idealism](/positioning/subjects/g/german-idealism/) · [Jonas](/positioning/persons/j/jonas/)

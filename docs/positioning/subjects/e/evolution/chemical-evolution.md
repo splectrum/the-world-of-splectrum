@@ -29,4 +29,4 @@ Chemical evolution also meets physics. The far-from-equilibrium thermodynamics o
 
 ---
 
-See also: [Evolution](/positioning/subjects/e/evolution/) (the subject landing) · [Cosmic evolution](/positioning/subjects/e/evolution/cosmic-evolution/) · [The criterion](/positioning/subjects/e/evolution/the-criterion/) · [Assembly theory](/positioning/subjects/a/assembly-theory/) · [Eigen](/positioning/persons/e/eigen/) · [Haldane](/positioning/persons/h/haldane/) · [Prigogine](/positioning/persons/p/prigogine/) · [Kauffman](/positioning/persons/k/kauffman/)
+See also: [Evolution](/positioning/subjects/e/evolution/) (the subject landing) · [Cosmic evolution](/positioning/subjects/e/evolution/cosmic-evolution/) · [The criterion](/positioning/subjects/e/evolution/the-criterion/)

@@ -30,7 +30,3 @@ The school travelled east as Sānlùn, the "Three Treatise" school of China, on 
 ## Modern reception
 
 The school is a live participant in contemporary philosophy rather than a historical exhibit: [Jay Garfield](/positioning/persons/g/garfield/)'s translation of and commentary on the MMK carried the tradition into analytic philosophy's working vocabulary, and Madhyamaka positions on emptiness, dependence, and the two truths now appear in cross-cultural work on metaphysics and logic alongside their Western counterparts.
-
----
-
-See also: [Nāgārjuna](/positioning/persons/n/nagarjuna/) · [Candrakīrti](/positioning/persons/c/candrakirti/) · [Garfield](/positioning/persons/g/garfield/) · [Yogācāra](/positioning/subjects/y/yogacara/) · [Śaṅkara](/positioning/persons/s/sankara/)

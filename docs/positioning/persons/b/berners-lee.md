@@ -47,4 +47,4 @@ Berners-Lee's contribution is the design of a small set of simple, open standard
 
 ---
 
-See also: [URI](/positioning/subjects/u/uri/) · [Roy Fielding](/positioning/persons/f/fielding/)
+See also: [Roy Fielding](/positioning/persons/f/fielding/)

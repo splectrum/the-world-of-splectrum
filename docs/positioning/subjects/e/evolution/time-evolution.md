@@ -29,4 +29,4 @@ Physics' own dispute is whether its fundamental evolution is reversible, with th
 
 ---
 
-See also: [Evolution](/positioning/subjects/e/evolution/) (the subject landing) · [Thermodynamics](/positioning/subjects/t/thermodynamics/) · [The laws and the reduction](/positioning/subjects/t/thermodynamics/the-laws-and-the-reduction/) · [Away from equilibrium](/positioning/subjects/t/thermodynamics/away-from-equilibrium/) · [Chemical evolution](/positioning/subjects/e/evolution/chemical-evolution/) · [Prigogine](/positioning/persons/p/prigogine/) · [Schrödinger](/positioning/persons/s/schrodinger/) · [Boltzmann](/positioning/persons/b/boltzmann/) · [Penrose](/positioning/persons/p/penrose/) · [Carroll](/positioning/persons/c/carroll/) · [Relational quantum mechanics](/positioning/subjects/r/relational-quantum-mechanics/)
+See also: [Evolution](/positioning/subjects/e/evolution/) (the subject landing) · [Thermodynamics](/positioning/subjects/t/thermodynamics/) · [Relational quantum mechanics](/positioning/subjects/r/relational-quantum-mechanics/)

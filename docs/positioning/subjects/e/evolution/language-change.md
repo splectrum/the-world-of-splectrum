@@ -37,4 +37,4 @@ Whether the capacity for language evolved, and how, is a different question, abo
 
 ---
 
-See also: [Evolution](/positioning/subjects/e/evolution/) (the subject landing) · [The criterion](/positioning/subjects/e/evolution/the-criterion/) · [Schleicher](/positioning/persons/s/schleicher/) · [Saussure](/positioning/persons/s/saussure/) · [Darwin](/positioning/persons/d/darwin/) · [Hull](/positioning/persons/h/hull/) · [Cultural extensions of Darwinism](/positioning/subjects/d/darwinism/cultural-extensions/) · [Nativism](/positioning/subjects/n/nativism/)
+See also: [Evolution](/positioning/subjects/e/evolution/) (the subject landing) · [The criterion](/positioning/subjects/e/evolution/the-criterion/) · [Cultural extensions of Darwinism](/positioning/subjects/d/darwinism/cultural-extensions/)

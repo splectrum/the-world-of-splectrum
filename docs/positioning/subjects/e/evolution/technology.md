@@ -27,4 +27,4 @@ Two later authors use the word for the whole and treat it as a system with dynam
 
 ---
 
-See also: [Evolution](/positioning/subjects/e/evolution/) (the subject landing) · [Economic and institutional change](/positioning/subjects/e/evolution/economic-change/) · [Lamarck and the inheritance of acquired characters](/positioning/subjects/e/evolution/lamarck/) · [Assembly theory](/positioning/subjects/a/assembly-theory/) · [Mumford](/positioning/persons/m/mumford/) · [Mokyr](/positioning/persons/m/mokyr/) · [Arthur](/positioning/persons/a/arthur/)
+See also: [Evolution](/positioning/subjects/e/evolution/) (the subject landing) · [Economic and institutional change](/positioning/subjects/e/evolution/economic-change/) · [Lamarck and the inheritance of acquired characters](/positioning/subjects/e/evolution/lamarck/) · [Assembly theory](/positioning/subjects/a/assembly-theory/)

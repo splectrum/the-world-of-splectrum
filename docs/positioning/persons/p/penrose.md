@@ -80,4 +80,4 @@ Penrose's deepest contribution to the arrow-of-time question is the quantificati
 
 ---
 
-See also: [Prigogine](/positioning/persons/p/prigogine/) · [Rovelli](/positioning/persons/r/rovelli/) · [Dennett](/positioning/persons/d/dennett/)
+See also: [Prigogine](/positioning/persons/p/prigogine/) · [Rovelli](/positioning/persons/r/rovelli/)

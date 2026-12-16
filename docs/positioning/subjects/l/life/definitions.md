@@ -91,4 +91,4 @@ Several questions cut through the sort, and the field asks them in its own terms
 
 ---
 
-See also: [Life](/positioning/subjects/l/life/) (the subject landing) · [Evolution](/positioning/subjects/e/evolution/) · [Autopoiesis](/positioning/subjects/a/autopoiesis/) · [Assembly theory](/positioning/subjects/a/assembly-theory/) · [Mineral evolution](/positioning/subjects/m/mineral-evolution/) · [Aristotle](/positioning/persons/a/aristotle/) · [Schrödinger](/positioning/persons/s/schrodinger/) · [Langton](/positioning/persons/l/langton/) · [Walker](/positioning/persons/w/walker/)
+See also: [Life](/positioning/subjects/l/life/) (the subject landing) · [Evolution](/positioning/subjects/e/evolution/) · [Autopoiesis](/positioning/subjects/a/autopoiesis/) · [Assembly theory](/positioning/subjects/a/assembly-theory/) · [Mineral evolution](/positioning/subjects/m/mineral-evolution/)

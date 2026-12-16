@@ -67,4 +67,4 @@ The relationship between Latour and [Stengers](/positioning/persons/s/stengers/)
 
 ---
 
-See also: [Stengers](/positioning/persons/s/stengers/) · [Whitehead](/positioning/persons/w/whitehead/) · [Connolly](/positioning/persons/c/connolly/) · [Cosmopolitics](/positioning/subjects/c/cosmopolitics/) · [Process philosophy](/positioning/subjects/p/process-philosophy/) · [Philosophy of organism](/positioning/subjects/p/philosophy-of-organism/)
+See also: [Connolly](/positioning/persons/c/connolly/) · [Cosmopolitics](/positioning/subjects/c/cosmopolitics/) · [Process philosophy](/positioning/subjects/p/process-philosophy/) · [Philosophy of organism](/positioning/subjects/p/philosophy-of-organism/)

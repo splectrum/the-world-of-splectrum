@@ -52,7 +52,3 @@ What drew Pauli was less mysticism than a set of serious questions: the relation
 - *The Interpretation of Nature and the Psyche* (1952, with C.G. Jung) — Pauli's Kepler essay alongside Jung's synchronicity essay
 - *Pauli Lectures on Physics* (posthumous) — quantum mechanics, field theory, thermodynamics
 - *Scientific Correspondence* (collected, Swiss Academy of Sciences) — a primary archive of the quantum revolution
-
----
-
-See also: [Bohr](/positioning/persons/b/bohr/) · [Heisenberg](/positioning/persons/h/heisenberg/) · [Born](/positioning/persons/b/born/) · [Dirac](/positioning/persons/d/dirac/) · [Einstein](/positioning/persons/e/einstein/) · [Mach](/positioning/persons/m/mach/) · [Jung](/positioning/persons/j/jung/)

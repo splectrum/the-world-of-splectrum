@@ -48,4 +48,4 @@ Gibson named two boundaries of the programme himself, and kept them separate. Th
 
 ---
 
-See also: [Eleanor Gibson](/positioning/persons/g/gibson-e/) · [Ecological psychology](/positioning/subjects/e/ecological-psychology/) · [Enactivism](/positioning/subjects/e/enactivism/) · [Fodor](/positioning/persons/f/fodor/) · [Merleau-Ponty](/positioning/persons/m/merleau-ponty/)
+See also: [Eleanor Gibson](/positioning/persons/g/gibson-e/) · [Enactivism](/positioning/subjects/e/enactivism/) · [Fodor](/positioning/persons/f/fodor/) · [Merleau-Ponty](/positioning/persons/m/merleau-ponty/)

@@ -84,4 +84,4 @@ Mayr's programme is organismal and populational. Species are populations; specia
 
 ---
 
-See also: [Darwinism](/positioning/subjects/d/darwinism/) · [Evolution](/positioning/subjects/e/evolution/) · [Evolution in Biology](/positioning/subjects/e/evolution/biology/) · [Maynard Smith](/positioning/persons/m/maynard-smith/) · [Dawkins](/positioning/persons/d/dawkins/) · [Trivers](/positioning/persons/t/trivers/)
+See also: [Darwinism](/positioning/subjects/d/darwinism/) · [Evolution in Biology](/positioning/subjects/e/evolution/biology/) · [Trivers](/positioning/persons/t/trivers/)

@@ -29,4 +29,4 @@ Big history took the sequence into teaching history. David Christian's *Maps of 
 
 ---
 
-See also: [Evolution](/positioning/subjects/e/evolution/) (the subject landing) · [Mineral evolution](/positioning/subjects/m/mineral-evolution/) · [Thermodynamics](/positioning/subjects/t/thermodynamics/) · [Chaisson](/positioning/persons/c/chaisson/) · [Smolin](/positioning/persons/s/smolin/) · [Prigogine](/positioning/persons/p/prigogine/)
+See also: [Evolution](/positioning/subjects/e/evolution/) (the subject landing) · [Mineral evolution](/positioning/subjects/m/mineral-evolution/) · [Thermodynamics](/positioning/subjects/t/thermodynamics/)

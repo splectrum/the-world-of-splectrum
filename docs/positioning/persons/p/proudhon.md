@@ -47,4 +47,4 @@ Proudhon's direct influence runs through Mikhail Bakunin and Peter Kropotkin int
 
 ---
 
-See also: [Mutualism](/positioning/subjects/m/mutualism/) · [Ostrom](/positioning/persons/o/ostrom/)
+See also: [Ostrom](/positioning/persons/o/ostrom/)

@@ -68,4 +68,4 @@ The indeterminacy of translation raises the question of how communication succee
 
 ---
 
-See also: [Epistemology](/positioning/subjects/e/epistemology/) · [Translation Theory](/positioning/subjects/t/translation-theory/) · [Carnap](/positioning/persons/c/carnap/) · [Rorty](/positioning/persons/r/rorty/) · [Putnam](/positioning/persons/p/putnam/) · [Sellars](/positioning/persons/s/sellars/) · [Russell](/positioning/persons/r/russell/)
+See also: [Sellars](/positioning/persons/s/sellars/) · [Russell](/positioning/persons/r/russell/)

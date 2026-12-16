@@ -71,4 +71,4 @@ Whitehead's slow uptake in mainstream analytic philosophy through the mid-twenti
 
 [Heraclitus](/positioning/persons/h/heraclitus/) · [Hegel](/positioning/persons/h/hegel/) · [Bergson](/positioning/persons/b/bergson/) · [James](/positioning/persons/j/james/) · [Peirce](/positioning/persons/p/peirce/) · [Dewey](/positioning/persons/d/dewey/) · [Whitehead](/positioning/persons/w/whitehead/) · [Merleau-Ponty](/positioning/persons/m/merleau-ponty/) · [Stengers](/positioning/persons/s/stengers/)
 
-See also: [Philosophy of organism](/positioning/subjects/p/philosophy-of-organism/) · [Cosmopolitics](/positioning/subjects/c/cosmopolitics/) · [Autopoiesis](/positioning/subjects/a/autopoiesis/) · [German idealism](/positioning/subjects/g/german-idealism/) · [Phenomenology](/positioning/subjects/p/phenomenology/) · [Pragmatism](/positioning/subjects/p/pragmatism/)
+See also: [Autopoiesis](/positioning/subjects/a/autopoiesis/) · [German idealism](/positioning/subjects/g/german-idealism/) · [Phenomenology](/positioning/subjects/p/phenomenology/) · [Pragmatism](/positioning/subjects/p/pragmatism/)

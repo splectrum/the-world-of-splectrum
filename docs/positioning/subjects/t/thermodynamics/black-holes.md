@@ -39,4 +39,4 @@ What has been computed is an *entropy*; no state-recovery process has been exhib
 
 ---
 
-See also: [Thermodynamics](/positioning/subjects/t/thermodynamics/) · [What entropy is](/positioning/subjects/t/thermodynamics/what-entropy-is/) · [Hawking](/positioning/persons/h/hawking/)
+See also: [Thermodynamics](/positioning/subjects/t/thermodynamics/) · [What entropy is](/positioning/subjects/t/thermodynamics/what-entropy-is/)

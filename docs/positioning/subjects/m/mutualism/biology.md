@@ -33,4 +33,4 @@ Mutualism remains an active research area across ecology, evolutionary biology, 
 
 ---
 
-See also: [Trivers](/positioning/persons/t/trivers/) · [Maynard Smith](/positioning/persons/m/maynard-smith/) · [Kauffman](/positioning/persons/k/kauffman/) · [Darwinism — After the Synthesis](/positioning/subjects/d/darwinism/after-the-synthesis/) · [Mutualism in social and economic thought](/positioning/subjects/m/mutualism/social-and-economic-thought/)
+See also: [Darwinism — After the Synthesis](/positioning/subjects/d/darwinism/after-the-synthesis/) · [Mutualism in social and economic thought](/positioning/subjects/m/mutualism/social-and-economic-thought/)

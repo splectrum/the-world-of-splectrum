@@ -46,4 +46,4 @@ The field's reach is its standing vulnerability. Mainstream biology has largely 
 
 [Peirce](/positioning/persons/p/peirce/) · [von Uexküll](/positioning/persons/v/von-uexkull/) · [Sebeok](/positioning/persons/s/sebeok/) · [Hoffmeyer](/positioning/persons/h/hoffmeyer/)
 
-See also: [Semiotics](/positioning/subjects/s/semiotics/) · [Autopoiesis](/positioning/subjects/a/autopoiesis/)
+See also: [Autopoiesis](/positioning/subjects/a/autopoiesis/)

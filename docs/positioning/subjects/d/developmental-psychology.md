@@ -32,7 +32,3 @@ The third stream answered that the acquiring is the child's own construction, wo
 ---
 
 What the three streams bring to cognition, taken together, is the question itself made empirical: whether the acquiring is imposed, unfolded, or built is not settled by definition but watched, in children, longitudinally.
-
----
-
-See also: [Piaget](/positioning/persons/p/piaget/) · [Vygotsky](/positioning/persons/v/vygotsky/) · [Tomasello](/positioning/persons/t/tomasello/) · [Chomsky](/positioning/persons/c/chomsky/) · [Skinner](/positioning/persons/s/skinner/) · [Nativism](/positioning/subjects/n/nativism/) · [Behaviourism](/positioning/subjects/b/behaviourism/)

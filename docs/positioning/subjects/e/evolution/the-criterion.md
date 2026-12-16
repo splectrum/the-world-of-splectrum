@@ -37,4 +37,4 @@ Where a field has placed its own process in the space, the placement is the fiel
 
 ---
 
-See also: [Evolution](/positioning/subjects/e/evolution/) (the subject landing) · [Darwinism](/positioning/subjects/d/darwinism/) · [Cultural extensions](/positioning/subjects/d/darwinism/cultural-extensions/) · [Lewontin](/positioning/persons/l/lewontin/) · [Godfrey-Smith](/positioning/persons/g/godfrey-smith/) · [Dawkins](/positioning/persons/d/dawkins/) · [Dennett](/positioning/persons/d/dennett/) · [Hull](/positioning/persons/h/hull/)
+See also: [Evolution](/positioning/subjects/e/evolution/) (the subject landing) · [Darwinism](/positioning/subjects/d/darwinism/)

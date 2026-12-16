@@ -51,7 +51,3 @@ By present-day standards the animal experimentation — the surgical fistulas an
 - "The Importance of the Nervous System in the Life Manifestations of Organisms" (Nobel lecture, 1904)
 - [*Conditioned Reflexes*](https://en.wikipedia.org/wiki/Classical_conditioning) (1927, translated by G.V. Anrep) — the systematic account of the conditioning research
 - *Lectures on Conditioned Reflexes* (1928) — the pedagogical summary
-
----
-
-See also: [Behaviourism](/positioning/subjects/b/behaviourism/) · [Watson](/positioning/persons/w/watson/) · [Darwin](/positioning/persons/d/darwin/)

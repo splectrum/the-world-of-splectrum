@@ -35,4 +35,4 @@ The sociologist Robert Nisbet's *Social Change and History* (1969) argued that t
 
 ---
 
-See also: [Evolution](/positioning/subjects/e/evolution/) (the subject landing) · [Philosophy of history](/positioning/subjects/p/philosophy-of-history/) · [The speculative tradition](/positioning/subjects/p/philosophy-of-history/the-speculative-tradition/) · [Progress and direction](/positioning/subjects/e/evolution/progress-and-direction/) · [Spengler](/positioning/persons/s/spengler/) · [Toynbee](/positioning/persons/t/toynbee/) · [Goethe](/positioning/persons/g/goethe/) · [Turchin](/positioning/persons/t/turchin/)
+See also: [Evolution](/positioning/subjects/e/evolution/) (the subject landing) · [Philosophy of history](/positioning/subjects/p/philosophy-of-history/)

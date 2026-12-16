@@ -45,4 +45,4 @@ Stein's account of community reaches far past the face-to-face. What she holds f
 
 ---
 
-See also: [Phenomenology](/positioning/subjects/p/phenomenology/) · [Husserl](/positioning/persons/h/husserl/) · [Zahavi](/positioning/persons/z/zahavi/)
+See also: [Zahavi](/positioning/persons/z/zahavi/)

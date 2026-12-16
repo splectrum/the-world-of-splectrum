@@ -62,4 +62,4 @@ The Hegelian-Marxist interpretation of category theory has been Lawvere's most c
 
 ---
 
-See also: [Category theory](/positioning/subjects/c/ct/) · [Eilenberg](/positioning/persons/e/eilenberg/) · [Mac Lane](/positioning/persons/m/mac-lane/) · [Grothendieck](/positioning/persons/g/grothendieck/)
+See also: [Category theory](/positioning/subjects/c/ct/)

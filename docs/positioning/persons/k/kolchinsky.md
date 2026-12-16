@@ -63,4 +63,4 @@ The framework also does not close the gap it identifies. The three relativities 
 
 ---
 
-See also: [Thermodynamics](/positioning/subjects/t/thermodynamics/) · [Rovelli](/positioning/persons/r/rovelli/) · [Solé](/positioning/persons/s/sole/)
+See also: [Thermodynamics](/positioning/subjects/t/thermodynamics/)

@@ -63,7 +63,3 @@ Third, the broader argument for cross-cultural philosophy — that non-Western t
 - *Empty Words: Buddhist Philosophy and Cross-Cultural Interpretation* (Oxford, 2002) — essays on emptiness, the two truths, and cross-cultural method
 - *Engaging Buddhism: Why It Matters to Philosophy* (Oxford, 2015) — the argument for including Buddhist philosophy in the philosophical mainstream
 - Garfield, J., & Priest, G., "Nāgārjuna and the Limits of Thought," *Philosophy East and West* 53 (2003) — Nāgārjuna and paraconsistent logic
-
----
-
-See also: [Madhyamaka](/positioning/subjects/m/madhyamaka/) · [Nāgārjuna](/positioning/persons/n/nagarjuna/) · [Candrakīrti](/positioning/persons/c/candrakirti/) · [Wittgenstein](/positioning/persons/w/wittgenstein/) · [Hume](/positioning/persons/h/hume/)

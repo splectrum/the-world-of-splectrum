@@ -42,5 +42,3 @@ The three strands are also a boundary of a different kind: because they disagree
 ## Persons
 
 [Varela](/positioning/persons/v/varela/) · [Maturana](/positioning/persons/m/maturana/) · [Di Paolo](/positioning/persons/d/di-paolo/)
-
-See also: [Autopoiesis](/positioning/subjects/a/autopoiesis/) · [Phenomenology](/positioning/subjects/p/phenomenology/) · [Constructivism](/positioning/subjects/c/constructivism/)

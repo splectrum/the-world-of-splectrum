@@ -29,4 +29,4 @@ In 2023 Michael Wong, Hazen and colleagues proposed a law ("On the Roles of Func
 
 ---
 
-See also: [Evolution](/positioning/subjects/e/evolution/) (the subject landing) · [Mineral evolution](/positioning/subjects/m/mineral-evolution/) (the framework) · [Cosmic evolution](/positioning/subjects/e/evolution/cosmic-evolution/) · [Assembly theory](/positioning/subjects/a/assembly-theory/) · [Hazen](/positioning/persons/h/hazen/) · [Eldredge](/positioning/persons/e/eldredge/)
+See also: [Evolution](/positioning/subjects/e/evolution/) (the subject landing) · [Cosmic evolution](/positioning/subjects/e/evolution/cosmic-evolution/) · [Assembly theory](/positioning/subjects/a/assembly-theory/)

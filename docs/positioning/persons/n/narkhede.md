@@ -36,4 +36,4 @@ Narkhede's contribution is engineering at the founding of a now-standard piece o
 
 ---
 
-See also: [Apache Kafka](/positioning/subjects/k/kafka/) · [Jay Kreps](/positioning/persons/k/kreps/) · [Apache Avro](/positioning/subjects/a/avro/)
+See also: [Apache Avro](/positioning/subjects/a/avro/)

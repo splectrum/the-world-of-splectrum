@@ -45,4 +45,4 @@ Lyotard diagnosed the collapse and held the differend irreducible: there is no w
 
 ---
 
-See also: [Wittgenstein](/positioning/persons/w/wittgenstein/) · [Habermas](/positioning/persons/h/habermas/) · [Connolly](/positioning/persons/c/connolly/) · [Feyerabend](/positioning/persons/f/feyerabend/) · [Structuralism](/positioning/subjects/s/structuralism/)
+See also: [Connolly](/positioning/persons/c/connolly/) · [Feyerabend](/positioning/persons/f/feyerabend/) · [Structuralism](/positioning/subjects/s/structuralism/)

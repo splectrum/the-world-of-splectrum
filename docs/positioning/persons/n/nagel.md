@@ -51,4 +51,4 @@ Nagel holds the subjective–objective tension as permanent. The view from nowhe
 
 ---
 
-See also: [Phenomenology](/positioning/subjects/p/phenomenology/) · [Rorty](/positioning/persons/r/rorty/) · [Putnam](/positioning/persons/p/putnam/) · [Bernard Williams](/positioning/persons/w/williams-b/)
+See also: [Phenomenology](/positioning/subjects/p/phenomenology/)

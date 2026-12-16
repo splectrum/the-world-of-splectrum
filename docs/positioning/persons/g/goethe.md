@@ -57,4 +57,4 @@ Goethe's science was a science of perceived, qualitative form, and it set itself
 
 ---
 
-See also: [Schiller](/positioning/persons/s/schiller/) · [Cassirer](/positioning/persons/c/cassirer/) · [Symbolic forms](/positioning/subjects/s/symbolic-forms/) · [German idealism](/positioning/subjects/g/german-idealism/) · [Schelling](https://en.wikipedia.org/wiki/Friedrich_Wilhelm_Joseph_Schelling)
+See also: [Symbolic forms](/positioning/subjects/s/symbolic-forms/) · [German idealism](/positioning/subjects/g/german-idealism/) · [Schelling](https://en.wikipedia.org/wiki/Friedrich_Wilhelm_Joseph_Schelling)

@@ -59,4 +59,4 @@ The BCL (1958–76) was von Foerster's institutional creation and his most lasti
 
 ---
 
-See also: [Wiener](/positioning/persons/w/wiener/) · [Ashby](/positioning/persons/a/ashby/) · [Maturana](/positioning/persons/m/maturana/) · [Varela](/positioning/persons/v/varela/) · [Von Glasersfeld](/positioning/persons/v/von-glasersfeld/) · [Complex Adaptive Systems](/positioning/subjects/c/complex-adaptive-systems/) · [Constructivism](/positioning/subjects/c/constructivism/)
+See also: [Von Glasersfeld](/positioning/persons/v/von-glasersfeld/)

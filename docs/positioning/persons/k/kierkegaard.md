@@ -72,4 +72,4 @@ Kierkegaard's religious stage — the absolute relation to the absolute, the sin
 
 ---
 
-See also: [Hegel](/positioning/persons/h/hegel/) · [Heidegger](/positioning/persons/h/heidegger/) · [Sartre](/positioning/persons/s/sartre/) · [Nietzsche](/positioning/persons/n/nietzsche/)
+See also: [Nietzsche](/positioning/persons/n/nietzsche/)

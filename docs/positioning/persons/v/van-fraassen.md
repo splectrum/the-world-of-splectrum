@@ -52,4 +52,4 @@ The programme is deliberately austere about what philosophy may demand, and its 
 
 ---
 
-See also: [Putnam](/positioning/persons/p/putnam/) · [Rovelli](/positioning/persons/r/rovelli/) · [Carnap](/positioning/persons/c/carnap/) · [Relational quantum mechanics](/positioning/subjects/r/relational-quantum-mechanics/)
+See also: [Carnap](/positioning/persons/c/carnap/) · [Relational quantum mechanics](/positioning/subjects/r/relational-quantum-mechanics/)

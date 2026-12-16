@@ -55,4 +55,4 @@ Axelrod's collaboration with [Holland](/positioning/persons/h/holland/), [Arthur
 
 ---
 
-See also: [Holland](/positioning/persons/h/holland/) · [Schelling](/positioning/persons/s/schelling/) · [Complex Adaptive Systems](/positioning/subjects/c/complex-adaptive-systems/) · [Mutualism](/positioning/subjects/m/mutualism/)
+See also: [Schelling](/positioning/persons/s/schelling/) · [Mutualism](/positioning/subjects/m/mutualism/)

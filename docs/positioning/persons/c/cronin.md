@@ -64,4 +64,4 @@ Cronin's work is grounded in chemistry — in making, measuring, and automating 
 
 ---
 
-See also: [Assembly theory](/positioning/subjects/a/assembly-theory/) · [Assembly Theory — Development](/positioning/subjects/a/assembly-theory/development/) · [Evolution](/positioning/subjects/e/evolution/) · [Chemical Evolution](/positioning/subjects/e/evolution/chemical-evolution/) · [Walker](/positioning/persons/w/walker/) · [Hazen](/positioning/persons/h/hazen/) · [Kauffman](/positioning/persons/k/kauffman/)
+See also: [Assembly Theory — Development](/positioning/subjects/a/assembly-theory/development/) · [Chemical Evolution](/positioning/subjects/e/evolution/chemical-evolution/) · [Hazen](/positioning/persons/h/hazen/) · [Kauffman](/positioning/persons/k/kauffman/)

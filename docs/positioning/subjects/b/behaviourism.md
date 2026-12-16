@@ -72,4 +72,4 @@ What survived is real and is best stated plainly. As a complete theory of mind, 
 
 ---
 
-See also: [Developmental psychology](/positioning/subjects/d/developmental-psychology/) · [Watson](/positioning/persons/w/watson/) · [Skinner](/positioning/persons/s/skinner/) · [Pavlov](/positioning/persons/p/pavlov/) · [Ryle](/positioning/persons/r/ryle/) · [Chomsky](/positioning/persons/c/chomsky/)
+See also: [Developmental psychology](/positioning/subjects/d/developmental-psychology/)

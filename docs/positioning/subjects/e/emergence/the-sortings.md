@@ -37,4 +37,4 @@ The least-stated sorting: the category of the emergent. Properties are the defau
 
 ---
 
-See also: [Emergence](/positioning/subjects/e/emergence/) (the subject landing) · [The types of emergence](/positioning/subjects/e/emergence/the-types/) · [Emergence — relation with mechanism](/positioning/subjects/e/emergence/relation-with-mechanism/) · [The overviews](/positioning/subjects/e/emergence/the-overviews/)
+See also: [Emergence](/positioning/subjects/e/emergence/) (the subject landing) · [The types of emergence](/positioning/subjects/e/emergence/the-types/)

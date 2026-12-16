@@ -62,4 +62,4 @@ Sober's distinction between selection-of and selection-for clarifies adaptationi
 
 ---
 
-See also: [Williams](/positioning/persons/w/williams/) · [Dawkins](/positioning/persons/d/dawkins/) · [Wynne-Edwards](/positioning/persons/w/wynne-edwards/) · [Darwinism](/positioning/subjects/d/darwinism/)
+See also: [Darwinism](/positioning/subjects/d/darwinism/)

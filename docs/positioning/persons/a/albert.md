@@ -64,7 +64,3 @@ Albert's preference for GRW over Everett is philosophically motivated and empiri
 - Albert, D. Z. and B. Loewer, "Two No-Collapse Interpretations of Quantum Theory," *Noûs* 22 (1988) — early work on many-minds interpretations
 - Albert, D. Z., "The Foundations of Quantum Mechanics and the Approach to Thermodynamic Equilibrium," *British Journal for the Philosophy of Science* 45 (1994) — connecting QM foundations to statistical mechanics
 - *After Physics* (Harvard University Press, 2015) — the connection between the arrow of time and the interpretation of quantum mechanics
-
----
-
-See also: [Boltzmann](/positioning/persons/b/boltzmann/) · [Reichenbach](/positioning/persons/r/reichenbach/) · [Penrose](/positioning/persons/p/penrose/)

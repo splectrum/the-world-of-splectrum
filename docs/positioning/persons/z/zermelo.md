@@ -60,7 +60,3 @@ Mathematicians who reject non-constructive existence proofs — constructivists 
 - Zermelo, E., "Ueber einen Satz der Dynamik und die mechanische Wärmetheorie," *Annalen der Physik* 57 (1896) — the recurrence objection
 - Zermelo, E., "Beweis, daß jede Menge wohlgeordnet werden kann," *Mathematische Annalen* 59 (1904) — the well-ordering theorem, the axiom of choice
 - Zermelo, E., "Untersuchungen über die Grundlagen der Mengenlehre I," *Mathematische Annalen* 65 (1908) — the axiomatic set theory
-
----
-
-See also: [Boltzmann](/positioning/persons/b/boltzmann/) · [Loschmidt](/positioning/persons/l/loschmidt/) · [Russell](/positioning/persons/r/russell/)

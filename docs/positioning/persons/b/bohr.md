@@ -75,4 +75,4 @@ The Bohr-Einstein debate fixed the terms in which the interpretation of quantum 
 
 ---
 
-See also: [Heisenberg](/positioning/persons/h/heisenberg/) · [Einstein](/positioning/persons/e/einstein/) · [Albert](/positioning/persons/a/albert/) · [Rovelli](/positioning/persons/r/rovelli/) · [Relational quantum mechanics](/positioning/subjects/r/relational-quantum-mechanics/)
+See also: [Relational quantum mechanics](/positioning/subjects/r/relational-quantum-mechanics/)

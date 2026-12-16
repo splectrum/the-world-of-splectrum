@@ -33,4 +33,4 @@ A separate and much less settled strand shares the topic name: attempts to chara
 
 ---
 
-See also: [Thermodynamics](/positioning/subjects/t/thermodynamics/) · [Away from equilibrium](/positioning/subjects/t/thermodynamics/away-from-equilibrium/) · [Gibbs](/positioning/persons/g/gibbs/) · [Autopoiesis](/positioning/subjects/a/autopoiesis/)
+See also: [Thermodynamics](/positioning/subjects/t/thermodynamics/) · [Away from equilibrium](/positioning/subjects/t/thermodynamics/away-from-equilibrium/) · [Autopoiesis](/positioning/subjects/a/autopoiesis/)

@@ -56,4 +56,4 @@ Lovelock's later career included increasingly alarming public statements about c
 
 ---
 
-See also: [Margulis](/positioning/persons/m/margulis/) · [Dawkins](/positioning/persons/d/dawkins/) · [Doolittle](/positioning/persons/d/doolittle/) · [Complex Adaptive Systems](/positioning/subjects/c/complex-adaptive-systems/)
+See also: [Complex Adaptive Systems](/positioning/subjects/c/complex-adaptive-systems/)

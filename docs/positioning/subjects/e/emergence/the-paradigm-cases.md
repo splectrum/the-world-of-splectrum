@@ -53,4 +53,4 @@ Chemistry founded the tradition — Mill, Lewes and Broad all built on chemical 
 
 ---
 
-See also: [Emergence](/positioning/subjects/e/emergence/) (the subject landing) · [The types of emergence](/positioning/subjects/e/emergence/the-types/) · [Emergence — relation with mechanism](/positioning/subjects/e/emergence/relation-with-mechanism/)
+See also: [Emergence](/positioning/subjects/e/emergence/) (the subject landing) · [Emergence — relation with mechanism](/positioning/subjects/e/emergence/relation-with-mechanism/)

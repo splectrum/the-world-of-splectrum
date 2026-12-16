@@ -50,4 +50,4 @@ The boundary internal to her own programme surfaced in the reading research, and
 
 ---
 
-See also: [James Gibson](/positioning/persons/g/gibson-j/) · [Ecological psychology](/positioning/subjects/e/ecological-psychology/) · [Piaget](/positioning/persons/p/piaget/)
+See also: [Piaget](/positioning/persons/p/piaget/)

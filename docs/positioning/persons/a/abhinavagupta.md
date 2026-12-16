@@ -62,4 +62,4 @@ In Abhinavagupta's system the aesthetic is never quite autonomous. Its dignity i
 
 ---
 
-See also: [Rasa](/positioning/subjects/r/rasa/) · [Śaṅkara](/positioning/persons/s/sankara/) · [Yogācāra](/positioning/subjects/y/yogacara/) · [Cognition](/positioning/subjects/c/cognition/) · [Cognition in Core Philosophy](/positioning/subjects/c/cognition/philosophy/core/)
+See also: [Yogācāra](/positioning/subjects/y/yogacara/) · [Cognition](/positioning/subjects/c/cognition/) · [Cognition in Core Philosophy](/positioning/subjects/c/cognition/philosophy/core/)

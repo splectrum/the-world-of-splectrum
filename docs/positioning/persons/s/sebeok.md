@@ -48,4 +48,4 @@ Sebeok's achievement is breadth — he carried the sign across the whole living 
 
 ---
 
-See also: [Semiotics](/positioning/subjects/s/semiotics/) · [Biosemiotics](/positioning/subjects/b/biosemiotics/) · [Hoffmeyer](/positioning/persons/h/hoffmeyer/)
+See also: [Biosemiotics](/positioning/subjects/b/biosemiotics/) · [Hoffmeyer](/positioning/persons/h/hoffmeyer/)

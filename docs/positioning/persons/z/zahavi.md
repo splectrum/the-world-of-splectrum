@@ -46,7 +46,3 @@ Zahavi grounds every "we", up to communities whose members never meet, in the fa
 - *The Phenomenological Mind* (with Shaun Gallagher, 2008) — phenomenology for the cognitive sciences
 - *Self and Other: Exploring Subjectivity, Empathy, and Shame* (2014) — from the minimal self to the we
 - *Being We: Phenomenological Contributions to Social Ontology* (2025) — the first-person plural
-
----
-
-See also: [Phenomenology](/positioning/subjects/p/phenomenology/) · [Husserl](/positioning/persons/h/husserl/) · [Stein](/positioning/persons/s/stein/) · [Merleau-Ponty](/positioning/persons/m/merleau-ponty/) · [Henry](/positioning/persons/h/henry/) · [Habermas](/positioning/persons/h/habermas/)

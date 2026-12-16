@@ -67,4 +67,4 @@ The Dirac sea interpretation of antimatter has been replaced by the modern quant
 
 ---
 
-See also: [Schrödinger](/positioning/persons/s/schrodinger/) · [Heisenberg](/positioning/persons/h/heisenberg/) · [Born](/positioning/persons/b/born/) · [Bohr](/positioning/persons/b/bohr/)
+See also: [Bohr](/positioning/persons/b/bohr/)

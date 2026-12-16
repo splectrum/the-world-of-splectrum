@@ -77,4 +77,4 @@ Deconstruction is, by its own principle, without a position of its own. It claim
 
 [Derrida](/positioning/persons/d/derrida/) · [de Man](/positioning/persons/d/de-man/)
 
-See also: [Hermeneutics](/positioning/subjects/h/hermeneutics/) · [Structuralism](/positioning/subjects/s/structuralism/) · [Phenomenology](/positioning/subjects/p/phenomenology/)
+See also: [Hermeneutics](/positioning/subjects/h/hermeneutics/) · [Phenomenology](/positioning/subjects/p/phenomenology/)

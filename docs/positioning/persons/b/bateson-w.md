@@ -56,4 +56,4 @@ Bateson's emphasis on discontinuous variation was prescient in ways he could not
 
 ---
 
-See also: [Pearson](/positioning/persons/p/pearson/) · [Fisher](/positioning/persons/f/fisher/) · [Darwinism](/positioning/subjects/d/darwinism/)
+See also: [Darwinism](/positioning/subjects/d/darwinism/)

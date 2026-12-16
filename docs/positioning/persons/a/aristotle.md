@@ -122,4 +122,4 @@ The political and ethical framework excluded women, slaves, and non-Greeks from 
 
 ---
 
-See also: [Plato](/positioning/persons/p/plato/) · [MacIntyre](/positioning/persons/m/macintyre/) · [Darwin](/positioning/persons/d/darwin/) · [Frege](/positioning/persons/f/frege/) · [The standing of aesthetics](/positioning/subjects/a/aesthetics-in-philosophy/) · [Metaphysics](/positioning/subjects/m/metaphysics/) · [The constructive branch](/positioning/subjects/m/metaphysics/the-constructive-branch/) · [Ethics](/positioning/subjects/e/ethics/)
+See also: [The standing of aesthetics](/positioning/subjects/a/aesthetics-in-philosophy/) · [The constructive branch](/positioning/subjects/m/metaphysics/the-constructive-branch/)

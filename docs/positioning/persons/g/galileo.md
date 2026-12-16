@@ -50,7 +50,3 @@ Galileo kept to what demonstration could reach. The essences of things he declar
 - [*Il Saggiatore*](https://en.wikipedia.org/wiki/The_Assayer) (1623) — the book of nature, the qualities
 - [*Dialogo sopra i due massimi sistemi del mondo*](https://en.wikipedia.org/wiki/Dialogue_Concerning_the_Two_Chief_World_Systems) (1632) — the Copernican and Ptolemaic systems, the ship
 - [*Discorsi e dimostrazioni matematiche intorno a due nuove scienze*](https://en.wikipedia.org/wiki/Two_New_Sciences) (1638) — falling bodies, horizontal motion, projectiles
-
----
-
-See also: [Newton](/positioning/persons/n/newton/) · [Locke](/positioning/persons/l/locke/) · [Feyerabend](/positioning/persons/f/feyerabend/) · [Husserl](/positioning/persons/h/husserl/) · [Collingwood](/positioning/persons/c/collingwood/)

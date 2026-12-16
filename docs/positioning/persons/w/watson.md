@@ -54,7 +54,3 @@ Watson achieved a genuine methodological revolution: he turned American psycholo
 - *Psychology from the Standpoint of a Behaviorist* (1919) — the systematic statement
 - [*Behaviorism*](https://en.wikipedia.org/wiki/John_B._Watson) (1924, revised 1930) — the popular exposition; the radical-environmentalism passage
 - *Psychological Care of Infant and Child* (1928) — the behaviourist parenting book
-
----
-
-See also: [Behaviourism](/positioning/subjects/b/behaviourism/) · [Pavlov](/positioning/persons/p/pavlov/) · [Skinner](/positioning/persons/s/skinner/) · [Dewey](/positioning/persons/d/dewey/) · [James](/positioning/persons/j/james/)

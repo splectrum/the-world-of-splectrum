@@ -60,4 +60,4 @@ The Mendel-rediscovery priority dispute is a minor but persistent issue in de Vr
 
 ---
 
-See also: [Mendel](/positioning/persons/m/mendel/) · [Fisher](/positioning/persons/f/fisher/) · [Darwin](/positioning/persons/d/darwin/) · [Darwinism](/positioning/subjects/d/darwinism/)
+See also: [Darwinism](/positioning/subjects/d/darwinism/)

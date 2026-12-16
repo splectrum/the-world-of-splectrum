@@ -43,4 +43,4 @@ A second difficulty is reflexive. If no account can claim to mirror reality, con
 
 [Piaget](/positioning/persons/p/piaget/) · [Von Glasersfeld](/positioning/persons/v/von-glasersfeld/) · [Von Foerster](/positioning/persons/v/von-foerster/) · [Vygotsky](/positioning/persons/v/vygotsky/)
 
-See also: [Enactivism](/positioning/subjects/e/enactivism/) · [Autopoiesis](/positioning/subjects/a/autopoiesis/) · [Pragmatism](/positioning/subjects/p/pragmatism/) · [The Social Construction of Reality](/positioning/subjects/s/social-construction-of-reality/)
+See also: [Enactivism](/positioning/subjects/e/enactivism/) · [Autopoiesis](/positioning/subjects/a/autopoiesis/) · [Pragmatism](/positioning/subjects/p/pragmatism/)

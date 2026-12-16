@@ -69,4 +69,4 @@ Morgan's personal credit for the Columbia school's results has been debated. Stu
 
 ---
 
-See also: [Mendel](/positioning/persons/m/mendel/) · [Bateson (William)](/positioning/persons/b/bateson-w/) · [Dobzhansky](/positioning/persons/d/dobzhansky/) · [Fisher](/positioning/persons/f/fisher/) · [Darwinism](/positioning/subjects/d/darwinism/)
+See also: [Darwinism](/positioning/subjects/d/darwinism/)

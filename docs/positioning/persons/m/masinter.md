@@ -33,7 +33,3 @@ Masinter's contribution is standards authorship: the careful drafting that turns
 
 - [RFC 3986 / STD 66](https://datatracker.ietf.org/doc/html/rfc3986) (co-author, 2005) — the current URI generic syntax
 - [RFC 2396](https://datatracker.ietf.org/doc/html/rfc2396) (co-author, 1998) and [RFC 1738](https://datatracker.ietf.org/doc/html/rfc1738) (co-author, 1994)
-
----
-
-See also: [URI](/positioning/subjects/u/uri/) · [Tim Berners-Lee](/positioning/persons/b/berners-lee/) · [Roy Fielding](/positioning/persons/f/fielding/)

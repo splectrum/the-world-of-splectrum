@@ -65,7 +65,3 @@ The relationship between liberation (*mokṣa*) and the empirical world raises a
 - *Upadeśasāhasrī* ("A Thousand Teachings") — the most reliably attributed independent treatise; the pedagogical statement of Advaita
 - Commentaries on the principal Upaniṣads (Bṛhadāraṇyaka, Chāndogya, Aitareya, Taittirīya, Kena, Īśā, Kaṭha, Muṇḍaka, Praśna, Māṇḍūkya)
 - *Bhagavadgītābhāṣya* — commentary on the Bhagavad Gītā
-
----
-
-See also: [Nāgārjuna](/positioning/persons/n/nagarjuna/) · [Candrakīrti](/positioning/persons/c/candrakirti/)

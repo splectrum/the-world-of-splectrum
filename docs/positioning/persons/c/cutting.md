@@ -51,7 +51,3 @@ Cutting's contribution is engineering rather than theory: durable, widely adopte
 - [Apache Nutch](https://en.wikipedia.org/wiki/Apache_Nutch) (with Mike Cafarella, c. 2002) — open-source web crawler and search engine
 - [Apache Hadoop](https://en.wikipedia.org/wiki/Apache_Hadoop) (2006) — distributed storage and processing framework
 - [Apache Avro](https://en.wikipedia.org/wiki/Apache_Avro) (2009) — data serialization system
-
----
-
-See also: [Apache Avro](/positioning/subjects/a/avro/)

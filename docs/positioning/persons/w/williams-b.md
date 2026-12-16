@@ -85,4 +85,4 @@ The critique of the ergon argument — that there is no human function — is th
 
 ---
 
-See also: [Ethics](/positioning/subjects/e/ethics/) · [Aristotle](/positioning/persons/a/aristotle/) · [Foot](/positioning/persons/f/foot/) · [Nagel](/positioning/persons/n/nagel/) · [MacIntyre](/positioning/persons/m/macintyre/) · [Blackburn](/positioning/persons/b/blackburn/)
+See also: [Aristotle](/positioning/persons/a/aristotle/) · [MacIntyre](/positioning/persons/m/macintyre/) · [Blackburn](/positioning/persons/b/blackburn/)

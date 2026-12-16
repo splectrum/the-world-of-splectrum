@@ -37,4 +37,4 @@ Jonas extended [phenomenology](/positioning/subjects/p/phenomenology/) into biol
 
 ---
 
-See also: [Phenomenology](/positioning/subjects/p/phenomenology/) · [Merleau-Ponty](/positioning/persons/m/merleau-ponty/) · [Maturana](/positioning/persons/m/maturana/) · [Heidegger](/positioning/persons/h/heidegger/)
+See also: [Merleau-Ponty](/positioning/persons/m/merleau-ponty/) · [Maturana](/positioning/persons/m/maturana/)

@@ -59,4 +59,4 @@ And the second law rests on an assumption he shared with nearly everyone and did
 
 ---
 
-See also: [Evolution](/positioning/subjects/e/evolution/) · [Lamarck and the inheritance of acquired characters](/positioning/subjects/e/evolution/lamarck/) · [The word](/positioning/subjects/e/evolution/the-word/) · [Progress and direction](/positioning/subjects/e/evolution/progress-and-direction/) · [Darwin](/positioning/persons/d/darwin/) · [Lyell](/positioning/persons/l/lyell/) · [Spencer](/positioning/persons/s/spencer/) · [Darwinism](/positioning/subjects/d/darwinism/)
+See also: [Evolution](/positioning/subjects/e/evolution/) · [The word](/positioning/subjects/e/evolution/the-word/) · [Progress and direction](/positioning/subjects/e/evolution/progress-and-direction/) · [Spencer](/positioning/persons/s/spencer/) · [Darwinism](/positioning/subjects/d/darwinism/)

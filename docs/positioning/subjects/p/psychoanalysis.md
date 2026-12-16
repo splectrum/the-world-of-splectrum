@@ -74,4 +74,4 @@ The International Psychoanalytical Association, founded by Freud and colleagues 
 
 ---
 
-See also: [Freud](/positioning/persons/f/freud/) · [Jung](/positioning/persons/j/jung/) · [Ricoeur](/positioning/persons/r/ricoeur/) · [Marcuse](/positioning/persons/m/marcuse/) · [Sartre](/positioning/persons/s/sartre/) · [Deleuze](/positioning/persons/d/deleuze/) · [Structuralism](/positioning/subjects/s/structuralism/) · [Phenomenology](/positioning/subjects/p/phenomenology/)
+See also: [Structuralism](/positioning/subjects/s/structuralism/) · [Phenomenology](/positioning/subjects/p/phenomenology/)

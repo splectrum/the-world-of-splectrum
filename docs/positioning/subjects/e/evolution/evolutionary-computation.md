@@ -25,4 +25,4 @@ What sets this home apart is that the whole process is designed, heredity includ
 
 ---
 
-See also: [Evolution](/positioning/subjects/e/evolution/) (the subject landing) · [The criterion](/positioning/subjects/e/evolution/the-criterion/) · [Complex adaptive systems](/positioning/subjects/c/complex-adaptive-systems/) · [Holland](/positioning/persons/h/holland/) · [Turing](/positioning/persons/t/turing/)
+See also: [Evolution](/positioning/subjects/e/evolution/) (the subject landing) · [Complex adaptive systems](/positioning/subjects/c/complex-adaptive-systems/)

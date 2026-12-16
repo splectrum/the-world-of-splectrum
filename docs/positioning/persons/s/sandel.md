@@ -61,4 +61,4 @@ The relationship between the encumbered self and pluralism is the underlying ten
 
 ---
 
-See also: [Political philosophy](/positioning/subjects/p/political-philosophy/) · [Taylor](/positioning/persons/t/taylor/) · [MacIntyre](/positioning/persons/m/macintyre/) · [Arendt](/positioning/persons/a/arendt/) · [Berlin](/positioning/persons/b/berlin/)
+See also: [Arendt](/positioning/persons/a/arendt/) · [Berlin](/positioning/persons/b/berlin/)

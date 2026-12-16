@@ -61,4 +61,4 @@ The framework is naturalistic in a specific sense: it grounds moral evaluation i
 
 ---
 
-See also: [Ethics](/positioning/subjects/e/ethics/) · [Aristotle](/positioning/persons/a/aristotle/) · [Williams (Bernard)](/positioning/persons/w/williams-b/) · [MacIntyre](/positioning/persons/m/macintyre/)
+See also: [MacIntyre](/positioning/persons/m/macintyre/)

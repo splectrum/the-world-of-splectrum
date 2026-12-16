@@ -62,4 +62,4 @@ Sen's capability approach is deliberately incomplete — he provides the evaluat
 
 ---
 
-See also: [Political philosophy](/positioning/subjects/p/political-philosophy/) · [Rawls](/positioning/persons/r/rawls/) · [Arendt](/positioning/persons/a/arendt/) · [Berlin](/positioning/persons/b/berlin/)
+See also: [Rawls](/positioning/persons/r/rawls/) · [Arendt](/positioning/persons/a/arendt/) · [Berlin](/positioning/persons/b/berlin/)

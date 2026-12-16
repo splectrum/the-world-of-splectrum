@@ -39,4 +39,4 @@ Feyerabend made the case for [pluralism](/positioning/subjects/p/pluralism/) fro
 
 ---
 
-See also: [Philosophy of science](/positioning/subjects/p/philosophy-of-science/) · [Pluralism](/positioning/subjects/p/pluralism/) · [The dimensions of pluralism](/positioning/subjects/p/pluralism/the-dimensions/) · [Kuhn](/positioning/persons/k/kuhn/) · [Popper](/positioning/persons/p/popper/) · [Connolly](/positioning/persons/c/connolly/)
+See also: [The dimensions of pluralism](/positioning/subjects/p/pluralism/the-dimensions/) · [Connolly](/positioning/persons/c/connolly/)

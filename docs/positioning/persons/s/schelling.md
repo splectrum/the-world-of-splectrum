@@ -53,4 +53,4 @@ Schelling's early career was in strategic studies — nuclear deterrence, arms c
 
 ---
 
-See also: [Holland](/positioning/persons/h/holland/) · [Complex Adaptive Systems](/positioning/subjects/c/complex-adaptive-systems/)
+See also: [Holland](/positioning/persons/h/holland/)

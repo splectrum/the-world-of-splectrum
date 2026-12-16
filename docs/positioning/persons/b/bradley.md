@@ -61,7 +61,3 @@ Bradley's prose style — dense, ironic, allusive, and often brilliant — has b
 - *The Principles of Logic* (Kegan Paul, 1883) — judgment, inference, and the limits of formal logic
 - *Appearance and Reality: A Metaphysical Essay* (Swan Sonnenschein, 1893) — the critique of relations, the Absolute
 - *Essays on Truth and Reality* (Clarendon, 1914) — responses to critics, the pragmatists, and the new realists
-
----
-
-See also: [Russell](/positioning/persons/r/russell/) · [Hegel](/positioning/persons/h/hegel/) · [Oakeshott](/positioning/persons/o/oakeshott/)

@@ -82,4 +82,4 @@ The philosophy of language — expression as constitutive, not instrumental — 
 
 ---
 
-See also: [Political philosophy](/positioning/subjects/p/political-philosophy/) · [MacIntyre](/positioning/persons/m/macintyre/) · [Berlin](/positioning/persons/b/berlin/) · [Hegel](/positioning/persons/h/hegel/) · [Gadamer](/positioning/persons/g/gadamer/)
+See also: [Gadamer](/positioning/persons/g/gadamer/)

@@ -77,4 +77,4 @@ The wartime question — Heisenberg's role in the German nuclear programme — r
 
 ---
 
-See also: [Schrödinger](/positioning/persons/s/schrodinger/) · [Rovelli](/positioning/persons/r/rovelli/) · [Von Neumann](/positioning/persons/v/von-neumann/) · [Relational quantum mechanics](/positioning/subjects/r/relational-quantum-mechanics/)
+See also: [Relational quantum mechanics](/positioning/subjects/r/relational-quantum-mechanics/)

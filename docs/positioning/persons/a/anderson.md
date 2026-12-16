@@ -65,4 +65,4 @@ Anderson's anti-hierarchical stance — that condensed-matter physics is not "ap
 
 ---
 
-See also: [Complex Adaptive Systems](/positioning/subjects/c/complex-adaptive-systems/) · [CAS — Adjacent traditions](/positioning/subjects/c/complex-adaptive-systems/adjacent-traditions/) · [Emergence](/positioning/subjects/e/emergence/) · [Emergence — Relation with Mechanism](/positioning/subjects/e/emergence/relation-with-mechanism/) · [Phase Transitions](/positioning/subjects/p/phase-transitions/) · [Gell-Mann](/positioning/persons/g/gell-mann/) · [Boltzmann](/positioning/persons/b/boltzmann/) · [Kauffman](/positioning/persons/k/kauffman/)
+See also: [Complex Adaptive Systems](/positioning/subjects/c/complex-adaptive-systems/) · [CAS — Adjacent traditions](/positioning/subjects/c/complex-adaptive-systems/adjacent-traditions/) · [Emergence — Relation with Mechanism](/positioning/subjects/e/emergence/relation-with-mechanism/) · [Phase Transitions](/positioning/subjects/p/phase-transitions/) · [Boltzmann](/positioning/persons/b/boltzmann/) · [Kauffman](/positioning/persons/k/kauffman/)

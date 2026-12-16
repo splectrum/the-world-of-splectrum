@@ -44,4 +44,4 @@ Luhmann describes modern plurality with unmatched structural precision: many aut
 
 ---
 
-See also: [Autopoiesis](/positioning/subjects/a/autopoiesis/) · [Maturana](/positioning/persons/m/maturana/) · [Varela](/positioning/persons/v/varela/) · [Bateson](/positioning/persons/b/bateson/) · [Habermas](/positioning/persons/h/habermas/)
+See also: [Bateson](/positioning/persons/b/bateson/) · [Habermas](/positioning/persons/h/habermas/)

@@ -60,4 +60,4 @@ Landauer's methodological stance — "information is physical," the insistence o
 
 ---
 
-See also: [Thermodynamics](/positioning/subjects/t/thermodynamics/) · [Information and Computation](/positioning/subjects/t/thermodynamics/information-and-computation/) · [Shannon](/positioning/persons/s/shannon/) · [Maxwell](/positioning/persons/m/maxwell/) · [Boltzmann](/positioning/persons/b/boltzmann/)
+See also: [Information and Computation](/positioning/subjects/t/thermodynamics/information-and-computation/) · [Shannon](/positioning/persons/s/shannon/)

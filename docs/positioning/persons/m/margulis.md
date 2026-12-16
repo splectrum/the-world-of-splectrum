@@ -76,4 +76,4 @@ Margulis' programme demonstrates that symbiosis produced some of the most conseq
 
 ---
 
-See also: [Darwinism](/positioning/subjects/d/darwinism/) · [Dawkins](/positioning/persons/d/dawkins/) · [Maynard Smith](/positioning/persons/m/maynard-smith/) · [Darwin](/positioning/persons/d/darwin/)
+See also: [Darwinism](/positioning/subjects/d/darwinism/) · [Darwin](/positioning/persons/d/darwin/)

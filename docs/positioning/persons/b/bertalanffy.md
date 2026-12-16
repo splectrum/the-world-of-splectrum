@@ -53,4 +53,4 @@ The cross-disciplinary ambition passed to the Santa Fe Institute and CAS researc
 
 ---
 
-See also: [Prigogine](/positioning/persons/p/prigogine/) · [Maturana](/positioning/persons/m/maturana/) · [Complex Adaptive Systems](/positioning/subjects/c/complex-adaptive-systems/)
+See also: [Maturana](/positioning/persons/m/maturana/)

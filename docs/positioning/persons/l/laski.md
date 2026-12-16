@@ -63,4 +63,4 @@ Laski's rapid decline in influence after his death reflects a broader pattern: h
 
 ---
 
-See also: [Pluralism](/positioning/subjects/p/pluralism/) · [Dahl](/positioning/persons/d/dahl/) · [Oakeshott](/positioning/persons/o/oakeshott/) · [Berlin](/positioning/persons/b/berlin/)
+See also: [Dahl](/positioning/persons/d/dahl/) · [Berlin](/positioning/persons/b/berlin/)

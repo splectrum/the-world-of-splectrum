@@ -63,4 +63,4 @@ Uffink and Frigg are best read as cartographers of this dispute rather than part
 
 ---
 
-See also: [What entropy is](/positioning/subjects/t/thermodynamics/what-entropy-is/) · [Thermodynamics](/positioning/subjects/t/thermodynamics/) · [Emergence](/positioning/subjects/e/emergence/) · [Phase transitions](/positioning/subjects/p/phase-transitions/)
+See also: [Thermodynamics](/positioning/subjects/t/thermodynamics/) · [Emergence](/positioning/subjects/e/emergence/) · [Phase transitions](/positioning/subjects/p/phase-transitions/)

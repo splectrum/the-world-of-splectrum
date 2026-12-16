@@ -66,4 +66,4 @@ Hamilton's work on extraordinary sex ratios (1967) and later on selfish genetic 
 
 ---
 
-See also: [Darwinism](/positioning/subjects/d/darwinism/) · [After the Synthesis](/positioning/subjects/d/darwinism/after-the-synthesis/) · [Trivers](/positioning/persons/t/trivers/) · [Dawkins](/positioning/persons/d/dawkins/) · [Wilson](/positioning/persons/w/wilson/) · [Maynard Smith](/positioning/persons/m/maynard-smith/)
+See also: [Darwinism](/positioning/subjects/d/darwinism/) · [After the Synthesis](/positioning/subjects/d/darwinism/after-the-synthesis/) · [Maynard Smith](/positioning/persons/m/maynard-smith/)

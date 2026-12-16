@@ -64,4 +64,4 @@ The philosophical question Planck raised — whether the quantum is a real featu
 
 ---
 
-See also: [Maxwell](/positioning/persons/m/maxwell/) · [Boltzmann](/positioning/persons/b/boltzmann/) · [Schrödinger](/positioning/persons/s/schrodinger/)
+See also: [Maxwell](/positioning/persons/m/maxwell/)

@@ -27,4 +27,4 @@ Hermeneutics here is still epistemology. Understanding is a method — the proce
 
 ---
 
-See also: [The ontological turn and the disputes](/positioning/subjects/h/hermeneutics/the-ontological-turn/) · [Schleiermacher](/positioning/persons/s/schleiermacher/) · [Dilthey](/positioning/persons/d/dilthey/) · [Spinoza](/positioning/persons/s/spinoza/)
+See also: [The ontological turn and the disputes](/positioning/subjects/h/hermeneutics/the-ontological-turn/)

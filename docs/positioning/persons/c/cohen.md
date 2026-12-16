@@ -57,7 +57,3 @@ Cassirer transformed Cohen's programme rather than continuing it. The move from 
 - *Logik der reinen Erkenntnis* (*Logic of Pure Cognition*, Bruno Cassirer, 1902) — the productive role of thought, the infinitesimal
 - *Ethik des reinen Willens* (*Ethics of Pure Will*, Bruno Cassirer, 1904) — the moral community, ethical socialism
 - *Religion der Vernunft aus den Quellen des Judentums* (*Religion of Reason Out of the Sources of Judaism*, Gustav Fock, 1919, posthumous) — ethical monotheism, modern Jewish philosophy
-
----
-
-See also: [Symbolic forms](/positioning/subjects/s/symbolic-forms/) · [Cassirer](/positioning/persons/c/cassirer/) · [Kant](/positioning/persons/k/kant/) · [Husserl](/positioning/persons/h/husserl/)

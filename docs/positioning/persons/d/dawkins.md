@@ -86,4 +86,4 @@ Dawkins' framework is gene-centric and replicator-based. Selection requires a re
 
 ---
 
-See also: [Darwinism](/positioning/subjects/d/darwinism/) · [Evolution](/positioning/subjects/e/evolution/) · [The Criterion](/positioning/subjects/e/evolution/the-criterion/) · [Darwin](/positioning/persons/d/darwin/) · [Trivers](/positioning/persons/t/trivers/) · [Maynard Smith](/positioning/persons/m/maynard-smith/)
+See also: [Darwinism](/positioning/subjects/d/darwinism/) · [The Criterion](/positioning/subjects/e/evolution/the-criterion/) · [Darwin](/positioning/persons/d/darwin/)

@@ -76,4 +76,4 @@ Pearson's philosophy of science — the strict positivism of *The Grammar of Sci
 
 ---
 
-See also: [Galton](/positioning/persons/g/galton/) · [Fisher](/positioning/persons/f/fisher/) · [Mendel](/positioning/persons/m/mendel/) · [Darwinism](/positioning/subjects/d/darwinism/)
+See also: [Darwinism](/positioning/subjects/d/darwinism/)

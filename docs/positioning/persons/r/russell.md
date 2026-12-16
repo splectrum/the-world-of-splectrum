@@ -48,7 +48,3 @@ Russell's programme assumed that language has a single logical form waiting to b
 - [*The Problems of Philosophy*](https://en.wikipedia.org/wiki/The_Problems_of_Philosophy) (1912) — the accessible introduction; sense-data, universals, knowledge
 - *Our Knowledge of the External World* (1914) — the Lowell lectures; logic as the essence of philosophy
 - [*The Philosophy of Logical Atomism*](https://en.wikipedia.org/wiki/The_Philosophy_of_Logical_Atomism) (1918) — logical atomism, atomic facts, the structure of the world
-
----
-
-See also: [Frege](/positioning/persons/f/frege/) · [Wittgenstein](/positioning/persons/w/wittgenstein/) · [Whitehead](/positioning/persons/w/whitehead/)

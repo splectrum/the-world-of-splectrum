@@ -58,4 +58,4 @@ The modern reception of Nāgārjuna in Western philosophy and physics — throug
 
 ---
 
-See also: [Madhyamaka](/positioning/subjects/m/madhyamaka/) · [Rovelli](/positioning/persons/r/rovelli/) · [Wittgenstein](/positioning/persons/w/wittgenstein/) · [Heraclitus](/positioning/persons/h/heraclitus/)
+See also: [Heraclitus](/positioning/persons/h/heraclitus/)

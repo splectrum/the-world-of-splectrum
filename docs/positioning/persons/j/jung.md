@@ -73,4 +73,4 @@ Jung's corpus carries several genuine controversies. The **collective unconsciou
 
 ---
 
-See also: [Psychoanalysis](/positioning/subjects/p/psychoanalysis/) · [Pauli](/positioning/persons/p/pauli/) · [Kant](/positioning/persons/k/kant/) · [Schopenhauer](/positioning/persons/s/schopenhauer/) · [Nietzsche](/positioning/persons/n/nietzsche/)
+See also: [Psychoanalysis](/positioning/subjects/p/psychoanalysis/)

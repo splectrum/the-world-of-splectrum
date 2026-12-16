@@ -44,4 +44,4 @@ Goodman's pluralism is constructive: he does not just tear down one world, he sh
 
 ---
 
-See also: [Symbolic forms](/positioning/subjects/s/symbolic-forms/) · [Pluralism](/positioning/subjects/p/pluralism/) · [The dimensions of pluralism](/positioning/subjects/p/pluralism/the-dimensions/) · [Rorty](/positioning/persons/r/rorty/) · [Connolly](/positioning/persons/c/connolly/) · [Kuhn](/positioning/persons/k/kuhn/)
+See also: [Symbolic forms](/positioning/subjects/s/symbolic-forms/) · [The dimensions of pluralism](/positioning/subjects/p/pluralism/the-dimensions/) · [Rorty](/positioning/persons/r/rorty/) · [Connolly](/positioning/persons/c/connolly/) · [Kuhn](/positioning/persons/k/kuhn/)

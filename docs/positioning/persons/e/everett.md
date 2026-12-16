@@ -66,4 +66,4 @@ Everett himself did not engage with these questions after 1957. His thesis was a
 
 ---
 
-See also: [Bohr](/positioning/persons/b/bohr/) · [Albert](/positioning/persons/a/albert/) · [Rovelli](/positioning/persons/r/rovelli/) · [Relational quantum mechanics](/positioning/subjects/r/relational-quantum-mechanics/)
+See also: [Rovelli](/positioning/persons/r/rovelli/) · [Relational quantum mechanics](/positioning/subjects/r/relational-quantum-mechanics/)

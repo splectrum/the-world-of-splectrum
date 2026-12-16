@@ -69,4 +69,4 @@ The result is a discipline that even its own mainstream reference work describes
 
 ---
 
-See also: [The counter-current](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/) · [Plato](/positioning/persons/p/plato/) · [Aristotle](/positioning/persons/a/aristotle/) · [Baumgarten](/positioning/persons/b/baumgarten/) · [Kant](/positioning/persons/k/kant/) · [Hegel](/positioning/persons/h/hegel/) · [German idealism](/positioning/subjects/g/german-idealism/)
+See also: [The counter-current](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/) · [German idealism](/positioning/subjects/g/german-idealism/)

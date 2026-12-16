@@ -48,4 +48,4 @@ Arthur extended the increasing-returns framework into a general account of techn
 
 ---
 
-See also: [Holland](/positioning/persons/h/holland/) · [Kauffman](/positioning/persons/k/kauffman/) · [Complex Adaptive Systems](/positioning/subjects/c/complex-adaptive-systems/) · [Technology](/positioning/subjects/e/evolution/technology/)
+See also: [Complex Adaptive Systems](/positioning/subjects/c/complex-adaptive-systems/) · [Technology](/positioning/subjects/e/evolution/technology/)

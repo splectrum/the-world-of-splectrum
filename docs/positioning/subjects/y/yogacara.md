@@ -39,4 +39,4 @@ Two lines dominate the school's sympathetic modern reception: the comparison wit
 
 ---
 
-See also: [Madhyamaka](/positioning/subjects/m/madhyamaka/) · [Candrakīrti](/positioning/persons/c/candrakirti/) · [Nāgārjuna](/positioning/persons/n/nagarjuna/) · [Abhinavagupta](/positioning/persons/a/abhinavagupta/) · [Phenomenology](/positioning/subjects/p/phenomenology/) · [Husserl](/positioning/persons/h/husserl/)
+See also: [Nāgārjuna](/positioning/persons/n/nagarjuna/) · [Abhinavagupta](/positioning/persons/a/abhinavagupta/)

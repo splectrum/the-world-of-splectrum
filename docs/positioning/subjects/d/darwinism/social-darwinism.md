@@ -75,4 +75,4 @@ Darwin did not advocate the political programmes that came to bear his name. He 
 
 ---
 
-See also: [Darwin](/positioning/persons/d/darwin/) · [Spencer](/positioning/persons/s/spencer/) · [Kropotkin](/positioning/persons/k/kropotkin/) · [Malthus](/positioning/persons/m/malthus/) · [Huxley](/positioning/persons/h/huxley/) · [Mutualism](/positioning/subjects/m/mutualism/)
+See also: [Kropotkin](/positioning/persons/k/kropotkin/) · [Malthus](/positioning/persons/m/malthus/) · [Huxley](/positioning/persons/h/huxley/) · [Mutualism](/positioning/subjects/m/mutualism/)

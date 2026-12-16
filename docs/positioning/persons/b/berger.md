@@ -49,7 +49,3 @@ Berger described his own temperament as conservative in sympathy but committed a
 - *A Rumor of Angels* (1969) — signals of transcendence in the modern world
 - *The Homeless Mind* (1973, with Brigitte Berger and Hansfried Kellner) — modernity and consciousness
 - *The Many Altars of Modernity* (2014) — the mature restatement, pluralisation in place of secularisation
-
----
-
-See also: [Luckmann](/positioning/persons/l/luckmann/) · [The Social Construction of Reality](/positioning/subjects/s/social-construction-of-reality/)

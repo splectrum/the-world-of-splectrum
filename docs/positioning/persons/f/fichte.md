@@ -43,4 +43,4 @@ Fichte made being dynamic — an act, not a substance. But the act is the I's ac
 
 ---
 
-See also: [German idealism](/positioning/subjects/g/german-idealism/) · [Kant](/positioning/persons/k/kant/) · [Hegel](/positioning/persons/h/hegel/) · [Spinoza](/positioning/persons/s/spinoza/)
+See also: [Spinoza](/positioning/persons/s/spinoza/)

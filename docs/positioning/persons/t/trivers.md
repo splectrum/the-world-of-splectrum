@@ -68,4 +68,4 @@ Trivers' contributions are individually powerful and share a single method: iden
 
 ---
 
-See also: [Darwin](/positioning/persons/d/darwin/) · [Darwinism](/positioning/subjects/d/darwinism/) · [Mutualism](/positioning/subjects/m/mutualism/)
+See also: [Darwinism](/positioning/subjects/d/darwinism/) · [Mutualism](/positioning/subjects/m/mutualism/)

@@ -51,4 +51,4 @@ A distinct field has grown from the same root, and the distinction is worth keep
 
 ---
 
-See also: [Thermodynamics](/positioning/subjects/t/thermodynamics/) · [Entropy](/positioning/subjects/e/entropy/) · [What entropy is](/positioning/subjects/t/thermodynamics/what-entropy-is/) · [Away from equilibrium](/positioning/subjects/t/thermodynamics/away-from-equilibrium/) · [Shannon](/positioning/persons/s/shannon/) · [Landauer](/positioning/persons/l/landauer/)
+See also: [Thermodynamics](/positioning/subjects/t/thermodynamics/) · [Entropy](/positioning/subjects/e/entropy/) · [Away from equilibrium](/positioning/subjects/t/thermodynamics/away-from-equilibrium/)

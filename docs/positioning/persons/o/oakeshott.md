@@ -80,4 +80,4 @@ The political philosophy has been pressed from both directions. From the left: c
 
 ---
 
-See also: [Polanyi](/positioning/persons/p/polanyi/) · [Gadamer](/positioning/persons/g/gadamer/) · [Wittgenstein](/positioning/persons/w/wittgenstein/)
+See also: [Gadamer](/positioning/persons/g/gadamer/) · [Wittgenstein](/positioning/persons/w/wittgenstein/)

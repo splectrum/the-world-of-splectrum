@@ -33,4 +33,4 @@ Armen Alchian's "Uncertainty, Evolution, and Economic Theory" (*Journal of Polit
 
 ---
 
-See also: [Evolution](/positioning/subjects/e/evolution/) (the subject landing) · [The criterion](/positioning/subjects/e/evolution/the-criterion/) · [Lamarck and the inheritance of acquired characters](/positioning/subjects/e/evolution/lamarck/) · [Cultural extensions of Darwinism](/positioning/subjects/d/darwinism/cultural-extensions/) · [Veblen](/positioning/persons/v/veblen/) · [Schumpeter](/positioning/persons/s/schumpeter/) · [Hayek](/positioning/persons/h/hayek/) · [Nelson](/positioning/persons/n/nelson/) · [Arthur](/positioning/persons/a/arthur/)
+See also: [Evolution](/positioning/subjects/e/evolution/) (the subject landing) · [Cultural extensions of Darwinism](/positioning/subjects/d/darwinism/cultural-extensions/) · [Arthur](/positioning/persons/a/arthur/)

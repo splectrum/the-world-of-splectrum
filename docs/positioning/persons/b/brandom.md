@@ -38,4 +38,4 @@ Brandom built the most fully worked-out non-representational account of language
 
 ---
 
-See also: [Pragmatism](/positioning/subjects/p/pragmatism/) · [Sellars](/positioning/persons/s/sellars/) · [Rorty](/positioning/persons/r/rorty/) · [Wittgenstein](/positioning/persons/w/wittgenstein/)
+See also: [Pragmatism](/positioning/subjects/p/pragmatism/)

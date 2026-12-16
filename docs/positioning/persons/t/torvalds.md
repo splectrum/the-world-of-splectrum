@@ -46,7 +46,3 @@ Torvalds's contribution is engineering and stewardship rather than theory — tw
 - [Linux kernel](https://en.wikipedia.org/wiki/Linux_kernel) (1991) — Unix-like operating-system kernel
 - [Git](https://en.wikipedia.org/wiki/Git) (2005) — distributed version-control system
 - [Subsurface](https://en.wikipedia.org/wiki/Subsurface_(software)) (2011) — dive-logging application
-
----
-
-See also: [Git](/positioning/subjects/g/git/)

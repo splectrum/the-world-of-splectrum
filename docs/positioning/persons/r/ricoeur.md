@@ -80,4 +80,4 @@ The relationship to Levinas marks the other boundary. Ricoeur takes seriously Le
 
 ---
 
-See also: [Hermeneutics](/positioning/subjects/h/hermeneutics/) · [Hermeneutics: the ontological turn and the disputes](/positioning/subjects/h/hermeneutics/the-ontological-turn/) · [Translation Theory](/positioning/subjects/t/translation-theory/) · [Psychoanalysis](/positioning/subjects/p/psychoanalysis/) · [Philosophy of History](/positioning/subjects/p/philosophy-of-history/) · [Levinas](/positioning/persons/l/levinas/) · [Gadamer](/positioning/persons/g/gadamer/) · [Husserl](/positioning/persons/h/husserl/) · [Heidegger](/positioning/persons/h/heidegger/)
+See also: [Hermeneutics: the ontological turn and the disputes](/positioning/subjects/h/hermeneutics/the-ontological-turn/) · [Translation Theory](/positioning/subjects/t/translation-theory/) · [Psychoanalysis](/positioning/subjects/p/psychoanalysis/) · [Philosophy of History](/positioning/subjects/p/philosophy-of-history/) · [Gadamer](/positioning/persons/g/gadamer/)

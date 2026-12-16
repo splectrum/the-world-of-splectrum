@@ -55,4 +55,4 @@ The deeper limitation: Baumgarten's aesthetics is a theory of *cognition*, not o
 
 ---
 
-See also: [Kant](/positioning/persons/k/kant/) · [The standing of aesthetics](/positioning/subjects/a/aesthetics-in-philosophy/)
+See also: [The standing of aesthetics](/positioning/subjects/a/aesthetics-in-philosophy/)

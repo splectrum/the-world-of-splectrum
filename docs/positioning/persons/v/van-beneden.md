@@ -54,7 +54,3 @@ Van Beneden's categories are descriptive — a working zoologist's account of ho
 - *Les commensaux et les parasites dans le règne animal* (Paris: Baillière, 1875) — the French original
 - *Animal Parasites and Messmates* (London: Henry S. King & Co., 1876) — English translation
 - *Ostéographie des Cétacés, vivants et fossiles* (with Paul Gervais, completed 1880) — fossil and living cetaceans
-
----
-
-See also: [Mutualism](/positioning/subjects/m/mutualism/) · [Proudhon](/positioning/persons/p/proudhon/)

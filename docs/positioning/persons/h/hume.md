@@ -73,4 +73,4 @@ Hume stayed within sense-impression empiricism: the mind receives impressions an
 
 ---
 
-See also: [Kant](/positioning/persons/k/kant/) · [Descartes](/positioning/persons/d/descartes/) · [Pragmatism](/positioning/subjects/p/pragmatism/) · [Metaphysics](/positioning/subjects/m/metaphysics/) · [The deflationary branch](/positioning/subjects/m/metaphysics/the-deflationary-branch/) · [Ethics](/positioning/subjects/e/ethics/)
+See also: [Descartes](/positioning/persons/d/descartes/) · [Pragmatism](/positioning/subjects/p/pragmatism/) · [Metaphysics](/positioning/subjects/m/metaphysics/) · [The deflationary branch](/positioning/subjects/m/metaphysics/the-deflationary-branch/)

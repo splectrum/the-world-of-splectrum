@@ -51,7 +51,3 @@ Henry turned [phenomenology](/positioning/subjects/p/phenomenology/) inward unti
 - *Phénoménologie matérielle* (1990) — material phenomenology; the essay on community, "Pathos-avec"
 - *C'est moi la vérité* (1996) — toward a philosophy of Christianity
 - *Incarnation. Une philosophie de la chair* (2000) — flesh as life's self-experience
-
----
-
-See also: [Phenomenology](/positioning/subjects/p/phenomenology/) · [Husserl](/positioning/persons/h/husserl/) · [Heidegger](/positioning/persons/h/heidegger/) · [Levinas](/positioning/persons/l/levinas/) · [Zahavi](/positioning/persons/z/zahavi/)

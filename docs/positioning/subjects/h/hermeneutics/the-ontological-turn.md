@@ -47,4 +47,4 @@ Hermeneutics has shaped fields well beyond philosophy. In theology, [Rudolf Bult
 
 ---
 
-See also: [The general turn and the human sciences](/positioning/subjects/h/hermeneutics/the-general-turn/) · [Heidegger](/positioning/persons/h/heidegger/) · [Gadamer](/positioning/persons/g/gadamer/) · [Ricoeur](/positioning/persons/r/ricoeur/) · [Derrida](/positioning/persons/d/derrida/) · [Phenomenology](/positioning/subjects/p/phenomenology/) · [Deconstruction](/positioning/subjects/d/deconstruction/)
+See also: [Phenomenology](/positioning/subjects/p/phenomenology/) · [Deconstruction](/positioning/subjects/d/deconstruction/)

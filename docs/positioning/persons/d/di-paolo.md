@@ -64,7 +64,3 @@ As a working researcher Di Paolo's account is not a closed system but a programm
 - "The Interactive Brain Hypothesis" (with De Jaegher; *Frontiers in Human Neuroscience*, 2012)
 - *Sensorimotor Life: An Enactive Proposal* (with Buhrmann and Barandiaran; Oxford University Press, 2017) — perception, action, and the habits of agency
 - [*Linguistic Bodies: The Continuity between Life and Language*](https://mitpress.mit.edu/9780262037723/linguistic-bodies/) (with Cuffari and De Jaegher; MIT Press, 2018) — the continuity thesis carried up into language
-
----
-
-See also: [Enactivism](/positioning/subjects/e/enactivism/) · [Varela](/positioning/persons/v/varela/) · [Maturana](/positioning/persons/m/maturana/) · [Autopoiesis](/positioning/subjects/a/autopoiesis/) · [Phenomenology](/positioning/subjects/p/phenomenology/)

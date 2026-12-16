@@ -17,4 +17,4 @@ The subject's name is Voltaire's, and its questions are older than the name. [Au
 
 ---
 
-See also: [Philosophy of history](/positioning/subjects/p/philosophy-of-history/) (the subject landing) · [The Critical Tradition](/positioning/subjects/p/philosophy-of-history/the-critical-tradition/) · [Critiques of Progress](/positioning/subjects/p/philosophy-of-history/critiques-of-progress/) · [Historical Time](/positioning/subjects/p/philosophy-of-history/historical-time/) · [Deep Time and Evolution](/positioning/subjects/p/philosophy-of-history/deep-time-and-evolution/) · [Hegel](/positioning/persons/h/hegel/) · [Marx](/positioning/persons/m/marx/) · [Kant](/positioning/persons/k/kant/)
+See also: [Philosophy of history](/positioning/subjects/p/philosophy-of-history/) (the subject landing) · [The Critical Tradition](/positioning/subjects/p/philosophy-of-history/the-critical-tradition/) · [Critiques of Progress](/positioning/subjects/p/philosophy-of-history/critiques-of-progress/) · [Historical Time](/positioning/subjects/p/philosophy-of-history/historical-time/) · [Deep Time and Evolution](/positioning/subjects/p/philosophy-of-history/deep-time-and-evolution/)

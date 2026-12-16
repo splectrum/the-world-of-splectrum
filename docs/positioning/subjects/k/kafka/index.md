@@ -37,4 +37,4 @@ Kafka was built at [LinkedIn](https://en.wikipedia.org/wiki/LinkedIn) around 201
 
 ---
 
-See also: [Jay Kreps](/positioning/persons/k/kreps/) · [Apache Avro](/positioning/subjects/a/avro/) · [Martin Kleppmann](/positioning/persons/k/kleppmann/)
+See also: [Apache Avro](/positioning/subjects/a/avro/) · [Martin Kleppmann](/positioning/persons/k/kleppmann/)

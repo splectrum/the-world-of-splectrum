@@ -37,4 +37,4 @@ The literature distinguishes the evolution of cognitive mechanisms, the account 
 
 ---
 
-See also: [Evolution](/positioning/subjects/e/evolution/) (the subject landing) · [The criterion](/positioning/subjects/e/evolution/the-criterion/) · [Philosophy of science](/positioning/subjects/p/philosophy-of-science/) · [Popper](/positioning/persons/p/popper/) · [Campbell](/positioning/persons/c/campbell/) · [Kuhn](/positioning/persons/k/kuhn/) · [Hull](/positioning/persons/h/hull/) · [Cultural extensions of Darwinism](/positioning/subjects/d/darwinism/cultural-extensions/)
+See also: [Evolution](/positioning/subjects/e/evolution/) (the subject landing) · [The criterion](/positioning/subjects/e/evolution/the-criterion/) · [Philosophy of science](/positioning/subjects/p/philosophy-of-science/) · [Cultural extensions of Darwinism](/positioning/subjects/d/darwinism/cultural-extensions/)

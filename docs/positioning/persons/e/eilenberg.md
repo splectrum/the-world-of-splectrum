@@ -60,4 +60,4 @@ The foundational question — whether category theory can replace set theory as 
 
 ---
 
-See also: [Mac Lane](/positioning/persons/m/mac-lane/) · [Frege](/positioning/persons/f/frege/) · [Russell](/positioning/persons/r/russell/) · [Category theory](/positioning/subjects/c/ct/)
+See also: [Frege](/positioning/persons/f/frege/) · [Russell](/positioning/persons/r/russell/) · [Category theory](/positioning/subjects/c/ct/)

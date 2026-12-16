@@ -73,4 +73,4 @@ The exchange is productive rather than merely adversarial. Hazen's evolutionary 
 
 ---
 
-See also: [Assembly theory](/positioning/subjects/a/assembly-theory/) · [Cronin](/positioning/persons/c/cronin/) · [Walker](/positioning/persons/w/walker/) · [Mineral Evolution](/positioning/subjects/m/mineral-evolution/) · [Evolution](/positioning/subjects/e/evolution/) · [Mineral Evolution: The Word](/positioning/subjects/e/evolution/mineral-evolution/) · [Mineral Evolution — The Ten Stages](/positioning/subjects/m/mineral-evolution/the-ten-stages/)
+See also: [Cronin](/positioning/persons/c/cronin/) · [Walker](/positioning/persons/w/walker/) · [Mineral Evolution](/positioning/subjects/m/mineral-evolution/) · [Evolution](/positioning/subjects/e/evolution/) · [Mineral Evolution: The Word](/positioning/subjects/e/evolution/mineral-evolution/) · [Mineral Evolution — The Ten Stages](/positioning/subjects/m/mineral-evolution/the-ten-stages/)

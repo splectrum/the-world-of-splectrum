@@ -47,7 +47,3 @@ Voloshinov made the sign irreducibly social: meaning is an event between people,
 
 - *Freudianism: A Critical Sketch* (1927) — psychoanalysis recast as a matter of social, verbal interaction rather than biological depth
 - *Marxism and the Philosophy of Language* (1929; 2nd ed. 1930) — the sign as social and ideological; against abstract objectivism and individualistic subjectivism; multiaccentuality; reported speech and inner speech
-
----
-
-See also: [Dialogism](/positioning/subjects/d/dialogism/) · [Bakhtin](/positioning/persons/b/bakhtin/) · [Saussure](/positioning/persons/s/saussure/)

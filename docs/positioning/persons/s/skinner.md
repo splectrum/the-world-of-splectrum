@@ -67,7 +67,3 @@ Skinner remains contested on several fronts. The *Beyond Freedom and Dignity* ar
 - [*Beyond Freedom and Dignity*](https://en.wikipedia.org/wiki/Beyond_Freedom_and_Dignity) (1971) — the social and philosophical polemic
 - *About Behaviorism* (1974) — the systematic exposition of radical behaviourism
 - *Particulars of My Life* (1976) and its sequels — the three-volume autobiography
-
----
-
-See also: [Behaviourism](/positioning/subjects/b/behaviourism/) · [Watson](/positioning/persons/w/watson/) · [Pavlov](/positioning/persons/p/pavlov/) · [Russell](/positioning/persons/r/russell/)

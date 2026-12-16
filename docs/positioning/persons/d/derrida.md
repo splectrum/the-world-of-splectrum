@@ -83,4 +83,4 @@ The relationship to politics is the other persistent question: deconstruction ca
 
 ---
 
-See also: [Metaphysics](/positioning/subjects/m/metaphysics/) · [The genealogical branch](/positioning/subjects/m/metaphysics/the-genealogical-branch/) · [Translation Theory](/positioning/subjects/t/translation-theory/) · [Hermeneutics](/positioning/subjects/h/hermeneutics/) · [Hermeneutics: the ontological turn and the disputes](/positioning/subjects/h/hermeneutics/the-ontological-turn/) · [Saussure](/positioning/persons/s/saussure/) · [Deleuze](/positioning/persons/d/deleuze/) · [Lyotard](/positioning/persons/l/lyotard/) · [Rorty](/positioning/persons/r/rorty/) · [Husserl](/positioning/persons/h/husserl/)
+See also: [The genealogical branch](/positioning/subjects/m/metaphysics/the-genealogical-branch/) · [Translation Theory](/positioning/subjects/t/translation-theory/) · [Hermeneutics](/positioning/subjects/h/hermeneutics/) · [Hermeneutics: the ontological turn and the disputes](/positioning/subjects/h/hermeneutics/the-ontological-turn/) · [Deleuze](/positioning/persons/d/deleuze/) · [Lyotard](/positioning/persons/l/lyotard/)

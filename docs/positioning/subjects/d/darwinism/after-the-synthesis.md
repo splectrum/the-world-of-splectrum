@@ -101,4 +101,4 @@ The status of the EES is genuinely unresolved. It is not a fringe position — i
 
 ---
 
-See also: [Darwin](/positioning/persons/d/darwin/) · [Kauffman](/positioning/persons/k/kauffman/) · [Trivers](/positioning/persons/t/trivers/) · [Maynard Smith](/positioning/persons/m/maynard-smith/) · [Mutualism](/positioning/subjects/m/mutualism/) · [The mechanism](/positioning/subjects/d/darwinism/the-mechanism/) · [The integration with genetics](/positioning/subjects/d/darwinism/integration-with-genetics/) · [Cultural extensions](/positioning/subjects/d/darwinism/cultural-extensions/)
+See also: [Kauffman](/positioning/persons/k/kauffman/) · [Maynard Smith](/positioning/persons/m/maynard-smith/) · [Mutualism](/positioning/subjects/m/mutualism/) · [The mechanism](/positioning/subjects/d/darwinism/the-mechanism/) · [The integration with genetics](/positioning/subjects/d/darwinism/integration-with-genetics/)

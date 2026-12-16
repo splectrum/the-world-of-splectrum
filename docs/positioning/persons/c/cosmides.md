@@ -48,4 +48,4 @@ The ancestral-environment inference is the deepest methodological challenge. The
 
 ---
 
-See also: [Tooby](/positioning/persons/t/tooby/) · [Pinker](/positioning/persons/p/pinker/) · [Fodor](/positioning/persons/f/fodor/) · [Darwinism](/positioning/subjects/d/darwinism/)
+See also: [Darwinism](/positioning/subjects/d/darwinism/)

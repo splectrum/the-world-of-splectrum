@@ -44,4 +44,4 @@ The biogenic approach is a methodological stance, and Lyon keeps it one. It tell
 
 ---
 
-See also: [Levin](/positioning/persons/l/levin/) · [Maturana](/positioning/persons/m/maturana/) · [Varela](/positioning/persons/v/varela/) · [Basal cognition](/positioning/subjects/b/basal-cognition/)
+See also: [Varela](/positioning/persons/v/varela/) · [Basal cognition](/positioning/subjects/b/basal-cognition/)

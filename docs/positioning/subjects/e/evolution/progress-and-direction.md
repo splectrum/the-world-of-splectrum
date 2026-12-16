@@ -45,4 +45,4 @@ Hutton's world-machine, in the geology of the 1780s, ran in cycles of uplift and
 
 ---
 
-See also: [Evolution](/positioning/subjects/e/evolution/) (the subject landing) · [The word](/positioning/subjects/e/evolution/the-word/) · [The criterion](/positioning/subjects/e/evolution/the-criterion/) · [Critiques of progress](/positioning/subjects/p/philosophy-of-history/critiques-of-progress/) · [Darwinism](/positioning/subjects/d/darwinism/)
+See also: [Evolution](/positioning/subjects/e/evolution/) (the subject landing) · [The word](/positioning/subjects/e/evolution/the-word/) · [The criterion](/positioning/subjects/e/evolution/the-criterion/) · [Darwinism](/positioning/subjects/d/darwinism/)

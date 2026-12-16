@@ -55,4 +55,4 @@ Its reach is also its difficulty. By taking signification itself as its object, 
 
 [Peirce](/positioning/persons/p/peirce/) · [Saussure](/positioning/persons/s/saussure/) · [Jakobson](/positioning/persons/j/jakobson/) · [Barthes](/positioning/persons/b/barthes/) · [Eco](/positioning/persons/e/eco/) · [Sebeok](/positioning/persons/s/sebeok/)
 
-See also: [Structuralism](/positioning/subjects/s/structuralism/) · [Pragmatism](/positioning/subjects/p/pragmatism/) · [Deconstruction](/positioning/subjects/d/deconstruction/) · [Biosemiotics](/positioning/subjects/b/biosemiotics/)
+See also: [Structuralism](/positioning/subjects/s/structuralism/) · [Pragmatism](/positioning/subjects/p/pragmatism/)

@@ -76,4 +76,4 @@ Huxley was a polemicist as much as a scientist — the public defence of Darwini
 
 ---
 
-See also: [Darwin](/positioning/persons/d/darwin/) · [Spencer](/positioning/persons/s/spencer/) · [Hume](/positioning/persons/h/hume/) · [Kant](/positioning/persons/k/kant/) · [Philosophy of science](/positioning/subjects/p/philosophy-of-science/) · [Mutualism](/positioning/subjects/m/mutualism/) · [Evolution](/positioning/subjects/e/evolution/) · [The Word](/positioning/subjects/e/evolution/the-word/) · [Darwinism](/positioning/subjects/d/darwinism/) · [Social Darwinism](/positioning/subjects/d/darwinism/social-darwinism/)
+See also: [Philosophy of science](/positioning/subjects/p/philosophy-of-science/) · [Mutualism](/positioning/subjects/m/mutualism/) · [The Word](/positioning/subjects/e/evolution/the-word/) · [Social Darwinism](/positioning/subjects/d/darwinism/social-darwinism/)

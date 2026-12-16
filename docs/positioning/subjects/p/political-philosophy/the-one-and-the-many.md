@@ -45,4 +45,4 @@ The widest form of the question asks how far the relevant community extends. [Co
 
 ---
 
-See also: [Authority, legitimacy, and justice](/positioning/subjects/p/political-philosophy/authority-legitimacy-and-justice/) · [Liberty and the self](/positioning/subjects/p/political-philosophy/liberty-and-the-self/) · [Power, critique, and the radical traditions](/positioning/subjects/p/political-philosophy/power-critique-and-the-radical-traditions/) · [Cosmopolitics](/positioning/subjects/c/cosmopolitics/) · [Political philosophy](/positioning/subjects/p/political-philosophy/) (the bundle)
+See also: [Authority, legitimacy, and justice](/positioning/subjects/p/political-philosophy/authority-legitimacy-and-justice/) · [Liberty and the self](/positioning/subjects/p/political-philosophy/liberty-and-the-self/) · [Political philosophy](/positioning/subjects/p/political-philosophy/) (the bundle)

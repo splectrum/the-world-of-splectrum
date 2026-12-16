@@ -37,4 +37,4 @@ The Jesuit palaeontologist Pierre Teilhard de Chardin, in *Le Phénomène humain
 
 ---
 
-See also: [Evolution](/positioning/subjects/e/evolution/) (the subject landing) · [Progress and direction](/positioning/subjects/e/evolution/progress-and-direction/) · [Process philosophy](/positioning/subjects/p/process-philosophy/) · [Emergence](/positioning/subjects/e/emergence/) · [Peirce](/positioning/persons/p/peirce/) · [Bergson](/positioning/persons/b/bergson/) · [Whitehead](/positioning/persons/w/whitehead/) · [Alexander](/positioning/persons/a/alexander-s/) · [Lloyd Morgan](/positioning/persons/m/morgan-cl/) · [Russell](/positioning/persons/r/russell/) · [Julian Huxley](/positioning/persons/h/huxley-j/) · [Dobzhansky](/positioning/persons/d/dobzhansky/) · [Medawar](/positioning/persons/m/medawar/)
+See also: [Evolution](/positioning/subjects/e/evolution/) (the subject landing) · [Progress and direction](/positioning/subjects/e/evolution/progress-and-direction/)

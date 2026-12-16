@@ -17,4 +17,4 @@ A fourth critique came from the history of knowledge itself. [Michel Foucault](h
 
 ---
 
-See also: [Philosophy of history](/positioning/subjects/p/philosophy-of-history/) (the subject landing) · [The Speculative Tradition](/positioning/subjects/p/philosophy-of-history/the-speculative-tradition/) · [The Critical Tradition](/positioning/subjects/p/philosophy-of-history/the-critical-tradition/) · [Historical Time](/positioning/subjects/p/philosophy-of-history/historical-time/) · [Deep Time and Evolution](/positioning/subjects/p/philosophy-of-history/deep-time-and-evolution/) · [Benjamin](/positioning/persons/b/benjamin/) · [Popper](/positioning/persons/p/popper/)
+See also: [Philosophy of history](/positioning/subjects/p/philosophy-of-history/) (the subject landing) · [The Speculative Tradition](/positioning/subjects/p/philosophy-of-history/the-speculative-tradition/) · [The Critical Tradition](/positioning/subjects/p/philosophy-of-history/the-critical-tradition/) · [Historical Time](/positioning/subjects/p/philosophy-of-history/historical-time/) · [Deep Time and Evolution](/positioning/subjects/p/philosophy-of-history/deep-time-and-evolution/)

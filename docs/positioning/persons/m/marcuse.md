@@ -64,4 +64,4 @@ The aesthetic dimension as the last refuge of non-identity thinking (the formula
 
 ---
 
-See also: [Marx](/positioning/persons/m/marx/) · [Heidegger](/positioning/persons/h/heidegger/) · [Arendt](/positioning/persons/a/arendt/)
+See also: [Arendt](/positioning/persons/a/arendt/)

@@ -35,4 +35,4 @@ The field's conceptual ancestry runs through [Maturana](/positioning/persons/m/m
 
 ---
 
-See also: [Lyon](/positioning/persons/l/lyon/) · [Levin](/positioning/persons/l/levin/) · [Maturana](/positioning/persons/m/maturana/) · [Autopoiesis](/positioning/subjects/a/autopoiesis/) · [Enactivism](/positioning/subjects/e/enactivism/) · [Complex adaptive systems](/positioning/subjects/c/complex-adaptive-systems/)
+See also: [Complex adaptive systems](/positioning/subjects/c/complex-adaptive-systems/)

@@ -56,7 +56,3 @@ Loschmidt's structural chemistry work — he proposed molecular structures for o
 - Loschmidt, J., *Chemische Studien I* (Carl Gerold's Sohn, 1861) — molecular structural diagrams
 - Loschmidt, J., "Zur Grösse der Luftmoleküle," *Sitzungsberichte der Kaiserlichen Akademie der Wissenschaften* 52 (1865) — molecular size estimation, Loschmidt's number
 - Loschmidt, J., "Über den Zustand des Wärmegleichgewichtes eines Systems von Körpern mit Rücksicht auf die Schwerkraft," *Sitzungsberichte* 73 (1876) — the reversibility objection
-
----
-
-See also: [Boltzmann](/positioning/persons/b/boltzmann/) · [Maxwell](/positioning/persons/m/maxwell/) · [Penrose](/positioning/persons/p/penrose/)

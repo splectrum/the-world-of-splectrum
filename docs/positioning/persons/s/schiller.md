@@ -70,4 +70,4 @@ Schiller's architecture depends on the Kantian split between sense and form. Heg
 
 ---
 
-See also: [Kant](/positioning/persons/k/kant/) · [Hegel](/positioning/persons/h/hegel/) · [Goethe](/positioning/persons/g/goethe/) · [German Idealism](/positioning/subjects/g/german-idealism/) · [The standing of aesthetics in philosophy](/positioning/subjects/a/aesthetics-in-philosophy/) · [The counter-current](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/)
+See also: [German Idealism](/positioning/subjects/g/german-idealism/) · [The counter-current](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/)

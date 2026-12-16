@@ -69,7 +69,3 @@ Network science as Barabási frames it has been influential and contested. The i
 - "Error and Attack Tolerance of Complex Networks" (with Albert and Jeong, *Nature*, 2000) — robustness and vulnerability of scale-free networks.
 - *Linked: The New Science of Networks* (Perseus, 2002) — the general-audience introduction.
 - *Network Science* (Cambridge University Press, 2016) — the textbook; the discipline's standard reference.
-
----
-
-See also: [Complex Adaptive Systems](/positioning/subjects/c/complex-adaptive-systems/)

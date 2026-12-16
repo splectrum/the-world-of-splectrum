@@ -71,4 +71,4 @@ The implicate-order programme has not been formalised into a testable physical t
 
 ---
 
-See also: [Heisenberg](/positioning/persons/h/heisenberg/) · [Einstein](/positioning/persons/e/einstein/) · [Born](/positioning/persons/b/born/) · [Relational quantum mechanics](/positioning/subjects/r/relational-quantum-mechanics/)
+See also: [Heisenberg](/positioning/persons/h/heisenberg/) · [Born](/positioning/persons/b/born/) · [Relational quantum mechanics](/positioning/subjects/r/relational-quantum-mechanics/)

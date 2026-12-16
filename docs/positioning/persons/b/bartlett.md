@@ -47,4 +47,4 @@ Bartlett offered a description of remembering, not a mechanism for it, and said 
 
 ---
 
-See also: [Tulving](/positioning/persons/t/tulving/) · [Piaget](/positioning/persons/p/piaget/) · [Behaviourism](/positioning/subjects/b/behaviourism/)
+See also: [Piaget](/positioning/persons/p/piaget/) · [Behaviourism](/positioning/subjects/b/behaviourism/)

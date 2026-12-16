@@ -47,4 +47,4 @@ His later work turned increasingly to **language and communication** as the conc
 
 ---
 
-See also: [Berger](/positioning/persons/b/berger/) · [The Social Construction of Reality](/positioning/subjects/s/social-construction-of-reality/) · [Phenomenology](/positioning/subjects/p/phenomenology/) · [Husserl](/positioning/persons/h/husserl/)
+See also: [Phenomenology](/positioning/subjects/p/phenomenology/) · [Husserl](/positioning/persons/h/husserl/)

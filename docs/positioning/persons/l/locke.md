@@ -56,7 +56,3 @@ The natural-rights framework depends on a concept of natural law that Locke does
 - *An Essay Concerning Human Understanding* (Thomas Basset, 1689) — empiricism, the blank slate, primary and secondary qualities, personal identity
 - *Two Treatises of Government* (Awnsham Churchill, 1689) — the social contract, natural rights, consent, the right of resistance
 - *A Letter Concerning Toleration* (Gouda, 1689) — the argument for religious toleration
-
----
-
-See also: [Hume](/positioning/persons/h/hume/) · [Descartes](/positioning/persons/d/descartes/) · [Kant](/positioning/persons/k/kant/)

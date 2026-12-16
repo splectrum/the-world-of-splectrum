@@ -80,4 +80,4 @@ Haldane's programme is mathematical and case-specific. He worked through the gen
 
 ---
 
-See also: [Darwinism](/positioning/subjects/d/darwinism/) · [The Integration with Genetics](/positioning/subjects/d/darwinism/integration-with-genetics/) · [Evolution](/positioning/subjects/e/evolution/) · [Chemical Evolution](/positioning/subjects/e/evolution/chemical-evolution/) · [Fisher](/positioning/persons/f/fisher/) · [Wright](/positioning/persons/w/wright/) · [Dobzhansky](/positioning/persons/d/dobzhansky/) · [Maynard Smith](/positioning/persons/m/maynard-smith/)
+See also: [Darwinism](/positioning/subjects/d/darwinism/) · [The Integration with Genetics](/positioning/subjects/d/darwinism/integration-with-genetics/) · [Chemical Evolution](/positioning/subjects/e/evolution/chemical-evolution/) · [Dobzhansky](/positioning/persons/d/dobzhansky/)

@@ -39,4 +39,4 @@ Fielding's contribution is largely architectural — naming and articulating the
 
 ---
 
-See also: [URI](/positioning/subjects/u/uri/) · [Tim Berners-Lee](/positioning/persons/b/berners-lee/)
+See also: [Tim Berners-Lee](/positioning/persons/b/berners-lee/)

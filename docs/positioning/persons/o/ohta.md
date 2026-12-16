@@ -52,4 +52,4 @@ The nearly neutral theory extended the neutral framework but retained its fundam
 
 ---
 
-See also: [Kimura](/positioning/persons/k/kimura/) · [Wright](/positioning/persons/w/wright/) · [Fisher](/positioning/persons/f/fisher/) · [Darwinism](/positioning/subjects/d/darwinism/)
+See also: [Wright](/positioning/persons/w/wright/) · [Fisher](/positioning/persons/f/fisher/) · [Darwinism](/positioning/subjects/d/darwinism/)

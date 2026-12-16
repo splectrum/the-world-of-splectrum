@@ -66,7 +66,3 @@ Freud's published cases — Dora, Little Hans, the Rat Man, the Wolf Man, the Sc
 - *The Ego and the Id* (1923) — the structural model
 - [*Civilization and Its Discontents*](https://en.wikipedia.org/wiki/Civilization_and_Its_Discontents) (1930) — drive against the demands of civilisation
 - *Moses and Monotheism* (1939) — the late work on religious origins
-
----
-
-See also: [Psychoanalysis](/positioning/subjects/p/psychoanalysis/) · [Jung](/positioning/persons/j/jung/) · [Nietzsche](/positioning/persons/n/nietzsche/) · [Schopenhauer](/positioning/persons/s/schopenhauer/) · [Ricoeur](/positioning/persons/r/ricoeur/) · [Marcuse](/positioning/persons/m/marcuse/)

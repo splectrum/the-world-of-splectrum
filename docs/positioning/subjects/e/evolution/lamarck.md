@@ -45,4 +45,4 @@ Whether inheritance of this kind is decisive for how these fields should be mode
 
 ---
 
-See also: [Evolution](/positioning/subjects/e/evolution/) (the subject landing) · [The word](/positioning/subjects/e/evolution/the-word/) · [The criterion](/positioning/subjects/e/evolution/the-criterion/) · [Lamarck](/positioning/persons/l/lamarck/) · [Darwin](/positioning/persons/d/darwin/) · [Spencer](/positioning/persons/s/spencer/) · [Integration with genetics](/positioning/subjects/d/darwinism/integration-with-genetics/) · [After the synthesis](/positioning/subjects/d/darwinism/after-the-synthesis/) · [Cultural extensions](/positioning/subjects/d/darwinism/cultural-extensions/)
+See also: [Evolution](/positioning/subjects/e/evolution/) (the subject landing) · [The criterion](/positioning/subjects/e/evolution/the-criterion/)

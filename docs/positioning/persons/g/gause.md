@@ -53,4 +53,4 @@ The competitive exclusion principle is a laboratory result confirmed under contr
 
 ---
 
-See also: [Hutchinson](/positioning/persons/h/hutchinson/) · [MacArthur](/positioning/persons/m/macarthur/) · [Darwin](/positioning/persons/d/darwin/) · [Darwinism](/positioning/subjects/d/darwinism/)
+See also: [Darwin](/positioning/persons/d/darwin/) · [Darwinism](/positioning/subjects/d/darwinism/)

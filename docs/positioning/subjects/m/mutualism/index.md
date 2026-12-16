@@ -38,4 +38,4 @@ The biological and socio-political traditions have continued to influence each o
 
 ---
 
-See also: [Darwinism](/positioning/subjects/d/darwinism/) · [Complex Adaptive Systems](/positioning/subjects/c/complex-adaptive-systems/) · [Darwin](/positioning/persons/d/darwin/) · [Kropotkin](/positioning/persons/k/kropotkin/) · [Proudhon](/positioning/persons/p/proudhon/) · [Ostrom](/positioning/persons/o/ostrom/) · [Trivers](/positioning/persons/t/trivers/) · [Kauffman](/positioning/persons/k/kauffman/)
+See also: [Darwinism](/positioning/subjects/d/darwinism/) · [Complex Adaptive Systems](/positioning/subjects/c/complex-adaptive-systems/) · [Ostrom](/positioning/persons/o/ostrom/) · [Trivers](/positioning/persons/t/trivers/) · [Kauffman](/positioning/persons/k/kauffman/)

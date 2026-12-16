@@ -66,7 +66,3 @@ The delayed Nobel Prize (1954, for work done in 1926) reflects a broader pattern
 - Born, M., "Zur Quantenmechanik der Stoßvorgänge" ("On the quantum mechanics of collisions"), *Zeitschrift für Physik* 37 (1926) — the probability interpretation of the wave function
 - Born, M. and R. Oppenheimer, "Zur Quantentheorie der Molekeln," *Annalen der Physik* 389 (1927) — the Born-Oppenheimer approximation
 - *The Born-Einstein Letters: Friendship, Politics and Physics in Uncertain Times* (Macmillan, 1971; ed. Born) — the correspondence on quantum mechanics, probability, and determinism
-
----
-
-See also: [Heisenberg](/positioning/persons/h/heisenberg/) · [Schrödinger](/positioning/persons/s/schrodinger/) · [Von Neumann](/positioning/persons/v/von-neumann/)

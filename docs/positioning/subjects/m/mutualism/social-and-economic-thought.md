@@ -67,4 +67,4 @@ Mutualism's themes — reciprocity, exchange, mutual obligation — have indepen
 
 ---
 
-See also: [Proudhon](/positioning/persons/p/proudhon/) · [Kropotkin](/positioning/persons/k/kropotkin/) · [Marx](/positioning/persons/m/marx/) · [Ostrom](/positioning/persons/o/ostrom/) · [Mutualism in biology](/positioning/subjects/m/mutualism/biology/)
+See also: [Mutualism in biology](/positioning/subjects/m/mutualism/biology/)

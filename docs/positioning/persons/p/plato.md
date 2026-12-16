@@ -122,7 +122,3 @@ All works are dialogues. The conventional grouping (early, middle, late) is wide
 - [*Theaetetus*](https://en.wikipedia.org/wiki/Theaetetus_(dialogue)) — what is knowledge? Perception, true belief, the problem of false belief
 - [*Timaeus*](https://en.wikipedia.org/wiki/Timaeus_(dialogue)) — cosmology, the Demiurge, the world-soul, mathematical structure
 - [*Laws*](https://en.wikipedia.org/wiki/Laws_(dialogue)) — the second-best city, practical legislation, Plato's last work
-
----
-
-See also: [Whitehead](/positioning/persons/w/whitehead/) · [Heidegger](/positioning/persons/h/heidegger/) · [The standing of aesthetics](/positioning/subjects/a/aesthetics-in-philosophy/)

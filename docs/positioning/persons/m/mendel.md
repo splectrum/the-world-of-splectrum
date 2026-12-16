@@ -68,4 +68,4 @@ Mendel described the laws of inheritance but could not identify the physical bas
 
 ---
 
-See also: [Darwinism](/positioning/subjects/d/darwinism/) · [Fisher](/positioning/persons/f/fisher/) · [Darwin](/positioning/persons/d/darwin/) · [Haldane](/positioning/persons/h/haldane/) · [Wright](/positioning/persons/w/wright/)
+See also: [Darwinism](/positioning/subjects/d/darwinism/)

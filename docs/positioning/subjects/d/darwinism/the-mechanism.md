@@ -50,4 +50,4 @@ Sexual selection was historically underweighted in popular and even professional
 
 ---
 
-See also: [Darwin](/positioning/persons/d/darwin/) · [Spencer](/positioning/persons/s/spencer/) · [Trivers](/positioning/persons/t/trivers/) · [Common descent](/positioning/subjects/d/darwinism/common-descent/) · [After the Synthesis](/positioning/subjects/d/darwinism/after-the-synthesis/)
+See also: [Common descent](/positioning/subjects/d/darwinism/common-descent/) · [After the Synthesis](/positioning/subjects/d/darwinism/after-the-synthesis/)

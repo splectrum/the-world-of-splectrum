@@ -36,4 +36,4 @@ Sellars's critique of the given argued that no content arrives meaningful before
 
 ---
 
-See also: [Brandom](/positioning/persons/b/brandom/) · [Rorty](/positioning/persons/r/rorty/) · [Kant](/positioning/persons/k/kant/) · [Wittgenstein](/positioning/persons/w/wittgenstein/)
+See also: [Rorty](/positioning/persons/r/rorty/) · [Kant](/positioning/persons/k/kant/) · [Wittgenstein](/positioning/persons/w/wittgenstein/)

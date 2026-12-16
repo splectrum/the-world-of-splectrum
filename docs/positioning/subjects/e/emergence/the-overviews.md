@@ -37,4 +37,4 @@ The general overviews are mostly philosophy's — organised by physicalism, by t
 
 ---
 
-See also: [Emergence](/positioning/subjects/e/emergence/) (the subject landing) · [The types of emergence](/positioning/subjects/e/emergence/the-types/) · [The principals](/positioning/subjects/e/emergence/the-principals/)
+See also: [Emergence](/positioning/subjects/e/emergence/) (the subject landing) · [The principals](/positioning/subjects/e/emergence/the-principals/)

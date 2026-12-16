@@ -67,4 +67,4 @@ Gibbs's obscurity during his lifetime — publishing in a journal of minimal cir
 
 ---
 
-See also: [Thermodynamics](/positioning/subjects/t/thermodynamics/) · [The Working Subject](/positioning/subjects/t/thermodynamics/the-working-subject/) · [Entropy](/positioning/subjects/e/entropy/) · [Boltzmann](/positioning/persons/b/boltzmann/) · [Maxwell](/positioning/persons/m/maxwell/) · [Prigogine](/positioning/persons/p/prigogine/)
+See also: [The Working Subject](/positioning/subjects/t/thermodynamics/the-working-subject/)

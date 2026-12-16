@@ -48,4 +48,4 @@ Darwin stated the thesis in the closing pages of *On the Origin of Species* (185
 
 ---
 
-See also: [Wallace](/positioning/persons/w/wallace/) · [Lyell](/positioning/persons/l/lyell/) · [The mechanism](/positioning/subjects/d/darwinism/the-mechanism/) · [The integration with genetics](/positioning/subjects/d/darwinism/integration-with-genetics/)
+See also: [The mechanism](/positioning/subjects/d/darwinism/the-mechanism/) · [The integration with genetics](/positioning/subjects/d/darwinism/integration-with-genetics/)

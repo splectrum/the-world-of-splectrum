@@ -60,7 +60,3 @@ Carroll's public engagement — books, blog, podcast — has made him one of the
 - *The Big Picture: On the Origins of Life, Meaning, and the Universe Itself* (Dutton, 2016) — naturalism, poetic naturalism, the place of meaning in physics
 - *Something Deeply Hidden: Quantum Worlds and the Emergence of Spacetime* (Dutton, 2019) — the many-worlds interpretation, the emergence of spacetime from quantum entanglement
 - Carroll, S., "The Quantum Field Theory on Which the Everyday World Supervenes," in A. Aguirre et al. (eds.), *What Is Fundamental?* (Springer, 2019) — the philosophical case for the completeness of QFT
-
----
-
-See also: [Boltzmann](/positioning/persons/b/boltzmann/) · [Albert](/positioning/persons/a/albert/) · [Penrose](/positioning/persons/p/penrose/)

@@ -22,4 +22,4 @@ Darwinism names the body of theory originating with [Charles Darwin](/positionin
 
 ---
 
-See also: [Complex Adaptive Systems](/positioning/subjects/c/complex-adaptive-systems/) · [Mutualism](/positioning/subjects/m/mutualism/) · [Philosophy of Science](/positioning/subjects/p/philosophy-of-science/) · [Darwin](/positioning/persons/d/darwin/) · [Wallace](/positioning/persons/w/wallace/) · [Spencer](/positioning/persons/s/spencer/)
+See also: [Complex Adaptive Systems](/positioning/subjects/c/complex-adaptive-systems/) · [Mutualism](/positioning/subjects/m/mutualism/) · [Philosophy of Science](/positioning/subjects/p/philosophy-of-science/) · [Wallace](/positioning/persons/w/wallace/) · [Spencer](/positioning/persons/s/spencer/)

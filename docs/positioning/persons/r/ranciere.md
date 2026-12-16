@@ -70,4 +70,4 @@ But if politics is a rare eruption that disrupts the police order, what happens 
 
 ---
 
-See also: [The standing of aesthetics in philosophy](/positioning/subjects/a/aesthetics-in-philosophy/) · [The counter-current](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/) · [Hegel](/positioning/persons/h/hegel/) · [Marx](/positioning/persons/m/marx/) · [Latour](/positioning/persons/l/latour/)
+See also: [The counter-current](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/) · [Hegel](/positioning/persons/h/hegel/) · [Marx](/positioning/persons/m/marx/) · [Latour](/positioning/persons/l/latour/)

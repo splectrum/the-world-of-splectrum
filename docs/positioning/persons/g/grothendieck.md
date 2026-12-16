@@ -59,4 +59,4 @@ Grothendieck's withdrawal from mathematics after 1970, and his increasingly isol
 
 ---
 
-See also: [Category theory](/positioning/subjects/c/ct/) · [Eilenberg](/positioning/persons/e/eilenberg/) · [Mac Lane](/positioning/persons/m/mac-lane/) · [Lawvere](/positioning/persons/l/lawvere/)
+See also: [Category theory](/positioning/subjects/c/ct/) · [Eilenberg](/positioning/persons/e/eilenberg/) · [Mac Lane](/positioning/persons/m/mac-lane/)

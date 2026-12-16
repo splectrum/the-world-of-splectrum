@@ -41,4 +41,4 @@ Kreps's contribution is engineering and articulation together — building a pie
 
 ---
 
-See also: [Apache Kafka](/positioning/subjects/k/kafka/) · [Neha Narkhede](/positioning/persons/n/narkhede/) · [Jun Rao](/positioning/persons/r/rao/) · [Apache Avro](/positioning/subjects/a/avro/)
+See also: [Apache Avro](/positioning/subjects/a/avro/)

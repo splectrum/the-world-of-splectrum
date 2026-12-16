@@ -64,4 +64,4 @@ The individuality thesis is usually motivated by freeing biology from a pre-Darw
 
 ---
 
-See also: [Hull](/positioning/persons/h/hull/) · [Mayr](/positioning/persons/m/mayr/) · [Darwinism](/positioning/subjects/d/darwinism/)
+See also: [Darwinism](/positioning/subjects/d/darwinism/)

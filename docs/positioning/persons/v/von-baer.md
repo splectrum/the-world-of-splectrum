@@ -58,4 +58,4 @@ Von Baer's late-career shift from embryology to geography and anthropology refle
 
 ---
 
-See also: [Darwin](/positioning/persons/d/darwin/) · [Mendel](/positioning/persons/m/mendel/) · [Mayr](/positioning/persons/m/mayr/) · [Darwinism](/positioning/subjects/d/darwinism/) · [Evolution](/positioning/subjects/e/evolution/) · [Evolution in Biology](/positioning/subjects/e/evolution/biology/)
+See also: [Mendel](/positioning/persons/m/mendel/) · [Mayr](/positioning/persons/m/mayr/) · [Darwinism](/positioning/subjects/d/darwinism/) · [Evolution in Biology](/positioning/subjects/e/evolution/biology/)

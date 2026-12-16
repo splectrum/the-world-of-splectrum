@@ -65,4 +65,4 @@ Kropotkin's anarchist communism described the form of a free society but left th
 
 ---
 
-See also: [Mutualism](/positioning/subjects/m/mutualism/) · [Proudhon](/positioning/persons/p/proudhon/) · [Huxley](/positioning/persons/h/huxley/)
+See also: [Proudhon](/positioning/persons/p/proudhon/)

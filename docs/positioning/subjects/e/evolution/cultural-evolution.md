@@ -33,4 +33,4 @@ In the space [Peter Godfrey-Smith](/positioning/persons/g/godfrey-smith/) built 
 
 ---
 
-See also: [Evolution](/positioning/subjects/e/evolution/) (the subject landing) · [The criterion](/positioning/subjects/e/evolution/the-criterion/) · [Lamarck and the inheritance of acquired characters](/positioning/subjects/e/evolution/lamarck/) · [Cultural extensions of Darwinism](/positioning/subjects/d/darwinism/cultural-extensions/) · [Deep time and evolution](/positioning/subjects/p/philosophy-of-history/deep-time-and-evolution/) · [Boyd](/positioning/persons/b/boyd/) · [Richerson](/positioning/persons/r/richerson/) · [Henrich](/positioning/persons/h/henrich/) · [Sperber](/positioning/persons/s/sperber/)
+See also: [Evolution](/positioning/subjects/e/evolution/) (the subject landing)

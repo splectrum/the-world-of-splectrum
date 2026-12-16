@@ -92,4 +92,4 @@ The Nazi appropriation, facilitated by Elisabeth Nietzsche's editorial distortio
 
 ---
 
-See also: [Plato](/positioning/persons/p/plato/) · [Schopenhauer](/positioning/persons/s/schopenhauer/) · [Heidegger](/positioning/persons/h/heidegger/) · [Deleuze](/positioning/persons/d/deleuze/) · [Rorty](/positioning/persons/r/rorty/) · [Music and meaning](/positioning/subjects/m/music-and-meaning/) · [The standing of aesthetics](/positioning/subjects/a/aesthetics-in-philosophy/) · [Metaphysics](/positioning/subjects/m/metaphysics/) · [The genealogical branch](/positioning/subjects/m/metaphysics/the-genealogical-branch/) · [The counter-current](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/)
+See also: [Music and meaning](/positioning/subjects/m/music-and-meaning/) · [The standing of aesthetics](/positioning/subjects/a/aesthetics-in-philosophy/) · [The genealogical branch](/positioning/subjects/m/metaphysics/the-genealogical-branch/) · [The counter-current](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/)

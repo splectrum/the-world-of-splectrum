@@ -31,4 +31,4 @@ Assembly theory measures complexity by construction history — the depth of wha
 
 The social sciences carried the territory before the word had its modern currency and largely without it. [Durkheim](/positioning/persons/d/durkheim/)'s *sui generis* — social facts exterior to and constraining every individual — is its own coinage, from 1895. *Social construction* names the process by which institutions become objective realities to their members — the territory of [the social construction of reality](/positioning/subjects/s/social-construction-of-reality/). And [Hayek](/positioning/persons/h/hayek/)'s *spontaneous order* — order from human action but not human design — was built as a named alternative to design vocabulary, and does its work without the emergence register.
 
-See also: [Emergence](/positioning/subjects/e/emergence/) (the subject landing) · [The types of emergence](/positioning/subjects/e/emergence/the-types/) · [The overviews](/positioning/subjects/e/emergence/the-overviews/)
+See also: [Emergence](/positioning/subjects/e/emergence/) (the subject landing) · [The types of emergence](/positioning/subjects/e/emergence/the-types/)

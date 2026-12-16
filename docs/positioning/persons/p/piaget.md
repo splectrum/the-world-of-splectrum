@@ -86,4 +86,4 @@ His own sense of the boundary was a matter of self-definition: he was an epistem
 
 ---
 
-See also: [Constructivism](/positioning/subjects/c/constructivism/) · [Developmental Psychology](/positioning/subjects/d/developmental-psychology/) · [Cognition](/positioning/subjects/c/cognition/) · [Cognition as a Property of Life](/positioning/subjects/c/cognition/philosophy/biology/) · [Nativism](/positioning/subjects/n/nativism/) · [Vygotsky](/positioning/persons/v/vygotsky/) · [Chomsky](/positioning/persons/c/chomsky/) · [Kant](/positioning/persons/k/kant/) · [Von Glasersfeld](/positioning/persons/v/von-glasersfeld/)
+See also: [Cognition](/positioning/subjects/c/cognition/) · [Cognition as a Property of Life](/positioning/subjects/c/cognition/philosophy/biology/) · [Kant](/positioning/persons/k/kant/) · [Von Glasersfeld](/positioning/persons/v/von-glasersfeld/)

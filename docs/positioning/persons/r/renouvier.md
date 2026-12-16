@@ -95,7 +95,3 @@ The law of number tied the system to a mathematics that failed. Cantor's transfi
 - *La Nouvelle Monadologie* (1899) — the constructive metaphysics of persons
 - *Le Personnalisme* (1903) — the final statement
 - *Les Derniers Entretiens* (1904, posthumous) — the dictated final reflections, recorded by Louis Prat
-
----
-
-See also: [Kant](/positioning/persons/k/kant/) · [James](/positioning/persons/j/james/) · [Bergson](/positioning/persons/b/bergson/)

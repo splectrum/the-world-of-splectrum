@@ -75,4 +75,4 @@ The no-boundary proposal offers a specific answer to the initial-condition probl
 
 ---
 
-See also: [Thermodynamics](/positioning/subjects/t/thermodynamics/) · [Black Holes](/positioning/subjects/t/thermodynamics/black-holes/) · [Penrose](/positioning/persons/p/penrose/) · [Boltzmann](/positioning/persons/b/boltzmann/) · [Rovelli](/positioning/persons/r/rovelli/)
+See also: [Black Holes](/positioning/subjects/t/thermodynamics/black-holes/)

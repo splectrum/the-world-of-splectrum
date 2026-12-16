@@ -70,4 +70,4 @@ By making the work of art complete at the moment of internal formulation — bef
 
 ---
 
-See also: [The standing of aesthetics in philosophy](/positioning/subjects/a/aesthetics-in-philosophy/) · [The counter-current](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/) · [Hegel](/positioning/persons/h/hegel/) · [Gramsci](https://plato.stanford.edu/entries/gramsci/) · [Vico](https://plato.stanford.edu/entries/vico/)
+See also: [The counter-current](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/) · [Hegel](/positioning/persons/h/hegel/) · [Gramsci](https://plato.stanford.edu/entries/gramsci/) · [Vico](https://plato.stanford.edu/entries/vico/)

@@ -81,4 +81,4 @@ Further objections are on the record without being developed here: that the adul
 
 ---
 
-See also: [Developmental psychology](/positioning/subjects/d/developmental-psychology/) · [Chomsky](/positioning/persons/c/chomsky/) · [Tomasello](/positioning/persons/t/tomasello/) · [Piaget](/positioning/persons/p/piaget/) · [Behaviourism](/positioning/subjects/b/behaviourism/) · [Descartes](/positioning/persons/d/descartes/) · [Putnam](/positioning/persons/p/putnam/) · [Dennett](/positioning/persons/d/dennett/) · [Quine](/positioning/persons/q/quine/)
+See also: [Developmental psychology](/positioning/subjects/d/developmental-psychology/) · [Piaget](/positioning/persons/p/piaget/) · [Behaviourism](/positioning/subjects/b/behaviourism/) · [Quine](/positioning/persons/q/quine/)

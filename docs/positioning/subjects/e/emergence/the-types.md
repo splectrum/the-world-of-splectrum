@@ -58,4 +58,4 @@ Labels that recur without a distinct definition are folded into the rows above: 
 
 ---
 
-See also: [Emergence](/positioning/subjects/e/emergence/) (the subject landing) · [Phase transitions](/positioning/subjects/p/phase-transitions/) · [Broad](/positioning/persons/b/broad/) · [Kim](/positioning/persons/k/kim/) · [Bedau](/positioning/persons/b/bedau/) · [Wilson](/positioning/persons/w/wilson-jm/) · [Chalmers](/positioning/persons/c/chalmers/) · [Anderson](/positioning/persons/a/anderson/) · [Durkheim](/positioning/persons/d/durkheim/)
+See also: [Emergence](/positioning/subjects/e/emergence/) (the subject landing) · [Phase transitions](/positioning/subjects/p/phase-transitions/)

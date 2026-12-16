@@ -29,4 +29,4 @@ The word came into biology through embryology before it was applied to species, 
 
 ---
 
-See also: [Evolution](/positioning/subjects/e/evolution/) (the subject landing) · [Darwinism](/positioning/subjects/d/darwinism/) · [Integration with genetics](/positioning/subjects/d/darwinism/integration-with-genetics/) · [The word](/positioning/subjects/e/evolution/the-word/) · [The criterion](/positioning/subjects/e/evolution/the-criterion/) · [Mayr](/positioning/persons/m/mayr/) · [Dobzhansky](/positioning/persons/d/dobzhansky/) · [Von Baer](/positioning/persons/v/von-baer/)
+See also: [Evolution](/positioning/subjects/e/evolution/) (the subject landing) · [Integration with genetics](/positioning/subjects/d/darwinism/integration-with-genetics/) · [The criterion](/positioning/subjects/e/evolution/the-criterion/)
