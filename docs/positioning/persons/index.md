@@ -170,7 +170,7 @@ Individual thinkers referenced across the positioning section. Each page present
 - [Holland, John (1929–2015)](/positioning/persons/h/holland/) · computer scientist, complex systems researcher<span class="kw">genetic algorithms, adaptive agents, internal models, emergence, the CAS primitive</span>
 - [Holling, C.S. (1930–2019)](/positioning/persons/h/holling/) · ecologist<span class="kw">ecological resilience, the adaptive cycle, panarchy, resilience vs. stability</span>
 - [Hull, David (1935–2010)](/positioning/persons/h/hull/) · philosopher of biology<span class="kw">Science as a Process, the replicator-interactor framework, selection theory applied to science, species-as-individuals</span>
-- [Hume, David (1711–1776)](/positioning/persons/h/hume/) · philosopher<span class="kw">empiricism, causation as habit, the bundle self, the is-ought problem</span>
+- [Hume, David (1711–1776)](/positioning/persons/h/hume/) · philosopher<span class="kw">empiricism, causation as habit, induction, the bundle self, the is-ought problem</span>
 - [Husserl, Edmund (1859–1938)](/positioning/persons/h/husserl/) · philosopher<span class="kw">phenomenology, the critique of psychologism, intentionality, the things themselves, the epoché and transcendental idealism, time-consciousness, retention and protention, passive synthesis, the lived body, empathy and intersubjectivity, the lifeworld and the Crisis</span>
 - [Hutcheson, Francis (1694–1746)](/positioning/persons/h/hutcheson/) · philosopher<span class="kw">moral sense theory, the greatest happiness principle, the internal sense of beauty</span>
 - [Hutchinson, G. Evelyn (1903–1991)](/positioning/persons/h/hutchinson/) · limnologist, ecologist<span class="kw">the niche concept, Santa Rosalia, biogeochemistry, formation of theoretical ecology</span>
@@ -232,7 +232,7 @@ Individual thinkers referenced across the positioning section. Each page present
 
 - [Mac Lane, Saunders (1909–2005)](/positioning/persons/m/mac-lane/) · mathematician<span class="kw">co-founder of category theory, Categories for the Working Mathematician, mathematical structuralism</span>
 - [MacArthur, Robert (1930–1972)](/positioning/persons/m/macarthur/) · ecologist<span class="kw">island biogeography, species packing, r/K selection, warbler niche, mathematical ecology</span>
-- [Mach, Ernst (1838–1916)](/positioning/persons/m/mach/) · physicist, philosopher<span class="kw">Mach's principle, the critique of atomism, positivism, the economy of thought, the energeticist opposition</span>
+- [Mach, Ernst (1838–1916)](/positioning/persons/m/mach/) · physicist, philosopher<span class="kw">Mach's principle, the critique of atomism, positivism, the economy of thought, Mach bands</span>
 - [MacIntyre, Alasdair (1929–2025)](/positioning/persons/m/macintyre/) · philosopher<span class="kw">tradition-constituted rationality, After Virtue, the Enlightenment failure, incommensurability of traditions</span>
 - [Malthus, Thomas (1766–1834)](/positioning/persons/m/malthus/) · political economist, demographer<span class="kw">principle of population, moral restraint, rent, effective demand</span>
 - [Marcuse, Herbert (1898–1979)](/positioning/persons/m/marcuse/) · philosopher<span class="kw">one-dimensional man, the Great Refusal, the aesthetic dimension, Eros and civilisation, critical theory</span>
@@ -284,7 +284,7 @@ Individual thinkers referenced across the positioning section. Each page present
 - [Planck, Max (1858–1947)](/positioning/persons/p/planck/) · physicist<span class="kw">the quantum of action, the ultraviolet catastrophe, Planck's constant, Planck's law</span>
 - [Plato (c. 428–348 BCE)](/positioning/persons/p/plato/) · philosopher<span class="kw">the theory of Forms, the Republic, the cave, the divided line, mimesis, the banishment of the poets, the Academy</span>
 - [Polanyi, Michael (1891–1976)](/positioning/persons/p/polanyi/) · chemist, philosopher<span class="kw">tacit knowledge, personal knowledge, indwelling, the republic of science</span>
-- [Popper, Karl (1902–1994)](/positioning/persons/p/popper/) · philosopher of science<span class="kw">falsificationism, conjecture and refutation, the open society</span>
+- [Popper, Karl (1902–1994)](/positioning/persons/p/popper/) · philosopher of science<span class="kw">falsificationism, demarcation, conjecture and refutation, the open society</span>
 - [Price, George (1922–1975)](/positioning/persons/p/price/) · theoretical biologist<span class="kw">the Price equation, the covariance formulation of selection, evolutionary game theory, multilevel selection</span>
 - [Prigogine, Ilya (1917–2003)](/positioning/persons/p/prigogine/) · physical chemist<span class="kw">dissipative structures, non-equilibrium thermodynamics, order far from equilibrium, the arrow of time</span>
 - [Proudhon, Pierre-Joseph (1809–1865)](/positioning/persons/p/proudhon/) · social theorist<span class="kw">mutualism, federalism, property as relation, anarchism</span>
@@ -299,7 +299,7 @@ Individual thinkers referenced across the positioning section. Each page present
 - [Rancière, Jacques (1940–)](/positioning/persons/r/ranciere/) · philosopher<span class="kw">the distribution of the sensible, aesthetics and politics, equality as presupposition, the ignorant schoolmaster, dissensus</span>
 - [Rao, Jun](/positioning/persons/r/rao/) · software engineer<span class="kw">co-creator of Apache Kafka, the distributed-systems core, co-founder of Confluent, Apache committer</span>
 - [Rawls, John (1921–2002)](/positioning/persons/r/rawls/) · political philosopher<span class="kw">A Theory of Justice, the original position, the veil of ignorance, justice as fairness, the difference principle, political liberalism</span>
-- [Reichenbach, Hans (1891–1953)](/positioning/persons/r/reichenbach/) · philosopher of science<span class="kw">the direction of time, branch systems, common cause principle, probability and induction</span>
+- [Reichenbach, Hans (1891–1953)](/positioning/persons/r/reichenbach/) · philosopher of science<span class="kw">logical empiricism, probability and induction, discovery and justification, common cause principle, the direction of time, branch systems</span>
 - [Reid, Thomas (1710–1796)](/positioning/persons/r/reid/) · philosopher<span class="kw">common-sense philosophy, direct realism, the critique of Hume's skepticism, the rejection of the theory of ideas</span>
 - [Renouvier, Charles (1815–1903)](/positioning/persons/r/renouvier/) · philosopher<span class="kw">néo-criticisme, relation as the master category, freedom as the sustaining of a thought, the law of number, Uchronie, personalism, the definition that turned William James</span>
 - [Richerson, Peter (1943–)](/positioning/persons/r/richerson/) · evolutionary biologist<span class="kw">dual-inheritance theory (with Boyd), gene-culture coevolution, the ecological basis of cultural evolution</span>

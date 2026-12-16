@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-10-19
+lastmod: 2026-12-16
 title: "David Hume (1711–1776)"
 description: "Hume grounded morality in sentiment, causation in habit, convention in coordination — philosopher, historian, essayist, and cheerful sceptic."
 ---
@@ -19,7 +19,7 @@ Hume is the most important philosopher to write in English — empiricist episte
 
 **Impressions and ideas.** All mental content derives from experience. Impressions are the vivid deliverances of sense and feeling; ideas are their faint copies. Any idea that cannot be traced back to an impression is empty — a word without content. This is Hume's empiricist criterion of meaning.
 
-**The problem of causation.** We never observe causation itself — only constant conjunction. One billiard ball strikes another; we see the sequence but not the connection. Causation is a habit of the mind, not a feature of reality. This demolished the rationalist claim that reason alone can discover necessary truths about the world. [Kant](/positioning/persons/k/kant/), woken by Hume's scepticism about causation, answered that the mind imposes conditions on experience.
+**The problem of causation.** We never observe causation itself — only constant conjunction. One billiard ball strikes another; we see the sequence but not the connection. Causation is a habit of the mind, not a feature of reality. This demolished the rationalist claim that reason alone can discover necessary truths about the world. So it is with [induction](/positioning/subjects/p/philosophy-of-science/), every step from cases seen to cases not seen: it supposes that the future will resemble the past, which no reasoning can establish, and custom carries us across. [Kant](/positioning/persons/k/kant/), woken by Hume's scepticism about causation, answered that the mind imposes conditions on experience.
 
 **The bundle theory of self.** There is no enduring self behind the flow of experience. The self is a bundle of perceptions — "I always stumble on some particular perception or other" — not a substance.
 

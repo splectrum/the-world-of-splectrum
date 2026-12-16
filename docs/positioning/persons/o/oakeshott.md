@@ -45,8 +45,6 @@ Oakeshott's counter-argument rests on his distinction between two kinds of knowl
 
 The rationalist mistake is to believe that technical knowledge is the only kind — or that practical knowledge can always be converted into technical knowledge. The consequences are political: the rationalist trusts the blueprint over the tradition, the ideology over the practice, the expert's formula over the practitioner's judgment. Oakeshott saw this error at work equally in socialist planning and in free-market ideology — both attempt to govern complex human arrangements by principles derived in advance, without the practical knowledge that only participation in the arrangement can provide.
 
-[Polanyi](/positioning/persons/p/polanyi/) — whose tacit knowledge parallels Oakeshott's practical knowledge in important respects — acknowledged a gradient: some tacit knowledge can be made explicit through effort, even if a residue always remains.
-
 ---
 
 ## Civil association

@@ -50,5 +50,5 @@ Flags already known stand at the end of `plan/person-housekeeping/queue.md` and 
 
 ## Order and reach (Jules, 2026-12-16)
 
-- **Order:** ordinary subjects, then meta subjects, then technical ones. The pilot is philosophy of science, one short page; then evolution together with Darwinism, in slices by story, because most of the persons are there. After that the other thin subjects that back our pages: pragmatism, structuralism, German idealism, process philosophy.
+- **Order:** ordinary subjects, then meta subjects, then technical ones. The pilot, philosophy of science, is done (2026-12-16); next evolution together with Darwinism, in slices by story, because most of the persons are there. After that the other thin subjects that back our pages: pragmatism, structuralism, German idealism, process philosophy.
 - **Reach:** on a subject SPLectrum leans on, every missing headline gets its summary. On the others the round corrects errors and tells the disputes fairly, and stops there.

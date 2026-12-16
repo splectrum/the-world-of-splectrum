@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-05-28
+lastmod: 2026-12-16
 title: "Bruno Latour (1947–2022)"
 description: "French philosopher and sociologist of science: actor-network theory, We Have Never Been Modern, the Parliament of Things, and the common world."
 ---
@@ -15,7 +15,7 @@ Latour argued that the modern settlement — the sharp division between nature (
 
 ## Life
 
-Born 22 June 1947 in Beaune, Burgundy, France. His family were wine merchants. Studied philosophy; agrégation in philosophy and theology. Early fieldwork in Côte d'Ivoire (1973–75) studying industrialisation and religion. PhD at the University of Tours.
+Born 22 June 1947 in Beaune, Burgundy, France. His family were wine merchants. Studied philosophy; agrégation in philosophy. Early fieldwork in Côte d'Ivoire (1973–75) studying industrialisation and religion. PhD at the University of Tours (1975), in philosophical theology.
 
 The turn to science studies came with *Laboratory Life: The Social Construction of Scientific Facts* (1979, with [Steve Woolgar](https://en.wikipedia.org/wiki/Steve_Woolgar)), an ethnographic study of [Roger Guillemin](https://en.wikipedia.org/wiki/Roger_Guillemin)'s neuroendocrinology laboratory at the Salk Institute. Latour and Woolgar observed scientists as anthropologists observe any community — tracking how facts are produced through inscription devices, negotiations, and institutional practices. The subtitle provoked: "social construction" implied that scientific facts are made, not found. Latour later distanced himself from the strong social-constructionist reading, arguing that the point was not that facts are merely social but that the division between "the natural" and "the social" is itself what needs to be questioned.
 
@@ -43,17 +43,17 @@ The modern settlement divides the world into two ontological zones: Nature (the 
 
 Latour argues that the division has never held. In practice, modernity produces hybrids — entities that are simultaneously natural and social — at an accelerating rate (climate change, genetically modified organisms, the internet, pandemics). The "purification" that the Constitution demands (sorting hybrids into nature or society) cannot keep up with the "translation" that actually happens (the proliferation of hybrids). The modern settlement is performative, not descriptive: it claims to separate nature from society while actually mixing them more thoroughly than any pre-modern society.
 
-The conclusion: "we have never been modern" — the modern settlement has never accurately described how knowledge is produced or how the world is constituted. The alternative is not pre-modernity but a "nonmodern" framework that acknowledges hybrids, refuses the nature/society divide, and develops a politics that can accommodate non-human actors.
+The conclusion: "we have never been modern" — the modern settlement has never accurately described how knowledge is produced or how the world is constituted. The alternative is not pre-modernity but a "nonmodern" framework that acknowledges hybrids, refuses the nature/society divide, and develops a politics that can accommodate non-human actors: a "Parliament of Things", in which they too have standing.
 
 ---
 
 ## Where Latour stops
 
-The symmetry principle — treat humans and non-humans with the same analytical vocabulary — has been the most criticised element of ANT. Critics from both science studies and philosophy have argued that the symmetry flattens genuine differences: a microbe and a scientist are both "actants," but they do not act in the same way, and treating them symmetrically risks obscuring the distinctive character of human intentionality, moral responsibility, and political agency. [David Bloor](https://en.wikipedia.org/wiki/David_Bloor) and the Edinburgh Strong Programme — from whom Latour partly drew the symmetry principle — argued that Latour's extension of symmetry to non-humans goes beyond what the original programme intended.
+The symmetry principle — treat humans and non-humans with the same analytical vocabulary — has been the most criticised element of ANT. Critics from both science studies and philosophy have argued that the symmetry flattens genuine differences: a microbe and a scientist are both "actants," but they do not act in the same way, and treating them symmetrically risks obscuring the distinctive character of human intentionality, moral responsibility, and political agency. Harry Collins and Steven Yearley (1992) accused Latour and Michel Callon of bringing back naturalism and technical determinism, as Latour's own summary of the reply has it. [David Bloor](https://en.wikipedia.org/wiki/David_Bloor), of the Edinburgh Strong Programme from which Latour partly drew the symmetry principle, rejected its extension to non-humans in "Anti-Latour" (1999); Latour replied in the same issue.
 
-The later ecological work — the Gaia lectures, *Facing Gaia* (2017), *Down to Earth* (2018) — stakes a political claim: that the ecological crisis requires a new politics in which the Earth is not a resource for human use but an entangled system of agencies that constrains and enables human action. What institutional form should a "Parliament of Things" take? How are conflicts between human and non-human interests adjudicated? Latour's answers are programmatic — compositions to be built, not blueprints to be implemented — and the distance between the philosophical programme and practical politics has been noted by sympathetic readers ([Dipesh Chakrabarty](https://en.wikipedia.org/wiki/Dipesh_Chakrabarty), [Donna Haraway](https://en.wikipedia.org/wiki/Donna_Haraway)) as well as critical ones.
+In the ["science wars"](/positioning/subjects/s/social-construction-of-reality/) of the 1990s the attack came from physicists. Latour had written in *Science in Action* that scientists in the middle of a controversy "do not *use* Nature as the external referee" (p. 99); Alan Sokal and Jean Bricmont answered in *Fashionable Nonsense* that they do: scientists "seek to know what is really happening in Nature, and they design experiments for that purpose". In 2004 Latour asked whether his kind of criticism had taken the wrong path: "The question was never to get away from facts but closer to them, not fighting empiricism but, on the contrary, renewing empiricism" ("Why Has Critique Run out of Steam?").
 
-The relationship between Latour and [Stengers](/positioning/persons/s/stengers/) — both use "cosmopolitics," both draw on [Whitehead](/positioning/persons/w/whitehead/), both challenge the modern settlement — is one of deep overlap and substantive disagreement. Latour affirms a universal common world to be composed; Stengers rejects universality and stays with situated practice. The divergence runs through their respective cosmopolitics.
+The relationship between Latour and [Stengers](/positioning/persons/s/stengers/) — both use "cosmopolitics," both draw on [Whitehead](/positioning/persons/w/whitehead/), both challenge the modern settlement — is one of deep overlap. The word [cosmopolitics](/positioning/subjects/c/cosmopolitics/) he took from her, for a common world still to be built, by all together; her own proposal was to slow its construction down.
 
 ---
 
@@ -64,7 +64,8 @@ The relationship between Latour and [Stengers](/positioning/persons/s/stengers/)
 - *Les Microbes: guerre et paix* / *The Pasteurization of France* (Harvard, 1988) — Pasteur, microbes, and the network
 - *Nous n'avons jamais été modernes* / *We Have Never Been Modern* (Harvard, 1993) — the diagnosis of the modern settlement
 - *Enquête sur les modes d'existence* / *An Inquiry into Modes of Existence* (Harvard, 2013) — the constructive alternative; fifteen modes of existence
+- *Facing Gaia* (2017) and *Down to Earth* (2018) — the ecological politics: the Earth as an entangled system of agencies, not a resource
 
 ---
 
-See also: [Cosmopolitics](/positioning/subjects/c/cosmopolitics/) · [Process philosophy](/positioning/subjects/p/process-philosophy/) · [Philosophy of organism](/positioning/subjects/p/philosophy-of-organism/)
+See also: [Philosophy of science](/positioning/subjects/p/philosophy-of-science/) · [Process philosophy](/positioning/subjects/p/process-philosophy/) · [Philosophy of organism](/positioning/subjects/p/philosophy-of-organism/)

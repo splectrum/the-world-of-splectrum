@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-05-28
+lastmod: 2026-12-16
 title: "Cosmopolitics"
 description: "Isabelle Stengers' cosmopolitics, the practice of holding multiple worlds together without a meta-frame to rank them, its Whitehead axis and its afterlife."
 ---
@@ -37,7 +37,7 @@ Stengers' cosmopolitics draws on her sustained reading of [Whitehead](/positioni
 
 ## The afterlife of the concept
 
-**Latour.** Both Stengers and [Bruno Latour](/positioning/persons/l/latour/) use "cosmopolitics" but differ. Latour affirms a universal common world to be composed; Stengers rejects universality and stays with situated practice. The divergence runs through Latour's "Whose Cosmos, Which Cosmopolitics?" (*Common Knowledge* 10:3, 2004) and continues across both their corpora.
+**Latour.** [Bruno Latour](/positioning/persons/l/latour/) took the word from Stengers, in her definition, for the building of a common world: "A common world, if there is going to be one, is something we will have to build, tooth and nail, together" ("Whose Cosmos, Which Cosmopolitics?", *Common Knowledge* 10:3, 2004). Stengers's own proposal is "precisely to slow down the construction of this common world". Neither starts from a universal world already given.
 
 **Pluriverse and the ontological turn.** Cosmopolitics has been taken up beyond Stengers' framing — [Donna Haraway](https://en.wikipedia.org/wiki/Donna_Haraway), Eduardo Viveiros de Castro, Mario Blaser, Arturo Escobar, Marisol de la Cadena, Walter Mignolo — across STS, anthropology, ecology, and decolonial thought. The "pluriverse" figure travels across this cluster.
 

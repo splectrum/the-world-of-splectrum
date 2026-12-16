@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-10-19
+lastmod: 2026-12-16
 title: "Willard Van Orman Quine (1908–2000)"
 description: "Willard Van Orman Quine, American philosopher, rejected two dogmas of empiricism for a web of belief and argued that translation is indeterminate."
 ---
@@ -25,11 +25,9 @@ He spent his entire academic career at Harvard (1936–2000), becoming Edgar Pie
 
 **The analytic-synthetic distinction.** Analytic truths are true by virtue of meaning ("All bachelors are unmarried"); synthetic truths are true by virtue of fact ("There is a cat on the mat"). Quine argues that no satisfactory account of "true by virtue of meaning" can be given without circularity. Attempts to define analyticity through synonymy, through definition, through semantic rules — all presuppose what they are trying to explain. The distinction is not so much refuted as shown to lack a clear foundation.
 
-**Reductionism.** Each meaningful statement can be translated into statements about immediate experience. Quine argues this fails: statements do not have their own individual empirical content. They face experience only as parts of larger theories. A failed prediction can be accommodated by revising any of several statements in the web — the logic, the auxiliary hypotheses, the observation reports, or the theory itself.
+**Reductionism.** Each meaningful statement can be translated into statements about immediate experience. Quine argues this fails: statements do not have their own individual empirical content. They face experience only as parts of larger theories. A failed prediction can be accommodated by revising any of several statements in the web — the logic, the auxiliary hypotheses, the observation reports, or the theory itself. The doctrine, Quine noted, "was well argued" by [Pierre Duhem](https://en.wikipedia.org/wiki/Pierre_Duhem); Duhem had meant it of physics, and Quine extended it to the whole of our knowledge.
 
-The positive alternative is **holism**: the unit of empirical significance is not the individual statement but the whole of science. Beliefs form an interconnected web; experience impinges at the edges; revisions propagate inward. Statements near the centre (logic, mathematics) are more resistant to revision than those at the periphery (particular empirical claims), but none is in principle unrevisable.
-
-Quine's holism is scientistic: the web is the web of science, and the tribunal of experience is sensory experience. Rorty took the holism and dropped the scientism: if no statement is immune to revision and the web is revised by pragmatic criteria (what works, what helps us cope), then there is no principled distinction between science and other forms of inquiry. Quine would not have followed — he maintained that natural science is the final arbiter of ontology.
+The positive alternative is **holism**: the unit of empirical significance is not the individual statement but the whole of science. Beliefs form an interconnected web; experience impinges at the edges; revisions propagate inward. Statements near the centre (logic, mathematics) are more resistant to revision than those at the periphery (particular empirical claims), but none is in principle unrevisable, and any can be "held true come what may, if we make drastic enough adjustments elsewhere in the system". For Quine the web is the web of science, the tribunal of experience is sensory experience, and natural science is the final arbiter of ontology.
 
 ---
 
@@ -59,3 +57,7 @@ On ontology, *From a Logical Point of View* has "Ontological questions … are o
 - ["Epistemology Naturalized"](https://en.wikipedia.org/wiki/Naturalized_epistemology) (1969) — the replacement of foundational epistemology with empirical psychology
 - *The Web of Belief* (with Joseph Ullian, 1970) — the accessible statement of Quinean holism
 - *Theories and Things* (1981) — essays; reality identified within science, not in a prior philosophy
+
+---
+
+See also: [Philosophy of science](/positioning/subjects/p/philosophy-of-science/)

@@ -40,3 +40,10 @@ The first round (Whitehead) was the pilot. Since 2026-12-15 (Jules's decision), 
 - **Verbatim can still mislead.** A quote cut to its convenient half, or placed so that it reads as an answer or an attack it was not, is fixed in the same round.
 - **Proportion.** Rebuilt entries stay at headline length; the cold review checks the longest entry against other person pages.
 - **Ripple that contradicts the edited page** (a misquote now visibly at odds with it) is fixed in the same round when it is a word or a quotation; anything larger goes to `scheduled-tasks.md`.
+
+## Learned from the subject pilot (philosophy of science, 2026-12-16)
+
+- **Said of what, against whom.** A quotation can be word for word right, at the right page, and still answer another question than the one our page puts it under (Popper's "break out of our framework", given as his reply to Kuhn on normal science). The research note says for each quotation what it was said of and against whom, and the edit attaches it only to that.
+- **Our own summaries stay ours.** A researcher's summary, or a difference the note proposes between two thinkers, is not a finding of the field. It is attributed to someone who says it, or left out (the two cosmopolitics).
+- **A rebuilt lead is checked clause by clause** against the body, and against what the site uses the page for, before it goes to Jules.
+- **An abstract is not the work.** Say which of the two was read.
