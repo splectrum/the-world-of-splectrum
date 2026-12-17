@@ -1,14 +1,14 @@
 ---
 layout: post
-title: "Nothing Left to Say"
-description: "Walter Benjamin imagined a pure language, in which all languages complete each other. Take him at his word, and it is a language that has stopped living."
-date: 2030-01-27
+title: "Benjamin's Pure Language"
+description: "Benjamin imagined a language in which all languages complete each other. Taken at his word, it is a language that has stopped living."
+date: 2027-01-08
 lastmod: 2026-12-16
-labels: [conversations, philosophy]
+labels: [language, philosophy]
 status: draft
 words: 711
 ---
-<img src="https://images.unsplash.com/photo-1421789665209-c9b2a435e3dc?q=80&w=700&h=460&auto=format&fit=crop&crop=center" alt="Nothing Left to Say" />
+<img src="https://images.unsplash.com/photo-1706403615881-d83dc2067c5d?q=80&w=700&h=460&auto=format&fit=crop" alt="Benjamin's Pure Language" />
 
 In 1921 [Walter Benjamin](/positioning/persons/b/benjamin/) translated a set of poems by Baudelaire and wrote a preface to go with them. It runs to a dozen pages, and Baudelaire's name is not in it. He had something else on his mind: what does it say about languages that they can be translated at all?
 
@@ -30,7 +30,7 @@ The pure language remains, as something you can point at from a distance. It is 
 
 Meanwhile, there is bread on the table. Ask for it in any language you like. What you get will not be quite what you meant, and there the conversation starts.
 
-<small>This post is part of the [conversations series](/blog/label/conversations/).</small>
+<small>This post is part of the [language series](/blog/label/language/).</small>
 
 ---
-<small>Photo: <a href="https://unsplash.com/@whale">Matthew Smith</a> / Unsplash</small>
+<small>Photo: <a href="https://unsplash.com/@tonybear2">tonybear2</a> / Unsplash</small>
