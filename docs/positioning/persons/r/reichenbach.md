@@ -9,19 +9,13 @@ description: "Hans Reichenbach, logical empiricist: probability and induction, d
 
 # Hans Reichenbach (1891–1953)
 
-Reichenbach led the Berlin Group of logical empiricists, allied with the Vienna Circle, and argued in the [philosophy of science](/positioning/subjects/p/philosophy-of-science/) that what we know of the world is probable, never certain. He was a realist about the world, worked out a frequency theory of probability, and wrote on the foundations of relativity. He named the distinction between the context of discovery, how an idea is found, and the context of justification, how it is supported. His last book, *The Direction of Time* (1956), published after his death, looked to entropy and causation for what makes the past differ from the future; its account of branch systems says why there are records of the past and none of the future.
+Hans Reichenbach, the logical empiricist philosopher of probability, relativity and *The Direction of Time*, was born on 26 September 1891 in Hamburg, Germany. He studied civil engineering, then physics and mathematics at the universities of Berlin, Munich, and Göttingen, and took his PhD in philosophy at the University of Erlangen (1915) with a dissertation on probability. He served in the German army during the First World War. In 1917 he attended [Einstein's](/positioning/persons/e/einstein/) first lectures on general relativity in Berlin, an encounter that shaped the direction of his philosophical work.
 
----
+He was Privatdozent in physics at the Technische Hochschule in Stuttgart (1920–26) and professor of philosophy at the University of Berlin (1926–33), where he led the Berlin Group of logical empiricists, allied with the Vienna Circle. He founded and edited the journal *Erkenntnis* (1930) with [Rudolf Carnap](/positioning/persons/c/carnap/).
 
-## Life
+He was dismissed from Berlin in 1933, when Hitler came to power. His father was half-Jewish and baptised, his mother not Jewish; to the National Socialists he counted as Jewish. He emigrated to Turkey, where he held a professorship in philosophy at the University of Istanbul (1933–38) — part of Atatürk's programme of importing European academics to modernise Turkish universities. In 1938 he moved to the University of California, Los Angeles, where he spent the remainder of his career, building a significant philosophy department and training a generation of American [philosophers of science](/positioning/subjects/p/philosophy-of-science/).
 
-Born 26 September 1891 in Hamburg, Germany. Studied civil engineering, then physics and mathematics at the universities of Berlin, Munich, and Göttingen. PhD in philosophy from the University of Erlangen (1915), with a dissertation on probability. Served in the German army during the First World War. Attended [Einstein's](/positioning/persons/e/einstein/) first lectures on general relativity in Berlin in 1917 — an encounter that shaped the direction of his philosophical work.
-
-Privatdozent in physics at the Technische Hochschule in Stuttgart (1920–26). Professor of philosophy at the University of Berlin (1926–33), where he led the Berlin Group. Founded and edited the journal *Erkenntnis* (1930) with [Rudolf Carnap](/positioning/persons/c/carnap/).
-
-Dismissed from Berlin in 1933, when Hitler came to power. His father was half-Jewish and baptised, his mother not Jewish; to the National Socialists he counted as Jewish. Emigrated to Turkey, where he held a professorship in philosophy at the University of Istanbul (1933–38) — part of Atatürk's programme of importing European academics to modernise Turkish universities. Moved to the University of California, Los Angeles (1938), where he spent the remainder of his career, building a significant philosophy department and training a generation of American philosophers of science.
-
-Died 9 April 1953 in Los Angeles, aged sixty-one. *The Direction of Time* was published posthumously in 1956, edited by Maria Reichenbach.
+He died on 9 April 1953 in Los Angeles, aged sixty-one. *The Direction of Time* was published posthumously in 1956, edited by Maria Reichenbach.
 
 ---
 
@@ -41,7 +35,7 @@ The asymmetry: branch systems acquire their low-entropy states from interactions
 
 Reichenbach's earlier work addressed the problem of induction — how empirical generalisation can be justified — through a frequentist theory of probability. *The Theory of Probability* (1935; English translation 1949) developed probability as the limit of relative frequency in a sequence of trials, and argued that the "pragmatic justification" of induction is the best available: if regularities exist in nature, the inductive method will find them; if they do not, no method will succeed. The argument does not prove that induction works; it proves that induction is the best available bet.
 
-*Experience and Prediction* (1938) carried probability through the whole of knowledge. There is a real world outside us, Reichenbach held, but what we know of it is inferred and never certain; claims about everyday objects and claims about atoms are alike only probable. In it he also separated the context of discovery from the context of justification: how someone came upon an idea is one question, how well the facts support it another.
+*Experience and Prediction* (1938) carried probability through the whole of knowledge. There is a real world outside us, Reichenbach held, but what we know of it is inferred and never certain; claims about everyday objects and claims about atoms are alike only probable. In it he also named the distinction between the context of discovery and the context of justification: how someone came upon an idea is one question, how well the facts support it another.
 
 ---
 

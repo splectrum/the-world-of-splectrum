@@ -9,11 +9,7 @@ description: "Paul Ricoeur, French philosopher, wrote a hermeneutics of the self
 
 # Paul Ricoeur (1913–2005)
 
-Ricoeur's philosophy is a [hermeneutics](/positioning/subjects/h/hermeneutics/) of the self that takes the long route — through language, symbol, metaphor, narrative, and action — rather than claiming direct access to what the self is. The self is not transparent to itself; it is disclosed through detours. Metaphor is not ornament but "an event of thought" that redescribes reality. Narrative is not a literary device applied after the fact but the form through which temporal existence becomes intelligible — we understand who we are by telling and retelling the stories of our lives. The result is a philosophical anthropology of the "capable human being" (*l'homme capable*) — a self that can speak, act, narrate, and take responsibility, but that reaches itself only through mediation, never directly.
-
-## Life
-
-Born in Valence in 1913. Orphaned early — his mother died shortly after his birth, his father was killed in the Battle of the Marne in 1914. Raised by paternal grandparents and an aunt in Rennes, in a devout Protestant family. He studied philosophy at the University of Rennes and the Sorbonne, where he encountered [Gabriel Marcel](https://plato.stanford.edu/entries/marcel/) and the phenomenological tradition.
+[Paul Ricoeur](https://plato.stanford.edu/entries/ricoeur/), the French philosopher of [hermeneutics](/positioning/subjects/h/hermeneutics/) and narrative identity, was born in Valence in 1913. He was orphaned early: his mother died shortly after his birth, and his father was killed in the Battle of the Marne in 1914. He was raised by his paternal grandparents and an aunt in Rennes, in a devout Protestant family. He studied philosophy at the University of Rennes and the Sorbonne, where he encountered [Gabriel Marcel](https://plato.stanford.edu/entries/marcel/) and the phenomenological tradition.
 
 He was mobilised in 1939, captured in 1940, and spent five years as a prisoner of war in Germany, where he read [Husserl](/positioning/persons/h/husserl/), [Heidegger](/positioning/persons/h/heidegger/), and [Karl Jaspers](https://plato.stanford.edu/entries/jaspers/). The captivity was formative: his first major philosophical work, a translation of and commentary on Husserl's *Ideas I*, was completed in the camp. After the war he taught at Strasbourg, the Sorbonne, and the University of Paris at Nanterre (where he served as dean during the 1968 upheavals — an experience he found painful and disillusioning). From 1970 he held a position at the University of Chicago alongside his French appointments, moving between the Continental and Anglo-American traditions more comfortably than most. He died in Châtenay-Malabry in 2005.
 
@@ -29,7 +25,7 @@ The "long route" is the passage through signs, symbols, texts, metaphors, and na
 
 ## The rule of metaphor
 
-[*The Rule of Metaphor*](https://plato.stanford.edu/entries/ricoeur/) (*La métaphore vive*, 1975) argues that metaphor is not a deviation from literal language but a creative act that produces new meaning. A living metaphor — one that has not yet been absorbed into ordinary usage — "redescribes reality" by holding two semantic fields in tension. "Time is a river" is not a decorative substitution for a literal proposition; it creates a new way of perceiving time that was not available before. The tension between the literal (time is not a river) and the metaphorical (and yet it is) is where the cognitive work happens.
+*The Rule of Metaphor* (*La métaphore vive*, 1975) argues that metaphor is not a deviation from literal language but a creative act that produces new meaning. A living metaphor — one that has not yet been absorbed into ordinary usage — "redescribes reality" by holding two semantic fields in tension. "Time is a river" is not a decorative substitution for a literal proposition; it creates a new way of perceiving time that was not available before. The tension between the literal (time is not a river) and the metaphorical (and yet it is) is where the cognitive work happens. Metaphor is not ornament but "an event of thought".
 
 Metaphor operates at the level of the sentence, not the word — it is a predicative event, not a naming substitution. This places Ricoeur against the classical rhetorical tradition (metaphor as transfer of a word's meaning) and alongside the "interaction theory" (Max Black, I.A. Richards): metaphor produces meaning through the interaction of two subjects, not the substitution of one term for another.
 
@@ -39,7 +35,7 @@ The philosophical consequence: language has a creative capacity to generate new 
 
 ## Narrative identity
 
-*Time and Narrative* (*Temps et récit*, 1983–85, 3 vols.) and *Oneself as Another* (*Soi-même comme un autre*, 1990) develop the concept of narrative identity — the idea that the self is not a substance but a story. Personal identity is constituted through the narratives we tell about ourselves and that others tell about us.
+*Time and Narrative* (*Temps et récit*, 1983–85, 3 vols.) and *Oneself as Another* (*Soi-même comme un autre*, 1990) develop the concept of narrative identity — the idea that the self is not a substance but a story. Personal identity is constituted through the narratives we tell about ourselves and that others tell about us. Narrative is not a literary device applied after the fact but the form through which temporal existence becomes intelligible — we understand who we are by telling and retelling the stories of our lives.
 
 Ricoeur distinguishes two senses of identity. *Idem*-identity is sameness: the identity of a thing that persists through change (the same ship, the same fingerprint). *Ipse*-identity is selfhood: the identity of a self that maintains itself through time by keeping promises, holding commitments, taking responsibility — not by remaining the same substance but by being faithful to who it is becoming. The self's permanence in time is not the persistence of a thing but the faithfulness of a character.
 
@@ -49,7 +45,7 @@ Narrative is the form that holds the two together. A life story integrates chang
 
 ## The capable human being
 
-*Oneself as Another* (1990) organises the hermeneutics of the self around four capacities — the four "I can"s of the capable human being:
+*Oneself as Another* (1990) organises the hermeneutics of the self around four capacities — the four "I can"s of the capable human being (*l'homme capable*):
 
 - **I can speak** — the capacity for language, for addressing another
 - **I can act** — the capacity for initiative, for making something happen in the world

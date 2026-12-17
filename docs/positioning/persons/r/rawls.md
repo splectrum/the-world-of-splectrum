@@ -9,11 +9,7 @@ description: "John Rawls's A Theory of Justice: justice as fairness, the origina
 
 # John Rawls (1921–2002)
 
-Rawls revived [political philosophy](/positioning/subjects/p/political-philosophy/). *A Theory of Justice* (1971) gave the discipline a systematic alternative to utilitarianism for the first time in a century, and the debate it provoked — with libertarians ([Nozick](https://plato.stanford.edu/entries/nozick-political/)), communitarians ([Sandel](/positioning/persons/s/sandel/), [Taylor](/positioning/persons/t/taylor/), [MacIntyre](/positioning/persons/m/macintyre/)), feminists, and global justice theorists — structured anglophone political philosophy for the rest of the twentieth century. The central device is the original position: a thought experiment in which rational agents, placed behind a "veil of ignorance" that strips away knowledge of their particular circumstances, choose principles of justice for the basic structure of society. The result is justice as fairness: equal basic liberties for all, and social and economic inequalities permitted only when they benefit the least advantaged.
-
-## Life
-
-Born in Baltimore in 1921. His childhood was marked by the deaths of two younger brothers from infections they contracted from him — diphtheria and pneumonia — experiences he rarely spoke about but that biographers have connected to the moral seriousness of his work. He served in the Pacific in World War II, visited Hiroshima after the bombing, and left the army having lost his Christian faith.
+[John Rawls](https://plato.stanford.edu/entries/rawls/), the Harvard political philosopher of *A Theory of Justice* (1971), was born in Baltimore in 1921. His childhood was marked by the deaths of two younger brothers from infections they contracted from him — diphtheria and pneumonia — experiences he rarely spoke about but that biographers have connected to the moral seriousness of his work. He served in the Pacific in World War II, visited Hiroshima after the bombing, and left the army having lost his Christian faith.
 
 He studied philosophy at Princeton (BA, PhD) and taught at Cornell and MIT before moving to Harvard in 1962, where he remained for the rest of his career. He was famously private, methodical, and self-revising — *A Theory of Justice* went through decades of drafting, and *Political Liberalism* (1993) substantially revised the framework in response to criticisms he accepted. He suffered a series of strokes from 1995 onward but continued writing. He died in 2002.
 
@@ -21,7 +17,7 @@ He studied philosophy at Princeton (BA, PhD) and taught at Cornell and MIT befor
 
 ## The original position and the veil of ignorance
 
-[*A Theory of Justice*](https://plato.stanford.edu/entries/rawls/) (1971) asks: what principles of justice would rational persons choose for the basic structure of their society if they did not know their place within it?
+*A Theory of Justice* (1971) asks: what principles of justice would rational persons choose for the basic structure of their society if they did not know their place within it?
 
 The original position is a thought experiment, not a historical event. The parties behind the veil of ignorance do not know their race, sex, class, talents, conception of the good, or position in society. They know general facts about human psychology, economics, and social organisation, but nothing about their own particular situation. The veil ensures impartiality: since no one knows which position they will occupy, no one can tailor the principles to their own advantage.
 
@@ -42,6 +38,8 @@ The two principles together constitute "justice as fairness." The name captures 
 This challenges both utilitarian and libertarian frameworks. Against utilitarianism: justice as fairness does not permit sacrificing some for the greater good of others — the separateness of persons matters. Against libertarianism: natural talents and inherited advantages are not earned and therefore do not generate entitlements — the distribution of natural gifts is morally arbitrary.
 
 The principles are tested against judgement by reflective equilibrium. In the *Internet Encyclopedia of Philosophy*'s account of *A Theory of Justice*, one starts from "a set of considered judgments, in which we have strong confidence", constructs principles to account for them, and moves "back and forth between the initial judgments and the principles, making the adjustments which seem the most plausible", until reaching "a point of equilibrium, where principles and judgments coincide".
+
+Rawls revived [political philosophy](/positioning/subjects/p/political-philosophy/). *A Theory of Justice* (1971) gave the discipline a systematic alternative to utilitarianism for the first time in a century, and the debate it provoked — with libertarians ([Nozick](https://plato.stanford.edu/entries/nozick-political/)), communitarians ([Sandel](/positioning/persons/s/sandel/), [Taylor](/positioning/persons/t/taylor/), [MacIntyre](/positioning/persons/m/macintyre/)), feminists, and global justice theorists — structured anglophone political philosophy for the rest of the twentieth century.
 
 ---
 

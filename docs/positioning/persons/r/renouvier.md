@@ -9,13 +9,7 @@ description: "French philosopher of neo-criticism: relation as the master catego
 
 # Charles Renouvier (1815–1903)
 
-Renouvier built his philosophical system entirely outside the academy, and called it *néo-criticisme* — a transformation of [Kant](/positioning/persons/k/kant/) rather than a continuation. Two removals define it. The thing-in-itself goes: phenomena are not appearances *of* something hidden behind them; they are what there is, given in relation. And the actual infinite goes: no completed infinite collection exists, in mathematics or in the world. What remains is a philosophy of phenomena in relation, finite through and through — and, at its centre, a doctrine of freedom not as exemption from causation but as an operation the person performs: the sustaining of a thought among alternatives. Certainty itself, on his account, rests on that operation. "There is no certainty," he wrote; "there are only men who are certain."
-
----
-
-## Life
-
-Born 1 January 1815 in Montpellier. Educated at the École Polytechnique in Paris, where [Auguste Comte](https://en.wikipedia.org/wiki/Auguste_Comte) — then a *répétiteur* in mathematics — was among his teachers; the early exposure to positivism left marks Renouvier spent a system arguing against. He never held an academic post and never sought one: a private income let him write for fifty years outside the university, and outside its constraints.
+Charles Renouvier, the French philosopher of neo-criticism, was born on 1 January 1815 in Montpellier. Educated at the École Polytechnique in Paris, where [Auguste Comte](https://en.wikipedia.org/wiki/Auguste_Comte) — then a *répétiteur* in mathematics — was among his teachers; the early exposure to positivism left marks Renouvier spent a system arguing against. He never held an academic post and never sought one: a private income let him write for fifty years outside the university, and outside its constraints.
 
 In 1848 he served the short-lived Second Republic, writing a civic handbook — the *Manuel républicain de l'homme et du citoyen* — whose radicalism caused a parliamentary scandal and cost the education minister who had endorsed it his position. After Louis-Napoléon's coup of 1851 Renouvier withdrew from public life entirely. The withdrawal produced the *Essais de critique générale* (1854–64), the four-part work in which the system is built.
 
@@ -26,6 +20,8 @@ He worked until the end. Dying at Prades in the autumn of 1903, he dictated his 
 ---
 
 ## Neo-criticism: phenomena, relations, and the categories
+
+Renouvier called his system *néo-criticisme* — a transformation of [Kant](/positioning/persons/k/kant/) rather than a continuation. Two removals define it: the thing-in-itself and the actual infinite.
 
 The *Essais de critique générale* rebuild Kant's critical philosophy with the two removals in place. Without the thing-in-itself, phenomena are not representations of an unknowable original — they are the real, given as representations, and the task of philosophy is the analysis of their lawful connection. Knowledge does not reach behind appearance because there is no behind; it articulates the relations in which phenomena stand.
 
@@ -39,7 +35,7 @@ The second removal — the actual infinite — Renouvier codified as the *law of
 
 The doctrine Renouvier is remembered for — where he is remembered — is his account of freedom, developed across the *Essais* and the *Science de la morale* (1869). Free will, for Renouvier, is not a metaphysical exemption from causal law and not a faculty of choosing between finished options. It is an operation performed upstream of action: **the sustaining of a thought, because I choose to, when other thoughts are available**. What the person governs is which contents stay in play. Attention held on one possibility rather than another is where freedom operates, and everything else — decision, act, habit — flows downstream of it.
 
-The doctrine reaches all the way into his theory of knowledge. Certitude, Renouvier argued, is never impersonal: evidence underdetermines the great alternatives, and assent is therefore always in part an act — something a person *does*, not something a proof compels. And since the choice between freedom and determinism is itself one of the underdetermined alternatives, Renouvier's resolution takes the form of a wager: neither side can be demonstrated; one must nonetheless live and think from one of them; let the first affirmation of freedom be itself freely made. Critics have pressed the circle in this — and pressed harder on a transcendental strand in his texts, which argues that assent, error, and responsibility all presuppose the freedom the determinist denies. Which of the two arguments carries the system's weight is a standing question in the scholarship.
+The doctrine reaches all the way into his theory of knowledge. Certitude, Renouvier argued, is never impersonal: evidence underdetermines the great alternatives, and assent is therefore always in part an act — something a person *does*, not something a proof compels. "There is no certainty," he wrote; "there are only men who are certain." And since the choice between freedom and determinism is itself one of the underdetermined alternatives, Renouvier's resolution takes the form of a wager: neither side can be demonstrated; one must nonetheless live and think from one of them; let the first affirmation of freedom be itself freely made. Critics have pressed the circle in this — and pressed harder on a transcendental strand in his texts, which argues that assent, error, and responsibility all presuppose the freedom the determinist denies. Which of the two arguments carries the system's weight is a standing question in the scholarship.
 
 ---
 
