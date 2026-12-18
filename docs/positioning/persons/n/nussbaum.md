@@ -9,11 +9,7 @@ description: "American philosopher: the capabilities approach and central human 
 
 # Martha Nussbaum (1947–)
 
-Nussbaum's project bridges moral philosophy, political theory, and classical scholarship around a single question: what does a life worthy of human dignity require? Her answer is the capabilities approach — a list of central human capabilities (life, bodily health, practical reason, affiliation, play, among others) that any just political order must secure for its citizens. Where [Sen](/positioning/persons/s/sen/) leaves the capability approach procedurally open — the list should emerge from democratic deliberation — Nussbaum insists on substantive content: some capabilities are non-negotiable, and a political order that fails to provide them falls below the threshold of justice regardless of its other virtues.
-
-## Life
-
-Born in New York in 1947. She studied theatre and classics at New York University, then philosophy at Harvard, where she was among the first women admitted to the programme. Her doctoral work on [Aristotle](/positioning/persons/a/aristotle/)'s *De Motu Animalium* launched a career that has moved between classical philosophy, [ethics](/positioning/subjects/e/ethics/), political theory, law, and development economics.
+Martha Nussbaum, the philosopher of the capabilities approach and *The Fragility of Goodness*, was born in New York in 1947. She studied theatre and classics at New York University, then philosophy at Harvard, where she was among the first women admitted to the programme. Her doctoral work on [Aristotle](/positioning/persons/a/aristotle/)'s *De Motu Animalium* launched a career that has moved between classical philosophy, [ethics](/positioning/subjects/e/ethics/), political theory, law, and development economics.
 
 She taught at Harvard, Brown, and Oxford before joining the University of Chicago in 1995, where she holds appointments in philosophy, law, and divinity. Her public engagement is extensive — she has written on disability rights, animal rights, LGBTQ rights, religious liberty, and the role of emotions in law and public policy. She is one of the most widely read philosophers of her generation, unusual in combining scholarly depth with public accessibility.
 
@@ -21,7 +17,7 @@ She taught at Harvard, Brown, and Oxford before joining the University of Chicag
 
 ## The capabilities approach
 
-Nussbaum's [capabilities approach](https://plato.stanford.edu/entries/capability-approach/) builds on and departs from Sen's. Like Sen, she evaluates political arrangements by the capabilities they provide — the real freedoms people have to function in ways that constitute a worthy human life. Unlike Sen, she specifies a list of ten central human capabilities:
+Nussbaum's project bridges moral philosophy, political theory, and classical scholarship around a single question: what does a life worthy of human dignity require? Her answer, the [capabilities approach](https://plato.stanford.edu/entries/capability-approach/), builds on and departs from [Sen](/positioning/persons/s/sen/)'s. Like Sen, she evaluates political arrangements by the capabilities they provide — the real freedoms people have to function in ways that constitute a worthy human life. Unlike Sen, she specifies a list of ten central human capabilities that any just political order must secure for its citizens:
 
 1. Life — being able to live to the end of a human life of normal length
 2. Bodily health — adequate nourishment, shelter, health
@@ -34,7 +30,7 @@ Nussbaum's [capabilities approach](https://plato.stanford.edu/entries/capability
 9. Play — laughing, playing, enjoying recreation
 10. Control over one's environment — political participation, property rights, equal employment
 
-The list is offered as a minimum threshold — each capability must be secured above a baseline for a life to count as fully human. The capabilities are plural and irreducible: they cannot be traded against each other (more wealth does not compensate for the loss of political participation). They are also architectonic — practical reason and affiliation organise and pervade all the others.
+The list is offered as a minimum threshold — each capability must be secured above a baseline for a life to count as fully human. A political order that fails to provide them falls below the threshold of justice regardless of its other virtues. The capabilities are plural and irreducible: they cannot be traded against each other (more wealth does not compensate for the loss of political participation). They are also architectonic — practical reason and affiliation organise and pervade all the others.
 
 ---
 

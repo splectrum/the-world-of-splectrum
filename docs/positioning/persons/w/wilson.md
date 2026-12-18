@@ -9,21 +9,15 @@ description: "E. O. Wilson, American biologist, worked on ants, island biogeogra
 
 # E. O. Wilson (1929–2021)
 
-Wilson was an entomologist, biogeographer, and evolutionary biologist whose career moved through three distinct phases, each producing major work. The first was myrmecology — the study of ants — where he became the world authority and produced foundational work on chemical communication, caste systems, and social organisation. The second was island biogeography (with [Robert MacArthur](/positioning/persons/m/macarthur/)), which gave ecology a predictive mathematical framework. The third was sociobiology — the systematic study of the biological basis of social behaviour — which extended evolutionary analysis to human societies and provoked one of the most intense scientific controversies of the twentieth century. A late-career turn to group selection, explicitly abandoning the inclusive fitness framework he had helped popularise, reopened a debate many had considered settled.
+E. O. Wilson, the Harvard entomologist of *Sociobiology* (1975), was born on 10 June 1929 in Birmingham, Alabama. He had a childhood fascination with insects; he lost sight in one eye at age seven in a fishing accident, which he later credited with directing his attention to small organisms. He took a BS and MS in biology from the University of Alabama (1949, 1950) and a PhD in entomology from Harvard (1955). He joined the Harvard faculty and remained for his entire career — University Research Professor, then Pellegrino University Professor, then emeritus. He was curator of entomology at the Museum of Comparative Zoology.
 
----
-
-## Life
-
-Born 10 June 1929 in Birmingham, Alabama. Childhood fascination with insects; lost sight in one eye at age seven in a fishing accident, which he later credited with directing his attention to small organisms. BS and MS in biology from the University of Alabama (1949, 1950). PhD in entomology from Harvard (1955). Joined the Harvard faculty and remained for his entire career — University Research Professor, then Pellegrino University Professor, then emeritus. Curator of entomology at the Museum of Comparative Zoology.
-
-Awards include the National Medal of Science (1976), two Pulitzer Prizes for General Nonfiction (*On Human Nature*, 1979; *The Ants* with Bert Hölldobler, 1991), the Crafoord Prize (1990), and the TED Prize (2007). Founded the E. O. Wilson Biodiversity Foundation. Died 26 December 2021, aged ninety-two.
+Awards include the National Medal of Science (1976), two Pulitzer Prizes for General Nonfiction (*On Human Nature*, 1979; *The Ants* with Bert Hölldobler, 1991), the Crafoord Prize (1990), and the TED Prize (2007). He founded the E. O. Wilson Biodiversity Foundation. He died on 26 December 2021, aged ninety-two.
 
 ---
 
 ## The ants
 
-Wilson's earliest and most sustained research programme. His work on ant taxonomy, biogeography, and social behaviour produced foundational contributions across several decades.
+Wilson's earliest and most sustained research programme was myrmecology — the study of ants. His work on ant taxonomy, biogeography, and social behaviour produced foundational contributions across several decades.
 
 **Chemical communication.** Wilson demonstrated that ants communicate primarily through pheromones — chemical signals that coordinate colony behaviour, mark trails, trigger alarm responses, and regulate caste differentiation. The work, from the late 1950s onward, established chemical ecology as a field within entomology.
 

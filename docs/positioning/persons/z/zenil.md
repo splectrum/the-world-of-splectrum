@@ -9,23 +9,17 @@ description: "Hector Zenil, complexity researcher: algorithmic information theor
 
 # Hector Zenil (1979–)
 
-Zenil is a computer scientist and complexity researcher whose work centres on algorithmic information theory (AIT) and its applications to biology, network science, and causality. His programme applies Kolmogorov-Solomonoff-Chaitin complexity — the theoretical minimum description length of an object — to real-world systems, developing computable approximations that make algorithmic complexity practically usable. Since 2022 he has led a sustained formal critique of [assembly theory](/positioning/subjects/a/assembly-theory/), the framework of [Lee Cronin](/positioning/persons/c/cronin/) and [Sara Imari Walker](/positioning/persons/w/walker/); he argues that the assembly index is mathematically subsumed by existing complexity measures and that the theory's empirical findings are reproducible with standard compression algorithms.
+Hector Zenil, the computer scientist and complexity researcher of algorithmic information theory, was born in Mexico City. He took a BSc in mathematics from the National Autonomous University of Mexico (UNAM) and an MPhil in logic from the University of Paris 1 Panthéon-Sorbonne / ENS. He holds a double PhD: computer science from the University of Lille (LIFL) and philosophy from the Sorbonne, working on experimental algorithmic information theory. He was awarded French citizenship for academic merit. He did postdoctoral work at the Behavioural and Evolutionary Theory Lab, University of Sheffield.
 
----
+He was a faculty member in the Department of Computer Science at the University of Oxford (senior researcher, John Templeton Principal Investigator) and a researcher at the Machine Learning Group, Department of Chemical Engineering and Biotechnology, University of Cambridge. He co-led the Algorithmic Dynamics Lab at the Karolinska Institute (Stockholm) with Narsis Kiani, applying algorithmic information dynamics to systems biology. He is currently Associate Professor / Senior Lecturer at King's College London, School of Biomedical Engineering & Imaging Sciences, Faculty of Life Science & Medicine and King's Institute for Artificial Intelligence. He was appointed as one of ten independent AI scientific advisors to the Alan Turing Institute. He is editor of the journal *Complex Systems*.
 
-## Life
-
-Born in Mexico City. BSc in mathematics from the National Autonomous University of Mexico (UNAM). MPhil in logic from the University of Paris 1 Panthéon-Sorbonne / ENS. Double PhD: computer science from the University of Lille (LIFL) and philosophy from the Sorbonne, working on experimental algorithmic information theory. Awarded French citizenship for academic merit. Postdoctoral work at the Behavioural and Evolutionary Theory Lab, University of Sheffield.
-
-Faculty member in the Department of Computer Science at the University of Oxford (senior researcher, John Templeton Principal Investigator). Researcher at the Machine Learning Group, Department of Chemical Engineering and Biotechnology, University of Cambridge. Co-led the Algorithmic Dynamics Lab at the Karolinska Institute (Stockholm) with Narsis Kiani, applying algorithmic information dynamics to systems biology. Currently Associate Professor / Senior Lecturer at King's College London, School of Biomedical Engineering & Imaging Sciences, Faculty of Life Science & Medicine and King's Institute for Artificial Intelligence. Appointed as one of ten independent AI scientific advisors to the Alan Turing Institute. Editor of the journal *Complex Systems*.
-
-Founder and director of the Online Algorithmic Complexity Calculator (OACC), a computational tool that estimates algorithmic complexity for short strings and small objects where traditional compression methods fail. Co-founder of the Algorithmic Nature Group.
+He is founder and director of the Online Algorithmic Complexity Calculator (OACC), a computational tool that estimates algorithmic complexity for short strings and small objects where traditional compression methods fail, and co-founder of the Algorithmic Nature Group.
 
 ---
 
 ## Algorithmic information theory and its applications
 
-Zenil's programme bridges the gap between the theoretical framework of algorithmic complexity (which is in general uncomputable) and practical applications in science.
+Zenil's programme bridges the gap between the theoretical framework of algorithmic complexity (Kolmogorov-Solomonoff-Chaitin complexity — the theoretical minimum description length of an object — which is in general uncomputable) and practical applications in science.
 
 **The Coding Theorem Method (CTM).** A method for estimating the algorithmic complexity of short strings and small objects by using the output distributions of small Turing machines. Traditional compression algorithms (LZ, gzip) fail on short strings because they need statistical regularity to compress; the CTM provides estimates where compression cannot. This addresses a real limitation: many objects of scientific interest — gene sequences, network motifs, small molecules — are too short for compression-based approximation to work.
 
@@ -37,7 +31,7 @@ Zenil's programme bridges the gap between the theoretical framework of algorithm
 
 ## The assembly theory critique
 
-Zenil and collaborators — Felipe Abrahão, Santiago Hernández-Orozco, Narsis Kiani, Jesper Tegnér, Allen Uthamacumaran — have pursued a sustained critique of assembly theory across multiple peer-reviewed papers since 2024. The [AIT debate](/positioning/subjects/a/assembly-theory/the-algorithmic-information-theory-debate/) carries the full treatment.
+Since 2022 Zenil and collaborators — Felipe Abrahão, Santiago Hernández-Orozco, Narsis Kiani, Jesper Tegnér, Allen Uthamacumaran — have pursued a sustained critique of [assembly theory](/positioning/subjects/a/assembly-theory/), the framework of [Lee Cronin](/positioning/persons/c/cronin/) and [Sara Imari Walker](/positioning/persons/w/walker/), with multiple peer-reviewed papers since 2024. The [AIT debate](/positioning/subjects/a/assembly-theory/the-algorithmic-information-theory-debate/) carries the full treatment.
 
 The critique operates on three levels:
 

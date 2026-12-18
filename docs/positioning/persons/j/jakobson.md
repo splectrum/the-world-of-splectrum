@@ -9,9 +9,7 @@ description: "Roman Jakobson, structural linguist of the six functions of commun
 
 # Roman Jakobson (1896–1982)
 
-Jakobson was among the most wide-ranging linguists of the century — a founder of two schools of structural thought, the author of the standard model of the functions of language, and almost the only structuralist to read Peirce seriously and so to build a bridge between the two great traditions of the sign.
-
-[Roman Jakobson](https://en.wikipedia.org/wiki/Roman_Jakobson) (1896–1982), Russian-American linguist and literary theorist, born in Moscow. A founder of the Moscow Linguistic Circle and then, in exile, of the Prague Linguistic Circle, he carried the Prague School's structural phonology across Europe ahead of the war and on to the United States, where he taught at Columbia, Harvard, and MIT. His reach ran from the sound-structure of language through poetics, aphasia, and the study of myth with [Lévi-Strauss](/positioning/persons/l/levi-strauss/).
+[Roman Jakobson](https://en.wikipedia.org/wiki/Roman_Jakobson), the Russian-American linguist and literary theorist, was born in Moscow in 1896. A founder of the Moscow Linguistic Circle and then, in exile, of the Prague Linguistic Circle, he carried the Prague School's structural phonology across Europe ahead of the war and on to the United States, where he taught at Columbia, Harvard, and MIT. His reach ran from the sound-structure of language through poetics, aphasia, and the study of myth with [Lévi-Strauss](/positioning/persons/l/levi-strauss/). He died in 1982.
 
 ---
 

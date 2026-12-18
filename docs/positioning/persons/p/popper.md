@@ -9,9 +9,7 @@ description: "Karl Popper's critical rationalism: falsification instead of verif
 
 # Karl Popper (1902–1994)
 
-Popper made fallibilism central to the [philosophy of science](/positioning/subjects/p/philosophy-of-science/). His conjecture and refutation holds that knowledge grows through error-elimination, never arriving at final truth. His open society — institutions treated as conjectures, open to criticism — applied the same principle to politics. He also sought a universal demarcation criterion, one rule to separate science from non-science; [Kuhn](/positioning/persons/k/kuhn/) found the mark of science elsewhere, in its everyday puzzle-solving, and [Feyerabend](/positioning/persons/f/feyerabend/) argued that no single rule holds across all contexts.
-
-[Karl Popper](https://plato.stanford.edu/entries/popper/) (1902–1994). Philosopher of science who replaced verification with falsification. Born in Vienna, he wrote *The Logic of Scientific Discovery* in dialogue with the Vienna Circle's logical positivism — close to them but rejecting their verification principle. He fled Austria in 1937 (Jewish ancestry), spent the war years in New Zealand (Canterbury University College), then moved to the London School of Economics in 1946 where he spent the rest of his career. Knighted in 1965. His students [Feyerabend](/positioning/persons/f/feyerabend/) and Agassi and his colleague Lakatos each moved away from his programme in different directions.
+[Karl Popper](https://plato.stanford.edu/entries/popper/), the philosopher of science who replaced verification with falsification, was born in Vienna in 1902. He wrote *The Logic of Scientific Discovery* in dialogue with the Vienna Circle's logical positivism — close to them but rejecting their verification principle. He fled Austria in 1937 (Jewish ancestry), spent the war years in New Zealand (Canterbury University College), then moved to the London School of Economics in 1946 where he spent the rest of his career. He was knighted in 1965. His students [Feyerabend](/positioning/persons/f/feyerabend/) and Agassi and his colleague Lakatos each moved away from his programme in different directions. He died in 1994.
 
 ---
 
@@ -21,7 +19,7 @@ Popper made fallibilism central to the [philosophy of science](/positioning/subj
 
 By his own later account, Popper drew the criterion from what he met as a young man in Vienna. [Einstein](/positioning/persons/e/einstein/)'s theory made a risky prediction, the deflection of light, which [Eddington](/positioning/persons/e/eddington/)'s observations of 1919 could have refuted. [Freud](/positioning/persons/f/freud/)'s and Alfred Adler's theories, by contrast, were "simply non-testable, irrefutable", since no conceivable human behaviour could contradict them; this, he added, "does not mean that Freud and Adler were not seeing certain things correctly" (*Conjectures and Refutations*, 1963). [Marx](/positioning/persons/m/marx/)'s theory, on his account, was initially scientific: it made predictions that failed, and was then saved from refutation by reinterpretation.
 
-**Conjecture and refutation.** Science does not start from observation and generalise. It starts from problems, proposes bold conjectures, and then tries to refute them. A theory that survives severe tests is *corroborated*: provisionally accepted, never proved, only not yet falsified. Knowledge grows through error-elimination.
+**Conjecture and refutation.** Science does not start from observation and generalise. It starts from problems, proposes bold conjectures, and then tries to refute them. A theory that survives severe tests is *corroborated*: provisionally accepted, never proved, only not yet falsified. Knowledge grows through error-elimination. Popper made fallibilism central to the [philosophy of science](/positioning/subjects/p/philosophy-of-science/).
 
 **The open society.** In *The Open Society and Its Enemies*, Popper extends falsificationism to politics. A society that treats its institutions as conjectures — open to criticism and reform — is an open society. A society that claims to have found the final truth and organises itself around it is closed. The terms come from [Bergson](/positioning/persons/b/bergson/), whom Popper credits with first using them. Plato, [Hegel](/positioning/persons/h/hegel/), and Marx are his targets — though his readings of all three, especially Hegel, have been widely contested.
 
@@ -35,7 +33,7 @@ By his own later account, Popper drew the criterion from what he met as a young 
 
 ## Where Popper stops
 
-[Kuhn](/positioning/persons/k/kuhn/) argued that falsification does not describe most of science. In everyday research scientists test their own solutions to puzzles, not the theory that guides the work; a whole theory is at stake only in the rare revolutions. Popper granted that such normal science exists, and called it "a danger to science": the normal scientist "has been badly taught" ("Normal Science and its Dangers", 1970). Popper's demarcation criterion seeks a universal boundary between science and non-science; [Feyerabend](/positioning/persons/f/feyerabend/) argued that history consistently violates it.
+[Kuhn](/positioning/persons/k/kuhn/) argued that falsification does not describe most of science. In everyday research scientists test their own solutions to puzzles, not the theory that guides the work; a whole theory is at stake only in the rare revolutions. Popper granted that such normal science exists, and called it "a danger to science": the normal scientist "has been badly taught" ("Normal Science and its Dangers", 1970). Popper's demarcation criterion seeks a universal boundary between science and non-science; Feyerabend argued that history consistently violates it.
 
 ---
 

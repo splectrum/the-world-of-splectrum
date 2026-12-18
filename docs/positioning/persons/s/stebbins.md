@@ -9,23 +9,17 @@ description: "G. Ledyard Stebbins, botanist of the Modern Synthesis: Variation a
 
 # G. Ledyard Stebbins (1906–2000)
 
-Stebbins was a botanist and geneticist whose *Variation and Evolution in Plants* (1950) brought botany into the Modern Synthesis. The Synthesis had been built largely from animal examples — [Dobzhansky](/positioning/persons/d/dobzhansky/)'s *Drosophila*, [Mayr](/positioning/persons/m/mayr/)'s birds, [Simpson](/positioning/persons/s/simpson/)'s mammals — and plant evolution had remained peripheral. Stebbins showed that the same mechanisms (natural selection, genetic drift, geographic isolation) operate in plants, but with complications that have no direct parallel in most animal groups: polyploidy (whole-genome duplication) can produce reproductive isolation in a single generation, and hybridisation between species is common, often creative, and blurs the species boundaries that the Synthesis's animal-focused architects had drawn sharply.
+G. Ledyard Stebbins, the botanist and geneticist of *Variation and Evolution in Plants* (1950), was born on 6 January 1906 in Lawrence, New York. His father was a businessman; the family had a long-standing interest in natural history. He was an undergraduate at Harvard (BA, 1928) and took his PhD at Harvard (1931), studying the systematics and genetics of flowering plants.
 
----
+He taught at Colgate University (1931–35), then moved to the University of California, Berkeley (1935–50), where he worked in the Division of Genetics. He was appointed professor at the University of California, Davis (1950), where he founded the department of genetics and remained for the rest of his career. He was emeritus from 1973 but continued publishing actively. He was elected to the National Academy of Sciences (1952) and received the National Medal of Science (1979).
 
-## Life
-
-Born 6 January 1906 in Lawrence, New York. His father was a businessman; the family had a long-standing interest in natural history. Undergraduate at Harvard (BA, 1928), PhD at Harvard (1931), studying the systematics and genetics of flowering plants.
-
-Taught at Colgate University (1931–35), then moved to the University of California, Berkeley (1935–50), where he worked in the Division of Genetics. Appointed professor at the University of California, Davis (1950), where he founded the department of genetics and remained for the rest of his career. Emeritus from 1973 but continued publishing actively. Elected to the National Academy of Sciences (1952). National Medal of Science (1979).
-
-Stebbins was a field botanist as well as a geneticist — he knew the California flora in detail and conducted extensive fieldwork on grasses and on the genus *Crepis* (hawksbeard). His botanical knowledge was not abstract; the theoretical arguments in *Variation and Evolution in Plants* are grounded in specific plant systems he had studied first-hand. Co-authored the widely used textbook *Evolution* (1977) with Dobzhansky, [Francisco Ayala](https://en.wikipedia.org/wiki/Francisco_J._Ayala), and [James Valentine](https://en.wikipedia.org/wiki/James_W._Valentine). Died 19 January 2000 in Davis, California.
+Stebbins was a field botanist as well as a geneticist — he knew the California flora in detail and conducted extensive fieldwork on grasses and on the genus *Crepis* (hawksbeard). His botanical knowledge was not abstract; the theoretical arguments in *Variation and Evolution in Plants* are grounded in specific plant systems he had studied first-hand. He co-authored the widely used textbook *Evolution* (1977) with [Dobzhansky](/positioning/persons/d/dobzhansky/), [Francisco Ayala](https://en.wikipedia.org/wiki/Francisco_J._Ayala), and [James Valentine](https://en.wikipedia.org/wiki/James_W._Valentine). He died on 19 January 2000 in Davis, California.
 
 ---
 
 ## Variation and Evolution in Plants
 
-The 1950 book — the last of the great Synthesis monographs — did for botany what Dobzhansky's *Genetics and the Origin of Species* had done for population genetics and what Simpson's *Tempo and Mode* had done for paleontology: it showed that the general framework applied, while documenting the complications specific to the domain.
+The 1950 book — the last of the great Synthesis monographs — did for botany what Dobzhansky's *Genetics and the Origin of Species* had done for population genetics and what [Simpson](/positioning/persons/s/simpson/)'s *Tempo and Mode* had done for paleontology: it showed that the general framework applied, while documenting the complications specific to the domain. The Synthesis had been built largely from animal examples — Dobzhansky's *Drosophila*, [Mayr](/positioning/persons/m/mayr/)'s birds, Simpson's mammals — and plant evolution had remained peripheral.
 
 **The general framework holds.** Natural selection, genetic drift, geographic isolation, and the interaction between them drive evolutionary change in plants as in animals. Mendelian genetics governs inheritance. The population is the unit of evolution. Stebbins demonstrated this across the plant kingdom, from mosses and ferns to flowering plants, drawing on cytogenetics, experimental genetics, and field systematics.
 

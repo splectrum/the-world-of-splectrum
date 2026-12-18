@@ -9,9 +9,9 @@ description: "Habermas relocated rationality from the individual to the space be
 
 # Jürgen Habermas (1929–2026)
 
-Habermas placed rationality in the space between subjects — not in the individual mind but in communication itself. His discourse ethics made norms valid only if accepted by all affected in rational discourse. His diagnosis of the system colonising the lifeworld named what happens when money and administrative power displace understanding. And his disagreement with [Rorty](/positioning/persons/r/rorty/) — Habermas thought you need universal standards to ground communication; Rorty thought the conversation is all you get — marks one of the defining tensions in twentieth-century philosophy.
+[Jürgen Habermas](https://plato.stanford.edu/entries/habermas/), the philosopher and social theorist of communicative action, was born in 1929. He was assistant to Adorno at the Frankfurt Institute for Social Research, became the central figure of the second generation of critical theory, and was one of the most prominent public intellectuals in post-war Europe. He died in 2026.
 
-[Jürgen Habermas](https://plato.stanford.edu/entries/habermas/) (1929–2026). Philosopher, social theorist, and one of the most prominent public intellectuals in post-war Europe. Assistant to Adorno at the Frankfurt Institute for Social Research, he became the central figure of the second generation of critical theory. Where his predecessors — Horkheimer and Adorno — saw reason as irredeemably instrumental, Habermas argued that a different kind of reason was available: communicative, intersubjective, grounded in the structures of language use. He relocated rationality from the individual subject to the space between subjects.
+Where his predecessors — Horkheimer and Adorno — saw reason as irredeemably instrumental, Habermas argued that a different kind of reason was available: communicative, intersubjective, grounded in the structures of language use. He relocated rationality from the individual subject to the space between subjects.
 
 ---
 
@@ -35,7 +35,7 @@ Habermas placed rationality in the space between subjects — not in the individ
 
 ## Where Habermas stops
 
-Habermas grounded communication in universal validity claims — truth, rightness, sincerity — that every speaker implicitly raises, with the ideal speech situation as the standard against which actual conversation is measured. [Lyotard](/positioning/persons/l/lyotard/) contested exactly this: consensus as the aim of discourse does violence to the heterogeneity of language games, and justice lies in respecting that heterogeneity. From the phenomenological side the objection is a different one: where Habermas makes language the foundation of intersubjectivity, the phenomenologists, as Zahavi puts it, "have often endeavoured to unearth pre- or extra-linguistic forms of intersubjectivity", in the body and in perception.
+Habermas grounded communication in universal validity claims — truth, rightness, sincerity — that every speaker implicitly raises, with the ideal speech situation as the standard against which actual conversation is measured. [Lyotard](/positioning/persons/l/lyotard/) contested exactly this: consensus as the aim of discourse does violence to the heterogeneity of language games, and justice lies in respecting that heterogeneity. Habermas's disagreement with [Rorty](/positioning/persons/r/rorty/) — Habermas thought you need universal standards to ground communication; Rorty thought the conversation is all you get — marks one of the defining tensions in twentieth-century philosophy. From the phenomenological side the objection is a different one: where Habermas makes language the foundation of intersubjectivity, the phenomenologists, as Zahavi puts it, "have often endeavoured to unearth pre- or extra-linguistic forms of intersubjectivity", in the body and in perception.
 
 ---
 

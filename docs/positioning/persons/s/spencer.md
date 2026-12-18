@@ -9,21 +9,15 @@ lastmod: 2026-09-28
 
 # Herbert Spencer (1820–1903)
 
-Spencer built one of the most ambitious philosophical systems of the Victorian era — a synthetic philosophy that applied a single evolutionary principle across cosmology, biology, psychology, sociology, and ethics, executed across nine or ten volumes over more than thirty years. He coined "survival of the fittest." By the 1870s he was supporting himself on book sales alone; his 1882 American tour was received as the visit of the leading philosopher of the age. Within a generation of his death the system was largely forgotten outside specialist circles. The arc from fame to eclipse is part of the biographical fact.
+Herbert Spencer, the philosopher who coined "survival of the fittest", was born on 27 April 1820 in Derby. He was largely self-taught — he declined an offer from his uncle Thomas Spencer to fund Cambridge. He worked as a railway engineer (1837–41), then turned to journalism, serving as sub-editor of *The Economist* from 1848 to 1853. He resigned after receiving an inheritance from his uncle that freed him to write. By the 1870s he was supporting himself on book sales alone; his 1882 American tour was received as the visit of the leading philosopher of the age.
 
----
-
-## Life
-
-Born 27 April 1820 in Derby; died 8 December 1903 in Brighton. Buried at Highgate Cemetery. Largely self-taught — he declined an offer from his uncle Thomas Spencer to fund Cambridge. Worked as a railway engineer (1837–41), then turned to journalism, serving as sub-editor of *The Economist* from 1848 to 1853. He resigned after receiving an inheritance from his uncle that freed him to write.
-
-From the mid-1850s he suffered lifelong ill health — he wrote only a few hours a day and became increasingly reclusive. He avoided public appearances and was regarded by contemporaries as nervously sensitive: a billiards game could cost him a night's sleep; he once cancelled a meeting with [Huxley](/positioning/persons/h/huxley/) to avoid a possible argument. He met Marian Evans (George Eliot) through the *Economist* circle; they were close in the 1850s. He was nominated for the Nobel Prize in Literature in 1902; the prize went to Theodor Mommsen. He declined most honours offered to him. His *Autobiography* (1904, posthumous) was deliberately controlled — he destroyed letters before his death and declined to acknowledge influences.
+From the mid-1850s he suffered lifelong ill health — he wrote only a few hours a day and became increasingly reclusive. He avoided public appearances and was regarded by contemporaries as nervously sensitive: a billiards game could cost him a night's sleep; he once cancelled a meeting with [Huxley](/positioning/persons/h/huxley/) to avoid a possible argument. He met Marian Evans (George Eliot) through the *Economist* circle; they were close in the 1850s. He was nominated for the Nobel Prize in Literature in 1902; the prize went to Theodor Mommsen. He declined most honours offered to him. He died on 8 December 1903 in Brighton and was buried at Highgate Cemetery. His *Autobiography* (1904, posthumous) was deliberately controlled — he destroyed letters before his death and declined to acknowledge influences.
 
 ## The synthetic system
 
 Spencer was an evolutionist before he read [Darwin](/positioning/persons/d/darwin/). *The Development Hypothesis* appeared in 1852, seven years before *On the Origin of Species*. His evolutionism was Lamarckian as much as Darwinian, and his commitment to progressive, directional development was his own.
 
-The magnum opus, *A System of Synthetic Philosophy* (1862–96), comprised *First Principles* (1862), *Principles of Biology* (1864–67), the revised *Principles of Psychology* (1870–72), *Principles of Sociology* (1874–96), and *Principles of Ethics* (1879–93). The whole point of the system was that one principle covered all domains. In *First Principles* he defined [evolution](/positioning/subjects/e/evolution/) — in the first edition of 1862 as "a change from an indefinite incoherent homogeneity, to a definite, coherent heterogeneity, through continuous differentiations and integrations", and in the revised editions from 1867 in the formula that became famous:
+The magnum opus, *A System of Synthetic Philosophy* (1862–96), executed across nine or ten volumes over more than thirty years, comprised *First Principles* (1862), *Principles of Biology* (1864–67), the revised *Principles of Psychology* (1870–72), *Principles of Sociology* (1874–96), and *Principles of Ethics* (1879–93). The whole point of the system was that one principle covered all domains. In *First Principles* he defined [evolution](/positioning/subjects/e/evolution/) — in the first edition of 1862 as "a change from an indefinite incoherent homogeneity, to a definite, coherent heterogeneity, through continuous differentiations and integrations", and in the revised editions from 1867 in the formula that became famous:
 
 *"an integration of matter and concomitant dissipation of motion; during which the matter passes from an indefinite, incoherent homogeneity to a definite, coherent heterogeneity; and during which the retained motion undergoes a parallel transformation."*
 
@@ -51,11 +45,11 @@ The label was applied later — [Richard Hofstadter](/positioning/persons/h/hofs
 
 Spencer's influence runs into the formation of sociology — [Émile Durkheim](/positioning/persons/d/durkheim/) engaged with him directly and critically; Talcott Parsons inherited the organic analogy and recast it as structural functionalism — into evolutionary economics through [Thorstein Veblen](/positioning/persons/v/veblen/), into libertarian political thought (often cited as a precursor by [Hayek](/positioning/persons/h/hayek/) and Nozick), and via the social-organism strand into later systems thinking.
 
-The eclipse began in his own last decade. He had refused to revise the *Synthetic Philosophy* as the science underneath it dated, so the work was outpaced before he died. By the 1920s, Spencer was a name invoked mostly as a cautionary example — the thinker who tried to explain everything with one principle and whose system did not survive the advance of the sciences it claimed to unify.
+The eclipse began in his own last decade. He had refused to revise the *Synthetic Philosophy* as the science underneath it dated, so the work was outpaced before he died. Within a generation of his death the system was largely forgotten outside specialist circles. By the 1920s, Spencer was a name invoked mostly as a cautionary example — the thinker who tried to explain everything with one principle and whose system did not survive the advance of the sciences it claimed to unify.
 
 ## Where Spencer stops
 
-Spencer treated evolution as inherently progressive and directional — heterogeneity as improvement, dissolution as a separate counter-process. [Darwin](/positioning/persons/d/darwin/) himself denied any innate tendency to progressive development, and much of the later argument over [progress and direction](/positioning/subjects/e/evolution/progress-and-direction/) is an attempt to separate Darwin's theory from Spencer's direction again.
+Spencer treated evolution as inherently progressive and directional — heterogeneity as improvement, dissolution as a separate counter-process. Darwin himself denied any innate tendency to progressive development, and much of the later argument over [progress and direction](/positioning/subjects/e/evolution/progress-and-direction/) is an attempt to separate Darwin's theory from Spencer's direction again.
 
 ---
 

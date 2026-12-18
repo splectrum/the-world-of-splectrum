@@ -9,17 +9,11 @@ lastmod: 2026-05-26
 
 # John Maynard Smith (1920–2004)
 
-Maynard Smith was a theoretical evolutionary biologist who brought mathematical rigour to questions about animal behaviour, sexual reproduction, and the structure of evolutionary history. He trained first as an aeronautical engineer, then retrained as a geneticist under [J. B. S. Haldane](/positioning/persons/h/haldane/). Two of his most influential contributions — [evolutionary game theory](https://en.wikipedia.org/wiki/Evolutionary_game_theory) and the concept of the evolutionarily stable strategy (ESS), and the framework of major evolutionary transitions developed with [Eörs Szathmáry](https://en.wikipedia.org/wiki/Eörs_Szathmáry) — each opened a field that continues after him.
+John Maynard Smith, the evolutionary biologist of [evolutionary game theory](https://en.wikipedia.org/wiki/Evolutionary_game_theory) and the evolutionarily stable strategy, was born on 6 January 1920 in London. His father, Sidney Maynard Smith, a surgeon, died in 1928 when John was eight; the family moved to Exmoor, where he developed an early interest in natural history. He was educated at Eton College — unhappy with the lack of formal science education, but inspired by reading the work of old Etonian [J. B. S. Haldane](/positioning/persons/h/haldane/).
 
----
+He took a first degree in engineering at Trinity College, Cambridge. He worked on military aircraft design during the Second World War. After the war he took a second degree in genetics under Haldane at University College London, working on fruit fly (*Drosophila*) genetics. He joined the Communist Party as a young man and left after Hungary in 1956. He underwent a life shift from pacifism and from Christianity to atheism.
 
-## Life
-
-Born 6 January 1920 in London. His father, Sidney Maynard Smith, a surgeon, died in 1928 when John was eight; the family moved to Exmoor, where he developed an early interest in natural history. Educated at Eton College — unhappy with the lack of formal science education, but inspired by reading the work of old Etonian J. B. S. Haldane.
-
-First degree in engineering at Trinity College, Cambridge. He worked on military aircraft design during the Second World War. After the war he took a second degree in genetics under Haldane at University College London, working on fruit fly (*Drosophila*) genetics. He joined the Communist Party as a young man and left after Hungary in 1956. He underwent a life shift from pacifism and from Christianity to atheism.
-
-In the early 1960s he was a founding member of the University of Sussex and founding dean of the School of Biological Sciences — a post he held while the school was built from scratch. He remained at Sussex for the rest of his career. Elected FRS in 1977. Awarded the Darwin Medal (1986), the Balzan Prize for Genetics and Evolution (1991), the Crafoord Prize (1999, jointly with [Ernst Mayr](/positioning/persons/m/mayr/) and [George C. Williams](/positioning/persons/w/williams/)), and the Kyoto Prize (2001). He died at home on 19 April 2004, aged eighty-four.
+In the early 1960s he was a founding member of the University of Sussex and founding dean of the School of Biological Sciences — a post he held while the school was built from scratch. He remained at Sussex for the rest of his career. He was elected FRS in 1977. He was awarded the Darwin Medal (1986), the Balzan Prize for Genetics and Evolution (1991), the Crafoord Prize (1999, jointly with [Ernst Mayr](/positioning/persons/m/mayr/) and [George C. Williams](/positioning/persons/w/williams/)), and the Kyoto Prize (2001). He died at home on 19 April 2004, aged eighty-four.
 
 ## Evolutionary game theory and the ESS
 
@@ -37,7 +31,7 @@ The Hawk–Dove game — two strategies competing over a resource, one escalatin
 
 ## The major transitions in evolution
 
-Developed with Eörs Szathmáry; published as *The Major Transitions in Evolution* (Oxford, 1995) with a popular companion, *The Origins of Life* (1999). The framework identifies a series of events in which entities capable of independent replication came to replicate only as part of a larger whole, with associated changes in how information is stored and transmitted:
+Developed with [Eörs Szathmáry](https://en.wikipedia.org/wiki/Eörs_Szathmáry); published as *The Major Transitions in Evolution* (Oxford, 1995) with a popular companion, *The Origins of Life* (1999). The framework identifies a series of events in which entities capable of independent replication came to replicate only as part of a larger whole, with associated changes in how information is stored and transmitted:
 
 *"Entities that were capable of independent replication before the transition can replicate only as part of a larger whole after it."*
 

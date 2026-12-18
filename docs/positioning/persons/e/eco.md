@@ -9,13 +9,13 @@ description: "Umberto Eco, the semiotician who systematised the field and then s
 
 # Umberto Eco (1932–2016)
 
-Eco was the rare figure who gave semiotics both one of its most complete theoretical systems and its most influential check against its own excesses — and who then reached an audience far beyond the academy as a novelist. His career describes an arc from the celebration of interpretive openness to the insistence that interpretation has limits.
-
-[Umberto Eco](https://en.wikipedia.org/wiki/Umberto_Eco) (1932–2016), Italian semiotician, philosopher, and novelist, born in Alessandria. He took a doctorate on the aesthetics of [Thomas Aquinas](/positioning/persons/a/aquinas/) at Turin, worked in television and publishing, and became professor of semiotics at the University of Bologna, where he founded its programme in the discipline. *The Name of the Rose* (1980) made him internationally famous; he kept writing fiction and essays — and serious semiotic theory — until his death.
+[Umberto Eco](https://en.wikipedia.org/wiki/Umberto_Eco), the Italian semiotician, philosopher, and novelist, theorist of the open work and the limits of interpretation, was born in Alessandria in 1932. He took a doctorate on the aesthetics of [Thomas Aquinas](/positioning/persons/a/aquinas/) at Turin, worked in television and publishing, and became professor of semiotics at the University of Bologna, where he founded its programme in the discipline. *The Name of the Rose* (1980) made him internationally famous; he kept writing fiction and essays — and serious semiotic theory — until his death in 2016.
 
 ---
 
 ## Key concepts
+
+Eco was the rare figure who gave semiotics both one of its most complete theoretical systems and its most influential check against its own excesses — and who then reached an audience far beyond the academy as a novelist. His career describes an arc from the celebration of interpretive openness to the insistence that interpretation has limits.
 
 **A theory of codes.** *A Theory of Semiotics* (1975) set out semiotics as two linked theories: a theory of *codes*, which accounts for how signification is organised, and a theory of *sign production*, which accounts for how signs are made and used. It is among the field's most thorough systematisations, holding the Peircean and structuralist inheritances together within one framework.
 

@@ -9,31 +9,25 @@ description: "Isaiah Berlin, British philosopher and historian of ideas, argued 
 
 # Isaiah Berlin (1909–1997)
 
-Berlin argued that fundamental human values — liberty, equality, justice, mercy — are genuinely plural and irreducibly in conflict. They cannot be ranked on a single scale, harmonised into a system, or resolved by a formula. This is value [pluralism](/positioning/subjects/p/pluralism/): not the claim that values are subjective or culturally relative, but the claim that some goods are incommensurable — they cannot be measured in each other's terms, and no meta-ranking settles their conflicts. The consequence is that political life necessarily involves tragic choices between things that are genuinely good. Practical wisdom navigates these collisions; it does not dissolve them.
+Isaiah Berlin, the Oxford philosopher of value pluralism and historian of ideas, was born on 6 June 1909 in Riga, Russian Empire, to a Jewish family in the timber trade. The family moved to Petrograd in 1916. Berlin witnessed the Russian Revolution firsthand as a child — he later said that seeing a man dragged away by a mob during the February Revolution left him with a lifelong horror of political violence. The family returned to Riga in 1920 and emigrated to England in 1921.
 
----
-
-## Life
-
-Born 6 June 1909 in Riga, Russian Empire, to a Jewish family in the timber trade. The family moved to Petrograd in 1916. Berlin witnessed the Russian Revolution firsthand as a child — he later said that seeing a man dragged away by a mob during the February Revolution left him with a lifelong horror of political violence. The family returned to Riga in 1920 and emigrated to England in 1921.
-
-Educated at St Paul's School, London, then Corpus Christi College, Oxford — first in Greats (1931) and first in PPE (1932). Elected a Fellow of All Souls College in 1932, at twenty-three — the first unconverted Jew to hold the position. Taught philosophy at New College through the 1930s; his early work was in analytic philosophy and the philosophy of mind.
+He was educated at St Paul's School, London, then Corpus Christi College, Oxford — first in Greats (1931) and first in PPE (1932). He was elected a Fellow of All Souls College in 1932, at twenty-three — the first unconverted Jew to hold the position. He taught philosophy at New College through the 1930s; his early work was in analytic philosophy and the philosophy of mind.
 
 During the Second World War, Berlin worked at the British Information Services in New York (1941–42), then at the British Embassy in Washington (1942–45). His weekly dispatches on American political opinion were read at the highest levels in Whitehall and admired for their analytical sharpness. In 1945–46 he was posted to the British Embassy in Moscow and Leningrad, where he met [Anna Akhmatova](https://en.wikipedia.org/wiki/Anna_Akhmatova) and [Boris Pasternak](https://en.wikipedia.org/wiki/Boris_Pasternak). The encounter with Akhmatova — a single night of conversation — was the most consequential personal encounter of Berlin's life; he believed it contributed to Stalin's renewed persecution of her.
 
-After the war, Berlin turned from analytic philosophy to the history of ideas — the field in which he did his most lasting work. Chichele Professor of Social and Political Theory at Oxford (1957–67). Founded Wolfson College, Oxford (1966), and served as its first president until 1975. President of the British Academy (1974–78). Knighted 1957; Order of Merit 1971.
+After the war, Berlin turned from analytic philosophy to the history of ideas — the field in which he did his most lasting work. He was Chichele Professor of Social and Political Theory at Oxford (1957–67). He founded Wolfson College, Oxford (1966), and served as its first president until 1975. He was President of the British Academy (1974–78). He was knighted in 1957 and appointed to the Order of Merit in 1971.
 
-Berlin published relatively few books in his lifetime; much of his output took the form of essays and lectures, many of them collected and edited posthumously by [Henry Hardy](https://en.wikipedia.org/wiki/Henry_Hardy). Died 5 November 1997 in Oxford.
+Berlin published relatively few books in his lifetime; much of his output took the form of essays and lectures, many of them collected and edited posthumously by [Henry Hardy](https://en.wikipedia.org/wiki/Henry_Hardy). He died on 5 November 1997 in Oxford.
 
 ---
 
 ## Value pluralism and incommensurability
 
-Berlin's central philosophical claim, developed across essays from the 1950s onward: the great human values are many, they are genuine, and they conflict. Liberty and equality pull in opposite directions; justice and mercy cannot both be fully satisfied; spontaneity and order, individual freedom and social justice, knowledge and happiness — these are not temporary tensions that a better theory will resolve. They are permanent features of the moral landscape.
+Berlin's central philosophical claim, developed across essays from the 1950s onward: the great human values are many, they are genuine, and they conflict. Liberty and equality pull in opposite directions; justice and mercy cannot both be fully satisfied; spontaneity and order, individual freedom and social justice, knowledge and happiness — these are not temporary tensions that a better theory will resolve. They are permanent features of the moral landscape. The consequence is that political life necessarily involves tragic choices between things that are genuinely good.
 
 The claim is not relativism. Berlin insisted that values are objective — they can be understood, recognised, and communicated across cultures — but they are plural. A member of one culture can understand what another culture values, even when those values conflict with their own. What cannot be done is to rank all values on a single scale, to find a common currency into which liberty and equality can both be converted. That is incommensurability: not that we lack information, but that the values themselves resist reduction to a common measure.
 
-Berlin traced the philosophical roots of value pluralism to the reaction against the Enlightenment's confidence that all genuine questions have one true answer, that those answers are in principle compatible, and that a rational method exists for discovering them. If those three propositions hold, then a perfect society is in principle attainable. Berlin argued that they do not hold — and that the attempt to realise them in practice produces not utopia but coercion.
+Berlin traced the philosophical roots of value [pluralism](/positioning/subjects/p/pluralism/) to the reaction against the Enlightenment's confidence that all genuine questions have one true answer, that those answers are in principle compatible, and that a rational method exists for discovering them. If those three propositions hold, then a perfect society is in principle attainable. Berlin argued that they do not hold — and that the attempt to realise them in practice produces not utopia but coercion.
 
 The practical consequence of value pluralism is not paralysis but a particular form of political judgment. Berlin called it practical wisdom — the ability to navigate conflicts between genuine goods without the expectation that a correct formula exists. Trade-offs are real and permanent; the task is to manage them with judgment, not to transcend them with theory.
 

@@ -9,15 +9,9 @@ lastmod: 2026-05-26
 
 # John von Neumann (1903–1957)
 
-Von Neumann's range is difficult to overstate. He made foundational contributions to set theory, quantum mechanics, game theory, computer architecture, numerical analysis, and the theory of self-reproducing automata — any one of which would constitute a career. The thread, if there is one, is formalisation: taking a domain that operated on intuition or ad hoc methods and giving it a precise mathematical structure. He did this for quantum mechanics (Hilbert-space formulation), for economics (game theory), for computation (the stored-program architecture), and for the question of what it means for a machine to reproduce itself (cellular automata).
+John von Neumann, the mathematician of game theory and the von Neumann architecture, was born on 28 December 1903 in Budapest, Hungary, into a wealthy Jewish family. He showed extraordinary mathematical ability from childhood. He received his PhD in mathematics from the University of Budapest (1926), simultaneously earning a diploma in chemical engineering from ETH Zurich. He was on the faculty at the University of Berlin and the University of Hamburg before emigrating to the United States in 1930. He was one of the first six professors appointed to the Institute for Advanced Study in Princeton (1933), where he remained for the rest of his career.
 
----
-
-## Life
-
-Born 28 December 1903 in Budapest, Hungary, into a wealthy Jewish family. Showed extraordinary mathematical ability from childhood. PhD in mathematics from the University of Budapest (1926), simultaneously earning a diploma in chemical engineering from ETH Zurich. Faculty at the University of Berlin and the University of Hamburg before emigrating to the United States in 1930. One of the first six professors appointed to the Institute for Advanced Study in Princeton (1933), where he remained for the rest of his career.
-
-During World War II von Neumann contributed to the Manhattan Project, particularly on the implosion lens design for the plutonium bomb. He was a consultant to the Ballistic Research Laboratory and later to the RAND Corporation. Member of the Atomic Energy Commission from 1955. Died 8 February 1957 in Washington, D.C., of cancer likely related to radiation exposure.
+During World War II von Neumann contributed to the Manhattan Project, particularly on the implosion lens design for the plutonium bomb. He was a consultant to the Ballistic Research Laboratory and later to the RAND Corporation. He was a member of the Atomic Energy Commission from 1955. He died on 8 February 1957 in Washington, D.C., of cancer likely related to radiation exposure.
 
 ## Quantum mechanics
 

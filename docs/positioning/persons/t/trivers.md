@@ -9,21 +9,15 @@ lastmod: 2026-05-15
 
 # Robert Trivers (1943–2026)
 
-Trivers published five papers between 1971 and 1976 — reciprocal altruism, parental investment and sexual selection, facultative sex ratio, parent–offspring conflict, and the adaptive logic of self-deception — each addressing a long-standing puzzle in evolutionary biology with a compact theoretical insight that opened a major research field. Later work with Austin Burt extended the conflict-of-interest framework to the level of genes. He held posts at Harvard, UC Santa Cruz, and Rutgers, and was awarded the 2007 Crafoord Prize in Biosciences for "his fundamental analysis of social evolution, conflict and cooperation."
+Robert Trivers, the evolutionary biologist of reciprocal altruism and parental investment, was born on 19 February 1943 in Washington, DC. His father Howard Trivers was a US State Department diplomat who took part in the Potsdam Conference, the 1947 Moscow Conference, and the 1949 Paris Conference; his mother Mildred Raynolds Trivers was a poet. He went to schools in Washington, Copenhagen, and Berlin during his father's postings, then to Phillips Academy and Harvard.
 
----
+At Harvard he initially studied American history, then pivoted to biology. He took his PhD in biology (1968–72) under [Ernst Mayr](/positioning/persons/m/mayr/) and William Drury. He was diagnosed first with schizophrenia at twenty-one, later modified to bipolar disorder — a condition he discussed openly throughout his career.
 
-## Life
-
-Born 19 February 1943 in Washington, DC. His father Howard Trivers was a US State Department diplomat who took part in the Potsdam Conference, the 1947 Moscow Conference, and the 1949 Paris Conference; his mother Mildred Raynolds Trivers was a poet. Schools in Washington, Copenhagen, and Berlin during his father's postings; then Phillips Academy and Harvard.
-
-At Harvard he initially studied American history, then pivoted to biology. PhD in biology (1968–72) under [Ernst Mayr](/positioning/persons/m/mayr/) and William Drury. He was diagnosed first with schizophrenia at twenty-one, later modified to bipolar disorder — a condition he discussed openly throughout his career.
-
-Harvard faculty 1973–78, UC Santa Cruz 1978–94, Rutgers from 1994. He spent around thirteen years on and off in Jamaica from his graduate-school period onwards, beginning with an expedition studying green lizards (*Anolis*) with Ernest Williams. Two marriages to Jamaican women; five children.
+He was on the Harvard faculty 1973–78, at UC Santa Cruz 1978–94, and at Rutgers from 1994. He spent around thirteen years on and off in Jamaica from his graduate-school period onwards, beginning with an expedition studying green lizards (*Anolis*) with Ernest Williams. He had two marriages to Jamaican women and five children.
 
 In 1978 [Huey P. Newton](https://en.wikipedia.org/wiki/Huey_P._Newton), while in prison, applied to do a reading course with Trivers as part of a graduate degree in the History of Consciousness programme at Santa Cruz. Trivers joined the Black Panther Party in 1979. He and Newton co-authored an analysis of the role of self-deception by the flight crew in the crash of Air Florida Flight 90. Newton became godfather to one of Trivers' daughters. Trivers departed the Panthers in 1982.
 
-TIME magazine listed him among the hundred greatest scientists and thinkers of the twentieth century in 1999. He died in Mount Vernon, New York, on 12 March 2026, aged eighty-three.
+TIME magazine listed him among the hundred greatest scientists and thinkers of the twentieth century in 1999. He was awarded the 2007 Crafoord Prize in Biosciences for "his fundamental analysis of social evolution, conflict and cooperation." He died in Mount Vernon, New York, on 12 March 2026, aged eighty-three.
 
 ## Reciprocal altruism (1971)
 

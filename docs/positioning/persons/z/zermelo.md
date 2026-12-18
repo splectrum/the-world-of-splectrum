@@ -9,21 +9,15 @@ description: "Ernst Zermelo, German mathematician, raised the recurrence objecti
 
 # Ernst Zermelo (1871–1953)
 
-Zermelo is known to physicists for the recurrence objection to [Boltzmann](/positioning/persons/b/boltzmann/)'s statistical mechanics and to mathematicians for the axiom of choice and the first axiomatisation of set theory. The two contributions are unrelated in subject but share a common intellectual character: both involve pushing a formal argument to its logical limit and insisting on the consequences. The recurrence objection (1896) pointed out that [Poincaré](https://en.wikipedia.org/wiki/Henri_Poincaré)'s recurrence theorem — which guarantees that a mechanical system in a finite phase space will eventually return arbitrarily close to any initial state — is incompatible with a permanent increase in entropy. The axiom of choice (1904) asserted the existence of a mathematical object whose construction no one could exhibit, provoking a foundational crisis in mathematics that shaped the discipline for decades.
+Ernst Zermelo, the mathematician of the axiom of choice and the recurrence objection, was born on 27 July 1871 in Berlin, Prussia. He was educated at the universities of Berlin, Halle, and Freiburg, and took his PhD in mathematics at the University of Berlin (1894), under [Hermann Schwarz](https://en.wikipedia.org/wiki/Hermann_Schwarz). His early work was in the calculus of variations and mathematical physics, including hydrodynamics.
 
----
-
-## Life
-
-Born 27 July 1871 in Berlin, Prussia. Educated at the universities of Berlin, Halle, and Freiburg. PhD in mathematics at the University of Berlin (1894), under [Hermann Schwarz](https://en.wikipedia.org/wiki/Hermann_Schwarz). Early work was in the calculus of variations and mathematical physics, including hydrodynamics.
-
-Privatdozent at the University of Göttingen (1897–1910), where he came under the influence of [David Hilbert](https://en.wikipedia.org/wiki/David_Hilbert). It was at Göttingen that Zermelo produced his most important mathematical work: the well-ordering theorem (1904), the axiom of choice, and the first axiomatic set theory (1908). Professor of mathematics at the University of Zurich (1910–16); resigned due to health problems (tuberculosis). Honorary professor at the University of Freiburg (1926). Resigned in 1935 after refusing to give the Nazi salute at the opening of lectures — an act of defiance that cost him his position at a time when most of the German academic establishment complied. He lived in relative isolation thereafter, financially strained and mathematically unproductive; his late writings on set theory and the foundations of mathematics circulated little. Reinstated at Freiburg after the war (1946). Died 21 May 1953 in Freiburg im Breisgau.
+He was Privatdozent at the University of Göttingen (1897–1910), where he came under the influence of [David Hilbert](https://en.wikipedia.org/wiki/David_Hilbert). It was at Göttingen that Zermelo produced his most important mathematical work: the well-ordering theorem (1904), the axiom of choice, and the first axiomatic set theory (1908). He was professor of mathematics at the University of Zurich (1910–16) and resigned due to health problems (tuberculosis). He was honorary professor at the University of Freiburg (1926). He resigned in 1935 after refusing to give the Nazi salute at the opening of lectures — an act of defiance that cost him his position at a time when most of the German academic establishment complied. He lived in relative isolation thereafter, financially strained and mathematically unproductive; his late writings on set theory and the foundations of mathematics circulated little. He was reinstated at Freiburg after the war (1946). He died on 21 May 1953 in Freiburg im Breisgau.
 
 ---
 
 ## The recurrence objection
 
-Zermelo's objection (1896) to Boltzmann's H-theorem:
+Zermelo's objection (1896) to [Boltzmann](/positioning/persons/b/boltzmann/)'s H-theorem:
 
 [Poincaré](https://en.wikipedia.org/wiki/Henri_Poincaré)'s recurrence theorem (1890) proves that a mechanical system confined to a finite region of phase space — the space of all possible positions and momenta of its particles — will, given enough time, return arbitrarily close to any previous state. This includes its initial state. If a gas starts in a low-entropy configuration, evolves to equilibrium (high entropy), and then — by the recurrence theorem — eventually returns to a state arbitrarily close to its initial low-entropy configuration, then entropy cannot increase monotonically. The H-theorem, which appears to prove that entropy increases and stays high, is contradicted by the recurrence theorem, which guarantees that entropy will eventually decrease.
 

@@ -9,15 +9,9 @@ description: "Sewall Wright, American geneticist: adaptive landscapes, genetic d
 
 # Sewall Wright (1889–1988)
 
-Wright was a geneticist and evolutionary theorist whose work, alongside [Fisher's](/positioning/persons/f/fisher/) and [Haldane's](/positioning/persons/h/haldane/), founded mathematical population genetics. Where Fisher emphasised large panmictic populations and the directional power of natural selection, Wright emphasised population structure — small, partially isolated populations in which genetic drift, epistasis, and migration interact with selection to produce evolutionary change. His adaptive landscape metaphor became one of the most influential conceptual tools in evolutionary biology. His shifting balance theory — proposing that evolution proceeds most effectively when drift moves small populations between adaptive peaks and migration spreads successful combinations — structured population-genetic debate through the twentieth century and remains contested.
+Sewall Wright, the geneticist who founded mathematical population genetics with [Fisher](/positioning/persons/f/fisher/) and [Haldane](/positioning/persons/h/haldane/), was born on 21 December 1889 in Melrose, Massachusetts. He grew up in a family of scholars — his father taught economics, his brother Quincy Wright became a prominent political scientist. He took a BS from Lombard College, Illinois (1911), and an ScD from Harvard (1915), working on coat colour genetics in guinea pigs under William Ernest Castle. He joined the US Department of Agriculture as senior animal husbandman (1915–25), where his work on inbreeding and crossbreeding in guinea pig populations — enormous datasets spanning tens of thousands of animals — gave him the empirical base for his theoretical work on population structure.
 
----
-
-## Life
-
-Born 21 December 1889 in Melrose, Massachusetts. Grew up in a family of scholars — his father taught economics, his brother Quincy Wright became a prominent political scientist. BS from Lombard College, Illinois (1911). ScD from Harvard (1915), working on coat colour genetics in guinea pigs under William Ernest Castle. Joined the US Department of Agriculture as senior animal husbandman (1915–25), where his work on inbreeding and crossbreeding in guinea pig populations — enormous datasets spanning tens of thousands of animals — gave him the empirical base for his theoretical work on population structure.
-
-Professor of zoology at the University of Chicago (1926–54). Leon J. Cole Professor of Genetics at the University of Wisconsin-Madison (1955–60); emeritus thereafter but continued publishing for nearly three more decades. Elected to the National Academy of Sciences (1934). National Medal of Science (1966). Balzan Prize (1984). Died 3 March 1988, aged ninety-eight.
+He was professor of zoology at the University of Chicago (1926–54) and Leon J. Cole Professor of Genetics at the University of Wisconsin-Madison (1955–60); he was emeritus thereafter but continued publishing for nearly three more decades. He was elected to the National Academy of Sciences (1934) and received the National Medal of Science (1966) and the Balzan Prize (1984). He died on 3 March 1988, aged ninety-eight.
 
 ---
 
@@ -35,7 +29,7 @@ Despite the ambiguities, the adaptive landscape gave evolutionary biology a way 
 
 Wright demonstrated that in small populations, random fluctuations in gene frequency — genetic drift — can be a significant evolutionary force alongside natural selection. Drift can fix alleles that are selectively neutral or even mildly deleterious, and can move populations away from local adaptive peaks, potentially allowing them to reach the basins of attraction of higher peaks.
 
-The emphasis on drift put Wright in productive tension with Fisher, who regarded drift as a minor perturbation in the large populations he modelled. The Fisher-Wright disagreement was partly about population size (how small are natural populations, really?) and partly about the relative importance of selection vs drift in driving evolutionary change. The disagreement structured population genetics for decades and was never fully resolved between the two; [Kimura's](/positioning/persons/k/kimura/) neutral theory (1968) later extended the argument for drift's importance to the molecular level.
+Where Fisher emphasised large panmictic populations and the directional power of natural selection, Wright emphasised population structure — small, partially isolated populations in which genetic drift, epistasis, and migration interact with selection to produce evolutionary change. The emphasis on drift put Wright in productive tension with Fisher, who regarded drift as a minor perturbation in the large populations he modelled. The Fisher-Wright disagreement was partly about population size (how small are natural populations, really?) and partly about the relative importance of selection vs drift in driving evolutionary change. The disagreement structured population genetics for decades and was never fully resolved between the two; [Kimura's](/positioning/persons/k/kimura/) neutral theory (1968) later extended the argument for drift's importance to the molecular level.
 
 ---
 

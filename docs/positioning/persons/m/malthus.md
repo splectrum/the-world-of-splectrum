@@ -9,19 +9,13 @@ lastmod: 2026-05-15
 
 # Thomas Malthus (1766–1834)
 
-Thomas Robert Malthus was an Anglican clergyman, political economist, and the first professor of political economy in Britain. He is known above all for *An Essay on the Principle of Population*, published anonymously in 1798 and substantially rewritten in 1803 — two different books that popular reception has collapsed into one. The 1798 Essay was deductive, polemical, and theologically framed; the 1803 Essay was empirical, four times the length, and introduced moral restraint as a way out of the deterministic conclusion. Beyond the Essay, Malthus worked for three decades on rent, effective demand, and the Corn Laws — the political economy that makes him a figure rather than a tract.
+Thomas Robert Malthus, the Anglican clergyman and political economist of *An Essay on the Principle of Population*, was born on 13 February 1766 in Wotton, Surrey, into a well-off gentry family. His father Daniel was a friend of [David Hume](/positioning/persons/h/hume/) and Jean-Jacques Rousseau. He was educated at home and at Jesus College, Cambridge, where he graduated in 1788 with first-class honours in mathematics and was elected Fellow in 1793. He was ordained as an Anglican minister in 1797 and was curate of Albury, Surrey, from 1798. He married Harriet Eckersall in 1804.
 
----
-
-## Life
-
-Born 13 February 1766 in Wotton, Surrey, into a well-off gentry family. His father Daniel was a friend of [David Hume](/positioning/persons/h/hume/) and Jean-Jacques Rousseau. Educated at home and at Jesus College, Cambridge, where he graduated in 1788 with first-class honours in mathematics and was elected Fellow in 1793. Ordained as an Anglican minister in 1797; curate of Albury, Surrey, from 1798. Married Harriet Eckersall in 1804.
-
-In 1805 he was appointed professor of history and political economy at the East India Company College at Haileybury — the first such professorship in Britain — and held the post until his death. Fellow of the Royal Society (1819); member of the Political Economy Club (1821); elected to the French Académie des Sciences Morales et Politiques (1833); co-founder of the Statistical Society of London (1834). He died at Bath on 23 December 1834.
+In 1805 he was appointed professor of history and political economy at the East India Company College at Haileybury — the first such professorship in Britain — and held the post until his death. He was a Fellow of the Royal Society (1819) and a member of the Political Economy Club (1821); he was elected to the French Académie des Sciences Morales et Politiques (1833) and was a co-founder of the Statistical Society of London (1834). He died at Bath on 23 December 1834.
 
 ## The Essay — 1798
 
-The first edition was written in close disagreement with his father over the perfectibility-of-society thesis advanced by [William Godwin](https://en.wikipedia.org/wiki/William_Godwin) and the Marquis de Condorcet. It opened from two postulata:
+The first edition, published anonymously in 1798, was written in close disagreement with his father over the perfectibility-of-society thesis advanced by [William Godwin](https://en.wikipedia.org/wiki/William_Godwin) and the Marquis de Condorcet. It opened from two postulata:
 
 *"I think I may fairly make two postulata. First, That food is necessary to the existence of man. Secondly, That the passion between the sexes is necessary and will remain nearly in its present state."*
 
@@ -35,11 +29,11 @@ The 1798 Essay was also a theodicy. Its final two chapters — removed from all 
 
 The second edition was roughly four times the length, drew on Malthus's travels in Scandinavia, Germany, and Russia, and was substantially empirical where the first had been deductive. Its most significant addition was "moral restraint" — the postponement of marriage with sexual continence in the interval — as a third class of check distinct from misery and vice. As Malthus defined it in his 1824 *Encyclopædia Britannica* article: *"Moral restraint, in application to the present subject, may be defined to be, abstinence from marriage, either for a time or permanently, from prudential considerations, with a strictly moral conduct towards the sex in the interval."*
 
-This addition softened the deterministic conclusion of the first edition. The Essay went through six editions in Malthus's lifetime (1798, 1803, 1806, 1807, 1817, 1826); the 1803 text is the mature statement, and later editions were minor revisions of it.
+This addition softened the deterministic conclusion of the first edition. The Essay went through six editions in Malthus's lifetime (1798, 1803, 1806, 1807, 1817, 1826); the 1803 text is the mature statement, and later editions were minor revisions of it. The 1798 and 1803 Essays are two different books that popular reception has collapsed into one.
 
 ## The wider political economy
 
-Malthus wrote substantively on the theory of rent — *An Inquiry into the Nature and Progress of Rent* (1815) anticipated elements of what [David Ricardo](https://en.wikipedia.org/wiki/David_Ricardo) would later systematise. He defended the Corn Laws on grounds of national food security, almost alone among major economists. And he argued for the possibility of general gluts and underconsumption — a position that put him at odds with [Say's Law](https://en.wikipedia.org/wiki/Say%27s_law) and that [John Maynard Keynes](https://en.wikipedia.org/wiki/John_Maynard_Keynes), a century later, picked up sympathetically.
+Beyond the Essay, Malthus worked for three decades on rent, effective demand, and the Corn Laws. He wrote substantively on the theory of rent — *An Inquiry into the Nature and Progress of Rent* (1815) anticipated elements of what [David Ricardo](https://en.wikipedia.org/wiki/David_Ricardo) would later systematise. He defended the Corn Laws on grounds of national food security, almost alone among major economists. And he argued for the possibility of general gluts and underconsumption — a position that put him at odds with [Say's Law](https://en.wikipedia.org/wiki/Say%27s_law) and that [John Maynard Keynes](https://en.wikipedia.org/wiki/John_Maynard_Keynes), a century later, picked up sympathetically.
 
 His *Principles of Political Economy* (1820) was conceived in part as a response to Ricardo's 1817 *Principles*. The Malthus–Ricardo correspondence — they were close friends and theoretical opponents — is a significant episode in classical economics. Ricardo's abstract, deductive method and Malthus's empirical, historically grounded approach defined a methodological tension in the discipline that outlasted both of them.
 

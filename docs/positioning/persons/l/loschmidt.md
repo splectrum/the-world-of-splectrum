@@ -9,19 +9,13 @@ description: "Josef Loschmidt, Austrian physicist and chemist, raised the revers
 
 # Josef Loschmidt (1821–1895)
 
-Loschmidt posed the sharpest early objection to [Boltzmann](/positioning/persons/b/boltzmann/)'s statistical mechanics — now standardly called the Loschmidt paradox or the reversibility paradox. If the microscopic laws of motion are time-symmetric — for every trajectory from low entropy to high entropy, there exists an equally valid time-reversed trajectory from high to low — then no time-asymmetric conclusion (entropy always increases) can follow from time-symmetric premises. The objection, raised in 1876, forced Boltzmann to clarify that his H-theorem established the overwhelming *probability* of entropy increase, not its logical necessity — a clarification that sharpened the statistical interpretation of the second law and revealed that the arrow of time is not a consequence of the laws of mechanics alone but of initial conditions. Loschmidt also made the first reliable estimate of molecular size and the number of molecules in a given volume of gas — "Loschmidt's number" — a foundational contribution to the atomic hypothesis.
-
----
-
-## Life
-
-Born 15 March 1821 in Putschirn (Počerny), Bohemia (now Czech Republic), into a poor farming family. Studied at the Charles University in Prague and the Vienna Polytechnic Institute, but his early career was marked by financial difficulty and failed business ventures — including a potassium nitrate factory that collapsed during the 1848 revolution. He worked as a schoolteacher in Vienna for over a decade before entering academic science late.
+Josef Loschmidt, the physicist and chemist of Loschmidt's number and the reversibility objection, was born on 15 March 1821 in Putschirn (Počerny), Bohemia (now Czech Republic), into a poor farming family. He studied at the Charles University in Prague and the Vienna Polytechnic Institute, but his early career was marked by financial difficulty and failed business ventures — including a potassium nitrate factory that collapsed during the 1848 revolution. He worked as a schoolteacher in Vienna for over a decade before entering academic science late.
 
 Loschmidt's structural chemistry work — he proposed molecular structures for organic compounds as early as 1861, independently of [August Kekulé](https://en.wikipedia.org/wiki/August_Kekulé) — has been largely eclipsed in the historical record by Kekulé's priority claims. Part of the explanation is practical: *Chemische Studien I* was published by Loschmidt's employer Carl Gerold in a small print run of around 250 copies and did not circulate widely, while Kekulé's later publications reached a broad audience through established journals.
 
-Appointed Privatdozent at the University of Vienna (1866), then extraordinary professor (1868), then full professor of physical chemistry (1875). The academic career began when Loschmidt was in his mid-forties — late by any standard. His most productive period was the 1860s and 1870s.
+He was appointed Privatdozent at the University of Vienna (1866), then extraordinary professor (1868), then full professor of physical chemistry (1875). The academic career began when Loschmidt was in his mid-forties — late by any standard. His most productive period was the 1860s and 1870s.
 
-Loschmidt and Boltzmann were colleagues and friends at the University of Vienna. The reversibility objection was raised in a spirit of scientific engagement, not hostility — Loschmidt admired Boltzmann's work and sought to clarify its foundations, not to destroy it. Boltzmann took the objection seriously and responded substantively. Died 8 July 1895 in Vienna, the year before Boltzmann's other great critic, [Ernst Zermelo](/positioning/persons/z/zermelo/), raised the recurrence objection.
+Loschmidt and [Boltzmann](/positioning/persons/b/boltzmann/) were colleagues and friends at the University of Vienna. The reversibility objection was raised in a spirit of scientific engagement, not hostility — Loschmidt admired Boltzmann's work and sought to clarify its foundations, not to destroy it. Boltzmann took the objection seriously and responded substantively. Loschmidt died on 8 July 1895 in Vienna, the year before Boltzmann's other great critic, [Ernst Zermelo](/positioning/persons/z/zermelo/), raised the recurrence objection.
 
 ---
 
@@ -35,7 +29,7 @@ The estimate was significant because it provided concrete physical evidence for 
 
 ## The reversibility objection
 
-Loschmidt's objection (1876) to Boltzmann's H-theorem runs as follows:
+Loschmidt's objection (1876) to Boltzmann's H-theorem — now standardly called the Loschmidt paradox or the reversibility paradox — runs as follows:
 
 The H-theorem purports to show that entropy increases irreversibly — that a gas in a non-equilibrium state will approach equilibrium and remain there. But the underlying mechanics (Newtonian or Hamiltonian) is time-reversible: if every particle's velocity is reversed at a given instant, the system retraces its trajectory exactly, moving from higher entropy back to lower entropy. For every entropy-increasing trajectory, there exists a time-reversed entropy-decreasing trajectory that is equally consistent with the laws of mechanics. How can a time-asymmetric conclusion (the second law) follow from time-symmetric premises (the laws of motion)?
 

@@ -9,13 +9,13 @@ description: "Gadamer's philosophical hermeneutics: understanding starts from pr
 
 # Hans-Georg Gadamer (1900–2002)
 
-Gadamer asked what happens when we understand something, and held that method alone does not secure it. Against the Enlightenment's suspicion of prejudice he argued that what tradition hands down to us is not simply an obstacle to knowledge but its precondition. Understanding has the form of a conversation, between an interpreter and a text or between persons, and its medium is language. *Truth and Method* (1960) made philosophical [hermeneutics](/positioning/subjects/h/hermeneutics/) an account of what understanding is, not a set of rules for interpreting.
-
-[Hans-Georg Gadamer](https://plato.stanford.edu/entries/gadamer/) (1900–2002). Born in Marburg, he took his doctorate there in 1922 with a dissertation on Plato and became a student of [Heidegger](/positioning/persons/h/heidegger/), the strongest influence on his thought. He was professor at Leipzig from 1939 and at Heidelberg from 1949 until he retired in 1968. Under National Socialism he never joined the party, but he belonged to its teachers' union and in 1933 signed a declaration in support of Hitler; whether he only accommodated himself or supported the regime is disputed.
+[Hans-Georg Gadamer](https://plato.stanford.edu/entries/gadamer/), the philosopher of *Truth and Method* (1960) and philosophical [hermeneutics](/positioning/subjects/h/hermeneutics/), was born in Marburg in 1900. He took his doctorate there in 1922 with a dissertation on Plato and became a student of [Heidegger](/positioning/persons/h/heidegger/), the strongest influence on his thought. He was professor at Leipzig from 1939 and at Heidelberg from 1949 until he retired in 1968. Under National Socialism he never joined the party, but he belonged to its teachers' union and in 1933 signed a declaration in support of Hitler; whether he only accommodated himself or supported the regime is disputed. He died in 2002.
 
 ---
 
 ## Key concepts
+
+Gadamer asked what happens when we understand something, and held that method alone does not secure it. *Truth and Method* (1960) made philosophical hermeneutics an account of what understanding is, not a set of rules for interpreting.
 
 **Prejudice (*Vorurteil*).** Literally a pre-judgement. The Enlightenment gave the word its negative sense, in a "prejudice against prejudice itself" (*Truth and Method*, tr. Weinsheimer and Marshall, Continuum 2004, p. 273). For Gadamer "all understanding inevitably involves some prejudice" (p. 272): it is the condition of understanding, not its corruption. Critical reason still has to overcome the illegitimate ones, but they cannot be sorted out in advance; they show when a text or another person puts ours at risk.
 

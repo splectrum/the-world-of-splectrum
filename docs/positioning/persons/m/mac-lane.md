@@ -9,23 +9,17 @@ description: "Saunders Mac Lane, American mathematician, created category theory
 
 # Saunders Mac Lane (1909–2005)
 
-Mac Lane, with [Samuel Eilenberg](/positioning/persons/e/eilenberg/), created category theory — and then spent the next five decades developing it, advocating for it, and writing the textbook (*Categories for the Working Mathematician*, 1971) that made it accessible to the mathematical community. Where Eilenberg moved on to other projects after the founding papers, Mac Lane remained category theory's most visible champion and philosopher. His career is inseparable from the discipline he co-founded: he shaped its concepts, defended its utility against skeptics, and articulated its philosophical implications — particularly the structuralist thesis that mathematics studies patterns of relationship, not objects with intrinsic properties.
+Saunders Mac Lane, the mathematician who created category theory with [Samuel Eilenberg](/positioning/persons/e/eilenberg/), was born on 4 August 1909 in Norwich, Connecticut. His father was a minister. He was an undergraduate at Yale (BA, 1930), then went to the University of Chicago (MA, 1931). He took his PhD at the University of Göttingen (1934), under [Paul Bernays](https://en.wikipedia.org/wiki/Paul_Bernays) and [Hermann Weyl](https://en.wikipedia.org/wiki/Hermann_Weyl) — the last cohort of American mathematicians to study at Göttingen before the Nazi destruction of German mathematics. The Göttingen training shaped Mac Lane's mathematical taste: algebraic, structural, with a commitment to clarity and generality.
 
----
+He taught at Harvard (1934–38), then Cornell (1938–47), then the University of Chicago (1947–), where he spent the rest of his career. The Chicago mathematics department under [Marshall Stone](https://en.wikipedia.org/wiki/Marshall_Harvey_Stone) and later Mac Lane himself became one of the strongest in the world. Mac Lane served as department chair and shaped the department's hiring and curriculum.
 
-## Life
-
-Born 4 August 1909 in Norwich, Connecticut. His father was a minister. Undergraduate at Yale (BA, 1930), then the University of Chicago (MA, 1931). PhD at the University of Göttingen (1934), under [Paul Bernays](https://en.wikipedia.org/wiki/Paul_Bernays) and [Hermann Weyl](https://en.wikipedia.org/wiki/Hermann_Weyl) — the last cohort of American mathematicians to study at Göttingen before the Nazi destruction of German mathematics. The Göttingen training shaped Mac Lane's mathematical taste: algebraic, structural, with a commitment to clarity and generality.
-
-Taught at Harvard (1934–38), then Cornell (1938–47), then the University of Chicago (1947–), where he spent the rest of his career. The Chicago mathematics department under [Marshall Stone](https://en.wikipedia.org/wiki/Marshall_Harvey_Stone) and later Mac Lane himself became one of the strongest in the world. Mac Lane served as department chair and shaped the department's hiring and curriculum.
-
-President of the American Mathematical Society (1973–74). Vice president of the National Academy of Sciences (1973–81). National Medal of Science (1989). Mac Lane was active in scientific policy and in mathematics education. Died 14 April 2005 in San Francisco.
+He was President of the American Mathematical Society (1973–74) and vice president of the National Academy of Sciences (1973–81), and received the National Medal of Science (1989). Mac Lane was active in scientific policy and in mathematics education. He died on 14 April 2005 in San Francisco.
 
 ---
 
 ## Category theory
 
-The collaboration with Eilenberg began in the early 1940s and produced the founding papers (1942–45). Mac Lane's account of the origin: they needed to make precise the concept of "naturality" — the distinction between canonical constructions (which arise from the mathematical structure) and constructions that depend on arbitrary choices. Natural transformations were the answer; categories and functors were the machinery needed to state the answer precisely.
+The collaboration with Eilenberg began in the early 1940s and produced the founding papers (1942–45). Mac Lane's account of the origin: they needed to make precise the concept of "naturality" — the distinction between canonical constructions (which arise from the mathematical structure) and constructions that depend on arbitrary choices. Natural transformations were the answer; categories and functors were the machinery needed to state the answer precisely. Where Eilenberg moved on to other projects after the founding papers, Mac Lane remained category theory's most visible champion and philosopher. He shaped its concepts, defended its utility against skeptics, and articulated its philosophical implications.
 
 Mac Lane's subsequent contributions developed the framework:
 

@@ -9,17 +9,11 @@ description: "American evolutionary geneticist: the three conditions of natural 
 
 # Richard Lewontin (1929–2021)
 
-Lewontin was an evolutionary biologist, population geneticist, and public intellectual whose work moved between mathematical genetics, the critique of adaptationism, and the politics of science. His formalisation of the conditions for natural selection (1970) gave evolutionary biology one of its clearest theoretical statements. His critique of the adaptationist programme — with [Gould](/positioning/persons/g/gould/), in the "Spandrels" paper (1979) — challenged the gene-centric mainstream and shaped a generation of argument about what natural selection can and cannot explain. His broader programme, developed with Richard Levins, insisted that organisms and environments are mutually constitutive, not independent — a position that anticipated niche construction theory by nearly two decades.
+Richard Lewontin, the evolutionary biologist and population geneticist of the Spandrels critique, was born on 29 March 1929 in New York City. He took a BA from Harvard (1951), an MSc in mathematical statistics from Columbia (1952), and a PhD in zoology from Columbia (1954) under [Theodosius Dobzhansky](/positioning/persons/d/dobzhansky/), working on *Drosophila* population genetics. He was on the faculty at North Carolina State University, then the University of Rochester, then the University of Chicago (1965–73), then Harvard (Alexander Agassiz Professor of Zoology, 1973–98; emeritus thereafter). He also held an appointment at the Museum of Comparative Zoology.
 
----
+He was politically active throughout his career — a Marxist who understood the politics of science as inseparable from its content. He was a member of Science for the People, and co-author with Richard Levins of *The Dialectical Biologist* (1985), which made the political and philosophical commitments explicit.
 
-## Life
-
-Born 29 March 1929 in New York City. BA from Harvard (1951). MSc in mathematical statistics from Columbia (1952). PhD in zoology from Columbia (1954) under [Theodosius Dobzhansky](/positioning/persons/d/dobzhansky/), working on *Drosophila* population genetics. Faculty at North Carolina State University, then the University of Rochester, then the University of Chicago (1965–73), then Harvard (Alexander Agassiz Professor of Zoology, 1973–98; emeritus thereafter). Also held an appointment at the Museum of Comparative Zoology.
-
-Politically active throughout his career — a Marxist who understood the politics of science as inseparable from its content. Member of Science for the People. Co-author with Levins of *The Dialectical Biologist* (1985), which made the political and philosophical commitments explicit.
-
-Died 4 July 2021, aged ninety-two.
+He died on 4 July 2021, aged ninety-two.
 
 ---
 
@@ -33,7 +27,7 @@ The formulation is substrate-neutral in principle — it says nothing about gene
 
 ## The Spandrels critique
 
-Gould and Lewontin, "The spandrels of San Marco and the Panglossian paradigm: A critique of the adaptationist programme" (*Proceedings of the Royal Society of London B*, 1979). The most influential critique of adaptationism in twentieth-century evolutionary biology.
+[Gould](/positioning/persons/g/gould/) and Lewontin, "The spandrels of San Marco and the Panglossian paradigm: A critique of the adaptationist programme" (*Proceedings of the Royal Society of London B*, 1979). The most influential critique of adaptationism in twentieth-century evolutionary biology.
 
 The argument: evolutionary biologists systematically overestimate the power of natural selection by assuming that every trait is an adaptation — shaped by selection for its current function. The adaptationist programme treats the organism as a collection of independently optimised traits, each with its own selective story, and neglects structural, developmental, and historical constraints on form. Many features of organisms are not adaptations at all but by-products of other features (spandrels), consequences of developmental architecture, or products of historical contingency.
 
@@ -45,7 +39,7 @@ The Spandrels paper remains contested. Defenders of the adaptationist programme 
 
 ## The organism-environment dialectic
 
-Lewontin's broader theoretical programme, developed with Richard Levins across several decades and articulated most fully in *The Dialectical Biologist* (1985) and *Biology Under the Influence* (2007).
+Lewontin's broader theoretical programme, developed with Levins across several decades and articulated most fully in *The Dialectical Biologist* (1985) and *Biology Under the Influence* (2007).
 
 The central claim: organisms do not passively adapt to pre-existing environments. Organisms construct their environments — they select habitats, modify physical conditions, transform the chemical environment, and alter the selective pressures that act on themselves and on other species. The organism and its environment are mutually constitutive; neither exists independently of the other.
 

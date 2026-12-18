@@ -9,27 +9,21 @@ description: "William Graham Sumner, American sociologist, argued for laissez-fa
 
 # William Graham Sumner (1840–1910)
 
-Sumner was the most prominent American exponent of what [Hofstadter](/positioning/persons/h/hofstadter/) later called "Social Darwinism" — the application of evolutionary language to social and economic inequality. His central claim: social inequality reflects natural differences in ability, and government intervention to redistribute wealth or protect the weak impedes the natural sorting of the capable from the incapable. "The drunkard in the gutter is just where he ought to be, according to the fitness and tendency of things." The position drew explicitly on [Spencer](/positioning/persons/s/spencer/)'s evolutionary philosophy and cast the competitive market as a natural-selection mechanism operating on individuals and institutions. Sumner was also a serious sociologist — his later work, particularly *Folkways* (1906), developed a theory of social norms and customs that has proved more durable than his political economy. The two sides of his career illustrate a pattern: the political advocacy has shaped his historical reputation, while the sociological work has influenced subsequent scholarship.
-
----
-
-## Life
-
-Born 30 October 1840 in Paterson, New Jersey. His father was an English immigrant mechanic. Educated at Yale (BA, 1863), then studied theology at Geneva, Göttingen, and Oxford. Ordained as an Episcopal minister (1869). Appointed professor of political and social science at Yale (1872), where he spent the rest of his career — forty years in a single department. The shift from ministry to social science was influenced by Spencer's *The Study of Sociology* (1873), which Sumner adopted as a textbook and which reshaped his intellectual commitments.
+William Graham Sumner, the American sociologist of *Folkways* (1906), was born on 30 October 1840 in Paterson, New Jersey. His father was an English immigrant mechanic. He was educated at Yale (BA, 1863), then studied theology at Geneva, Göttingen, and Oxford. He was ordained as an Episcopal minister (1869). He was appointed professor of political and social science at Yale (1872), where he spent the rest of his career — forty years in a single department. The shift from ministry to social science was influenced by [Spencer](/positioning/persons/s/spencer/)'s *The Study of Sociology* (1873), which Sumner adopted as a textbook and which reshaped his intellectual commitments.
 
 Sumner was a popular and influential teacher — his lectures on political economy attracted hundreds of students. He was also a public controversialist: his essays on economics, tariffs, and social policy were widely read, and his defence of laissez-faire brought him into conflict with advocates of progressive reform. Yale's administration attempted to censor his use of Spencer in the classroom; Sumner resisted and won, establishing academic freedom as a principle (a fight that ironically benefited the very reformers he opposed).
 
-Died 12 April 1910 in Englewood, New Jersey.
+He died on 12 April 1910 in Englewood, New Jersey.
 
 ---
 
 ## The laissez-faire argument
 
-*What Social Classes Owe to Each Other* (1883) is Sumner's most concentrated political statement. The argument: the "Forgotten Man" — the industrious, self-reliant middle-class citizen — is burdened by schemes to help the poor, which are paid for by his taxes and reduce his ability to provide for his own family. Government redistribution transfers resources from the competent to the incompetent, slowing the natural process by which society improves through the differential success of the capable.
+*What Social Classes Owe to Each Other* (1883) is Sumner's most concentrated political statement. The argument: the "Forgotten Man" — the industrious, self-reliant middle-class citizen — is burdened by schemes to help the poor, which are paid for by his taxes and reduce his ability to provide for his own family. Government redistribution transfers resources from the competent to the incompetent, slowing the natural process by which society improves through the differential success of the capable. "The drunkard in the gutter is just where he ought to be, according to the fitness and tendency of things."
 
 The evolutionary framing is explicit. Sumner drew on Spencer's "survival of the fittest" and presented economic competition as a natural-selection mechanism: firms that serve consumers well survive; firms that do not fail. Individuals who work hard and save prosper; those who do not fall behind. Interference with this process — through tariffs, subsidies, welfare, or regulation — protects the unfit at the expense of the fit and weakens the social organism.
 
-The position was common in Gilded Age America but Sumner stated it more systematically than most. His influence on public discourse was substantial; the extent to which he influenced actual policy is debated. Hofstadter's *Social Darwinism in American Thought* (1944) placed Sumner at the centre of the Social Darwinist tradition; subsequent historians (particularly [Robert Bannister](https://en.wikipedia.org/wiki/Robert_C._Bannister)) have argued that Hofstadter's framing overstates the coherence of "Social Darwinism" as a movement and oversimplifies Sumner's own views.
+The position was common in Gilded Age America but Sumner stated it more systematically than most. His influence on public discourse was substantial; the extent to which he influenced actual policy is debated. [Hofstadter](/positioning/persons/h/hofstadter/)'s *Social Darwinism in American Thought* (1944) placed Sumner at the centre of the Social Darwinist tradition; subsequent historians (particularly [Robert Bannister](https://en.wikipedia.org/wiki/Robert_C._Bannister)) have argued that Hofstadter's framing overstates the coherence of "Social Darwinism" as a movement and oversimplifies Sumner's own views.
 
 ---
 

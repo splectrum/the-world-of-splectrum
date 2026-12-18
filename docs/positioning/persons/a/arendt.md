@@ -9,21 +9,15 @@ description: "Hannah Arendt, German-born American political theorist, wrote on h
 
 # Hannah Arendt (1906–1975)
 
-Arendt argued that plurality — the fact that we are many, each distinct — is the condition of political life, not merely a feature of it. Action among plural beings creates a web of relationships that no single will controls. Her work begins from the observation that the worst political form of the twentieth century — totalitarianism — was an attempt to destroy plurality itself, to make human beings superfluous. The constructive side of her thinking is an account of what plurality makes possible: speech, action, and the space of appearance that arises between people when they act together.
+Hannah Arendt, the German-born American political theorist of *The Human Condition* (1958) and the banality of evil, was born on 14 October 1906 in Linden, near Hanover, Germany, to a secular Jewish family. Her father, an engineer, died when she was seven. She was raised by her mother in Königsberg (now Kaliningrad).
 
----
+She studied philosophy at the University of Marburg (1924–26) under [Martin Heidegger](/positioning/persons/h/heidegger/); their relationship was also personal and remained complicated throughout her life. She transferred to Heidelberg, where she completed her doctorate under [Karl Jaspers](https://en.wikipedia.org/wiki/Karl_Jaspers) in 1929, with a dissertation on the concept of love in Augustine.
 
-## Life
+She was briefly arrested by the Gestapo in 1933 while gathering documentation of antisemitic measures for the German Zionist Federation. She fled to Paris, where she worked with Jewish refugee organisations, including Youth Aliyah, which arranged the emigration of Jewish children to Palestine. She met [Walter Benjamin](/positioning/persons/b/benjamin/); she married Heinrich Blücher, a former Communist and self-taught philosopher, in 1940.
 
-Born 14 October 1906 in Linden, near Hanover, Germany, to a secular Jewish family. Her father, an engineer, died when she was seven. Raised by her mother in Königsberg (now Kaliningrad).
+After the fall of France, she was interned at the [Gurs camp](https://en.wikipedia.org/wiki/Camp_de_Gurs); she escaped during the administrative confusion of the French surrender. She fled to New York via Lisbon in 1941. She worked at Schocken Books, the Conference on Jewish Relations, and Jewish Cultural Reconstruction. She published *The Origins of Totalitarianism* in 1951 — the work that established her reputation.
 
-Studied philosophy at the University of Marburg (1924–26) under [Martin Heidegger](/positioning/persons/h/heidegger/); their relationship was also personal and remained complicated throughout her life. Transferred to Heidelberg, where she completed her doctorate under [Karl Jaspers](https://en.wikipedia.org/wiki/Karl_Jaspers) in 1929, with a dissertation on the concept of love in Augustine.
-
-Briefly arrested by the Gestapo in 1933 while gathering documentation of antisemitic measures for the German Zionist Federation. Fled to Paris, where she worked with Jewish refugee organisations, including Youth Aliyah, which arranged the emigration of Jewish children to Palestine. Met [Walter Benjamin](/positioning/persons/b/benjamin/); married Heinrich Blücher, a former Communist and self-taught philosopher, in 1940.
-
-After the fall of France, interned at the [Gurs camp](https://en.wikipedia.org/wiki/Camp_de_Gurs); escaped during the administrative confusion of the French surrender. Fled to New York via Lisbon in 1941. Worked at Schocken Books, the Conference on Jewish Relations, and Jewish Cultural Reconstruction. Published *The Origins of Totalitarianism* in 1951 — the work that established her reputation.
-
-Professor at the University of Chicago (1963–67), then at the New School for Social Research in New York (1967–75). Covered the [Adolf Eichmann](https://en.wikipedia.org/wiki/Adolf_Eichmann) trial in Jerusalem for *The New Yorker* in 1961; *Eichmann in Jerusalem* (1963) provoked intense controversy and cost her several friendships, notably with [Hans Jonas](/positioning/persons/j/jonas/). Died 4 December 1975 in New York, at her desk, midway through *The Life of the Mind*.
+She was professor at the University of Chicago (1963–67), then at the New School for Social Research in New York (1967–75). She covered the [Adolf Eichmann](https://en.wikipedia.org/wiki/Adolf_Eichmann) trial in Jerusalem for *The New Yorker* in 1961; *Eichmann in Jerusalem* (1963) provoked intense controversy and cost her several friendships, notably with [Hans Jonas](/positioning/persons/j/jonas/). She died on 4 December 1975 in New York, at her desk, midway through *The Life of the Mind*.
 
 ---
 

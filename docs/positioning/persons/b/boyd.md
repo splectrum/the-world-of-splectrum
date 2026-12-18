@@ -9,21 +9,17 @@ description: "American anthropologist Robert Boyd: dual-inheritance theory with 
 
 # Robert Boyd (1948–)
 
-Boyd is a mathematical anthropologist whose collaboration with [Peter Richerson](/positioning/persons/r/richerson/) produced the theoretical framework for studying culture as an evolutionary process. *Culture and the Evolutionary Process* (1985) treats humans as inheriting through two channels — genes and culture — and models the dynamics of cultural transmission using the population-genetic tools Boyd was trained in. The framework specifies the transmission biases (conformist, prestige, content) that shape what cultural variants spread, and it models the interaction between genetic and cultural inheritance that makes human [evolution](/positioning/subjects/e/evolution/) distinctive. Boyd's contribution to the partnership is the formal modelling: the population-dynamic equations, the stability analyses, the game-theoretic treatments that give dual-inheritance theory its mathematical rigour.
+Robert Boyd, the anthropologist who with [Peter Richerson](/positioning/persons/r/richerson/) developed dual-inheritance theory, was born in 1948. He was an undergraduate at Cornell and took his PhD in ecology at the University of California, Davis, under Richerson — the collaboration began as a student-advisor relationship and became a lifelong intellectual partnership spanning four decades. Boyd's doctoral training in mathematical ecology gave him the formal tools — population dynamics, evolutionary game theory, stability analysis — that he applied to cultural transmission.
 
----
-
-## Life
-
-Born 1948. Undergraduate at Cornell. PhD in ecology at the University of California, Davis, under Richerson — the collaboration began as a student-advisor relationship and became a lifelong intellectual partnership spanning four decades. Boyd's doctoral training in mathematical ecology gave him the formal tools — population dynamics, evolutionary game theory, stability analysis — that he applied to cultural transmission.
-
-Professor of anthropology at UCLA (1980–2012), where he built a research group that trained many of the next generation of cultural-evolution researchers. Then professor at Arizona State University's Institute of Human Origins (2012–). The institutional position in anthropology rather than biology or economics is significant: it kept the cultural-evolution programme in contact with ethnographic data and fieldwork traditions that a purely mathematical approach might have lost.
+He was professor of anthropology at UCLA (1980–2012), where he built a research group that trained many of the next generation of cultural-evolution researchers. He then became professor at Arizona State University's Institute of Human Origins (2012–). The institutional position in anthropology rather than biology or economics is significant: it kept the cultural-evolution programme in contact with ethnographic data and fieldwork traditions that a purely mathematical approach might have lost.
 
 Boyd has consistently argued that the mathematical models must be disciplined by empirical observation — that the elegance of the formal framework is valuable only insofar as it identifies dynamics that are actually operating in human populations. This empirical insistence distinguishes his work from the more speculative applications of evolutionary thinking to culture.
 
 ---
 
 ## The formal framework
+
+*Culture and the Evolutionary Process* (1985, with Richerson) treats humans as inheriting through two channels — genes and culture — and models the dynamics of cultural transmission using the population-genetic tools Boyd was trained in. The framework specifies the transmission biases that shape what cultural variants spread, and it models the interaction between genetic and cultural inheritance that makes human [evolution](/positioning/subjects/e/evolution/) distinctive.
 
 Boyd's modelling contributions include:
 

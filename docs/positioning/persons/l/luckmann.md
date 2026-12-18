@@ -9,9 +9,7 @@ description: "Thomas Luckmann, co-author of The Social Construction of Reality, 
 
 # Thomas Luckmann (1927–2016)
 
-Thomas Luckmann was a Slovene-Austrian sociologist, co-author with Peter [Berger](/positioning/persons/b/berger/) of *The Social Construction of Reality* (1966) and, in his own right, the figure who carried Alfred Schutz's phenomenology of the lifeworld forward into a systematic sociology of knowledge, language, communication, and religion. Where the joint book made his name, his solo work gave the tradition its most rigorous phenomenological grounding — completing Schutz's unfinished project and extending it toward how meaning is built and communicated in everyday life.
-
-[Thomas Luckmann](https://en.wikipedia.org/wiki/Thomas_Luckmann) (14 October 1927 – 10 May 2016) was born in Jesenice, in what was then the Kingdom of Yugoslavia and is now Slovenia, into an Austro-Slovene family. After the war he studied at the University of Innsbruck and Vienna and then at the New School for Social Research in New York, where, like Berger, he studied under Alfred Schutz. He taught in the United States and Germany, holding a long chair at the University of Konstanz, where much of his mature work was done.
+[Thomas Luckmann](https://en.wikipedia.org/wiki/Thomas_Luckmann), the Slovene-Austrian sociologist and co-author with [Peter Berger](/positioning/persons/b/berger/) of *The Social Construction of Reality* (1966), was born on 14 October 1927 in Jesenice, in what was then the Kingdom of Yugoslavia and is now Slovenia, into an Austro-Slovene family. After the war he studied at the University of Innsbruck and Vienna and then at the New School for Social Research in New York, where, like Berger, he studied under Alfred Schutz. He taught in the United States and Germany, holding a long chair at the University of Konstanz, where much of his mature work was done. He died on 10 May 2016.
 
 ---
 

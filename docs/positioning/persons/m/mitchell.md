@@ -9,13 +9,7 @@ lastmod: 2026-05-25
 
 # Melanie Mitchell
 
-Mitchell is the contemporary public voice of complex adaptive systems research and the author of the field's standard introduction. Her own research spans genetic algorithms, analogy-making, and the nature of abstraction — but her distinctive contribution is synthesis: pulling together what CAS has achieved, naming its limits honestly, and making the case for the tradition without overclaiming. As she wrote: *"If there is a general science of complexity, it is still in its extreme infancy."* (*Complexity: A Guided Tour*, 2009)
-
----
-
-## Life
-
-Born in Los Angeles. Studied at Brown University; PhD in computer science from the University of Michigan (1990), with a dissertation on Copycat supervised by [Douglas Hofstadter](https://en.wikipedia.org/wiki/Douglas_Hofstadter), while also working with [John Holland](/positioning/persons/h/holland/)'s group. Both shaped her work: Hofstadter's focus on analogy and abstraction, Holland's on adaptive systems and evolutionary computation. Research professor at the [Santa Fe Institute](https://www.santafe.edu) (1992–1999); professor at Portland State University (2004–2020); since 2020 professor at the Santa Fe Institute (James B. Alley, Jr. Professor).
+Melanie Mitchell, the complexity researcher and author of *Complexity: A Guided Tour*, was born in Los Angeles. She studied at Brown University and received her PhD in computer science from the University of Michigan (1990), with a dissertation on Copycat supervised by [Douglas Hofstadter](https://en.wikipedia.org/wiki/Douglas_Hofstadter), while also working with [John Holland](/positioning/persons/h/holland/)'s group. Both shaped her work: Hofstadter's focus on analogy and abstraction, Holland's on adaptive systems and evolutionary computation. She was research professor at the [Santa Fe Institute](https://www.santafe.edu) (1992–1999) and professor at Portland State University (2004–2020); since 2020 she has been professor at the Santa Fe Institute (James B. Alley, Jr. Professor).
 
 ## Copycat and analogy-making
 
@@ -35,7 +29,7 @@ Her Royal Road experiments (with Holland and Stephanie Forrest) tested the build
 
 *Complexity: A Guided Tour* (Oxford University Press, 2009) is the field's best contemporary synthesis. The book covers dynamics and chaos, information and computation, evolution and genetics, network science, and agent-based modeling — pulling together what the Santa Fe tradition has produced across three decades. It won the Phi Beta Kappa Science Book Award.
 
-What makes the book distinctive is its combination of technical honesty and readable prose. Mitchell does not flatten complexity into metaphor; she presents the formal content (power laws, cellular automata, genetic algorithms, network measures) and then asks directly what has been achieved and what hasn't. The closing chapters address the definitional problem (what does "complexity" mean?), the metaphor critique (Horgan's charge that complexity science produces "ironic science"), and the question of whether a unified science of complexity is possible — concluding that it might be, but isn't yet.
+What makes the book distinctive is its combination of technical honesty and readable prose. Mitchell does not flatten complexity into metaphor; she presents the formal content (power laws, cellular automata, genetic algorithms, network measures) and then asks directly what has been achieved and what hasn't. The closing chapters address the definitional problem (what does "complexity" mean?), the metaphor critique (Horgan's charge that complexity science produces "ironic science"), and the question of whether a unified science of complexity is possible — concluding that it might be, but isn't yet: *"If there is a general science of complexity, it is still in its extreme infancy."*
 
 ## Artificial Intelligence
 

@@ -9,17 +9,11 @@ description: "Bernard Williams, British philosopher: the critique of utilitarian
 
 # Bernard Williams (1929–2003)
 
-Williams was the most persistent and incisive critic of systematic moral philosophy in the twentieth century. His target was the ambition — shared by utilitarianism, Kantianism, and neo-Aristotelian virtue [ethics](/positioning/subjects/e/ethics/) — to derive moral conclusions from a single principle or framework. Against this ambition, Williams argued that the ethical life is thicker, more particular, and less systematisable than moral theory allows: it involves personal commitments ("ground projects") that cannot be overridden by impartial calculation, forms of moral luck that no theory accounts for, and a relationship between reasons and motivation that makes "external" moral demands — demands not connected to the agent's existing motivational set — incoherent. The arguments are destructive rather than constructive: Williams offered no systematic alternative, holding that the demand for a system is itself the problem.
+Bernard Williams, the philosopher of *Ethics and the Limits of Philosophy* (1985), was born on 21 September 1929 in Westcliff-on-Sea, Essex, England. He was educated at Chigwell School and Balliol College, Oxford (BA in classics and philosophy, 1951). He was a Fellow of All Souls College, Oxford (1951–54), lecturer, then fellow, at New College, Oxford (1954–59), and professor of philosophy at University College London (1959–64), then at Bedford College, London (1964–67).
 
----
+He was Knightbridge Professor of Philosophy at Cambridge (1967–79), then Provost of King's College, Cambridge (1979–87). He was Monroe Deutsch Professor of Philosophy at the University of California, Berkeley (1988–2003), while retaining a fellowship at All Souls. The transatlantic career was characteristic: Williams was unusual among British philosophers in his engagement with both analytic and Continental traditions, and in his range across ethics, political philosophy, philosophy of mind, epistemology, and classical philosophy.
 
-## Life
-
-Born 21 September 1929 in Westcliff-on-Sea, Essex, England. Educated at Chigwell School and Balliol College, Oxford (BA in classics and philosophy, 1951). Fellow of All Souls College, Oxford (1951–54). Lecturer, then fellow, at New College, Oxford (1954–59). Professor of philosophy at University College London (1959–64), then at Bedford College, London (1964–67).
-
-Knightbridge Professor of Philosophy at Cambridge (1967–79), then Provost of King's College, Cambridge (1979–87). Monroe Deutsch Professor of Philosophy at the University of California, Berkeley (1988–2003), while retaining a fellowship at All Souls. The transatlantic career was characteristic: Williams was unusual among British philosophers in his engagement with both analytic and Continental traditions, and in his range across ethics, political philosophy, philosophy of mind, epistemology, and classical philosophy.
-
-Williams served on public bodies including the Committee on Obscenity and Film Censorship (the "Williams Report," 1979). He was married to [Shirley Williams](https://en.wikipedia.org/wiki/Shirley_Williams), the politician, from 1955 to 1974. Knighted in 1999. Died 10 June 2003 in Rome.
+Williams served on public bodies including the Committee on Obscenity and Film Censorship (the "Williams Report," 1979). He was married to [Shirley Williams](https://en.wikipedia.org/wiki/Shirley_Williams), the politician, from 1955 to 1974. He was knighted in 1999. He died on 10 June 2003 in Rome.
 
 ---
 
@@ -45,7 +39,7 @@ The implications are corrosive for Kantian ethics (which claims that the moral l
 
 ## Ethics and the Limits of Philosophy
 
-*Ethics and the Limits of Philosophy* (1985) is Williams's most sustained work. The book argues that the project of moral theory — the attempt to derive ethical conclusions from a single principle or set of principles — is misconceived.
+*Ethics and the Limits of Philosophy* (1985) is Williams's most sustained work. The book argues that the project of moral theory — the attempt to derive ethical conclusions from a single principle or set of principles — is misconceived: the ethical life is thicker, more particular, and less systematisable than moral theory allows.
 
 The Aristotelian ergon argument — that there is a human function, and the good life is the life that fulfils it — fails, Williams argued, because the human case is disanalogous to the cases (tools, organs, social roles) from which the ergon concept is drawn. A knife has a function because it was made for a purpose; an eye has a function because it was selected for a result. A human being was not made for a purpose and, after Darwin, cannot be said to have been selected for one either. The question "What is a human being for?" has no answer, and the attempt to ground ethics in an answer produces a false picture.
 
@@ -67,7 +61,7 @@ Williams's later work extended beyond the critique of moral theory into two doma
 
 The absence of a constructive alternative has been a persistent criticism. If utilitarianism, Kantianism, and neo-Aristotelianism all fail, what remains? Williams's answer — the ethical life as lived from within, thick ethical concepts, the rejection of system — has been read as sophisticated common sense or as a counsel of philosophical despair. [Martha Nussbaum](/positioning/persons/n/nussbaum/), [John McDowell](https://en.wikipedia.org/wiki/John_McDowell), and others have argued that the thick-concepts approach can be developed into a positive ethical framework; Williams resisted the development, regarding the impulse to systematise as the disease he was diagnosing.
 
-The internal-reasons thesis has been contested on multiple fronts. [John McDowell](https://en.wikipedia.org/wiki/John_McDowell) and [Christine Korsgaard](https://en.wikipedia.org/wiki/Christine_Korsgaard) have argued that the thesis misconstrues the relationship between reason and motivation — that rational reflection can generate new motivations rather than merely reorganising existing ones. If that is right, external reasons are possible after all, and the corrosive implications for moral theory are blocked. Williams maintained his position; the debate turns on what counts as a genuine deliberative route from an existing motivation to a new one.
+The internal-reasons thesis has been contested on multiple fronts. John McDowell and [Christine Korsgaard](https://en.wikipedia.org/wiki/Christine_Korsgaard) have argued that the thesis misconstrues the relationship between reason and motivation — that rational reflection can generate new motivations rather than merely reorganising existing ones. If that is right, external reasons are possible after all, and the corrosive implications for moral theory are blocked. Williams maintained his position; the debate turns on what counts as a genuine deliberative route from an existing motivation to a new one.
 
 The critique of the ergon argument — that there is no human function — is the point at which Williams's programme intersects with [Foot](/positioning/persons/f/foot/)'s natural-goodness project. Foot accepted the challenge: her *Natural Goodness* (2001) attempted to rehabilitate the ergon claim by embedding it in a broader evaluative framework for living things. Whether Foot's response answers Williams's objection — whether the natural-historical generics about human life have the evaluative force that a knife's purpose has — is the live question in contemporary virtue ethics.
 
@@ -85,4 +79,4 @@ The critique of the ergon argument — that there is no human function — is th
 
 ---
 
-See also: [Aristotle](/positioning/persons/a/aristotle/)
+See also: [Aristotle](/positioning/persons/a/aristotle/) · [Ethics](/positioning/subjects/e/ethics/)

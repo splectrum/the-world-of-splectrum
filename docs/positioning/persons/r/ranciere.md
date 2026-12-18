@@ -9,7 +9,7 @@ description: "Jacques Rancière on aesthetics and politics: the distribution of 
 
 # Jacques Rancière (1940–)
 
-[Jacques Rancière](https://plato.stanford.edu/entries/ranciere/), the philosopher of the distribution of the sensible and of *The Ignorant Schoolmaster* (1987), was born in Algiers in 1940. He studied at the École Normale Supérieure under Althusser and co-authored *Reading Capital* (1965). He broke publicly with Althusser after May 1968 — the uprising demonstrated that the masses could act without theoretical permission, exposing what Rancière saw as the conservatism embedded in Althusser's science/ideology distinction. He edited the journal *Les Révoltes logiques* (1975–1981), combining philosophy and workers' history. He is Emeritus Professor at the University of Paris VIII (Saint-Denis).
+[Jacques Rancière](https://en.wikipedia.org/wiki/Jacques_Ranci%C3%A8re), the philosopher of the distribution of the sensible and of *The Ignorant Schoolmaster* (1987), was born in Algiers in 1940. He studied at the École Normale Supérieure under Althusser and co-authored *Reading Capital* (1965). He broke publicly with Althusser after May 1968 — the uprising demonstrated that the masses could act without theoretical permission, exposing what Rancière saw as the conservatism embedded in Althusser's science/ideology distinction. He edited the journal *Les Révoltes logiques* (1975–1981), combining philosophy and workers' history. He is Emeritus Professor at the University of Paris VIII (Saint-Denis).
 
 ---
 

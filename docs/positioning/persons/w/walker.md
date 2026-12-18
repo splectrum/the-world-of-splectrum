@@ -9,15 +9,9 @@ description: "Sara Imari Walker on the physics of life: assembly theory with Lee
 
 # Sara Imari Walker
 
-Walker is a theoretical physicist and astrobiologist whose central question is what life is — not in the biological-classification sense but as a physics problem. What distinguishes living matter from non-living matter, and can the distinction be made measurable? Her co-development of [assembly theory](/positioning/subjects/a/assembly-theory/) with [Lee Cronin](/positioning/persons/c/cronin/) gave this question a formal apparatus: the assembly index as a quantitative measure of an object's construction history, with the claim that high assembly index signals selection. Her broader programme extends the framework into a proposed account of time as a material property of complex objects — the boldest and most contested reach of the theory.
+Sara Imari Walker, the theoretical physicist and astrobiologist of [assembly theory](/positioning/subjects/a/assembly-theory/), was born in Connecticut. She took a BS in physics (cum laude) from Florida Institute of Technology (2005) and a PhD in physics and astronomy from Dartmouth College (2010), with thesis work on the emergence of biomolecular homochirality (advisor: Marcelo Gleiser). She did postdoctoral research at Georgia Institute of Technology, in the NSF/NASA Center for Chemical Evolution, with a NASA Postdoctoral Program Fellowship (2011). She has been at Arizona State University since 2013, where she is Professor in the School of Earth and Space Exploration, with a joint appointment in the School of Complex Adaptive Systems, and Deputy Director of the Beyond Center for Fundamental Concepts in Science. She is External Faculty at the Santa Fe Institute and a Berggruen Institute fellow. She received the Stanley Miller Early Career Award of the International Society for the Study of the Origin of Life (2021) and is a Schmidt Sciences Polymath Fellow (2024–2028).
 
----
-
-## Life
-
-Born in Connecticut. BS in physics (cum laude) from Florida Institute of Technology (2005). PhD in physics and astronomy from Dartmouth College (2010), with thesis work on the emergence of biomolecular homochirality (advisor: Marcelo Gleiser). Postdoctoral research at Georgia Institute of Technology, in the NSF/NASA Center for Chemical Evolution, with a NASA Postdoctoral Program Fellowship (2011). At Arizona State University since 2013, where she is Professor in the School of Earth and Space Exploration, with a joint appointment in the School of Complex Adaptive Systems, and Deputy Director of the Beyond Center for Fundamental Concepts in Science. External Faculty at the Santa Fe Institute. Berggruen Institute fellow. Stanley Miller Early Career Award of the International Society for the Study of the Origin of Life (2021); Schmidt Sciences Polymath Fellow (2024–2028).
-
-Met Cronin at a NASA astrobiology workshop in 2012. Assembly theory began in Cronin's group as pathway complexity (2017); Walker is a co-author from the 2021 mass-spectrometry paper on.
+She met [Lee Cronin](/positioning/persons/c/cronin/) at a NASA astrobiology workshop in 2012. Assembly theory began in Cronin's group as pathway complexity (2017); Walker is a co-author from the 2021 mass-spectrometry paper on.
 
 ---
 
@@ -33,7 +27,7 @@ The framing is deliberately physical: Walker treats life as a problem for fundam
 
 ## Assembly theory
 
-Developed with [Lee Cronin](/positioning/persons/c/cronin/) and his group, from roots in the group's 2017 pathway complexity paper. The [assembly theory subject pages](/positioning/subjects/a/assembly-theory/) carry the full treatment.
+Developed with Cronin and his group, from roots in the group's 2017 pathway complexity paper. It gives the question of what life is a formal apparatus: the assembly index as a quantitative measure of an object's construction history, with the claim that high assembly index signals selection. The [assembly theory subject pages](/positioning/subjects/a/assembly-theory/) carry the full treatment.
 
 Walker's contribution to assembly theory is the theoretical and philosophical framework built on top of Cronin's chemical apparatus. The [conceptual move](/positioning/subjects/a/assembly-theory/the-conceptual-move/) — relocating complexity from object-properties to object-trajectories — is joint work. The [metaphysical extension](/positioning/subjects/a/assembly-theory/time-as-object/) — time as a material property of objects, the positioning against Newton, Einstein, and thermodynamics, the identity claim that time is memory, information, causation, and selection — is primarily Walker's.
 

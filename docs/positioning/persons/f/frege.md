@@ -9,9 +9,7 @@ description: "Frege founded modern logic and the philosophy of language — sens
 
 # Gottlob Frege (1848–1925)
 
-Frege sought a logically perfect language, free of the ambiguity, context-dependence and imprecision of natural speech. His *Begriffsschrift* invented predicate logic, and he distinguished the sense of an expression from its reference. He held that meaning is not psychological: logic is about the structure of thought itself, independent of any thinker.
-
-[Gottlob Frege](https://plato.stanford.edu/entries/frege/) (1848–1925). Mathematician, logician, philosopher — the founder of modern mathematical logic and, alongside [Russell](/positioning/persons/r/russell/), the origin of the analytical tradition. Spent his entire career at the University of Jena, never rising above associate professor, largely ignored in his lifetime. His *Begriffsschrift* (1879) invented predicate logic — the formal system that replaced Aristotelian logic after two thousand years. His *Grundlagen der Arithmetik* (1884) attempted to derive arithmetic from logic alone. When Russell's paradox destroyed the foundations of that project in 1902, Frege was devastated. His late diaries reveal antisemitic views. His influence came almost entirely posthumously, through Russell, [Wittgenstein](/positioning/persons/w/wittgenstein/), and the Vienna Circle.
+[Gottlob Frege](https://plato.stanford.edu/entries/frege/), mathematician, logician and philosopher, was the founder of modern mathematical logic and, alongside [Russell](/positioning/persons/r/russell/), the origin of the analytical tradition. He spent his entire career at the University of Jena, never rising above associate professor, largely ignored in his lifetime. His *Begriffsschrift* (1879) invented predicate logic — the formal system that replaced Aristotelian logic after two thousand years. His *Grundlagen der Arithmetik* (1884) attempted to derive arithmetic from logic alone. When Russell's paradox destroyed the foundations of that project in 1902, Frege was devastated. His late diaries reveal antisemitic views. He died in 1925. His influence came almost entirely posthumously, through Russell, [Wittgenstein](/positioning/persons/w/wittgenstein/), and the Vienna Circle.
 
 ---
 
@@ -29,7 +27,7 @@ Frege sought a logically perfect language, free of the ambiguity, context-depend
 
 ## Where Frege stops
 
-Frege's project was a logically perfect language, free of the ambiguity and context-dependence of natural speech. [Wittgenstein](/positioning/persons/w/wittgenstein/)'s *Investigations* abandoned that ideal for language games and forms of life.
+Frege's project was a logically perfect language, free of the ambiguity, context-dependence and imprecision of natural speech. Wittgenstein's *Investigations* abandoned that ideal for language games and forms of life.
 
 ---
 

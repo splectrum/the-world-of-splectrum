@@ -9,25 +9,17 @@ description: "American biologist of endosymbiosis: the symbiotic origin of eukar
 
 # Lynn Margulis (1938–2011)
 
-Margulis was a biologist whose central contribution — the endosymbiotic theory of the origin of eukaryotic cells — was initially rejected by the mainstream and is now part of the standard picture. Her 1967 paper "On the Origin of Mitosing Cells" proposed that mitochondria and chloroplasts, the energy-producing organelles of eukaryotic cells, are descended from free-living bacteria that were engulfed by an ancestral cell and became permanent internal residents. The eukaryotic cell, on this account, is not a product of gradual modification within a single lineage but a merger of previously independent organisms — cooperation and incorporation, not competition and divergence. The theory was rejected by fifteen journals before publication. It is now textbook biology, supported by the organelles' own DNA, bacterial-type ribosomes, double membranes, and independent replication.
+Lynn Margulis, the biologist of the endosymbiotic origin of eukaryotic cells, was born on 5 March 1938 in Chicago, Illinois, as Lynn Petra Alexander. She was a precocious student and entered the University of Chicago at fourteen through its early-entry programme. She received a BA from Chicago (1957). She received an MSc in genetics and zoology from the University of Wisconsin-Madison (1960), studying under Walter Plaut and Hans Ris, who introduced her to the idea that organelles contain their own DNA. She married the astronomer Carl Sagan in 1957; they had two sons (Dorion Sagan and Jeremy Sagan) before divorcing in 1965. She received her PhD from the University of California, Berkeley (1965), under Max Alfert.
 
-Her broader programme extended the symbiotic perspective across the history of life, arguing that symbiosis — long-term association between different organisms — is a major driver of evolutionary innovation, not a marginal phenomenon. This put her in sustained tension with the competition-centred, gene-centric mainstream of evolutionary biology.
+She was on the faculty at Boston University (1966–88), where she spent over two decades and where the endosymbiosis work was done. She was Distinguished University Professor at the University of Massachusetts Amherst (1988–2011). She was elected to the National Academy of Sciences (1983) and received the National Medal of Science (1999). She married the chemist Thomas Margulis in 1967 (divorced 1980) and retained the surname.
 
----
-
-## Life
-
-Born 5 March 1938 in Chicago, Illinois, as Lynn Petra Alexander. Precocious student — entered the University of Chicago at fourteen through its early-entry programme. BA from Chicago (1957). MSc in genetics and zoology from the University of Wisconsin-Madison (1960), studying under Walter Plaut and Hans Ris, who introduced her to the idea that organelles contain their own DNA. Married the astronomer Carl Sagan in 1957; they had two sons (Dorion Sagan and Jeremy Sagan) before divorcing in 1965. PhD from the University of California, Berkeley (1965), under Max Alfert.
-
-Faculty at Boston University (1966–88), where she spent over two decades and where the endosymbiosis work was done. Distinguished University Professor at the University of Massachusetts Amherst (1988–2011). Elected to the National Academy of Sciences (1983). Received the National Medal of Science (1999). Married the chemist Thomas Margulis in 1967 (divorced 1980); retained the surname.
-
-Died 22 November 2011 in Amherst, Massachusetts, aged seventy-three, following a haemorrhagic stroke.
+She died on 22 November 2011 in Amherst, Massachusetts, aged seventy-three, following a haemorrhagic stroke.
 
 ---
 
 ## Endosymbiosis
 
-"On the origin of mitosing cells," *Journal of Theoretical Biology* 14 (1967). Published under the name Lynn Sagan. The paper proposed that three organelles of the eukaryotic cell have endosymbiotic origins:
+"On the origin of mitosing cells," *Journal of Theoretical Biology* 14 (1967). Published under the name Lynn Sagan. It was rejected by fifteen journals before publication. The paper proposed that three organelles of the eukaryotic cell have endosymbiotic origins:
 
 **Mitochondria** — descended from aerobic alpha-proteobacteria engulfed by an ancestral anaerobic cell. The engulfed bacterium was not digested but retained, eventually becoming an obligate intracellular symbiont providing aerobic respiration. The evidence: mitochondria have their own circular DNA genome, bacterial-type (70S) ribosomes, double membranes (the inner membrane from the original bacterium, the outer from the host's engulfment), and replicate by binary fission independently of the host cell cycle.
 
@@ -45,7 +37,7 @@ Margulis' broader programme extended beyond the origin of organelles. She argued
 
 This put her at odds with the gene-centric mainstream. [Dawkins'](/positioning/persons/d/dawkins/) programme centres competition between replicators; Margulis' centres cooperation between organisms from different lineages. She argued that the gene-centric view systematically underestimates the role of symbiosis, and that the neo-Darwinian emphasis on gradual change within lineages misses the events — mergers, acquisitions, incorporations — that produce the major transitions in the history of life.
 
-The reception of this broader programme was mixed. The endosymbiotic origin of mitochondria and chloroplasts is established science. The claim that symbiosis is a primary evolutionary mechanism comparable in importance to natural selection remains contested — most evolutionary biologists treat symbiosis as an important phenomenon within the neo-Darwinian framework rather than a challenge to it.
+The reception of this broader programme was mixed. The endosymbiotic origin of mitochondria and chloroplasts, initially rejected by the mainstream, is established science. The claim that symbiosis is a primary evolutionary mechanism comparable in importance to natural selection remains contested — most evolutionary biologists treat symbiosis as an important phenomenon within the neo-Darwinian framework rather than a challenge to it.
 
 ---
 
@@ -53,7 +45,7 @@ The reception of this broader programme was mixed. The endosymbiotic origin of m
 
 Margulis collaborated with the atmospheric chemist [James Lovelock](/positioning/persons/l/lovelock/) on the Gaia hypothesis, beginning in the 1970s. Lovelock's original formulation proposed that the Earth's biosphere, atmosphere, oceans, and geochemistry form a self-regulating system that maintains conditions favourable to life. Margulis contributed the biological dimension: it is the metabolic activity of microorganisms — methanogens, photosynthesisers, nitrogen fixers — that maintains atmospheric composition, ocean chemistry, and surface temperature within the range that life requires.
 
-The Gaia hypothesis provoked sharp criticism from evolutionary biologists, particularly [Dawkins](/positioning/persons/d/dawkins/) and [John Maynard Smith](/positioning/persons/m/maynard-smith/), who argued that it implied planetary-scale natural selection without a population of planets for selection to act on. How could the biosphere be "self-regulating" in a Darwinian sense if there is only one Earth? Lovelock's Daisyworld model (1983) demonstrated that local, individually selfish behaviour could produce planet-scale regulation without group selection, partially addressing the critique. The Gaia concept has since been reframed in less teleological terms as Earth system science — the study of biogeochemical feedbacks — a framework that is mainstream, though the stronger versions of the Gaia claim (the biosphere as a quasi-organism) remain contested.
+The Gaia hypothesis provoked sharp criticism from evolutionary biologists, particularly Dawkins and [John Maynard Smith](/positioning/persons/m/maynard-smith/), who argued that it implied planetary-scale natural selection without a population of planets for selection to act on. How could the biosphere be "self-regulating" in a Darwinian sense if there is only one Earth? Lovelock's Daisyworld model (1983) demonstrated that local, individually selfish behaviour could produce planet-scale regulation without group selection, partially addressing the critique. The Gaia concept has since been reframed in less teleological terms as Earth system science — the study of biogeochemical feedbacks — a framework that is mainstream, though the stronger versions of the Gaia claim (the biosphere as a quasi-organism) remain contested.
 
 With Dorion Sagan, Margulis took up [Maturana](/positioning/persons/m/maturana/) and [Varela](/positioning/persons/v/varela/)'s autopoiesis: *Microcosmos* (1986) calls life today an autopoietic, photosynthetic phenomenon on a planetary scale.
 

@@ -9,19 +9,13 @@ lastmod: 2026-05-25
 
 # Edward Lorenz (1917–2008)
 
-Lorenz discovered that simple deterministic systems can produce behaviour indistinguishable from randomness — the phenomenon that became known as chaos. His 1963 paper on a stripped-down model of atmospheric convection showed that tiny differences in initial conditions produce wildly divergent trajectories, making long-range prediction impossible even when the governing equations are known exactly. The discovery upended the assumption that deterministic meant predictable, and it opened a field.
-
----
-
-## Life
-
-Born 23 May 1917 in West Hartford, Connecticut. AB in mathematics from Dartmouth (1938); AM in mathematics from Harvard (1940). Served as a weather forecaster for the US Army Air Corps during World War II — the experience that drew him to meteorology. ScD in meteorology from MIT (1948). Faculty at MIT from 1948, rising to Professor of Meteorology and head of the department. Died 16 April 2008 in Cambridge, Massachusetts.
+Edward Lorenz, the mathematician and meteorologist of chaos theory, was born on 23 May 1917 in West Hartford, Connecticut. He took an AB in mathematics from Dartmouth (1938) and an AM in mathematics from Harvard (1940). He served as a weather forecaster for the US Army Air Corps during World War II — the experience that drew him to meteorology. He took an ScD in meteorology from MIT (1948). He was on the faculty at MIT from 1948, rising to Professor of Meteorology and head of the department. He died on 16 April 2008 in Cambridge, Massachusetts.
 
 ## The 1963 paper
 
 "Deterministic Nonperiodic Flow" (*Journal of the Atmospheric Sciences*, 1963) is the founding document of chaos theory. Lorenz was running a simplified model of atmospheric convection — three coupled ordinary differential equations with twelve terms. The model was deterministic: given exact initial conditions, the equations produce a unique trajectory. But Lorenz noticed that when he restarted a simulation from a printout that had rounded the state variables from six decimal places to three, the new trajectory rapidly diverged from the original.
 
-The implication was radical. The divergence was not a numerical error or a modelling deficiency — it was a property of the system itself. Nearby initial conditions produce trajectories that separate exponentially fast. For a system with this property, long-range prediction requires infinite precision in the initial conditions — which is physically impossible. Determinism does not guarantee predictability.
+The implication was radical. The divergence was not a numerical error or a modelling deficiency — it was a property of the system itself. Nearby initial conditions produce trajectories that separate exponentially fast. For a system with this property, long-range prediction requires infinite precision in the initial conditions — which is physically impossible. Determinism does not guarantee predictability. Lorenz discovered that simple deterministic systems can produce behaviour indistinguishable from randomness — the phenomenon that became known as chaos.
 
 The paper introduced what is now called sensitive dependence on initial conditions. The popular name — the butterfly effect — came later, from the title of a 1972 talk: "Does the Flap of a Butterfly's Wings in Brazil Set Off a Tornado in Texas?" Lorenz did not claim that butterflies cause tornadoes; he used the image to convey that in a chaotic system, perturbations too small to measure can have consequences too large to ignore.
 

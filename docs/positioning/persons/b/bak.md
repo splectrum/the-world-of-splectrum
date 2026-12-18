@@ -9,13 +9,7 @@ lastmod: 2026-05-25
 
 # Per Bak (1948–2002)
 
-Bak introduced self-organized criticality — the idea that many natural systems are driven toward critical states where small perturbations can trigger cascading events of any size, and that the system reaches this state on its own, without external tuning. The claim is bold: criticality is not a special condition that has to be arranged; it is the generic condition that extended dissipative systems evolve toward. The sand pile was the image; power-law distributions were the signature; the range of proposed applications — earthquakes, extinctions, financial crashes, neural activity — was deliberately provocative.
-
----
-
-## Life
-
-Born 8 December 1948 in Brønderslev, Denmark. MSc in physics from the Technical University of Denmark; PhD in theoretical physics from the same institution (1974). Postdoctoral work at Cornell University. Research physicist at Brookhaven National Laboratory from 1977, where he spent the bulk of his career. Visiting positions at the Niels Bohr Institute and Imperial College London. Died 16 October 2002 in Copenhagen.
+Per Bak, the physicist of self-organized criticality and the sand-pile model, was born on 8 December 1948 in Brønderslev, Denmark. He took an MSc in physics from the Technical University of Denmark and a PhD in theoretical physics from the same institution (1974). He did postdoctoral work at Cornell University. He was a research physicist at Brookhaven National Laboratory from 1977, where he spent the bulk of his career, and held visiting positions at the Niels Bohr Institute and Imperial College London. He died on 16 October 2002 in Copenhagen.
 
 ## Self-organized criticality
 

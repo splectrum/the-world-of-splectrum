@@ -9,13 +9,7 @@ lastmod: 2026-05-25
 
 # John Holland (1929–2015)
 
-Holland gave complex adaptive systems its primitive: the adaptive agent. His career built a single programme across four decades — from genetic algorithms as a formal framework for adaptation, through classifier systems as models of learning agents, to a general theory of emergence in adaptive populations. The thread running through the work: treat the adaptive unit as the object of study, not as an approximation to be derived from below or averaged away from above.
-
----
-
-## Life
-
-Born 2 February 1929 in Fort Wayne, Indiana. BS in physics from MIT (1950); PhD in communication sciences (one of the first computer science doctorates) from the University of Michigan (1959), where he studied under [Arthur Burks](https://en.wikipedia.org/wiki/Arthur_Burks), who had worked with [von Neumann](/positioning/persons/v/von-neumann/) on the ENIAC and on self-reproducing automata. Holland spent his entire academic career at Michigan, holding appointments in electrical engineering and computer science, and later in psychology. External professor at the [Santa Fe Institute](https://www.santafe.edu) from 1989 until his death. MacArthur Fellow (1992–97). Died 9 August 2015 in Ann Arbor.
+John Holland, the computer scientist of genetic algorithms and complex adaptive systems, was born on 2 February 1929 in Fort Wayne, Indiana. He took a BS in physics from MIT (1950) and a PhD in communication sciences (one of the first computer science doctorates) from the University of Michigan (1959), where he studied under [Arthur Burks](https://en.wikipedia.org/wiki/Arthur_Burks), who had worked with [von Neumann](/positioning/persons/v/von-neumann/) on the ENIAC and on self-reproducing automata. Holland spent his entire academic career at Michigan, holding appointments in electrical engineering and computer science, and later in psychology. He was external professor at the [Santa Fe Institute](https://www.santafe.edu) from 1989 until his death and a MacArthur Fellow (1992–97). He died on 9 August 2015 in Ann Arbor.
 
 ## Genetic algorithms
 
@@ -27,7 +21,7 @@ Holland's framing was explicitly biological in inspiration but general in scope.
 
 ## The BACH group at Michigan
 
-Holland's intellectual community at Michigan: [Arthur Burks](https://en.wikipedia.org/wiki/Arthur_Burks) (logic, automata theory), [Robert Axelrod](/positioning/persons/a/axelrod/) (political science, cooperation), [Michael Cohen](https://en.wikipedia.org/wiki/Michael_D._Cohen) (organisational theory), and Holland. The group was cross-disciplinary before SFI existed — a small-scale version of what SFI would later institutionalise. Axelrod's iterated prisoner's dilemma tournaments, which demonstrated the emergence of cooperation among self-interested agents, grew directly from this collaboration.
+Holland's intellectual community at Michigan: Arthur Burks (logic, automata theory), [Robert Axelrod](/positioning/persons/a/axelrod/) (political science, cooperation), [Michael Cohen](https://en.wikipedia.org/wiki/Michael_D._Cohen) (organisational theory), and Holland. The group was cross-disciplinary before SFI existed — a small-scale version of what SFI would later institutionalise. Axelrod's iterated prisoner's dilemma tournaments, which demonstrated the emergence of cooperation among self-interested agents, grew directly from this collaboration.
 
 ## Classifier systems and internal models
 
@@ -39,7 +33,7 @@ The key concept: internal models. An agent's set of active classifiers constitut
 
 Echo was Holland's agent-based model of ecological and evolutionary dynamics — a computational world of agents that gather resources, reproduce, trade, and fight according to simple rules. Agents have "tags" — identifiable markers that other agents can recognise and respond to — enabling conditional interaction, mimicry, and signalling. Echo was less a specific model than a laboratory for testing ideas about how CAS-level phenomena (niches, arms races, symbiosis) arise from agent-level rules.
 
-*Hidden Order* (1995) presented the general CAS framework around four properties (aggregation, non-linearity, flows, diversity) and three mechanisms (tagging, internal models, building blocks). The framework was Holland's attempt to identify what all complex adaptive systems share — the common machinery beneath immune systems, economies, ecologies, and neural networks.
+*Hidden Order* (1995) presented the general CAS framework around four properties (aggregation, non-linearity, flows, diversity) and three mechanisms (tagging, internal models, building blocks). The framework was Holland's attempt to identify what all complex adaptive systems share — the common machinery beneath immune systems, economies, ecologies, and neural networks. Holland gave complex adaptive systems its primitive: the adaptive agent. The thread running through the work: treat the adaptive unit as the object of study, not as an approximation to be derived from below or averaged away from above.
 
 ## Emergence
 

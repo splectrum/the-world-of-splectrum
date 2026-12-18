@@ -9,23 +9,15 @@ description: "American paleontologist and evolutionary biologist: punctuated equ
 
 # Stephen Jay Gould (1941–2002)
 
-Gould was a paleontologist, evolutionary biologist, and essayist whose work challenged the dominant emphases of the Modern Synthesis from within evolutionary biology. His central contributions are punctuated equilibrium (with [Niles Eldredge](/positioning/persons/e/eldredge/), 1972), proposing that most evolutionary change is concentrated in brief speciation events separated by long periods of stasis; the Spandrels critique (with [Lewontin](/positioning/persons/l/lewontin/), 1979), challenging the assumption that every trait is an adaptation; and a career-long argument for contingency — that the history of life is shaped as much by accident, constraint, and mass extinction as by natural selection. *The Structure of Evolutionary Theory* (2002), published weeks before his death, was his attempt to synthesise these threads into a revised evolutionary framework.
+Stephen Jay Gould, the paleontologist, evolutionary biologist and essayist of punctuated equilibrium, was born on 10 September 1941 in Queens, New York. He grew up in a working-class Jewish family; his father was a court reporter, his mother an artist. He decided to become a paleontologist at age five, after seeing the *Tyrannosaurus rex* skeleton at the American Museum of Natural History. He received a BA in geology from Antioch College, Ohio (1963), and his PhD in paleontology from Columbia University (1967), working on the land snail genus *Cerion* in the Bahamas — a research programme he continued for the rest of his life.
 
-He was also, for three decades, the most prominent public voice of evolutionary biology in the English-speaking world, through his monthly column "This View of Life" in *Natural History* magazine (1974–2001) — three hundred essays, collected across ten volumes.
-
----
-
-## Life
-
-Born 10 September 1941 in Queens, New York. Grew up in a working-class Jewish family; his father was a court reporter, his mother an artist. Decided to become a paleontologist at age five, after seeing the *Tyrannosaurus rex* skeleton at the American Museum of Natural History. BA in geology from Antioch College, Ohio (1963). PhD in paleontology from Columbia University (1967), working on the land snail genus *Cerion* in the Bahamas — a research programme he continued for the rest of his life.
-
-Joined Harvard in 1967 as assistant professor of geology; became professor of zoology and Alexander Agassiz Professor of Zoology. Also held a position at the American Museum of Natural History. Diagnosed with peritoneal mesothelioma in 1982; survived twenty years beyond the diagnosis. Died 20 May 2002, aged sixty.
+He joined Harvard in 1967 as assistant professor of geology and became professor of zoology and Alexander Agassiz Professor of Zoology. He also held a position at the American Museum of Natural History. He was diagnosed with peritoneal mesothelioma in 1982 and survived twenty years beyond the diagnosis. He died on 20 May 2002, aged sixty.
 
 ---
 
 ## Punctuated equilibrium
 
-Proposed with Niles Eldredge in 1972 ("Punctuated Equilibria: An Alternative to Phyletic Gradualism"). The claim: the fossil record's dominant pattern — long periods of morphological stasis within species, interrupted by geologically rapid change associated with speciation — is not an artefact of incomplete preservation but a real biological phenomenon. In their phrase, stasis is data.
+Proposed with [Niles Eldredge](/positioning/persons/e/eldredge/) in 1972 ("Punctuated Equilibria: An Alternative to Phyletic Gradualism"). The claim: the fossil record's dominant pattern — long periods of morphological stasis within species, interrupted by geologically rapid change associated with speciation — is not an artefact of incomplete preservation but a real biological phenomenon. In their phrase, stasis is data.
 
 The theory challenged the gradualist expectation built into the Modern Synthesis — that [evolution](/positioning/subjects/e/evolution/) proceeds by the slow, steady accumulation of small changes within lineages. Drawing on [Ernst Mayr](/positioning/persons/m/mayr/)'s theory of allopatric speciation, Gould and Eldredge argued that most change occurs in small peripheral populations during speciation events, and that species, once established, are resistant to change. The implication is that speciation and anagenesis (within-lineage change) are partly decoupled: a species can persist for millions of years without significant morphological evolution.
 

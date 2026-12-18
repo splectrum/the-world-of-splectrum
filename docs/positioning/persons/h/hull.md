@@ -9,17 +9,11 @@ description: "American philosopher of biology: Science as a Process, the replica
 
 # David Hull (1935–2010)
 
-Hull applied Darwinian selection theory to the [evolution](/positioning/subjects/e/evolution/) of science itself. *Science as a Process: An Evolutionary Account of the Social and Conceptual Development of Science* (1988) argued that scientific change is genuinely selective — that theories, methods, and research programmes compete, replicate, and are differentially retained in a process structurally analogous to biological evolution. The claim is not a loose metaphor: Hull developed the replicator-interactor framework (generalising [Dawkins](/positioning/persons/d/dawkins/)' replicator-vehicle distinction) and showed that it applies to the units of scientific change as rigorously as to biological populations. He was also a leading philosopher of biology in his own right — his species-as-individuals thesis (that species are not natural kinds but historical individuals) reshaped the metaphysics of biology and connected the philosophy of biology to the philosophy of science in ways that remain productive.
-
----
-
-## Life
-
-Born 15 June 1935 in Evanston, Illinois. Undergraduate at Illinois Wesleyan University. PhD in the history and philosophy of science at Indiana University (1964), under [Norwood Russell Hanson](https://en.wikipedia.org/wiki/Norwood_Russell_Hanson). Taught at the University of Wisconsin-Milwaukee (1964–84), then Northwestern University (1984–2010). Founding member of the International Society for the History, Philosophy, and Social Studies of Biology (ISHPSSB), the professional society that institutionalised the philosophy of biology as a field.
+David Hull, the philosopher of biology who applied Darwinian selection theory to the [evolution](/positioning/subjects/e/evolution/) of science itself, was born on 15 June 1935 in Evanston, Illinois. He was an undergraduate at Illinois Wesleyan University and took his PhD in the history and philosophy of science at Indiana University (1964), under [Norwood Russell Hanson](https://en.wikipedia.org/wiki/Norwood_Russell_Hanson). He taught at the University of Wisconsin-Milwaukee (1964–84), then Northwestern University (1984–2010). He was a founding member of the International Society for the History, Philosophy, and Social Studies of Biology (ISHPSSB), the professional society that institutionalised the philosophy of biology as a field.
 
 Hull was a participant-observer in the scientific communities he studied. *Science as a Process* was based on years of fieldwork — attending conferences, reading correspondence, interviewing scientists, tracking the fate of ideas through citation networks — within the systematics community, where the cladistics revolution of the 1970s and 1980s provided a live case study of scientific change. The book's empirical detail is unusual for a philosophical work and is part of what gives its arguments force.
 
-Died 11 August 2010 in Evanston, Illinois.
+He died on 11 August 2010 in Evanston, Illinois.
 
 ---
 
@@ -27,7 +21,7 @@ Died 11 August 2010 in Evanston, Illinois.
 
 *Science as a Process* (1988) argues that the conceptual development of science is a selection process in the same structural sense as biological evolution. The argument has three components:
 
-**The replicator-interactor framework.** Hull generalises Dawkins' replicator-vehicle distinction into a more abstract framework. A *replicator* is any entity whose structure is passed on in successive replications (genes in biology, ideas or memes in culture, theoretical claims in science). An *interactor* is any entity that interacts as a cohesive whole with its environment in a way that causes differential replication (organisms in biology, scientists or research groups in science). Selection is the process in which the differential success of interactors causes the differential replication of replicators. The framework is substrate-neutral: it applies wherever the replicator-interactor structure is instantiated.
+**The replicator-interactor framework.** Hull generalises [Dawkins](/positioning/persons/d/dawkins/)' replicator-vehicle distinction into a more abstract framework. A *replicator* is any entity whose structure is passed on in successive replications (genes in biology, ideas or memes in culture, theoretical claims in science). An *interactor* is any entity that interacts as a cohesive whole with its environment in a way that causes differential replication (organisms in biology, scientists or research groups in science). Selection is the process in which the differential success of interactors causes the differential replication of replicators. The framework is substrate-neutral: it applies wherever the replicator-interactor structure is instantiated.
 
 **The case study.** Hull documents the cladistics revolution in systematics — the displacement of traditional (phenetic and evolutionary) classification by [Willi Hennig](https://en.wikipedia.org/wiki/Willi_Hennig)'s cladistic method, which classifies organisms strictly by shared derived characters (synapomorphies) rather than by overall similarity. Hull traces how the idea propagated through particular scientists, institutions, journals, and controversies — showing that the social process (who trained whom, who controlled which journals, which personalities clashed) and the conceptual process (which method produces better classifications and why) are not separate but intertwined. Scientific change, on Hull's account, is driven by ambition, credit, and institutional competition as much as by evidence and argument — but the social and the epistemic are not opposed; they are the same selection process viewed from different angles.
 

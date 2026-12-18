@@ -9,13 +9,7 @@ description: "Friedrich Schleiermacher, founder of general hermeneutics: grammat
 
 # Friedrich Schleiermacher (1768–1834)
 
-Schleiermacher proposed that understanding has a general structure. Before him, interpretation was a collection of separate disciplines — one set of rules for scripture, another for classical texts, another for law. Schleiermacher argued that beneath these regional crafts lies a single art: hermeneutics as the art of understanding any discourse whatever, spoken or written, ancient or modern, sacred or secular. He gave that art two sides — a grammatical interpretation that works from the shared structure of a language, and a psychological interpretation that works toward the individual mind of the author — and held that misunderstanding, not understanding, is what happens of its own accord, so that understanding must be willed and sought at every point. In theology he made a parallel move: religion is neither a kind of knowledge nor a kind of morality but a province of its own, rooted in feeling. He is read both as the founder of modern hermeneutics and as the founder of modern Protestant theology.
-
----
-
-## Life
-
-Born 21 November 1768 in Breslau, Prussian Silesia (now Wrocław, Poland), the son of a Reformed army chaplain. He was educated in the schools of the Moravian Brethren (the Herrnhuter) — first at Niesky, then at the seminary at Barby — whose intense, feeling-centred piety marked him for life even after he broke with their doctrine in a crisis of faith and left to study at the University of Halle (1787–1790). Of that break he later wrote that he had become "a Moravian again, only of a higher order."
+Friedrich Schleiermacher, the theologian of *On Religion* (1799) and of general hermeneutics, was born on 21 November 1768 in Breslau, Prussian Silesia (now Wrocław, Poland), the son of a Reformed army chaplain. He was educated in the schools of the Moravian Brethren (the Herrnhuter) — first at Niesky, then at the seminary at Barby — whose intense, feeling-centred piety marked him for life even after he broke with their doctrine in a crisis of faith and left to study at the University of Halle (1787–1790). Of that break he later wrote that he had become "a Moravian again, only of a higher order."
 
 He took orders and served as a chaplain at the Charité hospital in Berlin from 1796. There he entered the circle of early German Romanticism, sharing lodgings for a time with [Friedrich Schlegel](https://en.wikipedia.org/wiki/Friedrich_Schlegel) and contributing to the *Athenaeum*. With Schlegel he planned a complete German translation of Plato; the project fell to Schleiermacher, who carried it out across 1804–1828 — a landmark of German classical scholarship, organised to show the dialogues as a developing philosophical whole rather than a set of isolated works.
 
@@ -25,7 +19,7 @@ After a period as university preacher and professor at Halle (from 1804), disrup
 
 ## General hermeneutics
 
-Schleiermacher's decisive step was to generalise. The interpretive traditions he inherited were *special* hermeneutics — bodies of rules tied to particular kinds of text. He proposed instead a *general* hermeneutics that applies equally to all of them, because all are instances of one thing: a person bringing thought to language and another person understanding it. Hermeneutics becomes the art (*Kunstlehre*) of reconstructing that act.
+Schleiermacher's decisive step was to generalise. The interpretive traditions he inherited were *special* hermeneutics — bodies of rules tied to particular kinds of text: one set of rules for scripture, another for classical texts, another for law. He proposed instead a *general* hermeneutics that applies equally to all of them — to any discourse whatever, spoken or written, ancient or modern, sacred or secular — because all are instances of one thing: a person bringing thought to language and another person understanding it. Hermeneutics becomes the art (*Kunstlehre*) of reconstructing that act.
 
 He made the inversion that defines the field. The naïve assumption is that understanding happens by itself and misunderstanding is the occasional exception. Schleiermacher reversed it: "misunderstanding occurs as a matter of course, and so understanding must be willed and sought at every point." Interpretation is not a repair undertaken when communication breaks down; it is the constant, active labour that understanding always requires.
 

@@ -9,15 +9,9 @@ description: "American mineralogist and astrobiologist: mineral evolution, the e
 
 # Robert Hazen (1948–)
 
-Hazen is a mineralogist and astrobiologist whose central contribution is the claim that minerals have an evolutionary history — that Earth's mineral diversity is not a static inventory but the product of a sequence of geological, chemical, and biological processes accumulating over deep time. His evolutionary system of mineralogy reframes the mineral kingdom as a historical record: each mineral species exists because the conditions for its formation had to be built up, step by step, over billions of years. The programme shares structural ground with [assembly theory](/positioning/subjects/a/assembly-theory/) — both hold that construction history is materially load-bearing for complex objects — and the [exchange between Hazen and the assembly theory team](/positioning/subjects/a/assembly-theory/the-mineral-exchange/) over the biosignature threshold is a substantive engagement that has sharpened both sides.
+Robert Hazen, the mineralogist and astrobiologist of mineral evolution, was born on 1 November 1948. He took a BS (1970) and SM (1971) in geology from MIT and a PhD in mineralogy and crystallography from Harvard University (1975), with thesis work on olivine crystal physics under Charles Burnham. He did postdoctoral research at Cambridge University. He joined the Carnegie Institution for Science (Geophysical Laboratory, now Earth and Planets Laboratory) in 1976 and has been senior staff scientist since 1978. He was Clarence Robinson Professor of Earth Sciences at George Mason University (1989–2019) and is now emeritus. He was Executive Director of the Deep Carbon Observatory (2008–2019), a decade-long international collaboration studying carbon's role in Earth. He is a Fellow of the American Association for the Advancement of Science.
 
----
-
-## Life
-
-Born 1 November 1948. BS (1970) and SM (1971) in geology from MIT. PhD in mineralogy and crystallography from Harvard University (1975), with thesis work on olivine crystal physics under Charles Burnham. Postdoctoral research at Cambridge University. Joined the Carnegie Institution for Science (Geophysical Laboratory, now Earth and Planets Laboratory) in 1976; senior staff scientist since 1978. Clarence Robinson Professor of Earth Sciences, Emeritus, at George Mason University (1989–2019). Executive Director of the Deep Carbon Observatory (2008–2019), a decade-long international collaboration studying carbon's role in Earth. Fellow of the American Association for the Advancement of Science.
-
-Also a professional trumpet player — he performed with Washington-area orchestras and as an extra trumpeter with major ensembles, an unusual dual career that predates his scientific prominence.
+He is also a professional trumpet player — he performed with Washington-area orchestras and as an extra trumpeter with major ensembles, an unusual dual career that predates his scientific prominence.
 
 ---
 
@@ -55,7 +49,7 @@ A 2023 *PNAS* paper, "On the roles of function and selection in evolving systems
 
 ## The assembly theory exchange
 
-Hazen and collaborators challenged the biosignature threshold of assembly theory, developed by [Lee Cronin](/positioning/persons/c/cronin/) and [Sara Walker](/positioning/persons/w/walker/), by calculating assembly indices for inorganic mineral subunits — ewingite, ilmajokite, and others — and finding values up to 21, above the threshold of 15 that assembly theory proposes as the cut between biotic and abiotic complexity. The [mineral exchange](/positioning/subjects/a/assembly-theory/the-mineral-exchange/) carries the full three-round debate.
+Hazen and collaborators challenged the biosignature threshold of [assembly theory](/positioning/subjects/a/assembly-theory/), developed by [Lee Cronin](/positioning/persons/c/cronin/) and [Sara Walker](/positioning/persons/w/walker/), by calculating assembly indices for inorganic mineral subunits — ewingite, ilmajokite, and others — and finding values up to 21, above the threshold of 15 that assembly theory proposes as the cut between biotic and abiotic complexity. The [mineral exchange](/positioning/subjects/a/assembly-theory/the-mineral-exchange/) carries the full three-round debate.
 
 The exchange is productive rather than merely adversarial. Hazen's evolutionary mineralogy and assembly theory share the structural claim that construction history is materially significant for complex objects. They disagree on where the biosignature cut falls and whether the threshold transfers across chemical regimes (organic covalent molecules vs inorganic mineral structures). The deeper question — whether geological processes can produce complexity on the same scale as biological selection — remains open.
 

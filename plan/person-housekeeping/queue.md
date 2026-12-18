@@ -341,7 +341,30 @@ Linked only from other person or subject pages. Last in the cycle, or raised und
 | [Stephen Wolfram (1959–)](/positioning/persons/w/wolfram/) | 2026-06-13 | critics unnamed throughout (closers 9) |
 | [Sewall Wright (1889–1988)](/positioning/persons/w/wright/) | 2026-05-26 | "anticipated" l.62 (gaps run); "Defenders argue" unnamed (closers 9) |
 | [V. C. Wynne-Edwards (1906–1997)](/positioning/persons/w/wynne-edwards/) | 2026-05-26 | site review A9: unlinked; hook: group selection, to be linked from the subject or ring that uses it; Maynard Smith (1964) and Lack as respondents, unchecked; "Wilson person page" links E. O. Wilson, the revival is D. S. Wilson's (closer pilot) |
-| [Hector Zenil (1979–)](/positioning/persons/z/zenil/) | 2026-05-26 | "since 2022" in the lead against "since 2024" in the body; the 2025 reply claims more than we give (a different complexity class); paper of 2018 in *Royal Society Open Science* missing (closers 9) |
+| [Hector Zenil (1979–)](/positioning/persons/z/zenil/) | 2026-05-26 | the 2025 reply claims more than we give (a different complexity class); paper of 2018 in *Royal Society Open Science* missing (closers 9) |
+
+## Flags from the summary sweep (2026-12-17)
+
+Backing gaps and source checks the sweep turned up; for each person's round, or the subject round that brings them.
+
+- **Margulis**: the post *Life, Alive or What* and `subjects/l/life/definitions.md` quote "To be alive, an entity must first be autopoietic…"; not on her page.
+- **Maxwell**: the post *Maxwell's Demon* has "December 1867" and "to pick a hole"; the page has 1867 and an undated letter to Tait.
+- **Mayr**: `metaphilosophy/western/philosophy-and-the-special-sciences.md` has his 1969 "philosophy of physics" complaint; not on his page.
+- **MacIntyre**: `aristotle.md` credits Foot and MacIntyre with a neo-Aristotelian naturalism; his page does not state it.
+- **Broad**: `emergence/the-principals.md` l.14 "most careful founding statement"; the page no longer carries the verdict.
+- **Alexander**: `emergence/the-types.md` l.20 says "natural piety" is his phrase; his page gives it to Wordsworth.
+- **Lewontin**: "anticipated niche construction theory … by nearly two decades" is a priority claim in page voice.
+- **Locke**: "the *Two Treatises* provided the philosophical framework for the Glorious Revolution", at source.
+- **Lyotard**: the body never names *The Postmodern Condition* (1979), only Key works.
+- **T. H. Morgan**: "Thomas was a nephew of the Confederate general John Hunt Morgan" (the old note was ambiguous) and the father's name ("Charles Hunt Morgan"; probably Charlton), at source.
+- **Putnam**: the brain in a vat is in the description and Key works, but no section treats it.
+- **J. A. Wheeler**: the life puts the liquid-drop model with Bohr in Copenhagen 1934–35; the Bohr–Wheeler fission paper is 1939.
+- **Wong**: the SEP link on the name is the moral-relativism entry, not one on Wong.
+- **Spinoza**: "Fichte took this and made it dynamic" (determination is negation); `fichte.md` says nothing of it.
+- **Simpson**: Arizona "after retirement from Harvard" (1967–82) against Harvard (1959–70).
+- **Sumner**: "The drunkard in the gutter…", wording at source ("A drunkard"?).
+- **Sperber**: the present and past tenses of his posts are the sweep's; currency to check.
+- **Watson, Skinner**: the Britannica links on the names return 403 to scripts; check in a browser.
 
 ## Flags on subject pages (for the subject rounds)
 

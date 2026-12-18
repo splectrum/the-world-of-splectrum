@@ -9,19 +9,15 @@ description: "John Tooby, founder of evolutionary psychology: the adapted mind, 
 
 # John Tooby (1952–2023)
 
-Tooby was an evolutionary anthropologist and biologist who, with [Leda Cosmides](/positioning/persons/c/cosmides/), built the theoretical framework of evolutionary psychology. Where Cosmides contributed the experimental programme (the cheater-detection experiments, the Wason selection task), Tooby contributed the biological and theoretical architecture: the concept of the environment of evolutionary adaptedness (EEA), the critique of the Standard Social Science Model (SSSM), and the argument that the mind's architecture is a product of natural selection operating on ancestral problems. *The Adapted Mind* (1992) is the joint programmatic statement. Tooby's theoretical contributions give the field its conceptual foundations — its claims about what the mind is (a collection of evolved, domain-specific modules), what it is for (solving recurrent adaptive problems), and what the alternative (the SSSM) gets wrong.
+John Tooby, the evolutionary anthropologist and biologist of *The Adapted Mind* (1992), was born in 1952. He was an undergraduate at Harvard and took his PhD in biological anthropology at Harvard (1989), under [Irven DeVore](https://en.wikipedia.org/wiki/Irven_DeVore), a primatologist and human behavioural ecologist. The training in biological anthropology — evolutionary theory applied to human behaviour, primate ecology, hunter-gatherer studies — gave Tooby the biological grounding that distinguishes evolutionary psychology from earlier attempts to apply evolution to human behaviour (sociobiology, ethology).
 
----
-
-## Life
-
-Born 1952. Undergraduate at Harvard. PhD in biological anthropology at Harvard (1989), under [Irven DeVore](https://en.wikipedia.org/wiki/Irven_DeVore), a primatologist and human behavioural ecologist. The training in biological anthropology — evolutionary theory applied to human behaviour, primate ecology, hunter-gatherer studies — gave Tooby the biological grounding that distinguishes evolutionary psychology from earlier attempts to apply evolution to human behaviour (sociobiology, ethology).
-
-Professor of anthropology at the University of California, Santa Barbara (1990–2023), where he and Cosmides co-directed the Center for Evolutionary Psychology. Tooby was the more theoretically ambitious of the two — his papers develop the conceptual architecture of the field, argue for its necessity, and engage with its critics at the foundational level. Died 10 November 2023.
+He was professor of anthropology at the University of California, Santa Barbara (1990–2023), where he and [Leda Cosmides](/positioning/persons/c/cosmides/) co-directed the Center for Evolutionary Psychology. Tooby was the more theoretically ambitious of the two — his papers develop the conceptual architecture of the field, argue for its necessity, and engage with its critics at the foundational level. He died on 10 November 2023.
 
 ---
 
 ## The theoretical framework
+
+Where Cosmides contributed the experimental programme (the cheater-detection experiments, the Wason selection task), Tooby contributed the biological and theoretical architecture: the concept of the environment of evolutionary adaptedness (EEA), the critique of the Standard Social Science Model (SSSM), and the argument that the mind's architecture is a product of natural selection operating on ancestral problems. *The Adapted Mind* (1992) is the joint programmatic statement.
 
 **The environment of evolutionary adaptedness (EEA).** The mind's evolved architecture was shaped not by the modern world but by the ancestral environments in which human ancestors lived for the vast majority of evolutionary history — primarily the Pleistocene (roughly 2.6 million to 12,000 years ago). The EEA is not a single place or time but a statistical composite: the set of selection pressures that recurred with sufficient frequency and duration to shape the design of cognitive mechanisms. The concept does not require detailed reconstruction of any specific ancestral environment; it requires only that certain problems (finding food, avoiding predators, maintaining alliances, detecting cheaters, selecting mates) were recurrent and fitness-relevant.
 

@@ -9,15 +9,13 @@ description: "Roland Barthes, the critic who turned semiology on everyday cultur
 
 # Roland Barthes (1915–1980)
 
-Barthes was the writer who carried semiology onto the whole surface of modern culture — wrestling matches, advertisements, food, fashion, photographs — reading the everyday for the signs by which a society makes its contingent arrangements look natural. Across a restless career he moved from structural analysis toward the writer's and reader's pleasure, never settling into a single method.
-
-[Roland Barthes](https://en.wikipedia.org/wiki/Roland_Barthes) (1915–1980), French literary theorist, critic, and essayist, born in Cherbourg. Tuberculosis interrupted his education and kept him out of the wartime academic track; he taught abroad before returning to France and finding his place at the margins of the university, latterly at the Collège de France, where a chair in literary semiology was created for him in 1977. He died in 1980 after being struck by a laundry van in Paris. He belongs to no one school — he passed through and past structuralism — but his books became, each in turn, events in French intellectual life.
+[Roland Barthes](https://en.wikipedia.org/wiki/Roland_Barthes), the French literary theorist, critic, and essayist of *Mythologies* (1957), was born in Cherbourg in 1915. Tuberculosis interrupted his education and kept him out of the wartime academic track; he taught abroad before returning to France and finding his place at the margins of the university, latterly at the Collège de France, where a chair in literary semiology was created for him in 1977. He died in 1980 after being struck by a laundry van in Paris. He belongs to no one school — he passed through and past structuralism — but his books became, each in turn, events in French intellectual life.
 
 ---
 
 ## Key concepts
 
-**Myth as a second-order system.** In *Mythologies* (1957) Barthes analysed myth as "a second-order semiological system": an ordinary sign — a photograph of a young soldier saluting the French flag — becomes in turn the signifier of a further, ideological meaning (the grandeur of empire), so that culture's loaded messages present themselves as innocent and natural. Myth is the operation by which history is dressed as nature.
+**Myth as a second-order system.** Barthes was the writer who carried semiology onto the whole surface of modern culture — wrestling matches, advertisements, food, fashion, photographs — reading the everyday for the signs by which a society makes its contingent arrangements look natural. In *Mythologies* (1957) he analysed myth as "a second-order semiological system": an ordinary sign — a photograph of a young soldier saluting the French flag — becomes in turn the signifier of a further, ideological meaning (the grandeur of empire), so that culture's loaded messages present themselves as innocent and natural. Myth is the operation by which history is dressed as nature.
 
 **Connotation.** The mechanism beneath myth is *connotation* — a second layer of signification riding on a first. Barthes drew the device from [Hjelmslev](https://en.wikipedia.org/wiki/Louis_Hjelmslev)'s planes of expression and content and elaborated it in *Elements of Semiology* (1964) and *The Fashion System* (1967), where he set out to read clothing as a structured language. *Elements* starts from [Saussure](/positioning/persons/s/saussure/)'s call for a general science of signs, with linguistics as one part, and proposes the inverse: semiology as a part of linguistics.
 

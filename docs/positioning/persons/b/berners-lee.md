@@ -9,13 +9,7 @@ description: "English computer scientist Tim Berners-Lee, inventor of the World 
 
 # Tim Berners-Lee (1955–)
 
-Sir Tim Berners-Lee is an English computer scientist, the inventor of the World Wide Web.
-
----
-
-## Life and career
-
-Born 8 June 1955 in London, he took a degree in physics from the University of Oxford (1976) and, while working as a contractor at [CERN](https://en.wikipedia.org/wiki/CERN), proposed an information-management system in March 1989. By late 1990 he had implemented the first version of the Web: the [HTTP](https://en.wikipedia.org/wiki/HTTP) protocol, the [HTML](https://en.wikipedia.org/wiki/HTML) markup language, the [URL](/positioning/subjects/u/uri/) addressing scheme, and the first web browser and server. The Web was released royalty-free in 1993, and in 1994 he founded the [World Wide Web Consortium](https://www.w3.org/) (W3C) to steward open web standards. With [Roy Fielding](/positioning/persons/f/fielding/) and others he wrote the HTTP/1.0 specification (1996) and the generic URI syntax (1998, revised 2005). He has since held positions at MIT and Oxford.
+Tim Berners-Lee, the English computer scientist who invented the World Wide Web, was born on 8 June 1955 in London. He took a degree in physics from the University of Oxford (1976) and, while working as a contractor at [CERN](https://en.wikipedia.org/wiki/CERN), proposed an information-management system in March 1989. By late 1990 he had implemented the first version of the Web: the [HTTP](https://en.wikipedia.org/wiki/HTTP) protocol, the [HTML](https://en.wikipedia.org/wiki/HTML) markup language, the [URL](/positioning/subjects/u/uri/) addressing scheme, and the first web browser and server. The Web was released royalty-free in 1993, and in 1994 he founded the [World Wide Web Consortium](https://www.w3.org/) (W3C) to steward open web standards. With [Roy Fielding](/positioning/persons/f/fielding/) and others he wrote the HTTP/1.0 specification (1996) and the generic URI syntax (1998, revised 2005). He has since held positions at MIT and Oxford.
 
 His later work centres on keeping the web open and returning control of data to users — the [semantic web](https://en.wikipedia.org/wiki/Semantic_Web) and linked data, and the [Solid](https://solidproject.org/) project for decentralised personal data. He was knighted in 2004, appointed to the Order of Merit in 2007, and received the 2016 [Turing Award](https://amturing.acm.org/award_winners/berners-lee_8087960.cfm) "for inventing the World Wide Web, the first web browser, and the fundamental protocols and algorithms allowing the Web to scale."
 
@@ -30,12 +24,6 @@ The Web Berners-Lee designed rests on a small set of pieces that fit together: a
 ## Keeping the web open
 
 Through the W3C and his later projects, Berners-Lee has worked to keep the web's standards open and to push back against the concentration of data in a few hands. The semantic web and linked data extend the addressing idea so that URIs name not only documents but things and relationships; the Solid project aims to give individuals control of their own data by separating it from the applications that use it. These are advocacy and design agendas as much as technical programmes.
-
----
-
-## Where his work sits
-
-Berners-Lee's contribution is the design of a small set of simple, open standards — URLs, HTTP, HTML — whose significance lies in their universality and in his insistence that they stay free and open; the web's scale is the consequence.
 
 ---
 

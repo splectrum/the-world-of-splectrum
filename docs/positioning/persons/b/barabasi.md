@@ -9,19 +9,13 @@ lastmod: 2026-05-25
 
 # Albert-László Barabási (1967–)
 
-Barabási showed that many real-world networks — the web, protein interactions, airline routes, citation patterns, social connections — share a common topology: a few nodes with very many connections (hubs) and many nodes with very few. The degree distribution follows a power law rather than the bell curve predicted by random-network theory. He called these scale-free networks and proposed a mechanism — preferential attachment — that generates them. The discovery helped establish network science as a discipline and gave [complex adaptive systems](/positioning/subjects/c/complex-adaptive-systems/) research a structural vocabulary for the interaction topologies on which adaptive dynamics play out.
-
----
-
-## Life
-
-Born 30 March 1967 in Csíkszereda (Miercurea Ciuc), Transylvania, Romania, to an ethnic Hungarian family. Studied physics at the University of Bucharest; PhD in physics from Boston University (1994). Faculty at the University of Notre Dame, where he built the network-science research group. Since 2007, Robert Gray Dodge Professor of Network Science and University Distinguished Professor at Northeastern University, Boston. Director of the Center for Complex Network Research. Founded and directs the Network Science Institute at Northeastern. External faculty at the Central European University, Budapest. Elected member of the National Academy of Sciences (2020).
+Albert-László Barabási, the network scientist of scale-free networks and preferential attachment, was born on 30 March 1967 in Csíkszereda (Miercurea Ciuc), Transylvania, Romania, to an ethnic Hungarian family. He studied physics at the University of Bucharest and took his PhD in physics from Boston University (1994). He was on the faculty at the University of Notre Dame, where he built the network-science research group. Since 2007 he has been Robert Gray Dodge Professor of Network Science and University Distinguished Professor at Northeastern University, Boston. He is director of the Center for Complex Network Research. He founded and directs the Network Science Institute at Northeastern, and is external faculty at the Central European University, Budapest. He was elected a member of the National Academy of Sciences (2020).
 
 ## Scale-free networks
 
-The foundational paper: Barabási and Réka Albert, "Emergence of Scaling in Random Networks" (*Science*, 1999). The observation: when Barabási's group mapped the topology of the World Wide Web, the degree distribution (the number of links per page) did not follow the Poisson distribution predicted by [Erdős](https://en.wikipedia.org/wiki/Paul_Erd%C5%91s)–[Rényi](https://en.wikipedia.org/wiki/Alfr%C3%A9d_R%C3%A9nyi) random-graph theory. Instead it followed a power law — a few pages had enormous numbers of links, most had very few, with no characteristic scale in between.
+The foundational paper: Barabási and Réka Albert, "Emergence of Scaling in Random Networks" (*Science*, 1999). The observation: when Barabási's group mapped the topology of the World Wide Web, the degree distribution (the number of links per page) did not follow the Poisson distribution predicted by [Erdős](https://en.wikipedia.org/wiki/Paul_Erd%C5%91s)–[Rényi](https://en.wikipedia.org/wiki/Alfr%C3%A9d_R%C3%A9nyi) random-graph theory. Instead it followed a power law — a few pages had enormous numbers of links, most had very few, with no characteristic scale in between. Barabási called these scale-free networks and proposed a mechanism — preferential attachment — that generates them.
 
-The same topology turned up in network after network: protein-protein interactions in cells, metabolic networks, the internet's physical infrastructure, airline routes, scientific citation patterns, actor collaboration networks. The ubiquity suggested a common generative mechanism rather than domain-specific explanations.
+The same topology turned up in network after network: protein-protein interactions in cells, metabolic networks, the internet's physical infrastructure, airline routes, scientific citation patterns, actor collaboration networks. The ubiquity suggested a common generative mechanism rather than domain-specific explanations. The discovery helped establish network science as a discipline and gave [complex adaptive systems](/positioning/subjects/c/complex-adaptive-systems/) research a structural vocabulary for the interaction topologies on which adaptive dynamics play out.
 
 ## Preferential attachment
 

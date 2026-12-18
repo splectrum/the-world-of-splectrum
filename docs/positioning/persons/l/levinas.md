@@ -9,9 +9,7 @@ description: "Levinas reversed the Western tradition by putting ethics before on
 
 # Emmanuel Levinas (1906–1995)
 
-Levinas reversed the priority of the entire Western philosophical tradition. Where philosophy from Aristotle through Heidegger placed ontology — the question of being — as the foundation from which everything else derives, Levinas argued that the ethical encounter with the Other is more fundamental. Before I ask "what is?", I am already addressed by someone who commands me not to kill. Ethics is first philosophy.
-
-[Emmanuel Levinas](https://plato.stanford.edu/entries/levinas/) (1906–1995). Born in Kaunas, Lithuania, into a Jewish family. Studied under [Husserl](/positioning/persons/h/husserl/) and [Heidegger](/positioning/persons/h/heidegger/) at Freiburg in 1928–29 — one of the first to bring phenomenology to France, co-translating, with Gabrielle Peiffer, Husserl's *Cartesian Meditations* in 1931. Naturalised French citizen. Spent 1940–45 as a prisoner of war; his father and brothers were murdered by the SS in Lithuania. After the war he directed the École Normale Israélite Orientale in Paris while developing the ethics of alterity. Academic career came late — professor at Poitiers (1964), Paris-Nanterre (1967), the Sorbonne (1973). His Talmudic readings, delivered annually from 1963, run alongside the philosophical works as a parallel register.
+[Emmanuel Levinas](https://plato.stanford.edu/entries/levinas/), the philosopher of the face of the Other, was born in Kaunas, Lithuania, in 1906, into a Jewish family. He studied under [Husserl](/positioning/persons/h/husserl/) and [Heidegger](/positioning/persons/h/heidegger/) at Freiburg in 1928–29 — one of the first to bring phenomenology to France, co-translating, with Gabrielle Peiffer, Husserl's *Cartesian Meditations* in 1931. He was a naturalised French citizen. He spent 1940–45 as a prisoner of war; his father and brothers were murdered by the SS in Lithuania. After the war he directed the École Normale Israélite Orientale in Paris while developing the ethics of alterity. His academic career came late — professor at Poitiers (1964), Paris-Nanterre (1967), the Sorbonne (1973). His Talmudic readings, delivered annually from 1963, run alongside the philosophical works as a parallel register. He died in 1995.
 
 ---
 
@@ -38,6 +36,8 @@ Levinas reversed the priority of the entire Western philosophical tradition. Whe
 Levinas was electrified by Heidegger at Freiburg: where Husserl seemed intellectualist, Heidegger offered engaged, incarnated philosophy. Then Heidegger declared for the Nazi Party. In "Reflections on the Philosophy of Hitlerism" (1934), Levinas argued — without naming Heidegger — that fascism was not an aberration but a coherent philosophical position: it celebrated finitude, embodiment, race, and blood as answers to the problem of human thrownness.
 
 "Heidegger is the greatest philosopher of the century, perhaps one of the very great philosophers of the millennium; but I am very pained by that because I can never forget what he was in 1933." Levinas kept what he needed — the critique of intellectualism, the insight that meaning precedes reflection, the analysis of moods as disclosive — and rejected the rest: the primacy of ontology, the solipsism of anxiety as privileged mood, and the implicit violence of a philosophy that subordinates ethics to the question of being.
+
+Levinas reversed the priority of the entire Western philosophical tradition. Where philosophy from Aristotle through Heidegger placed ontology — the question of being — as the foundation from which everything else derives, Levinas argued that the ethical encounter with the Other is more fundamental. Ethics is first philosophy.
 
 ---
 

@@ -9,15 +9,9 @@ description: "American paleontologist: punctuated equilibrium with Gould, hierar
 
 # Niles Eldredge (1943–)
 
-Eldredge is a paleontologist whose central contribution, with [Stephen Jay Gould](/positioning/persons/g/gould/), is the theory of punctuated equilibrium (1972): the claim that the fossil record's dominant pattern — long periods of morphological stasis within species, interrupted by geologically rapid change at speciation — is real biology, not artefact. Where Gould developed the theory's public face and its implications for contingency and hierarchy, Eldredge pursued its empirical foundations in his own trilobite work and developed its theoretical architecture: a dual hierarchy of genealogical and ecological systems whose interaction produces the macroevolutionary patterns the fossil record preserves. His programme has consistently argued that macroevolution — speciation, extinction, diversification — has its own patterns not fully reducible to the microevolutionary processes of the Modern Synthesis.
+Niles Eldredge, the paleontologist who with [Stephen Jay Gould](/positioning/persons/g/gould/) proposed the theory of punctuated equilibrium (1972), was born on 25 August 1943 in Brooklyn, New York. He took a BA from Columbia University (1965) and a PhD from Columbia (1969), working on Middle Devonian trilobites of the genus *Phacops* in eastern North America — the research programme that provided the empirical basis for punctuated equilibrium. The *Phacops* work demonstrated long periods of morphological stability within species, with change concentrated at speciation events identified by the appearance of new species with distinct eye-lens configurations.
 
----
-
-## Life
-
-Born 25 August 1943 in Brooklyn, New York. BA from Columbia University (1965). PhD from Columbia (1969), working on Middle Devonian trilobites of the genus *Phacops* in eastern North America — the research programme that provided the empirical basis for punctuated equilibrium. The *Phacops* work demonstrated long periods of morphological stability within species, with change concentrated at speciation events identified by the appearance of new species with distinct eye-lens configurations.
-
-Joined the American Museum of Natural History in 1969 as an assistant curator in the Department of Invertebrates; became curator and remained for his entire career. Also held adjunct appointments at Columbia, the City University of New York, and elsewhere. Served as chair of the AMNH invertebrate paleontology division and as a public voice for evolutionary biology and biodiversity conservation.
+He joined the American Museum of Natural History in 1969 as an assistant curator in the Department of Invertebrates; he became curator and remained for his entire career. He also held adjunct appointments at Columbia, the City University of New York, and elsewhere. He served as chair of the AMNH invertebrate paleontology division and as a public voice for evolutionary biology and biodiversity conservation.
 
 ---
 
@@ -35,7 +29,7 @@ The initial reception was heated. The Gould person page carries the fuller treat
 
 ## Hierarchy theory
 
-Eldredge's distinctive theoretical contribution beyond punctuated equilibrium. Developed across several books — *Unfinished Synthesis* (1985), *Macroevolutionary Dynamics* (1989), *Reinventing Darwin* (1995) — and a series of papers through the 2000s.
+Eldredge's distinctive theoretical contribution beyond punctuated equilibrium. Developed across several books — *Unfinished Synthesis* (1985), *Macroevolutionary Dynamics* (1989), *Reinventing Darwin* (1995) — and a series of papers through the 2000s. Where Gould developed punctuated equilibrium's public face and its implications for contingency and hierarchy, Eldredge pursued its empirical foundations in his own trilobite work and developed its theoretical architecture: a dual hierarchy of genealogical and ecological systems whose interaction produces the macroevolutionary patterns the fossil record preserves.
 
 The core idea: the biological world is organised as two parallel hierarchies that interact but are not reducible to each other.
 
@@ -43,7 +37,7 @@ The core idea: the biological world is organised as two parallel hierarchies tha
 
 **The ecological hierarchy** — organisms, populations, communities, regional biotas, the global biosphere — is the system of energy transfer and matter cycling. Organisms obtain energy, populations occupy niches, communities interact, ecosystems process matter and energy.
 
-The two hierarchies are linked at the level of the organism — organisms are both reproducing entities (genealogical) and economic entities (ecological) — but the higher levels are not the same. Species (genealogical) are not populations (ecological). Clades (genealogical) are not ecosystems (ecological). Macroevolutionary patterns — speciation, adaptive radiation, mass extinction — arise from the interaction between the two systems, not from extrapolating within-population dynamics upward. The dual hierarchy has been contested: gene-centric critics have argued that the genealogical and ecological levels are in principle reducible to gene-level dynamics, and that the hierarchy is a descriptive convenience rather than a causal architecture. Whether the levels have genuine causal autonomy or are bookkeeping categories remains debated.
+The two hierarchies are linked at the level of the organism — organisms are both reproducing entities (genealogical) and economic entities (ecological) — but the higher levels are not the same. Species (genealogical) are not populations (ecological). Clades (genealogical) are not ecosystems (ecological). Macroevolutionary patterns — speciation, adaptive radiation, mass extinction — arise from the interaction between the two systems, not from extrapolating within-population dynamics upward. Eldredge's programme has consistently argued that macroevolution has its own patterns not fully reducible to the microevolutionary processes of the Modern Synthesis. The dual hierarchy has been contested: gene-centric critics have argued that the genealogical and ecological levels are in principle reducible to gene-level dynamics, and that the hierarchy is a descriptive convenience rather than a causal architecture. Whether the levels have genuine causal autonomy or are bookkeeping categories remains debated.
 
 ---
 

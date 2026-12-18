@@ -9,13 +9,7 @@ lastmod: 2026-05-25
 
 # Thomas Schelling (1921–2016)
 
-Schelling showed that aggregate social patterns can arise from individual choices without anyone intending or even wanting the aggregate result. His segregation model — the most famous demonstration — showed that mild individual preferences for similar neighbours produce stark macro-level segregation. No one chooses segregation; everyone's small choices produce it. The insight is foundational for [complex adaptive systems](/positioning/subjects/c/complex-adaptive-systems/) and agent-based modeling: the gap between micro-motives and macro-behaviour is not a distortion to be explained away but the central phenomenon to be studied.
-
----
-
-## Life
-
-Born 14 April 1921 in Oakland, California. BA in economics from the University of California, Berkeley (1944); PhD in economics from Harvard (1951). Worked in the Marshall Plan administration in Europe and at the RAND Corporation. Faculty at Yale, then Harvard (1958–90), then the University of Maryland. Nobel Memorial Prize in Economics (2005, shared with [Robert Aumann](https://en.wikipedia.org/wiki/Robert_Aumann)) for "having enhanced our understanding of conflict and cooperation through game-theory analysis." Died 13 December 2016 in Bethesda, Maryland.
+Thomas Schelling, the economist and game theorist of *The Strategy of Conflict* (1960), was born on 14 April 1921 in Oakland, California. He earned a BA in economics from the University of California, Berkeley (1944) and a PhD in economics from Harvard (1951). He worked in the Marshall Plan administration in Europe and at the RAND Corporation. He was on the faculty at Yale, then Harvard (1958–90), then the University of Maryland. He received the Nobel Memorial Prize in Economics (2005, shared with [Robert Aumann](https://en.wikipedia.org/wiki/Robert_Aumann)) for "having enhanced our understanding of conflict and cooperation through game-theory analysis." He died on 13 December 2016 in Bethesda, Maryland.
 
 ## Focal points
 
@@ -31,7 +25,7 @@ Schelling's most influential result, developed in the late 1960s and published i
 
 The result: even with mild preferences, the grid rapidly segregates into large homogeneous clusters. The aggregate pattern (stark segregation) is far more extreme than any individual's preference (mild preference for some similarity). The demonstration is sharp because it does not invoke racism, prejudice, or institutional discrimination as explanations for segregation — it shows that segregation can arise from preferences that are individually innocuous.
 
-The model was originally run with pennies and nickels on a checkerboard. It became one of the first and most influential agent-based models, and it remains a canonical demonstration in CAS research: specify the micro-level rules, observe the macro-level outcome, and study the gap between them.
+The model was originally run with pennies and nickels on a checkerboard. It became one of the first and most influential agent-based models, and it remains a canonical demonstration in [complex adaptive systems](/positioning/subjects/c/complex-adaptive-systems/) research: specify the micro-level rules, observe the macro-level outcome, and study the gap between them.
 
 ## Micromotives and Macrobehavior
 

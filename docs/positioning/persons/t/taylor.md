@@ -9,17 +9,13 @@ description: "Charles Taylor, Canadian philosopher: Sources of the Self, languag
 
 # Charles Taylor (1931–)
 
-Taylor's project is a history of the modern identity — how the modern West came to experience the self as having inner depths, to find the good in ordinary life, and to hear a moral voice in its own nature. *Sources of the Self* (1989) tells that history through three facets: modern inwardness, the affirmation of ordinary life, and the expressivist idea of nature as an inner moral source. In *The Ethics of Authenticity* (1991) and "The Politics of Recognition" (1992) he takes up the ideal of authenticity and argues that identity is formed dialogically, so that it depends on recognition. Taylor insists the moral sources have to be articulated if they are to have force: they are real, but they need language to work.
-
-## Life
-
-Born in Montreal in 1931 into a bilingual family (English-speaking father, French-speaking mother). Educated at McGill University and then at Oxford as a Rhodes Scholar, where he studied with [Isaiah Berlin](/positioning/persons/b/berlin/). He spent most of his academic career at McGill and at All Souls College, Oxford, moving between the anglophone and francophone philosophical worlds — unusually at home in both analytic and Continental traditions. He ran for the Canadian federal parliament four times as a New Democratic Party candidate in the 1960s, losing each time, most famously to Pierre Trudeau in 1965. His political engagement — Québec nationalism, multiculturalism, secularism — runs through his philosophical work rather than sitting alongside it. He was awarded the Templeton Prize (2007) and the Kyoto Prize (2008).
+[Charles Taylor](https://en.wikipedia.org/wiki/Charles_Taylor_(philosopher)), the Canadian philosopher of *Sources of the Self* (1989), was born in Montreal in 1931 into a bilingual family (English-speaking father, French-speaking mother). He was educated at McGill University and then at Oxford as a Rhodes Scholar, where he studied with [Isaiah Berlin](/positioning/persons/b/berlin/). He spent most of his academic career at McGill and at All Souls College, Oxford, moving between the anglophone and francophone philosophical worlds — unusually at home in both analytic and Continental traditions. He ran for the Canadian federal parliament four times as a New Democratic Party candidate in the 1960s, losing each time, most famously to Pierre Trudeau in 1965. His political engagement — Québec nationalism, multiculturalism, secularism — runs through his philosophical work rather than sitting alongside it. He was awarded the Templeton Prize (2007) and the Kyoto Prize (2008).
 
 ---
 
 ## Sources of the Self
 
-[*Sources of the Self: The Making of the Modern Identity*](https://en.wikipedia.org/wiki/Sources_of_the_Self) (1989) is Taylor's central work. Its first part argues that moral frameworks are inescapable: to be a self is to be oriented in a space of questions about the good, through strong evaluations of what is worth wanting, and the moral sources behind those frameworks have to be articulated. The rest of the book tells the history of the modern identity through three facets, each given its own part.
+[*Sources of the Self: The Making of the Modern Identity*](https://en.wikipedia.org/wiki/Sources_of_the_Self) (1989) is Taylor's central work. Its first part argues that moral frameworks are inescapable: to be a self is to be oriented in a space of questions about the good, through strong evaluations of what is worth wanting, and the moral sources behind those frameworks have to be articulated if they are to have force — they are real, but they need language to work. The rest of the book tells the history of the modern identity through three facets, each given its own part.
 
 **Inwardness.** The idea that the self has an interior — not just beliefs and desires, but a depth that can be explored, expressed, or betrayed. Taylor traces this from Augustine (the turn inward as the road to God), through Descartes (the disengaged subject finding certainty within) and Locke, to Montaigne (the essays as self-exploration). The modern sense that "I have an inner life" is not a universal human experience — it was made, and the making can be told.
 
@@ -71,5 +67,5 @@ The key concept is the "buffered self" — the modern self that experiences itse
 - [*The Ethics of Authenticity*](https://en.wikipedia.org/wiki/The_Ethics_of_Authenticity) (1991) — authenticity as a genuine moral ideal, its trivialisations and recoveries
 - "The Politics of Recognition" (1992) — identity formed in dialogue, and the demand for recognition that follows from it
 - [*A Secular Age*](https://en.wikipedia.org/wiki/A_Secular_Age) (2007) — how the West moved from default belief to belief as one option among many
-- [*Philosophical Arguments*](https://en.wikipedia.org/wiki/Charles_Taylor_(philosopher)) (1995) — essays on language, agency, recognition, and cross-cultural understanding
+- *Philosophical Arguments* (1995) — essays on language, agency, recognition, and cross-cultural understanding
 - *The Language Animal: The Full Shape of the Human Linguistic Capacity* (2016) — the constitutive theory of language, the HHH tradition against the HLC tradition

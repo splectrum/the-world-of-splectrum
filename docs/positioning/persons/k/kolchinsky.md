@@ -9,15 +9,9 @@ description: "Theoretical physicist: semantic information defined through viabil
 
 # Artemy Kolchinsky
 
-Kolchinsky works at the join of nonequilibrium statistical physics and information theory, on two strands that are usually kept apart. The first is stochastic thermodynamics in its meaning-free form: what it costs, thermodynamically, to compute, to copy, to erase. The second is an attempt to define *semantic* information physically — to say which of the correlations a system carries about its environment actually matter to it, and to do so in terms of the system's own dynamics rather than goals an observer assigns. The second strand is what made his name outside physics; the first is where his output has been concentrated.
+Artemy Kolchinsky works at the join of nonequilibrium statistical physics and information theory. He took a B.A. from New York University (2004) and a Ph.D. in Informatics with a complex-systems focus and a minor in cognitive science from Indiana University, Bloomington (2015), supervised by Luis Rocha, with a dissertation on integration and modularity in complex systems. His early publications — biomedical text mining, brain connectomics with Olaf Sporns and colleagues — sit in cognitive science and network neuroscience rather than physics; the turn to statistical mechanics came later.
 
----
-
-## Life
-
-B.A. from New York University (2004); Ph.D. in Informatics with a complex-systems focus and a minor in cognitive science from Indiana University, Bloomington (2015), supervised by Luis Rocha, with a dissertation on integration and modularity in complex systems. His early publications — biomedical text mining, brain connectomics with Olaf Sporns and colleagues — sit in cognitive science and network neuroscience rather than physics; the turn to statistical mechanics came later.
-
-Program Postdoctoral Fellow at the Santa Fe Institute from 2015 to 2021, working with [David Wolpert](/positioning/persons/w/wolpert/). Project researcher at the Universal Biology Institute, University of Tokyo (2022–2023), with [Sosuke Ito](/positioning/persons/i/ito/). Marie Skłodowska-Curie Fellow at Universitat Pompeu Fabra in Barcelona (2023–2026), hosted by [Ricard Solé](/positioning/persons/s/sole/), on a project on the nonequilibrium thermodynamics of the origin of life. Since 2026 he has been a senior research scientist at XOR Labs in London, and his recent activity has run toward stochastic thermodynamics and questions adjacent to AI safety rather than toward semantic information.
+He was a Program Postdoctoral Fellow at the Santa Fe Institute from 2015 to 2021, working with [David Wolpert](/positioning/persons/w/wolpert/); a project researcher at the Universal Biology Institute, University of Tokyo (2022–2023), with [Sosuke Ito](/positioning/persons/i/ito/); and a Marie Skłodowska-Curie Fellow at Universitat Pompeu Fabra in Barcelona (2023–2026), hosted by [Ricard Solé](/positioning/persons/s/sole/), on a project on the nonequilibrium thermodynamics of the origin of life. Since 2026 he has been a senior research scientist at XOR Labs in London, and his recent activity has run toward stochastic thermodynamics and questions adjacent to AI safety rather than toward semantic information.
 
 ---
 
@@ -39,7 +33,7 @@ Program Postdoctoral Fellow at the Santa Fe Institute from 2015 to 2021, working
 
 ## Stochastic thermodynamics
 
-The larger and more continuous body of work, and the one where his recent output sits. It concerns the entropic costs of processes carried out by small, fluctuating systems: the thermodynamics of computation, of information processing, and of copying.
+The larger and more continuous body of work, and the one where his recent output sits, is stochastic thermodynamics in its meaning-free form: what it costs, thermodynamically, to compute, to copy, to erase. It concerns the entropic costs of processes carried out by small, fluctuating systems, information processing among them.
 
 With Wolpert he has worked on the thermodynamic costs of computation and of information flows; with Sosuke Ito and collaborators in Tokyo on information thermodynamics and its geometric formulations; with Solé's group in Barcelona on the thermodynamics of self-replication and the origin of life. His "Thermodynamic dissipation does not bound replicator growth and decay rates" (2024) argues against a widely discussed proposal of Jeremy England's that dissipation sets a bound on the ratio of replication to decay rates: a thermodynamically consistent replicator, Kolchinsky argues, cannot exhibit both first-order growth and first-order decay back into its own reactants, so the two quantities the bound relates cannot coexist as the derivation requires. The paper is careful that the objection is to a particular application rather than to the framework: he calls the original proposal stimulating and elegant, and notes a related point raised earlier by Saakian and Qian.
 

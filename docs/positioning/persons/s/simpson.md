@@ -9,27 +9,21 @@ description: "George Gaylord Simpson, American paleontologist, brought the fossi
 
 # George Gaylord Simpson (1902–1984)
 
-Simpson was a paleontologist who brought the fossil record into the Modern Synthesis. Paleontology had stood apart from the emerging synthesis of genetics and systematics because the fossil record seemed to tell a different story — large-scale patterns of origination, stasis, and extinction that did not obviously reduce to the gradual gene-frequency changes of population genetics. Simpson's *Tempo and Mode in Evolution* (1944) argued that the patterns visible in the fossil record are compatible with the population-genetic framework: the apparent discontinuities reflect incomplete preservation, variation in evolutionary rates, and the dynamics of small populations crossing between adaptive zones. The book made paleontology a full partner in the Synthesis rather than an awkward outlier.
+George Gaylord Simpson, the paleontologist who brought the fossil record into the Modern Synthesis, was born on 16 June 1902 in Chicago, Illinois. He grew up in Denver, Colorado. He was an undergraduate at the University of Colorado (BA, 1922), then went to Yale University (PhD, 1926) under [Richard Swann Lull](https://en.wikipedia.org/wiki/Richard_Swann_Lull), studying Mesozoic mammals. Simpson's doctoral work established his lifelong focus: the evolutionary history of mammals, particularly the early, poorly documented lineages.
 
----
+He was curator of fossil mammals and birds at the American Museum of Natural History in New York (1927–59). Under Simpson, the museum's mammalian paleontology collection became one of the world's most important. He led field expeditions to Patagonia (1930–31, 1933–34), collecting Tertiary mammal fossils in some of the most remote and physically demanding terrain in paleontology — work that gave him direct knowledge of the South American mammalian faunas whose biogeographic isolation would later inform his theoretical work.
 
-## Life
+He served in the U.S. Army during the Second World War (Military Intelligence, North Africa and Sicily, 1942–44). He was severely injured in a jeep accident in 1943; the long recovery period was when much of *Tempo and Mode* was written.
 
-Born 16 June 1902 in Chicago, Illinois. Grew up in Denver, Colorado. Undergraduate at the University of Colorado (BA, 1922), then Yale University (PhD, 1926) under [Richard Swann Lull](https://en.wikipedia.org/wiki/Richard_Swann_Lull), studying Mesozoic mammals. Simpson's doctoral work established his lifelong focus: the evolutionary history of mammals, particularly the early, poorly documented lineages.
-
-Curator of fossil mammals and birds at the American Museum of Natural History in New York (1927–59). Under Simpson, the museum's mammalian paleontology collection became one of the world's most important. He led field expeditions to Patagonia (1930–31, 1933–34), collecting Tertiary mammal fossils in some of the most remote and physically demanding terrain in paleontology — work that gave him direct knowledge of the South American mammalian faunas whose biogeographic isolation would later inform his theoretical work.
-
-Served in the U.S. Army during the Second World War (Military Intelligence, North Africa and Sicily, 1942–44). Severely injured in a jeep accident in 1943; the long recovery period was when much of *Tempo and Mode* was written.
-
-Alexander Agassiz Professor of Vertebrate Paleontology at Harvard's Museum of Comparative Zoology (1959–70). After retirement from Harvard, professor at the University of Arizona (1967–82). National Medal of Science (1965). Died 6 October 1984 in Tucson, Arizona.
+He was Alexander Agassiz Professor of Vertebrate Paleontology at Harvard's Museum of Comparative Zoology (1959–70). After retirement from Harvard, he was professor at the University of Arizona (1967–82). He received the National Medal of Science (1965). He died on 6 October 1984 in Tucson, Arizona.
 
 ---
 
 ## Tempo and Mode in Evolution
 
-The 1944 book that reconciled paleontology with population genetics. Simpson organised the problem around two variables: tempo (how fast evolution proceeds) and mode (the population-genetic processes responsible).
+The 1944 book that reconciled paleontology with population genetics. Paleontology had stood apart from the emerging synthesis of genetics and systematics because the fossil record seemed to tell a different story — large-scale patterns of origination, stasis, and extinction that did not obviously reduce to the gradual gene-frequency changes of population genetics. Simpson organised the problem around two variables: tempo (how fast [evolution](/positioning/subjects/e/evolution/) proceeds) and mode (the population-genetic processes responsible).
 
-**Rates of [evolution](/positioning/subjects/e/evolution/).** Simpson systematised the observation that evolution does not proceed at a uniform rate. He distinguished three rate categories:
+**Rates of evolution.** Simpson systematised the observation that evolution does not proceed at a uniform rate. He distinguished three rate categories:
 
 - *Bradytely*: very slow evolution. "Living fossils" — lineages that persist with little morphological change over long periods. The opossum, the horseshoe crab, the coelacanth.
 - *Horotely*: the average or modal rate — the rate at which most lineages evolve most of the time.
@@ -39,7 +33,7 @@ The rate variation is not random; it correlates with ecological circumstance. Br
 
 **Quantum evolution.** Simpson's most original and most contested concept. He proposed that when a small, peripheral population is displaced from one adaptive zone, it may cross a maladaptive intermediate zone so rapidly — under intense selection and strong drift — that the transition leaves little or no fossil record. The result is an apparent morphological "jump" between adaptive zones. Simpson intended quantum evolution to explain the gaps in the fossil record without invoking saltation (macromutations producing new types in a single step). The crossing is still Darwinian — natural selection and drift operating on normal genetic variation — but the rate is so high and the population so small that the intermediates are effectively invisible. [Eldredge](/positioning/persons/e/eldredge/) and [Gould](/positioning/persons/g/gould/)'s punctuated equilibrium supplied a more rigorous mechanism (ordinary speciation in small peripheral isolates, followed by stasis in the main population), but their debt to Simpson's intuition — that the important events happen in small populations at rates the fossil record cannot resolve — is acknowledged.
 
-**Compatibility, not identity.** Simpson's central claim was that the patterns in the fossil record are compatible with population genetics, not that they are deducible from it. He did not argue that paleontologists could derive macroevolutionary patterns from microevolutionary theory; he argued that the two were not in contradiction. This was a weaker claim than some Synthesis advocates made — and it was the claim that came under pressure a generation later.
+**Compatibility, not identity.** Simpson's central claim was that the patterns in the fossil record are compatible with population genetics, not that they are deducible from it. The apparent discontinuities, he argued, reflect incomplete preservation, variation in evolutionary rates, and the dynamics of small populations crossing between adaptive zones. He did not argue that paleontologists could derive macroevolutionary patterns from microevolutionary theory; he argued that the two were not in contradiction. This was a weaker claim than some Synthesis advocates made — and it was the claim that came under pressure a generation later.
 
 ---
 

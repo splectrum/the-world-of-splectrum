@@ -9,13 +9,7 @@ lastmod: 2026-09-14
 
 # Ilya Prigogine (1917–2003)
 
-Prigogine showed that order can arise far from equilibrium — that systems driven by the throughflow of energy and matter can spontaneously organise into structured patterns that classical thermodynamics cannot account for. The work earned him the Nobel Prize in Chemistry (1977) and reframed the relationship between thermodynamics and biology: life is not an improbable violation of the second law but a natural expression of what dissipative systems do. His later work argued that irreversibility — time's arrow — is constitutive of nature rather than a statistical artefact imposed on time-symmetric fundamental laws, a claim that has been contested in detail.
-
----
-
-## Life
-
-Born 25 January 1917 in Moscow. His family left Russia in 1921, lived in Germany briefly, and settled in Belgium in 1929. Prigogine became a Belgian citizen and spent his career at the Université Libre de Bruxelles (ULB), where he founded the Centre for Statistical Mechanics and Thermodynamics. He held a joint appointment at the University of Texas at Austin from 1967, directing the Ilya Prigogine Center for Studies in Statistical Mechanics and Complex Systems. Nobel Prize in Chemistry, 1977, for his work on dissipative structures. Viscount, created by King Albert II of Belgium. Died 28 May 2003 in Brussels.
+Ilya Prigogine, the physical chemist of dissipative structures, was born on 25 January 1917 in Moscow. His family left Russia in 1921, lived in Germany briefly, and settled in Belgium in 1929. Prigogine became a Belgian citizen and spent his career at the Université Libre de Bruxelles (ULB), where he founded the Centre for Statistical Mechanics and Thermodynamics. He held a joint appointment at the University of Texas at Austin from 1967, directing the Ilya Prigogine Center for Studies in Statistical Mechanics and Complex Systems. He received the Nobel Prize in Chemistry in 1977 for his work on dissipative structures. He was created Viscount by King Albert II of Belgium. He died on 28 May 2003 in Brussels.
 
 ## Non-equilibrium thermodynamics
 
@@ -35,7 +29,7 @@ The canonical example: [Bénard convection](https://en.wikipedia.org/wiki/Raylei
 
 Other examples: the [Belousov-Zhabotinsky reaction](https://en.wikipedia.org/wiki/Belousov%E2%80%93Zhabotinsky_reaction) — a chemical oscillator that produces spatial and temporal patterns (travelling waves, spirals) in a well-mixed solution. [Laser](https://en.wikipedia.org/wiki/Laser) light — coherent emission arising from the cooperative behaviour of atoms driven far from equilibrium. Biological organisation itself — cells, organisms, ecosystems — maintained by the throughflow of energy from the environment.
 
-The conceptual move: the second law of thermodynamics says that entropy increases in isolated systems. Dissipative structures show that in open systems, local decreases in entropy (organisation) can be sustained by exporting entropy to the environment. Life is the most dramatic example: a local pocket of order maintained by the continuous processing of free energy.
+The conceptual move: the second law of thermodynamics says that entropy increases in isolated systems. Dissipative structures show that in open systems, local decreases in entropy (organisation) can be sustained by exporting entropy to the environment. Life is the most dramatic example: a local pocket of order maintained by the continuous processing of free energy. The dissipative-structures work reframed the relationship between thermodynamics and biology: life is not an improbable violation of the second law but a natural expression of what dissipative systems do.
 
 ## Order Out of Chaos
 

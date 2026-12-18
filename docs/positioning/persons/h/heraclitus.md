@@ -9,9 +9,7 @@ description: "Heraclitus saw flux and constancy as inseparable: the river stays 
 
 # Heraclitus (c. 535–c. 475 BCE)
 
-Heraclitus put constancy-through-flux at the centre of thinking two and a half thousand years ago. His river stays the same *because* the water flows — not despite it. What persists is not what stays put but what retains its form through change. His *logos* — the account that holds the flux together — has been claimed as foundational by traditions as different as dialectics, process philosophy, vitalism, and Stoic cosmology, each reading him differently.
-
-[Heraclitus](https://plato.stanford.edu/entries/heraclitus/) (c. 535–c. 475 BCE). Pre-Socratic philosopher from Ephesus. Known as "the Obscure" even in antiquity — his prose was deliberately dense, aphoristic, and layered with wordplay. Nothing survives as a complete work; what we have are roughly 130 fragments, quoted and paraphrased by later writers. Despite the fragmentary record, his influence runs through the entire history of Western philosophy. [Hegel](/positioning/persons/h/hegel/) claimed him as a predecessor. [Nietzsche](/positioning/persons/n/nietzsche/) called him the philosopher he felt closest to. [Heidegger](/positioning/persons/h/heidegger/) returned to him repeatedly. The Stoics adopted his *logos* as a cosmological principle.
+[Heraclitus](https://plato.stanford.edu/entries/heraclitus/) (c. 535–c. 475 BCE), the Pre-Socratic philosopher of flux and the *logos*, came from Ephesus. He was known as "the Obscure" even in antiquity — his prose was deliberately dense, aphoristic, and layered with wordplay. Nothing survives as a complete work; what we have are roughly 130 fragments, quoted and paraphrased by later writers. Despite the fragmentary record, his influence runs through the entire history of Western philosophy. [Hegel](/positioning/persons/h/hegel/) claimed him as a predecessor. [Nietzsche](/positioning/persons/n/nietzsche/) called him the philosopher he felt closest to. [Heidegger](/positioning/persons/h/heidegger/) returned to him repeatedly. The Stoics adopted his *logos* as a cosmological principle.
 
 ---
 
@@ -21,7 +19,7 @@ Heraclitus put constancy-through-flux at the centre of thinking two and a half t
 
 **Unity of opposites.** "The road up and the road down are one and the same." "Disease makes health pleasant; hunger, satiety; weariness, rest." Opposites do not merely coexist — they require each other. Each is what it is only through its relation to the other. Day and night, life and death, waking and sleeping — Heraclitus treated these not as contraries but as aspects of a single process.
 
-**Logos.** The word carries multiple meanings — account, reason, measure, proportion, discourse. For Heraclitus, the *logos* is what holds the flux together: the pattern that makes the world intelligible. "Although this *logos* holds always, humans always prove unable to understand it." It is shared and available to all, yet most people live as though they had a private understanding of their own.
+**Logos.** The word carries multiple meanings — account, reason, measure, proportion, discourse. For Heraclitus, the *logos* is what holds the flux together: the pattern that makes the world intelligible. "Although this *logos* holds always, humans always prove unable to understand it." It is shared and available to all, yet most people live as though they had a private understanding of their own. His *logos* has been claimed as foundational by traditions as different as dialectics, process philosophy, vitalism, and Stoic cosmology, each reading him differently.
 
 **Fire.** "This world-order, the same for all, no god or human made, but it was always, is, and will be: fire ever-living, kindled in measures, quenched in measures." Fire is the element that exists only by consuming and transforming: a symbol of change more than a stuff.
 

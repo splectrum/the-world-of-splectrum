@@ -9,13 +9,7 @@ lastmod: 2026-05-15
 
 # Peter Kropotkin (1842–1921)
 
-Kropotkin was a geographer, naturalist, and the foremost theorist of late-nineteenth-century anarchism. His *Mutual Aid: A Factor of Evolution* (1902) argued from natural history that cooperation is as much a factor in evolution as competition — a direct challenge to the reading of [Darwin](/positioning/persons/d/darwin/) that [Huxley](/positioning/persons/h/huxley/) had made prominent in Britain. His anarchist communism — voluntary federation, decentralised production, abolition of wage labour — was the constructive programme that followed. He was also a recognised physical geographer whose work on continental glaciation held independently of his politics.
-
----
-
-## Life
-
-Born 9 December 1842 in Moscow, the son of Prince Aleksey Petrovich Kropotkin. Educated at the Corps of Pages, the elite military academy in St Petersburg. From 1862 to 1867 he served as an army officer in Siberia, where he led geological and geographic expeditions in eastern Siberia, Manchuria, and the Amur region. The Siberian years gave him both his scientific formation — he worked through the Russian Geographical Society, contributing major work on the orography of Asia — and the first observations of animal cooperation in subarctic conditions that would later ground *Mutual Aid*.
+Peter Kropotkin, geographer, naturalist and theorist of late-nineteenth-century anarchism, was born on 9 December 1842 in Moscow, the son of Prince Aleksey Petrovich Kropotkin. He was educated at the Corps of Pages, the elite military academy in St Petersburg. From 1862 to 1867 he served as an army officer in Siberia, where he led geological and geographic expeditions in eastern Siberia, Manchuria, and the Amur region. The Siberian years gave him both his scientific formation — he worked through the Russian Geographical Society, contributing major work on the orography of Asia — and the first observations of animal cooperation in subarctic conditions that would later ground *Mutual Aid*.
 
 In 1871 he refused the secretaryship of the Russian Geographical Society and renounced his aristocratic position. In 1872 he visited the Jura Federation of watchmakers in Switzerland — voluntary cooperatives whose practice reinforced the anarchism that had been forming in Siberia. Back in St Petersburg he joined the Chaikovsky Circle and was arrested in 1874, imprisoned in the Peter and Paul Fortress.
 
@@ -27,7 +21,7 @@ Kropotkin's scientific reputation rests independently on his geographical work. 
 
 ## *Mutual Aid: A Factor of Evolution* (1902)
 
-Originally serialised in *The Nineteenth Century* (1890–96) as a reply to Huxley's "The Struggle for Existence in Human Society" (1888). Huxley had defended the view that nature is a war of each against all and that human moral progress consists in fighting against this natural tendency. Kropotkin argued from his own Siberian observations that the picture was incomplete: animal populations in subarctic conditions were limited primarily by climate, not by competition for food within the species. Cooperation — mutual defence, shared resources, collective behaviour — was as much a factor in survival as struggle.
+Originally serialised in *The Nineteenth Century* (1890–96) as a reply to [Huxley](/positioning/persons/h/huxley/)'s "The Struggle for Existence in Human Society" (1888) — a direct challenge to the reading of [Darwin](/positioning/persons/d/darwin/) that Huxley had made prominent in Britain. Huxley had defended the view that nature is a war of each against all and that human moral progress consists in fighting against this natural tendency. Kropotkin argued from his own Siberian observations that the picture was incomplete: animal populations in subarctic conditions were limited primarily by climate, not by competition for food within the species. Cooperation — mutual defence, shared resources, collective behaviour — was as much a factor in survival as struggle.
 
 *"Mutual aid is as much a law of nature as mutual struggle."*
 

@@ -9,11 +9,7 @@ description: "Martin Buber, Austrian-Israeli philosopher of dialogue, put relati
 
 # Martin Buber (1878–1965)
 
-Buber's central claim is that relation is not something a subject does — it is where the subject comes into being. The distinction between I-Thou and I-It is not a distinction between two kinds of object but between two modes of existence. In I-It, I experience the world as a collection of things to be used, known, categorised. In I-Thou, I stand in relation — a meeting in which neither party is reduced to an object of the other's experience. "All real living is meeting." The I of I-Thou is a different I from the I of I-It: the relation constitutes the self, not the other way around. This makes Buber's philosophy a philosophy of between (*das Zwischenmenschliche*) — the space of encounter that belongs to neither party alone.
-
-## Life
-
-Born in Vienna in 1878. His parents separated when he was three, and he was raised by his grandparents in Lemberg (now Lviv), where his grandfather Solomon Buber was a distinguished scholar of Midrash. The early dislocation — the "mismeeting" with his mother, as he later called it — marked his philosophical attention to presence and absence in encounter.
+[Martin Buber](https://plato.stanford.edu/entries/buber/), the philosopher of *I and Thou* (1923), was born in Vienna in 1878. His parents separated when he was three, and he was raised by his grandparents in Lemberg (now Lviv), where his grandfather Solomon Buber was a distinguished scholar of Midrash. The early dislocation — the "mismeeting" with his mother, as he later called it — marked his philosophical attention to presence and absence in encounter.
 
 He studied philosophy and art history in Vienna, Leipzig, Berlin, and Zurich. In his twenties he was active in the Zionist movement, though his Zionism was cultural and binational rather than political-statist — he advocated for a shared Jewish-Arab community in Palestine, a position that put him at odds with mainstream Zionism. His early intellectual work centred on Hasidism, the mystical-communal movement within Judaism, which he interpreted as a lived practice of I-Thou relation — presence, spontaneity, the sanctification of the everyday.
 
@@ -23,11 +19,11 @@ He held a professorship at the University of Frankfurt from 1924 until the Nazi 
 
 ## I-Thou and I-It
 
-[*I and Thou*](https://plato.stanford.edu/entries/buber/) (*Ich und Du*, 1923) is Buber's central work. The human world is twofold, corresponding to two "basic words" (*Grundwörter*): I-Thou (*Ich-Du*) and I-It (*Ich-Es*).
+*I and Thou* (*Ich und Du*, 1923) is Buber's central work. The human world is twofold, corresponding to two "basic words" (*Grundwörter*): I-Thou (*Ich-Du*) and I-It (*Ich-Es*).
 
 **I-It** is the mode of experience, knowledge, and use. In I-It, the other is an object — an It — that I observe, classify, manipulate, or consume. I-It is not inherently wrong; science, practical life, and ordinary knowledge all operate in I-It. But it treats the other as bounded, knowable, available for my purposes. The I of I-It is the subject who has experiences — the experiencing, knowing, using self.
 
-**I-Thou** is the mode of relation, meeting, encounter. In I-Thou, the other is not an object but a presence — a Thou — met in the fullness of their being, not reduced to any category or use. I-Thou is not an experience (experiences are I-It by nature — they have content, they can be described) but an event: it happens between us. The I of I-Thou is a different self — constituted by the relation, not prior to it. "I become through my relation to the Thou; as I become I, I say Thou."
+**I-Thou** is the mode of relation, meeting, encounter. In I-Thou, the other is not an object but a presence — a Thou — met in the fullness of their being, not reduced to any category or use. I-Thou is not an experience (experiences are I-It by nature — they have content, they can be described) but an event: it happens between us. "All real living is meeting." The I of I-Thou is a different self — constituted by the relation, not prior to it. "I become through my relation to the Thou; as I become I, I say Thou."
 
 The Thou cannot be held. Every Thou inevitably becomes an It — the moment of meeting passes, and the other becomes an object of reflection, memory, description. This is not a failure but a structural feature: lived relation and reflective knowledge alternate. The danger is not I-It as such but a world in which I-It crowds out I-Thou entirely — in which everything, including other persons, becomes an object of use.
 

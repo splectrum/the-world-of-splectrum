@@ -9,15 +9,9 @@ description: "Japanese population geneticist: the neutral theory of molecular ev
 
 # Motoo Kimura (1924–1994)
 
-Kimura was a population geneticist whose neutral theory of molecular evolution (1968) challenged the prevailing assumption that natural selection is the primary driver of genetic change. His central claim: at the molecular level — nucleotide substitutions, protein polymorphisms — the great majority of evolutionary changes are selectively neutral, spreading through populations by random genetic drift rather than by natural selection. The theory did not deny that selection drives adaptive evolution at the organismal level. It argued that molecular variation is overwhelmingly non-adaptive noise, not signal — and that the rate of neutral substitution provides a molecular clock for measuring evolutionary divergence. The neutral theory was initially controversial; it is now part of the standard framework, and the null model against which claims of molecular adaptation must be tested.
+Motoo Kimura, the population geneticist of the neutral theory of molecular evolution, was born on 13 November 1924 in Okazaki, Aichi Prefecture, Japan. He had an early interest in botany, particularly cytogenetics — the study of chromosomes. He studied at Kyoto Imperial University during the war years, graduating in botany (1947). The transition from botany to population genetics came through an interest in the mathematics of chromosomal variation.
 
----
-
-## Life
-
-Born 13 November 1924 in Okazaki, Aichi Prefecture, Japan. Early interest in botany, particularly cytogenetics — the study of chromosomes. Studied at Kyoto Imperial University during the war years, graduating in botany (1947). The transition from botany to population genetics came through an interest in the mathematics of chromosomal variation.
-
-Moved to the National Institute of Genetics in Mishima, Japan (1949), where he spent his entire career. In 1953, travelled to the United States to study under [James Crow](https://en.wikipedia.org/wiki/James_F._Crow) at the University of Wisconsin-Madison — a formative collaboration. PhD from Wisconsin (1956), with a dissertation on stochastic processes in population genetics. Returned to Mishima, where he rose to head of the Department of Population Genetics. Elected to the Japan Academy (1978) and as a Foreign Member of the Royal Society (1993). Awarded the Order of Culture (Japan, 1976) and the Darwin Medal of the Royal Society (1992). Died 13 November 1994 — his seventieth birthday — in Shizuoka, Japan.
+He moved to the National Institute of Genetics in Mishima, Japan (1949), where he spent his entire career. In 1953 he travelled to the United States to study under [James Crow](https://en.wikipedia.org/wiki/James_F._Crow) at the University of Wisconsin-Madison — a formative collaboration. He took his PhD from Wisconsin (1956), with a dissertation on stochastic processes in population genetics. He returned to Mishima, where he rose to head of the Department of Population Genetics. He was elected to the Japan Academy (1978) and as a Foreign Member of the Royal Society (1993), and was awarded the Order of Culture (Japan, 1976) and the Darwin Medal of the Royal Society (1992). He died on 13 November 1994 — his seventieth birthday — in Shizuoka, Japan.
 
 ---
 
@@ -32,6 +26,8 @@ The 1955 paper "Solution of a process of random genetic drift with a continuous 
 ## The neutral theory
 
 Kimura, M., "Evolutionary rate at the molecular level," *Nature* 217 (1968). The founding paper, published in February 1968. (Jack Lester King and Thomas Jukes published a similar argument, "Non-Darwinian evolution," in *Science* in 1969, arriving independently at comparable conclusions.)
+
+The neutral theory challenged the prevailing assumption that natural selection is the primary driver of genetic change. Its central claim: at the molecular level — nucleotide substitutions, protein polymorphisms — the great majority of evolutionary changes are selectively neutral, spreading through populations by random genetic drift rather than by natural selection. The theory did not deny that selection drives adaptive evolution at the organismal level. It argued that molecular variation is overwhelmingly non-adaptive noise, not signal.
 
 The argument rested on two empirical observations and one mathematical result:
 

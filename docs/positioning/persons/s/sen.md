@@ -9,11 +9,7 @@ description: "Amartya Sen, Indian economist and philosopher, developed the capab
 
 # Amartya Sen (1933–)
 
-Sen's central contribution is the capability approach: the idea that freedom should be understood not as the absence of interference or the possession of resources but as the real ability to live the life one has reason to value. What matters is not what people have (income, goods) but what they can do and be (capabilities and functionings). A wealthy person who is prevented from participating in public life is not free; a poor person who can participate is free in a way the wealthy one is not. This reframing — from resources to capabilities, from means to what the means make possible — has reshaped development economics, welfare economics, and [political philosophy](/positioning/subjects/p/political-philosophy/).
-
-## Life
-
-Born in Santiniketan, Bengal, in 1933 — at the school and university founded by Rabindranath Tagore, where his grandfather taught. The Bengal famine of 1943, which killed an estimated two to three million people, occurred when he was nine. The experience shaped his lifelong work on famine, poverty, and the economics of deprivation. He studied economics at Presidency College, Calcutta, and then at Trinity College, Cambridge.
+Amartya Sen, the Indian economist and philosopher of the capability approach, was born in Santiniketan, Bengal, in 1933 — at the school and university founded by Rabindranath Tagore, where his grandfather taught. The Bengal famine of 1943, which killed an estimated two to three million people, occurred when he was nine. The experience shaped his lifelong work on famine, poverty, and the economics of deprivation. He studied economics at Presidency College, Calcutta, and then at Trinity College, Cambridge.
 
 He held positions at Jadavpur University (Calcutta), the Delhi School of Economics, the London School of Economics, Oxford (Drummond Professor of Political Economy), Harvard (Lamont University Professor), and Cambridge (Master of Trinity College, 1998–2004). He was awarded the Nobel Prize in Economics (1998) for his contributions to welfare economics and social choice theory. He has been a public intellectual in India and globally, writing on democracy, secularism, identity, and the uses of history.
 
@@ -21,11 +17,11 @@ He held positions at Jadavpur University (Calcutta), the Delhi School of Economi
 
 ## The capability approach
 
-The [capability approach](https://plato.stanford.edu/entries/capability-approach/) distinguishes between functionings and capabilities. Functionings are states of being and doing — being nourished, being educated, participating in community life, having self-respect. Capabilities are the real freedoms a person has to achieve the functionings they value — not just formal rights but the actual ability to exercise them.
+The [capability approach](https://plato.stanford.edu/entries/capability-approach/) distinguishes between functionings and capabilities. Functionings are states of being and doing — being nourished, being educated, participating in community life, having self-respect. Capabilities are the real freedoms a person has to achieve the functionings they value — not just formal rights but the actual ability to exercise them. What matters is not what people have (income, goods) but what they can do and be (capabilities and functionings). A wealthy person who is prevented from participating in public life is not free; a poor person who can participate is free in a way the wealthy one is not.
 
 The approach was developed initially in Sen's Tanner Lectures *Equality of What?* (1979), where he argued against both utilitarian (welfare/happiness) and Rawlsian (primary goods) metrics of equality. Utility is subjective and adaptive — people in deprived conditions adjust their expectations downward ("the battered slave, the broken unemployed, the hopeless destitute"). Primary goods are means, not ends — the same bundle of goods enables different functionings for different people (a disabled person and an able-bodied person with the same income have different capabilities).
 
-The capability approach evaluates social arrangements by the capabilities they provide — the substantive freedoms people have to live lives they have reason to value. This makes it pluralist by design: it does not prescribe one good life but asks whether people have the freedom to pursue the lives they choose.
+The capability approach evaluates social arrangements by the capabilities they provide — the substantive freedoms people have to live lives they have reason to value. This makes it pluralist by design: it does not prescribe one good life but asks whether people have the freedom to pursue the lives they choose. The reframing — from resources to capabilities, from means to what the means make possible — has reshaped development economics, welfare economics, and [political philosophy](/positioning/subjects/p/political-philosophy/).
 
 ---
 

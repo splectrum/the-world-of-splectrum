@@ -9,13 +9,7 @@ lastmod: 2026-12-16
 
 # Pierre-Joseph van Beneden (1809–1894)
 
-Van Beneden was a working zoologist whose career ran through parasitology, marine biology, and paleontology — and who, in his 1875 book on interspecific relations, named the categories of [commensalism and mutualism](/positioning/subjects/m/mutualism/) and observed "almost insensible gradations of difference between parasites, messmates, and free animals".
-
----
-
-## Life
-
-Pierre-Joseph van Beneden was born in Mechelen on 19 December 1809 and died in Leuven on 8 January 1894. He was apprenticed first to the pharmacist Louis Stoffels in Mechelen, whose natural history collection prompted his decision to study zoology. He studied medicine at the State University of Leuven, then zoology in Paris under Georges Cuvier. He became curator of the Leuven natural history museum in 1831 and professor of zoology at the Catholic University of Leuven, where he remained until his death — a career of over sixty years at a single institution. He was elected to the Académie des sciences de Belgique in 1842 and served as its president in 1881; foreign member of the Royal Society of London from 1875; honorary fellow of the Royal Society of Edinburgh from 1884. His son [Edouard van Beneden](https://en.wikipedia.org/wiki/Edouard_van_Beneden) (1846–1910) became a distinguished cell biologist.
+Pierre-Joseph van Beneden, the zoologist who named [commensalism and mutualism](/positioning/subjects/m/mutualism/), was born in Mechelen on 19 December 1809 and died in Leuven on 8 January 1894. He was apprenticed first to the pharmacist Louis Stoffels in Mechelen, whose natural history collection prompted his decision to study zoology. He studied medicine at the State University of Leuven, then zoology in Paris under Georges Cuvier. He became curator of the Leuven natural history museum in 1831 and professor of zoology at the Catholic University of Leuven, where he remained until his death — a career of over sixty years at a single institution. He was elected to the Académie des sciences de Belgique in 1842 and served as its president in 1881; he was a foreign member of the Royal Society of London from 1875 and an honorary fellow of the Royal Society of Edinburgh from 1884. His son [Edouard van Beneden](https://en.wikipedia.org/wiki/Edouard_van_Beneden) (1846–1910) became a distinguished cell biologist.
 
 ## Parasitology
 

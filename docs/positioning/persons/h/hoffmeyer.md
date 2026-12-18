@@ -9,9 +9,7 @@ description: "The biochemist who built biosemiotics into a developed theory of l
 
 # Jesper Hoffmeyer (1942–2019)
 
-Hoffmeyer turned biosemiotics from a programme into a developed theory of life. Trained as a biochemist, he argued that sign processes run through the whole of life, from the single cell upward, and that life and semiosis are coextensive. He gave the field much of its working vocabulary — semiotic freedom, code-duality, semiotic scaffolding — and much of its organisation.
-
-[Jesper Hoffmeyer](https://en.wikipedia.org/wiki/Jesper_Hoffmeyer) (1942–2019), Danish biochemist and biosemiotician, born in Slangerup. He took his degree in biochemistry at the University of Copenhagen (1967), spent a year at the Collège de France in Paris, and taught at Copenhagen for the rest of his career — associate professor, then head of the Institute for Biological Chemistry — turning increasingly to the philosophy of biology, for which Aarhus awarded him a doctorate in 2005. He was president of the International Society for Biosemiotic Studies (2005–2015), co-edited the journal *Biosemiotics*, and was central to the annual Gatherings in Biosemiotics from 2001; the Semiotic Society of America named him a Thomas Sebeok Fellow in 2000.
+[Jesper Hoffmeyer](https://en.wikipedia.org/wiki/Jesper_Hoffmeyer), the Danish biochemist and biosemiotician, was born in Slangerup in 1942. He took his degree in biochemistry at the University of Copenhagen (1967), spent a year at the Collège de France in Paris, and taught at Copenhagen for the rest of his career — associate professor, then head of the Institute for Biological Chemistry — turning increasingly to the philosophy of biology, for which Aarhus awarded him a doctorate in 2005. He was president of the International Society for Biosemiotic Studies (2005–2015), co-edited the journal *Biosemiotics*, and was central to the annual Gatherings in Biosemiotics from 2001; the Semiotic Society of America named him a Thomas Sebeok Fellow in 2000. He died in 2019.
 
 ---
 

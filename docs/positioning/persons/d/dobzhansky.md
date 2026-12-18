@@ -9,17 +9,11 @@ description: "Ukrainian-American geneticist of Genetics and the Origin of Specie
 
 # Theodosius Dobzhansky (1900–1975)
 
-Dobzhansky was a geneticist and evolutionary biologist whose *Genetics and the Origin of Species* (1937) is the single most important bridge work of the Modern Synthesis — the book that connected the mathematical population genetics of [Fisher](/positioning/persons/f/fisher/), [Wright](/positioning/persons/w/wright/), and [Haldane](/positioning/persons/h/haldane/) with field observations of natural populations. Where the theoreticians worked with equations, Dobzhansky worked with *Drosophila pseudoobscura* in the mountains of California and showed that the genetic variation the mathematicians modelled was observable in real populations and subject to natural selection in the wild. He was also among the first to articulate the biological species concept (before [Mayr](/positioning/persons/m/mayr/) gave it its most systematic twentieth-century treatment) and a lifelong advocate for the centrality of [evolution](/positioning/subjects/e/evolution/) to all of biology — captured in his 1973 essay title, "Nothing in biology makes sense except in the light of evolution."
+Theodosius Dobzhansky, the geneticist and evolutionary biologist of *Genetics and the Origin of Species* (1937), was born on 25 January 1900 in Nemyriv, Ukraine (then Russian Empire). He studied biology at the University of Kiev (graduated 1921). He taught at the Polytechnic Institute in Kiev and then at the University of Leningrad, working on *Drosophila* genetics and the genetics of ladybird beetles (*Coccinellidae*). He emigrated to the United States in 1927 on a Rockefeller Fellowship to work in Thomas Hunt Morgan's *Drosophila* laboratory at Columbia University — then the world centre of genetics.
 
----
+He followed Morgan to the California Institute of Technology (1930). He was appointed professor of genetics at Columbia University (1940), where he remained until 1962. He was then professor of genetics at the Rockefeller Institute (later Rockefeller University), 1962–71. He was finally adjunct professor at the University of California, Davis, until his death. He was elected to the National Academy of Sciences (1941) and received the National Medal of Science (1964).
 
-## Life
-
-Born 25 January 1900 in Nemyriv, Ukraine (then Russian Empire). Studied biology at the University of Kiev (graduated 1921). Taught at the Polytechnic Institute in Kiev and then at the University of Leningrad, working on *Drosophila* genetics and the genetics of ladybird beetles (*Coccinellidae*). Emigrated to the United States in 1927 on a Rockefeller Fellowship to work in Thomas Hunt Morgan's *Drosophila* laboratory at Columbia University — then the world centre of genetics.
-
-Followed Morgan to the California Institute of Technology (1930). Appointed professor of genetics at Columbia University (1940), where he remained until 1962. Then professor of genetics at the Rockefeller Institute (later Rockefeller University), 1962–71. Finally adjunct professor at the University of California, Davis, until his death. Elected to the National Academy of Sciences (1941). National Medal of Science (1964).
-
-Dobzhansky was a devout Russian Orthodox Christian throughout his life — unusual among twentieth-century evolutionary biologists — and saw no conflict between his faith and his science. He died 18 December 1975 in Davis, California.
+Dobzhansky was a devout Russian Orthodox Christian throughout his life — unusual among twentieth-century evolutionary biologists — and saw no conflict between his faith and his science. He died on 18 December 1975 in Davis, California.
 
 ---
 
@@ -29,13 +23,15 @@ The 1937 book — revised in 1941 and 1951 — that made the Modern Synthesis re
 
 **Genetic variation in natural populations.** Dobzhansky's field studies of *Drosophila pseudoobscura* across the American West demonstrated that natural populations carry far more genetic variation than the prevailing theory (which expected populations to be largely homogeneous) predicted. The variation was structured geographically and seasonally — different chromosome inversions predominated at different altitudes and at different times of year, indicating that selection maintained the variation rather than eliminating it.
 
-**The bridge.** Fisher and Wright had shown mathematically how gene frequencies change under selection, drift, and migration. Dobzhansky showed that these processes were operating in real populations, at measurable rates, producing observable patterns. The bridge was empirical: he made population genetics an observational science as well as a mathematical one.
+**The bridge.** The book connected the mathematical population genetics of [Fisher](/positioning/persons/f/fisher/), [Wright](/positioning/persons/w/wright/), and [Haldane](/positioning/persons/h/haldane/) with field observations of natural populations. Fisher and Wright had shown mathematically how gene frequencies change under selection, drift, and migration. Dobzhansky showed that these processes were operating in real populations, at measurable rates, producing observable patterns. The bridge was empirical: he made population genetics an observational science as well as a mathematical one.
 
-**Isolating mechanisms and the species concept.** Dobzhansky developed the concept of reproductive isolating mechanisms — the biological barriers (behavioural, mechanical, temporal, gametic, hybrid inviability, hybrid sterility) that prevent gene flow between species. This gave the biological species concept its mechanistic content: species are reproductively isolated not by definition but by specific evolved barriers. Mayr later gave the concept its most systematic treatment, but Dobzhansky's mechanistic framework preceded and shaped Mayr's formulation.
+**Isolating mechanisms and the species concept.** Dobzhansky developed the concept of reproductive isolating mechanisms — the biological barriers (behavioural, mechanical, temporal, gametic, hybrid inviability, hybrid sterility) that prevent gene flow between species. This gave the biological species concept its mechanistic content: species are reproductively isolated not by definition but by specific evolved barriers. [Mayr](/positioning/persons/m/mayr/) later gave the concept its most systematic treatment, but Dobzhansky's mechanistic framework preceded and shaped Mayr's formulation.
 
 ---
 
 ## "Nothing in biology makes sense except in the light of evolution"
+
+Dobzhansky was a lifelong advocate for the centrality of [evolution](/positioning/subjects/e/evolution/) to all of biology.
 
 The title of Dobzhansky's 1973 essay in *The American Biology Teacher* — written, characteristically, as a defence of teaching evolution in schools from the perspective of a religious believer. The essay argues that the unity of biology — the shared genetic code, the homologies of anatomy, the patterns of biogeography — is unintelligible without the historical process that produced it. The phrase has become the most quoted single sentence in evolutionary biology.
 

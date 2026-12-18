@@ -9,17 +9,11 @@ description: "Adam Smith, Scottish philosopher and economist: The Theory of Mora
 
 # Adam Smith (1723–1790)
 
-Smith is known primarily for *The Wealth of Nations* (1776) — the founding text of modern economics — but his intellectual system begins with *The Theory of Moral Sentiments* (1759), a work of moral psychology that grounds ethics in sympathy (the capacity to enter imaginatively into another person's feelings) and the device of the impartial spectator (an internalised perspective from which we judge our own conduct). The two books are not separate programmes; they are parts of a single inquiry into how social order arises from the interaction of self-interested individuals without central direction. In the moral sphere, the impartial spectator coordinates moral judgment without a moral lawgiver. In the economic sphere, the market coordinates production and distribution without a planner — the "invisible hand" by which individuals pursuing their own interest promote the public good without intending it. Smith was [Hume](/positioning/persons/h/hume/)'s closest intellectual companion and his direct inheritor in the Scottish Enlightenment tradition.
+Adam Smith, the Scottish philosopher and economist of *The Theory of Moral Sentiments* and *The Wealth of Nations*, was baptised on 5 June 1723 in Kirkcaldy, Fife, Scotland. His father (also Adam Smith) was a customs official who died before Smith's birth. He was educated at the University of Glasgow (1737–40) under [Francis Hutcheson](/positioning/persons/h/hutcheson/) — the moral-sense philosopher whose lectures shaped Smith's early commitment to the idea that moral judgment has a natural basis. He then went to Balliol College, Oxford (1740–46), which Smith found intellectually stagnant — "In the University of Oxford, the greater part of the public professors have, for these many years, given up altogether even the pretence of teaching."
 
----
+He lectured on rhetoric and belles-lettres at Edinburgh (1748–51). He was professor of logic, then of moral philosophy, at the University of Glasgow (1751–64). The Glasgow years were Smith's most productive: *The Theory of Moral Sentiments* was published in 1759 and made his reputation. He resigned his chair to tutor the young Duke of Buccleuch on a Grand Tour of Europe (1764–66); during the tour, in Toulouse, he began writing *The Wealth of Nations*. He met [Voltaire](https://en.wikipedia.org/wiki/Voltaire), [Turgot](https://en.wikipedia.org/wiki/Anne_Robert_Jacques_Turgot), and the Physiocrats in Paris.
 
-## Life
-
-Baptised 5 June 1723 in Kirkcaldy, Fife, Scotland. His father (also Adam Smith) was a customs official who died before Smith's birth. Educated at the University of Glasgow (1737–40) under [Francis Hutcheson](/positioning/persons/h/hutcheson/) — the moral-sense philosopher whose lectures shaped Smith's early commitment to the idea that moral judgment has a natural basis. Then Balliol College, Oxford (1740–46), which Smith found intellectually stagnant — "In the University of Oxford, the greater part of the public professors have, for these many years, given up altogether even the pretence of teaching."
-
-Lectured on rhetoric and belles-lettres at Edinburgh (1748–51). Professor of logic, then of moral philosophy, at the University of Glasgow (1751–64). The Glasgow years were Smith's most productive: *The Theory of Moral Sentiments* was published in 1759 and made his reputation. Resigned his chair to tutor the young Duke of Buccleuch on a Grand Tour of Europe (1764–66); during the tour, in Toulouse, he began writing *The Wealth of Nations*. Met [Voltaire](https://en.wikipedia.org/wiki/Voltaire), [Turgot](https://en.wikipedia.org/wiki/Anne_Robert_Jacques_Turgot), and the Physiocrats in Paris.
-
-*An Inquiry into the Nature and Causes of the Wealth of Nations* was published in 1776. Appointed Commissioner of Customs in Scotland (1778) — an administrative post he held until his death. Died 17 July 1790 in Edinburgh.
+*An Inquiry into the Nature and Causes of the Wealth of Nations* was published in 1776. He was appointed Commissioner of Customs in Scotland (1778) — an administrative post he held until his death. He died on 17 July 1790 in Edinburgh.
 
 ---
 
@@ -27,7 +21,7 @@ Lectured on rhetoric and belles-lettres at Edinburgh (1748–51). Professor of l
 
 *The Theory of Moral Sentiments* (1759) argues that moral judgment is grounded not in reason (contra [Kant](/positioning/persons/k/kant/)) and not in divine command but in the natural human capacity for sympathy — the ability to imaginatively enter into another person's situation and feel what they feel. We approve of actions that an impartial spectator would approve of; we condemn actions that an impartial spectator would condemn. The impartial spectator is not an external authority; it is an internalised perspective — the viewpoint of a well-informed, disinterested observer whom we construct in imagination and whose judgments we use to regulate our own conduct.
 
-The framework is naturalistic: moral judgment arises from a psychological capacity (sympathy) that human beings share, not from a transcendent moral law. It is also social: the impartial spectator is not a solitary conscience but a product of social interaction — we learn to see ourselves as others see us, and the spectator is the internalised version of that social gaze.
+The framework is naturalistic: moral judgment arises from a psychological capacity (sympathy) that human beings share, not from a transcendent moral law. It is also social: the impartial spectator is not a solitary conscience but a product of social interaction — we learn to see ourselves as others see us, and the spectator is the internalised version of that social gaze. Smith was [Hume](/positioning/persons/h/hume/)'s closest intellectual companion and his direct inheritor in the Scottish Enlightenment tradition.
 
 ---
 

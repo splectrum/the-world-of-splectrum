@@ -9,17 +9,11 @@ lastmod: 2026-05-25
 
 # W. Ross Ashby (1903–1972)
 
-Ashby formalised the core ideas of cybernetics. Where [Wiener](/positioning/persons/w/wiener/) named the field and drew the cross-disciplinary map, Ashby built the mathematical and conceptual apparatus: the homeostat as a physical model of adaptive regulation, the law of requisite variety as a fundamental constraint on control, and the good regulator theorem as a limit on what a controller must contain. His work gave cybernetics its formal spine and made precise the intuition that adaptive behaviour is a property of systems, not a mystery requiring special explanation.
-
----
-
-## Life
-
-Born 6 September 1903 in London. Studied medicine at St Bartholomew's Hospital and Cambridge; qualified as a physician in 1928. Worked as a psychiatrist in the British mental health system — clinical director at Barnwood House Hospital, Gloucester, from 1947. The psychiatric work is not incidental: Ashby came to cybernetics through the question of how the brain regulates itself, treating the nervous system as a self-organising machine. Faculty at the University of Illinois at Urbana-Champaign from 1961, in the departments of biophysics and electrical engineering. Died 15 November 1972.
+W. Ross Ashby, the British psychiatrist and cyberneticist of the homeostat and *Design for a Brain*, was born on 6 September 1903 in London. He studied medicine at St Bartholomew's Hospital and Cambridge, and qualified as a physician in 1928. He worked as a psychiatrist in the British mental health system — clinical director at Barnwood House Hospital, Gloucester, from 1947. The psychiatric work is not incidental: Ashby came to cybernetics through the question of how the brain regulates itself, treating the nervous system as a self-organising machine. He was on the faculty at the University of Illinois at Urbana-Champaign from 1961, in the departments of biophysics and electrical engineering. He died on 15 November 1972.
 
 ## The homeostat
 
-Built in 1948 — the same year Wiener published *Cybernetics*. The homeostat is a physical device consisting of four interconnected units, each with an input, an output, and a set of internal parameters. When perturbed, the device adjusts its parameters until it reaches a stable configuration. If the perturbation is too large for the current parameter settings, the device randomly resets its parameters and tries again — a process Ashby called ultrastability.
+Built in 1948 — the same year [Wiener](/positioning/persons/w/wiener/) published *Cybernetics*. The homeostat is a physical device consisting of four interconnected units, each with an input, an output, and a set of internal parameters. When perturbed, the device adjusts its parameters until it reaches a stable configuration. If the perturbation is too large for the current parameter settings, the device randomly resets its parameters and tries again — a process Ashby called ultrastability.
 
 The homeostat was not designed to solve a specific problem. It was designed to demonstrate that adaptive behaviour — the ability to maintain stability in a changing environment — can be produced by a machine with no goals, no intelligence, and no designer choosing the right response. The machine finds stability through blind search over its own parameters. The demonstration matters because it removes the explanatory gap: adaptive regulation does not require a special faculty; it requires a system with enough internal variety and a mechanism for exploring its own parameter space.
 
@@ -41,9 +35,9 @@ The good regulator theorem (developed later with Roger Conant, 1970) extends thi
 
 ## Reception and influence
 
-Ashby's work is foundational for control theory, systems theory, and the formal study of adaptation. The law of requisite variety became a standard tool in management cybernetics ([Stafford Beer](https://en.wikipedia.org/wiki/Stafford_Beer)'s viable system model), organisational theory, and information-theoretic approaches to biology.
+Ashby's work is foundational for control theory, systems theory, and the formal study of adaptation. It gave cybernetics its formal spine and made precise the intuition that adaptive behaviour is a property of systems, not a mystery requiring special explanation. The law of requisite variety became a standard tool in management cybernetics ([Stafford Beer](https://en.wikipedia.org/wiki/Stafford_Beer)'s viable system model), organisational theory, and information-theoretic approaches to biology.
 
-Within the cybernetics tradition, Ashby represents the formal wing — mathematical, precise, deliberately stripped of psychological and philosophical language. This is both his strength and his limitation: the apparatus is clean, but it operates at a level of abstraction that some readers find disconnected from the biological and social phenomena it aims to explain.
+Where Wiener named the field and drew the cross-disciplinary map, Ashby built the mathematical and conceptual apparatus. Within the cybernetics tradition, Ashby represents the formal wing — mathematical, precise, deliberately stripped of psychological and philosophical language. This is both his strength and his limitation: the apparatus is clean, but it operates at a level of abstraction that some readers find disconnected from the biological and social phenomena it aims to explain.
 
 ## Key works
 

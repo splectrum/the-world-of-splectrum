@@ -9,13 +9,7 @@ description: "British-American philosopher of science: the organisation of cogni
 
 # Philip Kitcher (1947–)
 
-Kitcher is a philosopher of science whose work spans the epistemology of science, the philosophy of biology, the philosophy of mathematics, and ethics. His most distinctive contribution to the philosophy of science is the theory of the organisation of cognitive labour: the argument that the social structure of science — how resources, attention, and researchers are distributed across research programmes — is a proper subject of epistemological analysis, not merely of sociology. *The Advancement of Science* (1993) developed this into a comprehensive account of scientific progress that engages [Hull](/positioning/persons/h/hull/)'s selectional model while arguing that Hull's credit-economy framework captures the competitive dynamics of science but misses the epistemic ones — the fact that science makes progress not merely because ideas compete but because the competition is structured in ways that tend toward truth.
-
----
-
-## Life
-
-Born 20 August 1947 in London, England. Educated at Christ's College, Cambridge (BA in mathematics and history and philosophy of science), and Princeton University (PhD in philosophy, 1974). Taught at the University of Vermont, Vassar College, the University of California at San Diego, and the University of Minnesota. Professor of philosophy at Columbia University (2002–present), where he holds the John Dewey Chair of Philosophy — a title that reflects his engagement with the pragmatist tradition.
+Philip Kitcher, the philosopher of science of *The Advancement of Science* (1993), was born on 20 August 1947 in London, England. He was educated at Christ's College, Cambridge (BA in mathematics and history and philosophy of science), and Princeton University (PhD in philosophy, 1974). He taught at the University of Vermont, Vassar College, the University of California at San Diego, and the University of Minnesota. He is Professor of philosophy at Columbia University (2002–present), where he holds the John Dewey Chair of Philosophy — a title that reflects his engagement with the pragmatist tradition.
 
 Kitcher's range is unusual: he has published on the philosophy of mathematics, the philosophy of biology, the social epistemology of science, ethical theory, and the public role of science. *The Lives to Come* (1996) addressed the ethical implications of the Human Genome Project; *Science, Truth, and Democracy* (2001) argued that the direction of scientific research should be subject to democratic deliberation; *The Ethical Project* (2011) offered a naturalistic genealogy of ethics.
 

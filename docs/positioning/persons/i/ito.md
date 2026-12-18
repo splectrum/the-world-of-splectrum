@@ -9,13 +9,7 @@ description: "Japanese physicist: information thermodynamics on causal networks,
 
 # Sosuke Ito
 
-Ito works on what thermodynamics becomes when the systems are small, fluctuating and coupled to one another — and specifically on how information flowing between such systems enters the thermodynamic accounting. His results generalise the second law to networks of interacting systems, and his more recent programme recasts stochastic thermodynamics in geometric terms, drawing on information geometry and the mathematics of optimal transport.
-
----
-
-## Life
-
-Associate Professor at the Universal Biology Institute, Graduate School of Science, University of Tokyo. His doctoral and early postdoctoral work was with Takahiro Sagawa, whose work with Masahito Ueda on measurement and feedback in thermodynamics is one of the foundations of the field Ito works in. He has hosted visiting researchers at the Universal Biology Institute, including [Artemy Kolchinsky](/positioning/persons/k/kolchinsky/) in 2022–2023.
+Sosuke Ito, the physicist who works on what thermodynamics becomes when the systems are small, fluctuating and coupled to one another, is Associate Professor at the Universal Biology Institute, Graduate School of Science, University of Tokyo. His doctoral and early postdoctoral work was with Takahiro Sagawa, whose work with Masahito Ueda on measurement and feedback in thermodynamics is one of the foundations of the field Ito works in. He has hosted visiting researchers at the Universal Biology Institute, including [Artemy Kolchinsky](/positioning/persons/k/kolchinsky/) in 2022–2023.
 
 ---
 

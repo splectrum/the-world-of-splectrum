@@ -9,19 +9,13 @@ description: "Lee Cronin, British chemist, works on polyoxometalates, chemical r
 
 # Lee Cronin (1973–)
 
-Cronin is an inorganic chemist whose career has followed a single trajectory: making chemistry programmable. From polyoxometalate clusters through chemical robots to digitised synthesis and assembly theory, the through-line is the question of how complex molecular structures arise — and whether the process can be captured, automated, and measured. His co-development of [assembly theory](/positioning/subjects/a/assembly-theory/) with [Sara Walker](/positioning/persons/w/walker/) extended this into a framework for quantifying molecular complexity through construction history, with claims reaching from biosignatures to the nature of time.
-
----
-
-## Life
-
-Born 1973 in Ipswich, England. BSc in chemistry from the University of York. PhD from the University of York (1997), working on supramolecular chemistry. Postdoctoral work at the University of Bielefeld, Germany. Joined the University of Glasgow in 2002; appointed Gardiner Chair of Chemistry (2009), then Regius Chair of Chemistry (founded 1817). External faculty at the Santa Fe Institute; visiting professor at the Beyond Center for Fundamental Concepts in Science at Arizona State University — the institutional home of the assembly theory collaboration with Walker. Fellow of the Royal Society of Edinburgh. Founded Chemify, a chemistry-automation company commercialising his digital chemistry work.
+Lee Cronin, the British chemist of chemical robotics and assembly theory, was born in 1973 in Ipswich, England. He took a BSc in chemistry from the University of York, and a PhD from the University of York (1997), working on supramolecular chemistry. He did postdoctoral work at the University of Bielefeld, Germany. He joined the University of Glasgow in 2002, and was appointed Gardiner Chair of Chemistry (2009), then Regius Chair of Chemistry (founded 1817). He is external faculty at the Santa Fe Institute, and visiting professor at the Beyond Center for Fundamental Concepts in Science at Arizona State University — the institutional home of the assembly theory collaboration with [Sara Walker](/positioning/persons/w/walker/). He is a Fellow of the Royal Society of Edinburgh. He founded Chemify, a chemistry-automation company commercialising his digital chemistry work.
 
 ---
 
 ## Polyoxometalate chemistry
 
-Cronin's early research centred on polyoxometalates (POMs) — large inorganic molecular clusters built from metal-oxide units. POMs can contain hundreds of atoms in a single cluster with defined architecture. The work combined synthesis (making new clusters), characterisation (understanding their structure), and the question that would drive everything after: how do complex molecular architectures assemble from simpler components?
+Cronin's early research centred on polyoxometalates (POMs) — large inorganic molecular clusters built from metal-oxide units. POMs can contain hundreds of atoms in a single cluster with defined architecture. The work combined synthesis (making new clusters), characterisation (understanding their structure), and the question that would drive everything after: how do complex molecular architectures assemble from simpler components? Cronin's career has followed a single trajectory: making chemistry programmable. From polyoxometalate clusters through chemical robots to digitised synthesis and assembly theory, the through-line is whether the process can be captured, automated, and measured. His co-development of assembly theory with Walker extended this into a framework for quantifying molecular complexity through construction history, with claims reaching from biosignatures to the nature of time.
 
 The POM work produced substantial output — hundreds of papers, novel cluster architectures, contributions to understanding how large inorganic structures self-assemble. It established Cronin's laboratory at Glasgow as a major centre for inorganic-cluster chemistry.
 
@@ -39,7 +33,7 @@ Chemify, the company Cronin founded, commercialises this programme. The ambition
 
 ## Assembly theory
 
-Begun in his group as pathway complexity (2017) and developed with [Sara Walker](/positioning/persons/w/walker/), co-author from 2021. The [assembly theory subject pages](/positioning/subjects/a/assembly-theory/) carry the full treatment.
+Begun in his group as pathway complexity (2017) and developed with Sara Walker, co-author from 2021. The [assembly theory subject pages](/positioning/subjects/a/assembly-theory/) carry the full treatment.
 
 Cronin's contribution to assembly theory comes from the chemistry side: the observation that complex molecules cannot just emerge into existence because the combinatorial space of possible constructions is too vast, and the development of the assembly index as a measurable quantity — computable from molecular structure and experimentally accessible via mass spectrometry. The empirical apparatus — measuring molecular complexity through fragmentation patterns — grows directly from his laboratory's capabilities in analytical chemistry.
 

@@ -9,11 +9,9 @@ description: "Robert Sapolsky on the biology of human behaviour across every lay
 
 # Robert Sapolsky (1957–)
 
-Sapolsky's multi-layer method traces behaviour across every level — genes, hormones, brain, development, culture, evolution — and insists that no single layer explains it. The Forest Troop baboons, whose more egalitarian culture outlasted the individuals who created it, showed social structure reshaping biology.
+[Robert Sapolsky](https://en.wikipedia.org/wiki/Robert_Sapolsky), the neuroendocrinologist, primatologist and science writer, is John A. and Cynthia Fry Gunn Professor at Stanford, with joint appointments in Biological Sciences, Neurology & Neurological Sciences, and Neurosurgery. He received a MacArthur Fellowship in 1987. He spent decades studying wild baboons in Kenya, observing how social hierarchy, stress, and individual temperament shape physiology and behaviour in a primate society.
 
-[Robert Sapolsky](https://en.wikipedia.org/wiki/Robert_Sapolsky) (1957–). Neuroendocrinologist, primatologist, and science writer. John A. and Cynthia Fry Gunn Professor at Stanford, with joint appointments in Biological Sciences, Neurology & Neurological Sciences, and Neurosurgery. MacArthur Fellowship, 1987.
-
-Sapolsky's work traces human behaviour across every layer that shapes it — genetics, molecular biology, hormones, neurobiology, development, ecology, evolution, culture. His method is integrative: each layer is studied in its own terms, but no single layer explains behaviour. Every behaviour is the product of all layers interacting. One of the great science communicators — moving between molecular detail and human consequence within a single paragraph. He spent decades studying wild baboons in Kenya, observing how social hierarchy, stress, and individual temperament shape physiology and behaviour in a primate society.
+Sapolsky's work traces human behaviour across every layer that shapes it — genetics, molecular biology, hormones, neurobiology, development, ecology, evolution, culture. His method is integrative: each layer is studied in its own terms, but no single layer explains behaviour. Every behaviour is the product of all layers interacting.
 
 ---
 

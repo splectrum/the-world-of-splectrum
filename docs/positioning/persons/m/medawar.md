@@ -9,17 +9,11 @@ description: "Brazilian-British biologist and Nobel laureate: acquired immunolog
 
 # Peter Medawar (1915–1987)
 
-Medawar was an immunologist and biologist whose career produced two distinct bodies of work, each influential in its own domain. The first was transplantation immunology: his experimental demonstration of acquired immunological tolerance — that the immune system can be trained during development to accept foreign tissue — won the Nobel Prize in Physiology or Medicine (1960, shared with Frank Macfarlane Burnet) and opened the path to organ transplantation. The second was the evolutionary biology of ageing: his 1952 lecture "An Unsolved Problem of Biology" proposed the mutation accumulation theory of senescence, one of the two foundational evolutionary accounts of why organisms age. He was also a prolific essayist on the philosophy and practice of science, widely regarded as one of the finest scientific prose stylists of his generation.
+Peter Medawar, the immunologist and biologist of acquired immunological tolerance, was born on 28 February 1915 in Petrópolis, Brazil, to a Lebanese father (a businessman) and a British mother. The family moved to England when Medawar was young. He was educated at Marlborough College and Magdalen College, Oxford, where he studied zoology under [J. Z. Young](https://en.wikipedia.org/wiki/J._Z._Young). He received his DPhil from Oxford (1941), working on tissue culture and the biology of wound healing — research that began during the Second World War, when he was asked to investigate why skin grafts from donors were rejected by burn patients.
 
----
+He was Fellow and lecturer at Magdalen College, Oxford (1938–47), Mason Professor of Zoology at the University of Birmingham (1947–51), Jodrell Professor of Zoology and Comparative Anatomy at University College London (1951–62), and Director of the National Institute for Medical Research at Mill Hill, London (1962–71).
 
-## Life
-
-Born 28 February 1915 in Petrópolis, Brazil, to a Lebanese father (a businessman) and a British mother. The family moved to England when Medawar was young. Educated at Marlborough College and Magdalen College, Oxford, where he studied zoology under [J. Z. Young](https://en.wikipedia.org/wiki/J._Z._Young). DPhil from Oxford (1941), working on tissue culture and the biology of wound healing — research that began during the Second World War, when he was asked to investigate why skin grafts from donors were rejected by burn patients.
-
-Fellow and lecturer at Magdalen College, Oxford (1938–47). Mason Professor of Zoology at the University of Birmingham (1947–51). Jodrell Professor of Zoology and Comparative Anatomy at University College London (1951–62). Director of the National Institute for Medical Research at Mill Hill, London (1962–71).
-
-Suffered a severe cerebral haemorrhage in 1969 while reading the lesson at the British Association meeting in Exeter — a stroke that left him partially paralysed. He continued working despite the disability for the remaining eighteen years of his life. Nobel Prize in Physiology or Medicine (1960). Knighted (1965). Order of Merit (1981). Fellow of the Royal Society (1949). Died 2 October 1987, aged seventy-two.
+He suffered a severe cerebral haemorrhage in 1969 while reading the lesson at the British Association meeting in Exeter — a stroke that left him partially paralysed. He continued working despite the disability for the remaining eighteen years of his life. He received the Nobel Prize in Physiology or Medicine (1960, shared with Frank Macfarlane Burnet). He was knighted (1965) and received the Order of Merit (1981); he was a Fellow of the Royal Society (1949). He died on 2 October 1987, aged seventy-two.
 
 ---
 

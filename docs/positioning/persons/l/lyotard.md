@@ -9,9 +9,9 @@ description: "Jean-François Lyotard and the postmodern condition: grand narrati
 
 # Jean-François Lyotard (1924–1998)
 
-Lyotard named the collapse of grand narratives. No single story — Enlightenment progress, scientific unity, Marxist emancipation — can legitimate all knowledge. What remains is a plurality of language games, each with its own rules, none entitled to subsume the others. His differend — a conflict with no shared rule of judgment — names what happens when one language game is imposed on another. Where [Rorty](/positioning/persons/r/rorty/) offered conversation, Lyotard insisted on the irreducible gap between games.
+[Jean-François Lyotard](https://plato.stanford.edu/entries/lyotard/), the philosopher who diagnosed the collapse of grand narratives, was born in 1924. Politically active through the 1950s and 1960s in the Socialisme ou Barbarie group (with [Cornelius Castoriadis](/positioning/persons/c/castoriadis/)), engaged with the Algerian independence movement, he broke with Marxism precisely because he came to see it as a grand narrative that silenced the voices it claimed to represent. He taught at Paris VIII (Vincennes) and later at Emory and UC Irvine. He died in 1998.
 
-[Jean-François Lyotard](https://plato.stanford.edu/entries/lyotard/) (1924–1998). Philosopher who diagnosed the collapse of grand narratives. Politically active through the 1950s and 1960s in the Socialisme ou Barbarie group (with Castoriadis), engaged with the Algerian independence movement, he broke with Marxism precisely because he came to see it as a grand narrative that silenced the voices it claimed to represent. He taught at Paris VIII (Vincennes) and later at Emory and UC Irvine. His central argument: the overarching stories (Enlightenment progress, Marxist emancipation, scientific unity) that once claimed to legitimate all knowledge no longer convince. What remains is a plurality of language games, each with its own rules, none entitled to subsume the others.
+His central argument: the overarching stories (Enlightenment progress, Marxist emancipation, scientific unity) that once claimed to legitimate all knowledge no longer convince. What remains is a plurality of language games, each with its own rules, none entitled to subsume the others.
 
 ---
 
@@ -19,19 +19,13 @@ Lyotard named the collapse of grand narratives. No single story — Enlightenmen
 
 **The postmodern condition.** "Simplifying to the extreme, I define postmodern as incredulity toward metanarratives." The book was commissioned as a report on the state of knowledge for the government of Quebec — a policy document that became the manifesto of postmodernism. The grand narratives no longer convince — not because they were refuted, but because the conditions that sustained them have changed. Knowledge is no longer legitimated by a single story but operates locally, within specific practices.
 
-**Language games.** Lyotard takes [Wittgenstein](/positioning/persons/w/wittgenstein/)'s concept and gives it a political edge. Each language game has its own rules — scientific, narrative, prescriptive, performative. The rules of one game cannot be imposed on another without doing violence. Justice, for Lyotard, consists in respecting the heterogeneity of games — and consensus as the goal of discourse does violence to it. [Habermas](/positioning/persons/h/habermas/) directly contested the position, arguing that justice requires a shared framework for adjudication. The Lyotard-Habermas debate is one of the defining disagreements of late twentieth-century philosophy.
+**Language games.** Lyotard takes [Wittgenstein](/positioning/persons/w/wittgenstein/)'s concept and gives it a political edge. Each language game has its own rules — scientific, narrative, prescriptive, performative. The rules of one game cannot be imposed on another without doing violence. Justice, for Lyotard, consists in respecting the heterogeneity of games — and consensus as the goal of discourse does violence to it. Where [Rorty](/positioning/persons/r/rorty/) offered conversation, Lyotard insisted on the irreducible gap between games. [Habermas](/positioning/persons/h/habermas/) directly contested the position, arguing that justice requires a shared framework for adjudication. The Lyotard-Habermas debate is one of the defining disagreements of late twentieth-century philosophy.
 
-**The differend (*le différend*).** A conflict between parties that cannot be resolved justly because there is no shared rule of judgment. One party's idiom does not translate into the other's. The differend is not a dispute (which can be settled within a shared framework) but a deeper incommensurability. To force resolution under one party's rules is to silence the other.
+**The differend (*le différend*).** A conflict between parties that cannot be resolved justly because there is no shared rule of judgment. One party's idiom does not translate into the other's. The differend is not a dispute (which can be settled within a shared framework) but a deeper incommensurability. To force resolution under one party's rules is to silence the other. Lyotard diagnosed the collapse and held the differend irreducible: there is no way across, no shared ground, only the obligation to bear witness to what cannot be expressed.
 
 **Performativity.** In the postmodern condition, knowledge is increasingly legitimated not by truth or justice but by efficiency — its performative value. The question shifts from "is it true?" to "what use is it?" Lyotard warns that this reduction threatens forms of knowledge that do not optimise.
 
 **The sublime and the unpresentable.** In his aesthetics, Lyotard returns to [Kant](/positioning/persons/k/kant/)'s sublime: the experience of something that exceeds presentation. Art's task is not to represent the world but to testify to what cannot be shown — to make visible that there is something that cannot be made visible.
-
----
-
-## Where Lyotard stops
-
-Lyotard diagnosed the collapse and held the differend irreducible: there is no way across, no shared ground, only the obligation to bear witness to what cannot be expressed. [Habermas](/positioning/persons/h/habermas/) pressed the opposite case, that justice requires a shared framework for adjudication.
 
 ---
 

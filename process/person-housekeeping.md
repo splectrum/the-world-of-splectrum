@@ -47,3 +47,13 @@ The first round (Whitehead) was the pilot. Since 2026-12-15 (Jules's decision), 
 - **Our own summaries stay ours.** A researcher's summary, or a difference the note proposes between two thinkers, is not a finding of the field. It is attributed to someone who says it, or left out (the two cosmopolitics).
 - **A rebuilt lead is checked clause by clause** against the body, and against what the site uses the page for, before it goes to Jules.
 - **An abstract is not the work.** Say which of the two was read.
+
+## Learned from the summary sweep (all persons, 2026-12-17)
+
+What moving text around a page does wrong, found across eleven batches:
+
+- **A moved sentence lands beside the sentence it once summed up.** The page then says it twice, contradicts itself (Everett "never returned" beside "returned indirectly"), or a pronoun points at the wrong person ("He died" after a sentence about Boltzmann). Read the new neighbours first; move only the exact words or facts the body lacks.
+- **"Covered by the body" is a claim to check word by word.** A term, a name, a qualifier, an abbreviation the body goes on using, a phrase another page quotes: if the body does not carry it exactly, it moves rather than goes.
+- **Verdicts travel.** A page-voice verdict from an opening ("the most influential …") does not go into the life or a section opener; cut it when nothing rides on it.
+- **Links.** The link sits on the first mention that says something, with the first name; a pointer ("is treated on the X page") keeps its own link. A link moved onto a name is checked: seven SEP entries on names did not exist.
+- **Index summaries** say what the person did, as the page says it: no nationality, role or attribution the page does not state.

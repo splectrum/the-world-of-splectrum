@@ -9,13 +9,7 @@ description: "Linus Torvalds, Finnish-American software engineer: creator of the
 
 # Linus Torvalds (1969–)
 
-Linus Torvalds is a Finnish-American software engineer best known for creating two foundational pieces of open-source infrastructure: the [Linux kernel](https://en.wikipedia.org/wiki/Linux_kernel) and [Git](/positioning/subjects/g/git/).
-
----
-
-## Life and career
-
-Born 28 December 1969 in Helsinki, Finland, Torvalds studied computer science at the University of Helsinki. In 1991, as a student, he began the Linux kernel — a Unix-like operating-system kernel he released publicly that year and placed under the [GNU General Public License](https://en.wikipedia.org/wiki/GNU_General_Public_License) v2 in 1992, after encountering the free-software movement. Linux grew into the kernel at the heart of an enormous range of systems, from servers and supercomputers to Android devices; Torvalds has remained its final authority on what is merged, coordinating thousands of contributors. He holds the Linux trademark.
+Linus Torvalds, the Finnish-American software engineer who created the [Linux kernel](https://en.wikipedia.org/wiki/Linux_kernel) and [Git](/positioning/subjects/g/git/), was born on 28 December 1969 in Helsinki, Finland, and studied computer science at the University of Helsinki. In 1991, as a student, he began the Linux kernel — a Unix-like operating-system kernel he released publicly that year and placed under the [GNU General Public License](https://en.wikipedia.org/wiki/GNU_General_Public_License) v2 in 1992, after encountering the free-software movement. Linux grew into the kernel at the heart of an enormous range of systems, from servers and supercomputers to Android devices; Torvalds has remained its final authority on what is merged, coordinating thousands of contributors. He holds the Linux trademark.
 
 In 2005 he wrote Git to manage Linux kernel development after the kernel lost access to [BitKeeper](https://en.wikipedia.org/wiki/BitKeeper), handing maintainership to [Junio Hamano](https://en.wikipedia.org/wiki/Junio_Hamano) within months. He has also written Subsurface, a dive-logging application (2011).
 
@@ -31,13 +25,7 @@ Begun in 1991, the Linux kernel is the part of an operating system that manages 
 
 ## Git
 
-Torvalds wrote Git in 2005 to solve an immediate problem: the Linux kernel had lost access to the proprietary BitKeeper system it had relied on, and no existing free tool met his requirements for speed and a genuinely distributed model. He built the core in a matter of days and handed maintainership to Junio Hamano within months. The [Git subject pages](/positioning/subjects/g/git/) carry the full treatment of the system itself.
-
----
-
-## Where his work sits
-
-Torvalds's contribution is engineering and stewardship rather than theory — two durable, widely adopted tools and the sustained coordination of a vast contributor community around them. The significance lies less in any single design than in how completely both were taken up: Linux and Git each became, in their domains, close to a default.
+Torvalds wrote Git in 2005 to solve an immediate problem: the Linux kernel had lost access to the proprietary BitKeeper system it had relied on, and no existing free tool met his requirements for speed and a genuinely distributed model. He built the core in a matter of days and handed maintainership to Junio Hamano within months. Linux and Git each became, in their domains, close to a default. The [Git subject pages](/positioning/subjects/g/git/) carry the full treatment of the system itself.
 
 ---
 

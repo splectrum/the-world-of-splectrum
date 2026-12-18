@@ -9,15 +9,9 @@ description: "Gilles Deleuze, French philosopher of immanence, put difference be
 
 # Gilles Deleuze (1925–1995)
 
-Deleuze built a philosophy of difference — not difference as the negation of identity (A is different from B because it is not-B) but difference in itself, as a positive, productive force that is prior to identity. *Difference and Repetition* (1968) argues that Western philosophy has subordinated difference to identity, treating it as secondary — the deviation from a type, the space between two things. Deleuze inverts the hierarchy: difference is the primary reality; identity is what emerges when differences are stabilised. The move connects to [Bergson](/positioning/persons/b/bergson/)'s duration (continuous qualitative change), to [Nietzsche](/positioning/persons/n/nietzsche/)'s eternal return (the return of difference, not of the same), and to [Spinoza](/positioning/persons/s/spinoza/)'s immanence (a single plane of reality without transcendent organising principles). With [Félix Guattari](https://en.wikipedia.org/wiki/Félix_Guattari), Deleuze extended the philosophy into politics, [psychoanalysis](/positioning/subjects/p/psychoanalysis/), and social theory in *Anti-Oedipus* (1972) and *A Thousand Plateaus* (1980) — works that introduced the concepts of the rhizome, assemblage, deterritorialisation, and the body without organs.
+Gilles Deleuze, the philosopher of *Difference and Repetition* (1968) and, with [Félix Guattari](https://en.wikipedia.org/wiki/Félix_Guattari), of *A Thousand Plateaus* (1980), was born on 18 January 1925 in Paris. He studied philosophy at the Sorbonne (agrégation, 1948). His early career was devoted to historical studies of individual philosophers — monographs on [Hume](/positioning/persons/h/hume/) (1953), [Nietzsche](/positioning/persons/n/nietzsche/) (1962), [Kant](/positioning/persons/k/kant/) (1963), [Bergson](/positioning/persons/b/bergson/) (1966), [Spinoza](/positioning/persons/s/spinoza/) (1968, 1981), [Leibniz](/positioning/persons/l/leibniz/) (1988), and [Foucault](https://en.wikipedia.org/wiki/Michel_Foucault) (1986). Each book was also a creative transformation: Deleuze read his subjects against the grain, extracting concepts and putting them to work in new contexts. "The history of philosophy is the reproduction of philosophy itself" — the monographs are not commentary but philosophical construction conducted through other thinkers.
 
----
-
-## Life
-
-Born 18 January 1925 in Paris. Studied philosophy at the Sorbonne (agrégation, 1948). His early career was devoted to historical studies of individual philosophers — monographs on [Hume](/positioning/persons/h/hume/) (1953), Nietzsche (1962), [Kant](/positioning/persons/k/kant/) (1963), Bergson (1966), Spinoza (1968, 1981), [Leibniz](/positioning/persons/l/leibniz/) (1988), and [Foucault](https://en.wikipedia.org/wiki/Michel_Foucault) (1986). Each book was also a creative transformation: Deleuze read his subjects against the grain, extracting concepts and putting them to work in new contexts. "The history of philosophy is the reproduction of philosophy itself" — the monographs are not commentary but philosophical construction conducted through other thinkers.
-
-Taught at various lycées and universities, then professor of philosophy at the University of Paris VIII (Vincennes, later Saint-Denis) from 1969 until his retirement in 1987. Vincennes was the experimental university founded in the wake of May 1968; its atmosphere of intellectual radicalism suited Deleuze's work.
+He taught at various lycées and universities, then was professor of philosophy at the University of Paris VIII (Vincennes, later Saint-Denis) from 1969 until his retirement in 1987. Vincennes was the experimental university founded in the wake of May 1968; its atmosphere of intellectual radicalism suited Deleuze's work.
 
 The collaboration with Guattari — a psychoanalyst and political activist — began in 1969 and produced four joint works. The collaboration was unusual: two thinkers with different training, different styles, and different institutional positions producing work that neither could have produced alone. Deleuze described the method as "writing between the two."
 
@@ -29,17 +23,21 @@ The reception has been split along disciplinary lines. In continental philosophy
 
 ## Difference and repetition
 
+Deleuze built a philosophy of difference — not difference as the negation of identity (A is different from B because it is not-B) but difference in itself, as a positive, productive force that is prior to identity. *Difference and Repetition* (1968) argues that Western philosophy has subordinated difference to identity, treating it as secondary — the deviation from a type, the space between two things.
+
 *Différence et répétition* (1968) — Deleuze's doctoral thesis and his most sustained philosophical work. The argument:
 
 Western metaphysics has understood difference through identity: a thing differs from another because it departs from a shared type. Difference is derivative — it presupposes the identity it departs from. Deleuze argues that this gets the order wrong. Difference is primary; identity is what emerges when differences are stabilised, repeated, and recognised. The "I" is not a substance that then encounters differences; it is constituted through the differences that flow through it.
 
 **Repetition** is not the return of the same. Genuine repetition produces difference — each repetition of a pattern modifies it, because the context has changed. The eternal return (Nietzsche) is the return of difference, not of identity: what returns is the capacity for difference, not the same thing again. Deleuze reads this as an ontological principle: being is becoming; identity is the stabilisation of a differential process.
 
-The philosophical targets are [Hegel](/positioning/persons/h/hegel/) (who subordinates difference to dialectical negation — difference as the "not" that drives synthesis) and the Platonic tradition (which subordinates copies to originals). Deleuze's alternative: a "philosophy of immanence" in which everything operates on a single plane, without transcendent organising principles, without original-and-copy hierarchies, without negation as the motor of change.
+The philosophical targets are [Hegel](/positioning/persons/h/hegel/) (who subordinates difference to dialectical negation — difference as the "not" that drives synthesis) and the Platonic tradition (which subordinates copies to originals). Deleuze's alternative: a "philosophy of immanence" in which everything operates on a single plane, without transcendent organising principles, without original-and-copy hierarchies, without negation as the motor of change. The move connects to Bergson's duration (continuous qualitative change), to Nietzsche's eternal return, and to Spinoza's immanence.
 
 ---
 
 ## The rhizome, assemblages, and the Guattari collaboration
+
+With Guattari, Deleuze extended the philosophy into politics, [psychoanalysis](/positioning/subjects/p/psychoanalysis/), and social theory in *Anti-Oedipus* (1972) and *A Thousand Plateaus* (1980) — works that introduced the concepts of the rhizome, assemblage, deterritorialisation, and the body without organs.
 
 *Mille Plateaux* (*A Thousand Plateaus*, 1980, with Guattari) introduces the concepts that have been most widely adopted outside philosophy:
 

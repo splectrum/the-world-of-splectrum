@@ -9,15 +9,9 @@ description: "David Sloan Wilson, evolutionary biologist: multilevel selection a
 
 # David Sloan Wilson (1949–)
 
-Wilson is an evolutionary biologist who, with the philosopher [Elliott Sober](/positioning/persons/s/sober/), revived multilevel selection theory as a respectable framework in evolutionary biology. *Unto Others: The Evolution and Psychology of Unselfish Behavior* (1998) argued that natural selection operates at multiple levels simultaneously — genes, organisms, and groups — and that the question is not which level is "real" but how selection at different levels interacts in particular cases. The argument reopened a question that [George C. Williams](/positioning/persons/w/williams/)' *Adaptation and Natural Selection* (1966) had closed for a generation. Where Williams and [Dawkins](/positioning/persons/d/dawkins/) maintained that gene-level selection is the only level that matters, Wilson and Sober argued that group-level selection can override individual-level selection under specifiable conditions — and that these conditions are met in real biological systems. Wilson has subsequently applied multilevel selection to human evolution, religion, and the design of prosocial institutions.
+David Sloan Wilson, the evolutionary biologist of multilevel selection, was born in 1949. He is the son of the novelist [Sloan Wilson](https://en.wikipedia.org/wiki/Sloan_Wilson) (*The Man in the Gray Flannel Suit*). He was an undergraduate at the University of Rochester and did his PhD at Michigan State University (1975). His trait-group model ("A theory of group selection", *PNAS*, 1975) showed how selection within small groups formed inside a larger population could favour traits that benefit the group, including altruistic ones.
 
----
-
-## Life
-
-Born 1949. Son of the novelist [Sloan Wilson](https://en.wikipedia.org/wiki/Sloan_Wilson) (*The Man in the Gray Flannel Suit*). Undergraduate at the University of Rochester. PhD at Michigan State University (1975). His trait-group model ("A theory of group selection", *PNAS*, 1975) showed how selection within small groups formed inside a larger population could favour traits that benefit the group, including altruistic ones.
-
-Professor of biology and anthropology at Binghamton University (State University of New York) since 1988. Distinguished Professor of Biology and Anthropology (now emeritus). Founded the Evolutionary Studies (EvoS) programme at Binghamton — an interdisciplinary curriculum applying evolutionary thinking across the humanities and social sciences — and later expanded it to a national consortium. Founded the Evolution Institute, a think tank applying evolutionary science to policy. President of the International Society for Evolution, Medicine, and Public Health.
+He has been professor of biology and anthropology at Binghamton University (State University of New York) since 1988, and is Distinguished Professor of Biology and Anthropology (now emeritus). He founded the Evolutionary Studies (EvoS) programme at Binghamton — an interdisciplinary curriculum applying evolutionary thinking across the humanities and social sciences — and later expanded it to a national consortium. He founded the Evolution Institute, a think tank applying evolutionary science to policy. He has been President of the International Society for Evolution, Medicine, and Public Health.
 
 Wilson's career has been devoted to a single programme: demonstrating that group selection is real, important, and applicable to human affairs. The programme has made him a controversial figure — gene-centric selectionists regard the multilevel framework as at best unnecessary (a different bookkeeping for the same processes) and at worst a return to discredited Wynne-Edwardsian thinking. Wilson has been forthright in pressing the case, sometimes stridently, which has shaped his reception.
 
@@ -25,7 +19,9 @@ Wilson's career has been devoted to a single programme: demonstrating that group
 
 ## Multilevel selection
 
-The formal framework, developed with Sober in *Unto Others* (1998) and in Wilson's own work from the 1970s onward:
+With the philosopher [Elliott Sober](/positioning/persons/s/sober/), Wilson revived multilevel selection theory. *Unto Others: The Evolution and Psychology of Unselfish Behavior* (1998) argued that natural selection operates at multiple levels simultaneously — genes, organisms, and groups — and that the question is not which level is "real" but how selection at different levels interacts in particular cases. The argument reopened a question that [George C. Williams](/positioning/persons/w/williams/)' *Adaptation and Natural Selection* (1966) had closed for a generation. Where Williams and [Dawkins](/positioning/persons/d/dawkins/) maintained that gene-level selection is the only level that matters, Wilson and Sober argued that group-level selection can override individual-level selection under specifiable conditions — and that these conditions are met in real biological systems.
+
+The formal framework, developed in *Unto Others* and in Wilson's own work from the 1970s onward:
 
 **The Price equation.** [George Price](/positioning/persons/p/price/)'s equation (1970) provides the mathematical framework. It partitions evolutionary change into a between-group component and a within-group component. If groups vary in the frequency of a trait, and groups with more of the trait grow faster (or contribute more to the next generation), then between-group selection favours the trait — even if within-group selection works against it. The outcome depends on the relative magnitudes of the two components.
 

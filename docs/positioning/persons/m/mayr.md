@@ -9,17 +9,11 @@ description: "German-American evolutionary biologist of the Modern Synthesis: th
 
 # Ernst Mayr (1904–2005)
 
-Mayr was an evolutionary biologist and systematist whose career spanned nearly the entire twentieth century. His central contributions are the biological species concept — species as reproductively isolated populations — and the theory of geographic (allopatric) speciation: new species arise when populations are separated by geographic barriers and diverge until they can no longer interbreed. As one of the principal architects of the Modern Synthesis, he brought the naturalist's understanding of populations and geographic variation into alignment with the geneticists' mathematics. He was also, for decades, the most forceful defender of the organism as the proper unit of selection, pushing back against both gene-centrism and group-selectionism.
+Ernst Mayr, the evolutionary biologist and systematist of the biological species concept, was born on 5 July 1904 in Kempten, Bavaria, Germany. He had a childhood interest in birds and could identify every bird species in his region by his teens. He studied medicine at the University of Greifswald, then zoology at the University of Berlin (PhD, 1926, under Erwin Stresemann). He led ornithological expeditions to Dutch New Guinea and the Solomon Islands (1928–30) for the Rothschild collection, collecting thousands of bird specimens and observing geographic variation at first hand — fieldwork that shaped his thinking on species and speciation for the rest of his career.
 
----
+He moved to the American Museum of Natural History in New York (1931), where he worked in the Department of Ornithology, eventually becoming curator. He was appointed Alexander Agassiz Professor of Zoology at Harvard (1953), where he founded the Museum of Comparative Zoology's department of ornithology. He was emeritus from 1975 but continued publishing into his late nineties. He died on 3 February 2005, aged one hundred, in Bedford, Massachusetts.
 
-## Life
-
-Born 5 July 1904 in Kempten, Bavaria, Germany. Childhood interest in birds; could identify every bird species in his region by his teens. Medical studies at the University of Greifswald, then zoology at the University of Berlin (PhD, 1926, under Erwin Stresemann). Led ornithological expeditions to Dutch New Guinea and the Solomon Islands (1928–30) for the Rothschild collection, collecting thousands of bird specimens and observing geographic variation at first hand — fieldwork that shaped his thinking on species and speciation for the rest of his career.
-
-Moved to the American Museum of Natural History in New York (1931), where he worked in the Department of Ornithology, eventually becoming curator. Appointed Alexander Agassiz Professor of Zoology at Harvard (1953), where he founded the Museum of Comparative Zoology's department of ornithology. Emeritus from 1975 but continued publishing into his late nineties. Died 3 February 2005, aged one hundred, in Bedford, Massachusetts.
-
-Awards include the National Medal of Science (1969), the Balzan Prize (1983), the International Prize for Biology (Japan, 1994), and the Crafoord Prize (1999, jointly with [John Maynard Smith](/positioning/persons/m/maynard-smith/) and [George C. Williams](/positioning/persons/w/williams/)).
+His awards include the National Medal of Science (1969), the Balzan Prize (1983), the International Prize for Biology (Japan, 1994), and the Crafoord Prize (1999, jointly with [John Maynard Smith](/positioning/persons/m/maynard-smith/) and George C. Williams).
 
 ---
 
@@ -45,7 +39,7 @@ Mayr's fieldwork in the Pacific — seeing closely related bird species on adjac
 
 ## The Modern Synthesis
 
-Mayr was one of the principal architects, alongside [Dobzhansky](/positioning/persons/d/dobzhansky/), [Julian Huxley](/positioning/persons/h/huxley-j/), [George Gaylord Simpson](/positioning/persons/s/simpson/), [G. Ledyard Stebbins](/positioning/persons/s/stebbins/), and others. The Synthesis unified Darwinian natural selection with Mendelian genetics, population genetics, systematics, and paleontology into a single coherent framework. Mayr's specific contribution was to bring the naturalist's perspective — populations, geographic variation, species formation — into the theoretical structure, which had been dominated by the mathematical population genetics of [Fisher](/positioning/persons/f/fisher/), [Wright](/positioning/persons/w/wright/), and [Haldane](/positioning/persons/h/haldane/).
+Mayr was one of the principal architects, alongside Dobzhansky, [Julian Huxley](/positioning/persons/h/huxley-j/), [George Gaylord Simpson](/positioning/persons/s/simpson/), [G. Ledyard Stebbins](/positioning/persons/s/stebbins/), and others. The Synthesis unified Darwinian natural selection with Mendelian genetics, population genetics, systematics, and paleontology into a single coherent framework. Mayr's specific contribution was to bring the naturalist's perspective — populations, geographic variation, species formation — into the theoretical structure, which had been dominated by the mathematical population genetics of [Fisher](/positioning/persons/f/fisher/), [Wright](/positioning/persons/w/wright/), and [Haldane](/positioning/persons/h/haldane/).
 
 *Systematics and the Origin of Species* (1942) was his Synthesis-era contribution; *Animal Species and Evolution* (1963) was the expanded treatment. *The Growth of Biological Thought* (1982) was his history of the field, itself a major scholarly work. In it Mayr characterised life not by a definition but by a list of eight properties — among them complex adaptive organisation, evolved genetic programmes, teleonomy and common descent — whose coexistence sets living systems apart from anything inanimate. *This Is Biology* (1997) gives a revised list.
 
@@ -61,7 +55,7 @@ Mayr introduced the distinction between typological thinking (species as fixed t
 
 ## The organism as the unit of selection
 
-Mayr maintained throughout his career that the organism, not the gene, is the primary target of natural selection. He argued that genes are selected only in the context of organisms, and that the gene-centric view ([Dawkins](/positioning/persons/d/dawkins/), [Williams](/positioning/persons/w/williams/)) is a bookkeeping device that obscures the biological reality. Selection, in Mayr's account, acts on phenotypes — whole organisms interacting with their environments — not on isolated genes.
+Mayr maintained throughout his career that the organism, not the gene, is the primary target of natural selection, pushing back against both gene-centrism and group-selectionism. He argued that genes are selected only in the context of organisms, and that the gene-centric view ([Dawkins](/positioning/persons/d/dawkins/), [Williams](/positioning/persons/w/williams/)) is a bookkeeping device that obscures the biological reality. Selection, in Mayr's account, acts on phenotypes — whole organisms interacting with their environments — not on isolated genes.
 
 The position put him at odds with gene-centrism from the 1970s onward. Mayr argued that gene-centric language mistakes the unit of accounting for the unit of causation: genes may be what is transmitted, but organisms are what is tested. The debate was never fully resolved and remains active in different forms within the extended evolutionary synthesis discussion. The evo-devo movement and the extended evolutionary synthesis have since pressed the role of development: the constraints it places on what variation is available for selection to act on.
 

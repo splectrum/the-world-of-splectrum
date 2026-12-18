@@ -9,17 +9,11 @@ description: "French philosopher and sociologist of science: actor-network theor
 
 # Bruno Latour (1947–2022)
 
-Latour argued that the modern settlement — the sharp division between nature (objective, given, discovered by science) and society (subjective, constructed, negotiated by politics) — is a fiction. In practice, the world is populated by hybrids: entities that are simultaneously natural and social, simultaneously discovered and constructed. Climate change is a scientific fact and a political controversy and an economic force and a cultural narrative — all at once. The attempt to sort these hybrids into "nature" or "society" is the modernist error that Latour spent his career diagnosing. *We Have Never Been Modern* (1991) names the diagnosis; actor-network theory provides the method (follow the actors, whether human or non-human, and describe the networks they form); and the later work — *Politics of Nature* (2004), *An Inquiry into Modes of Existence* (2012), and the Gaia lectures — develops the constructive alternative: a "composition" of the common world in which non-human actors (microbes, glaciers, CO₂ molecules, legal documents, technical instruments) have standing alongside humans.
-
----
-
-## Life
-
-Born 22 June 1947 in Beaune, Burgundy, France. His family were wine merchants. Studied philosophy; agrégation in philosophy. Early fieldwork in Côte d'Ivoire (1973–75) studying industrialisation and religion. PhD at the University of Tours (1975), in philosophical theology.
+Bruno Latour, the philosopher and sociologist of science of actor-network theory, was born on 22 June 1947 in Beaune, Burgundy, France. His family were wine merchants. He studied philosophy and took the agrégation in philosophy. He did early fieldwork in Côte d'Ivoire (1973–75) studying industrialisation and religion, and took his PhD at the University of Tours (1975), in philosophical theology.
 
 The turn to science studies came with *Laboratory Life: The Social Construction of Scientific Facts* (1979, with [Steve Woolgar](https://en.wikipedia.org/wiki/Steve_Woolgar)), an ethnographic study of [Roger Guillemin](https://en.wikipedia.org/wiki/Roger_Guillemin)'s neuroendocrinology laboratory at the Salk Institute. Latour and Woolgar observed scientists as anthropologists observe any community — tracking how facts are produced through inscription devices, negotiations, and institutional practices. The subtitle provoked: "social construction" implied that scientific facts are made, not found. Latour later distanced himself from the strong social-constructionist reading, arguing that the point was not that facts are merely social but that the division between "the natural" and "the social" is itself what needs to be questioned.
 
-Professor at the Centre de Sociologie de l'Innovation (CSI) at the École des Mines de Paris (1982–2006), then at Sciences Po (2006–17), where he founded the médialab — a digital methods laboratory. Centennial Professor at the London School of Economics. His later career was increasingly devoted to ecological politics and to the Gaia framework — the Earth as a system of entangled agencies, not a backdrop for human action. Died 9 October 2022 in Paris.
+He was Professor at the Centre de Sociologie de l'Innovation (CSI) at the École des Mines de Paris (1982–2006), then at Sciences Po (2006–17), where he founded the médialab — a digital methods laboratory. He was also Centennial Professor at the London School of Economics. His later career was increasingly devoted to ecological politics and to the Gaia framework — the Earth as a system of entangled agencies, not a backdrop for human action. He died on 9 October 2022 in Paris.
 
 ---
 
@@ -43,7 +37,7 @@ The modern settlement divides the world into two ontological zones: Nature (the 
 
 Latour argues that the division has never held. In practice, modernity produces hybrids — entities that are simultaneously natural and social — at an accelerating rate (climate change, genetically modified organisms, the internet, pandemics). The "purification" that the Constitution demands (sorting hybrids into nature or society) cannot keep up with the "translation" that actually happens (the proliferation of hybrids). The modern settlement is performative, not descriptive: it claims to separate nature from society while actually mixing them more thoroughly than any pre-modern society.
 
-The conclusion: "we have never been modern" — the modern settlement has never accurately described how knowledge is produced or how the world is constituted. The alternative is not pre-modernity but a "nonmodern" framework that acknowledges hybrids, refuses the nature/society divide, and develops a politics that can accommodate non-human actors: a "Parliament of Things", in which they too have standing.
+The conclusion: "we have never been modern" — the modern settlement has never accurately described how knowledge is produced or how the world is constituted. The alternative is not pre-modernity but a "nonmodern" framework that acknowledges hybrids, refuses the nature/society divide, and develops a politics that can accommodate non-human actors: a "Parliament of Things", in which they too have standing. The later work — *Politics of Nature* (2004), *An Inquiry into Modes of Existence* (2012), and the Gaia lectures — develops the constructive alternative: a "composition" of the common world in which non-human actors (microbes, glaciers, CO₂ molecules, legal documents, technical instruments) have standing alongside humans.
 
 ---
 

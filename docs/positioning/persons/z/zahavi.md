@@ -9,9 +9,7 @@ description: "Dan Zahavi on the experiential self: the for-me-ness of experience
 
 # Dan Zahavi (1967–)
 
-Zahavi brought classical [phenomenology](/positioning/subjects/p/phenomenology/) into conversation with philosophy of mind and the cognitive sciences, around one question: what is the self, and how do selves meet? His answer starts small — a minimal, experiential self given in every experience — and works outward: to empathy as the direct experience of others, to shame and other emotions in which the self is experienced through others, and to the "we" of shared experience.
-
-[Dan Zahavi](https://en.wikipedia.org/wiki/Dan_Zahavi) (1967–). Danish philosopher, born in Copenhagen. He took his doctorate at KU Leuven in 1994 under Rudolf Bernet. Professor of philosophy at the University of Copenhagen from 2002 and founding director of its Center for Subjectivity Research, established the same year; professor of philosophy at Oxford from 2018 to 2021. Co-editor-in-chief of *Phenomenology and the Cognitive Sciences* from 2007.
+[Dan Zahavi](https://en.wikipedia.org/wiki/Dan_Zahavi), the Danish philosopher of [phenomenology](/positioning/subjects/p/phenomenology/) and the self, was born in Copenhagen in 1967. He took his doctorate at KU Leuven in 1994 under Rudolf Bernet. He became professor of philosophy at the University of Copenhagen in 2002 and founding director of its Center for Subjectivity Research, established the same year, and was professor of philosophy at Oxford from 2018 to 2021. He became co-editor-in-chief of *Phenomenology and the Cognitive Sciences* in 2007.
 
 ---
 

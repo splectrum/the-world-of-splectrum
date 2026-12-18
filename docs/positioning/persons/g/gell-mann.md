@@ -9,13 +9,7 @@ lastmod: 2026-05-25
 
 # Murray Gell-Mann (1929–2019)
 
-Gell-Mann had two careers. The first, in particle physics, produced the quark model and the Eightfold Way — work that earned the Nobel Prize in 1969 and reorganised the foundations of the strong interaction. The second, at the Santa Fe Institute, sought the common structure in adaptive phenomena across domains. The thread connecting them: the conviction that nature has deep regularities, and that the right vocabulary can make them visible.
-
----
-
-## Life
-
-Born 15 September 1929 in New York City. Entered Yale at fifteen; BS in physics (1948). PhD from MIT (1951) under [Victor Weisskopf](https://en.wikipedia.org/wiki/Victor_Weisskopf), on displaced charge and multiplet structure. Faculty at the University of Chicago (1952–55), then Caltech, where he spent the rest of his physics career as Robert Andrews Millikan Professor of Theoretical Physics. Nobel Prize in Physics, 1969. Co-founded the [Santa Fe Institute](https://www.santafe.edu) in 1984 with [George Cowan](https://en.wikipedia.org/wiki/George_Cowan), [Philip Anderson](/positioning/persons/a/anderson/), and others. Distinguished Fellow at SFI until his death. Died 24 May 2019 in Santa Fe.
+Murray Gell-Mann, the particle physicist of the quark model and the Eightfold Way, was born on 15 September 1929 in New York City. He entered Yale at fifteen and received his BS in physics (1948). He received his PhD from MIT (1951) under [Victor Weisskopf](https://en.wikipedia.org/wiki/Victor_Weisskopf), on displaced charge and multiplet structure. He was on the faculty at the University of Chicago (1952–55), then at Caltech, where he spent the rest of his physics career as Robert Andrews Millikan Professor of Theoretical Physics. He received the Nobel Prize in Physics in 1969. He co-founded the [Santa Fe Institute](https://www.santafe.edu) in 1984 with [George Cowan](https://en.wikipedia.org/wiki/George_Cowan), [Philip Anderson](/positioning/persons/a/anderson/), and others. He was Distinguished Fellow at SFI until his death. He died on 24 May 2019 in Santa Fe.
 
 ## Particle physics
 
@@ -39,7 +33,7 @@ His specific conceptual contribution at SFI was the distinction between effectiv
 
 ## The Quark and the Jaguar
 
-*The Quark and the Jaguar: Adventures in the Simple and the Complex* (W.H. Freeman, 1994) is Gell-Mann's synthesis — from fundamental physics through complex adaptive systems, with effective complexity as the connecting thread. The title names the two poles: the quark (the simplest constituent of matter, governed by precise symmetry) and the jaguar (a complex adaptive system, product of evolutionary history, unpredictable in the particular). The book argues that both are part of the same scientific picture, and that the vocabulary for connecting them is what SFI is building.
+*The Quark and the Jaguar: Adventures in the Simple and the Complex* (W.H. Freeman, 1994) is Gell-Mann's synthesis — from fundamental physics through complex adaptive systems, with effective complexity as the connecting thread. The title names the two poles: the quark (the simplest constituent of matter, governed by precise symmetry) and the jaguar (a complex adaptive system, product of evolutionary history, unpredictable in the particular). The book argues that both are part of the same scientific picture, and that the vocabulary for connecting them is what SFI is building. The thread connecting his two careers: the conviction that nature has deep regularities, and that the right vocabulary can make them visible.
 
 The book is uneven — the physics sections carry the authority of a founder; the CAS sections are programmatic rather than technical. Its value is as a statement of ambition: the conviction that a cross-disciplinary science of complexity is possible and worth pursuing.
 

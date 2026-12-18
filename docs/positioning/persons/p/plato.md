@@ -9,11 +9,7 @@ description: "Plato, Greek philosopher and founder of the Academy, set out the t
 
 # Plato (c. 428–348 BCE)
 
-Plato set philosophy's agenda for two-and-a-half millennia. The theory of Forms — that behind the changing world of appearances there exist unchanging, perfect realities grasped by reason — established the hierarchy that still organises philosophy: the intelligible above the sensible, knowledge above opinion, truth above appearance. The dialogues are literature and philosophy at once, which makes Plato's banishment of the poets from the ideal city one of the most striking self-contradictions in the history of thought. [Alfred North Whitehead](/positioning/persons/w/whitehead/) called the European philosophical tradition "a series of footnotes to Plato." The footnotes have been arguing with him ever since.
-
-## Life
-
-Born in Athens into an aristocratic family during the Peloponnesian War. The decisive event of his formation was the trial and execution of Socrates in 399 BCE — the city's condemnation of its most honest citizen. The trauma runs through the dialogues: the question of justice, the hostility between philosophy and democratic politics, the suspicion of rhetoric and persuasion. After Socrates' death Plato travelled — to Megara, possibly to Egypt, to southern Italy where he encountered Pythagorean mathematics, and three times to Syracuse, where his attempts to educate the tyrant Dionysius II ended in failure and danger. Around 387 BCE he founded the [Academy](https://en.wikipedia.org/wiki/Platonic_Academy) in Athens, the first institution of higher learning in the Western world. It survived for nearly nine centuries.
+Plato, the philosopher of the theory of Forms and the *Republic*, was born in Athens into an aristocratic family during the Peloponnesian War. The decisive event of his formation was the trial and execution of Socrates in 399 BCE — the city's condemnation of its most honest citizen. The trauma runs through the dialogues: the question of justice, the hostility between philosophy and democratic politics, the suspicion of rhetoric and persuasion. After Socrates' death Plato travelled — to Megara, possibly to Egypt, to southern Italy where he encountered Pythagorean mathematics, and three times to Syracuse, where his attempts to educate the tyrant Dionysius II ended in failure and danger. Around 387 BCE he founded the [Academy](https://en.wikipedia.org/wiki/Platonic_Academy) in Athens, the first institution of higher learning in the Western world. It survived for nearly nine centuries.
 
 Plato wrote exclusively in dialogue form. Socrates is the central speaker in most dialogues, but how much is the historical Socrates and how much is Plato using Socrates as a mouthpiece is debated and probably undecidable. The dialogues are conventionally grouped into early (the Socratic dialogues — *Euthyphro*, *Apology*, *Crito*, *Meno*), middle (the great constructive works — *Phaedo*, *Symposium*, *Republic*, *Phaedrus*), and late (the self-critical and cosmological works — *Parmenides*, *Theaetetus*, *Sophist*, *Timaeus*, *Laws*). The grouping is contested, but the broad development — from Socratic questioning to constructive metaphysics to self-revision — is widely accepted.
 
@@ -25,7 +21,7 @@ The central doctrine of the middle dialogues. Behind the world of particular, ch
 
 Particular things *participate in* or *imitate* their Forms, but they never fully embody them. Every particular bed falls short of the Form of the Bed; every just act is imperfectly just. The gap between the particular and the Form is permanent. Knowledge is of the Forms; opinion is of the particulars. The philosopher ascends from the world of appearances to the intelligible world of Forms.
 
-The theory establishes a hierarchy that runs through the entire subsequent tradition: the intelligible above the sensible, the universal above the particular, the permanent above the changing, reason above the senses. This hierarchy is what [Nietzsche](/positioning/persons/n/nietzsche/) later called "Platonism" and set out to invert: "My philosophy is inverted Platonism: the further something is from true being, the more beautiful, the better it is."
+The theory establishes a hierarchy that runs through the entire subsequent tradition: the intelligible above the sensible, the universal above the particular, the permanent above the changing, reason above the senses. This hierarchy is what [Nietzsche](/positioning/persons/n/nietzsche/) later called "Platonism" and set out to invert: "My philosophy is inverted Platonism: the further something is from true being, the more beautiful, the better it is." [Alfred North Whitehead](/positioning/persons/w/whitehead/) called the European philosophical tradition "a series of footnotes to Plato."
 
 Plato himself subjected the theory to critique. The *Parmenides* raises the "third man argument" — if a particular resembles its Form, the resemblance requires a further Form to explain it, generating an infinite regress. Whether the late dialogues abandon, revise, or deepen the theory of Forms is one of the oldest questions in Plato scholarship.
 
@@ -33,7 +29,7 @@ Plato himself subjected the theory to critique. The *Parmenides* raises the "thi
 
 ## Knowledge and the divided line
 
-The *Republic* (Books V–VII) presents a [hierarchy of cognition](https://plato.stanford.edu/entries/plato-epistemology/) mapped onto levels of reality:
+The *Republic* (Books V–VII) presents a [hierarchy of cognition](https://en.wikipedia.org/wiki/Analogy_of_the_divided_line) mapped onto levels of reality:
 
 - **Imagination** (*eikasia*) — engagement with images, shadows, reflections. The lowest grade.
 - **Belief** (*pistis*) — engagement with physical objects. Ordinary experience. Still opinion, not knowledge.
@@ -64,7 +60,7 @@ Plato's treatment of art is the origin of aesthetics' [subordination](/positioni
 
 In *Republic* X, the arts are [mimesis](https://plato.stanford.edu/entries/plato-aesthetics/) — imitation. The painter who paints a bed imitates the carpenter's bed, which itself imitates the Form of the Bed. Art is thrice removed from truth. Worse, art appeals to the irrational parts of the soul — it stirs emotion, weakens reason, encourages identification with characters who express uncontrolled grief or anger. The poet and painter have power but no access to truth.
 
-The conclusion is the banishment of the poets from the ideal city. Not all poetry — hymns to the gods and praises of good men are permitted — but tragic and epic poetry, the heart of Greek cultural life, is expelled. Plato acknowledges the sacrifice: "We are very conscious of her charms; but we may not on that account betray the truth."
+The conclusion is the banishment of the poets from the ideal city. Not all poetry — hymns to the gods and praises of good men are permitted — but tragic and epic poetry, the heart of Greek cultural life, is expelled. Plato acknowledges the sacrifice: "We are very conscious of her charms; but we may not on that account betray the truth." The dialogues are literature and philosophy at once, which makes Plato's banishment of the poets one of the most striking self-contradictions in the history of thought.
 
 The *Ion* complicates the picture. The rhapsode Ion cannot explain why he is able to speak well about Homer but not about other poets. Socrates suggests that poetic inspiration is divine possession, not knowledge — the poet is a conduit, not an expert. This grants art a source (divine) but not a cognitive status (knowledge). The *Phaedrus* similarly treats poetic madness as one of the divine forms of inspiration alongside prophetic, ritual, and erotic madness — elevated but irrational.
 

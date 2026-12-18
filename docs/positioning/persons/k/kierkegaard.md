@@ -9,13 +9,9 @@ description: "Kierkegaard set the individual against the system: three stages of
 
 # Søren Kierkegaard (1813–1855)
 
-Kierkegaard is the philosopher of the individual against the system. His work is an extended argument that the questions that matter most — how to live, what to commit to, who to become — cannot be answered by any philosophical system, including [Hegel's](/positioning/persons/h/hegel/), because they require a decision that no amount of thought can substitute for. The three stages of existence — aesthetic, ethical, religious — are not a theory of human development but a map of fundamentally different ways of being in the world, each with its own coherence and its own failure, and the movement between them is not logical progression but a leap. Kierkegaard wrote under pseudonyms not as a literary device but as a philosophical method: each pseudonym inhabits a stage from within, and within the pseudonymous works no authorial voice stands above them to pronounce the verdict.
+[Søren Kierkegaard](https://plato.stanford.edu/entries/kierkegaard/), the philosopher of the individual against the system, was born in Copenhagen in 1813, the youngest of seven children. His father, Michael Pedersen Kierkegaard, was a wealthy retired merchant haunted by guilt — he believed he had cursed God as a boy on a Jutland heath, and that his family was under a divine sentence. Five of the seven children died before their father; Søren believed he too would die young. The atmosphere of guilt, melancholy, and intense religiosity shaped everything.
 
-## Life
-
-Born in Copenhagen in 1813, the youngest of seven children. His father, Michael Pedersen Kierkegaard, was a wealthy retired merchant haunted by guilt — he believed he had cursed God as a boy on a Jutland heath, and that his family was under a divine sentence. Five of the seven children died before their father; Søren believed he too would die young. The atmosphere of guilt, melancholy, and intense religiosity shaped everything.
-
-He studied theology and philosophy at the University of Copenhagen, where he encountered Hegelianism — then dominant in Danish intellectual life — and began the critique that would occupy him for the rest of his career. He became engaged to Regine Olsen in 1840 and broke the engagement in 1841 — an act he described as a sacrifice and that he returned to obsessively in his writings. The reasons remain debated: religious vocation, melancholy, the conviction that marriage would compromise the absoluteness of his commitment.
+He studied theology and philosophy at the University of Copenhagen, where he encountered Hegelianism — then dominant in Danish intellectual life — and began the critique that would occupy him for the rest of his career. His work is an extended argument that the questions that matter most — how to live, what to commit to, who to become — cannot be answered by any philosophical system, including [Hegel's](/positioning/persons/h/hegel/), because they require a decision that no amount of thought can substitute for. He became engaged to Regine Olsen in 1840 and broke the engagement in 1841 — an act he described as a sacrifice and that he returned to obsessively in his writings. The reasons remain debated: religious vocation, melancholy, the conviction that marriage would compromise the absoluteness of his commitment.
 
 He published prolifically in the 1840s — the pseudonymous works (*Either/Or*, *Fear and Trembling*, *The Concept of Anxiety*, *Concluding Unscientific Postscript*) alongside signed devotional and ethical works (*Edifying Discourses*, *Works of Love*). In 1854–55 he launched a public attack on the Danish state church, arguing that institutional Christianity had betrayed the Christianity of the New Testament. He collapsed on the street in October 1855 and died six weeks later, at forty-two.
 
@@ -25,7 +21,7 @@ The existentialist tradition ([Heidegger](/positioning/persons/h/heidegger/), [S
 
 ## The three stages of existence
 
-[Kierkegaard's](https://plato.stanford.edu/entries/kierkegaard/) pseudonymous works map three stages (or "spheres") of existence — not as a developmental sequence but as qualitatively different modes of being:
+Kierkegaard's pseudonymous works map three stages (or "spheres") of existence — not as a developmental sequence but as qualitatively different modes of being:
 
 **The aesthetic stage.** The aesthete lives in the moment — in sensation, imagination, pleasure, intellectual play, the cultivation of experience for its own sake. The aesthetic life can be refined (Don Juan, the seducer, the Romantic ironist) or crude, but its structure is the same: the avoidance of commitment, the flight from boredom through the rotation of pleasures. Its failure is despair — not dramatic despair but the quiet recognition that a life of sensation and play cannot sustain itself. The aesthete eventually faces the emptiness of uncommitted existence.
 

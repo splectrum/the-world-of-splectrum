@@ -9,23 +9,17 @@ description: "British evolutionary biologist known for the gene-centric view of 
 
 # Richard Dawkins (1941–)
 
-Dawkins is an evolutionary biologist and science communicator whose central contribution is the gene-centric view of [evolution](/positioning/subjects/e/evolution/): that natural selection is best understood as operating at the level of the gene rather than the organism, the group, or the species. *The Selfish Gene* (1976) gave this position its popular articulation and its lasting influence — reframing organisms as "survival machines" built by genes for gene replication. The book also introduced the concept of the meme, a unit of cultural transmission analogous to the gene. His later work on the extended phenotype broadened the gene's-eye view further. From the 2000s onward, Dawkins became at least as well known for his public atheism as for his evolutionary biology.
-
----
-
-## Life
-
-Born 26 March 1941 in Nairobi, Kenya (British colonial family). Childhood in Kenya and England. BA in zoology from Balliol College, Oxford (1962); DPhil in animal behaviour under Nikolaas Tinbergen at Oxford (1966). Research assistant to Tinbergen, then lecturer in zoology at the University of California, Berkeley (1967–69), before returning to Oxford as university lecturer in zoology and fellow of New College. Appointed the inaugural Charles Simonyi Professor of the Public Understanding of Science at Oxford (1995–2008), a chair endowed specifically for public communication of science. Elected Fellow of the Royal Society (2001). Retired from the Simonyi chair in 2008; continues to write and speak publicly.
+Richard Dawkins, the evolutionary biologist and science communicator of the gene-centric view of [evolution](/positioning/subjects/e/evolution/) and *The Selfish Gene* (1976), was born on 26 March 1941 in Nairobi, Kenya (British colonial family). He spent his childhood in Kenya and England. He took a BA in zoology from Balliol College, Oxford (1962) and a DPhil in animal behaviour under Nikolaas Tinbergen at Oxford (1966). He was research assistant to Tinbergen, then lecturer in zoology at the University of California, Berkeley (1967–69), before returning to Oxford as university lecturer in zoology and fellow of New College. He was appointed the inaugural Charles Simonyi Professor of the Public Understanding of Science at Oxford (1995–2008), a chair endowed specifically for public communication of science. He was elected Fellow of the Royal Society (2001). He retired from the Simonyi chair in 2008 and continues to write and speak publicly.
 
 ---
 
 ## The gene-centric view
 
-The argument, developed in *The Selfish Gene* (1976) and extended in *The Extended Phenotype* (1982), builds on [George C. Williams'](/positioning/persons/w/williams/) *Adaptation and Natural Selection* (1966) and [W. D. Hamilton's](/positioning/persons/h/hamilton/) inclusive fitness theory (1964). The core claim: the gene is the fundamental unit of selection. Organisms are vehicles — temporary assemblages constructed by genes for their own propagation. An organism's behaviour, anatomy, and physiology are best understood as strategies by which genes ensure their replication into the next generation.
+The argument, developed in *The Selfish Gene* (1976) and extended in *The Extended Phenotype* (1982), builds on [George C. Williams'](/positioning/persons/w/williams/) *Adaptation and Natural Selection* (1966) and [W. D. Hamilton's](/positioning/persons/h/hamilton/) inclusive fitness theory (1964). The core claim: the gene is the fundamental unit of selection — natural selection is best understood as operating at the level of the gene rather than the organism, the group, or the species. Organisms are vehicles — temporary assemblages constructed by genes for their own propagation. An organism's behaviour, anatomy, and physiology are best understood as strategies by which genes ensure their replication into the next generation.
 
 The framing is deliberately provocative. Genes are not literally selfish — they have no intentions. The "selfish gene" is a way of seeing: it reframes familiar phenomena (parental care, altruism, cooperation) as gene-level strategies rather than organism-level virtues. Hamilton's rule — that altruism evolves when the cost to the actor is less than the benefit to the recipient weighted by their relatedness — becomes the central explanatory principle. [Trivers'](/positioning/persons/t/trivers/) reciprocal altruism extends the logic to non-kin.
 
-The gene-centric view was not original to Dawkins — Williams, Hamilton, and [Maynard Smith](/positioning/persons/m/maynard-smith/) had developed the theoretical foundations. Dawkins' contribution was the synthesis and the rhetorical power of the articulation.
+The gene-centric view was not original to Dawkins — Williams, Hamilton, and [Maynard Smith](/positioning/persons/m/maynard-smith/) had developed the theoretical foundations. Dawkins' contribution was the synthesis and the rhetorical power of the articulation. *The Selfish Gene* (1976) gave this position its popular articulation and its lasting influence — reframing organisms as "survival machines" built by genes for gene replication.
 
 ---
 
@@ -55,7 +49,7 @@ Dawkins gestured toward the idea that the Darwinian algorithm — variation, sel
 
 From *The God Delusion* (2006) onward, Dawkins became one of the most prominent public advocates for atheism, alongside Dennett, Sam Harris, and Christopher Hitchens (the "Four Horsemen" of New Atheism). The arguments are broadly Enlightenment materialist: religious belief is a natural phenomenon explainable by evolutionary psychology and cultural transmission; it is not supported by evidence; and it is not entitled to the respect or deference it typically receives.
 
-The public atheism brought a far larger audience than evolutionary biology alone. It also attracted criticism from multiple directions — from theologians, from philosophers of religion, from scientists who considered the arguments philosophically unsophisticated, and from secular commentators who objected to the tone. Whatever the philosophical assessment, the public impact was substantial: *The God Delusion* sold millions of copies and became a cultural reference point.
+The public atheism brought a far larger audience than evolutionary biology alone. From the 2000s onward, Dawkins became at least as well known for his public atheism as for his evolutionary biology. It also attracted criticism from multiple directions — from theologians, from philosophers of religion, from scientists who considered the arguments philosophically unsophisticated, and from secular commentators who objected to the tone. Whatever the philosophical assessment, the public impact was substantial: *The God Delusion* sold millions of copies and became a cultural reference point.
 
 ---
 

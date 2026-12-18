@@ -9,17 +9,11 @@ description: "Canadian-American ecologist: island biogeography with Wilson, the 
 
 # Robert MacArthur (1930–1972)
 
-MacArthur was an ecologist who, in a career cut short at forty-two, brought mathematical rigour to community ecology and co-authored one of its most influential theories. *The Theory of Island Biogeography* (1967, with [E. O. Wilson](/positioning/persons/w/wilson/)) proposed that the number of species on an island is a dynamic equilibrium between immigration and extinction — a framework that gave ecology predictive power and later became foundational to conservation biology. His earlier work on warbler niches demonstrated how competing species partition resources; his later work on species packing, r/K selection, and geographical ecology extended the mathematical programme across the discipline. He was, by wide acknowledgement, the most influential ecologist of his generation.
+Robert MacArthur, the ecologist of *The Theory of Island Biogeography* (1967, with E. O. Wilson), was born on 7 April 1930 in Toronto, Canada. His father, John Wood MacArthur, was a geneticist at the University of Toronto. He grew up in Marlboro, Vermont, after the family moved to the United States. He received a BA in mathematics from Marlboro College (1951) — a grounding in mathematics that shaped everything that followed. He received his PhD from Yale (1957), under [G. Evelyn Hutchinson](/positioning/persons/h/hutchinson/), the ecologist whose "Homage to Santa Rosalia" (1959) posed the question MacArthur spent his career answering: why are there so many kinds of animals?
 
----
+He was on the faculty at the University of Pennsylvania (1958–65), then Princeton (1965–72), where he was Henry Fairfield Osborn Professor of Biology. The Princeton ecology group under MacArthur became the field's leading centre. He was diagnosed with renal cancer in 1971. He continued working through the illness; *Geographical Ecology* was completed during his final months. He died on 1 November 1972 in Princeton, New Jersey, aged forty-two.
 
-## Life
-
-Born 7 April 1930 in Toronto, Canada. His father, John Wood MacArthur, was a geneticist at the University of Toronto. Grew up in Marlboro, Vermont, after the family moved to the United States. BA in mathematics from Marlboro College (1951) — a grounding in mathematics that shaped everything that followed. PhD from Yale (1957), under [G. Evelyn Hutchinson](/positioning/persons/h/hutchinson/), the ecologist whose "Homage to Santa Rosalia" (1959) posed the question MacArthur spent his career answering: why are there so many kinds of animals?
-
-Faculty at the University of Pennsylvania (1958–65), then Princeton (1965–72), where he was Henry Fairfield Osborn Professor of Biology. The Princeton ecology group under MacArthur became the field's leading centre. Diagnosed with renal cancer in 1971. Continued working through the illness; *Geographical Ecology* was completed during his final months. Died 1 November 1972 in Princeton, New Jersey, aged forty-two.
-
-Elected to the National Academy of Sciences (1969). The MacArthur Award of the Ecological Society of America is named in his honour.
+He was elected to the National Academy of Sciences (1969). The MacArthur Award of the Ecological Society of America is named in his honour.
 
 ---
 
@@ -35,7 +29,7 @@ The study demonstrated that competitive coexistence is possible when species dif
 
 *The Theory of Island Biogeography* (Princeton, 1967, with E. O. Wilson). The theory proposes that the number of species on an island is determined by a dynamic equilibrium between two rates: immigration of new species from a mainland source pool and extinction of resident species on the island. Immigration rates decrease as the island fills (fewer arriving species are genuinely new); extinction rates increase with species number (more competition, smaller per-species populations). The equilibrium number of species is predictable from two variables: island area (larger islands support more species with lower extinction rates) and distance from the mainland (nearer islands receive more immigrants).
 
-The theory unified observations that had been accumulating since [Darwin](/positioning/persons/d/darwin/) and [Wallace](/positioning/persons/w/wallace/) — species-area relationships, distance effects, turnover on islands — into a single mathematical framework with testable predictions. Wilson and Daniel Simberloff tested it experimentally by defaunating small mangrove islands in the Florida Keys and monitoring recolonisation — one of ecology's landmark experiments. The predicted equilibrium was reached within months.
+The theory unified observations that had been accumulating since [Darwin](/positioning/persons/d/darwin/) and [Wallace](/positioning/persons/w/wallace/) — species-area relationships, distance effects, turnover on islands — into a single mathematical framework with testable predictions. [E. O. Wilson](/positioning/persons/w/wilson/) and Daniel Simberloff tested it experimentally by defaunating small mangrove islands in the Florida Keys and monitoring recolonisation — one of ecology's landmark experiments. The predicted equilibrium was reached within months.
 
 The framework was later extended from oceanic islands to habitat fragments on continents — mountaintops, forest patches, lakes — making it foundational to conservation biology. The species-area relationship provides the quantitative basis for predicting how much habitat loss a region can sustain before species begin to disappear.
 
@@ -63,7 +57,7 @@ The r/K framework was widely used from the 1970s through the 1990s. It has since
 
 ## Reception and criticism
 
-MacArthur's mathematical ecology was the dominant framework in community ecology through the 1970s. In the 1980s, a sustained critique emerged from within the discipline. Daniel Simberloff — who had carried out the Florida Keys defaunation experiment with [Wilson](/positioning/persons/w/wilson/) — and Donald Strong argued that the competition-as-driver assumption underlying niche theory was over-interpreted: many community patterns attributed to competitive niche partitioning could be generated by null models without invoking competition at all. The critique challenged the field to test its equilibrium assumptions rather than assume them.
+MacArthur's mathematical ecology was the dominant framework in community ecology through the 1970s. In the 1980s, a sustained critique emerged from within the discipline. Daniel Simberloff — who had carried out the Florida Keys defaunation experiment with Wilson — and Donald Strong argued that the competition-as-driver assumption underlying niche theory was over-interpreted: many community patterns attributed to competitive niche partitioning could be generated by null models without invoking competition at all. The critique challenged the field to test its equilibrium assumptions rather than assume them.
 
 Stephen Hubbell's *The Unified Neutral Theory of Biodiversity and Biogeography* (2001) mounted a more radical challenge. Hubbell proposed that community assembly is largely stochastic and species-blind — that ecologically equivalent species drift in abundance much as neutral alleles drift in [Kimura's](/positioning/persons/k/kimura/) molecular model. If Hubbell's neutral theory is even partly correct, the niche-partitioning framework is not the primary explanation for community structure. The debate between niche-based and neutral models of community ecology has continued since, with most contemporary ecologists treating both processes as operative in different systems and at different scales — a resolution structurally similar to the neutralist-selectionist outcome in molecular evolution.
 

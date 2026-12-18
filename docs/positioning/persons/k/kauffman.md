@@ -9,15 +9,9 @@ lastmod: 2026-05-28
 
 # Stuart Kauffman (1939–)
 
-Kauffman is a theoretical biologist and complex-systems researcher whose central claim is that self-organisation does much of the work conventionally attributed to natural selection — that there is "order for free" in complex systems, arising from the dynamics of interaction rather than from selection alone. His career spans Boolean network models of gene regulation, autocatalytic sets as a theory of life's origin, NK fitness landscapes, and — in his later philosophical work — the adjacent possible and the argument that the unfolding of the biosphere is not reducible to physics. As he put it: *"There is 'order for free' out there, a spontaneous crystallisation of order out of complex systems, with no need for natural selection or any other external force."* Originally a medical doctor; a foundational figure in the [Santa Fe Institute](https://en.wikipedia.org/wiki/Santa_Fe_Institute) generation of complexity science.
+Stuart Kauffman, the theoretical biologist and complex-systems researcher of *The Origins of Order* (1993), was born on 28 September 1939. He took a BA from Dartmouth (1960), was a Marshall Scholar at Oxford (BA Hons, 1963), and took an MD from the University of California, San Francisco (1968). After a residency in emergency medicine he moved into developmental genetics, working on fruit fly systems.
 
----
-
-## Life
-
-Born 28 September 1939. BA from Dartmouth (1960); Marshall Scholar at Oxford (BA Hons, 1963); MD from the University of California, San Francisco (1968). After a residency in emergency medicine he moved into developmental genetics, working on fruit fly systems.
-
-Faculty at the University of Chicago, then the University of Pennsylvania, where he rose to Professor of Biochemistry and Biophysics (now emeritus). Faculty in residence at the Santa Fe Institute from 1986 to 1997; external professor thereafter. MacArthur Fellow (1987–92). Founded BiosGroup, a complexity-science consultancy (acquired by NuTech Solutions, 2003), and the Institute for Biocomplexity and Informatics at the University of Calgary, where he held a joint appointment in biological sciences and physics and astronomy. Currently affiliate faculty at the [Institute for Systems Biology](https://en.wikipedia.org/wiki/Institute_for_Systems_Biology).
+He was on the faculty at the University of Chicago, then the University of Pennsylvania, where he rose to Professor of Biochemistry and Biophysics (now emeritus). He was faculty in residence at the [Santa Fe Institute](https://en.wikipedia.org/wiki/Santa_Fe_Institute) from 1986 to 1997, and an external professor thereafter. He was a MacArthur Fellow (1987–92). He founded BiosGroup, a complexity-science consultancy (acquired by NuTech Solutions, 2003), and the Institute for Biocomplexity and Informatics at the University of Calgary, where he held a joint appointment in biological sciences and physics and astronomy. He is currently affiliate faculty at the [Institute for Systems Biology](https://en.wikipedia.org/wiki/Institute_for_Systems_Biology).
 
 ## Boolean networks and the criticality hypothesis
 
@@ -57,7 +51,7 @@ From *Investigations* (2000) onward, Kauffman's work takes a philosophical turn.
 
 ## "Order for free" and its reception
 
-Kauffman's central framing — that self-organisation does much of the work conventionally attributed to natural selection — has not been absorbed by mainstream evolutionary biology in the wholesale way the framing suggests. The claim is not that natural selection is unimportant but that order arises spontaneously from the dynamics of complex networks, and that selection works on material that is already substantially organised. The mainstream response has ranged from cautious interest to sharp criticism; the position remains open rather than settled.
+Kauffman's central framing — that self-organisation does much of the work conventionally attributed to natural selection — has not been absorbed by mainstream evolutionary biology in the wholesale way the framing suggests. The claim is not that natural selection is unimportant but that order arises spontaneously from the dynamics of complex networks, and that selection works on material that is already substantially organised. As he put it: *"There is 'order for free' out there, a spontaneous crystallisation of order out of complex systems, with no need for natural selection or any other external force."* The mainstream response has ranged from cautious interest to sharp criticism; the position remains open rather than settled.
 
 ---
 

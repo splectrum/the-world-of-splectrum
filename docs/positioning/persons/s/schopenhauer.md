@@ -9,11 +9,7 @@ description: "Arthur Schopenhauer, German philosopher, saw the world as will and
 
 # Arthur Schopenhauer (1788–1860)
 
-Schopenhauer built a single-work philosophical system around one claim: reality is, at bottom, blind, purposeless striving — the *will* — and suffering is its inevitable product. The system is [Kant's](/positioning/persons/k/kant/) architecture rebuilt around suffering. Against the will's tyranny, Schopenhauer identifies a sequence of releases: aesthetic contemplation offers the first and most accessible — a temporary abolition of will in which the subject perceives the essential forms of reality; compassion extends the insight into ethics; and the denial of the will — asceticism, resignation — carries it to its conclusion. Music stands highest among the arts because it bypasses representation altogether and expresses the will as thing-in-itself directly. The pessimism is structural, not temperamental, and the responses to it — aesthetic, ethical, ascetic — form a progression, not alternatives.
-
-## Life
-
-Born in Danzig (now Gdańsk) in 1788 to a wealthy merchant family. His father's early death and his difficult relationship with his mother, the novelist Johanna Schopenhauer, marked his temperament. He studied at Göttingen and Berlin, where he attended [Fichte's](/positioning/persons/f/fichte/) lectures and was repelled by them. His dissertation *On the Fourfold Root of the Principle of Sufficient Reason* (1813) established his philosophical method. His major work, *The World as Will and Representation*, appeared in 1818 to near-total silence. He spent decades in obscurity while [Hegel](/positioning/persons/h/hegel/) dominated German philosophy — a rivalry Schopenhauer pursued with famous bitterness, scheduling his Berlin lectures at the same hour as Hegel's and drawing almost no students. Recognition came only in the 1850s, with the essays of *Parerga and Paralipomena* (1851). He was the first major Western philosopher to engage seriously with Indian thought (the Upanishads, Buddhism), and his influence on [Nietzsche](/positioning/persons/n/nietzsche/), Wagner, Wittgenstein, Freud, and [Bergson](/positioning/persons/b/bergson/) was profound. He died in Frankfurt in 1860.
+Arthur Schopenhauer, the philosopher of *The World as Will and Representation*, was born in Danzig (now Gdańsk) in 1788 to a wealthy merchant family. His father's early death and his difficult relationship with his mother, the novelist Johanna Schopenhauer, marked his temperament. He studied at Göttingen and Berlin, where he attended [Fichte's](/positioning/persons/f/fichte/) lectures and was repelled by them. His dissertation *On the Fourfold Root of the Principle of Sufficient Reason* (1813) established his philosophical method. His major work, *The World as Will and Representation*, appeared in 1818 to near-total silence. He spent decades in obscurity while [Hegel](/positioning/persons/h/hegel/) dominated German philosophy — a rivalry Schopenhauer pursued with famous bitterness, scheduling his Berlin lectures at the same hour as Hegel's and drawing almost no students. Recognition came only in the 1850s, with the essays of *Parerga and Paralipomena* (1851). He was the first major Western philosopher to engage seriously with Indian thought (the Upanishads, Buddhism), and his influence on [Nietzsche](/positioning/persons/n/nietzsche/), Wagner, Wittgenstein, Freud, and [Bergson](/positioning/persons/b/bergson/) was profound. He died in Frankfurt in 1860.
 
 ---
 
@@ -39,7 +35,7 @@ The arts are ranked by their proximity to the Ideas. Architecture presents the I
 
 ## Music
 
-Music stands outside the hierarchy of the other arts. It does not represent Ideas — it expresses the will itself, directly. "Music is as immediate an objectification and copy of the whole will as the world itself is." Where painting represents an Idea which is itself an objectification of the will, music bypasses the Ideas and copies the will at the same level as the world of phenomena. This makes music the most metaphysically significant of all the arts — a claim Schopenhauer advances with full seriousness and that profoundly influenced Wagner and [Nietzsche](/positioning/persons/n/nietzsche/).
+Music stands outside the hierarchy of the other arts. It does not represent Ideas — it expresses the will itself, directly. "Music is as immediate an objectification and copy of the whole will as the world itself is." Where painting represents an Idea which is itself an objectification of the will, music bypasses the Ideas and copies the will at the same level as the world of phenomena. This makes music the most metaphysically significant of all the arts — a claim Schopenhauer advances with full seriousness and that profoundly influenced Wagner and Nietzsche.
 
 The melody carries the analogy: its departure from and return to the keynote mirrors the will's striving and temporary satisfaction. Bass voices correspond to the lowest grades of objectification (inorganic nature); the highest voice, the melody, corresponds to human consciousness and the connected, purposive life of the individual.
 
@@ -67,7 +63,7 @@ The denial is not suicide — which Schopenhauer explicitly rejects as an affirm
 
 ## Where Schopenhauer stops
 
-[Nietzsche](/positioning/persons/n/nietzsche/) drew the decisive line: Schopenhauer's pessimism still operates within a moral framework that judges life and finds it wanting. Nietzsche's will to power is not Schopenhauer's will — it is creative, affirmative, and does not seek release from itself.
+Nietzsche drew the decisive line: Schopenhauer's pessimism still operates within a moral framework that judges life and finds it wanting. Nietzsche's will to power is not Schopenhauer's will — it is creative, affirmative, and does not seek release from itself.
 
 ---
 

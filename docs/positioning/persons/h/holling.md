@@ -9,13 +9,7 @@ lastmod: 2026-05-25
 
 # C.S. Holling (1930–2019)
 
-Holling changed what "resilience" means in ecology — and in doing so gave [complex adaptive systems](/positioning/subjects/c/complex-adaptive-systems/) research one of its most productive frameworks. His central move: stability and resilience are different things. A stable system returns to its equilibrium after perturbation. A resilient system absorbs perturbation while maintaining its function — and it may never return to the same state. Ecosystems, Holling argued, are resilient rather than stable, and their resilience depends on the very variability that equilibrium-based management tries to eliminate.
-
----
-
-## Life
-
-Born Crawford Stanley Holling, 6 December 1930, in Theresa, New York, to Canadian parents; grew up in Ontario. BA and MSc in zoology from the University of Toronto (1952); PhD from the University of British Columbia (1957). Research scientist with the Canadian Department of Forestry (1952–67); professor at the University of British Columbia from 1967, where he directed the Institute of Resource Ecology; director of the International Institute for Applied Systems Analysis in Austria (1981–84); Arthur R. Marshall Jr. Chair in Ecological Sciences at the University of Florida until his retirement in 1999. Founded the Resilience Alliance in 1999 — a network of research institutions studying social-ecological resilience. Fellow of the Royal Society of Canada. Volvo Environment Prize (2008). Died 16 August 2019 in Nanaimo, British Columbia.
+C.S. Holling, the ecologist of resilience and the adaptive cycle, was born Crawford Stanley Holling on 6 December 1930 in Theresa, New York, to Canadian parents, and grew up in Ontario. He took a BA and MSc in zoology from the University of Toronto (1952) and a PhD from the University of British Columbia (1957). He was research scientist with the Canadian Department of Forestry (1952–67); professor at the University of British Columbia from 1967, where he directed the Institute of Resource Ecology; director of the International Institute for Applied Systems Analysis in Austria (1981–84); and Arthur R. Marshall Jr. Chair in Ecological Sciences at the University of Florida until his retirement in 1999. He founded the Resilience Alliance in 1999 — a network of research institutions studying social-ecological resilience. He was a Fellow of the Royal Society of Canada and received the Volvo Environment Prize (2008). He died on 16 August 2019 in Nanaimo, British Columbia.
 
 ## Resilience and stability
 
@@ -25,7 +19,7 @@ Born Crawford Stanley Holling, 6 December 1930, in Theresa, New York, to Canadia
 
 **Ecological resilience:** the magnitude of perturbation a system can absorb before it shifts to a qualitatively different regime — a different basin of attraction. A ball on a landscape with multiple bowls — resilience is about which bowl you're in and how much it takes to knock you into a different one. Once you've crossed the threshold, "bouncing back" means returning to a different regime, not the original one.
 
-The distinction matters for management. Engineering resilience says: reduce variability, maintain the current state, optimise for stability. Ecological resilience says: variability is what maintains the system's capacity to absorb shocks; suppress it and you make the system brittle. The managed forest that never burns accumulates fuel until the fire that does come is catastrophic. The regulated river that never floods loses the floodplain dynamics that sustain its ecology.
+The distinction matters for management. Engineering resilience says: reduce variability, maintain the current state, optimise for stability. Ecological resilience says: variability is what maintains the system's capacity to absorb shocks; suppress it and you make the system brittle. The managed forest that never burns accumulates fuel until the fire that does come is catastrophic. The regulated river that never floods loses the floodplain dynamics that sustain its ecology. Holling changed what "resilience" means in ecology — and in doing so gave [complex adaptive systems](/positioning/subjects/c/complex-adaptive-systems/) research one of its most productive frameworks.
 
 ## The adaptive cycle
 

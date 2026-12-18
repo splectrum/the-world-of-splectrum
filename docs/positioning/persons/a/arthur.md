@@ -9,13 +9,7 @@ lastmod: 2026-09-29
 
 # W. Brian Arthur (1945–)
 
-Arthur brought complex adaptive systems into economics. His central contribution: increasing returns — the observation that small initial advantages can lock in through positive feedback, producing path-dependent outcomes that are historically contingent rather than optimal. The claim challenged the neoclassical assumption that markets tend toward unique, predictable equilibria, and it did so not as a heterodox protest but from within the formal tradition, with models that showed how standard economic mechanisms produce non-standard results.
-
----
-
-## Life
-
-Born 31 July 1945 in Belfast, Northern Ireland. BSc in electrical engineering from Queen's University Belfast; MA in operations research from Lancaster University; PhD in operations research from the University of California, Berkeley (1973). Faculty at Stanford University's Department of Population Studies, then Morrison Professor of Economics and Population Studies at Stanford. External professor at the [Santa Fe Institute](https://www.santafe.edu) from its early years; one of the key figures in SFI's economics programme. Guggenheim Fellow (1987); Lagrange Prize in Complexity Science (2009); Schumpeter Prize in Economics (1990).
+W. Brian Arthur, the Irish-American economist of increasing returns and complexity economics, was born on 31 July 1945 in Belfast, Northern Ireland. He took a BSc in electrical engineering from Queen's University Belfast, an MA in operations research from Lancaster University, and a PhD in operations research from the University of California, Berkeley (1973). He was on the faculty at Stanford University's Department of Population Studies, then Morrison Professor of Economics and Population Studies at Stanford. He was an external professor at the [Santa Fe Institute](https://www.santafe.edu) from its early years, and one of the key figures in SFI's economics programme. He was a Guggenheim Fellow (1987), and received the Lagrange Prize in Complexity Science (2009) and the Schumpeter Prize in Economics (1990).
 
 ## Increasing returns
 
@@ -23,11 +17,11 @@ Conventional economics centres diminishing returns: the more you produce, the hi
 
 The canonical example: VHS versus Betamax. Both were viable; neither was decisively superior. Early adoption advantages, network effects in the rental market, and positive feedback locked in VHS. The equilibrium that resulted was path-dependent — a different sequence of early events would have locked in a different standard.
 
-Arthur's formal models (from the mid-1980s) demonstrated that increasing-returns dynamics can produce multiple equilibria, that the equilibrium selected depends on historical accidents, and that the selected outcome may be inferior to alternatives that were not locked in. The work was initially resisted within mainstream economics — the uniqueness and optimality of equilibrium were foundational assumptions — but has since become part of the standard toolkit in technology economics and industrial organisation.
+Arthur's formal models (from the mid-1980s) demonstrated that increasing-returns dynamics can produce multiple equilibria, that the equilibrium selected depends on historical accidents, and that the selected outcome may be inferior to alternatives that were not locked in. The claim challenged the neoclassical assumption that markets tend toward unique, predictable equilibria, and it did so not as a heterodox protest but from within the formal tradition, with models that showed how standard economic mechanisms produce non-standard results. The work was initially resisted within mainstream economics — the uniqueness and optimality of equilibrium were foundational assumptions — but has since become part of the standard toolkit in technology economics and industrial organisation.
 
 ## The Santa Fe economics programme
 
-Arthur was central to SFI's economics workshops from the late 1980s. The programme brought economists into conversation with physicists and biologists, framing the economy not as an equilibrium mechanism but as an evolving complex system. The [Santa Fe Artificial Stock Market](https://en.wikipedia.org/wiki/Santa_Fe_Artificial_Stock_Market) (Arthur, [Holland](/positioning/persons/h/holland/), LeBaron, Palmer, and Taylor) modeled traders as adaptive agents with evolving strategies — demonstrating that agent-based models reproduce market phenomena (bubbles, crashes, clustered volatility) that equilibrium models cannot generate.
+Arthur brought complex adaptive systems into economics. He was central to SFI's economics workshops from the late 1980s. The programme brought economists into conversation with physicists and biologists, framing the economy not as an equilibrium mechanism but as an evolving complex system. The [Santa Fe Artificial Stock Market](https://en.wikipedia.org/wiki/Santa_Fe_Artificial_Stock_Market) (Arthur, [Holland](/positioning/persons/h/holland/), LeBaron, Palmer, and Taylor) modeled traders as adaptive agents with evolving strategies — demonstrating that agent-based models reproduce market phenomena (bubbles, crashes, clustered volatility) that equilibrium models cannot generate.
 
 The broader claim: the economy is not in equilibrium and does not tend toward it. It is perpetually in motion, with agents adapting to a world that their adaptations are reshaping — not a machine tending toward equilibrium but an ecology that is always creating itself.
 

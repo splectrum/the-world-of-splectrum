@@ -9,11 +9,7 @@ description: "Jacques Derrida, French philosopher of deconstruction, questioned 
 
 # Jacques Derrida (1930–2004)
 
-Derrida's work is a sustained demonstration that the oppositions Western philosophy relies on — speech/writing, presence/absence, nature/culture, inside/outside, original/copy — do not hold. Each term in the pair secretly depends on the term it claims to subordinate. This is not a destruction of philosophy but a practice of reading — deconstruction — that traces how texts undermine their own claims to mastery. The key concept is *différance* (with an *a*): meaning is never fully present but always deferred, always differing from itself, always arriving through a play of traces that precede any origin. The consequence is not that nothing means anything but that meaning is never the self-present thing philosophy has wanted it to be.
-
-## Life
-
-Born in El Biar, near Algiers, in 1930, into a Sephardic Jewish family. He was expelled from school at twelve under Vichy racial laws — an experience of exclusion he later connected to his philosophical attention to margins, supplements, and what is pushed outside. He moved to Paris in 1949, studied at the École Normale Supérieure, and failed the *agrégation* on his first attempt (a detail biographers enjoy). He taught at the ENS, the Sorbonne, and the École des Hautes Études en Sciences Sociales, and held a regular visiting position at Yale and later the University of California, Irvine.
+[Jacques Derrida](https://plato.stanford.edu/entries/derrida/), the philosopher of *différance* and of *Of Grammatology* (1967), was born in El Biar, near Algiers, in 1930, into a Sephardic Jewish family. He was expelled from school at twelve under Vichy racial laws — an experience of exclusion he later connected to his philosophical attention to margins, supplements, and what is pushed outside. He moved to Paris in 1949, studied at the École Normale Supérieure, and failed the *agrégation* on his first attempt (a detail biographers enjoy). He taught at the ENS, the Sorbonne, and the École des Hautes Études en Sciences Sociales, and held a regular visiting position at Yale and later the University of California, Irvine.
 
 His 1966 lecture "Structure, Sign, and Play in the Discourse of the Human Sciences" at Johns Hopkins introduced deconstruction to the American academy. The reception was polarising: embraced by literary theorists and Continental philosophers, attacked by many analytic philosophers. In 1992 a Cambridge proposal to give him an honorary degree drew a letter to *The Times* from Barry Smith and eighteen other academics, among them [Quine](/positioning/persons/q/quine/), saying his work "does not meet accepted standards of clarity and rigour"; after a ballot of the university, the degree was granted. The [deconstruction](/positioning/subjects/d/deconstruction/) subject tells the affair in full. He was extraordinarily prolific — over eighty books — and his later work extended deconstruction into ethics, politics, law, religion, and friendship. He died in Paris in 2004.
 
@@ -21,9 +17,9 @@ His 1966 lecture "Structure, Sign, and Play in the Discourse of the Human Scienc
 
 ## Différance
 
-[*Différance*](https://plato.stanford.edu/entries/derrida/) (1968) is Derrida's central neologism — a word that can only be seen, not heard (in French, *différance* and *différence* sound identical). It combines two senses of the French *différer*: to differ (spatial distinction) and to defer (temporal postponement). Meaning is produced through differences between signs (as [Saussure](/positioning/persons/s/saussure/) established — a sign is what the other signs are not), but it is also always deferred — never fully present in any single moment, always referring onward to other signs. The *a* in *différance* marks the displacement: meaning is neither simply present nor simply absent but always in motion, constituted by a play of differences and deferrals that has no origin and no final resting point.
+*Différance* (1968) is Derrida's central neologism — a word that can only be seen, not heard (in French, *différance* and *différence* sound identical). It combines two senses of the French *différer*: to differ (spatial distinction) and to defer (temporal postponement). Meaning is produced through differences between signs (as [Saussure](/positioning/persons/s/saussure/) established — a sign is what the other signs are not), but it is also always deferred — never fully present in any single moment, always referring onward to other signs. The *a* in *différance* marks the displacement: meaning is neither simply present nor simply absent but always in motion, constituted by a play of differences and deferrals that has no origin and no final resting point.
 
-Différance is not a concept, not a word, not a thing — it resists being captured by the categories it disrupts. It names the condition that makes meaning possible while preventing meaning from ever achieving the self-presence philosophy has sought.
+Différance is not a concept, not a word, not a thing — it resists being captured by the categories it disrupts. It names the condition that makes meaning possible while preventing meaning from ever achieving the self-presence philosophy has sought. The consequence is not that nothing means anything.
 
 ---
 
@@ -38,6 +34,8 @@ Derrida does not announce the end of this [metaphysics](/positioning/subjects/m/
 ---
 
 ## Deconstruction as reading
+
+Derrida's work is a sustained demonstration that the oppositions Western philosophy relies on — speech/writing, presence/absence, nature/culture, inside/outside, original/copy — do not hold. Each term in the pair secretly depends on the term it claims to subordinate. This is not a destruction of philosophy but a practice of reading — deconstruction — that traces how texts undermine their own claims to mastery.
 
 Deconstruction is not a method or a theory but a practice of close reading that finds, within a text, the moments where the text's own logic undermines its stated claims. Every text that establishes a hierarchy (speech over writing, nature over culture, inside over outside) relies on the subordinated term in ways it cannot acknowledge without collapsing. Deconstruction traces these dependencies — not to reverse the hierarchy (that would leave the structure intact) but to show that the opposition was never stable.
 

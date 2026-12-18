@@ -9,25 +9,19 @@ description: "British-Indian geneticist and polymath: co-founder of population g
 
 # J. B. S. Haldane (1892–1964)
 
-Haldane was a geneticist, evolutionary biologist, biochemist, and public intellectual — the third co-founder, with [Fisher](/positioning/persons/f/fisher/) and [Wright](/positioning/persons/w/wright/), of mathematical population genetics. Where Fisher was a systematiser and Wright a theorist of population structure, Haldane was a problem-solver and a polymath: his contributions range across the mathematics of selection, enzyme kinetics, the origin of life, respiratory physiology, and the popularisation of science. He was also a committed Marxist for much of his career, a public controversialist, and one of the most vivid personalities in twentieth-century science. [Maynard Smith](/positioning/persons/m/maynard-smith/), his most prominent student, credited Haldane's seminar as the formation that made his own career possible.
+J. B. S. Haldane, the geneticist and polymath who co-founded mathematical population genetics, was born on 5 November 1892 in Oxford, England. He was the son of John Scott Haldane, a distinguished physiologist who used himself as an experimental subject in respiratory and gas-poisoning research — a practice J. B. S. continued. He was educated at Eton and New College, Oxford (first in mathematical moderations, first in greats). He began assisting his father's physiological experiments as a child.
 
----
+He served in the First World War as an officer in the Black Watch, seeing action in France and Mesopotamia, and was wounded twice. He later described his wartime experience as having given him an interest in the relationship between stress and physiology — and a lasting willingness to use himself as an experimental subject.
 
-## Life
+He was reader in biochemistry at Cambridge (1922–32), where he worked on enzyme kinetics and the mathematics of natural selection simultaneously, and professor of genetics at University College London (1933–57). [Maynard Smith](/positioning/persons/m/maynard-smith/), his most prominent student, credited Haldane's seminar as the formation that made his own career possible. Haldane joined the Communist Party of Great Britain in the late 1930s, became the Daily Worker's science correspondent, and left the party after the Lysenko affair (around 1950), when Soviet ideology overrode genetics. He emigrated to India in 1957, taking Indian citizenship. He worked at the Indian Statistical Institute in Calcutta under Prasanta Chandra Mahalanobis, then at a biometry unit in Bhubaneswar. He died on 1 December 1964 in Bhubaneswar.
 
-Born 5 November 1892 in Oxford, England. Son of John Scott Haldane, a distinguished physiologist who used himself as an experimental subject in respiratory and gas-poisoning research — a practice J. B. S. continued. Educated at Eton and New College, Oxford (first in mathematical moderations, first in greats). Began assisting his father's physiological experiments as a child.
-
-Served in the First World War as an officer in the Black Watch, seeing action in France and Mesopotamia. Wounded twice. He later described his wartime experience as having given him an interest in the relationship between stress and physiology — and a lasting willingness to use himself as an experimental subject.
-
-Reader in biochemistry at Cambridge (1922–32), where he worked on enzyme kinetics and the mathematics of natural selection simultaneously. Professor of genetics at University College London (1933–57). Joined the Communist Party of Great Britain in the late 1930s; became the Daily Worker's science correspondent; left the party after the Lysenko affair (around 1950), when Soviet ideology overrode genetics. Emigrated to India in 1957, taking Indian citizenship. Worked at the Indian Statistical Institute in Calcutta under Prasanta Chandra Mahalanobis, then at a biometry unit in Bhubaneswar. Died 1 December 1964 in Bhubaneswar.
-
-Fellow of the Royal Society (1932). Darwin Medal (1953). Kimber Genetics Award (1958). National Order of the Legion of Honour (France).
+He became a Fellow of the Royal Society (1932) and received the Darwin Medal (1953), the Kimber Genetics Award (1958) and the National Order of the Legion of Honour (France).
 
 ---
 
 ## Population genetics
 
-Haldane's mathematical contributions to population genetics were published primarily in a series of ten papers, "A mathematical theory of natural and artificial selection" (1924–34), in *Proceedings of the Cambridge Philosophical Society* and *Transactions of the Cambridge Philosophical Society*. The series worked out the mathematics of how selection changes gene frequencies under a range of conditions — dominant, recessive, sex-linked, and frequency-dependent selection; selection in finite populations; the interaction of selection with mutation and migration.
+Haldane was the third co-founder, with [Fisher](/positioning/persons/f/fisher/) and [Wright](/positioning/persons/w/wright/), of mathematical population genetics. His mathematical contributions to population genetics were published primarily in a series of ten papers, "A mathematical theory of natural and artificial selection" (1924–34), in *Proceedings of the Cambridge Philosophical Society* and *Transactions of the Cambridge Philosophical Society*. The series worked out the mathematics of how selection changes gene frequencies under a range of conditions — dominant, recessive, sex-linked, and frequency-dependent selection; selection in finite populations; the interaction of selection with mutation and migration.
 
 Where Fisher's approach was synthetic (the fundamental theorem, the overall architecture of selection in large populations) and Wright's was structural (population subdivision, drift, the adaptive landscape), Haldane's was case-by-case: he worked through specific genetic scenarios with specific mathematics, producing results that could be directly compared with experimental and field data. *The Causes of Evolution* (1932) gathered the main results into a book-length treatment, with an appendix that remains one of the clearest introductions to the mathematics.
 

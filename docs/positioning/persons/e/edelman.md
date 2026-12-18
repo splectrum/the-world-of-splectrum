@@ -9,21 +9,17 @@ description: "American biologist and Nobel laureate in immunology: Neural Darwin
 
 # Gerald Edelman (1929–2014)
 
-Edelman proposed that the brain works like an ecosystem undergoing selection, not like a computer executing instructions. Neural Darwinism — the theory of neuronal group selection (TNGS) — argues that the brain develops and learns through a Darwinian process: a vast repertoire of neuronal groups (populations of interconnected neurons) is generated during development, and experience selects among them — strengthening the connections of groups that are useful and allowing unused ones to weaken and disappear. The analogy is not loose: Edelman drew it from his own Nobel Prize-winning work on the immune system, where the same pattern operates — enormous diversity is generated first (millions of antibody variants), and encounter with antigens selects the variants that fit. The brain, on this account, is not programmed; it is selected. The concept of reentrant signalling — continuous, bidirectional, simultaneous communication between brain areas — provides the mechanism by which selected neuronal groups are coordinated into coherent perceptual and cognitive states.
+Gerald Edelman, the biologist of antibody structure and of Neural Darwinism, was born on 1 July 1929 in Ozone Park, Queens, New York. He was an undergraduate at Ursinus College (BS, 1950), took an MD from the University of Pennsylvania (1954) and a PhD at Rockefeller University (1960). He received the Nobel Prize in Physiology or Medicine (1972, shared with [Rodney Porter](https://en.wikipedia.org/wiki/Rodney_Robert_Porter)) for determining the chemical structure of antibodies — showing that antibodies are proteins composed of two heavy chains and two light chains, with variable regions that determine antigen specificity.
 
----
+After the Nobel, Edelman turned from immunology to neuroscience — a shift motivated by the conviction that the immune system's selectional logic applies to the brain. He founded the Neurosciences Institute (1981), initially at Rockefeller University, then relocated to La Jolla, California (1993), as an independent research institute devoted to the biological basis of higher brain function. The institute operated until 2012. Edelman directed it throughout, pursuing the neural-Darwinism programme with a dedicated research group.
 
-## Life
-
-Born 1 July 1929 in Ozone Park, Queens, New York. Undergraduate at Ursinus College (BS, 1950). MD from the University of Pennsylvania (1954). PhD at Rockefeller University (1960). Nobel Prize in Physiology or Medicine (1972, shared with [Rodney Porter](https://en.wikipedia.org/wiki/Rodney_Robert_Porter)) for determining the chemical structure of antibodies — showing that antibodies are proteins composed of two heavy chains and two light chains, with variable regions that determine antigen specificity.
-
-After the Nobel, Edelman turned from immunology to neuroscience — a shift motivated by the conviction that the immune system's selectional logic applies to the brain. Founded the Neurosciences Institute (1981), initially at Rockefeller University, then relocated to La Jolla, California (1993), as an independent research institute devoted to the biological basis of higher brain function. The institute operated until 2012. Edelman directed it throughout, pursuing the neural-Darwinism programme with a dedicated research group.
-
-Edelman published extensively for both scientific and general audiences. *Neural Darwinism: The Theory of Neuronal Group Selection* (1987) is the technical statement; *Bright Air, Brilliant Fire: On the Matter of the Mind* (1992) is the popular account. Died 17 May 2014 in La Jolla, California.
+Edelman published extensively for both scientific and general audiences. *Neural Darwinism: The Theory of Neuronal Group Selection* (1987) is the technical statement; *Bright Air, Brilliant Fire: On the Matter of the Mind* (1992) is the popular account. He died on 17 May 2014 in La Jolla, California.
 
 ---
 
 ## Neural Darwinism
+
+Edelman proposed that the brain works like an ecosystem undergoing selection, not like a computer executing instructions. Neural Darwinism — the theory of neuronal group selection (TNGS) — argues that the brain develops and learns through a Darwinian process: a vast repertoire of neuronal groups (populations of interconnected neurons) is generated during development, and experience selects among them — strengthening the connections of groups that are useful and allowing unused ones to weaken and disappear. The analogy is not loose: Edelman drew it from his own Nobel Prize-winning work on the immune system, where the same pattern operates — enormous diversity is generated first (millions of antibody variants), and encounter with antigens selects the variants that fit. The brain, on this account, is not programmed; it is selected.
 
 The theory of neuronal group selection operates through three mechanisms:
 

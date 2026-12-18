@@ -9,19 +9,13 @@ description: "Karl Ernst von Baer, embryologist: von Baer's laws of embryology, 
 
 # Karl Ernst von Baer (1792–1876)
 
-Von Baer established the laws of embryology that [Darwin](/positioning/persons/d/darwin/) would later read as evidence for common descent. His observations — that embryos of different vertebrate species resemble each other more closely in early development than in later stages, and that the general characters of a group appear earlier in development than the special characters — showed that vertebrate development follows a pattern from the general to the specific. A fish embryo, a bird embryo, and a mammal embryo look strikingly similar in their earliest stages, diverging only as development proceeds. Von Baer did not interpret this as evidence of evolutionary descent (he rejected Darwin's theory); he interpreted it as evidence of a common developmental type — a shared plan of organisation that each species elaborates in its own way. Darwin reinterpreted the same observations as evidence that the shared early stages reflect shared ancestry, and that the later divergence reflects adaptation to different ways of life. Von Baer's embryology became one of the pillars of the evidence for common descent, against his own intentions.
-
----
-
-## Life
-
-Born 28 February 1792 in Piep, Governorate of Estonia, Russian Empire (now Estonia), into a Baltic German noble family. Studied medicine at the University of Dorpat (now Tartu, 1810–14), then anatomy and embryology at the University of Würzburg under [Ignaz Döllinger](https://en.wikipedia.org/wiki/Ignaz_D%C3%B6llinger). Appointed professor at the University of Königsberg (1817–34), where he produced the major embryological work.
+Karl Ernst von Baer, the embryologist whose laws [Darwin](/positioning/persons/d/darwin/) read as evidence for common descent, was born on 28 February 1792 in Piep, Governorate of Estonia, Russian Empire (now Estonia), into a Baltic German noble family. He studied medicine at the University of Dorpat (now Tartu, 1810–14), then anatomy and embryology at the University of Würzburg under [Ignaz Döllinger](https://en.wikipedia.org/wiki/Ignaz_D%C3%B6llinger). He was appointed professor at the University of Königsberg (1817–34), where he produced the major embryological work.
 
 In 1827, Von Baer discovered the mammalian ovum — the egg cell — in the ovary of a dog. The discovery was fundamental: it established that mammals, like birds and reptiles, develop from eggs, and it unified the study of animal development across vertebrate classes. The discovery is described in his letter "De Ovi Mammalium et Hominis Genesi" ("On the Genesis of the Ovum of Mammals and of Man," 1827).
 
 *Über Entwickelungsgeschichte der Thiere* ("On the Developmental History of Animals," 2 vols., 1828–37) is his major work — the systematic study of vertebrate embryology that established the laws bearing his name. The second volume was left incomplete.
 
-Moved to the Imperial Academy of Sciences in St. Petersburg (1834), where he shifted from embryology to geography, anthropology, and the natural history of the Russian Arctic. Led expeditions to Novaya Zemlya and the Caspian region. His later career was devoted primarily to physical geography and to the administration of Russian scientific institutions. Died 28 November 1876 in Dorpat.
+He moved to the Imperial Academy of Sciences in St. Petersburg (1834), where he shifted from embryology to geography, anthropology, and the natural history of the Russian Arctic. He led expeditions to Novaya Zemlya and the Caspian region. His later career was devoted primarily to physical geography and to the administration of Russian scientific institutions. He died on 28 November 1876 in Dorpat.
 
 ---
 
@@ -31,7 +25,7 @@ The laws, formulated in *Über Entwickelungsgeschichte der Thiere* (1828), descr
 
 **First law.** The general characters of a large group of animals appear earlier in their embryos than the special characters. A vertebrate embryo develops vertebrate features before it develops the features specific to its class, order, family, or species.
 
-**Second law.** From the most general forms, the less general develop, and so on, until the most specific appears. Development proceeds from the general to the particular — from "vertebrate" to "mammal" to "primate" to the specific species.
+**Second law.** From the most general forms, the less general develop, and so on, until the most specific appears. Development proceeds from the general to the particular — from "vertebrate" to "mammal" to "primate" to the specific species. A fish embryo, a bird embryo, and a mammal embryo look strikingly similar in their earliest stages, diverging only as development proceeds.
 
 **Third law.** Every embryo of a given animal form, instead of passing through the adult stages of other animals, departs more and more from them. A human embryo never passes through an adult fish stage or an adult reptile stage; it passes through stages that resemble the embryos of those groups.
 

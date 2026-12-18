@@ -9,9 +9,7 @@ description: "Hume grounded morality in sentiment, causation in habit, conventio
 
 # David Hume (1711–1776)
 
-Hume is the most important philosopher to write in English — empiricist epistemologist, moral psychologist, political theorist, philosophical historian. His reach extends well beyond the epistemological scepticism he is most often cited for. Morality grounded in sentiment, justice grounded in convention, political authority grounded in custom — all sit alongside the empiricist critique of causation and the bundle theory of self as parts of a single philosophical anthropology.
-
-[David Hume](https://plato.stanford.edu/entries/hume/) (1711–1776). Born in Edinburgh, he wrote *A Treatise of Human Nature* at 26 and declared it "fell dead-born from the press." The *Treatise* is in three books — Book I on understanding, Book II on the passions, Book III on morals — and it is Book III, together with the later *Enquiry Concerning the Principles of Morals* and the *Essays*, where much of his most original work lives. He made his living as a librarian, diplomat, and historian; his *History of England* was a bestseller. Sociable, witty, and deeply sceptical of everything including his own scepticism. He died calmly and cheerfully as an avowed atheist, scandalising contemporaries who expected a deathbed conversion.
+[David Hume](https://plato.stanford.edu/entries/hume/), the empiricist philosopher and historian, was born in Edinburgh in 1711. He wrote *A Treatise of Human Nature* at 26 and declared it "fell dead-born from the press." The *Treatise* is in three books — Book I on understanding, Book II on the passions, Book III on morals — and it is Book III, together with the later *Enquiry Concerning the Principles of Morals* and the *Essays*, where much of his most original work lives. He made his living as a librarian, diplomat, and historian; his *History of England* was a bestseller. He was sociable, witty, and deeply sceptical of everything including his own scepticism. He died calmly and cheerfully in 1776 as an avowed atheist, scandalising contemporaries who expected a deathbed conversion.
 
 ---
 

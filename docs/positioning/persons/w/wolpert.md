@@ -9,19 +9,13 @@ description: "David Wolpert, physicist and computer scientist: the No Free Lunch
 
 # David Wolpert
 
-Wolpert is best known for a negative result: that no learning algorithm is better than any other when averaged over all possible problems. The No Free Lunch theorems are among the most cited results in machine learning, and they say something uncomfortable — that an algorithm's performance is a claim about the world it is being applied to, not about the algorithm. His later work runs in a different register but keeps the same interest in limits: what computation costs thermodynamically, and what a physical system can and cannot infer about the universe it is part of.
-
----
-
-## Life
-
-Physicist by training, with a career that has moved between physics, computer science and their interface. He worked at NASA Ames Research Center, where he led work on collective intelligence and multi-agent systems, and has been a professor at the Santa Fe Institute, where much of the thermodynamics-of-computation work has been done. He is also affiliated with the Complexity Science Hub in Vienna. His publication record spans machine learning, game theory, statistical physics and the foundations of computation.
+David Wolpert, the computer scientist of the No Free Lunch theorems, is a physicist by training, with a career that has moved between physics, computer science and their interface. He worked at NASA Ames Research Center, where he led work on collective intelligence and multi-agent systems, and has been a professor at the Santa Fe Institute, where much of the thermodynamics-of-computation work has been done. He is also affiliated with the Complexity Science Hub in Vienna. His publication record spans machine learning, game theory, statistical physics and the foundations of computation.
 
 ---
 
 ## The No Free Lunch theorems
 
-**The result.** Wolpert's "The Lack of A Priori Distinctions Between Learning Algorithms" (1996) and, with William Macready, "No Free Lunch Theorems for Optimization" (1997) establish that averaged uniformly over all possible objective functions, every search or learning algorithm performs identically. Any algorithm that does better than random on some class of problems does correspondingly worse on another.
+**The result.** Wolpert's "The Lack of A Priori Distinctions Between Learning Algorithms" (1996) and, with William Macready, "No Free Lunch Theorems for Optimization" (1997) establish that averaged uniformly over all possible objective functions, every search or learning algorithm performs identically. Any algorithm that does better than random on some class of problems does correspondingly worse on another. The No Free Lunch theorems are among the most cited results in machine learning.
 
 **What it means, and what it does not.** The theorems are often read as saying that machine learning is impossible or that algorithm choice does not matter, which inverts the point. What they establish is that performance is not a property of an algorithm alone: it is a relation between an algorithm and the structure of the problems it meets. An algorithm works because its assumptions match the world it is applied to — the assumptions are doing the work, and the theorems make them impossible to leave implicit. The uniform average over all possible problems is not a claim that real problems are uniformly distributed; it is the assumption under which the result is proved, and the practical moral is that the distribution matters and must be argued for.
 

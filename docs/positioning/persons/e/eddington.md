@@ -9,21 +9,15 @@ description: "Arthur Eddington, British astrophysicist, named 'time's arrow', co
 
 # Arthur Eddington (1882–1944)
 
-Eddington named the arrow of time. In *The Nature of the Physical World* (1928), he identified the increase of entropy as "the only distinction known to physics" between past and future and gave it the phrase that stuck: "time's arrow". The observation was not new ([Boltzmann](/positioning/persons/b/boltzmann/) had established the statistical foundations; [Clausius](https://en.wikipedia.org/wiki/Rudolf_Clausius) had formulated the second law), but Eddington's formulation crystallised the question that the subsequent century of physics would pursue: why does time have a direction when the fundamental equations are time-symmetric? Eddington was also the astrophysicist who confirmed [Einstein](/positioning/persons/e/einstein/)'s general relativity through the 1919 solar eclipse expedition, established the theory of stellar structure, and — in his later career — pursued a speculative "fundamental theory" that was widely judged to have failed.
+Arthur Eddington, the astrophysicist who named time's arrow and led the 1919 eclipse expedition, was born on 28 December 1882 in Kendal, Westmorland, England, into a Quaker family. His father, the headmaster of a Quaker school, died of typhoid when Eddington was two. Eddington was educated at Brynmelyn School in Weston-super-Mare, then Owens College (later the University of Manchester), then Trinity College, Cambridge. He was Senior Wrangler in the Mathematical Tripos (1904) — the youngest at the time. He became a Fellow of Trinity (1907).
 
----
-
-## Life
-
-Born 28 December 1882 in Kendal, Westmorland, England, into a Quaker family. His father, the headmaster of a Quaker school, died of typhoid when Eddington was two. Educated at Brynmelyn School in Weston-super-Mare, then Owens College (later the University of Manchester), then Trinity College, Cambridge. Senior Wrangler in the Mathematical Tripos (1904) — the youngest at the time. Fellow of Trinity (1907).
-
-Chief assistant at the Royal Observatory, Greenwich (1906–13). Plumian Professor of Astronomy and Director of the Cambridge Observatories (1913–44) — positions he held for the rest of his life. Elected Fellow of the Royal Society (1914). Knighted (1930). Order of Merit (1938). Royal Medal (1928).
+He was chief assistant at the Royal Observatory, Greenwich (1906–13). He was Plumian Professor of Astronomy and Director of the Cambridge Observatories (1913–44) — positions he held for the rest of his life. He was elected Fellow of the Royal Society (1914), was knighted (1930), and received the Order of Merit (1938) and the Royal Medal (1928).
 
 Eddington was a conscientious objector during the First World War — his Quaker pacifism was deeply held. His colleagues secured a deferment by arguing that he was engaged in essential scientific work; the 1919 eclipse expedition, which he led, was partly organised to prevent his being called up.
 
 He was one of the first physicists outside Germany to understand and champion general relativity — his 1920 book *Space, Time and Gravitation* was the first comprehensive English-language account. His later philosophical writings (*The Nature of the Physical World*, 1928; *New Pathways in Science*, 1935; *The Philosophy of Physical Science*, 1939) argued for a form of idealism: the laws of physics describe the structure of the mind rather than of an external world. Eddington argued that the laws of physics are epistemological rather than ontological — that the constants and structures physicists discover are features of the observational procedure, not of nature itself. This position was contested by other physicists and remains outside the mainstream.
 
-Died 22 November 1944 in Cambridge, of cancer.
+He died on 22 November 1944 in Cambridge, of cancer.
 
 ---
 
@@ -33,7 +27,7 @@ Died 22 November 1944 in Cambridge, of cancer.
 
 "Let us draw an arrow arbitrarily. If as we follow the arrow we find more and more of the random element in the state of the world, then the arrow is pointing towards the future; if the random element decreases the arrow points towards the past. That is the only distinction known to physics. This follows at once if our fundamental contention is admitted that the introduction of randomness is the only thing which cannot be undone. I shall use the phrase 'time's arrow' to express this one-way property of time which has no analogue in space."
 
-The formulation identifies entropy increase as the sole physical basis for the distinction between past and future. The fundamental equations of physics — Newton's mechanics, [Maxwell](/positioning/persons/m/maxwell/)'s electrodynamics, Einstein's field equations, the Schrödinger equation — are time-symmetric: they work equally well run backwards. Only the second law of thermodynamics introduces an asymmetry. Eddington elevated this from a technical observation in statistical mechanics to a question about the nature of time itself.
+The formulation identifies entropy increase as the sole physical basis for the distinction between past and future. The fundamental equations of physics — Newton's mechanics, [Maxwell](/positioning/persons/m/maxwell/)'s electrodynamics, [Einstein](/positioning/persons/e/einstein/)'s field equations, the Schrödinger equation — are time-symmetric: they work equally well run backwards. Only the second law of thermodynamics introduces an asymmetry. Eddington elevated this from a technical observation in statistical mechanics to a question about the nature of time itself. The observation was not new ([Boltzmann](/positioning/persons/b/boltzmann/) had established the statistical foundations; [Clausius](https://en.wikipedia.org/wiki/Rudolf_Clausius) had formulated the second law), but Eddington's formulation crystallised the question that the subsequent century of physics would pursue: why does time have a direction when the fundamental equations are time-symmetric?
 
 ---
 

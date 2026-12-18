@@ -9,15 +9,13 @@ description: "Ivan Pavlov, Russian physiologist and Nobel laureate for digestion
 
 # Ivan Pavlov (1849–1936)
 
-Pavlov was a Russian physiologist, not a psychologist — a point he insisted on. His Nobel Prize was for the physiology of digestion, and the conditioned reflex for which he is now famous he understood as the objective study of the brain's "higher nervous activity," never as psychology. That work nonetheless became one of the foundations of twentieth-century behavioural science, carried into a movement he did not himself join.
-
-[Ivan Petrovich Pavlov](https://www.nobelprize.org/prizes/medicine/1904/pavlov/biographical/) (1849–1936) was born in Ryazan, the son of an Orthodox priest, and left seminary for natural science at the University of St Petersburg after reading [Darwin](/positioning/persons/d/darwin/) and the physiologist [Ivan Sechenov](https://en.wikipedia.org/wiki/Ivan_Sechenov), whose work on the reflexes of the brain shaped his sense that behaviour could be studied objectively. He spent most of his career at the Institute of Experimental Medicine in St Petersburg, working through the Tsarist period, the Revolution, and into the Soviet era. His relations with the Bolshevik state were uneasy — he criticised the regime openly, yet his laboratory was protected and supported, the government valuing the prestige of his work — and he died in 1936, shortly before his name was systematically canonised in Soviet science.
+[Ivan Petrovich Pavlov](https://en.wikipedia.org/wiki/Ivan_Pavlov), the Russian physiologist of the conditioned reflex, was born in Ryazan in 1849, the son of an Orthodox priest. He left seminary for natural science at the University of St Petersburg after reading [Darwin](/positioning/persons/d/darwin/) and the physiologist [Ivan Sechenov](https://en.wikipedia.org/wiki/Ivan_Sechenov), whose work on the reflexes of the brain shaped his sense that behaviour could be studied objectively. He spent most of his career at the Institute of Experimental Medicine in St Petersburg, working through the Tsarist period, the Revolution, and into the Soviet era. His relations with the Bolshevik state were uneasy — he criticised the regime openly, yet his laboratory was protected and supported, the government valuing the prestige of his work — and he died in 1936, shortly before his name was systematically canonised in Soviet science.
 
 ---
 
 ## The physiology of digestion
 
-Pavlov's reputation, and his 1904 Nobel Prize in Physiology or Medicine, rest first on **digestion**, not conditioning — a fact the later fame tends to obscure. His central methodological achievement was the *chronic experiment*: studying a conscious, functioning animal over long periods rather than through acute terminal surgery. He devised the *sham feeding* technique, surgically diverting the oesophagus so that food was swallowed but never reached the stomach, isolating pure reflex secretion; and the *Pavlov pouch*, a surgically isolated pocket of the stomach with a permanent opening, which let him observe digestive secretion in a healthy animal across time. With these he established the **nervous control of digestive secretion** — that the nervous system orchestrates the digestive glands. *The Work of the Digestive Glands* (1897) gathered this research and made him an internationally recognised physiologist in his own right.
+Pavlov's reputation, and his 1904 [Nobel Prize in Physiology or Medicine](https://www.nobelprize.org/prizes/medicine/1904/pavlov/biographical/), rest first on **digestion**, not conditioning — a fact the later fame tends to obscure. His central methodological achievement was the *chronic experiment*: studying a conscious, functioning animal over long periods rather than through acute terminal surgery. He devised the *sham feeding* technique, surgically diverting the oesophagus so that food was swallowed but never reached the stomach, isolating pure reflex secretion; and the *Pavlov pouch*, a surgically isolated pocket of the stomach with a permanent opening, which let him observe digestive secretion in a healthy animal across time. With these he established the **nervous control of digestive secretion** — that the nervous system orchestrates the digestive glands. *The Work of the Digestive Glands* (1897) gathered this research and made him an internationally recognised physiologist in his own right.
 
 ---
 
@@ -47,7 +45,7 @@ The animal experimentation — the surgical fistulas and oesophageal diversions,
 
 ## Key works
 
-- [*The Work of the Digestive Glands*](https://en.wikipedia.org/wiki/Ivan_Pavlov) (1897) — the digestion research behind the Nobel Prize
+- *The Work of the Digestive Glands* (1897) — the digestion research behind the Nobel Prize
 - "The Importance of the Nervous System in the Life Manifestations of Organisms" (Nobel lecture, 1904)
 - [*Conditioned Reflexes*](https://en.wikipedia.org/wiki/Classical_conditioning) (1927, translated by G.V. Anrep) — the systematic account of the conditioning research
 - *Lectures on Conditioned Reflexes* (1928) — the pedagogical summary

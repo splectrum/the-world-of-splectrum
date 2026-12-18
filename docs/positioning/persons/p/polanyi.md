@@ -9,15 +9,15 @@ description: "Polanyi argued that all knowledge rests on what cannot be fully ar
 
 # Michael Polanyi (1891–1976)
 
-Polanyi argued that knowing always exceeds what can be said — and that this is not a defect but a condition of all understanding. "We can know more than we can tell." His indwelling — extending the self into tools and practices until they become part of perception — makes the knower a participant, not a detached observer. His republic of science is coordination through mutual adjustment, not central planning. And his ontological emergence insists on genuinely irreducible higher levels.
+[Michael Polanyi](https://en.wikipedia.org/wiki/Michael_Polanyi), the physical chemist turned philosopher, was born in Hungary in 1891. He worked at the Kaiser Wilhelm Institute in Berlin before emigrating to Manchester in 1933 to escape Nazism, where he held a chair in physical chemistry — then switched to a personal chair in social studies in 1948, an extraordinary mid-career disciplinary change. His brother Karl Polanyi (*The Great Transformation*) was an influential political economist; his son John Polanyi won the Nobel Prize in Chemistry (1986). Michael Polanyi died in 1976.
 
-[Michael Polanyi](https://en.wikipedia.org/wiki/Michael_Polanyi) (1891–1976). Hungarian-born physical chemist turned philosopher. He worked at the Kaiser Wilhelm Institute in Berlin before emigrating to Manchester in 1933 to escape Nazism, where he held a chair in physical chemistry — then switched to a personal chair in social studies in 1948, an extraordinary mid-career disciplinary change. His brother Karl Polanyi (*The Great Transformation*) was an influential political economist; his son John Polanyi won the Nobel Prize in Chemistry (1986). Polanyi argued that all knowledge rests on a foundation that cannot be fully articulated. The knower is not a detached observer but a participant — committed, embodied, shaped by the tradition in which they learned to see.
+Polanyi argued that all knowledge rests on a foundation that cannot be fully articulated. The knower is not a detached observer but a participant — committed, embodied, shaped by the tradition in which they learned to see.
 
 ---
 
 ## Key concepts
 
-**Tacit knowledge.** The knowledge that resides in practice and cannot be made fully explicit. A cyclist cannot articulate the physics of balance, a diagnostician cannot reduce their judgment to rules, a native speaker cannot state the grammar they follow. The tacit dimension underlies all knowing — even the most formal and explicit knowledge depends on skills, perceptions, and commitments that remain unarticulated.
+**Tacit knowledge.** The knowledge that resides in practice and cannot be made fully explicit. "We can know more than we can tell." A cyclist cannot articulate the physics of balance, a diagnostician cannot reduce their judgment to rules, a native speaker cannot state the grammar they follow. The tacit dimension underlies all knowing — even the most formal and explicit knowledge depends on skills, perceptions, and commitments that remain unarticulated.
 
 **From-to structure of knowing.** We attend *from* subsidiary clues *to* a focal target. A pianist attends from the feel of the keys to the music. A scientist attends from instruments and data to the pattern they reveal. The subsidiaries are not noticed in themselves — they are indwelt, functioning as extensions of the knower. To focus on the subsidiaries is to lose the focal meaning.
 
