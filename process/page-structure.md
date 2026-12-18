@@ -55,6 +55,7 @@ For a subject that will grow over time (category theory, the AI doorway):
 Both persons and subjects have an A–Z index page.
 
 - **Persons**: Surname, Firstname (born–died) link · person type, then a summary of one or two sentences: who they are and what they are known for, in plain words, naming the ideas a reader would search for without explaining them (Jules, 2026-12-16; all entries converted 2026-12-17). The letter sections open on click (`_includes/az-collapse.html`)
+- **Persons, name line** (Jules, 2026-12-18): under each letter heading, a paragraph marked `{: .roster}` lists the letter's persons as Firstname Lastname links, in index order, joined by `&nbsp;· `, with `&nbsp;` inside each name so no name breaks across lines. The script puts it in the letter's title line, beside the letter, so the names show while the letter is closed; the lines run to the left edge, no indent. A new person goes into the name line as well as the list.
 - **Subjects**: Name (abbreviation) link · field `<br>` keywords
 - Entries within a letter section get `li + li` spacing (handled by CSS)
 - New entries are inserted in their correct alphabetical position, not prepended. A new person or subject page does not exist for readers until it is linked from its A–Z index.

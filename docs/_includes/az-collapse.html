@@ -2,6 +2,7 @@
 Collapses the letter sections of an A–Z index page: put {% raw %}{% include az-collapse.html %}{% endraw %} at the end of the page.
 The page itself stays plain headings and lists; without JavaScript everything is simply visible.
 A link to a letter (/positioning/persons/#k) opens that letter.
+A paragraph marked {: .roster} right under a letter heading goes into the letter's title line, beside the letter.
 {%- endcomment -%}
 <script>
 (function () {
@@ -13,6 +14,7 @@ A link to a letter (/positioning/persons/#k) opens that letter.
     h.parentNode.insertBefore(d, h);
     var n = h.nextElementSibling;
     s.appendChild(h);
+    if (n && n.classList.contains('roster')) { var r = n; n = n.nextElementSibling; s.appendChild(r); }
     d.appendChild(s);
     while (n && n.tagName === 'UL') { var next = n.nextElementSibling; d.appendChild(n); n = next; }
     sections[h.id] = d;
