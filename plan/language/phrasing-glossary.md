@@ -20,8 +20,8 @@ Register throughout: "is like" first. The entries say what each term is like and
 - **Replaces.** "Concepts are bounded units"; "two senses of concept"; "concepts are bags of relations" (101, P1) to be checked against "wrapper".
 
 ### Concept set
-- **Phrasing.** [A] The concepts contained within one language game: its participants.
-- **Status.** Settled 2026-12-15.
+- **Phrasing.** [A] The concepts contained within one language game: its participants. A subset of a vocabulary (2026-12-18).
+- **Status.** Settled 2026-12-15; "subset of a vocabulary" 2026-12-18.
 - **Replaces.** "Concept set" as the general quasi-static unit (the consolidation's use); that role now goes to vocabulary.
 
 ### Algorithm
@@ -30,8 +30,8 @@ Register throughout: "is like" first. The entries say what each term is like and
 - **Replaces.** "Algorithm" as the whole unit (consolidation § 3), now the language game.
 
 ### Language game
-- **Phrasing.** [A] The unit of language in motion: an algorithm in play. Like a game: pieces, rules, play, move by move, each move opening some next moves and closing others.
-- **Status.** Settled as the term 2026-12-14 (over "practice"); "unit in motion" 2026-12-15. To be defined once, plainly, on the site.
+- **Phrasing.** [A] The unit of language in motion: an algorithm in play. Like a game: pieces, rules, play, move by move, each move opening some next moves and closing others. [A] A language game is a set of concepts; it draws them from a vocabulary, and a vocabulary spans many games (2026-12-18).
+- **Status.** Settled as the term 2026-12-14 (over "practice"); "unit in motion" 2026-12-15; set of concepts within a vocabulary 2026-12-18. To be defined once, plainly, on the site.
 - **Register words.** *Language game* in philosophy and on the seed; *algorithm* where cost or measurement matters; *protocol* in engineering (consolidation § 2).
 - **Replaces.** "Practice" as the general term.
 
@@ -40,9 +40,9 @@ Register throughout: "is like" first. The entries say what each term is like and
 - **Status.** 2026-12-15; replaces the [S] "not two parts, the same relations at rest and in motion".
 
 ### Vocabulary
-- **Phrasing.** [S] The concept set of a language game made explicit: one vocabulary per language game (the Vocabulary section's own principle). A vocabulary is the game seen at rest; at rest does not mean inert, labelling is how differentiation becomes durable.
-- **Status.** Proposed 2026-12-15; on the site (SPLectrum vocabulary, *What is a vocabulary?*, *Structure*) for Jules's review.
-- **Replaces.** "A language's concepts at rest, across all its games" (proposed earlier the same day).
+- **Phrasing.** [A] The word as Rorty uses it, a whole way of talking; that it is wider than one game is SPLectrum's step ([S] Rorty may treat a vocabulary and a language game as a whole as one, *Contingency* p. 5, unchecked: researcher): concepts made explicit, at rest. A vocabulary spans many language games; each game's concept set is a subset of it. "The details of these relationships is not that clear, but I think the division stands", and that is enough for now, to keep the vocabulary clear. At rest does not mean inert: labelling is how differentiation becomes durable.
+- **Status.** Settled 2026-12-18; applied to the SPLectrum Glossary (vocabulary, concept set, language game, and a borrowed-terms entry for Rorty's sense), the Vocabulary landing page, *What is a vocabulary?*, *Structure*, and `tone-of-voice/bottom-row-section.md`.
+- **Replaces.** "One vocabulary per language game", the game seen at rest (2026-12-15).
 
 ### Language
 - **Phrasing.** [A] Two senses that belong together. As the medium, a language is the carrier encoding (natural language with its grammar, mathematics with its notation). And language points to the totality of the language games played on that carrier. Only a line can be sent: the carrier is linear.

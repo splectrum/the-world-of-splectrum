@@ -4,9 +4,19 @@
 
 The bottom row is the machinery — the material handlers the framework and applied rows draw on.
 
-- **Language** — the relational medium. Languages in the broadest sense: natural, formal, software, domain-specific, and beyond.
-- **Vocabulary** — the conceptual. Concepts made explicit, one vocabulary per language game. Making the words of a game explicit lets the game be studied, compared, and kept free of implicit drift.
+- **Language** — the relational medium and its dynamics. Languages in the broadest sense: natural, formal, software, domain-specific, and beyond; and, as the section's main body (Jules, 2026-12-18), the tools applied to language in motion: continuation, the evolution of meaning, model training. Category theory, statistics and entropy, AI training.
+- **Vocabulary** — the conceptual, the static side. Concepts made explicit. A vocabulary is a whole way of talking, as Rorty uses the word; SPLectrum takes it to span many language games, and a language game is a set of concepts, a subset of a vocabulary (Jules, 2026-12-18; replaces "one vocabulary per language game", 2026-12-15). How games and vocabularies relate in detail is open; the division stands and keeps the site's terms clear. The section works on language games as concept sets: identifying them, comparing and transforming them, with the dynamics the Language section describes. Making a vocabulary explicit lets its games be studied, compared, and kept free of implicit drift.
 - **Tools** — the instrumental. What one reaches for, defined by use. Tools that fit SPLectrum's relational, language-centric worldview.
+
+## Three layers: research, tools, application
+
+Agreed with Jules, 2026-12-18. The same field appears in three layers:
+
+1. **Positioning** — the research: the field's own account, neutral, with little practical explanation (the subject pages).
+2. **Tools** — practical guides on the subject, with worked examples: how the instrument is used, by hand where possible.
+3. **Language and Vocabulary** — the application: the tools applied to language (Language: the dynamics) and to language games and vocabularies (Vocabulary: the statics). Hands-on exercises in knowledge and understanding as far as language is concerned.
+
+The guides are a kind of page the Tools shape below does not have yet (A–Z entries stay brief); where they live in Tools is decided when the first guide is written. Each layer links to the others by aspect (see Cross-bleeding).
 
 ## Shared shape
 
@@ -21,7 +31,7 @@ All three sections take the same structure:
 
 A-Z is the navigation/orientation layer — brief entries with pointers. Concepts is the discursive treatment of cross-cutting ideas. Types is categorisation overviews. The depth lives in concept and type pages; A-Z entries are short.
 
-**Vocabulary, for now (2026-12-15).** Vocabulary does not take the shared shape yet. It holds a landing page, the SPLectrum Glossary (`/vocabulary/splectrum/`: SPLectrum's own terms in one place, kept for site consistency) and concept pages; and the HAICC Platform Glossary (`/vocabulary/haicc-platform/`): the engineering terms. All glossaries live here; other sections point to them rather than holding their own. Vocabularies at the level of language games, where the specific meanings of concepts live, are the long-run aim; the A-Z and types come back when the language toolkit is developed enough to make that level worthwhile. The A-Z criterion below stays as the rule for that time.
+**Vocabulary, for now (2026-12-15).** Vocabulary does not take the shared shape yet. It holds a landing page, the SPLectrum Glossary (`/vocabulary/splectrum/`: SPLectrum's own terms in one place, kept for site consistency) and concept pages; and the HAICC Platform Glossary (`/vocabulary/haicc-platform/`): the engineering terms. All glossaries live here; other sections point to them rather than holding their own. Vocabularies and the language games within them, where the specific meanings of concepts live, are the long-run aim; the A-Z and types come back when the language toolkit is developed enough to make that level worthwhile. The A-Z criterion below stays as the rule for that time.
 
 **Language, for now (2026-12-15).** The Language A-Z was an empty shell and is removed; it comes back with entries, under the criterion below.
 

@@ -1,17 +1,17 @@
 ---
 layout: default
-lastmod: 2026-12-15
+lastmod: 2026-12-18
 title: "Vocabulary"
-description: "Concepts made explicit: SPLectrum's glossary, and what a vocabulary is. Vocabularies at the level of language games come later."
+description: "Concepts made explicit: SPLectrum's glossary, and what a vocabulary is. Vocabularies themselves, with the language games within them, come later."
 ---
 
 [Home](/) > Vocabulary
 
 # Vocabulary - The Conceptual
 
-Concepts made explicit. A vocabulary is the static side of language: the concepts that label the relational they represent, seen at rest.
+Concepts made explicit. A vocabulary is the static side of language: the concepts that label the relational they represent, seen at rest. It is a whole way of talking, wider than any one game: a vocabulary spans many language games, and each game uses a subset of its concepts.
 
-In the long run, vocabularies belong at the level of language games, one for each game, because that is where the specific meanings of concepts live. A concept takes part in many games, with a role in each. That level matters, but it is too early to drill into it: making it worthwhile needs a better developed language toolkit than SPLectrum has yet.
+In the long run, the section holds vocabularies and the language games within them, because the games are where the specific meanings of concepts live. A concept takes part in many games, with a role in each. That level matters, but it is too early to drill into it: making it worthwhile needs a better developed language toolkit than SPLectrum has yet.
 
 For now the section holds:
 

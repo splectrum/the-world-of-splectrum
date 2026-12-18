@@ -1,8 +1,8 @@
 ---
 layout: default
-lastmod: 2026-12-15
+lastmod: 2026-12-18
 title: "What is a language?"
-description: "SPLectrum's reading of a language: a carrier encoding, and the totality of the language games played on it, with vocabulary as the same games at rest."
+description: "SPLectrum's reading of a language: a carrier encoding, and the totality of the language games played on it, with vocabulary as their concepts at rest."
 ---
 
 [Home](/) > [Language](/language/) > [Concepts](/language/concepts/) > What is a language?
@@ -23,7 +23,7 @@ The term *language game* is Wittgenstein's; the sense here is SPLectrum's.
 
 ## At rest: vocabulary
 
-Seen at rest, a language game is a [vocabulary](/vocabulary/concepts/what-is-a-vocabulary/): its concepts made explicit. Language and vocabulary are not two things but two ways of looking at one: in motion and at rest. That is why the site has a Language section and a [Vocabulary](/vocabulary/) section.
+Seen at rest, the concepts of the games form a [vocabulary](/vocabulary/concepts/what-is-a-vocabulary/): concepts made explicit, a whole way of talking that spans many games, each game using a subset of it. Language and vocabulary are not two things but two ways of looking at one: in motion and at rest. That is why the site has a Language section and a [Vocabulary](/vocabulary/) section.
 
 ## How far it reaches
 

@@ -11,5 +11,5 @@ description: "Cross-cutting concepts in SPLectrum's treatment of vocabulary."
 
 Cross-cutting concepts in SPLectrum's treatment of vocabulary.
 
-- [What is a vocabulary?](/vocabulary/concepts/what-is-a-vocabulary/) — working definition: the concepts of a language game made explicit, concepts that label the relational they represent. The game seen at rest.
+- [What is a vocabulary?](/vocabulary/concepts/what-is-a-vocabulary/) — working definition: concepts made explicit, concepts that label the relational they represent. A whole way of talking that spans many language games, seen at rest.
 - [Structure](/vocabulary/concepts/structure/) — concepts, concept sets, algorithms, vocabulary; the category-theoretic view.

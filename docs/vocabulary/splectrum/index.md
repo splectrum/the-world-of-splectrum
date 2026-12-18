@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-15
+lastmod: 2026-12-18
 title: "SPLectrum Glossary"
 description: "SPLectrum's own vocabulary in one place: the seed, Reality, language and cognition, and positioning, with the terms it borrows."
 ---
@@ -31,7 +31,7 @@ SPLectrum's own vocabulary, across the [seed](/seed/), [Reality](/reality/), lan
 
 <span id="concept">**Concept**</span> *(language)* — A static wrapper around relations: a label. It identifies a set of relations and lets them be handled as one, called up, passed on, combined. Not a building block: a concept is exhausted by its place among the others. Through its relations a concept takes part in [language games](#language-game), with a role in each.
 
-<span id="concept-set">**Concept set**</span> *(language)* — The [concepts](#concept) an [algorithm](#algorithm) contains. Made explicit, a concept set becomes a [vocabulary](#vocabulary).
+<span id="concept-set">**Concept set**</span> *(language)* — The [concepts](#concept) taking part in one [language game](#language-game), the concepts its [algorithm](#algorithm) contains. A subset of a [vocabulary](#vocabulary).
 
 <span id="contingency">**Contingency**</span> *(seed, reality)* — What came about could have been otherwise. A language is contingent on the differentiation that produced it; what gets uncovered is contingent on the path walked. Not a defect: structural.
 
@@ -75,7 +75,7 @@ SPLectrum's own vocabulary, across the [seed](/seed/), [Reality](/reality/), lan
 
 <span id="language">**Language**</span> *(seed, P1)* — Used in two senses that belong together. As the [medium](#medium), a language is the carrier encoding: natural language with its grammar, mathematics with its notation. And language points to the totality of the [language games](#language-game) played on that carrier. Only a line can be sent: the carrier is linear. In the seed's original wording, a language at its smallest is a language game unit.
 
-<span id="language-game">**Language game**</span> *(seed, language)* — The unit of language in motion: an [algorithm](#algorithm) in play. A [vocabulary](#vocabulary) is a language game at rest. The term is Wittgenstein's (see [borrowed terms](#language-game-wittgenstein)); the sense here is SPLectrum's.
+<span id="language-game">**Language game**</span> *(seed, language)* — The unit of language in motion: a set of [concepts](#concept) in play, its [algorithm](#algorithm) running. Its concept set is a subset of a [vocabulary](#vocabulary); a vocabulary spans many games. The term is Wittgenstein's (see [borrowed terms](#language-game-wittgenstein)); the sense here is SPLectrum's.
 
 <span id="learning">**Learning**</span> *(seed, language)* — [Retention](#retention) flowing into understanding: what was kept shapes what comes next, the [continuation](#continuation).
 
@@ -129,13 +129,13 @@ SPLectrum's own vocabulary, across the [seed](/seed/), [Reality](/reality/), lan
 
 <span id="understanding">**Understanding**</span> *(seed, P2)* — [Knowledge](#knowledge) in play: the same structure, its relations exercised, the language game running. A held structure is understanding to the extent it can be put in play: knowledge repeats, understanding generates for cases it has not met.
 
-<span id="vocabulary">**Vocabulary**</span> *(language)* — Concepts made explicit: the labelled form of a [concept set](#concept-set). A vocabulary is a language game seen at rest. See [What is a vocabulary?](/vocabulary/concepts/what-is-a-vocabulary/).
+<span id="vocabulary">**Vocabulary**</span> *(language)* — Concepts made explicit, at rest: a whole way of talking, wider than any one game. A vocabulary spans many [language games](#language-game); each game's [concept set](#concept-set) is a subset of it. How games and vocabularies relate in detail is still open. The word is used as Rorty uses it, for a whole way of talking (see [borrowed terms](#vocabulary-rorty)); that a vocabulary spans many games is SPLectrum's step. See [What is a vocabulary?](/vocabulary/concepts/what-is-a-vocabulary/).
 
 <span id="wider-landscape">**Wider landscape**</span> *(positioning)* — SPLectrum-coloured reports on subject matter, most often a meta subject: SPLectrum's reading of what the neutral pages report.
 
 ## Borrowed terms
 
-Terms from other thinkers that the seed leans on, as they are used on [the seed and philosophy](/positioning/seed/philosophical/).
+Terms from other thinkers that the seed leans on, as they are used on [the seed and philosophy](/positioning/seed/philosophical/), and a few the language side borrows.
 
 <span id="actual-occasion">**Actual occasion**</span> *(P0, P5)* — A unit of process; each occasion concresces from prior ones ([Whitehead](https://plato.stanford.edu/entries/whitehead/)).
 
@@ -164,5 +164,7 @@ Terms from other thinkers that the seed leans on, as they are used on [the seed 
 <span id="sublation">**Sublation**</span> *(P0)* — The dialectical mechanism through which each new determination supersedes and preserves prior ones ([Hegel](/positioning/persons/h/hegel/)).
 
 <span id="view-from-nowhere">**View from nowhere**</span> *(P2)* — The perspective the seed denies: no outside view, no observer-free reality.
+
+<span id="vocabulary-rorty">**Vocabulary (Rorty)**</span> *(language)* — The words a way of talking runs on, such as the "final vocabulary" a person currently uses; vocabularies that Rorty, with Davidson and Wittgenstein, treats as "more like alternative tools than like bits of a jigsaw puzzle" ([Rorty](/positioning/persons/r/rorty/), *Contingency, Irony, and Solidarity*, 1989, pp. 73, 11). SPLectrum's own sense is under [vocabulary](#vocabulary).
 
 <span id="ways-of-worldmaking">**Ways of worldmaking**</span> *(P4)* — Multiple versions rather than one true description ([Goodman](https://plato.stanford.edu/entries/goodman/)).

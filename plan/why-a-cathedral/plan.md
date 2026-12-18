@@ -25,6 +25,7 @@ One researcher round on what is [U] in the capture:
 - the brewing-period evidence (S5): Barak and others 2022; Olsson and others 2022; Chen, Saphra and others 2023; Saxe, McClelland and Ganguli 2013/2019 (partly checked in the person-candidates note); Hoogland and others 2024; Nakkiran and others 2019; Schaeffer and others 2023; Wallas 1926; Wagner and others 2004; U-shaped learning;
 - the theories-of-meaning map (Part III);
 - for the language piece: Lambek 1958 and DisCoCat at source, Gastaldi's 2020/21 structuralist papers, Willerton on the nucleus.
+- Rorty's sense of "vocabulary" (2026-12-18, from the vocabulary change): what he means by a vocabulary, and whether he treats it as one with a language game as a whole (*Contingency, Irony, and Solidarity*, p. 5, unchecked); a sentence for his person page from the checked source (backing flows down), since the glossary's "Vocabulary (Rorty)" entry and *What is a vocabulary?* lean on it;
 - for the higher-categories piece (capture S8): the HoTT book (2013), Voevodsky and Awodey–Warren on the homotopy reading, univalence and its conflict with global choice and with Lean's proof-irrelevant equality, Lean 2's HoTT mode, cubical type theory, Buzzard on Grothendieck's use of equality.
 
 ## 2. Positioning: subjects
