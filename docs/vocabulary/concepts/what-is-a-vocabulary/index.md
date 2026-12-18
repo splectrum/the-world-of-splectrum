@@ -9,7 +9,7 @@ description: "SPLectrum's working definition of vocabulary: concepts made explic
 
 # What is a vocabulary?
 
-A vocabulary, on SPLectrum's working definition, is a set of concepts made explicit: concepts that label the relational they represent. It is a whole way of talking, as with [Rorty](/positioning/persons/r/rorty/)'s vocabularies, and SPLectrum takes it to span many [language games](/vocabulary/splectrum/#language-game). Labels are what make a vocabulary visible as a vocabulary. They give differentiation something to persist through, something that can be picked up, compared, reused.
+A vocabulary, on SPLectrum's working definition, is a set of concepts made explicit: concepts that label the relational they represent. It is a whole way of talking, in [Rorty](/positioning/persons/r/rorty/)'s sense, and it spans many [language games](/vocabulary/splectrum/#language-game): activities, like [Wittgenstein](/positioning/persons/w/wittgenstein/)'s examples. Rorty runs the two words together; SPLectrum separates them. Within a language game a word's use is settled in practice, as sharp as that game needs; formalised, it becomes locked to one concept flavour. Across a vocabulary the same word carries a family of uses, one per game. Labels are what make a vocabulary visible as a vocabulary. They give differentiation something to persist through, something that can be picked up, compared, reused.
 
 ## Concepts, concept sets, vocabularies
 

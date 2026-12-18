@@ -75,7 +75,7 @@ SPLectrum's own vocabulary, across the [seed](/seed/), [Reality](/reality/), lan
 
 <span id="language">**Language**</span> *(seed, P1)* — Used in two senses that belong together. As the [medium](#medium), a language is the carrier encoding: natural language with its grammar, mathematics with its notation. And language points to the totality of the [language games](#language-game) played on that carrier. Only a line can be sent: the carrier is linear. In the seed's original wording, a language at its smallest is a language game unit.
 
-<span id="language-game">**Language game**</span> *(seed, language)* — The unit of language in motion: a set of [concepts](#concept) in play, its [algorithm](#algorithm) running. Its concept set is a subset of a [vocabulary](#vocabulary); a vocabulary spans many games. The term is Wittgenstein's (see [borrowed terms](#language-game-wittgenstein)); the sense here is SPLectrum's.
+<span id="language-game">**Language game**</span> *(seed, language)* — The unit of language in motion: a set of [concepts](#concept) in play, its [algorithm](#algorithm) running. Its concept set is a subset of a [vocabulary](#vocabulary); a vocabulary spans many games. Within a game a word's use is settled in practice; formalised, it is locked to one concept flavour. The term is Wittgenstein's (see [borrowed terms](#language-game-wittgenstein)); the sense here is SPLectrum's.
 
 <span id="learning">**Learning**</span> *(seed, language)* — [Retention](#retention) flowing into understanding: what was kept shapes what comes next, the [continuation](#continuation).
 
@@ -129,7 +129,7 @@ SPLectrum's own vocabulary, across the [seed](/seed/), [Reality](/reality/), lan
 
 <span id="understanding">**Understanding**</span> *(seed, P2)* — [Knowledge](#knowledge) in play: the same structure, its relations exercised, the language game running. A held structure is understanding to the extent it can be put in play: knowledge repeats, understanding generates for cases it has not met.
 
-<span id="vocabulary">**Vocabulary**</span> *(language)* — Concepts made explicit, at rest: a whole way of talking, wider than any one game. A vocabulary spans many [language games](#language-game); each game's [concept set](#concept-set) is a subset of it. How games and vocabularies relate in detail is still open. The word is used as Rorty uses it, for a whole way of talking (see [borrowed terms](#vocabulary-rorty)); that a vocabulary spans many games is SPLectrum's step. See [What is a vocabulary?](/vocabulary/concepts/what-is-a-vocabulary/).
+<span id="vocabulary">**Vocabulary**</span> *(language)* — Concepts made explicit, at rest: a whole way of talking, wider than any one game. A vocabulary spans many [language games](#language-game); each game's [concept set](#concept-set) is a subset of it. Language games are activities, like [Wittgenstein's](#language-game-wittgenstein) examples; vocabularies are whole ways of talking, in [Rorty's](#vocabulary-rorty) sense. Rorty runs the two words together; SPLectrum separates them. Within a language game a word's use is settled in practice, as sharp as that game needs; formalised, it becomes locked to one concept flavour. Across a vocabulary the same word carries a family of uses, one per game. How games and vocabularies relate in detail is still open. See [What is a vocabulary?](/vocabulary/concepts/what-is-a-vocabulary/).
 
 <span id="wider-landscape">**Wider landscape**</span> *(positioning)* — SPLectrum-coloured reports on subject matter, most often a meta subject: SPLectrum's reading of what the neutral pages report.
 
@@ -155,7 +155,7 @@ Terms from other thinkers that the seed leans on, as they are used on [the seed 
 
 <span id="differentiation-fichte">**Differentiation (Fichte)**</span> *(P0)* — The act through which being comes into existence ([Fichte](https://plato.stanford.edu/entries/johann-fichte/)): the cut that separates being from not-being.
 
-<span id="language-game-wittgenstein">**Language game (Wittgenstein)**</span> *(P1)* — A bounded activity of language use with its own rules and participants: meaning arises from use, not from definitions ([Wittgenstein](/positioning/persons/w/wittgenstein/), *Philosophical Investigations*). SPLectrum's own sense is under [language game](#language-game).
+<span id="language-game-wittgenstein">**Language game (Wittgenstein)**</span> *(P1)* — An activity of language use with its own rules and participants, such as giving orders or reporting an event; use is settled in practice, not bounded everywhere by rules: meaning arises from use, not from definitions ([Wittgenstein](/positioning/persons/w/wittgenstein/), *Philosophical Investigations*). SPLectrum's own sense is under [language game](#language-game).
 
 <span id="metanarrative">**Metanarrative**</span> *(P4)* — An overarching account that would subordinate other language games. The seed denies any metanarrative ([Lyotard](https://plato.stanford.edu/entries/lyotard/)).
 
@@ -165,6 +165,6 @@ Terms from other thinkers that the seed leans on, as they are used on [the seed 
 
 <span id="view-from-nowhere">**View from nowhere**</span> *(P2)* — The perspective the seed denies: no outside view, no observer-free reality.
 
-<span id="vocabulary-rorty">**Vocabulary (Rorty)**</span> *(language)* — The words a way of talking runs on, such as the "final vocabulary" a person currently uses; vocabularies that Rorty, with Davidson and Wittgenstein, treats as "more like alternative tools than like bits of a jigsaw puzzle" ([Rorty](/positioning/persons/r/rorty/), *Contingency, Irony, and Solidarity*, 1989, pp. 73, 11). SPLectrum's own sense is under [vocabulary](#vocabulary).
+<span id="vocabulary-rorty">**Vocabulary (Rorty)**</span> *(language)* — A whole way of talking. Turning to "vocabularies as wholes", Rorty considers "examples of alternative language games—the vocabulary of ancient Athenian politics versus Jefferson's, the moral vocabulary of Saint Paul versus Freud's": for him the two words run together. A person's "final vocabulary" is the set of words they use to justify their lives; vocabularies are "more like alternative tools than like bits of a jigsaw puzzle", as he says Davidson and Wittgenstein treat them ([Rorty](/positioning/persons/r/rorty/), *Contingency, Irony, and Solidarity*, 1989, pp. 5, 73, 11). SPLectrum's own sense is under [vocabulary](#vocabulary).
 
 <span id="ways-of-worldmaking">**Ways of worldmaking**</span> *(P4)* — Multiple versions rather than one true description ([Goodman](https://plato.stanford.edu/entries/goodman/)).

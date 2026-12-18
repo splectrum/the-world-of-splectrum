@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-10-13
+lastmod: 2026-12-18
 title: "Category Theory"
 description: "The branch of mathematics that studies structure through relationships rather than through internal composition — objects known entirely by their arrows."
 ---
@@ -29,7 +29,7 @@ What began as a working tool for algebraic topologists turned out to apply far m
 
 **The Yoneda Lemma.** One of category theory's deepest and most-used results. It states that the totality of an object's relationships — the way every other object in the category maps into it — is a complete characterisation of that object. Two objects whose pattern of relationships matches throughout the category are isomorphic. There is no hidden essence behind the arrows; the relational profile is the object. Yoneda is what makes category theory's relational stance not just a slogan but a theorem.
 
-**Higher categories.** Once natural transformations are admitted as arrows between functors, the same construction can be iterated. A 2-category has objects, arrows between them, and arrows between those arrows. The pattern continues: n-categories and, in the limit, ∞-categories. Each level allows finer articulation of how things relate — relations between relations, comparisons between comparisons, indefinitely up. Higher category theory is now a substantial subfield in its own right, central to homotopy type theory and to recent foundational programmes.
+**Higher categories.** Once natural transformations are admitted as arrows between functors, the same construction can be iterated. A 2-category has objects, arrows between them, and arrows between those arrows. The pattern continues: n-categories and, in the limit, ∞-categories. Each level allows finer articulation of how things relate — relations between relations, comparisons between comparisons, indefinitely up. Higher category theory is now a substantial subfield in its own right, closely tied to homotopy type theory and to recent foundational programmes.
 
 ## Where it lives now
 
@@ -41,6 +41,6 @@ In computer science, it underwrites the semantics of typed functional programmin
 
 In theoretical physics, monoidal and higher categories appear in topological quantum field theory and in categorical formulations of quantum mechanics.
 
-In linguistics, [Joachim Lambek](https://en.wikipedia.org/wiki/Joachim_Lambek)'s categorial grammar and the [DisCoCat](https://en.wikipedia.org/wiki/DisCoCat) programme apply categorical methods to syntax and meaning.
+In linguistics, [Joachim Lambek](https://en.wikipedia.org/wiki/Joachim_Lambek) gave his 1958 calculus of syntactic types (categorial grammar, where "category" means grammatical type) a category-theoretic reading in 1968, and the [DisCoCat](https://en.wikipedia.org/wiki/DisCoCat) programme (2010) composes word meanings along his later pregroup grammars.
 
 In philosophy, debates around category theory continue — particularly the question of whether categorical foundations replace, complement, or merely re-express set-theoretic ones, and what to make of structuralism in the light of categorical practice.
