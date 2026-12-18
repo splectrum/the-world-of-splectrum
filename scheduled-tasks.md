@@ -19,7 +19,9 @@ Lives in `plan/`, one folder per topic; discussion captures not yet placed go to
 
 ## Research
 
-**Order of work (state 2026-12-12):** next: Walter Benjamin · then 1. Life (active) · 2. AI · 3. Language (with the Language, Vocabulary and Tools sections) · 4. Cognition continued · 5. Real Life's remainder.
+**Order of work (state 2026-12-18):** next: Why a cathedral · then 1. Life (active) · 2. AI · 3. Language (with the Language, Vocabulary and Tools sections) · 4. Cognition continued · 5. Real Life's remainder.
+
+- [ ] **Why a cathedral** — `plan/why-a-cathedral/` (Jules, 2026-12-18, the next piece of work): `why-a-cathedral-1.md`, the capture (anchors: Terilla and Bradley's work, the model finding a solution algorithm; the speculative chain continuation → algorithm → concepts; the theories of meaning to check), and `plan.md`: the research round, then the positioning to back the anchors (category theory of language, how neural networks learn, persons to decide), close affinity, reality, then the follow-on post "Why a cathedral?".
 
 - [ ] **Walter Benjamin** — the post. The person page and its ripple are done (2026-12-16). `plan/benjamin/benjamin-work.md` holds the line as discussed (bread, the pure language, the camera or new images), with `benjamin-research.md` until the post is written; the kinship thread from the belonging plan to point toward.
 
@@ -34,7 +36,7 @@ Lives in `plan/`, one folder per topic; discussion captures not yet placed go to
 
 - [ ] **Cognition continued** — `plan/cognition-continued/`: knowledge on the coin, common understanding as a shared language, two unwritten cognition-revolution posts.
 
-- [ ] **Category theory strand** — planned 2026-12-15, in this order: (1) CT person pages; (2) the CT subject (`/positioning/subjects/c/ct/`, now one page): a skeleton hub filled in by section and split into pieces by weight, the applied branch (language: Lambek, DisCoCat, Bradley, Terilla and Vlassopoulos, magnitude, the nucleus) growing first; the pattern to record in `process/page-structure.md` once agreed, and the same pattern proposed for the AI doorway; (3) the work of Bradley and Terilla. LLMs brought in where needed. Research notes: `submissions/category-theory-llms-research.md`, `submissions/person-candidates-research.md`, `submissions/bradley-meaning-as-relations.md`.
+- [ ] **Category theory strand** — planned 2026-12-15, in this order (its language branch now goes with Why a cathedral, `plan/why-a-cathedral/plan.md`): (1) CT person pages; (2) the CT subject (`/positioning/subjects/c/ct/`, now one page): a skeleton hub filled in by section and split into pieces by weight, the applied branch (language: Lambek, DisCoCat, Bradley, Terilla and Vlassopoulos, magnitude, the nucleus) growing first; the pattern to record in `process/page-structure.md` once agreed, and the same pattern proposed for the AI doorway; (3) the work of Bradley and Terilla. LLMs brought in where needed. Research notes: `submissions/category-theory-llms-research.md`, `submissions/person-candidates-research.md`, `submissions/bradley-meaning-as-relations.md`.
 
 ### Not yet scheduled
 
