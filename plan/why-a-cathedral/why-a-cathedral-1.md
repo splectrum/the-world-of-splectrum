@@ -150,6 +150,25 @@ Bradley's line takes one step in weight, none up or along.
 
 [A] Settled: the central position of the category theory subject, with satellite subjects branching off.
 
+## S8. Homotopy type theory, and the order of the climb
+
+All [U] until the researcher round (2026-12-18, from discussion).
+
+[S] **What it is.** Set-theoretic foundations make equality strict (the same elements), while mathematicians work "up to isomorphism". In Martin-Löf type theory (1970s) "a equals b" is itself a type, whose members are the ways of identifying a with b. Voevodsky, and independently Awodey and Warren (about 2006–2009), read this geometrically: a type is a space, an identification is a path, an identification of identifications is a path between paths, and so on up. Sameness has structure: two things can be the same in several ways, and the ways can be compared. Voevodsky's **univalence** axiom: equivalence is equivalent to identity; whatever holds of one structure holds of any equivalent one, and nothing can be said that tells equivalent structures apart: structuralism in the foundation. Standard text: *Homotopy Type Theory: Univalent Foundations of Mathematics* (Institute for Advanced Study, 2013).
+
+[S] **Why it fits.** Yoneda completed: known by its relations becomes the same as whatever has the same relations. Up made exact: paths between paths are comparisons between comparisons, the seed page's P3 and P4 as a working foundation. Sameness shown, not given: every identity is a route that has to be constructed, close to "is like". Proofs are procedures (Curry–Howard): to prove is to construct, which touches the algorithm anchor. Limits: a minority foundation; univalence has computational content only in cubical type theory (Cohen, Coquand, Huber, Mörtberg, about 2015–2018); it goes up only, with no weight, probability or time.
+
+[S] **If Lean had univalence.** Not an addition but a rebuild: Lean's equality is proof-irrelevant, one way to be equal, and univalence contradicts that (true/false is equivalent to itself in two ways, by identity and by swapping, which univalence makes two identities). Lean 2 had an experimental homotopy type theory mode, dropped in Lean 3. Gained: transport for free, isomorphic structures equal, the mathematician's informal "equal" for "canonically isomorphic" made correct (Buzzard has written on Grothendieck's use of equality); spaces with higher sameness, homotopy theory done directly. Lost: global choice (an operator picking an element from any non-empty type contradicts univalence), on which mathlib's classical style rests; speed and computation; familiarity. Reading: Lean chose the strict "is", univalence makes sameness relational, and what it must give up is picking one representative among equals, which is like P4's none privileged in principle.
+
+[A] For us category theory is hands-on; homotopy type theory is an abstract layer that only makes sense once there is clarity with the hands-on.
+
+[S] Agreed, with two refinements. Formally it is a foundation, below as much as above; abstract for us because the material it would organise (comparisons between comparisons) does not exist yet, not because it is abstract in itself. And a hands-on step comes between: comparing two concrete categories built from data (two models, two corpora), the first arrow between arrows (the Indra paper compares relational profiles across separately trained models, `submissions/category-theory-llms-research.md` § 1.8). The order of the climb:
+1. **Enriched, one level, hands-on:** the Bradley–Terilla line, with data.
+2. **Comparing two concrete categories:** the first step up, still with data; subjects comparing (P3) in practice.
+3. **Higher levels and homotopy type theory:** when there are comparisons of comparisons to organise.
+
+Meanwhile one idea serves as orientation, not as a tool: sameness is a route, not a given.
+
 ---
 
 # Part III: Context, to check
