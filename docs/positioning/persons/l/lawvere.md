@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-05-28
+lastmod: 2026-12-18
 title: "F. William Lawvere (1937–2023)"
 description: "American mathematician of categorical foundations: the elementary theory of the category of sets, elementary topos theory, and conceptual mathematics."
 ---
@@ -27,6 +27,9 @@ Lawvere proposed that category theory can serve as the foundation of mathematics
 
 **Categorical logic.** Lawvere's programme treats logical operations (conjunction, disjunction, implication, quantification) as categorical constructions (products, coproducts, exponentials, adjoints to substitution). The identification is precise: the logical connectives are the structural operations of certain categories (toposes, hyperdoctrines). This makes logic a branch of category theory — or, equivalently, makes category theory a branch of logic. The programme has been developed by Lawvere, [Joachim Lambek](https://en.wikipedia.org/wiki/Joachim_Lambek), and others into a mature field (categorical logic, categorical proof theory) that connects type theory, programming-language semantics, and the foundations of mathematics.
 
+
+**Metric spaces as categories** (1973). In "Metric spaces, generalized logic, and closed categories" Lawvere showed that a metric space can be regarded as a category whose hom-values are distances, the triangle inequality serving as the composition law, so that "by specializing the constructions and theorems of general category theory we can deduce a large part of general metric space theory". None of his results needed the usual further axioms (symmetry, finite distances, zero distance only between equal points). In "Taking categories seriously" (1986) he called Isbell conjugation "an extremely fundamental construction in enriched category theory" and took it as a first step toward the duality between space and quantity.
+
 ---
 
 ## Adjointness and conceptual mathematics
@@ -45,6 +48,8 @@ The "conceptual mathematics" programme was Lawvere's broader vision: that catego
 - Lawvere, F. W., "An Elementary Theory of the Category of Sets," *Proceedings of the National Academy of Sciences* 52 (1964) — ETCS
 - Lawvere, F. W., "Diagonal Arguments and Cartesian Closed Categories," *Lecture Notes in Mathematics* 92 (1969) — the fixed-point theorem unifying diagonal arguments
 - Lawvere, F. W., "Quantifiers and Sheaves," *Actes du Congrès International des Mathématiciens, Nice* (1970) — elementary toposes, categorical logic
+- Lawvere, F. W., "Metric Spaces, Generalized Logic, and Closed Categories," *Rendiconti del Seminario Matematico e Fisico di Milano* 43 (1973; reprinted *Reprints in Theory and Applications of Categories* 1, 2002) — metric spaces as enriched categories
+- Lawvere, F. W., "Taking Categories Seriously," *Revista Colombiana de Matemáticas* 20 (1986; reprinted *Reprints in Theory and Applications of Categories* 8, 2005) — Isbell conjugation, space and quantity
 - Lawvere, F. W., & Schanuel, S., *Conceptual Mathematics: A First Introduction to Categories* (Cambridge, 1997; 2nd ed. 2009) — the introductory account
 - Lawvere, F. W., & Rosebrugh, R., *Sets for Mathematics* (Cambridge, 2003) — ETCS developed as a working foundation
 

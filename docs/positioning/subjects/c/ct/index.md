@@ -2,34 +2,32 @@
 layout: default
 lastmod: 2026-12-18
 title: "Category Theory"
-description: "The branch of mathematics that studies structure through relationships rather than through internal composition — objects known entirely by their arrows."
+description: "The branch of mathematics that studies structure through relationships: what it is, enriched and higher categories, language, and where it lives now."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Category Theory
 
 # Category Theory
 
-Category theory is the branch of mathematics that studies structure through relationships rather than through internal composition. Where set theory begins with elements and their membership, category theory begins with arrows — the ways objects relate to one another. An object has no interior; it is characterised entirely by its morphisms.
+Category theory is the branch of mathematics that studies structure through relationships rather than through internal composition. Where set theory begins with elements and their membership, category theory begins with arrows — the ways objects relate to one another. One of its deepest results, the Yoneda lemma, says that an object is completely characterised by its relationships to all the others.
 
 It is now used across mathematics, logic, computer science, theoretical physics, and increasingly in linguistics and philosophy.
 
-## Origins
+## What is category theory?
 
-Category theory was developed in the 1940s by [Samuel Eilenberg](/positioning/persons/e/eilenberg/) and [Saunders Mac Lane](/positioning/persons/m/mac-lane/) as a way of tracking structural relationships in algebraic topology. They needed precise language for what it meant to say that one mathematical construction behaves the same way as another in a different setting. The notion of a natural transformation was their starting point; categories and functors followed as the supporting machinery.
+- **[What is category theory?](/positioning/subjects/c/ct/what-is-category-theory/)** — its origins with Eilenberg and Mac Lane in the 1940s, and the core ideas: categories, functors, natural transformations and the Yoneda lemma.
 
-What began as a working tool for algebraic topologists turned out to apply far more widely. By the 1960s, with the work of [F. William Lawvere](/positioning/persons/l/lawvere/) and [Alexander Grothendieck](/positioning/persons/g/grothendieck/), category theory had become a framework in its own right — a language for studying mathematical structure across domains, and eventually a candidate foundation for mathematics itself.
+## Enriched category theory
 
-## Core ideas
+In an ordinary category, between two objects there is a set of arrows. In an enriched category that set is replaced by an object of some other kind: an abelian group, a vector space, or simply a value — yes or no (orderings), a distance, a probability. Enriched categories were developed in the mid-1960s; Kelly traces their advocacy in print to [Saunders Mac Lane](/positioning/persons/m/mac-lane/)'s Boulder lectures of 1963, followed by Linton, Kelly, Bénabou, and Eilenberg and Kelly. [F. William Lawvere](/positioning/persons/l/lawvere/) showed in 1973 that a metric space can be regarded as such a category, so that "by specializing the constructions and theorems of general category theory we can deduce a large part of general metric space theory" ("Metric spaces, generalized logic, and closed categories"). [Max Kelly](https://en.wikipedia.org/wiki/Max_Kelly)'s *Basic Concepts of Enriched Category Theory* (1982) answered the lack of any "connected account of the theory". The Yoneda lemma holds in an enriched form. Isbell conjugation, which Lawvere called "an extremely fundamental construction in enriched category theory" ("Taking categories seriously", 1986), turns a profile by arrows in into a profile by arrows out, and back.
 
-**Categories.** A category consists of objects, arrows (morphisms) between them, a rule for composing arrows, and an identity arrow for each object. The objects have no internal structure visible to the apparatus; everything that can be said lives in the arrows.
+## Higher categories
 
-**Functors.** A functor is a structure-preserving map between categories. It sends objects to objects and arrows to arrows, respecting composition and identity. A functor cannot invent a morphism in the target category that has no basis in the source — its work is to carry structure across, not to create it.
+Once natural transformations are admitted as arrows between functors, the same construction can be iterated. A 2-category has objects, arrows between them, and arrows between those arrows. The pattern continues: n-categories and, in the limit, ∞-categories. Each level allows finer articulation of how things relate — relations between relations, comparisons between comparisons, indefinitely up. Higher category theory is now a substantial subfield in its own right, closely tied to homotopy type theory and to recent foundational programmes.
 
-**Natural transformations.** A way of comparing functors. A natural transformation is a systematic family of arrows relating one functor to another, coherent in the way they sit across the source category. With objects, functors, and natural transformations in place, category theory begins to look at itself: arrows between arrows, the mathematics of mathematics.
+## Category theory of language
 
-**The Yoneda Lemma.** One of category theory's deepest and most-used results. It states that the totality of an object's relationships — the way every other object in the category maps into it — is a complete characterisation of that object. Two objects whose pattern of relationships matches throughout the category are isomorphic. There is no hidden essence behind the arrows; the relational profile is the object. Yoneda is what makes category theory's relational stance not just a slogan but a theorem.
-
-**Higher categories.** Once natural transformations are admitted as arrows between functors, the same construction can be iterated. A 2-category has objects, arrows between them, and arrows between those arrows. The pattern continues: n-categories and, in the limit, ∞-categories. Each level allows finer articulation of how things relate — relations between relations, comparisons between comparisons, indefinitely up. Higher category theory is now a substantial subfield in its own right, closely tied to homotopy type theory and to recent foundational programmes.
+[Joachim Lambek](https://en.wikipedia.org/wiki/Joachim_Lambek)'s 1958 calculus of syntactic types (categorial grammar, where "category" means grammatical type) received a category-theoretic reading from Lambek himself in 1968; his pregroup grammars followed in 1999. The [DisCoCat](https://en.wikipedia.org/wiki/DisCoCat) programme (Coecke, Sadrzadeh and Clark, 2010) composes distributional word meanings along those grammars. A third line starts from text statistics. Tai-Danae Bradley, John Terilla and Yiannis Vlassopoulos treat texts as a category whose arrows carry the probability that one text extends another: an [enriched category](/positioning/subjects/c/ct/#enriched-category-theory) that, in their words, "describes what goes with what" ([2021](https://arxiv.org/abs/2106.07890)). In 2024 Bradley, Juan Luis Gastaldi and Terilla took a table of words against their contexts: the round trip between the two sides (Isbell conjugation) has fixed points, the nucleus, which for a yes-or-no table are the formal concepts of formal concept analysis; graded values are the programme they set out. They argued that this mathematics supports "a return to a structuralist approach to language", against the view, which they cite from Emily Bender and Alexander Koller, that meaning is the relation between a linguistic form and communicative intent ([*Notices of the AMS*](https://doi.org/10.1090/noti2868)).
 
 ## Where it lives now
 
@@ -41,6 +39,6 @@ In computer science, it underwrites the semantics of typed functional programmin
 
 In theoretical physics, monoidal and higher categories appear in topological quantum field theory and in categorical formulations of quantum mechanics.
 
-In linguistics, [Joachim Lambek](https://en.wikipedia.org/wiki/Joachim_Lambek) gave his 1958 calculus of syntactic types (categorial grammar, where "category" means grammatical type) a category-theoretic reading in 1968, and the [DisCoCat](https://en.wikipedia.org/wiki/DisCoCat) programme (2010) composes word meanings along his later pregroup grammars.
+In linguistics, see [category theory of language](/positioning/subjects/c/ct/#category-theory-of-language).
 
 In philosophy, debates around category theory continue — particularly the question of whether categorical foundations replace, complement, or merely re-express set-theoretic ones, and what to make of structuralism in the light of categorical practice.

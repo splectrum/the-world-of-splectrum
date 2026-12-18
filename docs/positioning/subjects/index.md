@@ -26,7 +26,7 @@ These are subjects of importance to SPLectrum, referenced within the site.
 
 ## C
 
-- [Category theory](/positioning/subjects/c/ct/) · mathematics<span class="kw">structure through relationships rather than internal composition — objects known entirely by their arrows</span>
+- [Category theory](/positioning/subjects/c/ct/) · mathematics<span class="kw">structure through relationships rather than internal composition — objects known entirely by their arrows; the Yoneda lemma, enriched and higher categories, category theory of language</span>
 - [Cognition](/positioning/subjects/c/cognition/) · meta subject<span class="kw">the resources addressing the process of acquiring knowledge and understanding through experience — philosophy, biology, psychology, growing as facets are taken up</span>
 - [Complex adaptive systems](/positioning/subjects/c/complex-adaptive-systems/) · cross-disciplinary<span class="kw">locally interacting agents producing global order: Holland, Kauffman, Gell-Mann, Santa Fe Institute</span>
 - [Constructivism](/positioning/subjects/c/constructivism/) · epistemology, psychology of learning<span class="kw">knowledge built by the knower to fit experience, not to mirror reality — Piaget's genetic epistemology, von Glasersfeld's radical version, viability not truth, the trivial and social variants, the solipsism charge</span>
