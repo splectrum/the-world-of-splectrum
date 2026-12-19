@@ -27,7 +27,6 @@ Lawvere proposed that category theory can serve as the foundation of mathematics
 
 **Categorical logic.** Lawvere's programme treats logical operations (conjunction, disjunction, implication, quantification) as categorical constructions (products, coproducts, exponentials, adjoints to substitution). The identification is precise: the logical connectives are the structural operations of certain categories (toposes, hyperdoctrines). This makes logic a branch of category theory — or, equivalently, makes category theory a branch of logic. The programme has been developed by Lawvere, [Joachim Lambek](https://en.wikipedia.org/wiki/Joachim_Lambek), and others into a mature field (categorical logic, categorical proof theory) that connects type theory, programming-language semantics, and the foundations of mathematics.
 
-
 **Metric spaces as categories** (1973). In "Metric spaces, generalized logic, and closed categories" Lawvere showed that a metric space can be regarded as a category whose hom-values are distances, the triangle inequality serving as the composition law, so that "by specializing the constructions and theorems of general category theory we can deduce a large part of general metric space theory". None of his results needed the usual further axioms (symmetry, finite distances, zero distance only between equal points). In "Taking categories seriously" (1986) he called Isbell conjugation "an extremely fundamental construction in enriched category theory" and took it as a first step toward the duality between space and quantity.
 
 ---

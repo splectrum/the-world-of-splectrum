@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-05-28
+lastmod: 2026-12-18
 title: "Saunders Mac Lane (1909–2005)"
 description: "Saunders Mac Lane, American mathematician, created category theory with Eilenberg and wrote its textbook, Categories for the Working Mathematician."
 ---
@@ -24,6 +24,8 @@ The collaboration with Eilenberg began in the early 1940s and produced the found
 Mac Lane's subsequent contributions developed the framework:
 
 **Coherence theorems.** When mathematical structures come with operations that satisfy equations only "up to isomorphism" (not on the nose but through specified isomorphisms), the question arises: are the isomorphisms themselves coherent — do they satisfy the equations they should? Mac Lane's coherence theorems for monoidal categories showed that they do, under appropriate conditions. The coherence machinery became essential for the categorical treatment of tensor products, braided categories, and the higher-categorical structures that now pervade algebraic topology and theoretical physics.
+
+**Enriched categories.** In [Max Kelly](https://en.wikipedia.org/wiki/Max_Kelly)'s account Mac Lane was "perhaps the first to advocate in print the study of enriched categories", in a paper of 1965 from his Colloquium Lectures at Boulder in 1963: categories in which the arrows between two objects form an object of some other chosen kind (see [enriched category theory](/positioning/subjects/c/ct/enriched-category-theory/)).
 
 **Categories for the Working Mathematician** (1971; 2nd ed. 1998). The textbook that taught category theory to a generation. Its intended audience — "the working mathematician" who needs categorical tools without being a specialist in foundations — set the pedagogical standard. The book covers categories, functors, natural transformations, limits and colimits, adjunctions, monads (triples), and abelian categories. Its influence is partly in what it includes and partly in what it frames as central: the adjoint-functor concept, which Mac Lane (following [Lawvere](/positioning/persons/l/lawvere/) and [Daniel Kan](https://en.wikipedia.org/wiki/Daniel_Kan)) regarded as the key unifying idea.
 

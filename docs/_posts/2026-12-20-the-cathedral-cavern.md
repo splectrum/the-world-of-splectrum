@@ -6,7 +6,7 @@ date: 2026-12-20
 lastmod: 2026-12-18
 labels: [formalisation, philosophy]
 status: draft
-words: 665
+words: 658
 ---
 <img src="https://images.unsplash.com/photo-1464809142576-df63ca4ed7f0?q=80&w=700&h=460&auto=format&fit=crop&crop=focalpoint&fp-y=0.36" alt="The Cathedral Cavern" />
 
@@ -14,7 +14,7 @@ When I started with the seed principles about a year ago, I was tentatively expl
 
 Recently my focus returned to category theory. I was travelling a path touching on cognition, [assembly theory](/positioning/subjects/a/assembly-theory/), [Rovelli](/positioning/persons/r/rovelli/)'s *On the Equality of All Things* and AI, and I stumbled across Tai-Danae Bradley.
 
-Apart from her work, she is an interesting person in her own right, an effective communicator, as her long-running blog [Math3ma](https://www.math3ma.com/) shows. She started the blog in 2015 as a graduate student "fighting through the fog" of mathematical jargon. It has grown to well over a hundred posts, illustrated with drawings she makes "by hand with pen and paper". What it deals with is a mix: topology and measure theory, category theory, entropy, linear algebra for machine learning and, more recently, language. She brings these together, and explains them as she goes: a long, patient effort to make hard subjects walkable.
+Apart from her work, she is an interesting person in her own right, an effective communicator, as her long-running blog [Math3ma](https://www.math3ma.com/) shows. She started the blog in 2015 as a graduate student pushing through the dense fog of mathematical jargon. It has grown to well over a hundred posts, illustrated with drawings. What it deals with is a mix: topology and measure theory, category theory, entropy, linear algebra for machine learning and, more recently, language. She brings these together, and explains them as she goes: a long, patient effort to make hard subjects walkable.
 
 Her own path is a mix too. She came to City College of New York to play basketball, until a Calculus III teacher turned her towards mathematics, and she left with a degree in mathematics and physics. The same mix runs through her work: a PhD under John Terilla at the CUNY Graduate Center called *At the Interface of Algebra and Statistics*, sequences modelled as quantum states with the physicist Miles Stoudenmire, and mathematics turned on the language models everyone is talking about.
 

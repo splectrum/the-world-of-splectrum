@@ -1,8 +1,8 @@
 ---
 layout: default
-lastmod: 2026-12-18
+lastmod: 2026-12-19
 title: "What Is Category Theory?"
-description: "Category theory's origins with Eilenberg and Mac Lane, and its core ideas: categories, functors, natural transformations, the Yoneda lemma."
+description: "Category theory's origins and core ideas: categories, functors, natural transformations, the Yoneda lemma, higher categories, homotopy type theory."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Category Theory](/positioning/subjects/c/ct/) > What Is Category Theory?
@@ -27,4 +27,8 @@ What began as a working tool for algebraic topologists turned out to apply far m
 
 **The Yoneda Lemma.** One of category theory's deepest and most-used results. It states that the totality of an object's relationships — the way every other object in the category maps into it — is a complete characterisation of that object. Two objects whose pattern of relationships matches throughout the category are isomorphic. There is no hidden essence behind the arrows; the relational profile is the object. Yoneda is what makes category theory's relational stance not just a slogan but a theorem.
 
-**Higher categories.** Once natural transformations are admitted as arrows between functors, the same construction can be iterated: arrows between arrows, and so on up. See [higher categories](/positioning/subjects/c/ct/#higher-categories) on the subject page.
+## Higher categories
+
+Once natural transformations are admitted as arrows between functors, the same construction can be iterated. A 2-category has objects, arrows between them, and arrows between those arrows. The pattern continues: n-categories and, in the limit, ∞-categories. Each level allows finer articulation of how things relate — relations between relations, comparisons between comparisons, indefinitely up. Higher category theory is now a substantial subfield in its own right, closely tied to homotopy type theory and to recent foundational programmes.
+
+**Homotopy type theory.** In Martin-Löf's type theory (1970s), "a equals b" is itself a type, whose elements are the ways of identifying a with b. Around 2006, in independent work inspired by Hofmann and Streicher's earlier groupoid interpretation, Steve Awodey and Michael Warren, and [Vladimir Voevodsky](https://en.wikipedia.org/wiki/Vladimir_Voevodsky), read this geometrically: a type is a space, an identification a path, an identification of identifications a path between paths, so that types behave as ∞-groupoids. Voevodsky's univalence axiom is, as the [*Homotopy Type Theory*](https://homotopytypetheory.org/book/) book (2013) states it, "(A = B) ≃ (A ≃ B)": "identity is equivalent to equivalence". The book calls the reading "equivalent types are identical" "somewhat misleading": univalence expands the notion of identity until it coincides with the unchanged notion of equivalence. With it, properties and constructions are transported along any equivalence; a result such as "every fully faithful and essentially surjective functor is an equivalence of categories", which in set theory is equivalent to the axiom of choice, becomes "just true". Univalence rules out a global choice operator and excluded middle for all types, while excluded middle for propositions and the axiom of choice for sets remain consistent with it. Cubical type theory makes univalence a theorem with computational content. The proof assistant Lean takes equality the other way: its language reference states that "two mathematical objects cannot be equal in different ways". Kevin Buzzard, reading Grothendieck's use of "equal" for "canonically isomorphic", judges set-theoretic equality too strong and univalent identity "too weak (things can be equal in more than one way, in contrast to Grothendieck's usage of the term)". Awodey states a "Principle of Structuralism: Isomorphic objects are identical", and holds that univalence gives the foundation "a distinctly structural character". In 2013 the book expected homotopy type theory to be the internal language of higher toposes, noting that "details remain to be worked out".

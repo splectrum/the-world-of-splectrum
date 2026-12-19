@@ -33,6 +33,8 @@ Category theory's power is its generality — the same language applies to algeb
 
 The programme was initially regarded by many mathematicians as "abstract nonsense" — a label that was sometimes affectionate and sometimes not. The abstract apparatus proved indispensable: by the 1960s, [Grothendieck](/positioning/persons/g/grothendieck/)'s refounding of algebraic geometry was built on categorical language, and the framework had spread into algebra, logic, topology, and eventually into computer science and theoretical physics. The foundational question — whether category theory can replace set theory as the foundation of mathematics — was raised by [Lawvere](/positioning/persons/l/lawvere/) in the 1960s.
 
+**Enriched categories.** Later, with [Max Kelly](https://en.wikipedia.org/wiki/Max_Kelly), Eilenberg wrote "Closed Categories" (La Jolla conference, 1965; published 1966), one of the early accounts of enriched categories (see [enriched category theory](/positioning/subjects/c/ct/enriched-category-theory/)).
+
 ---
 
 ## The Eilenberg-Steenrod axioms
