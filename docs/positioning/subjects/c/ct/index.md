@@ -1,8 +1,8 @@
 ---
 layout: default
-lastmod: 2026-12-18
+lastmod: 2026-12-19
 title: "Category Theory"
-description: "The branch of mathematics that studies structure through relationships: what it is, enriched and higher categories, language, and where it lives now."
+description: "The branch of mathematics that studies structure through relationships: what it is, enriched and higher categories, probability, language, where it lives."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Category Theory
@@ -21,6 +21,10 @@ It is now used across mathematics, logic, computer science, theoretical physics,
 
 - **[Enriched category theory](/positioning/subjects/c/ct/enriched-category-theory/)** — categories whose arrows carry values from a chosen base: truth values (orderings), distances (Lawvere's metric spaces, 1973), probabilities. Its origins in the 1960s and Kelly's book (1982), the enriched Yoneda lemma, and Isbell conjugation with its fixed points, the nucleus.
 
+## Probability and entropy
+
+- **[Probability and entropy](/positioning/subjects/c/ct/probability-and-entropy/)** — random processes as arrows (Lawvere, Giry), Markov categories for statistics (Fritz), Shannon entropy as the only well-behaved measure of information loss (Baez, Fritz and Leinster), and magnitude, a size of categories that meets diversity and entropy (Leinster).
+
 ## Higher categories
 
 - **[Higher categories](/positioning/subjects/c/ct/what-is-category-theory/#higher-categories)** — arrows between arrows, iterated: 2-categories, n-categories, ∞-categories; and homotopy type theory, where identity itself has structure and Voevodsky's univalence axiom widens identity to coincide with equivalence.
@@ -36,6 +40,8 @@ Category theory has settled into a working role across several disciplines.
 In mathematics, it provides shared vocabulary across algebra, topology, geometry, and logic. Topos theory — categories that behave like the category of sets — gives an alternative foundation for set-theoretic and logical work.
 
 In computer science, it underwrites the semantics of typed functional programming languages (Haskell's type system is overtly categorical), and it is the natural setting for denotational semantics and program logics.
+
+In probability and statistics, see [probability and entropy](/positioning/subjects/c/ct/probability-and-entropy/).
 
 In theoretical physics, monoidal and higher categories appear in topological quantum field theory and in categorical formulations of quantum mechanics.
 
