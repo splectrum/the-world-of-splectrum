@@ -10,3 +10,4 @@ Once a blog post is drafted, what happens to it is Jules's call: whether it is w
 - Posts parked on 2030 dates count as drafted.
 - Once a post is drafted, its supporting files (research notes, groundwork captures written for that post) can be deleted; git keeps them. Material in them that serves other open work moves to that work's file first.
 - Touch a post, its tweet or its description only when Jules asks.
+- Publication and deploy are Jules's too: don't track a post's publication day, remind about deploys, or offer to deploy; run a deploy only when Jules asks for one.
