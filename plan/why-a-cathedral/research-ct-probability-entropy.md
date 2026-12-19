@@ -215,3 +215,23 @@ Marking: **[C]** = checked against a source I opened, named by its key in the So
 - **S20** T. St C. Smithe, arXiv:2109.04461 and arXiv:2212.12538 abstracts.
 - **S21** C. Heunen, O. Kammar, S. Staton, H. Yang, "A Convenient Category for Higher-Order Probability Theory", arXiv:1701.02547 abstract (LICS 2017).
 - **S22** B. Fong, *Causal Theories: A Categorical Perspective on Bayesian Networks*, arXiv:1301.6201 abstract.
+
+---
+
+## Cold check (2026-12-19)
+
+A second researcher re-opened nearly every source. Bibliographic data match; these corrections apply over the note:
+
+- **Lawvere's sentence, two editions.** 1962 typescript (nLab scan): "the correct law **for** composition of conditional probabilities"; 2025 Lawvere Archive edition (p. 14): "This is the correct law **of** composition of conditional probabilities in physical and other situations." Quote the edition cited.
+- **Hill numbers.** Leinster (*Entropy and Diversity*, p. 115): "the Hill numbers are the result of taking either the Rényi entropies Hq or the q-logarithmic entropies Sq and converting them into effective numbers." Quote that or paraphrase.
+- **Giry:** "Ottawa, 1980" is nLab's, not Springer's (Springer: LNM 915, pp. 68–85, cites Lawvere's 1962 preprint). nLab's "allegedly a few minor analytically incorrect points" keeps "allegedly" (discard anyway).
+- **Magnitude:** Leinster's name for the Euler characteristic once generalised to enriched categories ("Rebaptizing Euler characteristic as 'magnitude'"); for ordinary categories the two coincide.
+- **Effective number:** the ecologists' standard term (MacArthur, Buzas and Gibson, Whittaker before Jost); Jost argued only effective numbers should be used.
+- **Havrda and Charvát:** Leinster's hedge stays ("seem to have first appeared"); report as his account.
+- **Lawvere's Moscow "Markov category":** "a very similar category, called the Markov category" (2025, p. 7): not "unrelated"; do not conflate with Fritz's.
+- **Diversity:** magnitude connects to *maximum* diversity of the similarity-sensitive generalisations of the Hill numbers, "in important families of cases".
+- **Entropy theorems:** "up to a constant multiple" (c(H(p) − H(q)); "a scalar multiple of this relative entropy").
+- **Bradley and Vigneaux:** the distance is d(x, y) = −ln π(y|x) between strings; the next-token distributions enter the result.
+- **Discard list adds:** the Giry–intelligence insinuation (Lawvere 2025 p. 7, repeated on nLab); keep Fritz's "apparently" for Čencov.
+- **Baudot and Bennequin:** the two phrases are [C] on the MiS preprint page.
+- **Plan item 4** had magnitude backwards ("a categorical measure built from entropies"): magnitude is a general size invariant; only in the Bradley–Vigneaux case does it come out as a sum of entropies.
