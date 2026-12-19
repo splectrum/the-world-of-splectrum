@@ -1,8 +1,8 @@
 ---
 layout: default
-lastmod: 2026-12-16
+lastmod: 2026-12-19
 title: "Structuralism"
-description: "Structuralism, meaning as difference: the movement that analysed language, culture and thought as systems of relations, and the post-structuralism it bred."
+description: "Structuralism, meaning as difference: language, culture and thought as systems of relations, post-structuralism, and a return argued from word embeddings."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Structuralism
@@ -33,6 +33,10 @@ Structuralism's own logic led beyond it. If meaning is differential, it is also 
 
 The commitment to relation over substance. Whether the structure is stable (classic structuralism) or dynamic and unstable (post-structuralism), meaning resides in the system of differences, not in the individual term. The word, the myth, the institution — none carries meaning in isolation.
 
+## Distributional methods and the structuralist claim
+
+Distributional methods, which take a word's meaning from the contexts it occurs in, have been tied back to structuralism. Magnus Sahlgren wrote in 2008 that they are "rooted, and thrive, in structuralist soil". [Juan Luis Gastaldi](/positioning/persons/g/gastaldi/) traces the line "through Harris's original distributionalism up to the structuralist conception of language of Saussure and Hjelmslev". He argued in 2021 that word embeddings work because they implicitly factorise a table of words against their contexts, and named the position behind them "the structuralist hypothesis": "the idea that meaning is the effect of structure". In 2024 [Tai-Danae Bradley](/positioning/persons/b/bradley-td/), Gastaldi and [John Terilla](/positioning/persons/t/terilla/), drawing formal concepts from such tables with the tools of category theory, argued that the mathematics supports "a return to a structuralist approach to language". The view they cite against it is Emily Bender and Alexander Koller's (2020): meaning as "the relation between a linguistic form and communicative intent", which a system trained on form alone cannot learn. The mathematics is on [Category Theory of Language](/positioning/subjects/c/ct/category-theory-of-language/#formal-concepts-from-the-nucleus), and the dispute under [the structuralist claim](/positioning/subjects/c/ct/category-theory-of-language/#the-structuralist-claim-and-the-view-it-argues-against).
+
 ---
 
 ## Where structuralism stops
@@ -43,7 +47,7 @@ The commitment to relation over substance. Whether the structure is stable (clas
 
 ## Persons
 
-[Saussure](/positioning/persons/s/saussure/) · [Lévi-Strauss](/positioning/persons/l/levi-strauss/) · [Jakobson](/positioning/persons/j/jakobson/) · [Barthes](/positioning/persons/b/barthes/) · [Derrida](/positioning/persons/d/derrida/) · [Lyotard](/positioning/persons/l/lyotard/)
+[Saussure](/positioning/persons/s/saussure/) · [Lévi-Strauss](/positioning/persons/l/levi-strauss/) · [Jakobson](/positioning/persons/j/jakobson/) · [Barthes](/positioning/persons/b/barthes/) · [Derrida](/positioning/persons/d/derrida/) · [Lyotard](/positioning/persons/l/lyotard/) · [Gastaldi](/positioning/persons/g/gastaldi/)
 
 See also: [Semiotics](/positioning/subjects/s/semiotics/) · [Deconstruction](/positioning/subjects/d/deconstruction/) · [Phenomenology](/positioning/subjects/p/phenomenology/)
 
