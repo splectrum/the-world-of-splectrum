@@ -5,7 +5,7 @@ title: "What is a language?"
 description: "SPLectrum's reading of a language: a carrier encoding, and the totality of the language games played on it, with vocabulary as their concepts at rest."
 ---
 
-[Home](/) > [Language](/language/) > [Concepts](/language/concepts/) > What is a language?
+[Home](/) > [Language](/language/) > What is a language?
 
 # What is a language?
 

@@ -11,7 +11,7 @@ description: "Language in SPLectrum's broadest sense. Natural, formal, software,
 
 If being implies language, language is wherever there is interaction — far beyond human communication, into all relational activity. Languages come in categories, each with its own vocabulary and grammar. None self-founding. All interrelational. All with equal standing in potential.
 
-**[What is a language?](/language/concepts/what-is-a-language/)** — SPLectrum's reading of a language.
+**[What is a language?](/language/what-is-a-language/)** — SPLectrum's reading of a language.
 
 Each of the kinds below is a language in that sense. The content varies by language; the relational structure is the common ground this section investigates.
 

@@ -19,7 +19,7 @@ Concepts do not stand alone. They take part in language games, with a role in ea
 
 ## The static view
 
-Vocabulary is the static view of what [language](/language/concepts/what-is-a-language/) shows from the dynamic view. A language game in play is its concepts in relation, operating, producing. A vocabulary is concepts seen at rest, across all the games that use them: what the concepts name, how they are bounded, what they distinguish.
+Vocabulary is the static view of what [language](/language/what-is-a-language/) shows from the dynamic view. A language game in play is its concepts in relation, operating, producing. A vocabulary is concepts seen at rest, across all the games that use them: what the concepts name, how they are bounded, what they distinguish.
 
 Same substance, complementary emphases. A vocabulary without relations is a word list, labels with nothing holding them together. Relations without labels have nothing to persist through, no way for differentiation to compound. The two views need each other, and neither is prior.
 

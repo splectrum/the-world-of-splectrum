@@ -199,7 +199,7 @@ Settled in discussion; to be stated on the Language pages so the position is cle
 
 ## 8. Rework of *What is a language?* (review 2026-10-16)
 
-The page (`docs/language/concepts/what-is-a-language/index.md`, last touched 2026-05-13) holds its core — a bounded set of concepts and relations, the two views with vocabulary, language games as a specialisation — but lags the site. To do after the SPLectrum 101.
+The page (`docs/language/what-is-a-language/index.md`, last touched 2026-05-13) holds its core — a bounded set of concepts and relations, the two views with vocabulary, language games as a specialisation — but lags the site. To do after the SPLectrum 101.
 
 - **The rework**
   - *A wider aperture* hedges ("a question to sit with") where the site has decided: being implies language, language wherever there is interaction. State that; the open question becomes how far the structural description (concepts, labels) carries down, not whether to count them.
