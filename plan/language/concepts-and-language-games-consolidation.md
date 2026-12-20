@@ -20,7 +20,7 @@ Register throughout: "is like" first. The aim is how things go, what they resemb
 - **Proteins:** a linear molecule that becomes a functional block in three dimensions, a solution (section 8).
 - **The brain:** a stream in; levels of holding built from it.
 
-The line is how anything passes between subjects, since only a line can be sent. The structure is what each one holds.
+The line is how anything passes between subjects, since only a line can be sent (refined 2026-12-19: a line in time, one channel or several in parallel, each a sequence; `plan/language/phrasing-glossary.md`). The structure is what each one holds.
 
 ## 2. Terms
 

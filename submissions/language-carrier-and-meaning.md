@@ -15,6 +15,7 @@ Captured 2026-12-19, from the discussion of the Language section's shape. Marks:
 
 - [A] Language as medium of expression, and the linearised form.
 - [A] The carrier (natural language, tones in music, …) and the meaning language on top of it.
+- [A] Linear "in the sense of a timeline, it is turning it into a sequence, one after the other." "we can hear, see, feel all at the same time. that is parallellism. but each is sequenced." "carrier is a line in time, a written symbol line, etc" (2026-12-19). Applied to `/language/what-is-a-language/` (now `/language/what-is-a-language/splectrum/`) and the glossary's Language and Medium entries, with a cold review (fixes applied: a line rather than a universal "linear", the plane for marks on a page, structure built from the sequence rather than built back).
 
 ## 3. Leads to check (from memory, all [U])
 
@@ -26,4 +27,43 @@ Captured 2026-12-19, from the discussion of the Language section's shape. Marks:
 
 ## 4. Research round
 
-Started 2026-12-19: `submissions/language-carrier-and-meaning-research.md`.
+Done 2026-12-19: `submissions/language-carrier-and-meaning-research.md`, with its cold check (which overrides the body). The cold check found "Only a line can be sent" in three places on the site (the What is a language? page, the glossary's Language entry, which its Medium entry contradicts with "most often linear", and, as "the line that carries", reality/shared-voice, which fits and stays).
+
+## 5. Content proposal (for discussion)
+
+[S] 2026-12-19, from the research note and its cold check. Nothing decided.
+
+**What is a language?** — a landing page with four subpages:
+1. **What a language is, in general.** The features proposed as essential (meaningless parts building meaningful ones, saying new things, arbitrary signs, talking about what isn't here, the line, recursion), each beside a real system that breaks it. The research's conclusion: degrees and profiles, not a checklist. Beyond word languages.
+2. **The line.** A line in time, parallel channels each a sequence, the plane for marks on a page; speaking turns structure into a sequence, taking in builds structure from it; the bare sequence has no divisions, meaning cuts it; words that belong together sit close (measured across 37 languages).
+3. **Carrier and meaning.** Parts that mean nothing build parts that mean. Complications: the symmetrical view (the meaning side also built from meaningless parts, two planes side by side, not one on top); a young sign language working as a full language before its "sound" layer has formed; mathematical notation, layout against what is computed.
+4. **SPLectrum's take.** [A] Worth its own page: how this site approaches language: "Dynamic, static, concepts, language game, category theory, ..." (Jules, 2026-12-19). The old page moved to `/language/what-is-a-language/splectrum/`; `/language/what-is-a-language/` is now the landing (Jules: "you redirect the existing page to the what is a language landing page"). Its content update (continuation, enriched categories and the nucleus, entropy, the line) to discuss.
+
+**Beyond words** — a fifth subpage, or spread over Types: music (melody models predict the next note with surprise and entropy, as a language model does; whether music means beyond itself is disputed); the bee dance (says new things, no meaningless layer); animal calls that may compose (tits, chimpanzees, bonobos; the bonobo result challenged in 2026); whale codas (a combining carrier, meaning unknown); the genetic code (read in triplets; whether it has meaning is the dispute).
+
+**Types** — beside natural (spoken), formal, software, DSL: signed, written, notations (mathematical, musical), music, animal signalling, biological codes.
+
+**Positioning first** (backing flows down): Saussure's page (linearity); the semiotics subject (Hjelmslev's meaningless units on both planes); the Shannon page (Weaver's three levels: technical, meaning, effect); the music-and-meaning subject (expectation and prediction in music cognition); a home for animal communication (a section on biosemiotics, or a new subject). Person pages with the strongest case, a collaborative call: Hjelmslev, Martinet, Hockett, Levelt.
+
+## 6. Layers of meaning, games in relation (discussion, 2026-12-19)
+
+- [A] On "a language is the totality of the games": "A natural language is a carrier of whole sets of language games. But in my opinion the language games are modulated on top." And: "there is a totalith there, but when you say 'is the totality' you make a claim."
+- [A] "We are still 'uncovering' here, because there are multiple layers of meaning. so there is a symbol layer and then an initial meaning layer of relation (which is already a language game in grammar) at the level of sentence (so fairly local) And then one can start to work with concepts modulated on top, their relations expressed in the grammar where 'meaning continuation' spans well beyond sentence. And then it might be all written together in a book that has a larger scale structure again. The sequential nature is maintained, but the step size changes. From letter to word to sentence, paragraph, chapter ..."
+- [A] "when you look at the training of an LLM then the totality of meaning that has been absorbed during the training has that emergence of skill that generative AI displays." "Yes we go to language games and beyond, of so many different language games in relation. I think that is as much part of 'understanding' as the initial grammar."
+- [S] The layers: symbols; grammar as the first, local game (so close to the carrier that the two nearly coincide: the seed's "a language at its smallest is a language game unit"); concepts and games modulated on top, continuation beyond the sentence; larger structure (paragraph, chapter, book), the sequence kept and the step size growing; games in relation, as much part of understanding as grammar.
+- [S] The totality returns as what a model absorbs in training, not as what a language is: all layers and games at once, with skill emerging across them. Register: understanding is like this; the dispute over whether models understand stays open (Bender and Koller).
+- [S] The challenge, sharpened: continuation across scales (sentence to book) and between games, while the games are played. The category-theory footholds work at one step size (texts and their extensions) with the probabilities taken as given.
+- [S] Backing in existing notes: Lerner, Honey, Silbert and Hasson (2011), story shuffled by word, sentence and paragraph, regions sorted by the smallest unit whose order they need; layering by timescale "the best-established result" of `submissions/brain-continuation-layers-research.md` § 5 (mostly second-hand); Caucheteux and others (2023), short-range syntactic against long-range abstract forecasts (same note § 4); model layers matching the brain "over longer timescales as we proceed up the processing hierarchy" (§ 5); Chunk-and-Pass (`submissions/language-carrier-and-meaning-research.md` §§ 1–2); skills "quantized" into chunks (Michaud and others 2023, `submissions/algorithm-creation-research.md`); emergence and its measured suddenness (Schaeffer and others 2023, `plan/why-a-cathedral/research-brewing-period.md`). None of this is on a positioning page yet.
+- Applied: the SPLectrum's take page redrafted on the layers (2026-12-19). Cold review, fixes applied: "can be taken as" for the opening; concepts come in with grammar in place (relations expressed through grammar, not made of it); "no divisions of its own" scoped to speech; the model sentence close to Jules's words, with "Whether that amounts to understanding is disputed"; the footholds' limit made accurate to the bullets. Backing still to flow down: Saussure's continuous ribbon (Saussure page) and LLM emergence beside the emergence subject's "contested" (`positioning/subjects/e/emergence/the-types.md`). Held for the general page on the line: parallel channels, the plane, tones in music.
+
+## 7. Shannon's model and the cellular level (2026-12-20)
+
+- [A] The take page has hardly touched other languages: Shannon's symbol stream, carrier, information. That model is what should later let the site go to cellular "reality" expression, basal cognition language at that level. For this round: touch on it lightly, enough to acknowledge it; not ready for a detailed treatment.
+- [S] Applied: one sentence in *The signal* (Shannon: a stream of symbols, each selected from a set, how much it carries measurable apart from meaning; backed by `positioning/persons/s/shannon.md`), one in *How far it reaches* (the outline not tied to words, may reach the cell; meaning as what makes a difference to staying viable, linking the semantic-information seed page).
+- [S] For the later treatment: Weaver's three levels (A technical, B semantic, C effectiveness) map onto the line and the layers; they are not yet on the Shannon page (backing flows down first). Cell signalling measured as a Shannon channel (capacities around a bit) [U], needs a research round. Keep apart the glossary's *information* ("what comes in") and Shannon's information (selection from a set).
+
+## 8. The subsection's pages (Jules, 2026-12-20)
+
+- [A] No second SPLectrum page: broadening is mentioned on the SPLectrum's take page. Word language is central; broadening is touched on lightly, which is sufficient for now.
+- [A] The content for the other pages is right: what a language is in general (word languages), the line, carrier and meaning, broadening in general (music, animal signals, the genetic code, the cell). How many pages it becomes depends on the detail that is appropriate; it can be fewer.
+- Supersedes the page list in §5 where they differ.

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-18
+lastmod: 2026-12-19
 title: "SPLectrum Glossary"
 description: "SPLectrum's own vocabulary in one place: the seed, Reality, language and cognition, and positioning, with the terms it borrows."
 ---
@@ -73,7 +73,7 @@ SPLectrum's own vocabulary, across the [seed](/seed/), [Reality](/reality/), lan
 
 <span id="knowledge">**Knowledge**</span> *(seed, P2)* — The structure a subject holds, at rest: concepts wrapped around their relations, built from [information](#information). Knowledge and [understanding](#understanding) are one thing with two emphases, the static and the dynamic. Whether it is retained is a separate matter: it can be kept, and it can be lost.
 
-<span id="language">**Language**</span> *(seed, P1)* — Used in two senses that belong together. As the [medium](#medium), a language is the carrier encoding: natural language with its grammar, mathematics with its notation. And language points to the totality of the [language games](#language-game) played on that carrier. Only a line can be sent: the carrier is linear. In the seed's original wording, a language at its smallest is a language game unit.
+<span id="language">**Language**</span> *(seed, P1)* — Used in two senses that belong together. As the [medium](#medium), a language is the carrier encoding: natural language with its grammar, mathematics with its notation. And language points to the totality of the [language games](#language-game) played on that carrier. The carrier is a line (see [medium](#medium)). In the seed's original wording, a language at its smallest is a language game unit.
 
 <span id="language-game">**Language game**</span> *(seed, language)* — The unit of language in motion: a set of [concepts](#concept) in play, its [algorithm](#algorithm) running. Its concept set is a subset of a [vocabulary](#vocabulary); a vocabulary spans many games. Within a game a word's use is settled in practice; formalised, it is locked to one concept flavour. The term is Wittgenstein's (see [borrowed terms](#language-game-wittgenstein)); the sense here is SPLectrum's.
 
@@ -81,7 +81,7 @@ SPLectrum's own vocabulary, across the [seed](/seed/), [Reality](/reality/), lan
 
 <span id="meaning">**Meaning**</span> *(seed, P2)* — Comes with correlation: a correlation that makes a difference to the subject. Meaning is there before [cognition](#cognition); cognition works with it, not towards it.
 
-<span id="medium">**Medium**</span> *(seed, P2)* — Language as the carrier encoding: the expression layer, most often linear, like natural language with its grammar. It carries whatever is modulated onto it. [Language games](#language-game) ride on it; a voice, own or shared, is a modulation on top of it.
+<span id="medium">**Medium**</span> *(seed, P2)* — Language as the carrier encoding: the expression layer, like natural language with its grammar. It is a line, in time or of written symbols: what is expressed is turned into a sequence, one after the other. It carries whatever is modulated onto it. [Language games](#language-game) ride on it; a voice, own or shared, is a modulation on top of it.
 
 <span id="metalanguage">**Metalanguage**</span> *(seed)* — What the seed principles are: a small set of common principles about how any position comes to be statable. A language within the medium, not above the others.
 
