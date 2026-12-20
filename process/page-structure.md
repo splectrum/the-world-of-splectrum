@@ -50,6 +50,14 @@ For a subject that will grow over time (category theory, the AI doorway):
 - **Leaves may sit outside at first.** A name without a person page links externally until a strand needs the page (a joint decision).
 - **Cross-links by aspect.** A leaf may sit under several branches, each saying what that branch brings to it.
 
+### Hub landing with pages (Jules, 2026-12-20)
+
+When a subject is split into pages (first case: music and meaning):
+
+- **No headings on the landing.** A short opening of one or two paragraphs, which also carries the overview a closing "where it stands" section would have held, flows straight into a list.
+- **The list: link plus summary.** Each entry links a page of this subject, or another subject or a person page where that already holds the topic, with a summary of a line or two. Pointing out is preferred to repeating.
+- **Grouping later.** When the number of pages has grown substantially, the list may be grouped under headings; not before.
+
 ## Index pages
 
 Both persons and subjects have an A–Z index page.
