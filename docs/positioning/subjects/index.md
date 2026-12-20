@@ -65,7 +65,7 @@ These are subjects of importance to SPLectrum, referenced within the site.
 
 ## L
 
-- [Language](/positioning/subjects/l/language/) · meta subject<span class="kw">the word across its fields — linguistics, philosophy of language, semiotics, formal languages and computing, biology, information theory and music; what makes a language</span>
+- [Language](/positioning/subjects/l/language/) · meta subject<span class="kw">the word across its fields — linguistics, philosophy of language, semiotics, formal languages and computing, biology, information theory and music; what makes a language; animal communication</span>
 - [Life](/positioning/subjects/l/life/) · meta subject<span class="kw">the word across its homes — what is alive, where it came from, the living world, the life a person lives, and the word's uses beyond biology; the definitions of life and what each goes by</span>
 
 ## M

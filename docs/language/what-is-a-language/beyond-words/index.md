@@ -21,11 +21,11 @@ Music has structure, statistics and expectation. Models that predict the next no
 
 ## The bee dance
 
-A honeybee returning from a food source dances on the comb. The duration of the waggle gives the distance; its angle from the vertical gives the direction relative to the sun, carried over from flight to the vertical surface of the comb. The dance can report a source no bee has reported before, so it says new things. But it has no level of units that mean nothing, the level word languages build their words from.
+A honeybee returning from a food source dances on the comb. The duration of the waggle gives the distance; its angle from the vertical gives the direction relative to the sun, carried over from flight to the vertical surface of the comb. The dance can report a source no bee has reported before, so it says new things. But it has no level of units that mean nothing, the level word languages build their words from. More, with the dispute over whether recruits use the dance, under [animal communication](/positioning/subjects/l/language/animal-communication/).
 
 ## Animal calls that combine
 
-Some birds and apes combine calls, and listeners respond to the combination differently than to either call alone: with both responses together, or more strongly. Whether the meanings compose, as in a sentence, is a live dispute. A 2025 study reported compositional combinations across the calls of bonobos; a 2026 reanalysis reported that the same method finds structure in random data, and no statistically significant evidence in the original data. Sperm whale codas form a combinatorial system: the structure is described; whether and what it means is not known.
+Some birds and apes combine calls, and listeners respond to the combination differently than to either call alone: with both responses together, or more strongly. Whether the meanings compose, as in a sentence, is a live dispute. A 2025 study reported compositional combinations across the calls of bonobos; a 2026 reanalysis reported that the same method finds structure in random data, and no statistically significant evidence in the original data. The cases are set out under [animal communication](/positioning/subjects/l/language/animal-communication/). Sperm whale codas have been described as a combinatorial system: the structure is described; whether and what it means is not known.
 
 ## The genetic code
 

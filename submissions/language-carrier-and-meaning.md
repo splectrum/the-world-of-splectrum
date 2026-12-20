@@ -89,3 +89,8 @@ Done 2026-12-19: `submissions/language-carrier-and-meaning-research.md`, with it
 
 - [A] The type pages come off the Language landing; *Types of language* (`/language/types/`, addresses unchanged) is the subsection, linked from the landing beside *What is a language?*. Types can naturally broaden to non-word languages; no need to add any now. Wording "so far" leaves room.
 - [A] Correction (same day): Types is about language types in general, not SPLectrum's broad sense; the term is "language type". The subsection is a catalogue of the different languages, built up over time; non-verbal language types (music, the bee dance) can join later, not now. Title *Language types*; the SPLectrum's-broad-sense sentence removed.
+
+## 11. Animal communication (2026-12-20)
+
+- Built: *Animal communication* in the language meta subject (`/positioning/subjects/l/language/animal-communication/`), from `submissions/animal-communication-checks-research.md` (with its cold check) and the parent note §5. Cold-reviewed, fixes applied; the hub's biology paragraph, the Subjects index and *Beyond words* (two links down; the whale sentence now "have been described as") follow.
+- For a later research round: referential alarm calls (vervets; semanticity); displacement in the bee dance; Hockett's cultural transmission connected to Dong 2023 and Arnon 2025; Klinedinst 2025 as a second critical voice; Rendell's critique of the whale claims (Science News 2025, CNN 2024) at source; Cartmill's first name (Erica, from memory).
