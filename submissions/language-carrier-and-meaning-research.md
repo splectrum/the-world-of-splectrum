@@ -369,3 +369,15 @@ Independent check by a second agent, same day. **Where this section and the body
 
 - The person-page cases in §9 stand as listed. For Hjelmslev's case, item 1 above changes the argument: he matters for his symmetry, not for "the carrier".
 - Any change to the line sentence is a glossary and Reality change as well as a Language one (must-fix 2). Settle the wording once, for all three places.
+
+## Additions from the cold review of *What makes a language* (2026-12-20)
+
+Read at source by the reviewer (Hockett 1958, archive.org, pp. 575–579; Europe PMC abstracts):
+- Productivity: "a speaker of a language may say something that he has never said nor heard before, and be understood perfectly by his audience" [C, HO58; the OCR reads "perfeedy": check the scan before quoting the last word].
+- Displacement: "A message is displaced to the extent that the key features in its antecedents and consequences are removed from the time and place of transmission." [C, HO58]
+- Morse code: "the cenemes are dots and dashes and silences of several durations, while the pleremes are combinations of cenemes to which meanings have been assigned" (p. 575) [C, HO58].
+- Hauser, Chomsky and Fitch: "We hypothesize that FLN only includes recursion and is the only uniquely human component of the faculty of language" [C, HCF abstract].
+- Christiansen and Chater's reply: "With some exceptions, commentators were generally supportive both of the existence of the bottleneck and its potential implications" [C, CC reply].
+- Holler and Levinson: language in face-to-face interaction "raises new issues, first and foremost the binding of multiple, temporally offset signals under tight time constraints posed by a turn-taking system" [C, abstract].
+- Dingemanse et al. 2015: "in the languages of the world"; iconicity as "aspects of form resemble aspects of meaning" [C, abstract].
+- Open checks: Hockett 1960, the context of "duality of patterning was the last property to be developed" and the full "not attempt to include all the features" sentence; the first-edition year of Martinet's *Éléments*.
