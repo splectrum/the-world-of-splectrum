@@ -213,3 +213,8 @@ The page (`docs/language/what-is-a-language/splectrum/index.md`, last touched 20
   - Light P-tag anchors (P0, P1).
   - Front matter: lastmod and description after the rework.
 
+
+## 9. Built first: the hub and *What makes a language* (2026-12-20)
+
+- **[A]** The material the Language section's *In general* page needs (Hockett's design features and their criticism, Martinet's definition, Levelt on the line, sign languages as the counter-case) goes into a language meta subject, as a page within it. Not person pages, not a free-standing subject.
+- **[C]** Shape proposed: the hub at `/positioning/subjects/l/language/`, on the Evolution hub's model, small at first: an opening on the word's reach from what the site already holds (human languages spoken, written and signed; formal and programming; animal communication; the genetic code; music) and a page list that grows. First page *What makes a language* (the criterion page of §4's branch 4; Evolution's *The criterion* is the model): Hockett 1958 and 1960 and the criticism (Wacewicz and Żywiczyński 2015), Martinet's definition, recursion (Hauser, Chomsky and Fitch; pointer to nativism), Levelt's linearisation (channel against attention, the ASL sentence), sign languages (Stokoe; simultaneity, Loos et al.; ABSL, Sandler et al.; iconicity, Dingemanse et al., Vigliocco et al.; multimodal speech). Animal communication next, as a second page, backing *Beyond words*. Research on the word (§6) later, when the hub's opening grows. Sources: `submissions/language-carrier-and-meaning-research.md` with its cold check.

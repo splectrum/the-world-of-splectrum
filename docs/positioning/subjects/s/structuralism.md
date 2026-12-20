@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-19
+lastmod: 2026-12-20
 title: "Structuralism"
 description: "Structuralism, meaning as difference: language, culture and thought as systems of relations, post-structuralism, and a return argued from word embeddings."
 ---
@@ -21,6 +21,8 @@ Study the system, not the parts. A sign has no intrinsic content — it means wh
 
 **[Saussure](/positioning/persons/s/saussure/)** established the paradigm. The sign is the pairing of signifier and signified, and the relation is arbitrary. *Langue* (the system) is distinguished from *parole* (individual speech). Linguistics studies the system that makes utterances possible and intelligible. Meaning is differential.
 
+**[Lucien Tesnière](https://en.wikipedia.org/wiki/Lucien_Tesni%C3%A8re)** carried structural analysis into syntax, separating the structural order of a sentence from its linear order in the spoken chain (see [below](#structural-order-and-linear-order)).
+
 **[Claude Lévi-Strauss](/positioning/persons/l/levi-strauss/)** applied structural analysis to anthropology. Myths across cultures share deep structures — binary oppositions (nature/culture, raw/cooked) that are transformed and recombined. Kinship systems follow structural rules beneath their surface variation. The human mind works in patterns.
 
 **[Roland Barthes](/positioning/persons/b/barthes/)** extended structuralism to cultural analysis — fashion, advertising, photography, narrative. Everything can be read as a sign system. *Mythologies* decoded the implicit meanings of everyday French culture.
@@ -32,6 +34,10 @@ Structuralism's own logic led beyond it. If meaning is differential, it is also 
 ## What holds the tradition together
 
 The commitment to relation over substance. Whether the structure is stable (classic structuralism) or dynamic and unstable (post-structuralism), meaning resides in the system of differences, not in the individual term. The word, the myth, the institution — none carries meaning in isolation.
+
+## Structural order and linear order
+
+Tesnière's *Elements of Structural Syntax* (1959) separates the structural order of a sentence, the connections between its words, from their linear order in the spoken chain, a notion he credits to Saussure: "speaking a language involves transforming structural order to linear order, and conversely, understanding a language involves transforming linear order to structural order." The principle of the transformation, he held, is that connected words become immediate neighbours in the chain; since a word can have several connections but only two neighbours, the contradiction "can only be resolved by sacrificing at least one linear sequence". Writing keeps the line: "An entire book is nothing more from beginning to end than a single line that is cut up into small sections in order to accommodate the physical reality of pages." How close connected words stand has since been measured as dependency length, "the distance between syntactically related words in a sentence": in parsed corpora of 37 languages, "overall dependency lengths … are shorter than conservative random baselines" (Futrell, Mahowald and Gibson, 2015).
 
 ## Distributional methods and the structuralist claim
 

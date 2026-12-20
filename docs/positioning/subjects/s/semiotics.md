@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-16
+lastmod: 2026-12-20
 title: "Semiotics"
 description: "Semiotics, the theory of signs: Peirce's triadic sign and Saussure's dyadic sign, the semiotics of culture from Barthes and Eco to Lotman, biosemiotics."
 ---
@@ -24,6 +24,8 @@ The tradition has two sources, which arose independently and have never quite me
 ## The structural line: language and beyond
 
 Saussure's semiology was carried forward first as a rigorous structural linguistics and then outward to other systems. The Danish linguist [Louis Hjelmslev](https://en.wikipedia.org/wiki/Louis_Hjelmslev), with Hans Jørgen Uldall, built the formal theory he called *glossematics* (*Prolegomena to a Theory of Language*, 1943), reworking Saussure's two-sided sign into two *planes* — **expression** and **content** — each analysable into **form** and **substance**. The refinement mattered downstream: it gave later semioticians a way to describe how one sign system can be built on top of another, a sign's whole expression-and-content becoming the mere expression of a further content.
+
+Below the sign, Hjelmslev found units that are not signs. A language needs an unlimited number of signs and must still be easy to learn and use, which is possible only if the signs are built from a limited number of *non-signs*. These he called *figurae*: on the expression side, syllables and phonemes. Languages, he concluded, are sign systems by their purpose but, in their internal structure, above all systems of figurae that can serve to form signs (*Prolegomena*, §12). The same, he argued, must hold for content: by the same exchange test the content of signs too resolves into figurae, components smaller than the content of the smallest sign, and the two planes prove to be built alike (§§13–14). Such an analysis of content, he noted, had so far been neither carried out nor even attempted, although the corresponding analysis of expression is as old as alphabetic writing, which presupposes it (§14). For spoken language this two-level build is known by two names, [André Martinet](https://en.wikipedia.org/wiki/Andr%C3%A9_Martinet)'s *double articulation* and [Charles Hockett](https://en.wikipedia.org/wiki/Charles_F._Hockett)'s *duality of patterning*: in Martinet's figures, a few dozen sounds, which mean nothing and only tell one unit from another, build a few thousand units that mean.
 
 [Roman Jakobson](/positioning/persons/j/jakobson/), who carried the Prague School's structural phonology to America, drew the map of communication itself. In his account ("Linguistics and Poetics," 1960) every act of communication involves six factors — addresser, addressee, context, message, contact, code — and each throws weight on a corresponding *function* of language: the emotive, conative, referential, poetic, phatic, and metalingual. The *poetic function*, where the message draws attention to its own form, is "the projection of the principle of equivalence from the axis of selection into the axis of combination." Jakobson also distinguished metaphor (the axis of similarity and selection) from metonymy (the axis of contiguity and combination), tying the pair to two types of aphasia. Almost alone among the structuralists he read Peirce seriously, taking up icon, index, and symbol — the first significant bridge between the two founding lineages.
 
