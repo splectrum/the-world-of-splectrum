@@ -5,7 +5,7 @@ title: "Formal languages"
 description: "Formal languages such as logic, set theory, type theory and formal grammars, where rules fix meaning: specification, compositionality, axioms."
 ---
 
-[Home](/) > [Language](/language/) > [Types](/language/types/) > Formal languages
+[Home](/) > [Language](/language/) > [Language types](/language/types/) > Formal languages
 
 # Formal languages
 

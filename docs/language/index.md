@@ -1,21 +1,18 @@
 ---
 layout: default
-lastmod: 2026-10-12
+lastmod: 2026-12-20
 title: "Language"
-description: "Language in SPLectrum's broadest sense. Natural, formal, software, mathematical — all relational, all with equal standing."
+description: "Language as the dynamic side: what a language is, with SPLectrum's take, and a catalogue of language types. Language in motion comes later."
 ---
 
 [Home](/) > Language
 
 # Language - The Relational
 
-If being implies language, language is wherever there is interaction — far beyond human communication, into all relational activity. Languages come in categories, each with its own vocabulary and grammar. None self-founding. All interrelational. All with equal standing in potential.
+If being implies language, language is wherever there is interaction — far beyond human communication, into all relational activity.
 
-**[What is a language?](/language/what-is-a-language/)** — what makes something a language, with [SPLectrum's take](/language/what-is-a-language/splectrum/).
+Language is the dynamic side: language in motion, meaning being expressed and carried on. [Vocabulary](/vocabulary/) holds the static side, the concepts seen at rest. In the long run the section's main body is language in motion: continuation, the evolution of meaning, model training, with category theory, statistics and entropy as tools. It is early for that; for now the section holds:
 
-Each of the kinds below is a language in SPLectrum's broad sense. The content varies by language; the relational structure is the common ground this section investigates.
+**[What is a language?](/language/what-is-a-language/)** — what makes something a language: [in general](/language/what-is-a-language/general/), [beyond words](/language/what-is-a-language/beyond-words/), and [SPLectrum's take](/language/what-is-a-language/splectrum/).
 
-- [Natural languages](/language/types/natural/) — human language, ambiguity, context, language games.
-- [Formal languages](/language/types/formal/) — mathematical, logical, type theory, formal systems.
-- [Software languages](/language/types/software/) — taxonomy, relation to formal language theory.
-- [Domain-specific languages](/language/types/dsl/) — SPLectrum's reading of DSLs, what the engineering record demonstrates, where the thinking is heading.
+**[Language types](/language/types/)** — a catalogue of language types, being built up: so far natural, formal, software and domain-specific.

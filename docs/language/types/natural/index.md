@@ -5,7 +5,7 @@ title: "Natural languages"
 description: "Natural language, spoken, written or signed: context-dependent, ambiguous and embodied, its meaning growing through use rather than set in advance."
 ---
 
-[Home](/) > [Language](/language/) > [Types](/language/types/) > Natural languages
+[Home](/) > [Language](/language/) > [Language types](/language/types/) > Natural languages
 
 # Natural languages
 

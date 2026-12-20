@@ -5,7 +5,7 @@ title: "Domain-specific languages"
 description: "SPLectrum's reading of domain-specific languages: how DSLs sit in the seed's framework, what the engineering record shows, and where the thinking goes."
 ---
 
-[Home](/) > [Language](/language/) > [Types](/language/types/) > Domain-specific languages
+[Home](/) > [Language](/language/) > [Language types](/language/types/) > Domain-specific languages
 
 # Domain-specific languages
 

@@ -5,7 +5,7 @@ title: "Software languages"
 description: "Software languages tell computers what to do: formal languages both human-readable and executable, their broad categories, the Chomsky hierarchy."
 ---
 
-[Home](/) > [Language](/language/) > [Types](/language/types/) > Software languages
+[Home](/) > [Language](/language/) > [Language types](/language/types/) > Software languages
 
 # Software languages
 

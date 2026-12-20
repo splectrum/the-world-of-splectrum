@@ -67,3 +67,25 @@ Done 2026-12-19: `submissions/language-carrier-and-meaning-research.md`, with it
 - [A] No second SPLectrum page: broadening is mentioned on the SPLectrum's take page. Word language is central; broadening is touched on lightly, which is sufficient for now.
 - [A] The content for the other pages is right: what a language is in general (word languages), the line, carrier and meaning, broadening in general (music, animal signals, the genetic code, the cell). How many pages it becomes depends on the detail that is appropriate; it can be fewer.
 - Supersedes the page list in §5 where they differ.
+
+## 9. The two general pages, and the positioning work they need (2026-12-20)
+
+- [A] Two pages: *In general* (`/language/what-is-a-language/general/`, word languages; the line and carrier and meaning are sections) and *Beyond words* (`/language/what-is-a-language/beyond-words/`). Drafted, cold-reviewed one agent per page, all fixes applied (Jules: "please apply"). Cut from *In general*: "Several channels run at once, and each runs as a sequence" (Jules's view, SPLectrum framing on a neutral page; a candidate for SPLectrum's take later). "Degrees and profiles" is the page's own way of laying out the features, not a sourced claim about the field.
+- [A] Keep the positioning work; revisit the two pages afterwards to put links in.
+- **Positioning backing still to build** (from the two reviews' gap lists; backing flows down):
+  - `saussure`: linearity (Principle II, the line, writing as a spatial line), the continuous ribbon cut by meaning, writing as a second system of signs.
+  - `semiotics`: Hjelmslev's figurae on both planes (with his note that content figurae were not yet attempted); the alphabet as an analysis of expression.
+  - `structuralism` or a new home: Martinet's double articulation; Tesnière's structural and linear order (the book as one line); dependency length across 37 languages (Futrell, Mahowald, Gibson 2015).
+  - A home for the features of language (a collaborative call on person pages): Hockett's design features (1958 seven, 1960 thirteen beginning with the voice; whole set, not singly) and the criticism (Wacewicz and Żywiczyński 2015); Martinet's definition (double articulation and the voice); Levelt's linearisation (channel against attention, the ASL sentence).
+  - Sign languages, no home yet: Stokoe (ASL's meaningless level, 1960); simultaneity with sequential sentences (Loos et al. 2022); ABSL (Sandler et al. 2011); iconicity as the norm in sign (Vigliocco et al.), arbitrariness only in part (Dingemanse et al. 2015); multimodal speech (Vigliocco et al. 2014; Holler and Levinson 2019).
+  - Writing as its own medium (Harris, Krämer): [U], needs a source check before it is backed.
+  - `shannon`: Weaver's three levels (and the second decoding, if wanted).
+  - `music-and-meaning`: a cognitive section (Meyer's expectation, IDyOM's information content and entropy, enculturation; Koelsch's intra- and extra-musical meaning).
+  - Animal communication, no home yet (a section on `biosemiotics` or a new subject): the bee dance (von Frisch; productive, no duality), call combinations (tits, chimpanzees), the bonobo claim 2025 and its 2026 reanalysis, sperm-whale codas.
+  - The genetic code: arbitrariness as the hinge (SEP "Biological Information"; Godfrey-Smith; code as the field's term, language the disputed word), on `biosemiotics`, `crick` or `godfrey-smith`.
+- **Links to add back** once the backing is in: the names kept out of the two pages (Martinet, Hockett, Hjelmslev, Tesnière, Levelt, Weaver, the music and animal studies) get a path down from the sentences that use them.
+
+## 10. Types as its own subsection (Jules, 2026-12-20)
+
+- [A] The type pages come off the Language landing; *Types of language* (`/language/types/`, addresses unchanged) is the subsection, linked from the landing beside *What is a language?*. Types can naturally broaden to non-word languages; no need to add any now. Wording "so far" leaves room.
+- [A] Correction (same day): Types is about language types in general, not SPLectrum's broad sense; the term is "language type". The subsection is a catalogue of the different languages, built up over time; non-verbal language types (music, the bee dance) can join later, not now. Title *Language types*; the SPLectrum's-broad-sense sentence removed.
