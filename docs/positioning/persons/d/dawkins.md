@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-05-26
+lastmod: 2026-12-20
 title: "Richard Dawkins (1941–)"
 description: "British evolutionary biologist known for the gene-centric view of evolution: the selfish gene, the extended phenotype, memes and universal Darwinism."
 ---
@@ -28,6 +28,8 @@ The gene-centric view was not original to Dawkins — Williams, Hamilton, and [M
 *The Extended Phenotype* (1982) — the book Dawkins himself considered his most important contribution — pushes the gene's-eye view beyond the organism's body. A gene's phenotypic effects are not limited to the organism that carries it. The beaver's dam, the caddisfly's case, the parasitic manipulation of host behaviour — all are phenotypic expressions of genes, extending into the environment. The organism's skin is not a meaningful boundary for the gene's effects.
 
 The concept challenges the conventional organism-centred view of adaptation and has influenced thinking about niche construction, parasite-host coevolution, and the boundaries of the biological individual.
+
+With John Krebs (1978) he put influence before information in animal signalling: communication as an actor's act that "appears to be the result of selection to influence the sense organs of another animal … to the advantage of the actor" (as the *Stanford Encyclopedia*'s entry on biological information quotes them).
 
 ---
 

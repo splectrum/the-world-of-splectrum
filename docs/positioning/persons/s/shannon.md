@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-05-28
+lastmod: 2026-12-20
 title: "Claude Shannon (1916–2001)"
 description: "Claude Shannon, founder of information theory: the bit, channel capacity, the mathematical theory of communication, and its shared form with entropy."
 ---
@@ -21,7 +21,9 @@ He was appointed professor at MIT (1956), where he remained until retirement. Sh
 
 Published in two parts in the *Bell System Technical Journal* (July and October 1948). Republished as a book with Warren Weaver's popular introduction (*The Mathematical Theory of Communication*, University of Illinois Press, 1949). The paper declares communication theory "heavily indebted" to [Norbert Wiener](/positioning/persons/w/wiener/), whose wartime report on prediction and filtering gave "the first clear-cut formulation of communication theory as a statistical problem" (Part III, note 4).
 
-From the introduction of the 1948 paper: "The fundamental problem of communication is that of reproducing at one point either exactly or approximately a message selected at another point. Frequently the messages have meaning; that is they refer to or are correlated according to some system with certain physical or conceptual entities. These semantic aspects of communication are irrelevant to the engineering problem." The theory measures how much information a message carries, not what it means.
+From the introduction of the 1948 paper: "The fundamental problem of communication is that of reproducing at one point either exactly or approximately a message selected at another point. Frequently the messages have meaning; that is they refer to or are correlated according to some system with certain physical or conceptual entities. These semantic aspects of communication are irrelevant to the engineering problem. The significant aspect is that the actual message is one selected from a set of possible messages." The theory measures how much information a message carries, not what it means.
+
+Warren Weaver's introduction to the 1949 book names three levels of the problem of communication: "How accurately can the symbols of communication be transmitted? (The technical problem.)"; "How precisely do the transmitted symbols convey the desired meaning? (The semantic problem.)"; "How effectively does the received meaning affect conduct in the desired way? (The effectiveness problem.)" The theory addresses the first; Weaver wrote that "information must not be confused with meaning", but that "this does not mean that the engineering aspects are necessarily irrelevant to the semantic aspects" (*The Mathematical Theory of Communication*, 1964 printing, pp. 4, 8). He imagined a "Semantic Receiver" after the engineering receiver, subjecting the message "to a second decoding", and a further box for "semantic noise" between the source and the transmitter (p. 26). The schematic of the 1948 paper runs from an information source through a transmitter, a channel subject to noise and a receiver to a destination.
 
 **The source coding theorem.** The amount of information produced by a source can be quantified by its [entropy](/positioning/subjects/e/entropy/): H = −Σ p_i log p_i, where p_i is the probability of the i-th message. A source that produces equiprobable messages has maximum entropy (maximum uncertainty, maximum information per message). A source whose output is perfectly predictable has zero entropy (no uncertainty, no information). Shannon adopted John Tukey's term **bit** (binary digit) as the fundamental unit of information — the amount of information gained by learning the outcome of a fair coin flip.
 

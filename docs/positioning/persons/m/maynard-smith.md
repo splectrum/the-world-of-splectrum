@@ -2,7 +2,7 @@
 layout: default
 title: "John Maynard Smith (1920–2004)"
 description: "John Maynard Smith, British evolutionary biologist, developed evolutionary game theory, the evolutionarily stable strategy and the major transitions."
-lastmod: 2026-05-26
+lastmod: 2026-12-20
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Maynard Smith
@@ -43,6 +43,10 @@ The prokaryote-to-eukaryote transition draws directly on [Lynn Margulis'](/posit
 
 Later work, including with David Harper, applied ESS reasoning to the evolution of honest signals. *Animal Signals* (2003) developed the theory of when signals can be trusted — under what conditions natural selection maintains honest communication between organisms with conflicting interests.
 
+## Information in biology
+
+In "The Concept of Information in Biology" (2000) he read the genetic code semiotically: as the *Stanford Encyclopedia*'s entry on biological information reports it, arbitrariness is a "lack of necessity between form … and meaning", the analogy being with words; the entry relates this to [Crick](/positioning/persons/c/crick/)'s "frozen accident" and gives it as, for him, one of the central features that justify speaking of genetic information. [Godfrey-Smith](/positioning/persons/g/godfrey-smith/)'s comments on the paper appeared in the same issue.
+
 ## *Drosophila* and the biology of ageing
 
 Maynard Smith's early experimental work pioneered the use of *Drosophila* as a model organism for the study of ageing. In the late 1950s and early 1960s he produced one of the earliest demonstrations of the survival cost of reproduction and evidence against the somatic mutation theory of ageing.
@@ -61,6 +65,7 @@ He was an unusually clear writer. *The Theory of Evolution* (1958, with later ed
 - [*Evolution and the Theory of Games*](https://en.wikipedia.org/wiki/Evolution_and_the_Theory_of_Games) (1982) — evolutionary game theory
 - *The Problems of Biology* (1986) — short introduction; life defined by the properties evolution by natural selection needs
 - [*The Major Transitions in Evolution*](https://en.wikipedia.org/wiki/The_Major_Transitions_in_Evolution), with E. Szathmáry (1995) — the transitions framework
+- "The Concept of Information in Biology", *Philosophy of Science* 67 (2000) — the genetic code read semiotically
 - *Animal Signals*, with D. Harper (2003) — honest signalling
 
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-10-19
+lastmod: 2026-12-20
 title: "Rudolf Carnap (1891–1970)"
 description: "German-American philosopher Rudolf Carnap: logical empiricism, the Aufbau's construction of the world, verificationism, the linguistic turn."
 ---
@@ -61,8 +61,15 @@ Carnap's later career was devoted to the theory of confirmation — the attempt 
 
 ---
 
+## Semantic information
+
+With Yehoshua Bar-Hillel he outlined a theory of semantic information ("An Outline of a Theory of Semantic Information", 1952), which the *Stanford Encyclopedia* calls "the first theory of such a semantic conception of information that was articulated in detail": for a sentence of a formal language, "the amount of semantic information encoded by a sentence is inversely proportional to the likelihood of the truth of that sentence". A contradiction scores highest, which they accepted: "A self-contradictory sentence asserts too much; it is too informative to be true" (as the entry quotes them).
+
+---
+
 ## Key works
 
+- "An Outline of a Theory of Semantic Information", with Y. Bar-Hillel (MIT Research Laboratory of Electronics, Technical Report 247, 1952)
 - *Der logische Aufbau der Welt* (*The Logical Structure of the World*, 1928) — the constructional system
 - "Überwindung der Metaphysik durch logische Analyse der Sprache," *Erkenntnis* 2 (1932); trans. A. Pap, "The Elimination of Metaphysics through Logical Analysis of Language" — metaphysics as pseudo-statements, philosophy as the method of logical analysis
 - *Logische Syntax der Sprache* (*The Logical Syntax of Language*, 1934) — the linguistic turn, the tolerance principle

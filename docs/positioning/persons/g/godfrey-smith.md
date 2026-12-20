@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-09-29
+lastmod: 2026-12-20
 title: "Peter Godfrey-Smith (1965–)"
 description: "Australian philosopher of biology: Darwinian populations, reproducers rather than replicators, the environmental complexity thesis, and the octopus mind."
 ---
@@ -25,10 +25,14 @@ description: "Australian philosopher of biology: Darwinian populations, reproduc
 
 **The other evolution of mind.** *Other Minds* (2016) turns to the cephalopods, whose complex nervous systems evolved independently of the vertebrate line from a common ancestor that was little more than a worm. The octopus, with more neurons in its arms than in its brain, is a distributed form of mind built on embodied engagement rather than central control, and Godfrey-Smith reads it as the nearest thing to meeting an intelligent alien. *Metazoa* (2020) widens the argument to animal life as a whole, treating subjective experience as something that arose gradually in bodies that sense and act, rather than as a threshold crossed once, and *Living on Earth* (2024) extends it to life's remaking of the planet it evolved on.
 
+**Signals and genetic coding.** In 2000 he argued that the concept of genetic coding "makes a real contribution to solving a specific problem in cell biology", while attempts to make it do theoretical work elsewhere in biology "are probably mistaken" ("On the Theoretical Role of 'Genetic Coding'"); in comments on [Maynard Smith](/positioning/persons/m/maynard-smith/)'s paper on information in biology the same year he raised the worry, as the *Stanford Encyclopedia* puts it, that "any relationship might look arbitrary if there are enough causal links". In his 2011 review of Skyrms's *Signals* he gave the work on signalling "dual origins: Shannon (1948) and Lewis (1969)", noted that Lewis's model "presupposes rational agents who have thoughts with intentional properties", counted Dretske and Millikan a "second generation", found that Skyrms's measure of content "does not fit well with what receivers get from senders", set the probabilities after the signal beside it, and concluded: "There is probably no need to choose one view". With Nicholas Shea and Rosa Cao (2018) he defined two contents, informational and functional. He later read the genome as "a cell-level memory with no sender" ("Sender-Receiver Systems within and between Organisms", 2014), and the *Stanford Encyclopedia* reports him warning in that paper of a tendency to force a sender–receiver reading onto any interaction that seems to involve information.
+
 ---
 
 ## Key works
 
+- "On the Theoretical Role of 'Genetic Coding'" (2000) and comments on Maynard Smith (2000) — genetic information
+- "Sender-Receiver Systems within and between Organisms" (2014) — the genome as memory with no sender
 - *Complexity and the Function of Mind in Nature* (Cambridge, 1996) — the environmental complexity thesis
 - *Theory and Reality: An Introduction to the Philosophy of Science* (Chicago, 2003)
 - "Conditions for Evolution by Natural Selection", *Journal of Philosophy* 104 (2007) — the recipe examined
