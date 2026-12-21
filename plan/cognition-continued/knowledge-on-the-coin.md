@@ -125,12 +125,12 @@
 
 ## 3c. The definition (2026-10-16)
 
-- **[A]** Knowledge is the meaningful information contained in the relational.
 - **[A]** Retention is separate: knowledge can be momentary — long enough to act upon may be sufficient — and it can be lost. Historicity describes what may happen to knowledge, not what makes it knowledge.
 - **[C]** The steps under it, in the field's terms: relation (difference); correlation — relations that hold, information *about* in Shannon's sense (Rovelli's relative information); meaningful information — a correlation that makes a difference *to* a subject (Rovelli 2016; Kolchinsky and Wolpert 2018; Bateson's "a difference that makes a difference"); knowledge — that meaningful information, as it is contained in the relational.
 - **[C]** Consequences: knowledge sits in relations, not stored as an item in a head — when the relation goes, so may the knowledge; the community scale follows without a second definition (shared relations contain shared knowledge); acting on it is how knowledge shows, the agency link.
 - **[C]** Against the field: the definition replaces the truth condition of justified true belief (which needs the outside view) by "meaningful to the one in the relation"; closest company is acquaintance, Piaget's constructing subject, Peirce's community convergence, the pragmatists' tie of knowing to action.
 - **[A, 2026-12-15]** Cognition works what is retained into knowledge and understanding (seed P2); meaning comes with the embedding in language, before cognition. Retention stays out of the definition of knowledge: knowledge is not a fixture, it can be kept and it can be lost.
+- **[C, 2026-12-21]** The site's wording now (SPLectrum glossary, 2026-12-15): knowledge (seed, P2) is "the structure a subject holds, at rest: concepts wrapped around their relations, built from information", knowledge and understanding "one thing with two emphases, the static and the dynamic"; meaning "comes with correlation: a correlation that makes a difference to the subject", there before cognition. The P2 gloss and the seed cognition page say cognition works what is retained into knowledge and understanding. Where the steps above differ, the glossary is current.
 
 ## 4. Knowledge on the coin
 
@@ -152,10 +152,11 @@
 
 ## 6. Open questions
 
-1. **Where knowledge lives on the seed side.** Leaning (§3a): within the seed's treatment of cognition, approached from the cognition side; rather than a seed page of its own — the site defines cognition as "the process of acquiring knowledge and understanding through experience", so knowledge is already cognition's product on the seed side.
-2. **The third principle's wording.** "Language is where subjects share knowledge about reality." On the seat reading knowledge cannot be shared — not a parcel. What is shared is expression, the occasion to know for oneself, and belief. Whether the wording changes is a seed-level decision.
-3. **The content pillar.** If the definition moves to the seed, what the reality side's epistemology becomes — the stance in the core values' vocabulary (§4) — and whether the same move applies to ontology and aesthetics (§5).
-4. **Is the seed version thin enough?** A test to run: can each major epistemology — JTB, Antognazza's contact, reliabilism, knowledge-first, the pragmatists' inquiry — be read as an expression in the medium without being contradicted on its own terms?
-5. **Truth.** Where truth, objectivity and correctness sit on the coin, given that convergence is "the only objectivity available": seed (the structure) or content (a reading of it).
-6. **Common understanding.** How the knowing/believing seat reading meets the finding that common understanding is itself a language.
-7. **Sources to read.** Antognazza, *Thinking with Assent* (OUP, 2024), itself — the review is the only thing read so far; Dutant 2015; Hart on the pleonastic fallacy in context.
+[S, 2026-12-21] Where knowledge lives on the seed side is taken as answered by the glossary's tag (seed, P2, inside cognition), read off the site rather than decided.
+
+1. **The third principle's wording.** "Language is where subjects share knowledge about reality." On the seat reading knowledge cannot be shared — not a parcel. What is shared is expression, the occasion to know for oneself, and belief. Whether the wording changes is a seed-level decision.
+2. **The content pillar.** If the definition moves to the seed, what the reality side's epistemology becomes — the stance in the core values' vocabulary (§4) — and whether the same move applies to ontology and aesthetics (§5).
+3. **Is the seed version thin enough?** A test to run: can each major epistemology — JTB, Antognazza's contact, reliabilism, knowledge-first, the pragmatists' inquiry — be read as an expression in the medium without being contradicted on its own terms?
+4. **Truth.** Where truth and correctness sit on the coin: seed (the structure) or content (a reading of it). Objectivity is placed (glossary, 2026-12-15: seed and reality, a limit converged subjectivity tends towards, a view from the perimeter).
+5. **Common understanding.** How the knowing/believing seat reading meets the finding that common understanding is itself a language (now the reality side's shared voice page).
+6. **Sources to read.** Antognazza, *Thinking with Assent* (OUP, 2024), itself — the review is the only thing read so far; Dutant 2015; Hart on the pleonastic fallacy in context.

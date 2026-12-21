@@ -1,6 +1,6 @@
 # Working Sketch: Agency, the Telescopic Dimension, and Evolution
 
-Working document for a maturing thread. Opened 2026-09-09. Provisional throughout. Deliberately NOT yet a build round: the thread banks sparks here while it matures. Deferred until after the emergence round (readiness discussion 2026-09-09), which is expected to supply ground this thread will stand on.
+Working document for a maturing thread. Opened 2026-09-09. Provisional throughout. Deliberately NOT yet a build round: the thread banks sparks here while it matures. The emergence round it waited for has delivered (the meta subject `/positioning/subjects/e/emergence/` and the reality page `/reality/emergence/`, emergence as a new language game in a context above its base): that formulation is the ground this thread stands on.
 
 **Placement (2026-09-13, Jules): this thread sits inside the evolution keyword** as its reality-side work on the living case; the keyword's neutral doorway was built 2026-09-30 at `/positioning/subjects/e/evolution/`. Whether it is ultimately absorbed into that keyword's reality pieces or retained as a thread in its own right is an open call, decided when the work opens. The readiness criteria below still govern.
 
@@ -23,7 +23,7 @@ The earlier two-picture form is the same joint before the refinement: **headless
 
 ## Vocabulary holds (unsettled words — settle before building)
 
-- **"Agency"** — deliberately unused on the site to date (kept out of the SPLectrum 101 agency-case section by design). Whether the thread adopts, redefines, or avoids the word is an open call.
+- **"Agency"** — not defined on the site; the SPLectrum 101 seed-principles page now uses it once in passing ("Language is about meaning, communication, agency"), otherwise kept out of the position's pages by design. Whether the thread adopts, redefines, or avoids the word is an open call.
 - **"Telescopic"** — a strong image without a definition yet. Candidate formalisation adjacent: Levin's cognitive light cone (the size of the largest goal a system can pursue) against agency-as-degrees-of-freedom — the long-held Levin thread lives HERE now.
 - **Disclosure-as-engagement / the offered medium** — the closely related open thread from the 101 work: engagement as the language a subject offers for reality to disclose into, rules included; the bidirectional (absorbing and emitting) built in at the root. Still maturing in its own right; the two threads will likely meet.
 
@@ -40,7 +40,7 @@ The earlier two-picture form is the same joint before the refinement: **headless
 
 ## Couplings (topics, to be drawn on when opened)
 
-- **Emergence** (the round that precedes this one): "intelligence embedded in the landscape" is emergence vocabulary before it is agency vocabulary; direction-in-the-configuration is an emergence claim; degree-as-density-of-relation is machinery this thread would use.
+- **Emergence** (`/reality/emergence/`, the ground this thread stands on): "intelligence embedded in the landscape" is emergence vocabulary before it is agency vocabulary; direction-in-the-configuration is an emergence claim; degree-as-density-of-relation is machinery this thread would use.
 - **The decoherence programme's** viable-envelope material (the coherent regime; stability without finality).
 - **Uncovering/creativity**: the possibility pre-exists, the walked path comes into reality in the walking — the headless run as how embedded opportunity gets disclosed.
 - **Basal cognition**: the continuity of the cognition process across scales — the directed-search half of the joint is already documented there case by case.
@@ -48,11 +48,10 @@ The earlier two-picture form is the same joint before the refinement: **headless
 
 ## Readiness criteria (what would tell us it is time)
 
-1. The emergence round delivered, its language-native formulation available as ground.
-2. A position (not just the question) on the central joint — arguable in one paragraph.
-3. The vocabulary calls made: agency yes/no, telescopic defined or replaced.
-4. The disclosure-as-engagement thread settled enough to either merge or be cleanly separated.
-5. The survey above scoped into rounds.
+1. A position (not just the question) on the central joint — arguable in one paragraph.
+2. The vocabulary calls made: agency yes/no, telescopic defined or replaced.
+3. The disclosure-as-engagement thread settled enough to either merge or be cleanly separated.
+4. The survey above scoped into rounds.
 
 ## Spark log
 

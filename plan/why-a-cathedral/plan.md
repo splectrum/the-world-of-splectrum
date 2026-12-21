@@ -6,49 +6,36 @@ Plan, 2026-12-18. The next piece of work (Jules, 2026-12-18): back the anchors o
 1. **Terilla and Bradley's work:** meaning as continuation (the 2021 paper), concepts from the round trip (the nucleus, the 2024 *Notices* article, the 2026 types paper), entropy (the magnitude paper).
 2. **Model behaviour:** models finding a solution algorithm after a brewing period (grokking and the wider pattern).
 
-**What the site holds now (checked 2026-12-18):**
-- The category theory subject (`/positioning/subjects/c/ct/`, one page) names Lambek and DisCoCat in one sentence on linguistics; nothing on the Bradley–Terilla line, formal concepts or the nucleus. The Yoneda lemma is there.
-- No person page for Tai-Danae Bradley, John Terilla or Juan Luis Gastaldi. `bradley` is F. H. Bradley: a page for Tai-Danae Bradley needs its own slug.
-- The Lawvere page does not mention Isbell duality (Lawvere 1986), on which the nucleus rests.
-- No subject on how neural networks learn (grokking, plateaus, stages, mechanistic interpretability); no subject on compression and description length, though Kolmogorov is named on eight pages.
-- The entropy subject covers Shannon entropy as one member of the family; Tsallis and magnitude are not there.
-- Structuralism and semiotics have subject pages; the 2024 article's claim of "a return to a structuralist approach to language" is on neither.
-- The seed page *When category theory and the seed meet* places Yoneda at P2; the capture reads it at P0, with P2 and P3 dynamic (capture, S1).
+**Where it stands (2026-12-21).** Built: the category theory subject as hub and pages (*What is category theory?* with higher categories and homotopy type theory, *Enriched category theory*, *Category theory of language*, *Probability and entropy*; the hub's *Where it lives now* as a tour by field); the person pages for Tai-Danae Bradley (`b/bradley-td`), John Terilla, Yiannis Vlassopoulos and Juan Luis Gastaldi, each pointing to the language page for the joint work; the lines on Lawvere (metric spaces 1973, Isbell conjugation 1986) and on structuralism (the structuralist claim, Bender and Koller against it); in the Language section, *SPLectrum's take* names the footholds (continuation, grammar, concepts from the nucleus, openness) and links down to the subject.
 
-Background research already done: `submissions/category-theory-llms-research.md`, `submissions/person-candidates-research.md` (shortlist and cases), `submissions/category-theory-library-learning-research.md`, `submissions/new-ideas-need-new-languages.md`, `submissions/bradley-meaning-as-relations.md`.
+Background research: `submissions/category-theory-llms-research.md`, `submissions/person-candidates-research.md` (shortlist and cases), `submissions/category-theory-library-learning-research.md`, `submissions/new-ideas-need-new-languages.md`, `submissions/bradley-meaning-as-relations.md`; the research notes in this folder.
 
 ---
 
-## 1. Research notes
+## 1. Research still to gather
 
-The research round of 2026-12-18: six notes, each cold-checked, in this folder: `research-brewing-period.md`, `research-meaning-map.md`, `research-language-piece.md`, `research-enriched.md`, `research-hott.md`, `research-rorty-vocabulary.md`; a seventh on Wittgenstein's games running (`research-wittgenstein-games.md`). What they change is in the capture's last section, "After the research round". Remaining open checks are listed in each note. Still to gather: existing teaching material (Bradley's math3ma posts, introductions to formal concept analysis) for the Tools guides, when the exercises are placed.
+Existing teaching material (Bradley's math3ma posts, introductions to formal concept analysis) for the Tools guides, when the exercises are placed. Open checks from the deleted notes are carried at the end of this file; the three remaining notes list their own.
 
 ## 2. Positioning: subjects
 
-**Shapes decided** (Jules, 2026-12-18): the category theory subject splits into a *What is category theory?* page (origins and core ideas) and the overview on the landing page; pages for the aspects follow (enriched category theory, higher categories, language and the rest). AI does not exist yet as a subject: it is started by this work, in three steps (Jules, 2026-12-18): the landing page on AI in general; a page on generative AI, to give it content; then the model material this work uses (language models, how neural networks learn). The doorway plan (`plan/ai/ai-meta-subject.md`) guides the landing; the full doorway grows later.
+**Standing decisions** (Jules, 2026-12-18). Category theory is the central subject, because of Yoneda, with satellite subjects branching off it for the mathematics that carries the dynamics (probability, information and entropy, learning dynamics) and its applications (language, AI). **Order of the climb** (capture S8): enriched, one level, hands-on first; then comparing two concrete categories built from data; higher levels and homotopy type theory only when there are comparisons of comparisons to organise (homotopy type theory stays a paragraph on *What is category theory?* until then). Neutral register, the field on its own terms; no SPLectrum vocabulary.
 
-**The joint work's home** (Jules, 2026-12-18): the Bradley–Terilla–Vlassopoulos–Gastaldi work gets its full treatment in one or more subsections of the category theory subject, which takes it away from any single person. The four person pages each say their part briefly and point there.
-
-Neutral register, the field on its own terms; no SPLectrum vocabulary.
-
-1. **Category theory, restructured** (Jules, 2026-12-18): the subject needs restructuring to hold more aspects; hub and pieces, as the category theory strand planned (`scheduled-tasks.md`). **Central position** (Jules, 2026-12-18): category theory is the central subject, because of Yoneda, with satellite subjects branching off it for the mathematics that carries the dynamics (probability, information and entropy, learning dynamics) and its applications (language, AI). **Order of the climb** (Jules, 2026-12-18; capture S8): enriched, one level, hands-on first; then comparing two concrete categories built from data; higher levels and homotopy type theory only when there are comparisons of comparisons to organise. Homotopy type theory gets a paragraph in the higher-categories piece, not a piece of its own, for now. Pieces as discussed: the core (objects, arrows, Yoneda), **enriched category theory** (see "The enriched piece", below), higher categories, and the applied branches. The **language** piece holds: Lambek's categorial grammar (1958 a calculus of types, read category-theoretically by Lambek in 1968, pregroups 1999; `research-language-piece.md`); DisCoCat and DisCoCirc (Coecke, Sadrzadeh) as the compositional programme; the Bradley–Terilla line (texts and continuation probabilities, meaning as profile, the enriched Yoneda embedding; the nucleus and formal concepts; magnitude and entropy; types in the nucleus, 2026); the structuralist claim with Bender and Koller and Harnad as the named counter-position; where the view stands among theories of meaning, without ranking (`research-meaning-map.md`: Harris and Firth's slogan, Horwich's use theory, dynamic semantics, holism, internalist semantics). DisCoCirc's meaning updates as a neighbour of continuation. Formal concept analysis as a paragraph there, not its own subject.
-   **The enriched piece** (agreed 2026-12-18): its own piece, between the core and the applied branches. Arrows that carry a value from a chosen system of values: yes or no (ordinary categories, orderings), a number in [0, 1] (Bradley's probabilities of continuation), a distance (minus the logarithm, already in Bradley–Terilla–Vlassopoulos 2021 and Pavlovic 2012; Gaubert and Vlassopoulos 2024 use it too). Lawvere's metric spaces as categories ("Metric spaces, generalized logic, and closed categories", 1973; "strong" or "V-valued" categories, "enriched" later) [C]; Kelly's *Basic Concepts of Enriched Category Theory* (1982) as the main textbook [C]; the enriched Yoneda lemma, exact, with the grading in the values on the arrows [C]; Isbell duality (Lawvere 1986: "an extremely fundamental construction in enriched category theory") and the nucleus (Pavlovic's name, 2012) [C]. The language piece explains the Bradley–Terilla line in plain terms and points here for the mathematics, so it stays readable.
-2. **AI, a start** (Jules, 2026-12-18): an AI subject is needed; this work starts it, with the doorway plan in `plan/ai/ai-meta-subject.md` as its frame. First piece: **how neural networks learn** (working title): grokking, plateaus and sudden drops, stage-like learning (Saxe), induction heads, developmental stages (singular learning theory), double descent, hidden progress under a flat loss; mechanistic interpretability as the method that shows the algorithm inside (Olah, Nanda); the dispute over suddenness (measurement, Schaeffer). The field's terms are "feature" and "circuit", not "concept" or "practice" (word test from the person-candidates note). Language models themselves (next-token training, embeddings) as the piece's ground or a piece of their own.
-3. **Compression and description length** (working title) — Kolmogorov complexity, Solomonoff, minimum description length (Rissanen), library learning (DreamCoder) as compression; backs the two entropies (capture S4) and gives the eight Kolmogorov mentions a home. Lower priority; only if the post leans on it.
-4. **Lines on existing pages:** the entropy subject (Tsallis entropy; magnitude, a general size invariant of enriched categories (Leinster), which in the Bradley–Vigneaux case comes out as a sum of Tsallis entropies, one line); the structuralism subject (the 2024 claim of a return to structuralism, and its opponents); the Lawvere page (Isbell duality, 1986, and its later use for the nucleus). Ripple, after the subjects exist.
+1. **AI, a start** (Jules, 2026-12-18): AI does not exist yet as a subject; this work starts it, in three steps: the landing page on AI in general; a page on generative AI, to give it content; then the model material this work uses. The doorway plan (`plan/ai/ai-meta-subject.md`) guides the landing; the full doorway grows later. The model piece: **how neural networks learn** (working title): grokking, plateaus and sudden drops, stage-like learning (Saxe), induction heads, developmental stages (singular learning theory), double descent, hidden progress under a flat loss; mechanistic interpretability as the method that shows the algorithm inside (Olah, Nanda); the dispute over suddenness (measurement, Schaeffer). The field's terms are "feature" and "circuit", not "concept" or "practice" (word test from the person-candidates note). Language models themselves (next-token training, embeddings) as the piece's ground or a piece of their own. Research: `research-brewing-period.md`.
+2. **Compression and description length** (working title) — Kolmogorov complexity, Solomonoff, minimum description length (Rissanen), library learning (DreamCoder) as compression; backs the two entropies (capture S4) and gives the eight Kolmogorov mentions a home. Lower priority; only if the post leans on it.
+3. **Entropy subject:** magnitude went onto the category theory page *Probability and entropy*; the entropy subject (which has Tsallis) does not yet point there. A line or pointer, if wanted.
 
 ## 3. Positioning: persons
 
-Jules, 2026-12-18: (nearly) all the people involved in the research deserve person pages. The cases are in `submissions/person-candidates-research.md`; the list below is the proposal, to prune with Jules.
-- **The Bradley–Terilla line:** Tai-Danae Bradley (slug to distinguish from F. H. Bradley), John Terilla, Juan Luis Gastaldi, Yiannis Vlassopoulos.
+Jules, 2026-12-18: (nearly) all the people involved in the research deserve person pages. The cases are in `submissions/person-candidates-research.md`; the list below is the proposal, to prune with Jules. Lambek, Coecke and Sadrzadeh, Harris, Firth and Pavlovic are named on *Category Theory of Language* now, with Wikipedia links or none.
 - **Category theory of language:** Joachim Lambek; Bob Coecke and Mehrnoosh Sadrzadeh (DisCoCat).
-- **Enriched categories and concepts:** Max Kelly (*Basic Concepts of Enriched Category Theory*, 1982; founder of the Australian school; slug `k/kelly-gm`, as `kelly` is George Kelly); Rudolf Wille (formal concept analysis); Isbell (strongest case if Isbell duality becomes a central term); Dusko Pavlovic (the nucleus; external link by default). Lawvere has a page.
+- **Enriched categories and concepts:** Max Kelly (*Basic Concepts of Enriched Category Theory*, 1982; founder of the Australian school; slug `k/kelly-gm`, as `kelly` is George Kelly); Rudolf Wille (formal concept analysis); Isbell (strongest case if Isbell duality becomes a central term); Dusko Pavlovic (the nucleus; external link by default).
 - **Later:** Voevodsky, if step 3 of the climb becomes active.
 - **Distributional ancestry:** Zellig Harris (case stronger after the research); J. R. Firth (in the authors' lineage through Bradley's blog; to decide).
 - **Use theory:** Paul Horwich (named by the 2021 paper; to decide).
 - **Model behaviour:** Chris Olah and Neel Nanda (mechanistic interpretability); Andrew Saxe (learning dynamics); Alethea Power (grokking, to decide). The brewing-period round proposes no pages; Barak, Saphra, Hoogland as external links.
+- **Probability and entropy:** Tom Leinster (strongest case now the branch is built), Tobias Fritz, John Baez; Juan Pablo Vigneaux to watch. The cases are in the carried list at the end of this file.
 - **Counter-position:** Emily Bender and Stevan Harnad.
-- **Existing pages touched:** Lawvere (Isbell duality; metric spaces as enriched categories, 1973), Saussure (the structuralist return), Wittgenstein (language games, if the close-affinity piece uses them).
+- **Existing pages touched:** Saussure (the structuralist return; it is on the structuralism subject now, so a line on his page only if wanted), Wittgenstein (language games, if the close-affinity piece uses them; `research-wittgenstein-games.md` placement option 2).
 
 ## 4. Close affinity
 
@@ -69,9 +56,156 @@ The seed page *When category theory and the seed meet*: Yoneda at P0 as the stat
 
 ## Order
 
-Jules, 2026-12-18: the category theory subject first, then the person pages, then the language section.
+Jules, 2026-12-18: the category theory subject first, then the person pages, then the language section. The first two are built.
 
-1. **Category theory subject:** the split (landing with the overview; *What is category theory?*), then the subsections: enriched category theory, and the category theory of language (Lambek and DisCoCat as what came before; the Bradley–Terilla line listed and explained at research level, neutral, no worked examples).
-2. **Person pages:** Bradley, Terilla, Vlassopoulos, Gastaldi, each saying their part briefly and pointing to the language subsection; the rest of the candidate list (section 3) later.
-3. **Language section:** the detailed discussion with examples (continuation, meaning as profile, entropy), in SPLectrum's voice, with the Tools guide to enriched categories and the Vocabulary side (concepts from the nucleus, comparing two games); links run down to Tools and the subject.
-4. AI (landing, generative AI, the model material), then close affinity, reality and the post. The seed page when the discussion gets there.
+1. **Language section:** built as far as it is in scope; *SPLectrum's take* names the footholds and links down. Kept on the backlog (Jules, 2026-12-21): the detailed discussion with examples (continuation, meaning as profile, entropy), in SPLectrum's voice; the Tools guide to enriched categories; the Vocabulary side (concepts from the nucleus, comparing two games).
+2. **Next: AI** (landing, generative AI, the model material), then close affinity, reality and the post. The rest of the person list (section 3) as the work reaches it. The seed page when the discussion gets there.
+
+## Carried from the research notes of 2026-12-18 (the notes deleted 2026-12-21; their pages are built)
+
+Open checks, blocked sources and the person discussion list, kept for the remaining work. The full notes are in git.
+
+
+### From `research-hott.md`
+
+#### Open checks
+
+- Voevodsky's own account of dates and motive ("The origins and motivations of univalent foundations", *IAS Letter*, 2014): ias.edu sits behind a Cloudflare challenge, blocked for WebFetch and curl. Needed only if a page gives his motive (errors found in his own published work [U]) or the 2009 date.
+- Lean 4 and homotopy type theory today (any library; the van Doorn 2021 Zulip remark) [U].
+- Lean 3's release year: van Doorn and others say 2016, the mathlib paper "early 2017" [C, S8; S7]. A detail; avoid giving a year.
+- Awodey's structuralism paper: journal venue (*Philosophia Mathematica*, 2014) [U]; preprint opened.
+- Lurie: book years and publisher [U].
+
+---
+
+
+### From `research-enriched.md`
+
+#### Open checks
+
+- The Cauchy-completion passage in the 1973 text itself (pages after p. 142 not read; scanned images).
+- Isbell 1960 and 1966 at source: blocked (ams.org verification page, projecteuclid.org bot check).
+- How Bradley, Gastaldi and Terilla (*Notices AMS* 71, 2024) name and credit the nucleus: blocked (ams.org 403; the copy at qcpages.qc.cuny.edu reset the connection).
+- Willerton's blog post on the nucleus of a profunctor (date, wording): golem.ph.utexas.edu timed out.
+- Baez, "Isbell duality", *Notices AMS* (nLab gives 70 (2022); vol. 70 is 2023): blocked; a plain-language source if wanted.
+- Pavlovic 2012's conference publication (ICFCA 2012, LNCS) [U]; the arXiv version was read.
+- Isbell's tight-span paper, 1964 [U].
+- Side note for the Lawvere page's life paragraph: the 1973 paper is signed from the Università di Perugia, which the page's list of positions does not name. Not checked further.
+
+
+### From `research-language-piece.md`
+
+#### Open checks
+
+1. Lambek's own categorical reading of his calculus (late 1960s) [U]: needed only if a page says the 1958 calculus is category theory. The tools-page line (above) is the sweep item either way.
+2. DisCoCat's published volume and pages (*Linguistic Analysis* 36) [U]; the Lambek volume's editors [U].
+3. Gastaldi 2021: quotations paginated by the author's version; if a page gives journal page numbers, map them on the Springer PDF (reachable).
+4. The types paper's venue: arXiv v2 (6 November 2026) carries no journal reference; the earlier note read it as submitted to *Logical Methods in Computer Science* from the PDF.
+5. Formal concept analysis date: Wikipedia has Wille 1981; Willerton cites Wille's paper in *Ordered Sets* (Springer, 1982). A detail; matters only if a page states a year.
+6. Outside this topic, but the piece names them: Bender and Koller (2020) at source (aclanthology.org, not tried), and Harnad, for the counter-position.
+
+
+### From `research-ct-where-it-lives.md`
+
+#### Open checks
+
+1. Lambek and Scott, the book's division into parts [U, search summary]: the draft avoids it; open the table of contents if a page wants it.
+2. Who first phrased a TQFT as a symmetric monoidal functor out of a cobordism category [U]: the draft keeps to Atiyah's own framing and avoids the question.
+3. Chemistry beyond the 2026 SBGN paper (Baez and Pollard, reaction networks, 2017) [U]; the draft says "biochemical reaction networks" on the checked paper only.
+4. Denotational semantics' origin in Scott–Strachey domain theory [U, memory]; the draft does not use it.
+5. Topos Institute's UK branch and ARIA funding [U in the LLM note]; the draft does not use it.
+
+Blocked or unreachable this round: ncatlab.org (as before); Wikipedia has no "Topos Institute" article; Cambridge's catalogue page for Lambek and Scott returned an error (the copyright page on assets.cambridge.org was read instead).
+
+
+### From `research-ct-probability-entropy.md`
+
+#### Person pages: discussion list (collaborative call, nothing proposed as admitted)
+
+- **Tom Leinster**: the strongest case if the branch is built: magnitude, the axiomatic diversity book, co-author of the entropy characterisation, credited in the enriched piece (reflexive completion) and behind Bradley–Vigneaux. Importance within SPLectrum depends on how far the entropy and "size" strand goes.
+- **Tobias Fritz**: Markov categories and both characterisation papers; principal of the synthetic-probability line. Case rises if Markov categories get more than a summary.
+- **John Baez**: co-author of both characterisations; wide expository role (and his "Isbell duality" note). His importance to the site is broader than this branch; raise only if a strand needs him.
+- **Michèle Giry**: one paper; external link.
+- **Bart Jacobs, Kenta Cho, Paolo Perrone, Peter Golubtsov, Nikolai Čencov, Pierre Baudot, Daniel Bennequin, Juan Pablo Vigneaux, Toby Smithe**: external by default. Vigneaux is the one to watch if the language section leans on the magnitude paper beyond what the language piece holds.
+
+---
+
+#### Open checks
+
+- Giry 1982 at source (Springer, paywalled): what Section 4 says, in her words; whether she names the monad.
+- Lawvere's 2020 video remark (YouTube, Patterson talk, 6 June 2020, 1:00:20) is quoted via nLab only; the 2025 commentary (S2) covers the same ground in print, so the page can use S2.
+- The year the Rota copy became public ("2012", nLab) [U].
+- Baudot–Bennequin journal text (MDPI blocked); the abstract phrases are from the MiS preprint page as relayed by the fetch tool: re-check verbatim before quoting.
+- Čencov's monograph (1972/1982) not opened; the Fisher-metric uniqueness is as Nielsen states it.
+- Jacobs's book: title, publisher, status.
+- *Entropy* 13 (2011) published version not opened; quotations are from arXiv v3 (18 November 2011), after acceptance. Same for Baez–Fritz (arXiv v2, 11 July 2014).
+- A named critic of the programme, if a page wants a closer: none found; search not exhaustive.
+- Lawvere's 2020 abstract speaks of "historical events that occurred in the mid-1960s" while dating the document "Spring 1962" and naming the Cuban missile crisis year [C, S2]: a page keeps 1962.
+
+#### Blocked sources
+
+- link.springer.com: Giry's chapter (paywall; metadata and references read).
+- mdpi.com (403): Baudot–Bennequin; the *Entropy* versions of Baez–Fritz–Leinster and Bradley 2021.
+- bookstore.ams.org (403): Čencov's monograph page.
+- www.maths.ed.ac.uk/~tl/papers/ (403); the homepage itself was reachable.
+
+
+### From `research-rorty-vocabulary.md`
+
+#### Open checks
+
+- Whether Brandom's 2020 chapter reprints or revises "Vocabularies of Pragmatism" (in Brandom, ed., *Rorty and His Critics*, 2000) [U]; matters only if the site ever cites Brandom here.
+- The 1986 *London Review of Books* version of chapter 1 ("The Contingency of Language", vol. 8 no. 7) was not opened; the book text is what the pages cite, so this is not needed.
+
+
+### From `bradley-td-research.md`
+
+#### Open checks
+
+1. Start date at Alphabet's Sandbox team and SandboxAQ; whether she is still there in 2026 beyond the university's profile (no LinkedIn or SandboxAQ page found).
+2. The CUNY GC news item (November 2020) for the X postdoc's start; *Math Horizons* 29(2) interview (not tried).
+3. MIT Press page for the book's exact date and description (blocked); Open Library gives 2020, 168 pp.
+4. *Physical Review Research* 7, 041001 (2025) seen only on her About page; the APS page was not opened.
+5. For the drafted post (Jules's call, for information only): the quote "we just looked at what LLMs have access to" is from her Math3ma post of 1 February 2025, not from Quanta [C, M]; "fighting through the fog" and "by hand with pen and paper" were not found in the pages opened (About, the first post, the magnitude post, MGB) [U]; "Calculus III" matches her own "Calculus 3" [C, MGB].
+6. The *Notices* passages are reused from Terilla's copy (prior); ams.org itself is still blocked.
+
+
+### From `terilla-research.md`
+
+#### Open checks
+
+1. Executive Officer: permanent or acting, and since when (Graduate Center catalogue or people page; both refused or script-rendered).
+2. When he joined Queens College (needs a CV or institutional page; only "by 2006/2007" from papers).
+3. His Stony Brook role, 2002–03 (likely a postdoctoral post [U]); a CV would settle it, and the page can do without it.
+4. What Tunnel is and his role there (only if a page wants it; otherwise drop).
+5. *Entropy* volume and article number for the Stokes–Terilla paper.
+6. The Initiative for the Theoretical Sciences role (itsatcuny.org did not connect); "involved with" is his own word.
+7. Venue of the 2026 types paper (no journal reference on arXiv v2; the v1 PDF carries a template line "Preprint submitted to").
+
+
+### From `vlassopoulos-research.md`
+
+#### Open checks
+
+1. Whether the 2017 New York company is Tunnel, and his role in it [U]. The live tunnel.tech refused (429), and the 2018–21 Wayback copies name no founders.
+2. His present IHÉS title, if any [U]. Not on the IHÉS people pages searched.
+3. The date of the ILSP profile [U]: the page carries no date. Its "Currently" sentence fits 2024 onward.
+4. Whether Gaubert–Vlassopoulos 2024 has gone to a journal [U]: arXiv v1 only, nothing in Crossref.
+5. Whether "Thought Technology" (*The Unravelers*, A K Peters/CRC 2008, pp. 68–71, Crossref metadata only) is his [U]. The book is an IHÉS photo book. Discard either way.
+6. Google Scholar and DBLP for any further language paper (not reached).
+
+
+### From `gastaldi-research.md`
+
+#### Open checks
+
+1. Journal pagination of the *Philosophy & Technology* quotations (Springer, subscription). The HAL copy halshs-03995271 [U] may be the same author's version.
+2. The SPHERE status today (the About page's "external researcher" against the CV's dated entries). Only needed if the page names SPHERE.
+3. *Philosophical Investigations* § 11 (the tool-box), wording and translation, if any page sets Gastaldi's "game rather than tool" beside it.
+4. Gastaldi and Pellissier 2021 beyond the abstract, if the page says more than its abstract does.
+5. Whether anything published since the November 2025 CV changes the position line. The home page news to 20 November 2026 shows no change [C, G1].
+
+#### Blocked or unreachable
+
+- Nothing new blocked this round. The ETH people search returned 404 (a guessed URL, not a refusal), and the Rycolab profile served as the institutional confirmation.
+- From earlier rounds, still relevant: ams.org (bot challenge; the *Notices* article is read from Terilla's copy), tandfonline.com (403; the ISR paper is read from the author's version), and Springer full text for *Philosophy & Technology* (subscription).

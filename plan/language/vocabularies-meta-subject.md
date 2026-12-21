@@ -40,9 +40,9 @@ To work out how a neutral meta subject (keyword doorway) for **vocabularies** sh
 4. **Concept formation** — in development and in learning; and the physical route: Rovelli's correlation-to-concept step (language document §2.1) as the field's floor, with signal and language onward on the language side.
 5. **Change of a concept** — **[C, unchecked]** Kuhn on "mass" (the term kept, the content changed); conceptual history (Koselleck's *Begriffsgeschichte*); Thagard's *Conceptual Revolutions* (1992) as it bears on single concepts. Field home for the evolution core's "a concept can evolve language-game-wise and remain the same concept in name" (`plan/evolution-follow-on/evolution-follow-on.md`).
 6. **Lexicons and terminologies** — lexicology and lexicography; terminology science (Wüster); controlled vocabularies, thesauri and taxonomies in information science.
-7. **Language and thought** — the seam with the language doorway; held here or there and cross-linked (open).
+7. **Language and thought** — held on the language side: the page *Language and thought* in the language meta subject (`/positioning/subjects/l/language/language-and-thought/`, 2026-12-21); a cross-link from here when this doorway exists.
 
-## 5. Backing check (site state, 2026-10-07)
+## 5. Backing check (site state, 2026-10-07; unchanged at 2026-12-21)
 
 **Person pages that exist:** Wittgenstein, Fodor, Kuhn, Quine, Putnam, Carnap.
 
@@ -56,5 +56,4 @@ Backing is thin; most of the bundle is still to build. Who earns a person page i
 
 - Research the word: where the field says vocabulary, lexicon, concept and category, and what each covers — expected to tune the branches and settle the doorway's name.
 - Decide the first backing to build (a concepts subject is the likely start).
-- Open: where language and thought is held.
 - Open: whether change of a concept warrants its own branch or sits under concepts, given its weight for the evolution core.

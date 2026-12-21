@@ -2,11 +2,11 @@
 
 Working note, opened 2026-09-17. Candidates, not drafts: storylines settled far enough to be written, no slots claimed. The pipeline decision stays with Jules.
 
-These come out of *A Revolution in Cognition?* (2026-10-01), which was cut back to an opener. That post ends on a door rather than a conclusion — a revolution in cognition would be a revolution in what we are prepared to count as cognition at all — and three candidates were set out to walk through it. The first, *The Decentralised Cognition Revolution*, is written; the two below remain.
+These come out of *A Revolution in Cognition?* (2026-10-01), which was cut back to an opener; three candidates were set out to carry on from it. The opener now ends on "the revolution worth having is to understand cognition from the ground up, not only in AI but equally in life in general". The first candidate, *The Decentralised Cognition Revolution*, is written (parked on 2030-03-01); the two below remain.
 
 ## 2. The upward direction
 
-How decentralised cognition extends *our* mental capabilities — the direction the opener defers explicitly ("a subject with enough in it to deserve its own post, another time").
+How decentralised cognition extends *our* mental capabilities. The opener touches it (we hand our artefacts "substantial amounts of *thinking*") without working it out.
 
 **Jules has material for this one (2026-09-17) — it needs work, but the direction is live and the world is already moving that way: how we go about solving problems is changing rapidly as the AI capabilities land.** That is the post's ground — not a promise about what machines will do, but a change already under way in how work gets approached.
 

@@ -48,6 +48,7 @@
 ## 3a. Further Real Life work noted (Jules, 2026-10-13)
 
 - **[A]** Check the "placeholder sections" to see whether they need more information for a reader (comes after Life and AI). The bottom three boxes — Language, Vocabulary, Tools — haven't been started, and Engineering has stalled (not for a bad reason).
+  **[S, 2026-12-21]** Language, Vocabulary and Tools have since been started (December 2026), so the check concerns what is still thin there.
 
 ## 4. Open questions
 

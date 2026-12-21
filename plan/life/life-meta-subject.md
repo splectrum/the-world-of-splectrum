@@ -20,6 +20,8 @@ Same provenance marks as the meta-subject working documents.
 
 To work out how a neutral meta subject (keyword doorway) for **life** should be shaped: the field's material on what life is, including the field's own stretches of "living" beyond the cellular case, gathered and organised so the diversity becomes visible, in the field's voice, with SPLectrum-inspired categorisation. Origin of life is one part of it.
 
+**Where it stands (2026-12-21).** Built 2026-11-07: the landing `/positioning/subjects/l/life/` (the word across its homes, with pointers to existing pages) and its first page, *Definitions of life* (one sense of the word, sorted by what each definition goes by, with those who decline and the questions across the families, "how far the word reaches" among them). The post *Life, Alive or What?* (2026-11-08) is out. Next: which homes get pages and which persons are discussed (`homes-of-life-research.md`), then origin of life as its own subsection (§ 6.9a).
+
 ### 6.2 How it came up
 
 - The evolution doorway already carries assembly theory (`/positioning/subjects/a/assembly-theory/`) and mineral evolution (`/positioning/subjects/m/mineral-evolution/`, and the evolution bundle's `mineral-evolution.md`), plus chemical evolution (the bundle's `chemical-evolution.md` — Calvin, Eigen; the doorway frames it as where the unfolding sense hands over to descent). Origin of life is where these meet, but the site has no page of its own for it.
@@ -54,6 +56,7 @@ To work out how a neutral meta subject (keyword doorway) for **life** should be 
   - **process or information** — selection, functional information, assembly;
   - plus a branch for the **boundary cases** the field itself names as candidates for "living": minerals, planets (Gaia), flames, the technosphere, languages, economies.
 - Possible further branches (sketch only): definitions of life; origin of life; life as information; life as organisation; life and environment (co-evolution — Hazen's coupled mineral–life history); life elsewhere and artificial life.
+- Overtaken in part: the landing went by the homes of the word, and *Definitions of life* by its own eight families (substance, function, energy, form, evolution, information, surroundings, agency). What remains of this sort is the boundary-cases branch (§ 6.10).
 
 ### 6.6 Architecture — where each part goes
 
@@ -76,11 +79,11 @@ To work out how a neutral meta subject (keyword doorway) for **life** should be 
 - **Agency sketch.** "Direction embedded in the landscape" fits the mineral–life coupling — the landscape changes because of what walks it.
 - **Sequencing decision of 2026-10-05** (in git history on the old repository, not in the current plan): the evolution posts are parked until the origin-of-life work, combined with Hazen's mineral evolution and tied to language as the medium, creates a contrast situation. Two post candidates were flagged 2026-09-06 with backing live: *Origin of life — assembly theory* and *Origin of life — Robert Hazen, the living earth*. These could go first while the life doorway matures.
 
-### 6.9 Backing check (site state, 2026-10-11)
+### 6.9 Backing check (site state, 2026-12-21)
 
-**Subjects that exist:** assembly theory (bundle), mineral evolution (subject, plus the evolution bundle's page), chemical evolution (evolution bundle), autopoiesis, biosemiotics; thermodynamics (with *away from equilibrium*), complex adaptive systems and phase transitions carry dissipative structures.
+**Subjects that exist:** life (landing and *Definitions of life*), assembly theory (bundle), mineral evolution (subject, plus the evolution bundle's page), chemical evolution (evolution bundle), autopoiesis, biosemiotics; thermodynamics (with *away from equilibrium*), complex adaptive systems and phase transitions carry dissipative structures.
 
-**Person pages that exist:** Walker, Cronin, Hazen, Schrödinger, Crick, Eigen, Kauffman, Woese, Haldane, Kolchinsky, Wolpert, Solé, Zenil, Lovelock, Margulis, Maturana, Varela, Langton, Prigogine, Smolin, Lyon, Levin.
+**Person pages that exist:** Walker, Cronin, Hazen, Schrödinger, Crick, Eigen, Kauffman, Woese, Haldane, Kolchinsky, Wolpert, Solé, Zenil, Lovelock, Margulis, Maturana, Varela, Langton, Prigogine, Smolin, Lyon, Levin, Jonas, Friston, Chaisson.
 
 **No page yet:** Rosen, Cleland, Calvin, Oparin, Miller; no subject on Gaia, artificial life or origin of life.
 
@@ -93,5 +96,5 @@ Who earns a person page is a collaborative decision, not settled by this list.
 ### 6.10 Next steps and open questions
 
 - Open: how the boundary-cases branch is framed so it reports without arguing.
-- Open: whether the two origin-of-life posts go ahead before the doorway.
+- Open: whether the two origin-of-life posts go ahead before the origin-of-life subsection (the doorway itself now exists).
 - Open: whether to restore the 2026-10-05 sequencing dependency to `plan/evolution-follow-on/evolution-follow-on.md`.

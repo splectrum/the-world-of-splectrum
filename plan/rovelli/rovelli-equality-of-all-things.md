@@ -56,7 +56,6 @@ The structural test passes almost line for line: "described only from its inside
 
 ## Open
 
-- Which surface: the Rovelli person page (outside voice), the relational-quantum-mechanics subject, or a close-affinity piece. **No fence** — see the withdrawal above.
+- Which surface, beyond the entry the Rovelli person page now carries (2026-12-05): the relational-quantum-mechanics subject, a close-affinity piece, or the Real Life page planned in `rovelli-writings.md`. **No fence** — see the withdrawal above.
 - The levelling difference (2) also rests on a lecture summary's gloss of his examples rather than his own text, and should be held until the book is read.
 - The book has not been read. Everything above is from apparatus, lectures and reviews — sufficient for a placement decision, not for writing a page.
-- The van Fraassen connection: his 2010 "Rovelli's World" is credited in the preface, which bears on the existing van Fraassen page.

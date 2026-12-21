@@ -2,6 +2,8 @@
 
 *Status: working document, opened 2026-10-07. A record of a discussion and the direction that came out of it — not a build plan. The doorway will take research, discussion and evolution; insight is what matters, not speed.*
 
+*Built (state 2026-12-21): the hub at `/positioning/subjects/l/language/`, divided by field (§10), with* What makes a language, Animal communication, Signals and codes, Language and thought*, the* Music and meaning *subsection (landing and two pages) and the* Linguistics *subsection (landing, Functional and cognitive linguistics, Psycholinguistics). References at the bottom of every page.*
+
 ## How to read this document
 
 Items in the discussion record carry a provenance mark.
@@ -98,9 +100,8 @@ The discussion started from Carlo Rovelli's essay "Meaning = Information + Evolu
 ### 3.1 Why it fits
 
 - **The central keyword.** "Being implies language" is P0; meaning lives in language on the position, so meaning can be served inside a language doorway rather than needing one of its own.
-- **Three surfaces, two already standing.** The site's top-level Language section is the position's own voice ("If being implies language, language is wherever there is interaction…"), with natural, formal, software and DSL types. A language meta subject in Positioning would be the field's side — how the fields themselves use the word. The Language section links down into the doorway; the doorway does not link up.
+- **Three surfaces.** The site's top-level Language section is the position's own voice, with *What is a language?* and the types (natural, formal, software, DSL). The language meta subject in Positioning is the field's side — how the fields themselves use the word. The Language section links down into the doorway; the doorway does not link up.
 - **The physical-route work gets a home the field itself backs.** Skyrms traces "from signals to language"; Steels runs language games in robots; biosemiotics speaks of signs and codes. A branch on signals and codes can sit in the doorway on the field's own words, with semantic information as one of its leaves.
-- **A ready-made criterion page.** Hockett's design features of language (1960) and the recursion debate (Hauser, Chomsky and Fitch, 2002) are the dominant measure of what counts as language — presentable at full strength, then shown for what they do not measure, as the evolution doorway's criterion page does.
 
 ### 3.2 What needs care
 
@@ -111,22 +112,7 @@ The discussion started from Carlo Rovelli's essay "Meaning = Information + Evolu
 
 ---
 
-## 4. Draft branches (a working sketch, to be tuned)
-
-0. **The word** — what "language" has been taken to cover, and when its extensions were made.
-1. **Human languages** — linguistics; philosophy of language.
-2. **Formal and programming languages.**
-3. **Origins and evolution of language.**
-4. **Animal communication** — with the criterion material (design features, recursion).
-5. **Signals and codes** — signalling games, biosemiotics and code biology, semantic information.
-6. **Language and thought** — the language of thought; linguistic relativity.
-7. **Language games.**
-
----
-
 ## 4a. Revision — two doorways, language and vocabularies (2026-10-07, later the same day)
-
-The draft branches above predate this decision; read them through it.
 
 - **[A]** Two doorways, not one. **Language is about totality; vocabularies are about parts.** Vocabularies are an independent unit, with linking between the two.
 - **[A]** Vocabularies are the concept schemes — the registers — that language uses. Language is the relational constructs that bring all registers together.
@@ -146,7 +132,7 @@ The draft branches above predate this decision; read them through it.
 | change *of a concept* (Kuhn on "mass"; conceptual history of a word) | change *of a scheme* (scientific revolutions, the gestalt switch) |
 | lexicon, terminology, controlled vocabularies, taxonomies | signals and codes; the kinds of language; origins and evolution |
 
-**Revised branch sketch for the language doorway** (to be tuned):
+**Revised branch sketch for the language doorway** (overtaken by the division by field, §10; kept for the themes a field-divided hub still has to place):
 
 0. **The word** — how far "language" has been extended, and when. With the wide scope this branch also reports the field's dispute over whether the extensions are literal (genetic code, animal communication); reported, not settled.
 1. **The kinds** — human, formal and programming, animal communication, the genetic code; parallel to the Language section's types, each pointing into the branches below.
@@ -165,27 +151,20 @@ The vocabularies doorway has its own working document: `plan/language/vocabulari
 
 ---
 
-## 5. Backing check (site state, 2026-10-07)
+## 5. Backing check (site state, 2026-12-21)
 
-**Person pages that exist:** Wittgenstein, Chomsky, Saussure, Peirce, Fodor, Frege, J. L. Austin, Searle, Pinker, Tomasello, Jakobson, Quine, Rorty, Carnap, Shannon, Rovelli, Kolchinsky, Hoffmeyer.
+**No person page yet** for names the pages lean on: Hockett, Martinet, Levelt, Skyrms, David Lewis, Steels, Sapir, Whorf, Humboldt, Deacon, Dretske, Millikan, Harnad, Pattee, Barbieri, Kull, Grice, Davidson, Weaver. Subject first, then the person list extracted from the topics (§10); who earns a page is a collaborative decision.
 
-**No page yet:** Hockett, Skyrms, David Lewis, Steels, Sapir, Whorf, Deacon, Dretske, Millikan, Harnad, Pattee, Barbieri, Kull, Grice, Davidson, Humboldt, Weaver.
-
-**Subjects that exist:** semiotics; biosemiotics; domain-specific languages; translation theory (with machine translation); social construction of reality; language change (on the evolution doorway).
-
-**Subjects owed or to consider:** semantic information; signalling games; animal communication; linguistic relativity; philosophy of language; origins of language.
-
-Who earns a person page is a collaborative decision, not settled by this list.
+**Fields named on the hub without a page or subsection yet:** philosophy of language; semiotics (links out to the subject); formal languages and computing; biology beyond animal communication (the genetic code, biosemiotics); information and communication theory beyond *Signals and codes*. Also owed or to consider: origins of language; *The word* (§6); *Behaviour* (§13).
 
 ---
 
 ## 6. Next steps and open questions
 
-- Research the word: what "language" has been taken to cover across the fields, and when each extension was made — expected to tune the branches.
-- Decide the first backing to build, and whether semantic information is a subject in its own right before the doorway.
+- Research the word: what "language" has been taken to cover across the fields, and when each extension was made, for a cross-cutting page *The word* when the hub's opening grows.
+- Semantic information is not a subject of its own (decided in the Kolchinsky round, closed 2026-09-16: not a field); it is treated on *Signals and codes* and on the seed-ring page `positioning/seed/semantic-information.md`.
 - Open: whether "language games" is a branch or a thread running through several branches.
-- Open: where language and thought is held — here or in vocabularies — with the other cross-linking.
-- The literal-extension dispute needs its own research pass before branch 0 is built.
+- The literal-extension dispute needs its own research pass before *The word* is built (the genetic-code dispute is reported on *Signals and codes*, the animal case on *Animal communication*).
 
 ## 7. Concepts and the circle (2026-10-16)
 
@@ -197,28 +176,6 @@ Settled in discussion; to be stated on the Language pages so the position is cle
 - **[A]** The circle — a concept is a language expression, used to create language expressions — is owned, not hidden. The position to state: it is grounded (the first relations in a bag are the being's interactions with its surroundings, not earlier concepts) and in time a spiral, not a circle (each concept made from earlier expressions, the web staying coupled to its history).
 - **[C]** Backing to weigh for the statement: molecularism (Dummett) against holism — a bounded set answers the instability objection (Fodor and Lepore); conceptual role semantics (Sellars, Brandom); distributional semantics (Firth); grounding (Harnad); atomism (Fodor) as the live disagreement, not to be settled; respectable circular shapes — Neurath's boat, the hermeneutic circle, recursion, objects known by their relations (Yoneda). Animal concepts: Herrnstein's pigeons, vervet alarm calls (Seyfarth and Cheney). All to be checked against sources before use.
 
-## 8. Rework of *What is a language?* (review 2026-10-16)
-
-The page (`docs/language/what-is-a-language/splectrum/index.md`, last touched 2026-05-13) holds its core — a bounded set of concepts and relations, the two views with vocabulary, language games as a specialisation — but lags the site. To do after the SPLectrum 101.
-
-- **The rework**
-  - *A wider aperture* hedges ("a question to sit with") where the site has decided: being implies language, language wherever there is interaction. State that; the open question becomes how far the structural description (concepts, labels) carries down, not whether to count them.
-  - What a concept is: replace "whatever carries meaning as a distinguishable thing" with the § 7 position — a concept identifies a set of relations, a label, not a building block, concrete as well as abstract, never a category of one, the cognition-style simplification.
-  - Relations within and between concepts, and the circle owned (§ 7): grounded in interaction, a spiral in time.
-- **Alongside**
-  - The dynamic view says only "operating, producing": add a paragraph on language as the medium of experience, personal first, and as meaning, communication and agency (playing the game or changing it), pointing to the seed pages for the full treatment.
-- **Polish**
-  - Link Wittgenstein's person page; mention Saussure and structuralism (meaning through differences).
-  - "Provided the relations among the concepts are real" — sharpen (relations in use, doing work) or cut.
-  - Light P-tag anchors (P0, P1).
-  - Front matter: lastmod and description after the rework.
-
-
-## 9. Built first: the hub and *What makes a language* (2026-12-20)
-
-- **[A]** The material the Language section's *In general* page needs (Hockett's design features and their criticism, Martinet's definition, Levelt on the line, sign languages as the counter-case) goes into a language meta subject, as a page within it. Not person pages, not a free-standing subject.
-- **[C]** Shape proposed: the hub at `/positioning/subjects/l/language/`, on the Evolution hub's model, small at first: an opening on the word's reach from what the site already holds (human languages spoken, written and signed; formal and programming; animal communication; the genetic code; music) and a page list that grows. First page *What makes a language* (the criterion page of §4's branch 4; Evolution's *The criterion* is the model): Hockett 1958 and 1960 and the criticism (Wacewicz and Żywiczyński 2015), Martinet's definition, recursion (Hauser, Chomsky and Fitch; pointer to nativism), Levelt's linearisation (channel against attention, the ASL sentence), sign languages (Stokoe; simultaneity, Loos et al.; ABSL, Sandler et al.; iconicity, Dingemanse et al., Vigliocco et al.; multimodal speech). Animal communication next, as a second page, backing *Beyond words*. Research on the word (§6) later, when the hub's opening grows. Sources: `submissions/language-carrier-and-meaning-research.md` with its cold check.
-
 ## 10. Division by field; subjects stay separate (Jules, 2026-12-20)
 
 - **[A]** The language meta subject is divided by field, like Evolution: in Positioning it has to be like that. The Language section itself is structured by theme.
@@ -229,7 +186,6 @@ The page (`docs/language/what-is-a-language/splectrum/index.md`, last touched 20
 ## 11. Music moves into the meta subject (Jules, 2026-12-20)
 
 - **[A]** Music is communication and so falls under the language meta subject; music and meaning "speaks 'language'". The rule that existing subjects stay separate does not keep a subject that should not exist as one. Placement is structure, not content: the pages stay neutral and report the dispute over whether music means anything in full.
-- Done: the subject (split the same day into a landing and pages, per the hub-landing rule in `process/page-structure.md`) moved to `/positioning/subjects/l/language/music-and-meaning/`, title *Music and meaning* (Jules kept the title): the landing, *Formalism and expression* (with absolute and programme music folded in) and *Expectation, prediction and the brain* (from `submissions/music-cognition-research.md` with its cold check; cold-reviewed, fixes applied). Old address redirects (301). Inbound links repointed; the Subjects index entry folded into Language's.
 
 ## 12. Linguistics as a subsection; the landing as one sequence (Jules, 2026-12-20)
 
@@ -237,13 +193,11 @@ The page (`docs/language/what-is-a-language/splectrum/index.md`, last touched 20
 - **[A]** Linguistics becomes a subsection of the language meta subject (`/positioning/subjects/l/language/linguistics/`), not a separate subject: it holds no ground outside language. Size is no objection: a subsection has its own landing and pages, as music and meaning has.
 - **[A]** The stream subjects that reach beyond linguistics stay separate (structuralism: anthropology, culture, post-structuralism; nativism: philosophy of mind; developmental psychology: psychology). The linguistics subsection introduces each stream properly on its own terms before pointing to them; a pointer alone is not enough.
 - **[A]** Language change stays under evolution (its framing is evolution's: whether languages evolve); the linguistics subsection introduces historical linguistics on its own terms and links to it.
-- Shape: the discipline's overview (sound, form, meaning, use, change); structural linguistics (pointing to structuralism and semiotics); generative linguistics (pointing to nativism and Chomsky); historical linguistics (introduced, linking to language change under evolution); acquisition (pointing to developmental psychology); and, in summary, the streams the site does not hold yet: functional and cognitive linguistics, psycholinguistics (Levelt; ties to `submissions/prediction-and-channels.md`), sociolinguistics, typology.
-- Order: research round on the streams not on the site, with its cold check; draft; review; the landing's linguistics paragraph becomes the subsection's entry.
 
 ## 13. Behaviour as a field; language and thought (Jules, 2026-12-21)
 
 - **[A]** "I think behaviour has to be, it is expression - a language of its own. Language as medium of expression runs through all. One individual and the other, between individuals, between groups in a species, between species. Pick a context and there are relations, and there is language."
 - **[A]** Behaviour is a field of the language meta subject, and Sapolsky's human behavioural biology comes into it as that field (his person page and lecture-series page stay person pages; the field points to them). This follows the scope decided in §4a: SPLectrum's wider sense of language, wherever there is interaction.
 - **[S, agreed]** Boundary with the cognition meta subject: cognition gathers knowing (acquiring knowledge and understanding); behaviour is the outward side, acting and interacting, nearer language as expression. The two link to each other.
-- **[A]** Linguistic relativity is a key point for SPLectrum ("you make your own reality by your interactions"): a page *Language and thought* in the meta subject (`submissions/language-and-thought.md`). The research round is widened to Sapolsky's account of language, culture and behaviour, so that a *Behaviour* entry, and later a page, can rest on it.
-- **[A, later the same day]** *Language and thought* stays one compact page in its original, narrow linguistic scope: the ideas more than what research claims to prove ("riddled with 'shared tools' issues"). No Sapolsky there. The wider treatment (behaviour and Sapolsky, thinking, SPLectrum alignment, posts) goes beyond this scope and is dealt with later; the *Behaviour* entry waits for it.
+- **[A]** Linguistic relativity is a key point for SPLectrum ("you make your own reality by your interactions"). *Language and thought* stays one compact page in its narrow linguistic scope: the ideas more than what research claims to prove ("riddled with 'shared tools' issues"); no Sapolsky there.
+- **Remaining:** the wider treatment (behaviour and Sapolsky, thinking, SPLectrum alignment, posts; `submissions/language-and-thought.md`) comes later; the *Behaviour* entry, and later a page, wait for it.

@@ -131,7 +131,7 @@ The language in the world:
 
 | Carries now | Missing for the piece |
 |---|---|
-| 5.6 (Ogden, "mean"), 7, 4.0031, 4.111, 4.112, 6.53, the preface "finally solved" line | The solipsism remarks 5.62–5.641 (incl. 5.632 and the eye of 5.633); the preface line on the limit; 4.121 |
+| 5.6 (Ogden, "mean"), 7, 4.0031, 4.111, 4.112, 6.53, the preface "finally solved" line | The solipsism remarks 5.62–5.641 (incl. 5.632 and the eye of 5.633); the preface line on the limit (4.121 is on the page now, 2026-12-21) |
 | The private language argument from §243, with §258, the in-principle scope and Kripke's reading with its critics | §293; the SEP's "potentially social" against "essentially social" |
 | §§199, 202, 217, 241–242 | — |
 | — | Schopenhauer's influence (one clause); the 5.62 translation point (one clause) |
@@ -142,17 +142,17 @@ The language in the world:
 - **Heidegger, von Uexküll, von Foerster, Rovelli, Polanyi, Vygotsky.** They back what the piece would need.
 - **Maturana.** Backed. It could add "The observer is a human being, that is, a living system".
 - **Merleau-Ponty.** Missing: the "no inner man" preface line.
-- **Saussure.** Carries *langue/parole*. Missing: *parole* as the source of change in *langue* (now [C]). The page's "Where Saussure stops" section says the system "has nothing to say about how the system evolves", and that the living act of speech is set aside. The CLG states the reverse (Intro ch. IV; Part III ch. V) [C, S14], so this sentence needs review before the piece cites Saussure on change.
+- **Saussure.** Carries *langue/parole*. Missing: *parole* as the source of change in *langue* (now [C]; CLG Intro ch. IV; Part III ch. V [C, S14]). The "Where Saussure stops" section that said the reverse is gone from the page (checked 2026-12-21).
 - **Quine.** Missing: Neurath's boat (the epigraph and §1, now [C]).
 
 ## Placement options (proposals only)
 
 1. **The Wittgenstein page first.**
-   - Add a short paragraph on the self and the limits to *The early philosophy*: 5.6–5.641 with 5.632 and 5.633, the preface line on the limit, and 4.121. Add one clause noting that "which only I understand" is Ogden's 1922 rendering, which Wittgenstein corrected to "the only language that I understand" (Anscombe, after Lewy). Add Schopenhauer in a clause (SEP).
+   - Add a short paragraph on the self and the limits to *The early philosophy*: 5.6–5.641 with 5.632 and 5.633, and the preface line on the limit (4.121 is there). Add one clause noting that "which only I understand" is Ogden's 1922 rendering, which Wittgenstein corrected to "the only language that I understand" (Anscombe, after Lewy). Add Schopenhauer in a clause (SEP).
    - Add §293 and the community view to the private language paragraph.
 2. **Schopenhauer:** the §1 opening line, with the *Vorstellung* word test.
 3. **Merleau-Ponty:** the "no inner man" line.
-4. **Saussure:** *parole* changing *langue*, with the two CLG passages. Review the "stops" section.
+4. **Saussure:** *parole* changing *langue*, with the two CLG passages.
 5. **Quine:** Neurath's boat, the epigraph and §1, and the boat–ladder sentence.
 6. **Maturana:** optionally, the "living system" line.
 7. **Person pages, a collaborative call:**

@@ -216,6 +216,7 @@ The structure is doing its job if each familiar confusion comes apart into branc
 
 **Next step**
 
+- **[A, Jules, 2026-12-18]** The AI subject is started in three steps: a landing page on AI in general, guided by this document; a page on generative AI, to give it content; then the model material (language models, how neural networks learn). The full doorway grows later.
 - Research the history of "AI" as a word, and test the draft categorisation against how the term actually developed.
 
 **Open questions**
@@ -227,9 +228,9 @@ The structure is doing its job if each familiar confusion comes apart into branc
 
 **Backing to consider** (leaves to build or point to externally — decisions to be made together)
 
-- Subjects: the word "AI"; symbolic AI; connectionism; large language models (already recommended for the emergence bundle, including the contested emergent-abilities claims); mechanistic interpretability; critical AI studies; philosophy of AI; general-purpose technology / technological revolutions.
+- Subjects: the word "AI"; symbolic AI; connectionism; large language models (the contested emergent-abilities claims are already on the emergence subject's types page: Wei et al. 2022, Schaeffer et al. 2023); mechanistic interpretability; critical AI studies; philosophy of AI; general-purpose technology / technological revolutions.
 - Persons (for discussion, not decided): Guest, van Rooij, Rumelhart, Hinton, Bender, Perez, Andy Clark (note: the slug `clark` is James Clark).
-- The cognition subject currently has philosophy, psychology and neuroscience branches but, judging by its URLs, no computational/AI branch.
+- The cognition subject has biology, neuroscience and philosophy branches, and no computational/AI branch.
 
 **Sources to consult in research**
 
@@ -245,7 +246,6 @@ The structure is doing its job if each familiar confusion comes apart into branc
 - Dartmouth proposal (1955) wording; McCarthy's reported reasons for the term.
 - Ehsani et al. (2018), modelling dog behaviour from dog-mounted camera video; Peng et al. (2020), quadruped robots learning locomotion by imitating dog motion capture.
 - Dietvorst, Simmons and Massey (2015) on algorithm aversion.
-- Schaeffer et al. (2023) on emergent abilities as a metric artefact.
 - Chollet (2019), *On the Measure of Intelligence*; Narayanan and Kapoor (2024), *AI Snake Oil*.
 - Perez (2002); Bresnahan and Trajtenberg (1995); Solow (1987); Gordon (2016); Schwab (2016); Merchant (2023).
 

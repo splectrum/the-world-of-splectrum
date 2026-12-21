@@ -26,12 +26,12 @@ Register throughout: "is like" first. The entries say what each term is like and
 
 ### Algorithm
 - **Phrasing.** [A] The rules and interactions within one language game. [S] Rules being carried out, step by step, needing no insight to run (the technical sense fits: insight belongs to the finding, not the running). Compiled: equivalent in what it does, not a copy of any explanation of it.
-- **Status.** Proposed 2026-12-15.
+- **Status.** Proposed 2026-12-15; in the site glossary (*Algorithm*: concepts in relation and the rules by which they interact, run with no insight needed).
 - **Replaces.** "Algorithm" as the whole unit (consolidation § 3), now the language game.
 
 ### Language game
 - **Phrasing.** [A] The unit of language in motion: an algorithm in play. Like a game: pieces, rules, play, move by move, each move opening some next moves and closing others. [A] A language game is a set of concepts; it draws them from a vocabulary, and a vocabulary spans many games (2026-12-18).
-- **Status.** Settled as the term 2026-12-14 (over "practice"); "unit in motion" 2026-12-15; set of concepts within a vocabulary 2026-12-18. To be defined once, plainly, on the site.
+- **Status.** Settled as the term 2026-12-14 (over "practice"); "unit in motion" 2026-12-15; set of concepts within a vocabulary 2026-12-18. Defined on the site glossary (*Language game*, SPLectrum's sense, with Wittgenstein's under borrowed terms) and used on *SPLectrum's take*.
 - **Register words.** *Language game* in philosophy and on the seed; *algorithm* where cost or measurement matters; *protocol* in engineering (consolidation § 2).
 - **Replaces.** "Practice" as the general term.
 
@@ -40,7 +40,7 @@ Register throughout: "is like" first. The entries say what each term is like and
 - **Status.** 2026-12-15; replaces the [S] "not two parts, the same relations at rest and in motion".
 
 ### Vocabulary
-- **Phrasing.** [A] Language games as activities like Wittgenstein's examples, vocabularies in Rorty's sense of a whole way of talking (2026-12-18). [C] Rorty runs vocabulary and language game together at every scale (*Contingency* p. 5 and passim; `plan/why-a-cathedral/research-rorty-vocabulary.md`); SPLectrum separates them. A vocabulary is concepts made explicit, at rest. A vocabulary spans many language games; each game's concept set is a subset of it. "The details of these relationships is not that clear, but I think the division stands", and that is enough for now, to keep the vocabulary clear. At rest does not mean inert: labelling is how differentiation becomes durable.
+- **Phrasing.** [A] Language games as activities like Wittgenstein's examples, vocabularies in Rorty's sense of a whole way of talking (2026-12-18). [C] Rorty runs vocabulary and language game together at every scale (*Contingency* p. 5 and passim; the Rorty person page); SPLectrum separates them. A vocabulary is concepts made explicit, at rest. A vocabulary spans many language games; each game's concept set is a subset of it. "The details of these relationships is not that clear, but I think the division stands", and that is enough for now, to keep the vocabulary clear. At rest does not mean inert: labelling is how differentiation becomes durable.
 - **Status.** Settled 2026-12-18; applied to the SPLectrum Glossary (vocabulary, concept set, language game, and a borrowed-terms entry for Rorty's sense), the Vocabulary landing page, *What is a vocabulary?*, *Structure*, and `tone-of-voice/bottom-row-section.md`.
 - **Replaces.** "One vocabulary per language game", the game seen at rest (2026-12-15).
 - **The test** (Jules, 2026-12-18, after the Wittgenstein check, `plan/why-a-cathedral/research-wittgenstein-games.md` with its cold check): Within a language game a word's use is settled in practice, as sharp as that game needs; formalised, it becomes locked to one concept flavour. Across a vocabulary the same word carries a family of uses, one per game. [A] "Settled in practice when formalised becomes a locked concept flavour." Wittgenstein backs settled use (PI §§87, 198, 219, 242) and a word's "family of meanings" (§77); a sharp boundary only "for a special purpose" (§69), which formalisation is. "One per game" and the locking are SPLectrum's steps. Language games as activities like his §23 examples (he has no single size: one word, §71, to a tribe's language, §6); vocabularies in Rorty's sense of a whole way of talking (he too has no size).
@@ -80,7 +80,7 @@ Register throughout: "is like" first. The entries say what each term is like and
 
 ### Continuation
 - **Phrasing.** [S] The dynamic: the step to what comes next, taken again and again, each step weighted by what could follow. Low entropy is the trodden path; high entropy the "could be".
-- **Status.** Proposed.
+- **Status.** In the site glossary (*Continuation*), without the entropy wording.
 
 ### The Yoneda lemma, at rest and in motion
 - **Phrasing.** [S] At rest: a concept is known by its relations. In motion: a text is known by where it can go, the relations being continuations. The first is what a concept is like; the second is what meaning does.
@@ -98,7 +98,6 @@ Register throughout: "is like" first. The entries say what each term is like and
 
 ## Open
 
-- Whether "language game" carries SPLectrum's own sense explicitly on the site (bottom line, compiling, levels), and where it is first defined.
 - Where the cycle of compiling and generating is first stated: seed, reality or the bottom row.
 - Above level one: several subjects each with a language, convergence, translation between languages (P3, P4). No outside work has it; the Benjamin work is the first step in.
 

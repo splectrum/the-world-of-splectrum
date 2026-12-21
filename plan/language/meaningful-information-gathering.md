@@ -116,7 +116,7 @@ Lifted out into its own working document, 2026-10-12.
 - Field side: the language and vocabularies doorways (meaningful information, signalling, concepts); the life doorway (§6); the agency thread's research survey (§4, §5).
 - Theory side: the evolution core (privileged individual, discourse standing outside, concepts in motion); the reality section's approach (§3); the agency sketch's central joint (§4).
 - Seed side: the P2 surface for Rovelli's essay (§1).
-- Neutral pages: the Rovelli page (§1); possible Huw Price page.
+- Neutral pages: the Rovelli page (the meaning essay is on it; open: "Agency in Physics", §1); possible Huw Price page.
 
 ---
 
@@ -124,7 +124,7 @@ Lifted out into its own working document, 2026-10-12.
 
 - **[A]** The main importance of this work is language mapping: mapping meaning (in general) onto a stricter science language.
 - **[corrected]** Claude called correlation "the physical floor" under meaning. **[A]** The physical route (correlation → signal → language) is an explanation within a language — physics' account of meaning, one language among equals, not a floor beneath languages.
-- **[A]** Meaning ends up in concepts. **[C]** On the site's own definitions a concept is "a chunk of meaning that has been wrapped into a being", its meaning its position among the other concepts (value by difference). A differentiation that holds and has a position is a concept, however small — the bacterium's "more attractant" against "less" included. Meaning is held in concepts, concepts are held by subjects, and language is the relational constructs between them: the core of this document sits at the concept level — the vocabularies doorway's territory.
+- **[A]** Meaning ends up in concepts. **[C]** On the site's definitions of the time a concept was "a chunk of meaning that has been wrapped into a being" (retired 2026-12-15; the glossary now: a concept identifies a set of relations, a label, exhausted by its place among the others). A differentiation that holds and has a position is a concept, however small — the bacterium's "more attractant" against "less" included. Meaning is held in concepts, concepts are held by subjects, and language is the relational constructs between them: the core of this document sits at the concept level — the vocabularies doorway's territory.
 - **[C]** The relation of something to a subject is not expressed *in* language as a vehicle; the relation is language — differentiation and response, held from the subject's seat.
 
 - **Decision carried from the Kolchinsky round (closed 2026-09-16):** no semantic-information subject — semantic information is not a field.

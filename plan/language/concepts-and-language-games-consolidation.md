@@ -165,25 +165,23 @@ Earlier wordings, corrected in discussion, to be read in the later form:
 
 ## 11. Open decisions (Jules)
 
-Decisions 3 to 5 are dealt with during the site work, as each part is reached (Jules, 2026-12-14).
+Decisions 4 and 5 are dealt with during the site work, as each part is reached (Jules, 2026-12-14). (Decision 3 in part: the glossary's *Language game* carries SPLectrum's own sense, with *Bottom line* beside it, read off the site rather than recorded as a decision; compiling goes with decision 4, and "levels" is not yet placed.)
 
-3. Whether "language game" carries SPLectrum's own sense explicitly on the site (bottom line, compiling, levels), and where that is said.
 4. Where the cycle (compiling and generating) is first stated on the site: seed, reality, or the bottom row.
 5. The order of the site work.
 
 ## 12. What it touches, in the order proposed
 
-1. **The remaining open decisions** (3 to 5) are taken up as the site work reaches them, not settled in advance (Jules, 2026-12-14).
+1. **The remaining open decisions** (4 and 5) are taken up as the site work reaches them, not settled in advance (Jules, 2026-12-14).
 2. **The seed and the vocabulary:** P1 in the 101.
 3. **The bottom row as one set:**
-   - *What is a language?* (rework): where language games run.
    - A first *What is a tool?*: a language game held for reuse.
    - Then the bottom-row rules.
 4. **The reality pages:** aesthetics (the dynamics), the shared voice (explanation crossing between subjects).
-5. **Subjects:** algorithmic information theory and minimum description length; categorical and distributional meaning, where the Bradley decision is prepared.
+5. **Subjects:** algorithmic information theory and minimum description length (also in `plan/why-a-cathedral/plan.md` §2).
 6. **Persons and housekeeping:**
    - Heaviside, the clearest new page.
    - Maxwell's "twenty into four", a live inaccuracy.
    - The Kitcher gap.
    - The assembly-theory pages, which stop at 2025.
-7. **Posts:** *The Cathedral Cavern* (drafted, parked) opens; the five parked category-theory drafts and the posts that follow are Jules's.
+7. **Posts:** Jules's.

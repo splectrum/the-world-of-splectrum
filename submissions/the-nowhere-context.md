@@ -6,7 +6,7 @@ Marks: **[A]** Jules's position, verbatim or near-verbatim; **[S]** Claude's obs
 
 ## 1. The starting point
 
-- The philosophy paragraph names two disputes: whether category theory is a foundation alongside set theory or "in a different sense altogether" (SEP, Marquis 2019), and whether it gives a framework for mathematical structuralism (Hellman 2003 against; Awodey and McLarty 2004 replying). Backing: `plan/why-a-cathedral/research-ct-where-it-lives.md` § 4.
+- The philosophy paragraph names two disputes: whether category theory is a foundation alongside set theory or "in a different sense altogether" (SEP, Marquis 2019), and whether it gives a framework for mathematical structuralism (Hellman 2003 against; Awodey and McLarty 2004 replying). Backing: the category theory subject (`/positioning/subjects/c/ct/`), which carries it.
 - [S] The same shape shows in the language work. Bradley, Terilla and Vlassopoulos take a word's meaning to be its relations to its contexts (the Yoneda idea), and the view their 2024 article argues against (Bender and Koller 2020) says form alone gives no meaning. In both disputes the objection is that a system of pure relations needs something outside it to hold on to: a universe to locate structures in (Hellman), a world to ground form in (Bender and Koller, the symbol grounding problem). In both, the reply is that the relations suffice. [U] Whether anyone has drawn this parallel.
 
 ## 2. The view from nowhere and the limit case
@@ -31,7 +31,7 @@ Marks: **[A]** Jules's position, verbatim or near-verbatim; **[S]** Claude's obs
 
 - Category theory subject: a possible branch page on category theory and philosophy (foundations, structuralism), with a line on the structuralism subject keeping mathematical and linguistic structuralism apart (the `structuralism` subject is Saussure's line). Not yet decided.
 - The Language section, with worked discussion: the nowhere context as the shared shape of the objections; Benjamin and Yoneda as the two totalities.
-- Meets: `submissions/resonance-not-order.md` (the view from nowhere as a top-down reference point); Nagel (his post of 2026-12-01, the epistemology page, the glossary); `submissions/stability-by-spreading.md` (the absolute as a limit that does not exist on its own); `plan/benjamin/`.
+- Meets: `submissions/resonance-not-order.md` (the view from nowhere as a top-down reference point); Nagel (his post of 2026-12-01, the epistemology page, the glossary); `submissions/stability-by-spreading.md` (the absolute as a limit that does not exist on its own); the Benjamin person page and the drafted post *Benjamin's Pure Language*.
 
 ## 6. To check in a research round
 

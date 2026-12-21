@@ -10,7 +10,7 @@ Capture, 2026-12-18, from a discussion the same day: the first of possibly sever
 
 ---
 
-**Research round, 2026-12-18.** Every [U] in this capture was checked in six notes, each with a cold check appended: `research-brewing-period.md` (A5, S5), `research-meaning-map.md` (Part III), `research-language-piece.md` (A1–A4 sources), `research-enriched.md` (S1a), `research-hott.md` (S8), `research-rorty-vocabulary.md` (the vocabulary division). The section "After the research round" at the end says what changed here; where the body and that section differ, that section wins.
+**Research round, 2026-12-18.** Every [U] in this capture was checked in six notes, each with a cold check appended: `research-brewing-period.md` (A5, S5), `research-meaning-map.md` (Part III), `research-language-piece.md` (A1–A4 sources), `research-enriched.md` (S1a), `research-hott.md` (S8), `research-rorty-vocabulary.md` (the vocabulary division). Four of those notes were deleted on 2026-12-21 once their pages were built (they are in git; their open checks are carried in `plan.md`). The section "After the research round" at the end says what changed here; where the body and that section differ, that section wins.
 
 ## Summary
 
@@ -203,5 +203,3 @@ What the six notes (with their cold checks) change in this capture, section by s
 **Lambek.** "Categorial" means type; the 1958 paper is not category theory; Lambek's own 1968 paper reads it category-theoretically; pregroups 1999; DisCoCat 2010 adds the categorical semantics of distributional meaning. DisCoCirc (Coecke 2019): "Sentences are gates within a circuit which update the variable meanings of those words", close to continuation.
 
 **Vocabulary (from the language discussion).** [A] Language games as activities like Wittgenstein's examples, vocabularies in Rorty's sense of a whole way of talking; Rorty runs the two words together, SPLectrum separates them. The test (applied 2026-12-18, `research-wittgenstein-games.md`): Within a language game a word's use is settled in practice, as sharp as that game needs; formalised, it becomes locked to one concept flavour. Across a vocabulary the same word carries a family of uses, one per game. Settled in practice, when formalised, becomes a locked concept flavour. [S] Is like, measurably: a word's continuations spread wide over a corpus and narrow within a context (entropy; the hands-on exercise on sharp and diffuse words).
-
-**Site fixes made from the round (2026-12-18).** The tools page on category theory: Lambek "categorial", 1958 and 1968 and 1999 kept apart, no "first". The category theory subject: "closely tied to" homotopy type theory (was "central to"). The Rorty page: his working term "vocabulary" (p. 5, p. 7 n. 1).
