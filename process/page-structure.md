@@ -13,7 +13,7 @@ This doc covers structure only. The voice discipline these pages follow — outs
 5. **Report, don't adjudicate**, on the whole page: "argued", "developed an account of", not "established", "proved". The thinker speaks first; no seed connection, no quiet pointer, no SPLectrum vocabulary, no P-tags. Internal links to other persons and related subjects
 6. **Key concepts**: bold term + explanation, one paragraph each. Outside voice — no seed references
 7. **No section that sums the page up again** ("Place and influence", "Legacy" as a repeat). **Closer** (optional, "where X stops"): only when there is something worth carrying, and then only in one of the two safe modes in `tone-of-voice/positioning-section.md` (a named presser of the gap, or a tension in the thinker's own work). Never an absence stated in page voice; never the gap with SPLectrum. No P-tags, no seed vocabulary; keep it compact
-8. **Key works**: list with Wikipedia links, at the end before See also
+8. **References** (replacing *Key works* as pages are touched; 2026-12-21): the works the page draws on, the person's own main works among them, in the form of *References at the bottom of the page* below. Until a page is converted, its *Key works* list stays: Wikipedia links, at the end before See also
 9. **See also**: only pages in direct relation to what this page says, never links found by looking for neighbours, and not pages the body already links. If nothing relates directly, there is no See also. Within-positioning only — persons and subjects. No SPLectrum-side or blog links. The criteria are in `tone-of-voice/positioning-section.md` § See also on person/subject pages
 
 Reference: [Wittgenstein](/docs/positioning/persons/w/wittgenstein.md), [Rorty](/docs/positioning/persons/r/rorty.md)
@@ -36,6 +36,7 @@ The whole page is outside voice — the subject on its own terms, in full breadt
 5. **Origin section**: where the concept comes from — the field it belongs to, but also where the pattern resonates beyond that field
 6. **Core sections**: the substance — what the concept is, how it works, key distinctions, its internal conflicts and contested receptions. Internal links to persons and other subjects where relevant
 7. **Meaning section**: what makes the concept more than technical — the semantic or philosophical weight of its constructs, framed within the subject's own field
+7a. **References** (as pages are touched; 2026-12-21): the works the page names, in the form of *References at the bottom of the page* below
 8. **See also**: the only link section at the end — no separate Persons list; persons are linked in the body where the page discusses them (Wikipedia for external, internal for persons with pages). Only pages in direct relation to what this page says, never links found by looking for neighbours, and not pages the body already links. If nothing relates directly, there is no See also. Within-positioning only — subjects and persons. No SPLectrum-side or blog links. The criteria are in `tone-of-voice/positioning-section.md` § See also on person/subject pages
 
 Reference: [Domain Specific Languages](/docs/positioning/subjects/d/domain-specific-languages.md)
@@ -59,13 +60,16 @@ When a subject is split into pages (first case: music and meaning):
 - **Grouping later.** When the number of pages has grown substantially, the list may be grouped under headings; not before.
 - **One sequence, no split between fields and pages** (Jules, 2026-12-20, on the language meta subject). Where a landing has field paragraphs as well as pages, they are not two sections: one sequence of entries in the same form (bold name, then the summary), each a field or a subsection, in field and facet order. Field entries are turned into subsections one by one, until the grouping is by field and facet throughout.
 
-### Sources at the bottom of the page (Jules, 2026-12-21)
+### References at the bottom of the page (Jules, 2026-12-21)
 
-A positioning page may end with a *Sources* section: page-based, not a separate page, so each page stays self-contained and the scheme stays simple.
+A positioning page ends with a *References* section: page-based, not a separate page, so each page stays self-contained and the scheme stays simple. References are targeted links to specific pieces of research, with links fanning out from each entry.
 
-- **Gap-filling (the rule).** A person who is named meaningfully but has no person page on the site and no Wikipedia article gets an entry, so the name still leads somewhere. In the text the name links to its entry in the same page (`[Marcus Pearce](#pearce-2018) (2018)`); the entry leads with the name and links the work itself (DOI or open-access copy): `**Pearce, Marcus** (2018). Title. *Journal*.` with an anchor of the form `surname-year`. People with a meaningful internal or external link need no entry.
-- **Completeness (an option).** Where a page leans on enough literature, *Sources* may also list the other books and articles it draws on, as a local bibliography, whether or not their authors are linked elsewhere.
-- **Form.** Sorted by surname; each entry: name (surname first, bold), year, title, venue, link. Links checked to resolve before they go on the page.
+- **Every name tied to a work goes through its entry.** In the text, a name associated with a piece of work (a citation, a quotation, a finding, an idea that rests on a work) links to that work's entry in the same page: `[Marcus Pearce](#pearce-2018) (2018)`. The entry names the work's authors; an author with a person page on the site or a Wikipedia article carries that link on their name in the entry; the work itself is linked (DOI or open-access copy) where it can be. A strong reference to, say, an article of Rovelli's has its entry, which fans out to his person page and to the article.
+- **One entry per work, several links to it.** A work by several authors has one entry, anchored on the first author (`surname-year`, lowercase); every author named in the text links to it. The entry names every author the text names, so the reader finds the name they clicked. Names inside quotations are not linked.
+- **What stays outside.** A name that is only a label (an example in a list, a passing reference with no work behind it) stays unlinked. A pointer that sends the reader to a person page as the place a topic is told ("told under [Chomsky]") stays a direct link, like a link to another subject: it is not a citation.
+- **Person pages too.** Person pages get *References* as well, over time, in place of a separate *Key works* list: the person's main works stand out through the way the page treats them, not through a separate heading.
+- **Form.** Sorted by first author's surname; each entry: authors (lead surname first, bold), year, title (linked), venue. Links checked to resolve before they go on the page. The entry a reader jumps to is highlighted on arrival (`li:has(> span:target)` in `docs/_sass/custom.scss`).
+- **Rollout.** The language meta subject first, as the trial; other subject and person pages over time (the References sweep in `scheduled-tasks.md`).
 
 ## Index pages
 
@@ -88,5 +92,5 @@ This is not a requirement to trace every intellectual lineage to its origin — 
 - Descriptions go in front matter on every page
 - `lastmod` goes in front matter on creation (today's date) and is bumped only on a substantial update (`posting-guide.md` § Sitemap lastmod) — both sitemaps auto-generate from it
 - Internal links preferred over external; external links (SEP, Wikipedia) on the person/subject page itself, not scattered through posts
-- Key works get Wikipedia links
+- Key works get Wikipedia links (until a page moves to *References*)
 - The page title in front matter matches the `# heading` on the page

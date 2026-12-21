@@ -277,3 +277,14 @@ details.az > summary .roster {
   display: inline;
   margin: 0 0 0 0.8rem;
 }
+
+/* References: highlight the entry a reader jumped to (process/page-structure.md) */
+.page-content li:has(> span:target) {
+  background: #F4F2CC;
+  scroll-margin-top: 1.5rem;
+}
+
+/* References: the list after the References heading in a slightly smaller size */
+.page-content h2#references + ul {
+  font-size: 0.9em;
+}

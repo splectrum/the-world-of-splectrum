@@ -42,6 +42,10 @@ When a name or subject enters the text, a threshold decision is made: does it li
 
 Don't mention persons or subjects for the sake of it — only if important enough to warrant a persons/subjects entry or an external citation that serves the page.
 
+### References
+
+On pages with a *References* section (the trial on the language meta subject, 2026-12-21; others as they are touched), a name tied to a work links to the work's entry, and the internal or external person link lives in the entry, beside the link to the work. The threshold test still decides which person link that is. The rule is in `process/page-structure.md` (References at the bottom of the page).
+
 ### Best effort and transitions
 
 Threshold decisions are best effort at the time of writing. When a completed set of new person or subject pages is reviewed, external links to those names are replaced with internal links across the site. When a name crosses the threshold in either direction — gaining an internal page, or having one removed — the change is applied site-wide. No half-states where the same name is internal on one page and external on another.
