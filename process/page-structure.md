@@ -62,7 +62,7 @@ When a subject is split into pages (first case: music and meaning):
 
 ### References at the bottom of the page (Jules, 2026-12-21)
 
-A positioning page ends with a *References* section: page-based, not a separate page, so each page stays self-contained and the scheme stays simple. References are targeted links to specific pieces of research, with links fanning out from each entry.
+A positioning page ends with a *References* section (Positioning only: the other sections carry none and point to the positioning area instead): page-based, not a separate page, so each page stays self-contained and the scheme stays simple. References are targeted links to specific pieces of research, with links fanning out from each entry.
 
 - **Every name tied to a work goes through its entry.** In the text, a name associated with a piece of work (a citation, a quotation, a finding, an idea that rests on a work) links to that work's entry in the same page: `[Marcus Pearce](#pearce-2018) (2018)`. The entry names the work's authors; an author with a person page on the site or a Wikipedia article carries that link on their name in the entry; the work itself is linked (DOI or open-access copy) where it can be. A strong reference to, say, an article of Rovelli's has its entry, which fans out to his person page and to the article.
 - **One entry per work, several links to it.** A work by several authors has one entry, anchored on the first author (`surname-year`, lowercase); every author named in the text links to it. The entry names every author the text names, so the reader finds the name they clicked. Names inside quotations are not linked.

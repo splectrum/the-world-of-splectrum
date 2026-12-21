@@ -44,7 +44,7 @@ Don't mention persons or subjects for the sake of it — only if important enoug
 
 ### References
 
-On pages with a *References* section (the trial on the language meta subject, 2026-12-21; others as they are touched), a name tied to a work links to the work's entry, and the internal or external person link lives in the entry, beside the link to the work. The threshold test still decides which person link that is. The rule is in `process/page-structure.md` (References at the bottom of the page).
+*References* are a positioning thing: person and subject pages, meta subjects and their pieces (Jules, 2026-12-21). Other sections (Language, Vocabulary, Tools, reality, the seed, posts) carry none; they point to the right positioning area instead. On positioning pages with a *References* section (the trial on the language meta subject, 2026-12-21; others as they are touched), a name tied to a work links to the work's entry, and the internal or external person link lives in the entry, beside the link to the work. The threshold test still decides which person link that is. The rule is in `process/page-structure.md` (References at the bottom of the page).
 
 ### Best effort and transitions
 

@@ -9,7 +9,7 @@ description: "What makes a word language: units that mean nothing building units
 
 # What a language is, in general
 
-Spoken, written and signed languages are the central case: the languages of words. Many features have been proposed as what makes them languages, and for several of them a real language has been found that lacks the feature or bends it. The features then read less as a checklist than as a profile.
+Spoken, written and signed languages are the central case: the languages of words. Many features have been proposed as [what makes them languages](/positioning/subjects/l/language/what-makes-a-language/), and for several of them a real language has been found that lacks the feature or bends it. The features then read less as a checklist than as a profile.
 
 ## Parts that mean nothing build parts that mean
 
@@ -19,7 +19,7 @@ Two complications. One account of the two sides of the sign, [*expression* and *
 
 ## The line
 
-Speech unfolds in time, one sound after another: a line. Writing lays the line out in space; on one description, a whole book is a single line cut up to fit the pages. Two words cannot be spoken at once, and the order counts: "the dog bites the man" and "the man bites the dog" use the same words.
+Speech unfolds in time, one sound after another: a line. Writing lays the line out in space; on [one description](/positioning/subjects/s/structuralism/#structural-order-and-linear-order), a whole book is a single line cut up to fit the pages. Two words cannot be spoken at once, and the order counts: "the dog bites the man" and "the man bites the dog" use the same words.
 
 Speaking turns a structure into a line; understanding builds a structure from it. Words that belong together tend to stand close together in the line, and this has been measured across 37 languages. The hearer's side has its own difficulty: taken by itself, as sound, speech is a continuous stream without clear-cut divisions; on the classic account, it takes meaning to cut it into units.
 
@@ -37,7 +37,7 @@ Nothing about the sound of *tree* resembles a tree; another language uses other 
 
 ## Spoken, written, signed
 
-The best-known list of features begins with the voice, language as sounds made and heard, and one influential definition reserved the word *language* for what is spoken. Sign languages break that: American Sign Language was shown in 1960 to have a level of units that mean nothing (handshape, location, movement). Writing poses a different question. On one view it is a second system of signs, there only to represent speech; on another it is a system in its own right, with spatial resources speech lacks.
+The best-known list of features begins with the voice, language as sounds made and heard, and one influential definition reserved the word *language* for what is spoken. [Sign languages](/positioning/subjects/l/language/what-makes-a-language/#sign-languages-as-the-test-case) break that: American Sign Language was shown in 1960 to have a level of units that mean nothing (handshape, location, movement). Writing poses a different question. On one view it is a second system of signs, there only to represent speech; on another it is a system in its own right, with spatial resources speech lacks.
 
 ## From a checklist to a profile
 

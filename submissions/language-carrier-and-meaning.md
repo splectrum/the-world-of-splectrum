@@ -83,7 +83,7 @@ Done 2026-12-19: `submissions/language-carrier-and-meaning-research.md`, with it
   - `music-and-meaning`: a cognitive section (Meyer's expectation, IDyOM's information content and entropy, enculturation; Koelsch's intra- and extra-musical meaning).
   - Animal communication, no home yet (a section on `biosemiotics` or a new subject): the bee dance (von Frisch; productive, no duality), call combinations (tits, chimpanzees), the bonobo claim 2025 and its 2026 reanalysis, sperm-whale codas.
   - The genetic code: arbitrariness as the hinge (SEP "Biological Information"; Godfrey-Smith; code as the field's term, language the disputed word), on `biosemiotics`, `crick` or `godfrey-smith`.
-- **Links to add back** once the backing is in: the names kept out of the two pages (Martinet, Hockett, Hjelmslev, Tesnière, Levelt, Weaver, the music and animal studies) get a path down from the sentences that use them.
+- **Links back** (2026-12-21, Jules: sparing, to the right area at the right place): *In general* links to What makes a language (opening; sign languages) and to structuralism's Structural order and linear order; *Beyond words* links to the language meta subject's hub. Names are not linked from the Language section; References are Positioning only.
 
 ## 10. Types as its own subsection (Jules, 2026-12-20)
 

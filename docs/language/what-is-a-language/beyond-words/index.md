@@ -9,7 +9,7 @@ description: "How far language reaches beyond words: a stream of symbols with me
 
 # Beyond words
 
-The word *language* is used well beyond words: the language of music, the language of the bees, the genetic code. Whether each is a language in more than a figure of speech depends on which features are asked for. Taken one by one, the features of [word languages](/language/what-is-a-language/general/) turn up in other systems, some here and some there.
+The word *language* is [used well beyond words](/positioning/subjects/l/language/): the language of music, the language of the bees, the genetic code. Whether each is a language in more than a figure of speech depends on which features are asked for. Taken one by one, the features of [word languages](/language/what-is-a-language/general/) turn up in other systems, some here and some there.
 
 ## A stream of symbols, meaning set aside
 

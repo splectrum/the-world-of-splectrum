@@ -35,6 +35,8 @@ A-Z is the navigation/orientation layer — brief entries with pointers. Concept
 
 **Language, for now (2026-12-15).** The Language A-Z was an empty shell and is removed; it comes back with entries, under the criterion below.
 
+**Pointing into Positioning (Jules, 2026-12-21).** The Language section talks about the ideas; the research, the persons and their works, with the *References* that tie names to works, live in Positioning. Language pages carry no *References* section. They link down sparingly: to the right positioning area, at the right place in the text, not name by name and not at every claim.
+
 **Language, two subsections (Jules, 2026-12-19).** Language is the dynamic side; Vocabulary holds the concept, the concept set and the language game as the static unit. Language has two subsections and no concepts folder: *What is a language?* (`/language/what-is-a-language/`, a landing page with subpages on the different aspects of what a language is: a general page beyond word languages, spoken, written, signed and further; and *SPLectrum's take*, `/language/what-is-a-language/splectrum/`, how the site approaches language: dynamic and static, concepts, language games, category theory) and *Types* (`/language/types/`, also beyond word languages). The thread: language as a medium of expression, laid out in a line, with a carrier (speech sounds, marks, signs, musical tones) and a language of meaning on top of it. The section talks about these things; who does what in the research belongs to Positioning. The old addresses under `/language/concepts/` redirect (`docs/_redirects`).
 
 ## A-Z editorial criteria
