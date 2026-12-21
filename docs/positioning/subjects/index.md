@@ -65,7 +65,7 @@ These are subjects of importance to SPLectrum, referenced within the site.
 
 ## L
 
-- [Language](/positioning/subjects/l/language/) · meta subject<span class="kw">the word across its fields — linguistics, philosophy of language, semiotics, formal languages and computing, biology, information theory and music; what makes a language; animal communication; signals and codes</span>
+- [Language](/positioning/subjects/l/language/) · meta subject<span class="kw">the word across its fields — linguistics, philosophy of language, semiotics, formal languages and computing, biology, information theory and music; what makes a language; animal communication; signals and codes; music and meaning</span>
 - [Life](/positioning/subjects/l/life/) · meta subject<span class="kw">the word across its homes — what is alive, where it came from, the living world, the life a person lives, and the word's uses beyond biology; the definitions of life and what each goes by</span>
 
 ## M
@@ -74,7 +74,6 @@ These are subjects of importance to SPLectrum, referenced within the site.
 - [Metaphilosophy](/positioning/subjects/m/metaphilosophy/) · meta subject<span class="kw">the study of the nature of philosophy — what it is, what it is for and how it is done, in each tradition on its own terms; implicit metaphilosophy; the traditions on an equal footing: Africa, India, Greece and Rome, China, the Latin West, the Islamic world, Japan, Latin America, Indigenous North America; and the claims of philosophy\'s end</span>
 - [Metaphysics](/positioning/subjects/m/metaphysics/) · philosophy, history of ideas<span class="kw">how metaphysics has been approached — five recurring stances toward the enterprise itself: construction, critique, disclosure, deflation, genealogy, with the Western tree set beside Nagarjuna's Madhyamaka as another inheritance</span>
 - [Mineral evolution](/positioning/subjects/m/mineral-evolution/) · geology, astrobiology<span class="kw">Earth's mineral diversity as coupled physical, chemical, and biological history: Hazen, the ten stages, co-evolution with life</span>
-- [Music and meaning](/positioning/subjects/m/music-and-meaning/) · philosophy of music, aesthetics<span class="kw">the long argument over what music means — Hanslick's formalism, expression and emotion (Cooke, Meyer, Levinson), Langer's symbol, Schopenhauer's metaphysics, absolute versus programme music</span>
 - [Mutualism](/positioning/subjects/m/mutualism/) · biology, social and economic thought<span class="kw">relationships of mutual benefit across two parallel traditions — ecological and socio-political — from their shared nineteenth century origins to the present</span>
 
 ## N

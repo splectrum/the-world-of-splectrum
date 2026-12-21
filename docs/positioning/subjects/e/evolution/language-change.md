@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-10-05
+lastmod: 2026-12-21
 title: "Language Change"
 description: "Language change in historical linguistics: the comparative method, Schleicher and Darwin, the neogrammarians, Saussure, and whether languages evolve."
 ---
@@ -32,6 +32,8 @@ The organism did not last long in the field. [William Dwight Whitney](https://en
 ## The modern field's answers
 
 The question returned in the late twentieth century, and the field's answers spread across the whole range of the apparatus. At the full end, William Croft's *Explaining Language Change: An Evolutionary Approach* (2000) builds a theory of utterance selection on [David Hull](/positioning/persons/h/hull/)'s general analysis of selection: the lingueme, a linguistic unit in an utterance, is the replicator, the speaker is the interactor, innovation has functional causes and propagation social ones. Salikoko Mufwene treats a language as a population of idiolects drawing on a pool of features in contact, and Mark Pagel describes language as a culturally transmitted replicator whose words are replaced at rates that frequency of use predicts. Phylogenetic linguistics takes biology's methods rather than its mechanism, applying Bayesian tree inference to language families such as Indo-European (Russell Gray and Quentin Atkinson, 2003). Rudi Keller's *On Language Change* (1994) explains change by an invisible hand, language as the result of human action but not of human design, without selection. Roger Lass, who brought "exaptation" into linguistics, holds that languages are not biological systems in any deep sense and warns against borrowed biology as metaphor.
+
+Change was also put under direct observation. [William Labov](https://en.wikipedia.org/wiki/William_Labov)'s sociolinguistic work from the 1960s examined change in progress; [Penelope Eckert](https://en.wikipedia.org/wiki/Penelope_Eckert) writes that his Martha's Vineyard study "established that sound change is socially embedded and quantifiable", and that the paper he wrote with [Uriel Weinreich](https://en.wikipedia.org/wiki/Uriel_Weinreich) and Marvin Herzog, "Empirical foundations for a theory of language change" (1968), "set out the founding theory of variation and change". The field's study of variation is introduced under [linguistics](/positioning/subjects/l/language/linguistics/).
 
 Whether the capacity for language evolved, and how, is a different question, about biological evolution in the strict sense; it is argued under [Nativism](/positioning/subjects/n/nativism/).
 

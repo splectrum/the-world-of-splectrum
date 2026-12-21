@@ -77,4 +77,4 @@ Nietzsche drew the decisive line: Schopenhauer's pessimism still operates within
 
 ---
 
-See also: [Music and meaning](/positioning/subjects/m/music-and-meaning/) · [The standing of aesthetics](/positioning/subjects/a/aesthetics-in-philosophy/) · [The counter-current](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/)
+See also: [Music and meaning](/positioning/subjects/l/language/music-and-meaning/) · [The standing of aesthetics](/positioning/subjects/a/aesthetics-in-philosophy/) · [The counter-current](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/)

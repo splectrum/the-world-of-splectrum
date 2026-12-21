@@ -51,4 +51,4 @@ For Cassirer no form can be reduced to another or derived from it, yet he presen
 
 [Cassirer](/positioning/persons/c/cassirer/) · [Langer](/positioning/persons/l/langer/) · [Goodman](/positioning/persons/g/goodman/)
 
-See also: [German idealism](/positioning/subjects/g/german-idealism/) · [Phenomenology](/positioning/subjects/p/phenomenology/) · [Music and meaning](/positioning/subjects/m/music-and-meaning/) · [The standing of aesthetics in philosophy](/positioning/subjects/a/aesthetics-in-philosophy/)
+See also: [German idealism](/positioning/subjects/g/german-idealism/) · [Phenomenology](/positioning/subjects/p/phenomenology/) · [Music and meaning](/positioning/subjects/l/language/music-and-meaning/) · [The standing of aesthetics in philosophy](/positioning/subjects/a/aesthetics-in-philosophy/)

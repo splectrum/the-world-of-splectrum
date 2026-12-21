@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-05-28
+lastmod: 2026-12-21
 title: "Steven Pinker (1954–)"
 description: "Canadian-American cognitive scientist: evolutionary psychology, the language instinct, The Blank Slate, the decline of violence, and the Enlightenment."
 ---
@@ -12,6 +12,8 @@ description: "Canadian-American cognitive scientist: evolutionary psychology, th
 Steven Pinker, the cognitive scientist of *The Language Instinct* and *The Blank Slate*, was born on 18 September 1954 in Montreal, Quebec, Canada. He was an undergraduate at McGill University (BA in psychology, 1976) and took his PhD in experimental psychology at Harvard (1979), under [Stephen Kosslyn](https://en.wikipedia.org/wiki/Stephen_Kosslyn). He did postdoctoral work at MIT. He was assistant and associate professor at Stanford (1982–85), then MIT (1985–2003), where he directed the Center for Cognitive Neuroscience. He has been Johnstone Family Professor of Psychology at Harvard (2003–present).
 
 Pinker's early research was on language acquisition and the psychology of verbs — how children learn regular and irregular forms, and what this reveals about the architecture of the language faculty. *The Language Instinct* (1994) — his first popular book — argued that language is not a cultural invention but a biological adaptation, an instinct shaped by natural selection. The book drew heavily on [Noam Chomsky](/positioning/persons/c/chomsky/)'s generative linguistics while departing from Chomsky on the evolutionary question (Chomsky was skeptical that language is an adaptation; Pinker argued it is).
+
+With Ray Jackendoff he answered Nicholas Evans and Stephen Levinson's argument that there are "vanishingly few universals of language" (*Behavioral and Brain Sciences*, 2009): "we defend the idea of Universal Grammar as a toolkit of language acquisition mechanisms", and Evans and Levinson "exaggerate diversity by ignoring the space of conceivable but nonexistent languages, trivializing major design universals, conflating quantitative with qualitative variation …" ("The reality of a universal language faculty").
 
 His later popular books shifted from psycholinguistics to broader claims about human nature and progress: *How the Mind Works* (1997), *The Blank Slate* (2002), *The Better Angels of Our Nature* (2011), *Enlightenment Now* (2018). The trajectory moved from science communication toward public advocacy — for evolutionary psychology, for quantitative reasoning about social questions, and for an Enlightenment worldview grounded in reason, science, humanism, and progress.
 

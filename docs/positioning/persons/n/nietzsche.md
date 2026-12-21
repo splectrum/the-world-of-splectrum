@@ -80,4 +80,4 @@ The anti-foundationalist trajectory — no true world, no objective values, no G
 
 ---
 
-See also: [Music and meaning](/positioning/subjects/m/music-and-meaning/) · [The standing of aesthetics](/positioning/subjects/a/aesthetics-in-philosophy/) · [The genealogical branch](/positioning/subjects/m/metaphysics/the-genealogical-branch/) · [The counter-current](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/)
+See also: [Music and meaning](/positioning/subjects/l/language/music-and-meaning/) · [The standing of aesthetics](/positioning/subjects/a/aesthetics-in-philosophy/) · [The genealogical branch](/positioning/subjects/m/metaphysics/the-genealogical-branch/) · [The counter-current](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/)

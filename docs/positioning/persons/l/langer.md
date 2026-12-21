@@ -48,4 +48,4 @@ For decades after her death Langer was undercited in professional philosophy —
 
 ---
 
-See also: [Symbolic forms](/positioning/subjects/s/symbolic-forms/) · [Music and meaning](/positioning/subjects/m/music-and-meaning/)
+See also: [Symbolic forms](/positioning/subjects/s/symbolic-forms/) · [Music and meaning](/positioning/subjects/l/language/music-and-meaning/)

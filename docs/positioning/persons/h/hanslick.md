@@ -37,4 +37,4 @@ Wagner, whom Hanslick had once praised, turned on him sharply; a revised version
 
 ---
 
-See also: [Music and meaning](/positioning/subjects/m/music-and-meaning/)
+See also: [Music and meaning](/positioning/subjects/l/language/music-and-meaning/)

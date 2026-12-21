@@ -17,7 +17,7 @@ The theory of communication gives a picture with no words in it. A source select
 
 ## Music
 
-Music has structure, statistics and expectation. Models that predict the next note in a melody measure how surprising each note is and how open the prediction was before it, the same two measures language models use for words, and they track what listeners hear as tension. Trained on different musical traditions, the models find the same melody surprising in different places. Whether music means anything beyond itself is disputed: one line of research distinguishes meaning that arises from the music's own structure from meaning that points outside it, and finds evidence of both. More on the dispute in [music and meaning](/positioning/subjects/m/music-and-meaning/).
+Music has structure, statistics and expectation. Models that predict the next note in a melody measure how surprising each note is and how open the prediction was before it, the same two measures language models use for words; in one study they predicted where performers slowed, and through the timing the tension listeners reported. A model trained on one musical tradition finds another tradition's melodies less predictable than its own. Whether music means anything beyond itself is disputed: one line of research distinguishes meaning that arises from the music's own structure from meaning that points outside it, and finds evidence of both. More on the dispute under [music and meaning](/positioning/subjects/l/language/music-and-meaning/), and on the models and the brain under [expectation, prediction and the brain](/positioning/subjects/l/language/music-and-meaning/expectation-prediction-and-the-brain/).
 
 ## The bee dance
 

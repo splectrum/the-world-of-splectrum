@@ -1,0 +1,24 @@
+---
+layout: default
+lastmod: 2026-12-20
+title: "Music and meaning"
+description: "What, if anything, music means: formalism and expression, absolute and programme music, the metaphysics of music, expectation, prediction and the brain."
+---
+
+[Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Language](/positioning/subjects/l/language/) > Music and meaning
+
+# Music and meaning
+
+Music moves listeners as deeply as anything in art and seems unmistakably to *mean* something, and yet instrumental music especially seems to refer to nothing, make no statement, depict no object. The question of what music means, and how, has run for two centuries without settling. The pages here follow that argument: not music theory or history, but the long dispute over musical meaning.
+
+No side has won, and the argument persists because of the phenomenon itself: music is at once the most abstract of the arts, pattern that seems to refer to nothing, and the most immediately moving, and no account has fully reconciled the two.
+
+**[Formalism and expression](/positioning/subjects/l/language/music-and-meaning/formalism-and-expression/)** is the field's organising fault line, from Hanslick's tonally moving forms in 1854 to Kivy against Jerrold Levinson today: music as pure structure against music as the language of the feelings, Meyer's distinctions through the dispute, and the same divide among composers, absolute against programme music.
+
+**[Expectation, prediction and the brain](/positioning/subjects/l/language/music-and-meaning/expectation-prediction-and-the-brain/)** takes the question up empirically, as it has been since the 1950s: Meyer's meaning as expectation, Huron's ITPRA and statistical models of the next note, grammar shared with language and not shared, meaning in the brain and its critics, and music semantics.
+
+**[Schopenhauer](/positioning/persons/s/schopenhauer/)** held music the most metaphysically significant of the arts, a direct copy of the will itself.
+
+**[Nietzsche](/positioning/persons/n/nietzsche/)** placed music among the Dionysian drives of *The Birth of Tragedy*, against the Apollonian image.
+
+See also: [Aesthetics in philosophy](/positioning/subjects/a/aesthetics-in-philosophy/)

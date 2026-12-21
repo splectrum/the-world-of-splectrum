@@ -57,6 +57,15 @@ When a subject is split into pages (first case: music and meaning):
 - **No headings on the landing.** A short opening of one or two paragraphs, which also carries the overview a closing "where it stands" section would have held, flows straight into a list.
 - **The list: link plus summary.** Each entry links a page of this subject, or another subject or a person page where that already holds the topic, with a summary of a line or two. Pointing out is preferred to repeating.
 - **Grouping later.** When the number of pages has grown substantially, the list may be grouped under headings; not before.
+- **One sequence, no split between fields and pages** (Jules, 2026-12-20, on the language meta subject). Where a landing has field paragraphs as well as pages, they are not two sections: one sequence of entries in the same form (bold name, then the summary), each a field or a subsection, in field and facet order. Field entries are turned into subsections one by one, until the grouping is by field and facet throughout.
+
+### Sources at the bottom of the page (Jules, 2026-12-21)
+
+A positioning page may end with a *Sources* section: page-based, not a separate page, so each page stays self-contained and the scheme stays simple.
+
+- **Gap-filling (the rule).** A person who is named meaningfully but has no person page on the site and no Wikipedia article gets an entry, so the name still leads somewhere. In the text the name links to its entry in the same page (`[Marcus Pearce](#pearce-2018) (2018)`); the entry leads with the name and links the work itself (DOI or open-access copy): `**Pearce, Marcus** (2018). Title. *Journal*.` with an anchor of the form `surname-year`. People with a meaningful internal or external link need no entry.
+- **Completeness (an option).** Where a page leans on enough literature, *Sources* may also list the other books and articles it draws on, as a local bibliography, whether or not their authors are linked elsewhere.
+- **Form.** Sorted by surname; each entry: name (surname first, bold), year, title, venue, link. Links checked to resolve before they go on the page.
 
 ## Index pages
 
