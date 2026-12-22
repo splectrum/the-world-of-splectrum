@@ -29,7 +29,7 @@ Category theory is the tool SPLectrum uses to look across languages. Mapping one
 
 SPLectrum's use of CT sits within an existing tradition of applying category theory to language and to translation between formalisms.
 
-**[Lambek](https://en.wikipedia.org/wiki/Joachim_Lambek)** — categorial grammar, where "category" means grammatical type. His 1958 calculus of syntactic types is not yet category theory; in 1968 Lambek read it in category-theoretic terms himself (residuated categories). Pregroup grammars followed in 1999: grammatical types with left and right adjoints, a sentence checked by reducing its types.
+**[Lambek](/positioning/persons/l/lambek/)** — categorial grammar, where "category" means grammatical type. His 1958 calculus of syntactic types is not yet category theory; in 1968 Lambek read it in category-theoretic terms himself (residuated categories). Pregroup grammars followed in 1999: grammatical types with left and right adjoints, a sentence checked by reducing its types.
 
 **[DisCoCat](https://en.wikipedia.org/wiki/DisCoCat)** — distributional compositional categorical models. Coecke, Sadrzadeh, Clark. Combines distributional semantics (meaning from context) with categorical composition (meaning from structure). The sentence is a morphism; meaning composes categorically.
 

@@ -91,7 +91,7 @@ RQM is at a crossroads (Calosi and Riedel, 2024 — *Foundations of Physics* spe
 - Riedel, F. "Iteration of Relativity," *Stud. Hist. Phil. Sci.* (2024)
 - Faglia, S. "RQM Does Not Resolve the Problem of Measurement," *Phil. Phys.* (2025)
 - Fano, V. and Sanchioni, M. "Relational Properties and RQM," *Found. Phys.* 55 (2025)
-- Laudisa, F. and Rovelli, C. "Relational Quantum Mechanics," *Stanford Encyclopedia of Philosophy* (2002, revised 2025)
+- Rovelli, C. "Relational Quantum Mechanics," *Stanford Encyclopedia of Philosophy* (2025; first published 2002, with Federico Laudisa)
 
 ---
 

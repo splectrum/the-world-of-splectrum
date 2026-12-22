@@ -35,7 +35,7 @@ The connection to [loop quantum gravity](https://plato.stanford.edu/entries/quan
 
 **Decoherence as mechanism.** Early RQM stated the principle: facts are relative. Maturation came through [decoherence](https://plato.stanford.edu/entries/qm-decoherence/) — the physical process producing stable, shared facts from relational ones. [Di Biagio](#di-biagio-2021) and [Rovelli](#di-biagio-2021) (2021) introduced stable facts — facts whose relativity can be ignored. The classical world is the world of stable facts. But decoherence is itself relational.
 
-**[Frauchiger-Renner](https://en.wikipedia.org/wiki/Wigner%27s_friend#Frauchiger%E2%80%93Renner_thought_experiment) ([2018](#frauchiger-2018))** sharpened everything. Three assumptions cannot all hold: QM applies universally, measurements produce single outcomes, reasoning transfers between agents. RQM keeps the physics universal and outcomes single — but facts transfer only where decoherence anchors them into a shared context.
+**Frauchiger-Renner ([2018](#frauchiger-2018))** sharpened everything. Three assumptions cannot all hold: QM applies universally, measurements produce single outcomes, reasoning transfers between agents. RQM keeps the physics universal and outcomes single — but facts transfer only where decoherence anchors them into a shared context.
 
 ## The affinity
 

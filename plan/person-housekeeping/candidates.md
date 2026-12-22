@@ -4,16 +4,10 @@ Jules, 2026-12-22: keep a list of strong and weak candidates. Who earns a page s
 
 Reckoning: the site has 325 person pages (2026-12-22). None of the names below has one; each is linked to Wikipedia through its reference entry until decided.
 
-## Strong (6)
+## Strong (0)
 
 Importance of their own to SPLectrum's subjects, or principal of a subject the site holds.
 
-- **Charles Hockett** — the design features of language. *What makes a language*.
-- **L. E. J. Brouwer** — intuitionism, mathematics as "an essentially languageless activity of the mind". *Mathematics as language*.
-- **Eugene Wigner** — "the unreasonable effectiveness of mathematics"; Wigner's friend on the RQM page. *Mathematics as language*.
-- **David Hilbert** — formalism and the foundations debate. *Mathematics as language*; named on nine pages.
-- **Joachim Lambek** — grammar as a calculus of types. *Category theory of language*.
-- **Zellig Harris** — the distributional hypothesis behind word vectors and language models. *Category theory of language*, the meaning map; the AI work.
 
 ## Weak (24)
 
@@ -243,7 +237,6 @@ Checked against `docs/positioning/persons/` (326 pages, titles read where slugs 
 - **Geoffrey Hinton**: backpropagation, Boltzmann machines, distillation, Turing 2018, Nobel 2024. The one figure who spans foundations, generative models and the public risk discourse. Named in the AI plan §6, not on candidates.md.
 - **Yann LeCun**: convolutional networks, Turing 2018, the world-model outlier position already recorded in plan §7. Not listed.
 - **Yoshua Bengio**: Turing 2018, co-author of *Deep Learning*. Not listed.
-- **Zellig Harris** **[listed, strong]**: the distributional hypothesis behind language models. His page serves the generative step and the language boundary.
 
 **Step 4 (mechanistic interpretability) and the cathedral work**
 - **Chris Olah** **[listed, weak, "wait for the AI work"]**: author of the reverse-engineering programme. Strong if the subject is built.
