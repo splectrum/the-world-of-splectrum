@@ -98,3 +98,41 @@ Who earns a person page is a collaborative decision, not settled by this list.
 - Open: how the boundary-cases branch is framed so it reports without arguing.
 - Open: whether the two origin-of-life posts go ahead before the origin-of-life subsection (the doorway itself now exists).
 - Open: whether to restore the 2026-10-05 sequencing dependency to `plan/evolution-follow-on/evolution-follow-on.md`.
+
+## Improvement plan from the coverage check (2026-12-22; to be done, Jules; filed for review)
+
+From `plan/improvement-reports/life-coverage.md` (deep research). Recorded as the report gives it; reviewed with Jules before each step is built.
+
+Each step names the page or subsection and what it would hold. The order runs from cheap to costly.
+
+**Step 1: hub pointers to pages that exist (one edit to `docs/positioning/subjects/l/life/index.md`).** Regroup "Elsewhere on the site" by the hub's own five senses, and add pointers under each sense, checking first that each target page says something about life:
+- **The life lived:** Henry (life as self-affection); Merleau-Ponty; the life–mind continuity strand of enactivism and basal cognition; Nietzsche, Bergson and Schopenhauer; Kierkegaard, Sartre and Beauvoir; Nagel's absurd; Arendt's natality; Spinoza's conatus; Wittgenstein's forms of life.
+- **A way of living:** Hadot on continental philosophy; eudaimonia on the ethics subject; *buen vivir* on indigenous voices; *iiná* on the indigenous North America page; ubuntu and Tempels's vital force.
+- **The living world:** Lovelock, Margulis, Latour, Stengers and cosmopolitics for Gaia; E. O. Wilson's biophilia.
+- **Life made:** complex adaptive systems, Langton, Bedau and von Neumann; Levin's xenobots.
+- **Other traditions:** rebirth on the Buddhists page.
+
+Housekeeping in the same move: mark homes note B2 ("no Henry page") as stale in `plan/life/homes-of-life-research.md`.
+
+**Step 2: one line on *Definitions of life*.** Add a pointer from its scope sentence to the hub's lived senses, so that a reader who arrives there finds them.
+
+**Step 3 (use side): "The life lived" page under the life subject.** Lebensphilosophie as a movement (Nietzsche, Dilthey, Bergson, Simmel). The two phenomenologies of life side by side: Henry's affective life, and the line from Jonas through Merleau-Ponty to Thompson's continuity of life and mind, with Barbaras's and Wheeler's doubts. Life against death: being-toward-death, natality, conatus. Persons stay person-scoped; the page carries the tradition.
+
+**Step 4 (use side): "Meaning in life and ways of living" page.** The SEP's families (supernaturalist, subjectivist, objectivist, hybrid, nihilist) and the *in*/*of* distinction. The African vital-force and communal theories, linked to ubuntu and Tempels. Philosophy as a way of life (Hadot). Eudaimonia. *Buen vivir* and *yangsheng* as ways of living in other traditions.
+
+**Step 5 (use side): "The living world" page, the plan's B7 "Life and value" home.** Biosphere history (Suess, Vernadsky). Gaia, its teleology charge, and Gaia 2.0 with the Anthropocene. Then the value positions in the field's own words: biocentrism, land ethic, deep ecology, reverence for life. This takes Gaia out of the boundary-case slot on *Definitions*, which then points here.
+
+**Step 6 (use side): "Life in other traditions" page.** Breath, blood, water, rebirth and eternal life, arranged by tradition as the *Encyclopedia of Religion* arranges them. *Sheng* and *yangsheng*, *prāṇa* and *jīva*, vital force. This is also the material that § 6.9a's broad origin subsection draws on.
+
+**Step 7 (bridge): "Norms of the living" page, or a section on The life lived.** Vitalism's history (Driesch, the élan vital) and Canguilhem's normativity: the normal and the pathological, *le vivant* producing its own norms. Placed so that it links *Definitions* and the lived pages.
+
+**Step 8 (use side, lighter): biopolitics section.** A section on the living-world or meaning page, or a short page "Life governed": Lemke's naturalistic/politicist map, Foucault's biopower, Agamben's bare life, Esposito's affirmative biopolitics. It waits for Foucault's person page.
+
+**Step 9 (study side, light): origin-of-life subsection (§ 6.9a).** Arranged by the field's own divisions (where, with what energy, which came first, top-down or bottom-up, LUCA), not by theory names. It holds Oparin and Haldane as the founding pair and the chemistry-becoming-biology ideas (chemoton, dynamic kinetic stability, autogen). It points to chemical evolution, mineral evolution and assembly theory rather than duplicating them, and takes the broad accounts from step 6.
+
+**Step 10 (study side, light): organisation after autopoiesis.** A section on the autopoiesis subject, not a new page. It holds Rosen's closure to efficient causation, Gánti's chemoton as a model, and Moreno and Mossio's closure of constraints with the liberality objection.
+
+**Step 11 (study side, light): "Life elsewhere and life made" page.** For astrobiology: NASA's six topics, biosignatures as negative proof, Cheyava Falls as a live case, technosignatures. For made life: the soft, hard and wet split, pointing to complex adaptive systems; minimal cells and xenobiology; the mirror-life moratorium call. Cleland's N = 1 problem as the idea that joins the two halves. Pointer-level, reporting events without claims.
+
+**Step 12 (light): the span and the changing word.** On the hub or on The life lived: a short paragraph each on the life course (Elder's principles) and on life as a concept in motion (Helmreich, Ingold). The second links to plan § 6.8.
+

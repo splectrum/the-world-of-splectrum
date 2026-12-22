@@ -12,11 +12,10 @@ Pilots needed for the unattended run: References and one new person page end to 
 ## Order on the day (Jules, 2026-12-22)
 
 **Unattended** (runs without Jules, in sequence; each batch cold-reviewed). Commits (Jules, 2026-12-22, for Thursday's unattended run): each batch is committed and pushed once its cold review is clean and the fixes are applied, one commit per batch; nothing is deployed until Jules says. The full-site review at the end doubles as the sanity check of the day's commits.
-1. **Deep research on the meta subjects** (section 8), first (Jules, 2026-12-22): its improvement plans complete the new-persons list before the person pages are built. Read-only, so it runs beside step 2 from the start, one subject at a time.
-2. **References sweep** (section 2), from the start, beside step 1.
-3. **New person pages** (section 7): the full list, including the deep research's candidates, with their ripple after the References batches.
-4. **Link check** (section 4), after the References and person batches, so it covers their links.
-5. **Full-site cold review** (section 5), last, on the new state.
+1. **References sweep** (section 2), from the start.
+2. **New person pages** (section 7): the full list, including the deep research's candidates, beside step 1 (new files), with their ripple after the References batches.
+3. **Link check** (section 4), after the References and person batches, so it covers their links.
+4. **Full-site cold review** (section 5), last, on the new state.
 
 **Collaborative** (with Jules):
 6. **Subjects restructure** (section 1).
@@ -98,6 +97,8 @@ From `plan/person-housekeeping/candidates.md`. Jules, 2026-12-22: the strong can
 - **Standing of their own (7):** Gödel, Kolmogorov, Poincaré, Feynman, Augustine, Foucault, Neurath.
 - **Strands to be built (24):** Heaviside; Zurek, Zeh, David Wallace, Fuchs; McTaggart, Hutton, Huw Price; Parmenides; Haraway, Fleck, Longino; Schutz, Scheler; Vernadsky, Oparin, Robert Rosen; Andy Clark; Williamson; Tajfel, Bowlby, Benedict Anderson; McCarthy; Naur.
 - **Language improvement plan (9):** Hymes, Gumperz, Ong, McNeill, Kendon, Fitch, Fedorenko, Pāṇini, Bhartṛhari (Jules, 2026-12-22: the improvement plan is to be done).
+- **From the other coverage and scoping checks** (run 2026-12-22, ahead of Thursday): the groups headed "From the <subject> … check" in `plan/person-housekeeping/candidates.md`, names already listed not repeated; built after the 53 above, in the order the reports' improvement plans need them.
+- **Priority order** (Jules, 2026-12-22; about 150 names in all, more than one day holds): (1) the 53 above; (2) those named by two or more reports: Evan Thompson, Andy Clark, Jablonka, Foucault, Hadot, Herbert Simon, Augustine; (3) the remaining candidates from the reports. Run in this order and stop where the day ends; the rest carries over to the next sessions.
 
 Slugs that clash with existing pages: David Wallace (`wallace` is A. R. Wallace), Andy Clark (`clark` is James Clark), Huw Price (`price` is George Price), Benedict Anderson (`anderson` is Philip Anderson); Robert Rosen (Nathan and Walter G. Rosen are named on the site). Each: a research note (`submissions/`, one agent per person) with its cold check, the page in the person template (`process/page-structure.md`; born with References, not Key works), a cold review; then the ripple: the pages that name them link to the new page (reference entries swap the Wikipedia link for the person page). For the 24 whose subject is not built yet, the page stands on its own and the subject links to it when it is built. Names leave the candidates list as their pages are built. Order: the 12 (Davidson done), then the 9, then the 7, then the 24, so the language work's ripple lands first; then the deep research's candidates.
 
@@ -112,14 +113,6 @@ Slugs that clash with existing pages: David Wallace (`wallace` is A. R. Wallace)
 
 Batches: one research agent per person (several in parallel), then pages; ripple edits to shared pages (How words mean, the hub, landings) one person at a time, never side by side.
 
-## 8. Deep research on the meta subjects (Jules, 2026-12-22: an ideal Thursday activity)
+## 8. Deep research on the meta subjects: done 2026-12-22
 
-The `/deep-research` skill (several research agents across many sources, one narrative report), given one meta subject at a time. Its output is an improvement report in `plan/improvement-reports/` for discussion, never page backing: anything built from it goes through the researcher and a cold check, and what to take up is decided with Jules (the arrangement follows SPLectrum's view; a field-side report cannot settle it).
-
-- **Coverage checks on the six built meta subjects:** Language first (best known, so the report's quality can be judged), then Cognition, Life, Evolution, Emergence, Metaphilosophy. Input: the hub and its pages (public on splectrum.world). Ask: map the field as its own surveys present it; what it covers that the meta subject does not; where the arrangement or weighting differs from the field's own; missing figures and debates; any lean in the selection.
-- **Scoping two planned meta subjects:** AI (next in *Why a cathedral*) and Time (Jules, 2026-12-22: Belonging and Vocabularies left out). Input: the plan file (`plan/ai/ai-meta-subject.md`, `plan/time/time-meta-subject.md`). Ask: map the territory, its fields and principal figures, to scope what to build.
-
-Eight runs: Language, Cognition, Life, Evolution, Emergence, Metaphilosophy, AI, Time. Token-heavy.
-
-**Pilot done (2026-12-22):** Language, report `plan/improvement-reports/language-coverage.md` (notes in `plan/improvement-reports/deep-research/`): specific, sourced, worth running on the rest. Brief for the other seven, as in the Language run: the `/deep-research` skill (anthropic-skills:deep-research), working directory `plan/improvement-reports/deep-research/` (research_notes/<title>/, reports/), four researchers per subject split by angle so they don't overlap (for a built meta subject: its fields grouped into three or four clusters, each comparing the field's own surveys with the site pages, which they read from the repo source under `docs/`), one report writer; the report copied to `plan/improvement-reports/<subject>-coverage.md` (scoping runs: `plan/improvement-reports/<subject>-scoping.md`). Guidance (Jules, 2026-12-22, `tone-of-voice/positioning-section.md`): positioning maps where the thinking is, not the arguing; the use of the keyword gets the emphasis, the study side counts for its ideas, lightly. Asked in each: the field's own map; what it covers that the site doesn't; arrangement and weighting against the field's own; leans; ranked gaps; and an improvement plan (next steps, cheap moves first, use side before study side) written into the meta subject's plan file for discussion; and an initial list of strong person candidates for the steps of that plan (Jules, 2026-12-22), added to `plan/person-housekeeping/candidates.md` and to the new-persons list (the improvement plans are to be done; Jules, 2026-12-22), checked first against existing pages and the list; built in the same new-persons run (deep research runs first); for discussion, not page text. Unattended: run one subject at a time; no site edits.
-
+Run ahead of Thursday (Jules, 2026-12-22). All eight reports in `plan/improvement-reports/` (language, cognition, life, evolution, emergence, metaphilosophy coverage; AI and time scoping), notes in `plan/improvement-reports/deep-research/`; each report's improvement plan in its meta subject's plan file (to be done; filed for review), its candidates in `plan/person-housekeeping/candidates.md` and on the new-persons list (section 7).
