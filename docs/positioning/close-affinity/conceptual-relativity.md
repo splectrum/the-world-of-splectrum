@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-09-08
+lastmod: 2026-12-22
 title: "Conceptual Relativity"
 description: "Conceptual relativity as the scheme acting like a reference frame, across Carnap, Quine, Goodman, Kuhn and Putnam, and in relational quantum mechanics."
 ---
@@ -21,16 +21,21 @@ The dynamic here is the frame. "Three" and "seven" are not rival measurements of
 
 ## The family
 
-[Quine](/positioning/persons/q/quine/) reached the frame through reference: ontological relativity — what a theory's terms refer to is inscrutable except relative to a background language, and asking for reference absolutely is asking a question that has forgotten its own conditions. [Goodman](/positioning/persons/g/goodman/) reached it through worldmaking: many versions, built in many symbol systems, none of them the description the others answer to — rightness of fit within a version, no ready-made world beneath them. [Kuhn](/positioning/persons/k/kuhn/) reached it through history: the paradigm as a community's operating frame, normal science as work within one, revolution as frame-change. And Putnam, arriving last, held the finding together with a working realism: the world constrains what can be said, rational acceptability governs within a scheme, and the descriptions remain plural — "realism with a human face." What the finding licenses they disputed lifelong.
+[Quine](/positioning/persons/q/quine/) reached the frame through reference: ontological relativity — what a theory's terms refer to is inscrutable except relative to a background language, and asking for reference absolutely is asking a question that has forgotten its own conditions. [Goodman](/positioning/persons/g/goodman/) reached it through worldmaking: many versions, built in many symbol systems, none of them the description the others answer to — rightness of fit within a version, no ready-made world beneath them. [Kuhn](/positioning/persons/k/kuhn/) reached it through history: the paradigm as a community's operating frame, normal science as work within one, revolution as frame-change. And Putnam, arriving last, held the finding together with a working realism: the world constrains what can be said, rational acceptability governs within a scheme, and the descriptions remain plural — "[realism with a human face](#putnam-1990)." What the finding licenses they disputed lifelong.
 
 ## The same move, arriving in physics
 
 The dynamic surfaces again in a different discipline entirely. Physics made a triumph of expelling the preferred standpoint — Galilean relativity, special, general: again and again, no frame with absolute standing. Then quantum measurement confronted it with the opposite embarrassment: a privileged frame after all, at the observer — one place whose interaction outcome is given absolute standing, in a discipline that had abolished absolute standing everywhere else. Philosophy's predicament ran the other way: it wanted the frameless standpoint — the view from nowhere, objectivity as no one's view — and found a frame every time it reached for one. Two different troubles, in each discipline's own terms; one shared shape underneath: neither gets to stand outside all frames.
 
-[Relational quantum mechanics](/positioning/subjects/r/relational-quantum-mechanics/) — [Rovelli](/positioning/persons/r/rovelli/)'s programme — answers the physics version by removing the privilege and keeping the frame: every outcome is relative to an interaction; the observer becomes one frame among frames; real *relative to* a coupling, with no standpoint outside all couplings. "True within a scheme" and "actual relative to an interaction" rhyme — the same shape carried in two vocabularies. And the programme has been pressed philosophically on exactly the family's ground: [van Fraassen](/positioning/persons/v/van-fraassen/)'s "Rovelli's World" works through whether relative facts can be coherently stated without a privileged vantage, concluding that the consistency questions resolve when the situation's representation is properly understood.
+[Relational quantum mechanics](/positioning/subjects/r/relational-quantum-mechanics/) — [Rovelli](/positioning/persons/r/rovelli/)'s programme — answers the physics version by removing the privilege and keeping the frame: every outcome is relative to an interaction; the observer becomes one frame among frames; real *relative to* a coupling, with no standpoint outside all couplings. "True within a scheme" and "actual relative to an interaction" rhyme — the same shape carried in two vocabularies. And the programme has been pressed philosophically on exactly the family's ground: [van Fraassen](/positioning/persons/v/van-fraassen/)'s "[Rovelli's World](#van-fraassen-2010)" works through whether relative facts can be coherently stated without a privileged vantage, concluding that the consistency questions resolve when the situation's representation is properly understood.
 
 ---
 
 A family that never organised, and a physics that arrived by a door of its own. What none of them gave back was the finding itself: the scheme as frame, the count with no absolute answer, the view from nowhere unclaimed.
+
+## References
+
+- <span id="putnam-1990"></span>**[Putnam, Hilary](/positioning/persons/p/putnam/)** (1990). *Realism with a Human Face*, ed. James Conant. Cambridge, MA: Harvard University Press.
+- <span id="van-fraassen-2010"></span>**[van Fraassen, Bas C.](/positioning/persons/v/van-fraassen/)** (2010). [Rovelli's world](https://doi.org/10.1007/s10701-009-9326-5). *Foundations of Physics* 40(4): 390–417.
 
 See also: [Ontology (close affinity)](/positioning/close-affinity/ontology/) — the entity side of the same relativity · [Pluralism](/positioning/close-affinity/pluralism/) · [Putnam](/positioning/persons/p/putnam/) · [Relational quantum mechanics](/positioning/subjects/r/relational-quantum-mechanics/)

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-10-12
+lastmod: 2026-12-22
 title: "Ethics"
 description: "SPLectrum's ethics reads values off the language game an actor plays, a dynamic found across metaethics: forms of life, instituted norms, a shared base."
 ---
@@ -17,7 +17,7 @@ The territory this reads across is the [metaethical field](/positioning/subjects
 
 ## Ethics as what a form of life holds
 
-The dynamic shows up most plainly in the line that takes ethics to be what a form of life holds — values already enacted in a shared practice, not a theory built about morality from outside. The later [Wittgenstein](/positioning/persons/w/wittgenstein/) sets the bedrock at agreement in judgement: what makes moral language possible is not a fact it reports but a form of life its speakers share. [Bernard Williams](/positioning/persons/w/williams-b/) turns that against "morality, the peculiar institution" — the modern system of obligation abstracted from the thick concepts a life actually runs on — and recovers ethics as the texture of a shared way of living. Here is the same reading the position runs on: values held in a practice, intelligible from inside it, not answerable to a standard above it. Where this line is most often heard as a refusal — of the system, of the demand for external grounding — the dynamic shows it as a positive shape: the values a form of life holds, and at the scale of the common, the ones it makes mandatory for those who belong to it.
+The dynamic shows up most plainly in the line that takes ethics to be what a form of life holds — values already enacted in a shared practice, not a theory built about morality from outside. The later [Wittgenstein](/positioning/persons/w/wittgenstein/) sets the bedrock at agreement in judgement: what makes moral language possible is not a fact it reports but a form of life its speakers share. [Bernard Williams](/positioning/persons/w/williams-b/) turns that against "[morality, the peculiar institution](#williams-1985)" — the modern system of obligation abstracted from the thick concepts a life actually runs on — and recovers ethics as the texture of a shared way of living. Here is the same reading the position runs on: values held in a practice, intelligible from inside it, not answerable to a standard above it. Where this line is most often heard as a refusal — of the system, of the demand for external grounding — the dynamic shows it as a positive shape: the values a form of life holds, and at the scale of the common, the ones it makes mandatory for those who belong to it.
 
 ## Norms instituted in a practice
 
@@ -28,6 +28,10 @@ The bindingness of those values shows up, across a second strand, as something a
 ## Game-relativity, with a shared base
 
 The dynamic's relativity to a game shows up across the relativist line — values relative to a framework, no neutral standpoint above all frameworks. [Harman](/positioning/persons/h/harman/) gives it sharp form, indexing "ought" to an agreement the speaker shares. The same line also carries a thread between the games. [David Wong](/positioning/persons/w/wong/)'s pluralistic relativism shows the same thread from inside the relativist tradition, admitting constraints on which moralities are admissible while keeping real plurality above that floor — the shared base that keeps relativity from collapsing into anything-goes. Wong sets the constraint in features of the human condition: a floor the games share.
+
+## References
+
+- <span id="williams-1985"></span>**[Williams, Bernard](/positioning/persons/w/williams-b/)** (1985). *Ethics and the Limits of Philosophy*. London: Fontana.
 
 ---
 

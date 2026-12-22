@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-10-12
+lastmod: 2026-12-22
 title: "Semantic Information"
 description: "Defining meaning physically: Kolchinsky and Wolpert's viability-based semantic information, the subject-slot it requires, and Rovelli's relational reading."
 ---
@@ -17,7 +17,7 @@ The territory this reads across is the attempt, made from physics rather than ph
 
 ## Where the slot opens
 
-The programme starts from a gap in Shannon's theory. Information as Shannon defined it measures correlation and says nothing about whether the correlation is about anything or matters to anyone — the gap being deliberate, since the problem he was solving concerned telephone lines. Kolchinsky and Wolpert's 2018 framework sets out to close it, under a constraint they state at the outset: the definition must be **intrinsic**, grounded in the system's own dynamics rather than in a goal supplied from outside. They reject utility-function accounts on exactly that ground, as giving meaning "for the external scientist who imputes goals to the system, rather than for the system itself."
+The programme starts from a gap in Shannon's theory. Information as Shannon defined it measures correlation and says nothing about whether the correlation is about anything or matters to anyone — the gap being deliberate, since the problem he was solving concerned telephone lines. [Kolchinsky](#kolchinsky-2018) and [Wolpert](#kolchinsky-2018)'s 2018 framework sets out to close it, under a constraint they state at the outset: the definition must be **intrinsic**, grounded in the system's own dynamics rather than in a goal supplied from outside. They reject utility-function accounts on exactly that ground, as giving meaning "for the external scientist who imputes goals to the system, rather than for the system itself."
 
 The construction runs through a **viability function** — a measure of how tightly a system stays concentrated in states that keep it in being — and a counterfactual scrambling of its correlations with the environment. The correlations whose destruction costs viability are the ones doing work, and semantic information is what they carry. Applied to a rock, a hurricane and a food-caching bird, the measure produces a gradient: very little, little, a great deal. Agents come apart from passive structures without anyone having defined agency in advance.
 
@@ -25,7 +25,7 @@ The cases straddle the life boundary rather than sitting inside it, and the same
 
 What the construction declines to do is as marked as what it does. It does not presuppose where the interesting things are and then look only there; it runs one measure across the whole range and lets the ordering fall out. The boundary the field expects — life on one side, the rest on the other — is never installed, and the result is a gradient rather than a partition. That rhymes with SPLectrum's treatment of language as the relational medium of everything in existence, with differences of degree rather than kind.
 
-What the construction requires is worth setting out. A viability function needs a standard of doing well, which is to say it needs something for which the persistence is at stake. The slot is structural: it cannot be left empty and still leave a quantity to measure. The framework's authors are explicit about it, and name who is occupying it:
+What the construction requires is worth setting out. A viability function needs a standard of doing well, which is to say it needs something for which the persistence is at stake. The slot is structural: it cannot be left empty and still leave a quantity to measure. The [framework's authors](#kolchinsky-2018) are explicit about it, and name who is occupying it:
 
 > It is important to re-emphasize that, in our framework, the viability function is exogenously determined by the scientist analyzing the system, rather than being a purely endogenous characteristic of the system.
 
@@ -35,9 +35,9 @@ A formalism which requires a subject-slot has found something rather than lost s
 
 ## The relational move, in a neighbouring domain
 
-The framework names two sources for its starting idea, meaningful information as survival-relevant correlation: the authors' own 2016 presentation and [Carlo Rovelli](/positioning/persons/r/rovelli/)'s "Meaning = Information + Evolution" (2016). What sits alongside it in Rovelli's own work is a treatment of subject-relative quantities developed for a different subject matter entirely.
+The [framework](#kolchinsky-2018) names two sources for its starting idea, meaningful information as survival-relevant correlation: the authors' own 2016 presentation and [Carlo Rovelli](/positioning/persons/r/rovelli/)'s "[Meaning = Information + Evolution](#rovelli-2018)" (2016). What sits alongside it in Rovelli's own work is a treatment of subject-relative quantities developed for a different subject matter entirely.
 
-In relational quantum mechanics the state of a system is relative to whatever it is interacting with, and Rovelli's insistence is that this is structure rather than limitation: objectivity does not require frame-independence, and a value can be entirely real while being real relative to an interaction. He has since carried the same move into thermodynamics, and is careful to separate it from any claim about knowledge — "A cup of hot tea does not cool down because of what I know or do not know about its molecules." The coarse-graining is fixed by which variables physically couple, and the resulting entropy he describes as objective but relative to the system it is coupled to.
+In relational quantum mechanics the state of a system is relative to whatever it is interacting with, and Rovelli's insistence is that this is structure rather than limitation: objectivity does not require frame-independence, and a value can be entirely real while being real relative to an interaction. He has since carried the same move [into thermodynamics](#rovelli-2017), and is careful to separate it from any claim about knowledge — "A cup of hot tea does not cool down because of what I know or do not know about its molecules." The coarse-graining is fixed by which variables physically couple, and the resulting entropy he describes as objective but relative to the system it is coupled to.
 
 The shape is the same one the viability slot has: a quantity well defined relative to a subject, with the relativity read as constitutive rather than as contamination. Rovelli arrives at it from quantum mechanics and from the foundations of statistical mechanics, Kolchinsky and Wolpert from thermodynamics and Shannon correlation — two routes, neither requiring translation into the other, both ending with a relatum in the definition.
 
@@ -53,7 +53,14 @@ The gradient holds at the interval each case is naturally given, and the natural
 
 The field is young and thin: a single collaboration network, very little critical literature, and a framework whose author's recent output lies elsewhere. What it offers is not a developed position to engage with but something rarer — a construction arriving at a subject-relative quantity from thermodynamics and Shannon correlation, with no philosophical commitment driving it there. The slot opens because the mathematics requires it, and its authors say so in print.
 
-Stuart Bartlett's extension takes the same formalism in the opposite direction, replacing viability with observed changes in future phase-space trajectories so that the measure covers engineered systems too — a demonstration that the construction is portable, and that what fills the slot is the live question rather than whether the slot is there.
+[Stuart Bartlett](#bartlett-2024)'s extension takes the same formalism in the opposite direction, replacing viability with observed changes in future phase-space trajectories so that the measure covers engineered systems too — a demonstration that the construction is portable, and that what fills the slot is the live question rather than whether the slot is there.
+
+## References
+
+- <span id="bartlett-2024"></span>**Bartlett, Stuart J.** (2024). [Causal leverage density: a general approach to semantic information](https://arxiv.org/abs/2407.07335). Preprint, arXiv:2407.07335.
+- <span id="kolchinsky-2018"></span>**[Kolchinsky, Artemy](/positioning/persons/k/kolchinsky/)** and [David H. Wolpert](/positioning/persons/w/wolpert/) (2018). [Semantic information, autonomous agency and non-equilibrium statistical physics](https://doi.org/10.1098/rsfs.2018.0041). *Interface Focus* 8(6): 20180041.
+- <span id="rovelli-2017"></span>**[Rovelli, Carlo](/positioning/persons/r/rovelli/)** (2017). [Is time's arrow perspectival?](https://doi.org/10.1017/9781316535783.015) In Khalil Chamcham, Joseph Silk, John D. Barrow and Simon Saunders (eds), *The Philosophy of Cosmology*, 285–296. Cambridge: Cambridge University Press.
+- <span id="rovelli-2018"></span>**[Rovelli, Carlo](/positioning/persons/r/rovelli/)** (2018). [Meaning and intentionality = information + evolution](https://doi.org/10.1007/978-3-319-75726-1_3). In Anthony Aguirre, Brendan Foster and Zeeya Merali (eds), *Wandering Towards a Goal: How Can Mindless Mathematical Laws Give Rise to Aims and Intention?*, 17–27. Cham: Springer. First circulated as "Meaning = Information + Evolution", arXiv:1611.02420 (2016).
 
 ---
 

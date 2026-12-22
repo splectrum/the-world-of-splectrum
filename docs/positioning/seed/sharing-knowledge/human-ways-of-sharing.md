@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-10-12
+lastmod: 2026-12-22
 title: "Human Ways of Sharing"
 description: "How a subject acquires shared language tools, per developmental psychology: mechanisms that bring the common in, and those that carry the private back out."
 ---
@@ -23,7 +23,7 @@ description: "How a subject acquires shared language tools, per developmental ps
 
 ### Statistical learning
 
-[Saffran](https://en.wikipedia.org/wiki/Jenny_Saffran): the learner tracks regularities in the stream itself — which sounds follow which, and how often — and finds structure in them. Eight-month-olds segment words out of continuous speech from the transitional probabilities alone, before any reading of the speaker's intentions is in play. The most minimal mechanism of the group: acquisition running on the bare distributional structure of what is heard.
+[Saffran](#saffran-1996): the learner tracks regularities in the stream itself — which sounds follow which, and how often — and finds structure in them. Eight-month-olds segment words out of continuous speech from the transitional probabilities alone, before any reading of the speaker's intentions is in play. The most minimal mechanism of the group: acquisition running on the bare distributional structure of what is heard.
 
 ### Construction
 
@@ -35,7 +35,7 @@ description: "How a subject acquires shared language tools, per developmental ps
 
 ### Natural pedagogy
 
-[Csibra and Gergely](https://doi.org/10.1016/j.tics.2009.01.005): a dedicated channel for knowledge that comes addressed. Ostensive cues — eye contact, being called by name, the exaggerated melody of speech aimed at infants — mark what follows as *for* the learner, and what is so marked is taken as generic: not a fact about this thing here and now, but how such things are. Teaching, on this account, meets a receiver tuned for it from the start.
+[Csibra](#csibra-2009) and [Gergely](#csibra-2009): a dedicated channel for knowledge that comes addressed. Ostensive cues — eye contact, being called by name, the exaggerated melody of speech aimed at infants — mark what follows as *for* the learner, and what is so marked is taken as generic: not a fact about this thing here and now, but how such things are. Teaching, on this account, meets a receiver tuned for it from the start.
 
 ## Both ways — feeding the private back in
 
@@ -46,3 +46,8 @@ The mechanism named around Vygotsky's *zone of proximal development* — the gap
 ### Coupling
 
 [Di Paolo](/positioning/persons/d/di-paolo/), with Hanne De Jaegher: *participatory sense-making*, in which meaning is generated in the interaction itself rather than transmitted from one party or drawn from a static store. The interaction takes on a coordination of its own, and each party contributes to what arises in it — so a subject's own experience feeds the shared meaning as it forms, rather than only being drawn from it.
+
+## References
+
+- <span id="csibra-2009"></span>**Csibra, Gergely** and György Gergely (2009). [Natural pedagogy](https://doi.org/10.1016/j.tics.2009.01.005). *Trends in Cognitive Sciences* 13(4): 148–153.
+- <span id="saffran-1996"></span>**[Saffran, Jenny R.](https://en.wikipedia.org/wiki/Jenny_Saffran)**, Richard N. Aslin and Elissa L. Newport (1996). [Statistical learning by 8-month-old infants](https://doi.org/10.1126/science.274.5294.1926). *Science* 274(5294): 1926–1928.

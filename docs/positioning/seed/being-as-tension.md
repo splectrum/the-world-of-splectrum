@@ -15,7 +15,7 @@ P0 states: being implies language. The two come together through differentiation
 
 ## The formulations
 
-**Heraclitus — the tension of opposites.** Being and its complement are opposites, held together by logos. "The way up and the way down are one and the same." The tension is not a problem to resolve — it is what holds reality together. Logos is the medium of expression. The earliest Western formulation.
+**Heraclitus — the tension of opposites.** Being and its complement are opposites, held together by logos. "The way up and the way down is one and the same" ([B60](#diels-1951), tr. [Burnet](#burnet-1908)). The tension is not a problem to resolve — it is what holds reality together. Logos is the medium of expression. The earliest Western formulation.
 
 **Fichte — I posits itself through not-I.** Being comes into existence through the act of differentiation. The I cannot exist without distinguishing itself from the not-I. The positing IS the boundary. Explicitly creational — the cut is not discovered, it is performed. The tension between I and not-I is where selfhood lives.
 
@@ -36,4 +36,9 @@ P0 states: being implies language. The two come together through differentiation
 ## The affinity
 
 These nine formulations together describe a structural move: being thought of as tension — the drawing of a distinction that holds its sides against each other through some medium. Heraclitus's logos, Fichte's positing, Derrida's différance, Spencer-Brown's distinction — each contributing vocabulary and concern, together making up the shape.
+
+## References
+
+- <span id="burnet-1908"></span>**[Burnet, John](https://en.wikipedia.org/wiki/John_Burnet_(classicist))** (1908). [*Early Greek Philosophy*](https://archive.org/details/earlygreekphilo00burngoog), 2nd edition. London: Adam and Charles Black.
+- <span id="diels-1951"></span>**[Diels, Hermann](https://en.wikipedia.org/wiki/Hermann_Alexander_Diels)** and [Walther Kranz](https://en.wikipedia.org/wiki/Walther_Kranz) (1951–52). *Die Fragmente der Vorsokratiker*, 6th edition, 3 vols. Berlin: Weidmann. Heraclitus is number 22 (DK22).
 

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-10-12
+lastmod: 2026-12-22
 title: "Ontology"
 description: "SPLectrum's ontology, entities as the concepts of the language medium, read across the field: framework relativity, relations, value by difference."
 ---
@@ -19,7 +19,7 @@ The territory this reads across is the [metaphysics map](/positioning/subjects/m
 
 The line that the metaphysics map gathers under [deflation](/positioning/subjects/m/metaphysics/the-deflationary-branch/) makes existence relative to the language one speaks. [Carnap](/positioning/persons/c/carnap/) drew the internal–external distinction: questions about what exists are asked *inside* a chosen linguistic framework, and to ask them from outside any framework — to ask which framework is the true one — is to ask a question with no answer, only the practical matter of which language to adopt. The contemporary form, quantifier variance, reads rival ontologies — one counting tables and chairs, another only particles arranged tablewise — as speaking slightly different languages, each internally in order. [Putnam](/positioning/persons/p/putnam/)'s conceptual relativity is the same recognition: which objects there are is not fixed beneath every scheme but settled within one. [Goodman](/positioning/persons/g/goodman/) takes it into many world-versions, each making its own world, none of them the description the others answer to.
 
-The relativity is not confined to logic. The ontology of a religion is its own vocabulary of beings, shared in part with its neighbours, the same in none. And within the line it is read two ways. Carnap and the quantifier-variance reading set the existence question down — a dispute with no fact under it, only a choice of language to make. Goodman reads it as making: in *Ways of Worldmaking* (1978) the versions are made, not found, and the making is what there is to study. In that second reading the dynamic shows plainly — the vocabulary contingent, it could have been otherwise, made rather than found.
+The relativity is not confined to logic. The ontology of a religion is its own vocabulary of beings, shared in part with its neighbours, the same in none. And within the line it is read two ways. Carnap and the quantifier-variance reading set the existence question down — a dispute with no fact under it, only a choice of language to make. Goodman reads it as making: in [*Ways of Worldmaking*](#goodman-1978) (1978) the versions are made, not found, and the making is what there is to study. In that second reading the dynamic shows plainly — the vocabulary contingent, it could have been otherwise, made rather than found.
 
 ## An entity is its relations
 
@@ -30,6 +30,10 @@ The strand divides on where the relations sit. Whitehead's occasions take theirs
 ## Value by difference
 
 The root of "a being by its difference from the others" sits in the study of language rather than on the metaphysics map. [Saussure](/positioning/persons/s/saussure/) held that a sign has its value not by a positive content of its own but by what it is not — by its place in the system of differences among signs; in the language there are only differences, with no positive terms. The same reading carries one step out from the sign to the entity: a concept is one by its difference from the neighbouring concepts, the vocabulary a system of such differences. The anti-representational note that travels with this — that there is no positive original standing outside the system for the signs to copy — rhymes through [James](/positioning/persons/j/james/)'s relations-as-experienced and [Rorty](/positioning/persons/r/rorty/)'s refusal of a vocabulary that reports the world as it really is: nothing behind the relations to be mirrored.
+
+## References
+
+- <span id="goodman-1978"></span>**[Goodman, Nelson](/positioning/persons/g/goodman/)** (1978). *Ways of Worldmaking*. Indianapolis: Hackett.
 
 ---
 

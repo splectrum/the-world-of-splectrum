@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-10-12
+lastmod: 2026-12-22
 title: "The seed and Philosophy"
 description: "The six seed principles read across Western philosophy, one by one: from Heidegger and Fichte to Wittgenstein, Peirce, Goodman and Kuhn."
 ---
@@ -27,5 +27,8 @@ Shared language creates shared knowledge and understanding because interactions 
 Languages inter-relate horizontally (between peers) and vertically (one spawning another, or one decomposed into another) — these mechanisms are always present. No language is privileged in principle, however different in current reach. [Feyerabend](/positioning/persons/f/feyerabend/): no privileged method. [Lyotard](/positioning/persons/l/lyotard/): plurality of language games with no metanarrative. [Goodman](/positioning/persons/g/goodman/)'s ways of worldmaking: multiple versions rather than the one true description.
 
 **P5 — Together they form a web of growing complexity.**<br>
-Complexity grows through proliferation and articulation: more languages, more perspectives, more ways of relating. Each new being implies language (P0), extending the web — concepts explained with concepts, turtles all the way down. Each new concept is a fresh being-other combination, exposing a relation; through this growth, aspects of the world become disclosed. [Whitehead](/positioning/persons/w/whitehead/)'s process philosophy: creativity as ultimate category. [Bergson](/positioning/persons/b/bergson/)'s creative evolution. Both place creativity at the foundation — the process that generates complexity, not something added to a finished world. From the history of science, [Kuhn](/positioning/persons/k/kuhn/) describes a kindred growth: successive stages "marked by an increase in articulation and specialization" (*The Structure of Scientific Revolutions*, p. 172).
+Complexity grows through proliferation and articulation: more languages, more perspectives, more ways of relating. Each new being implies language (P0), extending the web — concepts explained with concepts, turtles all the way down. Each new concept is a fresh being-other combination, exposing a relation; through this growth, aspects of the world become disclosed. [Whitehead](/positioning/persons/w/whitehead/)'s process philosophy: creativity as ultimate category. [Bergson](/positioning/persons/b/bergson/)'s creative evolution. Both place creativity at the foundation — the process that generates complexity, not something added to a finished world. From the history of science, [Kuhn](/positioning/persons/k/kuhn/) describes a kindred growth: successive stages "marked by an increase in articulation and specialization" ([*The Structure of Scientific Revolutions*](#kuhn-1962), p. 172).
 
+## References
+
+- <span id="kuhn-1962"></span>**[Kuhn, Thomas S.](/positioning/persons/k/kuhn/)** (1962). *The Structure of Scientific Revolutions*. Chicago: University of Chicago Press.

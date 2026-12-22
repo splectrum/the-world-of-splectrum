@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-11-21
+lastmod: 2026-12-22
 title: "The three core values"
 description: "The three core values, belonging, privacy and creativity, as a philosophical triad: four thinkers in whom all three surface, and each value in depth."
 ---
@@ -19,13 +19,13 @@ The tradition carries the three in different combinations. In four thinkers some
 
 ### Taylor — inwardness, recognition, expression
 
-[Charles Taylor's](/positioning/persons/t/taylor/) *Sources of the Self* (1989) traces facets of modern identity, among them inwardness (the self as having inner depths) and the expressivist idea of nature as an inner source, a voice within that has to be articulated to have force. "The Politics of Recognition" (1992) adds that identity is formed in dialogue with others and depends on their recognition. Taylor sets out no triad; read across the two works, inwardness rhymes with privacy, dialogical identity and recognition with belonging, expression with creativity.
+[Charles Taylor's](/positioning/persons/t/taylor/) [*Sources of the Self*](#taylor-1989) (1989) traces facets of modern identity, among them inwardness (the self as having inner depths) and the expressivist idea of nature as an inner source, a voice within that has to be articulated to have force. "[The Politics of Recognition](#taylor-1992)" (1992) adds that identity is formed in dialogue with others and depends on their recognition. Taylor sets out no triad; read across the two works, inwardness rhymes with privacy, dialogical identity and recognition with belonging, expression with creativity.
 
 Taylor's project is historical — an account of how the modern West came to live selfhood this way, and its scope is the human language animal by design.
 
 ### Whitehead — Creativity, Many, One
 
-[Alfred North Whitehead's](/positioning/persons/w/whitehead/) *Process and Reality* (1929) places creativity as the "ultimate" — the category that generates all others. The many become one and are increased by one. Each actual occasion prehends (takes in) the many that precede it and becomes a new one — a creative synthesis that adds to reality. Creativity, the many (belonging to a world of actual occasions), and the privacy of each occasion's subjective aim form a structural triad.
+[Alfred North Whitehead's](/positioning/persons/w/whitehead/) [*Process and Reality*](#whitehead-1929) (1929) places creativity as the "ultimate" — the category that generates all others. The many become one and are increased by one. Each actual occasion prehends (takes in) the many that precede it and becomes a new one — a creative synthesis that adds to reality. Creativity, the many (belonging to a world of actual occasions), and the privacy of each occasion's subjective aim form a structural triad.
 
 Whitehead's triad is cosmological: it holds for every actual entity, from an electron to God.
 
@@ -37,7 +37,7 @@ In Nishida the three find their unity in absolute nothingness — the place (*ba
 
 ### Bakhtin — dialogism as belonging, privacy, and creativity in one concept
 
-[Mikhail Bakhtin's](/positioning/persons/b/bakhtin/) dialogism holds all three values together through a single concept. Belonging: meaning is produced between speakers, not within them — every word is "half someone else's," and the utterance is always addressed, always responsive. Privacy: outsideness (*vnenakhodimost'*) — you see me as I cannot see myself, and this surplus of seeing is constitutive of understanding, not a limitation. The other's perspective on my life is something I structurally cannot have from the inside. Creativity: polyphony — genuinely distinct voices held together without merging into one, producing new meaning through their interaction.
+[Mikhail Bakhtin's](/positioning/persons/b/bakhtin/) dialogism holds all three values together through a single concept. Belonging: meaning is produced between speakers, not within them — every word is "half someone else's" ([*The Dialogic Imagination*](#bakhtin-1975)), and the utterance is always addressed, always responsive. Privacy: outsideness (*vnenakhodimost'*) — you see me as I cannot see myself, and this surplus of seeing is constitutive of understanding, not a limitation. The other's perspective on my life is something I structurally cannot have from the inside. Creativity: polyphony — genuinely distinct voices held together without merging into one, producing new meaning through their interaction.
 
 Bakhtin holds the three as features of how language works — of the utterance, the encounter between speakers, the novel as literary form: dialogism as a description of language in action.
 
@@ -45,11 +45,11 @@ Bakhtin holds the three as features of how language works — of the utterance, 
 
 ## Belonging — what is mine living also in others
 
-**[Martin Buber](/positioning/persons/b/buber/)** — "All real living is meeting." Relation is primary: the I of I-Thou is constituted by the encounter, not prior to it. Belonging, here, is encounter — not membership, not identity, but the meeting in which the self comes into being through the other. The framework centres on the pair: what happens between I and Thou.
+**[Martin Buber](/positioning/persons/b/buber/)** — "All real living is meeting" ([1923](#buber-1923)). Relation is primary: the I of I-Thou is constituted by the encounter, not prior to it. Belonging, here, is encounter — not membership, not identity, but the meeting in which the self comes into being through the other. The framework centres on the pair: what happens between I and Thou.
 
 **[Emmanuel Levinas](/positioning/persons/l/levinas/)** — the face of the Other precedes all belonging. The ethical demand is infinite and asymmetrical — the Other's claim on me is not reciprocal. Levinas places the Other at the centre, and the relation is asymmetrical by design. He also develops interiority — the subject as separated, enjoying its own inner life — which places him across belonging and privacy at once.
 
-**[Edith Stein](/positioning/persons/s/stein/)** — the "we" that keeps the "I". Shared feeling is richer than any single one: "we" feel "a different joy from 'I,' 'you,' and 'he' in isolation", and yet "'I,' 'you,' and 'he' are retained in 'we'". Belonging, here, widens the I without dissolving it.
+**[Edith Stein](/positioning/persons/s/stein/)** — the "we" that keeps the "I". Shared feeling is richer than any single one: "we" feel "a different joy from 'I,' 'you,' and 'he' in isolation", and yet "'I,' 'you,' and 'he' are retained in 'we'" ([1917](#stein-1917)). Belonging, here, widens the I without dissolving it.
 
 **[Martin Heidegger](/positioning/persons/h/heidegger/)** — Being-in-the-world is always already Being-with (*Mitsein*). The self is not first isolated and then socialised; it is from the start situated in a shared world of meaning. The priority of the shared is structural. His account of the shared world is oriented toward everydayness and the *they* (*das Man*) — the shared world as the condition of which authentic selfhood is a modification, not an escape.
 
@@ -59,15 +59,15 @@ Bakhtin holds the three as features of how language works — of the utterance, 
 
 ## Privacy — what I experience is internal to me
 
-**[Thomas Nagel](/positioning/persons/n/nagel/)** — "What is it like to be a bat?" The subjective point of view is irreducible: no objective description absorbs it, and the more objective an account becomes, the further it moves from the experience. For Nagel the barrier lies between kinds of experiencer rather than between one person and another — "Rather it is a type" — so what he carries is not privacy as such but its ground: a point of view that cannot be had from outside.
+**[Thomas Nagel](/positioning/persons/n/nagel/)** — "[What is it like to be a bat?](#nagel-1974)" The subjective point of view is irreducible: no objective description absorbs it, and the more objective an account becomes, the further it moves from the experience. For Nagel the barrier lies between kinds of experiencer rather than between one person and another — "Rather it is a type" — so what he carries is not privacy as such but its ground: a point of view that cannot be had from outside.
 
-**[Dan Zahavi](/positioning/persons/z/zahavi/)** — the experiential self. Every experience carries a for-me-ness: it is "given differently (but not necessarily better) to me than to anybody else". The structure is common to every subject; the self it gives is each one's own: "only my experiences are given in a first-personal mode of presentation to me". The other's experience is not hidden from me but given otherwise — a difference of access that is "constitutional", not a shortcoming.
+**[Dan Zahavi](/positioning/persons/z/zahavi/)** — the experiential self. Every experience carries a for-me-ness: it is "given differently (but not necessarily better) to me than to anybody else" ([2011](#zahavi-2011a)). The structure is common to every subject; the self it gives is each one's own: "only my experiences are given in a first-personal mode of presentation to me" ([2011](#zahavi-2011a)). The other's experience is not hidden from me but given otherwise — a difference of access that is "constitutional" ([2011](#zahavi-2011b)), not a shortcoming.
 
 **Emmanuel Levinas** — interiority is positive, not a gap. The subject enjoys (*jouissance*) its own inner life before any encounter with the Other. Separation is a condition for ethics, not its obstacle — only a genuinely interior being can be addressed. Levinas places interiority and belonging in a sequence: separation first, encounter second.
 
 **[Hannah Arendt](/positioning/persons/a/arendt/)** — the private realm is the realm of necessity, the body, the household — the precondition for the public realm of action and speech, but subordinate to it. The private shelters the person who will appear in public, and the weight of Arendt's framework falls on the public — plurality, action, the space of appearance.
 
-**[Maurice Merleau-Ponty](/positioning/persons/m/merleau-ponty/)** — the lived body is the site of privacy. Perception is always mine — embodied, perspectival, irreducibly first-personal. But the body is also intercorporeal: it reaches toward others, it inhabits a shared world. Merleau-Ponty holds the private and the shared together through the body without splitting them into separate domains: "Solitude and communication cannot be the two horns of a dilemma, but two 'moments' of one phenomenon".
+**[Maurice Merleau-Ponty](/positioning/persons/m/merleau-ponty/)** — the lived body is the site of privacy. Perception is always mine — embodied, perspectival, irreducibly first-personal. But the body is also intercorporeal: it reaches toward others, it inhabits a shared world. [Merleau-Ponty](#merleau-ponty-1945) holds the private and the shared together through the body without splitting them into separate domains: "Solitude and communication cannot be the two horns of a dilemma, but two 'moments' of one phenomenon".
 
 ---
 
@@ -94,6 +94,19 @@ The three values arrive separately across the tradition. Belonging is carried by
 In four thinkers something like all three comes together, each through a different material: Taylor across his history of the modern self and his politics of recognition, Whitehead through a cosmology, Nishida through the self-aware act, Bakhtin through the working of language. That the three surface together in materials this far apart — history, cosmos, act, utterance — is the resonance: the three tend to arrive together wherever thought takes up the subject among others.
 
 Held together as a stance — belonging gives shared language, privacy gives something to express, creativity is the act of expression — the three bring a world into view: thick (privacy), porous (belonging), unfinished (creativity).
+
+## References
+
+- <span id="bakhtin-1975"></span>**[Bakhtin, Mikhail](/positioning/persons/b/bakhtin/)** (1975). *Voprosy literatury i estetiki*. Moscow: Khudozhestvennaya literatura. Quoted from *The Dialogic Imagination: Four Essays*, ed. Michael Holquist, tr. Caryl Emerson and Michael Holquist. Austin: University of Texas Press, 1981.
+- <span id="buber-1923"></span>**[Buber, Martin](/positioning/persons/b/buber/)** (1923). *Ich und Du*. Leipzig: Insel. Quoted from *I and Thou*, tr. Ronald Gregor Smith. Edinburgh: T. & T. Clark, 1937.
+- <span id="merleau-ponty-1945"></span>**[Merleau-Ponty, Maurice](/positioning/persons/m/merleau-ponty/)** (1945). *Phénoménologie de la perception*. Paris: Gallimard. Quoted from *Phenomenology of Perception*, tr. Colin Smith. London: Routledge & Kegan Paul, 1962.
+- <span id="nagel-1974"></span>**[Nagel, Thomas](/positioning/persons/n/nagel/)** (1974). [What is it like to be a bat?](https://doi.org/10.2307/2183914) *Philosophical Review* 83(4): 435–450.
+- <span id="stein-1917"></span>**[Stein, Edith](/positioning/persons/s/stein/)** (1917). [*Zum Problem der Einfühlung*](https://archive.org/details/zum-problem-der-einfuhlung). Dissertation, Freiburg. Halle: Buchdruckerei des Waisenhauses. Quoted from *On the Problem of Empathy*, tr. Waltraut Stein. The Hague: Martinus Nijhoff, 1964.
+- <span id="taylor-1989"></span>**[Taylor, Charles](/positioning/persons/t/taylor/)** (1989). *Sources of the Self: The Making of the Modern Identity*. Cambridge, MA: Harvard University Press.
+- <span id="taylor-1992"></span>**[Taylor, Charles](/positioning/persons/t/taylor/)** (1992). The politics of recognition. In Amy Gutmann (ed.), *Multiculturalism and "The Politics of Recognition"*. Princeton: Princeton University Press.
+- <span id="whitehead-1929"></span>**[Whitehead, Alfred North](/positioning/persons/w/whitehead/)** (1929). *Process and Reality: An Essay in Cosmology*. New York: Macmillan.
+- <span id="zahavi-2011a"></span>**[Zahavi, Dan](/positioning/persons/z/zahavi/)** (2011). [The experiential self: objections and clarifications](https://doi.org/10.1093/acprof:oso/9780199593804.003.0003). In Mark Siderits, Evan Thompson and Dan Zahavi (eds.), *Self, No Self? Perspectives from Analytical, Phenomenological, and Indian Traditions*, 56–78. Oxford: Oxford University Press.
+- <span id="zahavi-2011b"></span>**[Zahavi, Dan](/positioning/persons/z/zahavi/)** (2011). [Empathy and direct social perception: a phenomenological proposal](https://doi.org/10.1007/s13164-011-0070-3). *Review of Philosophy and Psychology* 2(3): 541–558.
 
 ---
 

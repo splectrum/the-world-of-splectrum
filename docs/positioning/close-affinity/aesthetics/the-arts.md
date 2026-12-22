@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-06-23
+lastmod: 2026-12-22
 title: "The arts"
 description: "The arts as the dynamic of meaning shown rather than named: Langer on music as a symbol of feeling, and music as shared tooling with unique expression."
 ---
@@ -13,7 +13,7 @@ The other four branches gather thinkers; this one gathers none. It is the demons
 
 ---
 
-The bridge into this region is [Langer](/positioning/persons/l/langer/). She carried [Cassirer](/positioning/persons/c/cassirer/)'s symbolic forms — the [world-forming codes](/positioning/close-affinity/aesthetics/philosophy-of-art/) of the philosophy of art — into the arts that represent nothing, holding that a work of art is a *presentational* symbol: it presents the forms of feeling directly, in a shape that cannot be paraphrased into discursive language. Music she called "a tonal analogue of emotive life" — the meaning carried in the motion of the tones, not in any content they point to. The fuller account is on her [page](/positioning/persons/l/langer/) and on the [symbolic forms](/positioning/subjects/s/symbolic-forms/) subject; what matters here is that it takes the dynamic into a medium with no reference to hide behind.
+The bridge into this region is [Langer](/positioning/persons/l/langer/). She carried [Cassirer](/positioning/persons/c/cassirer/)'s symbolic forms — the [world-forming codes](/positioning/close-affinity/aesthetics/philosophy-of-art/) of the philosophy of art — into the arts that represent nothing, holding that a work of art is a *presentational* symbol: it presents the forms of feeling directly, in a shape that cannot be paraphrased into discursive language. Music she called "a tonal analogue of emotive life" ([1953](#langer-1953)) — the meaning carried in the motion of the tones, not in any content they point to. The fuller account is on her [page](/positioning/persons/l/langer/) and on the [symbolic forms](/positioning/subjects/s/symbolic-forms/) subject; what matters here is that it takes the dynamic into a medium with no reference to hide behind.
 
 Music is the sharpest case. Its tooling is wholly shared — scale, register, metre, the conventions of a tradition, all of it common property a listener already carries. Its expression is wholly unique — this phrase, shaped now, like no other. And nothing is represented: a melody is not *about* anything, makes no claim, points nowhere outside itself; what it means is made in the playing and nowhere else. Shared tooling, unique charge, meaning in the moving — the dynamic itself, here with nothing to hide behind.
 
@@ -24,6 +24,10 @@ Music is where the demonstration is clearest and most developed; the wider terri
 ---
 
 Four branches show the dynamic named and renamed across the field; this one shows it done. In a medium that points nowhere, the motion of meaning is not inferred from a theory but watched in the act — the practice shown where it cannot disguise itself.
+
+## References
+
+- <span id="langer-1953"></span>**[Langer, Susanne K.](/positioning/persons/l/langer/)** (1953). [*Feeling and Form: A Theory of Art Developed from Philosophy in a New Key*](https://archive.org/details/feelingform00susa). New York: Charles Scribner's Sons.
 
 ---
 
