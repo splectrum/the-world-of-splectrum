@@ -214,3 +214,39 @@ Settled in discussion; to be stated on the Language pages so the position is cle
 - [A] Mathematics is separated out as its own field on the hub, a subsection later when it has pages: mathematics as language in its own right (Galileo's book of nature, Leibniz's characteristic, Wigner's "unreasonable effectiveness", whether mathematics is a language, a formal game or a description of structure); the category theory subject connects there.
 - [A] (2026-12-22) Mathematics is a page in the formal languages subsection, not a hub field: `/positioning/subjects/l/language/formal-languages/mathematics-as-language/`; the page presents all positions neutrally.
 - Research rounds: `submissions/formal-languages-research.md`, `submissions/mathematics-as-language-research.md`.
+
+## 16. What the hub maps: use first, study lightly (Jules, 2026-12-22)
+
+- [A] After the deep-research coverage check (`submissions/language-coverage-deep-research.md`): the meta subject covers the use of language, and its study too, but on the study side without too much detail. The emphasis of the work is on the use of language.
+- [A] The study side is used for ideas, not for arguments: positioning is about where the thinking is, not the arguing. The same guidance holds for the other meta subjects (recorded in `tone-of-voice/positioning-section.md`, Meta subjects).
+- [S] Read against the report's ranked gaps: the use-side gaps count fully (language in society and multilingual and endangered languages; writing and literacy; gesture and visual language; language evolution as the origin of use; poetics and rhetoric; computational language as engineered use, its boundary with the AI meta subject to set; the non-Western traditions, first as cross-links to the Metaphilosophy pages). The study-side gaps get light treatment (the descriptive core as one entry on the linguistics landing; the neurobiology of language as one page; the contemporary analytic topics as a paragraph on How words mean). To discuss before any round.
+
+## 17. Improvement plan after the coverage check (proposal, 2026-12-22; for discussion)
+
+From `submissions/language-coverage-deep-research.md`, read with §16 (use first; study for ideas, lightly). In order: cheap moves first, then the use-side round, then light study-side additions. Every step: research round with cold check, backing first, then the page, cold review (as for the language round).
+
+1. **Cross-links, no new pages.**
+   - A hub entry *Traditions of language* (or one sentence each on the philosophy-of-language landing) pointing to what the Metaphilosophy pages already hold of the Indian, Chinese and Arabic traditions (Pāṇini, the Mohists and Xunzi, al-Fārābī, the Mattā–Sīrāfī debate, Kūkai); research checks what those pages carry on language.
+   - The Biology landing points to the signalling theory on *Signals and codes* (signals and cues, information and influence).
+   - The hub promises what it does not deliver: "written" and "corpus and computational": either deliver (steps 2 and 4) or reword.
+2. **Language in use: a subsection** (working title *Language in society*): landing plus pages, ideas first:
+   - speaking as social action: the ethnography of communication, communicative competence, language ideologies (Hymes, Gumperz, Silverstein);
+   - many languages: multilingualism, contact, pidgins and creoles, language shift, endangered languages and revitalisation;
+   - pointing to the existing dialogism, social construction of reality and translation theory.
+3. **The media of language** (pages, possibly a subsection with the existing sign-language material):
+   - *Writing and literacy*: writing as a technology of the word, orality and literacy (Ong, Goody), writing systems in a paragraph;
+   - *Gesture and visual language*: gesture with speech (McNeill, Kendon), visual language (Cohn), sign beyond the test case.
+4. **Language as made and engineered:**
+   - *Poetics, rhetoric and metaphor*: Jakobson's poetic function, rhetoric as the art of use, metaphor (philosophical and cognitive);
+   - *Computational language*: the language side of natural language processing; the boundary with the AI meta subject set first (`plan/ai/ai-meta-subject.md`).
+5. **Where language comes from:** *The evolution of language* under Biology (origins of use: protolanguage scenarios, gesture-first, iterated learning, the comparative evidence), distinct from *Language change*.
+6. **Study side, light, for ideas:**
+   - the levels (sound, form, structure, meaning, use) as one entry on the linguistics landing;
+   - *Language and the brain* as one page (the language network, the communication-not-thought thesis meeting *Language and thought*);
+   - the contemporary analytic ideas (context, vagueness, presupposition) as one paragraph on *How words mean*;
+   - the social and political philosophy of language (slurs, silencing, propaganda, conceptual engineering) as one paragraph on the philosophy-of-language landing, the ideas only.
+7. **Weighting:** no trimming of stronger material to balance (`process/backing-flows-down.md`); balance comes from the use side growing.
+8. **Persons:** from each round, strong candidates to the list (`plan/person-housekeeping/candidates.md`) as the pages show their weight.
+
+Not proposed: the descriptive core in detail (phonetics, phonology, morphology), formal syntax frameworks, the full contemporary analytic agenda — study-side detail.
+

@@ -71,6 +71,17 @@ A positioning page ends with a *References* section (Positioning only: the other
 - **Person pages too.** Person pages get *References* as well, over time, in place of a separate *Key works* list: the person's main works stand out through the way the page treats them, not through a separate heading.
 - **Form.** Sorted by first author's surname; each entry: authors (lead surname first, bold), year, title (linked), venue. Links checked to resolve before they go on the page. The entry a reader jumps to is highlighted on arrival (`li:has(> span:target)` in `docs/_sass/custom.scss`).
 - **Rollout.** The language meta subject first, as the trial; other subject and person pages over time (the References sweep in `scheduled-tasks.md`).
+- **Detailed rules** (from the pilots on Saussure and Democritus, 2026-12-22):
+  - *Own works on a person's own page:* the name in the entry is bold and unlinked (no self-link).
+  - *Translations:* the anchor carries the original's year; the entry leads with the original, then the edition quoted ("tr. …, year"); the link matches the edition quoted. A DOI only for a later edition is linked with that edition named.
+  - *Editors and translators* named in the text link to the work's entry.
+  - *Ancient and pre-modern works:* the standard collection gets its own entry (Diels–Kranz for the Presocratics) and fragments are cited by its numbers; the translation quoted gets its own entry; later authors carrying testimony get one entry per work, cited in the text by title and passage (Bekker number, book and section), never by the edition year; the anchor carries the edition's year, the entry puts no year after the author and gives the edition year at the end. A figure with no surviving work keeps a direct link.
+  - *Pointer or citation:* route through an entry when the text cites a specific work or passage; link the person page when it names a known idea that page tells.
+  - *Repeats:* link the first mention of a work in each paragraph, and every mention that backs a quotation.
+  - *Quotations:* a sweep checks a quotation where it builds that quotation's entry; an error found on the way is fixed when the source is open and checked, otherwise flagged in `plan/person-housekeeping/queue.md`.
+  - *Link checks:* a DOI registered in Crossref with the right title counts as checked even when the publisher blocks automated requests (403, 202).
+  - *One work, one entry text:* the same work carries the same entry text on every page; copy it from the first page that has it.
+  - *Key works on person pages:* the list goes; each work in it is discussed in the body and linked from there, or gets a sentence placing it, or is dropped if it carries nothing for the page.
 
 ## Index pages
 

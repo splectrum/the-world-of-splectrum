@@ -423,3 +423,9 @@ For the Newton and Galileo rows above.
 - **Rice Galileo Project** (galileo.rice.edu) did not answer (timeout); it was not needed.
 - **Online Library of Liberty** returned 403; Crew and de Salvio were read on archive.org instead.
 - The **Koyré mirror** used in an earlier round (neonvagabond.xyz) now returns one identical page for every chapter, so it was not usable.
+
+## From the References pilots (2026-12-22)
+
+- **Saussure:** the page says the *Course* was "assembled by students (Charles Bally and Albert Sechehaye) from lecture notes"; Bally and Sechehaye were colleagues who did not attend the lectures, the notes being students' (the Baskin preface names others) — from memory, check against the *Course*'s preface before fixing.
+- **Saussure:** three quotations not matched in the Baskin OCR ("simultaneous groupings in several dimensions", "rules out the possibility of pronouncing two elements", "a continuous ribbon along which"), probably OCR hyphenation; check.
+- **Locke:** quotes "by convention sweet… in reality atoms and void" with an ellipsis; give it a source (DK68 B9 in Taylor's translation, as on the Democritus page) when the page is converted.

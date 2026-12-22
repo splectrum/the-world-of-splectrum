@@ -20,6 +20,7 @@ The day-to-day rules of the collaboration, each learned from a case. The other p
 - **Research and working docs stand alone.** No pointers to other docs, no file paths, no allusions to conversations or plans; inline what the doc needs. Linking between pieces of work lives only in `scheduled-tasks.md`. The method runs on independent arrival: wired-in dependencies manufacture the convergence the research is meant to find.
 - **Groundwork is scaffolding.** When a post is done, its groundwork doc is deleted (on Jules's word), deferred scraps included: material left out of a post was a decision, not a loss. Decision records and field research feeding a build in progress are not groundwork.
 - **Blocked sources go to Jules.** When verification fails for access reasons (bot checks, paywalls, lending-only books), list the items with exact URLs, batched per page, and ask him to fetch them. Drop or soften a claim only when it cannot be sourced at all.
+- **Lawful copies only** (Jules, 2026-12-22). Research and checks read only lawful copies: publisher, author and open-access copies, the encyclopedias, library scans of public-domain works. Never shadow-library copies or user uploads of copyrighted papers and books, not even to check a quotation, and never linked. Where the original is not lawfully open, the quotation is checked against the source that quotes it and marked as quoted there.
 
 ## Words and links
 

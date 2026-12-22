@@ -3,23 +3,27 @@
 Jules, 2026-12-21: extra usage until the free reset on Friday morning, so Thursday runs as many tasks as possible. Pilots on Tuesday morning (2026-12-22), after the language work in progress; their briefs and batch lists are written here before Thursday, so Thursday is pure execution. No scheduled jobs: Jules opens the session. Every batch gets its own cold review; commits on Jules's word.
 
 **Where it stands (2026-12-22, after the language round was committed and deployed, ddfeb0c):** next is the pilots, not yet started:
-1. **References pilot:** three person pages and one subject page converted to the References rule (`process/page-structure.md`; Key works dissolved into References, names tied to works routed through entries). One page run on Fable 5.2 and one on Opus 5.5, to settle the model for the sweep. Jules checks the result; then the brief and the batch list (about 12–15 batches, disjoint files) are written into section 2.
+Pilots needed for the unattended run: References and one new person page end to end; the Subjects pilot belongs with the collaborative part.
+
+1. **References pilot (done 2026-12-22):** three person pages and one subject page converted to the References rule (`process/page-structure.md`; Key works dissolved into References, names tied to works routed through entries). One page run on Fable 5.2 and one on Opus 5.5, to settle the model for the sweep. Jules checks the result; then the brief and the batch list (about 12–15 batches, disjoint files) are written into section 2.
 2. **Subjects pilot:** the index design (how `/positioning/subjects/` reads a summary from each subject's front matter; meta subjects first; the A–Z folded like the persons index) and three or four subjects with their summary in front matter, used as index entry and page opening. Jules checks; then brief and batches into section 1.
 3. Then the briefs for housekeeping (section 3) and the person pages (section 7: research note per person, cold check, page, review, ripple) and the cloud briefs (sections 4 and 5).
 
-## Order on the day
+## Order on the day (Jules, 2026-12-22)
 
-Local (Jules, 2026-12-21): the subjects restructure, References and housekeeping, in this session with background agents; rendering checked on the local server. Batches that touch the same files run one after the other, never side by side. Person pages are touched by both References and housekeeping, so those two run in sequence.
+**Unattended** (runs without Jules, in sequence; each batch cold-reviewed). Commits (Jules, 2026-12-22, for Thursday's unattended run): each batch is committed and pushed once its cold review is clean and the fixes are applied, one commit per batch; nothing is deployed until Jules says. The full-site review at the end doubles as the sanity check of the day's commits.
+1. **Deep research on the meta subjects** (section 8), first (Jules, 2026-12-22): its improvement plans complete the new-persons list before the person pages are built. Read-only, so it runs beside step 2 from the start, one subject at a time.
+2. **References sweep** (section 2), from the start, beside step 1.
+3. **New person pages** (section 7): the full list, including the deep research's candidates, with their ripple after the References batches.
+4. **Link check** (section 4), after the References and person batches, so it covers their links.
+5. **Full-site cold review** (section 5), last, on the new state.
 
-1. **Subjects:** restructure and References together, one batch at a time (each batch a disjoint set of subject pages).
-2. **Persons: References.**
-3. **Persons: housekeeping.**
-4. **Link check** and 5. **full-site cold review**: Thursday night, in the cloud (Jules, 2026-12-21), after the day's batches are committed and pushed, so both see the new state. Both are read-only and each writes one report file; their fixes are applied locally afterwards.
-6. **New person pages:** the strong candidates (section 7), new files, so they can run beside the persons batches; the ripple (linking them from the pages that name them) after the subjects and References batches, so it doesn't collide.
-7. **Deep research on the meta subjects** (section 8): one run at a time, beside the sweeps (read-only, writes captures to `submissions/`).
-8. **Optional:** the AI research rounds, if quota remains.
+**Collaborative** (with Jules):
+6. **Subjects restructure** (section 1).
+7. **AI research and subject build** (the next step of *Why a cathedral*; `plan/ai/ai-meta-subject.md`).
+8. **Remaining housekeeping** (section 3), optional.
 
-The language subsections (philosophy of language, formal languages and computing, mathematics) run beside these if not finished before; they touch other files.
+Local: everything runs in this session with background agents; rendering checked on the local server. Batches that touch the same files run one after the other, never side by side.
 
 ## Models per task (Jules, 2026-12-21: more Fable, Opus as the fallback)
 
@@ -42,7 +46,18 @@ Task-list entry *Subjects page: meta subjects first, the A–Z folded*: meta sub
 
 ## 2. References sweep
 
-Task-list entry *References sweep*; the rule in `process/page-structure.md` (References at the bottom of the page; References replace Key works as pages are touched). Size: 325 person pages, about 270 subject pages; 330 carry Key works, 11 have References. Pilot: three person pages and one subject page. Brief and batches (about 12–15): to write after the pilot.
+Brief (pilots done 2026-12-22, Jules: "the two pages look good, go with your rule calls"):
+- **Rule:** `process/page-structure.md`, *References at the bottom of the page*, including its *Detailed rules*. Positioning only.
+- **Worked examples:** subject pages — the language meta subject (`docs/positioning/subjects/l/language/`, e.g. `language-and-thought.md`, `what-makes-a-language.md`); person pages — `docs/positioning/persons/s/saussure.md` (a modern author with translations) and `docs/positioning/persons/d/democritus.md` (an ancient author: collection, translation, testimonies).
+- **Per page:** every name tied to a work goes through its entry; Key works dissolved into the body (persons); entries checked (Crossref for DOIs, open copies matching the edition, Wikipedia links to the right person); no new claims beyond what the page says, except a sentence placing a former key work; voice kept; lastmod updated; anchors match; page returns 200.
+- **Model:** Opus 5.5 for the batches (the Democritus pilot on Opus was as good as the Saussure pilot on Fable); Fable for each batch's cold review.
+- **Per batch:** one agent converts; one cold review (reviewer) checks a sample of every page and all anchors; fixes applied; one commit per batch (authorised for Thursday). Findings outside the brief go to `plan/person-housekeeping/queue.md`.
+- **Lawful copies only** (`process/working-rules.md`): never shadow-library copies or user uploads of copyrighted works; where the original is not lawfully open, check against the quoting source and mark it.
+- **Entry consistency across batches:** before writing an entry, grep `docs/positioning` for the anchor or title; reuse the existing entry text.
+
+Batches (files disjoint; persons first, then subjects; Saussure and Democritus done):
+- Persons: P1 a, c · P2 b · P3 d, e · P4 f, g · P5 h · P6 i, j, k, n, o, q · P7 l · P8 m · P9 p, r · P10 s · P11 t, v · P12 w, z (318 pages with Key works).
+- Subjects (pages without References; the language meta subject is done): S1 a, b · S2 c · S3 d, g · S4 e · S5 h, k, l, n, r, s, u, x, y · S6–S8 m (98 pages; split by subfolder, metaphilosophy apart) · S9 p · S10 t · S11 the other positioning pages (close affinity, seed ring and others: 33).
 
 ## 3. Housekeeping
 
@@ -62,13 +77,14 @@ The next step of *Why a cathedral* (`plan/why-a-cathedral/plan.md`, `plan/ai/ai-
 
 ## 7. New person pages: the strong candidates
 
-From `plan/person-housekeeping/candidates.md`. Jules, 2026-12-22: the strong candidates go on Thursday's programme, both lists, the conditional ones included, as their subjects will be built. 44 pages:
+From `plan/person-housekeeping/candidates.md`. Jules, 2026-12-22: the strong candidates go on Thursday's programme, both lists, the conditional ones included, as their subjects will be built. 53 pages:
 
 - **Language, meaning and mathematics (13):** Davidson, Tarski, Kripke, Grice, Sapir, Whorf, Humboldt, Hockett, Brouwer, Wigner, Hilbert, Lambek, Harris.
 - **Standing of their own (7):** Gödel, Kolmogorov, Poincaré, Feynman, Augustine, Foucault, Neurath.
 - **Strands to be built (24):** Heaviside; Zurek, Zeh, David Wallace, Fuchs; McTaggart, Hutton, Huw Price; Parmenides; Haraway, Fleck, Longino; Schutz, Scheler; Vernadsky, Oparin, Robert Rosen; Andy Clark; Williamson; Tajfel, Bowlby, Benedict Anderson; McCarthy; Naur.
+- **Language improvement plan (9):** Hymes, Gumperz, Ong, McNeill, Kendon, Fitch, Fedorenko, Pāṇini, Bhartṛhari (Jules, 2026-12-22: the improvement plan is to be done).
 
-Slugs that clash with existing pages: David Wallace (`wallace` is A. R. Wallace), Andy Clark (`clark` is James Clark), Huw Price (`price` is George Price), Benedict Anderson (`anderson` is Philip Anderson); Robert Rosen (Nathan and Walter G. Rosen are named on the site). Each: a research note (`submissions/`, one agent per person) with its cold check, the page in the person template (`process/page-structure.md`; born with References, not Key works), a cold review; then the ripple: the pages that name them link to the new page (reference entries swap the Wikipedia link for the person page). For the 24 whose subject is not built yet, the page stands on its own and the subject links to it when it is built. Names leave the candidates list as their pages are built. Order: the 13, then the 7, then the 24, so the language work's ripple lands first. Brief and batches: after the pilot on 2026-12-22.
+Slugs that clash with existing pages: David Wallace (`wallace` is A. R. Wallace), Andy Clark (`clark` is James Clark), Huw Price (`price` is George Price), Benedict Anderson (`anderson` is Philip Anderson); Robert Rosen (Nathan and Walter G. Rosen are named on the site). Each: a research note (`submissions/`, one agent per person) with its cold check, the page in the person template (`process/page-structure.md`; born with References, not Key works), a cold review; then the ripple: the pages that name them link to the new page (reference entries swap the Wikipedia link for the person page). For the 24 whose subject is not built yet, the page stands on its own and the subject links to it when it is built. Names leave the candidates list as their pages are built. Order: the 13, then the 9, then the 7, then the 24, so the language work's ripple lands first. Brief and batches: after the pilot on 2026-12-22.
 
 ## 8. Deep research on the meta subjects (Jules, 2026-12-22: an ideal Thursday activity)
 
@@ -77,5 +93,7 @@ The `/deep-research` skill (several research agents across many sources, one nar
 - **Coverage checks on the six built meta subjects:** Language first (best known, so the report's quality can be judged), then Cognition, Life, Evolution, Emergence, Metaphilosophy. Input: the hub and its pages (public on splectrum.world). Ask: map the field as its own surveys present it; what it covers that the meta subject does not; where the arrangement or weighting differs from the field's own; missing figures and debates; any lean in the selection.
 - **Scoping two planned meta subjects:** AI (next in *Why a cathedral*) and Time (Jules, 2026-12-22: Belonging and Vocabularies left out). Input: the plan file (`plan/ai/ai-meta-subject.md`, `plan/time/time-meta-subject.md`). Ask: map the territory, its fields and principal figures, to scope what to build.
 
-Eight runs: Language, Cognition, Life, Evolution, Emergence, Metaphilosophy, AI, Time. Token-heavy; Language first decides whether the rest are worth running.
+Eight runs: Language, Cognition, Life, Evolution, Emergence, Metaphilosophy, AI, Time. Token-heavy.
+
+**Pilot done (2026-12-22):** Language, report `submissions/language-coverage-deep-research.md` (notes in `submissions/deep-research/`): specific, sourced, worth running on the rest. Brief for the other seven, as in the Language run: the `/deep-research` skill (anthropic-skills:deep-research), working directory `submissions/deep-research/` (research_notes/<title>/, reports/), four researchers per subject split by angle so they don't overlap (for a built meta subject: its fields grouped into three or four clusters, each comparing the field's own surveys with the site pages, which they read from the repo source under `docs/`), one report writer; the report copied to `submissions/<subject>-coverage-deep-research.md` (scoping runs: `submissions/<subject>-scoping-deep-research.md`). Guidance (Jules, 2026-12-22, `tone-of-voice/positioning-section.md`): positioning maps where the thinking is, not the arguing; the use of the keyword gets the emphasis, the study side counts for its ideas, lightly. Asked in each: the field's own map; what it covers that the site doesn't; arrangement and weighting against the field's own; leans; ranked gaps; and an improvement plan (next steps, cheap moves first, use side before study side) written into the meta subject's plan file for discussion; and an initial list of strong person candidates for the steps of that plan (Jules, 2026-12-22), added to `plan/person-housekeeping/candidates.md` and to the new-persons list (the improvement plans are to be done; Jules, 2026-12-22), checked first against existing pages and the list; built in the same new-persons run (deep research runs first); for discussion, not page text. Unattended: run one subject at a time; no site edits.
 

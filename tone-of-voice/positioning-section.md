@@ -139,6 +139,8 @@ Two things distinguish a meta subject from an ordinary subject page:
 - **It is a pointer layer, never a primary source.** It says only what the person and subject pages below it explicitly back. New material flows down into those pages first (`process/backing-flows-down.md`), and the doorway is built last — after the backing exists, never as a promise of backing to come.
 - **Its scope definition is a collection boundary, not the site talking.** The definition at the top says what the page gathers. It may be strict without becoming a claim; a strict definition is still not the position speaking.
 
+**Where the thinking is, not the arguing** (Jules, 2026-12-22). Positioning maps where the thinking is: the ideas each field brings, not the arguments over them. A meta subject gives the use of its keyword the emphasis (for language: language as used, in society, writing, gesture, art and the rest) and draws on the study side for its ideas, lightly, without the detail of its proofs and disputes. Disputes are told where they carry an idea, with their sides named; they are not reconstructed for their own sake. This guides what a coverage check counts as a gap and how much room a field gets.
+
 Facet entries say what each facet *brings to the keyword*, not what the target page is about. The position's own reading of the keyword lives elsewhere — interpreted in the wider-landscape piece, theorised on the reality side — and links down into the doorway. **The doorway does not link up.**
 
 The strategy, the rules and the keyword inventory are in `process/keyword-doorways.md`.
