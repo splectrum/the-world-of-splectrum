@@ -1,15 +1,20 @@
 ---
 layout: default
-lastmod: 2026-06-24
+lastmod: 2026-12-22
 title: "Biosemiotics"
 description: "Biosemiotics, the study of sign processes in living systems, built on Peirce and Uexküll's Umwelt and organised by Sebeok and the Copenhagen–Tartu school."
+index_name: "Biosemiotics"
+field: "biology, semiotics"
+summary: "Biosemiotics is the study of sign processes in living systems, on the wager that semiosis and life are coextensive: to be alive is to interpret, from the signalling of cells to the perceptual worlds of animals. Built on Peirce's model of the sign and Uexküll's Umwelt, and organised by Thomas Sebeok and the Copenhagen–Tartu school of Jesper Hoffmeyer and Kalevi Kull, the field is divided by Marcello Barbieri's code biology."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Biosemiotics
 
 # Biosemiotics
 
-Biosemiotics is the study of sign processes in living systems — the claim that meaning-making, interpretation, and communication are not confined to human language but run through life as such, from the signalling of cells to the perceptual worlds of animals. Its founding wager is that *semiosis and life are coextensive*: to be alive is to interpret, to take something as a sign of something else. On this view biology is, at bottom, a science of meaning, and the line between the living and the merely physical is the line at which signs begin.
+{% include subject-summary.html %}
+
+Meaning-making, interpretation, and communication are on this view not confined to human language; to interpret is to take something as a sign of something else. So read, biology is, at bottom, a science of meaning, and the line between the living and the merely physical is the line at which signs begin.
 
 The field draws its two main resources from outside biology proper. From [Charles Peirce](/positioning/persons/p/peirce/) it takes a model of the sign — *triadic*, and needing no human in it — general enough to hold wherever one thing stands for another. From [Jakob von Uexküll](/positioning/persons/v/von-uexkull/) it takes the *Umwelt*, the species-specific world an organism builds from what carries meaning for it. [Thomas Sebeok](/positioning/persons/s/sebeok/) joined the two, reviving Uexküll and anchoring the field on Peirce rather than Saussure. The fuller account of the sign-theory it builds on is on the [semiotics](/positioning/subjects/s/semiotics/) subject.
 

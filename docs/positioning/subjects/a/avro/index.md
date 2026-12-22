@@ -1,15 +1,20 @@
 ---
 layout: default
-lastmod: 2026-05-29
+lastmod: 2026-12-22
 title: "Apache Avro"
 description: "Apache Avro, a data serialization system: schemas defined in JSON, compact binary encoding, and the schema carried with the data, with no generated code."
+index_name: "Avro"
+field: "data serialization, software engineering"
+summary: "Apache Avro is a data serialization system and remote-procedure-call framework, created by Doug Cutting for Hadoop and now most visibly used in the Kafka ecosystem. Its schemas are written in JSON and its data encoded in a compact binary form, with the schema carried alongside the data. A reader reconciles the schema the data was written with against the one it expects, so no generated code is needed."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Apache Avro
 
 # Apache Avro
 
-Apache Avro is a data serialization system and remote-procedure-call framework. Schemas are written in JSON; data is encoded in a compact, untagged binary form; and — this is the move that organises everything else — the schema is carried alongside the data rather than assumed by the code that reads it. A reader always has both the schema the data was written with and the schema it expects, and reconciles the two at read time. Because the schema is always present, no generated, compiled class is required to read or write a record. The current release is [1.12.1](https://avro.apache.org/blog/releases/) (October 2025); the canonical reference is the [Avro specification](https://avro.apache.org/docs/).
+{% include subject-summary.html %}
+
+Carrying the schema with the data, rather than leaving it assumed by the code that reads it, is the move that organises everything else. The current release is [1.12.1](https://avro.apache.org/blog/releases/) (October 2025); the canonical reference is the [Avro specification](https://avro.apache.org/docs/).
 
 This page gives the through-line; the sub-pages give the structured depth, each linking out to the [specification](https://avro.apache.org/docs/) for exhaustive detail rather than reproducing it.
 

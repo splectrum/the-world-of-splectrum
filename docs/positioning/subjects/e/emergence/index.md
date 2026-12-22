@@ -1,17 +1,21 @@
 ---
 layout: default
-lastmod: 2026-09-16
+lastmod: 2026-12-22
 title: "Emergence"
 description: "Emergence as a subject: what the definitions of emergence say, how they differ and where each is at home, built around a catalogue of its named types."
+index_name: "Emergence"
+field: "meta subject"
+meta_subject: true
+summary: "Emergence is a word used across physics, complexity science, biology, the social sciences, artificial intelligence and philosophy, with no shared definition: each discipline has its own working sense, and the word across disciplines is contested. This meta subject gathers the work that addresses emergence by name: its types and definitions, the paradigm cases, the sortings such as weak against strong, and the debate's principals, Broad, Kim, Bedau, Wilson and Chalmers."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Emergence
 
 # Emergence
 
-The emergence subject gathers the resources that address the emergence question *directly* — the word "emergence" where it is used by name. The word runs across physics, complexity science, biology, the social sciences, artificial intelligence, and philosophy, and the disciplines do not share a definition: each has a locally stable working sense, and the cross-discipline word is contested. The bundle's guiding questions are accordingly about the word itself: what the definitions say, how they differ, and where each is at home.
+{% include subject-summary.html %}
 
-The pages below take that situation from several sides: the catalogue of what the word has been made to mean, the cases each meaning was built on, what the definitions say about mechanism, the field's own instruments for sorting its notions, the overviews it has produced of itself, the same territory carried under other vocabularies, and the figures who carry the debate by name.
+The bundle's guiding questions are about the word itself: what the definitions say, how they differ, and where each is at home.
 
 ## The types
 

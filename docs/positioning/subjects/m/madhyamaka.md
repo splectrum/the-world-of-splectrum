@@ -1,15 +1,20 @@
 ---
 layout: default
-lastmod: 2026-08-20
+lastmod: 2026-12-22
 title: "Madhyamaka"
 description: "Madhyamaka, the Middle Way school of Buddhist philosophy: emptiness as dependent origination, the two truths, the dispute over method, its reception."
+index_name: "Madhyamaka"
+field: "Buddhist philosophy"
+summary: "Madhyamaka, the Middle Way school, is the Buddhist philosophical tradition founded on Nāgārjuna's Mūlamadhyamakakārikā. It holds that emptiness is dependent origination, together with the two truths, conventional and ultimate. Its formative dispute over method set Candrakīrti's Prāsaṅgika against the Svātantrika, Śaṅkara's charge of nihilism became its canonical outside objection, and it travelled to Tibet and East Asia."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Madhyamaka
 
 # Madhyamaka
 
-Madhyamaka — the "Middle Way" school — is the Buddhist philosophical tradition founded on [Nāgārjuna](/positioning/persons/n/nagarjuna/)'s *Mūlamadhyamakakārikā* (MMK, c. 2nd century CE), and one of the two great philosophical schools of Indian Mahāyāna, alongside [Yogācāra](/positioning/subjects/y/yogacara/). Its central claim is a single equation: emptiness *is* dependent origination. Everything is empty of inherent self-nature (*śūnyatā*) precisely because everything arises in dependence on conditions (*pratītyasamutpāda*) — emptiness is the absence of independent existence, not the absence of existence. The school holds the claim together with the two truths: conventional truth, the functional everyday descriptions by which the world is navigated, and ultimate truth, the emptiness of self-nature — two modes of understanding one dependently originated reality, not two realities. The founding analysis is [Nāgārjuna](/positioning/persons/n/nagarjuna/)'s and is treated on his page; this page carries the school that grew from it.
+{% include subject-summary.html %}
+
+[Nāgārjuna](/positioning/persons/n/nagarjuna/)'s *Mūlamadhyamakakārikā* (MMK) dates from c. 2nd century CE, and the school is one of the two great philosophical schools of Indian Mahāyāna, alongside [Yogācāra](/positioning/subjects/y/yogacara/). Its central claim is that emptiness *is* dependent origination. Everything is empty of inherent self-nature (*śūnyatā*) precisely because everything arises in dependence on conditions (*pratītyasamutpāda*) — emptiness is the absence of independent existence, not the absence of existence. Of the two truths, conventional truth is the functional everyday descriptions by which the world is navigated, and ultimate truth is the emptiness of self-nature — two modes of understanding one dependently originated reality, not two realities. The founding analysis is [Nāgārjuna](/positioning/persons/n/nagarjuna/)'s and is treated on his page; this page carries the school that grew from it.
 
 ---
 

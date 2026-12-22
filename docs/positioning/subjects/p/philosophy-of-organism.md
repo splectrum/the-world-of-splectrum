@@ -1,15 +1,20 @@
 ---
 layout: default
-lastmod: 2026-10-12
+lastmod: 2026-12-22
 title: "Philosophy of organism"
 description: "Whitehead's philosophy of organism, a speculative metaphysics of actual entities, prehension and creativity built to heal the bifurcation of nature."
+index_name: "Philosophy of organism"
+field: "philosophy"
+summary: "The philosophy of organism is Whitehead's speculative metaphysics, set out principally in Process and Reality (1929): a universe of interrelated organisms rather than inert material particles. Its units are actual entities, momentary events related by prehension, with creativity as the ultimate category and God as the ordering of possibility. It was built as the cure for what Whitehead called the bifurcation of nature, the split between the nature physics measures and the nature we experience."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Philosophy of organism
 
 # Philosophy of organism
 
-The philosophy of organism is [Whitehead](/positioning/persons/w/whitehead/)'s specific metaphysical system, articulated principally in *Process and Reality* (1929, from the Gifford Lectures of 1927–28). The name signals what the system is adequate to — a universe of organisms, alive and interrelated, not a universe of inert material particles. Before the system there is a diagnosis. *The Concept of Nature* (1920) names the bifurcation of nature — the split, inherited from [Galileo](/positioning/persons/g/galileo/) and [Descartes](/positioning/persons/d/descartes/), between the nature physics measures (extension, motion, mass) and the nature we experience (colour, sound, warmth). For modern thought the first is real; the second is derivative, "merely subjective." In *Science and the Modern World* (1925) he adds the fallacy of misplaced concreteness — taking abstractions for concrete realities, treating the simplified objects of theory as if they were the things themselves.
+{% include subject-summary.html %}
+
+[Whitehead](/positioning/persons/w/whitehead/) set the system out in *Process and Reality*, from his Gifford Lectures of 1927–28. Before the system there is a diagnosis. *The Concept of Nature* (1920) names the bifurcation of nature — the split, inherited from [Galileo](/positioning/persons/g/galileo/) and [Descartes](/positioning/persons/d/descartes/), between the nature physics measures (extension, motion, mass) and the nature we experience (colour, sound, warmth). For modern thought the first is real; the second is derivative, "merely subjective." In *Science and the Modern World* (1925) he adds the fallacy of misplaced concreteness — taking abstractions for concrete realities, treating the simplified objects of theory as if they were the things themselves.
 
 The philosophy of organism is the cure: a speculative metaphysics in which the split never opens. It is distinct from the broader [process philosophy](/positioning/subjects/p/process-philosophy/) tradition (which bundles [Hegel](/positioning/persons/h/hegel/), [Bergson](/positioning/persons/b/bergson/), and Whitehead at the level of process-as-primary-over-substance). The philosophy of organism is the Whiteheadian programme specifically — with its own categoreal apparatus, its own tradition, and its own contested reception.
 

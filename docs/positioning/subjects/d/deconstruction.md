@@ -1,15 +1,20 @@
 ---
 layout: default
-lastmod: 2026-07-03
+lastmod: 2026-12-22
 title: "Deconstruction"
 description: "Derrida's deconstruction: the critique of the metaphysics of presence, différance and the trace, the Searle and de Man disputes, the later ethical turn."
+index_name: "Deconstruction"
+field: "philosophy"
+summary: "Deconstruction is the manner of reading and thinking developed by Jacques Derrida from the mid-1960s, and the movement that grew from it across philosophy, literary theory, law, architecture and theology. At its core is a critique of the metaphysics of presence, the assumption that meaning, being and truth rest on something present to itself, worked through différance, the trace and the hierarchy of speech over writing. Its reception runs through the disputes with Searle and over de Man, and its later work turns to justice and hospitality."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Deconstruction
 
 # Deconstruction
 
-Deconstruction is the manner of reading and thinking developed by [Jacques Derrida](/positioning/persons/d/derrida/) from the mid-1960s, and the wide and contentious movement that grew from it across philosophy, literary theory, law, architecture, and theology. At its core is a critique of what Derrida called the *metaphysics of presence* — the assumption, which he traced through the whole history of Western thought, that meaning, being, and truth are ultimately a matter of something present to itself: a self-present consciousness, a fixed origin, a final ground. Deconstruction shows that such self-presence is never available pure; it is always already divided, deferred, and dependent on what it claims to exclude. The name adapts [Heidegger](/positioning/persons/h/heidegger/)'s *Destruktion* of the history of ontology, but Derrida insisted that deconstruction is not a method one applies, a critique one performs, or an operation a subject carries out on a text. It is closer to something that happens — that a text does to itself — which a reading can bring to light but does not impose.
+{% include subject-summary.html %}
+
+[Jacques Derrida](/positioning/persons/d/derrida/) traced the *metaphysics of presence* through the whole history of Western thought, in forms such as a self-present consciousness, a fixed origin, a final ground. Deconstruction shows that such self-presence is never available pure; it is always already divided, deferred, and dependent on what it claims to exclude. The name adapts [Heidegger](/positioning/persons/h/heidegger/)'s *Destruktion* of the history of ontology, but Derrida insisted that deconstruction is not a method one applies, a critique one performs, or an operation a subject carries out on a text. It is closer to something that happens — that a text does to itself — which a reading can bring to light but does not impose.
 
 Derrida made his decisive entry into the English-speaking world at a 1966 conference at Johns Hopkins with "Structure, Sign and Play in the Discourse of the Human Sciences," a paper that turned the tools of [structuralism](/positioning/subjects/s/structuralism/) against its dream of stable structure, and in 1967 published three books at once — *Of Grammatology*, *Writing and Difference*, and *Voice and Phenomenon* — that set out the programme. What followed was four decades of work and one of the most polarised receptions any philosopher has received: celebrated as the most important thought of its time and dismissed as charlatanism, often by people reading the same pages.
 

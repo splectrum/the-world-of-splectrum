@@ -1,15 +1,20 @@
 ---
 layout: default
-lastmod: 2026-05-29
+lastmod: 2026-12-22
 title: "Uniform Resource Identifier (URI)"
 description: "The Uniform Resource Identifier (URI): one syntax for identifying any resource, the addressing layer beneath the Web, with URLs and URNs as its two faces."
+index_name: "URI"
+field: "web architecture, software engineering"
+summary: "A Uniform Resource Identifier (URI) is a string that identifies a resource, whether a web page, a file, a book or a concept, in a single uniform syntax: the addressing layer of the Web. It is the umbrella over the URL, which identifies a resource by how to locate it, and the URN, which names it independently of location. Tim Berners-Lee introduced it with the Web, and its syntax is standardised in RFC 3986 by Berners-Lee, Roy Fielding and Larry Masinter."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Uniform Resource Identifier (URI)
 
 # Uniform Resource Identifier (URI)
 
-A Uniform Resource Identifier (URI) is a string that identifies a resource — a web page, a file, a mailbox, a book, a concept — in a single, uniform syntax. It is the addressing layer beneath the Web and much else: the agreement that lets anything be named and referred to the same way, whether or not it can be fetched.
+{% include subject-summary.html %}
+
+It serves much besides the Web: an agreement that lets anything be named and referred to the same way, whether or not it can be fetched.
 
 URI is an umbrella. A **URL** ([Uniform Resource Locator](https://en.wikipedia.org/wiki/URL)) identifies a resource by how to locate and access it (`https://example.org/page`); a **URN** ([Uniform Resource Name](https://en.wikipedia.org/wiki/Uniform_Resource_Name)) identifies a resource by a persistent name independent of location (`urn:isbn:9780131103627`). Both are URIs; the umbrella is the uniform syntax they share.
 

@@ -1,15 +1,20 @@
 ---
 layout: default
-lastmod: 2026-12-16
+lastmod: 2026-12-22
 title: "Philosophy of science"
 description: "What science is and how it works: logical empiricism, falsification, demarcation, paradigms, explanation, realism, and the part values play in science."
+index_name: "Philosophy of science"
+field: "philosophy"
+summary: "The philosophy of science asks what science is, how its claims are tested and supported, what its theories tell us about the world, and what part society and values play in it. Its main lines run from logical empiricism, or logical positivism (the Vienna Circle, Carnap, Hempel), through Popper's falsification and the demarcation of science, to the historical turn of Kuhn's paradigms, Lakatos and Feyerabend. Its standing topics include explanation and laws, models and experiment, scientific realism and its critics such as van Fraassen, and values in science."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Philosophy of science
 
 # Philosophy of science
 
-The philosophy of science asks what science is, how its claims are tested and supported, what its theories tell us about the world, and what part society and values play in it. The questions are old; the field with its own journals dates from the 1930s. It has a general part, about science as such, and a part for each of the sciences: physics, biology, the social sciences.
+{% include subject-summary.html %}
+
+The questions are old; the field with its own journals dates from the 1930s. It has a general part, about science as such, and a part for each of the sciences: physics, biology, the social sciences.
 
 ---
 

@@ -1,15 +1,18 @@
 ---
 layout: default
-lastmod: 2026-09-14
+lastmod: 2026-12-22
 title: "Entropy"
 description: "Entropy as one word across thermodynamics, information theory, dynamical systems, ecology and economics: a family by shared mathematics, and its outsiders."
+index_name: "Entropy"
+field: "physics, information theory, mathematics"
+summary: "Entropy is a technical quantity in at least a dozen fields, among them thermodynamics, information theory, dynamical systems, ecology and economics, coined by Rudolf Clausius in 1865 and adopted by Claude Shannon in 1948. Its uses form a family related by shared mathematics, with the thermodynamic and topological entropies as the outsiders in Frigg and Werndl's survey, and whether the recurrence amounts to unity or coincidence is a live argument."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Entropy
 
 # Entropy
 
-Entropy is a technical quantity in at least a dozen fields, and the question of whether they are all measuring the same thing has an answer more interesting than either yes or no.
+{% include subject-summary.html %}
 
 This page gathers the homes of the word. The thermodynamic side — where it began, and where its interpretation is most contested — is treated at length in the [thermodynamics bundle](/positioning/subjects/t/thermodynamics/what-entropy-is/) and is not restated here.
 

@@ -1,15 +1,20 @@
 ---
 layout: default
-lastmod: 2026-08-24
+lastmod: 2026-12-22
 title: "Ecological Psychology"
 description: "Ecological psychology, the Gibsons' tradition: direct perception, ecological optics, affordances, its schools and its dispute with computationalism."
+index_name: "Ecological psychology"
+field: "perceptual psychology"
+summary: "Ecological psychology is the tradition in perceptual psychology that takes the animal–environment relation, not the individual mind, as its unit of analysis. Built by James J. Gibson, with Eleanor J. Gibson's account of learning as differentiation, it holds that perception is the direct pickup of information and that what is perceived first are affordances, fixed jointly by environment and animal. It stands in dispute with the computational mainstream."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Ecological psychology
 
 # Ecological Psychology
 
-Ecological psychology is the tradition in perceptual psychology that takes the animal–environment relation, not the individual mind, as its unit of analysis. Its home question is what perception is: not the construction of an inner picture from impoverished sensory input, but the direct pickup of information that is already structured — the ambient array reaching an active animal specifies the layout of its environment and the animal's own movement through it, and perceiving is detecting that specification. The position was built by [James J. Gibson](/positioning/persons/g/gibson-j/) across three books culminating in *The Ecological Approach to Visual Perception* (1979), with the tradition's account of learning supplied by [Eleanor J. Gibson](/positioning/persons/g/gibson-e/); both principals are treated in full on their own pages.
+{% include subject-summary.html %}
+
+Its home question is what perception is: not the construction of an inner picture from impoverished sensory input, but the detection of information that is already structured — the ambient array reaching an active animal specifies the layout of its environment and the animal's own movement through it. The position was built by [James J. Gibson](/positioning/persons/g/gibson-j/) across three books culminating in *The Ecological Approach to Visual Perception* (1979), with the tradition's account of learning supplied by [Eleanor J. Gibson](/positioning/persons/g/gibson-e/); both principals are treated in full on their own pages.
 
 ---
 

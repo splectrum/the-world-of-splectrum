@@ -6,7 +6,7 @@ Jules, 2026-12-21: extra usage until the free reset on Friday morning, so Thursd
 Pilots needed for the unattended run: References and one new person page end to end; the Subjects pilot belongs with the collaborative part.
 
 1. **References pilot (done 2026-12-22):** three person pages and one subject page converted to the References rule (`process/page-structure.md`; Key works dissolved into References, names tied to works routed through entries). One page run on Fable 5.2 and one on Opus 5.5, to settle the model for the sweep. Jules checks the result; then the brief and the batch list (about 12–15 batches, disjoint files) are written into section 2.
-2. **Subjects pilot:** the index design (how `/positioning/subjects/` reads a summary from each subject's front matter; meta subjects first; the A–Z folded like the persons index) and three or four subjects with their summary in front matter, used as index entry and page opening. Jules checks; then brief and batches into section 1.
+2. **Subjects pilot (done 2026-12-22; restructure done):** the index design (how `/positioning/subjects/` reads a summary from each subject's front matter; meta subjects first; the A–Z folded like the persons index) and three or four subjects with their summary in front matter, used as index entry and page opening. Jules checks; then brief and batches into section 1.
 3. Then the briefs for housekeeping (section 3) and the person pages (section 7: research note per person, cold check, page, review, ripple) and the cloud briefs (sections 4 and 5).
 
 ## Order on the day (Jules, 2026-12-22)
@@ -18,7 +18,7 @@ Pilots needed for the unattended run: References and one new person page end to 
 4. **Full-site cold review** (section 5), last, on the new state.
 
 **Collaborative** (with Jules):
-6. **Subjects restructure** (section 1).
+6. **Subjects restructure** (section 1): done 2026-12-22.
 7. **AI research and subject build** (the next step of *Why a cathedral*; `plan/ai/ai-meta-subject.md`).
 8. **Remaining housekeeping** (section 3), optional.
 
@@ -39,9 +39,9 @@ Fable 5.2 for the judgement-heavy work, falling back to Opus 5.5 if Fable is una
 | New person pages (strong candidates) | Fable 5.2 (fallback Opus) | a reading of a whole person in the site's person template; research note first, cold check, cold review |
 | AI research rounds (optional) | Fable 5.2 (fallback Opus) | sources, exact quotation, the map of a new field |
 
-## 1. Subjects page restructure
+## 1. Subjects page restructure: done 2026-12-22
 
-Task-list entry *Subjects page: meta subjects first, the A–Z folded*: meta subjects at the top of `/positioning/subjects/`; the A–Z folded like the persons index, meta subjects kept in it too; each subject gets a summary stored once in front matter, used as the index entry and as the page's opening. Pilot: three or four subjects and the index design (how the index reads the front matter). Brief and batches: to write after the pilot.
+Run ahead of Thursday (Jules, 2026-12-22): all 58 subjects carry `index_name`, `field`, `summary` (meta subjects `meta_subject: true`); the summary shows under each H1 (`{% include subject-summary.html %}`), openings trimmed; `docs/positioning/subjects/index.md` is generated (meta subjects as one labelled line of links with one sentence below, then the A–Z folded by letter). Rules in `process/page-structure.md`. Cold-reviewed, fixes applied.
 
 ## 2. References sweep
 

@@ -1,15 +1,20 @@
 ---
 layout: default
-lastmod: 2026-10-12
+lastmod: 2026-12-22
 title: "Nativism"
 description: "Nativism, the view that the mind brings more than experience gives: the rationalist lineage, poverty of the stimulus, universal grammar and its critics."
+index_name: "Nativism"
+field: "linguistics, cognitive science, philosophy of mind"
+summary: "Nativism is the position that significant structure of the mind is present in advance of experience rather than drawn from it. Its sharpest form is Noam Chomsky's linguistic programme: the poverty of the stimulus, universal grammar and its reduction to Merge, with creoles and Nicaraguan Sign Language as its cases. It is disputed over concepts (Fodor, Spelke) and over how the endowment evolved, and challenged by usage-based and empiricist accounts."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Nativism
 
 # Nativism
 
-Nativism is the position that significant structure of the mind is present in advance of experience rather than drawn from it — that a learner brings to the world more than the world could have given it. As a doctrine about knowledge it is ancient; as a research programme it is modern, and its centre of gravity is language, where the claim takes its sharpest and most defended form: that a child could not acquire a language from experience alone, and that acquisition therefore rests on an innate endowment specific to language. Founded in that form by Noam [Chomsky](/positioning/persons/c/chomsky/) in the late 1950s and dominant in theoretical linguistics for decades, it turned the study of language toward the mind and made the child's achievement — a complex grammar, acquired fast, from fragmentary evidence, without instruction — the central explanandum of the field. It remains live, defended, and contested, and its internal disagreements are as sharp as those between it and its critics. This page is chiefly about the linguistic programme; it marks the older lineage and the cognitive variants where they touch it.
+{% include subject-summary.html %}
+
+As a doctrine about knowledge it is ancient; as a research programme it is modern, and its centre of gravity is language, where the claim takes its sharpest and most defended form: that a child could not acquire a language from experience alone, and that acquisition therefore rests on an innate endowment specific to language. Founded in that form by Noam [Chomsky](/positioning/persons/c/chomsky/) in the late 1950s and dominant in theoretical linguistics for decades, it turned the study of language toward the mind and made the child's achievement — a complex grammar, acquired fast, from fragmentary evidence, without instruction — the central explanandum of the field. It remains live, defended, and contested, and its internal disagreements are as sharp as those between it and its critics. This page is chiefly about the linguistic programme; it marks the older lineage and the cognitive variants where they touch it.
 
 The modern programme inherits an argument older than psychology — [Plato](/positioning/persons/p/plato/)'s slave boy in the *Meno*, [Descartes](/positioning/persons/d/descartes/)'s innate ideas, [Leibniz](/positioning/persons/l/leibniz/)'s reply to [Locke](/positioning/persons/l/locke/), [Kant](/positioning/persons/k/kant/)'s categories (though he denied that they are innate) — the recurring shape being that experience underdetermines what the mind ends up with, so the mind must bring the difference. Chomsky claimed that rationalist lineage explicitly in *Cartesian Linguistics* (1966), a claim historians of the period have disputed as read back into its sources.
 

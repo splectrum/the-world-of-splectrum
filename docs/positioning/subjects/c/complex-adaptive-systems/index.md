@@ -1,17 +1,22 @@
 ---
 layout: default
-lastmod: 2026-05-28
+lastmod: 2026-12-22
 title: "Complex Adaptive Systems"
 description: "Complex adaptive systems as a research tradition: formation at the Santa Fe Institute, core concepts, key persons, applications, and contested receptions."
+index_name: "Complex adaptive systems"
+field: "cross-disciplinary"
+summary: "Complex adaptive systems research studies how locally interacting, heterogeneous adaptive agents produce global order without central control, in emergent patterns not reducible to the behaviour of any single agent. The tradition crystallised at the Santa Fe Institute around John Holland, Stuart Kauffman and Murray Gell-Mann, with agent-based modelling as its signature method."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Complex Adaptive Systems
 
 # Complex Adaptive Systems
 
-Complex adaptive systems (CAS) research studies how locally interacting agents produce global order without central control. The tradition crystallised at the [Santa Fe Institute](https://www.santafe.edu) (SFI), founded in 1984, where physicists, biologists, economists, and computer scientists converged on a shared recognition: that adaptive behaviour in populations of heterogeneous agents generates patterns not reducible to the behaviour of any individual agent.
+{% include subject-summary.html %}
 
-What makes CAS distinctive is a combination of commitments. The agent is the primitive — not a particle, not a variable in a differential equation, but an adaptive unit with internal structure that changes through interaction. Agents are heterogeneous: they differ, and the differences are load-bearing. They interact locally, without central coordination, and the global patterns that arise from those interactions are emergent — not designed, not reducible, not predictable from any single agent's rules. The tradition's signature method, agent-based modeling, follows from these commitments: specify the agents and their local interactions, then observe what the population produces.
+The tradition's home is the [Santa Fe Institute](https://www.santafe.edu) (SFI), founded in 1984, where physicists, biologists, economists, and computer scientists converged on a shared recognition: that adaptive behaviour in populations of heterogeneous agents generates global patterns of its own.
+
+What makes CAS distinctive is a combination of commitments. The agent is the primitive — not a particle, not a variable in a differential equation, but an adaptive unit with internal structure that changes through interaction. Agents are heterogeneous: they differ, and the differences are load-bearing. They interact locally, without central coordination, and the global patterns that arise from those interactions are emergent — not designed, not reducible, not predictable from any single agent's rules. Agent-based modeling follows from these commitments: specify the agents and their local interactions, then observe what the population produces.
 
 The intellectual roots run through cybernetics, general systems theory, chaos and nonlinear dynamics, and evolutionary biology. What CAS added was the adaptive agent as a first-class citizen in the modeling. Cybernetics had feedback; systems theory had universality; chaos had sensitivity to initial conditions. CAS brought the agent that learns, adjusts, and reshapes the landscape it moves through.
 

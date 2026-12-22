@@ -1,15 +1,20 @@
 ---
 layout: default
-lastmod: 2026-09-26
+lastmod: 2026-12-22
 title: "Philosophy of History"
 description: "Philosophy of history: whether history has a shape and how it can be known, across the speculative and critical traditions and the critiques of progress."
+index_name: "Philosophy of history"
+field: "philosophy, historiography"
+summary: "Philosophy of history asks two questions that are often run together: whether the course of human events has a shape, a direction or a meaning, and what kind of knowledge history is. Its standing figures include Hegel, Marx, Dilthey, Collingwood, Benjamin, Popper and Ricoeur, and its debates run from the covering-law dispute of Hempel and Dray to narrativism and the critiques of progress. Beside it stand the historians' own traditions: the Annales school, Koselleck's conceptual history, postcolonial history, and big and deep history."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Philosophy of history
 
 # Philosophy of History
 
-Philosophy of history asks two questions that are often run together. The first is about history itself: whether the course of human events has a shape, a direction or a meaning, and if so what kind. The second is about historical knowledge: what historians do when they explain, whether their explanations are of the same kind as a physicist's, and what a narrative adds to or takes from the record. W. H. Walsh's mid-century labels, *speculative* for the first and *critical* for the second, still organise the [Stanford Encyclopedia entry](https://plato.stanford.edu/entries/history/) and most textbooks. Around them lie the working traditions of historians themselves, which have posed the same questions in their own vocabulary: the Annales school's scales of time, conceptual history's semantics of experience and expectation, and the recent programmes that push history's starting line back to the origin of the species or of the universe. The subject's standing figures include [Hegel](/positioning/persons/h/hegel/), [Marx](/positioning/persons/m/marx/), [Dilthey](/positioning/persons/d/dilthey/), [Collingwood](/positioning/persons/c/collingwood/), [Benjamin](/positioning/persons/b/benjamin/), [Popper](/positioning/persons/p/popper/) and [Ricoeur](/positioning/persons/r/ricoeur/).
+{% include subject-summary.html %}
+
+The question about historical knowledge asks what historians do when they explain, whether their explanations are of the same kind as a physicist's, and what a narrative adds to or takes from the record. W. H. Walsh's mid-century labels, *speculative* for the first and *critical* for the second, still organise the [Stanford Encyclopedia entry](https://plato.stanford.edu/entries/history/) and most textbooks. Around them lie the working traditions of historians themselves, which have posed the same questions in their own vocabulary: the Annales school's scales of time, conceptual history's semantics of experience and expectation, and the recent programmes that push history's starting line back to the origin of the species or of the universe.
 
 The word *Historismus* was coined around 1800, and its later sense, associated with Ranke and Droysen and named in Friedrich Meinecke's *Die Entstehung des Historismus* (1936), is the doctrine that every age is to be understood in its own terms, as an individuality in development, rather than judged by a standard outside it. That sense of *historicism* is a hermeneutic caution, distinct from the target of the same word's most famous attack, Popper's (see [Critiques of progress](/positioning/subjects/p/philosophy-of-history/critiques-of-progress/)).
 

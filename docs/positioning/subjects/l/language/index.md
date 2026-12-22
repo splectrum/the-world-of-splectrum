@@ -3,13 +3,17 @@ layout: default
 lastmod: 2026-12-22
 title: "Language"
 description: "The word language across its fields: linguistics, philosophy of language, semiotics, formal languages, biology, information theory and music."
+index_name: "Language"
+field: "meta subject"
+meta_subject: true
+summary: "The word 'language' is used of human languages, of the formal languages of logic and computing, of mathematics, of animal communication, of the genetic code and of music. This meta subject gathers what each field means by it: linguistics, philosophy of language, semiotics, formal languages and computing, biology, information theory, and music and meaning. It also holds what makes a language, and the relation of language and thought."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Language
 
 # Language
 
-The word "language" is used of human languages, spoken, written and signed; of the formal languages of logic and the programming languages of computers; of mathematics; of the communication of animals; of the genetic code; and of music. Each field that uses the word means something by it. This page gathers the fields and points to the subjects and persons that hold them.
+{% include subject-summary.html %}
 
 **[What makes a language](/positioning/subjects/l/language/what-makes-a-language/)** sets out the features proposed as defining language, from Hockett's design features to one or two features taken as decisive; the line, and sign languages as the test case; each feature against the cases that bend it.
 

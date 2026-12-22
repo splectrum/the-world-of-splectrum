@@ -1,15 +1,20 @@
 ---
 layout: default
-lastmod: 2026-10-12
+lastmod: 2026-12-22
 title: "Behaviourism"
 description: "Behaviourism, psychology as the objective science of observable behaviour: Watson's founding, Skinner's radical behaviourism, and the cognitive revolution."
+index_name: "Behaviourism"
+field: "psychology"
+summary: "Behaviourism is the movement that redefined psychology as the objective study of observable behaviour, with conditioning as the central process of learning. Building on Pavlov, it was founded as a programme by John Watson in 1913 and brought to its mature form in B.F. Skinner's operant conditioning and radical behaviourism. It dominated American psychology for roughly half a century until the cognitive revolution displaced it, and its applied analysis of behaviour lives on."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Behaviourism
 
 # Behaviourism
 
-Behaviourism is the movement that redefined psychology as the objective study of observable behaviour, setting aside consciousness and introspection in favour of publicly measurable data, with conditioning as the central process of learning. Founded as a programme by John [Watson](/positioning/persons/w/watson/) in 1913 and brought to its mature form by B.F. [Skinner](/positioning/persons/s/skinner/), it became the dominant school of American psychology for roughly half a century before the cognitive revolution displaced it. Its learning principles, its methods, and its applied techniques outlived its claim to be a complete account of the mind.
+{% include subject-summary.html %}
+
+The programme was John [Watson](/positioning/persons/w/watson/)'s and its mature form B.F. [Skinner](/positioning/persons/s/skinner/)'s. Its learning principles, its methods, and its applied techniques outlived its claim to be a complete account of the mind.
 
 The word covers three distinct things that are easily run together. **Psychological behaviourism** is the science and method — the research programme founded by Watson and developed by Skinner. **Analytical (or logical) behaviourism** is a separate thesis in the philosophy of mind, about the *meaning* of mental language rather than how to do psychology; it is treated below as a distinct sense, not the movement's philosophical wing. And the **Vienna Circle's** reductive logical behaviourism is a third strain again. This page is chiefly about the first; it marks the others where they touch it.
 

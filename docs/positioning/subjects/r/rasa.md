@@ -1,15 +1,20 @@
 ---
 layout: default
-lastmod: 2026-06-22
+lastmod: 2026-12-22
 title: "Rasa"
 description: "Rasa, the Indian theory of aesthetic experience: Bharata's Natya Shastra, the debate over how rasa arises, and Abhinavagupta's account of aesthetic relish."
+index_name: "Rasa"
+field: "philosophy, aesthetics"
+summary: "Rasa is the central concept of classical Indian aesthetics, a theory of what aesthetic experience is and how art produces it: the savour an audience tastes in a drama or a poem. It begins in Bharata's Natya Shastra and its rasa-sutra, runs through the commentators' debate over how rasa arises and Anandavardhana's theory of suggestion (dhvani), and reaches Abhinavagupta's account of aesthetic relish, which gave Bharata's eight rasas a philosophical ninth, the peaceful."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Rasa
 
 # Rasa
 
-Rasa is the central concept of classical Indian aesthetics — a theory of what aesthetic experience *is* and how art produces it. The word means juice, sap, taste, flavour: the relish of a thing on the tongue. Carried into the theory of art, it names the savour an audience tastes in a drama or a poem — not the ordinary emotion the work depicts, but that emotion transmuted into something relishable, an aesthetic flavour the cultivated spectator dwells in for its own sake. A tradition of more than two millennia turns on this single image of tasting: art gives its emotion to be savoured as a connoisseur savours a dish, and the theory's work is to explain how the raw material of feeling — grief, fear, desire, anger — becomes, in art, an object of delight rather than of suffering.
+{% include subject-summary.html %}
+
+The word means juice, sap, taste, flavour: the relish of a thing on the tongue. Carried into the theory of art, it names not the ordinary emotion the work depicts, but that emotion transmuted into something relishable, an aesthetic flavour the cultivated spectator dwells in for its own sake. A tradition of more than two millennia turns on this single image of tasting: art gives its emotion to be savoured as a connoisseur savours a dish, and the theory's work is to explain how the raw material of feeling — grief, fear, desire, anger — becomes, in art, an object of delight rather than of suffering.
 
 The tradition moved across three registers without abandoning any. It began as a practical poetics of the theatre, set out in Bharata's *Natya Shastra*; it became, through the theory of poetic suggestion, the governing principle of all literature; and in the hands of the Kashmiri philosophers it became an account of a generalised, depersonalised state of consciousness, aesthetic relish held to be the near kin of the bliss of spiritual liberation. Its enduring debates — above all the question of *where* and *how* rasa comes to be — are not settled doctrine but a long argument the tradition conducted with itself.
 

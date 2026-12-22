@@ -1,15 +1,20 @@
 ---
 layout: default
-lastmod: 2026-12-16
+lastmod: 2026-12-22
 title: "Cosmopolitics"
 description: "Isabelle Stengers' cosmopolitics, the practice of holding multiple worlds together without a meta-frame to rank them, its Whitehead axis and its afterlife."
+index_name: "Cosmopolitics"
+field: "philosophy of science, political ecology"
+summary: "Cosmopolitics is Isabelle Stengers' concept of how divergent practices and worlds can coexist without a meta-frame that ranks them: the cosmos is not given in advance but is what cosmopolitical practice makes room for. Drawn from her reading of Whitehead, its apparatus includes the ecology of practices, reciprocal capture, the idiot and a critique of tolerance."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Cosmopolitics
 
 # Cosmopolitics
 
-Cosmopolitics is [Isabelle Stengers](/positioning/persons/s/stengers/)' concept, and the distinction from cosmopolitanism is sharp. *Cosmos* names the unknown constituted by multiple divergent worlds, not the unified citizen-world of Kantian cosmopolitanism. *Politics* names the question of how practices can coexist without being subordinated to a meta-frame that ranks them. Stengers explicitly disclaims any connection to [Kant](/positioning/persons/k/kant/) — the cosmos is not given in advance; it is what cosmopolitical practice makes room for.
+{% include subject-summary.html %}
+
+The concept is [Isabelle Stengers](/positioning/persons/s/stengers/)', and the distinction from cosmopolitanism is sharp. *Cosmos* names the unknown constituted by multiple divergent worlds, not the unified citizen-world of Kantian cosmopolitanism; *politics* names the question of their coexistence. Stengers explicitly disclaims any connection to [Kant](/positioning/persons/k/kant/).
 
 The body of work: *Cosmopolitiques* in seven volumes (La Découverte, 1996–97), consolidated as two volumes in 2003 and translated as [*Cosmopolitics I*](https://www.upress.umn.edu/9780816656875/cosmopolitics-i/) (Minnesota, 2010) and [*Cosmopolitics II*](https://www.upress.umn.edu/9780816656899/cosmopolitics-ii/) (Minnesota, 2011). The trajectory matters: volumes 1–3 work through the science wars and classical physics, 4–5 through quantum mechanics and time (the Prigogine inheritance), 6 through biology and emergence, 7 (*Pour en finir avec la tolérance*) lands the political payoff. ["The Cosmopolitical Proposal"](https://www.upress.umn.edu/9780262033589/making-things-public/) (2005, in Latour & Weibel eds., *Making Things Public*) is the most distilled statement and the most-cited entry point.
 

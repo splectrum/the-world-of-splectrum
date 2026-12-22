@@ -2,14 +2,19 @@
 layout: default
 title: "Mineral evolution"
 description: "Mineral evolution — the framework proposing Earth's mineral diversity emerges from a coupled physical, chemical, and biological history through deep time."
-lastmod: 2026-05-28
+lastmod: 2026-12-22
+index_name: "Mineral evolution"
+field: "geology, astrobiology"
+summary: "Mineral evolution is a framework for understanding the development of Earth's mineral diversity through deep time, proposed by Robert Hazen and collaborators in 2008. Its thesis is that the roughly six thousand mineral species recognised on Earth are the outcome of a coupled physical, chemical and biological history, staged in ten phases, in which mineralogy and the biosphere co-evolve."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Mineral evolution
 
 # Mineral evolution
 
-Mineral evolution is a framework for understanding the development of Earth's mineral diversity through deep time, proposed by [Robert Hazen](/positioning/persons/h/hazen/) and collaborators in a 2008 paper in *American Mineralogist*. The thesis is that the roughly six thousand mineral species recognised on Earth are not a static inventory but the outcome of a coupled physical, chemical, and biological history. Mineralogy, on this view, is partly a historical science.
+{% include subject-summary.html %}
+
+The framework was set out by [Robert Hazen](/positioning/persons/h/hazen/) and collaborators in a 2008 paper in *American Mineralogist*. On this view Earth's mineral species are not a static inventory, and mineralogy is partly a historical science.
 
 ## The ten-stage framework
 

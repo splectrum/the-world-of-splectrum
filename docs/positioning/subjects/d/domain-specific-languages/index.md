@@ -1,15 +1,20 @@
 ---
 layout: default
-lastmod: 2026-05-28
+lastmod: 2026-12-22
 title: "Domain-Specific Languages (DSL)"
 description: "What a domain-specific language (DSL) is: a language built for one problem area rather than general use, such as SQL for databases or CSS for page layout."
+index_name: "Domain-specific languages (DSL)"
+field: "software engineering, notation"
+summary: "A domain-specific language (DSL) is a language designed for one problem area rather than for general-purpose use, gaining expressiveness within its domain by restricting its scope: SQL for databases, CSS for layout, regular expressions for patterns. The pattern reaches beyond software, to musical notation and chemical nomenclature."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Domain-Specific Languages (DSL)
 
 # Domain-Specific Languages (DSL)
 
-A domain-specific language (DSL) is a language designed for a particular problem area rather than for general-purpose use. Where a general-purpose language like Python or Java can address a wide range of computational tasks, a DSL restricts its scope to a specific domain and gains expressiveness within that domain in return. SQL handles relational databases. CSS governs visual layout. Regular expressions match patterns. Each has its own grammar, its own operators, and its own way of saying what matters within the domain it serves.
+{% include subject-summary.html %}
+
+Where a general-purpose language like Python or Java can address a wide range of computational tasks, a DSL trades breadth for depth. Each DSL has its own grammar, its own operators, and its own way of saying what matters within the domain it serves.
 
 ## Topics
 

@@ -1,0 +1,4 @@
+{%- comment -%}
+The subject's summary, stored once in its front matter (`summary:`), shown as the page's opening paragraph and pulled into the generated Subjects index (process/page-structure.md). Put {% raw %}{% include subject-summary.html %}{% endraw %} right under the page's H1.
+{%- endcomment -%}
+{{ page.summary | markdownify }}

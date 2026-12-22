@@ -2,14 +2,19 @@
 layout: default
 title: "Political philosophy"
 description: "Political philosophy mapped: authority, justice, liberty and the collective, the traditions that answer these questions, and the field's standing disputes."
-lastmod: 2026-06-27
+lastmod: 2026-12-22
+index_name: "Political philosophy"
+field: "philosophy"
+summary: "Political philosophy is the inquiry into how people ought to live together: the authority that binds them, the justice that distributes among them, the liberty left to each, and how the one and the many are reconciled. Its traditions, from the social contract and liberalism to republicanism, communitarianism, Marxism, anarchism and feminism, are rival answers to the same questions. The field lives in its standing disputes: liberal against communitarian, Rawls against Nozick on justice, the legitimacy question, and Berlin's value pluralism."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Political philosophy
 
 # Political philosophy
 
-Political philosophy is the inquiry into how people ought to live together — into the authority that binds them, the justice that distributes among them, the liberty left to each, and the arrangements under which difference is held without tearing the whole apart. It is normative where political science is descriptive: not how power is actually held and exercised, but what would make its holding *rightful*, and what those subject to it may justly demand.
+{% include subject-summary.html %}
+
+It is normative where political science is descriptive: not how power is actually held and exercised, but what would make its holding *rightful*, and what those subject to it may justly demand.
 
 The field divides less by school than by **question**. The same handful of questions — what makes authority legitimate, what justice requires, what freedom is, how the one and the many are reconciled — recur across every period, and the traditions are rival answers to them rather than sealed territories. A liberal, a republican, an anarchist and a feminist are not working on separate subjects; they are disagreeing about the same questions, and the disagreements are the field's real structure. This bundle is cut mostly that way: the landing names the questions, the traditions, and the standing disputes; three of the [branch pages](#the-branches) take clusters of question and conflict in turn — authority and justice, liberty and the self, the one and the many. The fourth gathers the radical traditions instead, by their shared suspicion that those questions, taken at face value, look past where power really sits — a cut by stance rather than by question. The field could as well be laid out tradition by tradition.
 

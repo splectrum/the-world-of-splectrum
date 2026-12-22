@@ -1,15 +1,20 @@
 ---
 layout: default
-lastmod: 2026-12-16
+lastmod: 2026-12-22
 title: "Enactivism"
 description: "Enactivism, the view that cognition enacts a world through embodied action: The Embodied Mind and the autopoietic, sensorimotor and radical strands."
+index_name: "Enactivism"
+field: "philosophy of mind, cognitive science"
+summary: "Enactivism is the position in the philosophy of mind and cognitive science that cognition is the enactment of a world through an agent's embodied activity, not the representation of a pre-given world by an inner model. Founded in The Embodied Mind (1991) by Francisco Varela, Evan Thompson and Eleanor Rosch, it centres on sense-making and runs in three strands, autopoietic, sensorimotor and radical. Its recurring challenge is the scaling-up problem: whether it can reach abstract thought and language."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Enactivism
 
 # Enactivism
 
-Enactivism is the position in the philosophy of mind and cognitive science that cognition is the *enactment* of a world through an agent's embodied activity, rather than the representation of a pre-given world by an inner model. Its home question is what cognition *is*: not the processing of representations that mirror an external reality, but the *sense-making* of a living, embodied agent coupled to its surroundings, bringing forth the world it is sensitive to through its own history of action. It is one of the "4E" approaches — cognition as embodied, embedded, enacted, extended — and the most philosophically developed challenge to the computational and representational theory of mind. It shares its anti-representational premise with [constructivism](/positioning/subjects/c/constructivism/), and reaches it from the philosophy-of-mind side rather than the epistemological one.
+{% include subject-summary.html %}
+
+Its home question is what cognition *is*: not the processing of representations that mirror an external reality, but the *sense-making* of a living, embodied agent coupled to its surroundings, bringing forth the world it is sensitive to through its own history of action. It is one of the "4E" approaches — cognition as embodied, embedded, enacted, extended — and the most philosophically developed challenge to the computational and representational theory of mind. It shares its anti-representational premise with [constructivism](/positioning/subjects/c/constructivism/), and reaches it from the philosophy-of-mind side rather than the epistemological one.
 
 ---
 

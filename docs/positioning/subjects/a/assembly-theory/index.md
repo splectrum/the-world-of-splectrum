@@ -1,15 +1,18 @@
 ---
 layout: default
-lastmod: 2026-05-28
+lastmod: 2026-12-22
 title: "Assembly Theory"
 description: "Assembly theory measures an object's complexity by its construction history, the fewest joining steps to build it, and treats time as a material property."
+index_name: "Assembly theory"
+field: "complexity science, origin of life"
+summary: "Assembly theory quantifies the complexity of an object through its construction history: its assembly index, the minimum number of joining operations needed to build it from basic building blocks. Developed by Lee Cronin and Sara Imari Walker, it proposes that above a threshold the measure indicates selection-like processes, the basis of a biosignature claim, and extends into the claim that time is a material property of complex objects, not a backdrop or an illusion."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Assembly Theory
 
 # Assembly Theory
 
-Assembly theory is a framework that quantifies the complexity of objects through their construction history: the minimum number of joining operations required to build an object from basic building blocks. The theory proposes that above a certain threshold this measure indicates the presence of selection-like processes — and extends this into a broader claim that time is a material property of complex objects, not a backdrop or an illusion.
+{% include subject-summary.html %}
 
 The [conceptual move](/positioning/subjects/a/assembly-theory/the-conceptual-move/) is methodological: relocate complexity from object-properties to object-trajectories. The [metaphysical extension](/positioning/subjects/a/assembly-theory/time-as-object/) is bolder: time is material and fundamental, encoded in objects through their construction history.
 

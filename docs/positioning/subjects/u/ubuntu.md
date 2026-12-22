@@ -2,16 +2,21 @@
 layout: default
 title: "Ubuntu"
 description: "Ubuntu, the southern African philosophy of personhood through relation, 'a person is a person through other persons', its elaboration and its disputes."
-lastmod: 2026-12-16
+lastmod: 2026-12-22
+index_name: "Ubuntu"
+field: "philosophy, ethics"
+summary: "Ubuntu is a southern African philosophy of personhood through relation: a human being becomes human through other human beings, in the Nguni maxim umuntu ngumuntu ngabantu, 'a person is a person through other persons'. Given systematic form in the late twentieth century by philosophers such as Mogobe Ramose, it became known internationally as an ethic of reconciliation through Desmond Tutu and the Truth and Reconciliation Commission. Its standing tension is between community and individual."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Ubuntu
 
 # Ubuntu
 
-Ubuntu is a southern African account of what it is to be a person: a human being becomes human through relation to other human beings, so that personhood is something received and grown in community rather than possessed alone. The word is Nguni — *ubuntu* in Zulu and Xhosa, with cognates across the Bantu languages — and names at once a quality (humaneness, the disposition of one who is fully a person) and the philosophy built around it.
+{% include subject-summary.html %}
 
-Its best-known statement is the maxim *umuntu ngumuntu ngabantu* — "a person is a person through other persons." The same thought recurs across the language family: *motho ke motho ka batho* in Sotho-Tswana, *munhu munhu nevanhu* in Shona. As a philosophy it has been given systematic form chiefly in the late twentieth century, but it draws on a much older fund of proverb and practice, and its proponents present it as a sub-Saharan inheritance rather than the invention of any single thinker.
+On this account personhood is something received and grown in community rather than possessed alone. The word is Nguni — *ubuntu* in Zulu and Xhosa, with cognates across the Bantu languages — and names at once a quality (humaneness, the disposition of one who is fully a person) and the philosophy built around it.
+
+The maxim *umuntu ngumuntu ngabantu* has counterparts across the language family: *motho ke motho ka batho* in Sotho-Tswana, *munhu munhu nevanhu* in Shona. As a philosophy it has been given systematic form chiefly in the late twentieth century, but it draws on a much older fund of proverb and practice, and its proponents present it as a sub-Saharan inheritance rather than the invention of any single thinker.
 
 ---
 

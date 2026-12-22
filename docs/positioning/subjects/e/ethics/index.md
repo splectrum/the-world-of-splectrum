@@ -2,14 +2,19 @@
 layout: default
 title: "Ethics"
 description: "How ethics is structured: the normative theories of what to do, and the metaethics of what a moral claim is, from realism and error theory to expressivism."
-lastmod: 2026-07-03
+lastmod: 2026-12-22
+index_name: "Ethics"
+field: "philosophy"
+summary: "Ethics, or moral philosophy, is the inquiry into how one ought to live and act. Normative ethics asks which acts are right and which traits good, and divides among consequentialism, deontology and virtue ethics. Metaethics asks what a moral claim is, with realism, error theory, non-cognitivism, constructivism and relativism as its answers, and a form-of-life line that rejects the terms of the debate."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Ethics
 
 # Ethics
 
-Ethics, or moral philosophy, is the inquiry into how one ought to live and act — what is good, what is right, what is owed. It divides by altitude. **Normative ethics** asks the first-order question directly: which actions are right, which traits good, what makes them so. **Metaethics** steps back and asks what the first-order question is *about* — whether moral claims state facts, whether those facts exist, how they could be known, what makes a moral utterance true or even truth-apt. **Applied ethics** takes the first-order theories into particular domains — medicine, war, the environment — where the abstractions meet cases.
+{% include subject-summary.html %}
+
+Its questions are what is good, what is right, what is owed, and it divides by altitude. **Normative ethics** asks the first-order question directly: which actions are right, which traits good, what makes them so. **Metaethics** steps back and asks what the first-order question is *about* — whether moral claims state facts, whether those facts exist, how they could be known, what makes a moral utterance true or even truth-apt. **Applied ethics** takes the first-order theories into particular domains — medicine, war, the environment — where the abstractions meet cases.
 
 The page is weighted toward metaethics, where the most basic disagreement lives — not over which acts are wrong but over what *wrongness is*. The normative theories below are real and contested, but their depth is carried by the [thinkers](/positioning/persons/) who built them and the [encyclopedia](https://plato.stanford.edu/) entries that treat them in full; here they are mapped, not re-walked.
 

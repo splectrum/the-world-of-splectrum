@@ -2,14 +2,19 @@
 layout: default
 title: "Pluralism"
 description: "Pluralism, the positions holding that the many are real and none is privileged: its five dimensions, pluralism versus pluralisation, and its disputes."
-lastmod: 2026-07-14
+lastmod: 2026-12-22
+index_name: "Pluralism"
+field: "philosophy"
+summary: "Pluralism is less a single doctrine than a recurring conclusion: across metaphysics, knowing, language, value and politics, thinkers on different problems arrive at the view that the many are real, irreducibly many, and none privileged over the rest. Its figures run from James and Whitehead through Goodman, Kuhn and Wittgenstein to Berlin's value pluralism and Arendt's politics. It lives in recurring disputes: the boundary with relativism, the self-refutation charge, the anything-goes problem, and realism."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Pluralism
 
 # Pluralism
 
-Pluralism is less a single doctrine than a recurring conclusion. Across philosophy's main dimensions — metaphysics, epistemology, language, value, politics — thinkers working on entirely different problems keep arriving at the same shape of answer: the many are real, they are irreducibly many, and no member of the many holds privileged standing over the rest. A pluralist metaphysics counts many kinds of things; a pluralist epistemology counts many valid ways of knowing; value pluralism counts many ultimate goods that cannot be ranked on one scale. The traditions rarely cite each other, and each arrives through its own concerns — which is itself one of the striking facts about the position.
+{% include subject-summary.html %}
+
+A pluralist metaphysics counts many kinds of things; a pluralist epistemology counts many valid ways of knowing; value pluralism counts many ultimate goods that cannot be ranked on one scale. The traditions rarely cite each other, and each arrives through its own concerns — which is itself one of the striking facts about the position.
 
 ## The dimensions
 

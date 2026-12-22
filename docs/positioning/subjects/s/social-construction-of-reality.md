@@ -1,15 +1,20 @@
 ---
 layout: default
-lastmod: 2026-07-19
+lastmod: 2026-12-22
 title: "The Social Construction of Reality"
 description: "The social construction of reality: Berger and Luckmann's dialectic of externalisation, objectivation and internalisation, Searle, and the realism debates."
+index_name: "Social construction of reality"
+field: "sociology, philosophy"
+summary: "The social construction of reality is the position that the everyday world people take as given, with its institutions, roles and categories, is a human product, made through shared activity and held in place by continued practice. Its classic statement is Peter Berger and Thomas Luckmann's 1966 treatise in the sociology of knowledge, with its dialectic of externalisation, objectivation and internalisation. The wider family includes John Searle's institutional facts and Ian Hacking's looping kinds, and is disputed over realism and relativism."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > The Social Construction of Reality
 
 # The Social Construction of Reality
 
-The social construction of reality is the position that the everyday world people treat as simply given — its institutions, roles, categories, and the facts that hold within them — is a human product, brought into being through shared activity and held in place by continued practice, rather than a natural order the social world merely reflects. The phrase is the title of Peter [Berger](/positioning/persons/b/berger/) and Thomas [Luckmann](/positioning/persons/l/luckmann/)'s *The Social Construction of Reality: A Treatise in the Sociology of Knowledge* (1966), the work that gave the idea its name and its most developed statement, and it now labels a wider family of positions in sociology and philosophy about how a shared world becomes objective for those who live in it.
+{% include subject-summary.html %}
+
+The phrase is the title of Peter [Berger](/positioning/persons/b/berger/) and Thomas [Luckmann](/positioning/persons/l/luckmann/)'s *The Social Construction of Reality: A Treatise in the Sociology of Knowledge* (1966), the work that gave the idea its name and its most developed statement, and it now labels a wider family of positions in sociology and philosophy about how a shared world becomes objective for those who live in it.
 
 The claim is easily overstated and easily dismissed on the overstatement. It is not that individuals invent the world at will, nor that anything can be made real by wishing it so. The constructed world confronts each person as a massive, resistant fact they did not choose and cannot simply revise — that resistance is central to the account, not an embarrassment to it. What is claimed is that this facticity is *produced and sustained socially*: real, objective, and constraining for those inside it, while depending for its existence on the ongoing activity that keeps it in being.
 

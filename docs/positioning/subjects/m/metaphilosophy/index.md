@@ -1,15 +1,21 @@
 ---
 layout: default
-lastmod: 2026-11-02
+lastmod: 2026-12-22
 title: "Metaphilosophy"
 description: "The study of the nature of philosophy: what it is, what it is for and how it is done, in each tradition on its own terms."
+index_name: "Metaphilosophy"
+field: "meta subject"
+meta_subject: true
+summary: "Metaphilosophy is the study of the nature of philosophy: what it is, what it is for and how it is done, answered within each tradition on its own terms, much of it implicit in any philosophical view. This meta subject gathers the traditions on an equal footing, Africa, India, Greece and Rome, China, the West, the Islamic world, Japan, Latin America and Indigenous North America, along with the claims that philosophy has ended."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Metaphilosophy
 
 # Metaphilosophy
 
-Metaphilosophy is the study of the nature of philosophy. The subject starts from the Western notion of philosophy, the love of knowledge and wisdom, and looks for that activity under whatever name each tradition gives it. What knowledge and wisdom are, what they are for and how they are sought is answered within each tradition; none is the measure for another. The subject asks three questions, based on those of the [*Internet Encyclopedia of Philosophy*](https://iep.utm.edu/con-meta/):
+{% include subject-summary.html %}
+
+The subject starts from the Western notion of philosophy, the love of knowledge and wisdom, and looks for that activity under whatever name each tradition gives it. What knowledge and wisdom are, what they are for and how they are sought is answered within each tradition; none is the measure for another. The subject asks three questions, based on those of the [*Internet Encyclopedia of Philosophy*](https://iep.utm.edu/con-meta/):
 
 1. What is the activity of philosophy?
 2. What is the point of philosophy?

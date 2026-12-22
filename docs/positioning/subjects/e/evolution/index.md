@@ -1,15 +1,21 @@
 ---
 layout: default
-lastmod: 2026-09-30
+lastmod: 2026-12-22
 title: "Evolution"
 description: "The word evolution across its homes: its history before and after biology, its senses of unfolding and of descent with modification, and each criterion."
+index_name: "Evolution"
+field: "meta subject"
+meta_subject: true
+summary: "The word 'evolution' is used of stars, minerals, chemistry, species, languages, cultures, economies, technologies, sciences, civilisations and the world as a whole, and of the state of a physical system under a law of motion. This meta subject gathers what each of those homes means by it: the word's history before and after biology, its two senses, unfolding and descent with modification, and how each field grades its own cases."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Evolution
 
 # Evolution
 
-The word "evolution" is used of stars, minerals, chemistry, species, languages, cultures, economies, technologies, sciences and civilisations, of the state of a physical system under a law of motion, and of the world as a whole. Each of those homes uses the word by name and means something by it. This subject gathers what each means, and where the meanings meet.
+{% include subject-summary.html %}
+
+Each of its homes uses the word by name and means something by it, and the pages show where the meanings meet.
 
 Readers who arrive expecting biology will find what biologists mean by the word, and their argument over its definition, on [Evolution in biology](/positioning/subjects/e/evolution/biology/), and the theory of evolution by natural selection under [Darwinism](/positioning/subjects/d/darwinism/): the mechanism, common descent, the synthesis with genetics, and the extensions and disputes that bear its name.
 

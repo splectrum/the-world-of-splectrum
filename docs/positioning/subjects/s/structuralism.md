@@ -1,15 +1,20 @@
 ---
 layout: default
-lastmod: 2026-12-20
+lastmod: 2026-12-22
 title: "Structuralism"
 description: "Structuralism, meaning as difference: language, culture and thought as systems of relations, post-structuralism, and a return argued from word embeddings."
+index_name: "Structuralism"
+field: "linguistics, philosophy"
+summary: "Structuralism is the intellectual movement that analyses language, culture and thought as systems of relations rather than collections of independent elements: a term means what it means by its difference from other terms and its place in a system, not by anything it carries in itself. Originating in Ferdinand de Saussure's structural linguistics and carried into anthropology by Claude Lévi-Strauss, it shaped the human sciences of the mid-twentieth century and drew the post-structuralist response."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Structuralism
 
 # Structuralism
 
-Structuralism is the intellectual movement that analyses cultural and intellectual phenomena as systems of relations rather than collections of independent elements. Originating in [Saussure](/positioning/persons/s/saussure/)'s structural linguistics, it spread across anthropology, literary theory, philosophy, and the human sciences in the mid-twentieth century. Its core insight is that meaning is not in the element but in the difference between elements: a term means what it means by its place in a system, not by anything it carries in itself.
+{% include subject-summary.html %}
+
+From [Saussure](/positioning/persons/s/saussure/)'s structural linguistics the movement spread across anthropology, literary theory, philosophy, and the human sciences.
 
 ---
 

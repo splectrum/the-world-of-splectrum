@@ -1,15 +1,20 @@
 ---
 layout: default
-lastmod: 2026-10-12
+lastmod: 2026-12-22
 title: "Relational quantum mechanics"
 description: "Relational quantum mechanics, Rovelli's interpretation in which the quantum state of a system is always relative to another physical system, not absolute."
+index_name: "Relational quantum mechanics"
+field: "theoretical physics"
+summary: "Relational quantum mechanics is Rovelli's interpretation of quantum mechanics, in which the quantum state of a system is relative to another physical system: properties are established through interaction, not possessed independently, and there is no observer-independent state. Its debates run through van Fraassen's challenge on how different observers' accounts connect and Di Biagio and Rovelli's answer that decoherence makes relative facts effectively shared."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Relational quantum mechanics
 
 # Relational quantum mechanics
 
-An interpretation of quantum mechanics proposed by [Rovelli](/positioning/persons/r/rovelli/) (1996). The quantum state of a system is relative to another physical system. Properties are established through interaction, not possessed independently. There is no observer-independent state.
+{% include subject-summary.html %}
+
+[Rovelli](/positioning/persons/r/rovelli/) proposed it in 1996.
 
 ---
 

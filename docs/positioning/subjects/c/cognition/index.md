@@ -1,15 +1,21 @@
 ---
 layout: default
-lastmod: 2026-10-13
+lastmod: 2026-12-22
 title: "Cognition"
 description: "Resources on cognition as the process of acquiring knowledge and understanding through experience, gathered across biology, neuroscience and philosophy."
+index_name: "Cognition"
+field: "meta subject"
+meta_subject: true
+summary: "Cognition is the process of acquiring knowledge and understanding through experience. This meta subject gathers the work on that process across biology, neuroscience and philosophy: cognition below the nervous system, models of the brain at work, and the philosophical traditions on experience and knowing."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Cognition
 
 # Cognition
 
-The cognition subject groups resources that address the process of cognition as per the definition this site carries: *cognition is the process of acquiring knowledge and understanding through experience*. Everything that falls within that scope and is actively considered by this site belongs here — across disciplines and sources. It is a bundle that will grow over time as more facets are taken up.
+{% include subject-summary.html %}
+
+Everything that falls within that definition and is actively considered by this site belongs here, across disciplines and sources; the bundle grows as more facets are taken up.
 
 ## Biology
 

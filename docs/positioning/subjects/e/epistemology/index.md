@@ -2,14 +2,19 @@
 layout: default
 title: "Epistemology — the naturalistic turn"
 description: "The naturalistic turn in epistemology: the analysis of knowledge and its collapse after Gettier, naturalised epistemology, the externalist and social turn."
-lastmod: 2026-12-16
+lastmod: 2026-12-22
+index_name: "Epistemology — the naturalistic turn"
+field: "philosophy, history of ideas"
+summary: "Epistemology is the inquiry into knowledge: what it is, how it is acquired, and what makes a belief warranted rather than merely held. Its twentieth-century naturalistic turn renegotiated the field's border with empirical inquiry. The turn runs from the collapse of justified true belief after Gettier, through Quine's naturalized epistemology and Goldman's reliabilism, to the social turn and Williamson's knowledge-first counter-move."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Epistemology — the naturalistic turn
 
 # Epistemology — the naturalistic turn
 
-Epistemology is the inquiry into knowledge — what it is, how it is acquired, and what makes a belief warranted rather than merely held. Most of that inquiry takes the form of recurring *stances* toward the enterprise of knowing: securing knowledge on a foundation, withholding assent from the skeptic's chair, dissolving the problem as misframed, reading knowing as conditioned by where the knower stands. Those stances are perennial — taken up centuries and traditions apart, none ever finally winning — and they are the same postures, worn for the knowledge question rather than the being question, that the [metaphysics subject](/positioning/subjects/m/metaphysics/) already maps. This page does not re-walk them.
+{% include subject-summary.html %}
+
+Most of the inquiry into knowledge takes the form of recurring *stances* toward the enterprise of knowing: securing knowledge on a foundation, withholding assent from the skeptic's chair, dissolving the problem as misframed, reading knowing as conditioned by where the knower stands. Those stances are perennial — taken up centuries and traditions apart, none ever finally winning — and they are the same postures, worn for the knowledge question rather than the being question, that the [metaphysics subject](/positioning/subjects/m/metaphysics/) already maps. This page does not re-walk them.
 
 What it holds is the one move that map has no slot for. Metaphysics' twentieth-century reckonings — positivist deflation, the analytic revival, metametaphysics — are *internal*: the field arguing with itself about its own legitimacy. Epistemology's twentieth-century turn is *external*. It renegotiates the field's border with a maturing empirical science of the knower — and, on a second front, with the social sciences. Where the perennial question was *how should knowledge be justified from the armchair*, the turn asks whether the armchair is the right place to sit at all: whether the study of knowing should be handed, in whole or in part, to the disciplines that study knowers empirically. That handover, and the resistance to it, is this page's subject.
 

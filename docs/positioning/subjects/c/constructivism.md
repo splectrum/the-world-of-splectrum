@@ -1,15 +1,20 @@
 ---
 layout: default
-lastmod: 2026-12-16
+lastmod: 2026-12-22
 title: "Constructivism"
 description: "Constructivism, the epistemology that knowledge is built to fit experience, not to mirror reality, from Piaget and von Glasersfeld to its social variants."
+index_name: "Constructivism"
+field: "epistemology, psychology of learning"
+summary: "Constructivism is the epistemological position that knowledge is not received ready-made from a mind-independent world but built by the knower to fit its own experience. Its lines run from Jean Piaget's genetic epistemology to Ernst von Glasersfeld's radical constructivism, which puts viability in place of truth, with trivial and social variants beside it and the charge of solipsism against it."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Constructivism
 
 # Constructivism
 
-Constructivism is the epistemological position that knowledge is not received ready-made from a mind-independent world but *built* by the knower out of its own experience. It is a claim about the origin and warrant of knowledge — where it comes from and what makes it good — and its home discipline is epistemology and the psychology of learning, not metaphysics. (It is distinct from the *constructive* stance in metaphysics — the realist view that reality has a fundamental structure to be described; see [the constructive branch](/positioning/subjects/m/metaphysics/the-constructive-branch/). The two use the same root word for nearly opposite purposes: one holds that the knower constructs its knowledge, the other that the philosopher constructs a system describing a structure that is already there.)
+{% include subject-summary.html %}
+
+It is a claim about the origin and warrant of knowledge — where it comes from and what makes it good — and its home discipline is epistemology and the psychology of learning, not metaphysics. (It is distinct from the *constructive* stance in metaphysics — the realist view that reality has a fundamental structure to be described; see [the constructive branch](/positioning/subjects/m/metaphysics/the-constructive-branch/). The two use the same root word for nearly opposite purposes: one holds that the knower constructs its knowledge, the other that the philosopher constructs a system describing a structure that is already there.)
 
 What divides constructivists among themselves is *how far* the construction goes — whether it reaches only the concepts and whether it dispenses with correspondence to reality altogether — and that fault line runs through the whole tradition.
 

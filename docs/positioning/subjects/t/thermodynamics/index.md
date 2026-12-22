@@ -1,17 +1,22 @@
 ---
 layout: default
-lastmod: 2026-09-13
+lastmod: 2026-12-22
 title: "Thermodynamics"
 description: "Thermodynamics, the physics of what processes can and cannot do: laws reaching from steam engines to black holes and bits, its framings and its disputes."
+index_name: "Thermodynamics"
+field: "physics"
+summary: "Thermodynamics is the physics of what processes can and cannot do. Begun in 1824 with Sadi Carnot's question of how much work can be got from a heat engine, its laws state that every transformation has a cost, and they hold whatever the substrate, from steam engines and living cells to computation, information and black holes. The field still disputes its foundations: what entropy is, whether thermodynamics reduces to statistical mechanics, and why processes run one way when the underlying laws run both."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Thermodynamics
 
 # Thermodynamics
 
-Thermodynamics began in 1824 with a practical question — how much work can be got from a heat engine — and produced an answer whose form turned out to be general: every transformation has a cost, and the cost is not negotiable by ingenuity. Its laws were established before anyone knew whether matter is made of atoms, and they survived the discovery that it is, untouched. That indifference to substrate is the field's most distinctive feature, and the reason the same formalism is now applied to gases, magnets, living cells, computation, and black holes.
+{% include subject-summary.html %}
 
-It is also a field that argues with itself, at the foundations, in ways that have not settled. What entropy *is*, whether thermodynamics is a theory in its own right or statistical mechanics awaiting complete reduction, why processes run one way when the underlying laws run both — these are open questions with named positions on several sides. This bundle gathers what the field says and where it disagrees.
+Carnot's answer turned out to be general: the cost of a transformation is not negotiable by ingenuity. The laws were established before anyone knew whether matter is made of atoms, and survived the discovery that it is, untouched. That indifference to substrate is the field's most distinctive feature.
+
+The foundational disputes have not settled; each has named positions on several sides. This bundle gathers what the field says and where it disagrees.
 
 ---
 

@@ -1,15 +1,20 @@
 ---
 layout: default
-lastmod: 2026-05-28
+lastmod: 2026-12-22
 title: "Process philosophy"
 description: "Process philosophy, becoming over being, events over substances: the tradition from Heraclitus through Bergson and Whitehead to process-relational thought."
+index_name: "Process philosophy"
+field: "philosophy"
+summary: "Process philosophy is the tradition that takes becoming as primary over being, events over substances, process over permanence: change is not appearance but reality, and what endures is a pattern of activity rather than a thing. It runs from Heraclitus through Hegel, Bergson and William James to Whitehead's systematic version, with Peirce and Dewey on its pragmatist side."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Process philosophy
 
 # Process philosophy
 
-The philosophical tradition that takes becoming as primary over being, events over substances, process over permanence. Where the mainstream Western tradition from Parmenides onward sought the unchanging behind the changing, process philosophy argues that change is not appearance — it is reality. What endures is not a thing but a pattern of activity.
+{% include subject-summary.html %}
+
+Its foil is the mainstream Western tradition from Parmenides onward, which sought the unchanging behind the changing.
 
 ---
 

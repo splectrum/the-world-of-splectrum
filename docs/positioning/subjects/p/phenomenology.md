@@ -1,15 +1,20 @@
 ---
 layout: default
-lastmod: 2026-11-21
+lastmod: 2026-12-22
 title: "Phenomenology"
 description: "Phenomenology, the study of experience from the inside: Husserl, Heidegger, Merleau-Ponty, Stein, Levinas, Henry, and the divided question of the other."
+index_name: "Phenomenology"
+field: "philosophy"
+summary: "Phenomenology is the study of experience from the inside: it does not ask what the world is made of but how the world shows up for a subject. Founded by Husserl as a rigorous science of consciousness, it was carried on by Heidegger, Merleau-Ponty, Stein, Levinas and Henry, branching into existentialism, hermeneutics and the philosophy of embodiment, and it divides over the question of the other and the shared world."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Phenomenology
 
 # Phenomenology
 
-The study of experience from the inside. Phenomenology does not ask what the world is made of — it asks how the world shows up for a subject. Founded by [Husserl](/positioning/persons/h/husserl/) as a rigorous science of consciousness, it became one of the dominant movements of twentieth-century philosophy, branching into existentialism, hermeneutics, and the philosophy of embodiment.
+{% include subject-summary.html %}
+
+From its founding by [Husserl](/positioning/persons/h/husserl/) it became one of the dominant movements of twentieth-century philosophy.
 
 ---
 

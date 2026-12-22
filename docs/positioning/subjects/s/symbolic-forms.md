@@ -1,15 +1,20 @@
 ---
 layout: default
-lastmod: 2026-06-22
+lastmod: 2026-12-22
 title: "Symbolic forms"
 description: "Cassirer's philosophy of symbolic forms: mind making its worlds through language, myth, art and science, the Davos debate, and heirs in Langer and Goodman."
+index_name: "Symbolic forms"
+field: "philosophy"
+summary: "The philosophy of symbolic forms is Ernst Cassirer's account of how the human mind makes its worlds. Language, myth, art, religion and science are each a distinct symbolic form, a mode of giving experience shape and order with its own logic and its own kind of objectivity. Grown from the neo-Kantian school at Marburg, it was pressed in the 1929 Davos debate with Heidegger and carried on by Susanne Langer and Nelson Goodman."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Symbolic forms
 
 # Symbolic forms
 
-The philosophy of symbolic forms is [Ernst Cassirer](/positioning/persons/c/cassirer/)'s account of how the human mind makes its worlds. Its thesis is that we never meet reality bare: mind constitutes the world it inhabits through symbolic activity, and it does so not in one way but in several. Language, myth, art, religion, and science are each a distinct *symbolic form* — a distinct mode of giving experience shape and order, with its own internal logic, its own kind of objectivity, its own criteria of truth or rightness. None is reducible to another, and none is the single true picture of which the others are failures; each is a way of building a world. The human being, on this account, is less the rational animal than the *animal symbolicum*, the creature that lives among the symbols it creates.
+{% include subject-summary.html %}
+
+In [Ernst Cassirer](/positioning/persons/c/cassirer/)'s account mind constitutes the world it inhabits through symbolic activity, not in one way but in several, each form with its own criteria of truth or rightness. None is reducible to another, and none is the single true picture of which the others are failures; each is a way of building a world. The human being, on this account, is less the rational animal than the *animal symbolicum*, the creature that lives among the symbols it creates.
 
 The philosophy was a development of [Kant](/positioning/persons/k/kant/) by other means, grown from the neo-Kantian school at Marburg, and it gave rise to a tradition that outran its origin. Two heirs carried the idea in different directions: Susanne Langer turned it toward art and the life of feeling, and Nelson Goodman, working in a wholly different philosophical idiom, arrived at a neighbouring view of many world-versions while stripping away the framework Cassirer had built it on. The disputes around it — above all the confrontation with Heidegger at Davos in 1929 — are part of the subject, because each marks a pressure on what the symbolic-forms idea claims.
 

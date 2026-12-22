@@ -1,15 +1,20 @@
 ---
 layout: default
-lastmod: 2026-08-22
+lastmod: 2026-12-22
 title: "Basal Cognition"
 description: "Basal cognition, the study of cognition below the nervous system: the biogenic approach, from bacteria to slime moulds, and whether it is cognition at all."
+index_name: "Basal cognition"
+field: "biology, cognitive science"
+summary: "Basal cognition is the research field that studies cognitive capacities in organisms without nervous systems, and in the non-neural parts of organisms that have them: bacterial chemotaxis, the slime mould Physarum, the ciliate Stentor, and cell collectives in Michael Levin's programme. Its founding move is Pamela Lyon's biogenic approach, which starts from what living systems demonstrably do and reads cognition as a toolkit of sensing, memory, valence, learning, anticipation, decision-making and communication. Whether this is cognition at all is the field's standing dispute."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Basal cognition
 
 # Basal Cognition
 
-Basal cognition is the research field that studies cognitive capacities in organisms without nervous systems — and in the non-neural parts of organisms that have them. Its founding move is methodological: [Pamela Lyon](/positioning/persons/l/lyon/)'s *biogenic approach* (2006) starts from what living systems demonstrably do and works upward, instead of starting from human cognition and working down. On the field's working definition, cognition is the suite of capacities by which organisms become familiar with, value, and exploit their environment while avoiding harm — operationalised as a toolkit: sensing, memory, valence, learning, anticipation, decision-making, communication. The term itself is Lyon's, coined around 2018; the field's convening documents are the double *Philosophical Transactions of the Royal Society B* theme issue of 2021, guest-edited by Lyon, Fred Keijzer, Detlev Arendt and [Michael Levin](/positioning/persons/l/levin/), with the editors' agenda paper "Reframing cognition: getting down to biological basics" at its head.
+{% include subject-summary.html %}
+
+The biogenic approach is [Pamela Lyon](/positioning/persons/l/lyon/)'s (2006), a methodological move away from starting with human cognition and working down. On the field's working definition, cognition is the suite of capacities by which organisms become familiar with, value, and exploit their environment while avoiding harm. The term itself is Lyon's, coined around 2018; the field's convening documents are the double *Philosophical Transactions of the Royal Society B* theme issue of 2021, guest-edited by Lyon, Fred Keijzer, Detlev Arendt and [Michael Levin](/positioning/persons/l/levin/), with the editors' agenda paper "Reframing cognition: getting down to biological basics" at its head.
 
 ---
 

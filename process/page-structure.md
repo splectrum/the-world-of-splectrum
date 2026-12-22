@@ -32,7 +32,7 @@ The whole page is outside voice — the subject on its own terms, in full breadt
 1. **Front matter**: title (with abbreviation if applicable), description, layout
 2. **Breadcrumb**: Home > Positioning > Subjects > Name
 3. **Heading**: full name with abbreviation
-4. **Intro paragraph**: what the subject is and why it matters in its own field, with internal links to persons and related subjects
+4. **Summary and intro** (Jules, 2026-12-22): the summary, two or three plain sentences on what the subject is (naming the ideas and principal names a reader would search for), is stored once in front matter (`summary:`) and shown under the H1 by `{% include subject-summary.html %}`; it is also the subject's index entry. The intro paragraph after it carries what the summary doesn't (origin of the word, history, internal links to persons and related subjects), without repeating it. The SEO `description` stays separate
 5. **Origin section**: where the concept comes from — the field it belongs to, but also where the pattern resonates beyond that field
 6. **Core sections**: the substance — what the concept is, how it works, key distinctions, its internal conflicts and contested receptions. Internal links to persons and other subjects where relevant
 7. **Meaning section**: what makes the concept more than technical — the semantic or philosophical weight of its constructs, framed within the subject's own field
@@ -89,7 +89,7 @@ Both persons and subjects have an A–Z index page.
 
 - **Persons**: Surname, Firstname (born–died) link · person type, then a summary of one or two sentences: who they are and what they are known for, in plain words, naming the ideas a reader would search for without explaining them (Jules, 2026-12-16; all entries converted 2026-12-17). The letter sections open on click (`_includes/az-collapse.html`)
 - **Persons, name line** (Jules, 2026-12-18): under each letter heading, a paragraph marked `{: .roster}` lists the letter's persons as Firstname Lastname links, in index order, joined by `&nbsp;· `, with `&nbsp;` inside each name so no name breaks across lines. The script puts it in the letter's title line, beside the letter, so the names show while the letter is closed; the lines run to the left edge, no indent. A new person goes into the name line as well as the list.
-- **Subjects**: Name (abbreviation) link · field `<br>` keywords
+- **Subjects** (Jules, 2026-12-22): generated, not hand-written. Each subject's entry page carries `index_name`, `field` and `summary` in its front matter (meta subjects also `meta_subject: true`); `docs/positioning/subjects/index.md` builds from them: the meta subjects first, as one line of links labelled **Meta subjects** with one sentence below it ("Meta subjects take a broad view: each looks at one subject across all the fields that use it."), then the A–Z folded by letter with a roster line (`{% include az-collapse.html %}`); the meta subjects are in the A–Z as well. Pieces within a subject carry no `summary` and stay off the index. A new subject exists for readers once its front matter carries these fields.
 - Entries within a letter section get `li + li` spacing (handled by CSS)
 - New entries are inserted in their correct alphabetical position, not prepended. A new person or subject page does not exist for readers until it is linked from its A–Z index.
 

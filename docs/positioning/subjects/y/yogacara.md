@@ -1,15 +1,20 @@
 ---
 layout: default
-lastmod: 2026-08-20
+lastmod: 2026-12-22
 title: "Yogācāra"
 description: "Yogācāra, the Buddhist school of representation-only: eight consciousnesses with the storehouse, the three natures, the non-duality of grasper and grasped."
+index_name: "Yogācāra"
+field: "Buddhist philosophy"
+summary: "Yogācāra, 'yoga practice', is the Indian Mahāyāna Buddhist school systematised by Asaṅga and Vasubandhu in the fourth to fifth centuries CE. It holds that whatever we encounter we encounter as mental presentation: vijñapti-mātra, 'representation-only'. Around that observation it built the most detailed model of mind in classical Buddhist philosophy: eight consciousnesses, the ālaya-vijñāna storehouse, the three natures, and the non-duality of grasping subject and grasped object."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Yogācāra
 
 # Yogācāra
 
-Yogācāra — "yoga practice" — is the Indian Mahāyāna Buddhist school that grew out of meditators' analysis of experience, systematised in the fourth to fifth centuries CE by the half-brothers Asaṅga and Vasubandhu of Gandhāra. Its central observation is that whatever we encounter, we encounter as mental presentation: objects are never given apart from the cognition that presents them — *vijñapti-mātra*, "representation-only." Around that observation the school built the most detailed model of mind in classical Buddhist philosophy: eight consciousnesses, a subliminal storehouse carrying the residue of all past experience, and an account of how every experience conditions the experience to come. The school is also called Vijñānavāda, the doctrine of consciousness, and — in later Tibetan classification — Cittamātra, "mind-only."
+{% include subject-summary.html %}
+
+The school grew out of meditators' analysis of experience, and its systematisers, Asaṅga and Vasubandhu, were half-brothers from Gandhāra. In its storehouse consciousness past experience leaves seeds, and the seeds perfume the experience to come. The school is also called Vijñānavāda, the doctrine of consciousness, and — in later Tibetan classification — Cittamātra, "mind-only."
 
 ---
 

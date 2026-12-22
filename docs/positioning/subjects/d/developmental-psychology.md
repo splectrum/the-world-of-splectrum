@@ -1,15 +1,20 @@
 ---
 layout: default
-lastmod: 2026-12-16
+lastmod: 2026-12-22
 title: "Developmental Psychology — the Three Streams"
 description: "Developmental psychology's three streams on how children develop: behaviourist shaping, nativist endowment and the constructive-social, met in language."
+index_name: "Developmental psychology"
+field: "psychology"
+summary: "Developmental psychology studies how people change from infancy on, followed over time as it happens. On how a child comes to know and understand, it has given three rival answers: behaviourism's shaping from outside (Skinner), nativism's innate endowment unfolding (Chomsky's poverty-of-stimulus argument), and the constructive-social stream of Piaget, Vygotsky and Tomasello. Their dispute found its arena in language acquisition."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Developmental psychology
 
 # Developmental Psychology — the Three Streams
 
-Developmental psychology studies how people change from infancy on, followed over time as it happens. This page takes one of its questions: how a child comes to know and understand. To that question the field has given three rival answers, and the dispute among them found its arena in language acquisition: the one capability every child acquires, on schedule, from wildly varying input. Each stream is treated in full on its own pages; here each appears as its answer to the question.
+{% include subject-summary.html %}
+
+Language acquisition is the arena because it is the one capability every child acquires, on schedule, from wildly varying input. Each stream is treated in full on its own pages; here each appears as its answer to the question.
 
 ## Shaping from outside
 

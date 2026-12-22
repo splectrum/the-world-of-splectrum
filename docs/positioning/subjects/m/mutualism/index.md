@@ -1,15 +1,20 @@
 ---
 layout: default
-lastmod: 2026-07-17
+lastmod: 2026-12-22
 title: "Mutualism"
 description: "Mutualism in two traditions: ecological mutualism, where both species benefit, and socio-political mutualism, voluntary association built on mutual aid."
+index_name: "Mutualism"
+field: "biology, social and economic thought"
+summary: "Mutualism names relationships of mutual benefit, carried by two parallel traditions. In biology it describes interactions between species where both organisms derive measurable benefit; in social and economic thought, voluntary, reciprocal association based on mutual aid and shared benefit. Both date from the nineteenth century, with Proudhon, van Beneden and Kropotkin among their founding names, and both continue to develop."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Mutualism
 
 # Mutualism
 
-Mutualism names relationships of mutual benefit. The term has two parallel nineteenth century origins — political-economic ([Proudhon](/positioning/persons/p/proudhon/), 1840s) and biological ([van Beneden](/positioning/persons/v/van-beneden/), 1873) — and both traditions continue to develop. In biology, mutualism describes interspecific interactions where both organisms derive measurable benefit. In social and economic thought, it describes voluntary, reciprocal association based on mutual aid and shared benefit.
+{% include subject-summary.html %}
+
+The term has two parallel origins — political-economic ([Proudhon](/positioning/persons/p/proudhon/), 1840s) and biological ([van Beneden](/positioning/persons/v/van-beneden/), 1873).
 
 ---
 

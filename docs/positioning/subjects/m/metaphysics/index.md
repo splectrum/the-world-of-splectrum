@@ -2,16 +2,19 @@
 layout: default
 title: "Metaphysics"
 description: "Metaphysics as recurring stances toward the enterprise: construction, critique, disclosure, deflation and genealogy, and the Western map beside another."
-lastmod: 2026-06-25
+lastmod: 2026-12-22
+index_name: "Metaphysics"
+field: "philosophy, history of ideas"
+summary: "Metaphysics is the inquiry into the most general features of reality: what there is, and what it is like at the deepest level, from being, existence and substance to cause, identity, possibility and time. This subject maps how it has been approached, through five recurring stances toward the enterprise itself: construction, critique, disclosure, deflation and genealogy. The Western map is set beside another inheritance, Nāgārjuna's Madhyamaka."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Metaphysics
 
 # Metaphysics
 
-Metaphysics is the inquiry into the most general features of reality — what there is, and what it is like at the deepest level: being, existence, substance, cause, identity, possibility, time. It is the oldest branch of philosophy and the one whose right to exist has been most often disputed.
+{% include subject-summary.html %}
 
-This subject is about *how* metaphysics has been approached, not a catalogue of its questions. Those questions branch into fields with their own treatments — ontology, the theory of mind, modality, cosmology, the philosophy of time. What this bundle maps is the longer argument running underneath them all.
+Metaphysics is the oldest branch of philosophy and the one whose right to exist has been most often disputed. Its questions branch into fields with their own treatments — ontology, the theory of mind, modality, cosmology, the philosophy of time — and this bundle is not a catalogue of them: what it maps is the longer argument running underneath them all.
 
 Metaphysics is unusual in that its practitioners disagree not only over the answers but over whether, and how, the questions can be asked at all. Its approaches divide less by period than by the stance they take toward the enterprise itself — and the same few stances recur across the centuries. Read as a timeline, metaphysics looks like one developing story converging on the present, in which each critique answers the system before it. Read by stance, it looks like a small set of distinct moves available on the same ground, taken up and abandoned and taken up again, none of them ever finally winning.
 

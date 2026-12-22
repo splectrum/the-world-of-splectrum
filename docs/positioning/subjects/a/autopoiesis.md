@@ -1,15 +1,20 @@
 ---
 layout: default
-lastmod: 2026-07-03
+lastmod: 2026-12-22
 title: "Autopoiesis"
 description: "Self-making systems, operational closure, and structural coupling — how autonomous entities interact without merging or determining each other."
+index_name: "Autopoiesis"
+field: "biology, systems theory"
+summary: "Autopoiesis is the theory that life is the maintenance of a self-producing organisation, not the activity of a substrate: a living system generates the components that constitute the very network that produces them. Coined by Humberto Maturana and developed with Francisco Varela, it brings operational closure and structural coupling, and was carried into social theory by Niklas Luhmann."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Autopoiesis
 
 # Autopoiesis
 
-Autopoiesis (Greek *auto* = self, *poiesis* = making) is the theory that life is the maintenance of a self-producing organisation, not the activity of a substrate. A living system generates the components that constitute the very network that produces them — it makes itself. The term was coined by [Humberto Maturana](/positioning/persons/m/maturana/) in 1972 and developed jointly with [Francisco Varela](/positioning/persons/v/varela/) in *Autopoiesis and Cognition* (1980) and *The Tree of Knowledge* (1987). Its roots lie in Maturana's neurophysiology of vision — his frog and pigeon studies at MIT in the 1960s showed that the nervous system was not representing an external world but maintaining its own internal coherence.
+{% include subject-summary.html %}
+
+The word is Greek, *auto* = self, *poiesis* = making. It was coined by [Humberto Maturana](/positioning/persons/m/maturana/) in 1972 and developed jointly with [Francisco Varela](/positioning/persons/v/varela/) in *Autopoiesis and Cognition* (1980) and *The Tree of Knowledge* (1987). Its roots lie in Maturana's neurophysiology of vision — his frog and pigeon studies at MIT in the 1960s showed that the nervous system was not representing an external world but maintaining its own internal coherence.
 
 ---
 

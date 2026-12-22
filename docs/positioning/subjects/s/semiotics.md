@@ -1,15 +1,20 @@
 ---
 layout: default
-lastmod: 2026-12-20
+lastmod: 2026-12-22
 title: "Semiotics"
 description: "Semiotics, the theory of signs: Peirce's triadic sign and Saussure's dyadic sign, the semiotics of culture from Barthes and Eco to Lotman, biosemiotics."
+index_name: "Semiotics"
+field: "philosophy, linguistics"
+summary: "Semiotics is the theory of signs: of how anything comes to stand for something else, and of the structures and processes by which meaning is made. It has two sources, Peirce's triadic sign and Saussure's dyadic sign, and runs through the structural line of Hjelmslev and Jakobson, the semiotics of culture of Barthes, Eco and Lotman, and the biosemiotic extension into the living world."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Semiotics
 
 # Semiotics
 
-Semiotics is the theory of signs — of how anything comes to stand for something else, and of the structures and processes by which meaning is made. It is a peer of the other great accounts of meaning the twentieth century produced, neither a branch of linguistics nor of philosophy alone but a discipline that claims as its object signification wherever it occurs: in language, but also in images, gestures, garments, rituals, music, traffic lights, the markings of animals, the signalling of cells. Its widest ambition was stated by Umberto Eco: semiotics studies "everything which can be used in order to lie" — for whatever can stand for something can also stand for what is not the case.
+{% include subject-summary.html %}
+
+It is a peer of the other great accounts of meaning the twentieth century produced, neither a branch of linguistics nor of philosophy alone but a discipline that claims as its object signification wherever it occurs: in language, but also in images, gestures, garments, rituals, music, traffic lights, the markings of animals, the signalling of cells. Its widest ambition was stated by Umberto Eco: semiotics studies "everything which can be used in order to lie" — for whatever can stand for something can also stand for what is not the case.
 
 The tradition has two sources, which arose independently and have never quite merged. [Charles Sanders Peirce](/positioning/persons/p/peirce/), working in the United States within logic and the theory of inquiry, built a *triadic* account of the sign and called the field "semiotic." [Ferdinand de Saussure](/positioning/persons/s/saussure/), working in Geneva within linguistics, built a *dyadic* account and projected a future science he called "semiology." Their two models of what a sign is — and the different worlds they opened, one reaching down into biology, the other across into culture — set the lines along which the whole subject has developed, and the division between them is the tradition's standing question.
 

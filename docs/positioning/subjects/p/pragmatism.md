@@ -1,15 +1,20 @@
 ---
 layout: default
-lastmod: 2026-06-14
+lastmod: 2026-12-22
 title: "Pragmatism"
 description: "Meaning by practical consequence, truth by convergence of inquiry — the tradition that refuses the spectator theory of knowledge."
+index_name: "Pragmatism"
+field: "philosophy"
+summary: "Pragmatism is the philosophical tradition that measures meaning by practical consequence and truth by what inquiry converges on, refusing the spectator theory of knowledge. Its principal names are Peirce, William James, Dewey and Rorty."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Pragmatism
 
 # Pragmatism
 
-The philosophical tradition that measures meaning by practical consequence and truth by what inquiry converges on. Pragmatism began in late nineteenth-century America with [Peirce](/positioning/persons/p/peirce/), was popularised by [William James](/positioning/persons/j/james/), developed into a philosophy of democracy and education by [Dewey](/positioning/persons/d/dewey/), and was revived in the late twentieth century by [Rorty](/positioning/persons/r/rorty/) as a thoroughgoing critique of representationalism.
+{% include subject-summary.html %}
+
+Pragmatism began in late nineteenth-century America with [Peirce](/positioning/persons/p/peirce/), was popularised by [William James](/positioning/persons/j/james/), developed into a philosophy of democracy and education by [Dewey](/positioning/persons/d/dewey/), and was revived in the late twentieth century by [Rorty](/positioning/persons/r/rorty/) as a thoroughgoing critique of representationalism.
 
 ---
 

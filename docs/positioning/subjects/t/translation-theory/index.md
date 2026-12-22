@@ -3,13 +3,18 @@ layout: default
 lastmod: 2026-12-22
 title: "Translation Theory"
 description: "Translation theory: what translation preserves and whose language it serves, from fidelity against freedom to equivalence and the translator's duty."
+index_name: "Translation theory"
+field: "translation studies, philosophy of language"
+summary: "Translation theory asks what it is to say in one language what was said in another: what is carried across, what is left behind, and whose language is served. Its questions run from word-for-word against sense-for-sense in Cicero and Jerome, through Schleiermacher's two methods and Benjamin's pure language, to the debates over equivalence. Later lines include the descriptive turn, skopos theory, foreignisation and domestication, untranslatability and machine translation."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Translation theory
 
 # Translation Theory
 
-Translation theory asks what it is to say in one language what was said in another: what is carried across, what is left behind, and whose language is served in the carrying. The practice is as old as contact between peoples, and its theory is nearly as old, since every translator has had to decide between the words and the sense. The discipline that now studies it, translation studies, took its name in the 1970s, but the questions it inherits run from Cicero's Rome, the sutra translators of China and the translators of Abbasid Baghdad through the German Romantics and twentieth-century linguistics and philosophy to the machine systems that now translate much of the world's text. Three conflicts organise the field and none has closed: fidelity against freedom, what equivalence between two texts could mean, and what a translator owes the foreign text, the home reader and the languages between them.
+{% include subject-summary.html %}
+
+The practice is as old as contact between peoples, and its theory is nearly as old, since every translator has had to decide between the words and the sense. The discipline that now studies it, translation studies, took its name in the 1970s, but the questions it inherits run from Cicero's Rome, the sutra translators of China and the translators of Abbasid Baghdad through the German Romantics and twentieth-century linguistics and philosophy to the machine systems that now translate much of the world's text. Three conflicts organise the field and none has closed: fidelity against freedom, what equivalence between two texts could mean, and what a translator owes the foreign text, the home reader and the languages between them.
 
 ## The branches
 

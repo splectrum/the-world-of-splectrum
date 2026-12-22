@@ -1,15 +1,20 @@
 ---
 layout: default
-lastmod: 2026-09-09
+lastmod: 2026-12-22
 title: "Phase Transitions"
 description: "Phase transitions: the Ising model, Landau theory, universality at critical points, the renormalisation group, and the Batterman–Butterfield dispute."
+index_name: "Phase transitions"
+field: "physics"
+summary: "Phase transitions are matter changing state: water boiling, iron magnetising, an alloy ordering. Physics distinguishes first-order transitions, with latent heat and coexisting phases, from continuous transitions, with their critical points, critical exponents and order parameters. Systems with little in common fall into a few universality classes, explained by the renormalisation group, and the limits involved are at the centre of the Batterman–Butterfield dispute over emergence and reduction."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Phase transitions
 
 # Phase Transitions
 
-Phase transitions are matter changing state: water boiling, iron magnetising, an alloy ordering. Physics distinguishes two kinds. First-order transitions — boiling among them — proceed by latent heat and coexistence: two phases side by side, an interface, an abrupt jump. Continuous transitions are stranger and became the field's central subject: as a critical point is approached — the temperature at which a ferromagnet loses its magnetism, the point where liquid and gas cease to differ — fluctuations grow to every scale, and quantities diverge in power-law fashion, characterised by *critical exponents*. An *order parameter* — magnetisation, density difference — goes continuously to zero, and the transition is marked by a change of symmetry rather than a jump. The field built around these phenomena, phase transitions and critical phenomena, produced what is widely regarded as among twentieth-century physics' most consequential findings about how levels of description relate.
+{% include subject-summary.html %}
+
+First-order transitions, boiling among them, show two phases side by side, an interface, an abrupt jump. Continuous transitions are stranger and became the field's central subject. At a critical point, such as the temperature at which a ferromagnet loses its magnetism or the point where liquid and gas cease to differ, fluctuations grow to every scale and quantities diverge by power laws, while the *order parameter*, a quantity such as magnetisation or a density difference, goes continuously to zero with a change of symmetry rather than jumping. The field built around these phenomena, phase transitions and critical phenomena, produced what is widely regarded as among twentieth-century physics' most consequential findings about how levels of description relate.
 
 ---
 

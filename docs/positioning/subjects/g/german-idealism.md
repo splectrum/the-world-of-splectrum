@@ -1,17 +1,20 @@
 ---
 layout: default
-lastmod: 2026-10-12
+lastmod: 2026-12-22
 title: "German idealism"
 description: "The movement that refused Kant's limits — Fichte, Schelling and Hegel overcoming the gap between subject and world, determination through negation."
+index_name: "German idealism"
+field: "philosophy"
+summary: "German idealism is the philosophical movement that arose in response to Kant's critical philosophy, spanning roughly 1780 to 1830. Fichte, Schelling and Hegel refused the limit Kant had drawn on knowledge and sought to overcome the gap between subject and world, and Spinoza's determination through negation, made dynamic, became the engine of their dialectic."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > German idealism
 
 # German idealism
 
-German idealism put the subject into the constitution of reality — and refused to leave a gap between mind and world. [Kant](/positioning/persons/k/kant/) had drawn the limit; the idealists dissolved it. [Fichte](/positioning/persons/f/fichte/)'s self-positing I — an act, not a substance — makes the I's distinguishing of itself from the not-I the starting point of everything else. [Hegel](/positioning/persons/h/hegel/)'s sublation (*Aufhebung*) — nothing simply left behind, everything at once cancelled, preserved and elevated — makes history the medium in which reason develops. And [Spinoza](/positioning/persons/s/spinoza/)'s determination through negation, which the idealists made dynamic, became the engine of the dialectic.
+{% include subject-summary.html %}
 
-The philosophical movement that arose in response to Kant's critical philosophy, spanning roughly 1780–1830. Behind it stands [Spinoza](/positioning/persons/s/spinoza/) — his substance monism and his principle that determination is negation were taken up by all the idealists, each transforming what Spinoza had cast as eternal into something historical and dynamic. Where Kant had drawn the limits of knowledge — the thing-in-itself forever beyond reach — [Fichte](/positioning/persons/f/fichte/), Schelling, and [Hegel](/positioning/persons/h/hegel/) refused the limit. Each in different ways sought to overcome the gap between subject and object, mind and world, knowledge and reality.
+German idealism put the subject into the constitution of reality. [Kant](/positioning/persons/k/kant/) had drawn the limit at the thing-in-itself, forever beyond reach; the idealists dissolved it, and the gap that [Fichte](/positioning/persons/f/fichte/), [Schelling](/positioning/persons/s/schelling/) and [Hegel](/positioning/persons/h/hegel/) each in different ways sought to overcome ran between subject and object, mind and world, knowledge and reality. Fichte's self-positing I — an act, not a substance — makes the I's distinguishing of itself from the not-I the starting point of everything else. Hegel's sublation (*Aufhebung*) — nothing simply left behind, everything at once cancelled, preserved and elevated — makes history the medium in which reason develops. Behind the movement stands [Spinoza](/positioning/persons/s/spinoza/) — his substance monism and his principle that determination is negation were taken up by all the idealists, each transforming what Spinoza had cast as eternal into something historical and dynamic.
 
 ---
 
