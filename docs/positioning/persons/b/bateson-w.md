@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-05-28
+lastmod: 2026-12-22
 title: "William Bateson (1861–1926)"
 description: "William Bateson, British biologist who coined 'genetics' and championed Mendel in England: the Mendelian-biometrician debate and discontinuous variation."
 ---
@@ -11,9 +11,9 @@ description: "William Bateson, British biologist who coined 'genetics' and champ
 
 William Bateson, the Cambridge biologist and champion of Mendelian heredity, was born on 8 August 1861 in Whitby, Yorkshire, England. His father William Henry Bateson was Master of St John's College, Cambridge. He was educated at Rugby School and St John's College, Cambridge (BA in natural sciences, 1883). His early research was on marine biology and embryology, including fieldwork in the steppe lakes of Central Asia studying the variation of the brine shrimp *Artemia* — work that turned his attention to the problem of variation in natural populations.
 
-*Materials for the Study of Variation* (1894) — Bateson's first major book — catalogued cases of discontinuous variation: cases where organisms differ from each other not by smooth gradations but by distinct, discrete differences (extra digits, reversed symmetry, duplicated segments). The book argued that discontinuous variation, not the continuous variation [Darwin](/positioning/persons/d/darwin/) emphasised, was the raw material of evolution. This put Bateson on a collision course with the biometricians before [Mendel](/positioning/persons/m/mendel/)'s rediscovery gave the dispute a genetic foundation.
+[*Materials for the Study of Variation*](#bateson-1894) (1894) — Bateson's first major book — catalogued cases of discontinuous variation: cases where organisms differ from each other not by smooth gradations but by distinct, discrete differences (extra digits, reversed symmetry, duplicated segments). The book argued that discontinuous variation, not the continuous variation [Darwin](/positioning/persons/d/darwin/) emphasised, was the raw material of evolution. This put Bateson on a collision course with the biometricians before [Mendel](/positioning/persons/m/mendel/)'s rediscovery gave the dispute a genetic foundation.
 
-After the 1900 rediscovery of Mendel's laws, Bateson became Mendel's principal English advocate. He translated Mendel's paper into English, conducted extensive breeding experiments confirming and extending Mendel's results, and defended Mendelian inheritance against the biometricians' objections with sustained, often intemperate, energy. He was appointed the first Professor of Genetics at Cambridge (1908) — the title of the chair reflecting the term he had coined. He resigned from Cambridge to become Director of the [John Innes Horticultural Institution](https://en.wikipedia.org/wiki/John_Innes_Centre) (1910–26), where he continued breeding experiments. He died on 8 February 1926 in Merton, London. His son was the anthropologist and cyberneticist [Gregory Bateson](/positioning/persons/b/bateson/).
+After the 1900 rediscovery of Mendel's laws, Bateson became Mendel's principal English advocate. He translated Mendel's paper into English, conducted extensive breeding experiments confirming and extending Mendel's results, and defended Mendelian inheritance against the biometricians' objections with sustained, often intemperate, energy. [*Mendel's Principles of Heredity: A Defence*](#bateson-1902) (1902) was the first major English-language defence of Mendelian genetics; [*Mendel's Principles of Heredity*](#bateson-1909) (1909) the expanded treatment, with Mendel's original paper in English translation. He was appointed the first Professor of Genetics at Cambridge (1908) — the title of the chair reflecting the term he had coined. He resigned from Cambridge to become Director of the [John Innes Horticultural Institution](https://en.wikipedia.org/wiki/John_Innes_Centre) (1910–26), where he continued breeding experiments. [*Problems of Genetics*](#bateson-1913) (1913) gathered his later reflections on heredity, variation, and the limits of the Mendelian framework. He died on 8 February 1926 in Merton, London. His son was the anthropologist and cyberneticist [Gregory Bateson](/positioning/persons/b/bateson/).
 
 ---
 
@@ -27,7 +27,7 @@ The debate, which ran from roughly 1900 to 1918, was the defining intellectual c
 
 **The institutional conflict.** Bateson used the journal *Reports to the Evolution Committee of the Royal Society* as his platform; Pearson used *Biometrika*. The Royal Society itself became a battleground: Pearson and Weldon blocked Bateson's papers; Bateson attacked Pearson's statistical methods. Weldon died suddenly in 1906, removing Bateson's most scientifically formidable opponent; Pearson continued the fight but increasingly from an institutional rather than a scientific position.
 
-**The resolution.** [Fisher](/positioning/persons/f/fisher/)'s 1918 paper "The Correlation Between Relatives on the Supposition of Mendelian Inheritance" demonstrated mathematically that continuous variation is exactly what Mendelian genetics predicts when many genes of small effect contribute to a trait. The biometricians were right that variation is continuous; the Mendelians were right that inheritance is particulate. The two are not in conflict. The resolution vindicated both sides' observations while undermining the theoretical framework each had built around them.
+**The resolution.** [Fisher](#fisher-1918)'s 1918 paper "The Correlation Between Relatives on the Supposition of Mendelian Inheritance" demonstrated mathematically that continuous variation is exactly what Mendelian genetics predicts when many genes of small effect contribute to a trait. The biometricians were right that variation is continuous; the Mendelians were right that inheritance is particulate. The two are not in conflict. The resolution vindicated both sides' observations while undermining the theoretical framework each had built around them.
 
 The evo-devo revolution of the late twentieth century — which showed that mutations in regulatory genes can produce large-scale morphological changes — has partially rehabilitated the importance of discontinuous variation in evolution, though not in the saltational form that Bateson and [de Vries](/positioning/persons/d/de-vries/) proposed.
 
@@ -39,12 +39,13 @@ Bateson championed Mendelian genetics but resisted the chromosome theory of inhe
 
 ---
 
-## Key works
+## References
 
-- *Materials for the Study of Variation Treated with Especial Regard to Discontinuity in the Origin of Species* (Macmillan, 1894) — discontinuous variation as the raw material of evolution
-- *Mendel's Principles of Heredity: A Defence* (Cambridge, 1902) — the first major English-language defence of Mendelian genetics
-- *Mendel's Principles of Heredity* (Cambridge, 1909) — the expanded treatment, with Mendel's original paper in English translation
-- *Problems of Genetics* (Yale, 1913) — later reflections on heredity, variation, and the limits of the Mendelian framework
+- <span id="bateson-1894"></span>**Bateson, William** (1894). [*Materials for the Study of Variation Treated with Especial Regard to Discontinuity in the Origin of Species*](https://archive.org/details/materialsforstud00bateuoft). London: Macmillan.
+- <span id="bateson-1902"></span>**Bateson, William** (1902). [*Mendel's Principles of Heredity: A Defence*](https://archive.org/details/mendelsprinciple02bate). Cambridge: Cambridge University Press.
+- <span id="bateson-1909"></span>**Bateson, William** (1909). [*Mendel's Principles of Heredity*](https://archive.org/details/mendelsprinciple00bate). Cambridge: Cambridge University Press.
+- <span id="bateson-1913"></span>**Bateson, William** (1913). [*Problems of Genetics*](https://archive.org/details/problemsofgeneti00bate). New Haven: Yale University Press.
+- <span id="fisher-1918"></span>**[Fisher, R. A.](/positioning/persons/f/fisher/)** (1918). [The correlation between relatives on the supposition of Mendelian inheritance](https://doi.org/10.1017/S0080456800012163). *Transactions of the Royal Society of Edinburgh* 52(2): 399–433.
 
 ---
 

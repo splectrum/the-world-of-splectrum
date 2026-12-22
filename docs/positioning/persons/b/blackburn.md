@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-07-03
+lastmod: 2026-12-22
 title: "Simon Blackburn (1944–)"
 description: "Blackburn's quasi-realism starts from attitudes, not facts, and earns back the right to talk of moral truth from inside the practice."
 ---
@@ -9,13 +9,13 @@ description: "Blackburn's quasi-realism starts from attitudes, not facts, and ea
 
 # Simon Blackburn (1944–)
 
-[Simon Blackburn](https://en.wikipedia.org/wiki/Simon_Blackburn), the British moral philosopher of quasi-realism, was educated at Cambridge and held chairs at Oxford (as a Fellow of Pembroke College), the University of North Carolina at Chapel Hill, and Cambridge, where he was Professor of Philosophy until 2011. His technical work is gathered in *Spreading the Word* (1984), *Essays in Quasi-Realism* (1993), and *Ruling Passions* (1998), the fullest statement of the position. He is also among the most successful philosophical popularisers of his generation — *Think* (1999), *Being Good* (2001), and *Lust* (2004) reached a wide general readership, and he edited the *Oxford Dictionary of Philosophy*.
+[Simon Blackburn](https://en.wikipedia.org/wiki/Simon_Blackburn), the British moral philosopher of quasi-realism, was educated at Cambridge and held chairs at Oxford (as a Fellow of Pembroke College), the University of North Carolina at Chapel Hill, and Cambridge, where he was Professor of Philosophy until 2011. His technical work is gathered in [*Spreading the Word*](#blackburn-1984) (1984), [*Essays in Quasi-Realism*](#blackburn-1993) (1993), and [*Ruling Passions*](#blackburn-1998) (1998), the fullest statement of the position. He is also among the most successful philosophical popularisers of his generation — [*Think*](#blackburn-1999) (1999), [*Being Good*](#blackburn-2001) (2001), and [*Lust*](#blackburn-2004) (2004) reached a wide general readership, and he edited the [*Oxford Dictionary of Philosophy*](#blackburn-1994).
 
 ---
 
 ## Key concepts
 
-**Projectivism.** Inherited from [Hume](/positioning/persons/h/hume/): the mind "gilds and stains" the world with sentiments drawn from feeling, and we then experience value as though it were a feature of things themselves. Moral qualities are projections of our attitudes onto conduct and character, not properties discovered in them. Blackburn takes projectivism as the honest starting point and treats the appearance of objectivity as something to be explained rather than taken at face value. He stands in the expressivist line that runs from Hume through the emotivists, and alongside [Bernard Williams](/positioning/persons/w/williams-b/) among the British moral philosophers who took ethics away from the theory-building of the mid-century.
+**Projectivism.** Inherited from [Hume](#hume-1751), for whom taste "has a productive faculty, and gilding or staining all natural objects with the colours, borrowed from internal sentiment, raises in a manner a new creation": we then experience value as though it were a feature of things themselves. Moral qualities are projections of our attitudes onto conduct and character, not properties discovered in them. Blackburn takes projectivism as the honest starting point and treats the appearance of objectivity as something to be explained rather than taken at face value. He stands in the expressivist line that runs from Hume through the emotivists, and alongside [Bernard Williams](/positioning/persons/w/williams-b/) among the British moral philosophers who took ethics away from the theory-building of the mid-century.
 
 **Quasi-realism.** The programme's core move. If moral thought only expresses attitudes, it should — on the face of it — lack the trappings of fact-stating discourse: truth, knowledge, doubt, proof, the ability to embed in conditionals. Quasi-realism argues that the practice earns those trappings anyway. Once attitudes are held toward attitudes, disciplined by consistency and by the demand to stand up under scrutiny, the practice generates its own standards of correctness — and the realist-sounding talk is licensed by what the practice constitutively involves, not by a property the world supplies. The realist and the quasi-realist may end up saying the same things; they differ on what entitles the saying. Blackburn holds that the genealogy matters — that beginning from attitudes rather than facts remains a substantive claim about what moral thought *is*, however much surface vocabulary is recovered.
 
@@ -35,12 +35,16 @@ The companion worry is *creeping minimalism*. To earn back moral truth, knowledg
 
 ---
 
-## Key works
+## References
 
-- [*Spreading the Word*](https://en.wikipedia.org/wiki/Spreading_the_Word) (1984) — the first full statement of projectivism and quasi-realism
-- *Essays in Quasi-Realism* (1993) — collected papers refining the programme and answering the Frege–Geach challenge
-- *Ruling Passions* (1998) — the mature theory of practical reason and moral judgement
-- *Think* (1999) — the widely read introduction to philosophy
+- <span id="blackburn-1984"></span>**Blackburn, Simon** (1984). *Spreading the Word: Groundings in the Philosophy of Language*. Oxford: Clarendon Press.
+- <span id="blackburn-1993"></span>**Blackburn, Simon** (1993). [*Essays in Quasi-Realism*](https://doi.org/10.1093/oso/9780195080414.001.0001). New York: Oxford University Press.
+- <span id="blackburn-1994"></span>**Blackburn, Simon** (1994). *The Oxford Dictionary of Philosophy*. Oxford: Oxford University Press.
+- <span id="blackburn-1998"></span>**Blackburn, Simon** (1998). [*Ruling Passions: A Theory of Practical Reasoning*](https://doi.org/10.1093/oso/9780198247852.001.0001). Oxford: Clarendon Press.
+- <span id="blackburn-1999"></span>**Blackburn, Simon** (1999). *Think: A Compelling Introduction to Philosophy*. Oxford: Oxford University Press.
+- <span id="blackburn-2001"></span>**Blackburn, Simon** (2001). *Being Good: A Short Introduction to Ethics*. Oxford: Oxford University Press.
+- <span id="blackburn-2004"></span>**Blackburn, Simon** (2004). *Lust*. New York: Oxford University Press.
+- <span id="hume-1751"></span>**[Hume, David](/positioning/persons/h/hume/)** (1751). *An Enquiry Concerning the Principles of Morals*. London: A. Millar. Quoted from the 1777 edition, Appendix I, [Project Gutenberg](https://www.gutenberg.org/ebooks/4320).
 
 ---
 

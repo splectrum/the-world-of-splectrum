@@ -2,7 +2,7 @@
 layout: default
 title: "Per Bak (1948–2002)"
 description: "Danish physicist of self-organized criticality and the sand-pile model: systems driven to critical states where cascades of any size occur."
-lastmod: 2026-05-25
+lastmod: 2026-12-22
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Bak
@@ -13,7 +13,7 @@ Per Bak, the physicist of self-organized criticality and the sand-pile model, wa
 
 ## Self-organized criticality
 
-The foundational paper: Bak, Tang, and Wiesenfeld, "Self-organized criticality: An explanation of the 1/f noise" (*Physical Review Letters*, 1987). The observation: many natural systems produce power-law distributions — the frequency of an event is inversely related to its size, with no characteristic scale. Earthquakes follow the Gutenberg-Richter law; species extinctions show similar scaling; electrical noise in many systems follows a 1/f spectrum. The question: why are power laws so common?
+The foundational paper: [Bak, Tang, and Wiesenfeld](#bak-1987), "Self-organized criticality: An explanation of the 1/f noise" (*Physical Review Letters*, 1987). The extended treatment followed as ["Self-organized criticality"](#bak-1988) (*Physical Review A*, 1988). The observation: many natural systems produce power-law distributions — the frequency of an event is inversely related to its size, with no characteristic scale. Earthquakes follow the Gutenberg-Richter law; species extinctions show similar scaling; electrical noise in many systems follows a 1/f spectrum. The question: why are power laws so common?
 
 The answer Bak proposed: these systems have self-organized to a critical state — the boundary between ordered and disordered behaviour. At criticality, correlations extend across the entire system, and perturbations of any size can propagate. The system reaches this state through its own dynamics, without external tuning — hence "self-organized." Classical statistical mechanics had studied criticality as a phenomenon that occurs at specific parameter values (temperature at a phase transition); Bak's claim was that extended dissipative systems are attracted to criticality as a dynamical attractor.
 
@@ -25,7 +25,7 @@ The sand-pile model is not a simulation of a literal sand pile — real sand pil
 
 ## How Nature Works
 
-*How Nature Works: The Science of Self-Organized Criticality* (Copernicus/Springer, 1996) is Bak's synthesis. The book extends self-organized criticality from the sand pile to earthquakes (the Gutenberg-Richter law as a consequence of fault networks at criticality), biological evolution (extinction cascades as critical avalanches in ecosystems), economics (market crashes as critical phenomena), and neural activity (the brain operating near criticality to maximise its dynamic range).
+[*How Nature Works: The Science of Self-Organized Criticality*](#bak-1996) (Copernicus/Springer, 1996) is Bak's synthesis. The book extends self-organized criticality from the sand pile to earthquakes (the Gutenberg-Richter law as a consequence of fault networks at criticality), biological evolution (extinction cascades as critical avalanches in ecosystems), economics (market crashes as critical phenomena), and neural activity (the brain operating near criticality to maximise its dynamic range).
 
 The tone is characteristically assertive. Bak presents self-organized criticality not as one explanatory framework among others but as the fundamental mechanism behind a wide class of natural phenomena. The breadth of the claim is part of its appeal and part of what makes it contested.
 
@@ -41,11 +41,11 @@ Self-organized criticality generated enormous interest and significant pushback.
 
 The concept has nonetheless become part of the standard vocabulary in statistical physics, geophysics, and neuroscience. The debate is about scope and specificity, not about whether self-organized criticality is a real phenomenon.
 
-## Key works
+## References
 
-- "Self-organized criticality: An explanation of the 1/f noise" (with Tang and Wiesenfeld, *Physical Review Letters*, 1987) — the founding paper.
-- "Self-organized criticality" (with Tang and Wiesenfeld, *Physical Review A*, 1988) — the extended treatment.
-- *How Nature Works: The Science of Self-Organized Criticality* (Copernicus/Springer, 1996) — the synthesis: sand piles to earthquakes, extinctions, economics, and the brain.
+- <span id="bak-1987"></span>**Bak, Per**, [Chao Tang](https://en.wikipedia.org/wiki/Tang_Chao_(physicist)) and [Kurt Wiesenfeld](https://en.wikipedia.org/wiki/Kurt_Wiesenfeld) (1987). [Self-organized criticality: an explanation of the 1/f noise](https://doi.org/10.1103/PhysRevLett.59.381). *Physical Review Letters* 59(4): 381–384.
+- <span id="bak-1988"></span>**Bak, Per**, [Chao Tang](https://en.wikipedia.org/wiki/Tang_Chao_(physicist)) and [Kurt Wiesenfeld](https://en.wikipedia.org/wiki/Kurt_Wiesenfeld) (1988). [Self-organized criticality](https://doi.org/10.1103/PhysRevA.38.364). *Physical Review A* 38(1): 364–374.
+- <span id="bak-1996"></span>**Bak, Per** (1996). [*How Nature Works: The Science of Self-Organized Criticality*](https://doi.org/10.1007/978-1-4757-5426-1). New York: Copernicus/Springer.
 
 ---
 

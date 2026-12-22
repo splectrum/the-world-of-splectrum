@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-05-15
+lastmod: 2026-12-22
 title: "Robert Brandom (1950–)"
 description: "Brandom replaced representation with inference — meaning is what follows from what you say, not what your words stand for."
 ---
@@ -9,7 +9,7 @@ description: "Brandom replaced representation with inference — meaning is what
 
 # Robert Brandom (1950–)
 
-[Robert Brandom](https://en.wikipedia.org/wiki/Robert_Brandom), the Pittsburgh philosopher of inferentialism, was born in 1950. He is a student of [Rorty](/positioning/persons/r/rorty/) and heir to the Sellarsian tradition. He sits alongside [Wittgenstein](/positioning/persons/w/wittgenstein/), [Sellars](/positioning/persons/s/sellars/), and Rorty in the non-representational tradition. His career has been a sustained effort to work out what language looks like once you stop thinking of it as representation. The flagship project — *Making It Explicit* (1994), followed by the compact *Articulating Reasons* (2000) — took over a decade to write and runs to nearly eight hundred pages. *A Spirit of Trust* (2019) extends the framework into a reading of [Hegel](/positioning/persons/h/hegel/)'s *Phenomenology of Spirit* as a theory of recollective rationality.
+[Robert Brandom](https://en.wikipedia.org/wiki/Robert_Brandom), the Pittsburgh philosopher of inferentialism, was born in 1950. He is a student of [Rorty](/positioning/persons/r/rorty/) and heir to the Sellarsian tradition. He sits alongside [Wittgenstein](/positioning/persons/w/wittgenstein/), [Sellars](/positioning/persons/s/sellars/), and Rorty in the non-representational tradition. His career has been a sustained effort to work out what language looks like once you stop thinking of it as representation. The flagship project — [*Making It Explicit*](#brandom-1994) (1994), followed by the compact [*Articulating Reasons*](#brandom-2000) (2000) — took over a decade to write and runs to nearly eight hundred pages. [*Between Saying and Doing*](#brandom-2008) (2008) carries inferentialism to the relation between meaning and use. [*A Spirit of Trust*](#brandom-2019) (2019) extends the framework into a reading of [Hegel](/positioning/persons/h/hegel/)'s *Phenomenology of Spirit* as a theory of recollective rationality.
 
 ---
 
@@ -23,16 +23,16 @@ description: "Brandom replaced representation with inference — meaning is what
 
 **Expressive rationality.** Logic does not impose rules on thought from above — it makes explicit what is already implicit in discursive practice. Logical vocabulary (conditionals, negation, quantifiers) lets us say what we are already doing when we make inferences. Logic is expressive, not prescriptive.
 
-**Recollective rationality.** In *A Spirit of Trust*, Brandom reads Hegel's *Phenomenology* as a theory of how communities revise their norms by looking back at what they have done. Understanding is retrospective: we come to grasp what our commitments were by seeing where they led. The tradition is not a fixed inheritance but something continually reinterpreted in light of its consequences.
+**Recollective rationality.** In [*A Spirit of Trust*](#brandom-2019), Brandom reads Hegel's *Phenomenology* as a theory of how communities revise their norms by looking back at what they have done. Understanding is retrospective: we come to grasp what our commitments were by seeing where they led. The tradition is not a fixed inheritance but something continually reinterpreted in light of its consequences.
 
 ---
 
-## Key works
+## References
 
-- [*Making It Explicit*](https://en.wikipedia.org/wiki/Making_It_Explicit) (1994) — inferentialism, deontic scorekeeping, the normative structure of discourse
-- [*Articulating Reasons*](https://en.wikipedia.org/wiki/Articulating_Reasons) (2000) — compact introduction to the inferentialist programme
-- [*Between Saying and Doing*](https://en.wikipedia.org/wiki/Between_Saying_and_Doing) (2008) — extending inferentialism to the relation between meaning and use
-- [*A Spirit of Trust*](https://en.wikipedia.org/wiki/A_Spirit_of_Trust) (2019) — Hegel's *Phenomenology* read through the inferentialist lens, recollective rationality
+- <span id="brandom-1994"></span>**Brandom, Robert** (1994). [*Making It Explicit: Reasoning, Representing, and Discursive Commitment*](https://archive.org/details/makingitexplicit0000bran). Cambridge, MA: Harvard University Press (linked: the 1998 printing).
+- <span id="brandom-2000"></span>**Brandom, Robert** (2000). [*Articulating Reasons: An Introduction to Inferentialism*](https://doi.org/10.4159/9780674028739). Cambridge, MA: Harvard University Press.
+- <span id="brandom-2008"></span>**Brandom, Robert** (2008). [*Between Saying and Doing: Towards an Analytic Pragmatism*](https://doi.org/10.1093/acprof:oso/9780199542871.001.0001). Oxford: Oxford University Press.
+- <span id="brandom-2019"></span>**Brandom, Robert** (2019). [*A Spirit of Trust: A Reading of Hegel's Phenomenology*](https://doi.org/10.4159/9780674239067). Cambridge, MA: Belknap Press of Harvard University Press.
 
 ---
 
