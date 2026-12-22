@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-21
+lastmod: 2026-12-22
 title: "Willard Van Orman Quine (1908–2000)"
 description: "Willard Van Orman Quine, American philosopher, rejected two dogmas of empiricism for a web of belief and argued that translation is indeterminate."
 ---
@@ -29,7 +29,7 @@ The positive alternative is **holism**: the unit of empirical significance is no
 
 ## Ontological relativity
 
-*Word and Object* (1960) develops the **indeterminacy of [translation](/positioning/subjects/t/translation-theory/)**: given all possible evidence (the totality of speech dispositions of a linguistic community), there is no fact of the matter about which translation of a foreign language is the correct one. Multiple incompatible translation manuals can fit all the evidence equally well. This is not a practical limitation (translation is hard) but a principled indeterminacy (there is no fact to be right about). [Davidson](https://plato.stanford.edu/entries/davidson/) took the indeterminacy of translation in a different direction — radical interpretation rather than radical translation.
+*Word and Object* (1960) develops the **indeterminacy of [translation](/positioning/subjects/t/translation-theory/)**: given all possible evidence (the totality of speech dispositions of a linguistic community), there is no fact of the matter about which translation of a foreign language is the correct one. Multiple incompatible translation manuals can fit all the evidence equally well. This is not a practical limitation (translation is hard) but a principled indeterminacy (there is no fact to be right about). [Davidson](/positioning/persons/d/davidson/) took the indeterminacy of translation in a different direction — radical interpretation rather than radical translation.
 
 The *Stanford Encyclopedia*'s Quine entry (Hylton and Kemp 2023) separates two kinds. The **indeterminacy of reference**, also called the inscrutability of reference or ontological relativity, concerns what single terms pick out; in the example of *Word and Object*, the native's "gavagai" may be rendered "rabbit" or "undetached rabbit part". Quine held, as the entry quotes him (1986), that the argument from proxy functions amounts to a "trivial proof" of it. The **holophrastic indeterminacy** concerns the import of whole sentences; for it "there is also nothing resembling a proof; in some late works, indeed, Quine refers to it as a 'conjecture'". Quine's criterion was behavioural: "Success in communication is judged by smoothness of conversation, by frequent predictability of verbal and nonverbal reactions, and by coherence and plausibility of native testimony" (1990), as the entry quotes it. Some philosophers, the entry reports, hold the idea absurd or an extreme scepticism about whether we ever understand one another, [Searle](/positioning/persons/s/searle/) (1987) among them; [Dagfinn Føllesdal](https://en.wikipedia.org/wiki/Dagfinn_F%C3%B8llesdal) (1990) replied.
 

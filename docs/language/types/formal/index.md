@@ -1,8 +1,8 @@
 ---
 layout: default
-lastmod: 2026-05-12
+lastmod: 2026-12-22
 title: "Formal languages"
-description: "Formal languages such as logic, set theory, type theory and formal grammars, where rules fix meaning: specification, compositionality, axioms."
+description: "Formal languages such as logic, set theory, type theory and formal grammars, where rules fix form and meaning: specification, compositionality, systems."
 ---
 
 [Home](/) > [Language](/language/) > [Language types](/language/types/) > Formal languages
@@ -19,10 +19,10 @@ Formal languages are defined: what expressions are well-formed, how they combine
 
 Meaning composes from parts. A formula's meaning is determined by the meanings of its components and how they're combined. This property is what lets formal languages scale — large expressions are understood through their structure.
 
-## Axiomatic base
+## Language and system
 
-Formal languages rest on axioms — primitive terms and rules accepted as starting points. The axioms are chosen, not derived. What follows from them is developed within the language.
+A formal language fixes its symbols and the rules for forming expressions. What is asserted in it is a further step: a deductive system built in the language adds axioms, starting points that are chosen, not derived, and rules for drawing conclusions from them. One language can carry many systems, each with its own axioms.
 
 ## Relation to natural languages
 
-Formal languages are not replacements for natural languages. They are distillations — specific aspects of natural language made precise at the cost of expressive range. A formal language captures some structure cleanly by setting aside everything else natural language carries.
+How formal languages relate to natural ones is read in more than one way: as showing the logical form beneath ordinary sentences, as replacing them where precision is needed, or as mathematical models of them; the readings are set out under [natural and formal languages](/positioning/subjects/l/language/formal-languages/natural-and-formal-languages/). On every reading, a formal language makes some structure exact at the cost of the range natural language carries.

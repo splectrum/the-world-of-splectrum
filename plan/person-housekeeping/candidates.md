@@ -4,11 +4,10 @@ Jules, 2026-12-22: keep a list of strong and weak candidates. Who earns a page s
 
 Reckoning: the site has 325 person pages (2026-12-22). None of the names below has one; each is linked to Wikipedia through its reference entry until decided.
 
-## Strong (13)
+## Strong (12)
 
 Importance of their own to SPLectrum's subjects, or principal of a subject the site holds.
 
-- **Donald Davidson** — truth-conditional semantics, radical interpretation, the scheme argument, "no such thing as a language"; named on seven pages. *How words mean*, pluralism.
 - **Alfred Tarski** — the semantic conception of truth, object language and meta-language; a section on *Natural and formal languages*, the base of Davidson's semantics.
 - **Saul Kripke** — names and rigid designation, the causal theory, the rule-following reading of Wittgenstein. *How words mean*.
 - **Paul Grice** — speaker meaning and the Cooperative Principle. *How words mean*, the linguistics landing (pragmatics).
@@ -65,7 +64,7 @@ Extracted from the research notes and plans of strands not yet built. Many are c
 
 ### Strong from the language coverage check (2026-12-22): on Thursday's programme
 
-From `submissions/language-coverage-deep-research.md` and the language improvement plan (`plan/language/language-meta-subject.md` §17). Jules, 2026-12-22: the improvement plan is to be done, so these go straight onto the new-persons list; each page's own research round confirms the principal (some names rest on the report's background knowledge).
+From `plan/improvement-reports/language-coverage.md` and the language improvement plan (`plan/language/language-meta-subject.md` §17). Jules, 2026-12-22: the improvement plan is to be done, so these go straight onto the new-persons list; each page's own research round confirms the principal (some names rest on the report's background knowledge).
 
 - Language in society: Dell Hymes, John Gumperz.
 - Writing and literacy: Walter Ong.

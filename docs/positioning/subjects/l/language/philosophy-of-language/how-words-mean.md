@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-21
+lastmod: 2026-12-22
 title: "How Words Mean"
 description: "How words mean: sense and reference, descriptions and names, externalism, truth conditions, meaning as use, speech acts, speaker meaning, indeterminacy."
 ---
@@ -58,10 +58,10 @@ Meaning holism, in [Henry Jackman](#jackman-2026)'s *Stanford Encyclopedia* entr
 - <span id="brandom-1994"></span>**[Brandom, Robert](/positioning/persons/b/brandom/)** (1994). [*Making It Explicit: Reasoning, Representing, and Discursive Commitment*](https://archive.org/details/makingitexplicit0000bran). Cambridge, MA: Harvard University Press (linked: the 1998 printing).
 - <span id="brandom-2000"></span>**[Brandom, Robert](/positioning/persons/b/brandom/)** (2000). [*Articulating Reasons: An Introduction to Inferentialism*](https://doi.org/10.4159/9780674028739). Cambridge, MA: Harvard University Press.
 - <span id="burge-1979"></span>**[Burge, Tyler](https://en.wikipedia.org/wiki/Tyler_Burge)** (1979). [Individualism and the mental](https://doi.org/10.1111/j.1475-4975.1979.tb00374.x). *Midwest Studies in Philosophy* 4: 73–121.
-- <span id="davidson-1967"></span>**[Davidson, Donald](https://en.wikipedia.org/wiki/Donald_Davidson_%28philosopher%29)** (1967). [Truth and meaning](https://doi.org/10.1007/BF00485035). *Synthese* 17(1): 304–323.
-- <span id="davidson-1973"></span>**[Davidson, Donald](https://en.wikipedia.org/wiki/Donald_Davidson_%28philosopher%29)** (1973). [Radical interpretation](https://doi.org/10.1111/j.1746-8361.1973.tb00623.x). *Dialectica* 27(3–4): 313–328.
-- <span id="davidson-1974"></span>**[Davidson, Donald](https://en.wikipedia.org/wiki/Donald_Davidson_%28philosopher%29)** (1974). [On the very idea of a conceptual scheme](https://doi.org/10.2307/3129898). *Proceedings and Addresses of the American Philosophical Association* 47: 5–20.
-- <span id="davidson-1986"></span>**[Davidson, Donald](https://en.wikipedia.org/wiki/Donald_Davidson_%28philosopher%29)** (1986). A nice derangement of epitaphs. In Ernest LePore (ed.), *Truth and Interpretation: Perspectives on the Philosophy of Donald Davidson*. Oxford: Blackwell.
+- <span id="davidson-1967"></span>**[Davidson, Donald](/positioning/persons/d/davidson/)** (1967). [Truth and meaning](https://doi.org/10.1007/BF00485035). *Synthese* 17(1): 304–323.
+- <span id="davidson-1973"></span>**[Davidson, Donald](/positioning/persons/d/davidson/)** (1973). [Radical interpretation](https://doi.org/10.1111/j.1746-8361.1973.tb00623.x). *Dialectica* 27(3–4): 313–328.
+- <span id="davidson-1974"></span>**[Davidson, Donald](/positioning/persons/d/davidson/)** (1974). [On the very idea of a conceptual scheme](https://doi.org/10.2307/3129898). *Proceedings and Addresses of the American Philosophical Association* 47: 5–20.
+- <span id="davidson-1986"></span>**[Davidson, Donald](/positioning/persons/d/davidson/)** (1986). A nice derangement of epitaphs. In Ernest LePore (ed.), *Truth and Interpretation: Perspectives on the Philosophy of Donald Davidson*, 433–446. Oxford: Blackwell. Reprinted in [*Truth, Language, and History*](https://doi.org/10.1093/019823757x.003.0007), 89–108. Oxford: Clarendon Press, 2005.
 - <span id="davis-2024"></span>**[Davis, Wayne](https://en.wikipedia.org/wiki/Wayne_A._Davis_%28philosopher%29)** (2024). [Implicature](https://plato.stanford.edu/entries/implicature/). *Stanford Encyclopedia of Philosophy* (first published 6 May 2005; substantive revision 10 January 2024).
 - <span id="donnellan-1966"></span>**[Donnellan, Keith S.](https://en.wikipedia.org/wiki/Keith_Donnellan)** (1966). [Reference and definite descriptions](https://doi.org/10.2307/2183143). *The Philosophical Review* 75(3): 281–304.
 - <span id="dummett-1973"></span>**[Dummett, Michael](https://en.wikipedia.org/wiki/Michael_Dummett)** (1973). [*Frege: Philosophy of Language*](https://archive.org/details/fregephilosophyo0000dumm). New York: Harper & Row.

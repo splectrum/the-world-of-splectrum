@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-21
+lastmod: 2026-12-22
 title: "Hilary Putnam (1926–2016)"
 description: "American philosopher: internal realism, conceptual relativity, the collapse of the fact/value dichotomy, the brain in a vat, and his turn to pragmatism."
 ---
@@ -43,7 +43,7 @@ The alternative Putnam developed is internal realism: truth and reference are de
 
 **Conceptual relativity.** The concept that makes the position work. Putnam's favourite example: consider a world with three individuals — A, B, C. How many objects are in this world? The answer depends on the conceptual scheme. A mereologist who counts sums as objects gets seven (A, B, C, A+B, A+C, B+C, A+B+C). A philosopher who counts only individuals gets three. Both descriptions are correct; neither is privileged; they are not competing answers to the same question but answers to different questions framed by different schemes. Conceptual relativity is not the claim that truth is relative — it is the claim that the question "how many objects exist?" has no scheme-independent answer.
 
-**The debate with [Donald Davidson](https://en.wikipedia.org/wiki/Donald_Davidson_(philosopher)).** Davidson's "On the Very Idea of a Conceptual Scheme" (1974) argued that the notion of alternative conceptual schemes is incoherent — that we cannot make sense of a language we cannot translate, and that apparent incommensurability is always resolvable. This is a direct challenge to Putnam's position. Putnam responded by distinguishing conceptual relativity (different but mutually translatable descriptions) from conceptual incommensurability (untranslatable frameworks). Conceptual relativity does not require untranslatability — it only requires that different schemes carve the world differently and that neither carving is uniquely correct. The debate is unresolved and structurally significant: it turns on whether plurality of description is a genuine feature of reality or an artefact of our notation.
+**The debate with [Donald Davidson](/positioning/persons/d/davidson/).** Davidson's "On the Very Idea of a Conceptual Scheme" (1974) argued that the notion of alternative conceptual schemes is incoherent: failure to translate is evidence not of a radically different scheme but of the absence of a language. This is a direct challenge to Putnam's position. Putnam responded by distinguishing conceptual relativity (different but mutually translatable descriptions) from conceptual incommensurability (untranslatable frameworks). Conceptual relativity does not require untranslatability — it only requires that different schemes carve the world differently and that neither carving is uniquely correct.
 
 ---
 

@@ -4,6 +4,7 @@
 
 - **`submissions/`** — captures of discussion and discussion findings not yet placed: an idea from the author, a review synthesis, a capture before research. One file per piece of work.
 - **`plan/<topic>/`** — plan documents and research notes for a topic being built. One folder per topic, named in `scheduled-tasks.md`.
+- **`plan/improvement-reports/`** — the improvement reports from deep research on the meta subjects (Jules, 2026-12-22): one report per meta subject (`<subject>-coverage.md` for a built one, `<subject>-scoping.md` for a planned one), the research notes behind them in `deep-research/`. Each report's improvement plan goes into the meta subject's own plan file, to be done.
 - Research notes and captures stand alone (`process/working-rules.md` § Working documents). The only linking layer is `scheduled-tasks.md`.
 - When the work a note served is done, the note is removed (on Jules's word); git keeps it.
 

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-19
+lastmod: 2026-12-22
 title: "SPLectrum Glossary"
 description: "SPLectrum's own vocabulary in one place: the seed, Reality, language and cognition, and positioning, with the terms it borrows."
 ---
@@ -83,7 +83,7 @@ SPLectrum's own vocabulary, across the [seed](/seed/), [Reality](/reality/), lan
 
 <span id="medium">**Medium**</span> *(seed, P2)* — Language as the carrier encoding: the expression layer, like natural language with its grammar. It is a line, in time or of written symbols: what is expressed is turned into a sequence, one after the other. It carries whatever is modulated onto it. [Language games](#language-game) ride on it; a voice, own or shared, is a modulation on top of it.
 
-<span id="metalanguage">**Metalanguage**</span> *(seed)* — What the seed principles are: a small set of common principles about how any position comes to be statable. A language within the medium, not above the others.
+<span id="metalanguage">**Metalanguage**</span> — A language used to describe something else: another language (its object language), a structure such as a data format or model, or a framework within which languages operate.
 
 <span id="metaphysics">**Metaphysics, the five pillars**</span> *(reality)* — SPLectrum's account of reality, built through [disclosure](#disclosure), not derivation: epistemology, ontology, aesthetics, ethics and politics, in two realms, [realisation](#realm-of-realisation) and [coexistence](#realm-of-coexistence).
 

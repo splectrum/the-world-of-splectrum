@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-10-24
+lastmod: 2026-12-22
 title: "Metaphilosophy: The End of Philosophy"
 description: "Claims that philosophy has ended or should end, from Hegel and Comte to Heidegger and Rorty: the word each uses, what ends, and what carries on."
 ---
@@ -43,7 +43,7 @@ Most of the announcements name a successor: for Comte positive philosophy, for H
 
 ## End or transformation
 
-The field's own frame for the debate is the title of *After Philosophy: End or Transformation?* (eds. Kenneth Baynes, James Bohman and Thomas McCarthy, MIT Press, 1987). The editors place [Rorty](/positioning/persons/r/rorty/), [Lyotard](/positioning/persons/l/lyotard/), [Michel Foucault](https://en.wikipedia.org/wiki/Michel_Foucault) and [Derrida](/positioning/persons/d/derrida/) under "The End of Philosophy", and ten others in two "Transformation" parts: [Donald Davidson](https://en.wikipedia.org/wiki/Donald_Davidson_(philosopher)), [Michael Dummett](https://en.wikipedia.org/wiki/Michael_Dummett), [Putnam](/positioning/persons/p/putnam/), [Karl-Otto Apel](https://en.wikipedia.org/wiki/Karl-Otto_Apel) and [Habermas](/positioning/persons/h/habermas/) in one; [Gadamer](/positioning/persons/g/gadamer/), [Ricoeur](/positioning/persons/r/ricoeur/), [MacIntyre](/positioning/persons/m/macintyre/), [Hans Blumenberg](https://en.wikipedia.org/wiki/Hans_Blumenberg) and [Charles Taylor](/positioning/persons/t/taylor/) in the other.
+The field's own frame for the debate is the title of *After Philosophy: End or Transformation?* (eds. Kenneth Baynes, James Bohman and Thomas McCarthy, MIT Press, 1987). The editors place [Rorty](/positioning/persons/r/rorty/), [Lyotard](/positioning/persons/l/lyotard/), [Michel Foucault](https://en.wikipedia.org/wiki/Michel_Foucault) and [Derrida](/positioning/persons/d/derrida/) under "The End of Philosophy", and ten others in two "Transformation" parts: [Davidson](/positioning/persons/d/davidson/), [Michael Dummett](https://en.wikipedia.org/wiki/Michael_Dummett), [Putnam](/positioning/persons/p/putnam/), [Karl-Otto Apel](https://en.wikipedia.org/wiki/Karl-Otto_Apel) and [Habermas](/positioning/persons/h/habermas/) in one; [Gadamer](/positioning/persons/g/gadamer/), [Ricoeur](/positioning/persons/r/ricoeur/), [MacIntyre](/positioning/persons/m/macintyre/), [Hans Blumenberg](https://en.wikipedia.org/wiki/Hans_Blumenberg) and [Charles Taylor](/positioning/persons/t/taylor/) in the other.
 
 ---
 
