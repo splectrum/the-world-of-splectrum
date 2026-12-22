@@ -2,6 +2,11 @@
 
 Jules, 2026-12-21: extra usage until the free reset on Friday morning, so Thursday runs as many tasks as possible. Pilots on Tuesday morning (2026-12-22), after the language work in progress; their briefs and batch lists are written here before Thursday, so Thursday is pure execution. No scheduled jobs: Jules opens the session. Every batch gets its own cold review; commits on Jules's word.
 
+**Where it stands (2026-12-22, after the language round was committed and deployed, ddfeb0c):** next is the pilots, not yet started:
+1. **References pilot:** three person pages and one subject page converted to the References rule (`process/page-structure.md`; Key works dissolved into References, names tied to works routed through entries). One page run on Fable 5.2 and one on Opus 5.5, to settle the model for the sweep. Jules checks the result; then the brief and the batch list (about 12–15 batches, disjoint files) are written into section 2.
+2. **Subjects pilot:** the index design (how `/positioning/subjects/` reads a summary from each subject's front matter; meta subjects first; the A–Z folded like the persons index) and three or four subjects with their summary in front matter, used as index entry and page opening. Jules checks; then brief and batches into section 1.
+3. Then the briefs for housekeeping (section 3) and the person pages (section 7: research note per person, cold check, page, review, ripple) and the cloud briefs (sections 4 and 5).
+
 ## Order on the day
 
 Local (Jules, 2026-12-21): the subjects restructure, References and housekeeping, in this session with background agents; rendering checked on the local server. Batches that touch the same files run one after the other, never side by side. Person pages are touched by both References and housekeeping, so those two run in sequence.
