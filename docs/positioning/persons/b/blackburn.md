@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-07-03
 title: "Simon Blackburn (1944–)"
 description: "Blackburn's quasi-realism starts from attitudes, not facts, and earns back the right to talk of moral truth from inside the practice."
 ---

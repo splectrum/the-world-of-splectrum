@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-25
 title: "CAS — Formation and roots"
 description: "How complex adaptive systems formed at the Santa Fe Institute: founding figures and roots in cybernetics, systems theory, chaos and evolutionary biology."
 ---

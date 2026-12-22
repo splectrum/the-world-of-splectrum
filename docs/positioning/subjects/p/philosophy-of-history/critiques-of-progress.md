@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-09-26
 title: "Critiques of Progress"
 description: "Critiques of progress in history: Benjamin's theses, Löwith's secularised eschatology, Popper's Poverty of Historicism and Foucault's counter-history."
 ---

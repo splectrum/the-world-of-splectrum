@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-16
 title: "Imre Lakatos (1922–1974)"
 description: "Imre Lakatos on how knowledge grows: theorems through proofs and refutations, science through progressive and degenerating research programmes."
 ---

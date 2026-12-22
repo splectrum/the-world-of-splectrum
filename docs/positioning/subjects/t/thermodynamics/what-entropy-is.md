@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-09-20
 title: "What Entropy Is"
 description: "What entropy is: Clausius, Boltzmann, Gibbs and Shannon entropy, and four readings of what it measures, objective, epistemic, relative, resource-relative."
 ---

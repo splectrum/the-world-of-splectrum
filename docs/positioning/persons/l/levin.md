@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-08-22
 title: "Michael Levin (1969–)"
 description: "American developmental biologist: the bioelectric code, pattern memory in planaria, xenobots, and the TAME framework of cognition as a scale of agency."
 ---

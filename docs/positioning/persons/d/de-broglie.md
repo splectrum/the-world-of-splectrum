@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-28
 title: "Louis de Broglie (1892–1987)"
 description: "French physicist of wave-particle duality: the de Broglie hypothesis of matter waves, the pilot-wave theory, and the step from light quanta to matter."
 ---

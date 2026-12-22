@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-26
 title: "V. C. Wynne-Edwards (1906–1997)"
 description: "V. C. Wynne-Edwards, zoologist: group selection as the explanation of animal social behaviour, Animal Dispersion, and the units-of-selection debate."
 ---

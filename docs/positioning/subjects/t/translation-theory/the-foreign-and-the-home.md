@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-09-26
 title: "The Foreign and the Home"
 description: "Foreignisation and domestication in translation: Schleiermacher's two roads, Berman and Benjamin, Venuti and his critics, and the postcolonial turn."
 ---

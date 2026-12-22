@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-09-09
 title: "Jessica Wilson (c. 1965–)"
 description: "Jessica Wilson's metaphysics of emergence: weak emergence as a proper subset of the base's powers, strong emergence as a power the base lacks."
 ---

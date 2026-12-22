@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-27
 title: "Arthur Eddington (1882–1944)"
 description: "Arthur Eddington, British astrophysicist, named 'time's arrow', confirmed general relativity in 1919 and set out the theory of stellar structure."
 ---

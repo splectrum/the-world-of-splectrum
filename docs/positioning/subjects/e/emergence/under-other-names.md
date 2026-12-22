@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-09-11
 title: "Emergence Under Other Names"
 description: "Emergence under other names: renormalisation, self-organisation, autopoiesis, assembly history, sui generis and spontaneous order, where the word is idle."
 ---

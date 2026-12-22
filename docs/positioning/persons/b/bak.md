@@ -2,7 +2,7 @@
 layout: default
 title: "Per Bak (1948–2002)"
 description: "Danish physicist of self-organized criticality and the sand-pile model: systems driven to critical states where cascades of any size occur."
-lastmod: 2026-12-22
+lastmod: 2026-05-25
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Bak

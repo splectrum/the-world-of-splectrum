@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-27
 title: "Francis Hutcheson (1694–1746)"
 description: "Francis Hutcheson, Irish-Scottish philosopher and teacher of Adam Smith, grounded moral judgement in a moral sense and beauty in an internal sense."
 ---

@@ -2,7 +2,7 @@
 layout: default
 title: "W. Ross Ashby (1903–1972)"
 description: "British psychiatrist and cyberneticist: the homeostat, requisite variety, the good regulator theorem, and adaptive behaviour as a property of systems."
-lastmod: 2026-12-22
+lastmod: 2026-05-25
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Ashby

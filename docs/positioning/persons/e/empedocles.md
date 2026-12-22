@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-05
 title: "Empedocles (c. 494–c. 434 BCE)"
 description: "Empedocles, Greek philosopher, explained the world as four elements drawn together by Love and driven apart by Strife, in cycles of union and separation."
 ---

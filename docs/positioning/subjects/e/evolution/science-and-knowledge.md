@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-05
 title: "Science and Knowledge"
 description: "Evolutionary epistemology: Popper's selection of hypotheses, Campbell's blind variation and selective retention, Toulmin, Kuhn, and Hull on science."
 ---

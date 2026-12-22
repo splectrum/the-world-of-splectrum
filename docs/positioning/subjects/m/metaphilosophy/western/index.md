@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-27
 title: "Metaphilosophy: Western Philosophy"
 description: "Western philosophy in its own words: philosophia, natural philosophy, Weltweisheit and Wissenschaft, and the West's own maps of knowledge."
 ---

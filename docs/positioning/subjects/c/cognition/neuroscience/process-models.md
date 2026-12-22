@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-08-20
 title: "Process Models of the Brain"
 description: "Three process models of the brain and what each brings to cognition: Edelman's neural Darwinism, Baars's global workspace, and Friston's predictive model."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-26
 title: "Lee Cronin (1973–)"
 description: "Lee Cronin, British chemist, works on polyoxometalates, chemical robotics and digitised chemistry, and developed assembly theory with Sara Walker."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-27
 title: "Aristotle (384–322 BCE)"
 description: "Aristotle, Greek philosopher, gave philosophy its first comprehensive system, from the syllogism and the four causes to biology and virtue ethics."
 ---

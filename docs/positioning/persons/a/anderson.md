@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-16
 title: "Philip Anderson (1923–2020)"
 description: "American physicist of 'More Is Different': emergence, new laws at each level of complexity, Anderson localisation, symmetry breaking, Santa Fe."
 ---

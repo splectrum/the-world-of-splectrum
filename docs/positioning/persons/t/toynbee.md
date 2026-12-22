@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-09-30
 title: "Arnold J. Toynbee (1889–1975)"
 description: "Arnold J. Toynbee's A Study of History: the comparative study of civilisations, challenge and response, creative minorities, breakdown and disintegration."
 ---

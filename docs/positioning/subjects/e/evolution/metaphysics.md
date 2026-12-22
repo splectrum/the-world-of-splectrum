@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-05
 title: "Evolution in Metaphysics"
 description: "Evolution in metaphysics: Peirce's three modes, Bergson's creative evolution, emergent evolution, Whitehead's organism, Teilhard's Omega Point, Aurobindo."
 ---

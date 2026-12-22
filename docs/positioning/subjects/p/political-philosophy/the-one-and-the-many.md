@@ -2,7 +2,7 @@
 layout: default
 title: "The one and the many"
 description: "How diverse communities coexist: toleration, multiculturalism and recognition, modus vivendi versus overlapping consensus, agonism and cosmopolitanism."
-lastmod: 2026-12-22
+lastmod: 2026-06-27
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Political philosophy](/positioning/subjects/p/political-philosophy/) > The one and the many

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-05
 title: "Cosmic Evolution"
 description: "Cosmic evolution as the history of the universe: Shapley, Jantsch, Chaisson's widened selection, big history's thresholds, Smolin's cosmological selection."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-23
 title: "Metaphilosophy: Philosophy in India"
 description: "Philosophy in India in its own words: the names for the work, the desire to know, the layers of commentary, and how the schools were sorted."
 ---

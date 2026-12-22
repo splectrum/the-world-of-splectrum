@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-06-26
 title: "Larry Masinter"
 description: "Larry Masinter, American computer scientist at Xerox PARC and Adobe, co-authored the URI specifications and contributed for decades to web standards."
 ---

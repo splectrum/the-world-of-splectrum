@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-23
 title: "Metaphilosophy: Nyāya and Vaiśeṣika"
 description: "Nyāya and Vaiśeṣika in their own words: investigation by the means of knowing, release, the forms of debate, the categories, Gaṅgeśa's new logic."
 ---

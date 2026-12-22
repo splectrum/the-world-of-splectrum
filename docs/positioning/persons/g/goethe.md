@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-27
 title: "Johann Wolfgang von Goethe (1749–1832)"
 description: "German poet, dramatist and natural scientist: Weimar Classicism and Faust, the morphology of living form, the Theory of Colours, experiment as mediator."
 ---

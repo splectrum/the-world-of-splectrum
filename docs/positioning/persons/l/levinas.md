@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-11-20
 title: "Emmanuel Levinas (1906–1995)"
 description: "Levinas reversed the Western tradition by putting ethics before ontology: the face of the Other commands before any question of being is asked."
 ---

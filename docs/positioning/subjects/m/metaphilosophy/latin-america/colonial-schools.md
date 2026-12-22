@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-24
 title: "Metaphilosophy: The Colonial Schools and Sor Juana"
 description: "Philosophy in colonial Spanish America in its own words: the universities of 1551, Sor Juana Inés de la Cruz, Clavijero's defence of America."
 ---

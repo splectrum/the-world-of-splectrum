@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-09-26
 title: "The Original and the Untranslatable"
 description: "Deconstruction, hermeneutics and the untranslatable: Derrida's Des Tours de Babel, de Man, Ricoeur's linguistic hospitality, Steiner, and Barbara Cassin."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-09-29
 title: "Donald T. Campbell (1916–1996)"
 description: "American psychologist Donald T. Campbell: blind variation and selective retention, evolutionary epistemology, downward causation, quasi-experiments."
 ---

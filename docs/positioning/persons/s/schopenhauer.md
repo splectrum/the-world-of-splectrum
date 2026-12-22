@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-24
 title: "Arthur Schopenhauer (1788–1860)"
 description: "Arthur Schopenhauer, German philosopher, saw the world as will and representation, with release in art, compassion and the denial of the will."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-05
 title: "Lamarck and the Inheritance of Acquired Characters"
 description: "Lamarck and the inheritance of acquired characters: Weismann's barrier, the neo-Lamarckians, Lysenko, epigenetics, and the word Lamarckian beyond biology."
 ---

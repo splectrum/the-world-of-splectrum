@@ -2,7 +2,7 @@
 layout: default
 title: "Mineral evolution — The ten stages"
 description: "The ten stages of Earth's mineral evolution as staged by Hazen and colleagues — from chondritic condensation through anthropogenic mineralogy."
-lastmod: 2026-12-22
+lastmod: 2026-05-26
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Mineral evolution](/positioning/subjects/m/mineral-evolution/) > The Ten Stages

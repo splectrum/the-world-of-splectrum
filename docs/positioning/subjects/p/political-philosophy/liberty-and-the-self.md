@@ -2,7 +2,7 @@
 layout: default
 title: "Liberty and the self"
 description: "Negative, positive and republican liberty, and the liberal–communitarian debate over whether the self is prior to its attachments or constituted by them."
-lastmod: 2026-12-22
+lastmod: 2026-06-27
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Political philosophy](/positioning/subjects/p/political-philosophy/) > Liberty and the self

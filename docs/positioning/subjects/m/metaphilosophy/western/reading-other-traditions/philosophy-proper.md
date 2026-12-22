@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-24
 title: "Metaphilosophy: Philosophy Proper"
 description: "1786 to the 1830s: Meiners, Kant, Tennemann and Hegel begin philosophy with the Greeks, while Schlegel and Schopenhauer read India against the current."
 ---

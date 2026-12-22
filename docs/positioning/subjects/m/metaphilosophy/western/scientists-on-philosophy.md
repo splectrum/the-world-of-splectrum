@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-24
 title: "Metaphilosophy: Scientists on Philosophy"
 description: "Hawking's 'philosophy is dead', with Weinberg, Krauss and Tyson, what the physicists meant by it, and the replies from Maudlin, Pigliucci and Rovelli."
 ---

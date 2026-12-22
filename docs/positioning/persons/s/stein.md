@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-11-21
 title: "Edith Stein (1891–1942)"
 description: "Edith Stein's phenomenology of empathy: the experience of another's consciousness, a we that keeps the I, and empathy as the ground of a shared world."
 ---

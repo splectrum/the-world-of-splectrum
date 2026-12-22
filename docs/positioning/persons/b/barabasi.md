@@ -2,7 +2,7 @@
 layout: default
 title: "Albert-László Barabási (1967–)"
 description: "Hungarian-American physicist of scale-free networks and preferential attachment, who found that many real-world networks share a common topology of hubs."
-lastmod: 2026-12-22
+lastmod: 2026-05-25
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Barabási

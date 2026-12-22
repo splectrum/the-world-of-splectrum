@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-09-06
 title: "Assembly Theory — Extensions"
 description: "Proposed applications of assembly theory beyond molecular biology: language, technology, music, cultural evolution, cosmology, and the adjacent possible."
 ---

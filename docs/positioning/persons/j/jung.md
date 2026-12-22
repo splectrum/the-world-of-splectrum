@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-06-28
 title: "Carl Gustav Jung (1875–1961)"
 description: "Carl Jung's analytical psychology: the collective unconscious and its archetypes, individuation, psychological types, and openness to myth and religion."
 ---

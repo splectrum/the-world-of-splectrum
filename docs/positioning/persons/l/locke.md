@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-27
 title: "John Locke (1632–1704)"
 description: "John Locke, English empiricist, held that all knowledge comes from experience and that government rests on consent and exists to protect natural rights."
 ---

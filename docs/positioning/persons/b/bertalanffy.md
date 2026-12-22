@@ -2,7 +2,7 @@
 layout: default
 title: "Ludwig von Bertalanffy (1901–1972)"
 description: "Austrian-Canadian biologist of general system theory: open systems, organismic biology, and the search for principles that transfer across domains."
-lastmod: 2026-12-22
+lastmod: 2026-05-25
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Bertalanffy

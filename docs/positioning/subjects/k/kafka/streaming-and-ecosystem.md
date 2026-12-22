@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-29
 title: "Streaming and ecosystem"
 description: "The Apache Kafka ecosystem: Kafka Streams, Kafka Connect, Confluent's Schema Registry, and the event-sourcing and stream-table patterns it anchors."
 ---

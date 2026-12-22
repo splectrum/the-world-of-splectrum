@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-11-08
 title: "Assembly Theory — The Biosignature Claim"
 description: "The empirical claim that high assembly index indicates selection-like processes, together with the measurement apparatus and the experimental record."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-06-13
 title: "Alexander Gottlieb Baumgarten (1714–1762)"
 description: "German philosopher who coined 'aesthetics' as a discipline, the science of sensory cognition, and ranked it beneath logic in the same gesture."
 ---

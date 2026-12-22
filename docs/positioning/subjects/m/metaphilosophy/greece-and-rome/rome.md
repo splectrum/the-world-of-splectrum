@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-24
 title: "Metaphilosophy: Rome"
 description: "Philosophy in Rome in its own words: Lucretius and Cicero making it Latin, Varro on happiness, Seneca, Epictetus and Marcus Aurelius."
 ---

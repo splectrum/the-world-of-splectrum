@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-24
 title: "Metaphilosophy: The Modern Islamic World"
 description: "The modern Islamic world in its own words: al-Afghānī's reply to Renan, ʿAbduh, Iqbal's reconstruction, ʿAbd al-Rāziq, al-Jābirī and Nasr."
 ---

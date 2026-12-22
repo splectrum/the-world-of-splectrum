@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-09-25
 title: "Sosuke Ito"
 description: "Japanese physicist: information thermodynamics on causal networks, thermodynamic uncertainty relations, and a geometric stochastic thermodynamics."
 ---

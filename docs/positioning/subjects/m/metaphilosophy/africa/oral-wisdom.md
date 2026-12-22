@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-24
 title: "Metaphilosophy: Oral Wisdom"
 description: "Africa's oral wisdom in its own words: proverbs, the Ifá corpus and the babaláwo, Oruka's sages, Sophie Oluwole, and the dispute over orality."
 ---

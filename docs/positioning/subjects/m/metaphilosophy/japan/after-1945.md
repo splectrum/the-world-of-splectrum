@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-24
 title: "Metaphilosophy: Japan after 1945"
 description: "Japan after 1945 in its own words: Maruyama Masao on thought without a coordinate axis, Karatani Kōjin's reply, Fujita Masakatsu on language."
 ---

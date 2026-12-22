@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-21
 title: "Bertrand Russell (1872–1970)"
 description: "Russell built the analytical tradition on logic — Principia Mathematica, the theory of descriptions, and the conviction that philosophy should be precise."
 ---

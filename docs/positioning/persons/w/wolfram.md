@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-06-13
 title: "Stephen Wolfram (1959–)"
 description: "Stephen Wolfram, British-American physicist and computer scientist, argues in A New Kind of Science that simple programs underlie nature's complexity."
 ---

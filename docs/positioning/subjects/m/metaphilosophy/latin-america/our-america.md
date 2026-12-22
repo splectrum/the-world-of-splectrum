@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-24
 title: "Metaphilosophy: A Philosophy of Our America?"
 description: "The debate over a philosophy of our America in its own words: Ramos, Gaos, Mariátegui, Zea, Salazar Bondy, Kusch and Roig."
 ---

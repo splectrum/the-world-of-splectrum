@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-12
 title: "Richard Hofstadter (1916–1970)"
 description: "Richard Hofstadter, American historian, wrote on Social Darwinism in American thought, anti-intellectualism and the paranoid style in politics."
 ---

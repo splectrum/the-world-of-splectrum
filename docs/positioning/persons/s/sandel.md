@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-06-13
 title: "Michael Sandel (1953–)"
 description: "American political philosopher: the critique of liberal neutrality, the encumbered self, civic republicanism, and the moral limits of markets."
 ---

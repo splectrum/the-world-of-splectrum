@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-29
 title: "Roy Fielding (1965–)"
 description: "American computer scientist who defined REST in his 2000 dissertation, principal author of the HTTP specification and co-founder of the Apache HTTP Server."
 ---

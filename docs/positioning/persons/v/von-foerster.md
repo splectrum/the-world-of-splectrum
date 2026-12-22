@@ -2,7 +2,7 @@
 layout: default
 title: "Heinz von Foerster (1911–2002)"
 description: "Heinz von Foerster's second-order cybernetics: the observer in the system, self-organisation, eigenvalues, non-trivial machines, the ethical imperative."
-lastmod: 2026-12-22
+lastmod: 2026-07-03
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Von Foerster

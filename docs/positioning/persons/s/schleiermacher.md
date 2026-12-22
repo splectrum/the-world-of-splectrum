@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-06-22
 title: "Friedrich Schleiermacher (1768–1834)"
 description: "Friedrich Schleiermacher, founder of general hermeneutics: grammatical and psychological interpretation, religion as the feeling of absolute dependence."
 ---

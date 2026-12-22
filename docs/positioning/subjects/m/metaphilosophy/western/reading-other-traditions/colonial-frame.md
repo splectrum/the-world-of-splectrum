@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-24
 title: "Metaphilosophy: The Colonial Frame"
 description: "Hegel on Africa and America, Renan on Arab philosophy as really Greek, Lévy-Bruhl's prelogical mentality, and Tempels's Bantu philosophy in Europe."
 ---

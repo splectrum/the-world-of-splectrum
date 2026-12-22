@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-06-22
 title: "Valentin Voloshinov (1895–1936)"
 description: "Valentin Voloshinov of the Bakhtin Circle: the sign as social and ideological, the multiaccentual word, Marxism and the Philosophy of Language."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-24
 title: "Metaphilosophy: al-Ghazālī and Ibn Rushd"
 description: "al-Ghazālī and Ibn Rushd in their own words: the four classes of seekers, the refutation of the philosophers, and the Law's command to study."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-23
 title: "Metaphilosophy: Buddhism in China"
 description: "Buddhism in China on philosophy: the doctrinal classifications of Zhiyi, Fazang and Zongmi, Xuanzang's journey, and Chan outside the scriptures."
 ---

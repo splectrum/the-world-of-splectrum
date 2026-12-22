@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-16
 title: "Paul Feyerabend (1924–1994)"
 description: "Feyerabend argued that science has no single method — theoretical pluralism, anything goes, and every tradition has its own standards."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-26
 title: "Lynn Margulis (1938–2011)"
 description: "American biologist of endosymbiosis: the symbiotic origin of eukaryotic cells, symbiosis as an evolutionary mechanism, and the Gaia hypothesis."
 ---

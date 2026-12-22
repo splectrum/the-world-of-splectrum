@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-24
 title: "Metaphilosophy: Open Interest"
 description: "1655 to 1744: philosophy's origin in the early histories, the Jesuits' Confucius, Leibniz, Wolff's Halle oration and Brucker's exotic philosophy."
 ---

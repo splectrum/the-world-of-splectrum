@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-27
 title: "Galileo Galilei (1564–1642)"
 description: "Galileo read nature as a book written in mathematics, turned a telescope on the sky, and was condemned in 1633 for defending the Copernican system."
 ---

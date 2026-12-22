@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-19
 title: "Nāgārjuna (c. 150–c. 250 CE)"
 description: "Nāgārjuna, Indian Buddhist philosopher and founder of Madhyamaka, argued that all things are empty of self-nature because they arise dependently."
 ---

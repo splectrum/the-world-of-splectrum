@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-12
 title: "F. H. Bradley (1846–1924)"
 description: "British philosopher F. H. Bradley: absolute idealism, Appearance and Reality, the critique of relations, and the culmination of British idealism."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-26
 title: "G. Evelyn Hutchinson (1903–1991)"
 description: "British-American ecologist and limnologist: the niche concept, 'why are there so many kinds of animals?', biogeochemistry, and theoretical ecology."
 ---

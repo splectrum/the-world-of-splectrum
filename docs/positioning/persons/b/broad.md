@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-09-09
 title: "C. D. Broad (1887–1971)"
 description: "English philosopher C. D. Broad, systematiser of British emergentism: emergent properties, trans-ordinal laws, The Mind and Its Place in Nature."
 ---

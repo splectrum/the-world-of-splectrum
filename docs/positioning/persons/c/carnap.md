@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-20
 title: "Rudolf Carnap (1891–1970)"
 description: "German-American philosopher Rudolf Carnap: logical empiricism, the Aufbau's construction of the world, verificationism, the linguistic turn."
 ---

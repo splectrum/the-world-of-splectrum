@@ -2,7 +2,7 @@
 layout: default
 title: "Murray Gell-Mann (1929–2019)"
 description: "American physicist of quarks and the Eightfold Way, of effective complexity, and co-founder of the Santa Fe Institute for complex adaptive systems."
-lastmod: 2026-12-22
+lastmod: 2026-05-25
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Gell-Mann

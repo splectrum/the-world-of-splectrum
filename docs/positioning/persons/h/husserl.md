@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-05
 title: "Edmund Husserl (1859–1938)"
 description: "Husserl founded phenomenology: intentionality, the epoché, transcendental idealism, time-consciousness, the lived body, intersubjectivity, the lifeworld."
 ---

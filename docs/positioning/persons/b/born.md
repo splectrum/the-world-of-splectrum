@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-27
 title: "Max Born (1882–1970)"
 description: "German-British physicist Max Born: the Born rule and the probability interpretation of quantum mechanics, matrix mechanics, Born-Oppenheimer."
 ---

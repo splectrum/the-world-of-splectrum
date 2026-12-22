@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-19
 title: "John Rawls (1921–2002)"
 description: "John Rawls's A Theory of Justice: justice as fairness, the original position and the veil of ignorance, the difference principle, and political liberalism."
 ---

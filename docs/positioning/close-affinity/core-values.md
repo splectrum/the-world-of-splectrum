@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-11-21
 title: "The three core values"
 description: "The three core values, belonging, privacy and creativity, as a philosophical triad: four thinkers in whom all three surface, and each value in depth."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-07-19
 title: "Thomas Luckmann (1927–2016)"
 description: "Thomas Luckmann, co-author of The Social Construction of Reality, completer of Schutz's Structures of the Life-World, sociologist of language and religion."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-28
 title: "Niels Bohr (1885–1962)"
 description: "Danish physicist Niels Bohr: the Bohr model of the atom, complementarity, the Copenhagen interpretation, and what quantum mechanics means for philosophy."
 ---

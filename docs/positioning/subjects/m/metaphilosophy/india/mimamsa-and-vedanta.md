@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-23
 title: "Metaphilosophy: Mīmāṃsā and Vedānta"
 description: "Mīmāṃsā and Vedānta in their own words: the inquiry into dharma and into Brahman, Śaṅkara on reasoning and scripture, Mādhava's survey."
 ---

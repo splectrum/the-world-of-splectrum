@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-07-27
 title: "Charles Renouvier (1815–1903)"
 description: "French philosopher of neo-criticism: relation as the master category, freedom and certitude, Uchronie, late personalism, and William James."
 ---

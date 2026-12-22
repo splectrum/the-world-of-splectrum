@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-24
 title: "Metaphilosophy: The Sophists and Socrates"
 description: "The contest over the name in its own words: Protagoras's civic art, Isocrates' philosophy, Socrates' examined life, and the choice between lives."
 ---

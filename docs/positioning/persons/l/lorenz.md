@@ -2,7 +2,7 @@
 layout: default
 title: "Edward Lorenz (1917–2008)"
 description: "American mathematician and meteorologist who discovered deterministic chaos: sensitive dependence on initial conditions and the Lorenz attractor."
-lastmod: 2026-12-22
+lastmod: 2026-05-25
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Lorenz

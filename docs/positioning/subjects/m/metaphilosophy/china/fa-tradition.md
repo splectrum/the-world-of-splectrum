@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-23
 title: "Metaphilosophy: The fa Tradition"
 description: "The fa tradition on philosophy: Shang Yang and Han Fei against learning and disputation, speech measured by its use, officials as teachers."
 ---

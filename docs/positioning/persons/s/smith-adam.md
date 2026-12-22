@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-27
 title: "Adam Smith (1723–1790)"
 description: "Adam Smith, Scottish philosopher and economist: The Theory of Moral Sentiments, the impartial spectator, The Wealth of Nations and the invisible hand."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-05
 title: "The Criterion"
 description: "Biology's criterion for what evolves in the Darwinian sense: Lewontin's three conditions, universal and generalised Darwinism, Godfrey-Smith's populations."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-26
 title: "Ludwig Boltzmann (1844–1906)"
 description: "Austrian physicist Ludwig Boltzmann: statistical mechanics, entropy as probability, the H-theorem, and the arrow of time as a consequence of probability."
 ---

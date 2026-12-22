@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-19
 title: "Probability and Entropy"
 description: "Category theory applied to probability and information: random processes as arrows, Markov categories, entropy from the arrows, magnitude and diversity."
 ---

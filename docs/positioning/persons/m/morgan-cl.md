@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-09-30
 title: "Conwy Lloyd Morgan (1852–1936)"
 description: "British comparative psychologist: Morgan's canon, animal learning, organic selection, and Emergent Evolution as the appearance of genuinely new qualities."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-23
 title: "Metaphilosophy: The Investigative Science"
 description: "Kauṭilya's investigative science in its own words: Sāṃkhya's inquiry into pain, Yoga's stilling of the mind, the materialists and Jayarāśi."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-09-26
 title: "The Speculative Tradition"
 description: "The speculative philosophy of history, on whether history has a shape: Augustine, Ibn Khaldun, Vico, Kant, Hegel, Marx, Spengler and Toynbee, and Fukuyama."
 ---

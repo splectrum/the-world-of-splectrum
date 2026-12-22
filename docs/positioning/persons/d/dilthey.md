@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-06-22
 title: "Wilhelm Dilthey (1833–1911)"
 description: "German philosopher of the human sciences: Verstehen versus Erklären, lived experience and expression, and the critique of historical reason."
 ---

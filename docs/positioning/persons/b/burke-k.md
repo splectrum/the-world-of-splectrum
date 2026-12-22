@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-06-13
 title: "Kenneth Burke (1897–1993)"
 description: "Kenneth Burke, American rhetorician and philosopher, treated language as symbolic action, analysed through dramatism, the pentad and identification."
 ---

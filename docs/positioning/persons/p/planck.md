@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-27
 title: "Max Planck (1858–1947)"
 description: "Max Planck, German physicist, showed in resolving the ultraviolet catastrophe that energy comes in quanta, the origin of quantum physics."
 ---

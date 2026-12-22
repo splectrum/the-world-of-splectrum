@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-27
 title: "Paul Dirac (1902–1984)"
 description: "British theoretical physicist: the Dirac equation, the prediction of antimatter, Fermi-Dirac statistics, and the mathematics of quantum mechanics."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-06-27
 title: "George Kelly (1905–1967)"
 description: "George Kelly's personal construct psychology: the person as anticipator, reading the world through a personal system of bipolar constructs."
 ---

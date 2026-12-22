@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-29
 title: "The syntax"
 description: "URI syntax under RFC 3986: scheme, authority, path, query and fragment, percent-encoding, absolute and relative references, and the IRI extension."
 ---

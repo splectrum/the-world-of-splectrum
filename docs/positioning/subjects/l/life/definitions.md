@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-11-07
 title: "Definitions of Life"
 description: "The definitions of life and what each turns on: substance, function, energy, form, evolution, information, surroundings or agency, and the refusals."
 ---

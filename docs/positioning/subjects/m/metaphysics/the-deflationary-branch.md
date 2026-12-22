@@ -2,7 +2,7 @@
 layout: default
 title: "The deflationary branch"
 description: "Deflationary metaphysics, questions dissolved not answered: Hume's fork, logical positivism, pragmatism's test of consequences, metametaphysics."
-lastmod: 2026-12-22
+lastmod: 2026-12-16
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Metaphysics](/positioning/subjects/m/metaphysics/) > The deflationary branch

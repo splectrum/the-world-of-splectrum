@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-28
 title: "David Sloan Wilson (1949–)"
 description: "David Sloan Wilson, evolutionary biologist: multilevel selection and the revival of group selection, Unto Others with Sober, prosociality, and religion."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-24
 title: "Metaphilosophy: The Founders and Normality"
 description: "The founders in their own words: José Enrique Rodó's Ariel, Antonio Caso, Alejandro Korn's axiology, Francisco Romero's philosophical normality."
 ---

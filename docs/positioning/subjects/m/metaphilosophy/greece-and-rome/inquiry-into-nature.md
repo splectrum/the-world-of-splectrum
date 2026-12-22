@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-24
 title: "Metaphilosophy: The Inquiry into Nature"
 description: "The first Greek thinkers in their own words and in Aristotle's review: inquiry into nature, seeking, judging by argument, observing the sky."
 ---

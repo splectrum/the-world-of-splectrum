@@ -2,7 +2,7 @@
 layout: default
 title: "Ilya Prigogine (1917–2003)"
 description: "Belgian physical chemist and Nobel laureate: dissipative structures, non-equilibrium thermodynamics, order out of chaos, and the arrow of time."
-lastmod: 2026-12-22
+lastmod: 2026-09-14
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Prigogine

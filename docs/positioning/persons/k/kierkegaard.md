@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-11-20
 title: "Søren Kierkegaard (1813–1855)"
 description: "Kierkegaard set the individual against the system: three stages of existence, the leap of faith, subjectivity as truth and indirect communication."
 ---

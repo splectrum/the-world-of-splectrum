@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-12
 title: "Ontology"
 description: "SPLectrum's ontology, entities as the concepts of the language medium, read across the field: framework relativity, relations, value by difference."
 ---

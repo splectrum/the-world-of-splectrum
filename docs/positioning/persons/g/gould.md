@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-26
 title: "Stephen Jay Gould (1941–2002)"
 description: "American paleontologist and evolutionary biologist: punctuated equilibrium, the Spandrels critique, contingency, hierarchy theory, and popular science."
 ---

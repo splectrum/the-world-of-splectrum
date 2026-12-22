@@ -2,7 +2,7 @@
 layout: default
 title: "Alfred Russel Wallace (1823–1913)"
 description: "Alfred Russel Wallace, co-discoverer of natural selection and founder of biogeography: the Wallace Line, spiritualism, and the limits of selection."
-lastmod: 2026-12-22
+lastmod: 2026-05-28
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Wallace

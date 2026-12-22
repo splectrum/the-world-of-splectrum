@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-09-14
 title: "The Arrow of Time"
 description: "Where the arrow of time comes from when the fundamental equations are time-symmetric: Boltzmann, statistical mechanics, entropy, the low-entropy beginning."
 ---

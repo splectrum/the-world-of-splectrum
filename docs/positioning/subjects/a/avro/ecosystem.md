@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-29
 title: "Implementations and use"
 description: "Apache Avro across languages: the Java reference implementation, the official and third-party SDKs, the Confluent Schema Registry, and where Avro is used."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-26
 title: "Ernst Mayr (1904–2005)"
 description: "German-American evolutionary biologist of the Modern Synthesis: the biological species concept, geographic speciation, and population thinking."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-06-22
 title: "Susanne K. Langer (1895–1985)"
 description: "American philosopher of art and mind: discursive and presentational symbolism, art as forms symbolic of human feeling, and the late biology of mind."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-12
 title: "Jean-Baptiste Lamarck (1744–1829)"
 description: "French naturalist of the first full theory of the transformation of species: complexification, adaptation, Philosophie zoologique, and the caricature."
 ---

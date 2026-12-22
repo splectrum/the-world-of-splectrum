@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-28
 title: "Julian Huxley (1887–1975)"
 description: "Julian Huxley, British biologist and first Director-General of UNESCO, named the Modern Synthesis, studied ethology and allometry and promoted eugenics."
 ---

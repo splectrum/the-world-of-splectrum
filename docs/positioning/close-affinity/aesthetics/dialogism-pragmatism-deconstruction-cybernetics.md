@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-06-23
 title: "Dialogism, pragmatism, deconstruction, cybernetics"
 description: "Where the dynamic of meaning does core work under no aesthetic name: Bakhtin's dialogism, Dewey's pragmatism, Derrida's deconstruction, Bateson."
 ---

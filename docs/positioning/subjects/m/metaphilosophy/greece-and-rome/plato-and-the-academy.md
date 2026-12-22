@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-24
 title: "Metaphilosophy: Plato and the Academy"
 description: "Plato in his own words: wonder as the beginning, practice for dying, becoming like god, dialectic and the philosopher-rulers; the Academies after him."
 ---

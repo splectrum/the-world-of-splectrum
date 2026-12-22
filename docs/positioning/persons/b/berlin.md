@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-26
 title: "Isaiah Berlin (1909–1997)"
 description: "Isaiah Berlin, British philosopher and historian of ideas, argued for value pluralism and two concepts of liberty and wrote on the Counter-Enlightenment."
 ---

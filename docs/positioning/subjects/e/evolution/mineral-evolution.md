@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-12
 title: "Mineral Evolution: The Word"
 description: "Mineral evolution and the word: Hazen's 2008 comment, its precedent in Bowen, the objections, and the 2023 law of increasing functional information."
 ---

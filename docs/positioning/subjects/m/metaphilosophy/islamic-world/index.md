@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-24
 title: "Metaphilosophy: Philosophy in the Islamic World"
 description: "Philosophy in the Islamic world in its own words: falsafa and ḥikma, knowing by proof, taste and faith, and the tradition's own maps of the sciences."
 ---

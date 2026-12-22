@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-05
 title: "Social Evolutionism and the Stage Schemes"
 description: "Social evolutionism and its stage schemes: Comte, Spencer, Tylor and Morgan's ladder, Boas's break, the neo-evolutionist return, Childe's revolution."
 ---

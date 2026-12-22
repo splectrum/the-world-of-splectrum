@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-06-28
 title: "Sigmund Freud (1856–1939)"
 description: "Sigmund Freud, founder of psychoanalysis: the dynamic unconscious, a clinical method, and an interpretive vision of mind that reshaped modern thought."
 ---

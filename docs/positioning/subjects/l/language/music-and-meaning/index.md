@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-20
 title: "Music and meaning"
 description: "What, if anything, music means: formalism and expression, absolute and programme music, the metaphysics of music, expectation, prediction and the brain."
 ---

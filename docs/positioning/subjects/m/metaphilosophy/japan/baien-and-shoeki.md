@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-24
 title: "Metaphilosophy: Miura Baien and Andō Shōeki"
 description: "Miura Baien and Andō Shōeki in their own words: heaven and earth as one great mass of doubt, jōri, letters as tools for stealing the Way."
 ---

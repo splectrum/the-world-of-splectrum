@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-28
 title: "Michael Ghiselin (1939–2024)"
 description: "American biologist and philosopher of biology: the species-as-individuals thesis and The Economy of Nature and the Evolution of Sex."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-09-26
 title: "Deep Time and Evolution"
 description: "Deep time and big history, and the dispute over cultural evolution, from Tylor and Spencer through Boas to the population models of Boyd and Richerson."
 ---

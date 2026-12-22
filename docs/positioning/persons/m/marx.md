@@ -2,7 +2,7 @@
 layout: default
 title: "Karl Marx (1818–1883)"
 description: "Karl Marx, philosopher and political economist: the critique of political economy, the materialist conception of history, alienation, ideology, and class."
-lastmod: 2026-12-22
+lastmod: 2026-10-19
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Marx

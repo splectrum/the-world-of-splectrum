@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-28
 title: "Robert Hazen (1948–)"
 description: "American mineralogist and astrobiologist: mineral evolution, the evolutionary system of mineralogy, mineral ecology, and his critique of assembly theory."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-28
 title: "Albert Einstein (1879–1955)"
 description: "Albert Einstein, German-born physicist, developed special and general relativity, explained the photoelectric effect and disputed quantum mechanics."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-18
 title: "Enriched Category Theory"
 description: "Categories whose arrows carry values (truth values, distances, probabilities): Lawvere's metric spaces, the enriched Yoneda lemma, Isbell conjugation."
 ---

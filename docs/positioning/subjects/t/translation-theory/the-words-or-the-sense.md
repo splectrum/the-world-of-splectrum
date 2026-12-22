@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-09-26
 title: "The Words or the Sense"
 description: "Word-for-word against sense-for-sense, translation's oldest argument: Cicero and Jerome, Kumārajīva and Xuanzang, Ḥunayn ibn Isḥāq, Dryden and Yan Fu."
 ---

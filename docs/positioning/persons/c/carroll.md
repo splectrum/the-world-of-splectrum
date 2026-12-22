@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-27
 title: "Sean Carroll (1966–)"
 description: "American physicist Sean Carroll: the arrow of time, the Past Hypothesis as a cosmological problem, the many-worlds interpretation, philosophy of physics."
 ---

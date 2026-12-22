@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-24
 title: "Metaphilosophy: al-Andalus"
 description: "Philosophy in al-Andalus in its own words: Ibn Bājja's solitary, Ibn Ṭufayl's tale of Ḥayy, and Maimonides' guide for the perplexed."
 ---

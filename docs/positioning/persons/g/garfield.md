@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-24
 title: "Jay Garfield (1955–)"
 description: "Jay Garfield, American philosopher, translates and comments on Nāgārjuna and brings Madhyamaka into conversation with Western philosophy."
 ---

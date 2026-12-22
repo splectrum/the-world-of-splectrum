@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-07-03
 title: "Ezequiel Di Paolo (1970–)"
 description: "Ezequiel Di Paolo's enactive approach to mind and life: adaptivity added to autopoiesis, and participatory sense-making, developed with Hanne De Jaegher."
 ---

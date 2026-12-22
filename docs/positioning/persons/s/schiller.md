@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-06-11
 title: "Friedrich Schiller (1759–1805)"
 description: "Friedrich Schiller's aesthetic education as the precondition of moral and political freedom: the play drive reconciling sense and form."
 ---

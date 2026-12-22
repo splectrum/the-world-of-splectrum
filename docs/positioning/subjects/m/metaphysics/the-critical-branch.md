@@ -2,7 +2,7 @@
 layout: default
 title: "The critical branch"
 description: "Kant's critical metaphysics, from describing reality to the conditions of knowing it, and German idealism's attempt to overcome the limit he set."
-lastmod: 2026-12-22
+lastmod: 2026-12-16
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Metaphysics](/positioning/subjects/m/metaphysics/) > The critical branch

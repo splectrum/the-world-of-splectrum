@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-27
 title: "Ernst Zermelo (1871–1953)"
 description: "Ernst Zermelo, German mathematician, raised the recurrence objection to Boltzmann, stated the axiom of choice and first axiomatised set theory."
 ---

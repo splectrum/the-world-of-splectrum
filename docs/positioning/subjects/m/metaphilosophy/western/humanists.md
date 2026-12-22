@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-24
 title: "Metaphilosophy: The Humanists"
 description: "The humanists in their own words: Petrarch's will to the good, Erasmus's philosophy of Christ as a life, and Montaigne on learning to die and to live."
 ---

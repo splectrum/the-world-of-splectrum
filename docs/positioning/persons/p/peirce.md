@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-05
 title: "Charles Sanders Peirce (1839–1914)"
 description: "Charles Sanders Peirce: pragmatism and pragmaticism, the triadic sign, abduction, fallibilism, truth as the end of inquiry, chance and habit."
 ---

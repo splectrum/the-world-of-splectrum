@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-06-23
 title: "The arts"
 description: "The arts as the dynamic of meaning shown rather than named: Langer on music as a symbol of feeling, and music as shared tooling with unique expression."
 ---

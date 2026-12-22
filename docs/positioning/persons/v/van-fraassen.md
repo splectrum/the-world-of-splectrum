@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-16
 title: "Bas van Fraassen (1941–)"
 description: "Bas van Fraassen's constructive empiricism: science aims at empirical adequacy, not truth about the unobservable, with acceptance without belief."
 ---

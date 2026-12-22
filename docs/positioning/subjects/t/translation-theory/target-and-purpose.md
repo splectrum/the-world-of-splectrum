@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-09-26
 title: "Target and Purpose"
 description: "Translation studies' descriptive turn: Holmes's map, Even-Zohar's polysystems, Toury's norms and the target culture, and skopos theory and its critics."
 ---

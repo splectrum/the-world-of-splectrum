@@ -2,7 +2,7 @@
 layout: default
 title: "Pierre-Joseph Proudhon (1809–1865)"
 description: "French social theorist (1809–1865), the first writer to call himself an anarchist; developed mutualism and federalism as forms of order built from below."
-lastmod: 2026-12-22
+lastmod: 2026-05-15
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Proudhon

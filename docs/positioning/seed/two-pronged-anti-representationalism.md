@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-12
 title: "Two-Pronged Anti-Representationalism"
 description: "Two rejections of representationalism, Whitehead from the side of being and Rorty from the side of language, read by SPLectrum as two halves of P0."
 ---

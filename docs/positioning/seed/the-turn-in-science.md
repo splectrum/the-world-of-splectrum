@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-13
 title: "The Turn in Science"
 description: "From classical physics to relational quantum mechanics — Leibniz's relational space, Maxwell, Planck, Einstein and the turn to relations in physics."
 ---

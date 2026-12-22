@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-24
 title: "Metaphilosophy: Philosophy in Africa"
 description: "Philosophy in Africa in its own words: the words for wisdom, Oruka's sorting of the field, Hountondji's quotation marks, and the lines one by one."
 ---

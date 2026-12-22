@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-06-13
 title: "Charles Taylor (1931–)"
 description: "Charles Taylor, Canadian philosopher: Sources of the Self, language as constitutive expression, the communitarian critique of liberalism, A Secular Age."
 ---

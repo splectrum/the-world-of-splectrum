@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-13
 title: "Language Workbenches"
 description: "Language workbenches for defining domain-specific languages, from JetBrains MPS and Xtext to Spoofax and Rascal: a third path beyond internal and external."
 ---

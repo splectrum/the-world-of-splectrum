@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-11-07
 title: "Metaphilosophy: The Nineteenth Century"
 description: "The nineteenth century in its own words: Fichte and Hegel, Comte's positive philosophy, Whewell's scientist, Helmholtz, Windelband, Dilthey and Ortega."
 ---

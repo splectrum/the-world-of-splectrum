@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-04
 title: "Maurice Merleau-Ponty (1908–1961)"
 description: "Merleau-Ponty's phenomenology of the body: perception and habit, expression and language, the other and the common world, and the late ontology of flesh."
 ---

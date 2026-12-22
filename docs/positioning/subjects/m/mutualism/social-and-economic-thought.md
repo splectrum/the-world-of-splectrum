@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-17
 title: "Mutualism in social and economic thought"
 description: "Mutualism in social and economic thought, from Proudhon and the American individualists to the cooperative movement and today's commons-based developments."
 ---

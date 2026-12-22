@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-24
 title: "Metaphilosophy: The Knowers"
 description: "The Indigenous knowers of the Americas in their own words: the Nahua tlamatinime, the K'iche' Popol Vuh, the Andean amautas and Guaman Poma."
 ---

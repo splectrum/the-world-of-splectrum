@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-13
 title: "Internal DSLs"
 description: "Internal or embedded domain-specific languages, which live inside a host language's syntax: techniques, trade-offs, examples and the best host languages."
 ---

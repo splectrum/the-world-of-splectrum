@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-24
 title: "Metaphilosophy: al-Fārābī"
 description: "al-Fārābī in his own words: the science of sciences, philosophy for others, the philosopher as ruler, lawgiver and imām, religion as philosophy's likeness."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-09-29
 title: "Richard R. Nelson (1930–2025)"
 description: "American economist: An Evolutionary Theory of Economic Change with Sidney Winter, routines, search and selection, and national innovation systems."
 ---

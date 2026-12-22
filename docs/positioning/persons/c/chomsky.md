@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-21
 title: "Noam Chomsky (1928–)"
 description: "Noam Chomsky, founder of generative linguistics: language as a biological property of mind, universal grammar, the poverty of the stimulus, politics."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-28
 title: "Elisabeth Vrba (1942–2025)"
 description: "Elisabeth Vrba, palaeontologist: the turnover pulse hypothesis, the effect hypothesis, exaptation with Gould, and African mammalian macroevolution."
 ---

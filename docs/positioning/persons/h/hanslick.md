@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-06-24
 title: "Eduard Hanslick (1825–1904)"
 description: "Eduard Hanslick, music critic and founder of musical formalism: music's meaning lies in tonally moving forms, not the feelings it depicts or arouses."
 ---

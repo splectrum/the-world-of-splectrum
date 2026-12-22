@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-09-26
 title: "Historical Time"
 description: "How a society orders past, present and future: Koselleck's layers of time, Hartog's regimes of historicity, postcolonial time and the Annales longue durée."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-06-13
 title: "Martin Buber (1878–1965)"
 description: "Martin Buber, Austrian-Israeli philosopher of dialogue, put relation first in I and Thou and set the I-Thou attitude apart from the I-It."
 ---

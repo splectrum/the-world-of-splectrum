@@ -2,7 +2,7 @@
 layout: default
 title: "Norbert Wiener (1894–1964)"
 description: "Norbert Wiener, founder of cybernetics: feedback and the science of communication and control in animal and machine, the Macy conferences, and his legacy."
-lastmod: 2026-12-22
+lastmod: 2026-05-26
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Wiener

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-29
 title: "Distribution and durability"
 description: "How Apache Kafka stays available and durable: brokers and partition replication, producers and consumer groups, retention, and ZooKeeper to KRaft."
 ---

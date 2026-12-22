@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-07-03
 title: "Michael Tomasello (1950–)"
 description: "Michael Tomasello traces human cognition to shared intentionality, the capacity for 'we' mode, and builds from it a usage-based account of language."
 ---

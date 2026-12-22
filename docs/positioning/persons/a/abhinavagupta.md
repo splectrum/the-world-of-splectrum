@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-08-20
 title: "Abhinavagupta (c. 950–c. 1016)"
 description: "Kashmiri Shaiva philosopher and aesthetician: the rasa theory of aesthetic experience, sadharanikarana, the Tantraloka, and non-dual recognition."
 ---

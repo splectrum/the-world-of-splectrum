@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-06-28
 title: "B.F. Skinner (1904–1990)"
 description: "B.F. Skinner's operant conditioning and radical behaviourism, Verbal Behavior, his social design, and his reach into philosophy, linguistics and AI."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-21
 title: "Gottlob Frege (1848–1925)"
 description: "Frege founded modern logic and the philosophy of language — sense and reference, the concept-script, and meaning held apart from psychology."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-06-13
 title: "Martha Nussbaum (1947–)"
 description: "American philosopher: the capabilities approach and central human capabilities, emotions as judgments, the fragility of goodness, and human development."
 ---

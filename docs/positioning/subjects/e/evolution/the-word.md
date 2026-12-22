@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-05
 title: "The Word"
 description: "The history of the word evolution: the unrolled scroll, the preformed germ, Lyell on Lamarck, Spencer's fusion, Darwin's avoidance of the noun."
 ---

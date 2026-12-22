@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-06-28
 title: "Wolfgang Pauli (1900–1958)"
 description: "Wolfgang Pauli: the exclusion principle, electron spin and the neutrino, and, alone among the quantum founders, physics and psyche with Jung."
 ---

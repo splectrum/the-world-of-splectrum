@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-20
 title: "Claude Shannon (1916–2001)"
 description: "Claude Shannon, founder of information theory: the bit, channel capacity, the mathematical theory of communication, and its shared form with entropy."
 ---

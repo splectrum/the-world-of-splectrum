@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-26
 title: "Assembly Theory — The Algorithmic Information Theory Debate"
 description: "The debate over whether assembly theory is new mathematics or restates algorithmic information theory: Zenil's critique and the Cronin and Walker defence."
 ---

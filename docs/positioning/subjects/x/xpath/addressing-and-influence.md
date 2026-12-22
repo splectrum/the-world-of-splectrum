@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-29
 title: "Addressing and influence"
 description: "How XPath addresses into a resource through XPointer, grew into a query language with XQuery, and passed the path idea to CSS selectors and JSONPath."
 ---

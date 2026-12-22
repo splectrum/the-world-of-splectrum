@@ -2,7 +2,7 @@
 layout: default
 title: "Thomas Henry Huxley (1825–1895)"
 description: "Victorian comparative anatomist, public defender of Darwinian evolution, coiner of 'agnostic', education reformer and author of Evolution and Ethics."
-lastmod: 2026-12-22
+lastmod: 2026-05-28
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Huxley

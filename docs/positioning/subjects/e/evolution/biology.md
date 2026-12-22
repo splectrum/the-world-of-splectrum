@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-12
 title: "Evolution in Biology"
 description: "What biologists mean by evolution, as distinct from the theory explaining it: the population-genetic definition, the argument over it, Mayr and von Baer."
 ---

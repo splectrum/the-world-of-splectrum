@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-26
 title: "Gregor Mendel (1822–1884)"
 description: "Gregor Mendel, friar and naturalist: the laws of inheritance from the pea experiments, their neglect and rediscovery, and the too-good-data question."
 ---

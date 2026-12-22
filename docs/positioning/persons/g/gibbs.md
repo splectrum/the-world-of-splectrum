@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-27
 title: "Josiah Willard Gibbs (1839–1903)"
 description: "American physicist and mathematician: statistical mechanics, chemical thermodynamics, Gibbs free energy, phase diagrams, and physical chemistry."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-07-03
 title: "Bernard Williams (1929–2003)"
 description: "Bernard Williams, British philosopher: the critique of utilitarianism and moral theory, internal reasons, moral luck, Ethics and the Limits of Philosophy."
 ---

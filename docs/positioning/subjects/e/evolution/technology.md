@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-05
 title: "Technology"
 description: "Technological evolution, from artefacts in Basalla, Mokyr and Arthur to technology as a whole in Mumford's megamachine, Ellul, Kelly's technium and Haff."
 ---

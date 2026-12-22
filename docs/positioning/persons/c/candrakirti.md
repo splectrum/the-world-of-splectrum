@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-08-20
 title: "Candrakīrti (c. 600–c. 650 CE)"
 description: "Indian Buddhist philosopher Candrakīrti: Prāsaṅgika Madhyamaka, the Prasannapadā on Nāgārjuna, and the defence of reductio over independent argument."
 ---

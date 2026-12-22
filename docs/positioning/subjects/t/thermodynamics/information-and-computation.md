@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-16
 title: "Information and Computation"
 description: "Maxwell's demon, Szilard's engine and Landauer's principle that erasing a bit has a cost: experiments, the dispute, and the thermodynamics of computation."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-24
 title: "Metaphilosophy: The Scholars of the Sahel"
 description: "The scholars of the Sahel in their own words: Timbuktu and Ahmad Baba, logic as the instrument, the dan Fodios of Sokoto, Nana Asma'u."
 ---

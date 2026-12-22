@@ -2,7 +2,7 @@
 layout: default
 title: "Melanie Mitchell"
 description: "American computer scientist and complexity researcher: genetic algorithms, Copycat and analogy-making, Complexity: A Guided Tour, and a sober view of AI."
-lastmod: 2026-12-22
+lastmod: 2026-05-25
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Mitchell

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-06-24
 title: "Thomas A. Sebeok (1920–2001)"
 description: "Thomas Sebeok made semiotics a science of life: he coined zoosemiotics, was the chief architect of biosemiotics, and anchored the field in Peirce."
 ---

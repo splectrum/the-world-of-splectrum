@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-07-03
 title: "Allan Gibbard (1942–)"
 description: "Allan Gibbard's expressivism: moral and rational judgement analysed as the acceptance of norms, and later as planning, deciding how to live."
 ---

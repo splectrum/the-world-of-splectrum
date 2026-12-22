@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-11-27
 title: "Thomas Nagel (1937–)"
 description: "Nagel on what it is like to be a bat, the view from nowhere as a method of stepping back, and the universal authority of reason in The Last Word."
 ---

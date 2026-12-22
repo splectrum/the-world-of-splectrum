@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-19
 title: "Śaṅkara (c. 700–750 CE)"
 description: "Śaṅkara, Indian philosopher of Advaita Vedānta, taught that only Brahman is ultimately real, the self is not different from it, and plurality is māyā."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-19
 title: "Alasdair MacIntyre (1929–2025)"
 description: "Scottish-American philosopher: After Virtue, the failure of the Enlightenment moral project, and rationality as always internal to a tradition."
 ---

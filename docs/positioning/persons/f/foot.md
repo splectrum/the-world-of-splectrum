@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-07-03
 title: "Philippa Foot (1920–2010)"
 description: "Philippa Foot, British philosopher, revived virtue ethics, grounded moral goodness in human nature and introduced the trolley problem."
 ---

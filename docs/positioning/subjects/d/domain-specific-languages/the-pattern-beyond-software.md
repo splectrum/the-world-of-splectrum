@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-13
 title: "The Pattern Beyond Software"
 description: "Purpose-built vocabularies outside software, from Lavoisier's chemical nomenclature and Linnaeus to mathematical, musical and philosophical notation."
 ---

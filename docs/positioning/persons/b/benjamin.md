@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-16
 title: "Walter Benjamin (1892–1940)"
 description: "Walter Benjamin, German-Jewish critic and philosopher: language and translation, technology and perception, aura, history against progress."
 ---

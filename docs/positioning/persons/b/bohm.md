@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-28
 title: "David Bohm (1917–1992)"
 description: "David Bohm, American-British physicist, gave quantum mechanics a deterministic pilot-wave theory and wrote on wholeness and the implicate order."
 ---

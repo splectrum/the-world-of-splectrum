@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-11-02
 title: "Natural Philosophy in Evolution"
 description: "Natural philosophy in evolution: its focus and its methods narrowed as the way of knowing changed; it grew, left as the sciences, and left the residue."
 ---

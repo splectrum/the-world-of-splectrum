@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-28
 title: "Thorstein Veblen (1857–1929)"
 description: "Thorstein Veblen, founder of institutional economics: conspicuous consumption, the leisure class, and 'Why is economics not an evolutionary science?'"
 ---

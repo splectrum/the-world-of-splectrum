@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-24
 title: "Metaphilosophy: Buddhism in Japan"
 description: "Buddhism in Japan in its own words: Kūkai's stages of the mind, Hōnen and Shinran setting learning aside, Dōgen's study of the self."
 ---

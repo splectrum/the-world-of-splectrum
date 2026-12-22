@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-16
 title: "James Clerk Maxwell (1831–1879)"
 description: "Scottish physicist: the unification of electricity, magnetism and light in Maxwell's equations, the kinetic theory of gases, and Maxwell's demon."
 ---

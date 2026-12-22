@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-06-11
 title: "Jacques Rancière (1940–)"
 description: "Jacques Rancière on aesthetics and politics: the distribution of the sensible decides who can speak before any political claim is made."
 ---

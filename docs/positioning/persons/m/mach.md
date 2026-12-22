@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-16
 title: "Ernst Mach (1838–1916)"
 description: "Austrian physicist and philosopher: Mach's principle, the critique of atomism and Newtonian mechanics, the economy of thought, and Mach bands."
 ---

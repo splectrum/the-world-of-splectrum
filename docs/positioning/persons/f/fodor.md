@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-28
 title: "Jerry Fodor (1935–2017)"
 description: "Jerry Fodor, American philosopher of mind, argued for a language of thought and the modularity of mind, and criticised adaptationist reasoning."
 ---

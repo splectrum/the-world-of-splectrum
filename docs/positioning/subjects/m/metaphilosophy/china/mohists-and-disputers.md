@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-23
 title: "Metaphilosophy: The Mohists and the Disputers"
 description: "The Mohists and the disputers on philosophy: disputation (bian), the three standards, a winner in every dispute, Hui Shi and Gongsun Long."
 ---

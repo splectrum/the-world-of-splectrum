@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-16
 title: "David Hume (1711–1776)"
 description: "Hume grounded morality in sentiment, causation in habit, convention in coordination — philosopher, historian, essayist, and cheerful sceptic."
 ---

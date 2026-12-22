@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-21
 title: "Alan Turing (1912–1954)"
 description: "Alan Turing, British mathematician, defined computability with the Turing machine and worked on codebreaking, the Turing test and morphogenesis."
 ---

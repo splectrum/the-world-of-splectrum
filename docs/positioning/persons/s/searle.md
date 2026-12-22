@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-21
 title: "John Searle (1932–2025)"
 description: "John Searle's speech act theory, the Chinese Room argument against strong AI, and his account of social reality built from collective intentionality."
 ---

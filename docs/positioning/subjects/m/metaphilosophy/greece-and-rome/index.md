@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-24
 title: "Metaphilosophy: Philosophy in Greece and Rome"
 description: "Philosophy in Greece and Rome in its own words: the first uses of philosophia, inquiry, wisdom, spectating and leisure, and the Greeks' own sortings."
 ---

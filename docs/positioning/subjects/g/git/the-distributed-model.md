@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-29
 title: "The distributed model"
 description: "Git's distributed model: every clone a complete repository, peer-to-peer exchange between remotes, and the central server a convention, not a need."
 ---

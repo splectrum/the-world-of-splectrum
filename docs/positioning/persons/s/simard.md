@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-16
 title: "Suzanne Simard (1960–)"
 description: "Suzanne Simard, Canadian forest ecologist, studies the mycorrhizal fungal networks between trees, popularly the 'wood wide web'."
 ---

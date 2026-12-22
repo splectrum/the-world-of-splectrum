@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-23
 title: "Metaphilosophy: The Learning of the Way"
 description: "The Learning of the Way on philosophy: sagehood can be learned, the investigation of things, Zhu Xi, Wang Yangming, Dai Zhen, Zhang Xuecheng."
 ---

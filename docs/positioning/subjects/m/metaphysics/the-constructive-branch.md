@@ -2,7 +2,7 @@
 layout: default
 title: "The constructive branch"
 description: "Constructive metaphysics, describing the fundamental structure of reality: Aristotle and the rationalists, the analytic revival, substance and process."
-lastmod: 2026-12-22
+lastmod: 2026-12-16
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Metaphysics](/positioning/subjects/m/metaphysics/) > The constructive branch

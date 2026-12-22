@@ -2,7 +2,7 @@
 layout: default
 title: "The disclosive branch"
 description: "Phenomenology's relocation of the metaphysical questions: from theories built about reality to how reality shows up to a situated subject."
-lastmod: 2026-12-22
+lastmod: 2026-12-16
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Metaphysics](/positioning/subjects/m/metaphysics/) > The disclosive branch

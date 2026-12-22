@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-21
 title: "Language Change"
 description: "Language change in historical linguistics: the comparative method, Schleicher and Darwin, the neogrammarians, Saussure, and whether languages evolve."
 ---

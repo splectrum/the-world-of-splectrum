@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-09-10
 title: "The Overviews of Emergence"
 description: "How the emergence literature maps itself: encyclopaedia entries, the anthology, the handbook chapter, monograph surveys and register-specific treatments."
 ---

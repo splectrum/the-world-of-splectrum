@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-06-28
 title: "Ivan Pavlov (1849–1936)"
 description: "Ivan Pavlov, Russian physiologist and Nobel laureate for digestion, whose study of the conditioned reflex became a foundation of behavioural science."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-16
 title: "Charles Bennett (1943–)"
 description: "American physicist Charles Bennett: reversible computation, Maxwell's demon, quantum teleportation and cryptography, logical depth."
 ---

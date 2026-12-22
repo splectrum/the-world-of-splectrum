@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-28
 title: "David Hull (1935–2010)"
 description: "American philosopher of biology: Science as a Process, the replicator-interactor framework, selection theory applied to science, species as individuals."
 ---

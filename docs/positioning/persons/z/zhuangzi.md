@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-08-22
 title: "Zhuangzi (c. 369–286 BCE)"
 description: "Zhuangzi, Daoist philosopher, located knowing in skilled doing through his craftsman stories, and wrote of the butterfly dream and the equality of things."
 ---

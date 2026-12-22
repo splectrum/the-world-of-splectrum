@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-08-20
 title: "Cognition in Core Philosophy"
 description: "Cognition as a process within experience in core philosophy: the Western movement from Kant's turn through phenomenology and pragmatism, and the East."
 ---

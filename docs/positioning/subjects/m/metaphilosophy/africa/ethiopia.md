@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-24
 title: "Metaphilosophy: Ethiopia"
 description: "Philosophy in Ethiopia in its own words: the Book of the Wise Philosophers, Zera Yacob's Hatata of the 1660s, and his pupil Walda Heywat."
 ---

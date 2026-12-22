@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-06-26
 title: "Umberto Eco (1932–2016)"
 description: "Umberto Eco, the semiotician who systematised the field and then set its limits: a theory of codes, the open work, and the limits of interpretation."
 ---

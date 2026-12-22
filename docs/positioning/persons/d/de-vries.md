@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-28
 title: "Hugo de Vries (1848–1935)"
 description: "Hugo de Vries, Dutch botanist, was one of the three rediscoverers of Mendel's laws and argued that new species arise by sudden mutation."
 ---

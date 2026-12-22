@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-07-19
 title: "Peter L. Berger (1929–2017)"
 description: "Peter L. Berger, sociologist, co-author with Luckmann of The Social Construction of Reality, who later revised his own secularisation thesis."
 ---

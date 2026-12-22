@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-24
 title: "Metaphilosophy: The West Reading the Other Traditions"
 description: "Western judgements on whether other traditions had philosophy, from the Jesuits and Brucker through philosophy proper to the present disputes."
 ---

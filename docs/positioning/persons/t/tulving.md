@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-08-24
 title: "Endel Tulving (1927–2023)"
 description: "Endel Tulving's distinction between episodic and semantic memory, encoding specificity, and autonoetic consciousness as the ground of mental time travel."
 ---

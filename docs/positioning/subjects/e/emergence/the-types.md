@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-09-09
 title: "The Types of Emergence"
 description: "The named types and definitions of emergence across fields, from Mill's heteropathic effects to the disputed emergent abilities of large language models."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-29
 title: "Ecosystem and adoption"
 description: "Git's near-universal adoption, the hosting platforms built on top of it, the independent implementations of the format, and its reach beyond source code."
 ---

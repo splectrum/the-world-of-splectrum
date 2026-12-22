@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-28
 title: "Samuel Eilenberg (1913–1998)"
 description: "Samuel Eilenberg, Polish-American mathematician, created category theory with Mac Lane and worked on homological algebra and automata theory."
 ---

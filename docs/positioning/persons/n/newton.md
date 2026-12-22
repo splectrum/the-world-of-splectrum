@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-27
 title: "Isaac Newton (1642–1727)"
 description: "Newton named his work natural philosophy: laws, gravity and a method held to the phenomena, with absolute space, God and final causes still inside."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-13
 title: "Interrelational Pluralism"
 description: "The structural mechanism of creative interaction — how the many, interacting, produce more — across frameworks from Whitehead to Bateson to Luhmann."
 ---

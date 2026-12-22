@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-08-20
 title: "Bernard Baars (1946–)"
 description: "Dutch-American cognitive scientist of Global Workspace Theory: unconscious processes compete and the winner is broadcast across the brain."
 ---

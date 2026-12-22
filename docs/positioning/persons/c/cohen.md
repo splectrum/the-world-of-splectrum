@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-27
 title: "Hermann Cohen (1842–1918)"
 description: "Hermann Cohen, German philosopher and founder of Marburg neo-Kantianism, wrote on the productive role of thought, ethical socialism and religion."
 ---

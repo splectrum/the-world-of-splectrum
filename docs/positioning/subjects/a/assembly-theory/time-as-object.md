@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-26
 title: "Assembly Theory — Time as Object"
 description: "Assembly theory's metaphysical extension: time as a material property of complex objects, its identity and contingency claims, and rival views of time."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-26
 title: "Motoo Kimura (1924–1994)"
 description: "Japanese population geneticist: the neutral theory of molecular evolution, diffusion equations in genetics, the molecular clock, and the neutralist debate."
 ---

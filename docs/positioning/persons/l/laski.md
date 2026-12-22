@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-27
 title: "Harold Laski (1893–1950)"
 description: "Harold Laski, British pluralist political theorist, criticised state sovereignty and saw the state as one association among many, later turning to Marxism."
 ---

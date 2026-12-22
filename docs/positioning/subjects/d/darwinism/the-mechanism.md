@@ -2,7 +2,7 @@
 layout: default
 title: "The Mechanism"
 description: "How natural selection works: the formal structure of Darwinian selection, sexual selection as a second mechanism, and common misunderstandings of it."
-lastmod: 2026-12-22
+lastmod: 2026-05-16
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Darwinism](/positioning/subjects/d/darwinism/) > The Mechanism

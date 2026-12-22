@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-25
 title: "CAS — Applications and outward influence"
 description: "Where complex adaptive systems research has been applied: economics, biology, artificial life, ecology, networks, organisations, climate and epidemiology."
 ---

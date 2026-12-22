@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-27
 title: "Michael Oakeshott (1901–1990)"
 description: "Michael Oakeshott, British political philosopher, criticised rationalism in politics and defended practical knowledge and civil association."
 ---

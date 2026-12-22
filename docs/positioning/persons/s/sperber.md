@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-28
 title: "Dan Sperber (1942–)"
 description: "Dan Sperber, French cognitive scientist and anthropologist, explains culture by an epidemiology of representations and co-developed relevance theory."
 ---

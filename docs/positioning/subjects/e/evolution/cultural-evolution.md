@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-05
 title: "Cultural Evolution"
 description: "Cultural evolution: dual inheritance and transmission biases, why memetics faltered, Sperber's cultural attraction, and cultural group selection's critics."
 ---

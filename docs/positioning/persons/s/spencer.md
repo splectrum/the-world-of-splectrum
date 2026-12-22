@@ -2,7 +2,7 @@
 layout: default
 title: "Herbert Spencer (1820–1903)"
 description: "Herbert Spencer's synthetic philosophy, built on evolution as a universal principle: survival of the fittest, Social Darwinism, and his fame and eclipse."
-lastmod: 2026-12-22
+lastmod: 2026-09-28
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Spencer

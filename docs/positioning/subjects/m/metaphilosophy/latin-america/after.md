@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-24
 title: "Metaphilosophy: After Liberation"
 description: "Latin America after liberation in its own words: Quijano's coloniality of power, Lugones on gender, Fornet-Betancourt's intercultural dialogue."
 ---

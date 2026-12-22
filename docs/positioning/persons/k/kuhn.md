@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-16
 title: "Thomas Kuhn (1922–1996)"
 description: "Kuhn argued that science alternates between normal puzzle-solving and revolutionary paradigm shifts — incommensurability, not cumulative progress."
 ---

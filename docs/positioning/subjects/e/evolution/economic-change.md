@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-05
 title: "Economic and Institutional Change"
 description: "Evolutionary economics: Veblen, Schumpeter, Alchian, Hayek's selection of rules, Nelson and Winter's routines, and the dispute over generalised Darwinism."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-16
 title: "Karl Popper (1902–1994)"
 description: "Karl Popper's critical rationalism: falsification instead of verification, science advancing by eliminating errors, and the open society."
 ---

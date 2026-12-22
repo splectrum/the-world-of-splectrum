@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-26
 title: "R. A. Fisher (1890–1962)"
 description: "British statistician and geneticist: founder of population genetics, the fundamental theorem of natural selection, analysis of variance, and his eugenics."
 ---

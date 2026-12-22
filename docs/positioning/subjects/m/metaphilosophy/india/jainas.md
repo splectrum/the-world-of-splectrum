@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-23
 title: "Metaphilosophy: The Jainas"
 description: "The Jainas in their own words: the path of right view, knowledge and conduct, the doctrine of standpoints, the rules of debate, Haribhadra's survey."
 ---

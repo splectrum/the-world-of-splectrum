@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-09-11
 title: "The Paradigm Cases of Emergence"
 description: "Each definition of emergence beside the case it was built on, from chemistry and consciousness to magnets, markets and benchmark curves, and the clusters."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-08-22
 title: "Pamela Lyon"
 description: "Australian philosopher of biology: the biogenic approach to cognition and basal cognition as a field, starting from what life does, not human reports."
 ---

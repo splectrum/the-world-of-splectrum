@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-26
 title: "Roger Penrose (1931–)"
 description: "British mathematician and physicist: Penrose diagrams, the singularity theorems with Hawking, twistor theory, and consciousness as non-computational."
 ---

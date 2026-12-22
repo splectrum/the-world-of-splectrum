@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-06-22
 title: "Simone de Beauvoir (1908–1986)"
 description: "Simone de Beauvoir, French existentialist philosopher, wrote an ethics of ambiguity and, in The Second Sex, the account of woman as the Other."
 ---

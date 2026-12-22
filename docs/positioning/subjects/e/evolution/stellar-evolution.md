@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-05
 title: "Stellar Evolution"
 description: "Stellar evolution, a star's life course read off many stars: Herschel, Lockyer's inorganic evolution, Russell's sequence, nuclear burning, Baade."
 ---

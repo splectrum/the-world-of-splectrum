@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-06-24
 title: "Jakob von Uexküll (1864–1944)"
 description: "Jakob von Uexküll's Umwelt, the subjective world each organism builds from what carries meaning for it, his political writings, and biosemiotics."
 ---

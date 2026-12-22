@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-29
 title: "The log and the record"
 description: "Kafka's commit log: topics and partitions, the anatomy of a record, pull-based reading with offsets and replay, and the log as a unifying abstraction."
 ---

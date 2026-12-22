@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-26
 title: "W. D. Hamilton (1936–2000)"
 description: "British evolutionary biologist: inclusive fitness, Hamilton's rule, the genetical evolution of social behaviour, sex and parasites, and sex ratios."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-20
 title: "Richard Dawkins (1941–)"
 description: "British evolutionary biologist known for the gene-centric view of evolution: the selfish gene, the extended phenotype, memes and universal Darwinism."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-09-26
 title: "The Critical Tradition"
 description: "The critical philosophy of history, on what kind of knowledge history is: Dilthey, Collingwood, Hempel against Dray, and narrativism from White to Ricoeur."
 ---

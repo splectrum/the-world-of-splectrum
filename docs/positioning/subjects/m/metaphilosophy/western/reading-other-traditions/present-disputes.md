@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-24
 title: "Metaphilosophy: The Present Disputes"
 description: "Western scholars on whether India, China, Japan, Africa, the Americas and the Islamic world had philosophy, and Garfield and Van Norden on the departments."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-27
 title: "Metaphilosophy: The New Philosophy"
 description: "The seventeenth century in its own words: Descartes's tree and geometry, Bacon's bee, Galileo's book of nature, Locke's under-labourer, Spinoza, Leibniz."
 ---

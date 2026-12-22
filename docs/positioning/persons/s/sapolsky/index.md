@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-15
 title: "Robert Sapolsky (1957–)"
 description: "Robert Sapolsky on the biology of human behaviour across every layer, from genes, hormones and brain to culture and evolution, none sufficient alone."
 ---

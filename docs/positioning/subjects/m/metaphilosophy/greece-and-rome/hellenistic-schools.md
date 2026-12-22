@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-24
 title: "Metaphilosophy: The Hellenistic Schools"
 description: "The Epicureans, Stoics, Cynics and sceptics in their own words: health of the soul, an art, a short cut to virtue, and a search that goes on."
 ---

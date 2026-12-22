@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-21
 title: "Ludwig Wittgenstein (1889–1951)"
 description: "Ludwig Wittgenstein: the Tractatus on picturing and showing; the Investigations on meaning as use, language games, rule-following and forms of life."
 ---

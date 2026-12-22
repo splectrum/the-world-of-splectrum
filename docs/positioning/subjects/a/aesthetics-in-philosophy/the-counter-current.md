@@ -2,7 +2,7 @@
 layout: default
 title: "The counter-current — aesthetics as foundational"
 description: "The thinkers who argued aesthetics belongs at the foundation of philosophy, from Schiller through Schopenhauer, Nietzsche, Dewey and Heidegger to Rancière."
-lastmod: 2026-12-22
+lastmod: 2026-12-16
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [The standing of aesthetics](/positioning/subjects/a/aesthetics-in-philosophy/) > The counter-current

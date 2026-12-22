@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-06-26
 title: "Roland Barthes (1915–1980)"
 description: "Roland Barthes, the critic who turned semiology on everyday culture: myth as second-order signification, connotation, the death of the author."
 ---

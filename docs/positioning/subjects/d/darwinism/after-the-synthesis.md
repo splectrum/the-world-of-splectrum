@@ -2,7 +2,7 @@
 layout: default
 title: "After the Synthesis"
 description: "How the Modern Synthesis was extended and contested: neutral theory, kin selection, punctuated equilibrium, evo-devo, niche construction, the EES debate."
-lastmod: 2026-12-22
+lastmod: 2026-05-26
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Darwinism](/positioning/subjects/d/darwinism/) > After the Synthesis

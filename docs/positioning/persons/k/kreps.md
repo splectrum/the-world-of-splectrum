@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-29
 title: "Jay Kreps"
 description: "American software engineer: co-creator of Apache Kafka, author of the essay 'The Log', and co-founder and CEO of Confluent, the company built around Kafka."
 ---

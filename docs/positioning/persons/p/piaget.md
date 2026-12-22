@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-07-03
 title: "Jean Piaget (1896–1980)"
 description: "Jean Piaget's genetic epistemology: how knowledge grows, with the child's development of logic and the categories as a laboratory for epistemology."
 ---

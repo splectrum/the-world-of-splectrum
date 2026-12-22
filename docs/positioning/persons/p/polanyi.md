@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-16
 title: "Michael Polanyi (1891–1976)"
 description: "Polanyi argued that all knowledge rests on what cannot be fully articulated — tacit knowing, indwelling, the knower as participant not observer."
 ---

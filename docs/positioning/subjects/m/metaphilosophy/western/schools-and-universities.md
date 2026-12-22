@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-27
 title: "Metaphilosophy: The Schools and the Universities"
 description: "The Latin schools in their own words: faith seeking understanding, the disputed question, Aquinas, Roger Bacon's experience, the arts masters and 1277."
 ---

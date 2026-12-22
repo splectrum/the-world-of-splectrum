@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-27
 title: "Friedrich Hayek (1899–1992)"
 description: "Austrian-British economist and political philosopher: the knowledge problem, the price mechanism, spontaneous order, and the critique of central planning."
 ---

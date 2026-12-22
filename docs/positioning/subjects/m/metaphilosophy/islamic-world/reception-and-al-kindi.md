@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-24
 title: "Metaphilosophy: The Reception and al-Kindī"
 description: "The coming of the Greek sciences in the tradition's own accounts, al-Kindī's truth from wherever it comes, and the debate over Greek logic."
 ---

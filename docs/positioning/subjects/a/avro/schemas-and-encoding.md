@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-29
 title: "Schemas and encoding"
 description: "Avro's data model — schemas written in JSON, the primitive and complex type system, and the compact binary and JSON encodings the schema drives."
 ---

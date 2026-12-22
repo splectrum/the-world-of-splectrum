@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-09-15
 title: "David Wolpert"
 description: "David Wolpert, physicist and computer scientist: the No Free Lunch theorems, the stochastic thermodynamics of computation, physical limits on inference."
 ---

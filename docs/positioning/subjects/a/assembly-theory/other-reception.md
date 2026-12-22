@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-26
 title: "Assembly Theory — Other Reception"
 description: "The philosopher's middle-ground critique, chemistry-side critics, defenders' broader work, and the shape of the debate as a whole."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-26
 title: "Sewall Wright (1889–1988)"
 description: "Sewall Wright, American geneticist: adaptive landscapes, genetic drift, the shifting balance theory, path coefficients, and the Wright-Fisher tension."
 ---

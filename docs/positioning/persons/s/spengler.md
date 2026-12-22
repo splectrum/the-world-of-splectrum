@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-09-30
 title: "Oswald Spengler (1880–1936)"
 description: "Oswald Spengler's The Decline of the West: cultures as organisms with a fixed life course, culture and civilisation, the prime symbol, Man and Technics."
 ---

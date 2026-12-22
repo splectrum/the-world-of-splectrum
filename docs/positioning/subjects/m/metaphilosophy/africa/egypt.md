@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-24
 title: "Metaphilosophy: The Egyptian Instructions"
 description: "The Egyptian instructions in their own words: Ptahhotep's fair speech and maat, Merikare, Amenemope, and the Dispute between a Man and his Ba."
 ---

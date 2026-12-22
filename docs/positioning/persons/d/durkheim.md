@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-09-09
 title: "Émile Durkheim (1858–1917)"
 description: "French sociologist and founder of the discipline: social facts as exterior and constraining, anomie, collective representations, society sui generis."
 ---

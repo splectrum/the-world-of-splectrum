@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-27
 title: "Metaphilosophy: Philosophy and the Special Sciences"
 description: "Philosophy beside the sciences in its own words: Russell's residue, the journals, the philosophies of the special sciences, and accounts of the split."
 ---

@@ -2,7 +2,7 @@
 layout: default
 title: "Charles Lyell (1797–1875)"
 description: "Scottish geologist who won acceptance for uniformitarianism and deep time: Principles of Geology, the Tertiary classification, and the book on the Beagle."
-lastmod: 2026-12-22
+lastmod: 2026-05-28
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Lyell

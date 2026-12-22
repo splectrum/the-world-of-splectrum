@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-28
 title: "Francis Crick (1916–2004)"
 description: "British molecular biologist Francis Crick: the DNA double helix with Watson, the central dogma, the genetic code, neural correlates of consciousness."
 ---

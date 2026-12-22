@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-09-26
 title: "Machine Translation"
 description: "Machine translation from Weaver's 1949 memorandum through rule-based, statistical and neural systems to large language models, and what theory makes of it."
 ---

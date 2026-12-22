@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-18
 title: "Category Theory of Language"
 description: "Category theory applied to language: Lambek's types, DisCoCat, the enriched category of texts, formal concepts from the nucleus, the structuralist claim."
 ---

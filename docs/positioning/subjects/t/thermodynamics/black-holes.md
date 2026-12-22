@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-09-25
 title: "Black Holes"
 description: "Black hole thermodynamics: Bekenstein entropy, Hawking radiation, the information paradox, and whether a black hole has entropy literally or by analogy."
 ---

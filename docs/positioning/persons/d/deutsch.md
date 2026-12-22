@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-28
 title: "David Deutsch (1953–)"
 description: "David Deutsch, British physicist, described the universal quantum computer, proposed constructor theory and defends the many-worlds interpretation."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-05
 title: "Progress and Direction"
 description: "Whether evolution has a direction: Spencer's law of progress, Darwin on both sides, the debate from Julian Huxley to Gould and Ruse, and recurrence."
 ---

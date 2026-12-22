@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-24
 title: "Metaphilosophy: The Context of the End Claims"
 description: "Conditions named in the literature around the end-of-philosophy claims: philosophy's lost role after Hegel, the world as picture, the linguistic turn."
 ---

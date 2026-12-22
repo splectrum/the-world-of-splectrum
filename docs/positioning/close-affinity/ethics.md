@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-12
 title: "Ethics"
 description: "SPLectrum's ethics reads values off the language game an actor plays, a dynamic found across metaethics: forms of life, instituted norms, a shared base."
 ---

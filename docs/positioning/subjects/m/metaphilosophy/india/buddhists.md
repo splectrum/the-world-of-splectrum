@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-23
 title: "Metaphilosophy: The Buddhists"
 description: "The Buddhists in their own words: the undeclared questions, the poisoned arrow, Nāgasena's scholar's talk, Nāgārjuna on views, Dharmakīrti."
 ---

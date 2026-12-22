@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-06-28
 title: "Lev Vygotsky (1896–1934)"
 description: "Lev Vygotsky's cultural-historical psychology: higher mental functions appear first between people, then within the person, mediated by signs and language."
 ---

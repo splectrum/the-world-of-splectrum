@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-09-11
 title: "The Sortings of Emergence"
 description: "How the emergence field sorts its notions: weak and strong, epistemic and ontological, synchronic and diachronic, Humphreys' modifiers, and what emerges."
 ---

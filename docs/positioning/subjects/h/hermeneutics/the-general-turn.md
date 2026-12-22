@@ -2,7 +2,7 @@
 layout: default
 title: "Hermeneutics: the general turn and the human sciences"
 description: "How hermeneutics became a general art and a basis for the human sciences, from biblical and legal exegesis through Schleiermacher to Dilthey's Verstehen."
-lastmod: 2026-12-22
+lastmod: 2026-06-22
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Hermeneutics](/positioning/subjects/h/hermeneutics/) > The general turn

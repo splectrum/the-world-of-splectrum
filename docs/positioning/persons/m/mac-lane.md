@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-18
 title: "Saunders Mac Lane (1909–2005)"
 description: "Saunders Mac Lane, American mathematician, created category theory with Eilenberg and wrote its textbook, Categories for the Working Mathematician."
 ---

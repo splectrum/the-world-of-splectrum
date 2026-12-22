@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-28
 title: "Jean-François Lyotard (1924–1998)"
 description: "Jean-François Lyotard and the postmodern condition: grand narratives collapse into a plurality of language games, none entitled to subsume the others."
 ---

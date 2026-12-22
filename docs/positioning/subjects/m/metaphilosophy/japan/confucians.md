@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-24
 title: "Metaphilosophy: The Confucians in Japan"
 description: "The Edo Confucians in their own words: Hayashi Razan's reading, Itō Jinsai's philology, Ogyū Sorai's made Way, Kaibara Ekken's doubt, Ishida Baigan."
 ---

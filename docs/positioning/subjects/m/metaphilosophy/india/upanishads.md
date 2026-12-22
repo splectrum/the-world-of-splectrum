@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-23
 title: "Metaphilosophy: The Upaniṣads"
 description: "The Upaniṣads in their own words: the higher and the lower knowledge, the Self whose knower overcomes grief, and the seeker who goes to a teacher."
 ---

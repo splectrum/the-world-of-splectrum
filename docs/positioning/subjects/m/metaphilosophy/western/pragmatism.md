@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-24
 title: "Metaphilosophy: Pragmatism"
 description: "Pragmatism in its own words: James's clash of temperaments and pragmatic method, Dewey's reconstruction for the problems of men, and Rorty."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-09-09
 title: "Mark Bedau (1953–)"
 description: "American philosopher of weak emergence, macro-behaviour derivable from micro-dynamics only by simulation, and of artificial life and protocells."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-27
 title: "Metaphilosophy: Natural Philosophy"
 description: "Natural philosophy in its own words: what the name covered, how it came to mean physics, Naturphilosophie apart, the calls to revive it, and the dispute."
 ---

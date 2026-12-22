@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-05
 title: "Evolutionary Computation"
 description: "Evolutionary computation, from Turing's child machine to evolutionary programming, evolution strategies, Holland's genetic algorithms, genetic programming."
 ---

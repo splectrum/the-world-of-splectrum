@@ -2,7 +2,7 @@
 layout: default
 title: "Hermeneutics: the ontological turn and the disputes"
 description: "Hermeneutics as a mode of being: Heidegger, Gadamer and Ricoeur, and the disputes it met from Betti, Hirsch, Habermas and Derrida."
-lastmod: 2026-12-22
+lastmod: 2026-06-22
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Hermeneutics](/positioning/subjects/h/hermeneutics/) > The ontological turn

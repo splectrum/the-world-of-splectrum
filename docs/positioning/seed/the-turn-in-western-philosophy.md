@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-13
 title: "The Turn in Western Philosophy"
 description: "From Descartes to the relational turn — how Western philosophy discovered the observer, cracked the outside view, and turned toward relation as primary."
 ---

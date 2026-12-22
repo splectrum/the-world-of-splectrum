@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-20
 title: "Peter Godfrey-Smith (1965–)"
 description: "Australian philosopher of biology: Darwinian populations, reproducers rather than replicators, the environmental complexity thesis, and the octopus mind."
 ---

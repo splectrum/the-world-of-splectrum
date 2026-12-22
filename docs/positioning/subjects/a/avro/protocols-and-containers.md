@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-29
 title: "Protocols and containers"
 description: "Avro beyond serialization: object container files, the RPC protocol and its schema-exchanging handshake, and logical types over the base type system."
 ---

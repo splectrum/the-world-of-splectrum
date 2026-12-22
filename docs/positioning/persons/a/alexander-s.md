@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-09-30
 title: "Samuel Alexander (1859–1938)"
 description: "British philosopher of Space, Time and Deity: space-time as the stuff of the world, emergent levels from matter to mind and deity, emergent evolution."
 ---

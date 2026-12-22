@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-19
 title: "Nishida Kitarō (1870–1945)"
 description: "Nishida Kitarō, founder of the Kyoto School: pure experience before the subject-object split, the logic of place, and absolute nothingness."
 ---

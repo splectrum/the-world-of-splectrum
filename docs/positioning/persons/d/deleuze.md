@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-19
 title: "Gilles Deleuze (1925–1995)"
 description: "Gilles Deleuze, French philosopher of immanence, put difference before identity and wrote of the rhizome, assemblages, deterritorialisation and the fold."
 ---

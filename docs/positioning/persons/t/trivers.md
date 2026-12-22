@@ -2,7 +2,7 @@
 layout: default
 title: "Robert Trivers (1943–2026)"
 description: "Robert Trivers, evolutionary biologist: reciprocal altruism, parental investment, parent-offspring conflict, self-deception, and intragenomic conflict."
-lastmod: 2026-12-22
+lastmod: 2026-05-15
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Trivers

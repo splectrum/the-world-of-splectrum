@@ -2,7 +2,7 @@
 layout: default
 title: "Cultural Extensions"
 description: "Darwinian thinking beyond biology: memes, cultural evolution, evolutionary psychology and economics, universal Darwinism, and where the analogies break."
-lastmod: 2026-12-22
+lastmod: 2026-05-26
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Darwinism](/positioning/subjects/d/darwinism/) > Cultural Extensions

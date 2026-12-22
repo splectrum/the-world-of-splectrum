@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-24
 title: "Metaphilosophy: Philosophy in Japan"
 description: "Philosophy in Japan in its own words: learning and the Ways, Kūkai's ranking and Tominaga's layering of the teachings, and the lines of thought."
 ---

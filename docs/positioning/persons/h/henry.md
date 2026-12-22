@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-11-21
 title: "Michel Henry (1922–2002)"
 description: "Michel Henry's material phenomenology: life as self-revelation in radical immanence, and community lying in the one life all the living share."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-09-30
 title: "Leslie White (1900–1975)"
 description: "Leslie White revived cultural evolution against the Boasians: the energy law of cultural evolution, the symbol as the basis of culture, and culturology."
 ---

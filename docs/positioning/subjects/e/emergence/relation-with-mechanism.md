@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-09-10
 title: "Emergence — Relation with Mechanism"
 description: "The types of emergence sorted by their definitions: whether each states a mechanism, its formalism, how it is given, and which terms it takes as primitive."
 ---

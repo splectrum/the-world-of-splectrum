@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-06-13
 title: "Cornelius Castoriadis (1922–1997)"
 description: "Cornelius Castoriadis, Greek-French philosopher, held that societies create themselves through the imaginary, and that autonomy is doing so consciously."
 ---

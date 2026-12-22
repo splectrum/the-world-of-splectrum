@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-24
 title: "Metaphilosophy: The Kyoto School"
 description: "The Kyoto School in its own words: Nishida's religion as the conclusion of philosophy, Tanabe's metanoetics, Nishitani, Watsuji and Tosaka."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-28
 title: "Georgy Gause (1910–1986)"
 description: "Georgy Gause, Soviet biologist, showed by experiment that two species cannot share one limiting resource for long, the competitive exclusion principle."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-06-23
 title: "The philosophy of art"
 description: "The philosophy of art, where the dynamics of meaning keeps its name: expression in Croce and Collingwood, Ricoeur's metaphor, Cassirer's symbolic forms."
 ---

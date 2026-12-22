@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-07-03
 title: "Iris Murdoch (1919–1999)"
 description: "Murdoch argued that moral life depends on quality of perception — attention, a just and loving gaze, is the foundation of ethics, not choice or principle."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-27
 title: "George Gaylord Simpson (1902–1984)"
 description: "George Gaylord Simpson, American paleontologist, brought the fossil record into the Modern Synthesis with Tempo and Mode in Evolution."
 ---

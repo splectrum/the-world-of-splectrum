@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-05
 title: "Henri Bergson (1859–1941)"
 description: "Bergson put duration at the centre: lived time against clock time, freedom, memory, creative evolution and the élan vital, intuition against the intellect."
 ---

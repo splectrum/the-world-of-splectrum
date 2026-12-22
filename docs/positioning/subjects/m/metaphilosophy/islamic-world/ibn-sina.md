@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-24
 title: "Metaphilosophy: Ibn Sīnā"
 description: "Ibn Sīnā in his own words: wisdom as the soul becoming an intelligible world, prophecy within practical science, his two books, and how he learned."
 ---

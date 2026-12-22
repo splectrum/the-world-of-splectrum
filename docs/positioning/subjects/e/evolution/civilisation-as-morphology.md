@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-05
 title: "Civilisation as Morphology"
 description: "The life course of civilisations: Spengler's morphology, Toynbee's growth and breakdown, Quigley, Tainter's and Diamond's collapse, and Nisbet's critique."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-24
 title: "Metaphilosophy: Aristotle and the Lyceum"
 description: "Aristotle in his own words: the desire to know, the only free science, contemplation as the highest life, ethics for acting, the exhortation."
 ---

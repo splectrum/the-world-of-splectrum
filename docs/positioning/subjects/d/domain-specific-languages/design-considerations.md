@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-13
 title: "DSL Design Considerations"
 description: "When to build a domain-specific language, the costs and benefits, common pitfalls, implementation patterns, and strategies for language evolution."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-11-20
 title: "Jean-Paul Sartre (1905–1980)"
 description: "Sartre took phenomenology into existentialism — radical freedom, consciousness as pure intentionality, existence before essence."
 ---

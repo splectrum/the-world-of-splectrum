@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-09-14
 title: "The Working Subject"
 description: "Thermodynamics in use: chemical thermodynamics and free energies, engineering cycles and bioenergetics, the settled trunk of the field beyond its disputes."
 ---

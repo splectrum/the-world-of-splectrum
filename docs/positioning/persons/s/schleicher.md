@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-09-29
 title: "August Schleicher (1821–1868)"
 description: "August Schleicher, German linguist: the first family tree of languages, the reconstructed Indo-European parent language, languages as natural organisms."
 ---

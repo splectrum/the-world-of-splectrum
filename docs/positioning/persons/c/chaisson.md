@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-12
 title: "Eric Chaisson (1946–)"
 description: "American astrophysicist Eric Chaisson: cosmic evolution from radiation to society, energy rate density as a measure of complexity, and big history."
 ---

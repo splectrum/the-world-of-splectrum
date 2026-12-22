@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-24
 title: "Metaphilosophy: Analytic Philosophy"
 description: "Analytic philosophy in its own words: Russell's logic as the essence of philosophy, Wittgenstein's clarification and therapy, Carnap, Austin."
 ---

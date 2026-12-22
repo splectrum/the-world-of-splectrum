@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-12
 title: "The seed and Philosophy"
 description: "The six seed principles read across Western philosophy, one by one: from Heidegger and Fichte to Wittgenstein, Peirce, Goodman and Kuhn."
 ---

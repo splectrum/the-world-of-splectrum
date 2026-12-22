@@ -2,7 +2,7 @@
 layout: default
 title: "The Integration with Genetics"
 description: "How Darwinism became genetically grounded — from Mendel's rediscovery in 1900 through population genetics and the Modern Synthesis to the molecular era."
-lastmod: 2026-12-22
+lastmod: 2026-05-26
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Darwinism](/positioning/subjects/d/darwinism/) > The Integration with Genetics

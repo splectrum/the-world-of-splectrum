@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-29
 title: "The navigation model"
 description: "XPath's navigation model: location paths built from steps of axis, node test and predicate, the compact and full syntaxes, and the move to typed sequences."
 ---

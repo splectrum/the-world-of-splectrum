@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-11-27
 title: "Martin Heidegger (1889–1976)"
 description: "German philosopher of the question of being: Being and Time, being-in-the-world, the history of being, technology and language, and the Nazi years."
 ---

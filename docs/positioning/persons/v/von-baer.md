@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-28
 title: "Karl Ernst von Baer (1792–1876)"
 description: "Karl Ernst von Baer, embryologist: von Baer's laws of embryology, the discovery of the mammalian ovum, and shared development as evidence of descent."
 ---

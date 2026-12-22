@@ -2,7 +2,7 @@
 layout: default
 title: "W. Brian Arthur (1945–)"
 description: "Irish-American economist of increasing returns, path dependence and complexity economics, the Santa Fe programme against equilibrium assumptions."
-lastmod: 2026-12-22
+lastmod: 2026-09-29
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Arthur

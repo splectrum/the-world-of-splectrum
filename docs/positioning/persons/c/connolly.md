@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-15
 title: "William E. Connolly (1938–)"
 description: "William E. Connolly separated pluralism from pluralisation, existing diversity from new diversity emerging: deep pluralism grounded in process ontology."
 ---

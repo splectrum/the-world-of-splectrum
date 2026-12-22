@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-11-02
 title: "Metaphilosophy: Philosophy in Latin America"
 description: "Philosophy in Latin America in its own words: a late name, Gaos's thought against philosophy, the region's own generations, and its lines."
 ---

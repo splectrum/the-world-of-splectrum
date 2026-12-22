@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-06-13
 title: "Paul Ricoeur (1913–2005)"
 description: "Paul Ricoeur, French philosopher, wrote a hermeneutics of the self that takes the long route through symbol, metaphor and narrative."
 ---

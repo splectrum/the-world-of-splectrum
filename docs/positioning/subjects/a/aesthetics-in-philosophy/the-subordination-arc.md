@@ -2,7 +2,7 @@
 layout: default
 title: "The subordination of aesthetics"
 description: "The subordination of aesthetics: Plato's banishment of the poets, Baumgarten's lower gnoseology, Kant, Hegel's verdict on art, and analytic neglect."
-lastmod: 2026-12-22
+lastmod: 2026-06-13
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [The standing of aesthetics](/positioning/subjects/a/aesthetics-in-philosophy/) > The subordination arc

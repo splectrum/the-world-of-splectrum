@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-06-28
 title: "John B. Watson (1878–1958)"
 description: "John B. Watson founded behaviourism: psychology as the objective science of observable behaviour, the Little Albert experiment, and his fall from academia."
 ---

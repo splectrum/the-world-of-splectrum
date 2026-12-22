@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-16
 title: "Sara Imari Walker"
 description: "Sara Imari Walker on the physics of life: assembly theory with Lee Cronin, the split between life and alive, and time as a material property of objects."
 ---

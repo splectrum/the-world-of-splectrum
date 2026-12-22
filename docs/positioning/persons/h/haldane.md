@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-26
 title: "J. B. S. Haldane (1892–1964)"
 description: "British-Indian geneticist and polymath: co-founder of population genetics, the cost of natural selection, the origin of life, and a Marxist science writer."
 ---

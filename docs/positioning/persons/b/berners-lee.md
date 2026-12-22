@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-29
 title: "Tim Berners-Lee (1955–)"
 description: "English computer scientist Tim Berners-Lee, inventor of the World Wide Web, author of HTTP, HTML and the URL, founder of the W3C, voice of an open web."
 ---

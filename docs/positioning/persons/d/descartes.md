@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-16
 title: "René Descartes (1596–1650)"
 description: "Descartes made doubt a method and the thinking self the first certainty, and divided mind from a physical world explained as matter in motion."
 ---

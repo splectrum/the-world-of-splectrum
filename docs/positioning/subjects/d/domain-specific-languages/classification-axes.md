@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-13
 title: "DSL Classification Axes"
 description: "How domain-specific languages are classified: internal or external, declarative or imperative, notational or executable, Turing-complete or not, and more."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-04
 title: "Isabelle Stengers (1949–)"
 description: "Isabelle Stengers, philosopher of science: the books with Prigogine, cosmopolitics and the ecology of practices, thinking with Whitehead, slow science."
 ---

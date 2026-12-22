@@ -2,7 +2,7 @@
 layout: default
 title: "The genealogical branch"
 description: "Metaphysics read against itself, diagnosed rather than built or refuted: Nietzsche's suspicion of the true world and Derrida's metaphysics of presence."
-lastmod: 2026-12-22
+lastmod: 2026-12-16
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Metaphysics](/positioning/subjects/m/metaphysics/) > The genealogical branch

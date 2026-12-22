@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-23
 title: "Metaphilosophy: Dark Learning"
 description: "Dark Learning (xuanxue) on philosophy: Wang Bi on words, images and meaning, the sage who embodies nothingness, and Guo Xiang."
 ---

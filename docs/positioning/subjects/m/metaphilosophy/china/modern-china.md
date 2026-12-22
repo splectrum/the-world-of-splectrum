@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-23
 title: "Metaphilosophy: Modern China"
 description: "Modern China on philosophy: zhexue, Hu Shi and Feng Youlan, Jin Yuelin's question, the New Confucian manifesto, the legitimacy debate."
 ---

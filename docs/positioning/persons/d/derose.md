@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-06-26
 title: "Steven DeRose"
 description: "Steven DeRose, American computer scientist and a founder of descriptive markup: designer of the first SGML browser, co-editor of XPath and XPointer."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-16
 title: "Immanuel Kant (1724–1804)"
 description: "Kant asked what reason can know, do and hope: the categories, the thing-in-itself, the limits of metaphysics, the moral law, beauty, perpetual peace."
 ---

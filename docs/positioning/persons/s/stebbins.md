@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-27
 title: "G. Ledyard Stebbins (1906–2000)"
 description: "G. Ledyard Stebbins, botanist of the Modern Synthesis: Variation and Evolution in Plants, polyploidy, hybridisation and the evolution of plant species."
 ---

@@ -25,7 +25,7 @@ Every page gets reviewed when it is done — a new page, or a rework of an exist
 
 ## Sweeps
 
-A consistency sweep (one rule applied across many pages) is not a page done: there is no per-page cold review, `lastmod` stays unchanged, and the sweep is checked by grep and a sample read, then reported page by page. A sweep that rewrites a passage or changes what a page holds makes that page a rework, and the order above applies to it.
+A consistency sweep (one rule applied across many pages) is not a page done: there is no per-page cold review, `lastmod` stays unchanged (also when a sweep brief says otherwise: a page keeps today's date only where the sweep changed what it claims; Jules, 2026-12-22, after the References sweep), and the sweep is checked by grep and a sample read, then reported page by page. A sweep that rewrites a passage or changes what a page holds makes that page a rework, and the order above applies to it.
 
 ## Why
 

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-16
 title: "Hans Reichenbach (1891–1953)"
 description: "Hans Reichenbach, logical empiricist: probability and induction, discovery and justification, relativity, the common cause and the direction of time."
 ---

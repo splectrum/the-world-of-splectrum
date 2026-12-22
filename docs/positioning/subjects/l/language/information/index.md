@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-21
 title: "Information and Communication Theory"
 description: "Information and communication theory and the word language: the message as a sequence of symbols, information as a quantity, signals and codes, meaning."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-17
 title: "Mutualism in biology"
 description: "Mutualism in biology, from the ecological concept through game theory and evolutionary biology to complex adaptive systems and current research."
 ---

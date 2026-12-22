@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-11-21
 title: "Epistemology"
 description: "Knowing as disclosed and private, stabilised by convergence, read across the disclosive and dissolving stances and the naturalistic and social turns."
 ---

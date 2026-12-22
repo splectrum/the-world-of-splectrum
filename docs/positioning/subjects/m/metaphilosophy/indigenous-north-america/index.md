@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-11-05
 title: "Metaphilosophy: Philosophy in Indigenous North America"
 description: "Indigenous thought in North America in its own words: knowing from experience and from the land, and a new field in the academy."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-12
 title: "Daniel Dennett (1942–2024)"
 description: "American philosopher of mind: the intentional stance, Consciousness Explained, Darwin's Dangerous Idea, memes, free will, and a deflationary naturalism."
 ---

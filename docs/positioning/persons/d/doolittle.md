@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-28
 title: "W. Ford Doolittle (1941–)"
 description: "W. Ford Doolittle, Canadian biochemist, argued that horizontal gene transfer makes the early history of life a web rather than a universal tree."
 ---

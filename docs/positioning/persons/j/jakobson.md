@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-06-26
 title: "Roman Jakobson (1896–1982)"
 description: "Roman Jakobson, structural linguist of the six functions of communication, the poetic function, and metaphor and metonymy, bridging Saussure and Peirce."
 ---

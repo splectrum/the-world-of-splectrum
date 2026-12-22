@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-24
 title: "Metaphilosophy: An American Philosophy"
 description: "Philosophy after independence in its own words: Simón Rodríguez, Bello's University of Chile, Alberdi's American philosophy, Martí's Nuestra América."
 ---

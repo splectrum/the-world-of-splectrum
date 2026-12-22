@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-09-11
 title: "Mark W. Moffett (1958–)"
 description: "American tropical biologist: anonymous societies held together by identity markers, and the structural comparison between ant colonies and human societies."
 ---

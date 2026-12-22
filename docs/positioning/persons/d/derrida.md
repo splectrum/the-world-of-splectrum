@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-19
 title: "Jacques Derrida (1930–2004)"
 description: "Jacques Derrida, French philosopher of deconstruction, questioned the metaphysics of presence through différance, the trace and the supplement."
 ---

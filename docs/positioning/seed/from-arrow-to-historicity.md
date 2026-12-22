@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-15
 title: "From Arrow to Historicity"
 description: "How the thermodynamic arrow of time connects to historicity: decoherence, branch systems, the asymmetry of traces, and how systems retain their structure."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-19
 title: "Plato (c. 428–348 BCE)"
 description: "Plato, Greek philosopher and founder of the Academy, set out the theory of Forms and, in the Republic, the cave and the banishment of the poets."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-28
 title: "Werner Heisenberg (1901–1976)"
 description: "German physicist: matrix mechanics, the uncertainty principle, the Copenhagen interpretation, and what quantum mechanics says about reality."
 ---

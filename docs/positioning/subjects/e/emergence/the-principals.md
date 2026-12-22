@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-09-10
 title: "The Principals of the Emergence Debate"
 description: "The five principals of the emergence debate, Broad, Kim, Bedau, Jessica Wilson and Chalmers, and what each brings to defining and distinguishing emergence."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-09-30
 title: "Manfred Eigen (1927–2019)"
 description: "German biophysical chemist and Nobel laureate: selection among self-replicating molecules, the error threshold, the quasispecies, and the hypercycle."
 ---

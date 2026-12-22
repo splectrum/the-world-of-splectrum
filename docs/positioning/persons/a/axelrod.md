@@ -2,7 +2,7 @@
 layout: default
 title: "Robert Axelrod (1943–)"
 description: "American political scientist of the evolution of cooperation: prisoner's dilemma tournaments, tit-for-tat, cooperation without central enforcement."
-lastmod: 2026-12-22
+lastmod: 2026-05-28
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Axelrod

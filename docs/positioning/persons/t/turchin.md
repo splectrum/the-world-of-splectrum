@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-09-30
 title: "Peter Turchin (1957–)"
 description: "Peter Turchin's cliodynamics: secular cycles and structural-demographic theory, elite overproduction, asabiya, cultural multilevel selection, and Seshat."
 ---

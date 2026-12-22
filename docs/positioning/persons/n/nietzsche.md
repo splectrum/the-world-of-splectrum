@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-18
 title: "Friedrich Nietzsche (1844–1900)"
 description: "Friedrich Nietzsche, German philosopher, called for a revaluation of all values through perspectivism, the will to power and eternal recurrence."
 ---

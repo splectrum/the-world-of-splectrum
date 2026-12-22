@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-09-29
 title: "Lewis Mumford (1895–1990)"
 description: "American historian of technology and cities: Technics and Civilization, the clock as key machine, The City in History, and the megamachine."
 ---

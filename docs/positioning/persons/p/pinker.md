@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-21
 title: "Steven Pinker (1954–)"
 description: "Canadian-American cognitive scientist: evolutionary psychology, the language instinct, The Blank Slate, the decline of violence, and the Enlightenment."
 ---

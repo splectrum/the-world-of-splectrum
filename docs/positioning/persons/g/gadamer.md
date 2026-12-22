@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-16
 title: "Hans-Georg Gadamer (1900–2002)"
 description: "Gadamer's philosophical hermeneutics: understanding starts from prejudice and tradition, works as a conversation, and has language as its medium."
 ---

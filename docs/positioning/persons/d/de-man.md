@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-12
 title: "Paul de Man (1919–1983)"
 description: "Paul de Man, the Yale school's most rigorous reader: literature as where language's figural character shows, and the scandal that marked deconstruction."
 ---

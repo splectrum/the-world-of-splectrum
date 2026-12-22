@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-26
 title: "Assembly Theory — The Mineral Exchange"
 description: "The exchange between Robert Hazen's group and the assembly theory team over whether minerals can pass the assembly index threshold set for biosignatures."
 ---

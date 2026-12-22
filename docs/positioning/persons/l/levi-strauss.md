@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-06-13
 title: "Claude Lévi-Strauss (1908–2009)"
 description: "Claude Lévi-Strauss's structural anthropology: binary oppositions, kinship structures, the raw and the cooked, myth, and the science of the concrete."
 ---

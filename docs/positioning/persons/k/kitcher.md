@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-28
 title: "Philip Kitcher (1947–)"
 description: "British-American philosopher of science: the organisation of cognitive labour, The Advancement of Science, the critique of Hull, and mathematics."
 ---

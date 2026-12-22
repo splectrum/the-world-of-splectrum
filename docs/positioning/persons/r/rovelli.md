@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-05
 title: "Carlo Rovelli (1956–)"
 description: "Rovelli, a founder of loop quantum gravity and author of relational quantum mechanics, writes on time, entropy, meaning and philosophy."
 ---

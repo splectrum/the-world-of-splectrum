@@ -2,7 +2,7 @@
 layout: default
 title: "Pluralism and its disputes"
 description: "The disputes pluralism lives in: the boundary with relativism, the self-refutation charge, anything goes, and how many true accounts one world can bear."
-lastmod: 2026-12-22
+lastmod: 2026-07-14
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Pluralism](/positioning/subjects/p/pluralism/) > The disputes

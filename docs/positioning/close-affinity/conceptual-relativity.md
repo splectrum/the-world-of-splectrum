@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-09-08
 title: "Conceptual Relativity"
 description: "Conceptual relativity as the scheme acting like a reference frame, across Carnap, Quine, Goodman, Kuhn and Putnam, and in relational quantum mechanics."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-26
 title: "Niles Eldredge (1943–)"
 description: "American paleontologist: punctuated equilibrium with Gould, hierarchy theory, and macroevolution as not reducible to microevolution."
 ---

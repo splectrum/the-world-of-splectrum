@@ -2,7 +2,7 @@
 layout: default
 title: "Where the stances combine"
 description: "Metaphysical positions that combine stances: process philosophy, radical empiricism, phenomenology's constructive reach, enactivism and the Kyoto School."
-lastmod: 2026-12-22
+lastmod: 2026-12-16
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Metaphysics](/positioning/subjects/m/metaphysics/) > Where the stances combine

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-24
 title: "Metaphilosophy: Liberation"
 description: "The philosophies of liberation in their own words: Dussel from the periphery, Freire's true word as praxis, Fals Borda's action research."
 ---

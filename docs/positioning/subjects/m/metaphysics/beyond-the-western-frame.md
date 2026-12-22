@@ -2,7 +2,7 @@
 layout: default
 title: "Beyond the Western frame"
 description: "Metaphysics beyond the Western frame: classical Indian philosophy as another tree with its own disputes, and Nagarjuna's Madhyamaka as counter-case."
-lastmod: 2026-12-22
+lastmod: 2026-12-16
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Metaphysics](/positioning/subjects/m/metaphysics/) > Beyond the Western frame

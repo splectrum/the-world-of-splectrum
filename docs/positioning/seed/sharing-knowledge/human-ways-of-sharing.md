@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-12
 title: "Human Ways of Sharing"
 description: "How a subject acquires shared language tools, per developmental psychology: mechanisms that bring the common in, and those that carry the private back out."
 ---

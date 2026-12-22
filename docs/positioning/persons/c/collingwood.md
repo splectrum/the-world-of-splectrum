@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-16
 title: "R. G. Collingwood (1889–1943)"
 description: "Collingwood identified art with expression and language with art — failed expression produces corrupt consciousness, the worst disease of mind."
 ---

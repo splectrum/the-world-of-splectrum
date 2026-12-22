@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-07-03
 title: "Gilbert Harman (1938–2021)"
 description: "Harman defended moral relativism as a semantic thesis and argued that moral facts explain nothing — two sharp challenges to moral objectivity."
 ---

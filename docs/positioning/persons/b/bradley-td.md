@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-19
 title: "Tai-Danae Bradley"
 description: "Tai-Danae Bradley: language as a category of texts enriched over probabilities, formal concepts, magnitude and entropy, and the Math3ma blog."
 ---

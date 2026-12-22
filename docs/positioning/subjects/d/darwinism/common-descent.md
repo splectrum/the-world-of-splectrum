@@ -2,7 +2,7 @@
 layout: default
 title: "Common Descent"
 description: "Common descent, the thesis that all living things share ancestry: the tree of life, the evidence from anatomy to molecular phylogenetics, and refinements."
-lastmod: 2026-12-22
+lastmod: 2026-05-26
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Darwinism](/positioning/subjects/d/darwinism/) > Common Descent

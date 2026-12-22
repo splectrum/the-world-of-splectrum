@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-24
 title: "Metaphilosophy: The Name"
 description: "The word metaphilosophy: Lazerowitz's coinage, the dispute over what the meta means, metaphilosophy as a field of its own, and the other names it goes by."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-23
 title: "Metaphilosophy: Modern India"
 description: "Modern India on philosophy: Dārā Shikōh, Vivekananda, Radhakrishnan, K. C. Bhattacharyya, Matilal, Daya Krishna and the Pune dialogue of 1983."
 ---

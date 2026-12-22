@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-07-03
 title: "Gilbert Ryle (1900–1976)"
 description: "Gilbert Ryle's The Concept of Mind: Cartesian dualism as a category mistake, mental concepts as dispositions, and knowing-how versus knowing-that."
 ---

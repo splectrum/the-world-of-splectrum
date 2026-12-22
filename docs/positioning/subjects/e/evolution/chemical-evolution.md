@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-05
 title: "Chemical Evolution"
 description: "Chemical evolution before life: the Oparin-Haldane soup, Miller-Urey, Calvin's four evolutions, and Eigen's selection among self-replicating molecules."
 ---

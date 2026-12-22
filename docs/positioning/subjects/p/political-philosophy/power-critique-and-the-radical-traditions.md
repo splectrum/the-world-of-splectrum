@@ -2,7 +2,7 @@
 layout: default
 title: "Power, critique, and the radical traditions"
 description: "Radical traditions in political philosophy: Marxism, critical theory, feminist political philosophy, anarchism and agonism, and what counts as political."
-lastmod: 2026-12-22
+lastmod: 2026-06-27
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Political philosophy](/positioning/subjects/p/political-philosophy/) > Power, critique, and the radical traditions

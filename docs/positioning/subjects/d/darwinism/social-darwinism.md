@@ -2,7 +2,7 @@
 layout: default
 title: "Social Darwinism"
 description: "Social Darwinism: how Darwin's biology was carried into social theory, Spencer and eugenics, and how Hofstadter's label was constructed and applied."
-lastmod: 2026-12-22
+lastmod: 2026-05-16
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Darwinism](/positioning/subjects/d/darwinism/) > Social Darwinism

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-19
 title: "Yiannis Vlassopoulos"
 description: "Yiannis Vlassopoulos: noncommutative geometry with Kontsevich, tensor-network language models, text as an enriched category, tropical geometry of texts."
 ---

@@ -2,7 +2,7 @@
 layout: default
 title: "John von Neumann (1903–1957)"
 description: "John von Neumann, Hungarian-American mathematician: game theory, the von Neumann architecture, quantum mechanics, and self-reproducing automata."
-lastmod: 2026-12-22
+lastmod: 2026-05-26
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Von Neumann

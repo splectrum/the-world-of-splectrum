@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-29
 title: "Identity and significance"
 description: "URLs versus URNs: the locator-versus-name distinction in the URI family, persistence and link rot, and why uniform identification mattered for the Web."
 ---

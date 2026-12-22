@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-28
 title: "Tomoko Ohta (1933–)"
 description: "Japanese population geneticist and author of the nearly neutral theory of molecular evolution: slightly deleterious mutations, drift and weak selection."
 ---

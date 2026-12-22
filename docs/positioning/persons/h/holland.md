@@ -2,7 +2,7 @@
 layout: default
 title: "John Holland (1929–2015)"
 description: "American computer scientist who invented genetic algorithms and founded the adaptive-agent study of complex adaptive systems: internal models, emergence."
-lastmod: 2026-12-22
+lastmod: 2026-05-25
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Holland

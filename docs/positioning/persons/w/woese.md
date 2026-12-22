@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-27
 title: "Carl Woese (1928–2012)"
 description: "Carl Woese, microbiologist: ribosomal RNA phylogenetics, the discovery of the Archaea, the three domains of life, and the genetic code and the progenote."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-25
 title: "CAS — Contested receptions"
 description: "Contested receptions of complex adaptive systems: definitional disputes, Holland versus Kauffman, the metaphor critique, management use, predictability."
 ---

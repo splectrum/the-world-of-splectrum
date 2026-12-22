@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-25
 title: "CAS — Methodologies"
 description: "How complex adaptive systems are studied from the bottom up, with agent-based models, genetic algorithms, network analysis and generative simulation."
 ---

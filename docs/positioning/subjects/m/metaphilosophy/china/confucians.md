@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-23
 title: "Metaphilosophy: The Confucians"
 description: "The Confucians on philosophy: Confucius on learning, Mencius's lost heart-mind, Xunzi on the blinkered masters, Wang Chong's hatred of falsehood."
 ---

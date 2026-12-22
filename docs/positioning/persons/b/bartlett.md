@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-08-24
 title: "Frederic Bartlett (1886–1969)"
 description: "British psychologist of remembering as reconstruction: recall shifts toward the familiar, guided by schemas; Remembering (1932), the War of the Ghosts."
 ---

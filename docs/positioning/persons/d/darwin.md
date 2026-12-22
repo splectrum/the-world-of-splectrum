@@ -2,7 +2,7 @@
 layout: default
 title: "Charles Darwin (1809–1882)"
 description: "Victorian naturalist who established natural selection as the mechanism of evolution — patient observer, long accumulator, and author of one long argument."
-lastmod: 2026-12-22
+lastmod: 2026-05-15
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Darwin

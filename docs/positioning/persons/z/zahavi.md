@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-11-21
 title: "Dan Zahavi (1967–)"
 description: "Dan Zahavi on the experiential self: the for-me-ness of experience, empathy as direct perception of other minds, and the we of shared experience."
 ---

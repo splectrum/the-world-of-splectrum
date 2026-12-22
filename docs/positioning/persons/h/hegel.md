@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-16
 title: "Georg Wilhelm Friedrich Hegel (1770–1831)"
 description: "Hegel held that things and ideas are what they are through what they are not, and develop for that reason: the dialectic, recognition, history."
 ---

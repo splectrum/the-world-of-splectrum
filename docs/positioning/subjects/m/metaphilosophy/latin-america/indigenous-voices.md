@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-11-02
 title: "Metaphilosophy: Indigenous Voices Today"
 description: "Indigenous thought in Latin America today in its own words: Andean knowing, Mapuche kimün, buen vivir, and practice before theory."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-06-13
 title: "Herbert Marcuse (1898–1979)"
 description: "Herbert Marcuse, German-American philosopher of critical theory, criticised one-dimensional society and saw in art the refusal of what is."
 ---

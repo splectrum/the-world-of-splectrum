@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-26
 title: "Peter Medawar (1915–1987)"
 description: "Brazilian-British biologist and Nobel laureate: acquired immunological tolerance, the mutation accumulation theory of ageing, and scientific method."
 ---

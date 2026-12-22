@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-19
 title: "What Is Category Theory?"
 description: "Category theory's origins and core ideas: categories, functors, natural transformations, the Yoneda lemma, higher categories, homotopy type theory."
 ---

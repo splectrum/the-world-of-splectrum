@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-24
 title: "Metaphilosophy: Meiji"
 description: "Meiji Japan in its own words: Nishi Amane's tetsugaku, Inoue Enryō's four sages, Inoue Tetsujirō's Eastern philosophy, Nakae Chōmin."
 ---

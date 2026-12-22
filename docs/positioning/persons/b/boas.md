@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-09-30
 title: "Franz Boas (1858–1942)"
 description: "German-American anthropologist Franz Boas: against stage theories of social evolution, historical particularism, the case against scientific racism."
 ---

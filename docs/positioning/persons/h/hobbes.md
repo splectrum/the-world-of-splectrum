@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-27
 title: "Thomas Hobbes (1588–1679)"
 description: "Thomas Hobbes, English philosopher, argued in Leviathan from a mechanistic view of human nature to the social contract and an absolute sovereign."
 ---

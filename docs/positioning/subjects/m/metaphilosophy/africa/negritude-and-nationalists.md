@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-24
 title: "Metaphilosophy: Négritude and the Nationalists"
 description: "Négritude and the nationalists in their own words: Senghor's two kinds of reason, Nkrumah's consciencism, Nyerere, and Diop's Egypt."
 ---

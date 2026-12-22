@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-26
 title: "Hector Zenil (1979–)"
 description: "Hector Zenil, complexity researcher: algorithmic information theory, causality, and the critique that assembly theory reduces to Kolmogorov complexity."
 ---

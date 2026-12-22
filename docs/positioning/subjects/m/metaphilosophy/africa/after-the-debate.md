@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-24
 title: "Metaphilosophy: Africa after the Debate"
 description: "African philosophy after the ethnophilosophy debate: Wiredu's conceptual decolonisation, Gyekye, Mudimbe, Ramose, Souleymane Bachir Diagne."
 ---

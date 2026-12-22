@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-06-13
 title: "Mikhail Bakhtin (1895–1975)"
 description: "Mikhail Bakhtin, Russian philosopher and literary theorist, took the utterance as the unit of meaning and wrote on dialogism, polyphony and carnival."
 ---

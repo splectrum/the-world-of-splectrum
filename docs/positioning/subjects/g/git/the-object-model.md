@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-29
 title: "The object model"
 description: "Git's object model as a content-addressable store: blobs, trees, commits and tags, the staging index, and integrity from hashing, from SHA-1 to SHA-256."
 ---

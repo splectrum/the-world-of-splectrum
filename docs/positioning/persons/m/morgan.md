@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-28
 title: "Thomas Hunt Morgan (1866–1945)"
 description: "Thomas Hunt Morgan, American geneticist, gave the chromosome theory of heredity its experimental proof with Drosophila in the fly room at Columbia."
 ---

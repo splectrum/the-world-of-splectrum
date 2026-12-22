@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-25
 title: "CAS — Adjacent traditions"
 description: "Traditions adjacent to complex adaptive systems: cybernetics, systems theory, chaos, cellular automata, evolution, network science, statistical mechanics."
 ---

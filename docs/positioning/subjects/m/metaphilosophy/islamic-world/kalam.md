@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-24
 title: "Metaphilosophy: Kalām"
 description: "Kalām in its own words: the defence of the creed by argument, al-Ashʿarī's case for it, the philosophers' verdict, its mixing with philosophy."
 ---

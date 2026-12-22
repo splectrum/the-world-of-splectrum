@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-16
 title: "Hannah Arendt (1906–1975)"
 description: "Hannah Arendt, German-born American political theorist, wrote on human plurality, the vita activa, the origins of totalitarianism and the banality of evil."
 ---

@@ -2,7 +2,7 @@
 layout: default
 title: "The dimensions of pluralism"
 description: "The five dimensions of pluralism, metaphysical, epistemological, linguistic, value and political, thinker by thinker, with the adjacent relational moves."
-lastmod: 2026-12-22
+lastmod: 2026-07-14
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Pluralism](/positioning/subjects/p/pluralism/) > The dimensions

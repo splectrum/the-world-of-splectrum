@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-23
 title: "Metaphilosophy: Philosophy in China"
 description: "Philosophy in China in its own words: learning and the Way, the houses of the masters, China's own surveys of its schools, and the schools one by one."
 ---

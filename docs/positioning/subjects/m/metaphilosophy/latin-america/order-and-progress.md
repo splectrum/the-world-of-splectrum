@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-24
 title: "Metaphilosophy: Order and Progress"
 description: "The Latin American positivists in their own words: Gabino Barreda's civic oration in Mexico, Teixeira Mendes on the motto of the Brazilian flag."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-24
 title: "Metaphilosophy: The Ethnophilosophy Debate"
 description: "The ethnophilosophy debate in its own words: Kagame and Mbiti, Hountondji and Towa, Oruka's philosophy without philosophers, and Amo."
 ---

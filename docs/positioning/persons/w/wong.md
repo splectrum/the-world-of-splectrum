@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-12
 title: "David B. Wong (1949–)"
 description: "Wong's pluralistic relativism admits many valid moralities but bounds them by universal constraints — a relativism with a floor, not anything-goes."
 ---

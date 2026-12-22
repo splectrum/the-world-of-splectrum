@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-04
 title: "William James (1842–1910)"
 description: "William James: the stream of thought, the will to believe, religious experience, pragmatism and truth, radical empiricism and the pluralistic universe."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-27
 title: "Robert Dahl (1915–2014)"
 description: "Robert Dahl, American theorist of pluralist democracy, argued in Who Governs? that power is dispersed among groups and called real democracies polyarchies."
 ---

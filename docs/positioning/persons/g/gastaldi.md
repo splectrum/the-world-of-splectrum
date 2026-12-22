@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-19
 title: "Juan Luis Gastaldi"
 description: "Juan Luis Gastaldi: the mathematisation of logic, the structuralist hypothesis behind word embeddings, paradigms as types, and the structure of meaning."
 ---

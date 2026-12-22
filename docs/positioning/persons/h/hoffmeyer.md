@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-06-24
 title: "Jesper Hoffmeyer (1942–2019)"
 description: "The biochemist who built biosemiotics into a developed theory of life — signs from the cell upward, semiotic freedom, code-duality, semiotic scaffolding."
 ---

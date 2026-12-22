@@ -2,7 +2,7 @@
 layout: default
 title: "Thomas Schelling (1921–2016)"
 description: "American economist and game theorist: focal points, the segregation model, Micromotives and Macrobehavior, and nuclear strategy and arms control."
-lastmod: 2026-12-22
+lastmod: 2026-05-25
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Schelling

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-15
 title: "Johann Gottlieb Fichte (1762–1814)"
 description: "Fichte made self-positing the starting point of philosophy: the I posits itself and the not-I opposed to it, and the ground is an act, not a substance."
 ---

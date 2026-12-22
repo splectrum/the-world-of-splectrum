@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-12
 title: "Semantic Information"
 description: "Defining meaning physically: Kolchinsky and Wolpert's viability-based semantic information, the subject-slot it requires, and Rovelli's relational reading."
 ---

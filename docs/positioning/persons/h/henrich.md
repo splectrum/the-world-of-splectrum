@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-28
 title: "Joseph Henrich"
 description: "Joseph Henrich, anthropologist, argues that cumulative culture, not individual intelligence, is what made humans ecologically dominant."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-13
 title: "External DSLs"
 description: "External domain-specific languages, with their own grammar and parser: the implementation pipeline, parsing approaches, trade-offs and examples like SQL."
 ---

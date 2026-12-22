@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-06-11
 title: "Benedetto Croce (1866–1952)"
 description: "Croce identified aesthetics with general linguistics and put it first in his Philosophy of Spirit: beauty as the precision of expression."
 ---

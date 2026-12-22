@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-05
 title: "Time Evolution in Physics"
 description: "Time evolution in physics: Hamiltonian flow, the Schrödinger equation and evolution operator, irreversible open systems, and reversibility at root."
 ---

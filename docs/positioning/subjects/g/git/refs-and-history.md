@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-29
 title: "Refs and history"
 description: "How Git turns objects into history: branches, HEAD and tags as refs, the commit graph, branching and merging, rewriting history, and the reflog."
 ---

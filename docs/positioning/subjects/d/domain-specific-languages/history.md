@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-13
 title: "History of Domain-Specific Languages"
 description: "The history of domain-specific languages, from 1950s proto-DSLs and Unix small languages to the internal DSL renaissance and today's language workbenches."
 ---

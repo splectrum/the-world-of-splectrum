@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-26
 title: "Assembly Theory — Development"
 description: "How the Cronin-Walker collaboration started, the sequence of foundational papers, the people who shaped the framework, and a curated reference list."
 ---

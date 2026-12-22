@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-24
 title: "Metaphilosophy: Late Antiquity"
 description: "Late antiquity in its own words: Plotinus, Porphyry and Proclus, the six definitions of the Alexandrian schools, the decree of 529, and Byzantium."
 ---

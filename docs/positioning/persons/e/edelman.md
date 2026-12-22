@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-12
 title: "Gerald Edelman (1929–2014)"
 description: "American biologist and Nobel laureate in immunology: Neural Darwinism, neuronal group selection, reentry, and the biological basis of consciousness."
 ---

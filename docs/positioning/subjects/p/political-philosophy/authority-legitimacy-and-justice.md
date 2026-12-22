@@ -2,7 +2,7 @@
 layout: default
 title: "Authority, legitimacy, and justice"
 description: "Authority, legitimacy and justice: the social contract and political obligation, Rawls against Nozick, capabilities, and whether legitimacy needs justice."
-lastmod: 2026-12-22
+lastmod: 2026-06-27
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Political philosophy](/positioning/subjects/p/political-philosophy/) > Authority, legitimacy, and justice

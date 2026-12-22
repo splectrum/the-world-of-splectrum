@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-19
 title: "John Terilla"
 description: "John Terilla: homotopy algebra, language as quantum states, the enriched category of texts, nuclei and types, and a categorical topology textbook."
 ---

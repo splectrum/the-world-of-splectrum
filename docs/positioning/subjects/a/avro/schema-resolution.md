@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-29
 title: "Schema resolution"
 description: "Avro schema resolution: reconciling writer and reader schemas by name, with defaults, aliases and type promotion, and the schema evolution it enables."
 ---

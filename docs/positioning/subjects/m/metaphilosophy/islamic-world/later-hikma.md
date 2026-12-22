@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-24
 title: "Metaphilosophy: The Later Ḥikma"
 description: "The later ḥikma in its own words: Suhrawardī's wisdom of illumination and ranks of sages, Mullā Ṣadrā's definition of philosophy and four journeys."
 ---

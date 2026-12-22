@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-12
 title: "William Graham Sumner (1840–1910)"
 description: "William Graham Sumner, American sociologist, argued for laissez-faire in evolutionary terms later called Social Darwinism and studied customs in Folkways."
 ---

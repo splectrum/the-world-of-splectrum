@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-26
 title: "Robert MacArthur (1930–1972)"
 description: "Canadian-American ecologist: island biogeography with Wilson, the warbler niche, species packing, r/K selection, and mathematical community ecology."
 ---

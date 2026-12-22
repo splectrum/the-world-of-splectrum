@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-10-12
 title: "Metaphysics"
 description: "SPLectrum's metaphysics of disclosure from the subject's seat, built as becoming, read across the five branches of metaphysics for what resonates in each."
 ---

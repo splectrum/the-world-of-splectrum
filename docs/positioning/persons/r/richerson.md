@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-05-28
 title: "Peter Richerson (1943–)"
 description: "Peter Richerson, American evolutionary biologist, developed dual-inheritance theory with Boyd and gave cultural evolution its ecological grounding."
 ---
