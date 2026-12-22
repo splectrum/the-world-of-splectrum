@@ -104,7 +104,7 @@ The practical consequence for anyone writing about entropy is that the familiar 
 - <span id="shannon-1948"></span>**[Shannon, Claude E.](/positioning/persons/s/shannon/)** (1948). [A mathematical theory of communication](https://doi.org/10.1002/j.1538-7305.1948.tb01338.x). *Bell System Technical Journal* 27(3): 379–423 (July) and [27(4): 623–656](https://doi.org/10.1002/j.1538-7305.1948.tb00917.x) (October).
 - <span id="sklar-1993"></span>**[Sklar, Lawrence](https://en.wikipedia.org/wiki/Lawrence_Sklar)** (1993). [*Physics and Chance: Philosophical Issues in the Foundations of Statistical Mechanics*](https://doi.org/10.1017/CBO9780511624933). Cambridge: Cambridge University Press.
 - <span id="uffink-1995"></span>**Uffink, Jos** (1995). [Can the maximum entropy principle be explained as a consistency requirement?](https://doi.org/10.1016/1355-2198%2895%2900015-1) *Studies in History and Philosophy of Modern Physics* 26(3): 223–261.
-- <span id="wallace-2020"></span>**Wallace, David** (2020). [The necessity of Gibbsian statistical mechanics](https://doi.org/10.1142/9789811211720_0015). In *Statistical Mechanics and Scientific Explanation*, 583–616. World Scientific.
+- <span id="wallace-2020"></span>**[Wallace, David](/positioning/persons/w/wallace-d/)** (2020). [The necessity of Gibbsian statistical mechanics](https://doi.org/10.1142/9789811211720_0015). In *Statistical Mechanics and Scientific Explanation*, 583–616. World Scientific.
 
 ---
 

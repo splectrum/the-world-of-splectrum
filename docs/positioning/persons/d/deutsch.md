@@ -45,7 +45,7 @@ The field Deutsch launched has since produced [Shor's algorithm](#shor-1994) (19
 
 The many-worlds argument from quantum computation has been challenged. [Adrian Kent](https://en.wikipedia.org/wiki/Adrian_Kent), [Tim Maudlin](https://en.wikipedia.org/wiki/Tim_Maudlin), and others have argued that quantum computation does not require many-worlds — that the computational speedup can be explained within other interpretive frameworks (including Bohmian mechanics and information-theoretic approaches) without invoking parallel branches. On the critics' reading, Deutsch's claim is stronger than the physics strictly supports: the computation works regardless of which interpretation is correct.
 
-The probability problem — what "probability" means in many-worlds, where all outcomes occur with certainty — affects Deutsch's programme directly. [Deutsch](#deutsch-1999) (with [David Wallace](#wallace-2012)) has proposed a decision-theoretic derivation of the Born rule: a rational agent in a many-worlds universe should make decisions as if the Born probabilities are real. [David Albert](#albert-2010) and others have challenged the derivation. The debate is ongoing.
+The probability problem — what "probability" means in many-worlds, where all outcomes occur with certainty — affects Deutsch's programme directly. [Deutsch](#deutsch-1999) proposed a decision-theoretic derivation of the Born rule, which [David Wallace](#wallace-2012) developed into an axiomatic treatment: a rational agent in a many-worlds universe should make decisions as if the Born probabilities are real. [David Albert](#albert-2010) and others have challenged the derivation. The debate is ongoing.
 
 ---
 
@@ -62,7 +62,7 @@ The probability problem — what "probability" means in many-worlds, where all o
 - <span id="feynman-1982"></span>**[Feynman, Richard P.](/positioning/persons/f/feynman/)** (1982). [Simulating physics with computers](https://doi.org/10.1007/BF02650179). *International Journal of Theoretical Physics* 21(6–7): 467–488.
 - <span id="grover-1996"></span>**[Grover, Lov K.](https://en.wikipedia.org/wiki/Lov_Grover)** (1996). [A fast quantum mechanical algorithm for database search](https://doi.org/10.1145/237814.237866). In *Proceedings of the Twenty-Eighth Annual ACM Symposium on Theory of Computing (STOC '96)*, 212–219. New York: ACM.
 - <span id="shor-1994"></span>**[Shor, Peter W.](https://en.wikipedia.org/wiki/Peter_Shor)** (1994). [Algorithms for quantum computation: discrete logarithms and factoring](https://doi.org/10.1109/SFCS.1994.365700). In *Proceedings of the 35th Annual Symposium on Foundations of Computer Science*, 124–134. Los Alamitos: IEEE Computer Society.
-- <span id="wallace-2012"></span>**Wallace, David** (2012). [*The Emergent Multiverse: Quantum Theory according to the Everett Interpretation*](https://doi.org/10.1093/acprof:oso/9780199546961.001.0001). Oxford: Oxford University Press.
+- <span id="wallace-2012"></span>**[Wallace, David](/positioning/persons/w/wallace-d/)** (2012). [*The Emergent Multiverse: Quantum Theory according to the Everett Interpretation*](https://doi.org/10.1093/acprof:oso/9780199546961.001.0001). Oxford: Oxford University Press.
 
 ---
 

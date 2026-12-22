@@ -58,7 +58,7 @@ Rovelli diagnosed the measurement problem as resting on a mistaken assumption: t
 
 ## Philosophical affinities
 
-Constructive empiricism (van Fraassen), ontic structural realism (above), and [Nāgārjuna](/positioning/persons/n/nagarjuna/)'s relational ontology (see [Rovelli](/positioning/persons/r/rovelli/)). QBism (Fuchs) shares the information-theoretic approach but privileges agents where RQM naturalises the observer. RQM and Rovelli's loop quantum gravity share the same commitment — no fixed background, no absolute structure — and were developed together: background independence in quantum gravity naturally suggests that quantum states should be relational too.
+Constructive empiricism (van Fraassen), ontic structural realism (above), and [Nāgārjuna](/positioning/persons/n/nagarjuna/)'s relational ontology (see [Rovelli](/positioning/persons/r/rovelli/)). QBism ([Fuchs](/positioning/persons/f/fuchs/)) shares, in [Rovelli](#rovelli-2025)'s words, "the use of the language of information theory"; "In QBism the ideas of agent and experience are fundamental", while "In RQM, the subject is fully naturalised". RQM and Rovelli's loop quantum gravity share the same commitment — no fixed background, no absolute structure — and were developed together: background independence in quantum gravity naturally suggests that quantum states should be relational too.
 
 ---
 
@@ -91,7 +91,7 @@ RQM is at a crossroads (Calosi and Riedel, 2024 — *Foundations of Physics* spe
 - Riedel, F. "Iteration of Relativity," *Stud. Hist. Phil. Sci.* (2024)
 - Faglia, S. "RQM Does Not Resolve the Problem of Measurement," *Phil. Phys.* (2025)
 - Fano, V. and Sanchioni, M. "Relational Properties and RQM," *Found. Phys.* 55 (2025)
-- Rovelli, C. "Relational Quantum Mechanics," *Stanford Encyclopedia of Philosophy* (2025; first published 2002, with Federico Laudisa)
+- <span id="rovelli-2025"></span>Rovelli, C. "Relational Quantum Mechanics," *Stanford Encyclopedia of Philosophy* (2025; first published 2002, with Federico Laudisa)
 
 ---
 

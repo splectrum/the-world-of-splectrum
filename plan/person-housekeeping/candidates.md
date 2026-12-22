@@ -23,13 +23,11 @@ Named on one page or in one branch; external link is enough unless a strand make
 
 ## From researched but unbuilt strands (2026-12-22)
 
-Extracted from the research notes and plans of strands not yet built. Many are conditional: strong only if their subject is built. Slug clashes: David Wallace (`wallace` is A. R. Wallace), Andy Clark (`clark` is James Clark; `clark-a`), Huw Price (`price` is George Price), Benedict Anderson (`anderson` is Philip Anderson), Daniel Wolpert (`wolpert` is David Wolpert); Robert Rosen (Nathan and Walter G. Rosen also named on the site).
+Extracted from the research notes and plans of strands not yet built. Many are conditional: strong only if their subject is built. Slug clashes: Andy Clark (`clark` is James Clark; `clark-a`), Huw Price (`price` is George Price), Benedict Anderson (`anderson` is Philip Anderson), Daniel Wolpert (`wolpert` is David Wolpert); Robert Rosen (Nathan and Walter G. Rosen also named on the site).
 
 ### Strong in strands to be built (Jules, 2026-12-22: on Thursday's programme with the rest, as the subjects will be built)
 
-- New ideas need new languages: Oliver Heaviside (Maxwell's equations in vectors; tier A).
-- Decoherence programme: Wojciech Zurek, H. Dieter Zeh (together; Jules's call); Everettian subject: David Wallace; QBism: Christopher Fuchs.
-- Time: J. M. E. McTaggart (A- and B-series), James Hutton (deep time); Huw Price (time's arrow, perspectivalism; flagged in the Rovelli plan).
+- Time: James Hutton (deep time); Huw Price (time's arrow, perspectivalism; flagged in the Rovelli plan).
 - Being and becoming doorway: Parmenides.
 - Objectivity: Donna Haraway, Ludwik Fleck, Helen Longino.
 - Subjectivity: Alfred Schutz, Max Scheler.
@@ -139,7 +137,6 @@ Checked against `docs/positioning/persons/` (371 pages listed; titles read where
 - **Arthur O. Lovejoy** (step 5): *The Great Chain of Being* and the temporalising of the chain; the principal of the ladder; not listed.
 - **Parmenides** (step 5): the being side of the being-and-becoming doorway; **[listed]**, strong.
 - **Luigi Luca Cavalli-Sforza** (step 9): co-founder, with Feldman, of the population models of cultural transmission, and of gene–language phylogeography; external links only today; not listed.
-- **Wojciech Zurek** (step 8): quantum Darwinism, the physics use of the word; **[listed]**, strong under the decoherence programme.
 - **Stephen Toulmin** (step 13): the principal of the evolution of epistemic theories (populations of concepts), the one figure on *Science and knowledge* without a person link; not listed.
 - **Svante Pääbo** (step 12): founder of palaeogenomics, Nobel 2022; strong only if human evolution is built; not listed.
 - **Fred Hoyle** (step 10): stellar nucleosynthesis, the hinge the chain lacks; strong if step 10 is built, and his steady-state and panspermia views need care; not listed.
@@ -165,7 +162,6 @@ Existing person pages were checked with `ls docs/positioning/persons/*/` and the
 - There is no `minkowski` page, but Hermann (spacetime) and Eugène (*Le temps vécu*) can both come up in this doorway, so use `minkowski-h` and `minkowski-e`.
 
 **First tier:**
-- **J. M. E. McTaggart** (step 10; mainly the being-and-becoming doorway) **[listed, time]**: the A and B series and the argument for the unreality of time, the centre of SEP Time and of Savitt.
 - **James Hutton** (step 6) **[listed, time]**: deep time's founder. Lyell has a page and Hutton does not.
 - **Julian Barbour** (step 9) **[listed, weak]**: the principal of timeless physics, with zero site hits. Without him, "time not at the root" is Rovelli alone. The research argues for promoting him to strong.
 - **Norbert Elias** (step 5): time as social synthesis, "timing" as a verb. Not listed.

@@ -49,8 +49,8 @@ What has been computed is an *entropy*; no state-recovery process has been exhib
 - <span id="penington-2020"></span>**Penington, Geoffrey** (2020). [Entanglement wedge reconstruction and the information paradox](https://doi.org/10.1007/JHEP09%282020%29002). *Journal of High Energy Physics* 2020(9): 002. [arXiv:1905.08255](https://arxiv.org/abs/1905.08255).
 - <span id="penington-2022"></span>**Penington, Geoff**, Stephen H. Shenker, Douglas Stanford and Zhenbin Yang (2022). [Replica wormholes and the black hole interior](https://doi.org/10.1007/JHEP03%282022%29205). *Journal of High Energy Physics* 2022(3): 205. [arXiv:1911.11977](https://arxiv.org/abs/1911.11977).
 - <span id="strominger-1996"></span>**[Strominger, Andrew](https://en.wikipedia.org/wiki/Andrew_Strominger)** and Cumrun Vafa (1996). [Microscopic origin of the Bekenstein–Hawking entropy](https://doi.org/10.1016/0370-2693%2896%2900345-0). *Physics Letters B* 379(1–4): 99–104. [arXiv:hep-th/9601029](https://arxiv.org/abs/hep-th/9601029).
-- <span id="wallace-2018"></span>**Wallace, David** (2018). [The case for black hole thermodynamics, part I: phenomenological thermodynamics](https://doi.org/10.1016/j.shpsb.2018.05.002). *Studies in History and Philosophy of Modern Physics* 64: 52–67.
-- <span id="wallace-2019"></span>**Wallace, David** (2019). [The case for black hole thermodynamics, part II: statistical mechanics](https://doi.org/10.1016/j.shpsb.2018.10.006). *Studies in History and Philosophy of Modern Physics* 66: 103–117.
+- <span id="wallace-2018"></span>**[Wallace, David](/positioning/persons/w/wallace-d/)** (2018). [The case for black hole thermodynamics, part I: phenomenological thermodynamics](https://doi.org/10.1016/j.shpsb.2018.05.002). *Studies in History and Philosophy of Modern Physics* 64: 52–67.
+- <span id="wallace-2019"></span>**[Wallace, David](/positioning/persons/w/wallace-d/)** (2019). [The case for black hole thermodynamics, part II: statistical mechanics](https://doi.org/10.1016/j.shpsb.2018.10.006). *Studies in History and Philosophy of Modern Physics* 66: 103–117.
 
 ---
 
