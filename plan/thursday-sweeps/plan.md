@@ -2,17 +2,17 @@
 
 Jules, 2026-12-21: extra usage until the free reset on Friday morning, so Thursday runs as many tasks as possible. Pilots on Tuesday morning (2026-12-22), after the language work in progress; their briefs and batch lists are written here before Thursday, so Thursday is pure execution. No scheduled jobs: Jules opens the session. Every batch gets its own cold review; commits on Jules's word.
 
-**Where it stands (2026-12-22, evening; last commit 35e4a69):** everything ahead of Thursday is done and committed; nothing of today is deployed yet.
+**Where it stands (2026-12-22, late; References sweep committed):** everything ahead of Thursday is done and committed, and the References sweep (section 2) was brought forward and finished; nothing of today is deployed yet.
 - Pilots done: References (Saussure on Fable, Democritus on Opus; rules in `process/page-structure.md`, Detailed rules), new person page (Davidson, with its ripple), deep research (Language).
 - Run ahead: deep research on all eight meta subjects (section 8), the subjects restructure (section 1), the subjects audit and missing-subjects report (filed, `plan/improvement-reports/`).
 - Briefs ready: References (section 2), new person pages (section 7, priority order), link check (section 4, cloud), full-site review (section 5, cloud, with Part 0 project context and Part 3 plan review).
-- Deploy (Jules): after References and the subjects restructure, together; today's undeployed changes go with them (Davidson, the two pilot pages, the glossary *Metalanguage* entry, *Language types → Formal*, the subjects restructure). Friday after the site review is the suggested moment.
-- **Thursday starts with:** the References batches (section 2) and the new-person research notes (section 7) side by side; commits per batch are authorised for the unattended run.
+- Deploy (Jules): References and the subjects restructure are both done and committed; today's undeployed changes go with them (Davidson, the two pilot pages, the glossary *Metalanguage* entry, *Language types → Formal*, the subjects restructure). Friday after the site review is the suggested moment.
+- **Thursday starts with:** the new-person research notes (section 7); the References sweep is done (section 2, 2026-12-22); commits per batch are authorised for the unattended run.
 
 ## Order on the day (Jules, 2026-12-22)
 
 **Unattended** (runs without Jules, in sequence; each batch cold-reviewed). Commits (Jules, 2026-12-22, for Thursday's unattended run): each batch is committed and pushed once its cold review is clean and the fixes are applied, one commit per batch; nothing is deployed until Jules says. The full-site review at the end doubles as the sanity check of the day's commits.
-1. **References sweep** (section 2), from the start.
+1. **References sweep** (section 2): done 2026-12-22.
 2. **New person pages** (section 7): the full list, including the deep research's candidates, beside step 1 (new files), with their ripple after the References batches.
 3. **Link check** (section 4), after the References and person batches, so it covers their links.
 4. **Full-site cold review** (section 5), last, on the new state.
@@ -43,20 +43,9 @@ Fable 5.2 for the judgement-heavy work, falling back to Opus 5.5 if Fable is una
 
 Run ahead of Thursday (Jules, 2026-12-22): all 58 subjects carry `index_name`, `field`, `summary` (meta subjects `meta_subject: true`); the summary shows under each H1 (`{% include subject-summary.html %}`), openings trimmed; `docs/positioning/subjects/index.md` is generated (meta subjects as one labelled line of links with one sentence below, then the A–Z folded by letter). Rules in `process/page-structure.md`. Cold-reviewed, fixes applied.
 
-## 2. References sweep
+## 2. References sweep: done 2026-12-22
 
-Brief (pilots done 2026-12-22, Jules: "the two pages look good, go with your rule calls"):
-- **Rule:** `process/page-structure.md`, *References at the bottom of the page*, including its *Detailed rules*. Positioning only.
-- **Worked examples:** subject pages — the language meta subject (`docs/positioning/subjects/l/language/`, e.g. `language-and-thought.md`, `what-makes-a-language.md`); person pages — `docs/positioning/persons/s/saussure.md` (a modern author with translations) and `docs/positioning/persons/d/democritus.md` (an ancient author: collection, translation, testimonies).
-- **Per page:** every name tied to a work goes through its entry; Key works dissolved into the body (persons); entries checked (Crossref for DOIs, open copies matching the edition, Wikipedia links to the right person); no new claims beyond what the page says, except a sentence placing a former key work; voice kept; lastmod updated; anchors match; page returns 200.
-- **Model:** Opus 5.5 for the batches (the Democritus pilot on Opus was as good as the Saussure pilot on Fable); Fable for each batch's cold review.
-- **Per batch:** one agent converts; one cold review (reviewer) checks a sample of every page and all anchors; fixes applied; one commit per batch (authorised for Thursday). Findings outside the brief go to `plan/person-housekeeping/queue.md`.
-- **Lawful copies only** (`process/working-rules.md`): never shadow-library copies or user uploads of copyrighted works; where the original is not lawfully open, check against the quoting source and mark it.
-- **Entry consistency across batches:** before writing an entry, grep `docs/positioning` for the anchor or title; reuse the existing entry text.
-
-Batches (files disjoint; persons first, then subjects; Saussure and Democritus done):
-- Persons: P1 a, c · P2 b · P3 d, e · P4 f, g · P5 h · P6 i, j, k, n, o, q · P7 l · P8 m · P9 p, r · P10 s · P11 t, v · P12 w, z (318 pages with Key works).
-- Subjects (pages without References; the language meta subject is done): S1 a, b · S2 c · S3 d, g · S4 e · S5 h, k, l, n, r, s, u, x, y · S6–S8 m (98 pages; split by subfolder, metaphilosophy apart) · S9 p · S10 t · S11 the other positioning pages (close affinity, seed ring and others: 33).
+Brought forward and run on Tuesday afternoon (Jules, 2026-12-22: "there is plenty of budget at the moment"). Every positioning page carries References or cites no work: 12 person batches (letters a–z, about 320 pages) and 11 subject batches (the subjects, the metaphilosophy traditions, the seed ring, close affinity and the wider landscape), each converted on Opus, cold-reviewed on Fable, fixed, committed and pushed per batch; a cleanup commit after. Rules learned on the way are in `process/page-structure.md`, Detailed rules (Key works annotations checked term by term; placing sentences; medieval and early-modern works; a quotation is never link text). Flags for sources still to check are in `plan/person-housekeeping/queue.md` (person rounds and the subject section). Open for Jules: whether archive.org lending-only copies, US-only public-domain scans and marxists.org translations count as lawful copies, and a list of blocked sources to open in a browser.
 
 ## 3. Housekeeping
 
