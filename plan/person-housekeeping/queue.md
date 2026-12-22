@@ -685,3 +685,15 @@ Batch P10 (s):
 - **Names that cite a work the page does not name:** Sober (Frank and Gardner); Sumner (Bannister, Ward).
 - **Left the page with Key works** (nothing relies on them): Śaṅkara's list of ten Upaniṣads; Sartre, *The Words*; Schrödinger, *Nature and the Greeks*; Sebeok, *The Sign & Its Masters*, *Global Semiotics*; Sober, "The Two Faces of Fitness"; Schiller's annotations on *Wallenstein* and *William Tell*; Smith's "free trade"; Spinoza's "critique of scriptural authority".
 
+
+## From the new person pages, batch N1 (2026-12-22)
+
+Errors and gaps found on pages touched by the ripple of Tarski, Kripke, Grice, Sapir, Whorf and Humboldt, with no lawful source in hand for the fix.
+
+- **Natural and formal languages** (l.26): "talked about" and "talk about" (§ 9 of Tarski 1944) are unverified in any lawful copy; the journal copy (JSTOR 2102968, pp. 349–350) is behind a bot wall. "But actually the case is not so simple. Our everyday language is certainly not one with an exactly specified structure." is confirmed in Nuño (*Diánoia* 15, 1969) and Pietryga (doi 10.37240/AHFiMS.2019.64.13) but not yet marked as quoted; "as little as possible" is backed only by two course handouts (Speaks, Parent). Oishi prints the naming sentence as «object-language» and «metalanguage» (no hyphen in the second), Speaks as 'object-language' and 'meta-language'.
+- **Category theory of language** (l.48): "(Tarski, Montague)" under theories that tie meaning to reference and truth; the *Stanford Encyclopedia* has Tarski avoid explaining meaning (the step to meaning is Davidson's). A word-level fix ("Davidson, Montague"); raise.
+- **How words mean** (l.32): "Tarski sets out his theory in 'The semantic conception of truth' (1944)": the theory is of 1933 (the 1944 paper is its exposition for philosophers); add the 1933 monograph through `tarski-1935` or say "set out for philosophers in".
+- **The constructive branch** (l.26): Kripke's modal metaphysics is introduced "On that footing" (Quine's criterion of ontological commitment), while the *Bulletin of Symbolic Logic* memorial (Artemov and others 2024) sets his defence of *de re* modality against Quine. Raise.
+- **How words mean, Kripke:** the archive.org copy linked in `kripke-1972` (namingnecessity0000krip) is in the print-disabled collection only; lawful, but a general reader cannot borrow it. Keep or replace on both pages.
+- **Sperber** (l.34): "It is one of the most widely cited theoretical frameworks in pragmatics" is a page-voice ranking with no source; the *Stanford Encyclopedia*'s *Implicature* (Davis, § 12) has "The most influential alternative to Gricean and neo-Gricean theory", attributable.
+- **Taylor** (l.40): the quotation "New, strong, clear meanings arise for us in speech" has no source named.

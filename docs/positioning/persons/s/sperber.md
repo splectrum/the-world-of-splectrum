@@ -31,7 +31,7 @@ He was directeur de recherche at the Centre National de la Recherche Scientifiqu
 
 [*Relevance: Communication and Cognition*](#sperber-1986) (1986, with [Deirdre Wilson](#sperber-1986); 2nd ed. 1995) proposes that human communication works not by encoding and decoding messages but through inference guided by the principle of relevance: every utterance carries a presumption that it is worth processing — that the cognitive effects it produces (new information, confirmation, contradiction) justify the processing effort required. The hearer does not decode the speaker's meaning; the hearer constructs an interpretation that is relevant enough to be worth the effort, using the utterance as evidence for the speaker's intention.
 
-The theory extends [Paul Grice](https://en.wikipedia.org/wiki/Paul_Grice)'s pragmatics (meaning as speaker's intention, inferred by the hearer) and replaces Grice's multiple maxims (quantity, quality, relation, manner) with a single principle: relevance. The framework has been applied across linguistics, pragmatics, philosophy of language, and experimental cognitive science. It is one of the most widely cited theoretical frameworks in pragmatics.
+The theory extends [Paul Grice](/positioning/persons/g/grice/)'s pragmatics (meaning as speaker's intention, inferred by the hearer) and replaces Grice's multiple maxims (quantity, quality, relation, manner) with a single principle: relevance. The framework has been applied across linguistics, pragmatics, philosophy of language, and experimental cognitive science. It is one of the most widely cited theoretical frameworks in pragmatics.
 
 ---
 

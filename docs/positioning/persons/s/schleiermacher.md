@@ -13,7 +13,7 @@ Friedrich Schleiermacher, the theologian of [*On Religion*](#schleiermacher-1799
 
 He took orders and served as a chaplain at the Charité hospital in Berlin from 1796. There he entered the circle of early German Romanticism, sharing lodgings for a time with [Friedrich Schlegel](https://en.wikipedia.org/wiki/Friedrich_Schlegel) and contributing to the *Athenaeum*. With Schlegel he planned a [complete German translation of Plato](#schleiermacher-1804); the project fell to Schleiermacher, who carried it out across 1804–1828 — a landmark of German classical scholarship, organised to show the dialogues as a developing philosophical whole rather than a set of isolated works. His [*Monologen*](#schleiermacher-1800) (*Soliloquies*, 1800) set out the Romantic ethics of individuality.
 
-After a period as university preacher and professor at Halle (from 1804), disrupted by the Napoleonic occupation, he settled in Berlin. He helped [Wilhelm von Humboldt](https://en.wikipedia.org/wiki/Wilhelm_von_Humboldt) plan the new University of Berlin and, at its founding in 1810, took the chair of theology, holding it alongside his pulpit at Trinity Church and a secretaryship of the Prussian Academy of Sciences. He preached and lectured until his death on 12 February 1834 in Berlin.
+After a period as university preacher and professor at Halle (from 1804), disrupted by the Napoleonic occupation, he settled in Berlin. He helped [Wilhelm von Humboldt](/positioning/persons/h/humboldt/) plan the new University of Berlin and, at its founding in 1810, took the chair of theology, holding it alongside his pulpit at Trinity Church and a secretaryship of the Prussian Academy of Sciences. He preached and lectured until his death on 12 February 1834 in Berlin.
 
 ---
 

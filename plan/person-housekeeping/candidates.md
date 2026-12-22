@@ -4,16 +4,10 @@ Jules, 2026-12-22: keep a list of strong and weak candidates. Who earns a page s
 
 Reckoning: the site has 325 person pages (2026-12-22). None of the names below has one; each is linked to Wikipedia through its reference entry until decided.
 
-## Strong (12)
+## Strong (6)
 
 Importance of their own to SPLectrum's subjects, or principal of a subject the site holds.
 
-- **Alfred Tarski** — the semantic conception of truth, object language and meta-language; a section on *Natural and formal languages*, the base of Davidson's semantics.
-- **Saul Kripke** — names and rigid designation, the causal theory, the rule-following reading of Wittgenstein. *How words mean*.
-- **Paul Grice** — speaker meaning and the Cooperative Principle. *How words mean*, the linguistics landing (pragmatics).
-- **Edward Sapir** — linguistic relativity ("distinct worlds"). *Language and thought*; Jules: "a key point for us".
-- **Benjamin Lee Whorf** — linguistic relativity ("We dissect nature along lines laid down by our native languages"). *Language and thought*.
-- **Wilhelm von Humboldt** — language as world-view (*Weltansicht*), the constitutive tradition. *Language and thought*, Taylor.
 - **Charles Hockett** — the design features of language. *What makes a language*.
 - **L. E. J. Brouwer** — intuitionism, mathematics as "an essentially languageless activity of the mind". *Mathematics as language*.
 - **Eugene Wigner** — "the unreasonable effectiveness of mathematics"; Wigner's friend on the RQM page. *Mathematics as language*.

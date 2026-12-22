@@ -37,7 +37,7 @@ Two threads that run alongside the history, taken up in 1991–92.
 
 ## Language as constitutive expression
 
-Running through Taylor's work is a philosophy of language drawn from Herder, Humboldt, and the Romantic tradition, set against the dominant Lockean-empiricist account. Language is not a tool for encoding pre-linguistic thoughts — it is constitutive of the thoughts themselves. "New, strong, clear meanings arise for us in speech" that could not exist without it. Expression is not packaging; it is disclosure. This makes language a communal achievement (shared language precedes individual thought) and places the quality of expression at the heart of what it means to think and to be a self.
+Running through Taylor's work is a philosophy of language drawn from Herder, [Humboldt](/positioning/persons/h/humboldt/), and the Romantic tradition, set against the dominant Lockean-empiricist account. Language is not a tool for encoding pre-linguistic thoughts — it is constitutive of the thoughts themselves. "New, strong, clear meanings arise for us in speech" that could not exist without it. Expression is not packaging; it is disclosure. This makes language a communal achievement (shared language precedes individual thought) and places the quality of expression at the heart of what it means to think and to be a self.
 
 Taylor calls this the "HHH" tradition — Hamann, Herder, Humboldt — and contrasts it with the "HLC" tradition — Hobbes, Locke, Condillac — in which language is an instrument for designating independently existing ideas.
 
