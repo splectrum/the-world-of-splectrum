@@ -47,7 +47,7 @@ His position also differed from the reductive logical behaviourism of the Vienna
 - <span id="ryle-1954"></span>**Ryle, Gilbert** (1954). [*Dilemmas*](https://doi.org/10.1017/CBO9781316286586). Cambridge: Cambridge University Press (linked: the 2015 reissue).
 - <span id="ryle-1966"></span>**Ryle, Gilbert** (1966). *Plato's Progress*. Cambridge: Cambridge University Press.
 - <span id="ryle-1979"></span>**Ryle, Gilbert** (1979). *On Thinking*, ed. Konstantin Kolenda. Oxford: Blackwell.
-- <span id="stanley-2001"></span>**[Stanley, Jason](https://en.wikipedia.org/wiki/Jason_Stanley)** and [Timothy Williamson](https://en.wikipedia.org/wiki/Timothy_Williamson) (2001). [Knowing how](https://doi.org/10.2307/2678403). *The Journal of Philosophy* 98(8): 411–444.
+- <span id="stanley-2001"></span>**[Stanley, Jason](https://en.wikipedia.org/wiki/Jason_Stanley)** and [Timothy Williamson](/positioning/persons/w/williamson/) (2001). [Knowing how](https://doi.org/10.2307/2678403). *The Journal of Philosophy* 98(8): 411–444.
 
 ---
 

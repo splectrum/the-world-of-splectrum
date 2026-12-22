@@ -9,7 +9,7 @@ description: "Thomas Luckmann, co-author of The Social Construction of Reality, 
 
 # Thomas Luckmann (1927–2016)
 
-[Thomas Luckmann](https://en.wikipedia.org/wiki/Thomas_Luckmann), the Slovene-Austrian sociologist and co-author with [Peter Berger](#berger-1966) of [*The Social Construction of Reality*](#berger-1966) (1966), was born on 14 October 1927 in Jesenice, in what was then the Kingdom of Yugoslavia and is now Slovenia, into an Austro-Slovene family. After the war he studied at the University of Innsbruck and Vienna and then at the New School for Social Research in New York, where, like Berger, he studied under Alfred Schutz. He taught in the United States and Germany, holding a long chair at the University of Konstanz, where much of his mature work was done. He died on 10 May 2016.
+[Thomas Luckmann](https://en.wikipedia.org/wiki/Thomas_Luckmann), the Slovene-Austrian sociologist and co-author with [Peter Berger](#berger-1966) of [*The Social Construction of Reality*](#berger-1966) (1966), was born on 14 October 1927 in Jesenice, in what was then the Kingdom of Yugoslavia and is now Slovenia, into an Austro-Slovene family. After the war he studied at the University of Innsbruck and Vienna and then at the New School for Social Research in New York, where, like Berger, he studied under [Alfred Schutz](/positioning/persons/s/schutz/). He taught in the United States and Germany, holding a long chair at the University of Konstanz, where much of his mature work was done. He died on 10 May 2016.
 
 ---
 
@@ -21,7 +21,7 @@ The [1966 treatise](#berger-1966) with Berger is Luckmann's most widely known wo
 
 ## Completing Schutz, and the phenomenology of the lifeworld
 
-Luckmann's most consequential scholarly labour was the completion of the unfinished work of his teacher. [Alfred Schutz](https://plato.stanford.edu/entries/schutz/) died in 1959 leaving the project of a systematic account of the lifeworld incomplete; drawing on Schutz's notes and manuscripts, Luckmann finished and published [*The Structures of the Life-World*](#schutz-1973) in two volumes (the first appearing in English in 1973 and in German in 1975, the second in 1984), the fullest statement of the phenomenological sociology Schutz had begun. Through this work Luckmann became the principal conduit by which Husserlian phenomenology, filtered through Schutz, entered sociology as a working method rather than a philosophical background — the analysis of the everyday world as it is given to consciousness, its layers of typification, its stock of knowledge at hand, its zones of relevance. [*Life-World and Social Realities*](#luckmann-1983) (1983) collects essays on the phenomenological sociology of knowledge.
+Luckmann's most consequential scholarly labour was the completion of the unfinished work of his teacher. [Alfred Schutz](/positioning/persons/s/schutz/) died in 1959 leaving the project of a systematic account of the lifeworld incomplete; drawing on Schutz's notes and manuscripts, Luckmann finished and published [*The Structures of the Life-World*](#schutz-1973) in two volumes (the first appearing in English in 1973 and in German in 1975, the second in 1984), the fullest statement of the phenomenological sociology Schutz had begun. Through this work Luckmann became the principal conduit by which Husserlian phenomenology, filtered through Schutz, entered sociology as a working method rather than a philosophical background — the analysis of the everyday world as it is given to consciousness, its layers of typification, its stock of knowledge at hand, its zones of relevance. [*Life-World and Social Realities*](#luckmann-1983) (1983) collects essays on the phenomenological sociology of knowledge.
 
 ---
 
@@ -41,7 +41,7 @@ His later work turned increasingly to **language and communication** as the conc
 - <span id="luckmann-1967"></span>**Luckmann, Thomas** (1967). *The Invisible Religion: The Problem of Religion in Modern Society*. New York: Macmillan.
 - <span id="luckmann-1975"></span>**Luckmann, Thomas** (1975). *The Sociology of Language*. Indianapolis: Bobbs-Merrill.
 - <span id="luckmann-1983"></span>**Luckmann, Thomas** (1983). *Life-World and Social Realities*. London: Heinemann.
-- <span id="schutz-1973"></span>**[Schutz, Alfred](https://en.wikipedia.org/wiki/Alfred_Schutz)** and Thomas Luckmann (1973). *The Structures of the Life-World*, vol. 1, tr. Richard M. Zaner and H. Tristram Engelhardt Jr. Evanston: Northwestern University Press. German: *Strukturen der Lebenswelt*, vol. 1, Neuwied: Luchterhand, 1975; vol. 2, Frankfurt am Main: Suhrkamp, 1984.
+- <span id="schutz-1973"></span>**[Schutz, Alfred](/positioning/persons/s/schutz/)** and Thomas Luckmann (1973). *The Structures of the Life-World*, vol. 1, tr. Richard M. Zaner and H. Tristram Engelhardt Jr. Evanston: Northwestern University Press. German: *Strukturen der Lebenswelt*, vol. 1, Neuwied: Luchterhand, 1975; vol. 2, Frankfurt am Main: Suhrkamp, 1984. Left unfinished at Schutz's death in 1959; completed by Luckmann.
 
 ---
 

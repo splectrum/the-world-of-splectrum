@@ -48,7 +48,7 @@ The other wing pushes further, and its empirical rival is the social and human s
 
 The best-known objection to the handover is [Jaegwon Kim](#kim-1988)'s (1988). Quine, he wrote, "is asking us to set aside the entire framework of justification-centered epistemology"; and: "For epistemology to go out of the business of justification is for it to go out of business" (as the *[Stanford Encyclopedia](#rysiew-2026)* quotes him).
 
-The turn also provoked its own counter-move. [Timothy Williamson](https://en.wikipedia.org/wiki/Timothy_Williamson)'s *knowledge-first* epistemology reads the whole episode — the unfinished analysis, the handover, the long search for the missing fourth condition — as evidence that the project was misconceived from the start. If decades of trying to *build* knowledge out of belief, truth, and a further ingredient have failed, perhaps knowledge is not built out of anything: take it as primitive, the most general factive mental state, and explain belief, evidence, and justification in terms of *it* rather than the reverse. Knowledge-first refuses the handover by refusing the analysis that motivated it.
+The turn also provoked its own counter-move. [Timothy Williamson](#williamson-2000)'s *knowledge-first* epistemology reads the whole episode — the unfinished analysis, the handover, the long search for the missing fourth condition — as evidence that the project was misconceived from the start. [*Knowledge and its Limits*](#williamson-2000) (2000), in its publisher's abstract, "reverses the traditional programme of trying to analyse knowledge as a combination of truth, belief, and other factors, such as justification". If decades of trying to *build* knowledge out of belief, truth, and a further ingredient have failed, perhaps knowledge is not built out of anything: take it as primitive, the most general factive mental state, and explain belief, evidence, and justification in terms of *it* rather than the reverse.
 
 ## References
 
@@ -64,6 +64,7 @@ The turn also provoked its own counter-move. [Timothy Williamson](https://en.wik
 - <span id="quine-1969"></span>**[Quine, W. V. O.](/positioning/persons/q/quine/)** (1969). Epistemology naturalized. In *Ontological Relativity and Other Essays*, 69–90. New York: Columbia University Press.
 - <span id="rysiew-2026"></span>**Rysiew, Patrick** (2026). [Naturalism in epistemology](https://plato.stanford.edu/entries/epistemology-naturalized/). *Stanford Encyclopedia of Philosophy* (first published 8 January 2016; substantive revision 4 December 2026).
 - <span id="turri-2021"></span>**Turri, John**, Mark Alfano and John Greco (2021). [Virtue epistemology](https://plato.stanford.edu/entries/epistemology-virtue/). *Stanford Encyclopedia of Philosophy* (first published 9 July 1999; substantive revision 26 October 2021).
+- <span id="williamson-2000"></span>**[Williamson, Timothy](/positioning/persons/w/williamson/)** (2000). [*Knowledge and its Limits*](https://doi.org/10.1093/019925656X.001.0001). Oxford: Oxford University Press. Quoted from the search text of the [lending copy](https://archive.org/details/knowledgeitslimi00will_0) and from the publisher's abstract.
 
 ---
 

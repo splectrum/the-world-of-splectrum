@@ -23,17 +23,12 @@ Named on one page or in one branch; external link is enough unless a strand make
 
 ## From researched but unbuilt strands (2026-12-22)
 
-Extracted from the research notes and plans of strands not yet built. Many are conditional: strong only if their subject is built. Slug clashes: Andy Clark (`clark` is James Clark; `clark-a`), Benedict Anderson (`anderson` is Philip Anderson), Daniel Wolpert (`wolpert` is David Wolpert); Robert Rosen (Nathan and Walter G. Rosen also named on the site).
+Extracted from the research notes and plans of strands not yet built. Many are conditional: strong only if their subject is built. Slug clashes: Benedict Anderson (`anderson` is Philip Anderson), Daniel Wolpert (`wolpert` is David Wolpert); Robert Rosen (Nathan and Walter G. Rosen also named on the site).
 
 ### Strong in strands to be built (Jules, 2026-12-22: on Thursday's programme with the rest, as the subjects will be built)
 
-- Subjectivity: Alfred Schutz, Max Scheler.
 - Life homes and origin: Vladimir Vernadsky, Alexander Oparin; relational biology: Robert Rosen.
-- Prediction and channels (waits for AI): Andy Clark.
-- Knowledge on the coin: Timothy Williamson.
 - Belonging (parked): Henri Tajfel, John Bowlby, Benedict Anderson.
-- AI: John McCarthy.
-- Programming languages: Peter Naur.
 
 ### Weak (about 90)
 
@@ -84,7 +79,6 @@ Strong means a principal of a stream the plan builds, or a person of their own i
 
 **Step 3, situated-cognition facet**
 - **Evan Thompson**: co-founder of enactivism (*The Embodied Mind*), with *Mind in Life* as the spine of life–mind continuity, and *Waking, Dreaming, Being* as the bridge to the site's Eastern coverage. He serves three existing pages at once. Not on the candidates list. Slug `t/thompson` is free.
-- **Andy Clark**: extended mind (with Chalmers) and predictive processing (he coined the term). He links two existing pages, Chalmers and Friston. **Already listed** (strong, "Prediction and channels, waits for AI"). This report argues he earns a page on cognition grounds without waiting. **Slug clash**: `clark` is James Clark, so use `clark-a`.
 - **Edwin Hutchins**: principal of distributed cognition (*Cognition in the Wild*). He is named nowhere on the site (all hits are Hutchinson), and he is closest to the seed's sharing ring. Not listed.
 - **Shaun Gallagher**: principal of the social-cognition and intersubjectivity strand, co-editor of the 4E handbook, and co-author with Zahavi, who has a page. Not listed.
 - **Alva Noë**: the sensorimotor strand (with O'Regan), cognition as something done. Not listed.
@@ -185,7 +179,6 @@ From `plan/improvement-reports/ai-scoping.md`. Jules, 2026-12-22: improvement pl
 Checked against `docs/positioning/persons/` (326 pages, titles read where slugs clash) and `plan/person-housekeeping/candidates.md`. **[listed]** marks names already on the candidates list. None of the names below has a page. Who earns a page is a collaborative call on importance. Each page's own research round confirms the principal. Existing pages the steps lean on, needing no action: Turing, Shannon, von Neumann, Wiener, Ashby, Searle, Fodor, Dennett, Penrose, Chalmers, Putnam, Melanie Mitchell (`mitchell`, correct), Holland, Wolpert (David), Anderson, Bradley (T.-D.), Terilla, Vlassopoulos, Gastaldi, Mokyr, Arthur, Schumpeter, Mumford.
 
 **Steps 1 and 4 (the word, symbolic AI)**
-- **John McCarthy** **[listed, strong, "AI"]**: coined the term and wrote the proposal, Turing Award 1971, Lisp is already cited on *Formal languages*. Slug `mccarthy-j`.
 - **Marvin Minsky** **[listed, weak; also named under cognition's computational principals]**: Dartmouth co-proposer, Turing Award 1969, *Perceptrons*, frames (already mentioned on Bartlett). Strong if symbolic AI is built.
 - **Allen Newell and Herbert Simon** **[listed under cognition, "to decide with the AI subject"]**: the Logic Theorist, Turing Award 1975, the principals of symbolic AI and of classical cognitive science. A shared treatment on the subject may be enough. Slug `simon-h` if Simon has a page.
 - **Edward Feigenbaum**: expert systems, Turing Award 1994. Better carried on the subject. Not listed.
@@ -214,7 +207,6 @@ Checked against `docs/positioning/persons/` (326 pages, titles read where slugs 
 - **Margaret Boden**: historian and philosopher of AI and creativity, robot and intuition replies. Not listed (unchecked).
 - **Douglas Hofstadter**: *GEB*, Copycat with Mitchell, the cognition-as-analogy line. Not listed. Slug `hofstadter-d`.
 - **Joseph Weizenbaum**: ELIZA and the first insider critique, a leaf for anthropomorphism. Not listed (unchecked).
-- **Andy Clark** **[listed, strong]**: on the cognition boundary (prediction, extended mind), not an AI principal. Slug `clark-a`.
 
 **Step 5 (ethics, alignment, society, critical)**
 - **Stuart Russell**: AIMA's four goals, which the SEP uses, and *Human Compatible* on alignment (unchecked). Slug `russell-s`. Not listed.
@@ -245,7 +237,6 @@ Checked against `docs/positioning/persons/*/` (371 pages, titles read where name
 - Already quoted, with existing sections that would be strengthened: **Kwasi Wiredu** and **Paulin Hountondji** (the two poles of the African debate), **Vine Deloria Jr.** (the anchor of Indigenous North America), **Bimal Krishna Matilal**, and **Enrique Dussel**. None is listed.
 
 **Steps 7–8 (method, lightly)**
-- **Timothy Williamson** (steps 7, 8): the field's central explicit metaphilosopher, named on `the-name.md` with an external link. **[listed, strong]** ("Knowledge on the coin"). Metaphilosophy adds a second ground.
 - **P. F. Strawson** (steps 7, 8): descriptive against revisionary metaphysics, connective analysis, the "changes the subject" objection. Also reaches the metaphysics subject. Not listed.
 - **G. E. Moore** (step 7): analysis and common sense. One of the IEP's three analytic pioneers beside Russell and Wittgenstein, who both have pages. Not listed. **Name trap:** the "Moore" on *Social Darwinism* is James Moore.
 - **Saul Kripke** (step 8, the return of metaphysics) **[listed, strong]**. **David Lewis** **[listed, weak]**. **Michael Dummett** **[listed, weak]**.
@@ -271,7 +262,7 @@ These were checked against `docs/positioning/persons/*/` (325 pages, titles read
 - **Robert Batterman** (steps 5, 7): asymptotic emergence, and multiple realizability as autonomy. He bridges the physics rung and the reduction pole. Named on seven pages. Not listed.
 - **Ernest Nagel** (step 7): the bridge-law model of reduction, the pole emergence is defined against; in the anthology. Not listed. **Slug clash**: `nagel` is Thomas Nagel, so use `nagel-e`.
 
-The second tier holds names that become strong only if their step is built deep, or that were not weighed enough in this round: Kenneth G. Wilson (renormalisation group; `wilson-kg`, because `wilson`, `wilson-jm` and `wilson-ds` are E. O., Jessica and David Sloan Wilson); Tamás Vicsek (collective motion, if step 5's collective rung grows); Hermann Haken (synergetics, if self-organisation gets a home); Fernando Rosas and Erik Hoel (the quantitative wing); William Wimsatt (aggregativity); Carl Gillett and Sydney Shoemaker (novel component powers, downward causation); Robin Findlay Hendry (chemistry); Denis Noble (biology); George F. R. Ellis (downward causation, cosmology); Roger Sperry (emergent interactionism); Sandra D. Mitchell (integrative pluralism); Terrence Deacon (named on five pages for the three orders, not assessed by this research). None of them is listed. **Andy Clark [listed, strong]** does not count here, because the IEP's "Clark's four kinds" is unresolved.
+The second tier holds names that become strong only if their step is built deep, or that were not weighed enough in this round: Kenneth G. Wilson (renormalisation group; `wilson-kg`, because `wilson`, `wilson-jm` and `wilson-ds` are E. O., Jessica and David Sloan Wilson); Tamás Vicsek (collective motion, if step 5's collective rung grows); Hermann Haken (synergetics, if self-organisation gets a home); Fernando Rosas and Erik Hoel (the quantitative wing); William Wimsatt (aggregativity); Carl Gillett and Sydney Shoemaker (novel component powers, downward causation); Robin Findlay Hendry (chemistry); Denis Noble (biology); George F. R. Ellis (downward causation, cosmology); Roger Sperry (emergent interactionism); Sandra D. Mitchell (integrative pluralism); Terrence Deacon (named on five pages for the three orders, not assessed by this research). None of them is listed. **Andy Clark** (page built) does not count here, because the IEP's "Clark's four kinds" is unresolved.
 
 **Name traps.** `nagel` is Thomas Nagel, who is relevant here for panpsychism, while Ernest Nagel is the reductionist. `wong` is David B. Wong, not Hong Yu Wong. `mitchell` is Melanie Mitchell, who is relevant as co-author of the LLM paper and a ripple candidate; she is not Sandra Mitchell. `sellars` is Wilfrid Sellars, the correct Sellars of Meehl & Sellars, not Roy Wood Sellars. `campbell` is Donald T. Campbell, the correct coiner of "downward causation", not Richard Campbell of Bickhard & Campbell. `taylor` is Charles Taylor, not Elanor Taylor of the collapse objection. `clark` is James Clark, not Stewart Clark (Handbook) or Andy Clark (`clark-a`). `morgan` is Thomas Hunt Morgan; C. Lloyd Morgan is `morgan-cl`. `hofstadter` is Richard, not Douglas; existing links are correct today. `schelling` is Thomas, not F. W. J. `lorenz` is Edward. `anderson` is Philip W. Anderson.
 

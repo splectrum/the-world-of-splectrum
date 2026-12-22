@@ -42,7 +42,7 @@ The recurring challenge is the *scaling-up* problem: enactivism gives a compelli
 
 ## References
 
-- <span id="clark-1994"></span>**[Clark, Andy](https://en.wikipedia.org/wiki/Andy_Clark_(philosopher))** and Josefa Toribio (1994). [Doing without representing?](https://doi.org/10.1007/BF01063896) *Synthese* 101(3): 401–431.
+- <span id="clark-1994"></span>**[Clark, Andy](/positioning/persons/c/clark-a/)** and Josefa Toribio (1994). [Doing without representing?](https://doi.org/10.1007/BF01063896) *Synthese* 101(3): 401–431.
 - <span id="di-paolo-2018"></span>**[Di Paolo, Ezequiel A.](/positioning/persons/d/di-paolo/)**, Elena Clare Cuffari and Hanne De Jaegher (2018). [*Linguistic Bodies: The Continuity between Life and Language*](https://doi.org/10.7551/mitpress/11244.001.0001). Cambridge, MA: MIT Press.
 - <span id="shapiro-2026"></span>**Shapiro, Lawrence**, Shannon Spaulding and Guy Dove (2026). [Embodied cognition](https://plato.stanford.edu/entries/embodied-cognition/). *Stanford Encyclopedia of Philosophy* (first published 25 June 2021; substantive revision 21 November 2026).
 - <span id="thompson-2007"></span>**[Thompson, Evan](https://en.wikipedia.org/wiki/Evan_Thompson)** (2007). *Mind in Life: Biology, Phenomenology, and the Sciences of Mind*. Cambridge, MA: Belknap Press of Harvard University Press.

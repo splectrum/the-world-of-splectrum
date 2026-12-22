@@ -44,7 +44,7 @@ Bracket the natural attitude — the everyday assumption that the world exists i
 
 ## The tradition's reach
 
-Phenomenology is not a doctrine but a method — and the method has been taken into psychology (the qualitative study of lived experience), psychiatry (the phenomenology of mental illness), sociology ([Schutz](https://plato.stanford.edu/entries/schutz/)'s lifeworld analysis), cognitive science (the enactivist programme), and the philosophy of technology. What holds it together is the commitment to starting from experience as it is lived, not as it is theorised.
+Phenomenology is not a doctrine but a method — and the method has been taken into psychology (the qualitative study of lived experience), psychiatry (the phenomenology of mental illness), sociology ([Schutz](/positioning/persons/s/schutz/)'s lifeworld analysis), cognitive science (the enactivist programme), and the philosophy of technology. What holds it together is the commitment to starting from experience as it is lived, not as it is theorised.
 
 ---
 
@@ -56,7 +56,7 @@ On the other and the shared world the tradition divides. Husserl holds that the 
 
 ## Where phenomenology stops
 
-From within, Alfred Schutz argued that the other cannot be constituted in the transcendental sphere and that intersubjectivity is a given of the everyday life-world; from outside, [Habermas](/positioning/persons/h/habermas/), as Zahavi reads him, charged phenomenology with solipsism and moved the foundation of intersubjectivity to language. [Dominique Janicaud](#janicaud-1991)'s critique of a "theological turn" (1991), naming Henry, Levinas, Marion and Chrétien, disputes how far the method can stretch. Other disputes run alongside: the realist phenomenologists of Husserl's Göttingen circle against his transcendental idealism, [Derrida](/positioning/persons/d/derrida/)'s critique of presence, and whether phenomenology can be naturalised in the sciences of mind.
+From within, [Alfred Schutz](#schutz-1957) surmised that intersubjectivity is not a problem of constitution within the transcendental sphere but a datum of the life-world; from outside, [Habermas](/positioning/persons/h/habermas/), as Zahavi reads him, charged phenomenology with solipsism and moved the foundation of intersubjectivity to language. [Dominique Janicaud](#janicaud-1991)'s critique of a "theological turn" (1991), naming Henry, Levinas, Marion and Chrétien, disputes how far the method can stretch. Other disputes run alongside: the realist phenomenologists of Husserl's Göttingen circle against his transcendental idealism, [Derrida](/positioning/persons/d/derrida/)'s critique of presence, and whether phenomenology can be naturalised in the sciences of mind.
 
 ---
 
@@ -69,6 +69,7 @@ From within, Alfred Schutz argued that the other cannot be constituted in the tr
 - <span id="janicaud-1991"></span>**[Janicaud, Dominique](https://en.wikipedia.org/wiki/Dominique_Janicaud)** (1991). *Le tournant théologique de la phénoménologie française*. Combas: Éditions de l'Éclat.
 - <span id="merleau-ponty-1945"></span>**[Merleau-Ponty, Maurice](/positioning/persons/m/merleau-ponty/)** (1945). *Phénoménologie de la perception*. Paris: Gallimard. Quoted from *Phenomenology of Perception*, tr. Colin Smith. London: Routledge & Kegan Paul, 1962.
 - <span id="sartre-1946"></span>**[Sartre, Jean-Paul](/positioning/persons/s/sartre/)** (1946). *L'existentialisme est un humanisme*. Paris: Nagel. English: *Existentialism Is a Humanism*.
+- <span id="schutz-1957"></span>**[Schutz, Alfred](/positioning/persons/s/schutz/)** (1957). Das Problem der transzendentalen Intersubjektivität bei Husserl. *Philosophische Rundschau* 5: 81–106. English: "The problem of transcendental intersubjectivity in Husserl", tr. Fred Kersten with Aron Gurwitsch and Thomas Luckmann, in [*Collected Papers III*](https://doi.org/10.1007/978-94-015-3456-7), 51–84. The Hague: Martinus Nijhoff, 1966. Quoted from the search text of the [lending copy](https://archive.org/details/collectedpapersi0003alfr) of *Collected Papers III*.
 - <span id="stein-1917"></span>**[Stein, Edith](/positioning/persons/s/stein/)** (1917). [*Zum Problem der Einfühlung*](https://archive.org/details/zum-problem-der-einfuhlung). Dissertation, Freiburg. Halle: Buchdruckerei des Waisenhauses. Quoted from *On the Problem of Empathy*, tr. Waltraut Stein. The Hague: Martinus Nijhoff, 1964.
 
 See also: [Process Philosophy](/positioning/subjects/p/process-philosophy/) · [Pragmatism](/positioning/subjects/p/pragmatism/)
