@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-05-25
+lastmod: 2026-12-22
 title: "CAS — Applications and outward influence"
 description: "Where complex adaptive systems research has been applied: economics, biology, artificial life, ecology, networks, organisations, climate and epidemiology."
 ---
@@ -15,7 +15,7 @@ CAS vocabulary has travelled across disciplines in three registers. The substant
 
 ## Economics
 
-[W. Brian Arthur](/positioning/persons/a/arthur/)'s complexity economics challenges equilibrium assumptions. Increasing returns, lock-in, and path dependence are constitutive features of economic dynamics rather than distortions from equilibrium. The [Santa Fe Artificial Stock Market](https://en.wikipedia.org/wiki/Santa_Fe_Artificial_Stock_Market) (Arthur, Holland, LeBaron, Palmer, and Taylor, 1990s) modeled traders as adaptive agents with evolving strategies — one of the first demonstrations that agent-based models can reproduce real market phenomena (bubbles, crashes, clustered volatility) that equilibrium models cannot. [Leigh Tesfatsion](https://en.wikipedia.org/wiki/Leigh_Tesfatsion)'s agent-based computational economics programme extended this into a systematic methodology for economic modeling from the bottom up. [Eric Beinhocker](https://en.wikipedia.org/wiki/Eric_Beinhocker)'s *The Origin of Wealth* (2006) popularises the framing for a general audience.
+[W. Brian Arthur](/positioning/persons/a/arthur/)'s complexity economics challenges equilibrium assumptions. Increasing returns, lock-in, and path dependence are constitutive features of economic dynamics rather than distortions from equilibrium. The [Santa Fe Artificial Stock Market](https://en.wikipedia.org/wiki/Santa_Fe_Artificial_Stock_Market) (Arthur, Holland, LeBaron, Palmer, and Taylor, 1990s) modeled traders as adaptive agents with evolving strategies — one of the first demonstrations that agent-based models can reproduce real market phenomena (bubbles, crashes, clustered volatility) that equilibrium models cannot. [Leigh Tesfatsion](https://en.wikipedia.org/wiki/Leigh_Tesfatsion)'s agent-based computational economics programme extended this into a systematic methodology for economic modeling from the bottom up. [Eric Beinhocker](#beinhocker-2006)'s [*The Origin of Wealth*](#beinhocker-2006) (2006) popularises the framing for a general audience.
 
 ## Biology
 
@@ -48,3 +48,7 @@ Agent-based models have become standard tools in policy-relevant domains. Epidem
 Urban dynamics modeling uses agent-based approaches to study how cities grow, segregate, and evolve. Land-use models, transportation simulations, and housing-market models treat households, firms, and developers as agents whose local decisions produce macro-level urban form. Climate-policy modeling applies the same approach to energy transitions, emissions scenarios, and adaptation strategies — exploring how heterogeneous actors respond to policy instruments under uncertainty.
 
 The common thread: these are domains where heterogeneity, non-linearity, and path dependence make aggregate equation-based models inadequate. Agent-based models from the CAS tradition offer scenario-generation and comparison — interpretive tools rather than forecasting engines.
+
+## References
+
+- <span id="beinhocker-2006"></span>**Beinhocker, Eric** (2006). *The Origin of Wealth*. Boston: Harvard Business School Press.

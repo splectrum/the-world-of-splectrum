@@ -42,7 +42,7 @@ Where Wiener named the field and drew the cross-disciplinary map, Ashby built th
 ## References
 
 - <span id="ashby-1952"></span>**Ashby, W. Ross** (1952). [*Design for a Brain: The Origin of Adaptive Behaviour*](https://archive.org/details/designforbrain00ashb). London: Chapman and Hall (linked: the Wiley printing, New York, 1954); 2nd edition 1960.
-- <span id="ashby-1956"></span>**Ashby, W. Ross** (1956). [*An Introduction to Cybernetics*](http://pespmc1.vub.ac.be/books/IntroCyb.pdf). London: Chapman and Hall (linked: the Principia Cybernetica edition, 1999, with the permission of the Ashby estate).
+- <span id="ashby-1956"></span>**Ashby, W. Ross** (1956). [*An Introduction to Cybernetics*](https://pespmc1.vub.ac.be/books/IntroCyb.pdf). London: Chapman and Hall (linked: the Principia Cybernetica edition, 1999, with the permission of the Ashby estate).
 - <span id="conant-1970"></span>**Conant, Roger C.** and W. Ross Ashby (1970). [Every good regulator of a system must be a model of that system](https://doi.org/10.1080/00207727008920220). *International Journal of Systems Science* 1(2): 89–97.
 - <span id="wiener-1948"></span>**[Wiener, Norbert](/positioning/persons/w/wiener/)** (1948). [*Cybernetics: Or Control and Communication in the Animal and the Machine*](https://doi.org/10.7551/mitpress/11810.001.0001). Cambridge, MA: Technology Press; New York: Wiley (linked: the MIT Press reissue of the second edition, 2019).
 

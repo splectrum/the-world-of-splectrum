@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-05-25
+lastmod: 2026-12-22
 title: "CAS — Adjacent traditions"
 description: "Traditions adjacent to complex adaptive systems: cybernetics, systems theory, chaos, cellular automata, evolution, network science, statistical mechanics."
 ---
@@ -23,7 +23,7 @@ The intellectual neighbours of CAS as present-day traditions, not as historical 
 
 **Sharp boundary:** CAS specifies its primitive — the adaptive agent. General systems theory ([von Bertalanffy](/positioning/persons/b/bertalanffy/)) sought universal principles across domains without specifying what the system is made of. The generality is the point for GST; the specificity is the point for CAS.
 
-**Fuzzy boundary:** The cross-disciplinary ambition is shared. Systems thinking ([Peter Senge](https://en.wikipedia.org/wiki/Peter_Senge)'s *The Fifth Discipline*, [Donella Meadows](https://en.wikipedia.org/wiki/Donella_Meadows)' *Thinking in Systems*) and system dynamics ([Jay Forrester](https://en.wikipedia.org/wiki/Jay_Wright_Forrester)'s stock-and-flow models) sit in the neighbourhood — they study feedback-driven dynamics across domains, often without the adaptive-agent commitment. Some practitioners mix CAS and systems-dynamics vocabulary freely; others maintain the distinction.
+**Fuzzy boundary:** The cross-disciplinary ambition is shared. Systems thinking ([Peter Senge](#senge-1990)'s [*The Fifth Discipline*](#senge-1990), [Donella Meadows](#meadows-2008)' [*Thinking in Systems*](#meadows-2008)) and system dynamics ([Jay Forrester](https://en.wikipedia.org/wiki/Jay_Wright_Forrester)'s stock-and-flow models) sit in the neighbourhood — they study feedback-driven dynamics across domains, often without the adaptive-agent commitment. Some practitioners mix CAS and systems-dynamics vocabulary freely; others maintain the distinction.
 
 ## Chaos and nonlinear dynamics
 
@@ -57,8 +57,14 @@ A substantial peer. [Barabási](/positioning/persons/b/barabasi/)'s scale-free n
 
 ## Statistical mechanics
 
-The physics tradition that informs CAS most directly. [Philip Anderson](/positioning/persons/a/anderson/)'s "More Is Different" (1972) argued that each level of organisation needs laws and concepts of its own, which cannot simply be built up from those of the level below, although everything obeys the same fundamental laws — a founding statement for the view that emergence is real and not merely apparent. Anderson was an SFI co-founder; statistical mechanics supplied CAS with phase transitions, scaling laws, mean-field approximations, and the renormalisation group as conceptual tools.
+The physics tradition that informs CAS most directly. [Philip Anderson](#anderson-1972)'s ["More Is Different"](#anderson-1972) (1972) argued that each level of organisation needs laws and concepts of its own, which cannot simply be built up from those of the level below, although everything obeys the same fundamental laws — a founding statement for the view that emergence is real and not merely apparent. Anderson was an SFI co-founder; statistical mechanics supplied CAS with phase transitions, scaling laws, mean-field approximations, and the renormalisation group as conceptual tools.
 
 **Sharp boundary:** Statistical mechanics studies systems of identical or near-identical components (gas molecules, spins on a lattice). CAS studies heterogeneous adaptive agents. The mathematics transfers; the ontology does not.
 
 **Fuzzy boundary:** Econophysics applies statistical-mechanics methods directly to financial markets — treating price movements as phase transitions, volatility clustering as critical phenomena. Some of this work sits comfortably within CAS; some treats the economy as a physical system without the adaptive-agent commitment.
+
+## References
+
+- <span id="anderson-1972"></span>**[Anderson, P. W.](/positioning/persons/a/anderson/)** (1972). [More is different: broken symmetry and the nature of the hierarchical structure of science](https://doi.org/10.1126/science.177.4047.393). *Science* 177(4047): 393–396.
+- <span id="meadows-2008"></span>**[Meadows, Donella H.](https://en.wikipedia.org/wiki/Donella_Meadows)** (2008). *Thinking in Systems: A Primer*, ed. Diana Wright. White River Junction, VT: Chelsea Green.
+- <span id="senge-1990"></span>**[Senge, Peter M.](https://en.wikipedia.org/wiki/Peter_Senge)** (1990). *The Fifth Discipline: The Art and Practice of the Learning Organization*. New York: Doubleday/Currency.

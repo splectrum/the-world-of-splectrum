@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-08-20
+lastmod: 2026-12-22
 title: "Cognition in Core Philosophy"
 description: "Cognition as a process within experience in core philosophy: the Western movement from Kant's turn through phenomenology and pragmatism, and the East."
 ---
@@ -50,7 +50,7 @@ The analytic wing of the same refusal: intelligent performance does not require 
 
 [Process philosophy](/positioning/subjects/p/process-philosophy/) took it furthest: experience as ongoing process, reaching far beyond the human case.
 
-- **[Bergson](/positioning/persons/b/bergson/)** held that there is no perception which is not full of memories — a "pure perception" "exists in theory rather than in fact" — and that perception selects what is relevant to action out of a richer whole.
+- **[Bergson](#bergson-1896)** held that there is no perception which is not full of memories — a "pure perception" "exists in theory rather than in fact" — and that perception selects what is relevant to action out of a richer whole.
 - **[Whitehead](/positioning/persons/w/whitehead/)** generalised furthest: every actual entity *prehends* its world, so something like experience goes all the way down and human cognition is a highly elaborated case of something utterly general.
 - **[Hegel](/positioning/persons/h/hegel/)** stands behind both as the philosopher of *Erfahrung* — experience as self-transforming, the experiencing reshaping the experiencer.
 
@@ -63,3 +63,7 @@ Several Asian traditions reached the same territory independently, and earlier: 
 - **[Abhinavagupta](/positioning/persons/a/abhinavagupta/)**'s Pratyabhijñā school — the school of *recognition* — held manifestation (*prakāśa*) and reflective awareness (*vimarśa*) strictly inseparable.
 - **[Zhuangzi](/positioning/persons/z/zhuangzi/)**'s craftsman stories locate knowing in skilled doing, with nothing deliberative running behind the knife.
 - **[Nishida Kitarō](/positioning/persons/n/nishida/)**'s "pure experience" — prior to any subject–object split, developed out of his reading of James — carried the theme into modern philosophy from the Kyoto School.
+
+## References
+
+- <span id="bergson-1896"></span>**[Bergson, Henri](/positioning/persons/b/bergson/)** (1896). *Matière et mémoire*. Paris: Alcan. Quoted from [*Matter and Memory*](https://archive.org/details/matterandmemory00berguoft), tr. Nancy Margaret Paul and W. Scott Palmer. London: Swan Sonnenschein, 1911.
