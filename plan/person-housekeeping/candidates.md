@@ -23,13 +23,10 @@ Named on one page or in one branch; external link is enough unless a strand make
 
 ## From researched but unbuilt strands (2026-12-22)
 
-Extracted from the research notes and plans of strands not yet built. Many are conditional: strong only if their subject is built. Slug clashes: Andy Clark (`clark` is James Clark; `clark-a`), Huw Price (`price` is George Price), Benedict Anderson (`anderson` is Philip Anderson), Daniel Wolpert (`wolpert` is David Wolpert); Robert Rosen (Nathan and Walter G. Rosen also named on the site).
+Extracted from the research notes and plans of strands not yet built. Many are conditional: strong only if their subject is built. Slug clashes: Andy Clark (`clark` is James Clark; `clark-a`), Benedict Anderson (`anderson` is Philip Anderson), Daniel Wolpert (`wolpert` is David Wolpert); Robert Rosen (Nathan and Walter G. Rosen also named on the site).
 
 ### Strong in strands to be built (Jules, 2026-12-22: on Thursday's programme with the rest, as the subjects will be built)
 
-- Time: James Hutton (deep time); Huw Price (time's arrow, perspectivalism; flagged in the Rovelli plan).
-- Being and becoming doorway: Parmenides.
-- Objectivity: Donna Haraway, Ludwik Fleck, Helen Longino.
 - Subjectivity: Alfred Schutz, Max Scheler.
 - Life homes and origin: Vladimir Vernadsky, Alexander Oparin; relational biology: Robert Rosen.
 - Prediction and channels (waits for AI): Andy Clark.
@@ -135,7 +132,6 @@ Checked against `docs/positioning/persons/` (371 pages listed; titles read where
 - **August Weismann** (steps 7, 13): the germ-plasm barrier, a classical figure with a section on *Lamarck* and no page; not listed.
 - **Ruth Millikan** (steps 4, 13): proper function and selected effects, also present in the language subjects; strong across two meta subjects; not listed.
 - **Arthur O. Lovejoy** (step 5): *The Great Chain of Being* and the temporalising of the chain; the principal of the ladder; not listed.
-- **Parmenides** (step 5): the being side of the being-and-becoming doorway; **[listed]**, strong.
 - **Luigi Luca Cavalli-Sforza** (step 9): co-founder, with Feldman, of the population models of cultural transmission, and of gene–language phylogeography; external links only today; not listed.
 - **Stephen Toulmin** (step 13): the principal of the evolution of epistemic theories (populations of concepts), the one figure on *Science and knowledge* without a person link; not listed.
 - **Svante Pääbo** (step 12): founder of palaeogenomics, Nobel 2022; strong only if human evolution is built; not listed.
@@ -152,7 +148,6 @@ From `plan/improvement-reports/time-scoping.md`. Jules, 2026-12-22: improvement 
 Existing person pages were checked with `ls docs/positioning/persons/*/` and the page titles (2026-12-22). Names marked **[listed]** are already in `plan/person-housekeeping/candidates.md`. Who earns a page is a collaborative call on importance; this list admits no one.
 
 **Slug clashes:**
-- `price` is George Price, so Huw Price needs `price-h`.
 - `stein` is Edith Stein, so Howard Stein needs `stein-h`.
 - `arthur` is W. Brian Arthur, so Richard T. W. Arthur needs `arthur-r`.
 - `james` is William James; James Hutton takes `hutton`, but watch mislinks.
@@ -162,7 +157,6 @@ Existing person pages were checked with `ls docs/positioning/persons/*/` and the
 - There is no `minkowski` page, but Hermann (spacetime) and Eugène (*Le temps vécu*) can both come up in this doorway, so use `minkowski-h` and `minkowski-e`.
 
 **First tier:**
-- **James Hutton** (step 6) **[listed, time]**: deep time's founder. Lyell has a page and Hutton does not.
 - **Julian Barbour** (step 9) **[listed, weak]**: the principal of timeless physics, with zero site hits. Without him, "time not at the root" is Rovelli alone. The research argues for promoting him to strong.
 - **Norbert Elias** (step 5): time as social synthesis, "timing" as a verb. Not listed.
 - **E. P. Thompson** (step 5): time-discipline and industrial capitalism, the classic of social time. Not listed.
@@ -170,7 +164,6 @@ Existing person pages were checked with `ls docs/positioning/persons/*/` and the
 
 **Second tier:**
 - **Fernand Braudel** (step 5): the *longue durée*, central on *Historical Time* and linked out. Not listed.
-- **Huw Price** (step 9) **[listed, time]**: the temporal double standard, *Time's Arrow and Archimedes' Point*, perspectivalism. Already named on the thermodynamics pages.
 - **A. N. Prior** (step 10; being and becoming): temporal logic and tense realism. Not listed. The slug `prior` is free.
 - **Hermann Minkowski** (step 9): the spacetime geometry of 1908, with zero site hits. Not listed.
 - **Dōgen** (steps 3, 7): *uji*, being-time. Already on the Japanese Buddhism page. Not listed.
@@ -183,7 +176,6 @@ Existing person pages were checked with `ls docs/positioning/persons/*/` and the
 - Eviatar Zerubavel (step 5).
 - Eugène Minkowski (step 4; lived time; unresearched).
 - Leslie Lamport (step 12; parked).
-- **Parmenides** **[listed, being and becoming]** stays with that doorway.
 - **Benjamin Lee Whorf** **[listed, strong]** comes into step 7 only through the Hopi controversy.
 
 ### From the AI scoping check (2026-12-22): on the new-persons list

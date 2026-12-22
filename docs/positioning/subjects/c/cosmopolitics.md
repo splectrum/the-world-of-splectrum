@@ -44,7 +44,7 @@ Stengers' cosmopolitics draws on her sustained reading of [Whitehead](/positioni
 
 **Latour.** [Bruno Latour](#latour-2004) took the word from Stengers, in her definition, for the building of a common world: "A common world, if there is going to be one, is something we will have to build, tooth and nail, together" (["Whose Cosmos, Which Cosmopolitics?"](#latour-2004), *Common Knowledge* 10:3, 2004). Stengers's own [proposal](#stengers-2005a) is "precisely to slow down the construction of this common world". Neither starts from a universal world already given.
 
-**Pluriverse and the ontological turn.** Cosmopolitics has been taken up beyond Stengers' framing — [Donna Haraway](https://en.wikipedia.org/wiki/Donna_Haraway), Eduardo Viveiros de Castro, Mario Blaser, Arturo Escobar, Marisol de la Cadena, Walter Mignolo — across STS, anthropology, ecology, and decolonial thought. The "pluriverse" figure travels across this cluster.
+**Pluriverse and the ontological turn.** Cosmopolitics has been taken up beyond Stengers' framing — [Donna Haraway](/positioning/persons/h/haraway/), Eduardo Viveiros de Castro, Mario Blaser, Arturo Escobar, Marisol de la Cadena, Walter Mignolo — across STS, anthropology, ecology, and decolonial thought. The "pluriverse" figure travels across this cluster.
 
 **Decolonial reception.** Mixed. Some readers (Mignolo) treat Stengers' cosmopolitics as still too European. Others (de la Cadena on Andean cosmopolitics, Blaser) extend the concept into indigenous cosmopolitics. The relation is a live debate, not a settled extension.
 
