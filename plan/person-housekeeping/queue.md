@@ -451,6 +451,8 @@ Found while converting Key works to References; each needs the source named befo
 - **Everett:** "David Albert has challenged each of these proposals" cites a 2010 chapter against proposals that include Sebens and Carroll (2018); a direct person link may fit better.
 - **Doolittle:** Bapteste et al. (2007) is attached to "the tree is inadequate as the fundamental image"; the old gloss said the methodological argument for network-based phylogenetics. Check.
 - **Eigen:** his books *Das Spiel* (1975), *Stufen zum Leben* (1987) and *From Strange Simplicity to Complex Familiarity* (2013) left the page with Key works; the page now names only *The Hypercycle*. Restore with a sentence if a round wants them.
+- **Descartes:** the tree of philosophy is told with no source; it is usually sourced to the preface of the 1647 French *Principles*, which left the page with Key works. Check, then route the tree through a *Principles* entry.
+- **Dropped with Key works** (nothing relies on them): Dawkins, *River Out of Eden*, *The Ancestor's Tale*; de Broglie, *An Introduction to the Study of Wave Mechanics*; Dobzhansky et al., *Evolution* (1977); Di Paolo, "The Interactive Brain Hypothesis" (2012).
 - **Elsewhere:** the Wikipedia link R._Keith_Sawyer is broken on the emergence pages *The paradigm cases* and *The types*.
 
 Batch P2 (b):

@@ -29,7 +29,7 @@ The initial reception was heated. The Gould person page carries the fuller treat
 
 ## Hierarchy theory
 
-Eldredge's distinctive theoretical contribution beyond punctuated equilibrium. Developed across several books — [*Unfinished Synthesis*](#eldredge-1985) (1985), [*Macroevolutionary Dynamics*](#eldredge-1989) (1989), [*Reinventing Darwin*](#eldredge-1995) (1995) — and a series of papers through the 2000s. Where Gould developed punctuated equilibrium's public face and its implications for contingency and hierarchy, Eldredge pursued its empirical foundations in his own trilobite work and developed its theoretical architecture: a dual hierarchy of genealogical and ecological systems whose interaction produces the macroevolutionary patterns the fossil record preserves.
+Eldredge's distinctive theoretical contribution beyond punctuated equilibrium. Developed across several books — [*Unfinished Synthesis*](#eldredge-1985) (1985), [*Macroevolutionary Dynamics*](#eldredge-1989) (1989), [*Reinventing Darwin*](#eldredge-1995) (1995) — and a series of papers through the 2000s. Where Gould developed punctuated equilibrium's public face and its implications for contingency and hierarchy, Eldredge pursued its empirical foundations in his own trilobite work and developed its theoretical architecture: a dual hierarchy of genealogical and ecological systems whose interaction produces the macroevolutionary patterns the fossil record preserves. [*Reinventing Darwin*](#eldredge-1995) is an accessible account of the post-Synthesis disputes.
 
 The core idea: the biological world is organised as two parallel hierarchies that interact but are not reducible to each other.
 

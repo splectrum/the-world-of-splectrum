@@ -47,7 +47,7 @@ The "carnivalesque" in literature (Rabelais, Cervantes, Dostoevsky) carries this
 
 ## Outsideness and aesthetic activity
 
-Bakhtin's early philosophical writings — [*Toward a Philosophy of the Act*](#bakhtin-1986) (written c. 1919–21, published posthumously 1986) and [*Author and Hero in Aesthetic Activity*](#bakhtin-1979a) (written 1920s, published 1979) — develop an ethics grounded in the concept of outsideness (*vnenakhodimost'*).
+Bakhtin's early philosophical writings — [*Toward a Philosophy of the Act*](#bakhtin-1986) (written c. 1919–21, published posthumously 1986) and [*Author and Hero in Aesthetic Activity*](#bakhtin-1979a) (written 1920s, published 1979) — develop an ethics grounded in the concept of outsideness (*vnenakhodimost'*). [*Toward a Philosophy of the Act*](#bakhtin-1986) carries the ethics of the responsible act and the uniqueness of the event.
 
 I cannot see myself as others see me. My own life, from the inside, is open, unfinished, without a definite shape. But another person, from their position outside me, can see what I cannot: my expression, my context, the unity of my life as it appears from outside. This outsideness is not a limitation — it is the condition for a kind of understanding that life alone cannot provide. Aesthetic activity — the artist's shaping of a character, but more broadly any act of giving form to another's experience — depends on this surplus of seeing that outsideness makes possible.
 
