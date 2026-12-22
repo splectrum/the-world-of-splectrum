@@ -18,7 +18,7 @@ The organising idea is the location path: navigation expressed as steps along **
 
 ## Origin
 
-XPath was defined by the [W3C](https://www.w3.org/) in 1999, with [James Clark](/positioning/persons/c/clark/) and [Steven DeRose](/positioning/persons/d/derose/) as editors, to serve two specifications at once: [XSLT](https://en.wikipedia.org/wiki/XSLT) (transforming XML) and [XPointer](https://en.wikipedia.org/wiki/XPointer) (addressing into XML). [XPath 1.0](https://www.w3.org/TR/1999/REC-xpath-19991116/) (1999) is still the most widely deployed; [2.0](https://www.w3.org/TR/xpath20/) (2007) realigned it onto a sequence-based data model shared with [XQuery](https://en.wikipedia.org/wiki/XQuery), and [3.0](https://www.w3.org/TR/xpath-30/) (2014) / [3.1](https://www.w3.org/TR/xpath-31/) (2017) extended it further — the arc from a compact path syntax to a full, typed query language.
+XPath was defined by the [W3C](https://www.w3.org/) in 1999, with [James Clark](#clark-1999) and [Steven DeRose](#clark-1999) as editors, to serve two specifications at once: [XSLT](https://en.wikipedia.org/wiki/XSLT) (transforming XML) and [XPointer](https://en.wikipedia.org/wiki/XPointer) (addressing into XML). [XPath 1.0](#clark-1999) (1999) is still the most widely deployed; [2.0](#berglund-2007) (2007) realigned it onto a sequence-based data model shared with [XQuery](https://en.wikipedia.org/wiki/XQuery), and [3.0](#robie-2014) (2014) / [3.1](#robie-2017) (2017) extended it further — the arc from a compact path syntax to a full, typed query language.
 
 ## Pages
 
@@ -30,10 +30,12 @@ XPath was defined by the [W3C](https://www.w3.org/) in 1999, with [James Clark](
 - [James Clark](/positioning/persons/c/clark/) — co-editor of the XPath 1.0 specification.
 - [Steven DeRose](/positioning/persons/d/derose/) — co-editor of XPath 1.0 and designer of XPointer; descriptive markup, XML, and hypertext.
 
-## Sources
+## References
 
-- [XPath 3.1](https://www.w3.org/TR/xpath-31/) and [XPath 1.0](https://www.w3.org/TR/1999/REC-xpath-19991116/) — the W3C recommendations.
-- [XPath](https://en.wikipedia.org/wiki/XPath) — Wikipedia, for overview and history.
+- <span id="berglund-2007"></span>**Berglund, Anders**, Scott Boag, Don Chamberlin, Mary F. Fernández, Michael Kay, Jonathan Robie and Jérôme Siméon (eds) (2007). [XML Path Language (XPath) 2.0](https://www.w3.org/TR/2007/REC-xpath20-20070123/). W3C Recommendation, 23 January 2007.
+- <span id="clark-1999"></span>**[Clark, James](/positioning/persons/c/clark/)** and [Steven DeRose](/positioning/persons/d/derose/) (eds) (1999). [XML Path Language (XPath) Version 1.0](https://www.w3.org/TR/1999/REC-xpath-19991116/). W3C Recommendation, 16 November 1999.
+- <span id="robie-2014"></span>**Robie, Jonathan**, Don Chamberlin, Michael Dyck and John Snelson (eds) (2014). [XML Path Language (XPath) 3.0](https://www.w3.org/TR/xpath-30/). W3C Recommendation, 8 April 2014.
+- <span id="robie-2017"></span>**Robie, Jonathan**, Michael Dyck and Josh Spiegel (eds) (2017). [XML Path Language (XPath) 3.1](https://www.w3.org/TR/xpath-31/). W3C Recommendation, 21 March 2017.
 
 ---
 

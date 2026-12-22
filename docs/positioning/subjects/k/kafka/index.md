@@ -20,7 +20,7 @@ The organising idea is the log: an ordered, append-only sequence of records. Pro
 
 ## Origin
 
-Kafka was built at [LinkedIn](https://en.wikipedia.org/wiki/LinkedIn) around 2010 by [Jay Kreps](/positioning/persons/k/kreps/), [Neha Narkhede](/positioning/persons/n/narkhede/), and [Jun Rao](/positioning/persons/r/rao/), to carry the company's high-volume activity and operational data as a single pipeline where existing messaging systems did not scale. It was open-sourced in early 2011 and became a top-level [Apache](https://www.apache.org/) project in October 2012. Kreps named it after the writer [Franz Kafka](https://en.wikipedia.org/wiki/Franz_Kafka) — a system "optimised for writing," and he liked the author's work. In 2014 the three creators founded [Confluent](https://www.confluent.io/), the company built around Kafka. The conceptual case for the design was set out in Kreps' widely read 2013 essay, "[The Log: what every software engineer should know about real-time data's unifying abstraction](https://engineering.linkedin.com/distributed-systems/log-what-every-software-engineer-should-know-about-real-time-datas-unifying)."
+Kafka was built at [LinkedIn](https://en.wikipedia.org/wiki/LinkedIn) around 2010 by [Jay Kreps](/positioning/persons/k/kreps/), [Neha Narkhede](/positioning/persons/n/narkhede/), and [Jun Rao](/positioning/persons/r/rao/), to carry the company's high-volume activity and operational data as a single pipeline where existing messaging systems did not scale. It was open-sourced in early 2011 and became a top-level [Apache](https://www.apache.org/) project in October 2012. Kreps named it after the writer [Franz Kafka](https://en.wikipedia.org/wiki/Franz_Kafka) — a system "optimised for writing," and he liked the author's work. In 2014 the three creators founded [Confluent](https://www.confluent.io/), the company built around Kafka. The conceptual case for the design was set out in Kreps' widely read 2013 essay, "[The Log: what every software engineer should know about real-time data's unifying abstraction](#kreps-2013)." Kreps expanded it as [*I ❤ Logs*](#kreps-2014) (O'Reilly, 2014).
 
 ## Pages
 
@@ -34,11 +34,10 @@ Kafka was built at [LinkedIn](https://en.wikipedia.org/wiki/LinkedIn) around 201
 - [Neha Narkhede](/positioning/persons/n/narkhede/) — co-creator of Kafka and co-founder and former CTO of Confluent.
 - [Jun Rao](/positioning/persons/r/rao/) — co-creator of Kafka, the distributed-systems core, and co-founder of Confluent.
 
-## Sources
+## References
 
-- [Apache Kafka](https://kafka.apache.org/) — the project documentation.
-- Kreps, J. (2013). [The Log: what every software engineer should know about real-time data's unifying abstraction](https://engineering.linkedin.com/distributed-systems/log-what-every-software-engineer-should-know-about-real-time-datas-unifying); expanded as *I ❤ Logs* (O'Reilly, 2014).
-- [Apache Kafka](https://en.wikipedia.org/wiki/Apache_Kafka) — Wikipedia, for overview and history.
+- <span id="kreps-2013"></span>**[Kreps, Jay](/positioning/persons/k/kreps/)** (2013). [The log: what every software engineer should know about real-time data's unifying abstraction](https://web.archive.org/web/20260612105408/https://engineering.linkedin.com/distributed-systems/log-what-every-software-engineer-should-know-about-real-time-datas-unifying). LinkedIn Engineering blog, 16 December 2013 (linked: archived copy).
+- <span id="kreps-2014"></span>**[Kreps, Jay](/positioning/persons/k/kreps/)** (2014). *I Heart Logs: Event Data, Stream Processing, and Data Integration*. Sebastopol, CA: O'Reilly Media.
 
 ---
 

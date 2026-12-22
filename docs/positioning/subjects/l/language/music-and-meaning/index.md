@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-20
+lastmod: 2026-12-22
 title: "Music and meaning"
 description: "What, if anything, music means: formalism and expression, absolute and programme music, the metaphysics of music, expectation, prediction and the brain."
 ---
@@ -19,6 +19,12 @@ No side has won, and the argument persists because of the phenomenon itself: mus
 
 **[Schopenhauer](/positioning/persons/s/schopenhauer/)** held music the most metaphysically significant of the arts, a direct copy of the will itself.
 
-**[Nietzsche](/positioning/persons/n/nietzsche/)** placed music among the Dionysian drives of *The Birth of Tragedy*, against the Apollonian image.
+**[Nietzsche](/positioning/persons/n/nietzsche/)** placed music among the Dionysian drives of [*The Birth of Tragedy*](#nietzsche-1872), against the Apollonian image.
+
+## References
+
+- <span id="nietzsche-1872"></span>**[Nietzsche, Friedrich](/positioning/persons/n/nietzsche/)** (1872). *Die Geburt der Tragödie aus dem Geiste der Musik*. Leipzig: E. W. Fritzsch. New edition with "Versuch einer Selbstkritik" (Attempt at a Self-Criticism), 1886. English: *The Birth of Tragedy*.
+
+---
 
 See also: [Aesthetics in philosophy](/positioning/subjects/a/aesthetics-in-philosophy/)

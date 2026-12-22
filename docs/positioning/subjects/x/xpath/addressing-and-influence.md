@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-05-29
+lastmod: 2026-12-22
 title: "Addressing and influence"
 description: "How XPath addresses into a resource through XPointer, grew into a query language with XQuery, and passed the path idea to CSS selectors and JSONPath."
 ---
@@ -11,7 +11,7 @@ description: "How XPath addresses into a resource through XPointer, grew into a 
 
 ## Addressing into a resource
 
-XPath answers "where *within* a document," which composes naturally with addressing that answers "*which* document." [XPointer](https://en.wikipedia.org/wiki/XPointer) does exactly this — it uses an XPath expression in a [URI](/positioning/subjects/u/uri/) fragment to point into a specific part of an XML resource. So a full address layers two languages: a URI to the resource, an XPath into its structure. That two-layer shape — locate the resource, then descend into it — is the form much navigation takes.
+XPath answers "where *within* a document," which composes naturally with addressing that answers "*which* document." [XPointer](#grosso-2003) does exactly this — it uses an XPath expression in a [URI](/positioning/subjects/u/uri/) fragment to point into a specific part of an XML resource. So a full address layers two languages: a URI to the resource, an XPath into its structure. That two-layer shape — locate the resource, then descend into it — is the form much navigation takes.
 
 ## From path syntax to query language
 
@@ -21,7 +21,6 @@ XPath grew well beyond selection. With 2.0/3.x and the data model it shares with
 
 The path-expression idea spread widely. [CSS selectors](https://en.wikipedia.org/wiki/CSS#Selector) address into the HTML/DOM tree in a related spirit; [JSONPath](https://en.wikipedia.org/wiki/JSONPath) and JMESPath carry the path-and-predicate model to JSON; XQuery builds directly on XPath. Whenever a system needs a compact way to address into structured data, it tends to reinvent something XPath-shaped.
 
-## Sources
+## References
 
-- [XPointer Framework](https://www.w3.org/TR/xptr-framework/) — XPath in URI fragments.
-- [XPath](https://en.wikipedia.org/wiki/XPath) — Wikipedia, for the family of derived languages.
+- <span id="grosso-2003"></span>**Grosso, Paul**, Eve Maler, Jonathan Marsh and Norman Walsh (eds) (2003). [XPointer Framework](https://www.w3.org/TR/xptr-framework/). W3C Recommendation, 25 March 2003.

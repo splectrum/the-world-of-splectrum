@@ -415,6 +415,17 @@ From the References sweep (2026-12-22), subject batches:
 - **git**: the origin dates (3 April 2005, 2.6.12 in June, 1.0 in December, Hamano in July) have no source; "in Torvalds' account" (SHA-1 against accidental corruption) has no source; shattered.io now serves an unrelated news site, so the SHAttered entry leads with the CRYPTO paper: decide whether to cite the site at all.
 - **german idealism**: "The rational is actual, and the actual is rational" stands in page voice without quotation marks or source.
 
+- **semiotics**: Eco's "everything which can be used in order to lie" and the three quotations from §0.1.3 (*A Theory of Semiotics*), and Barthes's "second-order semiological system" (tr. Lavers), are unchecked; Barbieri names no work.
+- **structuralism**: the three Tesnière quotations (tr. Osborne and Kahane) are unchecked.
+- **social construction of reality**: "the sum total of *what everybody knows*" (Berger and Luckmann) is unchecked; Durkheim's "exterior and constraining" has no work.
+- **ubuntu**: Mbiti's "I am, because we are…" is routed to *African Religions and Philosophy* (1969) but the wording is unchecked; Tamale names no work.
+- **rasa**: Vishvanatha's "the sentence whose soul is rasa" has no entry (the *Sahityadarpana*; the Ballantyne scan's OCR did not yield it); the *Kavyaprakasha*, *Sringaraprakasha* and *Rasagangadhara* are named without editions.
+- **kafka**: Kreps's "optimised for writing" has no source (perhaps "optimized").
+- **life, definitions**: Gould's "a metaphor, not a mechanism" was checked only on Wikipedia and has no entry; the Schrödinger quotations were checked only in a user-uploaded copy.
+- **nativism**: the old list's labels "adaptationist case" (Pinker and Bloom), "saltationist account" (*Why Only Us*) and "concept nativism" (Fodor) left the page, though the content stands; Jackendoff, Deacon, Piantadosi, Lasnik, Paul Churchland and the "carburetor" remark name no works.
+- **yogacara**: the classical texts (*Saṃdhinirmocana*, Asaṅga's and Vasubandhu's works, the *Cheng Weishi Lun*) and Critical Buddhism (Hakamaya, Matsumoto) have no entries.
+- **hermeneutics**: Betti, Habermas, the 1981 Derrida encounter and Rorty name no works.
+
 ## Carried from the Newton–Galileo research note (2026-12-21; the note deleted, its pages and post done)
 
 For the Newton and Galileo rows above.

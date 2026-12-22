@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-05-29
+lastmod: 2026-12-22
 title: "Distribution and durability"
 description: "How Apache Kafka stays available and durable: brokers and partition replication, producers and consumer groups, retention, and ZooKeeper to KRaft."
 ---
@@ -23,8 +23,8 @@ The log is kept for a configured time or size, independent of whether it has bee
 
 ## Metadata: ZooKeeper to KRaft
 
-Kafka originally used [Apache ZooKeeper](https://zookeeper.apache.org/) to manage cluster metadata and coordination. **KRaft** (Kafka Raft) moved that metadata into Kafka itself, managed by a [Raft](https://en.wikipedia.org/wiki/Raft_(algorithm)) consensus among the brokers; KRaft became production-ready in 2022, and ZooKeeper was removed in Kafka 4.0 (2025), leaving a self-contained cluster.
+Kafka originally used [Apache ZooKeeper](https://zookeeper.apache.org/) to manage cluster metadata and coordination. **KRaft** (Kafka Raft) moved that metadata into Kafka itself, managed by a [Raft](https://en.wikipedia.org/wiki/Raft_(algorithm)) consensus among the brokers; KRaft became production-ready in 2022, and ZooKeeper was removed in Kafka 4.0 (2025), leaving a self-contained cluster. Replication, consumer groups, retention and KRaft are set out in the [Apache Kafka documentation](#kafka-docs).
 
-## Sources
+## References
 
-- [Apache Kafka documentation](https://kafka.apache.org/documentation/) — replication, consumer groups, retention, and KRaft.
+- <span id="kafka-docs"></span>**Apache Software Foundation** (n.d.). [Apache Kafka documentation](https://kafka.apache.org/documentation/).

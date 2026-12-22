@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-05-29
+lastmod: 2026-12-22
 title: "The syntax"
 description: "URI syntax under RFC 3986: scheme, authority, path, query and fragment, percent-encoding, absolute and relative references, and the IRI extension."
 ---
@@ -9,7 +9,7 @@ description: "URI syntax under RFC 3986: scheme, authority, path, query and frag
 
 # The syntax
 
-[RFC 3986](https://datatracker.ietf.org/doc/html/rfc3986) defines one generic syntax for all URIs:
+[RFC 3986](#berners-lee-2005) defines one generic syntax for all URIs:
 
 ```
 scheme ":" ["//" authority] path ["?" query] ["#" fragment]
@@ -25,11 +25,11 @@ Characters outside the permitted set are **percent-encoded** as `%HH`. Reference
 
 ## IRI
 
-The Internationalized Resource Identifier ([RFC 3987](https://datatracker.ietf.org/doc/html/rfc3987)) extends URIs to the full Unicode repertoire, so identifiers can use non-ASCII characters directly; an IRI maps to a URI by percent-encoding.
+The Internationalized Resource Identifier ([RFC 3987](#duerst-2005)) extends URIs to the full Unicode repertoire, so identifiers can use non-ASCII characters directly; an IRI maps to a URI by percent-encoding.
 
-For the exhaustive grammar, see [RFC 3986](https://datatracker.ietf.org/doc/html/rfc3986).
+For the exhaustive grammar, see [RFC 3986](#berners-lee-2005).
 
-## Sources
+## References
 
-- [RFC 3986 / STD 66](https://datatracker.ietf.org/doc/html/rfc3986) — the generic URI syntax in full.
-- [RFC 3987](https://datatracker.ietf.org/doc/html/rfc3987) — IRIs.
+- <span id="berners-lee-2005"></span>**[Berners-Lee, Tim](/positioning/persons/b/berners-lee/)**, [Roy T. Fielding](/positioning/persons/f/fielding/) and [Larry Masinter](/positioning/persons/m/masinter/) (2005). [Uniform Resource Identifier (URI): Generic Syntax](https://datatracker.ietf.org/doc/html/rfc3986). RFC 3986. Internet Engineering Task Force.
+- <span id="duerst-2005"></span>**Dürst, Martin** and Michel Suignard (2005). [Internationalized Resource Identifiers (IRIs)](https://datatracker.ietf.org/doc/html/rfc3987). RFC 3987. Internet Engineering Task Force.

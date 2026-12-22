@@ -24,10 +24,10 @@ The organising idea is uniform identification: one syntax to identify any kind o
 
 The URL was introduced by [Tim Berners-Lee](/positioning/persons/b/berners-lee/) as part of the World Wide Web at [CERN](https://en.wikipedia.org/wiki/CERN) around 1990 — the addressing scheme that, with HTTP and HTML, made the Web work. The syntax was then standardised through a lineage of [IETF](https://www.ietf.org/) specifications:
 
-- [RFC 1630](https://datatracker.ietf.org/doc/html/rfc1630) (1994; Berners-Lee) — the first formal URI syntax.
-- [RFC 1738](https://datatracker.ietf.org/doc/html/rfc1738) (1994; Berners-Lee, [Masinter](/positioning/persons/m/masinter/), McCahill) — defined URLs.
-- [RFC 2396](https://datatracker.ietf.org/doc/html/rfc2396) (1998; Berners-Lee, [Fielding](/positioning/persons/f/fielding/), [Masinter](/positioning/persons/m/masinter/)) — separated the generic URI syntax, and changed the "U" from "Universal" to "Uniform."
-- [RFC 3986 / STD 66](https://datatracker.ietf.org/doc/html/rfc3986) (2005; Berners-Lee, Fielding, Masinter) — the current standard.
+- [RFC 1630](#berners-lee-1994a) (1994; Berners-Lee) — the first formal URI syntax.
+- [RFC 1738](#berners-lee-1994b) (1994; Berners-Lee, [Masinter](#berners-lee-1994b), McCahill) — defined URLs.
+- [RFC 2396](#berners-lee-1998) (1998; Berners-Lee, [Fielding](#berners-lee-1998), [Masinter](#berners-lee-1998)) — separated the generic URI syntax, and changed the "U" from "Universal" to "Uniform."
+- [RFC 3986 / STD 66](#berners-lee-2005) (2005; Berners-Lee, Fielding, Masinter) — the current standard.
 
 ## Pages
 
@@ -40,11 +40,12 @@ The URL was introduced by [Tim Berners-Lee](/positioning/persons/b/berners-lee/)
 - [Roy Fielding](/positioning/persons/f/fielding/) — co-author of the URI generic-syntax RFCs.
 - [Larry Masinter](/positioning/persons/m/masinter/) — co-author of the URI RFCs; internet and web standards.
 
-## Sources
+## References
 
-- [RFC 3986 / STD 66](https://datatracker.ietf.org/doc/html/rfc3986) — the current URI generic syntax.
-- [RFC 3987](https://datatracker.ietf.org/doc/html/rfc3987) — Internationalized Resource Identifiers (IRIs).
-- [URI](https://en.wikipedia.org/wiki/Uniform_Resource_Identifier) — Wikipedia, for overview and history.
+- <span id="berners-lee-1994a"></span>**[Berners-Lee, Tim](/positioning/persons/b/berners-lee/)** (1994). [Universal Resource Identifiers in WWW: A Unifying Syntax for the Expression of Names and Addresses of Objects on the Network as used in the World-Wide Web](https://datatracker.ietf.org/doc/html/rfc1630). RFC 1630. Internet Engineering Task Force.
+- <span id="berners-lee-1994b"></span>**[Berners-Lee, Tim](/positioning/persons/b/berners-lee/)**, [Larry Masinter](/positioning/persons/m/masinter/) and Mark McCahill (1994). [Uniform Resource Locators (URL)](https://datatracker.ietf.org/doc/html/rfc1738). RFC 1738. Internet Engineering Task Force.
+- <span id="berners-lee-1998"></span>**[Berners-Lee, Tim](/positioning/persons/b/berners-lee/)**, [Roy T. Fielding](/positioning/persons/f/fielding/) and [Larry Masinter](/positioning/persons/m/masinter/) (1998). [Uniform Resource Identifiers (URI): Generic Syntax](https://datatracker.ietf.org/doc/html/rfc2396). RFC 2396. Internet Engineering Task Force.
+- <span id="berners-lee-2005"></span>**[Berners-Lee, Tim](/positioning/persons/b/berners-lee/)**, [Roy T. Fielding](/positioning/persons/f/fielding/) and [Larry Masinter](/positioning/persons/m/masinter/) (2005). [Uniform Resource Identifier (URI): Generic Syntax](https://datatracker.ietf.org/doc/html/rfc3986). RFC 3986. Internet Engineering Task Force.
 
 ---
 

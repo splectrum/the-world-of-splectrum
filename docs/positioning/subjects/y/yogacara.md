@@ -24,7 +24,7 @@ The doctrinal roots are earlier than the founders: the *Saṃdhinirmocana-sūtra
 
 ## The analysis of experience
 
-**Representation-only (*vijñapti-mātra*).** What is ever given is cognition presenting; an object apart from its presentation is never encountered. Whether this denies external matter outright — a metaphysical idealism — or brackets it as epistemically inaccessible is the central dispute in the school's modern reading: the phenomenological reading (Lusthaus) takes classical Yogācāra as an indictment of how consciousness constructs its world rather than an ontology of mind as the only substance, while other scholars, and the school's classical Madhyamaka opponents, read it as idealism proper. The dispute is unresolved.
+**Representation-only (*vijñapti-mātra*).** What is ever given is cognition presenting; an object apart from its presentation is never encountered. Whether this denies external matter outright — a metaphysical idealism — or brackets it as epistemically inaccessible is the central dispute in the school's modern reading: the phenomenological reading ([Lusthaus](#lusthaus-2002)) takes classical Yogācāra as an indictment of how consciousness constructs its world rather than an ontology of mind as the only substance, while other scholars, and the school's classical Madhyamaka opponents, read it as idealism proper. The dispute is unresolved.
 
 **The eight consciousnesses.** The five sense consciousnesses and the mental consciousness (*mano-vijñāna*) run on the surface. Beneath them the school posits an afflicted mind (*kliṣṭa-manas*), which mistakes the deepest layer for a self — and that deepest layer, the *ālaya-vijñāna* or storehouse consciousness: a subliminal, continuously flowing level of mind carrying the karmic residue of all past experience, the school's answer to how continuity and karma work without a self.
 
@@ -40,7 +40,12 @@ The Chinese transmission fractured internally before it settled. Paramārtha's s
 
 ## Modern readings
 
-Two lines dominate the school's sympathetic modern reception: the comparison with Husserlian [phenomenology](/positioning/subjects/p/phenomenology/) (Lusthaus, *Buddhist Phenomenology*, 2002) — the analysis of experience as constituted presentation read alongside [Husserl](/positioning/persons/h/husserl/)'s constitution — and the cognitive-science interest in the storehouse as a classical model of the unconscious and of memory as conditioning (Waldron, *The Buddhist Unconscious*, 2003). The modern attack came from inside Buddhist studies: the Critical Buddhism movement of Hakamaya Noriaki and Matsumoto Shirō (Japan, 1980s–90s) charged the storehouse and buddha-nature doctrines with being *dhātu-vāda* — a substantialist ground-doctrine incompatible with dependent origination, and so not Buddhism at all. The charge lands on precisely the point Candrakīrti attacked thirteen centuries earlier; whether the storehouse is a covert self is the school's most durable dispute, prosecuted in every era of its reception.
+Two lines dominate the school's sympathetic modern reception: the comparison with Husserlian [phenomenology](/positioning/subjects/p/phenomenology/) ([Lusthaus](#lusthaus-2002), *Buddhist Phenomenology*, 2002) — the analysis of experience as constituted presentation read alongside [Husserl](/positioning/persons/h/husserl/)'s constitution — and the cognitive-science interest in the storehouse as a classical model of the unconscious and of memory as conditioning ([Waldron](#waldron-2003), *The Buddhist Unconscious*, 2003). The modern attack came from inside Buddhist studies: the Critical Buddhism movement of Hakamaya Noriaki and Matsumoto Shirō (Japan, 1980s–90s) charged the storehouse and buddha-nature doctrines with being *dhātu-vāda* — a substantialist ground-doctrine incompatible with dependent origination, and so not Buddhism at all. The charge lands on precisely the point Candrakīrti attacked thirteen centuries earlier; whether the storehouse is a covert self is the school's most durable dispute, prosecuted in every era of its reception.
+
+## References
+
+- <span id="lusthaus-2002"></span>**[Lusthaus, Dan](https://en.wikipedia.org/wiki/Dan_Lusthaus)** (2002). *Buddhist Phenomenology: A Philosophical Investigation of Yogācāra Buddhism and the Ch'eng Wei-shih lun*. London: RoutledgeCurzon.
+- <span id="waldron-2003"></span>**Waldron, William S.** (2003). [*The Buddhist Unconscious: The Ālaya-vijñāna in the Context of Indian Buddhist Thought*](https://doi.org/10.4324/9780203451175). London: Routledge.
 
 ---
 
