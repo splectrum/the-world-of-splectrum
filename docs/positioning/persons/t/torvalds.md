@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-05-29
+lastmod: 2026-12-22
 title: "Linus Torvalds (1969–)"
 description: "Linus Torvalds, Finnish-American software engineer: creator of the Linux kernel and of Git, and long-time coordinator of Linux kernel development."
 ---
@@ -27,10 +27,3 @@ Begun in 1991, the Linux kernel is the part of an operating system that manages 
 
 Torvalds wrote Git in 2005 to solve an immediate problem: the Linux kernel had lost access to the proprietary BitKeeper system it had relied on, and no existing free tool met his requirements for speed and a genuinely distributed model. He built the core in a matter of days and handed maintainership to Junio Hamano within months. Linux and Git each became, in their domains, close to a default. The [Git subject pages](/positioning/subjects/g/git/) carry the full treatment of the system itself.
 
----
-
-## Key works
-
-- [Linux kernel](https://en.wikipedia.org/wiki/Linux_kernel) (1991) — Unix-like operating-system kernel
-- [Git](https://en.wikipedia.org/wiki/Git) (2005) — distributed version-control system
-- [Subsurface](https://en.wikipedia.org/wiki/Subsurface_(software)) (2011) — dive-logging application

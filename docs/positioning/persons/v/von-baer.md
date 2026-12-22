@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-05-28
+lastmod: 2026-12-22
 title: "Karl Ernst von Baer (1792–1876)"
 description: "Karl Ernst von Baer, embryologist: von Baer's laws of embryology, the discovery of the mammalian ovum, and shared development as evidence of descent."
 ---
@@ -11,9 +11,9 @@ description: "Karl Ernst von Baer, embryologist: von Baer's laws of embryology, 
 
 Karl Ernst von Baer, the embryologist whose laws [Darwin](/positioning/persons/d/darwin/) read as evidence for common descent, was born on 28 February 1792 in Piep, Governorate of Estonia, Russian Empire (now Estonia), into a Baltic German noble family. He studied medicine at the University of Dorpat (now Tartu, 1810–14), then anatomy and embryology at the University of Würzburg under [Ignaz Döllinger](https://en.wikipedia.org/wiki/Ignaz_D%C3%B6llinger). He was appointed professor at the University of Königsberg (1817–34), where he produced the major embryological work.
 
-In 1827, Von Baer discovered the mammalian ovum — the egg cell — in the ovary of a dog. The discovery was fundamental: it established that mammals, like birds and reptiles, develop from eggs, and it unified the study of animal development across vertebrate classes. The discovery is described in his letter "De Ovi Mammalium et Hominis Genesi" ("On the Genesis of the Ovum of Mammals and of Man," 1827).
+In 1827, Von Baer discovered the mammalian ovum — the egg cell — in the ovary of a dog. The discovery was fundamental: it established that mammals, like birds and reptiles, develop from eggs, and it unified the study of animal development across vertebrate classes. The discovery is described in his letter ["De Ovi Mammalium et Hominis Genesi"](#von-baer-1827) ("On the Genesis of the Ovum of Mammals and of Man," 1827).
 
-*Über Entwickelungsgeschichte der Thiere* ("On the Developmental History of Animals," 2 vols., 1828–37) is his major work — the systematic study of vertebrate embryology that established the laws bearing his name. The second volume was left incomplete.
+[*Über Entwickelungsgeschichte der Thiere*](#von-baer-1828) ("On the Developmental History of Animals," 2 vols., 1828–37) is his major work — the systematic study of vertebrate embryology that established the laws bearing his name. The second volume was left incomplete.
 
 He moved to the Imperial Academy of Sciences in St. Petersburg (1834), where he shifted from embryology to geography, anthropology, and the natural history of the Russian Arctic. He led expeditions to Novaya Zemlya and the Caspian region. His later career was devoted primarily to physical geography and to the administration of Russian scientific institutions. He died on 28 November 1876 in Dorpat.
 
@@ -21,7 +21,7 @@ He moved to the Imperial Academy of Sciences in St. Petersburg (1834), where he 
 
 ## Von Baer's laws
 
-The laws, formulated in *Über Entwickelungsgeschichte der Thiere* (1828), describe the pattern of vertebrate embryonic development:
+The laws, formulated in [*Über Entwickelungsgeschichte der Thiere*](#von-baer-1828) (1828), describe the pattern of vertebrate embryonic development:
 
 **First law.** The general characters of a large group of animals appear earlier in their embryos than the special characters. A vertebrate embryo develops vertebrate features before it develops the features specific to its class, order, family, or species.
 
@@ -35,10 +35,10 @@ The laws describe a pattern; they do not explain it. Von Baer interpreted the pa
 
 ---
 
-## Key works
+## References
 
-- Von Baer, K. E., "De Ovi Mammalium et Hominis Genesi" ("On the Genesis of the Ovum of Mammals and of Man"), Epistola (1827) — the discovery of the mammalian ovum
-- Von Baer, K. E., *Über Entwickelungsgeschichte der Thiere: Beobachtung und Reflexion* ("On the Developmental History of Animals: Observation and Reflection"), 2 vols. (Bornträger, 1828–37; vol. 2 incomplete) — the laws of embryology, the systematic study of vertebrate development
+- <span id="von-baer-1827"></span>**von Baer, Karl Ernst** (1827). [*De ovi mammalium et hominis genesi: epistolam ad Academiam Imperialem Scientiarum Petropolitanam*](https://archive.org/details/deovimammaliumet00baeruoft). Leipzig: L. Voss.
+- <span id="von-baer-1828"></span>**von Baer, Karl Ernst** (1828–37). *Über Entwickelungsgeschichte der Thiere: Beobachtung und Reflexion*, 2 vols ([vol. 1](https://archive.org/details/berentwickelun01baer), 1828; [vol. 2](https://archive.org/details/berentwickelun1837baer), 1837). Königsberg: Gebrüder Bornträger.
 
 ---
 

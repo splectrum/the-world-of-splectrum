@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-07-03
+lastmod: 2026-12-22
 title: "Ernst von Glasersfeld (1917–2010)"
 description: "Ernst von Glasersfeld's radical constructivism: knowledge built by the knower to fit experience, not to match an independent reality; viability, not truth."
 ---
@@ -15,7 +15,7 @@ description: "Ernst von Glasersfeld's radical constructivism: knowledge built by
 
 ## Key concepts
 
-**Radical constructivism.** Ordinary constructivism allows that we build our knowledge but still measures it against a reality it is meant to approximate. Von Glasersfeld's version is *radical* because it drops that second commitment: the knower has no access to a reality outside experience against which to check the construction, so the question of correspondence cannot even be posed. What we call reality is the relatively stable order the subject builds and maintains within the flow of its experience. This is an epistemological claim, he insisted, not the ontological denial that anything exists.
+**Radical constructivism.** Ordinary constructivism allows that we build our knowledge but still measures it against a reality it is meant to approximate. Von Glasersfeld's version is *radical* because it drops that second commitment: the knower has no access to a reality outside experience against which to check the construction, so the question of correspondence cannot even be posed. What we call reality is the relatively stable order the subject builds and maintains within the flow of its experience. This is an epistemological claim, he insisted, not the ontological denial that anything exists. [*Radical Constructivism: A Way of Knowing and Learning*](#von-glasersfeld-1995) (1995) sets out the position; ["An Introduction to Radical Constructivism"](#von-glasersfeld-1984) (1984) appeared in [Watzlawick](#von-glasersfeld-1984)'s *The Invented Reality*.
 
 **Viability, not truth.** In place of truth as correspondence, von Glasersfeld puts *viability*. A way of thinking or acting is viable if it serves in the pursuit of a goal without running into the constraints experience sets — if it "fits" as a key fits a lock, one of indefinitely many keys that might open it. Knowledge that fails is eliminated by the friction of experience, much as an organism that fails to fit its environment is eliminated; the ones that survive are not thereby shown to be true, only to have worked so far. The analogy to natural selection — fit, not match — is central to how he framed the whole view.
 
@@ -35,8 +35,7 @@ A second difficulty concerns the status of the theory itself. If no account can 
 
 ---
 
-## Key works
+## References
 
-- [*Radical Constructivism: A Way of Knowing and Learning*](https://en.wikipedia.org/wiki/Radical_constructivism) (1995) — the systematic statement of the position
-- "An Introduction to Radical Constructivism" (1984), in Watzlawick's *The Invented Reality* — the widely read early manifesto
-- *The Construction of Knowledge* (1987) — collected essays on cognition, language, and epistemology
+- <span id="von-glasersfeld-1984"></span>**von Glasersfeld, Ernst** (1984). An introduction to radical constructivism. In [Paul Watzlawick](https://en.wikipedia.org/wiki/Paul_Watzlawick) (ed.), *The Invented Reality*. New York: W. W. Norton.
+- <span id="von-glasersfeld-1995"></span>**von Glasersfeld, Ernst** (1995). [*Radical Constructivism: A Way of Knowing and Learning*](https://doi.org/10.4324/9780203454220). London: Falmer Press (linked: the Routledge e-book, 2013).

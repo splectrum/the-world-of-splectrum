@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-05-15
+lastmod: 2026-12-22
 title: "Francisco Varela (1946–2001)"
 description: "Varela, co-originator of autopoiesis, moved cognition from representation to enaction, the bringing forth of a world through embodied action."
 ---
@@ -15,24 +15,26 @@ description: "Varela, co-originator of autopoiesis, moved cognition from represe
 
 ## Key concepts
 
-**Autopoiesis.** See [Autopoiesis](/positioning/subjects/a/autopoiesis/) for the full account. The framework was substantively co-authored with Maturana from the late 1960s. Its claim is that [cognition](/positioning/subjects/c/cognition/) is not representation but the maintenance of a self-producing organisation. Varela's solo *Principles of Biological Autonomy* (1979) gave autopoiesis its most rigorous formal restatement. Both went philosophical afterward, but divergently: Maturana into an ontology of the observer and a biology of love; Varela into philosophy of mind, phenomenology, and Buddhist epistemology.
+**Autopoiesis.** See [Autopoiesis](/positioning/subjects/a/autopoiesis/) for the full account. The framework was substantively co-authored with Maturana from the late 1960s. Its claim is that [cognition](/positioning/subjects/c/cognition/) is not representation but the maintenance of a self-producing organisation. Varela's solo [*Principles of Biological Autonomy*](#varela-1979) (1979) gave autopoiesis its most rigorous formal restatement. Both went philosophical afterward, but divergently: Maturana into an ontology of the observer and a biology of love; Varela into philosophy of mind, phenomenology, and Buddhist epistemology. With Maturana he wrote [*Autopoiesis and Cognition*](#maturana-1980) (1980) and [*The Tree of Knowledge*](#maturana-1984) (1987).
 
-**Enactivism.** *The Embodied Mind* (1991, with Evan Thompson and Eleanor Rosch) broke with cognitivism (mind as computation) and pushed past connectionism (mind as pattern in neural networks). Three theses: cognition depends on embodiment; sensorimotor capacities are embedded in a biological, psychological and cultural context; perception is perceptually guided action, not passive reception. In Thompson's later words, cognition is "the bringing forth or enacting of a dependent world of relevance in and through embodied action" (introduction to the revised edition, as the *Internet Encyclopedia of Philosophy* quotes it). This is not the organism building an internal model — it is the organism and its world arising together through the history of their coupling. Enactivism's critics press the scaling-up problem: whether an account built on embodied, sensorimotor coupling can reach abstract thought and language without reintroducing the representations it set out to do without.
+**Enactivism.** [*The Embodied Mind*](#varela-1991) (1991, with [Evan Thompson and Eleanor Rosch](#varela-1991)) broke with cognitivism (mind as computation) and pushed past connectionism (mind as pattern in neural networks). Three theses: cognition depends on embodiment; sensorimotor capacities are embedded in a biological, psychological and cultural context; perception is perceptually guided action, not passive reception. In [Thompson's later words](#varela-2017), cognition is "the bringing forth or enacting of a dependent world of relevance in and through embodied action" ([introduction to the revised edition](#varela-2017), as the [*Internet Encyclopedia of Philosophy*](#hutto-iep) quotes it). This is not the organism building an internal model — it is the organism and its world arising together through the history of their coupling. Enactivism's critics press the scaling-up problem: whether an account built on embodied, sensorimotor coupling can reach abstract thought and language without reintroducing the representations it set out to do without.
 
-**Neurophenomenology.** A research programme bridging first-person experience and brain science. The method: trained phenomenological reporting (drawing on [Husserl](/positioning/persons/h/husserl/) and [Merleau-Ponty](/positioning/persons/m/merleau-ponty/)) paired with neural-dynamics measurement, treating subjective experience as data rather than noise. The 1996 paper *"Neurophenomenology: A Methodological Remedy for the Hard Problem"* proposed that the hard problem of consciousness is not solvable from third-person description alone — and that the alternative to reduction is not mystery but disciplined first-person method.
+**Neurophenomenology.** A research programme bridging first-person experience and brain science. The method: trained phenomenological reporting (drawing on [Husserl](/positioning/persons/h/husserl/) and [Merleau-Ponty](/positioning/persons/m/merleau-ponty/)) paired with neural-dynamics measurement, treating subjective experience as data rather than noise. The 1996 paper [*"Neurophenomenology: A Methodological Remedy for the Hard Problem"*](#varela-1996) proposed that the hard problem of consciousness is not solvable from third-person description alone — and that the alternative to reduction is not mystery but disciplined first-person method.
 
-**Buddhist epistemology.** The Mind and Life Institute dialogues brought Buddhist analysis of experience — impermanence, dependent origination, the constructed nature of self — into contact with cognitive science. Varela did not treat Buddhism as metaphor. He treated it as a mature tradition of first-person investigation with structural insights cognitive science had missed.
+**Buddhist epistemology.** The Mind and Life Institute dialogues brought Buddhist analysis of experience — impermanence, dependent origination, the constructed nature of self — into contact with cognitive science. Varela did not treat Buddhism as metaphor. He treated it as a mature tradition of first-person investigation with structural insights cognitive science had missed. [*Sleeping, Dreaming, and Dying*](#varela-1997) (1997) comes from the Mind and Life dialogues on consciousness.
 
 ---
 
-## Key works
+## References
 
-- *Principles of Biological Autonomy* (1979) — the formal treatment of autopoiesis
-- [*Autopoiesis and Cognition*](https://en.wikipedia.org/wiki/Autopoiesis_and_Cognition) (with Maturana, 1980) — the foundational statement
-- [*The Tree of Knowledge*](https://en.wikipedia.org/wiki/The_Tree_of_Knowledge_(book)) (with Maturana, 1987) — accessible presentation
-- *The Embodied Mind* (with Thompson and Rosch, 1991; revised edition 2017) — the enactivist programme
-- *"Neurophenomenology: A Methodological Remedy for the Hard Problem"* (1996) — the neurophenomenological proposal
-- *Sleeping, Dreaming, and Dying* (1997) — the Mind and Life dialogues on consciousness
+- <span id="hutto-iep"></span>**[Hutto, Daniel D.](https://en.wikipedia.org/wiki/Daniel_Hutto)** (n.d.). [Enactivism](https://iep.utm.edu/enactivism/). *Internet Encyclopedia of Philosophy*.
+- <span id="maturana-1980"></span>**[Maturana, Humberto R.](/positioning/persons/m/maturana/)** and Francisco J. Varela (1980). [*Autopoiesis and Cognition: The Realization of the Living*](https://doi.org/10.1007/978-94-009-8947-4). Dordrecht: Reidel.
+- <span id="maturana-1984"></span>**[Maturana, Humberto R.](/positioning/persons/m/maturana/)** and Francisco J. Varela (1984). *El árbol del conocimiento*. Santiago: Editorial Universitaria. English: *The Tree of Knowledge: The Biological Roots of Human Understanding*, tr. Robert Paolucci. Boston: New Science Library, 1987.
+- <span id="varela-1979"></span>**Varela, Francisco J.** (1979). *Principles of Biological Autonomy*. New York: Elsevier.
+- <span id="varela-1991"></span>**Varela, Francisco J.**, [Evan Thompson](https://en.wikipedia.org/wiki/Evan_Thompson) and [Eleanor Rosch](https://en.wikipedia.org/wiki/Eleanor_Rosch) (1991). [*The Embodied Mind: Cognitive Science and Human Experience*](https://doi.org/10.7551/mitpress/6730.001.0001). Cambridge, MA: MIT Press.
+- <span id="varela-1996"></span>**Varela, Francisco J.** (1996). Neurophenomenology: a methodological remedy for the hard problem. *Journal of Consciousness Studies*.
+- <span id="varela-1997"></span>**Varela, Francisco J.** (ed.) (1997). *Sleeping, Dreaming, and Dying: An Exploration of Consciousness with the Dalai Lama*. Boston: Wisdom Publications.
+- <span id="varela-2017"></span>**Varela, Francisco J.**, [Evan Thompson](https://en.wikipedia.org/wiki/Evan_Thompson) and [Eleanor Rosch](https://en.wikipedia.org/wiki/Eleanor_Rosch) (2017). [*The Embodied Mind: Cognitive Science and Human Experience*](https://doi.org/10.7551/mitpress/9780262529365.001.0001), revised edition, with an introduction by Evan Thompson. Cambridge, MA: MIT Press.
 
 ---
 
