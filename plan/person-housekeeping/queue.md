@@ -533,3 +533,20 @@ Batch P5 (h):
 - **Dropped with Key works** (nothing relies on them): Hamilton, *Narrow Roads of Gene Land*; Hull, *Science and Selection*; Hanslick, *Aus meinem Leben* and the criticism "collected in many volumes"; Harman, *Thought* ("reasoning, inference, and the foundations of epistemology"); Hayek, "the positive statement of classical liberalism", "cultural evolution".
 - **Rule question:** a shared entry that says "Quoted from …" or carries a passage stands on pages that quote nothing from it (hume-1751 "Quoted from the 1777 edition, Appendix I"; descartes-1641 on Hobbes; schrodinger-1926 on Heisenberg). One work, one entry text keeps them identical; decide whether the "Quoted from" part may differ by page.
 
+Batch P8 (m):
+
+- **Mach:** the Vienna Circle manifesto line "In some points the development of science has not vindicated his views…" (Neurath 1973, or Stadler and Uebel 2012) and Popper's "explanation is not an aim of physical science" and "serious attempts to discover the truth" (*Conjectures and Refutations*, ch. 3): unchecked. "Mach's principle (the name was given by Einstein)" has no entry.
+- **MacIntyre:** "what I regard as Marxist conclusions but in the very different terms of Thomistic theory" has no source (not in the IEP entry).
+- **Marx:** the 1859 Preface "determines their being … their social being" does not match the open Progress text ("existence"); "What is certain is that I am not a Marxist": the Collected Works letter reads "If anything is certain, it is that I myself am not a Marxist". The entries for quoted works (1844, 1845, 1846, 1852, 1859, 1875) name no translation. The 1873 preface is called the afterword to the second German edition (Moore–Aveling heads it "Author's Prefaces II", p. xxvi).
+- **Marcuse:** "The truth of art lies in its power to break the monopoly…" (*The Aesthetic Dimension*): unchecked. Freud (1930) routed for "civilisation requires…": plausible, unchecked.
+- **Maturana:** the *Biology of Cognition*, "Reality" (1988) and biology-of-love quotations: unchecked; the von Foerster "Theorem Number One" has no source.
+- **Maynard Smith:** the ESS definition may be shortened against the 1982 book; the *Major Transitions* quotation is unchecked.
+- **Medawar:** "Dawkins dedicated *The Extended Phenotype* to him" looks doubtful; check. The Teilhard review quotation is unchecked.
+- **Merleau-Ponty:** the quotations "as Landes quotes it" (*The Merleau-Ponty Dictionary*, 2013) need a lawful copy.
+- **Mitchell:** "If there is a general science of complexity…": unchecked.
+- **Mokyr:** the evolutionary-analogy quotations are routed to Mokyr (2000), the chapter in Ziman's *Technological Innovation as an Evolutionary Process*, on the strength of the technology page; the quotations and the chapter's pages are unchecked.
+- **Mumford:** the *Technics and Civilization* and *Technics and Human Development* quotations: unchecked.
+- **Murdoch:** "the fat relentless ego", "invigorates without consoling", "too shallow and flimsy…", Lovibond's line and "where it doesn't matter whether you're male or female": unchecked.
+- **Maxwell:** Hertz's 1887 confirmation has no entry.
+- **Dropped with Key works** (nothing relies on them): Merleau-Ponty, *In Praise of Philosophy*, *Child Psychology and Pedagogy*; Mokyr, *Industrialization in the Low Countries*, *Why Ireland Starved*, *Two Paths to Prosperity*; C. Lloyd Morgan, *Animal Life and Intelligence*, *The Emergence of Novelty*; L. H. Morgan, *The American Beaver*, *Houses and House-Life*; Mumford, five early books; Mayr, "philosophy of biology" as the label of *This Is Biology*.
+

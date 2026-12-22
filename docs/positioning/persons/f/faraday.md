@@ -60,7 +60,7 @@ Faraday was a pioneer of science communication. He founded the [Royal Institutio
 - <span id="faraday-1861"></span>**Faraday, Michael** (1861). [*A Course of Six Lectures on the Chemical History of a Candle*](https://archive.org/details/acoursesixlectu00faragoog), ed. [William Crookes](https://en.wikipedia.org/wiki/William_Crookes). London: Griffin, Bohn and Co.
 - <span id="kekule-1865"></span>**[Kekulé, August](https://en.wikipedia.org/wiki/August_Kekul%C3%A9)** (1865). Sur la constitution des substances aromatiques. *Bulletin de la Société Chimique de Paris* 3: 98–110.
 - <span id="marcet-1806"></span>**[Marcet, Jane](https://en.wikipedia.org/wiki/Jane_Marcet)** (1806). [*Conversations on Chemistry*](https://archive.org/details/conversationson06haldgoog), published anonymously. London: Longman, Hurst, Rees, and Orme.
-- <span id="maxwell-1873"></span>**[Maxwell, James Clerk](/positioning/persons/m/maxwell/)** (1873). [*A Treatise on Electricity and Magnetism*](https://archive.org/details/electricandmagne01maxwrich), 2 vols. Oxford: Clarendon Press.
+- <span id="maxwell-1873"></span>**[Maxwell, James Clerk](/positioning/persons/m/maxwell/)** (1873). [*A Treatise on Electricity and Magnetism*](https://archive.org/details/electricandmagne01maxwrich), 2 vols. Oxford: Clarendon Press (linked: vol. 1).
 
 ---
 

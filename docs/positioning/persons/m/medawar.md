@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-05-26
+lastmod: 2026-12-22
 title: "Peter Medawar (1915–1987)"
 description: "Brazilian-British biologist and Nobel laureate: acquired immunological tolerance, the mutation accumulation theory of ageing, and scientific method."
 ---
@@ -21,38 +21,42 @@ He suffered a severe cerebral haemorrhage in 1969 while reading the lesson at th
 
 The problem Medawar addressed: why does the body reject transplanted tissue from other individuals? His wartime work on burn patients showed that skin grafts from donors were destroyed by an immune response — and that second grafts from the same donor were rejected faster than the first, indicating immunological memory. The rejection was specific, learned, and cumulative.
 
-The breakthrough came from a prediction by Frank Macfarlane Burnet and Frank Fenner (*The Production of Antibodies*, 1949): if the immune system learns during embryonic development to distinguish self from non-self, then exposing an embryo to foreign tissue before the immune system matures should teach it to accept that tissue as self. Medawar and his colleagues (Rupert Billingham and Leslie Brent) tested this experimentally. They injected cells from one strain of mouse into embryos of another strain. When the injected mice matured, they accepted skin grafts from the donor strain that would normally have been rejected — acquired immunological tolerance.
+The breakthrough came from a prediction by [Frank Macfarlane Burnet](#burnet-1949) and [Frank Fenner](#burnet-1949) ([*The Production of Antibodies*](#burnet-1949), 1949): if the immune system learns during embryonic development to distinguish self from non-self, then exposing an embryo to foreign tissue before the immune system matures should teach it to accept that tissue as self. Medawar and his colleagues ([Rupert Billingham](#billingham-1953) and [Leslie Brent](#billingham-1953)) tested this experimentally. They injected cells from one strain of mouse into embryos of another strain. When the injected mice matured, they accepted skin grafts from the donor strain that would normally have been rejected — acquired immunological tolerance.
 
-The 1953 paper (Billingham, Brent, and Medawar, "Actively acquired tolerance of foreign cells," *Nature* 172) demonstrated that immune tolerance is not hardwired but learned during development, and that the learning can be manipulated. The result confirmed the clonal selection theory (later developed fully by Burnet) and established the immunological foundation for organ transplantation.
+The [1953 paper](#billingham-1953) (Billingham, Brent, and Medawar, "Actively acquired tolerance of foreign cells," *Nature* 172) demonstrated that immune tolerance is not hardwired but learned during development, and that the learning can be manipulated. The result confirmed the clonal selection theory (later developed fully by Burnet) and established the immunological foundation for organ transplantation.
 
 ---
 
 ## The evolution of ageing
 
-"An Unsolved Problem of Biology" (1952), an inaugural lecture delivered at University College London and published as a pamphlet. Medawar asked: why do organisms age? Natural selection should, in principle, favour indefinite survival — a longer-lived organism has more opportunities to reproduce. Yet ageing is universal among complex organisms.
+["An Unsolved Problem of Biology"](#medawar-1952) (1952), an inaugural lecture delivered at University College London and published as a pamphlet. Medawar asked: why do organisms age? Natural selection should, in principle, favour indefinite survival — a longer-lived organism has more opportunities to reproduce. Yet ageing is universal among complex organisms.
 
 Medawar's answer: the force of natural selection declines with age. In any population subject to external mortality (predation, disease, accident), fewer individuals survive to older ages regardless of their intrinsic condition. A gene with harmful effects that manifest only late in life faces weak selection against it — most of its carriers have already reproduced, and many are already dead from other causes. Such genes accumulate in the genome because selection cannot efficiently remove them. Ageing is the cumulative result of this mutation accumulation.
 
-[George C. Williams'](/positioning/persons/w/williams/) antagonistic pleiotropy hypothesis (1957) proposed a complementary mechanism: that selection actively favours genes with early benefits and late costs. Where Medawar's theory is about what selection fails to remove, Williams' is about what selection actively promotes. Together, the two theories form the twin pillars of the evolutionary biology of ageing. They are not mutually exclusive: mutation accumulation and antagonistic pleiotropy may both contribute, and distinguishing their relative importance in particular organisms is an active area of research. Subsequent work in biogerontology (Michael Rose, Linda Partridge, and others) has built the experimental and comparative programme that tests both theories against data.
+[George C. Williams'](#williams-1957) antagonistic pleiotropy hypothesis (1957) proposed a complementary mechanism: that selection actively favours genes with early benefits and late costs. Where Medawar's theory is about what selection fails to remove, Williams' is about what selection actively promotes. Together, the two theories form the twin pillars of the evolutionary biology of ageing. They are not mutually exclusive: mutation accumulation and antagonistic pleiotropy may both contribute, and distinguishing their relative importance in particular organisms is an active area of research. Subsequent work in biogerontology (Michael Rose, Linda Partridge, and others) has built the experimental and comparative programme that tests both theories against data.
 
 ---
 
 ## Writing on science
 
-Medawar was an essayist of unusual range and precision. *The Art of the Soluble* (1967) and *Pluto's Republic* (1982) collected essays on the practice and philosophy of science. *Advice to a Young Scientist* (1979) was a practical and philosophical guide. His book reviews — particularly the review of Teilhard de Chardin's *The Phenomenon of Man* in *Mind* (1961), which held that "the greater part of it, I shall show, is nonsense, tricked out with a variety of metaphysical conceits" — are remembered for their clarity and sharpness.
+Medawar was an essayist of unusual range and precision. [*The Art of the Soluble*](#medawar-1967) (1967) and [*Pluto's Republic*](#medawar-1982) (1982) collected essays on the practice and philosophy of science. [*Advice to a Young Scientist*](#medawar-1979) (1979) was a practical and philosophical guide. His book reviews — particularly the [review of Teilhard de Chardin's *The Phenomenon of Man*](#medawar-1961) in *Mind* (1961), which held that "the greater part of it, I shall show, is nonsense, tricked out with a variety of metaphysical conceits" — are remembered for their clarity and sharpness.
 
-His philosophical position was broadly [Popperian](/positioning/persons/p/popper/): science advances by conjecture and refutation, not by induction from observation. *The Limits of Science* (1984) explored what science can and cannot address. He was widely regarded as one of the finest scientific prose stylists of his generation; [Dawkins](/positioning/persons/d/dawkins/) dedicated *The Extended Phenotype* to him.
+His philosophical position was broadly [Popperian](/positioning/persons/p/popper/): science advances by conjecture and refutation, not by induction from observation. [*The Limits of Science*](#medawar-1984) (1984) explored what science can and cannot address. He was widely regarded as one of the finest scientific prose stylists of his generation; [Dawkins](#dawkins-1982) dedicated [*The Extended Phenotype*](#dawkins-1982) to him.
 
 ---
 
-## Key works
+## References
 
-- Billingham, R. E., Brent, L., & Medawar, P. B., "Actively acquired tolerance of foreign cells," *Nature* 172 (1953) — the immunological tolerance experiment
-- "An Unsolved Problem of Biology" (H. K. Lewis, 1952) — the mutation accumulation theory of ageing
-- *The Art of the Soluble* (Methuen, 1967) — collected essays on science and its practice
-- *Advice to a Young Scientist* (Harper & Row, 1979) — practical philosophy of science
-- *Pluto's Republic* (Oxford, 1982) — further collected essays
-- *The Limits of Science* (Harper & Row, 1984) — what science can and cannot address
+- <span id="billingham-1953"></span>**[Billingham, Rupert E.](https://en.wikipedia.org/wiki/Rupert_E._Billingham)**, [Leslie Brent](https://en.wikipedia.org/wiki/Leslie_Brent) and Peter B. Medawar (1953). ['Actively acquired tolerance' of foreign cells](https://doi.org/10.1038/172603a0). *Nature* 172(4379): 603–606.
+- <span id="burnet-1949"></span>**[Burnet, F. Macfarlane](https://en.wikipedia.org/wiki/Frank_Macfarlane_Burnet)** and [Frank Fenner](https://en.wikipedia.org/wiki/Frank_Fenner) (1949). *The Production of Antibodies*, 2nd edition. Melbourne: Macmillan.
+- <span id="dawkins-1982"></span>**[Dawkins, Richard](/positioning/persons/d/dawkins/)** (1982). *The Extended Phenotype: The Gene as the Unit of Selection*. Oxford: W. H. Freeman.
+- <span id="medawar-1952"></span>**Medawar, Peter B.** (1952). *An Unsolved Problem of Biology*. London: H. K. Lewis.
+- <span id="medawar-1961"></span>**Medawar, Peter B.** (1961). [Critical notice: *The Phenomenon of Man*, by Pierre Teilhard de Chardin](https://doi.org/10.1093/mind/LXX.277.99). *Mind* 70(277): 99–106.
+- <span id="medawar-1967"></span>**Medawar, Peter B.** (1967). *The Art of the Soluble*. London: Methuen.
+- <span id="medawar-1979"></span>**Medawar, Peter B.** (1979). *Advice to a Young Scientist*. New York: Harper & Row.
+- <span id="medawar-1982"></span>**Medawar, Peter B.** (1982). *Pluto's Republic*. Oxford: Oxford University Press.
+- <span id="medawar-1984"></span>**Medawar, Peter B.** (1984). *The Limits of Science*. New York: Harper & Row.
+- <span id="williams-1957"></span>**[Williams, George C.](/positioning/persons/w/williams/)** (1957). [Pleiotropy, natural selection, and the evolution of senescence](https://doi.org/10.1111/j.1558-5646.1957.tb02911.x). *Evolution* 11(4): 398–411.
 
 ---
 
