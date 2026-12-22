@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-09-30
+lastmod: 2026-12-22
 title: "Samuel Alexander (1859–1938)"
 description: "British philosopher of Space, Time and Deity: space-time as the stuff of the world, emergent levels from matter to mind and deity, emergent evolution."
 ---
@@ -9,7 +9,7 @@ description: "British philosopher of Space, Time and Deity: space-time as the st
 
 # Samuel Alexander (1859–1938)
 
-[Samuel Alexander](https://en.wikipedia.org/wiki/Samuel_Alexander), the Manchester philosopher of *Space, Time and Deity* (1920), was born in Sydney on 6 January 1859 and grew up in Melbourne, where he studied at Wesley College and the University of Melbourne. He went to Balliol College, Oxford, took a first in 1881, and in 1882 became a fellow of Lincoln College, the first Jew to hold a fellowship at Oxford or Cambridge. His early book *Moral Order and Progress* (1889) treated ethics in evolutionary terms. From 1893 he was professor of philosophy at the University of Manchester, where he taught for three decades. He gave the Gifford Lectures at Glasgow in 1916–18, published as *Space, Time and Deity* in two volumes in 1920. He was twice president of the Aristotelian Society, a fellow of the British Academy from 1913, and in 1930 became the first Jew to receive the Order of Merit. He died in Manchester on 13 September 1938.
+[Samuel Alexander](https://en.wikipedia.org/wiki/Samuel_Alexander), the Manchester philosopher of [*Space, Time and Deity*](#alexander-1920) (1920), was born in Sydney on 6 January 1859 and grew up in Melbourne, where he studied at Wesley College and the University of Melbourne. He went to Balliol College, Oxford, took a first in 1881, and in 1882 became a fellow of Lincoln College, the first Jew to hold a fellowship at Oxford or Cambridge. His early book [*Moral Order and Progress*](#alexander-1889) (1889) treated ethics in evolutionary terms. From 1893 he was professor of philosophy at the University of Manchester, where he taught for three decades. In 1908 he published [*Locke*](#alexander-1908). He gave the Gifford Lectures at Glasgow in 1916–18, published as *Space, Time and Deity* in two volumes in 1920. He was twice president of the Aristotelian Society, a fellow of the British Academy from 1913, and in 1930 became the first Jew to receive the Order of Merit. In 1933 he published [*Beauty and Other Forms of Value*](#alexander-1933). He died in Manchester on 13 September 1938.
 
 ---
 
@@ -27,18 +27,22 @@ description: "British philosopher of Space, Time and Deity: space-time as the st
 
 ## Where Alexander stops
 
-Brian McLaughlin's "The Rise and Fall of British Emergentism" (1992) argued that British emergentism, the tradition Alexander shared with Lloyd Morgan and [C. D. Broad](/positioning/persons/b/broad/), lost its empirical footing when quantum mechanics explained chemical bonding: its central case, chemical and biological properties that could not in principle be derived from physics, was undercut. The debate over emergence that followed is set out under [Emergence](/positioning/subjects/e/emergence/).
+[Brian McLaughlin](#mclaughlin-1992)'s "The Rise and Fall of British Emergentism" (1992) argued that British emergentism, the tradition Alexander shared with Lloyd Morgan and [C. D. Broad](/positioning/persons/b/broad/), lost its empirical footing when quantum mechanics explained chemical bonding: its central case, chemical and biological properties that could not in principle be derived from physics, was undercut. The debate over emergence that followed is set out under [Emergence](/positioning/subjects/e/emergence/).
 
-Broad reviewed *Space, Time and Deity* at length and critically in *Mind* (1921), and, as Emily Thomas has shown, took from it the conviction that time has a direction, which became his theory of a growing block universe. [Whitehead](/positioning/persons/w/whitehead/) wrote in the preface to *Science and the Modern World* (1925) that he was "especially indebted to Alexander's great work".
+[Broad](#broad-1921) reviewed [*Space, Time and Deity*](#alexander-1920) at length and critically in *Mind* (1921), and, as [Emily Thomas](#thomas-2019) has shown, took from it the conviction that time has a direction, which became his theory of a growing block universe. [Whitehead](#whitehead-1925) wrote in the preface to *Science and the Modern World* (1925) that he was "especially indebted to Alexander's great work".
 
 ---
 
-## Key works
+## References
 
-- *Moral Order and Progress: An Analysis of Ethical Conceptions* (1889)
-- *Locke* (1908)
-- *Space, Time and Deity* (Gifford Lectures 1916–18; 2 vols, 1920)
-- *Beauty and Other Forms of Value* (1933)
+- <span id="alexander-1889"></span>**Alexander, Samuel** (1889). [*Moral Order and Progress: An Analysis of Ethical Conceptions*](https://archive.org/details/moralorderandpr00alexgoog). London: Trübner.
+- <span id="alexander-1908"></span>**Alexander, Samuel** (1908). [*Locke*](https://archive.org/details/lockebysalexande00alexrich). London: Constable.
+- <span id="alexander-1920"></span>**Alexander, Samuel** (1920). [*Space, Time and Deity: The Gifford Lectures at Glasgow, 1916–1918*](https://archive.org/details/spacetimedeitygi01alexuoft), 2 vols. London: Macmillan (linked: volume 1).
+- <span id="alexander-1933"></span>**Alexander, Samuel** (1933). *Beauty and Other Forms of Value*. London: Macmillan.
+- <span id="broad-1921"></span>**[Broad, C. D.](/positioning/persons/b/broad/)** (1921). Prof. Alexander's Gifford Lectures, [part I](https://doi.org/10.1093/mind/XXX.117.25) and [part II](https://doi.org/10.1093/mind/XXX.118.129). *Mind* 30: 25–39 and 129–150.
+- <span id="mclaughlin-1992"></span>**McLaughlin, Brian P.** (1992). [The rise and fall of British emergentism](https://doi.org/10.1515/9783110870084.49). In Ansgar Beckermann, Hans Flohr and Jaegwon Kim (eds), *Emergence or Reduction? Essays on the Prospects of Nonreductive Physicalism*, 49–93. Berlin: de Gruyter.
+- <span id="thomas-2019"></span>**Thomas, Emily** (2019). [The roots of C. D. Broad's growing block theory of time](https://doi.org/10.1093/mind/fzx020). *Mind* 128(510): 527–549.
+- <span id="whitehead-1925"></span>**[Whitehead, Alfred North](/positioning/persons/w/whitehead/)** (1925). [*Science and the Modern World*](https://archive.org/details/sciencemodernwor0000unse_j1s0). New York: Macmillan.
 
 ---
 

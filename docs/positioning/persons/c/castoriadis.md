@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-06-13
+lastmod: 2026-12-22
 title: "Cornelius Castoriadis (1922–1997)"
 description: "Cornelius Castoriadis, Greek-French philosopher, held that societies create themselves through the imaginary, and that autonomy is doing so consciously."
 ---
@@ -9,17 +9,17 @@ description: "Cornelius Castoriadis, Greek-French philosopher, held that societi
 
 # Cornelius Castoriadis (1922–1997)
 
-[Cornelius Castoriadis](https://en.wikipedia.org/wiki/Cornelius_Castoriadis), the Greek-French philosopher of *The Imaginary Institution of Society* (1975), was born in Constantinople (Istanbul) in 1922 to Greek parents. He grew up in Athens during a politically turbulent period — dictatorship, occupation, civil war — and was politically active from his teens, joining the Greek Communist Party at fifteen and breaking with it over Stalinism. He moved to Paris in 1945, where he spent the rest of his life.
+[Cornelius Castoriadis](https://en.wikipedia.org/wiki/Cornelius_Castoriadis), the Greek-French philosopher of [*The Imaginary Institution of Society*](#castoriadis-1975) (1975), was born in Constantinople (Istanbul) in 1922 to Greek parents. He grew up in Athens during a politically turbulent period — dictatorship, occupation, civil war — and was politically active from his teens, joining the Greek Communist Party at fifteen and breaking with it over Stalinism. He moved to Paris in 1945, where he spent the rest of his life.
 
-With Claude Lefort, he co-founded the journal and group [*Socialisme ou Barbarie*](https://en.wikipedia.org/wiki/Socialisme_ou_Barbarie) (1948–1967), which developed a critique of bureaucratic capitalism and Soviet totalitarianism from outside the official Marxist and Trotskyist frameworks. The group's analysis — that the fundamental division in modern society is between order-givers and order-takers, not between owners and workers — was influential on the French New Left, the Situationists, and the events of May 1968.
+With Claude Lefort, he co-founded the journal and group [*Socialisme ou Barbarie*](https://en.wikipedia.org/wiki/Socialisme_ou_Barbarie) (1948–1967), which developed a critique of bureaucratic capitalism and Soviet totalitarianism from outside the official Marxist and Trotskyist frameworks. The group's analysis — that the fundamental division in modern society is between order-givers and order-takers, not between owners and workers — was influential on the French New Left, the Situationists, and the events of May 1968. His writings of the *Socialisme ou Barbarie* period, on bureaucracy, workers' councils and the critique of Marxism, are collected in English in the three volumes of [*Political and Social Writings*](#castoriadis-1988).
 
-Castoriadis broke with Marxism in the 1960s, concluding that its economic determinism was a form of the heteronomy he opposed — attributing society's self-creation to an impersonal mechanism (the forces of production) rather than recognising it as the work of human imagination. He trained as a psychoanalyst (practising from 1973) and held a position at the École des Hautes Études en Sciences Sociales. His intellectual range was unusual: economics, psychoanalysis, political theory, ancient Greek philosophy, mathematics, and music. He died in Paris in 1997.
+Castoriadis broke with Marxism in the 1960s, concluding that its economic determinism was a form of the heteronomy he opposed — attributing society's self-creation to an impersonal mechanism (the forces of production) rather than recognising it as the work of human imagination. He trained as a psychoanalyst (practising from 1973) and held a position at the École des Hautes Études en Sciences Sociales. His intellectual range was unusual: economics, psychoanalysis, political theory, ancient Greek philosophy, mathematics, and music. His essays on philosophy, psychoanalysis, politics, science and art were collected in the six volumes of [*Les carrefours du labyrinthe*](#castoriadis-1978) (*Crossroads in the Labyrinth*, 1978–1999), his late essays in [*World in Fragments*](#castoriadis-1997) (1997). He died in Paris in 1997.
 
 ---
 
 ## The imaginary institution of society
 
-*The Imaginary Institution of Society* (*L'institution imaginaire de la société*, 1975) is Castoriadis's central work. Every society is held together not by force or rational agreement but by a web of meanings — what Castoriadis calls the social imaginary (*l'imaginaire social*). The social imaginary is not a set of images or representations; it is the capacity of a society to create the forms through which it makes sense of itself. A society's gods, its institutions, its categories of thought, its sense of time and space, its understanding of what a person is — these are not discovered or deduced but instituted through collective creation. This institution is not a rational contract, not an economic base producing a cultural superstructure, not the unfolding of a historical logic.
+[*The Imaginary Institution of Society*](#castoriadis-1975) (*L'institution imaginaire de la société*, 1975) is Castoriadis's central work. Every society is held together not by force or rational agreement but by a web of meanings — what Castoriadis calls the social imaginary (*l'imaginaire social*). The social imaginary is not a set of images or representations; it is the capacity of a society to create the forms through which it makes sense of itself. A society's gods, its institutions, its categories of thought, its sense of time and space, its understanding of what a person is — these are not discovered or deduced but instituted through collective creation. This institution is not a rational contract, not an economic base producing a cultural superstructure, not the unfolding of a historical logic.
 
 The institution is "imaginary" not in the sense of being unreal but in the sense of being the product of imagination — the positing of forms that cannot be derived from what already exists. A new social form (democracy, for instance, or monotheism, or capitalism) does not follow logically from prior conditions. It is a genuine creation: something that was not and then was. Castoriadis calls this the radical imaginary — the root capacity to create new meaning. Castoriadis argues that society creates itself — not out of nothing, but not out of anything that determines it either.
 
@@ -51,12 +51,12 @@ The relationship between the individual psyche and the social imaginary is a per
 
 ---
 
-## Key works
+## References
 
-- [*The Imaginary Institution of Society*](https://en.wikipedia.org/wiki/The_Imaginary_Institution_of_Society) (*L'institution imaginaire de la société*, 1975) — the social imaginary, the radical imagination, autonomy and heteronomy
-- *Crossroads in the Labyrinth* (*Les carrefours du labyrinthe*, 1978–1999, 6 vols.) — essays on philosophy, psychoanalysis, politics, science, art
-- *Political and Social Writings* (1946–1979, 3 vols.) — the *Socialisme ou Barbarie* period: bureaucracy, workers' councils, the critique of Marxism
-- *World in Fragments* (1997) — late essays on philosophy, autonomy, and the social imaginary
+- <span id="castoriadis-1975"></span>**Castoriadis, Cornelius** (1975). *L'institution imaginaire de la société*. Paris: Éditions du Seuil. English: *The Imaginary Institution of Society*, tr. Kathleen Blamey. Cambridge: Polity Press, 1987.
+- <span id="castoriadis-1978"></span>**Castoriadis, Cornelius** (1978–1999). *Les carrefours du labyrinthe*, 6 vols. Paris: Éditions du Seuil.
+- <span id="castoriadis-1988"></span>**Castoriadis, Cornelius** (1988–1993). *Political and Social Writings*, ed. and tr. David Ames Curtis, 3 vols. Minneapolis: University of Minnesota Press.
+- <span id="castoriadis-1997"></span>**Castoriadis, Cornelius** (1997). *World in Fragments: Writings on Politics, Society, Psychoanalysis, and the Imagination*, ed. and tr. David Ames Curtis. Stanford: Stanford University Press.
 
 ---
 

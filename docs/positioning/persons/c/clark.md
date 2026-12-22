@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-05-29
+lastmod: 2026-12-22
 title: "James Clark (1964–)"
 description: "British software engineer James Clark: tech lead of the W3C group behind XML, editor of XSLT 1.0 and XPath 1.0, author of expat, RELAX NG and groff."
 ---
@@ -17,17 +17,15 @@ Much of his influence is in widely used open-source tools: [expat](https://en.wi
 
 ## XML and the languages around it
 
-Clark's work clusters around structured text: the markup itself and the languages that navigate, transform, and validate it. He helped shape XML into a usable standard, then edited the two specifications — XSLT for transforming documents and XPath for addressing within them — that made XML processable. His schema work (RELAX NG) and his parsers and tools (expat, Jade, Trang) gave the ecosystem practical, dependable building blocks. The recurring mark is a preference for small, clean designs: expat's minimal surface, RELAX NG offered as a simpler alternative to the heavier W3C XML Schema.
+Clark's work clusters around structured text: the markup itself and the languages that navigate, transform, and validate it. He helped shape XML into a usable standard, then edited the two specifications — [XSLT](#clark-1999b) for transforming documents and [XPath](#clark-1999) for addressing within them — that made XML processable. His schema work ([RELAX NG](#clark-2001)) and his parsers and tools (expat, Jade, Trang) gave the ecosystem practical, dependable building blocks. The recurring mark is a preference for small, clean designs: expat's minimal surface, RELAX NG offered as a simpler alternative to the heavier W3C XML Schema.
 
 ---
 
-## Key works
+## References
 
-- [XML](https://en.wikipedia.org/wiki/XML) (technical lead; 1996–98)
-- [XSLT](https://en.wikipedia.org/wiki/XSLT) 1.0 and [XPath](/positioning/subjects/x/xpath/) 1.0 (editor; 1999)
-- [expat](https://en.wikipedia.org/wiki/Expat_(library)) — XML parser
-- [RELAX NG](https://en.wikipedia.org/wiki/RELAX_NG) — XML schema language
-- [groff](https://en.wikipedia.org/wiki/Groff_(software)) — GNU document formatter
+- <span id="clark-1999"></span>**Clark, James** and Steven DeRose (eds) (1999). [XML Path Language (XPath) Version 1.0](https://www.w3.org/TR/1999/REC-xpath-19991116/). W3C Recommendation, 16 November 1999.
+- <span id="clark-1999b"></span>**Clark, James** (ed.) (1999). [XSL Transformations (XSLT) Version 1.0](https://www.w3.org/TR/1999/REC-xslt-19991116). W3C Recommendation, 16 November 1999.
+- <span id="clark-2001"></span>**Clark, James** and Murata Makoto (eds) (2001). [RELAX NG Specification](https://relaxng.org/spec-20011203.html). OASIS Committee Specification, 3 December 2001.
 
 ---
 

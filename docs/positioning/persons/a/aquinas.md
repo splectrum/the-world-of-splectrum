@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-10-27
+lastmod: 2026-12-22
 title: "Thomas Aquinas (1225–1274)"
 description: "Thomas Aquinas, Italian Dominican friar, joined Aristotle's philosophy to Christian theology in the Summa Theologiae, with the five ways and natural law."
 ---
@@ -9,13 +9,13 @@ description: "Thomas Aquinas, Italian Dominican friar, joined Aristotle's philos
 
 # Thomas Aquinas (1225–1274)
 
-Thomas Aquinas, the Dominican theologian and philosopher of the *Summa Theologiae*, was born c. 1225 at Roccasecca, near Aquino, in the Kingdom of Sicily (present-day Lazio, Italy). His family was minor nobility; they intended him for a career as a Benedictine abbot, which would have been politically and financially advantageous. He was educated at the Benedictine abbey of Monte Cassino (from age five), then at the University of Naples (from 1239), where he encountered [Aristotle](/positioning/persons/a/aristotle/)'s philosophy for the first time through the newly available Latin translations.
+Thomas Aquinas, the Dominican theologian and philosopher of the [*Summa Theologiae*](#aquinas-1947), was born c. 1225 at Roccasecca, near Aquino, in the Kingdom of Sicily (present-day Lazio, Italy). His family was minor nobility; they intended him for a career as a Benedictine abbot, which would have been politically and financially advantageous. He was educated at the Benedictine abbey of Monte Cassino (from age five), then at the University of Naples (from 1239), where he encountered [Aristotle](/positioning/persons/a/aristotle/)'s philosophy for the first time through the newly available Latin translations.
 
 He joined the Dominican order c. 1244 — a mendicant order devoted to study and preaching, not a cloistered monastic order. His family was opposed; his brothers reportedly kidnapped him and held him for a year to dissuade him. He persisted. He was sent to Paris, then to Cologne to study under [Albertus Magnus](https://en.wikipedia.org/wiki/Albertus_Magnus) ("Albert the Great"), the Dominican scholar who was among the first to take Aristotle seriously as a philosophical authority within the Latin Christian tradition.
 
-He taught at the University of Paris (1256–59, 1269–72) and at various Dominican houses in Italy. The *Summa contra Gentiles* (c. 1259–65) was written partly as a manual for missionaries engaging with Islamic and Jewish philosophy. The *Summa Theologiae* was begun in 1265 and left unfinished: in December 1273, after a mystical experience during Mass, Aquinas stopped writing, reportedly saying: "Everything I have written seems like straw compared to what has now been revealed to me." He died on 7 March 1274 at Fossanova Abbey, on his way to the Council of Lyon.
+He taught at the University of Paris (1256–59, 1269–72) and at various Dominican houses in Italy. The [*Summa contra Gentiles*](#aquinas-1923) (c. 1259–65) was written partly as a manual for missionaries engaging with Islamic and Jewish philosophy. The [*Summa Theologiae*](#aquinas-1947) was begun in 1265 and left unfinished: in December 1273, after a mystical experience during Mass, Aquinas stopped writing, reportedly saying: "Everything I have written seems like straw compared to what has now been revealed to me." He died on 7 March 1274 at Fossanova Abbey, on his way to the Council of Lyon.
 
-He was canonised in 1323 and declared Doctor of the Church in 1567. The *Summa Theologiae* became the standard text of Catholic philosophical theology; the Thomistic tradition remains the dominant intellectual tradition within Catholic philosophy.
+He was canonised in 1323 and declared Doctor of the Church in 1567. The [*Summa Theologiae*](#aquinas-1947) became the standard text of Catholic philosophical theology; the Thomistic tradition remains the dominant intellectual tradition within Catholic philosophy.
 
 ---
 
@@ -25,11 +25,11 @@ Aquinas's central achievement is the integration of two intellectual systems tha
 
 **Reason and revelation.** Aquinas distinguishes truths accessible to natural reason (the existence of God, the basic principles of morality, the structure of the natural world) from truths accessible only through revelation (the Trinity, the Incarnation, the specific content of salvation history). The two domains overlap but do not conflict: reason and revelation are complementary paths to truth, because both originate in God. Philosophy can demonstrate God's existence and certain of his attributes; it cannot demonstrate the Trinity or the Incarnation. Theology begins where philosophy reaches its limit.
 
-**Philosophy and sacred doctrine.** The *Summa Theologiae* opens on the question (I q.1). "It was necessary for man's salvation that there should be a knowledge revealed by God besides philosophical science built up by human reason" (a.1, tr. English Dominican Fathers). Sacred doctrine uses the "philosophical disciplines" as inferiors and handmaidens, *tanquam inferioribus et ancillis*: "Other sciences are called the handmaidens of this one" (a.5). The formula *philosophia ancilla theologiae*, philosophy the handmaid of theology, is not his wording; he speaks of the sciences and the philosophical disciplines in the plural. Sacred doctrine "makes use even of human reason, not, indeed, to prove faith … but to make clear other things"; "since therefore grace does not destroy nature but perfects it, natural reason should minister to faith" (a.8). The *Summa*'s own form is the scholastic article: the objections, then "On the contrary", then the answer ("I answer that"), then the replies to the objections.
+**Philosophy and sacred doctrine.** The [*Summa Theologiae*](#aquinas-1947) opens on the question (I q.1). "It was necessary for man's salvation that there should be a knowledge revealed by God besides philosophical science built up by human reason" (a.1, tr. English Dominican Fathers). Sacred doctrine uses the "philosophical disciplines" as inferiors and handmaidens, *tanquam inferioribus et ancillis*: "Other sciences are called the handmaidens of this one" (a.5). The formula *philosophia ancilla theologiae*, philosophy the handmaid of theology, is not his wording; he speaks of the sciences and the philosophical disciplines in the plural. Sacred doctrine "makes use even of human reason, not, indeed, to prove faith … but to make clear other things"; "since therefore grace does not destroy nature but perfects it, natural reason should minister to faith" (a.8). The *Summa*'s own form is the scholastic article: the objections, then "On the contrary", then the answer ("I answer that"), then the replies to the objections.
 
-**Natural philosophy.** Its subject is movable being: "ens mobile sit subiectum naturalis philosophiae". Aristotle's *Physics* "etiam dicitur de physico sive naturali auditu, quia per modum doctrinae ad audientes traditus fuit", is also called *On Natural Hearing*, because it was handed down by way of teaching to listeners (*In Physic.* I lect. 1). The reading serves the things: "studium philosophiae non est ad hoc quod sciatur quid homines senserint, sed qualiter se habeat veritas rerum", the study of philosophy is not for knowing what men have thought, but how the truth of things stands (*In De caelo* I lect. 22; English rendered from the Latin).
+**Natural philosophy.** Its subject is movable being: "ens mobile sit subiectum naturalis philosophiae". Aristotle's *Physics* "etiam dicitur de physico sive naturali auditu, quia per modum doctrinae ad audientes traditus fuit", is also called *On Natural Hearing*, because it was handed down by way of teaching to listeners ([*In Physic.*](#aquinas-1954) I lect. 1). The reading serves the things: "studium philosophiae non est ad hoc quod sciatur quid homines senserint, sed qualiter se habeat veritas rerum", the study of philosophy is not for knowing what men have thought, but how the truth of things stands ([*In De caelo*](#aquinas-1886) I lect. 22; English rendered from the Latin). His commentaries on Aristotle (on the *Physics*, *Metaphysics*, *Nicomachean Ethics*, *De Anima*, and others) were the vehicle through which he worked out his reading of Aristotle.
 
-**The five ways.** *Summa Theologiae* I, q.2, a.3. Five arguments for the existence of God, each starting from an observable feature of the natural world:
+**The five ways.** [*Summa Theologiae*](#aquinas-1947) I, q.2, a.3. Five arguments for the existence of God, each starting from an observable feature of the natural world:
 1. Motion — whatever is in motion is moved by something else; the chain of movers cannot extend infinitely; there must be a first unmoved mover.
 2. Efficient causation — every effect has a cause; the chain of causes cannot extend infinitely; there must be a first uncaused cause.
 3. Contingency — contingent beings (which might not exist) require a necessary being to ground their existence.
@@ -38,7 +38,7 @@ Aquinas's central achievement is the integration of two intellectual systems tha
 
 The five ways are demonstrations, not proofs in the modern formal sense. They proceed from premises Aquinas takes to be evident from experience and reach conclusions about what must exist to make the observed features of the world intelligible.
 
-**Natural law.** The moral law is grounded in human nature — in the natural inclinations that human beings share (self-preservation, reproduction, social life, the pursuit of truth). These inclinations are not mere biological drives; they are expressions of the rational order God has built into creation. The first principle of natural law — "good is to be done and pursued, and evil is to be avoided" — is self-evident. The specific precepts of natural law are derived from it through practical reason. The natural-law tradition that Aquinas developed became the foundation of Catholic moral theology and influenced secular natural-law theory through [Grotius](https://en.wikipedia.org/wiki/Hugo_Grotius), [Locke](/positioning/persons/l/locke/), and the natural-rights tradition. Thomistic natural-law theorists ([John Finnis](https://en.wikipedia.org/wiki/John_Finnis), [Germain Grisez](https://en.wikipedia.org/wiki/Germain_Grisez)) have attempted to reformulate natural law without dependence on teleological biology.
+**Natural law.** The moral law is grounded in human nature — in the natural inclinations that human beings share (self-preservation, reproduction, social life, the pursuit of truth). These inclinations are not mere biological drives; they are expressions of the rational order God has built into creation. The first principle of natural law — "good is to be done and pursued, and evil is to be avoided" ([*Summa Theologiae*](#aquinas-1947) I-II q.94 a.2) — is self-evident. The specific precepts of natural law are derived from it through practical reason. The natural-law tradition that Aquinas developed became the foundation of Catholic moral theology and influenced secular natural-law theory through [Grotius](https://en.wikipedia.org/wiki/Hugo_Grotius), [Locke](/positioning/persons/l/locke/), and the natural-rights tradition. Thomistic natural-law theorists ([John Finnis](https://en.wikipedia.org/wiki/John_Finnis), [Germain Grisez](https://en.wikipedia.org/wiki/Germain_Grisez)) have attempted to reformulate natural law without dependence on teleological biology.
 
 ---
 
@@ -52,12 +52,12 @@ The synthesis itself — Aristotelian philosophy integrated with Christian theol
 
 ---
 
-## Key works
+## References
 
-- *Summa contra Gentiles* (c. 1259–65) — the apologetic work; arguments addressed to those outside the faith
-- *Summa Theologiae* (1265–74, unfinished) — the systematic theological and philosophical treatise; the five ways, natural law, virtue, the nature of God
-- *Quaestiones Disputatae de Veritate* (*Disputed Questions on Truth*, 1256–59) — truth, knowledge, the nature of the intellect
-- *Commentaries on Aristotle* — commentaries on the *Physics*, *Metaphysics*, *Nicomachean Ethics*, *De Anima*, and others; the vehicle through which Aquinas worked out his reading of Aristotle
+- <span id="aquinas-1886"></span>**Aquinas, Thomas**. [*In libros Aristotelis De caelo et mundo expositio*](https://www.corpusthomisticum.org/ccm1.html), I lect. 22. Latin text of the Leonine edition (Rome, 1886) in the Corpus Thomisticum, ed. Enrique Alarcón.
+- <span id="aquinas-1923"></span>**Aquinas, Thomas**. *Summa contra Gentiles*. In English: [*The Summa contra Gentiles of Saint Thomas Aquinas*](https://archive.org/details/summacontragenti01thomuoft), tr. the English Dominican Fathers, 4 books in 5 vols. London: Burns Oates & Washbourne, 1923–1929.
+- <span id="aquinas-1947"></span>**Aquinas, Thomas**. *Summa Theologiae*. Quoted from *Summa Theologica*, tr. Fathers of the English Dominican Province. New York: Benziger Brothers, 1947 ([Part I](https://www.gutenberg.org/ebooks/17611); [Part I-II](https://www.gutenberg.org/ebooks/17897)).
+- <span id="aquinas-1954"></span>**Aquinas, Thomas**. [*In octo libros Physicorum Aristotelis expositio*](https://www.corpusthomisticum.org/cpy011.html), I lect. 1. Latin text of the Leonine edition (Turin, 1954) in the Corpus Thomisticum, ed. Enrique Alarcón.
 
 ---
 

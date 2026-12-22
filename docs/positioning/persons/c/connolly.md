@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-05-15
+lastmod: 2026-12-22
 title: "William E. Connolly (1938–)"
 description: "William E. Connolly separated pluralism from pluralisation, existing diversity from new diversity emerging: deep pluralism grounded in process ontology."
 ---
@@ -9,7 +9,7 @@ description: "William E. Connolly separated pluralism from pluralisation, existi
 
 # William E. Connolly (1938–)
 
-[William E. Connolly](https://en.wikipedia.org/wiki/William_E._Connolly), the Johns Hopkins political theorist of pluralisation and deep pluralism, was born in 1938. He is Krieger-Eisenhower Professor of Political Science at Johns Hopkins University, and was editor of *Political Theory* (1980–86). His early *The Terms of Political Discourse* (1974, Lippincott Award 1999) developed and applied W.B. Gallie's "essentially contested concepts" to political-discourse analysis. The pluralism work begins in the 1990s with *Identity\Difference* (1991) and develops through a sustained sequence: *The Ethos of Pluralization* (1995), *Why I Am Not a Secularist* (1999), *Neuropolitics* (2002), *Pluralism* (2005), *A World of Becoming* (2011), *The Fragility of Things* (2013), *Facing the Planetary* (2017).
+[William E. Connolly](https://en.wikipedia.org/wiki/William_E._Connolly), the Johns Hopkins political theorist of pluralisation and deep pluralism, was born in 1938. He is Krieger-Eisenhower Professor of Political Science at Johns Hopkins University, and was editor of *Political Theory* (1980–86). His early [*The Terms of Political Discourse*](#connolly-1974) (1974, Lippincott Award 1999) developed and applied [W.B. Gallie](#gallie-1956)'s "essentially contested concepts" to political-discourse analysis. The pluralism work begins in the 1990s with [*Identity\Difference*](#connolly-1991) (1991) and develops through a sustained sequence: [*The Ethos of Pluralization*](#connolly-1995) (1995), [*Why I Am Not a Secularist*](#connolly-1999) (1999), [*Neuropolitics*](#connolly-2002) (2002), [*Pluralism*](#connolly-2005) (2005), [*A World of Becoming*](#connolly-2011) (2011), [*The Fragility of Things*](#connolly-2013) (2013), [*Facing the Planetary*](#connolly-2017) (2017).
 
 ---
 
@@ -23,21 +23,25 @@ description: "William E. Connolly separated pluralism from pluralisation, existi
 
 **Critical responsiveness.** The disposition that lets new constituencies emerge — receptiveness to forms of life one does not yet recognise, sometimes does not yet have words for. Connolly's term for what has to be in place before pluralisation can happen. Without it, the existing settlement hardens into the only legible arrangement.
 
-**Politics of becoming.** Against ontologies of fixed being, in sustained dialogue with [Whitehead](/positioning/persons/w/whitehead/), Deleuze, Bergson, [James](/positioning/persons/j/james/). *A World of Becoming* (2011) grounds pluralism in a process ontology. The politics of becoming is the refusal to treat the current arrangement as the final one — not as revolutionary disruption but as the recognition that plurality is itself in motion.
+**Politics of becoming.** Against ontologies of fixed being, in sustained dialogue with [Whitehead](/positioning/persons/w/whitehead/), Deleuze, Bergson, [James](/positioning/persons/j/james/). [*A World of Becoming*](#connolly-2011) (2011) grounds pluralism in a process ontology. The politics of becoming is the refusal to treat the current arrangement as the final one — not as revolutionary disruption but as the recognition that plurality is itself in motion.
 
-**Resonance machines.** From the later work: assemblages where economic, religious, media and affective registers reinforce each other. The "evangelical-capitalist resonance machine" is his best-known example — a configuration where distinct subsystems amplify each other into an anti-pluralist formation. The concept provides an account of how deep plurality can collapse: not through a single cause but through mutual amplification across registers.
+**Resonance machines.** From the later work: assemblages where economic, religious, media and affective registers reinforce each other. The "[evangelical-capitalist resonance machine](#connolly-2005b)" is his best-known example — a configuration where distinct subsystems amplify each other into an anti-pluralist formation. The concept provides an account of how deep plurality can collapse: not through a single cause but through mutual amplification across registers.
 
 ---
 
-## Key works
+## References
 
-- *The Terms of Political Discourse* (1974) — essentially contested concepts
-- [*Identity\Difference*](https://en.wikipedia.org/wiki/Identity/Difference) (1991/2002) — the paradox of political identity
-- *The Ethos of Pluralization* (1995) — pluralisation as process, the dispositions it requires
-- *Why I Am Not a Secularist* (1999) — against the secular containment of deep commitments
-- *Pluralism* (2005) — the systematic statement of deep pluralism
-- *A World of Becoming* (2011) — pluralism grounded in process ontology
-- *The Fragility of Things* (2013) — capitalism, ecology, and the planetary condition
+- <span id="connolly-1974"></span>**Connolly, William E.** (1974). *The Terms of Political Discourse*. Lexington, MA: D. C. Heath.
+- <span id="connolly-1991"></span>**Connolly, William E.** (1991). [*Identity\Difference: Democratic Negotiations of Political Paradox*](https://doi.org/10.5749/9780816694457). Ithaca: Cornell University Press (linked: the expanded edition, Minneapolis: University of Minnesota Press, 2002).
+- <span id="connolly-1995"></span>**Connolly, William E.** (1995). [*The Ethos of Pluralization*](https://doi.org/10.5749/9780816686780). Minneapolis: University of Minnesota Press.
+- <span id="connolly-1999"></span>**Connolly, William E.** (1999). *Why I Am Not a Secularist*. Minneapolis: University of Minnesota Press.
+- <span id="connolly-2002"></span>**Connolly, William E.** (2002). [*Neuropolitics: Thinking, Culture, Speed*](https://doi.org/10.5749/9780816694099). Minneapolis: University of Minnesota Press.
+- <span id="connolly-2005"></span>**Connolly, William E.** (2005). *Pluralism*. Durham, NC: Duke University Press.
+- <span id="connolly-2005b"></span>**Connolly, William E.** (2005). [The evangelical-capitalist resonance machine](https://doi.org/10.1177/0090591705280376). *Political Theory* 33(6): 869–886.
+- <span id="connolly-2011"></span>**Connolly, William E.** (2011). [*A World of Becoming*](https://doi.org/10.1215/9780822393511). Durham, NC: Duke University Press.
+- <span id="connolly-2013"></span>**Connolly, William E.** (2013). [*The Fragility of Things: Self-Organizing Processes, Neoliberal Fantasies, and Democratic Activism*](https://doi.org/10.1215/9780822377160). Durham, NC: Duke University Press.
+- <span id="connolly-2017"></span>**Connolly, William E.** (2017). [*Facing the Planetary: Entangled Humanism and the Politics of Swarming*](https://doi.org/10.1215/9780822373254). Durham, NC: Duke University Press.
+- <span id="gallie-1956"></span>**[Gallie, W. B.](https://en.wikipedia.org/wiki/W._B._Gallie)** (1956). [Essentially contested concepts](https://doi.org/10.1093/aristotelian/56.1.167). *Proceedings of the Aristotelian Society* 56: 167–198.
 
 ---
 

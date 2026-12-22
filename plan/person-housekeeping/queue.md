@@ -479,3 +479,23 @@ Batch P4 (f, g):
 - **J. Gibson:** "points both ways" and "resonate": the 1979 book.
 - **Elsewhere:** the Frege 1892 link goes to a personal archive.org transcription, not the journal scan the entry names.
 
+Batch P1 (a, c):
+
+- **Alexander:** "though descended on its physical side from lower forms of existence, is, when it comes, a new quality in the world" is not in the open scans of *Space, Time and Deity*; source needed.
+- **Anderson:** the "More Is Different" quotations are unchecked (*Science* blocks automated reading; no lawful open copy found).
+- **Arendt:** Benhabib, Honig and Habermas carry arguments with no work named; the *Eichmann* and *Human Condition* quotations are unchecked; the letter to Scholem ("is never 'radical'", "possesses neither depth nor any demonic dimension") may follow the 1964 *Encounter* exchange (22(1)), not the 2017 translation the entry names: check.
+- **Aristotle:** the *Poetics* quotation "more philosophical and more serious than history" is neither Butcher nor Bywater, probably Halliwell (Loeb, 1995), unchecked; the Hadot and Rackham (*Eudemian Ethics*) quotations are unchecked; Williams's objection still has no work. Ancient entries carry their passage in the entry, so the same Aristotle work reads slightly differently on Aristotle, Democritus and Empedocles: a rule question for the Detailed rules.
+- **Arthur:** the *Nature of Technology* quotation is unchecked.
+- **Candrakīrti:** the translation of *Vigrahavyāvartanī* 29 matches neither Bhattacharya (the edition the entry names) nor Westerhoff; identify it, or mark it as rendered from the Sanskrit.
+- **Carnap:** the Pap-translation quotations ("What remains…", "musicians without musical ability") and the *Logical Syntax* foreword quotation are unchecked; Putnam's charge has no work.
+- **Carroll:** the *From Eternity to Here* quotation is unchecked; Smolin's and Woit's criticisms have no work (2006 books likely).
+- **Cassirer:** the *Essay on Man* and Lofts-translation quotations are unchecked; Krois's embodied-expression argument has no work. An open copy of the 1942 *Logik der Kulturwissenschaften* is listed in Göteborg's repository (hdl.handle.net/2077/53745), behind a bot check: link it after a browser check.
+- **Chaisson:** three quotations do not match the 2009 NASA chapter ("subset of broader evolutionary action": the chapter has "subset of a broader evolutionary scheme"; "for all material systems": "for all things"; "an aimless, meandering process": not found); "has acknowledged … approximate" has no source.
+- **Chomsky:** the "carburetor" claim has no source.
+- **Collingwood:** the *Principles of Art*, *Idea of Nature* and *Essay on Metaphysics* quotations are unchecked; the French Vanheeswijck quotation is unchecked; Davies's "performance reading" has no work; the "Book I contradicts Book III" charge rests on Wollheim (1972), which has no entry (the link goes to Wollheim 1968).
+- **Connolly:** three annotation phrases left the page with Key works: "the paradox of political identity" (*Identity\Difference*), "capitalism, ecology, and the planetary condition" (*The Fragility of Things*), "against the secular containment of deep commitments"; restore if a round wants them.
+- **Cosmides:** Stanovich's argument has no work.
+- **Croce:** "precision of the image", "non-successful expression", the genres sentence and the anti-fascism quotations are unchecked; "breath of the cosmos" may belong to the 1917 essay on totality, not the *Breviary*; Gramsci's "tendentially somewhat Crocean" is unchecked; "As one critic put it" is unnamed.
+- **Campbell:** the source of Campbell's law reads "decisionmaking"; the page has "decision-making" (minor).
+- **Dropped with Key works** (nothing relies on them): Abhinavagupta, *Paratrishika-vivarana*, *Paramarthasara*; Aquinas, *De Veritate*; Candrakīrti, *Yuktiṣaṣṭikāvṛtti*, *Catuḥśatakaṭīkā* (Āryadeva no longer on the page).
+
