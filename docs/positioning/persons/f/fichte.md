@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-05-15
+lastmod: 2026-12-22
 title: "Johann Gottlieb Fichte (1762–1814)"
 description: "Fichte made self-positing the starting point of philosophy: the I posits itself and the not-I opposed to it, and the ground is an act, not a substance."
 ---
@@ -9,7 +9,7 @@ description: "Fichte made self-positing the starting point of philosophy: the I 
 
 # Johann Gottlieb Fichte (1762–1814)
 
-[Johann Gottlieb Fichte](https://plato.stanford.edu/entries/johann-fichte/), the philosopher who made self-positing the starting point of philosophy, was [Kant](/positioning/persons/k/kant/)'s immediate successor — in 1794 he took the chair of critical philosophy at Jena that Reinhold had vacated, and became the bridge between critical philosophy and what would become [German idealism](/positioning/subjects/g/german-idealism/) through Schelling and [Hegel](/positioning/persons/h/hegel/). Where Kant left the thing-in-itself as an unknowable beyond, Fichte eliminated it — there is no being apart from the act that posits it. Philosophy that starts from the thing-in-itself he called dogmatism, and its most consistent form, he held, is the system of [Spinoza](/positioning/persons/s/spinoza/). The *I* posits itself, and in doing so posits the *not-I* as its necessary counterpart. He died in 1814.
+[Johann Gottlieb Fichte](https://plato.stanford.edu/entries/johann-fichte/), the philosopher who made self-positing the starting point of philosophy, was [Kant](/positioning/persons/k/kant/)'s immediate successor — in 1794 he took the chair of critical philosophy at Jena that Reinhold had vacated, and became the bridge between critical philosophy and what would become [German idealism](/positioning/subjects/g/german-idealism/) through Schelling and [Hegel](/positioning/persons/h/hegel/). Where Kant left the thing-in-itself as an unknowable beyond, Fichte eliminated it — there is no being apart from the act that posits it. Philosophy that starts from the thing-in-itself he called dogmatism, and its most consistent form, he held, is the system of [Spinoza](/positioning/persons/s/spinoza/). The *I* posits itself, and in doing so posits the *not-I* as its necessary counterpart. He died in 1814. [*Addresses to the German Nation*](#fichte-1808) (1808) are on education and national identity.
 
 ---
 
@@ -23,7 +23,7 @@ description: "Fichte made self-positing the starting point of philosophy: the I 
 
 **Striving (*Streben*).** The I is never complete. It encounters resistance from the not-I and strives to overcome it: an endless striving for a self-determination it never reaches. The not-I is both limit and stimulus. Without resistance, there is no activity; without activity, there is no I.
 
-**The primacy of the practical.** For Fichte, philosophy is ultimately about action, not contemplation. The I is not a thinking substance — it is activity itself. Freedom is self-determination: the moral vocation of the human being is to act according to what reason demands, shaping both self and world. The theoretical structure of the *Wissenschaftslehre* serves this practical end.
+**The primacy of the practical.** For Fichte, philosophy is ultimately about action, not contemplation. The I is not a thinking substance — it is activity itself. Freedom is self-determination: the moral vocation of the human being is to act according to what reason demands, shaping both self and world. The theoretical structure of the [*Wissenschaftslehre*](#fichte-1794) (1794/95) serves this practical end. [*The Vocation of Man*](#fichte-1800) (1800) goes from doubt through knowledge to faith.
 
 ---
 
@@ -33,8 +33,8 @@ Fichte's ground is an act, not a substance, but the act is the I's act. The not-
 
 ---
 
-## Key works
+## References
 
-- [*Foundations of the Entire Wissenschaftslehre*](https://en.wikipedia.org/wiki/Wissenschaftslehre) (1794/95) — the self-positing I, the not-I, the triadic foundation
-- [*The Vocation of Man*](https://en.wikipedia.org/wiki/The_Vocation_of_Man) (1800) — from doubt through knowledge to faith; the practical consequence
-- *Addresses to the German Nation* (1808) — education and national identity (controversial, later appropriated)
+- <span id="fichte-1794"></span>**Fichte, Johann Gottlieb** (1794–95). [*Grundlage der gesammten Wissenschaftslehre*](https://archive.org/details/grundlagedergesa00fich). Leipzig: Christian Ernst Gabler. English: *Foundations of the Entire Wissenschaftslehre*.
+- <span id="fichte-1800"></span>**Fichte, Johann Gottlieb** (1800). [*Die Bestimmung des Menschen*](https://archive.org/details/diebestimmungde00fichgoog). Berlin: Vossische Buchhandlung. English: [*The Vocation of Man*](https://archive.org/details/vocationmantrby00fichgoog), tr. William Smith. London: John Chapman, 1848.
+- <span id="fichte-1808"></span>**Fichte, Johann Gottlieb** (1808). [*Reden an die deutsche Nation*](https://archive.org/details/10015637). Berlin: Realschulbuchhandlung. English: *Addresses to the German Nation*.

@@ -465,3 +465,17 @@ Batch P2 (b):
 - **Work links:** Beauvoir, Berlin, Buber and Burke carry no linked works in their References (no lawful open copies found); a later link pass may find some.
 - **Elsewhere:** Fielding links Larry Masinter to Wikipedia though his person page exists (fixed with batch P4). The *Course* (saussure-1916) has two entry texts, on the Saussure page and on *What makes a language*.
 
+Batch P4 (f, g):
+
+- **Feyerabend:** "anything goes" (ch. 1), the 1988 preface ("is not a 'principle' I hold … terrified exclamation"), "only a first step towards an understanding of live traditions" (1993): the *Against Method* editions are not open. "worst enemy": Horgan's 1993 profile (*Scientific American*; pages 36–37 in Crossref, 16–17 in the SEP). "The democratic argument" of *Science in a Free Society* left the page with Key works; restore with a source. The 1962 handle link returns 403 to automated checks.
+- **Fodor:** "The more global … utterly beyond the scope of anything that anybody's thought of so far" and "Fodor's First Law of the Nonexistence of Cognitive Science" have no source; probably *The Modularity of Mind* (1983), p. 107, where the wording may differ.
+- **Freud:** "royal road to the unconscious" compresses Strachey's "the royal road to a knowledge of the unconscious activities of the mind" (Standard Edition 5, p. 608). Frederick Crews presses a charge with no work named.
+- **Fichte:** *Addresses to the German Nation* is back on the page; the old annotation's "controversial, later appropriated" needs a named presser before it returns.
+- **Gadamer:** the *Truth and Method* quotations (tr. Weinsheimer and Marshall, 2004) are unchecked.
+- **Galileo:** Collingwood's "nothing is scientifically knowable except what is measurable" (*The Idea of Nature*, 1945) is unchecked.
+- **Gastaldi:** "a simplified version of the classic structuralist hypothesis…" ("The Calculus of Language") and the *Notices of the AMS* quotation: both sources are open but blocked automated reading; a browser check settles them.
+- **Garfield:** the *New York Times* quotations are unchecked (paywall).
+- **Ghiselin:** "Mayr later adopted the individuality thesis and noted its compatibility with the biological species concept": the source is unnamed, and Mayr (1987) may argue against "individual" (he proposed "population"). Check before routing.
+- **J. Gibson:** "points both ways" and "resonate": the 1979 book.
+- **Elsewhere:** the Frege 1892 link goes to a personal archive.org transcription, not the journal scan the entry names.
+
