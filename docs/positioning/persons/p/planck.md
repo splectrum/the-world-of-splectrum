@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-05-27
+lastmod: 2026-12-22
 title: "Max Planck (1858–1947)"
 description: "Max Planck, German physicist, showed in resolving the ultraviolet catastrophe that energy comes in quanta, the origin of quantum physics."
 ---
@@ -23,7 +23,7 @@ Planck remained in Germany through the Nazi period. He met Hitler in 1933 to app
 
 **The ultraviolet catastrophe.** Classical physics predicts that a heated body radiates energy across all frequencies, with the energy per frequency increasing without limit toward the ultraviolet — an absurd result known as the ultraviolet catastrophe (or the Rayleigh-Jeans catastrophe, after the physicists whose classical calculation produced it). The prediction follows from the equipartition theorem: in classical statistical mechanics, every mode of oscillation receives an equal share of the available energy, and there are infinitely many high-frequency modes. The result contradicts observation: real heated bodies radiate a spectrum that peaks at a wavelength determined by their temperature and falls off at both high and low frequencies.
 
-**Planck's law** (1900). Planck derived a radiation formula that matched the observed spectrum exactly. The mathematical trick: he assumed that the energy of each oscillator in the heated body is not continuous but restricted to discrete values — integer multiples of a fundamental unit *hν*, where *ν* is the frequency of oscillation and *h* is a new constant, Planck's constant. The assumption was initially a formal device — Planck called it "an act of desperation" — intended to fix the mathematics, not to make a physical claim. But the discrete energy levels could not be removed without destroying the agreement with experiment.
+**Planck's law** ([1900](#planck-1900)). Planck derived a radiation formula that matched the observed spectrum exactly. The mathematical trick: he assumed that the energy of each oscillator in the heated body is not continuous but restricted to discrete values — integer multiples of a fundamental unit *hν*, where *ν* is the frequency of oscillation and *h* is a new constant, Planck's constant. The assumption was initially a formal device — Planck called it "an act of desperation" — intended to fix the mathematics, not to make a physical claim. But the discrete energy levels could not be removed without destroying the agreement with experiment. Radiation theory is treated in [*Vorlesungen über die Theorie der Wärmestrahlung*](#planck-1906) (*Lectures on the Theory of Heat Radiation*, 1906).
 
 **Planck's constant (*h*).** The fundamental constant of quantum physics: *h* ≈ 6.626 × 10⁻³⁴ J·s. Its dimensions are energy × time (action), and it sets the scale at which quantum effects become significant. At macroscopic scales, *h* is so small that quantum discreteness is invisible — energy appears continuous. At atomic scales, it dominates. The constant appears in [Heisenberg](/positioning/persons/h/heisenberg/)'s uncertainty principle (Δx · Δp ≥ ℏ/2, where ℏ = h/2π), in the Schrödinger equation, in the photoelectric effect, and in the [Boltzmann](/positioning/persons/b/boltzmann/)-Planck relation for entropy (S = k_B ln Ω, where Boltzmann's constant k_B was first determined precisely by Planck from his radiation formula).
 
@@ -31,9 +31,9 @@ Planck remained in Germany through the Nazi period. He met Hitler in 1933 to app
 
 ## The reluctant revolutionary
 
-Planck did not intend a revolution. His intellectual commitments were conservative: he believed in the absolute validity of the second law of thermodynamics, in the continuity of physical processes, and in the existence of objective physical reality independent of observation. The quantum hypothesis violated the second of these commitments, and Planck spent years attempting to derive his radiation law without it.
+Planck did not intend a revolution. His intellectual commitments were conservative: he believed in the absolute validity of the second law of thermodynamics, in the continuity of physical processes, and in the existence of objective physical reality independent of observation. The quantum hypothesis violated the second of these commitments, and Planck spent years attempting to derive his radiation law without it. His Leiden lecture ["Die Einheit des physikalischen Weltbildes"](#planck-1908) ("The unity of the physical world picture", 1908) set out the philosophical commitments: realism, determinism, the unity of physics.
 
-He initially treated the energy quantisation as a property of the oscillators in the heated body (a peculiarity of the emission mechanism) rather than of radiation itself. It was [Einstein](/positioning/persons/e/einstein/) who drew the radical consequence: in his 1905 paper on the photoelectric effect, Einstein proposed that light itself comes in quanta (later called photons) — that quantisation is a property of the electromagnetic field, not just of matter. Planck resisted this step for over a decade. When nominating Einstein for the Prussian Academy in 1913, Planck praised his work but noted apologetically: "That he may sometimes have missed the target in his speculations, as, for example, in his hypothesis of light-quanta, cannot really be held too much against him." Planck's reluctance was shared by many physicists of his generation. The photoelectric effect, Compton scattering (1923), and the eventual development of quantum electrodynamics all confirmed that light is quantised.
+He initially treated the energy quantisation as a property of the oscillators in the heated body (a peculiarity of the emission mechanism) rather than of radiation itself. It was [Einstein](/positioning/persons/e/einstein/) who drew the radical consequence: in his [1905 paper on the photoelectric effect](#einstein-1905), Einstein proposed that light itself comes in quanta (later called photons) — that quantisation is a property of the electromagnetic field, not just of matter. Planck resisted this step for over a decade. When nominating Einstein for the Prussian Academy in 1913, Planck praised his work but noted apologetically: "That he may sometimes have missed the target in his speculations, as, for example, in his hypothesis of light-quanta, cannot really be held too much against him." Planck's reluctance was shared by many physicists of his generation. The photoelectric effect, Compton scattering (1923), and the eventual development of quantum electrodynamics all confirmed that light is quantised.
 
 The conservatism is not a failing but a structural feature of the discovery. Planck's constant was introduced not by a visionary who saw where physics was heading but by a careful, traditional physicist who was forced by the mathematics into a conclusion he did not want. The revolution happened despite its originator's intentions.
 
@@ -41,9 +41,9 @@ The uncertainty principle (Heisenberg, 1927), the wave equation (Schrödinger, 1
 
 ---
 
-## Key works
+## References
 
-- Planck, M., "Zur Theorie des Gesetzes der Energieverteilung im Normalspectrum" ("On the theory of the distribution law of the normal spectrum"), *Verhandlungen der Deutschen Physikalischen Gesellschaft* 2 (1900) — the quantum hypothesis
-- *Vorlesungen über die Theorie der Wärmestrahlung* (*Lectures on the Theory of Heat Radiation*, Barth, 1906; 2nd ed. 1913) — the systematic treatment of radiation theory
-- Planck, M., "Die Einheit des physikalischen Weltbildes" ("The unity of the physical world picture"), lecture at Leiden (1908) — the philosophical commitments: realism, determinism, the unity of physics
-- *Wissenschaftliche Selbstbiographie* (*Scientific Autobiography*, Barth, 1948, posthumous) — the intellectual trajectory in Planck's own words
+- <span id="einstein-1905"></span>**[Einstein, Albert](/positioning/persons/e/einstein/)** (1905). [Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt](https://doi.org/10.1002/andp.19053220607). *Annalen der Physik* 17(6): 132–148. English: "On a heuristic point of view concerning the production and transformation of light".
+- <span id="planck-1900"></span>**Planck, Max** (1900). Zur Theorie des Gesetzes der Energieverteilung im Normalspectrum. *Verhandlungen der Deutschen Physikalischen Gesellschaft* 2: 237–245.
+- <span id="planck-1906"></span>**Planck, Max** (1906). [*Vorlesungen über die Theorie der Wärmestrahlung*](https://archive.org/details/uberdietheoewarm00planrich). Leipzig: Johann Ambrosius Barth.
+- <span id="planck-1908"></span>**Planck, Max** (1908). Die Einheit des physikalischen Weltbildes. Lecture at Leiden.

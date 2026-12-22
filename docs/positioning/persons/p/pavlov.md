@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-06-28
+lastmod: 2026-12-22
 title: "Ivan Pavlov (1849–1936)"
 description: "Ivan Pavlov, Russian physiologist and Nobel laureate for digestion, whose study of the conditioned reflex became a foundation of behavioural science."
 ---
@@ -15,13 +15,13 @@ description: "Ivan Pavlov, Russian physiologist and Nobel laureate for digestion
 
 ## The physiology of digestion
 
-Pavlov's reputation, and his 1904 [Nobel Prize in Physiology or Medicine](https://www.nobelprize.org/prizes/medicine/1904/pavlov/biographical/), rest first on **digestion**, not conditioning — a fact the later fame tends to obscure. His central methodological achievement was the *chronic experiment*: studying a conscious, functioning animal over long periods rather than through acute terminal surgery. He devised the *sham feeding* technique, surgically diverting the oesophagus so that food was swallowed but never reached the stomach, isolating pure reflex secretion; and the *Pavlov pouch*, a surgically isolated pocket of the stomach with a permanent opening, which let him observe digestive secretion in a healthy animal across time. With these he established the **nervous control of digestive secretion** — that the nervous system orchestrates the digestive glands. *The Work of the Digestive Glands* (1897) gathered this research and made him an internationally recognised physiologist in his own right.
+Pavlov's reputation, and his 1904 [Nobel Prize in Physiology or Medicine](https://www.nobelprize.org/prizes/medicine/1904/pavlov/biographical/), rest first on **digestion**, not conditioning — a fact the later fame tends to obscure. His central methodological achievement was the *chronic experiment*: studying a conscious, functioning animal over long periods rather than through acute terminal surgery. He devised the *sham feeding* technique, surgically diverting the oesophagus so that food was swallowed but never reached the stomach, isolating pure reflex secretion; and the *Pavlov pouch*, a surgically isolated pocket of the stomach with a permanent opening, which let him observe digestive secretion in a healthy animal across time. With these he established the **nervous control of digestive secretion** — that the nervous system orchestrates the digestive glands. [*The Work of the Digestive Glands*](#pavlov-1897) (1897) gathered this research and made him an internationally recognised physiologist in his own right.
 
 ---
 
 ## The conditioned reflex
 
-The conditioning work grew directly out of the digestion experiments. Pavlov noticed that his dogs salivated not only at food but at its anticipation — the sight of the bowl, the approach of the attendant — responses he called "psychic secretions." Rather than set them aside as beyond objective study, he resolved to investigate them rigorously, and that reorientation occupied the last three decades of his life.
+The conditioning work grew directly out of the digestion experiments. Pavlov noticed that his dogs salivated not only at food but at its anticipation — the sight of the bowl, the approach of the attendant — responses he called "psychic secretions." Rather than set them aside as beyond objective study, he resolved to investigate them rigorously, and that reorientation occupied the last three decades of his life. The conditioning research is set out in [*Conditioned Reflexes*](#pavlov-1927) (1927, translated by G. V. Anrep).
 
 **The terms.** A natural, unlearned reflex — food producing salivation — is the *unconditioned stimulus* and *unconditioned response*. When a neutral stimulus is repeatedly paired with the food, it comes to elicit salivation on its own: the *conditioned stimulus* and *conditioned response*. (Pavlov's Russian is closer to "conditional" and "unconditional"; the English terms became standard in translation.) The familiar image of "Pavlov's bell" is partly myth — he more often used a metronome, a buzzer, or other precisely controllable stimuli.
 
@@ -43,9 +43,7 @@ The animal experimentation — the surgical fistulas and oesophageal diversions,
 
 ---
 
-## Key works
+## References
 
-- *The Work of the Digestive Glands* (1897) — the digestion research behind the Nobel Prize
-- "The Importance of the Nervous System in the Life Manifestations of Organisms" (Nobel lecture, 1904)
-- [*Conditioned Reflexes*](https://en.wikipedia.org/wiki/Classical_conditioning) (1927, translated by G.V. Anrep) — the systematic account of the conditioning research
-- *Lectures on Conditioned Reflexes* (1928) — the pedagogical summary
+- <span id="pavlov-1897"></span>**Pavlov, Ivan** (1897). Lectures on the work of the digestive glands, in Russian. English: [*The Work of the Digestive Glands*](https://archive.org/details/workofdigestiveg00pavluoft), tr. W. H. Thompson. London: Charles Griffin, 1902.
+- <span id="pavlov-1927"></span>**Pavlov, Ivan** (1927). [*Conditioned Reflexes: An Investigation of the Physiological Activity of the Cerebral Cortex*](https://archive.org/details/conditioned-reflexes-an-investigation-of-the-physiological-activity-of-the-cerebral-cortex), tr. G. V. Anrep. London: Oxford University Press.
