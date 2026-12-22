@@ -2,12 +2,12 @@
 
 Jules, 2026-12-21: extra usage until the free reset on Friday morning, so Thursday runs as many tasks as possible. Pilots on Tuesday morning (2026-12-22), after the language work in progress; their briefs and batch lists are written here before Thursday, so Thursday is pure execution. No scheduled jobs: Jules opens the session. Every batch gets its own cold review; commits on Jules's word.
 
-**Where it stands (2026-12-22, after the language round was committed and deployed, ddfeb0c):** next is the pilots, not yet started:
-Pilots needed for the unattended run: References and one new person page end to end; the Subjects pilot belongs with the collaborative part.
-
-1. **References pilot (done 2026-12-22):** three person pages and one subject page converted to the References rule (`process/page-structure.md`; Key works dissolved into References, names tied to works routed through entries). One page run on Fable 5.2 and one on Opus 5.5, to settle the model for the sweep. Jules checks the result; then the brief and the batch list (about 12–15 batches, disjoint files) are written into section 2.
-2. **Subjects pilot (done 2026-12-22; restructure done):** the index design (how `/positioning/subjects/` reads a summary from each subject's front matter; meta subjects first; the A–Z folded like the persons index) and three or four subjects with their summary in front matter, used as index entry and page opening. Jules checks; then brief and batches into section 1.
-3. Then the briefs for housekeeping (section 3) and the person pages (section 7: research note per person, cold check, page, review, ripple) and the cloud briefs (sections 4 and 5).
+**Where it stands (2026-12-22, evening; last commit 35e4a69):** everything ahead of Thursday is done and committed; nothing of today is deployed yet.
+- Pilots done: References (Saussure on Fable, Democritus on Opus; rules in `process/page-structure.md`, Detailed rules), new person page (Davidson, with its ripple), deep research (Language).
+- Run ahead: deep research on all eight meta subjects (section 8), the subjects restructure (section 1), the subjects audit and missing-subjects report (filed, `plan/improvement-reports/`).
+- Briefs ready: References (section 2), new person pages (section 7, priority order), link check (section 4, cloud), full-site review (section 5, cloud, with Part 0 project context and Part 3 plan review).
+- Deploy (Jules): after References and the subjects restructure, together; today's undeployed changes go with them (Davidson, the two pilot pages, the glossary *Metalanguage* entry, *Language types → Formal*, the subjects restructure). Friday after the site review is the suggested moment.
+- **Thursday starts with:** the References batches (section 2) and the new-person research notes (section 7) side by side; commits per batch are authorised for the unattended run.
 
 ## Order on the day (Jules, 2026-12-22)
 
