@@ -16,7 +16,8 @@ Local (Jules, 2026-12-21): the subjects restructure, References and housekeeping
 3. **Persons: housekeeping.**
 4. **Link check** and 5. **full-site cold review**: Thursday night, in the cloud (Jules, 2026-12-21), after the day's batches are committed and pushed, so both see the new state. Both are read-only and each writes one report file; their fixes are applied locally afterwards.
 6. **New person pages:** the strong candidates (section 7), new files, so they can run beside the persons batches; the ripple (linking them from the pages that name them) after the subjects and References batches, so it doesn't collide.
-7. **Optional:** the AI research rounds, if quota remains.
+7. **Deep research on the meta subjects** (section 8): one run at a time, beside the sweeps (read-only, writes captures to `submissions/`).
+8. **Optional:** the AI research rounds, if quota remains.
 
 The language subsections (philosophy of language, formal languages and computing, mathematics) run beside these if not finished before; they touch other files.
 
@@ -68,3 +69,13 @@ From `plan/person-housekeeping/candidates.md`. Jules, 2026-12-22: the strong can
 - **Strands to be built (24):** Heaviside; Zurek, Zeh, David Wallace, Fuchs; McTaggart, Hutton, Huw Price; Parmenides; Haraway, Fleck, Longino; Schutz, Scheler; Vernadsky, Oparin, Robert Rosen; Andy Clark; Williamson; Tajfel, Bowlby, Benedict Anderson; McCarthy; Naur.
 
 Slugs that clash with existing pages: David Wallace (`wallace` is A. R. Wallace), Andy Clark (`clark` is James Clark), Huw Price (`price` is George Price), Benedict Anderson (`anderson` is Philip Anderson); Robert Rosen (Nathan and Walter G. Rosen are named on the site). Each: a research note (`submissions/`, one agent per person) with its cold check, the page in the person template (`process/page-structure.md`; born with References, not Key works), a cold review; then the ripple: the pages that name them link to the new page (reference entries swap the Wikipedia link for the person page). For the 24 whose subject is not built yet, the page stands on its own and the subject links to it when it is built. Names leave the candidates list as their pages are built. Order: the 13, then the 7, then the 24, so the language work's ripple lands first. Brief and batches: after the pilot on 2026-12-22.
+
+## 8. Deep research on the meta subjects (Jules, 2026-12-22: an ideal Thursday activity)
+
+The `/deep-research` skill (several research agents across many sources, one narrative report), given one meta subject at a time. Its output is a capture in `submissions/` for discussion, never page backing: anything built from it goes through the researcher and a cold check, and what to take up is decided with Jules (the arrangement follows SPLectrum's view; a field-side report cannot settle it).
+
+- **Coverage checks on the six built meta subjects:** Language first (best known, so the report's quality can be judged), then Cognition, Life, Evolution, Emergence, Metaphilosophy. Input: the hub and its pages (public on splectrum.world). Ask: map the field as its own surveys present it; what it covers that the meta subject does not; where the arrangement or weighting differs from the field's own; missing figures and debates; any lean in the selection.
+- **Scoping two planned meta subjects:** AI (next in *Why a cathedral*) and Time (Jules, 2026-12-22: Belonging and Vocabularies left out). Input: the plan file (`plan/ai/ai-meta-subject.md`, `plan/time/time-meta-subject.md`). Ask: map the territory, its fields and principal figures, to scope what to build.
+
+Eight runs: Language, Cognition, Life, Evolution, Emergence, Metaphilosophy, AI, Time. Token-heavy; Language first decides whether the rest are worth running.
+
