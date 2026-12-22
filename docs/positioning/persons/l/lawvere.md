@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-19
+lastmod: 2026-12-22
 title: "F. William Lawvere (1937–2023)"
 description: "American mathematician of categorical foundations: the elementary theory of the category of sets, elementary topos theory, and conceptual mathematics."
 ---
@@ -37,6 +37,8 @@ Lawvere proposed that category theory can serve as the foundation of mathematics
 
 Lawvere regarded adjoint functors — pairs of functors standing in a specific relationship (one "freely generates," the other "forgets") — as the most fundamental concept in mathematics. Many familiar mathematical constructions are instances of adjointness: free groups, tensor products, Stone-Čech compactifications, limits and colimits themselves. Lawvere argued that adjointness is the categorical expression of conceptual duality — the mathematical form of the relationship between a concept and its dual.
 
+In "Adjointness in Foundations" (1969) he wrote that mathematics "seems to involve in an essential way two dual aspects, which we may call the Formal and the Conceptual … Thus the Conceptual is in a certain sense the subject matter of the Formal". Foundations, itself part of mathematics, partakes of the duality: its formal aspect gave rise to logic, while "the search for universals has also taken a conceptual turn in the form of Category Theory".
+
 The signature demonstration of conceptual mathematics is Lawvere's fixed-point theorem (1969, "Diagonal Arguments and Cartesian Closed Categories"). Lawvere showed that Cantor's diagonal argument, Russell's paradox, Gödel's incompleteness theorem, Tarski's undefinability of truth, and the halting problem are all instances of a single categorical fixed-point statement in a cartesian closed category. One theorem behind a family of diagonal arguments that had looked unrelated — the result is among Lawvere's most celebrated and exemplifies what conceptual clarification through category theory means in practice.
 
 The "conceptual mathematics" programme was Lawvere's broader vision: that categorical thinking provides not merely a language for mathematics but a mode of conceptual clarification applicable beyond mathematics — to physics, to logic, and to philosophy. The physics application was developed through synthetic differential geometry — a topos-based framework (the Kock-Lawvere axiom) that rehabilitates nilpotent infinitesimals, making infinitesimal reasoning rigorous within the internal logic of a well-adapted topos. The framework bridges Lawvere's topos work and his categorical treatment of continuum mechanics and thermodynamics. *Conceptual Mathematics: A First Introduction to Categories* (1997, with [Stephen Schanuel](https://en.wikipedia.org/wiki/Stephen_Schanuel)) presented the categorical perspective at an introductory level, arguing that the basic concepts (sets, functions, composition, isomorphism) are more natural starting points for mathematics than the set-theoretic primitives of standard foundations.
@@ -47,6 +49,7 @@ The "conceptual mathematics" programme was Lawvere's broader vision: that catego
 
 - Lawvere, F. W., *Functorial Semantics of Algebraic Theories*, PhD thesis, Columbia University (1963; reprinted *Theory and Applications of Categories* 5, 2004) — algebraic theories as categories
 - Lawvere, F. W., "An Elementary Theory of the Category of Sets," *Proceedings of the National Academy of Sciences* 52 (1964) — ETCS
+- Lawvere, F. W., "Adjointness in Foundations," *Dialectica* 23 (1969; reprinted *Reprints in Theory and Applications of Categories* 16, 2006) — the formal–conceptual duality
 - Lawvere, F. W., "Diagonal Arguments and Cartesian Closed Categories," *Lecture Notes in Mathematics* 92 (1969) — the fixed-point theorem unifying diagonal arguments
 - Lawvere, F. W., "Quantifiers and Sheaves," *Actes du Congrès International des Mathématiciens, Nice* (1970) — elementary toposes, categorical logic
 - Lawvere, F. W., "The Category of Probabilistic Mappings, With Applications to Stochastic Processes, Statistics, and Pattern Recognition" (1962; Lawvere Archive, 2025) — random processes as arrows

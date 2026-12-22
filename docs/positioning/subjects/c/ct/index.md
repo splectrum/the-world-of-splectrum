@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-19
+lastmod: 2026-12-22
 title: "Category Theory"
 description: "The branch of mathematics that studies structure through relationships: what it is, enriched and higher categories, probability, language, where it lives."
 ---
@@ -51,4 +51,4 @@ Category theory is now a common tool across mathematics and theoretical computer
 
 **Applied category theory.** The field describes itself as efforts "to transport the ideas of category theory from mathematics to other disciplines in science, engineering, and industry". It has an annual conference (since Leiden, 2018), the journal *Compositionality* (from 2019), the Topos Institute (founded by Fong and Spivak in Berkeley, 2019), and Fong and Spivak's textbook *An Invitation to Applied Category Theory: Seven Sketches in Compositionality* (2019), which pairs databases, co-design and electric circuits with categorical structures such as [enrichment](/positioning/subjects/c/ct/enriched-category-theory/) and toposes. Its models include epidemiological stock-and-flow models and biochemical reaction networks.
 
-**Philosophy.** The *Stanford Encyclopedia of Philosophy* asks whether category theory is an alternative to set theory as a foundation, "or whether it is foundational in a different sense altogether"; it judges the autonomy of categorical foundations no longer questioned and their philosophical justification the open issue. Whether category theory gives a framework for mathematical structuralism is disputed between Geoffrey Hellman (2003), who objected that purely structural objects cannot be located, and Steve Awodey and Colin McLarty, who replied in 2004.
+**Philosophy.** The *Stanford Encyclopedia of Philosophy* entry, by Jean-Pierre Marquis, opens on what category theory is: "At minimum, it is a powerful language, or conceptual framework". For about fifteen years after Eilenberg and Mac Lane's 1945 paper, it recounts, the theory was "a convenient language"; it "became more than a convenient language" with Grothendieck's abelian categories (1957) and the spread of adjoint functors after Kan (1958). The entry asks whether category theory is an alternative to set theory as a foundation, "or whether it is foundational in a different sense altogether"; it judges the autonomy of categorical foundations no longer questioned and their philosophical justification the open issue. Whether category theory gives a framework for mathematical structuralism is disputed between Geoffrey Hellman (2003), who objected that purely structural objects cannot be located, and Steve Awodey and Colin McLarty, who replied in 2004.

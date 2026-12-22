@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-07-17
+lastmod: 2026-12-21
 title: "Noam Chomsky (1928–)"
 description: "Noam Chomsky, founder of generative linguistics: language as a biological property of mind, universal grammar, the poverty of the stimulus, politics."
 ---
@@ -29,7 +29,7 @@ description: "Noam Chomsky, founder of generative linguistics: language as a bio
 
 **The lexicon and the origin of the faculty.** Two positions of his later work sit apart from the syntactic theory. He holds that lexical concepts are too complex to have been drawn from experience and so must in substance already be present, triggered rather than learned — extending the claim even to words like *carburetor* — a view that goes further than most nativists follow. And with Robert Berwick (*Why Only Us*, 2016) he argues that the faculty arose suddenly rather than gradually, through a chance rewiring, and that language is primarily an instrument of thought with communication a secondary use — a position contested by nativists who hold grammar to be a gradual adaptation for communication. Both disputes are taken up on the [nativism](/positioning/subjects/n/nativism/) page.
 
-**The Chomsky hierarchy.** His work in formal language theory — the *Chomsky hierarchy* classifying formal languages (regular, context-free, context-sensitive, recursively enumerable) by generative power — became foundational to theoretical computer science and the theory of computation, a reach well beyond linguistics.
+**The Chomsky hierarchy.** In "Three models for the description of language" (1956) Chomsky argued that "English is not a finite-state language": its nested dependencies (*if … then*, *either … or*) have "mirror image properties" that no finite-state process can produce, while phrase structure succeeds "only when limited to a small subset of simple sentences" — hence transformations. The idea of ranking grammars by generative power, first set out there and developed with [Marcel-Paul Schützenberger](https://en.wikipedia.org/wiki/Marcel-Paul_Sch%C3%BCtzenberger) (1963), became the *Chomsky hierarchy*: regular, context-free, context-sensitive and recursively enumerable languages, matched by finite-state automata, pushdown automata, linear-bounded automata and [Turing](/positioning/persons/t/turing/) machines. It became foundational to theoretical computer science and the theory of computation, a reach well beyond linguistics. Where natural languages sit in it was argued over. After 1956, as Stuart Shieber (1985) tells it, the common view was that context-free grammars were too restrictive for natural languages; work on context-free phrase-structure syntax reopened the question, and Shieber, from the case-marked cross-serial clauses of Swiss German, gave "a formal proof of the weak non-context-freeness of Swiss German". [Aravind Joshi](https://en.wikipedia.org/wiki/Aravind_Joshi) (1985) held that the power of his tree-adjoining grammars "is only slightly more than that of context-free grammars (CFGs) in what appears to be just the right way". Grammars of this kind are called *mildly context-sensitive*, a term credited to Joshi; the class has no generally accepted formal definition. The story is told on [Natural and formal languages](/positioning/subjects/l/language/formal-languages/natural-and-formal-languages/).
 
 ---
 

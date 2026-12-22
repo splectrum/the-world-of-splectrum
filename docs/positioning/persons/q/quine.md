@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-16
+lastmod: 2026-12-21
 title: "Willard Van Orman Quine (1908–2000)"
 description: "Willard Van Orman Quine, American philosopher, rejected two dogmas of empiricism for a web of belief and argued that translation is indeterminate."
 ---
@@ -31,7 +31,11 @@ The positive alternative is **holism**: the unit of empirical significance is no
 
 *Word and Object* (1960) develops the **indeterminacy of [translation](/positioning/subjects/t/translation-theory/)**: given all possible evidence (the totality of speech dispositions of a linguistic community), there is no fact of the matter about which translation of a foreign language is the correct one. Multiple incompatible translation manuals can fit all the evidence equally well. This is not a practical limitation (translation is hard) but a principled indeterminacy (there is no fact to be right about). [Davidson](https://plato.stanford.edu/entries/davidson/) took the indeterminacy of translation in a different direction — radical interpretation rather than radical translation.
 
-The consequence is **ontological relativity** — what there is (the ontology of a theory) is relative to a background language. "To be is to be the value of a variable," Quine's famous slogan, means that ontological commitments are read off from the variables a theory quantifies over. The criterion builds on [Bertrand Russell](/positioning/persons/r/russell/)'s theory of descriptions, by which, Quine argued in "On What There Is" (1948), any name can be recast as a description, leaving only bound variables to refer. But since translation between theories is indeterminate, ontology is not absolute but always relative to a choice of interpretive framework.
+The *Stanford Encyclopedia*'s Quine entry (Hylton and Kemp 2023) separates two kinds. The **indeterminacy of reference**, also called the inscrutability of reference or ontological relativity, concerns what single terms pick out; in the example of *Word and Object*, the native's "gavagai" may be rendered "rabbit" or "undetached rabbit part". Quine held, as the entry quotes him (1986), that the argument from proxy functions amounts to a "trivial proof" of it. The **holophrastic indeterminacy** concerns the import of whole sentences; for it "there is also nothing resembling a proof; in some late works, indeed, Quine refers to it as a 'conjecture'". Quine's criterion was behavioural: "Success in communication is judged by smoothness of conversation, by frequent predictability of verbal and nonverbal reactions, and by coherence and plausibility of native testimony" (1990), as the entry quotes it. Some philosophers, the entry reports, hold the idea absurd or an extreme scepticism about whether we ever understand one another, [Searle](/positioning/persons/s/searle/) (1987) among them; [Dagfinn Føllesdal](https://en.wikipedia.org/wiki/Dagfinn_F%C3%B8llesdal) (1990) replied.
+
+In its wider sense the relativity reaches ontology: what there is (the ontology of a theory) is relative to a background language. "To be is to be the value of a variable," Quine's famous slogan, means that ontological commitments are read off from the variables a theory quantifies over. The criterion builds on [Bertrand Russell](/positioning/persons/r/russell/)'s theory of descriptions, by which, Quine argued in "On What There Is" (1948), any name can be recast as a description, leaving only bound variables to refer. But since translation between theories is indeterminate, ontology is not absolute but always relative to a choice of interpretive framework.
+
+Quine, and separately [Putnam](/positioning/persons/p/putnam/), argued from the criterion to mathematics. Mathematics is so bound into physical theory that, in Colyvan's words in the *Stanford Encyclopedia* (2023), "it is hard to imagine how theories such as quantum mechanics and general relativity could even be stated without employing a substantial amount of mathematics"; since we are committed to what our best theories quantify over, the argument runs, we are committed to mathematical entities. The argument is known as the Quine–Putnam indispensability argument.
 
 ---
 

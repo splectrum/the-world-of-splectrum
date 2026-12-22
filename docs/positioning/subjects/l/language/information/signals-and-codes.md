@@ -1,11 +1,11 @@
 ---
 layout: default
-lastmod: 2026-12-20
+lastmod: 2026-12-21
 title: "Signals and Codes"
 description: "Signals and codes without words: Shannon's channel, signalling games, function and information, cells measured in bits, the genetic code's arbitrariness."
 ---
 
-[Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Language](/positioning/subjects/l/language/) > Signals and codes
+[Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Language](/positioning/subjects/l/language/) > [Information and communication theory](/positioning/subjects/l/language/information/) > Signals and codes
 
 # Signals and Codes
 

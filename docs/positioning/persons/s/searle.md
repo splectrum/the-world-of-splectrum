@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-10-12
+lastmod: 2026-12-21
 title: "John Searle (1932–2025)"
 description: "John Searle's speech act theory, the Chinese Room argument against strong AI, and his account of social reality built from collective intentionality."
 ---
@@ -15,7 +15,7 @@ description: "John Searle's speech act theory, the Chinese Room argument against
 
 ## Key concepts
 
-**Speech act theory.** Building on Austin, Searle gave a systematic account of the *illocutionary act* — the act performed *in* saying something (asserting, promising, ordering, apologising). Utterances are governed by constitutive rules, and Searle classified illocutionary acts into a small set of types (assertives, directives, commissives, expressives, declarations) sorted by their direction of fit between words and world. *Speech Acts* (1969) made this the standard framework for the field.
+**Speech act theory.** Building on Austin, Searle gave a systematic account of the *illocutionary act* — the act performed *in* saying something (asserting, promising, ordering, apologising). In *Speech Acts* (1969) utterances are governed by constitutive rules: speech acts are "acts characteristically performed by uttering sentences in accordance with these sets of constitutive rules", as the *Stanford Encyclopedia*'s Speech Acts entry quotes it. In "A taxonomy of illocutionary acts" (1975) he criticised Austin's five classes and offered his own (assertives, directives, commissives, expressives, declarations), with the direction of fit between words and world among the criteria that sort them.
 
 **The Chinese Room.** Searle's best-known argument (1980), directed against "strong AI" — the thesis that a suitably programmed computer would thereby have a mind. Imagine a person who knows no Chinese, sealed in a room, manipulating Chinese symbols by following an English rulebook well enough to produce answers indistinguishable from a native speaker's. The person passes the test that [Alan Turing](/positioning/persons/t/turing/) had proposed for machine intelligence (1950) yet understands nothing; the symbols have syntax but no semantics. Searle concludes that running a program is never by itself sufficient for understanding — *syntax does not suffice for semantics*. The argument provoked a large literature of replies (the systems reply, the robot reply) and Searle's rejoinders.
 
@@ -35,7 +35,8 @@ His account of consciousness draws the parallel objection from both sides. Reduc
 
 ## Key works
 
-- [*Speech Acts: An Essay in the Philosophy of Language*](https://en.wikipedia.org/wiki/Speech_Acts_(book)) (1969) — the systematic theory of illocutionary acts
+- [*Speech Acts: An Essay in the Philosophy of Language*](https://en.wikipedia.org/wiki/Speech_Acts_(book)) (1969) — the systematic theory of illocutionary acts and their constitutive rules
+- "A taxonomy of illocutionary acts" (1975), in Keith Gunderson (ed.), *Language, Mind and Knowledge* — the five classes of illocutionary act; a related article, ["A classification of illocutionary acts"](https://doi.org/10.1017/S0047404500006837), *Language in Society* (1976)
 - *Intentionality: An Essay in the Philosophy of Mind* (1983) — intentionality as the mark of the mental
 - *The Rediscovery of the Mind* (1992) — biological naturalism and the critique of computationalism
 - *The Construction of Social Reality* (1995) — status functions, collective intentionality, institutional facts

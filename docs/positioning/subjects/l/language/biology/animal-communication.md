@@ -1,11 +1,11 @@
 ---
 layout: default
-lastmod: 2026-12-20
+lastmod: 2026-12-21
 title: "Animal Communication"
 description: "Animal communication and the word language: the bee dance and the dispute over its use, birdsong, calls that combine, sperm whale codas, and duality."
 ---
 
-[Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Language](/positioning/subjects/l/language/) > Animal communication
+[Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Language](/positioning/subjects/l/language/) > [Biology](/positioning/subjects/l/language/biology/) > Animal communication
 
 # Animal Communication
 

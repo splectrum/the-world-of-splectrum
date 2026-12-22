@@ -9,7 +9,7 @@ description: "The features proposed as defining language: Hockett's design featu
 
 # What Makes a Language
 
-When a field asks whether something is a language, it reaches for a list of features or for one or two features taken as decisive. The best-known list is a linguist's, written to compare human language with [animal communication](/positioning/subjects/l/language/animal-communication/); the single features come from linguistics and from the study of the mind. Several have been tested against real cases; sign languages, human languages without sound, are the case followed here.
+When a field asks whether something is a language, it reaches for a list of features or for one or two features taken as decisive. The best-known list is a linguist's, written to compare human language with [animal communication](/positioning/subjects/l/language/biology/animal-communication/); the single features come from linguistics and from the study of the mind. Several have been tested against real cases; sign languages, human languages without sound, are the case followed here.
 
 ## Hockett's design features
 

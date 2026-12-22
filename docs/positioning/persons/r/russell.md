@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-10-27
+lastmod: 2026-12-21
 title: "Bertrand Russell (1872–1970)"
 description: "Russell built the analytical tradition on logic — Principia Mathematica, the theory of descriptions, and the conviction that philosophy should be precise."
 ---
@@ -15,7 +15,7 @@ description: "Russell built the analytical tradition on logic — Principia Math
 
 ## Key concepts
 
-**The theory of descriptions.** "The present King of France is bald" — a sentence that seems to refer to something that doesn't exist. Russell's solution: the sentence is not about a thing but contains a hidden logical structure — "there exists exactly one x such that x is King of France, and x is bald." Surface grammar misleads; logical form reveals. This became the model for analytical philosophy's method: analyse language to expose the underlying logic.
+**The theory of descriptions.** "The present King of France is bald" — a sentence that seems to refer to something that doesn't exist. Russell's solution, in ["On Denoting"](https://en.wikisource.org/wiki/On_Denoting) (1905), is that "denoting phrases never have any meaning in themselves, but that every proposition in whose verbal expression they occur has a meaning": the sentence "is not nonsense, since it is plainly false." On this reading the sentence is not about a thing but contains a hidden logical structure — "there exists exactly one x such that x is King of France, and x is bald." Surface grammar misleads; logical form reveals. This became the model for analytical philosophy's method: analyse language to expose the underlying logic. [P. F. Strawson](https://en.wikipedia.org/wiki/P._F._Strawson) replied in ["On Referring"](https://doi.org/10.1093/mind/LIX.235.320) (1950): the sentence presupposes that there is a king of France rather than asserting it, so when there is none an utterance of it is, in Peter Ludlow's Stanford Encyclopedia account (2022), "neither true nor false". Ludlow adds that "Strawson vacillated" between a gap in truth value and no proposition being expressed at all.
 
 **Logical atomism.** The world consists of atomic facts, and language mirrors them. Complex propositions are built from simpler ones, ultimately grounded in atomic propositions that directly correspond to atomic facts. This is the picture theory that Wittgenstein inherited in the *Tractatus* — and later abandoned.
 
@@ -42,7 +42,7 @@ Russell's programme assumed that language has a single logical form waiting to b
 - *A Critical Exposition of the Philosophy of Leibniz* (1900) — the Leibniz study; philosophy to begin with the analysis of propositions
 - [*The Principles of Mathematics*](https://en.wikipedia.org/wiki/The_Principles_of_Mathematics) (1903) — the logicist programme; classes, relations, the foundations
 - [*Principia Mathematica*](https://en.wikipedia.org/wiki/Principia_Mathematica) (1910–13, with Whitehead) — the formal derivation of mathematics from logic
-- [*On Denoting*](https://en.wikipedia.org/wiki/On_Denoting) (1905) — the theory of descriptions
+- ["On Denoting"](https://en.wikipedia.org/wiki/On_Denoting) (1905) — the theory of descriptions
 - [*The Problems of Philosophy*](https://en.wikipedia.org/wiki/The_Problems_of_Philosophy) (1912) — the accessible introduction; sense-data, universals, knowledge
 - *Our Knowledge of the External World* (1914) — the Lowell lectures; logic as the essence of philosophy
 - [*The Philosophy of Logical Atomism*](https://en.wikipedia.org/wiki/The_Philosophy_of_Logical_Atomism) (1918) — logical atomism, atomic facts, the structure of the world

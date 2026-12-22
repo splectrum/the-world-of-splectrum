@@ -89,5 +89,5 @@ Done 2026-12-19: `submissions/language-carrier-and-meaning-research.md`, with it
 
 ## 11. Animal communication (2026-12-20)
 
-- Built: *Animal communication* in the language meta subject (`/positioning/subjects/l/language/animal-communication/`), from `submissions/animal-communication-checks-research.md` (with its cold check) and the parent note §5. Cold-reviewed, fixes applied; the hub's biology paragraph, the Subjects index and *Beyond words* (two links down; the whale sentence now "have been described as") follow.
+- Built: *Animal communication* in the language meta subject (`/positioning/subjects/l/language/biology/animal-communication/`), from `submissions/animal-communication-checks-research.md` (with its cold check) and the parent note §5. Cold-reviewed, fixes applied; the hub's biology paragraph, the Subjects index and *Beyond words* (two links down; the whale sentence now "have been described as") follow.
 - For a later research round: referential alarm calls (vervets; semanticity); displacement in the bee dance; Hockett's cultural transmission connected to Dong 2023 and Arnon 2025; Klinedinst 2025 as a second critical voice; Rendell's critique of the whale claims (Science News 2025, CNN 2024) at source; Cartmill's first name (Erica, from memory).
