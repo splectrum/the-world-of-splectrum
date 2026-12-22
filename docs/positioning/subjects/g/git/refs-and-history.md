@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-05-29
+lastmod: 2026-12-22
 title: "Refs and history"
 description: "How Git turns objects into history: branches, HEAD and tags as refs, the commit graph, branching and merging, rewriting history, and the reflog."
 ---
@@ -21,12 +21,12 @@ A branch diverges by adding commits that share an ancestor with another branch; 
 
 ## Traversing and rewriting history
 
-History can be read with composable filters — by path, date, author, message, or even by the introduction of a piece of code. It can also be rewritten before sharing: `rebase` replays commits onto a new base; `commit --amend`, `cherry-pick`, and tools like `filter-repo` reshape, consolidate, or remove history. Rewriting changes commit hashes — a commit's identity includes its history — so it is a local operation done before exchange.
+History can be read with composable filters — by path, date, author, message, or even by the introduction of a piece of code. It can also be rewritten before sharing: `rebase` replays commits onto a new base; `commit --amend`, `cherry-pick`, and tools like `filter-repo` reshape, consolidate, or remove history. Rewriting changes commit hashes — a commit's identity includes its history — so it is a local operation done before exchange. [*Pro Git*](#chacon-2014) treats branching, merging, and rewriting in full.
 
 ## The reflog
 
 Git keeps a local log of every movement of every ref — the **reflog** — so that even commits dropped by a rewrite remain reachable for a time. It is a safety buffer: local, expiring, and not part of the shared history.
 
-## Sources
+## References
 
-- [Pro Git](https://git-scm.com/book) — branching, merging, and rewriting in full.
+- <span id="chacon-2014"></span>**Chacon, Scott** and Ben Straub (2014). [*Pro Git*](https://git-scm.com/book/en/v2), 2nd edition. Apress.

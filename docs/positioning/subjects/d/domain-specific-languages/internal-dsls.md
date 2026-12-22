@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-05-13
+lastmod: 2026-12-22
 title: "Internal DSLs"
 description: "Internal or embedded domain-specific languages, which live inside a host language's syntax: techniques, trade-offs, examples and the best host languages."
 ---
@@ -11,7 +11,7 @@ description: "Internal or embedded domain-specific languages, which live inside 
 
 An internal DSL (also called an embedded DSL) is a domain-specific language built inside a host language. It uses the host's syntax, parser, and tooling, but arranges them so that the resulting code reads as domain-specific rather than general-purpose. The DSL does not have its own grammar — its grammar is the host language's grammar, with strategic choices about which features to exploit and which to suppress.
 
-The term was popularised by [Martin Fowler](https://martinfowler.com/bliki/InternalDslStyle.html), though the practice is older. Lisp's macro system has been used to build embedded languages since the 1960s, and the Ruby community's embrace of internal DSLs in the 2000s brought the approach to wide attention.
+The term was popularised by [Martin Fowler](#fowler-2006), though the practice is older. Lisp's macro system has been used to build embedded languages since the 1960s, and the Ruby community's embrace of internal DSLs in the 2000s brought the approach to wide attention.
 
 ## Techniques
 
@@ -82,15 +82,13 @@ Not every language makes a good DSL host. The features that matter most are synt
 
 **Kotlin** — lambda-with-receiver, extension functions, operator overloading. Designed with DSL construction as an explicit goal; the [type-safe builders](https://kotlinlang.org/docs/type-safe-builders.html) documentation is part of the language's official guidance.
 
-**Haskell** — type classes, monadic do-notation, and a powerful type system that allows DSLs to be both expressive and statically checked. The academic home of embedded DSL research.
+**Haskell** — type classes, monadic do-notation, and a powerful type system that allows DSLs to be both expressive and statically checked. The academic home of [embedded DSL research](#hudak-1996).
 
 **Clojure and Lisp** — homoiconicity (code is data) and macro systems that allow compile-time code transformation. The oldest tradition of language-building-inside-a-language.
 
 **Groovy** — closures, operator overloading, and meta-object protocol. The original language of Gradle and a common choice for configuration DSLs in the Java ecosystem.
 
-## Sources
+## References
 
-- Fowler, M. (2010). *[Domain-Specific Languages](https://martinfowler.com/dsl.html)*. Addison-Wesley.
-- Fowler, M. [Internal DSL style](https://martinfowler.com/bliki/InternalDslStyle.html). martinfowler.com.
-- Ghosh, D. (2010). *DSLs in Action*. Manning.
-- Hudak, P. (1996). Building domain-specific embedded languages. *ACM Computing Surveys*, 28(4es), 196.
+- <span id="fowler-2006"></span>**[Fowler, Martin](https://en.wikipedia.org/wiki/Martin_Fowler_(software_engineer))** (2006). [Internal DSL style](https://martinfowler.com/bliki/InternalDslStyle.html). martinfowler.com, 24 October 2006.
+- <span id="hudak-1996"></span>**[Hudak, Paul](https://en.wikipedia.org/wiki/Paul_Hudak)** (1996). [Building domain-specific embedded languages](https://doi.org/10.1145/242224.242477). *ACM Computing Surveys* 28(4es): 196.

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-05-13
+lastmod: 2026-12-22
 title: "History of Domain-Specific Languages"
 description: "The history of domain-specific languages, from 1950s proto-DSLs and Unix small languages to the internal DSL renaissance and today's language workbenches."
 ---
@@ -21,7 +21,7 @@ Each began as domain-specific but grew toward general purpose as its user base e
 
 Two developments converged in the 1970s.
 
-[SQL](https://en.wikipedia.org/wiki/SQL) emerged from [Codd](https://en.wikipedia.org/wiki/Edgar_F._Codd)'s relational model (1970), implemented by [Chamberlin and Boyce](https://en.wikipedia.org/wiki/Raymond_Boyce) (1974) as a declarative query language. The user describes what data to retrieve; the engine decides how. SQL demonstrated that a DSL could be more than a restricted general-purpose language — it could be a fundamentally different kind of language, declarative rather than imperative, with its own semantics that bear no resemblance to the underlying execution.
+[SQL](https://en.wikipedia.org/wiki/SQL) emerged from [Codd](#codd-1970)'s relational model (1970), implemented by [Chamberlin and Boyce](#chamberlin-1974) (1974) as a declarative query language. The user describes what data to retrieve; the engine decides how. SQL demonstrated that a DSL could be more than a restricted general-purpose language — it could be a fundamentally different kind of language, declarative rather than imperative, with its own semantics that bear no resemblance to the underlying execution.
 
 Simultaneously, the Unix tradition produced a family of small focused languages: [Make](https://en.wikipedia.org/wiki/Make_(software)) ([Feldman](https://en.wikipedia.org/wiki/Stuart_Feldman), 1976) for build dependencies, [Awk](https://en.wikipedia.org/wiki/AWK) ([Aho, Weinberger, and Kernighan](https://en.wikipedia.org/wiki/AWK), 1977) for text processing, [Sed](https://en.wikipedia.org/wiki/Sed) for stream editing, [Lex](https://en.wikipedia.org/wiki/Lex_(software)) and [Yacc](https://en.wikipedia.org/wiki/Yacc) for lexer and parser generation. The Unix philosophy — small tools that do one thing well, composed through pipes — produced an ecosystem where domain-specific languages were the natural unit of design. Each tool defined its own input language; the shell glued them together.
 
@@ -29,7 +29,7 @@ The pattern of small focused languages around Unix is where DSL practice first b
 
 ## 1979–80 — Iverson's Turing Award lecture
 
-[Kenneth Iverson](https://en.wikipedia.org/wiki/Kenneth_E._Iverson)'s 1979 Turing Award lecture, *[Notation as a Tool of Thought](https://www.jsoftware.com/papers/tot.htm)* (published 1980), made the first major argument that programming-language design is part of a wider history of notation. Iverson drew on [Cajori](https://en.wikipedia.org/wiki/Florian_Cajori)'s history of mathematical notations, on [Lavoisier](https://en.wikipedia.org/wiki/Antoine_Lavoisier)'s chemical nomenclature, on [Linnaeus](https://en.wikipedia.org/wiki/Carl_Linnaeus)'s binomial system, and argued that the choice of notation shapes what can be thought — that a well-designed notation is not just convenient but cognitively enabling.
+[Kenneth Iverson](#iverson-1980)'s 1979 Turing Award lecture, *Notation as a Tool of Thought* (published 1980), made the first major argument that programming-language design is part of a wider history of notation. Iverson drew on [Cajori](#cajori-1928)'s history of mathematical notations, on [Lavoisier](https://en.wikipedia.org/wiki/Antoine_Lavoisier)'s chemical nomenclature, on [Linnaeus](https://en.wikipedia.org/wiki/Carl_Linnaeus)'s binomial system, and argued that the choice of notation shapes what can be thought — that a well-designed notation is not just convenient but cognitively enabling.
 
 The lecture did not use the term "domain-specific language," and its immediate influence was on the APL community rather than on DSL practice broadly. But it established the conceptual frame that links software DSLs to the longer history of purpose-built vocabularies. The [cross-domain view](/positioning/subjects/d/domain-specific-languages/the-pattern-beyond-software/) of DSLs draws directly on this argument.
 
@@ -39,7 +39,7 @@ The lecture did not use the term "domain-specific language," and its immediate i
 
 This tradition produced the intellectual foundations of what would later be called [internal DSLs](/positioning/subjects/d/domain-specific-languages/internal-dsls/). The idea that a host language could be bent to read as a domain-specific language — without a separate parser, without a separate toolchain — was a Lisp insight long before the term existed.
 
-[Paul Hudak](https://en.wikipedia.org/wiki/Paul_Hudak)'s work on domain-specific embedded languages in Haskell (1996) later formalised this tradition, showing how a typed functional language could host DSLs with strong static guarantees.
+[Paul Hudak](#hudak-1996)'s work on domain-specific embedded languages in Haskell (1996) later formalised this tradition, showing how a typed functional language could host DSLs with strong static guarantees.
 
 ## 1990s — markup and the web
 
@@ -51,9 +51,9 @@ DSLs were no longer exotic tools for compiler researchers or Unix power users. E
 
 [Ruby](https://en.wikipedia.org/wiki/Ruby_(programming_language))'s syntactic flexibility — optional parentheses, blocks, method_missing — made it a natural host for internal DSLs. [Rails](https://en.wikipedia.org/wiki/Ruby_on_Rails) (Hansson, 2004) used internal DSLs for routing, database migration, and model declaration. [RSpec](https://rspec.info/) used them for test specification. [Rake](https://en.wikipedia.org/wiki/Rake_(software)) used them for build configuration. The Ruby community made internal DSLs a visible and named practice.
 
-[Sergey Dmitriev](https://www.onboard.jetbrains.com/articles/04/10/lop/) popularised "language-oriented programming" in 2004, arguing that software development should be organised around domain-specific languages rather than general-purpose ones.
+[Sergey Dmitriev](#dmitriev-2004) popularised "language-oriented programming" in 2004, arguing that software development should be organised around domain-specific languages rather than general-purpose ones.
 
-[Martin Fowler](https://en.wikipedia.org/wiki/Martin_Fowler_(software_engineer))'s *[Domain-Specific Languages](https://martinfowler.com/dsl.html)* (2010) consolidated the field. The book established the [internal/external distinction](/positioning/subjects/d/domain-specific-languages/classification-axes/), catalogued the implementation patterns (semantic model, symbol table, expression builder), and gave practitioners a shared vocabulary for discussing DSL design. It remains the most cited reference in the field.
+[Martin Fowler](#fowler-2010)'s *Domain-Specific Languages* (2010) consolidated the field. The book established the [internal/external distinction](/positioning/subjects/d/domain-specific-languages/classification-axes/), catalogued the implementation patterns (semantic model, symbol table, expression builder), and gave practitioners a shared vocabulary for discussing DSL design. It remains the most cited reference in the field.
 
 ## 2010s–present — workbenches and infrastructure
 
@@ -67,17 +67,21 @@ Simultaneously, DSLs became standard infrastructure for cloud-era operations. [T
 
 Alongside the practitioner-driven history, an academic literature developed:
 
-- [van Deursen, Klint, and Visser](https://doi.org/10.1145/352029.352035) (2000) published an annotated bibliography surveying the field as it stood — the first comprehensive academic map of DSL work.
-- [Mernik, Heering, and Sloane](https://doi.org/10.1145/1118890.1118892) (2005) provided the decision framework for when and how to develop a DSL — analysis patterns, implementation approaches, and the trade-offs that govern the choice between internal and external.
-- [Markus Voelter](http://dslbook.org/)'s *DSL Engineering* (2013) covered the workbench era comprehensively, treating language design, implementation, and evolution as engineering disciplines with their own patterns and anti-patterns.
-- [Martin Ward](https://en.wikipedia.org/wiki/Martin_Ward_(computer_scientist))'s earlier work on language-oriented programming (1994) had anticipated several of these themes, arguing that the right response to a complex domain is to build a language for it rather than to write a program in a general-purpose language.
+- [van Deursen, Klint, and Visser](#van-deursen-2000) (2000) published an annotated bibliography surveying the field as it stood — the first comprehensive academic map of DSL work.
+- [Mernik, Heering, and Sloane](#mernik-2005) (2005) provided the decision framework for when and how to develop a DSL — analysis patterns, implementation approaches, and the trade-offs that govern the choice between internal and external.
+- [Markus Voelter](#voelter-2013)'s *DSL Engineering* (2013) covered the workbench era comprehensively, treating language design, implementation, and evolution as engineering disciplines with their own patterns and anti-patterns.
+- [Martin Ward](#ward-1994)'s earlier work on language-oriented programming (1994) had anticipated several of these themes, arguing that the right response to a complex domain is to build a language for it rather than to write a program in a general-purpose language.
 
-## Sources
+## References
 
-- Iverson, K. E. (1980). [Notation as a tool of thought](https://www.jsoftware.com/papers/tot.htm). *Communications of the ACM*, 23(8), 444–465.
-- Fowler, M. (2010). *[Domain-Specific Languages](https://martinfowler.com/dsl.html)*. Addison-Wesley.
-- Mernik, M., Heering, J., & Sloane, A. M. (2005). [When and how to develop domain-specific languages](https://doi.org/10.1145/1118890.1118892). *ACM Computing Surveys*, 37(4), 316–344.
-- van Deursen, A., Klint, P., & Visser, J. (2000). [Domain-specific languages: An annotated bibliography](https://doi.org/10.1145/352029.352035). *ACM SIGPLAN Notices*, 35(6), 26–36.
-- Voelter, M. (2013). *[DSL Engineering](http://dslbook.org/)*. dslbook.org.
-- Ward, M. P. (1994). Language oriented programming. *Software — Concepts and Tools*, 15, 147–161.
-- Hudak, P. (1996). Building domain-specific embedded languages. *ACM Computing Surveys*, 28(4es), 196.
+- <span id="cajori-1928"></span>**[Cajori, Florian](https://en.wikipedia.org/wiki/Florian_Cajori)** (1928–29). *A History of Mathematical Notations*, [vol. 1](https://archive.org/details/b29980343_0001) and [vol. 2](https://archive.org/details/b29980343_0002). Chicago: Open Court.
+- <span id="chamberlin-1974"></span>**[Chamberlin, Donald D.](https://en.wikipedia.org/wiki/Donald_Chamberlin)** and [Raymond F. Boyce](https://en.wikipedia.org/wiki/Raymond_F._Boyce) (1974). [SEQUEL: a structured English query language](https://doi.org/10.1145/800296.811515). In *Proceedings of the ACM SIGFIDET Workshop on Data Description, Access and Control*, 249–264.
+- <span id="codd-1970"></span>**[Codd, E. F.](https://en.wikipedia.org/wiki/Edgar_F._Codd)** (1970). [A relational model of data for large shared data banks](https://doi.org/10.1145/362384.362685). *Communications of the ACM* 13(6): 377–387.
+- <span id="dmitriev-2004"></span>**Dmitriev, Sergey** (2004). [Language oriented programming: the next programming paradigm](https://resources.jetbrains.com/storage/products/mps/docs/Language_Oriented_Programming.pdf). JetBrains *onBoard*.
+- <span id="fowler-2010"></span>**[Fowler, Martin](https://en.wikipedia.org/wiki/Martin_Fowler_(software_engineer))**, with Rebecca Parsons (2010). *Domain-Specific Languages*. Addison-Wesley.
+- <span id="hudak-1996"></span>**[Hudak, Paul](https://en.wikipedia.org/wiki/Paul_Hudak)** (1996). [Building domain-specific embedded languages](https://doi.org/10.1145/242224.242477). *ACM Computing Surveys* 28(4es): 196.
+- <span id="iverson-1980"></span>**[Iverson, Kenneth E.](https://en.wikipedia.org/wiki/Kenneth_E._Iverson)** (1980). [Notation as a tool of thought](https://doi.org/10.1145/358896.358899). *Communications of the ACM* 23(8): 444–465.
+- <span id="mernik-2005"></span>**Mernik, Marjan**, Jan Heering and Anthony M. Sloane (2005). [When and how to develop domain-specific languages](https://doi.org/10.1145/1118890.1118892). *ACM Computing Surveys* 37(4): 316–344.
+- <span id="van-deursen-2000"></span>**van Deursen, Arie**, Paul Klint and Joost Visser (2000). [Domain-specific languages: an annotated bibliography](https://doi.org/10.1145/352029.352035). *ACM SIGPLAN Notices* 35(6): 26–36.
+- <span id="voelter-2013"></span>**Voelter, Markus** (2013). [*DSL Engineering*](http://dslbook.org/). dslbook.org.
+- <span id="ward-1994"></span>**Ward, Martin P.** (1994). Language oriented programming. *Software — Concepts and Tools* 15: 147–161.

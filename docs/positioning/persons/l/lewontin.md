@@ -76,7 +76,7 @@ Lewontin's position was not that biology is irrelevant to human behaviour but th
 - <span id="lewontin-1984"></span>**Lewontin, Richard C.**, [Steven Rose](https://en.wikipedia.org/wiki/Steven_Rose) and [Leon J. Kamin](https://en.wikipedia.org/wiki/Leon_Kamin) (1984). *Not in Our Genes: Biology, Ideology, and Human Nature*. New York: Pantheon.
 - <span id="lewontin-1991"></span>**Lewontin, Richard C.** (1991). *Biology as Ideology: The Doctrine of DNA*. Concord, Ontario: House of Anansi Press. New York: HarperPerennial, 1992.
 - <span id="lewontin-2007"></span>**Lewontin, Richard C.** and [Richard Levins](https://en.wikipedia.org/wiki/Richard_Levins) (2007). *Biology Under the Influence: Dialectical Essays on Ecology, Agriculture, and Health*. New York: Monthly Review Press.
-- <span id="odling-smee-2003"></span>**Odling-Smee, F. John**, [Kevin N. Laland](https://en.wikipedia.org/wiki/Kevin_N._Laland) and [Marcus W. Feldman](https://en.wikipedia.org/wiki/Marcus_Feldman) (2003). [*Niche Construction: The Neglected Process in Evolution*](https://doi.org/10.1515/9781400847266). Princeton: Princeton University Press (linked: the 2013 digital edition).
+- <span id="odling-smee-2003"></span>**Odling-Smee, F. John**, [Kevin N. Laland](https://en.wikipedia.org/wiki/Kevin_Laland) and [Marcus W. Feldman](https://en.wikipedia.org/wiki/Marcus_Feldman) (2003). [*Niche Construction: The Neglected Process in Evolution*](https://doi.org/10.1515/9781400847266). Princeton: Princeton University Press (linked: the 2013 digital edition).
 - <span id="wilson-1975"></span>**[Wilson, Edward O.](/positioning/persons/w/wilson/)** (1975). *Sociobiology: The New Synthesis*. Cambridge, MA: Belknap Press of Harvard University Press.
 
 ---

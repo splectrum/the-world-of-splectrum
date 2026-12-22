@@ -2,7 +2,7 @@
 layout: default
 title: "Common Descent"
 description: "Common descent, the thesis that all living things share ancestry: the tree of life, the evidence from anatomy to molecular phylogenetics, and refinements."
-lastmod: 2026-05-26
+lastmod: 2026-12-22
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Darwinism](/positioning/subjects/d/darwinism/) > Common Descent
@@ -11,7 +11,7 @@ lastmod: 2026-05-26
 
 Common descent is the thesis that all living things share historical ancestry — that the diversity of life has arisen through branching from common ancestors, ultimately from a single origin. It is related to but distinct from natural selection. Selection is one mechanism by which descent produces diversity; descent itself is the historical claim about shared kinship. [Darwin](/positioning/persons/d/darwin/) could have been wrong about the mechanism and right about the kinship, or right about both; the two theses have different evidence bases and different histories of acceptance.
 
-Darwin stated the thesis in the closing pages of *On the Origin of Species* (1859): "I should infer from analogy that probably all the organic beings which have ever lived on this earth have descended from some one primordial form, into which life was first breathed." The claim was radical in 1859. By the early twentieth century it was the consensus of biology. The evidence base has continued to accumulate since, from comparative anatomy through molecular phylogenetics, each new line of evidence independently supporting the same picture.
+[Darwin](#darwin-1859) stated the thesis in the closing pages of *On the Origin of Species* (1859): "I should infer from analogy that probably all the organic beings which have ever lived on this earth have descended from some one primordial form, into which life was first breathed." The claim was radical in 1859. By the early twentieth century it was the consensus of biology. The evidence base has continued to accumulate since, from comparative anatomy through molecular phylogenetics, each new line of evidence independently supporting the same picture.
 
 ## The evidence base
 
@@ -29,22 +29,19 @@ Darwin stated the thesis in the closing pages of *On the Origin of Species* (185
 
 **LUCA — the last universal common ancestor.** The hypothesis that all life descends from a single ancestral population is supported by the universality of the genetic code, shared biochemistry (ATP, DNA, ribosomes), and molecular phylogenetics. What LUCA was — a single organism, a population, a community exchanging genetic material — is uncertain. Recent genomic analyses suggest LUCA was a complex cell, possibly already possessing many of the metabolic pathways found in modern organisms. The question is actively researched.
 
-**Endosymbiosis.** [Lynn Margulis](/positioning/persons/m/margulis/)' endosymbiotic hypothesis (1967) proposed that mitochondria and chloroplasts — the energy-producing organelles of eukaryotic cells — are descendants of free-living bacteria that were engulfed by an ancestral cell and became permanent residents. The hypothesis was initially controversial but is now mainstream, supported by the organelles' own DNA, double membranes, and bacterial-type ribosomes. Endosymbiosis complicates the strict branching-tree picture: eukaryotic cells are, in a sense, mergers of previously independent lineages.
+**Endosymbiosis.** [Lynn Margulis](#sagan-1967)' endosymbiotic hypothesis (1967) proposed that mitochondria and chloroplasts — the energy-producing organelles of eukaryotic cells — are descendants of free-living bacteria that were engulfed by an ancestral cell and became permanent residents. The hypothesis was initially controversial but is now mainstream, supported by the organelles' own DNA, double membranes, and bacterial-type ribosomes. Endosymbiosis complicates the strict branching-tree picture: eukaryotic cells are, in a sense, mergers of previously independent lineages.
 
-**Horizontal gene transfer.** In prokaryotes (bacteria and archaea), genes transfer not only from parent to offspring (vertical transmission) but also between unrelated organisms (horizontal or lateral transfer) — through plasmids, transduction by viruses, and direct uptake from the environment. The extent of horizontal gene transfer, particularly in early life, has led some researchers — notably [W. Ford Doolittle](/positioning/persons/d/doolittle/) — to argue that the tree-of-life image breaks down at deep evolutionary timescales, replaced by something more like a web or network. Others maintain that the tree holds in modified form, with horizontal transfer as a complication rather than an overthrow. The debate concerns the image, not the underlying thesis of common descent.
+**Horizontal gene transfer.** In prokaryotes (bacteria and archaea), genes transfer not only from parent to offspring (vertical transmission) but also between unrelated organisms (horizontal or lateral transfer) — through plasmids, transduction by viruses, and direct uptake from the environment. The extent of horizontal gene transfer, particularly in early life, has led some researchers — notably [W. Ford Doolittle](#doolittle-1999) — to argue that the tree-of-life image breaks down at deep evolutionary timescales, replaced by something more like a web or network. Others maintain that the tree holds in modified form, with horizontal transfer as a complication rather than an overthrow. The debate concerns the image, not the underlying thesis of common descent.
 
-**[Carl Woese](/positioning/persons/w/woese/)'s three domains.** Woese's analysis of ribosomal RNA sequences (1977, formalised in 1990 with Kandler and Wheelis) reorganised the deep structure of life into three domains — Bacteria, Archaea, and Eukarya — replacing the older two-kingdom (prokaryote/eukaryote) division. The discovery that archaea are as different from bacteria as either is from eukaryotes was unexpected and reshaped how the deepest branches of the tree of life are understood.
+**[Carl Woese](/positioning/persons/w/woese/)'s three domains.** [Woese](#woese-1977b)'s analysis of ribosomal RNA sequences (1977, formalised in 1990 with [Kandler and Wheelis](#woese-1990)) reorganised the deep structure of life into three domains — Bacteria, Archaea, and Eukarya — replacing the older two-kingdom (prokaryote/eukaryote) division. The discovery that archaea are as different from bacteria as either is from eukaryotes was unexpected and reshaped how the deepest branches of the tree of life are understood.
 
----
+## References
 
-## Sources
-
-- Darwin, C. (1859). *On the Origin of Species*. John Murray.
-- Margulis, L. (1967). On the origin of mitosing cells. *Journal of Theoretical Biology*, 14(3), 225–274.
-- Woese, C. R., Kandler, O., & Wheelis, M. L. (1990). Towards a natural system of organisms: Proposal for the domains Archaea, Bacteria, and Eucarya. *Proceedings of the National Academy of Sciences*, 87(12), 4576–4579.
-- Doolittle, W. F. (1999). Phylogenetic classification and the universal tree. *Science*, 284(5423), 2124–2128.
-- Hillis, D. M. (1987). Molecular versus morphological approaches to systematics. *Annual Review of Ecology and Systematics*, 18, 23–42.
-- Bowler, P. J. (2009). *Evolution: The History of an Idea* (4th ed.). University of California Press.
+- <span id="darwin-1859"></span>**[Darwin, Charles](/positioning/persons/d/darwin/)** (1859). [*On the Origin of Species by Means of Natural Selection, or the Preservation of Favoured Races in the Struggle for Life*](https://darwin-online.org.uk/content/frameset?itemID=F373&viewtype=text&pageseq=1). London: John Murray.
+- <span id="doolittle-1999"></span>**[Doolittle, W. Ford](/positioning/persons/d/doolittle/)** (1999). [Phylogenetic classification and the universal tree](https://doi.org/10.1126/science.284.5423.2124). *Science* 284(5423): 2124–2128.
+- <span id="sagan-1967"></span>**[Sagan, Lynn](/positioning/persons/m/margulis/)** [Lynn Margulis] (1967). [On the origin of mitosing cells](https://doi.org/10.1016/0022-5193%2867%2990079-3). *Journal of Theoretical Biology* 14(3): 225–274.
+- <span id="woese-1977b"></span>**[Woese, Carl R.](/positioning/persons/w/woese/)** and [George E. Fox](https://en.wikipedia.org/wiki/George_E._Fox) (1977b). [Phylogenetic structure of the prokaryotic domain: the primary kingdoms](https://doi.org/10.1073/pnas.74.11.5088). *Proceedings of the National Academy of Sciences* 74(11): 5088–5090.
+- <span id="woese-1990"></span>**[Woese, Carl R.](/positioning/persons/w/woese/)**, [Otto Kandler](https://en.wikipedia.org/wiki/Otto_Kandler) and [Mark L. Wheelis](https://en.wikipedia.org/wiki/Mark_Wheelis) (1990). [Towards a natural system of organisms: proposal for the domains Archaea, Bacteria, and Eucarya](https://doi.org/10.1073/pnas.87.12.4576). *Proceedings of the National Academy of Sciences* 87(12): 4576–4579.
 
 ---
 

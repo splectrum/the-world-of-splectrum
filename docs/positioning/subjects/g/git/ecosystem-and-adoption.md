@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-05-29
+lastmod: 2026-12-22
 title: "Ecosystem and adoption"
 description: "Git's near-universal adoption, the hosting platforms built on top of it, the independent implementations of the format, and its reach beyond source code."
 ---
@@ -9,7 +9,7 @@ description: "Git's near-universal adoption, the hosting platforms built on top 
 
 # Ecosystem and adoption
 
-Git is the dominant version-control system: by the early 2020s developer surveys put its use among professionals at roughly 95%, displacing the centralised systems (CVS, Subversion) and the competitors ([Mercurial](https://en.wikipedia.org/wiki/Mercurial), [Perforce](https://en.wikipedia.org/wiki/Perforce)) that preceded or accompanied it.
+Git is the dominant version-control system: by the early 2020s [developer surveys](#stackoverflow-2022) put its use among professionals at roughly 95%, displacing the centralised systems (CVS, Subversion) and the competitors ([Mercurial](https://en.wikipedia.org/wiki/Mercurial), [Perforce](https://en.wikipedia.org/wiki/Perforce)) that preceded or accompanied it.
 
 ## Hosting
 
@@ -23,7 +23,6 @@ The canonical implementation is the C "core Git" maintained by [Junio Hamano](ht
 
 Git's content-addressed, history-preserving model has been taken up well beyond source code — for configuration, infrastructure-as-code, documentation, and data — wherever versioned, verifiable, decentralised state is useful.
 
-## Sources
+## References
 
-- [Software Freedom Conservancy](https://sfconservancy.org/) — Git's institutional home and trademark holder.
-- [Git](https://en.wikipedia.org/wiki/Git) — Wikipedia, for adoption figures and ecosystem.
+- <span id="stackoverflow-2022"></span>**Stack Overflow** (2022). [2022 Developer Survey](https://survey.stackoverflow.co/2022/). Version control systems.

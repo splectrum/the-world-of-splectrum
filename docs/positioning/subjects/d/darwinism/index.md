@@ -14,7 +14,7 @@ summary: "Darwinism is the body of theory originating with Charles Darwin: that 
 
 {% include subject-summary.html %}
 
-The theory begins with [Charles Darwin](/positioning/persons/d/darwin/)'s *On the Origin of Species* (1859) and has continued to develop across the century-and-a-half since, its extensions and disputes running through the twentieth and twenty-first centuries.
+The theory begins with [Charles Darwin](#darwin-1859)'s *On the Origin of Species* (1859) and has continued to develop across the century-and-a-half since, its extensions and disputes running through the twentieth and twenty-first centuries.
 
 ## Pages
 
@@ -24,6 +24,10 @@ The theory begins with [Charles Darwin](/positioning/persons/d/darwin/)'s *On th
 - [After the Synthesis](/positioning/subjects/d/darwinism/after-the-synthesis/) — where the Modern Synthesis has been extended, contested, or supplemented: neutral theory, kin selection, evo-devo, niche construction, and the Extended Evolutionary Synthesis debate.
 - [Social Darwinism](/positioning/subjects/d/darwinism/social-darwinism/) — the reception and misuse history. How Darwin's biology was extended into social and political theory, and how the label was constructed and applied.
 - [Cultural extensions](/positioning/subjects/d/darwinism/cultural-extensions/) — the extension of evolutionary thinking beyond biology into culture, psychology, economics, and elsewhere. Where the analogies work and where they break.
+
+## References
+
+- <span id="darwin-1859"></span>**[Darwin, Charles](/positioning/persons/d/darwin/)** (1859). [*On the Origin of Species by Means of Natural Selection, or the Preservation of Favoured Races in the Struggle for Life*](https://darwin-online.org.uk/content/frameset?itemID=F373&viewtype=text&pageseq=1). London: John Murray.
 
 ---
 

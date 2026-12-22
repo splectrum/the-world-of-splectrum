@@ -39,7 +39,7 @@ The SSSM critique has been challenged as a straw man: few social scientists actu
 
 ## References
 
-- <span id="barkow-1992"></span>**Barkow, Jerome H.**, [Leda Cosmides](/positioning/persons/c/cosmides/) and John Tooby (eds) (1992). *The Adapted Mind: Evolutionary Psychology and the Generation of Culture*. New York: Oxford University Press.
+- <span id="barkow-1992"></span>**[Barkow, Jerome H.](https://en.wikipedia.org/wiki/Jerome_H._Barkow)**, [Leda Cosmides](/positioning/persons/c/cosmides/) and John Tooby (eds) (1992). *The Adapted Mind: Evolutionary Psychology and the Generation of Culture*. New York: Oxford University Press.
 - <span id="heyes-2018"></span>**[Heyes, Cecilia](https://en.wikipedia.org/wiki/Cecilia_Heyes)** (2018). [*Cognitive Gadgets: The Cultural Evolution of Thinking*](https://doi.org/10.4159/9780674985155). Cambridge, MA: Harvard University Press.
 - <span id="tooby-1987"></span>**Tooby, John** and [Irven DeVore](https://en.wikipedia.org/wiki/Irven_DeVore) (1987). The reconstruction of hominid behavioral evolution through strategic modeling. In W. G. Kinzey (ed.), *The Evolution of Human Behavior*. Albany: SUNY Press.
 - <span id="tooby-1990"></span>**Tooby, John** and [Leda Cosmides](/positioning/persons/c/cosmides/) (1990). [The past explains the present: emotional adaptations and the structure of ancestral environments](https://doi.org/10.1016/0162-3095(90)90017-Z). *Ethology and Sociobiology* 11(4–5): 375–424.

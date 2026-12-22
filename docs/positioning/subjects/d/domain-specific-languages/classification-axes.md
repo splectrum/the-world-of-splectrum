@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-05-13
+lastmod: 2026-12-22
 title: "DSL Classification Axes"
 description: "How domain-specific languages are classified: internal or external, declarative or imperative, notational or executable, Turing-complete or not, and more."
 ---
@@ -9,11 +9,11 @@ description: "How domain-specific languages are classified: internal or external
 
 # DSL Classification Axes
 
-Domain-specific languages vary along several independent dimensions. No single classification captures everything worth knowing about a DSL — a real language sits at a specific position across all of these axes simultaneously, and the same language can be classified differently depending on which axis is in view. The axes below represent the most widely used distinctions in the literature.
+Domain-specific languages vary along several independent dimensions. No single classification captures everything worth knowing about a DSL — a real language sits at a specific position across all of these axes simultaneously, and the same language can be classified differently depending on which axis is in view. The axes below represent the most widely used distinctions in [the literature](#mernik-2005).
 
 ## Internal vs external
 
-This is [Fowler](https://martinfowler.com/bliki/DomainSpecificLanguage.html)'s primary distinction and the one that shapes most subsequent design decisions.
+This is [Fowler](#fowler-2008)'s primary distinction and the one that shapes most subsequent design decisions.
 
 An **internal DSL** (also called an embedded DSL) lives inside a host language. It uses the host's syntax, parser, and tooling, but arranges them so that the resulting code reads as domain-specific. The DSL's grammar is the host language's grammar with strategic choices about which features to use. [jOOQ](https://www.jooq.org/) builds type-safe SQL queries inside Java; [RSpec](https://rspec.info/) expresses test specifications inside Ruby.
 
@@ -39,7 +39,7 @@ An **executable** DSL is a way of running things — instructions that a machine
 
 The distinction is not always clean. LaTeX is both notational (a way of describing documents) and executable (processed by a typesetting engine). But the axis is useful because it separates two different design concerns: fidelity of representation versus correctness of execution.
 
-[Iverson](https://www.jsoftware.com/papers/tot.htm)'s argument in *Notation as a Tool of Thought* lives in this distinction. His claim is that the notation itself — the way things are written down — shapes what can be thought. APL was designed as a notation first and an executable language second, and that priority order is visible in its design.
+[Iverson](#iverson-1980)'s argument in *Notation as a Tool of Thought* lives in this distinction. His claim is that the notation itself — the way things are written down — shapes what can be thought. APL was designed as a notation first and an executable language second, and that priority order is visible in its design.
 
 ## User-facing vs technical
 
@@ -51,7 +51,7 @@ The intended audience shapes every design choice: syntax (how much it can assume
 
 ## Markup vs modelling vs programming
 
-A high-level classification used in survey literature:
+A high-level classification used in [survey literature](#van-deursen-2000):
 
 **Markup** languages describe document structure and presentation. HTML structures hypertext. XML provides a generic framework for structured data. Markdown describes formatted text.
 
@@ -75,9 +75,9 @@ These axes are not orthogonal. Declarative DSLs tend to be non-Turing-complete. 
 
 A concrete example: SQL is external, declarative, executable, technical (though with user-facing aspirations in its original design), a programming DSL, and not Turing-complete. Each classification says something different about it, and together they give a more complete picture than any single axis.
 
-## Sources
+## References
 
-- Fowler, M. (2010). *[Domain-Specific Languages](https://martinfowler.com/dsl.html)*. Addison-Wesley.
-- Mernik, M., Heering, J., & Sloane, A. M. (2005). [When and how to develop domain-specific languages](https://doi.org/10.1145/1118890.1118892). *ACM Computing Surveys*, 37(4), 316–344.
-- van Deursen, A., Klint, P., & Visser, J. (2000). [Domain-specific languages: An annotated bibliography](https://doi.org/10.1145/352029.352035). *ACM SIGPLAN Notices*, 35(6), 26–36.
-- Iverson, K. E. (1980). [Notation as a tool of thought](https://www.jsoftware.com/papers/tot.htm). *Communications of the ACM*, 23(8), 444–465.
+- <span id="fowler-2008"></span>**[Fowler, Martin](https://en.wikipedia.org/wiki/Martin_Fowler_(software_engineer))** (2008). [Domain specific language](https://martinfowler.com/bliki/DomainSpecificLanguage.html). martinfowler.com, 15 May 2008.
+- <span id="iverson-1980"></span>**[Iverson, Kenneth E.](https://en.wikipedia.org/wiki/Kenneth_E._Iverson)** (1980). [Notation as a tool of thought](https://doi.org/10.1145/358896.358899). *Communications of the ACM* 23(8): 444–465.
+- <span id="mernik-2005"></span>**Mernik, Marjan**, Jan Heering and Anthony M. Sloane (2005). [When and how to develop domain-specific languages](https://doi.org/10.1145/1118890.1118892). *ACM Computing Surveys* 37(4): 316–344.
+- <span id="van-deursen-2000"></span>**van Deursen, Arie**, Paul Klint and Joost Visser (2000). [Domain-specific languages: an annotated bibliography](https://doi.org/10.1145/352029.352035). *ACM SIGPLAN Notices* 35(6): 26–36.

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-05-13
+lastmod: 2026-12-22
 title: "Language Workbenches"
 description: "Language workbenches for defining domain-specific languages, from JetBrains MPS and Xtext to Spoofax and Rascal: a third path beyond internal and external."
 ---
@@ -11,7 +11,7 @@ description: "Language workbenches for defining domain-specific languages, from 
 
 A language workbench is an integrated environment for defining a domain-specific language and its surrounding infrastructure — grammar, type system, editor support (syntax highlighting, code completion, error checking), transformations, and code generation — as a single coherent artefact. Rather than building each piece separately, the workbench treats the DSL as a first-class object with its own IDE.
 
-The term was coined by [Martin Fowler](https://martinfowler.com/bliki/LanguageWorkbench.html) in 2005 and elaborated by [Sergey Dmitriev](https://www.onboard.jetbrains.com/articles/04/10/lop/) in the context of language-oriented programming. The idea is that DSL creation should be an engineering discipline with tooling to match — just as application development has IDEs, DSL development should have workbenches.
+The term was coined by [Martin Fowler](#fowler-2005) in 2005 and elaborated by [Sergey Dmitriev](#dmitriev-2004) in the context of language-oriented programming. The idea is that DSL creation should be an engineering discipline with tooling to match — just as application development has IDEs, DSL development should have workbenches.
 
 ## Projectional vs parser-based
 
@@ -35,6 +35,8 @@ The central architectural divide among workbenches is how the user edits DSL cod
 
 **[Rascal](https://www.rascal-mpl.org/)** — a meta-programming language for source code analysis and transformation. Not a workbench in the same sense as MPS or Xtext — it provides a language rather than an IDE framework — but used for many of the same tasks: parsing, analysing, and transforming domain-specific languages. Developed at CWI Amsterdam and Eindhoven University of Technology.
 
+[Sebastian Erdweg and colleagues](#erdweg-2013) (2013) survey the state of the art in language workbenches.
+
 ## A distinct third path
 
 The [internal/external distinction](/positioning/subjects/d/domain-specific-languages/classification-axes/) captures the two classical approaches to DSL construction. Language workbenches represent a third path that changes the economics of the choice.
@@ -43,7 +45,7 @@ An [external DSL](/positioning/subjects/d/domain-specific-languages/external-dsl
 
 A workbench industrialises that infrastructure. Defining a grammar in Xtext produces a parser, an editor, and a validator in a single step. Defining a language in MPS produces a projectional editor with syntax highlighting, error checking, and code generation built in. The cost of creating an external DSL drops toward the cost of creating an internal one, while retaining the syntactic freedom that internal DSLs cannot offer.
 
-Workbenches also enable forms of **language composition** that neither pure internal nor pure external DSLs can match. In MPS, multiple independently defined languages can appear in a single document, each retaining its own editor, type system, and code generator. A requirements language, a state-machine language, and a test-specification language can coexist in a single file, each in its own notation, with cross-language references checked by the workbench. This is possible because the workbench controls the editing surface — there is no parser to confuse with mixed syntax.
+Workbenches also enable forms of **language composition** that neither pure internal nor pure external DSLs can match. In MPS, multiple independently defined languages can appear in a single document, each retaining its own editor, type system, and code generator. A requirements language, a state-machine language, and a test-specification language can coexist in a single file, each in its own notation, with cross-language references checked by the workbench. This is possible because the workbench controls the editing surface — there is no parser to confuse with mixed syntax. [Markus Völter and Eelco Visser](#volter-2010) (2010) treat language extension and composition with language workbenches.
 
 ## Trade-offs
 
@@ -55,9 +57,9 @@ Workbenches also enable forms of **language composition** that neither pure inte
 
 **Version control and collaboration.** Parser-based workbenches (Xtext, Spoofax) produce plain-text DSL files that work with standard version control. Projectional workbenches (MPS) store the AST in a format that requires workbench-aware diff and merge tools. For teams accustomed to text-based workflows, this is a significant adoption barrier.
 
-## Sources
+## References
 
-- Fowler, M. (2005). [Language workbenches: The killer-app for domain specific languages?](https://martinfowler.com/articles/languageWorkbench.html) martinfowler.com.
-- Voelter, M. (2013). *[DSL Engineering](http://dslbook.org/)*. dslbook.org.
-- Voelter, M., & Visser, E. (2011). Language extension and composition with language workbenches. *Proceedings of the ACM International Conference on Object Oriented Programming Systems Languages and Applications* (OOPSLA).
-- Erdweg, S., et al. (2013). The state of the art in language workbenches. *Software Language Engineering* (SLE), Springer LNCS.
+- <span id="dmitriev-2004"></span>**Dmitriev, Sergey** (2004). [Language oriented programming: the next programming paradigm](https://resources.jetbrains.com/storage/products/mps/docs/Language_Oriented_Programming.pdf). JetBrains *onBoard*.
+- <span id="erdweg-2013"></span>**Erdweg, Sebastian**, Tijs van der Storm, Markus Völter, Meinte Boersma, Remi Bosman, William R. Cook, Albert Gerritsen, Angelo Hulshout, Steven Kelly, Alex Loh, Gabriël D. P. Konat, Pedro J. Molina, Martin Palatnik, Risto Pohjonen, Eugen Schindler, Klemens Schindler, Riccardo Solmi, Vlad A. Vergu, Eelco Visser, Kevin van der Vlist, Guido H. Wachsmuth and Jimi van der Woning (2013). [The state of the art in language workbenches](https://doi.org/10.1007/978-3-319-02654-1_11). In *Software Language Engineering*, Lecture Notes in Computer Science, 197–217. Cham: Springer.
+- <span id="fowler-2005"></span>**[Fowler, Martin](https://en.wikipedia.org/wiki/Martin_Fowler_(software_engineer))** (2005). [Language workbenches: the killer-app for domain specific languages?](https://martinfowler.com/articles/languageWorkbench.html) martinfowler.com, 12 June 2005.
+- <span id="volter-2010"></span>**Völter, Markus** and Eelco Visser (2010). [Language extension and composition with language workbenches](https://doi.org/10.1145/1869542.1869623). In *Proceedings of the ACM International Conference Companion on Object Oriented Programming Systems Languages and Applications Companion* (OOPSLA 2010), 301–304. New York: ACM.

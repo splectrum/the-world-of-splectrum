@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-05-13
+lastmod: 2026-12-22
 title: "External DSLs"
 description: "External domain-specific languages, with their own grammar and parser: the implementation pipeline, parsing approaches, trade-offs and examples like SQL."
 ---
@@ -11,7 +11,7 @@ description: "External domain-specific languages, with their own grammar and par
 
 An external DSL has its own grammar and its own parser. It stands independently of any host language — the user writes in the DSL's syntax, and a dedicated tool processes it. SQL, regular expressions, CSS, Make, and GraphQL are all external DSLs. Each defines its own rules for what constitutes valid input and its own semantics for what that input means.
 
-The term is one half of [Fowler](https://martinfowler.com/bliki/DomainSpecificLanguage.html)'s primary classification. Where an [internal DSL](/positioning/subjects/d/domain-specific-languages/internal-dsls/) borrows its syntax from a host language, an external DSL owns its syntax entirely. This gives full freedom over how the language looks and behaves, at the cost of building the entire processing pipeline from scratch.
+The term is one half of [Fowler](#fowler-2008)'s primary classification. Where an [internal DSL](/positioning/subjects/d/domain-specific-languages/internal-dsls/) borrows its syntax from a host language, an external DSL owns its syntax entirely. This gives full freedom over how the language looks and behaves, at the cost of building the entire processing pipeline from scratch.
 
 ## The implementation pipeline
 
@@ -29,7 +29,7 @@ An external DSL requires a chain of processing stages to go from source text to 
 
 Several established techniques exist for building the parser, each with different trade-offs between power, ease of use, and the quality of error messages.
 
-**Parser generators.** A grammar specification is fed to a tool that generates parser code. [ANTLR](https://www.antlr.org/) (Terence Parr) is the most widely used modern parser generator, supporting LL(*) parsing with automatic error recovery. [Yacc](https://en.wikipedia.org/wiki/Yacc)/[Bison](https://www.gnu.org/software/bison/) use LALR parsing and remain common in Unix-heritage projects. [JavaCC](https://javacc.github.io/javacc/) generates Java parsers from LL(k) grammars.
+**Parser generators.** A grammar specification is fed to a tool that generates parser code. [ANTLR](https://www.antlr.org/) ([Terence Parr](#parr-2013)) is the most widely used modern parser generator, supporting LL(*) parsing with automatic error recovery. [Yacc](https://en.wikipedia.org/wiki/Yacc)/[Bison](https://www.gnu.org/software/bison/) use LALR parsing and remain common in Unix-heritage projects. [JavaCC](https://javacc.github.io/javacc/) generates Java parsers from LL(k) grammars.
 
 **Parser combinators.** Small parsers are composed into larger ones using combinators — functions that take parsers as arguments and return new parsers. [Parsec](https://hackage.haskell.org/package/parsec) (Haskell) and [FParsec](https://www.quanttec.com/fparsec/) (F#) are well-known implementations. Parser combinators blur the line between internal and external DSLs — the grammar is expressed in host-language code, but the language being parsed is external.
 
@@ -47,8 +47,8 @@ The tooling gap has narrowed. Modern parser generators (ANTLR), editor framework
 
 ## Examples
 
-- **[SQL](https://en.wikipedia.org/wiki/SQL)** — relational querying. Designed by [Chamberlin and Boyce](https://en.wikipedia.org/wiki/Raymond_Boyce) (1974), based on [Codd](https://en.wikipedia.org/wiki/Edgar_F._Codd)'s relational model. Declarative, non-Turing-complete in its standard form, and the most widely used DSL in production.
-- **[Regular expressions](https://en.wikipedia.org/wiki/Regular_expression)** — pattern matching. Rooted in formal language theory ([Kleene](https://en.wikipedia.org/wiki/Stephen_Cole_Kleene), 1956), extended through Unix tools (grep, sed) and [Friedl](https://www.oreilly.com/library/view/mastering-regular-expressions/0596528124/)'s comprehensive treatment.
+- **[SQL](https://en.wikipedia.org/wiki/SQL)** — relational querying. Designed by [Chamberlin and Boyce](https://en.wikipedia.org/wiki/Raymond_F._Boyce) (1974), based on [Codd](https://en.wikipedia.org/wiki/Edgar_F._Codd)'s relational model. Declarative, non-Turing-complete in its standard form, and the most widely used DSL in production.
+- **[Regular expressions](https://en.wikipedia.org/wiki/Regular_expression)** — pattern matching. Rooted in formal language theory ([Kleene](https://en.wikipedia.org/wiki/Stephen_Cole_Kleene), 1956), extended through Unix tools (grep, sed) and [Friedl](#friedl-2006)'s comprehensive treatment.
 - **[CSS](https://en.wikipedia.org/wiki/CSS)** — visual styling. Selector-property-value syntax designed for separation of presentation from structure.
 - **[Make](https://en.wikipedia.org/wiki/Make_(software))** — build dependencies. [Feldman](https://en.wikipedia.org/wiki/Stuart_Feldman) (1976). Target-dependency-command syntax, tab-sensitive.
 - **[Awk](https://en.wikipedia.org/wiki/AWK)** — text processing. [Aho, Weinberger, and Kernighan](https://en.wikipedia.org/wiki/AWK) (1977). Pattern-action rules applied line by line.
@@ -67,9 +67,8 @@ The modern ecosystem for building external DSLs includes:
 
 For a more integrated approach to DSL construction, see [Language workbenches](/positioning/subjects/d/domain-specific-languages/language-workbenches/).
 
-## Sources
+## References
 
-- Fowler, M. (2010). *[Domain-Specific Languages](https://martinfowler.com/dsl.html)*. Addison-Wesley.
-- Parr, T. (2013). *[The Definitive ANTLR 4 Reference](https://pragprog.com/titles/tpantlr2/the-definitive-antlr-4-reference/)*. Pragmatic Bookshelf.
-- Aho, A. V., Lam, M. S., Sethi, R., & Ullman, J. D. (2006). *Compilers: Principles, Techniques, and Tools* (2nd ed.). Addison-Wesley.
-- Friedl, J. E. F. (2006). *Mastering Regular Expressions* (3rd ed.). O'Reilly.
+- <span id="fowler-2008"></span>**[Fowler, Martin](https://en.wikipedia.org/wiki/Martin_Fowler_(software_engineer))** (2008). [Domain specific language](https://martinfowler.com/bliki/DomainSpecificLanguage.html). martinfowler.com, 15 May 2008.
+- <span id="friedl-2006"></span>**Friedl, Jeffrey E. F.** (2006). *Mastering Regular Expressions*, 3rd edition. O'Reilly.
+- <span id="parr-2013"></span>**[Parr, Terence](https://en.wikipedia.org/wiki/Terence_Parr)** (2013). *The Definitive ANTLR 4 Reference*. Pragmatic Bookshelf.

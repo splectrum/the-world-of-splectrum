@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-05-13
+lastmod: 2026-12-22
 title: "The Pattern Beyond Software"
 description: "Purpose-built vocabularies outside software, from Lavoisier's chemical nomenclature and Linnaeus to mathematical, musical and philosophical notation."
 ---
@@ -13,15 +13,15 @@ The practice of building a purpose-built vocabulary for a specific domain is not
 
 ## Iverson's argument
 
-[Kenneth Iverson](https://en.wikipedia.org/wiki/Kenneth_E._Iverson)'s 1979 Turing Award lecture, *[Notation as a Tool of Thought](https://www.jsoftware.com/papers/tot.htm)* (published 1980), is the most explicit bridge between software DSLs and this longer history. Iverson argued that the choice of notation shapes what can be thought — that a good notation is not merely convenient but cognitively enabling, and that a poor one actively obstructs reasoning.
+[Kenneth Iverson](#iverson-1980)'s 1979 Turing Award lecture, *Notation as a Tool of Thought* (published 1980), is the most explicit bridge between software DSLs and this longer history. Iverson argued that the choice of notation shapes what can be thought — that a good notation is not merely convenient but cognitively enabling, and that a poor one actively obstructs reasoning.
 
-He drew on examples from outside computing. [Cajori](https://en.wikipedia.org/wiki/Florian_Cajori)'s *A History of Mathematical Notations* showed how symbolic algebra replaced rhetorical algebra and made new mathematics possible. [Lavoisier](https://en.wikipedia.org/wiki/Antoine_Lavoisier)'s reformed chemical nomenclature replaced inconsistent alchemical names and enabled systematic chemistry. The argument was that programming languages sit in this lineage — they are notations designed to make certain kinds of thinking visible and tractable — and that the design of notation deserves the same care and scrutiny as the design of algorithms.
+He drew on examples from outside computing. [Cajori](#cajori-1928)'s *A History of Mathematical Notations* showed how symbolic algebra replaced rhetorical algebra and made new mathematics possible. [Lavoisier](https://en.wikipedia.org/wiki/Antoine_Lavoisier)'s reformed chemical nomenclature replaced inconsistent alchemical names and enabled systematic chemistry. The argument was that programming languages sit in this lineage — they are notations designed to make certain kinds of thinking visible and tractable — and that the design of notation deserves the same care and scrutiny as the design of algorithms.
 
 APL, the language Iverson created, was itself an embodiment of the argument: a notation for array mathematics designed to be read and reasoned about, not just executed.
 
 ## Lavoisier's chemical nomenclature
 
-In 1787, [Antoine Lavoisier](https://en.wikipedia.org/wiki/Antoine_Lavoisier), together with [Guyton de Morveau](https://en.wikipedia.org/wiki/Louis_Bernard_Guyton_de_Morveau), [Berthollet](https://en.wikipedia.org/wiki/Claude_Louis_Berthollet), and [Fourcroy](https://en.wikipedia.org/wiki/Antoine_Fran%C3%A7ois_de_Fourcroy), published the *Méthode de Nomenclature Chimique*. The reform replaced a vocabulary of inherited names — oil of vitriol, flowers of zinc, butter of antimony — with a systematic nomenclature where names encoded composition. Oxygen meant "acid-former." Hydrogen meant "water-former." Sulphuric acid named its constituents.
+In 1787, [Antoine Lavoisier](#guyton-de-morveau-1787), together with [Guyton de Morveau](#guyton-de-morveau-1787), [Berthollet](#guyton-de-morveau-1787), and [Fourcroy](#guyton-de-morveau-1787), published the *Méthode de Nomenclature Chimique*. The reform replaced a vocabulary of inherited names — oil of vitriol, flowers of zinc, butter of antimony — with a systematic nomenclature where names encoded composition. Oxygen meant "acid-former." Hydrogen meant "water-former." Sulphuric acid named its constituents.
 
 The reform was both linguistic and conceptual. The old names carried no structural information — knowing that a substance was called "oil of vitriol" told the chemist nothing about what it was made of or how it related to other substances. The new names made relationships visible: sulphuric acid and sulphurous acid were evidently related; oil of vitriol and spirit of wine were not evidently anything. The nomenclature was a purpose-built vocabulary for a domain that had outgrown its inherited language.
 
@@ -33,7 +33,7 @@ Before Linnaeus, organisms were described with polynomial names — long descrip
 
 ## Mathematical notation
 
-[Cajori](https://en.wikipedia.org/wiki/Florian_Cajori)'s two-volume *A History of Mathematical Notations* (1928–29) documents the long transition from rhetorical algebra (problems stated in words) through syncopated algebra (abbreviated words) to symbolic algebra (dedicated symbols with rules of combination).
+[Cajori](#cajori-1928)'s two-volume *A History of Mathematical Notations* (1928–29) documents the long transition from rhetorical algebra (problems stated in words) through syncopated algebra (abbreviated words) to symbolic algebra (dedicated symbols with rules of combination).
 
 The most famous case of notation shaping a research programme is the divergence between [Leibniz](/positioning/persons/l/leibniz/)'s and [Newton](/positioning/persons/n/newton/)'s calculus notations. Both developed the calculus independently; both invented notations for it. Leibniz's notation (dy/dx, the integral sign ∫) treated differentials as manipulable quantities and made the chain rule, substitution, and multivariate calculus notationally natural. Newton's notation (dots and primes) was adequate for the problems Newton worked on — primarily mechanics — but did not extend as smoothly to the generalised calculus that followed. Continental mathematics, which adopted Leibniz's notation, developed more rapidly in the directions that the notation made easy. The notation was not a cosmetic difference — it shaped what could be seen and pursued.
 
@@ -77,10 +77,8 @@ What these cases share is not a single trigger but a common response. A domain �
 
 The formal treatment that software engineering brought to this pattern — explicit grammar, parsable syntax, defined semantics, implementation frameworks — is one chapter in a much longer story. The impulse to build a language when ordinary language falls short is not a technical invention.
 
-## Sources
+## References
 
-- Iverson, K. E. (1980). [Notation as a tool of thought](https://www.jsoftware.com/papers/tot.htm). *Communications of the ACM*, 23(8), 444–465.
-- Cajori, F. (1928–1929). *A History of Mathematical Notations*. Open Court.
-- Lavoisier, A., Guyton de Morveau, L., Berthollet, C., & Fourcroy, A. (1787). *Méthode de Nomenclature Chimique*.
-- Weininger, D. (1988). SMILES, a chemical language and information system. *Journal of Chemical Information and Computer Sciences*, 28(1), 31–36.
-- Heller, S. R., McNaught, A., Pletnev, I., Stein, S., & Tchekhovskoi, D. (2015). InChI, the IUPAC International Chemical Identifier. *Journal of Cheminformatics*, 7, 23.
+- <span id="cajori-1928"></span>**[Cajori, Florian](https://en.wikipedia.org/wiki/Florian_Cajori)** (1928–29). *A History of Mathematical Notations*, [vol. 1](https://archive.org/details/b29980343_0001) and [vol. 2](https://archive.org/details/b29980343_0002). Chicago: Open Court.
+- <span id="guyton-de-morveau-1787"></span>**[Guyton de Morveau, Louis-Bernard](https://en.wikipedia.org/wiki/Louis-Bernard_Guyton_de_Morveau)**, [Antoine Lavoisier](https://en.wikipedia.org/wiki/Antoine_Lavoisier), [Claude-Louis Berthollet](https://en.wikipedia.org/wiki/Claude_Louis_Berthollet) and [Antoine-François de Fourcroy](https://en.wikipedia.org/wiki/Antoine_Fran%C3%A7ois_de_Fourcroy) (1787). [*Méthode de nomenclature chimique*](https://archive.org/details/b2803806x). Paris: Cuchet.
+- <span id="iverson-1980"></span>**[Iverson, Kenneth E.](https://en.wikipedia.org/wiki/Kenneth_E._Iverson)** (1980). [Notation as a tool of thought](https://doi.org/10.1145/358896.358899). *Communications of the ACM* 23(8): 444–465.

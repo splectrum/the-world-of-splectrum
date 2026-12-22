@@ -26,7 +26,7 @@ Three ideas organise the design:
 
 Git was written by [Linus Torvalds](/positioning/persons/t/torvalds/) in April 2005. The [Linux kernel](https://en.wikipedia.org/wiki/Linux_kernel) project had used the proprietary [BitKeeper](https://en.wikipedia.org/wiki/BitKeeper) system under a free-of-charge licence; when that licence was withdrawn in 2005 — after [Andrew Tridgell](https://en.wikipedia.org/wiki/Andrew_Tridgell) reverse-engineered BitKeeper's protocol, prompting its owner [Larry McVoy](https://en.wikipedia.org/wiki/Larry_McVoy) to revoke it — the kernel needed a replacement, and no free alternative met Torvalds' requirements for speed and a genuinely distributed model. He began Git on 3 April 2005; it was self-hosting within days, managed the kernel's 2.6.12 release that June, and reached version 1.0 that December. Torvalds handed maintainership to [Junio Hamano](https://en.wikipedia.org/wiki/Junio_Hamano) in July 2005, who has maintained it ever since.
 
-On the name, Torvalds: "I'm an egotistical bastard, and I name all my projects after myself. First 'Linux', now 'git'." The repository's own description reads "the stupid content tracker."
+On the name, [Torvalds](#mcmillan-2005): "I'm an egotistical bastard, so I name all my projects after myself. First Linux, now git." Git's own [manual page](#git-manual) calls it "the stupid content tracker."
 
 ## Pages
 
@@ -39,7 +39,7 @@ On the name, Torvalds: "I'm an egotistical bastard, and I name all my projects a
 
 - [Linus Torvalds](/positioning/persons/t/torvalds/) — creator of Git and of the Linux kernel.
 
-## Sources
+## References
 
-- [Git](https://git-scm.com/) and the [Pro Git](https://git-scm.com/book) book — the canonical documentation.
-- [Git](https://en.wikipedia.org/wiki/Git) — Wikipedia, for overview and history.
+- <span id="git-manual"></span>**Git project** (n.d.). [git(1) manual page](https://git-scm.com/docs/git). Git documentation.
+- <span id="mcmillan-2005"></span>**McMillan, Robert** (2005). [After controversy, Torvalds begins work on "git"](https://www.computerworld.com/article/1457456/after-controversy-torvalds-begins-work-on-git.html). *Computerworld*, 20 April 2005.

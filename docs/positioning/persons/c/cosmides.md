@@ -35,7 +35,7 @@ The claim that a cognitive mechanism is an adaptation for an ancestral problem r
 
 ## References
 
-- <span id="barkow-1992"></span>**Barkow, Jerome H.**, Leda Cosmides and [John Tooby](/positioning/persons/t/tooby/) (eds) (1992). *The Adapted Mind: Evolutionary Psychology and the Generation of Culture*. New York: Oxford University Press.
+- <span id="barkow-1992"></span>**[Barkow, Jerome H.](https://en.wikipedia.org/wiki/Jerome_H._Barkow)**, Leda Cosmides and [John Tooby](/positioning/persons/t/tooby/) (eds) (1992). *The Adapted Mind: Evolutionary Psychology and the Generation of Culture*. New York: Oxford University Press.
 - <span id="buller-2005"></span>**[Buller, David J.](https://en.wikipedia.org/wiki/David_Buller)** (2005). *Adapting Minds: Evolutionary Psychology and the Persistent Quest for Human Nature*. Cambridge, MA: MIT Press.
 - <span id="cosmides-1989"></span>**Cosmides, Leda** (1989). [The logic of social exchange: has natural selection shaped how humans reason? Studies with the Wason selection task](https://doi.org/10.1016/0010-0277(89)90023-1). *Cognition* 31(3): 187–276.
 - <span id="cosmides-1992"></span>**Cosmides, Leda** and [John Tooby](/positioning/persons/t/tooby/) (1992). Cognitive adaptations for social exchange. In Jerome H. Barkow, Leda Cosmides and John Tooby (eds), *The Adapted Mind*, 163–228. New York: Oxford University Press.

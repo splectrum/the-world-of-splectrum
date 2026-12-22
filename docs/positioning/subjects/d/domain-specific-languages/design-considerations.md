@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-05-13
+lastmod: 2026-12-22
 title: "DSL Design Considerations"
 description: "When to build a domain-specific language, the costs and benefits, common pitfalls, implementation patterns, and strategies for language evolution."
 ---
@@ -13,7 +13,7 @@ Building a domain-specific language is a design decision with substantial conseq
 
 ## When to build a DSL
 
-[Mernik, Heering, and Sloane](https://doi.org/10.1145/1118890.1118892) (2005) provide the most cited decision framework. A DSL is a candidate when several conditions hold:
+[Mernik, Heering, and Sloane](#mernik-2005) (2005) provide the most cited decision framework. A DSL is a candidate when several conditions hold:
 
 **The domain has recurring problems with stable structure.** If the same kinds of problems appear repeatedly — configuring builds, specifying tests, describing infrastructure, querying data — and the structure of those problems is stable enough to formalise, a DSL can capture that structure once and apply it many times.
 
@@ -55,7 +55,7 @@ Building a domain-specific language is a design decision with substantial conseq
 
 ## Patterns
 
-[Fowler](https://martinfowler.com/dsl.html) catalogues several recurring implementation patterns:
+[Fowler](#fowler-2010) catalogues several recurring implementation patterns:
 
 **Semantic model.** The DSL populates a domain model — a set of objects that represent the domain's concepts and their relationships. The DSL's parser builds the model; the model is then interpreted or used to generate code. The semantic model decouples the DSL's syntax from its execution, making it possible to change either independently.
 
@@ -73,10 +73,10 @@ DSLs need to evolve, and evolving a language with an existing user base is harde
 
 **Additive change.** Changes that add new constructs without altering existing ones are the safest. A new keyword, a new operator, a new option on an existing construct — these extend the language without breaking existing code. The grammar grows, but existing files remain valid.
 
-**Migration tooling.** Automated tools that rewrite DSL files from one version to another reduce the cost of breaking changes. [Voelter](http://dslbook.org/) emphasises this as a workbench-era best practice — if the language author provides migration scripts, breaking changes become manageable.
+**Migration tooling.** Automated tools that rewrite DSL files from one version to another reduce the cost of breaking changes. [Voelter](#voelter-2013) emphasises this as a workbench-era best practice — if the language author provides migration scripts, breaking changes become manageable.
 
-## Sources
+## References
 
-- Mernik, M., Heering, J., & Sloane, A. M. (2005). [When and how to develop domain-specific languages](https://doi.org/10.1145/1118890.1118892). *ACM Computing Surveys*, 37(4), 316–344.
-- Fowler, M. (2010). *[Domain-Specific Languages](https://martinfowler.com/dsl.html)*. Addison-Wesley.
-- Voelter, M. (2013). *[DSL Engineering](http://dslbook.org/)*. dslbook.org.
+- <span id="fowler-2010"></span>**[Fowler, Martin](https://en.wikipedia.org/wiki/Martin_Fowler_(software_engineer))**, with Rebecca Parsons (2010). *Domain-Specific Languages*. Addison-Wesley.
+- <span id="mernik-2005"></span>**Mernik, Marjan**, Jan Heering and Anthony M. Sloane (2005). [When and how to develop domain-specific languages](https://doi.org/10.1145/1118890.1118892). *ACM Computing Surveys* 37(4): 316–344.
+- <span id="voelter-2013"></span>**Voelter, Markus** (2013). [*DSL Engineering*](http://dslbook.org/). dslbook.org.

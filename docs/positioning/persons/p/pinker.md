@@ -39,7 +39,7 @@ The reception was polarised. Supporters saw the book as overdue — a corrective
 
 ## References
 
-- <span id="barkow-1992"></span>**Barkow, Jerome H.**, [Leda Cosmides](/positioning/persons/c/cosmides/) and [John Tooby](/positioning/persons/t/tooby/) (eds) (1992). *The Adapted Mind: Evolutionary Psychology and the Generation of Culture*. New York: Oxford University Press.
+- <span id="barkow-1992"></span>**[Barkow, Jerome H.](https://en.wikipedia.org/wiki/Jerome_H._Barkow)**, [Leda Cosmides](/positioning/persons/c/cosmides/) and [John Tooby](/positioning/persons/t/tooby/) (eds) (1992). *The Adapted Mind: Evolutionary Psychology and the Generation of Culture*. New York: Oxford University Press.
 - <span id="buller-2005"></span>**[Buller, David J.](https://en.wikipedia.org/wiki/David_Buller)** (2005). *Adapting Minds: Evolutionary Psychology and the Persistent Quest for Human Nature*. Cambridge, MA: MIT Press.
 - <span id="evans-2009"></span>**[Evans, Nicholas](https://en.wikipedia.org/wiki/Nicholas_Evans_%28linguist%29)** and [Stephen C. Levinson](https://en.wikipedia.org/wiki/Stephen_Levinson) (2009). [The myth of language universals: language diversity and its importance for cognitive science](https://doi.org/10.1017/S0140525X0999094X). *Behavioral and Brain Sciences* 32(5): 429–448.
 - <span id="fodor-2000"></span>**[Fodor, Jerry](/positioning/persons/f/fodor/)** (2000). [*The Mind Doesn't Work That Way: The Scope and Limits of Computational Psychology*](https://doi.org/10.7551/mitpress/4627.001.0001). Cambridge, MA: MIT Press.

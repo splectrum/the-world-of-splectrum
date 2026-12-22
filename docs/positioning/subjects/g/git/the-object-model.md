@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-05-29
+lastmod: 2026-12-22
 title: "The object model"
 description: "Git's object model as a content-addressable store: blobs, trees, commits and tags, the staging index, and integrity from hashing, from SHA-1 to SHA-256."
 ---
@@ -24,11 +24,11 @@ Between the working files and the object store sits the **index** (the staging a
 
 ## Hashing: SHA-1 to SHA-256
 
-Git originally named objects by [SHA-1](https://en.wikipedia.org/wiki/SHA-1) — chosen, in Torvalds' account, mainly to guard against accidental corruption rather than as a security measure. After the 2017 [SHAttered](https://shattered.io/) demonstration of a practical SHA-1 collision, Git adopted a collision-detecting SHA-1 variant, and a transition to [SHA-256](https://en.wikipedia.org/wiki/SHA-2) has been specified; as of 2026 it is available but not the default, and most repositories remain on SHA-1.
+Git originally named objects by [SHA-1](https://en.wikipedia.org/wiki/SHA-1) — chosen, in Torvalds' account, mainly to guard against accidental corruption rather than as a security measure. After the 2017 [SHAttered](#stevens-2017) demonstration of a practical SHA-1 collision, Git adopted a collision-detecting SHA-1 variant, and a transition to [SHA-256](https://en.wikipedia.org/wiki/SHA-2) has been specified; as of 2026 it is available but not the default, and most repositories remain on SHA-1.
 
-For the byte-level details, see the [Git Internals](https://git-scm.com/book/en/v2/Git-Internals-Git-Objects) chapter of Pro Git.
+For the byte-level details, see the [Git Internals](https://git-scm.com/book/en/v2/Git-Internals-Git-Objects) chapter of [*Pro Git*](#chacon-2014).
 
-## Sources
+## References
 
-- [Pro Git, Git Internals](https://git-scm.com/book/en/v2/Git-Internals-Git-Objects) — the object database in full.
-- [The SHAttered attack](https://shattered.io/) — the 2017 SHA-1 collision.
+- <span id="chacon-2014"></span>**Chacon, Scott** and Ben Straub (2014). [*Pro Git*](https://git-scm.com/book/en/v2), 2nd edition. Apress.
+- <span id="stevens-2017"></span>**Stevens, Marc**, Elie Bursztein, Pierre Karpman, Ange Albertini and Yarik Markov (2017). [The first collision for full SHA-1](https://doi.org/10.1007/978-3-319-63688-7_19). In *Advances in Cryptology – CRYPTO 2017*, Lecture Notes in Computer Science, 570–596. Cham: Springer.

@@ -20,11 +20,11 @@ German idealism put the subject into the constitution of reality. [Kant](/positi
 
 ## The core move
 
-Kant's thing-in-itself — the reality beyond all appearance — is, in Hegel's words, "still only a product of thought" (*Encyclopaedia Logic* § 44, tr. Wallace). If it is truly unknowable, we cannot even affirm its existence. The German idealists took this seriously: there is no reality that stands entirely outside the subject's activity. The world is not a given that thought merely receives — it is something thought participates in constituting.
+Kant's thing-in-itself — the reality beyond all appearance — is, in [Hegel](#hegel-1817)'s words, "still only a product of thought" (*Encyclopaedia Logic* § 44, tr. Wallace). If it is truly unknowable, we cannot even affirm its existence. The German idealists took this seriously: there is no reality that stands entirely outside the subject's activity. The world is not a given that thought merely receives — it is something thought participates in constituting.
 
 ## Key developments
 
-**[Kant](/positioning/persons/k/kant/)** set the problem. The *Critique of Pure Reason* (1781) established that we do not know things as they are in themselves — we know them as they appear to us, structured by the categories of the understanding and the forms of intuition (space and time). The thing-in-itself remains forever beyond reach. This was both a liberation (we can know the phenomenal world with certainty) and a prison (the noumenal world is closed to us). The idealists accepted the liberation and rejected the prison.
+**[Kant](/positioning/persons/k/kant/)** set the problem. The [*Critique of Pure Reason*](#kant-1781) (1781) established that we do not know things as they are in themselves — we know them as they appear to us, structured by the categories of the understanding and the forms of intuition (space and time). The thing-in-itself remains forever beyond reach. This was both a liberation (we can know the phenomenal world with certainty) and a prison (the noumenal world is closed to us). The idealists accepted the liberation and rejected the prison.
 
 **Fichte** made the subject the starting point. The I posits itself, and in doing so posits the not-I as its counterpart. Everything begins with self-positing — an act, not a substance. The ground is dynamic: the I strives against its own limit, and this striving is what produces both self-consciousness and world.
 
@@ -40,7 +40,13 @@ German idealism's direct influence waned after Hegel, but its questions persist:
 
 ## Where German idealism stops
 
-Schelling's own late philosophy turned against Hegel's, insisting that reason cannot derive the fact *that* anything exists at all; [Kierkegaard](/positioning/persons/k/kierkegaard/) defended the existing individual against the system; Feuerbach and [Marx](/positioning/persons/m/marx/) turned the dialectic from spirit to the material and the social; and by mid-century the call to go "back to Kant" offered his philosophy, in the *Stanford Encyclopedia*'s words, "as an alternative to both speculative metaphysics and materialism".
+Schelling's own late philosophy turned against Hegel's, insisting that reason cannot derive the fact *that* anything exists at all; [Kierkegaard](/positioning/persons/k/kierkegaard/) defended the existing individual against the system; Feuerbach and [Marx](/positioning/persons/m/marx/) turned the dialectic from spirit to the material and the social; and by mid-century the call to go "back to Kant" offered his philosophy, in the [*Stanford Encyclopedia*](#heis-2026)'s words, "as an alternative to both speculative metaphysics and materialism".
+
+## References
+
+- <span id="hegel-1817"></span>**[Hegel, Georg Wilhelm Friedrich](/positioning/persons/h/hegel/)** (1817). *Encyklopädie der philosophischen Wissenschaften im Grundrisse* (*Encyclopaedia of the Philosophical Sciences*). Heidelberg: August Oßwald (revised 1827, 1830). The Logic quoted from [*The Logic of Hegel*](https://www.gutenberg.org/ebooks/55108), tr. William Wallace, 2nd edition. Oxford: Clarendon Press, 1892.
+- <span id="heis-2026"></span>**Heis, Jeremy** (2026). [Neo-Kantianism](https://plato.stanford.edu/entries/neo-kantianism/). *Stanford Encyclopedia of Philosophy* (first published 18 May 2018; substantive revision 11 December 2026).
+- <span id="kant-1781"></span>**[Kant, Immanuel](/positioning/persons/k/kant/)** (1781). *Critik der reinen Vernunft*. Riga: Johann Friedrich Hartknoch; 2nd edition 1787. AA III (2nd edition) and IV (1st edition); cited by AA page or by A (1781) and B (1787) page. Quoted from [*Critique of Pure Reason*](https://www.gutenberg.org/ebooks/4280), tr. J. M. D. Meiklejohn. London: Henry G. Bohn, 1855.
 
 ---
 

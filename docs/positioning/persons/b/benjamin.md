@@ -81,7 +81,7 @@ Benjamin wrote as a critic and was long read as one; the philosophy under his cr
 - <span id="benjamin-1996"></span>**Benjamin, Walter** (1996–2003). *Selected Writings*, 4 vols, ed. Marcus Bullock, Michael W. Jennings, Howard Eiland and Gary Smith. Cambridge, MA: Belknap Press of Harvard University Press.
 - <span id="de-man-1985"></span>**[de Man, Paul](/positioning/persons/d/de-man/)** (1985). ["Conclusions": Walter Benjamin's "The Task of the Translator"](https://doi.org/10.2307/2929923). Messenger Lecture, Cornell University, 4 March 1983. *Yale French Studies* 69: 25–46.
 - <span id="derrida-1985"></span>**[Derrida, Jacques](/positioning/persons/d/derrida/)** (1985). "Des Tours de Babel", tr. Joseph F. Graham. In Joseph F. Graham (ed.), *Difference in Translation*. Ithaca: Cornell University Press.
-- <span id="derrida-1990"></span>**[Derrida, Jacques](/positioning/persons/d/derrida/)** (1990). "Force of law: the 'mystical foundation of authority'", tr. Mary Quaintance. *Cardozo Law Review* 11(5–6): 919–1045.
+- <span id="derrida-1990"></span>**[Derrida, Jacques](/positioning/persons/d/derrida/)** (1990). [Force of law: the "mystical foundation of authority"](https://larc.cardozo.yu.edu/clr/vol11/iss5/2/), tr. Mary Quaintance. *Cardozo Law Review* 11(5–6).
 - <span id="osborne-2025"></span>**[Osborne, Peter](https://en.wikipedia.org/wiki/Peter_Osborne_(philosopher))** and Matthew Charles (2025). [Walter Benjamin](https://plato.stanford.edu/entries/benjamin/). *Stanford Encyclopedia of Philosophy* (first published 18 January 2011; substantive revision 23 December 2025).
 
 ---

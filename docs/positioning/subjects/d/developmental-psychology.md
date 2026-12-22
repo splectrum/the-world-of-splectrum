@@ -18,7 +18,7 @@ Language acquisition is the arena because it is the one capability every child a
 
 ## Shaping from outside
 
-[Behaviourism](/positioning/subjects/b/behaviourism/) answered that learning is done *to* the child. [Skinner](/positioning/persons/s/skinner/) extended the framework to its most ambitious case in *Verbal Behavior* (1957): language as behaviour like any other, shaped by conditioning and differential reinforcement, with no inner process worth studying — the organism's history of consequences carries the whole explanation. [Chomsky](/positioning/persons/c/chomsky/)'s 1959 review of that book became the hinge on which the field turned: the argument that shaping from outside cannot account for what children actually produce — novel sentences never uttered before, errors never modelled for them — marked the limit of the answer and opened the door to the study of internal process.
+[Behaviourism](/positioning/subjects/b/behaviourism/) answered that learning is done *to* the child. [Skinner](#skinner-1957) extended the framework to its most ambitious case in *Verbal Behavior* (1957): language as behaviour like any other, shaped by conditioning and differential reinforcement, with no inner process worth studying — the organism's history of consequences carries the whole explanation. [Chomsky](#chomsky-1959)'s 1959 review of that book became the hinge on which the field turned: the argument that shaping from outside cannot account for what children actually produce — novel sentences never uttered before, errors never modelled for them — marked the limit of the answer and opened the door to the study of internal process.
 
 ## The endowment unfolding
 
@@ -37,3 +37,8 @@ The third stream answered that development is the child's own construction, work
 ---
 
 Taken together, the three streams make the question itself empirical: whether development is imposed, unfolded, or built is not settled by definition but watched, in children, longitudinally.
+
+## References
+
+- <span id="chomsky-1959"></span>**[Chomsky, Noam](/positioning/persons/c/chomsky/)** (1959). [Review of B. F. Skinner, *Verbal Behavior*](https://doi.org/10.2307/411334). *Language* 35(1): 26–58.
+- <span id="skinner-1957"></span>**[Skinner, B. F.](/positioning/persons/s/skinner/)** (1957). *Verbal Behavior*. New York: Appleton-Century-Crofts.
