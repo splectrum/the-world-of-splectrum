@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-06-13
+lastmod: 2026-12-22
 title: "Stephen Wolfram (1959–)"
 description: "Stephen Wolfram, British-American physicist and computer scientist, argues in A New Kind of Science that simple programs underlie nature's complexity."
 ---
@@ -9,19 +9,19 @@ description: "Stephen Wolfram, British-American physicist and computer scientist
 
 # Stephen Wolfram (1959–)
 
-Stephen Wolfram, the physicist of *A New Kind of Science*, was born in London in 1959. He published his first physics paper at fifteen, earned a PhD in theoretical physics from Caltech at twenty, and received a MacArthur Fellowship at twenty-one. His early academic work on cellular automata and complexity — conducted at Caltech and the Institute for Advanced Study in Princeton — established the research programme he has pursued since.
+Stephen Wolfram, the physicist of [*A New Kind of Science*](#wolfram-2002), was born in London in 1959. He published his first physics paper at fifteen, earned a PhD in theoretical physics from Caltech at twenty, and received a MacArthur Fellowship at twenty-one. His early academic work on cellular automata and complexity — conducted at Caltech and the Institute for Advanced Study in Princeton — established the research programme he has pursued since.
 
-In 1987 he founded Wolfram Research and created [Mathematica](https://en.wikipedia.org/wiki/Mathematica), a computational software system that became a standard tool across science and engineering. The commercial success of Wolfram Research gave him the independence to pursue his research outside the academic system — *A New Kind of Science* was self-published after a decade of largely solitary work. He later developed the Wolfram Language and Wolfram Alpha. The combination of genuine technical achievement, commercial ambition, and sweeping claims has made him a polarising figure: admired for the tools, contested on the science. Wolfram positions *A New Kind of Science* as a paradigm shift — a replacement for equation-based science. Most working scientists have treated it as an addition — cellular automata and computational models as useful tools alongside, not replacing, differential equations, statistical mechanics, and evolutionary theory. The tools (Mathematica, the Wolfram Language) have been widely adopted; the paradigm claim has not.
+In 1987 he founded Wolfram Research and created [Mathematica](https://en.wikipedia.org/wiki/Mathematica), a computational software system that became a standard tool across science and engineering. The commercial success of Wolfram Research gave him the independence to pursue his research outside the academic system — [*A New Kind of Science*](#wolfram-2002) was self-published after a decade of largely solitary work. He later developed the Wolfram Language and Wolfram Alpha. The combination of genuine technical achievement, commercial ambition, and sweeping claims has made him a polarising figure: admired for the tools, contested on the science. Wolfram positions *A New Kind of Science* as a paradigm shift — a replacement for equation-based science. Most working scientists have treated it as an addition — cellular automata and computational models as useful tools alongside, not replacing, differential equations, statistical mechanics, and evolutionary theory. The tools (Mathematica, the Wolfram Language) have been widely adopted; the paradigm claim has not.
 
 ---
 
 ## Cellular automata and simple programs
 
-Wolfram's early work (1980s) systematised the study of [cellular automata](https://en.wikipedia.org/wiki/Cellular_automaton) — grids of cells that update their state according to simple local rules. He classified one-dimensional cellular automata into four behavioural classes: fixed points, periodic cycles, chaos, and complex structures (Class 4 — the most interesting, producing long-lived localised structures and apparent computation). [Rule 110](https://en.wikipedia.org/wiki/Rule_110), a one-dimensional cellular automaton, was later proved Turing-complete — capable of universal computation.
+Wolfram's early work (1980s) systematised the study of [cellular automata](https://en.wikipedia.org/wiki/Cellular_automaton) — grids of cells that update their state according to simple local rules. He classified one-dimensional cellular automata into four behavioural classes: fixed points, periodic cycles, chaos, and complex structures (Class 4 — the most interesting, producing long-lived localised structures and apparent computation). [Rule 110](https://en.wikipedia.org/wiki/Rule_110), a one-dimensional cellular automaton, was later proved Turing-complete — capable of universal computation. The technical work on cellular automata from the 1980s is collected in [*Cellular Automata and Complexity: Collected Papers*](#wolfram-1994) (1994).
 
 The observation that drives the programme: extremely simple rules can produce extremely complex behaviour. The complexity is not in the rule but in the iteration. This challenges the assumption that complex phenomena require complex explanations — a simple program can produce behaviour that is, for practical purposes, as unpredictable and richly structured as anything in nature.
 
-Wolfram's central claim is that the universe is a computation, and that the right framework for understanding nature is not traditional mathematics (differential equations, symmetry groups) but the study of simple programs and their behaviour. *A New Kind of Science* (2002) surveys thousands of simple computational systems (cellular automata, Turing machines, substitution systems) and argues that many produce behaviour as complex as anything in nature from rules that can be stated in a line. The claim is both methodological (study simple programs, not equations) and ontological (nature itself is running simple programs).
+Wolfram's central claim is that the universe is a computation, and that the right framework for understanding nature is not traditional mathematics (differential equations, symmetry groups) but the study of simple programs and their behaviour. [*A New Kind of Science*](#wolfram-2002) (2002) surveys thousands of simple computational systems (cellular automata, Turing machines, substitution systems) and argues that many produce behaviour as complex as anything in nature from rules that can be stated in a line. The claim is both methodological (study simple programs, not equations) and ontological (nature itself is running simple programs).
 
 ---
 
@@ -35,18 +35,17 @@ If computational irreducibility is widespread in nature, it has consequences for
 
 ## The Wolfram Physics Project
 
-The [Wolfram Physics Project](https://en.wikipedia.org/wiki/Wolfram_Physics_Project) (2020–) proposes a specific computational model of fundamental physics. The universe is a hypergraph — a network of abstract relations — rewritten by simple rules. Space emerges from the large-scale structure of the hypergraph. Time emerges from the sequence of rule applications. Causal structure emerges from the dependencies between updates. Wolfram claims that general relativity emerges from the large-scale curvature of the hypergraph, and that quantum mechanics emerges from the branching structure of the multiway graph (the graph of all possible rule applications).
+The [Wolfram Physics Project](#wolfram-2020) (2020–) proposes a specific computational model of fundamental physics. The universe is a hypergraph — a network of abstract relations — rewritten by simple rules. Space emerges from the large-scale structure of the hypergraph. Time emerges from the sequence of rule applications. Causal structure emerges from the dependencies between updates. Wolfram claims that general relativity emerges from the large-scale curvature of the hypergraph, and that quantum mechanics emerges from the branching structure of the multiway graph (the graph of all possible rule applications).
 
 The project is ambitious and contested. Sympathetic physicists (notably Jonathan Gorard) have developed some of the mathematical connections to established physics. Critics have questioned whether the claimed derivations of general relativity and quantum mechanics are rigorous, whether the framework makes testable predictions, and whether the "simple rule" claim is meaningful (the simplicity of the rule may be offset by the complexity of the initial conditions or the interpretation).
 
 ---
 
-## Key works
+## References
 
-- [*A New Kind of Science*](https://en.wikipedia.org/wiki/A_New_Kind_of_Science) (2002) — the survey of simple programs, computational irreducibility, the computational universe thesis
-- *Cellular Automata and Complexity: Collected Papers* (1994) — the technical work on cellular automata from the 1980s
-- [Wolfram Physics Project](https://www.wolframphysics.org/) (2020–) — the hypergraph model, emergence of spacetime, the multiway graph
-- [Mathematica](https://en.wikipedia.org/wiki/Mathematica) (1988–) — the computational software system
+- <span id="wolfram-1994"></span>**Wolfram, Stephen** (1994). *Cellular Automata and Complexity: Collected Papers*. Reading, MA: Addison-Wesley.
+- <span id="wolfram-2002"></span>**Wolfram, Stephen** (2002). [*A New Kind of Science*](https://www.wolframscience.com/nks/). Champaign, IL: Wolfram Media.
+- <span id="wolfram-2020"></span>**Wolfram, Stephen** (2020–). [The Wolfram Physics Project](https://www.wolframphysics.org/). Project website.
 
 ---
 

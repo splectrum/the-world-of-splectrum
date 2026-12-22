@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-10-12
+lastmod: 2026-12-22
 title: "David B. Wong (1949–)"
 description: "Wong's pluralistic relativism admits many valid moralities but bounds them by universal constraints — a relativism with a floor, not anything-goes."
 ---
@@ -9,7 +9,7 @@ description: "Wong's pluralistic relativism admits many valid moralities but bou
 
 # David B. Wong (1949–)
 
-[David B. Wong](https://plato.stanford.edu/entries/moral-relativism/), the philosopher of pluralistic relativism, is Susan Fox Beischer and George D. Beischer Professor of Philosophy at Duke University. His first book, *Moral Relativity* (1984), set out an early version of the view; *Natural Moralities: A Defense of Pluralistic Relativism* (2006) is its mature statement. He is also a prominent figure in comparative philosophy, bringing Confucian and Daoist thought into sustained dialogue with contemporary analytic ethics rather than treating it as a historical curiosity.
+[David B. Wong](https://plato.stanford.edu/entries/moral-relativism/), the philosopher of pluralistic relativism, is Susan Fox Beischer and George D. Beischer Professor of Philosophy at Duke University. His first book, [*Moral Relativity*](#wong-1984) (1984), set out an early version of the view; [*Natural Moralities: A Defense of Pluralistic Relativism*](#wong-2006) (2006) is its mature statement. He is also a prominent figure in comparative philosophy, bringing Confucian and Daoist thought into sustained dialogue with contemporary analytic ethics rather than treating it as a historical curiosity.
 
 ---
 
@@ -35,11 +35,10 @@ A second difficulty is the accommodation ideal. Critics ask on what footing acco
 
 ---
 
-## Key works
+## References
 
-- *Moral Relativity* (1984) — the first statement of the relativist view
-- [*Natural Moralities: A Defense of Pluralistic Relativism*](https://global.oup.com/academic/product/natural-moralities-9780195305395) (2006) — the mature theory, with the constraints and the accommodation ideal
-- *Moral Relativism and Chinese Philosophy* (2014, co-edited) — comparative essays on the relativism debate
+- <span id="wong-1984"></span>**Wong, David B.** (1984). [*Moral Relativity*](https://doi.org/10.1525/9780520335028). Berkeley: University of California Press.
+- <span id="wong-2006"></span>**Wong, David B.** (2006). [*Natural Moralities: A Defense of Pluralistic Relativism*](https://doi.org/10.1093/0195305396.001.0001). New York: Oxford University Press.
 
 ---
 

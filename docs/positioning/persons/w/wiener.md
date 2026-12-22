@@ -2,7 +2,7 @@
 layout: default
 title: "Norbert Wiener (1894–1964)"
 description: "Norbert Wiener, founder of cybernetics: feedback and the science of communication and control in animal and machine, the Macy conferences, and his legacy."
-lastmod: 2026-05-26
+lastmod: 2026-12-22
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Wiener
@@ -17,7 +17,7 @@ He died on 18 March 1964 in Stockholm.
 
 ## Cybernetics
 
-*Cybernetics: or Control and Communication in the Animal and the Machine* (MIT Press, 1948) is the founding text. The title names the programme: the same mathematical framework applies to control and communication whether the system is biological or engineered. The book draws on statistical mechanics, information theory, neurophysiology, and control engineering, treating them as aspects of a single subject.
+[*Cybernetics: or Control and Communication in the Animal and the Machine*](#wiener-1948) (1948) is the founding text. The title names the programme: the same mathematical framework applies to control and communication whether the system is biological or engineered. The book draws on statistical mechanics, information theory, neurophysiology, and control engineering, treating them as aspects of a single subject.
 
 The core concepts:
 
@@ -27,7 +27,7 @@ The core concepts:
 
 **Information and entropy.** Wiener developed a connection between information and entropy independently of (and roughly contemporaneously with) [Claude Shannon](/positioning/persons/s/shannon/)'s information theory. His formulation: information is a measure of organisation; entropy is a measure of disorganisation. A message carries information to the extent that it reduces uncertainty. The connection to thermodynamics was deliberate — Wiener saw communication and thermodynamics as aspects of the same picture.
 
-**The human use of human beings.** *The Human Use of Human Beings: Cybernetics and Society* (1950) extended the framework into social and political territory. Wiener argued that automation and cybernetic technology could liberate or enslave, depending on whether they were designed to serve human purposes or to replace human judgment. The book anticipated debates about AI, automation, and labour displacement by decades.
+**The human use of human beings.** [*The Human Use of Human Beings: Cybernetics and Society*](#wiener-1950) (1950) extended the framework into social and political territory. Wiener argued that automation and cybernetic technology could liberate or enslave, depending on whether they were designed to serve human purposes or to replace human judgment. The book anticipated debates about AI, automation, and labour displacement by decades.
 
 ## The Macy conferences
 
@@ -37,7 +37,7 @@ The conferences established that feedback, information, and self-regulation coul
 
 ## Mathematics
 
-Wiener's mathematical contributions predate and underpin cybernetics. His work on Brownian motion (the Wiener process) provided the mathematical foundation for stochastic processes. The Wiener filter (1940s) — optimal estimation of a signal from noisy data — emerged from the wartime fire-control work and became foundational in signal processing. Generalised harmonic analysis extended Fourier methods to non-periodic functions. The Paley-Wiener theorem characterises the frequency-domain properties of causal systems.
+Wiener's mathematical contributions predate and underpin cybernetics. His work on Brownian motion (the Wiener process) provided the mathematical foundation for stochastic processes. The Wiener filter (1940s) — optimal estimation of a signal from noisy data — emerged from the wartime fire-control work and became foundational in signal processing. Generalised harmonic analysis extended Fourier methods to non-periodic functions. The Paley-Wiener theorem characterises the frequency-domain properties of causal systems. The Wiener filter is set out in [*Extrapolation, Interpolation, and Smoothing of Stationary Time Series*](#wiener-1949) (1949), known informally as "the yellow peril" for its difficulty and its yellow cover.
 
 ## Reception and legacy
 
@@ -45,8 +45,8 @@ Cybernetics as a unified discipline did not survive its first generation. By the
 
 But the concepts survived the fragmentation. The tradition Wiener launched reshaped control theory, influenced artificial intelligence, shaped systems thinking, and fed directly into complex adaptive systems research a generation later. Feedback became standard vocabulary across engineering, biology, economics, and management. The second-order cybernetics of [von Foerster](/positioning/persons/v/von-foerster/), [Maturana](/positioning/persons/m/maturana/), and [Varela](/positioning/persons/v/varela/) brought the observer into the system and developed autopoiesis. CAS inherited feedback as a foundational concept while breaking from the homeostatic emphasis toward adaptation and open-ended change.
 
-## Key works
+## References
 
-- *Cybernetics: or Control and Communication in the Animal and the Machine* (MIT Press, 1948; 2nd ed. 1961) — the founding text of cybernetics.
-- *The Human Use of Human Beings: Cybernetics and Society* (Houghton Mifflin, 1950; revised 1954) — the social and political implications.
-- *Extrapolation, Interpolation, and Smoothing of Stationary Time Series* (MIT Press, 1949) — the Wiener filter; known informally as "the yellow peril" for its difficulty and its yellow cover.
+- <span id="wiener-1948"></span>**Wiener, Norbert** (1948). [*Cybernetics: Or Control and Communication in the Animal and the Machine*](https://doi.org/10.7551/mitpress/11810.001.0001). Cambridge, MA: Technology Press; New York: Wiley (linked: the MIT Press reissue of the second edition, 2019).
+- <span id="wiener-1949"></span>**Wiener, Norbert** (1949). [*Extrapolation, Interpolation, and Smoothing of Stationary Time Series*](https://doi.org/10.7551/mitpress/2946.001.0001). Cambridge, MA: Technology Press of MIT; New York: Wiley (linked: the MIT Press edition).
+- <span id="wiener-1950"></span>**Wiener, Norbert** (1950). *The Human Use of Human Beings: Cybernetics and Society*. Boston: Houghton Mifflin. Revised edition 1954.

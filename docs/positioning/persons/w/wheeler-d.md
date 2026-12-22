@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-05-27
+lastmod: 2026-12-22
 title: "David Wheeler (1927–2004)"
 description: "David Wheeler, British computer scientist: the first assembler, the invention of the subroutine, the Wheeler jump, and programming on the EDSAC."
 ---
@@ -23,11 +23,11 @@ He was made a Fellow of the Royal Society (1981). He died on 13 December 2004 in
 
 **The initial orders.** The EDSAC's initial orders — Wheeler's 31-instruction bootstrap — were the first assembler: a programme that reads a sequence of mnemonics (short alphabetic codes representing machine instructions) and translates them into the binary patterns the machine executes. Before the initial orders, programming the EDSAC required entering binary codes directly. After them, programmers could write in a notation that was still close to the machine but readable by humans. The step is small in hindsight and was revolutionary in practice: it created the first layer of abstraction in programming, and the principle — that programmes can be written in languages that are then translated into machine code — is the foundation of all subsequent programming-language development. Loaded into the machine in binary, the bootstrap was, in a precise sense, the first software tool.
 
-**The subroutine and the Wheeler jump.** Wheeler invented the subroutine. A subroutine is a closed, reusable block of code that performs a specific task, can be called from any point in a programme, and returns control to the caller when finished. The concept requires a mechanism for storing the return address (the point in the calling programme to which control should return) and for jumping to that address when the subroutine completes. Wheeler invented this mechanism — the Wheeler jump — for the EDSAC. The subroutine made it possible to write modular programmes: a library of subroutines for common tasks (input/output, arithmetic, mathematical functions) could be maintained and reused across programmes. Wilkes, Wheeler, and [Stanley Gill](https://en.wikipedia.org/wiki/Stanley_Gill) published *The Preparation of Programs for an Electronic Digital Computer* (1951), the first textbook on programming, which documented the subroutine library approach.
+**The subroutine and the Wheeler jump.** Wheeler invented the subroutine. A subroutine is a closed, reusable block of code that performs a specific task, can be called from any point in a programme, and returns control to the caller when finished. The concept requires a mechanism for storing the return address (the point in the calling programme to which control should return) and for jumping to that address when the subroutine completes. Wheeler invented this mechanism — the Wheeler jump — for the EDSAC. The subroutine made it possible to write modular programmes: a library of subroutines for common tasks (input/output, arithmetic, mathematical functions) could be maintained and reused across programmes. [Wilkes, Wheeler, and Stanley Gill](#wilkes-1951) published *The Preparation of Programs for an Electronic Digital Computer* (1951), the first textbook on programming, which documented the subroutine library approach. Wheeler described the subroutine mechanism in "[The use of sub-routines in programmes](#wheeler-1952)" (1952).
 
 ---
 
-## Key works
+## References
 
-- Wilkes, M. V., D. J. Wheeler, and S. Gill, *The Preparation of Programs for an Electronic Digital Computer* (Addison-Wesley, 1951) — the first programming textbook; the subroutine library approach
-- Wheeler, D. J., "The use of sub-routines in programmes," *Proceedings of the ACM National Meeting* (1952) — the subroutine mechanism described
+- <span id="wheeler-1952"></span>**Wheeler, David J.** (1952). [The use of sub-routines in programmes](https://doi.org/10.1145/609784.609816). In *Proceedings of the 1952 ACM National Meeting (Pittsburgh)*, 235–236.
+- <span id="wilkes-1951"></span>**[Wilkes, Maurice V.](https://en.wikipedia.org/wiki/Maurice_Wilkes)**, David J. Wheeler and [Stanley Gill](https://en.wikipedia.org/wiki/Stanley_Gill) (1951). *The Preparation of Programs for an Electronic Digital Computer*. Cambridge, MA: Addison-Wesley.

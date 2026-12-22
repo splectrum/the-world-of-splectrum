@@ -595,3 +595,18 @@ Batch P11 (t, v):
 - **Page-voice priority claims, older than the sweep:** von Foerster ("anticipates Maturana and Varela's structural coupling", "a remarkable interdisciplinary unit"), von Neumann ("anticipated the discovery of DNA's role"), von Uexküll ("anticipated cybernetic ideas by decades"), Veblen ("The question was prescient"), Tulving ("is the systematic statement", in the life paragraph).
 - **Left the page with Key works** (nothing relies on them): Taylor, *Philosophical Arguments*; Tooby and Cosmides's 1997 primer (its URL is dead); Toynbee, *Mankind and Mother Earth*; von Glasersfeld, *The Construction of Knowledge*. Torvalds lists software only and has no References.
 
+Batch P12 (w, z):
+
+- **Wheeler:** the liquid-drop model is dated "in Copenhagen (1934–35)", but the Bohr–Wheeler paper is from 1939 (Princeton); the Hahn and Strassmann (1938) and Meitner and Frisch findings name no works; the "it from bit" quotation ("Every particle, every field of force…") is unchecked (the only full text found is an upload).
+- **White (Leslie):** the energy-law quotation is unchecked, and it is unclear whether the 1943 or the 1949 wording is quoted; "White answered that Steward confused history…" has no source.
+- **Williams (Bernard):** "one thought too many" and "channel" are unchecked; Nussbaum, McDowell and Korsgaard name no works.
+- **Wittgenstein:** the *Investigations* quotations (Anscombe) cannot be checked against a lawful open copy; the letter to von Ficker names no source; Baker and Hacker name no works.
+- **Wilson (Jessica):** "presently good reason to think that there is libertarian free will…" is unchecked; the 2015 paper's volume is dated 2016 by Crossref.
+- **Zahavi:** the quotations now route to their sources (2001, 2011a–c); the Henry and Habermas disputes and the critics in "Where Zahavi stops" (Schmid, Metzinger, Albahari, Higgins) name no works; *Husserl's Phenomenology* is 2003 on the page and 2002 in Open Library; a 2018 reply reads "present themselves differently" where the page has "are given differently".
+- **Zenil:** the page and *The algorithmic information theory debate* (assembly theory) name "Allen Uthamacumaran"; Crossref and the entry give "Abicumaran Uthamacumaran". The HAL thesis link sits behind a bot check.
+- **Zermelo:** Boltzmann's 10^(10^19)-year estimate and his reply name no work (also on Boltzmann); Gödel (1938) and Cohen (1963) stay Wikipedia links; the 1904 critics (Borel and others) name no works.
+- **Zhuangzi:** Sima Qian's *Shiji* is unrouted and needs an edition; the ctext copy has no edition year; "the swimmer" stands unexplained.
+- **Walker:** "Time is an object" is Aeon's headline; the entry here, on Cronin and on three assembly-theory pages uses the page title "Time is not an illusion. It's an object with physical size"; unify.
+- **Names that cite a work the page does not name:** Wallace (van Wyhe, Costa; Berry's "a prisoner of scientific parentheses"); Williams (Fisher's and Haldane's scepticism); Wright (the Dobzhansky–Wright *Genetics of Natural Populations* papers); Wilson (D. S.) (Frank and Gardner, Heath, West and Gardner); Woese (Crick's "frozen accident", Doolittle); Wolfram (Gorard); Wolpert (the physical limits of inference); Wong (Williams on relativism).
+- **Left the page with Key works** (nothing relies on them): Walker's Long Now talk (2025, kept on the development page); Wong's *Moral Relativism and Chinese Philosophy* (2014, edited by Xiao and Huang, not Wong); Ziporyn's translation (2020); "Victorian bestseller".
+

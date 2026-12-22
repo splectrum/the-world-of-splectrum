@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-05-28
+lastmod: 2026-12-22
 title: "David Sloan Wilson (1949–)"
 description: "David Sloan Wilson, evolutionary biologist: multilevel selection and the revival of group selection, Unto Others with Sober, prosociality, and religion."
 ---
@@ -9,7 +9,7 @@ description: "David Sloan Wilson, evolutionary biologist: multilevel selection a
 
 # David Sloan Wilson (1949–)
 
-David Sloan Wilson, the evolutionary biologist of multilevel selection, was born in 1949. He is the son of the novelist [Sloan Wilson](https://en.wikipedia.org/wiki/Sloan_Wilson) (*The Man in the Gray Flannel Suit*). He was an undergraduate at the University of Rochester and did his PhD at Michigan State University (1975). His trait-group model ("A theory of group selection", *PNAS*, 1975) showed how selection within small groups formed inside a larger population could favour traits that benefit the group, including altruistic ones.
+David Sloan Wilson, the evolutionary biologist of multilevel selection, was born in 1949. He is the son of the novelist [Sloan Wilson](https://en.wikipedia.org/wiki/Sloan_Wilson) (*The Man in the Gray Flannel Suit*). He was an undergraduate at the University of Rochester and did his PhD at Michigan State University (1975). His trait-group model ("[A theory of group selection](#wilson-1975)", *PNAS*, 1975) showed how selection within small groups formed inside a larger population could favour traits that benefit the group, including altruistic ones.
 
 He has been professor of biology and anthropology at Binghamton University (State University of New York) since 1988, and is Distinguished Professor of Biology and Anthropology (now emeritus). He founded the Evolutionary Studies (EvoS) programme at Binghamton — an interdisciplinary curriculum applying evolutionary thinking across the humanities and social sciences — and later expanded it to a national consortium. He founded the Evolution Institute, a think tank applying evolutionary science to policy. He has been President of the International Society for Evolution, Medicine, and Public Health.
 
@@ -19,25 +19,25 @@ Wilson's career has been devoted to a single programme: demonstrating that group
 
 ## Multilevel selection
 
-With the philosopher [Elliott Sober](/positioning/persons/s/sober/), Wilson revived multilevel selection theory. *Unto Others: The Evolution and Psychology of Unselfish Behavior* (1998) argued that natural selection operates at multiple levels simultaneously — genes, organisms, and groups — and that the question is not which level is "real" but how selection at different levels interacts in particular cases. The argument reopened a question that [George C. Williams](/positioning/persons/w/williams/)' *Adaptation and Natural Selection* (1966) had closed for a generation. Where Williams and [Dawkins](/positioning/persons/d/dawkins/) maintained that gene-level selection is the only level that matters, Wilson and Sober argued that group-level selection can override individual-level selection under specifiable conditions — and that these conditions are met in real biological systems.
+With the philosopher [Elliott Sober](#sober-1998), Wilson revived multilevel selection theory. [*Unto Others: The Evolution and Psychology of Unselfish Behavior*](#sober-1998) (1998) argued that natural selection operates at multiple levels simultaneously — genes, organisms, and groups — and that the question is not which level is "real" but how selection at different levels interacts in particular cases. The argument reopened a question that [George C. Williams](#williams-1966)' *Adaptation and Natural Selection* (1966) had closed for a generation. Where Williams and [Dawkins](/positioning/persons/d/dawkins/) maintained that gene-level selection is the only level that matters, Wilson and Sober argued that group-level selection can override individual-level selection under specifiable conditions — and that these conditions are met in real biological systems.
 
-The formal framework, developed in *Unto Others* and in Wilson's own work from the 1970s onward:
+The formal framework, developed in [*Unto Others*](#sober-1998) and in Wilson's own work from the 1970s onward:
 
-**The Price equation.** [George Price](/positioning/persons/p/price/)'s equation (1970) provides the mathematical framework. It partitions evolutionary change into a between-group component and a within-group component. If groups vary in the frequency of a trait, and groups with more of the trait grow faster (or contribute more to the next generation), then between-group selection favours the trait — even if within-group selection works against it. The outcome depends on the relative magnitudes of the two components.
+**The Price equation.** [George Price](#price-1970)'s equation (1970) provides the mathematical framework. It partitions evolutionary change into a between-group component and a within-group component. If groups vary in the frequency of a trait, and groups with more of the trait grow faster (or contribute more to the next generation), then between-group selection favours the trait — even if within-group selection works against it. The outcome depends on the relative magnitudes of the two components.
 
 **The conditions.** Group selection is effective when: groups differ in composition (variation between groups), the trait affects group-level outcomes (heritability at the group level, loosely speaking), and the between-group selection is strong enough to override the within-group disadvantage. These conditions are met when groups are relatively small, migration between groups is limited, and group-level competition is significant.
 
-**Empirical cases.** Wilson has applied the framework to: the evolution of virulence in parasites (virulent strains outcompete within a host but kill the host faster, reducing transmission — group selection among host-level populations favours lower virulence); the evolution of sex ratios (female-biased sex ratios evolve under local mate competition, a group-selection effect); and the major evolutionary transitions ([Maynard Smith](/positioning/persons/m/maynard-smith/) and [Eörs Szathmáry](https://en.wikipedia.org/wiki/Eörs_Szathmáry), 1995), in which formerly competing entities (genes, cells, organisms) become cooperating members of a higher-level unit — a process Wilson interprets as group selection creating new levels of organisation.
+**Empirical cases.** Wilson has applied the framework to: the evolution of virulence in parasites (virulent strains outcompete within a host but kill the host faster, reducing transmission — group selection among host-level populations favours lower virulence); the evolution of sex ratios (female-biased sex ratios evolve under local mate competition, a group-selection effect); and the major evolutionary transitions ([Maynard Smith and Eörs Szathmáry](#maynard-smith-1995), 1995), in which formerly competing entities (genes, cells, organisms) become cooperating members of a higher-level unit — a process Wilson interprets as group selection creating new levels of organisation.
 
 ---
 
 ## Human evolution and prosociality
 
-Wilson's later work extends multilevel selection to human evolution. *Darwin's Cathedral: Evolution, Religion, and the Nature of Society* (2002) argues that religious groups function as adaptive units — that the beliefs and practices of religious communities promote internal cooperation, giving religious groups a competitive advantage over less cohesive groups. The claim is not that religious beliefs are true but that they are functionally adaptive at the group level. The argument drew criticism from both biologists (who questioned whether cultural group selection is strong enough to do the work Wilson claims) and scholars of religion (who questioned whether the functional-adaptation framework captures what religion is).
+Wilson's later work extends multilevel selection to human evolution. [*Darwin's Cathedral: Evolution, Religion, and the Nature of Society*](#wilson-2002) (2002) argues that religious groups function as adaptive units — that the beliefs and practices of religious communities promote internal cooperation, giving religious groups a competitive advantage over less cohesive groups. The claim is not that religious beliefs are true but that they are functionally adaptive at the group level. The argument drew criticism from both biologists (who questioned whether cultural group selection is strong enough to do the work Wilson claims) and scholars of religion (who questioned whether the functional-adaptation framework captures what religion is).
 
-*Does Altruism Exist? Culture, Genes, and the Welfare of Others* (2015) argues that once the multilevel framework is accepted, altruism is straightforward: a behaviour that is costly to the individual and beneficial to the group evolves when between-group selection is strong enough. The philosophical agonising about whether "true" altruism exists (as opposed to disguised self-interest) dissolves once the levels are properly distinguished.
+[*Does Altruism Exist? Culture, Genes, and the Welfare of Others*](#wilson-2015) (2015) argues that once the multilevel framework is accepted, altruism is straightforward: a behaviour that is costly to the individual and beneficial to the group evolves when between-group selection is strong enough. The philosophical agonising about whether "true" altruism exists (as opposed to disguised self-interest) dissolves once the levels are properly distinguished.
 
-The *Prosocial* project, developed with [Paul Atkins](https://en.wikipedia.org/wiki/Paul_W._B._Atkins) and [Steven Hayes](https://en.wikipedia.org/wiki/Steven_C._Hayes), applies multilevel selection and [Elinor Ostrom](/positioning/persons/o/ostrom/)'s design principles for managing common-pool resources to real-world groups — schools, businesses, neighbourhoods. The project is explicitly applied: Wilson has increasingly framed evolutionary science as a tool for improving human welfare, not just for understanding it.
+The *Prosocial* project, developed with [Paul Atkins](https://en.wikipedia.org/wiki/Paul_W._B._Atkins) and [Steven Hayes](https://en.wikipedia.org/wiki/Steven_C._Hayes), applies multilevel selection and [Elinor Ostrom](/positioning/persons/o/ostrom/)'s design principles for managing common-pool resources to real-world groups — schools, businesses, neighbourhoods. The project is explicitly applied: Wilson has increasingly framed evolutionary science as a tool for improving human welfare, not just for understanding it. [*This View of Life: Completing the Darwinian Revolution*](#wilson-2019) (2019) presents applied evolutionary science.
 
 ---
 
@@ -51,13 +51,16 @@ Wilson's applied work — the Evolution Institute, the Prosocial project — rep
 
 ---
 
-## Key works
+## References
 
-- Wilson, D. S., "A theory of group selection," *Proceedings of the National Academy of Sciences* 72 (1975) — the trait-group model
-- Sober, E. and D. S. Wilson, *Unto Others: The Evolution and Psychology of Unselfish Behavior* (Harvard, 1998) — multilevel selection, the revival of group selection
-- Wilson, D. S., *Darwin's Cathedral: Evolution, Religion, and the Nature of Society* (University of Chicago Press, 2002) — religion as adaptive group-level trait
-- Wilson, D. S., *Does Altruism Exist? Culture, Genes, and the Welfare of Others* (Yale, 2015) — altruism through multilevel selection
-- Wilson, D. S., *This View of Life: Completing the Darwinian Revolution* (Pantheon, 2019) — applied evolutionary science
+- <span id="maynard-smith-1995"></span>**[Maynard Smith, John](/positioning/persons/m/maynard-smith/)** and [Eörs Szathmáry](https://en.wikipedia.org/wiki/E%C3%B6rs_Szathm%C3%A1ry) (1995). *The Major Transitions in Evolution*. Oxford: W. H. Freeman/Spektrum.
+- <span id="price-1970"></span>**[Price, George R.](/positioning/persons/p/price/)** (1970). [Selection and covariance](https://doi.org/10.1038/227520a0). *Nature* 227(5257): 520–521.
+- <span id="sober-1998"></span>**[Sober, Elliott](/positioning/persons/s/sober/)** and David Sloan Wilson (1998). *Unto Others: The Evolution and Psychology of Unselfish Behavior*. Cambridge, MA: Harvard University Press.
+- <span id="williams-1966"></span>**[Williams, George C.](/positioning/persons/w/williams/)** (1966). *Adaptation and Natural Selection: A Critique of Some Current Evolutionary Thought*. Princeton: Princeton University Press.
+- <span id="wilson-1975"></span>**Wilson, David Sloan** (1975). [A theory of group selection](https://doi.org/10.1073/pnas.72.1.143). *Proceedings of the National Academy of Sciences* 72(1): 143–146.
+- <span id="wilson-2002"></span>**Wilson, David Sloan** (2002). [*Darwin's Cathedral: Evolution, Religion, and the Nature of Society*](https://doi.org/10.7208/chicago/9780226901374.001.0001). Chicago: University of Chicago Press.
+- <span id="wilson-2015"></span>**Wilson, David Sloan** (2015). [*Does Altruism Exist? Culture, Genes, and the Welfare of Others*](https://doi.org/10.12987/9780300206753). New Haven: Yale University Press.
+- <span id="wilson-2019"></span>**Wilson, David Sloan** (2019). *This View of Life: Completing the Darwinian Revolution*. New York: Pantheon.
 
 ---
 

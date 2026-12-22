@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-08-22
+lastmod: 2026-12-22
 title: "Zhuangzi (c. 369–286 BCE)"
 description: "Zhuangzi, Daoist philosopher, located knowing in skilled doing through his craftsman stories, and wrote of the butterfly dream and the equality of things."
 ---
@@ -9,9 +9,9 @@ description: "Zhuangzi, Daoist philosopher, located knowing in skilled doing thr
 
 # Zhuangzi (c. 369–286 BCE)
 
-Zhuangzi (Zhuang Zhou, "Master Zhuang") is, with Laozi, one of the two founding voices of philosophical Daoism. The traditional dates — c. 369–286 BCE, the Warring States period — are genuinely uncertain; the only anchor is Sima Qian's note that he was contemporary with King Hui of Liang and King Xuan of Qi. Sima Qian's *Shiji* (c. 100 BCE) gives the only biography, a few lines: a native of Meng in the state of Song, a minor official in the lacquer garden there. Its one anecdote is in character, and the *Zhuangzi* itself tells the fuller version: the king of Chu sent two officials to offer him the government while he was fishing on the Pu river. Zhuangzi kept hold of his rod and did not turn his head — asking only whether the sacred tortoise in the king's shrine, dead three thousand years and venerated in a box of silk, would rather be so honoured or be alive dragging its tail in the mud. The officials allowed that it would rather be alive. Then go away, said Zhuangzi; I mean to keep dragging mine.
+Zhuangzi (Zhuang Zhou, "Master Zhuang") is, with Laozi, one of the two founding voices of philosophical Daoism. The traditional dates — c. 369–286 BCE, the Warring States period — are genuinely uncertain; the only anchor is Sima Qian's note that he was contemporary with King Hui of Liang and King Xuan of Qi. Sima Qian's *Shiji* (c. 100 BCE) gives the only biography, a few lines: a native of Meng in the state of Song, a minor official in the lacquer garden there. Its one anecdote is in character, and the [*Zhuangzi*](#zhuangzi-1968) itself tells the fuller version: the king of Chu sent two officials to offer him the government while he was fishing on the Pu river. Zhuangzi kept hold of his rod and did not turn his head — asking only whether the sacred tortoise in the king's shrine, dead three thousand years and venerated in a box of silk, would rather be so honoured or be alive dragging its tail in the mud. The officials allowed that it would rather be alive. Then go away, said Zhuangzi; I mean to keep dragging mine.
 
-The man and the text need separating. The received *Zhuangzi* has thirty-three chapters, redacted from a longer version by Guo Xiang (d. 312 CE), whose commentary became the standard. Scholarly consensus holds the seven Inner Chapters to be substantially Zhuang Zhou's own; the Outer and Miscellaneous chapters are composite, the work of later strands of his school. The stories have fed traditions he never built: Wei-Jin *xuanxue*, the sinicisation of Buddhism into Chan, and the modern discussions of know-how and effortless skill in which his craftsmen keep reappearing.
+The man and the text need separating. The received [*Zhuangzi*](#zhuangzi-1968) has thirty-three chapters, redacted from a longer version by Guo Xiang (d. 312 CE), whose commentary became the standard. Scholarly consensus holds the seven Inner Chapters to be substantially Zhuang Zhou's own; the Outer and Miscellaneous chapters are composite, the work of later strands of his school. The Inner Chapters (chs. 1–7) hold free wandering, the equality of things, Cook Ding and the uses of uselessness; the Outer and Miscellaneous Chapters (chs. 8–33) hold Wheelwright Bian, the swimmer, the fish-happiness debate and the fish trap. The stories have fed traditions he never built: Wei-Jin *xuanxue*, the sinicisation of Buddhism into Chan, and the modern discussions of know-how and effortless skill in which his craftsmen keep reappearing. A. C. Graham's [*Chuang-tzŭ: The Seven Inner Chapters and Other Writings from the Book Chuang-tzŭ*](#graham-1981) (1981) is a text-critical and philosophical study.
 
 ---
 
@@ -21,7 +21,7 @@ The man and the text need separating. The received *Zhuangzi* has thirty-three c
 
 **Wu-wei.** Effortless action — not inaction but action without forcing, the responsive, unselfconscious attunement the skill masters exemplify. Zhuangzi does not argue it as doctrine; he shows it in the performances.
 
-**The equality of things.** The *Qiwulun* chapter: every judgment is made from a perspective; "this" and "that" generate each other; disputers each affirm what the other denies, and there is no neutral arbiter to appeal to — the famous "who shall adjudicate?" passage. The *Qiwulun*'s scepticism about disputation is aimed at the Confucians and Mohists and at Huizi's logic-chopping. The chapter closes with the butterfly dream: Zhou dreams he is a butterfly, wakes, and no longer knows which dreamed which — the transformation of things, and the perspectival limit on knowing what one is.
+**The equality of things.** The [*Qiwulun*](#zhuangzi-1968) chapter: every judgment is made from a perspective; "this" and "that" generate each other; disputers each affirm what the other denies, and there is no neutral arbiter to appeal to — the famous "who shall adjudicate?" passage. The *Qiwulun*'s scepticism about disputation is aimed at the Confucians and Mohists and at Huizi's logic-chopping. The chapter closes with the butterfly dream: Zhou dreams he is a butterfly, wakes, and no longer knows which dreamed which — the transformation of things, and the perspectival limit on knowing what one is.
 
 **The usefulness of the useless.** The gnarled tree survives precisely because carpenters find it useless. What the useful is for, everyone can see; what the useless is for — surviving, among other things — almost no one sees.
 
@@ -31,13 +31,10 @@ The man and the text need separating. The received *Zhuangzi* has thirty-three c
 
 ---
 
-## Key works
+## References
 
-- *Zhuangzi*, Inner Chapters (chs. 1–7) — the substantially authentic core: free wandering, the equality of things, Cook Ding, the uses of uselessness
-- *Zhuangzi*, Outer and Miscellaneous Chapters (chs. 8–33) — the school's continuation: Wheelwright Bian, the swimmer, the fish-happiness debate, the fish trap
-- Burton Watson, *The Complete Works of Zhuangzi* (1968; revised 2013) — the standard literary rendering
-- A. C. Graham, *Chuang-tzu: The Inner Chapters* (1981) — the foundational text-critical and philosophical study
-- Brook Ziporyn, *Zhuangzi: The Complete Writings* (2020) — the recent complete translation with commentary
+- <span id="graham-1981"></span>**[Graham, A. C.](https://en.wikipedia.org/wiki/A._C._Graham)** (1981). *Chuang-tzŭ: The Seven Inner Chapters and Other Writings from the Book Chuang-tzŭ*. London: Allen & Unwin.
+- <span id="zhuangzi-1968"></span>**Zhuangzi**. *The Complete Works of Chuang Tzu*, tr. [Burton Watson](https://en.wikipedia.org/wiki/Burton_Watson). New York: Columbia University Press, 1968. Revised 2013 as *The Complete Works of Zhuangzi*.
 
 ---
 
