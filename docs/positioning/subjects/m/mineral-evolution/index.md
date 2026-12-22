@@ -14,7 +14,7 @@ summary: "Mineral evolution is a framework for understanding the development of 
 
 {% include subject-summary.html %}
 
-The framework was set out by [Robert Hazen](/positioning/persons/h/hazen/) and collaborators in a 2008 paper in *American Mineralogist*. On this view Earth's mineral species are not a static inventory, and mineralogy is partly a historical science.
+The framework was set out by [Robert Hazen](#hazen-2008) and collaborators in a [2008 paper](#hazen-2008) in *American Mineralogist*. On this view Earth's mineral species are not a static inventory, and mineralogy is partly a historical science.
 
 ## The ten-stage framework
 
@@ -37,6 +37,10 @@ From the mid-2010s, Hazen, Shaunna Morrison, Robert Downs and colleagues have ex
 ## Community and adjacent work
 
 The framework's centre is the [Carnegie Institution for Science](https://carnegiescience.edu) and the Deep Carbon Observatory (active 2009–2019), with collaborations spanning mineralogy, geobiology, and astrobiology. Adjacent developments include comparative planetary mineralogy, astromineralogy, and the application of network and informatics methods to large mineral databases — most prominently the Mineral Evolution Database maintained at the University of Arizona.
+
+## References
+
+- <span id="hazen-2008"></span>**[Hazen, Robert M.](/positioning/persons/h/hazen/)**, Dominic Papineau, Wouter Bleeker, Robert T. Downs, John M. Ferry, Timothy J. McCoy, Dimitri A. Sverjensky and Hexiong Yang (2008). [Mineral evolution](https://doi.org/10.2138/am.2008.2955). *American Mineralogist* 93(11–12): 1693–1720.
 
 ---
 

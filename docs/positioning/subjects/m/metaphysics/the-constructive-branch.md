@@ -2,7 +2,7 @@
 layout: default
 title: "The constructive branch"
 description: "Constructive metaphysics, describing the fundamental structure of reality: Aristotle and the rationalists, the analytic revival, substance and process."
-lastmod: 2026-12-16
+lastmod: 2026-12-22
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Metaphysics](/positioning/subjects/m/metaphysics/) > The constructive branch
@@ -21,7 +21,7 @@ The rationalists pressed the a priori claim to its limit. [Descartes](/positioni
 
 ## Science as the source
 
-After logical positivism had tried to clear metaphysics away, analytic philosophy readmitted the constructive stance but changed its source — from pure reason to the commitments of our best knowledge, science chief among them. [Quine](/positioning/persons/q/quine/)'s "On What There Is" supplied the hinge with a deflationary criterion of *ontological commitment*: to be is to be the value of a bound variable, so that what exists is whatever our most successful theories must quantify over to do their work. Ontology becomes a question about the indispensable furniture of our best science rather than a deliverance of reason alone.
+After logical positivism had tried to clear metaphysics away, analytic philosophy readmitted the constructive stance but changed its source — from pure reason to the commitments of our best knowledge, science chief among them. [Quine](#quine-1948)'s ["On What There Is"](#quine-1948) supplied the hinge with a deflationary criterion of *ontological commitment*: to be is to be the value of a bound variable, so that what exists is whatever our most successful theories must quantify over to do their work. Ontology becomes a question about the indispensable furniture of our best science rather than a deliverance of reason alone.
 
 On that footing a full constructive programme returned. Modal metaphysics asks what grounds necessity and possibility: [Kripke](https://en.wikipedia.org/wiki/Saul_Kripke) argued for rigid designation and necessary truths known only a posteriori, and [David Lewis](https://en.wikipedia.org/wiki/David_Lewis_%28philosopher%29) defended a realism of concrete [possible worlds](https://en.wikipedia.org/wiki/Possible_world) as the truth-makers for modal claims. A neo-Aristotelian strand turned from what exists to what is *fundamental* — the relations of [grounding](https://en.wikipedia.org/wiki/Metaphysical_grounding) and ontological dependence by which some facts hold in virtue of others. The vocabulary is contemporary and the method is conceptual analysis braced against science, but the stance is the old one: there is a fundamental structure, and metaphysics describes it.
 
@@ -33,4 +33,10 @@ A persistent counter-line reverses the priority and takes process as basic, with
 
 ## Where the constructive stance stops
 
-One difficulty is the standing of the starting points: a system derived from first principles is only as secure as the principles, and reason offers no further court in which to settle which axioms, which categories, or which fundamental posits are the right ones — the rationalist systems, each rigorous, reached incompatible results. Kant began from that: reason "falls into confusion and contradictions", and "the arena of these endless contests is called Metaphysic" (*Critique of Pure Reason*, A viii, tr. Meiklejohn). Another is underdetermination: where science is made the source, the same body of evidence is consistent with rival metaphysical readings of it — realist and structuralist, substance-based and process-based — and the choice between them is not itself fixed by the science. Steven French and Michael Redhead (1988) gave the standard case: quantum mechanics leaves open whether its particles are individuals at all.
+One difficulty is the standing of the starting points: a system derived from first principles is only as secure as the principles, and reason offers no further court in which to settle which axioms, which categories, or which fundamental posits are the right ones — the rationalist systems, each rigorous, reached incompatible results. [Kant](#kant-1781) began from that: reason "falls into confusion and contradictions", and "the arena of these endless contests is called Metaphysic" ([*Critique of Pure Reason*](#kant-1781), A viii, tr. Meiklejohn). Another is underdetermination: where science is made the source, the same body of evidence is consistent with rival metaphysical readings of it — realist and structuralist, substance-based and process-based — and the choice between them is not itself fixed by the science. [Steven French and Michael Redhead](#french-1988) (1988) gave the standard case: quantum mechanics leaves open whether its particles are individuals at all.
+
+## References
+
+- <span id="french-1988"></span>**[French, Steven](https://en.wikipedia.org/wiki/Steven_French_%28philosopher%29)** and [Michael Redhead](https://en.wikipedia.org/wiki/Michael_Redhead) (1988). [Quantum physics and the identity of indiscernibles](https://doi.org/10.1093/bjps/39.2.233). *The British Journal for the Philosophy of Science* 39(2): 233–246.
+- <span id="kant-1781"></span>**[Kant, Immanuel](/positioning/persons/k/kant/)** (1781). *Critik der reinen Vernunft*. Riga: Johann Friedrich Hartknoch; 2nd edition 1787. AA III (2nd edition) and IV (1st edition); cited by AA page or by A (1781) and B (1787) page. Quoted from [*Critique of Pure Reason*](https://www.gutenberg.org/ebooks/4280), tr. J. M. D. Meiklejohn. London: Henry G. Bohn, 1855.
+- <span id="quine-1948"></span>**[Quine, W. V. O.](/positioning/persons/q/quine/)** (1948). On what there is. *The Review of Metaphysics* 2(5): 21–38. Reprinted in *From a Logical Point of View* (1953).

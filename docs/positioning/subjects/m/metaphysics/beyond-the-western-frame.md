@@ -2,7 +2,7 @@
 layout: default
 title: "Beyond the Western frame"
 description: "Metaphysics beyond the Western frame: classical Indian philosophy as another tree with its own disputes, and Nagarjuna's Madhyamaka as counter-case."
-lastmod: 2026-12-16
+lastmod: 2026-12-22
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Metaphysics](/positioning/subjects/m/metaphysics/) > Beyond the Western frame
@@ -29,4 +29,8 @@ The tradition's own disputes are walked on the [Madhyamaka](/positioning/subject
 
 ## Where the cross-tradition reading stops
 
-The modern reception of Nagarjuna in Western philosophy, through [Jay Garfield](/positioning/persons/g/garfield/)'s translations and philosophical commentary and through comparative projects linking Madhyamaka to [Wittgenstein](/positioning/persons/w/wittgenstein/)'s therapeutic philosophy, is contested: the cross-cultural reading risks importing Western concerns (anti-foundationalism, anti-essentialism) into a tradition that is conducting a specifically Buddhist philosophical project. The five-stance map orients a reader inside one inheritance; it does not reach to the edge of the subject.
+The modern reception of Nagarjuna in Western philosophy, through [Jay Garfield](#garfield-1995)'s translations and philosophical commentary and through comparative projects linking Madhyamaka to [Wittgenstein](/positioning/persons/w/wittgenstein/)'s therapeutic philosophy, is contested: the cross-cultural reading risks importing Western concerns (anti-foundationalism, anti-essentialism) into a tradition that is conducting a specifically Buddhist philosophical project. The five-stance map orients a reader inside one inheritance; it does not reach to the edge of the subject.
+
+## References
+
+- <span id="garfield-1995"></span>**[Garfield, Jay L.](/positioning/persons/g/garfield/)** (1995). [*The Fundamental Wisdom of the Middle Way: Nāgārjuna's Mūlamadhyamakakārikā*](https://doi.org/10.1093/oso/9780195103175.001.0001), translation and commentary. New York: Oxford University Press.

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-05-17
+lastmod: 2026-12-22
 title: "Mutualism in biology"
 description: "Mutualism in biology, from the ecological concept through game theory and evolutionary biology to complex adaptive systems and current research."
 ---
@@ -17,19 +17,24 @@ Standard examples include [mycorrhizal networks](https://en.wikipedia.org/wiki/M
 
 ## Game theory and evolutionary biology
 
-In the twentieth century the vocabulary of mutualism is recoded through game theory and economics. [Robert Trivers](/positioning/persons/t/trivers/)' reciprocal altruism (1971) and [John Maynard Smith](/positioning/persons/m/maynard-smith/)'s evolutionary game theory frame mutualism in terms of costs, benefits, strategies, and equilibria. The framing has generated testable predictions and driven decades of research on the evolution of cooperation.
+In the twentieth century the vocabulary of mutualism is recoded through game theory and economics. [Robert Trivers](#trivers-1971)' reciprocal altruism (1971) and [John Maynard Smith](/positioning/persons/m/maynard-smith/)'s evolutionary game theory frame mutualism in terms of costs, benefits, strategies, and equilibria. The framing has generated testable predictions and driven decades of research on the evolution of cooperation.
 
 The game-theoretic vocabulary carries assumptions: that organisms are agents with something like interests, that interactions can be modelled as exchanges between strategic players. Whether this vocabulary describes the mechanisms at work or projects human categories onto non-human systems is a long-running question in the [philosophy of biology](https://en.wikipedia.org/wiki/Philosophy_of_biology).
 
 ## Complex adaptive systems
 
-From the perspective of [complex adaptive systems](https://en.wikipedia.org/wiki/Complex_adaptive_system) theory, mutualistic patterns are emergent properties of systems with many interacting components, local rules, and no central coordination. [Stuart Kauffman](/positioning/persons/k/kauffman/)'s work on self-organisation (*The Origins of Order*, 1993) and complexity theory more broadly suggest that order in biological systems can arise spontaneously from the dynamics of interacting components, without selection or strategic agency as the explanatory framework.
+From the perspective of [complex adaptive systems](https://en.wikipedia.org/wiki/Complex_adaptive_system) theory, mutualistic patterns are emergent properties of systems with many interacting components, local rules, and no central coordination. [Stuart Kauffman](#kauffman-1993)'s work on self-organisation ([*The Origins of Order*](#kauffman-1993), 1993) and complexity theory more broadly suggest that order in biological systems can arise spontaneously from the dynamics of interacting components, without selection or strategic agency as the explanatory framework.
 
 The CAS framing sits at a different level from the game-theoretic vocabulary: pattern without unit-of-interest, emergence without strategic actor. The two are not necessarily incompatible — game-theoretic models can describe dynamics within systems that, at a higher level, exhibit emergent properties — but they foreground different aspects of the same phenomena.
 
 ## Current research
 
 Mutualism remains an active research area across ecology, evolutionary biology, and microbiome studies. Network approaches to mutualistic interactions — treating webs of interspecific relationships as complex networks — have expanded the field's analytical vocabulary. The human [microbiome](https://en.wikipedia.org/wiki/Human_microbiome) has brought mutualistic relationships into biomedical research. The questions about agentic vocabulary, the conditions under which mutualism is stable, and the relationship between individual-level and population-level explanations remain contested.
+
+## References
+
+- <span id="kauffman-1993"></span>**[Kauffman, Stuart A.](/positioning/persons/k/kauffman/)** (1993). [*The Origins of Order: Self-Organization and Selection in Evolution*](https://doi.org/10.1093/oso/9780195079517.001.0001). New York: Oxford University Press.
+- <span id="trivers-1971"></span>**[Trivers, Robert](/positioning/persons/t/trivers/)** (1971). [The evolution of reciprocal altruism](https://doi.org/10.1086/406755). *Quarterly Review of Biology* 46(1): 35–57.
 
 ---
 

@@ -33,7 +33,7 @@ description: "Spinoza dissolved the distinction between God and nature — one s
 
 - <span id="hegel-1812"></span>**[Hegel, Georg Wilhelm Friedrich](/positioning/persons/h/hegel/)** (1812–16). *Wissenschaft der Logik*, 2 vols. Nuremberg: Johann Leonhard Schrag. Quoted from *Hegel's Science of Logic*, tr. A. V. Miller. London: George Allen & Unwin, 1969.
 - <span id="spinoza-1670"></span>**Spinoza, Baruch** (1670). [*Tractatus theologico-politicus*](https://archive.org/details/ned-kbn-all-00004178-001). English: *Theological-Political Treatise*.
-- <span id="spinoza-1677"></span>**Spinoza, Baruch** (1677). [*Opera posthuma*](https://archive.org/details/ned-kbn-all-00004303-001). Contains the *Ethica*, the unfinished *Tractatus de intellectus emendatione* and the letters.
+- <span id="spinoza-1677"></span>**Spinoza, Baruch** (1677). [*Opera posthuma*](https://archive.org/details/ned-kbn-all-00004303-001). Contains the *Ethica*, the unfinished *Tractatus de intellectus emendatione* and the letters. The *Treatise* quoted from [*On the Improvement of the Understanding*](https://www.gutenberg.org/ebooks/1016), tr. R. H. M. Elwes.
 
 ---
 

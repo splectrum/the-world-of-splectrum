@@ -15,13 +15,13 @@ summary: "Metaphilosophy is the study of the nature of philosophy: what it is, w
 
 {% include subject-summary.html %}
 
-The subject starts from the Western notion of philosophy, the love of knowledge and wisdom, and looks for that activity under whatever name each tradition gives it. What knowledge and wisdom are, what they are for and how they are sought is answered within each tradition; none is the measure for another. The subject asks three questions, based on those of the [*Internet Encyclopedia of Philosophy*](https://iep.utm.edu/con-meta/):
+The subject starts from the Western notion of philosophy, the love of knowledge and wisdom, and looks for that activity under whatever name each tradition gives it. What knowledge and wisdom are, what they are for and how they are sought is answered within each tradition; none is the measure for another. The subject asks three questions, based on those of the [*Internet Encyclopedia of Philosophy*](#joll-iep):
 
 1. What is the activity of philosophy?
 2. What is the point of philosophy?
 3. How should one do philosophy?
 
-It also follows the IEP's account that much metaphilosophy is implicit: "Any philosophical view or orientation commits its holder to a metaphilosophy that accommodates it"; to advance an ontology is to hold that ontology can be done, and to adopt a method is to deem it at least passable. A conception of the nature and point of philosophy, "albeit perhaps an inchoate one, motivates and shapes much philosophy", often without being stated.
+It also follows the [IEP](#joll-iep)'s account that much metaphilosophy is implicit: "Any philosophical view or orientation commits its holder to a metaphilosophy that accommodates it"; to advance an ontology is to hold that ontology can be done, and to adopt a method is to deem it at least passable. A conception of the nature and point of philosophy, "albeit perhaps an inchoate one, motivates and shapes much philosophy", often without being stated.
 
 ---
 
@@ -36,3 +36,7 @@ It also follows the IEP's account that much metaphilosophy is implicit: "Any phi
 - [Philosophy in Japan](/positioning/subjects/m/metaphilosophy/japan/) — learning (*gaku*) and the Ways (*michi*), Kūkai's and Tominaga's sortings of the teachings, and the lines to the present.
 - [Philosophy in Latin America](/positioning/subjects/m/metaphilosophy/latin-america/) — thought (*pensamiento*) and philosophy, from the Indigenous knowers to liberation and after.
 - [Philosophy in Indigenous North America](/positioning/subjects/m/metaphilosophy/indigenous-north-america/) — American Indian thought and philosophy, knowing from experience and from the land, and a new field in the academy.
+
+## References
+
+- <span id="joll-iep"></span>**Joll, Nicholas** (2010). [Metaphilosophy](https://iep.utm.edu/con-meta/). *Internet Encyclopedia of Philosophy* (first published 17 November 2010, last revised 1 August 2017).

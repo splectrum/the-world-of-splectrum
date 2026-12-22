@@ -40,7 +40,7 @@ Leibniz's relational view of space stayed a philosophical position, and physics 
 - <span id="leibniz-1882"></span>**Leibniz, Gottfried Wilhelm** (1882). *Nouveaux essais sur l'entendement humain* (written 1704, first published 1765). In C. I. Gerhardt (ed.), [*Die philosophischen Schriften*, vol. 5](https://archive.org/details/11172346bsb). Berlin: Weidmann.
 - <span id="leibniz-1885"></span>**Leibniz, Gottfried Wilhelm** (1885). *Monadologie* (1714). In C. I. Gerhardt (ed.), [*Die philosophischen Schriften*, vol. 6](https://archive.org/details/11172347bsb). Berlin: Weidmann.
 - <span id="leibniz-1887"></span>**Leibniz, Gottfried Wilhelm** (1887). Letter to Louis Bourguet, December 1714. In C. I. Gerhardt (ed.), [*Die philosophischen Schriften*, vol. 3](https://archive.org/details/11172344bsb), 575. Berlin: Weidmann.
-- <span id="leibniz-1890"></span>**Leibniz, Gottfried Wilhelm** (1890). Fragment XIV of the preparatory papers on the general characteristic. In C. I. Gerhardt (ed.), [*Die philosophischen Schriften*, vol. 7](https://archive.org/details/11172348bsb). Berlin: Weidmann.
+- <span id="leibniz-1890"></span>**Leibniz, Gottfried Wilhelm**. Fragment XIV of the preparatory papers on the general characteristic. In C. I. Gerhardt (ed.), [*Die philosophischen Schriften*, vol. 7](https://archive.org/details/11172348bsb). Berlin: Weidmann, 1890.
 - <span id="peckhaus-2024"></span>**Peckhaus, Volker** (2024). [Leibniz's influence on 19th century logic](https://plato.stanford.edu/entries/leibniz-logic-influence/). *Stanford Encyclopedia of Philosophy* (first published 4 September 2009; substantive revision 2 February 2024).
 
 ---

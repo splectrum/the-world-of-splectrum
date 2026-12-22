@@ -14,7 +14,7 @@ summary: "Madhyamaka, the Middle Way school, is the Buddhist philosophical tradi
 
 {% include subject-summary.html %}
 
-[Nāgārjuna](/positioning/persons/n/nagarjuna/)'s *Mūlamadhyamakakārikā* (MMK) dates from c. 2nd century CE, and the school is one of the two great philosophical schools of Indian Mahāyāna, alongside [Yogācāra](/positioning/subjects/y/yogacara/). Its central claim is that emptiness *is* dependent origination. Everything is empty of inherent self-nature (*śūnyatā*) precisely because everything arises in dependence on conditions (*pratītyasamutpāda*) — emptiness is the absence of independent existence, not the absence of existence. Of the two truths, conventional truth is the functional everyday descriptions by which the world is navigated, and ultimate truth is the emptiness of self-nature — two modes of understanding one dependently originated reality, not two realities. The founding analysis is [Nāgārjuna](/positioning/persons/n/nagarjuna/)'s and is treated on his page; this page carries the school that grew from it.
+[Nāgārjuna](/positioning/persons/n/nagarjuna/)'s [*Mūlamadhyamakakārikā*](#nagarjuna-1903) (MMK) dates from c. 2nd century CE, and the school is one of the two great philosophical schools of Indian Mahāyāna, alongside [Yogācāra](/positioning/subjects/y/yogacara/). Its central claim is that emptiness *is* dependent origination. Everything is empty of inherent self-nature (*śūnyatā*) precisely because everything arises in dependence on conditions (*pratītyasamutpāda*) — emptiness is the absence of independent existence, not the absence of existence. Of the two truths, conventional truth is the functional everyday descriptions by which the world is navigated, and ultimate truth is the emptiness of self-nature — two modes of understanding one dependently originated reality, not two realities. The founding analysis is [Nāgārjuna](/positioning/persons/n/nagarjuna/)'s and is treated on his page; this page carries the school that grew from it.
 
 ---
 
@@ -34,4 +34,9 @@ The school travelled east as Sānlùn, the "Three Treatise" school of China, on 
 
 ## Modern reception
 
-The school is a live participant in contemporary philosophy rather than a historical exhibit: [Jay Garfield](/positioning/persons/g/garfield/)'s translation of and commentary on the MMK carried the tradition into analytic philosophy's working vocabulary, and Madhyamaka positions on emptiness, dependence, and the two truths now appear in cross-cultural work on metaphysics and logic alongside their Western counterparts.
+The school is a live participant in contemporary philosophy rather than a historical exhibit: [Jay Garfield](#garfield-1995)'s translation of and commentary on the MMK carried the tradition into analytic philosophy's working vocabulary, and Madhyamaka positions on emptiness, dependence, and the two truths now appear in cross-cultural work on metaphysics and logic alongside their Western counterparts.
+
+## References
+
+- <span id="garfield-1995"></span>**[Garfield, Jay L.](/positioning/persons/g/garfield/)** (1995). [*The Fundamental Wisdom of the Middle Way: Nāgārjuna's Mūlamadhyamakakārikā*](https://doi.org/10.1093/oso/9780195103175.001.0001), translation and commentary. New York: Oxford University Press.
+- <span id="nagarjuna-1903"></span>**[Nāgārjuna](/positioning/persons/n/nagarjuna/)**. [*Mūlamadhyamakakārikā*](https://archive.org/details/madhyamakavrttih01ngrjuoft), cited by chapter and verse. Sanskrit text in *Mūlamadhyamakakārikās (Mādhyamikasūtras) de Nāgārjuna avec la Prasannapadā commentaire de Candrakīrti*, ed. [Louis de La Vallée Poussin](https://en.wikipedia.org/wiki/Louis_de_La_Vall%C3%A9e-Poussin). Bibliotheca Buddhica 4. St Petersburg: Imperial Academy of Sciences, 1903–1913.

@@ -2,14 +2,14 @@
 layout: default
 title: "Mineral evolution — The ten stages"
 description: "The ten stages of Earth's mineral evolution as staged by Hazen and colleagues — from chondritic condensation through anthropogenic mineralogy."
-lastmod: 2026-05-26
+lastmod: 2026-12-22
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Mineral evolution](/positioning/subjects/m/mineral-evolution/) > The Ten Stages
 
 # The ten stages
 
-[Hazen](/positioning/persons/h/hazen/) and colleagues introduced the ten-stage sequence in the 2008 paper that originated [mineral evolution](/positioning/subjects/m/mineral-evolution/). The sequence is cumulative — each stage opens chemical and physical regimes that were unavailable before, and new species accumulate against the stock built by earlier stages. Stages are not strict chronological divisions: they overlap, and several remain active in the present. The first six are pre-biological. The last four involve life, and account for the larger share of the present mineral inventory.
+[Hazen](#hazen-2008) and colleagues introduced the ten-stage sequence in the [2008 paper](#hazen-2008) that originated [mineral evolution](/positioning/subjects/m/mineral-evolution/). The sequence is cumulative — each stage opens chemical and physical regimes that were unavailable before, and new species accumulate against the stock built by earlier stages. Stages are not strict chronological divisions: they overlap, and several remain active in the present. The first six are pre-biological. The last four involve life, and account for the larger share of the present mineral inventory.
 
 ## 1. Primary chondritic minerals
 
@@ -50,3 +50,7 @@ Through the Proterozoic and into the Phanerozoic, ocean and atmospheric chemistr
 ## 10. Anthropogenic mineralogy
 
 Human activity creates mineral species that would not otherwise exist on Earth — corrosion products on industrial structures, phases formed in mine waste, synthetic compounds that meet the formal criteria for natural mineral status. Hazen and Edward Grew have documented several hundred such species, formed in contexts ranging from ancient slag heaps to active mine tailings. The stage formalises the recognition that human industrial activity is now a mineral-forming process at planetary scale.
+
+## References
+
+- <span id="hazen-2008"></span>**[Hazen, Robert M.](/positioning/persons/h/hazen/)**, Dominic Papineau, Wouter Bleeker, Robert T. Downs, John M. Ferry, Timothy J. McCoy, Dimitri A. Sverjensky and Hexiong Yang (2008). [Mineral evolution](https://doi.org/10.2138/am.2008.2955). *American Mineralogist* 93(11–12): 1693–1720.
