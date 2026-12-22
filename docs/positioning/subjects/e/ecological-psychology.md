@@ -14,7 +14,7 @@ summary: "Ecological psychology is the tradition in perceptual psychology that t
 
 {% include subject-summary.html %}
 
-Its home question is what perception is: not the construction of an inner picture from impoverished sensory input, but the detection of information that is already structured — the ambient array reaching an active animal specifies the layout of its environment and the animal's own movement through it. The position was built by [James J. Gibson](/positioning/persons/g/gibson-j/) across three books culminating in *The Ecological Approach to Visual Perception* (1979), with the tradition's account of learning supplied by [Eleanor J. Gibson](/positioning/persons/g/gibson-e/); both principals are treated in full on their own pages.
+Its home question is what perception is: not the construction of an inner picture from impoverished sensory input, but the detection of information that is already structured — the ambient array reaching an active animal specifies the layout of its environment and the animal's own movement through it. The position was built by [James J. Gibson](/positioning/persons/g/gibson-j/) across three books culminating in *[The Ecological Approach to Visual Perception](#gibson-1979)* (1979), with the tradition's account of learning supplied by [Eleanor J. Gibson](/positioning/persons/g/gibson-e/); both principals are treated in full on their own pages.
 
 ---
 
@@ -46,13 +46,13 @@ The position did not start with its conclusion. Behind it stand the new realism 
 
 For all of that, the tradition remains a minority position in its own field: vision science runs largely on computational and, increasingly, Bayesian lines, and the ecological school — with its society, its journal, and its applied reach — works from outside that mainstream, not within it.
 
-**Reception.** Ulric Neisser, whose *Cognitive Psychology* (1967) named the field the Gibsons dissented from, later moved substantially toward the ecological position. His *Cognition and Reality* (1976) built the perceptual cycle — schema-directed exploration picking up information that in turn modifies the schema — taking information pickup into his framework while keeping its internal structure, and criticising Gibson on several points as he did so.
+**Reception.** [Ulric Neisser](#neisser-1967), whose *Cognitive Psychology* (1967) named the field the Gibsons dissented from, later moved substantially toward the ecological position. His *[Cognition and Reality](#neisser-1976)* (1976) built the perceptual cycle — schema-directed exploration picking up information that in turn modifies the schema — taking information pickup into his framework while keeping its internal structure, and criticising Gibson on several points as he did so.
 
 **Appropriations.** Donald Norman carried "affordance" into design in 1988, where it took on a shifted meaning — the perceivable suggestion of use rather than the relational fact — and spread through human–computer interaction, robotics, architecture, and sports science, largely detached from the ecological ontology; Norman himself later introduced "signifier" to undo the blur. The term now does load-bearing work in fields that have never read Gibson.
 
 ## The dispute with the computational mainstream
 
-The tradition's defining external conflict began in earnest with Jerry [Fodor](/positioning/persons/f/fodor/) and Zenon Pylyshyn's "How direct is visual perception?" (1981): without a prior constraint on what counts as an invariant, they argued, "direct pickup" is either trivially true or does hidden inferential work. David Marr, from the computational side, credited the ecological questions but held that Gibson had underestimated the information-processing problem of detecting invariants. Ecological psychologists answer that both critiques reinstate the impoverished stimulus the approach began by rejecting.
+The tradition's defining external conflict began in earnest with [Jerry Fodor](#fodor-1981) and [Zenon Pylyshyn](#fodor-1981)'s "How direct is visual perception?" (1981): without a prior constraint on what counts as an invariant, they argued, "direct pickup" is either trivially true or does hidden inferential work. [David Marr](#marr-1982), from the computational side, credited the ecological questions but held that Gibson had underestimated the information-processing problem of detecting invariants. Ecological psychologists answer that both critiques reinstate the impoverished stimulus the approach began by rejecting.
 
 The dispute's current form is with predictive processing and the free-energy line — the Helmholtzian inference picture returned in probabilistic dress, with perception as a generative model corrected against input ([Friston](/positioning/persons/f/friston/)). Ecological psychologists press the same reply against it — the models are doing work the information already does — while some in both camps explore reconciliations; the argument is active now, not historical. The tradition's nearest philosophical kin is [enactivism](/positioning/subjects/e/enactivism/).
 
@@ -61,6 +61,14 @@ The dispute's current form is with predictive processing and the free-energy lin
 - **Whether information is lawful.** The formalising school built on *specification* — a lawful, one-to-one relation between array structure and its source, which is what makes pickup direct. Critics inside and outside the tradition argue that much of the information animals actually use is reliable rather than lawful; if the relation is reliable-but-defeasible, direct pickup becomes a claim about typical conditions rather than about the structure of the array, and how much of the founding claim survives the weakening separates the strict school from looser usage. The other disputes shift with this one.
 - **What affordances are.** The tradition's most visible internal argument, and downstream of the first. Turvey and colleagues treated affordances as dispositions of the environment, complemented by the animal's effectivities — a reading that needs the lawful base; Chemero argues they are relations, existing only between animal and environment, which does not; Edward Reed treated them as resources, available in the environment prior to any animal and selecting for the perceptual systems that exploit them. The question is unresolved, and each answer redraws what the founding concept commits the tradition to.
 - **How far the framework travels.** Whether ecological explanation reaches past perception — to memory, imagination, language — divides those who keep the framework where its founders largely did from the radical line that extends it; the extension's prospects are argued case by case.
+
+## References
+
+- <span id="fodor-1981"></span>**[Fodor, Jerry](/positioning/persons/f/fodor/)** and [Zenon W. Pylyshyn](https://en.wikipedia.org/wiki/Zenon_Pylyshyn) (1981). [How direct is visual perception? Some reflections on Gibson's "ecological approach"](https://doi.org/10.1016/0010-0277%2881%2990009-3). *Cognition* 9(2): 139–196.
+- <span id="gibson-1979"></span>**[Gibson, James J.](/positioning/persons/g/gibson-j/)** (1979). *The Ecological Approach to Visual Perception*. Boston: Houghton Mifflin.
+- <span id="marr-1982"></span>**[Marr, David](https://en.wikipedia.org/wiki/David_Marr_(neuroscientist))** (1982). *Vision: A Computational Investigation into the Human Representation and Processing of Visual Information*. San Francisco: W. H. Freeman.
+- <span id="neisser-1967"></span>**[Neisser, Ulric](https://en.wikipedia.org/wiki/Ulric_Neisser)** (1967). *Cognitive Psychology*. New York: Appleton-Century-Crofts.
+- <span id="neisser-1976"></span>**[Neisser, Ulric](https://en.wikipedia.org/wiki/Ulric_Neisser)** (1976). *Cognition and Reality: Principles and Implications of Cognitive Psychology*. San Francisco: W. H. Freeman.
 
 ---
 

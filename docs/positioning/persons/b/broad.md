@@ -27,7 +27,7 @@ C. D. Broad, the Cambridge philosopher of [*The Mind and Its Place in Nature*](#
 
 ## References
 
-- <span id="alexander-1920"></span>**[Alexander, Samuel](/positioning/persons/a/alexander-s/)** (1920). [*Space, Time and Deity: The Gifford Lectures at Glasgow, 1916–1918*](https://archive.org/details/spacetimedeitygi01alexuoft), 2 vols. London: Macmillan.
+- <span id="alexander-1920"></span>**[Alexander, Samuel](/positioning/persons/a/alexander-s/)** (1920). *Space, Time and Deity: The Gifford Lectures at Glasgow, 1916–1918*, 2 vols ([vol. 1](https://archive.org/details/spacetimedeitygi01alexuoft), [vol. 2](https://archive.org/details/cihm_66276)). London: Macmillan.
 - <span id="broad-1923"></span>**Broad, C. D.** (1923). *Scientific Thought*. London: Kegan Paul, Trench, Trubner.
 - <span id="broad-1925"></span>**Broad, C. D.** (1925). [*The Mind and Its Place in Nature*](https://archive.org/details/dli.bengal.10689.8832). The Tarner Lectures. London: Kegan Paul, Trench, Trubner (linked: a later printing).
 - <span id="broad-1930"></span>**Broad, C. D.** (1930). *Five Types of Ethical Theory*. London: Kegan Paul, Trench, Trubner.

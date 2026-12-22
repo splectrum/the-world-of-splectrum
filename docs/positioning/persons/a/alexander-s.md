@@ -37,7 +37,7 @@ description: "British philosopher of Space, Time and Deity: space-time as the st
 
 - <span id="alexander-1889"></span>**Alexander, Samuel** (1889). [*Moral Order and Progress: An Analysis of Ethical Conceptions*](https://archive.org/details/moralorderandpr00alexgoog). London: Trübner.
 - <span id="alexander-1908"></span>**Alexander, Samuel** (1908). [*Locke*](https://archive.org/details/lockebysalexande00alexrich). London: Constable.
-- <span id="alexander-1920"></span>**Alexander, Samuel** (1920). [*Space, Time and Deity: The Gifford Lectures at Glasgow, 1916–1918*](https://archive.org/details/spacetimedeitygi01alexuoft), 2 vols. London: Macmillan (linked: volume 1).
+- <span id="alexander-1920"></span>**Alexander, Samuel** (1920). *Space, Time and Deity: The Gifford Lectures at Glasgow, 1916–1918*, 2 vols ([vol. 1](https://archive.org/details/spacetimedeitygi01alexuoft), [vol. 2](https://archive.org/details/cihm_66276)). London: Macmillan.
 - <span id="alexander-1933"></span>**Alexander, Samuel** (1933). *Beauty and Other Forms of Value*. London: Macmillan.
 - <span id="broad-1921"></span>**[Broad, C. D.](/positioning/persons/b/broad/)** (1921). Prof. Alexander's Gifford Lectures, [part I](https://doi.org/10.1093/mind/XXX.117.25) and [part II](https://doi.org/10.1093/mind/XXX.118.129). *Mind* 30: 25–39 and 129–150.
 - <span id="mclaughlin-1992"></span>**McLaughlin, Brian P.** (1992). [The rise and fall of British emergentism](https://doi.org/10.1515/9783110870084.49). In Ansgar Beckermann, Hans Flohr and Jaegwon Kim (eds), *Emergence or Reduction? Essays on the Prospects of Nonreductive Physicalism*, 49–93. Berlin: de Gruyter.

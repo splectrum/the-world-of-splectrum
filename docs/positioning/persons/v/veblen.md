@@ -50,7 +50,7 @@ The social satire in [*The Theory of the Leisure Class*](#veblen-1899) has prove
 ## References
 
 - <span id="nelson-1982"></span>**[Nelson, Richard R.](/positioning/persons/n/nelson/)** and [Sidney G. Winter](https://en.wikipedia.org/wiki/Sidney_G._Winter) (1982). *An Evolutionary Theory of Economic Change*. Cambridge, MA: Belknap Press of Harvard University Press.
-- <span id="veblen-1898"></span>**Veblen, Thorstein** (1898). [Why is economics not an evolutionary science?](https://doi.org/10.2307/1882952) *Quarterly Journal of Economics* 12(4).
+- <span id="veblen-1898"></span>**Veblen, Thorstein** (1898). [Why is economics not an evolutionary science?](https://doi.org/10.2307/1882952) *Quarterly Journal of Economics* 12(4): 373–397.
 - <span id="veblen-1899"></span>**Veblen, Thorstein** (1899). [*The Theory of the Leisure Class: An Economic Study of Institutions*](https://archive.org/details/theoryofleisurec00vebl_2). New York: Macmillan.
 - <span id="veblen-1904"></span>**Veblen, Thorstein** (1904). [*The Theory of Business Enterprise*](https://archive.org/details/theorybusinesse00veblgoog). New York: Charles Scribner's Sons.
 - <span id="veblen-1909"></span>**Veblen, Thorstein** (1909). [The limitations of marginal utility](https://doi.org/10.1086/251614). *Journal of Political Economy* 17(9): 620–636.

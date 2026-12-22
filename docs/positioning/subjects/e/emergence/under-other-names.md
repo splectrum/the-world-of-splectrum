@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-09-11
+lastmod: 2026-12-22
 title: "Emergence Under Other Names"
 description: "Emergence under other names: renormalisation, self-organisation, autopoiesis, assembly history, sui generis and spontaneous order, where the word is idle."
 ---
@@ -13,7 +13,7 @@ The word's definitional condition is documented on [the overviews page](/positio
 
 ## Physics: renormalisation, universality, effective theories
 
-Condensed-matter physics carries level-autonomy in working terms of its own. *Universality*: identical critical behaviour across different micro-physics, with the renormalisation group as the exhibited mechanism — the vocabulary in which macro-independence is a theorem rather than a thesis. *Effective theories*: descriptions valid at a scale, with the finer scale's details systematically absorbed. The word appears in this literature — [Anderson](/positioning/persons/a/anderson/)'s essay is the anthology's emblem, and Laughlin and Pines named their protectorates *emergent* — but the technique does its work without it: the renormalisation calculation, not the word, is what carries the claim. The territory lives at [phase transitions](/positioning/subjects/p/phase-transitions/).
+Condensed-matter physics carries level-autonomy in working terms of its own. *Universality*: identical critical behaviour across different micro-physics, with the renormalisation group as the exhibited mechanism — the vocabulary in which macro-independence is a theorem rather than a thesis. *Effective theories*: descriptions valid at a scale, with the finer scale's details systematically absorbed. The word appears in this literature — [Anderson](#anderson-1972)'s essay is the anthology's emblem, and [Laughlin and Pines](#laughlin-2000) named their protectorates *emergent* — but the technique does its work without it: the renormalisation calculation, not the word, is what carries the claim. The territory lives at [phase transitions](/positioning/subjects/p/phase-transitions/).
 
 ## Complexity science: self-organisation, pattern formation, collective behaviour
 
@@ -29,6 +29,12 @@ Assembly theory measures complexity by construction history — the depth of wha
 
 ## The social: sui generis, social construction, spontaneous order
 
-The social sciences carried the territory before the word had its modern currency and largely without it. [Durkheim](/positioning/persons/d/durkheim/)'s *sui generis* — social facts exterior to and constraining every individual — is its own coinage, from 1895. *Social construction* names the process by which institutions become objective realities to their members — the territory of [the social construction of reality](/positioning/subjects/s/social-construction-of-reality/). And [Hayek](/positioning/persons/h/hayek/)'s *spontaneous order* — order from human action but not human design — was built as a named alternative to design vocabulary, and does its work without the emergence register.
+The social sciences carried the territory before the word had its modern currency and largely without it. [Durkheim](#durkheim-1895)'s *sui generis* — social facts exterior to and constraining every individual — is its own coinage, from 1895. *Social construction* names the process by which institutions become objective realities to their members — the territory of [the social construction of reality](/positioning/subjects/s/social-construction-of-reality/). And [Hayek](/positioning/persons/h/hayek/)'s *spontaneous order* — order from human action but not human design — was built as a named alternative to design vocabulary, and does its work without the emergence register.
+
+## References
+
+- <span id="anderson-1972"></span>**[Anderson, P. W.](/positioning/persons/a/anderson/)** (1972). [More is different: broken symmetry and the nature of the hierarchical structure of science](https://doi.org/10.1126/science.177.4047.393). *Science* 177(4047): 393–396.
+- <span id="durkheim-1895"></span>**[Durkheim, Émile](/positioning/persons/d/durkheim/)** (1895). *Les Règles de la méthode sociologique*. Paris: Félix Alcan. English: *The Rules of Sociological Method*.
+- <span id="laughlin-2000"></span>**[Laughlin, R. B.](https://en.wikipedia.org/wiki/Robert_B._Laughlin)** and [David Pines](https://en.wikipedia.org/wiki/David_Pines) (2000). [The theory of everything](https://doi.org/10.1073/pnas.97.1.28). *PNAS* 97(1): 28–31.
 
 See also: [Emergence](/positioning/subjects/e/emergence/) (the subject landing) · [The types of emergence](/positioning/subjects/e/emergence/the-types/)

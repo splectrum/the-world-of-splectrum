@@ -27,7 +27,7 @@ Mark Bedau, the philosopher of weak emergence and artificial life, was born in 1
 
 ## References
 
-- <span id="bedau-1997"></span>**Bedau, Mark A.** (1997). [Weak emergence](https://doi.org/10.1111/0029-4624.31.s11.17). *Philosophical Perspectives* 11: 375–399.
+- <span id="bedau-1997"></span>**Bedau, Mark A.** (1997). [Weak emergence](https://doi.org/10.1111/0029-4624.31.s11.17). *Philosophical Perspectives* 11: 375–399. Open copy: [author's copy](https://people.reed.edu/~mab/papers/weak.emergence.pdf).
 - <span id="bedau-1998"></span>**Bedau, Mark A.** (1998). [Four puzzles about life](https://doi.org/10.1162/106454698568486). *Artificial Life* 4(2): 125–140.
 - <span id="bedau-2000"></span>**Bedau, Mark A.**, and colleagues (2000). [Open problems in artificial life](https://doi.org/10.1162/106454600300103683). *Artificial Life* 6(4): 363–376.
 - <span id="bedau-2002a"></span>**Bedau, Mark A.** (2002). [Downward causation and autonomy in weak emergence](https://people.reed.edu/~mab/publications/papers/principia.pdf). *Principia* 6(1): 5–50.

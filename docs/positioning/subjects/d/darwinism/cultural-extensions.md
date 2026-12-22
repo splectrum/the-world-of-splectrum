@@ -76,7 +76,7 @@ Where the analogies break or are contested: cultural transmission is not gene-li
 - <span id="pinker-1997"></span>**[Pinker, Steven](/positioning/persons/p/pinker/)** (1997). *How the Mind Works*. New York: W. W. Norton.
 - <span id="pinker-2002"></span>**[Pinker, Steven](/positioning/persons/p/pinker/)** (2002). *The Blank Slate: The Modern Denial of Human Nature*. New York: Viking.
 - <span id="sperber-1996"></span>**[Sperber, Dan](/positioning/persons/s/sperber/)** (1996). *Explaining Culture: A Naturalistic Approach*. Oxford: Blackwell.
-- <span id="veblen-1898"></span>**[Veblen, Thorstein](/positioning/persons/v/veblen/)** (1898). [Why is economics not an evolutionary science?](https://doi.org/10.2307/1882952) *Quarterly Journal of Economics* 12(4).
+- <span id="veblen-1898"></span>**[Veblen, Thorstein](/positioning/persons/v/veblen/)** (1898). [Why is economics not an evolutionary science?](https://doi.org/10.2307/1882952) *Quarterly Journal of Economics* 12(4): 373–397.
 
 ---
 
