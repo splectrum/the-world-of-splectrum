@@ -62,7 +62,7 @@ The probability problem — what "probability" means in many-worlds, where all o
 - <span id="feynman-1982"></span>**[Feynman, Richard P.](https://en.wikipedia.org/wiki/Richard_Feynman)** (1982). [Simulating physics with computers](https://doi.org/10.1007/BF02650179). *International Journal of Theoretical Physics* 21(6–7): 467–488.
 - <span id="grover-1996"></span>**[Grover, Lov K.](https://en.wikipedia.org/wiki/Lov_Grover)** (1996). [A fast quantum mechanical algorithm for database search](https://doi.org/10.1145/237814.237866). In *Proceedings of the Twenty-Eighth Annual ACM Symposium on Theory of Computing (STOC '96)*, 212–219. New York: ACM.
 - <span id="shor-1994"></span>**[Shor, Peter W.](https://en.wikipedia.org/wiki/Peter_Shor)** (1994). [Algorithms for quantum computation: discrete logarithms and factoring](https://doi.org/10.1109/SFCS.1994.365700). In *Proceedings of the 35th Annual Symposium on Foundations of Computer Science*, 124–134. Los Alamitos: IEEE Computer Society.
-- <span id="wallace-2012"></span>**[Wallace, David](https://en.wikipedia.org/wiki/David_Wallace_(physicist))** (2012). [*The Emergent Multiverse: Quantum Theory according to the Everett Interpretation*](https://doi.org/10.1093/acprof:oso/9780199546961.001.0001). Oxford: Oxford University Press.
+- <span id="wallace-2012"></span>**Wallace, David** (2012). [*The Emergent Multiverse: Quantum Theory according to the Everett Interpretation*](https://doi.org/10.1093/acprof:oso/9780199546961.001.0001). Oxford: Oxford University Press.
 
 ---
 

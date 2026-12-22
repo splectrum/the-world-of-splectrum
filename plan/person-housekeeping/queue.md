@@ -427,7 +427,6 @@ From the References sweep (2026-12-22), subject batches:
 - **hermeneutics**: Betti, Habermas, the 1981 Derrida encounter and Rorty name no works.
 
 - **evolution**: Van Valen is said to have "defined" evolution in 1973 as "the control of development by ecology"; the 1973 *Science* piece frames it as a plausible argument ("A plausible argument could be made that…", as Hall 1999 quotes it), the flat definition is in "Energy and evolution" (1976): soften "defined" or cite 1976. Godfrey-Smith's "Darwinism is not likely to unify and transform the social sciences" (the criterion) and the two Hayek quotations (economic change; *The Constitution of Liberty* and *Law, Legislation and Liberty* III?) could not be found in a lawful copy and stay unrouted. The B30 wording of Heraclitus may not be Kahn's (also on the Heraclitus page). Huxley's definition "as later quoted" names no source; his "élan locomotif" has none. Penrose (1952), Margalef (1957), Oparin (1924), Koza (1992), Norman (1988), the 1670 *Philosophical Transactions* notice, Yan Fu (1898), Ōhara (1902), Weismann's mice (1889), Bopp, Rask, Grimm, Mufwene, Pagel, Lass, Lorenz and Simonton have no entries; "a study of the terms in nineteenth-century linguistics" is unnamed. The Osthoff–Brugmann, Clausius and Ellul quotations are in English with only the original in the entry: name the translations. Russell's 1914 *Nature* paper ran in three parts; check which carries "successive stages". Paul (1880) has no catalogue record for the first edition.
-- **entropy**: Shannon's interview with Price is dated 1985 on the page; the IEEE oral history may be 28 July 1982 (blocked: https://ethw.org/Oral-History:Claude_E._Shannon).
 - **emergence**: the tables give Wimsatt 1986 and Deacon 2011 as second years without entries; De Wolf and Holvoet's table year (2004) against the entry (2005).
 - **ethics**: the Frege–Geach problem lost its (dead) SEP link; the SEP entry on moral cognitivism treats it.
 
@@ -673,7 +672,7 @@ Batch P10 (s):
 - **Spencer:** the page quotes "The Fourteenth Amendment…" (Holmes, 1905); the linked Cornell text reads "The 14th Amendment"; check the Library of Congress print. "Recent scholarship (Francis, Offer)" names no works.
 - **Śaṅkara:** the *Upadeśasāhasrī* as the most reliably attributed treatise: on whose authority (Mayeda?).
 - **Schleicher:** Saussure's "a fourth natural kingdom" (Baskin) is unchecked. **Schumpeter:** "revolutionises" is probably "revolutionizes" in the original; Baumol names no work.
-- **Shannon:** Gardner's "possibly the most important… master's thesis", the Robert Price interview "in 1985" and Wiener's wartime report have no source.
+- **Shannon:** Gardner's "possibly the most important… master's thesis" and Wiener's wartime report have no source.
 - **Schrödinger:** the Crick quotation has no source. **Smolin:** the Unger–Smolin preface quotations are unchecked; Rovelli–Smolin (1988, 1995) name no works.
 - **Simard:** the "wood wide web" *Nature* (1997) news piece is unidentified.
 - **Sen:** "the battered slave…" (Tanner lecture) and "No famine has ever taken place…" are unchecked.

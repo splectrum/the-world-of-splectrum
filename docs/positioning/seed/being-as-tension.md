@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-10-12
+lastmod: 2026-12-22
 title: "Being as Tension"
 description: "Being and its complement held apart by a tension: nine independent traditions, from Heraclitus and Fichte on, reading creation as differentiation."
 ---
