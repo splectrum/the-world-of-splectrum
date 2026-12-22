@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-05-29
+lastmod: 2026-12-22
 title: "Schemas and encoding"
 description: "Avro's data model — schemas written in JSON, the primitive and complex type system, and the compact binary and JSON encodings the schema drives."
 ---
@@ -55,12 +55,12 @@ The binary encoding is compact and carries no type tags — the schema supplies 
 - **Unions** are written as a `long` branch index — the zero-based position of the chosen type within the union — followed by the value encoded according to that branch.
 - **Enums** are written as the integer position of the symbol; **fixed** values as their raw bytes; `boolean` as a single byte; `float` and `double` in fixed-width [IEEE 754](https://en.wikipedia.org/wiki/IEEE_754) layout.
 
-The [specification](https://avro.apache.org/docs/) gives the exhaustive byte-level rules.
+The [specification](#avro-spec) gives the exhaustive byte-level rules.
 
 ## JSON encoding
 
 Alongside the binary encoding, Avro defines a JSON encoding, useful for debugging and for human-readable interchange. Most values map to their natural JSON form. The exception is the **union**: in binary a union value is a numeric branch index, but in JSON a non-null union value is wrapped in a single-member object whose key is the branch type's name — `{"string": "abc"}` for a string branch — while a `null` branch is written as bare JSON `null`. This makes the chosen branch explicit where JSON has no positional index to carry it.
 
-## Sources
+## References
 
-- [Apache Avro specification](https://avro.apache.org/docs/) — the schema declaration and encoding rules in full.
+- <span id="avro-spec"></span>**Apache Software Foundation** (n.d.). [Apache Avro specification](https://avro.apache.org/docs/++version++/specification/). Apache Avro documentation.

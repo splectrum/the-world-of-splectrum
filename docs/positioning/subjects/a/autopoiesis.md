@@ -14,7 +14,7 @@ summary: "Autopoiesis is the theory that life is the maintenance of a self-produ
 
 {% include subject-summary.html %}
 
-The word is Greek, *auto* = self, *poiesis* = making. It was coined by [Humberto Maturana](/positioning/persons/m/maturana/) in 1972 and developed jointly with [Francisco Varela](/positioning/persons/v/varela/) in *Autopoiesis and Cognition* (1980) and *The Tree of Knowledge* (1987). Its roots lie in Maturana's neurophysiology of vision — his frog and pigeon studies at MIT in the 1960s showed that the nervous system was not representing an external world but maintaining its own internal coherence.
+The word is Greek, *auto* = self, *poiesis* = making. It was coined by [Humberto Maturana](/positioning/persons/m/maturana/) in 1972 and developed jointly with [Francisco Varela](/positioning/persons/v/varela/) in [*Autopoiesis and Cognition*](#maturana-1980) (1980) and [*The Tree of Knowledge*](#maturana-1984) (1987). Its roots lie in Maturana's neurophysiology of vision — his frog and pigeon studies at MIT in the 1960s showed that the nervous system was not representing an external world but maintaining its own internal coherence. [*Autopoiesis and Cognition*](#maturana-1980) is the foundational statement, [*The Tree of Knowledge*](#maturana-1984) an accessible presentation for a broader audience.
 
 ---
 
@@ -28,7 +28,7 @@ The word is Greek, *auto* = self, *poiesis* = making. It was coined by [Humberto
 
 **Cognition as ongoing structural coupling.** *"All doing is knowing, and all knowing is doing."* Cognition is not representation of an external world but the maintenance of viability through coupling. This collapses the perception/action and inside/outside dualisms. A system does not perceive what is out there; it maintains its own coherence in the face of perturbation.
 
-**The observer.** *"Anything said is said by an observer"* (Maturana, 1970). Observation is itself an operation of an operationally closed system, not a view from nowhere. There is no description of the world that is not also a description by someone.
+**The observer.** *"Anything said is said by an observer"* ([Maturana](#maturana-1970), 1970). Observation is itself an operation of an operationally closed system, not a view from nowhere. There is no description of the world that is not also a description by someone.
 
 ---
 
@@ -36,22 +36,21 @@ The word is Greek, *auto* = self, *poiesis* = making. It was coined by [Humberto
 
 Three lines extended autopoiesis beyond its biological origin.
 
-**Social systems.** [Niklas Luhmann](/positioning/persons/l/luhmann/) imported autopoiesis into sociology from the early 1980s. Social systems are self-reproducing networks of *communications* — not actions, not people. This is the most consequential extension and the most contested. Maturana himself argued that autopoiesis applies only where elements produce elements of the same type, and that communications do not produce communications except through living beings. Luhmann countered that communication is operationally closed at its own level — human bodies and consciousness make it possible but do not determine its operations.
+**Social systems.** [Niklas Luhmann](/positioning/persons/l/luhmann/) imported autopoiesis into sociology from the early 1980s. Social systems are self-reproducing networks of *communications* — not actions, not people. This is the most consequential extension and the most contested. Maturana himself argued that autopoiesis applies only where elements produce elements of the same type, and that communications do not produce communications except through living beings. Luhmann countered that communication is operationally closed at its own level — human bodies and consciousness make it possible but do not determine its operations. [*Social Systems*](#luhmann-1984) (1984/1995) is the sociological import.
 
-**Enactivist cognitive science.** Varela, with Evan Thompson and Eleanor Rosch, developed the enactive approach in *The Embodied Mind* (1991): cognition as the bringing forth of a world in and through embodied action. This founded the enactive strand of 4E cognitive science (embodied, embedded, enacted, extended) and drew on phenomenology (Husserl, Merleau-Ponty) and Buddhist meditative psychology.
+**Enactivist cognitive science.** [Varela, with Evan Thompson and Eleanor Rosch](#varela-1991), developed the enactive approach in [*The Embodied Mind*](#varela-1991) (1991): cognition as the bringing forth of a world in and through embodied action. This founded the enactive strand of 4E cognitive science (embodied, embedded, enacted, extended) and drew on phenomenology (Husserl, Merleau-Ponty) and Buddhist meditative psychology.
 
 **Legal and organisational theory.** Gunther Teubner applied autopoiesis to law as a self-reproducing system of legal communications. Applications in organisational sociology followed.
 
 **The closure/realism dispute.** Operational closure has drawn a persistent realist objection: that a system whose operations refer only to itself cannot genuinely register novelty from its environment, and that "structural determinism" leaves no room for agency — the charge that the theory tends toward solipsism. Critical realists in [Bhaskar](https://en.wikipedia.org/wiki/Roy_Bhaskar)'s lineage pressed this hardest, holding that a mind-independent world must do more than merely perturb a closed system. Defenders reply that closure is organisational, not epistemic — perturbation is a real relation to a real environment, not a retreat behind it.
 
----
+## References
 
-## Key works
-
-- [*Autopoiesis and Cognition: The Realization of the Living*](https://en.wikipedia.org/wiki/Autopoiesis_and_Cognition) (Maturana and Varela, 1980) — the foundational statement
-- [*The Tree of Knowledge*](https://en.wikipedia.org/wiki/The_Tree_of_Knowledge_%28book%29) (Maturana and Varela, 1987) — accessible presentation for a broader audience
-- *The Embodied Mind* (Varela, Thompson and Rosch, 1991) — the enactivist extension
-- *Social Systems* (Luhmann, 1984/1995) — the sociological import
+- <span id="luhmann-1984"></span>**[Luhmann, Niklas](/positioning/persons/l/luhmann/)** (1984). *Soziale Systeme: Grundriß einer allgemeinen Theorie*. Frankfurt am Main: Suhrkamp. English: *Social Systems*, tr. John Bednarz Jr. with Dirk Baecker. Stanford: Stanford University Press, 1995.
+- <span id="maturana-1970"></span>**[Maturana, Humberto R.](/positioning/persons/m/maturana/)** (1970). *Biology of Cognition*. BCL Report 9.0. Urbana: Biological Computer Laboratory, University of Illinois.
+- <span id="maturana-1980"></span>**[Maturana, Humberto R.](/positioning/persons/m/maturana/)** and [Francisco J. Varela](/positioning/persons/v/varela/) (1980). [*Autopoiesis and Cognition: The Realization of the Living*](https://doi.org/10.1007/978-94-009-8947-4). Dordrecht: Reidel.
+- <span id="maturana-1984"></span>**[Maturana, Humberto R.](/positioning/persons/m/maturana/)** and [Francisco J. Varela](/positioning/persons/v/varela/) (1984). *El árbol del conocimiento*. Santiago: Editorial Universitaria. English: *The Tree of Knowledge: The Biological Roots of Human Understanding*, tr. Robert Paolucci. Boston: New Science Library, 1987.
+- <span id="varela-1991"></span>**[Varela, Francisco J.](/positioning/persons/v/varela/)**, [Evan Thompson](https://en.wikipedia.org/wiki/Evan_Thompson) and [Eleanor Rosch](https://en.wikipedia.org/wiki/Eleanor_Rosch) (1991). [*The Embodied Mind: Cognitive Science and Human Experience*](https://doi.org/10.7551/mitpress/6730.001.0001). Cambridge, MA: MIT Press.
 
 ---
 

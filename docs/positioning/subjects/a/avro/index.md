@@ -14,9 +14,9 @@ summary: "Apache Avro is a data serialization system and remote-procedure-call f
 
 {% include subject-summary.html %}
 
-Carrying the schema with the data, rather than leaving it assumed by the code that reads it, is the move that organises everything else. The current release is [1.12.1](https://avro.apache.org/blog/releases/) (October 2025); the canonical reference is the [Avro specification](https://avro.apache.org/docs/).
+Carrying the schema with the data, rather than leaving it assumed by the code that reads it, is the move that organises everything else. The current release is [1.12.1](https://avro.apache.org/blog/releases/) (October 2025); the canonical reference is the [Avro specification](#avro-spec).
 
-This page gives the through-line; the sub-pages give the structured depth, each linking out to the [specification](https://avro.apache.org/docs/) for exhaustive detail rather than reproducing it.
+This page gives the through-line; the sub-pages give the structured depth, each linking out to the [specification](#avro-spec) for exhaustive detail rather than reproducing it.
 
 ## Design philosophy
 
@@ -41,13 +41,13 @@ Avro was created by [Doug Cutting](/positioning/persons/c/cutting/) — the crea
 ## Persons
 
 - [Doug Cutting](/positioning/persons/c/cutting/) — creator of Avro, Lucene, and Hadoop.
-- [Martin Kleppmann](/positioning/persons/k/kleppmann/) — whose [account of schema evolution in Avro, Protocol Buffers, and Thrift](https://martin.kleppmann.com/2012/12/05/schema-evolution-in-avro-protocol-buffers-thrift.html) and *[Designing Data-Intensive Applications](https://dataintensive.net/)* (Ch. 4) are the clearest narrative treatments of the reader/writer model.
+- [Martin Kleppmann](/positioning/persons/k/kleppmann/) — whose [account of schema evolution in Avro, Protocol Buffers, and Thrift](#kleppmann-2012) and [*Designing Data-Intensive Applications*](#kleppmann-2017) (Ch. 4) are the clearest narrative treatments of the reader/writer model.
 
-## Sources
+## References
 
-- [Apache Avro documentation and specification](https://avro.apache.org/docs/) — the canonical reference.
-- Kleppmann, M. (2012). [Schema evolution in Avro, Protocol Buffers and Thrift](https://martin.kleppmann.com/2012/12/05/schema-evolution-in-avro-protocol-buffers-thrift.html).
-- Kleppmann, M. (2017). *[Designing Data-Intensive Applications](https://dataintensive.net/)*, Ch. 4. O'Reilly.
+- <span id="avro-spec"></span>**Apache Software Foundation** (n.d.). [Apache Avro specification](https://avro.apache.org/docs/++version++/specification/). Apache Avro documentation.
+- <span id="kleppmann-2012"></span>**[Kleppmann, Martin](/positioning/persons/k/kleppmann/)** (2012). [Schema evolution in Avro, Protocol Buffers and Thrift](https://martin.kleppmann.com/2012/12/05/schema-evolution-in-avro-protocol-buffers-thrift.html). Blog post, 5 December 2012.
+- <span id="kleppmann-2017"></span>**[Kleppmann, Martin](/positioning/persons/k/kleppmann/)** (2017). *Designing Data-Intensive Applications*. Sebastopol, CA: O'Reilly Media. Second edition, with Chris Riccomini, 2026 ([publisher's page](https://www.oreilly.com/library/view/designing-data-intensive-applications/9781098119058/)).
 
 ---
 

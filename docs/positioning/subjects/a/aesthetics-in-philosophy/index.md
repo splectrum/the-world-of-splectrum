@@ -14,7 +14,7 @@ summary: "Aesthetics is usually listed among philosophy's core branches beside e
 
 {% include subject-summary.html %}
 
-Listing aesthetics beside the other three overstates the parity. The [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/kant-aesthetics/), explaining why [Kant](/positioning/persons/k/kant/)'s third Critique receives less scholarly attention than the first two, states the reason plainly: aesthetics has "traditionally been considered less philosophically central than those of ethics, metaphysics and epistemology." As recently as 2017, a peer-reviewed study found that aesthetics is "currently not regarded as part of the field's core," with roughly 2% of faculty in leading philosophy departments specialising in it. [Baumgarten](/positioning/persons/b/baumgarten/) coined the term only in 1735, and from the beginning the discipline was seated beneath the others.
+Listing aesthetics beside the other three overstates the parity. The [Stanford Encyclopedia of Philosophy](#ginsborg-2022), explaining why [Kant](/positioning/persons/k/kant/)'s third Critique receives less scholarly attention than the first two, states the reason plainly: aesthetics has "traditionally been considered less philosophically central than those of ethics, metaphysics and epistemology." As recently as 2017, a [peer-reviewed study](#wiltsher-2017) found that aesthetics is "currently not regarded as part of the field's core," with roughly 2% of faculty in leading philosophy departments specialising in it. [Baumgarten](/positioning/persons/b/baumgarten/) coined the term only in 1735, and from the beginning the discipline was seated beneath the others.
 
 The counter-current runs from [Schiller](/positioning/persons/s/schiller/) to [Rancière](/positioning/persons/r/ranciere/). What varies across it is what the condition is taken to be — perception, expression, attention, the field of the sensible — but what recurs is the shape: something aesthetic made a condition of what the other branches study.
 
@@ -28,6 +28,11 @@ The ranking is also specifically Western. Several traditions — the Chinese con
 
 - [The subordination arc](/positioning/subjects/a/aesthetics-in-philosophy/the-subordination-arc/) — from [Plato's](/positioning/persons/p/plato/) banishment of the poets through the analytic tradition's institutional marginalisation.
 - [The counter-current](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/) — from Schiller through Rancière: the thinkers who argued aesthetics is foundational, and from what angle each made the case.
+
+## References
+
+- <span id="ginsborg-2022"></span>**[Ginsborg, Hannah](https://en.wikipedia.org/wiki/Hannah_Ginsborg)** (2022). [Kant's aesthetics and teleology](https://plato.stanford.edu/entries/kant-aesthetics/). *Stanford Encyclopedia of Philosophy* (first published 2 July 2005; substantive revision 15 July 2022).
+- <span id="wiltsher-2017"></span>**Wiltsher, Nick** (2017). [Lonely arts: the status of aesthetics as a sub-discipline](https://doi.org/10.1111/meta.12260). *Metaphilosophy* 48(5): 798–812.
 
 ---
 

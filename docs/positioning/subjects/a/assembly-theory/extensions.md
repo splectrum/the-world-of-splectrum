@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-09-06
+lastmod: 2026-12-22
 title: "Assembly Theory — Extensions"
 description: "Proposed applications of assembly theory beyond molecular biology: language, technology, music, cultural evolution, cosmology, and the adjacent possible."
 ---
@@ -27,7 +27,7 @@ The "technosphere" framing. Computers, cities, and other complex technological o
 
 This connects to evolutionary considerations about the path from cells to civilisations: the assembly index of a technological object measures how much prior construction history the object presupposes.
 
-The framing carries a claim about the boundary of life itself, made most explicitly in [Walker](/positioning/persons/w/walker/)'s *Life As No One Knows It* (2024). High-assembly objects exist only where selection has operated, and on assembly theory's account that makes technological artefacts products of the same construction lineage as organisms: a phone or a city is, on this view, part of the living process that built it — an output of four billion years of accumulated selection — while not being individually alive. The apparent paradox dissolves because the theory relocates what "life" names: not a property of individual objects but the lineage-spanning process of construction and selection. Individual objects, organisms included, are instances the process passes through; the technosphere is that process continuing, not something standing outside it.
+The framing carries a claim about the boundary of life itself, made most explicitly in [Walker](#walker-2024)'s [*Life As No One Knows It*](#walker-2024) (2024). High-assembly objects exist only where selection has operated, and on assembly theory's account that makes technological artefacts products of the same construction lineage as organisms: a phone or a city is, on this view, part of the living process that built it — an output of four billion years of accumulated selection — while not being individually alive. The apparent paradox dissolves because the theory relocates what "life" names: not a property of individual objects but the lineage-spanning process of construction and selection. Individual objects, organisms included, are instances the process passes through; the technosphere is that process continuing, not something standing outside it.
 
 ---
 
@@ -41,7 +41,7 @@ Specific empirical work applying the formal apparatus to music is limited.
 
 ## Cosmological extensions
 
-[Walker](/positioning/persons/w/walker/) and [Cronin](/positioning/persons/c/cronin/) propose, particularly in the Aeon essay (2023) and Walker's *Life As No One Knows It* (2024), that assembly theory has implications for cosmology. The future is the size of the universe; the universe expands in time as well as space; novelty becomes possible because the present is larger than the past.
+[Walker](/positioning/persons/w/walker/) and [Cronin](/positioning/persons/c/cronin/) propose, particularly in the [Aeon essay](#walker-2023) (2023) and Walker's [*Life As No One Knows It*](#walker-2024) (2024), that assembly theory has implications for cosmology. The future is the size of the universe; the universe expands in time as well as space; novelty becomes possible because the present is larger than the past.
 
 The cosmological framing reaches further than the formal apparatus currently supports. The claim that the universe's expansion in time — the growing space of possible constructions — is as fundamental as its expansion in space is speculative and contested. It connects to the [time-as-object](/positioning/subjects/a/assembly-theory/time-as-object/) claims at their most ambitious scale.
 
@@ -49,7 +49,7 @@ The cosmological framing reaches further than the formal apparatus currently sup
 
 ## TAP — Theory of the Adjacent Possible
 
-The collaboration with Stuart [Kauffman](/positioning/persons/k/kauffman/), [Lee Smolin](/positioning/persons/s/smolin/), and Marina Cortês: Cortês, Kauffman, Liddle, Smolin (2023) "The TAP equation: evaluating combinatorial innovation in biocosmology."
+The collaboration with Stuart [Kauffman](/positioning/persons/k/kauffman/), [Lee Smolin](/positioning/persons/s/smolin/), and Marina Cortês: [Cortês, Kauffman, Liddle, Smolin](#cortes-2023) (2023) ["The TAP equation: evaluating combinatorial innovation in biocosmology."](#cortes-2023)
 
 TAP addresses the broader question of how novelty enters cosmological and biological history. The adjacent possible — the set of things that could come into existence given what already exists — grows as new things are created, opening paths that did not previously exist. TAP formalises this as an equation governing the rate of combinatorial innovation.
 
@@ -60,3 +60,9 @@ TAP is a separate framework, developed jointly by Kauffman and Smolin, that conn
 ## What is well-developed vs proposed
 
 The mass-spectrometry molecular work is the most empirically established part of assembly theory — see [the biosignature claim](/positioning/subjects/a/assembly-theory/the-biosignature-claim/). The TAP collaboration is formally developed but is its own framework with its own lineage. Language, music, and cultural evolution applications are proposed framings rather than worked formal theories. The cosmological extensions are speculative, reaching beyond what the current formal apparatus and empirical record support.
+
+## References
+
+- <span id="cortes-2023"></span>**Cortês, Marina**, [Stuart A. Kauffman](/positioning/persons/k/kauffman/), Andrew R. Liddle and [Lee Smolin](/positioning/persons/s/smolin/) (2023). [The TAP equation: evaluating combinatorial innovation in biocosmology](https://arxiv.org/abs/2204.14115v2). arXiv:2204.14115v2, 4 January 2023 (first version April 2022). Published as [The TAP equation: evaluating combinatorial innovation](https://doi.org/10.1016/j.euroecorev.2025.105144), *European Economic Review* 179: 105144, 2025.
+- <span id="walker-2023"></span>**[Walker, Sara Imari](/positioning/persons/w/walker/)** and [Lee Cronin](/positioning/persons/c/cronin/) (2023). [Time is an object](https://aeon.co/essays/time-is-not-an-illusion-its-an-object-with-physical-size). *Aeon*, 19 May 2023 (page title: "Time is not an illusion. It's an object with physical size").
+- <span id="walker-2024"></span>**[Walker, Sara Imari](/positioning/persons/w/walker/)** (2024). *Life As No One Knows It*. New York: Riverhead Books.

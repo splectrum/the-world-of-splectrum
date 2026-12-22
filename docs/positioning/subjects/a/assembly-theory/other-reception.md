@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-05-26
+lastmod: 2026-12-22
 title: "Assembly Theory — Other Reception"
 description: "The philosopher's middle-ground critique, chemistry-side critics, defenders' broader work, and the shape of the debate as a whole."
 ---
@@ -15,9 +15,9 @@ Beyond the [AIT debate](/positioning/subjects/a/assembly-theory/the-algorithmic-
 
 ## The philosopher's middle-ground critique
 
-Johannes Jaeger (2024), *J Mol Evol* 92(2): "Assembly Theory: What It Does and What It Does Not Do."
+[Johannes Jaeger](#jaeger-2024) (2024), *J Mol Evol* 92(2): ["Assembly Theory: What It Does and What It Does Not Do."](#jaeger-2024)
 
-Jaeger reviews the 2023 *Nature* paper and concludes that assembly theory has merit as a method — a way to quantify complexity via construction history — but is not as novel or revolutionary as the strongest framing claims. The theory's substantive contribution is real and useful; but the theory "does not provide any new explanation of biological evolution or natural selection, or a new grounding of biology in physics", and in this regard the presentation of the paper is "starkly distorted by hype".
+[Jaeger](#jaeger-2024) reviews the [2023 *Nature* paper](#sharma-2023) and concludes that assembly theory has merit as a method — a way to quantify complexity via construction history — but is not as novel or revolutionary as the strongest framing claims. The theory's substantive contribution is real and useful; but the theory "does not provide any new explanation of biological evolution or natural selection, or a new grounding of biology in physics", and in this regard the presentation of the paper is "starkly distorted by hype".
 
 This critique is distinct from both the AIT and mineral lines. It does not attack the formal apparatus or the empirical biosignature claim but the framing and the scale of claims being made. The methodological move is accepted; the claims to explain natural selection and to ground biology in physics are not.
 
@@ -35,15 +35,15 @@ Tour's hostility to abiogenesis claims more broadly colours his specific argumen
 
 ## Reviewers of the Nature paper
 
-The 2023 *Nature* paper was reviewed by Pierrick Bourrat (philosopher of biology, University of Toulouse) and George Ellis (mathematician and cosmologist, University of Cape Town), among others, as acknowledged in the published paper. Their willingness to sign off on the paper is part of the reception story, though their reviews are not public.
+The [2023 *Nature* paper](#sharma-2023) was reviewed by Pierrick Bourrat (philosopher of biology, University of Toulouse) and George Ellis (mathematician and cosmologist, University of Cape Town), among others, as acknowledged in the published paper. Their willingness to sign off on the paper is part of the reception story, though their reviews are not public.
 
 ---
 
 ## The defenders' broader work
 
-Cole Mathis is a notable contributor and explainer on the theory side. His blog post "On the Salient Misunderstandings of Assembly Theory" (2022) is a direct response to early critiques, addressing common misreadings of the framework. Mathis is a computational physicist, a doctoral student of Walker's at ASU and later a postdoctoral team leader in Cronin's Glasgow lab, now at Arizona State University; his contributions to the framework extend beyond defence to substantive development.
+Cole Mathis is a notable contributor and explainer on the theory side. His blog post ["On the Salient Misunderstandings of Assembly Theory"](#mathis-2022) (2022) is a direct response to early critiques, addressing common misreadings of the framework. Mathis is a computational physicist, a doctoral student of Walker's at ASU and later a postdoctoral team leader in Cronin's Glasgow lab, now at Arizona State University; his contributions to the framework extend beyond defence to substantive development.
 
-The *npj Complexity* (2025) paper is the formal response to the AIT critique. The *J. R. Soc. Interface* exchanges are the formal response to the mineral critique. Together these represent the defenders' peer-reviewed engagement with the debate.
+The [*npj Complexity* (2025) paper](#kempes-2025) is the formal response to the AIT critique. The *J. R. Soc. Interface* exchanges are the formal response to the mineral critique. Together these represent the defenders' peer-reviewed engagement with the debate.
 
 ---
 
@@ -64,3 +64,10 @@ The reception operates on at least three substantive axes:
 **The scale of the metaphysical claims.** Whether the theory warrants the framing as a new fundamental account of time, a sequel to Einstein's unification, and a grounding of biology in physics — or whether the methodological contribution stands while the metaphysical claims overreach. Active across multiple critics, including sympathetic ones.
 
 None of the three is settled. Mainstream reception in origin-of-life research, complexity science, and astrobiology ranges from active engagement to sharp scepticism.
+
+## References
+
+- <span id="jaeger-2024"></span>**Jaeger, Johannes** (2024). [Assembly Theory: What It Does and What It Does Not Do](https://doi.org/10.1007/s00239-024-10163-2). *Journal of Molecular Evolution* 92(2): 87–92.
+- <span id="kempes-2025"></span>**Kempes, Christopher P.**, Michael Lachmann, Andrew Iannaccone, G. Matthew Fricke, M. Redwan Chowdhury, [Sara I. Walker](/positioning/persons/w/walker/) and [Leroy Cronin](/positioning/persons/c/cronin/) (2025). [Assembly theory and its relationship with computational complexity](https://doi.org/10.1038/s44260-025-00049-9). *npj Complexity* 2: 27.
+- <span id="mathis-2022"></span>**Mathis, Cole** (2022). [On the salient misunderstandings of assembly theory](https://colemathis.github.io/blog/2022-10-25-SalientMisunderstandings). Blog post, 25 October 2022.
+- <span id="sharma-2023"></span>**Sharma, Abhishek**, Dániel Czégel, Michael Lachmann, Christopher P. Kempes, [Sara I. Walker](/positioning/persons/w/walker/) and [Leroy Cronin](/positioning/persons/c/cronin/) (2023). [Assembly theory explains and quantifies selection and evolution](https://doi.org/10.1038/s41586-023-06600-9). *Nature* 622(7982): 321–328.

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-05-29
+lastmod: 2026-12-22
 title: "Schema resolution"
 description: "Avro schema resolution: reconciling writer and reader schemas by name, with defaults, aliases and type promotion, and the schema evolution it enables."
 ---
@@ -11,7 +11,7 @@ description: "Avro schema resolution: reconciling writer and reader schemas by n
 
 Schema resolution is what makes Avro distinctive. Data is always written with one schema — the **writer's schema** — and read with another — the **reader's schema**. When the two differ, Avro reconciles them at read time according to a fixed set of rules. The two schemas are often the same, but they need not be, and the gap between them is exactly where schema evolution happens.
 
-This is the mechanism [Martin Kleppmann](/positioning/persons/k/kleppmann/) treats most clearly, in [Schema evolution in Avro, Protocol Buffers and Thrift](https://martin.kleppmann.com/2012/12/05/schema-evolution-in-avro-protocol-buffers-thrift.html) and in *[Designing Data-Intensive Applications](https://dataintensive.net/)*; this page gives the shape and the [specification](https://avro.apache.org/docs/) gives the exhaustive rules.
+This is the mechanism [Martin Kleppmann](#kleppmann-2012) treats most clearly, in [Schema evolution in Avro, Protocol Buffers and Thrift](#kleppmann-2012) and in [*Designing Data-Intensive Applications*](#kleppmann-2017) (Ch. 4); this page gives the shape and the [specification](#avro-spec) gives the exhaustive rules.
 
 ## Matching by name
 
@@ -44,8 +44,8 @@ These rules together define what changes are safe. Adding a field with a default
 
 Because Avro carries the writer's schema with the data, the reader always has both schemas available to resolve. This is the property that lets long-lived data files and long-running message streams survive schema change without coordinated, simultaneous upgrades. The compatibility checking built on top of these rules — enforced ahead of time rather than discovered at read time — is where systems like the [Confluent Schema Registry](/positioning/subjects/a/avro/ecosystem/) enter.
 
-## Sources
+## References
 
-- Kleppmann, M. (2012). [Schema evolution in Avro, Protocol Buffers and Thrift](https://martin.kleppmann.com/2012/12/05/schema-evolution-in-avro-protocol-buffers-thrift.html).
-- Kleppmann, M. (2017). *[Designing Data-Intensive Applications](https://dataintensive.net/)*, Ch. 4. O'Reilly.
-- [Apache Avro specification](https://avro.apache.org/docs/) — schema resolution rules.
+- <span id="avro-spec"></span>**Apache Software Foundation** (n.d.). [Apache Avro specification](https://avro.apache.org/docs/++version++/specification/). Apache Avro documentation.
+- <span id="kleppmann-2012"></span>**[Kleppmann, Martin](/positioning/persons/k/kleppmann/)** (2012). [Schema evolution in Avro, Protocol Buffers and Thrift](https://martin.kleppmann.com/2012/12/05/schema-evolution-in-avro-protocol-buffers-thrift.html). Blog post, 5 December 2012.
+- <span id="kleppmann-2017"></span>**[Kleppmann, Martin](/positioning/persons/k/kleppmann/)** (2017). *Designing Data-Intensive Applications*. Sebastopol, CA: O'Reilly Media. Second edition, with Chris Riccomini, 2026 ([publisher's page](https://www.oreilly.com/library/view/designing-data-intensive-applications/9781098119058/)).

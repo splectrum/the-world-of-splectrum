@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-05-26
+lastmod: 2026-12-22
 title: "Assembly Theory — Time as Object"
 description: "Assembly theory's metaphysical extension: time as a material property of complex objects, its identity and contingency claims, and rival views of time."
 ---
@@ -11,7 +11,7 @@ description: "Assembly theory's metaphysical extension: time as a material prope
 
 Assembly theory's boldest claim is not methodological but metaphysical. Time is not a backdrop against which objects exist, not an illusion to be reduced away, not merely emergent from thermodynamics — but a material property of objects with measurable size, encoded in their construction history.
 
-*"Time is the stuff out of which things in the Universe are made."* ([Walker](/positioning/persons/w/walker/) and [Cronin](/positioning/persons/c/cronin/), Aeon, 2023.)
+*"Time is the stuff out of which things in the Universe are made."* ([Walker](#walker-2023) and [Cronin](#walker-2023), Aeon, 2023.)
 
 This is the version of the theory most contested — by hostile critics and sympathetic readers alike.
 
@@ -51,6 +51,11 @@ This is assembly theory's account of determinism-vs-contingency: deterministic l
 
 ## The Einstein-sequel framing
 
-The authors' own framing in the Aeon essay and in Walker's *Life As No One Knows It* (2024) positions assembly theory as a sequel to Einstein's unification of space with time. Einstein showed that space and time are aspects of the same geometric structure. Assembly theory proposes to show that time and matter are aspects of the same construction-historical structure.
+The authors' own framing in the [Aeon essay](#walker-2023) and in Walker's [*Life As No One Knows It*](#walker-2024) (2024) positions assembly theory as a sequel to Einstein's unification of space with time. Einstein showed that space and time are aspects of the same geometric structure. Assembly theory proposes to show that time and matter are aspects of the same construction-historical structure.
 
 This framing is contested even by sympathetic readers. The reception ranges from interest in the formal apparatus to scepticism that the metaphysical framing is warranted by the evidence.
+
+## References
+
+- <span id="walker-2023"></span>**[Walker, Sara Imari](/positioning/persons/w/walker/)** and [Lee Cronin](/positioning/persons/c/cronin/) (2023). [Time is an object](https://aeon.co/essays/time-is-not-an-illusion-its-an-object-with-physical-size). *Aeon*, 19 May 2023 (page title: "Time is not an illusion. It's an object with physical size").
+- <span id="walker-2024"></span>**[Walker, Sara Imari](/positioning/persons/w/walker/)** (2024). *Life As No One Knows It*. New York: Riverhead Books.

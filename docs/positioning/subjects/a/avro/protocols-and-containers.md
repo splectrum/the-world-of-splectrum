@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-05-29
+lastmod: 2026-12-22
 title: "Protocols and containers"
 description: "Avro beyond serialization: object container files, the RPC protocol and its schema-exchanging handshake, and logical types over the base type system."
 ---
@@ -42,8 +42,8 @@ A logical type annotates one of the base types with an interpretation, letting A
 - **local-timestamp-millis** / **local-timestamp-micros** / **local-timestamp-nanos** — local date-times, over `long`.
 - **duration** — months, days, and milliseconds, over a 12-byte `fixed`.
 
-The [specification](https://avro.apache.org/docs/) gives the precise representation rules for each.
+The [specification](#avro-spec) gives the precise representation rules for each.
 
-## Sources
+## References
 
-- [Apache Avro specification](https://avro.apache.org/docs/) — object container files, protocol declaration, the handshake, and logical types.
+- <span id="avro-spec"></span>**Apache Software Foundation** (n.d.). [Apache Avro specification](https://avro.apache.org/docs/++version++/specification/). Apache Avro documentation.

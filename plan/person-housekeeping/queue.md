@@ -392,6 +392,16 @@ From the subject closers (2026-12-16).
 - **social construction**: what Hacking himself says of the science wars (*The Social Construction of What?*, ch. 3), to read.
 - **pluralism, the dimensions** l.32: Kuhn as "implicitly pluralist" against his own page (one paradigm at a time, progress in puzzle-solving); with the pluralism discussion.
 
+From the References sweep (2026-12-22), subject batches:
+
+- **aesthetics in philosophy, the counter-current**: Dewey's "The aesthetic in experience is that which makes any experience an experience" is not in the SEP entry; the book is not open. Schlegel's "Poetry and philosophy should be made one" and Novalis's "The world must be romanticised" name no work (the SEP Novalis entry has "the entire world should be romanticized", LFI #66); "Later scholars (Pappas, Johnson, Fesmire)" names no works. The Schiller quotations follow Wilkinson and Willoughby, unchecked (from memory, "solve *that* problem of politics"; blocked source). Heidegger's "setting-to-work of truth", Gadamer p. 157 and the three Rancière quotations are unchecked.
+- **aesthetics in philosophy, the subordination arc**: Aristotle's "more philosophical and more serious than history" is given as Halliwell's Loeb, which from memory reads "more elevated" (same on the Aristotle page; Loeb blocked); Danto's "about as low on the scale…" has no source; the Devereaux entry's title is a description, and her page (aesthetics-online.org, "Marginalization begets marginalization") is blocked; Wiltsher's "estranged curious students and devalued expertise" differs from the abstract's wording; the 2% and "14 of the top 50" figures have no source.
+- **autopoiesis**: "All doing is knowing, and all knowing is doing" is unattributed (*The Tree of Knowledge*); route once checked. Teubner and Bhaskar name no works.
+- **behaviourism**: Pavlov, Thorndike, Tolman, Carnap and Hempel, Watson's infant conditioning, Sellars and Dennett stay direct links.
+- **basal cognition**: Adams and Aizawa's "mark of the cognitive" (their 2001 paper or 2008 book), Gelber, the Gagliano counter-reply and Lyon's coinage (around 2018) name no works.
+- **assembly theory**: the AIT debate's "Earlier work appeared in *Parallel Processing Letters*" is unidentified, and the page (and Zenil's) name "Allen Uthamacumaran" where the paper has "Abicumaran"; other reception names Benner and Tour and the Harvard debate without works; the conceptual move paraphrases Walker ("the information is in the path…") without a source.
+- **avro**: undated sources use several anchor conventions (`avro-spec`, `confluent-sr`, `devereaux-nd`, `spicher-iep`): settle one. "are the clearest narrative treatments" (index) and "treats most clearly" (schema resolution) are verdicts in page voice.
+
 ## Carried from the Newton–Galileo research note (2026-12-21; the note deleted, its pages and post done)
 
 For the Newton and Galileo rows above.

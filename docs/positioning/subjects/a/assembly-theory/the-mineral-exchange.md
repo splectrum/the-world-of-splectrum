@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-05-26
+lastmod: 2026-12-22
 title: "Assembly Theory — The Mineral Exchange"
 description: "The exchange between Robert Hazen's group and the assembly theory team over whether minerals can pass the assembly index threshold set for biosignatures."
 ---
@@ -23,7 +23,7 @@ The diversification required enabling conditions to accumulate over geological t
 
 ## The critique
 
-Hazen, Burns, Cleaves, Downs, Krivovichev, Wong (2024), *J. R. Soc. Interface* 21, 20230632: "Molecular assembly indices of mineral heteropolyanions: some abiotic molecules are as complex as large biomolecules."
+[Hazen, Burns, Cleaves, Downs, Krivovichev, Wong](#hazen-2024a) (2024), *J. R. Soc. Interface* 21, 20230632: ["Molecular assembly indices of mineral heteropolyanions: some abiotic molecules are as complex as large biomolecules."](#hazen-2024a)
 
 Certain inorganic mineral subunits — ewingite, ilmajokite, and others — have calculated assembly indices up to 21, well above the biosignature threshold of 15. These are abiotic: produced by geological processes without biological involvement. If the assembly index is supposed to distinguish biological from abiotic complexity, minerals that score above the threshold are direct counterexamples.
 
@@ -31,7 +31,7 @@ Certain inorganic mineral subunits — ewingite, ilmajokite, and others — have
 
 ## The response
 
-Walker, Mathis, Marshall, Cronin (2024), same journal, 20240367: "Experimentally measured assembly indices are required to determine the threshold for life."
+[Walker, Mathis, Marshall, Cronin](#walker-2024) (2024), same journal, 20240367: ["Experimentally measured assembly indices are required to determine the threshold for life."](#walker-2024)
 
 Two main points. First, the Hazen calculations are theoretical — derived from crystal structures of charged units not isolable in solution. The assembly theory authors' assembly indices are experimentally measured for organic, covalently bonded molecules. The distinction between calculated and measured assembly indices is methodologically significant.
 
@@ -41,7 +41,7 @@ Second, the mineral heteropolyanions in question are charged subunits within cry
 
 ## The reply
 
-Hazen et al. (2024), same journal, reply to Walker et al.'s response.
+[Hazen et al.](#hazen-2024b) (2024), same journal, [reply](#hazen-2024b) to Walker et al.'s response.
 
 The reply maintains the substantive challenge. Mineral subunits' assembly pathways of up to approximately 25 steps inform a central premise of assembly theory — that only life produces numerous copies of molecules above a threshold value. What that threshold value is, and whether it applies across different chemical regimes (organic and inorganic, covalent and ionic), are questions deserving additional study.
 
@@ -60,3 +60,9 @@ This is a productive question for assembly theory to engage, not just an attack 
 ## The shape of the exchange
 
 Both camps share the underlying intuition that construction history is materially significant. They differ on the sharpness of the biosignature threshold and on whether the threshold transfers across chemical regimes. The exchange has run through three rounds in *J. R. Soc. Interface* and continues. The threshold value and its applicability across organic and inorganic domains remains an open scientific question.
+
+## References
+
+- <span id="hazen-2024a"></span>**[Hazen, Robert M.](/positioning/persons/h/hazen/)**, Peter C. Burns, H. James Cleaves, Robert T. Downs, Sergey V. Krivovichev and Michael L. Wong (2024). [Molecular assembly indices of mineral heteropolyanions: some abiotic molecules are as complex as large biomolecules](https://doi.org/10.1098/rsif.2023.0632). *Journal of the Royal Society Interface* 21(211): 20230632.
+- <span id="hazen-2024b"></span>**[Hazen, Robert M.](/positioning/persons/h/hazen/)**, Peter C. Burns, H. James Cleaves II, Robert T. Downs, Sergey V. Krivovichev and Michael L. Wong (2024). [Reply to 'Experimental measurement of assembly indices are required to determine the threshold for life'](https://doi.org/10.1098/rsif.2024.0622). *Journal of the Royal Society Interface* 21(220): 20240622.
+- <span id="walker-2024"></span>**[Walker, Sara I.](/positioning/persons/w/walker/)**, Cole Mathis, Stuart Marshall and [Leroy Cronin](/positioning/persons/c/cronin/) (2024). [Experimentally measured assembly indices are required to determine the threshold for life](https://doi.org/10.1098/rsif.2024.0367). *Journal of the Royal Society Interface* 21(220): 20240367.

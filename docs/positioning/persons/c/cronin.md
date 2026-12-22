@@ -48,7 +48,7 @@ The collaboration with Walker extended the framework beyond a measurement tool f
 - <span id="marshall-2021"></span>**Marshall, Stuart M.**, Cole Mathis, Emma Carrick, Graham Keenan, Geoffrey J. T. Cooper, Heather Graham, Matthew Craven, Piotr S. Gromski, Douglas G. Moore, [Sara I. Walker](/positioning/persons/w/walker/) and Leroy Cronin (2021). [Identifying molecules as biosignatures with assembly theory and mass spectrometry](https://doi.org/10.1038/s41467-021-23258-x). *Nature Communications* 12: 3033.
 - <span id="sharma-2023"></span>**Sharma, Abhishek**, Dániel Czégel, Michael Lachmann, Christopher P. Kempes, [Sara I. Walker](/positioning/persons/w/walker/) and Leroy Cronin (2023). [Assembly theory explains and quantifies selection and evolution](https://doi.org/10.1038/s41586-023-06600-9). *Nature* 622(7982): 321–328.
 - <span id="steiner-2019"></span>**Steiner, Sebastian** and colleagues, with Leroy Cronin (2019). [Organic synthesis in a modular robotic system driven by a chemical programming language](https://doi.org/10.1126/science.aav2211). *Science* 363(6423): eaav2211.
-- <span id="walker-2023"></span>**[Walker, Sara Imari](/positioning/persons/w/walker/)** and Lee Cronin (2023). [Time is not an illusion. It's an object with physical size](https://aeon.co/essays/time-is-not-an-illusion-its-an-object-with-physical-size). *Aeon*, 19 May 2023.
+- <span id="walker-2023"></span>**[Walker, Sara Imari](/positioning/persons/w/walker/)** and Lee Cronin (2023). [Time is an object](https://aeon.co/essays/time-is-not-an-illusion-its-an-object-with-physical-size). *Aeon*, 19 May 2023 (page title: "Time is not an illusion. It's an object with physical size").
 
 ---
 
