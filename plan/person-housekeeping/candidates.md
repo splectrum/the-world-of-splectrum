@@ -23,12 +23,9 @@ Named on one page or in one branch; external link is enough unless a strand make
 
 ## From researched but unbuilt strands (2026-12-22)
 
-Extracted from the research notes and plans of strands not yet built. Many are conditional: strong only if their subject is built. Slug clashes: Benedict Anderson (`anderson` is Philip Anderson), Daniel Wolpert (`wolpert` is David Wolpert); Robert Rosen (Nathan and Walter G. Rosen also named on the site).
+Extracted from the research notes and plans of strands not yet built. Many are conditional: strong only if their subject is built. Slug clashes: Daniel Wolpert (`wolpert` is David Wolpert).
 
-### Strong in strands to be built (Jules, 2026-12-22: on Thursday's programme with the rest, as the subjects will be built)
-
-- Life homes and origin: Vladimir Vernadsky, Alexander Oparin; relational biology: Robert Rosen.
-- Belonging (parked): Henri Tajfel, John Bowlby, Benedict Anderson.
+### Strong in strands to be built (0) (Jules, 2026-12-22: on Thursday's programme with the rest, as the subjects will be built)
 
 ### Weak (about 90)
 
@@ -46,12 +43,9 @@ None of the names below has a person page (checked with `ls docs/positioning/per
 - **Pierre Hadot** (step 4): principal of philosophy as a way of life; named on six pages.
 - **Albert Camus** (step 4): the absurd, named under nihilism in the SEP; one hit on the site.
 - **Susan Wolf** (step 4): the hybrid theory, the SEP's central contemporary voice on meaning. No `wolf` slug (`wolfram` is Stephen Wolfram).
-- **Vladimir Vernadsky** (step 5) **[listed, strong]**: founder of the biosphere concept.
 - **Aldo Leopold** (step 5): the land ethic, named in the SEP. The one site hit on the *Our America* page was not checked and may be another Leopold.
 - **Paul W. Taylor** (step 5): biocentrism. **Slug clash:** `taylor` is Charles Taylor, so he would need `taylor-p`.
 - **Arne Naess** (step 5): deep ecology.
-- **Alexander Oparin** (step 9) **[listed, strong]**: with Haldane (page exists), the founding pair every origin map starts from.
-- **Robert Rosen** (step 10) **[listed, strong]**: relational biology, closure. The candidates list already notes other Rosens named on the site.
 - **Tibor Gánti** (steps 9, 10): the chemoton.
 - **Carol Cleland** (step 11): the N = 1 problem; joins definitions, astrobiology and ALife.
 - **Alvaro Moreno and Matteo Mossio** (step 10): biological autonomy. They belong together, and a shared treatment on the autopoiesis subject is likely enough. The one site hit for "Moreno" (on the Kelly page) is unrelated.

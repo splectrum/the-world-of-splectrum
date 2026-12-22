@@ -33,7 +33,7 @@ Where Fisher's approach was synthetic (the fundamental theorem, the overall arch
 
 Haldane's biochemical work includes the Briggs-Haldane derivation of enzyme kinetics ([1925](#briggs-1925), with [George Edward Briggs](#briggs-1925)) — a refinement of the Michaelis-Menten equation that introduced the steady-state assumption and remains the standard treatment in biochemistry textbooks.
 
-His 1929 essay ["The origin of life"](#haldane-1929) proposed, independently of Alexander Oparin, that life originated in a "hot dilute soup" of organic compounds in the early oceans — reduced by the absence of atmospheric oxygen and energised by ultraviolet radiation. The Oparin-Haldane hypothesis defined the research programme on prebiotic chemistry for decades and motivated the Miller-Urey experiment (1953).
+His 1929 essay ["The origin of life"](#haldane-1929) proposed, independently of [Alexander Oparin](/positioning/persons/o/oparin/), that life originated in a "hot dilute soup" of organic compounds in the early oceans — reduced by the absence of atmospheric oxygen and energised by ultraviolet radiation. The Oparin-Haldane hypothesis defined the research programme on prebiotic chemistry for decades and motivated the Miller-Urey experiment (1953).
 
 In the essay ["What is Life?"](#haldane-1949) (1949) he opened with "I am not going to answer this question", then described life as "essentially a pattern of chemical happenings" that begets a similar pattern, as a flame does, but regulates itself as a flame does not. A full description in these terms would reduce life to mechanism, which he believed impossible.
 
