@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-05-27
+lastmod: 2026-12-22
 title: "Michael Oakeshott (1901–1990)"
 description: "Michael Oakeshott, British political philosopher, criticised rationalism in politics and defended practical knowledge and civil association."
 ---
@@ -9,17 +9,17 @@ description: "Michael Oakeshott, British political philosopher, criticised ratio
 
 # Michael Oakeshott (1901–1990)
 
-Michael Oakeshott, the political philosopher of *Rationalism in Politics*, was born on 11 December 1901 in Chelsfield, Kent, England. His father was a civil servant and Fabian socialist. He was educated at St George's School, Harpenden, then Gonville and Caius College, Cambridge (BA in history, 1923). He studied in Germany at Marburg and Tübingen (1923–24), where he encountered [Hegel](/positioning/persons/h/hegel/)'s philosophy of history and the tradition of German idealism that would shape his early work.
+Michael Oakeshott, the political philosopher of [*Rationalism in Politics*](#oakeshott-1962), was born on 11 December 1901 in Chelsfield, Kent, England. His father was a civil servant and Fabian socialist. He was educated at St George's School, Harpenden, then Gonville and Caius College, Cambridge (BA in history, 1923). He studied in Germany at Marburg and Tübingen (1923–24), where he encountered [Hegel](/positioning/persons/h/hegel/)'s philosophy of history and the tradition of German idealism that would shape his early work.
 
 He was Fellow and lecturer in history at Gonville and Caius (1929–49). He served in the British Army during the Second World War, in the intelligence section of Phantom (GHQ Liaison Regiment). He succeeded [Harold Laski](/positioning/persons/l/laski/) as Professor of Political Science at the London School of Economics (1951–69) — a pointed succession, since Laski had been a socialist public intellectual and Oakeshott was temperamentally and philosophically opposed to the rationalist projects Laski championed.
 
-Oakeshott published sparingly relative to his influence. *Experience and Its Modes* (1933) was his only major book before the war; *Rationalism in Politics* (1962) collected essays written over two decades; *On Human Conduct* (1975) was his mature philosophical statement; *On History* (1983) and *The Voice of Liberal Learning* (1989) followed. Much of his most characteristic work took the form of essays and lectures. He died on 19 December 1990 in Acton, Dorset.
+Oakeshott published sparingly relative to his influence. [*Experience and Its Modes*](#oakeshott-1933) (1933) was his only major book before the war; [*Rationalism in Politics*](#oakeshott-1962) (1962) collected essays written over two decades; [*On Human Conduct*](#oakeshott-1975) (1975) was his mature philosophical statement; [*On History*](#oakeshott-1983) (1983) and [*The Voice of Liberal Learning*](#oakeshott-1989) (1989) followed. Much of his most characteristic work took the form of essays and lectures. He died on 19 December 1990 in Acton, Dorset.
 
 ---
 
 ## Modes of experience
 
-*Experience and Its Modes* (1933) — written under the influence of [F. H. Bradley](/positioning/persons/b/bradley/) and British idealism — argues that experience is a whole but that human understanding always operates within a particular mode of abstraction. Oakeshott identifies three modes: history, science, and practice. Each is a self-contained way of engaging with experience, with its own internal coherence and its own criteria of relevance.
+[*Experience and Its Modes*](#oakeshott-1933) (1933) — written under the influence of [F. H. Bradley](/positioning/persons/b/bradley/) and British idealism — argues that experience is a whole but that human understanding always operates within a particular mode of abstraction. Oakeshott identifies three modes: history, science, and practice. Each is a self-contained way of engaging with experience, with its own internal coherence and its own criteria of relevance.
 
 History understands the past as past — it seeks to understand what happened on its own terms, not as a source of lessons or predictions. Science seeks to formulate general laws — it abstracts from the particular to the universal. Practice engages the world as something to be changed — it is concerned with what ought to be done.
 
@@ -29,7 +29,7 @@ The modes are not ranked. No mode can judge another by its own standards: scienc
 
 ## The critique of rationalism
 
-"Rationalism in Politics" (1947, collected 1962) is Oakeshott's most widely read essay. Rationalism, he argued, is the defining error of modern political thought: the belief that all knowledge can be made explicit, codified in rules, and applied universally. The rationalist in politics believes that all human activity can be governed by technique — by principles formulated in advance and applied from above. The rationalist's model is the engineer or the scientist: identify the principles, apply them, and the correct result follows.
+"[Rationalism in Politics](#oakeshott-1947)" (1947, collected [1962](#oakeshott-1962)) is Oakeshott's most widely read essay. Rationalism, he argued, is the defining error of modern political thought: the belief that all knowledge can be made explicit, codified in rules, and applied universally. The rationalist in politics believes that all human activity can be governed by technique — by principles formulated in advance and applied from above. The rationalist's model is the engineer or the scientist: identify the principles, apply them, and the correct result follows.
 
 Oakeshott's counter-argument rests on his distinction between two kinds of knowledge:
 
@@ -43,7 +43,7 @@ The rationalist mistake is to believe that technical knowledge is the only kind 
 
 ## Civil association
 
-*On Human Conduct* (1975) develops Oakeshott's mature political philosophy around a distinction between two ideal types of human association:
+[*On Human Conduct*](#oakeshott-1975) (1975) develops Oakeshott's mature political philosophy around a distinction between two ideal types of human association:
 
 **Civil association** (*societas*) — persons related to one another not by a shared purpose but by shared rules. The rules specify the terms on which they conduct their separate pursuits — a language of civility, not a plan. No common enterprise binds them; what binds them is the acknowledgment of common conditions of conduct. The state, on this account, is not an enterprise with goals but a framework of rules within which individuals pursue their own goals.
 
@@ -55,17 +55,18 @@ Oakeshott argues that the modern state has been increasingly understood as an en
 
 ## Where Oakeshott stops
 
-The "conversation of mankind" — Oakeshott's metaphor (from the 1959 essay "The Voice of Poetry in the Conversation of Mankind") for the plurality of human understanding as a conversation among distinct voices (science, history, poetry, practice) — has been pressed on its terms of admission, as presupposing a shared cultural formation. [David Boucher](https://en.wikipedia.org/wiki/David_Boucher) and others have argued that the conversation is aestheticised — it imagines philosophy as polite exchange among educated voices, smoothing away the political and material stakes of intellectual life.
+The "conversation of mankind" — Oakeshott's metaphor (from the 1959 essay "[The Voice of Poetry in the Conversation of Mankind](#oakeshott-1959)") for the plurality of human understanding as a conversation among distinct voices (science, history, poetry, practice) — has been pressed on its terms of admission, as presupposing a shared cultural formation. [David Boucher](https://en.wikipedia.org/wiki/David_Boucher_(political_scientist)) and others have argued that the conversation is aestheticised — it imagines philosophy as polite exchange among educated voices, smoothing away the political and material stakes of intellectual life.
 
 The political philosophy has been pressed from both directions. From the left: civil association as Oakeshott describes it presupposes conditions of equality that it does not itself create — if citizens enter the civil condition with radically unequal resources, the formal equality of shared rules masks a substantive inequality. From the right: Oakeshott's resistance to enterprise association sits uneasily with conservative commitments to national purpose, military strength, or cultural preservation, all of which require the state to act as an enterprise.
 
 ---
 
-## Key works
+## References
 
-- *Experience and Its Modes* (Cambridge, 1933) — modes of experience, the British idealist inheritance
-- "Rationalism in Politics," *Cambridge Journal* (1947; collected 1962) — technical and practical knowledge, the critique of rationalism
-- "The Voice of Poetry in the Conversation of Mankind" (1959) — the plurality of voices, the conversation metaphor
-- *On Human Conduct* (Clarendon, 1975) — civil and enterprise association, the mature political philosophy
-- *On History and Other Essays* (Blackwell, 1983) — historical understanding as a distinct mode
-- *Rationalism in Politics and Other Essays* (Methuen, 1962; expanded Liberty Fund, 1991) — the collected essays
+- <span id="oakeshott-1933"></span>**Oakeshott, Michael** (1933). *Experience and Its Modes*. Cambridge: Cambridge University Press.
+- <span id="oakeshott-1947"></span>**Oakeshott, Michael** (1947). Rationalism in politics. *The Cambridge Journal* 1. Collected in *Rationalism in Politics and Other Essays* (1962).
+- <span id="oakeshott-1959"></span>**Oakeshott, Michael** (1959). *The Voice of Poetry in the Conversation of Mankind: An Essay*. London: Bowes & Bowes.
+- <span id="oakeshott-1962"></span>**Oakeshott, Michael** (1962). *Rationalism in Politics and Other Essays*. London: Methuen. New and expanded edition, ed. Timothy Fuller. Indianapolis: Liberty Fund, 1991.
+- <span id="oakeshott-1975"></span>**Oakeshott, Michael** (1975). *On Human Conduct*. Oxford: Clarendon Press.
+- <span id="oakeshott-1983"></span>**Oakeshott, Michael** (1983). *On History and Other Essays*. Oxford: Basil Blackwell.
+- <span id="oakeshott-1989"></span>**Oakeshott, Michael** (1989). *The Voice of Liberal Learning: Michael Oakeshott on Education*, ed. Timothy Fuller. New Haven: Yale University Press.

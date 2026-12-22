@@ -47,7 +47,7 @@ The deepest philosophical afterlife came through [Cassirer](/positioning/persons
 - <span id="goethe-1819"></span>**Goethe, Johann Wolfgang von** (1819). *West-oestlicher Divan*. Stuttgart: Cotta. English: *West-Eastern Divan*.
 - <span id="goethe-1823"></span>**Goethe, Johann Wolfgang von** (1823). Der Versuch als Vermittler von Object und Subject. In [*Zur Naturwissenschaft überhaupt, besonders zur Morphologie*, vol. 2, no. 1](https://archive.org/details/11846257bsb). Stuttgart and Tübingen: Cotta.
 - <span id="jacobi-1785"></span>**[Jacobi, Friedrich Heinrich](https://en.wikipedia.org/wiki/Friedrich_Heinrich_Jacobi)** (1785). *Über die Lehre des Spinoza in Briefen an den Herrn Moses Mendelssohn*. Breslau: Gottlieb Löwe.
-- <span id="kant-1790"></span>**[Kant, Immanuel](/positioning/persons/k/kant/)** (1790). [*Critik der Urtheilskraft*](https://archive.org/details/11273291bsb). Berlin and Libau: Lagarde und Friederich.
+- <span id="kant-1790"></span>**[Kant, Immanuel](/positioning/persons/k/kant/)** (1790). [*Critik der Urtheilskraft*](https://archive.org/details/11273291bsb). Berlin and Libau: Lagarde und Friederich. Quoted from [*Kant's Critique of Judgement*](https://www.gutenberg.org/ebooks/48433), tr. J. H. Bernard, 2nd edition. London: Macmillan, 1914.
 
 ---
 

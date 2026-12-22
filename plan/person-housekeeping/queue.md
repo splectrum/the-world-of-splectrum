@@ -550,3 +550,21 @@ Batch P8 (m):
 - **Maxwell:** Hertz's 1887 confirmation has no entry.
 - **Dropped with Key works** (nothing relies on them): Merleau-Ponty, *In Praise of Philosophy*, *Child Psychology and Pedagogy*; Mokyr, *Industrialization in the Low Countries*, *Why Ireland Starved*, *Two Paths to Prosperity*; C. Lloyd Morgan, *Animal Life and Intelligence*, *The Emergence of Novelty*; L. H. Morgan, *The American Beaver*, *Houses and House-Life*; Mumford, five early books; Mayr, "philosophy of biology" as the label of *This Is Biology*.
 
+Batch P6 (i, j, k, n, o, q):
+
+- **Jakobson:** "the projection of the principle of equivalence from the axis of selection into the axis of combination" is a noun-phrase version of "The poetic function projects…" (1960, not open); the 1959 translation quotations are unchecked (paywall).
+- **Kelly:** the Fundamental Postulate is quoted "they anticipate" (the original reads "he anticipates"); the Individuality Corollary lacks "from each other" (the 1955 book is not open).
+- **Kauffman:** the "2003 talk" and "order for free" quotations have no source; Gershenson is called a "reviewer", but his "Comments to 'Investigations'" opens "This is not a review"; the Patra collaborations (2024–25) are unidentified.
+- **Nāgārjuna:** the English MMK quotations (13.8, 24:10, 24:11, 24:18) name no translator and do not match Garfield; the entry gives only the Sanskrit edition.
+- **Kant:** A51/B75 "Thoughts without content…" is Kemp Smith's wording, not Meiklejohn's, and names no translator. Hamann's Metacritique: the SEP gives 1780 (written 1784, published 1800 on the page).
+- **Nietzsche:** the translators of the GS §125, *Genealogy* III.12, *Twilight*, BT and "Attempt at a Self-Criticism" quotations are not named; "purely from the standpoint of the spectator" is GM III.6 but sits in a paragraph on BT.
+- **Newton:** "in the same account" joins quotations from two SEP entries; the plague-years memorandum, the 1676 Oldenburg letter, Humphrey Newton and "Of Natures obvious laws" have no source. The fluxions treatise is said to be printed "only late, as *A Treatise…* (1737)", but Colson's *The Method of Fluxions and Infinite Series* (1736) came first (archive.org methodoffluxions00newt).
+- **Quine:** "Ontological questions … are on a par with questions of natural science" is said to be "as the IEP quotes" it, but no IEP Quine entry has it (perhaps the end of "Two Dogmas").
+- **Nishida:** the 1932 "University of Tokyo paper" is unidentified; Tanabe's charge has no source; the 1938 and 1943 texts have no entries.
+- **Nelson:** the *Research Policy* obituary and Becker (2004) quotations are unchecked. **Nagel:** the Levy/*Wired* interview quotations are unchecked.
+- **Names that cite a work the page does not name:** Loewer (Kim), Longino (Kitcher), Boucher (Oakeshott), Saakian and Qian (Kolchinsky), Carl Lange (James).
+- **Jonas:** the persons-index summary's titles and years are backed only by the References; "dualism" left the page.
+- **Kant:** the *Prolegomena* as "a much shorter restatement" left with Key works; restore if a round wants it.
+- **Dropped with Key works** (nothing relies on them): Ito and Dechant (2020); Jakobson, *Language in Literature*; Kelly, *A Theory of Personality*; Kimura's 1991 review; Nāgārjuna, *Yuktiṣaṣṭikā*; Newton, *Arithmetica Universalis*; Nishida's final essay (1945); Nietzsche's "joyful wisdom" and "the hammer".
+- **Elsewhere:** the Kafka subject pages (index, *The log and the record*) cite the dead LinkedIn URL of "The Log" (a Wayback copy of 2026-06-12 exists). The Ito and Kauffman page titles carry no dates. The Goethe 1810 entry links volume 2 only.
+

@@ -41,7 +41,7 @@ Baumgarten "remained more a Moses who glimpsed the new theory from the shores of
 - <span id="baumgarten-1739"></span>**Baumgarten, Alexander Gottlieb** (1739). *Metaphysica*. Halle: Hemmerde (linked: the [seventh edition](https://archive.org/details/metaphysicaalex00baumgoog), 1779).
 - <span id="baumgarten-1750"></span>**Baumgarten, Alexander Gottlieb** (1750–58). [*Aesthetica*](https://archive.org/details/aestheticascrip00baumgoog), 2 vols. Frankfurt an der Oder: Kleyb (linked: volume 1, 1750). Quoted from the excerpt in English, [*Aesthetics (1750–58)*](https://germanhistory-intersections.org/en/knowledge-and-education/ghis:document-136), tr. Juan Acevedo. German History Intersections, German Historical Institute Washington.
 - <span id="guyer-2026"></span>**[Guyer, Paul](https://en.wikipedia.org/wiki/Paul_Guyer)** (2026). [18th century German aesthetics](https://plato.stanford.edu/entries/aesthetics-18th-german/). *Stanford Encyclopedia of Philosophy* (first published 16 January 2007; substantive revision 6 May 2026).
-- <span id="kant-1790"></span>**[Kant, Immanuel](/positioning/persons/k/kant/)** (1790). [*Critik der Urtheilskraft*](https://archive.org/details/11273291bsb). Berlin and Libau: Lagarde und Friederich.
+- <span id="kant-1790"></span>**[Kant, Immanuel](/positioning/persons/k/kant/)** (1790). [*Critik der Urtheilskraft*](https://archive.org/details/11273291bsb). Berlin and Libau: Lagarde und Friederich. Quoted from [*Kant's Critique of Judgement*](https://www.gutenberg.org/ebooks/48433), tr. J. H. Bernard, 2nd edition. London: Macmillan, 1914.
 
 ---
 

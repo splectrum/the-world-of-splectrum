@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-06-27
+lastmod: 2026-12-22
 title: "George Kelly (1905–1967)"
 description: "George Kelly's personal construct psychology: the person as anticipator, reading the world through a personal system of bipolar constructs."
 ---
@@ -9,21 +9,21 @@ description: "George Kelly's personal construct psychology: the person as antici
 
 # George Kelly (1905–1967)
 
-[George Alexander Kelly](https://en.wikipedia.org/wiki/George_Kelly_(psychologist)), the American clinical psychologist of personal construct psychology, was born on a farm in Kansas in 1905. He took his first degrees in physics and mathematics, then wandered through a sociology master's at Kansas and a bachelor of education at Edinburgh before turning to psychology (PhD, State University of Iowa, 1931, on speech and reading disabilities). His major work, *The Psychology of Personal Constructs* (1955, two volumes), set out a complete theory of personality from a Fundamental Postulate and eleven corollaries. The theory grew out of Depression-era clinical practice across rural Kansas, where he worked largely outside the reach of the two dominant schools of the day — psychoanalysis and behaviourism — and built his vocabulary from the ground up rather than importing either. He spent most of his academic career at Ohio State University and ended it at Brandeis. He died in 1967.
+[George Alexander Kelly](https://en.wikipedia.org/wiki/George_Kelly_(psychologist)), the American clinical psychologist of personal construct psychology, was born on a farm in Kansas in 1905. He took his first degrees in physics and mathematics, then wandered through a sociology master's at Kansas and a bachelor of education at Edinburgh before turning to psychology (PhD, State University of Iowa, 1931, on speech and reading disabilities). His major work, [*The Psychology of Personal Constructs*](#kelly-1955) (1955, two volumes), set out a complete theory of personality from a Fundamental Postulate and eleven corollaries. The theory grew out of Depression-era clinical practice across rural Kansas, where he worked largely outside the reach of the two dominant schools of the day — psychoanalysis and behaviourism — and built his vocabulary from the ground up rather than importing either. He spent most of his academic career at Ohio State University and ended it at Brandeis. He died in 1967.
 
 ---
 
 ## Key concepts
 
-**Constructive alternativism.** Kelly's founding philosophical position: there is no single, fixed reading of reality that a person passively receives. Every present interpretation is open to revision or replacement, and no one is bound to remain the victim of their biography. It applies reflexively, to his own theory as much as to anyone's construing: the theory is itself a construction, offered as revisable. This is not the claim that reality is whatever one likes; events are real and push back. It is the claim that a person's *interpretations* of events are always remakeable.
+**Constructive alternativism.** Kelly's founding philosophical position: there is no single, fixed reading of reality that a person passively receives. Every present interpretation is open to revision or replacement, and no one is bound to remain the victim of their biography. It applies reflexively, to his own theory as much as to anyone's construing: the theory is itself a construction, offered as revisable. This is not the claim that reality is whatever one likes; events are real and push back. It is the claim that a person's *interpretations* of events are always remakeable. His philosophy-of-science writings and the "credulous approach" are among the essays collected in [*Clinical Psychology and Personality*](#kelly-1969) (1969).
 
-**The person as anticipator.** The Fundamental Postulate: "a person's processes are psychologically channelized by the ways in which they anticipate events." The person is forward-looking — forming expectations and testing them against what happens — rather than driven by buried instincts (against psychoanalysis) or pushed by stimulus and reward (against behaviourism). Kelly's image for this is the *person as scientist*: everyone runs hypotheses about the world, meets the results, and revises.
+**The person as anticipator.** The [Fundamental Postulate](#kelly-1955): "a person's processes are psychologically channelized by the ways in which they anticipate events." The person is forward-looking — forming expectations and testing them against what happens — rather than driven by buried instincts (against psychoanalysis) or pushed by stimulus and reward (against behaviourism). Kelly's image for this is the *person as scientist*: everyone runs hypotheses about the world, meets the results, and revises.
 
 **The construct as bipolar distinction.** A construct is not a label, a category, or a trait. It is a *distinction with two ends* — the way in which two things are alike and, in the same act, different from a third. "Warm" carries meaning only against "cold"; one pole cannot be had without the other. A person reads the world through a repertoire of these contrasts, and a construct applies well only over a limited *range of convenience* — "friendly / hostile" sorts people but not rocks.
 
 **The construct system.** Constructs are organised, not heaped: some superordinate and governing, others subordinate and local, the whole arranged for the person's own use in anticipating events. The organised system is what Kelly means by personality — not a set of traits or a type, but the structure of dimensions through which a particular person carves and predicts the world.
 
-**Individuality and the genuinely personal system.** The Individuality Corollary states it plainly: "persons differ in their construction of events." The claim is not merely that people have different histories, but that they *construe* differently — two people in one situation may read it through different contrasts and so anticipate differently. The system is individual at its root.
+**Individuality and the genuinely personal system.** The [Individuality Corollary](#kelly-1955) states it plainly: "persons differ in their construction of events." The claim is not merely that people have different histories, but that they *construe* differently — two people in one situation may read it through different contrasts and so anticipate differently. The system is individual at its root.
 
 **Commonality and sociality.** Two corollaries keep this from collapsing into mutual isolation. The Commonality Corollary: to the extent that two people construe experience in the same way, their psychological processes are alike — shared construing, not shared history, is what makes for likeness, so people from very different backgrounds can construe alike. The Sociality Corollary: one person plays a role alongside another to the extent that they construe how the other construes. Understanding another is not agreeing with them or merging with them — it is getting a working read on the distinctions *they* use.
 
@@ -37,7 +37,7 @@ description: "George Kelly's personal construct psychology: the person as antici
 
 **The contrast idea and the method.** That a term carries meaning by contrast with its opposite is an old and widespread intuition, running back through Wundt's principle of opposites to Aristotle on contraries and the Pythagorean table of opposites, and carried through the nineteenth-century polarity tradition. What is distinctively Kelly's is making bipolarity obligatory and structural — the Dichotomy Corollary holds that every construct has two poles and a system is built from dichotomous constructs. The triadic elicitation procedure itself — show three, ask which two are alike — has no widely recognised earlier source and appears to be his own. His acknowledged influences bear on the surrounding frame rather than the contrast structure: Korzybski's general semantics (the map is not the territory; a construct is a built model, not a copy), Moreno's role-play (feeding the method and fixed-role therapy), and [Dewey](/positioning/persons/d/dewey/)'s pragmatism (the person as inquirer).
 
-**Parallels, not descent.** Kelly's bipolar construct resembles [Saussure](/positioning/persons/s/saussure/)'s account of meaning as difference, but the two arrived independently: Kelly's lineage runs through American pragmatism and general semantics, not French structuralism. Osgood's semantic differential (1957) and the binary oppositions of structuralist anthropology are likewise parallel and later, not ancestors.
+**Parallels, not descent.** Kelly's bipolar construct resembles [Saussure](/positioning/persons/s/saussure/)'s account of meaning as difference, but the two arrived independently: Kelly's lineage runs through American pragmatism and general semantics, not French structuralism. [Osgood](#osgood-1957)'s semantic differential (1957) and the binary oppositions of structuralist anthropology are likewise parallel and later, not ancestors.
 
 **Carriers and critics.** Personal construct psychology was taken up and formalised by a dedicated community — Don Bannister and Fay Fransella, John Mair, and later the grid methodologists Mildred Shaw and Brian Gaines, who gave the grid a formal, computational treatment. The obligatory bipolarity drew sustained criticism: a documented debate over dyadic versus triadic elicitation turns on whether presenting a third element *forces* a contrast that is not naturally there, and writers such as Mantz Yorke have argued that many constructs are more naturally unipolar or graded than strictly dichotomous. The wider standard critiques are that the theory is over-rationalist — light on emotion, the body, and the unconscious — and flexible enough to be hard to falsify.
 
@@ -45,11 +45,11 @@ description: "George Kelly's personal construct psychology: the person as antici
 
 ---
 
-## Key works
+## References
 
-- [*The Psychology of Personal Constructs*](https://en.wikipedia.org/wiki/George_Kelly_(psychologist)) (1955, two volumes) — constructive alternativism, the Fundamental Postulate and eleven corollaries, the Repertory Grid, fixed-role therapy
-- *A Theory of Personality* (1963) — the first three chapters of the 1955 work, reissued as a standalone introduction to the theory
-- *Clinical Psychology and Personality: The Selected Papers of George Kelly* (1969, posthumous; ed. Brendan Maher) — collected essays, including the philosophy-of-science writings and the "credulous approach"
+- <span id="kelly-1955"></span>**Kelly, George A.** (1955). *The Psychology of Personal Constructs*, 2 vols. New York: W. W. Norton.
+- <span id="kelly-1969"></span>**Kelly, George A.** (1969). *Clinical Psychology and Personality: The Selected Papers of George Kelly*, ed. Brendan Maher. New York: Wiley.
+- <span id="osgood-1957"></span>**[Osgood, Charles E.](https://en.wikipedia.org/wiki/Charles_E._Osgood)**, George J. Suci and Percy H. Tannenbaum (1957). *The Measurement of Meaning*. Urbana: University of Illinois Press.
 
 ---
 
