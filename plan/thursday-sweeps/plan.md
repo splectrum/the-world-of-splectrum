@@ -65,11 +65,25 @@ From `plan/person-housekeeping/background-plan.md` (Track A sweeps from `submiss
 
 ## 4. Link check across the site
 
-Every external link (Wikipedia, DOIs, open copies) tested for rot, redirects and wrong targets; a fix list, applied after. Runs Thursday night in the cloud, after the References batches are pushed, so it covers their new links. Read-only; writes a report (fix list) to `submissions/`; fixes applied locally afterwards.
+Runs Thursday night in the cloud (Sonnet 5.5), after the day's batches are committed and pushed, so it covers their new links. Read-only on the site; one report.
+
+Brief (paste into the cloud session):
+- **Repo:** `splectrum/the-world-of-splectrum`, branch `main`, at the day's last commit. Pages are Markdown under `docs/`; the live site is https://splectrum.world. Do not edit, commit or push anything except the report file on a branch (or return it as text if pushing is not possible).
+- **Scope:** every external link in `docs/**/*.md` except `docs/_site/` and the blog posts' tweet blocks: Wikipedia, DOIs, open copies (archive.org, Wikisource, Gutenberg, university and publisher pages), the Stanford and Internet Encyclopedias. Internal links (`/positioning/...`) checked against the built site's paths or the source files.
+- **Checks per link:** status (follow redirects); for DOIs, a Crossref lookup (`api.crossref.org/works/<doi>`) — a DOI registered with the right title counts as good even when the publisher returns 403 or 202 (`process/page-structure.md`, Detailed rules); for Wikipedia, the API summary (with pauses: it rate-limits after about ten quick calls) to confirm the article is the person or work the text means, not a namesake or disambiguation page (known traps: see `plan/person-housekeeping/candidates.md` and the research notes' name-trap lists); for open copies, that the title and edition match the entry; for internal links, that the target exists.
+- **Lawful copies only** (`process/working-rules.md`): flag any link to a shadow library or a user upload of a copyrighted work.
+- **Report:** `submissions/link-check-2026-12-24.md`: a table per page of broken, redirected, wrong-target and unlawful links, each with the line, the link and a proposed fix (the replacement URL checked, or "remove link, keep text"); a short summary at the top with counts. Fixes are applied locally the next day.
 
 ## 5. Full-site cold review
 
-Like the review of 2026-11-23 (`submissions/site-review-2026-11-23.md`), on the state after the sweeps: refills the backlog with what is wrong now. Runs Thursday night in the cloud, after the day's batches are pushed; read-only, one report to `submissions/`.
+Runs Thursday night in the cloud (Fable 5.2), after the link check is started (both read-only, no conflict) and after the day's batches are pushed. It is also the sanity check of the day's unattended commits (Jules, 2026-12-22).
+
+Brief (paste into the cloud session):
+- **Repo:** as for the link check; read-only; one report file.
+- **Model of the review:** the review of 2026-11-23 (`submissions/site-review-2026-11-23.md`): persons, subjects, SPLectrum's own surfaces, outward-facing pages, posts, repo rules; findings sorted into consistency work, breadth and the like. The rules to review against: `CLAUDE.md` and the files it indexes, above all `tone-of-voice/` and `process/` (`tone-of-voice/positioning-section.md` incl. "where the thinking is, not the arguing"; `process/page-structure.md` incl. References and its Detailed rules; `process/working-rules.md`); the reviewer agent's tests in `.claude/agents/reviewer.md`.
+- **Part 1, the day's commits:** `git log` for 2026-12-24; for each batch commit, sample its pages (at least one in five) and check the References rule was applied as briefed (`plan/thursday-sweeps/plan.md` section 2), no claims added beyond the page, anchors match, the new person pages (section 7) follow the template and agree with the pages that name them, the ripple links point to the right pages. List any commit that should be reverted or fixed, with the reason.
+- **Part 2, the whole site:** the state after the sweeps, by section; what is wrong now (register slips, page-voice verdicts, SPLectrum vocabulary on neutral pages, upward links, broken structure, stale statements, duplicate stories without a home, index entries missing or out of order).
+- **Report:** `submissions/site-review-2026-12-24.md`: Part 1 first (per commit: fine / fix / revert), then Part 2 grouped as the 2026-11-23 review was, each finding with the page, the line and a proposed fix; a summary with the three to five things that matter most. Nothing is applied by the review; Jules decides.
 
 ## 6. Optional: AI research rounds
 
