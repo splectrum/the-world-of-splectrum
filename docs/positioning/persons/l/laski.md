@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-05-27
+lastmod: 2026-12-22
 title: "Harold Laski (1893–1950)"
 description: "Harold Laski, British pluralist political theorist, criticised state sovereignty and saw the state as one association among many, later turning to Marxism."
 ---
@@ -19,7 +19,7 @@ Laski was an extraordinary teacher — his students included Ralph Miliband, [Pi
 
 ## Political pluralism
 
-Political pluralism challenged the doctrine of state sovereignty that had dominated political theory since [Hobbes](/positioning/persons/h/hobbes/) and [Bodin](https://en.wikipedia.org/wiki/Jean_Bodin): the claim that there must be a single, supreme, indivisible authority in every political community. Laski's early work (1917–25) develops the pluralist critique of sovereignty:
+Political pluralism challenged the doctrine of state sovereignty that had dominated political theory since [Hobbes](/positioning/persons/h/hobbes/) and [Bodin](https://en.wikipedia.org/wiki/Jean_Bodin): the claim that there must be a single, supreme, indivisible authority in every political community. Laski's early work (1917–25: [*Studies in the Problem of Sovereignty*](#laski-1917), [*Authority in the Modern State*](#laski-1919)) develops the pluralist critique of sovereignty:
 
 **Against Austinian sovereignty.** [John Austin](https://en.wikipedia.org/wiki/John_Austin_(legal_philosopher))'s command theory of law — law as the command of a sovereign, habitually obeyed — implies that there is a single, supreme authority in every political community. Laski argued that this is empirically false: people obey many authorities (church, trade union, professional association, family, local community), and the state's claim to supremacy over all of them is a political assertion, not a sociological fact. The state must earn obedience, not command it; and its claim to obedience competes with the claims of other associations.
 
@@ -31,9 +31,9 @@ Political pluralism challenged the doctrine of state sovereignty that had domina
 
 ## The Marxist turn
 
-From the late 1920s onward, Laski moved toward Marxism — though he never became an orthodox Marxist. *A Grammar of Politics* (1925, revised 1930 and 1938) marks the transition: the pluralist critique of sovereignty remains, but it is increasingly framed within a class analysis. The state is not merely one association among many; it is an association that serves the interests of the economically dominant class. The pluralist dispersal of power is real at the formal level but illusory at the substantive level — economic inequality concentrates real power regardless of the formal distribution of authority.
+From the late 1920s onward, Laski moved toward Marxism — though he never became an orthodox Marxist. [*A Grammar of Politics*](#laski-1925) (1925, revised 1930 and 1938) marks the transition: the pluralist critique of sovereignty remains, but it is increasingly framed within a class analysis. The state is not merely one association among many; it is an association that serves the interests of the economically dominant class. The pluralist dispersal of power is real at the formal level but illusory at the substantive level — economic inequality concentrates real power regardless of the formal distribution of authority.
 
-*The State in Theory and Practice* (1935) and *Reflections on the Revolution of Our Time* (1943) develop the Marxist-democratic position: capitalism produces inequality that undermines democracy; the remedy is democratic socialism — public ownership of the means of production, achieved through parliamentary means. Laski insisted on the parliamentary route: revolution is unnecessary and undesirable in a democratic polity. Whether parliamentary socialism can actually overcome the structural advantages of capital — whether the democratic state can be used to transform the economic system that sustains it — is the question Laski's later work raises without fully answering.
+[*The State in Theory and Practice*](#laski-1935) (1935) and [*Reflections on the Revolution of Our Time*](#laski-1943) (1943) develop the Marxist-democratic position: capitalism produces inequality that undermines democracy; the remedy is democratic socialism — public ownership of the means of production, achieved through parliamentary means. Laski insisted on the parliamentary route: revolution is unnecessary and undesirable in a democratic polity. Whether parliamentary socialism can actually overcome the structural advantages of capital — whether the democratic state can be used to transform the economic system that sustains it — is the question Laski's later work raises without fully answering. [*Reflections on the Revolution of Our Time*](#laski-1943) treats democracy, capitalism, and the war.
 
 ---
 
@@ -43,10 +43,10 @@ The Marxist turn shifted Laski's attention from the dispersal of authority among
 
 ---
 
-## Key works
+## References
 
-- *Studies in the Problem of Sovereignty* (Yale, 1917) — the pluralist critique
-- *Authority in the Modern State* (Yale, 1919) — the state as one association among many
-- *A Grammar of Politics* (Allen & Unwin, 1925; revised 1930, 1938) — the transition from pluralism to democratic socialism
-- *The State in Theory and Practice* (Viking, 1935) — the Marxist-democratic position
-- *Reflections on the Revolution of Our Time* (Viking, 1943) — democracy, capitalism, and the war
+- <span id="laski-1917"></span>**Laski, Harold J.** (1917). [*Studies in the Problem of Sovereignty*](https://archive.org/details/studiesinproblem00laskuoft). New Haven: Yale University Press.
+- <span id="laski-1919"></span>**Laski, Harold J.** (1919). [*Authority in the Modern State*](https://archive.org/details/authorityinmoder00laskuoft). New Haven: Yale University Press.
+- <span id="laski-1925"></span>**Laski, Harold J.** (1925). [*A Grammar of Politics*](https://archive.org/details/grammarofpolitic0000unse). London: George Allen & Unwin. Revised editions 1930, 1938.
+- <span id="laski-1935"></span>**Laski, Harold J.** (1935). *The State in Theory and Practice*. New York: Viking Press.
+- <span id="laski-1943"></span>**Laski, Harold J.** (1943). *Reflections on the Revolution of Our Time*. New York: Viking Press.

@@ -501,3 +501,19 @@ Batch P1 (a, c):
 - **Campbell:** the source of Campbell's law reads "decisionmaking"; the page has "decision-making" (minor).
 - **Dropped with Key works** (nothing relies on them): Abhinavagupta, *Paratrishika-vivarana*, *Paramarthasara*; Aquinas, *De Veritate*; Candrakīrti, *Yuktiṣaṣṭikāvṛtti*, *Catuḥśatakaṭīkā* (Āryadeva no longer on the page).
 
+Batch P7 (l):
+
+- **Lakatos:** unchecked: "a matter for mob psychology" (1970); "close parallels" (Kuhn 1970); "verbal ornament" (Feyerabend 1970); "permit a criminal…" (*Against Method*, 3rd ed., ch. 15); "not history at all but philosophy fabricating examples" and "One may rationally stick…" (1971). The page says the Church "banned Copernicus's theory"; the 1973 transcript says "excommunicated Copernicans".
+- **Lyell:** "went through twelve editions in Lyell's lifetime (the last in 1872)" against "died while revising the twelfth edition": the 11th is probably 1872 and the 12th 1875, posthumous. Check and fix.
+- **Landauer:** the 1996 "disembodied abstract entity" line and both 1961 quotations (paywalled).
+- **Langer:** "art is the creation of forms symbolic of human feeling", "a tonal analogue of emotive life", "morphology of feeling", "primary illusion", "ethnic domain": unchecked.
+- **Latour:** *Science in Action* p. 99 and the Sokal and Bricmont quotation: unchecked.
+- **Lawvere:** the 1962 "Probabilistic mappings" quotations and the 1973 metric-spaces quotation: unchecked.
+- **Leibniz:** the *Novissima Sinica* (1699) quotations: the linked scan's OCR is unusable.
+- **Levinas:** the *Totality and Infinity* and *Otherwise than Being* quotations; Heidegger as "greatest philosopher of the century"; Beauvoir's "deliberately takes a man's point of view" (Parshley); Irigaray's "Why a son and not a daughter?" (no work); "never-ending oscillation between ethics and politics" (no source); "I am ordered towards responsibility…" (perhaps *Ethics and Infinity*).
+- **Luhmann:** "Only communication communicates", "The system uses the distinction…" and the Bielefeld "30 years. Costs: none": unchecked.
+- **Lyotard:** "incredulity toward metanarratives" and "evil book": unchecked.
+- **Lovelock:** the page says "Amsterdam Declaration on Global Change"; the IGBP titles it "on Earth System Science" (the entry notes both).
+- **Lamarck:** the 1802 report on Egypt is signed "G. Cuvier, Lamarck, et B.G.E.L. Lacépède" but presented by Lacépède; the entry leads with Lacépède. Cuvier's éloge (*Mémoires* 13, 1835) and "Paris: Maillard" for the *Recherches sur l'organisation* match the standard citations but were not seen in a scan.
+- **Laski:** the two early books are named in the opening's parenthesis; "(1917–25: …)" may read as if they were the whole early work.
+
