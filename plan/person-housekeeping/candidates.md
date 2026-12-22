@@ -50,17 +50,6 @@ Extracted from the research notes and plans of strands not yet built. Many are c
 - AI: John McCarthy.
 - Programming languages: Peter Naur.
 
-### Strong from the language coverage check (2026-12-22): on Thursday's programme
-
-From `plan/improvement-reports/language-coverage.md` and the language improvement plan (`plan/language/language-meta-subject.md` §17). Jules, 2026-12-22: the improvement plan is to be done, so these go straight onto the new-persons list; each page's own research round confirms the principal (some names rest on the report's background knowledge).
-
-- Language in society: Dell Hymes, John Gumperz.
-- Writing and literacy: Walter Ong.
-- Gesture: David McNeill, Adam Kendon.
-- Evolution of language: Tecumseh Fitch.
-- Language and the brain: Evelina Fedorenko.
-- Non-Western traditions: Pāṇini, Bhartṛhari.
-
 ### Weak (about 90)
 
 Listed per strand in the extraction of 2026-12-22 (Solomonoff, Rissanen, Chaitin, Weyl, Heyting, Adlam, Barbour, Daston and Galison, Canguilhem, Stanley Miller, Pattee, Gellner, Hobsbawm, Minsky, Papert, Tolman, Tinbergen, Konrad Lorenz and others); not carried here one by one until their strand is built.
