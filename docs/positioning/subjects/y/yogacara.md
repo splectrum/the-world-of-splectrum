@@ -14,7 +14,7 @@ summary: "Yogācāra, 'yoga practice', is the Indian Mahāyāna Buddhist school 
 
 {% include subject-summary.html %}
 
-The school grew out of meditators' analysis of experience, and its systematisers, Asaṅga and Vasubandhu, were half-brothers from Gandhāra. In its storehouse consciousness past experience leaves seeds, and the seeds perfume the experience to come. The school is also called Vijñānavāda, the doctrine of consciousness, and — in later Tibetan classification — Cittamātra, "mind-only."
+The school grew out of meditators' analysis of experience, and its systematisers, Asaṅga and Vasubandhu, were half-brothers from Gandhāra. In its storehouse consciousness past experience leaves seeds (*bīja*, the standard rendering), and these perfume the experience to come. The school is also called Vijñānavāda, the doctrine of consciousness, and — in later Tibetan classification — Cittamātra, "mind-only."
 
 ---
 
