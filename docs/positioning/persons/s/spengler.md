@@ -38,7 +38,7 @@ The fixed life course was the point at which [Arnold Toynbee](/positioning/perso
 ## References
 
 - <span id="collingwood-1927"></span>**[Collingwood, R. G.](/positioning/persons/c/collingwood/)** (1927). [Oswald Spengler and the theory of historical cycles](https://doi.org/10.1017/S0003598X00000685). *Antiquity* 1(3): 311–325.
-- <span id="neurath-1921"></span>**[Neurath, Otto](https://en.wikipedia.org/wiki/Otto_Neurath)** (1921). *Anti-Spengler*. Munich: G. D. W. Callwey.
+- <span id="neurath-1921"></span>**[Neurath, Otto](/positioning/persons/n/neurath/)** (1921). *Anti-Spengler*. Munich: G. D. W. Callwey.
 - <span id="spengler-1904"></span>**Spengler, Oswald** (1904). [*Der metaphysische Grundgedanke der Heraklitischen Philosophie*](https://archive.org/details/dermetaphysische00spenuoft). Dissertation. Halle: C. A. Kaemmerer.
 - <span id="spengler-1918"></span>**Spengler, Oswald** (1918–22). *Der Untergang des Abendlandes: Umrisse einer Morphologie der Weltgeschichte*, vol. 1, Vienna and Leipzig, 1918 (revised 1923); vol. 2, Munich: C. H. Beck, 1922. Quoted from *The Decline of the West*, tr. Charles Francis Atkinson, [vol. 1](https://archive.org/details/declineofwestfor01spen). New York: Knopf, 1926; vol. 2, 1928.
 - <span id="spengler-1919"></span>**Spengler, Oswald** (1919). *Preussentum und Sozialismus*. Munich.

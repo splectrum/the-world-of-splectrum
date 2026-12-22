@@ -25,16 +25,6 @@ Named on one page or in one branch; external link is enough unless a strand make
 
 Extracted from the research notes and plans of strands not yet built. Many are conditional: strong only if their subject is built. Slug clashes: David Wallace (`wallace` is A. R. Wallace), Andy Clark (`clark` is James Clark; `clark-a`), Huw Price (`price` is George Price), Benedict Anderson (`anderson` is Philip Anderson), Daniel Wolpert (`wolpert` is David Wolpert); Robert Rosen (Nathan and Walter G. Rosen also named on the site).
 
-### Strong, standing of their own (hold whatever gets built)
-
-- **Kurt Gödel** — incompleteness, Platonism; beside Hilbert and Brouwer on *Mathematics as language*.
-- **Andrey Kolmogorov** — axioms of probability, algorithmic complexity; named on seven or eight pages.
-- **Henri Poincaré** — sudden illumination (the brewing period); named on five pages.
-- **Richard Feynman** — the diagrams as a notation case; linked out on three person pages.
-- **Augustine** — "what then is time?"; named on many pages.
-- **Michel Foucault** — biopower and much else; named on about twelve pages.
-- **Otto Neurath** — Vienna Circle, Unity of Science, the boat; named on three pages; recommended by the subject-and-language research.
-
 ### Strong in strands to be built (Jules, 2026-12-22: on Thursday's programme with the rest, as the subjects will be built)
 
 - New ideas need new languages: Oliver Heaviside (Maxwell's equations in vectors; tier A).
@@ -60,7 +50,6 @@ From `plan/improvement-reports/life-coverage.md`. Jules, 2026-12-22: improvement
 
 None of the names below has a person page (checked with `ls docs/positioning/persons/*/` and the page titles, 2026-12-22). Names marked **[listed]** are already in `plan/person-housekeeping/candidates.md`. Who earns a page is a collaborative call.
 
-- **Michel Foucault** (steps 8, 4) **[listed, strong]**: principal of biopolitics; named on about 13 pages already. No `foucault` slug.
 - **Georg Simmel** (step 3): Lebensphilosoph, "more-life, more-than-life"; zero hits on the site.
 - **Georges Canguilhem** (step 7) **[listed, weak]**: principal of the normativity of the living; the strongest lived-life idea missing. The research argues for promoting him to strong.
 - **Evan Thompson** (steps 3, 10): *Mind in Life*; joins enactivism, autopoiesis and phenomenology on the life question. There is no `thompson` slug, but the site's Thompson hits are mixed (Kelvin, D'Arcy Thompson), so the page needs care with names.
@@ -176,7 +165,6 @@ Existing person pages were checked with `ls docs/positioning/persons/*/` and the
 - There is no `minkowski` page, but Hermann (spacetime) and Eugène (*Le temps vécu*) can both come up in this doorway, so use `minkowski-h` and `minkowski-e`.
 
 **First tier:**
-- **Augustine** (steps 4, 2) **[listed, strong]**: "what then is time?" and duration measured in memory. He is pivotal for experience and for history, and is named on 14 site files.
 - **J. M. E. McTaggart** (step 10; mainly the being-and-becoming doorway) **[listed, time]**: the A and B series and the argument for the unreality of time, the centre of SEP Time and of Savitt.
 - **James Hutton** (step 6) **[listed, time]**: deep time's founder. Lyell has a page and Hutton does not.
 - **Julian Barbour** (step 9) **[listed, weak]**: the principal of timeless physics, with zero site hits. Without him, "time not at the root" is Rovelli alone. The research argues for promoting him to strong.
@@ -189,7 +177,6 @@ Existing person pages were checked with `ls docs/positioning/persons/*/` and the
 - **Huw Price** (step 9) **[listed, time]**: the temporal double standard, *Time's Arrow and Archimedes' Point*, perspectivalism. Already named on the thermodynamics pages.
 - **A. N. Prior** (step 10; being and becoming): temporal logic and tense realism. Not listed. The slug `prior` is free.
 - **Hermann Minkowski** (step 9): the spacetime geometry of 1908, with zero site hits. Not listed.
-- **Kurt Gödel** (step 9) **[listed, strong]**: the 1949 argument against an objective lapse of time. He is already strong for *Mathematics as language*, and time adds a second home.
 - **Dōgen** (steps 3, 7): *uji*, being-time. Already on the Japanese Buddhism page. Not listed.
 
 **Third tier:** these become strong only if their step is built.
@@ -278,7 +265,6 @@ Checked against `docs/positioning/persons/*/` (371 pages, titles read where name
 
 **Way of life (steps 1 and 8)**
 - **Pierre Hadot** **[listed]** (from the Life round): principal of the theme, quoted at length on `continental-philosophy.md`.
-- **Michel Foucault** **[listed, strong]**: care of the self, and genealogy as the method the handbook misses.
 
 **Name traps and slug clashes.** `smith-adam` is Adam Smith: Justin E. H. Smith would need `smith-j`. `connolly` is William E. Connolly, not Tim Connolly (*Doing Philosophy Comparatively*). There is no `graham` slug, but the site's "Graham" hits are mostly William Graham Sumner (`sumner`), not A. C. Graham. There is no `lewis` slug; `morgan-lh` (Lewis H. Morgan) and `mumford` (Lewis Mumford) turn up on a title search, so disambiguate David Lewis from C. I. Lewis. There is no `cooper` slug: John M. Cooper (*Pursuits of Wisdom*) is not David E. Cooper. There is no `weinberg` slug: the site's Weinberg is Steven Weinberg (physicist, on `scientists-on-philosophy.md`), while the field's is Jonathan M. Weinberg (intuitions). `chalmers` is David, correct for the progress paper (not Alan). `sellars` is Wilfrid, not John Sellars (way of life). `williams` is George C. Williams; Bernard is `williams-b`. `nagel` is Thomas Nagel, not Ernest. `taylor` is Charles Taylor, whom the SEP cites on Chinese attunement, so check before linking. `wong` is David B. Wong, the correct Wong.
 

@@ -36,7 +36,7 @@ The subject's two questions keep returning to each other. Any claim that history
 
 ## Persons
 
-- [Augustine](https://plato.stanford.edu/entries/augustine/) (354–430) — *City of God*; the linear providential model
+- [Augustine](/positioning/persons/a/augustine/) — *City of God*; the linear providential model
 - [Ibn Khaldun](https://en.wikipedia.org/wiki/Ibn_Khaldun) (1332–1406) — the *Muqaddimah*; ʿasabiyya and the cycle of dynasties
 - [Giambattista Vico](https://plato.stanford.edu/entries/vico/) (1668–1744) — the *New Science*; the ages of nations; the human world knowable because made
 - [Johann Gottfried Herder](https://plato.stanford.edu/entries/herder/) (1744–1803) — human nature as a historical product; each people its own centre
@@ -55,7 +55,7 @@ The subject's two questions keep returning to each other. Any claim that history
 - [Walter Benjamin](/positioning/persons/b/benjamin/) — the theses on the concept of history
 - [Karl Löwith](https://en.wikipedia.org/wiki/Karl_L%C3%B6with) (1897–1973) — *Meaning in History*
 - [Karl Popper](/positioning/persons/p/popper/) — *The Poverty of Historicism*
-- [Michel Foucault](https://plato.stanford.edu/entries/foucault/) (1926–1984) — archaeology and genealogy as counter-history
+- [Michel Foucault](/positioning/persons/f/foucault/) — archaeology and genealogy as counter-history
 - [Reinhart Koselleck](https://en.wikipedia.org/wiki/Reinhart_Koselleck) (1923–2006) and [François Hartog](https://en.wikipedia.org/wiki/Fran%C3%A7ois_Hartog) (1946–) — historical time
 - [Ranajit Guha](https://en.wikipedia.org/wiki/Ranajit_Guha) (1923–2023) and [Dipesh Chakrabarty](https://en.wikipedia.org/wiki/Dipesh_Chakrabarty) (1948–) — Subaltern Studies; *Provincializing Europe*
 - [Marc Bloch](https://en.wikipedia.org/wiki/Marc_Bloch) (1886–1944), [Lucien Febvre](https://en.wikipedia.org/wiki/Lucien_Febvre) (1878–1956), [Fernand Braudel](https://en.wikipedia.org/wiki/Fernand_Braudel) (1902–1985) — the Annales

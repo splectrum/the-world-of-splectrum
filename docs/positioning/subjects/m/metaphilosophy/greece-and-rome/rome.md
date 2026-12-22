@@ -21,7 +21,7 @@ Epictetus's teaching and Marcus Aurelius's notes to himself are in Greek. For [E
 
 ## References
 
-- <span id="augustine-1887"></span>**[Augustine of Hippo](https://en.wikipedia.org/wiki/Augustine_of_Hippo)**. *De civitate Dei* (*City of God*), 19.1. Trans. Marcus Dods, [*The City of God*](https://www.newadvent.org/fathers/120119.htm), in *Nicene and Post-Nicene Fathers*, first series, vol. 2, 1887. Latin text: [The Latin Library](https://www.thelatinlibrary.com/augustine/civ19.shtml).
+- <span id="augustine-1887"></span>**[Augustine of Hippo](/positioning/persons/a/augustine/)**. *De civitate Dei* (*City of God*). Trans. [Marcus Dods](https://en.wikipedia.org/wiki/Marcus_Dods_(theologian_born_1834)), [*The City of God*](https://archive.org/details/selectlibraryofn02auguuoft), in *Nicene and Post-Nicene Fathers*, first series, vol. 2, 1887. Latin text: [The Latin Library](https://www.thelatinlibrary.com/august.html).
 - <span id="cicero-1877"></span>**[Cicero](https://en.wikipedia.org/wiki/Cicero)**. *Tusculan Disputations*. Latin text: [The Latin Library](https://www.thelatinlibrary.com/cicero/tusc1.shtml). Trans. C. D. Yonge, [*Cicero's Tusculan Disputations*](https://www.gutenberg.org/ebooks/14988). New York: Harper & Brothers, 1877.
 - <span id="cicero-academica"></span>**[Cicero](https://en.wikipedia.org/wiki/Cicero)**. [*Academica*](https://www.thelatinlibrary.com/cicero/acad.shtml), Latin text. The Latin Library.
 - <span id="cicero-de-finibus"></span>**[Cicero](https://en.wikipedia.org/wiki/Cicero)**. [*De finibus bonorum et malorum*](https://www.thelatinlibrary.com/cicero/fin3.shtml), Latin text. The Latin Library.

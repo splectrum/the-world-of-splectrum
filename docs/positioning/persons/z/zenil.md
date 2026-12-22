@@ -19,7 +19,7 @@ He is founder and director of the Online Algorithmic Complexity Calculator (OACC
 
 ## Algorithmic information theory and its applications
 
-Zenil's programme bridges the gap between the theoretical framework of algorithmic complexity (Kolmogorov-Solomonoff-Chaitin complexity — the theoretical minimum description length of an object — which is in general uncomputable) and practical applications in science.
+Zenil's programme bridges the gap between the theoretical framework of algorithmic complexity ([Kolmogorov](/positioning/persons/k/kolmogorov/)-Solomonoff-Chaitin complexity — the theoretical minimum description length of an object — which is in general uncomputable) and practical applications in science.
 
 **The Coding Theorem Method (CTM).** A method for estimating the algorithmic complexity of short strings and small objects by using the output distributions of small Turing machines. Traditional compression algorithms (LZ, gzip) fail on short strings because they need statistical regularity to compress; the CTM provides estimates where compression cannot. This addresses a real limitation: many objects of scientific interest — gene sequences, network motifs, small molecules — are too short for compression-based approximation to work. The method is set out in "[Calculating Kolmogorov complexity from the output frequency distributions of small Turing machines](#soler-toscano-2014)" (2014).
 

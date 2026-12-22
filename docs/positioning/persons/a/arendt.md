@@ -11,7 +11,7 @@ description: "Hannah Arendt, German-born American political theorist, wrote on h
 
 Hannah Arendt, the German-born American political theorist of [*The Human Condition*](#arendt-1958) (1958) and the banality of evil, was born on 14 October 1906 in Linden, near Hanover, Germany, to a secular Jewish family. Her father, an engineer, died when she was seven. She was raised by her mother in Königsberg (now Kaliningrad).
 
-She studied philosophy at the University of Marburg (1924–26) under [Martin Heidegger](/positioning/persons/h/heidegger/); their relationship was also personal and remained complicated throughout her life. She transferred to Heidelberg, where she completed her doctorate under [Karl Jaspers](https://en.wikipedia.org/wiki/Karl_Jaspers) in 1929, with a dissertation on the concept of love in Augustine.
+She studied philosophy at the University of Marburg (1924–26) under [Martin Heidegger](/positioning/persons/h/heidegger/); their relationship was also personal and remained complicated throughout her life. She transferred to Heidelberg, where she completed her doctorate under [Karl Jaspers](https://en.wikipedia.org/wiki/Karl_Jaspers) in 1929, with a dissertation on the concept of love in [Augustine](/positioning/persons/a/augustine/).
 
 She was briefly arrested by the Gestapo in 1933 while gathering documentation of antisemitic measures for the German Zionist Federation. She fled to Paris, where she worked with Jewish refugee organisations, including Youth Aliyah, which arranged the emigration of Jewish children to Palestine. She met [Walter Benjamin](/positioning/persons/b/benjamin/); she married Heinrich Blücher, a former Communist and self-taught philosopher, in 1940.
 

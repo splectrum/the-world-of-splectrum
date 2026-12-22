@@ -29,7 +29,7 @@ But Aristotle's own classification maintains the hierarchy. The sciences divide 
 
 Aesthetics did not vanish during the [medieval period](#spicher-iep), but it lost its identity as a philosophical domain. Beauty became a theological category — one of the [transcendentals](#goris-2019) (alongside being, truth, goodness, and unity). [Thomas Aquinas](#aquinas-1947) defines the beautiful as *id quod visum placet*: "beautiful things are those which please when seen" (I, q. 5, a. 4, ad 1) and identifies three conditions: integrity (*integritas*), proportion (*consonantia*), and clarity (*claritas*). But these are properties of being as such, studied under metaphysics and theology, not under a separate discipline.
 
-The effect is paradoxical. Beauty ranks high — it is a transcendental, coextensive with being itself. But precisely because beauty is absorbed into the theory of being, there is no separate aesthetic inquiry. Art itself is craft (*ars*), classified with the mechanical arts, beneath the liberal arts, beneath theology. Augustine's suspicion of sensory pleasure reinforces the subordination: beautiful things can distract from God and are valuable only insofar as they lead upward.
+The effect is paradoxical. Beauty ranks high — it is a transcendental, coextensive with being itself. But precisely because beauty is absorbed into the theory of being, there is no separate aesthetic inquiry. Art itself is craft (*ars*), classified with the mechanical arts, beneath the liberal arts, beneath theology. [Augustine](/positioning/persons/a/augustine/)'s suspicion of sensory pleasure reinforces the subordination: beautiful things can distract from God and are valuable only insofar as they lead upward.
 
 ## The early modern gap — aesthetics before its name
 

@@ -34,7 +34,7 @@ Study the system, not the parts. A sign has no intrinsic content — it means wh
 
 ## Post-structuralism
 
-Structuralism's own logic led beyond it. If meaning is differential, it is also unstable — the play of differences never settles into a fixed structure. [Lyotard](/positioning/persons/l/lyotard/)'s rejection of metanarratives, [Derrida](/positioning/persons/d/derrida/)'s deconstruction (meaning endlessly deferred), Foucault's archaeology (knowledge as historical formation, not timeless structure) — each pushed beyond the idea of a stable underlying system while retaining the insight that meaning is relational.
+Structuralism's own logic led beyond it. If meaning is differential, it is also unstable — the play of differences never settles into a fixed structure. [Lyotard](/positioning/persons/l/lyotard/)'s rejection of metanarratives, [Derrida](/positioning/persons/d/derrida/)'s deconstruction (meaning endlessly deferred), [Foucault](/positioning/persons/f/foucault/)'s archaeology (knowledge as historical formation, not timeless structure) — each pushed beyond the idea of a stable underlying system while retaining the insight that meaning is relational.
 
 ## What holds the tradition together
 
