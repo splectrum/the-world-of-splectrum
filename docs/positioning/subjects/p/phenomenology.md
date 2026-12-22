@@ -26,13 +26,13 @@ Bracket the natural attitude — the everyday assumption that the world exists i
 
 **[Husserl](/positioning/persons/h/husserl/)** established the foundations: intentionality (consciousness is always consciousness *of* something), time-consciousness (retention, protention, the flow of lived time), the lifeworld as the pre-theoretical ground beneath all science. His work on intersubjectivity — how other subjects are experienced, not inferred — opened the questions that his successors pursued in different directions.
 
-**[Stein](/positioning/persons/s/stein/)** gave empathy its phenomenology in her thesis under Husserl: the experience of another's consciousness, given to me without being lived by me, and a "we" that keeps the "I" and the "you".
+**[Stein](/positioning/persons/s/stein/)** gave empathy its phenomenology in [her thesis](#stein-1917) under Husserl: the experience of another's consciousness, given to me without being lived by me, and a "we" that keeps the "I" and the "you".
 
 **[Heidegger](/positioning/persons/h/heidegger/)** radicalised the project. Phenomenology becomes the question of Being. The subject is not consciousness but Dasein — the being that is always already in a world, always already understanding, always already involved. The reduction is replaced by disclosure: the world is not bracketed but revealed through engagement.
 
-**[Merleau-Ponty](/positioning/persons/m/merleau-ponty/)** placed the body at the centre. Perception is not a mental act applied to sense data — it is the body's lived engagement with its surroundings. The habitual body carries its history forward; the world arrives already structured by the body's orientation within it. The other is met through the body and in dialogue, where "there is constituted between the other person and myself a common ground". His late work on flesh and chiasm dissolves the subject-object boundary entirely.
+**[Merleau-Ponty](#merleau-ponty-1945)** placed the body at the centre. Perception is not a mental act applied to sense data — it is the body's lived engagement with its surroundings. The habitual body carries its history forward; the world arrives already structured by the body's orientation within it. The other is met through the body and in dialogue, where "there is constituted between the other person and myself a common ground". His late work on flesh and chiasm dissolves the subject-object boundary entirely.
 
-**[Sartre](/positioning/persons/s/sartre/)** took phenomenology into existentialism. Consciousness is pure intentionality — always directed outward, always free, with no fixed essence behind it. "Existence precedes essence": we are not defined by what we are but by what we do. The other's look turns me into an object: the other is met, not constituted, and the relation is conflict. His divergence from Merleau-Ponty — radical freedom versus embodied ambiguity — defined two paths within French phenomenology.
+**[Sartre](/positioning/persons/s/sartre/)** took phenomenology into existentialism. Consciousness is pure intentionality — always directed outward, always free, with no fixed essence behind it. "Existence precedes essence" ([1946](#sartre-1946)): we are not defined by what we are but by what we do. The other's look turns me into an object: the other is met, not constituted, and the relation is conflict. His divergence from Merleau-Ponty — radical freedom versus embodied ambiguity — defined two paths within French phenomenology.
 
 **[Jonas](/positioning/persons/j/jonas/)** extended phenomenology into biology. The organism is where selfhood begins — metabolism as the first act of self-constitution, the boundary maintained from within. Phenomenology meets the philosophy of life.
 
@@ -56,12 +56,19 @@ On the other and the shared world the tradition divides. Husserl holds that the 
 
 ## Where phenomenology stops
 
-From within, Alfred Schutz argued that the other cannot be constituted in the transcendental sphere and that intersubjectivity is a given of the everyday life-world; from outside, [Habermas](/positioning/persons/h/habermas/), as Zahavi reads him, charged phenomenology with solipsism and moved the foundation of intersubjectivity to language. Dominique Janicaud's critique of a "theological turn" (1991), naming Henry, Levinas, Marion and Chrétien, disputes how far the method can stretch. Other disputes run alongside: the realist phenomenologists of Husserl's Göttingen circle against his transcendental idealism, [Derrida](/positioning/persons/d/derrida/)'s critique of presence, and whether phenomenology can be naturalised in the sciences of mind.
+From within, Alfred Schutz argued that the other cannot be constituted in the transcendental sphere and that intersubjectivity is a given of the everyday life-world; from outside, [Habermas](/positioning/persons/h/habermas/), as Zahavi reads him, charged phenomenology with solipsism and moved the foundation of intersubjectivity to language. [Dominique Janicaud](#janicaud-1991)'s critique of a "theological turn" (1991), naming Henry, Levinas, Marion and Chrétien, disputes how far the method can stretch. Other disputes run alongside: the realist phenomenologists of Husserl's Göttingen circle against his transcendental idealism, [Derrida](/positioning/persons/d/derrida/)'s critique of presence, and whether phenomenology can be naturalised in the sciences of mind.
 
 ---
 
 ## Persons
 
 [Husserl](/positioning/persons/h/husserl/) · [Heidegger](/positioning/persons/h/heidegger/) · [Merleau-Ponty](/positioning/persons/m/merleau-ponty/) · [Sartre](/positioning/persons/s/sartre/) · [Jonas](/positioning/persons/j/jonas/) · [Levinas](/positioning/persons/l/levinas/) · [Stein](/positioning/persons/s/stein/) · [Henry](/positioning/persons/h/henry/) · [Zahavi](/positioning/persons/z/zahavi/)
+
+## References
+
+- <span id="janicaud-1991"></span>**[Janicaud, Dominique](https://en.wikipedia.org/wiki/Dominique_Janicaud)** (1991). *Le tournant théologique de la phénoménologie française*. Combas: Éditions de l'Éclat.
+- <span id="merleau-ponty-1945"></span>**[Merleau-Ponty, Maurice](/positioning/persons/m/merleau-ponty/)** (1945). *Phénoménologie de la perception*. Paris: Gallimard. Quoted from *Phenomenology of Perception*, tr. Colin Smith. London: Routledge & Kegan Paul, 1962.
+- <span id="sartre-1946"></span>**[Sartre, Jean-Paul](/positioning/persons/s/sartre/)** (1946). *L'existentialisme est un humanisme*. Paris: Nagel. English: *Existentialism Is a Humanism*.
+- <span id="stein-1917"></span>**[Stein, Edith](/positioning/persons/s/stein/)** (1917). [*Zum Problem der Einfühlung*](https://archive.org/details/zum-problem-der-einfuhlung). Dissertation, Freiburg. Halle: Buchdruckerei des Waisenhauses. Quoted from *On the Problem of Empathy*, tr. Waltraut Stein. The Hague: Martinus Nijhoff, 1964.
 
 See also: [Process Philosophy](/positioning/subjects/p/process-philosophy/) · [Pragmatism](/positioning/subjects/p/pragmatism/)

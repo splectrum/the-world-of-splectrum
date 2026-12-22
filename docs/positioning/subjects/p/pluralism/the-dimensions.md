@@ -2,7 +2,7 @@
 layout: default
 title: "The dimensions of pluralism"
 description: "The five dimensions of pluralism, metaphysical, epistemological, linguistic, value and political, thinker by thinker, with the adjacent relational moves."
-lastmod: 2026-07-14
+lastmod: 2026-12-22
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Pluralism](/positioning/subjects/p/pluralism/) > The dimensions
@@ -13,11 +13,11 @@ Each dimension below reaches "many, none privileged" from its own concerns — m
 
 ## Metaphysical pluralism — *there are many kinds of things*
 
-**[William James](/positioning/persons/j/james/) (1909)** — the first self-avowed pluralist. The world as a "multiverse" that "still makes a 'universe'" — not a block universe, not a chaos, but a patchwork of interconnected, distinct parts. Each part is real, each connection is real, and the whole is never fully given: the pluralistic universe is open-ended, reality still in the making.
+**[William James](#james-1909) (1909)** — the first self-avowed pluralist. The world as a "multiverse" that "still makes a 'universe'" — not a block universe, not a chaos, but a patchwork of interconnected, distinct parts. Each part is real, each connection is real, and the whole is never fully given: the pluralistic universe is open-ended, reality still in the making.
 
-**[Whitehead](/positioning/persons/w/whitehead/) (1929)** — a pluralism with an engine. Many actual occasions, prehension as interaction, creativity as the ultimate category: the many do not merely coexist, they keep producing more. His account locates the source of ordered novelty in eternal objects valuated by God, supplied as the initial aim of each occasion.
+**[Whitehead](#whitehead-1929) (1929)** — a pluralism with an engine. Many actual occasions, prehension as interaction, creativity as the ultimate category: the many do not merely coexist, they keep producing more. His account locates the source of ordered novelty in eternal objects valuated by God, supplied as the initial aim of each occasion.
 
-**[Isabelle Stengers](/positioning/persons/s/stengers/) (1990s–present)** — carries the process-relational line forward into the contemporary moment. A long collaboration with [Ilya Prigogine](/positioning/persons/p/prigogine/) on chaos and self-organisation (*Order Out of Chaos*, 1984) preceded her sustained engagement with Whitehead — *Thinking with Whitehead* (2002, English 2011) reads him as a live resource, not a historical curiosity. *Cosmopolitics* (originally seven volumes, 1996–97; English 2010–11) is the contemporary extension: the practice of bringing different worlds into negotiation without imposing a meta-frame. Multiple practices, multiple worlds, no privileged perspective — pluralism as ongoing activity, not metaphysical state. *In Catastrophic Times* (2009, English 2015) takes the refusal of monoculture — of one science, one rationality — into ecological emergency, as a survival commitment rather than a tolerance principle.
+**[Isabelle Stengers](/positioning/persons/s/stengers/) (1990s–present)** — carries the process-relational line forward into the contemporary moment. A long collaboration with [Ilya Prigogine](/positioning/persons/p/prigogine/) on chaos and self-organisation ([*Order Out of Chaos*](#prigogine-1984), 1984) preceded her sustained engagement with Whitehead — [*Thinking with Whitehead*](#stengers-2002) (2002, English 2011) reads him as a live resource, not a historical curiosity. [*Cosmopolitics*](#stengers-1996) (originally seven volumes, 1996–97; English 2010–11) is the contemporary extension: the practice of bringing different worlds into negotiation without imposing a meta-frame. Multiple practices, multiple worlds, no privileged perspective — pluralism as ongoing activity, not metaphysical state. [*In Catastrophic Times*](#stengers-2009) (2009, English 2015) takes the refusal of monoculture — of one science, one rationality — into ecological emergency, as a survival commitment rather than a tolerance principle.
 
 **[Empedocles](/positioning/persons/e/empedocles/)** and **[Democritus](/positioning/persons/d/democritus/)** — early Western pluralists, positioned against Parmenidean monism. Reality is not one substance but many, and the relations between the elements — mixture, strife, collision — do the explanatory work.
 
@@ -54,6 +54,15 @@ Two positions are often read alongside pluralism without starting from "there ar
 **[Peirce](/positioning/persons/p/peirce/)** — community of inquirers, truth as long-run convergence.
 
 **[Rovelli](/positioning/persons/r/rovelli/)** — relational quantum mechanics. No absolute observer, no observer-independent state; properties are relational, existing between systems rather than within them. A relational structure established within physics.
+
+## References
+
+- <span id="james-1909"></span>**[James, William](/positioning/persons/j/james/)** (1909). [*A Pluralistic Universe*](https://www.gutenberg.org/ebooks/11984). New York: Longmans, Green.
+- <span id="prigogine-1984"></span>**[Prigogine, Ilya](/positioning/persons/p/prigogine/)** and [Isabelle Stengers](/positioning/persons/s/stengers/) (1984). *Order Out of Chaos: Man's New Dialogue with Nature*. New York: Bantam.
+- <span id="stengers-1996"></span>**[Stengers, Isabelle](/positioning/persons/s/stengers/)** (1996–97). *Cosmopolitiques*, 7 vols. Paris: La Découverte / Les Empêcheurs de penser en rond. English: [*Cosmopolitics I*](https://www.upress.umn.edu/9780816656875/cosmopolitics-i/) (2010) and [*Cosmopolitics II*](https://www.upress.umn.edu/9780816656899/cosmopolitics-ii/) (2011). Minneapolis: University of Minnesota Press.
+- <span id="stengers-2002"></span>**[Stengers, Isabelle](/positioning/persons/s/stengers/)** (2002). *Penser avec Whitehead: Une libre et sauvage création de concepts*. Paris: Seuil. English: *Thinking with Whitehead: A Free and Wild Creation of Concepts*. Cambridge, Mass.: Harvard University Press, 2011.
+- <span id="stengers-2009"></span>**[Stengers, Isabelle](/positioning/persons/s/stengers/)** (2009). *Au temps des catastrophes*. Paris: La Découverte. English: [*In Catastrophic Times: Resisting the Coming Barbarism*](https://openhumanitiespress.org/books/download/Stengers_2015_In-Catastrophic-Times.pdf), tr. Andrew Goffey. Open Humanities Press, 2015.
+- <span id="whitehead-1929"></span>**[Whitehead, Alfred North](/positioning/persons/w/whitehead/)** (1929). *Process and Reality: An Essay in Cosmology*. New York: Macmillan.
 
 ---
 

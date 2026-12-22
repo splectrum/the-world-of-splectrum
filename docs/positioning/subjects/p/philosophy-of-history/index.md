@@ -14,9 +14,9 @@ summary: "Philosophy of history asks two questions that are often run together: 
 
 {% include subject-summary.html %}
 
-The question about historical knowledge asks what historians do when they explain, whether their explanations are of the same kind as a physicist's, and what a narrative adds to or takes from the record. W. H. Walsh's mid-century labels, *speculative* for the first and *critical* for the second, still organise the [Stanford Encyclopedia entry](https://plato.stanford.edu/entries/history/) and most textbooks. Around them lie the working traditions of historians themselves, which have posed the same questions in their own vocabulary: the Annales school's scales of time, conceptual history's semantics of experience and expectation, and the recent programmes that push history's starting line back to the origin of the species or of the universe.
+The question about historical knowledge asks what historians do when they explain, whether their explanations are of the same kind as a physicist's, and what a narrative adds to or takes from the record. W. H. Walsh's mid-century labels, *speculative* for the first and *critical* for the second, still organise most textbooks. Around them lie the working traditions of historians themselves, which have posed the same questions in their own vocabulary: the Annales school's scales of time, conceptual history's semantics of experience and expectation, and the recent programmes that push history's starting line back to the origin of the species or of the universe.
 
-The word *Historismus* was coined around 1800, and its later sense, associated with Ranke and Droysen and named in Friedrich Meinecke's *Die Entstehung des Historismus* (1936), is the doctrine that every age is to be understood in its own terms, as an individuality in development, rather than judged by a standard outside it. That sense of *historicism* is a hermeneutic caution, distinct from the target of the same word's most famous attack, Popper's (see [Critiques of progress](/positioning/subjects/p/philosophy-of-history/critiques-of-progress/)).
+The word *Historismus* was coined around 1800, and its later sense, associated with Ranke and Droysen and named in [Friedrich Meinecke](#meinecke-1936)'s *Die Entstehung des Historismus* (1936), is the doctrine that every age is to be understood in its own terms, as an individuality in development, rather than judged by a standard outside it. That sense of *historicism* is a hermeneutic caution, distinct from the target of the same word's most famous attack, Popper's (see [Critiques of progress](/positioning/subjects/p/philosophy-of-history/critiques-of-progress/)).
 
 ## The branches
 
@@ -64,6 +64,10 @@ The subject's two questions keep returning to each other. Any claim that history
 - [Leslie White](/positioning/persons/w/white-l/) (1900–1975), [Julian Steward](https://en.wikipedia.org/wiki/Julian_Steward) (1902–1972), [Marshall Sahlins](https://en.wikipedia.org/wiki/Marshall_Sahlins) (1930–2021), [Elman Service](https://en.wikipedia.org/wiki/Elman_Service) (1915–1996) — neo-evolutionism
 - [Robert Boyd](/positioning/persons/b/boyd/), [Peter Richerson](/positioning/persons/r/richerson/), [Joseph Henrich](/positioning/persons/h/henrich/) — cultural evolution
 - Joseph Fracchia and [Richard Lewontin](/positioning/persons/l/lewontin/); [Tim Ingold](https://en.wikipedia.org/wiki/Tim_Ingold) (1948–) — critics of the evolutionary frame
+
+## References
+
+- <span id="meinecke-1936"></span>**[Meinecke, Friedrich](https://en.wikipedia.org/wiki/Friedrich_Meinecke)** (1936). *Die Entstehung des Historismus*. Munich and Berlin: R. Oldenbourg.
 
 ---
 

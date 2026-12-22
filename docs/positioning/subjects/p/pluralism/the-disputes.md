@@ -2,7 +2,7 @@
 layout: default
 title: "Pluralism and its disputes"
 description: "The disputes pluralism lives in: the boundary with relativism, the self-refutation charge, anything goes, and how many true accounts one world can bear."
-lastmod: 2026-07-14
+lastmod: 2026-12-22
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Pluralism](/positioning/subjects/p/pluralism/) > The disputes
@@ -17,11 +17,11 @@ The charge pluralists answer most often is that "many, none privileged" collapse
 
 ## The self-refutation charge
 
-The oldest objection in the family, run against [Protagoras](https://en.wikipedia.org/wiki/Protagoras) in Plato's *Theaetetus*: the claim "no view is privileged" is itself a view — so either it is privileged, refuting itself, or it is not, and no one need accept it. Against pluralism the charge takes a distinctive form: the pluralist seems to survey all the many from a standpoint above them, which is exactly the standpoint the position says does not exist. The classical responses each concede something. [James](/positioning/persons/j/james/) offered pluralism as a hypothesis among hypotheses, to be judged like any other by how it fares — renouncing the overview rather than occupying it. [Rorty](/positioning/persons/r/rorty/) built the concession into a stance: the ironist holds her own final vocabulary contingently, aware it has no deeper backing than any other. The general shape of the defence is to make the pluralist claim *position-internal* — one more voice reporting how things look from where it stands — and the general shape of the rejoinder is that the claim quietly resumes its overview the moment it is used to correct anyone.
+The oldest objection in the family, run against [Protagoras](https://en.wikipedia.org/wiki/Protagoras) in Plato's [*Theaetetus*](#plato-1921): the claim "no view is privileged" is itself a view — so either it is privileged, refuting itself, or it is not, and no one need accept it. Against pluralism the charge takes a distinctive form: the pluralist seems to survey all the many from a standpoint above them, which is exactly the standpoint the position says does not exist. The classical responses each concede something. [James](/positioning/persons/j/james/) offered pluralism as a hypothesis among hypotheses, to be judged like any other by how it fares — renouncing the overview rather than occupying it. [Rorty](/positioning/persons/r/rorty/) built the concession into a stance: the ironist holds her own final vocabulary contingently, aware it has no deeper backing than any other. The general shape of the defence is to make the pluralist claim *position-internal* — one more voice reporting how things look from where it stands — and the general shape of the rejoinder is that the claim quietly resumes its overview the moment it is used to correct anyone.
 
 ## The anything-goes problem
 
-Epistemological pluralism faces the charge in its sharpest practical form. [Feyerabend](/positioning/persons/f/feyerabend/) used the slogan "anything goes", while insisting it was not a principle he held but "the terrified exclamation of a rationalist who takes a closer look at history" (*Against Method*, preface of 1988). Critics from the rationalist tradition replied that a discipline without methodological standards cannot distinguish science from pseudoscience, inquiry from propaganda; the [science wars](/positioning/subjects/s/social-construction-of-reality/) of the 1990s ran a version of the same argument at cultural scale. The pluralist response — developed in contemporary [scientific pluralism](https://plato.stanford.edu/entries/scientific-pluralism/) — is that proliferation is not the absence of standards but the presence of several: different sciences, and different research programmes within one science, answer to different, real, articulable norms, and the demand for one universal method mistakes the unity of the word "science" for a unity of practice.
+Epistemological pluralism faces the charge in its sharpest practical form. [Feyerabend](#feyerabend-1975) used the slogan "anything goes", while insisting it was not a principle he held but "the terrified exclamation of a rationalist who takes a closer look at history" (*Against Method*, preface of 1988). Critics from the rationalist tradition replied that a discipline without methodological standards cannot distinguish science from pseudoscience, inquiry from propaganda; the [science wars](/positioning/subjects/s/social-construction-of-reality/) of the 1990s ran a version of the same argument at cultural scale. The pluralist response — developed in contemporary [scientific pluralism](https://plato.stanford.edu/entries/scientific-pluralism/) — is that proliferation is not the absence of standards but the presence of several: different sciences, and different research programmes within one science, answer to different, real, articulable norms, and the demand for one universal method mistakes the unity of the word "science" for a unity of practice.
 
 ## The realism disputes
 
@@ -30,6 +30,11 @@ How many true accounts can one world bear? The question splits pluralism's frien
 ## Where the political fight lives
 
 Whether value pluralism delivers a politics — toleration, liberal accommodation, or nothing determinate at all — is a standing dispute of political philosophy rather than of pluralism proper, and it is held there: see [the standing disputes](/positioning/subjects/p/political-philosophy/#the-standing-disputes) and [The one and the many](/positioning/subjects/p/political-philosophy/the-one-and-the-many/).
+
+## References
+
+- <span id="feyerabend-1975"></span>**[Feyerabend, Paul](/positioning/persons/f/feyerabend/)** (1975). *Against Method: Outline of an Anarchistic Theory of Knowledge*. London: New Left Books. Revised edition, London: Verso, 1988; third edition, London: Verso, 1993.
+- <span id="plato-1921"></span>**[Plato](/positioning/persons/p/plato/)**. [*Theaetetus*](https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0172). Trans. Harold N. Fowler, in *Plato in Twelve Volumes*, Loeb Classical Library. Cambridge, MA: Harvard University Press; London: William Heinemann, 1921.
 
 ---
 

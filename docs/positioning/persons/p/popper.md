@@ -43,7 +43,7 @@ By his own later account, Popper drew the criterion from what he met as a young 
 - <span id="miller-1974"></span>**[Miller, David](https://en.wikipedia.org/wiki/David_Miller_(philosopher))** (1974). [Popper's qualitative theory of verisimilitude](https://doi.org/10.1093/bjps/25.2.166). *British Journal for the Philosophy of Science* 25(2): 166–177.
 - <span id="popper-1934"></span>**Popper, Karl** (1934). [*Logik der Forschung*](https://doi.org/10.1007/978-3-7091-4177-9). Vienna: Julius Springer (imprint 1935). English: *The Logic of Scientific Discovery*, 1959.
 - <span id="popper-1945"></span>**Popper, Karl** (1945). *The Open Society and Its Enemies*, 2 vols. London: Routledge.
-- <span id="popper-1957"></span>**Popper, Karl** (1957). *The Poverty of Historicism*.
+- <span id="popper-1957"></span>**Popper, Karl** (1957). *The Poverty of Historicism*. London: Routledge & Kegan Paul.
 - <span id="popper-1963"></span>**Popper, Karl** (1963). *Conjectures and Refutations: The Growth of Scientific Knowledge*. London: Routledge and Kegan Paul.
 - <span id="popper-1970"></span>**Popper, Karl** (1970). [Normal science and its dangers](https://doi.org/10.1017/CBO9781139171434.007). In Imre Lakatos and Alan Musgrave (eds), *Criticism and the Growth of Knowledge*, 51–58. Cambridge: Cambridge University Press.
 - <span id="popper-1972"></span>**Popper, Karl** (1972). *Objective Knowledge: An Evolutionary Approach*. Oxford: Clarendon Press.

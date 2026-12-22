@@ -53,7 +53,7 @@ The recurring answers, each a tradition with internal variants. Depth lives on t
 
 The field's real life is in a few unresolved fronts, where the traditions meet head-on.
 
-- **The liberal–communitarian debate** — whether the self that justice is built for is prior to its attachments (the "unencumbered self") or constituted by them, and whether justice can stay neutral about the good. Touched off by Rawls's *A Theory of Justice*, pressed by Sandel, MacIntyre and Taylor, answered in part by Rawls's later *Political Liberalism* — and still open.
+- **The liberal–communitarian debate** — whether the self that justice is built for is prior to its attachments (the "unencumbered self") or constituted by them, and whether justice can stay neutral about the good. Touched off by [Rawls](#rawls-1971)'s *A Theory of Justice*, pressed by Sandel, MacIntyre and Taylor, answered in part by [Rawls](#rawls-1993)'s later *Political Liberalism* — and still open.
 - **The justice debates** — Rawls's patterned fairness against Nozick's entitlement (any imposed pattern requires constant coercion); the rival metrics of resources, welfare and capabilities; luck egalitarianism; Walzer's separate spheres; G. A. Cohen's critique from the left.
 - **The legitimacy question** — whether legitimate power must also be just, or only procedurally democratic; the problems of consent theory; public reason; and the realist challenge that consensual legitimacy hides the conflict it rests on.
 - **Value-pluralism** — [Berlin](/positioning/persons/b/berlin/)'s claim that fundamental values are irreducibly many and genuinely conflict, with no single scale to rank them: neither monism, which would reduce them to one, nor relativism, which would make each merely local. Whether this grounds liberalism or unsettles it is itself disputed.
@@ -69,6 +69,11 @@ The field's real life is in a few unresolved fronts, where the traditions meet h
 ## Where the field's edge runs
 
 Political philosophy does not close cleanly. Along one edge it runs into **ethics**: whether it is applied moral philosophy — justice and rights derived from prior ethical commitments — or a domain with its own logic, the autonomy-of-the-political question that Schmitt, Arendt and Rancière each answer differently while agreeing the political is not merely ethics enlarged. Along another it meets **empirical political science**, which keeps testing whether the human nature, the institutions and the capacities a theory assumes are the ones that actually obtain. And at its centre sits a question the field cannot settle from outside itself: **what "the political" even is** — the friend–enemy distinction and the exception (Schmitt), the space of plural action (Arendt), the disruption that makes the uncounted count (Rancière). The field's own object is contested, and that is where political philosophy keeps beginning again.
+
+## References
+
+- <span id="rawls-1971"></span>**[Rawls, John](/positioning/persons/r/rawls/)** (1971). [*A Theory of Justice*](https://doi.org/10.4159/9780674042605). Cambridge, Mass.: Belknap Press of Harvard University Press.
+- <span id="rawls-1993"></span>**[Rawls, John](/positioning/persons/r/rawls/)** (1993). *Political Liberalism*. New York: Columbia University Press.
 
 ---
 

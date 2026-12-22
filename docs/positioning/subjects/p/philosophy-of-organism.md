@@ -14,15 +14,15 @@ summary: "The philosophy of organism is Whitehead's speculative metaphysics, set
 
 {% include subject-summary.html %}
 
-[Whitehead](/positioning/persons/w/whitehead/) set the system out in *Process and Reality*, from his Gifford Lectures of 1927–28. Before the system there is a diagnosis. *The Concept of Nature* (1920) names the bifurcation of nature — the split, inherited from [Galileo](/positioning/persons/g/galileo/) and [Descartes](/positioning/persons/d/descartes/), between the nature physics measures (extension, motion, mass) and the nature we experience (colour, sound, warmth). For modern thought the first is real; the second is derivative, "merely subjective." In *Science and the Modern World* (1925) he adds the fallacy of misplaced concreteness — taking abstractions for concrete realities, treating the simplified objects of theory as if they were the things themselves.
+[Whitehead](#whitehead-1929) set the system out in *Process and Reality*, from his Gifford Lectures of 1927–28. Before the system there is a diagnosis. [*The Concept of Nature*](#whitehead-1920) (1920) names the bifurcation of nature — the split, inherited from [Galileo](/positioning/persons/g/galileo/) and [Descartes](/positioning/persons/d/descartes/), between the nature physics measures (extension, motion, mass) and the nature we experience (colour, sound, warmth). For modern thought the first is real; the second is derivative, "merely subjective." In [*Science and the Modern World*](#whitehead-1925) (1925) he adds the fallacy of misplaced concreteness — taking abstractions for concrete realities, treating the simplified objects of theory as if they were the things themselves.
 
-The philosophy of organism is the cure: a speculative metaphysics in which the split never opens. It is distinct from the broader [process philosophy](/positioning/subjects/p/process-philosophy/) tradition (which bundles [Hegel](/positioning/persons/h/hegel/), [Bergson](/positioning/persons/b/bergson/), and Whitehead at the level of process-as-primary-over-substance). The philosophy of organism is the Whiteheadian programme specifically — with its own categoreal apparatus, its own tradition, and its own contested reception.
+The philosophy of organism is the cure: a speculative metaphysics in which the split never opens. It is distinct from the broader [process philosophy](/positioning/subjects/p/process-philosophy/) tradition (which bundles [Hegel](/positioning/persons/h/hegel/), [Bergson](/positioning/persons/b/bergson/), and Whitehead at the level of process-as-primary-over-substance). The philosophy of organism is the Whiteheadian programme specifically — with its own categoreal apparatus, its own tradition, and its own contested reception. Whitehead applied the system to civilisation, history, and value in [*Adventures of Ideas*](#whitehead-1933) (1933); [*Modes of Thought*](#whitehead-1938) (1938) is a late synthesis.
 
 ---
 
 ## The categoreal scheme
 
-*Process and Reality* opens with a categoreal scheme of four parts: the Category of the Ultimate (creativity), eight Categories of Existence (including actual entities, prehensions, eternal objects, and propositions), twenty-seven Categories of Explanation (including the ontological principle), and nine Categoreal Obligations (constraints on how actual entities achieve their satisfaction). The scheme is dense and technical — a systematic attempt to build a vocabulary adequate to all elements of experience. The major concepts below carry the weight.
+[*Process and Reality*](#whitehead-1929) opens with a categoreal scheme of four parts: the Category of the Ultimate (creativity), eight Categories of Existence (including actual entities, prehensions, eternal objects, and propositions), twenty-seven Categories of Explanation (including the ontological principle), and nine Categoreal Obligations (constraints on how actual entities achieve their satisfaction). The scheme is dense and technical — a systematic attempt to build a vocabulary adequate to all elements of experience. The major concepts below carry the weight.
 
 **Actual entities** (also called *actual occasions*): the final real things of which the world is made up. Not enduring substances but momentary events — each one a "drop of experience" that arises, achieves satisfaction, and perishes. Everything else — objects, persons, electrons — is derivative. Actual entities are the ontologically fundamental units.
 
@@ -54,7 +54,7 @@ The reception runs on two largely distinct lines, with a partial bridge in recen
 
 ### Theological-American line
 
-[Charles Hartshorne](https://en.wikipedia.org/wiki/Charles_Hartshorne) (1897–2000) at the University of Chicago was Whitehead's most systematic theological inheritor. His dipolar theism — God as in some respects eternal and immutable, in other respects temporal and passible — developed the God concept doctrinally in *The Divine Relativity* (1948). [John B. Cobb Jr.](https://en.wikipedia.org/wiki/John_B._Cobb) (1925–2024) at Claremont brought process thought into direct conversation with Christian doctrine — Christology, ecclesiology, economic justice. [David Ray Griffin](https://en.wikipedia.org/wiki/David_Ray_Griffin) (1939–2022), Cobb's student, worked on the problem of evil and panentheism, and co-edited the standard corrected edition of *Process and Reality* (Free Press, 1978). The [Center for Process Studies](https://en.wikipedia.org/wiki/Center_for_Process_Studies), founded 1973 by Cobb and Griffin at Claremont, remains the institutional home. Feminist process theology (Marjorie Suchocki and others) developed substantially from the 1970s onward.
+[Charles Hartshorne](#hartshorne-1948) (1897–2000) at the University of Chicago was Whitehead's most systematic theological inheritor. His dipolar theism — God as in some respects eternal and immutable, in other respects temporal and passible — developed the God concept doctrinally in *The Divine Relativity* (1948). [John B. Cobb Jr.](https://en.wikipedia.org/wiki/John_B._Cobb) (1925–2024) at Claremont brought process thought into direct conversation with Christian doctrine — Christology, ecclesiology, economic justice. [David Ray Griffin](https://en.wikipedia.org/wiki/David_Ray_Griffin) (1939–2022), Cobb's student, worked on the problem of evil and panentheism, and co-edited the standard corrected edition of [*Process and Reality*](#whitehead-1978) (Free Press, 1978). The [Center for Process Studies](https://en.wikipedia.org/wiki/Center_for_Process_Studies), founded 1973 by Cobb and Griffin at Claremont, remains the institutional home. Feminist process theology (Marjorie Suchocki and others) developed substantially from the 1970s onward. [Cobb and Griffin](#cobb-1976)'s *Process Theology: An Introductory Exposition* appeared in 1976.
 
 This line takes Whitehead's God seriously, develops it doctrinally, and kept the corpus continuously in print through the second half of the twentieth century when analytic philosophy had largely set him aside.
 
@@ -62,7 +62,7 @@ This line takes Whitehead's God seriously, develops it doctrinally, and kept the
 
 A distinct revival, beginning in the late 1990s and accelerating in the 2000s, reads Whitehead as a continental philosopher — adjacent to [Deleuze](/positioning/persons/d/deleuze/), Bergson, and the speculative-realism debates rather than to process theology.
 
-[Isabelle Stengers](/positioning/persons/s/stengers/) is the central figure. *Thinking with Whitehead* (2002, English 2011) is widely credited with returning Whitehead to serious continental reading after decades of neglect outside process theology. Her reading emphasises Whitehead's constructivism — speculative philosophy as a careful construction of concepts that civilises the abstractions inherited from modern thought. She takes the God concept seriously while reading it through the systematic constraint it serves rather than through traditional theism. [Bruno Latour](/positioning/persons/l/latour/) wrote the foreword and engaged Whitehead across his own later work. [Steven Shaviro](https://en.wikipedia.org/wiki/Steven_Shaviro) in *Without Criteria* (2009) reads Whitehead alongside Deleuze and defends a Whiteheadian panpsychism. Deleuze himself drew on Whitehead, particularly in *The Fold* (1988). [Didier Debaise](https://en.wikipedia.org/wiki/Didier_Debaise)'s *Nature as Event* (2017) develops the Stengersian line further. *The Lure of Whitehead* (eds. Gaskill and Nocek, 2014) maps the contemporary revival with essays by Stengers, Latour, Shaviro, [Graham Harman](https://en.wikipedia.org/wiki/Graham_Harman), and others.
+[Isabelle Stengers](/positioning/persons/s/stengers/) is the central figure. [*Thinking with Whitehead*](#stengers-2002) (2002, English 2011) is widely credited with returning Whitehead to serious continental reading after decades of neglect outside process theology. Her reading emphasises Whitehead's constructivism — speculative philosophy as a careful construction of concepts that civilises the abstractions inherited from modern thought. She takes the God concept seriously while reading it through the systematic constraint it serves rather than through traditional theism. [Bruno Latour](/positioning/persons/l/latour/) wrote the foreword and engaged Whitehead across his own later work. [Steven Shaviro](#shaviro-2009) in *Without Criteria* (2009) reads Whitehead alongside Deleuze and defends a Whiteheadian panpsychism. Deleuze himself drew on Whitehead, particularly in [*The Fold*](#deleuze-1988) (1988). [Didier Debaise](#debaise-2017)'s *Nature as Event* (2017) develops the Stengersian line further. *The Lure of Whitehead* (eds. [Gaskill and Nocek](#gaskill-2014), 2014) maps the contemporary revival with essays by Stengers, Latour, Shaviro, [Graham Harman](https://en.wikipedia.org/wiki/Graham_Harman), and others.
 
 ### A contested partition
 
@@ -80,22 +80,24 @@ Harman has argued that there is a substantive divide within the contemporary rev
 
 ---
 
-## Key works
-
-- *The Concept of Nature* (1920) — the diagnostic move: the bifurcation of nature
-- *Science and the Modern World* (1925) — the fallacy of misplaced concreteness
-- [*Process and Reality*](https://en.wikipedia.org/wiki/Process_and_Reality) (1929; corrected edition, ed. Griffin and Sherburne, Free Press, 1978) — the full speculative system
-- *Adventures of Ideas* (1933) — the system applied to civilisation, history, and value
-- *Modes of Thought* (1938) — late synthesis, more accessible than *Process and Reality*
-- Cobb and Griffin, *Process Theology: An Introductory Exposition* (1976) — the standard theological introduction
-- Stengers, *Thinking with Whitehead* (2002 / English 2011) — the continental-scholarly reading
-- Shaviro, *Without Criteria* (2009) — Whitehead alongside Deleuze
-- Gaskill and Nocek, eds., *The Lure of Whitehead* (2014) — map of the contemporary revival
-
----
-
 ## Persons
 
 [Whitehead](/positioning/persons/w/whitehead/) · [Stengers](/positioning/persons/s/stengers/) · [Bergson](/positioning/persons/b/bergson/)
+
+## References
+
+- <span id="cobb-1976"></span>**[Cobb, John B., Jr.](https://en.wikipedia.org/wiki/John_B._Cobb)** and [David Ray Griffin](https://en.wikipedia.org/wiki/David_Ray_Griffin) (1976). *Process Theology: An Introductory Exposition*. Philadelphia: Westminster Press.
+- <span id="debaise-2017"></span>**Debaise, Didier** (2017). [*Nature as Event: The Lure of the Possible*](https://doi.org/10.1215/9780822372424), tr. Michael Halewood. Durham: Duke University Press.
+- <span id="deleuze-1988"></span>**[Deleuze, Gilles](/positioning/persons/d/deleuze/)** (1988). *Le Pli: Leibniz et le baroque*. Paris: Éditions de Minuit. English: *The Fold: Leibniz and the Baroque*, tr. Tom Conley. Minneapolis: University of Minnesota Press, 1993.
+- <span id="gaskill-2014"></span>**Gaskill, Nicholas** and A. J. Nocek (eds) (2014). [*The Lure of Whitehead*](https://doi.org/10.5749/minnesota/9780816679959.001.0001). Minneapolis: University of Minnesota Press.
+- <span id="hartshorne-1948"></span>**[Hartshorne, Charles](https://en.wikipedia.org/wiki/Charles_Hartshorne)** (1948). *The Divine Relativity*. New Haven: Yale University Press.
+- <span id="shaviro-2009"></span>**[Shaviro, Steven](https://en.wikipedia.org/wiki/Steven_Shaviro)** (2009). [*Without Criteria: Kant, Whitehead, Deleuze, and Aesthetics*](https://doi.org/10.7551/mitpress/7870.001.0001). Cambridge, MA: MIT Press.
+- <span id="stengers-2002"></span>**[Stengers, Isabelle](/positioning/persons/s/stengers/)** (2002). *Penser avec Whitehead: Une libre et sauvage création de concepts*. Paris: Seuil. English: *Thinking with Whitehead: A Free and Wild Creation of Concepts*. Cambridge, Mass.: Harvard University Press, 2011.
+- <span id="whitehead-1920"></span>**[Whitehead, Alfred North](/positioning/persons/w/whitehead/)** (1920). [*The Concept of Nature*](https://www.gutenberg.org/ebooks/18835). Cambridge: Cambridge University Press.
+- <span id="whitehead-1925"></span>**[Whitehead, Alfred North](/positioning/persons/w/whitehead/)** (1925). [*Science and the Modern World*](https://archive.org/details/sciencemodernwor0000unse_j1s0). New York: Macmillan.
+- <span id="whitehead-1929"></span>**[Whitehead, Alfred North](/positioning/persons/w/whitehead/)** (1929). *Process and Reality: An Essay in Cosmology*. New York: Macmillan.
+- <span id="whitehead-1933"></span>**[Whitehead, Alfred North](/positioning/persons/w/whitehead/)** (1933). *Adventures of Ideas*. Cambridge: Cambridge University Press.
+- <span id="whitehead-1938"></span>**[Whitehead, Alfred North](/positioning/persons/w/whitehead/)** (1938). *Modes of Thought*. New York: Macmillan.
+- <span id="whitehead-1978"></span>**[Whitehead, Alfred North](/positioning/persons/w/whitehead/)** (1978). *Process and Reality: An Essay in Cosmology*, corrected edition, ed. David Ray Griffin and Donald W. Sherburne. New York: Free Press.
 
 See also: [Phenomenology](/positioning/subjects/p/phenomenology/) · [Pragmatism](/positioning/subjects/p/pragmatism/)

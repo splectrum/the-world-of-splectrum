@@ -34,7 +34,7 @@ Against the picture of steady cumulative progress, Kuhn argued that science alte
 ## References
 
 - <span id="feyerabend-1962"></span>**[Feyerabend, Paul](/positioning/persons/f/feyerabend/)** (1962). [Explanation, reduction, and empiricism](https://hdl.handle.net/11299/184633). In Herbert Feigl and Grover Maxwell (eds), *Scientific Explanation, Space, and Time* (Minnesota Studies in the Philosophy of Science 3), 28–97. Minneapolis: University of Minnesota Press.
-- <span id="hansson-2025"></span>**Hansson, Sven Ove** (2025). [Science and pseudo-science](https://plato.stanford.edu/entries/pseudo-science/). *Stanford Encyclopedia of Philosophy* (first published 3 September 2008; substantive revision 28 July 2025).
+- <span id="hansson-2025"></span>**[Hansson, Sven Ove](https://en.wikipedia.org/wiki/Sven_Ove_Hansson)** (2025). [Science and pseudo-science](https://plato.stanford.edu/entries/pseudo-science/). *Stanford Encyclopedia of Philosophy* (first published 3 September 2008; substantive revision 28 July 2025).
 - <span id="kuhn-1962"></span>**Kuhn, Thomas S.** (1962). *The Structure of Scientific Revolutions*. Chicago: University of Chicago Press.
 - <span id="kuhn-1977"></span>**Kuhn, Thomas S.** (1977). [*The Essential Tension: Selected Studies in Scientific Tradition and Change*](https://doi.org/10.7208/chicago/9780226217239.001.0001). Chicago: University of Chicago Press.
 - <span id="kuhn-1978"></span>**Kuhn, Thomas S.** (1978). *Black-Body Theory and the Quantum Discontinuity, 1894–1912*. Oxford: Clarendon Press.

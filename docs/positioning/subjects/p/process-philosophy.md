@@ -30,7 +30,7 @@ Replace substance with process. An entity is not a thing that undergoes change �
 
 **[Hegel](/positioning/persons/h/hegel/)** made process the engine of thought. The dialectic — every determination generating its own negation, resolved through sublation — drives thought, history, and reality through stages of increasing concreteness. Nothing is simply negated; everything is preserved and elevated. Whether Hegel belongs to process philosophy or to systematic idealism is itself contested — his process is teleological, aiming at absolute knowing, which sits uneasily alongside the open-ended becoming of the later tradition.
 
-**[Bergson](/positioning/persons/b/bergson/)** made duration the starting point. Lived time is continuous, qualitative, indivisible — not the spatialised time of clocks. Creative evolution produces genuine novelty — not the rearrangement of pre-existing elements but the emergence of what could not have been predicted. The élan vital drives life through matter, splitting into divergent lines. Russell attacked Bergson's as "an anti-intellectual philosophy"; [Julian Huxley](/positioning/persons/h/huxley-j/) compared the élan vital to an "élan locomotif" of a train.
+**[Bergson](/positioning/persons/b/bergson/)** made duration the starting point. Lived time is continuous, qualitative, indivisible — not the spatialised time of clocks. Creative evolution produces genuine novelty — not the rearrangement of pre-existing elements but the emergence of what could not have been predicted. The élan vital drives life through matter, splitting into divergent lines. [Russell](#russell-1912) attacked Bergson's as "an anti-intellectual philosophy"; [Julian Huxley](#huxley-1923) compared the élan vital to an "élan locomotif" of a train.
 
 **[William James](/positioning/persons/j/james/)** — radical empiricism, the stream of consciousness, the pluralistic universe. Experience is primary, not the objects abstracted from it. James directly influenced Whitehead; his pluralism and his insistence on the reality of relations are ancestral to the process-relational line.
 
@@ -46,7 +46,7 @@ Replace substance with process. An entity is not a thing that undergoes change �
 
 **Process theology.** [Charles Hartshorne](https://en.wikipedia.org/wiki/Charles_Hartshorne) developed Whitehead's God concept into dipolar theism. [John B. Cobb Jr.](https://en.wikipedia.org/wiki/John_B._Cobb) institutionalised process theology at Claremont. The [Center for Process Studies](https://en.wikipedia.org/wiki/Center_for_Process_Studies) (founded 1973) remains the institutional home. Process theology kept the corpus in print through the mid-twentieth century when mainstream analytic philosophy had largely set it aside.
 
-**The continental process-relational revival.** [Deleuze](/positioning/persons/d/deleuze/) reads Bergson and develops difference-and-repetition as process metaphysics; *The Fold* (1988) claims Whitehead explicitly. [Stengers](/positioning/persons/s/stengers/) carries Whitehead forward through [cosmopolitics](/positioning/subjects/c/cosmopolitics/) and the ecology of practices. [Latour](/positioning/persons/l/latour/)'s actor-network theory has process-relational commitments — actants constituted in networks, not prior to them. [Haraway](https://en.wikipedia.org/wiki/Donna_Haraway)'s sympoiesis and string figures draw on the same well.
+**The continental process-relational revival.** [Deleuze](/positioning/persons/d/deleuze/) reads Bergson and develops difference-and-repetition as process metaphysics; [*The Fold*](#deleuze-1988) (1988) claims Whitehead explicitly. [Stengers](/positioning/persons/s/stengers/) carries Whitehead forward through [cosmopolitics](/positioning/subjects/c/cosmopolitics/) and the ecology of practices. [Latour](/positioning/persons/l/latour/)'s actor-network theory has process-relational commitments — actants constituted in networks, not prior to them. [Haraway](https://en.wikipedia.org/wiki/Donna_Haraway)'s sympoiesis and string figures draw on the same well.
 
 **Connection to phenomenology.** [Merleau-Ponty](/positioning/persons/m/merleau-ponty/)'s flesh as processual — the body not as thing but as ongoing engagement with the world. The enactivist tradition (Varela, Thompson) extends this into cognitive science.
 
@@ -54,7 +54,7 @@ Replace substance with process. An entity is not a thing that undergoes change �
 
 ## Contestations
 
-The substance-process debate remains live in analytic ontology — whether process metaphysics can account for persistence and identity without smuggling substance back in. Whitehead's eternal objects and God are the most contested features of the systematic version: Platonist residue or necessary apparatus? Bergson drew Russell's charge of anti-intellectualism and Huxley's of explaining by naming. Hegel's place is itself disputed — systematic idealist or process thinker?
+The substance-process debate remains live in analytic ontology — whether process metaphysics can account for persistence and identity without smuggling substance back in. Whitehead's eternal objects and God are the most contested features of the systematic version: Platonist residue or necessary apparatus? Bergson drew [Russell](#russell-1912)'s charge of anti-intellectualism and [Huxley](#huxley-1923)'s of explaining by naming. Hegel's place is itself disputed — systematic idealist or process thinker?
 
 ---
 
@@ -62,7 +62,7 @@ The substance-process debate remains live in analytic ontology — whether proce
 
 Process thinkers share the conviction that static categories distort reality. Substance, attribute, fixed essence — these are abstractions drawn from a world that is fundamentally in motion. To understand anything is to understand its history, its relations, and its becoming. Permanence is real, but it is the permanence of pattern, not of stuff.
 
-The tradition's three classical figures diverge on what follows from the core move. Hegel's process reaches absolute knowing; Bergson's proceeds by intuition and "fluid concepts"; Whitehead's is systematic and speculative.
+The tradition's three classical figures diverge on what follows from the core move. Hegel's process reaches absolute knowing; [Bergson](#bergson-1903)'s proceeds by intuition and "fluid concepts"; Whitehead's is systematic and speculative.
 
 ---
 
@@ -75,5 +75,12 @@ Whitehead's slow uptake in mainstream analytic philosophy through the mid-twenti
 ## Persons
 
 [Heraclitus](/positioning/persons/h/heraclitus/) · [Hegel](/positioning/persons/h/hegel/) · [Bergson](/positioning/persons/b/bergson/) · [James](/positioning/persons/j/james/) · [Peirce](/positioning/persons/p/peirce/) · [Dewey](/positioning/persons/d/dewey/) · [Whitehead](/positioning/persons/w/whitehead/) · [Merleau-Ponty](/positioning/persons/m/merleau-ponty/) · [Stengers](/positioning/persons/s/stengers/)
+
+## References
+
+- <span id="bergson-1903"></span>**[Bergson, Henri](/positioning/persons/b/bergson/)** (1903). "Introduction à la métaphysique". *Revue de métaphysique et de morale* 11. Quoted from [*An Introduction to Metaphysics*](https://archive.org/details/anintroductiont00berggoog), tr. T. E. Hulme. New York: Putnam's, 1912.
+- <span id="deleuze-1988"></span>**[Deleuze, Gilles](/positioning/persons/d/deleuze/)** (1988). *Le Pli: Leibniz et le baroque*. Paris: Éditions de Minuit. English: *The Fold: Leibniz and the Baroque*, tr. Tom Conley. Minneapolis: University of Minnesota Press, 1993.
+- <span id="huxley-1923"></span>**[Huxley, Julian](/positioning/persons/h/huxley-j/)** (1923). [*Essays of a Biologist*](https://archive.org/details/essaysofbiologis00huxl_0). New York: Knopf.
+- <span id="russell-1912"></span>**[Russell, Bertrand](/positioning/persons/r/russell/)** (1912). [The philosophy of Bergson](https://doi.org/10.5840/monist191222324). *The Monist* 22(3): 321–347.
 
 See also: [Autopoiesis](/positioning/subjects/a/autopoiesis/) · [German idealism](/positioning/subjects/g/german-idealism/) · [Phenomenology](/positioning/subjects/p/phenomenology/) · [Pragmatism](/positioning/subjects/p/pragmatism/)
