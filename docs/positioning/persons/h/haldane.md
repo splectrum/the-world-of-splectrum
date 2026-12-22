@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-05-26
+lastmod: 2026-12-22
 title: "J. B. S. Haldane (1892–1964)"
 description: "British-Indian geneticist and polymath: co-founder of population genetics, the cost of natural selection, the origin of life, and a Marxist science writer."
 ---
@@ -21,21 +21,21 @@ He became a Fellow of the Royal Society (1932) and received the Darwin Medal (19
 
 ## Population genetics
 
-Haldane was the third co-founder, with [Fisher](/positioning/persons/f/fisher/) and [Wright](/positioning/persons/w/wright/), of mathematical population genetics. His mathematical contributions to population genetics were published primarily in a series of ten papers, "A mathematical theory of natural and artificial selection" (1924–34), in *Proceedings of the Cambridge Philosophical Society* and *Transactions of the Cambridge Philosophical Society*. The series worked out the mathematics of how selection changes gene frequencies under a range of conditions — dominant, recessive, sex-linked, and frequency-dependent selection; selection in finite populations; the interaction of selection with mutation and migration.
+Haldane was the third co-founder, with [Fisher](/positioning/persons/f/fisher/) and [Wright](/positioning/persons/w/wright/), of mathematical population genetics. His mathematical contributions to population genetics were published primarily in a series of ten papers, ["A mathematical theory of natural and artificial selection"](#haldane-1924a) (1924–34), in *Proceedings of the Cambridge Philosophical Society* and *Transactions of the Cambridge Philosophical Society*. The series worked out the mathematics of how selection changes gene frequencies under a range of conditions — dominant, recessive, sex-linked, and frequency-dependent selection; selection in finite populations; the interaction of selection with mutation and migration.
 
-Where Fisher's approach was synthetic (the fundamental theorem, the overall architecture of selection in large populations) and Wright's was structural (population subdivision, drift, the adaptive landscape), Haldane's was case-by-case: he worked through specific genetic scenarios with specific mathematics, producing results that could be directly compared with experimental and field data. *The Causes of Evolution* (1932) gathered the main results into a book-length treatment, with an appendix that remains one of the clearest introductions to the mathematics.
+Where Fisher's approach was synthetic (the fundamental theorem, the overall architecture of selection in large populations) and Wright's was structural (population subdivision, drift, the adaptive landscape), Haldane's was case-by-case: he worked through specific genetic scenarios with specific mathematics, producing results that could be directly compared with experimental and field data. [*The Causes of Evolution*](#haldane-1932) (1932) gathered the main results into a book-length treatment, with an appendix that remains one of the clearest introductions to the mathematics.
 
-**Haldane's dilemma.** "The cost of natural selection" (1957) formalised the concept of substitutional load — the number of selective deaths needed to replace one allele with another in a population. Haldane calculated that natural selection can fix only a limited number of alleles per generation, implying a limit on the rate of adaptive [evolution](/positioning/subjects/e/evolution/). The concept became known as Haldane's dilemma and contributed to the plausibility of [Kimura's](/positioning/persons/k/kimura/) neutral theory (1968) — if selection cannot account for all observed molecular substitutions, many of them may be selectively neutral.
+**Haldane's dilemma.** ["The cost of natural selection"](#haldane-1957) (1957) formalised the concept of substitutional load — the number of selective deaths needed to replace one allele with another in a population. Haldane calculated that natural selection can fix only a limited number of alleles per generation, implying a limit on the rate of adaptive [evolution](/positioning/subjects/e/evolution/). The concept became known as Haldane's dilemma and contributed to the plausibility of [Kimura's](/positioning/persons/k/kimura/) neutral theory (1968) — if selection cannot account for all observed molecular substitutions, many of them may be selectively neutral.
 
 ---
 
 ## Biochemistry and the origin of life
 
-Haldane's biochemical work includes the Briggs-Haldane derivation of enzyme kinetics (1925, with George Edward Briggs) — a refinement of the Michaelis-Menten equation that introduced the steady-state assumption and remains the standard treatment in biochemistry textbooks.
+Haldane's biochemical work includes the Briggs-Haldane derivation of enzyme kinetics ([1925](#briggs-1925), with [George Edward Briggs](#briggs-1925)) — a refinement of the Michaelis-Menten equation that introduced the steady-state assumption and remains the standard treatment in biochemistry textbooks.
 
-His 1929 essay "The origin of life" proposed, independently of Alexander Oparin, that life originated in a "hot dilute soup" of organic compounds in the early oceans — reduced by the absence of atmospheric oxygen and energised by ultraviolet radiation. The Oparin-Haldane hypothesis defined the research programme on prebiotic chemistry for decades and motivated the Miller-Urey experiment (1953).
+His 1929 essay ["The origin of life"](#haldane-1929) proposed, independently of Alexander Oparin, that life originated in a "hot dilute soup" of organic compounds in the early oceans — reduced by the absence of atmospheric oxygen and energised by ultraviolet radiation. The Oparin-Haldane hypothesis defined the research programme on prebiotic chemistry for decades and motivated the Miller-Urey experiment (1953).
 
-In the essay "What is Life?" (1949) he opened with "I am not going to answer this question", then described life as "essentially a pattern of chemical happenings" that begets a similar pattern, as a flame does, but regulates itself as a flame does not. A full description in these terms would reduce life to mechanism, which he believed impossible.
+In the essay ["What is Life?"](#haldane-1949) (1949) he opened with "I am not going to answer this question", then described life as "essentially a pattern of chemical happenings" that begets a similar pattern, as a flame does, but regulates itself as a flame does not. A full description in these terms would reduce life to mechanism, which he believed impossible.
 
 ---
 
@@ -51,20 +51,20 @@ Haldane was a Marxist from the late 1930s through the early 1950s. He joined the
 
 The Lysenko affair ended the alignment. When Soviet biology officially adopted Lysenko's anti-Mendelian genetics — backed by state power against geneticists who resisted — Haldane found himself unable to defend the position. He distanced himself from the party around 1950, though the exact timing and the degree of his break are debated by biographers. His emigration to India in 1957 was motivated partly by disillusion with British politics (he objected to the Suez Crisis), partly by an affinity for Indian culture and intellectual life that predated his political break.
 
-His popular science writing — *Daedalus* (1924), *Possible Worlds* (1927), the *Daily Worker* columns, and numerous essays — made him one of the most widely read scientists of his generation. The writing is characterised by wit, combativeness, and a refusal to simplify beyond what the subject allows. His famous remark about the universe — "my own suspicion is that the universe is not only queerer than we suppose, but queerer than we *can* suppose" — captures the register.
+His popular science writing — [*Daedalus*](#haldane-1924b) (1924), [*Possible Worlds*](#haldane-1927) (1927), the *Daily Worker* columns, and numerous essays — made him one of the most widely read scientists of his generation. The writing is characterised by wit, combativeness, and a refusal to simplify beyond what the subject allows. His famous remark about the universe, in [*Possible Worlds*](#haldane-1927) — "my own suspicion is that the universe is not only queerer than we suppose, but queerer than we *can* suppose" — captures the register. [*Daedalus*](#haldane-1924b) is a speculative essay on biology's future.
 
 ---
 
-## Key works
+## References
 
-- Haldane, J. B. S., "A mathematical theory of natural and artificial selection" (series, 1924–34) — the mathematical foundations, ten papers
-- *The Causes of Evolution* (Longmans, Green, 1932) — the book-length treatment of selection mathematics
-- Briggs, G. E., & Haldane, J. B. S., "A note on the kinetics of enzyme action," *Biochemical Journal* 19 (1925) — steady-state enzyme kinetics
-- "The origin of life," *The Rationalist Annual* (1929) — the prebiotic soup hypothesis
-- *What is Life?* (Alcuin Press, 1949) — essays; the title essay on life as a self-regulating pattern of chemical happenings
-- "The cost of natural selection," *Journal of Genetics* 55 (1957) — substitutional load, Haldane's dilemma
-- *Daedalus, or Science and the Future* (Kegan Paul, 1924) — speculative essay on biology's future
-- *Possible Worlds* (Chatto & Windus, 1927) — collected popular essays
+- <span id="briggs-1925"></span>**[Briggs, George Edward](https://en.wikipedia.org/wiki/George_Edward_Briggs)** and J. B. S. Haldane (1925). [A note on the kinetics of enzyme action](https://doi.org/10.1042/bj0190338). *Biochemical Journal* 19(2): 338–339.
+- <span id="haldane-1924a"></span>**Haldane, J. B. S.** (1924–34). A mathematical theory of natural and artificial selection, parts I–X. *Transactions* and *Proceedings of the Cambridge Philosophical Society*; part X in *Genetics* 19: 412–429. [Part I](https://doi.org/10.1007/BF02459574) reprinted in *Bulletin of Mathematical Biology* 52: 209–240, 1990.
+- <span id="haldane-1924b"></span>**Haldane, J. B. S.** (1924). [*Daedalus, or Science and the Future*](https://www.gutenberg.org/ebooks/70955). London: Kegan Paul, Trench, Trubner (linked: the American edition, New York: E. P. Dutton, 1924).
+- <span id="haldane-1927"></span>**Haldane, J. B. S.** (1927). [*Possible Worlds and Other Essays*](https://archive.org/details/possibleworldsot1927hald). London: Chatto & Windus.
+- <span id="haldane-1929"></span>**Haldane, J. B. S.** (1929). The origin of life. *The Rationalist Annual* 148: 3–10.
+- <span id="haldane-1932"></span>**Haldane, J. B. S.** (1932). *The Causes of Evolution*. London: Longmans, Green.
+- <span id="haldane-1949"></span>**Haldane, J. B. S.** (1949). What is life? In *What is Life?* London: Lindsay Drummond.
+- <span id="haldane-1957"></span>**Haldane, J. B. S.** (1957). [The cost of natural selection](https://doi.org/10.1007/BF02984069). *Journal of Genetics* 55(3): 511–524.
 
 ---
 

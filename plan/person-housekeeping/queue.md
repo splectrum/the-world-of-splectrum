@@ -517,3 +517,19 @@ Batch P7 (l):
 - **Lamarck:** the 1802 report on Egypt is signed "G. Cuvier, Lamarck, et B.G.E.L. Lacépède" but presented by Lacépède; the entry leads with Lacépède. Cuvier's éloge (*Mémoires* 13, 1835) and "Paris: Maillard" for the *Recherches sur l'organisation* match the standard citations but were not seen in a scan.
 - **Laski:** the two early books are named in the opening's parenthesis; "(1917–25: …)" may read as if they were the whole early work.
 
+Batch P5 (h):
+
+- **Heraclitus:** "Translations follow Charles H. Kahn", but the fragments (B12, B60, B123, B1, B50, B119, B89) do not match Kahn's wording as recalled (B12: "As they step into the same rivers, other and still other waters flow upon them"; B119: "Man's character is his fate"); Kahn (1979) is in copyright, check before the entry is taken as backing. The Key concepts quotations (B60, B111, B1, B30) carry no DK numbers and name no translation.
+- **Hawking:** the *Brief History* quotations ("the people whose business it is to ask why", "What a comedown…", the three arrows) were earlier checked only against an archive.org user upload, which does not count under lawful copies; recheck. "The boundary condition of the universe is that it has no boundary" has no source.
+- **Heidegger:** "Untrue. Language is not another story raised on top" is not in the current SEP entry (Wrathall 2025), perhaps from the earlier Wheeler entry (the marginal note, GA 2). The *Being and Time* entry now names Macquarrie and Robinson on indirect evidence (the SEP quotes their "proximally"); spot-check a passage. "Language speaks" is from "Die Sprache", in English in *Poetry, Language, Thought* (tr. Hofstadter), not *On the Way to Language*: decide which edition the 1959 entry cites. *Kant and the Problem of Metaphysics* and "the essays on the essence of language" left with Key works.
+- **Hobbes:** "war of all against all" is not *Leviathan*'s wording ("warre … of every man, against every man"; the phrase is De Cive's Latin); the *Leviathan* quotations are in modernised spelling; "Fear and I were born twins" is unsourced (the verse autobiography reads differently).
+- **Heisenberg:** "neither used the term [Copenhagen interpretation]" is doubtful: Heisenberg uses it in *Physics and Philosophy* (1958).
+- **Holland:** *Hidden Order* "internal models" and *Emergence* "parsing-resistant": unchecked.
+- **J. Huxley:** "all-round biological improvement" and "a progressive increase of life's control…" (*Evolution: The Modern Synthesis*): unchecked.
+- **T. H. Huxley:** the letter to Dyster (1860), "If then, said I…": unchecked. "Agnosticism is not a creed": the source reads "Agnosticism, in fact, is not a creed, but a method".
+- **Hume:** "fell dead-born from the press": Burton's *Life* reads "dead born" (an edition variant).
+- **Husserl:** the Cairns, Carr, Findlay and Lauer quotations and *Ideas I* §49 are not rechecked; "the person" (*Ideas II*), "the constitution of the other" (*Cartesian Meditations*) and the complete *Crisis* (1954) left with Key works.
+- **Haldane:** free scans of *The Causes of Evolution* and "What is Life?" exist (York University; Digital Library of India); their copyright status is unclear, so they are unlinked.
+- **Dropped with Key works** (nothing relies on them): Hamilton, *Narrow Roads of Gene Land*; Hull, *Science and Selection*; Hanslick, *Aus meinem Leben* and the criticism "collected in many volumes"; Harman, *Thought* ("reasoning, inference, and the foundations of epistemology"); Hayek, "the positive statement of classical liberalism", "cultural evolution".
+- **Rule question:** a shared entry that says "Quoted from …" or carries a passage stands on pages that quote nothing from it (hume-1751 "Quoted from the 1777 edition, Appendix I"; descartes-1641 on Hobbes; schrodinger-1926 on Heisenberg). One work, one entry text keeps them identical; decide whether the "Quoted from" part may differ by page.
+

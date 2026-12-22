@@ -2,7 +2,7 @@
 layout: default
 title: "C.S. Holling (1930–2019)"
 description: "C.S. Holling, Canadian ecologist, set resilience apart from stability and described how ecosystems change through the adaptive cycle and panarchy."
-lastmod: 2026-05-25
+lastmod: 2026-12-22
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Holling
@@ -13,7 +13,7 @@ C.S. Holling, the ecologist of resilience and the adaptive cycle, was born Crawf
 
 ## Resilience and stability
 
-"Resilience and Stability of Ecological Systems" (*Annual Review of Ecology and Systematics*, 1973) is the foundational paper. Holling distinguished two concepts that ecology had been conflating:
+["Resilience and Stability of Ecological Systems"](#holling-1973) (*Annual Review of Ecology and Systematics*, 1973) is the foundational paper. Holling distinguished two concepts that ecology had been conflating:
 
 **Engineering resilience:** the speed at which a system returns to equilibrium after perturbation. A ball in a bowl — the deeper the bowl, the faster the return. This is the concept most management frameworks use: how quickly does the system bounce back?
 
@@ -37,7 +37,7 @@ The cycle is not a fixed sequence — it can be interrupted, reversed, or short-
 
 ## Panarchy
 
-*Panarchy: Understanding Transformations in Human and Natural Systems* (edited with Lance Gunderson, Island Press, 2002) extends the adaptive cycle across scales. Panarchy is the name for the nested hierarchy of adaptive cycles operating at different spatial and temporal scales — a leaf, a tree, a forest, a biome, each with its own cycle, coupled across levels.
+[*Panarchy: Understanding Transformations in Human and Natural Systems*](#gunderson-2002) (edited with [Lance Gunderson](#gunderson-2002), Island Press, 2002) extends the adaptive cycle across scales. Panarchy is the name for the nested hierarchy of adaptive cycles operating at different spatial and temporal scales — a leaf, a tree, a forest, a biome, each with its own cycle, coupled across levels.
 
 The cross-scale interactions matter. A release event at a small, fast scale (a single tree falling) may be absorbed by the conservation phase at a larger, slower scale (the forest). But if the larger scale is itself in late conservation — rigid, over-connected — the small disturbance can cascade upward and trigger release at the larger scale. The framework provides a vocabulary for how local disturbances become systemic crises and how renewal at one scale can restructure the scales above and below.
 
@@ -45,10 +45,10 @@ The cross-scale interactions matter. A release event at a small, fast scale (a s
 
 Holling and his collaborators (particularly [Brian Walker](https://en.wikipedia.org/wiki/Brian_Walker_(ecologist)) and [Carl Folke](https://en.wikipedia.org/wiki/Carl_Folke)) extended resilience thinking from ecology to coupled social-ecological systems — the recognition that human and natural systems are not separate but intertwined, and that the resilience of either depends on the other. The Resilience Alliance and the journal *Ecology and Society* (which Holling co-founded) became the institutional home for this programme.
 
-The policy implication: manage for resilience rather than for optimality. Accept variability rather than suppressing it. Maintain the system's capacity to reorganise rather than locking in the current regime. The framing has been taken up in natural resource management, urban planning, development studies, and climate adaptation.
+The policy implication: manage for resilience rather than for optimality. Accept variability rather than suppressing it. Maintain the system's capacity to reorganise rather than locking in the current regime. The framing has been taken up in natural resource management, urban planning, development studies, and climate adaptation. [*Adaptive Environmental Assessment and Management*](#holling-1978) (1978) set out adaptive management as a framework for learning-by-doing in environmental policy.
 
-## Key works
+## References
 
-- "Resilience and Stability of Ecological Systems" (*Annual Review of Ecology and Systematics*, 1973) — the foundational distinction between engineering and ecological resilience.
-- *Adaptive Environmental Assessment and Management* (Wiley, 1978) — adaptive management as a framework for learning-by-doing in environmental policy.
-- *Panarchy: Understanding Transformations in Human and Natural Systems* (ed. with Gunderson, Island Press, 2002) — the adaptive cycle across scales, cross-scale interactions, the panarchy framework.
+- <span id="gunderson-2002"></span>**Gunderson, Lance H.** and C. S. Holling (eds) (2002). *Panarchy: Understanding Transformations in Human and Natural Systems*. Washington, DC: Island Press.
+- <span id="holling-1973"></span>**Holling, C. S.** (1973). [Resilience and stability of ecological systems](https://doi.org/10.1146/annurev.es.04.110173.000245). *Annual Review of Ecology and Systematics* 4: 1–23.
+- <span id="holling-1978"></span>**Holling, C. S.** (ed.) (1978). *Adaptive Environmental Assessment and Management*. Chichester: John Wiley & Sons.

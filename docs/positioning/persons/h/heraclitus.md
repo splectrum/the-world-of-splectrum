@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-10-19
+lastmod: 2026-12-22
 title: "Heraclitus (c. 535–c. 475 BCE)"
 description: "Heraclitus saw flux and constancy as inseparable: the river stays the same because the water flows, and the logos holds the flux together."
 ---
@@ -15,7 +15,7 @@ description: "Heraclitus saw flux and constancy as inseparable: the river stays 
 
 ## Key concepts
 
-**Flux and constancy.** The famous line — *you cannot step in the same river twice* — is Plato's paraphrase (*Cratylus* 402a), probably not what Heraclitus said. The fragment with the strongest claim to authenticity (B12) says: *on those stepping into the same rivers, ever-different waters flow.* The rivers are the same. The waters are different. Both in the same breath. The river is a river precisely because the water flows through it — stop the flow and it ceases to be a river. Change is not the enemy of persistence; it is its condition.
+**Flux and constancy.** The famous line — *you cannot step in the same river twice* — is Plato's paraphrase ([*Cratylus*](#plato-1892) 402a), probably not what Heraclitus said. The fragment with the strongest claim to authenticity ([B12](#diels-1951)) says: *on those stepping into the same rivers, ever-different waters flow.* The rivers are the same. The waters are different. Both in the same breath. The river is a river precisely because the water flows through it — stop the flow and it ceases to be a river. Change is not the enemy of persistence; it is its condition.
 
 **Unity of opposites.** "The road up and the road down are one and the same." "Disease makes health pleasant; hunger, satiety; weariness, rest." Opposites do not merely coexist — they require each other. Each is what it is only through its relation to the other. Day and night, life and death, waking and sleeping — Heraclitus treated these not as contraries but as aspects of a single process.
 
@@ -27,7 +27,7 @@ description: "Heraclitus saw flux and constancy as inseparable: the river stays 
 
 ## Fragments
 
-A selection of the [fragments](https://en.wikisource.org/wiki/Fragments_of_Heraclitus). Translations follow Charles H. Kahn, *The Art and Thought of Heraclitus* (Cambridge, 1979).
+A selection of the [fragments](https://en.wikisource.org/wiki/Fragments_of_Heraclitus). Translations follow [Charles H. Kahn](#kahn-1979), [*The Art and Thought of Heraclitus*](#kahn-1979) (Cambridge, 1979).
 
 - *"On those stepping into the same rivers, ever-different waters flow."* (B12)
 - *"The road up and the road down are one and the same."* (B60)
@@ -37,13 +37,23 @@ A selection of the [fragments](https://en.wikisource.org/wiki/Fragments_of_Herac
 - *"A person's character is their daimon."* (B119)
 - *"The waking share one common world, but the sleeping turn aside each into a world of their own."* (B89)
 
-**On inquiry and the senses.** A second group of fragments concerns how one comes to know. Here in John Burnet's translation (*Early Greek Philosophy*, 2nd ed., 1908):
+**On inquiry and the senses.** A second group of fragments concerns how one comes to know. Here in [John Burnet](#burnet-1908)'s translation ([*Early Greek Philosophy*](#burnet-1908), 2nd ed., 1908):
 
-- *"Men that love wisdom must be acquainted with very many things indeed."* (B35) "Acquainted with" renders *historas*, inquirers; whether Heraclitus wrote "lovers of wisdom" (*philosophous*) is doubted, and Pierre Hadot notes that Diels–Kranz share the doubt.
+- *"Men that love wisdom must be acquainted with very many things indeed."* (B35) "Acquainted with" renders *historas*, inquirers; whether Heraclitus wrote "lovers of wisdom" (*philosophous*) is doubted, and [Pierre Hadot](#hadot-1995) notes that [Diels–Kranz](#diels-1951) share the doubt.
 - *"The learning of many things teacheth not understanding, else would it have taught Hesiod and Pythagoras, and again Xenophanes and Hekataios."* (B40)
 - *"The things that can be seen, heard, and learned are what I prize the most."* (B55)
 - *"Eyes and ears are bad witnesses to men if they have souls that understand not their language."* (B107)
 - *"I have sought for myself."* (B101)
+
+---
+
+## References
+
+- <span id="burnet-1908"></span>**[Burnet, John](https://en.wikipedia.org/wiki/John_Burnet_(classicist))** (1908). [*Early Greek Philosophy*](https://archive.org/details/earlygreekphilo00burngoog), 2nd edition. London: Adam and Charles Black.
+- <span id="diels-1951"></span>**[Diels, Hermann](https://en.wikipedia.org/wiki/Hermann_Alexander_Diels)** and [Walther Kranz](https://en.wikipedia.org/wiki/Walther_Kranz) (1951–52). *Die Fragmente der Vorsokratiker*, 6th edition, 3 vols. Berlin: Weidmann. Heraclitus is number 22 (DK22).
+- <span id="hadot-1995"></span>**[Hadot, Pierre](https://en.wikipedia.org/wiki/Pierre_Hadot)** (1995). *Qu'est-ce que la philosophie antique?* Paris: Gallimard. English: *What Is Ancient Philosophy?*, tr. Michael Chase. Cambridge, MA: Harvard University Press, 2002.
+- <span id="kahn-1979"></span>**[Kahn, Charles H.](https://en.wikipedia.org/wiki/Charles_H._Kahn)** (1979). *The Art and Thought of Heraclitus: An Edition of the Fragments with Translation and Commentary*. Cambridge: Cambridge University Press.
+- <span id="plato-1892"></span>**[Plato](/positioning/persons/p/plato/)**. [*Cratylus*](https://archive.org/details/b24750189_0001), 402a. Trans. [Benjamin Jowett](https://en.wikipedia.org/wiki/Benjamin_Jowett), in *The Dialogues of Plato*, 3rd edition, vol. 1. Oxford: Clarendon Press, 1892.
 
 ---
 

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-05-26
+lastmod: 2026-12-22
 title: "W. D. Hamilton (1936–2000)"
 description: "British evolutionary biologist: inclusive fitness, Hamilton's rule, the genetical evolution of social behaviour, sex and parasites, and sex ratios."
 ---
@@ -21,13 +21,13 @@ He died on 7 March 2000, aged sixty-three, from complications of malaria contrac
 
 ## Inclusive fitness and Hamilton's rule
 
-"The genetical evolution of social behaviour" (I and II, *Journal of Theoretical Biology*, 1964). The two papers that founded the modern study of social evolution.
+["The genetical evolution of social behaviour"](#hamilton-1964) (I and II, *Journal of Theoretical Biology*, 1964). The two papers that founded the modern study of social evolution.
 
 The problem: how can natural selection favour a behaviour that reduces the actor's own reproductive success? [Darwin](/positioning/persons/d/darwin/) noted the difficulty with sterile insect castes; [Fisher](/positioning/persons/f/fisher/) and [Haldane](/positioning/persons/h/haldane/) had gestured at the answer (Haldane's quip about laying down his life for two brothers or eight cousins), but neither had formalised it.
 
 Hamilton's solution: an allele for altruism can spread if the benefit to recipients, weighted by their probability of carrying the same allele (which correlates with relatedness), exceeds the cost to the actor. The rule — rB > C — is exact under certain assumptions and gives a quantitative prediction for when altruism, spite, selfishness, and mutual benefit are each favoured by selection. The rule became the central principle of sociobiology and the gene's-eye view of evolution, taken up by Wilson, Dawkins, and Trivers as the keystone of their programmes.
 
-The implications were wide. Kin selection (Maynard Smith's term, 1964) — the preferential direction of altruism toward relatives — follows directly. The extraordinary social organisation of the Hymenoptera (ants, bees, wasps) is explained by their haplodiploid genetics, which makes sisters more closely related to each other (r = 0.75) than mothers are to daughters (r = 0.5), favouring worker sterility. Hamilton's haplodiploidy hypothesis has since been complicated — eusociality has evolved in diploid species too. Inclusive fitness theory has been challenged on mathematical grounds (Nowak, Tarnita, and Wilson, 2010), with the broader debate over multilevel selection continuing to be productive; the framework remains the dominant account of social evolution.
+The implications were wide. Kin selection ([Maynard Smith](#maynard-smith-1964)'s term, 1964) — the preferential direction of altruism toward relatives — follows directly. The extraordinary social organisation of the Hymenoptera (ants, bees, wasps) is explained by their haplodiploid genetics, which makes sisters more closely related to each other (r = 0.75) than mothers are to daughters (r = 0.5), favouring worker sterility. Hamilton's haplodiploidy hypothesis has since been complicated — eusociality has evolved in diploid species too. Inclusive fitness theory has been challenged on mathematical grounds ([Nowak, Tarnita, and Wilson](#nowak-2010), 2010), with the broader debate over multilevel selection continuing to be productive; the framework remains the dominant account of social evolution.
 
 ---
 
@@ -35,28 +35,30 @@ The implications were wide. Kin selection (Maynard Smith's term, 1964) — the p
 
 Hamilton's later major contribution: the theory that sexual reproduction is maintained by host-parasite coevolution. The problem: sex is costly (the twofold cost of males — a sexual population devotes half its reproductive effort to producing males, who do not themselves bear offspring). Why does sex persist when asexual reproduction would be more efficient?
 
-Hamilton proposed (from 1980, and with [Robert Axelrod](/positioning/persons/a/axelrod/) and Reiko Tanese in 1990) that parasites impose frequency-dependent selection on hosts: common genotypes are disproportionately targeted by co-evolving parasites, giving rare genotypes an advantage. Sexual reproduction generates the genetic diversity that keeps host populations moving through genotype space, staying ahead of parasites. This is the Red Queen hypothesis in its most developed form — named after the Red Queen in *Through the Looking-Glass*, who tells Alice that "it takes all the running you can do, to keep in the same place."
+Hamilton proposed (from [1980](#hamilton-1980), and with [Robert Axelrod](#hamilton-1990) and [Reiko Tanese](#hamilton-1990) in 1990) that parasites impose frequency-dependent selection on hosts: common genotypes are disproportionately targeted by co-evolving parasites, giving rare genotypes an advantage. Sexual reproduction generates the genetic diversity that keeps host populations moving through genotype space, staying ahead of parasites. This is the Red Queen hypothesis in its most developed form — named after the Red Queen in [*Through the Looking-Glass*](#carroll-1871), who tells Alice that "it takes all the running you can do, to keep in the same place."
 
 The hypothesis is one of several competing explanations for the maintenance of sex (others include Muller's ratchet, the Fisher-Muller hypothesis, and the lottery model). Empirical support is mixed; the parasite (Red Queen) hypothesis remains influential and contested.
 
-With Marlene Zuk (1982) he carried the same host–parasite cycles over to sexual selection: across North American passerine birds, striking display was associated with chronic blood parasites, which fits a model in which animals choose mates for heritable disease resistance by judging traits whose full expression depends on health and vigour. This is the Hamilton–Zuk hypothesis.
+With [Marlene Zuk](#hamilton-1982) (1982) he carried the same host–parasite cycles over to sexual selection: across North American passerine birds, striking display was associated with chronic blood parasites, which fits a model in which animals choose mates for heritable disease resistance by judging traits whose full expression depends on health and vigour. This is the Hamilton–Zuk hypothesis.
 
 ---
 
 ## Extraordinary sex ratios and selfish genetic elements
 
-Hamilton's work on extraordinary sex ratios (1967) and later on selfish genetic elements anticipated the study of intragenomic conflict. He showed that sex ratios can be distorted by genetic elements that bias transmission in their own favour — at the expense of the organism's fitness. This work, alongside his broader commitment to the gene's-eye view, contributed to the recognition that the genome is not a harmonious parliament but a site of conflict between elements with different transmission interests.
+Hamilton's work on [extraordinary sex ratios](#hamilton-1967) (1967) and later on selfish genetic elements anticipated the study of intragenomic conflict. He showed that sex ratios can be distorted by genetic elements that bias transmission in their own favour — at the expense of the organism's fitness. This work, alongside his broader commitment to the gene's-eye view, contributed to the recognition that the genome is not a harmonious parliament but a site of conflict between elements with different transmission interests.
 
 ---
 
-## Key works
+## References
 
-- Hamilton, W. D., "The genetical evolution of social behaviour" (I and II), *Journal of Theoretical Biology* 7 (1964) — inclusive fitness, Hamilton's rule
-- Hamilton, W. D., "Extraordinary sex ratios," *Science* 156 (1967) — sex ratio distortion, selfish genetic elements
-- Hamilton, W. D., "Sex versus non-sex versus parasite," *Oikos* 35 (1980) — sex and parasites
-- Hamilton, W. D., & Zuk, M., "Heritable true fitness and bright birds: A role for parasites?," *Science* 218 (1982) — sexual selection and parasites
-- Hamilton, W. D., Axelrod, R., & Tanese, R., "Sexual reproduction as an adaptation to resist parasites (a review)," *PNAS* 87 (1990) — sex and parasites
-- Hamilton, W. D., *Narrow Roads of Gene Land* (3 vols., Oxford, 1996–2005) — collected papers with autobiographical commentary; the third volume published posthumously
+- <span id="carroll-1871"></span>**[Carroll, Lewis](https://en.wikipedia.org/wiki/Lewis_Carroll)** (1871). [*Through the Looking-Glass, and What Alice Found There*](https://www.gutenberg.org/ebooks/12). London: Macmillan.
+- <span id="hamilton-1964"></span>**Hamilton, W. D.** (1964). The genetical evolution of social behaviour, [I](https://doi.org/10.1016/0022-5193%2864%2990038-4) and [II](https://doi.org/10.1016/0022-5193%2864%2990039-6). *Journal of Theoretical Biology* 7(1): 1–16, 17–52.
+- <span id="hamilton-1967"></span>**Hamilton, W. D.** (1967). [Extraordinary sex ratios](https://doi.org/10.1126/science.156.3774.477). *Science* 156(3774): 477–488.
+- <span id="hamilton-1980"></span>**Hamilton, W. D.** (1980). [Sex versus non-sex versus parasite](https://doi.org/10.2307/3544435). *Oikos* 35(2): 282–290.
+- <span id="hamilton-1982"></span>**Hamilton, W. D.** and [Marlene Zuk](https://en.wikipedia.org/wiki/Marlene_Zuk) (1982). [Heritable true fitness and bright birds: a role for parasites?](https://doi.org/10.1126/science.7123238) *Science* 218(4570): 384–387.
+- <span id="hamilton-1990"></span>**Hamilton, W. D.**, [Robert Axelrod](/positioning/persons/a/axelrod/) and Reiko Tanese (1990). [Sexual reproduction as an adaptation to resist parasites (a review)](https://doi.org/10.1073/pnas.87.9.3566). *Proceedings of the National Academy of Sciences* 87(9): 3566–3573.
+- <span id="maynard-smith-1964"></span>**[Maynard Smith, John](/positioning/persons/m/maynard-smith/)** (1964). [Group selection and kin selection](https://doi.org/10.1038/2011145a0). *Nature* 201(4924): 1145–1147.
+- <span id="nowak-2010"></span>**[Nowak, Martin A.](https://en.wikipedia.org/wiki/Martin_Nowak)**, [Corina E. Tarnita](https://en.wikipedia.org/wiki/Corina_Tarnita) and [Edward O. Wilson](/positioning/persons/w/wilson/) (2010). [The evolution of eusociality](https://doi.org/10.1038/nature09205). *Nature* 466(7310): 1057–1062.
 
 ---
 

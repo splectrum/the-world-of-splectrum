@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-06-24
+lastmod: 2026-12-22
 title: "Eduard Hanslick (1825–1904)"
 description: "Eduard Hanslick, music critic and founder of musical formalism: music's meaning lies in tonally moving forms, not the feelings it depicts or arouses."
 ---
@@ -15,7 +15,7 @@ description: "Eduard Hanslick, music critic and founder of musical formalism: mu
 
 ## Key concepts
 
-**The musically beautiful.** In *Vom Musikalisch-Schönen* (*On the Musically Beautiful*, 1854), Hanslick argued that the content of music is neither the representation nor the arousal of definite feelings but *tönend bewegte Formen* — "tonally moving forms," shapes set in motion in sound. Music's beauty is specifically musical: it resides in the play of melodic, harmonic, and rhythmic figures, not in anything extra-musical they might be taken to point at. His short treatise *On the Musically Beautiful* set the terms for the modern argument over what, if anything, music means.
+**The musically beautiful.** In [*Vom Musikalisch-Schönen*](#hanslick-1854) (*On the Musically Beautiful*, 1854), Hanslick argued that the content of music is neither the representation nor the arousal of definite feelings but *tönend bewegte Formen* — "tonally moving forms," shapes set in motion in sound. Music's beauty is specifically musical: it resides in the play of melodic, harmonic, and rhythmic figures, not in anything extra-musical they might be taken to point at. His short treatise *On the Musically Beautiful* set the terms for the modern argument over what, if anything, music means.
 
 **Against the aesthetics of feeling.** He attacked the reigning *Gefühlsästhetik* — the doctrine that music's purpose is to portray or excite emotion. A piece may stir feelings, but that is an effect, not its content and not the measure of its worth; the same words and feeling can be set to opposite music, and a work can be grasped as beautiful without any emotion being named. Form is not the vehicle of the content; in music, form *is* the content. He did not deny that music has expressive character: he allowed that the *motion* of music can run parallel to the dynamics of feeling — rising and falling, hurrying and resting — only denying that definite, nameable emotions are music's content.
 
@@ -25,15 +25,14 @@ description: "Eduard Hanslick, music critic and founder of musical formalism: mu
 
 ## The Wagner feud
 
-Wagner, whom Hanslick had once praised, turned on him sharply; a revised version of his essay *Das Judenthum in der Musik* (1869) attacked Hanslick in antisemitic terms, fixing on his partly Jewish ancestry. It is widely held — though disputed by scholars — that the pedantic, rule-bound town clerk Beckmesser in *Die Meistersinger von Nürnberg* is a caricature of Hanslick; an early prose draft named the character "Veit Hanslich." The episode made Hanslick, for later generations, the type of the conservative critic set against the artist of the future — a reputation his actual position only partly fits.
+Wagner, whom Hanslick had once praised, turned on him sharply; a revised version of his essay [*Das Judenthum in der Musik*](#wagner-1869) (1869) attacked Hanslick in antisemitic terms, fixing on his partly Jewish ancestry. It is widely held — though disputed by scholars — that the pedantic, rule-bound town clerk Beckmesser in *Die Meistersinger von Nürnberg* is a caricature of Hanslick; an early prose draft named the character "Veit Hanslich." The episode made Hanslick, for later generations, the type of the conservative critic set against the artist of the future — a reputation his actual position only partly fits.
 
 ---
 
-## Key works
+## References
 
-- *Vom Musikalisch-Schönen* (*On the Musically Beautiful*, 1854) — the founding statement of musical formalism
-- Decades of concert and opera criticism for the *Neue Freie Presse*, collected in many volumes
-- *Aus meinem Leben* (*From My Life*, 1894) — memoirs
+- <span id="hanslick-1854"></span>**Hanslick, Eduard** (1854). [*Vom Musikalisch-Schönen: Ein Beitrag zur Revision der Ästhetik der Tonkunst*](https://archive.org/details/VomMusikalischSchnen1tea1854). Leipzig: Rudolph Weigel. English: *On the Musically Beautiful*, tr. Geoffrey Payzant. Indianapolis: Hackett, 1986.
+- <span id="wagner-1869"></span>**[Wagner, Richard](https://en.wikipedia.org/wiki/Richard_Wagner)** (1869). [*Das Judenthum in der Musik*](https://archive.org/details/dasjudenthuminde00wagn). Leipzig: J. J. Weber.
 
 ---
 

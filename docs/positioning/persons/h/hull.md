@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-05-28
+lastmod: 2026-12-22
 title: "David Hull (1935–2010)"
 description: "American philosopher of biology: Science as a Process, the replicator-interactor framework, selection theory applied to science, species as individuals."
 ---
@@ -9,9 +9,9 @@ description: "American philosopher of biology: Science as a Process, the replica
 
 # David Hull (1935–2010)
 
-David Hull, the philosopher of biology who applied Darwinian selection theory to the [evolution](/positioning/subjects/e/evolution/) of science itself, was born on 15 June 1935 in Evanston, Illinois. He was an undergraduate at Illinois Wesleyan University and took his PhD in the history and philosophy of science at Indiana University (1964), under [Norwood Russell Hanson](https://en.wikipedia.org/wiki/Norwood_Russell_Hanson). He taught at the University of Wisconsin-Milwaukee (1964–84), then Northwestern University (1984–2010). He was a founding member of the International Society for the History, Philosophy, and Social Studies of Biology (ISHPSSB), the professional society that institutionalised the philosophy of biology as a field.
+David Hull, the philosopher of biology who applied Darwinian selection theory to the [evolution](/positioning/subjects/e/evolution/) of science itself, was born on 15 June 1935 in Evanston, Illinois. He was an undergraduate at Illinois Wesleyan University and took his PhD in the history and philosophy of science at Indiana University (1964), under [Norwood Russell Hanson](https://en.wikipedia.org/wiki/Norwood_Russell_Hanson). He taught at the University of Wisconsin-Milwaukee (1964–84), then Northwestern University (1984–2010). He was a founding member of the International Society for the History, Philosophy, and Social Studies of Biology (ISHPSSB), the professional society that institutionalised the philosophy of biology as a field. [*Philosophy of Biological Science*](#hull-1974) (1974) was an early statement of the philosophy of biology as a field.
 
-Hull was a participant-observer in the scientific communities he studied. *Science as a Process* was based on years of fieldwork — attending conferences, reading correspondence, interviewing scientists, tracking the fate of ideas through citation networks — within the systematics community, where the cladistics revolution of the 1970s and 1980s provided a live case study of scientific change. The book's empirical detail is unusual for a philosophical work and is part of what gives its arguments force.
+Hull was a participant-observer in the scientific communities he studied. [*Science as a Process*](#hull-1988) was based on years of fieldwork — attending conferences, reading correspondence, interviewing scientists, tracking the fate of ideas through citation networks — within the systematics community, where the cladistics revolution of the 1970s and 1980s provided a live case study of scientific change. The book's empirical detail is unusual for a philosophical work and is part of what gives its arguments force.
 
 He died on 11 August 2010 in Evanston, Illinois.
 
@@ -19,7 +19,7 @@ He died on 11 August 2010 in Evanston, Illinois.
 
 ## Science as a Process
 
-*Science as a Process* (1988) argues that the conceptual development of science is a selection process in the same structural sense as biological evolution. The argument has three components:
+[*Science as a Process*](#hull-1988) (1988) argues that the conceptual development of science is a selection process in the same structural sense as biological evolution. The argument has three components:
 
 **The replicator-interactor framework.** Hull generalises [Dawkins](/positioning/persons/d/dawkins/)' replicator-vehicle distinction into a more abstract framework. A *replicator* is any entity whose structure is passed on in successive replications (genes in biology, ideas or memes in culture, theoretical claims in science). An *interactor* is any entity that interacts as a cohesive whole with its environment in a way that causes differential replication (organisms in biology, scientists or research groups in science). Selection is the process in which the differential success of interactors causes the differential replication of replicators. The framework is substrate-neutral: it applies wherever the replicator-interactor structure is instantiated.
 
@@ -31,7 +31,7 @@ He died on 11 August 2010 in Evanston, Illinois.
 
 ## The species-as-individuals thesis
 
-Hull's other major contribution, developed in parallel with [Michael Ghiselin](/positioning/persons/g/ghiselin/): species are not natural kinds (classes defined by shared properties) but historical individuals (spatiotemporally bounded, particular entities). A species is not defined by a set of properties that all its members share — there are no such properties, because variation is the norm and no trait is universal within a species. A species is defined by its historical continuity — its lineage, its ancestry, its cohesion through gene flow and common descent.
+Hull's [other major contribution](#hull-1978), developed in parallel with [Michael Ghiselin](/positioning/persons/g/ghiselin/): species are not natural kinds (classes defined by shared properties) but historical individuals (spatiotemporally bounded, particular entities). A species is not defined by a set of properties that all its members share — there are no such properties, because variation is the norm and no trait is universal within a species. A species is defined by its historical continuity — its lineage, its ancestry, its cohesion through gene flow and common descent.
 
 The thesis has metaphysical consequences. Natural kinds support laws: "All gold melts at 1064°C" is a law because "gold" names a natural kind. If species are individuals, not kinds, then there are no laws about particular species — no law that "all swans are white" or "all humans are rational." Generalisations about species are empirical summaries, not laws. This connects the philosophy of biology to the philosophy of science: if the basic units of biological theory are individuals rather than kinds, then biology has a different logical structure from physics — a point Hull pressed throughout his career.
 
@@ -45,12 +45,11 @@ The selection-theory-of-science analogy has been pressed on its disanalogies. In
 
 ---
 
-## Key works
+## References
 
-- Hull, D. L., *Philosophy of Biological Science* (Prentice-Hall, 1974) — early statement of the philosophy of biology as a field
-- Hull, D. L., "A Matter of Individuality," *Philosophy of Science* 45 (1978) — the species-as-individuals thesis
-- Hull, D. L., *Science as a Process: An Evolutionary Account of the Social and Conceptual Development of Science* (University of Chicago Press, 1988) — selection theory applied to science; the cladistics case study
-- Hull, D. L., *Science and Selection: Essays on Biological Evolution and the Philosophy of Science* (Cambridge, 2001) — collected essays on selection, units, and the philosophy of biology
+- <span id="hull-1974"></span>**Hull, David L.** (1974). *Philosophy of Biological Science*. Englewood Cliffs, NJ: Prentice-Hall.
+- <span id="hull-1978"></span>**Hull, David L.** (1978). [A matter of individuality](https://doi.org/10.1086/288811). *Philosophy of Science* 45(3): 335–360.
+- <span id="hull-1988"></span>**Hull, David L.** (1988). [*Science as a Process: An Evolutionary Account of the Social and Conceptual Development of Science*](https://doi.org/10.7208/chicago/9780226360492.001.0001). Chicago: University of Chicago Press.
 
 ---
 
