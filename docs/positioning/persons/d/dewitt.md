@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-05-28
+lastmod: 2026-12-22
 title: "Bryce DeWitt (1923–2004)"
 description: "Bryce DeWitt, American physicist, revived and named the many-worlds interpretation and gave quantum gravity the Wheeler-DeWitt equation."
 ---
@@ -19,11 +19,11 @@ DeWitt was married to [Cécile DeWitt-Morette](https://en.wikipedia.org/wiki/C%C
 
 ## The many-worlds revival
 
-[Everett](/positioning/persons/e/everett/)'s 1957 thesis was published in a shortened form and attracted almost no attention. [Wheeler](/positioning/persons/w/wheeler/), who had supervised the thesis, supported the ideas but was cautious about promoting them against [Bohr](/positioning/persons/b/bohr/)'s Copenhagen interpretation. Everett left physics. For thirteen years, the relative-state formulation was effectively forgotten.
+[Everett](#everett-1957)'s 1957 thesis was published in a shortened form and attracted almost no attention. [Wheeler](/positioning/persons/w/wheeler/), who had supervised the thesis, supported the ideas but was cautious about promoting them against [Bohr](/positioning/persons/b/bohr/)'s Copenhagen interpretation. Everett left physics. For thirteen years, the relative-state formulation was effectively forgotten.
 
-DeWitt's revival was not passive rediscovery but active advocacy. "Quantum Mechanics and Reality" (*Physics Today*, 1970) presented Everett's proposal clearly and argued for it forcefully — insisting that the many-worlds interpretation is the most economical reading of the quantum formalism and that its apparent extravagance (the proliferation of branches) is a feature, not a bug: the formalism already contains the branching; the interpretation merely takes it seriously. The article provoked letters and debate in *Physics Today* and brought many-worlds into mainstream physics discourse for the first time.
+DeWitt's revival was not passive rediscovery but active advocacy. ["Quantum Mechanics and Reality"](#dewitt-1970) (*Physics Today*, 1970) presented Everett's proposal clearly and argued for it forcefully — insisting that the many-worlds interpretation is the most economical reading of the quantum formalism and that its apparent extravagance (the proliferation of branches) is a feature, not a bug: the formalism already contains the branching; the interpretation merely takes it seriously. The article provoked letters and debate in *Physics Today* and brought many-worlds into mainstream physics discourse for the first time.
 
-*The Many-Worlds Interpretation of Quantum Mechanics* (1973, edited with Neill Graham) published Everett's full thesis, unpublished for sixteen years, alongside interpretive essays by DeWitt and Graham, along with related papers. The anthology established the interpretation as a serious alternative to Copenhagen. The volume was the canonical reference for the many-worlds programme until the 1990s, when Deutsch, [David Wallace](https://en.wikipedia.org/wiki/David_Wallace_(philosopher)), and others developed the interpretation further.
+[*The Many-Worlds Interpretation of Quantum Mechanics*](#dewitt-1973) (1973, edited with [Neill Graham](#dewitt-1973)) published Everett's full thesis, unpublished for sixteen years, alongside interpretive essays by DeWitt and Graham, along with related papers. The anthology established the interpretation as a serious alternative to Copenhagen. The volume was the canonical reference for the many-worlds programme until the 1990s, when Deutsch, [David Wallace](https://en.wikipedia.org/wiki/David_Wallace_(physicist)), and others developed the interpretation further.
 
 The "many-worlds" label was DeWitt's, not Everett's. Everett called his proposal the "relative-state formulation" — a more austere and technically precise name. DeWitt's label emphasised the ontological picture (many worlds) over the formal content (relative states), and the label shaped how the interpretation was received — both attracting attention (the science-fiction resonance) and inviting misunderstanding (the image of literal parallel universes splitting off at every measurement). Whether the label helped or hindered the interpretation's reception is debated.
 
@@ -31,7 +31,7 @@ The "many-worlds" label was DeWitt's, not Everett's. Everett called his proposal
 
 ## Quantum gravity and the Wheeler-DeWitt equation
 
-DeWitt's 1967 paper "Quantum Theory of Gravity. I. The Canonical Theory" (*Physical Review*) is the foundational paper of canonical quantum gravity. The paper applies the standard quantisation procedure (canonical quantisation) to general relativity, treating the three-dimensional geometry of space as the dynamical variable and the Hamiltonian constraint of general relativity as the quantum equation that the wave function must satisfy.
+DeWitt's 1967 paper ["Quantum Theory of Gravity. I. The Canonical Theory"](#dewitt-1967) (*Physical Review*) is the foundational paper of canonical quantum gravity. The paper applies the standard quantisation procedure (canonical quantisation) to general relativity, treating the three-dimensional geometry of space as the dynamical variable and the Hamiltonian constraint of general relativity as the quantum equation that the wave function must satisfy.
 
 The result is the **Wheeler-DeWitt equation**: HΨ = 0, where H is the Hamiltonian constraint operator and Ψ is the wave function of the universe — a function on superspace (the space of all possible three-dimensional geometries). The equation is Wheeler's programme (geometrodynamics, the wave function of the universe) given mathematical form by DeWitt. It is the first attempt at a quantum equation for the geometry of spacetime.
 
@@ -39,16 +39,17 @@ The equation's most striking feature: it contains no time variable. The wave fun
 
 The inner product on the space of solutions — which would determine what the equation predicts — is not specified; the operator-ordering problem (how to turn the classical Hamiltonian constraint into a quantum operator) is not resolved. [Loop quantum gravity](https://en.wikipedia.org/wiki/Loop_quantum_gravity) ([Rovelli](/positioning/persons/r/rovelli/), [Ashtekar](https://en.wikipedia.org/wiki/Abhay_Ashtekar), [Smolin](/positioning/persons/s/smolin/)) can be understood as one attempt to give the Wheeler-DeWitt equation a well-defined mathematical setting; string theory takes a different route entirely.
 
-DeWitt also made major contributions to quantum field theory in curved spacetime — the study of quantum fields on a classical gravitational background — including the development of the background-field method and the effective-action approach, tools that are now standard in quantum field theory and in the study of Hawking radiation and the cosmological constant.
+DeWitt also made major contributions to quantum field theory in curved spacetime — the study of quantum fields on a classical gravitational background — including the development of the background-field method and the effective-action approach, tools that are now standard in quantum field theory and in the study of Hawking radiation and the cosmological constant. [*The Global Approach to Quantum Field Theory*](#dewitt-2003) (2003) is his mature treatment of quantum field theory, the effective action and background-field methods.
 
 ---
 
-## Key works
+## References
 
-- DeWitt, B. S., "Quantum Theory of Gravity. I. The Canonical Theory," *Physical Review* 160 (1967) — the Wheeler-DeWitt equation
-- DeWitt, B. S., "Quantum Mechanics and Reality," *Physics Today* 23(9) (1970) — the many-worlds revival
-- DeWitt, B. S., & Graham, N. (eds.), *The Many-Worlds Interpretation of Quantum Mechanics* (Princeton, 1973) — the anthology including Everett's full thesis
-- DeWitt, B. S., *The Global Approach to Quantum Field Theory* (Oxford, 2003) — the mature treatment of QFT, effective action, and background-field methods
+- <span id="dewitt-1967"></span>**DeWitt, Bryce S.** (1967). [Quantum theory of gravity. I. The canonical theory](https://doi.org/10.1103/PhysRev.160.1113). *Physical Review* 160(5): 1113–1148.
+- <span id="dewitt-1970"></span>**DeWitt, Bryce S.** (1970). [Quantum mechanics and reality](https://doi.org/10.1063/1.3022331). *Physics Today* 23(9): 30–35.
+- <span id="dewitt-1973"></span>**DeWitt, Bryce S.** and Neill Graham (eds) (1973). *The Many-Worlds Interpretation of Quantum Mechanics*. Princeton: Princeton University Press. (Linked: the [Princeton Legacy Library reissue](https://doi.org/10.1515/9781400868056), 2015.)
+- <span id="dewitt-2003"></span>**DeWitt, Bryce S.** (2003). *The Global Approach to Quantum Field Theory*, 2 vols. Oxford: Oxford University Press.
+- <span id="everett-1957"></span>**[Everett, Hugh, III](/positioning/persons/e/everett/)** (1957). ["Relative state" formulation of quantum mechanics](https://doi.org/10.1103/RevModPhys.29.454). *Reviews of Modern Physics* 29(3): 454–462.
 
 ---
 

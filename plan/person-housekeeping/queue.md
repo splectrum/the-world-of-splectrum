@@ -43,7 +43,7 @@ Whitehead (pilot, 2026-11-25), Heidegger, Wittgenstein, Rorty (2026-11-27/28), S
 | 14 | [Gregory Bateson (1904–1980)](/positioning/persons/b/bateson/) | 3 | 2026-05-28 |  |
 | 15 | [Robert Brandom (1950–)](/positioning/persons/b/brandom/) | 3 | 2026-05-15 |  |
 | 16 | [Rudolf Carnap (1891–1970)](/positioning/persons/c/carnap/) | 3 | 2026-12-20 | silent on the Vienna Circle's debt to the *Tractatus* (Rorty round); "realists objected" unnamed (closers 2); "The revisions were honest but cumulative" is page voice (metaphysics closers) |
-| 17 | [Gilles Deleuze (1925–1995)](/positioning/persons/d/deleuze/) | 3 | 2026-10-19 | critics on normativity unnamed; Badiou's and Hallward's works missing; "the virtual" and "the idiot" relied on elsewhere, not explained here (closers 2) |
+| 17 | [Gilles Deleuze (1925–1995)](/positioning/persons/d/deleuze/) | 3 | 2026-10-19 | critics on normativity unnamed; "the virtual" and "the idiot" relied on elsewhere, not explained here (closers 2) |
 | 18 | [Jacques Derrida (1930–2004)](/positioning/persons/d/derrida/) | 3 | 2026-10-19 | Rorty readings without a source (Rorty round); critics unnamed, twice (closers 2); who says deconstruction only dismantles (Thomas McCarthy? Habermas 1985? unchecked); "justice in itself, if such a thing exists …" on the subject page may drop words without an ellipsis (subject closers); "Des Tours de Babel" (1985) is on the Benjamin and translation pages, not here |
 | 19 | [Ezequiel Di Paolo (b. 1970)](/positioning/persons/d/di-paolo/) | 3 | 2026-07-03 |  |
 | 20 | [Nelson Goodman (1906–1998)](/positioning/persons/g/goodman/) | 3 | 2026-05-15 | both critics unnamed ("Realists", "others") (closers 4) |
@@ -197,7 +197,7 @@ Linked only from other person or subject pages. Last in the cycle, or raised und
 | [David Deutsch (1953–)](/positioning/persons/d/deutsch/) | 2026-05-28 | works of Kent, Maudlin and Albert missing; supervisor Sciama against DeWitt's page (closers 2) |
 | [Bryce DeWitt (1923–2004)](/positioning/persons/d/dewitt/) | 2026-05-28 | site review A9: unlinked; hook: Wheeler–DeWitt, the timeless universe (time strand), to be linked from the subject or ring that uses it; inner product and operator ordering need a source; Deutsch "among his students" against Deutsch's page; "whether the label helped" unnamed (closers 2) |
 | [Wilhelm Dilthey (1833–1911)](/positioning/persons/d/dilthey/) | 2026-06-22 | Husserl and Gadamer on him without references (closers 3) |
-| [Paul Dirac (1902–1984)](/positioning/persons/d/dirac/) | 2026-05-27 | site review A9: unlinked; hook, to be linked from the subject or ring that uses it; the beauty quotation and "reportedly considered declining" the Nobel unsourced (closers 3) |
+| [Paul Dirac (1902–1984)](/positioning/persons/d/dirac/) | 2026-05-27 | site review A9: unlinked; hook, to be linked from the subject or ring that uses it; the beauty quotation (now cited to *Scientific American* 1963, wording unchecked) and "reportedly considered declining" the Nobel unsourced (closers 3) |
 | [Theodosius Dobzhansky (1900–1975)](/positioning/persons/d/dobzhansky/) | 2026-05-26 | evolution as change in genetic composition (evolution/biology l.16) and his defence of Teilhard (evolution/metaphysics l.32) relied on, not on his page (closers 3) |
 | [W. Ford Doolittle (1941–)](/positioning/persons/d/doolittle/) | 2026-05-28 | defenders of the tree unnamed; his objection to Gaia missing; distance from American biology unsourced (closers 3) |
 | [Umberto Eco (1932–2016)](/positioning/persons/e/eco/) | 2026-06-26 | critics unnamed (Rorty, Culler? unchecked); "everything which can be used in order to lie" (semiotics l.12) not on his page (closers 3) |
@@ -430,3 +430,26 @@ For the Newton and Galileo rows above.
 - **Saussure:** three quotations not matched in the Baskin OCR ("simultaneous groupings in several dimensions", "rules out the possibility of pronouncing two elements", "a continuous ribbon along which"), probably OCR hyphenation; check.
 - **Locke:** quotes "by convention sweet… in reality atoms and void" with an ellipsis; give it a source (DK68 B9 in Taylor's translation, as on the Democritus page) when the page is converted.
 - **Putnam:** the conceptual-relativity paragraph now ends on Putnam's 1987 reply to Davidson ("Putnam responded by distinguishing conceptual relativity … from conceptual incommensurability…"; "Conceptual relativity does not require untranslatability…"), which is unverified (Wiley blocked) and leaves a kept dispute ending on the thinker's reply (positioning-section). Verify against a lawful source (SEP "Hilary Putnam" or "Relativism") and add the other side, or cut. Found in the Davidson pilot, 2026-12-22.
+
+## From the References sweep (2026-12-22)
+
+Found while converting Key works to References; each needs the source named before the page changes. Batch P3 (d, e):
+
+- **de Broglie:** Einstein's "He has lifted a corner of the great veil" has no source (the letter to Langevin). Factual: the page says Einstein's 1905 paper gave photons momentum p = h/λ; the momentum came in 1916–17 (Einstein on radiation). Check and fix.
+- **Deleuze:** "The history of philosophy is the reproduction of philosophy itself" and "writing between the two" are unsourced (*Difference and Repetition*, tr. Patton; *Dialogues*).
+- **Dennett:** "universal acid" and "it all comes together": books not open (low priority).
+- **Derrida:** *Of Grammatology* (tr. Spivak), "of which we merely glimpse the closure. I do not say the end" and "The age of the sign is essentially theological…"; "Letter to a Japanese Friend", "Deconstruction is not a method and cannot be transformed into one" (Wood and Bernasconi, *Derrida and Différance*); the *Times* letter, "does not meet accepted standards of clarity and rigour", with its date (9 May 1992) unverified; Barry Smith's old URL for it now redirects to a spam domain.
+- **Di Paolo:** "organisms live as long as they don't die" (Di Paolo 2005) and "a new way of being embodied" (*Linguistic Bodies*): closed sources.
+- **Dilthey:** "Die Natur erklären wir, das Seelenleben verstehen wir": link to the *Ideen* (1894) entry once checked (GS V).
+- **Dirac:** "It is more important to have beauty in one's equations…" is cited to *Scientific American* (1963); the wording is unchecked.
+- **Dahl:** Schattschneider's "heavenly chorus" (*The Semisovereign People*, 1960).
+- **Eddington:** Chandrasekhar's "unbelievable" has no source (Chandrasekhar, *Eddington*, 1983).
+- **Einstein:** "I still believe in the possibility of a model of reality…" is cited to the 1933 Herbert Spencer lecture (*Philosophy of Science*, 1934); the wording is unchecked.
+- **Eldredge** (and Gould): "stasis is data" has no source (Gould and Eldredge 1977 or 1993).
+- **Empedocles:** the translations of DK31 B8 and B57 are unidentified (Inwood 2001?); once found, the translation gets its own entry.
+- **Deutsch / Everett:** constructor theory "(2013, with Chiara Marletto)", but the 2013 *Synthese* paper is by Deutsch alone.
+- **Everett:** "David Albert has challenged each of these proposals" cites a 2010 chapter against proposals that include Sebens and Carroll (2018); a direct person link may fit better.
+- **Doolittle:** Bapteste et al. (2007) is attached to "the tree is inadequate as the fundamental image"; the old gloss said the methodological argument for network-based phylogenetics. Check.
+- **Eigen:** his books *Das Spiel* (1975), *Stufen zum Leben* (1987) and *From Strange Simplicity to Complex Familiarity* (2013) left the page with Key works; the page now names only *The Hypercycle*. Restore with a sentence if a round wants them.
+- **Elsewhere:** the Wikipedia link R._Keith_Sawyer is broken on the emergence pages *The paradigm cases* and *The types*.
+

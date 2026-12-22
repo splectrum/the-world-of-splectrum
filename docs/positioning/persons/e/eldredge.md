@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-05-26
+lastmod: 2026-12-22
 title: "Niles Eldredge (1943–)"
 description: "American paleontologist: punctuated equilibrium with Gould, hierarchy theory, and macroevolution as not reducible to microevolution."
 ---
@@ -9,7 +9,7 @@ description: "American paleontologist: punctuated equilibrium with Gould, hierar
 
 # Niles Eldredge (1943–)
 
-Niles Eldredge, the paleontologist who with [Stephen Jay Gould](/positioning/persons/g/gould/) proposed the theory of punctuated equilibrium (1972), was born on 25 August 1943 in Brooklyn, New York. He took a BA from Columbia University (1965) and a PhD from Columbia (1969), working on Middle Devonian trilobites of the genus *Phacops* in eastern North America — the research programme that provided the empirical basis for punctuated equilibrium. The *Phacops* work demonstrated long periods of morphological stability within species, with change concentrated at speciation events identified by the appearance of new species with distinct eye-lens configurations.
+Niles Eldredge, the paleontologist who with [Stephen Jay Gould](#eldredge-1972) proposed the theory of punctuated equilibrium (1972), was born on 25 August 1943 in Brooklyn, New York. He took a BA from Columbia University (1965) and a PhD from Columbia (1969), working on Middle Devonian trilobites of the genus *Phacops* in eastern North America — the research programme that provided the empirical basis for punctuated equilibrium. The *Phacops* work demonstrated long periods of morphological stability within species, with change concentrated at speciation events identified by the appearance of new species with distinct eye-lens configurations.
 
 He joined the American Museum of Natural History in 1969 as an assistant curator in the Department of Invertebrates; he became curator and remained for his entire career. He also held adjunct appointments at Columbia, the City University of New York, and elsewhere. He served as chair of the AMNH invertebrate paleontology division and as a public voice for evolutionary biology and biodiversity conservation.
 
@@ -17,19 +17,19 @@ He joined the American Museum of Natural History in 1969 as an assistant curator
 
 ## Punctuated equilibrium
 
-Eldredge, N., & Gould, S. J., "Punctuated equilibria: An alternative to phyletic gradualism," in T. J. M. Schopf (Ed.), *Models in Paleobiology* (1972). The founding statement. Eldredge had developed the core observation independently in his 1971 paper "The allopatric model and phylogeny in Paleozoic invertebrates" (*Evolution* 25), which argued from his *Phacops* data that the fossil record shows species remaining stable for millions of years, with new species appearing abruptly in the stratigraphic record. The 1972 paper with Gould gave the pattern a name and a theoretical framework.
+Eldredge, N., & Gould, S. J., ["Punctuated equilibria: An alternative to phyletic gradualism,"](#eldredge-1972) in [T. J. M. Schopf](#eldredge-1972) (Ed.), *Models in Paleobiology* (1972). The founding statement. Eldredge had developed the core observation independently in his 1971 paper ["The allopatric model and phylogeny in Paleozoic invertebrates"](#eldredge-1971) (*Evolution* 25), which argued from his *Phacops* data that the fossil record shows species remaining stable for millions of years, with new species appearing abruptly in the stratigraphic record. The 1972 paper with Gould gave the pattern a name and a theoretical framework.
 
 The argument: the dominant pattern in the fossil record is stasis — morphological stability within species over most of their duration — punctuated by geologically brief episodes of change associated with speciation events. This is not an artefact of incomplete preservation. In their phrase, stasis is data. The Modern Synthesis had taught paleontologists to expect gradual, continuous change within lineages; the absence of such change was treated as a gap in the record. Eldredge and Gould argued that the absence is the signal, not the noise.
 
 The mechanism invoked was [Ernst Mayr's](/positioning/persons/m/mayr/) model of allopatric speciation in small peripheral populations. Most evolutionary change, on this account, occurs during speciation — in small, geographically isolated populations where selection and drift act rapidly. The parent species, large and stable, resists change. The paleontological result: lineages show stasis, and new forms appear without local intermediates.
 
-The initial reception was heated. The Gould person page carries the fuller treatment of the debate. Eldredge's own subsequent work emphasised that punctuated equilibrium is a pattern claim grounded in paleontological evidence, not a claim about the mechanisms of genetics or development. The pattern has been documented across many taxa; the relative prevalence of punctuational versus gradualist change remains an empirical question.
+The initial reception was heated. The Gould person page carries the fuller treatment of the debate. Eldredge's own subsequent work emphasised that punctuated equilibrium is a pattern claim grounded in paleontological evidence, not a claim about the mechanisms of genetics or development. The pattern has been documented across many taxa; the relative prevalence of punctuational versus gradualist change remains an empirical question. With colleagues he examined the mechanisms of stasis in ["The dynamics of evolutionary stasis"](#eldredge-2005) (2005); [*The Pattern of Evolution*](#eldredge-1999) (1999) sets out stasis, punctuation and their implications.
 
 ---
 
 ## Hierarchy theory
 
-Eldredge's distinctive theoretical contribution beyond punctuated equilibrium. Developed across several books — *Unfinished Synthesis* (1985), *Macroevolutionary Dynamics* (1989), *Reinventing Darwin* (1995) — and a series of papers through the 2000s. Where Gould developed punctuated equilibrium's public face and its implications for contingency and hierarchy, Eldredge pursued its empirical foundations in his own trilobite work and developed its theoretical architecture: a dual hierarchy of genealogical and ecological systems whose interaction produces the macroevolutionary patterns the fossil record preserves.
+Eldredge's distinctive theoretical contribution beyond punctuated equilibrium. Developed across several books — [*Unfinished Synthesis*](#eldredge-1985) (1985), [*Macroevolutionary Dynamics*](#eldredge-1989) (1989), [*Reinventing Darwin*](#eldredge-1995) (1995) — and a series of papers through the 2000s. Where Gould developed punctuated equilibrium's public face and its implications for contingency and hierarchy, Eldredge pursued its empirical foundations in his own trilobite work and developed its theoretical architecture: a dual hierarchy of genealogical and ecological systems whose interaction produces the macroevolutionary patterns the fossil record preserves.
 
 The core idea: the biological world is organised as two parallel hierarchies that interact but are not reducible to each other.
 
@@ -41,15 +41,15 @@ The two hierarchies are linked at the level of the organism — organisms are bo
 
 ---
 
-## Key works
+## References
 
-- Eldredge, N., "The allopatric model and phylogeny in Paleozoic invertebrates," *Evolution* 25 (1971) — the *Phacops* stasis evidence
-- Eldredge, N., & Gould, S. J., "Punctuated equilibria: An alternative to phyletic gradualism," in *Models in Paleobiology* (1972) — the founding statement
-- *Unfinished Synthesis: Biological Hierarchies and Modern Evolutionary Thought* (Oxford, 1985) — the hierarchy programme
-- *Macroevolutionary Dynamics: Species, Niches, and Adaptive Peaks* (McGraw-Hill, 1989) — the dual hierarchy formalised
-- *Reinventing Darwin: The Great Evolutionary Debate* (Wiley, 1995) — an accessible account of the post-Synthesis disputes
-- *The Pattern of Evolution* (Freeman, 1999) — stasis, punctuation, and their implications
-- Eldredge, N., et al., "The dynamics of evolutionary stasis," *Paleobiology* 31 (2005) — mechanisms of stasis
+- <span id="eldredge-1971"></span>**Eldredge, Niles** (1971). [The allopatric model and phylogeny in Paleozoic invertebrates](https://doi.org/10.1111/j.1558-5646.1971.tb01868.x). *Evolution* 25(1): 156–167.
+- <span id="eldredge-1972"></span>**Eldredge, Niles** and [Stephen Jay Gould](/positioning/persons/g/gould/) (1972). Punctuated equilibria: an alternative to phyletic gradualism. In Thomas J. M. Schopf (ed.), *Models in Paleobiology*, 82–115. San Francisco: Freeman, Cooper.
+- <span id="eldredge-1985"></span>**Eldredge, Niles** (1985). *Unfinished Synthesis: Biological Hierarchies and Modern Evolutionary Thought*. New York: Oxford University Press.
+- <span id="eldredge-1989"></span>**Eldredge, Niles** (1989). *Macroevolutionary Dynamics: Species, Niches, and Adaptive Peaks*. New York: McGraw-Hill.
+- <span id="eldredge-1995"></span>**Eldredge, Niles** (1995). *Reinventing Darwin: The Great Evolutionary Debate*. New York: John Wiley.
+- <span id="eldredge-1999"></span>**Eldredge, Niles** (1999). *The Pattern of Evolution*. New York: W. H. Freeman.
+- <span id="eldredge-2005"></span>**Eldredge, Niles**, John N. Thompson, Paul M. Brakefield, Sergey Gavrilets, David Jablonski, Jeremy B. C. Jackson, Richard E. Lenski, Bruce S. Lieberman, Mark A. McPeek and William Miller (2005). [The dynamics of evolutionary stasis](https://doi.org/10.1666/0094-8373%282005%29031%5B0133:TDOES%5D2.0.CO;2). *Paleobiology* 31(sp5): 133–145.
 
 ---
 
