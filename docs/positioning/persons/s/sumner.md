@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-10-12
+lastmod: 2026-12-22
 title: "William Graham Sumner (1840–1910)"
 description: "William Graham Sumner, American sociologist, argued for laissez-faire in evolutionary terms later called Social Darwinism and studied customs in Folkways."
 ---
@@ -9,7 +9,7 @@ description: "William Graham Sumner, American sociologist, argued for laissez-fa
 
 # William Graham Sumner (1840–1910)
 
-William Graham Sumner, the American sociologist of *Folkways* (1906), was born on 30 October 1840 in Paterson, New Jersey. His father was an English immigrant mechanic. He was educated at Yale (BA, 1863), then studied theology at Geneva, Göttingen, and Oxford. He was ordained as an Episcopal minister (1869). He was appointed professor of political and social science at Yale (1872), where he spent the rest of his career — forty years in a single department. The shift from ministry to social science was influenced by [Spencer](/positioning/persons/s/spencer/)'s *The Study of Sociology* (1873), which Sumner adopted as a textbook and which reshaped his intellectual commitments.
+William Graham Sumner, the American sociologist of [*Folkways*](#sumner-1906) (1906), was born on 30 October 1840 in Paterson, New Jersey. His father was an English immigrant mechanic. He was educated at Yale (BA, 1863), then studied theology at Geneva, Göttingen, and Oxford. He was ordained as an Episcopal minister (1869). He was appointed professor of political and social science at Yale (1872), where he spent the rest of his career — forty years in a single department. The shift from ministry to social science was influenced by [Spencer](#spencer-1873)'s *The Study of Sociology* (1873), which Sumner adopted as a textbook and which reshaped his intellectual commitments.
 
 Sumner was a popular and influential teacher — his lectures on political economy attracted hundreds of students. He was also a public controversialist: his essays on economics, tariffs, and social policy were widely read, and his defence of laissez-faire brought him into conflict with advocates of progressive reform. Yale's administration attempted to censor his use of Spencer in the classroom; Sumner resisted and won, establishing academic freedom as a principle (a fight that ironically benefited the very reformers he opposed).
 
@@ -19,21 +19,21 @@ He died on 12 April 1910 in Englewood, New Jersey.
 
 ## The laissez-faire argument
 
-*What Social Classes Owe to Each Other* (1883) is Sumner's most concentrated political statement. The argument: the "Forgotten Man" — the industrious, self-reliant middle-class citizen — is burdened by schemes to help the poor, which are paid for by his taxes and reduce his ability to provide for his own family. Government redistribution transfers resources from the competent to the incompetent, slowing the natural process by which society improves through the differential success of the capable. "The drunkard in the gutter is just where he ought to be, according to the fitness and tendency of things."
+[*What Social Classes Owe to Each Other*](#sumner-1883) (1883) is Sumner's most concentrated political statement. The argument: the "Forgotten Man" — the industrious, self-reliant middle-class citizen — is burdened by schemes to help the poor, which are paid for by his taxes and reduce his ability to provide for his own family. Government redistribution transfers resources from the competent to the incompetent, slowing the natural process by which society improves through the differential success of the capable. "A drunkard in the gutter is just where he ought to be, according to the fitness and tendency of things."
 
 The evolutionary framing is explicit. Sumner drew on Spencer's "survival of the fittest" and presented economic competition as a natural-selection mechanism: firms that serve consumers well survive; firms that do not fail. Individuals who work hard and save prosper; those who do not fall behind. Interference with this process — through tariffs, subsidies, welfare, or regulation — protects the unfit at the expense of the fit and weakens the social organism.
 
-The position was common in Gilded Age America but Sumner stated it more systematically than most. His influence on public discourse was substantial; the extent to which he influenced actual policy is debated. [Hofstadter](/positioning/persons/h/hofstadter/)'s *Social Darwinism in American Thought* (1944) placed Sumner at the centre of the Social Darwinist tradition; subsequent historians (particularly [Robert Bannister](https://en.wikipedia.org/wiki/Robert_C._Bannister)) have argued that Hofstadter's framing overstates the coherence of "Social Darwinism" as a movement and oversimplifies Sumner's own views.
+The position was common in Gilded Age America but Sumner stated it more systematically than most. His influence on public discourse was substantial; the extent to which he influenced actual policy is debated. [Hofstadter](#hofstadter-1944)'s *Social Darwinism in American Thought* (1944) placed Sumner at the centre of the Social Darwinist tradition; subsequent historians (particularly [Robert Bannister](https://en.wikipedia.org/wiki/Robert_C._Bannister)) have argued that Hofstadter's framing overstates the coherence of "Social Darwinism" as a movement and oversimplifies Sumner's own views.
 
 ---
 
 ## Folkways
 
-*Folkways: A Study of the Sociological Importance of Usages, Manners, Customs, Mores, and Morals* (1906) is Sumner's major sociological work and has had a longer scholarly afterlife than his political economy. The argument: social behaviour is governed not by rational calculation or moral principle but by folkways — habits, customs, and conventions that arise spontaneously, are transmitted through imitation and socialisation, and acquire the force of moral obligation ("mores") through long practice.
+[*Folkways: A Study of the Sociological Importance of Usages, Manners, Customs, Mores, and Morals*](#sumner-1906) (1906) is Sumner's major sociological work and has had a longer scholarly afterlife than his political economy. The argument: social behaviour is governed not by rational calculation or moral principle but by folkways — habits, customs, and conventions that arise spontaneously, are transmitted through imitation and socialisation, and acquire the force of moral obligation ("mores") through long practice.
 
 Folkways are not chosen; they evolve. They arise from the need to satisfy basic interests (hunger, sex, vanity, fear), and they persist because they work — or because they have acquired institutional backing that protects them from challenge. Sumner distinguished folkways (customary practices) from mores (practices invested with moral authority) and argued that the mores of a society are not derivable from universal moral principles but are products of the society's particular history.
 
-The concept of ethnocentrism — the tendency of every group to regard its own customs as natural and superior — is Sumner's coinage, introduced in *Folkways*. The term has become standard in sociology and anthropology, independent of its original theoretical context.
+The concept of ethnocentrism — the tendency of every group to regard its own customs as natural and superior — is Sumner's coinage, introduced in *Folkways*. The term has become standard in sociology and anthropology, independent of its original theoretical context. [*The Science of Society*](#sumner-1927) (4 vols, 1927), with [Albert Galloway Keller](#sumner-1927), appeared posthumously.
 
 ---
 
@@ -47,11 +47,13 @@ The historical reputation is shaped by Hofstadter's framing, which placed Sumner
 
 ---
 
-## Key works
+## References
 
-- *What Social Classes Owe to Each Other* (Harper, 1883) — the laissez-faire argument, the Forgotten Man
-- *Folkways: A Study of the Sociological Importance of Usages, Manners, Customs, Mores, and Morals* (Ginn, 1906) — folkways, mores, ethnocentrism
-- *The Science of Society* (4 vols., Yale, 1927, posthumous; with Albert Galloway Keller) — the systematic sociology
+- <span id="hofstadter-1944"></span>**[Hofstadter, Richard](/positioning/persons/h/hofstadter/)** (1944). *Social Darwinism in American Thought, 1860–1915*. Philadelphia: University of Pennsylvania Press (revised edition, Boston: Beacon Press, 1955).
+- <span id="spencer-1873"></span>**[Spencer, Herbert](/positioning/persons/s/spencer/)** (1873). *The Study of Sociology*. London.
+- <span id="sumner-1883"></span>**Sumner, William Graham** (1883). [*What Social Classes Owe to Each Other*](https://archive.org/details/whatsocialclasse00sumnrich). New York: Harper & Brothers.
+- <span id="sumner-1906"></span>**Sumner, William Graham** (1906). [*Folkways: A Study of the Sociological Importance of Usages, Manners, Customs, Mores, and Morals*](https://archive.org/details/folkwaysstudyofssumn). Boston: Ginn.
+- <span id="sumner-1927"></span>**Sumner, William Graham** and Albert Galloway Keller (1927). *The Science of Society*, 4 vols. New Haven: Yale University Press.
 
 ---
 

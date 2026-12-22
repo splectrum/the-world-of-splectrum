@@ -310,7 +310,7 @@ Linked only from other person or subject pages. Last in the cycle, or raised und
 | [Elliott Sober (1948–)](/positioning/persons/s/sober/) | 2026-05-28 | "too permissive" critics and those on human groups unnamed; his rejection of Fodor's argument (fodor l.54) missing; green-beetle example to check (closers 8) |
 | [Ricard Solé (1962–)](/positioning/persons/s/sole/) | 2026-05-28 | site review A9: unlinked; hook: liquid brains (cognition, complexity), to be linked from the subject or ring that uses it |
 | [Oswald Spengler (1880–1936)](/positioning/persons/s/spengler/) | 2026-09-30 |  |
-| [Dan Sperber (1942–)](/positioning/persons/s/sperber/) | 2026-05-28 | Buskell 2019 to read; *Le symbolisme en général* 1974?; *The Enigma of Reason* is Mercier and Sperber (closers 8) |
+| [Dan Sperber (1942–)](/positioning/persons/s/sperber/) | 2026-05-28 | Buskell 2019 to read (closers 8) |
 | [G. Ledyard Stebbins (1906–2000)](/positioning/persons/s/stebbins/) | 2026-05-27 | Doolittle's claim goes further than doolittle.md; "implicitly relied on" is page voice; Colgate from 1931 or 1932 (closers 8) |
 | [William Graham Sumner (1840–1910)](/positioning/persons/s/sumner/) | 2026-10-12 |  |
 | [John Tooby (1952–2023)](/positioning/persons/t/tooby/) | 2026-05-28 | straw-man challengers unnamed (same on pinker); reply to Fodor unsourced; place of death not confirmed, left out (closers 8) |
@@ -362,7 +362,6 @@ Backing gaps and source checks the sweep turned up; for each person's round, or 
 - **Wong**: the SEP link on the name is the moral-relativism entry, not one on Wong.
 - **Spinoza**: "Fichte took this and made it dynamic" (determination is negation); `fichte.md` says nothing of it.
 - **Simpson**: Arizona "after retirement from Harvard" (1967–82) against Harvard (1959–70).
-- **Sumner**: "The drunkard in the gutter…", wording at source ("A drunkard"?).
 - **Sperber**: the present and past tenses of his posts are the sweep's; currency to check.
 - **Watson, Skinner**: the Britannica links on the names return 403 to scripts; check in a browser.
 
@@ -609,4 +608,22 @@ Batch P12 (w, z):
 - **Walker:** "Time is an object" is Aeon's headline; the entry here, on Cronin and on three assembly-theory pages uses the page title "Time is not an illusion. It's an object with physical size"; unify.
 - **Names that cite a work the page does not name:** Wallace (van Wyhe, Costa; Berry's "a prisoner of scientific parentheses"); Williams (Fisher's and Haldane's scepticism); Wright (the Dobzhansky–Wright *Genetics of Natural Populations* papers); Wilson (D. S.) (Frank and Gardner, Heath, West and Gardner); Woese (Crick's "frozen accident", Doolittle); Wolfram (Gorard); Wolpert (the physical limits of inference); Wong (Williams on relativism).
 - **Left the page with Key works** (nothing relies on them): Walker's Long Now talk (2025, kept on the development page); Wong's *Moral Relativism and Chinese Philosophy* (2014, edited by Xiao and Huang, not Wong); Ziporyn's translation (2020); "Victorian bestseller".
+
+Batch P10 (s):
+
+- **Sartre:** "Every philosophy is practical…" is attributed to the IEP but is not in its Sartre articles (Onof, Heter) and has no entry; the Barnes quotations ("Husserl can not escape solipsism…", "We encounter the Other…", "indispensable mediator", "Conflict is the original meaning…") and "Man is nothing else but what he makes of himself" are unchecked.
+- **Schiller:** the *Letters* entry names the Gutenberg translation, but only "Man only plays…" is in it; "the way to the head must lie through the heart", "If we are to solve the political problem in practice…" (rearranged? Gutenberg: "to arrive at a solution even in the political problem, the road of aesthetics must be pursued, because it is through beauty that we arrive at freedom"), "produces no particular result whatsoever…", "Eternally chained…" and "a few chosen circles" look like Snell (1954): name the translation quoted. Also unchecked: "infinite determinability", "might simply be actions of inner instinct", the closer's "independent from truth" and "truth lives on in the illusion of art"; Marx's "abstract declaimers" has no source; Rancière's aesthetic regime names no work; "has been called circular" is unattributed.
+- **Schleiermacher:** the linked 1816 printing spells "Uebersetzens"; the body's "Uebersezens" and "Übersezer" follow another printing: name it, or align with the scan. "understand the discourse just as well as and then better than its author", "the sense and taste for the infinite" and Gadamer's "psychologised" are unchecked.
+- **Schopenhauer:** "pure, will-less subject of knowing" and "Music is as immediate an objectification…" are in Payne's wording; unchecked.
+- **Spencer:** the page quotes "The Fourteenth Amendment…" (Holmes, 1905); the linked Cornell text reads "The 14th Amendment"; check the Library of Congress print. "Recent scholarship (Francis, Offer)" names no works.
+- **Śaṅkara:** the *Upadeśasāhasrī* as the most reliably attributed treatise: on whose authority (Mayeda?).
+- **Schleicher:** Saussure's "a fourth natural kingdom" (Baskin) is unchecked. **Schumpeter:** "revolutionises" is probably "revolutionizes" in the original; Baumol names no work.
+- **Shannon:** Gardner's "possibly the most important… master's thesis", the Robert Price interview "in 1985" and Wiener's wartime report have no source.
+- **Schrödinger:** the Crick quotation has no source. **Smolin:** the Unger–Smolin preface quotations are unchecked; Rovelli–Smolin (1988, 1995) name no works.
+- **Simard:** the "wood wide web" *Nature* (1997) news piece is unidentified.
+- **Sen:** "the battered slave…" (Tanner lecture) and "No famine has ever taken place…" are unchecked.
+- **Stein:** the English empathy quotations (tr. Waltraut Stein) are unchecked; the Jahrbuch volumes 5 and 7 were user uploads of whole volumes with other authors and are unlinked.
+- **Stengers:** the "Cosmopolitical Proposal" and *Another Science is Possible* quotations and the "thirty years" publisher blurb are unchecked.
+- **Names that cite a work the page does not name:** Sober (Frank and Gardner); Sumner (Bannister, Ward).
+- **Left the page with Key works** (nothing relies on them): Śaṅkara's list of ten Upaniṣads; Sartre, *The Words*; Schrödinger, *Nature and the Greeks*; Sebeok, *The Sign & Its Masters*, *Global Semiotics*; Sober, "The Two Faces of Fitness"; Schiller's annotations on *Wallenstein* and *William Tell*; Smith's "free trade"; Spinoza's "critique of scriptural authority".
 

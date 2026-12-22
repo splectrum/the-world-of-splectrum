@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-16
+lastmod: 2026-12-22
 title: "Suzanne Simard (1960–)"
 description: "Suzanne Simard, Canadian forest ecologist, studies the mycorrhizal fungal networks between trees, popularly the 'wood wide web'."
 ---
@@ -13,7 +13,7 @@ Suzanne Simard, the forest ecologist of mycorrhizal networks, was born in 1960 i
 
 Simard's career trajectory — from ministry forester to academic researcher — is relevant: her questions arose from practical forestry experience (why do planted seedlings fail in clear-cuts but thrive in mixed forests?) rather than from purely theoretical concerns. The practical origin gave her work a policy dimension from the start: if forests are cooperative networks rather than collections of individual competitors, then forestry practices (clear-cutting, monoculture plantations, removal of "weed" species) that destroy the network are counterproductive.
 
-*Finding the Mother Tree: Discovering the Wisdom of the Forest* (2021) — her memoir — brought the research to a general audience and became a bestseller. The book is personal as well as scientific: it interweaves the forest-ecology research with Simard's family history, her experience as a woman in a male-dominated field, and her cancer diagnosis.
+[*Finding the Mother Tree: Discovering the Wisdom of the Forest*](#simard-2021) (2021) — her memoir — brought the research to a general audience and became a bestseller. The book is personal as well as scientific: it interweaves the forest-ecology research with Simard's family history, her experience as a woman in a male-dominated field, and her cancer diagnosis.
 
 ---
 
@@ -21,15 +21,15 @@ Simard's career trajectory — from ministry forester to academic researcher —
 
 **Mycorrhizal networks.** Most trees form symbiotic relationships with mycorrhizal fungi: the fungal hyphae colonise the tree's root tips, extending the root system's reach into the soil and providing the tree with water and mineral nutrients in exchange for sugars (photosynthetic carbon). Simard's contribution was to show that these fungal networks connect multiple trees: the same fungal mycelium can link the roots of different trees, sometimes of different species, creating an underground network through which resources flow. The finding challenged the prevailing model of forest ecology, which treated trees as individual competitors for light, water, and soil nutrients. Simard's work suggests that forests are cooperative systems as much as competitive ones — that the underground network functions as a kind of communal infrastructure through which resources and chemical signals are shared.
 
-**Carbon transfer between trees.** Simard's key experiments (published in [*Nature*](https://en.wikipedia.org/wiki/Nature_(journal)), 1997) used carbon isotopes to trace the movement of carbon between trees. She labelled one tree with ¹³C and an adjacent tree with ¹⁴C, and measured the movement of each isotope. Carbon moved in both directions — from birch to fir and from fir to birch — and the authors took the small uptake by cedar seedlings without the shared fungi as "suggesting that carbon transfer … is primarily through the direct hyphal pathway". The transfer was net: more carbon flowed from the tree in sunlight (with surplus photosynthate) to the tree in shade (with a deficit). The authors concluded that "source–sink relationships regulate such carbon transfer under field conditions". The popular label "wood wide web" (coined by *Nature* in a 1997 news piece on Simard's work) captured the public imagination.
+**Carbon transfer between trees.** Simard's key experiments (published in [*Nature*, 1997](#simard-1997)) used carbon isotopes to trace the movement of carbon between trees. She labelled one tree with ¹³C and an adjacent tree with ¹⁴C, and measured the movement of each isotope. Carbon moved in both directions — from birch to fir and from fir to birch — and the authors took the small uptake by cedar seedlings without the shared fungi as "suggesting that carbon transfer … is primarily through the direct hyphal pathway". The transfer was net: more carbon flowed from the tree in sunlight (with surplus photosynthate) to the tree in shade (with a deficit). The authors concluded that "source–sink relationships regulate such carbon transfer under field conditions". The popular label "wood wide web" (coined by *Nature* in a 1997 news piece on Simard's work) captured the public imagination.
 
-**Mother trees.** Simard's later work documented that large, established trees ("hub trees" or "mother trees") are disproportionately connected in the mycorrhizal network — they have more fungal connections, to more neighbours, than smaller or younger trees. On Simard's account, mother trees preferentially support their own seedlings and increase resource transfer to neighbours under stress (drought, disease, defoliation). A dying mother tree, on her account, transfers carbon and defence signals to its neighbours, apparently investing its remaining resources in the surrounding network.
+**Mother trees.** Simard's [later work](#simard-2009) documented that large, established trees ("hub trees" or "mother trees") are disproportionately connected in the mycorrhizal network — they have more fungal connections, to more neighbours, than smaller or younger trees. On Simard's account, mother trees preferentially support their own seedlings and increase resource transfer to neighbours under stress (drought, disease, defoliation). A dying mother tree, on her account, transfers carbon and defence signals to its neighbours, apparently investing its remaining resources in the surrounding network.
 
 ---
 
 ## Where Simard stops
 
-The "wood wide web" framing — forests as cooperative networks of trees sharing resources through a fungal internet — has been criticised as anthropomorphic and oversimplified. Justine Karst, Melanie Jones and Jason Hoeksema published a review of the field studies and of how they have been cited (2023), arguing that the claims that the networks are widespread and that resources moved through them increase seedling performance are "insufficiently supported", and that the mother-tree claim "has no peer-reviewed, published evidence". The isotope-tracer experiments demonstrate that carbon moves between trees, but the quantity transferred may be too small to affect the recipient tree's growth or survival. Whether the transfer is "sharing" (intentional, cooperative) or a by-product of the fungal network's own metabolism (the fungi move carbon for their own purposes, and some reaches neighbouring trees as a side effect) is not resolved by the experimental evidence.
+The "wood wide web" framing — forests as cooperative networks of trees sharing resources through a fungal internet — has been criticised as anthropomorphic and oversimplified. [Justine Karst, Melanie Jones and Jason Hoeksema](#karst-2023) published a review of the field studies and of how they have been cited (2023), arguing that the claims that the networks are widespread and that resources moved through them increase seedling performance are "insufficiently supported", and that the mother-tree claim "has no peer-reviewed, published evidence". The isotope-tracer experiments demonstrate that carbon moves between trees, but the quantity transferred may be too small to affect the recipient tree's growth or survival. Whether the transfer is "sharing" (intentional, cooperative) or a by-product of the fungal network's own metabolism (the fungi move carbon for their own purposes, and some reaches neighbouring trees as a side effect) is not resolved by the experimental evidence.
 
 The "mother tree" concept has been pressed on its teleological language. Simard describes mother trees as "nurturing" their offspring and "investing" in the network — language that implies intention and purpose. Whether trees are agents with something analogous to purpose, or whether the patterns of resource transfer are better described as evolved responses to environmental signals without any agentive character, is a philosophical question that the ecology cannot settle. The popular reception has tended toward the agentive reading; the scientific community is more cautious.
 
@@ -37,12 +37,12 @@ The forestry policy implications — that clear-cutting and monoculture plantati
 
 ---
 
-## Key works
+## References
 
-- Simard, S. W., D. A. Perry, M. D. Jones, D. D. Myrold, D. M. Durall, and R. Molina, "Net transfer of carbon between ectomycorrhizal tree species in the field," *Nature* 388 (1997) — the carbon-transfer experiment
-- Simard, S. W., "The foundational role of mycorrhizal networks in self-organization of interior Douglas-fir forests," *Forest Ecology and Management* 258 (2009) — mother trees and network structure
-- Simard, S. W., *Finding the Mother Tree: Discovering the Wisdom of the Forest* (Knopf, 2021) — the memoir and popular account
-- Karst, J., M. D. Jones, and J. D. Hoeksema, "Positive citation bias and overinterpreted results lead to misinformation on common mycorrhizal networks in forests," *Nature Ecology & Evolution* 7 (2023): 501–511 — the critique
+- <span id="karst-2023"></span>**Karst, Justine**, Melanie D. Jones and Jason D. Hoeksema (2023). [Positive citation bias and overinterpreted results lead to misinformation on common mycorrhizal networks in forests](https://doi.org/10.1038/s41559-023-01986-1). *Nature Ecology & Evolution* 7(4): 501–511.
+- <span id="simard-1997"></span>**Simard, Suzanne W.**, David A. Perry, Melanie D. Jones, David D. Myrold, Daniel M. Durall and Randy Molina (1997). [Net transfer of carbon between ectomycorrhizal tree species in the field](https://doi.org/10.1038/41557). *Nature* 388(6642): 579–582.
+- <span id="simard-2009"></span>**Simard, Suzanne W.** (2009). [The foundational role of mycorrhizal networks in self-organization of interior Douglas-fir forests](https://doi.org/10.1016/j.foreco.2009.05.001). *Forest Ecology and Management* 258: S95–S107.
+- <span id="simard-2021"></span>**Simard, Suzanne** (2021). *Finding the Mother Tree: Discovering the Wisdom of the Forest*. New York: Knopf.
 
 ---
 
