@@ -32,7 +32,7 @@ The field's evidence base is uneven.
 
 ## The dispute
 
-Whether any of this is *cognition* is the field's standing argument. Adams and Aizawa's line: cognition requires a "mark of the cognitive" — intrinsic, non-derived content — and without one, attribution inflates until the word picks out nothing. The deflationary reading grants every behaviour and denies the vocabulary: "memory," "decision" and "learning" as metaphors for adaptation chemistry, with the burden on the field to show the cognitive vocabulary buys predictions the chemistry alone does not. The field's answers vary by author — Lyon's is that the biogenic toolkit operationalises the terms; Levin's is that the question is an engineering one, answered by whichever level of description yields prediction and control. The dispute is live, and it is the same definitional question the word meets everywhere: if a cell or a colony does this, is it cognition or metaphor?
+Whether any of this is *cognition* is the field's standing argument. [Fred Adams and Ken Aizawa](#adams-2001)'s line (2001), argued against the extended mind and carried over to basal cognition: cognition requires a mark of the cognitive, first of all that "cognitive states must involve intrinsic, non-derived content", and without one, attribution inflates until the word picks out nothing. The deflationary reading grants every behaviour and denies the vocabulary: "memory," "decision" and "learning" as metaphors for adaptation chemistry, with the burden on the field to show the cognitive vocabulary buys predictions the chemistry alone does not. The field's answers vary by author — Lyon's is that the biogenic toolkit operationalises the terms; Levin's is that the question is an engineering one, answered by whichever level of description yields prediction and control. The dispute is live, and it is the same definitional question the word meets everywhere: if a cell or a colony does this, is it cognition or metaphor?
 
 ## Adjacencies
 
@@ -40,6 +40,7 @@ The field's conceptual ancestry runs through [Maturana](/positioning/persons/m/m
 
 ## References
 
+- <span id="adams-2001"></span>**[Adams, Fred](https://en.wikipedia.org/wiki/Frederick_Adams_(philosopher))** and Ken Aizawa (2001). [The bounds of cognition](https://doi.org/10.1080/09515080120033571). *Philosophical Psychology* 14(1): 43–64. Quoted as in Shapiro, Spaulding and Dove (2026).
 - <span id="dexter-2019"></span>**Dexter, Joseph P.**, Sudhakaran Prabakaran and Jeremy Gunawardena (2019). [A complex hierarchy of avoidance behaviors in a single-cell eukaryote](https://doi.org/10.1016/j.cub.2019.10.059). *Current Biology* 29(24): 4323–4329.e2.
 - <span id="gagliano-2014"></span>**[Gagliano, Monica](https://en.wikipedia.org/wiki/Monica_Gagliano)**, Michael Renton, Martial Depczynski and [Stefano Mancuso](https://en.wikipedia.org/wiki/Stefano_Mancuso) (2014). [Experience teaches plants to learn faster and forget slower in environments where it matters](https://doi.org/10.1007/s00442-013-2873-7). *Oecologia* 175(1): 63–72.
 - <span id="gagliano-2016"></span>**[Gagliano, Monica](https://en.wikipedia.org/wiki/Monica_Gagliano)**, Vladyslav V. Vyazovskiy, Alexander A. Borbély, Mavra Grimonprez and Martial Depczynski (2016). [Learning by association in plants](https://doi.org/10.1038/srep38427). *Scientific Reports* 6: 38427.
@@ -50,6 +51,7 @@ The field's conceptual ancestry runs through [Maturana](/positioning/persons/m/m
 - <span id="markel-2020"></span>**Markel, Kasey** (2020). [Lack of evidence for associative learning in pea plants](https://doi.org/10.7554/eLife.57614). *eLife* 9: e57614.
 - <span id="nakagaki-2000"></span>**Nakagaki, Toshiyuki**, Hiroyasu Yamada and Ágota Tóth (2000). [Maze-solving by an amoeboid organism](https://doi.org/10.1038/35035159). *Nature* 407(6803): 470.
 - <span id="saigusa-2008"></span>**Saigusa, Tetsu**, Atsushi Tero, Toshiyuki Nakagaki and [Yoshiki Kuramoto](https://en.wikipedia.org/wiki/Yoshiki_Kuramoto) (2008). [Amoebae anticipate periodic events](https://doi.org/10.1103/PhysRevLett.100.018101). *Physical Review Letters* 100(1): 018101.
+- <span id="shapiro-2026"></span>**Shapiro, Lawrence**, Shannon Spaulding and Guy Dove (2026). [Embodied cognition](https://plato.stanford.edu/entries/embodied-cognition/). *Stanford Encyclopedia of Philosophy* (first published 25 June 2021; substantive revision 21 November 2026).
 - <span id="tero-2010"></span>**Tero, Atsushi**, Seiji Takagi, Tetsu Saigusa, Kentaro Ito, Dan P. Bebber, Mark D. Fricker, Kenji Yumiki, Ryo Kobayashi and Toshiyuki Nakagaki (2010). [Rules for biologically inspired adaptive network design](https://doi.org/10.1126/science.1177894). *Science* 327(5964): 439–442.
 
 ---

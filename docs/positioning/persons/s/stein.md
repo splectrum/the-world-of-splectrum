@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-11-21
+lastmod: 2026-12-23
 title: "Edith Stein (1891–1942)"
 description: "Edith Stein's phenomenology of empathy: the experience of another's consciousness, a we that keeps the I, and empathy as the ground of a shared world."
 ---
@@ -15,7 +15,7 @@ description: "Edith Stein's phenomenology of empathy: the experience of another'
 
 ## Key concepts
 
-**Empathy as experience.** Empathy (*Einfühlung*) is, in [Waltraut Stein's translation](#stein-1917), "a kind of act of perceiving sui generis": "the experience of foreign consciousness in general". It is not my own experience copied onto another, and not a conclusion drawn from behaviour. What makes it distinct is its double structure: "Empathy in our strictly defined sense as the experience of foreign consciousness can only be the non-primordial experience which announces a primordial one." I live the empathising act now and originally; what it gives me, the other's joy or pain, is lived originally only by the other.
+**Empathy as experience.** Empathy (*Einfühlung*) is, in [Waltraut Stein's translation](#stein-1917), "a kind of act of perceiving sui generis": "the experience of foreign consciousness in general". It is not my own experience copied onto another, and not a conclusion drawn from behaviour. What makes it distinct is its double structure: "Empathy in our strictly defined sense as the experience of foreign consciousness can only be the non-primordial experience which announces a primordial one." I live the empathising act now and originally; what it gives me, the other's joy or pain, is lived originally only by the other. In the dissertation, [Thomas Szanto and Dermot Moran](#szanto-2024) report, she "reviews critically" the accounts of empathy of Theodor Lipps, [Wilhelm Dilthey](/positioning/persons/d/dilthey/) and [Max Scheler](/positioning/persons/s/scheler/), whose lectures at Göttingen she had attended and which "left a deep impression".
 
 **The we that keeps the I.** Shared experience does not abolish the individual. Asking whether, in feeling together, the barriers between one "I" and another break down, Stein answers: "Not entirely… from the 'I' and 'you' arises the 'we' as a subject of a higher level." The shared feeling is richer than any single one — "we empathically enrich our feeling so that 'we' now feel a different joy from 'I,' 'you,' and 'he' in isolation" — and yet "'I,' 'you,' and 'he' are retained in 'we'."
 

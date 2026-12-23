@@ -14,7 +14,7 @@ summary: "Process philosophy is the tradition that takes becoming as primary ove
 
 {% include subject-summary.html %}
 
-Its foil is the mainstream Western tradition from [Parmenides](/positioning/persons/p/parmenides/) onward, which sought the unchanging behind the changing.
+Its foil is what [Johanna Seibt](#seibt-2022) calls "substance metaphysics", "the dominant research paradigm in the history of Western philosophy since Aristotle", which proceeds from an intuition she has [Parmenides](/positioning/persons/p/parmenides/) first formulate: "that being should be thought of as simple, hence as internally undifferentiated and unchangeable".
 
 ---
 
@@ -82,5 +82,6 @@ Whitehead's slow uptake in mainstream analytic philosophy through the mid-twenti
 - <span id="deleuze-1988"></span>**[Deleuze, Gilles](/positioning/persons/d/deleuze/)** (1988). *Le Pli: Leibniz et le baroque*. Paris: Éditions de Minuit. English: *The Fold: Leibniz and the Baroque*, tr. Tom Conley. Minneapolis: University of Minnesota Press, 1993.
 - <span id="huxley-1923"></span>**[Huxley, Julian](/positioning/persons/h/huxley-j/)** (1923). [*Essays of a Biologist*](https://archive.org/details/essaysofbiologis00huxl_0). New York: Knopf.
 - <span id="russell-1912"></span>**[Russell, Bertrand](/positioning/persons/r/russell/)** (1912). [The philosophy of Bergson](https://doi.org/10.5840/monist191222324). *The Monist* 22(3): 321–347.
+- <span id="seibt-2022"></span>**Seibt, Johanna** (2022). [Process philosophy](https://plato.stanford.edu/entries/process-philosophy/). *Stanford Encyclopedia of Philosophy* (first published 15 October 2012; substantive revision 26 May 2022).
 
 See also: [Autopoiesis](/positioning/subjects/a/autopoiesis/) · [German idealism](/positioning/subjects/g/german-idealism/) · [Phenomenology](/positioning/subjects/p/phenomenology/) · [Pragmatism](/positioning/subjects/p/pragmatism/)

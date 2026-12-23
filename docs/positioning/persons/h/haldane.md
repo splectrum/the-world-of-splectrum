@@ -33,7 +33,7 @@ Where Fisher's approach was synthetic (the fundamental theorem, the overall arch
 
 Haldane's biochemical work includes the Briggs-Haldane derivation of enzyme kinetics ([1925](#briggs-1925), with [George Edward Briggs](#briggs-1925)) — a refinement of the Michaelis-Menten equation that introduced the steady-state assumption and remains the standard treatment in biochemistry textbooks.
 
-His 1929 essay ["The origin of life"](#haldane-1929) proposed, independently of [Alexander Oparin](/positioning/persons/o/oparin/), that life originated in a "hot dilute soup" of organic compounds in the early oceans — reduced by the absence of atmospheric oxygen and energised by ultraviolet radiation. The Oparin-Haldane hypothesis defined the research programme on prebiotic chemistry for decades and motivated the Miller-Urey experiment (1953).
+His 1929 essay ["The origin of life"](#haldane-1929) proposed, independently of [Alexander Oparin](/positioning/persons/o/oparin/), that life originated in a "hot dilute soup" of organic compounds in the early oceans — reduced by the absence of atmospheric oxygen and energised by ultraviolet radiation. In [Carlos Mariscal](#mariscal-2026)'s account the two men "separately proposed hypotheses for life's origin", and "As a graduate student in the 1950s, Stanley Miller tested the proposal" ([Miller](#miller-1953), 1953).
 
 In the essay ["What is Life?"](#haldane-1949) (1949) he opened with "I am not going to answer this question", then described life as "essentially a pattern of chemical happenings" that begets a similar pattern, as a flame does, but regulates itself as a flame does not. A full description in these terms would reduce life to mechanism, which he believed impossible.
 
@@ -65,6 +65,8 @@ His popular science writing — [*Daedalus*](#haldane-1924b) (1924), [*Possible 
 - <span id="haldane-1932"></span>**Haldane, J. B. S.** (1932). *The Causes of Evolution*. London: Longmans, Green.
 - <span id="haldane-1949"></span>**Haldane, J. B. S.** (1949). What is life? In *What is Life?* London: Lindsay Drummond.
 - <span id="haldane-1957"></span>**Haldane, J. B. S.** (1957). [The cost of natural selection](https://doi.org/10.1007/BF02984069). *Journal of Genetics* 55(3): 511–524.
+- <span id="mariscal-2026"></span>**Mariscal, Carlos** (2026). [Life](https://plato.stanford.edu/entries/life/). *Stanford Encyclopedia of Philosophy* (first published 30 November 2021; substantive revision 23 January 2026).
+- <span id="miller-1953"></span>**[Miller, Stanley L.](https://en.wikipedia.org/wiki/Stanley_Miller)** (1953). [A production of amino acids under possible primitive earth conditions](https://doi.org/10.1126/science.117.3046.528). *Science* 117(3046): 528–529.
 
 ---
 

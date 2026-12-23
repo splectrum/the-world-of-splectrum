@@ -62,7 +62,7 @@ From within, [Alfred Schutz](#schutz-1957) surmised that intersubjectivity is no
 
 ## Persons
 
-[Husserl](/positioning/persons/h/husserl/) · [Heidegger](/positioning/persons/h/heidegger/) · [Merleau-Ponty](/positioning/persons/m/merleau-ponty/) · [Sartre](/positioning/persons/s/sartre/) · [Jonas](/positioning/persons/j/jonas/) · [Levinas](/positioning/persons/l/levinas/) · [Stein](/positioning/persons/s/stein/) · [Henry](/positioning/persons/h/henry/) · [Zahavi](/positioning/persons/z/zahavi/)
+[Husserl](/positioning/persons/h/husserl/) · [Heidegger](/positioning/persons/h/heidegger/) · [Merleau-Ponty](/positioning/persons/m/merleau-ponty/) · [Sartre](/positioning/persons/s/sartre/) · [Jonas](/positioning/persons/j/jonas/) · [Levinas](/positioning/persons/l/levinas/) · [Stein](/positioning/persons/s/stein/) · [Scheler](/positioning/persons/s/scheler/) · [Schutz](/positioning/persons/s/schutz/) · [Henry](/positioning/persons/h/henry/) · [Zahavi](/positioning/persons/z/zahavi/)
 
 ## References
 

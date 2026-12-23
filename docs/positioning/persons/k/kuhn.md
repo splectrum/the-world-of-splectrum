@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-16
+lastmod: 2026-12-23
 title: "Thomas Kuhn (1922–1996)"
 description: "Kuhn argued that science alternates between normal puzzle-solving and revolutionary paradigm shifts — incommensurability, not cumulative progress."
 ---
@@ -17,7 +17,7 @@ Against the picture of steady cumulative progress, Kuhn argued that science alte
 
 ## Key concepts
 
-**Paradigms.** The shared framework — theories, methods, standards, exemplary results — that defines a scientific community at a given time. A paradigm is not just a theory; it is the entire way of seeing, questioning, and practising that makes normal science possible. It is learned from examples and practice more than from rules; [Michael Polanyi](#polanyi-1958), Kuhn noted, had "brilliantly developed a very similar theme" in his account of tacit knowledge ([*The Structure of Scientific Revolutions*](#kuhn-1962), 1962, p. 44).
+**Paradigms.** The shared framework — theories, methods, standards, exemplary results — that defines a scientific community at a given time. A paradigm is not just a theory; it is the entire way of seeing, questioning, and practising that makes normal science possible. It is learned from examples and practice more than from rules; [Michael Polanyi](#polanyi-1958), Kuhn noted, had "brilliantly developed a very similar theme" in his account of tacit knowledge ([*The Structure of Scientific Revolutions*](#kuhn-1962), 1962, p. 44). In the same [book](#kuhn-1962)'s preface Kuhn names [Ludwik Fleck](#fleck-1935)'s monograph of 1935, "an essay that anticipates many of my own ideas", which, with a remark of Francis X. Sutton's, made him "realize that those ideas might require to be set in the sociology of the scientific community"; asked in his [foreword](#kuhn-1979) to its translation (1979) what he took from Fleck, he could "only respond that I am almost totally uncertain". How readers weigh the debt is told under [Fleck](/positioning/persons/f/fleck/).
 
 **Normal science.** The everyday work of science: solving puzzles within the paradigm. Normal science does not aim to produce novelty — it aims to articulate and extend what the paradigm already provides. Anomalies are set aside, not celebrated. Most science, most of the time, is normal science. Against [Popper](/positioning/persons/p/popper/), Kuhn found the mark of science here: "it is normal science, in which Sir Karl's sort of testing does not occur, rather than extraordinary science which most nearly distinguishes science from other enterprises" (as the [*Stanford Encyclopedia*](#hansson-2025) quotes him).
 
@@ -34,10 +34,12 @@ Against the picture of steady cumulative progress, Kuhn argued that science alte
 ## References
 
 - <span id="feyerabend-1962"></span>**[Feyerabend, Paul](/positioning/persons/f/feyerabend/)** (1962). [Explanation, reduction, and empiricism](https://hdl.handle.net/11299/184633). In Herbert Feigl and Grover Maxwell (eds), *Scientific Explanation, Space, and Time* (Minnesota Studies in the Philosophy of Science 3), 28–97. Minneapolis: University of Minnesota Press.
+- <span id="fleck-1935"></span>**[Fleck, Ludwik](/positioning/persons/f/fleck/)** (1935). *Entstehung und Entwicklung einer wissenschaftlichen Tatsache: Einführung in die Lehre vom Denkstil und Denkkollektiv*. Basel: Benno Schwabe. Reissued, ed. Lothar Schäfer and Thomas Schnelle, [Frankfurt am Main: Suhrkamp, 1980](https://archive.org/details/entstehungundent0000flec). English: [*Genesis and Development of a Scientific Fact*](https://archive.org/details/genesisdevelopme0000flec), tr. Fred Bradley and Thaddeus J. Trenn, ed. Thaddeus J. Trenn and [Robert K. Merton](https://en.wikipedia.org/wiki/Robert_K._Merton). Chicago: University of Chicago Press, 1979.
 - <span id="hansson-2025"></span>**[Hansson, Sven Ove](https://en.wikipedia.org/wiki/Sven_Ove_Hansson)** (2025). [Science and pseudo-science](https://plato.stanford.edu/entries/pseudo-science/). *Stanford Encyclopedia of Philosophy* (first published 3 September 2008; substantive revision 28 July 2025).
-- <span id="kuhn-1962"></span>**Kuhn, Thomas S.** (1962). *The Structure of Scientific Revolutions*. Chicago: University of Chicago Press.
+- <span id="kuhn-1962"></span>**Kuhn, Thomas S.** (1962). *The Structure of Scientific Revolutions*. Chicago: University of Chicago Press. The preface quoted from the search text of the [lending copy](https://archive.org/details/structureofscie00kuhn).
 - <span id="kuhn-1977"></span>**Kuhn, Thomas S.** (1977). [*The Essential Tension: Selected Studies in Scientific Tradition and Change*](https://doi.org/10.7208/chicago/9780226217239.001.0001). Chicago: University of Chicago Press.
 - <span id="kuhn-1978"></span>**Kuhn, Thomas S.** (1978). *Black-Body Theory and the Quantum Discontinuity, 1894–1912*. Oxford: Clarendon Press.
+- <span id="kuhn-1979"></span>**Kuhn, Thomas S.** (1979). Foreword. In [Ludwik Fleck](/positioning/persons/f/fleck/), [*Genesis and Development of a Scientific Fact*](https://archive.org/details/genesisdevelopme0000flec), vii–xi. Chicago: University of Chicago Press. Quoted from the search text of the lending copy.
 - <span id="kuhn-2000"></span>**Kuhn, Thomas S.** (2000). *The Road Since Structure: Philosophical Essays, 1970–1993, with an Autobiographical Interview*, ed. James Conant and John Haugeland. Chicago: University of Chicago Press.
 - <span id="polanyi-1958"></span>**[Polanyi, Michael](/positioning/persons/p/polanyi/)** (1958). *Personal Knowledge: Towards a Post-Critical Philosophy*. Chicago: University of Chicago Press.
 

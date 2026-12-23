@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-05-28
+lastmod: 2026-12-23
 title: "Philip Kitcher (1947–)"
 description: "British-American philosopher of science: the organisation of cognitive labour, The Advancement of Science, the critique of Hull, and mathematics."
 ---
@@ -11,7 +11,7 @@ description: "British-American philosopher of science: the organisation of cogni
 
 Philip Kitcher, the philosopher of science of [*The Advancement of Science*](#kitcher-1993) (1993), was born on 20 August 1947 in London, England. He was educated at Christ's College, Cambridge (BA in mathematics and history and philosophy of science), and Princeton University (PhD in philosophy, 1974). He taught at the University of Vermont, Vassar College, the University of California at San Diego, and the University of Minnesota. He is Professor of philosophy at Columbia University (2002–present), where he holds the John Dewey Chair of Philosophy — a title that reflects his engagement with the pragmatist tradition.
 
-Kitcher's range is unusual: he has published on the philosophy of mathematics, the philosophy of biology, the social epistemology of science, ethical theory, and the public role of science. [*The Lives to Come*](#kitcher-1996) (1996) addressed the ethical implications of the Human Genome Project; [*Science, Truth, and Democracy*](#kitcher-2001) (2001) argued that the direction of scientific research should be subject to democratic deliberation; [*The Ethical Project*](#kitcher-2011) (2011) offered a naturalistic genealogy of ethics. The term well-ordered science comes from [*Science, Truth, and Democracy*](#kitcher-2001).
+Kitcher's range is unusual: he has published on the philosophy of mathematics, the philosophy of biology, the social epistemology of science, ethical theory, and the public role of science. [*The Lives to Come*](#kitcher-1996) (1996) addressed the ethical implications of the Human Genome Project; [*Science, Truth, and Democracy*](#kitcher-2001) (2001) argued that the direction of scientific research should be subject to democratic deliberation; [*The Ethical Project*](#kitcher-2011) (2011) offered a naturalistic genealogy of ethics. The term well-ordered science comes from [*Science, Truth, and Democracy*](#kitcher-2001). The first chapter of [*What's the Use of Philosophy?*](#kitcher-2023) (2023), in the publisher's abstract, "expresses skepticism about the value of much professional Anglophone philosophy, while recognizing virtues in work often viewed as peripheral"; [Timothy Williamson](#williamson-2024b)'s review of it appeared in an issue of *Philosophia* (2024) that also carries Kitcher's reply to his commentators.
 
 ---
 
@@ -53,8 +53,10 @@ The naturalistic ethics programme ([*The Ethical Project*](#kitcher-2011), 2011)
 - <span id="kitcher-2001"></span>**Kitcher, Philip** (2001). [*Science, Truth, and Democracy*](https://doi.org/10.1093/0195145836.001.0001). New York: Oxford University Press.
 - <span id="kitcher-2002"></span>**Kitcher, Philip** (2002). [The third way: reflections on Helen Longino's *The Fate of Knowledge*](https://doi.org/10.1086/344617). *Philosophy of Science* 69(4): 549–559. Quoted from the first page, as the publisher shows it.
 - <span id="kitcher-2011"></span>**Kitcher, Philip** (2011). [*The Ethical Project*](https://doi.org/10.4159/harvard.9780674063075). Cambridge, MA: Harvard University Press.
+- <span id="kitcher-2023"></span>**Kitcher, Philip** (2023). [*What's the Use of Philosophy?*](https://doi.org/10.1093/oso/9780197657249.001.0001) New York: Oxford University Press. Quoted from the publisher's abstract.
 - <span id="longino-2002c"></span>**[Longino, Helen E.](/positioning/persons/l/longino/)** (2002). [Reply to Philip Kitcher](https://doi.org/10.1086/344620). *Philosophy of Science* 69(4): 573–577. Quoted from the first page, as the publisher shows it.
 - <span id="longino-2025"></span>**[Longino, Helen](/positioning/persons/l/longino/)** (2025). [The social dimensions of scientific knowledge](https://plato.stanford.edu/entries/scientific-knowledge-social/). *Stanford Encyclopedia of Philosophy* (first published 12 April 2002; substantive revision 24 January 2025).
+- <span id="williamson-2024b"></span>**[Williamson, Timothy](/positioning/persons/w/williamson/)** (2024). [Philip Kitcher's purge of philosophy](https://doi.org/10.1007/s11406-024-00721-9). *Philosophia* 52(3): 527–535.
 
 ---
 
