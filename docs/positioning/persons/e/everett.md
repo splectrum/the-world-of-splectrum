@@ -11,7 +11,7 @@ description: "Hugh Everett III, American physicist, proposed the relative-state 
 
 Hugh Everett III, the physicist of the relative-state formulation of quantum mechanics, later named the many-worlds interpretation, was born on 11 November 1930 in Washington, DC. His father Hugh Everett Jr. was a military officer. Everett was an undergraduate at the Catholic University of America (BS in chemical engineering, 1953). He did graduate work in physics at Princeton, where he studied under [John Wheeler](/positioning/persons/w/wheeler/) — one of the leading figures in general relativity and quantum gravity. [The thesis](#everett-1973) was completed in 1956 and defended in 1957.
 
-Wheeler supported the work but was anxious about its reception — particularly by [Bohr](/positioning/persons/b/bohr/), whose Copenhagen interpretation the thesis implicitly challenged. Wheeler arranged a meeting between Everett and Bohr in Copenhagen in 1959; by Everett's account, Bohr was unpersuaded and uninterested. The thesis, published in a shortened form in [*Reviews of Modern Physics*](#everett-1957) (1957), received little attention. The full thesis, "The Theory of the Universal Wave Function", was published sixteen years later, in [DeWitt and Graham's anthology](#everett-1973).
+Wheeler supported the work but was anxious about its reception — particularly by [Bohr](/positioning/persons/b/bohr/), whose view the thesis implicitly challenged. Wheeler arranged a meeting between Everett and Bohr in Copenhagen in 1959; by Everett's account, Bohr was unpersuaded and uninterested. The thesis, published in a shortened form in [*Reviews of Modern Physics*](#everett-1957) (1957), received little attention. The full thesis, "The Theory of the Universal Wave Function", was published sixteen years later, in [DeWitt and Graham's anthology](#everett-1973).
 
 After Princeton, Everett joined the Weapons Systems Evaluation Group (WSEG) at the Pentagon, then co-founded Lambda Corporation, a defence-consulting firm specialising in nuclear-weapons strategy, game theory, and operations research. He worked in military strategy and computer modelling for the remainder of his career. He published nothing further in physics. He returned to quantum mechanics only indirectly, through [DeWitt](#dewitt-1970)'s 1970 revival and the subsequent growth of the many-worlds literature.
 
@@ -21,7 +21,7 @@ Everett was a heavy smoker and drinker, described by colleagues as brilliant, re
 
 ## The relative-state formulation
 
-Everett's thesis begins from a dissatisfaction with the Copenhagen interpretation's treatment of measurement. The standard formulation of quantum mechanics has two processes:
+Everett's thesis begins from a dissatisfaction with the usual treatment of measurement. The standard formulation of quantum mechanics has two processes:
 
 1. **Unitary evolution.** The wave function evolves deterministically according to the Schrödinger equation. This process is smooth, reversible, and applies to all physical systems.
 2. **Collapse.** Upon measurement, the wave function collapses to one of the possible outcomes, with probability given by the [Born rule](/positioning/persons/b/born/). This process is abrupt, irreversible, and applies only when a "measurement" occurs.

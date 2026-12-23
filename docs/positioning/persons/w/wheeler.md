@@ -2,51 +2,83 @@
 layout: default
 lastmod: 2026-12-23
 title: "John Archibald Wheeler (1911–2008)"
-description: "John Archibald Wheeler, American physicist: 'it from bit', geometrodynamics, the delayed-choice experiment, the participatory universe, quantum gravity."
+description: "John Wheeler, physicist: matter as curved space, the choice that comes late, twenty questions with no word, it from bit, and his critics."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Wheeler (John Archibald)
 
 # John Archibald Wheeler (1911–2008)
 
-John Archibald Wheeler, the Princeton physicist of geometrodynamics and "it from bit", was born on 9 July 1911 in Jacksonville, Florida. His father was a librarian. He was educated at Johns Hopkins University (PhD, 1933, at the age of twenty-one). He did postdoctoral work with [Bohr](/positioning/persons/b/bohr/) in Copenhagen (1934–35), where they developed the [liquid-drop model of nuclear fission](#bohr-1939) — the theoretical framework that explained the experimental discovery of fission by [Otto Hahn](https://en.wikipedia.org/wiki/Otto_Hahn) and [Fritz Strassmann](https://en.wikipedia.org/wiki/Fritz_Strassmann) (1938), interpreted theoretically by [Lise Meitner](https://en.wikipedia.org/wiki/Lise_Meitner) and [Otto Frisch](https://en.wikipedia.org/wiki/Otto_Robert_Frisch) (1939), who also coined the term "fission."
-
-In 1937, Wheeler introduced the scattering matrix (S-matrix) — the mathematical object that encodes how particles interact in a collision, connecting initial and final states without tracking the intermediate dynamics. The S-matrix became a foundational tool in particle physics and quantum field theory. Wheeler and [Richard Feynman](#wheeler-1945) also developed the Wheeler-Feynman absorber theory (1945) — a time-symmetric formulation of electrodynamics in which both advanced and retarded waves contribute to electromagnetic interactions. The theory did not replace standard electrodynamics, but it fed directly into Feynman's development of the path-integral formulation of quantum mechanics.
-
-He was professor of physics at Princeton University (1938–76). During the war, Wheeler worked on the Manhattan Project at the Metallurgical Laboratory in Chicago and at the Hanford Site, contributing to the design of the plutonium production reactors. After the war, he was involved in the development of the hydrogen bomb — a participation he later defended as a Cold War necessity while acknowledging its moral weight.
-
-At Princeton, Wheeler built the most consequential PhD programme in theoretical physics. His students include [Richard Feynman](/positioning/persons/f/feynman/) (PhD 1942), [Hugh Everett](/positioning/persons/e/everett/) (1957), [Charles Misner](https://en.wikipedia.org/wiki/Charles_W._Misner) (1957), [Kip Thorne](https://en.wikipedia.org/wiki/Kip_Thorne) (1965) and [Robert Geroch](https://en.wikipedia.org/wiki/Robert_Geroch) (1967), and he worked closely with [Bryce DeWitt](/positioning/persons/d/dewitt/). He supervised Everett's thesis on the relative-state formulation of quantum mechanics. [*Gravitation*](#misner-1973) (1973, with Misner and Thorne) — the thousand-page textbook known as "MTW" — trained a generation in general relativity. Feynman's path-integral formulation, Everett's many-worlds interpretation, Thorne's gravitational-wave programme, and the entire field of quantum information theory all trace intellectual lineages to Wheeler's questions and his Princeton group.
-
-He was Joseph Henry Professor of Physics at Princeton (1966–76). He moved to the University of Texas at Austin (1976–86) and returned to Princeton. He died on 13 April 2008 in Hightstown, New Jersey.
+[John Archibald Wheeler](https://arxiv.org/abs/1901.06623), the physicist who asked whether the world is made of answers, was born in Jacksonville, Florida, in 1911. He took his doctorate at Johns Hopkins and spent a year with [Niels Bohr](/positioning/persons/b/bohr/) in Copenhagen. At Princeton, where he taught until 1976, he and Bohr worked out in [1939](#bohr-1939) how an atomic nucleus splits. He then went to Texas. [Richard Feynman](/positioning/persons/f/feynman/), [Hugh Everett](/positioning/persons/e/everett/) and Kip Thorne were his students. Thorne writes of him that he liked to take a law that is well tested and to follow it to the very end. He died in New Jersey in 2008.
 
 ---
 
-## Geometrodynamics and quantum gravity
+## Nothing but space
 
-Wheeler's programme of [geometrodynamics](#wheeler-1964) (1950s–60s) proposed that the geometry of spacetime itself — its curvature, topology, and fluctuations — is the fundamental entity in physics. Matter and fields are not things *in* spacetime; they are features *of* spacetime geometry. At the Planck scale (10⁻³⁵ metres), spacetime is not smooth but undergoes violent quantum fluctuations — "quantum foam" — in which the topology of space changes from moment to moment. Wheeler also made foundational contributions to general relativity on gravitational collapse, and he coined or popularised the terms "black hole," "wormhole," "quantum foam," and "it from bit."
+"Space tells matter how to move. Matter tells space how to curve" ([1973](#misner-1973)). So he put general relativity into two sentences. In the 1950s he asked whether one needs the two at all. Perhaps matter is itself curved space.
 
-The **Wheeler-DeWitt equation** ([DeWitt](#dewitt-1967), 1967) was the first attempt to write a quantum equation for the entire universe. It applies the principles of quantum mechanics to the geometry of spacetime — the wave function of the universe, Ψ, is a function on the space of all possible three-dimensional geometries (superspace). The equation has a striking feature: it contains no time variable. The wave function of the universe is timeless — the appearance of time must emerge from within the framework, not be put in by hand. The absence of time in the Wheeler-DeWitt equation is one of the deepest open problems in quantum gravity — the "problem of time." The 1967 paper, "[Quantum theory of gravity. I. The canonical theory](#dewitt-1967)", is DeWitt's formulation of Wheeler's programme.
+**A charge that is no thing.** Lines of force go into an electric charge or come out of it. With [Charles Misner](#misner-1957) he showed in 1957 that nothing need be there. Imagine a tunnel in space with two mouths. The lines go in at the one and come out at the other. The one then looks like a negative charge, the other like a positive one. He called such a tunnel a *wormhole*. Light can also be held together by its own gravity. From outside it looks like a body and has a mass, and there is nothing in it but light. This he called a [*geon*](#wheeler-1955). Geons turned out not to last, and no particle was found among them.
+
+**Foam.** Space looks smooth. But at a length of about 10⁻³³ centimetres it should itself be uncertain, as everything small is in quantum theory. There it should [foam](#wheeler-1957). Even *before* and *after* would lose their meaning. The equation that [Bryce DeWitt](/positioning/persons/d/dewitt/) wrote down for this in 1967 has no time in it.
+
+**Black holes.** At first Wheeler did not believe that a heavy star must collapse without end. Then he was convinced, and asked what is left. Since a talk of his in 1967 these stars are called *black holes*. The name had been in print before (told by [Carlos Herdeiro and José Lemos](#herdeiro-2018)).
 
 ---
 
-## The delayed-choice experiment and "it from bit"
+## The choice that comes late
 
-**The delayed-choice experiment** ([1978](#wheeler-1978)). Wheeler proposed a variant of the double-slit experiment in which the decision to observe "which path" the photon took is made *after* the photon has already passed through the slits. The experiment forces the question: does the photon "decide" whether to behave as a wave or a particle before or after the experimenter chooses what to measure? Wheeler's answer: the question is ill-posed — the photon does not have a definite history independent of the measurement. The past is not fixed until it is recorded. The experiment has been performed ([Jacques et al.](#jacques-2007), 2007) and confirms the quantum-mechanical prediction: the delayed choice produces the same results as the standard experiment.
+A particle of light comes to a half-silvered mirror. It can take one of two paths. If there is a detector at the end of each, then one of them clicks, and never both. So, says Wheeler, it took one path. Now put a second such mirror at the place where the paths meet. What one then sees is for him evidence that it took both.
 
-**"It from bit"** ([1989](#wheeler-1989)). Wheeler's late proposal: every physical quantity — every "it" — derives its meaning from a binary choice — a "bit" — a yes-or-no question posed by an observation. Physics is not about things existing independently of observation; it is about the information obtained through acts of measurement. "Every particle, every field of force, even the space-time continuum itself, derives its function, its meaning, its very existence entirely — even if in some contexts indirectly — from the apparatus-eliciting answers to yes-or-no questions." The proposal belongs to the information-theoretic turn in physics, beside [Landauer](/positioning/persons/l/landauer/)'s "information is physical" programme (from 1961), quantum information theory, and recent work on the holographic principle and black-hole information.
+Now comes Wheeler's question. What if I decide about the second mirror when the light has long passed the first? The result should fit my choice all the same. The light may come from a quasar, and on its way have passed a galaxy on the left or on the right. Loosely speaking, I would then decide today by which side it passed billions of years ago. Strictly, he adds, one should not speak of its route at all.
 
-**The participatory universe.** Wheeler drew a stronger conclusion from the delayed-choice experiment and "it from bit": the universe is participatory — observers are not passive witnesses but active participants whose observations bring physical reality into being. Wheeler denied that the claim is solipsism (the observer does not create the universe by thinking about it); he meant a specific quantum-mechanical point: the outcomes of quantum measurements are not predetermined, and the act of measurement is constitutive. [Christopher Fuchs](#fuchs-2017), once his student, groups the views from Copenhagen through Wheeler and Rovelli to QBism under the name "participatory realism", which, he writes (2017), "seemed a worthy tribute to John Wheeler, as I thought he captured the appropriate sentiment with his phrase 'participatory universe'".
+He chose his words with care. Our choice has an effect "on what we have a right to say about the already past history" of the light (quoted by [Xiao-song Ma and colleagues](#ma-2016)). Nothing travels into the past. Before the light has been registered, there is nothing there about which something could be said: "No elementary phenomenon is a phenomenon until it is an observed (or registered) phenomenon" ([1979](#wheeler-1979b)).
+
+In [2007](#jacques-2007) the experiment was done, with single particles of light and a choice that came late enough. Quantum mechanics was right about the result. Whether Wheeler was right about the past is another matter.
+
+---
+
+## Twenty questions
+
+**A word that nobody had thought of.** A game. One guest goes out, and the others agree on a word. He comes in again and asks questions that are answered with yes or no. When it was Wheeler's turn, they had agreed on something else: on no word at all. Each could answer as he liked. But he had to think of a word that fitted his own answer and all the earlier ones. The answers came more and more slowly. At last he asked: is it *cloud*? Yes, they said, and everybody laughed.
+
+He had thought that the word was already there. In the same way one had thought that an electron is already at some place before one asks. But the word only came to be, step by step, through the questions ([1979](#wheeler-1979)). With other questions it would have been another word. And yet he could not choose it. The answers were given by others, and each had to fit all the rest.
+
+**The world as a game with many players.** We take part in it, he says. The world is *participatory*. For this one need not be human, nor conscious. It is enough that something is registered.
+
+**It from bit.** In [1989](#wheeler-1989) he gives the thought its shortest form. Every *it*, every particle, every field and even space and time themselves have their existence in the end from answers to yes-or-no questions, from *bits*. A counter clicks, and we say: that was a photon. The surface of a black hole tells how many bits are hidden in it. This was to be a hypothesis to work with. Time too should not be presupposed. "We must derive time."
+
+Many who work on quantum information see him as a grandfather of their field, writes [Wojciech Zurek](/positioning/persons/z/zurek/), because of the questions he asked (quoted by Thorne). [Christopher Fuchs](/positioning/persons/f/fuchs/) gave his own view and others near it the name *[participatory realism](#fuchs-2017)*, in his honour.
+
+---
+
+## Critics
+
+**Two meanings of *information*.** [Christopher Timpson](#timpson-2013) distinguishes them. In everyday life it is what someone learns. In the theory it is how short a message can be made. If one keeps them apart, he finds, there is no ground left for saying that the immaterial takes the place of matter.
+
+**It from *qubit*.** [David Deutsch](#deutsch-2004) (2004) also thinks that information belongs to the foundations. But nobody can derive the world from bits, and nobody ever will. What can be calculated depends on which laws of nature there are. So physics comes first. The world is made of quantum bits, he says, but a quantum bit is itself a physical system.
+
+**One path all the time.** In [Bohm](/positioning/persons/b/bohm/)'s theory the particle takes one definite path, whatever I decide later. The result is the same. So the late choice does not force us to Wheeler's conclusion, say [Basil Hiley and Robert Callaghan](#hiley-2006) (2006).
 
 ---
 
 ## References
 
 - <span id="bohr-1939"></span>**[Bohr, Niels](/positioning/persons/b/bohr/)** and John Archibald Wheeler (1939). [The mechanism of nuclear fission](https://doi.org/10.1103/PhysRev.56.426). *Physical Review* 56(5): 426–450.
-- <span id="dewitt-1967"></span>**[DeWitt, Bryce S.](/positioning/persons/d/dewitt/)** (1967). [Quantum theory of gravity. I. The canonical theory](https://doi.org/10.1103/PhysRev.160.1113). *Physical Review* 160(5): 1113–1148.
+- <span id="deutsch-2004"></span>**[Deutsch, David](/positioning/persons/d/deutsch/)** (2004). [It from qubit](https://doi.org/10.1017/cbo9780511814990.008). In John D. Barrow, Paul C. W. Davies and Charles L. Harper (eds), *Science and Ultimate Reality*, 90–102. Cambridge: Cambridge University Press. Quoted from the [author's copy](https://www.daviddeutsch.org.uk/wp-content/ItFromQubit.pdf).
 - <span id="fuchs-2017"></span>**[Fuchs, Christopher A.](/positioning/persons/f/fuchs/)** (2017). [On participatory realism](https://doi.org/10.1007/978-3-319-43760-6_7). In Ian T. Durham and Dean Rickles (eds), *Information and Interaction: Eddington, Wheeler, and the Limits of Knowledge*, 113–134. Cham: Springer. Quoted from the author's preprint, [arXiv:1601.04360](https://arxiv.org/abs/1601.04360).
+- <span id="herdeiro-2018"></span>**Herdeiro, Carlos A. R.** and José P. S. Lemos (2018). [The black hole fifty years after: genesis of the name](https://arxiv.org/abs/1811.06587). arXiv:1811.06587.
+- <span id="hiley-2006"></span>**[Hiley, Basil J.](https://en.wikipedia.org/wiki/Basil_Hiley)** and Robert E. Callaghan (2006). [Delayed-choice experiments and the Bohm approach](https://doi.org/10.1088/0031-8949/74/3/007). *Physica Scripta* 74(3): 336–348. Quoted from [arXiv:1602.06100](https://arxiv.org/abs/1602.06100).
 - <span id="jacques-2007"></span>**Jacques, Vincent**, E. Wu, Frédéric Grosshans, François Treussart, Philippe Grangier, Alain Aspect and Jean-François Roch (2007). [Experimental realization of Wheeler's delayed-choice gedanken experiment](https://doi.org/10.1126/science.1136303). *Science* 315(5814): 966–968.
+- <span id="ma-2016"></span>**Ma, Xiao-song**, Johannes Kofler and Anton Zeilinger (2016). [Delayed-choice gedanken experiments and their realizations](https://doi.org/10.1103/RevModPhys.88.015005). *Reviews of Modern Physics* 88: 015005.
+- <span id="misner-1957"></span>**[Misner, Charles W.](https://en.wikipedia.org/wiki/Charles_W._Misner)** and John Archibald Wheeler (1957). [Classical physics as geometry](https://doi.org/10.1016/0003-4916%2857%2990049-0). *Annals of Physics* 2(6): 525–603.
 - <span id="misner-1973"></span>**[Misner, Charles W.](https://en.wikipedia.org/wiki/Charles_W._Misner)**, [Kip S. Thorne](https://en.wikipedia.org/wiki/Kip_Thorne) and John Archibald Wheeler (1973). *Gravitation*. W. H. Freeman.
-- <span id="wheeler-1945"></span>**Wheeler, John Archibald** and [Richard P. Feynman](/positioning/persons/f/feynman/) (1945). [Interaction with the absorber as the mechanism of radiation](https://doi.org/10.1103/RevModPhys.17.157). *Reviews of Modern Physics* 17(2–3): 157–181.
-- <span id="wheeler-1964"></span>**Wheeler, John Archibald** (1964). Geometrodynamics and the issue of the final state. In Cécile DeWitt and Bryce S. DeWitt (eds), *Relativity, Groups and Topology* (Les Houches 1963). New York: Gordon and Breach.
-- <span id="wheeler-1978"></span>**Wheeler, John Archibald** (1978). [The "past" and the "delayed-choice" double-slit experiment](https://doi.org/10.1016/B978-0-12-473250-6.50006-6). In A. R. Marlow (ed.), *Mathematical Foundations of Quantum Theory*, 9–48. New York: Academic Press.
+- <span id="timpson-2013"></span>**Timpson, Christopher G.** (2013). [*Quantum Information Theory and the Foundations of Quantum Mechanics*](https://doi.org/10.1093/acprof:oso/9780199296460.001.0001). Oxford: Oxford University Press. Quoted from the thesis of 2004, [arXiv:quant-ph/0412063](https://arxiv.org/abs/quant-ph/0412063).
+- <span id="wheeler-1955"></span>**Wheeler, John Archibald** (1955). [Geons](https://doi.org/10.1103/PhysRev.97.511). *Physical Review* 97(2): 511–536.
+- <span id="wheeler-1957"></span>**Wheeler, John Archibald** (1957). [On the nature of quantum geometrodynamics](https://doi.org/10.1016/0003-4916%2857%2990050-7). *Annals of Physics* 2(6): 604–614.
+- <span id="wheeler-1979"></span>**Wheeler, John Archibald** (1979). Frontiers of time. In G. Toraldo di Francia (ed.), *Problems in the Foundations of Physics*, 395–492. Amsterdam: North-Holland. Quoted as in Fuchs (2017).
+- <span id="wheeler-1979b"></span>**Wheeler, John Archibald** (1979). [From the Big Bang to the Big Crunch](http://www.bigear.org/vol1no4/wheeler.htm) (interview). *Cosmic Search* 1(4).
 - <span id="wheeler-1989"></span>**Wheeler, John Archibald** (1989). Information, physics, quantum: the search for links. In S. Kobayashi, H. Ezawa, Y. Murayama and S. Nomura (eds), *Proceedings of the 3rd International Symposium on Foundations of Quantum Mechanics in the Light of New Technology*, 354–368. Tokyo: Physical Society of Japan, 1990.
+
+---
+
+See also: [Information and computation](/positioning/subjects/t/thermodynamics/information-and-computation/)

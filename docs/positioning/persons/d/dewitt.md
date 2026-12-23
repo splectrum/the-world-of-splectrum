@@ -19,7 +19,7 @@ DeWitt was married to [Cécile DeWitt-Morette](https://en.wikipedia.org/wiki/C%C
 
 ## The many-worlds revival
 
-[Everett](#everett-1957)'s 1957 thesis was published in a shortened form and attracted almost no attention. [Wheeler](/positioning/persons/w/wheeler/), who had supervised the thesis, supported the ideas but was cautious about promoting them against [Bohr](/positioning/persons/b/bohr/)'s Copenhagen interpretation. Everett left physics. For thirteen years, the relative-state formulation was effectively forgotten.
+[Everett](#everett-1957)'s 1957 thesis was published in a shortened form and attracted almost no attention. [Wheeler](/positioning/persons/w/wheeler/), who had supervised the thesis, supported the ideas but was cautious about promoting them against [Bohr](/positioning/persons/b/bohr/)'s view of quantum mechanics. Everett left physics. For thirteen years, the relative-state formulation was effectively forgotten.
 
 DeWitt's revival was not passive rediscovery but active advocacy. ["Quantum Mechanics and Reality"](#dewitt-1970) (*Physics Today*, 1970) presented Everett's proposal clearly and argued for it forcefully — insisting that the many-worlds interpretation is the most economical reading of the quantum formalism and that its apparent extravagance (the proliferation of branches) is a feature, not a bug: the formalism already contains the branching; the interpretation merely takes it seriously. The article provoked letters and debate in *Physics Today* and brought many-worlds into mainstream physics discourse for the first time.
 

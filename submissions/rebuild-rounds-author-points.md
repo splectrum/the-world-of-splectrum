@@ -43,3 +43,13 @@ Lines on seed, ring and glossary pages that a rebuilt person page and its source
 
 19. **`core-values.md`** (l.56), with point 11: Sandel accepts "communitarian" only in part. In his preface of 1998 he rejects the idea that rights should rest on whatever values a community holds. "Unencumbered self" is his own phrase, also as "the encumbered self".
 20. **`core-values.md`** (l.80): Castoriadis, psyche and society "held as two poles of one capacity". He stresses that neither can be reduced to the other. The rest of the entry stands.
+
+## From batch seven (physics)
+
+21. **Seed, *The arrow of time*, l.18.** "Independently developing", of Boltzmann and Gibbs: Gibbs's own preface (1902) names Clausius, Maxwell and Boltzmann as the founders of the field and says that the study of a great number of systems is "perhaps first found" in Boltzmann. And *S = k_B ln Ω* is given as Boltzmann's: he counted, but the written form with *k* is Planck's.
+22. **Seed, *The arrow of time*, l.24.** "Everything else is indifferent to direction" after Eddington: for him becoming is real too, known through consciousness and not by physics.
+23. **Seed, *The arrow of time*, l.52.** "As Penrose puts it, one of the deepest puzzles in physics": the words were not found in any source opened (*The Road to Reality* was not open). The substance is his.
+24. **Seed, *The turn in science*, l.18.** The "fixed speed of light" that Maxwell's equations predict: for Maxwell it was the speed in a medium, the ether. That it is the same for every observer is Einstein's step.
+25. **Seed, *The turn in science*, on Planck.** "The move that removes the catastrophe": hindsight. The argument about infinite energy was completed in 1905 and named in 1911; Planck was looking for one formula that fits the measurements.
+26. **Seed, *The turn in science*, l.26, and post 2026-05-01, l.37.** "Classical, locally deterministic" for what Bell's theorem excludes: true of the form of 1964; Bell later dropped determinism and spoke of local causality only.
+27. **Post 2026-04-26.** The catastrophe is told before Planck (as 25). Uncertainty as "not a limit of instruments, a feature of nature" is given as what Heisenberg showed; his own texts go back and forth on this. Complementarity is given to Bohr and Heisenberg; it is Bohr's. "The same for all observers" is not Maxwell's (as 24). L.39 "any classical explanation" should be "any local explanation".

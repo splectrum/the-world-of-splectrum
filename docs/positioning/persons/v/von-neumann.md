@@ -15,9 +15,9 @@ During World War II von Neumann contributed to the Manhattan Project, particular
 
 ## Quantum mechanics
 
-[*Mathematische Grundlagen der Quantenmechanik*](#von-neumann-1932) (*Mathematical Foundations of Quantum Mechanics*, 1932) gave quantum mechanics its rigorous mathematical framework. Von Neumann formulated the theory in terms of Hilbert spaces and self-adjoint operators — replacing the ad hoc matrix mechanics of [Heisenberg](/positioning/persons/h/heisenberg/) and the wave mechanics of [Schrödinger](/positioning/persons/s/schrodinger/) with a unified mathematical structure.
+[*Mathematische Grundlagen der Quantenmechanik*](#von-neumann-1932) (*Mathematical Foundations of Quantum Mechanics*, 1932) gave quantum mechanics its rigorous mathematical framework. Von Neumann formulated the theory in terms of Hilbert spaces and self-adjoint operators — bringing together the matrix mechanics of [Heisenberg](/positioning/persons/h/heisenberg/) and the wave mechanics of [Schrödinger](/positioning/persons/s/schrodinger/) in one mathematical structure.
 
-The book also introduced the density matrix for describing mixed quantum states and the entropy that carries his name. His proof that hidden-variable theories are incompatible with quantum mechanics was influential for decades, though [John Bell](#bell-1966)'s later work (1966) showed that the proof rested on an assumption (non-contextuality) that could be relaxed.
+The book also introduced the density matrix for describing mixed quantum states and the entropy that carries his name. His proof that hidden-variable theories are incompatible with quantum mechanics was influential for decades, though [John Bell](#bell-1966)'s later work (1966) showed that the proof assumed that averages add up even for quantities that cannot be measured together, which a hidden-variable theory need not grant.
 
 ## Game theory
 

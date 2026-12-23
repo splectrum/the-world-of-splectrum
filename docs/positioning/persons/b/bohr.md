@@ -1,74 +1,69 @@
 ---
 layout: default
-lastmod: 2026-05-28
+lastmod: 2026-12-23
 title: "Niels Bohr (1885–1962)"
-description: "Danish physicist Niels Bohr: the Bohr model of the atom, complementarity, the Copenhagen interpretation, and what quantum mechanics means for philosophy."
+description: "Niels Bohr, physicist: the atom that does not fall in, two demands that exclude each other, two slits, and his answers to Einstein."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Bohr
 
 # Niels Bohr (1885–1962)
 
-Niels Bohr, the physicist of the [1913 model](#bohr-1913) of the atom and of complementarity, was born on 7 October 1885 in Copenhagen, Denmark. His father Christian Bohr was a professor of physiology; his mother Ellen Adler came from a prominent Jewish banking family. His brother Harald Bohr became a distinguished mathematician (and an Olympic footballer). He was educated at the University of Copenhagen (MA, 1909; PhD, 1911), with a doctoral thesis on the electron theory of metals.
-
-He did postdoctoral work at Cambridge under [J. J. Thomson](https://en.wikipedia.org/wiki/J._J._Thomson), then at Manchester under [Ernest Rutherford](https://en.wikipedia.org/wiki/Ernest_Rutherford) — where [Rutherford](#rutherford-1911)'s discovery of the atomic nucleus (1911) provided the structure Bohr would quantise. He returned to Copenhagen and was appointed professor of theoretical physics at the University of Copenhagen (1916). He founded the Institute of Theoretical Physics (1921, later the Niels Bohr Institute), which became the world centre of quantum physics through the 1920s and 1930s. [Heisenberg](/positioning/persons/h/heisenberg/), [Pauli](/positioning/persons/p/pauli/), [Dirac](/positioning/persons/d/dirac/), [Gamow](https://en.wikipedia.org/wiki/George_Gamow), and [Landau](https://en.wikipedia.org/wiki/Lev_Landau) all worked there.
-
-He received the Nobel Prize in Physics (1922) for "his services in the investigation of the structure of atoms and of the radiation emanating from them." During the German occupation of Denmark, Bohr remained in Copenhagen until 1943, when intelligence reports indicated the Nazis planned to arrest him (his mother was Jewish). He escaped to Sweden by boat, then to Britain and the United States, where he participated in the Manhattan Project at Los Alamos under the code name "Nicholas Baker." After the war, he campaigned for international control of nuclear weapons and for open exchange of scientific information between East and West — a position he pressed on Churchill and Roosevelt, without success. Churchill reportedly described Bohr as a security risk.
-
-He received the Order of the Elephant (1947) — Denmark's highest honour, normally reserved for royalty and heads of state — and the Atoms for Peace Award (1957). He died on 18 November 1962 in Copenhagen.
+[Niels Bohr](https://www.nobelprize.org/prizes/physics/1922/bohr/biographical/), the physicist who asked what can be said about atoms at all, was born in Copenhagen in 1885. He took his doctorate there in 1911 and worked with Ernest Rutherford in Manchester. From 1916 he was professor in Copenhagen, where an institute was opened for him in 1921. Theoretical physicists from all over the world came there. He received the Nobel Prize in 1922. In 1943 he had to flee from occupied Denmark, and went to Britain and America. He died in Copenhagen in 1962.
 
 ---
 
-## The Bohr model and the old quantum theory
+## The atom
 
-Bohr's [1913 model](#bohr-1913) of the hydrogen atom combined Rutherford's nuclear model with [Planck](/positioning/persons/p/planck/)'s quantum hypothesis. The central claim: electrons orbit the nucleus not at any radius but only at specific, quantised radii — discrete energy levels. An electron in a higher orbit can drop to a lower one by emitting a photon whose energy equals the difference between the levels; it can jump to a higher orbit by absorbing a photon of the right energy. The model explained the hydrogen spectrum — the series of spectral lines (Balmer, Lyman, Paschen) that had been catalogued empirically but not explained — and provided the first quantitative connection between atomic structure and spectral data.
+**Why it does not fall in.** An atom, Rutherford had found, is a tiny nucleus with electrons around it. By the physics of the time this could not last. An electron that goes round gives off light. It loses energy, comes nearer and nearer, and falls in. In his [Nobel lecture](#bohr-1922) Bohr compares the atom with the solar system. If a large body once passed through that, the year would be longer or shorter ever after. An atom that has been disturbed goes back to what it was.
 
-The model was ad hoc: the quantisation of orbits was postulated, not derived. Bohr imposed a condition (angular momentum is quantised in units of ℏ) that had no justification within classical mechanics. The model worked for hydrogen but could not be extended to multi-electron atoms without further arbitrary assumptions. It was superseded by quantum mechanics (Heisenberg's matrix mechanics in 1925, [Schrödinger](/positioning/persons/s/schrodinger/)'s wave equation in 1926), but it served as the bridge: the quantisation that Bohr postulated was derived by the new quantum mechanics.
+So in [1913](#bohr-1913) he set the older physics aside at one point. An atom can be only in certain states. While it is in one of them it gives off no light. It can go from one to another, and then it gives off light or takes it in. Planck's constant times the frequency of this light is the difference between the energies of the two states. How the atom goes over, the theory does not say.
 
----
+**The red line.** Glowing hydrogen gives off light of a few sharp colours. The red comes when the atom goes from the third state to the second, the green when it goes from the fourth to the second. From the charge and the mass of the electron and Planck's constant Bohr worked out a number that until then could only be measured. He got 3.1 where 3.29 had been found (times 10¹⁵ per second).
 
-## Complementarity and the Copenhagen interpretation
+He did not take it for a picture of the atom. Its concepts, he said, do not let us see it in the way we are used to. For atoms with more electrons it failed. In 1925 and 1926 quantum mechanics took its place.
 
-Bohr's deepest contribution is not a result but a framework. Complementarity — [introduced in 1927 at the Como conference](#bohr-1928) — is the claim that certain physical descriptions are mutually exclusive but jointly necessary. An electron can be described as a wave or as a particle, but not as both simultaneously. Which description applies depends on the experimental arrangement: an experiment designed to detect wave properties will find wave behaviour; an experiment designed to detect particle properties will find particle behaviour. There is no single description that encompasses both. The wave and particle descriptions are complementary — each captures an aspect of the phenomenon that the other misses, and neither is complete alone.
-
-The philosophical claim is stronger than it may appear. Bohr is not saying that the electron is "really" both a wave and a particle and that our instruments can only see one aspect at a time. He is saying that the question "what is the electron really?" has no answer that goes beyond the experimental context. The classical concepts (wave, particle, position, momentum) are indispensable for describing experimental outcomes, but they cannot be combined into a single picture of quantum reality. The limit is not on our knowledge but on what the concepts can do.
-
-The Copenhagen interpretation — a framework Bohr never used that name for, and whose content is debated — combines complementarity with Heisenberg's uncertainty principle and [Born](/positioning/persons/b/born/)'s probability interpretation into a working doctrine: quantum mechanics predicts the probabilities of measurement outcomes; it does not describe what happens between measurements; the attempt to construct a picture of the quantum world independent of measurement is unnecessary and potentially meaningless. The interpretation provoked [Einstein](/positioning/persons/e/einstein/)'s most sustained critique.
+**A bridge.** Very far from the nucleus the states lie close together. There the light has nearly the frequency that the older physics would expect. Bohr took this as a guide for the inner states as well. He called it the *correspondence principle*. He wanted quantum theory to be a "rational generalisation of the classical theories".
 
 ---
 
-## The Bohr-Einstein debate
+## Complementarity
 
-The debate between Bohr and Einstein over the meaning of quantum mechanics began at the 1927 Solvay conference and continued, through thought experiments, published papers, and private correspondence, until Einstein's death in 1955.
+**Two demands.** To follow a thing through space and time we have to look at it. To say that its energy stays the same we have to leave it alone. The older physics could do both, since it took looking to change nothing that matters. With atoms every observation interferes. In a [lecture at Como](#bohr-1928) in 1927 he concludes that the two demands exclude each other, and that we need both. He calls this *complementary*. Nor can we then speak of an independent reality "in the ordinary physical sense", neither of the thing nor of what we observe it with.
 
-Einstein's position: quantum mechanics is incomplete. The theory predicts probabilities, not definite outcomes; therefore there must be a deeper theory that determines outcomes. He was convinced, he wrote to Born in 1926, that God "is not playing at dice". The [EPR argument](#einstein-1935) (1935, with Podolsky and Rosen) was Einstein's sharpest formulation: certain quantum correlations seem to require either hidden variables or instantaneous action at a distance, and since he rejected action at a distance, he held the description to be incomplete.
+It is so with waves and particles. Light and matter show themselves as the one or as the other. We are dealing, he says, not "with contradictory but with complementary pictures".
 
-Bohr's position: quantum mechanics is complete. The demand for a description of reality independent of measurement is a classical prejudice that quantum mechanics requires us to abandon. The correlations EPR identified do not involve action at a distance because there is no reality to be "acted on" until a measurement establishes it. Bohr's [response to EPR](#bohr-1935) was widely regarded as decisive at the time, though its interpretation has been debated since.
+**Two slits.** Electrons fly one by one at a wall with two slits. On the plate behind it, stripes build up, as with waves. Which slit did each one take? One could find out, said [Einstein](/positioning/persons/e/einstein/). The electrons first pass a single slit, and each gives it a small push to one side or the other. Measure the push. Bohr [answered](#bohr-1949): for that, the first slit must hang loose enough to be pushed. But then one no longer knows exactly where it is. It is uncertain by just so much that the stripes are blurred. We can follow the path, or we can have the stripes. We cannot have both.
 
-The debate was not resolved during their lifetimes. [Bell's theorem](#bell-1964) (1964) and the [Aspect experiments](#aspect-1982) (1982) showed that local hidden variables are ruled out by experiment — but they did not vindicate the Copenhagen interpretation over all alternatives. [Rovelli](/positioning/persons/r/rovelli/)'s relational quantum mechanics, [Bohm](/positioning/persons/b/bohm/)'s non-local hidden variables, and the Everett many-worlds interpretation each offer different ways of reading the quantum formalism, none of which is the Copenhagen picture Bohr defended. The debate sharpened the question; it did not settle it.
+**Telling others.** An experiment is something about which we can tell others what we did and what we learnt. So however strange the atom is, the apparatus and the result have to be described in unambiguous words, with the terms of the older physics. And a *phenomenon* is not a thing by itself. It is what was seen under these conditions, with the whole apparatus. He warned against saying that our looking disturbs the phenomenon, or that measuring makes the properties of the atom. Such phrases, he says, only cause confusion.
+
+He is sometimes called a subjectivist. That is wrong, writes [Jan Faye](#faye-2024). For Bohr atoms were real. Nor did he speak of a *collapse* of the wave function. The *Copenhagen interpretation*, as one doctrine shared by all, was put together in the 1950s, mainly by [Heisenberg](/positioning/persons/h/heisenberg/), [Don Howard](#howard-2004) (2004) argues.
+
+**Actors and spectators.** If I watch my own thoughts, where does the watcher end? Bohr saw something like complementarity here as well, and in biology. He called these analogies. In the drama of existence, he writes, recalling ancient wisdom, we are ourselves both actors and spectators.
 
 ---
 
-## Where Bohr stops
+## Critics
 
-Bohr drew a line between the quantum system and the classical measuring apparatus, and his framework requires this line — but does not explain where to draw it. The "Heisenberg cut" (as it came to be called) is a pragmatic distinction, not a principled one, and the attempt to move it — to treat the apparatus as a quantum system and push the classical description further out — generates the measurement problem that every post-Copenhagen interpretation addresses. [David Albert](/positioning/persons/a/albert/) has pressed the point: the Copenhagen interpretation's refusal to provide a theory of measurement is not methodological restraint but an evasion of the theory's deepest question.
+**Einstein.** Two particles have met and flown apart. In [1935](#einstein-1935) Einstein, Podolsky and Rosen argued that by measuring the one I can tell something about the other without touching it. So the other must have had it all along. Quantum mechanics says nothing of it, and so it is incomplete. Bohr [replied](#bohr-1935) that nothing indeed is done to the other particle. But what I choose to measure settles what can be foretold about it at all. In 1949 he regretted that he had not put it more clearly, and what exactly he meant is still discussed.
 
-Bohr's philosophical writing is notoriously difficult — dense, allusive, and resistant to paraphrase. His philosophical essays are collected in [*Atomic Theory and the Description of Nature*](#bohr-1934) (1934) and [*Atomic Physics and Human Knowledge*](#bohr-1958) (1958), the later essays extending complementarity to biology and epistemology. Defenders (Aage Petersen, [Jan Faye](https://en.wikipedia.org/wiki/Jan_Faye)) have argued that the difficulty is inherent in the subject — that Bohr is trying to say something that resists classical expression, and that the obscurity is the message.
+Einstein found Bohr's view possible, without contradiction, and against everything his instinct told him.
+
+**Bell.** In [1964](#bell-1964) [John Bell](/positioning/persons/b/bell/) showed that no theory in which things act only on what is near them can give all that quantum mechanics foretells. The experiments agree with quantum mechanics. This rules out what Einstein had hoped for. It does not prove that Bohr was right, for other views fit the experiments too, such as [David Bohm](/positioning/persons/b/bohm/)'s.
+
+**Must we begin with the older physics?** The things around us are always in touch with air and light. From this one can work out within quantum theory why they look as they do. Then perhaps one need not take the older physics for granted. [Maximilian Schlosshauer and Kristian Camilleri](#schlosshauer-2008) (2008) argue that such work gives Bohr's division between the two a physical ground.
 
 ---
 
 ## References
 
-- <span id="aspect-1982"></span>**[Aspect, Alain](https://en.wikipedia.org/wiki/Alain_Aspect)**, Jean Dalibard and Gérard Roger (1982). [Experimental test of Bell's inequalities using time-varying analyzers](https://doi.org/10.1103/PhysRevLett.49.1804). *Physical Review Letters* 49(25): 1804–1807.
 - <span id="bell-1964"></span>**[Bell, John S.](/positioning/persons/b/bell/)** (1964). [On the Einstein Podolsky Rosen paradox](https://doi.org/10.1103/PhysicsPhysiqueFizika.1.195). *Physics Physique Fizika* 1(3): 195–200.
 - <span id="bohr-1913"></span>**Bohr, Niels** (1913). [On the constitution of atoms and molecules](https://doi.org/10.1080/14786441308634955). *Philosophical Magazine* 26(151): 1–25.
+- <span id="bohr-1922"></span>**Bohr, Niels** (1922). [The structure of the atom](https://www.nobelprize.org/uploads/2018/06/bohr-lecture.pdf). Nobel Lecture, 11 December 1922.
 - <span id="bohr-1928"></span>**Bohr, Niels** (1928). [The quantum postulate and the recent development of atomic theory](https://doi.org/10.1038/121580a0). *Nature* 121(3050): 580–590.
-- <span id="bohr-1934"></span>**Bohr, Niels** (1934). *Atomic Theory and the Description of Nature*. Cambridge: Cambridge University Press.
 - <span id="bohr-1935"></span>**Bohr, Niels** (1935). [Can quantum-mechanical description of physical reality be considered complete?](https://doi.org/10.1103/PhysRev.48.696) *Physical Review* 48(8): 696–702.
-- <span id="bohr-1958"></span>**Bohr, Niels** (1958). *Atomic Physics and Human Knowledge*. New York: Wiley.
+- <span id="bohr-1949"></span>**Bohr, Niels** (1949). [Discussion with Einstein on epistemological problems in atomic physics](https://www.marxists.org/reference/subject/philosophy/works/dk/bohr.htm). In Paul Arthur Schilpp (ed.), *Albert Einstein: Philosopher-Scientist*, 199–241. Evanston, IL: Library of Living Philosophers.
 - <span id="einstein-1935"></span>**[Einstein, Albert](/positioning/persons/e/einstein/)**, [Boris Podolsky](https://en.wikipedia.org/wiki/Boris_Podolsky) and [Nathan Rosen](https://en.wikipedia.org/wiki/Nathan_Rosen) (1935). [Can quantum-mechanical description of physical reality be considered complete?](https://doi.org/10.1103/PhysRev.47.777) *Physical Review* 47(10): 777–780.
-- <span id="rutherford-1911"></span>**[Rutherford, Ernest](https://en.wikipedia.org/wiki/Ernest_Rutherford)** (1911). [The scattering of α and β particles by matter and the structure of the atom](https://doi.org/10.1080/14786440508637080). *Philosophical Magazine* 21(125): 669–688.
-
----
-
-See also: [Relational quantum mechanics](/positioning/subjects/r/relational-quantum-mechanics/)
+- <span id="faye-2024"></span>**[Faye, Jan](https://en.wikipedia.org/wiki/Jan_Faye)** (2024). [Copenhagen interpretation of quantum mechanics](https://plato.stanford.edu/entries/qm-copenhagen/). *Stanford Encyclopedia of Philosophy* (first published 3 May 2002; substantive revision 31 May 2024).
+- <span id="howard-2004"></span>**[Howard, Don](https://en.wikipedia.org/wiki/Don_Howard)** (2004). [Who invented the "Copenhagen interpretation"? A study in mythology](https://doi.org/10.1086/425941). *Philosophy of Science* 71(5): 669–682.
+- <span id="schlosshauer-2008"></span>**Schlosshauer, Maximilian** and Kristian Camilleri (2008). [The quantum-to-classical transition: Bohr's doctrine of classical concepts, emergent classicality, and decoherence](https://arxiv.org/abs/0804.1609). Preprint, arXiv:0804.1609.

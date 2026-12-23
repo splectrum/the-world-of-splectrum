@@ -22,7 +22,7 @@ summary: "Relational quantum mechanics is Rovelli's interpretation of quantum me
 
 All physical quantities are relational. As velocity is relative in classical mechanics, RQM extends relativity to all properties. A measurement is an interaction between two systems. The result is a fact relative to the system that performed the interaction.
 
-Common ground for all the interpretations: [Bell's theorem](https://en.wikipedia.org/wiki/Bell%27s_theorem) (1964) and the experiments that found its inequalities violated (Aspect 1982; Nobel Prize 2022) established that classical local realism fails.
+Common ground for all the interpretations: [Bell's theorem](https://en.wikipedia.org/wiki/Bell%27s_theorem) (1964) and the experiments that found its inequalities violated (Aspect 1982; Nobel Prize 2022) established that no theory with only local causes, in Bell's sense, gives what is observed, if the settings can be chosen freely. Whether locality or something else must go is disputed.
 
 ## Origin (1996)
 

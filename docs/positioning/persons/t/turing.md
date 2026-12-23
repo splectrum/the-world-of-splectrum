@@ -45,7 +45,7 @@ Turing was prosecuted for homosexuality in 1952 under British law — homosexual
 
 The Turing test has been criticised from multiple directions. [John Searle](#searle-1980)'s Chinese Room argument (1980) claims that passing the Turing test does not demonstrate understanding — a system can manipulate symbols according to rules without comprehending their meaning. [Ned Block](https://en.wikipedia.org/wiki/Ned_Block)'s Blockhead thought experiment argues that a sufficiently large lookup table could pass the test without any intelligence at all.
 
-The Church-Turing thesis defines the boundary of the computable, but the boundary itself has been challenged. [Roger Penrose](/positioning/persons/p/penrose/) has argued that human mathematical understanding exceeds what any Turing machine can do — that the mind is non-computational (a claim disputed by most computer scientists and logicians).
+The Church-Turing thesis defines the boundary of the computable, but the boundary itself has been challenged. [Roger Penrose](/positioning/persons/p/penrose/) has argued that human mathematical understanding exceeds what any Turing machine can do — that the mind is non-computational (a claim disputed by, among others, the logician Solomon Feferman and the philosopher [David Chalmers](/positioning/persons/c/chalmers/)).
 
 ---
 

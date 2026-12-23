@@ -14,7 +14,6 @@ Page rebuilds for the pages the review of 2026-12-24 rates substantial. Jules (2
 
 | Batch | Topic | Pages |
 |---|---|---|
-| 7 | Physics | boltzmann, maxwell, loschmidt, planck, bohr, heisenberg, pauli, bell, bohm, eddington, wheeler, penrose |
 | 8 | Systems and cybernetics | ashby, bertalanffy, wiener, von-foerster, bateson, maturana, varela, prigogine, anderson, gell-mann, holland, kauffman |
 | 9 | Complexity | bak, barabasi, langton, lorenz, mitchell, axelrod, arthur, schelling, holling, ostrom, wolfram, zenil |
 | 10 | Life, computation and category theory | walker, cronin, bedau, lovelock, wilson-jm, carroll, von-neumann, zermelo, eilenberg, lawvere, edelman, baars |

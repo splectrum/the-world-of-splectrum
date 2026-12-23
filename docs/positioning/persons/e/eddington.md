@@ -1,71 +1,84 @@
 ---
 layout: default
-lastmod: 2026-05-27
+lastmod: 2026-12-23
 title: "Arthur Eddington (1882–1944)"
-description: "Arthur Eddington, British astrophysicist, named 'time's arrow', confirmed general relativity in 1919 and set out the theory of stellar structure."
+description: "Arthur Eddington, astronomer: time's arrow, two tables, the footprint we find to be our own, what holds a star up, and the eclipse."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Eddington
 
 # Arthur Eddington (1882–1944)
 
-Arthur Eddington, the astrophysicist who named time's arrow and led the 1919 eclipse expedition, was born on 28 December 1882 in Kendal, Westmorland, England, into a Quaker family. His father, the headmaster of a Quaker school, died of typhoid when Eddington was two. Eddington was educated at Brynmelyn School in Weston-super-Mare, then Owens College (later the University of Manchester), then Trinity College, Cambridge. He was Senior Wrangler in the Mathematical Tripos (1904) — the youngest at the time. He became a Fellow of Trinity (1907).
-
-He was chief assistant at the Royal Observatory, Greenwich (1906–13). He was Plumian Professor of Astronomy and Director of the Cambridge Observatories (1913–44) — positions he held for the rest of his life. He was elected Fellow of the Royal Society (1914), was knighted (1930), and received the Order of Merit (1938) and the Royal Medal (1928).
-
-Eddington was a conscientious objector during the First World War — his Quaker pacifism was deeply held. His colleagues secured a deferment by arguing that he was engaged in essential scientific work; the 1919 eclipse expedition, which he led, was partly organised to prevent his being called up.
-
-He was one of the first physicists outside Germany to understand and champion general relativity — his 1920 book [*Space, Time and Gravitation*](#eddington-1920) was the first comprehensive English-language account. His later philosophical writings ([*The Nature of the Physical World*](#eddington-1928), 1928; [*New Pathways in Science*](#eddington-1935), 1935; [*The Philosophy of Physical Science*](#eddington-1939), 1939) argued for a form of idealism: the laws of physics describe the structure of the mind rather than of an external world. Eddington argued that the laws of physics are epistemological rather than ontological — that the constants and structures physicists discover are features of the observational procedure, not of nature itself. This position was contested by other physicists and remains outside the mainstream.
-
-He died on 22 November 1944 in Cambridge, of cancer.
+[Arthur Eddington](https://mathshistory.st-andrews.ac.uk/Biographies/Eddington/), the astronomer who gave time its arrow and explained how a star holds itself up, was born in Kendal in 1882 into a Quaker family. He studied in Manchester and Cambridge and worked at the Royal Observatory in Greenwich. From 1913 he was professor in Cambridge, and from 1914 director of the observatory there. In 1918 he published a report on relativity, and in 1919 he led one of two expeditions that tested it during an eclipse. In lectures at Edinburgh in 1927 he explained the new physics, and what he thought of it, to a wide public. He died in Cambridge in 1944.
 
 ---
 
-## The arrow of time
+## Time's arrow
 
-[*The Nature of the Physical World*](#eddington-1928) (1928) — based on Eddington's Gifford Lectures at the University of Edinburgh — contains the passage that gave the concept its name:
+Shuffle a new pack of cards. The order in which it came is gone, and it does not come back, however long one goes on. Whenever something happens that cannot be undone, says Eddington in [*The Nature of the Physical World*](#eddington-1928) (1928), it is like this. Something random has come in. A stone falls. All its molecules move together, like soldiers on the march. It hits the ground, and the same motion goes on as heat, every molecule for itself.
 
-"Let us draw an arrow arbitrarily. If as we follow the arrow we find more and more of the random element in the state of the world, then the arrow is pointing towards the future; if the random element decreases the arrow points towards the past. That is the only distinction known to physics. This follows at once if our fundamental contention is admitted that the introduction of randomness is the only thing which cannot be undone. I shall use the phrase 'time's arrow' to express this one-way property of time which has no analogue in space."
+> "Let us draw an arrow arbitrarily. If as we follow the arrow we find more and more of the random element in the state of the world, then the arrow is pointing towards the future; if the random element decreases the arrow points towards the past."
 
-The formulation identifies entropy increase as the sole physical basis for the distinction between past and future. The fundamental equations of physics — Newton's mechanics, [Maxwell](/positioning/persons/m/maxwell/)'s electrodynamics, [Einstein](/positioning/persons/e/einstein/)'s field equations, the Schrödinger equation — are time-symmetric: they work equally well run backwards. Only the second law of thermodynamics introduces an asymmetry. Eddington elevated this from a technical observation in statistical mechanics to a question about the nature of time itself. The observation was not new ([Boltzmann](/positioning/persons/b/boltzmann/) had established the statistical foundations; [Clausius](https://en.wikipedia.org/wiki/Rudolf_Clausius) had formulated the second law), but Eddington's formulation crystallised the question that the subsequent century of physics would pursue: why does time have a direction when the fundamental equations are time-symmetric?
+He calls this *time's arrow*. In space there is nothing like it. Physics knows no other difference between past and future, and it finds this one only where many things are together. The Earth alone might as well go round the Sun the other way. What is measured is entropy. That it always grows holds for him "the supreme position among the laws of Nature".
 
----
+**More than an arrow.** Entropy puts events in order. It does not say that anything happens. That we know in another way. Consciousness has a "private door", he says, through which it learns something that no instrument shows. That things come to be is real.
 
-## The 1919 eclipse expedition
-
-The 1919 solar eclipse provided the first observational test of general relativity. Einstein's theory predicts that light passing near a massive body is deflected by the curvature of spacetime — and that the deflection is twice the value predicted by Newtonian gravity. During a total solar eclipse, stars near the sun become visible, and their apparent positions can be compared with their positions when the sun is elsewhere in the sky.
-
-Eddington led the expedition to the island of Príncipe (off the west coast of Africa); a second team, led by [Andrew Crommelin](https://en.wikipedia.org/wiki/Andrew_Claude_de_la_Cherois_Crommelin), observed from Sobral, Brazil. [The results](#dyson-1920), announced at a joint meeting of the Royal Society and the Royal Astronomical Society on 6 November 1919, confirmed the Einsteinian prediction. The announcement made Einstein an international figure overnight.
-
-The reliability of the 1919 data has been debated. The Príncipe plates were affected by cloud; Eddington excluded some data points from the analysis. Critics (notably [John Earman](#earman-1980) and [Clark Glymour](#earman-1980)) have argued that Eddington's analysis was influenced by his prior commitment to general relativity — that he selected the data that confirmed the prediction. More recent re-analyses of the original plates ([Kennefick](#kennefick-2019), 2019) have largely vindicated Eddington's result: the data, properly analysed, do support the Einsteinian deflection. The episode illustrates both the social dynamics of theory confirmation and the resilience of good data under re-examination. Eddington's case has become a standard example in debates about theory-ladenness of observation, cited by both sides.
+**The beginning.** Follow the arrow backwards, and there is more and more order. In the end one comes to a world in perfect order, with nothing before it. This is what follows, says Eddington, and it is incredible. He had no way out to offer.
 
 ---
 
-## Stellar structure
+## Two tables
 
-Eddington's astrophysical work, developed through the 1920s, established the theory of stellar interiors. [*The Internal Constitution of the Stars*](#eddington-1926) (1926) argued that stars are gaseous throughout (not liquid or solid in their interiors, as some had proposed), that they are in hydrostatic equilibrium (gravity pulling inward balanced by radiation pressure pushing outward), and that the source of stellar energy is subatomic — a prescient claim at a time when nuclear physics had not yet identified fusion as the mechanism.
+He sits down to write at two tables, the book begins. The one he has known since childhood. It has a colour, it is solid, and one can lean on it. The other is that of physics. It is almost entirely empty. Electric charges rush about in it, and together they take up hardly any room. And yet it carries the paper just as well.
 
-The **mass-luminosity relation**: Eddington showed that a star's luminosity is determined primarily by its mass — more massive stars are dramatically more luminous. The relation holds across a wide range of stellar types and became a foundational result in astrophysics. The **Eddington luminosity** (or Eddington limit) — the maximum luminosity a body can achieve before radiation pressure overcomes gravity — is named for this work.
+**An elephant on a slope.** How does the one become the other? In an examination there is the question of an elephant that slides down a grassy hill. For the physicist the elephant becomes two tons, and two tons are where the pointer of a scale comes to rest. The slope is an angle, read from another instrument. With this one can calculate how long the elephant takes. "The poetry fades out of the problem", he says. What physics has in its hands are pointer readings, and how they hang together.
+
+**What is behind the pointers?** Physics does not say. It knows the structure of the world, not what has this structure. This he had written already in [1920](#eddington-1920). At one place only do we know what is there from within, and that is in ourselves. So he dares to say: "the stuff of the world is mind-stuff". He adds at once that he does not quite mean mind, and not at all stuff.
+
+**A footprint.** How much of the laws comes from ourselves? In 1920 he tells of a strange footprint on the shore of the unknown. We puzzle over who may have left it. In the end we find out: it is our own. Later he compares it with Procrustes, who made his guests fit the bed. Whoever then measures them finds the length of the bed. At last he believed that the laws of physics, and even its numbers, can be found from the way we think, without experiment. He worked on this until his death. It convinced hardly anyone (told by [Helge Kragh](#kragh-2017)).
 
 ---
 
-## Where Eddington stops
+## Inside a star
 
-Eddington's later career was devoted to a speculative programme he called the "fundamental theory" — an attempt to derive the values of the fundamental physical constants (the fine-structure constant, the ratio of the proton mass to the electron mass, the number of particles in the universe) from purely theoretical principles. The programme, developed through the 1930s and published posthumously as [*Fundamental Theory*](#eddington-1946) (1946), was widely regarded by physicists as numerology — the appearance of precise derivation without genuine theoretical justification. [Chandrasekhar](https://en.wikipedia.org/wiki/Subrahmanyan_Chandrasekhar) called it "unbelievable" that the same physicist who produced the mass-luminosity relation also produced the fundamental theory.
+**What holds it up?** Its own weight presses the star together. The hot gas presses outwards. And so does the light on its way out. It is like a wind that blows through the star, he writes in [*The Internal Constitution of the Stars*](#eddington-1926) (1926). The heavier the star, the larger the share of the light. And the heavier the star, the brighter it is, by a definite rule.
+
+Imagine a physicist on a planet that is always covered by clouds. He has never seen a star. He calculates for balls of gas how strongly the gas presses in each and how strongly the light. The first has 10 grams, the second 100, the third 1,000, and so on. In small balls it is only the gas that counts, and in very large ones only the light. Only from about the thirty-third to the thirty-fifth do the two compete. There, says Eddington, we may expect something to happen. Then the clouds part, and he sees the stars. Nearly all of them have just these masses.
+
+**What makes it shine?** That a star shines because it slowly shrinks was "an unburied corpse", he said in an [address of 1920](#eddington-1920b). An atom of helium had been found to weigh a little less than the four atoms of hydrogen from which it could be made. If only a twentieth of a star is hydrogen that does this, he reckoned, the energy is more than enough. And if men learn to control it, he said, it may serve their well-being or their suicide.
+
+---
+
+## The eclipse
+
+Light that passes close to the Sun should be bent. After Newton one reckons 0.87 seconds of arc, and after [Einstein](/positioning/persons/e/einstein/) twice as much, 1.75. One can only see it when the Sun is dark. In May [1919](#dyson-1920) Eddington took photographs on the island of Príncipe, and others at Sobral in Brazil. Príncipe gave 1.61. Of two instruments at Sobral the one gave 1.98, the other 0.93. The images of this other one were poor, and its result was set aside.
+
+Did Eddington leave out what did not suit him? [John Earman and Clark Glymour](#earman-1980) (1980) raised doubts of this kind. [Daniel Kennefick](#kennefick-2007) (2007) went through the papers. The plates from Sobral were worked on in Greenwich and not by Eddington. The man in charge, Frank Dyson, was himself doubtful about Einstein's theory. When the plates were measured again by machine in 1979, the poor instrument gave 1.55.
+
+---
+
+## Critics
+
+**A plank with no solidity.** Stepping on a plank is really like stepping on a swarm of flies, Eddington had written, for there is nothing solid in it. *Solid* means being like a plank, answers [Susan Stebbing](#stebbing-1937) (1937). So a plank without solidity is nonsense. Physics describes something else and needs another language for it. To mix the two misleads.
+
+**Laws from the mind.** [Descartes](/positioning/persons/d/descartes/) derived the laws of motion from the perfection of God, remarked [C. D. Broad](/positioning/persons/b/broad/) in 1940. Eddington derives them from the peculiarities of the human mind (quoted by Kragh).
+
+**A star without an end.** [Subrahmanyan Chandrasekhar](#chandrasekhar-1935) had calculated what becomes of a star that has burnt out. Above a certain mass, about 1.4 times that of the Sun, no pressure can hold it up. Eddington saw what this meant. The star would shrink and shrink. "I think there should be a law of Nature to prevent a star from behaving in this absurd way!", he said in 1935. No such law was found. The heaviest of these stars end as [black holes](/positioning/persons/p/penrose/).
 
 ---
 
 ## References
 
+- <span id="chandrasekhar-1935"></span>**[Chandrasekhar, Subrahmanyan](https://en.wikipedia.org/wiki/Subrahmanyan_Chandrasekhar)** (1935). [The highly collapsed configurations of a stellar mass (second paper)](https://doi.org/10.1093/mnras/95.3.207). *Monthly Notices of the Royal Astronomical Society* 95(3): 207–225.
 - <span id="dyson-1920"></span>**[Dyson, Frank W.](https://en.wikipedia.org/wiki/Frank_Watson_Dyson)**, Arthur S. Eddington and Charles Davidson (1920). [A determination of the deflection of light by the sun's gravitational field, from observations made at the total eclipse of May 29, 1919](https://doi.org/10.1098/rsta.1920.0009). *Philosophical Transactions of the Royal Society of London A* 220: 291–333.
 - <span id="earman-1980"></span>**[Earman, John](https://en.wikipedia.org/wiki/John_Earman)** and [Clark Glymour](https://en.wikipedia.org/wiki/Clark_Glymour) (1980). [Relativity and eclipses: the British eclipse expeditions of 1919 and their predecessors](https://doi.org/10.2307/27757471). *Historical Studies in the Physical Sciences* 11(1): 49–85.
 - <span id="eddington-1920"></span>**Eddington, Arthur S.** (1920). [*Space, Time and Gravitation: An Outline of the General Relativity Theory*](https://archive.org/details/spacetimegravi00eddi). Cambridge: Cambridge University Press.
+- <span id="eddington-1920b"></span>**Eddington, Arthur S.** (1920). [The internal constitution of the stars](https://doi.org/10.1038/106014a0). *Nature* 106: 14–20. Quoted from the reprint in *The Scientific Monthly*, [archive.org](https://archive.org/details/jstor-6491).
 - <span id="eddington-1926"></span>**Eddington, Arthur S.** (1926). *The Internal Constitution of the Stars*. Cambridge: Cambridge University Press.
 - <span id="eddington-1928"></span>**Eddington, Arthur S.** (1928). [*The Nature of the Physical World*](https://archive.org/details/natureofphysical00eddi). Cambridge: Cambridge University Press.
-- <span id="eddington-1935"></span>**Eddington, Arthur S.** (1935). *New Pathways in Science*. Cambridge: Cambridge University Press.
-- <span id="eddington-1939"></span>**Eddington, Arthur S.** (1939). *The Philosophy of Physical Science*. Cambridge: Cambridge University Press.
-- <span id="eddington-1946"></span>**Eddington, Arthur S.** (1946). *Fundamental Theory*. Cambridge: Cambridge University Press.
-- <span id="kennefick-2019"></span>**Kennefick, Daniel** (2019). [*No Shadow of a Doubt: The 1919 Eclipse That Confirmed Einstein's Theory of Relativity*](https://doi.org/10.1515/9780691190051). Princeton: Princeton University Press.
+- <span id="kennefick-2007"></span>**Kennefick, Daniel** (2007). [Not only because of theory: Dyson, Eddington and the competing myths of the 1919 eclipse expedition](https://arxiv.org/abs/0709.0685). arXiv:0709.0685.
+- <span id="kragh-2017"></span>**[Kragh, Helge](https://en.wikipedia.org/wiki/Helge_Kragh)** (2017). [Eddington's dream: a failed theory of everything](https://doi.org/10.1007/978-3-319-43760-6_3). In Ian T. Durham and Dean Rickles (eds), *Information and Interaction: Eddington, Wheeler, and the Limits of Knowledge*, 45–58. Cham: Springer. Quoted from the author's preprint, "On Arthur Eddington's theory of everything", [arXiv:1510.04046](https://arxiv.org/abs/1510.04046).
+- <span id="stebbing-1937"></span>**[Stebbing, L. Susan](https://en.wikipedia.org/wiki/Susan_Stebbing)** (1937). *Philosophy and the Physicists*. London: Methuen. Quoted as in Michael Beaney and Siobhan Chapman, [Susan Stebbing](https://plato.stanford.edu/entries/stebbing/), *Stanford Encyclopedia of Philosophy*.
 
 ---
 
