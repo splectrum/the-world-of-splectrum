@@ -1,11 +1,11 @@
 ---
 layout: default
 title: "Pluralism"
-description: "Pluralism, the positions holding that the many are real and none is privileged: its five dimensions, pluralism versus pluralisation, and its disputes."
-lastmod: 2026-12-22
+description: "Pluralism: the view that there are many and not one, of things, ways of knowing, goods or powers. Its kinds, its critics, and pluralisation."
+lastmod: 2026-12-23
 index_name: "Pluralism"
 field: "philosophy"
-summary: "Pluralism is less a single doctrine than a recurring conclusion: across metaphysics, knowing, language, value and politics, thinkers on different problems arrive at the view that the many are real, irreducibly many, and none privileged over the rest. Its figures run from James and Whitehead through Goodman, Kuhn and Wittgenstein to Berlin's value pluralism and Arendt's politics. It lives in recurring disputes: the boundary with relativism, the self-refutation charge, the anything-goes problem, and realism."
+summary: "Pluralism is the view, about some matter, that there are several and not one: several kinds of being, true descriptions, basic goods, or centres of power. One can be a pluralist about one and not another. Its figures run from James and Whitehead through Goodman and Wittgenstein to Berlin and Arendt. Its critics ask whether it ends in relativism, whether it refutes itself, whether anything goes, and whether there is not one world after all."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Pluralism
@@ -14,19 +14,19 @@ summary: "Pluralism is less a single doctrine than a recurring conclusion: acros
 
 {% include subject-summary.html %}
 
-A pluralist metaphysics counts many kinds of things; a pluralist epistemology counts many valid ways of knowing; value pluralism counts many ultimate goods that cannot be ranked on one scale. The traditions rarely cite each other, and each arrives through its own concerns — which is itself one of the striking facts about the position.
+A pluralist metaphysics counts many kinds of things; a pluralist epistemology counts many valid ways of knowing; value pluralism counts many ultimate goods that cannot be ranked on one scale.
 
 ## The dimensions
 
-The map of who says what, dimension by dimension — from [James](/positioning/persons/j/james/)'s pluralistic universe and [Whitehead](/positioning/persons/w/whitehead/)'s actual occasions, through [Feyerabend](/positioning/persons/f/feyerabend/), [Goodman](/positioning/persons/g/goodman/) and [Kuhn](/positioning/persons/k/kuhn/) on knowing, [Wittgenstein](/positioning/persons/w/wittgenstein/) and [Rorty](/positioning/persons/r/rorty/) on language, [Berlin](/positioning/persons/b/berlin/) on value, to [Arendt](/positioning/persons/a/arendt/), [Dahl](/positioning/persons/d/dahl/) and [Laski](/positioning/persons/l/laski/) on politics — is walked in [The dimensions of pluralism](/positioning/subjects/p/pluralism/the-dimensions/).
+The map of who says what, dimension by dimension — from [James](/positioning/persons/j/james/)'s pluralistic universe and [Whitehead](/positioning/persons/w/whitehead/)'s actual occasions, through [Feyerabend](/positioning/persons/f/feyerabend/) and [Goodman](/positioning/persons/g/goodman/) on knowing, [Wittgenstein](/positioning/persons/w/wittgenstein/) and [Rorty](/positioning/persons/r/rorty/) on language, [Berlin](/positioning/persons/b/berlin/) on value, to [Arendt](/positioning/persons/a/arendt/), [Dahl](/positioning/persons/d/dahl/) and [Laski](/positioning/persons/l/laski/) on politics — is walked in [The dimensions of pluralism](/positioning/subjects/p/pluralism/the-dimensions/).
 
 ## Pluralism and pluralisation
 
-[William Connolly](/positioning/persons/c/connolly/) draws a distinction that cuts across all the dimensions: *pluralism* names existing diversity — there are many — while *pluralisation* names the emergence of new diversity — the many keep growing. Most pluralist positions describe a state; Connolly's point is that the state has a history and a future, and a pluralism with no account of how new pluralities arise has described its subject at a standstill.
+[William Connolly](/positioning/persons/c/connolly/) draws a distinction that cuts across all the dimensions: *pluralism* names existing diversity — there are many — while *pluralisation* names the emergence of new diversity — the many keep growing. Most pluralist positions describe a state; Connolly's point is that new ways of living keep arising, and must first fight for their place.
 
 ## What pluralism is not
 
-Pluralism defines itself against two neighbours. Against **monism** — the conviction that reality, knowledge, or value reduces to one substance, one method, one good — pluralism holds that the many are not appearances of a deeper one. Against **relativism** — the position that any view is as good as any other because there is no standard at all — most pluralists insist on a real boundary: the many are genuinely many, but not anything goes. Whether that boundary holds under pressure is the field's most persistent internal argument, and it leads the disputes below.
+Pluralism is often set against two neighbours. Against **monism** — the conviction that reality, knowledge, or value reduces to one substance, one method, one good — pluralism holds that the many are not appearances of a deeper one. Against **relativism** — the position that what is true for one person or society may not be true for another, with no place outside from which to decide — many pluralists draw a line. Others, such as [David Wong](/positioning/persons/w/wong/), are both. Whether that boundary holds under pressure is told first among the disputes below.
 
 ## The disputes
 

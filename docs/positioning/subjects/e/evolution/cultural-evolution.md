@@ -29,7 +29,7 @@ The most ambitious use of the apparatus is at the level of groups. Boyd, Richers
 
 ## Placement
 
-In the space [Peter Godfrey-Smith](/positioning/persons/g/godfrey-smith/) built for grading Darwinian populations, culture sits toward the marginal side: transmission is low in fidelity, and in human societies success often depends on position rather than on the intrinsic character of a variant. The grading itself is on [the criterion](/positioning/subjects/e/evolution/the-criterion/) page. The objection that the whole framework misdescribes culture, from Joseph Fracchia and [Richard Lewontin](/positioning/persons/l/lewontin/) and from [Tim Ingold](https://en.wikipedia.org/wiki/Tim_Ingold), is set out with the older stage theories in [Deep time and evolution](/positioning/subjects/p/philosophy-of-history/deep-time-and-evolution/).
+In the space [Peter Godfrey-Smith](/positioning/persons/g/godfrey-smith/) built for grading Darwinian populations, culture sits toward the marginal side: transmission is low in fidelity, and in human societies success often depends on position rather than on the intrinsic character of a variant. The grading itself is on [the criterion](/positioning/subjects/e/evolution/the-criterion/) page. The objection that the whole framework misdescribes culture, from Joseph Fracchia and [Richard Lewontin](/positioning/persons/l/lewontin/), is set out with the replies to it in [Deep time and evolution](/positioning/subjects/p/philosophy-of-history/deep-time-and-evolution/).
 
 ## References
 

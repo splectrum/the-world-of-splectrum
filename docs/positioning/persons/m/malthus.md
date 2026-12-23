@@ -66,7 +66,3 @@ Ricardo would not have it. "Men err in their production; there is no deficiency 
 - <span id="malthus-1815"></span>**Malthus, Thomas Robert** (1815). [*An Inquiry into the Nature and Progress of Rent, and the Principles by Which It Is Regulated*](https://archive.org/details/inquiryintonatur00maltuoft). London: John Murray.
 - <span id="malthus-1820"></span>**Malthus, Thomas Robert** (1820). [*Principles of Political Economy Considered with a View to Their Practical Application*](https://archive.org/details/10389061bsb). London: John Murray.
 - <span id="ricardo-1887"></span>**[Ricardo, David](https://en.wikipedia.org/wiki/David_Ricardo)** (1887). [*Letters of David Ricardo to Thomas Robert Malthus, 1810–1823*](https://www.gutenberg.org/ebooks/36345), ed. James Bonar. Oxford: Clarendon Press.
-
----
-
-See also: [Mutualism](/positioning/subjects/m/mutualism/)

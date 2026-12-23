@@ -1,45 +1,65 @@
 ---
 layout: default
 title: "Liberty and the self"
-description: "Negative, positive and republican liberty, and the liberal–communitarian debate over whether the self is prior to its attachments or constituted by them."
-lastmod: 2026-06-27
+description: "What is it to be free? Berlin's two liberties, the slave with a kindly master, Mill on harm, and whether we choose who we are: Sandel, Taylor, Rawls."
+lastmod: 2026-12-23
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Political philosophy](/positioning/subjects/p/political-philosophy/) > Liberty and the self
 
 # Liberty and the self
 
-What it is to be free, and what kind of self is doing the being-free, are the two questions of this branch — and they turn out to be one question seen twice. A theory of liberty presupposes a picture of the self whose liberty is at stake; an argument about the self carries a politics of what may be demanded of it. The disputes here are where those pictures clash.
+You drive to the tobacconist and want to get there before it shuts. Nobody stops you. So you are free. But it is the craving that drives you, and because of it you will miss a train that is important to you. Are you your own master ([Carter and Huseynli](#carter-2026), 2026)? What is freedom, and who is it that is free?
+
+## Is anybody stopping me?
+
+[Isaiah Berlin](/positioning/persons/b/berlin/) ([1958](#berlin-1958)) told two answers apart. I am free if nobody hinders me. This is *negative* liberty. I am free if I am my own master. This is *positive* liberty. Both are real values for him. But the second can be turned into its opposite. If I am a slave to my passions, there must be a truer self in me that wants something better. Others may know better than I what it wants, the church perhaps or the state. And if they force me, they are only setting me free. Berlin calls this a "monstrous impersonation".
+
+[Charles Taylor](/positioning/persons/t/taylor/) ([1979](#taylor-1979)) holds to the second answer. Freedom is something one does, and not only a lack of obstacles. I can be wrong about what I really want, and be hindered by my own fear. [Gerald MacCallum](#maccallum-1967) (1967) finds only one idea here and not two. Someone is always free *from* something, *to do* something. The dispute is about who and what one puts in.
+
+## The kindly master
+
+A slave has a mild master who lets them do as they like. Or they know his moods and keep out of his way. Nobody interferes with them. Are they free? No, say the *republicans*, for the master could do otherwise at any time. "It was slavery—not its mere incidents—that I hated," wrote Frederick Douglass, who had been a slave. To be free is to be in nobody's arbitrary power, say [Philip Pettit](#pettit-1997) (1997) and [Quentin Skinner](#skinner-1998) (1998). One's freedom is not then a gift that could be withdrawn.
+
+The laws of a free state can on this view make people free, even where they interfere. Must one then have a third idea of freedom? Ian Carter and Matthew Kramer think not: whoever has a master is less likely to be left alone, and this is all. But we do not want a better master, Pettit answers. We want one who is less of a master ([Frank Lovett](#lovett-2026), 2026).
+
+## When may others interfere?
+
+Only "to prevent harm to others", says [John Stuart Mill](#mill-1859) (1859). My own good is not reason enough. In a newspaper one may write that corn-dealers starve the poor. To shout it to an angry crowd before a corn-dealer's house is something else. And if somebody is about to step on to a bridge that is not safe, and there is no time to warn them, one may hold them back, "for liberty consists in doing what one desires, and he does not desire to fall into the river".
+
+Mill did not mean this for everybody. For "barbarians" he held despotism to be "a legitimate mode of government", if it meant to improve them.
+
+Is harm the only reason? A society may also defend its morals by law, said the judge Patrick Devlin (1965), or it falls apart. H. L. A. Hart had answered an earlier lecture of his in 1963: a society can change its morals without falling apart.
+
+## Who does the choosing?
+
+[Rawls](/positioning/persons/r/rawls/) asks what rules we would choose if we did not know who we are, what we believe and to whom we belong. But can one think all this away?
+
+**We are not without ties.** We are "members of this family or community or nation or people", says [Michael Sandel](/positioning/persons/s/sandel/) ([1982](#sandel-1982)), and cannot step back from all of it at once. For somebody who must keep the Sabbath this is not a wish, like that of another who wants the day off to watch football. [Alasdair MacIntyre](/positioning/persons/m/macintyre/) ([1981](#macintyre-1981)) writes: "I am born with a past." And Taylor charges the liberals with *atomism*. They forget that one can learn to choose only in a society which keeps this ability alive. Such thinkers are called *communitarians*, mostly by others.
+
+**But one can ask.** I grew up with certain beliefs. I can still ask whether they are true, answers [Will Kymlicka](#kymlicka-1989) (1989). More is not needed for liberalism. And Rawls ([1993](#rawls-1993)) says that his theory does not tell what a self is. It says only how citizens who believe different things can live under the same rules.
+
+**And one's own people can be wrong.** If justice is what a community believes, one can no longer criticise it. Sandel ([1998](#sandel-1998)) does not want this either. Neo-Nazis wanted to march in Skokie, and Martin Luther King marched for civil rights. To tell the two apart one must look at what they march for.
+
+## What has grown
+
+What if one does not first ask how free the single person is? A state is not a partnership "in a trade of pepper and coffee", writes [Edmund Burke](#burke-1790) (1790), which one can end as one likes. It joins the living with the dead and with "those who are to be born". Only "with infinite caution" should one pull down a building that has served people for ages. And one does not learn to cook from a cookery book, says [Michael Oakeshott](/positioning/persons/o/oakeshott/). In politics too one can do more than one can put into rules.
 
 ---
-
-## Three concepts of liberty
-
-[Isaiah Berlin](#berlin-1958)'s "Two Concepts of Liberty" (1958) drew the distinction the field still works from. *Negative* liberty is the absence of interference — freedom as the space within which one is left alone to act, bounded only where it would impede another. *Positive* liberty is the presence of self-mastery — freedom as the capacity for self-direction, being one's own master rather than driven by forces one disowns. Berlin's warning was that positive liberty, innocent in itself, can be turned: once freedom is identified with a "higher" or "rational" self, an authority can claim to free people *against their will* by aligning them with what they would want if only they were wise enough — coercion rebranded as liberation.
-
-A third concept reframes the choice. The [republican](https://plato.stanford.edu/entries/republicanism/) tradition, recovered by [Quentin Skinner](https://en.wikipedia.org/wiki/Quentin_Skinner) and given systematic form by [Philip Pettit](#pettit-1997) (*Republicanism*, 1997), defines freedom as *non-domination*: not the absence of interference but the absence of subjection to arbitrary power. The test case is the benevolent master who never interferes — on the negative view his contented slave is free, since unimpeded; on the republican view the slave is unfree all the same, because he lives at another's mercy, his liberty a gift that could be withdrawn. Non-domination demands not just that no one interferes but that no one *could* interfere arbitrarily — which turns freedom into a matter of institutions, the rule of law and accountable power, rather than merely of being let alone.
-
-## The liberal self
-
-Liberalism's account of the self underwrites its politics. The liberal subject is, in the first instance, an individual: prior to its social roles, a bearer of rights, the author of its own conception of the good. [Mill](#mill-1859)'s *On Liberty* (1859) gives the canonical defence — the harm principle, that power may be exercised over a member of society against their will only to prevent harm to others, and the case for individuality and diversity as conditions of human flourishing. [Rawls](/positioning/persons/r/rawls/)'s veil of ignorance abstracts the self from its particular attachments precisely to find principles no one could reject on the basis of where they happen to stand. The strength of the picture is its neutrality: by not presupposing any one conception of the good life, a liberal order claims to leave room for all of them.
-
-## The communitarian reply
-
-The [communitarian](https://plato.stanford.edu/entries/communitarianism/) critics of the 1980s argued that this neutral, prior self is a fiction, and a consequential one. [Michael Sandel](#sandel-1982) (*Liberalism and the Limits of Justice*, 1982) pressed the charge directly: Rawls's theory needs a self that is there before its ends and chooses them, and we are not such selves — real selves are *encumbered*, partly constituted by loyalties and commitments they did not choose and could not shed without ceasing to be themselves. [Alasdair MacIntyre](#macintyre-1981) (*After Virtue*, 1981) argued that moral reasoning is unintelligible outside a tradition and a narrative that give the agent's life its shape. [Charles Taylor](/positioning/persons/t/taylor/) traced how identity is formed dialogically, in relation to others and to shared frameworks of meaning, not assembled by a self that precedes them. [Michael Walzer](https://en.wikipedia.org/wiki/Michael_Walzer) located justice in the shared understandings of a particular community rather than in principles chosen from nowhere.
-
-The dispute that follows — the **liberal–communitarian debate** — is one of the field's defining fronts. Its real question is whether justice can be neutral about the good, or whether any workable politics must presuppose some shared conception of how to live. It is not cleanly won. [Rawls](#rawls-1993)'s *Political Liberalism* (1993) can be read as conceding part of the charge — dropping the comprehensive picture for a strictly political conception that asks only for an overlapping consensus among divergent doctrines — while [Will Kymlicka](#kymlicka-1989) (1989) grants that we find ourselves with ties, and asks only that none be exempt from re-examination. Sandel, for his part, rejects the view that rights rest on whatever values prevail in a community ([1998](#sandel-1998)). The self that politics is built for remains contested, and with it the kind of freedom such a self can have.
 
 ## References
 
 - <span id="berlin-1958"></span>**[Berlin, Isaiah](/positioning/persons/b/berlin/)** (1958). *Two Concepts of Liberty: An Inaugural Lecture Delivered before the University of Oxford on 31 October 1958*. Oxford: Clarendon Press.
+- <span id="burke-1790"></span>**[Burke, Edmund](https://en.wikipedia.org/wiki/Edmund_Burke)** (1790). [*Reflections on the Revolution in France*](https://www.gutenberg.org/ebooks/15679). London: J. Dodsley.
+- <span id="carter-2026"></span>**Carter, Ian and Ilkin Huseynli** (2026). [Positive and negative liberty](https://plato.stanford.edu/entries/liberty-positive-negative/). *Stanford Encyclopedia of Philosophy*.
 - <span id="kymlicka-1989"></span>**[Kymlicka, Will](https://en.wikipedia.org/wiki/Will_Kymlicka)** (1989). *Liberalism, Community and Culture*. Oxford: Clarendon Press.
+- <span id="lovett-2026"></span>**Lovett, Frank** (2026). [Republicanism](https://plato.stanford.edu/entries/republicanism/). *Stanford Encyclopedia of Philosophy*.
+- <span id="maccallum-1967"></span>**MacCallum, Gerald C.** (1967). [Negative and positive freedom](https://doi.org/10.2307/2183622). *Philosophical Review* 76(3): 312–334.
 - <span id="macintyre-1981"></span>**[MacIntyre, Alasdair](/positioning/persons/m/macintyre/)** (1981). *After Virtue: A Study in Moral Theory*. London: Duckworth.
 - <span id="mill-1859"></span>**[Mill, John Stuart](https://en.wikipedia.org/wiki/John_Stuart_Mill)** (1859). [*On Liberty*](https://archive.org/details/onlibertyxero00milluoft). London: John W. Parker and Son.
 - <span id="pettit-1997"></span>**[Pettit, Philip](https://en.wikipedia.org/wiki/Philip_Pettit)** (1997). [*Republicanism: A Theory of Freedom and Government*](https://doi.org/10.1093/0198296428.001.0001). Oxford: Oxford University Press.
 - <span id="rawls-1993"></span>**[Rawls, John](/positioning/persons/r/rawls/)** (1993). *Political Liberalism*. New York: Columbia University Press.
 - <span id="sandel-1982"></span>**[Sandel, Michael J.](/positioning/persons/s/sandel/)** (1982). [*Liberalism and the Limits of Justice*](https://doi.org/10.1017/CBO9780511810152). Cambridge: Cambridge University Press (linked: the second edition, 1998).
 - <span id="sandel-1998"></span>**[Sandel, Michael J.](/positioning/persons/s/sandel/)** (1998). [Preface to the second edition: The limits of communitarianism](https://assets.cambridge.org/97805215/67411/frontmatter/9780521567411_frontmatter.pdf). In *Liberalism and the Limits of Justice*, 2nd ed., ix–xvi. Cambridge: Cambridge University Press.
-
----
-
-See also: [Authority, legitimacy, and justice](/positioning/subjects/p/political-philosophy/authority-legitimacy-and-justice/) · [The one and the many](/positioning/subjects/p/political-philosophy/the-one-and-the-many/) · [Political philosophy](/positioning/subjects/p/political-philosophy/) (the bundle)
+- <span id="skinner-1998"></span>**Skinner, Quentin** (1998). [*Liberty before Liberalism*](https://doi.org/10.1017/CBO9781139171274). Cambridge: Cambridge University Press.
+- <span id="taylor-1979"></span>**[Taylor, Charles](/positioning/persons/t/taylor/)** (1979). "What's wrong with negative liberty". In Alan Ryan (ed.), *The Idea of Freedom: Essays in Honour of Isaiah Berlin*, 175–193. Oxford: Oxford University Press.

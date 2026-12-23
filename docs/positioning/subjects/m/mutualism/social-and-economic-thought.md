@@ -1,86 +1,77 @@
 ---
 layout: default
-lastmod: 2026-05-17
+lastmod: 2026-12-23
 title: "Mutualism in social and economic thought"
-description: "Mutualism in social and economic thought, from Proudhon and the American individualists to the cooperative movement and today's commons-based developments."
+description: "How should people deal with one another so that nobody lives off others' work? Proudhon, Warren, Greene and Tucker, Rochdale's shop, critics and neighbours."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Mutualism](/positioning/subjects/m/mutualism/) > Social and Economic Thought
 
 # Mutualism in social and economic thought
 
-## European reception of Proudhonian mutualism
+Two hundred grenadiers set up the obelisk of Luxor in Paris in a few hours. Could one man have done it in two hundred days? Never. But the owner pays each for his day, and keeps what only all of them together could do. So [Pierre-Joseph Proudhon](/positioning/persons/p/proudhon/) argues in [1840](#proudhon-1840). How would people have to deal with one another so that nobody lives from the work of others?
 
-[Proudhon](/positioning/persons/p/proudhon/)'s mutualism did not travel unopposed. [Marx](#marx-1847) replied directly to Proudhon's [*Système des contradictions économiques*](#proudhon-1846) (1846) with [*Misère de la philosophie*](#marx-1847) (1847) — what [Engels](#engels-1885) later described as the record of "the irreparable rupture" between them. From this point the mutualist and emerging Marxist currents were institutionally and theoretically distinct.
+## One for one
 
-The [International Workingmen's Association](https://en.wikipedia.org/wiki/International_Workingmen%27s_Association) (IWA), founded in 1864, brought the conflict into institutional form — Proudhonists, Marxists, Blanquists, English trade unionists, and later [Bakunin](https://en.wikipedia.org/wiki/Mikhail_Bakunin)'s collectivist anarchists. At the Hague Congress (1872), Bakunin was expelled and the organisation effectively dissolved. The split is the standard marker between the Marxist socialist tradition and the anarchist tradition as institutionally distinct movements.
+A seat in the theatre is mine to sit in. But it is mine only as long as I sit there. I do not own it. Proudhon tells *possession*, which means use, from *property*, which means living from what others use. The second is theft.
 
-Bakunin's collectivist anarchism continued the anti-state line; [Kropotkin](/positioning/persons/k/kropotkin/)'s later anarcho-communism sat further along the same trajectory. The mutualist–collectivist–communist sequence within anarchism is one continuous lineage, with mutualism the founding term.
+He does not want the state to own everything instead. People should exchange at what a thing has cost, and borrow without interest. They should bind themselves to one another by contracts, from the workshop up to the federation of peoples. He calls this *mutuality* ([1865](#proudhon-1865)). In 1849 he founded a People's Bank for it. Some 37,000 people joined, and it closed before it had really opened. The silk workers of Lyon are said to have called themselves *mutualists* before him.
 
-## The American individualist tradition
+**It is not enough.** Fair exchange suits small workshops and not large industry, objected [Karl Marx](/positioning/persons/m/marx/) ([1847](#marx-1847)). With large industry one has either its misery or another way of producing altogether. Friedrich Engels ([1885](#engels-1885)) saw in this book the final break between the two.
 
-[William Batchelder Greene](https://en.wikipedia.org/wiki/William_Batchelder_Greene) (1819–1878) brought Proudhonian mutualism into the United States with a focus on free banking and mutual credit. Earlier and contemporary figures worked in adjacent territory: [Josiah Warren](https://en.wikipedia.org/wiki/Josiah_Warren)'s Cincinnati Time Store (1827) experimented with labour-based currency; [Lysander Spooner](https://en.wikipedia.org/wiki/Lysander_Spooner) advocated free markets in currency and postal services against state monopoly and acted on it — his [American Letter Mail Company](https://en.wikipedia.org/wiki/American_Letter_Mail_Company) (1844–1851) was a private competitor to the United States Post Office.
+**One cannot work it out.** In a coal mine one man works the machine and another hews the coal. How much has each contributed? Nobody can say, wrote [Peter Kropotkin](/positioning/persons/k/kropotkin/) ([1892](#kropotkin-1892)). So everyone should have what they need.
 
-[Benjamin Tucker](https://en.wikipedia.org/wiki/Benjamin_Tucker), publisher of *Liberty* (1881–1908), brought European and American mutualist thought together in a synthesis he called individualist anarchism. Tucker named four state-enforced monopolies — the money monopoly, the land monopoly, the tariff monopoly, and the patent monopoly — as the structural supports of capitalism, and described his programme of dismantling them as "anarchistic socialism."
+**Half of mankind is missing.** Proudhon wanted women in the household. [Jenny d'Héricourt](#hericourt-1860) (1860) took him at his word: let him prove that women lack conscience, reason or freedom, or respect them as equals.
 
-The New England Labor Reform League (founded 1869 by [Ezra](https://en.wikipedia.org/wiki/Ezra_Heywood) and [Angela Heywood](https://en.wikipedia.org/wiki/Angela_Heywood)) carried the tradition through the late nineteenth century via the magazine *The Word*.
+## Cost the limit of price
 
-## The contested twentieth-century reception
+[Josiah Warren](https://en.wikipedia.org/wiki/Josiah_Warren) opened a shop in Cincinnati in 1827. A clock measured his time. The goods cost what he himself had paid, and a few per cent for expenses. For his work the customer paid in time, with a note that promised as much work of their own. One should not take more for a thing because another needs it badly. Cost should be the limit of price ([1852](#warren-1852)).
 
-*Liberty* ceased publication in 1908 after a fire destroyed Tucker's stock and plates. The American individualist tradition went dormant.
+[William Greene](https://en.wikipedia.org/wiki/William_Batchelder_Greene) thought out a bank without interest in [1850](#greene-1850). Whoever joins pledges property, such as a house, and can borrow notes for up to half its value. They pay only what running the bank costs. For the notes are backed by what the members own, and nobody has lent them anything.
 
-[Murray Rothbard](#rothbard-1965) (1926–1995), who coined "anarcho-capitalism," claimed Spooner and Tucker as forebears in his 1965 essay ["The Spooner-Tucker Doctrine"](#rothbard-1965) — endorsing their political philosophy while rejecting their economic foundations. [Kevin Carson](#carson-2004)'s [*Studies in Mutualist Political Economy*](#carson-2004) (2004; second edition 2007) is the principal contemporary reclaim within the anti-capitalist line, working through the Center for a Stateless Society (C4SS).
+[Benjamin Tucker](#tucker-1888) (1888) brought this together with Proudhon. Why can some live from interest, rent and profit? Because the state protects four monopolies: of money, of land, of trade behind tariffs, and of patents. If these fell, competition itself would bring prices down to cost. One needs no state for this. People could refuse to pay taxes. Later he feared that the great trusts had grown too strong for competition alone.
 
-The dispute turns on whether the labour theory of value and the explicitly anti-capitalist normative commitments travel with the rest of the tradition. Tucker described interest, rent, and profit as forms of usury and viewed his individualist anarchism as a form of socialism. Most contemporary scholarship and the anarchist tradition treat the anarcho-capitalist reception as a selective appropriation; right-libertarian commentators treat it as a legitimate development. The contestation is part of the tradition's actual life.
+## Whose heirs?
 
-## The cooperative movement
+Is this socialism, or the free market? Tucker said that it was both. [Murray Rothbard](#rothbard-1965) admired him, and wanted a society without a state in which one may take interest and rent. For him Tucker had above all got the economics wrong. The mutualists were taken over by the right in this way, answers [Kevin Carson](#carson-2004). One can, he says, be for free markets and against capitalism.
 
-The [Rochdale Society of Equitable Pioneers](https://en.wikipedia.org/wiki/Rochdale_Society_of_Equitable_Pioneers) (1844) is the conventional starting point for the modern cooperative movement. The formation behind it is [Robert Owen](https://en.wikipedia.org/wiki/Robert_Owen) (1771–1858) — manufacturer, reformer, and utopian community founder whose projects mostly failed, but whose cooperative store model survived and became the institutional vehicle.
+## The shop in Toad Lane
 
-The Rochdale Pioneers were Owenites and Chartists — the "Equitable" in the society's name echoed Owen's vocabulary directly. The principles they established — voluntary and open membership, democratic member control, member economic participation, autonomy and independence — shaped the cooperative tradition. The lineage from Owen is genuine and the inheritance is selective: Owen's stance was paternalistic; the Pioneers placed worker ownership and democratic control at the centre.
+On 21 December 1844 weavers in Rochdale opened a shop. They had saved 28 pounds, penny by penny. They sold flour, butter, sugar and oatmeal. What was left over went back to those who had bought there, according to how much they had bought ([George Holyoake](#holyoake-1882), 1882). They wanted more than this. The society was to buy or rent land on which its members could work who had no work, and in the end to found a colony that supported itself.
 
-The cooperative movement grew through the nineteenth and twentieth centuries across consumer, agricultural, and producer forms, becoming a global institutional presence.
+Little came of the colony. But the shop became the model for co-operatives in many countries. In 1937 their international alliance adopted principles named after Rochdale. It has changed them since, most recently in 1995.
 
-## Adjacent traditions
+## Neighbours
 
-Two nineteenth-century traditions sit alongside mutualism, sharing the anti-monopoly instinct and the concern with wide distribution of productive resources, without sharing mutualism's anarchist or libertarian-socialist trajectory.
+Others have looked for something between the state and the great companies. Most of them did not call it mutualism.
 
-**Distributism.** [Hilaire Belloc](https://en.wikipedia.org/wiki/Hilaire_Belloc) (1870–1953) and [G. K. Chesterton](https://en.wikipedia.org/wiki/G._K._Chesterton) (1874–1936) were Catholic intellectuals grounded in Catholic Social Teaching and the principle of [subsidiarity](https://en.wikipedia.org/wiki/Subsidiarity_(Catholicism)), advocating wide distribution of small property as the antidote to both state socialism and concentrated corporate capitalism. Chesterton's formulation: "Too much capitalism does not mean too many capitalists, but too few capitalists."
+- **Small property for all.** So Hilaire Belloc and G. K. Chesterton wanted it. They called it *distributism*.
+- **A tax on land.** Nobody has made the land. So what it brings in without work belongs to all, said [Henry George](#george-1879) (1879).
+- **Common goods.** In Alanya in Turkey the fishers draw lots for who may fish where, and each day everyone moves on by one place. [Elinor Ostrom](/positioning/persons/o/ostrom/) ([1990](#ostrom-1990)) studied such rules. People can manage, though not always, without a state and without selling the sea.
+- **Working together without pay.** Free software and Wikipedia have come about in this way. [Yochai Benkler](#benkler-2006) (2006) calls it *peer production*.
+- **Platforms that belong to those who work on them.** [Trebor Scholz](#scholz-2016) (2016) calls for them, and for "an ideology of felt mutualism".
 
-**Georgism.** [Henry George](#george-1879) (1839–1897) argued in [*Progress and Poverty*](#george-1879) (1879) that the private appropriation of economic rent on land is the structural cause of persistent poverty, and proposed a [single tax](https://en.wikipedia.org/wiki/Land_value_tax) on the unimproved value of land. Distinct from Proudhonian free-credit and Tucker's "land monopoly" framing, though all three identify land tenure as a structural source of exploitation.
+And is exchange really the beginning? A gift too obliges one to give something back, wrote [Marcel Mauss](#mauss-1925) (1925). [David Graeber](#graeber-2011) (2011) doubts that people first bartered with one another. Among neighbours one owes one another something, and nobody keeps exact accounts.
 
-## Twentieth and twenty-first century developments
-
-Mutualism persists as a current within libertarian socialist thought, overlapping with anarcho-syndicalism and cooperative economics. Late twentieth and twenty-first century developments have brought mutualist ideas into new domains:
-
-- **[Yochai Benkler](#benkler-2002)** — "commons-based peer production" ([2002](#benkler-2002)); [*The Wealth of Networks*](#benkler-2006) (2006).
-- **[Michel Bauwens](https://en.wikipedia.org/wiki/Michel_Bauwens)** — P2P Foundation (2005); peer-to-peer theory and commons transition.
-- **Trebor Scholz** — "platform cooperativism" (2014 onward); cooperatively owned digital platforms.
-- **Solidarity economy and mutual aid networks** — twenty-first century revival, with notable expansion from 2020 onward.
-
-Beside these stands research that does not come from mutualism: [Elinor Ostrom](/positioning/persons/o/ostrom/)'s [*Governing the Commons*](#ostrom-1990) (1990), on when the users of a shared resource can govern it by their own rules.
-
-## Anthropological perspectives
-
-Mutualism's themes — reciprocity, exchange, mutual obligation — have independent treatment in anthropology, predating and running alongside the biological and political traditions.
-
-[Marcel Mauss](#mauss-1925)' [*The Gift*](#mauss-1925) (1925) examined reciprocity and gift exchange in non-market societies as the basis of social bonds. [Marshall Sahlins](#sahlins-1972)' [*Stone Age Economics*](#sahlins-1972) (1972) developed a continuum of reciprocity from generalised through balanced to negative. [David Graeber](#graeber-2011)'s [*Debt: The First 5,000 Years*](#graeber-2011) (2011) argued that credit and mutual obligation predate coinage and market exchange, connecting the anthropological tradition to contemporary mutual aid practice.
+---
 
 ## References
 
-- <span id="benkler-2002"></span>**[Benkler, Yochai](https://en.wikipedia.org/wiki/Yochai_Benkler)** (2002). [Coase's penguin, or, Linux and "The Nature of the Firm"](https://doi.org/10.2307/1562247). *The Yale Law Journal* 112(3): 369–446.
 - <span id="benkler-2006"></span>**[Benkler, Yochai](https://en.wikipedia.org/wiki/Yochai_Benkler)** (2006). *The Wealth of Networks: How Social Production Transforms Markets and Freedom*. Yale University Press.
 - <span id="carson-2004"></span>**Carson, Kevin A.** (2004). *Studies in Mutualist Political Economy*. Second edition 2007.
 - <span id="engels-1885"></span>**[Engels, Friedrich](https://en.wikipedia.org/wiki/Friedrich_Engels)** (1885). Preface to the first German edition of Karl Marx, *Das Elend der Philosophie*. Quoted from [the English translation](https://www.marxists.org/archive/marx/works/1847/poverty-philosophy/pre-1885.htm) on the Marxists Internet Archive.
 - <span id="george-1879"></span>**[George, Henry](https://en.wikipedia.org/wiki/Henry_George)** (1879). [*Progress and Poverty: An Inquiry into the Cause of Industrial Depressions and of Increase of Want with Increase of Wealth*](https://www.gutenberg.org/ebooks/55308).
 - <span id="graeber-2011"></span>**[Graeber, David](https://en.wikipedia.org/wiki/David_Graeber)** (2011). *Debt: The First 5,000 Years*.
+- <span id="greene-1850"></span>**[Greene, William B.](https://en.wikipedia.org/wiki/William_Batchelder_Greene)** (1850). *Mutual Banking*. [Reprint of 1946](https://archive.org/details/dli.ernet.17758).
+- <span id="hericourt-1860"></span>**[d'Héricourt, Jenny](https://en.wikipedia.org/wiki/Jenny_d%27H%C3%A9ricourt)** (1860). *La femme affranchie*. English: [*A Woman's Philosophy of Woman*](https://archive.org/details/awomansphilosop00hrgoog). New York: Carleton, 1864.
+- <span id="holyoake-1882"></span>**Holyoake, George Jacob** (1882). [*Self-Help by the People*](https://archive.org/details/selfhelpbypeopl00holygoog), 9th ed. London: Trübner.
+- <span id="kropotkin-1892"></span>**[Kropotkin, Peter](/positioning/persons/k/kropotkin/)** (1892). *La Conquête du pain*. Paris: Tresse et Stock. English: [*The Conquest of Bread*](https://www.gutenberg.org/ebooks/23428).
 - <span id="marx-1847"></span>**[Marx, Karl](/positioning/persons/m/marx/)** (1847). [*Misère de la philosophie: Réponse à la Philosophie de la misère de M. Proudhon*](https://archive.org/details/bub_gb_eCRQAAAAcAAJ). Paris: A. Frank; Brussels: C. G. Vogler. English: *The Poverty of Philosophy*.
 - <span id="mauss-1925"></span>**[Mauss, Marcel](https://en.wikipedia.org/wiki/Marcel_Mauss)** (1925). *Essai sur le don: forme et raison de l'échange dans les sociétés archaïques*. English: *The Gift*.
 - <span id="ostrom-1990"></span>**[Ostrom, Elinor](/positioning/persons/o/ostrom/)** (1990). [*Governing the Commons: The Evolution of Institutions for Collective Action*](https://doi.org/10.1017/CBO9780511807763). Cambridge: Cambridge University Press.
-- <span id="proudhon-1846"></span>**[Proudhon, Pierre-Joseph](/positioning/persons/p/proudhon/)** (1846). *Système des contradictions économiques, ou Philosophie de la misère*. English: [*System of Economical Contradictions; or, The Philosophy of Misery*](https://www.gutenberg.org/ebooks/444).
+- <span id="proudhon-1840"></span>**[Proudhon, Pierre-Joseph](/positioning/persons/p/proudhon/)** (1840). *Qu'est-ce que la propriété? ou Recherches sur le principe du droit et du gouvernement*. English: [*What is Property? An Inquiry into the Principle of Right and of Government*](https://www.gutenberg.org/ebooks/360).
+- <span id="proudhon-1865"></span>**[Proudhon, Pierre-Joseph](/positioning/persons/p/proudhon/)** (1865). [*De la capacité politique des classes ouvrières*](https://archive.org/details/bub_gb_jy0x8gwYtFQC). Paris: E. Dentu.
 - <span id="rothbard-1965"></span>**[Rothbard, Murray N.](https://en.wikipedia.org/wiki/Murray_Rothbard)** (1965). The Spooner-Tucker doctrine: an economist's view. Reprinted in [*Journal of Libertarian Studies* 20(1)](https://mises.org/journal-libertarian-studies/spooner-tucker-doctrine-economists-view), 2006.
-- <span id="sahlins-1972"></span>**[Sahlins, Marshall](https://en.wikipedia.org/wiki/Marshall_Sahlins)** (1972). *Stone Age Economics*.
-
----
-
-See also: [Mutualism in biology](/positioning/subjects/m/mutualism/biology/)
+- <span id="scholz-2016"></span>**Scholz, Trebor** (2016). [*Platform Cooperativism*](https://rosalux.nyc/platform-cooperativism-2/). New York: Rosa Luxemburg Stiftung.
+- <span id="tucker-1888"></span>**Tucker, Benjamin R.** (1888). [State socialism and anarchism](https://theanarchistlibrary.org/library/benjamin-r-tucker-state-socialism-and-anarchism). *Liberty*, 10 March.
+- <span id="warren-1852"></span>**[Warren, Josiah](https://en.wikipedia.org/wiki/Josiah_Warren)** (1852). [*Equitable Commerce*](https://archive.org/details/equitablecommerc00warr).

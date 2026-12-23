@@ -138,3 +138,13 @@ On the rebuilt subject pages, theses that no named author holds were left out. T
 78. **Metaphysics as a meta subject?** It carries ethics, knowledge and aesthetics beside it in the pillars. Not changed.
 79. **Śāntideva and Tsongkhapa.** Both now have an example of their own on Madhyamaka. Should either have a person page?
 80. **Symbolic forms.** Left out: "The plurality of symbolic worlds can be had on nominalist terms" (about Goodman), and that "forms for a subject leave something more basic unasked" is the lasting objection. No source says either. Langer's page does not yet name Goodman as her student.
+
+## From batch S4 (society and history)
+
+81. **Pluralism.** Left out: "each dimension reaches *many, none privileged*", "the traditions rarely read each other, and the same conclusion surfaces independently", "meaning is relational" and "plurality is constitutive". No source says this, and it is not true of several of the thinkers named (Dahl describes a city; Democritus has one true account). The hub has been corrected too. The ring page on pluralism still says it, and it is point 12 of your walk-through. The new material (science, logic, truth, religion, ways of being) is there to be used.
+82. **Peirce, Prigogine, Kuhn and Rovelli** are no longer told as pluralists on *The dimensions*. Kuhn stands under the dispute about relativism.
+83. **Political philosophy.** Left out: the radical traditions as joined by one "shared suspicion", and "one question seen twice" (liberty and the self). The ring page on politics calls the one and the many the field's "own oldest problem"; no source was found for this, and the subject page no longer says it. The ring page also sends readers here for Young's account of the self, but only her five forms of oppression are told.
+84. **Legal pluralism** (several systems of law in one state): a page of its own, a part of *The one and the many*, or not at all? Not researched further.
+85. **Philosophy of history.** Left out: that the two questions "keep returning to each other". Koselleck and Braudel as pages of their own: not proposed, only noted.
+86. **Social Darwinism.** The page now also gives what speaks against Darwin (the *Descent* on competition and on the "savage races"), beside his horror of slavery. It tells the dispute between Weikart and Richards instead of drawing one line from Spencer to the Holocaust.
+87. **Mutualism.** Left out: "a shared instinct … that the right arrangement of society can be grounded in nature". No author holds it. New: Proudhon's own doctrine, which was missing.

@@ -100,7 +100,7 @@ Did we then make the stars as well? That we have made our descriptions is easy t
 - <span id="nagel-1943"></span>**[Nagel, Ernest](https://en.wikipedia.org/wiki/Ernest_Nagel)** (1943). Review of [*Philosophy in a New Key*](https://doi.org/10.2307/2018224). *The Journal of Philosophy* 40(12): 323–329.
 - <span id="putnam-1992"></span>**[Putnam, Hilary](/positioning/persons/p/putnam/)** (1992). [*Renewing Philosophy*](https://doi.org/10.4159/9780674042384). Cambridge, MA: Harvard University Press.
 - <span id="scheffler-1979"></span>**[Scheffler, Israel](https://en.wikipedia.org/wiki/Israel_Scheffler)** (1979). [The wonderful worlds of Goodman](https://doi.org/10.2307/2025693) (abstract). *The Journal of Philosophy* 76(11): 618.
-- <span id="skidelsky-2008"></span>**[Skidelsky, Edward](https://en.wikipedia.org/wiki/Edward_Skidelsky)** (2008). [*Ernst Cassirer: The Last Philosopher of Culture*](https://doi.org/10.1515/9781400828944). Princeton: Princeton University Press.
+- <span id="skidelsky-2008"></span>**Skidelsky, Edward** (2008). [*Ernst Cassirer: The Last Philosopher of Culture*](https://doi.org/10.1515/9781400828944). Princeton: Princeton University Press.
 
 ---
 

@@ -9,7 +9,7 @@ description: "Social evolutionism and its stage schemes: Comte, Spencer, Tylor a
 
 # Social Evolutionism and the Stage Schemes
 
-The stage schemes read the history of human society as a sequence that every society passes through in the same order, from simple to complex, with living peoples standing at different points along it. They are the arrow reading of the unfolding sense applied to societies: one direction, many societies on it at once. The same history is told from the side of philosophy of history in [Deep time and evolution](/positioning/subjects/p/philosophy-of-history/deep-time-and-evolution/).
+The stage schemes read the history of human society as a sequence that every society passes through in the same order, from simple to complex, with living peoples standing at different points along it. They are the arrow reading of the unfolding sense applied to societies: one direction, many societies on it at once. Tylor, Morgan and Boas's reply are told from the side of philosophy of history in [Deep time and evolution](/positioning/subjects/p/philosophy-of-history/deep-time-and-evolution/).
 
 ## The nineteenth-century ladder
 

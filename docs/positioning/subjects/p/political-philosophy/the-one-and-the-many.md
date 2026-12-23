@@ -1,57 +1,94 @@
 ---
 layout: default
 title: "The one and the many"
-description: "How diverse communities coexist: toleration, multiculturalism and recognition, modus vivendi versus overlapping consensus, agonism and cosmopolitanism."
-lastmod: 2026-06-27
+description: "How do people live together who disagree about how to live? Toleration, recognition, agreement or truce, value pluralism, and how far justice reaches."
+lastmod: 2026-12-23
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Political philosophy](/positioning/subjects/p/political-philosophy/) > The one and the many
 
 # The one and the many
 
-How do people who do not agree about how to live nonetheless live together under common arrangements? The question is among the oldest in political thought — the relation of the one and the many, the unity of the city and the diversity of those in it — and it has only sharpened as societies have grown more plural. A single polity must somehow be *one*: it has borders, laws, a public authority that binds everyone within. Yet the people it binds are *many*: divided by religion, culture, language, and incompatible conceptions of the good, none of which the polity can simply abolish. This branch gathers the field's answers — the arrangements, principles and accommodations by which the many are held together without being made the same.
+How do people live together who do not agree about how one should live? They pray differently, or not at all. They bring up their children differently. And yet they have one parliament, one police and the same streets. Can there be rules here that are fair to all?
+
+## May one stop what one thinks wrong?
+
+Somebody burns a calf in honour of their god. At home everyone may kill their calf. So one may also do it in worship, says [John Locke](/positioning/persons/l/locke/) in his *Letter* on toleration ([1689](#locke-1689c)). The state is there for life and property and not for the soul. And force cannot make anybody believe. It can make people listen, objected Jonas Proast, and then perhaps they come to believe. Locke did not want to tolerate everyone: not a church whose members serve a foreign prince, and nobody who denies God. [Pierre Bayle](#bayle-1686) (1686) had gone further: even a conscience that errs has its rights. But an atheist, he wrote, cannot appeal to conscience.
+
+To tolerate something is odd. If one approved, no toleration would be needed; if one were indifferent, nothing would be tolerated. One objects to something, and has a stronger reason to let it be. Is a racist tolerant, then, who holds back? For [Rainer Forst](#forst-2026) (2026) one should not praise this. He should give up his objection.
+
+Toleration has also meant very different things. A king allows a minority to pray in its own way, and can take it back. Two powers are equally strong and leave each other alone. Or citizens respect one another as equals. Of the first kind Goethe said: "To tolerate means to insult."
+
+## Must one tolerate the intolerant?
+
+"Unlimited tolerance must lead to the disappearance of tolerance," writes [Karl Popper](/positioning/persons/p/popper/) ([1945](#popper-1945)). Whoever tolerates those who want to abolish it may lose it. But he adds that as long as one can answer them with arguments, it "would certainly be most unwise" to suppress them. For Stanley Fish every such limit is itself intolerant: somebody draws it, and calls it reason. Not if one can give all of them reasons for it that they cannot reasonably reject, answers Forst.
+
+## Is it enough to be left alone?
+
+**No, one also wants to be seen.** Who I am I find out in talking with others, says [Charles Taylor](/positioning/persons/t/taylor/) ([1992](#taylor-1992)). If they have a low opinion of people like me, it harms me. So Québec may do something to keep its French. And no state can be neutral here, says [Will Kymlicka](#kymlicka-1995) (1995). It must choose a language for its schools and courts. Whoever speaks another begins at a disadvantage, and should have rights to make up for it.
+
+**Whose culture?** Many people live in several cultures at once, says [Jeremy Waldron](https://en.wikipedia.org/wiki/Jeremy_Waldron). For [Brian Barry](#barry-2001) (2001) the same law should hold for all. Chandran Kukathas wants a state that does not concern itself with groups at all ([Sarah Song](#song-2024) goes through these answers).
+
+**And those inside the group?** Among the Pueblo of Santa Clara the children of a woman who married outside did not belong. Those of a man did ([Song](#song-2024)). What protects a group may bind the women in it, says [Susan Moller Okin](https://en.wikipedia.org/wiki/Susan_Moller_Okin) ([1999](#okin-1999)).
+
+**Is it respect or money?** Workers suffer above all from being exploited, says [Nancy Fraser](https://en.wikipedia.org/wiki/Nancy_Fraser), and gay people above all from contempt. Most groups suffer from both, and need both to change. For Axel Honneth low pay is itself felt as contempt. But if a factory moves abroad because it pays better, answers Fraser, nobody has been despised ([Fraser and Honneth](#fraser-2003), 2003).
+
+## Agreement or truce?
+
+[John Rawls](/positioning/persons/r/rawls/) ([1993](#rawls-1993)) does not hope that all will come to believe the same. But they can agree about the basic rules of politics, each for reasons of their own. The Catholic Church declared in 1965 that everyone has a right to religious freedom. It founded this on the dignity of the human person, known from the word of God and from reason. An atheist can hold the same right for other reasons ([Leif Wenar](#wenar-rawls)). This he calls an *overlapping consensus*.
+
+For [John Gray](#gray-2000) (2000) this is too much to ask. Ways of life differ too deeply, also in what they call just. It is enough to live side by side in peace, on terms that all can put up with. He calls this *modus vivendi*. An example of such a peace is Augsburg in 1555, says Forst: two sides of about equal strength left each other alone. But such a peace is only a truce, Rawls objects. It lasts as long as nobody is strong enough to break it.
+
+## Opponents or enemies?
+
+Must one agree at all? Whoever hopes for agreement no longer sees that politics is also conflict, says [Chantal Mouffe](#mouffe-2000) (2000). The conflict does not go away. But enemies can become opponents, who want to beat each other and keep to common rules. [William Connolly](/positioning/persons/c/connolly/) ([1995](#connolly-1995)) asks something of each: to know that one's own deepest belief can be disputed too, and to meet the others with respect. This is called *agonism*, after the Greek word for a contest.
+
+Where some are much stronger, a contest favours the strong, objects [Antonio Vázquez-Arroyo](#vazquez-arroyo-2004) (2004). And who set the common rules? They bind everyone, say Habermas and Rawls, and so everyone must be able to accept them.
+
+<span id="value-pluralism"></span>
+
+## Does it follow that one should be free?
+
+"Total liberty for wolves is death to the lambs," says [Isaiah Berlin](/positioning/persons/b/berlin/). Freedom and equality, justice and mercy are all good, and one cannot have all of each. There is also no scale on which to weigh them. This is called *value pluralism*. Does it speak for a liberal state, in which everyone chooses for themselves?
+
+For Berlin the two go well together, though the one does not strictly follow from the other. If all values can collide, answers [Gray](#gray-1995) (1995), so can freedom with others, and it need not win. A liberal state is then one way of life among several. [George Crowder](#crowder-1994) (1994) too found at first that nothing follows. Later ([2006](#crowder-2006)) he came to think that whoever must choose between values needs the freedom and the abilities to do it.
+
+[William Galston](#galston-2002) (2002) concludes that the state should leave groups much room. But not all: no human sacrifice, and whoever wants to leave must be able to. The hard cases are more ordinary, says [Leslie Green](#green-2002) (2002). In 1972 the Supreme Court of the United States let Amish parents take their children out of school at fourteen. Is this the freedom of the parents? Or do the children lose the freedom to choose another life?
+
+## How far does "we" reach?
+
+[Diogenes](https://en.wikipedia.org/wiki/Diogenes) called himself a citizen of the world. If a child is drowning in a pond in front of you, you go in, even if it ruins your clothes. Does it make a difference if the child is far away, asks [Peter Singer](#singer-1972) (1972)? Not for him. This is about helping. But the rich also do harm, says [Thomas Pogge](https://en.wikipedia.org/wiki/Thomas_Pogge). A dictator can sell his country's oil and borrow in its name, because the rules of the world allow it.
+
+To one's own nation one owes something special, says [David Miller](#miller-1995) (1995), as to one's family. And justice, for [Thomas Nagel](#nagel-2005) (2005), there can be only where there is a common power that makes laws for all. Others reply that such a power has long existed in part, in the bodies that make rules across borders ([Brock and Hassoun](#brock-2023), 2023).
+
+One can also begin elsewhere. "A person is a person through other persons," one says in southern Africa. What one makes of this is told under [ubuntu](/positioning/subjects/u/ubuntu/).
 
 ---
-
-## Toleration and its limits
-
-The earliest modern answer is toleration. [Locke](#locke-1689c)'s *Letter Concerning Toleration* (1689) argued that civil authority has no business coercing religious belief — belief cannot be compelled, and the magistrate's sword reaches actions, not souls — drawing a line between the public order the state secures and the private conviction it must leave alone. He set limits: a church that puts its members in the service of another prince has no right to toleration, and those who deny God are not to be tolerated at all. The [history of toleration](https://plato.stanford.edu/entries/toleration/) is the widening of that line: from a grudging permission granted by a dominant power to a minority it could suppress, toward a mutual recognition of equal standing among citizens who simply differ.
-
-The concept carries a famous strain. Toleration means *putting up with* what one holds to be wrong — if one approved, no toleration would be needed; if one were indifferent, nothing would be tolerated. So it always marks a disapproval it declines to act on, and that raises the *paradox of toleration*: must a tolerant order tolerate the intolerant? To extend toleration to those who would destroy it seems suicidal; to deny it seems to break the very principle. The standard resolutions distinguish the *attitude* from the *practice*, or draw the limit at action rather than belief — but the boundary of the tolerable is a live question wherever a society must decide which differences it can absorb and which it cannot.
-
-## Multiculturalism and recognition
-
-Toleration leaves the difference alone; [multiculturalism](https://plato.stanford.edu/entries/multiculturalism/) asks whether leaving alone is enough. [Charles Taylor](#taylor-1992)'s "The Politics of Recognition" (1992) argued that identity is formed dialogically, so that withholding recognition — or projecting a demeaning image — is a form of harm, and a politics adequate to diversity must do more than not interfere: it must recognize groups in their distinctness. [Will Kymlicka](#kymlicka-1995) (*Multicultural Citizenship*, 1995) gave the liberal-egalitarian case for group-differentiated rights — cultural membership is a primary good, the context within which individuals make meaningful choices, so minorities disadvantaged in sustaining their culture may be owed special protections to put them on equal footing.
-
-The accommodations draw their own objections. Group rights can *essentialize* — freezing a living culture into a fixed identity, and privileging its self-appointed spokesmen. They can collide with the rights of internal minorities: protecting a community's traditional practices may entrench the subordination of women or dissenters within it, the tension [Susan Moller Okin](https://en.wikipedia.org/wiki/Susan_Moller_Okin) pressed in asking whether multiculturalism is bad for women. And the *recognition* axis can crowd out the *redistribution* axis — a politics absorbed in cultural identity may lose sight of material inequality, a worry from the left that runs through the recognition-versus-redistribution debate.
-
-## Modus vivendi against overlapping consensus
-
-How deep must agreement go for coexistence to hold? Two answers mark the poles. [Rawls](/positioning/persons/r/rawls/)'s *overlapping consensus* asks a good deal: a stable just society rests on the divergent comprehensive doctrines within it each endorsing the same political conception, for their own internal reasons — Kantian, utilitarian and religious citizens converging on shared principles from different foundations. The settlement is more than a truce because each party affirms it as right, not merely accepts it as expedient.
-
-[John Gray](#gray-2000) (*Two Faces of Liberalism*, 2000) takes the other pole: a *modus vivendi*. On this view the hope of consensus is misplaced — value-pluralism runs too deep for divergent ways of life to converge on shared principles — and the realistic aim is peaceful coexistence itself, an accommodation that lets antagonistic communities share a political order without sharing its grounds. Where Rawls wants agreement that goes all the way down, the modus vivendi tradition settles for a stable peace that does not, and counts that not as second-best but as the honest maximum for a genuinely plural world. Which is the firmer ground for coexistence — principled consensus or pragmatic accommodation — is unsettled.
-
-## Agonism: conflict as constitutive
-
-A further line denies that coexistence should aim at agreement at all. [Agonistic](https://en.wikipedia.org/wiki/Agonism) democrats hold that conflict is constitutive of the political, not a defect to be engineered out of it, and that the deliberative dream of rational consensus suppresses the very contestation democracy lives by. [Chantal Mouffe](#mouffe-2000) (*The Democratic Paradox*, 2000) distinguishes *antagonism*, the friend–enemy struggle that destroys a shared order, from *agonism*, in which opponents confront each other as legitimate *adversaries* rather than enemies — contesting within a shared symbolic space they do not seek to eliminate. The task is not to overcome conflict but to tame it into adversarial form. [William Connolly](/positioning/persons/c/connolly/) presses a generous "pluralization," an ethos that affirms the ongoing emergence of new identities rather than fixing a settled set; [Jacques Rancière](/positioning/persons/r/ranciere/) makes the uncounted forcing their way into the order the very moment of politics (his reading of the political is taken up under [power, critique, and the radical traditions](/positioning/subjects/p/political-philosophy/power-critique-and-the-radical-traditions/#what-counts-as-political)). Coexistence, on these views, is an ongoing contest, never a reached settlement.
-
-## The political reach of value-pluralism
-
-If fundamental values are irreducibly many and genuinely conflict — the [value-pluralist](https://plato.stanford.edu/entries/value-pluralism/) thesis (set out among the [standing disputes](/positioning/subjects/p/political-philosophy/#the-standing-disputes)) — a politics follows. Where a *monist* who holds all values reducible to one might justify imposing that single measure on everyone, the pluralist has principled grounds for *not* doing so: there is no single ranking to enforce, and a politics that forced one would suppress goods every bit as real as those it served. [William Galston](#galston-2002) (*Liberal Pluralism*, 2002) develops this into a case for a liberalism of maximal accommodation — wide latitude for divergent ways of life, and a strong presumption against state interference in how communities and individuals pursue their plural goods. The contested point is whether value-pluralism delivers this liberal payoff at all: critics note that incommensurable values give no automatic verdict for toleration over its opposite, since the case for letting differences stand is itself one value among the many the thesis says cannot be ranked.
-
-## Cosmopolitan and bounded claims
-
-The widest form of the question asks how far the relevant community extends. [Cosmopolitanism](https://plato.stanford.edu/entries/cosmopolitanism/) holds that every person has equal moral standing regardless of nationality, so that justice and serious duties cross borders — [Thomas Pogge](https://en.wikipedia.org/wiki/Thomas_Pogge) argues the global institutional order itself harms the world's poor and so owes them more than charity. Against this stand the claims of the bounded community: that special duties to compatriots are genuine and not mere prejudice, that justice presupposes the shared institutions and reciprocity a bounded polity provides, and that political obligation is owed first to those one actually stands with. The reconciliations — duties that are both universal and special, weighted differently at different ranges — are themselves the matter in dispute. ([Isabelle Stengers](/positioning/persons/s/stengers/), of the process-relational tradition, whose proposal approaches practices not "as they are" but "as they may become", is treated under [cosmopolitics](/positioning/subjects/c/cosmopolitics/).)
 
 ## References
 
+- <span id="barry-2001"></span>**Barry, Brian** (2001). *Culture and Equality*. Cambridge, Mass.: Harvard University Press.
+- <span id="bayle-1686"></span>**[Bayle, Pierre](https://plato.stanford.edu/entries/bayle/)** (1686). *Commentaire philosophique sur ces paroles de Jésus-Christ: Contrains-les d'entrer*.
+- <span id="brock-2023"></span>**Brock, Gillian and Nicole Hassoun** (2023). [Global justice](https://plato.stanford.edu/entries/justice-global/). *Stanford Encyclopedia of Philosophy*.
+- <span id="connolly-1995"></span>**[Connolly, William E.](/positioning/persons/c/connolly/)** (1995). [*The Ethos of Pluralization*](https://doi.org/10.5749/9780816686780). Minneapolis: University of Minnesota Press.
+- <span id="crowder-1994"></span>**Crowder, George** (1994). [Pluralism and liberalism](https://doi.org/10.1111/j.1467-9248.1994.tb01913.x). *Political Studies* 42(2): 293–305.
+- <span id="crowder-2006"></span>**Crowder, George** (2006). [Value pluralism and communitarianism](https://doi.org/10.1057/palgrave.cpt.9300249). *Contemporary Political Theory*.
+- <span id="forst-2026"></span>**Forst, Rainer** (2026). [Toleration](https://plato.stanford.edu/entries/toleration/). *Stanford Encyclopedia of Philosophy* (first published 23 February 2007; substantive revision 16 January 2026).
+- <span id="fraser-2003"></span>**[Fraser, Nancy](https://en.wikipedia.org/wiki/Nancy_Fraser)** and Axel Honneth (2003). *Redistribution or Recognition? A Political-Philosophical Exchange*, tr. Joel Golb, James Ingram and Christiane Wilke. London: Verso.
 - <span id="galston-2002"></span>**[Galston, William A.](https://en.wikipedia.org/wiki/William_Galston)** (2002). [*Liberal Pluralism: The Implications of Value Pluralism for Political Theory and Practice*](https://doi.org/10.1017/CBO9780511613579). Cambridge: Cambridge University Press.
+- <span id="gray-1995"></span>**[Gray, John](https://en.wikipedia.org/wiki/John_Gray_%28philosopher%29)** (1995). *Isaiah Berlin*. London: HarperCollins.
 - <span id="gray-2000"></span>**[Gray, John](https://en.wikipedia.org/wiki/John_Gray_(philosopher))** (2000). *Two Faces of Liberalism*. Cambridge: Polity Press.
+- <span id="green-2002"></span>**Green, Leslie** (2002). Review of Galston, *Liberal Pluralism*. *Notre Dame Philosophical Reviews* 2002.11.05.
 - <span id="kymlicka-1995"></span>**[Kymlicka, Will](https://en.wikipedia.org/wiki/Will_Kymlicka)** (1995). [*Multicultural Citizenship: A Liberal Theory of Minority Rights*](https://doi.org/10.1093/0198290918.001.0001). Oxford: Oxford University Press.
 - <span id="locke-1689c"></span>**[Locke, John](/positioning/persons/l/locke/)** (1689). *Epistola de tolerantia*. Gouda: Justus van der Hoeve. English: [*A Letter Concerning Toleration*](https://archive.org/details/nby_540263), tr. William Popple. London: Awnsham Churchill, 1689.
+- <span id="miller-1995"></span>**Miller, David** (1995). [*On Nationality*](https://doi.org/10.1093/0198293569.001.0001). Oxford: Clarendon Press.
 - <span id="mouffe-2000"></span>**[Mouffe, Chantal](https://en.wikipedia.org/wiki/Chantal_Mouffe)** (2000). *The Democratic Paradox*. London: Verso.
+- <span id="nagel-2005"></span>**Nagel, Thomas** (2005). [The problem of global justice](https://doi.org/10.1111/j.1088-4963.2005.00027.x). *Philosophy & Public Affairs* 33(2): 113–147.
+- <span id="okin-1999"></span>**[Okin, Susan Moller](https://en.wikipedia.org/wiki/Susan_Moller_Okin)** (1999). *Is Multiculturalism Bad for Women?* With respondents. Princeton: Princeton University Press.
+- <span id="popper-1945"></span>**[Popper, Karl](/positioning/persons/p/popper/)** (1945). *The Open Society and Its Enemies*, 2 vols. London: Routledge.
+- <span id="rawls-1993"></span>**[Rawls, John](/positioning/persons/r/rawls/)** (1993). *Political Liberalism*. New York: Columbia University Press.
+- <span id="singer-1972"></span>**Singer, Peter** (1972). Famine, affluence, and morality. *Philosophy & Public Affairs* 1(3): 229–243.
+- <span id="song-2024"></span>**Song, Sarah** (2024). [Multiculturalism](https://plato.stanford.edu/entries/multiculturalism/). *Stanford Encyclopedia of Philosophy* (first published 24 September 2010; substantive revision 14 October 2024).
 - <span id="taylor-1992"></span>**[Taylor, Charles](/positioning/persons/t/taylor/)** (1992). The politics of recognition. In Amy Gutmann (ed.), *Multiculturalism and "The Politics of Recognition"*. Princeton: Princeton University Press.
-
----
-
-See also: [Authority, legitimacy, and justice](/positioning/subjects/p/political-philosophy/authority-legitimacy-and-justice/) · [Liberty and the self](/positioning/subjects/p/political-philosophy/liberty-and-the-self/) · [Political philosophy](/positioning/subjects/p/political-philosophy/) (the bundle)
+- <span id="vazquez-arroyo-2004"></span>**Vázquez-Arroyo, Antonio Y.** (2004). [Agonized liberalism: the liberal theory of William E. Connolly](https://www.radicalphilosophy.com/article/agonized-liberalism). *Radical Philosophy* 127.
+- <span id="wenar-rawls"></span>**Wenar, Leif** (2025). [John Rawls](https://plato.stanford.edu/entries/rawls/). *Stanford Encyclopedia of Philosophy*.

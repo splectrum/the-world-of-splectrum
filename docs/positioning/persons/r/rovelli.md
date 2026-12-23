@@ -66,4 +66,4 @@ description: "Rovelli, a founder of loop quantum gravity and author of relationa
 
 ---
 
-See also: [The dimensions of pluralism](/positioning/subjects/p/pluralism/the-dimensions/) · [Thermodynamics](/positioning/subjects/t/thermodynamics/)
+See also: [Thermodynamics](/positioning/subjects/t/thermodynamics/)
