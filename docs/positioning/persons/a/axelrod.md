@@ -39,7 +39,7 @@ The cultural dissemination model is notable: agents on a grid have multiple cult
 
 ## The BACH group
 
-Axelrod's collaboration with [Holland](/positioning/persons/h/holland/), [Arthur Burks](https://en.wikipedia.org/wiki/Arthur_Burks), and [Michael Cohen](https://en.wikipedia.org/wiki/Michael_D._Cohen) at Michigan was a cross-disciplinary research group before SFI existed. Burks brought logic and automata theory, Holland brought genetic algorithms and adaptive systems, Cohen brought organisational theory, and Axelrod brought game theory and political science. The group's work on cooperation, adaptation, and complexity fed directly into the CAS programme.
+Axelrod's collaboration with [Holland](/positioning/persons/h/holland/), [Arthur Burks](https://en.wikipedia.org/wiki/Arthur_Burks), and [Michael Cohen](https://en.wikipedia.org/wiki/Michael_D._Cohen_(academic)) at Michigan was a cross-disciplinary research group before SFI existed. Burks brought logic and automata theory, Holland brought genetic algorithms and adaptive systems, Cohen brought organisational theory, and Axelrod brought game theory and political science. The group's work on cooperation, adaptation, and complexity fed directly into the CAS programme.
 
 ## References
 

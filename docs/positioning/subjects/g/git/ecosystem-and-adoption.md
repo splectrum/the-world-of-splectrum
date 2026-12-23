@@ -17,7 +17,7 @@ Much of Git's reach comes through hosting platforms that add collaboration aroun
 
 ## Implementations
 
-The canonical implementation is the C "core Git" maintained by [Junio Hamano](https://en.wikipedia.org/wiki/Junio_Hamano) at [git.kernel.org](https://git.kernel.org/) under GPL-2.0; the trademark is held by the [Software Freedom Conservancy](https://sfconservancy.org/). Independent implementations include [libgit2](https://libgit2.org/) (a portable C library with bindings for many languages), [JGit](https://www.eclipse.org/jgit/) (Java; used by Eclipse and Gerrit), [go-git](https://github.com/go-git/go-git) (Go), and [isomorphic-git](https://isomorphic-git.org/) (pure JavaScript, for Node and the browser).
+The canonical implementation is the C "core Git" maintained by Junio Hamano at [git.kernel.org](https://git.kernel.org/) under GPL-2.0; the trademark is held by the [Software Freedom Conservancy](https://sfconservancy.org/). Independent implementations include [libgit2](https://libgit2.org/) (a portable C library with bindings for many languages), [JGit](https://projects.eclipse.org/projects/technology.jgit) (Java; used by Eclipse and Gerrit), [go-git](https://github.com/go-git/go-git) (Go), and [isomorphic-git](https://isomorphic-git.org/) (pure JavaScript, for Node and the browser).
 
 ## Reach beyond code
 

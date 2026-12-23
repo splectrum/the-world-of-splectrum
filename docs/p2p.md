@@ -15,7 +15,7 @@ That is how real communities work: people share directly with those they know an
 
 ## What I build on
 
-[Bare](/engineering/third-party-software/bare/) and [Pear](https://docs.pear.holepunch.to), from [Holepunch](https://holepunch.to), make peer-to-peer practical: applications discovered, distributed and updated directly between peers — no servers, no app stores. That is the ground I build on. The [HAICC platform](/engineering/haicc/) runs on Bare, and [Mycelium](/engineering/mycelium/#p2p-underneath)'s repositories already run on Holepunch's peer-to-peer store; Pear comes in once versions are fixed. Swarms of peers ran on an earlier release and are on their way back, with [Kafka on peers](/engineering/mycelium/kafka/) as the direction.
+[Bare](/engineering/third-party-software/bare/) and [Pear](https://docs.pears.com/), from [Holepunch](https://holepunch.to), make peer-to-peer practical: applications discovered, distributed and updated directly between peers — no servers, no app stores. That is the ground I build on. The [HAICC platform](/engineering/haicc/) runs on Bare, and [Mycelium](/engineering/mycelium/#p2p-underneath)'s repositories already run on Holepunch's peer-to-peer store; Pear comes in once versions are fixed. Swarms of peers ran on an earlier release and are on their way back, with [Kafka on peers](/engineering/mycelium/kafka/) as the direction.
 
 The centralised internet is the substrate, not the enemy. Decentralised ecosystems can grow on top of what already exists. No revolution to replace, but emergence.
 

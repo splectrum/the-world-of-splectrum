@@ -79,4 +79,4 @@ DSLs need to evolve, and evolving a language with an existing user base is harde
 
 - <span id="fowler-2010"></span>**[Fowler, Martin](https://en.wikipedia.org/wiki/Martin_Fowler_(software_engineer))**, with Rebecca Parsons (2010). *Domain-Specific Languages*. Addison-Wesley.
 - <span id="mernik-2005"></span>**Mernik, Marjan**, Jan Heering and Anthony M. Sloane (2005). [When and how to develop domain-specific languages](https://doi.org/10.1145/1118890.1118892). *ACM Computing Surveys* 37(4): 316–344.
-- <span id="voelter-2013"></span>**Voelter, Markus** (2013). [*DSL Engineering*](http://dslbook.org/). dslbook.org.
+- <span id="voelter-2013"></span>**Voelter, Markus** (2013). [*DSL Engineering*](http://voelter.de/books.html). dslbook.org.

@@ -21,7 +21,7 @@ Holland's framing was explicitly biological in inspiration but general in scope.
 
 ## The BACH group at Michigan
 
-Holland's intellectual community at Michigan: Arthur Burks (logic, automata theory), [Robert Axelrod](/positioning/persons/a/axelrod/) (political science, cooperation), [Michael Cohen](https://en.wikipedia.org/wiki/Michael_D._Cohen) (organisational theory), and Holland. The group was cross-disciplinary before SFI existed — a small-scale version of what SFI would later institutionalise. Axelrod's iterated prisoner's dilemma tournaments, which demonstrated the emergence of cooperation among self-interested agents, grew directly from this collaboration.
+Holland's intellectual community at Michigan: Arthur Burks (logic, automata theory), [Robert Axelrod](/positioning/persons/a/axelrod/) (political science, cooperation), [Michael Cohen](https://en.wikipedia.org/wiki/Michael_D._Cohen_(academic)) (organisational theory), and Holland. The group was cross-disciplinary before SFI existed — a small-scale version of what SFI would later institutionalise. Axelrod's iterated prisoner's dilemma tournaments, which demonstrated the emergence of cooperation among self-interested agents, grew directly from this collaboration.
 
 ## Classifier systems and internal models
 

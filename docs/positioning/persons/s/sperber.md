@@ -37,7 +37,7 @@ The theory extends [Paul Grice](/positioning/persons/g/grice/)'s pragmatics (mea
 
 ## Where Sperber stops
 
-Cultural attraction theory has met what the [*Stanford Encyclopedia*](#lewens-2023) calls "the charge that the cultural epidemiology approach is vacuous or not action-guiding for empirical work", citing [Andrew Buskell](#buskell-2019) (2019). [Olivier Morin](https://en.wikipedia.org/wiki/Olivier_Morin_(cognitive_scientist)) and others in the Sperber tradition have attempted to make the framework more predictive.
+Cultural attraction theory has met what the [*Stanford Encyclopedia*](#lewens-2023) calls "the charge that the cultural epidemiology approach is vacuous or not action-guiding for empirical work", citing [Andrew Buskell](#buskell-2019) (2019). Olivier Morin and others in the Sperber tradition have attempted to make the framework more predictive.
 
 Sperber's defence of massive modularity places him in an unusual position: he shares the modular architecture with the evolutionary psychologists he criticises on the cultural-transmission side. [Fodor](/positioning/persons/f/fodor/) — who attacked massive modularity from the other direction — argued that central cognition is not modular, and that the interesting cognitive work happens in the unmodular centre. Whether Sperber's version of massive modularity (modules as cognitive filters shaping cultural attractors) avoids Fodor's objections or inherits them is debated within cognitive science.
 

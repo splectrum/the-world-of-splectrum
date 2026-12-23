@@ -48,7 +48,7 @@ The second difficulty is definitional. Because ubuntu lives as much in proverb, 
 
 - <span id="mbiti-1969"></span>**[Mbiti, John S.](https://en.wikipedia.org/wiki/John_Mbiti)** (1969). *African Religions and Philosophy*. London: Heinemann. Quoted from the Anchor edition, 1970.
 - <span id="metz-2007"></span>**[Metz, Thaddeus](https://en.wikipedia.org/wiki/Thaddeus_Metz)** (2007). [Toward an African moral theory](https://doi.org/10.1111/j.1467-9760.2007.00280.x). *Journal of Political Philosophy* 15(3): 321–341.
-- <span id="metz-2011"></span>**[Metz, Thaddeus](https://en.wikipedia.org/wiki/Thaddeus_Metz)** (2011). [Ubuntu as a moral theory and human rights in South Africa](https://www.scielo.org.za/scielo.php?script=sci_arttext&pid=S1996-20962011000200011). *African Human Rights Law Journal* 11(2): 532–559.
+- <span id="metz-2011"></span>**[Metz, Thaddeus](https://en.wikipedia.org/wiki/Thaddeus_Metz)** (2011). [Ubuntu as a moral theory and human rights in South Africa](https://www.scielo.org.za/j/ahrlj/a/zR3yDrPFqgrbKPqfSXpgyFw/?lang=en). *African Human Rights Law Journal* 11(2): 532–559.
 - <span id="metz-2022"></span>**[Metz, Thaddeus](https://en.wikipedia.org/wiki/Thaddeus_Metz)** (2022). [*A Relational Moral Theory*](https://doi.org/10.1093/oso/9780198748960.001.0001). Oxford: Oxford University Press.
 - <span id="ramose-1999"></span>**[Ramose, Mogobe B.](https://en.wikipedia.org/wiki/Mogobe_Ramose)** (1999). *African Philosophy through Ubuntu*. Harare: Mond Books.
 - <span id="samkange-1980"></span>**[Samkange, Stanlake](https://en.wikipedia.org/wiki/Stanlake_J._W._T._Samkange)** and Tommie Marie Samkange (1980). *Hunhuism or Ubuntuism: A Zimbabwe Indigenous Political Philosophy*. Salisbury: Graham Publishing.

@@ -21,7 +21,7 @@ From the 1980s African philosophers turned to how the work should be done: in wh
 
 ## References
 
-- <span id="diagne-2013"></span>**[Diagne, Souleymane Bachir](https://en.wikipedia.org/wiki/Souleymane_Bachir_Diagne)** (2013). *L'encre des savants*. English: [*The Ink of the Scholars: Reflections on Philosophy in Africa*](https://doi.org/10.2307/j.ctvh8r27t), tr. Jonathan Adjemian. Dakar: CODESRIA, 2016. Open copy: [CODESRIA](https://publication.codesria.org/index.php/pub/catalog/book/40).
+- <span id="diagne-2013"></span>**[Diagne, Souleymane Bachir](https://en.wikipedia.org/wiki/Souleymane_Bachir_Diagne)** (2013). *L'encre des savants*. English: [*The Ink of the Scholars: Reflections on Philosophy in Africa*](https://doi.org/10.2307/j.ctvh8r27t), tr. Jonathan Adjemian. Dakar: CODESRIA, 2016. Open copy: [CODESRIA](https://books.codesria.org/index.php/pub/en/catalog/book/40).
 - <span id="gyekye-1987"></span>**[Gyekye, Kwame](https://en.wikipedia.org/wiki/Kwame_Gyekye)** (1987). *An Essay on African Philosophical Thought: The Akan Conceptual Scheme*. Cambridge: Cambridge University Press.
 - <span id="mudimbe-1988"></span>**[Mudimbe, V. Y.](https://en.wikipedia.org/wiki/V._Y._Mudimbe)** (1988). *The Invention of Africa: Gnosis, Philosophy, and the Order of Knowledge*. Bloomington: Indiana University Press. His later remark (interview, 2008) is quoted in Diagne, *The Ink of the Scholars* (2016), p. 5.
 - <span id="ramose-1999"></span>**[Ramose, Mogobe B.](https://en.wikipedia.org/wiki/Mogobe_Ramose)** (1999). *African Philosophy through Ubuntu*. Harare: Mond Books.

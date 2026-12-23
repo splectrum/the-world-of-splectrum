@@ -59,7 +59,7 @@ The X Club (1864–93), an informal dining society of nine evolution-sympathetic
 
 - <span id="huxley-1859"></span>**Huxley, Thomas Henry** (1859). [*The Oceanic Hydrozoa: A Description of the Calycophoridae and Physophoridae Observed during the Voyage of H.M.S. "Rattlesnake," in the Years 1846–1850*](https://archive.org/details/oceanichydrozoad00huxl). London: Ray Society.
 - <span id="huxley-1859b"></span>**Huxley, Thomas Henry** (1859). Darwin on the origin of species. *The Times*, 26 December 1859 (unsigned). Collected as "The Darwinian hypothesis", in *Collected Essays*, vol. 2: *Darwiniana*. London: Macmillan, 1893.
-- <span id="huxley-1859c"></span>**Huxley, Thomas Henry** (1859). [Letter to Charles Darwin, 23 November 1859](https://www.darwinproject.ac.uk/letter/DCP-LETT-2544.xml). Darwin Correspondence Project, letter no. 2544.
+- <span id="huxley-1859c"></span>**Huxley, Thomas Henry** (1859). [Letter to Charles Darwin, 23 November 1859](https://www.darwinproject.ac.uk/view/letters/DCP-LETT-2544). Darwin Correspondence Project, letter no. 2544.
 - <span id="huxley-1863"></span>**Huxley, Thomas Henry** (1863). [*Evidence as to Man's Place in Nature*](https://www.gutenberg.org/ebooks/2931). London: Williams and Norgate.
 - <span id="huxley-1866"></span>**Huxley, Thomas Henry** (1866). *Lessons in Elementary Physiology*. London: Macmillan.
 - <span id="huxley-1877"></span>**Huxley, Thomas Henry** (1877). *Physiography: An Introduction to the Study of Nature*. London: Macmillan.

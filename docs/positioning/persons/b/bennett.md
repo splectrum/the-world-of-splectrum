@@ -9,7 +9,7 @@ description: "American physicist Charles Bennett: reversible computation, Maxwel
 
 # Charles Bennett (1943–)
 
-Charles Bennett, the IBM physicist of reversible computation and quantum information, was born in 1943 in New York City. He was educated at Brandeis University (BS in chemistry, 1964) and took his PhD at Harvard University (1971), under [David Turnbull](https://en.wikipedia.org/wiki/David_Turnbull_(physicist)), working on the simulation of molecular dynamics. He joined IBM Research at the Thomas J. Watson Research Center in Yorktown Heights, New York (1972), where he has remained for his entire career — an IBM Fellow since 1995.
+Charles Bennett, the IBM physicist of reversible computation and quantum information, was born in 1943 in New York City. He was educated at Brandeis University (BS in chemistry, 1964) and took his PhD at Harvard University (1971), under [David Turnbull](https://en.wikipedia.org/wiki/David_Turnbull_(materials_scientist)), working on the simulation of molecular dynamics. He joined IBM Research at the Thomas J. Watson Research Center in Yorktown Heights, New York (1972), where he has remained for his entire career — an IBM Fellow since 1995.
 
 Bennett's early work was in the thermodynamics of computation, extending [Landauer](/positioning/persons/l/landauer/)'s programme. From the late 1970s onward, he turned to quantum information — becoming, with [Gilles Brassard](https://en.wikipedia.org/wiki/Gilles_Brassard), one of the founders of quantum cryptography, and contributing fundamental results in quantum teleportation, quantum entanglement distillation, and quantum complexity theory. He received the Wolf Prize in Physics (2018, shared with Brassard) and the Breakthrough Prize in Fundamental Physics (2023).
 

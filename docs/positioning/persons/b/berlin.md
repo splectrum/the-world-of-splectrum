@@ -61,7 +61,7 @@ Berlin argued that these thinkers — and the Romantic movement they influenced 
 
 ## Where Berlin stops
 
-Berlin invokes judgment, practical wisdom, the ability to weigh without a formula. [George Crowder](https://en.wikipedia.org/wiki/George_Crowder) presses the question: if values are truly incommensurable, what grounds the judgment that one trade-off is wiser than another? Either practical wisdom smuggles in a meta-principle (and the pluralism collapses back toward monism), or it operates without any principle (and the pluralism offers no guidance at all). Berlin's response is that judgment is real but cannot be codified.
+Berlin invokes judgment, practical wisdom, the ability to weigh without a formula. George Crowder presses the question: if values are truly incommensurable, what grounds the judgment that one trade-off is wiser than another? Either practical wisdom smuggles in a meta-principle (and the pluralism collapses back toward monism), or it operates without any principle (and the pluralism offers no guidance at all). Berlin's response is that judgment is real but cannot be codified.
 
 [Charles Taylor](#taylor-1979) challenges Berlin from a different direction. The negative-liberty account strips away too much: freedom is not merely the absence of interference but the capacity to act on one's significant purposes. A society that removes obstacles while systematically undermining its members' ability to recognise what matters to them is not, on Taylor's view, a free society.
 

@@ -23,13 +23,13 @@ Bakunin's collectivist anarchism continued the anti-state line; [Kropotkin](/pos
 
 [Benjamin Tucker](https://en.wikipedia.org/wiki/Benjamin_Tucker), publisher of *Liberty* (1881–1908), brought European and American mutualist thought together in a synthesis he called individualist anarchism. Tucker named four state-enforced monopolies — the money monopoly, the land monopoly, the tariff monopoly, and the patent monopoly — as the structural supports of capitalism, and described his programme of dismantling them as "anarchistic socialism."
 
-The [New England Labor Reform League](https://en.wikipedia.org/wiki/New_England_Labor_Reform_League) (founded 1869 by [Ezra](https://en.wikipedia.org/wiki/Ezra_Heywood) and [Angela Heywood](https://en.wikipedia.org/wiki/Angela_Heywood)) carried the tradition through the late nineteenth century via the magazine *The Word*.
+The New England Labor Reform League (founded 1869 by [Ezra](https://en.wikipedia.org/wiki/Ezra_Heywood) and [Angela Heywood](https://en.wikipedia.org/wiki/Angela_Heywood)) carried the tradition through the late nineteenth century via the magazine *The Word*.
 
 ## The contested twentieth-century reception
 
 *Liberty* ceased publication in 1908 after a fire destroyed Tucker's stock and plates. The American individualist tradition went dormant.
 
-[Murray Rothbard](#rothbard-1965) (1926–1995), who coined "anarcho-capitalism," claimed Spooner and Tucker as forebears in his 1965 essay ["The Spooner-Tucker Doctrine"](#rothbard-1965) — endorsing their political philosophy while rejecting their economic foundations. [Kevin Carson](#carson-2004)'s [*Studies in Mutualist Political Economy*](#carson-2004) (2004; second edition 2007) is the principal contemporary reclaim within the anti-capitalist line, working through the [Center for a Stateless Society](https://en.wikipedia.org/wiki/Center_for_a_Stateless_Society) (C4SS).
+[Murray Rothbard](#rothbard-1965) (1926–1995), who coined "anarcho-capitalism," claimed Spooner and Tucker as forebears in his 1965 essay ["The Spooner-Tucker Doctrine"](#rothbard-1965) — endorsing their political philosophy while rejecting their economic foundations. [Kevin Carson](#carson-2004)'s [*Studies in Mutualist Political Economy*](#carson-2004) (2004; second edition 2007) is the principal contemporary reclaim within the anti-capitalist line, working through the Center for a Stateless Society (C4SS).
 
 The dispute turns on whether the labour theory of value and the explicitly anti-capitalist normative commitments travel with the rest of the tradition. Tucker described interest, rent, and profit as forms of usury and viewed his individualist anarchism as a form of socialism. Most contemporary scholarship and the anarchist tradition treat the anarcho-capitalist reception as a selective appropriation; right-libertarian commentators treat it as a legitimate development. The contestation is part of the tradition's actual life.
 
@@ -55,8 +55,8 @@ Mutualism persists as a current within libertarian socialist thought, overlappin
 
 - **[Elinor Ostrom](#ostrom-1990)** — [*Governing the Commons*](#ostrom-1990) (1990). Commons governance through voluntary, self-organising institutional arrangements.
 - **[Yochai Benkler](#benkler-2002)** — "commons-based peer production" ([2002](#benkler-2002)); [*The Wealth of Networks*](#benkler-2006) (2006).
-- **[Michel Bauwens](https://en.wikipedia.org/wiki/Michel_Bauwens)** — [P2P Foundation](https://en.wikipedia.org/wiki/P2P_Foundation) (2005); peer-to-peer theory and commons transition.
-- **[Trebor Scholz](https://en.wikipedia.org/wiki/Trebor_Scholz)** — "platform cooperativism" (2014 onward); cooperatively owned digital platforms.
+- **[Michel Bauwens](https://en.wikipedia.org/wiki/Michel_Bauwens)** — P2P Foundation (2005); peer-to-peer theory and commons transition.
+- **Trebor Scholz** — "platform cooperativism" (2014 onward); cooperatively owned digital platforms.
 - **Solidarity economy and mutual aid networks** — twenty-first century revival, with notable expansion from 2020 onward.
 
 ## Anthropological perspectives

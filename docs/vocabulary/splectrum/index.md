@@ -151,7 +151,7 @@ Terms from other thinkers that the seed leans on, as they are used on [the seed 
 
 <span id="determinatio-est-negatio">**Determinatio est negatio**</span> *(P0)* — Every determination requires what it negates (after [Spinoza](https://plato.stanford.edu/entries/spinoza/), Letter 50: *determinatio negatio est*).
 
-<span id="differential-sign">**Differential sign**</span> *(P1)* — A sign has no content in itself, only in relation to other signs in the system ([Saussure](https://plato.stanford.edu/entries/saussure/)).
+<span id="differential-sign">**Differential sign**</span> *(P1)* — A sign has no content in itself, only in relation to other signs in the system ([Saussure](/positioning/persons/s/saussure/)).
 
 <span id="differentiation-fichte">**Differentiation (Fichte)**</span> *(P0)* — The act through which being comes into existence ([Fichte](https://plato.stanford.edu/entries/johann-fichte/)): the cut that separates being from not-being.
 

@@ -19,5 +19,5 @@ Raúl Fornet-Betancourt (b. 1946) took his cue from Martí. "Siguiendo la pista 
 
 - <span id="fornet-betancourt-2000"></span>**Fornet-Betancourt, Raúl** (2000). [Supuestos filosóficos del diálogo intercultural](https://them.polylog.org/1/ffr-es.htm). *polylog* 1.
 - <span id="lander-2000"></span>**[Lander, Edgardo](https://en.wikipedia.org/wiki/Edgardo_Lander)**, comp. (2000). *La colonialidad del saber: eurocentrismo y ciencias sociales*. CLACSO.
-- <span id="lugones-2008"></span>**[Lugones, María](https://en.wikipedia.org/wiki/Maria_Lugones)** (2008). [Colonialidad y género](http://www.scielo.org.co/pdf/tara/n9/n9a06.pdf). *Tabula Rasa* 9: 73–101.
+- <span id="lugones-2008"></span>**[Lugones, María](https://en.wikipedia.org/wiki/Maria_Lugones)** (2008). [Colonialidad y género](https://doi.org/10.25058/20112742.340). *Tabula Rasa* 9: 73–101.
 - <span id="quijano-2000"></span>**[Quijano, Aníbal](https://en.wikipedia.org/wiki/An%C3%ADbal_Quijano)** (2000). [Colonialidad del poder y clasificación social](https://doi.org/10.5195/jwsr.2000.228). *Journal of World-Systems Research* 6 (2): 342–386.

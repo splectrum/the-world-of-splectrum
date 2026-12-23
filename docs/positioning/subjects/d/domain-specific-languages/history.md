@@ -83,5 +83,5 @@ Alongside the practitioner-driven history, an academic literature developed:
 - <span id="iverson-1980"></span>**[Iverson, Kenneth E.](https://en.wikipedia.org/wiki/Kenneth_E._Iverson)** (1980). [Notation as a tool of thought](https://doi.org/10.1145/358896.358899). *Communications of the ACM* 23(8): 444–465.
 - <span id="mernik-2005"></span>**Mernik, Marjan**, Jan Heering and Anthony M. Sloane (2005). [When and how to develop domain-specific languages](https://doi.org/10.1145/1118890.1118892). *ACM Computing Surveys* 37(4): 316–344.
 - <span id="van-deursen-2000"></span>**van Deursen, Arie**, Paul Klint and Joost Visser (2000). [Domain-specific languages: an annotated bibliography](https://doi.org/10.1145/352029.352035). *ACM SIGPLAN Notices* 35(6): 26–36.
-- <span id="voelter-2013"></span>**Voelter, Markus** (2013). [*DSL Engineering*](http://dslbook.org/). dslbook.org.
+- <span id="voelter-2013"></span>**Voelter, Markus** (2013). [*DSL Engineering*](http://voelter.de/books.html). dslbook.org.
 - <span id="ward-1994"></span>**Ward, Martin P.** (1994). Language oriented programming. *Software — Concepts and Tools* 15: 147–161.

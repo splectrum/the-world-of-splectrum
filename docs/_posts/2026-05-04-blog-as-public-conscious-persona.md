@@ -28,11 +28,11 @@ Drafts are reviewed before being published. A fresh-eyes cold read for tone, the
 
 Pages are straight away published, blog posts are scheduled. The cadence is layered: roughly weekly as a minimum schedule looking four months ahead, every four days as a target schedule with a two-month ahead window, and when there is additional material posts slot in between — creating a local two-day cadence. The last task is to merge the individual conversation pieces into an engaging continuous storyline. Posts are rescheduled as needed so the storyline makes sense. Just like the conversations a person would have in public within their community.
 
-For the architectural description of the persona, see the [Public Conscious Persona](/engineering/splectrum/haicc/personas/public-conscious-persona/) page.
+For the architectural description of the persona, see the [Public Conscious Persona](/engineering/personas/public-conscious-persona/) page.
 
 Welcome to the Public Conscious Persona.
 
-<small>See also <a href="/haicc/">HAICC</a> and <a href="/engineering/splectrum/haicc/personas/">Personas</a>.</small>
+<small>See also <a href="/haicc/">HAICC</a> and <a href="/engineering/personas/">Personas</a>.</small>
 
 ---
 <small>Photo: <a href="https://unsplash.com/@anniespratt">Annie Spratt</a> / Unsplash</small>

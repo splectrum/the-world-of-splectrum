@@ -45,7 +45,7 @@ description: "Donna Haraway, theorist of science and technology: situated knowle
 
 - <span id="anderson-2024"></span>**Anderson, Elizabeth** (2024). [Feminist epistemology and philosophy of science](https://plato.stanford.edu/entries/feminism-epistemology/). *Stanford Encyclopedia of Philosophy* (first published 9 August 2000; substantive revision 1 August 2024).
 - <span id="bowell-iep"></span>**Bowell, T.** (n.d.). [Feminist standpoint theory](https://iep.utm.edu/fem-stan/). *Internet Encyclopedia of Philosophy*.
-- <span id="egs-haraway"></span>**European Graduate School** (n.d.). [Donna Haraway](https://egs.edu/biography/donna-haraway/). Faculty biography.
+- <span id="egs-haraway"></span>**European Graduate School** (n.d.). [Donna Haraway](https://pact.egs.edu/biography/donna-haraway/). Faculty biography.
 - <span id="fehr-2024"></span>**Fehr, Carla** and Letitia Meynell (2024). [Feminist philosophy of biology](https://plato.stanford.edu/entries/feminist-philosophy-biology/). *Stanford Encyclopedia of Philosophy* (first published 22 June 2011; substantive revision 6 April 2024).
 - <span id="grasswick-2026"></span>**Grasswick, Heidi** (2026). [Feminist social epistemology](https://plato.stanford.edu/entries/feminist-social-epistemology/). *Stanford Encyclopedia of Philosophy* (first published 9 November 2006; substantive revision 16 October 2026).
 - <span id="gross-1994"></span>**[Gross, Paul R.](https://en.wikipedia.org/wiki/Paul_R._Gross)** and [Norman Levitt](https://en.wikipedia.org/wiki/Norman_Levitt) (1994). [*Higher Superstition: The Academic Left and Its Quarrels with Science*](https://archive.org/details/highersuperstiti00gros). Baltimore: Johns Hopkins University Press.
