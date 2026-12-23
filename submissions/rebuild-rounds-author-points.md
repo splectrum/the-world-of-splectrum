@@ -5,7 +5,7 @@ date: 2026-12-23
 
 # Rebuild rounds: wording on the author's pages
 
-Lines on seed, ring and glossary pages that a rebuilt person page and its sources no longer support as worded. For Jules, one point at a time; nothing here is applied. The evidence is in the person's research note in `submissions/`.
+Lines on seed, ring and glossary pages that a rebuilt person page and its sources no longer support as worded. For Jules, one point at a time; nothing here is applied. The evidence is in the research note in `submissions/`, kept for the pages a point names; the other notes of the rebuild rounds are in git (last at f8b77218).
 
 1. **Glossary, Differentiation** (`vocabulary/splectrum/index.md`, l.156): "the cut that separates being from not-being", given as Fichte's. His text asks how being and not-being can be thought together, and answers with mutual limitation. What it does back: being *something* comes with the mutual limitation of I and not-I.
 2. **`seed/being-as-tension.md`** (l.20): Fichte read as "explicitly creational", and "the positing *is* the boundary". The boundary comes with the opposing of a not-I, not with the first self-positing; the *Stanford Encyclopedia* denies that the I creates its objects.

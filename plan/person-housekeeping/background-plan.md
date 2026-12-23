@@ -17,7 +17,7 @@ Pages under an active person round (track B) are left out of the sweeps (track A
 The runs with minor changes (links, See also repeats, labels) are complete (2026-12-16). What follows needs judgement and waits for Jules. Each slice leaves this list when committed.
 
 5. **See also, what is left to judge**: the persons never mentioned on a page are out (329 entries, 2026-12-16), the gaps they showed are on the persons' lines in the queue. Left: 31 person entries, about 13 of them weak (the name only in a title, an award or an adjective), and the subject entries, which mostly read well. Low priority; can go with the person and subject rounds.
-7. **SPLectrum vocabulary on neutral pages**: pilot done (2026-12-16), no full run needed. Left: pluralism, to discuss with Jules (`pluralism-wording.md`); a read of the other bundles SPLectrum sorted itself (metaphysics map, cognition doorway, domain-specific languages, epistemology) and of the older person pages the rings link to (last changed before July, about 46). What to look for is framing more than words: first and last sentences of entries, "structural claim", "none privileged", "anticipated", "best read as", a thinker made to argue the page's sorting (the fix: "What places X here is …"). The replacement is tested like the original.
+7. **SPLectrum vocabulary on neutral pages**: pilot done (2026-12-16), no full run needed. Left: a read of the bundles SPLectrum sorted itself where the rebuild rounds did not reach (the other pages of the metaphysics map and of domain-specific languages), and of the older person pages the rings link to that were not rebuilt. What to look for is framing more than words: first and last sentences of entries, "structural claim", "none privileged", "anticipated", "best read as", a thinker made to argue the page's sorting (the fix: "What places X here is …"). The replacement is tested like the original.
 8. **Detail and one home per story**: the review's unnecessary-detail targets and the same-story groups (units of selection, evolutionary psychology, measurement problem and many-worlds, Mendelian–biometrician). The worker proposes the one home per story in its report before cutting elsewhere.
 
 ## Track B: person rounds (from `plan/person-housekeeping/queue.md`)
@@ -25,9 +25,8 @@ The runs with minor changes (links, See also repeats, labels) are complete (2026
 The full round per person (research, edit, cold review, report), run in the background, up to two persons at a time when they share no story.
 
 **Who gets one (Jules, 2026-12-16):** about 30 persons, not all in the queue.
-- The 27 with three or more links from SPLectrum's own pages (the top of the queue, down to Vygotsky): next Dewey, Russell, Putnam, Saussure.
-- A few the subject pages lean on most: Darwin (15 subject pages), Lewontin (9), Plato and Julian Huxley (8 each).
-- Anyone a post or a new strand needs: Benjamin is done (2026-12-16), ahead of his post.
+- Those with three or more links from SPLectrum's own pages that are still at the top of the queue. The others had their round or were rebuilt from sources in the rebuild rounds (2026-12-23), the four most used by subjects (Darwin, Lewontin, Plato, Julian Huxley) among them.
+- Anyone a post or a new strand needs.
 
 **The rest go with their subject:** when a subject has its round, its persons are read along in one piece and checked against each other. Their flags stay in the queue until then. This needs the subject process first (`scheduled-tasks.md`).
 
