@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-21
+lastmod: 2026-12-23
 title: "Noam Chomsky (1928–)"
 description: "Noam Chomsky, founder of generative linguistics: language as a biological property of mind, universal grammar, the poverty of the stimulus, politics."
 ---
@@ -19,7 +19,7 @@ description: "Noam Chomsky, founder of generative linguistics: language as a bio
 
 **Generative grammar.** The cornerstone, set out in [*Syntactic Structures*](#chomsky-1957) (1957): a grammar is a finite system of rules that *generates* the infinite set of grammatical sentences of a language, capturing the speaker's tacit knowledge. Because the system is finite but its output unbounded, it explains how speakers produce and understand endlessly many novel sentences — something no list of memorised utterances could do. Early on this took the form of *transformational grammar*, deriving surface sentences from more abstract underlying structures.
 
-**Competence and performance.** Chomsky distinguished *competence* — the speaker's systematic, idealised knowledge of the language — from *performance*, actual use with its hesitations and errors. Linguistics, on his account, studies competence.
+**Competence and performance.** Chomsky distinguished *competence* — the speaker's systematic, idealised knowledge of the language — from *performance*, actual use with its hesitations and errors. Linguistics, on his account, studies competence. Against this idea of competence [Dell Hymes](#hymes-1972b) set communicative competence (1972), which takes in the use of the language as well as its grammar: "ungrammatical utterances may be socially appropriate, just as grammatical utterances can be socially inappropriate", in [Barbara Johnstone and William Marcellino](#johnstone-2011)'s statement of his view.
 
 **The poverty of the stimulus.** His central argument for innateness: the language a child hears is fragmentary and contains no grammar lessons, yet every normal child acquires a complex, productive grammar in a few years. The gap between the thin input and the rich result implies that much of the language faculty is **innate** — the child comes equipped with a species-specific endowment that constrains and guides acquisition. This was the decisive break with the empiricist and behaviourist account of language as conditioned habit, and it founded the research programme of [nativism](/positioning/subjects/n/nativism/), where the argument's cases, its critics, and the disputes among nativists themselves are set out.
 
@@ -68,6 +68,8 @@ Chomsky is foundational and contested in equal measure. Within linguistics, the 
 - <span id="chomsky-1995"></span>**Chomsky, Noam** (1995). [*The Minimalist Program*](https://doi.org/10.7551/mitpress/9780262527347.001.0001). Cambridge, MA: MIT Press (linked: the 20th anniversary edition, 2015).
 - <span id="everett-2005"></span>**[Everett, Daniel L.](https://en.wikipedia.org/wiki/Daniel_Everett)** (2005). [Cultural constraints on grammar and cognition in Pirahã: another look at the design features of human language](https://doi.org/10.1086/431525). *Current Anthropology* 46(4): 621–646.
 - <span id="herman-1988"></span>**[Herman, Edward S.](https://en.wikipedia.org/wiki/Edward_S._Herman)** and Noam Chomsky (1988). *Manufacturing Consent: The Political Economy of the Mass Media*. New York: Pantheon.
+- <span id="hymes-1972b"></span>**[Hymes, Dell](/positioning/persons/h/hymes/)** (1972). On communicative competence. In J. B. Pride and Janet Holmes (eds), *Sociolinguistics: Selected Readings*, 269–293. Harmondsworth: Penguin.
+- <span id="johnstone-2011"></span>**[Johnstone, Barbara](https://en.wikipedia.org/wiki/Barbara_Johnstone)** and William M. Marcellino (2011). [Dell Hymes and the ethnography of communication](https://doi.org/10.4135/9781446200957.n5). In Ruth Wodak, Barbara Johnstone and Paul Kerswill (eds), *The SAGE Handbook of Sociolinguistics*, 57–66. London: SAGE. Quoted from the [authors' manuscript](https://doi.org/10.1184/R1/6469616.v1).
 - <span id="joshi-1985"></span>**[Joshi, Aravind K.](https://en.wikipedia.org/wiki/Aravind_Joshi)** (1985). [Tree adjoining grammars: how much context-sensitivity is required to provide reasonable structural descriptions?](https://doi.org/10.1017/CBO9780511597855.007) In David R. Dowty, Lauri Karttunen and Arnold M. Zwicky (eds), *Natural Language Parsing*, 206–250. Cambridge: Cambridge University Press.
 - <span id="shieber-1985"></span>**Shieber, Stuart M.** (1985). [Evidence against the context-freeness of natural language](https://doi.org/10.1007/BF00630917). *Linguistics and Philosophy* 8(3): 333–343.
 - <span id="skinner-1957"></span>**[Skinner, B. F.](/positioning/persons/s/skinner/)** (1957). *Verbal Behavior*. New York: Appleton-Century-Crofts.

@@ -31,7 +31,7 @@ He was directeur de recherche at the Centre National de la Recherche Scientifiqu
 
 [*Relevance: Communication and Cognition*](#sperber-1986) (1986, with [Deirdre Wilson](#sperber-1986); 2nd ed. 1995) proposes that human communication works not by encoding and decoding messages but through inference guided by the principle of relevance: every utterance carries a presumption that it is worth processing — that the cognitive effects it produces (new information, confirmation, contradiction) justify the processing effort required. The hearer does not decode the speaker's meaning; the hearer constructs an interpretation that is relevant enough to be worth the effort, using the utterance as evidence for the speaker's intention.
 
-The theory extends [Paul Grice](/positioning/persons/g/grice/)'s pragmatics (meaning as speaker's intention, inferred by the hearer) and replaces Grice's multiple maxims (quantity, quality, relation, manner) with a single principle: relevance. The framework has been applied across linguistics, pragmatics, philosophy of language, and experimental cognitive science. It is one of the most widely cited theoretical frameworks in pragmatics.
+The theory extends [Paul Grice](/positioning/persons/g/grice/)'s pragmatics (meaning as speaker's intention, inferred by the hearer) and replaces Grice's multiple maxims (quantity, quality, relation, manner) with a single principle: relevance. The framework has been applied across linguistics, pragmatics, philosophy of language, and experimental cognitive science. The *Stanford Encyclopedia*'s entry on implicature ([Wayne Davis](#davis-2024)) calls it "The most influential alternative to Gricean and neo-Gricean theory".
 
 ---
 
@@ -46,6 +46,7 @@ Sperber's defence of massive modularity places him in an unusual position: he sh
 ## References
 
 - <span id="buskell-2019"></span>**Buskell, Andrew** (2019). [Looking for middle ground in cultural attraction theory](https://doi.org/10.1002/evan.21762). *Evolutionary Anthropology* 28(1): 14–17.
+- <span id="davis-2024"></span>**[Davis, Wayne](https://en.wikipedia.org/wiki/Wayne_A._Davis_%28philosopher%29)** (2024). [Implicature](https://plato.stanford.edu/entries/implicature/). *Stanford Encyclopedia of Philosophy* (first published 6 May 2005; substantive revision 10 January 2024).
 - <span id="lewens-2023"></span>**Lewens, Tim** and Andrew Buskell (2023). [Cultural evolution](https://plato.stanford.edu/entries/evolution-cultural/). *Stanford Encyclopedia of Philosophy* (first published 23 December 2007; substantive revision 22 May 2023).
 - <span id="mercier-2017"></span>**Mercier, Hugo** and Dan Sperber (2017). [*The Enigma of Reason*](https://doi.org/10.4159/9780674977860). Cambridge, Mass.: Harvard University Press.
 - <span id="sperber-1974"></span>**Sperber, Dan** (1974). *Le symbolisme en général*. Paris: Hermann. English: *Rethinking Symbolism*. Cambridge: Cambridge University Press, 1975.

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-05-28
+lastmod: 2026-12-23
 title: "Gregory Bateson (1904–1980)"
 description: "Bateson placed mind in the pattern, not in the head — differences propagating through circuits, connecting crab to lobster to primrose to us."
 ---
@@ -23,6 +23,8 @@ description: "Bateson placed mind in the pattern, not in the head — difference
 
 **Double bind.** A communicative configuration in which conflicting injunctions at different logical levels leave no exit. Originally proposed as an etiology of schizophrenia; now read more broadly as a structural account of pathological communication — what happens when the relational pattern traps rather than connects.
 
+**Metamessage.** A message about how another message is to be taken, the subject of ["The message 'This is play'"](#bateson-1956b) (1956). The example, in [Stephen Levinson](#levinson-2015)'s retelling, is a puppy that snarls "while simultaneously indicating with his body that 'this is play'"; for Levinson the notion had already brought to anthropologists the concept behind [Gumperz](/positioning/persons/g/gumperz/)'s contextualization cue.
+
 **Pleroma and creatura.** Borrowed from Jung: the non-living world of forces and impacts (pleroma) versus the living world organised by distinctions and patterns (creatura). The grammar of creatura is differential, not substantive. A rock falls because of force; an organism moves because of information — a difference that makes a difference.
 
 ---
@@ -31,9 +33,11 @@ description: "Bateson placed mind in the pattern, not in the head — difference
 
 - <span id="bateson-1936"></span>**Bateson, Gregory** (1936). *Naven: A Survey of the Problems Suggested by a Composite Picture of the Culture of a New Guinea Tribe Drawn from Three Points of View*. Cambridge: Cambridge University Press.
 - <span id="bateson-1956"></span>**Bateson, Gregory**, [Don D. Jackson](https://en.wikipedia.org/wiki/Donald_deAvila_Jackson), [Jay Haley](https://en.wikipedia.org/wiki/Jay_Haley) and [John Weakland](https://en.wikipedia.org/wiki/John_Weakland) (1956). [Toward a theory of schizophrenia](https://doi.org/10.1002/bs.3830010402). *Behavioral Science* 1(4): 251–264.
+- <span id="bateson-1956b"></span>**Bateson, Gregory** (1956). The message "This is play". In Bertram Schaffner (ed.), *Group Processes: Transactions of the Second Conference*, 145–242. New York: Josiah Macy Jr. Foundation.
 - <span id="bateson-1972"></span>**Bateson, Gregory** (1972). *Steps to an Ecology of Mind*. San Francisco: Chandler (linked: the [University of Chicago Press edition](https://doi.org/10.7208/chicago/9780226924601.001.0001), 2000).
 - <span id="bateson-1979"></span>**Bateson, Gregory** (1979). *Mind and Nature: A Necessary Unity*. New York: E. P. Dutton.
 - <span id="bateson-1987"></span>**Bateson, Gregory** and [Mary Catherine Bateson](https://en.wikipedia.org/wiki/Mary_Catherine_Bateson) (1987). *Angels Fear: Towards an Epistemology of the Sacred*. New York: Macmillan.
+- <span id="levinson-2015"></span>**[Levinson, Stephen C.](https://en.wikipedia.org/wiki/Stephen_Levinson)** (2015). [John Joseph Gumperz (1922–2013)](https://doi.org/10.1111/aman.12185). *American Anthropologist* 117(1): 212–215. Quoted from the [author's copy](https://hdl.handle.net/11858/00-001M-0000-0024-56A3-8) (the early-view version).
 
 ---
 

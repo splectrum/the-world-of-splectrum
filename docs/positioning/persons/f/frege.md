@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-21
+lastmod: 2026-12-23
 title: "Gottlob Frege (1848–1925)"
 description: "Frege founded modern logic and the philosophy of language — sense and reference, the concept-script, and meaning held apart from psychology."
 ---
@@ -25,6 +25,8 @@ description: "Frege founded modern logic and the philosophy of language — sens
 
 **Against game formalism.** In the second volume of the [*Grundgesetze der Arithmetik*](#frege-1893) (1903) Frege attacked the view of [Eduard Heine](#heine-1872) and [Johannes Thomae](#thomae-1898) that arithmetic is a game with signs. Alan Weir's Stanford Encyclopedia entry [*Formalism in the Philosophy of Mathematics*](#weir-2024) (2024) calls the passage the "locus classicus" of game formalism, not a defence but "an attempted demolition job". Two of the objections, on Weir's account, still apply to game formalism in its modern form: that applicability alone lifts arithmetic from a game to a science (§91), and that the theory of a game must be kept apart from the game itself (§107). Following [Lawrence](#lawrence-2023) (2023), Weir holds that Frege's reading of his formalist opponents is "particularly wide of the mark": Thomae's view "is much closer to what we would now call structuralism", and the formalism Frege attacked is "a straw man position".
 
+**Against Hilbert's axioms.** Frege objected to Hilbert's axiomatisation of geometry in letters from December 1899 to September 1900, then in essays (1903, 1906). In [Patricia Blanchette](#blanchette-2024)'s summary in the *Stanford Encyclopedia*, axioms were for him thoughts with a fixed subject-matter, so that "it makes no sense to talk about the 'reinterpretation' of thoughts", and "consistency can never guarantee existence"; Hilbert held that consistency suffices. The exchange is told under [Hilbert](/positioning/persons/h/hilbert/).
+
 ---
 
 ## Where Frege stops
@@ -35,6 +37,7 @@ Frege's project was a logically perfect language, free of the ambiguity, context
 
 ## References
 
+- <span id="blanchette-2024"></span>**[Blanchette, Patricia](https://en.wikipedia.org/wiki/Patricia_Blanchette)** (2024). [The Frege-Hilbert controversy](https://plato.stanford.edu/entries/frege-hilbert/). *Stanford Encyclopedia of Philosophy* (first published 23 September 2007; substantive revision 7 March 2024).
 - <span id="frege-1879"></span>**Frege, Gottlob** (1879). [*Begriffsschrift, eine der arithmetischen nachgebildete Formelsprache des reinen Denkens*](https://archive.org/details/11388662). Halle: Louis Nebert.
 - <span id="frege-1884"></span>**Frege, Gottlob** (1884). [*Die Grundlagen der Arithmetik: Eine logisch mathematische Untersuchung über den Begriff der Zahl*](https://archive.org/details/bub_gb_pjzrPbOS73UC). Breslau: W. Koebner. English: *The Foundations of Arithmetic*.
 - <span id="frege-1892"></span>**Frege, Gottlob** (1892). [Über Sinn und Bedeutung](https://archive.org/details/frege_sinn_und_bedeutung). *Zeitschrift für Philosophie und philosophische Kritik* 100: 25–50. English: [Sense and reference](https://doi.org/10.2307/2181485), tr. [Max Black](https://en.wikipedia.org/wiki/Max_Black), *The Philosophical Review* 57(3) (1948): 209–230.

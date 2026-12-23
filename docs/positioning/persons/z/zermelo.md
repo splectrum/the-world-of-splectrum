@@ -39,7 +39,7 @@ The [1904 paper](#zermelo-1904) provoked immediate and vigorous controversy. [É
 
 The axiom of choice and its consequences remain contested in the foundations of mathematics. The axiom is independent of the other axioms of set theory (proved by [Gödel](/positioning/persons/g/godel/) in 1938 and [Paul Cohen](https://en.wikipedia.org/wiki/Paul_Cohen) in 1963): it can be neither proved nor disproved from the other ZF axioms. The most vivid demonstration of its unsettling consequences is the [Banach-Tarski paradox](https://en.wikipedia.org/wiki/Banach%E2%80%93Tarski_paradox) (1924): using the axiom of choice, a solid ball in three-dimensional space can be decomposed into finitely many pieces and reassembled — using only rigid rotations and translations — into two solid balls, each identical in size to the original. The result is a theorem, not a conjecture; the "pieces" involved are non-measurable sets that cannot be constructed or visualised, but their existence follows from the axiom. Banach-Tarski is the standard example invoked to question whether the axiom of choice should be accepted.
 
-Mathematicians who reject non-constructive existence proofs — constructivists and intuitionists — reject the axiom of choice or restrict its use. The mainstream accepts it (ZFC is the default foundation).
+Mathematicians who reject non-constructive existence proofs — constructivists and [intuitionists](/positioning/persons/b/brouwer/) — reject the axiom of choice or restrict its use. The mainstream accepts it (ZFC is the default foundation).
 
 ---
 
