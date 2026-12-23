@@ -1,60 +1,87 @@
 ---
 layout: default
-lastmod: 2026-10-12
+lastmod: 2026-12-23
 title: "F. H. Bradley (1846–1924)"
-description: "British philosopher F. H. Bradley: absolute idealism, Appearance and Reality, the critique of relations, and the culmination of British idealism."
+description: "F. H. Bradley, philosopher: the lump of sugar and the endless chain of relations, what is felt before them, and a reality that is one."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Bradley
 
 # F. H. Bradley (1846–1924)
 
-F. H. Bradley, the British idealist philosopher of [*Appearance and Reality*](#bradley-1893) (1893), was born on 30 January 1846 in Clapham, London. His father Charles was an evangelical preacher. He was the half-brother of [A. C. Bradley](https://en.wikipedia.org/wiki/A._C._Bradley), the Shakespeare scholar. He was educated at Cheltenham College, University College Oxford, and Merton College, Oxford. He became a Fellow of Merton College (1870) — he held the fellowship for the rest of his life, a period of over fifty years, and never married. Bradley's health was poor from his thirties onward (chronic kidney inflammation), and he lived a reclusive existence within Merton, rarely travelling or attending public events.
-
-Bradley published sparingly. [*Ethical Studies*](#bradley-1876) (1876) was his first major work, a critique of utilitarian and Kantian ethics from an idealist standpoint. [*The Principles of Logic*](#bradley-1883) (1883), on judgment and inference, argued that judgment is always about reality — never about mere ideas — and that the categories of formal logic fail to capture the structure of actual thinking. [*Appearance and Reality*](#bradley-1893) (1893) was his masterwork. [*Essays on Truth and Reality*](#bradley-1914) (1914) responded to critics, particularly [William James](#james-1909) — who attacked the Absolute directly in *A Pluralistic Universe* (1909) — and the new realists. He received the Order of Merit in 1924 — the first philosopher to receive it — and died 18 September 1924 in Oxford.
+[F. H. Bradley](https://plato.stanford.edu/entries/bradley/), the English philosopher for whom reality is one, was born in Clapham in 1846, the son of a preacher. He studied at University College in Oxford. In 1870 he became a fellow of Merton College there, and he remained one until his death. He did not have to teach. A disease of the kidneys, which he had from the next year on, made him live a retired life. In 1924 he received the Order of Merit, as the first philosopher. He died in the same year.
 
 ---
 
-## The critique of relations
+## A lump of sugar
 
-The critique of relations is the central argument of [*Appearance and Reality*](#bradley-1893), Book I. Bradley considers whether the world can be understood as composed of things standing in relations to each other — the relational structure that science, common sense, and logic all take for granted.
+What is a lump of sugar? It is white, hard and sweet. But what does the *is* mean? The sugar is not the same as white, for it is also sweet. Nor is it only white and hard and sweet one after the other, for it is one thing. If I say that it is something other than itself, I say what is false. If I say that it is itself, I say nothing ([*Appearance and Reality*](#bradley-1893), 1893, ch. II).
 
-**The regress.** If A and B are related by R, what connects R to A and to B? R is not identical with A or with B; it must stand in some relation to each of them. Call these relations R₁ (connecting R to A) and R₂ (connecting R to B). But now R₁ and R₂ themselves need to be connected to their terms by further relations, generating an infinite regress. Bradley holds the regress vicious: on his account no step resolves the question of how the relation relates to its terms. The attempt to explain the unity of a relational fact by positing a relation fails, because the relation itself generates the same problem it was introduced to solve.
+So one tries it differently. There are several qualities, and they stand in *relations*. Only, how does a relation hold on to what it relates? If it is itself something, it needs a new relation that binds it to the one side, and another for the other side. These need new ones again. It is like a chain whose links are held together by links, and each of these has two ends that have to be fastened (ch. III).
 
-**The scope.** Bradley applies the argument not only to relations between things (spatial, causal, temporal) but to the relation of a quality to its substance, of a property to an object. The quality-thing distinction — this sugar is white, sweet, and hard — requires a relation between the sugar and its qualities. But the same regress applies: the relation between the thing and its qualities requires a further relation, and so on. Substance and quality, subject and predicate, cause and effect — all are relational structures, and all fall to the regress.
-
-**Internal relations.** The regress leads Bradley to deny that relations stand outside their terms: so far as relations have any truth at all, they are internal — grounded in the natures of their terms. A thing's relations are not external additions to a self-standing entity; they are constitutive of what the thing is. Nothing is truly separable from anything else, because every property and every relation modifies the nature of the term that bears it. Change one relation and you change the nature of the relatum; change the relatum and you change every relation it stands in. The consequence: reality is one interconnected whole in which no part is independent of any other — the Absolute.
-
-The doctrine of internal relations is the territory over which the analytic revolt was fought. [Russell](/positioning/persons/r/russell/) and [G. E. Moore](https://en.wikipedia.org/wiki/G._E._Moore) defined their position as the doctrine of *external* relations: relations hold between terms without modifying the natures of those terms. A is to the left of B, and this fact about their spatial relation does not change what A or B is. The analytic pluralism that followed — many things, standing in external relations — was the explicit negation of Bradley's internal relations.
-
-**The Absolute.** The relational world is appearance — internally contradictory and therefore not ultimately real. Reality must be non-relational: a single, undifferentiated whole — the Absolute — in which the distinctions that generate the regress do not arise. The Absolute is not knowable through relational thought (all thought is relational); it is experienced, if at all, as a felt unity that thought cannot articulate. Bradley called this "immediate experience" — the pre-reflective unity of subject and object that relational thought breaks apart and can never reassemble.
+He concludes that to divide everything into things and relations may be necessary in life. But one cannot understand it. He goes through space and time, motion, cause and the self in the same way. Each time he finds a contradiction. All these are *appearance*. This does not mean that they are not there. What appears is there. But it is not the last word.
 
 ---
 
-## British idealism and its context
+## Before the relations and after them
 
-Bradley's idealism was not an import but a transformation. [Hegel](/positioning/persons/h/hegel/)'s influence reached Oxford through [T. H. Green](https://en.wikipedia.org/wiki/T._H._Green) and [Edward Caird](https://en.wikipedia.org/wiki/Edward_Caird) in the 1870s, but Bradley's Absolute is not Hegel's. Hegel's Absolute develops dialectically through history; Bradley's is timeless and beyond thought. Hegel's philosophy is constructive — it traces the development of Spirit through its contradictions; Bradley's is destructive — it demonstrates that all relational thinking is contradictory and that the only escape is the recognition that appearance is not reality. The relationship between the two has been debated: Bradley drew on Hegel but denied the developmental structure that makes Hegel's system move.
+When I am angry or downcast, this is a whole. There is much in it, and I have not yet divided it. Part of it stands before me. The rest I feel, without looking at it. Bradley calls this *immediate experience* ([*Essays on Truth and Reality*](#bradley-1914), 1914, ch. VI). Thinking divides it up into things and relations. But it is not gone when we begin to think. It stays there all the time and carries everything.
 
-[Oakeshott](#oakeshott-1933)'s *Experience and Its Modes* (1933) is the work most visibly shaped by Bradley in the generation that followed. Oakeshott's claim that experience is a whole, and that the modes (history, science, practice) are partial abstractions from it, owes much to Bradley, whom he credits beside Hegel and Bosanquet. But Oakeshott drops the metaphysics: the modes are not appearances of a hidden reality but functional arrests within a unified activity. The question of how much of Bradley Oakeshott retained — whether the modes are Bradley without the Absolute or a genuine departure — is a question in Oakeshott's reception.
+Above the relations there would be a whole of another kind. In it both would be taken up, the feeling that does not yet divide and the thinking that does.
+
+**Inside or outside?** Relations that leave things as they are one calls *external*. If they belong to what the things are, one calls them *internal*. It is often said that for Bradley all relations are internal. He protested against this. The whole choice between internal and external seems to him mistaken. Internal ones come nearer to the truth, because they point beyond themselves to a whole. But in the end reality is above all relations (ch. VIII).
 
 ---
 
-## Contested receptions
+## The Absolute
 
-Russell's critique shaped the subsequent history of philosophy. In [*The Principles of Mathematics*](#russell-1903) (1903, §99) Russell granted that the regress is endless but denied that it is vicious: it runs through ever new implied propositions, not through the meaning of the relational proposition itself. Relations can be taken as primitive: A stands in relation R to B is a brute relational fact, not a fact that requires a further relation to explain it. The new realism (Russell and Moore) and analytic philosophy were built in explicit opposition to Bradley's idealism: they took relations as fundamental, logic as the tool of analysis, and Bradley's Absolute as the enemy.
+What is real cannot contradict itself. From this Bradley starts ([1893](#bradley-1893), ch. XIII). If there were many things, each for itself, they would have to stand in relations. And relations contradict themselves. So reality is one.
 
-Whether Russell's response was a refutation or a change of subject is debated. Bradley's argument is about the coherence of the concept of relation; Russell's response is that relations are primitive and the regress they generate is harmless. If relations must be explained in terms of something more fundamental, the regress is vicious; if they need no such explanation, it is harmless. The dispute turns on a question in metaphilosophy — what counts as an adequate explanation — that neither party resolved to the other's satisfaction.
+What is it made of? Take anything that one could call a fact, he says, and see whether it does not consist in somebody's experiencing something. He finds nothing else. So reality is one experience that contains everything. The differences do not disappear in it. It "embraces every partial diversity in concord". How this happens in detail we cannot see. We know only that it must be so.
 
-Bradley's prose style — dense, ironic, allusive, and often brilliant — has been both an asset and an obstacle. [*Appearance and Reality*](#bradley-1893) is one of the best-written works of philosophy in English, but the literary surface has sometimes been taken for the substance, and Bradley's arguments have been dismissed as rhetoric rather than engaged as philosophy. The analytic tradition's rejection of Bradley was so thorough that his work was largely unread by Anglophone philosophers for most of the twentieth century. The recent revival of interest in Bradley (by W. J. Mander, Stewart Candlish, and others) has argued that the arguments are stronger and more relevant to contemporary metaphysics than the Russell-era dismissal suggested.
+**More and less true.** Every sentence cuts something out of the whole. So none is quite true. But none is quite false either. The more a thought takes in, and the better it holds together, the truer it is (ch. XXIV).
+
+---
+
+## What does a sentence say?
+
+One might think that a judgement joins two ideas in the head. Bradley contradicts this ([*The Principles of Logic*](#bradley-1883), 1883). Whoever judges says something about reality, and this lies outside what he is thinking just then.
+
+Even so, language can deceive. *Animals are mortal*: this sounds as if one were speaking of the animals that there are. But one means also those that are not yet born. So the sentence really says: *if* something is an animal, *then* it is mortal. [Bertrand Russell](/positioning/persons/r/russell/) acknowledged that Bradley's argument had convinced him of this.
+
+At the end of the book he warns against taking logic for the world. The world is no "unearthly ballet of bloodless categories".
+
+---
+
+## My station and its duties
+
+Is a person first a person by himself, and only then a member of a community? Take an Englishman, says Bradley ([*Ethical Studies*](#bradley-1876), 1876). Take away from him everything that he has in common with others. What is left is no Englishman, and no human being either. What he is, he is through the community. So he has his place in it, and from this he knows what he has to do.
+
+But this is not his last word. A community can itself be bad. And there is more that one ought to do than one's station asks.
+
+---
+
+## Critics
+
+**An endless chain that does no harm.** So [Russell](#russell-1903) (1903). That A differs from B may bring with it further relations without end. But they are not part of what one has said. One has understood it without them. And there is something else that Bradley's *one* cannot explain. A is greater than B. If this is only a property of the whole, made up of A and B, one can no longer say which of the two is the greater.
+
+**A name does not shut anything out.** Bradley treats a concept as if it excluded everything that it does not mention, objects [William James](/positioning/persons/j/james/) ([1909](#james-1909)). Then, he says with an example of Christoph Sigwart's, somebody whom one has once called a rider could never go on foot. James also took him to keep the things and give up only the relations. Bradley [replied](#bradley-1914) that he had meant neither to be real in the end. Both are only drawn out of what we experience.
+
+**The bit of string.** He takes a relation for a piece of string that must itself be glued to the things it ties together, wrote [C. D. Broad](/positioning/persons/b/broad/) ([1933](#broad-1933)). [Stewart Candlish and Pierfrancesco Basile](#candlish-2021) defend him: that a relation is *not* such a thing is just what he wanted to show.
 
 ---
 
 ## References
 
-- <span id="bradley-1876"></span>**Bradley, F. H.** (1876). *Ethical Studies*. London: Henry S. King.
+- <span id="bradley-1876"></span>**Bradley, F. H.** (1876). [*Ethical Studies*](https://archive.org/details/ethicalstudies00bradgoog). London: Henry S. King.
 - <span id="bradley-1883"></span>**Bradley, F. H.** (1883). [*The Principles of Logic*](https://archive.org/details/principleslogic01bradgoog). London: Kegan Paul, Trench.
 - <span id="bradley-1893"></span>**Bradley, F. H.** (1893). [*Appearance and Reality: A Metaphysical Essay*](https://archive.org/details/b28123505). London: Swan Sonnenschein.
-- <span id="bradley-1914"></span>**Bradley, F. H.** (1914). [*Essays on Truth and Reality*](https://archive.org/details/essaysontruthrea0000fhbr_j7j2). Oxford: Clarendon Press.
+- <span id="bradley-1914"></span>**Bradley, F. H.** (1914). [*Essays on Truth and Reality*](https://archive.org/details/cu31924016877239). Oxford: Clarendon Press.
+- <span id="broad-1933"></span>**[Broad, C. D.](/positioning/persons/b/broad/)** (1933–38). *Examination of McTaggart's Philosophy*, 2 vols. Cambridge: Cambridge University Press.
+- <span id="candlish-2021"></span>**Candlish, Stewart, & Basile, Pierfrancesco** (2021). [Francis Herbert Bradley](https://plato.stanford.edu/entries/bradley/). *Stanford Encyclopedia of Philosophy* (first published 9 May 1996; substantive revision 23 February 2021).
 - <span id="james-1909"></span>**[James, William](/positioning/persons/j/james/)** (1909). [*A Pluralistic Universe*](https://www.gutenberg.org/ebooks/11984). New York: Longmans, Green.
-- <span id="oakeshott-1933"></span>**[Oakeshott, Michael](/positioning/persons/o/oakeshott/)** (1933). *Experience and Its Modes*. Cambridge: Cambridge University Press.
 - <span id="russell-1903"></span>**[Russell, Bertrand](/positioning/persons/r/russell/)** (1903). [*The Principles of Mathematics*](https://archive.org/details/principlesofmath01russ). Cambridge: Cambridge University Press.
+
+---
+
+See also: [Russell](/positioning/persons/r/russell/) · [James](/positioning/persons/j/james/) · [Leibniz](/positioning/persons/l/leibniz/)

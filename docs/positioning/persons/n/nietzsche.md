@@ -1,85 +1,98 @@
 ---
 layout: default
-lastmod: 2026-10-18
+lastmod: 2026-12-23
 title: "Friedrich Nietzsche (1844–1900)"
-description: "Friedrich Nietzsche, German philosopher, called for a revaluation of all values through perspectivism, the will to power and eternal recurrence."
+description: "Friedrich Nietzsche, philosopher: how concepts come about, the death of God, where good and evil come from, many eyes, and no second world."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Nietzsche
 
 # Friedrich Nietzsche (1844–1900)
 
-[Friedrich Nietzsche](https://plato.stanford.edu/entries/nietzsche/), the philosopher of the death of God and the will to power, was born in Röcken, Saxony, the son of a Lutheran pastor who died when Nietzsche was four. He studied classical philology at Bonn and Leipzig, where he encountered [Schopenhauer's](/positioning/persons/s/schopenhauer/) *The World as Will and Representation* — a decisive intellectual event — and formed an intense friendship with Richard Wagner. He was appointed professor of classical philology at Basel at twenty-four, an almost unprecedented age. His first book, [*The Birth of Tragedy*](#nietzsche-1872) (1872), was admired by Wagner but destroyed his philological reputation. [*Human, All Too Human*](#nietzsche-1878) (1878) is the book of the break with Wagner and metaphysics, and of the aphoristic method. Chronic illness forced his resignation from Basel in 1879. He spent the next decade as a wandering writer — Sils-Maria, Nice, Turin, Genoa — producing the works on which his reputation rests: [*The Gay Science*](#nietzsche-1882), [*Thus Spoke Zarathustra*](#nietzsche-1883), [*Beyond Good and Evil*](#nietzsche-1886), [*On the Genealogy of Morality*](#nietzsche-1887), [*Twilight of the Idols*](#nietzsche-1889), *The Antichrist*, and [*Ecce Homo*](#nietzsche-1908), his autobiography and self-assessment, written in 1888. He collapsed in Turin in January 1889 and spent his remaining eleven years in madness, cared for first by his mother, then by his sister Elisabeth, who edited and distorted his unpublished writings. The Nietzsche Archive she curated facilitated (against the texts' own logic) the later Nazi appropriation — an association that has required decades of scholarly correction.
+[Friedrich Nietzsche](https://plato.stanford.edu/entries/nietzsche/) was born in Röcken near Leipzig in 1844, the son of a pastor. At 24 he became professor of Greek and Latin in Basel. When he was young he read [Arthur Schopenhauer](/positioning/persons/s/schopenhauer/), and Richard Wagner was his friend. In 1879 he gave up his post because of illness. After this he lived now in the mountains and now by the sea, and wrote almost a book a year. At the beginning of 1889 he broke down in Turin, and he did not recover. He died in 1900. *The Will to Power* is not a book of his. Others put it together from his notebooks.
 
 ---
 
-## Inverted Platonism
+## Is there *the* leaf?
 
-Nietzsche's [early notebook](#nietzsche-1980) states the programme: "My philosophy is inverted Platonism: the further something is from true being, the more beautiful, the better it is." [Plato](/positioning/persons/p/plato/) placed the intelligible above the sensible, the permanent above the changing, reason above the body. Nietzsche reverses every term. The "true world" — the world of Forms, God, the thing-in-itself — is a fiction; the "apparent world" — the sensory, the bodily, the perspectival — is the only world there is. In [*Twilight of the Idols*](#nietzsche-1889) he traces the history of this reversal in six stages, from Plato ("The true world — attainable for the sage") to the final step: "The true world — we have abolished it. What world is left? The apparent one, perhaps? But no! With the true world we have also abolished the apparent one!" The six stages are the section "How the 'True World' Finally Became a Fable".
+No leaf is quite like another. We say *leaf* all the same, and leave out what makes them different. Then we come to think that somewhere there is *the* leaf, and that all the others have been copied from it, and badly. So a concept comes about by our making equal what is not equal ([1873](#nietzsche-1873)).
 
-The inversion is not a simple preference for the body over the mind. It is an attack on the very structure of two-world thinking — the idea that there is a real behind the apparent, a ground behind the surface, a truth behind the interpretation. What remains after the abolition is not "mere appearance" but life without the consolation of a backstage reality.
-
-Abolishing the true world did not, for Nietzsche, end philosophy. [*Beyond Good and Evil*](#nietzsche-1886) (1886) protests against the sciences taking its place: "The declaration of independence of the scientific man, his emancipation from philosophy", is "one of the subtler after-effects of democratic organization", and science, having resisted theology, "now proposes … to lay down laws for philosophy, and in its turn to play the 'master'—what am I saying! to play the *philosopher* on its own account" (§204, [Zimmern](#nietzsche-1886)). The philosophers he calls for are of another kind: "*The real philosophers, however, are commanders and law-givers*" (§211).
+What then is truth? "A mobile army of metaphors", he says. People have used them so long that they no longer notice that they are pictures. They are like coins on which the image has been worn away. He did not publish this.
 
 ---
 
-## The death of God
+## Dream and intoxication
 
-"God is dead. God remains dead. And we have killed him" ([*The Gay Science*](#nietzsche-1882), §125). This is not an atheistic argument but a diagnosis: the moral and metaphysical framework that organised Western civilisation — [Christian morality](https://plato.stanford.edu/entries/nietzsche-moral-political/), Platonic [metaphysics](/positioning/subjects/m/metaphysics/), the idea of objective truth — has lost its authority. The consequences have not yet been faced. Nihilism — the sense that nothing has value, that there is no purpose, that the highest values devalue themselves — is the condition that follows.
+In his first book, *The Birth of Tragedy* ([1872](#nietzsche-1872)), he asks where the plays of the Greeks came from. There are two drives in art. One is like a dream: clear figures, each for itself. For this stands the god Apollo. The other is like intoxication. The limits between one person and another fall away. This is Dionysus. In tragedy both are there. The chorus sings and is beside itself, and what it sees is the hero on the stage. Tragedy died of the spirit of Socrates: to be beautiful, everything had to be intelligible.
 
-Nietzsche's response to nihilism is not consolation but transformation: the creation of new values, not the recovery of old ones. The *Übermensch* (overman, overhuman) is the figure who creates values rather than inheriting them — not a biological superman but an existential stance. Eternal recurrence is the test: if you could affirm your life exactly as it is, repeated infinitely, without change — that affirmation is the overcoming of nihilism. Eternal recurrence appears in [*The Gay Science*](#nietzsche-1882) (§341); [*Thus Spoke Zarathustra*](#nietzsche-1883) (1883–1885), a philosophical fiction, carries the *Übermensch*, eternal recurrence and the three metamorphoses.
-
----
-
-## The will to power
-
-The will to power (*Wille zur Macht*) is Nietzsche's alternative to [Schopenhauer's](/positioning/persons/s/schopenhauer/) will as blind striving and to Darwinian survival as the basic drive of life. Life does not merely preserve itself — it seeks to grow, to overcome, to extend its reach. The will to power is not domination over others but self-overcoming: the drive to become more than what one is. It operates in art, in knowledge, in morality, in politics — wherever life organises, creates, and surpasses itself. [*Beyond Good and Evil*](#nietzsche-1886) (1886) carries the will to power, perspectivism, and the critique of morality and dogmatic philosophy.
-
-The concept is among Nietzsche's most contested. The posthumous compilation [*The Will to Power*](#nietzsche-1901) (assembled by Elisabeth Nietzsche and Peter Gast from unpublished notes) is not a book Nietzsche wrote but a selection from his notebooks, arranged with editorial agenda. Scholarly consensus treats the published works as authoritative and the Nachlass as supplementary.
+"Only as an æsthetic phenomenon" is the world justified, he writes there. Fourteen years later he found the book badly written. In a [notebook](#nietzsche-1870) of these early years he calls his philosophy Platonism turned round: the further something is from what truly is, the purer, the more beautiful and the better it is.
 
 ---
 
-## Perspectivism
+## We have killed him
 
-"There are no facts, only interpretations" ([*Nachlass*](#nietzsche-1980)). For Nietzsche there is no God's-eye perspective, no access to reality unmediated by a particular standpoint; every knowledge claim is perspectival, shaped by the needs, drives, and situation of the knower. He did not mean this as relativism (all perspectives are equally valid) but as a rejection of the idea that there is a non-perspectival truth against which perspectives could be measured.
+On a bright morning a man runs into the market place with a lantern. "I seek God!" The people laugh. Many of them do not believe in God. We have killed him, cries the man, you and I! They look at him in silence. I come too early, he says ([*The Gay Science*](#nietzsche-1882), 1882, §125).
 
-[Perspectivism](https://en.wikipedia.org/wiki/Perspectivism), on his account, does not deny that some perspectives are better than others — richer, more encompassing, more honest about their own conditions. The discipline is to multiply perspectives, not to abandon the idea of better and worse. "The more eyes, different eyes, we know how to bring to bear on one and the same matter, that much more complete will our 'concept' of this matter, our 'objectivity,' be" ([*On the Genealogy of Morality*](#nietzsche-1887), III.12).
+What they have not noticed is how much hung on it. Our whole European morality was built on this belief (§343). Where does the worth of things come from now? It never came from anywhere else, says Nietzsche. *We* have given it to them (§301).
 
----
-
-## The aesthetic ground
-
-[*The Birth of Tragedy*](#nietzsche-1872) (1872) is the opening statement. Greek tragedy arose from the tension between two drives: the [Apollonian](https://plato.stanford.edu/entries/nietzsche-aesthetics/) (form, individuation, dream, visual arts) and the Dionysian (dissolution of boundaries, intoxication, music, the primal unity beneath individuation). Tragedy is the art form that holds both together — the Apollonian image of the individual hero and the Dionysian chorus that dissolves individuality. Socratic rationalism — the demand that everything be justified by reason — killed tragedy by making the Dionysian unintelligible.
-
-The standing claim: "Only as an aesthetic phenomenon is existence and the world eternally justified." This is not a claim about art's importance but about the ground of meaning. Life needs aesthetic legitimation — the affirmation of existence through creation, form, and style — not moral or rational vindication. Nietzsche faults [Kant](/positioning/persons/k/kant/) and Schopenhauer for approaching aesthetics "purely from the standpoint of the spectator" rather than recognising creative activity's primacy, and condemns "Alexandrian" culture for prioritising scholarship and science over art.
-
-Nietzsche later criticised [*The Birth of Tragedy*](#nietzsche-1872) as "badly written, clumsy, embarrassing, image-mad and image-confused" ([*Attempt at a Self-Criticism*](#nietzsche-1872), 1886). But the inversion of Platonism — placing the aesthetic above the rational as the ground of meaning — remained the spine of his work.
+**Once more.** A demon comes to you at night and says: you will have to live this life again, and again without end, every pain and every joy in the same order. Would you curse him? Or would you say that you have never heard anything more divine (§341)? Most understand it as a test of how one stands to one's own life. Some take it as a statement about the world. In [*Thus Spoke Zarathustra*](#nietzsche-1883) (1883–85) there is besides this a goal, the *Übermensch*: man is something that is to be overcome. "Remain true to the earth."
 
 ---
 
-## Genealogy and the revaluation of values
+## Where *good* comes from
 
-The [*Genealogy of Morality*](#nietzsche-1887) (1887) is Nietzsche's method at its sharpest. [Genealogy](https://plato.stanford.edu/entries/nietzsche-moral-political/) asks not "what is good?" but "what is the history of the concept 'good'?" The answer: "good" originally meant noble, strong, powerful (the master morality); "evil" was invented by the weak as a weapon against the strong (the slave morality). Christianity universalised the slave revolt: humility, self-denial, pity became the highest virtues; pride, strength, self-assertion became sins. The ascetic ideal — the denial of the body, the senses, the earthly — is the culmination of the slave revolt and the engine of nihilism.
+One can ask what is good. Nietzsche asks how the word came to have its meaning ([*On the Genealogy of Morality*](#nietzsche-1887), 1887). Once the noble and strong called themselves good. The weak could not defend themselves. So they took their revenge in thought. They called the strong *evil*, and themselves good. In this way *resentment* has created values.
 
-The revaluation of all values is the project of reversing this inversion — not returning to master morality (which Nietzsche does not endorse) but creating values that affirm life, the body, creativity, and the earth rather than denying them in the name of a "beyond." The project attacked the entire structure of Western philosophy from Plato to Christianity to Kant: the idea that there exists a true world behind the apparent one, that morality is grounded in reason or God, that knowledge is the disinterested pursuit of truth.
+Lambs do not like birds of prey. This is understandable. But if they say that the bird is free to be a lamb, and is therefore to blame, they are taken in by language. We say that the lightning flashes, as if there were first the lightning and then what it does. There is only the flashing. It is so with people as well: behind the doing there is no doer.
 
-The anti-foundationalist trajectory — no true world, no objective values, no God's-eye view — was taken up by [Heidegger](/positioning/persons/h/heidegger/) (the destruction of metaphysics), [Deleuze](/positioning/persons/d/deleuze/) (difference and affirmation), [Rorty](/positioning/persons/r/rorty/) (the end of philosophy as mirror of nature), and [Foucault](/positioning/persons/f/foucault/) (genealogy as method). Each drew different consequences. Whether Nietzsche's own position — perspectivism without relativism, affirmation without ground, creation without criteria — is coherent or performatively self-undermining is the question his reception has never settled.
+With *guilt* he looks to the word again. In German it is the same word as *debt*. So it began with owing and paying.
+
+That one knows where a value comes from does not yet refute it ([*The Gay Science*](#nietzsche-1882), §345). But now one can ask what it is worth. He asks this of truth too. Science does not believe in God any more. But it still believes that truth is worth everything.
+
+---
+
+## Many eyes
+
+One always sees from somewhere. "There is only a seeing from a perspective" (*Genealogy*, III.12). This does not mean that one view is as good as another. The more eyes one can use for the same thing, the more complete will be what we know of it.
+
+A well-known sentence of his says that there are no facts, only interpretations. It is in a [notebook](#nietzsche-1886b), and is directed against those who want to keep to facts alone. But if somebody says that then everything is subjective, he answers: that too is already interpretation. Does he deny that there is truth, or only that one can see it from nowhere? On this his readers do not agree ([R. Lanier Anderson](#anderson-r-2026)).
+
+**Will to power.** What lives does not above all want to survive. It wants to let out its strength ([*Beyond Good and Evil*](#nietzsche-1886), 1886, §13). This does not sound harmless, and he does not mean it so: to live is to make things one's own and to injure and overpower what is weaker (§259). Walter Kaufmann understood by it above all that one overcomes oneself. Bernard Reginster understands it as wanting to overcome resistance. Anderson finds that Kaufmann makes him too tame.
+
+---
+
+## How the true world became a fable
+
+[Plato](/positioning/persons/p/plato/) had put a true world above the one that we see. In *Twilight of the Idols* ([1889](#nietzsche-1889)) Nietzsche tells its history in six short steps. The wise man lives in it. The Christian is promised it for later. For [Immanuel Kant](/positioning/persons/k/kant/) one cannot prove it, but it still gives commands. Then it is unknown, and so it no longer binds anybody. Then it is of no use, and one does away with it. Which world is left? The one that appears? No. With the true world we have done away with that one too.
+
+In the chapter before he fears that we shall not get rid of God as long as we still believe in grammar.
+
+---
+
+## Critics
+
+**Christian love does not come from resentment.** Resentment is real, and it does create values, wrote [Max Scheler](/positioning/persons/s/scheler/) ([1915](#scheler-1915)). Nietzsche's account is profound, he says, but false. The core of Christian ethics did not grow out of it. What grew out of it is the morality of the modern bourgeoisie.
+
+**Nobody creates his values alone.** Nietzsche saw that modern morality had lost its ground, wrote [Alasdair MacIntyre](/positioning/persons/m/macintyre/) ([1981](#macintyre-1981)). But the one who stands alone and gives himself his own values is only the last form of this same morality. What is good one finds together with others, in what one does in common (after [Christopher Lutz](#lutz-iep)).
 
 ---
 
 ## References
 
-- <span id="nietzsche-1872"></span>**Nietzsche, Friedrich** (1872). *Die Geburt der Tragödie aus dem Geiste der Musik*. Leipzig: E. W. Fritzsch. New edition with "Versuch einer Selbstkritik" (Attempt at a Self-Criticism), 1886. English: *The Birth of Tragedy*.
-- <span id="nietzsche-1878"></span>**Nietzsche, Friedrich** (1878). *Menschliches, Allzumenschliches: Ein Buch für freie Geister*. Chemnitz: Ernst Schmeitzner. English: *Human, All Too Human*.
-- <span id="nietzsche-1882"></span>**Nietzsche, Friedrich** (1882). *Die fröhliche Wissenschaft*. Chemnitz: Ernst Schmeitzner; expanded edition 1887. English: *The Gay Science*; § 345 quoted from [*The Joyful Wisdom*](https://www.gutenberg.org/ebooks/52881), tr. Thomas Common, in Oscar Levy (ed.), *The Complete Works of Friedrich Nietzsche*, vol. 10. Edinburgh and London: T. N. Foulis, 1910.
-- <span id="nietzsche-1883"></span>**Nietzsche, Friedrich** (1883–1885). *Also sprach Zarathustra: Ein Buch für Alle und Keinen*. Chemnitz: Ernst Schmeitzner. English: *Thus Spoke Zarathustra*.
+- <span id="anderson-r-2026"></span>**Anderson, R. Lanier** (2026). [Friedrich Nietzsche](https://plato.stanford.edu/entries/nietzsche/). *Stanford Encyclopedia of Philosophy* (first published 17 March 2017; substantive revision 25 June 2026).
+- <span id="lutz-iep"></span>**Lutz, Christopher Stephen** (n.d.). [Alasdair Chalmers MacIntyre](https://iep.utm.edu/mac-over/). *Internet Encyclopedia of Philosophy*.
+- <span id="macintyre-1981"></span>**[MacIntyre, Alasdair](/positioning/persons/m/macintyre/)** (1981). *After Virtue: A Study in Moral Theory*. London: Duckworth.
+- <span id="nietzsche-1870"></span>**Nietzsche, Friedrich** (1870–71). [Notebook 7, note 156](http://www.nietzschesource.org/eKGWB/NF-1870,7%5B156%5D). In *Digitale Kritische Gesamtausgabe*, ed. Paolo D'Iorio. Nietzsche Source.
+- <span id="nietzsche-1872"></span>**Nietzsche, Friedrich** (1872). *Die Geburt der Tragödie aus dem Geiste der Musik*. Leipzig: E. W. Fritzsch. New edition with "Versuch einer Selbstkritik" (Attempt at a Self-Criticism), 1886. English: *The Birth of Tragedy*. Quoted from [the translation](https://www.gutenberg.org/ebooks/51356) by William A. Haussmann.
+- <span id="nietzsche-1873"></span>**Nietzsche, Friedrich** (1873). *Ueber Wahrheit und Lüge im aussermoralischen Sinne*. Quoted from "On Truth and Falsity in their Ultramoral Sense", in [*Early Greek Philosophy & Other Essays*](https://www.gutenberg.org/ebooks/51548), tr. Maximilian A. Mügge.
+- <span id="nietzsche-1882"></span>**Nietzsche, Friedrich** (1882). *Die fröhliche Wissenschaft*. Chemnitz: Ernst Schmeitzner; expanded edition 1887. English: *The Gay Science*; quoted from [*The Joyful Wisdom*](https://www.gutenberg.org/ebooks/52881), tr. Thomas Common, in Oscar Levy (ed.), *The Complete Works of Friedrich Nietzsche*, vol. 10. Edinburgh and London: T. N. Foulis, 1910.
+- <span id="nietzsche-1883"></span>**Nietzsche, Friedrich** (1883–1885). *Also sprach Zarathustra: Ein Buch für Alle und Keinen*. Chemnitz: Ernst Schmeitzner. English: *Thus Spoke Zarathustra*. Quoted from [the translation](https://www.gutenberg.org/ebooks/1998) by Thomas Common.
 - <span id="nietzsche-1886"></span>**Nietzsche, Friedrich** (1886). *Jenseits von Gut und Böse: Vorspiel einer Philosophie der Zukunft*. Leipzig: C. G. Naumann. Quoted from [*Beyond Good and Evil*](https://www.gutenberg.org/ebooks/4363), tr. Helen Zimmern, in Oscar Levy (ed.), *The Complete Works of Friedrich Nietzsche* (1909–1913).
-- <span id="nietzsche-1887"></span>**Nietzsche, Friedrich** (1887). *Zur Genealogie der Moral: Eine Streitschrift*. Leipzig: C. G. Naumann. English: *On the Genealogy of Morality*.
-- <span id="nietzsche-1889"></span>**Nietzsche, Friedrich** (1889). *Götzen-Dämmerung*. Leipzig: C. G. Naumann. English: *Twilight of the Idols*.
-- <span id="nietzsche-1901"></span>**Nietzsche, Friedrich** (1901). *Der Wille zur Macht*. Leipzig: C. G. Naumann; expanded edition, ed. Elisabeth Förster-Nietzsche and Peter Gast, 1906. English: *The Will to Power*.
-- <span id="nietzsche-1908"></span>**Nietzsche, Friedrich** (1908). *Ecce Homo: Wie man wird, was man ist*, written 1888. Leipzig: Insel. English: *Ecce Homo*.
-- <span id="nietzsche-1980"></span>**Nietzsche, Friedrich**. *Sämtliche Werke: Kritische Studienausgabe*, ed. Giorgio Colli and Mazzino Montinari, 15 vols. Berlin: de Gruyter, 1980. The notebooks (*Nachlass*) are in vols 7–13; open text of the critical edition: [Nietzsche Source](http://www.nietzschesource.org/).
+- <span id="nietzsche-1886b"></span>**Nietzsche, Friedrich** (1886–87). [Notebook 7, note 60](http://www.nietzschesource.org/eKGWB/NF-1886,7%5B60%5D). In *Digitale Kritische Gesamtausgabe*, ed. Paolo D'Iorio. Nietzsche Source.
+- <span id="nietzsche-1887"></span>**Nietzsche, Friedrich** (1887). *Zur Genealogie der Moral: Eine Streitschrift*. Leipzig: C. G. Naumann. English: *On the Genealogy of Morality*. Quoted from [the translation](https://www.gutenberg.org/ebooks/52319) by Horace B. Samuel.
+- <span id="nietzsche-1889"></span>**Nietzsche, Friedrich** (1889). *Götzen-Dämmerung*. Leipzig: C. G. Naumann. English: *Twilight of the Idols*. Quoted from [the translation](https://www.gutenberg.org/ebooks/52263) by Anthony M. Ludovici.
+- <span id="scheler-1915"></span>**[Scheler, Max](/positioning/persons/s/scheler/)** (1915). Das Ressentiment im Aufbau der Moralen. In *Abhandlungen und Aufsätze*, vol. 1. Leipzig: Verlag der Weißen Bücher. Quoted from the second edition, [*Vom Umsturz der Werte*](https://archive.org/details/vomumsturzderwe00schegoog), vol. 1. Leipzig: Der Neue Geist, 1919, in the page's own English. Published translation (not quoted): *Ressentiment*, tr. William W. Holdheim, ed. Lewis A. Coser.
 
 ---
 
-See also: [Music and meaning](/positioning/subjects/l/language/music-and-meaning/) · [The standing of aesthetics](/positioning/subjects/a/aesthetics-in-philosophy/) · [The genealogical branch](/positioning/subjects/m/metaphysics/the-genealogical-branch/) · [The counter-current](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/)
+See also: [The genealogical branch](/positioning/subjects/m/metaphysics/the-genealogical-branch/) · [Schopenhauer](/positioning/persons/s/schopenhauer/)

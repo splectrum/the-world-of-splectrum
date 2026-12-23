@@ -1,121 +1,94 @@
 ---
 layout: default
-lastmod: 2026-10-19
+lastmod: 2026-12-23
 title: "Plato (c. 428–348 BCE)"
-description: "Plato, Greek philosopher and founder of the Academy, set out the theory of Forms and, in the Republic, the cave and the banishment of the poets."
+description: "Plato: the square twice as large, the Forms and his own objection to them, the cave, the city and the soul, words and writing."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Plato
 
 # Plato (c. 428–348 BCE)
 
-Plato, the philosopher of the theory of Forms and the [*Republic*](#plato-1892g), was born in Athens into an aristocratic family during the Peloponnesian War. The decisive event of his formation was the trial and execution of Socrates in 399 BCE — the city's condemnation of its most honest citizen. The trauma runs through the dialogues: the question of justice, the hostility between philosophy and democratic politics, the suspicion of rhetoric and persuasion. After Socrates' death Plato travelled — to Megara, possibly to Egypt, to southern Italy where he encountered Pythagorean mathematics, and three times to Syracuse, where his attempts to educate the tyrant Dionysius II ended in failure and danger. Around 387 BCE he founded the [Academy](https://en.wikipedia.org/wiki/Platonic_Academy) in Athens, the first institution of higher learning in the Western world. It survived for nearly nine centuries.
-
-Plato wrote exclusively in dialogue form. Socrates is the central speaker in most dialogues, but how much is the historical Socrates and how much is Plato using Socrates as a mouthpiece is debated and probably undecidable. The dialogues are conventionally grouped into early (the Socratic dialogues — *Euthyphro*, *Apology*, *Crito*, *Meno*), middle (the great constructive works — *Phaedo*, *Symposium*, *Republic*, *Phaedrus*), and late (the self-critical and cosmological works — *Parmenides*, *Theaetetus*, *Sophist*, *Timaeus*, *Laws*). The grouping is contested, but the broad development — from Socratic questioning to constructive metaphysics to self-revision — is widely accepted.
+[Plato](https://iep.utm.edu/plato/) came of a noble family in Athens and was a student of Socrates. When Socrates was put to death in 399 BCE, he left the city. At about forty he travelled to Italy and Sicily. When he came back he founded a school in Athens, the Academy. [Aristotle](/positioning/persons/a/aristotle/) studied there. Two later journeys to Sicily, where he hoped to make a philosopher of the ruler Dionysius II, came to nothing. He died about 347. He wrote conversations and never speaks in them himself. Mostly it is Socrates who leads. ([Plato and the Academy](/positioning/subjects/m/metaphilosophy/greece-and-rome/plato-and-the-academy/) tells more of the school.)
 
 ---
 
-## The theory of Forms
+## A square twice as large
 
-The theory of Forms is the central doctrine of the middle dialogues. Behind the world of particular, changing things — particular beds, particular acts of justice, particular beautiful things — there exist [Forms](https://plato.stanford.edu/entries/plato-metaphysics/) (*eide*, *ideai*): perfect, unchanging, non-physical realities. The Form of the Bed is what makes all particular beds beds. The Form of Justice is what makes just acts just. The Form of the Good illuminates all the others, as the sun illuminates the visible world.
+What is virtue? Meno knows it at once. Socrates asks further, until Meno no longer knows anything. He feels numb, he says, as if he had touched an electric ray. And how can one look for something at all, if one does not know what it is?
 
-Particular things *participate in* or *imitate* their Forms, but they never fully embody them. Every particular bed falls short of the Form of the Bed; every just act is imperfectly just. The gap between the particular and the Form is permanent. Knowledge is of the Forms; opinion is of the particulars. The philosopher ascends from the world of appearances to the intelligible world of Forms.
+Socrates calls a boy, a slave who has never learnt geometry ([*Meno*](#plato-1892d), 80–86). He draws him a square, two feet long and two feet wide. How long is the side of a square that is twice as large? Twice as long, says the boy. But then the square is not twice but four times as large. Then three feet. That is not right either. Now he does not know. This is a gain, thinks Socrates, for now he would like to know. By asking alone he brings him to see it: one must take the line from corner to corner. Nobody has taught him, says Socrates. So he had it in himself. To learn is to *remember*.
 
-The theory establishes a hierarchy that runs through the entire subsequent tradition: the intelligible above the sensible, the universal above the particular, the permanent above the changing, reason above the senses. This hierarchy is what [Nietzsche](/positioning/persons/n/nietzsche/) later called "Platonism" and set out to invert: "My philosophy is inverted Platonism: the further something is from true being, the more beautiful, the better it is." [Alfred North Whitehead](#whitehead-1929) called the European philosophical tradition "a series of footnotes to Plato."
-
-Plato himself subjected the theory to critique. The [*Parmenides*](#plato-1892e) raises the "third man argument" — if a particular resembles its Form, the resemblance requires a further Form to explain it, generating an infinite regress. Whether the late dialogues abandon, revise, or deepen the theory of Forms is one of the oldest questions in Plato scholarship. The conventional grouping (early, middle, late) is widely used but not uncontested.
+**Tied down.** If somebody by chance believes what is right, does he know it? Such opinions are like the statues of Daedalus, which run away if one does not tie them down. What ties them down is that one can say why it is so (97–98).
 
 ---
 
-## Knowledge and the divided line
+## What is always equal
 
-The [*Republic*](#plato-1892g) (Books V–VII) presents a [hierarchy of cognition](https://en.wikipedia.org/wiki/Analogy_of_the_divided_line) mapped onto levels of reality:
+Two sticks are equal. But the same sticks look equal in one respect and unequal in another, says Socrates. With *equality* itself this cannot happen. The sticks fall short of it. We notice this. So we must have known what equality is before we saw the sticks ([*Phaedo*](#plato-1914), 74).
 
-- **Imagination** (*eikasia*) — engagement with images, shadows, reflections. The lowest grade.
-- **Belief** (*pistis*) — engagement with physical objects. Ordinary experience. Still opinion, not knowledge.
-- **Reasoning** (*dianoia*) — engagement with mathematical and abstract objects. Uses hypotheses and proceeds downward to conclusions. Genuine thought, but not yet the highest.
-- **Understanding** (*noesis*) — direct apprehension of the Forms, ascending to the Form of the Good. The highest grade. Dialectic — philosophical argument — is the method.
+So for the many things that have one name, Plato assumes one *Form*. The beautiful things come and go. The beautiful itself does not come and go, and things are beautiful because they share in it. One sees it with thought and not with the eyes. In the [*Symposium*](#plato-1892h) (211) Socrates tells what Diotima taught him. One climbs up to it as on a ladder: from one beautiful body to all, from there to beautiful ways of living, then to knowledge, and at last to the beautiful itself.
 
-The cave allegory dramatises the ascent. Prisoners chained facing a wall see only shadows cast by objects behind them. One prisoner is freed, turns to see the objects, then climbs out of the cave into sunlight, eventually able to look at the sun itself (the Good). Returning to the cave, he cannot convince the prisoners that their shadows are not reality.
+Why did he need this? Aristotle has an explanation ([*Metaphysics*](#aristotle-1928b) XIII.4). From the followers of [Heraclitus](/positioning/persons/h/heraclitus/) Plato had it that everything that one can see is in flux. If there is to be knowledge, there must be something else that remains.
 
-The educational implication is explicit: philosophy is the turning of the soul from the world of becoming to the world of being. The political implication follows: only those who have made the ascent — the philosophers — are fit to rule.
-
-The [*Theaetetus*](#plato-1892i) asks what knowledge is: perception, true belief, the problem of false belief.
+**He objects to himself.** In the [*Parmenides*](#plato-1892e) (131–133) the old Parmenides questions the young Socrates. All large things are large through the Form of the large. But now look at the large things and this Form together. Are they not all large? Then there must be a further Form through which *they* are large. And so it goes on without end. One can also say that things are only *like* the Form. But what is alike has something in common, and so there is again a further Form. Whether Plato gave up the Forms because of this, or changed them, is disputed.
 
 ---
 
-## The Republic — justice and the ideal state
+## The cave
 
-The [*Republic*](#plato-1892g) is Plato's central work, framed by the question "What is justice?" Socrates argues that justice is the proper ordering of parts — in the soul and in the city.
+People sit in a cave, chained since they were children. They see only the wall in front of them. Behind them a fire burns, and before the fire others carry figures past. The prisoners see the shadows and take them for the things. One of them is set free. The light hurts him, and he wants to go back, for the shadows seem to him more real. He is dragged out. At first he can only bear to see reflections in the water, then things, and in the end the sun ([*Republic*](#plato-1969), 514–518).
 
-The soul has three parts: reason, spirit (*thumos*), and appetite. Justice in the individual is reason ruling, spirit enforcing, appetite obeying. The city has three corresponding classes: philosopher-rulers (reason), guardians (spirit), and producers (appetite). Justice in the city is each class performing its proper function.
-
-The philosopher-king — the philosopher who has ascended to knowledge of the Good and returns to govern — is Plato's answer to the problem that political power and philosophical wisdom rarely coincide. "Until philosophers rule as kings or those who are now called kings genuinely and adequately philosophise, cities will have no rest from evils."
-
-The Republic also contains the most extensive treatment of education in antiquity, the theory of Forms (the divided line, the cave), the critique of democracy (the ship-of-state analogy), and the [attack on poetry and the arts](https://plato.stanford.edu/entries/plato-aesthetics/) (Book X).
-
-The [*Laws*](#plato-1892c), Plato's last work, turns to the second-best city and practical legislation.
+The sun stands for the Good (508). As the sun makes things visible, so the Good makes it possible to know anything. Education, says Socrates, is therefore not to put sight into blind eyes. The eyes can see. One must turn round, and with the whole soul.
 
 ---
 
-## Aesthetics — mimesis and the banishment of the poets
+## The city and the soul
 
-Plato's treatment of art is the origin of aesthetics' [subordination](/positioning/subjects/a/aesthetics-in-philosophy/the-subordination-arc/) within philosophy.
+What is justice? In a single person it is hard to see. So one builds a city in thought, where it can be read in larger letters. The one who rules, the one who guards and the one who works for a living must each do his own part.
 
-In [*Republic*](#plato-1892g) X, the arts are [mimesis](https://plato.stanford.edu/entries/plato-aesthetics/) — imitation. The painter who paints a bed imitates the carpenter's bed, which itself imitates the Form of the Bed. Art is thrice removed from truth. Worse, art appeals to the irrational parts of the soul — it stirs emotion, weakens reason, encourages identification with characters who express uncontrolled grief or anger. The poet and painter have power but no access to truth.
+It is so in the soul too. Leontius passes by where the executed are lying. He wants to look, and it repels him. For a while he covers his head. In the end he runs up and shouts at his own eyes: look then, you wretches (439–440)! Desire is one thing, and anger is another, since it fights against desire. Reason is a third. Somebody is just if each of the three does what belongs to it.
 
-The conclusion is the banishment of the poets from the ideal city. Not all poetry — hymns to the gods and praises of good men are permitted — but tragic and epic poetry, the heart of Greek cultural life, is expelled. Plato [acknowledges the sacrifice](#plato-1892g): "We are very conscious of her charms; but we may not on that account betray the truth." The dialogues are literature and philosophy at once, which makes Plato's banishment of the poets one of the most striking self-contradictions in the history of thought.
+Who is to rule? On a ship the sailors fight for the helm. Whoever really knows the way they call a stargazer. This is how cities treat philosophers (488). But there will be no end of troubles until philosophers become kings, or kings become philosophers (473).
 
-The [*Ion*](#plato-1892b) complicates the picture. The rhapsode Ion cannot explain why he is able to speak well about Homer but not about other poets. Socrates suggests that poetic inspiration is divine possession, not knowledge — the poet is a conduit, not an expert. This grants art a source (divine) but not a cognitive status (knowledge). The [*Phaedrus*](#plato-1892f) similarly treats poetic madness as one of the divine forms of inspiration alongside prophetic, ritual, and erotic madness — elevated but irrational. The *Phaedrus* also treats rhetoric and love, with the image of the charioteer.
-
-The [*Symposium*](#plato-1892h) offers the most positive treatment: the ascent from love of one beautiful body, to love of beauty in all bodies, to love of beauty in souls, to love of beauty in institutions and knowledge, to the Form of Beauty itself. Beauty functions here as the engine of philosophical ascent — not a distraction from truth but a pathway toward it. The tension between this view and the Republic's hostility to art is one of the deepest in Plato's thought.
+**The poets.** A carpenter makes a bed, and in doing so he looks to what a bed is. A painter paints the bed as it looks. So he is further from the truth. It is the same with those who write tragedies. And something else comes in. In the theatre we enjoy it when a hero wails, though we should be ashamed of it in ourselves. So we get used to it. They have to leave the city. But Socrates feels her pull: "we are very conscious of her charms", he says of poetry ([607](#plato-1892g)). If somebody can defend her, she may come back.
 
 ---
 
-## Ethics — virtue as knowledge
+## Words and writing
 
-Plato's ethics rests on the Socratic thesis that virtue is knowledge. No one does wrong willingly; wrongdoing is always the result of ignorance. If you truly know the Good, you will act accordingly. Vice is a failure of understanding, not of will.
+Are the names of things right by nature, or because people have agreed on them? In the [*Cratylus*](#plato-1892) Socrates first tries how far one gets with nature. The *r* in a word, for example, would stand for motion. But in the Greek word for *hard* there is an *l*, and *l* is soft. We understand it all the same. So habit has a part in it. And it is better to learn from the things than from their names (426–439).
 
-The [*Meno*](#plato-1892d) asks whether virtue can be taught. The dialogue introduces recollection (*anamnesis*): the soul already knows the Forms from before embodiment; learning is remembering. The slave boy who has never studied geometry is led through a proof — evidence that knowledge is already present, waiting to be drawn out.
-
-The [*Phaedo*](#plato-1914), the dialogue of Socrates' death, develops the argument for the soul's immortality. The soul is akin to the Forms — simple, invisible, unchanging — and so does not perish with the body. The philosopher's life is a preparation for death: the separation of soul from body, reason from the senses.
+In the [*Phaedrus*](#plato-1892f) (274–275) he tells of a god who has invented writing. It will make people wiser, he says, and help them to remember. The king to whom he brings it does not agree. They will forget, because they rely on what is written. They will seem wise without being so. And if one asks a book something, adds Socrates, it always says only the same thing. If somebody does it wrong, it cannot help itself. Its father must come.
 
 ---
 
-## Examination and dialectic
+## Critics
 
-In the [*Apology*](#plato-1892a), his defence speech at his trial, Socrates names what philosophy is for: "daily to discourse about virtue, and of those other things about which you hear me examining myself and others, is the greatest good of man, and … the unexamined life is not worth living" (38a, tr. Jowett); the citizens should care for "wisdom and truth and the greatest improvement of the soul" (29d–30a). His way is to question: "I proceed to interrogate and examine and cross-examine him" (29e).
+**Empty words.** That things have a share in the Forms is only a poetical way of speaking, wrote [Aristotle](#aristotle-1928b) (*Metaphysics* I.9). The Forms do not explain why anything moves or changes. And how can that which makes a thing what it is exist apart from it?
 
-In the [*Phaedo*](#plato-1914) Socrates recalls how he began: "When I was young, Cebes, I was tremendously eager for the kind of wisdom which they call investigation of nature" (96a, tr. Fowler), *peri physeos historia*, the inquiry into nature, from which he turned away. In the [*Republic*](#plato-1892g) the highest method is dialectic, which "alone, goes directly to the first principle and is the only science which does away with hypotheses in order to make her ground secure" (533c–d, Jowett), "the coping-stone of the sciences" (534e). The same dialogue remembers Pythagoras for a way of life: his successors, "even to this day, denominating a certain way of life the Pythagorean, are distinguished among their contemporaries" (600a–b, [tr. Shorey](#plato-1969)).
+**How the true world became a fable.** [Friedrich Nietzsche](/positioning/persons/n/nietzsche/) ([1889](#nietzsche-1889)) tells its history on one page. At first the wise man can reach the true world. Then it is promised to him for later. Then one can only think of it. In the end nobody needs it, and it is done away with. But with it the world of appearance is gone too.
 
----
-
-## The Timaeus — cosmology
-
-The [*Timaeus*](https://plato.stanford.edu/entries/plato-timaeus/) is Plato's cosmological dialogue. A divine craftsman (the *Demiurge*) fashions the visible cosmos in the image of an eternal model (the Forms), imposing order on pre-existing chaotic matter. The cosmos is a living, ensouled being — the best possible image of the eternal original.
-
-The [*Timaeus*](#plato-1892j) was the most influential Platonic dialogue in the medieval period, where it was read alongside Genesis as an account of creation. Its mathematical cosmology — the elements composed of geometric solids, the world-soul structured by mathematical ratios — made it the bridge between Platonism and Pythagorean mathematics.
-
----
-
-## Where Plato stops
-
-[Aristotle](/positioning/persons/a/aristotle/), Plato's own student, rejected the separate existence of Forms: universals are *in* things, not in a separate realm. [Heidegger](/positioning/persons/h/heidegger/) argued that the entire history of metaphysics is a history of "Platonism" — the privileging of presence, permanence, and the intelligible — and that overcoming it requires thinking being as event and disclosure rather than as permanent structure. Nietzsche saw Platonism as the origin of the devaluation of life: by placing true reality in an unchanging beyond, Plato made the changing, sensory, bodily world a mere copy and lesser realm. [Dewey](/positioning/persons/d/dewey/) challenged the spectator theory of knowledge — the idea that knowing is looking at unchanging objects — as the deepest Platonic legacy.
+**A city that must not change.** [Karl Popper](/positioning/persons/p/popper/) ([1945](#popper-1945)) sees in the *Republic* a closed society. In it the single person counts only as a part, and justice is nothing but the health of the whole (after [William Gorton](#gorton-iep)). [Eric Brown](#brown-2017) objects that it is also about how a single person becomes happy, and that the rulers have to serve those they rule. But he too calls the city totalitarian, since a single group has all the power.
 
 ---
 
 ## References
 
-- <span id="plato-1892a"></span>**Plato**. [*Apology*](https://archive.org/details/b24750189_0002), 29d–30a, 29e, 38a. Trans. [Benjamin Jowett](https://en.wikipedia.org/wiki/Benjamin_Jowett), in *The Dialogues of Plato*, 3rd edition, vol. 2. Oxford: Clarendon Press, 1892.
-- <span id="plato-1892b"></span>**Plato**. [*Ion*](https://archive.org/details/b24750189_0001). Trans. [Benjamin Jowett](https://en.wikipedia.org/wiki/Benjamin_Jowett), in *The Dialogues of Plato*, 3rd edition, vol. 1. Oxford: Clarendon Press, 1892.
-- <span id="plato-1892c"></span>**Plato**. [*Laws*](https://archive.org/details/b24750189_0005). Trans. [Benjamin Jowett](https://en.wikipedia.org/wiki/Benjamin_Jowett), in *The Dialogues of Plato*, 3rd edition, vol. 5. Oxford: Clarendon Press, 1892.
+- <span id="aristotle-1928b"></span>**[Aristotle](/positioning/persons/a/aristotle/)**. [*Metaphysics*](https://archive.org/details/worksofaristotle0008wdro_z2x3), I.9, XIII.4–5. Trans. W. D. Ross, in J. A. Smith and W. D. Ross (eds), *The Works of Aristotle*, vol. 8, 2nd edition. Oxford: Clarendon Press, 1928.
+- <span id="brown-2017"></span>**Brown, Eric** (2017). [Plato's ethics and politics in *The Republic*](https://plato.stanford.edu/entries/plato-ethics-politics/). *Stanford Encyclopedia of Philosophy*.
+- <span id="gorton-iep"></span>**Gorton, William** (n.d.). [Karl Popper: Political Philosophy](https://iep.utm.edu/popp-pol/). *Internet Encyclopedia of Philosophy*.
+- <span id="nietzsche-1889"></span>**[Nietzsche, Friedrich](/positioning/persons/n/nietzsche/)** (1889). *Götzen-Dämmerung*. Leipzig: C. G. Naumann. English: *Twilight of the Idols*. Quoted from [the translation](https://www.gutenberg.org/ebooks/52263) by Anthony M. Ludovici.
+- <span id="plato-1892"></span>**Plato**. [*Cratylus*](https://archive.org/details/b24750189_0001). Trans. [Benjamin Jowett](https://en.wikipedia.org/wiki/Benjamin_Jowett), in *The Dialogues of Plato*, 3rd edition, vol. 1. Oxford: Clarendon Press, 1892.
 - <span id="plato-1892d"></span>**Plato**. [*Meno*](https://archive.org/details/b24750189_0002). Trans. [Benjamin Jowett](https://en.wikipedia.org/wiki/Benjamin_Jowett), in *The Dialogues of Plato*, 3rd edition, vol. 2. Oxford: Clarendon Press, 1892.
 - <span id="plato-1892e"></span>**Plato**. [*Parmenides*](https://archive.org/details/b24750189_0004). Trans. [Benjamin Jowett](https://en.wikipedia.org/wiki/Benjamin_Jowett), in *The Dialogues of Plato*, 3rd edition, vol. 4. Oxford: Clarendon Press, 1892.
 - <span id="plato-1892f"></span>**Plato**. [*Phaedrus*](https://archive.org/details/b24750189_0001). Trans. [Benjamin Jowett](https://en.wikipedia.org/wiki/Benjamin_Jowett), in *The Dialogues of Plato*, 3rd edition, vol. 1. Oxford: Clarendon Press, 1892.
-- <span id="plato-1892g"></span>**Plato**. [*Republic*](https://archive.org/details/b24750189_0003), V–VII, VII.533c–d, 534e, X.607c. Trans. [Benjamin Jowett](https://en.wikipedia.org/wiki/Benjamin_Jowett), in *The Dialogues of Plato*, 3rd edition, vol. 3. Oxford: Clarendon Press, 1892.
+- <span id="plato-1892g"></span>**Plato**. [*Republic*](https://archive.org/details/b24750189_0003), X.607c. Trans. [Benjamin Jowett](https://en.wikipedia.org/wiki/Benjamin_Jowett), in *The Dialogues of Plato*, 3rd edition, vol. 3. Oxford: Clarendon Press, 1892.
 - <span id="plato-1892h"></span>**Plato**. [*Symposium*](https://archive.org/details/b24750189_0001). Trans. [Benjamin Jowett](https://en.wikipedia.org/wiki/Benjamin_Jowett), in *The Dialogues of Plato*, 3rd edition, vol. 1. Oxford: Clarendon Press, 1892.
-- <span id="plato-1892i"></span>**Plato**. [*Theaetetus*](https://archive.org/details/b24750189_0004). Trans. [Benjamin Jowett](https://en.wikipedia.org/wiki/Benjamin_Jowett), in *The Dialogues of Plato*, 3rd edition, vol. 4. Oxford: Clarendon Press, 1892.
-- <span id="plato-1892j"></span>**Plato**. [*Timaeus*](https://archive.org/details/b24750189_0003). Trans. [Benjamin Jowett](https://en.wikipedia.org/wiki/Benjamin_Jowett), in *The Dialogues of Plato*, 3rd edition, vol. 3. Oxford: Clarendon Press, 1892.
-- <span id="plato-1914"></span>**Plato**. [*Phaedo*](https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0170%3Atext%3DPhaedo), 96a. Trans. Harold North Fowler, in *Plato in Twelve Volumes*, vol. 1, Loeb Classical Library. Cambridge, MA: Harvard University Press; London: William Heinemann, 1914.
-- <span id="plato-1969"></span>**Plato**. [*Republic*](https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168), X.600a–b. Trans. Paul Shorey, in *Plato in Twelve Volumes*, vols 5–6, Loeb Classical Library. Cambridge, MA: Harvard University Press; London: William Heinemann, 1969.
-- <span id="whitehead-1929"></span>**[Whitehead, Alfred North](/positioning/persons/w/whitehead/)** (1929). *Process and Reality: An Essay in Cosmology*. New York: Macmillan.
+- <span id="plato-1914"></span>**Plato**. [*Phaedo*](https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0170%3Atext%3DPhaedo), 74a–75b. Trans. Harold North Fowler, in *Plato in Twelve Volumes*, vol. 1, Loeb Classical Library. Cambridge, MA: Harvard University Press; London: William Heinemann, 1914.
+- <span id="plato-1969"></span>**Plato**. [*Republic*](https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168), 368d, 439e–440a, 473c–d, 488a–e, 508e, 514a–518d, 596a–606b. Trans. Paul Shorey, in *Plato in Twelve Volumes*, vols 5–6, Loeb Classical Library. Cambridge, MA: Harvard University Press; London: William Heinemann, 1969.
+- <span id="popper-1945"></span>**[Popper, Karl](/positioning/persons/p/popper/)** (1945). *The Open Society and Its Enemies*, 2 vols. London: Routledge.
+
+---
+
+See also: [Plato and the Academy](/positioning/subjects/m/metaphilosophy/greece-and-rome/plato-and-the-academy/) · [The subordination arc](/positioning/subjects/a/aesthetics-in-philosophy/the-subordination-arc/)

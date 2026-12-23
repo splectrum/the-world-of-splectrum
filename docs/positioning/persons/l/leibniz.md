@@ -1,48 +1,84 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-23
 title: "Gottfried Wilhelm Leibniz (1646–1716)"
-description: "Leibniz, philosopher and mathematician: the relational view of space against Newton, monads, pre-established harmony and sufficient reason."
+description: "Gottfried Wilhelm Leibniz, philosopher: space as the order of things, a town from many sides, nothing without a reason, the sea and the marble."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Leibniz
 
 # Gottfried Wilhelm Leibniz (1646–1716)
 
-[Gottfried Wilhelm Leibniz](https://plato.stanford.edu/entries/leibniz/), the philosopher of monads and co-inventor of calculus, was born in Leipzig in 1646. Philosopher, mathematician, diplomat, librarian, polymath — he was one of the last people who could plausibly claim to know everything knowable. He spent most of his career in Hanover as adviser to the House of Brunswick, pursuing philosophy and mathematics alongside political and diplomatic work. He co-invented calculus (independently of [Newton](/positioning/persons/n/newton/), leading to one of the bitterest priority disputes in the history of science — Leibniz's notation won). He designed calculating machines, proposed a universal logical language, corresponded with over a thousand people across Europe, and left behind a vast unpublished archive that scholars are still working through. He was a rationalist in the [Descartes](/positioning/persons/d/descartes/) line; his philosophy is a system of extraordinary ambition: monads, pre-established harmony, the best of all possible worlds (satirised by Voltaire in *Candide*). His response to [Locke](/positioning/persons/l/locke/), the [*New Essays on Human Understanding*](#leibniz-1882) (1704, published 1765), treats innate ideas and the mind as veined marble. He died in Hanover in 1716, largely forgotten; only his secretary attended the funeral.
+[Gottfried Wilhelm Leibniz](https://plato.stanford.edu/entries/leibniz/) was born in Leipzig in 1646, the son of a professor of moral philosophy. He studied there and in Altdorf and became a doctor of law in 1667. From 1672 to 1676 he was in Paris. There he learnt mathematics from Christiaan Huygens, built a machine that calculates, and began the work that led to his differential calculus. After this he served the dukes in Hanover for forty years, as librarian, historian and councillor. He wrote to more than 1,100 people. There is no single book in which one finds his philosophy. It is in letters and short papers. He died in Hanover in 1716.
 
 ---
 
-## Key concepts
+## What is space?
 
-**The relational view of space.** Space is not an absolute container — it is the ordering of things that coexist. No things, no space. Time, likewise, is the ordering of things that succeed one another. This was Leibniz's position in the famous [correspondence with Clarke](#clarke-1717) (Newton's proxy), against Newton's absolute space.
+For [Isaac Newton](/positioning/persons/n/newton/) space is something in itself. It would be there even if nothing were in it. In the last two years of his life Leibniz argued about this in letters with Samuel Clarke, who defended Newton ([1717](#clarke-1717)). Space, he says, is "an Order of Coexistences, as Time is an Order of Successions". That is to say, there are things, and they lie in a certain way beside one another. This order is space. Take the things away, and nothing is left but the possibility of placing things.
 
-Leibniz's relational view of space stayed a philosophical position, and physics kept Newton's space for the next two centuries. In the [Clarke correspondence](#clarke-1717) it gave no relational account of rotation — the effects Newton's bucket was meant to show — and without a mathematics of relational space and time it could not compete with Newton's physics. In his metaphysics relations are not themselves real: space is an order among substances that do not act on one another, their coordination fixed by God at creation.
+He gives a reason. Suppose space were something in itself. Then one place in it would be like every other. Why then did God put the world here and not a little further on? Why did he not turn it round, so that east is where west is now? For this there could be no reason. But nothing happens without a reason. If space is only the order of things, the question falls away. The one world and the other would not differ at all. They would be one and the same. It is the same if one asks why the world was not made a year sooner.
 
-**Monads.** The basic units of reality — simple substances without parts, without extension, without windows. Each monad mirrors the entire universe from its own perspective. There is no interaction between monads — their apparent coordination is pre-established by God. A closed, determined, hierarchical system: each perspective irreducibly its own, and no perspective acting on another. [Spinoza](/positioning/persons/s/spinoza/), whom he met in 1676, admits only one substance; "he would be right", Leibniz wrote, "if there were no monads" ([to Bourguet](#leibniz-1887), December 1714; English rendered from the French). The [*Monadology*](#leibniz-1885) (1714) sets out the monads, windowless substances, and the universe from a point of view.
+**Two leaves.** If two things do not differ in anything, they are not two. In the garden of Herrenhausen a gentleman thought that he could find two leaves that were quite alike. The princess challenged him to do it. He ran about for a long time and looked, but in vain.
 
-**Pre-established harmony.** Monads don't interact — they only appear to. God arranged their internal programmes at creation so that they unfold in perfect coordination. This solves the mind-body problem by eliminating interaction altogether: everything that happens to a monad unfolds from its own nature. The [*Discourse on Metaphysics*](#leibniz-1880) (1686) treats individual substances, pre-established harmony and the best of all possible worlds.
+**The family tree.** How do people come to believe in a space that is there by itself? They see that things change their places. So they think of the places as something that remains. A family tree also has places, and everybody in the family has his own. These places say something true, but they are only thought. It is similar with two lines, of which one is longer. One can say of the first that it is longer, or of the second that it is shorter. But what holds between the two is in neither. It is "a mere Ideal Thing", he says, though it is useful to think it.
 
-**The principle of sufficient reason.** Nothing happens without a reason why it is so and not otherwise. Every truth has an explanation. This drives Leibniz's [metaphysics](/positioning/subjects/m/metaphysics/): the actual world is the best of all possible worlds because God had sufficient reason to choose it.
+---
 
-**The universal characteristic.** Leibniz dreamed of a universal formal language — a *characteristica universalis* — in which all truths could be expressed and disputes settled by calculation; *calculus ratiocinator*, a calculus of reasoning, is among his other names for the project ([Peckhaus](#peckhaus-2024), Stanford Encyclopedia, 2024). A fragment among his papers on the general characteristic takes mathematics as the model: people seek demonstrations only "in solis numeris et lineis", in numbers and lines and what they represent, because outside numbers there are no "characteres tractabiles notionibus respondentes", tractable characters corresponding to notions ([Gerhardt VII, Fragment XIV](#leibniz-1890)). In the same fragment, once words "vagae incertaeque significationis", of vague and uncertain meaning, give way to determinate characters, every fallacy becomes an "error calculi", an error of calculation, and disputes end at the abacus: "quando orientur controversiae, non magis disputatione opus erit inter duos philosophos, quam inter duos Computistas. Sufficiet enim calamos in manus sumere sedereque ad abacos, et sibi mutuo (accito si placet amico) dicere: calculemus", when controversies arise there will be no more need of disputation between two philosophers than between two accountants; it will be enough to take pens in hand, sit down at the abacus and say to one another, with a friend as witness if they like: let us calculate ([Gerhardt VII 200](#leibniz-1890)). The project was never realised. [Frege](#frege-1879) took it up in the preface to his *Begriffsschrift* (1879): Leibniz had perhaps overrated ("vielleicht überschätzt") the advantages of a fitting notation, and his idea of a general characteristic, "eines calculus philosophicus oder ratiocinator", was too gigantic ("zu riesenhaft") to get beyond preparations; where the *Begriffsschrift* placed itself beside that idea is told on [Frege's page](/positioning/persons/f/frege/). From there ran the formal language tradition that [Russell](/positioning/persons/r/russell/) and the early [Wittgenstein](/positioning/persons/w/wittgenstein/) pursued — and that the later Wittgenstein abandoned.
+## A town from many sides
 
-**China.** In the preface to [*Novissima Sinica*](#leibniz-1699) (second edition 1699), fate has gathered "maximus generis humani cultus ornatusque", the highest culture and refinement of the human race, at the two ends of the continent, "Europa et Tschina". Europe excels in logic, metaphysics and mathematics; the Chinese "seem to have been ignorant of that great light of the mind, the art of demonstrating", "ignorasse magnum illud mentis lumen, artem demonstrandi". "Certe practica philosophia (quod propemodum fateri pudet) victi sumus, id est Ethicae et Politicae praeceptis": in practical philosophy, which it is almost shameful to admit, we are certainly beaten, that is, in the precepts of ethics and politics. So it seems almost necessary that Chinese missionaries be sent to Europe "qui nos Theologiae naturalis usum praxinque doceant, quemadmodum nos illis mittimus qui Theologiam eos doceant revelatam", to teach us the use and practice of natural theology, as we send them those who teach them revealed theology (English rendered from the Latin of 1699).
+If one divides a body, one gets parts that can be divided again, and so on without end. What then is really there? It must be something that has no parts. Leibniz calls it a *monad* ([*Monadology*](#leibniz-1898), §1). It has no shape and no size. What it does is to perceive, and to pass from one perception to the next. Nothing comes in from outside: the monads "have no windows" (§7).
+
+All the same the whole world is in each of them. Each mirrors it from where it stands. "As the same town, looked at from various sides, appears quite different", so it seems as if there were as many worlds as there are monads. But it is one world, seen each time from another point (§57).
+
+**The two clocks.** If nothing gets in, why do I feel a pain when I am pricked? How do body and soul agree? Leibniz thinks of two clocks that always show the same time. Perhaps the one drives the other. Or somebody stands beside them and keeps putting them right. Or both have been made so well that they go together of themselves. This last is how it is. God has made each thing so that it only follows its own course, and yet fits all the others ([1696](#leibniz-1898)).
+
+**The mill.** Can one explain by a mechanism that something perceives? Suppose there were a machine that thinks and feels, and it were as large as a mill, so that one could go in. Inside one would find parts that push one another, and never anything that explains a perception ([§17](#leibniz-1890b)).
+
+---
+
+## Nothing without a reason
+
+No fact is real and no sentence is true without there being a reason why it is so and not otherwise, though mostly we cannot know it ([*Monadology*](#leibniz-1898), §32). For God it is different. When he thinks of Alexander, he sees everything in the concept of him, also that he will conquer Darius and Porus ([*Discourse on Metaphysics*](#leibniz-1902), 1686, §8).
+
+There are infinitely many worlds that would have been possible. That this one exists must have a reason too. God has chosen the best of them ([*Theodicy*](#leibniz-1710), 1710).
+
+---
+
+## The sea and the marble
+
+[John Locke](/positioning/persons/l/locke/) had written that the mind is at first an empty sheet of paper. Everything on it comes from experience. Leibniz answered him with a [whole book](#leibniz-1896). He would rather compare the mind to a block of marble with veins in it. If they already run in the shape of a Hercules, then Hercules is in a way in the stone. But one must still work to bring him out. Nothing is in the understanding that was not in the senses before, says an old sentence. Leibniz adds: except the understanding itself.
+
+And there is much in us that we do not notice. We hear the sea roar. So we must also hear each single wave, if only a little, for a hundred thousand times nothing would not be something.
+
+---
+
+## Let us calculate
+
+All his life he thought of a language in which thinking would be like reckoning. For each simple concept there is to be a sign, and from these one puts the others together. A mistake in thinking would then be noticed like a mistake in a sum. If two people quarrel, they need only take a pen in hand and say to each other: let us calculate ([Gerhardt VII 200](#leibniz-1890); [Volker Peckhaus](#peckhaus-2024) tells how this worked on later).
+
+---
+
+## Critics
+
+**What if the world suddenly stopped?** Then one would feel it, wrote [Clarke](#clarke-1717). But if space is only an order, nothing has changed. Leibniz granted that there is a difference between what truly moves and what only changes its place among the others. What truly moves has the cause of the motion in itself. Clarke replied: is not the thing given up with this? And if the world as a whole turned round, its parts would be driven outwards. Leibniz died before he could answer.
+
+**The *longer* cannot be got rid of.** L is longer than M. [Bertrand Russell](/positioning/persons/r/russell/) takes up this example ([1903](#russell-1903)). One can try to turn it into something that belongs to L alone. But then one has to say: L has the property of being longer than M. And there is M again. So there really are relations between things, and one cannot dissolve them into properties of single things.
 
 ---
 
 ## References
 
 - <span id="clarke-1717"></span>**[Clarke, Samuel](https://en.wikipedia.org/wiki/Samuel_Clarke)** (ed.) (1717). [*A Collection of Papers, which Passed between the Late Learned Mr. Leibnitz, and Dr. Clarke, in the Years 1715 and 1716*](https://archive.org/details/b30520022). London: James Knapton.
-- <span id="frege-1879"></span>**[Frege, Gottlob](/positioning/persons/f/frege/)** (1879). [*Begriffsschrift, eine der arithmetischen nachgebildete Formelsprache des reinen Denkens*](https://archive.org/details/11388662). Halle: Louis Nebert.
-- <span id="leibniz-1699"></span>**Leibniz, Gottfried Wilhelm** (1699). [*Novissima Sinica historiam nostri temporis illustratura*](https://archive.org/details/bub_gb_B_6_bXgsiOAC), 2nd edition. First edition 1697.
-- <span id="leibniz-1880"></span>**Leibniz, Gottfried Wilhelm** (1880). *Discours de métaphysique* (1686). In C. I. Gerhardt (ed.), [*Die philosophischen Schriften*, vol. 4](https://archive.org/details/11172345bsb). Berlin: Weidmann.
-- <span id="leibniz-1882"></span>**Leibniz, Gottfried Wilhelm** (1882). *Nouveaux essais sur l'entendement humain* (written 1704, first published 1765). In C. I. Gerhardt (ed.), [*Die philosophischen Schriften*, vol. 5](https://archive.org/details/11172346bsb). Berlin: Weidmann.
-- <span id="leibniz-1885"></span>**Leibniz, Gottfried Wilhelm** (1885). *Monadologie* (1714). In C. I. Gerhardt (ed.), [*Die philosophischen Schriften*, vol. 6](https://archive.org/details/11172347bsb). Berlin: Weidmann.
-- <span id="leibniz-1887"></span>**Leibniz, Gottfried Wilhelm** (1887). Letter to Louis Bourguet, December 1714. In C. I. Gerhardt (ed.), [*Die philosophischen Schriften*, vol. 3](https://archive.org/details/11172344bsb), 575. Berlin: Weidmann.
+- <span id="leibniz-1710"></span>**Leibniz, Gottfried Wilhelm** (1710). *Essais de théodicée*. Amsterdam. Quoted from [*Theodicy*](https://www.gutenberg.org/ebooks/17147), tr. E. M. Huggard.
 - <span id="leibniz-1890"></span>**Leibniz, Gottfried Wilhelm**. Fragment XIV of the preparatory papers on the general characteristic. In C. I. Gerhardt (ed.), [*Die philosophischen Schriften*, vol. 7](https://archive.org/details/11172348bsb). Berlin: Weidmann, 1890.
+- <span id="leibniz-1890b"></span>**Leibniz, Gottfried Wilhelm** (1890). [*The Philosophical Works of Leibnitz*](https://archive.org/details/philosophicalwor00leibuoft), tr. George Martin Duncan. New Haven: Tuttle, Morehouse & Taylor.
+- <span id="leibniz-1896"></span>**Leibniz, Gottfried Wilhelm** (1896). [*New Essays Concerning Human Understanding*](https://archive.org/details/newessaysconcern00leibuoft), tr. Alfred Gideon Langley. New York: Macmillan.
+- <span id="leibniz-1898"></span>**Leibniz, Gottfried Wilhelm** (1898). [*The Monadology and Other Philosophical Writings*](https://archive.org/details/themonadology00leibuoft), tr. Robert Latta. Oxford: Clarendon Press.
+- <span id="leibniz-1902"></span>**Leibniz, Gottfried Wilhelm** (1902). [*Discourse on Metaphysics, Correspondence with Arnauld, and Monadology*](https://archive.org/details/discourseonmetap00leibuoft), tr. George R. Montgomery. Chicago: Open Court.
 - <span id="peckhaus-2024"></span>**Peckhaus, Volker** (2024). [Leibniz's influence on 19th century logic](https://plato.stanford.edu/entries/leibniz-logic-influence/). *Stanford Encyclopedia of Philosophy* (first published 4 September 2009; substantive revision 2 February 2024).
+- <span id="russell-1903"></span>**[Russell, Bertrand](/positioning/persons/r/russell/)** (1903). [*The Principles of Mathematics*](https://archive.org/details/principlesofmath01russ). Cambridge: Cambridge University Press.
 
 ---
 
-See also: [The constructive branch](/positioning/subjects/m/metaphysics/the-constructive-branch/)
+See also: [Newton](/positioning/persons/n/newton/) · [Locke](/positioning/persons/l/locke/)

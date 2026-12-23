@@ -47,7 +47,7 @@ The Romantic elevation was short-lived as a philosophical programme — [Hegel's
 
 [Friedrich Nietzsche's](#nietzsche-1872) [*The Birth of Tragedy*](#nietzsche-1872) (1872) makes the most radical version of the claim: "Only as an aesthetic phenomenon is existence and the world eternally justified." This is not a claim about art's importance but about what justifies existence. Life needs aesthetic legitimation, not moral or rational vindication.
 
-[Nietzsche](#nietzsche-1980) explicitly inverts [Platonism](/positioning/persons/p/plato/): "My philosophy is inverted Platonism: the further something is from true being, the more beautiful, the better it is." Where Plato places truth above appearance and reason above sensation, Nietzsche reverses every term. What places him here is that reversal, applied to the demotion that opens the subordination arc.
+[Nietzsche](#nietzsche-1980) inverts [Platonism](/positioning/persons/p/plato/) in a notebook of 1870–71: "My philosophy is inverted Platonism: the further something is from true being, the purer, the more beautiful, the better it is." Where Plato places truth above appearance and reason above sensation, Nietzsche reverses every term. What places him here is that reversal, applied to the demotion that opens the subordination arc.
 
 ---
 

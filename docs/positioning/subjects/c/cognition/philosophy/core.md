@@ -62,7 +62,7 @@ Several Asian traditions reached the same territory independently, and earlier: 
 - **[Candrakīrti](/positioning/persons/c/candrakirti/)** and the Madhyamaka made dependent origination basic: knower, known, and knowing each arise with their conditions, none standing on its own essence.
 - **[Abhinavagupta](/positioning/persons/a/abhinavagupta/)**'s Pratyabhijñā school — the school of *recognition* — held manifestation (*prakāśa*) and reflective awareness (*vimarśa*) strictly inseparable.
 - **[Zhuangzi](/positioning/persons/z/zhuangzi/)**'s craftsman stories locate knowing in skilled doing, with nothing deliberative running behind the knife.
-- **[Nishida Kitarō](/positioning/persons/n/nishida/)**'s "pure experience" — prior to any subject–object split, developed out of his reading of James — carried the theme into modern philosophy from the Kyoto School.
+- **[Nishida Kitarō](/positioning/persons/n/nishida/)**'s "pure experience" — prior to any subject–object split, developed under the influence of James and Mach — carried the theme into modern philosophy from the Kyoto School.
 
 ## References
 

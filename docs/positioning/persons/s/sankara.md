@@ -1,59 +1,77 @@
 ---
 layout: default
-lastmod: 2026-10-19
+lastmod: 2026-12-23
 title: "Śaṅkara (c. 700–750 CE)"
-description: "Śaṅkara, Indian philosopher of Advaita Vedānta, taught that only Brahman is ultimately real, the self is not different from it, and plurality is māyā."
+description: "Śaṅkara, philosopher of Advaita Vedānta: the clay and the pots, mistaking oneself, the tenth man, what is left when all is denied."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Śaṅkara
 
 # Śaṅkara (c. 700–750 CE)
 
-Śaṅkara, the philosopher of [Advaita Vedānta](https://en.wikipedia.org/wiki/Advaita_Vedanta), was born in Kaladi, Kerala, in southern India, into a Brahmin family. The traditional dating places him at 788–820 CE, but modern scholarship has argued for earlier dates, most commonly c. 700–750 CE. The hagiographic accounts (*Śaṅkaradigvijaya* and related texts) describe a child prodigy who renounced the householder life to become a *sannyāsin* (wandering ascetic) at the age of eight, studied under [Govinda Bhagavatpāda](https://en.wikipedia.org/wiki/Govinda_Bhagavatpada), himself a student of [Gauḍapāda](https://en.wikipedia.org/wiki/Gaudapada), and spent the rest of his short life composing commentaries and travelling across India to debate rival philosophers and establish monastic centres (*maṭhas*). Gauḍapāda's *Māṇḍūkyakārikā* is the proximate precursor of Advaita and carries heavy [Madhyamaka](/positioning/subjects/m/madhyamaka/) and [Yogācāra](/positioning/subjects/y/yogacara/) colouring — its fourth chapter (*Alātaśānti*) uses distinctly Buddhist argumentative strategies, including the negation of origination (*ajātivāda*), in terms that closely track [Nāgārjuna](#nagarjuna-1903)'s MMK. The structural closeness of Gauḍapāda's work to the Buddhist traditions that Śaṅkara would later attack bears on the *pracchanna bauddha* ("crypto-Buddhist") charge that his Hindu opponents would raise; whether the parallels reflect influence or convergence is debated in the scholarship.
-
-Śaṅkara is traditionally credited with founding four *maṭhas* at the cardinal points of the Indian subcontinent — [Sringeri](https://en.wikipedia.org/wiki/Sringeri_Sharada_Peetham) (south), [Puri](https://en.wikipedia.org/wiki/Govardhan_Math) (east), [Dwarka](https://en.wikipedia.org/wiki/Dwaraka_Pitha) (west), and [Jyotirmath](https://en.wikipedia.org/wiki/Jyotir_Math) (north) — which continue to function as centres of Advaita tradition. The attribution of texts is contested: the commentaries (*bhāṣya*) on the [*Brahma Sūtras*](https://en.wikipedia.org/wiki/Brahma_Sutras), the principal [*Upaniṣads*](https://en.wikipedia.org/wiki/Upanishads), and the *Bhagavad Gītā* are universally attributed to Śaṅkara. Many independent treatises (*prakaraṇa*) are attributed to him in the tradition but are likely by later authors in his school. The [*Upadeśasāhasrī*](#sankara-1979) ("A Thousand Teachings") is the most reliably attributed independent treatise, a pedagogical statement of Advaita.
+[Śaṅkara](https://plato.stanford.edu/entries/shankara/) lived in the eighth century, perhaps a little earlier. Nothing certain is known of his life. Centuries later it was told that he was born in Kerala in the south of India, gave up the world while still young, and died at 32. His teacher was called Govinda. He wrote commentaries on the *Upaniṣads*, the *Bhagavadgītā* and the *Brahmasūtras*, the oldest complete ones that we have, and one book of his own. Hundreds of others were later ascribed to him. He did not found the school of *Advaita*, which means not-two. But he gave it its order. The commentary on the *Brahmasūtras* is cited here by its numbers, in [George Thibaut's translation](#sankara-1890).
 
 ---
 
-## Advaita Vedānta
+## The clay and the pots
 
-Śaṅkara's philosophy is developed primarily in the [*Brahmasūtrabhāṣya*](#sankara-1890) — his commentary on the *Brahma Sūtras* of [Bādarāyaṇa](https://en.wikipedia.org/wiki/Badarayana) — and in his commentaries on the major *Upaniṣads*. Śaṅkara's programme was both constructive (establishing non-duality as the correct reading of the *Upaniṣads* and the *Brahma Sūtras*) and polemical (refuting rival interpretations within Vedānta and rival schools outside it, including [Buddhism](https://en.wikipedia.org/wiki/Buddhism)).
+Whoever knows one lump of clay knows everything that is made of clay. There are jars and dishes and pots. As far as they are different things with different names, says Śaṅkara, they are not true. As far as they are clay, they are true (2.1.14). The pot needs the clay. The clay does not need the pot.
 
-**Brahman.** Ultimate reality is [Brahman](https://en.wikipedia.org/wiki/Brahman) — one, without a second (*ekam evādvitīyam*), without qualities (*nirguṇa*), without distinctions. Brahman is pure consciousness (*caitanya*), self-luminous, and identical with the self (*ātman*). The great utterances (*mahāvākya*) of the Upaniṣads — "That thou art" (*tat tvam asi*), "I am Brahman" (*aham brahmāsmi*) — are not metaphorical but literal identifications: the individual self is Brahman, and the appearance of difference is ignorance.
+So it is with the world. What truly is does not change and has no parts. The *Upaniṣads* call it *Brahman*. Apart from it there is no world.
 
-**Māyā and avidyā.** The world of plurality — many objects, many selves, change, causation — is not ultimately real but is not simply unreal either. *Māyā* is not illusion in the simple sense (the world is not a hallucination) but a cognitive distortion that takes the empirically real for the ultimately real. Śaṅkara distinguishes three levels of reality: the *pāramārthika* (ultimate — Brahman alone), the *vyāvahārika* (empirical — the world as we experience it, including bodies, objects, and other selves), and the *prātibhāsika* (illusory — mistaken perceptions like a rope seen as a snake). The empirical world has *vyāvahārika* reality: it is functional, law-governed, and the context for moral and religious life. But it is superimposed on Brahman by *avidyā* (ignorance) — the failure to recognise that what appears as plural is in fact non-dual. *Māyā* is the principle by which this superimposition occurs: Brahman appears as the world through *māyā*, as a rope appears as a snake through ignorance. Liberation (*mokṣa*) is not a change in the world but a change in understanding — the recognition that the self always was Brahman.
+**Until one wakes.** Is the world then only imagined? While one is dreaming, everything in the dream passes for true. One knows only when one wakes that it was not. In the same way the many things count as true as long as one does not know that Brahman is the self of everything. So one can speak of the world from two standpoints, that of everyday life and the highest. And what is not true can still have an effect. People have died because they believed that they were poisoned. So the sacred texts too, though they belong to this world, can wake somebody up.
 
-**Superimposition (*adhyāsa*).** The opening section of the *Brahmasūtrabhāṣya* — the *adhyāsabhāṣya* — is Śaṅkara's most celebrated philosophical argument. He defines superimposition as the erroneous attribution of the properties of one thing to another — specifically, the mutual superimposition of self (subject) and not-self (object). All empirical knowledge, Śaṅkara argues, rests on this fundamental confusion: we attribute objective properties to the self and subjective properties to objects. The section closes on what the inquiry is for: the study of the Vedānta texts is begun "with a view to freeing one's self from that wrong notion which is the cause of all evil and attaining thereby the knowledge of the absolute unity of the Self" ([tr. Thibaut](#sankara-1890)).
-
-**The inquiry and who may undertake it.** The *Brahmasūtra* opens "athāto brahmajijñāsā", "then therefore the enquiry into Brahman" ([Thibaut](#sankara-1890), who notes the more literal "the desire of knowing Brahman"). Śaṅkara sets it beside the Mīmāṃsā inquiry into dharma and separates the two by their fruit: knowledge of dharma yields prosperity and depends on acts to be performed; knowledge of Brahman yields the highest good and depends on none. Not everyone may begin. The preconditions are "the discrimination of what is eternal and what is non-eternal; the renunciation of all desire to enjoy the fruit (of one's actions) both here and hereafter; the acquirement of tranquillity, self-restraint, and the other means, and the desire of final release" (1.1.1).
-
-**Reasoning and scripture.** "As the thoughts of man are altogether unfettered, reasoning which disregards the holy texts and rests on individual opinion only has no proper foundation", and "even men of the most undoubted mental eminence, such as Kapila, Kaṇāda, and other founders of philosophical schools, have contradicted one another" ([2.1.11](#sankara-1890)). Reasoning favoured by scripture is admitted as an aid to *anubhava*, experience (2.1.6), which [Thibaut](#sankara-1890) translates "intuition". In his commentary on the Bṛhadāraṇyaka verse "the Self is to be seen, to be heard, to be perceived, to be marked" (2.4.5, [tr. Müller](#muller-1884)), Śaṅkara glosses the way as hearing (*śravaṇa*) from the teacher and scripture, reflection by reasoning (*manana*), and meditation (*nididhyāsana*).
+Later followers explained the world by *māyā*, illusion. He himself does not use the word often. How much of it one may read into him is disputed.
 
 ---
 
-## The critique of Buddhism
+## "I am fat"
 
-Śaṅkara engaged with Buddhist philosophy extensively, particularly with Mādhyamaka and Yogācāra.
+I know, and there is something that I know. The two are as different as light and darkness. And yet we mix them up all the time. This is the beginning of his commentary.
 
-**Against Mādhyamaka.** Śaṅkara's principal objection to Nāgārjuna's emptiness (*śūnyatā*) is that emptiness without a positive ground is indistinguishable from nihilism (*nāstika*). If everything is empty of self-nature, and there is no underlying reality in which things are grounded, then nothing exists — which is absurd. Śaṅkara's alternative: the world is indeed not ultimately real (this much he shares with Nāgārjuna), but it has a ground — Brahman. Emptiness fails because it dissolves the world without providing anything on which the dissolution rests. Advaita dissolves the world as independently real but grounds the dissolution in Brahman, the non-dual reality that is never empty. The critique became one of the canonical objections to Nāgārjuna's philosophy.
+Mother-of-pearl looks like silver. One sees something and takes it for something else that one knows from before. With oneself it is the same. *I am fat*, one says, *I am thin, I am fair*. But this is the body. *I am deaf, I am blind*: these are the senses. We take on what belongs to them. This is ignorance, and all our everyday knowing takes place within it. In this we are no different from the animals. A cow goes away from a man with a raised stick, and goes up to one who has fresh grass.
 
-The Mādhyamaka response — developed by later Buddhist philosophers including [Candrakīrti](/positioning/persons/c/candrakirti/) and in the Tibetan tradition — is that Śaṅkara's objection misunderstands emptiness. Emptiness is not the absence of existence but the absence of inherent self-nature; dependent origination is the positive content. The charge of nihilism confuses "empty of self-nature" with "non-existent." The debate has continued across centuries and traditions; it remains one of the foundational disputes in Indian philosophy.
-
-**Against Yogācāra.** Śaṅkara also argued against the Yogācāra "mind-only" school as he read it — the objects of experience as constructs of consciousness rather than independently existing things (whether the school's representation-only doctrine is that idealism is a contested question). Śaṅkara's objection: if only consciousness exists, what accounts for the shared, law-governed character of the empirical world? The Advaitin answer — māyā superimposed on Brahman — provides an account that pure idealism (consciousness without a ground) cannot.
-
-The relationship between Śaṅkara's Advaita and the Buddhist traditions he criticised has been debated since his own time. His Hindu opponents — particularly the Vaiṣṇava schools of [Rāmānuja](https://en.wikipedia.org/wiki/Ramanuja) and [Madhva](https://en.wikipedia.org/wiki/Madhvacharya) — accused him of being a *pracchanna bauddha* — a "crypto-Buddhist" — on the grounds that his denial of the ultimate reality of the world and his use of a two-truths framework are too close to Buddhist positions for a genuinely Vedāntic philosophy. Whether the structural parallels between Advaita and Madhyamaka reflect historical influence, independent convergence, or the shared logic of anti-essentialist argument in the Indian philosophical context is debated in the scholarship.
+But who then is the one who knows? One cannot deny him. Nobody thinks: I am not (1.1.1). Whoever wanted to refute him would himself be what he is refuting, just as fire cannot get rid of its own heat (2.3.7, in the [second volume](#sankara-1896)).
 
 ---
 
-## Where Śaṅkara stops
+## The tenth man
 
-The status of māyā is the persistent difficulty. Māyā is the principle by which Brahman appears as the world — but what is māyā's own status? It is not real (it cannot exist independently of Brahman) and not unreal (it produces the empirical world). It is *anirvacanīya* — indeterminable, neither being nor non-being. Śaṅkara's opponents — both Buddhist and Hindu — have pressed the question: if māyā is indeterminable, the system has an unexplained element at its core. The post-Śaṅkara Advaita tradition (Maṇḍana Miśra, Sureśvara, Padmapāda, Prakāśātman) developed competing accounts of māyā's relation to Brahman, but no consensus has been reached within the tradition itself.
+Ten men have swum across a river. One of them counts whether all are there. He finds nine. Each of them counts, and each finds nine. They mourn for the one who has drowned. Then somebody comes by and says: *you* are the tenth.
+
+Nothing has been done here. Nobody has been brought back. The tenth was there all the time. This is how one becomes free, says Śaṅkara. One does not have to become something, or to earn it by deeds. One has to see what one already is ([on the *Bṛhadāraṇyaka Upaniṣad*](#sankara-1934) 1.4.7; the translator tells the story in a note). Or there is a king's son who has grown up with a hunter and takes himself for a hunter, until he is told who he is (the same commentary, 2.1.20).
+
+"That thou art", says an *Upaniṣad*. What does it say? The school has an example. One meets a man whom one knew before, and says: this is that Devadatta. The *then* and the *now* do not go together. One leaves them out, and what remains is the one man. So one must leave out here too what does not go together ([Neil Dalal](#dalal-2021) explains it).
+
+It is not enough to have heard it once. One hears it from a teacher and from the texts. Then one thinks it over with reasons. And then one holds it steadily before one's mind. Only all three together lead there (on the *Bṛhadāraṇyaka* 2.4.5).
+
+---
+
+## Something is left
+
+One cannot say what Brahman is. The *Upaniṣads* say only: not this, not this. Is there nothing there in the end? No, says Śaṅkara (3.2.22, in the [second volume](#sankara-1896)). Somebody sees a snake, and it is a rope. One denies the snake because one sees the rope. One can only deny something if something else is left. If one denied everything, nothing would be left, and then one could not deny anything either.
+
+**Against the Buddhists.** Some of them taught that there are no things outside, only what is in the mind (2.2.28–32). But nobody who sees a post notices only that he is seeing, he objects. He sees a post. And being awake is not like dreaming. What one has dreamt is refuted when one wakes. The post is never refuted. Others say that everything is empty. For him this means that there is nothing at all, which goes against everything by which we know, and so it needs no refutation (2.2.31). [Nāgārjuna](/positioning/persons/n/nagarjuna/) had already protested against being understood in this way.
+
+---
+
+## Critics
+
+**Whose ignorance is it?** So asks [Rāmānuja](#ramanuja-1904), who explained the same texts some centuries later (on 1.1.1). Is it that of the single soul? But the single soul is itself supposed to exist only through ignorance. Or is it that of Brahman? But Brahman is pure knowing. How can it not know? So for Rāmānuja the single souls are real. There must first be somebody before he can be ignorant.
+
+**A Buddhist in disguise.** Those who take the world for unreal have this from the Buddhists, and only pretend that it is in the sacred texts, say Rāmānuja and others. Bhāskara, a younger contemporary of Śaṅkara or a little later, wrote a commentary of his own. In it he complains of those who hide what the text means and put their own opinions in its place. He names nobody ([Andrew Nicholson](#nicholson-iep) tells of this dispute). For Bhāskara and his school the world is real, and it is different from Brahman and not different, both at once.
 
 ---
 
 ## References
 
-- <span id="muller-1884"></span>**[Müller, F. Max](https://en.wikipedia.org/wiki/Max_M%C3%BCller)** (tr.) (1884). [*The Upanishads*, Part II](https://archive.org/details/p2upanishads00mluoft). Sacred Books of the East 15. Oxford: Clarendon Press.
-- <span id="nagarjuna-1903"></span>**[Nāgārjuna](/positioning/persons/n/nagarjuna/)**. [*Mūlamadhyamakakārikā*](https://archive.org/details/madhyamakavrttih01ngrjuoft), cited by chapter and verse. Sanskrit text in *Mūlamadhyamakakārikās (Mādhyamikasūtras) de Nāgārjuna avec la Prasannapadā commentaire de Candrakīrti*, ed. [Louis de La Vallée Poussin](https://en.wikipedia.org/wiki/Louis_de_La_Vall%C3%A9e-Poussin). Bibliotheca Buddhica 4. St Petersburg: Imperial Academy of Sciences, 1903–1913.
+- <span id="dalal-2021"></span>**Dalal, Neil** (2021). [Śaṅkara](https://plato.stanford.edu/entries/shankara/). *Stanford Encyclopedia of Philosophy*.
+- <span id="nicholson-iep"></span>**Nicholson, Andrew J.** [Bhedābheda Vedānta](https://iep.utm.edu/bhedabheda-vedanta/). *Internet Encyclopedia of Philosophy*.
+- <span id="ramanuja-1904"></span>**[Rāmānuja](https://en.wikipedia.org/wiki/Ramanuja)**. *Śrībhāṣya*, cited by adhyāya, pāda and sūtra. [*The Vedânta-Sûtras with the Commentary by Râmânuja*](https://www.gutenberg.org/ebooks/7297), tr. [George Thibaut](https://en.wikipedia.org/wiki/George_Thibaut). Sacred Books of the East 48. Oxford: Clarendon Press, 1904.
 - <span id="sankara-1890"></span>**Śaṅkara**. *Brahmasūtrabhāṣya*, cited by adhyāya, pāda and sūtra. [*The Vedânta-Sûtras with the Commentary by Śaṅkarâkârya*, Part I](https://archive.org/details/vedntasutrastr01bdar), tr. [George Thibaut](https://en.wikipedia.org/wiki/George_Thibaut). Sacred Books of the East 34. Oxford: Clarendon Press, 1890.
-- <span id="sankara-1979"></span>**Śaṅkara**. *Upadeśasāhasrī*. *A Thousand Teachings*, tr. Sengaku Mayeda. Tokyo: University of Tokyo Press, 1979.
+- <span id="sankara-1896"></span>**Śaṅkara**. *Brahmasūtrabhāṣya*, cited by adhyāya, pāda and sūtra. [*The Vedânta-Sûtras with the Commentary by Śaṅkarâkârya*, Part II](https://archive.org/details/india.history.resource.90247), tr. [George Thibaut](https://en.wikipedia.org/wiki/George_Thibaut). Sacred Books of the East 38. Oxford: Clarendon Press, 1896.
+- <span id="sankara-1934"></span>**Śaṅkara**. *Bṛhadāraṇyakopaniṣadbhāṣya*, cited by adhyāya, brāhmaṇa and verse. [*The Bṛhadāraṇyaka Upaniṣad with the Commentary of Śaṅkarācārya*](https://archive.org/details/in.ernet.dli.2015.20823), tr. [Swami Madhavananda](https://en.wikipedia.org/wiki/Swami_Madhavananda). Mayavati: Advaita Ashrama, 1934.
+
+---
+
+See also: [Mīmāṃsā and Vedānta](/positioning/subjects/m/metaphilosophy/india/mimamsa-and-vedanta/)

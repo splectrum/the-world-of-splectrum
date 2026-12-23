@@ -19,7 +19,7 @@ Every definition in [the types catalogue](/positioning/subjects/e/emergence/the-
 | Emergent vs resultant ([Lewes](#lewes-1875)) | Chemical combination, against mechanics' composable forces |
 | Emergent qualities ([Alexander](#alexander-1920)) | The ladder space-time → matter → life → mind → deity — deity his own next emergent, and the book's title — with mind the working case |
 | Emergent evolution ([Morgan](#morgan-1923)) | Life and mind arising in evolutionary sequence |
-| British emergentism ([Broad](#broad-1925)) | Chemistry — the properties of compounds as his confident example, carried with its contested reception on his page — with mind the book's larger business |
+| British emergentism ([Broad](#broad-1925)) | Chemistry as the open case, the smell of ammonia as the certain one — with mind the book's larger business |
 | Emergent interactionism ([Sperry](#sperry-1969)) | Consciousness and the split-brain results |
 | Two senses ([Searle](#searle-1992)) | Liquidity and solidity of water; consciousness as the accepted sense's case |
 | Weak emergence ([Bedau](#bedau-1997)) | Conway's Game of Life and [artificial-life simulations](/positioning/subjects/c/complex-adaptive-systems/) |

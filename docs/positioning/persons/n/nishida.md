@@ -1,55 +1,74 @@
 ---
 layout: default
-lastmod: 2026-10-19
+lastmod: 2026-12-23
 title: "Nishida Kitarō (1870–1945)"
-description: "Nishida Kitarō, founder of the Kyoto School: pure experience before the subject-object split, the logic of place, and absolute nothingness."
+description: "Nishida Kitarō, philosopher of the Kyoto School: hearing before one knows it, where things are, and a world that makes itself."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Nishida
 
 # Nishida Kitarō (1870–1945)
 
-Nishida Kitarō, the Kyoto philosopher of [*An Inquiry into the Good*](#nishida-1911) (1911), was born on 19 May 1870 near Kanazawa, Ishikawa Prefecture, to a samurai-descended family in post-Restoration decline. At the Fourth Higher School his classmate and lifelong friend was D. T. Suzuki; at Tokyo Imperial University he studied philosophy as a "special student," a lower status he felt keenly. Then came roughly a decade of intense lay Zen practice (c. 1897–1906) alongside provincial teaching jobs — under Setsumon in Kanazawa, who gave him the lay name Sunshin, and Kōjū in Kyoto, under whom he passed the kōan *mu* in 1903. He never became a monk; the discipline was lay, and his diaries record it. The philosophy came after the practice and out of it. [Michiko Yusa](#yusa-2002)'s *Zen and Philosophy* (2002) is an intellectual biography.
-
-He was appointed to Kyoto Imperial University in 1910 and was full professor from 1914. The *Inquiry* made him Japan's first original modern philosopher, and the chair he held at Kyoto became the founding seat of the Kyoto School — the tradition that brought Zen and Mahāyāna thought into rigorous engagement with Western philosophy. He retired in 1928 to Kamakura, where the most productive late period followed. The personal life was heavy with loss: his first wife Kotomi suffered a cerebral haemorrhage in 1919 and lay paralysed until her death in 1925; he outlived four of his eight children. He died in Kamakura on 7 June 1945, weeks before the war's end.
+[Nishida Kitarō](https://plato.stanford.edu/entries/nishida-kitaro/), with whom the Kyoto School begins, was born in 1870 in a village near Kanazawa on the west coast of Japan. He studied in Tokyo and wrote his thesis on [David Hume](/positioning/persons/h/hume/). He then taught at schools in the provinces and practised Zen. From 1910 he taught at the university in Kyoto, where others gathered round him, among them Tanabe Hajime and Nishitani Keiji. At the end of the 1920s he retired to Kamakura, and he went on writing until his death in June 1945.
 
 ---
 
-## Key ideas
+## Before one knows that one is hearing
 
-**Pure experience (*junsui keiken*).** Pure experience is the opening move of the [*Inquiry*](#nishida-1911): experience prior to the subject–object split, "the one and only reality" from which self and world differentiate — not a subject receiving a world but the undivided happening, with knowing, willing, and feeling still unified inside it. He took the term from [William James](/positioning/persons/j/james/)'s writings and radicalised it. The engagement with James is documented and textual — Nishida read the *Principles*, the radical-empiricism essays, and the *Varieties*; there was no correspondence, and James died before the *Inquiry* appeared. The divergence is the point: where James's pure experience was a neutral stuff, plural and fragmentary, Nishida made it a unifying, systematically self-developing ground with metaphysical priority.
+One hears a sound. In the first moment one does not yet think that something outside is making it, nor that *I* am hearing it. One does not even know yet what kind of sound it is. There is only the hearing. This Nishida calls *pure experience* ([*Zen no kenkyū*](#nishida-1911), An Inquiry into the Good, 1911). What knows and what is known are here still one.
 
-**Philosophy and the problem of life.** The preface to the [*Inquiry*](#nishida-1911) (January 1911) calls religion, the subject of its fourth part, "the conclusion of philosophy" (哲学の終結), and explains the title: although philosophical inquiry fills the book's first half, 「人生の問題が中心であり、終結である」, the problem of life is the centre and the conclusion. It also puts experience before the individual: 「個人あって経験あるにあらず、経験あって個人あるのである」, it is not that there is experience because there is an individual; there is an individual because there is experience. In 1932, as quoted in a University of Tokyo paper, he wrote that the motive of philosophy must be not "wonder" but the deep sorrow of life.
+It need not be only a moment. Somebody climbs a cliff with all his strength. A musician plays a piece that he has mastered. They attend now to this and now to that, but no thought comes between.
 
-**Self-awareness (*jikaku*).** [*Intuition and Reflection in Self-Consciousness*](#nishida-1917) (1917) takes self-awareness as consciousness mirroring itself within itself, uniting intuition and reflection, and works it through [Fichte](/positioning/persons/f/fichte/) and the neo-Kantians. Nishida's own verdict on the book was that it ended in impasse — "the sword broken, the quiver empty" — and the honesty of that verdict drove the next move.
+Thinking begins only when one takes this apart. *The horse is running*: first there was the running horse. We have made two of it. So he can say that it is not because there is somebody that there is experience. It is because there is experience that there is somebody. [William James](/positioning/persons/j/james/) and Ernst [Mach](/positioning/persons/m/mach/) had had similar thoughts. But for Nishida this experience is one whole that unfolds itself.
 
-**The logic of place (*basho*).** The [1926 essay](#nishida-1927) re-founded the system: whatever is, is *in* a place. The places are nested topoi — the place of being, holding nature and objects; the place of relative nothingness, consciousness, which is never itself an object; and the place of absolute nothingness, the final unobjectifiable field in which all the others are located. The move turns the psychology of pure experience into a topological logic.
+What is good? To become what one truly is. For this one has to know oneself, and not with the head alone.
 
-**Absolute nothingness (*zettai mu*).** Absolute nothingness is not absence but the formless, self-determining ground beyond both being and non-being — Mahāyāna śūnyatā and Zen *mu* brought into philosophical form, and a deliberate counter to what Nishida saw as the West's ontology of being.
-
-**Action-intuition (*kōiteki chokkan*).** Knowing is not spectating: we grasp things by acting on them and are formed by them in turn — "from the made to the making," with the artist forming the work and being formed by it as the paradigm.
-
-**Absolutely contradictory self-identity.** The late formula takes world and self as unities of irreducibly opposed terms — one and many, subject and object, past and future — held together without Hegelian sublation. Nishida developed it partly in answer to Tanabe Hajime's charge that the logic of place was mystical intuition rather than logic. The historical world, action-intuition and contradictory self-identity are worked out in [*Fundamental Problems of Philosophy*](#nishida-1933) (1933–34) and the [*Philosophical Essays*](#nishida-1935) (1935–46).
+**Not wonder.** Philosophy is said to begin with wonder. No, says Nishida, it begins with the deep sorrow of life ([1932](#nishida-1932)). We stand in contradiction to ourselves.
 
 ---
 
-## Where Nishida stops
+## Where something is
 
-The system's ground is an unobjectifiable place — absolute nothingness — and the standing question, pressed first by Tanabe from inside the school, is whether a philosophy grounded there is logic or religious intuition wearing logic's clothes. Nishida kept answering with more logic — the dialectical universal, the historical world — and the dispute has never closed.
+If everything is one at first, how does thinking come into it? To this he sought an answer for years ([1917](#nishida-1917)). Consciousness mirrors itself, and in itself. What does the mirroring and what is mirrored are not two.
 
-The school's history carries a harder question. The Kyoto School's wartime "world-historical" symposia were used to rationalise the Greater East Asia Co-Prosperity Sphere, and Nishida's own position is disputed: his 1938 lectures "The Problem of Japanese Culture" and the 1943 draft "Principles of a New World Order" used the regime's vocabulary — defenders read them as arguing against ethnocentrism and for a plurality of cultures under censorship, critics as lending the state legitimacy. The dispute remains live in the scholarship.
+Then he put the question in another way ([1927](#nishida-1927)). Whatever is, is *in* something. [Aristotle](/positioning/persons/a/aristotle/) had looked for what one can say something about, and what cannot itself be said of anything else: this single thing here. Nishida goes in the other direction. He asks for that within which all this takes place. He calls it *basho*, place.
+
+There are several, one within the other. The first is nature with its things. It lies within consciousness. Consciousness is not a thing among things. Compared with them it is nothing. But it too lies within something. The last place, in which everything is, is *absolute nothingness*. It is no hole and no lack. It is only that there is nothing further round it that could determine it. It takes on form as the world. For just this reason, he writes (Davis quotes it), the mountain is a mountain and the river is a river, and everything is just as it is.
+
+---
+
+## The world makes itself
+
+From the early 1930s on he thinks more of history and of what people do. The world consists of many single things, and each makes the others what they are. Neither the many come first nor the one. It is one world of many, and it remains a contradiction. "Absolutely contradictory self-identity" he calls this ([1939](#nishida-1939)). It is close to [Hegel](/positioning/persons/h/hegel/). But he does not resolve the opposites in something higher. He leaves them standing together.
+
+The world goes from what is made to what makes. A thing has been made, and then it has effects in its turn. If everything only repeated itself, or if there were only a plan that is being carried out, nothing would really act on anything.
+
+**I and you.** That you know me as somebody who is not you makes me who I am. It is the same with you through me ([John Maraldo](#maraldo-2024) explains it).
+
+**To see by doing.** One does not look first and then act. The artist sees what he is doing, and through what he has made he sees further. So the work forms him too. A carpenter who builds a house changes how things hang together, but he follows what they are. The sciences are no exception. There it is called an experiment. We know with our bodies and with tools.
+
+---
+
+## Critics
+
+**Religion instead of philosophy.** With his absolute nothingness he has left philosophy behind, wrote [Tanabe](#tanabe-1930) in 1930. He claims to have seen something from which everything flows. And a nothingness that lies unmoved round everything is in the end again something that is. One should think of it as a movement. (So [Bret Davis](#davis-2026) reports it.) Nishida answered that religious experience does come into it. But he does not mean an ecstasy, nor a highest being. Tanabe and Tosaka Jun, who had been his student, also objected that he thought only of consciousness, and that history and society were missing. This is where he went next.
+
+**An essay from the war.** In 1943 he wrote about [a new order of the world](#nishida-1943). Every people was to keep its own life, and yet go beyond itself into one world. The time of the empires was over. But at the centre of this world he put the Japanese imperial house, and he used the slogans of the government. In East Asia, he wrote, only Japan could stand at the centre. Ueda Shizuteru speaks of a tug-of-war over the meaning of these words, which he lost. Davis finds his political writings "highly ambivalent".
 
 ---
 
 ## References
 
+- <span id="davis-2026"></span>**Davis, Bret W.** (2026). [The Kyoto School](https://plato.stanford.edu/entries/kyoto-school/). *Stanford Encyclopedia of Philosophy* (first published 27 February 2006; substantive revision 14 September 2026).
+- <span id="maraldo-2024"></span>**Maraldo, John C.** (2024). [Nishida Kitarō](https://plato.stanford.edu/entries/nishida-kitaro/). *Stanford Encyclopedia of Philosophy* (first published 25 February 2005; substantive revision 21 February 2024).
 - <span id="nishida-1911"></span>**Nishida Kitarō** (1911). [*Zen no kenkyū*](https://www.aozora.gr.jp/cards/000182/card946.html) (善の研究). Tokyo: Kōdōkan. English: *An Inquiry into the Good*, tr. Masao Abe and Christopher Ives. New Haven: Yale University Press, 1990.
 - <span id="nishida-1917"></span>**Nishida Kitarō** (1917). *Jikaku ni okeru chokkan to hansei* (自覚に於ける直観と反省). Tokyo: Iwanami Shoten. English: *Intuition and Reflection in Self-Consciousness*, tr. Valdo H. Viglielmo with Takeuchi Yoshinori and Joseph S. O'Leary. Albany: State University of New York Press, 1987.
 - <span id="nishida-1927"></span>**Nishida Kitarō** (1927). *Hataraku mono kara miru mono e* (働くものから見るものへ; From the Acting to the Seeing). Tokyo: Iwanami Shoten. Contains "Basho" (場所), first published 1926.
-- <span id="nishida-1933"></span>**Nishida Kitarō** (1933–1934). *Tetsugaku no konpon mondai* (哲学の根本問題; Fundamental Problems of Philosophy), 2 vols. Tokyo: Iwanami Shoten.
-- <span id="nishida-1935"></span>**Nishida Kitarō** (1935–1946). *Tetsugaku ronbunshū* (哲学論文集; Philosophical Essays), 7 vols. Tokyo: Iwanami Shoten.
-- <span id="yusa-2002"></span>**Yusa, Michiko** (2002). *Zen and Philosophy: An Intellectual Biography of Nishida Kitarō*. Honolulu: University of Hawai'i Press.
+- <span id="nishida-1932"></span>**Nishida Kitarō** (1932). [Basho no jikogentei to shite no ishiki sayō](https://pweb.cc.sophia.ac.jp/process/lecture/actofconsciousnessasdeterminationoftopos.pdf) (場所の自己限定としての意識作用). In *Mu no jikakuteki gentei* (無の自覚的限定). Tokyo: Iwanami Shoten. *Nishida Kitarō zenshū* VI: 86–116.
+- <span id="nishida-1939"></span>**Nishida Kitarō** (1939). [Zettai mujunteki jiko dōitsu](https://www.aozora.gr.jp/cards/000182/card1755.html) (絶対矛盾的自己同一).
+- <span id="nishida-1943"></span>**Nishida Kitarō** (1943). [Sekai shinchitsujo no genri](https://www.aozora.gr.jp/cards/000182/card3668.html) (世界新秩序の原理). *Nishida Kitarō zenshū* XII: 426–434.
+- <span id="tanabe-1930"></span>**[Tanabe Hajime](https://en.wikipedia.org/wiki/Hajime_Tanabe)** (1930). [Nishida sensei no oshie o aogu](https://doi.org/10.14989/JPS_15_05_429) (西田先生の敎を仰ぐ). *Tetsugaku kenkyū* 15(5): 429–468.
 
 ---
 
-See also: [Hegel](/positioning/persons/h/hegel/) · [Yogācāra](/positioning/subjects/y/yogacara/) · [Cognition](/positioning/subjects/c/cognition/) · [Cognition in Core Philosophy](/positioning/subjects/c/cognition/philosophy/core/)
+See also: [The Kyoto School](/positioning/subjects/m/metaphilosophy/japan/kyoto-school/)

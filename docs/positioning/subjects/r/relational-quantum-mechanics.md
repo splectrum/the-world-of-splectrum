@@ -58,7 +58,7 @@ Rovelli diagnosed the measurement problem as resting on a mistaken assumption: t
 
 ## Philosophical affinities
 
-Constructive empiricism (van Fraassen), ontic structural realism (above), and [Nāgārjuna](/positioning/persons/n/nagarjuna/)'s relational ontology (see [Rovelli](/positioning/persons/r/rovelli/)). QBism ([Fuchs](/positioning/persons/f/fuchs/)) shares, in [Rovelli](#rovelli-2025)'s words, "the use of the language of information theory"; "In QBism the ideas of agent and experience are fundamental", while "In RQM, the subject is fully naturalised". RQM and Rovelli's loop quantum gravity share the same commitment — no fixed background, no absolute structure — and were developed together: background independence in quantum gravity naturally suggests that quantum states should be relational too.
+Constructive empiricism (van Fraassen), ontic structural realism (above), and [Nāgārjuna](/positioning/persons/n/nagarjuna/) as Rovelli reads him (see [Rovelli](/positioning/persons/r/rovelli/)). QBism ([Fuchs](/positioning/persons/f/fuchs/)) shares, in [Rovelli](#rovelli-2025)'s words, "the use of the language of information theory"; "In QBism the ideas of agent and experience are fundamental", while "In RQM, the subject is fully naturalised". RQM and Rovelli's loop quantum gravity share the same commitment — no fixed background, no absolute structure — and were developed together: background independence in quantum gravity naturally suggests that quantum states should be relational too.
 
 ---
 

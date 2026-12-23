@@ -68,3 +68,11 @@ Lines on seed, ring and glossary pages that a rebuilt person page and its source
 34. **Seed, *The arrow of time*, l.22.** A bounded mechanical system "must eventually return": Zermelo and Poincaré allow rare starting states that never do.
 35. **Post 2026-09-20 (process models), l.17.** "Ignition can be watched happening": the joint test of 2025 found a general lack of it when the picture goes away; Dehaene's group says that it was confirmed when the picture appears. And *Neural Darwinism* is not only a book title; Edelman uses it for the theory himself.
 36. **Where the story of Dehaene lives.** On the Baars page the neuronal version is now one section, and the test of 2025 stands under the critics. Two other ways: move both to *Process models of the brain*, or give Dehaene a page of his own.
+
+## From batch eleven (metaphysics)
+
+37. **Seed, *Being as tension*, l.18, and post 2026-05-10, l.21.** "Held together by logos", of Heraclitus: in no source opened. The fragment on tension is B51, the bow and the lyre; the *logos* is what he asks people to listen to.
+38. **Seed, *Being implies language*, l.19, and the same post.** B60, "the way up and the way down *are* one and the same": Burnet has "is one and the same".
+39. **Seed, *Being as tension*, l.34, and post 2026-05-10.** "Being is constitutively relational" and "nothing exists without relation", of Nāgārjuna: one modern reading of him, not a verse. His page now sets four readings side by side.
+40. **Posts 2026-10-12 and 2026-10-16.** Chemistry as Broad's "confident example": he left it open. The case he was sure of is the smell of ammonia.
+41. **`core-values.md`, l.34.** Self-awareness, mutual determination and action-intuition as "co-original — three faces of one act": each of the three is Nishida's, but their joining was not found in him.

@@ -26,7 +26,7 @@ Replace substance with process. An entity is not a thing that undergoes change �
 
 ## The tradition
 
-**[Heraclitus](/positioning/persons/h/heraclitus/)** — the historical anchor. "Everything flows." Reality is flux, held together by logos. The unity of opposites — the way up and the way down are the same. The earliest Western formulation of becoming as primary.
+**[Heraclitus](/positioning/persons/h/heraclitus/)** — the historical anchor. Plato has him say "that all things move and nothing remains still" ([*Cratylus*](#plato-1926) 402a). He held that opposites belong together: "The way up and the way down is one and the same" (B60, tr. [Burnet](#burnet-1920)).
 
 **[Hegel](/positioning/persons/h/hegel/)** made process the engine of thought. The dialectic — every determination generating its own negation, resolved through sublation — drives thought, history, and reality through stages of increasing concreteness. Nothing is simply negated; everything is preserved and elevated. Whether Hegel belongs to process philosophy or to systematic idealism is itself contested — his process is teleological, aiming at absolute knowing, which sits uneasily alongside the open-ended becoming of the later tradition.
 
@@ -79,8 +79,10 @@ Whitehead's slow uptake in mainstream analytic philosophy through the mid-twenti
 ## References
 
 - <span id="bergson-1903"></span>**[Bergson, Henri](/positioning/persons/b/bergson/)** (1903). "Introduction à la métaphysique". *Revue de métaphysique et de morale* 11. Quoted from [*An Introduction to Metaphysics*](https://archive.org/details/anintroductiont00berggoog), tr. T. E. Hulme. New York: Putnam's, 1912.
+- <span id="burnet-1920"></span>**[Burnet, John](https://en.wikipedia.org/wiki/John_Burnet_%28classicist%29)** (1920). [*Early Greek Philosophy*](https://archive.org/details/earlygreekphilos00burnrich), 3rd edition. London: A. & C. Black.
 - <span id="deleuze-1988"></span>**[Deleuze, Gilles](/positioning/persons/d/deleuze/)** (1988). *Le Pli: Leibniz et le baroque*. Paris: Éditions de Minuit. English: *The Fold: Leibniz and the Baroque*, tr. Tom Conley. Minneapolis: University of Minnesota Press, 1993.
 - <span id="huxley-1923"></span>**[Huxley, Julian](/positioning/persons/h/huxley-j/)** (1923). [*Essays of a Biologist*](https://archive.org/details/essaysofbiologis00huxl_0). New York: Knopf.
+- <span id="plato-1926"></span>**[Plato](/positioning/persons/p/plato/)**. [*Cratylus*](https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0172%3Atext%3DCrat.), 402a. Trans. Harold N. Fowler, in *Plato in Twelve Volumes*, Loeb Classical Library. Cambridge, MA: Harvard University Press; London: William Heinemann, 1926.
 - <span id="russell-1912"></span>**[Russell, Bertrand](/positioning/persons/r/russell/)** (1912). [The philosophy of Bergson](https://doi.org/10.5840/monist191222324). *The Monist* 22(3): 321–347.
 - <span id="seibt-2022"></span>**Seibt, Johanna** (2022). [Process philosophy](https://plato.stanford.edu/entries/process-philosophy/). *Stanford Encyclopedia of Philosophy* (first published 15 October 2012; substantive revision 26 May 2022).
 
