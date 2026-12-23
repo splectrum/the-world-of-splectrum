@@ -1,78 +1,91 @@
 ---
 layout: default
-lastmod: 2026-10-19
+lastmod: 2026-12-23
 title: "Gilles Deleuze (1925–1995)"
-description: "Gilles Deleuze, French philosopher of immanence, put difference before identity and wrote of the rhizome, assemblages, deterritorialisation and the fold."
+description: "Gilles Deleuze, philosopher: difference before things, the virtual, wanting a dress, the wasp and the orchid, and making concepts."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Deleuze
 
 # Gilles Deleuze (1925–1995)
 
-Gilles Deleuze, the philosopher of [*Difference and Repetition*](#deleuze-1968) (1968) and, with [Félix Guattari](#deleuze-1980), of [*A Thousand Plateaus*](#deleuze-1980) (1980), was born on 18 January 1925 in Paris. He studied philosophy at the Sorbonne (agrégation, 1948). His early career was devoted to historical studies of individual philosophers, and he kept writing them after the books with Guattari began — monographs on [Hume](/positioning/persons/h/hume/) (1953), [Nietzsche](/positioning/persons/n/nietzsche/) (1962), [Kant](/positioning/persons/k/kant/) (1963), [Bergson](/positioning/persons/b/bergson/) (1966), [Spinoza](/positioning/persons/s/spinoza/) (1968, 1981), [Leibniz](/positioning/persons/l/leibniz/) (1988), and [Foucault](/positioning/persons/f/foucault/) (1986). Each book was also a creative transformation: Deleuze read his subjects against the grain, extracting concepts and putting them to work in new contexts. "The history of philosophy is the reproduction of philosophy itself" — the monographs are not commentary but philosophical construction conducted through other thinkers. The Leibniz book, [*The Fold: Leibniz and the Baroque*](#deleuze-1988), on Leibniz and Whitehead, makes the fold an ontological concept.
+[Gilles Deleuze](https://iep.utm.edu/gilles-deleuze/) was born in Paris in 1925 and studied philosophy at the Sorbonne. He first wrote books on others: on [Hume](/positioning/persons/h/hume/), [Nietzsche](/positioning/persons/n/nietzsche/), [Kant](/positioning/persons/k/kant/), Proust and, in [1966](#deleuze-1966), [Bergson](/positioning/persons/b/bergson/). In 1968 came *Difference and Repetition*, in which he speaks for himself. From 1969 until 1987 he taught at the new university of Vincennes. With the psychiatrist Félix Guattari he wrote four books, among them *Anti-Oedipus* and *A Thousand Plateaus*. He fell ill with his lungs, and he died in 1995.
 
-He taught at various lycées and universities, then was professor of philosophy at the University of Paris VIII (Vincennes, later Saint-Denis) from 1969 until his retirement in 1987. Vincennes was the experimental university founded in the wake of May 1968; its atmosphere of intellectual radicalism suited Deleuze's work.
-
-The collaboration with Guattari — a psychoanalyst and political activist — began in 1969 and produced four joint works. The collaboration was unusual: two thinkers with different training, different styles, and different institutional positions producing work that neither could have produced alone. Deleuze described the method as "writing between the two."
-
-Deleuze suffered from a respiratory illness that worsened through the 1980s and 1990s. He committed suicide on 4 November 1995 in Paris.
-
-The reception has been split along disciplinary lines. In continental philosophy, Deleuze is a central figure — one of the most influential philosophers of the second half of the twentieth century. In analytic philosophy, he is largely ignored or dismissed as obscure.
+He thought of the history of philosophy as portrait painting. One makes a picture of a philosopher, but out of thoughts ([*ABC Primer*](#deleuze-parnet-1996), letter H).
 
 ---
 
-## Difference and repetition
+## First the difference
 
-Deleuze built a philosophy of difference — not difference as the negation of identity (A is different from B because it is not-B) but difference in itself, as a positive, productive force that is prior to identity. [*Difference and Repetition*](#deleuze-1968) (1968) argues that Western philosophy has subordinated difference to identity, treating it as secondary — the deviation from a type, the space between two things.
+There are two things, one thinks, and then one sees that they are different. Deleuze turns this round ([*Difference and Repetition*](#deleuze-1968), 1968). First there is a difference, and from it comes what we call a thing. The interpreters give lightning as an example ([Smith, Protevi and Voss](#smith-2022)). There is an electrical difference between the cloud and the ground, and out of this comes the flash.
 
-[*Différence et répétition*](#deleuze-1968) (1968) — Deleuze's doctoral thesis and his most sustained philosophical work. The argument:
+In philosophy, he finds, difference has always been subordinated to something else. Above all with [Hegel](/positioning/persons/h/hegel/): for him the greatest difference is contradiction. But two things contradict each other only if one is already thinking of something that is the same in both.
 
-Western metaphysics has understood difference through identity: a thing differs from another because it departs from a shared type. Difference is derivative — it presupposes the identity it departs from. Deleuze argues that this gets the order wrong. Difference is primary; identity is what emerges when differences are stabilised, repeated, and recognised. The "I" is not a substance that then encounters differences; it is constituted through the differences that flow through it.
+It is the same with repetition. When something comes back, what comes back is not the same. And what about me? From Hume he has the thought that I am a habit: "the habit of saying 'I'" ([IEP](https://iep.utm.edu/gilles-deleuze/)).
 
-**Repetition** is not the return of the same. Genuine repetition produces difference — each repetition of a pattern modifies it, because the context has changed. The eternal return (Nietzsche) is the return of difference, not of identity: what returns is the capacity for difference, not the same thing again. Deleuze reads this as an ontological principle: being is becoming; identity is the stabilisation of a differential process.
-
-The philosophical targets are [Hegel](/positioning/persons/h/hegel/) (who subordinates difference to dialectical negation — difference as the "not" that drives synthesis) and the Platonic tradition (which subordinates copies to originals). Deleuze's alternative: a "philosophy of immanence" in which everything operates on a single plane, without transcendent organising principles, without original-and-copy hierarchies, without negation as the motor of change. The move connects to Bergson's duration (continuous qualitative change), to Nietzsche's eternal return, and to Spinoza's immanence.
-
-[*The Logic of Sense*](#deleuze-1969) (1969) followed, on events, sense, and the Stoic philosophy of the surface.
+**The virtual.** What do all the colours have in common? One can take away what makes red red and blue blue. Then only an empty word remains. Or one can gather them all in one point with a lens. Then there is white light, and all of them are in it. This is an image of Bergson's, and Deleuze took it over in an article of 1956 ([Smith, Protevi and Voss](#smith-2022)). What is only possible does not exist yet. The virtual is different. It is there, but not yet spread out. And what comes out of it need not resemble it.
 
 ---
 
-## The rhizome, assemblages, and the Guattari collaboration
+## Wanting a dress
 
-With Guattari, Deleuze extended the philosophy into politics, [psychoanalysis](/positioning/subjects/p/psychoanalysis/), and social theory in [*Anti-Oedipus*](#deleuze-1972) (1972) and [*A Thousand Plateaus*](#deleuze-1980) (1980) — works that introduced the concepts of the rhizome, assemblage, deterritorialisation, and the body without organs. [*Anti-Oedipus*](#deleuze-1972) carries desiring-production and the critique of Oedipal psychoanalysis.
+A woman wants a dress. Does she want only the dress? She wants the whole into which it belongs, her own life. One never desires one single thing. One always desires a whole arrangement, says Deleuze. In French he calls it *agencement*, and in English it has become *assemblage*. So desire is not a lack. It builds something.
 
-[*Mille Plateaux*](#deleuze-1980) (*A Thousand Plateaus*, 1980, with Guattari) introduces the concepts that have been most widely adopted outside philosophy:
+This goes against [Freud](/positioning/persons/f/freud/). The unconscious is not a theatre in which Oedipus is always being played. It is a factory ([*Anti-Oedipus*](#deleuze-1972), 1972; told in the [*ABC Primer*](#deleuze-parnet-1996), letter D).
 
-**The rhizome.** Against the tree model (hierarchical, branching, rooted), the rhizome is a network without a centre — any point can connect to any other, and the structure has no beginning, no end, and no hierarchy. The rhizome is not a metaphor for a particular kind of thing; it is a model of organisation that can be applied to biological, social, linguistic, and conceptual systems. Deleuze and Guattari contrast "arborescent" thinking (tree-like, classificatory, hierarchical) with "rhizomatic" thinking (networked, connective, non-hierarchical).
-
-**Assemblages** (*agencements*). A configuration of heterogeneous elements — bodies, machines, statements, territories — that functions as a whole without being unified by a single principle. An assemblage is not an organism (which has an internal organising principle) and not a mechanism (which has a designer); it is a temporary, contingent coming-together of components that produces effects irreducible to any one component. The concept has been widely adopted in social theory, geography, science studies, and political ecology.
-
-**Deterritorialisation and reterritorialisation.** Processes by which assemblages break apart (deterritorialisation) and reconfigure (reterritorialisation). The movement is continuous: every configuration is a temporary stabilisation of forces that are always capable of recombining differently.
-
-**What is philosophy?** [*Qu'est-ce que la philosophie?*](#deleuze-1991) (with Guattari, 1991; *What Is Philosophy?*, 1994) places philosophy, in the [*Stanford Encyclopedia of Philosophy*'s summary](#smith-2022), "in relation to science and art, all three being modes of thought, with no subordination among them": philosophy creates concepts, science creates functions on a plane of reference, and art creates "a bloc of sensation".
+**A corner of one's own.** One comes into a strange room and looks for the place where one feels best. That is one's *territory*. Animals mark theirs with colours, with song, with how they hold themselves. But nobody has a territory without also having a way out of it. And whoever leaves it looks for one somewhere else.
 
 ---
 
-## Where Deleuze stops
+## The wasp and the orchid
 
-The philosophy of difference has been criticised for its resistance to critical evaluation. If identity is always derivative and difference is always primary, it becomes difficult to say when one configuration is better than another. [Alain Badiou](#badiou-1997) — Deleuze's most sustained philosophical critic — argued that Deleuze's philosophy of difference is ultimately a philosophy of the One disguised as a philosophy of the Many: the single plane of immanence, the univocity of being, is itself a totalising principle that absorbs all differences into a single ontological register.
+A tree has a trunk, and everything on it branches off in order. Some plants have a stem under the ground instead. It grows sideways, and any point can join up with any other. Deleuze and Guattari call this a *rhizome* ([*A Thousand Plateaus*](#deleuze-1980), 1980). Not everything that belongs together has a common root.
 
-[Peter Hallward](#hallward-2006) has argued that Deleuze's philosophy, taken to its conclusions, is a philosophy of "creation" that has no adequate account of situated, embodied, political action — that the emphasis on flows, becomings, and virtual potentials leaves the actual and the concrete undertheorised.
+There is an orchid that looks like a wasp. The wasp settles on it and carries its pollen away. One of them does not descend from the other, and yet they have become something together. Such a link Deleuze calls a bridge. From descent, he says in a [seminar](#deleuze-1975), one never gets one.
+
+---
+
+## What does a philosopher do?
+
+He makes concepts. They do not hang ready-made in the sky, so that one would only have to fetch them down. A film-maker makes pictures that move and last. A scientist makes functions. None of them stands above the others ([lecture of 1987](#deleuze-1987); [*What Is Philosophy?*](#deleuze-1991), 1991).
+
+One does not begin to think of one's own accord either. Something must force us to it ([1968](#deleuze-1968)).
+
+**The idiot.** In Dostoevsky's novels somebody is caught in an emergency. He has to go at once. Then he stops. There is a question that is more urgent still. Only he does not know which. This figure Deleuze calls the *idiot*. In Kurosawa's film the seven samurai have a village to defend, and all the while another question troubles them: what is a samurai ([1987](#deleuze-1987))?
+
+**The arts.** He wrote two books on [the cinema](#deleuze-1983) (1983, 1985). Before the war one sees in a film what somebody does, and from this one knows that time is passing. After the war there are films in which one sees time itself. On Leibniz he wrote a book about [the fold](#deleuze-1988). Surfers wrote to him that this was how they lived, in the fold of the wave ([*ABC Primer*](#deleuze-parnet-1996), letter C).
+
+**Everything happens.** The Great Pyramid too is an event. So [Alfred North Whitehead](/positioning/persons/w/whitehead/) says, and Deleuze agrees ([seminar on Whitehead](#deleuze-1987-whitehead)). Not only that it was built. That it is standing there is also something that happens.
+
+---
+
+## Critics
+
+**In the end only the One.** He wants to think the many, objected [Alain Badiou](#badiou-1997) (1997). But with him every single thing is only an expression of one Being that lies behind it. For the many one needs mathematics. According to [Jon Roffe](#roffe-2012) (2012) Badiou makes the single things too passive, as if they were a mere surface.
+
+**Out of the world.** His thinking always looks for the way out, wrote [Peter Hallward](#hallward-2006) (2006), and whoever wants to change this world can do little with it. [John Protevi](#protevi-2007) (2007) answers that Hallward leaves out what lies between the virtual and the finished thing: how an embryo comes about, or a storm. This is what Deleuze writes about, and it happens in this world.
 
 ---
 
 ## References
 
 - <span id="badiou-1997"></span>**[Badiou, Alain](https://en.wikipedia.org/wiki/Alain_Badiou)** (1997). *Deleuze: La clameur de l'Être*. Paris: Hachette. English: *Deleuze: The Clamor of Being*, tr. Louise Burchill. Minneapolis: University of Minnesota Press, 2000.
+- <span id="deleuze-1966"></span>**Deleuze, Gilles** (1966). *Le Bergsonisme*. Paris: Presses Universitaires de France. English: *Bergsonism*, tr. Hugh Tomlinson and Barbara Habberjam. New York: Zone Books, 1988.
 - <span id="deleuze-1968"></span>**Deleuze, Gilles** (1968). *Différence et répétition*. Paris: Presses Universitaires de France. English: *Difference and Repetition*, tr. Paul Patton. New York: Columbia University Press, 1994.
-- <span id="deleuze-1969"></span>**Deleuze, Gilles** (1969). *Logique du sens*. Paris: Éditions de Minuit. English: *The Logic of Sense*, tr. Mark Lester with Charles Stivale, ed. Constantin V. Boundas. New York: Columbia University Press, 1990.
 - <span id="deleuze-1972"></span>**Deleuze, Gilles** and [Félix Guattari](https://en.wikipedia.org/wiki/F%C3%A9lix_Guattari) (1972). *L'Anti-Œdipe: Capitalisme et schizophrénie 1*. Paris: Éditions de Minuit. English: *Anti-Oedipus: Capitalism and Schizophrenia*, tr. Robert Hurley, Mark Seem and Helen R. Lane. New York: Viking, 1977.
+- <span id="deleuze-1975"></span>**Deleuze, Gilles** (1975). [Seminar of 18 November 1975](https://deleuze.cla.purdue.edu/wp-content/uploads/2023/02/1975-I-1-Il-Senso-in-Meno-01a-English-Update_1.pdf). The Deleuze Seminars, Purdue University.
 - <span id="deleuze-1980"></span>**Deleuze, Gilles** and [Félix Guattari](https://en.wikipedia.org/wiki/F%C3%A9lix_Guattari) (1980). *Mille plateaux: Capitalisme et schizophrénie 2*. Paris: Éditions de Minuit. English: *A Thousand Plateaus: Capitalism and Schizophrenia*, tr. Brian Massumi. Minneapolis: University of Minnesota Press, 1987.
+- <span id="deleuze-1983"></span>**Deleuze, Gilles** (1983). *Cinéma 1: L'image-mouvement*. English: *Cinema 1: The Movement-Image*, tr. Hugh Tomlinson and Barbara Habberjam. Minneapolis: University of Minnesota Press, 1986.
+- <span id="deleuze-1987"></span>**Deleuze, Gilles** (1987). [What is a creative act?](https://deleuze.cla.purdue.edu/seminar/what-is-a-creative-act-17-march-1987) Lecture, 17 March 1987. The Deleuze Seminars, Purdue University.
+- <span id="deleuze-1987-whitehead"></span>**Deleuze, Gilles** (1987). [Seminar of 10 March 1987, on Leibniz and Whitehead](https://deleuze.cla.purdue.edu/wp-content/uploads/2019/12/12a-GD-Leibniz10March1987-English-Revision-2024-1.pdf). The Deleuze Seminars, Purdue University.
 - <span id="deleuze-1988"></span>**Deleuze, Gilles** (1988). *Le Pli: Leibniz et le baroque*. Paris: Éditions de Minuit. English: *The Fold: Leibniz and the Baroque*, tr. Tom Conley. Minneapolis: University of Minnesota Press, 1993.
 - <span id="deleuze-1991"></span>**Deleuze, Gilles** and [Félix Guattari](https://en.wikipedia.org/wiki/F%C3%A9lix_Guattari) (1991). *Qu'est-ce que la philosophie?* Paris: Éditions de Minuit. English: *What Is Philosophy?*, tr. Hugh Tomlinson and Graham Burchell. New York: Columbia University Press, 1994.
+- <span id="deleuze-parnet-1996"></span>**Deleuze, Gilles** and [Claire Parnet](https://en.wikipedia.org/wiki/Claire_Parnet) (1996). [*L'Abécédaire de Gilles Deleuze*](https://deleuze.cla.purdue.edu/lecture/lecture-recording-1-f/), dir. Pierre-André Boutang, recorded from December 1988. English: *ABC Primer*, tr. Charles J. Stivale. The Deleuze Seminars, Purdue University.
 - <span id="hallward-2006"></span>**[Hallward, Peter](https://en.wikipedia.org/wiki/Peter_Hallward)** (2006). *Out of This World: Deleuze and the Philosophy of Creation*. London: Verso.
+- <span id="protevi-2007"></span>**[Protevi, John](https://en.wikipedia.org/wiki/John_Protevi)** (2007). [Review of *Out of This World*](https://ndpr.nd.edu/reviews/out-of-this-world-deleuze-and-the-philosophy-of-creation/). *Notre Dame Philosophical Reviews*, 3 August 2007.
+- <span id="roffe-2012"></span>**Roffe, Jon** (2012). *Badiou's Deleuze*. Montreal: McGill-Queen's University Press.
 - <span id="smith-2022"></span>**Smith, Daniel**, [John Protevi](https://en.wikipedia.org/wiki/John_Protevi) and Daniela Voss (2022). [Gilles Deleuze](https://plato.stanford.edu/entries/deleuze/). *Stanford Encyclopedia of Philosophy* (first published 23 May 2008; substantive revision 3 June 2022).
 
 ---
 
-See also: [Whitehead](/positioning/persons/w/whitehead/) · [Process philosophy](/positioning/subjects/p/process-philosophy/) · [Structuralism](/positioning/subjects/s/structuralism/) · [Philosophy of organism](/positioning/subjects/p/philosophy-of-organism/)
+See also: [Process philosophy](/positioning/subjects/p/process-philosophy/)

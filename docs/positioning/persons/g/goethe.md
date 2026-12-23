@@ -1,37 +1,63 @@
 ---
 layout: default
-lastmod: 2026-10-27
+lastmod: 2026-12-23
 title: "Johann Wolfgang von Goethe (1749–1832)"
-description: "German poet, dramatist and natural scientist: Weimar Classicism and Faust, the morphology of living form, the Theory of Colours, experiment as mediator."
+description: "Goethe on nature and art: forms that never stand still, an idea one can see, colours between light and dark, and the symbol."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Goethe
 
 # Johann Wolfgang von Goethe (1749–1832)
 
-Johann Wolfgang von Goethe, the poet, dramatist and natural scientist of *Faust* and the *Theory of Colours*, was born on 28 August 1749 in the Free Imperial City of Frankfurt am Main, into a prosperous patrician family. He studied law at Leipzig and Strasbourg, where his meeting with [Herder](https://plato.stanford.edu/entries/herder/) awakened him to folk poetry, Shakespeare, and the gathering *Sturm und Drang*. Early fame came with the drama *Götz von Berlichingen* (1773) and, overwhelmingly, the novel [*The Sorrows of Young Werther*](#goethe-1774) (1774), which made him a European celebrity at twenty-five.
+[Johann Wolfgang von Goethe](https://iep.utm.edu/goethe/), the poet of *Faust* ([1808](#goethe-1808)), was born in Frankfurt in 1749. He studied law. In 1774 [*Werther*](#goethe-1774) made him famous. A year later he went to Weimar, where he sat on the duke's council, and he remained there. In 1784 he found in the human skull a small bone that people had thought only animals had. From 1786 to 1788 he was in Italy. He wrote on plants and on colours, and brought out notebooks on the study of forms. From 1794 he worked with [Friedrich Schiller](/positioning/persons/s/schiller/). He died in Weimar in 1832. This page is about his thoughts on nature and on art.
 
-In 1775 the young Duke Carl August invited him to Weimar, the small ducal court that would be his home for the rest of his life. He entered its government, joining the privy council in 1776 and taking on real administrative burdens — the reopening of the Ilmenau silver mines, the war commission, mines and roads, and for a time the duchy's finances. He was ennobled in 1782, which added the "von" to his name. The pressure of office and a longing for the south sent him on the transformative Italian journey of 1786–88. Back in Weimar he turned increasingly to science and to the great literary projects of his maturity, presiding for decades as the presiding genius of German letters until his death on 22 March 1832.
+---
 
-## The literary work
+## Nothing stands still
 
-Goethe's writing spans and partly defines the epochs of German literature. The *Sturm und Drang* of *Werther* gave way, after Italy, to the restrained, classical ideal of *Weimar Classicism*, the movement he shaped together with [Schiller](/positioning/persons/s/schiller/). Their alliance, from 1794 until Schiller's death in 1805, was the most productive friendship in German letters: Schiller edited the journal *Die Horen*, the two co-wrote the satirical *Xenien*, and each drove the other's work. It began with a conversation that became famous in [Goethe's telling](#goethe-1817) — Goethe described his idea of the archetypal plant, and Schiller objected, "that is not an experience, that is an idea," to which Goethe replied that it pleased him greatly to have ideas without knowing it, and to see them with his own eyes. The exchange marks the difference between them: the idealist for whom the archetype is a construction of mind, and Goethe for whom it is something seen.
+In German one says *Gestalt* for a form. In this one leaves out that it moves, says Goethe. With living things nothing stands still. Hardly has something formed when it is already being transformed. So he prefers to say *Bildung*. This means both, what has been formed and the forming. Whoever wants to look at it must himself remain mobile ([1817](#goethe-1817b)). The study of such forms he calls *morphology*.
 
-[*Wilhelm Meister's Apprenticeship*](#goethe-1795) (1795–96) founded the German *Bildungsroman*, the novel of formation. [*Elective Affinities*](#goethe-1809) (1809) took its title and its disquieting structure from chemistry. The [*West-Eastern Divan*](#goethe-1819) (1819), the late cycle after Hafez, answered Persian poetry. Above all there is [*Faust*](#goethe-1808), written across sixty years: Part One, the tragedy of Gretchen and the pact, published in 1808; Part Two, a vast symbolic panorama completed in his final year and published posthumously in 1832. The legend of the man who would know and experience everything was the natural vessel for a life that had tried to.
+**One organ.** In a double rose there are petals where stamens ought to be. In some roses a new stem with leaves grows up out of the middle of the flower. What does this show? Leaf, sepal, petal and stamen are one and the same organ, says Goethe ([*The Metamorphosis of Plants*](#goethe-1790), 1790). It spreads out and it draws together again. *Leaf* is only a makeshift word for it. One could just as well say that a petal is a stamen that has spread out.
 
-## The science
+In the garden at Padua he had seen a palm. Its lowest leaves were quite simple. Higher up they were more and more divided. He had in mind an archetypal plant, the *Urpflanze*. In Sicily he saw that all the parts of plants are at bottom the same. With this model, he wrote in 1787, one could go on inventing plants for ever, even ones that do not exist ([IEP](https://iep.utm.edu/goethe/)).
 
-Goethe insisted that his scientific work mattered as much as his poetry, and it proceeds from the same instinct: to grasp the living whole as it presents itself, not to resolve it into parts and forces. The range of his work is not a list of hobbies but a single cast of mind: across poetry, drama, the novel, botany, anatomy, and optics, he pursued one question — how living form arises and transforms — and answered it always by attending to the concrete particular until the universal showed through it, never by abstraction from above. He coined and made current the term *morphology*, the study of form and its transformations. In [*The Metamorphosis of Plants*](#goethe-1790) (1790) he argued that the parts of a flowering plant — cotyledon, leaf, sepal, petal, stamen — are successive transformations of a single organ, the leaf, and behind them stands the *Urpflanze*, the archetypal plant, the form of which every actual plant is a variation. In comparative anatomy he argued (1784) that the human jaw possesses the intermaxillary bone found in other mammals — not the first to note it, but the first to make it an argument for the morphological continuity of human and animal form.
+---
 
-His short essay ["Der Versuch als Vermittler von Objekt und Subjekt"](#goethe-1823) (The Experiment as Mediator between Object and Subject, written probably in 1792) states the method. The inquirer is to observe "die Gegenstände der Natur an sich selbst und in ihren Verhältnissen untereinander", the objects of nature in themselves and in their relations to one another, and take the measure "nicht aus sich, sondern aus dem Kreise der Dinge … die er beobachtet", not from himself but from the circle of things he observes. "Da alles in der Natur … in einer ewigen Wirkung und Gegenwirkung sind, so kann man von einem jeden Phänomene sagen, daß es mit unzähligen andern in Verbindung stehe", since everything in nature is in an eternal action and counteraction, every phenomenon stands in connection with countless others; so "Die Vermannigfaltigung eines jeden einzelnen Versuches ist also die eigentliche Pflicht eines Naturforschers", varying each single experiment is the natural inquirer's real duty. The work is shared: a science "ist … eine so große Masse, daß sie viele Menschen trägt, wenn sie gleich kein Mensch tragen kann", so great a mass that it carries many people, though no one person can carry it (English rendered from the German).
+## An idea that one can see
 
-His most contested work was the [*Theory of Colours*](#goethe-1810) (1810). Against [Newton](/positioning/persons/n/newton/), who had analysed white light into a spectrum of components, Goethe held that colour arises from the polarity of light and darkness and their meeting at boundaries, and he built his account from the phenomena of perception — coloured shadows, afterimages, the colours seen through a prism. As physics it was rejected; as a phenomenology of perceived colour it was lasting, valued by Schopenhauer, Turner, Helmholtz, and later Wittgenstein. The episode is the whole of Goethe's science in miniature: a qualitative, observer-involving study of appearances, set against the quantitative science that was winning. He distrusted mathematics in natural inquiry. His name for his method was *delicate empiricism* (*zarte Empirie*) — a long, patient intimacy with the phenomena until the *Urphänomen*, the archetypal phenomenon, shows itself within them rather than as a hidden cause behind them; and he took *polarity* and *intensification* (*Steigerung*) to be the two formative movements running through all of nature.
+In 1794 he was talking with Schiller. He drew a symbolic plant for him with a few strokes. Schiller shook his head. "That is not an experience, that is an idea." Goethe was annoyed. Then he said that he was glad to have ideas without knowing it, and even to see them with his eyes ([1817](#goethe-1817)).
 
-## Philosophy and its afterlife
+For Schiller no experience can ever match an idea. Then there must be something between the two that joins them, thought Goethe.
 
-Goethe wrote no philosophy, but he stood in close relation to the philosophy of his time. His lifelong reading of [Spinoza](/positioning/persons/s/spinoza/) grounded a pantheism — God and nature as one — that placed him near the centre of the *Pantheismusstreit*, the dispute over Spinozism that [Jacobi](#jacobi-1785) ignited in the 1780s. In [Kant](#kant-1790)'s *Critique of Judgment* he found his own thought reflected, especially the idea of an intuitive understanding that would grasp the whole and the part together; what Kant held to be merely conceivable for human minds, Goethe claimed to practise. He helped bring [Schelling](https://en.wikipedia.org/wiki/Friedrich_Wilhelm_Joseph_Schelling) to Jena, and his concept of metamorphosis fed Schelling's philosophy of nature. With Hegel relations were cordial but cooler — Goethe admired the man and distrusted the system. From his late self-reflection comes the idea of the *daemonic*, the contradictory, non-rational force that concentrates in certain lives and that he found neither divine nor diabolical but irreducibly its own.
+**One experiment is not enough.** One makes an experiment, and it fits what one had thought all along. This is just when one should be careful, he writes ([1792, printed 1823](#goethe-1823)). A single experiment proves nothing by itself. One must vary it, a little each time, until a whole series stands there. Then one has an experience of a higher kind. One should proceed as if one had to give an account of it to the strictest geometer.
 
-The deepest philosophical afterlife came through [Cassirer](/positioning/persons/c/cassirer/), who returned to Goethe throughout his career and took him as the exemplar of a non-mechanistic, morphological understanding of nature. Cassirer read Goethe's *Urphänomen* as a kind of symbolic intuition — the universal grasped in and through the particular form — and folded it into the philosophy of symbolic forms.
+---
+
+## Colours
+
+Smoke in front of something dark is blue. In front of a light it is yellow or reddish. It is the same with the sky. By day we see the darkness behind it through the bright air, and it is blue. In the evening we see the sun through it, and it is red. Colours arise where light and dark meet, says Goethe. They are deeds of light, what it does and what it suffers ([*Theory of Colours*](#goethe-1810), 1810).
+
+The eye takes part. At an inn a girl was standing before him with a white face, black hair and a scarlet bodice. When she went away he saw on the white wall a black face in a bright glow, and the dress was sea-green.
+
+[Isaac Newton](/positioning/persons/n/newton/) had taught that white light is composed of all the colours. Goethe looked through a prism at a white wall and expected to see them. The wall remained white. Only where something dark stood beside something light was there colour ([Helmholtz](#helmholtz-1853) tells it).
+
+He kept mathematics out of this work. It is a noble tool, he says, but it has done harm to physics where it did not belong.
+
+**Do not look behind.** One goes back from the many cases to a simple one, in which one sees how it is. This is the *primal phenomenon*, and there one should stop. "Only do not look for anything behind the phenomena. They themselves are the teaching" ([*Maxims*](#goethe-maximen)). For him there is a way of looking that is so close to the thing that it is already theory. Whenever we look attentively we are already thinking too. One should only know that one is doing it.
+
+---
+
+## The symbol
+
+One can write a poem in two ways. One has a thought and looks for an example of it. This is *allegory*. One can say completely what it means. Or one sees something single, and in it one sees everything, perhaps without noticing it. This is poetry. In a true *symbol* something single stands for something more general, not as a dream or a shadow. For a moment, and alive, it shows what cannot be fathomed. One never comes to an end with it ([*Maxims*](#goethe-maximen)).
+
+---
+
+## Critics
+
+**Behind the scenes.** The physicist [Hermann von Helmholtz](#helmholtz-1853) (1853) admired what Goethe had done for the study of plants and bones: he had seen that the animals have one plan, and that the parts of a plant change into one another. But *leaf* means very little if it can be everything.
+
+With the colours, says Helmholtz, he was wrong. Newton can explain why the wall remains white: there the spectra lie on top of one another, and only at the edge does something stick out. Goethe wanted to save the belief that our senses show us the truth directly. But whoever wants to explain something must go behind what he sees, to forces that nobody sees. The physicist wants to see the levers and ropes behind the stage.
 
 ---
 
@@ -39,16 +65,14 @@ The deepest philosophical afterlife came through [Cassirer](/positioning/persons
 
 - <span id="goethe-1774"></span>**Goethe, Johann Wolfgang von** (1774). [*Die Leiden des jungen Werthers*](https://archive.org/details/11278172bsb). Leipzig: Weygand. English: *The Sorrows of Young Werther*.
 - <span id="goethe-1790"></span>**Goethe, Johann Wolfgang von** (1790). [*Versuch die Metamorphose der Pflanzen zu erklären*](https://archive.org/details/versuchdiemetam00goetgoog). Gotha: Carl Wilhelm Ettinger. English: *The Metamorphosis of Plants*.
-- <span id="goethe-1795"></span>**Goethe, Johann Wolfgang von** (1795–96). *Wilhelm Meisters Lehrjahre*, 4 vols ([vol. 1](https://archive.org/details/bub_gb_QLBeAAAAcAAJ)). Berlin: Johann Friedrich Unger. English: *Wilhelm Meister's Apprenticeship*.
 - <span id="goethe-1808"></span>**Goethe, Johann Wolfgang von** (1808). [*Faust: Eine Tragödie*](https://archive.org/details/00088087bsb). Tübingen: Cotta. Part Two: *Faust. Der Tragödie zweyter Theil*, in *Nachgelassene Werke*, vol. 1. Stuttgart and Tübingen: Cotta, 1832.
-- <span id="goethe-1809"></span>**Goethe, Johann Wolfgang von** (1809). *Die Wahlverwandtschaften*, 2 vols ([vol. 1](https://archive.org/details/11939333bsb)). Tübingen: Cotta. English: *Elective Affinities*.
-- <span id="goethe-1810"></span>**Goethe, Johann Wolfgang von** (1810). [*Zur Farbenlehre*](https://archive.org/details/gri_c00233125012873531), 2 vols. Tübingen: Cotta. English: *Theory of Colours*.
+- <span id="goethe-1810"></span>**Goethe, Johann Wolfgang von** (1810). *Zur Farbenlehre*, 2 vols ([vol. 1](https://archive.org/details/10857915bsb), [vol. 2](https://archive.org/details/11940328bsb)). Tübingen: Cotta. Quoted from [*Theory of Colours*](https://www.gutenberg.org/ebooks/50572), tr. Charles Lock Eastlake. London: John Murray, 1840.
 - <span id="goethe-1817"></span>**Goethe, Johann Wolfgang von** (1817). Glückliches Ereigniß. In [*Zur Naturwissenschaft überhaupt, besonders zur Morphologie*, vol. 1, no. 1](https://archive.org/details/10858632bsb). Stuttgart and Tübingen: Cotta.
-- <span id="goethe-1819"></span>**Goethe, Johann Wolfgang von** (1819). *West-oestlicher Divan*. Stuttgart: Cotta. English: *West-Eastern Divan*.
+- <span id="goethe-1817b"></span>**Goethe, Johann Wolfgang von** (1817). [Die Absicht eingeleitet](http://www.zeno.org/Literatur/M/Goethe,+Johann+Wolfgang/Naturwissenschaftliche+Schriften/Morphologie/Die+Absicht+eingeleitet). In *Zur Naturwissenschaft überhaupt, besonders zur Morphologie*, vol. 1, no. 1. Stuttgart and Tübingen: Cotta.
 - <span id="goethe-1823"></span>**Goethe, Johann Wolfgang von** (1823). Der Versuch als Vermittler von Object und Subject. In [*Zur Naturwissenschaft überhaupt, besonders zur Morphologie*, vol. 2, no. 1](https://archive.org/details/11846257bsb). Stuttgart and Tübingen: Cotta.
-- <span id="jacobi-1785"></span>**[Jacobi, Friedrich Heinrich](https://en.wikipedia.org/wiki/Friedrich_Heinrich_Jacobi)** (1785). *Über die Lehre des Spinoza in Briefen an den Herrn Moses Mendelssohn*. Breslau: Gottlieb Löwe.
-- <span id="kant-1790"></span>**[Kant, Immanuel](/positioning/persons/k/kant/)** (1790). [*Critik der Urtheilskraft*](https://archive.org/details/11273291bsb). Berlin and Libau: Lagarde und Friederich. Quoted from [*Kant's Critique of Judgement*](https://www.gutenberg.org/ebooks/48433), tr. J. H. Bernard, 2nd edition. London: Macmillan, 1914.
+- <span id="goethe-maximen"></span>**Goethe, Johann Wolfgang von**. [*Maximen und Reflexionen*](http://www.zeno.org/Literatur/M/Goethe,+Johann+Wolfgang/Aphorismen+und+Aufzeichnungen/Maximen+und+Reflexionen). Collected after his death.
+- <span id="helmholtz-1853"></span>**[Helmholtz, Hermann von](https://en.wikipedia.org/wiki/Hermann_von_Helmholtz)** (1853). On Goethe's scientific researches. Lecture, Königsberg, tr. H. W. Eve, in [*Popular Lectures on Scientific Subjects*](https://archive.org/details/popularlectureso00helmuoft), tr. E. Atkinson, 33–60. London: Longmans, Green, 1885.
 
 ---
 
-See also: [Symbolic forms](/positioning/subjects/s/symbolic-forms/) · [German idealism](/positioning/subjects/g/german-idealism/) · [Schelling](https://en.wikipedia.org/wiki/Friedrich_Wilhelm_Joseph_Schelling)
+See also: [Schiller](/positioning/persons/s/schiller/) · [Newton](/positioning/persons/n/newton/)

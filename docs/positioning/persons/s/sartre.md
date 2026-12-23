@@ -1,46 +1,83 @@
 ---
 layout: default
-lastmod: 2026-11-20
+lastmod: 2026-12-23
 title: "Jean-Paul Sartre (1905–1980)"
-description: "Sartre took phenomenology into existentialism — radical freedom, consciousness as pure intentionality, existence before essence."
+description: "Jean-Paul Sartre, philosopher: running after a tram, the waiter, no plan for a human being, the keyhole and the queue at the bus stop."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Sartre
 
 # Jean-Paul Sartre (1905–1980)
 
-[Jean-Paul Sartre](https://plato.stanford.edu/entries/sartre/), the philosopher, novelist, playwright and political activist, studied at the École Normale Supérieure. He encountered [Husserl](/positioning/persons/h/husserl/)'s [phenomenology](/positioning/subjects/p/phenomenology/) through Raymond Aron in a Berlin café in 1933, and spent a year in Berlin studying it. He reread [Martin Heidegger](/positioning/persons/h/heidegger/) in the late 1930s, and Heidegger's *Dasein* became the "human reality" of [*Being and Nothingness*](#sartre-1943). He served in the French army, was captured and held as a prisoner of war, returned to Paris and wrote prolifically under the Occupation. He published *Being and Nothingness* in 1943. He co-founded *Les Temps modernes* with [Merleau-Ponty](/positioning/persons/m/merleau-ponty/) in 1945 — their friendship and intellectual partnership defined post-war French philosophy until their public break in the early 1950s over politics. He was awarded the Nobel Prize in Literature in 1964; he refused it. He was politically engaged throughout — resistance, Marxism, anti-colonialism, the 1968 student movements — in a way that made philosophy inseparable from public life. [*Nausea*](#sartre-1938) (1938), the novel, treats contingency, the absurdity of existence.
+[Jean-Paul Sartre](https://plato.stanford.edu/entries/sartre/) was born in 1905 and studied at the École Normale Supérieure in Paris. In the final examination for teachers of philosophy he came first in 1929 and Simone de [Beauvoir](/positioning/persons/b/beauvoir/) second. He taught at schools and never at a university. Around the turn of 1932/33 his friend Raymond Aron told him about phenomenology, over an apricot cocktail in a Paris bar. He then studied it for a year in Berlin. In the war he was a prisoner for some months. He wrote novels and plays as well, and in 1945 he founded the journal *Les Temps modernes* with Beauvoir and [Maurice Merleau-Ponty](/positioning/persons/m/merleau-ponty/). In 1964 he refused the Nobel Prize. He died in 1980.
 
 ---
 
-## Key concepts
+## Running after the tram
 
-**Existence precedes essence.** The founding claim of existentialism. There is no human nature that defines us in advance — we exist first, and make ourselves through our choices. "Man is nothing else but what he makes of himself." This reverses the classical picture where essence (what a thing is) precedes existence (that it is). [*Existentialism Is a Humanism*](#sartre-1946) ascribed the thesis to Heidegger as well, who answered in the [*Letter on Humanism*](#heidegger-1947) (1947) that reversing a metaphysical statement leaves it metaphysical.
+I am running after a tram. What is there in my consciousness? The tram, that I must catch. *I* am not there. I come in only when I think about it afterwards. So there is no owner sitting inside consciousness, writes Sartre ([1936](#sartre-1936)). The I is something in the world, just as other people are.
 
-**Consciousness as nothingness.** Consciousness is not a thing — it is a "no-thing," pure intentionality directed outward. It has no content of its own, no fixed nature, no substance. It is always consciousness *of* something, and what it is not is what defines it. Sartre calls this the *for-itself* (*pour-soi*) — in contrast to the *in-itself* (*en-soi*), the mode of being of things that simply are what they are.
+**Pierre is not here.** I have an appointment with Pierre in a café. I come in and look round, and he is not there. This belongs to the whole room now. The Duke of Wellington is not there either. But this I only think. Nobody was waiting for him. So *not* comes into the world through beings that expect something ([*Being and Nothingness*](#sartre-1943), 1943).
 
-**Radical freedom.** We are "condemned to be free." There is no escape from choice — even refusing to choose is a choice. Freedom is not a property we have but the structure of consciousness itself. This applies in all circumstances, including extreme ones: Sartre argued that even a prisoner retains the freedom of how to face imprisonment.
-
-**Bad faith (*mauvaise foi*).** The attempt to deny one's own freedom by pretending to be a fixed thing — a waiter who is nothing but a waiter, a coward who claims they cannot help it. Bad faith is self-deception about the structure of one's own consciousness: treating the for-itself as if it were an in-itself.
-
-**The look (*le regard*).** The other's gaze transforms me from a free subject into an object. Against Husserl he holds that a connection of knowledge cannot reach the other: "Husserl can not escape solipsism any more than Kant could". The other is met, not constructed — "We encounter the Other; we do not constitute him" — and gives me an outside I cannot give myself: "the Other is the indispensable mediator between myself and me". "Conflict is the original meaning of being-for-others", each consciousness trying to make the other into an object while remaining a subject, and the experience of a "we" is "a purely subjective impression which engages only me" ([tr. Barnes](#sartre-1943)). The play [*Huis Clos*](#sartre-1944) (1944) puts it in a line: "Hell is other people". This is where Sartre and Merleau-Ponty diverge most sharply — for Merleau-Ponty, the encounter with the other runs through the body and through dialogue, not conflict.
-
-**Commitment (*engagement*).** Philosophy is not contemplation — it is action. In [*Search for a Method*](#sartre-1957) (in English also *The Problem of Method*): "Every philosophy is practical, even the one which at first sight appears to be the most contemplative [. . . Every philosophy is] a social and political weapon" (as the *Internet Encyclopedia of Philosophy* quotes it). The intellectual must be engaged in the political struggles of their time. Sartre lived this more completely than any philosopher of his generation, at the cost of positions that have not aged well (his defence of Soviet communism in the early 1950s, his later Maoist sympathies). The [*Critique of Dialectical Reason*](#sartre-1960) (1960) turns to Marxism: history, groups, seriality.
+A thing is simply what it is. Sartre calls this the *in-itself*. With consciousness it is otherwise. It is never finished. It is not yet what it is going to be, and no longer only what it was. This is the *for-itself*.
 
 ---
 
-## The divergence with Merleau-Ponty
+## The waiter
 
-Sartre and Merleau-Ponty started from the same place — Husserl's phenomenology, the same journal, the same post-war moment — and ended in fundamentally different positions. For Sartre, consciousness is translucent, free, and opposed to the body's inertia. For Merleau-Ponty, consciousness is embodied, ambiguous, and woven into the world. Sartre's subject is alone with its freedom; Merleau-Ponty's subject is already entangled with others through the body. Their break in the early 1950s was political on the surface but philosophical underneath.
+A waiter in a café moves a little too quickly, and bows a little too eagerly. He is playing. What is he playing at? At being a waiter. He would like to be one as a thing is a thing. But this he cannot. Of course he is a waiter and not a diplomat. But he is one only by making himself one.
+
+Everybody has something that is simply given: a body, a past, a job. And everybody can go beyond it. Whoever keeps to one of the two and hides the other from himself is in *bad faith*. How can one lie to oneself? [Sigmund Freud](/positioning/persons/f/freud/) says that something in us keeps the truth from us. But this something would have to know what it is keeping back, objects Sartre. So the riddle is only moved to another place.
+
+---
+
+## No plan
+
+Whoever makes a paper-knife knows beforehand what it is to be. First there is the idea, and then the knife. If God had made us, it would be so with us too. But for Sartre there is no God. So a human being is there first, and only afterwards does he become something, and it is what he makes of himself. *Existence precedes essence* ([lecture of 1945](#sartre-1946)).
+
+A student came to him during the war. His mother had only him. But he wanted to go to England and fight. What should he do? No rule can tell him. Even if he asks somebody for advice, he has already chosen whom he asks. "You are free, therefore choose", said Sartre.
+
+This does not mean that one gets what one wants. A rock is in the way only for somebody who wants to get past it. A prisoner cannot walk out. But how he stands to it is his affair. It would be quite wrong, he wrote in [1960](#sartre-1960), to take him to say that people are free in every situation. [Storm Heter](https://iep.utm.edu/sartre-p/) sees in this a change of mind.
+
+---
+
+## The keyhole
+
+I am looking through a keyhole. I am quite taken up with what is going on there. Then I hear steps in the corridor. Suddenly I am ashamed. Now I am somebody who is being seen, an eavesdropper. And what I am in the eyes of the other I do not have in my hands.
+
+How do I know that there are others at all? I do not have to infer it. The other *meets* me. But he takes my freedom from me, for he makes a thing of me, and I can only try to do the same with him. So at bottom conflict reigns between us, says the book of 1943. Two years later it sounds different. I need the other in order to know anything about myself.
+
+---
+
+## At the bus stop
+
+People are standing in the Place Saint-Germain and waiting for the bus. They stand beside one another, and nothing connects them but the bus. Each is one more in the queue. Much of our life together is like this, Sartre writes in the [*Critique of Dialectical Reason*](#sartre-1960) (1960). But sometimes it changes. When Paris was threatened in 1789, people who had been strangers were suddenly acting together, and each did it as if the others were himself. It does not last. If the group wants to go on, it becomes an institution.
+
+One cannot explain a person from his class alone, he thinks all the same. The poet Paul Valéry was an intellectual from the lower middle class. But not every intellectual from the lower middle class is Valéry ([1957](#sartre-1957)).
+
+---
+
+## Critics
+
+**Freedom does not begin at nought.** For Sartre I am either quite free or not at all, wrote [Merleau-Ponty](#merleau-ponty-1945) in 1945. But I always find myself already in the middle of a world that means something. I have habits, and they carry weight. This does not take freedom from me. It is only there that I can win it.
+
+**It was so in 1943.** Sartre describes how people lived under certain conditions and takes it for what a human being always is, wrote [Herbert Marcuse](/positioning/persons/m/marcuse/) ([1948](#marcuse-1948)). If even the victim of an executioner is still called free, the word has become a pretext.
+
+**The deeper question.** Sartre's humanism is one more metaphysical view, objected [Martin Heidegger](/positioning/persons/h/heidegger/) in his [*Letter on Humanism*](#heidegger-1947) (1947). It does not go back to the deeper question of what it means to be.
 
 ---
 
 ## References
 
 - <span id="heidegger-1947"></span>**[Heidegger, Martin](/positioning/persons/h/heidegger/)** (1947). *Platons Lehre von der Wahrheit. Mit einem Brief über den "Humanismus"*. Bern: Francke. English: "Letter on humanism", tr. Frank A. Capuzzi with J. Glenn Gray, in David Farrell Krell (ed.), *Basic Writings*. New York: Harper & Row, 1977.
-- <span id="sartre-1938"></span>**Sartre, Jean-Paul** (1938). *La Nausée*. Paris: Gallimard. English: *Nausea*.
-- <span id="sartre-1943"></span>**Sartre, Jean-Paul** (1943). *L'Être et le néant*. Paris: Gallimard. Quoted from *Being and Nothingness*, tr. [Hazel E. Barnes](https://en.wikipedia.org/wiki/Hazel_Barnes). New York: Philosophical Library, 1956.
-- <span id="sartre-1944"></span>**Sartre, Jean-Paul** (1944). *Huis clos*, a play, first performed 1944. English: *No Exit*.
+- <span id="marcuse-1948"></span>**[Marcuse, Herbert](/positioning/persons/m/marcuse/)** (1948). [Existentialism: Remarks on Jean-Paul Sartre's *L'Être et le néant*](https://doi.org/10.2307/2103207). *Philosophy and Phenomenological Research* 8(3): 309–336.
+- <span id="merleau-ponty-1945"></span>**[Merleau-Ponty, Maurice](/positioning/persons/m/merleau-ponty/)** (1945). *Phénoménologie de la perception*. Paris: Gallimard. English: *Phenomenology of Perception*, tr. Colin Smith. London: Routledge & Kegan Paul, 1962.
+- <span id="sartre-1936"></span>**Sartre, Jean-Paul** (1936). *La Transcendance de l'ego: Esquisse d'une description phénoménologique*. Paris: Vrin. English: *The Transcendence of the Ego*, tr. Forrest Williams and Robert Kirkpatrick. New York: Noonday Press, 1957.
+- <span id="sartre-1943"></span>**Sartre, Jean-Paul** (1943). *L'Être et le néant*. Paris: Gallimard. English: *Being and Nothingness*, tr. [Hazel E. Barnes](https://en.wikipedia.org/wiki/Hazel_Barnes). New York: Philosophical Library, 1956.
 - <span id="sartre-1946"></span>**Sartre, Jean-Paul** (1946). *L'existentialisme est un humanisme*. Paris: Nagel. English: *Existentialism Is a Humanism*.
 - <span id="sartre-1957"></span>**Sartre, Jean-Paul** (1957). *Questions de méthode*. English: *Search for a Method*, tr. [Hazel E. Barnes](https://en.wikipedia.org/wiki/Hazel_Barnes). New York: Alfred A. Knopf, 1963.
 - <span id="sartre-1960"></span>**Sartre, Jean-Paul** (1960). *Critique de la raison dialectique*. Paris: Gallimard. English: *Critique of Dialectical Reason*, tr. Alan Sheridan-Smith. London: New Left Books, 1976.
+
+---
+
+See also: [Beauvoir](/positioning/persons/b/beauvoir/) · [Phenomenology](/positioning/subjects/p/phenomenology/)

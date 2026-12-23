@@ -103,4 +103,4 @@ DOIs confirmed at Crossref; the Wikipedia link for Emerson not confirmed.
 
 **Options.** (a) [S] Order: life; seeing from outside; half someone else's word; the peasant and the mirrors; Dostoevsky; time and place; carnival; critics. (b) [S] The chain of utterances in two sentences, with a link to Dialogism. (c) [S] Brandist in one sentence.
 
-**Discard.** The university claim, unless as a claim. The smoked manuscript (K2: a legend). Leg, illness and religious circle. Priority over Kristeva. Menippean satire. The struggle over the legacy. "Superaddressee".
+**Discard.** The smoked manuscript (K2: a legend). Leg, illness, religious circle. Menippean satire. "Superaddressee".

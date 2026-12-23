@@ -43,7 +43,7 @@ Foot's framework is naturalistic in a specific sense: it grounds moral evaluatio
 
 ## Where Foot stops
 
-The natural-goodness argument depends on the claim that there is a determinate human life-form — a set of characteristic human needs, activities, and excellences — that grounds moral evaluation. [Bernard Williams](/positioning/persons/w/williams-b/) objected that the human case is disanalogous to the plant and animal cases: plants and wolves have narrowly specified life-forms, but human beings are characterised by cultural variability, self-interpretation, and the capacity to choose among radically different ways of life; there is no single human *ergon* that plays the role the root system plays for the plant.
+The natural-goodness argument depends on the claim that there is a determinate human life-form — a set of characteristic human needs, activities, and excellences — that grounds moral evaluation. Against the older argument in [Aristotle](/positioning/persons/a/aristotle/), [Bernard Williams](/positioning/persons/w/williams-b/) ([1972](#williams-1972)) had objected that other things too are characteristic of human beings, such as waging wars over ideas and laying waste to nature.
 
 ---
 
@@ -57,3 +57,4 @@ The natural-goodness argument depends on the claim that there is a determinate h
 - <span id="foot-1978"></span>**Foot, Philippa** (1978). *Virtues and Vices and Other Essays in Moral Philosophy*. Oxford: Blackwell. [New edition](https://doi.org/10.1093/0199252866.001.0001), Oxford: Clarendon Press, 2002.
 - <span id="foot-2001"></span>**Foot, Philippa** (2001). [*Natural Goodness*](https://doi.org/10.1093/0198235089.001.0001). Oxford: Clarendon Press.
 - <span id="thompson-1995"></span>**[Thompson, Michael](https://en.wikipedia.org/wiki/Michael_Thompson_(philosopher))** (1995). [The representation of life](https://doi.org/10.1093/oso/9780198240464.003.0010). In Rosalind Hursthouse, Gavin Lawrence and Warren Quinn (eds), *Virtues and Reasons: Philippa Foot and Moral Theory*, 247–296. Oxford: Clarendon Press.
+- <span id="williams-1972"></span>**[Williams, Bernard](/positioning/persons/w/williams-b/)** (1972). *Morality: An Introduction to Ethics*. Cambridge: Cambridge University Press.

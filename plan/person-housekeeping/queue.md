@@ -31,7 +31,6 @@ The working list for `process/person-housekeeping.md`: who is next, and what is 
 |---|---|
 | [Rolf Landauer (1927–1999)](/positioning/persons/l/landauer/) | does not name Wolpert (gaps run); held in 1961 that logically irreversible devices "are essential to computing", which Bennett showed otherwise in 1973: both pages say only that Bennett extended him |
 | [Abhinavagupta (c. 950 – c. 1016)](/positioning/persons/a/abhinavagupta/) | site review A10: report only what he held; the page-voice argument for the subordination thesis goes |
-| [Gilles Deleuze (1925–1995)](/positioning/persons/d/deleuze/) | critics on normativity unnamed; "the virtual" and "the idiot" relied on elsewhere, not explained here (closers 2) |
 | [Ezequiel Di Paolo (b. 1970)](/positioning/persons/d/di-paolo/) |  |
 | [Jürgen Habermas (1929–2026)](/positioning/persons/h/habermas/) | page-voice grading on line 12 (Rorty round) |
 | [Stephen Hawking (1942–2018)](/positioning/persons/h/hawking/) |  |
@@ -55,7 +54,6 @@ The working list for `process/person-housekeeping.md`: who is next, and what is 
 | [Michael Levin (b. 1969)](/positioning/persons/l/levin/) | critics asking for a line unnamed; consciousness "in degrees and kinds" (TAME 2022) missing; Pigliucci's source (closers 5) |
 | [Willard Van Orman Quine (1908–2000)](/positioning/persons/q/quine/) | his reply to Rorty (closers 7) |
 | [John Rawls (1921–2002)](/positioning/persons/r/rawls/) | critics of the political conception unnamed (Sandel 1994? unchecked) (closers 7) |
-| [Charles Renouvier (1815–1903)](/positioning/persons/r/renouvier/) | "the second of the *Essais*" (James finished "the first part of Renouvier's second 'Essais'", diary, 30 April 1870) (James round); site review B: lead to be selected by SPLectrum's use |
 | [Gilbert Ryle (1900–1976)](/positioning/persons/r/ryle/) |  |
 | [Erwin Schrödinger (1887–1961)](/positioning/persons/s/schrodinger/) | "This anticipation" l.38 (gaps run); Crick quotation unsourced; his later note on "doubt and opposition" (life/definitions l.34) and the opening questions (two posts) missing (closers 8) |
 | [Lee Smolin (1955–)](/positioning/persons/s/smolin/) | critics of cosmological natural selection unnamed (Susskind 2004); the 1992 paper and the neutron-star test (cosmic-evolution l.28) missing (closers 8) |
@@ -88,11 +86,9 @@ The working list for `process/person-housekeeping.md`: who is next, and what is 
 | [Karl Marx (1818–1883)](/positioning/persons/m/marx/) | Popper's critique (popper l.22, 26) missing; his reading of Darwin (mutualism l.26) missing; "whether the early Marx" unnamed sides (closers 6) |
 | [Conwy Lloyd Morgan (1852–1936)](/positioning/persons/m/morgan-cl/) |  |
 | [Hans Reichenbach (1891–1953)](/positioning/persons/r/reichenbach/) | source to fetch (Jules): *The Direction of Time* (1956), the sections on branch structure and on records; the seed page From arrow to historicity and Albert's page rest on it (fossil, crater and boundary condition unchecked); his book on quantum mechanics (1944) missing |
-| [Paul Ricoeur (1913–2005)](/positioning/persons/r/ricoeur/) | "attestation" glossed doubtfully; the dispute is missing on levinas.md (closers 7) |
 | [Thomas A. Sebeok (1920–2001)](/positioning/persons/s/sebeok/) | life and semiosis coextensive: the dispute is on hoffmeyer.md, critics unnamed (closers 8) |
 | [Baruch Spinoza (1632–1677)](/positioning/persons/s/spinoza/) | site review B: lead to be selected by SPLectrum's use; no critical reception left: Hegel's objection (*Science of Logic* § 204, Miller), Leibniz (leibniz l.24) (closers 8) |
 | [John B. Watson (1878–1958)](/positioning/persons/w/watson/) | site review B: unnecessary detail (first targets) |
-| [Bernard Williams (1929–2003)](/positioning/persons/w/williams-b/) | critics of "no constructive alternative" unnamed; Korsgaard lumped with McDowell (closers 9) |
 | [David B. Wong (1949–)](/positioning/persons/w/wong/) |  |
 
 ## No SPLectrum-side inbound
@@ -115,13 +111,11 @@ Linked only from other person or subject pages. Last in the cycle, or raised und
 | [James Clark (1964–)](/positioning/persons/c/clark/) |  |
 | [Doug Cutting (1961–)](/positioning/persons/c/cutting/) |  |
 | [Robert Dahl (1915–2014)](/positioning/persons/d/dahl/) | source for his reply to the critics; Schattschneider's work not named (closers 2) |
-| [Paul de Man (1919–1983)](/positioning/persons/d/de-man/) | critics unnamed, twice (closers 2); his 1983 lecture on Benjamin's "The Task of the Translator" is on the Benjamin and translation pages, not here |
 | [Hugo de Vries (1848–1935)](/positioning/persons/d/de-vries/) | fuller acknowledgement "only under pressure from Correns": cut, needs a source if wanted (closers 2) |
 | [Democritus (c. 460–c. 370 BCE)](/positioning/persons/d/democritus/) | how qualities arise from atoms: DK68 B125, Theophrastus *De sensibus* (unchecked) (closers 2); the fragment is shortened without an ellipsis (SEP, trans. Taylor) |
 | [Steven DeRose](/positioning/persons/d/derose/) |  |
 | [David Deutsch (1953–)](/positioning/persons/d/deutsch/) | works of Kent, Maudlin and Albert missing; supervisor Sciama against DeWitt's page (closers 2) |
 | [Bryce DeWitt (1923–2004)](/positioning/persons/d/dewitt/) | site review A9: no link from a subject or ring; hook: Wheeler–DeWitt, the timeless universe (time strand), to be linked from the subject or ring that uses it; inner product and operator ordering need a source; Deutsch "among his students" against Deutsch's page; "whether the label helped" unnamed (closers 2) |
-| [Wilhelm Dilthey (1833–1911)](/positioning/persons/d/dilthey/) | Husserl and Gadamer on him without references (closers 3) |
 | [Paul Dirac (1902–1984)](/positioning/persons/d/dirac/) | site review A9: no link from a subject or ring; hook, to be linked from the subject or ring that uses it; the beauty quotation (now cited to *Scientific American* 1963, wording unchecked) and "reportedly considered declining" the Nobel unsourced (closers 3) |
 | [Theodosius Dobzhansky (1900–1975)](/positioning/persons/d/dobzhansky/) | evolution as change in genetic composition (evolution/biology l.16) and his defence of Teilhard (evolution/metaphysics l.32) relied on, not on his page (closers 3) |
 | [W. Ford Doolittle (1941–)](/positioning/persons/d/doolittle/) | defenders of the tree unnamed; his objection to Gaia missing; distance from American biology unsourced (closers 3) |
@@ -137,7 +131,6 @@ Linked only from other person or subject pages. Last in the cycle, or raised und
 | [Eleanor J. Gibson (1910–2002)](/positioning/persons/g/gibson-e/) | differentiation against instruction needs a place in *The Psychology of Reading* (closers 3) |
 | [James J. Gibson (1904–1979)](/positioning/persons/g/gibson-j/) | does not name Merleau-Ponty (the gap is the Merleau-Ponty round's); where he names the two boundaries (closers 3) |
 | [Peter Godfrey-Smith (1965–)](/positioning/persons/g/godfrey-smith/) | "dual-inheritance theorists he engages" unnamed (closers 4) |
-| [Johann Wolfgang von Goethe (1749–1832)](/positioning/persons/g/goethe/) | source for his distrust of mathematics (closers 4) |
 | [Stephen Jay Gould (1941–2002)](/positioning/persons/g/gould/) | critics of *The Structure of Evolutionary Theory* unnamed (closers 4) |
 | [Alexander Grothendieck (1928–2014)](/positioning/persons/g/grothendieck/) | "the family fled to France (1933)", he stayed in Germany until 1939? (unchecked) (closers 4) |
 | [W. D. Hamilton (1936–2000)](/positioning/persons/h/hamilton/) | l.54 "anticipated" in page voice (gaps run) |
@@ -158,25 +151,20 @@ Linked only from other person or subject pages. Last in the cycle, or raised und
 | [Thomas Luckmann (1927–2016)](/positioning/persons/l/luckmann/) |  |
 | [Saunders Mac Lane (1909–2005)](/positioning/persons/m/mac-lane/) | his position on foundations: the SEP has him proposing certain toposes as "a genuine foundation for mathematics" (1986); "sympathetic but cautious" unsourced; check *Form and Function* (closers 6) |
 | [Ernst Mach (1838–1916)](/positioning/persons/m/mach/) | hook: space and inertia as relations; einstein.md never mentions him |
-| [Herbert Marcuse (1898–1979)](/positioning/persons/m/marcuse/) | "held this tension deliberately" unsourced (introduction to *One-Dimensional Man*?) (closers 6) |
 | [Larry Masinter](/positioning/persons/m/masinter/) |  |
 | [John Maynard Smith (1920–2004)](/positioning/persons/m/maynard-smith/) | names neither Hamilton nor kin selection (gaps run); no critical reception on the page (closers 6) |
 | [Peter Medawar (1915–1987)](/positioning/persons/m/medawar/) | "confirmed the clonal selection theory" out of order for 1953 (closers 6) |
 | [Joel Mokyr (1946–)](/positioning/persons/m/mokyr/) |  |
 | [Lewis Henry Morgan (1818–1881)](/positioning/persons/m/morgan-lh/) | l.14 adoption 1847 against 1846 (White) (gaps run) |
 | [Lewis Mumford (1895–1990)](/positioning/persons/m/mumford/) |  |
-| [Iris Murdoch (1919–1999)](/positioning/persons/m/murdoch/) | Nussbaum's critique unsourced, nussbaum.md silent (closers 6) |
 | [Neha Narkhede](/positioning/persons/n/narkhede/) |  |
 | [Richard R. Nelson (1930–2025)](/positioning/persons/n/nelson/) |  |
 | [Martha Nussbaum (1947–)](/positioning/persons/n/nussbaum/) | critics of the list's universality unnamed (closers 6) |
 | [Ivan Pavlov (1849–1936)](/positioning/persons/p/pavlov/) |  |
 | [George Price (1922–1975)](/positioning/persons/p/price/) | day of birth to confirm (16 October by Wikipedia, 6 October by Wikidata; Harman 2010); Manhattan Project at Chicago by his own CV, page has Argonne; tautology critic unnamed (van Veelen? unchecked); Hamilton's quotation unchecked (closers 7) |
-| [Jacques Rancière (b. 1940)](/positioning/persons/r/ranciere/) | Hallward without first name or work; Žižek's critique in page voice (closers 7) |
 | [Jun Rao](/positioning/persons/r/rao/) |  |
 | [Thomas Reid (1710–1796)](/positioning/persons/r/reid/) | presser of the conservatism charge unnamed (Priestley 1774? Kant's *Prolegomena*? unchecked); "Reid would respond" is conjecture (closers 7) |
 | [Robert Sapolsky (1957–)](/positioning/persons/s/sapolsky/) |  |
-| [Jean-Paul Sartre (1905–1980)](/positioning/persons/s/sartre/) | omits Beauvoir from the founding of *Les Temps modernes*, and tells the break with Merleau-Ponty (its home is now Merleau-Ponty's page) (Merleau-Ponty round); site review B: lead to be selected by SPLectrum's use; l.14 the Aron conversation "in a Berlin café": probably Paris, check (gaps run) |
-| [Friedrich Schiller (1759–1805)](/positioning/persons/s/schiller/) | "independent from truth" and "truth lives on in the illusion of art": wording untraced (Letters XXVI and IX); Hegel's "if the split is misconceived" unsourced (closers 7) |
 | [August Schleicher (1821–1868)](/positioning/persons/s/schleicher/) |  |
 | [Friedrich Schleiermacher (1768–1834)](/positioning/persons/s/schleiermacher/) | critics of Gadamer's reading unnamed (Frank? Kimmerle? unchecked) (closers 7) |
 | [Arthur Schopenhauer (1788–1860)](/positioning/persons/s/schopenhauer/) | "profound" influence on Bergson unchecked (Bergson round); Nietzsche's "standpoint of the spectator" (nietzsche l.58) missing (closers 7) |
@@ -348,10 +336,8 @@ For the Newton and Galileo rows above.
 Found while converting Key works to References; each needs the source named before the page changes. Batch P3 (d, e):
 
 - **de Broglie:** Einstein's "He has lifted a corner of the great veil" has no source (the letter to Langevin).
-- **Deleuze:** "The history of philosophy is the reproduction of philosophy itself" and "writing between the two" are unsourced (*Difference and Repetition*, tr. Patton; *Dialogues*).
 - **Derrida:** three quotations were cut to paraphrase in the rebuild of 2026-12-23 (`submissions/derrida-research.md`). *Deconstruction*, "justice in itself, if such a thing exists …" may drop words without an ellipsis; "Des Tours de Babel" (1985) is on the Benjamin and translation pages, not on his.
 - **Di Paolo:** "organisms live as long as they don't die" (Di Paolo 2005) and "a new way of being embodied" (*Linguistic Bodies*): closed sources.
-- **Dilthey:** "Die Natur erklären wir, das Seelenleben verstehen wir": link to the *Ideen* (1894) entry once checked (GS V).
 - **Dirac:** "It is more important to have beauty in one's equations…" is cited to *Scientific American* (1963); the wording is unchecked.
 - **Dahl:** Schattschneider's "heavenly chorus" (*The Semisovereign People*, 1960).
 - **Empedocles:** the translations of DK31 B8 and B57 are unidentified (Inwood 2001?); once found, the translation gets its own entry.
@@ -412,13 +398,11 @@ Batch P8 (m):
 
 - **Mach:** the Vienna Circle manifesto line "In some points the development of science has not vindicated his views…" (Neurath 1973, or Stadler and Uebel 2012) and Popper's "explanation is not an aim of physical science" and "serious attempts to discover the truth" (*Conjectures and Refutations*, ch. 3): unchecked. "Mach's principle (the name was given by Einstein)" has no entry.
 - **Marx:** the 1859 Preface "determines their being … their social being" does not match the open Progress text ("existence"); "What is certain is that I am not a Marxist": the Collected Works letter reads "If anything is certain, it is that I myself am not a Marxist". The entries for quoted works (1844, 1845, 1846, 1852, 1859, 1875) name no translation. The 1873 preface is called the afterword to the second German edition (Moore–Aveling heads it "Author's Prefaces II", p. xxvi).
-- **Marcuse:** "The truth of art lies in its power to break the monopoly…" (*The Aesthetic Dimension*): unchecked. Freud (1930) routed for "civilisation requires…": plausible, unchecked.
 - **Maynard Smith:** the ESS definition may be shortened against the 1982 book; the *Major Transitions* quotation is unchecked.
 - **Medawar:** "Dawkins dedicated *The Extended Phenotype* to him" looks doubtful; check. The Teilhard review quotation is unchecked.
 - **Merleau-Ponty:** the quotations "as Landes quotes it" (*The Merleau-Ponty Dictionary*, 2013) need a lawful copy.
 - **Mokyr:** the evolutionary-analogy quotations are routed to Mokyr (2000), the chapter in Ziman's *Technological Innovation as an Evolutionary Process*, on the strength of the technology page; the quotations and the chapter's pages are unchecked.
 - **Mumford:** the *Technics and Civilization* and *Technics and Human Development* quotations: unchecked.
-- **Murdoch:** "the fat relentless ego", "invigorates without consoling", "too shallow and flimsy…", Lovibond's line and "where it doesn't matter whether you're male or female": unchecked.
 
 Batch P6 (i, j, k, n, o, q):
 
@@ -435,7 +419,6 @@ Batch P9 (p, r):
 
 - **Peirce:** quotations with no named or open source: "Inquiry of every type… self-correction", "merely the nominal definition", Schiller's "simply the satisfactory" and "Satisfactory to what end?", "A sign, or representamen…", "Symbols grow", "cooperation of three subjects", "Thought is not necessarily connected with a brain… Quasi-minds", "perfused with signs", the Firstness, Secondness and Thirdness definitions, "Fallibilism is the doctrine…", "fallibilism objectified", "Do not block the way of inquiry", the 1903 Harvard lectures. "In 1901 he defined truth": the Baldwin entry is 1902.
 - **Rawls:** the IEP account of reflective equilibrium ("a set of considered judgments…") is not in the IEP Rawls article.
-- **Renouvier:** "There is no certainty… there are only men who are certain" and "the permanent personality in the world" have no source; Hamelin's study is unrouted.
 - **Rorty:** "as K. Mom quotes it": the source is unidentified.
 - **Rovelli:** the Princeton seminars are given as "November and December 2024", but arXiv:2407.01989 was submitted on 2 July 2024; the current SEP entry is by Rovelli alone (Laudisa co-wrote the 2002 version), so "the entry he wrote with Federico Laudisa" needs checking. The *Nautilus* (2018) quotation, Adam Frank's NPR review and the 2011 quotation have no works.
 - **Names that cite a work the page does not name:** Penrose (Feferman, Dennett); Pinker (Lewontin, Gould, John Gray); Price (Hamilton's "the most remarkable mind" and "underrecognised", Steven Frank); Popper (Bergson for the open and closed society); Proudhon (the *Carnets*, Jenny d'Héricourt, Juliette Adam); Rancière (Hallward, Žižek); Rawls (Pogge, Beitz); Reid (Moore's defence of common sense); Ricoeur (Max Black, I. A. Richards); Rovelli (Ashtekar, van Fraassen, Bitbol); Ryle (Putnam's super-spartans).
@@ -461,8 +444,6 @@ Batch P12 (w, z):
 
 Batch P10 (s):
 
-- **Sartre:** "Every philosophy is practical…" is attributed to the IEP but is not in its Sartre articles (Onof, Heter) and has no entry; the Barnes quotations ("Husserl can not escape solipsism…", "We encounter the Other…", "indispensable mediator", "Conflict is the original meaning…") and "Man is nothing else but what he makes of himself" are unchecked.
-- **Schiller:** the *Letters* entry names the Gutenberg translation, but only "Man only plays…" is in it; "the way to the head must lie through the heart", "If we are to solve the political problem in practice…" (rearranged? Gutenberg: "to arrive at a solution even in the political problem, the road of aesthetics must be pursued, because it is through beauty that we arrive at freedom"), "produces no particular result whatsoever…", "Eternally chained…" and "a few chosen circles" look like Snell (1954): name the translation quoted. Also unchecked: "infinite determinability", "might simply be actions of inner instinct", the closer's "independent from truth" and "truth lives on in the illusion of art"; Marx's "abstract declaimers" has no source; Rancière's aesthetic regime names no work; "has been called circular" is unattributed.
 - **Schleiermacher:** the linked 1816 printing spells "Uebersetzens"; the body's "Uebersezens" and "Übersezer" follow another printing: name it, or align with the scan. "understand the discourse just as well as and then better than its author", "the sense and taste for the infinite" and Gadamer's "psychologised" are unchecked.
 - **Schopenhauer:** "pure, will-less subject of knowing" and "Music is as immediate an objectification…" are in Payne's wording; unchecked.
 - **Schleicher:** Saussure's "a fourth natural kingdom" (Baskin) is unchecked. **Schumpeter:** "revolutionises" is probably "revolutionizes" in the original; Baumol names no work.
@@ -583,7 +564,6 @@ Left open by the cleanup of the N1–N8 items and its cold reviews:
 - **Mathematics as language** (l.34) and **Hilbert** (l.38): "Weir separates this 'Hilbertian formalism' from the game view" says more than Weir's own hedge ("a more sophisticated position (it is claimed)"); if changed, change both pages together (optional).
 - **Anchor `davis-2024`** stands for Wayne Davis's *Implicature* (Grice, Sperber, How words mean) and for Zachary Davis and Steinbock's *Max Scheler* (Scheler page): no rule against it, but a grep by anchor mixes the two works.
 - **Entry notes on pages the script missed:** the References check of 2026-12-23 catches a note only where the page links the entry; a note can still stand on a page that cites the work without quoting it, e.g. `hutton-1788` on *Progress and direction* ("open scan"). Check when a page is next touched.
-- **Rancière** (the Schiller sentence): "no trace of will or aim" is Rancière's paraphrase ("The Aesthetic Revolution and its Outcomes", *New Left Review* 14, 2002), not a quotation from the *Letters*; the prose may want "as Rancière puts it" with an entry for the essay.
 - **Baumgarten** (`baumgarten-1750`): the text says the quotations are "in Guyer's translation", the entry names the Acevedo excerpt as the text quoted; settle which.
 - **Anchor `gould-1981`** is *The Mismeasure of Man* on the Gould page and the 1981 *New York Review* piece on the Hutton page (where "deep time" and "world machine" rest); that piece is not on Gould's page (a `gould-1981b` there, if added).
 - **Dirac** ("Where Dirac stops"): the paragraph after the renormalisation sentences ("later isolation", "remained unproductive") names no source.

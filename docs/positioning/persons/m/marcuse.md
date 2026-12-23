@@ -1,61 +1,80 @@
 ---
 layout: default
-lastmod: 2026-06-13
+lastmod: 2026-12-23
 title: "Herbert Marcuse (1898–1979)"
-description: "Herbert Marcuse, German-American philosopher of critical theory, criticised one-dimensional society and saw in art the refusal of what is."
+description: "Herbert Marcuse, philosopher: more restraint than is needed, unfree and comfortable, needs that were made for us, tolerance, and art as refusal."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Marcuse
 
 # Herbert Marcuse (1898–1979)
 
-[Herbert Marcuse](https://plato.stanford.edu/entries/marcuse/), the philosopher of [*One-Dimensional Man*](#marcuse-1964) (1964), was born in Berlin in 1898 into an assimilated Jewish family. He studied philosophy at Freiburg under [Husserl](/positioning/persons/h/husserl/) and [Heidegger](/positioning/persons/h/heidegger/), writing a habilitation thesis under Heidegger, which Heidegger never approved; it was [published in 1932](#marcuse-1932), the year the two parted ways. His early attempt to synthesise Heidegger's existential phenomenology with [Marx's](/positioning/persons/m/marx/) historical materialism was cut short by the Nazi seizure of power — and by Heidegger's embrace of the regime, which Marcuse never forgave.
-
-He emigrated in 1933 and joined the [Frankfurt School](https://plato.stanford.edu/entries/critical-theory/) (the Institute for Social Research) in exile, alongside Horkheimer and Adorno. During the war he worked for the U.S. Office of Strategic Services (OSS) and the State Department, analysing German society and denazification. After the war he held academic positions at Columbia, Harvard, Brandeis, and finally the University of California, San Diego.
-
-In the 1960s he became, somewhat to his own surprise, the intellectual figurehead of the New Left and the student movements — "the father of the New Left" in the press, though the relationship was more complicated than the label suggests. [*One-Dimensional Man*](#marcuse-1964) (1964) and [*An Essay on Liberation*](#marcuse-1969) (1969) gave the movements a theoretical framework. He was harassed by conservative opponents and received death threats. He died in Starnberg, Germany, in 1979.
+[Herbert Marcuse](https://plato.stanford.edu/entries/marcuse/) was born in Berlin in 1898. He wrote his doctoral thesis on novels about artists. From 1928 he was with [Martin Heidegger](/positioning/persons/h/heidegger/) in Freiburg. They parted in 1932. He joined the Institute for Social Research, the later Frankfurt School, and went with it to Geneva and in 1934 to New York. During the war he worked for the American government. After this he taught at Brandeis and in San Diego. In the 1960s he was called the guru of the student movements. He rejected the title, because he was also learning from them. He died in Germany in 1979.
 
 ---
 
-## One-dimensional society
+## The power to say no
 
-[*One-Dimensional Man*](#marcuse-1964) (1964) diagnoses advanced industrial society as a system of total integration, producing a form of unfreedom that is invisible to those who live in it. The classical Marxist expectation — that capitalism's contradictions would generate revolutionary consciousness — has not materialised, because the system has learned to manage its contradictions. It satisfies needs (consumer goods, entertainment, comfort) in ways that bind people to the existing order; it does not need overt repression. The needs are real (people genuinely want them), but they are "false needs" in the sense that their satisfaction reinforces the system that produces them. The result is a society without effective opposition — one-dimensional.
-
-One-dimensional thought is the intellectual counterpart: a mode of reasoning that accepts the given framework as the limit of the possible. Positivism, operationalism, and analytic philosophy (in Marcuse's reading) are its philosophical forms — they restrict thought to what can be verified within the existing order and rule out the question of whether the order itself should be otherwise. The critical dimension — the capacity to think against what is, in the name of what could be — is absorbed. [*One-Dimensional Man*](#marcuse-1964) also treats the closing of the political universe.
+Whatever is there could also be otherwise and better. To think is to see this difference. Then one can say no. This power Marcuse found in [G. W. F. Hegel](/positioning/persons/h/hegel/) and [Karl Marx](/positioning/persons/m/marx/) ([*Reason and Revolution*](#marcuse-1941), 1941). In the preface of 1960 he feared that it was being lost.
 
 ---
 
-## The Great Refusal and the aesthetic dimension
+## More than is needed
 
-Marcuse's alternative is not a political programme but a stance: the Great Refusal — the rejection of the given in the name of possibilities it suppresses. Art is the primary carrier of this refusal, not because art is political propaganda but because art operates by its own logic, one that is irreducible to the logic of the existing order. [*An Essay on Liberation*](#marcuse-1969) (1969) set out biological and aesthetic foundations of liberation.
+If people are to live together, they cannot do whatever they like. [Sigmund Freud](/positioning/persons/f/freud/) had concluded from this that civilisation always makes us pay with unhappiness ([1930](#freud-1930)). Marcuse agrees only in part ([*Eros and Civilization*](#marcuse-1955), 1955). Some restraint is needed. But there is more of it than is needed. The rest is there so that some people may rule over others. He calls it *surplus repression*.
 
-[*The Aesthetic Dimension*](#marcuse-1977) (1978), his last major work, argues that art's political potential lies precisely in its autonomy — its refusal to serve any instrumental purpose, including revolutionary purposes. Art preserves the memory of suffering and the image of happiness in forms that cannot be co-opted because they answer to their own internal standard, not to political effectiveness. "The truth of art lies in its power to break the monopoly of established reality to define what is real."
-
-This separates Marcuse from orthodox Marxist aesthetics (which subordinates art to class struggle) and from the avant-garde programme (which dissolves art into life). Art's power is in its distance from reality — its capacity to present what is not yet, what has been suppressed, what the given order excludes. The aesthetic dimension is autonomous and truth-disclosing: it shows what is by showing what is not.
+What form does it take today? What one is worth is measured by what one achieves. People do not live their own lives, he writes. They carry out functions that have been laid down beforehand. In the end one even wants what one is supposed to want. But machines have long been producing so much that one could manage with much less of this work. Then another kind of reason would be possible, one that is not directed against pleasure.
 
 ---
 
-## Eros and civilisation
+## Unfree and comfortable
 
-[*Eros and Civilization*](#marcuse-1955) (1955) rereads [Freud](/positioning/persons/f/freud/) against Freud. [Freud](#freud-1930) argued that civilisation requires the repression of instinctual drives (Eros, the life instincts) — that the price of culture is permanent renunciation. Marcuse distinguishes between basic repression (the minimum constraint any society requires) and surplus repression (the additional constraint imposed by a particular form of domination — what he calls the "performance principle," the capitalist organisation of labour and pleasure).
+"A comfortable, smooth, reasonable, democratic unfreedom prevails" in the industrial countries. This is how *One-Dimensional Man* begins ([1964](#marcuse-1964)). Force has not gone away. But something else now holds people. People recognise themselves in the things that they buy. They find their soul in their car and in their kitchen.
 
-The argument is that advanced industrial society maintains far more repression than is technically necessary. The productive capacity already exists to reduce toil and expand the domain of free activity — but the surplus repression continues because it serves the interests of domination, not the requirements of civilisation. A non-repressive civilisation is not a fantasy but a suppressed possibility.
+Is this a deception? Not in the sense that they do not really want these things. They do want them. But the wanting has itself been made. There are needs that others have an interest in our having. To satisfy them is pleasant, and it keeps everything as it is. The worker and his boss watch the same programme. This does not mean that there are no classes any more. It shows how far those below have come to share what keeps the whole going.
+
+Language becomes flat too. One speaks of a *clean bomb*, and nobody hears any longer that something is wrong here.
+
+**Can it change?** He does not hide that he wavers. Perhaps this society can hold back every real change. Perhaps there are forces in it that will break it open. He does not think that one can give a clear answer. For now the first is the stronger. If anything, it will begin with those who stand outside: the outcasts, the persecuted, those who have no work. "It is nothing but a chance." What remains is to refuse, even without a promise that it will succeed. He calls this the *Great Refusal*. Five years later he was more hopeful ([*An Essay on Liberation*](#marcuse-1969), 1969).
 
 ---
 
-## Where Marcuse stops
+## Tolerance for whom?
 
-The diagnosis of one-dimensionality is total — the system absorbs everything, including critique. But this totality creates a structural difficulty for the theory: if the system can co-opt all opposition, where does the capacity for the Great Refusal come from? Marcuse's answers shifted over his career — from the working class (early), to marginalised groups and students (1960s), to art (late). Each relocation acknowledges that the previous bearer of refusal has been integrated.
+Everybody may speak. But only a few own what is needed in order to be heard. Then tolerance protects those who are ruling anyway. This is what Marcuse says in an essay of [1965](#marcuse-1965), and he goes further. Real tolerance would have to be intolerant, "against movements from the Right", and would have to put up with movements from the Left. He himself calls this undemocratic.
 
-The aesthetic dimension as the last refuge of non-identity thinking (the formulation is [Adorno's](https://plato.stanford.edu/entries/adorno/), but Marcuse shares it) grants art enormous weight. If art's truth lies in its autonomy, its distance from the given, then the closer art comes to political action the more it risks losing what makes it art. Marcuse held this tension deliberately.
+In the same essay it says that even a tolerance with all these faults is more humane, whatever the circumstances, than an intolerance that sacrifices the living for those who are to come. But he asks whether these are the only two possibilities.
+
+---
+
+## Bach in the kitchen
+
+Art shows that things could be otherwise. So it too can be a refusal. But when everything can be had at once, and Bach is playing in the kitchen while one cooks, it does not disturb anybody any more. It can also comfort us with beauty for a bad world. He had seen this in the thirties.
+
+In his last book he defends it against Marxists who ask of every work which class it serves ([*The Aesthetic Dimension*](#marcuse-1977), 1977). Art does not change society directly. But what one experiences in it belongs to every real change.
+
+---
+
+## Critics
+
+**Who knows what I really need?** In the last analysis only the people themselves, Marcuse had written in 1964, but only when they are free to say it. No court may decide it for them. How they are to become free he left open. Then a few must speak for the rest, objected [Alasdair MacIntyre](/positioning/persons/m/macintyre/) ([1969](#macintyre-1969)). But one cannot free people from above. They have to do it themselves. And whoever is no longer willing to listen to others deprives himself of the chance of being refuted, and so of being reasonable.
+
+**Power does not only forbid.** If it did nothing but hold down, it would be weak, said [Michel Foucault](/positioning/persons/f/foucault/) ([1980](#foucault-1980)). It also brings things forth: wishes, and knowledge. So Marcuse gives repression too large a part.
 
 ---
 
 ## References
 
+- <span id="foucault-1980"></span>**[Foucault, Michel](/positioning/persons/f/foucault/)** (1980). Body/Power. In *Power/Knowledge: Selected Interviews and Other Writings*. New York: Pantheon. Quoted as the *Stanford Encyclopedia* entry on Marcuse quotes it.
 - <span id="freud-1930"></span>**[Freud, Sigmund](/positioning/persons/f/freud/)** (1930). *Das Unbehagen in der Kultur*. Vienna: Internationaler Psychoanalytischer Verlag. English: *Civilization and Its Discontents*.
-- <span id="marcuse-1932"></span>**Marcuse, Herbert** (1932). *Hegels Ontologie und die Grundlegung einer Theorie der Geschichtlichkeit*. Frankfurt am Main: Vittorio Klostermann.
+- <span id="macintyre-1969"></span>**[MacIntyre, Alasdair](/positioning/persons/m/macintyre/)** (1969). [On Marcuse](https://www.nybooks.com/articles/1969/10/23/on-marcuse/). *The New York Review of Books*, 23 October 1969.
+- <span id="marcuse-1941"></span>**Marcuse, Herbert** (1941). *Reason and Revolution: Hegel and the Rise of Social Theory*. New York: Oxford University Press.
 - <span id="marcuse-1955"></span>**Marcuse, Herbert** (1955). *Eros and Civilization: A Philosophical Inquiry into Freud*. Boston: Beacon Press.
 - <span id="marcuse-1964"></span>**Marcuse, Herbert** (1964). *One-Dimensional Man: Studies in the Ideology of Advanced Industrial Society*. Boston: Beacon Press.
+- <span id="marcuse-1965"></span>**Marcuse, Herbert** (1965). [Repressive tolerance](https://www.marcuse.org/herbert/publications/1960s/1965-repressive-tolerance-fulltext.html). In Robert Paul Wolff, Barrington Moore, Jr., and Herbert Marcuse, *A Critique of Pure Tolerance*. Boston: Beacon Press.
 - <span id="marcuse-1969"></span>**Marcuse, Herbert** (1969). *An Essay on Liberation*. Boston: Beacon Press.
 - <span id="marcuse-1977"></span>**Marcuse, Herbert** (1977). *Die Permanenz der Kunst: Wider eine bestimmte marxistische Ästhetik*. Munich: Carl Hanser. English: *The Aesthetic Dimension: Toward a Critique of Marxist Aesthetics*, tr. Herbert Marcuse and Erica Sherover. Boston: Beacon Press, 1978.
+
+---
+
+See also: [Schiller](/positioning/persons/s/schiller/) · [Continental philosophy](/positioning/subjects/m/metaphilosophy/western/continental-philosophy/)

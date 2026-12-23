@@ -76,3 +76,12 @@ Lines on seed, ring and glossary pages that a rebuilt person page and its source
 39. **Seed, *Being as tension*, l.34, and post 2026-05-10.** "Being is constitutively relational" and "nothing exists without relation", of Nāgārjuna: one modern reading of him, not a verse. His page now sets four readings side by side.
 40. **Posts 2026-10-12 and 2026-10-16.** Chemistry as Broad's "confident example": he left it open. The case he was sure of is the smell of ammonia.
 41. **`core-values.md`, l.34.** Self-awareness, mutual determination and action-intuition as "co-original — three faces of one act": each of the three is Nishida's, but their joining was not found in him.
+
+## From batch twelve (aesthetics, hermeneutics and ethics)
+
+42. **Paul de Man's wartime journalism.** The page no longer mentions it, by the rule that we want the ideas and not the life. It now stands only on *Deconstruction* and in the persons index. The site review had asked for it to be named on his page (N42). Which of the two holds is yours.
+43. **Ring, *Philosophy of art*, l.20.** Ricoeur's "an event of thought" was not found in any source, and "redescribes reality" is the Stanford Encyclopedia's wording, not his.
+44. **Ethics ring, l.20.** That Williams turns Wittgenstein against the morality system was not found in any source.
+45. **Post 2026-08-04 (Renouvier and James).** Five small points: "sustaining of a thought" is in James's wording, not Renouvier's; James had finished the first part of the second *Essai*, not all of it; the certainty quotation differs from Boas's version, now on the page; "autumn of 1903", where he died on 1 September; "private income" and "corresponded for thirty years" are without a source.
+46. ***The counter-current*, l.118–120.** Three quotations from Rancière's *The Politics of Aesthetics* were not found in any open source. They need the book.
+47. **`core-values.md`, l.86.** "Field of creative potential", near Deleuze, is a gloss and not his phrase.

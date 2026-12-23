@@ -1,55 +1,77 @@
 ---
 layout: default
-lastmod: 2026-06-22
+lastmod: 2026-12-23
 title: "Wilhelm Dilthey (1833–1911)"
-description: "German philosopher of the human sciences: Verstehen versus Erklären, lived experience and expression, and the critique of historical reason."
+description: "Wilhelm Dilthey, philosopher: explaining nature and understanding people, from outside to inside, chairs in a room, and a dream of three groups."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Dilthey
 
 # Wilhelm Dilthey (1833–1911)
 
-[Wilhelm Dilthey](https://en.wikipedia.org/wiki/Wilhelm_Dilthey), the philosopher of the human sciences and of *Verstehen*, was born on 19 November 1833 in Biebrich on the Rhine, the son of a Reformed pastor. He began in theology at Heidelberg, then moved to Berlin and turned to philosophy and history, taking his doctorate and habilitation there in 1864. He held chairs at Basel, Kiel, and Breslau before returning to Berlin in 1882 to take the chair of philosophy that had once been Hegel's, succeeding Hermann Lotze. He remained in Berlin for the rest of his career. A long friendship and correspondence with Count Paul Yorck von Wartenburg, published only after both men were dead, became one of the documents through which his thought reached the next generation. He died on 1 October 1911 while on holiday at Seis am Schlern in the South Tyrol.
-
-His was an immense, often unfinished output. Major works were left as first volumes without sequels, as essays, as drafts; the *Gesammelte Schriften* run to twenty-six volumes, much of it assembled by students from his manuscripts. The pattern is not incidental — Dilthey kept reopening foundations he had thought settled.
+[Wilhelm Dilthey](https://plato.stanford.edu/entries/dilthey/) was born in Biebrich on the Rhine in 1833. He studied theology in Heidelberg and Berlin and wrote his doctoral thesis on [Friedrich Schleiermacher](/positioning/persons/s/schleiermacher/). He taught in Basel, Kiel and Breslau, and from 1882 in Berlin, in the chair that had been [Hegel](/positioning/persons/h/hegel/)'s. He began large books and did not finish them. Of his [life of Schleiermacher](#dilthey-1870) and his [introduction to the human sciences](#dilthey-1883) only first volumes appeared. He died in 1911.
 
 ---
 
-## The human sciences and their method
+## How can one know history?
 
-Dilthey argued that the study of human life needs a method of its own. The natural sciences explain: they subsume events under causal laws. The human sciences — history, philology, the study of art, religion, law, and society — do something different. They understand: they grasp meaning from the inside, reading the inner life of others through the expressions it leaves behind. Dilthey named this contrast *Verstehen* against *Erklären*, understanding against explanation, and made it the basis of an argument for the autonomy of the *Geisteswissenschaften*, the sciences of spirit.
+[Kant](/positioning/persons/k/kant/) had asked how knowledge of nature is possible. Dilthey wanted to put the same question about history. Here it is harder. For whoever wants to know history is in it himself.
 
-Dilthey's central claim is that the *Geisteswissenschaften* — the humanities and social sciences together — cannot be modelled on the natural sciences without losing their object. Nature is given to us from outside, as a set of appearances we connect by hypothesis into causal laws. Human life is given from inside, as something lived. To remake the study of history or society on the template of physics is to substitute an external, explanatory account for the understanding that the subject matter actually calls for.
+By *human sciences* he means all those that deal with people, the humanities and the social sciences together ([1883](#dilthey-1883)). A human being before all history and society is an invention, he writes.
 
-He compressed the contrast into a formula: "*Die Natur erklären wir, das Seelenleben verstehen wir*" — nature we explain, the life of the mind we understand. *Erklären*, explanation, works by intellect alone, subsuming the particular under general law. *Verstehen*, understanding, draws on the whole of the mind and grasps a meaning — it reaches the inner life of another not by inference to hidden causes but by interpreting its outward expressions.
-
-**Lived experience, expression, understanding.** The unit Dilthey starts from is *Erlebnis*, lived experience — life as it is undergone before it is theorised. Lived experience comes to *Ausdruck*, expression, in everything human beings make and do: gestures, words, works, institutions, whole cultures are the deposits of inner life made outward. *Verstehen* is the movement back the other way — understanding the experience by reading its expressions. We do not have direct access to another mind; we have its expressions, and we understand the mind through them. This triad — experience, expression, understanding — is the circuit the human sciences move within.
-
-**The critique of historical reason.** Dilthey described his project, extending [Kant](/positioning/persons/k/kant/), as a *Kritik der historischen Vernunft*, programmatically founded in the [*Einleitung in die Geisteswissenschaften*](#dilthey-1883) (*Introduction to the Human Sciences*, 1883). Kant had asked how knowledge of nature is possible and found the conditions in the structure of the understanding. Dilthey asked the parallel question for history: how is knowledge of the human-historical world possible, given that the knower is himself a historical being, inside the very life he is trying to know? The question — how a historically conditioned mind can attain knowledge of the historical world — set the agenda for everything that followed and was never brought to a system.
+What sets them apart is not their object. In a war there is the chemistry of the powder, and there are the moral qualities of the soldiers who are standing in the smoke. It is one and the same war ([1910](#dilthey-1910)). But one can approach it in two ways.
 
 ---
 
-## From psychology to objective spirit
+## To explain and to understand
 
-Dilthey's first attempt to ground the human sciences ran through psychology. In [*Ideas Concerning a Descriptive and Analytic Psychology*](#dilthey-1894) (1894) he distinguished a *descriptive* psychology — which describes the connected whole of mental life as it is actually lived — from an *explanatory* psychology that builds the mind up hypothetically from elements on the natural-science model. The descriptive kind, he argued, could supply the foundation the human sciences needed. The proposal drew a long, sharp critique from the experimental psychologist [Hermann Ebbinghaus](#ebbinghaus-1896), who held that Dilthey's descriptive psychology still rested on hypotheses and that the gulf he claimed was overstated.
+"Nature we explain, the life of the mind we understand" ([1894](#dilthey-1894), the site's translation). Why should there be this difference? What happens in nature we see from outside, one thing here and one there. That one brings about the other we have to assume. In ourselves it is different. There everything is connected from the start. We live this connection before we think about it.
 
-Partly in response, Dilthey's later work shifted ground. From around 1900 — the essay [*The Rise of Hermeneutics*](#dilthey-1900) marks the turn — he moved from individual psychology toward what he called *objective spirit* (*objektiver Geist*): meaning is not locked in private minds but laid down in the shared, objective structures of culture, language, law, art, and institutions. Understanding others is mediated by these common forms, not achieved by a leap into another's interior. His most important book, [*The Formation of the Historical World in the Human Sciences*](#dilthey-1910) (1910), develops this later position — understanding as the grasp of meaning embedded in the objectifications of life.
+So psychology should first describe how the life of the mind hangs together. Assumptions can come later. The psychology of his time did it the other way round. It assumed smallest parts and wanted to put the mind together from them.
 
-**Worldviews.** Late in his life Dilthey turned to the recurrence of basic philosophical outlooks. Across the history of thought he found a small number of recurring *Weltanschauungen* — typically three: naturalism; the idealism of freedom; and objective idealism. Each is a coherent total stance, rooted in life rather than deduced, and the types are incommensurable: no one of them, and no metaphysics built on one, can claim more than relative validity. This typology pressed Dilthey hard against the problem he is often said to have bequeathed rather than solved — the threat that if every outlook is historically conditioned, knowledge of the historical world dissolves into relativism.
-
----
-
-## Reception
-
-Dilthey stands as the figure who took [Schleiermacher](/positioning/persons/s/schleiermacher/)'s general art of understanding and made it the foundation of a whole class of disciplines, and as the immediate forerunner of twentieth-century hermeneutics. His biography [*Leben Schleiermachers*](#dilthey-1870) (*Life of Schleiermacher*, vol. 1, 1870) revived Schleiermacher and located the origin of modern hermeneutics. He gave hermeneutics its modern reach, and the philosophers who took up his work also turned against parts of it. [Husserl](#husserl-1911), whom Dilthey admired, attacked worldview philosophy in *Philosophy as Rigorous Science* (1911) as a slide into historicism; Dilthey protested that he had been misread, the two corresponded in his final months, and Husserl later softened the charge. [Heidegger](#heidegger-1927) engaged Dilthey and the Dilthey–Yorck correspondence directly in *Being and Time* (1927), taking over the notion of historicity (*Geschichtlichkeit*) while recasting it. [Gadamer](/positioning/persons/g/gadamer/) built on Dilthey and criticised him in the same motion. Through these readings, and through Max Weber's interpretive sociology and the wider currents of historicism, Dilthey became one of the decisive sources of twentieth-century thought about meaning and history.
+One must not make this too sharp. In the human sciences too one may ask for causes. They look for what is regular, and many natural sciences also study single cases. What marks the human sciences is that they connect the two.
 
 ---
 
-## Where Dilthey stops
+## From outside to inside
 
-Dilthey framed understanding as a problem of knowledge. His question was epistemological and methodological: how can the human sciences attain valid, objective knowledge of historical life, on a footing with the natural sciences but by their own means? Understanding, on this framing, is a method — the procedure proper to one family of disciplines — and the difficulty is to secure its objectivity against the fact that the knower is himself historically situated.
+A word, a gesture, a building. We see something, and we grasp what it means. This is *understanding*. It goes from outside to inside ([1900](#dilthey-1900)).
 
-The step his successors took was to deny that understanding is a method at all. For Heidegger and Gadamer, understanding is not a procedure that a certain class of sciences employs but the way a human being exists — always already in a world, always already interpreting, before any science begins. On that view Dilthey remained inside the framework he was trying to ground: he sought the conditions of historical knowledge while still treating knowledge on the model the natural sciences had set, and his struggle with relativism is the symptom of that residue.
+One might think that at least with oneself it is otherwise. But whoever looks into himself does not get far. What I have become I learn from what I did, from plans that I once made, from old letters, and from what others said of me long ago.
+
+Does one understand the author, then, when one understands his book? Not what went on in him while he was writing. A poet has made something, and it has come away from him. This is what one understands.
+
+It does not go equally deep everywhere. That two and two make four everybody understands in the same way. Somebody picks up a hammer, and beside him lie boards and nails. One sees what he is about. But what somebody has written about his life can say more than he knows himself.
+
+**The circle.** To understand a sentence, one must know the words. But what a word means one sees only from the sentence. It is the same with a whole work. One cannot get out of this circle. All the same it should be possible to interpret in such a way that it holds for others too. This was what he wanted from [hermeneutics](/positioning/subjects/h/hermeneutics/).
+
+---
+
+## Chairs in a room
+
+How is it that we understand one another at all? Because we have grown up in a world that others have already put in order. In a room chairs have been put in order. In a square trees have been planted. From childhood we understand why. All this, every word and every polite formula, Dilthey calls *objective spirit* ([1910](#dilthey-1910)).
+
+He has the word from Hegel. But for Hegel the spirit was on a road, and art, religion and philosophy stood above it. For Dilthey there is no such road any longer. Art and religion belong with the rest to what people have made in common.
+
+---
+
+## The dream
+
+Every philosophy says that it holds for everybody. And they have always contradicted one another. What is one to make of it?
+
+On his seventieth birthday he told friends of a dream. He had gone to sleep under a picture, Raphael's *School of Athens*. Then the philosophers began to move. They separated into three groups. In one stood those who start from nature. In the second stood Socrates, [Plato](/positioning/persons/p/plato/) and Kant, for whom the free will comes before nature. In the third were [Heraclitus](/positioning/persons/h/heraclitus/), [Spinoza](/positioning/persons/s/spinoza/), [Leibniz](/positioning/persons/l/leibniz/) and Hegel, who see one life in everything. The groups moved further and further apart. Some ran to and fro between them, and it did not help. He himself was drawn to all three, and he was afraid that he would be torn apart.
+
+When he woke, he remembered what he had said to a friend that evening. Each has seen one side of the world. "Each is true in this. But each is one-sided" ("Traum", in [*Gesammelte Schriften* 8](#dilthey-1911), the site's translation). We never see the light itself, only its broken rays. What somebody holds to be true of the whole comes in the end not from proofs but from his life ([1911](#dilthey-1911)).
+
+---
+
+## Critics
+
+**Everything is relative.** If each time has its truth, there is none any more, objected [Edmund Husserl](/positioning/persons/h/husserl/) ([1911](#husserl-1911)). From history one can only learn what people held to be true, and not whether it was so. He admits that Dilthey did not want this either. But he does not see what Dilthey can bring forward against it.
+
+**Even describing assumes something.** So the two kinds of psychology hardly differ, wrote the psychologist [Hermann Ebbinghaus](#ebbinghaus-1896) (1896).
+
+**It depends on the aim.** One science looks for laws, and another for what happened once, said [Wilhelm Windelband](#windelband-1894) (1894). So psychology belongs to the natural sciences. ([Rudolf Makkreel](#makkreel-2020) tells of both disputes.)
 
 ---
 
@@ -60,10 +82,12 @@ The step his successors took was to deny that understanding is a method at all. 
 - <span id="dilthey-1894"></span>**Dilthey, Wilhelm** (1894). Ideen über eine beschreibende und zergliedernde Psychologie. *Sitzungsberichte der Königlich Preußischen Akademie der Wissenschaften zu Berlin*. English: *Ideas Concerning a Descriptive and Analytic Psychology*.
 - <span id="dilthey-1900"></span>**Dilthey, Wilhelm** (1900). Die Entstehung der Hermeneutik. In *Philosophische Abhandlungen: Christoph Sigwart zu seinem siebzigsten Geburtstage gewidmet*. Tübingen: J. C. B. Mohr. English: "The Rise of Hermeneutics".
 - <span id="dilthey-1910"></span>**Dilthey, Wilhelm** (1910). *Der Aufbau der geschichtlichen Welt in den Geisteswissenschaften*. Berlin: Verlag der Königlichen Akademie der Wissenschaften. English: *The Formation of the Historical World in the Human Sciences*.
+- <span id="dilthey-1911"></span>**Dilthey, Wilhelm** (1911). Die Typen der Weltanschauung und ihre Ausbildung in den metaphysischen Systemen. In *Weltanschauung, Philosophie und Religion in Darstellungen*. Berlin: Reichl. Quoted, with "Traum", from [*Gesammelte Schriften*, vol. 8](https://archive.org/details/dilthey-gesammelte-schriften-viii). Leipzig and Berlin: B. G. Teubner, 1931.
 - <span id="ebbinghaus-1896"></span>**[Ebbinghaus, Hermann](https://en.wikipedia.org/wiki/Hermann_Ebbinghaus)** (1896). Über erklärende und beschreibende Psychologie. *Zeitschrift für Psychologie und Physiologie der Sinnesorgane* 9: 161–205.
-- <span id="heidegger-1927"></span>**[Heidegger, Martin](/positioning/persons/h/heidegger/)** (1927). *Sein und Zeit*. Halle: Max Niemeyer. Quoted from *Being and Time*, tr. John Macquarrie and Edward Robinson. London: SCM Press, 1962.
 - <span id="husserl-1911"></span>**[Husserl, Edmund](/positioning/persons/h/husserl/)** (1911). Philosophie als strenge Wissenschaft. *Logos* 1: 289–341. English: "Philosophy as Rigorous Science", tr. Quentin Lauer, in *Phenomenology and the Crisis of Philosophy*. New York: Harper & Row, 1965.
+- <span id="makkreel-2020"></span>**Makkreel, Rudolf** (2020). [Wilhelm Dilthey](https://plato.stanford.edu/entries/dilthey/). *Stanford Encyclopedia of Philosophy* (first published 16 January 2008; substantive revision 29 September 2020).
+- <span id="windelband-1894"></span>**[Windelband, Wilhelm](https://en.wikipedia.org/wiki/Wilhelm_Windelband)** (1894). *Geschichte und Naturwissenschaft*. Rectorial address, Strasbourg.
 
 ---
 
-See also: [Hermeneutics](/positioning/subjects/h/hermeneutics/) · [Hermeneutics: the general turn and the human sciences](/positioning/subjects/h/hermeneutics/the-general-turn/) · [Philosophy of History](/positioning/subjects/p/philosophy-of-history/)
+See also: [Hermeneutics](/positioning/subjects/h/hermeneutics/) · [Philosophy of history](/positioning/subjects/p/philosophy-of-history/)

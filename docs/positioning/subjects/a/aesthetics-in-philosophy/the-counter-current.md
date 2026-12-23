@@ -19,13 +19,11 @@ What follows is the counter-current told as a connected history.
 
 ### Schiller — aesthetic education as precondition for freedom (1795)
 
-[Friedrich Schiller's](#schiller-1795) [*Letters on the Aesthetic Education of Man*](#schiller-1795) (1795) is the first explicit argument that aesthetic experience is not subordinate to ethics but its precondition. The French Revolution had shown what happens when moral ideals are imposed on fragmented citizens: not freedom but Terror. Schiller's diagnosis is that the human being is split between the sense drive (*Sinntrieb*) and the form drive (*Formtrieb*). Only the play drive (*Spieltrieb*), activated through beauty, reconciles the two.
+[Friedrich Schiller's](#schiller-1795) [*Letters on the Aesthetic Education of Man*](#schiller-1795) (1795) argues that aesthetic experience is not subordinate to ethics but its precondition. The French Revolution had shown what happens when moral ideals are imposed on fragmented citizens: not freedom but Terror. Schiller's diagnosis is that the human being is split between the sense drive (*sinnlicher Trieb*) and the form drive (*Formtrieb*). Only the play drive (*Spieltrieb*), activated through beauty, reconciles the two.
 
-"It is only through beauty that man makes his way to freedom."
+"To arrive at a solution even in the political problem, the road of aesthetics must be pursued, because it is through beauty that we arrive at freedom" (Letter 2, [Gutenberg edition](https://www.gutenberg.org/ebooks/6798)).
 
-"If man is ever to solve the problem of politics in practice he will have to approach it through the problem of the aesthetic."
-
-This radically departs from [Kant](#kant-1790), for whom taste eases the passage "from the charm of Sense to habitual moral interest" ([*Critique of Judgment*](#kant-1790), AA V 354, tr. Bernard) — preparing us for morality without substituting for it. Schiller argues aesthetic experience can actually constitute moral transformation. The aesthetic state is not a bridge to the ethical; it is the ground the ethical stands on. Without wholeness, moral programmes imposed on fragmented ground produce new barbarism, not liberty.
+This radically departs from [Kant](#kant-1790), for whom taste eases the passage "from the charm of Sense to habitual moral interest" ([*Critique of Judgment*](#kant-1790), AA V 354, tr. Bernard) — preparing us for morality without substituting for it. For Schiller beauty fulfils no duty for us (Letter 21), but there is no other way to make sensuous human beings rational than first to make them aesthetic (Letter 23). Whether the aesthetic state is the means or already the end, he leaves unclear ([Moland](https://plato.stanford.edu/entries/schiller/)). Without wholeness, moral programmes imposed on fragmented ground produce new barbarism, not liberty.
 
 ### Schelling — art as the organ of philosophy (1800)
 
@@ -109,7 +107,7 @@ Heidegger explicitly rejects "aesthetics" as a discipline — a product, he argu
 
 ### Murdoch — attention as moral foundation (1970)
 
-[Iris Murdoch's](#murdoch-1970) [*The Sovereignty of Good*](#murdoch-1970) (1970) argues that moral agency consists in "a just and loving gaze directed upon an individual reality" — a concept of attention borrowed from Simone Weil. Moral failure is fundamentally a failure of seeing, not of choosing. Art trains the capacity for this attention — the capacity Murdoch calls "unselfing," in which the ego is silenced and reality perceived justly.
+[Iris Murdoch's](#murdoch-1970) [*The Sovereignty of Good*](#murdoch-1970) (1970) argues that moral agency consists in "a just and loving gaze directed upon an individual reality" — a concept of attention borrowed from Simone Weil. Most of the moral work is done in how one sees, before one chooses. Good art helps, for it draws one out of oneself. Murdoch calls this "unselfing".
 
 Murdoch ultimately subordinates aesthetics to "the Good" as sovereign — she is not anti-Platonic in the way Gadamer is anti-Kantian. What places her here is the argument that seeing precedes doing, and that art trains the capacity to see.
 

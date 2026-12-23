@@ -1,71 +1,84 @@
 ---
 layout: default
-lastmod: 2026-07-03
+lastmod: 2026-12-23
 title: "Iris Murdoch (1919–1999)"
-description: "Murdoch argued that moral life depends on quality of perception — attention, a just and loving gaze, is the foundation of ethics, not choice or principle."
+description: "Iris Murdoch, philosopher and novelist: seeing before choosing, the mother-in-law, a just and loving gaze, the kestrel, and the Good."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Murdoch
 
 # Iris Murdoch (1919–1999)
 
-[Iris Murdoch](https://plato.stanford.edu/entries/murdoch/), the philosopher and novelist of [*The Sovereignty of Good*](#murdoch-1970), was born in Dublin in 1919. She was raised in London and studied at Oxford (Somerville College), where she overlapped with [Philippa Foot](/positioning/persons/f/foot/), Elizabeth Anscombe, and Mary Midgley during the war years when many male students were absent. She briefly worked with UNRRA in postwar Europe, where she encountered existentialism firsthand. She was a Fellow of St Anne's College, Oxford, from 1948. Her philosophical career produced a distinctive synthesis of [Plato](/positioning/persons/p/plato/), Simone Weil, and the critique of both existentialism and British moral philosophy. She wrote twenty-six novels alongside the philosophical works. Her fiction won the Booker Prize ([*The Sea, The Sea*](#murdoch-1978), 1978). [*Sartre: Romantic Rationalist*](#murdoch-1953) (1953) was her first book. She died in 1999.
+[Iris Murdoch](https://plato.stanford.edu/entries/murdoch/) was born in Dublin in 1919 and grew up in London. She studied in Oxford during the war, together with [Elizabeth Anscombe](https://en.wikipedia.org/wiki/G._E._M._Anscombe), [Philippa Foot](/positioning/persons/f/foot/) and Mary Midgley. After this she worked with refugees in Belgium and Austria. From 1948 to 1963 she taught philosophy in Oxford. She wrote the first book in English on [Jean-Paul Sartre](/positioning/persons/s/sartre/) ([1953](#murdoch-1953)) and twenty-six novels. Her best-known philosophical book, [*The Sovereignty of Good*](#murdoch-1970) (1970), consists of three lectures. She died in Oxford in 1999.
 
 ---
 
-## Key concepts
+## Before one chooses
 
-**Attention.** Murdoch borrowed the concept from Simone Weil and transformed it. For Weil, attention is ultimately directed toward God; Murdoch secularises the framework, directing attention toward the particular person or situation. Attention is both cognitive and moral — not mere accuracy of observation (a manipulator can perceive with precision) but perception coupled with love: a just and loving gaze directed upon an individual reality. Three obstacles block it: failing to notice moral relevance, inability to see past one's own fantasies, and failure to achieve just perception even when sincerely trying. The moral life is a continuous effort against these obstacles, not a series of choice-moments.
+Many philosophers of her time thought like this. The facts lie open to everybody. Morality begins only when I decide something. She found this in Oxford and in Sartre too.
 
-**The M and D example.** The example is the centrepiece of ["The Idea of Perfection"](#murdoch-1970) (1962). A mother-in-law (M) initially perceives her daughter-in-law (D) as "vulgar." Through deliberate inner effort — with no change in outward behaviour — M comes to see D as "refreshingly simple." The example is designed to show that genuine moral activity can occur entirely within consciousness, invisible to behaviourist criteria. Moral concepts like "vulgar" or "simple" are not neutral descriptions plus private endorsement but evaluatively saturated perceptions of reality. The essay is one of the three collected in [*The Sovereignty of Good*](#murdoch-1970) (1970).
-
-**Unselfing.** Murdoch drew the concept from Weil's "decreation." The ego — "the fat relentless ego" — is the primary obstacle to moral perception. Unselfing is not self-annihilation but a reorientation of consciousness: from egoistic projection toward recognition that other people are as real as oneself, possessing a distinct, opaque otherness. Practices that achieve it: contemplation of natural beauty, intellectual disciplines pursued honestly, the experience of great art. All share the quality of commanding attention away from self-concern.
-
-**The sovereignty of Good.** The Good is not a rule or a property but a transcendent reality — indefinable, unitary, necessarily existing — that functions like Plato's Sun: it illuminates particular goods without being directly visible. "The authority of morality is the authority of truth, that is, of reality." Egoism is not merely selfishness but fundamental falsehood — disconnection from what is real. Moral progress is progress in truthfulness. Murdoch's Platonism is heterodox: the Good interpenetrates ordinary experience rather than inhabiting a separate realm, and she rejects the view that virtue benefits the agent — "virtue is pointless."
-
-**Art and morality.** Good art and moral life require the same quality of self-forgetful attention to reality. Bad art consolingly reinforces the ego's fantasies; good art "invigorates without consoling." The artist who perceives truly and renders without ego-gratification demonstrates the moral capacity in its aesthetic form. In [*The Fire and the Sun*](#murdoch-1977) (1977), Murdoch engages Plato's suspicion of art and concludes that good art achieves what Plato wanted philosophy to achieve — it loosens the grip of ego and trains truthful perception.
-
-**[Against Dryness](#murdoch-1961a).** The essay diagnoses a shallow moral psychology in Anglo-American moral philosophy, shared by existentialism and British empiricism: both have left us with "too shallow and flimsy an idea of human personality." The isolated rational agent choosing freely in a value-neutral world — whether the anguished existentialist hero or the conventional rule-follower — eliminates the substantial psyche: the formed, historically conditioned, morally textured inner life that constitutes a person.
+But I can only choose within the world that I *see*, she answers. How somebody looks to me, what strikes me about him and what does not: in this most of it is already decided. So morality is not something that one switches on when there is something to decide. It goes on all the time.
 
 ---
 
-## The novels
+## The mother-in-law
 
-Murdoch wrote twenty-six novels between 1954 and 1995. [*Under the Net*](#murdoch-1954) (1954) dramatises the tension between Sartrean solipsism and Wittgensteinian conventionalism. [*The Bell*](#murdoch-1958) (1958), set among an Anglican lay community, explores opposed moral visions without endorsing either. [*A Severed Head*](#murdoch-1961b) (1961) dissects the manipulative potential of therapeutic authority. [*The Black Prince*](#murdoch-1973) (1973) is her most sustained meditation on art, eros, and truth — with competing postscripts undermining any single authoritative interpretation. [*The Sea, The Sea*](#murdoch-1978) (1978) critiques the false artist who cannot stop directing — staging reality rather than attending to it.
+A mother thinks that her son has married beneath him. She finds her daughter-in-law pert and a little rude, and always so tiresomely childish. But she behaves perfectly and lets nothing be noticed. Suppose that the young woman has gone abroad, or has died, says Murdoch. So nothing can happen any more. The mother thinks: perhaps I am old-fashioned. Perhaps I am jealous. Let me look again. And slowly she sees somebody else. The girl is not vulgar but simple, not childish but wonderfully young.
 
-The novels embody a tension her philosophy does not fully resolve. Murdoch's philosophy demands self-forgetful attention to reality; her fiction exercises authoritative creative control. Her best novels achieve what the philosophy describes — characters whose complexity exceeds the author's thematic intentions. At weaker moments, the philosophical scaffolding is too visible.
+What has she done? Nothing that anybody could see. And yet she has done something, and it was something good. Whoever looks only at actions and decisions cannot say what.
 
 ---
 
-## Contested receptions
+## A just and loving gaze
 
-**Moral realism.** Murdoch's work influenced [McDowell](#mcdowell-1979)'s foundational ["Virtue and Reason"](#mcdowell-1979) (1979), developing a Murdochian account of moral perception as the basis of virtue ethics. But scholars dispute whether her realism is meta-ethical or substantive moral philosophy. She is routinely anthologised in virtue ethics collections without having produced a systematic virtue theory. Whether a moral realism centred on perception rather than reason or action can be philosophically defensible remains open.
+What she did Murdoch calls *attention*. She has the word from Simone Weil. It is "a just and loving gaze directed upon an individual reality". *Just*, for one leaves one's own grudges out of it. *Loving*, for it is concerned with the other person. To have sharp eyes is not enough. In one of her novels ([1970](#murdoch-1970b)) there is a man who sees the weaknesses of others exactly, and he uses them to do them harm. With Weil this attention is in the end directed to God. With Murdoch it is something at which one works, day by day.
 
-**The feminist critique.** Lovibond argued that unselfing — with its emphasis on humility, receptiveness, and suppression of the impulse to act — reproduces precisely the qualities historically imposed on women: "selfless attention, attendance, and suppression of the impulse to act are precisely what has traditionally been expected of women." Murdoch's preference for writing "where it doesn't matter whether you're male or female" has been read as evasion rather than universalism.
+**The kestrel.** Why is it so hard to see somebody justly? Because the ego gets in the way. It is "fat" and "relentless", she says. It is always busy with comforting itself and making itself important. Mostly it is not that we seek our own advantage. We dream.
 
-Critics — [Nussbaum](/positioning/persons/n/nussbaum/) most sharply — press the question of whether the obstacles to moral perception are always intrapsychic (the ego's fantasies) or whether many are socially produced in ways that individual unselfing cannot reach.
+> I am looking out of my window in an anxious and resentful state of mind, oblivious of my surroundings, brooding perhaps on some damage done to my prestige. Then suddenly I observe a hovering kestrel. In a moment everything is altered. The brooding self with its hurt vanity has disappeared. There is nothing now but kestrel.
 
-[Bernard Williams](#williams-1985) gave Murdoch's "secondary moral words" the name "thick concepts" — simultaneously descriptive and evaluative — and the terminology became standard philosophical vocabulary. Williams shared her scepticism about utilitarian and Kantian moral theories but not her Platonic commitments.
+And when she then thinks of the other matter again, it seems less important ([1970](#murdoch-1970), [printed here](https://www.themarginalian.org/2019/10/21/iris-murdoch-unselfing/)). She calls this *unselfing*. It happens too when one learns a language. The language is as it is, and one has to submit to it. And it happens with good art. Most art flatters our dreams. Good art shows us something that is there without us.
 
-**Analytic philosophy** was slow to take Murdoch seriously. Her insistence on metaphysics, her Platonic commitments, and her reliance on literary and religious categories placed her outside the mainstream. [*Metaphysics as a Guide to Morals*](#murdoch-1992) (1992), based on her Gifford Lectures, defends metaphysics against positivism and deconstruction; it received remarkably little sustained philosophical engagement despite its summative ambitions.
+---
+
+## The Good
+
+Better than what? The mother wants to see the girl *better*. However well she sees her, she could always see her better still. So there is something by which she is measuring herself. Murdoch calls it the Good, and takes over the image from [Plato](/positioning/persons/p/plato/). The Good itself is hard to see. But, like the sun, it gives the light in which one sees everything else.
+
+It is no person, and it does not lie in another world. She asks how much of what was once said of God can be kept if one leaves God out. It serves no purpose either. To be good does not pay, and it is not meant to. And yet it is not our invention. What is good is decided by how things really are.
+
+**Words.** *Good* and *right* tell us little. *Pert*, *spontaneous*, *childish* tell us what somebody is like, and at the same time what we think of it. With words like these we learn to see. Later [Bernard Williams](/positioning/persons/w/williams-b/) called them [*thick*](#williams-1985).
+
+---
+
+## Not only seeing
+
+In her last large work, [*Metaphysics as a Guide to Morals*](#murdoch-1992) (1992), she sets two other things beside this. There are plain duties, for when one does not see clearly. *Do not lie* is easier to follow than *be truthful*. And in politics there are fixed sentences such as those on human rights. A state should be decent. It does not have to be perfect.
+
+---
+
+## Critics
+
+**What is it worth beside a deed?** If somebody resists a tyrant and saves innocent people, who cares what words he had in his head while he did it? So asks [Martha Nussbaum](/positioning/persons/n/nussbaum/) ([2001](#nussbaum-2001)). And something is missing, she thinks: how much our way of seeing depends on the society in which we grew up. [Bridget Clarke](#broackes-2012) (2012) thinks that attention, as Murdoch means it, already takes in the society in which a person stands (after [Megan Laverty](https://ndpr.nd.edu/reviews/iris-murdoch-philosopher-a-collection-of-essays/)).
+
+**Who has to give up the self?** It has always been asked of women more than of others that they should not think of themselves. If the highest virtue is to become nothing, it does not demand the same of everybody. This is what [Sabina Lovibond](#lovibond-2011) (2011) objects (after [Nora Hämäläinen](https://ndpr.nd.edu/reviews/iris-murdoch-gender-and-philosophy/)).
+
+**Alone with the Good.** To find what is good is a task that people have together, wrote [Alasdair MacIntyre](/positioning/persons/m/macintyre/) ([1993](#macintyre-1993)). Whoever wants to change himself must also change how he lives with others. This, he says, is missing in her.
 
 ---
 
 ## References
 
-- <span id="mcdowell-1979"></span>**[McDowell, John](https://en.wikipedia.org/wiki/John_McDowell)** (1979). [Virtue and reason](https://doi.org/10.5840/monist197962319). *The Monist* 62(3): 331–350.
+- <span id="broackes-2012"></span>**Broackes, Justin** (ed.) (2012). [*Iris Murdoch, Philosopher: A Collection of Essays*](https://doi.org/10.1093/acprof:oso/9780199289905.001.0001). Oxford: Oxford University Press.
+- <span id="lovibond-2011"></span>**Lovibond, Sabina** (2011). [*Iris Murdoch, Gender and Philosophy*](https://doi.org/10.4324/9780203830017). London: Routledge.
+- <span id="macintyre-1993"></span>**[MacIntyre, Alasdair](/positioning/persons/m/macintyre/)** (1993). [Which world do you see?](https://archive.nytimes.com/www.nytimes.com/books/98/12/20/specials/murdoch-metaphysics.html) *The New York Times*, 3 January 1993.
 - <span id="murdoch-1953"></span>**Murdoch, Iris** (1953). *Sartre: Romantic Rationalist*. Cambridge: Bowes & Bowes.
-- <span id="murdoch-1954"></span>**Murdoch, Iris** (1954). *Under the Net*. London: Chatto & Windus.
-- <span id="murdoch-1958"></span>**Murdoch, Iris** (1958). *The Bell*. London: Chatto & Windus.
-- <span id="murdoch-1961a"></span>**Murdoch, Iris** (1961a). Against dryness: a polemical sketch. *Encounter* 16 (January): 16–20.
-- <span id="murdoch-1961b"></span>**Murdoch, Iris** (1961b). *A Severed Head*. London: Chatto & Windus.
 - <span id="murdoch-1970"></span>**Murdoch, Iris** (1970). *The Sovereignty of Good*. London: Routledge & Kegan Paul.
-- <span id="murdoch-1973"></span>**Murdoch, Iris** (1973). *The Black Prince*. London: Chatto & Windus.
-- <span id="murdoch-1977"></span>**Murdoch, Iris** (1977). *The Fire and the Sun: Why Plato Banished the Artists*. Oxford: Clarendon Press.
-- <span id="murdoch-1978"></span>**Murdoch, Iris** (1978). *The Sea, The Sea*. London: Chatto & Windus.
+- <span id="murdoch-1970b"></span>**Murdoch, Iris** (1970b). *A Fairly Honourable Defeat*. London: Chatto & Windus.
 - <span id="murdoch-1992"></span>**Murdoch, Iris** (1992). *Metaphysics as a Guide to Morals*. London: Chatto & Windus.
+- <span id="nussbaum-2001"></span>**[Nussbaum, Martha C.](/positioning/persons/n/nussbaum/)** (2001). [When she was good](https://newrepublic.com/article/122264/iris-murdoch-novelist-and-philospher). *The New Republic*, 31 December 2001.
 - <span id="williams-1985"></span>**[Williams, Bernard](/positioning/persons/w/williams-b/)** (1985). *Ethics and the Limits of Philosophy*. London: Fontana.
 
 ---
 
-See also: [The standing of aesthetics in philosophy](/positioning/subjects/a/aesthetics-in-philosophy/) · [The counter-current](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/) · [Weil](https://plato.stanford.edu/entries/simone-weil/)
+See also: [Ethics](/positioning/subjects/e/ethics/)
