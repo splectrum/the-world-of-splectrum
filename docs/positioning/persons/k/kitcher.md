@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-12-23
 title: "Philip Kitcher (1947–)"
-description: "British-American philosopher of science: the organisation of cognitive labour, The Advancement of Science, the critique of Hull, and mathematics."
+description: "British-American philosopher of science: the organisation of cognitive labour, The Advancement of Science, credit and truth, and mathematics."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Kitcher
@@ -25,7 +25,7 @@ The larger polemical target of [*The Advancement of Science*](#kitcher-1993) (su
 
 Kitcher's model sits within a broader field of social epistemology — [Alvin Goldman](https://en.wikipedia.org/wiki/Alvin_Goldman)'s veritistic social epistemology, [Helen Longino](/positioning/persons/l/longino/)'s critical contextual empiricism, and [Miriam Solomon](https://en.wikipedia.org/wiki/Miriam_Solomon)'s social empiricism all address the same territory. [Longino](#longino-2025) counts Kitcher among the "reconciliationists", who "tend to argue that what is correct in the sociologists' accounts can be accommodated in orthodox accounts of scientific knowledge", and writes that with his External Standard he "joins Goldman, Haack, and Laudan in the view that it is possible to articulate a priori conditions of rationality or of epistemic warrant that operate independently of, or, perhaps one might say, orthogonally to, the social relations of science". Kitcher, reviewing *The Fate of Knowledge*, called her positive account "interesting and fruitful, although her favorite version of pluralism seems unclear and unmotivated" ([2002](#kitcher-2002): 549); she answered that their views "are closer to one another than either of us might have anticipated on the basis of our previously published work" ([2002](#longino-2002c): 573).
 
-**The critique of Hull.** [Hull](#hull-1988)'s *Science as a Process* (1988) argued that science is a genuinely selective process: theories compete, and the credit economy provides the selection mechanism. Kitcher's response: the selectional model captures the competitive dynamics but does not explain why the competition tends toward truth. A credit economy in which false but appealing ideas outcompete true but dull ones would be equally "selective" but not epistemically productive. What makes science work is not selection alone but the specific structure of the epistemic environment — the relationship between credit and empirical success, the role of replication, the norms of evidence — that makes the competition truth-tracking. Hull describes the engine; Kitcher asks why the engine runs in the right direction.
+**Credit and truth.** [Hull](#hull-1988)'s *Science as a Process* (1988) argued that scientists' wish for credit serves science. Kitcher took up the question with formal models in [*The Advancement of Science*](#kitcher-1993): even where people want credit more than truth, he argued, a community's rewards can be so arranged that truth is served ([Longino](#longino-2025)).
 
 ---
 

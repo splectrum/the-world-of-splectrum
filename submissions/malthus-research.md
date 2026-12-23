@@ -54,7 +54,7 @@ All [C, M5] unless marked.
 
 6. **Moral restraint** (1803). The second edition, four times rewritten afterwards (six editions to 1826), gathers evidence from many countries and adds a third way out: checks are now "moral restraint, vice, and misery", moral restraint being delayed marriage "not followed by irregular gratifications" [C, M2, bk I ch. 2]. In modern Europe, he finds, the preventive check does more and the positive checks less [C, M2]. So the outcome depends partly on what people choose.
 
-7. **Poor laws.** 1798, ch. 5: they tend "to increase population without increasing the food for its support", and so "in some measure create the poor which they maintain" [C, M1]. The remedy he proposed was gradual abolition [C, M3, index: "a plan of a gradual abolition"].
+7. **Poor laws.** 1798, ch. 5: they tend "to increase population without increasing the food for its support", and so "in some measure to create the poor which they maintain" [C, M1]. The remedy he proposed was gradual abolition [C, M3, index: "a plan of a gradual abolition"].
    - 1803: a man born into a full world finds that "At nature's mighty feast there is no vacant cover for him" [C, M2]; removed later [C, M5].
    - The page's infant quotation is exact for **1803** ("of no value to the society"). By 1826 it reads "of little value" [C, M3]. It is said of deserted children, and goes on: "Its principal value is on account of its being the object of one of the most delightful passions in human nature—parental affection." Give the context or drop it.
    - Appendix, in the 6th edition: "having found the bow bent too much one way, I was induced to bend it too much the other, in order to make it straight" [C, M3].
@@ -68,7 +68,7 @@ All [C, M5] unless marked.
 ## 4. Critics and replies
 
 - **William Hazlitt**, on no. 1: food is itself living and multiplies faster than people: "a grain of corn, for example, will propagate and multiply itself much faster even than the human species"; "the limit to the means of subsistence is only the want of room to raise it in" (1825). The ratios give the case "an imposing air of accuracy and profundity" (1807). [C, M7] Malthus's own text partly meets this: his arithmetical rate is about land already limited and worked harder [S, from M1 ch. 2].
-- **David Ricardo**, on no. 9: "Men err in their production; there is no deficiency of demand" (letter, 1820; date in §7). The wish to save creates demand as surely as the wish to spend; too much of one good is a mistake that corrects itself [C, M8]. **Malthus's reply**: that people would stop producing if they stopped consuming "does not impugn the general principle" [C, M4: 357].
+- **David Ricardo**, on no. 9: "Men err in their production; there is no deficiency of demand" (letter of 10 October 1820). The wish to save creates demand as surely as the wish to spend; too much of one good is a mistake that corrects itself [C, M8]. **Malthus's reply**: that people would stop producing if they stopped consuming "does not impugn the general principle" [C, M4: 357].
 - **John Maynard Keynes** (1936), for him: in the later Malthus "the notion of the insufficiency of effective demand takes a definite place as a scientific explanation of unemployment"; "Ricardo, however, was stone-deaf to what Malthus was saying" [C, M9].
 
 [S] All three. Hazlitt tests the ratios; Ricardo and Keynes together show what the glut argument is.

@@ -13,7 +13,7 @@ lastmod: 2026-05-16
 
 Natural selection operates when three conditions hold simultaneously: individuals within a population vary, that variation is heritable, and some variants leave more offspring than others in a given environment. Over generations, traits that contribute to reproductive success become more prevalent. The cumulative effect of many small differences across many generations produces adaptation without foresight, design, or direction.
 
-[Richard Lewontin](#lewontin-1970) formalised the conditions in 1970: phenotypic variation, differential fitness, and heritability of fitness. The formalisation makes clear that natural selection is not a force acting on organisms but a statistical consequence of the three conditions holding together. The formalisation describes the conditions under which selection operates in biological populations.
+[Richard Lewontin](#lewontin-1970) formalised the conditions in 1970: phenotypic variation, differential fitness, and heritability of fitness. Where the three hold, he wrote, a population will change, whatever the way in which traits are inherited.
 
 Fitness in the technical sense is relative reproductive success in a given environment, not strength, speed, or virtue. A trait that is fit in one environment may be unfit in another. Fitness is always context-dependent.
 
@@ -21,15 +21,15 @@ The mechanism has no aim. Outcomes are statistical consequences of differential 
 
 ## Sexual selection
 
-Sexual selection is [Darwin](#darwin-1871)'s second mechanism, introduced in *The Descent of Man, and Selection in Relation to Sex* (1871). Where natural selection concerns survival and reproduction generally, sexual selection concerns competition for mates and mate choice specifically. Darwin distinguished two components: intrasexual competition (typically males competing with other males for access to females) and intersexual choice (typically females choosing among males).
+Sexual selection is [Darwin](#darwin-1871)'s second mechanism, named in the *Origin* (1859) and developed in *The Descent of Man, and Selection in Relation to Sex* (1871). Where natural selection concerns survival and reproduction generally, sexual selection concerns competition for mates and mate choice specifically. Darwin distinguished two components: intrasexual competition (typically males competing with other males for access to females) and intersexual choice (typically females choosing among males).
 
-The peacock's tail was Darwin's paradigm case — a trait that is costly to survival but favoured by mate choice. [Ronald Fisher](#fisher-1930) developed the theoretical account in *The Genetical Theory of Natural Selection* (1930), showing how a preference for a trait and the trait itself can become genetically correlated in a feedback loop — "runaway" sexual selection — producing traits far more elaborate than natural selection alone would sustain.
+The peacock's tail was Darwin's paradigm case — a trait that is costly to survival but favoured by mate choice. [Ronald Fisher](#fisher-1930) developed the theoretical account in *The Genetical Theory of Natural Selection* (1930), showing how a preference for a trait and the trait itself can advance together in a feedback loop — "runaway" sexual selection — producing traits far more elaborate than natural selection alone would sustain.
 
 Sexual selection was historically underweighted in popular and even professional accounts of Darwinism. Several architects of the Modern Synthesis — [Julian Huxley](/positioning/persons/h/huxley-j/), [Ernst Mayr](/positioning/persons/m/mayr/) — questioned its importance or subsumed it under natural selection. Its revival as a major research programme dates from the 1970s, particularly [Robert Trivers](#trivers-1972)'s work on parental investment (1972), which provided the theoretical framework for predicting which sex competes and which chooses. The female-choice literature that followed has reshaped how mate selection is understood across the animal kingdom.
 
 ## Common misunderstandings
 
-**"Survival of the fittest."** The phrase was coined by [Herbert Spencer](#spencer-1864) in *Principles of Biology* (1864), not by Darwin. [Darwin](#darwin-1869) adopted it in the fifth edition of *On the Origin of Species* (1869), and later expressed ambivalence about having done so. As a shorthand it misleads: "fittest" suggests the strongest or most capable, where the technical meaning is differential reproductive success — a quiet, context-dependent, population-level quantity, not a measure of individual superiority.
+**"Survival of the fittest."** The phrase was coined by [Herbert Spencer](#spencer-1864) in *Principles of Biology* (1864), not by Darwin. [Darwin](#darwin-1869) adopted it in the fifth edition of *On the Origin of Species* (1869). As a shorthand it misleads: "fittest" suggests the strongest or most capable, where the technical meaning is differential reproductive success — a quiet, context-dependent, population-level quantity, not a measure of individual superiority.
 
 **Selection as goal-directed.** The language of adaptation invites teleological reading — organisms evolve "in order to" survive, traits exist "for" a purpose. The mechanism itself contains no goals and no foresight. Traits that increase reproductive success in a given environment tend to persist; traits that do not tend to disappear. The apparent purposiveness of biological design is a product of cumulative selection, not evidence of directedness in the process.
 

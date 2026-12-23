@@ -34,3 +34,7 @@ Lines on seed, ring and glossary pages that a rebuilt person page and its source
 15. **`human-ways-of-sharing.md`** (l.30): Piaget, "No structure without a construction". No source found for the wording. His own, checked: "To know is to assimilate reality into systems of transformations" (*Genetic Epistemology*, 1970).
 16. **Post of 2026-09-04** (l.21): "the child constructs alone". In 1962 Piaget wrote "All logical thought is socialized", and his early books make exchange with others a main driver. (l.23): scaffolding is tied to Vygotsky; the word is from Wood, Bruner and Ross (1976).
 17. **Post of 2026-09-12**: "Watson and Skinner made a virtue of the closure". True of Watson; Skinner kept private events in, and denied only that they explain.
+
+**For the person pages**
+
+18. **Hume** (batch six): should the page mention the racist footnote in "Of National Characters"? Until Jules says otherwise it stays off, under the rule of ideas first.

@@ -1,78 +1,73 @@
 ---
 layout: default
-lastmod: 2026-05-26
+lastmod: 2026-12-23
 title: "George C. Williams (1926–2010)"
-description: "George C. Williams, evolutionary biologist: the gene-level critique of group selection, adaptation, senescence, the evolution of sex, Darwinian medicine."
+description: "George C. Williams, evolutionary biologist: what counts as an adaptation, group selection, genes as information, ageing, sex and illness."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Williams
 
 # George C. Williams (1926–2010)
 
-George C. Williams, the evolutionary biologist of [*Adaptation and Natural Selection*](#williams-1966) (1966), was born on 12 May 1926 in Charlotte, North Carolina. He grew up in a working-class family. He was drafted into the US Army during the Second World War and served in Italy. After the war, he took a BA in zoology from the University of California, Berkeley (1949). He received his PhD from the University of California, Los Angeles (1955), working on fish biology.
-
-He joined the faculty at what was then the State University of New York at Stony Brook in 1960, remaining for his entire career. He was professor of ecology and evolution; he retired in 1990 but continued to publish. He was awarded the Crafoord Prize in Biosciences (1999, jointly with [Ernst Mayr](/positioning/persons/m/mayr/) and [John Maynard Smith](/positioning/persons/m/maynard-smith/)) — the Royal Swedish Academy's equivalent of the Nobel in fields the Nobel does not cover. [*The Pony Fish's Glow*](#williams-1997) (1997) is a book of popular essays on adaptation and natural history.
-
-He suffered from progressive dementia in his final years. He died on 8 September 2010 in Stony Brook, New York, aged eighty-four.
+[George C. Williams](https://www.nasonline.org/wp-content/uploads/2024/06/williams-george.pdf), the evolutionary biologist who asked what may be called an adaptation, was born in Charlotte, North Carolina, in 1926. He studied zoology at Berkeley and wrote his doctorate in Los Angeles, on fishes. After posts in Chicago and at Michigan State he taught from 1960 at the State University of New York at Stony Brook, until he retired in 1990. [*Adaptation and Natural Selection*](#williams-1966) (1966) is his best-known book. In 1999 he shared the Crafoord Prize with [John Maynard Smith](/positioning/persons/m/maynard-smith/) and [Ernst Mayr](/positioning/persons/m/mayr/). He died in 2010.
 
 ---
 
-## Adaptation and Natural Selection
+## Adaptation
 
-[*Adaptation and Natural Selection: A Critique of Some Current Evolutionary Thought*](#williams-1966) (1966) is the book that reshaped how evolutionary biologists think about the units of selection. It provided the rigorous conceptual argument that [Dawkins'](#dawkins-1976) *Selfish Gene* later popularised. The book's central move: treat adaptation as a special and onerous concept, not to be invoked without evidence of selection at the appropriate level.
+**Use is not enough.** A flying fish that has left the water must come down again, or it would die. That it comes down is good for the fish. It is no adaptation, since any heavy thing falls. Earthworms make the soil better. But their gut is built to feed the worm, and the soil gains by the way. *Adaptation and Natural Selection* asks for more than a benefit. A feature is an adaptation for some end only if it was selected because it serves that end. The book calls itself "an attack on what I consider unwarranted uses of the concept of adaptation" (quoted by [Stephen Stearns](#stearns-2011)). Progress he struck out too: nothing in the theory of natural selection suggests it.
 
-The target was the loose group-selectionist reasoning that had become common in post-Synthesis biology — the habit of explaining traits by appeal to species benefit. [V. C. Wynne-Edwards'](#wynne-edwards-1962) *Animal Dispersion in Relation to Social Behaviour* (1962) was the most systematic expression of this tendency, arguing that animals regulate their populations for the good of the species. Williams argued that this reasoning was both unnecessary and methodologically careless. If a trait can be explained by selection on individuals or genes, there is no warrant for invoking group-level selection. Group selection requires that groups behave like individuals in a population of groups, with differential group fitness and group-level heritability — conditions that are restrictive and rarely demonstrated.
+**For the good of the species?** In those years biologists often said that animals do this or that for the good of the species. Williams answered with a rule. "If it's for the good of something, and it's to arise by natural selection, it has to be produced by the natural selection of those somethings" ([1995](#williams-1995)). A trait can be for the good of the group only if groups have been selected against groups. This is a point of logic, and those who later disagreed with him accept it.
 
-The parsimony argument was not Williams' invention — [Fisher](/positioning/persons/f/fisher/) had been sceptical of group selection, and [Haldane](/positioning/persons/h/haldane/) had noted the implausibility of altruism evolving without kinship mechanisms. Williams gave the argument its most sustained and rigorous expression, and he did so at a moment when biology was ready to hear it. [Hamilton's](#hamilton-1964) inclusive fitness theory (1964) had just provided a gene-level mechanism for the evolution of apparent altruism; Williams' critique provided the conceptual framework that made the gene-level perspective a programme rather than a collection of results.
+He then made a claim of fact. Groups are few beside the animals in them, they come and go slowly, and they change while they last. So selection between them will be weak. "Group-related adaptations", the book argues, "do not, in fact, exist" (quoted by [Wilson and Wilson](#wilson-2007)). He named a test. Where groups are selected, it pays a group to have many daughters and few sons. He looked, and found the sexes about equal in number.
 
-The book also introduced a distinction between adaptation and fortuitous benefit. A trait is an adaptation only if it was shaped by selection for its current function. Many useful features of organisms are by-products of other adaptations or consequences of physical and developmental constraints — useful, but not designed. The distinction anticipated debates that [Gould and Lewontin](#gould-1979) later sharpened in the Spandrels critique (1979), though Williams remained more firmly adaptationist than either.
-
-The argument did not prove that group selection never occurs; it demonstrated that the explanatory bar for invoking it is far higher than mid-century biology had assumed. The effect was to displace group-selectionist reasoning for two decades and to establish the gene-centric perspective as the default framework in evolutionary biology. [*Natural Selection: Domains, Levels, and Challenges*](#williams-1992) (1992) restates the selectionist framework.
-
-The revival of multilevel selection theory ([Sober and D. S. Wilson](#sober-1998) 1998, and later including [E. O. Wilson's](/positioning/persons/w/wilson/) own late-career turn to group selection) reopened the question Williams had largely closed, arguing that the issue is not which level is real but how selection at multiple levels interacts in particular cases.
+**The simplest form.** He added advice on method. One should explain an adaptation by the simplest form of selection, between different forms of one gene, "unless the evidence clearly shows that the theory does not suffice" (quoted by [Elisabeth Lloyd](#lloyd-2024)). Why the gene? In every generation bodies are taken apart and their genes dealt out anew. Only something that lasts can be kept by selection. [Richard Dawkins](/positioning/persons/d/dawkins/) has said that the essence of *The Selfish Gene* stands in a couple of paragraphs of this book ([comment of 1995](#williams-1995)).
 
 ---
 
-## The evolution of senescence
+## Information and matter
 
-Williams' 1957 paper "[Pleiotropy, natural selection, and the evolution of senescence](#williams-1957)" (*Evolution* 11) proposed the antagonistic pleiotropy hypothesis: genes that confer benefits early in life but exact costs late in life will be favoured by natural selection, because selection pressure declines with age. Organisms that have already reproduced contribute less to future gene frequencies; genes that boost early survival and reproduction at the expense of later health face weaker opposing selection than they enjoy supporting selection.
+*Don Quixote* is a book. It is also a tape, if someone reads it aloud, or a pattern on a disc. "No matter what medium it's in, it's always the same book, the same information." So it is with genes. "The gene is a package of information, not an object." The DNA "is the medium, it's not the message" ([1995](#williams-1995)).
 
-The hypothesis, alongside [Peter Medawar's](#medawar-1952) mutation accumulation theory (1952), became one of the two main evolutionary accounts of ageing. Both invoke the declining force of selection with age; they differ on mechanism. Medawar proposed that deleterious mutations with late-acting effects accumulate because selection cannot efficiently remove them. Williams proposed that selection actively favours genes with early benefits and late costs. The two mechanisms are not mutually exclusive and both are now considered to contribute.
-
----
-
-## The evolution of sex
-
-The problem [*Sex and Evolution*](#williams-1975) (1975) takes up is that sexual reproduction is enormously costly. An asexual female passes all her genes to her offspring; a sexual female passes only half — the "twofold cost of sex." Why, then, is sex so nearly universal among complex organisms?
-
-Williams approached the question from a gene-level perspective. If sex exists, it must provide a gene-level advantage sufficient to overcome the twofold cost. He explored several candidate mechanisms — the lottery model (sex produces varied offspring better suited to unpredictable environments), the tangled-bank model (varied offspring reduce competition among siblings) — without arriving at a single definitive answer. The book opened the problem as a major research programme in evolutionary biology. Hamilton and colleagues later developed the parasite hypothesis — the Red Queen — as a leading explanation: sex generates the genetic variation needed to stay ahead of coevolving parasites. The question remains an active field.
+[*Natural Selection: Domains, Levels, and Challenges*](#williams-1992) (1992) builds on this. Biologists work in two domains, that of information and that of matter, and they share no measure. "Information doesn't have mass or charge or length in millimeters. Likewise, matter doesn't have bytes." In each one can ask at what level selection works. In the domain of information there are genes and whole gene pools. In that of matter there are single animals, families, insect colonies and other groups. He now also accepted that selection may work between whole branches of the tree of life ([Stearns](#stearns-2011)). Dawkins, he thought, had been misled by the habit of taking genes and DNA for the same thing ([1995](#williams-1995)).
 
 ---
 
-## Darwinian medicine
+## Ageing, sex and illness
 
-With [Randolph Nesse](#williams-1991), Williams co-founded the field of evolutionary medicine. Their 1991 paper "The Dawn of Darwinian Medicine" (*Quarterly Review of Biology* 66) argued that many features of disease and vulnerability — fever, pain, nausea, anxiety — are not malfunctions but evolved defences whose logic becomes visible only when understood in evolutionary terms. [*Why We Get Sick: The New Science of Darwinian Medicine*](#nesse-1994) (1994, with [Nesse](#nesse-1994)) brought the argument to a general audience.
+**Why we grow old.** In Chicago Williams heard a lecture in which ageing was explained as making room for the young. That seemed to him no explanation. His [paper of 1957](#williams-1957) gives another. Any animal may be eaten or fall ill at any age. So few are left in later years, and what a gene does then hardly counts. [Peter Medawar](#medawar-1952) had said this in 1952. Williams added that one gene may do several things. Take one that helps to lay down calcium in the bones of a growing animal, and later lays it down in the arteries. The early good outweighs the late harm, and the gene spreads. This is now called *antagonistic pleiotropy*.
 
-The programme does not claim that all disease has an adaptive explanation. It claims that evolutionary thinking — why has selection left this vulnerability in place? — is a necessary complement to the proximate, mechanistic explanations that dominate clinical medicine.
+**Why there is sex.** A female that made young without a male would pass on all her genes. With a male she passes on half. Why then is there sex at all? The question troubled him, because sex looked like something that is good only for the species ([Joachim Dagg](#dagg-2016)). [*Sex and Evolution*](#williams-1975) (1975) answers in two halves. Many creatures can do both: strawberries send out runners and also set seed. For them sex pays when the young will have to live in conditions unlike those of their parents. For animals with few young, like ourselves, he found no such gain. They keep to sex, he thought, because they have no ready way to do without it.
+
+**Why we get ill.** With the psychiatrist [Randolph Nesse](#nesse-1994) he asked why a body so well made is so open to illness. Their [paper of 1991](#williams-1991) gives four kinds of answer. Some of what we call illness is defence: a fever may help against an infection, and it may be wrong to bring it down. Sickness in pregnancy may keep poisons from the child. Some harmful genes are kept because they also do good, as in ageing. And our bodies were made for the life of the Stone Age, not for ours.
+
+---
+
+## Critics and replies
+
+**Lloyd.** A rule of thumb can decide a question before it is looked at. If the simpler account is to be kept until it clearly fails, the philosopher [Elisabeth Lloyd](#lloyd-2024) argued in 1988, then evidence for selection between groups will hardly ever be found, for nobody will look at the more complex models. Williams reviewed her book and wrote that her account of group selection made more sense than any other he had seen.
+
+**Sober and Wilson.** [Elliott Sober](/positioning/persons/s/sober/) and [David Sloan Wilson](/positioning/persons/w/wilson-ds/) ([1998](#sober-1998), [2011](#sober-2011)) keep his rule that only what was selected as a group can be adapted as a group. They dispute the fact. Cases with more daughters than sons, the sign he had asked for, have been found since ([2007](#wilson-2007)). In [1995](#williams-1995) Williams himself said that there is selection above the family. The argument is told on Wilson's page.
 
 ---
 
 ## References
 
-- <span id="dawkins-1976"></span>**[Dawkins, Richard](/positioning/persons/d/dawkins/)** (1976). *The Selfish Gene*. Oxford: Oxford University Press.
-- <span id="gould-1979"></span>**[Gould, Stephen Jay](/positioning/persons/g/gould/)** and [Richard C. Lewontin](/positioning/persons/l/lewontin/) (1979). [The spandrels of San Marco and the Panglossian paradigm: a critique of the adaptationist programme](https://doi.org/10.1098/rspb.1979.0086). *Proceedings of the Royal Society of London B* 205(1161): 581–598.
-- <span id="hamilton-1964"></span>**[Hamilton, W. D.](/positioning/persons/h/hamilton/)** (1964). The genetical evolution of social behaviour, [I](https://doi.org/10.1016/0022-5193%2864%2990038-4) and [II](https://doi.org/10.1016/0022-5193%2864%2990039-6). *Journal of Theoretical Biology* 7(1): 1–16, 17–52.
+- <span id="dagg-2016"></span>**Dagg, Joachim L.** (2016). [On recognising the paradox of sex](https://doi.org/10.3998/ptb.6959004.0008.003). *Philosophy and Theory in Biology* 8.
+- <span id="lloyd-2024"></span>**[Lloyd, Elisabeth](https://en.wikipedia.org/wiki/Elisabeth_Lloyd)** (2024). [Units and levels of selection](https://plato.stanford.edu/entries/selection-units/). *Stanford Encyclopedia of Philosophy* (first published 22 August 2005, revised 12 June 2024).
 - <span id="medawar-1952"></span>**[Medawar, Peter B.](/positioning/persons/m/medawar/)** (1952). *An Unsolved Problem of Biology*. London: H. K. Lewis.
 - <span id="nesse-1994"></span>**[Nesse, Randolph M.](https://en.wikipedia.org/wiki/Randolph_M._Nesse)** and George C. Williams (1994). *Why We Get Sick: The New Science of Darwinian Medicine*. New York: Times Books.
 - <span id="sober-1998"></span>**[Sober, Elliott](/positioning/persons/s/sober/)** and [David Sloan Wilson](/positioning/persons/w/wilson-ds/) (1998). *Unto Others: The Evolution and Psychology of Unselfish Behavior*. Cambridge, MA: Harvard University Press.
+- <span id="sober-2011"></span>**[Sober, Elliott](/positioning/persons/s/sober/)** and [David Sloan Wilson](/positioning/persons/w/wilson-ds/) (2011). [*Adaptation and Natural Selection* revisited](https://doi.org/10.1111/j.1420-9101.2010.02162.x). *Journal of Evolutionary Biology* 24(2): 462–468.
+- <span id="stearns-2011"></span>**[Stearns, Stephen C.](https://en.wikipedia.org/wiki/Stephen_C._Stearns)** (2011). [George Christopher Williams, 1926–2010](https://www.nasonline.org/wp-content/uploads/2024/06/williams-george.pdf). *Biographical Memoirs*. Washington, DC: National Academy of Sciences.
 - <span id="williams-1957"></span>**Williams, George C.** (1957). [Pleiotropy, natural selection, and the evolution of senescence](https://doi.org/10.1111/j.1558-5646.1957.tb02911.x). *Evolution* 11(4): 398–411.
 - <span id="williams-1966"></span>**Williams, George C.** (1966). *Adaptation and Natural Selection: A Critique of Some Current Evolutionary Thought*. Princeton: Princeton University Press.
 - <span id="williams-1975"></span>**Williams, George C.** (1975). *Sex and Evolution*. Monographs in Population Biology 8. Princeton: Princeton University Press.
 - <span id="williams-1991"></span>**Williams, George C.** and [Randolph M. Nesse](https://en.wikipedia.org/wiki/Randolph_M._Nesse) (1991). [The dawn of Darwinian medicine](https://doi.org/10.1086/417048). *Quarterly Review of Biology* 66(1): 1–22.
 - <span id="williams-1992"></span>**Williams, George C.** (1992). [*Natural Selection: Domains, Levels, and Challenges*](https://doi.org/10.1093/oso/9780195069327.001.0001). New York: Oxford University Press.
-- <span id="williams-1997"></span>**Williams, George C.** (1997). *The Pony Fish's Glow*. New York: Basic Books.
-- <span id="wynne-edwards-1962"></span>**[Wynne-Edwards, V. C.](/positioning/persons/w/wynne-edwards/)** (1962). *Animal Dispersion in Relation to Social Behaviour*. Edinburgh: Oliver and Boyd.
+- <span id="williams-1995"></span>**Williams, George C.** (1995). [A package of information](https://www.edge.org/conversation/george_c_williams-chapter-1-a-package-of-information). In [John Brockman](https://en.wikipedia.org/wiki/John_Brockman_%28literary_agent%29) (ed.), *The Third Culture: Beyond the Scientific Revolution*. New York: Simon & Schuster.
+- <span id="wilson-2007"></span>**[Wilson, David Sloan](/positioning/persons/w/wilson-ds/)** and [Edward O. Wilson](/positioning/persons/w/wilson/) (2007). [Rethinking the theoretical foundation of sociobiology](https://doi.org/10.1086/522809). *The Quarterly Review of Biology* 82(4): 327–348.
 
 ---
 
-See also: [Darwinism](/positioning/subjects/d/darwinism/) · [After the Synthesis](/positioning/subjects/d/darwinism/after-the-synthesis/)
+See also: [Darwinism](/positioning/subjects/d/darwinism/)

@@ -1,71 +1,76 @@
 ---
 layout: default
+lastmod: 2026-12-23
 title: "Herbert Spencer (1820–1903)"
-description: "Herbert Spencer's synthetic philosophy, built on evolution as a universal principle: survival of the fittest, Social Darwinism, and his fame and eclipse."
-lastmod: 2026-09-28
+description: "Herbert Spencer, philosopher of evolution: from like to unlike, life as adjustment, survival of the fittest, society as a body, equal freedom."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Spencer
 
 # Herbert Spencer (1820–1903)
 
-Herbert Spencer, the philosopher who coined "survival of the fittest", was born on 27 April 1820 in Derby. He was largely self-taught — he declined an offer from his uncle Thomas Spencer to fund Cambridge. He worked as a railway engineer (1837–41), then turned to journalism, serving as sub-editor of *The Economist* from 1848 to 1853. He resigned after receiving an inheritance from his uncle that freed him to write. By the 1870s he was supporting himself on book sales alone; his 1882 American tour was received as the visit of the leading philosopher of the age.
+[Herbert Spencer](https://iep.utm.edu/spencer/), the philosopher who looked for one law of evolution in everything, was born in Derby in 1820. His father, a schoolteacher, and an uncle taught him at home, and he declined to go to Cambridge. He worked as a railway engineer and then as a sub-editor at *The Economist*, until a legacy left him free to write. The *System of Synthetic Philosophy* (1862–96) takes its law through biology, psychology, sociology and ethics, one after the other. He died in 1903.
 
-From the mid-1850s he suffered lifelong ill health — he wrote only a few hours a day and became increasingly reclusive. He avoided public appearances and was regarded by contemporaries as nervously sensitive: a billiards game could cost him a night's sleep; he once cancelled a meeting with [Huxley](/positioning/persons/h/huxley/) to avoid a possible argument. He met Marian Evans (George Eliot) through the *Economist* circle; they were close in the 1850s. He was nominated for the Nobel Prize in Literature in 1902; the prize went to Theodor Mommsen. He declined most honours offered to him. He died on 8 December 1903 in Brighton and was buried at Highgate Cemetery. His [*Autobiography*](#spencer-1904) (1904, posthumous) was deliberately controlled — he destroyed letters before his death and declined to acknowledge influences.
+---
 
-## The synthetic system
+## The law of evolution
 
-Spencer was an evolutionist before he read [Darwin](/positioning/persons/d/darwin/). *The Development Hypothesis* appeared in 1852, seven years before *On the Origin of Species*. His evolutionism was Lamarckian as much as Darwinian, and his commitment to progressive, directional development was his own.
+**Development.** Seven years before the *Origin of Species*, in ["The development hypothesis"](#spencer-1852) (1852), Spencer asked which is easier to believe: ten million separate creations, or ten million kinds that came about by gradual change. A single cell becomes a man in twenty years. Why should a cell not have given rise to the human race in millions of years?
 
-The magnum opus, *A System of Synthetic Philosophy* (1862–96), executed across nine or ten volumes over more than thirty years, comprised *First Principles* (1862), *Principles of Biology* (1864–67), the revised *Principles of Psychology* (1870–72), *Principles of Sociology* (1874–96), and *Principles of Ethics* (1879–93). The whole point of the system was that one principle covered all domains. In [*First Principles*](#spencer-1862) he defined [evolution](/positioning/subjects/e/evolution/) — in the first edition of 1862 as "a change from an indefinite, incoherent homogeneity, to a definite, coherent heterogeneity; through continuous differentiations and integrations", and in the revised editions from 1867 in the formula that became famous:
+**From like to unlike.** From the embryologist [Karl Ernst von Baer](/positioning/persons/v/von-baer/) he had a formula. A seed or an egg is much the same all through; as it grows its parts become different from one another. "This law of organic progress is the law of all progress", says ["Progress: its law and cause"](#spencer-1857) (1857). The earth was once a molten mass, and has climates and continents. A tribe in which everyone does everything becomes a society of trades. One language becomes many. He gives a reason too. "Every cause produces more than one effect." Light a candle: there is a flame, and with it light, heat, gas and a stirring of the air, and each of these does several things in turn. So things must grow more varied.
 
-*"an integration of matter and concomitant dissipation of motion; during which the matter passes from an indefinite, incoherent homogeneity to a definite, coherent heterogeneity; and during which the retained motion undergoes a parallel transformation."*
+He says that he does not mean what people usually mean by progress. They ask whether we are happier for it. He asks what the change is in itself.
 
-The formula was meant to apply across the cosmic, the biological, the psychological, and the social — a single law of development from the simple to the complex. The ambition was enormous. The brittleness was that any advance in one domain's science could crack the whole structure.
+**The formula.** [*First Principles*](#spencer-1862) (1862) adds that the parts, as they grow different, also come to hang together: "a change from an indefinite, incoherent homogeneity, to a definite, coherent heterogeneity". In the edition of 1867 he put it in terms of matter and motion. The change goes on until a balance is reached, and there he expected "the greatest perfection and the most complete happiness". After it comes dissolution, and then perhaps the whole again. What lies behind it all we cannot know, and here he saw a place where science and religion might agree. How the word *evolution* came to have this sense is told under [the word](/positioning/subjects/e/evolution/the-word/).
 
-[*Principles of Biology*](#spencer-1864) gave life a definition of the same reach: "the broadest and most complete definition of Life will be—The continuous adjustment of internal relations to external relations."
+---
 
-## "Survival of the fittest"
+## Life and mind
 
-The phrase was introduced in [*Principles of Biology*](#spencer-1864) (1864), in response to [Darwin](#darwin-1859)'s *Origin*. Spencer's own framing: *"This survival of the fittest, which I have here sought to express in mechanical terms, is that which Mr. Darwin has called 'natural selection, or the preservation of favoured races in the struggle for life.'"* He coined it as a paraphrase of Darwin, not as a cruelty doctrine. [Darwin](#darwin-1869) adopted the phrase from the fifth edition of *Origin* (1869) onwards, after [Wallace](/positioning/persons/w/wallace/) urged him to use it to head off the personifying readings of "natural selection."
+**Adjustment.** To live, says [*The Principles of Biology*](#spencer-1864) (1864), is to keep what goes on inside in step with what goes on outside. He calls it "the continuous adjustment of internal relations to external relations". A plant turns with the light; an animal runs at a sound. Mind is more of the same. A thought is true, says [*First Principles*](#spencer-1862), when the link between two ideas matches the link between two things.
 
-## Political thought
+**Survival of the fittest.** The phrase is his, and stands in the same book, as another name for what [Darwin](/positioning/persons/d/darwin/) had called natural selection. He explained later that it does not mean the survival of the better or the stronger. The fittest are those who suit the conditions they live in, "and very often that which, humanly speaking, is inferiority, causes the survival" ([1872](#spencer-1891)). Parasites are his example: many are simpler than the forms they come from, and thrive.
 
-Spencer's politics ran from the radical liberalism of [*Social Statics*](#spencer-1851) (1851) — which included a "law of equal freedom" (each person free to do as they will, provided they do not infringe on the equal freedom of any other), a defence of women's suffrage, and an argument for the right to ignore the state — to the more conservative anti-statism of [*The Man Versus the State*](#spencer-1884) (1884). He remained throughout his life an opponent of imperialism and militarism; his attacks on the Boer War contributed to his declining popularity in Britain in his final years.
+Selection was not enough for him, however. A giraffe with a longer neck needs changes in its legs, bones and muscles too, all at once. That chance would bring them together he doubted, and he held on to the view that what is gained by use is inherited. The debate on this is told under [Lamarck](/positioning/subjects/e/evolution/lamarck/).
 
-The social-organism analogy — society as a body of differentiated, interdependent organs, with differentiation and integration as twin dynamics of social development — ran through the [*Principles of Sociology*](#spencer-1874). He distinguished militant societies (centralised, coercive, organised for war) from industrial societies (decentralised, voluntary, organised for production), and treated the movement from the first to the second as part of the evolutionary trajectory.
+---
 
-[Oliver Wendell Holmes Jr.](#holmes-1905), dissenting in *Lochner v. New York* (1905): *"The Fourteenth Amendment does not enact Mr. Herbert Spencer's Social Statics."* Spencer's individualism was being invoked by American courts to strike down labour legislation, and Holmes was naming the fact.
+## Society
 
-## Social Darwinism
+**A body that does not feel.** ["The social organism"](#spencer-1891) (1860) compares a society with a living body. Both grow; in both the parts take on different work and come to depend on one another; both outlast the units they are made of. Nobody planned the division of labour. But there is one difference, and it decides his politics. A body feels as a whole. In a society only the single members feel. So society exists for them, and not they for it.
 
-The label was applied later — [Richard Hofstadter](#hofstadter-1944)'s *Social Darwinism in American Thought* (1944) gave it broad currency. The American reception, especially through [William Graham Sumner](/positioning/persons/s/sumner/), hardened Spencer's name into a position more uniform than the work itself. Recent scholarship (Francis, Offer) treats the Social Darwinist reception as a hardening of Spencer's actual positions by later figures. Spencer did argue against state welfare and for laissez-faire — but he also argued against imperialism, militarism, and the concentration of state power, positions that sit uneasily with the Social Darwinist caricature.
+**War and trade.** In [*Political Institutions*](#spencer-1882) (1882) he sets two kinds of society side by side. A society at war is run as an army is: people have ranks, and work together because they are told to. In a society that lives by trade they work together by agreement. As war becomes rarer, he hoped, societies would pass from the first kind to the second, "to a social order in which the State exists for the benefit of individuals".
 
-## Influence and eclipse
+**Equal freedom.** The rule for such a society he had given in his first book, [*Social Statics*](#spencer-1851) (1851). "Every man has freedom to do all that he wills, provided he infringes not the equal freedom of any other man." He applied it to women as to men. He also turned it against the poor laws. The want of those who cannot or will not work was for him the hard side of a far-seeing kindness. This was before Darwin, and before the phrase about the fittest. [*The Data of Ethics*](#spencer-1879) (1879) gives morals a place in evolution. Good conduct is conduct that furthers life, one's own and that of others, and the highest life is reached only where people help one another beyond what they owe. His part in the later movement is told under [social Darwinism](/positioning/subjects/d/darwinism/social-darwinism/).
 
-Spencer's influence runs into the formation of sociology — [Émile Durkheim](/positioning/persons/d/durkheim/) engaged with him directly and critically; Talcott Parsons inherited the organic analogy and recast it as structural functionalism — into evolutionary economics through [Thorstein Veblen](/positioning/persons/v/veblen/), into libertarian political thought (often cited as a precursor by [Hayek](/positioning/persons/h/hayek/) and Nozick), and via the social-organism strand into later systems thinking.
+---
 
-The eclipse began in his own last decade: the science underneath the *Synthetic Philosophy* dated, and the work was outpaced before he died. Within a generation of his death the system was largely forgotten outside specialist circles. By the 1920s, Spencer was a name invoked mostly as a cautionary example — the thinker who tried to explain everything with one principle and whose system did not survive the advance of the sciences it claimed to unify.
+## Critics and replies
 
-## Where Spencer stops
+**James.** If mind is only adjustment to what is outside, [William James](#james-1878) (1878) objected, where are its interests and ideals? "The knower is not simply a mirror floating with no foot-hold anywhere, and passively reflecting an order that he comes upon." Mind has from its birth "a spontaneity, a vote". What we care about decides which part of the world we adjust to.
 
-Spencer treated evolution as inherently progressive and directional — heterogeneity as improvement, dissolution as a separate counter-process. Darwin himself denied any innate tendency to progressive development, and much of the later argument over [progress and direction](/positioning/subjects/e/evolution/progress-and-direction/) is an attempt to separate Darwin's theory from Spencer's direction again.
+**Huxley on the body.** If society is like a body, [T. H. Huxley](#huxley-1871) (1871) remarked, then the comparison speaks for strong government, since the brain rules the limbs, though he would not himself build on the comparison. Spencer [answered](#spencer-1891) that it rules only the limbs. Digestion and the beating of the heart, by which the body lives, go on mainly by themselves, even in sleep. Trade and industry are to society what these are to the body.
+
+**Huxley on ethics.** In [*Evolution and Ethics*](#huxley-1893) (1893) Huxley set the two against each other. In nature the fittest survive. Ethics aims at "the fitting of as many as possible to survive", and so it works against nature. Spencer [asked](#spencer-1897) how that can be, if ethics has itself come about by evolution. [G. E. Moore](#moore-1903) (1903) added that "more evolved" does not mean "better", and that whoever slides from the one to the other has made a mistake. Moore did not call it Spencer's settled view, only an influence on him; the [*Stanford Encyclopedia*](https://plato.stanford.edu/entries/spencer/) holds that the charge is mistaken.
 
 ---
 
 ## References
 
-- <span id="darwin-1859"></span>**[Darwin, Charles](/positioning/persons/d/darwin/)** (1859). [*On the Origin of Species by Means of Natural Selection, or the Preservation of Favoured Races in the Struggle for Life*](https://darwin-online.org.uk/content/frameset?itemID=F373&viewtype=text&pageseq=1). London: John Murray.
-- <span id="darwin-1869"></span>**[Darwin, Charles](/positioning/persons/d/darwin/)** (1869). [*On the Origin of Species by Means of Natural Selection, or the Preservation of Favoured Races in the Struggle for Life*](https://darwin-online.org.uk/content/frameset?itemID=F387&viewtype=text&pageseq=1), 5th edition. London: John Murray.
-- <span id="hofstadter-1944"></span>**[Hofstadter, Richard](/positioning/persons/h/hofstadter/)** (1944). *Social Darwinism in American Thought, 1860–1915*. Philadelphia: University of Pennsylvania Press (revised edition, Boston: Beacon Press, 1955).
-- <span id="holmes-1905"></span>**[Holmes, Oliver Wendell, Jr.](https://en.wikipedia.org/wiki/Oliver_Wendell_Holmes_Jr.)** (1905). [Dissenting opinion, *Lochner v. New York*](https://www.law.cornell.edu/supremecourt/text/198/45), 198 U.S. 45.
+- <span id="huxley-1871"></span>**[Huxley, Thomas Henry](/positioning/persons/h/huxley/)** (1871). [Administrative nihilism](https://mathcs.clarku.edu/huxley/CE1/AdNil.html). In *Collected Essays*, vol. 1. London: Macmillan, 1893.
+- <span id="huxley-1893"></span>**[Huxley, Thomas Henry](/positioning/persons/h/huxley/)** (1893). *Evolution and Ethics*. The Romanes Lecture. London: Macmillan. Collected in [*Evolution and Ethics and Other Essays*](https://www.gutenberg.org/ebooks/2940), *Collected Essays*, vol. 9 (with the Prolegomena and a Preface). London: Macmillan, 1894.
+- <span id="james-1878"></span>**[James, William](/positioning/persons/j/james/)** (1878). Remarks on Spencer's definition of mind as correspondence. *Journal of Speculative Philosophy* 12: 1–18. Quoted from [*Collected Essays and Reviews*](https://archive.org/details/collectedessaysr00jame), 1920.
+- <span id="moore-1903"></span>**[Moore, G. E.](https://en.wikipedia.org/wiki/G._E._Moore)** (1903). [*Principia Ethica*](https://www.gutenberg.org/ebooks/53430). Cambridge: Cambridge University Press.
 - <span id="spencer-1851"></span>**Spencer, Herbert** (1851). [*Social Statics: or, The Conditions Essential to Human Happiness Specified, and the First of Them Developed*](https://archive.org/details/socialstaticsort00spenuoft). London: John Chapman.
+- <span id="spencer-1852"></span>**Spencer, Herbert** (1852). The development hypothesis. *The Leader*, 20 March 1852 (unsigned). Linked: the reprint in [*Essays: Scientific, Political, and Speculative*](https://darwin-online.org.uk/converted/Ancillary/1852_Spencer_A29.html), vol. 1, 1890.
+- <span id="spencer-1857"></span>**Spencer, Herbert** (1857). Progress: its law and cause. *Westminster Review*, April 1857. Quoted from the reprint in [*Essays: Scientific, Political, and Speculative*](https://archive.org/details/b21728094), 1858.
 - <span id="spencer-1862"></span>**Spencer, Herbert** (1862). *First Principles*. London: Williams and Norgate. Quoted from [the printing of 1863](https://archive.org/details/firstprinciple00spen) and [the second edition, 1867](https://archive.org/details/b28709330).
 - <span id="spencer-1864"></span>**Spencer, Herbert** (1864–67). *The Principles of Biology*, [vol. 1](https://archive.org/details/b33954331_0001). London: Williams and Norgate.
-- <span id="spencer-1874"></span>**Spencer, Herbert** (1874–96). *The Principles of Sociology*. London: Williams and Norgate.
-- <span id="spencer-1884"></span>**Spencer, Herbert** (1884). [*The Man Versus the State*](https://archive.org/details/manversusstate00spen_0). London: Williams and Norgate.
-- <span id="spencer-1904"></span>**Spencer, Herbert** (1904). [*An Autobiography*](https://archive.org/details/anautobiography08spengoog). London: Williams and Norgate.
+- <span id="spencer-1879"></span>**Spencer, Herbert** (1879). [*The Data of Ethics*](https://archive.org/details/dataofethicscr00spenuoft). London: Williams and Norgate. Linked: the New York printing (Crowell).
+- <span id="spencer-1882"></span>**Spencer, Herbert** (1882). [*Political Institutions*](https://archive.org/details/politicalinstitu00spenuoft). London: Williams and Norgate.
+- <span id="spencer-1891"></span>**Spencer, Herbert** (1891). *Essays: Scientific, Political, and Speculative*, [vol. 1](https://www.gutenberg.org/ebooks/29869) and [vol. 3](https://www.gutenberg.org/ebooks/54076). London: Williams and Norgate.
+- <span id="spencer-1897"></span>**Spencer, Herbert** (1897). [*Various Fragments*](https://archive.org/details/cu31924029047657). London: Williams and Norgate.
 
 ---
 
-See also: [Mutualism](/positioning/subjects/m/mutualism/) · [Philosophy of science](/positioning/subjects/p/philosophy-of-science/) · [Darwinism](/positioning/subjects/d/darwinism/) · [Social Darwinism](/positioning/subjects/d/darwinism/social-darwinism/)
+See also: [Progress and Direction](/positioning/subjects/e/evolution/progress-and-direction/)

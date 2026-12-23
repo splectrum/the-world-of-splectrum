@@ -47,7 +47,7 @@ The response was immediate and polarising. [Lewontin, Gould, and other members o
 
 In his late career, Wilson reversed his position on the units of selection. [*The Social Conquest of Earth*](#wilson-2012) (2012) and a 2010 *Nature* paper (with [Martin Nowak and Corina Tarnita](#nowak-2010)) argued that inclusive fitness theory is mathematically flawed and that group selection — selection acting on groups of organisms, favouring groups whose members cooperate — is the correct framework for understanding the evolution of eusociality and human social behaviour.
 
-The reversal provoked sharp criticism from the inclusive fitness community. [A response letter in *Nature*](#abbot-2011) signed by 137 evolutionary biologists defended inclusive fitness theory and challenged the Nowak-Tarnita-Wilson paper's mathematical claims. The debate is ongoing; Wilson's late-career position remains a minority view within evolutionary biology, though the broader question of whether selection operates at multiple levels continues to be productive.
+The reversal provoked sharp criticism from the inclusive fitness community. [A response letter in *Nature*](#abbot-2011) signed by 137 evolutionary biologists defended inclusive fitness theory and challenged the Nowak-Tarnita-Wilson paper's mathematical claims. With [David Sloan Wilson](#wilson-2007) he had set out the case for multilevel selection in 2007. The debate is told on [D. S. Wilson's page](/positioning/persons/w/wilson-ds/).
 
 ---
 
@@ -71,6 +71,7 @@ The shortened term "biodiversity" was introduced by Walter G. Rosen, who conceiv
 - <span id="wilson-1984"></span>**Wilson, Edward O.** (1984). *Biophilia*. Cambridge, MA: Harvard University Press.
 - <span id="wilson-1988"></span>**Wilson, Edward O.** (ed.) (1988). [*Biodiversity*](https://doi.org/10.17226/989). Washington, DC: National Academy Press.
 - <span id="wilson-1992"></span>**Wilson, Edward O.** (1992). *The Diversity of Life*. Cambridge, MA: Belknap Press of Harvard University Press.
+- <span id="wilson-2007"></span>**[Wilson, David Sloan](/positioning/persons/w/wilson-ds/)** and Edward O. Wilson (2007). [Rethinking the theoretical foundation of sociobiology](https://doi.org/10.1086/522809). *The Quarterly Review of Biology* 82(4): 327–348.
 - <span id="wilson-2012"></span>**Wilson, Edward O.** (2012). *The Social Conquest of Earth*. New York: Liveright.
 - <span id="wilson-2016"></span>**Wilson, Edward O.** (2016). *Half-Earth*. New York: Liveright.
 

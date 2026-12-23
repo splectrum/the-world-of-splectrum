@@ -17,7 +17,7 @@ He joined Harvard in 1967 as assistant professor of geology and became professor
 
 ## Punctuated equilibrium
 
-Proposed with [Niles Eldredge](#eldredge-1972) in 1972 (["Punctuated Equilibria: An Alternative to Phyletic Gradualism"](#eldredge-1972)). The claim: the fossil record's dominant pattern — long periods of morphological stasis within species, interrupted by geologically rapid change associated with speciation — is not an artefact of incomplete preservation but a real biological phenomenon. In their phrase, stasis is data.
+Proposed with [Niles Eldredge](#eldredge-1972) in 1972 (["Punctuated Equilibria: An Alternative to Phyletic Gradualism"](#eldredge-1972)). The claim: the fossil record's dominant pattern — long periods of morphological stasis within species, interrupted by geologically rapid change associated with speciation — is not an artefact of incomplete preservation but a real biological phenomenon.
 
 The theory challenged the gradualist expectation built into the Modern Synthesis — that [evolution](/positioning/subjects/e/evolution/) proceeds by the slow, steady accumulation of small changes within lineages. Drawing on [Ernst Mayr](/positioning/persons/m/mayr/)'s theory of allopatric speciation, Gould and Eldredge argued that most change occurs in small peripheral populations during speciation events, and that species, once established, are resistant to change. The implication is that speciation and anagenesis (within-lineage change) are partly decoupled: a species can persist for millions of years without significant morphological evolution.
 

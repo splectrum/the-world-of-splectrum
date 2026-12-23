@@ -1,91 +1,76 @@
 ---
 layout: default
+lastmod: 2026-12-23
 title: "Charles Darwin (1809–1882)"
-description: "Victorian naturalist who proposed natural selection as the mechanism of evolution — patient observer, long accumulator, and author of one long argument."
-lastmod: 2026-05-15
+description: "Charles Darwin, naturalist: natural selection, descent with modification, sexual selection, the descent of man, expression, and his critics."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Darwin
 
 # Charles Darwin (1809–1882)
 
-Charles Robert Darwin, the naturalist of [evolution](/positioning/subjects/e/evolution/) by natural selection and of [*On the Origin of Species*](#darwin-1859) (1859), was born in Shrewsbury on 12 February 1809 into the linked Darwin and Wedgwood families — a wealthy, Whig, abolitionist provincial-gentry network that shaped him throughout. His grandfather Erasmus Darwin had been a physician, natural philosopher, and proto-evolutionist; his mother Susannah was a daughter of Josiah Wedgwood, the potter and abolitionist. She died when Darwin was eight. His father Robert, a prosperous physician, financed his career.
-
-Sent to Edinburgh in 1825 to study medicine, he abandoned it — the revulsion at surgery without anaesthetic was real. Transferred to Christ's College, Cambridge to read for the clergy, he fell in instead with the natural-history circle around the botanist [John Stevens Henslow](https://en.wikipedia.org/wiki/John_Stevens_Henslow) and the geologist Adam Sedgwick. Through Henslow, he was invited as gentleman naturalist on HMS *Beagle* under Captain Robert FitzRoy: December 1831 to October 1836, circumnavigating via South America, the Galápagos, Tahiti, New Zealand, Australia, and the Cape. The voyage was the formative event of his life.
-
-Back in London he married his first cousin Emma Wedgwood in January 1839. They moved to Down House in Kent in 1842, where he lived the rest of his life. They had ten children; three died young. Annie's death from probable tuberculosis in 1851, aged ten, was the deepest blow of his life and pivotal in his loss of religious faith. He suffered chronic ill health from the late 1830s onward — the cause never definitively established; candidates include Chagas disease contracted during the Beagle voyage, psychosomatic anxiety, lactose intolerance, and Crohn's disease. The question remains open.
-
-The transmutation notebooks opened in 1837. He read [Malthus](/positioning/persons/m/malthus/) in late September 1838 and saw how selection could work in nature: "Here then I had at last got a theory by which to work," he recalled in the [*Autobiography*](#darwin-1887). He wrote a pencil sketch in 1842. In a [letter of January 1844](#darwin-1844) he confided to [Hooker](https://en.wikipedia.org/wiki/Joseph_Dalton_Hooker): "At last gleams of light have come, & I am almost convinced (quite contrary to opinion I started with) that species are not (it is like confessing a murder) immutable." An essay followed that year; both were shelved. He spent 1846 to 1854 on barnacles, producing four authoritative volumes that established his credentials as a working systematist. He began his "big species book" in 1856, urged by [Charles Lyell](/positioning/persons/l/lyell/) and Joseph Hooker.
-
-In June 1858 a letter arrived from [Alfred Russel Wallace](/positioning/persons/w/wallace/), working in the Malay Archipelago, containing the selection mechanism Darwin had been sitting on for twenty years. Lyell and Hooker arranged for Darwin's earlier papers and Wallace's letter to be read jointly at the Linnean Society of London on 1 July 1858. Wallace, for his part, accepted the arrangement and remained on good terms with Darwin; the fairness of the arrangement to Wallace has its own scholarly literature. [*On the Origin of Species*](#darwin-1859) was published on 24 November 1859 — 1,250 copies, sold out the first day.
-
-Darwin died at Down House on 19 April 1882. He was buried in Westminster Abbey, near Newton.
-
-## The major works
-
-[*Journal of Researches*](#darwin-1839) (1839), later known as *The Voyage of the Beagle* — the observations of a young naturalist; his first public book, which established his name.
-
-The [barnacle monographs](#darwin-1851) (1851–54) — the long work he himself credited as decisive training: "I hate a Barnacle as no man ever did before," he wrote to [W. D. Fox in 1852](#darwin-1852).
-
-[*On the Origin of Species*](#darwin-1859) (1859) — his "one long argument." The book he had withheld for over twenty years.
-
-[*The Descent of Man, and Selection in Relation to Sex*](#darwin-1871) (1871) — humans placed inside nature; sexual selection introduced as a second mechanism alongside natural selection.
-
-[*The Expression of the Emotions in Man and Animals*](#darwin-1872) (1872) — continuity of emotional expression across species; one of the earliest uses of photography in scientific argument.
-
-The botanical monographs — [orchids](#darwin-1862) (1862), [climbing plants](#darwin-1865) (1865), [insectivorous plants](#darwin-1875) (1875), [the power of movement in plants](#darwin-1880) (1880) — sustained late-career work that is often underweighted in popular accounts.
-
-[*The Formation of Vegetable Mould, Through the Action of Worms*](#darwin-1881) (1881) — his last book, on earthworms, characteristically patient and small-scale. Decades of observation condensed into a quiet argument about the cumulative work of small agents.
-
-[*Autobiography*](#darwin-1887) (written 1876–82, published 1887 by his son [Francis](#darwin-1887); unexpurgated edition by [Nora Barlow](#darwin-1887), 1958) — essential primary source for his own account of his life and intellectual development.
-
-## The theory in summary
-
-Natural selection — the differential survival and reproduction of organisms with heritable variation, acting without foresight or design — is the mechanism Darwin proposed for the origin of species. How variation arises at the molecular level he could not know (Mendelian genetics was rediscovered only in 1900, the structure of DNA established in 1953). The theory, its development across his works, its reception, and its subsequent history are treated at the [Darwinism](/positioning/subjects/d/darwinism/) subject page.
-
-## Method
-
-Darwin's working method was accumulative rather than deductive. He gathered evidence across decades, corresponded with hundreds of specialists, and spent years on single organisms — barnacles, orchids, earthworms — building the observational base that made [*Origin*](#darwin-1859) possible. In his [*Autobiography*](#darwin-1887) he described "a golden rule, namely, that whenever a published fact, a new observation or thought came across me, which was opposed to my general results, to make a memorandum of it without fail and at once; for I had found by experience that such facts and thoughts were far more apt to escape from the memory than favourable ones."
-
-## Context and contemporaries
-
-The relationships that shaped his work: Henslow, who got him onto the *Beagle*; Lyell, the geological mentor and lifelong friend whose *Principles of Geology* Darwin took on the voyage; Joseph Hooker, the botanical confidant and closest correspondent; [Thomas Henry Huxley](/positioning/persons/h/huxley/), the public defender Darwin himself could not be; [Asa Gray](https://en.wikipedia.org/wiki/Asa_Gray), the American botanist and theological interlocutor; and Wallace, the co-discoverer. The Wedgwood family ties were both his support network and his political-moral background — Josiah Wedgwood's "Am I not a man and a brother?" medallion was part of the furniture of Darwin's world.
-
-Darwin was vigorously opposed to slavery throughout his life. His experience of slavery in Brazil during the Beagle voyage, described in his journals with horror, was formative. [Desmond and Moore](#desmond-2009)'s *Darwin's Sacred Cause* (2009) argues that anti-slavery convictions shaped his species thinking; that is one reading among others.
-
-His loss of religious faith was gradual, deepening especially after Annie's death. He eventually described himself as agnostic — Huxley's term. He was cautious in public and declined invitations to speak as an anti-religious campaigner. Emma remained a believer; the marriage held this difference throughout.
-
-On race, Darwin's record is complicated. He opposed slavery passionately and consistently. Some passages in [*The Descent of Man*](#darwin-1871) — ranking of peoples, civilisational-stage thinking, assumptions of racial hierarchy — reflect Victorian categories that his contemporaries shared and that his abolitionism did not displace.
-
-## "Survival of the fittest" and Social Darwinism
-
-"Survival of the fittest" was [Herbert Spencer](/positioning/persons/s/spencer/)'s phrase, not Darwin's, though Darwin adopted it in later editions of *Origin*. The label "Social Darwinism" was applied later — [Richard Hofstadter](/positioning/persons/h/hofstadter/) gave it broad currency in the mid-twentieth century. Darwin himself did not advocate the political programmes — laissez-faire economics, eugenics, colonial expansion — that came to bear his name. The reception and misuse history is treated at the Darwinism subject page.
+[Charles Darwin](https://www.encyclopedia.com/people/science-and-technology/biology-biographies/charles-robert-darwin), the naturalist of descent with modification by natural selection, was born in Shrewsbury in 1809. He began medicine at Edinburgh, gave it up, and was sent to Cambridge to become a clergyman, where John Henslow taught him botany. From December 1831 to October 1836 he sailed round the world as naturalist on the *Beagle*, "by far the most important event in my life" ([autobiography](#darwin-1887)). He opened a notebook on the change of species in 1837 and wrote out his theory in 1842 and 1844. From 1842 he lived at Down House in Kent, where he bred pigeons, watched earthworms and spent eight years on barnacles. In 1858 an essay by [Alfred Russel Wallace](/positioning/persons/w/wallace/) reached him with the same theory in it. [*On the Origin of Species*](#darwin-1859) came out the year after. He died at Down in 1882.
 
 ---
 
-It is interesting to contemplate an entangled bank, clothed with many plants of many kinds, with birds singing on the bushes, with various insects flitting about, and with worms crawling through the damp earth, and to reflect that these elaborately constructed forms, so different from each other, and dependent on each other in so complex a manner, have all been produced by laws acting around us.
+## Natural selection
 
-<small>— [*On the Origin of Species*](#darwin-1859), closing passage (1859)</small>
+**The breeders.** The *Origin* begins with what breeders do, and above all with pigeons. A fantail has thirty or forty tail feathers where other pigeons have twelve or fourteen, and an ornithologist who found the different breeds in the wild would take them for different species. Yet all of them come from the rock pigeon. "The key is man's power of accumulative selection: nature gives successive variations; man adds them up in certain directions useful to him."
+
+**The struggle.** Who chooses in nature? In the autumn of 1838 Darwin read [Malthus](/positioning/persons/m/malthus/) on population, and saw an answer. All living things have more offspring than can live. Those that differ in some way that helps them "will have a better chance of surviving, and thus be *naturally selected*". By *struggle for existence* he meant more than fighting. A plant at the edge of a desert struggles against the drought. And living things hang on one another in ways nobody would guess. Cats eat field mice, field mice destroy the nests of bumblebees, and only bumblebees, he believed, fertilise the red clover. So the number of cats in a district may settle how much clover grows there.
+
+**Small steps.** Where the prey is swift, "the swiftest and slimmest wolves would have the best chance of surviving", and they leave more young. Can this make an eye? That seems absurd at first, he grants. But there are eyes of every degree among animals now alive, from a nerve that feels light upwards, and each is of use to its owner. He also says what would prove him wrong. "If it could be demonstrated that any complex organ existed, which could not possibly have been formed by numerous, successive, slight modifications, my theory would absolutely break down." Selection was for him the main means of change, not the only one. And it aims at nothing: "I believe … in no law of necessary development."
+
+**The name.** Wallace thought that "selection" sounded as if someone were choosing, and proposed [Spencer](/positioning/persons/s/spencer/)'s phrase, survival of the fittest. Darwin liked it, and missed in it a noun that could govern a verb ([1866](#darwin-1866)). From the [fifth edition](#darwin-1869) (1869) the *Origin* uses both.
+
+---
+
+## Descent
+
+**Why there are kinds.** Selection explains how a species changes. Why does one become many? Darwin's answer is *divergence*. A country can feed only so many flesh-eaters that hunt in one way. If some of their descendants climb trees, and others hunt in the water, more of them can live. The more the descendants differ, the more places they can fill. The only diagram in the *Origin* shows the result, lines that branch and branch again.
+
+**One pattern.** "What can be more curious than that the hand of a man, formed for grasping, that of a mole for digging, the leg of the horse, the paddle of the porpoise, and the wing of the bat, should all be constructed on the same pattern". If each had been made for its purpose, there would be no reason for it. If all come from one ancestor, it is what one expects: "unity of type is explained by unity of descent." In the same way he read the likeness of embryos, and the mocking-thrushes of the Galápagos, of which three close kinds live each on an island of its own. All life, he thought, has probably come from one first form. The evidence is told under [common descent](/positioning/subjects/d/darwinism/common-descent/).
+
+**What he did not know.** "The laws governing inheritance are quite unknown", the *Origin* says. [*The Variation of Animals and Plants under Domestication*](#darwin-1868) (1868) offers a guess, which he called *pangenesis*. Every part of the body throws off tiny grains, which gather in the egg and the seed, and may sleep there for generations. How his theory came together with the science of heredity is told under [integration with genetics](/positioning/subjects/d/darwinism/integration-with-genetics/).
+
+---
+
+## Mates, minds and faces
+
+**Sexual selection.** The peacock's tail does not help it to live. Beside the struggle for existence the *Origin* sets another, between males for the females. Whoever loses it does not die, and has few young or none. [*The Descent of Man*](#darwin-1871) (1871) gives it the larger part of two volumes. It works in two ways: rivals are driven off, or partners are charmed. The male Argus pheasant shows the eye-spots on his wings only when he courts, so that "the most refined beauty may serve as a charm for the female, and for no other purpose".
+
+**The descent of man.** Between the minds of humans and of the higher animals the difference is "one of degree and not of kind". Even conscience he did not except. Any animal that lives with others and feels with them would come to have a moral sense, once its intellect had grown as ours has. It need not be our moral sense. If people were raised like bees in a hive, he says, unmarried sisters would think it a sacred duty to kill their brothers. The so-called races of man pass into one another, and all come from one stock.
+
+When the weak are cared for they have children too, he writes in the same book, and this must be bad for the race. But to withhold help would be possible only at the cost of "the noblest part of our nature". What others made of such passages is told under [social Darwinism](/positioning/subjects/d/darwinism/social-darwinism/).
+
+**Expression.** A dog that sees a stranger walks stiffly, with its tail up and its hair on end. When it finds that the stranger is its master, everything turns round: the body sinks, the tail wags, the hair lies smooth. None of this is of any use to the dog. It is simply the opposite of the first posture. [*The Expression of the Emotions in Man and Animals*](#darwin-1872) (1872) explains it by a principle of *antithesis*, beside useful habits and the direct action of the nerves. The chief expressions, Darwin found by asking correspondents in many lands, are the same all over the world.
+
+---
+
+## Critics and replies
+
+**Jenkin.** The engineer [Fleeming Jenkin](#jenkin-1867) (1867) pointed out that a single animal with a lucky difference has to mate with ordinary ones. Its advantage is halved in its young, halved again in theirs, and soon swamped. Darwin took this seriously. The [fifth edition](#darwin-1869) says that he had not seen how rarely a single variation could last, and puts the weight on small differences that many individuals share.
+
+**Gray.** The botanist [Asa Gray](#gray-1860), his ally in America, asked him to suppose that the variations themselves had been led along useful lines. Darwin [answered](#darwin-1868) with his pigeons. Did the Creator arrange for their crops and tail feathers to vary so that a fancier might breed the grotesque pouter and the fantail? Yet if a Creator foresees everything, he added, we face a difficulty "as insoluble as is that of free will and predestination".
+
+**Wallace.** The man who had found natural selection with him went another way on two points. That females choose by beauty Wallace could hardly accept; bright colours came for him from a surplus of vigour ([1889](#wallace-1889)). And selection could have given "savage man" a brain only a little better than an ape's. The human mind had some other source, Wallace held, a higher intelligence that guided it ([1870](#wallace-1870)).
 
 ---
 
 ## References
 
-- <span id="darwin-1839"></span>**Darwin, Charles** (1839). [*Journal of Researches into the Geology and Natural History of the Various Countries Visited by H.M.S. Beagle*](https://darwin-online.org.uk/content/frameset?itemID=F11&viewtype=image&pageseq=1). London: Henry Colburn.
-- <span id="darwin-1844"></span>**Darwin, Charles** (1844). [Letter to J. D. Hooker, 11 January 1844](https://www.darwinproject.ac.uk/view/letters/DCP-LETT-729). Darwin Correspondence Project, letter no. 729.
-- <span id="darwin-1851"></span>**Darwin, Charles** (1851–54). *A Monograph of the Sub-class Cirripedia*, [vol. 1](https://darwin-online.org.uk/content/frameset?itemID=F339.1&viewtype=text&pageseq=1) (1851 [=1852]) and [vol. 2](https://darwin-online.org.uk/content/frameset?itemID=F339.2&viewtype=text&pageseq=1) (1854). London: Ray Society. With [*A Monograph on the Fossil Lepadidæ*](https://darwin-online.org.uk/content/frameset?itemID=F342.1&viewtype=text&pageseq=1) (1851) and [*A Monograph on the Fossil Balanidæ and Verrucidæ*](https://darwin-online.org.uk/content/frameset?itemID=F342.2&viewtype=text&pageseq=1) (1854 [=1855]). London: Palæontographical Society.
-- <span id="darwin-1852"></span>**Darwin, Charles** (1852). [Letter to W. D. Fox, 24 October 1852](https://www.darwinproject.ac.uk/view/letters/DCP-LETT-1489). Darwin Correspondence Project, letter no. 1489.
 - <span id="darwin-1859"></span>**Darwin, Charles** (1859). [*On the Origin of Species by Means of Natural Selection, or the Preservation of Favoured Races in the Struggle for Life*](https://darwin-online.org.uk/content/frameset?itemID=F373&viewtype=text&pageseq=1). London: John Murray.
-- <span id="darwin-1862"></span>**Darwin, Charles** (1862). [*On the Various Contrivances by which British and Foreign Orchids are Fertilised by Insects*](https://darwin-online.org.uk/content/frameset?itemID=F800&viewtype=text&pageseq=1). London: John Murray.
-- <span id="darwin-1865"></span>**Darwin, Charles** (1865). [On the movements and habits of climbing plants](https://darwin-online.org.uk/content/frameset?itemID=F1733&viewtype=text&pageseq=1). *Journal of the Linnean Society (Botany)* 9: 1–118.
+- <span id="darwin-1866"></span>**Darwin, Charles** (1866). [Letter to A. R. Wallace, 5 July 1866](https://www.darwinproject.ac.uk/view/letters/DCP-LETT-5145). Darwin Correspondence Project, letter no. 5145.
+- <span id="darwin-1868"></span>**Darwin, Charles** (1868). *The Variation of Animals and Plants under Domestication*, 2 vols ([vol. 1](https://darwin-online.org.uk/converted/published/1868_Variation_F877/1868_Variation_F877.1.html), [vol. 2](https://darwin-online.org.uk/converted/published/1868_Variation_F877/1868_Variation_F877.2.html)). London: John Murray.
+- <span id="darwin-1869"></span>**Darwin, Charles** (1869). [*On the Origin of Species by Means of Natural Selection, or the Preservation of Favoured Races in the Struggle for Life*](https://darwin-online.org.uk/content/frameset?itemID=F387&viewtype=text&pageseq=1), 5th edition. London: John Murray.
 - <span id="darwin-1871"></span>**Darwin, Charles** (1871). *The Descent of Man, and Selection in Relation to Sex*, [vol. 1](https://darwin-online.org.uk/content/frameset?itemID=F937.1&viewtype=text&pageseq=1) and [vol. 2](https://darwin-online.org.uk/content/frameset?itemID=F937.2&viewtype=text&pageseq=1). London: John Murray.
 - <span id="darwin-1872"></span>**Darwin, Charles** (1872). [*The Expression of the Emotions in Man and Animals*](https://darwin-online.org.uk/content/frameset?itemID=F1142&viewtype=text&pageseq=1). London: John Murray.
-- <span id="darwin-1875"></span>**Darwin, Charles** (1875). [*Insectivorous Plants*](https://darwin-online.org.uk/content/frameset?itemID=F1217&viewtype=text&pageseq=1). London: John Murray.
-- <span id="darwin-1880"></span>**Darwin, Charles** (1880). [*The Power of Movement in Plants*](https://darwin-online.org.uk/content/frameset?itemID=F1325&viewtype=text&pageseq=1). London: John Murray.
-- <span id="darwin-1881"></span>**Darwin, Charles** (1881). [*The Formation of Vegetable Mould, Through the Action of Worms, with Observations on their Habits*](https://darwin-online.org.uk/content/frameset?itemID=F1357&viewtype=text&pageseq=1). London: John Murray.
 - <span id="darwin-1887"></span>**Darwin, Charles** (1887). Autobiography. In [Francis Darwin](https://en.wikipedia.org/wiki/Francis_Darwin) (ed.), [*The Life and Letters of Charles Darwin, Including an Autobiographical Chapter*](https://darwin-online.org.uk/content/frameset?itemID=F1452.1&viewtype=text&pageseq=1), vol. 1. London: John Murray. Unexpurgated edition: [Nora Barlow](https://en.wikipedia.org/wiki/Nora_Barlow) (ed.), [*The Autobiography of Charles Darwin 1809–1882. With the Original Omissions Restored*](https://darwin-online.org.uk/content/frameset?itemID=F1497&viewtype=text&pageseq=1). London: Collins, 1958.
-- <span id="desmond-2009"></span>**[Desmond, Adrian](https://en.wikipedia.org/wiki/Adrian_Desmond)** and [James Moore](https://en.wikipedia.org/wiki/James_Moore_(biographer)) (2009). *Darwin's Sacred Cause: Race, Slavery and the Quest for Human Origins*. London: Allen Lane.
+- <span id="gray-1860"></span>**[Gray, Asa](https://en.wikipedia.org/wiki/Asa_Gray)** (1860). Natural selection not inconsistent with natural theology. Reprinted in [*Darwiniana*](https://www.gutenberg.org/ebooks/5273), 1876.
+- <span id="jenkin-1867"></span>**[Jenkin, Fleeming](https://en.wikipedia.org/wiki/Fleeming_Jenkin)** (1867). [The origin of species](https://www.victorianweb.org/science/science_texts/jenkins.html). *North British Review* 46: 149–171 (unsigned).
+- <span id="wallace-1870"></span>**[Wallace, Alfred Russel](/positioning/persons/w/wallace/)** (1870). [*Contributions to the Theory of Natural Selection: A Series of Essays*](https://archive.org/details/contributionstot00wall). London: Macmillan.
+- <span id="wallace-1889"></span>**[Wallace, Alfred Russel](/positioning/persons/w/wallace/)** (1889). [*Darwinism: An Exposition of the Theory of Natural Selection, with Some of Its Applications*](https://archive.org/details/darwinismexposit00walluoft). London: Macmillan.
 
 ---
 
-See also: [Mutualism](/positioning/subjects/m/mutualism/) · [Progress and Direction](/positioning/subjects/e/evolution/progress-and-direction/) · [Social Darwinism](/positioning/subjects/d/darwinism/social-darwinism/)
+See also: [Progress and Direction](/positioning/subjects/e/evolution/progress-and-direction/) · [Mutualism](/positioning/subjects/m/mutualism/)

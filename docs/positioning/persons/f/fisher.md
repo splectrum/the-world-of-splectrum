@@ -1,74 +1,71 @@
 ---
 layout: default
-lastmod: 2026-05-26
+lastmod: 2026-12-23
 title: "R. A. Fisher (1890–1962)"
-description: "British statistician and geneticist: founder of population genetics, the fundamental theorem of natural selection, analysis of variance, and his eugenics."
+description: "Ronald A. Fisher, statistician: genes and natural selection, the fundamental theorem, runaway selection, the sex ratio, and tests of chance."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Fisher
 
 # R. A. Fisher (1890–1962)
 
-R. A. Fisher, the statistician and geneticist of [*The Genetical Theory of Natural Selection*](#fisher-1930) (1930) and the analysis of variance, was born on 17 February 1890 in East Finchley, London. He had severe myopia from childhood, uncorrectable at the time; his mathematics tutor at Harrow trained him to work problems without pen and paper, developing an exceptional capacity for geometric and spatial reasoning. He received a BA in mathematics from Gonville and Caius College, Cambridge (1912), with a further year studying statistical mechanics and the theory of errors.
-
-He worked at an investment house in London (1913–15), then as a statistician for the City of London (1915–19) while also teaching physics and mathematics. He was unable to serve in the First World War due to his poor eyesight. He was statistician at Rothamsted Experimental Station (1919–33), where he developed the analysis of variance, experimental design, and much of what became the modern statistical toolkit — working on agricultural field trials. He was Galton Professor of Eugenics at University College London (1933–43), succeeding Karl Pearson, and Balfour Professor of Genetics at Cambridge (1943–57). After retirement, he moved to Adelaide, Australia, at the invitation of E. A. Grubb, and worked at the CSIRO Division of Mathematical Statistics until his death on 29 July 1962.
-
-He was elected Fellow of the Royal Society (1929) and knighted (1952). He received the Royal Medal (1938), the Darwin Medal (1948) and the Copley Medal (1955). He was a founding fellow of the International Biometric Society and the Genetics Society.
+[Ronald A. Fisher](https://mathshistory.st-andrews.ac.uk/Biographies/Fisher/), the statistician who joined Mendel's heredity to Darwin's selection, was born in London in 1890. He studied mathematics at Cambridge and taught it at schools during the First World War. In 1919 he went to Rothamsted, an agricultural research station, to make sense of sixty-six years of records of crops and weather. The methods he worked out there are in [*Statistical Methods for Research Workers*](#fisher-1925) (1925) and [*The Design of Experiments*](#fisher-1935) (1935). [*The Genetical Theory of Natural Selection*](#fisher-1930) (1930) is his book on evolution. From 1933 he was Galton Professor of Eugenics in London, and from 1943 to 1957 professor of genetics at Cambridge. He died in Adelaide in 1962.
 
 ---
 
-## Population genetics
+## Heredity and selection
 
-Fisher's central achievement was to demonstrate mathematically that the Mendelian theory of discrete inheritance produces exactly the continuous variation that biometricians observed in natural populations — and that natural selection acting on this variation is sufficient to drive adaptive evolution. The paper that reconciled biometry with Mendelism was ["The correlation between relatives on the supposition of Mendelian inheritance"](#fisher-1918) (1918). [*The Genetical Theory of Natural Selection*](#fisher-1930) (1930) demonstrated that Mendelian inheritance and Darwinian natural selection are not merely compatible but mutually reinforcing — that continuous variation in a population can arise from the combined effects of many genes, each of small effect, and that natural selection acting on this variation is a powerful and directional force. His mathematics is among the foundations on which the Modern Synthesis rests.
+**Tall, short and in between.** [Mendel](/positioning/persons/m/mendel/)'s peas were tall or short. People are of every height. Did heredity in humans follow other rules? Fisher's [paper of 1918](#fisher-1918) showed that it need not. If many of Mendel's factors each add a little to height, all heights will come about, most people will be near the middle, and few will be very tall or very short.
 
-**The fundamental theorem of natural selection.** Published in [*The Genetical Theory of Natural Selection*](#fisher-1930) (1930): the rate of increase in the mean fitness of a population at any time is equal to its additive genetic variance in fitness at that time. The theorem gives natural selection a quantitative expression. Its interpretation has been debated since publication — Fisher's own formulation was narrower than many subsequent presentations assumed, applying to the additive genetic component of fitness rather than to total fitness — but its significance as the first rigorous mathematical statement of selection's power is not disputed.
+**Why it must be grains and not paint.** Many had thought that what comes from father and mother is blended, as two paints are. Then half of the differences between people would be lost in every generation, and selection would soon have nothing to choose from. In Mendel's scheme nothing is blended. A gene that does not show is still there, and is handed on whole. Fisher compared it with a gas, whose particles collide without losing speed. If they lost some at each collision, something outside would have to keep them moving.
 
-**Runaway sexual selection.** [Fisher](#fisher-1930) developed the theoretical account of how a preference for a trait and the trait itself can become genetically correlated in a positive feedback loop. The peacock's tail is the paradigm case: once a female preference for long tails exists, males with longer tails are selected and the preference-trait correlation amplifies across generations, producing elaborate ornaments far beyond what natural selection alone would sustain. [Darwin](/positioning/persons/d/darwin/) had identified sexual selection; Fisher gave it its mathematical logic.
+**The fundamental theorem.** "The rate of increase in fitness of any organism at any time is equal to its genetic variance in fitness at that time." *Fitness* here is the number of offspring one has, and *genetic variance* is a measure of how much the members of a population differ in this by inheritance. Suppose half of a population leaves one offspring each and the other half three, and the young are like their parents. The average is two. In the next generation three in four are of the better kind, and the average is two and a half. Had all left two, nothing would have changed. This holds as long as nothing else changes. Selection feeds on differences, and goes as fast as there are differences to feed on.
 
-**The Fisher-Wright tension.** Fisher and [Sewall Wright](/positioning/persons/w/wright/) represented two emphases within population genetics. Fisher emphasised large populations, additive gene effects, and the directional power of natural selection. Wright emphasised small populations, gene interaction (epistasis), genetic drift, and the "shifting balance" theory in which drift moves small populations between adaptive peaks. The tension between Fisherian and Wrightian emphases structured population genetics through the mid-twentieth century and has never fully resolved.
+He set this beside the second law of thermodynamics. Both hold for large numbers, whatever the single members are made of. But in physics order is lost, while evolution is generally thought to bring more of it.
 
-[Mayr](/positioning/persons/m/mayr/) and the naturalists pressed their own perspective against Fisher's programme ([Mayr](#mayr-1959b), "Where are we?", 1959) — populations, geographic variation, species formation — and the tension between Fisher's gene-frequency mathematics and their organism-centred biology was a constitutive tension within the Modern Synthesis itself.
+Then why is the world not full of ever fitter creatures? Because their surroundings get worse. The climate changes, and, more important, the others improve as well. "As each organism increases in fitness, so will its enemies and competitors increase in fitness."
 
----
+**Small steps.** Think of a microscope that is nearly in focus. A large turn of the screws, made blindly, will almost surely spoil the picture. A very small one has an even chance of making it better. So Fisher expected living things to become fitted to their world by many small changes.
 
-## Statistics
+**Runaway.** Why do peacocks have such tails? [Darwin](/positioning/persons/d/darwin/) had said that the hens choose them. Fisher asked where the hens' taste comes from. Suppose that a somewhat longer plume was once of some small use. Hens that liked it had sons with longer plumes. If other hens like them too, these sons have many young, and pass on both the plume and the taste for it. So plume and taste "advance together", and ever faster, until the plumes cost the cocks so many lives that the plainer ones do better.
 
-Fisher's statistical work, developed primarily at Rothamsted from 1919 to 1933, laid the foundations of modern frequentist statistics:
+**Sons and daughters.** Every child has one father and one mother. If there are few males, each of them has more young than a female has. Parents who have sons then gain, and sons become more common until the advantage is gone. The same holds the other way round. So the numbers stay about equal. To be exact, he adds, what is equal is what parents spend on sons and on daughters.
 
-**Analysis of variance (ANOVA).** A method for partitioning observed variation into components attributable to different sources — treatment effects, environmental variation, interactions. Developed for the analysis of agricultural field trials; became the dominant tool for experimental analysis across the sciences.
-
-**Maximum likelihood.** A general method for estimating parameters by finding the values that make the observed data most probable. Fisher developed the theory, proved its asymptotic efficiency, and established it as the standard approach to statistical estimation.
-
-**Experimental design.** Randomisation, replication, blocking, factorial design — the principles of how to structure experiments so that valid inferences can be drawn. Fisher's [*The Design of Experiments*](#fisher-1935) (1935) codified these principles; the randomised controlled trial follows from them.
-
-**Significance testing.** Fisher formalised the use of p-values as a measure of evidence against a null hypothesis. The p < 0.05 threshold, which became ubiquitous across the sciences, was Fisher's suggestion — originally offered as a convenient convention, not as a rigid rule.
-
-[*Statistical Methods for Research Workers*](#fisher-1925) (1925) set out the statistical toolkit and went through fourteen editions.
-
-The statistical and genetic work are deeply connected. Fisher's earliest statistical innovations (the method of maximum likelihood, the distribution of the correlation coefficient) emerged from questions about inheritance and variation. Rothamsted gave him both the data and the problems; genetics gave him the motivation.
+**Man.** The last five chapters of the book turn to human societies. Civilisations decline, he argued, because their upper classes have few children, and as a supporter of eugenics he proposed family allowances that rise with the wage, so that the better placed would no longer lose by having children. He held that these chapters could not be separated from the rest. [Walter Bodmer and others](#bodmer-2021) (2021) set out his views on eugenics.
 
 ---
 
-## Eugenics
+## Chance and experiment
 
-Fisher was a committed eugenicist throughout his life. He served as chairman of the University of Cambridge Eugenics Society, was a member of the Eugenics Society (later the Galton Institute), and the second half of [*The Genetical Theory of Natural Selection*](#fisher-1930) is devoted to eugenic arguments — including the claim that the decline of civilisations is caused by the differential fertility of social classes, with the upper classes reproducing less than the lower.
+**The lady and the tea.** A lady says that she can taste whether the tea or the milk was poured first. How does one test this? Give her eight cups, four of each kind, in an order settled by chance, and tell her so. If she only guesses, she will sort all eight rightly once in seventy times. So if she does it, either something rare has happened or she can taste the difference. This is Fisher's *test of significance*. One supposes that nothing but chance is at work, and asks how often chance would do as well.
 
-Fisher's eugenics was not incidental to his scientific work. His statistical innovations and his eugenic commitments grew from the same intellectual programme. His interest in genetics was motivated from the start by eugenic concerns — understanding the inheritance of human traits in order to improve the human stock. His appointment at UCL was to the Galton Chair of Eugenics, a post explicitly designed around this programme. For the Eugenics Society he sat on the British government's Brock Committee (1932–34), which rejected compulsory sterilisation and recommended legalising voluntary sterilisation; Fisher did its statistical analysis. After the war he wrote a reference for the German human geneticist Otmar von Verschuer, stating that the Nazi Party had "sincerely wished to benefit the German racial stock, especially by the elimination of manifest defectives". [Evans](#evans-2020) (2020) reads the letter as sympathy for Nazi policy; [Bodmer and colleagues](#bodmer-2021) (2021) dispute that reading.
+**One in twenty.** Where is the line? In 1925 he found it "convenient" to take notice of a result that chance would give no more than once in twenty times. It became a fixed rule in many sciences. He had not meant it so. No single experiment is enough, he wrote, and no scientist holds to one level under all conditions (quoted by [Valentin Amrhein and others](#amrhein-2017)).
 
-The post-war reckoning with eugenics has reached Fisher's legacy directly. In 2020, Gonville and Caius College removed Fisher's name from a stained-glass window; the same year, the R. A. Fisher Committee was established to address Fisher's eugenic legacy within the statistical community. UCL's history of eugenics review has examined the institutional context in which Fisher and Pearson worked. How Fisher's scientific contributions stand alongside his eugenic commitments is a live question — debated within statistical societies, addressed by Cambridge colleges, and worked through in the history of biology.
+**Drawing lots in a field.** One half of a field may have better soil. If the new manure goes there, nobody can tell which of the two made the wheat grow. So let chance decide which plot gets what. Then the test can be trusted. And change several things at once, in all combinations, for only in this way does one see how they act on one another. To sort out afterwards how much of the difference comes from the manure, how much from the soil, and how much from neither, he devised the *analysis of variance*.
+
+---
+
+## Critics and replies
+
+**Neyman and Pearson.** A single test, [Jerzy Neyman and Egon Pearson](#neyman-1933) (1933) objected, tells us nothing about whether this one hypothesis is true. It can only be a rule to act by, chosen so that in the long run we shall not often be wrong. And one can be wrong in two ways: by seeing an effect that is not there, or by missing one that is. Fisher's view was that a scientist "gives his mind to each particular case in the light of his evidence and his ideas". What is used today is often a mixture of the two ([Amrhein and others](#amrhein-2017)).
+
+**The theorem.** If the theorem says that the average fitness of a population always rises, it is false in most cases. [George Price](/positioning/persons/p/price/) read it differently in [1972](#price-1972b). Fisher, he said, speaks of one part of the change, the part that is due to selection. The rest, with the enemies and competitors in it, is left out. [Warren Ewens](#ewens-1989) (1989) agreed, and concluded that the theorem, read in this way, says less than Fisher claimed for it (quoted by [John Baez](#baez-2021)).
 
 ---
 
 ## References
 
+- <span id="amrhein-2017"></span>**Amrhein, Valentin**, Fränzi Korner-Nievergelt and Tobias Roth (2017). [The earth is flat (p > 0.05): significance thresholds and the crisis of unreplicable research](https://doi.org/10.7717/peerj.3544). *PeerJ* 5: e3544.
+- <span id="baez-2021"></span>**[Baez, John](https://en.wikipedia.org/wiki/John_C._Baez)** (2021). [The fundamental theorem of natural selection](https://doi.org/10.3390/e23111436). *Entropy* 23(11): 1436.
 - <span id="bodmer-2021"></span>**[Bodmer, Walter](https://en.wikipedia.org/wiki/Walter_Bodmer)**, R. A. Bailey, Brian Charlesworth, Adam Eyre-Walker, Vernon Farewell, Andrew Mead and Stephen Senn (2021). [The outstanding scientist, R.A. Fisher: his views on eugenics and race](https://doi.org/10.1038/s41437-020-00394-6). *Heredity* 126(4): 565–576.
-- <span id="evans-2020"></span>**[Evans, Richard J.](https://en.wikipedia.org/wiki/Richard_J._Evans)** (2020). [R. A. Fisher and the science of hatred](https://www.newstatesman.com/long-reads/2020/07/ra-fisher-and-science-hatred). *New Statesman*, July 2020.
+- <span id="ewens-1989"></span>**[Ewens, Warren](https://en.wikipedia.org/wiki/Warren_Ewens)** (1989). [An interpretation and proof of the fundamental theorem of natural selection](https://doi.org/10.1016/0040-5809%2889%2990028-2). *Theoretical Population Biology* 36(2): 167–180.
 - <span id="fisher-1918"></span>**Fisher, R. A.** (1918). [The correlation between relatives on the supposition of Mendelian inheritance](https://doi.org/10.1017/S0080456800012163). *Transactions of the Royal Society of Edinburgh* 52(2): 399–433.
 - <span id="fisher-1925"></span>**Fisher, R. A.** (1925). *Statistical Methods for Research Workers*. Edinburgh: Oliver and Boyd.
 - <span id="fisher-1930"></span>**Fisher, R. A.** (1930). *The Genetical Theory of Natural Selection*. Oxford: Clarendon Press.
 - <span id="fisher-1935"></span>**Fisher, R. A.** (1935). *The Design of Experiments*. Edinburgh: Oliver and Boyd.
-- <span id="mayr-1959b"></span>**[Mayr, Ernst](/positioning/persons/m/mayr/)** (1959). [Where are we?](https://doi.org/10.1101/sqb.1959.024.01.003) *Cold Spring Harbor Symposia on Quantitative Biology* 24: 1–14.
+- <span id="neyman-1933"></span>**[Neyman, Jerzy](https://en.wikipedia.org/wiki/Jerzy_Neyman)** and [Egon Pearson](https://en.wikipedia.org/wiki/Egon_Pearson) (1933). [On the problem of the most efficient tests of statistical hypotheses](https://doi.org/10.1098/rsta.1933.0009). *Philosophical Transactions of the Royal Society A* 231: 289–337.
+- <span id="price-1972b"></span>**Price, George R.** (1972). [Fisher's 'fundamental theorem' made clear](https://doi.org/10.1111/j.1469-1809.1972.tb00764.x). *Annals of Human Genetics* 36(2): 129–140.
 
 ---
 
-See also: [Darwinism](/positioning/subjects/d/darwinism/) · [The Integration with Genetics](/positioning/subjects/d/darwinism/integration-with-genetics/)
+See also: [Darwinism: integration with genetics](/positioning/subjects/d/darwinism/integration-with-genetics/)

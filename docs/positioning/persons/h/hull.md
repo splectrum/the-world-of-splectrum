@@ -1,57 +1,77 @@
 ---
 layout: default
-lastmod: 2026-05-28
+lastmod: 2026-12-23
 title: "David Hull (1935–2010)"
-description: "American philosopher of biology: Science as a Process, the replicator-interactor framework, selection theory applied to science, species as individuals."
+description: "David Hull, philosopher of biology: species as individuals, replicators and interactors, science as a process of selection, and credit in science."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Hull
 
 # David Hull (1935–2010)
 
-David Hull, the philosopher of biology who applied Darwinian selection theory to the [evolution](/positioning/subjects/e/evolution/) of science itself, was born on 15 June 1935 in Evanston, Illinois. He was an undergraduate at Illinois Wesleyan University and took his PhD in the history and philosophy of science at Indiana University (1964), under [Norwood Russell Hanson](https://en.wikipedia.org/wiki/Norwood_Russell_Hanson). He taught at the University of Wisconsin-Milwaukee (1964–84), then Northwestern University (1984–2010). He was a founding member of the International Society for the History, Philosophy, and Social Studies of Biology (ISHPSSB), the professional society that institutionalised the philosophy of biology as a field. [*Philosophy of Biological Science*](#hull-1974) (1974) was an early statement of the philosophy of biology as a field.
-
-Hull was a participant-observer in the scientific communities he studied. [*Science as a Process*](#hull-1988) was based on years of fieldwork — attending conferences, reading correspondence, interviewing scientists, tracking the fate of ideas through citation networks — within the systematics community, where the cladistics revolution of the 1970s and 1980s provided a live case study of scientific change. The book's empirical detail is unusual for a philosophical work and is part of what gives its arguments force.
-
-He died on 11 August 2010 in Evanston, Illinois.
+[David Hull](https://petergodfreysmith.com/wp-content/uploads/2013/06/David-Hull-Obit-PGS.pdf), the philosopher of biology who described science itself as a process of selection, was born in 1935 and grew up in the American Midwest. He took his doctorate at Indiana University, taught for twenty years at the University of Wisconsin–Milwaukee, and was then at Northwestern University until he retired in 2000. He was president of the Philosophy of Science Association and also of a society of zoologists. [Peter Godfrey-Smith](#godfrey-smith-2010) calls him the person most responsible for the standing that philosophy of biology has today. He died in Chicago in 2010.
 
 ---
 
-## Science as a Process
+## What a species is
 
-[*Science as a Process*](#hull-1988) (1988) argues that the conceptual development of science is a selection process in the same structural sense as biological evolution. The argument has three components:
+**No definition.** A triangle has three sides. Whatever has them is one, and whatever has not is none. In a [paper of 1965](#hull-1965) Hull argued that those who sort living things had long looked for something of the kind for each species: a set of traits that all its members have and no others. This habit, which he traced to [Aristotle](/positioning/persons/a/aristotle/), had held the subject back for two thousand years. Evolution leaves no such traits. There are always exceptions, and one species passes into the next without a sharp line. Scholars today mostly think that Aristotle himself did not sort animals in this way ([*Stanford Encyclopedia*](https://plato.stanford.edu/entries/human-nature/)).
 
-**The replicator-interactor framework.** Hull generalises [Dawkins](/positioning/persons/d/dawkins/)' replicator-vehicle distinction into a more abstract framework. A *replicator* is any entity whose structure is passed on in successive replications (genes in biology, ideas or memes in culture, theoretical claims in science). An *interactor* is any entity that interacts as a cohesive whole with its environment in a way that causes differential replication (organisms in biology, scientists or research groups in science). Selection is the process in which the differential success of interactors causes the differential replication of replicators. The framework is substrate-neutral: it applies wherever the replicator-interactor structure is instantiated.
+**One thing, not a kind.** What is a species, then? [Michael Ghiselin](/positioning/persons/g/ghiselin/) had proposed in 1974 that it is an individual, a single thing, as an animal is. Hull made the case in [A matter of individuality](#hull-1978) (1978). Gold is a kind. An atom with the right number of protons is gold, wherever and whenever it is. If all the gold in the world were gone and some were made again, it would be gold. A species is not like that. It begins at some time and place, spreads, and ends. If it has died out, it does not come back, even if something just like it should appear. A tiger is a part of its species, as a cell is a part of a tiger.
 
-**The case study.** Hull documents the cladistics revolution in systematics — the displacement of traditional (phenetic and evolutionary) classification by [Willi Hennig](https://en.wikipedia.org/wiki/Willi_Hennig)'s cladistic method, which classifies organisms strictly by shared derived characters (synapomorphies) rather than by overall similarity. Hull traces how the idea propagated through particular scientists, institutions, journals, and controversies — showing that the social process (who trained whom, who controlled which journals, which personalities clashed) and the conceptual process (which method produces better classifications and why) are not separate but intertwined. Scientific change, on Hull's account, is driven by ambition, credit, and institutional competition as much as by evidence and argument — but the social and the epistemic are not opposed; they are the same selection process viewed from different angles.
+Why does he insist on this? Because of selection. It works only where the young have their traits from their parents. So the members of a species must hang together by descent, and not merely be alike.
 
-**The credit economy.** Scientists are motivated by credit — recognition, citation, influence, the desire to have their ideas adopted. This is not a cynical observation but a structural one: the credit economy provides the incentive structure that makes science work as a selection process. Scientists who produce ideas that are taken up by others receive credit; scientists whose ideas are ignored do not. The system is imperfect (credit is often misallocated, priority disputes are common, institutional power distorts the process), but it functions as the fitness landscape of science: ideas that are "used" — cited, tested, extended, applied — persist; ideas that are not used are pruned.
+Something follows for science. There are laws about copper, which hold for copper everywhere. There can be no such law about one species, any more than about one person. And something follows for us. In [On human nature](#hull-1986) (1986) he says that there need be no trait that all human beings share. One is human by descent.
 
----
-
-## The species-as-individuals thesis
-
-Hull's [other major contribution](#hull-1978), developed after [Michael Ghiselin](#ghiselin-1974a)'s paper of 1974: species are not natural kinds (classes defined by shared properties) but historical individuals (spatiotemporally bounded, particular entities). A species is not defined by a set of properties that all its members share — there are no such properties, because variation is the norm and no trait is universal within a species. A species is defined by its historical continuity — its lineage, its ancestry, its cohesion through gene flow and common descent.
-
-The thesis has metaphysical consequences. Natural kinds support laws: "All gold melts at 1064°C" is a law because "gold" names a natural kind. If species are individuals, not kinds, then there are no laws about particular species — no law that "all swans are white" or "all humans are rational." Generalisations about species are empirical summaries, not laws. This connects the philosophy of biology to the philosophy of science: if the basic units of biological theory are individuals rather than kinds, then biology has a different logical structure from physics — a point Hull pressed throughout his career.
+**Kitcher.** Not all biology asks where things come from, [Philip Kitcher](#kitcher-1984) (1984) replied. Some of it asks how they are built, and groups together what is built alike. For such questions a species can well be treated as a set of organisms. He would allow more than one idea of species, each for its own use.
 
 ---
 
-## Where Hull stops
+## Selection as a general process
 
-The selection-theory-of-science analogy has been pressed on its disanalogies. In biological evolution, replication is high-fidelity (DNA copying has error rates of roughly one per billion base pairs per replication); in science, the "replication" of an idea involves transformation — scientists modify, reinterpret, and extend ideas in transmission. [Dan Sperber](/positioning/persons/s/sperber/) argued that cultural transmission is not replication in the genetic sense, and the objection applies to scientific transmission as well. Hull acknowledged the disanalogy but argued that the replicator-interactor framework is abstract enough to accommodate transformative replication.
+**Two jobs.** [Richard Dawkins](/positioning/persons/d/dawkins/) had said that selection is about replicators, things of which copies are made. Hull found that two jobs were mixed up here, and gave each a name in [Individuality and selection](#hull-1980) (1980). A *replicator* passes on its structure largely intact. An *interactor* meets the world as a whole, and by how it fares decides which replicators are copied more. Take dark and light moths on the bark of a tree. A bird sees the light ones and eats them. The bird meets the moth and not the gene. The moth is the interactor, and the gene for the colour of its wings is the replicator. (The example is [Godfrey-Smith's](/positioning/persons/g/godfrey-smith/).)
 
-[Philip Kitcher](/positioning/persons/k/kitcher/)'s objection: the selectional model captures the competitive dynamics but does not explain why the competition tends toward truth. A credit economy in which false but appealing ideas outcompete true but dull ones would be equally "selective" but not epistemically productive. Hull's account risks making science sound more like a market than an inquiry — a concern that Kitcher and others have raised.
+Biologists had long argued about what is selected, the gene, the animal or the group. Hull's answer is that they were asking two questions. What is copied? Mostly genes. What meets the world? Animals mostly, sometimes cells, and perhaps sometimes groups.
+
+Nothing in the two words speaks of living things only. With an immunologist and a psychologist he [looked for](#hull-2001) the same process elsewhere (2001). When a germ enters the body, those defence cells that happen to fit it multiply. When an animal is rewarded for something it does, it does it more often. In each case something is repeated, with differences, and the world decides what is repeated more.
+
+---
+
+## Science as a process
+
+**Ideas and those who carry them.** [*Science as a Process*](#hull-1988) (1988) applies this to science. Ideas are what is copied. They pass from one scientist to another in papers, talks and teaching. Scientists are the interactors. They try ideas out on the world, and so it is settled which ideas are passed on.
+
+**Credit.** Are scientists after truth or after fame? Hull answers that they want their views to be accepted, and accepted as theirs. This does science no harm. It drives it. Credit in science means that others use your work and say so. To win support for your own work you have to use that of others, and to name them. And your work had better be right, for those who build on it will find out if it is not. So what each does for themselves serves all.
+
+He tells a story to show it. The psychologist Cyril Burt was first said to have taken credit for his assistants' work. Few were excited about it. Then it was said that he had invented his figures. Now his colleagues were alarmed, for they had built on them. To steal an idea harms one person. To make up a result harms everyone who has used it. This, for Hull, is why science punishes lying more than stealing. ([Heyes](#heyes-1988) objects that in Burt's case doubts about the figures came first.)
+
+**Among the systematists.** The book also rests on years of watching. Hull had gone among the biologists who classify animals and plants, taken part in their meetings and edited with them. Three schools were at odds. One, with [Ernst Mayr](/positioning/persons/m/mayr/), weighed both descent and likeness. One went by overall likeness, worked out with numbers. One, the *cladists*, went by descent alone. He took no side. He traced who cited whom, and who judged whose papers. New ideas, he found, grow in small groups that hold together, much as new species do. More on this approach stands under [science and knowledge](/positioning/subjects/e/evolution/science-and-knowledge/).
+
+---
+
+## Critics
+
+**Heyes.** Does the comparison hold? A moth is made by its genes, and if it dies early they are not passed on. But a scientist is not made by the ideas they hold, and ideas do not spread or vanish because scientists live or die. [Cecilia Heyes](#heyes-1988) (1988) doubts for this reason that scientists are interactors in Hull's own sense. Perhaps, she suggests, what is written and said does that work.
+
+**Longino.** Will the wish for credit keep science honest? [Helen Longino](#longino-2025) answers that this needs a good chance of being found out. Where the chance is small, the same wish is a reason to cheat. So the rewards alone do not guarantee that every report is true.
+
+**Godfrey-Smith.** The account of credit is for [him](#godfrey-smith-2010) perhaps the strongest part of the book. The part on ideas as replicators has not borne much fruit so far.
 
 ---
 
 ## References
 
-- <span id="ghiselin-1974a"></span>**[Ghiselin, Michael T.](/positioning/persons/g/ghiselin/)** (1974). [A radical solution to the species problem](https://doi.org/10.2307/2412471). *Systematic Zoology* 23(4): 536–544.
-- <span id="hull-1974"></span>**Hull, David L.** (1974). *Philosophy of Biological Science*. Englewood Cliffs, NJ: Prentice-Hall.
+- <span id="godfrey-smith-2010"></span>**[Godfrey-Smith, Peter](/positioning/persons/g/godfrey-smith/)** (2010). [David Hull](https://doi.org/10.1007/s10539-010-9238-y). *Biology & Philosophy* 25(5): 749–753. [Author's copy](https://petergodfreysmith.com/wp-content/uploads/2013/06/David-Hull-Obit-PGS.pdf).
+- <span id="heyes-1988"></span>**[Heyes, Cecilia](https://en.wikipedia.org/wiki/Cecilia_Heyes)** (1988). [Are scientists agents in scientific change?](https://doi.org/10.1007/BF00140998) *Biology & Philosophy* 3(2): 194–199.
+- <span id="hull-1965"></span>**Hull, David L.** (1965). [The effect of essentialism on taxonomy: two thousand years of stasis (I)](https://doi.org/10.1093/bjps/XV.60.314). *The British Journal for the Philosophy of Science* 15(60): 314–326. [Part II](https://doi.org/10.1093/bjps/XVI.61.1), 16(61): 1–18.
 - <span id="hull-1978"></span>**Hull, David L.** (1978). [A matter of individuality](https://doi.org/10.1086/288811). *Philosophy of Science* 45(3): 335–360.
+- <span id="hull-1980"></span>**Hull, David L.** (1980). [Individuality and selection](https://doi.org/10.1146/annurev.es.11.110180.001523). *Annual Review of Ecology and Systematics* 11: 311–332.
+- <span id="hull-1986"></span>**Hull, David L.** (1986). [On human nature](https://doi.org/10.1086/psaprocbienmeetp.1986.2.192787). *PSA: Proceedings of the Biennial Meeting of the Philosophy of Science Association* 1986(2): 3–13.
 - <span id="hull-1988"></span>**Hull, David L.** (1988). [*Science as a Process: An Evolutionary Account of the Social and Conceptual Development of Science*](https://doi.org/10.7208/chicago/9780226360492.001.0001). Chicago: University of Chicago Press.
+- <span id="hull-2001"></span>**Hull, David L.**, Rodney E. Langman and Sigrid S. Glenn (2001). [A general account of selection: biology, immunology, and behavior](https://doi.org/10.1017/S0140525X01004162). *Behavioral and Brain Sciences* 24(3): 511–528.
+- <span id="kitcher-1984"></span>**[Kitcher, Philip](/positioning/persons/k/kitcher/)** (1984). [Species](https://doi.org/10.1086/289182). *Philosophy of Science* 51(2): 308–333.
+- <span id="longino-2025"></span>**[Longino, Helen](/positioning/persons/l/longino/)** (2025). [The social dimensions of scientific knowledge](https://plato.stanford.edu/entries/scientific-knowledge-social/). *Stanford Encyclopedia of Philosophy* (first published 12 April 2002; substantive revision 24 January 2025).
 
 ---
 
-See also: [Darwinism](/positioning/subjects/d/darwinism/) · [Science and Knowledge](/positioning/subjects/e/evolution/science-and-knowledge/)
+See also: [Darwinism](/positioning/subjects/d/darwinism/)
