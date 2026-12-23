@@ -12,7 +12,6 @@
 ## Open items
 
 - Where the meaning essay surfaces on the position side: the semantic-information seed-ring piece names it as one of the framework's two sources (since 2026-11-23); open whether it gets more there or a seed-ring piece of its own.
-- Whether Huw Price earns a person page (collaborative decision).
 - Read Krzanowski's critique of the meaning essay.
 
 ## Future work: a Rovelli page in Real Life (recorded 2026-10-13, not started)

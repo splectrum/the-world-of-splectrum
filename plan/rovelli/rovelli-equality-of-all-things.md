@@ -44,18 +44,12 @@ The fullest public walk-through is the Berggruen lecture at Peking University (M
 
 The structural test passes almost line for line: "described only from its inside" against refusing the totality; no ultimate ground against how-over-what; the dissolution of metaphysical gaps as P4 in a physicist's voice; circularity-not-contradiction against reality as its expression in language; morals relative-but-not-arbitrary against values scoped to the language game.
 
-**Two differences, located before the resonance smooths them over.**
-
-1. **~~His equality is a *what*-claim~~ — WITHDRAWN (Jules, 2026-09-15).** The reading was that he says *is* where the discipline says *is-like*, and that keeping realism on the table in lecture five makes a metaphysical inventory. **This is a red herring.** He is not a claimer by nature — he writes *is* as any physicist writing about their subject does, and a book arguing there is no God's-eye view and no ultimate ground is not smuggling an inventory in through its verbs. Reading it as a fence would be finding a disagreement in grammar.
-
-    The general point, which matters beyond this case: **the is-like discipline is a guard on our own writing, not a criterion for judging others.** It exists because the slide from "this resonates" to "this shows" is a failure mode on our side. Turning it into a test other thinkers pass or fail is the scoring-against-the-seed move the method notes warn against, and would manufacture fences everywhere, since almost nobody writes with that particular restraint. *(Frank's complaint about the Bergson hand-wave stands on its own as reception; it is not evidence for the withdrawn reading.)*
-
-2. **The shape of the levelling.** His examples run "biology is a particular kind of chemistry, which can be described in physics; pick the level that fits" — equality by permission to zoom, with every level available and physics still the floor one zooms down to. Equal standing on the position's side is deviation-first: no game is the floor, and the shared is what sediments out of differences taken up. His "neither reductionism nor emergentism" is close, but the instinct for unity remains unity-of-nature, and nature arrives furnished with physics' vocabulary. His from-within is from within physics.
+**A difference, located before the resonance smooths it over: the shape of the levelling.** His examples run "biology is a particular kind of chemistry, which can be described in physics; pick the level that fits" — equality by permission to zoom, with every level available and physics still the floor one zooms down to. Equal standing on the position's side is deviation-first: no game is the floor, and the shared is what sediments out of differences taken up. His "neither reductionism nor emergentism" is close, but the instinct for unity remains unity-of-nature, and nature arrives furnished with physics' vocabulary. His from-within is from within physics.
 
 **Where he may be closer than the book advertises:** chapter two, on information, circularity and stable facts. His earlier work with Di Biagio on relative facts becoming stable through decoherence is very nearly the decoherence-as-belonging rhyme — minus the reading that the environment is other subjects.
 
 ## Open
 
-- Which surface, beyond the entry the Rovelli person page now carries (2026-12-05): the relational-quantum-mechanics subject, a close-affinity piece, or the Real Life page planned in `rovelli-writings.md`. **No fence** — see the withdrawal above.
-- The levelling difference (2) also rests on a lecture summary's gloss of his examples rather than his own text, and should be held until the book is read.
+- Which surface, beyond the entry the Rovelli person page now carries (2026-12-05): the relational-quantum-mechanics subject, a close-affinity piece, or the Real Life page planned in `rovelli-writings.md`. No fence: the is-like discipline is a guard on our own writing, not a test for his (`tone-of-voice/tone-of-voice.md`).
+- The levelling difference also rests on a lecture summary's gloss of his examples rather than his own text, and should be held until the book is read.
 - The book has not been read. Everything above is from apparatus, lectures and reviews — sufficient for a placement decision, not for writing a page.

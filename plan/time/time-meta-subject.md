@@ -38,14 +38,14 @@ Three jobs, not three versions of one; the keyword is finished when all three st
 
 **Engineering and economics.** Clocks and time standards; Lamport's logical time in distributed systems — no global clock, only an ordering of events; time preference and discounting; path dependence.
 
-## 4. Backing check (site state, 2026-10-12)
+## 4. Backing check (site state 2026-10-12; person pages 2026-12-23)
 
 **[C, checked against the repository]**
 
 - **Subject pages:** *Assembly Theory — Time as Object*; *Time Evolution in Physics* (in the evolution bundle); the philosophy-of-history pages *Historical Time* and *Deep Time and Evolution*.
 - **Seed-ring pieces:** *The Arrow of Time*; *From Arrow to Historicity*.
-- **Person pages present:** Boltzmann, Reichenbach, Albert, Prigogine, Bergson, Husserl, Lyell, Tulving.
-- **Person pages absent:** McTaggart, Augustine, Barbour, Lamport, Hutton, Elias. Who earns a page is decided together, on importance; none is admitted by being listed here.
+- **Person pages present:** Boltzmann, Reichenbach, Albert, Prigogine, Bergson, Husserl, Lyell, Tulving, McTaggart, Augustine, Hutton.
+- **Person pages absent:** Barbour, Lamport, Elias. Who earns a page is decided together, on importance; none is admitted by being listed here.
 
 Physics and history are partly backed; philosophy of time proper is the main gap.
 

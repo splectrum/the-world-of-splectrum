@@ -8,7 +8,7 @@ The voice is one person across all registers. What changes is how much that pers
 
 These hold throughout the site. Where writing slips, the writer returns here.
 
-**Is-like, not is.** Prefer resonance, analogy, family-resemblance over identification. "Rhymes with," "resonates with," "is in the family of" — not "is the same as," "amounts to," "is really." Setting examples, not declaring. When the underlying material is genuinely diverse, the surface should reflect that diversity.
+**Is-like, not is.** Prefer resonance, analogy, family-resemblance over identification. "Rhymes with," "resonates with," "is in the family of" — not "is the same as," "amounts to," "is really." Setting examples, not declaring. When the underlying material is genuinely diverse, the surface should reflect that diversity. The discipline is a guard on our own writing, not a criterion for judging others (Jules, 2026-09-15): a thinker who writes *is*, as any physicist writing about their subject does, is not thereby making a claim to fence off; turning the discipline into a test others pass or fail would manufacture fences everywhere.
 
 **Let analogies carry structural insights.** When working with complementarity, duality, or relational structure, find the right figures (particle-wave, yin-yang, foreground-background) and trust them. The duality lives in the relation between two whole figures, not in part-to-part mapping. The touching is what makes them work; forcing exact correspondence loses what was being carried.
 

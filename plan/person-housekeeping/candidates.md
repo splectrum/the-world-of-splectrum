@@ -4,11 +4,6 @@ Jules, 2026-12-22: keep a list of strong and weak candidates. Who earns a page s
 
 Reckoning: the site has 325 person pages (2026-12-22). None of the names below has one; each is linked to Wikipedia through its reference entry until decided.
 
-## Strong (0)
-
-Importance of their own to SPLectrum's subjects, or principal of a subject the site holds.
-
-
 ## Weak (24)
 
 Named on one page or in one branch; external link is enough unless a strand makes them important.
@@ -24,8 +19,6 @@ Named on one page or in one branch; external link is enough unless a strand make
 ## From researched but unbuilt strands (2026-12-22)
 
 Extracted from the research notes and plans of strands not yet built. Many are conditional: strong only if their subject is built. Slug clashes: Daniel Wolpert (`wolpert` is David Wolpert).
-
-### Strong in strands to be built (0) (Jules, 2026-12-22: on Thursday's programme with the rest, as the subjects will be built)
 
 ### Weak (about 90)
 
@@ -164,7 +157,6 @@ Existing person pages were checked with `ls docs/positioning/persons/*/` and the
 - Eviatar Zerubavel (step 5).
 - Eugène Minkowski (step 4; lived time; unresearched).
 - Leslie Lamport (step 12; parked).
-- **Benjamin Lee Whorf** **[listed, strong]** comes into step 7 only through the Hopi controversy.
 
 ### From the AI scoping check (2026-12-22): on the new-persons list
 
@@ -233,7 +225,7 @@ Checked against `docs/positioning/persons/*/` (371 pages, titles read where name
 **Steps 7–8 (method, lightly)**
 - **P. F. Strawson** (steps 7, 8): descriptive against revisionary metaphysics, connective analysis, the "changes the subject" objection. Also reaches the metaphysics subject. Not listed.
 - **G. E. Moore** (step 7): analysis and common sense. One of the IEP's three analytic pioneers beside Russell and Wittgenstein, who both have pages. Not listed. **Name trap:** the "Moore" on *Social Darwinism* is James Moore.
-- **Saul Kripke** (step 8, the return of metaphysics) **[listed, strong]**. **David Lewis** **[listed, weak]**. **Michael Dummett** **[listed, weak]**.
+- **David Lewis** **[listed, weak]**. **Michael Dummett** **[listed, weak]**.
 - Study-side names to cite on the page rather than give pages: Joshua Knobe, Stephen Stich, Sally Haslanger, Herman Cappelen, Hilary Kornblith, Hans-Johann Glock, Søren Overgaard.
 
 **Way of life (steps 1 and 8)**

@@ -22,16 +22,6 @@ To work out how a neutral meta subject (keyword doorway) for **life** should be 
 
 **Where it stands (2026-12-21).** Built 2026-11-07: the landing `/positioning/subjects/l/life/` (the word across its homes, with pointers to existing pages) and its first page, *Definitions of life* (one sense of the word, sorted by what each definition goes by, with those who decline and the questions across the families, "how far the word reaches" among them). The post *Life, Alive or What?* (2026-11-08) is out. Next: which homes get pages and which persons are discussed (`homes-of-life-research.md`), then origin of life as its own subsection (§ 6.9a).
 
-### 6.2 How it came up
-
-- The evolution doorway already carries assembly theory (`/positioning/subjects/a/assembly-theory/`) and mineral evolution (`/positioning/subjects/m/mineral-evolution/`, and the evolution bundle's `mineral-evolution.md`), plus chemical evolution (the bundle's `chemical-evolution.md` — Calvin, Eigen; the doorway frames it as where the unfolding sense hands over to descent). Origin of life is where these meet, but the site has no page of its own for it.
-- **[A]** Rather than an origin-of-life page, go for life as a meta subject, with origin of life as part of it.
-- **[C]** Reasons it fits:
-  - Life is a keyword (the position's "self-sustaining differentiations"); origin of life is a domain, not a keyword.
-  - `plan/life/seed-and-origin-of-life.md` already argues that "origin of life" is a misleading framing — there is no clean line, and "life begins here" is a language choice. A page titled *Origin of life* would bake that framing in.
-  - Parallel with cognition: "when does chemistry become life" is the same boundary problem as "when does processing become cognition", and cognition already has a doorway.
-  - Position-side material exists: `plan/life/seed-and-origin-of-life.md`.
-
 ### 6.3 The author's suspicion
 
 - **[A]** A really good life meta subject will include living systems that we don't categorise as life — mineral evolution points to one. It would be life of a different nature, not our "lego blocks" version of it.
@@ -50,13 +40,7 @@ To work out how a neutral meta subject (keyword doorway) for **life** should be 
 
 ### 6.5 Candidate categorisation (SPLectrum-inspired, in the field's words)
 
-- **[C]** Sort by what each home takes life to be:
-  - **substrate** — cells, carbon, DNA (the lego-blocks version);
-  - **organisation** — self-production, closure;
-  - **process or information** — selection, functional information, assembly;
-  - plus a branch for the **boundary cases** the field itself names as candidates for "living": minerals, planets (Gaia), flames, the technosphere, languages, economies.
-- Possible further branches (sketch only): definitions of life; origin of life; life as information; life as organisation; life and environment (co-evolution — Hazen's coupled mineral–life history); life elsewhere and artificial life.
-- Overtaken in part: the landing went by the homes of the word, and *Definitions of life* by its own eight families (substance, function, energy, form, evolution, information, surroundings, agency). What remains of this sort is the boundary-cases branch (§ 6.10).
+- **[C]** A branch for the **boundary cases** the field itself names as candidates for "living": minerals, planets (Gaia), flames, the technosphere, languages, economies (§ 6.10).
 
 ### 6.6 Architecture — where each part goes
 
@@ -65,7 +49,6 @@ To work out how a neutral meta subject (keyword doorway) for **life** should be 
 - **Meta subject** (neutral, SPLectrum-inspired categorisation): the field's material and the field's own stretches of the word, each reported with its critics.
 - **Wider landscape** (SPLectrum-coloured report): "life of a different nature, not the lego-blocks version" — SPLectrum's interpretation of the neutral material. The author's suspicion lives here, not on the doorway.
 - **Reality** (theory): self-sustaining differentiations against a specific other; the aliveness sketch; being implies becoming. If the suspicion hardens into theory, that part moves here.
-- **[corrected]** Claude first framed the suspicion as something the doorway itself would show "without saying it". The author's architecture puts the interpretation in the coloured report, with the doorway strictly reporting.
 
 ### 6.7 What needs care
 
@@ -74,18 +57,19 @@ To work out how a neutral meta subject (keyword doorway) for **life** should be 
 
 ### 6.8 Links to other work
 
+- **Position side:** `plan/life/seed-and-origin-of-life.md` argues that "origin of life" is a misleading framing: there is no clean line, and "life begins here" is a language choice.
 - **Evolution core** (`plan/evolution-follow-on/evolution-follow-on.md`, "Concepts in motion"): "life" may itself be a concept in motion — same name, content drifting from substrate to organisation to information. Whether that becomes a discontinuity (a new landscape where minerals and the technosphere count) is the core's question, with life as the case.
 - **Evolution of evolution.** At the origin, the means of evolving themselves arise (Calvin's selection inside chemistry, Eigen) — the clearest case of "the algorithm is not exempt".
 - **Agency sketch.** "Direction embedded in the landscape" fits the mineral–life coupling — the landscape changes because of what walks it.
 - **Sequencing decision of 2026-10-05** (in git history on the old repository, not in the current plan): the evolution posts are parked until the origin-of-life work, combined with Hazen's mineral evolution and tied to language as the medium, creates a contrast situation. Two post candidates were flagged 2026-09-06 with backing live: *Origin of life — assembly theory* and *Origin of life — Robert Hazen, the living earth*. These could go first while the life doorway matures.
 
-### 6.9 Backing check (site state, 2026-12-21)
+### 6.9 Backing check (site state, 2026-12-23)
 
 **Subjects that exist:** life (landing and *Definitions of life*), assembly theory (bundle), mineral evolution (subject, plus the evolution bundle's page), chemical evolution (evolution bundle), autopoiesis, biosemiotics; thermodynamics (with *away from equilibrium*), complex adaptive systems and phase transitions carry dissipative structures.
 
-**Person pages that exist:** Walker, Cronin, Hazen, Schrödinger, Crick, Eigen, Kauffman, Woese, Haldane, Kolchinsky, Wolpert, Solé, Zenil, Lovelock, Margulis, Maturana, Varela, Langton, Prigogine, Smolin, Lyon, Levin, Jonas, Friston, Chaisson.
+**Person pages that exist:** Walker, Cronin, Hazen, Schrödinger, Crick, Eigen, Kauffman, Woese, Haldane, Kolchinsky, Wolpert, Solé, Zenil, Lovelock, Margulis, Maturana, Varela, Langton, Prigogine, Smolin, Lyon, Levin, Jonas, Friston, Chaisson, Robert Rosen (`rosen-r`), Oparin.
 
-**No page yet:** Rosen, Cleland, Calvin, Oparin, Miller; no subject on Gaia, artificial life or origin of life.
+**No page yet:** Cleland, Calvin, Miller; no subject on Gaia, artificial life or origin of life.
 
 Who earns a person page is a collaborative decision, not settled by this list.
 
@@ -126,7 +110,7 @@ Housekeeping in the same move: mark homes note B2 ("no Henry page") as stale in 
 
 **Step 7 (bridge): "Norms of the living" page, or a section on The life lived.** Vitalism's history (Driesch, the élan vital) and Canguilhem's normativity: the normal and the pathological, *le vivant* producing its own norms. Placed so that it links *Definitions* and the lived pages.
 
-**Step 8 (use side, lighter): biopolitics section.** A section on the living-world or meaning page, or a short page "Life governed": Lemke's naturalistic/politicist map, Foucault's biopower, Agamben's bare life, Esposito's affirmative biopolitics. It waits for Foucault's person page.
+**Step 8 (use side, lighter): biopolitics section.** A section on the living-world or meaning page, or a short page "Life governed": Lemke's naturalistic/politicist map, Foucault's biopower, Agamben's bare life, Esposito's affirmative biopolitics.
 
 **Step 9 (study side, light): origin-of-life subsection (§ 6.9a).** Arranged by the field's own divisions (where, with what energy, which came first, top-down or bottom-up, LUCA), not by theory names. It holds Oparin and Haldane as the founding pair and the chemistry-becoming-biology ideas (chemoton, dynamic kinetic stability, autogen). It points to chemical evolution, mineral evolution and assembly theory rather than duplicating them, and takes the broad accounts from step 6.
 

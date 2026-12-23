@@ -33,8 +33,6 @@ Where to start, when the work opens: the core, since the seed piece is it, the w
 
 **Rules.** Rule 2 governs: a doorway over existing homes more than a new bundle, but the being side (Parmenides, Plato's forms, substance ontology, the block universe) is the thin half. Rule 5: the dispute has a different name in each home (being/becoming, substance/process, endurance/perdurance, A/B-theory) — sort by home, as evolution was. Headlines, not details.
 
-**Parmenides person page** decided with this work.
-
 ### Doorway line page candidate — what evolution unsettles (neutral, the field's voice)
 
 The evolution doorway shows how far evolution reaches as a mechanism (Dennett's "universal acid" on *The criterion* is quoted for scope; Lorenz's evolutionary reading of Kant's a priori is on *Science and knowledge*), not what it dissolves. A line page would carry the corrosion in the field's own words, case by case, without scoring. **Material, from memory, unverified:**

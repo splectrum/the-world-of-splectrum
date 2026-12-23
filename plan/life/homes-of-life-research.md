@@ -67,8 +67,8 @@ Tally: **19 numbered homes** in four groups (A-D), plus two headline lists (E: f
 
 - **Meaning.** Life as self-feeling, prior to any world. SEP: "Henry named his approach 'phenomenology of life'"; it "grounds intentionality in a pre-intentional form of appearing, namely immanent affectivity or 'life'"; "life, for Henry, equates with auto-affection, which in turn equates with ipseity. In the language of Christianity, absolute life is God" [C, H10]. A reading of the work as "phenomenological vitalism" exists but "has not been widely echoed by Henry scholars" [C, H10].
 - **Word check.** Passes. *La vie* is his word, and he distinguishes absolute life from "the individual living being" (*le vivant*) [C, H10]. The word carries the meaning of affectivity, not of biology.
-- **Site backing.** None. No Henry page and no hits for "Michel Henry". No same-surname collision (no `henry` slug).
-- **Candidates (options).** A person page, or a strand on the phenomenology subject.
+- **Site backing.** A person page exists: `/positioning/persons/h/henry/`.
+- **Candidates (options).** A strand on the phenomenology subject.
 
 ### B3. The lifeworld
 
@@ -131,8 +131,7 @@ Tally: **19 numbered homes** in four groups (A-D), plus two headline lists (E: f
 
 - **Meaning.** Life as the object of government. SEP: biopower is "a form of power that exerts a positive influence on life, 'that endeavors to administer, optimize, and multiply it, subjecting it to precise controls and comprehensive regulations' (1976 [1978: 137])"; "The modern state had to take care of the life and the wellbeing of its population, and Foucault therefore calls the politics of the modern state biopolitics" [C, as quoted by H22]. His line that modern man is "an animal whose politics places his existence as a living being in question" [U; *History of Sexuality* I, p. 143, not opened].
 - **Word check.** Passes for "life" (*la vie*) as population-level biological life; the coined words are *bio-pouvoir* and *biopolitique* [U for the French forms].
-- **Site backing.** Foucault named on twelve pages (Nietzsche, Deleuze, Derrida, Ricoeur; structuralism; philosophy of history; metaphilosophy) but has no person page; "biopolitic" has no hits.
-- **Candidates (options).** Foucault as a person-page question, on his own standing as much as for this home.
+- **Site backing.** Foucault named on twelve pages (Nietzsche, Deleuze, Derrida, Ricoeur; structuralism; philosophy of history; metaphilosophy) and has a person page (`/positioning/persons/f/foucault/`); "biopolitic" appears only there.
 
 ### C2. Agamben: bare life
 
@@ -246,7 +245,7 @@ How reference works and the field divide the senses, as found:
 - **A "life as lived" page** under the life doorway, gathering B1-B8, once backing exists. Strongest backing: Lebensphilosophie, lifeworld, eudaimonia. Existentialism has its persons on the site but not their life wording. Thinnest: Henry, meaning of life, Hadot.
 - **A "life in time" page**, gathering D1-D4: life course, lifespan, death, biography. Backing is thin except for death.
 - **New subjects to consider**, each with its own round: Lebensphilosophie; existentialism; meaning of life; vitalism; biopolitics (Foucault, Agamben); biosphere/Gaia; astrobiology.
-- **Person-page questions to raise** (no proposals): Simmel, Michel Henry, Foucault, Agamben, Hadot, Vernadsky, Susan Wolf, Thaddeus Metz, Glen Elder, Driesch, Canguilhem, Camus, Jaspers, Ortega y Gasset, Unamuno, Marcel.
+- **Person-page questions to raise** (no proposals): Simmel, Agamben, Hadot, Vernadsky, Susan Wolf, Thaddeus Metz, Glen Elder, Driesch, Canguilhem, Camus, Jaspers, Ortega y Gasset, Unamuno, Marcel.
 - **The carried-over senses** (products, still life) fit a short paragraph on the landing; no page.
 
 ## Discard list
