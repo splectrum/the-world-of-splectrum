@@ -5,7 +5,7 @@ title: "Domain-Specific Languages (DSL)"
 description: "What a domain-specific language (DSL) is: a language built for one problem area rather than general use, such as SQL for databases or CSS for page layout."
 index_name: "Domain-specific languages (DSL)"
 field: "software engineering, notation"
-summary: "A domain-specific language (DSL) is a language designed for one problem area rather than for general-purpose use, gaining expressiveness within its domain by restricting its scope: SQL for databases, CSS for layout, regular expressions for patterns. The pattern reaches beyond software, to musical notation and chemical nomenclature."
+summary: "A domain-specific language (DSL) is a language designed for one problem area rather than for general-purpose use, gaining expressiveness within its domain by restricting its scope: SQL for databases, CSS for layout, regular expressions for patterns. Musical notation and chemical nomenclature are often compared with it."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Domain-Specific Languages (DSL)
@@ -24,7 +24,7 @@ Where a general-purpose language like Python or Java can address a wide range of
 - [Language workbenches](/positioning/subjects/d/domain-specific-languages/language-workbenches/) — integrated environments for defining DSLs, from JetBrains MPS to Eclipse Xtext.
 - [Design considerations](/positioning/subjects/d/domain-specific-languages/design-considerations/) — when to build a DSL, the costs and benefits, common pitfalls, and patterns for evolution.
 - [History](/positioning/subjects/d/domain-specific-languages/history/) — the lineage from 1950s proto-DSLs through the Unix small-languages tradition, the internal DSL renaissance, and the language workbench era.
-- [The pattern beyond software](/positioning/subjects/d/domain-specific-languages/the-pattern-beyond-software/) — purpose-built vocabularies in mathematics, science, music, and philosophy, and the deeper pattern they share.
+- [The pattern beyond software](/positioning/subjects/d/domain-specific-languages/the-pattern-beyond-software/) — chemists' names, Linnaeus's rose, the signs of the calculus and the musical staff, and whether notation helps us think.
 
 ## Examples
 
@@ -36,7 +36,6 @@ A non-exhaustive selection across domains:
 - **HTML** — document structure and hypertext
 - **Make** — build dependency management
 - **LaTeX** — typesetting and document preparation
-- **APL** — array-oriented mathematical notation
 - **GraphQL** — API querying
 - **Terraform HCL** — infrastructure as code
 - **Musical notation** — encoding performance (pitch, rhythm, dynamics)

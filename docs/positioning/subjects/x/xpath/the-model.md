@@ -25,7 +25,7 @@ The compact syntax (`/catalog/book/title`) is shorthand for the full axis form (
 
 [XPath 1.0](#clark-1999) evaluates to one of four types — a **node-set**, a string, a number, or a boolean. XPath 2.0 onward generalised node-sets to **sequences** with a richer type system, aligning with [XQuery](https://en.wikipedia.org/wiki/XQuery) and turning XPath from a selector into a small functional query language.
 
-The lasting contribution is the **axis model**: a vocabulary for navigating hierarchy in any direction — which is why XPath's idea outlived XML and reappears wherever structured data must be addressed.
+The **axis model** lets a path move through a hierarchy in any direction. JSONPath, which took up the idea of the path for JSON, kept only the way down.
 
 ## References
 

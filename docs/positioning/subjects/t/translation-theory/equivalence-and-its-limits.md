@@ -9,7 +9,7 @@ description: "Equivalence in translation theory: Jakobson's three kinds, Quine's
 
 # Equivalence and Its Limits
 
-What equivalence between two texts could mean is the field's second conflict, and the linguists and philosophers of the mid-twentieth century are the ones who tried to say. Their answers gave translation theory its standard divisions and its working vocabulary, and in the same years Quine set a philosophical limit on what any such answer could claim.
+What equivalence between two texts could mean is a question the linguists and philosophers of the mid-twentieth century tried to answer. Their answers gave translation theory its standard divisions and its working vocabulary, and in the same years Quine set a philosophical limit on what any such answer could claim.
 
 [Roman Jakobson](#jakobson-1959)'s "On Linguistic Aspects of Translation" (1959) gave the field its standard division into three kinds: intralingual translation, or rewording within one language; interlingual translation, or translation proper; and intersemiotic translation, between sign systems, as from words into music, dance, film or painting. Translation proper, on his account, involves two equivalent messages in two different codes, and the problem of the field is equivalence in difference: languages differ not in what they can convey but in what they must, since grammar forces choices (gender, number, tense, aspect) that another language may leave open. Where grammatical categories carry the meaning, as in poetry, translation proper gives way to what he called creative transposition.
 

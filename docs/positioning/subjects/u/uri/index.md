@@ -2,10 +2,10 @@
 layout: default
 lastmod: 2026-12-22
 title: "Uniform Resource Identifier (URI)"
-description: "The Uniform Resource Identifier (URI): one syntax for identifying any resource, the addressing layer beneath the Web, with URLs and URNs as its two faces."
+description: "The Uniform Resource Identifier (URI): one syntax for identifying any resource, the addressing layer beneath the Web, whether it locates a thing, names it, or both."
 index_name: "URI"
 field: "web architecture, software engineering"
-summary: "A Uniform Resource Identifier (URI) is a string that identifies a resource, whether a web page, a file, a book or a concept, in a single uniform syntax: the addressing layer of the Web. It is the umbrella over the URL, which identifies a resource by how to locate it, and the URN, which names it independently of location. Tim Berners-Lee introduced it with the Web, and its syntax is standardised in RFC 3986 by Berners-Lee, Roy Fielding and Larry Masinter."
+summary: "A Uniform Resource Identifier (URI) is a string that identifies a resource, whether a web page, a file, a book or a concept, in a single uniform syntax: the addressing layer of the Web. A URL also says how to reach the resource; a URN is meant as a lasting name; one URI can be both locator and name. Tim Berners-Lee introduced it with the Web, and its syntax is standardised in RFC 3986 by Berners-Lee, Roy Fielding and Larry Masinter."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Uniform Resource Identifier (URI)
@@ -16,7 +16,7 @@ summary: "A Uniform Resource Identifier (URI) is a string that identifies a reso
 
 It serves much besides the Web: an agreement that lets anything be named and referred to the same way, whether or not it can be fetched.
 
-URI is an umbrella. A **URL** ([Uniform Resource Locator](https://en.wikipedia.org/wiki/URL)) identifies a resource by how to locate and access it (`https://example.org/page`); a **URN** ([Uniform Resource Name](https://en.wikipedia.org/wiki/Uniform_Resource_Name)) identifies a resource by a persistent name independent of location (`urn:isbn:9780131103627`). Both are URIs; the umbrella is the uniform syntax they share.
+A **URL** ([Uniform Resource Locator](https://en.wikipedia.org/wiki/URL)) identifies a resource by how to locate and access it (`https://example.org/page`); a **URN** ([Uniform Resource Name](https://en.wikipedia.org/wiki/Uniform_Resource_Name)) identifies a resource by a persistent name independent of location (`urn:isbn:9780131103627`). Both are URIs and share one syntax. The standard does not sort every URI into one or the other: it can be a locator, a name, or both.
 
 The organising idea is uniform identification: one syntax to identify any kind of resource, so systems can refer to things without agreeing in advance what kind of thing each is. That uniformity is what let the Web link arbitrary resources, and what makes URIs reusable far beyond the browser.
 
@@ -32,7 +32,7 @@ The URL was introduced by [Tim Berners-Lee](/positioning/persons/b/berners-lee/)
 ## Pages
 
 - [The syntax](/positioning/subjects/u/uri/the-syntax/) — the generic five-part grammar (scheme, authority, path, query, fragment), percent-encoding, absolute and relative references, and IRIs.
-- [Identity and significance](/positioning/subjects/u/uri/identity-and-significance/) — locator versus name, the URL/URN split, persistence and link rot, and why uniform identification mattered for the Web, REST, and linked data.
+- [Identity and significance](/positioning/subjects/u/uri/identity-and-significance/) — the resource and what one receives, URI, URL and URN, whether an address can name a car, why links break, and names meant to last.
 
 ## Persons
 

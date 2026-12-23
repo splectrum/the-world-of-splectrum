@@ -14,6 +14,4 @@ Page rebuilds for the pages the review of 2026-12-24 rates substantial. Jules (2
 
 The persons are done (160 pages, batches one to fourteen). The 62 subject pages rated substantial in 2d of the report (its *Per page* lines) follow. Research for a subject: one note per page, `submissions/<slug>-subject-research.md`; the rebuilt person pages count as checked sources. Pages that argued a thesis are rewritten neutrally; what is set aside is listed for Jules in `submissions/rebuild-rounds-author-points.md`.
 
-| Batch | Topic | Pages |
-|---|---|---|
-| S6 | Technical | translation theory (hub), Git (distribution), Kafka (log), URI (identity), XPath (addressing), DSL (the pattern beyond software) |
+All batches are done (2026-12-23): 160 persons and 62 subjects. This file goes when Jules has seen the points in `submissions/rebuild-rounds-author-points.md`.

@@ -18,12 +18,12 @@ The organising idea is the location path: navigation expressed as steps along **
 
 ## Origin
 
-XPath was defined by the [W3C](https://www.w3.org/) in 1999, with [James Clark](#clark-1999) and [Steven DeRose](#clark-1999) as editors, to serve two specifications at once: [XSLT](https://en.wikipedia.org/wiki/XSLT) (transforming XML) and [XPointer](https://en.wikipedia.org/wiki/XPointer) (addressing into XML). [XPath 1.0](#clark-1999) (1999) is still the most widely deployed; [2.0](#berglund-2007) (2007) realigned it onto a sequence-based data model shared with [XQuery](https://en.wikipedia.org/wiki/XQuery), and [3.0](#robie-2014) (2014) / [3.1](#robie-2017) (2017) extended it further — the arc from a compact path syntax to a full, typed query language.
+XPath was defined by the [W3C](https://www.w3.org/) in 1999, with [James Clark](#clark-1999) and [Steven DeRose](#clark-1999) as editors, to serve two specifications at once: [XSLT](https://en.wikipedia.org/wiki/XSLT) (transforming XML) and [XPointer](https://en.wikipedia.org/wiki/XPointer) (addressing into XML). [XPath 1.0](#clark-1999) (1999) remains widely used, and is the version built into browsers; [2.0](#berglund-2007) (2007) realigned it onto a sequence-based data model shared with [XQuery](https://en.wikipedia.org/wiki/XQuery), and [3.0](#robie-2014) (2014) / [3.1](#robie-2017) (2017) extended it further — the arc from a compact path syntax to a full, typed query language.
 
 ## Pages
 
 - [The navigation model](/positioning/subjects/x/xpath/the-model/) — location paths and steps, the axis/node-test/predicate structure, the compact and full syntaxes, and what a path yields.
-- [Addressing and influence](/positioning/subjects/x/xpath/addressing-and-influence/) — XPointer and the two-layer URI-plus-XPath address, the growth into a query language with XQuery, and the path-expression idea's spread to CSS selectors, JSONPath, and beyond.
+- [Addressing and influence](/positioning/subjects/x/xpath/addressing-and-influence/) — directions and conditions in a path, XPointer, the later versions, CSS selectors as an older neighbour, and JSONPath, which took up XPath's idea.
 
 ## Persons
 

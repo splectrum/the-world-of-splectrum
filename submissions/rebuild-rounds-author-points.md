@@ -155,3 +155,12 @@ On the rebuilt subject pages, theses that no named author holds were left out. T
 89. **What entropy is.** Rovelli's proposal (entropy with respect to another system) stands beside the field's known readings, with Albert's objection and his answer. Whether it belongs there is your call; it is one author's proposal.
 90. **Away from equilibrium.** Prigogine is told for dissipative structures and for his disputed view of time; the critics of both are on his own page. The living being is no longer promised here: no thermodynamics page tells it (England 2013 would be the start).
 91. **Mineral evolution.** Left out: "a single coupled history" of life and minerals. The "two-thirds" owed to life (2008) gives way to Hazen and Morrison's own count of 2022: about a third through life alone, almost half with life having a part, four of five with water.
+
+## From batch S6 (translation and technical)
+
+92. **Translation theory.** Left out: translation as the place "where a theory of language is tested", the "three conflicts" of the field, and machines read through Nida, Toury, Schleiermacher and Benjamin. No source for them. Persons without a page: Nida, Toury, Venuti, Steiner, Berman.
+93. **Git.** Left out: "distribution is the shape of the data".
+94. **Kafka.** Left out: identity, payload and time as "what a datum needs to travel". The page now gives the case against Kafka as a database, with Kreps's answer.
+95. **URI.** Left out: the URI as one way to name anything. The page tells the dispute whether a web address can name a car or a whale (Berners-Lee; Hayes and Halpin).
+96. **XPath.** Left out: "locate the resource, then descend" as a general pattern of addressing.
+97. **Domain-specific languages.** Left out: philosophers as builders of vocabularies, and clarity, resistance and scale as the pattern's three marks. The language ring's page on DSLs (`language/types/dsl`, l.12) still names "philosophical vocabularies" with a link there; "the signs of the calculus" would fit what the page now tells. Not changed.

@@ -19,7 +19,7 @@ Its defining choices set it apart from the centralised systems that preceded it.
 Three ideas organise the design:
 
 - **Snapshots, not differences.** Where earlier systems ([RCS](https://en.wikipedia.org/wiki/Revision_Control_System), [SCCS](https://en.wikipedia.org/wiki/Source_Code_Control_System), [CVS](https://en.wikipedia.org/wiki/Concurrent_Versions_System), [Subversion](https://en.wikipedia.org/wiki/Apache_Subversion)) stored history as a series of per-file deltas, Git records the state of the whole tree at each commit as a snapshot, sharing unchanged content rather than recomputing diffs.
-- **Distributed, not central.** Every clone is a full repository with the complete history; there is no privileged central copy. Committing, branching, and inspecting history happen locally; exchange with others is a separate, explicit step.
+- **Distributed, not central.** By default every clone is a full repository with the complete history; there is no privileged central copy. Committing, branching, and inspecting history happen locally; exchange with others is a separate, explicit step.
 - **Integrity by content-addressing.** Every object is named by the cryptographic hash of its content, so the identity of any version depends on the entire history leading to it; corruption or tampering changes the name.
 
 ## Origin
@@ -32,7 +32,7 @@ On the name, [Torvalds](#mcmillan-2005): "I'm an egotistical bastard, so I name 
 
 - [The object model](/positioning/subjects/g/git/the-object-model/) — the content-addressable store and its four object types (blob, tree, commit, tag), the index, and the move from SHA-1 to SHA-256.
 - [Refs and history](/positioning/subjects/g/git/refs-and-history/) — branches, HEAD, and tags as pointers; the commit graph; branching, merging, and conflict; rewriting history and the reflog.
-- [The distributed model](/positioning/subjects/g/git/the-distributed-model/) — every clone a complete repository, remotes and exchange, and why a central server is a convention rather than a requirement.
+- [The distributed model](/positioning/subjects/g/git/the-distributed-model/) — a copy of everything for everyone, remotes and exchange, and why a central server is a convention rather than a requirement.
 - [Ecosystem and adoption](/positioning/subjects/g/git/ecosystem-and-adoption/) — Git's dominance, the hosting platforms built on it, independent implementations, and its reach beyond code.
 
 ## Persons

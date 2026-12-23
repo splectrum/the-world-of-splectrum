@@ -9,7 +9,7 @@ description: "How Git turns objects into history: branches, HEAD and tags as ref
 
 # Refs and history
 
-Objects give Git its content; **refs** give it usable history. A ref is a named pointer to a commit. A **branch** is simply a ref that moves forward as new commits are made; **HEAD** names the branch (or commit) currently checked out; a **tag** ref is a pointer that does not move. Creating a branch costs almost nothing — it is one small file naming a commit — which is why Git encourages many short-lived branches.
+Objects give Git its content; **refs** give it usable history. A ref is a named pointer to a commit. A **branch** is simply a ref that moves forward as new commits are made; **HEAD** names the branch (or commit) currently checked out; a **tag** ref is a pointer that does not move. Creating a branch costs almost nothing — it only records a name for a commit — which is why Git encourages many short-lived branches.
 
 ## The commit graph
 
@@ -25,7 +25,7 @@ History can be read with composable filters — by path, date, author, message, 
 
 ## The reflog
 
-Git keeps a local log of every movement of every ref — the **reflog** — so that even commits dropped by a rewrite remain reachable for a time. It is a safety buffer: local, expiring, and not part of the shared history.
+Git keeps a local log of the movements of its branches and of HEAD — the **reflog** — so that even commits dropped by a rewrite remain reachable for a time. It is a safety buffer: local, expiring, and not part of the shared history.
 
 ## References
 

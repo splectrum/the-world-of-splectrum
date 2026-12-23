@@ -11,15 +11,15 @@ description: "How Apache Kafka stays available and durable: brokers and partitio
 
 ## Cluster and brokers
 
-A Kafka cluster is a set of **brokers** (servers) that store partitions and serve producers and consumers. Each partition is **replicated** across several brokers — one **leader** handles reads and writes, **followers** stay in sync — so the log survives broker failure. Durability is tunable: a producer can wait for acknowledgement from the leader alone, or from all in-sync replicas.
+A Kafka cluster is a set of **brokers** (servers) that store partitions and serve producers and consumers. Each partition is **replicated** across several brokers — one **leader** takes the writes and by default serves the reads, **followers** stay in sync — so the log survives broker failure. Durability is tunable: a producer can wait for acknowledgement from the leader alone, or from all in-sync replicas.
 
 ## Producers and consumers
 
-Producers append records to partitions (by key, or round-robin). A **consumer group** lets several consumers share a topic's partitions — each partition read by one consumer in the group — so consumption scales out while per-partition order is preserved. Offsets are committed by the consumer, which is why position, retries, and replay are the consumer's to control.
+Producers append records to partitions (by key, or round-robin). A **consumer group** lets several consumers share a topic's partitions — each partition read by one consumer in the group (the newer share groups, production-ready since 4.2, let several share one) — so consumption scales out while per-partition order is preserved. Offsets are committed by the consumer, which is why position, retries, and replay are the consumer's to control.
 
 ## Retention
 
-The log is kept for a configured time or size, independent of whether it has been read; a **compacted** topic instead keeps the latest record per key, turning the log into a current-state table. Retention is what makes Kafka a store, not merely a pipe.
+The log is kept for a configured time or size, independent of whether it has been read; a **compacted** topic instead keeps at least the latest record per key, turning the log into a current-state table. Retention is what makes Kafka a store, not merely a pipe.
 
 ## Metadata: ZooKeeper to KRaft
 
