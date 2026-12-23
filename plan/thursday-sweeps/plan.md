@@ -4,12 +4,12 @@ Jules, 2026-12-21: extra usage until the free reset on Friday morning, so Thursd
 
 **Where it stands (2026-12-23):** the References sweep is deployed; the 53 strong-candidate person pages and the queue cleanup of their flags are committed and pushed, not deployed; what stays open from them sits in `plan/person-housekeeping/queue.md` (the N1–N8 sections and "From the queue cleanup"). The link check (section 4) has run: its report is on the branch `link-check-2026-12-23` on GitHub, the fixes to apply. Next: the full-site review (section 5), staged; the remaining person candidates (section 7) come after it.
 - Deploy (Jules): the person pages and the queue cleanup wait for it; Friday after the site review is the suggested moment.
-- **Thursday starts with:** the full-site review (section 5), Run 1 (Parts 0, 1 and 3), then Part 2 in phases.
+- **Thursday starts with:** the full-site review (section 5): Run 1a (Part 0), Run 1b (Part 3), then Part 2 in phases (rings, posts, own surfaces, then subjects and persons).
 
 ## Order on the day (Jules, 2026-12-22)
 
 **Unattended** (runs without Jules, in sequence; each batch cold-reviewed). Commits (Jules, 2026-12-22, for Thursday's unattended run): each batch is committed and pushed once its cold review is clean and the fixes are applied, one commit per batch; nothing is deployed until Jules says. The full-site review at the end doubles as the sanity check of the day's commits.
-1. **Full-site cold review** (section 5), on the new state: staged, Run 1 (Parts 0, 1, 3) first, then Part 2 in phases, one section per run.
+1. **Full-site cold review** (section 5), on the new state: staged, Run 1a (Part 0) and Run 1b (Part 3) first, then Part 2 in phases, one section per run.
 2. **New person pages** (section 7): the remaining candidates, after the review.
 
 **Collaborative** (with Jules):
@@ -49,30 +49,34 @@ Brief (paste into the cloud session):
 
 ## 5. Full-site cold review
 
-Runs in the cloud (Fable 5.2), after the link check is started (both read-only, no conflict) and after the day's batches are pushed, the queue cleanup of 2026-12-23 included. It is also the sanity check of the unattended commits (Jules, 2026-12-22).
+Runs in the cloud (Fable 5.2), read-only, one report. Every batch of 2026-12-22 and 12-23 was cold-reviewed before it was committed; the mechanical References checks ran as a script over all 689 positioning pages (fixes in 43cc59b) and the links were checked site-wide (fixes in 6fa9b2f), so the review spends its judgement on what a script cannot see.
 
-**Staged** (Jules, 2026-12-23): a full read of every page in one session would cost many times the rest of the day's work, since the site is about 946,000 words (persons 520k, subjects 277k, the rest about 150k). So the cheap parts run first in one session, and Part 2 comes at the end in phases, one section per run, as far as the budget stretches. Every run writes to the same report; after Run 1, each run reads the report's Part 0 summary instead of redoing Part 0. The report can be read after any run.
+**Staged** (Jules, 2026-12-23): a full read of every page in one session would cost many times the rest of the day's work, since the site is about 946,000 words (persons 520k, subjects 277k, the rest about 150k). So Run 1 reads for direction and reviews the plans, then Part 2 reviews the site in phases, one section per run, as far as the budget stretches. Every run writes to the same report; later runs read the report's Part 0 summary instead of redoing Part 0. The report can be read after any run.
 
-**Run 1: Parts 0, 1 and 3.**
-- **Repo:** as for the link check; read-only; one report file.
-- **Model of the review:** the review of 2026-11-23 (`submissions/site-review-2026-11-23.md`): persons, subjects, SPLectrum's own surfaces, outward-facing pages, posts, repo rules; findings sorted into consistency work, breadth and the like. The rules to review against: `CLAUDE.md` and the files it indexes, above all `tone-of-voice/` and `process/` (`tone-of-voice/positioning-section.md` incl. "where the thinking is, not the arguing"; `process/page-structure.md` incl. References and its Detailed rules; `process/working-rules.md`); the reviewer agent's tests in `.claude/agents/reviewer.md`.
-- **Part 0, the project first** (Jules, 2026-12-22): before reviewing, read where SPLectrum is and where it wants to go, so findings are judged against the project's direction, not only against rules. Where it is: `docs/index.md` (home), `docs/about.md`, `docs/seed/` (the principles), `docs/reality/` (the own voice: five pillars, core values), `docs/language/`, `docs/real-life/`, `docs/haicc.md`, `docs/p2p.md`, `docs/engineering/` (vision, principles, HAICC, Mycelium). Where it wants to be: `scheduled-tasks.md` (the open strands), the meta subjects' plan files (`plan/*/`), the improvement reports in the topic folders (`plan/<topic>/*-coverage.md`, `*-scoping.md`; the subjects audit and the missing-subjects report in `plan/subjects/`), `plan/person-housekeeping/candidates.md`. A short summary of both opens the report.
-- **Part 1, the sweep commits:** `git log` from 2026-12-22 (the References and person-page batches were brought forward to that day; the queue cleanup clusters of 2026-12-23 follow them); for each batch commit, sample its pages (at least one in five) and check the References rule was applied as briefed (`process/page-structure.md`, References and its Detailed rules), no claims added beyond the page, anchors match, the new person pages (section 7) follow the template and agree with the pages that name them, the ripple links point to the right pages. List any commit that should be reverted or fixed, with the reason.
-- **Part 3, the planned work itself:** overlaps (the same item owned by two plans, e.g. social cognition in the cognition and missing-subjects reports; attachment in the belonging plan), conflicts (a plan step against a rule or a later decision), stale items (plan entries the site has overtaken), and ordering (dependencies between plans, e.g. AI and cognition sharing connectionism; the being-and-becoming doorway taking tense from time). Read-only; Jules decides what changes.
+**Rules and model, for every run:** the review of 2026-11-23 (`submissions/site-review-2026-11-23.md`) as the model for grouping findings; the rules in `CLAUDE.md` and the files it indexes, above all `tone-of-voice/` and `process/` (`tone-of-voice/positioning-section.md` incl. "where the thinking is, not the arguing"; `process/page-structure.md` incl. References and its Detailed rules; `process/working-rules.md`; `process/organic-ecosystem.md`, the more recent wins); the reviewer agent's tests in `.claude/agents/reviewer.md`. Repo: `splectrum/the-world-of-splectrum`, branch `main`; nothing edited but the report.
 
-**Part 2, the whole site, in phases at the end.** Each phase is one run over one section, in this order (highest stakes and smallest first; the persons last, since they were just swept twice with cold reviews and Part 1 samples them already); Jules says after each phase whether the next one runs:
+**Run 1a: Part 0, the project first** (Jules, 2026-12-22, widened 2026-12-23). Read, so findings are judged against the project's direction, not only against rules:
+- *Where it is:* `docs/index.md`, `docs/about.md`, `docs/seed/`, `docs/reality/`, `docs/language/`, `docs/real-life/`, `docs/engineering/`, `docs/haicc.md`, `docs/p2p.md` (~52k words).
+- *Where it wants to go:* `scheduled-tasks.md` (the open strands), the plan files and their improvement reports (`plan/<topic>/`, reports as `*-coverage.md` and `*-scoping.md`; the subjects audit and missing-subjects report in `plan/subjects/`), `plan/person-housekeeping/candidates.md` (~82k).
+- *Being thought through:* the captures in `submissions/` (the files not ending in `-research.md`, except the 2026-11-23 review): open thinking not yet on the site (~33k).
+- *How it got here:* the posts published or set `ready` (`docs/_posts/`, date up to the run, `status: ready` or published), in date order; posts with `status: draft` and those parked on 2030 dates are left out (drafts are Jules's, `process/drafted-posts.md`) (~56k).
+- *Output:* the report's opening: a short summary in three parts (where SPLectrum is; where it wants to go; how the thinking moved: what came early, what was revised, where the current threads came from), and a map of which captures and which posts bear on which open strand.
+
+**Run 1b: Part 3, the planned work.** Reads the Part 0 summary and map, then the planned work itself: `scheduled-tasks.md`, the plan files and reports, the captures, `plan/person-housekeeping/queue.md` and the research notes in `submissions/` (`*-research.md`). Looks for overlaps (the same item owned twice, e.g. social cognition in two reports; a capture and a plan file on one question), conflicts (a step or flag against a rule or a later decision), stale items (entries and queue flags the site has overtaken), research notes whose strand no longer needs them, and ordering (dependencies between plans, e.g. AI and cognition sharing connectionism; the being-and-becoming doorway taking tense from time). Read-only; Jules decides what changes.
+
+**Part 2, the site, in phases** (order: Jules, 2026-12-23). One section per run; Jules says after each phase whether the next one runs:
 
 | Phase | Section | Size |
 |---|---|---|
-| 2a | SPLectrum's own surfaces: home, about, `seed/`, `reality/`, `language/`, `real-life/`, `vocabulary/`, `tools/`, `engineering/`, `haicc.md`, `p2p.md` | ~120 pages, ~57k words |
-| 2b | Posts (`_posts/`) | 90 posts, ~64k words |
-| 2c | Positioning rings: `positioning/seed/`, `close-affinity/`, `wider-landscape/` | ~32 pages, ~27k words |
+| 2a | Positioning rings: `positioning/seed/`, `close-affinity/`, `wider-landscape/` | ~32 pages, ~27k words |
+| 2b | Posts published or ready (`_posts/`): the checklist (`posting-guide.md`), voice, links; direction comes from Part 0 | ~78 posts, ~56k words |
+| 2c | SPLectrum's own surfaces: home, about, `seed/`, `reality/`, `language/`, `real-life/`, `vocabulary/`, `tools/`, `engineering/`, `haicc.md`, `p2p.md` | ~120 pages, ~57k words |
 | 2d | Subjects (`positioning/subjects/`), split by meta subject if one run cannot hold it | 276 pages, ~277k words |
-| 2e | Persons (`positioning/persons/`), by letter groups | 380 pages, ~520k words |
+| 2e | Persons (`positioning/persons/`), by letter groups; the new person pages of 2026-12-22 by the same standard as all | 380 pages, ~520k words |
 
-For each section: the state after the sweeps; what is wrong now (register slips, page-voice verdicts, SPLectrum vocabulary on neutral pages, upward links, broken structure, stale statements, duplicate stories without a home, index entries missing or out of order). Each finding is marked **already planned** (with a pointer to the plan or report that holds it) or **new**; the new ones lead.
+For each section: what is wrong now (register slips, page-voice verdicts, SPLectrum vocabulary on neutral pages, upward links, broken structure, stale statements, duplicate stories without a home, index entries missing or out of order), and statements stale against a later post (a page still saying what an early post said where a later post moved on; the more recent wins). Each finding is marked **new**, **already planned** (pointer to the plan or report) or **being thought through** (pointer to the capture); the new ones lead.
 
-**Report:** `submissions/site-review-2026-12-24.md`. Run 1 writes Part 0's summary first, then Part 1 (per commit: fine / fix / revert), then Part 3 (the plans), and leaves a Part 2 heading with one subsection per phase, filled as the phases run (new findings first, then already planned, grouped as the 2026-11-23 review was). Each finding gives the page, the line and a proposed fix. Each run updates the summary at the top with the three to five things that matter most so far, and says which phases are done. Nothing is applied by the review; Jules decides.
+**Report:** `submissions/site-review-2026-12-24.md`: Part 0's summary and map; Part 3; a Part 2 heading with one subsection per phase, filled as the phases run (new findings first, then being thought through, then already planned, grouped as the 2026-11-23 review was). Each finding gives the page, the line and a proposed fix. Each run updates the summary at the top with the three to five things that matter most so far, and says which runs are done. Nothing is applied by the review; Jules decides.
 
 ## 6. Optional: AI research rounds
 
