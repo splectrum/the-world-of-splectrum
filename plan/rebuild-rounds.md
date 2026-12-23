@@ -14,7 +14,6 @@ Page rebuilds for the pages the review of 2026-12-24 rates substantial. Jules (2
 
 | Batch | Topic | Pages |
 |---|---|---|
-| 3 | Mind and language | chomsky, skinner, tomasello, searle, chalmers, bartlett, frege, russell, carnap, sellars, piaget, vygotsky |
 | 4 | Evolution | darwin, dawkins, fisher, haldane, spencer, malthus, lewontin, williams, wilson-ds, wynne-edwards, hull, eldredge |
 | 5 | Genetics, ecology and human evolution | mendel, morgan, kimura, ohta, bateson-w, huxley-j, galton, pearson, crick, macarthur, moffett, cosmides |
 | 6 | Political philosophy | locke, hobbes, hume, hutcheson, proudhon, kropotkin, laski, hayek, oakeshott, sandel, cohen, castoriadis |

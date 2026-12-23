@@ -1,36 +1,68 @@
 ---
 layout: default
-lastmod: 2026-10-19
+lastmod: 2026-12-23
 title: "Wilfrid Sellars (1912–1989)"
-description: "Wilfrid Sellars attacked the myth of the given: nothing sensed counts as knowledge until it stands in the space of reasons."
+description: "Wilfrid Sellars, American philosopher: the myth of the given, the space of reasons, the story of Jones, meaning as use, and the two images."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Sellars
 
 # Wilfrid Sellars (1912–1989)
 
-[Wilfrid Sellars](https://plato.stanford.edu/entries/sellars/), the philosopher of the myth of the given, worked at the University of Minnesota and later the University of Pittsburgh, where he established the tradition that [Brandom](/positioning/persons/b/brandom/) would continue. He was the son of the philosopher Roy Wood Sellars. He returned to [Immanuel Kant](/positioning/persons/k/kant/) throughout, from an unfinished Oxford dissertation to [*Science and Metaphysics: Variations on Kantian Themes*](#sellars-1968) (1968), and kept Kant's sharp distinction between thought and sense. His work bridged the analytic and pragmatist traditions, combining rigorous logical analysis with a deep concern for the normative structure of knowledge. His influence was slow to build — [*Empiricism and the Philosophy of Mind*](#sellars-1956) (1956) was decades ahead of its reception — but it reshaped the landscape of epistemology and philosophy of language. [*Science, Perception and Reality*](#sellars-1963) (1963) collected *Empiricism and the Philosophy of Mind* and "Philosophy and the Scientific Image of Man" with other essays. He died in 1989.
+[Wilfrid Sellars](https://en.wikipedia.org/wiki/Wilfrid_Sellars), the American philosopher of the space of reasons, was born in Ann Arbor, Michigan, in 1912, the son of the philosopher Roy Wood Sellars. He studied at Michigan, Buffalo, Oxford and Harvard, and taught at Iowa, Minnesota and Yale before he came to Pittsburgh in 1963. With Herbert Feigl he founded the journal *Philosophical Studies*. The essay he is known for, ["Empiricism and the philosophy of mind"](#sellars-1956) (1956), began as three lectures in London. He described his aim as "a scientifically oriented, naturalistic realism which would 'save the appearances'" ([1975](#sellars-1975)). He died in 1989 ([Willem deVries](#devries-2024)).
 
 ---
 
-## Key concepts
+## Knowledge without a given
 
-**The myth of the given.** Sellars's most consequential move. The empiricist tradition assumed that sense experience provides a foundation: raw data that arrives already meaningful, prior to any conceptual framework. Sellars argued this is incoherent. To count as knowledge — even perceptual knowledge — a state must already be located in the space of reasons: the subject must know what it would follow from and what would follow from it. Sensing by itself, on his account, is not knowing: there is sensation without concepts, but no awareness of something as something outside the space of reasons. [Richard Rorty](#rorty-1979), in *Philosophy and the Mirror of Nature* (1979), joined the attack on the given to [Quine](#quine-1951)'s "Two Dogmas" in a case against knowledge as representation.
+**The myth.** Knowledge, it seems, must begin somewhere. There must be something that is simply given, a colour seen or a sound heard, which needs no support from other knowledge and on which the rest is built. Sellars calls this the *myth of the given*. The [essay of 1956](#sellars-1956) is directed at sense data and, beyond them, at "the entire framework of givenness". Whatever is to support a belief has to count as a reason for it. And to have a reason one must already know other things: "one could not have observational knowledge of any fact unless one knew many other things as well".
 
-**The space of reasons.** Knowledge claims belong to a normative domain — the space of reasons — distinct from the causal order of nature. To know something is not merely to be caused to be in a certain state; it is to be in a position to justify it, to place it in inferential relations with other claims. The space of reasons is irreducibly social: one enters it by learning a language, by being trained into the practice of giving and asking for reasons. Brandom built his inferentialism directly on Sellars's foundations.
+**The necktie.** John sells neckties, and has only ever seen them by daylight. When electric light is put into the shop he takes a blue tie for a green one. He is corrected, and learns to say that the tie *looks* green. One might have thought that "it looks green" is the first and safest thing to know, and "it is green" a guess built on it. In the story it is the other way about. Only someone who can already say what is green, and in what light one can tell, is able to say that something merely looks so.
 
-**The manifest and scientific images.** In ["Philosophy and the Scientific Image of Man"](#sellars-1962) (1962), Sellars distinguished two frameworks for understanding the world. The essay opens with a definition: "The aim of philosophy, abstractly formulated, is to understand how things in the broadest possible sense of the term hang together in the broadest possible sense of the term." The manifest image is the commonsense picture: persons, reasons, intentions, everyday objects. The scientific image replaces these with imperceptible entities and causal laws. Sellars did not choose one over the other — he argued that philosophy's task is to reconcile them, to understand how persons-in-the-manifest-image relate to processes-in-the-scientific-image without reducing either away. [*Naturalism and Ontology*](#sellars-1979) (1979) treats nominalism and the relation between the scientific and manifest frameworks.
+**Seeing is not denied.** We do observe things directly, without working them out. But what we say when we observe has its authority from the other things we know. Knowledge does not stand on a bottom layer, then, and it is not a closed circle either. It is rational "not because it has a foundation but because it is a self-correcting enterprise which can put any claim in jeopardy, though not all at once".
 
-**Psychological nominalism.** The claim that all awareness of sorts, resemblances, and facts is a linguistic affair — not in the trivial sense that we need words to report awareness, but in the strong sense that the awareness itself is structured by the language the subject has acquired. Without language, there is sensation but not awareness-of-something-as-something.
+**The space of reasons.** A thermometer shows the temperature reliably, and knows nothing. What is missing? Sellars answers: "in characterizing an episode or a state as that of knowing, we are not giving an empirical description of that episode or state; we are placing it in the logical space of reasons, of justifying and being able to justify what one says."
+
+**Alston.** [William Alston](#alston-1998) (1998) grants that it takes concepts to know *that* something is a mango. But a thing can look a certain way to me, he holds, though I have never formed the concept of a mango. And to be justified in a belief is one thing, to be able to justify it another. To suppose otherwise, he says, is "question begging".
+
+---
+
+## Mind and meaning
+
+**Awareness and language.** Sellars held that "all awareness of sorts, resemblances, facts, etc., in short, all awareness of abstract entities—indeed, all awareness even of particulars—is a linguistic affair". He called this *psychological nominalism*. It does not say that there is no sensation without words. Sensing and thinking are different things for him, and awareness of something *as* something belongs to thinking. Later he left more room for animals. A creature may go from "smoke here" to "fire nearby" without having the general rule, which only people can put to themselves ([1981](#sellars-1981)).
+
+**Jones.** How do we come to know our own thoughts? Sellars tells a story. Our ancestors once spoke only of things that all could see. Then a man of genius, Jones, wanted to explain why people act sensibly even when they say nothing. He supposed that something goes on inside them that is like speech. He taught the others to use this theory, first of one another and then of themselves, until they could report their thoughts without looking at what they did. Thoughts are real on this account, and we do report them directly. Yet the concept of a thought came from talking in public. "I have used a myth to kill a myth", Sellars ends.
+
+**What a word means.** To say that German *rot* means *red* looks like joining a word to a thing. For Sellars it sorts the word: *rot* does in German the job that "red" does in English ([1974](#sellars-1974)). A good part of the job is what follows from what. Whoever knows what "it is raining" means knows that the street will be wet ([1953](#sellars-1953)). [Robert Brandom](/positioning/persons/b/brandom/), his colleague at Pittsburgh, built a theory of meaning on this.
+
+---
+
+## Two images of man in the world
+
+**The aim.** ["Philosophy and the scientific image of man"](#sellars-1962) (1962) opens with a definition: "The aim of philosophy, abstractly formulated, is to understand how things in the broadest possible sense of the term hang together in the broadest possible sense of the term."
+
+**Manifest and scientific.** Two pictures have to be brought together. In the *manifest image* there are people, tables and colours. It is the frame in which human beings first became aware of themselves, and it has been refined by centuries of careful thought. The *scientific image* explains what happens by things that nobody sees. It grew out of the first, and "presents itself as a rival image". An ice cube is pink for us "through and through". Physics describes a multitude of particles, and not one of them is pink.
+
+**Which comes first.** On what there really is, Sellars sides with science. The essay of 1956 had said so already: "in the dimension of describing and explaining the world, science is the measure of all things, of what is that it is, and of what is not that it is not." One thing science does not replace. To call someone a person is not to describe a further object; it is to count them as one of us, with duties and rights. The language of persons does not have to be reconciled with the scientific image. It has to be "*joined* to it", so that we see the world of science as the one in which we live and act.
+
+His readers have divided along this line. Those who hold to the space of reasons, among them [Richard Rorty](/positioning/persons/r/rorty/), John McDowell and Brandom, are called left-wing Sellarsians. Those who hold to the primacy of science, such as Paul Churchland and Ruth Millikan, are the right wing ([deVries](#devries-2024)).
+
+**Van Fraassen.** [Bas van Fraassen](/positioning/persons/v/van-fraassen/) ([1999](#van-fraassen-1999)) denies that there are two images to be joined. The manifest image is supposed to do without unseen things, yet the philosophers said to have worked it out added such things freely: "There is nothing that fits this description". Clear thinking in local matters, he holds, needs no picture of everything.
 
 ---
 
 ## References
 
-- <span id="quine-1951"></span>**[Quine, W. V. O.](/positioning/persons/q/quine/)** (1951). [Two dogmas of empiricism](https://doi.org/10.2307/2181906). *Philosophical Review* 60(1): 20–43.
-- <span id="rorty-1979"></span>**[Rorty, Richard](/positioning/persons/r/rorty/)** (1979). *Philosophy and the Mirror of Nature*. Princeton: Princeton University Press.
+- <span id="alston-1998"></span>**[Alston, William P.](https://en.wikipedia.org/wiki/William_Alston)** (1998). [Sellars and the "Myth of the Given"](https://www.ditext.com/alston/alston2.html). Paper for the American Philosophical Association.
+- <span id="devries-2024"></span>**[deVries, Willem](https://en.wikipedia.org/wiki/Willem_deVries)** (2024). [Wilfrid Sellars](https://plato.stanford.edu/entries/sellars/). *Stanford Encyclopedia of Philosophy* (first published 9 August 2011; substantive revision 1 October 2024).
+- <span id="sellars-1953"></span>**Sellars, Wilfrid** (1953). [Inference and meaning](https://doi.org/10.1093/mind/LXII.247.313). *Mind* 62(247): 313–338.
 - <span id="sellars-1956"></span>**Sellars, Wilfrid** (1956). Empiricism and the philosophy of mind. In Herbert Feigl and Michael Scriven (eds), *Minnesota Studies in the Philosophy of Science*, vol. 1, 253–329. Minneapolis: University of Minnesota Press.
 - <span id="sellars-1962"></span>**Sellars, Wilfrid** (1962). Philosophy and the scientific image of man. In Robert Colodny (ed.), *Frontiers of Science and Philosophy*, 35–78. Pittsburgh: University of Pittsburgh Press.
-- <span id="sellars-1963"></span>**Sellars, Wilfrid** (1963). *Science, Perception and Reality*. London: Routledge & Kegan Paul.
-- <span id="sellars-1968"></span>**Sellars, Wilfrid** (1968). *Science and Metaphysics: Variations on Kantian Themes*. London: Routledge & Kegan Paul.
-- <span id="sellars-1979"></span>**Sellars, Wilfrid** (1979). *Naturalism and Ontology*. Atascadero, CA: Ridgeview.
+- <span id="sellars-1974"></span>**Sellars, Wilfrid** (1974). [Meaning as functional classification](https://doi.org/10.1007/BF00484606). *Synthese* 27(3–4): 417–437.
+- <span id="sellars-1975"></span>**Sellars, Wilfrid** (1975). [Autobiographical reflections](http://www.ditext.com/sellars/ar.html). In Hector-Neri Castañeda (ed.), *Action, Knowledge, and Reality*, 277–293. Indianapolis: Bobbs-Merrill.
+- <span id="sellars-1981"></span>**Sellars, Wilfrid** (1981). [Mental events](https://doi.org/10.1007/BF00360342). *Philosophical Studies* 39(4): 325–345.
+- <span id="van-fraassen-1999"></span>**[van Fraassen, Bas C.](/positioning/persons/v/van-fraassen/)** (1999). [The manifest image and the scientific image](https://doi.org/10.1007/978-94-011-4704-0_3). In Diederik Aerts (ed.), *Einstein Meets Magritte: An Interdisciplinary Reflection*, 29–52. Dordrecht: Kluwer. [Author's copy](https://princeton.edu/~fraassen/articles/pdfs/MANIFEST.pdf).
+
+---
+
+See also: [Pragmatism](/positioning/subjects/p/pragmatism/)

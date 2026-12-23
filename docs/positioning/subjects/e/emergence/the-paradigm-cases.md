@@ -24,7 +24,7 @@ Every definition in [the types catalogue](/positioning/subjects/e/emergence/the-
 | Two senses ([Searle](#searle-1992)) | Liquidity and solidity of water; consciousness as the accepted sense's case |
 | Weak emergence ([Bedau](#bedau-1997)) | Conway's Game of Life and [artificial-life simulations](/positioning/subjects/c/complex-adaptive-systems/) |
 | Nominal emergence ([Bedau](#bedau-1997)) | Macro-properties generally — the contrast class for the other two |
-| Weak/strong cut ([Chalmers](#chalmers-2006)) | Consciousness as the sole serious strong candidate; Game-of-Life-style patterns as the weak examples |
+| Weak/strong cut ([Chalmers](#chalmers-2006)) | Consciousness as the one clear strong case; Game-of-Life-style patterns as the weak examples |
 | Weak/strong metaphysical ([Wilson](#wilson-2021)) | The book's worked set: special-science entities, complex systems, artifacts, free agency, consciousness — cases spanning all three of the mechanism page's groups |
 | Formalised for critique ([Kim](#kim-1999)) | Mental causation — the mind-body debate's standing case |
 | Non-structural properties ([O'Connor](#oconnor-1994)) | Mental properties and agency |

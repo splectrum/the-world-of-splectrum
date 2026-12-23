@@ -18,7 +18,7 @@ Language acquisition is the arena because it is the one capability every child a
 
 ## Shaping from outside
 
-[Behaviourism](/positioning/subjects/b/behaviourism/) answered that learning is done *to* the child. [Skinner](#skinner-1957) extended the framework to its most ambitious case in *Verbal Behavior* (1957): language as behaviour like any other, shaped by conditioning and differential reinforcement, with no inner process worth studying — the organism's history of consequences carries the whole explanation. [Chomsky](#chomsky-1959)'s 1959 review of that book became the hinge on which the field turned: the argument that shaping from outside cannot account for what children actually produce — novel sentences never uttered before, errors never modelled for them — marked the limit of the answer and opened the door to the study of internal process.
+[Behaviourism](/positioning/subjects/b/behaviourism/) answered that learning is done *to* the child. [Skinner](#skinner-1957) extended the framework to its most ambitious case in *Verbal Behavior* (1957): language as behaviour like any other, shaped by conditioning and differential reinforcement, with inner events granted but given no explanatory role — the organism's history of consequences carries the whole explanation. [Chomsky](#chomsky-1959)'s 1959 review of that book became the hinge on which the field turned: the argument that shaping from outside cannot account for what children actually produce — novel sentences never uttered before, errors never modelled for them — marked the limit of the answer and opened the door to the study of internal process.
 
 ## The endowment unfolding
 

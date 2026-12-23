@@ -18,8 +18,8 @@ Lines on seed, ring and glossary pages that a rebuilt person page and its source
 9. **`seed/interrelational-pluralism.md`** (l.28): Luhmann, "communication across a system boundary triggers internal operations in the receiving system": loosely worded. Closer: what happens in one system can set off operations in another.
 
 **Other calls**
-- Luhmann's Nazi Party membership (admitted at sixteen, 1944; known since 2007) is left off his page.
 - The Searle–Derrida exchange stays told on *Deconstruction*, with a short version on Derrida's page.
+- Bartlett has no link from a subject or ring. His thought, remembering as construction out of the organised past, touches *retention* and *historicity*.
 
 **From batch two**
 
@@ -27,3 +27,10 @@ Lines on seed, ring and glossary pages that a rebuilt person page and its source
 11. **`core-values.md`** (l.56): "the communitarian critique of the unencumbered self", with MacIntyre. He wrote that he was never a communitarian, and "unencumbered self" is Sandel's phrase.
 12. **`dialogism-pragmatism-deconstruction-cybernetics.md`** (l.18, l.26): "transaction" for *Art as Experience*. In 1934 Dewey's word was interaction; transaction came later.
 13. **Post of 2026-04-26** (l.35): quotes "God does not play dice". Einstein wrote to Born: "I, at any rate, am convinced that He is not playing at dice."
+
+**From batch three**
+
+14. **`human-ways-of-sharing.md`** (l.34): gives Tomasello's three kinds of cultural learning as emulation, imitative and instructed. The paper of 1993 has imitative, instructed and collaborative learning. Emulation is what he found in apes.
+15. **`human-ways-of-sharing.md`** (l.30): Piaget, "No structure without a construction". No source found for the wording. His own, checked: "To know is to assimilate reality into systems of transformations" (*Genetic Epistemology*, 1970).
+16. **Post of 2026-09-04** (l.21): "the child constructs alone". In 1962 Piaget wrote "All logical thought is socialized", and his early books make exchange with others a main driver. (l.23): scaffolding is tied to Vygotsky; the word is from Wood, Bruner and Ross (1976).
+17. **Post of 2026-09-12**: "Watson and Skinner made a virtue of the closure". True of Watson; Skinner kept private events in, and denied only that they explain.

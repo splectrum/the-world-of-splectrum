@@ -29,7 +29,7 @@ The word "emergence" names many things. This page catalogues the named types —
 | Nominal emergence | [Bedau](#bedau-1997), 1997/[2002](#bedau-2002) | Any macro-property that no micro-constituent can possess — ubiquitous and innocuous |
 | Emergentism formalised for critique | [Kim](#kim-1999), 1999 | The target definition of the exclusion argument: supervenience + irreducibility (non-functionalisability) + downward causation, jointly |
 | Weak emergence (in-principle sense) | [Chalmers](#chalmers-2006), 2006 | Unexpected given the low-level principles, but deducible in principle |
-| Strong emergence | [Chalmers](#chalmers-2006), 2006 | Not deducible even in principle; entails new fundamental laws — consciousness the one serious candidate claimed |
+| Strong emergence | [Chalmers](#chalmers-2006), 2006 | Not deducible even in principle; entails new fundamental laws — consciousness the one clear case claimed |
 | Weak metaphysical emergence | [Wilson](#wilson-2015), 2015/[2021](#wilson-2021) | The dependent feature has a proper subset of the powers of its base — real, and physicalism-compatible |
 | Strong metaphysical emergence | [Wilson](#wilson-2015), 2015/[2021](#wilson-2021) | The dependent feature has at least one power its base lacks — physicalism fails if instantiated |
 | Graded taxonomy | [Stephan](#stephan-1999), 1999 | Weak, synchronic and diachronic emergence with strong variants — the graded sorting the European literature uses |
