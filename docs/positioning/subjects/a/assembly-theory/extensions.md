@@ -53,7 +53,7 @@ The collaboration with Stuart [Kauffman](/positioning/persons/k/kauffman/), [Lee
 
 TAP addresses the broader question of how novelty enters cosmological and biological history. The adjacent possible — the set of things that could come into existence given what already exists — grows as new things are created, opening paths that did not previously exist. TAP formalises this as an equation governing the rate of combinatorial innovation.
 
-TAP is a separate framework, developed jointly by Kauffman and Smolin, that connects with assembly theory rather than being a sub-development of it. The connection is structural: both frameworks take construction history as fundamental and both propose that the space of possibilities grows with accumulated complexity. The collaboration extends assembly theory's reach into cosmological territory and connects it to the broader complexity-science lineage at the Santa Fe Institute.
+TAP is a separate framework, developed jointly by Kauffman and Smolin, that connects with assembly theory rather than being a sub-development of it. The connection is structural: both frameworks take construction history as fundamental and both propose that the space of possibilities grows with accumulated complexity.
 
 ---
 

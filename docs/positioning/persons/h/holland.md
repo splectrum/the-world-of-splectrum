@@ -1,55 +1,80 @@
 ---
 layout: default
+lastmod: 2026-12-23
 title: "John Holland (1929–2015)"
-description: "American computer scientist who formalised genetic algorithms and founded the adaptive-agent study of complex adaptive systems: internal models, emergence."
-lastmod: 2026-05-25
+description: "John Holland, computer scientist: designs that mate, building blocks, rules that compete, patterns in chess, and how his idea was tested."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Holland
 
 # John Holland (1929–2015)
 
-John Holland, the computer scientist of genetic algorithms and complex adaptive systems, was born on 2 February 1929 in Fort Wayne, Indiana. He took a BS in physics from MIT (1950) and a PhD in communication sciences (one of the first computer science doctorates) from the University of Michigan (1959), where he studied under [Arthur Burks](https://en.wikipedia.org/wiki/Arthur_Burks), who had worked with [von Neumann](/positioning/persons/v/von-neumann/) on the ENIAC and on self-reproducing automata. Holland spent his entire academic career at Michigan, holding appointments in electrical engineering and computer science, and later in psychology. He was external professor at the [Santa Fe Institute](https://www.santafe.edu) from 1989 until his death and a MacArthur Fellow (1992–97). He died on 9 August 2015 in Ann Arbor.
+[John Holland](https://www.santafe.edu/news/item/in-memoriam-john-holland/), the computer scientist who let programs evolve, was born in 1929. He studied at MIT, and in the 1950s he worked at IBM on a computer model of how nerve cells learn. His doctorate at the University of Michigan, in 1959, was one of the first in computer science anywhere. He taught there for more than fifty years, both psychology and computer science, and also worked at the Santa Fe Institute. He died in Ann Arbor in 2015.
 
-## Genetic algorithms
+---
 
-[*Adaptation in Natural and Artificial Systems*](#holland-1975) (1975) formalised the genetic algorithm (GA): a population of candidate solutions, each represented as a string of symbols, evolving through fitness evaluation, selection, crossover (recombination of parent strings), and mutation. The framework was not designed to solve optimisation problems — though it has been widely used for that — but to study how adaptive systems explore and exploit their environments.
+## Breeding solutions
 
-The theoretical centrepiece is the schema theorem. A schema is a template specifying particular values at some positions and wildcards at others — a building block. The theorem states that short, low-order schemata of above-average fitness receive exponentially increasing representation across generations. The power of the GA lies in implicit parallelism: each individual in the population instantiates many schemata simultaneously, so each generation tests far more building blocks than it has individuals.
+**The question.** Animals and plants, the defences of the body, minds and markets have something in common. They adapt to surroundings that keep changing. Holland wanted one theory for all of them. It could not be a theory of rest. A system that has come to rest was for him as good as dead.
 
-Holland's framing was explicitly biological in inspiration but general in scope. The GA abstracts the Darwinian mechanism — variation, selection, recombination — to any domain where candidate solutions can be represented, evaluated, and recombined. The neighbouring programmes — evolution strategies and evolutionary programming, which grew up alongside his from the 1960s, and genetic programming after it — share this abstraction; they are told under [*Evolutionary computation*](/positioning/subjects/e/evolution/evolutionary-computation/).
+**The turbine.** Suppose one has to design the turbine of a jet engine. More than a hundred quantities can be chosen, and each depends on others. One cannot try everything. Holland's way, from [*Adaptation in Natural and Artificial Systems*](#holland-1975) (1975), is this. Write down many designs, each as a row of ones and zeros. Test them all. Let the better ones mate: cut two rows at the same place and exchange the ends. Now and then change a single sign. Then test the new ones, and so on. This is a *genetic algorithm*. Holland [reports](#holland-1992) how others tried it on a turbine. An engineer working alone took eight weeks. With a program that knew the rules of the trade, the gain was twice as large in less than a day. With a genetic algorithm added, it was three times as large after two days.
 
-## The BACH group at Michigan
+**Why mate?** Others had tried to imitate evolution by small random changes alone. For Holland these are only an insurance, so that not all become alike. The progress comes from mating.
 
-Holland's intellectual community at Michigan: Arthur Burks (logic, automata theory), [Robert Axelrod](/positioning/persons/a/axelrod/) (political science, cooperation), [Michael Cohen](https://en.wikipedia.org/wiki/Michael_D._Cohen_(academic)) (organisational theory), and Holland. The group was cross-disciplinary before SFI existed — a small-scale version of what SFI would later institutionalise. Axelrod's iterated prisoner's dilemma tournaments, which demonstrated the emergence of cooperation among self-interested agents, grew directly from this collaboration.
+**What is passed on?** Here he sees a riddle. An outstanding parent never comes back, not even an Einstein. In every child the row is cut and mixed anew. So what is handed down? It is short pieces, he [answers](#holland-2012b). A short piece is seldom cut through. If rows that contain a certain piece do well, there will be more rows with this piece in the next generation. In this way good pieces spread, and larger good pieces are put together from them. He calls them *building blocks*. Each row contains very many such pieces. So when one tests a few thousand rows, one tests far more pieces at the same time.
 
-## Classifier systems and internal models
+**Known or new.** Someone who plays chess knows a way of opening that works. Should he go on with it, or try something new and perhaps lose? If he only uses what works, he will never find anything new. If he only tries out, he gets nothing from what he has found. Every system that adapts has to find a measure between the two.
 
-From the late 1970s Holland developed classifier systems — rule-based agents whose rules compete, combine, and evolve through interaction with the environment. A classifier system receives input from the environment, activates matching rules, produces output, and receives feedback (reward or penalty). Rules that contribute to successful action gain strength; rules that don't lose it. New rules are generated through GA-like recombination of successful ones.
+---
 
-The key concept: internal models. An agent's set of active classifiers constitutes an implicit model of its environment — a set of anticipations about what will follow from what. The agent doesn't represent the world explicitly; its model is distributed across its rule population and expressed through its behaviour. As Holland put it: *"An agent interacting with its environment generates internal models: a class of rules that enables the agent to anticipate the future consequences of current actions."* ([*Hidden Order*](#holland-1995), 1995)
+## Rules that compete
 
-## Echo and the CAS framework
+**How does one know a dog?** A rule for dogs could be a list: hairy, slobbers, barks and chases sticks, yes; made of metal, speaks Urdu and has credit cards, no. Such a rule is a guess about the world. A system has many, and they need not agree. They compete, and those that lead to success become stronger. From the strong ones new rules are bred. A system of this kind can deal with something it has never met, for some of its rules will fit.
 
-Echo was Holland's agent-based model of ecological and evolutionary dynamics — a computational world of agents that gather resources, reproduce, trade, and fight according to simple rules. Agents have "tags" — identifiable markers that other agents can recognise and respond to — enabling conditional interaction, mimicry, and signalling. Echo was less a specific model than a laboratory for testing ideas about how CAS-level phenomena (niches, arms races, symbiosis) arise from agent-level rules.
+**Who gets the reward?** In a game of chess many moves prepare the one that wins. Only the last one brings success. So each rule passes on a part of what it has earned to those that made its success possible. He called this the *bucket brigade*. With three colleagues he applied these ideas to how people learn, in [*Induction*](#holland-1986) (1986).
 
-[*Hidden Order*](#holland-1995) (1995) presented the general CAS framework around four properties (aggregation, non-linearity, flows, diversity) and three mechanisms (tagging, internal models, building blocks). The framework was Holland's attempt to identify what all complex adaptive systems share — the common machinery beneath immune systems, economies, ecologies, and neural networks. Holland gave complex adaptive systems its primitive: the adaptive agent. The thread running through the work: treat the adaptive unit as the object of study, not as an approximation to be derived from below or averaged away from above. The late synthesis, [*Signals and Boundaries*](#holland-2012) (2012), takes signal processing as the basis for agent interaction and boundary formation.
+**Models inside.** Rules for what follows on what are a picture of the world. With them one can be prepared for what is to come. A person who thinks ahead has such an *internal model*. But so does a bacterium that swims to where there is more food. It does not know that it has one.
 
-## Emergence
+---
 
-[*Emergence: From Chaos to Order*](#holland-1998) (1998) addressed emergence directly — how macro-level regularities arise from micro-level interaction without being designed or imposed. Holland's approach was constructive: rather than debating whether emergence is "real," he built models that exhibit it and studied the mechanisms. His central claim: emergent phenomena in CAS are "almost by definition, parsing-resistant" — you cannot read the macro-level pattern off the micro-level rules. Holland treated the irreducibility of the macro to the micro as a feature of CAS, not as a problem to be solved by finding the right reduction.
+## Many that adapt to each other
 
-The book also introduced constrained generating procedures (CGPs) as a formal framework for emergence — a way of specifying how local rules generate global patterns through iterated application under constraints. The framework remains more suggestive than settled.
+In a market everybody watches the others, and changes what he does when they change. It is so with the animals of a forest too, and with the defences of the body. In [*Hidden Order*](#holland-1995) (1995) he calls this a *complex adaptive system*. The parts carry marks by which they know each other. They form groups, and the groups form larger ones. People come and go, and yet the economy remains. To think about this he built a small world in the computer, *Echo*. Creatures with such marks fight, trade and mate in it. It was not meant to predict anything. It was a thought experiment.
+
+---
+
+## More than the rules
+
+**Chess again.** Chess has only a few rules. Nobody can count the games that follow from them. In these games certain patterns come back again and again, the pin for example, or the gambit. A good player thinks in such patterns. They never break a rule. But one does not find them by adding up how each piece may move. Holland calls them *emergent* ([2007](#holland-2007)).
+
+So has he given up explaining the large from the small? No. In [*Emergence*](#holland-1998) (1998) he says that emergence is almost the reverse side of reduction. One looks for a few simple rules from which the whole comes about. And when patterns last, one can often describe them by simpler laws of their own, one level higher.
+
+---
+
+## Critics
+
+**The royal road.** Do building blocks really do the work? Holland took part in the test himself, with [Melanie Mitchell and Stephanie Forrest](#mitchell-1993b) (1993). The year before, they had made up a problem that consists of nothing but building blocks. There the genetic algorithm should be at its best. A much simpler program changed one sign at a time and kept what did no harm. It was about ten times faster. They also found the reason. When a good piece spreads, the useless signs next to it are carried along. In this way good pieces elsewhere are lost. They then worked out how an ideal version would win, and what a real one needs to come near it. How far real systems follow Holland's principles was still disputed, [Forrest and Mitchell](#forrest-2016) wrote in 2016.
+
+**Does Echo do what the theory says?** [Richard Smith and Mark Bedau](#smith-2000) (2000) ran it. The creatures did not form groups that formed larger groups. Marks and models were there, but only because they had been built in. They do not conclude that the theory is wrong. It shows that we do not yet understand it well.
+
+**What is emergent?** [Cosma Shalizi](#shalizi-1998) (1998) misses a definition, and Holland admits that he has none. And among all the descriptions of a higher level that are possible, how does one find the right one? The book does not say.
 
 ---
 
 ## References
 
+- <span id="forrest-2016"></span>**[Forrest, Stephanie](https://en.wikipedia.org/wiki/Stephanie_Forrest)** and [Melanie Mitchell](/positioning/persons/m/mitchell/) (2016). [Adaptive computation: the multidisciplinary legacy of John H. Holland](https://doi.org/10.1145/2964342). *Communications of the ACM* 59(8): 58–63.
 - <span id="holland-1975"></span>**Holland, John H.** (1975). [*Adaptation in Natural and Artificial Systems*](https://doi.org/10.7551/mitpress/1090.001.0001). Ann Arbor: University of Michigan Press (linked: the MIT Press reissue, 1992).
+- <span id="holland-1986"></span>**Holland, John H.**, [Keith J. Holyoak](https://en.wikipedia.org/wiki/Keith_Holyoak), [Richard E. Nisbett](https://en.wikipedia.org/wiki/Richard_E._Nisbett) and [Paul R. Thagard](https://en.wikipedia.org/wiki/Paul_Thagard) (1986). [*Induction: Processes of Inference, Learning, and Discovery*](https://doi.org/10.7551/mitpress/3729.001.0001). Cambridge, MA: MIT Press.
+- <span id="holland-1992"></span>**Holland, John H.** (1992). [Genetic algorithms](https://doi.org/10.1038/scientificamerican0792-66). *Scientific American* 267(1): 66–72.
 - <span id="holland-1995"></span>**Holland, John H.** (1995). *Hidden Order: How Adaptation Builds Complexity*. Reading, MA: Addison-Wesley.
 - <span id="holland-1998"></span>**Holland, John H.** (1998). *Emergence: From Chaos to Order*. Reading, MA: Addison-Wesley.
-- <span id="holland-2012"></span>**Holland, John H.** (2012). [*Signals and Boundaries: Building Blocks for Complex Adaptive Systems*](https://doi.org/10.7551/mitpress/9412.001.0001). Cambridge, MA: MIT Press.
+- <span id="holland-2007"></span>**Holland, John H.** (2007). [Emergence: questions and answers](https://www.pbs.org/wgbh/nova/article/holland-emergence). *NOVA*, PBS.
+- <span id="holland-2012b"></span>**Holland, John H.** (2012). [Genetic algorithms](http://www.scholarpedia.org/article/Genetic_algorithms). *Scholarpedia* 7(12): 1482.
+- <span id="mitchell-1993b"></span>**[Mitchell, Melanie](/positioning/persons/m/mitchell/)**, John H. Holland and [Stephanie Forrest](https://en.wikipedia.org/wiki/Stephanie_Forrest) (1993). [When will a genetic algorithm outperform hill climbing?](https://proceedings.neurips.cc/paper/1993/file/ab88b15733f543179858600245108dd8-Paper.pdf) *Advances in Neural Information Processing Systems* 6.
+- <span id="shalizi-1998"></span>**[Shalizi, Cosma](https://en.wikipedia.org/wiki/Cosma_Shalizi)** (1998). [Review of *Emergence: From Chaos to Order*](https://bactra.org/reviews/holland-on-emergence/). *The Bactra Review*.
+- <span id="smith-2000"></span>**Smith, Richard M.** and [Mark A. Bedau](https://en.wikipedia.org/wiki/Mark_Bedau) (2000). [Is Echo a complex adaptive system?](https://doi.org/10.1162/106365600568248) *Evolutionary Computation* 8(4): 419–442.
 
 ---
 
-See also: [Complex Adaptive Systems](/positioning/subjects/c/complex-adaptive-systems/) · [Evolutionary computation](/positioning/subjects/e/evolution/evolutionary-computation/) · [CAS — Formation and roots](/positioning/subjects/c/complex-adaptive-systems/formation-and-roots/)
+See also: [Complex adaptive systems](/positioning/subjects/c/complex-adaptive-systems/) · [Evolutionary computation](/positioning/subjects/e/evolution/evolutionary-computation/)

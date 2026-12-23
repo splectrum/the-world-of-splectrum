@@ -17,7 +17,7 @@ How the CAS tradition came together — the intellectual traditions it drew on, 
 
 ### Cybernetics
 
-The [Macy conferences](https://en.wikipedia.org/wiki/Macy_conferences) (1946–1953) were the formation moment — mathematicians, engineers, biologists, and social scientists working out the implications of feedback, circular causality, and self-regulation. [Norbert Wiener](#wiener-1948)'s [*Cybernetics*](#wiener-1948) (1948) gave the field its name and its central concept: the feedback loop as a universal mechanism of control and communication. [W. Ross Ashby](#ashby-1956)'s [*An Introduction to Cybernetics*](#ashby-1956) (1956) formalised the ideas around the homeostat — a device that finds its way back to a stable state after perturbation.
+The [Macy conferences](https://en.wikipedia.org/wiki/Macy_conferences) (1946–1953) were the formation moment — mathematicians, engineers, biologists, and social scientists working out the implications of feedback, circular causality, and self-regulation. [Norbert Wiener](#wiener-1948)'s [*Cybernetics*](#wiener-1948) (1948) gave the field its name and its central concept: feedback, at work in machines and living beings alike. [W. Ross Ashby](#ashby-1952)'s [*Design for a Brain*](#ashby-1952) (1952) described the homeostat, a device that, when thrown off balance, tries new settings until one is stable. His [*An Introduction to Cybernetics*](#ashby-1956) (1956) set out the general theory.
 
 First-order cybernetics studied feedback and regulation from an external observer's position. The second-order turn — [von Foerster](/positioning/persons/v/von-foerster/), [Maturana](/positioning/persons/m/maturana/) — brought the observer into the system: the act of observation is itself part of the dynamics being observed. CAS inherits the feedback concept; it does not centre the homeostatic emphasis, preferring adaptation and open-ended change over stability-seeking.
 
@@ -43,7 +43,7 @@ A distinct feeder tradition. [John von Neumann](#von-neumann-1966)'s work on sel
 
 ### Kauffman's autocatalysis and order-for-free
 
-[Stuart Kauffman](/positioning/persons/k/kauffman/)'s [1969 paper](#kauffman-1969) on gene regulatory networks proposed that random Boolean networks exhibit ordered behaviour under certain conditions — the system self-organises without selection. The suggestion was radical: network topology generates order before selection acts on it, so that selection works on material already ordered. The shift toward "order for free" put Kauffman in tension with the neo-Darwinian mainstream, which centres selection as the source of biological order. [*The Origins of Order*](#kauffman-1993) (1993) consolidated the programme: NK fitness landscapes, autocatalytic sets, the conditions under which self-organisation and selection interact. Kauffman arrived at SFI with a programme already in productive conflict with the prevailing evolutionary synthesis.
+[Stuart Kauffman](/positioning/persons/k/kauffman/)'s [1969 paper](#kauffman-1969) on gene regulatory networks proposed that random Boolean networks exhibit ordered behaviour under certain conditions — the system self-organises without selection. The suggestion was radical: network topology generates order before selection acts on it, so that selection works on material already ordered. The shift toward "order for free" asked for a wider theory, in which selection acts on systems that already have order. [*The Origins of Order*](#kauffman-1993) (1993) consolidated the programme: NK fitness landscapes, autocatalytic sets, the conditions under which self-organisation and selection interact. Kauffman arrived at SFI with a programme already under way.
 
 ---
 
@@ -61,6 +61,7 @@ The traditions above had pieces. Cybernetics had feedback. General systems theor
 
 ## References
 
+- <span id="ashby-1952"></span>**[Ashby, W. Ross](/positioning/persons/a/ashby/)** (1952). [*Design for a Brain: The Origin of Adaptive Behaviour*](https://archive.org/details/designforbrain00ashb). London: Chapman and Hall (linked: the Wiley printing, New York, 1954); 2nd edition 1960.
 - <span id="ashby-1956"></span>**[Ashby, W. Ross](/positioning/persons/a/ashby/)** (1956). [*An Introduction to Cybernetics*](https://pespmc1.vub.ac.be/books/IntroCyb.pdf). London: Chapman and Hall (linked: the Principia Cybernetica edition, 1999, with the permission of the Ashby estate).
 - <span id="bertalanffy-1968"></span>**[Bertalanffy, Ludwig von](/positioning/persons/b/bertalanffy/)** (1968). *General System Theory: Foundations, Development, Applications*. New York: George Braziller.
 - <span id="holland-1975"></span>**[Holland, John H.](/positioning/persons/h/holland/)** (1975). [*Adaptation in Natural and Artificial Systems*](https://doi.org/10.7551/mitpress/1090.001.0001). Ann Arbor: University of Michigan Press (linked: the MIT Press reissue, 1992).

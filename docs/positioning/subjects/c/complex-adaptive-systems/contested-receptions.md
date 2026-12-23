@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-05-25
 title: "CAS — Contested receptions"
-description: "Contested receptions of complex adaptive systems: definitional disputes, Holland versus Kauffman, the metaphor critique, management use, predictability."
+description: "Contested receptions of complex adaptive systems: definitional disputes, Holland and Kauffman, the metaphor critique, management use, predictability."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Complex Adaptive Systems](/positioning/subjects/c/complex-adaptive-systems/) > Contested receptions
@@ -21,13 +21,13 @@ Contested cases sit at the boundaries. Does biological evolution count as a CAS?
 
 [Mitchell](#mitchell-2009) ([*Complexity: A Guided Tour*](#mitchell-2009), 2009) addresses the definitional problem directly. Her working criteria: a system of many interacting components, without central control, whose aggregate behaviour is emergent, adaptive, and not deducible from the components alone. She treats these as sufficient conditions rather than a sharp definition — a diagnostic rather than a boundary. The complex/complicated distinction often invoked in CAS-adjacent discourse (a jet engine is complicated; a rainforest is complex) captures something real but can flatten into slogan.
 
-## Holland vs. Kauffman
+## Holland and Kauffman
 
 Two emphases within the tradition, coexisting at SFI rather than resolving. [Holland](/positioning/persons/h/holland/) centres the adaptive agent with internal models — the agent that learns, adjusts its strategies, and generates anticipatory behaviour. The research program this produces is agent-based modeling: specify agents, run simulations, observe what the population generates. The explanatory mode is bottom-up and generative.
 
 [Kauffman](/positioning/persons/k/kauffman/) centres the population dynamics — autocatalysis, self-organization, order arising from network topology rather than from agents' individual strategies. The research program this produces is mathematical and statistical: Boolean networks, NK landscapes, the conditions under which order arises "for free." The explanatory mode is structural: what does the space of possible configurations look like, and where does the system sit within it?
 
-The disagreement plays out in practice. Holland's camp asks: what do the agents do, and how does their adaptive behaviour produce the macro-pattern? Kauffman's camp asks: what constraints does the network topology place on possible outcomes, regardless of what individual agents do? Both produce genuine results; neither subsumes the other. The coexistence is productive — but it means that "CAS explains X" can mean quite different things depending on which camp is speaking.
+The two ask different questions. Holland asks: what do the agents do, and how does their adaptive behaviour produce the macro-pattern? Kauffman asks: what constraints does the network topology place on possible outcomes, regardless of what individual agents do? Both produce genuine results; neither subsumes the other. The coexistence is productive — but it means that "CAS explains X" can mean quite different things depending on which question is meant.
 
 ## The metaphor critique
 

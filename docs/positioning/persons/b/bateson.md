@@ -2,30 +2,60 @@
 layout: default
 lastmod: 2026-12-23
 title: "Gregory Bateson (1904–1980)"
-description: "Bateson placed mind in the pattern, not in the head — differences propagating through circuits, connecting crab to lobster to primrose to us."
+description: "Gregory Bateson, anthropologist: how groups grow apart, the double bind, information as difference, the blind man's stick, and the crab."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Bateson
 
 # Gregory Bateson (1904–1980)
 
-[Gregory Bateson](https://en.wikipedia.org/wiki/Gregory_Bateson), the anthropologist and systems thinker of the ecology of mind, was born in 1904, the son of the geneticist [William Bateson](/positioning/persons/b/bateson-w/), who coined the term "genetics." He studied biology and anthropology at Cambridge; his fieldwork in New Guinea with the Iatmul people (1929–33) produced [*Naven*](#bateson-1936) (1936) — his first attempt to describe how relational patterns produce social structure. He was married to Margaret Mead (1936, divorced 1950). He was a founding-circle member of the Macy Conferences on cybernetics (1946–53), the moment that turned him from anthropologist into a systems thinker. At the Palo Alto VA Hospital (1949–62) the double-bind theory of schizophrenia emerged with [Jay Haley, John Weakland and Donald Jackson](#bateson-1956). Later came dolphin communication in Hawaii, octopus learning, and the ecology-of-mind framework synthesised in [*Steps to an Ecology of Mind*](#bateson-1972) (1972) and [*Mind and Nature*](#bateson-1979) (1979). He died in 1980. [*Angels Fear*](#bateson-1987) (1987, with Mary Catherine Bateson), his unfinished reflections on the sacred and the aesthetic, appeared posthumously.
+[Gregory Bateson](https://en.wikipedia.org/wiki/Gregory_Bateson), the anthropologist who looked for mind in the connections between things, was born near Cambridge in 1904, the son of the geneticist [William Bateson](/positioning/persons/b/bateson-w/). He studied biology and then lived among the Iatmul in New Guinea, and later in Bali with Margaret Mead. After the war he took part in the conferences at which cybernetics took shape. In California he studied how patients and their families speak to each other, and in Hawaii dolphins. From 1972 he taught at the University of California in Santa Cruz. He died in San Francisco in 1980.
 
 ---
 
-## Key concepts
+## How people grow apart
 
-**The pattern which connects.** The animating question of [*Mind and Nature*](#bateson-1979) is *"What pattern connects the crab to the lobster and the orchid to the primrose and all four of them to me? And me to you?"* The answer is a meta-pattern — a pattern of patterns — that transcends substance and lives in relationships, differences, and recursive organisation. Bateson asks us to think of the pattern *"primarily as a dance of interacting parts and only secondarily pegged down by various sorts of physical limits."*
+**Boasting and admiring.** Among the Iatmul the men perform and the women admire them. The more they are admired, the more the men perform, and the more they perform, the more they are admired. In this way two groups become more and more different. It can also go otherwise. One man boasts, another boasts back, and the first boasts still more. Then the two become more and more extreme in the same thing. In [*Naven*](#bateson-1936) (1936) Bateson gives both a common name, *schismogenesis*, the making of a split.
 
-**Difference that makes a difference.** This is his definition of information — and, by extension, of mind. Information is not stuff transmitted but a difference in one part of a system that triggers a difference in another part. Mind is not in the head — it is immanent in any system where differences propagate through circuits. Mind is wherever this propagation runs: in a thermostat, in an ecosystem, in a conversation. The six criteria he sets out in [*Mind and Nature*](#bateson-1979) all involve differences propagating through circuits.
+**Why does it not blow up?** If this went on without end, no society could last. Bateson knew this in 1936, but had no good answer. Cybernetics gave him the question: does the rivalry itself set off something that holds it back? In the second edition ([1958](#bateson-1958)) he finds that it does. When a young man boasts before his mother's brother, the uncle does not boast back. He answers with a ceremony, the *naven* after which the book is named. It is a caricature of quite another relation, the opposite of rivalry.
 
-**Schismogenesis.** In [*Naven*](#bateson-1936), schismogenesis is the progressive differentiation of behaviour through interaction. It takes two forms, *symmetrical* (escalation through similar response: arms races) and *complementary* (escalation through opposing response: dominance and submission). It is a formal account of how relational patterns can produce divergence — and, without a holding pattern, runaway.
+**Learning to learn.** An animal is given signs that food will come, and can do nothing about it. Another gets food as a reward for something it does. Each has learnt its task, he writes in [1958](#bateson-1958). But each has also learnt what kind of world it lives in. The one becomes a kind of fatalist. The other lives as if it could control what comes.
 
-**Double bind.** The double bind is a communicative configuration in which conflicting injunctions at different logical levels leave no exit. It was originally proposed as an etiology of schizophrenia and is now read more broadly as a structural account of pathological communication — what happens when the relational pattern traps rather than connects.
+---
 
-**Metamessage.** A metamessage is a message about how another message is to be taken, the subject of ["The message 'This is play'"](#bateson-1956b) (1956). The example, in [Stephen Levinson](#levinson-2015)'s retelling, is a puppy that snarls "while simultaneously indicating with his body that 'this is play'"; for Levinson the notion had already brought to anthropologists the concept behind [Gumperz](/positioning/persons/g/gumperz/)'s contextualization cue.
+## The trap
 
-**Pleroma and creatura.** Bateson borrowed the pair from Jung: the non-living world of forces and impacts (pleroma) versus the living world organised by distinctions and patterns (creatura). The grammar of creatura is differential, not substantive. A rock falls because of force; an organism moves because of information — a difference that makes a difference.
+Someone is given a command. At the same time he is given another that contradicts it, and he can neither obey both nor go away. In [1956](#bateson-1956) Bateson and three colleagues called this a *double bind*. The second command is often not in the words but in the tone or the gesture, and there is a threat behind both. It happens again and again. They supposed that somebody who grows up like this may become schizophrenic.
+
+After ten years [A. I. Schuham](#schuham-1967) (1967) found that research had not confirmed it. It "did not fare well", writes the psychologist [Denise Frank](#frank-2019) (2019) too. But she blames the tests. Bateson had observed and described families, and the idea was tested by methods that did not suit it. The authors themselves say that it occurs in ordinary life too.
+
+**This is play.** Two animals fight in play, and neither is hurt. "The playful nip denotes the bite, but it does not denote what would be denoted by the bite", writes Bateson (quoted by [Stephen Nachmanovitch](#nachmanovitch-2009)). The nip carries a second message: [this is play](#bateson-1956b). Such a message says how another is to be taken.
+
+---
+
+## Difference
+
+**What gets onto the map?** A country is not on the map, of course. Then what is? Differences, says Bateson in a lecture of [1970](#bateson-1970), of height, of plants, of population. Where everything is the same, there is nothing to draw. It is so with all we know. In a piece of chalk there are infinitely many differences. We notice a few. What we call information, he says, is "a difference which makes a difference".
+
+**The letter that was not written.** In the world of forces nothing comes of nothing. A hammer drives in a nail, and the nail gets its movement from the hammer. With messages it is otherwise. A letter that one does not write can get an angry answer. Nothing has happened, and the other has noticed the difference. The energy for the answer is his own.
+
+---
+
+## Where is the mind?
+
+**The man with the axe.** A man fells a tree. Every stroke is corrected by how the last one has cut. The difference in the tree goes to the eye, to the brain, to the arm, to the axe and back to the tree. What corrects itself is the whole circle, and not the man alone. For Bateson such a circle, in which differences travel, is the simplest form of a mind.
+
+**The stick.** A blind man feels his way with a stick. Where does he begin? At the handle, at the tip, or in the middle? This is a senseless question, says Bateson. The stick is a path on which differences travel. If one wants to explain how he walks, the stick belongs to him. When he sits down to eat, it does not. So the mind does not end at the skin.
+
+From this follows something for how we live. What survives is never the animal alone, but the animal in its surroundings. One that destroys its surroundings destroys itself.
+
+---
+
+## The pattern which connects
+
+**A crab from the sea.** Bateson put a cooked crab before a class of art students. They were to imagine that they came from Mars and had never seen such a thing. How would they show that it had been alive? They saw that left and right are alike. Then somebody saw that one claw was larger. But both are made of the same parts, said another. So they came to what matters. Not the measures are the same but the relations.
+
+Then he compares the crab with the lobster, and a man with a horse. And after that compare what one has found with these and with those. It is a pattern of patterns. "What pattern connects the crab to the lobster and the orchid to the primrose and all the four of them to me? And me to you?" ([1978](#bateson-1978), from the introduction to [*Mind and Nature*](#bateson-1979)). One should not think of it as something fixed. It is first of all a dance of parts that act on each other. Only then is it held within bounds.
 
 ---
 
@@ -34,11 +64,10 @@ description: "Bateson placed mind in the pattern, not in the head — difference
 - <span id="bateson-1936"></span>**Bateson, Gregory** (1936). *Naven: A Survey of the Problems Suggested by a Composite Picture of the Culture of a New Guinea Tribe Drawn from Three Points of View*. Cambridge: Cambridge University Press.
 - <span id="bateson-1956"></span>**Bateson, Gregory**, [Don D. Jackson](https://en.wikipedia.org/wiki/Donald_deAvila_Jackson), [Jay Haley](https://en.wikipedia.org/wiki/Jay_Haley) and [John Weakland](https://en.wikipedia.org/wiki/John_Weakland) (1956). [Toward a theory of schizophrenia](https://doi.org/10.1002/bs.3830010402). *Behavioral Science* 1(4): 251–264.
 - <span id="bateson-1956b"></span>**Bateson, Gregory** (1956). The message "This is play". In Bertram Schaffner (ed.), *Group Processes: Transactions of the Second Conference*, 145–242. New York: Josiah Macy Jr. Foundation.
-- <span id="bateson-1972"></span>**Bateson, Gregory** (1972). *Steps to an Ecology of Mind*. San Francisco: Chandler (linked: the [University of Chicago Press edition](https://doi.org/10.7208/chicago/9780226924601.001.0001), 2000).
+- <span id="bateson-1958"></span>**Bateson, Gregory** (1958). [*Naven*](https://archive.org/details/navensurveyofpro00bate), 2nd ed., with a new epilogue. Stanford: Stanford University Press.
+- <span id="bateson-1970"></span>**Bateson, Gregory** (1970). [Form, substance, and difference](https://faculty.washington.edu/jernel/521/Form.htm). *General Semantics Bulletin* 37. Reprinted in *Steps to an Ecology of Mind*.
+- <span id="bateson-1978"></span>**Bateson, Gregory** (1978). [The pattern which connects](https://archive.org/details/coevolutionquart00unse_15). *CoEvolution Quarterly* 18: 4–15.
 - <span id="bateson-1979"></span>**Bateson, Gregory** (1979). *Mind and Nature: A Necessary Unity*. New York: E. P. Dutton.
-- <span id="bateson-1987"></span>**Bateson, Gregory** and [Mary Catherine Bateson](https://en.wikipedia.org/wiki/Mary_Catherine_Bateson) (1987). *Angels Fear: Towards an Epistemology of the Sacred*. New York: Macmillan.
-- <span id="levinson-2015"></span>**[Levinson, Stephen C.](https://en.wikipedia.org/wiki/Stephen_Levinson)** (2015). [John Joseph Gumperz (1922–2013)](https://doi.org/10.1111/aman.12185). *American Anthropologist* 117(1): 212–215. Quoted from the [author's copy](https://hdl.handle.net/11858/00-001M-0000-0024-56A3-8) (the early-view version).
-
----
-
-See also: [Autopoiesis](/positioning/subjects/a/autopoiesis/) · [Complex Adaptive Systems](/positioning/subjects/c/complex-adaptive-systems/)
+- <span id="frank-2019"></span>**Frank, Denise M.** (2019). [Going in through the out door: on the topic of Bateson's double bind theory](https://cdn.ahpweb.org/AHPb/self-and-society/47_02/05-Frank-Bateson.pdf). *Self & Society* 47(2): 34–40.
+- <span id="nachmanovitch-2009"></span>**Nachmanovitch, Stephen** (2009). [This is play](https://doi.org/10.1353/nlh.0.0074). *New Literary History* 40(1): 1–24.
+- <span id="schuham-1967"></span>**Schuham, Anthony I.** (1967). [The double-bind hypothesis a decade later](https://doi.org/10.1037/h0020188). *Psychological Bulletin* 68(6): 409–416.

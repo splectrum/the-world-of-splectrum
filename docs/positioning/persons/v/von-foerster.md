@@ -1,53 +1,75 @@
 ---
 layout: default
+lastmod: 2026-12-23
 title: "Heinz von Foerster (1911–2002)"
-description: "Heinz von Foerster's second-order cybernetics: the observer in the system, self-organisation, eigenvalues, non-trivial machines, the ethical imperative."
-lastmod: 2026-07-03
+description: "Heinz von Foerster, physicist: the observer in the description, the gap we do not see, order from noise, and questions only we can decide."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Von Foerster
 
 # Heinz von Foerster (1911–2002)
 
-Heinz von Foerster, the physicist and cyberneticist of second-order cybernetics, was born on 13 November 1911 in Vienna. He studied physics at the Technische Universität Wien and the University of Breslau, and took his PhD in physics (1944). He worked in radar research during World War II. He emigrated to the United States in 1949. He attended the last five [Macy conferences on cybernetics](https://en.wikipedia.org/wiki/Macy_conferences) (1949–53) and edited the proceedings — an editorial role that placed him at the centre of the emerging field.
+[Heinz von Foerster](https://en.wikipedia.org/wiki/Heinz_von_Foerster), the physicist who asked who it is that observes, was born in Vienna in 1911. He studied physics there and heard the philosophers of the Vienna Circle. In 1949 he went to the United States. He edited the proceedings of the conferences at which cybernetics took shape, and proposed the word as their title. At the University of Illinois he founded the Biological Computer Laboratory in 1958 and led it until 1975. [W. Ross Ashby](/positioning/persons/a/ashby/), [Humberto Maturana](/positioning/persons/m/maturana/) and [Francisco Varela](/positioning/persons/v/varela/) worked there for a time. He died in Pescadero, California, in 2002.
 
-He founded the Biological Computer Laboratory (BCL) at the University of Illinois at Urbana-Champaign in 1958 — a remarkable interdisciplinary unit that ran for eighteen years, producing foundational work in self-organisation, computation, cognition, and constructivist epistemology. The BCL attracted [Humberto Maturana](/positioning/persons/m/maturana/), [Francisco Varela](/positioning/persons/v/varela/), [Gordon Pask](https://en.wikipedia.org/wiki/Gordon_Pask), [Lars Löfgren](https://en.wikipedia.org/wiki/Lars_L%C3%B6fgren), and many others. The laboratory closed in 1976 when von Foerster retired. He died on 2 October 2002 in Pescadero, California.
+---
 
-## Second-order cybernetics
+## The one who looks
 
-The founding statement of second-order cybernetics is ["Cybernetics of Cybernetics"](#von-foerster-1974) (1974). First-order cybernetics ([Wiener](/positioning/persons/w/wiener/), [Ashby](/positioning/persons/a/ashby/)) asks: how does this system work? Second-order cybernetics asks: how does the observer's observation constitute what is observed? The shift is from observed systems to observing systems. Von Foerster's move: the observer is part of the system being observed. Observation is not a transparent window onto the world; it is an operation that produces its objects.
+**Mr. X and the painting.** Mr. X says that a painting is obscene. Now we know a good deal about Mr. X and very little about the painting. This is von Foerster's way of showing what is wrong with a certain idea of science. According to this idea, nothing of the observer may enter into what he describes. But if the observer had no properties, how could he describe anything? He must at least be able to observe and to describe. It does not help to say that then everything is merely *subjective*. The useful question is: what is an observer like ([1979](#von-foerster-1979))?
 
-The move has consequences. If observation is an operation that produces its objects, then objectivity in the classical sense — the view from nowhere — is unavailable. What is available is the consistent application of observation to itself: the observer can observe their own observing and study its structure. This is not relativism — it is reflexivity. The world is not denied; the observer's constitutive role in producing descriptions of it is acknowledged. His ["On Constructing a Reality"](#von-foerster-1973) (1973) became a key text of the radical [constructivism](/positioning/subjects/c/constructivism/) named by [Ernst von Glasersfeld](/positioning/persons/v/von-glasersfeld/), with whom he later wrote a joint autobiography of the movement ([*Wie wir uns erfinden*](#von-foerster-1999), 1999).
+**Everything is said to someone.** From Maturana he takes the sentence "Anything said is said by an observer", and he adds: "Anything said is said *to* an observer." So there are always two. They need a language, and so they are a small society. None of the three comes first.
 
-Von Foerster crystallised this in a pair of imperatives. The aesthetic imperative: "If you desire to see, learn how to act." The ethical imperative: "Act always so as to increase the number of choices." Both follow from the second-order position: if we constitute our worlds through our operations, then the quality of our worlds depends on the quality of our operations, and responsibility cannot be delegated to an external authority. ["Ethics and Second-Order Cybernetics"](#von-foerster-1992) (1992) states the ethical imperative.
+**Twice cybernetics.** Cybernetics had looked at systems that steer themselves. But whoever does this is himself such a system. It needs a brain to write a theory of the brain. So the theory must be able to explain the one who writes it. The cybernetics of observed systems he calls *first-order*, and the cybernetics of observing systems *second-order*.
 
-## Self-organisation
+---
 
-Von Foerster's 1960 paper ["On Self-Organizing Systems and Their Environments"](#von-foerster-1960) is one of the earliest formal treatments. His argument: a system cannot organise itself in isolation — self-organisation requires an environment that supplies energy and absorbs entropy. The term "self-organising" is misleading if taken to mean that the system bootstraps from nothing; what actually happens is that the system draws on environmental resources to produce and maintain its own order.
+## What we see
 
-The point is sharper than it sounds. It means that self-organisation is always relational — the system and its environment are coupled, and the organisation arises from the coupling, not from the system alone. This relational framing anticipates Maturana and Varela's structural coupling and the [CAS](/positioning/subjects/c/complex-adaptive-systems/) emphasis on agent-environment interaction.
+**The gap that nobody notices.** Close one eye and look with the other at a star printed on a page. Beside it there is a black spot. Move the page. At a certain distance the spot is gone. At this place the eye is blind. Yet we notice no hole in what we see. We do not see that we do not see ([1979](#von-foerster-1979)).
 
-## Eigenvalues and cognitive operations
+**How much, not what.** A nerve in the eye and a nerve in the ear send the same kind of signal. It says how strongly the nerve was excited, and not by what. Outside, he says, there is no light and no sound, only electromagnetic waves and changes in the pressure of the air. That we see and hear is the work of the whole. So he says in a lecture of [1973](#von-foerster-1973): "the environment as we perceive it is our invention."
 
-Von Foerster applied the mathematical concept of eigenvalues to cognition. An eigenvalue is a fixed point of an operation — a value that, when the operation is applied to it, returns itself. Von Foerster proposed that stable perceptions, concepts, and objects are eigenvalues of recursive cognitive operations: the nervous system applies operations to its own states, and what stabilises are the eigenvalues — the patterns that reproduce themselves under repeated application.
+**The gentleman in the bowler hat.** Does it follow that I alone am real, and that I am dreaming all the rest? A gentleman in a bowler hat thinks so. But among the people of whom he dreams there may be one who thinks the same, and who dreams of the gentleman in the hat. If both exist, neither can be the only one. So we take it that there is a world we share. One cannot prove this. It is a decision. Reality, he concludes, is community.
 
-Objects, on this view, are not given by the world and passively received by the observer. They are produced by the observer's recursive operations and stabilised as eigenvalues. The "hardness" of the physical world — its apparent independence from the observer — is a consequence of the stability of the eigenvalues, not of access to mind-independent reality. [*Observing Systems*](#von-foerster-1981) (1981; 2nd ed. 1984) collects papers on eigenvalues, non-trivial machines and the constructivist epistemology.
+**What remains the same.** What is a thing, then? He proposes that things stand for something in our own doing. If one does the same again and again, there may come a point at which nothing changes any more. What then remains the same we call a thing. With a word from mathematics he speaks of *eigen-behaviour* ([Louis Kauffman](https://arxiv.org/abs/1109.1892) explains the idea).
 
-## Trivial and non-trivial machines
+---
 
-A distinction von Foerster used repeatedly. A trivial machine produces the same output for the same input — its behaviour is predictable and history-independent. A non-trivial machine's output depends on its internal state, which changes with each operation — its behaviour is history-dependent and, for sufficiently complex machines, analytically unpredictable.
+## Order from noise
 
-Von Foerster's provocation: education systems, management systems, and social institutions are largely designed to produce trivial machines — predictable, testable, controllable. Living systems are non-trivial machines. The mismatch produces pathology.
+"There are no such things as self-organizing systems!" So begins a paper of [1960](#von-foerster-1960), at a meeting about self-organising systems. What is quite alone cannot become more ordered, for this would go against the second law of thermodynamics. If something orders itself, it is always in contact with surroundings from which it takes energy and order.
 
-## The Biological Computer Laboratory
+**A box of cubes.** But it can also use disorder. Put small cubes with magnets on their sides into a box, close it and shake it. Shaking has no plan. When one opens the box, the cubes have formed something astonishing. The shaking moved them about. How the magnets are placed decided which of them stayed together. A living being feeds on order, [Schrödinger](/positioning/persons/s/schrodinger/) had said. Systems that order themselves find noise on the menu too, says von Foerster.
 
-The BCL (1958–76) was von Foerster's institutional creation and his most lasting contribution. It was a laboratory without disciplinary boundaries — physicists, biologists, engineers, logicians, and philosophers working on self-organisation, parallel computation, cognitive operations, and the foundations of observation. Maturana's early formulations of what would become [autopoiesis](/positioning/subjects/a/autopoiesis/) were developed during his time at the BCL. Varela visited and was influenced. Pask developed his conversation theory there. The laboratory's closure in 1976 dispersed its ideas across multiple fields.
+---
+
+## Questions we must decide
+
+Can 3,396,714 be divided by two? This is decided already, by the rules of arithmetic. How did the world begin? "Only those questions that are in principle undecidable, *we* can decide", he says in a lecture of [1990](#von-foerster-1992). There no rule forces us. So the answer is our own, and we are responsible for it.
+
+One such question is: am I apart from the world, and look at it as if through a peephole? Or am I a part of it, so that whatever I do changes me and it? Whoever is outside tells the others: *you shall*. Whoever is inside can only say: *I shall*. In 1973 he had put into two sentences what follows for him. "Act always so as to increase the number of choices." And: "If you desire to see, learn how to act."
+
+He also distinguished two kinds of machine. A *trivial* one always gives the same answer to the same question. A *non-trivial* one is changed by each answer, so that next time it may give another. From its behaviour alone it can be impossible to find out by what rule it works ([Alexander Riegler](https://web.archive.org/web/20040803132733/http://www.univie.ac.at/constructivism/HvF.htm) sums it up so).
+
+---
+
+## Critics
+
+**Where does the observer come from?** Von Foerster and Maturana seem to say the same. But for von Foerster one has to begin with the observer if one wants to understand knowledge at all. Maturana explains how there came to be observers in the course of life. This is the difference, writes the sociologist [Loet Leydesdorff](#leydesdorff-2006) (2006). For the one the observer is where one starts, and for the other what has to be explained.
+
+**Who only looks?** The observer in these definitions does nothing but observe, objects [Mick Ashby](#ashby-2022) (2022). Whoever steers something real has a goal and a picture of the thing. These should be in the theory. Nor does a system become good because its observer has been taken into it. All the same, he says, von Foerster made a very important distinction.
+
+---
 
 ## References
 
+- <span id="ashby-2022"></span>**Ashby, Mick** (2022). [Problems with abstract observers and advantages of a model-centric cybernetics paradigm](https://doi.org/10.3390/systems10030053). *Systems* 10(3): 53.
+- <span id="leydesdorff-2006"></span>**[Leydesdorff, Loet](https://en.wikipedia.org/wiki/Loet_Leydesdorff)** (2006). [The biological metaphor of a second-order observer and the sociological discourse](https://doi.org/10.1108/03684920610653791). *Kybernetes* 35(3/4): 531–546. Open: [author's version](https://arxiv.org/abs/0911.3636).
 - <span id="von-foerster-1960"></span>**von Foerster, Heinz** (1960). On self-organizing systems and their environments (linked: the [reprint in *Understanding Understanding*](https://doi.org/10.1007/0-387-21722-3_1), New York: Springer, 2003).
 - <span id="von-foerster-1973"></span>**von Foerster, Heinz** (1973). On constructing a reality. In *Environmental Design Research* (linked: the [reprint in *Understanding Understanding*](https://doi.org/10.1007/0-387-21722-3_8), New York: Springer, 2003).
-- <span id="von-foerster-1974"></span>**von Foerster, Heinz** (ed.) (1974). *Cybernetics of Cybernetics*. Biological Computer Laboratory, University of Illinois.
-- <span id="von-foerster-1981"></span>**von Foerster, Heinz** (1981). *Observing Systems*. Seaside, CA: Intersystems Publications; 2nd ed. 1984.
+- <span id="von-foerster-1979"></span>**von Foerster, Heinz** (1979). Cybernetics of cybernetics. In [Klaus Krippendorff](https://en.wikipedia.org/wiki/Klaus_Krippendorff) (ed.), *Communication and Control in Society*, 5–8. New York: Gordon and Breach (linked: the [reprint in *Understanding Understanding*](https://doi.org/10.1007/0-387-21722-3_13), New York: Springer, 2003).
 - <span id="von-foerster-1992"></span>**von Foerster, Heinz** (1992). Ethics and second-order cybernetics (linked: the [reprint in *Understanding Understanding*](https://doi.org/10.1007/0-387-21722-3_14), New York: Springer, 2003).
-- <span id="von-foerster-1999"></span>**von Foerster, Heinz** and [Ernst von Glasersfeld](/positioning/persons/v/von-glasersfeld/) (1999). *Wie wir uns erfinden*. Heidelberg: Carl-Auer-Systeme.
+
+---
+
+See also: [Constructivism](/positioning/subjects/c/constructivism/)

@@ -1,43 +1,78 @@
 ---
 layout: default
-lastmod: 2026-05-15
+lastmod: 2026-12-23
 title: "Humberto Maturana (1928–2021)"
-description: "Maturana, co-originator of autopoiesis, placed cognition inside the organism: perception is not representation but the maintenance of viability."
+description: "Humberto Maturana, biologist: the frog's eye, the pilot in the dark, living things that make themselves, and the observer who speaks."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Maturana
 
 # Humberto Maturana (1928–2021)
 
-[Humberto Maturana Romesín](https://en.wikipedia.org/wiki/Humberto_Maturana), the biologist who coined the term [autopoiesis](/positioning/subjects/a/autopoiesis/), was born in 1928. He studied medicine at the Universidad de Chile and anatomy and neurophysiology at University College London, and took a biology PhD at Harvard in 1958. He worked on the neurophysiology of vision at MIT with Warren McCulloch, co-authoring the landmark 1959 paper [*"What the Frog's Eye Tells the Frog's Brain"*](#lettvin-1959) with [Lettvin](#lettvin-1959), [McCulloch](#lettvin-1959) and [Pitts](#lettvin-1959) — a paper that showed the frog's retina was not transmitting an image but detecting features relevant to the frog's survival. He returned to Chile in the 1960s and founded the Laboratory for Experimental Epistemology and the Biology of Cognition at the University of Chile. He co-founded Instituto Matríztico with Ximena Dávila in 2000. He was a recipient of Chile's National Science Award. He died in 2021.
+[Humberto Maturana](https://en.wikipedia.org/wiki/Humberto_Maturana), the biologist who asked what living and knowing have to do with each other, was born in Santiago de Chile in 1928. He studied medicine there, then in London, and took his doctorate in biology at Harvard in 1958. At MIT he worked on the eyes of frogs. In 1960 he went back to Chile, where he taught at the university until 2000. Twice he spent some time in the laboratory of [Heinz von Foerster](/positioning/persons/v/von-foerster/) in Illinois. With his former student [Francisco Varela](/positioning/persons/v/varela/) he worked out the theory of *autopoiesis*. He died in Santiago in 2021.
 
 ---
 
-## Key concepts
+## The frog's eye
 
-**Biology of [cognition](/positioning/subjects/c/cognition/).** *"Living systems are cognitive systems, and living as a process is a process of cognition."* The line is from the [1970 paper](#maturana-1970), which preceded autopoiesis. The claim is not that organisms think — it is that the maintenance of viability through interaction *is* cognition, all the way down. A bacterium swimming up a chemical gradient is knowing. Cognition is not a faculty added to life; it is what life does.
+One used to think that the eye sends the brain a picture, more or less as a camera does. In [1959](#lettvin-1959) Maturana and three colleagues showed that the eye of a frog does something else. It reports four things: sharp edges, small dark things that are round, edges that move, and that it is getting darker. The eye "speaks to the brain in a language already highly organized and interpreted". One kind of nerve answers best when something small and dark moves by fits and starts. They were tempted to call it a *bug perceiver*. A frog can starve among food that does not move.
 
-**Autopoiesis.** See [Autopoiesis](/positioning/subjects/a/autopoiesis/) for the full account. Maturana coined the term in 1972 and developed it jointly with [Varela](/positioning/persons/v/varela/). Its core insight: a living system is a network of processes that produces the components that constitute the network. The defining move is that organisation, not substance, is what matters — the same molecules cycle through, but the organisation maintains itself. [Niklas Luhmann](/positioning/persons/l/luhmann/) carried the concept into sociology, with communications as the elements; Maturana objected that a system which leaves human beings in its environment is not what everyday life calls social. [*Autopoiesis and Cognition*](#maturana-1980) (with [Varela](#maturana-1980), 1980) is the formal statement of autopoiesis; [*The Tree of Knowledge*](#maturana-1984) (1987, with [Varela](#maturana-1984)) presents the theory as well.
+---
 
-**The observer.** *"Anything said is said by an observer."* This is Maturana's most-quoted line, what [Heinz von Foerster](/positioning/persons/v/von-foerster/) called *"Maturana's Theorem Number One."* There is no description of the world that is not also a description by someone. The observer is not a flaw in the account — the observer is part of the account. Maturana denied that this is relativism: for him observation is an operation performed by an operationally closed system, and reality is not denied but relocated, as what the observer brings forth, not what the observer represents.
+## Living is knowing
 
-**Language.** Maturana treated language as an activity, "languaging": it takes place in the flow of recursive consensual coordinations of actions between organisms that live together. It is a biological phenomenon but not a neurophysiological one, since it happens between organisms rather than in the nervous system, and "with languaging observing and the observer arise" (["Reality: The Search for Objectivity or the Quest for a Compelling Argument"](#maturana-1988), 1988). The 1988 paper's other theme is objectivity in parentheses.
+**The pilot in the dark.** A pilot flies through the night. He sees nothing but his instruments, and he takes care that the pointers stay within certain limits. He lands, and his friends praise the fine flight and the beautiful landing. He is puzzled. What flight? He has kept the pointers where they should be. So it is with every living thing, says Maturana in [*Biology of Cognition*](#maturana-1970) (1970). It keeps its inner relations as they have to be. That it flies, and lands well, is said by those who stand outside.
 
-**Structural determinism.** A system's responses are determined by its own structure, not by external inputs. What reaches the system from outside is a perturbation — what the system does with it depends on what the system is. The same light falling on a frog's eye and a human's eye produces different outcomes because the structures are different. The environment triggers; it does not instruct. The nervous system does not represent an external world — it maintains its own coherence.
+**What it can meet.** A living thing can only meet what it is built to meet. This is its whole world. And in this world it does what is needed in order to remain alive. This is knowing. So he comes to his sentence: "Living systems are cognitive systems, and living as a process is a process of cognition." It is true also of those without nerves. Nerves make the world of a living thing larger. They do not create knowing.
 
-**Biology of love.** Maturana's later work, developed with Ximena Dávila and [Gerda Verden-Zöller](#maturana-2008). *"Love is the grounding of our existence as humans, and is the basic emotioning in our systemic identity as human beings."* Love here is not sentiment — it is the domain of those relational behaviours in which the other arises as a legitimate other in coexistence. Human sociality, Maturana argues, is constituted in this domain, not in competition or hierarchy. The concept is distinctly his, separate from the joint autopoiesis work with Varela.
+---
+
+## What makes itself
+
+**The cell.** What is a living thing? In a cell there are reactions that make molecules. These molecules keep the same reactions going. They also make the skin that holds the cell together. The matter is exchanged all the time, and the cell goes on making itself. A crystal has an order that lasts, but does not make its own parts. With Varela Maturana called what is special about living things *autopoiesis*, from the Greek for *self* and *making* ([1974](#varela-1974)). That they multiply and evolve comes later. First there must be one.
+
+**What stays when everything changes.** He distinguishes two things. The *structure* is what a thing consists of at the moment. The *organisation* is what makes it the kind of thing it is. In a living thing the structure changes from one moment to the next. If the organisation is lost, it is no longer the thing it was.
+
+**Pressed, not told.** Press a button on a tape recorder, and it plays (his example of 1987, quoted by [Villalobos and Ward](#villalobos-2015)). Has one told it what to play? No. One has set something off, and what it does is decided by how it is built. So it is always, says Maturana. Nothing outside can give a living thing an instruction. It can only trigger a change ([1978](#maturana-1978)). If the living thing and its surroundings have changed together for a long time, they fit. This he calls *structural coupling*. Two living beings can be coupled in this way too.
+
+---
+
+## Who is speaking?
+
+**The trout.** A trout jumps at a fly, and hangs on a hook. A moment ago it was a fly. Only now is it a bait. In the moment of jumping, says Maturana ([1988](#maturana-1988)), no living being can tell whether it sees something or is deceived. That comes out afterwards.
+
+It is so with us as well. "Anything said is said by an observer." One can forget this. Then one says: *it is so*, and whoever sees it differently must give way. A claim to know is then a demand to obey. Or one can leave the observer in. He calls this putting objectivity *in parentheses*. Then there are many realities. They are equally legitimate, but one need not find all of them equally desirable. If somebody disagrees, it is a reason to think.
+
+Is there then only what I imagine? No, he says in [1970](#maturana-1970). We always live in descriptions, and we cannot step out of them. That does not mean that there is nobody else. But about truth in a culture he says plainly that it is always relative.
+
+**Language.** Nothing is carried over from one head to another when we speak. Living beings that live together adjust what they do to each other. When they adjust this adjusting in its turn, there is language. Only then are there observers.
+
+**Love.** What makes a society out of living beings? That each accepts the other beside himself, says Maturana, and he calls it love. It is an emotion, he says, but he does not mean a sentiment or goodness, and he is not recommending kindness. It is what must be there. Where it ends, there may still be work and orders, but no longer a society.
+
+---
+
+## Critics
+
+**In a circle.** Maturana explains the observer from biology. But biology is made by observers. This cannot succeed, says [Gerhard Roth](#roth-1988) (1988). Either one begins with the observer and comes from there to living things, or one begins with living things and comes from there to the observer. Maturana tries both at once. [Ernst von Glasersfeld](#von-glasersfeld-1990) (1990) answers that the circle is intended. If a theory says of itself that it is circular, one cannot ask it where it begins.
+
+**Is that enough for life?** That something makes itself is necessary for life but not sufficient, find [Michel Bitbol and Pier Luigi Luisi](#bitbol-2004) (2004). And knowing is something more than this. The simplest case of the one is not yet the simplest case of the other.
+
+**Without a purpose.** Others have found in autopoiesis that a living thing has a point of view, and that things matter to it. Maturana did not. How it is built decides what happens, in a tape recorder just as in a living thing. [Mario Villalobos and Dave Ward](#villalobos-2015) (2015) find his view better founded on this point than that of the others. Which is true they leave open.
 
 ---
 
 ## References
 
+- <span id="bitbol-2004"></span>**[Bitbol, Michel](https://en.wikipedia.org/wiki/Michel_Bitbol)** and [Pier Luigi Luisi](https://en.wikipedia.org/wiki/Pier_Luigi_Luisi) (2004). [Autopoiesis with or without cognition: defining life at its edge](https://doi.org/10.1098/rsif.2004.0012). *Journal of the Royal Society Interface* 1(1): 99–107.
 - <span id="lettvin-1959"></span>**[Lettvin, Jerome Y.](https://en.wikipedia.org/wiki/Jerome_Lettvin)**, Humberto R. Maturana, [Warren S. McCulloch](https://en.wikipedia.org/wiki/Warren_Sturgis_McCulloch) and [Walter H. Pitts](https://en.wikipedia.org/wiki/Walter_Pitts) (1959). [What the frog's eye tells the frog's brain](https://doi.org/10.1109/JRPROC.1959.287207). *Proceedings of the IRE* 47(11): 1940–1951.
 - <span id="maturana-1970"></span>**Maturana, Humberto R.** (1970). *Biology of Cognition*. BCL Report 9.0. Urbana: Biological Computer Laboratory, University of Illinois.
-- <span id="maturana-1980"></span>**Maturana, Humberto R.** and [Francisco J. Varela](/positioning/persons/v/varela/) (1980). [*Autopoiesis and Cognition: The Realization of the Living*](https://doi.org/10.1007/978-94-009-8947-4). Dordrecht: Reidel.
-- <span id="maturana-1984"></span>**Maturana, Humberto R.** and [Francisco J. Varela](/positioning/persons/v/varela/) (1984). *El árbol del conocimiento*. Santiago: Editorial Universitaria. English: *The Tree of Knowledge: The Biological Roots of Human Understanding*, tr. Robert Paolucci. Boston: New Science Library, 1987.
+- <span id="maturana-1978"></span>**Maturana, Humberto R.** (1978). [Biology of language: the epistemology of reality](https://www.enolagaia.com/m78bol.html). In George A. Miller and Elizabeth Lenneberg (eds.), *Psychology and Biology of Language and Thought*, 27–63. New York: Academic Press.
 - <span id="maturana-1988"></span>**Maturana, Humberto R.** (1988). [Reality: the search for objectivity or the quest for a compelling argument](https://doi.org/10.1080/03033910.1988.10557705). *The Irish Journal of Psychology* 9(1): 25–82.
-- <span id="maturana-2008"></span>**Maturana, Humberto R.** and Gerda Verden-Zöller (2008). *The Origin of Humanness in the Biology of Love*, ed. Pille Bunnell. Exeter: Imprint Academic.
+- <span id="roth-1988"></span>**Roth, Gerhard** (1988). Wissenschaftlicher Rationalismus und holistische Weltdeutung. In Gerhard Pasternak (ed.), *Rationalität und Wissenschaft*. Bremen: Zentrum Philosophische Grundlagen der Wissenschaften. Quoted from [von Glasersfeld](#von-glasersfeld-1990).
+- <span id="varela-1974"></span>**[Varela, Francisco J.](/positioning/persons/v/varela/)**, Humberto R. Maturana and Ricardo Uribe (1974). [Autopoiesis: the organization of living systems, its characterization and a model](https://doi.org/10.1016/0303-2647%2874%2990031-8). *BioSystems* 5(4): 187–196.
+- <span id="villalobos-2015"></span>**Villalobos, Mario** and Dave Ward (2015). [Living systems: autonomy, autopoiesis and enaction](https://doi.org/10.1007/s13347-014-0154-y). *Philosophy & Technology* 28(2): 225–239.
+- <span id="von-glasersfeld-1990"></span>**[von Glasersfeld, Ernst](/positioning/persons/v/von-glasersfeld/)** (1990). [Distinguishing the observer: an attempt at interpreting Maturana](https://dbis-digivis.uibk.ac.at/mediawiki/index.php/Text:Distinguishing_the_Observer:_An_Attempt_at_Interpreting_Maturana). German in Volker Riegas and C. Vetter (eds.), *Zur Biologie der Kognition*, 281–295. Frankfurt: Suhrkamp.
 
 ---
 
-See also: [Cognition as a Property of Life](/positioning/subjects/c/cognition/philosophy/biology/) · [Complex Adaptive Systems](/positioning/subjects/c/complex-adaptive-systems/) · [CAS — Adjacent traditions](/positioning/subjects/c/complex-adaptive-systems/adjacent-traditions/) · [Enactivism](/positioning/subjects/e/enactivism/) · [Emergence](/positioning/subjects/e/emergence/) · [Emergence Under Other Names](/positioning/subjects/e/emergence/under-other-names/) · [Metaphysics](/positioning/subjects/m/metaphysics/) · [Where the stances combine](/positioning/subjects/m/metaphysics/where-the-stances-combine/) · [Varela](/positioning/persons/v/varela/)
+See also: [Autopoiesis](/positioning/subjects/a/autopoiesis/) · [Enactivism](/positioning/subjects/e/enactivism/)

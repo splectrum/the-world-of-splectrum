@@ -53,3 +53,10 @@ Lines on seed, ring and glossary pages that a rebuilt person page and its source
 25. **Seed, *The turn in science*, on Planck.** "The move that removes the catastrophe": hindsight. The argument about infinite energy was completed in 1905 and named in 1911; Planck was looking for one formula that fits the measurements.
 26. **Seed, *The turn in science*, l.26, and post 2026-05-01, l.37.** "Classical, locally deterministic" for what Bell's theorem excludes: true of the form of 1964; Bell later dropped determinism and spoke of local causality only.
 27. **Post 2026-04-26.** The catastrophe is told before Planck (as 25). Uncertainty as "not a limit of instruments, a feature of nature" is given as what Heisenberg showed; his own texts go back and forth on this. Complementarity is given to Bohr and Heisenberg; it is Bohr's. "The same for all observers" is not Maxwell's (as 24). L.39 "any classical explanation" should be "any local explanation".
+
+## From batch eight (systems)
+
+28. **Post 2026-05-01.** Decoherence is introduced with Griffiths, Gell-Mann and Hartle. Gell-Mann and Hartle themselves say that they build on Zeh, Zurek and Joos.
+29. **Seed, *From arrow to historicity*, l.30.** The sentence from *The End of Certainty* could not be verified (book not open). L.50, 52 and 56: "retention" is given to Prigogine; the word is in neither of his Nobel texts of 1977.
+30. **Seed, *Interrelational pluralism*, l.24, and the dialogism close-affinity page, l.22.** Bateson's words are "a difference *which* makes a difference", not "that makes".
+31. **Seed, *The arrow of time*, l.28.** Anderson's sentence: sources print "at each level" and "at each new level"; the article of 1972 was not open. A copy from you would settle it, and the examples that follow it.

@@ -14,7 +14,7 @@ summary: "Autopoiesis is the theory that life is the maintenance of a self-produ
 
 {% include subject-summary.html %}
 
-The word is Greek, *auto* = self, *poiesis* = making. It was coined by [Humberto Maturana](/positioning/persons/m/maturana/) in 1972 and developed jointly with [Francisco Varela](/positioning/persons/v/varela/) in [*Autopoiesis and Cognition*](#maturana-1980) (1980) and [*The Tree of Knowledge*](#maturana-1984) (1987). Its roots lie in Maturana's neurophysiology of vision — his frog and pigeon studies at MIT in the 1960s showed that the nervous system was not representing an external world but maintaining its own internal coherence. [*Autopoiesis and Cognition*](#maturana-1980) is the foundational statement, [*The Tree of Knowledge*](#maturana-1984) an accessible presentation for a broader audience.
+The word is Greek, *auto* = self, *poiesis* = making. It was coined by [Humberto Maturana](/positioning/persons/m/maturana/) and developed jointly with [Francisco Varela](/positioning/persons/v/varela/) in [*Autopoiesis and Cognition*](#maturana-1980) (1980) and [*The Tree of Knowledge*](#maturana-1984) (1987). Its roots lie in Maturana's neurophysiology of vision — at MIT he was one of the authors of a study of the frog's eye (1959), and work on pigeons followed. In [1970](#maturana-1970) he described the nervous system as closed in its working. [*Autopoiesis and Cognition*](#maturana-1980) is the foundational statement, [*The Tree of Knowledge*](#maturana-1984) an accessible presentation for a broader audience.
 
 ---
 
@@ -26,7 +26,7 @@ The word is Greek, *auto* = self, *poiesis* = making. It was coined by [Humberto
 
 **Structural coupling.** Two operationally closed systems can have a history of recurrent interactions in which each repeatedly perturbs the other, and each undergoes structural change to remain viable in the presence of the other. Neither determines the other's internal organisation. They hold against each other through compatible structural change — system and environment serving as mutual mediums through which each other's structures are realised and conserved.
 
-**Cognition as ongoing structural coupling.** *"All doing is knowing, and all knowing is doing."* Cognition is not representation of an external world but the maintenance of viability through coupling. This collapses the perception/action and inside/outside dualisms. A system does not perceive what is out there; it maintains its own coherence in the face of perturbation.
+**Cognition as ongoing structural coupling.** "To know is to be able to operate adequately in an individual or cooperative situation" ([Maturana](#maturana-1970), 1970). Cognition is not representation of an external world but the maintenance of viability through coupling. This collapses the perception/action and inside/outside dualisms. A system does not perceive what is out there; it maintains its own coherence in the face of perturbation.
 
 **The observer.** *"Anything said is said by an observer"* ([Maturana](#maturana-1970), 1970). Observation is itself an operation of an operationally closed system, not a view from nowhere. There is no description of the world that is not also a description by someone.
 
@@ -56,6 +56,6 @@ Three lines extended autopoiesis beyond its biological origin.
 
 ## Persons
 
-[Maturana](/positioning/persons/m/maturana/) · [Varela](/positioning/persons/v/varela/) · [Luhmann](/positioning/persons/l/luhmann/) · [Bateson](/positioning/persons/b/bateson/)
+[Maturana](/positioning/persons/m/maturana/) · [Varela](/positioning/persons/v/varela/) · [Luhmann](/positioning/persons/l/luhmann/)
 
 See also: [Complex Adaptive Systems](/positioning/subjects/c/complex-adaptive-systems/) · [Process Philosophy](/positioning/subjects/p/process-philosophy/) · [Biosemiotics](/positioning/subjects/b/biosemiotics/) · [Enactivism](/positioning/subjects/e/enactivism/) · [Emergence](/positioning/subjects/e/emergence/)

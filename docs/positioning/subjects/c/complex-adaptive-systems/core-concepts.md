@@ -17,8 +17,6 @@ The vocabulary CAS has built for adaptive dynamics. The concepts group naturally
 
 **Agent.** A locally acting component with internal rules that shape its behaviour. The term spans a wide range — from simple genetic-algorithm bit strings to richly modeled adaptive individuals with internal models, memory, and anticipation. [Holland](/positioning/persons/h/holland/)'s agent has internal models; [Kauffman](/positioning/persons/k/kauffman/)'s emphasis falls less on the individual agent and more on the population dynamics. The range is part of what CAS is; the tradition does not settle on a single agent-definition.
 
-> "An agent interacting with its environment generates internal models: a class of rules that enables the agent to anticipate the future consequences of current actions." — [Holland](#holland-1995), [*Hidden Order*](#holland-1995) (1995)
-
 **Local interaction without central control.** Agents interact with neighbours and immediate environment, not with a global controller. Order arises local-to-global. This is the canonical CAS pattern and what distinguishes the tradition from command-and-control modeling.
 
 **Heterogeneity.** Agents differ, and the differences are load-bearing. Homogeneous populations are a special case, and typically an uninteresting one. Heterogeneity drives the variety-and-selection dynamics that make the system adaptive.
@@ -27,11 +25,9 @@ The vocabulary CAS has built for adaptive dynamics. The concepts group naturally
 
 ## The dynamics
 
-**Emergence.** Global patterns arising from local interaction, not reducible to the sum of individual behaviours. [Holland](#holland-1998): "Emergent phenomena in CAS... are, almost by definition, parsing-resistant" ([*Emergence*](#holland-1998), 1998). Flocking, market crashes, traffic jams, immune responses — the pattern is not in any single agent. The field's methodological literature keeps the term distinct from self-organisation: self-organisation names the process by which order arises without external control, emergence the relation of the resulting pattern to its base.
+**Emergence.** Global patterns arising from local interaction, not reducible to the sum of individual behaviours. For [Holland](#holland-1998), "emergence in rule-governed systems comes close to being the obverse of reduction" ([*Emergence*](#holland-1998), 1998, p. 8). Flocking, market crashes, traffic jams, immune responses — the pattern is not in any single agent. The field's methodological literature keeps the term distinct from self-organisation: self-organisation names the process by which order arises without external control, emergence the relation of the resulting pattern to its base.
 
 **Self-organization.** Systems shaping their own order without external imposition. Kauffman's contribution is the sharpest version of this: autocatalytic networks bootstrapping into organised wholes, "order for free" arising from network topology rather than from natural selection. The claim is that selection is not the only source of biological order — that the structure of the network itself generates organisation independently. This puts self-organization in productive tension with the neo-Darwinian emphasis on selection as the primary organising force. Kauffman does not reject selection; he argues it works alongside — and is constrained by — the order that network topology provides for free.
-
-> "We may be at home in the universe in ways we have hardly begun to comprehend." — [Kauffman](#kauffman-1995), [*At Home in the Universe*](#kauffman-1995) (1995)
 
 **Adaptation.** Agents and populations changing through feedback with environment and one another. Holland distinguishes adaptation (population-level selection of successful strategies) from learning (individual-level adjustment of internal models). Both operate in CAS; neither is primary.
 
@@ -57,6 +53,4 @@ The vocabulary CAS has built for adaptive dynamics. The concepts group naturally
 
 ## References
 
-- <span id="holland-1995"></span>**[Holland, John H.](/positioning/persons/h/holland/)** (1995). *Hidden Order: How Adaptation Builds Complexity*. Reading, MA: Addison-Wesley.
 - <span id="holland-1998"></span>**[Holland, John H.](/positioning/persons/h/holland/)** (1998). *Emergence: From Chaos to Order*. Reading, MA: Addison-Wesley.
-- <span id="kauffman-1995"></span>**[Kauffman, Stuart A.](/positioning/persons/k/kauffman/)** (1995). *At Home in the Universe: The Search for Laws of Self-Organization and Complexity*. New York: Oxford University Press.
