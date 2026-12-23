@@ -14,7 +14,6 @@ Page rebuilds for the pages the review of 2026-12-24 rates substantial. Jules (2
 
 | Batch | Topic | Pages |
 |---|---|---|
-| 10 | Life, computation and category theory | walker, cronin, bedau, lovelock, wilson-jm, carroll, von-neumann, zermelo, eilenberg, lawvere, edelman, baars |
 | 11 | Metaphysics, old and new | aristotle, plato, heraclitus, nagarjuna, sankara, nishida, leibniz, bradley, broad, garfield, nietzsche |
 | 12 | Continental and literary | deleuze, de-man, sartre, ricoeur, dilthey, goethe, schiller, ranciere, marcuse, renouvier, murdoch, williams-b |
 | 13 | Society, culture and signs | nussbaum, wong, berlin, connolly, bakhtin, jakobson, sebeok, levi-strauss, jung, durkheim, sumner, veblen |

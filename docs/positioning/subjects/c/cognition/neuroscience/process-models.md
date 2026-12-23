@@ -21,7 +21,7 @@ Capability, on this picture, is grown, not installed. What an animal can do — 
 
 ## Workspace competition — activation in the moment
 
-[Bernard Baars](#baars-1988)'s Global Workspace Theory (1988) holds that many specialised processes run in parallel, unconsciously, competing for access to a limited-capacity workspace; the winning content is broadcast brain-wide, becoming available to attention, memory, report, and action. In its neural form the winning is watchable: ignition, a late, sudden, all-or-none spread of activation separating seen from unseen.
+[Bernard Baars](#baars-1988)'s Global Workspace Theory (1988) holds that many specialised processes run in parallel, unconsciously, competing for access to a limited-capacity workspace; the winning content is broadcast brain-wide, becoming available to attention, memory, report, and action. In the neural form given it by Stanislas Dehaene and colleagues the winning should be watchable: ignition, a late, sudden, all-or-none spread of activation separating seen from unseen.
 
 The moment, on this picture, is settled by contest. What is conscious now is whichever coalition won access to the workspace; dominance is held briefly and lost to the next round. Cognition's present is not dispensed by a controller; it is the running outcome of competition among the processes themselves.
 

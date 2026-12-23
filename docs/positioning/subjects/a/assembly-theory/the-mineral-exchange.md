@@ -25,7 +25,7 @@ The diversification required enabling conditions to accumulate over geological t
 
 [Hazen, Burns, Cleaves, Downs, Krivovichev, Wong](#hazen-2024a) (2024), *J. R. Soc. Interface* 21, 20230632: ["Molecular assembly indices of mineral heteropolyanions: some abiotic molecules are as complex as large biomolecules."](#hazen-2024a)
 
-Certain inorganic mineral subunits — ewingite, ilmajokite, and others — have calculated assembly indices up to 21, well above the biosignature threshold of 15. These are abiotic: produced by geological processes without biological involvement. If the assembly index is supposed to distinguish biological from abiotic complexity, minerals that score above the threshold are direct counterexamples.
+Certain inorganic mineral subunits — ewingite, ilmajokite, and others — have calculated assembly indices up to 21, well above the threshold of about 15 measured on small organic molecules. These are abiotic: produced by geological processes without biological involvement. If the assembly index is supposed to distinguish biological from abiotic complexity, minerals that score above the threshold are direct counterexamples.
 
 ---
 
@@ -43,7 +43,7 @@ Second, the mineral heteropolyanions in question are charged subunits within cry
 
 [Hazen et al.](#hazen-2024b) (2024), same journal, [reply](#hazen-2024b) to Walker et al.'s response.
 
-The reply maintains the substantive challenge. Mineral subunits' assembly pathways of up to approximately 25 steps inform a central premise of assembly theory — that only life produces numerous copies of molecules above a threshold value. What that threshold value is, and whether it applies across different chemical regimes (organic and inorganic, covalent and ionic), are questions deserving additional study.
+The reply maintains the substantive challenge. Mineral subunits' assembly pathways of less than approximately 25 steps inform a central premise of assembly theory — that only life produces numerous copies of molecules above a threshold value. What that threshold value is, and whether it applies across different chemical regimes (organic and inorganic, covalent and ionic), are questions deserving additional study.
 
 The reply does not concede that the theoretical-vs-measured distinction resolves the issue; it notes that theoretical assembly index calculations are a legitimate way to explore the framework's scope and that the restriction to experimentally measured covalent-bond assembly indices may be too narrow a base for the claims being made.
 

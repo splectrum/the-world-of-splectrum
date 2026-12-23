@@ -17,7 +17,7 @@ Below a certain assembly index threshold, objects can plausibly arise through ab
 
 The threshold comes from [Marshall et al.](#marshall-2021) (2021): "it appears that only living samples produced MA measurement above ~15", with false negatives admitted. A model estimate puts the chance formation of a molecule with an index between 15 and 20 at "one molecule in 10^23". The claim runs one way: "not all molecules produced by living processes have high MA… but all high MA molecules are produced by living (or technological) processes." The parenthesis puts technology on the life side of the measure from the first measurement paper on.
 
-The threshold is empirically grounded for the specific molecular systems tested: organic, covalently bonded molecules measured via mass spectrometry. Whether it transfers to other molecular families, other chemical regimes (ionic, mineral), and non-molecular objects is being established rather than settled. The universality of the threshold is part of what is contested in the [mineral exchange](/positioning/subjects/a/assembly-theory/the-mineral-exchange/).
+The threshold is empirically grounded for the specific molecular systems tested: organic, covalently bonded molecules measured via mass spectrometry. Whether it transfers to other molecular families, other chemical regimes (ionic, mineral), and non-molecular objects is being established rather than settled. In 2026 [Cronin and Walker](#cronin-2026) wrote that the threshold depends on the material and rises slowly with the size of the sample. The universality of the threshold is part of what is contested in the [mineral exchange](/positioning/subjects/a/assembly-theory/the-mineral-exchange/).
 
 ---
 
@@ -51,5 +51,6 @@ The threshold rests on the specific molecular systems tested and the specific me
 
 ## References
 
+- <span id="cronin-2026"></span>**[Cronin, Leroy](/positioning/persons/c/cronin/)** and Sara I. Walker (2026). [The physics of causation](https://arxiv.org/abs/2601.00515). Preprint, arXiv:2601.00515.
 - <span id="marshall-2021"></span>**Marshall, Stuart M.**, Cole Mathis, Emma Carrick, Graham Keenan, Geoffrey J. T. Cooper, Heather Graham, Matthew Craven, Piotr S. Gromski, Douglas G. Moore, [Sara I. Walker](/positioning/persons/w/walker/) and [Leroy Cronin](/positioning/persons/c/cronin/) (2021). [Identifying molecules as biosignatures with assembly theory and mass spectrometry](https://doi.org/10.1038/s41467-021-23258-x). *Nature Communications* 12: 3033.
 - <span id="glasgow-2023"></span>**University of Glasgow** (2023). [Assembly theory unifies physics and biology to explain evolution & complexity](https://www.gla.ac.uk/colleges/scienceengineering/news/archive/headline_1015903_en.html). College of Science & Engineering news, 26 October 2023.

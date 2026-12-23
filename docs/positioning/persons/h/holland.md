@@ -73,7 +73,7 @@ So has he given up explaining the large from the small? No. In [*Emergence*](#ho
 - <span id="holland-2012b"></span>**Holland, John H.** (2012). [Genetic algorithms](http://www.scholarpedia.org/article/Genetic_algorithms). *Scholarpedia* 7(12): 1482.
 - <span id="mitchell-1993b"></span>**[Mitchell, Melanie](/positioning/persons/m/mitchell/)**, John H. Holland and [Stephanie Forrest](https://en.wikipedia.org/wiki/Stephanie_Forrest) (1993). [When will a genetic algorithm outperform hill climbing?](https://proceedings.neurips.cc/paper/1993/file/ab88b15733f543179858600245108dd8-Paper.pdf) *Advances in Neural Information Processing Systems* 6.
 - <span id="shalizi-1998"></span>**[Shalizi, Cosma](https://en.wikipedia.org/wiki/Cosma_Shalizi)** (1998). [Review of *Emergence: From Chaos to Order*](https://bactra.org/reviews/holland-on-emergence/). *The Bactra Review*.
-- <span id="smith-2000"></span>**Smith, Richard M.** and [Mark A. Bedau](https://en.wikipedia.org/wiki/Mark_Bedau) (2000). [Is Echo a complex adaptive system?](https://doi.org/10.1162/106365600568248) *Evolutionary Computation* 8(4): 419–442.
+- <span id="smith-2000"></span>**Smith, Richard M.** and [Mark A. Bedau](/positioning/persons/b/bedau/) (2000). [Is Echo a complex adaptive system?](https://doi.org/10.1162/106365600568248) *Evolutionary Computation* 8(4): 419–442.
 
 ---
 

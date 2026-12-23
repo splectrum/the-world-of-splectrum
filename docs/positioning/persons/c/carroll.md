@@ -1,47 +1,61 @@
 ---
 layout: default
-lastmod: 2026-05-27
+lastmod: 2026-12-23
 title: "Sean Carroll (1966–)"
-description: "American physicist Sean Carroll: the arrow of time, the Past Hypothesis as a cosmological problem, the many-worlds interpretation, philosophy of physics."
+description: "Sean Carroll, physicist: why the past was orderly, many worlds and chance, what cannot be seen, and why baseball is real."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Carroll
 
 # Sean Carroll (1966–)
 
-Sean Carroll, the American theoretical physicist and cosmologist of [*From Eternity to Here*](#carroll-2010) (2010), was born on 5 October 1966 in Philadelphia, Pennsylvania. He was an undergraduate at Villanova University (BS, 1988), and took his PhD in astronomy and astrophysics at Harvard (1993). He was a research associate at the MIT Center for Theoretical Physics, then at the University of Chicago. He was senior research associate at Caltech (2006–20), a research appointment, and in 2022 became Homewood Professor of Natural Philosophy at Johns Hopkins University.
-
-Carroll has communicated physics to the public through a blog (*Preposterous Universe*), a podcast (*Mindscape*) and popular books. He has argued explicitly that outreach is part of the scientific responsibility, not a distraction from it. He has engaged with [David Albert](/positioning/persons/a/albert/) on the arrow of time, with the Everettian community on quantum foundations, and more broadly with the philosophy-of-physics community. Carroll has also been a public voice for the view that physics and philosophy need each other — arguing against the "shut up and calculate" attitude that treats interpretive questions as unscientific. [*The Big Picture*](#carroll-2016) (2016) sets out his poetic naturalism and the place of meaning in physics; his essay "[The Quantum Field Theory on Which the Everyday World Supervenes](#carroll-2022)" (2022) makes the philosophical case for the completeness of quantum field theory.
+[Sean Carroll](https://preposterousuniverse.com/about/), the physicist who asks why time has a direction and what is real besides particles, was born in Philadelphia in 1966. He took his doctorate in astronomy at Harvard in 1993. He worked at the Massachusetts Institute of Technology, in Santa Barbara, in Chicago and, from 2006 to 2022, at the California Institute of Technology. Since then he has been professor of natural philosophy at Johns Hopkins, between physics and philosophy. For general readers he has written several books, and he leads the podcast *Mindscape*.
 
 ---
 
-## The arrow of time and the Past Hypothesis
+## The egg in the refrigerator
 
-[*From Eternity to Here*](#carroll-2010) (2010) organises the arrow-of-time question around the low-entropy initial condition. It is the most sustained and accessible treatment of the arrow-of-time question since [Eddington](/positioning/persons/e/eddington/) named it. The argument builds on [Boltzmann](/positioning/persons/b/boltzmann/)'s statistical mechanics, [Penrose](/positioning/persons/p/penrose/)'s quantification of the improbability of the initial state, and [Albert](#albert-2000)'s formulation of the Past Hypothesis:
+An egg becomes an omelette, and an omelette never becomes an egg. But the laws for the single particles hold as well backwards as forwards. That things become more disordered explains the direction only if they were very orderly once. This is the subject of [*From Eternity to Here*](#carroll-2010) (2010). That we remember yesterday and not tomorrow also has to do with it, he says.
 
-The fundamental equations of physics are time-symmetric — they work equally well run backwards. The arrow of time arises not from the dynamics but from the boundary condition: the early universe was in a state of extraordinarily low entropy. Without this boundary condition, the statistical mechanics would predict equilibrium in both temporal directions — no arrow, no records, no memory. "The reason we remember the past and not the future, the reason effects always follow causes and never vice versa, is because of entropy."
+Why then was it so orderly at the beginning? The philosopher [David Albert](#albert-2000) takes this as given. Carroll wants to know more. If one finds an egg in the refrigerator, one is not surprised, he says in an [interview](#carroll-2010b). An egg is something very orderly. But it comes from a hen, and the hen from a farm, and the farm belongs to a world in which there is life. For the universe we cannot say anything of the kind, unless it too comes from something larger.
 
-Carroll's contribution is to take the Past Hypothesis seriously as a cosmological problem — not just as a postulate to be accepted (as Albert argues) but as something that needs a cosmological explanation. His proposal: the universe we observe may be a local fluctuation within a much larger multiverse, in which low-entropy regions arise spontaneously and inevitably through a process of eternal inflation. The arrow of time is real within our region but has no global direction — different regions may have arrows pointing in different directions, and the question "why does the universe have a low-entropy beginning?" is answered by "our region does; other regions may not."
+**A universe from empty space.** With [Jennifer Chen](#carroll-2004) he made a proposal in 2004. Disorder has no limit. It can always grow further. So there is no state in which everything is at rest for good. What comes nearest to it is almost empty space. In it something may happen by chance, very rarely, and a new universe begins, small and orderly. It is so in both directions of time. In the very distant past there are universes too, and their time runs the other way. Each side takes the other for its own past. Such pictures are speculative, he adds.
 
-The baby-universe scenario (developed with [Jennifer Chen](#carroll-2004), 2004) proposes that new universes can nucleate from high-entropy de Sitter space through quantum fluctuations — each new universe begins with a low-entropy state and develops its own arrow of time. The mechanism is speculative but has the virtue of explaining the low-entropy beginning without postulating it as a brute fact: the beginning is a consequence of the dynamics of the multiverse, not an arbitrary initial condition.
-
----
-
-## The many-worlds interpretation
-
-Carroll is a prominent defender of the Everett interpretation — the proposal that the wave function of the universe is the fundamental reality, that it evolves unitarily (no collapse), and that what appears as "measurement" is the entanglement of the observer with the measured system, producing branching in the universal wave function. In [*Something Deeply Hidden: Quantum Worlds and the Emergence of Spacetime*](#carroll-2019) (2019), Carroll argues that many-worlds is the most parsimonious interpretation: it takes the formalism at face value, adds no collapse postulate and no hidden variables, and avoids the measurement problem by denying that measurements have special status.
-
-The central challenge for many-worlds is the probability problem: if every outcome of every measurement occurs (in different branches), what does it mean to say that one outcome is more probable than another? Carroll defends the self-locating-uncertainty approach: before the branching occurs, the observer is uncertain about which branch they will find themselves in, and the Born rule gives the correct probabilities for self-location. Albert has challenged this approach; the debate is active and unresolved.
-
-Carroll connects the many-worlds interpretation to his cosmological work: if the wave function is the fundamental reality, then the multiverse is not a speculation added on top of quantum mechanics but a consequence of taking the formalism seriously. The inflationary multiverse and the many-worlds multiverse may be aspects of the same picture.
+**The brain that came by chance.** If a universe lasts for ever, anything can come about by chance some time. Even a brain could, with memories of a life that never was. In some theories there are far more of these than real people. Can one prove that I am not one? No. But if I were, I should have no reason to believe the physics that tells me so. A theory that takes away its own ground cannot be believed, says Carroll ([2017](#carroll-2017)).
 
 ---
 
-## Where Carroll stops
+## Many worlds
 
-The baby-universe scenario and the multiverse explanation of the arrow of time are speculative — they invoke cosmological structures (eternal inflation, baby universes, de Sitter space nucleation) that are not directly observable and may not be testable. Carroll has argued that testability is a spectrum, not a binary: a theory can be assessed by its explanatory power, its internal consistency, and its fertility even when direct experimental tests are unavailable. [Lee Smolin](/positioning/persons/s/smolin/) and [Peter Woit](https://en.wikipedia.org/wiki/Peter_Woit) have argued that the multiverse programme (in which Carroll's work participates) has moved beyond the reach of empirical science; Carroll has responded that the criterion of direct testability, strictly applied, would exclude much of established physics (general relativity's predictions about the early universe, for example).
+An electron can go two ways. If one looks, one finds it on one of them. [Hugh Everett](/positioning/persons/e/everett/) had said that both happen, each in its own branch; later these were called worlds. Carroll defends this in [*Something Deeply Hidden*](#carroll-2019) (2019). It is the simplest way to understand the theory, he thinks, for one adds nothing to the equation.
 
-The many-worlds interpretation, as Carroll presents it, resolves the measurement problem by positing that all outcomes occur. Albert's objection is that the probability problem is not solved by self-locating uncertainty. The deeper question is whether many-worlds is genuinely parsimonious (one universal wave function, no collapse, no hidden variables) or whether it merely trades one set of postulates for another (the branching structure, the preferred basis, the interpretation of probability). The parsimony argument depends on what is counted as a postulate; Carroll and Albert disagree about the accounting.
+But if everything happens, what does it mean that something has a chance of one in three? With [Charles Sebens](#sebens-2018) he answered so. The measurement has been made, and the world has already divided. But I have not looked yet. I am in one of the branches and do not know in which. The chance says how much I should count on being in this one. What happens at another place, to other instruments, should not change this. From this they get the rule by which physicists calculate.
+
+**Space too.** With [Ashmeet Singh](#carroll-2018) (2018) he goes still further. Perhaps there is at bottom only a state and a law of how it changes. Then even space would be something that comes out of it. He himself calls this [extreme](#carroll-2021), and says that much remains to be done.
+
+---
+
+## What one cannot see
+
+May one speak of worlds that nobody will ever see? A theory that cannot be refuted is not science, it is often said. It is not so simple, says Carroll ([2019](#carroll-2019b)). When the outer planets did not move as they should, one did not give up Newton. One looked for another planet, and found Neptune. When Mercury did not move as it should, the same did not help. There one needed Einstein. No rule had told one beforehand which it would be. One weighs up which explanation is the best. And some theories can be tested well, others badly or hardly at all. There is no sharp line.
+
+---
+
+## Baseball is real
+
+There is no baseball in the theory of particles. Does it not exist, then? Of course it does. There is one world, and there are many ways of speaking about it. If one of them is right and useful, then what it speaks of is real. This is what he calls *poetic naturalism* ([*The Big Picture*](#carroll-2016), 2016). He says the same of [free will](#carroll-2011). If one speaks of people, one speaks of how they decide. If one speaks of atoms, one does not.
+
+Good and evil he counts among the things that are not in the world without us. We can speak of them, but the judgement comes from ourselves.
+
+**What we know already.** The physics of everyday things is known, he claims ([2022](#carroll-2022)). Newton could have thought the same, and was wrong. But there is a difference. Newton's theory does not say where it ceases to hold. Today's does. Where it holds there may still be unknown particles. But they are too heavy or too rare to have anything to do with us. It does not follow that physics is finished, nor that one understands people when one understands atoms.
+
+---
+
+## Critics
+
+**Must one explain the beginning?** The philosopher [Eric Winsberg](#winsberg-2012) (2012) doubts it. One feels that so orderly a beginning is strange. But this rests on a feeling about what is natural, and one can also accept the beginning as a fact. And the proposal changes the question. The beginning that is to be natural is that of one universe. The disorder that grows without limit is that of all of them together. The cost is high and the gain small.
+
+**Who is it that does not know?** After the measurement and before I look there is only one of me in the equation, says [Adrian Kent](#kent-2015) (2015). Why should one say that there are two, and that each does not know which he is? Perhaps there is still only one. Then there is nothing that he does not know, and the chance has disappeared again. [Lev Vaidman](#vaidman-2026), who himself holds that there are many worlds, makes a similar objection: at that stage I am in both.
 
 ---
 
@@ -50,6 +64,20 @@ The many-worlds interpretation, as Carroll presents it, resolves the measurement
 - <span id="albert-2000"></span>**[Albert, David Z.](/positioning/persons/a/albert/)** (2000). [*Time and Chance*](https://doi.org/10.4159/9780674020139). Cambridge, MA: Harvard University Press.
 - <span id="carroll-2004"></span>**Carroll, Sean M.** and Jennifer Chen (2004). [Spontaneous inflation and the origin of the arrow of time](https://arxiv.org/abs/hep-th/0410270). Preprint, arXiv: hep-th/0410270.
 - <span id="carroll-2010"></span>**Carroll, Sean** (2010). *From Eternity to Here: The Quest for the Ultimate Theory of Time*. New York: Dutton.
+- <span id="carroll-2010b"></span>**Carroll, Sean** (2010). [What is time? One physicist hunts for the ultimate theory](https://www.wired.com/2010/02/what-is-time/). Interview, *Wired*, February 2010.
+- <span id="carroll-2011"></span>**Carroll, Sean** (2011). [Free will is as real as baseball](https://www.preposterousuniverse.com/blog/2011/07/13/free-will-is-as-real-as-baseball/). Blog, 13 July 2011.
 - <span id="carroll-2016"></span>**Carroll, Sean** (2016). *The Big Picture: On the Origins of Life, Meaning, and the Universe Itself*. New York: Dutton.
+- <span id="carroll-2017"></span>**Carroll, Sean** (2017). [Why Boltzmann brains are bad](https://arxiv.org/abs/1702.00850). arXiv:1702.00850.
+- <span id="carroll-2018"></span>**Carroll, Sean M.** and Ashmeet Singh (2018). [Mad-dog Everettianism: quantum mechanics at its most minimal](https://arxiv.org/abs/1801.08132). arXiv:1801.08132.
 - <span id="carroll-2019"></span>**Carroll, Sean** (2019). *Something Deeply Hidden: Quantum Worlds and the Emergence of Spacetime*. New York: Dutton.
+- <span id="carroll-2019b"></span>**Carroll, Sean M.** (2019). [Beyond falsifiability: normal science in a multiverse](https://doi.org/10.1017/9781108671224.020). In Radin Dardashti, Richard Dawid and Karim Thébault (eds), *Why Trust a Theory?*, 300–314. Cambridge: Cambridge University Press. Open copy: [arXiv:1801.05016](https://arxiv.org/abs/1801.05016).
+- <span id="carroll-2021"></span>**Carroll, Sean M.** (2021). [Reality as a vector in Hilbert space](https://arxiv.org/abs/2103.09780). arXiv:2103.09780.
 - <span id="carroll-2022"></span>**Carroll, Sean M.** (2022). [The quantum field theory on which the everyday world supervenes](https://doi.org/10.1007/978-3-030-99425-9_3). In Stavros Ioannidis, Gal Vishne, Meir Hemmo and Orly Shenker (eds), *Levels of Reality in Science and Philosophy*, Jerusalem Studies in Philosophy and History of Science, 27–46. Cham: Springer.
+- <span id="kent-2015"></span>**[Kent, Adrian](https://en.wikipedia.org/wiki/Adrian_Kent)** (2015). [Does it make sense to speak of self-locating uncertainty in the universal wave function? Remarks on Sebens and Carroll](https://doi.org/10.1007/s10701-014-9862-5). *Foundations of Physics* 45(2): 211–217.
+- <span id="sebens-2018"></span>**Sebens, Charles T.** and Sean M. Carroll (2018). [Self-locating uncertainty and the origin of probability in Everettian quantum mechanics](https://doi.org/10.1093/bjps/axw004). *British Journal for the Philosophy of Science* 69(1): 25–74.
+- <span id="vaidman-2026"></span>**[Vaidman, Lev](https://en.wikipedia.org/wiki/Lev_Vaidman)** (2026). [Many-worlds interpretation of quantum mechanics](https://plato.stanford.edu/entries/qm-manyworlds/). *Stanford Encyclopedia of Philosophy* (first published 24 March 2002; substantive revision 17 June 2026).
+- <span id="winsberg-2012"></span>**[Winsberg, Eric](https://en.wikipedia.org/wiki/Eric_Winsberg)** (2012). [Bumps on the road to here (from eternity)](https://doi.org/10.3390/e14030390). *Entropy* 14(3): 390–406.
+
+---
+
+See also: [Time evolution in physics](/positioning/subjects/e/evolution/time-evolution/)

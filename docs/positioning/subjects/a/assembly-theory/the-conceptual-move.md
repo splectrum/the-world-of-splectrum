@@ -11,9 +11,9 @@ description: "Assembly theory's defining move, relocating complexity from object
 
 An object's complexity is not what it is made of or how it behaves but how many steps were needed to construct it from basic building blocks. The move is structural and specific: complexity is relocated from the properties of the finished object to the trajectory that produced it.
 
-To paraphrase [Sara Walker](/positioning/persons/w/walker/): the information is in the path, not in the initial conditions.
+The information "is in the path", [Sara Walker](/positioning/persons/w/walker/) told [Philip Ball](#ball-2023), "not the initial conditions".
 
-The starting observation is [Cronin's](/positioning/persons/c/cronin/): complex molecules cannot just emerge into existence because the combinatorial space of possible constructions is too vast. A molecule of moderate complexity could in principle be assembled through an astronomically large number of different sequences of operations; most of those sequences will never be traversed. The fact that a particular complex molecule exists in quantity tells you something about the history that produced it — a history of selection, retention, and reuse.
+The starting observation is [Cronin's](/positioning/persons/c/cronin/): complex molecules cannot just emerge into existence because the combinatorial space of possible constructions is too vast ([Ball](#ball-2023), 2023). A molecule of moderate complexity could in principle be assembled through an astronomically large number of different sequences of operations; most of those sequences will never be traversed. The fact that a particular complex molecule exists in quantity tells you something about the history that produced it — a history of selection, retention, and reuse.
 
 The formal apparatus implements this move. Each element directly encodes the claim that construction history is what is being measured.
 
@@ -38,3 +38,9 @@ Total assembly increases with both index and copy number, weighted as defined in
 ---
 
 The apparatus gives the conceptual move its formal teeth. What follows from it — the [biosignature claim](/positioning/subjects/a/assembly-theory/the-biosignature-claim/) that high assembly index signals selection, and the [metaphysical extension](/positioning/subjects/a/assembly-theory/time-as-object/) that time is a material property of objects — each builds on this foundation.
+
+---
+
+## References
+
+- <span id="ball-2023"></span>**[Ball, Philip](https://en.wikipedia.org/wiki/Philip_Ball)** (2023). [A new theory for the assembly of life in the universe](https://www.quantamagazine.org/a-new-theory-for-the-assembly-of-life-in-the-universe-20230504/). *Quanta Magazine*, 4 May 2023.

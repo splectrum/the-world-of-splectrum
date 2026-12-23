@@ -23,7 +23,7 @@ Every definition in [the types catalogue](/positioning/subjects/e/emergence/the-
 | Emergent interactionism ([Sperry](#sperry-1969)) | Consciousness and the split-brain results |
 | Two senses ([Searle](#searle-1992)) | Liquidity and solidity of water; consciousness as the accepted sense's case |
 | Weak emergence ([Bedau](#bedau-1997)) | Conway's Game of Life and [artificial-life simulations](/positioning/subjects/c/complex-adaptive-systems/) |
-| Nominal emergence ([Bedau](#bedau-1997)) | Macro-properties generally — the contrast class for the other two |
+| Nominal emergence ([Bedau](#bedau-2002)) | Macro-properties generally — the contrast class for the other two |
 | Weak/strong cut ([Chalmers](#chalmers-2006)) | Consciousness as the one clear strong case; Game-of-Life-style patterns as the weak examples |
 | Weak/strong metaphysical ([Wilson](#wilson-2021)) | The book's worked set: special-science entities, complex systems, artifacts, free agency, consciousness — cases spanning all three of the mechanism page's groups |
 | Formalised for critique ([Kim](#kim-1999)) | Mental causation — the mind-body debate's standing case |
@@ -58,6 +58,7 @@ Chemistry founded the tradition — Mill, Lewes and Broad all built on chemical 
 - <span id="bar-yam-2004"></span>**[Bar-Yam, Yaneer](https://en.wikipedia.org/wiki/Yaneer_Bar-Yam)** (2004). [A mathematical theory of strong emergence using multiscale variety](https://doi.org/10.1002/cplx.20029). *Complexity* 9(6): 15–24.
 - <span id="batterman-2002"></span>**Batterman, Robert W.** (2002). [*The Devil in the Details*](https://doi.org/10.1093/0195146476.001.0001). Oxford: Oxford University Press.
 - <span id="bedau-1997"></span>**[Bedau, Mark A.](/positioning/persons/b/bedau/)** (1997). [Weak emergence](https://doi.org/10.1111/0029-4624.31.s11.17). *Philosophical Perspectives* 11: 375–399. Open copy: [author's copy](https://people.reed.edu/~mab/papers/weak.emergence.pdf).
+- <span id="bedau-2002"></span>**[Bedau, Mark A.](/positioning/persons/b/bedau/)** (2002). [Downward causation and the autonomy of weak emergence](https://people.reed.edu/~mab/publications/papers/principia.pdf). *Principia* 6(1): 5–50.
 - <span id="bishop-2006"></span>**Bishop, Robert C.** and Harald Atmanspacher (2006). [Contextual emergence in the description of properties](https://doi.org/10.1007/s10701-006-9082-8). *Foundations of Physics* 36(12): 1753–1777.
 - <span id="broad-1925"></span>**[Broad, C. D.](/positioning/persons/b/broad/)** (1925). [*The Mind and Its Place in Nature*](https://archive.org/details/dli.bengal.10689.8832). The Tarner Lectures. London: Kegan Paul, Trench, Trubner (linked: a later printing).
 - <span id="chalmers-2006"></span>**[Chalmers, David J.](/positioning/persons/c/chalmers/)** (2006). [Strong and weak emergence](https://doi.org/10.1093/acprof:oso/9780199544318.003.0011). In Philip Clayton and Paul Davies (eds), *The Re-Emergence of Emergence*, 244–254. Oxford: Oxford University Press.

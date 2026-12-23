@@ -25,9 +25,9 @@ This critique is distinct from both the AIT and mineral lines. It does not attac
 
 ## Chemistry-side critics
 
-Steven Benner and James Tour have published critiques and engaged in debate with [Cronin](/positioning/persons/c/cronin/) from origin-of-life chemistry. Tour debated Cronin at Harvard on origin-of-life questions, with implications for assembly theory's biosignature claim. The debate has been widely viewed.
+[Steven Benner](#benner-2023) (2023) objects that the index leaves out how readily atoms react, and that counting fragments would work as a test without the theory. James Tour debated [Cronin](/positioning/persons/c/cronin/) at Harvard on origin-of-life questions, with implications for assembly theory's biosignature claim. The debate has been widely viewed.
 
-These critiques come from a different angle than the AIT or mineral challenges. They tend to dispute that any current framework — including assembly theory — addresses the actual chemical challenges of life's emergence. The questions about prebiotic chemistry, the origin of functional polymers, and the gap between measuring molecular complexity and explaining how life begins are not specific to assembly theory, but assembly theory's biosignature claim invites them.
+Tour's critique comes from a different angle than the AIT or mineral challenges. It disputes that any current framework — including assembly theory — addresses the actual chemical challenges of life's emergence. The questions about prebiotic chemistry, the origin of functional polymers, and the gap between measuring molecular complexity and explaining how life begins are not specific to assembly theory, but assembly theory's biosignature claim invites them.
 
 ---
 
@@ -59,12 +59,13 @@ The reception operates on at least three substantive axes:
 
 **The empirical generality of the biosignature threshold.** Whether the threshold transfers across chemical regimes (organic and inorganic, covalent and ionic), and whether theoretical assembly index calculations are valid extensions of the framework. Active primarily between [Hazen's](/positioning/persons/h/hazen/) group and the [Walker](/positioning/persons/w/walker/) / [Cronin](/positioning/persons/c/cronin/) teams.
 
-**The scale of the metaphysical claims.** Whether the theory warrants the framing as a new fundamental account of time, a sequel to Einstein's unification, and a grounding of biology in physics — or whether the methodological contribution stands while the metaphysical claims overreach. Active across multiple critics, including sympathetic ones.
+**The scale of the metaphysical claims.** Whether the theory warrants the framing as a new fundamental account of time, a sequel to Einstein's unification, and a grounding of biology in physics — or whether the methodological contribution stands while the metaphysical claims overreach. Raised by Jaeger and, on time, by Philip Moriarty (2026).
 
 None of the three is settled. Mainstream reception in origin-of-life research, complexity science, and astrobiology ranges from active engagement to sharp scepticism.
 
 ## References
 
+- <span id="benner-2023"></span>**[Benner, Steven A.](https://en.wikipedia.org/wiki/Steven_A._Benner)** (2023). [Assembly theory and agnostic life finding](https://doi.org/10.52400/APJX5069). *Primordial Scoop*, 24 March 2023.
 - <span id="jaeger-2024"></span>**Jaeger, Johannes** (2024). [Assembly Theory: What It Does and What It Does Not Do](https://doi.org/10.1007/s00239-024-10163-2). *Journal of Molecular Evolution* 92(2): 87–92.
 - <span id="kempes-2025"></span>**Kempes, Christopher P.**, Michael Lachmann, Andrew Iannaccone, G. Matthew Fricke, M. Redwan Chowdhury, [Sara I. Walker](/positioning/persons/w/walker/) and [Leroy Cronin](/positioning/persons/c/cronin/) (2025). [Assembly theory and its relationship with computational complexity](https://doi.org/10.1038/s44260-025-00049-9). *npj Complexity* 2: 27.
 - <span id="mathis-2022"></span>**Mathis, Cole** (2022). [On the salient misunderstandings of assembly theory](https://colemathis.github.io/blog/2022-10-25-SalientMisunderstandings). Blog post, 25 October 2022.

@@ -1,40 +1,84 @@
 ---
 layout: default
-lastmod: 2026-09-09
+lastmod: 2026-12-23
 title: "Mark Bedau (1953–)"
-description: "American philosopher of weak emergence, macro-behaviour derivable from micro-dynamics only by simulation, and of artificial life and protocells."
+description: "Mark Bedau, philosopher: what one only gets by letting it run, the traffic jam as a real thing, playing the tape of life, and what is alive."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Bedau
 
 # Mark Bedau (1953–)
 
-Mark Bedau, the philosopher of weak emergence and artificial life, was born in 1953. He took a BA in philosophy at Reed College (1977) and a PhD at Berkeley (1985). He returned to Reed, where he has taught philosophy and humanities since, running in parallel a career inside the science he philosophises about: long-time editor-in-chief of the MIT Press journal *Artificial Life*, co-organiser of the field's conferences, co-founder of the European Center for Living Technology in Venice, and a participant in protocell research — the attempt to build minimal chemical systems exhibiting life's signature capacities. The dual position — philosopher of a field, working inside it — shapes the corpus: his philosophy is answerable to models he can run.
+[Mark Bedau](https://www.reed.edu/philosophy/faculty/), the philosopher who asks with the help of computers what emergence and life are, studied at Reed College in Oregon and took his doctorate at Berkeley in 1985. He is professor at Reed. He was editor of the journal *Artificial Life*, helped to found a centre for living technology in Venice, and took part in attempts to build a cell out of chemicals.
 
 ---
 
-## The programme
+## One has to let it run
 
-**Weak emergence.** Bedau gave the sciences of complexity their working definition of [emergence](/positioning/subjects/e/emergence/). Weak emergence, in his [1997 formulation](#bedau-1997): a macro-state of a system is weakly emergent when it can be derived from the system's micro-dynamics and external conditions — *but only by simulation*. No closed-form shortcut, no analytical summary. The 1997 statement ("[Weak Emergence](#bedau-1997)," *Philosophical Perspectives*) and its later development ("[Downward Causation and Autonomy in Weak Emergence](#bedau-2002a)," 2002) define the position. The criterion is explanatory incompressibility: the macro is fixed by the micro, and *deriving* it requires walking the micro-steps. Underivability-in-practice replaces underivability-in-principle — which relocates emergence from ontology to the structure of derivation, deliberately. The definition threads a needle the older debate had left impassable: the emergent is genuinely derivable (no further facts, no violation of physics) yet genuinely autonomous in practice (the derivation is incompressible — the simulation *is* the shortest path). Conway's Game of Life, traffic jams, flocking, market crashes: the paradigm cases of the complexity sciences are exactly of this kind, and Bedau's account says why they feel emergent without magic. His contrast classes complete the map: nominal emergence (any macro-property no micro-part can have — ubiquitous, innocuous) and strong emergence (irreducible causal powers — which he argues science has no use for: "uncomfortably like magic"). Downward causation gets a deflated rescue — this is Bedau's own reading of it, one of the two the field runs: macro-patterns constrain their components in the way a traffic jam constrains the cars that constitute it — real, explanatory, and nothing over and above the aggregated micro-causation. With Paul Humphreys he edited [*Emergence: Contemporary Readings in Philosophy and Science*](#bedau-2008) (2008).
+The *Game of Life* is played on a board with squares. Each is either alive or dead. A dead one becomes alive if exactly three of its neighbours are alive. A living one stays alive if two or three are. There is nothing more to it. Now one begins with five living squares in a certain shape. Will they grow and grow?
 
-**The philosophy of artificial life.** Bedau's second contribution is treating ALife as philosophy's laboratory: cellular automata and evolving digital organisms as thought experiments that actually run. ["The scientific and philosophical scope of artificial life"](#bedau-2002b) (2002) states the programme. His long-standing empirical measures of evolutionary activity — statistics designed to detect whether a system exhibits ongoing, open-ended adaptive novelty — gave the field its standing test, and its standing embarrassment: by those measures, no artificial system yet matches the biosphere's open-endedness. He made the honest negative result famous, and "open-ended evolution" [a named grand challenge](#bedau-2000).
+One cannot see it in the rules. One has to let the game run. After 1,103 steps nothing new happens any more. This is an example of what Bedau calls [*weak emergence*](#bedau-1997) (1997). What comes out follows from the rules and from nothing else. But one can only get it by going through it step by step. So there is nothing mysterious about it, and still it is something that one could not have read off beforehand.
 
-**Life as a cluster, aliveness as graded.** On the definitional question ALife forces — what is life? — Bedau has argued for treating life as a cluster of capacities centred on supple adaptation, with borderline cases expected rather than embarrassing. In "[Four Puzzles about Life](#bedau-1998)" he started from the standard lists of hallmarks, such as [Mayr](/positioning/persons/m/mayr/)'s, observing that "each of the hallmarks can be possessed by non-living things", and proposed supple adaptation as the property that unifies them. [The protocell work](#rasmussen-2009) is the constructive face of the same stance: if aliveness is graded, building upward from chemistry is a research programme, not a category mistake — with the ethical and social questions of "living technology" taken as part of the work.
+Is this only because we are not clever enough? No, he says. Even someone who could calculate without limit would have to go through the steps. That there really is no short way he cannot prove. But experience speaks for it.
 
-**The live disputes.** Weak emergence's standing objection is that it is epistemic only: [Jessica Wilson](/positioning/persons/w/wilson-jm/) and others press that incompressibility is a fact about derivation and explanation, not about the world — so weak emergence cannot ground the metaphysical autonomy its friends want from it. Bedau's reply is that the objection mistakes the ambition: underivability-without-simulation *is* an objective structural fact about a system's dynamics, and it is the fact the sciences actually use. Whether that is enough — whether "emergence" should name anything less than ontological novelty — is the live fault line between his camp and the metaphysicians', and it maps onto the field's deepest axis (epistemic versus ontological readings) rather than being resolvable inside either.
+Some want more. They think that a whole can have powers that do not follow from the parts at all. This would be *strong* emergence. It is thinkable, says Bedau, but it is like magic, and one has no need of it.
+
+---
+
+## The traffic jam
+
+In [2002](#bedau-2002a) he adds a third and very simple kind. A single molecule of water is not liquid. A glass of water is. Wherever a whole has a property that its parts cannot have, he speaks of *nominal* emergence.
+
+And he asks a harder question. If everything follows from the parts, is the whole then anything at all? The buses are on strike. So there are more cars on the road, and there is a jam. Everybody comes late. One could now list what each single car did. But this would hide something. If other people had been driving in other cars, there would have been a jam all the same. That it had to come to this is something that one sees only in the whole. So the jam is not only our way of speaking. It is there.
+
+It is not always so. If on the board six small figures happen to fly out of a muddle one after the other, this is only chance. If one thing had been a little different, it would not have happened. What holds, even when the details are different, is real in a stronger sense.
+
+And the jam makes my car stop. Does the whole here act on the part? Yes, he says. But the jam is nothing but what all the cars did a moment ago. It can change what comes next. It cannot change what it came from.
+
+He also says where this ends. Of consciousness and of freedom nobody knows how they come out of the parts. As long as this is so, weak emergence does not help there.
+
+---
+
+## The tape of life
+
+[Stephen Jay Gould](/positioning/persons/g/gould/) had asked what would come if one could play the history of life a second time. Something quite different, he thought. [Daniel Dennett](/positioning/persons/d/dennett/) expected something else. By thinking alone one cannot decide it, says Bedau. One would have to try. This is what computers are for in philosophy. They are thought experiments that one can let run ([2002](#bedau-2002b)).
+
+But for this one would need an evolution in the computer that always goes on bringing forth something new. Is there one? With Norman Packard and others he looked for a measure. Every new thing gets a counter that runs as long as the thing lasts. Then one lets the same world run without selection. What goes beyond this is adaptation. They counted families of fossils in the same way. In living nature adaptation goes on and on. In the programs that they [examined](#bedau-1997b) in 1997 it did not.
+
+---
+
+## What is alive?
+
+One usually gives a list of marks. But each of them is found in things that are not alive. And why do these marks belong together? A list does not say. Whoever is content with it, says Bedau, doubts that there can be one theory of life ([2007](#bedau-2007)).
+
+His own answer ([1998](#bedau-1998)): a thermostat reacts to a change, but always in the same way. An evolution that is alive finds answers that did not exist before. This is what he calls *supple adaptation*. It is the primary form of life. A population that adapts in this way is alive. A single animal is alive because it belongs to such a thing. So the mule is too, for its parents come from one.
+
+He takes what follows with it. If an economy adapts in this way, then it is alive as well. And if it should turn out that ecosystems that have come to rest never adapt again, his theory would be wrong. An evolution can be more or less alive. But a flea is no less alive than a cow.
+
+**A cell from the laboratory.** With [Steen Rasmussen and others](#rasmussen-2004) (2004) he described what the simplest cell would need: a skin, something that supplies it with energy, and something that is passed on. Each would have to help the others.
+
+---
+
+## Critics
+
+**Where does running end?** [Alan Baker](#baker-2010) (2010) takes Bedau's own example. That the game goes on for 1,103 steps one learns by letting it run. But that afterwards *nothing more* will happen one learns by looking at the figures that are left, and thinking. So has one now let it run or not? If one cannot say what counts as going through the steps and what as a short way, the word is of no use. Nor is there a sharp line between a pattern that holds and one that came by chance.
+
+**Is evolution needed for life?** [Margaret Boden](#boden-1999) (1999) holds that metabolism is what matters: a living thing feeds and maintains itself. One can imagine beings that never evolve. Bedau had [answered](#bedau-1998) an earlier version in 1998: what one can imagine does not decide what life is.
 
 ---
 
 ## References
 
+- <span id="baker-2010"></span>**Baker, Alan** (2010). [Simulation-based definitions of emergence](https://jasss.org/13/1/9.html). *Journal of Artificial Societies and Social Simulation* 13(1): 9.
 - <span id="bedau-1997"></span>**Bedau, Mark A.** (1997). [Weak emergence](https://doi.org/10.1111/0029-4624.31.s11.17). *Philosophical Perspectives* 11: 375–399. Open copy: [author's copy](https://people.reed.edu/~mab/papers/weak.emergence.pdf).
+- <span id="bedau-1997b"></span>**Bedau, Mark A.**, Emile Snyder, C. Titus Brown and [Norman H. Packard](https://en.wikipedia.org/wiki/Norman_Packard) (1997b). [A comparison of evolutionary activity in artificial evolving systems and in the biosphere](https://people.reed.edu/~mab/publications/papers/ecal97.pdf). In Phil Husbands and Inman Harvey (eds), *Fourth European Conference on Artificial Life*, 125–134. Cambridge, MA: MIT Press.
 - <span id="bedau-1998"></span>**Bedau, Mark A.** (1998). [Four puzzles about life](https://doi.org/10.1162/106454698568486). *Artificial Life* 4(2): 125–140.
-- <span id="bedau-2000"></span>**Bedau, Mark A.**, and colleagues (2000). [Open problems in artificial life](https://doi.org/10.1162/106454600300103683). *Artificial Life* 6(4): 363–376.
-- <span id="bedau-2002a"></span>**Bedau, Mark A.** (2002). [Downward causation and autonomy in weak emergence](https://people.reed.edu/~mab/publications/papers/principia.pdf). *Principia* 6(1): 5–50.
+- <span id="bedau-2002a"></span>**Bedau, Mark A.** (2002). [Downward causation and the autonomy of weak emergence](https://people.reed.edu/~mab/publications/papers/principia.pdf). *Principia* 6(1): 5–50.
 - <span id="bedau-2002b"></span>**Bedau, Mark A.** (2002). [The scientific and philosophical scope of artificial life](https://doi.org/10.1162/002409402760181196). *Leonardo* 35(4): 395–400.
-- <span id="bedau-2008"></span>**Bedau, Mark A.** and [Paul Humphreys](https://en.wikipedia.org/wiki/Paul_Humphreys_(philosopher)) (eds) (2008). [*Emergence: Contemporary Readings in Philosophy and Science*](https://doi.org/10.7551/mitpress/9780262026215.001.0001). Cambridge, MA: MIT Press.
-- <span id="rasmussen-2009"></span>**[Rasmussen, Steen](https://en.wikipedia.org/wiki/Steen_Rasmussen_(physicist))**, Mark A. Bedau, Liaohai Chen, David Deamer, David C. Krakauer, Norman H. Packard and Peter F. Stadler (eds) (2009). [*Protocells: Bridging Nonliving and Living Matter*](https://doi.org/10.7551/mitpress/9780262182683.001.0001). Cambridge, MA: MIT Press.
+- <span id="bedau-2007"></span>**Bedau, Mark A.** (2007). [What is life?](https://doi.org/10.1002/9780470696590.ch24) In Sahotra Sarkar and Anya Plutynski (eds), *A Companion to the Philosophy of Biology*, 455–471. Oxford: Blackwell.
+- <span id="boden-1999"></span>**[Boden, Margaret A.](https://en.wikipedia.org/wiki/Margaret_Boden)** (1999). [Is metabolism necessary?](https://doi.org/10.1093/bjps/50.2.231) *British Journal for the Philosophy of Science* 50(2): 231–248.
+- <span id="rasmussen-2004"></span>**[Rasmussen, Steen](https://en.wikipedia.org/wiki/Steen_Rasmussen_%28physicist%29)**, Liaohai Chen, David Deamer, David C. Krakauer, Norman H. Packard, Peter F. Stadler and Mark A. Bedau (2004). [Transitions from nonliving to living matter](https://doi.org/10.1126/science.1093669). *Science* 303(5660): 963–965.
 
 ---
 
-See also: [Complex adaptive systems](/positioning/subjects/c/complex-adaptive-systems/) · [The Overviews of Emergence](/positioning/subjects/e/emergence/the-overviews/)
+See also: [Emergence](/positioning/subjects/e/emergence/) · [Life: definitions](/positioning/subjects/l/life/definitions/)

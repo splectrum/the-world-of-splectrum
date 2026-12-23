@@ -13,7 +13,7 @@ Assembly theory's boldest claim is not methodological but metaphysical. Time is 
 
 *"Time is the stuff out of which things in the Universe are made."* ([Walker](#walker-2023) and [Cronin](#walker-2023), Aeon, 2023.)
 
-This is the version of the theory most contested — by hostile critics and sympathetic readers alike.
+The physicist [Philip Moriarty](#moriarty-2026) (2026) objects to the later version of the claim, in [Cronin and Walker](#cronin-2026) (2026): a count of steps gives no time unless one says how long a step lasts.
 
 ---
 
@@ -51,11 +51,10 @@ This is assembly theory's account of determinism-vs-contingency: deterministic l
 
 ## The Einstein-sequel framing
 
-The authors' own framing in the [Aeon essay](#walker-2023) and in Walker's [*Life As No One Knows It*](#walker-2024) (2024) positions assembly theory as a sequel to Einstein's unification of space with time. Einstein showed that space and time are aspects of the same geometric structure. Assembly theory proposes to show that time and matter are aspects of the same construction-historical structure.
-
-This framing is contested even by sympathetic readers. The reception ranges from interest in the formal apparatus to scepticism that the metaphysical framing is warranted by the evidence.
+In the [Aeon essay](#walker-2023) both authors write: "just as Einstein radicalised our notion of time by unifying it with space, assembly theory points to a radically new conception of time by unifying it with matter." Einstein showed that space and time are aspects of the same geometric structure. Assembly theory proposes to show that time and matter are aspects of the same construction-historical structure.
 
 ## References
 
+- <span id="cronin-2026"></span>**[Cronin, Leroy](/positioning/persons/c/cronin/)** and Sara I. Walker (2026). [The physics of causation](https://arxiv.org/abs/2601.00515). Preprint, arXiv:2601.00515.
+- <span id="moriarty-2026"></span>**[Moriarty, Philip](https://en.wikipedia.org/wiki/Philip_Moriarty)** (2026). [What time is it in Assembly Space? Cronin and Walker's "The Physics of Causation" fails elementary dimensional analysis](https://arxiv.org/abs/2611.31339). Preprint, arXiv:2611.31339.
 - <span id="walker-2023"></span>**[Walker, Sara Imari](/positioning/persons/w/walker/)** and [Lee Cronin](/positioning/persons/c/cronin/) (2023). [Time is an object](https://aeon.co/essays/time-is-not-an-illusion-its-an-object-with-physical-size). *Aeon*, 19 May 2023 (page title: "Time is not an illusion. It's an object with physical size").
-- <span id="walker-2024"></span>**[Walker, Sara Imari](/positioning/persons/w/walker/)** (2024). *Life As No One Knows It*. New York: Riverhead Books.

@@ -1,57 +1,72 @@
 ---
 layout: default
-lastmod: 2026-05-28
+lastmod: 2026-12-23
 title: "Samuel Eilenberg (1913–1998)"
-description: "Samuel Eilenberg, Polish-American mathematician, created category theory with Mac Lane and worked on homological algebra and automata theory."
+description: "Samuel Eilenberg, mathematician: things and arrows, translating one field into another, what natural means, and what a method must do."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Eilenberg
 
 # Samuel Eilenberg (1913–1998)
 
-Samuel Eilenberg, the mathematician of category theory and of the Eilenberg-Steenrod axioms, was born on 30 September 1913 in Warsaw, Russian Empire (now Poland). He studied mathematics at the University of Warsaw and took his PhD (1936) under [Karol Borsuk](https://en.wikipedia.org/wiki/Karol_Borsuk), working in algebraic topology. He emigrated to the United States in 1939 — one of the last cohort of Polish mathematicians to leave before the war. Several of his teachers and colleagues in the Warsaw school were killed during the German occupation.
-
-He held positions at the University of Michigan (1940–45), then Indiana University (1946–47), then Columbia University (1947–82), where he spent the rest of his career. He collaborated with [Saunders Mac Lane](#eilenberg-1945) on the category-theory foundations (1942–45), with [Norman Steenrod](#eilenberg-1952) on the axiomatic foundations of homology theory (1952), and with [Henri Cartan](#cartan-1956) on homological algebra (1956). [Later work](#eilenberg-1974) extended into automata theory and formal languages, connecting algebra to theoretical computer science.
-
-Eilenberg was also a serious collector of Southeast Asian art — bronzes, sculptures, and ceramics, primarily from India, Indonesia, and the Khmer civilisation. The collection, built over decades with a connoisseur's eye, was donated to the Metropolitan Museum of Art in New York. He was known among mathematicians as "Professor" and among dealers as "the Professor." He became a member of the National Academy of Sciences (1959) and received the Wolf Prize in Mathematics (1986, shared with [Atle Selberg](https://en.wikipedia.org/wiki/Atle_Selberg)). He died on 30 January 1998 in New York.
+[Samuel Eilenberg](https://mathshistory.st-andrews.ac.uk/Biographies/Eilenberg/), the mathematician who with Saunders Mac Lane invented the language of categories, was born in Warsaw in 1913 and took his doctorate there in 1936. In 1939 he went to the United States. At the University of Michigan he met [Mac Lane](/positioning/persons/m/mac-lane/), and they wrote about fifteen papers together. From 1947 he was at Columbia University in New York. Most of his work he did with others. He died in New York in 1998.
 
 ---
 
-## Category theory
+## Things and arrows
 
-Eilenberg, with Mac Lane, created category theory — the branch of mathematics that studies structure through relationships rather than through internal composition. Their [1942–45 papers](#eilenberg-1945) introduced categories, functors, and natural transformations as a precise language for tracking how mathematical structures relate to one another across domains. The original motivation was algebraic topology: Eilenberg and Mac Lane needed to say exactly what it means for a construction in one mathematical setting to behave the same way as a construction in another. The tool they built for this purpose turned out to be far more general than the problem that prompted it. Category theory became a framework for studying mathematical structure itself — objects characterised entirely by their morphisms, with no reference to internal composition.
+One can study a thing by looking into it. One can also ask how one gets from it to others and back. In mathematics such a way is called a *map*. It takes each point of the one to a point of the other. If one map leads from A to B and another from B to C, one can take them one after the other, and so there is also one from A to C.
 
-The founding papers — ["General Theory of Natural Equivalences"](#eilenberg-1945) (1945, with Mac Lane) and the [preparatory work from 1942](#eilenberg-1942) onward — introduced the basic apparatus:
+Eilenberg and Mac Lane saw that very much in mathematics can be said in this way ([1945](#eilenberg-1945)). There are some things, whatever they may be. There are arrows between them. Arrows that meet can be joined. If one joins three of them, it does not matter whether one begins with the first two or the last two. And each thing has an arrow to itself that changes nothing. This is all. They called it a *category*, with a word from Aristotle and Kant.
 
-**Categories.** A category consists of objects, arrows (morphisms) between them, a rule for composing arrows, and an identity arrow for each object. The objects have no visible internal structure; everything the category knows about them lives in the arrows. The definition is minimal: three axioms (associativity of composition, existence of identities).
-
-**Functors.** A structure-preserving map between categories: it sends objects to objects and arrows to arrows, respecting composition and identity. A functor carries the structure of one category into another without distortion.
-
-**Natural transformations.** The concept that motivated the entire programme. A natural transformation is a systematic family of arrows relating one functor to another, coherent in the way they sit across the source category. Eilenberg and Mac Lane needed natural transformations to make precise a distinction that was felt but not formalised in algebraic topology: the difference between constructions that are "canonical" (natural — they arise from the structure) and constructions that depend on arbitrary choices. The naturality condition turned a vague intuition into a theorem-bearing concept.
-
-Category theory's power is its generality — the same language applies to algebra, topology, logic, and computer science. The generality is also the source of the standard criticism: the framework describes structure at a level of abstraction that can feel removed from the particular mathematical content it organises.
-
-The programme was initially regarded by many mathematicians as "abstract nonsense" — a label that was sometimes affectionate and sometimes not. The abstract apparatus proved indispensable: by the 1960s, [Grothendieck](/positioning/persons/g/grothendieck/)'s refounding of algebraic geometry was built on categorical language, and the framework had spread into algebra, logic, topology, and eventually into computer science and theoretical physics. The foundational question — whether category theory can replace set theory as the foundation of mathematics — was raised by [Lawvere](/positioning/persons/l/lawvere/) in the 1960s.
-
-**Enriched categories.** Later, with [Max Kelly](#eilenberg-1966), Eilenberg wrote ["Closed Categories"](#eilenberg-1966) (La Jolla conference, 1965; published 1966), one of the early accounts of enriched categories (see [enriched category theory](/positioning/subjects/c/ct/enriched-category-theory/)).
+The arrows need not be maps at all. Take the numbers, and let there be an arrow from one to another if the second is not smaller. From 2 to 5 and from 5 to 9: so also from 2 to 9. This is a category too. (On what became of the idea see [What is category theory?](/positioning/subjects/c/ct/what-is-category-theory/).)
 
 ---
 
-## The Eilenberg-Steenrod axioms
+## From one field into another
 
-[*Foundations of Algebraic Topology*](#eilenberg-1952) (1952, with Norman Steenrod) axiomatised the homology and cohomology theories that algebraic topologists had been developing since [Poincaré](/positioning/persons/p/poincare/). Before Eilenberg and Steenrod, there were multiple competing definitions of homology (singular, simplicial, Čech, cellular), each with its own construction and its own proofs. Eilenberg and Steenrod identified the properties that all of these theories share — seven axioms — and proved that any theory satisfying the axioms is essentially unique. The effect was to separate what a homology theory does (its structural properties) from how it is constructed (the particular model). This is the categorical instinct applied to a specific mathematical discipline: characterise by relationships and properties, not by internal construction.
+There are categories of shapes and categories of numbers and groups. A *functor* leads from the one into the other. It turns the things of the one into things of the other, and the arrows into arrows, and what fits together remains together. The word comes from the philosopher [Rudolf Carnap](/positioning/persons/c/carnap/).
+
+What is it good for? [Allen Hatcher](#hatcher-2002) compares functors to lanterns. They throw an image of a shape, and the image consists of algebra. An example: can one pull a drum's skin back on to its rim, without tearing it and without moving the rim? One feels that it cannot be done. But how does one prove it? Translate the question. The rim becomes the whole numbers, for one can go round it once, twice or as often as one likes. The skin becomes a single nought, for on it every loop can be drawn together. If one could pull it back, one would have to get from all the numbers to nought and from nought back to all the numbers. This cannot be. So neither can the other ([John Baez and Aaron Lauda](https://arxiv.org/abs/0908.2469) give the example, for a disc and its edge).
+
+---
+
+## What was it all for?
+
+The word *category* was only a help, they write in 1945. What they really wanted was the third thing. There were several ways of getting from a shape to its algebra, and they often gave the same result. But it is one thing that two results happen to be alike. It is another that they are alike *naturally*, so that they stay in step whatever one does. How can this be said exactly?
+
+Take a very simple case ([Jean-Pierre Marquis](#marquis-2019) uses it). From every thing one can make the box that holds only this thing. One does it in every set in the same way, and has nothing to choose. If one now has a map, one can first pack and then map, or first map and then pack. The result is the same. This is a *natural transformation*. It leads from one functor to another, and it goes together with every arrow.
+
+---
+
+## What it must be able to do
+
+**Many roads, one description.** To count the holes in a shape there were many methods, and it was hard to see what they had in common. With Norman Steenrod he did not add another. They wrote down what every such method must achieve ([1945](#eilenberg-1945b); [the book](#eilenberg-1952), 1952). If one can bend one map gradually into another, for instance, the algebra must be the same. For a wide class of shapes this settles the result, however one calculates. One of the conditions says that a single point has no holes. Soon afterwards people studied a method that does not meet it, called *bordism* ([Hatcher](#hatcher-2002)).
+
+**Algebra by itself.** With Henri Cartan he took these calculations out of the study of shapes ([*Homological Algebra*](#cartan-1956), 1956). Now they could be used wherever there is algebra. A reviewer, Gerhard Hochschild, saw in it something general. One used to study how a thing is built. Now one also studies how it behaves under the maps to others.
+
+**Arrows as things.** With Max Kelly he described categories in which the arrows between two things together form such a thing again ([1966](#eilenberg-1966)). This was one of the beginnings of [enriched category theory](/positioning/subjects/c/ct/enriched-category-theory/).
+
+**Machines that read.** Later he turned to very simple machines ([*Automata, Languages, and Machines*](#eilenberg-1974), from 1974). Such a machine reads a word letter by letter and has only a few states in which it can be. At the end it says yes or no. Can it find out whether there is an even number of *b*s in the word? Two states are enough. Each *b* moves it from the one to the other. Eilenberg showed that whole families of such tasks correspond exactly to families of algebraic structures.
+
+---
+
+## Critics
+
+**General abstract nonsense.** This is what Steenrod called it, his own companion, and Eilenberg and Mac Lane themselves spread the word. They were laughing at themselves; it was no attack. It is said of proofs that follow the arrows and never ask what the things are. But the question behind it was meant seriously. The man who had to judge the paper of 1945 was sceptical at first, [Lawvere](/positioning/persons/l/lawvere/) tells. For about fifteen years it remained a convenient language. Only then did it become a field of its own.
+
+**What must one know already?** Whoever explains what a category is speaks of a *collection* of things and of an *operation* that joins arrows. So one must understand these two beforehand, says the logician [Solomon Feferman](#feferman-1977) (1977). Then the arrows cannot be the beginning. This is aimed at those who wanted to build all mathematics on categories. In 1945 the two had claimed nothing of the kind. The dispute is told with [Lawvere](/positioning/persons/l/lawvere/).
 
 ---
 
 ## References
 
 - <span id="cartan-1956"></span>**[Cartan, Henri](https://en.wikipedia.org/wiki/Henri_Cartan)** and Samuel Eilenberg (1956). [*Homological Algebra*](https://doi.org/10.1515/9781400883844). Princeton: Princeton University Press.
-- <span id="eilenberg-1942"></span>**Eilenberg, Samuel** and [Saunders Mac Lane](/positioning/persons/m/mac-lane/) (1942). [Natural isomorphisms in group theory](https://doi.org/10.1073/pnas.28.12.537). *Proceedings of the National Academy of Sciences* 28(12): 537–543.
 - <span id="eilenberg-1945"></span>**Eilenberg, Samuel** and [Saunders Mac Lane](/positioning/persons/m/mac-lane/) (1945). [General theory of natural equivalences](https://doi.org/10.1090/S0002-9947-1945-0013131-6). *Transactions of the American Mathematical Society* 58: 231–294.
+- <span id="eilenberg-1945b"></span>**Eilenberg, Samuel** and [Norman Steenrod](https://en.wikipedia.org/wiki/Norman_Steenrod) (1945). [Axiomatic approach to homology theory](https://doi.org/10.1073/pnas.31.4.117). *Proceedings of the National Academy of Sciences* 31(4): 117–120.
 - <span id="eilenberg-1952"></span>**Eilenberg, Samuel** and [Norman Steenrod](https://en.wikipedia.org/wiki/Norman_Steenrod) (1952). [*Foundations of Algebraic Topology*](https://doi.org/10.1515/9781400877492). Princeton: Princeton University Press.
 - <span id="eilenberg-1966"></span>**Eilenberg, Samuel** and [G. Max Kelly](https://en.wikipedia.org/wiki/Max_Kelly) (1966). [Closed categories](https://doi.org/10.1007/978-3-642-99902-4_22). In S. Eilenberg, D. K. Harrison, S. MacLane and H. Röhrl (eds), *Proceedings of the Conference on Categorical Algebra (La Jolla 1965)*, 421–562. Berlin: Springer.
 - <span id="eilenberg-1974"></span>**Eilenberg, Samuel** (1974–76). *Automata, Languages, and Machines*, 2 vols. New York: Academic Press.
-
----
-
-See also: [Category theory](/positioning/subjects/c/ct/)
+- <span id="feferman-1977"></span>**[Feferman, Solomon](https://en.wikipedia.org/wiki/Solomon_Feferman)** (1977). [Categorical foundations and foundations of category theory](https://math.stanford.edu/~feferman/papers/Cat_founds.pdf). In R. E. Butts and J. Hintikka (eds), *Logic, Foundations of Mathematics, and Computability Theory*, 149–169. Dordrecht: Reidel.
+- <span id="hatcher-2002"></span>**[Hatcher, Allen](https://en.wikipedia.org/wiki/Allen_Hatcher)** (2002). [*Algebraic Topology*](https://pi.math.cornell.edu/~hatcher/AT/AT.pdf). Cambridge: Cambridge University Press.
+- <span id="marquis-2019"></span>**Marquis, Jean-Pierre** (2019). [Category theory](https://plato.stanford.edu/entries/category-theory/). *Stanford Encyclopedia of Philosophy* (first published 6 December 1996; substantive revision 29 August 2019).
