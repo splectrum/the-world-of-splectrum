@@ -1,59 +1,63 @@
 ---
 layout: default
-lastmod: 2026-06-13
+lastmod: 2026-12-23
 title: "Mikhail Bakhtin (1895–1975)"
-description: "Mikhail Bakhtin, Russian philosopher and literary theorist, took the utterance as the unit of meaning and wrote on dialogism, polyphony and carnival."
+description: "Mikhail Bakhtin, philosopher and literary scholar: what I cannot see of myself, words that belong half to others, Dostoevsky's voices, and carnival."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Bakhtin
 
 # Mikhail Bakhtin (1895–1975)
 
-Mikhail Bakhtin, the philosopher and literary theorist of dialogism and the polyphonic novel, was born in Oryol, Russia, in 1895. He studied classics and philosophy at Petrograd (St Petersburg) University. In the years after the Revolution he was part of a circle of thinkers in Nevel and Vitebsk — the "Bakhtin Circle" — that included the linguist [Valentin Voloshinov](/positioning/persons/v/voloshinov/) and the literary scholar Pavel Medvedev. The authorship of several works published under Voloshinov's and Medvedev's names ([*Marxism and the Philosophy of Language*](#voloshinov-1929), [*The Formal Method in Literary Scholarship*](#medvedev-1928)) remains debated: some scholars attribute them substantially to Bakhtin, others treat them as collaborative or as the named authors' own work.
-
-He was arrested in December 1928 during the Stalinist purges, probably for his involvement with an underground religious-philosophical group. His sentence was commuted from the camps to internal exile in Kazakhstan, where he spent six years. He lived in obscurity for decades, teaching at a provincial pedagogical institute in Saransk, in poor health (a bone disease led to the amputation of a leg in 1938). His doctoral dissertation on Rabelais was submitted in 1946 but denied the doctorate for its unorthodox content.
-
-His work was rediscovered in the 1960s by young Soviet literary scholars, and the gradual publication and translation of his writings from the 1970s onward brought him international recognition — largely posthumous. He died in Moscow in 1975. The fragmentary and dispersed state of his archive, the authorship disputes, and the decades of suppression make the reconstruction of his thought unusually contested.
+[Mikhail Bakhtin](https://en.wikipedia.org/wiki/Mikhail_Bakhtin) was born in Oryol, south of Moscow, in 1895. From 1918 he belonged to a circle of friends in Nevel and Vitebsk, later in Leningrad, with whom he discussed philosophy and literature. One of them was [Valentin Voloshinov](/positioning/persons/v/voloshinov/). About the time when his book on Dostoevsky came out ([1929](#bakhtin-1929)) he was arrested, and he spent some years in exile in Kazakhstan. After the war he taught in Saransk, far from the large universities. His book on Rabelais could not appear until [1965](#bakhtin-1965). By then young scholars had discovered him. He died in Moscow in 1975.
 
 ---
 
-## Dialogism
+## What I cannot see of myself
 
-Dialogism is Bakhtin's central principle. All language is dialogical — shaped by the addressee, responsive to prior utterances, anticipating future response. The word is never neutral; it comes to the speaker already marked by the contexts in which others have used it. "The word in language is half someone else's" ([*The Dialogic Imagination*](#bakhtin-1975)).
+Two people are standing opposite each other. I see your face and what is behind you. You cannot see either. And you see my face and what is behind me. So each has something that is missing to the other. Bakhtin calls this the *excess of seeing* ([an early work](#bakhtin-1979a), printed only in 1979).
 
-The utterance — not the sentence — is the basic unit of communication (["The Problem of Speech Genres"](#bakhtin-1979b)). A sentence is a grammatical structure; an utterance is an act of speaking that has a speaker, an addressee, a context, and a relation to other utterances. An utterance is bounded by a change of speaking subjects — it begins when someone starts speaking and ends when someone else could respond. Every utterance is a link in a chain: it answers what came before and awaits what comes after. Meaning is produced in this chain, not in any single link.
+So a writer can make a whole of a life. He stands outside it; Bakhtin calls this *outsideness*. It is difficult with one's own. If I want to write about myself, I must look at myself as if I were somebody else.
 
-This is not merely a theory of conversation. All language use — including writing, including internal thought — is dialogical for Bakhtin. The novelist writing alone is in dialogue with anticipated readers, with the tradition, with the characters' own voices. Even the silent thinker thinks in words that carry the traces of others' use. Monologue — language that acknowledges no other voice — is possible as a practice but is, for Bakhtin, a reduction or suppression of what language actually is.
-
----
-
-## Polyphony and the novel
-
-[*Problems of Dostoevsky's Poetics*](#bakhtin-1929) (1929/1963) introduces the concept of the polyphonic novel. In Dostoevsky's fiction, Bakhtin argues, the characters' voices are not subordinated to the author's controlling perspective. Each character speaks from a fully realised ideological position — not as a mouthpiece but as a genuine voice with its own authority. The author does not stand above the characters, distributing truth and error; the author stands alongside them, orchestrating a dialogue of unmerged perspectives.
-
-The polyphonic novel is Bakhtin's literary model for his philosophical principle: genuine understanding does not reduce multiple perspectives to one truth but holds them in productive tension. The monological novel — in which the author's voice controls and finalises the characters — is the literary counterpart of a philosophy that claims a single, authoritative perspective on reality.
-
-The essay "Discourse in the Novel", collected in [*The Dialogic Imagination*](#bakhtin-1975), names the linguistic ground of this: heteroglossia (*raznorechie*), "the social diversity of speech types". Every language, at any moment of its history, is internally stratified into many social voices, and Bakhtin made this internal stratification the "indispensable prerequisite for the novel as a genre". The collection's essays (1930s–40s) also carry the chronotope.
+It is so with acting too. Where I am standing nobody else is standing. What can be done from here, only I can do. So I have no excuse for leaving it ([1986](#bakhtin-1986); [Carlos Alberto Faraco](https://revistaseletronicas.pucrs.br/fale/article/view/9217) explains both).
 
 ---
 
-## Carnival
+## Half a word belongs to somebody else
 
-[*Rabelais and His World*](#bakhtin-1965) (written 1940s, published 1965) develops the concept of carnival — the medieval and Renaissance tradition of festivals in which social hierarchies are suspended, the body and its functions are celebrated, and the sacred is profaned. Carnival is not merely entertainment; it is a lived alternative to official culture. In carnival, the king is dethroned, the fool is crowned, high and low are reversed. The reversal is temporary — carnival does not overthrow the social order — but it exposes the order's contingency: things could be otherwise.
+I speak, and I take the words for my own. But I do not have them from the dictionary. I have them from other people's mouths. Others have used them before me, for what they wanted. "The word in language is half someone else's" ([*Discourse in the Novel*](#bakhtin-1975)). It becomes mine only when I say it in my own way. And some words do not want to. They sound as if they had put themselves in quotation marks.
 
-The "carnivalesque" in literature (Rabelais, Cervantes, Dostoevsky) carries this function into written culture: laughter, the grotesque body, parody, and the marketplace square disrupt official language and official seriousness. Bakhtin's claim is not that carnival is politically revolutionary but that it preserves an awareness of plurality and contingency that official culture works to suppress.
+One can hear from a word where it has been: in a profession, in a party, in a generation. And whoever understands something is already answering.
+
+**The peasant.** Somewhere far from any town there lived a man who could not read. He prayed in Church Slavonic. He sang in another language, and spoke with his family in a third. And when he had a letter written to the authorities, he tried to speak like an office. He changed from one to the other without noticing it.
+
+So there are many languages in one. Bakhtin calls this *heteroglossia*. Each sees only a small corner of the world. They are like mirrors that stand opposite one another. In no single one does one see the whole. But one can guess from all of them that there is more than each of them shows. The novel is made of this. It takes in many ways of speaking and makes an artistic whole of them.
 
 ---
 
-## Outsideness and aesthetic activity
+## Dostoevsky does not have the last word
 
-Bakhtin's early philosophical writings — [*Toward a Philosophy of the Act*](#bakhtin-1986) (written c. 1919–21, published posthumously 1986) and [*Author and Hero in Aesthetic Activity*](#bakhtin-1979a) (written 1920s, published 1979) — develop an ethics grounded in the concept of outsideness (*vnenakhodimost'*). [*Toward a Philosophy of the Act*](#bakhtin-1986) carries the ethics of the responsible act and the uniqueness of the event.
+In most novels the writer knows what his people are like, and he tells us. In Dostoevsky it is otherwise, Bakhtin finds ([1929](#bakhtin-1929), and extended in 1963). One does not see his heroes, one hears them. The writer does not speak *about* them, but *with* them. Their voices stand side by side, and none is resolved into the others. Bakhtin takes a word from music for it, *polyphony*.
 
-I cannot see myself as others see me. My own life, from the inside, is open, unfinished, without a definite shape. But another person, from their position outside me, can see what I cannot: my expression, my context, the unity of my life as it appears from outside. This outsideness is not a limitation — it is the condition for a kind of understanding that life alone cannot provide. Aesthetic activity — the artist's shaping of a character, but more broadly any act of giving form to another's experience — depends on this surplus of seeing that outsideness makes possible.
+So here the writer gives up the advantage that he has as somebody who stands outside.
 
-The ethical consequence: I owe the other the gift of my outsideness — the perspective on their life that only I, from my position, can provide. And they owe me the same. Neither perspective is complete; neither is dispensable. Understanding is the meeting of two non-coinciding perspectives, not the reduction of one to the other.
+---
 
-The "unfinalisability" of the self — the insistence that no person can be fully known, contained, or summed up — is Bakhtin's deepest ethical commitment. It resists every system that claims to capture what a person is.
+## Time that one can see
+
+On the road people meet who would otherwise never have met. So in a novel the road is not only a place. Something can begin there. In literature time becomes visible in space, says Bakhtin, and space is filled with time. For this he has the word *chronotope*, time-space ([1937–38](#bakhtin-1975)). He took it from physics, almost as an image, but not entirely. In Goethe, he wrote, a place is a piece of human history ([Brandist](#brandist-iep)).
+
+**Two lives.** In the Middle Ages, says Bakhtin, people had as it were two lives ([1963](#bakhtin-1929)). In the one everything was serious, and everybody was afraid. The other took place at carnival, on the square. There one was free and laughed. Both were allowed, but each had its time. In the grotesque pictures of this culture another world shows itself as possible ([*Rabelais and His World*](#bakhtin-1965)).
+
+---
+
+## Critics
+
+**One notices what Dostoevsky thinks.** In *Crime and Punishment* the reader knows very well what the writer holds to be good and what bad, objected [René Wellek](#wellek-1980) (1980). Bakhtin quotes Chernyshevsky: Othello says yes, Iago says no, and Shakespeare says nothing. But of course Shakespeare says no to Iago. *Polyphony* is only an image. And carnival means nothing any more if everything is called so. Bakhtin had granted that Dostoevsky sometimes takes sides.
+
+**A book does not answer.** Even when people speak with one another, often each speaks only for himself, said the philologist Mikhail Gasparov. A text cannot answer at all. Whoever thinks that he is speaking with it is looking into a mirror. One must not trust it, one must examine it. Sergei Bocharov, Bakhtin's literary executor, replied that his books are not really *about* Dostoevsky and Rabelais. He was a philosopher, and they were his material. ([Caryl Emerson](#emerson-2016) tells of this dispute.)
+
+**An author and his hero are not two people.** The hero cannot look back. So he is a poor example of how people see each other, thinks [Craig Brandist](#brandist-iep).
 
 ---
 
@@ -63,10 +67,10 @@ The "unfinalisability" of the self — the insistence that no person can be full
 - <span id="bakhtin-1965"></span>**Bakhtin, Mikhail** (1965). *Tvorchestvo Fransua Rable i narodnaya kul'tura srednevekov'ya i Renessansa*. Moscow: Khudozhestvennaya literatura. English: *Rabelais and His World*, tr. Hélène Iswolsky. Cambridge, MA: MIT Press, 1968.
 - <span id="bakhtin-1975"></span>**Bakhtin, Mikhail** (1975). *Voprosy literatury i estetiki*. Moscow: Khudozhestvennaya literatura. Quoted from *The Dialogic Imagination: Four Essays*, ed. Michael Holquist, tr. Caryl Emerson and Michael Holquist. Austin: University of Texas Press, 1981.
 - <span id="bakhtin-1979a"></span>**Bakhtin, Mikhail** (1979). "Avtor i geroi v esteticheskoi deyatel'nosti". In *Estetika slovesnogo tvorchestva*. Moscow: Iskusstvo. English: "Author and Hero in Aesthetic Activity", in [*Art and Answerability: Early Philosophical Essays*](https://doi.org/10.7560/704114), ed. Michael Holquist and Vadim Liapunov, tr. Vadim Liapunov. Austin: University of Texas Press, 1990.
-- <span id="bakhtin-1979b"></span>**Bakhtin, Mikhail** (1979). "Problema rechevykh zhanrov" (written 1952–53). In *Estetika slovesnogo tvorchestva*. Moscow: Iskusstvo. English: ["The Problem of Speech Genres"](https://doi.org/10.7560/720466-005), in *Speech Genres and Other Late Essays*, ed. Caryl Emerson and Michael Holquist, tr. Vern W. McGee, 60–102. Austin: University of Texas Press, 1986.
 - <span id="bakhtin-1986"></span>**Bakhtin, Mikhail** (1986). "K filosofii postupka" (written c. 1919–21). Moscow: Nauka. English: [*Toward a Philosophy of the Act*](https://doi.org/10.7560/765344), ed. Vadim Liapunov and Michael Holquist, tr. Vadim Liapunov. Austin: University of Texas Press, 1993.
-- <span id="medvedev-1928"></span>**[Medvedev, Pavel N.](https://en.wikipedia.org/wiki/Pavel_Medvedev_(scholar))** (1928). *Formal'nyi metod v literaturovedenii*. Leningrad: Priboi. English: *The Formal Method in Literary Scholarship: A Critical Introduction to Sociological Poetics*, tr. Albert J. Wehrle. Baltimore: Johns Hopkins University Press, 1978.
-- <span id="voloshinov-1929"></span>**[Voloshinov, Valentin N.](/positioning/persons/v/voloshinov/)** (1929). *Marksizm i filosofiya yazyka*. Leningrad: Priboi. English: *Marxism and the Philosophy of Language*, tr. Ladislav Matejka and I. R. Titunik. New York: Seminar Press, 1973.
+- <span id="brandist-iep"></span>**Brandist, Craig** (n.d.). [The Bakhtin Circle](https://iep.utm.edu/bakhtin-circle/). *Internet Encyclopedia of Philosophy*.
+- <span id="emerson-2016"></span>**[Emerson, Caryl](https://en.wikipedia.org/wiki/Caryl_Emerson)** (2016). [Creative ways of not liking Bakhtin: Lydia Ginzburg and Mikhail Gasparov](https://doi.org/10.1590/2176-457324391). *Bakhtiniana* 11(1).
+- <span id="wellek-1980"></span>**[Wellek, René](https://en.wikipedia.org/wiki/Ren%C3%A9_Wellek)** (1980). [Bakhtin's view of Dostoevsky: "polyphony" and "carnivalesque"](http://sites.utoronto.ca/tsq/DS/01/031.shtml). *Dostoevsky Studies* 1: 32–39.
 
 ---
 

@@ -28,7 +28,7 @@ Spencer's social application was laissez-faire: if nature produces fitness throu
 
 ## Late-19th-century Social Darwinism
 
-[William Graham Sumner](#sumner-1883), often cited as the most prominent American Social Darwinist, argued in *What Social Classes Owe to Each Other* (1883) that social inequality reflected natural differences in fitness, and that attempts to redistribute wealth impeded the natural sorting of the capable from the incapable. Sumner drew explicitly on Spencer and presented the case in evolutionary terms.
+[William Graham Sumner](#sumner-1883), often cited as the most prominent American Social Darwinist, argued in *What Social Classes Owe to Each Other* (1883) that the state can give to one only what it takes from another. The book names neither Spencer nor evolution. The evolutionary terms stand in essays: "The law of the survival of the fittest was not made by man and cannot be abrogated by man" ([1881](#sumner-1881)).
 
 The broader movement applied evolutionary vocabulary — "struggle for existence," "survival of the fittest," "natural selection" — to questions of poverty, race, empire, and social policy. The connection between biological evolution and these political arguments was not logically required — the inference from "this is how nature works" to "this is how society should be organised" involves additional premises that the biology does not supply — but it was made routinely, by figures who believed themselves to be reasoning scientifically.
 
@@ -73,6 +73,7 @@ Darwin did not advocate the political programmes that came to bear his name. He 
 - <span id="kevles-1985"></span>**[Kevles, Daniel J.](https://en.wikipedia.org/wiki/Daniel_Kevles)** (1985). *In the Name of Eugenics: Genetics and the Uses of Human Heredity*. New York: Alfred A. Knopf.
 - <span id="leonard-2016"></span>**[Leonard, Thomas C.](https://en.wikipedia.org/wiki/Thomas_C._Leonard)** (2016). [*Illiberal Reformers: Race, Eugenics, and American Economics in the Progressive Era*](https://doi.org/10.2307/j.ctvc77cqn). Princeton: Princeton University Press.
 - <span id="spencer-1864"></span>**[Spencer, Herbert](/positioning/persons/s/spencer/)** (1864–67). *The Principles of Biology*, [vol. 1](https://archive.org/details/b33954331_0001). London: Williams and Norgate.
+- <span id="sumner-1881"></span>**[Sumner, William Graham](/positioning/persons/s/sumner/)** (1881). Sociology. Reprinted in [*War and Other Essays*](https://archive.org/details/warotheressays00sumn), ed. Albert Galloway Keller. New Haven: Yale University Press, 1911.
 - <span id="sumner-1883"></span>**[Sumner, William Graham](/positioning/persons/s/sumner/)** (1883). [*What Social Classes Owe to Each Other*](https://archive.org/details/whatsocialclasse00sumnrich). New York: Harper & Brothers.
 
 ---

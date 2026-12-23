@@ -33,7 +33,7 @@ The field acquired its institutions in these decades: the annual *Gatherings in 
 
 ## The levels of semiosis
 
-Sebeok ordered the field by where in life the sign-process sits. *Endosemiotics*, or the vegetative level, covers sign-processes within the body and below the cell's surface — genetic translation, hormonal signalling, immune recognition, bacterial quorum sensing. *Zoosemiotics* covers the sign-behaviour of animals with nervous systems — the perceptual and communicative worlds Uexküll mapped. *Anthroposemiotics* covers the human, where language adds a further layer over the older sign-capacities rather than replacing them. The ordering carries the field's central claim in miniature: the human sits at the top of a tower whose foundations run down to the single cell.
+The field is often ordered by where in life the sign-process sits; Sebeok also names the signs of plants and of cells. *Endosemiotics*, or the vegetative level, covers sign-processes within the body and below the cell's surface — genetic translation, hormonal signalling, immune recognition. *Zoosemiotics* covers the sign-behaviour of animals with nervous systems — the perceptual and communicative worlds Uexküll mapped. *Anthroposemiotics* covers the human, where language adds a further layer over the older sign-capacities rather than replacing them. The ordering carries the field's central claim in miniature: the human sits at the top of a tower whose foundations run down to the single cell.
 
 ## The divided field
 

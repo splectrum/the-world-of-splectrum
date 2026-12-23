@@ -29,7 +29,7 @@ Research note, 2026-12-23, for `docs/positioning/persons/w/wong.md`. Target: 900
 
 ## 2. Life
 
-- Born and raised in Minneapolis [C, W6], the son of Chinese immigrants [C, W1, W2]. The year 1949 is in no source I opened [U].
+- Born and raised in Minneapolis [C, W6], the son of Chinese immigrants [C, W1, W2]. The year 1949: German National Library authority record, https://d-nb.info/gnd/172457076 [C, at the review].
 - BA Macalester College, 1971; PhD Princeton, 1977 [C, W7], with Gilbert Harman as his thesis adviser [C, W1].
 - Taught at Brandeis; now Susan Fox Beischer and George D. Beischer Professor of Philosophy at Duke. [C, W5]
 - *Moral Relativity* (1984), *Natural Moralities* (2006), *Moral Relativism and Pluralism* (2023). Co-editor with Kwong-loi Shun of *Confucian Ethics* (2004). A volume on his work with his replies: Xiao and Huang (eds), *Moral Relativism and Chinese Philosophy* (2014). [C, W5, W7]
@@ -76,7 +76,7 @@ The page's dilemma (limits too weak or too strong) has no named source. Drop, or
 ## 5. What other pages attribute to him
 
 - `subjects/e/ethics/close-affinity.md` l.30 and `ethics/index.md` l.47 lean on this page: check "derived", "floor" and the Williams sentence there once the page is done.
-- `persons/index.md`: same year of birth, 1949 [U].
+- `persons/index.md`: same year of birth, 1949 [C].
 - `persons/w/williams-b.md`: nothing about Wong.
 
 ## 6. References, ready to paste
@@ -90,7 +90,7 @@ Keep `wong-1984` and `wong-2006` as they are (DOIs confirmed or already in use).
 
 ## 7. Open checks and blocked sources
 
-- Year of birth: Library of Congress and VIAF blocked; the French and German library records give none. The title "(1949–)" needs a source or should go.
+- Year of birth: settled at the review, German National Library authority record.
 - *Natural Moralities* not opened; all of it through Gowans. The 2023 book only pp.1–10.
 - Date of the *3:16* interview: not given on the page; after 2016 from what it mentions.
 - The Xiao and Huang volume, with his replies to critics: not opened. The best next source.

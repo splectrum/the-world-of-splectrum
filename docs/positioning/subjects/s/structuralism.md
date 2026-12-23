@@ -28,7 +28,7 @@ Study the system, not the parts. A sign has no intrinsic content — it means wh
 
 **[Lucien Tesnière](https://en.wikipedia.org/wiki/Lucien_Tesni%C3%A8re)** carried structural analysis into syntax, separating the structural order of a sentence from its linear order in the spoken chain (see [below](#structural-order-and-linear-order)).
 
-**[Claude Lévi-Strauss](/positioning/persons/l/levi-strauss/)** applied structural analysis to anthropology. Myths across cultures share deep structures — binary oppositions (nature/culture, raw/cooked) that are transformed and recombined. Kinship systems follow structural rules beneath their surface variation. The human mind works in patterns.
+**[Claude Lévi-Strauss](/positioning/persons/l/levi-strauss/)** applied structural analysis to anthropology. On his account, myths across cultures share deep structures — binary oppositions (nature/culture, raw/cooked) that are transformed and recombined. Kinship systems follow structural rules beneath their surface variation. The human mind works in patterns.
 
 **[Roland Barthes](/positioning/persons/b/barthes/)** extended structuralism to cultural analysis — fashion, advertising, photography, narrative. Everything can be read as a sign system. [*Mythologies*](#barthes-1957) decoded the implicit meanings of everyday French culture.
 

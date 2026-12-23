@@ -87,7 +87,7 @@ Keep as on the page: `bannister-1979`, `hofstadter-1944`, `spencer-1873`, `sumne
 
 - <span id="bizumic-2014"></span>**Bizumic, Boris** (2014). [Who coined the concept of ethnocentrism? A brief report](https://doi.org/10.5964/jspp.v2i1.264). *Journal of Social and Political Psychology* 2(1): 3–10.
 - <span id="sumner-1881"></span>**Sumner, William Graham** (1881). Sociology. Reprinted in [*War and Other Essays*](https://archive.org/details/warotheressays00sumn), ed. Albert Galloway Keller. New Haven: Yale University Press, 1911.
-- <span id="sumner-1898"></span>**Sumner, William Graham** (1898). The conquest of the United States by Spain. Reprinted in [*War and Other Essays*](https://archive.org/details/warotheressays00sumn), ed. Albert Galloway Keller. New Haven: Yale University Press, 1911.
+- <span id="sumner-1899"></span>**Sumner, William Graham** (1899). The conquest of the United States by Spain. *Yale Law Journal* 8(4): 168–193. Reprinted in [*War and Other Essays*](https://archive.org/details/warotheressays00sumn), ed. Albert Galloway Keller. New Haven: Yale University Press, 1911.
 - <span id="sumner-1914"></span>**Sumner, William Graham** (1914). [*The Challenge of Facts and Other Essays*](https://archive.org/details/challengeoffacts00sumn), ed. Albert Galloway Keller. New Haven: Yale University Press.
 - <span id="ward-1884"></span>**[Ward, Lester F.](https://en.wikipedia.org/wiki/Lester_Frank_Ward)** (1884). Professor Sumner's social classes. *Man* 4(9). Reprinted in [*Glimpses of the Cosmos*](https://archive.org/details/glimpsesofcosmos03wardiala), vol. III: 301–305. New York: G. P. Putnam's Sons, 1913.
 

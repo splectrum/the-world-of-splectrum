@@ -24,7 +24,7 @@ The tradition is also unusual in being genuinely collective, and contested in it
 
 The Bakhtin Circle formed after the Revolution in the provincial towns of Nevel and Vitebsk and reassembled in Leningrad through the 1920s, an informal community of friends meeting to discuss philosophy, language, literature, and religion. Besides Bakhtin its members included the linguist and Marxist theorist [Valentin Voloshinov](/positioning/persons/v/voloshinov/) and the literary scholar Pavel Medvedev, along with the philosopher Matvei Kagan, the literary scholar Lev Pumpyansky, the musicologist Ivan Sollertinsky, and others. They shared a set of problems and a common cast of thought, and the works that came out of the Circle draw on that shared world even where they bear an individual name.
 
-The conditions were punishing. The Circle dispersed at the end of the 1920s as Soviet cultural life closed down: Bakhtin was arrested in 1928 and exiled to Kazakhstan; Medvedev was shot in the Great Terror in 1938; Voloshinov died of tuberculosis in 1936. The work survived in fragments, suppressed or unpublished for decades, and reached the world only after its authors were dead or silenced — which is part of why its transmission, and its attribution, are so tangled.
+The conditions were punishing. The Circle dispersed at the end of the 1920s as Soviet cultural life closed down: Bakhtin was arrested around the end of 1928 and exiled to Kazakhstan; Medvedev was shot in the Great Terror in 1938; Voloshinov died of tuberculosis in 1936. The work survived in fragments, suppressed or unpublished for decades, and became widely known only from the 1960s — which is part of why its transmission, and its attribution, are so tangled.
 
 ## The dialogic word
 

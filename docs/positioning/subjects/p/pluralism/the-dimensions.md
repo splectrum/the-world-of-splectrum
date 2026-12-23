@@ -39,7 +39,7 @@ Each dimension below reaches "many, none privileged" from its own concerns — m
 
 ## Value pluralism — *there are many incommensurable goods*
 
-**[Isaiah Berlin](/positioning/persons/b/berlin/)** — fundamental human values are irreducible and often in conflict. Liberty and equality, justice and mercy — they cannot be ranked on a single scale, and there is no harmonious resolution; practical wisdom navigates the tension without dissolving it. Berlin's incommensurability is a positive structural claim: some goods cannot be cashed out in each other's terms, and no meta-ranking resolves them. He spent much of his later career insisting the claim is not relativism — the plural values are objectively human, knowable, and finite in number.
+**[Isaiah Berlin](/positioning/persons/b/berlin/)** — fundamental human values are irreducible and often in conflict. Liberty and equality, justice and mercy — they cannot be ranked on a single scale, and there is no harmonious resolution; claims can be balanced and compromises reached, but the conflict remains. Berlin's incommensurability is a positive structural claim: some goods cannot be cashed out in each other's terms, and no meta-ranking resolves them. He spent much of his later career insisting the claim is not relativism — the plural values are objectively human, open to understanding from outside, and "not infinitely many".
 
 ## Political pluralism — *power is dispersed, plurality is constitutive*
 

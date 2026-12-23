@@ -1,73 +1,87 @@
 ---
 layout: default
-lastmod: 2026-06-28
+lastmod: 2026-12-23
 title: "Carl Gustav Jung (1875–1961)"
-description: "Carl Jung's analytical psychology: the collective unconscious and its archetypes, individuation, psychological types, and openness to myth and religion."
+description: "Carl Gustav Jung, psychologist: the stolen purse, what does not belong to me alone, the mask and the shadow, and the overcoat."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Jung
 
 # Carl Gustav Jung (1875–1961)
 
-[Carl Gustav Jung](https://en.wikipedia.org/wiki/Carl_Jung), the founder of analytical psychology, a depth psychology, was born in Kesswil, in north-eastern Switzerland, in 1875, the son of a Reformed pastor; the pastoral, theological background left a lasting mark — a lifelong tension between scientific empiricism and symbolic, spiritual inquiry. He took his medical degree at Basel and turned to psychiatry under [Eugen Bleuler](https://en.wikipedia.org/wiki/Eugen_Bleuler) at the Burghölzli clinic in Zürich, where his *word-association experiments* gave empirical grounding to the concept of the *complex*. From 1906 he was [Freud](/positioning/persons/f/freud/)'s close collaborator and designated heir, and the first president of the International Psychoanalytic Association (1910). The break came in 1912–13, over the libido and much else. There followed an intense, near-psychotic period Jung called his "confrontation with the unconscious," recorded in the visionary manuscript published posthumously as [*The Red Book*](#jung-2009). From the 1920s he worked as an independent theorist at Küsnacht and at his tower at Bollingen, travelled widely (Africa, the American Southwest, India), and turned his late work toward alchemy, religion, and synchronicity. His autobiography, [*Memories, Dreams, Reflections*](#jung-1962) (1962), blends life and theory. He died in Zürich in 1961.
+[Carl Gustav Jung](https://www.encyclopedia.com/people/medicine/psychology-and-psychiatry-biographies/carl-gustav-jung) was born in Kesswil on Lake Constance in 1875, the son of a clergyman. He studied medicine in Basel and became an assistant at the Burghölzli, the mental hospital in Zurich. For some years he worked closely with [Sigmund Freud](/positioning/persons/f/freud/). In 1912 he published a book in which he went another way ([1912](#jung-1912)). For Freud the drive in us was sexual. For Jung it was the energy of life as a whole. After this he had his own practice, travelled to Africa and to the Pueblo Indians, and from 1933 taught in Zurich as well. He died in 1961 in Küsnacht on the lake.
 
 ---
 
-## Key concepts
+## The stolen purse
 
-**The complex.** A *feeling-toned complex* is a cluster of ideas, images, and affects gathered around a charged emotional core, largely unconscious but pulling on conscious life. Jung discovered and mapped complexes empirically through the word-association test (delayed or disturbed responses marking where a complex lies), and the concept was his earliest durable contribution.
+In a hospital a purse has been stolen, made of red leather, out of a cupboard. Three nurses are tested. Jung reads out words to each of them. She is to say straight away what comes into her head, and he measures how long it takes. Most of the words have nothing to do with it. But among them are *cupboard*, *key*, *banknote* and *dark red*. With one nurse it takes much longer just at these words. That evening she confesses ([lecture of 1909](#jung-1917)).
 
-**The collective unconscious.** [Jung](#jung-1928) divided the unconscious in two: a *personal unconscious* of forgotten or repressed individual material, and — his defining and most contested idea — a *collective unconscious*, a transpersonal layer inherited by all humans, the common source of recurring symbol and myth. This layer has no parallel in Freud and marks Jung's deepest departure from him.
-
-**Archetypes.** The structuring forms residing in the collective unconscious — innate, universal patterns for image and behaviour. The archetype *as such* is never directly known; what appears are *archetypal images* in dream, myth, and religious symbol. Among those [Jung](#jung-1959) named: the **Self** (wholeness, the centre and totality of the psyche), the **Shadow** (the rejected, inferior side of the ego), the **Anima / Animus** (the contrasexual inner figure), the **Persona** (the social mask), and figures such as the Wise Old Man, the Great Mother, and the Trickster. The form is universal; its content varies by culture and person — a distinction often lost in popular use.
-
-**Individuation.** The central life-process: becoming whole by integrating conscious and unconscious toward the Self as the organising centre of the entire psyche. It is not individualism but the realisation of the unique whole one can become — recognising the shadow, coming to terms with the anima or animus, loosening identification with the persona — and Jung saw it as intensifying in the second half of life.
-
-**Psychological types.** In [*Psychological Types*](#jung-1921) (1921) Jung set out a typology on two axes: the *attitude* of **introversion** or **extraversion** (energy turned inward or outward), and four *functions* — **thinking** and **feeling** (the rational pair), **sensation** and **intuition** (the irrational pair) — each person led by a dominant function shadowed by its weaker opposite. The model had an enormous popular afterlife; the Myers–Briggs Type Indicator was derived from it by others after his death.
-
-**Dreams, symbols, and amplification.** Jung read dreams as *prospective* — compensating the one-sidedness of consciousness and pointing toward wholeness — rather than as disguised wish. His interpretive method was *amplification*, expanding a dream image through myth and parallel symbolism, rather than tracing chains of personal association. The symbol, for Jung, bridges conscious and unconscious and is not reducible to a single fixed meaning.
-
-**Synchronicity.** A late and highly speculative idea: *meaningful acausal connection*, where events causally unrelated coincide in a way charged with significance. Jung developed it in dialogue with the physicist [Wolfgang Pauli](#jung-1952b), with whom he co-authored *The Interpretation of Nature and the Psyche* (1952).
-
-**Religion and alchemy.** Jung held the psyche to be religious in tendency, reading the God-image as an expression of the Self and treating religion and myth as autonomous productions of the unconscious rather than mere symptom. He [read alchemical texts](#jung-1944) as projections of the individuation process — the *coniunctio*, the union of opposites, as its central image — and engaged Gnosticism and Eastern thought; [*Answer to Job*](#jung-1952a) (1952) is his most radical statement on the God-image and its shadow.
+So one can come upon something that somebody does not want to say, and even upon something that he does not know himself. Memories and thoughts that hang together round one feeling Jung calls a *complex*.
 
 ---
 
-## Reach beyond psychology
+## What does not belong to me alone
 
-Jung's influence is widest outside clinical psychology, in the study of myth, religion, and the imagination. His archetypal framework shaped [Joseph Campbell](https://en.wikipedia.org/wiki/Joseph_Campbell)'s "hero's journey" and, through it, popular narrative theory; it informed [Northrop Frye](https://en.wikipedia.org/wiki/Northrop_Frye)'s archetypal literary criticism. His conviction that religious and mythic symbols are meaningful in their own right shaped the comparative religionist [Mircea Eliade](https://en.wikipedia.org/wiki/Mircea_Eliade) and the circle of the Eranos conferences. His view of the unconscious as creative rather than merely repressed opened space for treating the imagination as central to psychological life, and his correspondence with Bill W. fed the spiritual dimension of the Alcoholics Anonymous programme.
+A patient in the hospital said that the sun had a tail that stood upright. When he moved his head, the tail moved too. This was where the wind came from. Later Jung read in an old text of the cult of Mithras that a tube hangs down from the sun, and that from it comes the wind. How does one man come upon what others thought long ago ([1912](#jung-1912))?
 
----
+There is much in me that I have forgotten or do not want to know. This belongs to me. But under it, says Jung, there is something that belongs to everybody. It is the *collective unconscious*. We do not inherit ideas in it. We inherit only the possibility of having such ideas ([1917](#jung-1917)).
 
-## Jung and philosophy
-
-Jung was not a philosopher, but his work touches several traditions. His archetypes have been compared to [Kant](/positioning/persons/k/kant/)'s categories — universal conditions of experience rather than its contents — though Jung did not press the parallel himself. He read [Schopenhauer](/positioning/persons/s/schopenhauer/) deeply, whose blind universal Will beneath individual consciousness prefigures the collective unconscious, and he lectured at length on [Nietzsche](/positioning/persons/n/nietzsche/)'s *Zarathustra* while criticising its extreme individualism. He stood within the German Romantic and *Naturphilosophie* current on the unconscious (Carus, von Hartmann), which treated it as a generative force rather than a mere absence of consciousness. Academic philosophy has generally read him in the philosophy of mind, aesthetics, and philosophy of religion rather than counting him a major figure.
+These old patterns he later called *archetypes*. One never sees them themselves. One sees only pictures in which they show themselves. With a word of [Immanuel Kant](/positioning/persons/k/kant/)'s he called what lies behind them a *noumenon* ([1921](#jung-1921)).
 
 ---
 
-## Lifetime conflicts
+## The mask and the shadow
 
-The break with Freud, in 1912–13, was the defining rupture of Jung's career, and theoretical as much as personal. Jung rejected Freud's equation of libido with sexual energy, holding it to be psychic energy in general; he resisted the reduction of dream and symptom to past sexual cause, favouring a *prospective* reading oriented toward growth; and he refused Freud's dismissal of religion as neurosis, treating the spiritual as a real and autonomous dimension of the psyche. Freud's openness to him as heir came with an expectation of discipleship that Jung experienced as a constraint on his independence; Freud experienced Jung's departures as betrayal. Out of the break Jung built analytical psychology as a separate tradition, founding the C.G. Jung Institute in Zürich in 1948. The schools that grew from his work after him belong to the wider history of that tradition rather than to his own biography. [*Wandlungen und Symbole der Libido*](#jung-1912) (1912; later revised as *Symbols of Transformation*), on libido as general psychic energy, was the book that broke with Freud.
+*Persona* was the word for the mask of an actor. We too play a part. One easily thinks that this is oneself. But most of it is what the others expect ([1917](#jung-1917)).
+
+And there is what one does not want to be. This is the *shadow*. There is not only bad in it. Somebody believes that it is selfish to stand up for oneself. So he lets others push him around, and is full of anger underneath. Both his strength and his anger then belong to the shadow (the example is given by the [Society of Analytical Psychology](https://www.thesap.org.uk/articles-on-jungian-psychology-2/about-analysis-and-therapy/the-shadow/)).
+
+To become oneself is a long road. One must take off the mask, and one must not be carried away by the old pictures either. Jung calls this [*individuation*](https://www.thesap.org.uk/articles-on-jungian-psychology-2/about-analysis-and-therapy/individuation/). The *self* is the whole that comes of it. The *I* is only the middle of what one knows of oneself.
 
 ---
 
-## Contested questions
+## With or without an overcoat
 
-Jung's corpus carries several genuine controversies. The **collective unconscious and archetypes** resist empirical test and operationalisation, and mainstream psychology has largely left them aside as metaphysical; defenders read them as heuristically valuable and point to indirect support from evolutionary thinking, and the dispute is unresolved. His **conduct during the Nazi period** is the gravest: he accepted the presidency of the General Medical Society for Psychotherapy under its Nazi-era reorganisation in 1933 and published statements distinguishing "Jewish" from "Germanic" psychology, language echoing racial ideology — facts that are documented; against them stand his help to Jewish refugees, his Jewish patients and colleagues, and his own denials, and the charge of antisemitism remains genuinely contested rather than settled either way. His early intimacy with his patient **Sabina Spielrein** — later a significant analyst in her own right — was a boundary violation by modern standards. His late engagement with **synchronicity, alchemy, and the paranormal** has been read by critics as shading from psychology into mysticism or pseudoscience, and by defenders as hermeneutics rather than empirical claim. The posthumous publication of [*The Red Book*](#jung-2009) (2009) sharpened all of this, reopening the question of whether his psychology is best read as science, interpretation, or visionary practice.
+It is cold outside. One man puts on his overcoat because it is cold. Another leaves it at home because he wants to harden himself. One man admires the new tenor because everybody admires him. Another thinks that this does not yet prove him good. The one goes by what is outside. The other puts something of his own in between. Jung calls the first *extraverted* and the second *introverted* ([*Psychological Types*](#jung-1921), 1921).
+
+And we have four ways of dealing with the world: thinking and feeling, sensation and intuition. In each of us one of them leads, a second helps, and the others remain behind. But pure types are rare. The types are like a picture in which many faces have been laid on top of one another.
+
+---
+
+## What one leaves out comes back
+
+A printer had worked his way up in twenty years. He had a large firm, and he lived for nothing else. Then he remembered that as a child he had liked to draw. He could have drawn for pleasure. But he put it into his business, and printed as he had liked it as a child. After a few years the firm was ruined ([1921](#jung-1921)).
+
+If one lives in too one-sided a way, the other side makes itself felt. The unconscious keeps the balance. It does this in dreams too.
+
+A woman dreamed that she wanted to go through a stream. There was a crab in it that seized her by the foot. For years she had been living in constant quarrels with a friend. One can ask where the dream comes from. Then the crab is the friend, and before that it was her mother. But one can also ask where it is leading. Then the crab is something in herself, and it will not let her get across. Only with this, thinks Jung, can she begin to do something ([1917](#jung-1917)).
+
+**The beetle.** A patient was telling him a dream of a golden beetle. Then something knocked at the window. Jung opened it, and in flew a rose-chafer. The one had not brought about the other, and yet they belonged together. For this he had the word *synchronicity*. He published on it together with the physicist [Wolfgang Pauli](/positioning/persons/p/pauli/) ([1952](#jung-1952b)).
+
+---
+
+## Critics
+
+**What is it that drives us?** In place of the sexual drive Jung put an abstract idea that remains a riddle to fools and wise alike, wrote [Freud](/positioning/persons/f/freud/) ([1914](#freud-1914)). Nor does one gain anything by a collective unconscious ([1939](#freud-1939)). What is unconscious is common to all people anyway. He too thought that something from the earliest times is inherited.
+
+**Could he have read it?** The text about the tube at the sun had been printed in 1903 already, and not only in 1910, as Jung had believed. [Richard Noll](#noll-1994) (1994) drew attention to this. Others answer that the patient was already in an institution then. [Ronald Huggins](#huggins-2021) (2021) looked at the files again. It had been no vision. The man used to screw up his eyes at the sun, so that the light grew long.
+
+**Archetypes that nobody can define.** Jung's followers do not agree on what an archetype is, writes one of them, [Christian Roesler](#roesler-2025) (2025). And the religions of the peoples do not resemble one another as much as Jung thought. Where they do, people have travelled and told one another things. What is inborn is that we can enter into relationships.
 
 ---
 
 ## References
 
+- <span id="freud-1914"></span>**[Freud, Sigmund](/positioning/persons/f/freud/)** (1914). Zur Geschichte der psychoanalytischen Bewegung. *Jahrbuch der Psychoanalyse* 6. English: [*The History of the Psychoanalytic Movement*](https://psychclassics.yorku.ca/Freud/History/), tr. A. A. Brill, 1917.
+- <span id="freud-1939"></span>**[Freud, Sigmund](/positioning/persons/f/freud/)** (1939). *Der Mann Moses und die monotheistische Religion*. Amsterdam: Allert de Lange. English: *Moses and Monotheism*.
+- <span id="huggins-2021"></span>**Huggins, Ronald V.** (2021). [C. G. Jung, J. J. Honegger, and the case of Emil Schwyzer (the 'solar phallus' man)](https://doi.org/10.32724/phanes.2021.huggins). *Phanês* 4: 82–151.
 - <span id="jung-1912"></span>**Jung, C. G.** (1912). *Wandlungen und Symbole der Libido*. Leipzig and Vienna: Franz Deuticke. English: [*Psychology of the Unconscious*](https://www.gutenberg.org/ebooks/65903), tr. [Beatrice M. Hinkle](https://en.wikipedia.org/wiki/Beatrice_M._Hinkle). New York: Moffat, Yard, 1916. Revised as *Symbols of Transformation* (Collected Works, vol. 5).
+- <span id="jung-1917"></span>**Jung, C. G.** (1917). [*Collected Papers on Analytical Psychology*](https://www.gutenberg.org/ebooks/48225), ed. Constance E. Long, 2nd ed. London: Baillière, Tindall and Cox. With "The association method" (1909) and "The psychology of the unconscious processes" (1917).
 - <span id="jung-1921"></span>**Jung, C. G.** (1921). [*Psychologische Typen*](https://www.gutenberg.org/ebooks/61543). Zürich: Rascher. English: *Psychological Types*, tr. H. Godwin Baynes. London: Kegan Paul, 1923.
-- <span id="jung-1928"></span>**Jung, C. G.** (1928). *Two Essays on Analytical Psychology*, tr. H. G. and C. F. Baynes. London: Baillière, Tindall and Cox.
-- <span id="jung-1944"></span>**Jung, C. G.** (1944). *Psychologie und Alchemie*. Zürich: Rascher. English: *Psychology and Alchemy*, tr. R. F. C. Hull (Collected Works, vol. 12), 1953.
-- <span id="jung-1952a"></span>**Jung, C. G.** (1952). *Antwort auf Hiob*. Zürich: Rascher. English: *Answer to Job*, tr. R. F. C. Hull. London: Routledge & Kegan Paul, 1954.
 - <span id="jung-1952b"></span>**Jung, C. G.** and [Wolfgang Pauli](/positioning/persons/p/pauli/) (1952). *Naturerklärung und Psyche*. Zürich: Rascher. With Jung's "Synchronicity: an acausal connecting principle". English: *The Interpretation of Nature and the Psyche*, tr. R. F. C. Hull and Priscilla Silz. New York: Pantheon Books, 1955.
-- <span id="jung-1959"></span>**Jung, C. G.** (1959). *The Archetypes and the Collective Unconscious*, tr. R. F. C. Hull (Collected Works, vol. 9, part I). New York: Pantheon Books.
-- <span id="jung-1962"></span>**Jung, C. G.** (1962). *Erinnerungen, Träume, Gedanken*, recorded and ed. [Aniela Jaffé](https://en.wikipedia.org/wiki/Aniela_Jaff%C3%A9). Zürich: Rascher. English: *Memories, Dreams, Reflections*, tr. Richard and Clara Winston. New York: Pantheon Books, 1963.
-- <span id="jung-2009"></span>**Jung, C. G.** (2009). *The Red Book: Liber Novus*, ed. [Sonu Shamdasani](https://en.wikipedia.org/wiki/Sonu_Shamdasani), tr. Mark Kyburz, John Peck and Sonu Shamdasani. New York: W. W. Norton.
+- <span id="noll-1994"></span>**[Noll, Richard](https://en.wikipedia.org/wiki/Richard_Noll)** (1994). *The Jung Cult: Origins of a Charismatic Movement*. Princeton: Princeton University Press.
+- <span id="roesler-2025"></span>**Roesler, Christian** (2025). [The process of transformation: the core of analytical psychology and how it can be investigated](https://doi.org/10.1111/1468-5922.13095). *Journal of Analytical Psychology* 70(3): 355–373.
 
 ---
 

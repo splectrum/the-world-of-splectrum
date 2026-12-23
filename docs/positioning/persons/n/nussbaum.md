@@ -1,72 +1,77 @@
 ---
 layout: default
-lastmod: 2026-06-13
+lastmod: 2026-12-23
 title: "Martha Nussbaum (1947–)"
-description: "American philosopher: the capabilities approach and central human capabilities, emotions as judgments, the fragility of goodness, and human development."
+description: "Martha Nussbaum, philosopher: good people can be broken like a vine, feelings are judgements, and a list of what everybody should be able to do."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Nussbaum
 
 # Martha Nussbaum (1947–)
 
-Martha Nussbaum, the philosopher of the capabilities approach and [*The Fragility of Goodness*](#nussbaum-1986), was born in New York in 1947. She studied theatre and classics at New York University, then philosophy at Harvard, where she was among the first women admitted to the programme. Her doctoral work on [Aristotle](/positioning/persons/a/aristotle/)'s *De Motu Animalium* launched a career that has moved between classical philosophy, [ethics](/positioning/subjects/e/ethics/), political theory, law, and development economics.
-
-She taught at Harvard, Brown, and Oxford before joining the University of Chicago in 1995, with appointments in philosophy, law, and divinity. She has written on disability rights, animal rights, LGBTQ rights, religious liberty, and the role of emotions in law and public policy.
+[Martha Nussbaum](https://www.law.uchicago.edu/faculty/nussbaum) was born in New York in 1947. She left college to act in Greek tragedies. Then she no longer wanted to act in them but to write about them. In 1975 she took her doctorate at Harvard with a work on [Aristotle](/positioning/persons/a/aristotle/). She taught there and at Brown. At an institute of the United Nations in Helsinki she worked with [Amartya Sen](/positioning/persons/s/sen/) on what development is. Since 1995 she has been teaching law and philosophy in Chicago.
 
 ---
 
-## The capabilities approach
+## Like a vine
 
-Nussbaum's project bridges moral philosophy, political theory, and classical scholarship around a single question: what does a life worthy of human dignity require? Her answer, the [capabilities approach](https://plato.stanford.edu/entries/capability-approach/), builds on and departs from [Sen](/positioning/persons/s/sen/)'s. Like Sen, she evaluates political arrangements by the capabilities they provide — the real freedoms people have to function in ways that constitute a worthy human life. Unlike Sen, she specifies a list of ten central human capabilities that any just political order must secure for its citizens:
+A vine needs a good stock. But it also needs mild weather and people who look after it. A good person is like this too, says the poet Pindar. Nussbaum begins her first famous book with it ([*The Fragility of Goodness*](#nussbaum-1986), 1986). One can do everything right, and yet it can go wrong. The followers of [Immanuel Kant](/positioning/persons/k/kant/) think that what matters most can be touched by no misfortune. She thinks that what is beautiful in people has to do with their being vulnerable. A plant is not a gem.
 
-1. Life — being able to live to the end of a human life of normal length
-2. Bodily health — adequate nourishment, shelter, health
-3. Bodily integrity — freedom of movement, security against assault
-4. Senses, imagination, and thought — education, expression, religious practice
-5. Emotions — attachment, love, grief, justified anger
-6. Practical reason — forming a conception of the good and planning one's life
-7. Affiliation — living with and toward others, having the social bases of self-respect
-8. Other species — living with concern for animals, plants, the natural world
-9. Play — laughing, playing, enjoying recreation
-10. Control over one's environment — political participation, property rights, equal employment
+The Greek tragedies show it. Agamemnon must sacrifice his daughter or leave his army in the lurch. Whatever he does, it is wrong. Perhaps he chooses the better of the two. But he may not think that everything is all right now.
 
-The list is offered as a minimum threshold — each capability must be secured above a baseline for a life to count as fully human. A political order that fails to provide them falls below the threshold of justice regardless of its other virtues. The capabilities are plural and irreducible: they cannot be traded against each other (more wealth does not compensate for the loss of political participation). They are also architectonic — practical reason and affiliation organise and pervade all the others. [*Women and Human Development*](#nussbaum-2000) (2000) applies the capabilities approach to gender justice; [*Creating Capabilities*](#nussbaum-2011) (2011) is a statement of the approach.
+It need not be so terrible. My child is acting in the school play, and I have a meeting. I can go only to one of them. And in both cases I have neglected something that matters ([in a conversation with Bill Moyers](#moyers-1988), 1988).
+
+Hecuba gave her child to a friend, and he killed it. After this she can trust nobody any more. To be good one must be open, and whoever is open can be destroyed. So one can also ask how a society could be arranged in such a way that this happens to people less often. The Greeks compared a political leader to a gardener, she says: he has to look after the plant.
 
 ---
 
-## Emotions as judgments
+## Feelings are thoughts
 
-[*Upheavals of Thought: The Intelligence of Emotions*](#nussbaum-2001) (2001) argues that emotions are not blind forces opposing reason but cognitive appraisals — judgments about the world that involve beliefs about value. Grief is a judgment that something valuable has been lost. Fear is a judgment that something threatening is near. Anger is a judgment that a wrong has been done. The emotions are intelligent: they track what matters to the person, and they can be more or less accurate, more or less appropriate.
+In Proust the Baron de Charlus falls in love, and at once his mind is like a mountain range where before it was flat. What has happened? No blind force has come over him, says Nussbaum. He *thinks* something: that this person matters to him, and that he does not have him in his power ([*Upheavals of Thought*](#nussbaum-2001), 2001).
 
-This is a neo-Stoic position (the Stoics treated emotions as judgments — false ones, to be eliminated) with a crucial revision: Nussbaum argues the Stoics were right that emotions are judgments but wrong that they should be eliminated. The vulnerability that emotions reveal — our dependence on things outside our control — is a constitutive feature of a good human life, not a defect to be overcome. [*The Fragility of Goodness*](#nussbaum-1986) (1986) makes the argument through Greek tragedy and Aristotle: the good life is exposed to fortune, and that exposure is part of what makes it good. [*Love's Knowledge*](#nussbaum-1990) (1990) takes up literature, emotions, and moral philosophy.
+This is how it is with feelings. Whoever grieves for his mother judges that somebody has gone who was important for his life. So a feeling is a judgement about what has worth for me. It belongs to reason, though it is a disorderly part of it. That is why ethics cannot do without it, nor without novels. And like any other judgement it can be wrong.
 
----
+The Stoics had already thought so. But they wanted to root the feelings out. This she does not want.
 
-## Political liberalism and human development
-
-Nussbaum positions the capabilities approach within the tradition of political liberalism — specifically, as a form of "political, not metaphysical" theory (following [Rawls's](#rawls-1985) formulation). The list of capabilities is offered not as a comprehensive doctrine of the good life but as a political conception that citizens with different comprehensive views can endorse for their own reasons. The threshold is a floor, not a ceiling — above it, citizens are free to pursue their own conceptions of the good. [*Frontiers of Justice*](#nussbaum-2006) (2006) extends justice beyond the social contract, to disability, nationality, and species membership.
-
-With [Sen](#nussbaum-1993) she worked at WIDER (United Nations University) and co-edited [*The Quality of Life*](#nussbaum-1993) (1993), and she was founding president of the Human Development and Capability Association. The human development approach measures development not by GDP but by what people are able to do and be — education, health, political participation, gender equality. It entered UN policy through the Human Development Reports and the Human Development Index, launched at the United Nations Development Programme by [Mahbub ul Haq](https://en.wikipedia.org/wiki/Mahbub_ul_Haq) in 1990 on the basis of Sen's capability work.
+**Anger.** Somebody has done something to me, and I want him to suffer for it. But this does not bring back what I have lost. So the wish for revenge makes no sense, she says ([2016](#nussbaum-2016)). Only one thing in anger is of use, the thought that this must not happen again. Her example is Nelson Mandela, who learned the language of his guards in prison.
 
 ---
 
-## Where Nussbaum stops
+## What can people really do?
 
-Nussbaum argues the list is universal — it applies across cultures, not just to Western liberal democracies — and that it can be endorsed from within different religious and philosophical traditions. Critics have challenged both claims: the list reflects specifically Western, liberal, and Aristotelian commitments (practical reason and affiliation as architectonic, individual capabilities as the unit of analysis), and the claim to cross-cultural endorsement may understate the depth of disagreement about what a worthy life requires. Sen has resisted a definite list, arguing that the list should emerge from democratic deliberation, not from philosophical specification — any fixed list risks imposing one conception of the good. Nussbaum accepts the cost of substantive commitment in exchange for a framework that can ground actual constitutional provisions.
+A woman has the right to vote. But if she leaves the house she is threatened with blows. Has she this right? Somebody sits in a wheelchair, and there are no ramps. What he lacks does not lie only in his legs.
+
+So one must ask what people "are actually able to do and to be" ([2003](#nussbaum-2003)). Sen had put the question in this way, and called what people can do and be their *capabilities*. She goes further and draws up a list. To live and to be healthy; to be safe from violence; to use one's senses and one's thoughts; to have feelings; to plan one's own life; to belong with others and be respected; to live with animals and plants; to play; to have a say in politics, to own things and to look for work. There are ten things. If a society does not give everybody enough of each of them, it is not quite just, however rich it may be. And one cannot make up for one of them with another.
+
+Why a list? Sen speaks of freedom. But there are freedoms that take away the freedom of others. If factories may poison the air, others no longer have clean air. Some freedoms are important, others are not. Somebody must say which.
+
+She leaves room all the same. The list can be changed, and each country can fill it in in its own way. And nobody has to *do* what he can do. Somebody who fasts is not somebody who is starving.
+
+**Those who are not equal.** A state is often imagined as a contract among people who are about equally strong and need nobody. But we all begin as helpless children, and many need others all their lives. One may not think of them only afterwards ([*Frontiers of Justice*](#nussbaum-2006), 2006).
+
+---
+
+## Critics
+
+**Whose list is it?** After years of conversations in other cultures, above all in India, there was still much the same on it as at the beginning, objected [Susan Moller Okin](#okin-2003) (2003). Nussbaum [replied](#nussbaum-2004) that one must keep two things apart. To give reasons for the list is a philosopher's work. What is done with it is for the people themselves to decide. ([Thomas Wells](#wells-iep) tells of both.) Sen himself does not want a fixed list.
+
+**I know, and I am afraid.** Somebody knows that flying is safe, and is afraid all the same. How can fear be a judgement, then? One can judge two things at once that contradict each other, she says. Others think that this is not what is going on in a person who is afraid. They say that the word *judgement* is being stretched too far here ([Andrea Scarantino and Ronald de Sousa](#scarantino-2018)).
 
 ---
 
 ## References
 
+- <span id="moyers-1988"></span>**Moyers, Bill** (1988). [Martha Nussbaum: applying the lessons of ancient Greece](https://billmoyers.com/content/martha-nussbaum/). Interview. *A World of Ideas*, 16 November 1988.
 - <span id="nussbaum-1986"></span>**Nussbaum, Martha C.** (1986). *The Fragility of Goodness: Luck and Ethics in Greek Tragedy and Philosophy*. Cambridge: Cambridge University Press (linked: [the revised edition](https://doi.org/10.1017/CBO9780511817915), 2001).
-- <span id="nussbaum-1990"></span>**Nussbaum, Martha C.** (1990). [*Love's Knowledge: Essays on Philosophy and Literature*](https://doi.org/10.1093/oso/9780195074857.001.0001). New York: Oxford University Press.
-- <span id="nussbaum-1993"></span>**Nussbaum, Martha C.** and [Amartya Sen](/positioning/persons/s/sen/) (eds) (1993). [*The Quality of Life*](https://doi.org/10.1093/0198287976.001.0001). Oxford: Clarendon Press.
-- <span id="nussbaum-2000"></span>**Nussbaum, Martha C.** (2000). [*Women and Human Development: The Capabilities Approach*](https://doi.org/10.1017/CBO9780511841286). Cambridge: Cambridge University Press.
 - <span id="nussbaum-2001"></span>**Nussbaum, Martha C.** (2001). [*Upheavals of Thought: The Intelligence of Emotions*](https://doi.org/10.1017/CBO9780511840715). Cambridge: Cambridge University Press.
+- <span id="nussbaum-2003"></span>**Nussbaum, Martha C.** (2003). [Capabilities as fundamental entitlements: Sen and social justice](https://doi.org/10.1080/1354570022000077926). *Feminist Economics* 9(2–3): 33–59.
+- <span id="nussbaum-2004"></span>**Nussbaum, Martha C.** (2004). [On hearing women's voices: a reply to Susan Okin](https://doi.org/10.1111/j.1088-4963.2004.00011.x). *Philosophy and Public Affairs* 32(2): 193–205.
 - <span id="nussbaum-2006"></span>**Nussbaum, Martha C.** (2006). [*Frontiers of Justice: Disability, Nationality, Species Membership*](https://doi.org/10.2307/j.ctv1c7zftw). Cambridge, MA: Belknap Press of Harvard University Press.
-- <span id="nussbaum-2011"></span>**Nussbaum, Martha C.** (2011). [*Creating Capabilities: The Human Development Approach*](https://doi.org/10.4159/harvard.9780674061200). Cambridge, MA: Belknap Press of Harvard University Press.
-- <span id="rawls-1985"></span>**[Rawls, John](/positioning/persons/r/rawls/)** (1985). Justice as fairness: political not metaphysical. *Philosophy and Public Affairs* 14(3): 223–251.
+- <span id="nussbaum-2016"></span>**Nussbaum, Martha C.** (2016). [Beyond anger](https://aeon.co/essays/there-s-no-emotion-we-ought-to-think-harder-about-than-anger). *Aeon*, 26 July 2016.
+- <span id="okin-2003"></span>**[Okin, Susan Moller](https://en.wikipedia.org/wiki/Susan_Moller_Okin)** (2003). [Poverty, well-being, and gender: what counts, who's heard?](https://doi.org/10.1111/j.1088-4963.2003.00280.x) *Philosophy and Public Affairs* 31(3): 280–316.
+- <span id="scarantino-2018"></span>**Scarantino, Andrea** and Ronald de Sousa (2018). [Emotion](https://plato.stanford.edu/entries/emotion/). *Stanford Encyclopedia of Philosophy*.
+- <span id="wells-iep"></span>**Wells, Thomas**. [Sen's capability approach](https://iep.utm.edu/sen-cap/). *Internet Encyclopedia of Philosophy*.
 
 ---
 
-See also: [Political philosophy](/positioning/subjects/p/political-philosophy/)
+See also: [Ethics](/positioning/subjects/e/ethics/) · [Political philosophy](/positioning/subjects/p/political-philosophy/)

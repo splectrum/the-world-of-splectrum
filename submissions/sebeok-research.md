@@ -86,7 +86,7 @@ External link: https://en.wikipedia.org/wiki/Thomas_Sebeok (the page's present l
 Keep: `sebeok-1972`, `-1986`, `-2000`.
 
 - <span id="barbieri-codebiology"></span>**[Barbieri, Marcello](https://en.wikipedia.org/wiki/Marcello_Barbieri)** (n.d.). [A brief history of code biology](https://www.codebiology.org/brief-history.html). International Society of Code Biology.
-- <span id="new-yorker-1980"></span>***The New Yorker*** (1980). [Conference](https://www.newyorker.com/magazine/1980/05/26/conference-6). 26 May.
+- <span id="jonas-g-1980"></span>**Jonas, Gerald** (1980). [Conference](https://www.newyorker.com/magazine/1980/05/26/conference-6). *The New Yorker*, 26 May.
 - <span id="sebeok-1984"></span>**Sebeok, Thomas A.** (1984). [*Communication Measures to Bridge Ten Millennia*](https://doi.org/10.2172/6705990). Columbus, OH: Office of Nuclear Waste Isolation, Battelle Memorial Institute.
 - <span id="sebeok-1991"></span>**Sebeok, Thomas A.** (1991). [*A Sign Is Just a Sign*](https://publish.iupress.indiana.edu/projects/a-sign-is-just-a-sign). Bloomington: Indiana University Press.
 - <span id="sebeok-1998"></span>**Sebeok, Thomas A.** (1998). [The Estonian connection](https://web.archive.org/web/20070610011251/http://www.ut.ee/SOSE/sss/articles/sebeok_26.htm). *Sign Systems Studies* 26: 20–41.

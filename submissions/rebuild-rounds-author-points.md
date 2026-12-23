@@ -85,3 +85,11 @@ Lines on seed, ring and glossary pages that a rebuilt person page and its source
 45. **Post 2026-08-04 (Renouvier and James).** Five small points: "sustaining of a thought" is in James's wording, not Renouvier's; James had finished the first part of the second *Essai*, not all of it; the certainty quotation differs from Boas's version, now on the page; "autumn of 1903", where he died on 1 September; "private income" and "corresponded for thirty years" are without a source.
 46. ***The counter-current*, l.118–120.** Three quotations from Rancière's *The Politics of Aesthetics* were not found in any open source. They need the book.
 47. **`core-values.md`, l.86.** "Field of creative potential", near Deleuze, is a gloss and not his phrase.
+
+## From batch thirteen (society, culture and signs)
+
+48. **Seed, *Interrelational pluralism*, l.30.** Connolly's "too much priority to past political settlements" is his publisher's blurb, not his own sentence.
+49. **`core-values.md`, l.38–40.** Bakhtin's outsideness is used there for privacy. In the sources it says the reverse: others see of me what I cannot see myself.
+50. **Ring, *Dialogism, pragmatism, deconstruction, cybernetics*, l.16.** Heteroglossia (many languages within one) runs together with the two voices in a single utterance.
+51. **Ethics ring, l.30.** "Floor", twice, of Wong: not his word. His limits come from human nature and from what morality is for.
+52. **Post 2026-08-20 (The crooked timber).** "First unconverted Jew" at All Souls: the Stanford Encyclopedia has "first Jew". "Practical wisdom" was not found as Berlin's term.

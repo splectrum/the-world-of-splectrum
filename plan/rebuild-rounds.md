@@ -14,7 +14,6 @@ Page rebuilds for the pages the review of 2026-12-24 rates substantial. Jules (2
 
 | Batch | Topic | Pages |
 |---|---|---|
-| 13 | Society, culture and signs | nussbaum, wong, berlin, connolly, bakhtin, jakobson, sebeok, levi-strauss, jung, durkheim, sumner, veblen |
 | 14 | Last persons | kelly, schumpeter, henrich, sapolsky (folder), smith-adam |
 
 ## Subjects, after the persons

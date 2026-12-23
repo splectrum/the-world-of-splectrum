@@ -22,7 +22,7 @@ The map of who says what, dimension by dimension — from [James](/positioning/p
 
 ## Pluralism and pluralisation
 
-[William Connolly](/positioning/persons/c/connolly/) draws a distinction that cuts across all the dimensions: *pluralism* names existing diversity — there are many — while *pluralisation* names the emergence of new diversity — the many keep growing. Most pluralist positions describe a state; Connolly's point is that the state has a history and a future, and a pluralism with no account of how new pluralities arise has described its subject at a standstill. The distinction marks a live fault line in the field between static and dynamic readings of the many.
+[William Connolly](/positioning/persons/c/connolly/) draws a distinction that cuts across all the dimensions: *pluralism* names existing diversity — there are many — while *pluralisation* names the emergence of new diversity — the many keep growing. Most pluralist positions describe a state; Connolly's point is that the state has a history and a future, and a pluralism with no account of how new pluralities arise has described its subject at a standstill.
 
 ## What pluralism is not
 

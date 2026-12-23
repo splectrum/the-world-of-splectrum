@@ -1,39 +1,80 @@
 ---
 layout: default
-lastmod: 2026-06-24
+lastmod: 2026-12-23
 title: "Thomas A. Sebeok (1920–2001)"
-description: "Thomas Sebeok made semiotics a science of life: he coined zoosemiotics, was the chief architect of biosemiotics, and anchored the field in Peirce."
+description: "Thomas Sebeok, semiotician: a fish that lies, signs in a cell, language for thinking first, the clever horse, and a warning for ten thousand years."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Sebeok
 
 # Thomas A. Sebeok (1920–2001)
 
-[Thomas Albert Sebeok](https://en.wikipedia.org/wiki/Thomas_A._Sebeok) (born Sebők Tamás), the American linguist and semiotician, was born in Budapest in 1920. He emigrated to the United States, took a BA at the University of Chicago (1941) and an MA and PhD at Princeton (1943, 1945) in anthropological linguistics — studying under [Roman Jakobson](/positioning/persons/j/jakobson/), with a dissertation on the Finnish and Hungarian case systems. He joined Indiana University in 1943, where he founded the Department of Uralic and Altaic Studies and directed the Research Center for Language and Semiotic Studies until his retirement in 1991; he died in Bloomington in 2001. As founding editor of the journal *Semiotica* (1969) and of vast reference series, he did as much to organise semiotics as a discipline as to theorise it. He was also founding editor of the *Approaches to Semiotics* series and edited the [*Encyclopedic Dictionary of Semiotics*](#sebeok-1986) (1986).
+[Thomas Sebeok](https://en.wikipedia.org/wiki/Thomas_Sebeok) was born in Budapest in 1920. At sixteen he went to Cambridge, and a year later to America. He took his doctorate at Princeton and learned from [Roman Jakobson](/positioning/persons/j/jakobson/). From 1943 until 1991 he taught at Indiana University, first the languages that are related to Hungarian, and then the study of signs. For many years he edited its journal *Semiotica*. He died in 2001.
+
+As a student he had read a book by [Jakob von Uexküll](/positioning/persons/v/von-uexkull/) in a bad translation. Thirty years later he read it in German, and found in it a theory of signs such as he had never seen ([1998](#sebeok-1998)).
 
 ---
 
-## Key concepts
+## The false cleaner
 
-**Zoosemiotics.** Coined in 1963 for the signs and signals of non-human animals — treating animal communication as genuine sign-use rather than mere stimulus and response. It was the first step out of the assumption that semiosis is a human monopoly. His [*Perspectives in Zoosemiotics*](#sebeok-1972) appeared in 1972.
+On the reef there are small fish that clean the larger ones. A cleaner dances first, and then the large fish holds still. There is another fish, a blenny, that can do the same dance. It comes close and bites. So a dance can also be a lie.
 
-**Biosemiotics.** From the sign-life of animals Sebeok pressed on to sign processes throughout the living world, from the cell upward, on the claim that life and semiosis are coextensive. He pulled the study of signs out of its human and linguistic confines and made it a science of life. He was the field's chief architect and organiser, and rebuilt its lineage: he revived [Jakob von Uexküll](/positioning/persons/v/von-uexkull/)'s *Umwelt* as a foundation and made [Charles Peirce](/positioning/persons/p/peirce/), rather than [Saussure](/positioning/persons/s/saussure/), the tradition's anchor. The fuller account is on the [semiotics](/positioning/subjects/s/semiotics/) subject.
+Wolves speak to one another with their tails and faces, with howling, with nibbling, with scent, now in one way, now in several. Fireflies flash. For all this Sebeok made up a word in 1963, *zoosemiotics*, the study of the signs of animals ([1972](#sebeok-1972)).
 
-**Peirce, not Saussure.** A deliberate and consequential choice. Saussure's sign is dyadic, language-bound, and system-internal; Peirce's is triadic, logical, and runs wherever one thing stands for another. Only the second can reach below the human, so Sebeok built biosemiotics on the Peircean line.
+But he drew a limit. Language is something that only human beings have. If one says of an animal that it speaks, this is at most an image.
 
-**Modeling systems theory.** Adapting the Tartu–Moscow school ([Lotman](https://en.wikipedia.org/wiki/Yuri_Lotman)'s *secondary modeling systems*, built on language), Sebeok placed a *primary modeling system* beneath language — the species-specific Umwelt, nonverbal and shared with animals — with language a secondary system and culture a tertiary one. Verbal language becomes a late layer over a far older sign-capacity. Sebeok set the theory out with [Marcel Danesi](#sebeok-2000) in [*The Forms of Meaning: Modeling Systems Theory and Semiotic Analysis*](#sebeok-2000) (2000).
+---
 
-**Nuclear semiotics.** Asked, in the early 1980s, how to warn people ten thousand years ahead about buried nuclear waste — long after any present language survives — he proposed a *folkloric relay system* and an "atomic priesthood" charged with renewing the warning down the generations. It became a touchstone case in how meaning is, and is not, transmitted across deep time.
+## The hungry cell
 
-**Against ape language.** Sebeok was a leading sceptic of the ape-language experiments of the 1970s, pressing the *Clever Hans* phenomenon — the animal reading unwitting cues from its handler rather than using signs — and helping organise the scrutiny (a 1980 New York Academy of Sciences conference). The line between genuine semiosis and trained response was, for him, exactly the question — a stance the experiments' defenders contested, and one that remains live.
+A bacterium has no more food. In the cell a small molecule becomes more frequent, and now the cell does other things than before. The molecule need not resemble what is missing. It *stands for* the lack of food. So here too there is a sign ([1991](#sebeok-1991)). The example is the biochemist Gordon Tomkins's.
+
+When one thing knocks against another there are only two. With a sign there is a third in between. He has this from [Charles Sanders Peirce](/positioning/persons/p/peirce/).
+
+Before there was life there were no signs, says Sebeok. And only what is alive, or what living things have made, has to do with signs. There are signs within the body as well, between nerves and in the defence against illness. There are signs among plants, among animals, and among humans, who are a special case of animals. This is the field that is now called [biosemiotics](/positioning/subjects/b/biosemiotics/).
+
+---
+
+## First to think with
+
+What is language for? One would say, to tell each other something. But animals do this very well without it, and so do we. Sebeok thinks that it was there for something else first. Every animal has a picture of its world. Uexküll had called this its *Umwelt*. With language early humans could make many such pictures, and also of worlds that do not exist. They were not yet speaking at all. Only much later did they use for telling what they had had for thinking ([1991](#sebeok-1991)).
+
+In this he contradicts [Juri Lotman](https://en.wikipedia.org/wiki/Juri_Lotman) and his school. For them language is the first model that we make of the world, and culture the second. For Sebeok there is one that is older than both.
+
+---
+
+## The clever horse
+
+In Berlin there was a horse called Hans that could do sums. It tapped out the result with its hoof. Then somebody noticed that the people who had asked it relaxed a little when it had tapped often enough. They did not know that they were doing it. But the horse saw it.
+
+Sebeok found this in a book of 1612 as well, about another horse. He thought that it is no different with the apes to which people were teaching signs. The researchers were helping them and did not notice it. They were deceiving themselves ([1991](#sebeok-1991)). The horse did read signs. What it did not have was language.
+
+---
+
+## Ten thousand years
+
+Waste from nuclear power is buried in the earth. How does one tell people in ten thousand years that they must not dig there? Sebeok was asked this by the American government ([1984](#sebeok-1984)). There is no sign that will certainly still be understood then. In a picture of a crowd, are the people fighting or dancing?
+
+He proposed two things. One writes only for one's children and grandchildren. And one writes to them that in good time they should write it anew for theirs. But nobody can be sure that they will obey. And one can invent a legend, so that people keep away without knowing why. Only a small group of experts knows the truth, and always chooses its own successors. He called them an *atomic priesthood*. It was also to see that the messages are renewed.
+
+---
+
+## Critics
+
+**A key does not interpret a lock.** Sebeok had brought the biologist [Marcello Barbieri](#barbieri-codebiology) into the field. Later Barbieri left it. A bacterium does this now and that another time, depending on what is round it. From this Sebeok had concluded that it is interpreting its world. But if two fixed rules are put together, says Barbieri, the same comes of it. Nothing needs to be interpreted there. To say that the cell's machinery interprets its genetic messages is like saying that a key interprets a lock.
+
+**Not every ape is a clever horse.** At a conference in New York in 1980 Duane Rumbaugh and Sue Savage-Rumbaugh answered him. One of their chimpanzees had told another on a keyboard how to get at food that was locked up. Allen and Beatrice Gardner had tested their chimpanzee Washoe in such a way that the person who wrote down the answer could not see the picture ([Great ape language](https://en.wikipedia.org/wiki/Great_ape_language)). Whoever begins to look for the clever horse can find it almost anywhere, noted the reporter of the [*New Yorker*](#jonas-g-1980).
 
 ---
 
 ## References
 
+- <span id="barbieri-codebiology"></span>**[Barbieri, Marcello](https://en.wikipedia.org/wiki/Marcello_Barbieri)** (n.d.). [A brief history of code biology](https://www.codebiology.org/brief-history.html). International Society of Code Biology.
+- <span id="jonas-g-1980"></span>**Jonas, Gerald** (1980). [Conference](https://www.newyorker.com/magazine/1980/05/26/conference-6). *The New Yorker*, 26 May.
 - <span id="sebeok-1972"></span>**Sebeok, Thomas A.** (1972). *Perspectives in Zoosemiotics*. The Hague: Mouton.
-- <span id="sebeok-1986"></span>**Sebeok, Thomas A.** (ed.) (1986). *Encyclopedic Dictionary of Semiotics*. Berlin: Mouton de Gruyter.
-- <span id="sebeok-2000"></span>**Sebeok, Thomas A.** and [Marcel Danesi](https://en.wikipedia.org/wiki/Marcel_Danesi) (2000). [*The Forms of Meaning: Modeling Systems Theory and Semiotic Analysis*](https://doi.org/10.1515/9783110816143). Berlin: Mouton de Gruyter.
+- <span id="sebeok-1984"></span>**Sebeok, Thomas A.** (1984). [*Communication Measures to Bridge Ten Millennia*](https://doi.org/10.2172/6705990). Columbus, OH: Office of Nuclear Waste Isolation, Battelle Memorial Institute.
+- <span id="sebeok-1991"></span>**Sebeok, Thomas A.** (1991). [*A Sign Is Just a Sign*](https://publish.iupress.indiana.edu/projects/a-sign-is-just-a-sign). Bloomington: Indiana University Press.
+- <span id="sebeok-1998"></span>**Sebeok, Thomas A.** (1998). [The Estonian connection](https://web.archive.org/web/20070610011251/http://www.ut.ee/SOSE/sss/articles/sebeok_26.htm). *Sign Systems Studies* 26: 20–41.
 
 ---
 
