@@ -32,7 +32,7 @@ Fable 5.2 for the judgement-heavy work, falling back to Opus 5.5 if Fable is una
 
 ## 3. Housekeeping
 
-From `plan/person-housekeeping/background-plan.md` (Track A sweeps from `submissions/site-review-2026-11-23.md`; Track B person rounds from `plan/person-housekeeping/queue.md`): unnecessary detail (first targets), same story on many pages (one home each), weak See also entries. Batches: to write.
+From `plan/person-housekeeping/background-plan.md` (Track A sweeps from the 2026-11-23 review, now the appendix of `submissions/site-review-2026-12-24.md`; Track B person rounds from `plan/person-housekeeping/queue.md`): unnecessary detail (first targets), same story on many pages (one home each), weak See also entries. Batches: to write.
 
 ## 5. Full-site cold review
 
@@ -40,7 +40,7 @@ Runs in the cloud (Fable 5.2), read-only, one report. Every batch of 2026-12-22 
 
 **Staged** (Jules, 2026-12-23): a full read of every page in one session would cost many times the rest of the day's work, since the site is about 946,000 words (persons 520k, subjects 277k, the rest about 150k). So Run 1 reads for direction and reviews the plans, then Part 2 reviews the site in phases, one section per run, as far as the budget stretches. Every run writes to the same report; later runs read the report's Part 0 summary instead of redoing Part 0. The report can be read after any run.
 
-**Rules and model, for every run:** the review of 2026-11-23 (`submissions/site-review-2026-11-23.md`) as the model for grouping findings; the rules in `CLAUDE.md` and the files it indexes, above all `tone-of-voice/` and `process/` (`tone-of-voice/positioning-section.md` incl. "where the thinking is, not the arguing"; `process/page-structure.md` incl. References and its Detailed rules; `process/working-rules.md`; `process/organic-ecosystem.md`, the more recent wins); the reviewer agent's tests in `.claude/agents/reviewer.md`. Repo: `splectrum/the-world-of-splectrum`, branch `main`; nothing edited but the report.
+**Rules and model, for every run:** the review of 2026-11-23 (its open items now the appendix of `submissions/site-review-2026-12-24.md`) as the model for grouping findings; the rules in `CLAUDE.md` and the files it indexes, above all `tone-of-voice/` and `process/` (`tone-of-voice/positioning-section.md` incl. "where the thinking is, not the arguing"; `process/page-structure.md` incl. References and its Detailed rules; `process/working-rules.md`; `process/organic-ecosystem.md`, the more recent wins); the reviewer agent's tests in `.claude/agents/reviewer.md`. Repo: `splectrum/the-world-of-splectrum`, branch `main`; nothing edited but the report.
 
 **Run 1a: Part 0, the project first** (Jules, 2026-12-22, widened 2026-12-23). Read, so findings are judged against the project's direction, not only against rules:
 - *Where it is:* `docs/index.md`, `docs/about.md`, `docs/seed/`, `docs/reality/`, `docs/language/`, `docs/real-life/`, `docs/engineering/`, `docs/haicc.md`, `docs/p2p.md` (~52k words).

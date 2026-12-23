@@ -12,7 +12,7 @@ Decided 2026-12-15 (Jules): as much of the upkeep as possible runs in the backgr
 
 Pages under an active person round (track B) are left out of the sweeps (track A) until that round is committed.
 
-## Track A: sweeps across pages (from `submissions/site-review-2026-11-23.md`)
+## Track A: sweeps across pages (from the review of 2026-11-23, now the appendix of `submissions/site-review-2026-12-24.md`)
 
 The runs with minor changes (links, See also repeats, labels) are complete (2026-12-16). What follows needs judgement and waits for Jules. Each slice leaves this list when committed.
 

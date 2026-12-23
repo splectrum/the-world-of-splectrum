@@ -8,7 +8,7 @@ Plan work and research tracking. Drafted posts are not tracked here (`process/dr
   - **Ripple and post flags from the person rounds** (for the subject rounds; the posts are Jules's call): `plan/person-housekeeping/queue.md`, "From the person rounds".
   - **Subject housekeeping** — `process/subject-housekeeping.md` (2026-12-16). Next: evolution with Darwinism, in slices by story. Open from the Whitehead pilot: the core-values ring credits him with "the privacy of each occasion's subjective aim", which nothing below backs; back *subjective aim* on Philosophy of organism from a checked source when that subject comes up.
 
-- **Site review leftovers** — `submissions/site-review-2026-11-23.md`: the open items of the 2026-11-23 review (unlinked person pages and their hooks, person and subject consistency work, three ring items for Jules, breadth).
+- **Site review** — `submissions/site-review-2026-12-24.md` (2026-12-23/24): the full-site review in all its parts (Part 0 the project, Part 3 the plans with 15 questions for Jules, Part 2 the rings, posts, own surfaces, subjects and persons), with the open items of the 2026-11-23 review as its appendix. The factual fixes are on `main`; open are the voice points (Jules), the rebuild rounds, the structural passes by rule and Jules's calls. Remove each finding as it is done; the file goes when the review's work is done.
 
 - **Reading path** (`docs/real-life/spl/start-here/index.md`, part of the Real Life topic) — check when a new blog series starts or a section changes shape.
 

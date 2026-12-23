@@ -6,7 +6,7 @@ The working list for `process/person-housekeeping.md`: who is next, and what is 
 
 **How it is kept.** Line numbers (l.) in the flags predate the person-page reshaping of 2026-12-17/18 and may have moved; find the place by the quoted words. A round takes its person's flags into the research brief and removes them here when done (`process/remove-completed.md`); flags it finds for other pages go onto those pages' lines. Recount when the order looks stale.
 
-**Sources of the flags.** Ripple from earlier rounds (the round is named); `site review B`, A9, A10 = `submissions/site-review-2026-11-23.md`.
+**Sources of the flags.** Ripple from earlier rounds (the round is named); `site review B`, A9, A10 = the review of 2026-11-23 (the appendix of `submissions/site-review-2026-12-24.md`).
 
 ## Open on pages already done
 
