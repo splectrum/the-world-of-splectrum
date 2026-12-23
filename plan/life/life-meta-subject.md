@@ -30,7 +30,7 @@ To work out how a neutral meta subject (keyword doorway) for **life** should be 
   - Life is a keyword (the position's "self-sustaining differentiations"); origin of life is a domain, not a keyword.
   - `plan/life/seed-and-origin-of-life.md` already argues that "origin of life" is a misleading framing — there is no clean line, and "life begins here" is a language choice. A page titled *Origin of life* would bake that framing in.
   - Parallel with cognition: "when does chemistry become life" is the same boundary problem as "when does processing become cognition", and cognition already has a doorway.
-  - Position-side material exists: `plan/life/seed-and-origin-of-life.md`, `plan/life/sketch-seed-native-definition-of-aliveness.md`.
+  - Position-side material exists: `plan/life/seed-and-origin-of-life.md`.
 
 ### 6.3 The author's suspicion
 

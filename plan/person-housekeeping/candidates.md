@@ -67,7 +67,7 @@ Further name traps:
 
 ### From the Cognition coverage check (2026-12-22): on the new-persons list
 
-From `plan/improvement-reports/cognition-coverage.md`. Jules, 2026-12-22: improvement plans are to be done, so these go straight onto the new-persons list; names marked as already listed are not repeated; each page's own research round confirms the principal.
+From the cognition coverage check. Jules, 2026-12-22: improvement plans are to be done, so these go straight onto the new-persons list; names marked as already listed are not repeated; each page's own research round confirms the principal.
 
 Strong means a principal of a stream the plan builds, or a person of their own importance. Each name was checked against `docs/positioning/persons/` (front-matter titles) and `plan/person-housekeeping/candidates.md`. None has a page. Who earns a page stays a collaborative call. Each page's own research round confirms the principal.
 

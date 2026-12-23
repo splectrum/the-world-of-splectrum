@@ -18,7 +18,7 @@ Capture, 2026-12-21, from the discussion after the linguistics subsection. A wor
 
 ## 3. Proposed shape [S, for decision]
 
-- A page *Language and thought* in the language meta subject (the plan's branch of that name, `plan/language/language-meta-subject.md` §4a): linguistic relativity in full; the language of thought (Fodor) as its counterpart; Slobin's "thinking for speaking"; universals against relativity; bilingual minds.
+- A page *Language and thought* in the language meta subject : linguistic relativity in full; the language of thought (Fodor) as its counterpart; Slobin's "thinking for speaking"; universals against relativity; bilingual minds.
 - A short entry on the linguistics landing pointing to it.
 - Later, on the backlog: the resonance piece on the SPLectrum side.
 - Research round first, scoped for the full page: SEP "Whorfianism" supplement as the starting point; the replication record checked carefully.
@@ -27,7 +27,7 @@ Capture, 2026-12-21, from the discussion after the linguistics subsection. A wor
 
 - [A] "sapolski's human behavioural biology comes in plain view here"; "should we broaden language into behaviour and bring sapolsky into the language meta subject?"
 - [A] "I think behaviour has to be, it is expression - a language of its own. Language as medium of expression runs through all. One individual and the other, between individuals, between groups in a species, between species. Pick a context and there are relations, and there is language."
-- Decision recorded in `plan/language/language-meta-subject.md` §13: behaviour as a field of the language meta subject, bounded against the cognition meta subject (knowing) as the outward side (acting, interacting). Site holdings: `persons/s/sapolsky/` (multi-layer explanation; the Stanford lecture series, lecture 23 on language); the post *Philosophy and the Brain* (2026-07-01).
+- Decision: behaviour as a field of the language meta subject, bounded against the cognition meta subject (knowing) as the outward side (acting, interacting). Site holdings: `persons/s/sapolsky/` (multi-layer explanation; the Stanford lecture series, lecture 23 on language); the post *Philosophy and the Brain* (2026-07-01).
 - [S] For the resonance piece later: Sapolsky's layers (genes, hormones, development, culture, evolution) as the shared toolkit beneath languages; relativity as what a language and a culture add in use.
 
 ## 5. Scope (Jules, 2026-12-21, later)

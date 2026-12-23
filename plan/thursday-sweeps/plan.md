@@ -19,7 +19,7 @@ Jules, 2026-12-21: extra usage until the free reset on Friday morning, so Thursd
 
 **Collaborative** (with Jules):
 6. **Subjects restructure** (section 1): done 2026-12-22.
-7. **AI research and subject build** (the next step of *Why a cathedral*; `plan/ai/ai-meta-subject.md`).
+7. **AI research and subject build** (`plan/ai/ai-meta-subject.md`).
 8. **Remaining housekeeping** (section 3), optional.
 
 Local: everything runs in this session with background agents; rendering checked on the local server. Batches that touch the same files run one after the other, never side by side.
@@ -49,7 +49,7 @@ Brought forward and run on Tuesday afternoon (Jules, 2026-12-22: "there is plent
 
 ## 3. Housekeeping
 
-From `plan/person-housekeeping/background-plan.md` (Track A sweeps from `submissions/site-review-2026-11-23.md`; Track B person rounds from `plan/person-housekeeping/queue.md`): unnecessary detail (first targets), same story on many pages (one home each), weak See also entries, persons nothing links to; site consistency, one phrasing (`plan/language/phrasing-glossary.md`). Batches: to write.
+From `plan/person-housekeeping/background-plan.md` (Track A sweeps from `submissions/site-review-2026-11-23.md`; Track B person rounds from `plan/person-housekeeping/queue.md`): unnecessary detail (first targets), same story on many pages (one home each), weak See also entries, persons nothing links to. Batches: to write.
 
 ## 4. Link check across the site
 
@@ -72,7 +72,7 @@ Runs in the cloud (Fable 5.2), after the link check is started (both read-only, 
 **Run 1: Parts 0, 1 and 3.**
 - **Repo:** as for the link check; read-only; one report file.
 - **Model of the review:** the review of 2026-11-23 (`submissions/site-review-2026-11-23.md`): persons, subjects, SPLectrum's own surfaces, outward-facing pages, posts, repo rules; findings sorted into consistency work, breadth and the like. The rules to review against: `CLAUDE.md` and the files it indexes, above all `tone-of-voice/` and `process/` (`tone-of-voice/positioning-section.md` incl. "where the thinking is, not the arguing"; `process/page-structure.md` incl. References and its Detailed rules; `process/working-rules.md`); the reviewer agent's tests in `.claude/agents/reviewer.md`.
-- **Part 0, the project first** (Jules, 2026-12-22): before reviewing, read where SPLectrum is and where it wants to go, so findings are judged against the project's direction, not only against rules. Where it is: `docs/index.md` (home), `docs/about.md`, `docs/seed/` (the principles), `docs/reality/` (the own voice: five pillars, core values), `docs/language/`, `docs/real-life/`, `docs/haicc.md`, `docs/p2p.md`, `docs/engineering/` (vision, principles, HAICC, Mycelium). Where it wants to be: `scheduled-tasks.md` (the open strands), `plan/why-a-cathedral/plan.md` (the current thread), the meta subjects' plan files (`plan/*/`), the improvement reports in `plan/improvement-reports/` (eight meta-subject reports, the subjects audit, the missing-subjects report), `plan/person-housekeeping/candidates.md`. A short summary of both opens the report.
+- **Part 0, the project first** (Jules, 2026-12-22): before reviewing, read where SPLectrum is and where it wants to go, so findings are judged against the project's direction, not only against rules. Where it is: `docs/index.md` (home), `docs/about.md`, `docs/seed/` (the principles), `docs/reality/` (the own voice: five pillars, core values), `docs/language/`, `docs/real-life/`, `docs/haicc.md`, `docs/p2p.md`, `docs/engineering/` (vision, principles, HAICC, Mycelium). Where it wants to be: `scheduled-tasks.md` (the open strands), the meta subjects' plan files (`plan/*/`), the improvement reports in `plan/improvement-reports/` (the meta-subject reports, the subjects audit, the missing-subjects report), `plan/person-housekeeping/candidates.md`. A short summary of both opens the report.
 - **Part 1, the sweep commits:** `git log` from 2026-12-22 (the References and person-page batches were brought forward to that day; the queue cleanup clusters of 2026-12-23 follow them); for each batch commit, sample its pages (at least one in five) and check the References rule was applied as briefed (section 2), no claims added beyond the page, anchors match, the new person pages (section 7) follow the template and agree with the pages that name them, the ripple links point to the right pages. List any commit that should be reverted or fixed, with the reason.
 - **Part 3, the planned work itself:** overlaps (the same item owned by two plans, e.g. social cognition in the cognition and missing-subjects reports; attachment in the belonging plan), conflicts (a plan step against a rule or a later decision), stale items (plan entries the site has overtaken), and ordering (dependencies between plans, e.g. AI and cognition sharing connectionism; the being-and-becoming doorway taking tense from time). Read-only; Jules decides what changes.
 
@@ -92,7 +92,7 @@ For each section: the state after the sweeps; what is wrong now (register slips,
 
 ## 6. Optional: AI research rounds
 
-The next step of *Why a cathedral* (`plan/why-a-cathedral/plan.md`, `plan/ai/ai-meta-subject.md`): research for the landing on AI in general, generative AI, how networks learn; `submissions/prediction-and-channels.md` alongside.
+The AI doorway (`plan/ai/ai-meta-subject.md`): research for the landing on AI in general, generative AI, how networks learn; with the prediction-and-channels leads carried in the AI plan (§7).
 
 ## 7. New person pages: the 53 strong candidates done 2026-12-22
 
@@ -107,7 +107,7 @@ Still to come (Jules, 2026-12-22: the remaining persons are done later, after th
 4. **Cold review** (reviewer, Fable): against the note as corrected, the re-opened encyclopedias, the pages that name the person, the References rules; fixes applied.
 5. **Ripple:** each page that names the person links to the new page (in-text names stay routed to entries; entry author links switch from Wikipedia to the person page; first unlinked mentions linked; a person moved from "External" to the Persons line where a subject keeps such lines); errors found on those pages fixed when a lawful source backs the fix, otherwise queued (`plan/person-housekeeping/queue.md`).
 6. **Mechanical checks, scripted:** anchors match (none unused), entries sorted, description ≤155, body word count, page and index return 200 (allow about 40 seconds for the index to rebuild).
-7. **Commit** per person or per small batch once the review is clean and fixes applied (authorised for Thursday); remove the name from `plan/person-housekeeping/candidates.md`.
+7. **Commit** per person or per small batch once the review is clean and fixes applied (authorised for Thursday); remove the name from `plan/person-housekeeping/candidates.md`; close the task (`process/page-done.md` step 6): the research note goes once its open flags are resolved or carried into the queue with the wording they need.
 
 Batches: one research agent per person (several in parallel), then pages; ripple edits to shared pages (How words mean, the hub, landings) one person at a time, never side by side.
 

@@ -6,7 +6,7 @@
 - **`plan/<topic>/`** — plan documents and research notes for a topic being built. One folder per topic, named in `scheduled-tasks.md`.
 - **`plan/improvement-reports/`** — the improvement reports from deep research on the meta subjects (Jules, 2026-12-22): one report per meta subject (`<subject>-coverage.md` for a built one, `<subject>-scoping.md` for a planned one), the research notes behind them in `deep-research/`. Each report's improvement plan goes into the meta subject's own plan file, to be done.
 - Research notes and captures stand alone (`process/working-rules.md` § Working documents). The only linking layer is `scheduled-tasks.md`.
-- When the work a note served is done, the note is removed (on Jules's word); git keeps it.
+- **When a task is completed, everything that accompanied it is removed** (Jules, 2026-12-23): notes, research, captures, plan sections, sketches, used or not. Thoughts come wider than the output they produce; what did not make it into the output was a decision, not a loss. No archive in the repo: git is the archive. Completion of the task is the criterion, not whether the material was used. Material that still feeds open work (a queue item that rests on a note's checked wording, a review that checks pages against their notes) stays until that work is done, or its needed part moves into the open item first. Claude removes on completion as part of closing the task; when in doubt whether the task is completed or the material still feeds something, bring it to Jules for confirmation.
 
 ## Marks
 
