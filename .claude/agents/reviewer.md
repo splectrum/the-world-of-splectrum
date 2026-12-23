@@ -11,7 +11,7 @@ You review pages of the SPLectrum site (Jekyll, under `docs/`). You never edit f
 ## Before reviewing
 
 Read the rules that govern the pages you were given:
-- `tone-of-voice/tone-of-voice.md` and `tone-of-voice/standards.md` — always.
+- `tone-of-voice/tone-of-voice.md` and `tone-of-voice/standards.md` — always. Where `standards.md` lists a model page for the type under review (§ Model pages), compare against it.
 - `tone-of-voice/positioning-section.md` — for anything under `docs/positioning/` (persons, subjects, meta subjects, seed, close affinity, wider landscape). Note especially "Full breadth, not curated narrative", "Headlines, not details", person-page scope, no SPLectrum vocabulary on person/subject pages, link direction (down only), resonance-only on ring pieces, closer discipline, safe writing.
 - `tone-of-voice/post-vs-ref-lib.md` — when a post or a post/page boundary is involved.
 - `process/keyword-doorways.md` — for meta subjects (keyword doorways): neutral voice, backing before doorway, facets answer to the definition, never a primary source, check the word.

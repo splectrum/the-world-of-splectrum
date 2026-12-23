@@ -29,6 +29,16 @@ Score each criterion 1–5 using Google PQ anchors. Comments are where the revie
 
 ---
 
+### Model pages
+
+Passages the site review of 2026-12-24 (`submissions/site-review-2026-12-24.md`) found to do what the rules ask, one or two per page type, each with what it models. Point to them when writing or reviewing a page of that type. A model stays a model only while the page stays as it is: when a listed page is reworked, check its line here in the same round.
+
+- **Person pages.** Tajfel (`persons/t/tajfel.md`) l.14 and l.30: a person's conduct told from named sources, the objection and the answer, the biographer's own view marked as his; a dispute that outlived its subject, each finding by paper. Bowlby l.20 and l.36: a contested legacy by work and year, the critic quoted, the reply quoted, the critic last. Lakatos l.28–30 and Fitch l.20 and l.28: an exchange told in its order, each party in its own words, ending on the last word actually spoken. Wallace-D l.18–22: a contested programme claim by claim, each with its critic's own sentence and the author's own stated limit.
+- **Subject pages.** The Evolution doorway: *Progress and direction* l.20–34 for a dispute over a text from both sides, each with its quotations, no ruling; *Economic change* for attribution by work and year throughout. *Category theory of language* l.38–48: a dispute in both sides' own words, the wider field placed after it. Thermodynamics, *Information and computation* l.36–42: a dispute by work and year, the conceding party quoted. Metaphilosophy, *Greece and Rome* index l.12–20: a word's history told only from its uses.
+- **Posts.** 11-12 (*The Last of the Magicians*): told in Newton's and his assistant's words, every quotation backed on his page. 10-20 (*The Society That Cannot Recognise*): a dispute read as a dispute over a word, the facts agreed, no verdict. 12-01 l.24: joining and parting with a thinker stated in his own terms.
+- **Rings (seed ring, close affinity).** *The turn in science* l.12: an opening that states the position and notes the rhyme in physics' own vocabulary. *Core values* l.22: a rhyme named without claiming the thinker ("Taylor sets out no triad; read across the two works, inwardness rhymes with privacy …"). *Metaphysics* l.32: one home, naming the story and pointing to the piece that tells it. *Conceptual relativity*: the field as the subject throughout.
+- **SPLectrum's own pages.** `reality/shared-voice/`: the own voice at length, with no thinker walked and nothing argued against. `reality/emergence/` l.47–51: a later post carried onto a page in one paragraph. `language/what-is-a-language/splectrum/` l.61: is-like as a guard on our own writing ("Part of the fit comes free with the tool … What is not free is …").
+
 ## Linking — internal vs external
 
 The site links internally in most sections. Positioning persons and subjects use internal links where an internal page exists, external links (Stanford Encyclopedia, Wikipedia, institutional pages) where not. The applied sections (blog, real life, engineering) have their own mix of internal and external, specified further when needed.
