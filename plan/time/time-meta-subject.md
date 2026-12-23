@@ -66,7 +66,7 @@ Research the angles: which homes treat time, what each means by it, and the fiel
 
 ## Improvement plan from the scoping check (2026-12-22; to be done, Jules; filed for review)
 
-From `plan/improvement-reports/time-scoping.md` (deep research). Recorded as the report gives it; reviewed with Jules before each step is built.
+From `plan/time/time-scoping.md` (deep research). Recorded as the report gives it; reviewed with Jules before each step is built.
 
 This is a build plan, since the subject is not yet built. Each step names the page or subsection and what it would hold. The order runs from cheap to costly: first gathering from existing pages, then the use side, then light study-side additions. No page text.
 

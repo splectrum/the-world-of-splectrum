@@ -97,8 +97,8 @@ Most of the obvious life-mind gaps are already proposed inside meta subjects; th
 
 ### Cited Findings
 - Cognition report ranked gaps: extended and distributed cognition; sensorimotor and dynamical cognition (Thelen's dynamic systems lies here); prediction; affect and interoception; social cognition; memory and learning; the animal and evolutionary middle (comparative cognition, ethology from Uexküll to Lorenz and Tinbergen, plant cognition); computational frame — `plan/improvement-reports/cognition-coverage.md`
-- Evolution report: major transitions and individuality, holobionts and levels of selection, EES ideas (niche construction, plasticity, developmental bias, epigenetic inheritance), neural Darwinism and immune selection, cultural evolution's second generation, human evolution, Waddington — `plan/improvement-reports/evolution-coverage.md`
-- Life report: Lebensphilosophie and phenomenology of life; biosphere, Gaia, environmental ethics; Canguilhem and vitalism; biopower; origin of life; life course and ageing; ALife — `plan/improvement-reports/life-coverage.md`
+- Evolution report: major transitions and individuality, holobionts and levels of selection, EES ideas (niche construction, plasticity, developmental bias, epigenetic inheritance), neural Darwinism and immune selection, cultural evolution's second generation, human evolution, Waddington — `plan/evolution-follow-on/evolution-coverage.md`
+- Life report: Lebensphilosophie and phenomenology of life; biosphere, Gaia, environmental ethics; Canguilhem and vitalism; biopower; origin of life; life course and ageing; ALife — `plan/life/life-coverage.md`
 - Emergence report: organicism to systems biology, collective behaviour — `plan/improvement-reports/emergence-coverage.md`
 - Language report: language evolution (origins) — `plan/improvement-reports/language-coverage.md`
 

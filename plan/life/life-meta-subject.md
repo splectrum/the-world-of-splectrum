@@ -101,7 +101,7 @@ Who earns a person page is a collaborative decision, not settled by this list.
 
 ## Improvement plan from the coverage check (2026-12-22; to be done, Jules; filed for review)
 
-From `plan/improvement-reports/life-coverage.md` (deep research). Recorded as the report gives it; reviewed with Jules before each step is built.
+From `plan/life/life-coverage.md` (deep research). Recorded as the report gives it; reviewed with Jules before each step is built.
 
 Each step names the page or subsection and what it would hold. The order runs from cheap to costly.
 

@@ -1,6 +1,6 @@
 # Missing subjects: technology, computing and engineering
 
-Scope: software and systems engineering, distributed systems, data and knowledge representation, human–computer interaction, design, philosophy of technology. AI only where `plan/improvement-reports/ai-scoping.md` does not already hold it.
+Scope: software and systems engineering, distributed systems, data and knowledge representation, human–computer interaction, design, philosophy of technology. AI only where `plan/ai/ai-scoping.md` does not already hold it.
 
 **What the site holds now (checked in the repo, 2026-12-22):**
 - The engineering-side subjects are the five Mycelium standards (Kafka, Git, Avro, URI, XPath) and Domain-specific languages.

@@ -21,7 +21,7 @@ Lives in `plan/`, one folder per topic; discussion captures not yet placed go to
 
 **Order of work (state 2026-12-23):** 1. Life (active) · 2. AI.
 
-- [ ] **Subjects: audit and missing subjects** (Jules, 2026-12-22; filed, review and enactment later) — `plan/improvement-reports/subjects-audit.md` (the 58 subjects by value to the project: keep 54, fold Phase transitions, questions on Behaviourism, Ecological psychology, Psychoanalysis; 18 pages to add to the A–Z, with questions) and `plan/improvement-reports/missing-subjects.md` (about 36 missing subjects across fields, ranked by value; open calls listed). Rule: value to the project decides (`process/page-structure.md`, Which subjects).
+- [ ] **Subjects: audit and missing subjects** (Jules, 2026-12-22; filed, review and enactment later) — `plan/subjects/subjects-audit.md` (the 58 subjects by value to the project: keep 54, fold Phase transitions, questions on Behaviourism, Ecological psychology, Psychoanalysis; 18 pages to add to the A–Z, with questions) and `plan/subjects/missing-subjects.md` (about 36 missing subjects across fields, ranked by value; open calls listed). Rule: value to the project decides (`process/page-structure.md`, Which subjects).
 
 - [ ] **Thursday sweeps** — `plan/thursday-sweeps/plan.md` (Jules, 2026-12-21): on 2026-12-24, extra quota: subjects restructure with References, persons References, housekeeping (local); a site-wide link check and a full-site cold review (Thursday night, cloud); 53 new person pages (the strong candidates); deep research on eight meta subjects (six coverage checks, AI and Time scoping); AI research rounds optional. Next: the two pilots (References; Subjects summaries and index design), then the briefs; state in the plan's "Where it stands".
 
@@ -64,6 +64,6 @@ Lives in `plan/`, one folder per topic; discussion captures not yet placed go to
 
 - [ ] **Time** — `plan/time/`: the time doorway and the reality-side time piece.
 
-- [ ] **Evolution follow-on** — `plan/evolution-follow-on/`: the core formulation, the Being and becoming doorway, the wider-landscape piece, the agency/telescopic thread.
+- [ ] **Evolution follow-on** — `plan/evolution-follow-on/`: the core formulation, the Being and becoming doorway, the agency/telescopic thread.
 
 

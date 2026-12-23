@@ -260,7 +260,7 @@ The structure is doing its job if each familiar confusion comes apart into branc
 
 ## Improvement plan from the scoping check (2026-12-22; to be done, Jules; filed for review)
 
-From `plan/improvement-reports/ai-scoping.md` (deep research). Recorded as the report gives it; reviewed with Jules before each step is built.
+From `plan/ai/ai-scoping.md` (deep research). Recorded as the report gives it; reviewed with Jules before each step is built.
 
 Steps in order. Each names the page or pages and what they would hold. Paths are proposals.
 

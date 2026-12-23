@@ -136,7 +136,7 @@ Source: [SEP, Evolutionary Game Theory](https://plato.stanford.edu/entries/game-
 - Site state.
   - Person pages: Maynard Smith, Price, Axelrod, Hamilton, Trivers, Boyd, Schelling (`docs/positioning/persons/`).
   - Signalling games are already in `docs/positioning/subjects/l/language/information/signals-and-codes.md`.
-  - `plan/improvement-reports/evolution-coverage.md` already notes that "evolutionary game theory and the major transitions" live "only on person pages".
+  - `plan/evolution-follow-on/evolution-coverage.md` already notes that "evolutionary game theory and the major transitions" live "only on person pages".
 - Value to SPLectrum: **medium**. Its value beyond the evolution report's point is the realm of coexistence (the ethics and politics pillars): cooperation, convention, the emergence of fairness norms, and convergence on shared signals (P3). The likeness ends at its strategic-agent, payoff-maximising frame.
 - Nearest home: the Evolution meta subject (already flagged there); Mutualism; the ethics and politics pillars.
 
@@ -150,7 +150,7 @@ Source: [SEP, Evolutionary Game Theory](https://plato.stanford.edu/entries/game-
 
 **9. Already proposed elsewhere (do not repeat)**
 - Self-organisation, Haken's synergetics, dissipative structures: the emergence report lists Haken "if self-organisation gets a home" (`plan/improvement-reports/deep-research/research_notes/Emergence meta subject coverage/`). Prigogine is held in `thermodynamics/away-from-equilibrium.md`.
-- Thermal time, the problem of time and the Wheeler–DeWitt frozen formalism are in the time scoping report (`plan/improvement-reports/time-scoping.md`).
+- Thermal time, the problem of time and the Wheeler–DeWitt frozen formalism are in the time scoping report (`plan/time/time-scoping.md`).
 - Gödelian arguments on AI and the computational theory of mind are in the AI and cognition reports.
 - Origin of life and autocatalysis are in the life report and on the Kauffman and CAS pages.
 

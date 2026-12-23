@@ -52,10 +52,6 @@ Rules: headlines, not details; word test on every author; attribute every judgem
 
 The core above, written as a seed-ring piece beside *Being as tension*, linking down to the doorway. Shows the dynamic across the field; resonance only.
 
-### Wider-landscape piece — evolution (resonance)
-
-Proposal: `plan/evolution-follow-on/wider-landscape-proposal.md`, research basis `plan/evolution-follow-on/homes-analysis.md` (written 2026-10-04, before the headlines-not-details rule; needs that pass before building). Every home asked the same four questions — where change comes from; what changes and what it carries, read from where (along the thing's course, from compared instances, along a lineage, over the whole, by a rule — the centre of gravity); how change gains traction; which homes are coupled. No direction built into the questions; direction as a contingent outcome, not unconstrained. **Conflict to resolve:** the proposal says "no SPLectrum opening statement", but wider-landscape pieces state the position once in the opening (`tone-of-voice/positioning-section.md`). Resolved by the core: its formulation becomes the opening statement.
-
 ### Reality side — agency, the telescopic dimension (the living case)
 
 Working sketch: `plan/evolution-follow-on/agency-sketch.md` (maturing thread, own readiness criteria; destination: SPLectrum's own version of Darwinian evolution, extended to other areas). Governing formulation: direction is embedded in the landscape, not the agents. Spark 2026-10-05: evolution's absence, past and present — change now routinely explained as caused by rational agents, against evolution as walking the ever-changing complex landscape. `/reality/evolution/` already carries part of the reality side (growth in expression, P5); check it agrees with the core.
@@ -71,7 +67,7 @@ Working sketch: `plan/evolution-follow-on/agency-sketch.md` (maturing thread, ow
 
 ## Improvement plan from the coverage check (2026-12-22; to be done, Jules; filed for review)
 
-From `plan/improvement-reports/evolution-coverage.md` (deep research). Recorded as the report gives it; reviewed with Jules before each step is built.
+From `plan/evolution-follow-on/evolution-coverage.md` (deep research). Recorded as the report gives it; reviewed with Jules before each step is built.
 
 The steps are in order: cheap moves first, then the use side and ideas, then light study-side additions. Each step names the page or subsection and what it would hold. Who earns a person page is decided separately (next section).
 

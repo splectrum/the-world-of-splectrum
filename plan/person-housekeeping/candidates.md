@@ -33,7 +33,7 @@ Listed per strand in the extraction of 2026-12-22 (Solomonoff, Rissanen, Chaitin
 
 ### From the Life coverage check (2026-12-22): on the new-persons list
 
-From `plan/improvement-reports/life-coverage.md`. Jules, 2026-12-22: improvement plans are to be done, so these go straight onto the new-persons list; names marked as already listed are not repeated; each page's own research round confirms the principal.
+From `plan/life/life-coverage.md`. Jules, 2026-12-22: improvement plans are to be done, so these go straight onto the new-persons list; names marked as already listed are not repeated; each page's own research round confirms the principal.
 
 None of the names below has a person page (checked with `ls docs/positioning/persons/*/` and the page titles, 2026-12-22). Names marked **[listed]** are already in `plan/person-housekeeping/candidates.md`. Who earns a page is a collaborative call.
 
@@ -108,7 +108,7 @@ Strong means a principal of a stream the plan builds, or a person of their own i
 
 ### From the Evolution coverage check (2026-12-22): on the new-persons list
 
-From `plan/improvement-reports/evolution-coverage.md`. Jules, 2026-12-22: improvement plans are to be done, so these go straight onto the new-persons list; names marked as already listed are not repeated; each page's own research round confirms the principal.
+From `plan/evolution-follow-on/evolution-coverage.md`. Jules, 2026-12-22: improvement plans are to be done, so these go straight onto the new-persons list; names marked as already listed are not repeated; each page's own research round confirms the principal.
 
 Checked against `docs/positioning/persons/` (371 pages listed; titles read where slugs clash) and `plan/person-housekeeping/candidates.md`. Who earns a page is a collaborative call on importance; this is the standing proposal for discussion. **[listed]** marks names already on the candidates list. Existing pages that the steps lean on, so no action is needed: Maynard Smith, Kimura, Ohta, Margulis, Gould, Mayr, Ghiselin, Hull, Godfrey-Smith, Edelman, Tomasello, Dewey, Aristotle, Kant, Hazen, Nelson, Price, Doolittle, Lewontin, T. H. Huxley.
 
@@ -131,7 +131,7 @@ Next tier, named for the discussion but not strong on present evidence: Michael 
 
 ### From the Time scoping check (2026-12-22): on the new-persons list
 
-From `plan/improvement-reports/time-scoping.md`. Jules, 2026-12-22: improvement plans are to be done, so these go straight onto the new-persons list; names marked as already listed are not repeated; each page's own research round confirms the principal.
+From `plan/time/time-scoping.md`. Jules, 2026-12-22: improvement plans are to be done, so these go straight onto the new-persons list; names marked as already listed are not repeated; each page's own research round confirms the principal.
 
 Existing person pages were checked with `ls docs/positioning/persons/*/` and the page titles (2026-12-22). Names marked **[listed]** are already in `plan/person-housekeeping/candidates.md`. Who earns a page is a collaborative call on importance; this list admits no one.
 
@@ -168,7 +168,7 @@ Existing person pages were checked with `ls docs/positioning/persons/*/` and the
 
 ### From the AI scoping check (2026-12-22): on the new-persons list
 
-From `plan/improvement-reports/ai-scoping.md`. Jules, 2026-12-22: improvement plans are to be done, so these go straight onto the new-persons list; names marked as already listed are not repeated; each page's own research round confirms the principal.
+From `plan/ai/ai-scoping.md`. Jules, 2026-12-22: improvement plans are to be done, so these go straight onto the new-persons list; names marked as already listed are not repeated; each page's own research round confirms the principal.
 
 Checked against `docs/positioning/persons/` (326 pages, titles read where slugs clash) and `plan/person-housekeeping/candidates.md`. **[listed]** marks names already on the candidates list. None of the names below has a page. Who earns a page is a collaborative call on importance. Each page's own research round confirms the principal. Existing pages the steps lean on, needing no action: Turing, Shannon, von Neumann, Wiener, Ashby, Searle, Fodor, Dennett, Penrose, Chalmers, Putnam, Melanie Mitchell (`mitchell`, correct), Holland, Wolpert (David), Anderson, Bradley (T.-D.), Terilla, Vlassopoulos, Gastaldi, Mokyr, Arthur, Schumpeter, Mumford.
 
@@ -212,7 +212,7 @@ Second tier, external links first: Ned Block (already an external link on Turing
 
 ### From the Metaphilosophy coverage check (2026-12-22): on the new-persons list
 
-From `plan/improvement-reports/metaphilosophy-coverage.md`. Jules, 2026-12-22: improvement plans are to be done, so these go straight onto the new-persons list; names marked as already listed are not repeated; each page's own research round confirms the principal.
+From the metaphilosophy coverage check. Jules, 2026-12-22: improvement plans are to be done, so these go straight onto the new-persons list; names marked as already listed are not repeated; each page's own research round confirms the principal.
 
 Checked against `docs/positioning/persons/*/` (371 pages, titles read where names clash) and `plan/person-housekeeping/candidates.md`, 2026-12-22. None of the names below has a page. **[listed]** marks names already on the candidates list. Who earns a page is a collaborative call on importance; each page's own research round confirms the principal. Existing pages that the steps lean on, so no action is needed: Wong, Garfield, Nishida, Nāgārjuna, Śaṅkara, Zhuangzi, Sen, Russell, Wittgenstein, Carnap, Quine, Austin (`austin-jl`), Ryle, Rawls, Davidson, Putnam, Husserl, Heidegger, Gadamer, Merleau-Ponty, Sartre, Habermas, Marcuse, Derrida, Deleuze, Rorty, Dewey, Collingwood, MacIntyre, Hegel, Kant, Wilfrid Sellars, David Chalmers, Bernard Williams (`williams-b`).
 
@@ -243,7 +243,7 @@ Checked against `docs/positioning/persons/*/` (371 pages, titles read where name
 
 ### From the Emergence coverage check (2026-12-22): on the new-persons list
 
-From `plan/improvement-reports/emergence-coverage.md`. Jules, 2026-12-22: improvement plans are to be done, so these go straight onto the new-persons list; names marked as already listed are not repeated; each page's own research round confirms the principal.
+From the emergence coverage check. Jules, 2026-12-22: improvement plans are to be done, so these go straight onto the new-persons list; names marked as already listed are not repeated; each page's own research round confirms the principal.
 
 These were checked against `docs/positioning/persons/*/` (325 pages, titles read) and `plan/person-housekeeping/candidates.md`. None of the names below has a page. **[listed]** marks names already on the candidates list. Who earns a page is a collaborative call on importance; each page's own research round confirms the principal.
 
