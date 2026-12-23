@@ -93,3 +93,7 @@ Lines on seed, ring and glossary pages that a rebuilt person page and its source
 50. **Ring, *Dialogism, pragmatism, deconstruction, cybernetics*, l.16.** Heteroglossia (many languages within one) runs together with the two voices in a single utterance.
 51. **Ethics ring, l.30.** "Floor", twice, of Wong: not his word. His limits come from human nature and from what morality is for.
 52. **Post 2026-08-20 (The crooked timber).** "First unconverted Jew" at All Souls: the Stanford Encyclopedia has "first Jew". "Practical wisdom" was not found as Berlin's term.
+
+## From batch fourteen (last persons)
+
+53. **Seed, *Tools shared, use private*, l.30 and 32.** Kelly's sentence is "Persons differ from each other in their construction of events". And "a construing that is nobody else's" goes further than he does: people can construe alike, he says, and are then alike in mind.

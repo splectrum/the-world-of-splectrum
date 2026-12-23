@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-05-03
+lastmod: 2026-12-23
 title: "Human Behavioural Biology — Stanford lecture series"
 description: "Robert Sapolsky's Stanford lecture series on human behavioural biology, listed in order with links to the full lectures."
 ---
@@ -9,7 +9,7 @@ description: "Robert Sapolsky's Stanford lecture series on human behavioural bio
 
 # Human Behavioural Biology — Stanford lecture series
 
-Sapolsky's Stanford lecture series on human behavioural biology. The full series, in order, below.
+In the spring of 2010 [Robert Sapolsky](/positioning/persons/s/sapolsky/) gave this course at Stanford, and the university filmed it. First each science has its say by itself: evolution, genetics, the brain, hormones. Then all of them are brought to bear on one kind of behaviour after another. Three of the lectures were given by others, who are named here.
 
 [***1. Introduction to Human Behavioral Biology***](https://www.youtube.com/watch?v=NNnIGh9g6fA)
 
@@ -29,12 +29,11 @@ Sapolsky's Stanford lecture series on human behavioural biology. The full series
 
 [***9. Ethology***](https://www.youtube.com/watch?v=ISVaoLlW104)
 
-[***10. Introduction to Neuroscience I***](https://www.youtube.com/watch?v=5031rWXgdYo)
+[***10. Introduction to Neuroscience I***](https://www.youtube.com/watch?v=5031rWXgdYo) (Nathan Woodling and Anthony Chung-Ming Ng) (Nathan Woodling and Anthony Chung-Ming Ng)
 
-[***11. Introduction to Neuroscience II***](https://www.youtube.com/watch?v=uqU9lmFztOU)
+[***11. Introduction to Neuroscience II***](https://www.youtube.com/watch?v=uqU9lmFztOU) (Patrick House and Dana Turker) (Patrick House and Dana Turker)
 
-[***12. Endocrinology***](http://youtube.com/watch?v=yETVsV4zfFw)
-These lectures are by graduate students and may not enchant as much.
+[***12. Endocrinology***](http://youtube.com/watch?v=yETVsV4zfFw) (William Peterson and Tom McFadden)
 
 [***13. Advanced Neurology and Endocrinology***](https://www.youtube.com/watch?v=kAfz0yAcOyQ)
 

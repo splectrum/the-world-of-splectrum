@@ -74,7 +74,6 @@ The working list for `process/person-housekeeping.md`: who is next, and what is 
 | [Allan Gibbard (1942–)](/positioning/persons/g/gibbard/) | critics unnamed, twice (Schroeder? Dreier? unchecked) (closers 3) |
 | [Gilbert Harman (1938–2021)](/positioning/persons/h/harman/) | critics unnamed (Thomson 1996? unchecked) (closers 4) |
 | [Jesper Hoffmeyer (1942–2019)](/positioning/persons/h/hoffmeyer/) | critics unnamed; "his own answer" unsourced; Barbieri's objection missing (closers 4); the biologists' charge against biosemiotics needs a name (subject closers) |
-| [George Kelly (1905–1967)](/positioning/persons/k/kelly/) | critics of over-rationalism unnamed (closers 5) |
 | [Philip Kitcher (1947–)](/positioning/persons/k/kitcher/) | challengers of *The Ethical Project* unnamed, no body entry; "turn the contemporary conception inside out" used on two pages, missing here (closers 5) |
 | [Susanne K. Langer (1895–1985)](/positioning/persons/l/langer/) | no critical reception left (Nagel 1943, Beardsley 1958, Kivy 1989 in the SEP); "unconsummated symbol" and levelling the hierarchy missing (closers 5); "levelled the hierarchy" and "genuinely coequal" (symbolic-forms) not on her page (subject closers) |
 | [Bruno Latour (1947–2022)](/positioning/persons/l/latour/) |  |
@@ -130,7 +129,6 @@ Linked only from other person or subject pages. Last in the cycle, or raised und
 | [W. D. Hamilton (1936–2000)](/positioning/persons/h/hamilton/) | l.54 "anticipated" in page voice (gaps run) |
 | [Eduard Hanslick (1825–1904)](/positioning/persons/h/hanslick/) | source for the "motion" concession; "the moderns" unnamed (closers 4) |
 | [Robert Hazen (1948–)](/positioning/persons/h/hazen/) |  |
-| [Joseph Henrich](/positioning/persons/h/henrich/) | name who presses the rival causes (urbanisation, commerce, the state, the Reformation) and the causal question; do Heyes and Legare press the games? (closers 4) |
 | [Michel Henry (1922–2002)](/positioning/persons/h/henry/) |  |
 | [Richard Hofstadter (1916–1970)](/positioning/persons/h/hofstadter/) | who calls the status-anxiety reading condescending (closers 4) |
 | [G. Evelyn Hutchinson (1903–1991)](/positioning/persons/h/hutchinson/) | site review A9: no link from a subject or ring; hook: the niche, to be linked from the subject or ring that uses it; guano monograph: *Bulletin of the AMNH*, not APS *Transactions*? (unchecked) (closers 4) |
@@ -154,14 +152,11 @@ Linked only from other person or subject pages. Last in the cycle, or raised und
 | [George Price (1922–1975)](/positioning/persons/p/price/) | day of birth to confirm (16 October by Wikipedia, 6 October by Wikidata; Harman 2010); Manhattan Project at Chicago by his own CV, page has Argonne; tautology critic unnamed (van Veelen? unchecked); Hamilton's quotation unchecked (closers 7) |
 | [Jun Rao](/positioning/persons/r/rao/) |  |
 | [Thomas Reid (1710–1796)](/positioning/persons/r/reid/) | presser of the conservatism charge unnamed (Priestley 1774? Kant's *Prolegomena*? unchecked); "Reid would respond" is conjecture (closers 7) |
-| [Robert Sapolsky (1957–)](/positioning/persons/s/sapolsky/) |  |
 | [August Schleicher (1821–1868)](/positioning/persons/s/schleicher/) |  |
 | [Friedrich Schleiermacher (1768–1834)](/positioning/persons/s/schleiermacher/) | critics of Gadamer's reading unnamed (Frank? Kimmerle? unchecked) (closers 7) |
 | [Arthur Schopenhauer (1788–1860)](/positioning/persons/s/schopenhauer/) | "profound" influence on Bergson unchecked (Bergson round); Nietzsche's "standpoint of the spectator" (nietzsche l.58) missing (closers 7) |
-| [Joseph Schumpeter (1883–1950)](/positioning/persons/s/schumpeter/) | critics of the heroic entrepreneur unnamed; "administered by the intellectuals" and "partly exogenous" cut, unsourced (closers 8) |
 | [Suzanne Simard (1960–)](/positioning/persons/s/simard/) | site review A9: unlinked; hook: fungal networks between plants, to be linked from the subject or ring that uses it; forestry claim "some jurisdictions" unsourced; critics of "nurturing" unnamed (closers 8) |
 | [George Gaylord Simpson (1902–1984)](/positioning/persons/s/simpson/) | "most contested concept" without a critic (Wright 1945? unchecked); "more rigorous" and "is acknowledged" unsourced; jeep accident 1943 not confirmed; Harvard to 1970 against Arizona from 1967 (closers 8) |
-| [Adam Smith (1723–1790)](/positioning/persons/s/smith-adam/) | "not in reason (contra Kant)" is an anachronism for a 1759 book (See also review); who doubts the standard resolution of the Adam Smith Problem; "contra Kant" for a book of 1759 (closers 8) |
 | [Elliott Sober (1948–)](/positioning/persons/s/sober/) | "too permissive" critics and those on human groups unnamed; his rejection of Fodor's argument (fodor l.54) missing; green-beetle example to check (closers 8) |
 | [Ricard Solé (1962–)](/positioning/persons/s/sole/) | site review A9: no link from a subject or ring; hook: liquid brains (cognition, complexity), to be linked from the subject or ring that uses it |
 | [Oswald Spengler (1880–1936)](/positioning/persons/s/spengler/) |  |
@@ -393,7 +388,6 @@ Batch P8 (m):
 
 Batch P6 (i, j, k, n, o, q):
 
-- **Kelly:** the Fundamental Postulate is quoted "they anticipate" (the original reads "he anticipates"); the Individuality Corollary lacks "from each other" (the 1955 book is not open).
 - **Kant:** A51/B75 "Thoughts without content…" is Kemp Smith's wording, not Meiklejohn's, and names no translator. Hamann's Metacritique: the SEP gives 1780 (written 1784, published 1800 on the page).
 - **Newton:** "in the same account" joins quotations from two SEP entries; the plague-years memorandum, the 1676 Oldenburg letter, Humphrey Newton and "Of Natures obvious laws" have no source. The fluxions treatise is said to be printed "only late, as *A Treatise…* (1737)", but Colson's *The Method of Fluxions and Infinite Series* (1736) came first (archive.org methodoffluxions00newt).
 - **Quine:** "Ontological questions … are on a par with questions of natural science" is said to be "as the IEP quotes" it, but no IEP Quine entry has it (perhaps the end of "Two Dogmas").

@@ -17,7 +17,7 @@ The programme began with population models. [Luigi Luca Cavalli-Sforza and Marcu
 
 ## Memetics
 
-[Richard Dawkins](#dawkins-1976)'s meme (1976) proposed the other route: a cultural replicator, copied from brain to brain as a gene is copied from body to body, with culture explained from the meme's point of view. The idea drew wide attention and a journal, but did not establish itself as a research programme. Memetics did not establish itself; [Bruce Edmonds](#edmonds-2005) (2005) argued that it had failed because the gene–meme analogy added no explanatory or predictive power beyond what was available without it. The dual-inheritance theorists kept the population thinking and, in [Henrich, Boyd and Richerson](#henrich-2008)'s "Five Misunderstandings about Cultural Evolution" (*Human Nature*, 2008), rejected the claim that cumulative, adaptive cultural evolution needs replicators at all.
+[Richard Dawkins](#dawkins-1976)'s meme (1976) proposed the other route: a cultural replicator, copied from brain to brain as a gene is copied from body to body, with culture explained from the meme's point of view. The idea drew wide attention and a journal, but did not establish itself as a research programme. [Bruce Edmonds](#edmonds-2005) (2005) argued that it had failed because the gene–meme analogy added no explanatory or predictive power beyond what was available without it. The dual-inheritance theorists kept the population thinking and, in [Henrich, Boyd and Richerson](#henrich-2008)'s "Five Misunderstandings about Cultural Evolution" (*Human Nature*, 2008), rejected the claim that cumulative, adaptive cultural evolution needs replicators at all.
 
 ## Cultural attraction
 

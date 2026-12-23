@@ -1,58 +1,98 @@
 ---
 layout: default
-lastmod: 2026-05-28
+lastmod: 2026-12-23
 title: "Joseph Schumpeter (1883–1950)"
-description: "Joseph Schumpeter, Austrian-American economist, saw creative destruction by entrepreneurs as the engine of a capitalism that undermines itself."
+description: "Joseph Schumpeter, economist: creative destruction, the one who gets it done, what one understands only afterwards, and what voting is for."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Schumpeter
 
 # Joseph Schumpeter (1883–1950)
 
-Joseph Schumpeter, the economist of creative destruction, was born on 8 February 1883 in Triesch, Moravia, Austria-Hungary (now Třešť, Czech Republic). His father, a textile manufacturer, died when Schumpeter was four. His mother remarried an Austrian general, and the family moved to Vienna. He was educated at the Theresianum (an elite military-civil academy) and the University of Vienna (doctorate in law, 1906), where he studied under the leading figures of the Austrian school of economics — [Eugen Böhm-Bawerk](https://en.wikipedia.org/wiki/Eugen_von_Böhm-Bawerk) and [Friedrich von Wieser](https://en.wikipedia.org/wiki/Friedrich_von_Wieser).
-
-He was professor at the University of Czernowitz (1909–11), then the University of Graz (1911–14). He was briefly Austrian Minister of Finance (1919) — a turbulent appointment during the post-war economic crisis that ended after seven months. He was then president of the Biedermann Bank in Vienna, which collapsed in 1924, leaving Schumpeter with personal debts he spent years repaying. His second wife, his mother, and his newborn son all died within weeks of each other in 1926.
-
-He emigrated to the United States; he was professor of economics at Harvard (1932–50), where he spent the rest of his career. At Harvard, Schumpeter was overshadowed by [John Maynard Keynes](https://en.wikipedia.org/wiki/John_Maynard_Keynes) — whose macroeconomic framework dominated post-war economics. Schumpeter regarded Keynes as brilliant but short-sighted — focused on the short run to the exclusion of the long-run processes of structural transformation that Schumpeter considered fundamental. His [*History of Economic Analysis*](#schumpeter-1954), a history of economic thought, was unfinished; it appeared posthumously in 1954, edited by Elizabeth Boody Schumpeter. He died on 8 January 1950 in Taconic, Connecticut.
+[Joseph Schumpeter](https://en.wikipedia.org/wiki/Joseph_Schumpeter) was born in Triesch, in Moravia, in 1883. He studied law and economics in Vienna. He was not yet thirty when he wrote his theory of economic development ([1911](#schumpeter-1911)). In 1919 he was for a short time Austria's minister of finance. From 1925 he was professor at Bonn, and from 1932 at Harvard. He died in 1950. His widow, Elizabeth Boody Schumpeter, brought out his large history of economic thought ([1954](#schumpeter-1954)).
 
 ---
 
 ## Creative destruction
 
-[*Capitalism, Socialism and Democracy*](#schumpeter-1942) (1942) — Schumpeter's most influential work — introduced the concept that became his signature. Creative destruction is the "process of industrial mutation... that incessantly revolutionises the economic structure from within, incessantly destroying the old one, incessantly creating a new one." The phrase draws on [Marx](/positioning/persons/m/marx/)'s analysis of capitalism's self-transforming character but redirects it: where Marx saw the destruction as leading to capitalism's collapse, Schumpeter saw it as capitalism's defining strength.
+The farm went from crop rotation to machines, linked to elevators and railways. The water wheel became the power station. The mail coach became the aeroplane. Each time something new came from within the economy, and the old did not survive it. "This process of Creative Destruction is the essential fact about capitalism" ([*Capitalism, Socialism and Democracy*](#schumpeter-1942), 1942). It never stands still, and it cannot. (Werner Sombart had written something similar in 1913, about how a shortage of wood led to coal.)
 
-The mechanism is innovation. Not incremental improvement (lowering costs, refining processes) but structural novelty: a new product that displaces the old, a new method that renders the existing one obsolete, a new market that restructures the industry. The railroad destroyed the stagecoach; the automobile destroyed the horse-drawn economy; the digital platform is destroying the retail infrastructure. The destruction is not incidental to the creation; it is constitutive of it.
+Economists usually ask how firms get on with what there is. But the question is how it comes about and perishes.
 
-The entrepreneur is the agent of creative destruction — not the rational optimiser of neoclassical theory or the manager who optimises within existing structures, but the innovator who breaks them. Entrepreneurship in Schumpeter's sense is not a permanent disposition but a function: it is performed when someone introduces a new combination — new products, new methods of production, new markets, new sources of supply, and new forms of industrial organisation — and it ceases when the innovation is absorbed into routine. The distinction between the entrepreneur (who innovates) and the manager (who administrates) is central to Schumpeter's economics and has been widely adopted, though the sharp separation has been contested. [*The Theory of Economic Development*](#schumpeter-1911) (1911) treats the entrepreneur, innovation, and economic development as a dynamic process.
+So one must look at a different competition from the one in the textbooks. That the shop next door is a little cheaper does not matter much. What matters is the new product and the new method. They do not take a little of a firm's profit. They take away the ground it stands on. The one compares with the other, he says, as a bombardment with forcing a door.
 
-[*Capitalism, Socialism and Democracy*](#schumpeter-1942) argued that capitalism's dynamism would ultimately undermine it, not through economic failure but through cultural success — the rationalisation, bureaucratisation, and intellectual hostility that capitalism itself produces would erode the social framework on which entrepreneurship depends. The prediction — capitalism replaced by a rationalised socialism — has not been borne out in the form Schumpeter expected. The broader observation — that capitalism generates cultural forces hostile to its own continuation — has continued to resonate, particularly in discussions of post-industrial economies, the "knowledge class," and the politics of innovation.
+**Brakes.** A large firm keeps others away with patents and long contracts. Is this not harmful? Not always. Cars go faster *because* they have brakes. Whoever risks something new wants to be protected in some way.
 
-The attempt to build a formal theory of innovation has been pursued by evolutionary economists ([Nelson and Winter](#nelson-1982), 1982; [Giovanni Dosi](https://en.wikipedia.org/wiki/Giovanni_Dosi) and the Sussex school) using agent-based models, population-level selection and path-dependence.
-
----
-
-## Business cycles and long waves
-
-[*Business Cycles*](#schumpeter-1939) (1939) — Schumpeter's most technically ambitious work — argued that economic fluctuations are not random disturbances to an equilibrium path but structural consequences of the innovation process. Innovations cluster in time (because successful innovations attract imitators and open complementary opportunities), producing periods of expansion; the subsequent absorption and rationalisation of the innovations produces contractions. Schumpeter layered three wave cycles — [Kitchin](https://en.wikipedia.org/wiki/Kitchin_cycle) (short, ~3–5 years), [Juglar](https://en.wikipedia.org/wiki/Juglar_cycle) (medium, ~7–11 years), and [Kondratiev](https://en.wikipedia.org/wiki/Kondratiev_wave) (long, ~40–60 years) — to model the overlapping dynamics of different kinds of innovation.
-
-The long-wave theory — that major technological revolutions (steam, railroads, electricity, automobiles, information technology) produce Kondratiev-length cycles of expansion and contraction — has been influential in economic history and in innovation studies, though the empirical evidence for regular long waves is contested. The clustering of innovations in particular periods is well-documented; whether the clustering produces predictable long-wave dynamics is a different and harder question.
+**Silk stockings.** Queen Elizabeth had silk stockings. What capitalism achieves is not more of them for queens. It is that factory girls can buy them too, and have to work less and less for them.
 
 ---
 
-## Where Schumpeter stops
+## The one who gets it done
 
-Schumpeter's entrepreneur is a heroic figure — the visionary who breaks the existing order and creates a new one. The characterisation has been criticised as romanticising a narrow subset of economic actors and ignoring the structural, institutional, and collective conditions that make innovation possible. [William Baumol](https://en.wikipedia.org/wiki/William_Baumol) argued that entrepreneurship is not a personality type but a response to incentive structures — that the same individuals can be productive, unproductive, or destructive entrepreneurs depending on the institutional rules they face. Whether innovation is primarily driven by exceptional individuals (Schumpeter's account) or by institutional environments that channel ordinary ambition into innovative activity (Baumol's revision) is a question that shapes innovation policy.
+What is new is mostly put together from what was there. Schumpeter names five ways: a new product, a new way of making it, a new market, a new source of materials, a new way of organising a trade ([*Theorie der wirtschaftlichen Entwicklung*](#schumpeter-1911), here after the edition of 1926). Whoever carries out such a thing is an *entrepreneur*.
+
+But only for as long as he does it. When he goes on to run his firm in the usual way he is one no longer. So hardly anybody remains one for a whole life. It can be a railway. It can also be a certain kind of sausage or toothbrush.
+
+He need not have invented it. "The inventor produces ideas, the entrepreneur 'gets things done'" ([1947](#schumpeter-1947)). The Greeks knew enough to build a steam engine, and did not build one. Leibniz thought of the Suez Canal, and for two hundred years nothing came of it.
+
+Why does one do this? Not for money alone. There is the dream of a kingdom of one's own, and there is the will to win.
+
+---
+
+## Afterwards one understands it
+
+Something changes, and people have to answer. They can do more of what they are already doing. Or they do something that nobody has done before. Schumpeter calls the second a *creative* response ([1947](#schumpeter-1947)). It "can always be understood *ex post*; but it can practically never be understood *ex ante*". Afterwards one can explain it. Beforehand hardly anybody could have.
+
+And it changes what comes after. From the situation it creates, no bridge leads to the one that would otherwise have come.
+
+---
+
+## Why it goes up and down
+
+When one has succeeded others follow, first a few and then most. So what is new comes in clusters ([*Business Cycles*](#schumpeter-1939), 1939). A railway is built through new country. Now every place there has a different value, and nobody can calculate as before. Everything has to settle again.
+
+He distinguished waves of three lengths, of about forty months, ten years and sixty years. One may take this simply as a convenient way of describing, he wrote. That there are several waves follows from his theory. That there are just three does not.
+
+---
+
+## What voting is for
+
+Imagine a country in which the majority decides, quite properly, to persecute Christians, to burn witches and to slaughter Jews. We would not think it right because there had been a vote. So democracy, says Schumpeter, is not an end in itself. It is a way of reaching decisions ([1942](#schumpeter-1942)).
+
+One often imagines it so: the people wants something, and the politicians carry it out. But such a will is not there beforehand. For the most part it is made, as advertising makes a wish. And with advertising there is at least a check. A bad cigarette will not sell for ever, however pretty the girl in the picture. In politics there is nothing that works as well.
+
+So he turns it round. Some people want to govern, and they compete for votes. This is democracy.
+
+---
+
+## Undone by success
+
+"Can capitalism survive? No. I do not think it can." He did not mean this as a prophecy. One can only say in which direction things are moving.
+
+It will not fail because it does badly. It will fail because it does well. Finding something new becomes the work of trained specialists, day after day. Then nobody is needed any more to push it through. And capitalism has taught people to ask for reasons everywhere. They asked kings and popes. In the end they ask why somebody should own a factory. "The stock exchange is a poor substitute for the Holy Grail."
+
+**No help from Darwin.** He used the word *evolution* for such changes, though he did not like it much ([1939](#schumpeter-1939)). But whether there is a struggle for existence in business has to be shown from business itself ([1954](#schumpeter-1954)).
+
+---
+
+## Critics
+
+**Is choosing leaders enough?** Whoever has to obey laws should have a say in them, and an equal one. If one holds democracy to be right for reasons like this, then it is not enough that citizens choose who governs them ([Tom Christiano and Sameer Bajaj](#christiano-2024) set out the dispute).
+
+**The long waves.** Most economists did not believe in them. [Jan Fagerberg](#fagerberg-2003) (2003) tells how Simon Kuznets doubted them in 1940, and how in the slump of the 1970s people came back to them.
 
 ---
 
 ## References
 
-- <span id="nelson-1982"></span>**[Nelson, Richard R.](/positioning/persons/n/nelson/)** and [Sidney G. Winter](https://en.wikipedia.org/wiki/Sidney_G._Winter) (1982). *An Evolutionary Theory of Economic Change*. Cambridge, MA: Belknap Press of Harvard University Press.
+- <span id="christiano-2024"></span>**Christiano, Tom** and Sameer Bajaj (2024). [Democracy](https://plato.stanford.edu/entries/democracy/). *Stanford Encyclopedia of Philosophy* (first published 27 July 2006; substantive revision 18 June 2024).
+- <span id="fagerberg-2003"></span>**Fagerberg, Jan** (2003). [Schumpeter and the revival of evolutionary economics: an appraisal of the literature](https://doi.org/10.1007/s00191-003-0144-1). *Journal of Evolutionary Economics* 13(2): 125–159. Open copy: [working paper, University of Oslo](https://www.sv.uio.no/tik/forskning/forskergrupper/innovasjonsgruppen/InnoWP/archive/wpno001-2003.pdf).
 - <span id="schumpeter-1911"></span>**Schumpeter, Joseph A.** (1911). *Theorie der wirtschaftlichen Entwicklung*. Duncker & Humblot. English: *The Theory of Economic Development*. Cambridge, Mass.: Harvard University Press, 1934.
 - <span id="schumpeter-1939"></span>**Schumpeter, Joseph A.** (1939). *Business Cycles: A Theoretical, Historical, and Statistical Analysis of the Capitalist Process*, 2 vols. New York: McGraw-Hill.
 - <span id="schumpeter-1942"></span>**Schumpeter, Joseph A.** (1942). *Capitalism, Socialism and Democracy*. New York: Harper.
+- <span id="schumpeter-1947"></span>**Schumpeter, Joseph A.** (1947). [The creative response in economic history](https://doi.org/10.1017/S0022050700054279). *Journal of Economic History* 7(2): 149–159. Open scan: [Schumpeter archive](https://schumpeter.info/quellen/Journaleh7.pdf).
 - <span id="schumpeter-1954"></span>**Schumpeter, Joseph A.** (1954). *History of Economic Analysis*, ed. Elizabeth Boody Schumpeter. New York: Oxford University Press.
 
 ---
 
-See also: [Darwinism](/positioning/subjects/d/darwinism/) · [Evolution](/positioning/subjects/e/evolution/) · [Economic and Institutional Change](/positioning/subjects/e/evolution/economic-change/)
+See also: [Economic and institutional change](/positioning/subjects/e/evolution/economic-change/) · [Political philosophy](/positioning/subjects/p/political-philosophy/)
