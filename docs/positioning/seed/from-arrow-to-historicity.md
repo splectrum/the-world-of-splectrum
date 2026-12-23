@@ -29,7 +29,7 @@ A fossil retains information about the past because entropy deposited it there. 
 
 [Prigogine](/positioning/persons/p/prigogine/) generalised the point. Dissipative structures maintain themselves far from equilibrium through continuous entropy exchange. In [*From Being to Becoming*](#prigogine-1980) (1980), he frames this as the difference between a physics of being — deterministic, time-symmetric, without history — and a physics of becoming, where irreversibility makes structure, novelty, and evolution possible. "It is precisely through irreversible processes associated with the arrow of time that nature achieves its most delicate and complex structures" ([*The End of Certainty*](#prigogine-1997), 1997).
 
-A fossil retains information about the past because entropy deposited it there. An organism retains information about its past and sustains the conditions for retaining it, at thermodynamic cost; what it retains can feed into what it does next.
+An organism retains information about its past and sustains the conditions for retaining it, at thermodynamic cost; what it retains can feed into what it does next.
 
 ## From retention to historicity
 

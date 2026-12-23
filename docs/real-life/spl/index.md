@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-10-14
 title: "About the Project"
-description: "Real Life pages about the project itself: Start Here, SPLectrum 101 and The 9-Box Homepage."
+description: "Pages about the project itself: Start Here as the way in, SPLectrum 101 for the philosophy in a nutshell, and The 9-Box Homepage on the site's structure."
 sitemap: false
 ---
 

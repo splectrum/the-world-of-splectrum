@@ -89,7 +89,7 @@ tree from root by walking to the target path, applying the change, and
 writing new tree objects back up. Intermediate directories are created
 on put; type conflicts throw.
 
-## Current State
+## State when archived
 
 Proven under Bare on bare-fs. Put (creates files + intermediate dirs),
 get (reads content, throws correctly), select (three visibility modes
@@ -106,7 +106,7 @@ Uses upstream isomorphic-git. The plan was to move to
 plumbing); in the platform, Mycelium's git module uses
 it as one of its engines.
 
-## Intention
+## Intention at the time
 
 The base fabric layer. Grows to include: Kafka topic management,
 Hypercore ref-log for data state propagation, AVRO-encoded operations

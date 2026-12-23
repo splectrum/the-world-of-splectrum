@@ -1,13 +1,13 @@
 ---
 layout: default
 lastmod: 2026-05-06
-title: "The applied seed - Engineering"
+title: "The applied seed — Engineering"
 description: "The SPLectrum seed translated into engineering — data entities, protocols, owners and personas. A low-friction mapping from philosophy to design."
 ---
 
-[Home](/) > [The SPLectrum Seed](/seed/) > The applied seed - Engineering
+[Home](/) > [The SPLectrum Seed](/seed/) > The applied seed — Engineering
 
-# The applied seed - Engineering
+# The applied seed — Engineering
 
 Engineering is applied — different from the philosophical or human-reality views in this seed section. There is no direct fit; SPLectrum Engineering aims for a low-friction translation in the logical design space. This page maps engineering vocabulary onto the seed; further explanation belongs in the engineering section.
 

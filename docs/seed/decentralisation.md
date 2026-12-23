@@ -17,7 +17,7 @@ Differentiation produces a boundary: something is, because it is not its context
 
 **P1 — Language is relational.**
 
-As per the [original principles](/seed/original/). A relation's reach depends on what it relates to — a community's language reaches its members and does not reach outside without translation.
+As per the [original principles](/seed/original/). A language's reach depends on what it relates to — a community's language reaches its members and does not reach outside without translation.
 
 **P2 — Language is the medium through which a subject experiences reality.**
 

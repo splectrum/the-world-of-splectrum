@@ -35,7 +35,7 @@ Whitehead's triad is cosmological: it holds for every actual entity, from an ele
 
 In Nishida the three find their unity in absolute nothingness — the place (*basho*) in which all tensions are held, a groundless ground.
 
-### Bakhtin — dialogism as belonging, privacy, and creativity in one concept
+### Bakhtin — the word, outsideness, polyphony
 
 [Mikhail Bakhtin's](/positioning/persons/b/bakhtin/) dialogism holds all three values together through a single concept. Belonging: meaning is produced between speakers, not within them — every word is "half someone else's" ([*The Dialogic Imagination*](#bakhtin-1975)), and the utterance is always addressed, always responsive. Privacy: outsideness (*vnenakhodimost'*) — you see me as I cannot see myself, and this surplus of seeing is constitutive of understanding, not a limitation. The other's perspective on my life is something I structurally cannot have from the inside. Creativity: polyphony — genuinely distinct voices held together without merging into one, producing new meaning through their interaction.
 
@@ -89,7 +89,7 @@ Bakhtin holds the three as features of how language works — of the utterance, 
 
 ## How the triad surfaces
 
-The three values arrive separately across the tradition. Belonging is carried by the dialogical and communitarian thinkers (Buber, Levinas, Heidegger, MacIntyre, Sandel); privacy by the phenomenologists and philosophers of subjectivity (Merleau-Ponty, Levinas's interiority, Zahavi's for-me-ness, and Nagel for the irreducible point of view it rests on); creativity by the process philosophers and the theorists of social imagination (Whitehead, Bergson, Castoriadis, Arendt, James, Deleuze). Each strand carries its value with depth and precision.
+The three values arrive separately across the tradition. Belonging is carried by the dialogical and communitarian thinkers (Buber, Levinas, Heidegger, Stein, MacIntyre, Sandel); privacy by the phenomenologists and philosophers of subjectivity (Merleau-Ponty, Levinas's interiority, Zahavi's for-me-ness, Arendt's private realm, and Nagel for the irreducible point of view it rests on); creativity by the process philosophers and the theorists of social imagination (Whitehead, Bergson, Castoriadis, Arendt, James, Deleuze). Each strand carries its value with depth and precision.
 
 In four thinkers something like all three comes together, each through a different material: Taylor across his history of the modern self and his politics of recognition, Whitehead through a cosmology, Nishida through the self-aware act, Bakhtin through the working of language. That the three surface together in materials this far apart — history, cosmos, act, utterance — is the resonance: the three tend to arrive together wherever thought takes up the subject among others.
 

@@ -29,8 +29,8 @@ These categories overlap. Modern languages are often multi-paradigm.
 
 Formal language theory classifies languages by the grammar needed to generate them: regular, context-free, context-sensitive, recursively enumerable — the [Chomsky hierarchy](https://en.wikipedia.org/wiki/Chomsky_hierarchy). Most software languages are context-free at the parsing level; their semantics sits in type systems, evaluation rules, and execution models.
 
-Whether the software-language categories above map cleanly onto the Chomsky hierarchy, and whether that mapping reveals structural properties useful to SPLectrum's framework — open territory. More coming.
+Whether the software-language categories above map cleanly onto the Chomsky hierarchy, and whether that mapping reveals structural properties useful to SPLectrum's framework — open territory.
 
 ## Where SPLectrum engineering sits
 
-SPLectrum's engineering uses [Bare](/engineering/third-party-software/bare/) as the default runtime — JavaScript, dynamically typed, flexible. Data schemas are defined in [AVRO](/engineering/mycelium/avro/), a declarative schema language. Protocols in SPLectrum are data transformations; see [the applied seed — engineering](/seed/engineering/) for the foundational translation.
+The HAICC platform runs on [Bare](/engineering/third-party-software/bare/) as the default runtime — JavaScript, dynamically typed, flexible. Data schemas are defined in [AVRO](/engineering/mycelium/avro/), a declarative schema language. The platform's protocols bundle actions under a single concern; see [the applied seed — engineering](/seed/engineering/) for the foundational translation.

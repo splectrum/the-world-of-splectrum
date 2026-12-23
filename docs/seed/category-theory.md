@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-11-29
 title: "When category theory and the seed meet"
-description: "The SPLectrum seed and category theory: objects and arrows read as P0 and P1 in mathematical form, and the theory's higher levels trace the rest of the seed."
+description: "The SPLectrum seed and category theory: objects and arrows read as P0 and P1 in mathematical form, and the higher levels trace the rest of the seed."
 ---
 
 [Home](/) > [The SPLectrum Seed](/seed/) > When category theory and the seed meet

@@ -2,14 +2,14 @@
 layout: default
 lastmod: 2026-12-15
 title: "The seed and Language"
-description: "What language is in the seed's terms — the language side of creation, contingency, and the broad view."
+description: "What language is in the SPLectrum seed's terms: the language side of creation, the contingency of every language, and the broad view of what counts as one."
 ---
 
 [Home](/) > [The SPLectrum Seed](/seed/) > The seed and Language
 
 # The seed and Language
 
-This page focuses on the language side of creation. Language is the key component to understand and give a subject the power to create.  
+This page focuses on the language side of creation. Language is the key component to understand and give a subject the power to create.
 
 **P0 — Being implies language.**<br/>
 Being and language arise together through differentiation. But being is only ever known through its accompanying language: the relational produced by the act of differentiation. The seed takes a broad view. Language is not limited to human communication, but we as humans are.

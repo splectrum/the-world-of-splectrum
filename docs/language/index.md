@@ -7,7 +7,7 @@ description: "Language as the dynamic side: what a language is, with SPLectrum's
 
 [Home](/) > Language
 
-# Language - The Relational
+# Language — The Relational
 
 If being implies language, language is wherever there is interaction — far beyond human communication, into all relational activity.
 

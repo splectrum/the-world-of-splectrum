@@ -7,12 +7,12 @@ description: "The SPLectrum seed and its many facets — six principles on langu
 
 [Home](/) > The Seed
 
-# The Seed - The Foundation
+# The Seed — The Foundation
 
 The foundation of SPLectrum. Six principles on language and what languages all have in common. The [broad sense of language](/language/) is in play here — far beyond human communication, into all relational activity. This section looks at the seed principles through the spectacles of different disciplines.
 
 **[The original principles](/seed/original/)**<br>
-P0–P5 in bare form. Five principles on relational, with a sixth creational added.
+P0–P5 in bare form. Five relational principles, and a sixth, creational, added.
 
 **[The seed and Language](/seed/language/)**<br>
 What language is in the seed's terms — P0 and P1 as the structural base, contingency, and why pluralism follows.
@@ -36,9 +36,9 @@ The seed as a metalanguage of common principles: one approach on the how, equal 
 A subject's experience as its own, and decentralisation as how communities naturally form.
 
 **[The seed and Complex Adaptive Systems](/seed/complex-adaptive-systems/)**<br>
-The seed expressed in CAS vocabulary — agents, adaptation, self-organization, emergence. Where the rhymes are clean and where they stop.
+The seed expressed in CAS vocabulary — agents, adaptation, self-organisation, emergence. Where the rhymes are clean and where they stop.
 
-**[The applied seed - Engineering](/seed/engineering/)**<br>
+**[The applied seed — Engineering](/seed/engineering/)**<br>
 SPLectrum's attempt at a seamless translation of the seed into engineering design.
 
 **[When category theory and the seed meet](/seed/category-theory/)**<br>

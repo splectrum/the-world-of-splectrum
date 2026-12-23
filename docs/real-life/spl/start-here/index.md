@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Start Here"
-description: "New to SPLectrum? The project in broad strokes, how the site is written, and three ways to get stuck in."
+description: "New to SPLectrum? The project in broad strokes, how the site is written, and three ways to get stuck in: the site's structure, the blog, or the Seed."
 lastmod: 2026-10-14
 ---
 

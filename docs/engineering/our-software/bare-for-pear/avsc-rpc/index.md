@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-11-08
 title: "avsc-rpc — Avro RPC Protocol"
-description: "avsc-rpc is the Avro RPC/IPC layer extracted from avsc v5 and maintained as a standalone library for the Bare runtime."
+description: "avsc-rpc is the Avro RPC/IPC layer extracted from avsc v5 and maintained as a standalone library for the Bare runtime, one of the bare-for-pear modules."
 ---
 
 [Home](/) > [Engineering](/engineering/) > [Our Software](/engineering/our-software/) > [bare-for-pear](/engineering/our-software/bare-for-pear/) > avsc-rpc

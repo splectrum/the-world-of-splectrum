@@ -24,7 +24,7 @@ Historicity is what makes experience possible. A subject is a being, so language
 
 The loop is single-subject: historicity shapes the language; language is the medium of experience; experience builds further historicity; historicity reshapes the language. Directionality is internal — generated from within, not imposed.
 
-CAS reads this as: the agent (the subject as historicity-shaped output-producer), the landscape (path-shaped terrain favouring some continuations over others), self-organization (the internal teleology), adaptation (the loop).
+CAS reads this as: the agent (the subject as historicity-shaped output-producer), the landscape (path-shaped terrain favouring some continuations over others), self-organisation (the internal teleology), adaptation (the loop).
 
 ## P3 — Language is where subjects share knowledge about reality
 

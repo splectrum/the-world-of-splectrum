@@ -9,7 +9,7 @@ description: "The aesthetics branch on interpretation and reception, meaning as 
 
 # Hermeneutics and rasa
 
-In the traditions of interpretation and reception, the dynamic of meaning is just as visible but goes by other words — it runs as *understanding*, as *disclosure*, as *relish*, never filed under aesthetics and no less the motion of meaning for that. Look at where meaning is described as *arriving*.
+In the traditions of interpretation and reception, the dynamic of meaning is just as visible but goes by other words — it runs as *understanding*, as *disclosure*, as *relish*. Look at where meaning is described as *arriving*.
 
 ---
 
@@ -21,7 +21,7 @@ In the traditions of interpretation and reception, the dynamic of meaning is jus
 
 ---
 
-Two traditions, three faces, and in none of them the word *aesthetics*. The motion runs here as understanding, as disclosure, as the relish of a shared feeling — interpretation and reception, meaning described as arriving in the meeting.
+Two traditions, three faces. The motion runs here as understanding, as disclosure, as the relish of a shared feeling — interpretation and reception, meaning described as arriving in the meeting.
 
 ---
 

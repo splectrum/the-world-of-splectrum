@@ -24,6 +24,7 @@ That is evolution: no plan unfolding, nobody outside drawing the map, just subje
 
 ### See also
 
+- [Reality / Emergence](/reality/emergence/)
 - [Blog / Reality series / SPLectrum and Emergence](/blog/2026/10/splectrum-and-emergence/)
 - [Positioning / Subjects / Evolution](/positioning/subjects/e/evolution/)
 - [The Seed / The seed and Interrelational Pluralism](/seed/interrelational-pluralism/)

@@ -9,7 +9,7 @@ description: "Cognition as the process that generates a subject's experiencing o
 
 # Cognition and Core Philosophy
 
-In the SPLectrum seed, P2 holds that language is the medium through which a subject experiences reality — and cognition is the process that generates that experiencing. The process runs within the medium, working with meaning and generating meaning, and above all disclosing reality to the subject. That reality is always subjective: it is shaped by the specific implementation of the cognition process, and by the cognitive capabilities that come with it. The position is stated in full in the Seed section, at the seed and Cognition; the field it resonates with — the approaches in core philosophy that hold cognising as running within experience — is mapped at [cognition in core philosophy](/positioning/subjects/c/cognition/philosophy/core/). This piece reads the resonance points.
+In the SPLectrum seed, P2 holds that language is the medium through which a subject experiences reality — and cognition is the process that generates that experiencing. The process runs within the medium, working with meaning and generating meaning, and above all disclosing reality to the subject. That reality is always subjective: it is shaped by the specific implementation of the cognition process, and by the cognitive capabilities that come with it. The field it resonates with — the approaches in core philosophy that hold cognising as running within experience — is mapped at [cognition in core philosophy](/positioning/subjects/c/cognition/philosophy/core/). This piece reads the resonance points.
 
 ## No second process
 
@@ -21,7 +21,7 @@ The second resonance is the medium delivering reality already loaded. [Husserl](
 
 ## Primed by what came before
 
-The third resonance is history in every arrival. [Bergson](/positioning/persons/b/bergson/): there is no perception which is not full of memories — the unloaded percept never occurs. [Gadamer](/positioning/persons/g/gadamer/): understanding runs on pre-judgement delivered by tradition, the ground of knowing rather than its contamination. [Yogācāra](https://en.wikipedia.org/wiki/Yogachara) reached the same structure early: each perception conditioned by the seeds of past experience. And [Wittgenstein](/positioning/persons/w/wittgenstein/)'s background of training is the same priming seen from the community's side. In the seed this is the process working with meaning it has already acquired — cognition acquiring through experience means every experiencing runs on the accumulated result of the ones before.
+The third resonance is history in every arrival. [Bergson](/positioning/persons/b/bergson/): there is no perception which is not full of memories — the unloaded percept never occurs. [Gadamer](/positioning/persons/g/gadamer/): understanding runs on pre-judgement delivered by tradition, the ground of knowing rather than its contamination. [Yogācāra](/positioning/subjects/y/yogacara/) reached the same structure early: each perception conditioned by the latent traces (*bīja*) of past experience. And [Wittgenstein](/positioning/persons/w/wittgenstein/)'s background of training is the same priming seen from the community's side. In the seed this is the process working with meaning it has already acquired — cognition acquiring through experience means every experiencing runs on the accumulated result of the ones before.
 
 ## Each subject's reality its own
 

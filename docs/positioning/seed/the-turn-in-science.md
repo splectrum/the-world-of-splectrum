@@ -31,7 +31,7 @@ In SPLectrum's philosophy, language is the medium through which a subject — wh
 
 The connection to [loop quantum gravity](https://plato.stanford.edu/entries/quantum-gravity/) — where spacetime itself is quantised and relational, with no fixed background — is natural. If spacetime is relational, quantum states should be too.
 
-**Growth.** A small community: Laudisa, Smerlak, [Bitbol](https://en.wikipedia.org/wiki/Michel_Bitbol). The [SEP entry](#rovelli-2025) (2002) gave institutional recognition. In 2010, [van Fraassen](/positioning/persons/v/van-fraassen/) published "[Rovelli's World](#van-fraassen-2010)" — identifying the central challenge: if facts are relative, what connects different observers' accounts?
+**Growth.** A small community: Laudisa, Smerlak, [Bitbol](https://en.wikipedia.org/wiki/Michel_Bitbol). [Laudisa](#rovelli-2025) and [Rovelli](#rovelli-2025) wrote the SEP entry (2002). In 2010, [van Fraassen](/positioning/persons/v/van-fraassen/) published "[Rovelli's World](#van-fraassen-2010)" — pressing the central challenge (if facts are relative, what connects different observers' accounts?) and concluding that the consistency questions resolve when the relational character of the description is taken fully seriously.
 
 **Decoherence as mechanism.** Early RQM stated the principle: facts are relative. Maturation came through [decoherence](https://plato.stanford.edu/entries/qm-decoherence/) — the physical process producing stable, shared facts from relational ones. [Di Biagio](#di-biagio-2021) and [Rovelli](#di-biagio-2021) (2021) introduced stable facts — facts whose relativity can be ignored. The classical world is the world of stable facts. But decoherence is itself relational.
 

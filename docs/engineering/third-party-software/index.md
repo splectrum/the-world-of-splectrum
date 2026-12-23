@@ -18,6 +18,6 @@ Software maintained by others, as it comes from upstream. This section documents
 
 ## Other Software
 
-- [Docker](/engineering/third-party-software/docker/) — the containers the swarm's nodes run in.
+- [Docker](/engineering/third-party-software/docker/) — the containers the swarm's nodes ran in, on an earlier release.
 - [isomorphic-git](/engineering/third-party-software/isomorphic-git/) — pure-JavaScript git, with pako for zlib, under Mycelium's git.
-- [React and htm](/engineering/third-party-software/react-and-htm/) — Splectral's browser shell, without a build step.
+- [React and htm](/engineering/third-party-software/react-and-htm/) — SPLectral's browser shell, without a build step.

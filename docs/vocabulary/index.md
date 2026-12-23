@@ -7,7 +7,7 @@ description: "Concepts made explicit: SPLectrum's glossary, and what a vocabular
 
 [Home](/) > Vocabulary
 
-# Vocabulary - The Conceptual
+# Vocabulary — The Conceptual
 
 Concepts made explicit. A vocabulary is the static side of language: the concepts that label the relational they represent, seen at rest. It is a whole way of talking, wider than any one game: a vocabulary spans many language games, and each game uses a subset of its concepts.
 

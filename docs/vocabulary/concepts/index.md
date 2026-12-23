@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-12-15
 title: "Vocabulary — Concepts"
-description: "Cross-cutting concepts in SPLectrum's treatment of vocabulary."
+description: "Cross-cutting concepts in SPLectrum's treatment of vocabulary: what a vocabulary is, and the structure of concepts, relations and language games."
 ---
 
 [Home](/) > [Vocabulary](/vocabulary/) > Concepts

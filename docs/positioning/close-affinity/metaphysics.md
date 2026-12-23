@@ -21,7 +21,7 @@ The [constructive impulse](/positioning/subjects/m/metaphysics/the-constructive-
 
 ## The critical branch
 
-The [critical branch](/positioning/subjects/m/metaphysics/the-critical-branch/) holds that metaphysics cannot be worked from a standpoint outside the knower — Kant's Copernican turn, where what can be known answers to what the subject brings. What resonates is that turn itself: reality approached from the seat of the subject, the view from nowhere refused. The seating is the shared move — metaphysics done from within the subject's situation rather than from above it.
+The [critical branch](/positioning/subjects/m/metaphysics/the-critical-branch/) holds that metaphysics cannot be worked from a standpoint outside the knower — [Kant](/positioning/persons/k/kant/)'s Copernican turn, where what can be known answers to what the subject brings. What resonates is that turn itself: reality approached from the seat of the subject, the view from nowhere refused. The seating is the shared move — metaphysics done from within the subject's situation rather than from above it.
 
 ## The disclosive branch
 

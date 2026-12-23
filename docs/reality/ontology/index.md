@@ -5,7 +5,7 @@ title: "Ontology — the concepts of the language"
 description: "SPLectrum's ontology pillar: the entities of reality are the concepts of the language, each a being by its difference, chosen, contingent and specific."
 ---
 
-[Home](/) > [Reality](/reality/) > Ontology
+[Home](/) > [Reality](/reality/) > Ontology — the concepts of the language
 
 # Ontology — the concepts of the language
 
@@ -15,7 +15,7 @@ In SPLectrum's philosophy, ontology is the field concerned with the concepts —
 
 ## One of three fields
 
-It is one of three fields working together. Epistemology is concerned with experience — the learning loop, the tooling in motion as a subject works the private and the shared. Aesthetics is concerned with the dynamic — those same concepts tied and worked into expression. Ontology is concerned with the concepts themselves, held still: the vocabulary at rest, and the question of how its concepts come to be chosen.
+It is one of the three fields of realisation, working together. Epistemology is concerned with experience — the learning loop, the tooling in motion as a subject works the private and the shared. Aesthetics is concerned with the dynamic — those same concepts tied and worked into expression. Ontology is concerned with the concepts themselves, held still: the vocabulary at rest, and the question of how its concepts come to be chosen.
 
 The difference is not one of access. It is not that the concepts hide something behind them; it is that there is no behind — a concept is exhausted by its place among the others. Ontology holds that vocabulary still and asks what it is made of and how it is cut.
 

@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-12-18
 title: "The structure of vocabulary"
-description: "The structure of vocabulary: concepts as wrappers around relations, the concept set and algorithm of a language game, and how that maps onto category theory."
+description: "The structure of vocabulary: concepts as wrappers around relations, the concept set and algorithm of a language game, and the map onto category theory."
 ---
 
 [Home](/) > [Vocabulary](/vocabulary/) > [Concepts](/vocabulary/concepts/) > Structure

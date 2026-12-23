@@ -2,14 +2,14 @@
 layout: default
 lastmod: 2026-11-08
 title: "Docker"
-description: "Docker Engine as the HAICC platform uses it: each swarm node on Bare in a hardened container, one network per swarm, logs read by Splectral."
+description: "Docker Engine as the HAICC platform used it: each swarm node on Bare in a hardened container, one network per swarm, logs read by SPLectral."
 ---
 
 [Home](/) > [Engineering](/engineering/) > [Third Party Software](/engineering/third-party-software/) > Docker
 
 # Docker
 
-**[Docker Engine](https://docs.docker.com/engine/)** runs the swarm's nodes: each node runs on [Bare](/engineering/third-party-software/bare/) in a Docker container on the host.
+**[Docker Engine](https://docs.docker.com/engine/)** ran the swarm's nodes on an earlier release: each node ran on [Bare](/engineering/third-party-software/bare/) in a Docker container on the host. Swarms return as their packages are brought to strict schema contracts ([vision](/engineering/vision/)).
 
 ---
 
@@ -21,7 +21,7 @@ description: "Docker Engine as the HAICC platform uses it: each swarm node on Ba
 
 **Networks.** One Docker network per swarm, made with its first node and removed with its shutdown. Containers and networks are labelled with the install and the swarm, so a shutdown leaves nothing behind in Docker.
 
-**Logs.** A node's log is its container's output (`docker logs`), in JSON lines; Splectral's server reads it there, and pauses and resumes nodes through Docker.
+**Logs.** A node's log is its container's output (`docker logs`), in JSON lines; SPLectral's server reads it there, and pauses and resumes nodes through Docker.
 
 ## See Also
 - [Docker Engine documentation](https://docs.docker.com/engine/)

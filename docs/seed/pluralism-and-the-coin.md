@@ -5,11 +5,11 @@ title: "The Seed, Pluralism and the Coin"
 description: "The seed as a metalanguage of common principles: one approach on the how, equal standing on the what, two faces of one coin, said from the perimeter."
 ---
 
-[Home](/) > [The SPLectrum Seed](/seed/) > Pluralism and the coin
+[Home](/) > [The SPLectrum Seed](/seed/) > The Seed, Pluralism and the Coin
 
 # The Seed, Pluralism and the Coin
 
-The seed principles are not one more position about what reality contains. They are a metalanguage: a small set of common principles about how any position at all comes to be statable — a being and its language, the relational character of that language, the medium of experience, sharing, mixing. Their subject-matter is the *common*: the properties shared by the set of all languages. It puts no constraints on language content, nor on the relationships between languages. What it makes statements about is the envelope every voice already speaks within: relational language, meaning expressed and shared, understanding built up enough for agreement and disagreement alike to be *about* something.
+The seed principles are not one more position about what reality contains. They are a metalanguage: a small set of common principles about how any position at all comes to be statable — a being and its language, the relational character of that language, the medium of experience, sharing, mixing. Their subject-matter is the *common*: the properties shared by the set of all languages. They put no constraints on language content, nor on the relationships between languages. What they make statements about is the envelope every voice already speaks within: relational language, meaning expressed and shared, understanding built up enough for agreement and disagreement alike to be *about* something.
 
 SPLectrum *is* the seed principles. But what it has to say — what it deduces and develops out of them — falls into two categories: things that are common to all, and things that are SPLectrum-specific. This gives SPLectrum two sides: where it addresses the common to all, and where it expresses its own (content) voice. It is a coin.
 

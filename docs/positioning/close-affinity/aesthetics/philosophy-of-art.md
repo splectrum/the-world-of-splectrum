@@ -23,7 +23,7 @@ The philosophy of art is where the dynamics of meaning kept the aesthetics label
 
 ---
 
-Four traditions here, and in each the same motion of meaning under its own name — expression, metaphor, symbolic form. Whether aesthetics ranks above or below philosophy's other branches is a separate argument — the [counter-current's](/positioning/subjects/a/aesthetics-in-philosophy/), held on its own page — and not this surface's fight.
+Three traditions here, and in each the same motion of meaning under its own name — expression, metaphor, symbolic form. Whether aesthetics ranks above or below philosophy's other branches is a separate argument — the [counter-current's](/positioning/subjects/a/aesthetics-in-philosophy/), held on its own page — and not this surface's fight.
 
 ## References
 

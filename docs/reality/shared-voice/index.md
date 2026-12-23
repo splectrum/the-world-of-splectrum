@@ -5,7 +5,7 @@ title: "The Shared Voice"
 description: "Common understanding as a language in its own right: a shared voice built between subjects by interaction, where agreement and disagreement happen."
 ---
 
-[Home](/) > [Reality](/reality/) > The shared voice
+[Home](/) > [Reality](/reality/) > The Shared Voice
 
 # The Shared Voice
 
