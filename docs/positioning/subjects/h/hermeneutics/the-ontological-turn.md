@@ -1,57 +1,85 @@
 ---
 layout: default
 title: "Hermeneutics: the ontological turn and the disputes"
-description: "Hermeneutics as a mode of being: Heidegger, Gadamer and Ricoeur, and the disputes it met from Betti, Hirsch, Habermas and Derrida."
-lastmod: 2026-06-22
+description: "Understanding as something we always already do: Heidegger's hammer, Gadamer on prejudice, Ricoeur's suspicion, and Hirsch, Habermas and Derrida in reply."
+lastmod: 2026-12-23
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Hermeneutics](/positioning/subjects/h/hermeneutics/) > The ontological turn
 
 # The ontological turn and the disputes
 
-This is the second half of hermeneutics — the half in which interpretation is no longer a method but a *mode of being*. Where the [general turn](/positioning/subjects/h/hermeneutics/the-general-turn/) had made understanding the procedure of the human sciences and the interpreter's distance an obstacle to overcome, this half makes understanding the way a human being exists at all, and makes that distance a condition of understanding rather than a barrier to it. The move provoked a series of disputes — over validity, over ideology, over the very orientation toward agreement — that are themselves part of the subject, because each is a pressure brought to bear on the ontological claim.
+You see a hammer on a bench. You do not first see a piece of wood and iron, and then add that it is for hammering. You see a hammer. [Martin Heidegger](/positioning/persons/h/heidegger/) ([1927](#heidegger-1927)) concludes from such cases that understanding does not begin when we meet a difficult text. We always already understand something, simply by living in a world. To interpret is to work out what one has already understood. The circle of understanding is therefore for him no mistake. One must not try to get out of it. What matters is to come into it in the right way. This is called the *ontological turn* in hermeneutics, for it is about what we are and not about a method.
 
 ---
 
-## The ontological turn
+## What happens when we understand?
 
-[Heidegger](#heidegger-1927) changed the question. In *Being and Time* (1927) understanding (*Verstehen*) is not a method that one class of sciences employs but an *existentiale* — a basic way in which a human being exists. To be in a world at all is already to understand it: to find things intelligible, ready for use, charged with significance, before any deliberate act of interpretation. Interpretation (*Auslegung*) is the working-out of an understanding we always already have. The hermeneutic circle is recast accordingly. It is not a methodological inconvenience but the structure of understanding itself: we never approach anything without a *fore-structure* — a prior projection of sense from which alone the thing can show up as something. The point, Heidegger wrote, is not to get out of the circle but to get into it in the right way. With this the centre of hermeneutics shifts from the correct reading of texts to the self-interpretation of existence, and the distance the human sciences had treated as an obstacle begins to look like a condition.
+[Hans-Georg Gadamer](/positioning/persons/g/gadamer/) took this up in [*Truth and Method*](#gadamer-1960) (1960).
 
-## Philosophical hermeneutics
+**Prejudice.** Whoever opens a book already expects something of it. This is what the word *prejudice* first meant, a judgement made beforehand. "All understanding inevitably involves some prejudice" (p. 272). The Enlightenment wanted to get rid of all prejudices. For Gadamer this was itself one. The bad ones cannot be sorted out before one begins. They show only when the text, or another person, says something that does not fit.
 
-[Gadamer](#gadamer-1960) drew the consequences for the understanding of texts, art, and history in *Truth and Method* (1960), the central work of twentieth-century hermeneutics. Its title names a tension rather than a pairing: Gadamer's argument is that the truth reached in the experience of art and history is precisely *not* secured by method, and that the natural-science ideal of method, imported into the human sciences, obscures the kind of truth they actually offer.
+**History.** He speaks of *effective history*: we stand within the history of a work's effects, and our very questions are shaped by a reception we did not choose. Whoever reads Plato today reads him after everybody who has read him before.
 
-His rehabilitation of prejudice is the hinge. The Enlightenment, [he argued](#gadamer-1960), harboured a "prejudice against prejudice" — it treated all pre-judgments as errors to be cleared away so that reason could begin from nothing. But understanding without prejudice is impossible: we always approach what we seek to understand from within a horizon of expectations furnished by the tradition we belong to, and that horizon is what makes understanding possible, not what prevents it. The task is not to eliminate prejudice but to distinguish the productive prejudices that enable understanding from the distorting ones that mislead. Tradition and authority, which the Enlightenment opposed to reason, are restored as the medium in which understanding lives.
+**Two horizons.** From where I stand I see only so far. The one who wrote the text saw something else. If I understand it, for Gadamer, neither my view nor the other one is left as it was. One new view has come about that belongs to both. He calls this the *fusion of horizons*. It is as in a good conversation. One cannot say that one of the two has led it.
 
-Around this turn a set of linked concepts: *effective history* (*Wirkungsgeschichte*) — we stand within the history of a work's effects, and our very questions are shaped by a reception we did not choose; the *fusion of horizons* (*Horizontverschmelzung*) — understanding as the merging of the interpreter's horizon with the text's into a new and wider one, in which neither party is left unchanged; and *application* — the insight, taken from legal and theological interpretation, that to understand is always already to apply, to bring the matter to bear on one's own situation, so that understanding, interpretation, and application are not three stages but one act. Underlying all of it is the claim to *universality*: understanding is through and through linguistic, all interpretation happens in language, and so hermeneutics is not a regional discipline but a dimension of every human relation to the world — as [he put it](#gadamer-1960), "Being that can be understood is language."
+**The judge.** To understand a law is to know what it means for the case that lies before one. One does not first understand and then apply. So it is for Gadamer with every text that still has something to say to us.
 
-## The hermeneutics of suspicion
+**Language.** All this happens in language. "Being that can be understood is language" (p. 470). One can take this to mean that language settles what can be understood at all. Or more modestly: whatever can be understood can be put into words. His later remarks favour the second.
 
-[Ricoeur](#ricoeur-1965) widened the field by insisting that interpretation is not of one kind. He named a *hermeneutics of suspicion* — the practice of Marx, Nietzsche, and Freud, the "masters of suspicion," who read expressions not to recover a meaning but to unmask one, treating the manifest sense as a disguise for an interest, a will, or a desire it conceals. Against and alongside it stands a hermeneutics of restoration or faith, which approaches the text as a possible disclosure of meaning to be recollected. Ricoeur refused to choose: the two belong to a single *conflict of interpretations* that the philosopher must hold together rather than resolve in advance.
+---
 
-From this came his distinctive mediation of the old opposition between understanding and explanation. Where [Dilthey](/positioning/persons/d/dilthey/) had set *Verstehen* against *Erklären* as method against method, Ricoeur made explanation a stage *within* understanding — a *detour*. To understand a text one passes through its objective structure, taking up the explanatory resources of structural and semiotic analysis, and emerges with a deepened understanding on the far side; explanation and understanding form a single arc, not a dichotomy. His later work on metaphor, symbol, and above all narrative — the claim that human time becomes intelligible through emplotment, and identity is configured as a story — carried hermeneutics into a theory of the self and of the "world in front of the text," the possible ways of being a work opens up to its reader.
+## To listen and to suspect
 
-## Method, truth, and validity: the disputes
+A patient tells a dream. One can ask what the dream wants to say. But one can also ask what it hides. Marx, Nietzsche and [Freud](/positioning/persons/f/freud/) have taught us to suspect, writes [Paul Ricoeur](/positioning/persons/r/ricoeur/) ([1965](#ricoeur-1965)). He wants to do both. First one must see through the false idols, and then one can listen again to what the symbols say. Nor does he set explaining against understanding. One should explain more in order to understand better ([2000](#ricoeur-2000b)). How the two go together "must be shown and not simply affirmed", objects [Richard Bernstein](https://doi.org/10.5195/errs.2013.163) (2013). How he uses this for metaphors and stories is told on his page.
 
-The recasting of understanding from a method into a mode of being did not go uncontested, and the disputes are part of the subject.
+---
 
-**The methodological objection — authorial meaning and validity.** The Italian jurist and theorist [Emilio Betti](https://en.wikipedia.org/wiki/Emilio_Betti) and, independently, the American literary scholar [E. D. Hirsch](#hirsch-1967) defended hermeneutics as a *methodology* with objective standards, against what they saw as Gadamer's surrender of them. Betti restated the canons of interpretation and the autonomy of the object: the interpreter's task is to reconstruct the meaning the author put into the work, not to fuse it with his own horizon. Hirsch, in *Validity in Interpretation* (1967), distinguished a text's *meaning* — fixed by the author's verbal intention and therefore determinate and reproducible — from its *significance*, its changing relation to other things; without a determinate authorial meaning, he argued, there is no way to call any interpretation valid or invalid, and criticism collapses into a contest of preferences. The objection marks the permanent pressure point of philosophical hermeneutics: if understanding is situated all the way down and no method secures it, what distinguishes a good interpretation from a wilful one?
+## Can an interpretation be wrong?
 
-**The critical objection — tradition and ideology.** [Jürgen Habermas](/positioning/persons/h/habermas/) pressed the opposite flank. Gadamer's rehabilitation of tradition and authority, he charged, was politically naïve: traditions can carry domination and systematically distorted communication, and a hermeneutics that grants tradition this authority forfeits the critical distance needed to expose ideology. Habermas called for a critical social theory with an explanatory, depth-hermeneutic moment — psychoanalysis served as his model of an interpretation that unmasks rather than appropriates. Gadamer replied that critique is itself always exercised from within a hermeneutic situation: there is no Archimedean point outside all tradition from which ideology could be surveyed, and reflection does not lift us clear of the history that formed us. The exchange — tradition versus the critique of ideology — became one of the defining debates of postwar German thought, and it remained unresolved.
+In a poem Andrew Marvell writes of his "vegetable love". What *vegetable* probably means there is not what it commonly means to us. One must be able to tell the two apart, says [E. D. Hirsch](https://en.wikipedia.org/wiki/E._D._Hirsch) ([1967](#hirsch-1967)). He distinguishes the *meaning* of a text from its *significance* for us. The significance changes with every reader. The meaning is what the author meant, and about this one can be mistaken ([Peter Leithart](#leithart-2008) quotes the example, and objects that for this one need only live in two times at once; the meaning need not be fixed). Before him the legal scholar [Emilio Betti](#betti-1962) (1962) had said something similar. Whoever interprets should reconstruct what somebody else has thought. Hirsch charged that Gadamer puts the interpreter's own construction in the place of this.
 
-**The deconstructive non-encounter.** In Paris in 1981 Gadamer met [Derrida](/positioning/persons/d/derrida/) in what became a famous near-miss. Gadamer spoke for the good will to understand and the orientation of dialogue toward agreement; Derrida, suspicious that this very "good will" smuggles in a metaphysics of the will and presence, answered with a few questions that largely declined the dialogical frame. They talked past one another, and the failure was eloquent: it staged the divide between a hermeneutics that seeks the fusion of horizons and a deconstruction that attends to rupture, difference, and the breaking of every context.
+Gadamer replied to Betti that he did not propose a method. He described what happens, whatever method one follows. Is this enough? [Kristin Gjesdal](https://en.wikipedia.org/wiki/Kristin_Gjesdal) (2009) goes back to Schleiermacher, for with him one can still ask whether one has understood rightly ([Theodore George](#george-2025) gives a survey).
 
-## The reach
+---
 
-Hermeneutics has shaped fields well beyond philosophy. In theology, [Rudolf Bultmann](https://en.wikipedia.org/wiki/Rudolf_Bultmann)'s programme of demythologising and the "New Hermeneutic" of Ernst Fuchs and Gerhard Ebeling brought Heideggerian interpretation into the reading of scripture. In the social sciences, the *Verstehen* tradition runs through Max Weber's interpretive sociology and [Alfred Schutz](/positioning/persons/s/schutz/)'s phenomenological account of the social world into the interpretive turn of later anthropology and ethnography. Legal theory continues to argue over interpretation and application in terms hermeneutics supplied. Literary theory absorbed both the reception-oriented work that descends from Gadamer (Hans Robert Jauss and the Constance school) and the hermeneutics of suspicion Ricoeur named. In Anglophone philosophy, [Rorty](/positioning/persons/r/rorty/) enlisted hermeneutics for his contrast between an "edifying" philosophy of open conversation and a "systematic" philosophy seeking final foundations. What travels under the name now ranges from a technique of textual scholarship to a general name for the interpretive character of human understanding.
+## What if the tradition deceives us?
+
+People can agree and still be deceived. Perhaps one of them has the power, and nobody notices that this decides what may be said. [Jürgen Habermas](/positioning/persons/h/habermas/) ([1970](#habermas-1977)) compares it to an analyst with a patient. The patient cannot simply say what is wrong. The words themselves have been distorted. So it needs somebody who looks at it from outside and explains it.
+
+Gadamer asks where this outside should be. The critic too comes from somewhere. And when we listen to others, our prejudices are put to the test already. One can criticise a tradition, but only from within one.
+
+A newer example comes from [Miranda Fricker](https://en.wikipedia.org/wiki/Miranda_Fricker) (2007). Before there was the term *sexual harassment*, women to whom it happened could hardly understand it themselves or tell others about it. Fricker calls this *hermeneutical injustice*. More is told under [epistemology](/positioning/subjects/e/epistemology/).
+
+---
+
+## Has anybody ever been understood completely?
+
+In 1981 Gadamer and [Jacques Derrida](/positioning/persons/d/derrida/) met in Paris. Whoever talks with others must have the good will to understand them, Gadamer had said. [Derrida](#derrida-1984) asked back. Is this really what happens? "I am not convinced that we ever really have this experience that Professor Gadamer describes, of knowing in a dialogue that one has been perfectly understood or experiencing the success of confirmation" (as George quotes him). Perhaps there is a break in every understanding, and one should leave it open. So [Jeff Malpas](#malpas-2026) reads him. Gadamer too held that no interpretation is the last one. He came back to Derrida's question in several essays (George, 2025). How Derrida himself reads is told under [deconstruction](/positioning/subjects/d/deconstruction/).
+
+---
+
+## Where it went
+
+**Philosophy as conversation.** For a long time philosophers wanted to say what certain knowledge rests on. [Richard Rorty](/positioning/persons/r/rorty/) ([1979](#rorty-1979)) thinks that one should give this up and put nothing else in its place. One goes on talking. For this he uses the word hermeneutics.
+
+**Is everything interpretation?** Gianni Vattimo went further. What we have been told about how things really *are* is for him no eternal truth. One can always interpret it anew, and so loosen its hold. Günter Figal objects that interpreting itself belongs to reality. He is close here to the *new realism* of Markus Gabriel (George, 2025).
+
+**In other fields.** The theologian Rudolf Bultmann read the myths of the New Testament as speaking of how one can live. The literary scholar Hans Robert Jauss asked what the first readers of a book expected of it. Gadamer has also been taken up in the theory of law and of medicine (Malpas, 2026).
+
+---
 
 ## References
 
+- <span id="betti-1962"></span>**[Betti, Emilio](https://en.wikipedia.org/wiki/Emilio_Betti)** (1962). *Die Hermeneutik als allgemeine Methodik der Geisteswissenschaften*. Tübingen: J. C. B. Mohr. English: [*Hermeneutics as a General Methodology of the Sciences of the Spirit*](https://doi.org/10.4324/9781003157236). Abingdon: Routledge, 2021.
+- <span id="derrida-1984"></span>**[Derrida, Jacques](/positioning/persons/d/derrida/)** (1984). Bonnes volontés de puissance. *Revue internationale de philosophie* 38(151): 341–343. English: "Three Questions to Hans-Georg Gadamer", in Diane Michelfelder and Richard Palmer (eds), *Dialogue and Deconstruction: The Gadamer–Derrida Encounter*. Albany: State University of New York Press, 1989.
 - <span id="gadamer-1960"></span>**[Gadamer, Hans-Georg](/positioning/persons/g/gadamer/)** (1960). *Wahrheit und Methode: Grundzüge einer philosophischen Hermeneutik*. Tübingen: J. C. B. Mohr (Paul Siebeck). English 1975; quoted from *Truth and Method*, 2nd revised edition, tr. Joel Weinsheimer and Donald G. Marshall. London: Continuum, 2004.
-- <span id="heidegger-1927"></span>**[Heidegger, Martin](/positioning/persons/h/heidegger/)** (1927). *Sein und Zeit*. Halle: Max Niemeyer. Quoted from *Being and Time*, tr. John Macquarrie and Edward Robinson. London: SCM Press, 1962.
+- <span id="george-2025"></span>**George, Theodore** (2025). [Hermeneutics](https://plato.stanford.edu/entries/hermeneutics/). *Stanford Encyclopedia of Philosophy* (first published 9 December 2020; substantive revision 30 April 2025).
+- <span id="habermas-1977"></span>**[Habermas, Jürgen](/positioning/persons/h/habermas/)** (1970). Der Universalitätsanspruch der Hermeneutik. Cited from the printing of 1977 in Karl-Otto Apel and others (eds), *Hermeneutik und Ideologiekritik*, 120–158. Frankfurt am Main: Suhrkamp. English: "The Hermeneutic Claim to Universality", in Gayle Ormiston and Alan Schrift (eds), *The Hermeneutic Tradition*. Albany: State University of New York Press, 1990.
+- <span id="heidegger-1927"></span>**[Heidegger, Martin](/positioning/persons/h/heidegger/)** (1927). *Sein und Zeit*. Halle: Max Niemeyer. English: *Being and Time*, tr. John Macquarrie and Edward Robinson. London: SCM Press, 1962.
 - <span id="hirsch-1967"></span>**[Hirsch, E. D.](https://en.wikipedia.org/wiki/E._D._Hirsch)** (1967). *Validity in Interpretation*. New Haven: Yale University Press.
+- <span id="leithart-2008"></span>**Leithart, Peter J.** (2008). [Meaning and significance](https://firstthings.com/meaning-and-significance/). *First Things*, 4 June 2008.
+- <span id="malpas-2026"></span>**[Malpas, Jeff](https://en.wikipedia.org/wiki/Jeff_Malpas)** (2026). [Hans-Georg Gadamer](https://plato.stanford.edu/entries/gadamer/). *Stanford Encyclopedia of Philosophy* (first published 3 March 2003; substantive revision 17 November 2026).
 - <span id="ricoeur-1965"></span>**[Ricoeur, Paul](/positioning/persons/r/ricoeur/)** (1965). *De l'interprétation: Essai sur Freud*. Paris: Éditions du Seuil. English: *Freud and Philosophy: An Essay on Interpretation*, tr. Denis Savage. New Haven: Yale University Press, 1970.
-
----
-
-See also: [Phenomenology](/positioning/subjects/p/phenomenology/) · [Deconstruction](/positioning/subjects/d/deconstruction/)
+- <span id="ricoeur-2000b"></span>**[Ricoeur, Paul](/positioning/persons/r/ricoeur/)** (2000). [Critique and conviction](https://www.kyotoprize.org/wp-content/uploads/2019/07/2000_C.pdf). Kyoto Prize commemorative lecture. Inamori Foundation.
+- <span id="rorty-1979"></span>**[Rorty, Richard](/positioning/persons/r/rorty/)** (1979). *Philosophy and the Mirror of Nature*. Princeton: Princeton University Press.

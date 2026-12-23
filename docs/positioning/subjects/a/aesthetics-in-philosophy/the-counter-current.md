@@ -9,7 +9,7 @@ lastmod: 2026-12-16
 
 # The counter-current — aesthetics as foundational
 
-Against the [subordination arc](/positioning/subjects/a/aesthetics-in-philosophy/the-subordination-arc/), a persistent counter-current has argued that aesthetics is not a secondary department but a condition the other branches of philosophy presuppose. Each voice arrives from a different angle — freedom, knowledge, expression, perception, truth, attention, the political field — and not all of them speak about the ranking: what gathers them here is that each makes something aesthetic a condition of what the tradition ranks above it.
+Some philosophers have argued that aesthetics is not a secondary department but a condition the other branches of philosophy presuppose. What others have said is told under [the subordination of aesthetics](/positioning/subjects/a/aesthetics-in-philosophy/the-subordination-arc/). Each voice arrives from a different angle — freedom, knowledge, expression, perception, truth, attention, the political field — and not all of them speak about the ranking: what gathers them here is that each makes something aesthetic a condition of what the tradition ranks above it.
 
 What follows is the counter-current told as a connected history.
 

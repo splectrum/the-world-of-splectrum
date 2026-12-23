@@ -1,93 +1,93 @@
 ---
 layout: default
 title: "The subordination of aesthetics"
-description: "The subordination of aesthetics: Plato's banishment of the poets, Baumgarten's lower gnoseology, Kant, Hegel's verdict on art, and analytic neglect."
-lastmod: 2026-06-13
+description: "Has art to do with truth and a good life? Plato's painter, Aristotle, Baumgarten, Kant, Hegel, an evil film, and how much aesthetics counts in philosophy."
+lastmod: 2026-12-23
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [The standing of aesthetics](/positioning/subjects/a/aesthetics-in-philosophy/) > The subordination arc
 
 # The subordination of aesthetics
 
-The ranking of aesthetics beneath epistemology, ontology, and ethics is not a modern accident. It has roots in the earliest philosophical taxonomy and has been reinforced at every major turning point in the tradition. What follows is the arc — the sequence of moves that placed aesthetics at the bottom and kept it there.
+A carpenter makes a bed. A painter paints how it looks from one side. So the painter is further away from what a bed is, says Socrates in [Plato](/positioning/persons/p/plato/)'s [*Republic*](#plato-1892a). And in the theatre we enjoy it when a hero wails in a way of which we should be ashamed ourselves. In a good city there is therefore room only for hymns to the gods and praise of famous men. Has art to do with the truth, and with a good life? Philosophers have asked this ever since, and with it how important it is to think about art and beauty at all.
 
 ---
 
-## Plato — the original demotion
+## Is beauty as dangerous as art?
 
-[Plato](/positioning/persons/p/plato/) set the template. In [*Republic*](#plato-1892a) X, the arts are mimesis — imitation of imitation. The carpenter's bed imitates the Form of the Bed; the painter's bed imitates the carpenter's. Art is thrice removed from truth. The poet and painter deal in appearances, not knowledge; they stir the irrational parts of the soul and weaken reason. Plato banishes the poets from the ideal city — not because art is trivial but because it is dangerously seductive: it has power but no access to truth. If poetry can defend herself, she may return (607c–d).
+For Plato it is not. In the [*Symposium*](#plato-1892h) somebody falls in love with one beautiful body. Then he sees that others are beautiful too. He goes on to beautiful ways of living, to beautiful knowledge and at last to the beautiful itself. So art leads away from the truth, and beauty leads up to it ([Nickolas Pappas](#pappas-2024) sets the two side by side). And if somebody can defend the poets, they may come back, says Socrates.
 
-The hierarchy is explicit: dialectic (philosophy) grasps the Forms; practical life applies them; art misleads. Sensory experience — the domain that will later be called "aesthetic" — ranks low because it belongs to the realm of becoming, not being. [*Ion*](#plato-1892b) and [*Phaedrus*](#plato-1892c) complicate the picture (the poet as divinely inspired, not merely imitating), but the net effect in the tradition is the demotion.
+---
 
-## Aristotle — partial rehabilitation, still subordinate
+## What does one learn from a play?
 
-[Aristotle](/positioning/persons/a/aristotle/) rehabilitates art in the [*Poetics*](#aristotle-1902) (c. 335 BCE). Poetry is "a more philosophical and a higher thing than history" because it deals with universals, not particulars. Catharsis — what tragedy does with pity and fear, in a sense still disputed — gives art a cognitive and therapeutic function. Mimesis itself is rehabilitated: imitation is natural to humans and a source of learning.
+[Aristotle](/positioning/persons/a/aristotle/) defends them. Children learn by imitating. We like to look even at pictures of things that we should not like to meet. The historian tells what has happened, and the poet what might happen. So poetry is "a more philosophical and a higher thing than history" ([*Poetics*](#aristotle-1902) 9). It says what people of a certain kind will do. In a tragedy we feel pity and fear, and through them something happens to these feelings. He calls it *katharsis*. What he meant is disputed.
 
-But Aristotle's own classification maintains the hierarchy. The sciences divide into theoretical (metaphysics, mathematics, physics), practical (ethics, politics), and productive (poetics, rhetoric). The productive sciences — making things — have less of wisdom than the theoretical (*Metaphysics* I.1). Art has value, but its value is instrumental: it produces something for an end beyond itself. The theoretical life remains the highest.
+In the Middle Ages one asked rather what beauty is. "Beautiful things are those which please when seen," writes [Thomas Aquinas](/positioning/persons/a/aquinas/) ([*Summa*](#aquinas-1947) I, q. 5). Is everything that exists beautiful, just as for him everything that exists is good? His readers still dispute this ([Michael Spicher](#spicher-iep)).
 
-## The medieval period — absorbed into theology
+---
 
-Aesthetics did not vanish during the [medieval period](#spicher-iep), but it lost its identity as a philosophical domain. Beauty became a theological category — one of the [transcendentals](#goris-2019) (alongside being, truth, goodness, and unity). [Thomas Aquinas](#aquinas-1947) defines the beautiful as *id quod visum placet*: "beautiful things are those which please when seen" (I, q. 5, a. 4, ad 1) and identifies three conditions: integrity (*integritas*), proportion (*consonantia*), and clarity (*claritas*). But these are properties of being as such, studied under metaphysics and theology, not under a separate discipline.
+## Is *art* a modern idea?
 
-The effect is paradoxical. Beauty ranks high — it is a transcendental, coextensive with being itself. But precisely because beauty is absorbed into the theory of being, there is no separate aesthetic inquiry. Art itself is craft (*ars*), classified with the mechanical arts, beneath the liberal arts, beneath theology. [Augustine](#augustine-1838)'s wariness of the senses reinforces the subordination: in the *Confessions* (X.33.49–X.34.53) "the delights of the ear" had "entangled and subdued" him, and of the forms and colours the eyes love he writes: "Let not these occupy my soul; let God rather occupy it, who made these things, very good indeed, yet is He my good, not they".
+Today painting, music, poetry and architecture belong together for us. For the Greeks they did not, or not in this way. This grouping, wrote [Paul Oskar Kristeller](#kristeller-1951) (1951), "did not assume definite shape before the eighteenth century". [James Porter](#porter-2009) (2009) answers that there never was such a fixed system, not even then. For [James Young](#young-2015) (2015) the ancients already had it: poetry, painting, music, sculpture and dance were for them the arts that imitate.
 
-## The early modern gap — aesthetics before its name
+---
 
-The Renaissance elevates the visual arts and the artist (Leonardo and Michelangelo as geniuses, not craftsmen), but this happens in artistic culture and art theory, not in philosophy. Philosophical aesthetics does not yet exist as a discipline.
+## A name, and three answers
 
-The rationalists (Descartes, Leibniz, Spinoza) organise philosophy around epistemology and metaphysics. The senses are unreliable — clear and distinct ideas come from reason, not perception. [Descartes](#descartes-1637) held that falsity is found only in ideas "to some extent confused and obscure"; sensation was treated as deficient cognition. Locke takes sensation seriously, but as epistemology, not aesthetics; Hume's essay on the standard of taste comes only in 1757. By the time aesthetics gets a name in 1735, epistemology, logic, ethics, and metaphysics are centuries old as named disciplines. Aesthetics arrives last and has to justify its existence from the start.
+[Alexander Baumgarten](/positioning/persons/b/baumgarten/) gave the subject its name in [1735](#baumgarten-1735). It is to be a science of what we know through the senses. Is this not beneath a philosopher? He answered that "the philosopher is a man among men", and that this is "such a major part of human cognition" ([*Aesthetica*](#baumgarten-1750) § 6). He himself called it a *lower* kind of knowledge. But he did not mean that it is only a worse kind of reason, says Guyer. It has a perfection of its own.
 
-## Baumgarten — founded late, seated low (1735/1750)
+In the eighteenth century [Paul Guyer](#guyer-2026) finds three answers to Plato's question. *Art shows us something true.* So thought Baumgarten too. *Art moves us*, and this is a good part of its worth. So the Frenchman Jean-Baptiste Du Bos. *Beauty sets our powers playing*, and need not be good for anything else. So Joseph Addison and [Francis Hutcheson](/positioning/persons/h/hutcheson/), and later Kant.
 
-Alexander Gottlieb [Baumgarten](/positioning/persons/b/baumgarten/) coined the term "aesthetics" in his [1735 master's thesis](#baumgarten-1735), defining it as *episteme aisthetike* — the science of what is sensed and imagined. His 1750 [*Aesthetica*](#baumgarten-1750) defined beauty as "the perfection of sensible cognition as such" (§14, in [Guyer's translation](#guyer-2026)) and explicitly designated aesthetics as *gnoseologia inferior* — lower gnoseology, the science of the lower cognitive faculties, structurally seated beneath logic.
+---
 
-The founding gesture is ambivalent. [Baumgarten](#baumgarten-1750) was elevating sensory cognition — arguing that "the philosopher is a man among men" who should not exclude "such a major part of human cognition." But the very name he gave it — *lower* gnoseology — conceded the hierarchy. The discipline was born subordinate. He died in 1762 with the work unfinished; the territory he named was claimed by [Kant](/positioning/persons/k/kant/) thirty years later.
+## A rose, and a thing of the past
 
-## Kant — dignity without foundation (1790)
+I find a rose beautiful. I do not want to have it, and I do not learn anything about roses by this. And yet I expect everybody to agree. How is this possible? This is [Kant](/positioning/persons/k/kant/)'s question ([1790](#kant-1790)). When I look at it, imagination and understanding play together, and in this we are all alike. Taste gives no knowledge. But beauty is for him a symbol of the good.
 
-[Kant's](#kant-1790) [*Critique of Judgment*](#kant-1790) (1790) is the pivotal moment. It gives aesthetics full philosophical standing — an entire Critique, the third pillar of the critical system. But it positions aesthetics as a bridge, not a foundation.
+For [Hegel](/positioning/persons/h/hegel/) ([1835](#hegel-1835)) art does show us something true, the same as religion and philosophy. It shows it to the senses. The Greeks saw their gods in the statues. For us this is no longer enough. Therefore "art, considered in its highest vocation, is and remains for us a thing of the past". This does not mean art stops being produced. Hegel hopes that it will become better and better ([Stephen Houlgate](#houlgate-2024) points this out).
 
-What [Kant](#kant-1790) gives aesthetics: autonomy (the judgment of taste is disinterested, purposive without purpose), universality (the claim to universal assent without concepts), and a systematic role bridging the "great gulf" between nature and freedom. What he withholds: constitutive power. Aesthetic judgment does not determine objects; it does not produce knowledge; it does not ground morality. It is regulative — it shows that nature *as if* has purpose, preparing us for moral life without substituting for moral reasoning. Beauty is "the symbol of morality," but a symbol, not a ground.
+What philosophers have said for whom art comes first is told under [the counter-current](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/).
 
-The result: aesthetics is philosophically dignified but structurally mediational. As the [Stanford Encyclopedia of Philosophy](#ginsborg-2022) notes matter-of-factly, "the areas of aesthetics and natural teleology have traditionally been considered less philosophically central than those of ethics, metaphysics and epistemology" — a ranking partly produced by Kant's own architecture.
+---
 
-## Hegel — art's highest vocation belongs to the past
+## Can a beautiful film be evil?
 
-[Hegel's](/positioning/persons/h/hegel/) [*Lectures on Aesthetics*](#hegel-1835) (delivered 1820s, published posthumously 1835) give art enormous philosophical weight. Art is one of the three forms of Absolute Spirit, alongside religion and philosophy. But the three are ranked developmentally: art presents the Absolute in sensuous form; religion grasps it through representation and feeling; philosophy comprehends it in pure thought. Art comes first historically and logically, but it is the least adequate form.
+In *Triumph of the Will* Leni Riefenstahl made a powerful film of a rally of the National Socialists. Is it a good film? Some say yes. What is bad about it does not concern it as art. Others say that one cannot always separate this. The film, says Mary Devereaux, wants us to find the regime beautiful. Whoever sees through this can no longer enter into it, however good the pictures are. So it fails as a film too, or in part. [Ella Peek](#peek-iep) goes through these answers.
 
-The verdict ([*Aesthetics*](#hegel-1835), tr. Knox, 1: 11, as quoted by [Houlgate](#houlgate-2024)): "Art, considered in its highest vocation, is and remains for us a thing of the past." This does not mean art stops being produced. It means art can no longer carry the highest spiritual content of an age — that task has passed to religion and then to philosophy. The sensuous medium is too limited for the complexity of modern spiritual life. The hierarchy is explicit: sensuous presentation (art) is surpassed by representational thinking (religion), which is surpassed by conceptual thinking (philosophy). Aesthetics becomes the philosophy of a medium that has already been surpassed.
+**And knowledge?** Does one know more after reading a novel? No, said Jerome Stolnitz: art yields no truths. Others hold that one learns to see something that cannot be put into a sentence ([Sarah Worth](#worth-iep)). "Is there to be no knowledge in art?" asks [Gadamer](/positioning/persons/g/gadamer/) too ([1960](#gadamer-1960)).
 
-## The analytic tradition — the soft corner (20th century)
+---
 
-In the analytic tradition, aesthetics became philosophy's least serious department. The marginalisation has several roots.
+## How much does it count in philosophy?
 
-Logical positivism treated aesthetic judgments as expressions of feeling, not meaningful propositions. If "this is beautiful" is neither analytically true nor empirically verifiable, it falls outside philosophy proper. After 1945, aesthetics increasingly defined itself as "the philosophy of art" — a narrow definitional focus that, as [Nick Wiltsher](#wiltsher-2017) argues, "estranged curious students and devalued expertise in aesthetics."
+[Arthur Danto](#danto-1986) (1986) thought that philosophers have always wanted to make art harmless. Plato drove it out. Later one said that it only gives pleasure, and wants nothing. Then it is free, but it no longer matters. [Noël Carroll](#carroll-2016) (2016) thinks that this is perhaps exaggerated, but that it "points us in the direction of truth". Guyer tells the story in another way: Aristotle already answered Plato, and the argument has gone on since.
 
-The institutional reality hardened around the ranking. Only about 2% of faculty in top-10 U.S. philosophy departments specialise in aesthetics; only 14 of the top 50 departments have aesthetics specialists at all. Arthur Danto captured the standing: aesthetics ranks "about as low on the scale of philosophical undertakings as bugs are in the chain of being." Mary [Devereaux](#devereaux-nd) identified a self-perpetuating cycle: because aesthetics is not required in graduate programmes, philosophers lack familiarity with it; lacking familiarity, they do not hire aestheticians; this reinforces the perception that aesthetics is unimportant. "Marginalization begets marginalization."
+It is another question how much the subject counts among philosophers today. [Nick Wiltsher](#wiltsher-2017) (2017) finds that it stands at the edge. In the twenty years or so after 1945, he says, those who worked on it settled on a few narrow questions about art, and this has marked it ever since. This can be changed, and it is changing. [Mary Devereaux](#devereaux-2001) (2001) also sees it at the edge, but not because it belongs there.
 
-The result is a discipline that even its own [mainstream reference work](#ginsborg-2022) describes as "traditionally considered less philosophically central" — a subordination so normalised it requires no argument.
+---
 
 ## References
 
 - <span id="aquinas-1947"></span>**[Aquinas, Thomas](/positioning/persons/a/aquinas/)**. *Summa Theologiae*. Quoted from *Summa Theologica*, tr. Fathers of the English Dominican Province. New York: Benziger Brothers, 1947 ([Part I](https://www.gutenberg.org/ebooks/17611); [Part I-II](https://www.gutenberg.org/ebooks/17897)).
 - <span id="aristotle-1902"></span>**[Aristotle](/positioning/persons/a/aristotle/)**. [*Poetics*](https://www.gutenberg.org/ebooks/1974), 4, 6, 9. Trans. [S. H. Butcher](https://en.wikipedia.org/wiki/Samuel_Butcher_%28classicist%29). London: Macmillan.
-- <span id="augustine-1838"></span>**[Augustine of Hippo](/positioning/persons/a/augustine/)**. *Confessiones* (*Confessions*). In English: [*The Confessions of S. Augustine*](https://archive.org/details/confessionsofsau00auguuoft), revised from a former translation (William Watts's) by [E. B. Pusey](https://en.wikipedia.org/wiki/Edward_Bouverie_Pusey). Oxford: John Henry Parker; London: J. G. and F. Rivington, 1838. Latin text: [The Latin Library](https://www.thelatinlibrary.com/august.html).
 - <span id="baumgarten-1735"></span>**[Baumgarten, Alexander Gottlieb](/positioning/persons/b/baumgarten/)** (1735). *Meditationes philosophicae de nonnullis ad poema pertinentibus*. Halle: Grunert. English: *Reflections on Poetry*, tr. Karl Aschenbrenner and William B. Holther. Berkeley: University of California Press, 1954.
 - <span id="baumgarten-1750"></span>**[Baumgarten, Alexander Gottlieb](/positioning/persons/b/baumgarten/)** (1750–58). [*Aesthetica*](https://archive.org/details/aestheticascrip00baumgoog), 2 vols. Frankfurt an der Oder: Kleyb (linked: volume 1, 1750). Quoted from the excerpt in English, [*Aesthetics (1750–58)*](https://germanhistory-intersections.org/en/knowledge-and-education/ghis:document-136), tr. Juan Acevedo. German History Intersections, German Historical Institute Washington.
-- <span id="descartes-1637"></span>**[Descartes, René](/positioning/persons/d/descartes/)** (1637). *Discours de la méthode*, with *La Dioptrique*, *Les Météores* and *La Géométrie*. Leiden: Jan Maire. AT VI. Quoted from [*Discourse on the Method of Rightly Conducting One's Reason and of Seeking Truth in the Sciences*](https://www.gutenberg.org/ebooks/59), tr. John Veitch, 1850.
-- <span id="devereaux-nd"></span>**Devereaux, Mary** (n.d.). [Page on the status of aesthetics](https://aesthetics-online.org/page/DevereauxStatus). American Society for Aesthetics website.
-- <span id="ginsborg-2022"></span>**[Ginsborg, Hannah](https://en.wikipedia.org/wiki/Hannah_Ginsborg)** (2022). [Kant's aesthetics and teleology](https://plato.stanford.edu/entries/kant-aesthetics/). *Stanford Encyclopedia of Philosophy* (first published 2 July 2005; substantive revision 15 July 2022).
-- <span id="goris-2019"></span>**Goris, Wouter** and Jan Aertsen (2019). [Medieval theories of transcendentals](https://plato.stanford.edu/entries/transcendentals-medieval/). *Stanford Encyclopedia of Philosophy* (first published 4 April 2013; substantive revision 27 June 2019).
+- <span id="carroll-2016"></span>**[Carroll, Noël](https://en.wikipedia.org/wiki/No%C3%ABl_Carroll)** (2016). [Arthur Danto and the political re-enfranchisement of art](https://edizionicafoscari.it/media/pdf/article/venezia-arti/2016/25/art-10.14277-2385-2720-VA-25-16-1.pdf). *Venezia Arti* 25: 17–22.
+- <span id="danto-1986"></span>**[Danto, Arthur C.](https://en.wikipedia.org/wiki/Arthur_Danto)** (1986). [*The Philosophical Disenfranchisement of Art*](https://doi.org/10.7312/dant92294). New York: Columbia University Press (linked: the later edition). The title essay first in *Grand Street* 4(3), 1985.
+- <span id="devereaux-2001"></span>**Devereaux, Mary** (2001). [The philosophical status of aesthetics](https://blesok.mk/en/literature/the-philosophical-status-of-aesthetics-19/). *Blesok* 19.
+- <span id="gadamer-1960"></span>**[Gadamer, Hans-Georg](/positioning/persons/g/gadamer/)** (1960). *Wahrheit und Methode: Grundzüge einer philosophischen Hermeneutik*. Tübingen: J. C. B. Mohr (Paul Siebeck). English 1975; quoted from *Truth and Method*, 2nd revised edition, tr. Joel Weinsheimer and Donald G. Marshall. London: Continuum, 2004.
 - <span id="guyer-2026"></span>**[Guyer, Paul](https://en.wikipedia.org/wiki/Paul_Guyer)** (2026). [18th century German aesthetics](https://plato.stanford.edu/entries/aesthetics-18th-german/). *Stanford Encyclopedia of Philosophy* (first published 16 January 2007; substantive revision 6 May 2026).
 - <span id="hegel-1835"></span>**[Hegel, Georg Wilhelm Friedrich](/positioning/persons/h/hegel/)** (1835–38). *Vorlesungen über die Ästhetik*, ed. Heinrich Gustav Hotho, 3 vols. Berlin: Duncker und Humblot. Quoted from *Aesthetics: Lectures on Fine Art*, tr. T. M. Knox, 2 vols. Oxford: Clarendon Press, 1975.
 - <span id="houlgate-2024"></span>**Houlgate, Stephen** (2024). [Hegel's aesthetics](https://plato.stanford.edu/entries/hegel-aesthetics/). *Stanford Encyclopedia of Philosophy* (first published 20 January 2009; substantive revision 3 April 2024).
 - <span id="kant-1790"></span>**[Kant, Immanuel](/positioning/persons/k/kant/)** (1790). [*Critik der Urtheilskraft*](https://archive.org/details/11273291bsb). Berlin and Libau: Lagarde und Friederich. Quoted from [*Kant's Critique of Judgement*](https://www.gutenberg.org/ebooks/48433), tr. J. H. Bernard, 2nd edition. London: Macmillan, 1914.
+- <span id="kristeller-1951"></span>**[Kristeller, Paul Oskar](https://en.wikipedia.org/wiki/Paul_Oskar_Kristeller)** (1951–52). The modern system of the arts: a study in the history of aesthetics. *Journal of the History of Ideas* [12(4)](https://doi.org/10.2307/2707484): 496ff.; [13(1)](https://doi.org/10.2307/2707724): 17ff.
+- <span id="pappas-2024"></span>**Pappas, Nickolas** (2024). [Plato's aesthetics](https://plato.stanford.edu/entries/plato-aesthetics/). *Stanford Encyclopedia of Philosophy* (first published 27 June 2008; substantive revision 22 July 2024).
+- <span id="peek-iep"></span>**Peek, Ella** (n.d.). [Ethical criticism of art](https://iep.utm.edu/ethical-criticism-of-art/). *Internet Encyclopedia of Philosophy*.
 - <span id="plato-1892a"></span>**[Plato](/positioning/persons/p/plato/)**. [*Republic*](https://archive.org/details/b24750189_0003), X. Trans. [Benjamin Jowett](https://en.wikipedia.org/wiki/Benjamin_Jowett), in *The Dialogues of Plato*, 3rd edition, vol. 3. Oxford: Clarendon Press, 1892.
-- <span id="plato-1892b"></span>**[Plato](/positioning/persons/p/plato/)**. [*Ion*](https://archive.org/details/b24750189_0001). Trans. [Benjamin Jowett](https://en.wikipedia.org/wiki/Benjamin_Jowett), in *The Dialogues of Plato*, 3rd edition, vol. 1. Oxford: Clarendon Press, 1892.
-- <span id="plato-1892c"></span>**[Plato](/positioning/persons/p/plato/)**. [*Phaedrus*](https://archive.org/details/b24750189_0001). Trans. [Benjamin Jowett](https://en.wikipedia.org/wiki/Benjamin_Jowett), in *The Dialogues of Plato*, 3rd edition, vol. 1. Oxford: Clarendon Press, 1892.
+- <span id="plato-1892h"></span>**[Plato](/positioning/persons/p/plato/)**. [*Symposium*](https://archive.org/details/b24750189_0001). Trans. [Benjamin Jowett](https://en.wikipedia.org/wiki/Benjamin_Jowett), in *The Dialogues of Plato*, 3rd edition, vol. 1. Oxford: Clarendon Press, 1892.
+- <span id="porter-2009"></span>**Porter, James I.** (2009). [Is art modern? Kristeller's "Modern System of the Arts" reconsidered](https://doi.org/10.1093/aesthj/ayn054). *British Journal of Aesthetics* 49(1): 1–24.
 - <span id="spicher-iep"></span>**Spicher, Michael R.** (n.d.). [Medieval theories of aesthetics](https://iep.utm.edu/medieval-theories-of-aesthetics/). *Internet Encyclopedia of Philosophy*.
 - <span id="wiltsher-2017"></span>**Wiltsher, Nick** (2017). [Lonely arts: the status of aesthetics as a sub-discipline](https://doi.org/10.1111/meta.12260). *Metaphilosophy* 48(5): 798–812.
-
----
-
-See also: [The counter-current](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/) · [German idealism](/positioning/subjects/g/german-idealism/)
+- <span id="worth-iep"></span>**Worth, Sarah E.** (n.d.). [Art and epistemology](https://iep.utm.edu/art-and-epistemology/). *Internet Encyclopedia of Philosophy*.
+- <span id="young-2015"></span>**Young, James O.** (2015). [The ancient and modern system of the arts](https://doi.org/10.1093/aesthj/ayu097). *British Journal of Aesthetics* 55(1): 1–17.

@@ -16,7 +16,6 @@ The persons are done (160 pages, batches one to fourteen). The 62 subject pages 
 
 | Batch | Topic | Pages |
 |---|---|---|
-| S3 | Pillars and traditions | ethics, epistemology, entropy, aesthetics (subordination arc), German idealism, hermeneutics (hub, ontological turn), deconstruction, phase transitions, pragmatism, process philosophy |
 | S4 | Society and history | pluralism (dimensions, disputes), political philosophy (hub, authority, liberty, radical, one), philosophy of history (hub, speculative, deep time), Darwinism (social, cultural) |
-| S5 | Metaphysics and physics | metaphysics (hub, counter-case, combinations, beyond), Madhyamaka, mineral evolution (hub, ten stages), mutualism (hub, biology, society), relational quantum mechanics, thermodynamics (entropy, away), symbolic forms |
+| S5 | Metaphysics and physics | metaphysics (hub, constructive branch, combinations, beyond), Madhyamaka, mineral evolution (hub, ten stages), mutualism (hub, biology, society), relational quantum mechanics, thermodynamics (entropy, away), symbolic forms |
 | S6 | Technical | translation theory (hub), Git (distribution), Kafka (log), URI (identity), XPath (addressing), DSL (the pattern beyond software) |

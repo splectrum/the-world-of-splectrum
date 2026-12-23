@@ -118,3 +118,16 @@ On the rebuilt subject pages, theses that no named author holds were left out. T
 64. **Assembly theory.** Left out: the reading of the technosphere, and the likeness to Kauffman's adjacent possible.
 65. **Emergence.** Left out: the table of three relations with mechanism, the section "What the pairing shows", and assembly theory and social construction as "other names". *The overviews* is now a short reading list, and *The principals* one argument told in order; both could be folded.
 66. **Posts 2026-10-12 and 2026-10-16.** They call chemistry (silver chloride) Broad's confident example. Broad left chemistry open; the smell of ammonia was his certain case.
+
+## From batch S3 (pillars and traditions)
+
+67. **Ethics.** Left out: the "form-of-life line" (Wittgenstein and Cora Diamond as a further answer beside realism and the rest). It stands close to the ethics ring, but no named author holds it as one position. New on the page: care, and China, Buddhist India and Africa.
+68. **Epistemology.** Left out: that metaphysics had an inner reckoning and epistemology an outer one, with the armchair handed over to science. The page keeps its title and the naturalistic turn, with a short opening on doubt and foundations. The other way would be a wider subject "Epistemology" with several pages.
+69. **Entropy.** The interview of 1982 is now paraphrased and not quoted (the archive asks for written permission). It was Price, not Shannon, who pointed to the report of 1945. Left out: the closing lesson about shared names.
+70. **Phase transitions.** Kept as a subject of its own, not folded into *Thermodynamics*. Left out: the thesis on "macro-autonomy".
+71. **Pragmatism.** Left out: "Knowing is doing. Truth is process. Inquiry is social." The post of 2026-07-28 has "truth is what works" for James.
+72. **Process philosophy.** Left out: "Static categories distort reality", and the line through Latour, Haraway, Viveiros de Castro, Descola and Merleau-Ponty. No source counts them in.
+73. **German idealism.** Should F. W. J. Schelling have a person page? He is one of the three principals and the only one without. The name in the address would collide with Thomas Schelling.
+74. **Hermeneutics.** Left out: the tradition as divided by one "fault line", and the meeting in Paris as "eloquent failure".
+75. **Deconstruction.** De Man's wartime articles are down to four sentences, told as a question about the theory: is an author still responsible for a text? See also point 42.
+76. **The subordination of aesthetics.** No source holds that aesthetics was put last from Plato to today; Danto says something near it about art. The page now asks what art has to do with truth and a good life. The title still states the old thesis. Proposal: *Aesthetics, truth and morals*, same address. The Baumgarten page and the ring page on philosophy of art still speak of the ranking.

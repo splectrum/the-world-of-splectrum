@@ -1,11 +1,11 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-23
 title: "Deconstruction"
-description: "Derrida's deconstruction: the critique of the metaphysics of presence, différance and the trace, the Searle and de Man disputes, the later ethical turn."
+description: "Deconstruction, Derrida's way of reading: speech and writing, an actor's promise, what a judge must do, its use in law and literature, and the critics."
 index_name: "Deconstruction"
 field: "philosophy"
-summary: "Deconstruction is the manner of reading and thinking developed by Jacques Derrida from the mid-1960s, and the movement that grew from it across philosophy, literary theory, law, architecture and theology. At its core is a critique of the metaphysics of presence, the assumption that meaning, being and truth rest on something present to itself, worked through différance, the trace and the hierarchy of speech over writing. Its reception runs through the disputes with Searle and over de Man, and its later work turns to justice and hospitality."
+summary: "Deconstruction is a way of reading that comes from Jacques Derrida. It takes the pairs on which a text rests, such as speech and writing, sets out to show that the first member needs the second, and does not let the pair stand as it was. It became known in the 1970s in literary criticism and was taken up in law, feminism and architecture. Searle, Habermas and Rorty are among its critics."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Deconstruction
@@ -14,91 +14,94 @@ summary: "Deconstruction is the manner of reading and thinking developed by Jacq
 
 {% include subject-summary.html %}
 
-[Jacques Derrida](/positioning/persons/d/derrida/) traced the *metaphysics of presence* through the whole history of Western thought, in forms such as a self-present consciousness, a fixed origin, a final ground. Deconstruction shows that such self-presence is never available pure; it is always already divided, deferred, and dependent on what it claims to exclude. The name adapts [Heidegger](/positioning/persons/h/heidegger/)'s *Destruktion* of the history of ontology, but Derrida insisted that deconstruction is not a method one applies, a critique one performs, or an operation a subject carries out on a text. It is closer to something that happens — that a text does to itself — which a reading can bring to light but does not impose.
-
-Derrida made his decisive entry into the English-speaking world at a 1966 conference at Johns Hopkins with ["Structure, Sign and Play in the Discourse of the Human Sciences,"](#derrida-1966) a paper that turned the tools of [structuralism](/positioning/subjects/s/structuralism/) against its dream of stable structure, and in 1967 published three books at once — [*Of Grammatology*](#derrida-1967), [*Writing and Difference*](#derrida-1967b), and [*Speech and Phenomena*](#derrida-1967c) — that set out the programme. What followed was four decades of work and one of the most polarised receptions any philosopher has received: celebrated as the most important thought of its time and dismissed as charlatanism, often by people reading the same pages.
+Whom can one ask what a written page means? In [Plato](/positioning/persons/p/plato/)'s *Phaedrus* Socrates warns against writing. A speaker can answer when one asks. A page always says the same. But we know of this only because Plato wrote it down. And in the story that Socrates tells, writing is called a *pharmakon*. This Greek word can mean a medicine, but also a poison. [Jacques Derrida](/positioning/persons/d/derrida/) follows it through the whole text ([1972](#derrida-1972b)). The French philosopher had made his name with a lecture in Baltimore in 1966 and three books in 1967. Such a way of reading is called *deconstruction*. One follows a text to the place where what it says and what it does come apart.
 
 ---
 
-## The critique of presence
+## What does such a reading do?
 
-The target Derrida named is *logocentrism* — the orientation of Western thought toward the *logos*, toward reason, speech, and meaning conceived as a presence that grounds everything else. Bound up with it is *phonocentrism*, the privilege given to the spoken word over the written: across the tradition, from Plato to [Saussure](/positioning/persons/s/saussure/), speech is treated as close to thought and meaning — the voice present to the speaker in the moment of speaking — while writing is treated as a derivative, external, and dangerous substitute, a mere sign of a sign. Deconstruction works by examining the oppositions through which a text organises itself — speech/writing, presence/absence, inside/outside, nature/culture, literal/figural — and showing that they are not neutral pairs but *hierarchies*, in which one term is privileged as primary and the other demoted as derivative. The deconstructive reading reverses the hierarchy and then displaces it: it shows that the supposedly secondary term (writing, absence, the supplement) is in fact the condition of the privileged one, so that the opposition cannot hold in the clean form the text needs.
+It looks for a pair in which one comes first and the other second: speech and writing, nature and culture, presence and absence. Then it tries to show that the first needs the second. In a next step the pair itself changes. It is not enough to turn it round and to put writing above speech. Derrida speaks of "an overturning of the classical opposition *and* a general displacement of the system" ([1971](#derrida-1972), tr. Bass).
 
-The point is not to land on the opposite preference — to celebrate writing over speech, absence over presence — but to show that the founding oppositions of metaphysics are unstable from within, and that the text's own logic undoes the order it asserts. Because there is no language available outside metaphysics from which to conduct the critique, deconstruction has to operate with the very terms it contests, borrowing the resources of the house it is dismantling. This is why Derrida often writes a word *under erasure* — printed and crossed out at once, both used and refused.
-
-## The terms of deconstruction
-
-Derrida coined or redirected a cluster of terms — he resisted calling them concepts, since each names exactly what cannot be made fully present.
-
-**Différance.** His best-known coinage (1968) puns on the two senses of the French *différer*: to *differ* and to *defer*. Meaning is differential — a sign means only through its differences from other signs, as Saussure had argued — but it is also deferred: the play of differences never arrives at a final term where meaning is fully present, but passes endlessly onward. *Différance* names this double movement of spacing and delay that produces meaning while preventing it from ever being complete. The coinage is spelled with an *a* that is inaudible in French — visible only in writing, a small demonstration that writing carries what speech cannot deliver.
-
-**Trace.** Because every sign means only through its relation to what it is not, each carries the *trace* of the others — of what is absent. There is no pure, self-contained presence at the origin; there is only the trace, the mark of difference and of the past and future terms a sign refers to. The trace is "originary": there is no presence that comes first and leaves traces afterward; the trace is what there is from the start.
-
-**Arche-writing and the supplement.** Derrida generalises "writing" beyond marks on a page into *arche-writing* — the structure of differance and trace that conditions language as such, spoken and written alike. The *supplement* names a logic he reads out of Rousseau: the supplement is presented as a mere addition to something complete in itself (writing supplements speech, masturbation supplements "natural" sex, culture supplements nature), yet the very need for the addition reveals that the original was never complete — the supplement fills a lack that was there all along. The "logic of supplementarity" undoes the priority of origin over addition.
-
-**Iterability.** A mark is only a mark if it can be repeated — cited, copied, used again in another context. This *iterability* is what makes a sign function, but it also means that no sign is ever bound to a single context or intention: it can always be lifted out, quoted, grafted elsewhere, made to mean otherwise. Repetition and alteration are built into the same structure, so meaning can never be locked to an author's intention or an original situation.
-
-## Speech, writing, and the text
-
-[*Of Grammatology*](#derrida-1967) (1967) carries the central reading, taking [Saussure](/positioning/persons/s/saussure/)'s linguistics as its main case. Saussure had argued that meaning is differential — and then, Derrida argues, betrayed his own insight by treating writing as a mere external representation of speech, reimporting the metaphysics of presence his differential principle had undermined. Reading Saussure against himself, Derrida argues that the features Saussure assigns to writing as defects — its distance from a present intention, its exposure to misreading, its life apart from its author — belong to language as such.
-
-From this book comes the most quoted and most misread phrase in deconstruction: *il n'y a pas de hors-texte*, rendered by [Gayatri Spivak](#derrida-1967) as "there is nothing outside the text." Read as a slogan it sounds like the claim that nothing exists but language — that reality is dissolved into words. Derrida repeatedly denied this. The phrase puns on a printing term (*hors-texte*, the inserted plates "outside" a book's main body) and means, he later glossed, "there is nothing outside context": there is no meaning given in a pure outside, free of the differential, contextual play through which anything signifies at all. Nothing escapes contextualisation, and context is never saturated or closed.
-
-## The dispute over speech acts: Searle
-
-The first major confrontation came over the theory of speech acts. In ["Signature Event Context"](#derrida-1972) (delivered 1971, published in *Margins of Philosophy*, 1972) Derrida read [J. L. Austin](#austin-1962)'s *How to Do Things with Words*, fastening on Austin's exclusion of "non-serious" or "parasitic" utterances — words spoken on a stage, in a poem, in jest, in quotation — as *etiolations* not proper to the theory of ordinary performatives. Derrida argued the reverse: that the citationality Austin brackets as anomalous is the general condition of every utterance, since any performative works only by repeating an iterable, coded model. The supposedly parasitic case is the law of the host.
-
-[John Searle](#searle-1977) replied in 1977 with "Reiterating the Differences: A Reply to Derrida" (*Glyph* 1), defending Austin and charging Derrida with elementary confusions. Derrida answered the same year, at length and with mocking relish, in ["Limited Inc a b c..."](#derrida-1977) (*Glyph* 2), and Derrida's two texts were later collected, with a summary of Searle's reply, as [*Limited Inc*](#derrida-1988b) (1988), whose afterword sets out his clearest statements that deconstruction leads neither to relativism nor to indeterminism. The exchange — and Searle's later flat dismissals of deconstruction as obscurantism — became emblematic of the gulf between the analytic and continental traditions, two philosophical cultures unable to recognise each other's idea of an argument.
-
-## The analytic reception and the Cambridge affair
-
-That gulf reached its public peak in 1992, when the University of Cambridge proposed Derrida for an honorary doctorate. A group of dons forced the rare step of a formal ballot of the Regent House; the degree was approved on 16 May 1992 by 336 votes to 204. While the vote was pending, a letter of protest appeared in *The Times*, organised by the philosopher [Barry Smith](#smith-1992) and signed by others from several countries — among them W. V. O. Quine, Ruth Barcan Marcus, and David Armstrong. It declared that Derrida's work "does not meet accepted standards of clarity and rigour," that he translated into the academic realm "tricks and gimmicks similar to those of the Dadaists," and that his writing "defies comprehension." The affair distilled the analytic objection in its sharpest institutional form: not a refutation of particular claims but the verdict that the work fell below the threshold at which refutation begins.
-
-## The Yale school and the de Man affair
-
-In the United States, deconstruction's most influential home was not philosophy but literature departments. The "Yale school" — [Paul de Man](/positioning/persons/d/de-man/), J. Hillis Miller, Geoffrey Hartman, with Harold Bloom as an associated dissenter — turned deconstruction into a practice of literary criticism, reading canonical texts for the rhetorical operations by which they undo their own apparent meaning. Their joint volume [*Deconstruction and Criticism*](#bloom-1979) (1979), to which Derrida contributed, was the movement's manifesto in literary studies, and de Man's [*Allegories of Reading*](#de-man-1979) (1979) its best-known statement there: literature is the place where language's figural character is least concealed, and reading is the unending discovery that texts say something other than what they assert.
-
-De Man, who had died in 1983 a revered figure, became the centre of a scandal in 1987 when the researcher Ortwin de Graef discovered the journalism the young de Man had written during the German occupation of Belgium — some two hundred articles for the collaborationist press, principally *Le Soir*, including an overtly antisemitic piece, ["Les Juifs dans la littérature actuelle"](#de-man-1941) (4 March 1941), which entertained the deportation of Europe's Jews as a solution that would leave its literature undamaged. The discovery set off a furious debate, conducted partly in moral and partly in theoretical terms. Critics argued that deconstruction's resistance to determinate meaning and stable authorial responsibility looked, in this light, like a sophisticated machinery for dissolving guilt; defenders distinguished the man's buried past from the value of the work, and some read his later insistence on the unreliability of all confession as a displaced reckoning. Derrida — de Man's friend — responded at length in ["Like the Sound of the Sea Deep Within a Shell: Paul de Man's War"](#derrida-1988) (*Critical Inquiry*, 1988), in a piece itself attacked for straining to defend the indefensible. The episode permanently marked the movement's reputation.
-
-## The charge of relativism
-
-The recurring accusation against deconstruction is that it amounts to relativism or nihilism: that if meaning is never fixed and "there is nothing outside the text," then no interpretation can be wrong, reality is denied, and anything goes. Derrida rejected the charge consistently. "Nothing outside the text," he insisted, means nothing outside *context*, not the abolition of the world. Deconstruction is not licence for arbitrary reading: it requires, first, the patient "doubling commentary" that reconstructs what a text means by the ordinary canons of scholarship — an "indispensable guardrail" — and only then the second reading that locates the points where the text exceeds and unsettles that meaning. Without the guardrail, he wrote, a reading could be made to say almost anything; the guardrail is necessary, even if it never opens the reading deconstruction seeks. And the *undecidable*, he stressed, is not vague indeterminacy but a *determinate* oscillation between specifiable possibilities — a knot that analysis can locate precisely, not a fog that excuses imprecision.
-
-## The ethical and political turn
-
-From the late 1980s Derrida's work turned visibly toward ethics, politics, law, and religion — whether as a genuine "turn" or the surfacing of commitments present from the start is itself debated among his readers. In ["Force of Law"](#derrida-1990) (1989–90) he distinguished *law* (*droit*), which is made, enforced, and therefore deconstructible, from *justice*, which is not: "justice in itself, if such a thing exists, is not deconstructible," and "deconstruction is justice." Justice is the undeconstructible demand in whose name law can always be contested, but it is never fully present in any law or any decision — every just decision must pass through the ordeal of the undecidable.
-
-The same structure governs the later work. [*Specters of Marx*](#derrida-1993) (1993) reads the inheritance of Marx after the Cold War and names a "messianic without messianism" — an openness to a future and a justice *to come* (*à venir*) that expects no determinate messiah and arrives on no schedule — and a "democracy to come," democracy as a promise never satisfied by any existing order. The reflections on *hospitality* oppose the conditional hospitality of laws and borders to an unconditional hospitality that would welcome the other without question or papers — impossible, yet the measure the conditional version always falls short of. The work on the gift, on forgiveness, on friendship, and on the question of the animal extends the same logic: an unconditional demand that cannot be fully realised but cannot be given up, and that keeps every actual institution open to its own critique. Through these years Derrida's debts to [Levinas](/positioning/persons/l/levinas/)'s ethics of the other, and to the Jewish and negative-theological traditions he engaged at a distance, came to the surface.
+He took the word from [Martin Heidegger](/positioning/persons/h/heidegger/), who wanted to take the old philosophy apart to get back to the first experiences behind it. For Derrida there is no such first experience ([Nancy Holland](#holland-iep) compares the two). He would not call his way of working a method ([1983](#derrida-1983)). It cannot be learnt as a recipe.
 
 ---
 
-## Where deconstruction stops
+## Is writing only a picture of speech?
 
-Deconstruction claims no metalanguage and stands on no ground outside the texts and traditions it reads; it proceeds only from within them, with their own terms, displacing their oppositions without erecting a system in their place. It can show that a settled meaning is less settled than it looks, that an opposition undoes itself, that an institution rests on a foundation it cannot justify — but it offers no construction to put in their place, and on principle refuses to: a reticence its critics read as evasion and its practitioners as honesty about what cannot be guaranteed.
+[Saussure](/positioning/persons/s/saussure/) had said so. One writes down what has been said. But he had also said that a word means something only because it is different from other words. Then this holds for the spoken word just as for the written one, says Derrida in [*Of Grammatology*](#derrida-1967) (1967). A word points to others, and these to others again. Nowhere is there a meaning that is simply there by itself. The belief that there is he calls the *metaphysics of presence*. He finds it in very many philosophers.
+
+**Différance.** Look up a word in the dictionary, and you find other words. In French *différer* means both *to differ* and *to put off*. Derrida ([1968](#derrida-1968)) makes a noun of it and spells it with an *a*. One cannot hear this, only see it. A meaning comes about by difference, and it is never quite there yet.
+
+**Nothing outside the text?** *Il n'y a pas de hors-texte*, it says in the *Grammatology*. In printing a *hors-texte* is a plate that is put into a book without a page number. Many understood that there is nothing but words. Derrida later said that it means only that "there is nothing outside context" ([*Limited Inc*](#derrida-1988b)). Nor may every reader, in deconstruction, find in a text what they like ([Gary Aylesworth](#aylesworth-2015) points this out).
+
+---
+
+## May an actor promise?
+
+On the stage somebody says "I will". Nobody has been married by this. [J. L. Austin](/positioning/persons/a/austin-jl/) ([1962](#austin-1962)) had shown that one does something with such words. One marries, promises or names a ship. The stage he left aside. Words are there "in a peculiar way hollow or void", and "parasitic upon" their normal use.
+
+Derrida ([1971](#derrida-1972)) asks whether one may leave this aside. "I will" works in the registry office only because everybody knows these words already. They can be said again, by others and elsewhere, and so on a stage too. If one could not repeat them, nobody could marry with them. That they can fail is not an accident that comes to them from outside.
+
+[John Searle](/positioning/persons/s/searle/) ([1977](#searle-1977)) replied that Austin had nothing against the stage. He only wanted to look at the simple case first. That one can say the same sentence twice is only the ordinary difference between a sentence and its single uses, and this Derrida had misunderstood. Derrida answered that what can always happen belongs to the normal case too. One may not leave it out, "not even provisionally" ([*Limited Inc*](#derrida-1988b)).
+
+---
+
+## Is that so?
+
+**The pin.** I feel a prick, look for the cause and find a pin. So the pain came first and the pin afterwards, and the effect has made its cause. [Jonathan Culler](https://en.wikipedia.org/wiki/Jonathan_Culler) had explained deconstruction with this example from Nietzsche. Searle ([1983](#searle-1983b)) is not impressed. I noticed the pain first. But it was the pin that pricked me first. He also doubts that all philosophers had put speech above writing. To most of them it was not important. [Louis Mackey](#mackey-1984) replied that Searle "has mistaken the target"; Searle, that Mackey "changes the subject".
+
+**Reason against reason.** Whoever criticises reason must use reasons, says [Jürgen Habermas](/positioning/persons/h/habermas/) ([1985](#habermas-1985)). Derrida, he says, tries to get out of this by treating philosophy like literature.
+
+**Politics.** [Richard Rorty](/positioning/persons/r/rorty/) agreed with Derrida about language, but thought that deconstruction, at least in the United States, draws attention away from practical politics (in [Mouffe](#mouffe-1996), 1996). Derrida replied that one cannot simply stop asking the philosophical questions ([Holland](#holland-iep)).
+
+What [Hans-Georg Gadamer](/positioning/persons/g/gadamer/) and Derrida had to say to each other is told under [hermeneutics](/positioning/subjects/h/hermeneutics/the-ontological-turn/).
+
+---
+
+## Poems, laws and buildings
+
+**Poems.** In the 1970s critics at Yale took it up, above all [Paul de Man](/positioning/persons/d/de-man/). *What's the difference?* asks somebody, and means that it is all the same to him. Whether it is a question or not one cannot see from the sentence ([1979](#de-man-1979)). "Deconstruction is not a dismantling of the structure of a text, but a demonstration that it has already dismantled itself," wrote J. Hillis Miller in 1976. For [Denis Donoghue](#donoghue-1980) (1980) such readings are written mostly for the sake of the theory they are meant to support.
+
+**A question about the theory.** After de Man's death it became known in 1987 that as a young man in occupied Belgium he had written for newspapers that worked with the Germans. One of these articles was directed against the Jews ([1941](#de-man-1941)). If a text does not simply say what its author means, is the author then no longer responsible for it? Critics asked this. Derrida ([1988](#derrida-1988)) answered in a long essay.
+
+**Laws.** A judge only applies the law, one says. [Drucilla Cornell](#cornell-1990) (1990) used deconstruction against this picture. Every judge has to interpret, and is responsible for it.
+
+**Men and women.** In the lists of old pairs the woman mostly stands on the second side, with nature and the night. Hélène Cixous and Catherine Clément drew up such a list in 1975 ([Holland](#holland-iep)). But whoever wants to change something must also be the author of their own life, and not only a character in it, objected [Seyla Benhabib](#benhabib-1995). Judith Butler replied that with this one keeps the old pair.
+
+**Buildings.** For a park in Paris Derrida worked with the architect Peter Eisenman. In 1988 there was an exhibition of *deconstructivist* architecture in New York. Several of the architects did not want to be called this. Kevin Hart took deconstruction into theology (*The Trespass of the Sign*, 1989).
+
+---
+
+## Can a judge be just?
+
+Whoever only applies a rule is a "calculating machine", says Derrida. Whoever takes no notice of the rule is arbitrary. A just judge must do both, keep the law and find it anew for this one case. There is no certainty in this. "A decision that did not go through the ordeal of the undecidable would not be a free decision" ([1990](#derrida-1990), as [Leonard Lawlor](#lawlor-2021) quotes it). Laws can be taken apart, for somebody has made them. Justice, "if such a thing exists", cannot. "Deconstruction is justice," he says (as [Cornell](#cornell-1990) quotes him).
+
+The legal scholar [Jack Balkin](#balkin-1994) (1994) asks where this comes from. One can deconstruct for a good cause and for a bad one. If somebody does not do it for a bad one, is it deconstruction that forbids it? Or is it their own sense of what is just?
+
+---
 
 ## References
 
 - <span id="austin-1962"></span>**[Austin, J. L.](/positioning/persons/a/austin-jl/)** (1962). [*How to Do Things with Words*](https://archive.org/details/howtodothingswit0000aust). Cambridge, MA: Harvard University Press; 2nd edition, ed. J. O. Urmson and Marina Sbisà, 1975.
-- <span id="bloom-1979"></span>**[Bloom, Harold](https://en.wikipedia.org/wiki/Harold_Bloom)**, [Paul de Man](/positioning/persons/d/de-man/), [Jacques Derrida](/positioning/persons/d/derrida/), [Geoffrey Hartman](https://en.wikipedia.org/wiki/Geoffrey_Hartman) and [J. Hillis Miller](https://en.wikipedia.org/wiki/J._Hillis_Miller) (1979). *Deconstruction and Criticism*. London: Routledge & Kegan Paul.
+- <span id="aylesworth-2015"></span>**Aylesworth, Gary** (2015). [Postmodernism](https://plato.stanford.edu/entries/postmodernism/). *Stanford Encyclopedia of Philosophy* (first published 30 September 2005; substantive revision 5 February 2015).
+- <span id="balkin-1994"></span>**[Balkin, J. M.](https://en.wikipedia.org/wiki/Jack_Balkin)** (1994). [Transcendental deconstruction, transcendent justice](https://doi.org/10.2307/1289630). *Michigan Law Review* 92(5): 1131ff. Author's copy: [part I](https://jackbalkin.yale.edu/transcendental-deconstruction-transcendent-justice-part-i).
+- <span id="benhabib-1995"></span>**[Benhabib, Seyla](https://en.wikipedia.org/wiki/Seyla_Benhabib)**, Judith Butler, Drucilla Cornell and Nancy Fraser (1995). *Feminist Contentions: A Philosophical Exchange*. New York: Routledge.
+- <span id="cornell-1990"></span>**[Cornell, Drucilla](https://en.wikipedia.org/wiki/Drucilla_Cornell)** (1990). [Time, deconstruction, and the challenge to legal positivism: the call for judicial responsibility](https://openyls.law.yale.edu/server/api/core/bitstreams/f1784adc-faf8-4071-9040-4306fd9826f0/content). *Yale Journal of Law & the Humanities* 2: 267ff.
 - <span id="de-man-1941"></span>**[de Man, Paul](/positioning/persons/d/de-man/)** (1941). Les Juifs dans la littérature actuelle. *Le Soir*, 4 March 1941.
 - <span id="de-man-1979"></span>**[de Man, Paul](/positioning/persons/d/de-man/)** (1979). *Allegories of Reading: Figural Language in Rousseau, Nietzsche, Rilke, and Proust*. New Haven: Yale University Press.
-- <span id="derrida-1966"></span>**[Derrida, Jacques](/positioning/persons/d/derrida/)** (1966). Structure, sign, and play in the discourse of the human sciences. Lecture at Johns Hopkins University, October 1966. In Richard Macksey and Eugenio Donato (eds), *The Languages of Criticism and the Sciences of Man: The Structuralist Controversy*. Baltimore: Johns Hopkins Press, 1970. French in *L'écriture et la différence* (1967).
 - <span id="derrida-1967"></span>**[Derrida, Jacques](/positioning/persons/d/derrida/)** (1967). [*De la grammatologie*](https://archive.org/details/delagrammatologi0000derr). Paris: Éditions de Minuit. English: [*Of Grammatology*](https://doi.org/10.56021/9781421419954), tr. [Gayatri Chakravorty Spivak](https://en.wikipedia.org/wiki/Gayatri_Chakravorty_Spivak). Baltimore: Johns Hopkins University Press, 1976 (linked: the fortieth anniversary edition, 2016).
-- <span id="derrida-1967b"></span>**[Derrida, Jacques](/positioning/persons/d/derrida/)** (1967). *L'écriture et la différence*. Paris: Éditions du Seuil. English: *Writing and Difference*, tr. Alan Bass. Chicago: University of Chicago Press, 1978. Chinese: 《书写与差异》, tr. Zhang Ning 张宁, with an interview as preface. Beijing: Sanlian, 2001. Essays on Foucault, Levinas, Freud and structuralism.
-- <span id="derrida-1967c"></span>**[Derrida, Jacques](/positioning/persons/d/derrida/)** (1967). *La voix et le phénomène*. Paris: Presses Universitaires de France. English: *Speech and Phenomena, and Other Essays on Husserl's Theory of Signs*, tr. David B. Allison. Evanston: Northwestern University Press, 1973.
+- <span id="derrida-1968"></span>**[Derrida, Jacques](/positioning/persons/d/derrida/)** (1968). La différance. Collected in *Marges de la philosophie*. Paris: Éditions de Minuit, 1972. English: "Différance", in *Margins of Philosophy*, tr. Alan Bass. Chicago: University of Chicago Press, 1982. *Marges* also contains "Signature Event Context" and "White Mythology".
 - <span id="derrida-1972"></span>**[Derrida, Jacques](/positioning/persons/d/derrida/)** (1972). Signature événement contexte. Collected in *Marges de la philosophie*. Paris: Éditions de Minuit, 1972. English: "Signature Event Context", in *Margins of Philosophy*, tr. Alan Bass. Chicago: University of Chicago Press, 1982.
-- <span id="derrida-1977"></span>**[Derrida, Jacques](/positioning/persons/d/derrida/)** (1977). Limited Inc a b c... *Glyph* 2. Collected in *Limited Inc* (1988).
+- <span id="derrida-1972b"></span>**[Derrida, Jacques](/positioning/persons/d/derrida/)** (1972). *La dissémination*. Paris: Éditions du Seuil. English: *Dissemination*, tr. Barbara Johnson. Chicago: University of Chicago Press, 1981. Contains "Plato's Pharmacy" and "The Double Session".
+- <span id="derrida-1983"></span>**[Derrida, Jacques](/positioning/persons/d/derrida/)** (1983). Letter to a Japanese friend, tr. David Wood and Andrew Benjamin. In [David Wood](https://en.wikipedia.org/wiki/David_Wood_(philosopher)) and Robert Bernasconi (eds), *Derrida and Différance*, 1–5. Evanston: Northwestern University Press, 1988.
 - <span id="derrida-1988"></span>**[Derrida, Jacques](/positioning/persons/d/derrida/)** (1988). [Like the sound of the sea deep within a shell: Paul de Man's war](https://doi.org/10.1086/448458), tr. Peggy Kamuf. *Critical Inquiry* 14(3): 590–652.
 - <span id="derrida-1988b"></span>**[Derrida, Jacques](/positioning/persons/d/derrida/)** (1988). *Limited Inc*, ed. Gerald Graff, tr. Samuel Weber and Jeffrey Mehlman. Evanston: Northwestern University Press.
 - <span id="derrida-1990"></span>**[Derrida, Jacques](/positioning/persons/d/derrida/)** (1990). [Force of law: the "mystical foundation of authority"](https://larc.cardozo.yu.edu/clr/vol11/iss5/2/), tr. Mary Quaintance. *Cardozo Law Review* 11(5–6).
-- <span id="derrida-1993"></span>**[Derrida, Jacques](/positioning/persons/d/derrida/)** (1993). *Spectres de Marx*. Paris: Galilée. English: *Specters of Marx*, tr. Peggy Kamuf. New York: Routledge, 1994.
+- <span id="donoghue-1980"></span>**[Donoghue, Denis](https://en.wikipedia.org/wiki/Denis_Donoghue_%28academic%29)** (1980). [Deconstructing deconstruction](https://www.nybooks.com/articles/1980/06/12/deconstructing-deconstruction/). *The New York Review of Books*, 12 June 1980.
+- <span id="habermas-1985"></span>**[Habermas, Jürgen](/positioning/persons/h/habermas/)** (1985). *Der philosophische Diskurs der Moderne: Zwölf Vorlesungen*. Frankfurt am Main: Suhrkamp. English: *The Philosophical Discourse of Modernity: Twelve Lectures*, tr. Frederick G. Lawrence. Cambridge, MA: MIT Press, 1987.
+- <span id="holland-iep"></span>**Holland, Nancy J.** (n.d.). [Deconstruction](https://iep.utm.edu/deconstruction/). *Internet Encyclopedia of Philosophy*.
+- <span id="lawlor-2021"></span>**[Lawlor, Leonard](https://en.wikipedia.org/wiki/Leonard_Lawlor)** (2021). [Jacques Derrida](https://plato.stanford.edu/entries/derrida/). *Stanford Encyclopedia of Philosophy* (first published 22 November 2006; substantive revision 27 August 2021).
+- <span id="mackey-1984"></span>**Mackey, Louis H.** and [John R. Searle](/positioning/persons/s/searle/) (1984). [An exchange on deconstruction](https://www.nybooks.com/articles/1984/02/02/an-exchange-on-deconstruction/). *The New York Review of Books*, 2 February 1984.
+- <span id="mouffe-1996"></span>**[Mouffe, Chantal](https://en.wikipedia.org/wiki/Chantal_Mouffe)** (ed.) (1996). *Deconstruction and Pragmatism*. New York: Routledge. The debate of 1993 between Derrida and Rorty.
 - <span id="searle-1977"></span>**[Searle, John R.](/positioning/persons/s/searle/)** (1977). Reiterating the differences: a reply to Derrida. *Glyph* 1.
-- <span id="smith-1992"></span>**[Smith, Barry](https://en.wikipedia.org/wiki/Barry_Smith_(ontologist))** and others (1992). Letter to the editor. *The Times*, 9 May 1992.
-
----
-
-## Persons
-
-[Derrida](/positioning/persons/d/derrida/) · [de Man](/positioning/persons/d/de-man/)
-
-See also: [Hermeneutics](/positioning/subjects/h/hermeneutics/) · [Phenomenology](/positioning/subjects/p/phenomenology/)
+- <span id="searle-1983b"></span>**[Searle, John R.](/positioning/persons/s/searle/)** (1983). [The word turned upside down](https://www.nybooks.com/articles/1983/10/27/the-word-turned-upside-down/). *The New York Review of Books*, 27 October 1983.
