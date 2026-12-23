@@ -21,7 +21,7 @@ The workshops continued through the early 1990s and attracted researchers across
 
 ## The edge of chaos
 
-Langton's central conceptual contribution. Working with cellular automata, he took up [Wolfram](#wolfram-1984)'s four classes of behaviour (1984) and introduced the λ parameter ([1986](#langton-1986)), which orders the space of rules so that the classes fall along it:
+The edge of chaos is Langton's central conceptual contribution. Working with cellular automata, he took up [Wolfram](#wolfram-1984)'s four classes of behaviour (1984) and introduced the λ parameter ([1986](#langton-1986)), which orders the space of rules so that the classes fall along it:
 
 **Class I (ordered):** perturbations die out; the system converges to a fixed state. Information cannot propagate. **Class II (periodic):** perturbations produce periodic oscillations; the system cycles. Information propagates locally but not globally. **Class III (chaotic):** perturbations cascade without bound; the system is unpredictable. Information propagates everywhere but carries no structure. **Class IV (complex):** perturbations propagate across the system, producing structures that persist, interact, and compute. Information travels with structure intact.
 
@@ -31,7 +31,7 @@ The edge-of-chaos concept has been influential and contested. The influence: it 
 
 ## Langton's loops
 
-An early technical contribution. Langton's self-reproducing loops ([1984](#langton-1984)) demonstrated that self-reproduction in cellular automata does not require the full complexity of [von Neumann](/positioning/persons/v/von-neumann/)'s self-reproducing automaton. A simple loop-shaped structure, governed by a small set of transition rules, can produce copies of itself on a two-dimensional grid. The loops showed that self-reproduction is achievable with minimal machinery — a demonstration that the threshold for lifelike behaviour is lower than von Neumann's construction suggested.
+Langton's self-reproducing loops ([1984](#langton-1984)), an early technical contribution, demonstrated that self-reproduction in cellular automata does not require the full complexity of [von Neumann](/positioning/persons/v/von-neumann/)'s self-reproducing automaton. A simple loop-shaped structure, governed by a small set of transition rules, can produce copies of itself on a two-dimensional grid. The loops showed that self-reproduction is achievable with minimal machinery — a demonstration that the threshold for lifelike behaviour is lower than von Neumann's construction suggested.
 
 ---
 

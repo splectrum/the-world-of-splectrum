@@ -17,7 +17,7 @@ Bradley published sparingly. [*Ethical Studies*](#bradley-1876) (1876) was his f
 
 ## The critique of relations
 
-The central argument of [*Appearance and Reality*](#bradley-1893), Book I. Bradley considers whether the world can be understood as composed of things standing in relations to each other — the relational structure that science, common sense, and logic all take for granted.
+The critique of relations is the central argument of [*Appearance and Reality*](#bradley-1893), Book I. Bradley considers whether the world can be understood as composed of things standing in relations to each other — the relational structure that science, common sense, and logic all take for granted.
 
 **The regress.** If A and B are related by R, what connects R to A and to B? R is not identical with A or with B; it must stand in some relation to each of them. Call these relations R₁ (connecting R to A) and R₂ (connecting R to B). But now R₁ and R₂ themselves need to be connected to their terms by further relations, generating an infinite regress. Bradley holds the regress vicious: on his account no step resolves the question of how the relation relates to its terms. The attempt to explain the unity of a relational fact by positing a relation fails, because the relation itself generates the same problem it was introduced to solve.
 

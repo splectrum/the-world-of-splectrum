@@ -19,7 +19,7 @@ Dobzhansky was a devout Russian Orthodox Christian throughout his life — unusu
 
 ## Genetics and the Origin of Species
 
-The [1937 book](#dobzhansky-1937) — revised in 1941 and 1951, and replaced in 1970 by [*Genetics of the Evolutionary Process*](#dobzhansky-1970) — that made the Modern Synthesis real. The contribution was not new theory but a new kind of integration: Dobzhansky took the mathematical models of population genetics and showed, species by species and population by population, that the predicted phenomena existed in nature.
+The [1937 book](#dobzhansky-1937) — revised in 1941 and 1951, and replaced in 1970 by [*Genetics of the Evolutionary Process*](#dobzhansky-1970) — made the Modern Synthesis real. The contribution was not new theory but a new kind of integration: Dobzhansky took the mathematical models of population genetics and showed, species by species and population by population, that the predicted phenomena existed in nature.
 
 **Genetic variation in natural populations.** Dobzhansky's field studies of *Drosophila pseudoobscura* across the American West demonstrated that natural populations carry far more genetic variation than the prevailing theory (which expected populations to be largely homogeneous) predicted. The variation was structured geographically and seasonally — different chromosome inversions predominated at different altitudes and at different times of year, indicating that selection maintained the variation rather than eliminating it.
 
@@ -33,7 +33,7 @@ The [1937 book](#dobzhansky-1937) — revised in 1941 and 1951, and replaced in 
 
 Dobzhansky was a lifelong advocate for the centrality of [evolution](/positioning/subjects/e/evolution/) to all of biology.
 
-The title of Dobzhansky's [1973 essay](#dobzhansky-1973) in *The American Biology Teacher* — written, characteristically, as a defence of teaching evolution in schools from the perspective of a religious believer. The essay argues that the unity of biology — the shared genetic code, the homologies of anatomy, the patterns of biogeography — is unintelligible without the historical process that produced it. The phrase has become the most quoted single sentence in evolutionary biology.
+"Nothing in biology makes sense except in the light of evolution" is the title of Dobzhansky's [1973 essay](#dobzhansky-1973) in *The American Biology Teacher*, written, characteristically, as a defence of teaching evolution in schools from the perspective of a religious believer. The essay argues that the unity of biology — the shared genetic code, the homologies of anatomy, the patterns of biogeography — is unintelligible without the historical process that produced it. The phrase has become the most quoted single sentence in evolutionary biology.
 
 ---
 

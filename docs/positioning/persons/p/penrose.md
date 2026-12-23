@@ -41,7 +41,7 @@ Conformal diagrams (Penrose diagrams, Carter-Penrose diagrams) compress the enti
 
 ## Twistor theory
 
-Penrose's most sustained mathematical programme, begun in [1967](#penrose-1967) and developed over five decades. The central idea: reformulate physics not in terms of points in spacetime but in terms of twistors — objects in a complex projective space that encode the light-ray structure of spacetime. In twistor space, the geometry of spacetime is derived rather than assumed, and certain physical equations (notably the massless free-field equations) become natural.
+Twistor theory is Penrose's most sustained mathematical programme, begun in [1967](#penrose-1967) and developed over five decades. Its central idea is to reformulate physics not in terms of points in spacetime but in terms of twistors — objects in a complex projective space that encode the light-ray structure of spacetime. In twistor space, the geometry of spacetime is derived rather than assumed, and certain physical equations (notably the massless free-field equations) become natural.
 
 Twistor theory has produced significant mathematics — including connections to algebraic geometry, string theory, and the recent amplituhedron programme for computing scattering amplitudes. As a complete reformulation of physics, it remains incomplete — the incorporation of massive particles and general curved spacetimes has proven difficult. The programme is respected mathematically but has not achieved the physical unification Penrose intended.
 
@@ -49,7 +49,7 @@ Twistor theory has produced significant mathematics — including connections to
 
 ## Consciousness and non-computability
 
-[*The Emperor's New Mind*](#penrose-1989) (Oxford, 1989) and [*Shadows of the Mind*](#penrose-1994) (Oxford, 1994). Penrose argued that human mathematical understanding — specifically, the capacity to recognise the truth of Gödel-undecidable statements — demonstrates that the mind performs operations no Turing machine can perform. Consciousness, on this account, is non-computational: it involves processes that cannot be simulated by any algorithmic procedure.
+In [*The Emperor's New Mind*](#penrose-1989) (1989) and [*Shadows of the Mind*](#penrose-1994) (1994), Penrose argued that human mathematical understanding — specifically, the capacity to recognise the truth of Gödel-undecidable statements — demonstrates that the mind performs operations no Turing machine can perform. Consciousness, on this account, is non-computational: it involves processes that cannot be simulated by any algorithmic procedure.
 
 In [*Shadows of the Mind*](#penrose-1994), Penrose proposed that the non-computational element arises from quantum gravitational effects in microtubules within neurons — a hypothesis developed with the anaesthesiologist Stuart Hameroff as the Orchestrated Objective Reduction (Orch-OR) theory. The theory claims that quantum superpositions in microtubule structures undergo objective collapse (Penrose's own quantum-gravity-motivated alternative to standard quantum measurement theory), producing moments of conscious experience.
 

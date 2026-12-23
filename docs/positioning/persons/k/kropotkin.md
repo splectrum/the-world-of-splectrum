@@ -21,7 +21,7 @@ Kropotkin's scientific reputation rests independently on his geographical work. 
 
 ## *Mutual Aid: A Factor of Evolution* (1902)
 
-[Originally serialised](#kropotkin-1902) in *The Nineteenth Century* (1890–96) as a reply to [Huxley](#huxley-1888)'s "The Struggle for Existence in Human Society" (1888) — a direct challenge to the reading of [Darwin](/positioning/persons/d/darwin/) that Huxley had made prominent in Britain. Huxley had defended the view that nature is a war of each against all and that human moral progress consists in fighting against this natural tendency. Kropotkin argued from his own Siberian observations that the picture was incomplete: animal populations in subarctic conditions were limited primarily by climate, not by competition for food within the species. Cooperation — mutual defence, shared resources, collective behaviour — was as much a factor in survival as struggle.
+*Mutual Aid* was [first serialised](#kropotkin-1902) in *The Nineteenth Century* (1890–96) as a reply to [Huxley](#huxley-1888)'s "The Struggle for Existence in Human Society" (1888) — a direct challenge to the reading of [Darwin](/positioning/persons/d/darwin/) that Huxley had made prominent in Britain. Huxley had defended the view that nature is a war of each against all and that human moral progress consists in fighting against this natural tendency. Kropotkin argued from his own Siberian observations that the picture was incomplete: animal populations in subarctic conditions were limited primarily by climate, not by competition for food within the species. Cooperation — mutual defence, shared resources, collective behaviour — was as much a factor in survival as struggle.
 
 *"Mutual aid is as much a law of nature as mutual struggle."*
 
@@ -41,7 +41,7 @@ In 1914 Kropotkin supported the Allied cause, viewing German militarism as the g
 
 ## *Ethics* (unfinished, 1922)
 
-The project of his final years: a naturalistic ethics grounded in mutual aid, with sociability as the biological root of moral feeling. [Published posthumously](#kropotkin-1922) and incomplete. The work attempted to carry the argument of *Mutual Aid* — that cooperation is natural — into an account of how moral systems arise from the social instincts observable across species.
+*Ethics* was the project of his final years: a naturalistic ethics grounded in mutual aid, with sociability as the biological root of moral feeling. It was [published posthumously](#kropotkin-1922), incomplete. The work attempted to carry the argument of *Mutual Aid* — that cooperation is natural — into an account of how moral systems arise from the social instincts observable across species.
 
 ---
 

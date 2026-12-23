@@ -19,7 +19,7 @@ He suffered from progressive dementia in his final years. He died on 8 September
 
 ## Adaptation and Natural Selection
 
-[*Adaptation and Natural Selection: A Critique of Some Current Evolutionary Thought*](#williams-1966) (1966). The book that reshaped how evolutionary biologists think about the units of selection. It provided the rigorous conceptual argument that [Dawkins'](#dawkins-1976) *Selfish Gene* later popularised. The book's central move: treat adaptation as a special and onerous concept, not to be invoked without evidence of selection at the appropriate level.
+[*Adaptation and Natural Selection: A Critique of Some Current Evolutionary Thought*](#williams-1966) (1966) is the book that reshaped how evolutionary biologists think about the units of selection. It provided the rigorous conceptual argument that [Dawkins'](#dawkins-1976) *Selfish Gene* later popularised. The book's central move: treat adaptation as a special and onerous concept, not to be invoked without evidence of selection at the appropriate level.
 
 The target was the loose group-selectionist reasoning that had become common in post-Synthesis biology — the habit of explaining traits by appeal to species benefit. [V. C. Wynne-Edwards'](#wynne-edwards-1962) *Animal Dispersion in Relation to Social Behaviour* (1962) was the most systematic expression of this tendency, arguing that animals regulate their populations for the good of the species. Williams argued that this reasoning was both unnecessary and methodologically careless. If a trait can be explained by selection on individuals or genes, there is no warrant for invoking group-level selection. Group selection requires that groups behave like individuals in a population of groups, with differential group fitness and group-level heritability — conditions that are restrictive and rarely demonstrated.
 
@@ -43,7 +43,7 @@ The hypothesis, alongside [Peter Medawar's](#medawar-1952) mutation accumulation
 
 ## The evolution of sex
 
-[*Sex and Evolution*](#williams-1975) (1975). The problem: sexual reproduction is enormously costly. An asexual female passes all her genes to her offspring; a sexual female passes only half — the "twofold cost of sex." Why, then, is sex so nearly universal among complex organisms?
+The problem [*Sex and Evolution*](#williams-1975) (1975) takes up is that sexual reproduction is enormously costly. An asexual female passes all her genes to her offspring; a sexual female passes only half — the "twofold cost of sex." Why, then, is sex so nearly universal among complex organisms?
 
 Williams approached the question from a gene-level perspective. If sex exists, it must provide a gene-level advantage sufficient to overcome the twofold cost. He explored several candidate mechanisms — the lottery model (sex produces varied offspring better suited to unpredictable environments), the tangled-bank model (varied offspring reduce competition among siblings) — without arriving at a single definitive answer. The book opened the problem as a major research programme in evolutionary biology. Hamilton and colleagues later developed the parasite hypothesis — the Red Queen — as a leading explanation: sex generates the genetic variation needed to stay ahead of coevolving parasites. The question remains an active field.
 

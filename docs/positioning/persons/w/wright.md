@@ -35,7 +35,7 @@ Where Fisher emphasised large panmictic populations and the directional power of
 
 ## The shifting balance theory
 
-Wright's most distinctive and most contested theoretical contribution. The theory proposes a three-phase process:
+The shifting balance theory is Wright's most distinctive and most contested theoretical contribution. It proposes a three-phase process:
 
 **Phase 1: Drift.** In small, partially isolated subpopulations (demes), genetic drift moves populations away from their current adaptive peaks, exploring the fitness landscape in ways that directional selection alone cannot.
 

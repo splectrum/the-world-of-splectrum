@@ -19,7 +19,7 @@ She died on 22 November 2011 in Amherst, Massachusetts, aged seventy-three, foll
 
 ## Endosymbiosis
 
-["On the origin of mitosing cells,"](#sagan-1967) *Journal of Theoretical Biology* 14 (1967). Published under the name Lynn Sagan. It was rejected by fifteen journals before publication. The paper proposed that three organelles of the eukaryotic cell have endosymbiotic origins:
+["On the origin of mitosing cells"](#sagan-1967) appeared in the *Journal of Theoretical Biology* 14 (1967), under the name Lynn Sagan. It was rejected by fifteen journals before publication. The paper proposed that three organelles of the eukaryotic cell have endosymbiotic origins:
 
 **Mitochondria** — descended from aerobic alpha-proteobacteria engulfed by an ancestral anaerobic cell. The engulfed bacterium was not digested but retained, eventually becoming an obligate intracellular symbiont providing aerobic respiration. The evidence: mitochondria have their own circular DNA genome, bacterial-type (70S) ribosomes, double membranes (the inner membrane from the original bacterium, the outer from the host's engulfment), and replicate by binary fission independently of the host cell cycle.
 
@@ -27,7 +27,7 @@ She died on 22 November 2011 in Amherst, Massachusetts, aged seventy-three, foll
 
 **Undulipodia (flagella and cilia)** — Margulis also proposed that eukaryotic flagella and cilia originated from spirochete bacteria that became permanently attached to the host cell surface. This third claim — the spirochete origin of motility — has not been supported by subsequent evidence and is not part of the current consensus. The mitochondrial and chloroplast claims are now established; the spirochete claim remains Margulis' alone.
 
-[*Symbiosis in Cell Evolution*](#margulis-1981) (1981) and its second edition *Symbiosis in Cell Evolution* (1993) developed the theory at book length, integrating cell biology, microbiology, geology, and atmospheric chemistry into a single evolutionary narrative. The serial endosymbiosis theory (SET) proposed a specific sequence: first the acquisition of mitochondria (enabling aerobic metabolism), then the acquisition of cilia/flagella (enabling motility), then the acquisition of chloroplasts (enabling photosynthesis in the plant lineage). The first and third steps are now established; the second remains unsupported. [*Origin of Eukaryotic Cells*](#margulis-1970) (1970) treated endosymbiosis at book length.
+[*Origin of Eukaryotic Cells*](#margulis-1970) (1970) treated endosymbiosis at book length; [*Symbiosis in Cell Evolution*](#margulis-1981) (1981) and its second edition (1993) developed the theory, integrating cell biology, microbiology, geology, and atmospheric chemistry into a single evolutionary narrative. The serial endosymbiosis theory (SET) proposed a specific sequence: first the acquisition of mitochondria (enabling aerobic metabolism), then the acquisition of cilia/flagella (enabling motility), then the acquisition of chloroplasts (enabling photosynthesis in the plant lineage). The first and third steps are now established; the second remains unsupported.
 
 ---
 

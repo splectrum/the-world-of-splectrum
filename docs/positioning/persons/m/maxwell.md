@@ -19,7 +19,7 @@ He married Katherine Mary Dewar in 1858; they had no children. Maxwell was deepl
 
 ## The electromagnetic field
 
-Maxwell's central achievement, developed across a series of papers from 1855 to 1865 and systematised in the [*Treatise on Electricity and Magnetism*](#maxwell-1873) (1873).
+The theory of the electromagnetic field is Maxwell's central achievement, developed across a series of papers from 1855 to 1865 and systematised in the [*Treatise on Electricity and Magnetism*](#maxwell-1873) (1873).
 
 The starting point was [Michael Faraday](#faraday-1831)'s experimental discoveries: a changing magnetic field induces an electric current (electromagnetic induction, 1831), and electric and magnetic effects propagate through a medium (the "field") rather than acting at a distance. Faraday had the physical intuition but not the mathematics. Maxwell supplied the mathematics.
 
@@ -35,7 +35,7 @@ Maxwell's electromagnetic theory is a classical field theory — it describes co
 
 ## Statistical mechanics and the kinetic theory of gases
 
-Maxwell's other major programme, pursued alongside the electromagnetic work. Building on earlier work by [Rudolf Clausius](https://en.wikipedia.org/wiki/Rudolf_Clausius), Maxwell derived the [Maxwell distribution](#maxwell-1860) (1860) — the probability distribution for the velocities of molecules in a gas at thermal equilibrium. The distribution predicts that most molecules move at moderate speeds, with a tail of very fast and very slow molecules, and that the average kinetic energy is proportional to temperature.
+Statistical mechanics and the kinetic theory of gases were Maxwell's other major programme, pursued alongside the electromagnetic work. Building on earlier work by [Rudolf Clausius](https://en.wikipedia.org/wiki/Rudolf_Clausius), Maxwell derived the [Maxwell distribution](#maxwell-1860) (1860) — the probability distribution for the velocities of molecules in a gas at thermal equilibrium. The distribution predicts that most molecules move at moderate speeds, with a tail of very fast and very slow molecules, and that the average kinetic energy is proportional to temperature.
 
 [Boltzmann](/positioning/persons/b/boltzmann/) extended and generalised Maxwell's approach, producing the Maxwell-Boltzmann distribution and the broader framework of statistical mechanics. The two programmes are complementary: Maxwell worked from specific gas models; Boltzmann developed the general statistical theory. In Boltzmann's later years the kinetic theory was contested by the energeticists ([Wilhelm Ostwald](https://en.wikipedia.org/wiki/Wilhelm_Ostwald) and [Georg Helm](https://en.wikipedia.org/wiki/Georg_Helm)), who held the atomic hypothesis on which it depended to be unnecessary; [Ernst Mach](/positioning/persons/m/mach/) resisted atoms for reasons of his own. The confirmation of atoms — through [Einstein](#einstein-1905b)'s 1905 paper on Brownian motion and [Jean Perrin](#perrin-1909)'s experiments — came a generation later.
 

@@ -21,7 +21,7 @@ He died on 9 April 1953 in Los Angeles, aged sixty-one. [*The Direction of Time*
 
 ## The direction of time
 
-[*The Direction of Time*](#reichenbach-1956) (University of California Press, 1956). The book asks: what gives time its direction? The laws of physics are time-symmetric; the thermodynamic arrow is statistical. Reichenbach's contribution is to connect the statistical arrow to the formation of records and traces — the asymmetry that makes the past knowable and the future not.
+[*The Direction of Time*](#reichenbach-1956) (1956) asks: what gives time its direction? The laws of physics are time-symmetric; the thermodynamic arrow is statistical. Reichenbach's contribution is to connect the statistical arrow to the formation of records and traces — the asymmetry that makes the past knowable and the future not.
 
 **Branch systems.** The central concept. A branch system is a subsystem that interacts with a larger system, acquires a low-entropy imprint through that interaction, and then evolves in quasi-isolation toward equilibrium. A footprint in sand, a fossil in rock, a crater on the moon — each is a branch system whose current ordered state is only explicable by reference to a past interaction. Its order degrades over time: the footprint erodes, the fossil weathers.
 
@@ -41,7 +41,7 @@ Reichenbach's earlier work addressed the problem of induction — how empirical 
 
 ## Philosophy of space and time
 
-[*The Philosophy of Space and Time*](#reichenbach-1928) (1928; English translation 1958). Reichenbach's analysis of the conceptual foundations of relativity theory. The book argues that the geometry of physical space is not known a priori (contra [Kant](/positioning/persons/k/kant/)) but is an empirical question, to be settled by measurement. The conventionalist element — that certain aspects of spacetime description (the simultaneity convention in special relativity, the choice of geometry in general relativity) involve conventional choices rather than empirical discoveries — became a central topic in the philosophy of physics. [*Relativitätstheorie und Erkenntnis apriori*](#reichenbach-1920) (*The Theory of Relativity and A Priori Knowledge*, 1920) is the empiricist response to Kant on space.
+[*The Philosophy of Space and Time*](#reichenbach-1928) (1928; English translation 1958) is Reichenbach's analysis of the conceptual foundations of relativity theory. It argues that the geometry of physical space is not known a priori (contra [Kant](/positioning/persons/k/kant/)) but is an empirical question, to be settled by measurement. The conventionalist element — that certain aspects of spacetime description (the simultaneity convention in special relativity, the choice of geometry in general relativity) involve conventional choices rather than empirical discoveries — became a central topic in the philosophy of physics. [*Relativitätstheorie und Erkenntnis apriori*](#reichenbach-1920) (*The Theory of Relativity and A Priori Knowledge*, 1920) is the empiricist response to Kant on space.
 
 ---
 

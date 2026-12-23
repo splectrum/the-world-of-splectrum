@@ -31,7 +31,7 @@ The Hawk–Dove game — two strategies competing over a resource, one escalatin
 
 ## The major transitions in evolution
 
-Developed with [Eörs Szathmáry](#maynard-smith-1995); published as [*The Major Transitions in Evolution*](#maynard-smith-1995) (Oxford, 1995) with a popular companion, [*The Origins of Life*](#maynard-smith-1999) (1999). The framework identifies a series of events in which entities capable of independent replication came to replicate only as part of a larger whole, with associated changes in how information is stored and transmitted:
+Maynard Smith developed the framework with [Eörs Szathmáry](#maynard-smith-1995) and published it as [*The Major Transitions in Evolution*](#maynard-smith-1995) (Oxford, 1995), with a popular companion, [*The Origins of Life*](#maynard-smith-1999) (1999). The framework identifies a series of events in which entities capable of independent replication came to replicate only as part of a larger whole, with associated changes in how information is stored and transmitted:
 
 *"Entities that were capable of independent replication before the transition can replicate only as part of a larger whole after it."*
 

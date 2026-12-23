@@ -25,7 +25,7 @@ David Wolpert, the computer scientist of the No Free Lunch theorems, is a physic
 
 ## The thermodynamics of computation
 
-Wolpert's current programme, and a distinct field from information thermodynamics narrowly construed. Where the older literature, from [Rolf Landauer](#landauer-1961) (1961) on, concerned the cost of erasing a single bit, Wolpert's "[The stochastic thermodynamics of computation](#wolpert-2019)" (2019), the programmatic statement, treats the entropic costs of computational *structures* — circuits, logically reversible circuits, information ratchets, Turing machines — asking what a given computation must dissipate given how it is implemented.
+The thermodynamics of computation is Wolpert's current programme, and a distinct field from information thermodynamics narrowly construed. Where the older literature, from [Rolf Landauer](#landauer-1961) (1961) on, concerned the cost of erasing a single bit, Wolpert's "[The stochastic thermodynamics of computation](#wolpert-2019)" (2019), the programmatic statement, treats the entropic costs of computational *structures* — circuits, logically reversible circuits, information ratchets, Turing machines — asking what a given computation must dissipate given how it is implemented.
 
 He makes a historical argument about why the field changed. The thermodynamics of computation before about 2000 was built on equilibrium statistical mechanics, because that was the machinery available, while the processes it described are far from equilibrium. Stochastic thermodynamics — fluctuation theorems, trajectory-level definitions of heat and work — supplied the tools the subject had needed from the start, and the questions could then be posed properly.
 

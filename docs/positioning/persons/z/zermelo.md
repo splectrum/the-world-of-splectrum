@@ -17,7 +17,7 @@ He was Privatdozent at the University of Göttingen (1897–1910), where he came
 
 ## The recurrence objection
 
-Zermelo's objection ([1896](#zermelo-1896)) to [Boltzmann](/positioning/persons/b/boltzmann/)'s H-theorem:
+Zermelo's objection ([1896](#zermelo-1896)) to [Boltzmann](/positioning/persons/b/boltzmann/)'s H-theorem runs as follows.
 
 [Poincaré](/positioning/persons/p/poincare/)'s recurrence theorem (1890) proves that a mechanical system confined to a finite region of phase space — the space of all possible positions and momenta of its particles — will, given enough time, return arbitrarily close to any previous state. This includes its initial state. If a gas starts in a low-entropy configuration, evolves to equilibrium (high entropy), and then — by the recurrence theorem — eventually returns to a state arbitrarily close to its initial low-entropy configuration, then entropy cannot increase monotonically. The H-theorem, which appears to prove that entropy increases and stays high, is contradicted by the recurrence theorem, which guarantees that entropy will eventually decrease.
 

@@ -13,13 +13,13 @@ Ludwig von Bertalanffy, the biologist of general system theory, was born on 19 S
 
 ## Organismic biology
 
-Bertalanffy's starting point, set out in [*Kritische Theorie der Formbildung*](#bertalanffy-1928) (1928; in English as *Modern Theories of Development*, 1933). Against the mechanistic-reductionist programme that dominated early twentieth-century biology — the view that organisms are complex machines whose behaviour is fully explained by the behaviour of their parts — Bertalanffy argued that organisms are organised wholes with properties that cannot be derived from the properties of their components in isolation. The whole is not the sum of its parts; it is the organisation of the parts that produces the whole's distinctive character.
+Organismic biology was Bertalanffy's starting point, set out in [*Kritische Theorie der Formbildung*](#bertalanffy-1928) (1928; in English as *Modern Theories of Development*, 1933). Against the mechanistic-reductionist programme that dominated early twentieth-century biology — the view that organisms are complex machines whose behaviour is fully explained by the behaviour of their parts — Bertalanffy argued that organisms are organised wholes with properties that cannot be derived from the properties of their components in isolation. The whole is not the sum of its parts; it is the organisation of the parts that produces the whole's distinctive character.
 
 This is not vitalism — Bertalanffy was explicitly anti-vitalist. He did not invoke a life-force or a non-physical principle. His claim was methodological: that the study of organisation requires concepts (wholeness, hierarchy, equifinality, steady state) that have no counterpart in the study of isolated components. Biology needs its own conceptual apparatus, not borrowed from physics and chemistry.
 
 ## Open systems
 
-The concept that bridges organismic biology and general system theory. Classical thermodynamics studies closed systems — systems that exchange energy but not matter with their environment. Living systems are open: they exchange both energy and matter, maintaining themselves far from thermodynamic equilibrium through continuous throughflow.
+The open system is the concept that bridges organismic biology and general system theory. Classical thermodynamics studies closed systems — systems that exchange energy but not matter with their environment. Living systems are open: they exchange both energy and matter, maintaining themselves far from thermodynamic equilibrium through continuous throughflow.
 
 Bertalanffy developed the thermodynamics of open systems in the 1930s and 1940s, showing that open systems can maintain steady states (dynamic equilibria maintained by throughflow, not static equilibria) and can exhibit equifinality — reaching the same final state from different initial conditions and by different paths. Equifinality is impossible in closed systems; in open systems it follows from the system's self-regulating dynamics. ["The Theory of Open Systems in Physics and Biology"](#bertalanffy-1950) (*Science*, 1950) states open systems, steady state, and equifinality together.
 

@@ -31,7 +31,7 @@ Veblen's central claim: economic behaviour is not the product of rational calcul
 
 ## "Why is economics not an evolutionary science?"
 
-The [1898 essay](#veblen-1898) in the *Quarterly Journal of Economics* — Veblen's most programmatic statement. The argument: the other sciences have become evolutionary — biology since Darwin, geology since Lyell, even psychology is beginning to study the mind as a product of development rather than as a fixed structure. Economics alone remains "pre-Darwinian": it assumes a fixed human nature (the rational utility-maximiser), treats the economy as tending toward equilibrium (a static condition), and ignores the historical, cumulative character of economic change.
+The [1898 essay](#veblen-1898) in the *Quarterly Journal of Economics* is Veblen's most programmatic statement. The argument: the other sciences have become evolutionary — biology since Darwin, geology since Lyell, even psychology is beginning to study the mind as a product of development rather than as a fixed structure. Economics alone remains "pre-Darwinian": it assumes a fixed human nature (the rational utility-maximiser), treats the economy as tending toward equilibrium (a static condition), and ignores the historical, cumulative character of economic change.
 
 An evolutionary economics would replace the equilibrium framework with a developmental one: study how institutions change, how habits of thought evolve, how technologies reshape the conditions of economic life. The unit of analysis would not be the individual agent making optimal choices but the institution — the habit of thought — evolving under the pressure of material circumstances.
 

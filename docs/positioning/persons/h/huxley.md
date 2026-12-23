@@ -17,7 +17,7 @@ He was elected Fellow of the Royal Society in 1851, aged twenty-five, and awarde
 
 ## Comparative anatomy and paleontology
 
-A working scientist before he was a public intellectual. His [*Rattlesnake* research](#huxley-1859) established the two-layered body plan of medusae and positioned tunicates — sea squirts — as structural relatives of vertebrates, the latter through the observation that the ascidian larva has a tail muscle structurally like a tadpole's. By comparing the tissue layers of adult jellyfish with the germ layers of vertebrate embryos, he drew a structural connection between ontogeny and phylogeny that [Ernst Haeckel](https://en.wikipedia.org/wiki/Ernst_Haeckel) later elaborated.
+Huxley was a working scientist before he was a public intellectual. His [*Rattlesnake* research](#huxley-1859) established the two-layered body plan of medusae and positioned tunicates — sea squirts — as structural relatives of vertebrates, the latter through the observation that the ascidian larva has a tail muscle structurally like a tadpole's. By comparing the tissue layers of adult jellyfish with the germ layers of vertebrate embryos, he drew a structural connection between ontogeny and phylogeny that [Ernst Haeckel](https://en.wikipedia.org/wiki/Ernst_Haeckel) later elaborated.
 
 He produced over twenty memoirs on fossil anatomy. Two lines are particularly notable: the argument from *Archaeopteryx* and *Compsognathus* (1867–68) that birds descend from small carnivorous dinosaurs — a thesis dormant for a century, now mainstream — and work on crossopterygian fishes as ancestors of amphibians.
 
@@ -33,7 +33,7 @@ Huxley arranged Darwin's burial at Westminster Abbey in 1882.
 
 ## *Evidence as to Man's Place in Nature* (1863)
 
-The first substantial scientific argument that humans are anatomically continuous with the apes. Darwin had avoided the question in *Origin*; Huxley took it up directly. The central claim — that human and ape brains do not differ in the structural features [Richard Owen](https://en.wikipedia.org/wiki/Richard_Owen) had asserted — was prosecuted in a long, public dispute with Owen across 1861–63. [The book](#huxley-1863) also discussed Neanderthal fossils, then newly recognised.
+[The book](#huxley-1863) was the first substantial scientific argument that humans are anatomically continuous with the apes. Darwin had avoided the question in *Origin*; Huxley took it up directly. The central claim — that human and ape brains do not differ in the structural features [Richard Owen](https://en.wikipedia.org/wiki/Richard_Owen) had asserted — was prosecuted in a long, public dispute with Owen across 1861–63. The book also discussed Neanderthal fossils, then newly recognised.
 
 ## Agnosticism
 

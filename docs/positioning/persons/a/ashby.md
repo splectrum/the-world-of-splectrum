@@ -13,7 +13,7 @@ W. Ross Ashby, the British psychiatrist and cyberneticist of the homeostat and [
 
 ## The homeostat
 
-Built in 1948 — the same year [Wiener](#wiener-1948) published *Cybernetics*. The homeostat is a physical device consisting of four interconnected units, each with an input, an output, and a set of internal parameters. When perturbed, the device adjusts its parameters until it reaches a stable configuration. If the perturbation is too large for the current parameter settings, the device randomly resets its parameters and tries again — a process Ashby called ultrastability.
+Ashby built the homeostat in 1948, the year [Wiener](#wiener-1948) published *Cybernetics*. It is a physical device consisting of four interconnected units, each with an input, an output, and a set of internal parameters. When perturbed, the device adjusts its parameters until it reaches a stable configuration. If the perturbation is too large for the current parameter settings, the device randomly resets its parameters and tries again — a process Ashby called ultrastability.
 
 The homeostat was not designed to solve a specific problem. It was designed to demonstrate that adaptive behaviour — the ability to maintain stability in a changing environment — can be produced by a machine with no goals, no intelligence, and no designer choosing the right response. The machine finds stability through blind search over its own parameters. The demonstration matters because it removes the explanatory gap: adaptive regulation does not require a special faculty; it requires a system with enough internal variety and a mechanism for exploring its own parameter space.
 

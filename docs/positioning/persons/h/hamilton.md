@@ -21,7 +21,7 @@ He died on 7 March 2000, aged sixty-three, from complications of malaria contrac
 
 ## Inclusive fitness and Hamilton's rule
 
-["The genetical evolution of social behaviour"](#hamilton-1964) (I and II, *Journal of Theoretical Biology*, 1964). The two papers that founded the modern study of social evolution.
+Hamilton's two papers ["The genetical evolution of social behaviour"](#hamilton-1964) (I and II, *Journal of Theoretical Biology*, 1964) founded the modern study of social evolution.
 
 The problem: how can natural selection favour a behaviour that reduces the actor's own reproductive success? [Darwin](/positioning/persons/d/darwin/) noted the difficulty with sterile insect castes; [Fisher](/positioning/persons/f/fisher/) and [Haldane](/positioning/persons/h/haldane/) had gestured at the answer (Haldane's quip about laying down his life for two brothers or eight cousins), but neither had formalised it.
 

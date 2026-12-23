@@ -27,7 +27,7 @@ The framing is deliberately physical: Walker treats life as a problem for fundam
 
 ## Assembly theory
 
-Developed with Cronin and his group, from roots in the group's 2017 pathway complexity paper. It gives the question of what life is a formal apparatus: the assembly index as a quantitative measure of an object's construction history, with the claim that high assembly index signals selection. She is a co-author of "[Assembly theory explains and quantifies selection and evolution](#sharma-2023)" (*Nature*, 2023). The [assembly theory subject pages](/positioning/subjects/a/assembly-theory/) carry the full treatment.
+Assembly theory gives the question of what life is a formal apparatus: the assembly index as a quantitative measure of an object's construction history, with the claim that high assembly index signals selection. She is a co-author of "[Assembly theory explains and quantifies selection and evolution](#sharma-2023)" (*Nature*, 2023). The [assembly theory subject pages](/positioning/subjects/a/assembly-theory/) carry the full treatment.
 
 Walker's contribution to assembly theory is the theoretical and philosophical framework built on top of Cronin's chemical apparatus. The [conceptual move](/positioning/subjects/a/assembly-theory/the-conceptual-move/) — relocating complexity from object-properties to object-trajectories — is joint work. The [metaphysical extension](/positioning/subjects/a/assembly-theory/time-as-object/) — time as a material property of objects, the positioning against Newton, Einstein, and thermodynamics, the identity claim that time is memory, information, causation, and selection — is primarily Walker's.
 

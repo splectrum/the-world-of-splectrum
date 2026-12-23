@@ -29,7 +29,7 @@ The [1953 paper](#billingham-1953) (Billingham, Brent, and Medawar, "Actively ac
 
 ## The evolution of ageing
 
-["An Unsolved Problem of Biology"](#medawar-1952) (1952), an inaugural lecture delivered at University College London and published as a pamphlet. Medawar asked: why do organisms age? Natural selection should, in principle, favour indefinite survival — a longer-lived organism has more opportunities to reproduce. Yet ageing is universal among complex organisms.
+["An Unsolved Problem of Biology"](#medawar-1952) (1952) was an inaugural lecture, delivered at University College London and published as a pamphlet. In it Medawar asked: why do organisms age? Natural selection should, in principle, favour indefinite survival — a longer-lived organism has more opportunities to reproduce. Yet ageing is universal among complex organisms.
 
 Medawar's answer: the force of natural selection declines with age. In any population subject to external mortality (predation, disease, accident), fewer individuals survive to older ages regardless of their intrinsic condition. A gene with harmful effects that manifest only late in life faces weak selection against it — most of its carriers have already reproduced, and many are already dead from other causes. Such genes accumulate in the genome because selection cannot efficiently remove them. Ageing is the cumulative result of this mutation accumulation.
 

@@ -31,7 +31,7 @@ Actor-network theory (ANT) — developed by Latour, [Michel Callon](https://en.w
 
 ## We Have Never Been Modern
 
-[*Nous n'avons jamais été modernes*](#latour-1991) (1991) — Latour's most influential theoretical statement. The argument:
+[*Nous n'avons jamais été modernes*](#latour-1991) (1991) is Latour's most influential theoretical statement. The argument:
 
 The modern settlement divides the world into two ontological zones: Nature (the domain of non-human entities, studied by natural science, governed by objective laws) and Society (the domain of human relations, studied by social science, governed by norms and power). The division is maintained by a "Constitution" — an implicit agreement that the two zones are separate and that each has its own procedures for producing knowledge.
 

@@ -31,7 +31,7 @@ The hypothesis, developed through a series of papers from [1985](#vrba-1985) onw
 
 ## Exaptation
 
-Gould, S. J., & Vrba, E. S., ["Exaptation — A Missing Term in the Science of Form,"](#gould-1982) *Paleobiology* 8 (1982). The paper introduced a terminological distinction that clarified a long-standing confusion in evolutionary biology.
+Gould and Vrba's paper ["Exaptation — A Missing Term in the Science of Form"](#gould-1982) (*Paleobiology*, 1982) introduced a terminological distinction that clarified a long-standing confusion in evolutionary biology.
 
 **Adaptation** is a feature built by natural selection for its current function — a bird's wing adapted for flight, for example. **Exaptation** is a feature that now enhances fitness but was not originally built by selection for its current role — [feathers](https://en.wikipedia.org/wiki/Feather#Evolution), for instance, evolved originally for thermoregulation and were later co-opted for flight. The distinction is between a feature's current utility (what it does now) and its historical origin (what selective pressures, if any, originally shaped it). [Darwin](/positioning/persons/d/darwin/) had recognised the phenomenon — it was long called "preadaptation" — but the older term was misleading, implying that the trait was somehow prepared in advance for its later function. "Exaptation" replaced the teleological connotation with a neutral term.
 

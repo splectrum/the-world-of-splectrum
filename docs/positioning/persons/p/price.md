@@ -23,7 +23,7 @@ In 1970, Price underwent a religious conversion — to a fervent Christianity �
 
 The covariance approach to selection was not entirely without precedent: [Alan Robertson](#robertson-1966)'s 1966 "secondary theorem of natural selection" had expressed the response to selection as the covariance between breeding value and fitness. Price's equation generalises Robertson's result — it applies to any trait, any fitness measure, any population structure — and does so in a framework that makes the multilevel partition natural. Robertson's theorem is a special case; the Price equation is the general identity.
 
-["Selection and Covariance"](#price-1970) (*Nature*, 1970). The equation:
+The equation, published in ["Selection and Covariance"](#price-1970) (*Nature*, 1970), reads:
 
 Δz̄ = Cov(w, z) / w̄
 

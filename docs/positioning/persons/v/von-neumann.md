@@ -33,7 +33,7 @@ The von Neumann architecture — processor, memory, input/output, with program a
 
 ## Self-reproducing automata
 
-Von Neumann's last major project: the theory of self-reproducing machines. The question: what are the logical conditions under which a machine can construct a copy of itself, including a copy of its own construction instructions? The answer required a machine with a universal constructor (capable of building any machine from a description) and a description of itself that the constructor could read and copy.
+Von Neumann's last major project was the theory of self-reproducing machines. The question was: what are the logical conditions under which a machine can construct a copy of itself, including a copy of its own construction instructions? The answer required a machine with a universal constructor (capable of building any machine from a description) and a description of itself that the constructor could read and copy.
 
 The work was carried out in the framework of cellular automata — two-dimensional grids of cells, each in one of a finite number of states, updating synchronously according to local rules. Von Neumann's self-reproducing automaton required 29 states and a configuration of roughly 200,000 cells. The construction was completed posthumously by [Arthur Burks](#von-neumann-1966) and published as [*Theory of Self-Reproducing Automata*](#von-neumann-1966) (University of Illinois Press, 1966).
 
@@ -41,7 +41,7 @@ The contribution is conceptual rather than practical. Von Neumann showed that se
 
 ## Mathematics
 
-Beyond the applied work, von Neumann made pure mathematical contributions of the first rank. The axiomatisation of set theory (von Neumann-Bernays-Gödel set theory). Operator algebras (von Neumann algebras — rings of bounded operators on Hilbert spaces, foundational for functional analysis and quantum field theory). Ergodic theory (the mean ergodic theorem, 1932). The theory of continuous geometry. Lattice theory.
+Beyond the applied work, von Neumann made pure mathematical contributions of the first rank: the axiomatisation of set theory (von Neumann-Bernays-Gödel set theory), operator algebras (von Neumann algebras — rings of bounded operators on Hilbert spaces, foundational for functional analysis and quantum field theory), ergodic theory (the mean ergodic theorem, 1932), the theory of continuous geometry, and lattice theory.
 
 ## References
 

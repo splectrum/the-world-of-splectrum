@@ -19,9 +19,7 @@ He was professor of theoretical physics at the Sorbonne (1928–62) and permanen
 
 ## The de Broglie hypothesis
 
-De Broglie proposed that particles behave as waves — that a moving electron, proton, or any material body has an associated wavelength, inversely proportional to its momentum.
-
-The doctoral thesis makes one central claim: every moving body has an associated wave, and the wavelength is determined by the body's momentum. The argument:
+The doctoral thesis makes one central claim: every moving body has an associated wave, and the wavelength is determined by the body's momentum.
 
 [Einstein](#einstein-1905a) (1905) showed that light — classically a wave — has particle properties: photons carry energy E = hν and momentum p = h/λ. De Broglie inverted the relationship: if waves have particle properties, perhaps particles have wave properties. A particle with momentum p has an associated wavelength λ = h/p.
 

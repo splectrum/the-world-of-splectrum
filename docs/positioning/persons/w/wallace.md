@@ -23,7 +23,7 @@ The mechanism came in 1858. During a malarial fever on the Moluccan island of Te
 
 Darwin received the letter and recognised the mechanism he had been sitting on for twenty years. [Charles Lyell](/positioning/persons/l/lyell/) and [Joseph Hooker](https://en.wikipedia.org/wiki/Joseph_Dalton_Hooker) arranged for Darwin's earlier papers and Wallace's essay to be read jointly at the Linnean Society of London on 1 July 1858. Darwin's [*On the Origin of Species*](#darwin-1859) appeared the following year. The exact dates of the Ternate dispatch and Darwin's receipt have been refined and contested in recent scholarship; the traditional chronology is not fully settled.
 
-Wallace, who had arrived at natural selection independently of Darwin and prompted him to publish, accepted the arrangement and remained on good terms with him. His own [*Darwinism*](#wallace-1889) (1889) presented the theory with refinements of his own. Before *Darwinism* came [*Contributions to the Theory of Natural Selection*](#wallace-1870) (1870).
+Wallace, who had arrived at natural selection independently of Darwin and prompted him to publish, accepted the arrangement and remained on good terms with him. His own [*Darwinism*](#wallace-1889) (1889) presented the theory with refinements of his own. [*Contributions to the Theory of Natural Selection*](#wallace-1870) (1870), a series of essays, had come before it.
 
 ## Biogeography
 
@@ -31,7 +31,7 @@ Wallace is commonly called the father of biogeography. [*The Geographical Distri
 
 ## The Wallace Line
 
-A faunal discontinuity running between Bali and Lombok and northward through the Makassar Strait, separating Asian-affiliated fauna to the west from Australasian-affiliated fauna to the east. Wallace discovered it serendipitously: having missed a boat from Singapore to Makassar in 1856, he took a detour via Bali and Lombok and noticed sharp differences in bird communities between the two adjacent islands. The line was named by [Huxley](/positioning/persons/h/huxley/).
+The Wallace Line is a faunal discontinuity running between Bali and Lombok and northward through the Makassar Strait, separating Asian-affiliated fauna to the west from Australasian-affiliated fauna to the east. Wallace discovered it serendipitously: having missed a boat from Singapore to Makassar in 1856, he took a detour via Bali and Lombok and noticed sharp differences in bird communities between the two adjacent islands. The line was named by [Huxley](/positioning/persons/h/huxley/).
 
 ## Spiritualism and the limits of natural selection
 

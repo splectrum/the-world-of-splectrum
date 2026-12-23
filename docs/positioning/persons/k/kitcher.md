@@ -17,7 +17,7 @@ Kitcher's range is unusual: he has published on the philosophy of mathematics, t
 
 ## The organisation of cognitive labour
 
-Kitcher's central contribution to the epistemology of science. The argument: the reliability of science depends not only on individual scientists' methods but on how the scientific community distributes its researchers across competing research programmes.
+The organisation of cognitive labour is Kitcher's central contribution to the epistemology of science. The argument: the reliability of science depends not only on individual scientists' methods but on how the scientific community distributes its researchers across competing research programmes.
 
 The larger polemical target of [*The Advancement of Science*](#kitcher-1993) (subtitled "Science Without Legend, Objectivity Without Illusions") was the sociology of scientific knowledge — the social-constructivist turn of the 1980s associated with the [Edinburgh Strong Programme](https://en.wikipedia.org/wiki/Strong_programme), [David Bloor](https://en.wikipedia.org/wiki/David_Bloor), and [Barry Barnes](https://en.wikipedia.org/wiki/S._Barry_Barnes). The constructivists had argued that the content of scientific knowledge is determined by social factors — interests, power, negotiation — rather than by nature. Kitcher's response was not to deny the social dimension but to make it epistemic: yes, science is social, and its social structure is what makes it reliably truth-tracking. The cognitive-labour model is the constructive alternative — an account of how social organisation produces epistemic progress rather than merely reflecting social interests.
 

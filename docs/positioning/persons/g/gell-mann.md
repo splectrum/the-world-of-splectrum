@@ -27,7 +27,7 @@ Gell-Mann contributed to the development of [quantum chromodynamics](https://en.
 
 ## The Santa Fe Institute
 
-Gell-Mann's second career. SFI was founded in 1984 as a cross-disciplinary research institute without departments, aimed at studying complex adaptive systems across physics, biology, economics, and computation. Gell-Mann's role was synthetic rather than technical: he provided the intellectual framework, the institutional prestige, and the conviction that the common structure in adaptive phenomena across domains could be found.
+The Santa Fe Institute (SFI) was Gell-Mann's second career. It was founded in 1984 as a cross-disciplinary research institute without departments, aimed at studying complex adaptive systems across physics, biology, economics, and computation. Gell-Mann's role was synthetic rather than technical: he provided the intellectual framework, the institutional prestige, and the conviction that the common structure in adaptive phenomena across domains could be found.
 
 His specific conceptual contribution at SFI was the distinction between effective complexity and algorithmic complexity. Algorithmic complexity ([Kolmogorov](/positioning/persons/k/kolmogorov/)-Chaitin) measures the length of the shortest program that produces a given string — but by this measure, a random string is maximally complex and a crystal is minimally complex. Neither captures what we mean by "complex" in everyday or scientific use. Gell-Mann's effective complexity measures the regularities in a system — the length of the shortest description of its regularities, separate from its random components. A complex adaptive system has high effective complexity: much regularity, much to describe.
 

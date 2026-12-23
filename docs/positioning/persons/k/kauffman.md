@@ -31,7 +31,7 @@ The conceptual move is against template-replicator-first accounts of life's orig
 
 ## NK fitness landscapes
 
-A tunable model of rugged fitness landscapes. N is the number of elements; K is the number of epistatic interactions per element. Varying K moves the landscape from smooth (K=0, a single peak) to maximally rugged (K=N−1, many local optima with no gradient connecting them). The model gives a formal account of how the difficulty of adaptation depends on the structure of interactions among an organism's components.
+The NK model is a tunable model of rugged fitness landscapes. N is the number of elements; K is the number of epistatic interactions per element. Varying K moves the landscape from smooth (K=0, a single peak) to maximally rugged (K=N−1, many local optima with no gradient connecting them). The model gives a formal account of how the difficulty of adaptation depends on the structure of interactions among an organism's components.
 
 NK landscapes have been widely adopted beyond evolutionary biology — in organisation theory, technology evolution, and combinatorial optimisation — as a general model of search in complex problem spaces. The technical statement of the Boolean networks, autocatalytic sets and NK landscapes is [*The Origins of Order*](#kauffman-1993) (1993); [*At Home in the Universe*](#kauffman-1995) (1995) is the general-audience presentation.
 

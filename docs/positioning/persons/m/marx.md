@@ -25,7 +25,7 @@ Jenny Marx died on 2 December 1881. Marx died in London on 14 March 1883. He is 
 
 ## Critique of political economy
 
-The project Marx pursued through his last two decades and never completed. It builds on and against classical political economy — [Adam Smith](/positioning/persons/s/smith-adam/), [David Ricardo](https://en.wikipedia.org/wiki/David_Ricardo), [François Quesnay](https://en.wikipedia.org/wiki/François_Quesnay). The published result in his lifetime is [*Capital, Volume I*](#marx-1867) (1867); Volumes [II](#marx-1885) and [III](#marx-1894) were edited from his manuscripts by Engels and published posthumously (1885, 1894). How much shaping Engels did is an open question in twentieth- and twenty-first-century scholarship; the reader of Volumes II and III encounters Marx via Engels' editorial hand.
+The critique of political economy is the project Marx pursued through his last two decades and never completed. It builds on and against classical political economy — [Adam Smith](/positioning/persons/s/smith-adam/), [David Ricardo](https://en.wikipedia.org/wiki/David_Ricardo), [François Quesnay](https://en.wikipedia.org/wiki/François_Quesnay). The published result in his lifetime is [*Capital, Volume I*](#marx-1867) (1867); Volumes [II](#marx-1885) and [III](#marx-1894) were edited from his manuscripts by Engels and published posthumously (1885, 1894). How much shaping Engels did is an open question in twentieth- and twenty-first-century scholarship; the reader of Volumes II and III encounters Marx via Engels' editorial hand.
 
 Marx's method moves from the simplest category — the commodity — outward. The commodity has two faces: use-value (its usefulness) and exchange-value (the proportion in which it exchanges with other commodities). The labour theory of value, inherited from Ricardo, is restated: the magnitude of value is determined by socially necessary labour time. From this Marx derives surplus-value — the difference between the value the worker produces and the value of the labour-power the worker sells — which is the source of capital's self-expansion. Capital is treated as a social relation, not a thing.
 
@@ -33,7 +33,7 @@ The commodity fetish — the way relations between people take on the appearance
 
 ## Materialist conception of history
 
-Marx's own term. "Historical materialism" comes from Engels and later writers. The condensed statement is in the [1859 Preface](#marx-1859):
+"Materialist conception of history" is Marx's own term; "historical materialism" comes from Engels and later writers. The condensed statement is in the [1859 Preface](#marx-1859):
 
 *"It is not the consciousness of men that determines their being, but, on the contrary, their social being that determines their consciousness."*
 
@@ -43,7 +43,7 @@ The 1859 Preface formulation is often treated as canonical, but it is also unusu
 
 ## Alienation
 
-Primarily a theme of the [*Economic and Philosophic Manuscripts of 1844*](#marx-1844b). Marx distinguishes four dimensions of estranged labour: the worker is alienated from the product (which belongs to another), from the activity of labour itself, from species-being (the human capacity for free, conscious productive activity), and from other people.
+Alienation is primarily a theme of the [*Economic and Philosophic Manuscripts of 1844*](#marx-1844b). Marx distinguishes four dimensions of estranged labour: the worker is alienated from the product (which belongs to another), from the activity of labour itself, from species-being (the human capacity for free, conscious productive activity), and from other people.
 
 The *1844 Manuscripts* were unpublished in Marx's lifetime. They first appeared in 1932. Twentieth-century reception of Marx — particularly the "humanist Marx" reading of the 1950s and 1960s — was substantially reshaped by their publication. The unpublished status of his most philosophically ambitious work — the *1844 Manuscripts*, *The German Ideology*, the *Grundrisse* — means that the Marx who was read in the nineteenth century and the Marx who was read in the twentieth are substantially different figures, assembled from different portions of the archive. Whether the early Marx of alienation and species-being is continuous with the later Marx of *Capital*, or whether the late work supersedes the early, is a real interpretive question that scholarship has not closed. The distinction between what Marx wrote and what "Marxism" became is itself part of the record — even in his own lifetime, he reportedly remarked, via [Engels](#engels-1882): "What is certain is that I am not a Marxist."
 

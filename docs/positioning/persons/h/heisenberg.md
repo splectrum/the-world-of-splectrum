@@ -33,7 +33,7 @@ In the summer of 1925, recovering from hay fever on the island of Helgoland, Hei
 
 ## The uncertainty principle
 
-["Über den anschaulichen Inhalt der quantentheoretischen Kinematik und Mechanik"](#heisenberg-1927) ("On the perceptual content of quantum-theoretical kinematics and mechanics," 1927). The paper establishes that for certain pairs of conjugate variables — position and momentum, energy and time — there is a fundamental limit on the precision with which both can be simultaneously defined: Δx · Δp ≥ ℏ/2.
+Heisenberg's paper ["Über den anschaulichen Inhalt der quantentheoretischen Kinematik und Mechanik"](#heisenberg-1927) ("On the perceptual content of quantum-theoretical kinematics and mechanics", 1927) establishes that for certain pairs of conjugate variables — position and momentum, energy and time — there is a fundamental limit on the precision with which both can be simultaneously defined: Δx · Δp ≥ ℏ/2.
 
 Heisenberg illustrated the principle with the gamma-ray microscope thought experiment: to observe the position of an electron precisely requires a short-wavelength photon (gamma ray), but the photon's high energy disturbs the electron's momentum. The more precisely position is determined, the more momentum is disturbed, and vice versa. On the Copenhagen reading the illustration misleads — it suggests the uncertainty arises from the disturbance of measurement, whereas the electron does not have a simultaneously definite position and momentum prior to measurement, and the uncertainty is not epistemic (a gap in our knowledge) but ontological (a feature of the physical state). In [Bohm](/positioning/persons/b/bohm/)'s theory, by contrast, particles have definite positions at all times.
 

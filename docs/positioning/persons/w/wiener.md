@@ -19,8 +19,6 @@ He died on 18 March 1964 in Stockholm.
 
 [*Cybernetics: or Control and Communication in the Animal and the Machine*](#wiener-1948) (1948) is the founding text. The title names the programme: the same mathematical framework applies to control and communication whether the system is biological or engineered. The book draws on statistical mechanics, information theory, neurophysiology, and control engineering, treating them as aspects of a single subject.
 
-The core concepts:
-
 **Feedback.** The central insight: feedback is a universal mechanism. Output of a system is returned as input, modifying subsequent behaviour. Whether a thermostat regulates temperature, a gunner tracks a moving target, or a nervous system coordinates movement, the same structural pattern operates. Wiener saw this pattern across engineering, biology, and neuroscience, and named the cross-disciplinary study of it. Negative feedback drives the system toward a target state (the thermostat, the homeostatic organism). Positive feedback amplifies departures from current state (arms races, market bubbles, runaway processes). The distinction is structural, not evaluative — both are feedback; they produce different dynamics.
 
 **Circular causality.** In a feedback system, cause and effect are not linear. The output changes the conditions that produced it; the system acts on itself. Wiener saw this as the structural break from classical mechanistic thinking: in a feedback system, you cannot separate cause from effect without destroying the phenomenon.

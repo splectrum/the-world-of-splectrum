@@ -19,7 +19,7 @@ He was elected to the National Academy of Sciences (1950) and became a Foreign M
 
 ## The niche concept
 
-["Concluding Remarks,"](#hutchinson-1957) *Cold Spring Harbor Symposia on Quantitative Biology* 22 (1957). Hutchinson formalised the ecological niche as an *n*-dimensional hypervolume in environmental space. Each axis represents an environmental variable relevant to a species' survival and reproduction — temperature range, food particle size, moisture, nesting site, and so on. The niche is the set of all environmental conditions under which a species can persist.
+In ["Concluding remarks"](#hutchinson-1957) (*Cold Spring Harbor Symposia on Quantitative Biology*, 1957) Hutchinson formalised the ecological niche as an *n*-dimensional hypervolume in environmental space. Each axis represents an environmental variable relevant to a species' survival and reproduction — temperature range, food particle size, moisture, nesting site, and so on. The niche is the set of all environmental conditions under which a species can persist.
 
 Hutchinson distinguished the **fundamental niche** (the full range of conditions a species could occupy in the absence of competitors) from the **realised niche** (the subset it actually occupies when other species are present). The distinction made competitive exclusion — [Gause's](/positioning/persons/g/gause/) principle that two species cannot coexist indefinitely on the same limiting resource — a precise, testable concept rather than a vague verbal claim.
 
@@ -29,7 +29,7 @@ The hypervolume formulation gave ecology a mathematical object to work with. Mac
 
 ## "Why are there so many kinds of animals?"
 
-["Homage to Santa Rosalia, or Why Are There So Many Kinds of Animals?"](#hutchinson-1959) *American Naturalist* 93 (1959). The title refers to the bones of Santa Rosalia preserved in a cave on Monte Pellegrino in Sicily, where Hutchinson observed two species of water bug coexisting in a small pool. The question the observation prompted — what determines how many species can coexist in a given environment? — became the organising question for community ecology.
+Hutchinson's ["Homage to Santa Rosalia, or Why Are There So Many Kinds of Animals?"](#hutchinson-1959) appeared in *The American Naturalist* in 1959. The title refers to the bones of Santa Rosalia preserved in a cave on Monte Pellegrino in Sicily, where Hutchinson observed two species of water bug coexisting in a small pool. The question the observation prompted — what determines how many species can coexist in a given environment? — became the organising question for community ecology.
 
 Hutchinson's own answers were provisional: he discussed the role of body-size ratios (he suggested a ratio of about 1.3 in linear dimension between coexisting congeners — "Hutchinson's ratio"), the importance of environmental heterogeneity, the relationship between habitat complexity and species diversity, and the role of predation in preventing competitive exclusion. The paper's influence lay less in the answers than in the question itself, which defined a research programme.
 
@@ -47,7 +47,7 @@ His biogeochemical work, particularly ["The biogeochemistry of vertebrate excret
 
 ## The circular causal systems paper
 
-["Circular causal systems in ecology,"](#hutchinson-1948) *Annals of the New York Academy of Sciences* 50 (1948). An early paper exploring feedback loops in ecological systems — how populations regulate each other through predator-prey dynamics and how these circular causal chains produce the oscillations observed in natural populations. The paper appeared in the same period as the [Macy conferences](https://en.wikipedia.org/wiki/Macy_conferences) on cybernetics, and Hutchinson was aware of the parallel between ecological feedback and the feedback concepts being formalised in cybernetics and systems theory. He did not develop this line systematically, but it placed ecological thinking in conversation with the broader systems-theoretic work of the period.
+Hutchinson's ["Circular causal systems in ecology"](#hutchinson-1948) (*Annals of the New York Academy of Sciences*, 1948) is an early paper exploring feedback loops in ecological systems — how populations regulate each other through predator-prey dynamics and how these circular causal chains produce the oscillations observed in natural populations. The paper appeared in the same period as the [Macy conferences](https://en.wikipedia.org/wiki/Macy_conferences) on cybernetics, and Hutchinson was aware of the parallel between ecological feedback and the feedback concepts being formalised in cybernetics and systems theory. He did not develop this line systematically, but it placed ecological thinking in conversation with the broader systems-theoretic work of the period.
 
 ---
 

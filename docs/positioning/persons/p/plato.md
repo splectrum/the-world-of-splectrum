@@ -17,7 +17,7 @@ Plato wrote exclusively in dialogue form. Socrates is the central speaker in mos
 
 ## The theory of Forms
 
-The central doctrine of the middle dialogues. Behind the world of particular, changing things — particular beds, particular acts of justice, particular beautiful things — there exist [Forms](https://plato.stanford.edu/entries/plato-metaphysics/) (*eide*, *ideai*): perfect, unchanging, non-physical realities. The Form of the Bed is what makes all particular beds beds. The Form of Justice is what makes just acts just. The Form of the Good illuminates all the others, as the sun illuminates the visible world.
+The theory of Forms is the central doctrine of the middle dialogues. Behind the world of particular, changing things — particular beds, particular acts of justice, particular beautiful things — there exist [Forms](https://plato.stanford.edu/entries/plato-metaphysics/) (*eide*, *ideai*): perfect, unchanging, non-physical realities. The Form of the Bed is what makes all particular beds beds. The Form of Justice is what makes just acts just. The Form of the Good illuminates all the others, as the sun illuminates the visible world.
 
 Particular things *participate in* or *imitate* their Forms, but they never fully embody them. Every particular bed falls short of the Form of the Bed; every just act is imperfectly just. The gap between the particular and the Form is permanent. Knowledge is of the Forms; opinion is of the particulars. The philosopher ascends from the world of appearances to the intelligible world of Forms.
 

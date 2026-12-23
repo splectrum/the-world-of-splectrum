@@ -17,7 +17,7 @@ He is also a professional trumpet player — he performed with Washington-area o
 
 ## Mineral evolution
 
-The central programme. [Hazen and collaborators](#hazen-2008) proposed (from 2008 onward) that Earth's mineral diversity is the product of a historical sequence of stages, each enabled by conditions that accumulated over geological time:
+[Hazen and collaborators](#hazen-2008) proposed (from 2008 onward) that Earth's mineral diversity is the product of a historical sequence of stages, each enabled by conditions that accumulated over geological time:
 
 **The stages.** The earliest minerals — approximately 60 species — formed in the solar nebula and in chondritic meteorites. Planetary accretion, differentiation, and volcanism expanded the inventory. Water cycles, plate tectonics, and mantle activity opened further mineral-forming pathways. The Great Oxidation Event (approximately 2.4 billion years ago), driven by biological oxygen production, enabled hundreds of new oxide, hydroxide, and sulfate mineral species that could not have formed in a reducing atmosphere. Biology continued to act back on mineralogy through biomineralisation and organic weathering. [Grew and Hazen](#grew-2014) (2014) worked through beryllium as a case study in element-specific mineral evolution.
 

@@ -19,7 +19,7 @@ He was a Fellow of the American Academy of Arts and Sciences and received the Je
 
 ## The intentional stance
 
-Dennett's foundational move in philosophy of mind, developed from the 1970s onward and given its most systematic treatment in [*The Intentional Stance*](#dennett-1987) (1987).
+The intentional stance is Dennett's foundational move in philosophy of mind, developed from the 1970s onward and given its most systematic treatment in [*The Intentional Stance*](#dennett-1987) (1987).
 
 The argument: when we predict and explain the behaviour of a complex system — a person, an animal, a chess computer — we adopt the "intentional stance," treating the system as a rational agent with beliefs, desires, and goals. This is a predictive strategy, not a claim about the system's inner constitution. The intentional stance works — it generates reliable predictions — because the system has been designed (by evolution, by engineering, by learning) to behave as if it were rational. But the beliefs and desires we ascribe are patterns in behaviour, not inner objects that the system literally possesses.
 
@@ -29,7 +29,7 @@ The position is instrumentalist about mental states, in a carefully qualified se
 
 ## Consciousness Explained
 
-[*Consciousness Explained*](#dennett-1991) (Little, Brown, 1991). The book's central target: the Cartesian theatre — the implicit assumption, running through philosophy and common sense alike, that there is a single place in the brain where "it all comes together," where sensory information is presented to a central observer who is the conscious self.
+The central target of [*Consciousness Explained*](#dennett-1991) (Little, Brown, 1991) is the Cartesian theatre — the implicit assumption, running through philosophy and common sense alike, that there is a single place in the brain where "it all comes together," where sensory information is presented to a central observer who is the conscious self.
 
 Dennett's alternative: the multiple drafts model. There is no central observer and no single stream of consciousness. The brain produces multiple parallel "drafts" of perceptual narrative, none of which is the canonical version. What we experience as a unified stream of consciousness is a retrospective construction — an edited narrative assembled after the fact, not a live broadcast witnessed by an inner audience.
 
@@ -39,7 +39,7 @@ The theory was widely discussed and widely contested. Critics — including [Tho
 
 ## Darwin's Dangerous Idea
 
-[*Darwin's Dangerous Idea: Evolution and the Meanings of Life*](#dennett-1995) (Simon & Schuster, 1995). The book Dennett considered his most important.
+[*Darwin's Dangerous Idea: Evolution and the Meanings of Life*](#dennett-1995) (Simon & Schuster, 1995) is the book Dennett considered his most important.
 
 The central claim: natural selection is an algorithmic process — a procedure that, given the right inputs (variation, selection, retention), produces cumulative adaptive change regardless of the substrate. It is substrate-neutral: wherever replicators vary and face differential survival, the algorithm runs. [Darwin](/positioning/persons/d/darwin/)'s idea is "dangerous" because this generality threatens every domain that claims exemption from mechanical explanation — mind, culture, meaning, morality. Dennett called the idea a "universal acid".
 
@@ -53,9 +53,9 @@ The extension to universal Darwinism was contested by critics from several direc
 
 ## Free will and religion
 
-[*Elbow Room: The Varieties of Free Will Worth Wanting*](#dennett-1984) (MIT Press, 1984) and [*Freedom Evolves*](#dennett-2003) (Viking, 2003). Dennett's compatibilism: free will is real, but it is not the metaphysical freedom from causal determination that libertarian free-will theories demand. It is the capacity — evolved, developed, socially supported — to respond to reasons, to evaluate options, to be moved by one's own deliberations. This capacity is a natural product of evolutionary and cultural development, not a mystery requiring an uncaused cause.
+[*Elbow Room: The Varieties of Free Will Worth Wanting*](#dennett-1984) (MIT Press, 1984) and [*Freedom Evolves*](#dennett-2003) (Viking, 2003) set out Dennett's compatibilism: free will is real, but it is not the metaphysical freedom from causal determination that libertarian free-will theories demand. It is the capacity — evolved, developed, socially supported — to respond to reasons, to evaluate options, to be moved by one's own deliberations. This capacity is a natural product of evolutionary and cultural development, not a mystery requiring an uncaused cause.
 
-[*Breaking the Spell: Religion as a Natural Phenomenon*](#dennett-2006) (Viking, 2006). Religion, like consciousness and free will, can and should be studied as a natural phenomenon — a product of evolutionary and cultural processes, not a domain exempt from scientific investigation. Dennett was careful to distinguish the question of whether religion is a natural phenomenon (his answer: obviously) from the question of whether its claims are true (a separate matter). The book was less polemical than [Dawkins](#dawkins-2006)' *The God Delusion* but addressed the same cultural moment.
+[*Breaking the Spell: Religion as a Natural Phenomenon*](#dennett-2006) (Viking, 2006) argues that religion, like consciousness and free will, can and should be studied as a natural phenomenon — a product of evolutionary and cultural processes, not a domain exempt from scientific investigation. Dennett was careful to distinguish the question of whether religion is a natural phenomenon (his answer: obviously) from the question of whether its claims are true (a separate matter). The book was less polemical than [Dawkins](#dawkins-2006)' *The God Delusion* but addressed the same cultural moment.
 
 Across these projects, the thread was constant: philosophical problems that seem to demand dualism, vitalism, or mystery can be resolved by patient mechanistic decomposition. [*From Bacteria to Bach and Back: The Evolution of Minds*](#dennett-2017) (2017) is the late synthesis: competence without comprehension, the cultural evolution of consciousness.
 

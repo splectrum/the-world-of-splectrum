@@ -25,7 +25,7 @@ The 1955 paper "[Solution of a process of random genetic drift with a continuous
 
 ## The neutral theory
 
-Kimura, M., "[Evolutionary rate at the molecular level](#kimura-1968)," *Nature* 217 (1968). The founding paper, published in February 1968. ([Jack Lester King and Thomas Jukes](#king-1969) published a similar argument, "Non-Darwinian evolution," in *Science* in 1969, arriving independently at comparable conclusions.)
+Kimura founded the theory with "[Evolutionary rate at the molecular level](#kimura-1968)", published in *Nature* in February 1968. ([Jack Lester King and Thomas Jukes](#king-1969) published a similar argument, "Non-Darwinian evolution," in *Science* in 1969, arriving independently at comparable conclusions.)
 
 The neutral theory challenged the prevailing assumption that natural selection is the primary driver of genetic change. Its central claim: at the molecular level — nucleotide substitutions, protein polymorphisms — the great majority of evolutionary changes are selectively neutral, spreading through populations by random genetic drift rather than by natural selection. The theory did not deny that selection drives adaptive evolution at the organismal level. It argued that molecular variation is overwhelmingly non-adaptive noise, not signal.
 

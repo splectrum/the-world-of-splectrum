@@ -13,7 +13,7 @@ John Holland, the computer scientist of genetic algorithms and complex adaptive 
 
 ## Genetic algorithms
 
-Holland's foundational contribution. [*Adaptation in Natural and Artificial Systems*](#holland-1975) (1975) formalised the genetic algorithm (GA): a population of candidate solutions, each represented as a string of symbols, evolving through fitness evaluation, selection, crossover (recombination of parent strings), and mutation. The framework was not designed to solve optimisation problems — though it has been widely used for that — but to study how adaptive systems explore and exploit their environments.
+[*Adaptation in Natural and Artificial Systems*](#holland-1975) (1975) formalised the genetic algorithm (GA): a population of candidate solutions, each represented as a string of symbols, evolving through fitness evaluation, selection, crossover (recombination of parent strings), and mutation. The framework was not designed to solve optimisation problems — though it has been widely used for that — but to study how adaptive systems explore and exploit their environments.
 
 The theoretical centrepiece is the schema theorem. A schema is a template specifying particular values at some positions and wildcards at others — a building block. The theorem states that short, low-order schemata of above-average fitness receive exponentially increasing representation across generations. The power of the GA lies in implicit parallelism: each individual in the population instantiates many schemata simultaneously, so each generation tests far more building blocks than it has individuals.
 

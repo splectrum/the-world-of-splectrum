@@ -27,7 +27,7 @@ The formulation is substrate-neutral in principle — it says nothing about gene
 
 ## The Spandrels critique
 
-[Gould](#gould-1979) and Lewontin, "[The spandrels of San Marco and the Panglossian paradigm: A critique of the adaptationist programme](#gould-1979)" (*Proceedings of the Royal Society of London B*, 1979). The most influential critique of adaptationism in twentieth-century evolutionary biology.
+With [Gould](#gould-1979), Lewontin wrote "[The spandrels of San Marco and the Panglossian paradigm: A critique of the adaptationist programme](#gould-1979)" (*Proceedings of the Royal Society of London B*, 1979), the most influential critique of adaptationism in twentieth-century evolutionary biology.
 
 The argument: evolutionary biologists systematically overestimate the power of natural selection by assuming that every trait is an adaptation — shaped by selection for its current function. The adaptationist programme treats the organism as a collection of independently optimised traits, each with its own selective story, and neglects structural, developmental, and historical constraints on form. Many features of organisms are not adaptations at all but by-products of other features (spandrels), consequences of developmental architecture, or products of historical contingency.
 

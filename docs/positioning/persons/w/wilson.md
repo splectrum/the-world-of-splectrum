@@ -23,19 +23,19 @@ Wilson's earliest and most sustained research programme was myrmecology — the 
 
 **Caste and division of labour.** Wilson's studies of caste systems in ants — how colonies produce workers, soldiers, and reproductives in proportions that vary with environmental conditions — contributed to understanding how complex social organisation arises without central control.
 
-**[The Ants](#holldobler-1990)** (1990, with [Bert Hölldobler](#holldobler-1990)) — the comprehensive treatment, 732 pages, covering taxonomy, anatomy, chemical ecology, colony organisation, and evolutionary biology. Winner of the Pulitzer Prize.
+**[The Ants](#holldobler-1990)** (1990, with [Bert Hölldobler](#holldobler-1990)) is the comprehensive treatment, 732 pages, covering taxonomy, anatomy, chemical ecology, colony organisation, and evolutionary biology. It won the Pulitzer Prize.
 
 ---
 
 ## Island biogeography
 
-[*The Theory of Island Biogeography*](#macarthur-1967) (1967, with [Robert MacArthur](#macarthur-1967)). The theory proposes that the number of species on an island represents a dynamic equilibrium between immigration and extinction, predictable from island area and distance from the mainland. It gave ecology a mathematical framework with testable predictions and later became foundational to conservation biology. The [MacArthur person page](/positioning/persons/m/macarthur/) carries the fuller treatment of the theory, its experimental tests, and its reception.
+[*The Theory of Island Biogeography*](#macarthur-1967) (1967), written with [Robert MacArthur](#macarthur-1967), proposes that the number of species on an island represents a dynamic equilibrium between immigration and extinction, predictable from island area and distance from the mainland. It gave ecology a mathematical framework with testable predictions and later became foundational to conservation biology. The [MacArthur person page](/positioning/persons/m/macarthur/) carries the fuller treatment of the theory, its experimental tests, and its reception.
 
 ---
 
 ## Sociobiology
 
-[*Sociobiology: The New Synthesis*](#wilson-1975) (1975). The book drew together [Hamilton's](/positioning/persons/h/hamilton/) inclusive fitness, [Trivers'](/positioning/persons/t/trivers/) reciprocal altruism, and the gene-centric perspective into a systematic account of social behaviour across the animal kingdom — from colonial invertebrates through social insects to vertebrate societies. Twenty-six of twenty-seven chapters cover non-human animals and were received as a major synthesis.
+[*Sociobiology: The New Synthesis*](#wilson-1975) (1975) drew together [Hamilton's](/positioning/persons/h/hamilton/) inclusive fitness, [Trivers'](/positioning/persons/t/trivers/) reciprocal altruism, and the gene-centric perspective into a systematic account of social behaviour across the animal kingdom — from colonial invertebrates through social insects to vertebrate societies. Twenty-six of twenty-seven chapters cover non-human animals and were received as a major synthesis.
 
 The final chapter extended the framework to human societies — proposing that aggression, sex roles, religion, and other social patterns have evolutionary origins amenable to biological analysis. Wilson framed the extension as a research programme, not a set of conclusions: the claim was that human social behaviour, like that of other animals, has been shaped by natural selection and can be studied as such. [*On Human Nature*](#wilson-1978) (1978) carries the extension to humans.
 

@@ -15,7 +15,7 @@ He founded the Biological Computer Laboratory (BCL) at the University of Illinoi
 
 ## Second-order cybernetics
 
-The founding statement: ["Cybernetics of Cybernetics"](#von-foerster-1974) (1974). First-order cybernetics ([Wiener](/positioning/persons/w/wiener/), [Ashby](/positioning/persons/a/ashby/)) asks: how does this system work? Second-order cybernetics asks: how does the observer's observation constitute what is observed? The shift is from observed systems to observing systems. Von Foerster's move: the observer is part of the system being observed. Observation is not a transparent window onto the world; it is an operation that produces its objects.
+The founding statement of second-order cybernetics is ["Cybernetics of Cybernetics"](#von-foerster-1974) (1974). First-order cybernetics ([Wiener](/positioning/persons/w/wiener/), [Ashby](/positioning/persons/a/ashby/)) asks: how does this system work? Second-order cybernetics asks: how does the observer's observation constitute what is observed? The shift is from observed systems to observing systems. Von Foerster's move: the observer is part of the system being observed. Observation is not a transparent window onto the world; it is an operation that produces its objects.
 
 The move has consequences. If observation is an operation that produces its objects, then objectivity in the classical sense — the view from nowhere — is unavailable. What is available is the consistent application of observation to itself: the observer can observe their own observing and study its structure. This is not relativism — it is reflexivity. The world is not denied; the observer's constitutive role in producing descriptions of it is acknowledged. His ["On Constructing a Reality"](#von-foerster-1973) (1973) became a key text of the radical [constructivism](/positioning/subjects/c/constructivism/) named by [Ernst von Glasersfeld](/positioning/persons/v/von-glasersfeld/), with whom he later wrote a joint autobiography of the movement ([*Wie wir uns erfinden*](#von-foerster-1999), 1999).
 
@@ -41,7 +41,7 @@ Von Foerster's provocation: education systems, management systems, and social in
 
 ## The Biological Computer Laboratory
 
-The BCL (1958–76) was von Foerster's institutional creation and his most lasting contribution. A laboratory without disciplinary boundaries — physicists, biologists, engineers, logicians, and philosophers working on self-organisation, parallel computation, cognitive operations, and the foundations of observation. Maturana's early formulations of what would become [autopoiesis](/positioning/subjects/a/autopoiesis/) were developed during his time at the BCL. Varela visited and was influenced. Pask developed his conversation theory there. The laboratory's closure in 1976 dispersed its ideas across multiple fields.
+The BCL (1958–76) was von Foerster's institutional creation and his most lasting contribution. It was a laboratory without disciplinary boundaries — physicists, biologists, engineers, logicians, and philosophers working on self-organisation, parallel computation, cognitive operations, and the foundations of observation. Maturana's early formulations of what would become [autopoiesis](/positioning/subjects/a/autopoiesis/) were developed during his time at the BCL. Varela visited and was influenced. Pask developed his conversation theory there. The laboratory's closure in 1976 dispersed its ideas across multiple fields.
 
 ## References
 
