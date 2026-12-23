@@ -30,7 +30,7 @@ Firstly, the definition talks about acquiring knowledge and understanding throug
 
 Secondly, why define cognition as a mental action or process? Yes, the mind is where we first encountered it and where the main focus of study has been. But that is in my opinion not a good reason to constrain it. At this moment this has become a barrier to recognising and dealing with other expressions of cognition — e.g. distributed cognition in ant colonies or behaviours exhibited by AI. Maybe more correct would be: an action or process, in language, of acquiring knowledge and understanding. For SPLectrum's definition, mental can simply be dropped.
 
-That leaves us with: *Cognition is the process of acquiring knowledge and understanding through experience.* The next post will focus on cognition and the seed principles.
+That leaves us with: *Cognition is the process of acquiring knowledge and understanding through experience.* [A later post](/blog/2026/09/cognition-and-disclosure/) will focus on cognition and the seed principles.
 
 <small>This post is part of the [conversations series](/blog/label/conversations/). See also <a href="/seed/cognition/">The seed and Cognition</a>.</small>
 

@@ -4,13 +4,13 @@ title: "Promises Made, Promises Broken"
 description: "A post from before SPLectrum: a blog started three years earlier that promised more than it delivered, as the thinking piled up faster than the writing."
 date: 2026-06-24
 lastmod: 2026-07-24
-labels: [preamble]
+labels: [preamble, philosophy]
 status: ready
 words: 461
 ---
 <img src="https://images.unsplash.com/photo-1505228395891-9a51e7e86bf6?q=80&w=700&h=460&auto=format&fit=crop" alt="Promises Made, Promises Broken" />
 
-*This post is from a period before SPLectrum. I wrote a small number of posts, but wasn't exactly a productive writer. It was not until the arrival of AI that productivity in writing was unlocked for me. I had an idea of the style I wanted, I had topics in mind, but putting it all together was were it failed - each time. It makes me smile when I read this back, I really couldn't get it fired up ...*
+*This post is from a period before SPLectrum. I wrote a small number of posts, but wasn't exactly a productive writer. It was not until the arrival of AI that productivity in writing was unlocked for me. I had an idea of the style I wanted, I had topics in mind, but putting it all together was where it failed - each time. It makes me smile when I read this back, I really couldn't get it fired up ...*
 
 I started this blog nearly three years ago. I laid out the course of learning I was embarking on, with a blog to accompany it. Some posts were created. More were promised but never materialised.
 

@@ -4,11 +4,11 @@ title: "Wiring the Brain"
 description: "Brains have half a billion years of evolution behind them, and brain evolution may now be decoupling from physical generation through culture and machines."
 date: 2026-06-08
 lastmod: 2026-07-08
-labels: [preamble]
+labels: [preamble, philosophy]
 status: ready
 words: 540
 ---
-<img src="https://blogger.googleusercontent.com/img/a/AVvXsEhpHT0SRjcTAsbkNennufJkJt6OZV6brkvLYIBeDcUG-t5pnh2BxD_fXpvLWPR0NVb5anySCYYEiZl7JjZMEvQnDS5uaHf_gDRYo2F_SMYEhH4RqflgrIGB04DIQocQJTK340_VzRLWf6r4UwO60mpZ8ZMNrE88FoSxFUE3pARg_R2KPzmn7M85btMg" alt="Wiring the Brain" />
+<img src="https://images.unsplash.com/photo-1507413245164-6160d8298b31?q=80&w=700&h=460&auto=format&fit=crop" alt="Wiring the Brain" />
 
 In my younger years — I am nearly sixty now — I wanted to write a book about the human brain. I was fascinated by viewing it as a computer and exploring how we learn and perform tasks. I never wrote that book. But the fascination hasn't dimmed; if anything the last thirty years have made the subject more interesting than the version I would have written then.
 
@@ -27,4 +27,4 @@ The brain remains one of the most fascinating frontiers — a biological compute
 <small>This post is from an earlier moment in the walk (16/01/2022). This post is part of the [preamble](/blog/label/preamble/), about happening before SPLectrum saw the light of day.</small>
 
 ---
-<small>Photo: <a href="https://unsplash.com/@halgatewood">Hal Gatewood</a> / Unsplash</small>
+<small>Photo: <a href="https://unsplash.com/@halacious">Hal Gatewood</a> / Unsplash</small>

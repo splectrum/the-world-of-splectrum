@@ -10,7 +10,7 @@ words: 624
 ---
 <img src="https://images.unsplash.com/photo-1474631245212-32dc3c8310c6?q=80&w=700&h=460&auto=format&fit=crop&crop=center" alt="The Ethics of Language Games" />
 
-In the previous post I took time out from our journey into metaphysics to make an important point: each of us has the agency to shape their own reality with their own beliefs and convictions. Especially important when dealing with the values a subject or community holds towards other subjects or communities — the terrain of ethics.
+In [an earlier post](/blog/2026/07/a-metaphysics-of-disclosure/) I took time out from our journey into metaphysics to make an important point: each of us has the agency to shape their own reality with their own beliefs and convictions. Especially important when dealing with the values a subject or community holds towards other subjects or communities — the terrain of ethics.
 
 SPLectrum's ethics is not normative but descriptive, it aims to provide clarity and insight, not to dictate. The way we project values towards others is more evolved than one might at first sight suspect. In a sense we live in multiple realities simultaneously. Being part of a family, of a local community, going to school, being at work, being in public ... these often present themselves as very different realities. Each is governed by its own rules, each a different 'language game'.
 

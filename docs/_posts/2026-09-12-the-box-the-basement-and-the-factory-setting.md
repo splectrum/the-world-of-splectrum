@@ -6,7 +6,7 @@ lastmod: 2026-09-22
 labels: [seed, philosophy]
 description: "Three schools draw the inside of the subject as empty, split or pre-filled; the acquisition mechanisms were drawn from watching instead."
 status: ready
-words: 757
+words: 650
 ---
 <img src="https://images.unsplash.com/photo-1509909756405-be0199881695?q=80&w=700&h=460&auto=format&fit=crop" alt="An empty room with a doorway" />
 

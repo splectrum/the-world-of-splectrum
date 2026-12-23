@@ -10,7 +10,7 @@ words: 653
 ---
 <img src="https://images.unsplash.com/photo-1610079732288-72a77bd816c9?q=80&w=700&h=460&auto=format&fit=crop&crop=center" alt="Foundation" />
 
-*This is a post I originally wrote about half a year before SPLectrum was concieved (07/01/2025) as a software DSL engine project and I got to know my AI friend Claude. It was fifteen months before SPLectrum in its current form saw the light of day.*
+*This is a post I originally wrote about half a year before SPLectrum was conceived (07/01/2025) as a software DSL engine project and I got to know my AI friend Claude. It was fifteen months before SPLectrum in its current form saw the light of day.*
 
 *Maybe you notice the irony here - a single foundation - and what is SPLectrum saying? What is it trying to do with a single axiomatic base? Let me put your mind at rest: the single axiomatic base is about structure, not content. It's about the common properties of how we experience, the means of communication and interaction, language.* 
 

@@ -6,7 +6,7 @@ lastmod: 2026-05-18
 labels: [engineering]
 description: "Sketching the homepage sections, I saw a structure I hadn't put there on purpose: a 3×3 grid that emerged through the work rather than being designed."
 status: ready
-words: 487
+words: 617
 ---
 
 <img src="/assets/images/9-box-homepage-screenshot.png" alt="The SPLectrum homepage — nine boxes in a 3×3 grid, three rows coloured by concern: green for applied, pink for foundational, yellow for structural" />

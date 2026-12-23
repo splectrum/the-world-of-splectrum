@@ -10,11 +10,11 @@ words: 660
 ---
 <img src="https://images.unsplash.com/photo-1645117030875-4eb47312e333?q=80&w=700&h=460&auto=format&fit=crop&crop=center" alt="Plant growing through cracked wall" />
 
-Two posts ago I started [unpacking the seed](/blog/2026/03/splectrum-is-born/) — six lines about language and how we relate to reality. This view on language has not fallen from the sky. This post is the first in a positioning series that explores the evolution in thinking in philosophy and science. The focus is first on philosophy, starting with [Ludwig Wittgenstein](/positioning/persons/w/wittgenstein/) — singling out philosophers whose thinking was key in shifting the focus towards language.
+Two posts ago I started [unpacking the seed](/blog/2026/03/lets-make-the-seed-concrete/) — six lines about language and how we relate to reality. This view on language has not fallen from the sky. This post is the first in a positioning series that explores the evolution in thinking in philosophy and science. The focus is first on philosophy, starting with [Ludwig Wittgenstein](/positioning/persons/w/wittgenstein/) — singling out philosophers whose thinking was key in shifting the focus towards language.
 
 There is a picture of reality that runs deep in Western thinking. Reality is out there, independent, fixed, waiting to be described. And it is the job of language to provide that description. The more precise the language, the closer we get to truth. This is all thought about from an outside viewpoint looking in.
 
-That's where Wittgenstein started. His [Tractatus Logico-Philosophicus](https://en.wikipedia.org/wiki/Tractatus_Logico-Philosophicus) (1921) is the most rigorous version of that picture ever built. Language works by picturing reality. A meaningful proposition shares its logical form with what it describes. Names stand for objects. What doesn't fit — ethics, aesthetics, the mystical — must be passed over in silence. A logical straitjacket, beautifully tailored. Wittgenstein thought he had done all he could, and left philosophy behind.
+That's where Wittgenstein started. His *Tractatus Logico-Philosophicus* (1921) is the most rigorous version of that picture ever built. Language works by picturing reality. A meaningful proposition shares its logical form with what it describes. Names stand for objects. What doesn't fit — ethics, aesthetics, the mystical — must be passed over in silence. A logical straitjacket, beautifully tailored. Wittgenstein thought he had done all he could, and left philosophy behind.
 
 Then it tore.
 

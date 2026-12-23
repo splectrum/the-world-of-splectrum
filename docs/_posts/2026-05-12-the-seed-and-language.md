@@ -6,7 +6,7 @@ lastmod: 2026-05-12
 labels: [seed, philosophy]
 description: "What language is in the seed's terms — contingency, the personal, and the retention that turns a point of existence into duration."
 status: ready
-words: 640
+words: 551
 ---
 <img src="https://plus.unsplash.com/premium_photo-1771261524262-4aa32195849f?q=80&w=700&h=460&auto=format&fit=crop" alt="The Seed and Language" />
 
