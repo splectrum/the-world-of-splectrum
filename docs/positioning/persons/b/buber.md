@@ -47,7 +47,7 @@ This gives Buber a distinctive political and educational philosophy. Education i
 
 ## Where Buber stops
 
-The I-Thou relation is dyadic — it names what happens between two. [Levinas](/positioning/persons/l/levinas/) took the encounter further into ethics — making the face of the Other the source of infinite obligation — while criticising Buber's Thou as too symmetrical, too reciprocal, not sufficiently attentive to the asymmetry of ethical demand.
+The I-Thou relation is dyadic — it names what happens between two. [Levinas](/positioning/persons/l/levinas/), who made the face of the Other the source of infinite obligation, was inspired by the I-Thou relation and found it too reciprocal: the difference between them, he told [François Poirié](#poirie-1987) in 1987, is the theme of asymmetry.
 
 ---
 
@@ -59,3 +59,4 @@ The I-Thou relation is dyadic — it names what happens between two. [Levinas](/
 - <span id="buber-1949"></span>**Buber, Martin** (1949). *Paths in Utopia*, tr. R. F. C. Hull. London: Routledge & Kegan Paul.
 - <span id="buber-1952"></span>**Buber, Martin** (1952). *Eclipse of God: Studies in the Relation between Religion and Philosophy*. New York: Harper & Brothers.
 - <span id="buber-1965"></span>**Buber, Martin** (1965). *The Knowledge of Man*, ed. Maurice Friedman, tr. Maurice Friedman and Ronald Gregor Smith. London: George Allen & Unwin.
+- <span id="poirie-1987"></span>**Poirié, François** (1987). *Emmanuel Lévinas: Qui êtes-vous?* Lyon: La Manufacture.

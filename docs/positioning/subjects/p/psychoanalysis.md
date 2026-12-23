@@ -5,7 +5,7 @@ title: "Psychoanalysis"
 description: "Psychoanalysis, the tradition founded by Freud: a theory of the unconscious, a clinical method, the schools that split from it, and its standing today."
 index_name: "Psychoanalysis"
 field: "psychology"
-summary: "Psychoanalysis is the tradition founded by Sigmund Freud around 1900: at once a theory of the unconscious mind, a clinical method for treating its disorders, and an intellectual movement. After Freud it developed into a family of schools: ego psychology, object relations (Klein, Fairbairn, Winnicott), Kohut's self psychology, Lacan, attachment theory and the relational turn. Its standing as science is contested, while it lives on across the humanities."
+summary: "Psychoanalysis is the tradition founded by Sigmund Freud around 1900: at once a theory of the unconscious mind, a clinical method for treating its disorders, and an intellectual movement. After Freud it developed into a family of schools: ego psychology, object relations (Klein, Fairbairn, Winnicott), Kohut's self psychology, Lacan and the relational turn; attachment theory descends from it. Its standing as science is contested, while it lives on across the humanities."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Psychoanalysis

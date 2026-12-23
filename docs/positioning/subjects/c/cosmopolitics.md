@@ -28,7 +28,7 @@ Stengers' cosmopolitics draws on her sustained reading of [Whitehead](/positioni
 
 ## The apparatus
 
-**Ecology of practices.** Practices as having their own modes of existence, their own obligations and constraints. The pluralism is of ways-of-practising, not of beliefs. The philosopher does not evaluate practices against a universal standard but studies how they present themselves to one another.
+**Ecology of practices.** Practices as having their own modes of existence, their own obligations and constraints. The pluralism is of ways-of-practising, not of beliefs. The philosopher does not evaluate practices against a universal standard; the ecology of practices, as she sets it out in ["Introductory notes on an ecology of practices"](#stengers-2005b), approaches them not "as they are" but "as they may become".
 
 **Reciprocal capture.** How practices come into symbiotic relation through constraints — "a dual process of identity construction" ([*Cosmopolitics I*](#stengers-1996), p. 36). Neither practice dictates the other's internal organisation; both are changed by the encounter while remaining distinct.
 
@@ -57,6 +57,7 @@ Stengers' cosmopolitics draws on her sustained reading of [Whitehead](/positioni
 - <span id="stengers-1996"></span>**[Stengers, Isabelle](/positioning/persons/s/stengers/)** (1996–97). *Cosmopolitiques*, 7 vols. Paris: La Découverte / Les Empêcheurs de penser en rond. English: [*Cosmopolitics I*](https://www.upress.umn.edu/9780816656875/cosmopolitics-i/) (2010) and [*Cosmopolitics II*](https://www.upress.umn.edu/9780816656899/cosmopolitics-ii/) (2011). Minneapolis: University of Minnesota Press.
 - <span id="stengers-2002"></span>**[Stengers, Isabelle](/positioning/persons/s/stengers/)** (2002). *Penser avec Whitehead: Une libre et sauvage création de concepts*. Paris: Seuil. English: *Thinking with Whitehead: A Free and Wild Creation of Concepts*. Cambridge, Mass.: Harvard University Press, 2011.
 - <span id="stengers-2005a"></span>**[Stengers, Isabelle](/positioning/persons/s/stengers/)** (2005). The cosmopolitical proposal. In Bruno Latour and Peter Weibel (eds), *Making Things Public: Atmospheres of Democracy*. Cambridge, Mass.: MIT Press.
+- <span id="stengers-2005b"></span>**[Stengers, Isabelle](/positioning/persons/s/stengers/)** (2005). [Introductory notes on an ecology of practices](https://doi.org/10.5130/csr.v11i1.3459). *Cultural Studies Review* 11(1): 183–196.
 - <span id="stengers-2009"></span>**[Stengers, Isabelle](/positioning/persons/s/stengers/)** (2009). *Au temps des catastrophes*. Paris: La Découverte. English: [*In Catastrophic Times: Resisting the Coming Barbarism*](https://openhumanitiespress.org/books/download/Stengers_2015_In-Catastrophic-Times.pdf), tr. Andrew Goffey. Open Humanities Press, 2015.
 
 ---

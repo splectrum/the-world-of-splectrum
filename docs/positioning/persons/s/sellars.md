@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-10-19
 title: "Wilfrid Sellars (1912–1989)"
-description: "Sellars dismantled the myth of the given — no content arrives pre-conceptual, everything is already inside the inferential practice."
+description: "Wilfrid Sellars attacked the myth of the given: nothing sensed counts as knowledge until it stands in the space of reasons."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Sellars
@@ -15,7 +15,7 @@ description: "Sellars dismantled the myth of the given — no content arrives pr
 
 ## Key concepts
 
-**The myth of the given.** Sellars's most consequential move. The empiricist tradition assumed that sense experience provides a foundation: raw data that arrives already meaningful, prior to any conceptual framework. Sellars argued this is incoherent. To count as knowledge — even perceptual knowledge — a state must already be located in the space of reasons: the subject must know what it would follow from and what would follow from it. There is no layer of pure givenness beneath the conceptual. Experience is always already conceptually shaped. [Richard Rorty](#rorty-1979), in *Philosophy and the Mirror of Nature* (1979), joined the attack on the given to [Quine](#quine-1951)'s "Two Dogmas" in a case against knowledge as representation.
+**The myth of the given.** Sellars's most consequential move. The empiricist tradition assumed that sense experience provides a foundation: raw data that arrives already meaningful, prior to any conceptual framework. Sellars argued this is incoherent. To count as knowledge — even perceptual knowledge — a state must already be located in the space of reasons: the subject must know what it would follow from and what would follow from it. Sensing by itself, on his account, is not knowing: there is sensation without concepts, but no awareness of something as something outside the space of reasons. [Richard Rorty](#rorty-1979), in *Philosophy and the Mirror of Nature* (1979), joined the attack on the given to [Quine](#quine-1951)'s "Two Dogmas" in a case against knowledge as representation.
 
 **The space of reasons.** Knowledge claims belong to a normative domain — the space of reasons — distinct from the causal order of nature. To know something is not merely to be caused to be in a certain state; it is to be in a position to justify it, to place it in inferential relations with other claims. The space of reasons is irreducibly social: one enters it by learning a language, by being trained into the practice of giving and asking for reasons. Brandom built his inferentialism directly on Sellars's foundations.
 

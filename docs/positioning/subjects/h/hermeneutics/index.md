@@ -23,7 +23,7 @@ On the second question the tradition divides against itself, and the division is
 ## Pages
 
 - [The general turn and the human sciences](/positioning/subjects/h/hermeneutics/the-general-turn/) — how interpretation became a general art and then a foundation for the human sciences: the regional arts of biblical, classical, and legal exegesis; Schleiermacher's generalisation into a single art of understanding; Dilthey's method of *Verstehen* and the critique of historical reason. Hermeneutics as method and epistemology.
-- [The ontological turn and the disputes](/positioning/subjects/h/hermeneutics/the-ontological-turn/) — Heidegger's recasting of understanding as a mode of being, Gadamer's philosophical hermeneutics of prejudice and the fusion of horizons, Ricoeur's hermeneutics of suspicion, and the disputes that contested the move: Betti and Hirsch on authorial validity, the Gadamer–Habermas debate over ideology, the Gadamer–Derrida encounter. Hermeneutics as a mode of being.
+- [The ontological turn and the disputes](/positioning/subjects/h/hermeneutics/the-ontological-turn/) — Heidegger's recasting of understanding as a mode of being, Gadamer's philosophical hermeneutics of prejudice and the fusion of horizons, Ricoeur's conflict of interpretations, suspicion against restoration, and the disputes that contested the move: Betti and Hirsch on authorial validity, the Gadamer–Habermas debate over ideology, the Gadamer–Derrida encounter. Hermeneutics as a mode of being.
 
 ---
 

@@ -21,7 +21,7 @@ The contribution is to show that game theory's formal solutions miss something e
 
 ## The segregation model
 
-Schelling's most influential result, developed in the late 1960s and published in [*Micromotives and Macrobehavior*](#schelling-1978) (1978). The setup: agents are distributed on a grid, each preferring that at least some fraction of their neighbours be of the same type. If satisfied, an agent stays; if not, it moves to a random vacant spot. The preference threshold is mild — agents are content with a minority of similar neighbours and do not prefer complete homogeneity.
+Schelling's most influential result, developed in the late 1960s, published in ["Dynamic models of segregation"](#schelling-1971) (1971) and taken up in [*Micromotives and Macrobehavior*](#schelling-1978) (1978). The setup: agents are distributed on a grid, each preferring that at least some fraction of their neighbours be of the same type. If satisfied, an agent stays; if not, it moves to a random vacant spot. The preference threshold is mild — agents are content with a minority of similar neighbours and do not prefer complete homogeneity.
 
 The result: even with mild preferences, the grid rapidly segregates into large homogeneous clusters. The aggregate pattern (stark segregation) is far more extreme than any individual's preference (mild preference for some similarity). The demonstration is sharp because it does not invoke racism, prejudice, or institutional discrimination as explanations for segregation — it shows that segregation can arise from preferences that are individually innocuous.
 
@@ -43,4 +43,5 @@ Schelling's early career was in strategic studies — nuclear deterrence, arms c
 
 - <span id="schelling-1960"></span>**Schelling, Thomas C.** (1960). *The Strategy of Conflict*. Cambridge, Mass.: Harvard University Press.
 - <span id="schelling-1966"></span>**Schelling, Thomas C.** (1966). [*Arms and Influence*](https://doi.org/10.2307/j.ctt5vm52s). New Haven: Yale University Press.
+- <span id="schelling-1971"></span>**Schelling, Thomas C.** (1971). [Dynamic models of segregation](https://doi.org/10.1080/0022250X.1971.9989794). *Journal of Mathematical Sociology* 1(2): 143–186.
 - <span id="schelling-1978"></span>**Schelling, Thomas C.** (1978). *Micromotives and Macrobehavior*. New York: W. W. Norton.

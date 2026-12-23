@@ -21,9 +21,9 @@ He died on 12 April 1910 in Englewood, New Jersey.
 
 [*What Social Classes Owe to Each Other*](#sumner-1883) (1883) is Sumner's most concentrated political statement. The argument: the "Forgotten Man" — the industrious, self-reliant middle-class citizen — is burdened by schemes to help the poor, which are paid for by his taxes and reduce his ability to provide for his own family. Government redistribution transfers resources from the competent to the incompetent, slowing the natural process by which society improves through the differential success of the capable. "A drunkard in the gutter is just where he ought to be, according to the fitness and tendency of things."
 
-The evolutionary framing is explicit. Sumner drew on Spencer's "survival of the fittest" and presented economic competition as a natural-selection mechanism: firms that serve consumers well survive; firms that do not fail. Individuals who work hard and save prosper; those who do not fall behind. Interference with this process — through tariffs, subsidies, welfare, or regulation — protects the unfit at the expense of the fit and weakens the social organism.
+On [Hofstadter](#hofstadter-1944)'s reading, Sumner drew on Spencer's "survival of the fittest" and presented economic competition as a natural-selection mechanism: firms that serve consumers well survive; firms that do not fail. Individuals who work hard and save prosper; those who do not fall behind. Interference with this process — through tariffs, subsidies, welfare, or regulation — protects the unfit at the expense of the fit and weakens the social organism.
 
-The position was common in Gilded Age America but Sumner stated it more systematically than most. His influence on public discourse was substantial; the extent to which he influenced actual policy is debated. [Hofstadter](#hofstadter-1944)'s *Social Darwinism in American Thought* (1944) placed Sumner at the centre of the Social Darwinist tradition; subsequent historians (particularly [Robert Bannister](https://en.wikipedia.org/wiki/Robert_C._Bannister)) have argued that Hofstadter's framing overstates the coherence of "Social Darwinism" as a movement and oversimplifies Sumner's own views.
+The position was common in Gilded Age America but Sumner stated it more systematically than most. His influence on public discourse was substantial; the extent to which he influenced actual policy is debated. [Hofstadter](#hofstadter-1944)'s *Social Darwinism in American Thought* (1944) placed Sumner at the centre of the Social Darwinist tradition; subsequent historians (particularly [Robert Bannister](#bannister-1979)) have argued that Hofstadter's framing overstates the coherence of "Social Darwinism" as a movement and oversimplifies Sumner's own views.
 
 ---
 
@@ -49,6 +49,7 @@ The historical reputation is shaped by Hofstadter's framing, which placed Sumner
 
 ## References
 
+- <span id="bannister-1979"></span>**[Bannister, Robert C.](https://en.wikipedia.org/wiki/Robert_C._Bannister)** (1979). *Social Darwinism: Science and Myth in Anglo-American Social Thought*. Philadelphia: Temple University Press.
 - <span id="hofstadter-1944"></span>**[Hofstadter, Richard](/positioning/persons/h/hofstadter/)** (1944). *Social Darwinism in American Thought, 1860–1915*. Philadelphia: University of Pennsylvania Press (revised edition, Boston: Beacon Press, 1955).
 - <span id="spencer-1873"></span>**[Spencer, Herbert](/positioning/persons/s/spencer/)** (1873). *The Study of Sociology*. London.
 - <span id="sumner-1883"></span>**Sumner, William Graham** (1883). [*What Social Classes Owe to Each Other*](https://archive.org/details/whatsocialclasse00sumnrich). New York: Harper & Brothers.

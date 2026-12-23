@@ -31,7 +31,7 @@ Two later authors, Tainter and Diamond, kept the comparison of cases and dropped
 
 ## Nisbet's critique
 
-The sociologist [Robert Nisbet](#nisbet-1969)'s *Social Change and History* (1969) argued that the organic metaphor of growth and decay, on which Spengler, Toynbee and Quigley draw, had been used to assert that social change is necessary and directional; his critique is set out with the arrow's in [Progress and direction](/positioning/subjects/e/evolution/progress-and-direction/). The cyclical historians who preceded the morphologies, Ibn Khaldun and Vico, belong to the recurrence that the unfolding readings are defined against, and are treated in [The speculative tradition](/positioning/subjects/p/philosophy-of-history/the-speculative-tradition/).
+The sociologist [Robert Nisbet](#nisbet-1969)'s *Social Change and History* (1969) argued that the organic metaphor of growth and decay, on which Spengler, Toynbee and Quigley draw, had been used to assert that social change is necessary and directional; his critique is set out with the arrow's in [Progress and direction](/positioning/subjects/e/evolution/progress-and-direction/). Shapes of history that preceded the morphologies, Ibn Khaldun's cycle and Vico's fixed sequence of ages, are treated in [The speculative tradition](/positioning/subjects/p/philosophy-of-history/the-speculative-tradition/).
 
 ## References
 

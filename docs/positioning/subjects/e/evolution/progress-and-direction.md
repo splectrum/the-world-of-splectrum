@@ -35,7 +35,7 @@ The argument in its most direct recent form is an [exchange in the *New York Rev
 
 ## The growth metaphor
 
-[Robert Nisbet](#nisbet-1969)'s *Social Change and History* (1969) put the whole question one level up. Developmentalism, in his account, is the organic metaphor of growth and decay used to assert the inevitability and the direction of social change, and it runs unbroken from the Greeks through Christian providence into natural history and social evolution. On that reading the direction came with the metaphor, and the metaphor came from the organism. The [critiques of progress](/positioning/subjects/p/philosophy-of-history/critiques-of-progress/) page of the philosophy-of-history bundle carries Nisbet beside Benjamin, Löwith, Popper and Foucault.
+[Robert Nisbet](#nisbet-1969)'s *Social Change and History* (1969) put the whole question one level up. Developmentalism, in his account, is the organic metaphor of growth and decay used to assert the inevitability and the direction of social change, and it runs unbroken from the Greeks through Christian providence into natural history and social evolution. On that reading the direction came with the metaphor, and the metaphor came from the organism. The [critiques of progress](/positioning/subjects/p/philosophy-of-history/critiques-of-progress/) page of the philosophy-of-history bundle carries other critics of the idea: Benjamin, Löwith, Popper and Foucault.
 
 ## The contrary: recurrence
 

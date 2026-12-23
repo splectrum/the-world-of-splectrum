@@ -9,7 +9,7 @@ description: "The philosophies of liberation in their own words: Dussel from the
 
 # Liberation
 
-The philosophy of liberation took shape in the 1970s. Against Salazar Bondy, its thinkers held that one need not wait for the culture to be freed before thinking liberation philosophically.
+The philosophy of liberation took shape in the 1970s, taking up Salazar Bondy's question ([A philosophy of our America?](/positioning/subjects/m/metaphilosophy/latin-america/our-america/)).
 
 Enrique Dussel (1934–2023) wrote [*Filosofía de la liberación*](#dussel-1976) (preface dated 1976) "desde la periferia para hombres de la periferia", from the periphery for the people of the periphery, though "se dirige también al hombre del centro", it is addressed also to those at the centre. For him, "la filosofía, patrimonio exclusivo del Mediterráneo, desde los griegos, y en la edad moderna sólo europea, comienza por primera vez su proceso de mundialización real": philosophy, once the property of the Mediterranean and in modern times of Europe alone, begins for the first time its real worldwide process. It is done in a borrowed tongue: "Parte, es evidente, de la periferia, pero usa todavía el lenguaje del centro, como el esclavo que habla la lengua del señor cuando se rebela", it starts, plainly, from the periphery, but still uses the language of the centre, like the slave who speaks the master's language when he rebels.
 

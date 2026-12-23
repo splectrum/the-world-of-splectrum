@@ -51,7 +51,7 @@ A 2023 *PNAS* paper, ["On the roles of function and selection in evolving system
 
 [Hazen and collaborators](#hazen-2024) challenged the biosignature threshold of [assembly theory](/positioning/subjects/a/assembly-theory/), developed by [Lee Cronin](/positioning/persons/c/cronin/) and [Sara Walker](/positioning/persons/w/walker/), by calculating assembly indices for inorganic mineral subunits — ewingite, ilmajokite, and others — and finding values up to 21, above the threshold of 15 that assembly theory proposes as the cut between biotic and abiotic complexity. The [mineral exchange](/positioning/subjects/a/assembly-theory/the-mineral-exchange/) carries the full three-round debate.
 
-The exchange is productive rather than merely adversarial. Hazen's evolutionary mineralogy and assembly theory share the structural claim that construction history is materially significant for complex objects. They disagree on where the biosignature cut falls and whether the threshold transfers across chemical regimes (organic covalent molecules vs inorganic mineral structures). The deeper question — whether geological processes can produce complexity on the same scale as biological selection — remains open.
+The exchange is productive rather than merely adversarial. Hazen's evolutionary mineralogy and assembly theory share the structural claim that construction history is materially significant for complex objects. They disagree on where the biosignature cut falls and whether the threshold transfers across chemical regimes (organic covalent molecules vs inorganic mineral structures). On whether mineral evolution is open-ended, as life's is, [Hazen and Wong](#hazen-2024b) concluded in 2024 that it "is not"; the study and its reply are told under [*Mineral evolution*](/positioning/subjects/e/evolution/mineral-evolution/).
 
 ---
 
@@ -63,6 +63,7 @@ The exchange is productive rather than merely adversarial. Hazen's evolutionary 
 - <span id="hazen-2019"></span>**Hazen, Robert M.** (2019). *Symphony in C: Carbon and the Evolution of (Almost) Everything*. New York: W. W. Norton.
 - <span id="hazen-2022"></span>**Hazen, Robert M.** and Shaunna M. Morrison (2022). [On the paragenetic modes of minerals: a mineral evolution perspective](https://doi.org/10.2138/am-2022-8099). *American Mineralogist* 107(7): 1262–1287.
 - <span id="hazen-2024"></span>**Hazen, Robert M.**, Peter C. Burns, H. James Cleaves, Robert T. Downs, Sergey V. Krivovichev and Michael L. Wong (2024). [Molecular assembly indices of mineral heteropolyanions: some abiotic molecules are as complex as large biomolecules](https://doi.org/10.1098/rsif.2023.0632). *Journal of the Royal Society Interface* 21(211): 20230632.
+- <span id="hazen-2024b"></span>**Hazen, Robert M.** and Michael L. Wong (2024). [Open-ended versus bounded evolution: mineral evolution as a case study](https://doi.org/10.1093/pnasnexus/pgae248). *PNAS Nexus* 3(7): pgae248.
 - <span id="wong-2023"></span>**Wong, Michael L.**, Carol E. Cleland, Daniel Arend, Stuart Bartlett, H. James Cleaves, Heather Demarest, Anirudh Prabhu, Jonathan I. Lunine and Robert M. Hazen (2023). [On the roles of function and selection in evolving systems](https://doi.org/10.1073/pnas.2310223120). *Proceedings of the National Academy of Sciences* 120(43): e2310223120.
 
 ---

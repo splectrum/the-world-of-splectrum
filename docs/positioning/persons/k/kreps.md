@@ -17,7 +17,7 @@ In 2013 he wrote the influential essay "[The Log: what every software engineer s
 
 ## The log
 
-Kreps's best-known idea is the argument of "[The Log](#kreps-2013)": that a single structure — an ordered, append-only sequence of records — underlies database replication, state-machine replication, and data integration, and that making it a shared piece of infrastructure simplifies how systems are built and kept consistent. Apache Kafka is the realisation of that idea; the [subject pages](/positioning/subjects/k/kafka/) carry the full treatment of the system. The log essay gave a generation of event-driven and streaming systems a shared way to talk about what they were doing.
+Kreps's best-known idea is the argument of "[The Log](#kreps-2013)": that a single structure — an ordered, append-only sequence of records — underlies database replication, state-machine replication, and data integration, and that making it a shared piece of infrastructure simplifies how systems are built and kept consistent. The essay generalises from Apache Kafka, built some three years earlier; the [subject pages](/positioning/subjects/k/kafka/) carry the full treatment of the system. The log essay gave a generation of event-driven and streaming systems a shared way to talk about what they were doing.
 
 ---
 

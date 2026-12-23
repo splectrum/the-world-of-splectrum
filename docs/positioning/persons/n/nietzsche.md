@@ -41,9 +41,9 @@ The concept is among Nietzsche's most contested. The posthumous compilation [*Th
 
 ## Perspectivism
 
-"There are no facts, only interpretations" ([*Nachlass*](#nietzsche-1980)). There is no view from nowhere, no God's-eye perspective, no access to reality unmediated by a particular standpoint. Every knowledge claim is perspectival — shaped by the needs, drives, and situation of the knower. This is not relativism (all perspectives are equally valid) but a rejection of the idea that there is a non-perspectival truth against which perspectives could be measured.
+"There are no facts, only interpretations" ([*Nachlass*](#nietzsche-1980)). For Nietzsche there is no God's-eye perspective, no access to reality unmediated by a particular standpoint; every knowledge claim is perspectival, shaped by the needs, drives, and situation of the knower. He did not mean this as relativism (all perspectives are equally valid) but as a rejection of the idea that there is a non-perspectival truth against which perspectives could be measured.
 
-[Perspectivism](https://en.wikipedia.org/wiki/Perspectivism) does not deny that some perspectives are better than others — richer, more encompassing, more honest about their own conditions. The discipline is to multiply perspectives, not to abandon the idea of better and worse. "The more eyes, different eyes, we know how to bring to bear on one and the same matter, that much more complete will our 'concept' of this matter, our 'objectivity,' be" ([*On the Genealogy of Morality*](#nietzsche-1887), III.12).
+[Perspectivism](https://en.wikipedia.org/wiki/Perspectivism), on his account, does not deny that some perspectives are better than others — richer, more encompassing, more honest about their own conditions. The discipline is to multiply perspectives, not to abandon the idea of better and worse. "The more eyes, different eyes, we know how to bring to bear on one and the same matter, that much more complete will our 'concept' of this matter, our 'objectivity,' be" ([*On the Genealogy of Morality*](#nietzsche-1887), III.12).
 
 ---
 

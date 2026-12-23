@@ -17,7 +17,7 @@ He fled England for Paris (1640) as the political crisis leading to the Civil Wa
 
 ## Leviathan
 
-[*Leviathan, or The Matter, Forme and Power of a Common-Wealth Ecclesiasticall and Civill*](#hobbes-1651) (1651) develops the argument in four parts:
+[*Leviathan, or The Matter, Forme and Power of a Common-Wealth Ecclesiasticall and Civill*](#hobbes-1651) (1651) is in four parts, of which the first two carry the argument told here:
 
 **Human nature.** Humans are material beings — the mind is the motion of matter in the brain. All voluntary action is motivated by desire (for what we think will benefit us) or aversion (to what we think will harm us). There is no summum bonum (highest good); there is only a restless pursuit of "power after power, that ceaseth only in death." The account is mechanistic and egoistic: all human behaviour is self-interested, and the appearance of altruism is reducible to self-interest properly understood. The mechanistic physics and metaphysics are set out in [*De Corpore*](#hobbes-1655) (*On the Body*, 1655).
 

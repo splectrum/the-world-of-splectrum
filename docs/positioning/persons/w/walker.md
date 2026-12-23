@@ -59,9 +59,9 @@ The book is accessible rather than technical. It brought assembly theory's claim
 
 ## The astrobiology connection
 
-Walker's formation is in astrobiology — the study of life's origin, evolution, and distribution in the universe. The practical stakes: if assembly theory's biosignature claim holds, it gives space agencies a tool for life detection that does not depend on knowing what kind of life to look for. A mass spectrometry measurement of molecular assembly index could in principle detect life in a Mars sample or on an icy moon without assuming Earth-like biochemistry.
+Walker's field is astrobiology — the study of life's origin, evolution, and distribution in the universe. The practical stakes: if assembly theory's biosignature claim holds, it gives space agencies a tool for life detection that does not depend on knowing what kind of life to look for. A mass spectrometry measurement of molecular assembly index could in principle detect life in a Mars sample or on an icy moon without assuming Earth-like biochemistry.
 
-This gives assembly theory a practical application beyond its theoretical ambitions. Walker's dual position — at ASU's School of Earth and Space Exploration and as a Santa Fe Institute external professor — reflects the two sides of her work: the astrobiological application and the broader complexity-science framework.
+This gives assembly theory a practical application beyond its theoretical ambitions.
 
 ---
 

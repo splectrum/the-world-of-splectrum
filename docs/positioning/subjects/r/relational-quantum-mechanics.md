@@ -22,7 +22,7 @@ summary: "Relational quantum mechanics is Rovelli's interpretation of quantum me
 
 All physical quantities are relational. As velocity is relative in classical mechanics, RQM extends relativity to all properties. A measurement is an interaction between two systems. The result is a fact relative to the system that performed the interaction.
 
-Experimental basis: [Bell's theorem](https://en.wikipedia.org/wiki/Bell%27s_theorem) (1964; Aspect 1982; Nobel Prize 2022) established that classical local realism fails. RQM builds on this directly.
+Common ground for all the interpretations: [Bell's theorem](https://en.wikipedia.org/wiki/Bell%27s_theorem) (1964) and the experiments that found its inequalities violated (Aspect 1982; Nobel Prize 2022) established that classical local realism fails.
 
 ## Origin (1996)
 
@@ -36,7 +36,7 @@ Rovelli diagnosed the measurement problem as resting on a mistaken assumption: t
 
 **"Rovelli's World"** ([van Fraassen](/positioning/persons/v/van-fraassen/), 2010). The central philosophical challenge. If facts are relative, what connects different observers' accounts? Van Fraassen proposed a postulate linking perspectives — without it, observer accounts float free, threatening intersubjectivity. He concluded consistency could be maintained, but the cross-perspective problem became the defining issue for the next decade.
 
-**Wigner's friend sharpened** (Frauchiger and Renner, 2018; Brukner, 2018). In [Wigner](/positioning/persons/w/wigner/)'s original scenario a friend makes an observation, and Wigner treats the joint system, the friend and the system observed, as a quantum system. Frauchiger-Renner showed that three assumptions — universal quantum mechanics, single outcomes, transferable certainty between agents — cannot all hold. Brukner derived a Bell-type inequality showing that universal QM, locality, freedom of choice, and observer-independent facts are mutually incompatible — stronger than standard Bell. RQM survives both by dropping observer-independent facts. Experimental support: Bong et al. (2020, *Nature Physics*).
+**Wigner's friend sharpened** (Frauchiger and Renner, 2018; Brukner, 2018). In [Wigner](/positioning/persons/w/wigner/)'s original scenario a friend makes an observation, and Wigner treats the joint system, the friend and the system observed, as a quantum system. Frauchiger-Renner showed that three assumptions — universal quantum mechanics, single outcomes, transferable certainty between agents — cannot all hold. Brukner derived a Bell-type inequality showing that universal QM, locality, freedom of choice, and observer-independent facts are mutually incompatible — stronger than standard Bell. On RQM's account it survives both by dropping observer-independent facts. Bong et al. (2020, *Nature Physics*) tested such a no-go inequality experimentally, a test that bears on every interpretation.
 
 **Stable facts** (Di Biagio and Rovelli, 2021). The answer to van Fraassen: [decoherence](https://en.wikipedia.org/wiki/Quantum_decoherence) spreads correlations across many degrees of freedom, making relative facts effectively shared — stable facts whose relativity can be ignored at macroscopic scales. The classical world is the world of stable facts. Stability is a matter of degree.
 

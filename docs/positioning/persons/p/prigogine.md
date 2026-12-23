@@ -33,11 +33,11 @@ The conceptual move: the second law of thermodynamics says that entropy increase
 
 ## Order Out of Chaos
 
-[*Order Out of Chaos: Man's New Dialogue with Nature*](#prigogine-1984) (Prigogine and [Isabelle Stengers](#prigogine-1984), 1984) is the synthesis for a general audience. The book argues that the Newtonian worldview — deterministic, time-reversible, equilibrium-seeking — is a special case, not the general picture. The general picture is one of irreversibility, instability, and the creative production of novelty through far-from-equilibrium dynamics.
+[*La Nouvelle Alliance*](#prigogine-1979) (Prigogine and [Isabelle Stengers](#prigogine-1979), 1979), whose English version [*Order Out of Chaos: Man's New Dialogue with Nature*](#prigogine-1984) (1984) rewrote the third part, is the synthesis for a general audience. The book argues that the Newtonian worldview — deterministic, time-reversible, equilibrium-seeking — is a special case, not the general picture. The general picture is one of irreversibility, instability, and the creative production of novelty through far-from-equilibrium dynamics.
 
 The collaboration with Stengers is significant. Stengers brought philosophical depth and historical awareness; the book traces the dialogue between physics and philosophy from Newton through Boltzmann to the present, arguing that non-equilibrium thermodynamics recovers a picture of nature in which time, creativity, and becoming are real — not illusions produced by coarse-graining over time-symmetric micro-dynamics.
 
-The book appeared in 1984, coincidentally the year the Santa Fe Institute was founded. The overlap is more than chronological: Prigogine's demonstration that order arises from non-equilibrium dynamics is one of the intellectual conditions that made [CAS](/positioning/subjects/c/complex-adaptive-systems/) research possible. [Kauffman](/positioning/persons/k/kauffman/)'s "order for free" programme inherits the self-organisation insight and develops it in the direction of adaptive systems.
+The English version appeared in 1984, coincidentally the year the Santa Fe Institute was founded. The overlap is more than chronological: Prigogine's demonstration that order arises from non-equilibrium dynamics is one of the intellectual conditions that made [CAS](/positioning/subjects/c/complex-adaptive-systems/) research possible. [Kauffman](/positioning/persons/k/kauffman/)'s "order for free" programme inherits the self-organisation insight and develops it in the direction of adaptive systems.
 
 ## The arrow of time
 
@@ -56,6 +56,7 @@ The sustained critique is [Jean Bricmont](#bricmont-1996)'s "Science of Chaos or
 - <span id="bricmont-1996"></span>**[Bricmont, Jean](https://en.wikipedia.org/wiki/Jean_Bricmont)** (1996). [Science of chaos or chaos in science?](https://doi.org/10.1111/j.1749-6632.1996.tb23135.x) *Annals of the New York Academy of Sciences* 775: 131–175. [arXiv:chao-dyn/9603009](https://arxiv.org/abs/chao-dyn/9603009).
 - <span id="landauer-1975"></span>**[Landauer, Rolf](/positioning/persons/l/landauer/)** (1975). [Inadequacy of entropy and entropy derivatives in characterizing the steady state](https://doi.org/10.1103/PhysRevA.12.636). *Physical Review A* 12(2): 636–638.
 - <span id="prigogine-1955"></span>**Prigogine, Ilya** (1955). *Introduction to Thermodynamics of Irreversible Processes*.
+- <span id="prigogine-1979"></span>**Prigogine, Ilya** and [Isabelle Stengers](/positioning/persons/s/stengers/) (1979). *La Nouvelle Alliance*. Paris: Gallimard.
 - <span id="prigogine-1980"></span>**Prigogine, Ilya** (1980). *From Being to Becoming: Time and Complexity in the Physical Sciences*. San Francisco: W. H. Freeman.
 - <span id="prigogine-1984"></span>**Prigogine, Ilya** and [Isabelle Stengers](/positioning/persons/s/stengers/) (1984). *Order Out of Chaos: Man's New Dialogue with Nature*. New York: Bantam.
 - <span id="prigogine-1997"></span>**Prigogine, Ilya** (1997). *The End of Certainty: Time, Chaos, and the New Laws of Nature*. New York: Free Press.

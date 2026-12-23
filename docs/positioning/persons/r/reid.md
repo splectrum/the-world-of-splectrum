@@ -27,7 +27,7 @@ The common-sense philosophy was influential in the eighteenth and nineteenth cen
 
 The charge of conservatism — that common-sense philosophy immunises existing beliefs against philosophical challenge by declaring them first principles — has been pressed since Hume's time. Reid would respond that the charge applies only if common sense is treated as dogma; properly understood, common sense is the shared starting point from which inquiry begins, not a set of conclusions it cannot reach.
 
-**Direct realism.** Perception provides direct, non-inferential access to the external world. This is not naive realism (the claim that things are exactly as they appear); Reid acknowledged that perception involves complex physiological processes. But the output of perception is a direct awareness of external objects, not an awareness of internal representations from which external objects must be inferred.
+**Direct realism.** Perception provides direct, non-inferential access to the external world. Reid did not hold naive realism (the claim that things are exactly as they appear); he acknowledged that perception involves complex physiological processes. But the output of perception is a direct awareness of external objects, not an awareness of internal representations from which external objects must be inferred.
 
 ---
 

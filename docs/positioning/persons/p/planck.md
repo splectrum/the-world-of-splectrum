@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-05-27
 title: "Max Planck (1858–1947)"
-description: "Max Planck, German physicist, showed in resolving the ultraviolet catastrophe that energy comes in quanta, the origin of quantum physics."
+description: "Max Planck, German physicist, introduced the quantum of action in his radiation law of 1900, the origin of quantum physics."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Planck

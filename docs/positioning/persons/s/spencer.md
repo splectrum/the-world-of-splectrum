@@ -21,7 +21,7 @@ The magnum opus, *A System of Synthetic Philosophy* (1862–96), executed across
 
 *"an integration of matter and concomitant dissipation of motion; during which the matter passes from an indefinite, incoherent homogeneity to a definite, coherent heterogeneity; and during which the retained motion undergoes a parallel transformation."*
 
-The formula was meant to apply across the cosmic, the biological, the psychological, and the social — a single law of development from the simple to the complex. The ambition was enormous. The brittleness was that any advance in one domain's science could crack the whole structure, and Spencer refused to revise the system as the science underneath it dated.
+The formula was meant to apply across the cosmic, the biological, the psychological, and the social — a single law of development from the simple to the complex. The ambition was enormous. The brittleness was that any advance in one domain's science could crack the whole structure.
 
 [*Principles of Biology*](#spencer-1864) gave life a definition of the same reach: "the broadest and most complete definition of Life will be—The continuous adjustment of internal relations to external relations."
 
@@ -45,7 +45,7 @@ The label was applied later — [Richard Hofstadter](#hofstadter-1944)'s *Social
 
 Spencer's influence runs into the formation of sociology — [Émile Durkheim](/positioning/persons/d/durkheim/) engaged with him directly and critically; Talcott Parsons inherited the organic analogy and recast it as structural functionalism — into evolutionary economics through [Thorstein Veblen](/positioning/persons/v/veblen/), into libertarian political thought (often cited as a precursor by [Hayek](/positioning/persons/h/hayek/) and Nozick), and via the social-organism strand into later systems thinking.
 
-The eclipse began in his own last decade. He had refused to revise the *Synthetic Philosophy* as the science underneath it dated, so the work was outpaced before he died. Within a generation of his death the system was largely forgotten outside specialist circles. By the 1920s, Spencer was a name invoked mostly as a cautionary example — the thinker who tried to explain everything with one principle and whose system did not survive the advance of the sciences it claimed to unify.
+The eclipse began in his own last decade: the science underneath the *Synthetic Philosophy* dated, and the work was outpaced before he died. Within a generation of his death the system was largely forgotten outside specialist circles. By the 1920s, Spencer was a name invoked mostly as a cautionary example — the thinker who tried to explain everything with one principle and whose system did not survive the advance of the sciences it claimed to unify.
 
 ## Where Spencer stops
 

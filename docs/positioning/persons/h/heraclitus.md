@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-12-23
 title: "Heraclitus (c. 535–c. 475 BCE)"
-description: "Heraclitus saw flux and constancy as inseparable: the river stays the same because the water flows, and the logos holds the flux together."
+description: "Heraclitus of Ephesus, the Pre-Socratic of the river fragment: flux and constancy, the unity of opposites, the logos and fire."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Heraclitus
@@ -15,7 +15,7 @@ description: "Heraclitus saw flux and constancy as inseparable: the river stays 
 
 ## Key concepts
 
-**Flux and constancy.** The famous line — *you cannot step in the same river twice* — is Plato's paraphrase ([*Cratylus*](#plato-1892) 402a), probably not what Heraclitus said. The fragment with the strongest claim to authenticity ([B12](#diels-1951)) says: *on those stepping into the same rivers, ever-different waters flow.* The rivers are the same. The waters are different. Both in the same breath. The river is a river precisely because the water flows through it — stop the flow and it ceases to be a river. Change is not the enemy of persistence; it is its condition.
+**Flux and constancy.** The famous line — *you cannot step in the same river twice* — is Plato's paraphrase ([*Cratylus*](#plato-1892) 402a), probably not what Heraclitus said. The fragment with the strongest claim to authenticity ([B12](#diels-1951)) says: *on those stepping into the same rivers, ever-different waters flow.* Read as constancy through change, the fragment holds both in the same breath: the rivers are the same, the waters different, and the river is a river because the water flows through it, so that change is the condition of persistence rather than its enemy. Plato's paraphrase reads him the other way, as teaching that everything flows and nothing stays.
 
 **Unity of opposites.** "The road up and the road down are one and the same." "Disease makes health pleasant; hunger, satiety; weariness, rest." Opposites do not merely coexist — they require each other. Each is what it is only through its relation to the other. Day and night, life and death, waking and sleeping — Heraclitus treated these not as contraries but as aspects of a single process.
 

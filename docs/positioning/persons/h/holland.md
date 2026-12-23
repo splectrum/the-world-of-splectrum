@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "John Holland (1929–2015)"
-description: "American computer scientist who invented genetic algorithms and founded the adaptive-agent study of complex adaptive systems: internal models, emergence."
+description: "American computer scientist who formalised genetic algorithms and founded the adaptive-agent study of complex adaptive systems: internal models, emergence."
 lastmod: 2026-05-25
 ---
 
@@ -17,7 +17,7 @@ Holland's foundational contribution. [*Adaptation in Natural and Artificial Syst
 
 The theoretical centrepiece is the schema theorem. A schema is a template specifying particular values at some positions and wildcards at others — a building block. The theorem states that short, low-order schemata of above-average fitness receive exponentially increasing representation across generations. The power of the GA lies in implicit parallelism: each individual in the population instantiates many schemata simultaneously, so each generation tests far more building blocks than it has individuals.
 
-Holland's framing was explicitly biological in inspiration but general in scope. The GA abstracts the Darwinian mechanism — variation, selection, recombination — to any domain where candidate solutions can be represented, evaluated, and recombined. The broader evolutionary computation landscape that followed (genetic programming, evolution strategies, evolutionary programming) shares this abstraction.
+Holland's framing was explicitly biological in inspiration but general in scope. The GA abstracts the Darwinian mechanism — variation, selection, recombination — to any domain where candidate solutions can be represented, evaluated, and recombined. The neighbouring programmes — evolution strategies and evolutionary programming, which grew up alongside his from the 1960s, and genetic programming after it — share this abstraction; they are told under [*Evolutionary computation*](/positioning/subjects/e/evolution/evolutionary-computation/).
 
 ## The BACH group at Michigan
 

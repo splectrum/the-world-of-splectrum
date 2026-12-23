@@ -28,7 +28,7 @@ The coupling runs in both directions. Early mineralogy is implicated in prebioti
 
 ## Contested reception
 
-The "evolution" terminology has been disputed. Traditional mineralogy resists Darwinian framing — mineral species do not reproduce, do not vary heritably, and do not undergo selection in the biological sense. Critics have proposed "mineral diversification" as more neutral language. Hazen and collaborators have defended "evolution" as structural — diversification through time, cumulative path-dependence, novelty arising from precursors — rather than mechanistic. The substance of the framework is widely accepted in geobiology and adjacent fields even where the term itself remains contested.
+The "evolution" terminology has been disputed. The [2008 paper](#hazen-2008) itself granted that the term "may strike some readers as odd" and that the process is not Darwinian: minerals do not mutate, compete for niches or pass information to progeny. Hazen and [Eldredge](/positioning/persons/e/eldredge/) later cited reservations to the geologist Minik Rosing and to Eldredge's own work, and answered together in 2010 that the word applies only in its most general sense, change over time, or change with diversification over time; the exchange is told under [Mineral Evolution: The Word](/positioning/subjects/e/evolution/mineral-evolution/). The substance of the framework is widely accepted in geobiology and adjacent fields even where the term itself remains contested.
 
 ## Mineral ecology and predictive mineralogy
 

@@ -47,9 +47,7 @@ The theory is about the human linguistic capacity: his late book is [*The Langua
 
 ## The communitarian critique
 
-Taylor is one of the principal [communitarian](https://plato.stanford.edu/entries/communitarianism/) critics of liberal [political philosophy](/positioning/subjects/p/political-philosophy/), alongside [Sandel](/positioning/persons/s/sandel/), [MacIntyre](/positioning/persons/m/macintyre/), and Michael Walzer. The critique targets the liberal conception of the self as "unencumbered" — a self that exists prior to its values and attachments, capable of stepping back from any commitment and choosing freely. Taylor argues this gets the relationship backwards: the self is constituted by its commitments, its community's languages, its moral frameworks. You cannot step behind them and choose, because without them there is no "you" to do the choosing.
-
-The practical consequence: politics cannot be merely procedural (neutral rules for individuals to pursue their own goods). It must engage with the substantive visions of the good that communities carry — otherwise it is not neutral but covertly committed to an atomistic conception of the self.
+Taylor is one of the principal [communitarian](https://plato.stanford.edu/entries/communitarianism/) critics of liberal [political philosophy](/positioning/subjects/p/political-philosophy/), alongside [Sandel](/positioning/persons/s/sandel/), [MacIntyre](/positioning/persons/m/macintyre/), and Michael Walzer. The critique targets the liberal conception of the self as what Sandel calls "unencumbered"; the argument is told under [Sandel](/positioning/persons/s/sandel/). Taylor's own counterpart is the inescapability of moral frameworks in [*Sources of the Self*](#taylor-1989) (above).
 
 ---
 

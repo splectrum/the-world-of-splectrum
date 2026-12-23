@@ -15,7 +15,7 @@ The intellectual neighbours of CAS as present-day traditions, not as historical 
 
 ## Cybernetics
 
-**Sharp boundary:** CAS centres open-ended adaptation — agents changing strategies, populations exploring new regions of possibility space. First-order cybernetics centres homeostasis — feedback loops maintaining a target state. The orientations are opposite: CAS studies how systems change; cybernetics studies how systems stay the same.
+**Sharp boundary:** CAS centres open-ended adaptation — agents changing strategies, populations exploring new regions of possibility space. First-order cybernetics centres homeostasis — feedback loops maintaining a target state. [Ashby](/positioning/persons/a/ashby/)'s homeostat and ultrastable system, though, keep their essential variables within limits by searching their own parameters: adaptation in the service of regulation.
 
 **Fuzzy boundary:** Second-order cybernetics ([von Foerster](/positioning/persons/v/von-foerster/), [Maturana](/positioning/persons/m/maturana/), [Varela](/positioning/persons/v/varela/)) overlaps with CAS emergentism. The observer enters the system; the system's organisation is self-produced. Maturana and Varela's [autopoiesis](/positioning/subjects/a/autopoiesis/) — the claim that living systems produce their own components and thereby maintain their organisation — is a parallel development that shares CAS's emphasis on self-production without sharing its agent-and-population framework. The two traditions read each other but do not merge: autopoietic theory is about operational closure; CAS is about adaptive openness.
 

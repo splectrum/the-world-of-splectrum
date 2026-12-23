@@ -9,7 +9,7 @@ lastmod: 2026-05-26
 
 # The Integration with Genetics
 
-[Darwin](/positioning/persons/d/darwin/) knew that natural selection required inheritance but could not explain how inheritance worked. His own theory of "pangenesis" — circulating particles from every cell contributing to the germ cells — was not borne out. The mechanism he identified was real; the substrate it operated on remained unknown during his lifetime. The integration of Darwinian selection with a working theory of inheritance took six decades, from the rediscovery of Mendel's work in 1900 to the consolidation of the Modern Synthesis by the late 1940s.
+[Darwin](/positioning/persons/d/darwin/) knew that natural selection required inheritance but could not explain how inheritance worked. His own theory of "pangenesis" — circulating particles from every cell contributing to the germ cells — was not borne out. The mechanism he identified was real; the substrate it operated on remained unknown during his lifetime. The integration of Darwinian selection with a working theory of inheritance took five decades, from the rediscovery of Mendel's work in 1900 to the consolidation of the Modern Synthesis by the late 1940s.
 
 ## Mendel and the rediscovery
 
@@ -19,9 +19,9 @@ The rediscovery created a problem. Mendelian inheritance appeared to involve dis
 
 ## Population genetics
 
-The mathematical reconciliation came in the 1920s and 1930s, when three theorists showed that Mendelian inheritance and continuous variation are not only compatible but that Mendelian genetics provides exactly the substrate Darwinian selection needs.
+The mathematical reconciliation came between 1918 and the 1930s, when three theorists showed that Mendelian inheritance and continuous variation are not only compatible but that Mendelian genetics provides exactly the substrate Darwinian selection needs.
 
-[Ronald Fisher](#fisher-1930)'s *The Genetical Theory of Natural Selection* (1930) demonstrated mathematically that continuous variation in a population can arise from the combined effects of many Mendelian genes, each of small effect. Fisher's fundamental theorem of natural selection — that the rate of increase in mean fitness of a population equals its additive genetic variance in fitness — gave natural selection a quantitative expression for the first time.
+Ronald Fisher's paper of 1918, ["The correlation between relatives on the supposition of Mendelian inheritance"](#fisher-1918), showed mathematically that continuous variation in a population can arise from the combined effects of many Mendelian genes, each of small effect; [*The Genetical Theory of Natural Selection*](#fisher-1930) (1930) built selection on that ground. Fisher's fundamental theorem of natural selection — that the rate of increase in mean fitness of a population equals its additive genetic variance in fitness — gave natural selection a quantitative expression for the first time.
 
 [J. B. S. Haldane](#haldane-1932)'s *The Causes of Evolution* (1932) consolidated his earlier mathematical work on how selection changes gene frequencies across generations — selection coefficients, rates of allele frequency change, the conditions under which a favourable mutation can spread through a population. His later paper ["The cost of natural selection"](#haldane-1957) (1957) formalised the concept of substitutional load — the number of selective deaths needed to replace one allele with another — which became known as Haldane's dilemma.
 
@@ -58,6 +58,7 @@ The molecular era opened evolutionary biology to new kinds of evidence (molecula
 ## References
 
 - <span id="dobzhansky-1937"></span>**[Dobzhansky, Theodosius](/positioning/persons/d/dobzhansky/)** (1937). *Genetics and the Origin of Species*. New York: Columbia University Press. Revised editions 1941, 1951.
+- <span id="fisher-1918"></span>**[Fisher, R. A.](/positioning/persons/f/fisher/)** (1918). [The correlation between relatives on the supposition of Mendelian inheritance](https://doi.org/10.1017/S0080456800012163). *Transactions of the Royal Society of Edinburgh* 52(2): 399–433.
 - <span id="fisher-1930"></span>**[Fisher, R. A.](/positioning/persons/f/fisher/)** (1930). *The Genetical Theory of Natural Selection*. Oxford: Clarendon Press.
 - <span id="haldane-1932"></span>**[Haldane, J. B. S.](/positioning/persons/h/haldane/)** (1932). *The Causes of Evolution*. London: Longmans, Green.
 - <span id="haldane-1957"></span>**[Haldane, J. B. S.](/positioning/persons/h/haldane/)** (1957). [The cost of natural selection](https://doi.org/10.1007/BF02984069). *Journal of Genetics* 55(3): 511–524.

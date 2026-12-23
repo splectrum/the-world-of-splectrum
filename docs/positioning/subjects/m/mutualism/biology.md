@@ -23,7 +23,7 @@ The game-theoretic vocabulary carries assumptions: that organisms are agents wit
 
 ## Complex adaptive systems
 
-From the perspective of [complex adaptive systems](https://en.wikipedia.org/wiki/Complex_adaptive_system) theory, mutualistic patterns are emergent properties of systems with many interacting components, local rules, and no central coordination. [Stuart Kauffman](#kauffman-1993)'s work on self-organisation ([*The Origins of Order*](#kauffman-1993), 1993) and complexity theory more broadly suggest that order in biological systems can arise spontaneously from the dynamics of interacting components, without selection or strategic agency as the explanatory framework.
+From the perspective of [complex adaptive systems](https://en.wikipedia.org/wiki/Complex_adaptive_system) theory, mutualistic patterns are emergent properties of systems with many interacting components, local rules, and no central coordination. [Stuart Kauffman](#kauffman-1993)'s work on self-organisation ([*The Origins of Order*](#kauffman-1993), 1993) and complexity theory more broadly suggest that order in biological systems can arise spontaneously from the dynamics of interacting components, before selection acts on it and without strategic agency: on Kauffman's account selection works on material that is already substantially ordered.
 
 The CAS framing sits at a different level from the game-theoretic vocabulary: pattern without unit-of-interest, emergence without strategic actor. The two are not necessarily incompatible — game-theoretic models can describe dynamics within systems that, at a higher level, exhibit emergent properties — but they foreground different aspects of the same phenomena.
 

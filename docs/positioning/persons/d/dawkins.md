@@ -43,7 +43,7 @@ The concept was taken up and developed independently by [Daniel Dennett](#dennet
 
 ## Universal Darwinism
 
-Dawkins gestured toward the idea that the Darwinian algorithm — variation, selection, retention — is substrate-neutral, applicable wherever cumulative adaptive change occurs. [Dennett](#dennett-1995) developed this into a full thesis in *Darwin's Dangerous Idea*. The claim is that natural selection is not uniquely biological but a universal process instantiated in any system where replicators vary and face differential survival. The strength of the claim depends on whether non-biological domains genuinely exhibit the kind of high-fidelity replication that makes cumulative selection possible — the same question that haunts memetics.
+Dawkins coined "universal Darwinism" in [a 1983 essay](#dawkins-1983), arguing that wherever life is found it will have arisen by Darwinian selection, no other mechanism being known that produces adaptive complexity. [Dennett](#dennett-1995) widened the claim in *Darwin's Dangerous Idea* (1995), to natural selection as a substrate-neutral algorithm. The claim is that natural selection is not uniquely biological but a universal process instantiated in any system where replicators vary and face differential survival. The strength of the claim depends on whether non-biological domains genuinely exhibit the kind of high-fidelity replication that makes cumulative selection possible — the same question that haunts memetics.
 
 ---
 
@@ -74,6 +74,7 @@ For the broader contested reception of gene-centrism as a tradition — multi-le
 - <span id="dawkins-1976"></span>**Dawkins, Richard** (1976). *The Selfish Gene*. Oxford: Oxford University Press.
 - <span id="dawkins-1978"></span>**Dawkins, Richard** and [John R. Krebs](https://en.wikipedia.org/wiki/John_Krebs,_Baron_Krebs) (1978). [Animal signals: information or manipulation?](https://archive.org/details/behaviouralecolo0000unse_y7f3) In John R. Krebs and Nicholas B. Davies (eds), *Behavioural Ecology: An Evolutionary Approach*, 282–309. Sunderland, MA: Sinauer Associates.
 - <span id="dawkins-1982"></span>**Dawkins, Richard** (1982). *The Extended Phenotype: The Gene as the Unit of Selection*. Oxford: W. H. Freeman.
+- <span id="dawkins-1983"></span>**Dawkins, Richard** (1983). Universal Darwinism. In D. S. Bendall (ed.), *Evolution from Molecules to Men*. Cambridge: Cambridge University Press.
 - <span id="dawkins-1986"></span>**Dawkins, Richard** (1986). *The Blind Watchmaker*. Harlow: Longman.
 - <span id="dawkins-2006"></span>**Dawkins, Richard** (2006). *The God Delusion*. London: Bantam Press.
 - <span id="dennett-1995"></span>**[Dennett, Daniel C.](/positioning/persons/d/dennett/)** (1995). *Darwin's Dangerous Idea: Evolution and the Meanings of Life*. New York: Simon & Schuster.

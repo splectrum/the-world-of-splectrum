@@ -31,7 +31,7 @@ He died on 11 August 2010 in Evanston, Illinois.
 
 ## The species-as-individuals thesis
 
-Hull's [other major contribution](#hull-1978), developed in parallel with [Michael Ghiselin](/positioning/persons/g/ghiselin/): species are not natural kinds (classes defined by shared properties) but historical individuals (spatiotemporally bounded, particular entities). A species is not defined by a set of properties that all its members share — there are no such properties, because variation is the norm and no trait is universal within a species. A species is defined by its historical continuity — its lineage, its ancestry, its cohesion through gene flow and common descent.
+Hull's [other major contribution](#hull-1978), developed after [Michael Ghiselin](#ghiselin-1974a)'s paper of 1974: species are not natural kinds (classes defined by shared properties) but historical individuals (spatiotemporally bounded, particular entities). A species is not defined by a set of properties that all its members share — there are no such properties, because variation is the norm and no trait is universal within a species. A species is defined by its historical continuity — its lineage, its ancestry, its cohesion through gene flow and common descent.
 
 The thesis has metaphysical consequences. Natural kinds support laws: "All gold melts at 1064°C" is a law because "gold" names a natural kind. If species are individuals, not kinds, then there are no laws about particular species — no law that "all swans are white" or "all humans are rational." Generalisations about species are empirical summaries, not laws. This connects the philosophy of biology to the philosophy of science: if the basic units of biological theory are individuals rather than kinds, then biology has a different logical structure from physics — a point Hull pressed throughout his career.
 
@@ -47,6 +47,7 @@ The selection-theory-of-science analogy has been pressed on its disanalogies. In
 
 ## References
 
+- <span id="ghiselin-1974a"></span>**[Ghiselin, Michael T.](/positioning/persons/g/ghiselin/)** (1974). [A radical solution to the species problem](https://doi.org/10.2307/2412471). *Systematic Zoology* 23(4): 536–544.
 - <span id="hull-1974"></span>**Hull, David L.** (1974). *Philosophy of Biological Science*. Englewood Cliffs, NJ: Prentice-Hall.
 - <span id="hull-1978"></span>**Hull, David L.** (1978). [A matter of individuality](https://doi.org/10.1086/288811). *Philosophy of Science* 45(3): 335–360.
 - <span id="hull-1988"></span>**Hull, David L.** (1988). [*Science as a Process: An Evolutionary Account of the Social and Conceptual Development of Science*](https://doi.org/10.7208/chicago/9780226360492.001.0001). Chicago: University of Chicago Press.

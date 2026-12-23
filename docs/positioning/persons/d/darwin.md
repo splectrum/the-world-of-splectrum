@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Charles Darwin (1809–1882)"
-description: "Victorian naturalist who established natural selection as the mechanism of evolution — patient observer, long accumulator, and author of one long argument."
+description: "Victorian naturalist who proposed natural selection as the mechanism of evolution — patient observer, long accumulator, and author of one long argument."
 lastmod: 2026-05-15
 ---
 
@@ -45,7 +45,7 @@ Natural selection — the differential survival and reproduction of organisms wi
 
 ## Method
 
-Darwin's working method was accumulative rather than deductive. He gathered evidence across decades, corresponded with hundreds of specialists, and spent years on single organisms — barnacles, orchids, earthworms — building the observational base that made [*Origin*](#darwin-1859) possible. In his [*Autobiography*](#darwin-1887) he described "a golden rule, namely, that whenever a published fact, a new observation or thought came across me, which was opposed to my general results, to make a memorandum of it without fail and at once; for I had found by experience that such facts and thoughts were far more apt to escape from the memory than favourable ones." The long delay before publishing was a feature of this way of working, not a defect of nerve.
+Darwin's working method was accumulative rather than deductive. He gathered evidence across decades, corresponded with hundreds of specialists, and spent years on single organisms — barnacles, orchids, earthworms — building the observational base that made [*Origin*](#darwin-1859) possible. In his [*Autobiography*](#darwin-1887) he described "a golden rule, namely, that whenever a published fact, a new observation or thought came across me, which was opposed to my general results, to make a memorandum of it without fail and at once; for I had found by experience that such facts and thoughts were far more apt to escape from the memory than favourable ones."
 
 ## Context and contemporaries
 

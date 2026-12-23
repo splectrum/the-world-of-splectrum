@@ -13,7 +13,7 @@ C.S. Holling, the ecologist of resilience and the adaptive cycle, was born Crawf
 
 ## Resilience and stability
 
-["Resilience and Stability of Ecological Systems"](#holling-1973) (*Annual Review of Ecology and Systematics*, 1973) is the foundational paper. Holling distinguished two concepts that ecology had been conflating:
+["Resilience and Stability of Ecological Systems"](#holling-1973) (*Annual Review of Ecology and Systematics*, 1973) is the foundational paper. Holling distinguished two concepts that ecology had been conflating, which the paper calls stability and resilience; later work names the pair engineering and ecological resilience:
 
 **Engineering resilience:** the speed at which a system returns to equilibrium after perturbation. A ball in a bowl — the deeper the bowl, the faster the return. This is the concept most management frameworks use: how quickly does the system bounce back?
 
