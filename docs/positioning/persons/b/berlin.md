@@ -63,7 +63,7 @@ Berlin argued that these thinkers — and the Romantic movement they influenced 
 
 Berlin invokes judgment, practical wisdom, the ability to weigh without a formula. George Crowder presses the question: if values are truly incommensurable, what grounds the judgment that one trade-off is wiser than another? Either practical wisdom smuggles in a meta-principle (and the pluralism collapses back toward monism), or it operates without any principle (and the pluralism offers no guidance at all). Berlin's response is that judgment is real but cannot be codified.
 
-[Charles Taylor](#taylor-1979) challenges Berlin from a different direction. The negative-liberty account strips away too much: freedom is not merely the absence of interference but the capacity to act on one's significant purposes. A society that removes obstacles while systematically undermining its members' ability to recognise what matters to them is not, on Taylor's view, a free society.
+[Charles Taylor](#taylor-1979) challenges Berlin from a different direction. The negative-liberty account strips away too much: freedom is not merely the absence of interference but the capacity to act on one's significant purposes.
 
 [John Gray](#gray-1995) takes Berlin's pluralism further than Berlin himself was willing to go, arguing that it undermines liberalism rather than supporting it: if values are truly incommensurable, the liberal settlement is one arrangement among many, not a rationally privileged one. Berlin resisted this conclusion.
 

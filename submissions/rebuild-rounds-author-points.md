@@ -1,0 +1,22 @@
+---
+status: working-note
+date: 2026-12-23
+---
+
+# Rebuild rounds: wording on the author's pages
+
+Lines on seed, ring and glossary pages that a rebuilt person page and its sources no longer support as worded. For Jules, one point at a time; nothing here is applied. The evidence is in the person's research note in `submissions/`.
+
+1. **Glossary, Differentiation** (`vocabulary/splectrum/index.md`, l.156): "the cut that separates being from not-being", given as Fichte's. His text asks how being and not-being can be thought together, and answers with mutual limitation. What it does back: being *something* comes with the mutual limitation of I and not-I.
+2. **`seed/being-as-tension.md`** (l.20): Fichte read as "explicitly creational", and "the positing *is* the boundary". The boundary comes with the opposing of a not-I, not with the first self-positing; the *Stanford Encyclopedia* denies that the I creates its objects.
+3. **`seed/philosophical.md`** (l.15): "there is no I without the not-I" holds for actual consciousness, not for Fichte's first principle.
+4. **"A sign has no content in itself"**: glossary l.154, `seed/philosophical.md` l.18, `seed/being-as-tension.md` l.26, ontology ring l.32, `language/types/natural/` l.20. For Saussure this holds of signifier and signified taken separately; the whole sign he calls positive in its own class (*Course*, p. 120).
+5. **`seed/philosophical.md`** (l.18): Brandom, "not attachment to a referent". He explains reference through inference and keeps it. Same page, l.27: Lyotard's "plurality of language games" fits 1979; he gave the term up in 1983.
+6. **Ethics ring** (l.24): Brandom, "held accountable to it by the community". He puts the norms between scorekeepers, I and Thou, not in a community's verdict.
+7. **Ontology ring** (l.22) and **conceptual relativity** (l.24): Goodman, "made, not found" and "rightness of fit within a version". He stresses remaking from worlds already on hand; "rightness of fit" was not found as his words.
+8. **Epistemology ring** (l.22): Levinas, "The generality of the word institutes a common world". The quotation could not be checked (*Totality and Infinity* is only on loan); the sentence rests on it.
+9. **`seed/interrelational-pluralism.md`** (l.28): Luhmann, "communication across a system boundary triggers internal operations in the receiving system": loosely worded. Closer: what happens in one system can set off operations in another.
+
+**Other calls**
+- Luhmann's Nazi Party membership (admitted at sixteen, 1944; known since 2007) is left off his page.
+- The Searle–Derrida exchange stays told on *Deconstruction*, with a short version on Derrida's page.

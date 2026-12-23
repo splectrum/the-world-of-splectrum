@@ -5,7 +5,7 @@ title: "German idealism"
 description: "The movement that refused Kant's limits — Fichte, Schelling and Hegel overcoming the gap between subject and world, determination through negation."
 index_name: "German idealism"
 field: "philosophy"
-summary: "German idealism is the philosophical movement that arose in response to Kant's critical philosophy, spanning roughly 1780 to 1830. Fichte, Schelling and Hegel refused the limit Kant had drawn on knowledge and sought to overcome the gap between subject and world, and Spinoza's determination through negation, made dynamic by Fichte and general by Hegel, became the engine of Hegel's dialectic."
+summary: "German idealism is the philosophical movement that arose in response to Kant's critical philosophy, spanning roughly 1780 to 1830. Fichte, Schelling and Hegel refused the limit Kant had drawn on knowledge and sought to overcome the gap between subject and world, and Spinoza's determination through negation, made general by Hegel, became the engine of Hegel's dialectic."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > German idealism
@@ -14,7 +14,7 @@ summary: "German idealism is the philosophical movement that arose in response t
 
 {% include subject-summary.html %}
 
-German idealism put the subject into the constitution of reality. [Kant](/positioning/persons/k/kant/) had drawn the limit at the thing-in-itself, forever beyond reach; the idealists dissolved it, and the gap that [Fichte](/positioning/persons/f/fichte/), [Schelling](https://en.wikipedia.org/wiki/Friedrich_Wilhelm_Joseph_Schelling) and [Hegel](/positioning/persons/h/hegel/) each in different ways sought to overcome ran between subject and object, mind and world, knowledge and reality. Fichte's self-positing I — an act, not a substance — makes the I's distinguishing of itself from the not-I the starting point of everything else. Hegel's sublation (*Aufhebung*) — nothing simply left behind, everything at once cancelled, preserved and elevated — makes history the medium in which reason develops. Behind the movement stands [Spinoza](/positioning/persons/s/spinoza/) — his substance monism, and his principle that determination is negation, which Fichte took up and made dynamic and Hegel made general, each of them turning what Spinoza had cast as eternal into something historical.
+German idealism put the subject into the constitution of reality. [Kant](/positioning/persons/k/kant/) had drawn the limit at the thing-in-itself, forever beyond reach; the idealists dissolved it, and the gap that [Fichte](/positioning/persons/f/fichte/), [Schelling](https://en.wikipedia.org/wiki/Friedrich_Wilhelm_Joseph_Schelling) and [Hegel](/positioning/persons/h/hegel/) each in different ways sought to overcome ran between subject and object, mind and world, knowledge and reality. Fichte's self-positing I — an act, not a substance — makes the I's distinguishing of itself from the not-I the starting point of everything else. Hegel's sublation (*Aufhebung*) — nothing simply left behind, everything at once cancelled, preserved and elevated — makes history the medium in which reason develops. Behind the movement stands [Spinoza](/positioning/persons/s/spinoza/) — his substance monism, and his principle that determination is negation, which Hegel made general, turning what Spinoza had cast as eternal into something historical.
 
 ---
 
@@ -26,7 +26,7 @@ Kant's thing-in-itself — the reality beyond all appearance — is, in [Hegel](
 
 **[Kant](/positioning/persons/k/kant/)** set the problem. The [*Critique of Pure Reason*](#kant-1781) (1781) established that we do not know things as they are in themselves — we know them as they appear to us, structured by the categories of the understanding and the forms of intuition (space and time). The thing-in-itself remains forever beyond reach. This was both a liberation (we can know the phenomenal world with certainty) and a prison (the noumenal world is closed to us). The idealists accepted the liberation and rejected the prison.
 
-**Fichte** made the subject the starting point. The I posits itself, and in doing so posits the not-I as its counterpart. Everything begins with self-positing — an act, not a substance. The ground is dynamic: the I strives against its own limit, and this striving is what produces both self-consciousness and world.
+**Fichte** made the subject the starting point. The I posits itself; a second act opposes a not-I to it. Everything begins with self-positing — an act, not a substance. The ground is dynamic: the I strives against its own limit, and from this comes our experience of ourselves and of a world.
 
 **Friedrich Schelling** sought to reunify subject and nature. Where Fichte grounded everything in the I, Schelling argued that nature has its own productivity — it is not merely the not-I but a living process that parallels and grounds subjective activity. Nature and spirit are two sides of a single absolute.
 

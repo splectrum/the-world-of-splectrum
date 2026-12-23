@@ -34,7 +34,7 @@ Bracket the natural attitude — the everyday assumption that the world exists i
 
 **[Sartre](/positioning/persons/s/sartre/)** took phenomenology into existentialism. Consciousness is pure intentionality — always directed outward, always free, with no fixed essence behind it. "Existence precedes essence" ([1946](#sartre-1946)): we are not defined by what we are but by what we do. The other's look turns me into an object: the other is met, not constituted, and the relation is conflict. His divergence from Merleau-Ponty — radical freedom versus embodied ambiguity — defined two paths within French phenomenology.
 
-**[Jonas](/positioning/persons/j/jonas/)** extended phenomenology into biology. The organism is where selfhood begins — metabolism as the first act of self-constitution, the boundary maintained from within. Phenomenology meets the philosophy of life.
+**[Jonas](/positioning/persons/j/jonas/)** extended phenomenology into biology. He held organic life to be "the first form of freedom", and all living things to have some degree of inwardness. Phenomenology meets the philosophy of life.
 
 **[Levinas](/positioning/persons/l/levinas/)** reversed the order of the tradition: ethics before ontology. The face of the Other is not constituted by me; it commands, and language institutes the common world between us.
 
