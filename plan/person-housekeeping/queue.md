@@ -56,12 +56,10 @@ The working list for `process/person-housekeeping.md`: who is next, and what is 
 | [Karl Friston (b. 1959)](/positioning/persons/f/friston/) | dark room: name the critics (Klein 2018? Sun and Firestone 2020?) and the reply (Friston, Thornton and Clark 2012?) (closer pilot) |
 | [Galileo Galilei (1564–1642)](/positioning/persons/g/galileo/) | site review B: unnecessary detail (first targets) |
 | [Josiah Willard Gibbs (1839–1903)](/positioning/persons/g/gibbs/) | *Vector Analysis* (1901) written by E. B. Wilson from his lectures, check; Planck among his European recognisers (name dropped); Frigg and Werndl, Goldstein missing; energeticists' use unsourced (closers 3) |
-| [David Hume (1711–1776)](/positioning/persons/h/hume/) | relations of ideas and matters of fact, association of ideas, Reid's objection: relied on or headline, missing (closers 4) |
 | [Sosuke Ito](/positioning/persons/i/ito/) | methylation as the demon's memory, quoted in two December posts, missing (closers 4) |
 | [Artemy Kolchinsky](/positioning/persons/k/kolchinsky/) | own limit available: the framework "side-steps questions of … 'internal representations'" (§ VII) (closers 5) |
 | [Thomas Kuhn (1922–1996)](/positioning/persons/k/kuhn/) | "what separates the revolutionary from the crank" (l.28) has no presser; "one critic" who counted twenty-one senses (Margaret Masterman? unchecked) |
 | [Michael Levin (b. 1969)](/positioning/persons/l/levin/) | critics asking for a line unnamed; consciousness "in degrees and kinds" (TAME 2022) missing; Pigliucci's source (closers 5) |
-| [John Locke (1632–1704)](/positioning/persons/l/locke/) | scholars on the tabula rasa unnamed; his own "white paper" (II.i.2); Hume's "Of the Original Contract" missing (closers 5) |
 | [Humberto Maturana (1928–2021)](/positioning/persons/m/maturana/) |  |
 | [Friedrich Nietzsche (1844–1900)](/positioning/persons/n/nietzsche/) | line 76 "the end of philosophy as mirror of nature" (Rorty rejected the label, *Mirror* p. 394) (Rorty round); site review B: lead to be selected by SPLectrum's use; check at source whether the "inverted Platonism" notebook line (1870–71) reads "the purer, the more beautiful, the better it is": "purer" is missing here, on Plato l.28 and the counter-current l.50 (link sweep review, from memory); who presses the self-undermining charge (Habermas? unchecked); rebuttal of the Nazi reading cut, unsourced (closers 6); "aphorism and mask rather than system" (cut from the genealogical branch) unsourced (metaphysics closers) |
 | [Ilya Prigogine (1917–2003)](/positioning/persons/p/prigogine/) | "Stengers brought philosophical depth and historical awareness" is page voice; Key works lack *Entre le temps et l'éternité* (1988) and *The End of Certainty* "in collaboration with Stengers" (Stengers round); silent on *Creative Evolution* ("I still remember the spell", Nobel autobiography) (Bergson round); site review B: unnecessary detail (first targets); kauffman.md does not mention him (closers 7) |
@@ -94,7 +92,6 @@ The working list for `process/person-housekeeping.md`: who is next, and what is 
 | [Martin Buber (1878–1965)](/positioning/persons/b/buber/) |  |
 | [Candrakīrti (c. 600–c. 650 CE)](/positioning/persons/c/candrakirti/) | presser of the "parasitic" objection; Ruegg on the two-school division is on madhyamaka, missing here (closers 2) |
 | [Sean Carroll (1966–)](/positioning/persons/c/carroll/) | testability as a spectrum, his reply and acknowledgement unsourced; Albert on parsimony unsourced (closers 2) |
-| [Cornelius Castoriadis (1922–1997)](/positioning/persons/c/castoriadis/) | critics unnamed, twice (Habermas, *Philosophical Discourse of Modernity*? unchecked); where he names the question (closers 2) |
 | [Benedetto Croce (1866–1952)](/positioning/persons/c/croce/) | site review A10: report only what he held; the page-voice argument for the subordination thesis goes; "as one critic put it, 'a domain of fancy…'" has no source (closer pilot); "substantially alike on all the most important points" is an unnamed quotation (Hospers 1956? unchecked) |
 | [Lee Cronin (1973–)](/positioning/persons/c/cronin/) | named critics of assembly theory (Zenil, Hazen, Benner, Tour) missing (closers 2); no critic named on the page (closers 9) |
 | [Louis de Broglie (1892–1987)](/positioning/persons/d/de-broglie/) | Nobel 1929 "three years after" confirmation the page dates to 1927; "biographers" unnamed (closers 2) |
@@ -114,14 +111,12 @@ The working list for `process/person-housekeeping.md`: who is next, and what is 
 | [Josef Loschmidt (1821–1895)](/positioning/persons/l/loschmidt/) | "employer Carl Gerold" looks wrong (publisher Carl Gerold's Sohn); 250 copies unsourced (closers 5) |
 | [Lynn Margulis (1938–2011)](/positioning/persons/m/margulis/) |  |
 | [Karl Marx (1818–1883)](/positioning/persons/m/marx/) | Popper's critique (popper l.22, 26) missing; his reading of Darwin (mutualism l.26) missing; "whether the early Marx" unnamed sides (closers 6) |
-| [Mark W. Moffett (1958–)](/positioning/persons/m/moffett/) |  |
 | [Conwy Lloyd Morgan (1852–1936)](/positioning/persons/m/morgan-cl/) |  |
 | [Nishida Kitarō (1870–1945)](/positioning/persons/n/nishida/) |  |
 | [Roger Penrose (1931–)](/positioning/persons/p/penrose/) | site review B: lead to be selected by SPLectrum's use; Weyl curvature hypothesis named on loschmidt, missing here (closers 7) |
 | [Max Planck (1858–1947)](/positioning/persons/p/planck/) | realism against Copenhagen unsourced (closers 7) |
 | [Hans Reichenbach (1891–1953)](/positioning/persons/r/reichenbach/) | source to fetch (Jules): *The Direction of Time* (1956), the sections on branch structure and on records; the seed page From arrow to historicity and Albert's page rest on it (fossil, crater and boundary condition unchecked); his book on quantum mechanics (1944) missing |
 | [Paul Ricoeur (1913–2005)](/positioning/persons/r/ricoeur/) | "attestation" glossed doubtfully; the dispute is missing on levinas.md (closers 7) |
-| [Michael Sandel (1953–)](/positioning/persons/s/sandel/) | "liberals" unnamed (Gutmann 1985? Kymlicka? unchecked) (closers 7) |
 | [Thomas A. Sebeok (1920–2001)](/positioning/persons/s/sebeok/) | life and semiosis coextensive: the dispute is on hoffmeyer.md, critics unnamed (closers 8) |
 | [Baruch Spinoza (1632–1677)](/positioning/persons/s/spinoza/) | site review B: lead to be selected by SPLectrum's use; no critical reception left: Hegel's objection (*Science of Logic* § 204, Miller), Leibniz (leibniz l.24) (closers 8) |
 | [John B. Watson (1878–1958)](/positioning/persons/w/watson/) | site review B: unnecessary detail (first targets) |
@@ -142,7 +137,6 @@ Linked only from other person or subject pages. Last in the cycle, or raised und
 | [Per Bak (1948–2002)](/positioning/persons/b/bak/) |  |
 | [Albert-László Barabási (1967–)](/positioning/persons/b/barabasi/) |  |
 | [Roland Barthes (1915–1980)](/positioning/persons/b/barthes/) |  |
-| [William Bateson (1861–1926)](/positioning/persons/b/bateson-w/) | feud with Pearson delaying Fisher's synthesis: cut, needs a source if wanted (closers 1) |
 | [Alexander Gottlieb Baumgarten (1714–1762)](/positioning/persons/b/baumgarten/) | site review A10: report only what he held; the page-voice argument for the subordination thesis goes; "a theory of cognition, not of art": check against *Aesthetica* § 1 (theory of the liberal arts) (closers 1) |
 | [Simone de Beauvoir (1908–1986)](/positioning/persons/b/beauvoir/) | silent on *Les Temps modernes* and her 1955 rebuttal (Merleau-Ponty round); site review A9: no link from a subject or ring; hook: the Other, situated freedom (subjectivity), to be linked from the subject or ring that uses it; later feminist critics unnamed; the step from my freedom to everyone's needs a presser (closers 1) |
 | [Peter L. Berger (1929–2017)](/positioning/persons/b/berger/) |  |
@@ -154,9 +148,6 @@ Linked only from other person or subject pages. Last in the cycle, or raised und
 | [Donald T. Campbell (1916–1996)](/positioning/persons/c/campbell/) |  |
 | [Eric Chaisson (1946–)](/positioning/persons/c/chaisson/) |  |
 | [James Clark (1964–)](/positioning/persons/c/clark/) |  |
-| [Hermann Cohen (1842–1918)](/positioning/persons/c/cohen/) | which Southwest neo-Kantians, which analytic philosophers (closers 2) |
-| [Leda Cosmides (1957–)](/positioning/persons/c/cosmides/) | Fodor's objection is in his 2000 book, only 1983 cited; PhD "under Roger Shepard" at Harvard to check; Buller given objections Pinker's page gives to Lewontin and Gould (closers 2) |
-| [Francis Crick (1916–2004)](/positioning/persons/c/crick/) | Woese on the frozen accident and "Neural Edelmanism" (1989) missing; "40 Hz not confirmed" unsourced (closers 2) |
 | [Doug Cutting (1961–)](/positioning/persons/c/cutting/) |  |
 | [Robert Dahl (1915–2014)](/positioning/persons/d/dahl/) | source for his reply to the critics; Schattschneider's work not named (closers 2) |
 | [Paul de Man (1919–1983)](/positioning/persons/d/de-man/) | critics unnamed, twice (closers 2); his 1983 lecture on Benjamin's "The Task of the Translator" is on the Benjamin and translation pages, not here |
@@ -177,7 +168,6 @@ Linked only from other person or subject pages. Last in the cycle, or raised und
 | [Roy Fielding (1965–)](/positioning/persons/f/fielding/) | l.18 "coined HATEOAS": the dissertation has the phrase, the acronym was not found in chapters 4–6 (gaps run) |
 | [Philippa Foot (1920–2010)](/positioning/persons/f/foot/) | critics of the generics unnamed; Williams's objection without a work, on his page aimed at Aristotle; Thompson "developed independently" yet "Foot draws on" him (closers 3) |
 | [Sigmund Freud (1856–1939)](/positioning/persons/f/freud/) |  |
-| [Francis Galton (1822–1911)](/positioning/persons/g/galton/) | definition quoted as 1883 probably 1904 (unchecked); presser of the pedigree confound; eugenics section keeps a page-voice verdict ("not an aberration but a consequence…") (closers 3) |
 | [Jay Garfield (1955–)](/positioning/persons/g/garfield/) | who objects to the Western reading of Nagarjuna (Tuck 1990? Huntington? unchecked) (metaphysics closers) |
 | [Georgy Gause (1910–1986)](/positioning/persons/g/gause/) | site review A9: no link from a subject or ring; hook: competitive exclusion, to be linked from the subject or ring that uses it; "well-mixed medium" against *P. bursaria* at the bottom; Gause and Witt 1935 as "extensions to predation" to check; closer is one sentence, could join the body (closers 3) |
 | [Murray Gell-Mann (1929–2019)](/positioning/persons/g/gell-mann/) |  |
@@ -190,45 +180,35 @@ Linked only from other person or subject pages. Last in the cycle, or raised und
 | [Alexander Grothendieck (1928–2014)](/positioning/persons/g/grothendieck/) | "the family fled to France (1933)", he stayed in Germany until 1939? (unchecked) (closers 4) |
 | [W. D. Hamilton (1936–2000)](/positioning/persons/h/hamilton/) | l.54 "anticipated" in page voice (gaps run) |
 | [Eduard Hanslick (1825–1904)](/positioning/persons/h/hanslick/) | source for the "motion" concession; "the moderns" unnamed (closers 4) |
-| [Friedrich Hayek (1899–1992)](/positioning/persons/h/hayek/) | market-failure and "conservative" critics unnamed; Vanberg 1986 missing (closers 4) |
 | [Robert Hazen (1948–)](/positioning/persons/h/hazen/) |  |
 | [Joseph Henrich](/positioning/persons/h/henrich/) | name who presses the rival causes (urbanisation, commerce, the state, the Reformation) and the causal question; do Heyes and Legare press the games? (closers 4) |
 | [Michel Henry (1922–2002)](/positioning/persons/h/henry/) |  |
 | [Heraclitus (c. 535–c. 475 BCE)](/positioning/persons/h/heraclitus/) | "Everything flows" and the bow and lyre (B51) relied on elsewhere, not on the page (closers 4) |
-| [Thomas Hobbes (1588–1679)](/positioning/persons/h/hobbes/) | reception of the materialism missing; kin selection as "genuine altruism" doubtful; egoism paragraph argues in page voice (closers 4) |
 | [Richard Hofstadter (1916–1970)](/positioning/persons/h/hofstadter/) | who calls the status-anxiety reading condescending (closers 4) |
 | [John Holland (1929–2015)](/positioning/persons/h/holland/) | irreducibility sentence unsourced; "more suggestive than settled" is a page verdict (closers 4) |
 | [C.S. Holling (1930–2019)](/positioning/persons/h/holling/) |  |
-| [Francis Hutcheson (1694–1746)](/positioning/persons/h/hutcheson/) | diversity objector and "the rationalists" unnamed; his reply and Hume's change unsourced (closers 4) |
 | [G. Evelyn Hutchinson (1903–1991)](/positioning/persons/h/hutchinson/) | site review A9: no link from a subject or ring; hook: the niche, to be linked from the subject or ring that uses it; guano monograph: *Bulletin of the AMNH*, not APS *Transactions*? (unchecked) (closers 4) |
 | [Thomas Henry Huxley (1825–1895)](/positioning/persons/h/huxley/) | "The Struggle for Existence in Human Society" (1888) and the 1878 *Britannica* article relied on elsewhere, missing (closers 4) |
-| [Julian Huxley (1887–1975)](/positioning/persons/h/huxley-j/) | silent on the *élan locomotif* (*Essays of a Biologist*, 1923) (Bergson round); "diluted" unsourced; "eclipse of Darwinism" and the introduction to Teilhard (1959) relied on, missing (closers 4) |
 | [Roman Jakobson (1896–1982)](/positioning/persons/j/jakobson/) |  |
 | [Carl Gustav Jung (1875–1961)](/positioning/persons/j/jung/) |  |
 | [Stuart Kauffman (1939–)](/positioning/persons/k/kauffman/) |  |
 | [Jaegwon Kim (1934–2019)](/positioning/persons/k/kim/) | Wilson on the layered picture as optional: check, three pages say it (closers 5) |
-| [Motoo Kimura (1924–1994)](/positioning/persons/k/kimura/) |  |
 | [Martin Kleppmann](/positioning/persons/k/kleppmann/) |  |
 | [Jay Kreps](/positioning/persons/k/kreps/) |  |
-| [Peter Kropotkin (1842–1921)](/positioning/persons/k/kropotkin/) | Marxist challengers unnamed; his replies not stated (closers 5) |
 | [Jean-Baptiste Lamarck (1744–1829)](/positioning/persons/l/lamarck/) |  |
-| [Harold Laski (1893–1950)](/positioning/persons/l/laski/) | Miliband's "Harold Laski's Socialism" reads otherwise ("remained a political pluralist all his life"): check the attribution; pluralist-side critics unnamed (closers 5) |
 | [F. William Lawvere (1937–2023)](/positioning/persons/l/lawvere/) | Buffalo from 1974 or 1969, place of death (Wikipedia differs); Ehresmann called a philosopher; set-theoretic critics unnamed (Feferman? Hellman? unchecked) (closers 5) |
 | [Claude Lévi-Strauss (1908–2009)](/positioning/persons/l/levi-strauss/) | "later anthropology" unnamed (closers 5) |
 | [Edward Lorenz (1917–2008)](/positioning/persons/l/lorenz/) |  |
 | [James Lovelock (1919–2022)](/positioning/persons/l/lovelock/) | presser of the Daisyworld limit (Kirchner? unchecked); "never claimed" unsourced; Gould's and Doolittle's lines (life/definitions l.62) missing; Amsterdam quotation unchecked (closers 5) |
 | [Thomas Luckmann (1927–2016)](/positioning/persons/l/luckmann/) |  |
 | [Saunders Mac Lane (1909–2005)](/positioning/persons/m/mac-lane/) | his position on foundations: the SEP has him proposing certain toposes as "a genuine foundation for mathematics" (1986); "sympathetic but cautious" unsourced; check *Form and Function* (closers 6) |
-| [Robert MacArthur (1930–1972)](/positioning/persons/m/macarthur/) | site review A9: no link from a subject or ring; hook: island biogeography, to be linked from the subject or ring that uses it |
 | [Ernst Mach (1838–1916)](/positioning/persons/m/mach/) | hook: space and inertia as relations; einstein.md never mentions him |
 | [Herbert Marcuse (1898–1979)](/positioning/persons/m/marcuse/) | "held this tension deliberately" unsourced (introduction to *One-Dimensional Man*?) (closers 6) |
 | [Larry Masinter](/positioning/persons/m/masinter/) |  |
 | [John Maynard Smith (1920–2004)](/positioning/persons/m/maynard-smith/) | names neither Hamilton nor kin selection (gaps run); no critical reception on the page (closers 6) |
 | [Peter Medawar (1915–1987)](/positioning/persons/m/medawar/) | "confirmed the clonal selection theory" out of order for 1953 (closers 6) |
-| [Gregor Mendel (1822–1884)](/positioning/persons/m/mendel/) |  |
 | [Melanie Mitchell](/positioning/persons/m/mitchell/) |  |
 | [Joel Mokyr (1946–)](/positioning/persons/m/mokyr/) |  |
-| [Thomas Hunt Morgan (1866–1945)](/positioning/persons/m/morgan/) | site review A9: no link from a subject or ring; hook: the chromosome, to be linked from the subject or ring that uses it; Bateson's "embryological intuition" and Muller's complaint unsourced (closers 6) |
 | [Lewis Henry Morgan (1818–1881)](/positioning/persons/m/morgan-lh/) | l.14 adoption 1847 against 1846 (White) (gaps run) |
 | [Lewis Mumford (1895–1990)](/positioning/persons/m/mumford/) |  |
 | [Iris Murdoch (1919–1999)](/positioning/persons/m/murdoch/) | Nussbaum's critique unsourced, nussbaum.md silent (closers 6) |
@@ -236,15 +216,11 @@ Linked only from other person or subject pages. Last in the cycle, or raised und
 | [Neha Narkhede](/positioning/persons/n/narkhede/) |  |
 | [Richard R. Nelson (1930–2025)](/positioning/persons/n/nelson/) |  |
 | [Martha Nussbaum (1947–)](/positioning/persons/n/nussbaum/) | critics of the list's universality unnamed (closers 6) |
-| [Michael Oakeshott (1901–1990)](/positioning/persons/o/oakeshott/) | could note Rorty's uptake of "conversation of mankind" (*Mirror* p. 264) (Rorty round); critics from left and right unnamed (closers 6) |
-| [Tomoko Ohta (1933–)](/positioning/persons/o/ohta/) | genomic-studies claim unsourced; kimura.md has another null model (closers 7) |
 | [Elinor Ostrom (1933–2012)](/positioning/persons/o/ostrom/) | site review B: lead to be selected by SPLectrum's use (successes only); site review B: index label "political economist" |
 | [Wolfgang Pauli (1900–1958)](/positioning/persons/p/pauli/) | site review A9: no link from a subject or ring; hook: also Jung–Pauli, to be linked from the subject or ring that uses it |
 | [Ivan Pavlov (1849–1936)](/positioning/persons/p/pavlov/) |  |
-| [Karl Pearson (1857–1936)](/positioning/persons/p/pearson/) | what Fisher "argued" (inefficiency, "stubbornness") unsourced (closers 7) |
 | [Plato (c. 428–348 BCE)](/positioning/persons/p/plato/) |  |
 | [George Price (1922–1975)](/positioning/persons/p/price/) | day of birth to confirm (16 October by Wikipedia, 6 October by Wikidata; Harman 2010); Manhattan Project at Chicago by his own CV, page has Argonne; tautology critic unnamed (van Veelen? unchecked); Hamilton's quotation unchecked (closers 7) |
-| [Pierre-Joseph Proudhon (1809–1865)](/positioning/persons/p/proudhon/) | "a gap Marx attacked directly" unsourced; Kropotkin's criticism (kropotkin l.40) missing; industrial scale against *Idée générale* (1851)? (closers 7); the claim that his antisemitism is "not reflected in his published writings" is cut, to be checked |
 | [Jacques Rancière (b. 1940)](/positioning/persons/r/ranciere/) | Hallward without first name or work; Žižek's critique in page voice (closers 7) |
 | [Jun Rao](/positioning/persons/r/rao/) |  |
 | [Thomas Reid (1710–1796)](/positioning/persons/r/reid/) | presser of the conservatism charge unnamed (Priestley 1774? Kant's *Prolegomena*? unchecked); "Reid would respond" is conjecture (closers 7) |
@@ -301,7 +277,6 @@ Backing gaps and source checks the sweep turned up; for each person's round, or 
 - **Maxwell**: the post *Maxwell's Demon* has "December 1867" and "to pick a hole"; the page has 1867 and an undated letter to Tait.
 - **Broad**: `emergence/the-principals.md` l.14 "most careful founding statement"; the page no longer carries the verdict.
 - **Alexander**: `emergence/the-types.md` l.20 says "natural piety" is his phrase; his page gives it to Wordsworth.
-- **Locke**: "the *Two Treatises* provided the philosophical framework for the Glorious Revolution", at source.
 - **T. H. Morgan**: "Thomas was a nephew of the Confederate general John Hunt Morgan" (the old note was ambiguous) and the father's name ("Charles Hunt Morgan"; probably Charlton), at source.
 - **Wong**: the SEP link on the name is the moral-relativism entry, not one on Wong.
 - **Simpson**: Arizona "after retirement from Harvard" (1967–82) against Harvard (1959–70).
@@ -428,7 +403,6 @@ For the Newton and Galileo rows above.
 ## From the References pilots (2026-12-22)
 
 - **Saussure:** the page says the *Course* was "assembled by students (Charles Bally and Albert Sechehaye) from lecture notes"; Bally and Sechehaye were colleagues who did not attend the lectures, the notes being students' (the Baskin preface names others) — from memory, check against the *Course*'s preface before fixing.
-- **Locke:** quotes "by convention sweet… in reality atoms and void" with an ellipsis; give it a source (DK68 B9 in Taylor's translation, as on the Democritus page) when the page is converted.
 
 ## From the References sweep (2026-12-22)
 
@@ -482,7 +456,6 @@ Batch P1 (a, c):
 - **Cassirer:** the *Essay on Man* and Lofts-translation quotations are unchecked; Krois's embodied-expression argument has no work. An open copy of the 1942 *Logik der Kulturwissenschaften* is listed in Göteborg's repository (hdl.handle.net/2077/53745), behind a bot check: link it after a browser check.
 - **Chaisson:** three quotations do not match the 2009 NASA chapter ("subset of broader evolutionary action": the chapter has "subset of a broader evolutionary scheme"; "for all material systems": "for all things"; "an aimless, meandering process": not found); "has acknowledged … approximate" has no source.
 - **Collingwood:** the *Principles of Art*, *Idea of Nature* and *Essay on Metaphysics* quotations are unchecked; the French Vanheeswijck quotation is unchecked; Davies's "performance reading" has no work; the "Book I contradicts Book III" charge rests on Wollheim (1972), which has no entry (the link goes to Wollheim 1968).
-- **Cosmides:** Stanovich's argument has no work.
 - **Croce:** "precision of the image", "non-successful expression", the genres sentence and the anti-fascism quotations are unchecked; "breath of the cosmos" may belong to the 1917 essay on totality, not the *Breviary*; Gramsci's "tendentially somewhat Crocean" is unchecked; "As one critic put it" is unnamed.
 - **Campbell:** the source of Campbell's law reads "decisionmaking"; the page has "decision-making" (minor).
 
@@ -497,19 +470,16 @@ Batch P7 (l):
 - **Levinas:** six quotations from *Totality and Infinity* and three others were cut to paraphrase in the rebuild of 2026-12-23, for want of an open copy; they can return once the book is opened (list in `submissions/levinas-research.md`, §3).
 - **Lovelock:** the page says "Amsterdam Declaration on Global Change"; the IGBP titles it "on Earth System Science" (the entry notes both).
 - **Lamarck:** the 1802 report on Egypt is signed "G. Cuvier, Lamarck, et B.G.E.L. Lacépède" but presented by Lacépède; the entry leads with Lacépède. Cuvier's éloge (*Mémoires* 13, 1835) and "Paris: Maillard" for the *Recherches sur l'organisation* match the standard citations but were not seen in a scan.
-- **Laski:** the two early books are named in the opening's parenthesis; "(1917–25: …)" may read as if they were the whole early work.
 
 Batch P5 (h):
 
 - **Heraclitus:** "Translations follow Charles H. Kahn", but the fragments (B12, B60, B123, B1, B50, B119, B89) do not match Kahn's wording as recalled (B12: "As they step into the same rivers, other and still other waters flow upon them"; B119: "Man's character is his fate"); Kahn (1979) is in copyright, check before the entry is taken as backing. The Key concepts quotations (B60, B111, B1, B30) carry no DK numbers and name no translation.
 - **Hawking:** the *Brief History* quotations ("the people whose business it is to ask why", "What a comedown…", the three arrows) were earlier checked only against an archive.org user upload, which does not count under lawful copies; recheck. "The boundary condition of the universe is that it has no boundary" has no source.
 - **Heidegger:** "Untrue. Language is not another story raised on top" is not in the current SEP entry (Wrathall 2025), perhaps from the earlier Wheeler entry (the marginal note, GA 2). The *Being and Time* entry now names Macquarrie and Robinson on indirect evidence (the SEP quotes their "proximally"); spot-check a passage. "Language speaks" is from "Die Sprache", in English in *Poetry, Language, Thought* (tr. Hofstadter), not *On the Way to Language*: decide which edition the 1959 entry cites.
-- **Hobbes:** "war of all against all" is not *Leviathan*'s wording ("warre … of every man, against every man"; the phrase is De Cive's Latin); the *Leviathan* quotations are in modernised spelling; "Fear and I were born twins" is unsourced (the verse autobiography reads differently).
 - **Heisenberg:** "neither used the term [Copenhagen interpretation]" is doubtful: Heisenberg uses it in *Physics and Philosophy* (1958).
 - **Holland:** *Hidden Order* "internal models" and *Emergence* "parsing-resistant": unchecked.
 - **J. Huxley:** "all-round biological improvement" and "a progressive increase of life's control…" (*Evolution: The Modern Synthesis*): unchecked.
 - **T. H. Huxley:** the letter to Dyster (1860), "If then, said I…": unchecked. "Agnosticism is not a creed": the source reads "Agnosticism, in fact, is not a creed, but a method".
-- **Hume:** "fell dead-born from the press": Burton's *Life* reads "dead born" (an edition variant).
 - **Husserl:** the Cairns, Carr, Findlay and Lauer quotations and *Ideas I* §49 are not rechecked; "the person" (*Ideas II*), "the constitution of the other" (*Cartesian Meditations*) and the complete *Crisis* (1954) left with Key works.
 
 Batch P8 (m):
@@ -709,6 +679,5 @@ Left open by the cleanup of the N1–N8 items and its cold reviews:
 - **Dirac** ("Where Dirac stops"): the paragraph after the renormalisation sentences ("later isolation", "remained unproductive") names no source.
 - **Mach** (l.36): Huggett, Hoefer and Read's next sentence in the SEP ("And yet … GTR comes tantalizingly close to achieving those goals, in certain striking ways (cf. Hoefer 2014)") is not on the page: a possible counterweight, optional.
 - **Trivers:** the page gives his death as 12 March 2026, aged eighty-three; the review of 2026-12-24 recalls 12 March 2025, aged 82. Check at the source (title and index carry the date too).
-- **Ohta** (:24–28): the generation-time paragraph states the anomaly so that the theory's answer at :28 contradicts it, and sorts rodents apart from mammals; correct against ohta-1973 or ohta-1992 (site review 2e-6 N2).
 - **Mineral evolution, *The ten stages*** (and the landing l.21, "six pre-biological, four involving life", and the summary's "ten phases"): the sequence and counts are to be checked at Hazen et al. 2008; no page on the site settles them (site review 2d-4a N1).
 - ***What entropy is*** (l.30): "three positions … and a fourth" weighs Rovelli's proposal as one of the field's positions though the page says it has no published critique; how to count the readings is Jules's call (site review 2d-5 N12).

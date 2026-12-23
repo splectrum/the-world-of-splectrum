@@ -1,72 +1,73 @@
 ---
 layout: default
-lastmod: 2026-05-27
+lastmod: 2026-12-23
 title: "Michael Oakeshott (1901–1990)"
-description: "Michael Oakeshott, British political philosopher, criticised rationalism in politics and defended practical knowledge and civil association."
+description: "Michael Oakeshott, philosopher: ways of seeing the world, the conversation of voices, knowledge that cannot be written down, and civil association."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Oakeshott
 
 # Michael Oakeshott (1901–1990)
 
-Michael Oakeshott, the political philosopher of [*Rationalism in Politics*](#oakeshott-1962), was born on 11 December 1901 in Chelsfield, Kent, England. His father was a civil servant and Fabian socialist. He was educated at St George's School, Harpenden, then Gonville and Caius College, Cambridge (BA in history, 1923). He studied in Germany at Marburg and Tübingen (1923–24), where he encountered [Hegel](/positioning/persons/h/hegel/)'s philosophy of history and the tradition of German idealism that would shape his early work.
-
-He was Fellow and lecturer in history at Gonville and Caius (1929–49). He served in the British Army during the Second World War, in the intelligence section of Phantom (GHQ Liaison Regiment). He succeeded [Harold Laski](/positioning/persons/l/laski/) as Professor of Political Science at the London School of Economics (1951–69) — a pointed succession, since Laski had been a socialist public intellectual and Oakeshott was temperamentally and philosophically opposed to the rationalist projects Laski championed.
-
-Oakeshott published sparingly relative to his influence. [*Experience and Its Modes*](#oakeshott-1933) (1933) was his only major book before the war; [*Rationalism in Politics*](#oakeshott-1962) (1962) collected essays written over two decades; [*On Human Conduct*](#oakeshott-1975) (1975) was his mature philosophical statement; [*On History*](#oakeshott-1983) (1983) and [*The Voice of Liberal Learning*](#oakeshott-1989) (1989) followed. Much of his most characteristic work took the form of essays and lectures. He died on 19 December 1990 in Acton, Dorset.
+[Michael Oakeshott](https://plato.stanford.edu/entries/oakeshott/), the philosopher who saw human thought as a conversation of many voices, was born in Kent in 1901. He studied history at Cambridge and became a fellow of his college there in 1925. After the war, in which he served, he founded the *Cambridge Journal*. In 1951 he became professor of political science at the London School of Economics, after [Harold Laski](/positioning/persons/l/laski/). He retired in 1969 and died in 1990. His books are [*Experience and Its Modes*](#oakeshott-1933) (1933), the essays in [*Rationalism in Politics*](#oakeshott-1962) (1962), and [*On Human Conduct*](#oakeshott-1975) (1975).
 
 ---
 
-## Modes of experience
+## Voices
 
-[*Experience and Its Modes*](#oakeshott-1933) (1933) — written under the influence of [F. H. Bradley](/positioning/persons/b/bradley/) and British idealism — argues that experience is a whole but that human understanding always operates within a particular mode of abstraction. Oakeshott identifies three modes: history, science, and practice. Each is a self-contained way of engaging with experience, with its own internal coherence and its own criteria of relevance.
+**Ways of seeing.** There is one world of experience, he holds, and there are several ways of making sense of it. He calls them *modes*. The historian asks what happened, and wants to know it for its own sake. The scientist looks for what is regular and puts it in numbers. In practical life we ask what to do. Each way has its own questions and its own test of a good answer. None of them can prove another wrong, or right. If somebody searches the past for lessons, that is practice dressed up as history. A result of science cannot simply be carried over into life. It has to be made into something else first.
 
-History understands the past as past — it seeks to understand what happened on its own terms, not as a source of lessons or predictions. Science seeks to formulate general laws — it abstracts from the particular to the universal. Practice engages the world as something to be changed — it is concerned with what ought to be done.
+Philosophy is not one more way beside these. It asks what each of them takes for granted, and itself too. He had learnt this kind of thinking from [Hegel](/positioning/persons/h/hegel/) and [Bradley](/positioning/persons/b/bradley/). But there is no ladder here with one way at the top. In this, writes [Terry Nardin](#nardin-2024), he stands nearer to [Dilthey](/positioning/persons/d/dilthey/).
 
-The modes are not ranked. No mode can judge another by its own standards: science cannot tell history that it should produce laws, and practice cannot tell science that it should be useful. Philosophy, in Oakeshott's account, is not itself a mode but the attempt to see experience as a whole, without the abstractions that each mode imposes — though this totality is never fully achieved.
-
----
-
-## The critique of rationalism
-
-"[Rationalism in Politics](#oakeshott-1947)" (1947, collected [1962](#oakeshott-1962)) is Oakeshott's most widely read essay. Rationalism, he argued, is the defining error of modern political thought: the belief that all knowledge can be made explicit, codified in rules, and applied universally. The rationalist in politics believes that all human activity can be governed by technique — by principles formulated in advance and applied from above. The rationalist's model is the engineer or the scientist: identify the principles, apply them, and the correct result follows.
-
-Oakeshott's counter-argument rests on his distinction between two kinds of knowledge:
-
-**Technical knowledge** — knowledge that can be formulated in rules, principles, and propositions. A recipe, a manual, a constitution. This knowledge can be written down, taught in a classroom, and applied by anyone who reads the instructions.
-
-**Practical knowledge** — knowledge that exists only in practice and cannot be fully articulated. The judgment of a seasoned politician, the touch of a craftsman, the sense of when a situation calls for departure from the rule. A cook follows a recipe; a good cook knows when to depart from it. This knowledge is acquired not by studying rules but by apprenticeship — by living within a tradition of practice and absorbing its habits of judgment. "It can neither be taught nor learned, but only imparted and acquired. It exists only in practice, and the only way to acquire it is by apprenticeship to a master — not because the master can teach it (he cannot), but because it can be acquired only by continuous contact with one who is perpetually practising it."
-
-The rationalist mistake is to believe that technical knowledge is the only kind — or that practical knowledge can always be converted into technical knowledge. The consequences are political: the rationalist trusts the blueprint over the tradition, the ideology over the practice, the expert's formula over the practitioner's judgment. Oakeshott saw this error at work equally in socialist planning and in free-market ideology — both attempt to govern complex human arrangements by principles derived in advance, without the practical knowledge that only participation in the arrangement can provide. Knowledge, for Oakeshott, is always richer than any formulation of it — and the attempt to govern by formulation alone is the rationalist error.
+**Conversation.** What do the voices have to do with one another? In [*The Voice of Poetry in the Conversation of Mankind*](#oakeshott-1959) (1959) he adds the voice of the poet, and says that they talk. A conversation is not an inquiry. Nobody wins it, and it need not come to a result. It is "an unrehearsed intellectual adventure" (quoted by [Tseng](#tseng-1998)). There is nobody in the chair, and nobody at the door to see who may come in. At times one voice is louder than the rest, and that gives it no right to rule. [Richard Rorty](/positioning/persons/r/rorty/) took up the phrase for what he hoped philosophy would become.
 
 ---
 
-## Civil association
+## What cannot be written down
 
-[*On Human Conduct*](#oakeshott-1975) (1975) develops Oakeshott's mature political philosophy around a distinction between two ideal types of human association:
+**The cookery book.** Can you learn to cook from a book? Only if you have already been in a kitchen. The book tells you how much and how long. It does not make you a cook. In everything we do there are these two sides, says ["Rationalism in Politics"](#oakeshott-1947) (1947). *Technical* knowledge can be put into rules. *Practical* knowledge is there only when it is used. A pianist has it, and so does a scientist who feels which question is worth asking. It is learnt from someone who has it, by working beside them. The two are not two kinds of work. Both are in every kind, in the kitchen and in the laboratory.
 
-**Civil association** (*societas*) — persons related to one another not by a shared purpose but by shared rules. The rules specify the terms on which they conduct their separate pursuits — a language of civility, not a plan. No common enterprise binds them; what binds them is the acknowledgment of common conditions of conduct. The state, on this account, is not an enterprise with goals but a framework of rules within which individuals pursue their own goals.
+**The rationalist.** The *rationalist* thinks that only the first is knowledge. What cannot be written down is habit or prejudice, and one does better to begin afresh. In politics such a person has a book of principles. But where did the principles come from? Somebody looked at how a people had long lived, and made a summary.
 
-**Enterprise association** (*universitas*) — persons associated for a common purpose. A firm, a military unit, a campaign. The association has a goal; the members serve it; the rules are instrumental to the purpose.
-
-Oakeshott argues that the modern state has been increasingly understood as an enterprise association — a vehicle for achieving collective goals (economic growth, social justice, national greatness). This is the political form of rationalism: it treats the state as an organisation to be managed rather than a civil condition to be maintained. The alternative — civil association — is not a programme but a disposition: the recognition that the state's function is to provide the conditions of civility, not to direct life toward a substantive end.
+This is no fault of one party, he says. All are full of it. He says so even of [Hayek](/positioning/persons/h/hayek/), who wrote against planning. "A plan to resist all planning may be better than its opposite, but it belongs to the same style of politics" (quoted by [Callahan](#callahan-2009)). Nor is custom enough by itself. If rules have limits, Nardin adds, so does what is handed down.
 
 ---
 
-## Where Oakeshott stops
+## Politics
 
-The "conversation of mankind" — Oakeshott's metaphor (from the 1959 essay "[The Voice of Poetry in the Conversation of Mankind](#oakeshott-1959)") for the plurality of human understanding as a conversation among distinct voices (science, history, poetry, practice) — has been pressed on its terms of admission, as presupposing a shared cultural formation. [David Boucher](https://en.wikipedia.org/wiki/David_Boucher_(political_scientist)) and others have argued that the conversation is aestheticised — it imagines philosophy as polite exchange among educated voices, smoothing away the political and material stakes of intellectual life.
+**A ship without a harbour.** In politics we "sail a boundless and bottomless sea". There is no harbour to make for, and no ground to drop anchor. "The enterprise is to keep afloat on an even keel" ([*Political Education*](#oakeshott-1951), 1951, quoted by Tseng). Then how does anything change? By looking for what is already on its way. Women got the vote. They did not get it because somebody had proved a right that all human beings have. In nearly everything else they had already been let in, and the law no longer agreed with itself. Such a hint in how we live he calls an *intimation*.
 
-The political philosophy has been pressed from both directions. From the left: civil association as Oakeshott describes it presupposes conditions of equality that it does not itself create — if citizens enter the civil condition with radically unequal resources, the formal equality of shared rules masks a substantive inequality. From the right: Oakeshott's resistance to enterprise association sits uneasily with conservative commitments to national purpose, military strength, or cultural preservation, all of which require the state to act as an enterprise.
+To be conservative in this sense is no creed. It is to like what one has: the friend as he is, the tool one's hand is used to ([1956](#oakeshott-1956)).
+
+**Two kinds of society.** In *On Human Conduct* he sets two kinds of society side by side. One is for something. A partnership or a school has an aim, and is run for that. The other is for nothing in particular. Its members have only this in common, that they keep to the same rules. Think of all who speak one language. It does not tell them what to say. A state of this second kind he calls a *civil association*. Its laws, writes Nardin, are like the hedges in [Hobbes](/positioning/persons/h/hobbes/). They keep travellers on the road and do not tell them where to go.
+
+No real state is wholly one or the other. But it matters which way it leans. I can leave a partnership, and I cannot easily leave a state. If it is run like an enterprise, there is less and less room in it for people who do not share its aim.
+
+---
+
+## Critics
+
+**Which hints?** Should people in South Africa follow the tradition of segregation? [Stanley Benn and Richard Peters](#benn-1959) asked this in 1959. Some boats, they say, should be rocked. In Oakeshott's defence Tseng says that a tradition is no fixed rule. Those who live in it can tell in practice what is good in it from what is bad.
+
+**Why come aboard?** If the ship is going nowhere, why should anyone want to be on it? [Perry Anderson](#anderson-1992) (1992) asks this. Civil association has no purpose, so what reason has anyone to accept its laws? Clashes over right and wrong within one state, he says, are "the stuff of the political life which the dream of civil association represses". He finds in the book "a conception of politics taken from aesthetics".
 
 ---
 
 ## References
 
+- <span id="anderson-1992"></span>**[Anderson, Perry](https://en.wikipedia.org/wiki/Perry_Anderson)** (1992). [The intransigent right at the end of the century](https://www.lrb.co.uk/the-paper/v14/n18/perry-anderson/the-intransigent-right-at-the-end-of-the-century). *London Review of Books* 14(18).
+- <span id="benn-1959"></span>**Benn, Stanley I.** and [Richard S. Peters](https://en.wikipedia.org/wiki/R._S._Peters) (1959). *Social Principles and the Democratic State*. London: George Allen & Unwin.
+- <span id="callahan-2009"></span>**Callahan, Gene** (2009). [Michael Oakeshott on rationalism in politics](https://fee.org/articles/michael-oakeshott-on-rationalism-in-politics/). *The Freeman*, 20 January 2009.
+- <span id="nardin-2024"></span>**[Nardin, Terry](https://en.wikipedia.org/wiki/Terry_Nardin)** (2024). [Michael Oakeshott](https://plato.stanford.edu/entries/oakeshott/). *Stanford Encyclopedia of Philosophy*.
 - <span id="oakeshott-1933"></span>**Oakeshott, Michael** (1933). *Experience and Its Modes*. Cambridge: Cambridge University Press.
 - <span id="oakeshott-1947"></span>**Oakeshott, Michael** (1947). Rationalism in politics. *The Cambridge Journal* 1. Collected in *Rationalism in Politics and Other Essays* (1962).
+- <span id="oakeshott-1951"></span>**Oakeshott, Michael** (1951). *Political Education*. Cambridge: Bowes & Bowes. Collected in *Rationalism in Politics and Other Essays* (1962).
+- <span id="oakeshott-1956"></span>**Oakeshott, Michael** (1956). On being conservative. First published in *Rationalism in Politics and Other Essays* (1962).
 - <span id="oakeshott-1959"></span>**Oakeshott, Michael** (1959). *The Voice of Poetry in the Conversation of Mankind: An Essay*. London: Bowes & Bowes.
 - <span id="oakeshott-1962"></span>**Oakeshott, Michael** (1962). *Rationalism in Politics and Other Essays*. London: Methuen. New and expanded edition, ed. Timothy Fuller. Indianapolis: Liberty Fund, 1991.
 - <span id="oakeshott-1975"></span>**Oakeshott, Michael** (1975). *On Human Conduct*. Oxford: Clarendon Press.
-- <span id="oakeshott-1983"></span>**Oakeshott, Michael** (1983). *On History and Other Essays*. Oxford: Basil Blackwell.
-- <span id="oakeshott-1989"></span>**Oakeshott, Michael** (1989). *The Voice of Liberal Learning: Michael Oakeshott on Education*, ed. Timothy Fuller. New Haven: Yale University Press.
+- <span id="tseng-1998"></span>**Tseng, Kuo-Shiang Roy** (1998). [*Sceptical Politics and Idealistic Historiography: Michael Oakeshott as a Critic of Enlightenment Positions*](https://researchonline.lse.ac.uk/id/eprint/133462/). PhD thesis, London School of Economics and Political Science.
+
+---
+
+See also: [Political philosophy](/positioning/subjects/p/political-philosophy/)

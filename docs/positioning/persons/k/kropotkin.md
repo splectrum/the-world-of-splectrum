@@ -1,47 +1,51 @@
 ---
 layout: default
+lastmod: 2026-12-23
 title: "Peter Kropotkin (1842–1921)"
-description: "Peter Kropotkin, Russian geographer and anarchist communist, argued that mutual aid is a factor of evolution and that society can do without the state."
-lastmod: 2026-05-15
+description: "Peter Kropotkin, geographer and anarchist: mutual aid in nature and history, free agreement without government, needs above works, and critics."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Kropotkin
 
 # Peter Kropotkin (1842–1921)
 
-Peter Kropotkin, geographer, naturalist and theorist of late-nineteenth-century anarchism, was born on 9 December 1842 in Moscow, the son of Prince Aleksey Petrovich Kropotkin. He was educated at the Corps of Pages, the elite military academy in St Petersburg. From 1862 to 1867 he served as an army officer in Siberia, where he led geological and geographic expeditions in eastern Siberia, Manchuria, and the Amur region. The Siberian years gave him both his scientific formation — he worked through the Russian Geographical Society, contributing major work on the orography of Asia — and the first observations of animal cooperation in subarctic conditions that would later ground [*Mutual Aid*](#kropotkin-1902).
+[Peter Kropotkin](https://en.wikipedia.org/wiki/Peter_Kropotkin), the geographer and anarchist who saw mutual help at work in nature, was born in Moscow in 1842, a prince's son. In 1862 he went to Siberia as an officer and travelled there for five years. He studied its mountains and the traces of the ice age in Finland. In 1872 he became an anarchist among the watchmakers of the Swiss Jura. He was arrested in Russia in 1874, escaped two years later, was in prison again in France, and then lived in England for some thirty years. His books of those years are [*The Conquest of Bread*](#kropotkin-1892) (1892) and [*Mutual Aid*](#kropotkin-1902) (1902). He went back to Russia in 1917 and died there in 1921.
 
-In 1871 he refused the secretaryship of the Russian Geographical Society and renounced his aristocratic position. In 1872 he visited the Jura Federation of watchmakers in Switzerland — voluntary cooperatives whose practice reinforced the anarchism that had been forming in Siberia. Back in St Petersburg he joined the Chaikovsky Circle and was arrested in 1874, imprisoned in the Peter and Paul Fortress.
+---
 
-He escaped in 1876 and began forty-one years of exile — Switzerland until 1881, France (where he was imprisoned for nearly three years, 1883–86), then England from 1886 until 1917. In London he co-founded *Freedom*, the first English-language anarchist periodical. He returned to Russia in June 1917 after the February Revolution, declining an offered ministerial post in the Provisional Government. He became openly critical of Bolshevik centralisation after October. His autobiography is [*Memoirs of a Revolutionist*](#kropotkin-1899b) (1899). He died at Dmitrov on 8 February 1921. His Moscow funeral was the last large public anarchist demonstration in Soviet Russia.
+## Mutual aid
 
-## Physical geography and glaciation
+**What he did not find.** He had read [Darwin](/positioning/persons/d/darwin/) and looked in Siberia for the struggle for life. He found a hard one, against snow, frost and floods. But the bitter fight between animals of one kind he did not find, although he was "eagerly looking for it". The land was not crowded. It was almost empty. Once he saw fallow deer come together in tens of thousands from a huge stretch of country. They were fleeing the snow, and wanted to cross the river Amur where it is narrow. In such a land it helps to be many.
 
-Kropotkin's scientific reputation rests independently on his geographical work. His [*Investigation of the Glacial Period*](#kropotkin-1876) (1876), published by the Russian Geographical Society while he was in the Peter and Paul Fortress, was among the earliest sustained treatments of Quaternary climate and continental glaciation. The work established him as a recognised scientist — context that matters for how *Mutual Aid* was received. He was not a political pamphleteer borrowing scientific vocabulary; he was a working geographer who turned to politics.
+**The law.** In 1880 the zoologist [Karl Kessler](https://en.wikipedia.org/wiki/Karl_Kessler) had said in a lecture that beside the law of struggle there is a law of mutual aid. Kropotkin made it into a book. Darwin, he says, used the word *struggle* in two senses. Animals fight each other for food. And they struggle, often together, against cold and drought and enemies. In this second struggle those who help one another do best. As a factor of evolution, he thinks, mutual aid has "most probably" a far greater importance than the struggle of each against each.
 
-## *Mutual Aid: A Factor of Evolution* (1902)
+Pelicans fish together. They form a wide half circle facing the shore and paddle towards it, and the fish are shut in. Wolves hunt in packs. Parrots send scouts ahead before they raid a cornfield. He does not say that there is no competition. There is always some, and those who see nothing but peace in nature are as wrong as those who see nothing but war.
 
-*Mutual Aid* was [first serialised](#kropotkin-1902) in *The Nineteenth Century* (1890–96) as a reply to [Huxley](#huxley-1888)'s "The Struggle for Existence in Human Society" (1888) — a direct challenge to the reading of [Darwin](/positioning/persons/d/darwin/) that Huxley had made prominent in Britain. Huxley had defended the view that nature is a war of each against all and that human moral progress consists in fighting against this natural tendency. Kropotkin argued from his own Siberian observations that the picture was incomplete: animal populations in subarctic conditions were limited primarily by climate, not by competition for food within the species. Cooperation — mutual defence, shared resources, collective behaviour — was as much a factor in survival as struggle.
+This was aimed at [T. H. Huxley](#huxley-1888), who had written that among early humans, outside the family, the war of each against all was the normal state. "The war of each against all is not the law of nature", Kropotkin answers. "Mutual aid is as much a law of nature as mutual struggle."
 
-*"Mutual aid is as much a law of nature as mutual struggle."*
+**Not love.** My neighbour's house is on fire, and I run there with a bucket. I may not even know my neighbour. It is not love that makes me run. It is a feeling much wider and less clear, that we belong together. On this, he says, society rests.
 
-[The book](#kropotkin-1902) traces [mutual aid](/positioning/subjects/m/mutualism/) across animals, what Kropotkin called "savages" and "barbarians" (the vocabulary is of its time), medieval guilds and free cities, and contemporary life. His argument was not that nature is benign but that the emphasis on competition alone distorted what was observed: *"though there is an immense amount of warfare and extermination going on amidst various species, and especially amidst various classes of animals, there is, at the same time, as much, or perhaps even more, of mutual support, mutual aid, and mutual defence amidst animals belonging to the same species or, at least, to the same society."*
+He follows it through history: in clans and villages, in the guilds and free cities of the Middle Ages, and in the unions and lifeboat crews of his own day. States have broken up much of it, and it grows again. There is a second force too. Now and then single persons stand up against ties that have grown stiff, and this too has brought us further.
 
-Whether [*Mutual Aid*](#kropotkin-1902) is science informed by politics or politics dressed as science is itself a live question. [Stephen Jay Gould](#gould-1988)'s essay "Kropotkin Was No Crackpot" (*Natural History*, 1988) rehabilitated the work within mainstream evolutionary biology, on the historical case that [Daniel Todes](#todes-1989) set out in full in *Darwin Without Malthus* (1989): Russian biologists working in subarctic conditions had structural reasons to weight cooperation differently from British naturalists working from tropical and colonial evidence. Gould's defence is one position; older Anglophone readings ran the other way.
+---
 
-## Anarchist communism
+## Society without government
 
-Kropotkin's political programme was a distinctive synthesis: anarchism without the individualism, communism without the state. [*The Conquest of Bread*](#kropotkin-1892) (1892) set out the vision — voluntary federation, decentralised production, the abolition of wage labour, distribution according to need. He distinguished his position from Marxism by its anti-statism (the revolutionary seizure of state power would reproduce domination under a new name) and from individualist anarchism by its communist economics (production held in common, not by isolated producers). [Proudhon](/positioning/persons/p/proudhon/), whom he credited with first giving the name anarchy to a society without government, he criticised for keeping private property and payment by labour cheques. How existing states and economies dissolve into voluntary federation without a period of coercion was the standing challenge from Marxists.
+**How trains cross borders.** Who sees to it that a train can go from Madrid to St Petersburg? In Kropotkin's day there was no government over the railways of Europe. A hundred companies had built them, piece by piece. They wrote letters, met, and agreed. Their delegates did not come home with a law, but with the draft of a contract that each company could accept or turn down. A whole society could work like this, by free agreement between groups. That is what he calls [anarchism](#kropotkin-1910).
 
-[*Fields, Factories and Workshops*](#kropotkin-1899a) (1899) developed the economic dimension: integration of agriculture and industry, decentralised production, regional self-sufficiency. The book influenced the garden city movement through [Ebenezer Howard](https://en.wikipedia.org/wiki/Ebenezer_Howard) and the regional planning tradition through [Patrick Geddes](https://en.wikipedia.org/wiki/Patrick_Geddes).
+**Who brings up the coal?** In a coal mine one man works the cage, a boy gives him the signals, miners cut the coal at the bottom, and an engineer has planned it all. Which of them is needed most? One cannot say. And others built the railway to the mine and grew the bread that the miners eat. So no one can work out what each has earned. "One thing remains: to put the *needs* above the *works*." Much is already done in this way. A library does not ask what you have done before it lends you a book, and a street does not ask before it lets you walk.
 
-## The First World War
+**Head and hand.** Economists praised the division of labour. Kropotkin wanted head and hand joined, so that everyone should work with the head and with the hands, on the land and in the workshop ([*Fields, Factories and Workshops*](#kropotkin-1899a), 1899). In his [*Ethics*](#kropotkin-1922), which he did not finish, morals grow out of nature by three steps: mutual aid, justice, morality. The first is the oldest and the strongest. The last is the least sure.
 
-In 1914 Kropotkin supported the Allied cause, viewing German militarism as the greater threat to the conditions under which free societies could develop. The position was a real and consequential break with much of the international anarchist movement — [Emma Goldman](https://en.wikipedia.org/wiki/Emma_Goldman), [Errico Malatesta](https://en.wikipedia.org/wiki/Errico_Malatesta), and many others opposed it. It remained his view through the war.
+What he held against Proudhon is told on [Proudhon's page](/positioning/persons/p/proudhon/).
 
-## *Ethics* (unfinished, 1922)
+---
 
-*Ethics* was the project of his final years: a naturalistic ethics grounded in mutual aid, with sociability as the biological root of moral feeling. It was [published posthumously](#kropotkin-1922), incomplete. The work attempted to carry the argument of *Mutual Aid* — that cooperation is natural — into an account of how moral systems arise from the social instincts observable across species.
+## Critics
+
+**Gould.** The biologist [Stephen Jay Gould](#gould-1988) (1988) had thought him a crank. Then he read what [Daniel Todes](#todes-1987) (1987) had found. Many Russian naturalists doubted that nature is crowded. They worked in a wide, cold and empty country, and Darwin had worked in the tropics. Gould thinks that Kropotkin was right in the main. There are many kinds of struggle, and in some of them cooperation wins. But he sees a mistake. Selection works by what is good for single animals. Kropotkin sometimes writes as if mutual aid came about because it is good for the species. But often, Gould grants, he also shows what each animal gains by it. And whether nature is kind or cruel, Gould adds, it does not tell us how we ought to live.
+
+**Malatesta.** The anarchist [Errico Malatesta](#malatesta-1931), an old friend, wrote in 1931 that Kropotkin wanted to explain everything by one principle. He began with an idea and then looked for facts that fitted it. And if a free society comes about by a law of nature, what is left for us to do? For Malatesta it has to be won by long struggle.
 
 ---
 
@@ -49,10 +53,14 @@ In 1914 Kropotkin supported the Allied cause, viewing German militarism as the g
 
 - <span id="gould-1988"></span>**[Gould, Stephen Jay](/positioning/persons/g/gould/)** (1988). Kropotkin was no crackpot. *Natural History*.
 - <span id="huxley-1888"></span>**[Huxley, Thomas Henry](/positioning/persons/h/huxley/)** (1888). The struggle for existence: a programme. *The Nineteenth Century* 23, February 1888. Reprinted in [*The Popular Science Monthly* 32, April 1888](https://en.wikisource.org/wiki/Popular_Science_Monthly/Volume_32/April_1888/The_Struggle_for_Existence:_A_Programme); later collected as "The struggle for existence in human society".
-- <span id="kropotkin-1876"></span>**Kropotkin, Peter** (1876). *Investigation of the Glacial Period* (in Russian). St Petersburg: Imperial Russian Geographical Society.
 - <span id="kropotkin-1892"></span>**Kropotkin, Peter** (1892). *La Conquête du pain*. Paris: Tresse et Stock. English: *The Conquest of Bread*.
 - <span id="kropotkin-1899a"></span>**Kropotkin, Peter** (1899). *Fields, Factories and Workshops*. Boston: Houghton, Mifflin; London: Hutchinson.
-- <span id="kropotkin-1899b"></span>**Kropotkin, Peter** (1899). [*Memoirs of a Revolutionist*](https://archive.org/details/memoirsofrevolut02krop). Boston and New York: Houghton, Mifflin.
 - <span id="kropotkin-1902"></span>**Kropotkin, Peter** (1902). [*Mutual Aid: A Factor of Evolution*](https://archive.org/details/mutualaidfactoro1902krop). London: William Heinemann.
+- <span id="kropotkin-1910"></span>**Kropotkin, Peter** (1910). [Anarchism](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Anarchism). *Encyclopædia Britannica*, 11th edition.
 - <span id="kropotkin-1922"></span>**Kropotkin, Peter** (1922). *Etika* (in Russian), unfinished. English: [*Ethics: Origin and Development*](https://archive.org/details/ethicsoriginandd028128mbp), tr. Louis S. Friedland and Joseph R. Piroshnikoff. New York: Dial Press, 1924.
-- <span id="todes-1989"></span>**Todes, Daniel P.** (1989). *Darwin Without Malthus: The Struggle for Existence in Russian Evolutionary Thought*. New York: Oxford University Press.
+- <span id="malatesta-1931"></span>**[Malatesta, Errico](https://en.wikipedia.org/wiki/Errico_Malatesta)** (1931). [Peter Kropotkin](https://theanarchistlibrary.org/library/errico-malatesta-peter-kropotkin): recollections and criticisms.
+- <span id="todes-1987"></span>**Todes, Daniel P.** (1987). [Darwin's Malthusian metaphor and Russian evolutionary thought, 1859–1917](https://doi.org/10.1086/354551). *Isis* 78(4), 537–551.
+
+---
+
+See also: [Social Darwinism](/positioning/subjects/d/darwinism/social-darwinism/)

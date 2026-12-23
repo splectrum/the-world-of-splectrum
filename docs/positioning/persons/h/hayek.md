@@ -1,71 +1,69 @@
 ---
 layout: default
-lastmod: 2026-05-27
+lastmod: 2026-12-23
 title: "Friedrich Hayek (1899–1992)"
-description: "Austrian-British economist and political philosopher: the knowledge problem, the price mechanism, spontaneous order, and the critique of central planning."
+description: "Friedrich Hayek, economist: knowledge that nobody has whole, prices as messages, order that nobody made, planning and freedom, and critics."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Hayek
 
 # Friedrich Hayek (1899–1992)
 
-Friedrich Hayek, the economist and political philosopher of the knowledge problem and spontaneous order, was born on 8 May 1899 in Vienna, Austria-Hungary, into a family of intellectuals — his grandfather was a zoologist, his father a physician and botanist. He served in the Austro-Hungarian army on the Italian front in the last year of the First World War. He studied law and political science at the University of Vienna, with doctorates in law (1921) and political science (1923). He studied under [Friedrich von Wieser](https://en.wikipedia.org/wiki/Friedrich_von_Wieser) and was deeply influenced by [Ludwig von Mises](https://en.wikipedia.org/wiki/Ludwig_von_Mises), whose seminar on the impossibility of economic calculation under socialism shaped Hayek's central concerns.
-
-He was director of the Austrian Institute of Economic Research (1927–31). He was appointed Tooke Professor of Economic Science and Statistics at the London School of Economics (1931–50), where he became the leading intellectual opponent of [John Maynard Keynes](https://en.wikipedia.org/wiki/John_Maynard_Keynes) on questions of monetary theory, business cycles, and the role of government in the economy. The Hayek-Keynes debate of the 1930s was one of the defining intellectual contests of the century; Keynes's position prevailed in policy circles during and after the war, and Hayek's influence declined sharply in the 1940s and 1950s.
-
-[*The Road to Serfdom*](#hayek-1944) (1944) — written as a warning against the post-war drift toward planning — sold widely but was regarded by many academic economists as a political tract rather than serious scholarship. The book argued that central economic planning, even with democratic intentions, leads incrementally to totalitarianism.
-
-He was professor at the University of Chicago (1950–62), not in the economics department (which declined to appoint him) but in the Committee on Social Thought — a cross-disciplinary appointment that reflected both the breadth of his interests and the marginalisation of his economic views. He was professor at the University of Freiburg (1962–68), then the University of Salzburg (1968–77).
-
-He received the Nobel Memorial Prize in Economic Sciences (1974, shared with [Gunnar Myrdal](https://en.wikipedia.org/wiki/Gunnar_Myrdal) — whose political economy was diametrically opposed to Hayek's). The prize restored Hayek's intellectual reputation after decades of relative marginality; his work experienced a revival in the 1980s, when his critique of planning aligned with the political programmes of Thatcher and Reagan. He died on 23 March 1992 in Freiburg, Germany.
+[Friedrich Hayek](https://www.nobelprize.org/prizes/economic-sciences/1974/hayek/biographical/), the economist who asked how a society can use what no one in it knows, was born in Vienna in 1899. He took degrees in law and political science there and belonged to the circle of Ludwig von Mises. From 1931 he taught at the London School of Economics, from 1950 in Chicago, and later in Freiburg. He began with money and crises, and went on to law, politics and the mind. In 1974 he shared the Nobel Memorial Prize in economics. He died in 1992.
 
 ---
 
-## The knowledge problem and the price mechanism
+## What nobody knows
 
-["The Use of Knowledge in Society"](#hayek-1945) (1945), published in the *American Economic Review*, is Hayek's most concentrated statement of the knowledge problem. The argument:
+**The half-empty ship.** A shipper knows which steamers sail half empty. An estate agent knows what is on offer just now, and a dealer where a good is cheaper than elsewhere. None of this is in a book. Tomorrow it will no longer be true. Yet a country lives on such knowledge, says [The use of knowledge in society](#hayek-1945) (1945). It is spread over everybody, in small pieces that often do not agree. Nobody has it all, and nobody could have it, for it cannot be put into statistics. So the question is not whether there should be planning. Everybody plans. The question is who should do it: one office for all, or each for themselves with what they know. Ludwig von Mises had argued twenty-five years before that a complex economy cannot reckon without prices.
 
-The knowledge needed to allocate resources efficiently in a complex economy is not the knowledge of scientists or statisticians — not the kind that can be collected, aggregated, and processed centrally. It is the knowledge of "the particular circumstances of time and place" — what a local shipper knows about available cargo space, what a factory manager knows about the reliability of a particular supplier, what a consumer knows about their own preferences this week. This knowledge is dispersed, contextual, tacit, in the word [Polanyi](/positioning/persons/p/polanyi/) later used, and constantly changing.
+**Tin.** How do so many plans fit together? Somewhere in the world a tin mine gives out, or somebody finds a new use for tin. The price goes up. Those who use tin do not know why, and need not know. They use less, or take something else. So then does the price of what they take, and those who use that notice in their turn. Tens of thousands of people act rightly, and perhaps a handful know the reason. Prices are "a system of telecommunications". It does not work perfectly, he adds, and it works worse where prices cannot move. Nobody invented it.
 
-No central authority can possess it, because it is not the kind of knowledge that can be transmitted in statistical aggregates. The price mechanism solves the problem not by collecting the knowledge but by transmitting its consequences. When tin becomes scarcer, the price of tin rises; users of tin economise without needing to know why the price rose. The price is an information signal that compresses vast amounts of dispersed knowledge into a single number. The result is coordination without a coordinator — millions of individuals adjusting their behaviour in response to price signals, producing an outcome that no one planned and no one could have planned.
-
-The argument is not that markets are perfect — Hayek acknowledges imperfections — but that the alternative (central planning) faces an insuperable information problem. The planner must possess knowledge that is dispersed, tacit, and changing; the price mechanism transmits precisely the information the planner cannot collect. The knowledge problem is not a practical limitation of computing power but a structural feature of what knowledge is.
+**The ball game.** In his [Nobel lecture](#hayek-1974) he turns this on his own science. In a society it matters not only what the parts are, but how each is connected with the others. No one can know all that. An observer who knows the rules of a ball game can soon say which game it is and what kinds of action to expect. They cannot predict the single events. Economists can do no more. He would rather have true knowledge with gaps than exact knowledge that is false.
 
 ---
 
-## Spontaneous order
+## Order that nobody made
 
-Hayek generalises the market insight: complex social orders arise through the interaction of individuals following rules, without anyone designing the order as a whole. He distinguishes two kinds of order:
+**Paths and languages.** Language has rules, and nobody made them up. The same is true of morals, conventions and much of the law. They came about because many people acted, and none of them intended it. The Scottish thinker [Adam Ferguson](#ferguson-1767) had said so in the eighteenth century. Hayek calls such an order *spontaneous*, or grown, and sets it beside an order that is made ([*Law, Legislation and Liberty*](#hayek-1973), from 1973). The rules may even have been laid down by somebody. What comes of them, when all follow them, has not.
 
-*Taxis* (made order) — an organisation designed for a purpose. A firm, a military unit, a bureaucracy. The order is imposed; the rules are commands; the purpose is given from above.
+Those who think that everything useful in society was once designed by someone, and can be designed again and better, he calls *constructivists*. They picture a finished mind that then sets up society. But the mind itself grew up among rules that it had not chosen.
 
-*Kosmos* (grown order) — a spontaneous order that emerges from individuals following general rules. A language, a legal tradition, a market, a system of morals. No one designed English; no one planned the common law; no one invented the price system. These orders are the product of human action but not of human design — a phrase Hayek borrowed from [Adam Ferguson](#ferguson-1767) (1767). Hayek set out taxis and kosmos, the rules of just conduct and the spontaneous order of law in [*Law, Legislation and Liberty*](#hayek-1973) (1973–79).
+**How rules spread.** Why do we have these rules and not others? Groups that happened to have good ones had more children and took in people from outside. Rules also spread by imitation. Nobody needed to know what the rules were good for. This is told in [*The Fatal Conceit*](#hayek-1988) (1988), a book that its editor, W. W. Bartley, had a large hand in. That a rule has lasted does not make it good, he says there. Cockroaches have lasted too.
 
-The rules that generate spontaneous order are abstract and general — they specify what individuals may not do (do not steal, do not defraud) rather than what they must do. The order that emerges is more complex and more adaptive than any taxis could be, because it draws on the dispersed knowledge of all its participants. Hayek calls this the extended order of human cooperation — civilisation itself is a spontaneous order, one that exceeds any individual's comprehension.
+Two things are mixed here, says [Viktor Vanberg](#vanberg-1986) (1986). People may copy a rule because it serves them. Or a rule may spread because the group that has it does well. In the second case, why does each member keep it, if it costs them something and they could leave it to the others? That a rule is good for the group does not answer this. How the question goes on is told under [economic change](/positioning/subjects/e/evolution/economic-change/).
 
-**The critique of constructivist rationalism.** Hayek's sustained target: the belief that social institutions can be redesigned from first principles by rational agents who understand the system as a whole. He calls this the ["fatal conceit"](#hayek-1988) — the assumption that because the human mind created these institutions, the human mind can redesign them. Hayek's counter: we did not create them. They evolved through a process of cultural selection that preserved rules and institutions that worked, discarded those that did not, and produced an order far more complex than any individual or group could have designed. The attempt to redesign them from first principles — whether in the form of central economic planning, revolutionary politics, or comprehensive social engineering — destroys the dispersed knowledge the order embodies.
+And was the welfare state not grown as well? [Perry Anderson](#anderson-1992) (1992) asks this. It too looks like the product of evolution. To undo it one has to rebuild the state on purpose. Hayek's plan for two new chambers of parliament, says Anderson, is the very constructivism that he attacked.
 
 ---
 
-## Where Hayek stops
+## Freedom
 
-Critics have pressed on the boundaries of the price mechanism. Market failures — externalities (pollution costs borne by third parties), public goods (national defence, basic research), asymmetric information (the seller knows the car is a lemon) — are cases where the price mechanism fails to aggregate knowledge effectively, and where some form of collective action or institutional design is needed.
+**The road to serfdom.** The economy is not one part of life among others, he writes in [*The Road to Serfdom*](#hayek-1944) (1944). Whoever controls it controls the means for all our ends. If the state owns the factories and plans everything, it must decide what matters more and what less, for everybody. People do not agree on that. So it cannot be done by vote, and in the end it is done by force. Socialism, he says, needs methods "which most socialists disapprove".
 
-The normative status of spontaneous order is contested. Hayek moves between a descriptive claim (complex orders do emerge spontaneously and cannot be redesigned from first principles) and a normative claim (therefore we should not interfere with them). The gap between "this order emerged" and "this order is good" has been pressed by critics across the political spectrum.
+What was he warning against? John Maynard Keynes read him to say that whoever plans a little is on the way down. He agreed with most of the book. You admit that a line has to be drawn somewhere, he [wrote](#keynes-1944) to Hayek, and you do not tell us where. The historian [Bruce Caldwell](#caldwell-2011) (2011) reads the book otherwise. It was aimed at a state that owns the means of production. Hayek had said so himself in 1956. What he had against the welfare state came in later books.
 
-Hayek's ["Why I Am Not a Conservative"](#hayek-1960) (postscript to [*The Constitution of Liberty*](#hayek-1960), 1960) distinguished his classical liberalism from Burkean conservatism. Critics argue the distinction is narrower than he claimed: his defence of evolved institutions, his suspicion of rational redesign, and his argument that the extended order exceeds individual comprehension share more with conservative thought than the essay acknowledges.
+**No conservative.** He is often counted among the conservatives. He did not agree ([*The Constitution of Liberty*](#hayek-1960), 1960). They too honour what has grown, he says, but only what grew in the past. They are afraid of what is growing now. A liberal lets things change, even without knowing where it leads.
+
+**Is it just?** In a market some get much and others little. Is that unjust? Only what somebody does can be unjust, Hayek holds, and here nobody has dealt out the shares. In principle he accepted a minimum income. [Amartya Sen](/positioning/persons/s/sen/) does not agree that one should ask only about conduct. Even where a market works perfectly, what comes out of it need not be just, as the [*Stanford Encyclopedia*](#schmidtz-2025) reports him.
 
 ---
 
 ## References
 
+- <span id="anderson-1992"></span>**[Anderson, Perry](https://en.wikipedia.org/wiki/Perry_Anderson)** (1992). [The intransigent right at the end of the century](https://www.lrb.co.uk/the-paper/v14/n18/perry-anderson/the-intransigent-right-at-the-end-of-the-century). *London Review of Books* 14(18).
+- <span id="caldwell-2011"></span>**[Caldwell, Bruce](https://en.wikipedia.org/wiki/Bruce_Caldwell_%28economist%29)** (2011). [Hayek on socialism and on the welfare state](https://doi.org/10.2753/0577-5132540105). *Challenge* 54(1): 82–97.
 - <span id="ferguson-1767"></span>**[Ferguson, Adam](https://en.wikipedia.org/wiki/Adam_Ferguson)** (1767). [*An Essay on the History of Civil Society*](https://archive.org/details/bim_eighteenth-century_an-essay-on-the-history-_ferguson-adam_1767). Edinburgh: A. Kincaid and J. Bell; London: A. Millar and T. Cadell.
 - <span id="hayek-1944"></span>**Hayek, Friedrich A.** (1944). *The Road to Serfdom*. London: Routledge.
 - <span id="hayek-1945"></span>**Hayek, Friedrich A.** (1945). [The use of knowledge in society](https://www.econlib.org/library/Essays/hykKnw.html). *American Economic Review* 35(4): 519–530.
 - <span id="hayek-1960"></span>**Hayek, Friedrich A.** (1960). *The Constitution of Liberty*. Chicago: University of Chicago Press.
 - <span id="hayek-1973"></span>**Hayek, Friedrich A.** (1973–79). *Law, Legislation and Liberty*, 3 vols. Chicago: University of Chicago Press.
+- <span id="hayek-1974"></span>**Hayek, Friedrich A.** (1974). [The pretence of knowledge](https://www.nobelprize.org/prizes/economic-sciences/1974/hayek/lecture/). Nobel Memorial Lecture, 11 December 1974.
 - <span id="hayek-1988"></span>**Hayek, Friedrich A.** (1988). *The Fatal Conceit: The Errors of Socialism*, ed. W. W. Bartley III. London: Routledge.
+- <span id="keynes-1944"></span>**[Keynes, John Maynard](https://en.wikipedia.org/wiki/John_Maynard_Keynes)** (1944). [Letter to Hayek, 28 June 1944](https://en.wikiquote.org/wiki/John_Maynard_Keynes_and_Friedrich_Hayek).
+- <span id="schmidtz-2025"></span>**[Schmidtz, David](https://en.wikipedia.org/wiki/David_Schmidtz)** and [Peter Boettke](https://en.wikipedia.org/wiki/Peter_Boettke) (2025). [Friedrich Hayek](https://plato.stanford.edu/entries/friedrich-hayek/). *Stanford Encyclopedia of Philosophy*.
+- <span id="vanberg-1986"></span>**Vanberg, Viktor** (1986). [Spontaneous market order and social rules: a critical examination of F. A. Hayek's theory of cultural evolution](https://doi.org/10.1017/s0266267100000808). *Economics and Philosophy* 2(1): 75–100.
 
 ---
 
-See also: [Evolution](/positioning/subjects/e/evolution/) · [Economic and Institutional Change](/positioning/subjects/e/evolution/economic-change/) · [Emergence](/positioning/subjects/e/emergence/) · [Emergence Under Other Names](/positioning/subjects/e/emergence/under-other-names/)
+See also: [Economic and institutional change](/positioning/subjects/e/evolution/economic-change/)

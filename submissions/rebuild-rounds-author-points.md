@@ -38,3 +38,8 @@ Lines on seed, ring and glossary pages that a rebuilt person page and its source
 **For the person pages**
 
 18. **Hume** (batch six): should the page mention the racist footnote in "Of National Characters"? Until Jules says otherwise it stays off, under the rule of ideas first.
+
+**From batch six**
+
+19. **`core-values.md`** (l.56), with point 11: Sandel accepts "communitarian" only in part. In his preface of 1998 he rejects the idea that rights should rest on whatever values a community holds. "Unencumbered self" is his own phrase, also as "the encumbered self".
+20. **`core-values.md`** (l.80): Castoriadis, psyche and society "held as two poles of one capacity". He stresses that neither can be reduced to the other. The rest of the entry stands.

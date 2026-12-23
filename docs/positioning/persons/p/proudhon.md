@@ -1,44 +1,69 @@
 ---
 layout: default
+lastmod: 2026-12-23
 title: "Pierre-Joseph Proudhon (1809–1865)"
-description: "French social theorist (1809–1865), the first writer to call himself an anarchist; developed mutualism and federalism as forms of order built from below."
-lastmod: 2026-05-15
+description: "Pierre-Joseph Proudhon, anarchist and thinker on property: property and possession, collective force, mutual exchange, and federation."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Proudhon
 
 # Pierre-Joseph Proudhon (1809–1865)
 
-Pierre-Joseph Proudhon, the French social theorist of mutualism and federalism, was born in Besançon in the Franche-Comté in 1809, the eldest son of a cooper-brewer and a cook. The family was poor; he left school early and apprenticed as a printer, taking the trade as his entry into the world of letters. He taught himself Latin, Greek, and Hebrew, often setting type for the theological works he was reading. A scholarship from the Académie de Besançon in 1838 let him move to Paris. [*Qu'est-ce que la propriété?*](#proudhon-1840) (*What is Property?*) appeared in 1840 and made his name immediately, both as a target for the authorities and as a presence in the wider socialist current. He was the first writer to adopt the word *anarchist* as a positive self-description. He was elected to the National Assembly in the revolution of 1848, attempted to launch a People's Bank for free credit and labour exchange in early 1849, and was sentenced the same year to three years at Sainte-Pélagie prison for press offences against Louis-Napoleon. He continued to write from his cell and married Euphrasie Piégard there. A further conviction in 1858 over [*De la justice dans la Révolution et dans l'Église*](#proudhon-1858) sent him into exile in Brussels until 1862. [*Du principe fédératif*](#proudhon-1863) appeared in 1863. He died at Passy in 1865, still writing; [*De la capacité politique des classes ouvrières*](#proudhon-1865) was published posthumously.
+[Pierre-Joseph Proudhon](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Proudhon,_Pierre_Joseph), the first person known to have called himself an anarchist, was born in Besançon in 1809, a cooper's son. He had to leave school for want of money and became a printer. In 1838 a grant took him to Paris, where he wrote [*What Is Property?*](#proudhon-1840) (1840). After the revolution of 1848 he sat in the National Assembly. The next year he was sent to prison for articles against Louis Bonaparte, and went on writing there. A later book drove him to Brussels for some years. He died near Paris in January 1865.
 
-## "What is property?"
+---
 
-The [1840 book](#proudhon-1840) opens with one slogan and continues with two more: *la propriété, c'est le vol*, but also *la propriété, c'est l'impossible* and, in later work, *la propriété, c'est la liberté*. The apparent contradictions are deliberate. Proudhon's argument is that *property* names not a single thing but a relation, and that the same word covers two opposed forms. The exploitative form — the right to draw revenue from the labour of others through rent, interest, or profit on capital one does not personally use — he called *property* and treated as theft. The form he called *possession* — the right to occupy, use, and dispose of what one personally works — he treated as the basis of liberty. The slogan, in his hands, is a critique of the first form to defend the second, not an attack on personal holdings as such.
+## Property
 
-## Mutualism
+**Theft.** "Property is theft": this is what the book of 1840 is known for. He did not mean that nobody may have a house or a coat. He attacks one thing, the right to an income from what others use. The farmer works the land, and the owner, who does nothing, takes rent. *Possession* is something else. It is the use of what one lives in or works with. He takes Cicero's example. In a theatre the seats belong to all, and yet I call the one I sit in mine. I possess it as long as I sit there. I do not own it.
 
-The constructive economics that followed from this distinction Proudhon called [*mutualism*](/positioning/subjects/m/mutualism/). Production would be carried by individual workers and voluntary associations of producers, with goods and services exchanged at cost in labour-time rather than at market prices set by the return on capital. Credit would be provided by a *banque du peuple* lending at administrative cost rather than interest, dissolving the rentier function of finance. Proudhon launched such a bank in early 1849; it had several thousand subscribers when his imprisonment closed it down within months. Mutualism in his hands stayed close to the artisanal and small-producer world he knew best — the workshop and the *établissement* rather than the factory.
+**Two hundred soldiers.** Two hundred grenadiers set the obelisk of Luxor upright in a few hours. Could one man have done it in two hundred days? He could not have done it at all. Working together they had a force that none of them has alone. The employer pays each man for his day. For the force that comes of their being together he pays nobody, and he keeps it. This *collective force* is owed to all of them.
 
-## Federalism
+**Property is freedom.** A few years later he wrote that too. In his [*System of Economic Contradictions*](#proudhon-1846) (1846) every economic idea has a good side and a bad one. Property lets some live on the work of others. It also makes a person stronger, more careful and more persevering, and holds the family together. Both can be shown equally well, he [said](#proudhon-1849), and stand side by side.
 
-The political form Proudhon thought matched mutualism was federation. [*Du principe fédératif*](#proudhon-1863) (1863) argued that sovereignty should be distributed, not concentrated: communes, workers' associations, and regional bodies entering into contractual relations with one another in place of subordination to a single central authority. He rejected both the centralised state and the revolutionary seizure of state power as solutions, on the grounds that either preserved the relation of command he wanted to dissolve. The vocabulary he reached for — *contract* in place of *law*, *federation* in place of *sovereignty* — was deliberate. Proudhon's direct influence runs through twentieth-century federalist thought from Denis de Rougemont onward.
+---
 
-## Proudhon and Marx
+## Order without government
 
-[Karl Marx](#marx-1847)'s *Misère de la philosophie* (*The Poverty of Philosophy*, 1847) was a polemic against Proudhon's [*Système des contradictions économiques, ou Philosophie de la misère*](#proudhon-1846) of the previous year, and the dispute marked a lasting break. The two had met in Paris in 1844 and corresponded briefly; the break was both theoretical — over [Hegel](/positioning/persons/h/hegel/), value, and dialectic — and strategic, over revolutionary politics versus mutualist construction. Within the International Working Men's Association, founded in 1864, the Proudhonist current was initially dominant among the French and Belgian sections. The split at The Hague in 1872, when Marx's faction expelled Mikhail Bakunin and the federalist wing, marks the moment when the Marxian line displaced the Proudhonian in the workers' movement, though the Proudhonian tradition continued through Bakunin, [Peter Kropotkin](/positioning/persons/k/kropotkin/), and the French syndicalist movement and the Charter of Amiens (1906). Mutualism, as Proudhon developed it, did not extend its analysis into the industrial scale that came to dominate the second half of the century — a gap Marx attacked directly, and that later anarchist communism, in Kropotkin's hands, would attempt to fill. Proudhon's insistence that property is a relation rather than a thing, that political authority and economic exploitation share a single structure of command, and that the alternative is to be built by association rather than seized by revolution, became durable points of reference in libertarian socialism and in the broader anarchist current.
+**An anarchist.** "What are you, then?", someone asks him in the book of 1840. "I am an anarchist." He adds that he is a firm friend of order. He does not think that order comes from being governed. In [*General Idea of the Revolution*](#proudhon-1851) (1851) he says what is to take the place of government. In place of laws there will be contracts, and in place of political powers economic ones.
 
-## Views on women and on Jews
+**One for one.** The rule for such contracts is *mutuality*: "service for service, product for product, loan for loan, insurance for insurance, credit for credit" ([1865](#proudhon-1865)). It is the old rule of an eye for an eye, he says, turned to the good. He tried it out. In 1849 he founded a People's Bank, in which people could exchange what they made, and borrow without interest. Some 37,000 joined. Before it could open he was sentenced to prison. He closed it and paid the money back. How others took up the idea is told under [mutualism](/positioning/subjects/m/mutualism/).
 
-Proudhon's writing on women, gathered most pointedly in the posthumous [*La Pornocratie ou les femmes dans les temps modernes*](#proudhon-1875), defended a strictly subordinate role for women within the household and against participation in public life. The position drew sharp criticism in his own time from figures such as Jenny d'Héricourt and Juliette Adam, and it sits in tension with the egalitarian thrust of the rest of his programme. His private *Carnets*, published only in the twentieth century, contain antisemitic passages of considerable vehemence.
+**Railways.** Is this only for craftsmen and small farmers? One man cannot run a railway. Proudhon would leave it neither to rich owners nor to the state. "A railroad, a mine, a factory, a ship, are to the workers who use them what a hive is to the bees." They should belong to the company of all who work there, down to the apprentice. Everyone has a share. Those in charge are elected, and pay goes by skill and responsibility.
+
+**Federation.** Late in life he turned to states ([*The Principle of Federation*](#proudhon-1863), 1863). Families, towns and countries make a pact with one another. They bind themselves to certain tasks, equally on all sides, and keep the rest in their own hands. He saw it as the same idea in politics that mutuality is in the economy.
+
+**What a thing is.** He set out a view of everything there is in [*The Philosophy of Progress*](#proudhon-1853) (1853). "Everything that exists is grouped; everything that forms a group is one." The more parts a group has, and the more ties between them, the more real it is. "Apart from the group there are only abstractions and phantoms." A society too is a being of its own. It is made up of the ties between its members.
+
+**A slow fire.** In 1846 [Marx](/positioning/persons/m/marx/) invited him to join in an exchange of letters among socialists. He [accepted](#proudhon-1846b), with a warning. Let us not make ourselves the leaders of a new intolerance, he wrote. To reform society by force would be a contradiction. He would rather burn property by a slow fire than give it new strength by a massacre of the owners.
+
+---
+
+## Critics
+
+**Marx.** Fair exchange between single workers belongs to the small workshops of the past, Marx [answered](#marx-1847) in 1847. With large industry one has either its misery and disorder or another way of producing altogether. And in [1865](#marx-1865) he wrote that Proudhon had put the question so badly that it could not be answered. What property is cannot be found by looking at it as a matter of law and will. One has to look at how people stand to each other when they produce. To want to change society by loans without interest was, he wrote, a "petty-bourgeois fantasy".
+
+**Kropotkin.** In common work nobody can say how much is due to whom, [Peter Kropotkin](#kropotkin-1892) held (1892), so it cannot be paid by the hour or by skill. He thinks that Proudhon hated private property from the bottom of his heart, and kept it because he believed it necessary to protect people against the state.
+
+**D'Héricourt.** Proudhon did not count women among the equals who make contracts. In the family, he held, there is authority. [Jenny d'Héricourt](#hericourt-1860) (1860) took him at his word. He had written that nothing by which persons differ makes them different kinds of being. And he had called whoever has conscience, reason and freedom, and works, a sacred person. Then let him prove that women have none of these, or respect them.
 
 ---
 
 ## References
 
+- <span id="hericourt-1860"></span>**[d'Héricourt, Jenny](https://en.wikipedia.org/wiki/Jenny_d%27H%C3%A9ricourt)** (1860). *La femme affranchie*. English: [*A Woman's Philosophy of Woman*](https://archive.org/details/awomansphilosop00hrgoog). New York: Carleton, 1864.
+- <span id="kropotkin-1892"></span>**[Kropotkin, Peter](/positioning/persons/k/kropotkin/)** (1892). *La Conquête du pain*. Paris: Tresse et Stock. English: [*The Conquest of Bread*](https://www.gutenberg.org/ebooks/23428).
 - <span id="marx-1847"></span>**[Marx, Karl](/positioning/persons/m/marx/)** (1847). [*Misère de la philosophie: Réponse à la Philosophie de la misère de M. Proudhon*](https://archive.org/details/bub_gb_eCRQAAAAcAAJ). Paris: A. Frank; Brussels: C. G. Vogler. English: *The Poverty of Philosophy*.
+- <span id="marx-1865"></span>**[Marx, Karl](/positioning/persons/m/marx/)** (1865). [Letter to J. B. Schweitzer on Proudhon](https://www.marxists.org/archive/marx/works/1865/letters/65_01_24.htm), 24 January.
 - <span id="proudhon-1840"></span>**Proudhon, Pierre-Joseph** (1840). *Qu'est-ce que la propriété? ou Recherches sur le principe du droit et du gouvernement*. English: [*What is Property? An Inquiry into the Principle of Right and of Government*](https://www.gutenberg.org/ebooks/360).
 - <span id="proudhon-1846"></span>**Proudhon, Pierre-Joseph** (1846). *Système des contradictions économiques, ou Philosophie de la misère*. English: [*System of Economical Contradictions; or, The Philosophy of Misery*](https://www.gutenberg.org/ebooks/444).
-- <span id="proudhon-1858"></span>**Proudhon, Pierre-Joseph** (1858). [*De la justice dans la Révolution et dans l'Église*](https://archive.org/details/bub_gb_z4fv6v5Y9ZoC). Paris: Garnier frères.
+- <span id="proudhon-1846b"></span>**Proudhon, Pierre-Joseph** (1846). [Letter to Marx](https://www.marxists.org/reference/subject/economics/proudhon/letters/46_05_17.htm), 17 May.
+- <span id="proudhon-1849"></span>**Proudhon, Pierre-Joseph** (1849). [*Les Confessions d'un révolutionnaire*](https://archive.org/details/bub_gb_N3G3qe9GiBAC). Quoted from the edition of 1851.
+- <span id="proudhon-1851"></span>**Proudhon, Pierre-Joseph** (1851). *Idée générale de la révolution au XIXe siècle*. English: [*General Idea of the Revolution in the Nineteenth Century*](https://theanarchistlibrary.org/library/pierre-joseph-proudhon-the-general-idea-of-the-revolution-in-the-19th-century), tr. John Beverley Robinson.
+- <span id="proudhon-1853"></span>**Proudhon, Pierre-Joseph** (1853). *Philosophie du progrès*. English: [*The Philosophy of Progress*](https://theanarchistlibrary.org/library/pierre-joseph-proudhon-the-philosophy-of-progress), tr. Shawn P. Wilbur.
 - <span id="proudhon-1863"></span>**Proudhon, Pierre-Joseph** (1863). *Du principe fédératif et de la nécessité de reconstituer le parti de la Révolution*. Linked: [the Bossard edition](https://archive.org/details/duprincipefd00prou), Paris, 1921.
 - <span id="proudhon-1865"></span>**Proudhon, Pierre-Joseph** (1865). [*De la capacité politique des classes ouvrières*](https://archive.org/details/bub_gb_jy0x8gwYtFQC). Paris: E. Dentu.
-- <span id="proudhon-1875"></span>**Proudhon, Pierre-Joseph** (1875). [*La pornocratie, ou Les femmes dans les temps modernes*](https://archive.org/details/lapornocratieoul00prouuoft). Paris: A. Lacroix.
+
+---
+
+See also: [Political philosophy](/positioning/subjects/p/political-philosophy/)

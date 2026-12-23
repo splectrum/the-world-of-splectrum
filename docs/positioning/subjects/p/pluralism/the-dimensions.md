@@ -45,7 +45,7 @@ Each dimension below reaches "many, none privileged" from its own concerns — m
 
 **[Hannah Arendt](/positioning/persons/a/arendt/)** — plurality as the human condition. Action is possible only because we are many, each unique. The "web of relationships" that action creates is irreducible to any single will or plan. Politics exists because plurality exists.
 
-**[Robert Dahl](/positioning/persons/d/dahl/)** and **[Harold Laski](/positioning/persons/l/laski/)** — against absolute sovereignty. Power dispersed among groups, none dominant in all domains. The state is one association among many, not the container of all authority. The political question this opens — how the many are held together at all — has its own territory in [The one and the many](/positioning/subjects/p/political-philosophy/the-one-and-the-many/).
+**[Robert Dahl](/positioning/persons/d/dahl/)** and **[Harold Laski](/positioning/persons/l/laski/)** — two different claims. For Dahl, power in a democracy is dispersed among groups, none dominant in all domains. For the early Laski, the state is one association among many and must earn its claim to obedience. The political question this opens — how the many are held together at all — has its own territory in [The one and the many](/positioning/subjects/p/political-philosophy/the-one-and-the-many/).
 
 ## Adjacent relational moves
 

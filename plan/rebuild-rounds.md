@@ -14,8 +14,6 @@ Page rebuilds for the pages the review of 2026-12-24 rates substantial. Jules (2
 
 | Batch | Topic | Pages |
 |---|---|---|
-| 5 | Genetics, ecology and human evolution | mendel, morgan, kimura, ohta, bateson-w, huxley-j, galton, pearson, crick, macarthur, moffett, cosmides |
-| 6 | Political philosophy | locke, hobbes, hume, hutcheson, proudhon, kropotkin, laski, hayek, oakeshott, sandel, cohen, castoriadis |
 | 7 | Physics | boltzmann, maxwell, loschmidt, planck, bohr, heisenberg, pauli, bell, bohm, eddington, wheeler, penrose |
 | 8 | Systems and cybernetics | ashby, bertalanffy, wiener, von-foerster, bateson, maturana, varela, prigogine, anderson, gell-mann, holland, kauffman |
 | 9 | Complexity | bak, barabasi, langton, lorenz, mitchell, axelrod, arthur, schelling, holling, ostrom, wolfram, zenil |

@@ -15,7 +15,7 @@ The deflationary stance holds that the trouble with metaphysics is not that its 
 
 ## Hume's fork
 
-[Hume](/positioning/persons/h/hume/) drew the first sharp line. Every object of inquiry is either a *relation of ideas* — mathematics, the analytic, true by definition — or a *matter of fact*, established only by experience. The central notions of traditional metaphysics fit neither slot cleanly: the necessary connection in causation, the substance underlying qualities, the enduring self behind the bundle of perceptions. Examined, each dissolves into habit, custom, or the mind's own projections. The famous closing instruction — commit any volume containing neither abstract reasoning about quantity nor experimental reasoning about fact to the flames — set the template: not the refutation of a metaphysical claim but the denial that it says anything determinate to refute.
+[Hume](/positioning/persons/h/hume/) drew the first sharp line. Every object of inquiry is either a *relation of ideas* — mathematics above all, found by thought alone — or a *matter of fact*, established only by experience. The central notions of traditional metaphysics fit neither slot cleanly: the necessary connection in causation, the substance underlying qualities, the enduring self behind the bundle of perceptions. Examined, each dissolves into habit, custom, or the mind's own projections. The famous closing instruction — commit any volume containing neither abstract reasoning about quantity nor experimental reasoning about fact to the flames — set the template: not the refutation of a metaphysical claim but the denial that it says anything determinate to refute.
 
 ## The elimination of metaphysics
 

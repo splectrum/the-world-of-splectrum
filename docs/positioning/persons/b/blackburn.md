@@ -44,7 +44,7 @@ The companion worry is *creeping minimalism*. To earn back moral truth, knowledg
 - <span id="blackburn-1999"></span>**Blackburn, Simon** (1999). *Think: A Compelling Introduction to Philosophy*. Oxford: Oxford University Press.
 - <span id="blackburn-2001"></span>**Blackburn, Simon** (2001). *Being Good: A Short Introduction to Ethics*. Oxford: Oxford University Press.
 - <span id="blackburn-2004"></span>**Blackburn, Simon** (2004). *Lust*. New York: Oxford University Press.
-- <span id="hume-1751"></span>**[Hume, David](/positioning/persons/h/hume/)** (1751). *An Enquiry Concerning the Principles of Morals*. London: A. Millar. Quoted from the 1777 edition, Appendix I, [Project Gutenberg](https://www.gutenberg.org/ebooks/4320).
+- <span id="hume-1751"></span>**[Hume, David](/positioning/persons/h/hume/)** (1751). *An Enquiry Concerning the Principles of Morals*. London: A. Millar. Linked: the 1777 edition, [Project Gutenberg](https://www.gutenberg.org/ebooks/4320).
 
 ---
 

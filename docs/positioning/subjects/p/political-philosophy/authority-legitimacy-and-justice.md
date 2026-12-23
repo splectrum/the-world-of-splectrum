@@ -33,7 +33,7 @@ Against both stands the realist and Schmittian challenge. [Carl Schmitt](https:/
 
 ## References
 
-- <span id="hobbes-1651"></span>**[Hobbes, Thomas](/positioning/persons/h/hobbes/)** (1651). [*Leviathan, or The Matter, Forme, & Power of a Common-Wealth Ecclesiasticall and Civill*](https://archive.org/details/leviathanormatte00hobb_3). London: Andrew Crooke.
+- <span id="hobbes-1651"></span>**[Hobbes, Thomas](/positioning/persons/h/hobbes/)** (1651). [*Leviathan, or The Matter, Forme, & Power of a Common-Wealth Ecclesiasticall and Civill*](https://archive.org/details/leviathanormatte00hobb_3). London: Andrew Crooke. Quoted by chapter, in modern spelling, from [Project Gutenberg](https://www.gutenberg.org/ebooks/3207).
 - <span id="locke-1689b"></span>**[Locke, John](/positioning/persons/l/locke/)** (1689). [*Two Treatises of Government*](https://archive.org/details/twotreatisesofgo00lock_1). London: Awnsham Churchill (title page dated 1690).
 - <span id="mack-2026"></span>**[Mack, Eric](https://en.wikipedia.org/wiki/Eric_Mack)** (2026). [Robert Nozick's political philosophy](https://plato.stanford.edu/entries/nozick-political/). *Stanford Encyclopedia of Philosophy* (first published 22 June 2014; substantive revision 3 June 2026).
 - <span id="nozick-1974"></span>**[Nozick, Robert](https://en.wikipedia.org/wiki/Robert_Nozick)** (1974). *Anarchy, State, and Utopia*. New York: Basic Books.
