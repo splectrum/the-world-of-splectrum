@@ -34,7 +34,7 @@ Chemical evolution also meets physics. The far-from-equilibrium thermodynamics o
 - <span id="eigen-1971"></span>**[Eigen, Manfred](/positioning/persons/e/eigen/)** (1971). [Selforganization of matter and the evolution of biological macromolecules](https://doi.org/10.1007/BF00623322). *Die Naturwissenschaften* 58(10): 465–523.
 - <span id="haldane-1929"></span>**[Haldane, J. B. S.](/positioning/persons/h/haldane/)** (1929). The origin of life. *The Rationalist Annual* 148: 3–10.
 - <span id="miller-1953"></span>**[Miller, Stanley L.](https://en.wikipedia.org/wiki/Stanley_Miller)** (1953). [A production of amino acids under possible primitive earth conditions](https://doi.org/10.1126/science.117.3046.528). *Science* 117(3046): 528–529.
-- <span id="oparin-1924"></span>**[Oparin, A. I.](/positioning/persons/o/oparin/)** (1924). *Proiskhozhdenie zhizni*. Moscow: Moskovskii Rabochii. Quoted from "The origin of life", tr. Ann Synge, in [J. D. Bernal](https://en.wikipedia.org/wiki/J._D._Bernal), [*The Origin of Life*](https://archive.org/details/originoflife00bern). Cleveland: World Publishing, 1967, from the search text of the lending copy.
+- <span id="oparin-1924"></span>**[Oparin, A. I.](/positioning/persons/o/oparin/)** (1924). *Proiskhozhdenie zhizni*. Moscow: Moskovskii Rabochii. English: "The origin of life", tr. Ann Synge, in [J. D. Bernal](https://en.wikipedia.org/wiki/J._D._Bernal), [*The Origin of Life*](https://archive.org/details/originoflife00bern). Cleveland: World Publishing, 1967.
 
 ---
 

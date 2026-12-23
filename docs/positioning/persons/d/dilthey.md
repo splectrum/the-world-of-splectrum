@@ -62,7 +62,7 @@ The step his successors took was to deny that understanding is a method at all. 
 - <span id="dilthey-1910"></span>**Dilthey, Wilhelm** (1910). *Der Aufbau der geschichtlichen Welt in den Geisteswissenschaften*. Berlin: Verlag der Königlichen Akademie der Wissenschaften. English: *The Formation of the Historical World in the Human Sciences*.
 - <span id="ebbinghaus-1896"></span>**[Ebbinghaus, Hermann](https://en.wikipedia.org/wiki/Hermann_Ebbinghaus)** (1896). Über erklärende und beschreibende Psychologie. *Zeitschrift für Psychologie und Physiologie der Sinnesorgane* 9: 161–205.
 - <span id="heidegger-1927"></span>**[Heidegger, Martin](/positioning/persons/h/heidegger/)** (1927). *Sein und Zeit*. Halle: Max Niemeyer. Quoted from *Being and Time*, tr. John Macquarrie and Edward Robinson. London: SCM Press, 1962.
-- <span id="husserl-1911"></span>**[Husserl, Edmund](/positioning/persons/h/husserl/)** (1911). Philosophie als strenge Wissenschaft. *Logos* 1: 289–341. English: "Philosophy as Rigorous Science".
+- <span id="husserl-1911"></span>**[Husserl, Edmund](/positioning/persons/h/husserl/)** (1911). Philosophie als strenge Wissenschaft. *Logos* 1: 289–341. English: "Philosophy as Rigorous Science", tr. Quentin Lauer, in *Phenomenology and the Crisis of Philosophy*. New York: Harper & Row, 1965.
 
 ---
 

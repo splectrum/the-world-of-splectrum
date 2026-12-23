@@ -28,4 +28,4 @@ English without a named translator is rendered from the original.
 ## References
 
 - <span id="diogenes-laertius-1925a"></span>**[Diogenes Laërtius](https://en.wikipedia.org/wiki/Diogenes_La%C3%ABrtius)**. [*Lives of Eminent Philosophers*](https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_I), I.1–3 (Prologue). Trans. [R. D. Hicks](https://en.wikipedia.org/wiki/Robert_Drew_Hicks), vol. 1, Loeb Classical Library, 1925.
-- <span id="halbfass-1988"></span>**[Halbfass, Wilhelm](https://en.wikipedia.org/wiki/Wilhelm_Halbfass)** (1988). *India and Europe: An Essay in Understanding*.
+- <span id="halbfass-1988"></span>**[Halbfass, Wilhelm](https://en.wikipedia.org/wiki/Wilhelm_Halbfass)** (1988). *India and Europe: An Essay in Understanding*. Albany: State University of New York Press.

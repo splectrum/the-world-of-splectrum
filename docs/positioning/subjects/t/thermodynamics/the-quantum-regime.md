@@ -54,7 +54,7 @@ Underneath all of this sits an unresolved foundational problem: quantum mechanic
 - <span id="rigol-2008"></span>**Rigol, Marcos**, Vanja Dunjko and Maxim Olshanii (2008). [Thermalization and its mechanism for generic isolated quantum systems](https://doi.org/10.1038/nature06838). *Nature* 452(7189): 854–858.
 - <span id="srednicki-1994"></span>**Srednicki, Mark** (1994). [Chaos and quantum thermalization](https://doi.org/10.1103/PhysRevE.50.888). *Physical Review E* 50(2): 888–901.
 - <span id="vinjanampathy-2016"></span>**Vinjanampathy, Sai** and Janet Anders (2016). [Quantum thermodynamics](https://doi.org/10.1080/00107514.2016.1201896). *Contemporary Physics* 57(4): 545–579.
-- <span id="zurek-2003"></span>**[Zurek, Wojciech H.](/positioning/persons/z/zurek/)** (2003). [Decoherence, einselection, and the quantum origins of the classical](https://doi.org/10.1103/RevModPhys.75.715). *Reviews of Modern Physics* 75(3): 715–775. Quoted from the [arXiv version](https://arxiv.org/abs/quant-ph/0105127v3).
+- <span id="zurek-2003"></span>**[Zurek, Wojciech H.](/positioning/persons/z/zurek/)** (2003). [Decoherence, einselection, and the quantum origins of the classical](https://doi.org/10.1103/RevModPhys.75.715). *Reviews of Modern Physics* 75(3): 715–775.
 
 ---
 

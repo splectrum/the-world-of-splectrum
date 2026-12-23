@@ -50,7 +50,7 @@ The "woman" whose situation *The Second Sex* analyses is drawn substantially fro
 - <span id="beauvoir-1958"></span>**Beauvoir, Simone de** (1958). *Mémoires d'une jeune fille rangée*. Paris: Gallimard. English: *Memoirs of a Dutiful Daughter*, tr. James Kirkup. Cleveland: World Publishing, 1959.
 - <span id="beauvoir-1970"></span>**Beauvoir, Simone de** (1970). *La Vieillesse*. Paris: Gallimard. English: *The Coming of Age*, tr. Patrick O'Brian. New York: Putnam, 1972.
 - <span id="levinas-1947"></span>**[Levinas, Emmanuel](/positioning/persons/l/levinas/)** (1947). "Le temps et l'autre". In Jean Wahl (ed.), *Le Choix, le Monde, l'Existence*. Grenoble and Paris: Arthaud. English: *Time and the Other*, tr. Richard A. Cohen. Pittsburgh: Duquesne University Press, 1987.
-- <span id="sartre-1943"></span>**[Sartre, Jean-Paul](/positioning/persons/s/sartre/)** (1943). *L'Être et le néant*. Paris: Gallimard. English: *Being and Nothingness*, tr. Hazel E. Barnes. New York: Philosophical Library, 1956.
+- <span id="sartre-1943"></span>**[Sartre, Jean-Paul](/positioning/persons/s/sartre/)** (1943). *L'Être et le néant*. Paris: Gallimard. English: *Being and Nothingness*, tr. [Hazel E. Barnes](https://en.wikipedia.org/wiki/Hazel_Barnes). New York: Philosophical Library, 1956.
 
 ---
 

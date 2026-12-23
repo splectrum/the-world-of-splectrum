@@ -25,7 +25,7 @@ China entered the question through the Jesuit missionaries. In 1687 four fathers
 
 - <span id="brucker-1742"></span>**[Brucker, Johann Jakob](https://en.wikipedia.org/wiki/Johann_Jakob_Brucker)** (1742–44). *Historia critica philosophiae*. Leipzig.
 - <span id="diogenes-laertius-1925a"></span>**[Diogenes Laërtius](https://en.wikipedia.org/wiki/Diogenes_La%C3%ABrtius)**. [*Lives of Eminent Philosophers*](https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_I), I.1–3 (Prologue). Trans. [R. D. Hicks](https://en.wikipedia.org/wiki/Robert_Drew_Hicks), vol. 1, Loeb Classical Library, 1925.
-- <span id="halbfass-1988"></span>**[Halbfass, Wilhelm](https://en.wikipedia.org/wiki/Wilhelm_Halbfass)** (1988). *India and Europe: An Essay in Understanding*.
+- <span id="halbfass-1988"></span>**[Halbfass, Wilhelm](https://en.wikipedia.org/wiki/Wilhelm_Halbfass)** (1988). *India and Europe: An Essay in Understanding*. Albany: State University of New York Press.
 - <span id="hornius-1655"></span>**[Hornius, Georgius](https://en.wikipedia.org/wiki/Georgius_Hornius)** (1655). *Historiae philosophicae libri VII*. Leiden.
 - <span id="ibn-tufayl-1671"></span>**Ibn Ṭufayl**. *Ḥayy ibn Yaqẓān*. Latin: *Philosophus Autodidactus*, tr. [Edward Pococke](https://en.wikipedia.org/wiki/Edward_Pococke), 1671. English from the Arabic: [Simon Ockley](https://en.wikipedia.org/wiki/Simon_Ockley), 1708.
 - <span id="intorcetta-1687"></span>**[Intorcetta, Prospero](https://en.wikipedia.org/wiki/Prospero_Intorcetta)**, Herdtrich, Rougemont and [Couplet](https://en.wikipedia.org/wiki/Philippe_Couplet) (1687). *Confucius Sinarum Philosophus, sive Scientia Sinensis Latine exposita*. Paris.

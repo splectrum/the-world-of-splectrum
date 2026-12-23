@@ -22,7 +22,7 @@ Against the current ran the Romantic reading of India. [Friedrich Schlegel](#sch
 ## References
 
 - <span id="anquetil-duperron-1801"></span>**[Anquetil-Duperron, Abraham Hyacinthe](https://en.wikipedia.org/wiki/Abraham_Hyacinthe_Anquetil-Duperron)** (1801–02). *Oupnek'hat*, Latin translation of the Upaniṣads from a Persian translation.
-- <span id="halbfass-1988"></span>**[Halbfass, Wilhelm](https://en.wikipedia.org/wiki/Wilhelm_Halbfass)** (1988). *India and Europe: An Essay in Understanding*.
+- <span id="halbfass-1988"></span>**[Halbfass, Wilhelm](https://en.wikipedia.org/wiki/Wilhelm_Halbfass)** (1988). *India and Europe: An Essay in Understanding*. Albany: State University of New York Press.
 - <span id="hegel-1833"></span>**[Hegel, Georg Wilhelm Friedrich](/positioning/persons/h/hegel/)** (1833–36). *Vorlesungen über die Geschichte der Philosophie*, ed. Karl Ludwig Michelet, 3 vols. Berlin: Duncker und Humblot. Quoted from [*Lectures on the History of Philosophy*](https://www.gutenberg.org/ebooks/51635), tr. E. S. Haldane and Frances H. Simson, 3 vols. London: Kegan Paul, Trench, Trübner, 1892–96 (linked: vol. 1).
 - <span id="kant-1800"></span>**[Kant, Immanuel](/positioning/persons/k/kant/)** (1800). *Immanuel Kants Logik: Ein Handbuch zu Vorlesungen*, ed. Gottlob Benjamin Jäsche. Königsberg: Friedrich Nicolovius. AA IX.
 - <span id="meiners-1786"></span>**[Meiners, Christoph](https://en.wikipedia.org/wiki/Christoph_Meiners)** (1786). *Grundriß der Geschichte der Weltweisheit*.

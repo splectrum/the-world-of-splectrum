@@ -58,7 +58,7 @@ description: "Jacques Rancière on aesthetics and politics: the distribution of 
 - <span id="ranciere-2000"></span>**Rancière, Jacques** (2000). *Le Partage du sensible*. English: *The Politics of Aesthetics: The Distribution of the Sensible*, ed. and tr. [Gabriel Rockhill](https://en.wikipedia.org/wiki/Gabriel_Rockhill), 2004.
 - <span id="ranciere-2008"></span>**Rancière, Jacques** (2008). *Le Spectateur émancipé*. English: *The Emancipated Spectator*.
 - <span id="ranciere-2011"></span>**Rancière, Jacques** (2011). *Aisthesis*. English: *Aisthesis: Scenes from the Aesthetic Regime of Art*, tr. Zakir Paul, 2013.
-- <span id="schiller-1795"></span>**[Schiller, Friedrich](/positioning/persons/s/schiller/)** (1795). *Über die ästhetische Erziehung des Menschen in einer Reihe von Briefen*. *Die Horen*. English: "Letters on the aesthetical education of man", in [*Aesthetical Essays of Friedrich Schiller*](https://www.gutenberg.org/ebooks/6798) (Project Gutenberg); and "Letters on the aesthetic education of man", tr. Elizabeth M. Wilkinson and L. A. Willoughby, in Daniel O. Dahlstrom and Walter Hinderer (eds), *Essays*. New York: Continuum, 1993.
+- <span id="schiller-1795"></span>**[Schiller, Friedrich](/positioning/persons/s/schiller/)** (1795). *Über die ästhetische Erziehung des Menschen in einer Reihe von Briefen*. *Die Horen*. English: *On the Aesthetic Education of Man: In a Series of Letters*, tr. Elizabeth M. Wilkinson and L. A. Willoughby. Oxford: Clarendon Press, 1967; open translation: [*Aesthetical Essays of Friedrich Schiller*](https://www.gutenberg.org/ebooks/6798) (Project Gutenberg).
 
 ---
 
