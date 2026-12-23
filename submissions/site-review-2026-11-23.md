@@ -11,9 +11,9 @@ What is still open from the first full cold review of the site and repo (persons
 
 Unlinked, not unused; drop none. Each page's hook is where its depth goes, shaped when its strand comes up, and linked from the subject or ring that uses it:
 - Evolution and ecology: Gause (competitive exclusion), Hutchinson (the niche), MacArthur (island biogeography), Wynne-Edwards (group selection), Ghiselin (species as individuals), Vrba (exaptation, turnover pulse), T. H. Morgan (the chromosome), Simard (fungal networks between plants).
-- Physics: Mach (space and inertia as relations), Faraday (the field), John Wheeler ("it from bit"), DeWitt (Wheeler–DeWitt, the timeless universe — time strand), Dirac, Pauli (also Jung–Pauli).
+- Physics: Faraday (the field), John Wheeler ("it from bit"), DeWitt (Wheeler–DeWitt, the timeless universe — time strand), Dirac, Pauli (also Jung–Pauli).
 - Memory: Bartlett (remembering as reconstruction), Tulving (episodic memory) — retention, historicity.
-- Language, conversation, the subject: Kenneth Burke (terministic screens), Oakeshott (the conversation of mankind), Beauvoir (the Other, situated freedom — subjectivity), Solé (liquid brains — cognition, complexity).
+- Language, conversation, the subject: Kenneth Burke (terministic screens), Beauvoir (the Other, situated freedom — subjectivity), Solé (liquid brains — cognition, complexity).
 
 ## Consistency work
 
@@ -27,7 +27,7 @@ Unlinked, not unused; drop none. Each page's hook is where its depth goes, shape
 - The turn in Western philosophy: a trajectory told as progress ("saves the outside view", "cracked but not abandoned", "closes the gap"). Trajectory pieces are part of the seed ring's brief; whether the progress framing stays is a content call.
 
 **Persons and subjects** (feeds `process/person-housekeeping.md` and `plan/person-housekeeping/queue.md`; persons already done in a housekeeping round are taken out of this list; subjects follow the same pattern after)
-- Unnecessary detail (first targets): Benjamin, Galileo, Newton, Aristotle, Prigogine, Shannon, Watson, Skinner, Wallace, Voloshinov, Vygotsky, Tomasello; subjects RQM (22-item reference list), entropy (von Neumann anecdote), life definitions (93 quotes), assembly theory, CAS (heavy duplication), technical bundles (DSL handbook, Avro spec detail), the twin emergence tables, deconstruction vote counts.
+- Unnecessary detail (first targets): Galileo, Newton, Aristotle, Prigogine, Shannon, Watson, Skinner, Wallace, Voloshinov, Vygotsky, Tomasello; subjects RQM (22-item reference list), entropy (von Neumann anecdote), life definitions (93 quotes), assembly theory, CAS (heavy duplication), technical bundles (DSL handbook, Avro spec detail), the twin emergence tables, deconstruction vote counts.
 - Same story on many pages: units of selection (6 persons), evolutionary psychology (3), measurement problem / many-worlds (5), Mendelian–biometrician debate (4). One home each; no subject holds the interpretations of quantum mechanics.
 - See also: about 13 weak person entries left, and the subject entries.
 

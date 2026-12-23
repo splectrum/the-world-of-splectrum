@@ -132,7 +132,7 @@ The ideas come first, and the models stay light. Check the boundary with the lif
 - Time not at the root: Wheeler–DeWitt and the frozen formalism, Barbour's Platonia and time capsules, Connes and Rovelli's thermal time, Rovelli's "Forget time", and Smolin's time reborn as the other pole.
 This takes the problem of time off Rovelli's page alone. Note Pauli's parameter-not-operator point. Keep the §7 caution on physics sortings.
 
-**Step 10 (light): the passage-and-tense summary.** A short paragraph on the doorway with a cross-link: McTaggart's A and B, the three ontologies, the moving spotlight. The full treatment goes on being and becoming. If being and becoming is built later, this paragraph points to its plan until then.
+**Step 10 (light): the passage-and-tense summary.** A short paragraph on the doorway with a cross-link: McTaggart's A and B, the three ontologies, the moving spotlight. The full treatment goes on being and becoming. If being and becoming is built later, the paragraph says nothing of it until the page exists.
 
 **Step 11 (light): "Time under other names" page, if rule 5 confirms it.** Temporality and *Zeitlichkeit*, durée and *longue durée*, timing, circadian and rhythm, deep time, chronology and calendar, tense, each pointing to its home.
 

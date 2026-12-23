@@ -1,6 +1,6 @@
 # Time topic for the Reality section
 
-Planning placeholder. Full proposal to follow when the topic is scoped properly. Does not need to land in the current launch window.
+Planning placeholder. Full proposal to follow when the topic is scoped properly.
 
 ## Topic
 
@@ -27,14 +27,14 @@ Time as material and/or relational rather than backdrop or illusion. SPLectrum's
 
 The two diverge on what replaces the Newtonian/Einsteinian conception — Rovelli: relational/emergent; assembly theory: material in objects. SPLectrum's historicity sits between them productively.
 
-**Developmental-historicity thread (migrated from the language-mechanics field map, 2026-07-19; that map is retired).** The path-landscape reading of historicity has a developmental-biology wing worth considering as a third register alongside assembly theory and Rovelli: **Thelen & Smith's dynamic systems theory of development** — development as a landscape of attractors shaped by the system's *own activity history*, no pre-laid program (Waddington's epigenetic landscape is the ancestor image; Esther Thelen's infant motor-development work the empirical base), and broader **path-dependence** (Arthur, David — "history matters," lock-in, increasing returns; Gould & Lewontin on contingency; niche construction; Bergson's *durée*). **Caution carried over:** Thelen is a *near-peer* to the SPLectrum process sketch, so a resonance reading risks shading toward convergence rather than resonance-across-a-gap — handle in the reality-position outward register if used. Not committed to this piece; noted so the candidate isn't lost with the field map.
+**Developmental-historicity thread.** The path-landscape reading of historicity has a developmental-biology wing worth considering as a third register alongside assembly theory and Rovelli: **Thelen & Smith's dynamic systems theory of development** — development as a landscape of attractors shaped by the system's *own activity history*, no pre-laid program (Waddington's epigenetic landscape is the ancestor image; Esther Thelen's infant motor-development work the empirical base), and broader **path-dependence** (Arthur, David — "history matters," lock-in, increasing returns; Gould & Lewontin on contingency; niche construction; Bergson's *durée*). **Caution carried over:** Thelen is a *near-peer* to the SPLectrum process sketch, so a resonance reading risks shading toward convergence rather than resonance-across-a-gap — handle in the reality-position outward register if used. Not committed to this piece; noted so the candidate isn't lost with the field map.
 
-**Creativity-series discussion findings (2026-07-21) — rewind, lock-in, the two Arthurs.** Discussion around the Unwalked Path post (08-16) sharpened the historicity thread on four points:
+**Creativity-series discussion findings (2026-07-21) — rewind, lock-in, the two Arthurs.** Discussion around the Unwalked Path post (2026-12-24) sharpened the historicity thread on four points:
 
 - **Preconditioning conditions the walking, not the walkability.** Assembly-theoretic path-dependence is a statement about cost and probability, never prohibition — branching from a lower node is native to the theory; re-selection from an earlier node is just another lineage.
 - **Constraints versus constitution.** The sedimented *commitments* of established thinking can be released at will — "going back to the root" is a capability of the current stack, not a regression to an earlier state of the thinker (the software image: a high-level program can invoke assembly; descent is callable from any height). The assembled *capacities* cannot be shed and don't need to be. And the root reached from here differs from the root as first walked — root-plus-developed-visitor is a new configuration, which is why return-to-root is generative rather than repetitive.
 - **Lock-in lives in the shared realm, not the subject.** Accessibility shrinks even though potential doesn't (P5): the cost of reaching once-adjacent paths grows with every layer built. But that cost landscape belongs to the shared realm — vocabulary, institutions, installed infrastructure — while a subject can simply put commitments down. Arthur holds both halves in one figure: *The Nature of Technology* (new = combination of existing) and the increasing-returns/lock-in economics (existing = locked in by its own success). Deepens his entry in the path-dependence roster above.
-- **Diversity as the community-level answer to path-dependence.** What one subject cannot unwind, a plural community holds as live alternatives — different walkers, different stacks, sediment lines drawn at different depths. Couples to the Diversified Discovery post (08-24).
+- **Diversity as the community-level answer to path-dependence.** What one subject cannot unwind, a plural community holds as live alternatives — different walkers, different stacks, sediment lines drawn at different depths.
 
 ## What this piece is not
 
@@ -52,4 +52,4 @@ Not a duplicate of the positioning subject pages. Those carry outside-context en
 
 ## Next step
 
-Full proposal once the Reality section scope and register are confirmed, and once the assembly theory subject page and Rovelli person page are reviewed for coverage of what this piece will lean on.
+Full proposal once the Reality section scope and register are confirmed, and once the assembly theory subject page is reviewed for coverage of what this piece will lean on.

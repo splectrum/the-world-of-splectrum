@@ -142,7 +142,7 @@ This section bears most directly on the position.
 Same-surname slugs:
 - `wallace` is Alfred Russel Wallace, not David Wallace, the Everettian, who stays external as on the Everett page [C].
 - `anderson` is Philip W. Anderson, who is relevant here only through Adler's response to him [C].
-- No page exists for Zurek, Zeh, Joos, Schlosshauer, Bacciagaluppi, Healey or Kastner [C, ls].
+- No page exists for Joos, Schlosshauer, Bacciagaluppi, Healey or Kastner [C, ls]; Zurek and Zeh have pages.
 
 ---
 
@@ -190,23 +190,9 @@ The literature does make this connection. One checked source brings in Nagel by 
   - Neither existing page should carry the whole story; both are pieces of other bundles.
 - **Backing order.** The ring (From Arrow to Historicity) states facts about decoherence and quantum Darwinism that no site page holds yet. The subject page (or at least an expanded time-evolution paragraph) has to come first.
 
-### Does Zurek earn a person page? (Jules's call)
+### Zurek and Zeh
 
-*For:*
-- He is a principal of a subject that, on the position as stated, the seed stands on: the anchor of historicity sits in decoherence.
-- He owns three distinct ideas, each with checked sources: einselection and pointer states, quantum Darwinism with its operational objectivity, and the 2018 relativity of reversibility to records.
-- His record theme ("if there is no record of an event, has it really happened?") reads straight onto historicity.
-- His work touches site territory beyond decoherence: the no-cloning theorem; Kibble–Zurek; *Complexity, Entropy and the Physics of Information* and the Santa Fe network, next to the CAS subject and Gell-Mann; and Maxwell's demon and algorithmic entropy, next to the thermodynamics/information pages [U for the last one, Wikipedia only].
-- He is living and active (a 2025 monograph).
-
-*Against:*
-- A decoherence subject page can hold all of it. His person page would mostly repeat the subject, the "subject wholesale, not scatter" concern.
-- Zeh has equal standing as founder: in the SEP's words, Zeh "laid" the modern foundation and Zurek's papers were "equally influential". Giving Zurek a page and not Zeh tilts the history. Giving both doubles the physics set for one subject.
-- No ring or post leans on Zurek by name yet.
-
-*Middle course:*
-- Both Zeh and Zurek stay as external markers on the decoherence subject, with Wikipedia links, until the ring rework shows how much weight records and quantum Darwinism carry.
-- If quantum Darwinism becomes the hinge of the record step, Zurek alone is the principal of that piece. That is a case for Zurek without Zeh which does not rest on decoherence.
+Both have person pages (`/positioning/persons/z/zurek/`, `/positioning/persons/z/zeh/`).
 
 ---
 

@@ -16,12 +16,9 @@ Capture, 2026-12-21, from the discussion after the linguistics subsection. A wor
 - Universals and relativity map, on the SPLectrum side, onto shared tools and private use (`human-ways-of-sharing`, `tools-shared-use-private`): what stays the same across languages is shared tooling (culture, genetics, species); what each language, and each speaker, makes of it is use.
 - Jules's multilingual experience matches the weak, lived form the field studies: bilingual cognition (e.g. Pavlenko, emotion words), code-switching for what "sits more naturally", frame switching [U, leads from memory]. The site holds the untranslatable under translation theory.
 
-## 3. Proposed shape [S, for decision]
+## 3. Open from the proposed shape [S]
 
-- A page *Language and thought* in the language meta subject : linguistic relativity in full; the language of thought (Fodor) as its counterpart; Slobin's "thinking for speaking"; universals against relativity; bilingual minds.
-- A short entry on the linguistics landing pointing to it.
 - Later, on the backlog: the resonance piece on the SPLectrum side.
-- Research round first, scoped for the full page: SEP "Whorfianism" supplement as the starting point; the replication record checked carefully.
 
 ## 4. Behaviour and Sapolsky (2026-12-21)
 

@@ -30,8 +30,8 @@ Tally: **19 numbered homes** in four groups (A-D), plus two headline lists (E: f
 
 - **Meaning.** Life as a planetary layer or system. The word "biosphere" was coined by Eduard Suess in 1875, "the place on Earth's surface where life dwells" [C, as reported by H27]. Vernadsky's *The Biosphere* (1926) popularised it, "hypothesizing that life is the geological force that shapes the earth" [C, as reported by H28]. Lovelock and Margulis's Gaia belongs here too; it is already on the site (below).
 - **Word check.** Mixed. Vernadsky's working term is reported, from memory, as **living matter** (*живое вещество*), the sum of organisms treated as a geochemical quantity, rather than "life" [U; neither opened source states it]. Suess's definition uses "life" for what the sphere holds.
-- **Site backing.** Gaia on the Lovelock, Margulis and Latour person pages and the definitions page. Vernadsky named only on the semiotics subject; the noosphere only on the evolution metaphysics page (Teilhard). No biosphere or Gaia subject; no Vernadsky page.
-- **Candidates (options).** A biosphere/Gaia subject; Vernadsky as a person-page question to discuss.
+- **Site backing.** Gaia on the Lovelock, Margulis and Latour person pages and the definitions page. Vernadsky has a person page (`/positioning/persons/v/vernadsky/`); the noosphere only on the evolution metaphysics page (Teilhard). No biosphere or Gaia subject.
+- **Candidates (options).** A biosphere/Gaia subject.
 
 ### A4. Vitalism and its decline
 
@@ -242,10 +242,10 @@ How reference works and the field divide the senses, as found:
 ## Placement options (options, not decisions)
 
 - **Life landing.** Extend the landing's "Elsewhere on the site" with the homes the site already backs well: artificial life (complex-adaptive-systems bundle; Langton, Bedau); Bergson and the élan vital; Lebensphilosophie through the existing Nietzsche, Dilthey, Schopenhauer and Bergson pages; the good life (Aristotle, ethics subject); death (Heidegger, Arendt, Nagel); forms of life (Wittgenstein).
-- **A "life as lived" page** under the life doorway, gathering B1-B8, once backing exists. Strongest backing: Lebensphilosophie, lifeworld, eudaimonia. Existentialism has its persons on the site but not their life wording. Thinnest: Henry, meaning of life, Hadot.
+- **A "life as lived" page** under the life doorway, gathering B1-B8, once backing exists. Strongest backing: Lebensphilosophie, lifeworld, eudaimonia. Existentialism has its persons on the site but not their life wording. Thinnest: meaning of life, Hadot.
 - **A "life in time" page**, gathering D1-D4: life course, lifespan, death, biography. Backing is thin except for death.
 - **New subjects to consider**, each with its own round: Lebensphilosophie; existentialism; meaning of life; vitalism; biopolitics (Foucault, Agamben); biosphere/Gaia; astrobiology.
-- **Person-page questions to raise** (no proposals): Simmel, Agamben, Hadot, Vernadsky, Susan Wolf, Thaddeus Metz, Glen Elder, Driesch, Canguilhem, Camus, Jaspers, Ortega y Gasset, Unamuno, Marcel.
+- **Person-page questions to raise** (no proposals): Simmel, Agamben, Hadot, Susan Wolf, Thaddeus Metz, Glen Elder, Driesch, Canguilhem, Camus, Jaspers, Ortega y Gasset, Unamuno, Marcel.
 - **The carried-over senses** (products, still life) fit a short paragraph on the landing; no page.
 
 ## Discard list

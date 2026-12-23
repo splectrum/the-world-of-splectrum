@@ -24,7 +24,7 @@ The runs with minor changes (links, See also repeats, labels) are complete (2026
 
 The full round per person (research, edit, cold review, report), run in the background, up to two persons at a time when they share no story.
 
-**Who gets one (Jules, 2026-12-16):** about 30 persons, not all 305 in the queue.
+**Who gets one (Jules, 2026-12-16):** about 30 persons, not all in the queue.
 - The 27 with three or more links from SPLectrum's own pages (the top of the queue, down to Vygotsky): next Dewey, Russell, Putnam, Saussure.
 - A few the subject pages lean on most: Darwin (15 subject pages), Lewontin (9), Plato and Julian Huxley (8 each).
 - Anyone a post or a new strand needs: Benjamin is done (2026-12-16), ahead of his post.

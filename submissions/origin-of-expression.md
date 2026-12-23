@@ -62,4 +62,4 @@ Capture, 2026-12-13, from a discussion on 2026-12-12/13. It grew out of a discus
 
 ## 6. Where it could go
 
-[S] Jules's call. It bridges the cognition material (basal cognition, *The Demon*), the language work (the *What is a language?* rework) and the creativity series. Candidates: a post (the origin of expression, between privacy and belonging); material for the *What is a language?* rework; a reality-side or close-affinity treatment once backed. A researcher round first for the [U] items: ritualisation and cue/signal, the handicap principle and cheap signals, Bateson on play, E. coli's run-and-tumble freedoms, the tentacles.
+[S] Jules's call. It bridges the cognition material (basal cognition, *The Demon*), the language work (*What is a language?*) and the creativity series. Candidates: a post (the origin of expression, between privacy and belonging); a reality-side or close-affinity treatment once backed. A researcher round first for the [U] items: ritualisation and cue/signal, the handicap principle and cheap signals, Bateson on play, E. coli's run-and-tumble freedoms, the tentacles.
