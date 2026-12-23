@@ -15,6 +15,11 @@ Named on one page or in one branch; external link is enough unless a strand make
 - Category theory: Bob Coecke, Mehrnoosh Sadrzadeh, Max Kelly (slug `k/kelly-gm`; `kelly` is George Kelly), Rudolf Wille, Tom Leinster (strongest in the probability-and-entropy branch), Tobias Fritz, John Baez.
 - Model behaviour (wait for the AI work): Chris Olah, Neel Nanda, Andrew Saxe.
 - Counter-position: Emily Bender, Stevan Harnad.
+- New ideas need new languages (notation): Kenneth Iverson ("Notation as a Tool of Thought"; a page only if notation becomes a subject), Percy W. Bridgman (operationalism, *The Logic of Modern Physics*), David Spivak (ologs, applied category theory).
+- How practices and concepts come into being: Jürgen Schmidhuber (LSTM, artificial curiosity, compression), Kevin Ellis with Joshua Tenenbaum (DreamCoder, library learning), Simon Kirby (iterated learning; `Simon_Kirby` on Wikipedia is a politician, he is `Simon_M._Kirby`), Stellan Ohlsson, Michelene Chi and Wolfgang Köhler (insight and explaining).
+- Grounded meaning: Lawrence W. Barsalou (perceptual symbol systems, grounded cognition).
+- Origin of expression: Michael Corballis (language from gesture), Amotz Zahavi (the handicap principle; the site's `zahavi` is Dan Zahavi).
+- AI captures: Séb Krier ("Intelligence as a Resource", 2026), K. Eric Drexler (Comprehensive AI Services).
 
 ## From researched but unbuilt strands (2026-12-22)
 
