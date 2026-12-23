@@ -9,7 +9,7 @@ description: "John Searle's speech act theory, the Chinese Room argument against
 
 # John Searle (1932–2025)
 
-[John Searle](https://en.wikipedia.org/wiki/John_Searle), the American philosopher of speech acts and the Chinese Room, was for most of his career at the University of California, Berkeley, where he had earlier been an activist in the Free Speech Movement. He studied at Oxford under [J. L. Austin](/positioning/persons/a/austin-jl/) and P. F. Strawson, and carried Austin's ordinary-language approach into a systematic theory of language. His major books are [*Speech Acts*](#searle-1969) (1969), [*Intentionality*](#searle-1983) (1983), [*The Rediscovery of the Mind*](#searle-1992) (1992), and [*The Construction of Social Reality*](#searle-1995) (1995). In his later years his reputation was damaged by findings of sexual-harassment violations at Berkeley, which led to the revocation of his emeritus status in 2019. He died in 2025.
+[John Searle](https://en.wikipedia.org/wiki/John_Searle), the American philosopher of speech acts and the Chinese Room, was for most of his career at the University of California, Berkeley, where he had earlier been an activist in the Free Speech Movement. He studied at Oxford under [J. L. Austin](/positioning/persons/a/austin-jl/) and P. F. Strawson, and carried Austin's ordinary-language approach into a systematic theory of language. His major books are [*Speech Acts*](#searle-1969) (1969), [*Intentionality*](#searle-1983) (1983), [*The Rediscovery of the Mind*](#searle-1992) (1992), and [*The Construction of Social Reality*](#searle-1995) (1995). He died in 2025.
 
 ---
 

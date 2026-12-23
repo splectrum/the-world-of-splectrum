@@ -29,13 +29,11 @@ Steven Benner and James Tour have published critiques and engaged in debate with
 
 These critiques come from a different angle than the AIT or mineral challenges. They tend to dispute that any current framework — including assembly theory — addresses the actual chemical challenges of life's emergence. The questions about prebiotic chemistry, the origin of functional polymers, and the gap between measuring molecular complexity and explaining how life begins are not specific to assembly theory, but assembly theory's biosignature claim invites them.
 
-Tour's hostility to abiogenesis claims more broadly colours his specific arguments against assembly theory; Benner's critiques are more narrowly targeted at what the theory does and does not explain about chemical origins.
-
 ---
 
 ## Reviewers of the Nature paper
 
-The [2023 *Nature* paper](#sharma-2023) was reviewed by Pierrick Bourrat (philosopher of biology, University of Toulouse) and George Ellis (mathematician and cosmologist, University of Cape Town), among others, as acknowledged in the published paper. Their willingness to sign off on the paper is part of the reception story, though their reviews are not public.
+The [2023 *Nature* paper](#sharma-2023) was reviewed by Pierrick Bourrat (philosopher of biology, University of Toulouse) and George Ellis (mathematician and cosmologist, University of Cape Town), among others, as acknowledged in the published paper.
 
 ---
 

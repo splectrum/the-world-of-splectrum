@@ -9,7 +9,7 @@ description: "Noam Chomsky, founder of generative linguistics: language as a bio
 
 # Noam Chomsky (1928–)
 
-[Avram Noam Chomsky](https://en.wikipedia.org/wiki/Noam_Chomsky), the linguist of generative grammar and universal grammar, was born in 1928 in Philadelphia into a Jewish intellectual household — his father a Hebrew scholar — and was drawn early to anarchist and socialist thought. He studied linguistics at the University of Pennsylvania under [Zellig Harris](/positioning/persons/h/harris/), whose distributional methods he would come to reject as inadequate to human language. After a fellowship at Harvard's Society of Fellows he joined MIT in 1955, his institutional home ever since (Institute Professor; the linguistics department grew up around his work). He has remained active into his nineties, the scientific and political tracks of his life run in parallel throughout.
+[Avram Noam Chomsky](https://en.wikipedia.org/wiki/Noam_Chomsky), the linguist of generative grammar and universal grammar, was born in 1928 in Philadelphia into a Jewish intellectual household — his father a Hebrew scholar — and was drawn early to anarchist and socialist thought. He studied linguistics at the University of Pennsylvania under [Zellig Harris](/positioning/persons/h/harris/), whose distributional methods he would come to reject as inadequate to human language. After a fellowship at Harvard's Society of Fellows he joined MIT in 1955, where he became Institute Professor; the linguistics department grew up around his work.
 
 ---
 

@@ -9,7 +9,7 @@ description: "Wong's pluralistic relativism admits many valid moralities but bou
 
 # David B. Wong (1949–)
 
-[David B. Wong](https://plato.stanford.edu/entries/moral-relativism/), the philosopher of pluralistic relativism, is Susan Fox Beischer and George D. Beischer Professor of Philosophy at Duke University. His first book, [*Moral Relativity*](#wong-1984) (1984), set out an early version of the view; [*Natural Moralities: A Defense of Pluralistic Relativism*](#wong-2006) (2006) is its mature statement. He is also a prominent figure in comparative philosophy, bringing Confucian and Daoist thought into sustained dialogue with contemporary analytic ethics rather than treating it as a historical curiosity.
+[David B. Wong](https://plato.stanford.edu/entries/moral-relativism/), the philosopher of pluralistic relativism, became Susan Fox Beischer and George D. Beischer Professor of Philosophy at Duke University. His first book, [*Moral Relativity*](#wong-1984) (1984), set out an early version of the view; [*Natural Moralities: A Defense of Pluralistic Relativism*](#wong-2006) (2006) is its mature statement. He has also worked in comparative philosophy, bringing Confucian and Daoist thought into dialogue with contemporary analytic ethics.
 
 ---
 

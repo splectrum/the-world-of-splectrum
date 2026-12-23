@@ -11,7 +11,7 @@ description: "American philosopher: the capabilities approach and central human 
 
 Martha Nussbaum, the philosopher of the capabilities approach and [*The Fragility of Goodness*](#nussbaum-1986), was born in New York in 1947. She studied theatre and classics at New York University, then philosophy at Harvard, where she was among the first women admitted to the programme. Her doctoral work on [Aristotle](/positioning/persons/a/aristotle/)'s *De Motu Animalium* launched a career that has moved between classical philosophy, [ethics](/positioning/subjects/e/ethics/), political theory, law, and development economics.
 
-She taught at Harvard, Brown, and Oxford before joining the University of Chicago in 1995, where she holds appointments in philosophy, law, and divinity. Her public engagement is extensive — she has written on disability rights, animal rights, LGBTQ rights, religious liberty, and the role of emotions in law and public policy. She is one of the most widely read philosophers of her generation, unusual in combining scholarly depth with public accessibility.
+She taught at Harvard, Brown, and Oxford before joining the University of Chicago in 1995, with appointments in philosophy, law, and divinity. She has written on disability rights, animal rights, LGBTQ rights, religious liberty, and the role of emotions in law and public policy.
 
 ---
 

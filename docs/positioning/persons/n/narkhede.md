@@ -15,9 +15,9 @@ description: "Neha Narkhede, American software engineer, is co-creator of Apache
 
 ## Work
 
-**Apache Kafka.** Narkhede was one of the three engineers who designed and built Kafka at LinkedIn, leading much of the early streaming and core work. The system reframes messaging around a durable, ordered, append-only log; the [Kafka subject pages](/positioning/subjects/k/kafka/) carry the full treatment of the design.
+**Apache Kafka.** Narkhede was one of the three engineers who designed and built Kafka at LinkedIn. The system reframes messaging around a durable, ordered, append-only log; the [Kafka subject pages](/positioning/subjects/k/kafka/) carry the full treatment of the design.
 
-**Confluent.** As co-founder and CTO she helped turn Kafka from an internal LinkedIn project into the platform a company and an ecosystem were built around, including the surrounding stream-processing and connector tooling. She has since moved into investing and co-founded Oscilar, a risk- and fraud-detection platform, of which she is CEO.
+**Confluent.** As co-founder and CTO she helped turn Kafka from an internal LinkedIn project into the platform a company and an ecosystem were built around, including the surrounding stream-processing and connector tooling. She later co-founded Oscilar, a risk- and fraud-detection platform.
 
 ---
 

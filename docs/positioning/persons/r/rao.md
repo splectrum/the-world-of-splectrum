@@ -15,9 +15,7 @@ Jun Rao, the distributed-systems engineer who co-created [Apache Kafka](/positio
 
 ## Work
 
-**Apache Kafka.** Rao was one of the three creators of Kafka and the member of the team most associated with its distributed-systems core — replication, durability, and the consistency guarantees that let an append-only log serve as reliable shared infrastructure. The [Kafka subject pages](/positioning/subjects/k/kafka/) carry the full treatment of the system.
-
-**Confluent and the Apache project.** As a co-founder of Confluent he has remained close to Kafka's technical direction, and has been a long-standing committer and steward of the open-source project itself.
+**Apache Kafka.** Rao was one of the three creators of Kafka. The [Kafka subject pages](/positioning/subjects/k/kafka/) carry the full treatment of the system.
 
 ---
 

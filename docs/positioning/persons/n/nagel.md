@@ -9,7 +9,7 @@ description: "Nagel on what it is like to be a bat, the view from nowhere as a m
 
 # Thomas Nagel (1937–)
 
-[Thomas Nagel](https://en.wikipedia.org/wiki/Thomas_Nagel), the analytic philosopher of "[What Is It Like to Be a Bat?](#nagel-1974)", was born in 1937. He was University Professor at NYU until his retirement in 2013 and is now emeritus; he was previously at Princeton. He was named the 2026 laureate of the Berggruen Prize for Philosophy & Culture (announced 17 November 2026). He is one of the most widely read analytic philosophers. Working within the analytic tradition at a time when physicalism and functionalism dominated philosophy of mind, Nagel was the internal critic: he argued that the tradition had left out the most important thing. There is something it is *like* to be a conscious subject — and that something cannot be captured by any objective description.
+[Thomas Nagel](https://en.wikipedia.org/wiki/Thomas_Nagel), the analytic philosopher of "[What Is It Like to Be a Bat?](#nagel-1974)", was born in 1937. He was University Professor at NYU until his retirement in 2013 and is now emeritus; he was previously at Princeton. He was named the 2026 laureate of the Berggruen Prize for Philosophy & Culture (announced 17 November 2026). Working within the analytic tradition at a time when physicalism and functionalism dominated philosophy of mind, Nagel was the internal critic: he argued that the tradition had left out the most important thing. There is something it is *like* to be a conscious subject — and that something cannot be captured by any objective description.
 
 ---
 

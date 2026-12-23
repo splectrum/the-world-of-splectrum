@@ -11,7 +11,7 @@ lastmod: 2026-05-15
 
 Robert Trivers, the evolutionary biologist of reciprocal altruism and parental investment, was born on 19 February 1943 in Washington, DC. His father Howard Trivers was a US State Department diplomat who took part in the Potsdam Conference, the 1947 Moscow Conference, and the 1949 Paris Conference; his mother Mildred Raynolds Trivers was a poet. He went to schools in Washington, Copenhagen, and Berlin during his father's postings, then to Phillips Academy and Harvard.
 
-At Harvard he initially studied American history, then pivoted to biology. He took his PhD in biology (1968–72) under [Ernst Mayr](/positioning/persons/m/mayr/) and William Drury. He was diagnosed first with schizophrenia at twenty-one, later modified to bipolar disorder — a condition he discussed openly throughout his career.
+At Harvard he initially studied American history, then pivoted to biology. He took his PhD in biology (1968–72) under [Ernst Mayr](/positioning/persons/m/mayr/) and William Drury. He was diagnosed first with schizophrenia at twenty-one, later modified to bipolar disorder.
 
 He was on the Harvard faculty 1973–78, at UC Santa Cruz 1978–94, and at Rutgers from 1994. He spent around thirteen years on and off in Jamaica from his graduate-school period onwards, beginning with an expedition studying green lizards (*Anolis*) with Ernest Williams. He had two marriages to Jamaican women and five children.
 

@@ -9,7 +9,7 @@ description: "David Wolpert, physicist and computer scientist: the No Free Lunch
 
 # David Wolpert
 
-David Wolpert, the computer scientist of the No Free Lunch theorems, is a physicist by training, with a career that has moved between physics, computer science and their interface. He worked at NASA Ames Research Center, where he led work on collective intelligence and multi-agent systems, and has been a professor at the Santa Fe Institute, where much of the thermodynamics-of-computation work has been done. He is also affiliated with the Complexity Science Hub in Vienna. His publication record spans machine learning, game theory, statistical physics and the foundations of computation.
+David Wolpert, the computer scientist of the No Free Lunch theorems, is a physicist by training, with a career that has moved between physics, computer science and their interface. He worked at NASA Ames Research Center, where he led work on collective intelligence and multi-agent systems, and later became a professor at the Santa Fe Institute, where much of his thermodynamics-of-computation work has been done; he is also affiliated with the Complexity Science Hub in Vienna. His publication record spans machine learning, game theory, statistical physics and the foundations of computation.
 
 ---
 

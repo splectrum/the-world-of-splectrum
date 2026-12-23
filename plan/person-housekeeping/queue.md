@@ -182,7 +182,7 @@ Linked only from other person or subject pages. Last in the cycle, or raised und
 | [Eric Chaisson (1946–)](/positioning/persons/c/chaisson/) |  |
 | [James Clark (1964–)](/positioning/persons/c/clark/) |  |
 | [Hermann Cohen (1842–1918)](/positioning/persons/c/cohen/) | which Southwest neo-Kantians, which analytic philosophers (closers 2) |
-| [Leda Cosmides (1957–)](/positioning/persons/c/cosmides/) | Fodor's objection is in his 2000 book, only 1983 cited; PhD "under Roger Shepard" at Harvard to check; "co-direct" present tense; Buller given objections Pinker's page gives to Lewontin and Gould (closers 2) |
+| [Leda Cosmides (1957–)](/positioning/persons/c/cosmides/) | Fodor's objection is in his 2000 book, only 1983 cited; PhD "under Roger Shepard" at Harvard to check; Buller given objections Pinker's page gives to Lewontin and Gould (closers 2) |
 | [Francis Crick (1916–2004)](/positioning/persons/c/crick/) | Woese on the frozen accident and "Neural Edelmanism" (1989) missing; "40 Hz not confirmed" unsourced (closers 2) |
 | [Doug Cutting (1961–)](/positioning/persons/c/cutting/) |  |
 | [Robert Dahl (1915–2014)](/positioning/persons/d/dahl/) | source for his reply to the critics; Schattschneider's work not named (closers 2) |
@@ -218,7 +218,7 @@ Linked only from other person or subject pages. Last in the cycle, or raised und
 | [Peter Godfrey-Smith (1965–)](/positioning/persons/g/godfrey-smith/) | "dual-inheritance theorists he engages" unnamed (closers 4) |
 | [Johann Wolfgang von Goethe (1749–1832)](/positioning/persons/g/goethe/) | source for his distrust of mathematics (closers 4) |
 | [Stephen Jay Gould (1941–2002)](/positioning/persons/g/gould/) | critics of *The Structure of Evolutionary Theory* unnamed (closers 4) |
-| [Alexander Grothendieck (1928–2014)](/positioning/persons/g/grothendieck/) | "largely rejected" unsourced; "the family fled to France (1933)", he stayed in Germany until 1939? (unchecked) (closers 4) |
+| [Alexander Grothendieck (1928–2014)](/positioning/persons/g/grothendieck/) | "the family fled to France (1933)", he stayed in Germany until 1939? (unchecked) (closers 4) |
 | [J. B. S. Haldane (1892–1964)](/positioning/persons/h/haldane/) | Communist Party "late 1930s" or 1942; Kimber award year (unchecked) (closers 4) |
 | [W. D. Hamilton (1936–2000)](/positioning/persons/h/hamilton/) | l.54 "anticipated" in page voice (gaps run) |
 | [Eduard Hanslick (1825–1904)](/positioning/persons/h/hanslick/) | source for the "motion" concession; "the moderns" unnamed (closers 4) |
@@ -334,7 +334,7 @@ Linked only from other person or subject pages. Last in the cycle, or raised und
 | [George C. Williams (1926–2010)](/positioning/persons/w/williams/) |  |
 | [E. O. Wilson (1929–2021)](/positioning/persons/w/wilson/) | Kitcher's critique (kitcher l.40) missing (closers 9) |
 | [David Sloan Wilson (1949–)](/positioning/persons/w/wilson-ds/) | Joseph Heath as critic not confirmed; critics of cultural group selection unnamed (closers 9) |
-| [Jessica Wilson (c. 1965–)](/positioning/persons/w/wilson-jm/) | |
+| [Jessica Wilson](/positioning/persons/w/wilson-jm/) | |
 | [Carl Woese (1928–2012)](/positioning/persons/w/woese/) | his reply on horizontal transfer unsourced (closers 9) |
 | [Stephen Wolfram (1959–)](/positioning/persons/w/wolfram/) | critics unnamed throughout (closers 9) |
 | [Sewall Wright (1889–1988)](/positioning/persons/w/wright/) | "anticipated" l.62 (gaps run); "Defenders argue" unnamed (closers 9) |
@@ -782,3 +782,5 @@ Left open by the cleanup of the N1–N8 items and its cold reviews:
 - **Anchor `gould-1981`** is *The Mismeasure of Man* on the Gould page and the 1981 *New York Review* piece on the Hutton page (where "deep time" and "world machine" rest); that piece is not on Gould's page (a `gould-1981b` there, if added).
 - **Dirac** ("Where Dirac stops"): the paragraph after the renormalisation sentences ("later isolation", "remained unproductive") names no source.
 - **Mach** (l.36): Huggett, Hoefer and Read's next sentence in the SEP ("And yet … GTR comes tantalizingly close to achieving those goals, in certain striking ways (cf. Hoefer 2014)") is not on the page: a possible counterweight, optional.
+- **Trivers:** the page gives his death as 12 March 2026, aged eighty-three; the review of 2026-12-24 recalls 12 March 2025, aged 82. Check at the source (title and index carry the date too).
+- **Searle:** the sentence on Berkeley's 2019 finding and the revocation of his emeritus status was cut as unsourced; it can come back as one dated sentence with an entry, if Jules wants it.

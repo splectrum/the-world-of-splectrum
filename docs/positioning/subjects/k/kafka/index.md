@@ -32,7 +32,7 @@ Kafka was built at [LinkedIn](https://en.wikipedia.org/wiki/LinkedIn) around 201
 
 - [Jay Kreps](/positioning/persons/k/kreps/) — co-creator of Kafka and co-founder and CEO of Confluent.
 - [Neha Narkhede](/positioning/persons/n/narkhede/) — co-creator of Kafka and co-founder and former CTO of Confluent.
-- [Jun Rao](/positioning/persons/r/rao/) — co-creator of Kafka, the distributed-systems core, and co-founder of Confluent.
+- [Jun Rao](/positioning/persons/r/rao/) — co-creator of Kafka and co-founder of Confluent.
 
 ## References
 

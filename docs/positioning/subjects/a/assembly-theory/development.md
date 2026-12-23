@@ -37,7 +37,7 @@ Public-facing accounts: [*Quanta Magazine*](#ball-2023), "A New Theory for the A
 
 ## Persons
 
-**Lee Cronin.** Regius Chair of Chemistry at the University of Glasgow; CEO of Chemify, the chemistry-automation company he founded. Background in inorganic chemistry, particularly polyoxometalates and self-assembling chemical systems. Cronin's laboratory work on chemical complexity — building and measuring increasingly complex molecular systems — provided the empirical base from which assembly theory's formal apparatus grew.
+**Lee Cronin.** Regius Chair of Chemistry at the University of Glasgow; founder of Chemify, the chemistry-automation company. Background in inorganic chemistry, particularly polyoxometalates and self-assembling chemical systems. Cronin's laboratory work on chemical complexity — building and measuring increasingly complex molecular systems — provided the empirical base from which assembly theory's formal apparatus grew.
 
 **Sara Imari Walker.** Theoretical physicist and astrobiologist. Professor in the School of Earth and Space Exploration at Arizona State University; Deputy Director of the Beyond Center for Fundamental Concepts in Science; external professor at the Santa Fe Institute; Berggruen Institute fellow. Background in theoretical physics with focus on origin of life. Walker brought the astrobiology framing — the question of what life is and how to detect it — and the broader metaphysical ambition that extended assembly theory from a measurement tool into a proposed account of time and complexity.
 

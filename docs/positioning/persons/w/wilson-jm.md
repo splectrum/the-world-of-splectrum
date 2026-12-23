@@ -1,15 +1,15 @@
 ---
 layout: default
 lastmod: 2026-09-09
-title: "Jessica Wilson (c. 1965–)"
+title: "Jessica Wilson"
 description: "Jessica Wilson's metaphysics of emergence: weak emergence as a proper subset of the base's powers, strong emergence as a power the base lacks."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Wilson, Jessica
 
-# Jessica Wilson (c. 1965–)
+# Jessica Wilson
 
-Jessica Wilson, the Toronto philosopher of metaphysical emergence, was born around 1965 (estimated from her 1987 BA; no published birth year). Her route into metaphysics ran through mathematics: a BA summa cum laude at UC San Diego (1987), years outside the academy, a first year of doctoral work at Colorado (1994–95), then the PhD at Cornell (2001). She was William Wilhartz Assistant Professor at Michigan (2002–05), and has been since 2005 at the University of Toronto Scarborough, where she is Professor of Philosophy. She was distinguished visiting professor at Edinburgh's Eidyn Centre (2014–16) and, with Jonathan Schaffer, recipient of the Phi Beta Kappa Society's Lebowitz Prize for philosophical achievement (2014). [*Metaphysical Emergence*](#wilson-2021) (Oxford, 2021) is the programme's book-length statement, gathering two decades of papers into a single framework.
+Jessica Wilson, the Toronto philosopher of metaphysical emergence, came to metaphysics through mathematics: a BA summa cum laude at UC San Diego (1987), years outside the academy, a first year of doctoral work at Colorado (1994–95), then the PhD at Cornell (2001). She was William Wilhartz Assistant Professor at Michigan (2002–05), and in 2005 moved to the University of Toronto Scarborough, where she became Professor of Philosophy. She was distinguished visiting professor at Edinburgh's Eidyn Centre (2014–16) and, with Jonathan Schaffer, recipient of the Phi Beta Kappa Society's Lebowitz Prize for philosophical achievement (2014). [*Metaphysical Emergence*](#wilson-2021) (Oxford, 2021) is the programme's book-length statement, gathering two decades of papers into a single framework.
 
 ---
 

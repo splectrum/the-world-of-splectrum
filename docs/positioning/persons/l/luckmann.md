@@ -15,7 +15,7 @@ description: "Thomas Luckmann, co-author of The Social Construction of Reality, 
 
 ## The social construction of reality
 
-The [1966 treatise](#berger-1966) with Berger is Luckmann's most widely known work. It redefined the **sociology of knowledge** as the study of everyday, taken-for-granted knowledge and set out the dialectic — externalisation, objectivation, internalisation — by which a shared world is produced and inherited; that account is developed on the [social construction of reality](/positioning/subjects/s/social-construction-of-reality/) subject page. Luckmann brought to the collaboration the deeper phenomenological training: the book's foundation in Schutz's lifeworld, the natural attitude, and the structures of everyday experience is the part of the synthesis most closely his.
+The [1966 treatise](#berger-1966) with Berger is Luckmann's most widely known work. It redefined the **sociology of knowledge** as the study of everyday, taken-for-granted knowledge and set out the dialectic — externalisation, objectivation, internalisation — by which a shared world is produced and inherited; that account is developed on the [social construction of reality](/positioning/subjects/s/social-construction-of-reality/) subject page.
 
 ---
 
