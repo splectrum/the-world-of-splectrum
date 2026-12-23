@@ -31,13 +31,13 @@ The vocabulary CAS has built for adaptive dynamics. The concepts group naturally
 
 **Adaptation.** Agents and populations changing through feedback with environment and one another. Holland distinguishes adaptation (population-level selection of successful strategies) from learning (individual-level adjustment of internal models). Both operate in CAS; neither is primary.
 
-**Coevolution.** Agents and environments shaping each other across time. The distinction from one-sided adaptation matters: in coevolution, the environment is not a fixed backdrop against which agents adapt — it is itself composed of other agents, and their adaptations change the conditions for everyone. The fitness landscape is not static; agents' actions reshape it, and the reshaped landscape alters agents' prospects. [Arthur](/positioning/persons/a/arthur/)'s increasing returns in economics: small initial advantages lock in through positive feedback, producing path-dependent outcomes that are historically contingent rather than convergent.
+**Coevolution.** Agents and environments shaping each other across time. The distinction from one-sided adaptation matters: in coevolution, the environment is not a fixed backdrop against which agents adapt — it is itself composed of other agents, and their adaptations change the conditions for everyone. The fitness landscape is not static; agents' actions reshape it, and the reshaped landscape alters agents' prospects.
 
 ---
 
 ## The structure of trajectories
 
-**Path dependence.** The trajectory matters; current state is not reducible to proximate causes. History shapes what futures are available and which are favoured.
+**Path dependence.** The trajectory matters; current state is not reducible to proximate causes. History shapes what futures are available and which are favoured. [Arthur](/positioning/persons/a/arthur/)'s increasing returns in economics: small initial advantages lock in through positive feedback, producing path-dependent outcomes that depend on early chance events.
 
 **Fitness landscape / dynamical landscape.** Topology over which agents or populations move; shape favours some routes and makes others harder. Kauffman's NK landscapes formalise this: N components, K epistatic interactions per component; at low K the landscape is smooth with a single peak; at high K it is rugged with many local optima. The landscape is reshaped by agents' trajectories through it.
 
@@ -47,7 +47,7 @@ The vocabulary CAS has built for adaptive dynamics. The concepts group naturally
 
 ## The critical regime
 
-**Phase transitions and criticality.** [Per Bak](/positioning/persons/b/bak/)'s self-organized criticality: systems driven toward critical states where small perturbations can trigger cascading events of any size — sand-pile dynamics, power-law distributions. [Christopher Langton](/positioning/persons/l/langton/)'s "edge of chaos" is a parallel proposal: that computation and adaptation are richest at the phase transition between ordered and chaotic regimes. In ordered regimes, perturbations die out and the system is frozen; in chaotic regimes, perturbations cascade without bound. At the edge, information propagates across the system without either dying or exploding — and it is here, Langton argues, that adaptive behaviour finds its purchase.
+**Phase transitions and criticality.** [Per Bak](/positioning/persons/b/bak/)'s self-organized criticality: systems driven toward critical states where small perturbations can trigger cascading events of any size — sand-pile dynamics, power-law distributions. [Christopher Langton](/positioning/persons/l/langton/)'s "edge of chaos" is a parallel proposal: that computation is best supported at the phase transition between ordered and chaotic regimes. In ordered regimes, perturbations die out and the system is frozen; in chaotic regimes, perturbations cascade without bound. At the edge, information propagates across the system without either dying or exploding — and it is here, Langton conjectures, that computation can arise. Norman Packard held that adapting systems move there; Melanie Mitchell and others could not reproduce his result.
 
 **Non-linearity and feedback.** Small changes can have large effects; outcomes loop back into conditions. Positive feedback amplifies departures from current state; negative feedback dampens them. The interplay drives the dynamics far from equilibrium.
 

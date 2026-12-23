@@ -17,7 +17,7 @@ description: "Technological evolution, from artefacts in Basalla, Mokyr and Arth
 
 The volume [John Ziman](#ziman-2000) edited, *Technological Innovation as an Evolutionary Process* (2000), asked how far the analogy holds: whether technological "memes" play the part of genes, in what sense invention is blind, and whether design makes technological change Lamarckian rather than Darwinian. Its contributors answered differently. [Joel Mokyr](#mokyr-2000) took the technique as his unit, with useful knowledge standing to techniques in a relation "somewhat reminiscent of the relation between the genotype and the phenotype", and set a limit: "the biological paradigm is too limiting for an explanation of cultural phenomena such as technology: in nature there is no feedback from the manifest entity to the underlying structure." In technology there is.
 
-[W. Brian Arthur](#arthur-2009)'s *The Nature of Technology* (2009) placed the mechanism outside Darwin altogether. "The base mechanism is not Darwinian. Radically novel technologies do not come into existence by the cumulation of small changes in earlier technologies. They spring from combining or integrating earlier technologies", and he called the result combinatorial evolution. Technologies have ancestors, as in Basalla, but the new arises by combination, not by the variation and selection of small differences.
+[W. Brian Arthur](#arthur-2009)'s *The Nature of Technology* (2009) placed the origin of new technologies outside Darwin. As he [put it later](#arthur-2019), "the base mechanism is not Darwinian. Radically novel technologies do not come into existence by the cumulation of small changes in earlier technologies. They spring from combining or integrating earlier technologies", and he called the result combinatorial evolution. Technologies have ancestors, as in Basalla, but the new arises by combination, not by the variation and selection of small differences.
 
 ## Technology as a whole
 
@@ -28,6 +28,7 @@ Two later authors use the word for the whole and treat it as a system with dynam
 ## References
 
 - <span id="arthur-2009"></span>**[Arthur, W. Brian](/positioning/persons/a/arthur/)** (2009). *The Nature of Technology: What It Is and How It Evolves*. New York: Free Press.
+- <span id="arthur-2019"></span>**[Arthur, W. Brian](/positioning/persons/a/arthur/)** (2019). [Combinatorial evolution: a theory of evolution for technology](https://stias.ac.za/2019/06/combinatorial-evolution-a-theory-of-evolution-for-technology). Seminar report, Stellenbosch Institute for Advanced Study.
 - <span id="basalla-1988"></span>**[Basalla, George](https://en.wikipedia.org/wiki/George_Basalla)** (1988). *The Evolution of Technology*. Cambridge: Cambridge University Press.
 - <span id="ellul-1954"></span>**[Ellul, Jacques](https://en.wikipedia.org/wiki/Jacques_Ellul)** (1954). *La Technique ou l'enjeu du siècle*. Paris: Armand Colin.
 - <span id="gille-1978"></span>**[Gille, Bertrand](https://en.wikipedia.org/wiki/Bertrand_Gille_(historian))** (1978). *Histoire des techniques*. Paris: Gallimard.

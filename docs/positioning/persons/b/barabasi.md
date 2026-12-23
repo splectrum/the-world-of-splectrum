@@ -1,61 +1,63 @@
 ---
 layout: default
+lastmod: 2026-12-23
 title: "Albert-László Barabási (1967–)"
-description: "Hungarian-American physicist of scale-free networks and preferential attachment, who found that many real-world networks share a common topology of hubs."
-lastmod: 2026-05-25
+description: "Albert-László Barabási, physicist: networks with hubs, why the rich get richer, strength against accident and weakness against attack."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Barabási
 
 # Albert-László Barabási (1967–)
 
-Albert-László Barabási, the network scientist of scale-free networks and preferential attachment, was born on 30 March 1967 in Csíkszereda (Miercurea Ciuc), Transylvania, Romania, to an ethnic Hungarian family. He studied physics at the University of Bucharest and took his PhD in physics from Boston University (1994). He was on the faculty at the University of Notre Dame, where he built the network-science research group. Since 2007 he has been Robert Gray Dodge Professor of Network Science and University Distinguished Professor at Northeastern University, Boston. He is director of the Center for Complex Network Research. He founded and directs the Network Science Institute at Northeastern, and is external faculty at the Central European University, Budapest. He was elected a member of the National Academy of Sciences (2020).
+[Albert-László Barabási](https://people.ceu.edu/albert-laszlo_barabasi), the physicist who asked why a few points in a network have so many links, was born in Transylvania, Romania, in 1967, to a Hungarian family. He studied in Bucharest and Budapest and took his doctorate at Boston University in 1994. In a year at a laboratory of IBM a book on algorithms led him to networks. He taught at the University of Notre Dame from 1995, and since 2007 he has led a centre for network research at Northeastern University in Boston. He wrote a textbook, [*Network Science*](#barabasi-2016) (2016), which can be read free online, and for general readers [*Linked*](#barabasi-2002) (2002) and [*The Formula*](#barabasi-2018) (2018).
 
-## Scale-free networks
+---
 
-The foundational paper is [Barabási and Réka Albert](#barabasi-1999), "Emergence of Scaling in Random Networks" (*Science*, 1999). Its observation was that when Barabási's group mapped the topology of the World Wide Web, the degree distribution (the number of links per page) did not follow the Poisson distribution predicted by [Erdős](https://en.wikipedia.org/wiki/Paul_Erd%C5%91s)–[Rényi](https://en.wikipedia.org/wiki/Alfr%C3%A9d_R%C3%A9nyi) random-graph theory. Instead it followed a power law — a few pages had enormous numbers of links, most had very few, with no characteristic scale in between. Barabási called these scale-free networks and proposed a mechanism — preferential attachment — that generates them.
+## Roads and airlines
 
-The same topology turned up in network after network: protein-protein interactions in cells, metabolic networks, the internet's physical infrastructure, airline routes, scientific citation patterns, actor collaboration networks. The ubiquity suggested a common generative mechanism rather than domain-specific explanations. The discovery helped establish network science as a discipline and gave [complex adaptive systems](/positioning/subjects/c/complex-adaptive-systems/) research a structural vocabulary for the interaction topologies on which adaptive dynamics play out.
+On a map of motorways every city is joined to a few others. No city has hundreds of roads. On a map of the airlines it is different. Most airports are small. A few, such as Chicago, are joined to very many others. These are the *hubs*.
 
-## Preferential attachment
+The older theory of networks, by Paul Erdős and Alfréd Rényi, joined points by lot. What comes out is like the map of roads. If one knows how many links there are on the average, one knows about how many each point has. In [1999](#barabasi-1999) Barabási and Réka Albert looked at real networks: film actors who had played in the same film, pages on the web, and papers that quote each other. These are like the map of airlines. Very many points have few links, and a few have very many. The share falls slowly and evenly, by what is called a *power law*. Here the average tells one nothing about a single point. So they called such networks *scale-free*.
 
-Preferential attachment is the mechanism Barabási proposed. New nodes joining a network connect preferentially to nodes that are already well-connected — the rich get richer. A new webpage is more likely to link to Google than to a random personal site. A new scientist is more likely to cite a highly cited paper. The mechanism is simple, local, and self-reinforcing: early hubs attract more connections, which makes them more visible, which attracts more connections.
+They held that this is so whatever the network consists of. But not without exception. An atom of carbon can be joined to four others at most, and so there can be no hubs. The electric power grid was still on the list of 1999. It is not of this kind, says the textbook.
 
-[Barabási and Albert](#barabasi-1999) showed mathematically that preferential attachment produces a power-law degree distribution — the signature of a scale-free network. The model requires only two ingredients: growth (new nodes are added over time) and preferential attachment (new links favour well-connected nodes). Neither ingredient is exotic; the claim is that scale-free topology is the natural outcome when networks grow and connections are not random.
+---
 
-The precedent: [Derek de Solla Price](#price-1976) had identified cumulative advantage in citation networks in 1976, and [Herbert Simon](#simon-1955) had studied similar dynamics in the 1950s. Barabási's contribution was to generalise the mechanism, connect it to network topology across domains, and embed it in a broader research programme.
+## The rich get richer
 
-## Network robustness and vulnerability
+Why are there hubs? The older models had two faults, say Barabási and Albert.
 
-Scale-free networks have a distinctive failure profile. Random node removal barely affects connectivity — most nodes are peripheral, and removing them changes little. But targeted removal of hubs is devastating: take out a few highly connected nodes and the network fragments. [Albert, Jeong, and Barabási](#albert-2000), "Error and Attack Tolerance of Complex Networks" (*Nature*, 2000) demonstrated this computationally and analytically.
+They began with all the points there. But real networks *grow*. New films are made, and new pages are written.
 
-The implication: scale-free networks are robust against random failure and vulnerable to targeted attack. The internet survives random router failures because most routers are peripheral; it would be fragile against coordinated attacks on major hubs. The same structure applies to biological networks (removal of highly connected proteins is more likely to be lethal) and to epidemiology (targeting hubs in contact networks is more effective than random vaccination).
+And they joined them blindly. But whoever comes new joins those who are joined to many already. A young actor gets a small part beside a famous one. Whoever writes a paper quotes what has been quoted often. This is called *preferential attachment*.
 
-## Network Science
+If one puts both into a computer, hubs come out. If one leaves out either, it does not work. Nobody has planned the hubs. They come about because each decides for himself, and because he sees best what is seen already. The authors speak of the rich who get richer. Others had seen this before. The textbook names George Udny Yule, Herbert Simon, Robert Merton and Derek de Solla Price.
 
-[*Linked: The New Science of Networks*](#barabasi-2002) (Perseus, 2002) brought the research programme to a general audience — the power-law discovery, preferential attachment, robustness and vulnerability, small-world properties, and applications from epidemiology to business. The book is accessible and ambitious, arguing that network science is a new discipline rather than a branch of physics or mathematics.
+**How a latecomer wins.** If that were all, the oldest would always be ahead. But when Google came, the web was six years old and there were other search engines. A few years later it was the largest hub. So the points must also differ in how good they are at making a link out of a meeting. This is called their *fitness*. Then one that comes late but is fitter can overtake the others ([Ginestra Bianconi and Barabási](#bianconi-2001), 2001).
 
-[*Network Science*](#barabasi-2016) (Cambridge University Press, 2016) is the textbook — the first comprehensive treatment of the field as a unified discipline. It covers random networks, scale-free networks, evolving networks, community structure, spreading phenomena, and network robustness, with mathematical treatment alongside visual and computational tools. The book is freely available online and has become the standard reference.
+---
 
-## Applications
+## Strong and weak
 
-Barabási's group has applied network analysis across domains:
+What happens to a network when something breaks? Albert, Hawoong Jeong and Barabási tried it in the computer ([2000](#albert-2000)). They took away five points in a hundred by lot. The ways between the others stayed as short as before. For most points are small, and chance mostly hits a small one. Then they took away the five in a hundred that had the most links. The ways became twice as long. A network with hubs bears accidents well and attacks badly. The one is the price of the other.
 
-**Biology.** Network medicine — the idea that diseases are not isolated malfunctions but perturbations of the interactome (the full network of protein-protein interactions in a cell). Diseases that affect overlapping network neighbourhoods share genetic origins and may respond to shared treatments. [Goh, Cusick, Valle, Childs, Vidal, and Barabási](#goh-2007), "The Human Disease Network" (*PNAS*, 2007).
+**In the cell.** The proteins in yeast form such a network. If one with few links is missing, the cell mostly goes on living. If it is one with very many, the cell dies about three times as often ([Jeong and others](#jeong-2001), 2001).
 
-**Epidemiology.** Contact-network models of disease spread. The scale-free structure of social contact networks means that epidemic dynamics differ from what homogeneous-mixing models predict — targeting hubs for vaccination is disproportionately effective.
+**In an epidemic.** If there is not enough medicine for all, it helps little to give it to people by lot. If it goes mostly to those who meet very many others, one may stop the disease, as their model shows ([Zoltán Dezső and Barabási](#dezso-2002), 2002).
 
-**Success and creativity.** [*The Formula: The Universal Laws Behind Success*](#barabasi-2018) (Little, Brown, 2018) applies network-science methods to the dynamics of success — how reputation, timing, and network position shape who succeeds and why. The work is more popular-science than the network-topology research; it extends the brand rather than the core programme.
+**Diseases.** One can also join two diseases when the same gene has to do with both. Such a map shows that many diseases have an origin in common. And there was something unexpected. Most of the genes that have to do with diseases are not hubs in the network of proteins. They are at its edge ([Kwang-Il Goh and others](#goh-2007), 2007).
 
-## Reception and critique
+---
 
-Network science as Barabási frames it has been influential and contested. The influence is clear: scale-free networks, preferential attachment, and network robustness are standard tools across physics, biology, computer science, and social science. The contestation comes on several fronts.
+## Critics
 
-**Are real networks truly scale-free?** [Aaron Clauset, Cosma Shalizi, and M.E.J. Newman](#clauset-2009) ("Power-Law Distributions in Empirical Data," *SIAM Review*, 2009) showed that rigorous statistical testing rejects the power-law hypothesis for many networks previously claimed to be scale-free. The degree distributions are heavy-tailed but may follow log-normals, stretched exponentials, or other forms rather than strict power laws. The debate continues; Barabási's group has responded with refined criteria and additional evidence.
+**Are they really everywhere?** To see a power law, one had often drawn the points on a certain kind of paper and looked whether they lie on a straight line. This is not enough, wrote [Aaron Clauset, Cosma Shalizi and M. E. J. Newman](#clauset-2009) (2009), for other curves look almost the same there. They gave a stricter test. [Anna Broido and Clauset](#broido-2019) (2019) then tried nearly a thousand networks. In only four of a hundred was the evidence of the strongest kind. In most, another curve fitted just as well or better. So there is probably no single cause for all.
 
-**Is preferential attachment the mechanism?** Alternative mechanisms (fitness-based attachment, optimisation, geographic constraints) can produce heavy-tailed distributions without strict preferential attachment. The mechanism may be one of several rather than the universal generator.
+Barabási [answered](#barabasi-2018b) with a stone and a feather that fall from a window. Neither falls exactly as Newton's law says, because of the air. Nobody says that the law is refuted. One adds the air. So growth and preference make the hubs, and other things bend the curve. [Petter Holme](#holme-2019) (2019) finds that the two sides mean different things. For the one, *scale-free* is said of an ideal, and for the other of the networks that there are.
 
-**Disciplinary scope.** Some critics argue that "network science" as a single discipline overstates the coherence of what is really a toolkit applied across existing disciplines. Network analysis is a method; whether it constitutes a science is contested.
+**Is the internet weak at its hubs?** [Lun Li, John Doyle and others](#li-2005) (2005) say no. The machines in the middle of the internet are very fast, and each is joined to only a few others. Those with many links are at the edge. If one of them fails, the whole goes on. Two networks can have the same number of links at each point and yet be built quite differently. So it is not enough to count. (They speak of single machines, and the paper of 2000 of larger parts.)
+
+---
 
 ## References
 
@@ -63,8 +65,17 @@ Network science as Barabási frames it has been influential and contested. The i
 - <span id="barabasi-1999"></span>**Barabási, Albert-László** and [Réka Albert](https://en.wikipedia.org/wiki/R%C3%A9ka_Albert) (1999). [Emergence of scaling in random networks](https://doi.org/10.1126/science.286.5439.509). *Science* 286(5439): 509–512.
 - <span id="barabasi-2002"></span>**Barabási, Albert-László** (2002). *Linked: The New Science of Networks*. Cambridge, MA: Perseus.
 - <span id="barabasi-2016"></span>**Barabási, Albert-László** (2016). [*Network Science*](http://networksciencebook.com/). Cambridge: Cambridge University Press.
-- <span id="barabasi-2018"></span>**Barabási, Albert-László** (2018). *The Formula: The Universal Laws Behind Success*. New York: Little, Brown.
+- <span id="barabasi-2018"></span>**Barabási, Albert-László** (2018). *The Formula: The Universal Laws of Success*. New York: Little, Brown.
+- <span id="barabasi-2018b"></span>**Barabási, Albert-László** (2018). [Love is all you need: Clauset's fruitless search for scale-free networks](https://tildesites.bowdoin.edu/~mirfan/files/barabasi-loveisallyouneed.pdf). 6 March.
+- <span id="bianconi-2001"></span>**[Bianconi, Ginestra](https://en.wikipedia.org/wiki/Ginestra_Bianconi)** and Albert-László Barabási (2001). [Competition and multiscaling in evolving networks](https://doi.org/10.1209/epl/i2001-00260-6). *Europhysics Letters* 54(4): 436–442.
+- <span id="broido-2019"></span>**Broido, Anna D.** and [Aaron Clauset](https://en.wikipedia.org/wiki/Aaron_Clauset) (2019). [Scale-free networks are rare](https://doi.org/10.1038/s41467-019-08746-5). *Nature Communications* 10: 1017.
 - <span id="clauset-2009"></span>**[Clauset, Aaron](https://en.wikipedia.org/wiki/Aaron_Clauset)**, [Cosma Rohilla Shalizi](https://en.wikipedia.org/wiki/Cosma_Shalizi) and [M. E. J. Newman](https://en.wikipedia.org/wiki/Mark_Newman) (2009). [Power-law distributions in empirical data](https://doi.org/10.1137/070710111). *SIAM Review* 51(4): 661–703.
+- <span id="dezso-2002"></span>**Dezső, Zoltán** and Albert-László Barabási (2002). [Halting viruses in scale-free networks](https://doi.org/10.1103/PhysRevE.65.055103). *Physical Review E* 65(5): 055103.
 - <span id="goh-2007"></span>**Goh, Kwang-Il**, Michael E. Cusick, David Valle, Barton Childs, Marc Vidal and Albert-László Barabási (2007). [The human disease network](https://doi.org/10.1073/pnas.0701361104). *Proceedings of the National Academy of Sciences* 104(21): 8685–8690.
-- <span id="price-1976"></span>**[Price, Derek J. de Solla](https://en.wikipedia.org/wiki/Derek_J._de_Solla_Price)** (1976). [A general theory of bibliometric and other cumulative advantage processes](https://doi.org/10.1002/asi.4630270505). *Journal of the American Society for Information Science* 27(5): 292–306.
-- <span id="simon-1955"></span>**[Simon, Herbert A.](https://en.wikipedia.org/wiki/Herbert_A._Simon)** (1955). [On a class of skew distribution functions](https://doi.org/10.1093/biomet/42.3-4.425). *Biometrika* 42(3–4): 425–440.
+- <span id="holme-2019"></span>**Holme, Petter** (2019). [Rare and everywhere: perspectives on scale-free networks](https://doi.org/10.1038/s41467-019-09038-8). *Nature Communications* 10: 1016.
+- <span id="jeong-2001"></span>**Jeong, Hawoong**, Sean P. Mason, Albert-László Barabási and Zoltán N. Oltvai (2001). [Lethality and centrality in protein networks](https://doi.org/10.1038/35075138). *Nature* 411(6833): 41–42.
+- <span id="li-2005"></span>**Li, Lun**, David Alderson, Reiko Tanaka, [John C. Doyle](https://en.wikipedia.org/wiki/John_Doyle_%28engineer%29) and Walter Willinger (2005). [Towards a theory of scale-free graphs: definition, properties, and implications](https://arxiv.org/abs/cond-mat/0501169). *Internet Mathematics* 2(4): 431–523.
+
+---
+
+See also: [Complex adaptive systems](/positioning/subjects/c/complex-adaptive-systems/)

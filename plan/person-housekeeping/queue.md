@@ -94,7 +94,6 @@ The working list for `process/person-housekeeping.md`: who is next, and what is 
 | [George Kelly (1905–1967)](/positioning/persons/k/kelly/) | critics of over-rationalism unnamed (closers 5) |
 | [Philip Kitcher (1947–)](/positioning/persons/k/kitcher/) | challengers of *The Ethical Project* unnamed, no body entry; "turn the contemporary conception inside out" used on two pages, missing here (closers 5) |
 | [Susanne K. Langer (1895–1985)](/positioning/persons/l/langer/) | no critical reception left (Nagel 1943, Beardsley 1958, Kivy 1989 in the SEP); "unconsummated symbol" and levelling the hierarchy missing (closers 5); "levelled the hierarchy" and "genuinely coequal" (symbolic-forms) not on her page (subject closers) |
-| [Christopher Langton (1948–)](/positioning/persons/l/langton/) | critics of the edge of chaos unnamed (closers 5) |
 | [Bruno Latour (1947–2022)](/positioning/persons/l/latour/) |  |
 | [Lynn Margulis (1938–2011)](/positioning/persons/m/margulis/) |  |
 | [Karl Marx (1818–1883)](/positioning/persons/m/marx/) | Popper's critique (popper l.22, 26) missing; his reading of Darwin (mutualism l.26) missing; "whether the early Marx" unnamed sides (closers 6) |
@@ -115,11 +114,7 @@ Linked only from other person or subject pages. Last in the cycle, or raised und
 
 | Person | Known flags |
 |---|---|
-| [W. Brian Arthur (1945–)](/positioning/persons/a/arthur/) |  |
 | [J. L. Austin (1911–1960)](/positioning/persons/a/austin-jl/) | critics of ordinary usage unnamed; who pressed how illocutionary force is conventionally fixed (Strawson? unchecked) (closers 1) |
-| [Robert Axelrod (1943–)](/positioning/persons/a/axelrod/) |  |
-| [Per Bak (1948–2002)](/positioning/persons/b/bak/) |  |
-| [Albert-László Barabási (1967–)](/positioning/persons/b/barabasi/) |  |
 | [Roland Barthes (1915–1980)](/positioning/persons/b/barthes/) |  |
 | [Alexander Gottlieb Baumgarten (1714–1762)](/positioning/persons/b/baumgarten/) | site review A10: report only what he held; the page-voice argument for the subordination thesis goes; "a theory of cognition, not of art": check against *Aesthetica* § 1 (theory of the liberal arts) (closers 1) |
 | [Simone de Beauvoir (1908–1986)](/positioning/persons/b/beauvoir/) | silent on *Les Temps modernes* and her 1955 rebuttal (Merleau-Ponty round); site review A9: no link from a subject or ring; hook: the Other, situated freedom (subjectivity), to be linked from the subject or ring that uses it; later feminist critics unnamed; the step from my freedom to everyone's needs a presser (closers 1) |
@@ -167,7 +162,6 @@ Linked only from other person or subject pages. Last in the cycle, or raised und
 | [Michel Henry (1922–2002)](/positioning/persons/h/henry/) |  |
 | [Heraclitus (c. 535–c. 475 BCE)](/positioning/persons/h/heraclitus/) | "Everything flows" and the bow and lyre (B51) relied on elsewhere, not on the page (closers 4) |
 | [Richard Hofstadter (1916–1970)](/positioning/persons/h/hofstadter/) | who calls the status-anxiety reading condescending (closers 4) |
-| [C.S. Holling (1930–2019)](/positioning/persons/h/holling/) |  |
 | [G. Evelyn Hutchinson (1903–1991)](/positioning/persons/h/hutchinson/) | site review A9: no link from a subject or ring; hook: the niche, to be linked from the subject or ring that uses it; guano monograph: *Bulletin of the AMNH*, not APS *Transactions*? (unchecked) (closers 4) |
 | [Thomas Henry Huxley (1825–1895)](/positioning/persons/h/huxley/) | "The Struggle for Existence in Human Society" (1888) and the 1878 *Britannica* article relied on elsewhere, missing (closers 4) |
 | [Roman Jakobson (1896–1982)](/positioning/persons/j/jakobson/) |  |
@@ -178,7 +172,6 @@ Linked only from other person or subject pages. Last in the cycle, or raised und
 | [Jean-Baptiste Lamarck (1744–1829)](/positioning/persons/l/lamarck/) |  |
 | [F. William Lawvere (1937–2023)](/positioning/persons/l/lawvere/) | Buffalo from 1974 or 1969, place of death (Wikipedia differs); Ehresmann called a philosopher; set-theoretic critics unnamed (Feferman? Hellman? unchecked) (closers 5) |
 | [Claude Lévi-Strauss (1908–2009)](/positioning/persons/l/levi-strauss/) | "later anthropology" unnamed (closers 5) |
-| [Edward Lorenz (1917–2008)](/positioning/persons/l/lorenz/) |  |
 | [James Lovelock (1919–2022)](/positioning/persons/l/lovelock/) | presser of the Daisyworld limit (Kirchner? unchecked); "never claimed" unsourced; Gould's and Doolittle's lines (life/definitions l.62) missing; Amsterdam quotation unchecked (closers 5) |
 | [Thomas Luckmann (1927–2016)](/positioning/persons/l/luckmann/) |  |
 | [Saunders Mac Lane (1909–2005)](/positioning/persons/m/mac-lane/) | his position on foundations: the SEP has him proposing certain toposes as "a genuine foundation for mathematics" (1986); "sympathetic but cautious" unsourced; check *Form and Function* (closers 6) |
@@ -187,7 +180,6 @@ Linked only from other person or subject pages. Last in the cycle, or raised und
 | [Larry Masinter](/positioning/persons/m/masinter/) |  |
 | [John Maynard Smith (1920–2004)](/positioning/persons/m/maynard-smith/) | names neither Hamilton nor kin selection (gaps run); no critical reception on the page (closers 6) |
 | [Peter Medawar (1915–1987)](/positioning/persons/m/medawar/) | "confirmed the clonal selection theory" out of order for 1953 (closers 6) |
-| [Melanie Mitchell](/positioning/persons/m/mitchell/) |  |
 | [Joel Mokyr (1946–)](/positioning/persons/m/mokyr/) |  |
 | [Lewis Henry Morgan (1818–1881)](/positioning/persons/m/morgan-lh/) | l.14 adoption 1847 against 1846 (White) (gaps run) |
 | [Lewis Mumford (1895–1990)](/positioning/persons/m/mumford/) |  |
@@ -196,7 +188,6 @@ Linked only from other person or subject pages. Last in the cycle, or raised und
 | [Neha Narkhede](/positioning/persons/n/narkhede/) |  |
 | [Richard R. Nelson (1930–2025)](/positioning/persons/n/nelson/) |  |
 | [Martha Nussbaum (1947–)](/positioning/persons/n/nussbaum/) | critics of the list's universality unnamed (closers 6) |
-| [Elinor Ostrom (1933–2012)](/positioning/persons/o/ostrom/) | site review B: lead to be selected by SPLectrum's use (successes only); site review B: index label "political economist" |
 | [Ivan Pavlov (1849–1936)](/positioning/persons/p/pavlov/) |  |
 | [Plato (c. 428–348 BCE)](/positioning/persons/p/plato/) |  |
 | [George Price (1922–1975)](/positioning/persons/p/price/) | day of birth to confirm (16 October by Wikipedia, 6 October by Wikidata; Harman 2010); Manhattan Project at Chicago by his own CV, page has Argonne; tautology critic unnamed (van Veelen? unchecked); Hamilton's quotation unchecked (closers 7) |
@@ -206,7 +197,6 @@ Linked only from other person or subject pages. Last in the cycle, or raised und
 | [Śaṅkara (c. 700–750 CE)](/positioning/persons/s/sankara/) | opponents on māyā unnamed (Rāmānuja?); Maṇḍana Miśra as "post-Śaṅkara" doubtful; nihilism charge without place (closers 7); l.46 has Candrakīrti answering him, but by our dates Candrakīrti came first (metaphysics closers) |
 | [Robert Sapolsky (1957–)](/positioning/persons/s/sapolsky/) |  |
 | [Jean-Paul Sartre (1905–1980)](/positioning/persons/s/sartre/) | omits Beauvoir from the founding of *Les Temps modernes*, and tells the break with Merleau-Ponty (its home is now Merleau-Ponty's page) (Merleau-Ponty round); site review B: lead to be selected by SPLectrum's use; l.14 the Aron conversation "in a Berlin café": probably Paris, check (gaps run) |
-| [Thomas Schelling (1921–2016)](/positioning/persons/s/schelling/) |  |
 | [Friedrich Schiller (1759–1805)](/positioning/persons/s/schiller/) | "independent from truth" and "truth lives on in the illusion of art": wording untraced (Letters XXVI and IX); Hegel's "if the split is misconceived" unsourced (closers 7) |
 | [August Schleicher (1821–1868)](/positioning/persons/s/schleicher/) |  |
 | [Friedrich Schleiermacher (1768–1834)](/positioning/persons/s/schleiermacher/) | critics of Gadamer's reading unnamed (Frank? Kimmerle? unchecked) (closers 7) |
@@ -241,9 +231,7 @@ Linked only from other person or subject pages. Last in the cycle, or raised und
 | [E. O. Wilson (1929–2021)](/positioning/persons/w/wilson/) | Kitcher's critique (kitcher l.40) missing (closers 9) |
 | [Jessica Wilson](/positioning/persons/w/wilson-jm/) | |
 | [Carl Woese (1928–2012)](/positioning/persons/w/woese/) | his reply on horizontal transfer unsourced (closers 9) |
-| [Stephen Wolfram (1959–)](/positioning/persons/w/wolfram/) | critics unnamed throughout (closers 9) |
 | [Sewall Wright (1889–1988)](/positioning/persons/w/wright/) | "anticipated" l.62 (gaps run); "Defenders argue" unnamed (closers 9) |
-| [Hector Zenil (1979–)](/positioning/persons/z/zenil/) | the 2025 reply claims more than we give (a different complexity class); paper of 2018 in *Royal Society Open Science* missing (closers 9) |
 
 ## Flags from the summary sweep (2026-12-17)
 
@@ -422,7 +410,6 @@ Batch P1 (a, c):
 - **Alexander:** "though descended on its physical side from lower forms of existence, is, when it comes, a new quality in the world" is not in the open scans of *Space, Time and Deity*; source needed.
 - **Arendt:** Benhabib, Honig and Habermas carry arguments with no work named; the *Eichmann* and *Human Condition* quotations are unchecked; the letter to Scholem ("is never 'radical'", "possesses neither depth nor any demonic dimension") may follow the 1964 *Encounter* exchange (22(1)), not the 2017 translation the entry names: check.
 - **Aristotle:** the *Poetics* quotation "more philosophical and more serious than history" is neither Butcher nor Bywater, probably Halliwell (Loeb, 1995), unchecked; the Hadot and Rackham (*Eudemian Ethics*) quotations are unchecked; Williams's objection still has no work. Ancient entries carry their passage in the entry, so the same Aristotle work reads slightly differently on Aristotle, Democritus and Empedocles: a rule question for the Detailed rules.
-- **Arthur:** the *Nature of Technology* quotation is unchecked.
 - **Candrakīrti:** the translation of *Vigrahavyāvartanī* 29 matches neither Bhattacharya (the edition the entry names) nor Westerhoff; identify it, or mark it as rendered from the Sanskrit.
 - **Carroll:** the *From Eternity to Here* quotation is unchecked; Smolin's and Woit's criticisms have no work (2006 books likely).
 - **Cassirer:** the *Essay on Man* and Lofts-translation quotations are unchecked; Krois's embodied-expression argument has no work. An open copy of the 1942 *Logik der Kulturwissenschaften* is listed in Göteborg's repository (hdl.handle.net/2077/53745), behind a bot check: link it after a browser check.
@@ -460,7 +447,6 @@ Batch P8 (m):
 - **Maynard Smith:** the ESS definition may be shortened against the 1982 book; the *Major Transitions* quotation is unchecked.
 - **Medawar:** "Dawkins dedicated *The Extended Phenotype* to him" looks doubtful; check. The Teilhard review quotation is unchecked.
 - **Merleau-Ponty:** the quotations "as Landes quotes it" (*The Merleau-Ponty Dictionary*, 2013) need a lawful copy.
-- **Mitchell:** "If there is a general science of complexity…": unchecked.
 - **Mokyr:** the evolutionary-analogy quotations are routed to Mokyr (2000), the chapter in Ziman's *Technological Innovation as an Evolutionary Process*, on the strength of the technology page; the quotations and the chapter's pages are unchecked.
 - **Mumford:** the *Technics and Civilization* and *Technics and Human Development* quotations: unchecked.
 - **Murdoch:** "the fat relentless ego", "invigorates without consoling", "too shallow and flimsy…", Lovibond's line and "where it doesn't matter whether you're male or female": unchecked.
@@ -506,7 +492,6 @@ Batch P12 (w, z):
 - **Wittgenstein:** the *Investigations* quotations (Anscombe) cannot be checked against a lawful open copy; the letter to von Ficker names no source; Baker and Hacker name no works.
 - **Wilson (Jessica):** "presently good reason to think that there is libertarian free will…" is unchecked; the 2015 paper's volume is dated 2016 by Crossref.
 - **Zahavi:** the Henry and Habermas disputes and the critics in "Where Zahavi stops" (Schmid, Metzinger, Albahari, Higgins) name no works; *Husserl's Phenomenology* is 2003 on the page and 2002 in Open Library; a 2018 reply reads "present themselves differently" where the page has "are given differently".
-- **Zenil:** the page and *The algorithmic information theory debate* (assembly theory) name "Allen Uthamacumaran"; Crossref and the entry give "Abicumaran Uthamacumaran". The HAL thesis link sits behind a bot check.
 - **Zermelo:** Boltzmann's 10^(10^19)-year estimate and his reply name no work (also on Boltzmann); Gödel (1938) links his person page (entries `godel-1938` and `cohen-1963` are on it), Cohen (1963) stays a Wikipedia link; the 1904 critics (Borel and others) name no works.
 - **Zhuangzi:** Sima Qian's *Shiji* is unrouted and needs an edition; the ctext copy has no edition year; "the swimmer" stands unexplained.
 - **Names that cite a work the page does not name:** Wallace (van Wyhe, Costa; Berry's "a prisoner of scientific parentheses"); Williams (Fisher's and Haldane's scepticism); Wright (the Dobzhansky–Wright *Genetics of Natural Populations* papers); Wilson (D. S.) (Frank and Gardner, Heath, West and Gardner); Woese (Crick's "frozen accident", Doolittle); Wolfram (Gorard); Wolpert (the physical limits of inference); Wong (Williams on relativism).

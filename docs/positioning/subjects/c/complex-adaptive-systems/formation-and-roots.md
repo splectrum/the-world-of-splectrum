@@ -27,7 +27,7 @@ First-order cybernetics studied feedback and regulation from an external observe
 
 ### Chaos and nonlinear dynamics
 
-[Edward Lorenz](#lorenz-1963)'s 1963 paper on deterministic non-periodic flow showed that simple deterministic systems can produce behaviour indistinguishable from randomness — sensitive dependence on initial conditions, the signature of chaos. [Ilya Prigogine](/positioning/persons/p/prigogine/)'s work on dissipative structures (Nobel 1977) showed the other side: order arising far from equilibrium, sustained by the throughflow of energy. [*Order Out of Chaos*](#prigogine-1984) ([Prigogine](#prigogine-1984) and [Stengers](#prigogine-1984), 1984 — coincidentally the year of SFI's founding) synthesised this for a broad audience. CAS shares non-linearity with the chaos tradition; it adds the adaptive agent that changes its strategies through interaction, which chaos does not centre.
+[Edward Lorenz](#lorenz-1963)'s 1963 paper on deterministic non-periodic flow showed that simple deterministic systems can produce irregular behaviour that never repeats — sensitive dependence on initial conditions, the signature of chaos. [Ilya Prigogine](/positioning/persons/p/prigogine/)'s work on dissipative structures (Nobel 1977) showed the other side: order arising far from equilibrium, sustained by the throughflow of energy. [*Order Out of Chaos*](#prigogine-1984) ([Prigogine](#prigogine-1984) and [Stengers](#prigogine-1984), 1984 — coincidentally the year of SFI's founding) synthesised this for a broad audience. CAS shares non-linearity with the chaos tradition; it adds the adaptive agent that changes its strategies through interaction, which chaos does not centre.
 
 ### Artificial life
 
@@ -39,7 +39,7 @@ A distinct feeder tradition. [John von Neumann](#von-neumann-1966)'s work on sel
 
 ### Holland at Michigan
 
-[John Holland](/positioning/persons/h/holland/) began developing genetic algorithms in the early 1960s at the University of Michigan. [*Adaptation in Natural and Artificial Systems*](#holland-1975) (1975) was the founding text: populations of candidate solutions evolving through selection, crossover, and mutation, with the schema theorem as Holland's mathematical account of why the process works, an account later put to the test ([Methodologies](/positioning/subjects/c/complex-adaptive-systems/methodologies/)). The BACH group (Burks, Axelrod, Cohen, Holland) at Michigan formed the early intellectual community. Classifier systems extended the framework toward learning agents — rule-based systems that adapt through experience. Holland arrived at SFI with a developed framework and a generation of students.
+[John Holland](/positioning/persons/h/holland/) began developing genetic algorithms in the early 1960s at the University of Michigan. [*Adaptation in Natural and Artificial Systems*](#holland-1975) (1975) was the founding text: populations of candidate solutions evolving through selection, crossover, and mutation, with the schema theorem as Holland's mathematical account of why the process works, an account later put to the test ([Methodologies](/positioning/subjects/c/complex-adaptive-systems/methodologies/)). From the 1980s the BACH group at Michigan (Burks, Axelrod, Cohen, Holland) met to discuss adaptive systems of all kinds. Classifier systems extended the framework toward learning agents — rule-based systems that adapt through experience. Holland arrived at SFI with a developed framework and a generation of students.
 
 ### Kauffman's autocatalysis and order-for-free
 

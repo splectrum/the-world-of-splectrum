@@ -53,11 +53,12 @@ Two nineteenth-century traditions sit alongside mutualism, sharing the anti-mono
 
 Mutualism persists as a current within libertarian socialist thought, overlapping with anarcho-syndicalism and cooperative economics. Late twentieth and twenty-first century developments have brought mutualist ideas into new domains:
 
-- **[Elinor Ostrom](#ostrom-1990)** — [*Governing the Commons*](#ostrom-1990) (1990). Commons governance through voluntary, self-organising institutional arrangements.
 - **[Yochai Benkler](#benkler-2002)** — "commons-based peer production" ([2002](#benkler-2002)); [*The Wealth of Networks*](#benkler-2006) (2006).
 - **[Michel Bauwens](https://en.wikipedia.org/wiki/Michel_Bauwens)** — P2P Foundation (2005); peer-to-peer theory and commons transition.
 - **Trebor Scholz** — "platform cooperativism" (2014 onward); cooperatively owned digital platforms.
 - **Solidarity economy and mutual aid networks** — twenty-first century revival, with notable expansion from 2020 onward.
+
+Beside these stands research that does not come from mutualism: [Elinor Ostrom](/positioning/persons/o/ostrom/)'s [*Governing the Commons*](#ostrom-1990) (1990), on when the users of a shared resource can govern it by their own rules.
 
 ## Anthropological perspectives
 

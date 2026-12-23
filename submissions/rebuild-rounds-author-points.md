@@ -60,3 +60,11 @@ Lines on seed, ring and glossary pages that a rebuilt person page and its source
 29. **Seed, *From arrow to historicity*, l.30.** The sentence from *The End of Certainty* could not be verified (book not open). L.50, 52 and 56: "retention" is given to Prigogine; the word is in neither of his Nobel texts of 1977.
 30. **Seed, *Interrelational pluralism*, l.24, and the dialogism close-affinity page, l.22.** Bateson's words are "a difference *which* makes a difference", not "that makes".
 31. **Seed, *The arrow of time*, l.28.** Anderson's sentence: sources print "at each level" and "at each new level"; the article of 1972 was not open. A copy from you would settle it, and the examples that follow it.
+
+## From batches nine and ten (complexity; life, mathematics and mind)
+
+32. **Post 2030-01-04 (meaning patterns).** The prisoner's dilemma as "mutual choice under uncertainty": in it confessing pays whatever the other does, so uncertainty is not the point.
+33. **Seed, *The arrow of time*, l.54.** The quotation given to Sean Carroll ("The reason we remember the past and not the future…") was not found in any source opened. Checked alternative, from his *Scientific American* interview: "The fact that you can remember yesterday but not tomorrow is because of entropy."
+34. **Seed, *The arrow of time*, l.22.** A bounded mechanical system "must eventually return": Zermelo and Poincaré allow rare starting states that never do.
+35. **Post 2026-09-20 (process models), l.17.** "Ignition can be watched happening": the joint test of 2025 found a general lack of it when the picture goes away; Dehaene's group says that it was confirmed when the picture appears. And *Neural Darwinism* is not only a book title; Edelman uses it for the theory himself.
+36. **Where the story of Dehaene lives.** On the Baars page the neuronal version is now one section, and the test of 2025 stands under the critics. Two other ways: move both to *Process models of the brain*, or give Dehaene a page of his own.

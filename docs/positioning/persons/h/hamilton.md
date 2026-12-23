@@ -29,6 +29,8 @@ Hamilton's solution: an allele for altruism can spread if the benefit to recipie
 
 The implications were wide. Kin selection ([Maynard Smith](#maynard-smith-1964)'s term, 1964) — the preferential direction of altruism toward relatives — follows directly. The extraordinary social organisation of the Hymenoptera (ants, bees, wasps) is explained by their haplodiploid genetics, which makes sisters more closely related to each other (r = 0.75) than mothers are to daughters (r = 0.5), favouring worker sterility. Hamilton's haplodiploidy hypothesis has since been complicated — eusociality has evolved in diploid species too. Inclusive fitness theory has been challenged on mathematical grounds ([Nowak, Tarnita, and Wilson](#nowak-2010), 2010) and defended in a reply signed by 137 evolutionary biologists ([Abbot and others](#abbot-2011), 2011); the exchange is told under [Wilson](/positioning/persons/w/wilson/).
 
+With [Robert Axelrod](#axelrod-1981) (1981) he asked how cooperation can arise without kinship. If the same two are likely to meet again, answering like with like can hold, even among bacteria.
+
 ---
 
 ## Sex and parasites
@@ -52,6 +54,7 @@ Hamilton's work on [extraordinary sex ratios](#hamilton-1967) (1967) and later o
 ## References
 
 - <span id="abbot-2011"></span>**Abbot, Patrick** and 136 others (2011). [Inclusive fitness theory and eusociality](https://doi.org/10.1038/nature09831). *Nature* 471(7339): E1–E4.
+- <span id="axelrod-1981"></span>**[Axelrod, Robert](/positioning/persons/a/axelrod/)** and W. D. Hamilton (1981). [The evolution of cooperation](https://doi.org/10.1126/science.7466396). *Science* 211(4489): 1390–1396.
 - <span id="carroll-1871"></span>**[Carroll, Lewis](https://en.wikipedia.org/wiki/Lewis_Carroll)** (1871). [*Through the Looking-Glass, and What Alice Found There*](https://www.gutenberg.org/ebooks/12). London: Macmillan.
 - <span id="hamilton-1964"></span>**Hamilton, W. D.** (1964). The genetical evolution of social behaviour, [I](https://doi.org/10.1016/0022-5193%2864%2990038-4) and [II](https://doi.org/10.1016/0022-5193%2864%2990039-6). *Journal of Theoretical Biology* 7(1): 1–16, 17–52.
 - <span id="hamilton-1967"></span>**Hamilton, W. D.** (1967). [Extraordinary sex ratios](https://doi.org/10.1126/science.156.3774.477). *Science* 156(3774): 477–488.

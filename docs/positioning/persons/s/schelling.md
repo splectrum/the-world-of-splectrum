@@ -1,47 +1,88 @@
 ---
 layout: default
+lastmod: 2026-12-23
 title: "Thomas Schelling (1921–2016)"
-description: "American economist and game theorist: focal points, the segregation model, Micromotives and Macrobehavior, and nuclear strategy and arms control."
-lastmod: 2026-05-25
+description: "Thomas Schelling, economist: meeting without a word, the burnt bridge, fear that feeds on fear, pennies and nickels, and his critics."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Schelling
 
 # Thomas Schelling (1921–2016)
 
-Thomas Schelling, the economist and game theorist of [*The Strategy of Conflict*](#schelling-1960) (1960), was born on 14 April 1921 in Oakland, California. He earned a BA in economics from the University of California, Berkeley (1944) and a PhD in economics from Harvard (1951). He worked in the Marshall Plan administration in Europe and at the RAND Corporation. He was on the faculty at Yale, then Harvard (1958–90), then the University of Maryland. He received the Nobel Memorial Prize in Economics (2005, shared with [Robert Aumann](https://en.wikipedia.org/wiki/Robert_Aumann)) for "having enhanced our understanding of conflict and cooperation through game-theory analysis." He died on 13 December 2016 in Bethesda, Maryland.
+[Thomas Schelling](https://www.nobelprize.org/prizes/economic-sciences/2005/schelling/biographical/), the economist who studied how people act when each must guess what the other will do, was born in Oakland, California, in 1921. He studied at Berkeley and Harvard. After the war he worked on American aid for Europe, in Copenhagen, Paris and Washington. What he learnt there about bargaining was the ground of his later work. He was professor at Yale, then at Harvard for thirty-one years, and from 1990 at the University of Maryland. In 2005 he received the prize in economic sciences in memory of Alfred Nobel, together with Robert Aumann. He died in 2016.
 
-## Focal points
+---
 
-[*The Strategy of Conflict*](#schelling-1960) (Harvard University Press, 1960) reframed game theory. [Von Neumann](/positioning/persons/v/von-neumann/) and Morgenstern's tradition treated games as formal structures with mathematically derived solutions. Schelling asked: how do real people coordinate when they have no way to communicate? The answer: focal points — outcomes that are salient, conspicuous, or culturally obvious, even though nothing in the formal structure of the game picks them out.
+## Meeting without a word
 
-The classic example: two people are told to meet somewhere in New York City on a given day, without being able to communicate. Where do they go? When? Schelling's respondents overwhelmingly chose Grand Central Station at noon — not because it is the optimal meeting point but because it is the obvious one. Coordination succeeds through shared expectations, not through calculation.
+You are to meet somebody in New York tomorrow, and you cannot speak to each other beforehand. Where do you go, and when? Most of those whom Schelling asked said: to Grand Central Station, at noon. They were mostly students, who used to come to New York by train and to meet at the clock there. Later students hardly ever gave this answer, he said in [an interview](#steelman-2005). So it does not lie in the station. It lies in what both know, and know of each other.
 
-The contribution is to show that game theory's formal solutions miss something essential about strategic interaction: that real coordination depends on shared cultural knowledge, salience, and context — none of which appears in the payoff matrix. The focal point is not a formal concept; it is a recognition that formalism is not enough.
+He had first asked himself this on a journey across America. What would he and his two friends do if they lost each other in a strange town? Each thought it over for himself. All three would have gone to the main post office.
 
-## The segregation model
+Such a place is now called a *focal point*. In [*The Strategy of Conflict*](#schelling-1960) (1960) he says that one often finds one another in this way, and not only in cities. If two people are to name the same number and may not speak, most of them say *one*. No calculation tells one which place it will be. One must look at the people. No more can one prove that a joke is funny, he remarks. The philosopher [David Lewis](#lewis-1969) built his account of convention on this (1969).
 
-Schelling's most influential result, developed in the late 1960s, published in ["Dynamic models of segregation"](#schelling-1971) (1971) and taken up in [*Micromotives and Macrobehavior*](#schelling-1978) (1978). The setup: agents are distributed on a grid, each preferring that at least some fraction of their neighbours be of the same type. If satisfied, an agent stays; if not, it moves to a random vacant spot. The preference threshold is mild — agents are content with a minority of similar neighbours and do not prefer complete homogeneity.
+---
 
-The result: even with mild preferences, the grid rapidly segregates into large homogeneous clusters. The aggregate pattern (stark segregation) is far more extreme than any individual's preference (mild preference for some similarity). The demonstration is sharp because it does not invoke racism, prejudice, or institutional discrimination as explanations for segregation — it shows that segregation can arise from preferences that are individually innocuous.
+## The burnt bridge
 
-The model was originally run with pennies and nickels on a checkerboard. It became one of the first and most influential agent-based models, and it remains a canonical demonstration in [complex adaptive systems](/positioning/subjects/c/complex-adaptive-systems/) research: specify the micro-level rules, observe the macro-level outcome, and study the gap between them.
+A general burns the bridge behind his army. Now it cannot go back. This looks foolish. But the enemy knows it too, and knows that this army will fight. Whoever can no longer give way can sometimes get more than one who still can. Another example of Schelling's ([1960](#schelling-1960)): two lorries loaded with dynamite meet on a road that is wide enough for one. If one of the drivers can no longer give way and the other sees it, the other will.
 
-## Micromotives and Macrobehavior
+A threat is of use only if it is believed. And it is believed when one can no longer take it back.
 
-[*Micromotives and Macrobehavior*](#schelling-1978) (W.W. Norton, 1978) generalises the segregation insight. The book examines a range of cases where individual choices produce aggregate outcomes that no individual intended or foresaw: seating patterns in auditoriums, tipping points in neighbourhood change, hockey-helmet problems (everyone would prefer to wear a helmet, but no one wants to be the first), and the dynamics of sorting and mixing in populations.
+**Against oneself.** One can do the same with oneself. Somebody who drinks is like two people. The one wants to stay sober and the other wants to drink. So the sober one tries to tie the hands of the other in good time.
 
-The thread: the relationship between micro-level behaviour and macro-level outcomes is not transparent. You cannot read the aggregate off the individual, and you cannot infer individual motives from aggregate patterns. The gap is structural, not a failure of information or rationality.
+---
 
-## Arms control and nuclear strategy
+## Fear of fear
 
-Schelling's early career was in strategic studies — nuclear deterrence, arms control, and the logic of conflict. [*The Strategy of Conflict*](#schelling-1960) is as much about Cold War strategy as about game theory. Schelling developed the concepts of credible commitment, the threat that leaves something to chance, and the strategic use of ambiguity. His work on limited war and escalation influenced US nuclear strategy and arms-control negotiations.
+Schelling tells a story ([1960](#schelling-1960)). At night I hear a noise. I go downstairs with a gun, and there stands a burglar, and he has one too. He would like to go quietly, and I would like him to go. But he may think that I am going to shoot. Or he may think that I think that he is going to shoot. So one of us shoots, though neither wanted to.
 
-[*Arms and Influence*](#schelling-1966) (Yale University Press, 1966) extended the analysis: the power to hurt as distinct from the power to win, the logic of coercion, the role of reputation in deterrence. The style is characteristic — concrete, example-driven, impatient with formalism that obscures rather than clarifies.
+So it can be between two states with nuclear weapons, says Schelling. It is dangerous when whoever strikes first has the advantage. It is safer when each could still strike back after being struck. From this follows something strange. Each side should be glad when the *other* side's weapons are safe.
+
+**A little at a time.** But who would believe a threat to destroy the world, when one would perish oneself? Nobody. One may believe, however, that the other will take a step that makes it a little more probable. Schelling calls this a threat that leaves something to chance. In [*Arms and Influence*](#schelling-1966) (1966) he writes about how states bargain by means of the harm that they could do.
+
+**The line.** In his [prize lecture](#schelling-2005) he spoke of something that had not happened. Since 1945 no nuclear weapon had been used in a war. By about 1960 some could be made smaller than the largest ordinary bombs. But everybody holds them to be something different. And because everybody does so, it is so. He had long argued that the only limit that could hold was *none*. Once a few are used, there is no natural place to stop.
+
+---
+
+## Pennies and nickels
+
+How does it come about that in American cities black and white people live apart? Often there was compulsion, and often poverty. But Schelling asked what would happen without either ([1971](#schelling-1971)). He took a sheet with squares, pennies and nickels. He laid them out mixed, and left about a third of the squares empty. Each coin wants a certain part of its neighbours to be like itself. If they are not, it moves to the nearest empty square where they are.
+
+If every coin wants at least half its neighbours to be of its own kind, there soon are large areas with pennies only and others with nickels only. In the end four of five neighbours are alike, or more. Nobody had wanted this. If they are content with a third, it is much weaker.
+
+So one cannot see from the whole what each has wanted. That is what he draws from it. He does not say that this is the cause in real cities, nor that compulsion and poverty matter less.
+
+**When it tips.** A few families of another kind move into a street. Some of those who live there leave. So there is room for more newcomers, and then others leave who had been content until then. Such a change is rarely reversed. The word *tipping* he took from Morton Grodzins ([1971](#schelling-1971)).
+
+**The helmet.** Ice hockey players used to play without helmets. Many would have liked it better if all had had to wear one. But nobody did so by himself. This belongs to the subject of [*Micromotives and Macrobehavior*](#schelling-1978) (1978). What each does for good reasons may lead to something that nobody wants. Then people may wish to be compelled.
+
+---
+
+## Critics
+
+**What do people really want?** [William Clark and Mark Fossett](#clark-w-2008) (2008) put into the model what people in the United States had said when they were asked. Most white families want to live where most are white. Most black families would like at least half to be black. Both cannot have their way in the same street. So the wishes alone can already do much. But whether they or discrimination do more is disputed.
+
+**Does it hang on one detail?** With Schelling a coin is content with a half, and with a little less it is not. [Elizabeth Bruch and Robert Mare](#bruch-2006) (2006) found that people are not so abrupt, and that then much less comes of it. [Arnout van de Rijt, David Siegel and Michael Macy](#van-de-rijt-2009) (2009) found a mistake in their calculation. If the wishes are strong enough, people can be separated even more when their wishes change gradually.
+
+**Those who do not give way.** Schelling takes it for granted that the stronger can compel the weaker by the harm he can do. So [Brantly Womack](#womack-2025) (2025) reads *Arms and Influence*. North Vietnam was bombed and did not give way. A threat works only on those who have no other way out, he says, and today most states have one. What Schelling wrote about how a nuclear war can be avoided he finds of lasting value.
+
+---
 
 ## References
 
+- <span id="bruch-2006"></span>**Bruch, Elizabeth E.** and [Robert D. Mare](https://en.wikipedia.org/wiki/Robert_D._Mare) (2006). [Neighborhood choice and neighborhood change](https://doi.org/10.1086/507856). *American Journal of Sociology* 112(3): 667–709.
+- <span id="clark-w-2008"></span>**[Clark, William A. V.](https://en.wikipedia.org/wiki/William_A._V._Clark)** and Mark Fossett (2008). [Understanding the social context of the Schelling segregation model](https://doi.org/10.1073/pnas.0708155105). *Proceedings of the National Academy of Sciences* 105(11): 4109–4114.
+- <span id="lewis-1969"></span>**[Lewis, David](https://en.wikipedia.org/wiki/David_Lewis_%28philosopher%29)** (1969). [*Convention: A Philosophical Study*](https://archive.org/details/conventionphilos0000unse). Cambridge, MA: Harvard University Press.
 - <span id="schelling-1960"></span>**Schelling, Thomas C.** (1960). *The Strategy of Conflict*. Cambridge, Mass.: Harvard University Press.
 - <span id="schelling-1966"></span>**Schelling, Thomas C.** (1966). [*Arms and Influence*](https://doi.org/10.2307/j.ctt5vm52s). New Haven: Yale University Press.
 - <span id="schelling-1971"></span>**Schelling, Thomas C.** (1971). [Dynamic models of segregation](https://doi.org/10.1080/0022250X.1971.9989794). *Journal of Mathematical Sociology* 1(2): 143–186.
 - <span id="schelling-1978"></span>**Schelling, Thomas C.** (1978). *Micromotives and Macrobehavior*. New York: W. W. Norton.
+- <span id="schelling-2005"></span>**Schelling, Thomas C.** (2005). [An astonishing sixty years: the legacy of Hiroshima](https://www.nobelprize.org/uploads/2018/06/schelling-lecture.pdf). Prize lecture, 8 December 2005.
+- <span id="steelman-2005"></span>**Steelman, Aaron** (2005). [Interview: Thomas Schelling](https://www.richmondfed.org/publications/research/econ_focus/2005/spring/~/media/F424BE9D46EC4D8BA00F11A9F477B115.ashx). *Region Focus*, Spring: 36–41.
+- <span id="van-de-rijt-2009"></span>**van de Rijt, Arnout**, David Siegel and [Michael Macy](https://en.wikipedia.org/wiki/Michael_Macy) (2009). [Neighborhood chance and neighborhood change: a comment on Bruch and Mare](https://doi.org/10.1086/588795). *American Journal of Sociology* 114(4): 1166–1180.
+- <span id="womack-2025"></span>**[Womack, Brantly](https://en.wikipedia.org/wiki/Brantly_Womack)** (2025). [Contra Schelling: the trap of coercive strategy in a multinodal era](https://doi.org/10.1017/S1537592725103265). *Perspectives on Politics* 24(3): 1123–1139.
+
+---
+
+See also: [Complex adaptive systems](/positioning/subjects/c/complex-adaptive-systems/)

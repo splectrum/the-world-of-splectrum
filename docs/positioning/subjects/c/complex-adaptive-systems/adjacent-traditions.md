@@ -43,7 +43,7 @@ A peer rather than a predecessor. [Wolfram](/positioning/persons/w/wolfram/)'s c
 
 Ancestral rather than adjacent. [Darwin](/positioning/persons/d/darwin/), population genetics, the modern synthesis — CAS draws on variation-and-selection as its core adaptive mechanism. The relationship is not one of neighbourhood but of inheritance.
 
-Where CAS extends evolutionary dynamics: into cultural evolution (memes, social learning, norm transmission), technological evolution ([Arthur](/positioning/persons/a/arthur/)'s increasing returns, innovation as recombination), and market evolution (competing strategies in economic populations). These extensions generalise the variation-and-selection mechanism beyond biology and into domains where the "agents" are firms, ideas, or technologies rather than organisms.
+Where CAS extends evolutionary dynamics: into cultural evolution (memes, social learning, norm transmission), technological evolution (innovation as recombination, which [Arthur](/positioning/persons/a/arthur/) sets apart from variation and selection), and market evolution (competing strategies in economic populations). These extensions generalise the variation-and-selection mechanism beyond biology and into domains where the "agents" are firms, ideas, or technologies rather than organisms.
 
 Where CAS stays close to the biological original: [Kauffman](/positioning/persons/k/kauffman/)'s work on gene regulatory networks, NK fitness landscapes, and the order-for-free programme operate directly within evolutionary biology, contesting the sufficiency of selection as the sole source of biological order.
 

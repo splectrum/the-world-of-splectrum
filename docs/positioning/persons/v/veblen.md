@@ -35,7 +35,7 @@ The [1898 essay](#veblen-1898) in the *Quarterly Journal of Economics* is Veblen
 
 An evolutionary economics would replace the equilibrium framework with a developmental one: study how institutions change, how habits of thought evolve, how technologies reshape the conditions of economic life. The unit of analysis would not be the individual agent making optimal choices but the institution — the habit of thought — evolving under the pressure of material circumstances.
 
-The question was prescient. The evolutionary economics that [Nelson and Winter](#nelson-1982) developed eighty years later, and the complexity economics that [W. Brian Arthur](/positioning/persons/a/arthur/) and the Santa Fe Institute pursued, are direct responses to the question Veblen posed — though they use mathematical tools Veblen did not have.
+The evolutionary economics that [Nelson and Winter](#nelson-1982) developed eighty years later, and the complexity economics that [W. Brian Arthur](/positioning/persons/a/arthur/) and the Santa Fe Institute pursued, take up related questions with mathematical tools Veblen did not have. Arthur [writes](#arthur-2021) that his approach owes much to Veblen.
 
 ---
 
@@ -49,6 +49,7 @@ The social satire in [*The Theory of the Leisure Class*](#veblen-1899) has prove
 
 ## References
 
+- <span id="arthur-2021"></span>**[Arthur, W. Brian](/positioning/persons/a/arthur/)** (2021). [Foundations of complexity economics](https://doi.org/10.1038/s42254-020-00273-3). *Nature Reviews Physics* 3(2): 136–145.
 - <span id="nelson-1982"></span>**[Nelson, Richard R.](/positioning/persons/n/nelson/)** and [Sidney G. Winter](https://en.wikipedia.org/wiki/Sidney_G._Winter) (1982). *An Evolutionary Theory of Economic Change*. Cambridge, MA: Belknap Press of Harvard University Press.
 - <span id="veblen-1898"></span>**Veblen, Thorstein** (1898). [Why is economics not an evolutionary science?](https://doi.org/10.2307/1882952) *Quarterly Journal of Economics* 12(4): 373–397.
 - <span id="veblen-1899"></span>**Veblen, Thorstein** (1899). [*The Theory of the Leisure Class: An Economic Study of Institutions*](https://archive.org/details/theoryofleisurec00vebl_2). New York: Macmillan.
