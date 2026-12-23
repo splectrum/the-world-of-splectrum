@@ -2,12 +2,12 @@
 
 Jules, 2026-12-21: extra usage until the free reset on Friday morning, so Thursday runs as many tasks as possible. Pilots on Tuesday morning (2026-12-22), after the language work in progress; their briefs and batch lists are written here before Thursday, so Thursday is pure execution. No scheduled jobs: Jules opens the session. Every batch gets its own cold review; commits on Jules's word.
 
-**Where it stands (2026-12-22, late):** everything ahead of Thursday is done and committed; the References sweep (section 2) and the 53 strong-candidate person pages (section 7) were brought forward and finished, committed and pushed; the References sweep is deployed, the person pages are not. Next: the link check (section 4) and the full-site review (section 5); the remaining person candidates come after them.
+**Where it stands (2026-12-23):** everything ahead of Thursday is done and committed; the References sweep (section 2) and the 53 strong-candidate person pages (section 7) were brought forward and finished on 2026-12-22, committed and pushed; the References sweep is deployed, the person pages are not. On 2026-12-23 the flags the N1–N8 ripples had queued (wrong or unsourced statements on other pages, backing gaps on person pages) were fixed in three clusters on Opus, each cold-reviewed on Opus (commits f59c614, a5a4983, 94a850a), pushed, not deployed; what stays open sits in `plan/person-housekeeping/queue.md` (the N1–N8 sections and "From the queue cleanup"). The link check (section 4) started on 2026-12-23. Next: the full-site review (section 5), staged; the remaining person candidates come after it.
 - Pilots done: References (Saussure on Fable, Democritus on Opus; rules in `process/page-structure.md`, Detailed rules), new person page (Davidson, with its ripple), deep research (Language).
 - Run ahead: deep research on all eight meta subjects (section 8), the subjects restructure (section 1), the subjects audit and missing-subjects report (filed, `plan/improvement-reports/`).
 - Briefs ready: References (section 2), new person pages (section 7, priority order), link check (section 4, cloud), full-site review (section 5, cloud, with Part 0 project context and Part 3 plan review).
 - Deploy (Jules): References and the subjects restructure are both done and committed; today's undeployed changes go with them (Davidson, the two pilot pages, the glossary *Metalanguage* entry, *Language types → Formal*, the subjects restructure). Friday after the site review is the suggested moment.
-- **Thursday starts with:** the link check (section 4) and the full-site review (section 5); the References sweep (section 2) and the 53 person pages (section 7) are done, 2026-12-22.
+- **Thursday starts with:** the full-site review (section 5), Run 1 (Parts 0, 1 and 3), then Part 2 in phases; the link check (section 4) was started on 2026-12-23.
 
 ## Order on the day (Jules, 2026-12-22)
 
