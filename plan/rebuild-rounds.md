@@ -17,5 +17,5 @@ The persons are done (160 pages, batches one to fourteen). The 62 subject pages 
 | Batch | Topic | Pages |
 |---|---|---|
 | S4 | Society and history | pluralism (dimensions, disputes), political philosophy (hub, authority, liberty, radical, one), philosophy of history (hub, speculative, deep time), Darwinism (social, cultural) |
-| S5 | Metaphysics and physics | metaphysics (hub, constructive branch, combinations, beyond), Madhyamaka, mineral evolution (hub, ten stages), mutualism (hub, biology, society), relational quantum mechanics, thermodynamics (entropy, away), symbolic forms |
+| S5 | Physics and mutualism | mineral evolution (hub, ten stages), mutualism (hub, biology, society), relational quantum mechanics, thermodynamics (entropy, away) |
 | S6 | Technical | translation theory (hub), Git (distribution), Kafka (log), URI (identity), XPath (addressing), DSL (the pattern beyond software) |

@@ -1,37 +1,59 @@
 ---
 layout: default
 title: "Beyond the Western frame"
-description: "Metaphysics beyond the Western frame: classical Indian philosophy as another tree with its own disputes, and Nagarjuna's Madhyamaka as counter-case."
-lastmod: 2026-12-16
+description: "Metaphysical questions from India and China: whether a pot is more than its parts, how things come to be distinct, and what Nāgārjuna's emptiness means."
+lastmod: 2026-12-23
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Metaphysics](/positioning/subjects/m/metaphysics/) > Beyond the Western frame
 
 # Beyond the Western frame
 
-The five stances mapped in this bundle are the structure of *one* inheritance. Construction, critique, disclosure, deflation, genealogy — these recur across the European tradition because they are moves available on a shared set of questions, framed in a shared vocabulary of substance, being, subject, and representation. That shared frame is not metaphysics as such. Other traditions have asked about the most general features of reality through categories the European tradition does not use, and have run their own long internal disputes — which means they are not further branches on this tree but trees of their own.
-
-This page makes that point with one tradition and one figure. It is not a survey of non-Western metaphysics; the Chinese, Japanese, and Islamic philosophical traditions each have their own architecture.
+We see a pot. We do not see any atoms. If the pot were only a heap of atoms, we should see nothing. This argument is in an old Indian book of logic. So a pot is more than its parts. In India one disputed about such questions for many centuries. In China one asked differently. This page gives a few examples. It is no survey. Philosophy in the Islamic world is not told here, for it went on from Aristotle, and through Ibn Sina and others it came back into the [European tradition](/positioning/subjects/m/metaphysics/the-constructive-branch/). More about it, and about the other traditions, is told under [metaphilosophy](/positioning/subjects/m/metaphilosophy/).
 
 ---
 
-## Another tree, with its own branches
+## Is the pot more than its parts?
 
-Classical Indian philosophy conducted metaphysical argument for well over a millennium, organised into rival schools that defended and attacked positions in sustained technical debate. The realist schools — Nyāya and [Vaiśeṣika](https://en.wikipedia.org/wiki/Vaisheshika) — built systematic ontologies of substances, qualities, motions, universals, and relations, with theories of perception and inference to support them: a constructive metaphysics as elaborate as any in Europe. Against them, Buddhist thinkers pressed reductive and anti-substantialist arguments, and the schools developed sophisticated accounts of perception, error, the self, time, and universals in answer to one another. The tradition contains, in its own terms, moves comparable to construction, to critique, and to deflation: it is a complete tree, not a supplement to the European one. Its disputes do not slot into the five stances; they reproduce the same *kind* of disagreement on a different ground.
+Yes, say the thinkers of Nyāya and Vaiśeṣika. A whole is something of its own, and it is *in* its parts (*[Nyāyasūtra](#gautama-1913)* 2.1). What all pots have in common, their being pots, is also something real. And there is a self that lasts. How else could I say: *that is the very man I saw a week ago*? Somebody must have been there both times ([Matthew Dasti](#dasti-iep) gives an account). What Nyāya thought philosophy is for is told [on its own page](/positioning/subjects/m/metaphilosophy/india/nyaya/).
 
-## Nagarjuna's Madhyamaka
+[Buddhist thinkers](/positioning/subjects/m/metaphilosophy/india/buddhists/) replied that one does not need such a self. A person is like a stream. One thing follows from another, and this is enough for one to remember. Nor do we need the whole. We say *pot* because it is useful.
 
-[Nagarjuna](/positioning/persons/n/nagarjuna/) is the sharpest counter-case because his position resists the European categories most directly. The Madhyamaka ("Middle Way") doctrine of [emptiness](https://en.wikipedia.org/wiki/%C5%9A%C5%ABnyat%C4%81) (*śūnyatā*) holds that nothing possesses *svabhāva* — intrinsic, independent existence, a nature a thing has in and of itself. Everything arises only in dependence on conditions and on other things (*pratītyasamutpāda*, dependent origination); to exist is to be empty of own-being. This is not the claim that nothing exists — that would be a metaphysical thesis of its own — but the claim that whatever exists depends on other things, with no self-standing terms at the bottom.
+Each side knew the arguments of the other, and answered them over centuries.
 
-The method matches the doctrine. Nagarjuna argues largely by *prasaṅga* — drawing out the contradictions internal to each position an opponent might hold, across the four corners of the *tetralemma* (a thing is, is not, both, neither) — and declines to assert a counter-thesis of his own, since, all things being empty, there can be no such proposition either (*Vigrahavyāvartanī* 29, with his commentary). The apparatus of the [two truths](https://en.wikipedia.org/wiki/Two_truths_doctrine) — a conventional level at which things and distinctions function ordinarily, and an ultimate level at which all are found empty — lets the everyday world stand while the metaphysics of intrinsic natures is dismantled. In modern terms it is anti-foundational without being constructive, dissolving without resting on a theory of meaning, and systematic without positing a fundamental ground: a configuration none of the five Western stances quite names.
+---
 
-The tradition's own disputes are walked on the [Madhyamaka](/positioning/subjects/m/madhyamaka/) page. [Śaṅkara](/positioning/persons/s/sankara/) took emptiness to mean that nothing exists, and thought it needed no special refutation (*Brahmasūtrabhāṣya* 2.2.31); Nāgārjuna had already answered that objection (MMK 24). The later split between those who would argue only by *prasaṅga* ([Candrakīrti](/positioning/persons/c/candrakirti/)) and those who would advance independent inferences (Bhāviveka) turned on exactly how far the refusal of a thesis could be pushed.
+## How do things come to be different?
 
-## Where the cross-tradition reading stops
+In Europe one often asked how separate things can come together: mind and body, one thing and another. In China one mostly began at the other end, writes [Franklin Perkins](#perkins-2023) (2023). Everything is connected and always changing. How then does something come to be *this* and not *that*?
 
-The modern reception of Nagarjuna in Western philosophy, through [Jay Garfield](#garfield-1995)'s translations and philosophical commentary and through comparative projects linking Madhyamaka to [Wittgenstein](/positioning/persons/w/wittgenstein/)'s therapeutic philosophy, is contested: [C. W. Huntington](#huntington-2007) (2007) objects to reading him through modern logic, which passes over his saying that he has no proposition, and the literary side of his work. The five-stance map orients a reader inside one inheritance; it does not reach to the edge of the subject.
+The *Book of Changes* distinguishes what is above forms from what is below them. Below are the things we use. Above is the way, *dao*, which has no form and from which they come. This is not another world behind ours. It is in the things.
+
+An old Chinese word for *metaphysics* does not exist. May one then use ours? One risks seeing Chinese thought only in a European way, Perkins admits. But it would be worse to leave it out where such questions are discussed. How Chinese philosophers understood their own work is told [here](/positioning/subjects/m/metaphilosophy/china/).
+
+---
+
+## Is the ship only a name?
+
+Take a ship apart. Which of the parts was the ship? None, and there is nothing left over either. So *ship* is only a name that we give to these parts when they are put together in this way. Buddhists had said this before. But the parts too have parts. For [Nāgārjuna](/positioning/persons/n/nagarjuna/) (around the second century) there is nothing anywhere that is what it is all by itself. This he calls *emptiness*. "Whatever is dependently co-arisen, / That is explained to be emptiness" (24.18, tr. [Garfield](#garfield-1995)).
+
+What does this mean? That there is nothing at all, as his opponents said? [Jan Westerhoff](#westerhoff-2026) (2026) rejects this. That there is no last truth about the world? So Mark Siderits understands it. Or is just this a last truth, and so a contradiction that is true? So [Jay Garfield and Graham Priest](#garfield-2003) (2003). How his followers disputed about it for a thousand years is told under [Madhyamaka](/positioning/subjects/m/madhyamaka/).
+
+---
+
+## May one compare?
+
+One can translate what Nāgārjuna says into the language of modern logic, and then ask whether it is right. [C. W. Huntington](#huntington-2007) (2007) thinks that one then no longer hears him. Nāgārjuna says himself that he puts forward no proposition. He wanted people to give up the wish for certainty. [Garfield](#garfield-2008) (2008) has replied to him.
+
+---
 
 ## References
 
+- <span id="dasti-iep"></span>**Dasti, Matthew** (n.d.). [Nyāya](https://iep.utm.edu/nyaya/). *Internet Encyclopedia of Philosophy*.
 - <span id="garfield-1995"></span>**[Garfield, Jay L.](/positioning/persons/g/garfield/)** (1995). [*The Fundamental Wisdom of the Middle Way: Nāgārjuna's Mūlamadhyamakakārikā*](https://doi.org/10.1093/oso/9780195103175.001.0001), translation and commentary. New York: Oxford University Press.
+- <span id="garfield-2003"></span>**[Garfield, Jay L.](/positioning/persons/g/garfield/)** and [Graham Priest](https://en.wikipedia.org/wiki/Graham_Priest) (2003). [Nāgārjuna and the limits of thought](https://doi.org/10.1353/pew.2003.0004). *Philosophy East and West* 53(1): 1–21.
+- <span id="garfield-2008"></span>**[Garfield, Jay L.](/positioning/persons/g/garfield/)** (2008). [Turning a Madhyamaka trick: reply to Huntington](https://doi.org/10.1007/s10781-008-9045-9). *Journal of Indian Philosophy* 36(4): 507–527.
+- <span id="gautama-1913"></span>**[Akṣapāda Gautama](https://en.wikipedia.org/wiki/Akshapada_Gautama)**. *Nyāyasūtra*, cited by book, daily lesson and sūtra. Tr. Satis Chandra Vidyabhusana, [*The Nyāya Sūtras of Gotama*](https://archive.org/details/in.ernet.dli.2015.22382). Sacred Books of the Hindus. Allahabad, 1913.
 - <span id="huntington-2007"></span>**Huntington, C. W., Jr.** (2007). [The nature of the Mādhyamika trick](https://doi.org/10.1007/s10781-007-9018-4). *Journal of Indian Philosophy* 35(2): 103–131.
+- <span id="perkins-2023"></span>**Perkins, Franklin** (2023). [Metaphysics in Chinese philosophy](https://plato.stanford.edu/entries/chinese-metaphysics/). *Stanford Encyclopedia of Philosophy* (first published 2 April 2015; substantive revision 16 October 2023).
+- <span id="westerhoff-2026"></span>**Westerhoff, Jan** (2026). [Nāgārjuna](https://plato.stanford.edu/entries/nagarjuna/). *Stanford Encyclopedia of Philosophy* (first published 10 February 2010; substantive revision 31 May 2026).

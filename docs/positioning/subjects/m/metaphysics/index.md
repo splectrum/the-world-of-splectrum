@@ -1,11 +1,11 @@
 ---
 layout: default
 title: "Metaphysics"
-description: "Metaphysics as recurring stances toward the enterprise: construction, critique, disclosure, deflation and genealogy, and the Western map beside another."
-lastmod: 2026-12-22
+description: "Metaphysics asks what there is and what it is like at bottom. Five ways of dealing with such questions, thinkers who combine them, and India and China."
+lastmod: 2026-12-23
 index_name: "Metaphysics"
 field: "philosophy, history of ideas"
-summary: "Metaphysics is the inquiry into the most general features of reality: what there is, and what it is like at the deepest level, from being, existence and substance to cause, identity, possibility and time. This subject maps how it has been approached, through five recurring stances toward the enterprise itself: construction, critique, disclosure, deflation and genealogy. The Western map is set beside another inheritance, Nāgārjuna's Madhyamaka."
+summary: "Metaphysics is the inquiry into the most general features of reality: what there is, and what it is like at the deepest level, from being, existence and substance to cause, identity, possibility and time. The subject sorts it by what people have thought one can do with such questions: construction, critique, disclosure, deflation and genealogy."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Metaphysics
@@ -14,38 +14,26 @@ summary: "Metaphysics is the inquiry into the most general features of reality: 
 
 {% include subject-summary.html %}
 
-Metaphysics is the oldest branch of philosophy and the one whose right to exist has been most often disputed. Its questions branch into fields with their own treatments — ontology, the theory of mind, modality, cosmology, the philosophy of time — and this bundle is not a catalogue of them: what it maps is the longer argument running underneath them all.
+Is there one thing that a white building and a white cloud share? Could the world have been different? Does time pass, or does it only seem so? Do we have a mind beside our body? Such questions belong to metaphysics. What holds them together is hard to say, admits the encyclopedia article on it ([Peter van Inwagen, Meghan Sullivan and Sara Bernstein](#van-inwagen-2023)). And some have thought that one should not ask in this way at all.
 
-Metaphysics is unusual in that its practitioners disagree not only over the answers but over whether, and how, the questions can be asked at all. Its approaches divide less by period than by the stance they take toward the enterprise itself — and the same few stances recur across the centuries. Read as a timeline, metaphysics looks like one developing story converging on the present, in which each critique answers the system before it. Read by stance, it looks like a small set of distinct moves available on the same ground, taken up and abandoned and taken up again, none of them ever finally winning.
+One can sort the field by its questions, or by its schools. Here it is sorted by something else: by what somebody thinks one can do with such questions. This sorting is the work of this site and no common doctrine. It has five answers, and two pages on what does not fit into them.
 
-## The stances
+- **[The constructive branch](/positioning/subjects/m/metaphysics/the-constructive-branch/)**: one takes the questions as they are and tries to say what there is at bottom. Aristotle, Descartes, Spinoza and Leibniz did so, and many do again today.
+- **[The critical branch](/positioning/subjects/m/metaphysics/the-critical-branch/)**: one first asks what we are able to know at all. This was Kant's question, and the German idealists tried to go beyond his limit.
+- **[The disclosive branch](/positioning/subjects/m/metaphysics/the-disclosive-branch/)**: one describes how the world shows itself to somebody who lives in it. Husserl, Heidegger and Merleau-Ponty.
+- **[The deflationary branch](/positioning/subjects/m/metaphysics/the-deflationary-branch/)**: one shows that there was nothing to ask, or that people were only quarrelling about words. Hume, the logical positivists, the pragmatists, and a newer debate about what such disputes are about.
+- **[The genealogical branch](/positioning/subjects/m/metaphysics/the-genealogical-branch/)**: one asks where the questions come from, and what those who ask them want. Nietzsche and Derrida.
+- **[Where the stances combine](/positioning/subjects/m/metaphysics/where-the-stances-combine/)**: thinkers who do several of these things at once, among them Whitehead, William James, Merleau-Ponty and Nishida.
+- **[Beyond the Western frame](/positioning/subjects/m/metaphysics/beyond-the-western-frame/)**: whether a pot is more than its parts, how things come to be distinct, and what is empty: questions from India and China.
 
-Five recurring postures toward the metaphysical enterprise. They are not schools or periods; the same stance is taken by thinkers centuries and traditions apart.
-
-- **[Construction](/positioning/subjects/m/metaphysics/the-constructive-branch/)** — take the questions at face value and describe what fundamentally exists. Reality has a structure; the task is to set it out.
-- **[Critique](/positioning/subjects/m/metaphysics/the-critical-branch/)** — hold the questions to the conditions under which a knower could answer them. What can be known limits what can be claimed.
-- **[Disclosure](/positioning/subjects/m/metaphysics/the-disclosive-branch/)** — recast the questions as a description of how reality shows up to a situated subject, rather than as theories built about it.
-- **[Deflation](/positioning/subjects/m/metaphysics/the-deflationary-branch/)** — judge the questions ill-formed, idle, or merely verbal, and dissolve rather than answer them.
-- **[Genealogy](/positioning/subjects/m/metaphysics/the-genealogical-branch/)** — treat the questions themselves as artifacts with a history, to be diagnosed rather than asked.
-
-Sorting the field this way is a structural choice, not a neutral one — the field could as well be cut by its basic category (substance against process) or by the standpoint it claims (a view from nowhere against the seat of a subject). On this sorting, *construction* sits as one option among five, not as the default the others react against. A metaphysician working in the constructive stance does not experience their work as a reply to critique or deflation; they are describing what there is. The map holds the five flat, as moves that remain permanently available rather than steps in an arc.
-
-Two things the stance-cut does not show on its face, and two pages restore. First, the stances are analytically *pure*, but many of the field's most consequential positions *combine* them — and combining is a position in its own right, not fence-sitting, because the stances tend to pull against one another. [Where the stances combine](/positioning/subjects/m/metaphysics/where-the-stances-combine/) holds those straddles. Second, the map is one inheritance's; [Beyond the Western frame](/positioning/subjects/m/metaphysics/beyond-the-western-frame/) sets it beside another. Neither is a sixth stance — both step outside the five.
-
-## Pages
-
-- [The constructive branch](/positioning/subjects/m/metaphysics/the-constructive-branch/) — metaphysics as the description of fundamental reality: Aristotle, the rationalists, and the analytic revival, split by source (reason against science) and by basic category (substance against process).
-- [The critical branch](/positioning/subjects/m/metaphysics/the-critical-branch/) — Kant's turn to the conditions of possible experience, and German idealism's attempt to overcome the limit it set.
-- [The disclosive branch](/positioning/subjects/m/metaphysics/the-disclosive-branch/) — phenomenology's relocation of the questions to how the world is given: Husserl, Heidegger, Merleau-Ponty, the hermeneutic extension.
-- [The deflationary branch](/positioning/subjects/m/metaphysics/the-deflationary-branch/) — the line that treats metaphysics as a disease of language or an idle dispute: Hume, logical positivism, pragmatism, the deflationary turn in metametaphysics.
-- [The genealogical branch](/positioning/subjects/m/metaphysics/the-genealogical-branch/) — metaphysics read against itself: Nietzsche's suspicion and Derrida's metaphysics of presence.
-- [Where the stances combine](/positioning/subjects/m/metaphysics/where-the-stances-combine/) — not a sixth stance but the positions that hold several together: process philosophy, radical empiricism and the constructive pragmatists, the constructive reach in phenomenology, enactivism, the Kyoto School — and why combining is a demanding position, not a midpoint.
-- [Beyond the Western frame](/positioning/subjects/m/metaphysics/beyond-the-western-frame/) — not a sixth stance but a step outside the map: why the five-stance structure belongs to one inheritance and not to metaphysics as such, with Nagarjuna's Madhyamaka as another tree.
-
-## The field's own reckoning
-
-Late in the twentieth century metaphysics turned the question on itself. [Metametaphysics](https://en.wikipedia.org/wiki/Metaontology) asks not what reality is but what metaphysical disputes *are* — whether they track real features of the world or only the choice of a language to describe it in. That the field has had to ask this, and has not settled it, is the clearest sign that the five stances are not a resolved sequence. No stance has prevailed; each recurs; and the discipline's most recent work is the attempt to say whether the disagreement is even substantive.
+Can such questions be answered? No, for they mean nothing, said the logical positivists. But this sentence itself could not pass their own test, reply van Inwagen and his co-authors. A weaker doubt is that there are answers, but that they are too hard for us. Kant thought so in his way, and Colin McGinn (1993) in another. McGinn's reasons, the three authors reply, rest on claims about the human mind that have not been shown.
 
 ---
 
-See also: [Phenomenology](/positioning/subjects/p/phenomenology/) · [Process philosophy](/positioning/subjects/p/process-philosophy/) · [Pragmatism](/positioning/subjects/p/pragmatism/) · [German idealism](/positioning/subjects/g/german-idealism/) · [Deconstruction](/positioning/subjects/d/deconstruction/) · [Hermeneutics](/positioning/subjects/h/hermeneutics/) · [Philosophy of science](/positioning/subjects/p/philosophy-of-science/)
+## References
+
+- <span id="van-inwagen-2023"></span>**[van Inwagen, Peter](https://en.wikipedia.org/wiki/Peter_van_Inwagen)**, Meghan Sullivan and Sara Bernstein (2023). [Metaphysics](https://plato.stanford.edu/entries/metaphysics/). *Stanford Encyclopedia of Philosophy* (first published 10 September 2007; substantive revision 4 May 2023).
+
+---
+
+See also: [Philosophy of science](/positioning/subjects/p/philosophy-of-science/)

@@ -131,3 +131,10 @@ On the rebuilt subject pages, theses that no named author holds were left out. T
 74. **Hermeneutics.** Left out: the tradition as divided by one "fault line", and the meeting in Paris as "eloquent failure".
 75. **Deconstruction.** De Man's wartime articles are down to four sentences, told as a question about the theory: is an author still responsible for a text? See also point 42.
 76. **The subordination of aesthetics.** No source holds that aesthetics was put last from Plato to today; Danto says something near it about art. The page now asks what art has to do with truth and a good life. The title still states the old thesis. Proposal: *Aesthetics, truth and morals*, same address. The Baumgarten page and the ring page on philosophy of art still speak of the ranking.
+
+## From batch S5, first part (metaphysics, Madhyamaka, symbolic forms)
+
+77. **Metaphysics.** Left out: "five stances recur and none finally wins" and "none of the five Western stances quite names" Nāgārjuna's. The hub now says that sorting by five answers is the subject's own arrangement. The ring page on metaphysics still speaks of "five recurring stances".
+78. **Metaphysics as a meta subject?** It carries ethics, knowledge and aesthetics beside it in the pillars. Not changed.
+79. **Śāntideva and Tsongkhapa.** Both now have an example of their own on Madhyamaka. Should either have a person page?
+80. **Symbolic forms.** Left out: "The plurality of symbolic worlds can be had on nominalist terms" (about Goodman), and that "forms for a subject leave something more basic unasked" is the lasting objection. No source says either. Langer's page does not yet name Goodman as her student.
