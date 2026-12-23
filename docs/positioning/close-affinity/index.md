@@ -22,4 +22,4 @@ Thinkers and frameworks that share close structural affinity with SPLectrum — 
 - [Pluralism](/positioning/close-affinity/pluralism/) — the pluralism family engaged from the interrelational position: the count set in motion, the two borders held, and the family's disputes answered from inside
 - [Politics](/positioning/close-affinity/politics/) — SPLectrum's politics as the dynamic of coexistence among diverse actors, read off the configuration at every scale and worked from what is held in common: the one-and-the-many as the field's standing concern, arrangements built from the shared, coexistence as ongoing contest, and the single actor as a political site
 
-See also: [Seed trajectories](/positioning/seed/) — the historical paths leading to the seed.
+See also: the [seed ring](/positioning/seed/).

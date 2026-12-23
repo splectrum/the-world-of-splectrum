@@ -28,5 +28,5 @@ This takes us back to the first principle. To be is to stand apart from your sur
 
 - [Positioning / Subjects / Structuralism](/positioning/subjects/s/structuralism/)
 - [Positioning / Subjects / Semiotics](/positioning/subjects/s/semiotics/)
-- [Positioning / Seed / The seed and Philosophy](/positioning/seed/philosophical/)
+- [Positioning / Seed / The Seed and Philosophy](/positioning/seed/philosophical/)
 - [Language / What is a language? / SPLectrum's take](/language/what-is-a-language/splectrum/)

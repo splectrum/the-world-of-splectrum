@@ -19,7 +19,7 @@ The [Seed](/seed/) sits in the middle, and the eight other sections circle aroun
 
 The middle row holds the outside voices in Positioning and the two SPLectrum sides in Seed and Reality, the two faces of the coin. These sections adhere to a strict discipline:
 
-- The **Seed** contains pages about the principles, each page wears a different set of spectacles. It only deals with what is common to all voices.
+- The **Seed** contains pages about the principles; each page wears a different set of spectacles. It only deals with what is common to all voices.
 - [Reality](/reality/) is SPLectrum's own voice built from the Seed principles. It builds SPLectrum's metaphysics.
 - [Positioning](/positioning/) holds the neutral ground, the other voices. Outside voices are organised under persons and subjects but it also contains SPLectrum resonance rings. These rings collect information with high affinity to SPLectrum. There are two resonance rings, seed and close affinity, and the wider landscape's coloured reports: SPLectrum reading the field, in its own voice.
 
@@ -35,7 +35,7 @@ The top row sits on top of the other two and is free to reference them in any or
 
 ## How the grid fills
 
-The boxes don't fill at the same pace. The blog, Positioning and the Seed grow together from the start: the conversation, the learning from other voices, the distilling of what they hold in common. Reality can begin once there is enough foundation, and Real Life once that foundation includes Reality. The bottom row needs a mature project. Engineering is an important sideline, outside the main flow.
+The boxes don't fill at the same pace. The blog, Positioning and the Seed grow together from the start: the conversation, the learning from other voices, the distilling of what they hold in common. Reality can begin once there is enough foundation, and Real Life once that foundation includes Reality. The bottom row has started with Language. Engineering is an important sideline, outside the main flow.
 
 ## A reflexive note
 

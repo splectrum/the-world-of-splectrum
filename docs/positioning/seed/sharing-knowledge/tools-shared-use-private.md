@@ -37,7 +37,7 @@ Between the two ends sits [Piaget](/positioning/persons/p/piaget/)'s constructin
 
 ## Where the directions meet — coupling
 
-[Di Paolo](/positioning/persons/d/di-paolo/), with Hanne De Jaegher, names the place the two directions meet. In *participatory sense-making*, meaning is generated *in the interaction itself* — not transmitted from one party to the other, and not drawn ready-made from a shared store, but arising in the coordination between two minds as they engage. The interaction takes on a coherence of its own, and each subject contributes to what arises in it while remaining its own centre.
+[De Jaegher](#de-jaegher-2007) and [Di Paolo](#de-jaegher-2007) (2007) name the place the two directions meet. In *participatory sense-making*, meaning is generated *in the interaction itself* — not transmitted from one party to the other, and not drawn ready-made from a shared store, but arising in the coordination between two minds as they engage. The interaction takes on a coherence of its own, and each subject contributes to what arises in it while remaining its own centre.
 
 This is the meeting point because it is where the shared and the private stop being two moments in sequence — the common coming in, then the private going out — and become a single ongoing event. In a real encounter the tools are held in common *and* deployed from each subject's own position at once; the shared meaning that neither party held alone is made in the between, out of the private construings both bring. Coupling is the fact seen not from either end but in motion: sharing and privacy as the two things a live exchange is doing in the same moment.
 
@@ -47,6 +47,10 @@ This is the meeting point because it is where the shared and the private stop be
 
 Set the four side by side and the question of whether the decisive thing happens inside the person or between people stops looking like a choice. A field that studies the coming-in foregrounds convergence; a field that studies the result foregrounds divergence; a field that studies the live exchange foregrounds coupling. Each has hold of the same thing from where it stands: the tools of language are held in common, and their use is private. The private result is not a deviation from a correct shared version but the ordinary form the shared always takes in a particular subject — which is why the same dynamic reads, without strain, as convergence from one end, divergence from the other, and coupling in the meeting between. Tools shared, use private, seen coming and going.
 
+## References
+
+- <span id="de-jaegher-2007"></span>**De Jaegher, Hanne** and [Ezequiel Di Paolo](/positioning/persons/d/di-paolo/) (2007). [Participatory sense-making: an enactive approach to social cognition](https://doi.org/10.1007/s11097-007-9076-9). *Phenomenology and the Cognitive Sciences* 6(4): 485–507.
+
 ---
 
-See also: [Human ways of sharing](/positioning/seed/sharing-knowledge/human-ways-of-sharing/) · [Sharing Knowledge](/positioning/seed/sharing-knowledge/) · [Kelly](/positioning/persons/k/kelly/) · [Vygotsky](/positioning/persons/v/vygotsky/) · [Tomasello](/positioning/persons/t/tomasello/) · [Piaget](/positioning/persons/p/piaget/) · [Di Paolo](/positioning/persons/d/di-paolo/)
+See also: [Human ways of sharing](/positioning/seed/sharing-knowledge/human-ways-of-sharing/) · [Sharing Knowledge](/positioning/seed/sharing-knowledge/)

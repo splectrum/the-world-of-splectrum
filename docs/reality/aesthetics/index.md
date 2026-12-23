@@ -5,7 +5,7 @@ title: "Aesthetics — the dynamics of meaning"
 description: "SPLectrum's aesthetics pillar: aesthetics as the dynamics of meaning, where a subject works shared tools into expression, beside epistemology and ontology."
 ---
 
-[Home](/) > [Reality](/reality/) > Aesthetics
+[Home](/) > [Reality](/reality/) > Aesthetics — the dynamics of meaning
 
 # Aesthetics — the dynamics of meaning
 
@@ -15,7 +15,7 @@ In SPLectrum's philosophy, aesthetics is the field concerned with the dynamics o
 
 ## One of three fields
 
-It is one of three fields working together. Epistemology is concerned with experience — what is learned from the private and the shared. Ontology is concerned with the concepts — the language tools a community creates and holds in common, the structure at rest. Aesthetics is concerned with the dynamic — those same concepts in motion, the relational working by which a subject turns the shared tools into expression.
+It is one of the three fields of realisation, working together. Epistemology is concerned with experience — what is learned from the private and the shared. Ontology is concerned with the concepts — the language tools a community creates and holds in common, the structure at rest. Aesthetics is concerned with the dynamic — those same concepts in motion, the relational working by which a subject turns the shared tools into expression.
 
 A subject's language tools come, very nearly all of them, from [belonging](/reality/core-values/): shared language, the store of concepts a species and a community hold in common. The dynamic of working them is the subject's own — the way it takes up the shared tooling and makes from it something carrying this, now, a meaning none of the shared concepts carried before. That forming of newness from the shared is [creativity](/reality/core-values/), and aesthetics is the field where it lives. The shared register and the private charge, and the motion between them: three values in play in any act of expression.
 

@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-12-20
 title: "Language types"
-description: "A catalogue of language types, being built up: so far natural, formal, software and domain-specific languages."
+description: "A catalogue of language types, being built up: so far natural, formal, software and domain-specific languages, each on a page of its own."
 ---
 
 [Home](/) > [Language](/language/) > Language types

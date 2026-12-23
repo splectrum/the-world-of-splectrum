@@ -9,9 +9,9 @@ description: "Where the arrow of time comes from when the fundamental equations 
 
 # The Arrow of Time
 
-The fundamental equations of physics — Newton's mechanics, Schrödinger's equation, Einstein's field equations — are [time-symmetric](https://en.wikipedia.org/wiki/T-symmetry). Run them backwards and they work. At the level of elementary particles, there is no past and no future. A proton now is identical to a proton a billion years ago.
+The fundamental equations of physics — Newton's mechanics, Schrödinger's equation, Einstein's field equations — are [time-symmetric](https://en.wikipedia.org/wiki/T-symmetry). Run them backwards and they work. At the level of elementary particles, there is no past and no future, bar a small violation of time symmetry in the weak interaction. A proton now is identical to a proton a billion years ago.
 
-Yet time clearly has a direction. Physics asks: where does that direction come from?
+Yet time has a direction. Physics asks: where does that direction come from?
 
 ## Statistical mechanics and entropy
 
@@ -53,7 +53,7 @@ The arrow depends on a boundary condition: the early universe was in a state of 
 
 [Sean Carroll](/positioning/persons/c/carroll/) explores the implications in [*From Eternity to Here*](#carroll-2010) (2010): "The reason we remember the past and not the future, the reason effects always follow causes and never vice versa, is because of entropy." The arrow of time is real but not fundamental — it is a consequence of a cosmological fact about how the universe began.
 
-The arrow of time runs toward disorder. Yet within that envelope, local pockets of increasing order arise — crystals, weather systems, organisms, ecosystems. These are not violations of the second law; they are sustained by it. The global entropy increase provides the gradient that local order rides on. How that gradient connects to the broader phenomenon of traces, retention, and historicity is explored in [From Arrow to Historicity](/positioning/seed/from-arrow-to-historicity/).
+The arrow of time runs toward higher entropy. Yet within that envelope, local pockets of increasing order arise — crystals, weather systems, organisms, ecosystems. These are not violations of the second law; they are sustained by it. The global entropy increase provides the gradient that local order rides on. How that gradient connects to the broader phenomenon of traces, retention, and historicity is explored in [From Arrow to Historicity](/positioning/seed/from-arrow-to-historicity/).
 
 ## References
 

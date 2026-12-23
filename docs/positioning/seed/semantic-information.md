@@ -51,7 +51,7 @@ The gradient holds at the interval each case is naturally given, and the natural
 
 ## What the territory offers
 
-The field is young and thin: a single collaboration network, very little critical literature, and a framework whose author's recent output lies elsewhere. What it offers is not a developed position to engage with but something rarer — a construction arriving at a subject-relative quantity from thermodynamics and Shannon correlation, with no philosophical commitment driving it there. The slot opens because the mathematics requires it, and its authors say so in print.
+The field is young and thin: a single collaboration network. What it offers is not a developed position to engage with but something rarer — a construction arriving at a subject-relative quantity from thermodynamics and Shannon correlation, with no philosophical commitment driving it there. The slot opens because the mathematics requires it, and its authors say so in print.
 
 [Stuart Bartlett](#bartlett-2024)'s extension takes the same formalism in the opposite direction, replacing viability with observed changes in future phase-space trajectories so that the measure covers engineered systems too — a demonstration that the construction is portable, and that what fills the slot is the live question rather than whether the slot is there.
 

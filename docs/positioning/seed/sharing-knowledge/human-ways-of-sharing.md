@@ -45,9 +45,10 @@ The mechanism named around Vygotsky's *zone of proximal development* — the gap
 
 ### Coupling
 
-[Di Paolo](/positioning/persons/d/di-paolo/), with Hanne De Jaegher: *participatory sense-making*, in which meaning is generated in the interaction itself rather than transmitted from one party or drawn from a static store. The interaction takes on a coordination of its own, and each party contributes to what arises in it — so a subject's own experience feeds the shared meaning as it forms, rather than only being drawn from it.
+[De Jaegher](#de-jaegher-2007) and [Di Paolo](#de-jaegher-2007) (2007): *participatory sense-making*, in which meaning is generated in the interaction itself rather than transmitted from one party or drawn from a static store. The interaction takes on a coordination of its own, and each party contributes to what arises in it — so a subject's own experience feeds the shared meaning as it forms, rather than only being drawn from it.
 
 ## References
 
 - <span id="csibra-2009"></span>**Csibra, Gergely** and György Gergely (2009). [Natural pedagogy](https://doi.org/10.1016/j.tics.2009.01.005). *Trends in Cognitive Sciences* 13(4): 148–153.
+- <span id="de-jaegher-2007"></span>**De Jaegher, Hanne** and [Ezequiel Di Paolo](/positioning/persons/d/di-paolo/) (2007). [Participatory sense-making: an enactive approach to social cognition](https://doi.org/10.1007/s11097-007-9076-9). *Phenomenology and the Cognitive Sciences* 6(4): 485–507.
 - <span id="saffran-1996"></span>**[Saffran, Jenny R.](https://en.wikipedia.org/wiki/Jenny_Saffran)**, Richard N. Aslin and Elissa L. Newport (1996). [Statistical learning by 8-month-old infants](https://doi.org/10.1126/science.274.5294.1926). *Science* 274(5294): 1926–1928.

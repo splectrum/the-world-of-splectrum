@@ -1,13 +1,13 @@
 ---
 layout: default
 lastmod: 2026-10-12
-title: "The seed and Philosophy"
+title: "The Seed and Philosophy"
 description: "The six seed principles read across Western philosophy, one by one: from Heidegger and Fichte to Wittgenstein, Peirce, Goodman and Kuhn."
 ---
 
-[Home](/) > [Positioning](/positioning/) > [Seed](/positioning/seed/) > The seed and Philosophy
+[Home](/) > [Positioning](/positioning/) > [Seed](/positioning/seed/) > The Seed and Philosophy
 
-# The seed and Philosophy
+# The Seed and Philosophy
 
 The seed's principles have independent precedent across Western philosophy — convergences, not borrowings. What follows maps these principle by principle. P0 is creational — the boundary expresses the differentiation; P1–P5 describe properties shared by all languages.
 

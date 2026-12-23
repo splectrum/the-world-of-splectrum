@@ -15,7 +15,7 @@ SPLectrum's own vocabulary, across the [seed](/seed/), [Reality](/reality/), lan
 
 <span id="algorithm">**Algorithm**</span> *(language)* — Contains [concepts](#concept) in relation, and the rules by which they interact. Run step by step, with no insight needed.
 
-<span id="being">**Being**</span> *(seed, P0)* — What stands apart from its context: *the other*.
+<span id="being">**Being**</span> *(seed, P0)* — What stands apart from its context — *the other*.
 
 <span id="belonging">**Belonging**</span> *(reality, core value)* — Being already part of a community, primed with its shared language tools: belonging means sharing how one perceives and understands.
 
@@ -53,7 +53,7 @@ SPLectrum's own vocabulary, across the [seed](/seed/), [Reality](/reality/), lan
 
 <span id="disclosure">**Disclosure**</span> *(seed, reality)* — On the seed side: reality showing itself to the subject while [cognition](#cognition) runs, a happening of the process. In Reality: the way SPLectrum's metaphysics takes shape, reality disclosing itself from the seat of the subject rather than derived. SPLectrum in one line: reality disclosed in language.
 
-<span id="emergence">**Emergence**</span> *(reality)* — A new language game in a context above its base, connected to that base by construction. Creativity names the act, emergence the result. See [Emergence](/reality/emergence/).
+<span id="emergence">**Emergence**</span> *(reality)* — A new language game in a context above its base. Where a game can explain the one above it, the connection is stated; where it cannot, it is unknown. Creativity names the act, emergence the result. See [Emergence](/reality/emergence/).
 
 <span id="equal-standing">**Equal standing**</span> *(seed, P4)* — Languages have equal standing in potential: none is privileged in principle, however different they are in current reach. No language has dominion over another.
 
@@ -73,17 +73,17 @@ SPLectrum's own vocabulary, across the [seed](/seed/), [Reality](/reality/), lan
 
 <span id="knowledge">**Knowledge**</span> *(seed, P2)* — The structure a subject holds, at rest: concepts wrapped around their relations, built from [information](#information). Knowledge and [understanding](#understanding) are one thing with two emphases, the static and the dynamic. Whether it is retained is a separate matter: it can be kept, and it can be lost.
 
-<span id="language">**Language**</span> *(seed, P1)* — Used in two senses that belong together. As the [medium](#medium), a language is the carrier encoding: natural language with its grammar, mathematics with its notation. And language points to the totality of the [language games](#language-game) played on that carrier. The carrier is a line (see [medium](#medium)). In the seed's original wording, a language at its smallest is a language game unit.
+<span id="language">**Language**</span> *(seed, P1)* — Used in two senses that belong together. As the [medium](#medium), a language is the carrier encoding: natural language with its grammar, mathematics with its notation. And language points to the totality of the [language games](#language-game) played on that carrier. The carrier is a line (see [medium](#medium)).
 
 <span id="language-game">**Language game**</span> *(seed, language)* — The unit of language in motion: a set of [concepts](#concept) in play, its [algorithm](#algorithm) running. Its concept set is a subset of a [vocabulary](#vocabulary); a vocabulary spans many games. Within a game a word's use is settled in practice; formalised, it is locked to one concept flavour. The term is Wittgenstein's (see [borrowed terms](#language-game-wittgenstein)); the sense here is SPLectrum's.
 
-<span id="learning">**Learning**</span> *(seed, language)* — [Retention](#retention) flowing into understanding: what was kept shapes what comes next, the [continuation](#continuation).
+<span id="learning">**Learning**</span> *(seed, language, reality)* — [Retention](#retention) flowing into understanding: what was kept shapes what comes next, the [continuation](#continuation). On the reality side, the dynamic of learning is convergence: no one issues a meaning from outside, no two hold it identically, yet through use and exchange subjects converge closely enough to share it. See [Epistemology](/reality/epistemology/).
 
 <span id="meaning">**Meaning**</span> *(seed, P2)* — Comes with correlation: a correlation that makes a difference to the subject. Meaning is there before [cognition](#cognition); cognition works with it, not towards it.
 
 <span id="medium">**Medium**</span> *(seed, P2)* — Language as the carrier encoding: the expression layer, like natural language with its grammar. It is a line, in time or of written symbols: what is expressed is turned into a sequence, one after the other. It carries whatever is modulated onto it. [Language games](#language-game) ride on it; a voice, own or shared, is a modulation on top of it.
 
-<span id="metalanguage">**Metalanguage**</span> — A language used to describe something else: another language (its object language), a structure such as a data format or model, or a framework within which languages operate.
+<span id="metalanguage">**Metalanguage**</span> *(seed)* — A language used to describe something else: another language (its object language), a structure such as a data format or model, or a framework within which languages operate. The seed principles are one: a small set of common principles about how any position at all comes to be statable (see [The Seed, Pluralism and the Coin](/seed/pluralism-and-the-coin/)).
 
 <span id="metaphysics">**Metaphysics, the five pillars**</span> *(reality)* — SPLectrum's account of reality, built through [disclosure](#disclosure), not derivation: epistemology, ontology, aesthetics, ethics and politics, in two realms, [realisation](#realm-of-realisation) and [coexistence](#realm-of-coexistence).
 
@@ -95,7 +95,7 @@ SPLectrum's own vocabulary, across the [seed](/seed/), [Reality](/reality/), lan
 
 <span id="outside-voice">**Outside voice**</span> *(positioning)* — The voice of the person and subject pages in [positioning](#positioning). SPLectrum stays out, letting the field speak on its own terms. Contrast: SPLectrum's own voice in the rings, the wider landscape and Reality.
 
-<span id="perimeter">**Perimeter**</span> *(seed, reality)* — The view from the perimeter: where what subjects converge on tends towards [objectivity](#objectivity). There is no view from nowhere, but there is a view from the perimeter.
+<span id="perimeter">**Perimeter**</span> *(seed, reality)* — The edge of a language's own domain, the territory its subject-matter covers; every language can stand there. The seed's domain is the common to all, so the perimeter of its own domain coincides with the perimeter of the whole structure: the overview falls out of the subject-matter, not out of privilege. The perimeter is a walk, not a throne (see [The Seed, Pluralism and the Coin](/seed/pluralism-and-the-coin/)). In P3's sense, the view from the perimeter: where what subjects converge on tends towards [objectivity](#objectivity). There is no view from nowhere, but there is a view from the perimeter.
 
 <span id="positioning">**Positioning**</span> *(positioning)* — Outside work that puts SPLectrum in context. It engages external thought languages (thinkers, frameworks, traditions) on [equal standing](#equal-standing), without imposing SPLectrum's framing.
 
@@ -137,34 +137,34 @@ SPLectrum's own vocabulary, across the [seed](/seed/), [Reality](/reality/), lan
 
 Terms from other thinkers that the seed leans on, as they are used on [the seed and philosophy](/positioning/seed/philosophical/), and a few the language side borrows.
 
-<span id="actual-occasion">**Actual occasion**</span> *(P0, P5)* — A unit of process; each occasion concresces from prior ones ([Whitehead](https://plato.stanford.edu/entries/whitehead/)).
+<span id="actual-occasion">**Actual occasion**</span> *(P0, P5)* — A unit of process; each occasion concresces from prior ones ([Whitehead](/positioning/persons/w/whitehead/)).
 
-<span id="always-already-disclosed">**Always already disclosed**</span> *(P0)* — Being is not something that exists and then gets disclosed; it is in a world from the start ([Heidegger](https://plato.stanford.edu/entries/heidegger/)).
+<span id="always-already-disclosed">**Always already disclosed**</span> *(P0)* — Being is not something that exists and then gets disclosed; it is in a world from the start ([Heidegger](/positioning/persons/h/heidegger/)).
 
-<span id="body-as-medium">**Body as medium**</span> *(P2)* — The body is the medium through which experience is given ([Merleau-Ponty](https://plato.stanford.edu/entries/merleau-ponty/)).
+<span id="body-as-medium">**Body as medium**</span> *(P2)* — The body is the medium through which experience is given ([Merleau-Ponty](/positioning/persons/m/merleau-ponty/)).
 
-<span id="communicative-action">**Communicative action**</span> *(P3)* — Shared understanding emerges through speech oriented to mutual understanding ([Habermas](https://plato.stanford.edu/entries/habermas/)).
+<span id="communicative-action">**Communicative action**</span> *(P3)* — Shared understanding emerges through speech oriented to mutual understanding ([Habermas](/positioning/persons/h/habermas/)).
 
 <span id="community-of-inquirers">**Community of inquirers**</span> *(P3)* — Truth as long-run convergence of inquiry ([Peirce](/positioning/persons/p/peirce/)).
 
 <span id="creative-evolution">**Creative evolution**</span> *(P5)* — Evolution as ongoing creative becoming ([Bergson](/positioning/persons/b/bergson/)).
 
-<span id="determinatio-est-negatio">**Determinatio est negatio**</span> *(P0)* — Every determination requires what it negates (after [Spinoza](https://plato.stanford.edu/entries/spinoza/), Letter 50: *determinatio negatio est*).
+<span id="determinatio-est-negatio">**Determinatio est negatio**</span> *(P0)* — Every determination requires what it negates (after [Spinoza](/positioning/persons/s/spinoza/), Letter 50: *determinatio negatio est*).
 
 <span id="differential-sign">**Differential sign**</span> *(P1)* — A sign has no content in itself, only in relation to other signs in the system ([Saussure](/positioning/persons/s/saussure/)).
 
-<span id="differentiation-fichte">**Differentiation (Fichte)**</span> *(P0)* — The act through which being comes into existence ([Fichte](https://plato.stanford.edu/entries/johann-fichte/)): the cut that separates being from not-being.
+<span id="differentiation-fichte">**Differentiation (Fichte)**</span> *(P0)* — The act through which being comes into existence ([Fichte](/positioning/persons/f/fichte/)): the cut that separates being from not-being.
 
 <span id="language-game-wittgenstein">**Language game (Wittgenstein)**</span> *(P1)* — An activity of language use with its own rules and participants, such as giving orders or reporting an event; use is settled in practice, not bounded everywhere by rules: meaning arises from use, not from definitions ([Wittgenstein](/positioning/persons/w/wittgenstein/), *Philosophical Investigations*). SPLectrum's own sense is under [language game](#language-game).
 
-<span id="metanarrative">**Metanarrative**</span> *(P4)* — An overarching account that would subordinate other language games. The seed denies any metanarrative ([Lyotard](https://plato.stanford.edu/entries/lyotard/)).
+<span id="metanarrative">**Metanarrative**</span> *(P4)* — An overarching account that would subordinate other language games. The seed denies any metanarrative ([Lyotard](/positioning/persons/l/lyotard/)).
 
-<span id="process-philosophy">**Process philosophy**</span> *(P5)* — Creativity as the ultimate category ([Whitehead](https://plato.stanford.edu/entries/whitehead/)).
+<span id="process-philosophy">**Process philosophy**</span> *(P5)* — Creativity as the ultimate category ([Whitehead](/positioning/persons/w/whitehead/)).
 
 <span id="sublation">**Sublation**</span> *(P0)* — The dialectical mechanism through which each new determination supersedes and preserves prior ones ([Hegel](/positioning/persons/h/hegel/)).
 
-<span id="view-from-nowhere">**View from nowhere**</span> *(P2)* — The perspective the seed denies: no outside view, no observer-free reality.
+<span id="view-from-nowhere">**View from nowhere**</span> *(P2)* — [Nagel](/positioning/persons/n/nagel/)'s term for the objective standpoint; the perspective the seed denies: no outside view, no observer-free reality.
 
 <span id="vocabulary-rorty">**Vocabulary (Rorty)**</span> *(language)* — A whole way of talking. Turning to "vocabularies as wholes", Rorty considers "examples of alternative language games—the vocabulary of ancient Athenian politics versus Jefferson's, the moral vocabulary of Saint Paul versus Freud's": for him the two words run together. A person's "final vocabulary" is the set of words they use to justify their lives; vocabularies are "more like alternative tools than like bits of a jigsaw puzzle", as he says Davidson and Wittgenstein treat them ([Rorty](/positioning/persons/r/rorty/), *Contingency, Irony, and Solidarity*, 1989, pp. 5, 73, 11). SPLectrum's own sense is under [vocabulary](#vocabulary).
 
-<span id="ways-of-worldmaking">**Ways of worldmaking**</span> *(P4)* — Multiple versions rather than one true description ([Goodman](https://plato.stanford.edu/entries/goodman/)).
+<span id="ways-of-worldmaking">**Ways of worldmaking**</span> *(P4)* — Multiple versions rather than one true description ([Goodman](/positioning/persons/g/goodman/)).

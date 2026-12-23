@@ -2,14 +2,14 @@
 layout: default
 lastmod: 2026-11-08
 title: "React and htm"
-description: "React and htm as Splectral's browser shell uses them: JSX-like templates in plain JavaScript, loaded as scripts, no build step."
+description: "React and htm as SPLectral's browser shell uses them: JSX-like templates in plain JavaScript, loaded as scripts, no build step."
 ---
 
 [Home](/) > [Engineering](/engineering/) > [Third Party Software](/engineering/third-party-software/) > React and htm
 
 # React and htm
 
-**[React](https://react.dev/)** and **[htm](https://github.com/developit/htm)** build Splectral's shell in the browser. htm gives JSX-like templates in plain JavaScript, so React is written without a build step; the shell loads both as scripts in the page, served by the Splectral server from the codebase's modules.
+**[React](https://react.dev/)** and **[htm](https://github.com/developit/htm)** build SPLectral's shell in the browser. htm gives JSX-like templates in plain JavaScript, so React is written without a build step; the shell loads both as scripts in the page, served by the SPLectral server from the codebase's modules.
 
 ---
 
