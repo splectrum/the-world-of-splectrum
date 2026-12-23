@@ -1,12 +1,12 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-23
 title: "Emergence"
-description: "Emergence as a subject: what the definitions of emergence say, how they differ and where each is at home, built around a catalogue of its named types."
+description: "Emergence: when a whole has properties its parts do not have, what physicists, biologists, social scientists and philosophers mean by it, and why they differ."
 index_name: "Emergence"
 field: "meta subject"
 meta_subject: true
-summary: "Emergence is a word used across physics, complexity science, biology, the social sciences, artificial intelligence and philosophy, with no shared definition: each discipline has its own working sense, and the word across disciplines is contested. This meta subject gathers the work that addresses emergence by name: its types and definitions, the paradigm cases, the sortings such as weak against strong, and the debate's principals, Broad, Kim, Bedau, Wilson and Chalmers."
+summary: "Salt is like neither of the two elements it is made of. When a whole depends on its parts and yet has something of its own, one speaks of emergence. The word is used in physics, biology, the social sciences, computing and philosophy, and there is no agreed definition. Some mean only that the result is surprising or hard to calculate. Others mean that something new has come into the world."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Emergence
@@ -15,32 +15,18 @@ summary: "Emergence is a word used across physics, complexity science, biology, 
 
 {% include subject-summary.html %}
 
-The bundle's guiding questions are about the word itself: what the definitions say, how they differ, and where each is at home.
+A tornado consists of air, dust and debris. It depends on them at every moment. But it does not depend on these particular grains, and one can understand it without knowing any of them. So it rests on something else and still has something of its own. When philosophers speak of emergence, they mostly mean both at once. How this can be, and whether it is one thing or several, is disputed.
 
-## The types
+**[The types of emergence](/positioning/subjects/e/emergence/the-types/)** lists what the word has been taken to mean, from John Stuart Mill to the large language models, with the origin of each meaning.
 
-- **[The types of emergence](/positioning/subjects/e/emergence/the-types/)** — the spine of the subject: the named types and definitions catalogued, from Mill's heteropathic effects to the contested emergent abilities of large language models, each entry with its origin.
+**[The paradigm cases](/positioning/subjects/e/emergence/the-paradigm-cases/)** puts beside each meaning the example from which it was won: a chemical compound, a mind, a game on a board.
 
-## The paradigm cases
+**[Weak or strong?](/positioning/subjects/e/emergence/the-sortings/)** Is it only we who cannot foresee it, or does something new really come into the world? This page explains how the kinds have been sorted, and what has been said against each way of sorting.
 
-- **[The paradigm cases of emergence](/positioning/subjects/e/emergence/the-paradigm-cases/)** — each definition beside the case it was built on, checkable from the founding texts — chemistry for the founders, consciousness for the ultimate family, runnable systems for the formal accounts.
+**[Emergence and mechanism](/positioning/subjects/e/emergence/relation-with-mechanism/)**: if one can say how a thing comes about, is it still emergent? And can a whole act on its own parts?
 
-## Relation with mechanism
+**[The debate among philosophers](/positioning/subjects/e/emergence/the-principals/)** rises, falls and returns: from [Mill](https://en.wikipedia.org/wiki/John_Stuart_Mill) to [Broad](/positioning/persons/b/broad/), then to [Kim](/positioning/persons/k/kim/), and to the three answers of [Bedau](/positioning/persons/b/bedau/), [Jessica Wilson](/positioning/persons/w/wilson-jm/) and [Chalmers](/positioning/persons/c/chalmers/).
 
-- **[Emergence — relation with mechanism](/positioning/subjects/e/emergence/relation-with-mechanism/)** — the definitions sorted by whether they state a mechanism, classify without one, or hold the underivability as ultimate — cross-tabulated with the vocabulary each is stated in, how each is given, and which terms each takes as primitive.
+**[Under other names](/positioning/subjects/e/emergence/under-other-names/)**: work on sandpiles, cells, societies and prices that is often counted as emergence, and who made the connection.
 
-## The sortings
-
-- **[The sortings of emergence](/positioning/subjects/e/emergence/the-sortings/)** — the field's own instruments: weak against strong, epistemic against ontological, synchronic against diachronic, Humphreys' four modifiers, and the question of what emerges — each with its origin and its published difficulties.
-
-## The overviews
-
-- **[The overviews of emergence](/positioning/subjects/e/emergence/the-overviews/)** — how the field maps itself: a complete census of the overview genre — the encyclopaedia entries, the anthology, the handbook chapter, the monographs, the register-specific surveys — and the shape the census shows.
-
-## Under other names
-
-- **[Emergence under other names](/positioning/subjects/e/emergence/under-other-names/)** — the same territory carried in vocabularies where the word is not load-bearing: renormalisation and universality, self-organisation, autopoiesis, assembly history, sui generis and spontaneous order — each with its home on this site.
-
-## The debate's principals
-
-- **[The principals of the emergence debate](/positioning/subjects/e/emergence/the-principals/)** — the five figures who carry the debate by name — Broad, Kim, Bedau, Wilson, Chalmers — each read for what they bring to the bundle's guiding questions.
+**[Where to read on](/positioning/subjects/e/emergence/the-overviews/)** names encyclopaedias, collections and books, and says which question each of them answers.

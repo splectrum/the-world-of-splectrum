@@ -1,70 +1,93 @@
 ---
 layout: default
-lastmod: 2026-05-25
+lastmod: 2026-12-23
 title: "CAS — Adjacent traditions"
-description: "Traditions adjacent to complex adaptive systems: cybernetics, systems theory, chaos, cellular automata, evolution, network science, statistical mechanics."
+description: "The neighbours of complex adaptive systems, each by its question: cybernetics, systems theory, chaos, cellular automata, networks, physics and ecology."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Complex Adaptive Systems](/positioning/subjects/c/complex-adaptive-systems/) > Adjacent traditions
 
 # Adjacent traditions
 
-The intellectual neighbours of CAS as present-day traditions, not as historical feeders. The [formation and roots](/positioning/subjects/c/complex-adaptive-systems/formation-and-roots/) page covers the genealogical story — what flowed into CAS during its formation. This page maps the current boundaries: where they are sharp, where they are fuzzy, and where two traditions share territory without agreeing on what it means.
+What are the neighbours of complex adaptive systems, and how do they differ? Each is introduced here by a question of its own. What the field took over from them at its beginning is told under [formation and roots](/positioning/subjects/c/complex-adaptive-systems/formation-and-roots/).
 
 ---
 
-## Cybernetics
+## How does a thing keep on course?
 
-**Sharp boundary:** CAS centres open-ended adaptation — agents changing strategies, populations exploring new regions of possibility space. First-order cybernetics centres homeostasis — feedback loops maintaining a target state. [Ashby](/positioning/persons/a/ashby/)'s homeostat and ultrastable system, though, keep their essential variables within limits by searching their own parameters: adaptation in the service of regulation.
+*Cybernetics* asks how something reaches its goal although it is always being disturbed. A cat by the fire moves nearer when it burns low. [W. Ross Ashby](/positioning/persons/a/ashby/) built a machine that does something of the kind. If one of its four magnets swings too far, it changes its own settings, until all are at rest again. It adapts so that something may stay as it is.
 
-**Fuzzy boundary:** Second-order cybernetics ([von Foerster](/positioning/persons/v/von-foerster/), [Maturana](/positioning/persons/m/maturana/), [Varela](/positioning/persons/v/varela/)) overlaps with CAS emergentism. The observer enters the system; the system's organisation is self-produced. Maturana and Varela's [autopoiesis](/positioning/subjects/a/autopoiesis/) — the claim that living systems produce their own components and thereby maintain their organisation — is a parallel development that shares CAS's emphasis on self-production without sharing its agent-and-population framework. The two traditions read each other but do not merge: autopoietic theory is about operational closure; CAS is about adaptive openness.
+[Francis Heylighen, Paul Cilliers and Carlos Gershenson](#heylighen-2007) (2007) compare the two fields. The study of complexity arose largely without cybernetics, they say, but has since learnt from it. A later cybernetics, that of [Heinz von Foerster](/positioning/persons/v/von-foerster/), asks about those who look at a system. They are systems too, and belong to what they see. The idea that a living thing makes itself has a page of its own, [autopoiesis](/positioning/subjects/a/autopoiesis/).
 
-## General systems theory
+---
 
-**Sharp boundary:** CAS specifies its primitive — the adaptive agent. General systems theory ([von Bertalanffy](/positioning/persons/b/bertalanffy/)) sought universal principles across domains without specifying what the system is made of. The generality is the point for GST; the specificity is the point for CAS.
+## Can one law hold for many things?
 
-**Fuzzy boundary:** The cross-disciplinary ambition is shared. Systems thinking ([Peter Senge](#senge-1990)'s [*The Fifth Discipline*](#senge-1990), [Donella Meadows](#meadows-2008)' [*Thinking in Systems*](#meadows-2008)) and system dynamics ([Jay Forrester](https://en.wikipedia.org/wiki/Jay_Wright_Forrester)'s stock-and-flow models) sit in the neighbourhood — they study feedback-driven dynamics across domains, often without the adaptive-agent commitment. Some practitioners mix CAS and systems-dynamics vocabulary freely; others maintain the distinction.
+An equation for how an animal grows also holds for how a population grows. [Ludwig von Bertalanffy](/positioning/persons/b/bertalanffy/) looked for laws of this kind, which hold whatever a system is made of. He called this *general system theory* ([1968](#bertalanffy-1968)).
 
-## Chaos and nonlinear dynamics
+It leaves out what the parts are. In a complex adaptive system, say Heylighen and the others, one starts from the parts. One knows by what rules they act, and leaves aside only what goes on inside them. Mitchell adds that the older fields share goals with it.
 
-**Sharp boundary:** Chaos describes deterministic systems with sensitive dependence on initial conditions — the system's rules are fixed; the surprise is in how those fixed rules produce unpredictable trajectories. CAS describes populations of agents whose rules change through interaction. The distinction is in adaptation: chaotic systems don't learn; CAS agents do.
+---
 
-**Fuzzy boundary:** CAS systems often exhibit chaotic dynamics at the micro level — individual agent trajectories may be sensitive to initial conditions even as macro-level patterns are robust. The mathematical toolkit overlaps: strange attractors, Lyapunov exponents, bifurcation analysis all appear in CAS work. Popular treatments blur the traditions routinely — "chaos and complexity" is treated as a single subject in bookshops and media. The "complexity" umbrella that groups both under one label doesn't help the disambiguation.
+## Can one calculate the weather?
 
-## Cellular automata
+[Edward Lorenz](/positioning/persons/l/lorenz/) had three equations for air that is heated from below ([1963](#lorenz-1963)). Nothing in them is left to chance. And yet, if one begins with numbers that are a very little different, after a while one gets something else altogether. This is called *chaos*. The rules stay the same the whole time. Air learns nothing.
 
-A peer rather than a predecessor. [Wolfram](/positioning/persons/w/wolfram/)'s classification of cellular automaton behaviour; [Conway](https://en.wikipedia.org/wiki/John_Horton_Conway)'s Game of Life; [von Neumann](/positioning/persons/v/von-neumann/)'s self-reproducing automata.
+Is it the same subject? For the journalist [John Horgan](#horgan-1997) there is no difference worth mentioning, and he makes one word of the two, *chaoplexity*. [Melanie Mitchell](/positioning/persons/m/mitchell/) counts chaos as a part of the study of complexity, the part that shows how much can come from simple rules. The anthropologist [J. Stephen Lansing](#lansing-2003) (2003) puts it the other way round. Complex adaptive systems are for him one kind of nonlinear dynamical system.
 
-**Sharp boundary:** Cellular automata have rules, not strategies. The cells do not adapt, learn, or adjust — they execute the same rule at every step. The richness comes from the interaction topology, not from the components' internal dynamics. CAS agents have internal states that change through experience; CA cells do not.
+---
 
-**Fuzzy boundary:** Artificial life bridges the two. [Langton](/positioning/persons/l/langton/)'s work at SFI treated cellular automata as the substrate for CAS-like dynamics — simple local rules producing lifelike behaviour. When CA rules are allowed to evolve (as in genetic programming applied to CA rule spaces), the boundary with CAS dissolves.
+## How much can come from one rule?
 
-## Evolutionary theory
+Take a sheet of squares. At each tick every square looks at its neighbours and changes by a rule that is the same for all. This is a *cellular automaton*. [John von Neumann](/positioning/persons/v/von-neumann/) thought out one in which a pattern makes a copy of itself. [Stephen Wolfram](/positioning/persons/w/wolfram/) looked at the simplest rules there are, and found one whose pattern looks like chance.
 
-Ancestral rather than adjacent. [Darwin](/positioning/persons/d/darwin/), population genetics, the modern synthesis — CAS draws on variation-and-selection as its core adaptive mechanism. The relationship is not one of neighbourhood but of inheritance.
+The squares do not learn. But one can let the *rules* evolve. Mitchell and others did so with a row of 149 cells that had to find out together whether there were more black or more white ones at the beginning. Edges between two patterns wandered along the row like messages, and nobody had put this in.
 
-Where CAS extends evolutionary dynamics: into cultural evolution (memes, social learning, norm transmission), technological evolution (innovation as recombination, which [Arthur](/positioning/persons/a/arthur/) sets apart from variation and selection), and market evolution (competing strategies in economic populations). These extensions generalise the variation-and-selection mechanism beyond biology and into domains where the "agents" are firms, ideas, or technologies rather than organisms.
+Newman counts cellular automata among the simple models of the field itself ([2011](#newman-2011)).
 
-Where CAS stays close to the biological original: [Kauffman](/positioning/persons/k/kauffman/)'s work on gene regulatory networks, NK fitness landscapes, and the order-for-free programme operate directly within evolutionary biology, contesting the sufficiency of selection as the sole source of biological order.
+---
 
-## Network science
+## Who is connected with whom?
 
-A substantial peer. [Barabási](/positioning/persons/b/barabasi/)'s scale-free networks, [Watts](https://en.wikipedia.org/wiki/Duncan_J._Watts) and [Strogatz](https://en.wikipedia.org/wiki/Steven_Strogatz)'s small-world networks, [Newman](https://en.wikipedia.org/wiki/Mark_Newman)'s community detection — network science developed its own identity in the late 1990s and 2000s, partly out of CAS and partly out of graph theory and statistical physics.
+On a map of motorways every city is joined to a few others. On a map of the airlines a few airports are joined to very many. [Albert-László Barabási](/positioning/persons/b/barabasi/) and Réka Albert found networks of the second kind among film actors, web pages and scientific papers ([1999](#barabasi-1999)). Whoever comes new joins those who have many links already. How common such networks really are is disputed. [Anna Broido and Aaron Clauset](#broido-2019) (2019) found few that fit well. Barabási answers that growth and preference make the hubs, and that other things bend the curve.
 
-**Sharp boundary:** Network science foregrounds structure — degree distributions, clustering coefficients, path lengths, community structure. CAS foregrounds adaptation — agents changing strategies, populations evolving. A network scientist asks what the topology looks like; a CAS researcher asks what the agents do on it.
+Often a network and what happens on it cannot be separated. Where there are traffic jams a new road is built, and then people drive differently. [Thilo Gross and Bernd Blasius](#gross-2008) (2008) call such networks *adaptive*. One has to study both at once.
 
-**Fuzzy boundary:** Adaptive networks — networks whose topology coevolves with the dynamics running on them — dissolve the distinction. Much CAS work uses network analysis as a tool; much network science studies adaptive phenomena. The two traditions share conferences, journals, and personnel.
+---
 
-## Statistical mechanics
+## Why is more different?
 
-The physics tradition that informs CAS most directly. [Philip Anderson](#anderson-1972)'s ["More Is Different"](#anderson-1972) (1972) argued that each level of organisation needs laws and concepts of its own, which cannot simply be built up from those of the level below, although everything obeys the same fundamental laws — a founding statement for the view that emergence is real and not merely apparent. Anderson was an SFI co-founder; statistical mechanics supplied CAS with phase transitions, scaling laws, mean-field approximations, and the renormalisation group as conceptual tools.
+A single atom is not rigid, and a stick is. For the physicist [Philip W. Anderson](/positioning/persons/a/anderson/) ([1972](#anderson-1972)) each level needs new laws and new concepts, although everything obeys the same fundamental laws. [Newman](#newman-2011) writes that the basic insight of the field was first clearly put in this article.
 
-**Sharp boundary:** Statistical mechanics studies systems of identical or near-identical components (gas molecules, spins on a lattice). CAS studies heterogeneous adaptive agents. The mathematics transfers; the ontology does not.
+**The market as a gas.** Can one calculate prices as one calculates molecules? *Econophysics* tries it. [Mauro Gallegati, Steve Keen, Thomas Lux and Paul Ormerod](#gallegati-2006) (2006) complain that those who do this often do not know what economists have done, and that in some of their models money is preserved like energy. The physicist [Joseph McCauley](#mccauley-2006) (2006) grants that there is nothing in the economy like energy. Money is made and destroyed all the time, by credit. The main groups do not assume it either, he says. He finds the mistake rather in the textbooks of the economists.
 
-**Fuzzy boundary:** Econophysics applies statistical-mechanics methods directly to financial markets — treating price movements as phase transitions, volatility clustering as critical phenomena. Some of this work sits comfortably within CAS; some treats the economy as a physical system without the adaptive-agent commitment.
+---
+
+## Is selection enough?
+
+Evolution by natural selection is for Newman the classic example of a complex system that adapts. [Gell-Mann](/positioning/persons/g/gell-mann/) counts it as one too. [Stuart Kauffman](/positioning/persons/k/kauffman/) asks how much order was there already before selection could begin its work. And is it so with inventions as well? Only in part, says [W. Brian Arthur](/positioning/persons/a/arthur/). What is really new in technology comes about when things that exist are put together, and not by small changes and selection. More is told under [evolution](/positioning/subjects/e/evolution/).
+
+---
+
+## Can a forest be steady?
+
+Will a large complex system be stable? So [Robert May](https://doi.org/10.1038/238413a0) asked in 1972. An insect kills the old firs from time to time, and because of this the forest remains, wrote [C. S. Holling](/positioning/persons/h/holling/) ([1973](#holling-1973)). To come back quickly and to go on for long are two different things. [Simon Levin](#levin-1998) (1998) took the whole living world as a complex adaptive system.
+
+---
 
 ## References
 
 - <span id="anderson-1972"></span>**[Anderson, P. W.](/positioning/persons/a/anderson/)** (1972). [More is different: broken symmetry and the nature of the hierarchical structure of science](https://doi.org/10.1126/science.177.4047.393). *Science* 177(4047): 393–396.
-- <span id="meadows-2008"></span>**[Meadows, Donella H.](https://en.wikipedia.org/wiki/Donella_Meadows)** (2008). *Thinking in Systems: A Primer*, ed. Diana Wright. White River Junction, VT: Chelsea Green.
-- <span id="senge-1990"></span>**[Senge, Peter M.](https://en.wikipedia.org/wiki/Peter_Senge)** (1990). *The Fifth Discipline: The Art and Practice of the Learning Organization*. New York: Doubleday/Currency.
+- <span id="barabasi-1999"></span>**[Barabási, Albert-László](/positioning/persons/b/barabasi/)** and [Réka Albert](https://en.wikipedia.org/wiki/R%C3%A9ka_Albert) (1999). [Emergence of scaling in random networks](https://doi.org/10.1126/science.286.5439.509). *Science* 286(5439): 509–512.
+- <span id="bertalanffy-1968"></span>**[Bertalanffy, Ludwig von](/positioning/persons/b/bertalanffy/)** (1968). *General System Theory: Foundations, Development, Applications*. New York: George Braziller.
+- <span id="broido-2019"></span>**Broido, Anna D.** and [Aaron Clauset](https://en.wikipedia.org/wiki/Aaron_Clauset) (2019). [Scale-free networks are rare](https://doi.org/10.1038/s41467-019-08746-5). *Nature Communications* 10: 1017.
+- <span id="gallegati-2006"></span>**Gallegati, Mauro**, [Steve Keen](https://en.wikipedia.org/wiki/Steve_Keen), Thomas Lux and [Paul Ormerod](https://en.wikipedia.org/wiki/Paul_Ormerod) (2006). [Worrying trends in econophysics](https://doi.org/10.1016/j.physa.2006.04.029). *Physica A* 370(1): 1–6.
+- <span id="gross-2008"></span>**Gross, Thilo** and Bernd Blasius (2008). [Adaptive coevolutionary networks: a review](https://doi.org/10.1098/rsif.2007.1229). *Journal of the Royal Society Interface* 5(20): 259–271.
+- <span id="heylighen-2007"></span>**[Heylighen, Francis](https://en.wikipedia.org/wiki/Francis_Heylighen)**, [Paul Cilliers](https://en.wikipedia.org/wiki/Paul_Cilliers) and [Carlos Gershenson](https://en.wikipedia.org/wiki/Carlos_Gershenson) (2007). [Complexity and philosophy](https://arxiv.org/abs/cs/0604072). arXiv: cs/0604072.
+- <span id="holling-1973"></span>**[Holling, C. S.](/positioning/persons/h/holling/)** (1973). [Resilience and stability of ecological systems](https://doi.org/10.1146/annurev.es.04.110173.000245). *Annual Review of Ecology and Systematics* 4: 1–23.
+- <span id="horgan-1997"></span>**[Horgan, John](https://en.wikipedia.org/wiki/John_Horgan_(journalist))** (1997). [The end of science](https://www.mcgill.ca/beatty/files/beatty/john_horgan_beatty_lecture_transcript_0.pdf). Lecture, McGill University, 21 January 1997.
+- <span id="lansing-2003"></span>**[Lansing, J. Stephen](https://en.wikipedia.org/wiki/J._Stephen_Lansing)** (2003). [Complex adaptive systems](https://doi.org/10.1146/annurev.anthro.32.061002.093440). *Annual Review of Anthropology* 32: 183–204.
+- <span id="levin-1998"></span>**[Levin, Simon A.](https://en.wikipedia.org/wiki/Simon_A._Levin)** (1998). [Ecosystems and the biosphere as complex adaptive systems](https://doi.org/10.1007/s100219900037). *Ecosystems* 1(5): 431–436.
+- <span id="lorenz-1963"></span>**[Lorenz, Edward N.](/positioning/persons/l/lorenz/)** (1963). [Deterministic nonperiodic flow](https://doi.org/10.1175/1520-0469%281963%29020%3C0130:DNF%3E2.0.CO;2). *Journal of the Atmospheric Sciences* 20(2): 130–141.
+- <span id="mccauley-2006"></span>**McCauley, Joseph L.** (2006). [Response to "Worrying trends in econophysics"](https://arxiv.org/abs/physics/0606002). arXiv: physics/0606002.
+- <span id="newman-2011"></span>**[Newman, M. E. J.](https://en.wikipedia.org/wiki/Mark_Newman)** (2011). [Complex systems: a survey](https://arxiv.org/abs/1112.1440). *American Journal of Physics* 79(8): 800–810.

@@ -1,72 +1,71 @@
 ---
 layout: default
-lastmod: 2026-05-26
+lastmod: 2026-12-23
 title: "Assembly Theory — Other Reception"
-description: "The philosopher's middle-ground critique, chemistry-side critics, defenders' broader work, and the shape of the debate as a whole."
+description: "Other voices on assembly theory: Jaeger on what selection means, Benner on the diamond, whether the number is new, and what the theory may be good for."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Assembly Theory](/positioning/subjects/a/assembly-theory/) > Other Reception
 
 # Other Reception
 
-Beyond the [AIT debate](/positioning/subjects/a/assembly-theory/the-algorithmic-information-theory-debate/) and the [mineral exchange](/positioning/subjects/a/assembly-theory/the-mineral-exchange/), the reception landscape includes substantive engagements from philosophy of biology, origin-of-life chemistry, and the defenders' own broader programme. The reception is not two camps; it is a cross-disciplinary conversation with multiple axes of disagreement.
+What do others say of assembly theory? The quarrel over [information](/positioning/subjects/a/assembly-theory/the-algorithmic-information-theory-debate/) and the one over [minerals](/positioning/subjects/a/assembly-theory/the-mineral-exchange/) have pages of their own. Here are the other voices, from biology, chemistry, mathematics and physics.
 
 ---
 
-## The philosopher's middle-ground critique
+## What does *selection* mean here?
 
-[Johannes Jaeger](#jaeger-2024) (2024), *J Mol Evol* 92(2): ["Assembly Theory: What It Does and What It Does Not Do."](#jaeger-2024)
+In Austria one finds many hammers for beating schnitzel, and they are rather intricate. From this one may conclude that they did not come about by accident. They have been selected for in a certain world, the world of the Viennese schnitzel. The example comes from the biologist and philosopher [Johannes Jaeger](#jaeger-2024) (2024). So far, he says, the theory is right.
 
-[Jaeger](#jaeger-2024) reviews the [2023 *Nature* paper](#sharma-2023) and concludes that assembly theory has merit as a method — a way to quantify complexity via construction history — but is not as novel or revolutionary as the strongest framing claims. The theory's substantive contribution is real and useful; but the theory "does not provide any new explanation of biological evolution or natural selection, or a new grounding of biology in physics", and in this regard the presentation of the paper is "starkly distorted by hype".
+But for what were they selected, and by whom? It does not say. When it speaks of *selection*, it means only that not everything that was possible has happened to the same degree. "It only tells us whether the bias is there, and how much of it is there". It need not have been natural selection. A hurricane or the flame of a candle also has order, and nobody has selected it.
 
-This critique is distinct from both the AIT and mineral lines. It does not attack the formal apparatus or the empirical biosignature claim but the framing and the scale of claims being made. The methodological move is accepted; the claims to explain natural selection and to ground biology in physics are not.
+So he sees in the theory a tool. With it one can notice that a new level of order has come about, and that it acts on what is below it. It "has merit but is not nearly as novel or revolutionary as claimed". It does not explain evolution anew, nor does it give biology a new foundation in physics. The way in which the paper of 2023 presents it is for him "starkly distorted by hype".
 
----
-
-## Chemistry-side critics
-
-[Steven Benner](#benner-2023) (2023) objects that the index leaves out how readily atoms react, and that counting fragments would work as a test without the theory. James Tour debated [Cronin](/positioning/persons/c/cronin/) at Harvard on origin-of-life questions, with implications for assembly theory's biosignature claim. The debate has been widely viewed.
-
-Tour's critique comes from a different angle than the AIT or mineral challenges. It disputes that any current framework — including assembly theory — addresses the actual chemical challenges of life's emergence. The questions about prebiotic chemistry, the origin of functional polymers, and the gap between measuring molecular complexity and explaining how life begins are not specific to assembly theory, but assembly theory's biosignature claim invites them.
+The authors write in the [same paper](#sharma-2023) that they do not model what a thing is good for.
 
 ---
 
-## Reviewers of the Nature paper
+## Is a diamond alive?
 
-The [2023 *Nature* paper](#sharma-2023) was reviewed by Pierrick Bourrat (philosopher of biology, University of Toulouse) and George Ellis (mathematician and cosmologist, University of Cape Town), among others, as acknowledged in the published paper.
+According to the theory, many copies of something intricate are a sign of life. The chemist [Steven Benner](#benner-2023) (2023) thinks of a diamond. It is a single huge molecule, and in one vein of rock there are thousands. No life was needed for it. The atoms are there because it is the state in which they come to rest. The theory would set diamonds aside, he grants, because they only repeat themselves. But they have flaws, and these need not repeat.
 
----
+He has a second objection. The theory is to say how likely a molecule is to come about. But of chemistry it knows only how many bonds an atom can have. In a real reaction much depends on what else the atom is bound to. Chemists have no fixed rule for this.
 
-## The defenders' broader work
-
-Cole Mathis is a notable contributor and explainer on the theory side. His blog post ["On the Salient Misunderstandings of Assembly Theory"](#mathis-2022) (2022) is a direct response to early critiques, addressing common misreadings of the framework. Mathis is a computational physicist, a doctoral student of Walker's at ASU and later a postdoctoral team leader in Cronin's Glasgow lab, now at Arizona State University; his contributions to the framework extend beyond defence to substantive development.
-
-The [*npj Complexity* (2025) paper](#kempes-2025) is the formal response to the AIT critique. The *J. R. Soc. Interface* exchanges are the formal response to the mineral critique. Together these represent the defenders' peer-reviewed engagement with the debate.
+And a third. In the test one breaks a molecule into pieces and counts how many different ones there are. This may be a useful test. But for this one does not need the theory. One might as well call it *disassembly theory*, he says.
 
 ---
 
-## Adjacent support
+## Is it new?
 
-The TAP (Theory of the Adjacent Possible) collaboration with [Stuart Kauffman](/positioning/persons/k/kauffman/), [Lee Smolin](/positioning/persons/s/smolin/), and Marina Cortês is a separate framework about how novelty enters cosmological and biological history. It asks related questions and does not defend assembly theory. See [Extensions](/positioning/subjects/a/assembly-theory/extensions/) for the TAP framework.
+The number is not very new, says Jaeger. It is a special case of older measures of how complicated something is.
+
+One of those who worked on the theory, [Cole Mathis](#mathis-2022) (2022), had answered such objections. One can describe a molecule briefly, but by describing it one has not made it. The theory asks how many steps are needed at least to *make* it. More on this is told with the [debate on information](/positioning/subjects/a/assembly-theory/the-algorithmic-information-theory-debate/).
+
+Three others leave the quarrel aside and look at the mathematics. [Christoph Flamm, Daniel Merkle and Peter Stadler](#flamm-2025) (2025, a preprint) show that the number belongs to a problem that is already known: how does one find the shortest way through a network of reactions? It is close to what chemists have done since the 1960s, when they plan from the finished substance backwards. Seen in this way there are many other numbers that are just as natural, and some of them are easier to calculate.
 
 ---
 
-## The shape of the debate
+## What is it good for?
 
-The reception operates on at least three substantive axes:
+The cosmologist [George Ellis](#ellis-2023) (2023) introduced it in *Nature*. How purpose can come into a world whose basic laws know none is an open question. The authors, he writes, present their theory as a way to fill this gap. It would describe selection in physics and in biology in the same terms.
 
-**The mathematical relationship to existing complexity measures.** Whether the assembly index is formally subsumed by Kolmogorov complexity and LZ compression, or whether its physical grounding makes it a distinct kind of measure. Active primarily between [Zenil's](/positioning/persons/z/zenil/) group and the Glasgow / ASU teams.
+Three more spoke to the journalist [Philip Ball](#ball-2023) (2023). Most measures say how complicated a thing is now, says David Krakauer. This one asks how it came to be. Such theories are for him "more like telescopes than chemistry labs". They let us see things, not make them. Chiara Marletto works with [David Deutsch](/positioning/persons/d/deutsch/) on a theory of what can and what cannot be made. She finds assembly theory close to it in spirit. It uses quantities that one can measure. But it is still in its infancy, she says. The planetary scientist Jonathan Lunine thinks of journeys to other worlds. On board there should be at least one test that does not take for granted what life is made of.
 
-**The empirical generality of the biosignature threshold.** Whether the threshold transfers across chemical regimes (organic and inorganic, covalent and ionic), and whether theoretical assembly index calculations are valid extensions of the framework. Active primarily between [Hazen's](/positioning/persons/h/hazen/) group and the [Walker](/positioning/persons/w/walker/) / [Cronin](/positioning/persons/c/cronin/) teams.
+---
 
-**The scale of the metaphysical claims.** Whether the theory warrants the framing as a new fundamental account of time, a sequel to Einstein's unification, and a grounding of biology in physics — or whether the methodological contribution stands while the metaphysical claims overreach. Raised by Jaeger and, on time, by Philip Moriarty (2026).
+## How long is a step?
 
-None of the three is settled. Mainstream reception in origin-of-life research, complexity science, and astrobiology ranges from active engagement to sharp scepticism.
+The number says how many steps something needs, and not how long they take. Can one then speak of time? The physicist [Philip Moriarty](#moriarty-2026) (2026) doubts it. This is told under [time as an object](/positioning/subjects/a/assembly-theory/time-as-object/).
+
+---
 
 ## References
 
+- <span id="ball-2023"></span>**[Ball, Philip](https://en.wikipedia.org/wiki/Philip_Ball)** (2023). [A new theory for the assembly of life in the universe](https://www.quantamagazine.org/a-new-theory-for-the-assembly-of-life-in-the-universe-20230504/). *Quanta Magazine*, 4 May 2023.
 - <span id="benner-2023"></span>**[Benner, Steven A.](https://en.wikipedia.org/wiki/Steven_A._Benner)** (2023). [Assembly theory and agnostic life finding](https://doi.org/10.52400/APJX5069). *Primordial Scoop*, 24 March 2023.
+- <span id="ellis-2023"></span>**[Ellis, George F. R.](https://en.wikipedia.org/wiki/George_F._R._Ellis)** (2023). [How purposeless physics underlies purposeful life](https://doi.org/10.1038/d41586-023-03061-y). *Nature* 622(7982): 247–249.
+- <span id="flamm-2025"></span>**Flamm, Christoph**, Daniel Merkle and Peter F. Stadler (2025). [Assembly in directed hypergraphs](https://arxiv.org/abs/2505.22826). Preprint, arXiv:2505.22826.
 - <span id="jaeger-2024"></span>**Jaeger, Johannes** (2024). [Assembly Theory: What It Does and What It Does Not Do](https://doi.org/10.1007/s00239-024-10163-2). *Journal of Molecular Evolution* 92(2): 87–92.
-- <span id="kempes-2025"></span>**Kempes, Christopher P.**, Michael Lachmann, Andrew Iannaccone, G. Matthew Fricke, M. Redwan Chowdhury, [Sara I. Walker](/positioning/persons/w/walker/) and [Leroy Cronin](/positioning/persons/c/cronin/) (2025). [Assembly theory and its relationship with computational complexity](https://doi.org/10.1038/s44260-025-00049-9). *npj Complexity* 2: 27.
 - <span id="mathis-2022"></span>**Mathis, Cole** (2022). [On the salient misunderstandings of assembly theory](https://colemathis.github.io/blog/2022-10-25-SalientMisunderstandings). Blog post, 25 October 2022.
-- <span id="sharma-2023"></span>**Sharma, Abhishek**, Dániel Czégel, Michael Lachmann, Christopher P. Kempes, [Sara I. Walker](/positioning/persons/w/walker/) and [Leroy Cronin](/positioning/persons/c/cronin/) (2023). [Assembly theory explains and quantifies selection and evolution](https://doi.org/10.1038/s41586-023-06600-9). *Nature* 622(7982): 321–328.
+- <span id="moriarty-2026"></span>**[Moriarty, Philip](https://en.wikipedia.org/wiki/Philip_Moriarty)** (2026). [What time is it in Assembly Space? Cronin and Walker's "The Physics of Causation" fails elementary dimensional analysis](https://arxiv.org/abs/2611.31339). Preprint, arXiv:2611.31339.
+- <span id="sharma-2023"></span>**Sharma, Abhishek**, Dániel Czégel, Michael Lachmann, Christopher P. Kempes, Sara I. Walker and [Leroy Cronin](/positioning/persons/c/cronin/) (2023). [Assembly theory explains and quantifies selection and evolution](https://doi.org/10.1038/s41586-023-06600-9). *Nature* 622(7982): 321–328.

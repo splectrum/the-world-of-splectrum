@@ -61,6 +61,8 @@ This is a productive question for assembly theory to engage, not just an attack 
 
 Both camps share the underlying intuition that construction history is materially significant. They differ on the sharpness of the biosignature threshold and on whether the threshold transfers across chemical regimes. The exchange has run through three rounds in *J. R. Soc. Interface* and continues. The threshold value and its applicability across organic and inorganic domains remains an open scientific question.
 
+In 2025 [Keith Patarroyo and others](https://arxiv.org/abs/2502.09750), Walker and Cronin among them, extended the index to crystals in a preprint. Mineral unit cells may have very high indices, they write, but these cannot be measured exactly.
+
 ## References
 
 - <span id="hazen-2024a"></span>**[Hazen, Robert M.](/positioning/persons/h/hazen/)**, Peter C. Burns, H. James Cleaves, Robert T. Downs, Sergey V. Krivovichev and Michael L. Wong (2024). [Molecular assembly indices of mineral heteropolyanions: some abiotic molecules are as complex as large biomolecules](https://doi.org/10.1098/rsif.2023.0632). *Journal of the Royal Society Interface* 21(211): 20230632.

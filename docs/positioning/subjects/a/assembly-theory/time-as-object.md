@@ -45,7 +45,7 @@ The future is determined but not until it happens. The laws of physics are deter
 
 The size of the future — the space of possible constructions — grows with complexity. The early universe had a small future: few construction paths were available. As objects with deeper construction histories accumulated, the space of what could be built next expanded. The present is larger than the past; the future is larger than the present.
 
-This is assembly theory's account of determinism-vs-contingency: deterministic laws, radically open outcomes. The framing reaches into cosmology — the universe expands in time as well as space, and novelty becomes possible because accumulated construction history opens paths that did not previously exist.
+This is assembly theory's account of determinism-vs-contingency: deterministic laws, radically open outcomes. The framing reaches into cosmology — the authors suggest that the universe is expanding in time and not in space, or that space perhaps emerges from time, and novelty becomes possible because accumulated construction history opens paths that did not previously exist.
 
 ---
 

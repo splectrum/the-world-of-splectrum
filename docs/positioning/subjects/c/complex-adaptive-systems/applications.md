@@ -39,7 +39,7 @@ CAS vocabulary becomes natural where ecosystems are studied as adaptive rather t
 
 ## Organisational and management theory
 
-[Ralph Stacey](https://en.wikipedia.org/wiki/Ralph_D._Stacey)'s application to management; [Dave Snowden](https://en.wikipedia.org/wiki/Dave_Snowden)'s Cynefin framework. This is contested appropriation — CAS researchers are divided on whether the management applications preserve the substance or flatten it into metaphor.
+[Ralph Stacey](https://en.wikipedia.org/wiki/Ralph_D._Stacey) holds that these theories cannot simply be applied to people, but only serve as a source of analogies. [Dave Snowden](https://en.wikipedia.org/wiki/Dave_Snowden)'s Cynefin framework makes complexity one of five situations. See [contested receptions](/positioning/subjects/c/complex-adaptive-systems/contested-receptions/).
 
 ## Climate, epidemiology, urban dynamics
 

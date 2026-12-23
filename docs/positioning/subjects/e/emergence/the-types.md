@@ -9,24 +9,24 @@ description: "The named types and definitions of emergence across fields, from M
 
 # The Types of Emergence
 
-The word "emergence" names many things. This page catalogues the named types — each with its origin and its definition in a line. The inclusion bar: a type earns an entry for a distinct *definition*; new labels for existing definitions are folded as aliases.
+The word "emergence" names many things. This page lists the named types, each with its origin and its definition in a line. The inclusion bar: a type earns an entry for a distinct *definition*; new labels for existing definitions are folded as aliases.
 
-## The catalogue
+## The list
 
 | Type | Origin | Definition in a line |
 |---|---|---|
 | Heteropathic effects | [Mill](#mill-1843), 1843 | Joint effects that are not the sum of the separate effects — chemical against mechanical laws |
 | Emergent (vs resultant) | [Lewes](#lewes-1875), 1875 | An effect incommensurable with its components, not traceable as their sum — the coinage |
-| Emergent qualities in a hierarchy | [Alexander](#alexander-1920), 1920 | New qualities as levels in a hierarchy of complexity, to be accepted "with natural piety" — the phrase is his |
+| Emergent qualities in a hierarchy | [Alexander](#alexander-1920), 1920 | New qualities as levels in a hierarchy of complexity, to be accepted "with natural piety" — a phrase he took from Wordsworth |
 | Emergent evolution | [Lloyd Morgan](#morgan-1923), 1923 | Genuinely new qualities arising in evolutionary sequence — Alexander's natural piety adopted as method |
 | British-emergentist emergence | [Broad](#broad-1925), 1925 | Properties of wholes underivable in principle from the components in other combinations; trans-ordinal laws ultimate |
 | Level-autonomy ("More is Different") | [Anderson](#anderson-1972), 1972 | Each level of complexity with its own laws, arising through [symmetry breaking](/positioning/subjects/p/phase-transitions/) — reducible in principle, not reconstructible from the reduction |
 | Emergent interactionism | [Sperry](#sperry-1969), 1960s–80s | Consciousness as an emergent brain property exerting downward causal control |
 | Two senses of "emergent" | [Searle](#searle-1992), 1992 | Features explained by element interactions (accepted) vs features with powers beyond them (rejected) |
 | Non-structural emergent properties | [O'Connor](#oconnor-1994), 1994 | An emergent as a non-structural property: causally basic, macro-level, with genuine downward efficacy |
-| Failure of aggregativity | [Wimsatt](#wimsatt-1997), 1986/1997 | A system property is emergent to the degree it fails the four aggregativity conditions (intersubstitution, size scaling, decomposition, cooperativity) |
+| Failure of aggregativity | [Wimsatt](#wimsatt-1997), 1997 | A system property is emergent to the degree it fails the four aggregativity conditions (intersubstitution, size scaling, decomposition, cooperativity) |
 | Weak emergence | [Bedau](#bedau-1997), 1997 | Derivable from the micro-dynamics, but only by [simulation](/positioning/subjects/c/complex-adaptive-systems/) — explanatory incompressibility; in [2002](#bedau-2002) the robust cases, which would arise even with other micro-details, are called ontologically autonomous |
-| Nominal emergence | [Bedau](#bedau-1997), [2002](#bedau-2002) | Any macro-property that no micro-constituent can possess — ubiquitous and innocuous |
+| Nominal emergence | [Bedau](#bedau-2002), 2002 | Any macro-property that no micro-constituent can possess — ubiquitous and innocuous |
 | Emergentism formalised for critique | [Kim](#kim-1999), 1999 | The target definition of the exclusion argument: supervenience + irreducibility (non-functionalisability) + downward causation, jointly |
 | Weak emergence (in-principle sense) | [Chalmers](#chalmers-2006), 2006 | Unexpected given the low-level principles, but deducible in principle |
 | Strong emergence | [Chalmers](#chalmers-2006), 2006 | Not deducible even in principle; entails new fundamental laws — consciousness the one clear case claimed |
@@ -43,13 +43,13 @@ The word "emergence" names many things. This page catalogues the named types —
 | Protectorate emergence | [Laughlin & Pines](#laughlin-2000), 2000 | Macro-laws insensitive to, and protected from, micro-detail — the [quantum protectorates](/positioning/subjects/p/phase-transitions/) of "The Theory of Everything" |
 | Intrinsic emergence | [Crutchfield](#crutchfield-1994), 1994 | [Pattern formation](/positioning/subjects/c/complex-adaptive-systems/) that increases the system's own computational capability — not merely in the observer's eye |
 | Complexity working definition | [Goldstein](#goldstein-1999), 1999 | Novel, coherent macro-structures, patterns and properties arising dynamically; ostensible |
-| Emergence vs self-organisation | [De Wolf & Holvoet](#de-wolf-2005), 2004 | Emergents: novel coherent macro-phenomena from micro-interaction — distinguished from [self-organisation](/positioning/subjects/c/complex-adaptive-systems/), the ordering process; the two combine |
+| Emergence vs self-organisation | [De Wolf & Holvoet](#de-wolf-2005), 2005 | Emergents: novel coherent macro-phenomena from micro-interaction — distinguished from [self-organisation](/positioning/subjects/c/complex-adaptive-systems/), in which a system orders itself without control from outside; each can occur without the other |
 | Four types | [Fromm](#fromm-2005), 2005 | A cross-disciplinary ladder: intentional/predictable → weak → multiple → strong, built for multi-agent systems |
-| Three orders | [Deacon](#deacon-2003), 2003/2011 | Thermodynamic (synchronic) → morphodynamic (self-organising) → teleodynamic (biased across generations: life, mind) |
+| Three orders | [Deacon](#deacon-2003), 2003 | Thermodynamic (synchronic) → morphodynamic (self-organising) → teleodynamic (biased across generations: life, mind) |
 | Top-down causation, five classes | [Ellis](#ellis-2012), 2008–12 | Five distinct mechanisms of downward influence, from algorithmic control to intelligent causation |
 | Multiscale variety | [Bar-Yam](#bar-yam-2004), 2004 | Macro-properties determined only at system scale through multiscale structure, not from the parts pairwise |
 | Social emergence | [Durkheim](#durkheim-1895), 1895; [Sawyer](#sawyer-2005), 2005 | [Social facts](/positioning/subjects/s/social-construction-of-reality/) sui generis — exterior, constraining, irreducible to members; Sawyer maps the philosophical taxonomy onto the social case |
-| Spontaneous order | [Hayek](/positioning/persons/h/hayek/), 1940s–70s | Order resulting from human action but not human design, carrying knowledge no participant holds |
+| Spontaneous order | [Hayek](/positioning/persons/h/hayek/), 1940s–70s; the word itself in [1964](#hayek-1964), as [Lewis](#lewis-2015) (2015) points out | Order resulting from human action but not human design, carrying knowledge no participant holds |
 | Emergent abilities (LLMs) | [Wei et al.](#wei-2022), 2022 | Capabilities absent at small scale appearing discontinuously at large scale — contested: [Schaeffer et al.](#schaeffer-2023) (2023) argue the discontinuities are artifacts of discontinuous metrics |
 
 ## Aliases and near-misses
@@ -76,12 +76,14 @@ Labels that recur without a distinct definition are folded into the rows above: 
 - <span id="gilbert-2002"></span>**[Gilbert, Nigel](https://en.wikipedia.org/wiki/Nigel_Gilbert)** (2002). [Varieties of emergence](https://ccl.northwestern.edu/2002/Gilbert_ABM_Agent2002.pdf). Edited transcript of the introductory talk at the Agent 2002 conference, *Social Agents: Ecology, Exchange, and Evolution*, Chicago, 11–12 October 2002.
 - <span id="goldstein-1999"></span>**Goldstein, Jeffrey** (1999). [Emergence as a construct: history and issues](https://doi.org/10.1207/s15327000em0101_4). *Emergence* 1(1): 49–72.
 - <span id="guay-2016"></span>**Guay, Alexandre** and Olivier Sartenaer (2016). [A new look at emergence. Or when after is different](https://doi.org/10.1007/s13194-016-0140-6). *European Journal for Philosophy of Science* 6(2): 297–322.
+- <span id="hayek-1964"></span>**[Hayek, Friedrich A.](/positioning/persons/h/hayek/)** (1964). The theory of complex phenomena. Quoted from *Studies in Philosophy, Politics and Economics*. London: Routledge & Kegan Paul, 1967, as given by Lewis (2015).
 - <span id="hoel-2013"></span>**[Hoel, Erik P.](https://en.wikipedia.org/wiki/Erik_Hoel)**, Larissa Albantakis and [Giulio Tononi](https://en.wikipedia.org/wiki/Giulio_Tononi) (2013). [Quantifying causal emergence shows that macro can beat micro](https://doi.org/10.1073/pnas.1314922110). *PNAS* 110(49): 19790–19795.
 - <span id="humphreys-1997"></span>**[Humphreys, Paul](https://en.wikipedia.org/wiki/Paul_Humphreys_(philosopher))** (1997). [How properties emerge](https://doi.org/10.1086/392533). *Philosophy of Science* 64(1): 1–17.
 - <span id="humphreys-2016b"></span>**[Humphreys, Paul](https://en.wikipedia.org/wiki/Paul_Humphreys_(philosopher))** (2016). [*Emergence: A Philosophical Account*](https://doi.org/10.1093/acprof:oso/9780190620325.001.0001). Oxford: Oxford University Press.
 - <span id="kim-1999"></span>**[Kim, Jaegwon](/positioning/persons/k/kim/)** (1999). [Making sense of emergence](https://doi.org/10.1023/A:1004563122154). *Philosophical Studies* 95: 3–36.
 - <span id="laughlin-2000"></span>**[Laughlin, R. B.](https://en.wikipedia.org/wiki/Robert_B._Laughlin)** and [David Pines](https://en.wikipedia.org/wiki/David_Pines) (2000). [The theory of everything](https://doi.org/10.1073/pnas.97.1.28). *PNAS* 97(1): 28–31.
 - <span id="lewes-1875"></span>**[Lewes, George Henry](https://en.wikipedia.org/wiki/George_Henry_Lewes)** (1875). [*Problems of Life and Mind*, first series: *The Foundations of a Creed*, vol. 2](https://archive.org/details/problemsoflifean009676mbp). London: Trübner (linked: the Boston edition, James R. Osgood, 1875).
+- <span id="lewis-2015"></span>**Lewis, Paul** (2015). [Notions of order and process in Hayek: the significance of emergence](https://doi.org/10.1093/cje/beu043). *Cambridge Journal of Economics* 39: 1167–1190.
 - <span id="mill-1843"></span>**[Mill, John Stuart](https://en.wikipedia.org/wiki/John_Stuart_Mill)** (1843). [*A System of Logic, Ratiocinative and Inductive*](https://archive.org/details/systemoflogicrat01millrich), 2 vols. London: John W. Parker (linked: vol. 1).
 - <span id="morgan-1923"></span>**[Morgan, C. Lloyd](/positioning/persons/m/morgan-cl/)** (1923). [*Emergent Evolution*](https://archive.org/details/emergentevolutio00morg_1). London: Williams and Norgate.
 - <span id="oconnor-1994"></span>**O'Connor, Timothy** (1994). [Emergent properties](https://toconnor.org/wp-content/uploads/2018/05/OConnor_Emergent-Properties-1994.pdf). *American Philosophical Quarterly* 31(2): 91–104.

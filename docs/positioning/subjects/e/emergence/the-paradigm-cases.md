@@ -2,14 +2,14 @@
 layout: default
 lastmod: 2026-09-11
 title: "The Paradigm Cases of Emergence"
-description: "Each definition of emergence beside the case it was built on, from chemistry and consciousness to magnets, markets and benchmark curves, and the clusters."
+description: "Each definition of emergence beside the case it was built on, from chemistry and consciousness to magnets, markets and benchmark curves."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Emergence](/positioning/subjects/e/emergence/) > The paradigm cases
 
 # The Paradigm Cases of Emergence
 
-Every definition in [the types catalogue](/positioning/subjects/e/emergence/the-types/) was built on a case — the example its founding text works through and returns to. This page tabulates the pairings. [Humphreys](#humphreys-2016a)' handbook chapter observes that, unlike causation, emergence has no agreed set of core examples against which accounts can be tested, and suggests assembling candidate examples as a useful project.
+Every definition in [the list of types](/positioning/subjects/e/emergence/the-types/) was built on a case — the example its founding text works through and returns to. This page tabulates the pairings. [Humphreys](#humphreys-2016a)' handbook chapter observes that, unlike causation, emergence has no agreed set of core examples against which accounts can be tested, and suggests assembling candidate examples as a useful project.
 
 ## The definitions and their cases
 
@@ -25,7 +25,7 @@ Every definition in [the types catalogue](/positioning/subjects/e/emergence/the-
 | Weak emergence ([Bedau](#bedau-1997)) | Conway's Game of Life and [artificial-life simulations](/positioning/subjects/c/complex-adaptive-systems/) |
 | Nominal emergence ([Bedau](#bedau-2002)) | Macro-properties generally — the contrast class for the other two |
 | Weak/strong cut ([Chalmers](#chalmers-2006)) | Consciousness as the one clear strong case; Game-of-Life-style patterns as the weak examples |
-| Weak/strong metaphysical ([Wilson](#wilson-2021)) | The book's worked set: special-science entities, complex systems, artifacts, free agency, consciousness — cases spanning all three of the mechanism page's groups |
+| Weak/strong metaphysical ([Wilson](#wilson-2021)) | The book's worked set: special-science entities, complex systems, artifacts, free agency, consciousness |
 | Formalised for critique ([Kim](#kim-1999)) | Mental causation — the mind-body debate's standing case |
 | Non-structural properties ([O'Connor](#oconnor-1994)) | Mental properties and agency |
 | Failure of aggregativity ([Wimsatt](#wimsatt-1997)) | The philosophy of biology's cases — organismal traits against aggregable properties like mass |
@@ -42,14 +42,10 @@ Every definition in [the types catalogue](/positioning/subjects/e/emergence/the-
 | Three orders ([Deacon](#deacon-2003)) | Snowflakes and [Bénard cells](/positioning/persons/p/prigogine/) for the middle order; life and mind for the third |
 | Top-down classes ([Ellis](#ellis-2012)) | The digital computer as the exemplar, with biological cases alongside |
 | Emergence vs self-organisation ([De Wolf & Holvoet](#de-wolf-2005)) | [Multi-agent engineering cases](/positioning/subjects/c/complex-adaptive-systems/) — traffic, swarms |
-| Social emergence ([Durkheim](#durkheim-1895); [Sawyer](#sawyer-2005)) | Suicide rates and religion; improvised conversation (Sawyer) |
+| Social emergence ([Durkheim](#durkheim-1895); [Sawyer](#sawyer-2005)) | Suicide rates and religion, with the hardness of bronze as his comparison; improvised conversation (Sawyer) |
 | Spontaneous order ([Hayek](/positioning/persons/h/hayek/)) | Market prices |
 | Emergent abilities ([Wei et al.](#wei-2022)) | Benchmark tasks — multi-digit arithmetic, word unscrambling — across model scales |
 | The taxonomies ([Van Gulick](#van-gulick-2001); [Stephan](#stephan-1999); [Fromm](#fromm-2005)) | Built on the literature itself rather than a single case — instruments for sorting the others |
-
-## What the pairing shows
-
-Chemistry founded the tradition — Mill, Lewes and Broad all built on chemical combination — and chemistry is also where the tradition's central reversal happened, which is part of why the case recurs in every later history. Consciousness anchors the definitions on which underivability is ultimate: Sperry, Chalmers, O'Connor and the mind-directed side of Kim's target all build on the mental case, and it is the one founding case that has not migrated between groups. And the definitions with formal or operational statements were built on cases that can be run or measured — simulations, spin systems, benchmark curves, model networks — where the definition's precision and its case's tractability arrive together.
 
 ## References
 

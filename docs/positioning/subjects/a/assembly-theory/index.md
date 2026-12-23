@@ -25,8 +25,8 @@ The theory is a recent proposal under active and unresolved debate. Its receptio
 - [Time as object](/positioning/subjects/a/assembly-theory/time-as-object/) — the metaphysical extension: time as a material property of complex objects. The identity claim, the contingency claim, the positioning against Newton, Einstein, and thermodynamics.
 - [The algorithmic information theory debate](/positioning/subjects/a/assembly-theory/the-algorithmic-information-theory-debate/) — whether assembly theory makes a novel mathematical contribution or restates concepts from algorithmic information theory. Zenil and collaborators vs Cronin, Walker, and teams.
 - [The mineral exchange](/positioning/subjects/a/assembly-theory/the-mineral-exchange/) — Hazen and collaborators vs Walker, Cronin, and teams on whether inorganic minerals can exceed the biosignature threshold. A productive exchange over a deeper conceptual question.
-- [Other reception](/positioning/subjects/a/assembly-theory/other-reception/) — the philosopher's middle-ground critique, chemistry-side critics, defenders' broader work, and the shape of the debate as a whole.
-- [Extensions](/positioning/subjects/a/assembly-theory/extensions/) — proposed applications beyond molecular biology: language, technology, music, cultural evolution, cosmology, and the TAP collaboration.
+- [Other reception](/positioning/subjects/a/assembly-theory/other-reception/) — what *selection* means here, whether a diamond is a sign of life, whether the number is new, and what the theory may be good for.
+- [Extensions](/positioning/subjects/a/assembly-theory/extensions/) — proposals beyond molecules: languages, computers, chips and crystals, the air of planets, the size of the future; and a neighbour, the theory of the adjacent possible.
 - [Development](/positioning/subjects/a/assembly-theory/development/) — how the collaboration started, the sequence of foundational papers, and the people who shaped the framework.
 
 ## Adjacent territory
