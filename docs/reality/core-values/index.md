@@ -17,7 +17,7 @@ SPLectrum's metaphysics takes shape through disclosure, not derivation. It start
 
 **Privacy.** The experience itself is private. There is no way I can let others look through my eyes, hear through my ears, or feel through my skin. Everyone lives the same structural equality. Which of privacy and belonging comes first is a chicken-and-egg question, and it can be stated either way; from the subject's seat, where this page starts, the privacy of experience comes first and sharing into belonging second. The realities are genuinely many, (re)created in private by each of us.
 
-**Creativity.** Creativity lives in the tension between what is shared and what is privately mine. Although we share the same language tools — in private we can apply them differently, the lived difference between the common ground and the personal experience. Shared reality is added to, not read out. We create and share — and that is what makes diversity a strength.
+**Creativity.** Creativity lives in the tension between what is shared and what is privately mine. Although we share the same language tools — in private we can apply them differently, the lived difference between the common ground and the personal experience. Shared reality is added to, not read out. We uncover and share — and that is what makes diversity a strength.
 
 These values are sufficient to lay out the nature of the five pillars. The five fall into two realms of relation. Epistemology, ontology and aesthetics form the realm of **realisation**: the subject with reality, disclosed to it and enacted by it in the same movement. Ethics and politics form the realm of **coexistence**: the subject among other agents, who play their own games and make their own choices.
 

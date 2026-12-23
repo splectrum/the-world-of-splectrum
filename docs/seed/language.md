@@ -16,14 +16,14 @@ Being and language arise together through differentiation. But being is only eve
 
 **P1 — Language is relational.**<br/>
 A language is contingent on the creation that produced it. It tells us what it tells us — no more. A different creation gives a different language. This contingency is not a defect — it is structural. There is no language that escapes it by being more careful or more formal.<br/>
-Although we mostly experience language as a shared resource — something objective, already there — every experience of it remains personal. Understanding starts as a private act of creation. To understand something is to have created a language for it, to understand its relations to others. Meaning is not representation — it is position in a web of relations.<br/>
+Although we mostly experience language as a shared resource — something objective, already there — every experience of it remains personal. Understanding starts as a private act of uncovering. To understand something is to have created a language for it, to understand its relations to others. Meaning is not representation — it is position in a web of relations.<br/>
 As a human, you can only create, communicate and understand in your own language. Likewise for other forms of life — they create and understand in theirs. A subject is always inside its own language, never above or outside it.
 
 **P2 — Language is the medium through which a subject experiences reality.**<br/>
 There is no reality given to a subject first and put into words afterwards. Language puts the subject in interaction — it is the only way in. What the subject experiences is what its language lets it differentiate. A subject's reality is the totality of what has been retained, embedded in language, and cognition works what is retained into knowledge and understanding. Its language is also its reach — what it cannot differentiate does not come into its experience.
 
 **P3 — Language is where subjects share knowledge about reality.**<br/>
-A new creation starts as private experience. For it to have shared existence, it must be added to shared reality through language. Not the creation itself, but the language that expresses it. And there is no prescribed recipe — it could have happened differently.
+Uncovering something new into one's reality starts as private experience. For it to have shared existence, it must be added to shared reality through language. Not the uncovering itself, but the language that expresses it. And there is no prescribed recipe — it could have happened differently.
 
 **P4 — Languages are interrelational and have equal standing in potential.**<br/>
 If every language is contingent on its own creation, no language can claim to be the one that got it right. Each accesses what its differentiations make available — real, but partial. Always partial. Not because we chose tolerance, but because it is the nature of language. And with it comes the freedom to create our own.
