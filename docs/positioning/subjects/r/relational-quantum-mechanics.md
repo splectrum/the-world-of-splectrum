@@ -1,11 +1,11 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-23
 title: "Relational quantum mechanics"
-description: "Relational quantum mechanics, Rovelli's interpretation in which the quantum state of a system is always relative to another physical system, not absolute."
+description: "Relational quantum mechanics: for Rovelli a thing has its properties only with respect to another. The closed room, the click, and what the critics ask."
 index_name: "Relational quantum mechanics"
 field: "theoretical physics"
-summary: "Relational quantum mechanics is Rovelli's interpretation of quantum mechanics, in which the quantum state of a system is relative to another physical system: properties are established through interaction, not possessed independently, and there is no observer-independent state. Its debates run through van Fraassen's challenge on how different observers' accounts connect and Di Biagio and Rovelli's answer that decoherence makes relative facts effectively shared."
+summary: "Relational quantum mechanics is Rovelli's interpretation of quantum mechanics, in which the quantum state of a system is relative to another physical system: properties are established through interaction, not possessed independently, and there is no observer-independent state. Why different observers still see the same world, and whether the view is consistent, is what its critics and defenders discuss."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Relational quantum mechanics
@@ -14,89 +14,83 @@ summary: "Relational quantum mechanics is Rovelli's interpretation of quantum me
 
 {% include subject-summary.html %}
 
-[Rovelli](/positioning/persons/r/rovelli/) proposed it in 1996.
+How fast is my hand moving? One cannot say, as long as one does not say with respect to what. With respect to the lamp on my table it moves slowly, and with respect to the sun very fast. Speed is not something the hand has all by itself. For [Carlo Rovelli](/positioning/persons/r/rovelli/) ([1996](#rovelli-1996)) this holds in the world of atoms for all changing properties of things. They are there only with respect to something else.
 
----
+## Who is an observer?
 
-## Core claim
+In the textbooks a thing takes on a definite property when somebody measures it. But who is this somebody? Must it be a human being? "The observer can be a table lamp," says Rovelli. It is enough that one thing acts on another. A pen that points this way or that already carries information, and nobody need read it. So one does not make the world depend on the mind, any more than one does when one gives a speed with respect to the sun.
 
-All physical quantities are relational. As velocity is relative in classical mechanics, RQM extends relativity to all properties. A measurement is an interaction between two systems. The result is a fact relative to the system that performed the interaction.
+Rovelli takes [Einstein](/positioning/persons/e/einstein/) as his model. The equations of the theory of relativity were there before 1905. One only had to give up an idea that did not fit them: a time that is the same for everyone. In the same way one should now give up the idea that a thing has a state that is the same for all observers.
 
-Common ground for all the interpretations: [Bell's theorem](https://en.wikipedia.org/wiki/Bell%27s_theorem) (1964) and the experiments that found its inequalities violated (Aspect 1982; Nobel Prize 2022) established that no theory with only local causes, in Bell's sense, gives what is observed, if the settings can be chosen freely. Whether locality or something else must go is disputed.
+## Who is right about the closed room?
 
-## Origin (1996)
+A physicist in a closed room measures an atom and finds *up*. Outside stands her friend and has had nothing to do with either of them yet. For her the matter is settled. For him it is not. By quantum theory he must describe her and the atom together as a mixture of two possibilities, and in principle he could show this by an experiment. [Eugene Wigner](/positioning/persons/w/wigner/) thought out a story of this kind.
 
-Rovelli diagnosed the measurement problem as resting on a mistaken assumption: that systems possess observer-independent states. The key analogy was with special relativity — [Einstein](/positioning/persons/e/einstein/) dissolved the puzzles of the Lorentz transformations by dropping absolute simultaneity. RQM drops absolute quantum states. The 1996 paper was framed in information-theoretic language: a maximum of relevant information extractable from a system, and new information always acquirable.
+Which of them is right? Both, says Rovelli. "Different observers may give different accounts of the same sequence of events."
 
-## Evolution
+## What happened before the click?
 
-**Relational EPR** (Smerlak and Rovelli, 2007). Can RQM handle EPR correlations without non-locality? Their argument: apparent non-locality disappears when you stop assuming observer-independent properties. The comparison of results between distant observers is itself a local interaction. Contested — Laudisa (2019) argued the locality claim remains "at best dubious."
+An atom sends out a particle. All around stand counters, and one of them clicks. What happened in between ([Rovelli](#rovelli-2025), 2025)?
 
-**Transcendental reading** (Bitbol, 2007, 2010). The first sustained philosophical framework for RQM. Bitbol replaced "physical observers" with functional reference frames and interpreted RQM's relationalism through transcendental philosophy — expressing the conditions of possibility of quantum experience rather than claims about things-in-themselves. His transcendental structuralism occupies a position between naive realism and pure instrumentalism.
+- **The textbook**: a wave spread in all directions, and vanished when the counter clicked.
+- **Many worlds**: all counters click, each in a world of its own. So those say who follow [Hugh Everett](/positioning/persons/e/everett/).
+- **Bohm**: the particle was always somewhere, and followed a crooked path that nobody can see.
+- **Relational**: there was no wave out there. Where the particle was for the counter before the click has no answer. There is the click.
 
-**"Rovelli's World"** ([van Fraassen](/positioning/persons/v/van-fraassen/), 2010). The central philosophical challenge. If facts are relative, what connects different observers' accounts? Van Fraassen proposed a postulate linking perspectives — without it, observer accounts float free, threatening intersubjectivity. He concluded consistency could be maintained, but the cross-perspective problem became the defining issue for the next decade.
+The world consists on this view of such events, in which two things meet. Between them a thing has no definite properties. The wave is only a tool with which one works out what may happen next. [Niels Bohr](/positioning/persons/b/bohr/) too said that one can speak of properties only together with the instrument. But for Rovelli every thing can be the instrument. In *QBism* the wave stands for what somebody expects. For Rovelli there need not be anybody. More about this is told on the page of [Christopher Fuchs](/positioning/persons/f/fuchs/).
 
-**Wigner's friend sharpened** (Frauchiger and Renner, 2018; Brukner, 2018). In [Wigner](/positioning/persons/w/wigner/)'s original scenario a friend makes an observation, and Wigner treats the joint system, the friend and the system observed, as a quantum system. Frauchiger-Renner showed that three assumptions — universal quantum mechanics, single outcomes, transferable certainty between agents — cannot all hold. Brukner derived a Bell-type inequality showing that universal QM, locality, freedom of choice, and observer-independent facts are mutually incompatible — stronger than standard Bell. On RQM's account it survives both by dropping observer-independent facts. Bong et al. (2020, *Nature Physics*) tested such a no-go inequality experimentally, a test that bears on every interpretation.
+## Why do we all see the same world?
 
-**Stable facts** (Di Biagio and Rovelli, 2021). The answer to van Fraassen: [decoherence](https://en.wikipedia.org/wiki/Quantum_decoherence) spreads correlations across many degrees of freedom, making relative facts effectively shared — stable facts whose relativity can be ignored at macroscopic scales. The classical world is the world of stable facts. Stability is a matter of degree.
+If facts hold only for somebody, why do we agree that the table is over there?
 
-**Cross-Perspective Link** (Adlam and Rovelli, 2023). A new postulate: "the measurement of a system's pointer accurately reveals the outcome said system has registered in an earlier interaction." Two readings emerged — a strong version (reintroducing something like observer-independent facts) and a weak version (preserving RQM's perspectivalism but raising questions about sufficiency). Developed from van Fraassen's 2010 suggestion. The tension between the two readings is unresolved.
+**Traces.** Light and air touch the table all the time. Each carries a trace of where it is away with it, and nobody can ever gather all these traces again. This is called *decoherence*. The difference between the observers could then only be shown by an experiment that nobody can carry out. So one can leave it out. Such facts are *stable*, say [Andrea Di Biagio and Rovelli](#di-biagio-2021) (2021). They are still not absolute.
 
-**Fact-nets** (Martin-Dussaud, Zalamea et al., 2023). A mathematical framework where all facts are binary entities involving two systems symmetrically. Addresses a longstanding gap — RQM had operated as an interpretational layer without its own formalism.
+**The slip of paper.** One physicist measures an electron and writes down the result. Another measures the electron too, and then reads the slip. The two agree. For to read the slip is also to measure something, and the theory says that the two results go together.
 
-## Ongoing debate
+**Is that enough?** For the one who reads, yes. But what ties *his* facts to *hers*? [Bas van Fraassen](/positioning/persons/v/van-fraassen/) ([2010](#van-fraassen-2010)) asked this and proposed to add something to the theory. If I can never learn what you have found, no theory can be tested by all of us, said Emily Adlam. With her Rovelli laid down in 2023: if Alice has measured something, and her record has not been destroyed, Bob will find just her result when he looks at the record ([Adlam and Rovelli](#adlam-2023)). With this, they write, not everything in the theory is relative any more. Whether this still fits the rest of the theory is an open question, says Rovelli's own encyclopedia entry ([2025](#rovelli-2025)).
 
-**Incompatibility claims.** Lawrence, Markiewicz, and Żukowski (2023, *Quantum*) argued that relative facts lead to contradictions with standard quantum predictions using a GHZ-state Wigner's-friend scenario. Cavalcanti, Di Biagio, and Rovelli (2023) responded: the argument implicitly combines relative facts across perspectives as if they were absolute — the assumption RQM rejects. Lawrence et al. (2025) maintained their position.
+## Two particles far apart
 
-**Pienaar's quandaries** (2021). Five no-go theorems targeting RQM's core claims. Central tension: RQM wants quantities to take unique values at interactions while maintaining universality and completeness of quantum theory. Di Biagio and Rovelli (2022) responded: the theorems smuggle in ontic assumptions about the quantum state that RQM denies — the state is a computational tool, not a representation of reality.
+Two particles come from the same place and fly far apart. If one measures both, the results fit together in a way that one cannot explain by something they have carried with them, as [John Bell](/positioning/persons/b/bell/) showed in [1964](#bell-1964). They are *entangled*. Does the one then act on the other over any distance?
 
-**The iteration problem** (Riedel, 2024). Are facts about relative facts themselves relative? The Unrestricted Iteration Principle says yes — leading to infinite regress. Riedel argued RQM may need to commit to perspectivalism over simple relationalism.
+One need not say so, answer [Matteo Smerlak and Rovelli](#smerlak-2007) (2007). As long as the two results are far apart, there is nobody for whom both are facts. Only when somebody brings them together can one compare them, and this happens in one place. This has a price: one gives up that both results were there for everybody all along. [Federico Laudisa](#laudisa-2019) (2019) is not convinced. This view too, it seems, must accept that something in the quantum world is not local.
 
-**The interaction problem** (Faglia, 2025). RQM claims events occur at interactions but never adequately defines "interaction." Plausible specifications either fail or require new postulates.
+## Where the critics press
 
-**Ontological proposals.** Candiotto (2017) argued for an ontic structural realist reading. Dorato and Morganti (2022) argued neither priority monism nor ontic structural realism fits RQM — proposed metaphysical coherentism with an event-based ontology. Bitbol (2007, 2010) offered a neo-Kantian reading: transcendental structuralism, metaphysically agnostic. Fano and Sanchioni (2025) constructed an ontology grounded in relational properties.
+**What is a meeting?** Things act on each other all the time, more or less. When exactly does a fact arise, and which one? The theory does not say, object [Ricardo Muciño, Elias Okon and Daniel Sudarsky](#mucino-2022) (2022), and this was the riddle one wanted to solve. They measure it by assumptions which it rejects, answered Rovelli. [Paolo Faglia](#faglia-2025) (2025) has raised the question anew.
 
-## Philosophical affinities
+**Does it all fit together?** [Jacques Pienaar](#pienaar-2021) (2021) has five proofs that it does not. His observations are right, reply [Di Biagio and Rovelli](#di-biagio-2022) (2022), but they hold against those who take the wave for something real.
 
-Constructive empiricism (van Fraassen), ontic structural realism (above), and [Nāgārjuna](/positioning/persons/n/nagarjuna/) as Rovelli reads him (see [Rovelli](/positioning/persons/r/rovelli/)). QBism ([Fuchs](/positioning/persons/f/fuchs/)) shares, in [Rovelli](#rovelli-2025)'s words, "the use of the language of information theory"; "In QBism the ideas of agent and experience are fundamental", while "In RQM, the subject is fully naturalised". RQM and Rovelli's loop quantum gravity share the same commitment — no fixed background, no absolute structure — and were developed together: background independence in quantum gravity naturally suggests that quantum states should be relational too.
+**Do the facts contradict the theory?** With three entangled particles one can work out that they do, say [Jay Lawrence, Marcin Markiewicz and Marek Żukowski](#lawrence-2023) (2023). They put together facts that hold for different observers, answer [Eric Cavalcanti, Di Biagio and Rovelli](#cavalcanti-2023) (2023), and one may not do this, since there is nobody for whom they all hold. The three [stand by](#lawrence-2025) their proof (2025).
 
----
+**Is it itself relative?** That something is a fact for you: does this hold for everyone, or again only for somebody? [Timotheus Riedel](#riedel-2024) (2024) follows this question. In the end facts would be something like points of view.
 
-## Current status
+In all such views one gives something up. If observers too obey quantum theory, not all of this can be true: that one is free to choose what to measure, that nothing acts at a distance, and that facts are the same for all ([Bong and others](#bong-2020), 2020). Rovelli gives up the last.
 
-RQM is at a crossroads (Calosi and Riedel, 2024 — *Foundations of Physics* special issue). The community is small but intellectually active. Core tenets are settled; fundamental challenges remain — cross-perspective consistency, the interaction criterion, the iteration problem.
+## What kind of world would that be?
+
+Perhaps the relations come first, and the things are only the knots in them. So [Laura Candiotto](#candiotto-2017) (2017) reads the theory. For [Mauro Dorato and Matteo Morganti](#dorato-2022) (2022) nothing comes first. Things and events hold each other up. Rovelli himself has found something akin in [Nāgārjuna](/positioning/persons/n/nagarjuna/), for whom nothing exists by itself.
 
 ---
 
 ## References
 
-- Rovelli, C. "Relational Quantum Mechanics," *Int. J. Theor. Phys.* 35, 1637–1678 (1996)
-- Smerlak, M. and Rovelli, C. "Relational EPR," *Found. Phys.* 37, 427–445 (2007)
-- Bitbol, M. *De l'interieur du monde* (Flammarion, 2010)
-- Van Fraassen, B. "Rovelli's World," *Found. Phys.* 40(4), 390–417 (2010)
-- Brukner, C. "A No-Go Theorem for Observer-Independent Facts," *Entropy* 20(5), 350 (2018)
-- Frauchiger, D. and Renner, R. "Quantum theory cannot consistently describe the use of itself," *Nat. Commun.* 9, 3711 (2018)
-- Laudisa, F. "Open Problems in Relational Quantum Mechanics," *J. Gen. Phil. Sci.* 50, 215–230 (2019)
-- Bong, K.-W. et al. "A strong no-go theorem on the Wigner's friend paradox," *Nat. Phys.* 16, 1199–1205 (2020)
-- Di Biagio, A. and Rovelli, C. "Stable Facts, Relative Facts," *Found. Phys.* 51, 30 (2021)
-- Pienaar, J. "A Quintet of Quandaries," *Found. Phys.* 51, 97 (2021)
-- Di Biagio, A. and Rovelli, C. "Reply to Pienaar and Brukner," *Found. Phys.* 52, 62 (2022)
-- Dorato, M. and Morganti, M. "What Ontology for RQM?" *Found. Phys.* 52, 63 (2022)
-- Brukner, C. "Wigner's Friend and Relational Objectivity," *Nat. Rev. Phys.* 4, 628–630 (2022)
-- Adlam, E. and Rovelli, C. "Information is Physical: Cross-Perspective Links," *Phil. Phys.* 1(1), 4 (2023)
-- Lawrence, J. et al. "Relative Facts are Incompatible with Quantum Mechanics," *Quantum* 7, 1015 (2023)
-- Cavalcanti, E., Di Biagio, A. and Rovelli, C. "On the Consistency of Relative Facts," *Eur. J. Phil. Sci.* 13, 55 (2023)
-- Martin-Dussaud, P. et al. "Fact-nets," *Found. Phys.* 53, 26 (2023)
-- Calosi, C. and Riedel, F. "RQM at the Crossroads," *Found. Phys.* 54, 74 (2024)
-- Riedel, F. "Iteration of Relativity," *Stud. Hist. Phil. Sci.* (2024)
-- Faglia, S. "RQM Does Not Resolve the Problem of Measurement," *Phil. Phys.* (2025)
-- Fano, V. and Sanchioni, M. "Relational Properties and RQM," *Found. Phys.* 55 (2025)
-- <span id="rovelli-2025"></span>Rovelli, C. "Relational Quantum Mechanics," *Stanford Encyclopedia of Philosophy* (2025; first published 2002, with Federico Laudisa)
-
----
-
-## Persons
-
-[Rovelli](/positioning/persons/r/rovelli/)
-
-See also: [Philosophy of Science](/positioning/subjects/p/philosophy-of-science/)
+- <span id="adlam-2023"></span>**Adlam, Emily** and [Carlo Rovelli](/positioning/persons/r/rovelli/) (2023). [Information is physical: cross-perspective links in relational quantum mechanics](https://doi.org/10.31389/pop.8). *Philosophy of Physics* 1(1): 1.
+- <span id="bell-1964"></span>**[Bell, John S.](/positioning/persons/b/bell/)** (1964). [On the Einstein Podolsky Rosen paradox](https://doi.org/10.1103/PhysicsPhysiqueFizika.1.195). *Physics Physique Fizika* 1(3): 195–200.
+- <span id="bong-2020"></span>**Bong, Kok-Wei** and others (2020). [A strong no-go theorem on the Wigner's friend paradox](https://doi.org/10.1038/s41567-020-0990-x). *Nature Physics* 16(12): 1199–1205.
+- <span id="candiotto-2017"></span>**Candiotto, Laura** (2017). The reality of relations. *Giornale di Metafisica* 2017(2): 537–551.
+- <span id="cavalcanti-2023"></span>**Cavalcanti, Eric G.**, Andrea Di Biagio and [Carlo Rovelli](/positioning/persons/r/rovelli/) (2023). [On the consistency of relative facts](https://doi.org/10.1007/s13194-023-00551-8). *European Journal for Philosophy of Science* 13(4): 55.
+- <span id="di-biagio-2021"></span>**Di Biagio, Andrea** and [Carlo Rovelli](/positioning/persons/r/rovelli/) (2021). [Stable facts, relative facts](https://doi.org/10.1007/s10701-021-00429-w). *Foundations of Physics* 51(1): 30.
+- <span id="di-biagio-2022"></span>**Di Biagio, Andrea** and [Carlo Rovelli](/positioning/persons/r/rovelli/) (2022). [Relational quantum mechanics is about facts, not states: a reply to Pienaar and Brukner](https://doi.org/10.1007/s10701-022-00579-5). *Foundations of Physics* 52(3): 62.
+- <span id="dorato-2022"></span>**Dorato, Mauro** and Matteo Morganti (2022). [What ontology for relational quantum mechanics?](https://doi.org/10.1007/s10701-022-00581-x) *Foundations of Physics* 52(3): 66.
+- <span id="faglia-2025"></span>**Faglia, Paolo** (2025). [Relational quantum mechanics does not resolve the problem of measurement](https://doi.org/10.31389/pop.209). *Philosophy of Physics* 3(1): 13.
+- <span id="laudisa-2019"></span>**Laudisa, Federico** (2019). [Open problems in relational quantum mechanics](https://doi.org/10.1007/s10838-019-09450-0). *Journal for General Philosophy of Science* 50(2): 215–230.
+- <span id="lawrence-2023"></span>**Lawrence, Jay**, Marcin Markiewicz and Marek Żukowski (2023). [Relative facts of relational quantum mechanics are incompatible with quantum mechanics](https://doi.org/10.22331/q-2023-05-23-1015). *Quantum* 7: 1015.
+- <span id="lawrence-2025"></span>**Lawrence, Jay**, Marcin Markiewicz and Marek Żukowski (2025). [Relational quantum mechanics is still incompatible with quantum mechanics](https://doi.org/10.1007/s13194-025-00639-3). *European Journal for Philosophy of Science* 15(1): 16.
+- <span id="mucino-2022"></span>**Muciño, Ricardo**, Elias Okon and Daniel Sudarsky (2022). [Assessing relational quantum mechanics](https://doi.org/10.1007/s11229-022-03886-6). *Synthese* 200(5): 399.
+- <span id="pienaar-2021"></span>**Pienaar, Jacques** (2021). [A quintet of quandaries: five no-go theorems for relational quantum mechanics](https://doi.org/10.1007/s10701-021-00500-6). *Foundations of Physics* 51(5): 97.
+- <span id="riedel-2024"></span>**Riedel, Timotheus** (2024). [Relational quantum mechanics, quantum relativism, and the iteration of relativity](https://doi.org/10.1016/j.shpsa.2024.02.007). *Studies in History and Philosophy of Science* 104: 109–118.
+- <span id="rovelli-1996"></span>**[Rovelli, Carlo](/positioning/persons/r/rovelli/)** (1996). [Relational quantum mechanics](https://doi.org/10.1007/BF02302261). *International Journal of Theoretical Physics* 35(8): 1637–1678.
+- <span id="rovelli-2025"></span>**[Rovelli, Carlo](/positioning/persons/r/rovelli/)** (2025). [Relational quantum mechanics](https://plato.stanford.edu/entries/qm-relational/). *Stanford Encyclopedia of Philosophy* (first published 4 February 2002, with Federico Laudisa; substantive revision 4 February 2025).
+- <span id="smerlak-2007"></span>**Smerlak, Matteo** and [Carlo Rovelli](/positioning/persons/r/rovelli/) (2007). [Relational EPR](https://doi.org/10.1007/s10701-007-9105-0). *Foundations of Physics* 37(3): 427–445.
+- <span id="van-fraassen-2010"></span>**[van Fraassen, Bas C.](/positioning/persons/v/van-fraassen/)** (2010). [Rovelli's world](https://doi.org/10.1007/s10701-009-9326-5). *Foundations of Physics* 40(4): 390–417.

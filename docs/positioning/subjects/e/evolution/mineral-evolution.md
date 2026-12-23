@@ -9,7 +9,7 @@ description: "Mineral evolution and the word: Hazen's 2008 comment, its preceden
 
 # Mineral Evolution: The Word
 
-"Mineral evolution" names the growth of a planet's mineral diversity through time, from the dozen or so minerals of the early solar system to the thousands found on Earth today, a history in which life has taken part. The framework and its ten stages are set out under [Mineral evolution](/positioning/subjects/m/mineral-evolution/) (the subject).
+"Mineral evolution" names the growth of a planet's mineral diversity through time, from the dozen or so minerals in the dust before the solar system to the thousands found on Earth today, a history in which life has taken part. The framework and its ten stages are set out under [Mineral evolution](/positioning/subjects/m/mineral-evolution/) (the subject).
 
 ## The authors' comment
 

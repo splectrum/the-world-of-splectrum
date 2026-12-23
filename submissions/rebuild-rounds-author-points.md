@@ -148,3 +148,10 @@ On the rebuilt subject pages, theses that no named author holds were left out. T
 85. **Philosophy of history.** Left out: that the two questions "keep returning to each other". Koselleck and Braudel as pages of their own: not proposed, only noted.
 86. **Social Darwinism.** The page now also gives what speaks against Darwin (the *Descent* on competition and on the "savage races"), beside his horror of slavery. It tells the dispute between Weikart and Richards instead of drawing one line from Spencer to the Holocaust.
 87. **Mutualism.** Left out: "a shared instinct … that the right arrangement of society can be grounded in nature". No author holds it. New: Proudhon's own doctrine, which was missing.
+
+## From batch S5, second part (physics)
+
+88. **Relational quantum mechanics.** Left out: that background independence "naturally suggests" the view, and that its "core tenets" are settled. Neither has a source.
+89. **What entropy is.** Rovelli's proposal (entropy with respect to another system) stands beside the field's known readings, with Albert's objection and his answer. Whether it belongs there is your call; it is one author's proposal.
+90. **Away from equilibrium.** Prigogine is told for dissipative structures and for his disputed view of time; the critics of both are on his own page. The living being is no longer promised here: no thermodynamics page tells it (England 2013 would be the start).
+91. **Mineral evolution.** Left out: "a single coupled history" of life and minerals. The "two-thirds" owed to life (2008) gives way to Hazen and Morrison's own count of 2022: about a third through life alone, almost half with life having a part, four of five with water.

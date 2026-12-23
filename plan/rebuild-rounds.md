@@ -16,5 +16,4 @@ The persons are done (160 pages, batches one to fourteen). The 62 subject pages 
 
 | Batch | Topic | Pages |
 |---|---|---|
-| S5 | Physics | mineral evolution (hub, ten stages), relational quantum mechanics, thermodynamics (entropy, away) |
 | S6 | Technical | translation theory (hub), Git (distribution), Kafka (log), URI (identity), XPath (addressing), DSL (the pattern beyond software) |

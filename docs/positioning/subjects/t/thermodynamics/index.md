@@ -43,11 +43,11 @@ One finding cuts across all of these, and [Uffink](#uffink-2001) is its source: 
 **The core**
 
 - **[The laws and the reduction](/positioning/subjects/t/thermodynamics/the-laws-and-the-reduction/)** — the four laws and why there is no single second law; Boltzmann and Gibbs; what the H-theorem does not prove; and the dispute over whether thermodynamics reduces to statistical mechanics.
-- **[What entropy is](/positioning/subjects/t/thermodynamics/what-entropy-is/)** — four quantities sharing a name, and the readings that divide over what they measure: objective, epistemic, relative to a physical coupling, and relative to the means of manipulation available — with Gibbs's formalism, which most of the field computes in, distinguished from any of them.
+- **[What entropy is](/positioning/subjects/t/thermodynamics/what-entropy-is/)** — the readings that divide over what they measure: objective, epistemic, relative to a physical coupling, and relative to the means of manipulation available — with Gibbs's formalism, which most of the field computes in, distinguished from any of them.
 
 **Regimes**
 
-- **[Away from equilibrium](/positioning/subjects/t/thermodynamics/away-from-equilibrium/)** — Onsager and the near-equilibrium regime, the several competing non-equilibrium frameworks, Prigogine's programme in its three very different parts, and the stochastic thermodynamics that now covers small systems.
+- **[Away from equilibrium](/positioning/subjects/t/thermodynamics/away-from-equilibrium/)** — Onsager and the way to rest, the dispute over least entropy production, order that needs a supply, and the stochastic thermodynamics of small systems.
 
 **Readings**
 

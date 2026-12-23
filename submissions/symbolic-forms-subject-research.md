@@ -85,7 +85,7 @@ Research note, 2026-12-23, for `docs/positioning/subjects/s/symbolic-forms.md` (
 - `<span id="friedman-2000"></span>**[Friedman, Michael](https://en.wikipedia.org/wiki/Michael_Friedman_%28philosopher%29)** (2000). *A Parting of the Ways: Carnap, Cassirer, and Heidegger*. Chicago: Open Court.` [publisher U]
 - `<span id="floyd-2026"></span>**[Floyd, Juliet](https://en.wikipedia.org/wiki/Juliet_Floyd)** (2026). [Susanne Langer](https://plato.stanford.edu/entries/langer/). *Stanford Encyclopedia of Philosophy* (first published 21 May 2026).`
 - `<span id="jensen-cassirer"></span>**Jensen, Anthony K.** [Ernst Cassirer](https://iep.utm.edu/cassirer/). *Internet Encyclopedia of Philosophy*.`
-- `<span id="skidelsky-2008"></span>**[Skidelsky, Edward](https://en.wikipedia.org/wiki/Edward_Skidelsky)** (2008). [*Ernst Cassirer: The Last Philosopher of Culture*](https://doi.org/10.1515/9781400828944). Princeton: Princeton University Press.` [DOI checked]
+- `<span id="skidelsky-2008"></span>**Skidelsky, Edward** (2008). [*Ernst Cassirer: The Last Philosopher of Culture*](https://doi.org/10.1515/9781400828944). Princeton: Princeton University Press.` [DOI checked]
 - `<span id="nagel-1943"></span>**[Nagel, Ernest](https://en.wikipedia.org/wiki/Ernest_Nagel)** (1943). Review of [*Philosophy in a New Key*](https://doi.org/10.2307/2018224). *The Journal of Philosophy* 40(12): 323–329.` [DOI checked; other works by Ernest Nagel may already be on the site: match the form]
 - If the Marburg dispute is told: Matherne (2021), [*Cassirer*](https://doi.org/10.4324/9781351048859), Routledge.
 
