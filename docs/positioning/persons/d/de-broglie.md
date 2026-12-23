@@ -21,7 +21,7 @@ He was professor of theoretical physics at the Sorbonne (1928–62) and permanen
 
 The doctoral thesis makes one central claim: every moving body has an associated wave, and the wavelength is determined by the body's momentum.
 
-[Einstein](#einstein-1905a) (1905) showed that light — classically a wave — has particle properties: photons carry energy E = hν and momentum p = h/λ. De Broglie inverted the relationship: if waves have particle properties, perhaps particles have wave properties. A particle with momentum p has an associated wavelength λ = h/p.
+[Einstein](#einstein-1905a) (1905) showed that light — classically a wave — has particle properties: light quanta carry energy E = hν; in 1916 he added momentum, p = h/λ. De Broglie inverted the relationship: if waves have particle properties, perhaps particles have wave properties. A particle with momentum p has an associated wavelength λ = h/p.
 
 For macroscopic objects, the wavelength is unimaginably small (a baseball has a de Broglie wavelength of roughly 10⁻³⁴ meters — far below any possible measurement). For electrons, the wavelength is on the order of atomic dimensions — which is why electron diffraction is observable and why the wave properties of electrons matter for atomic physics. The de Broglie wavelength λ = h/p (where h is [Planck](/positioning/persons/p/planck/)'s constant and p is momentum) was confirmed experimentally by [Clinton Davisson](#davisson-1927) and [Lester Germer](#davisson-1927) (1927), who observed electron diffraction — the signature of wave behaviour — in nickel crystals.
 

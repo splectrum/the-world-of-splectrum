@@ -20,3 +20,10 @@ Lines on seed, ring and glossary pages that a rebuilt person page and its source
 **Other calls**
 - Luhmann's Nazi Party membership (admitted at sixteen, 1944; known since 2007) is left off his page.
 - The Searle–Derrida exchange stays told on *Deconstruction*, with a short version on Derrida's page.
+
+**From batch two**
+
+10. **`close-affinity/conceptual-relativity.md`** (l.24): "rational acceptability governs within a scheme", given as Putnam's standing view. He left it about 1990; conceptual relativity itself he kept.
+11. **`core-values.md`** (l.56): "the communitarian critique of the unencumbered self", with MacIntyre. He wrote that he was never a communitarian, and "unencumbered self" is Sandel's phrase.
+12. **`dialogism-pragmatism-deconstruction-cybernetics.md`** (l.18, l.26): "transaction" for *Art as Experience*. In 1934 Dewey's word was interaction; transaction came later.
+13. **Post of 2026-04-26** (l.35): quotes "God does not play dice". Einstein wrote to Born: "I, at any rate, am convinced that He is not playing at dice."

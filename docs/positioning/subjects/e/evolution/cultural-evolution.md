@@ -21,7 +21,7 @@ The programme began with population models. [Luigi Luca Cavalli-Sforza and Marcu
 
 ## Cultural attraction
 
-[Dan Sperber](#sperber-1996)'s *Explaining Culture* (1996) argued that ideas are rarely copied; they are reconstructed in each mind from partial evidence, and reconstruction transforms them. What keeps culture stable despite this is that transformations are not random: they tend toward certain forms, attractors, set by human psychology and the environment. On this account much of the stability that selection is invoked to explain comes from the bias of transformation itself. [Nicolas Claidière, Thom Scott-Phillips and Sperber](#claidiere-2014) posed the question directly in "How Darwinian Is Cultural Evolution?" (2014), answering that selection among variants is one factor in cultural change and attraction another, and that the balance between them varies case by case.
+[Dan Sperber](#sperber-1996)'s *Explaining Culture* (1996) argued that ideas are rarely copied; they are reconstructed in each mind from partial evidence, and reconstruction transforms them. What keeps culture stable despite this is that transformations are not random: they tend toward certain forms, attractors, set by human psychology and the environment. On this account much of the stability that selection is invoked to explain comes from the bias of transformation itself. [Nicolas Claidière, Thom Scott-Phillips and Sperber](#claidiere-2014) posed the question directly in "How Darwinian Is Cultural Evolution?" (2014), answering that selection is not an alternative to attraction but a special case of it.
 
 ## Cultural group selection
 

@@ -27,7 +27,7 @@ Fisher's central achievement was to demonstrate mathematically that the Mendelia
 
 **The Fisher-Wright tension.** Fisher and [Sewall Wright](/positioning/persons/w/wright/) represented two emphases within population genetics. Fisher emphasised large populations, additive gene effects, and the directional power of natural selection. Wright emphasised small populations, gene interaction (epistasis), genetic drift, and the "shifting balance" theory in which drift moves small populations between adaptive peaks. The tension between Fisherian and Wrightian emphases structured population genetics through the mid-twentieth century and has never fully resolved.
 
-[Mayr](/positioning/persons/m/mayr/) and the naturalists pressed their own perspective against Fisher's programme — populations, geographic variation, species formation — and the tension between Fisher's gene-frequency mathematics and their organism-centred biology was a constitutive tension within the Modern Synthesis itself.
+[Mayr](/positioning/persons/m/mayr/) and the naturalists pressed their own perspective against Fisher's programme ([Mayr](#mayr-1959b), "Where are we?", 1959) — populations, geographic variation, species formation — and the tension between Fisher's gene-frequency mathematics and their organism-centred biology was a constitutive tension within the Modern Synthesis itself.
 
 ---
 
@@ -67,6 +67,7 @@ The post-war reckoning with eugenics has reached Fisher's legacy directly. In 20
 - <span id="fisher-1925"></span>**Fisher, R. A.** (1925). *Statistical Methods for Research Workers*. Edinburgh: Oliver and Boyd.
 - <span id="fisher-1930"></span>**Fisher, R. A.** (1930). *The Genetical Theory of Natural Selection*. Oxford: Clarendon Press.
 - <span id="fisher-1935"></span>**Fisher, R. A.** (1935). *The Design of Experiments*. Edinburgh: Oliver and Boyd.
+- <span id="mayr-1959b"></span>**[Mayr, Ernst](/positioning/persons/m/mayr/)** (1959). [Where are we?](https://doi.org/10.1101/sqb.1959.024.01.003) *Cold Spring Harbor Symposia on Quantitative Biology* 24: 1–14.
 
 ---
 

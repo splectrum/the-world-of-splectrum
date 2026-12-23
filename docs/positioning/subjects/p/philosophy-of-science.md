@@ -64,7 +64,7 @@ What is a theory? A set of sentences, on the older view; a family of models, sim
 
 ## Realism and its critics
 
-Do successful theories tell us what the world is like, even where we cannot observe it? Scientific realists say yes: our best theories are at least roughly true, and electrons exist. Realism, wrote [Hilary Putnam](#putnam-1975) in 1975, "is the only philosophy that doesn't make the success of science a miracle". He later gave up this realism.
+Do successful theories tell us what the world is like, even where we cannot observe it? Scientific realists say yes: our best theories are at least roughly true, and electrons exist. Realism, wrote [Hilary Putnam](#putnam-1975) in 1975, "is the only philosophy that doesn't make the success of science a miracle". In 2014 he wrote that he had kept it "even during my internal realist period" ([blog, 27 July 2014](https://putnamphil.blogspot.com/2014/07/)).
 
 [Van Fraassen](#van-fraassen-1980)'s constructive empiricism (1980) holds that science aims only to get the observable right; the rest of a theory need not be believed. Success, he replies, is no miracle: only successful theories survive. [Larry Laudan](#laudan-1981) (1981) appealed to history: most past theories are now held to be false, so why not ours (the pessimistic induction)? Others add underdetermination: different theories may fit the same observations.
 

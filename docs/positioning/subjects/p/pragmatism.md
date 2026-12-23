@@ -28,7 +28,7 @@ Meaning is not a matter of correspondence between thought and reality — it is 
 
 **[William James](/positioning/persons/j/james/)** made pragmatism public. Truth is what works — what proves useful, what leads to successful action. James extended the pragmatic criterion to religion and morality: beliefs are true insofar as they help us live. This version drew accusations of relativism — from Russell and Moore among others — that dogged the tradition.
 
-**[John Dewey](/positioning/persons/d/dewey/)** applied pragmatism to democracy, education, and social reform. Inquiry is not the work of isolated minds but of communities solving problems together. Experience is not passive reception but active transaction with the environment. Philosophy's task is not to mirror reality but to improve the conditions of human life.
+**[John Dewey](/positioning/persons/d/dewey/)** applied pragmatism to democracy, education, and social reform. Inquiry turns an unsettled situation into a settled one. Experience is the interaction of a living being with its environment. Philosophy's task is not to mirror reality but to improve the conditions of human life.
 
 **[Rorty](/positioning/persons/r/rorty/)** revived pragmatism as anti-representationalism. There is no mirror of nature — no way that thought copies reality. Knowledge is conversation, not correspondence. Truth is what our peers let us get away with saying. Philosophy is not a tribunal above the sciences but one voice among many. Solidarity replaces objectivity.
 

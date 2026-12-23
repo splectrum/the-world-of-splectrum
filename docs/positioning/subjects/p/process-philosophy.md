@@ -38,7 +38,7 @@ Replace substance with process. An entity is not a thing that undergoes change �
 
 **[Peirce](/positioning/persons/p/peirce/)** — process-pragmatist. Semiosis as process: the sign-interpretant chain is structurally unlimited, each interpretation creating a new sign. His categories (Firstness, Secondness, Thirdness) articulate modes of being that are processual rather than static. Often grouped with the tradition though he precedes Whitehead by a generation.
 
-**[Dewey](/positioning/persons/d/dewey/)** — experience as transactional. Knowing is not a spectator relation but an active engagement between organism and environment. Inquiry is a process of transforming an indeterminate situation into a settled one.
+**[Dewey](/positioning/persons/d/dewey/)** — experience as interaction. Knowing is not a spectator relation but an active engagement between organism and environment. Inquiry is a process of transforming an indeterminate situation into a settled one.
 
 ---
 
