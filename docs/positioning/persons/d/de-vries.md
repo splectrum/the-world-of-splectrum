@@ -2,16 +2,16 @@
 layout: default
 lastmod: 2026-05-28
 title: "Hugo de Vries (1848–1935)"
-description: "Hugo de Vries, Dutch botanist, was one of the three rediscoverers of Mendel's laws and argued that new species arise by sudden mutation."
+description: "Hugo de Vries, Dutch botanist, was one of the three who brought Mendel's paper back in 1900 and argued that new species arise by sudden mutation."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > De Vries
 
 # Hugo de Vries (1848–1935)
 
-Hugo de Vries, the botanist of mutation theory and one of the rediscoverers of [Mendel](/positioning/persons/m/mendel/)'s laws, was born on 16 February 1848 in Haarlem, Netherlands. He studied at Leiden, Heidelberg, and Würzburg and took his PhD at Leiden (1870). He was professor of botany at the University of Amsterdam (1878–1918) and became a Fellow of the Royal Society (1905). De Vries was a serious experimental botanist; his research programme on heredity and variation was built on years of breeding experiments with plants, particularly evening primroses (*Oenothera lamarckiana*).
+Hugo de Vries, the botanist of mutation theory and one of the three who brought [Mendel](/positioning/persons/m/mendel/)'s paper back, was born on 16 February 1848 in Haarlem, Netherlands. He studied at Leiden, Heidelberg, and Würzburg and took his PhD at Leiden (1870). He was professor of botany at the University of Amsterdam (1878–1918) and became a Fellow of the Royal Society (1905). De Vries was a serious experimental botanist; his research programme on heredity and variation was built on years of breeding experiments with plants, particularly evening primroses (*Oenothera lamarckiana*).
 
-De Vries was one of the three botanists who independently rediscovered Mendel's laws of heredity in 1900 — the event that launched genetics as a discipline and created the Mendelian-biometrician conflict that would shape the first two decades of twentieth-century biology. The rediscovery of Mendel came through de Vries's own breeding experiments. Working independently of [Carl Correns](https://en.wikipedia.org/wiki/Carl_Correns) (Germany) and [Erich von Tschermak](https://en.wikipedia.org/wiki/Erich_von_Tschermak) (Austria), de Vries arrived at the same segregation and independent-assortment ratios [Mendel](#mendel-1866) had reported in 1866 — and found Mendel's paper in the literature. The three rediscoverers published in 1900; each acknowledged Mendel's priority. [De Vries's paper](#vries-1900) appeared first, and the question of whether he acknowledged Mendel generously enough has been debated by historians — [Robert Olby](https://en.wikipedia.org/wiki/Robert_Olby) and others have noted that de Vries's initial communication mentioned Mendel only in passing, with fuller acknowledgment coming in later publications.
+In 1900 de Vries, [Carl Correns](https://en.wikipedia.org/wiki/Carl_Correns) and [Erich von Tschermak](https://en.wikipedia.org/wiki/Erich_von_Tschermak) brought [Mendel](#mendel-1866)'s paper of 1866 back to notice. De Vries had found such ratios in his own crosses. His [first short paper](#vries-1900) did not name Mendel; a fuller one did.
 
 He retired from Amsterdam in 1918. He died on 21 March 1935 in Lunteren, Netherlands.
 
@@ -23,7 +23,7 @@ He retired from Amsterdam in 1918. He died on 21 March 1935 in Lunteren, Netherl
 
 The empirical basis was de Vries's breeding experiments with *Oenothera lamarckiana*, in which he observed plants that differed dramatically from their parents — new forms that appeared abruptly and bred true. De Vries interpreted these as new species, produced by mutations.
 
-The interpretation was wrong. The *Oenothera* "mutations" were later shown to be consequences of the plant's unusual genetics: *Oenothera* has a ring of chromosomes that segregate as a unit, producing chromosomal rearrangements that look like dramatic mutations but are not speciation events. The genuine mutations that [Thomas Hunt Morgan](/positioning/persons/m/morgan/) and his students observed in *Drosophila* (fruit flies) from 1910 onward were small-effect changes — the kind of variation the Darwinian gradualists expected, not the large-effect saltations de Vries had proposed.
+The interpretation was wrong. The *Oenothera* "mutations" were later shown to be consequences of the plant's unusual genetics: *Oenothera* has a ring of chromosomes that segregate as a unit, producing chromosomal rearrangements that look like dramatic mutations but are not speciation events. The genuine mutations that [Thomas Hunt Morgan](/positioning/persons/m/morgan/) and his students observed in *Drosophila* (fruit flies) from 1910 onward were changes in single characters, some as plain to see as white eyes, and not the large-effect saltations de Vries had proposed.
 
 The reconciliation came through [Fisher](/positioning/persons/f/fisher/)'s population genetics: many small mutations, each of small effect, produce the continuous variation on which natural selection acts. The Modern Synthesis adopted mutations as the source of variation but rejected de Vries's saltational model of speciation. The question of whether large-effect mutations can play a role in evolution has been revisited — [Gould](/positioning/persons/g/gould/) and [Eldredge](/positioning/persons/e/eldredge/)'s punctuated equilibrium reopened the gradualism question, and the evo-devo literature has identified cases where single mutations in regulatory genes produce substantial morphological change — but the saltational model as de Vries formulated it (new species in one generation through macromutation) has not been rehabilitated.
 

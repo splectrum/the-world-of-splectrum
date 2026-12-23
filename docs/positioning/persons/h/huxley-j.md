@@ -1,68 +1,80 @@
 ---
 layout: default
-lastmod: 2026-05-28
+lastmod: 2026-12-23
 title: "Julian Huxley (1887–1975)"
-description: "Julian Huxley, British biologist and first Director-General of UNESCO, named the Modern Synthesis, studied ethology and allometry and promoted eugenics."
+description: "Julian Huxley, biologist: progress without a plan, the courtship of grebes, unequal growth, the modern synthesis, and transhumanism."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Huxley (Julian)
 
 # Julian Huxley (1887–1975)
 
-Julian Huxley, the evolutionary biologist who gave the Modern Synthesis its name, was born on 22 June 1887 in London. He was the grandson of [Thomas Henry Huxley](/positioning/persons/h/huxley/) ("Darwin's bulldog"), son of the writer and editor Leonard Huxley, brother of the novelist [Aldous Huxley](https://en.wikipedia.org/wiki/Aldous_Huxley), and half-brother of the physiologist [Andrew Huxley](https://en.wikipedia.org/wiki/Andrew_Huxley) (Nobel Prize, 1963). The family intellectual inheritance was formative and public: Julian was expected to be a scientist from childhood.
-
-He was educated at Eton and Balliol College, Oxford (first in zoology, 1909). He taught at Rice Institute in Houston, Texas (1912–16), then returned to Oxford (1919–25). He was professor of zoology at King's College London (1925–27), but resigned to devote himself to writing and research. He was Secretary of the Zoological Society of London (1935–42), effectively running London Zoo and transforming it as an institution of public education and scientific research.
-
-During the Second World War, Huxley served on various government advisory bodies. He was appointed first Director-General of UNESCO in 1946 and wrote the organisation's founding philosophical statement, [*UNESCO: Its Purpose and Its Philosophy*](#huxley-1946) (1946), arguing for a "scientific humanism" as the intellectual basis for international cooperation. The document was controversial — member states objected to its ideological character, and it was diluted — and Huxley served only one term (1946–48), not reappointed.
-
-He was knighted in 1958 and was a Fellow of the Royal Society (1938). He published prolifically throughout his life — popular science, textbooks, essays, edited volumes. He co-authored [*The Science of Life*](#wells-1929) (1929–30) with [H. G. Wells](#wells-1929) and [G. P. Wells](#wells-1929), a major popular biology. [*Evolution in Action*](#huxley-1953) (1953) collects popular lectures on evolution. He died on 14 February 1975 in London.
+[Julian Huxley](https://en.wikipedia.org/wiki/Julian_Huxley), the biologist who gave the modern synthesis its name, was born in 1887, a grandson of [T. H. Huxley](/positioning/persons/h/huxley/). He studied at Oxford and taught there, in Houston and in London. In 1927 he gave up his chair to live by writing. From 1935 to 1942 he was secretary of the Zoological Society of London, and after the war he was the first Director-General of UNESCO, until 1948. His best-known book is [*Evolution: The Modern Synthesis*](#huxley-1942) (1942). He died in 1975.
 
 ---
 
-## Evolution: The Modern Synthesis
+## Progress without a plan
 
-The [1942 book](#huxley-1942) gave the movement its name and was its first comprehensive overview. Huxley's contribution was not a new result but a new kind of overview: he brought together the mathematical population genetics of [Fisher](/positioning/persons/f/fisher/), [Haldane](/positioning/persons/h/haldane/), and [Wright](/positioning/persons/w/wright/); [Dobzhansky](/positioning/persons/d/dobzhansky/)'s field genetics; [Mayr](/positioning/persons/m/mayr/)'s systematics; [Simpson](/positioning/persons/s/simpson/)'s paleontology; and work on speciation, adaptation, and the genetics of natural populations into a single narrative framework. The book made the case that Darwinian natural selection, operating on Mendelian genetic variation within populations, is the central mechanism of evolutionary change — and that the various biological disciplines had converged on this conclusion independently.
+**What rises.** Is there progress in evolution? Many kinds of living thing have stood still, and some have become simpler. But the best that living things can do has gone up and up, wrote Huxley in [1923](#huxley-1923). This is what he means by progress. He compares it to a gas that is heated. The average speed of its particles rises, though many still move slowly. No secret drive to advance is needed. When motor-cars were new they had one cylinder or two. Later they had four, then six, then eight. Four were better than two, and so they spread. Six or eight paid only when most cars already had four.
 
-The book closes with a chapter on evolutionary progress, set apart from the adaptive radiation treated in the chapter before. [Huxley](#huxley-1942) defined progress as "all-round biological improvement", against specialisation as one-sided improvement, and measured it by "a progressive increase of life's control over and independence of the environment".
+[Henri Bergson](/positioning/persons/b/bergson/) had explained it by an *élan vital*, an urge of life. That explains as much, said Huxley, as if one said that a train is moved by an *élan locomotif*. But he took more from Bergson than this lets one guess, as [Emily Herring](#herring-2018) (2018) shows. The preface of his first book thanks him.
 
-The synthesis Huxley narrated was real, but the degree of its unity has been questioned. Historians of biology — [Betty Smocovitis](#smocovitis-1996) ([*Unifying Biology*](#smocovitis-1996), 1996), [William Provine](https://en.wikipedia.org/wiki/William_B._Provine) — have argued that the Synthesis was partly a retrospective construction, consolidated at the 1959 Darwin centenary celebrations, and that real disagreements among its architects were smoothed over in the shared narrative. Huxley's book was both a scientific achievement and an act of coalition-building.
-
----
-
-## Ethology and relative growth
-
-Huxley's early scientific work was in animal behaviour. His [1914 study](#huxley-1914) of the courtship display of great crested grebes — careful, systematic observation of ritualised behaviour in the field — was a pioneering contribution to what would later be called ethology. The paper predates Konrad Lorenz's and [Niko Tinbergen](https://en.wikipedia.org/wiki/Nikolaas_Tinbergen)'s foundational work by two decades.
-
-His other sustained research programme was on relative growth (allometry): the study of how different body parts grow at different rates. [*Problems of Relative Growth*](#huxley-1932) (1932) established the power-law relationship between the size of a part and the size of the whole organism (the allometric equation). The fiddler crab's oversized claw, the Irish elk's antlers, the disproportionate growth of the human brain relative to body size — all cases where differential growth rates produce striking morphological outcomes. The allometric framework influenced later work on developmental constraints and scaling laws in biology.
+**Special and general.** In 1942 he adds a distinction. An animal may become very good at one way of living. This is a gain, but it leads into a corner. Progress is a gain all round. The animal has more hold over its surroundings and depends on them less. It has been rare. Today, he thinks, only the human line can carry it further. How others have seen the matter is told under [progress and direction](/positioning/subjects/e/evolution/progress-and-direction/).
 
 ---
 
-## Clines
+## Birds, claws and maps
 
-Huxley introduced the term *cline* in [1938](#huxley-1938): a gradual, continuous change in a measurable character across a geographic range. A bird species whose body size increases from south to north across a continent exhibits a cline. The concept bridges the gap between individual variation and species-level differences — it names the geographic structure of variation within a species, without requiring sharp boundaries. The term was widely adopted and remains standard in evolutionary biology and ecology.
+**The grebes.** In 1914 he [described](#huxley-1914) how a pair of great crested grebes behave in spring. They face each other, shake their heads, and spread the feathers about their necks. Male and female have the same finery and do the same things. It does not lead on to mating. The display is there for itself. It binds the two together, he thought. Darwin had explained the finery of males by the choice of the females. Here each seemed to choose the other.
+
+**The crab's claw.** A male fiddler crab has one enormous claw. In a small crab it is not so large, even for its size. Huxley measured claws and bodies and found a simple rule. While the body grows by a certain share, the claw grows by a larger share, and the relation between the two stays the same. Many shapes in nature come about like this, because one part grows faster than the rest ([*Problems of Relative Growth*](#huxley-1932), 1932). With Georges Teissier he gave it a [name](#huxley-1936b), *allometry* (1936).
+
+**Slopes.** Animals of one species often change little by little across a country. If one cuts such a slope into subspecies and gives each a name, it looks as if each were all of a piece. He proposed another word, [*cline*](#huxley-1938), for the slope itself (1938).
 
 ---
 
-## Eugenics
+## The synthesis
 
-Huxley was a committed eugenicist throughout his career — vice-president of the British Eugenics Society (1937–44), and an advocate for what he called "reform eugenics" as distinct from the "mainline eugenics" of the early twentieth century. He opposed Nazi racial eugenics and co-authored [*We Europeans*](#huxley-1935) (1935, with [A. C. Haddon](#huxley-1935)) arguing against racial classification as scientifically groundless. But he continued to advocate for voluntary eugenic measures, including the encouragement of reproduction among the "gifted" and the discouragement (sometimes through voluntary sterilisation) of reproduction among those he considered hereditarily disadvantaged.
+By the 1930s there were new facts about heredity, about living populations, about fossils, and new mathematics to go with them. Even among zoologists, he found, the new ideas had not spread far. The book of 1942 brings them together around [Darwin](/positioning/persons/d/darwin/)'s selection. It grew out of a lecture on selection and progress, and for him the two belonged together. For [Vassiliki Betty Smocovitis](#smocovitis-1996) it made one science out of biology. It also narrowed what could count as evolution. William Provine calls this a constriction, since other views were shut out (both as [Ingrid Dunér](#duner-2025) reports them). More stands under [integration with genetics](/positioning/subjects/d/darwinism/integration-with-genetics/).
 
-The distinction between "reform" and "mainline" eugenics has been pressed by historians. [Diane Paul](https://en.wikipedia.org/wiki/Diane_B._Paul) and others have argued that the reform version shared more with the mainline programme than its advocates acknowledged — that the underlying logic of selective breeding for human improvement was continuous across the supposed divide, and that the "reform" label functioned partly as a postwar rebranding. Huxley's eugenics is not a footnote to his career; it was woven into his scientific humanism, his UNESCO vision, and his public advocacy. The field's reckoning with this history, and with the overlap between population genetics and eugenic ideology, is ongoing.
+---
+
+## Evolution aware of itself
+
+**Managing director.** For Huxley evolution has had three parts. First there was only matter, then life, and then humans, who hand on what they have learnt by speech and books. With them evolution came to know of itself. "It is as if man had been suddenly appointed managing director of the biggest business of all, the business of evolution", he [wrote](#huxley-1957) in 1957. Nobody asked us whether we want the post. He wanted this to take the place that religions have had, and called it *evolutionary humanism*. That we may go beyond what we are now, he called *transhumanism*: "man remaining man, but transcending himself".
+
+**Eugenics.** One thing he thought we should direct was who has children. He held to this all his life. In [1936](#huxley-1936) he asked whether nature or nurture matters more, and said that the question has no meaning, for everything in us comes of both. Children of the poor were smaller and did worse in tests. Most of this, he thought, came from worse food. Until all are fed equally well, no one has a right to call any class inferior. But equal chances were also to be the test. When all had the same chances, those who still stayed at the bottom would be known, and could be kept from having children.
+
+---
+
+## Critics
+
+**Gould.** Life began as simply as it could be. From there it could spread in one direction only. If the upper edge moves up, that need not be progress, says [Stephen Jay Gould](/positioning/persons/g/gould/) ([*Full House*](#gould-1996), 1996). It is what happens when things spread out from a wall.
+
+**Medawar.** Do we know enough to direct our evolution? "It is not true that we now know how to control our own evolution", said [Peter Medawar](#medawar-1959) in 1959, if "control" means directing it towards a goal set beforehand (quoted by Dunér). When Huxley praised [Teilhard de Chardin](https://en.wikipedia.org/wiki/Pierre_Teilhard_de_Chardin), who saw evolution move towards a goal, [Medawar](#medawar-1961) found most of the book nonsense. Huxley did not share Teilhard's Christian goal, Dunér notes, but found his own idea of progress in him.
+
+**A clean break?** The historian Daniel Kevles tells of a *reform* eugenics that tried to move away from prejudice about race and class (as Dunér reports him). [Dunér](#duner-2025) (2025) finds no sharp line between the old and the new. For [Paul Weindling](#weindling-2012) (2012) evolutionary humanism carried the old eugenics on. The only great change, he says, was that race was dropped.
 
 ---
 
 ## References
 
+- <span id="duner-2025"></span>**Dunér, Ingrid** (2025). [*Julian Huxley, Evolutionism and the History of Transhumanism*](https://doi.org/10.1007/978-3-031-81720-5). Cham: Palgrave Macmillan.
+- <span id="gould-1996"></span>**[Gould, Stephen Jay](/positioning/persons/g/gould/)** (1996). *Full House: The Spread of Excellence from Plato to Darwin*. New York: Harmony Books.
+- <span id="herring-2018"></span>**Herring, Emily** (2018). ["Great is Darwin and Bergson his poet": Julian Huxley's other evolutionary synthesis](https://eprints.whiterose.ac.uk/id/eprint/124449/). *Annals of Science* 75(1): 40–54.
 - <span id="huxley-1914"></span>**Huxley, Julian S.** (1914). [The courtship-habits of the great crested grebe (*Podiceps cristatus*); with an addition to the theory of sexual selection](https://doi.org/10.1111/j.1469-7998.1914.tb07052.x). *Proceedings of the Zoological Society of London* 84(3): 491–562.
+- <span id="huxley-1923"></span>**Huxley, Julian** (1923). [*Essays of a Biologist*](https://archive.org/details/essaysofbiologis00huxl_0). New York: Knopf.
 - <span id="huxley-1932"></span>**Huxley, Julian S.** (1932). *Problems of Relative Growth*. London: Methuen.
-- <span id="huxley-1935"></span>**Huxley, Julian S.** and [A. C. Haddon](https://en.wikipedia.org/wiki/Alfred_Cort_Haddon) (1935). *We Europeans: A Survey of "Racial" Problems*. London: Jonathan Cape.
+- <span id="huxley-1936"></span>**Huxley, Julian S.** (1936). [Eugenics and society](https://pmc.ncbi.nlm.nih.gov/articles/PMC2985562/). *Eugenics Review* 28(1): 11–31.
+- <span id="huxley-1936b"></span>**Huxley, Julian S.** and [Georges Teissier](https://en.wikipedia.org/wiki/Georges_Teissier) (1936). [Terminology of relative growth](https://doi.org/10.1038/137780b0). *Nature* 137(3471): 780–781.
 - <span id="huxley-1938"></span>**Huxley, Julian S.** (1938). [Clines: an auxiliary taxonomic principle](https://doi.org/10.1038/142219a0). *Nature* 142(3587): 219–220.
 - <span id="huxley-1942"></span>**Huxley, Julian S.** (1942). *Evolution: The Modern Synthesis*. London: George Allen & Unwin.
-- <span id="huxley-1946"></span>**Huxley, Julian S.** (1946). [*UNESCO: Its Purpose and Its Philosophy*](https://unesco.org.uk/site/assets/files/15161/068197engo.pdf). London: Preparatory Commission of the United Nations Educational, Scientific and Cultural Organisation.
-- <span id="huxley-1953"></span>**Huxley, Julian S.** (1953). *Evolution in Action*. London: Chatto & Windus.
+- <span id="huxley-1957"></span>**Huxley, Julian S.** (1957). Transhumanism. In *New Bottles for New Wine*, 13–17. London: Chatto & Windus. Quoted from the reprint in [*Ethics in Progress* 6(1), 2015: 12–16](https://doi.org/10.14746/eip.2015.1.2).
+- <span id="medawar-1959"></span>**[Medawar, Peter B.](/positioning/persons/m/medawar/)** (1959). *The Future of Man*. The Reith Lectures. New York: New American Library.
+- <span id="medawar-1961"></span>**[Medawar, Peter B.](/positioning/persons/m/medawar/)** (1961). [Critical notice: *The Phenomenon of Man*, by Pierre Teilhard de Chardin](https://doi.org/10.1093/mind/LXX.277.99). *Mind* 70(277): 99–106.
 - <span id="smocovitis-1996"></span>**Smocovitis, Vassiliki Betty** (1996). *Unifying Biology: The Evolutionary Synthesis and Evolutionary Biology*. Princeton: Princeton University Press.
-- <span id="wells-1929"></span>**[Wells, H. G.](https://en.wikipedia.org/wiki/H._G._Wells)**, Julian S. Huxley and G. P. Wells (1929–30). *The Science of Life*. London: Amalgamated Press.
+- <span id="weindling-2012"></span>**[Weindling, Paul](https://en.wikipedia.org/wiki/Paul_Weindling)** (2012). [Julian Huxley and the continuity of eugenics in twentieth-century Britain](https://pmc.ncbi.nlm.nih.gov/articles/PMC4366572/). *Journal of Modern European History* 10(4): 480–499.
 
 ---
 
-See also: [Darwinism](/positioning/subjects/d/darwinism/) · [Evolution](/positioning/subjects/e/evolution/) · [Evolution in Metaphysics](/positioning/subjects/e/evolution/metaphysics/)
+See also: [Evolution in metaphysics](/positioning/subjects/e/evolution/metaphysics/)

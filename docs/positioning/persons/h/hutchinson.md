@@ -23,7 +23,7 @@ In ["Concluding remarks"](#hutchinson-1957) (*Cold Spring Harbor Symposia on Qua
 
 Hutchinson distinguished the **fundamental niche** (the full range of conditions a species could occupy in the absence of competitors) from the **realised niche** (the subset it actually occupies when other species are present). The distinction made competitive exclusion — [Gause's](/positioning/persons/g/gause/) principle that two species cannot coexist indefinitely on the same limiting resource — a precise, testable concept rather than a vague verbal claim.
 
-The hypervolume formulation gave ecology a mathematical object to work with. MacArthur's work on species packing, limiting similarity, and island biogeography all depend on the niche concept as Hutchinson formalised it.
+The hypervolume formulation gave ecology a mathematical object to work with. MacArthur's work on species packing and limiting similarity builds on the niche concept.
 
 ---
 

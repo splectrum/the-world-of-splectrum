@@ -1,68 +1,74 @@
 ---
 layout: default
-lastmod: 2026-05-28
+lastmod: 2026-12-23
 title: "Karl Pearson (1857–1936)"
-description: "Karl Pearson, British statistician, devised the correlation coefficient and chi-squared test and directed the Galton Laboratory for National Eugenics."
+description: "Karl Pearson, founder of statistics: science as description, correlation in place of cause, the test of chance, eugenics, and Peirce's reply."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Pearson
 
 # Karl Pearson (1857–1936)
 
-Karl Pearson, the statistician of the correlation coefficient and the chi-squared test, was born on 27 March 1857 in London. Originally named Carl, he changed the spelling to Karl in his twenties — reportedly in admiration of [Karl Marx](/positioning/persons/m/marx/), though the political commitment did not last. He was educated at University College School, London, then King's College, Cambridge (Third Wrangler in the Mathematical Tripos, 1879). He studied law at Lincoln's Inn and was called to the bar, but never practised. He studied physics and metaphysics at the universities of Berlin and Heidelberg. The breadth of his early interests — mathematics, philosophy, literature, law, German intellectual culture — shaped a career that was always more than narrowly statistical.
-
-He was appointed professor of applied mathematics at University College London (1884). His early published work included studies of medieval German literature, a philosophical treatise ([*The Ethic of Freethought*](#pearson-1888), 1888), and [*The Grammar of Science*](#pearson-1892) (1892) — a philosophy-of-science work that influenced the young [Einstein](/positioning/persons/e/einstein/) and anticipated logical positivism in its insistence that science describes correlations among sense impressions, not underlying causes. His [formulation](#pearson-1892) was uncompromising: "The unity of all science consists alone in its method, not in its material. The man who classifies facts of any kind whatever, who sees their mutual relation and describes their sequence, is applying the scientific method and is a man of science." Causal language, on this view, is metaphysical overreach.
-
-The turn to biometry came through [Galton](/positioning/persons/g/galton/). Pearson attended Galton's lectures in the late 1880s and recognised that Galton's insights about heredity and variation could be given rigorous mathematical form. The collaboration defined the rest of Pearson's career. He developed the statistical methods; Galton supplied the biological programme and the institutional endowment. After Galton's death in 1911, Pearson became the first Galton Professor of Eugenics at UCL and directed the Galton Laboratory until his retirement in 1933, when [Fisher](/positioning/persons/f/fisher/) succeeded him — though the two men were personal and intellectual antagonists. Pearson's [*The Life, Letters and Labours of Francis Galton*](#pearson-1914) (three volumes, 1914–30) is a biography of Galton and also a primary source for the history of biometry and eugenics.
-
-He became a Fellow of the Royal Society (1896) and received the Darwin Medal (1898). He founded *Biometrika* in 1901, with [W. F. R. Weldon](https://en.wikipedia.org/wiki/W._F._R._Weldon) and Galton, as a journal for the statistical study of biological problems — partly in response to the Royal Society's refusal to publish their longer statistical papers. Pearson founded the world's first university statistics department. He died on 27 April 1936 in Coldharbour, Surrey.
+[Karl Pearson](https://www.encyclopedia.com/people/science-and-technology/genetics-and-genetic-engineering-biographies/karl-pearson), who made statistics a science of its own, was born in London in 1857. He studied mathematics at Cambridge, and physics and philosophy in Germany. From 1884 he taught at University College London, first applied mathematics. [Francis Galton](/positioning/persons/g/galton/)'s *Natural Inheritance* (1889) and the zoologist W. F. R. Weldon turned him to statistics. In 1901 he was a founder of the journal *Biometrika*, and in 1911 he became the first Galton Professor of Eugenics. He died in 1936.
 
 ---
 
-## Statistical methods
+## Science describes
 
-Pearson's statistical contributions are foundational. They predate the modern concept of mathematical statistics as a discipline and were developed in the context of biological problems — heredity, variation, classification — rather than abstract mathematics.
+**One method.** What makes a science? Not what it is about, says [*The Grammar of Science*](#pearson-1892) (1892). One can study stars, the history of peoples, or the inside of a worm. Whoever sorts facts, sees how they go together and says so briefly is doing science.
 
-**The product-moment correlation coefficient (*r*).** Galton had the concept of correlation; Pearson gave it its mathematical form. The Pearson correlation coefficient measures the linear relationship between two variables and remains the most widely used measure of association in the sciences. Pearson also developed the theory of multiple and partial correlation — the relationships among more than two variables, and the correlation between two variables after controlling for a third.
+**The telephone clerk.** In an old telephone exchange a clerk sits at the end of the wires. The callers are known to the clerk only as voices. So it is with us, only worse, for we have never been outside the exchange. What comes in through the senses is all that we have. Our minds agree with one another because all the exchanges are built alike.
 
-**The chi-squared test** ([1900](#pearson-1900)). A test for whether observed frequencies differ significantly from expected frequencies — applicable to contingency tables, goodness-of-fit tests, and tests of independence. The chi-squared test became one of the most widely used statistical tests in the sciences and remains so.
+Then what is a law of nature? It is shorthand. In a few words it says what we should otherwise have to list at length: first this comes, then that. Newton did not so much find the law of gravitation as make it. It tells us how things move. It does not tell us why.
 
-**Method of moments.** A general technique for estimating the parameters of a probability distribution from sample data, by equating sample moments (mean, variance, skewness, kurtosis) with theoretical moments of the distribution. Superseded in many applications by Fisher's maximum likelihood method, but historically foundational.
-
-**The system of frequency curves.** Pearson developed a family of probability distributions (the Pearson system) capable of fitting a wide range of empirical data — skewed, leptokurtic, platykurtic — providing flexible models for the distributions encountered in biological and social data.
+**In place of cause.** Nothing happens twice in exactly the same way. So strictly we never find that the same cause has the same effect. What we find is that some things go together, more or less closely. At one end they have nothing to do with each other. At the other end the one never comes without the other. All that is real lies between. In the [third edition](#pearson-1911) (1911) he puts this in place of the old idea of cause. It is called *correlation*. He had it from Galton, who first showed that how close such a tie is can be measured.
 
 ---
 
-## The biometric programme and the Mendelian conflict
+## The tools
 
-Pearson and Weldon developed the biometric approach to heredity: study the transmission of traits through the statistical relationships among parents and offspring, without assuming a particular mechanism of inheritance. The approach was productive — it produced real knowledge about the patterns of heredity in natural populations — and it was explicitly anti-Mendelian. Pearson and Weldon argued that [Mendel](/positioning/persons/m/mendel/)'s discrete hereditary factors could not account for the continuous variation observed in most traits.
+**How close?** Galton had read his number off a drawing. Pearson found the [formula](#pearson-1896) (1896), and worked it out for many things at once. It gives nought when two things have nothing to do with each other, and one when they go together without exception.
 
-The conflict with the Mendelians — led by [William Bateson](/positioning/persons/b/bateson-w/), who coined the term "genetics" — was bitter and personal. Pearson used *Biometrika* as an institutional weapon; Bateson used the newly founded genetics journals. The dispute was partly scientific (continuous vs. discrete heredity), partly methodological (statistics vs. breeding experiments), and partly personal (Pearson and Bateson detested each other). The resolution came from [Fisher](#fisher-1918), who showed in 1918 that continuous variation is compatible with Mendelian inheritance when many genes of small effect are involved. The reconciliation vindicated both sides: the biometricians were right that variation is continuous; the Mendelians were right that inheritance is particulate. Fisher's synthesis left Pearson's methods intact while undercutting his theoretical framework.
+**Crooked curves.** Weldon measured crabs and shrimps by the thousand. The numbers did not always lie in the fine even bell that one was used to. Some leaned to one side, and some had two humps. Most people took the bell for a law. Pearson took it for one shape among several. He found a family of others, and a way of choosing the one that fits.
 
-The Pearson-Fisher antagonism was personal and institutional but also methodological. Fisher's maximum likelihood estimation and his approach to experimental design (randomisation, replication, factorial design) displaced Pearson's method of moments and his preference for observational data. Fisher argued that Pearson's methods were inefficient — that they discarded information available in the data. The dispute was not resolved in Pearson's lifetime; Fisher's methods became dominant after his death.
+**Is it chance?** Somebody digs up skulls and measures them. Do they belong to the same people as others found nearby? The numbers will never be quite the same. How different must they be before one stops blaming chance? The test that he published in [1900](#pearson-1900), called *chi-squared*, gives an answer. One works out what one would expect, compares it with what was found, and sees how seldom chance would bring about so large a difference.
+
+**Crowds.** With such tools heredity and evolution can be studied, as he saw it, in whole populations. A child takes after its parents, much less after its grandparents, and less again with each step back. His law of ancestral heredity (1898) gives the share of each on the average. It does not say how it comes about. Is this at odds with [Mendel](/positioning/persons/m/mendel/)? With Weldon he led the side against the Mendelians. But he saw that in some cases Mendel's rule leads to his own law. The quarrel is told under [integration with genetics](/positioning/subjects/d/darwinism/integration-with-genetics/).
 
 ---
 
 ## Eugenics
 
-Pearson was a committed eugenicist throughout his career. He directed the Galton Laboratory for National Eugenics from 1911 to 1933. As with Galton and Fisher after him, his eugenics was not incidental to his statistics — the laboratory's research programme was explicitly eugenic, and the statistical methods were developed and applied in the service of measuring human variation, classifying it, and drawing conclusions about which populations were "fit" and which were not.
+Pearson took selection to hold for nations too. In [*National Life*](#pearson-1901) (1901) a nation is a whole that stays strong in two ways. Inside, its better stock has more children. Outside, it fights with what he calls inferior races.
 
-Pearson's eugenic work included [studies of the inheritance of intelligence](#pearson-1904), physical fitness, and disease, as well as comparative studies of racial and ethnic groups that drew conclusions about the relative "quality" of different populations. His 1925 paper ["The Problem of Alien Immigration into Great Britain, Illustrated by an Examination of Russian and Polish Jewish Children"](#pearson-1925) used biometric methods to argue against Jewish immigration — work that was eugenic in motivation and racist in its conclusions. The paper is representative of a broader pattern in Pearson's applied work: the statistical methods are technically competent; the questions they are asked to answer are shaped by eugenic and racial ideology.
+In [1904](#pearson-1904) he compared brothers and sisters. In eye colour and the shape of the head they are alike to a certain degree. He had teachers judge how able, shy or conscientious their pupils were, and here brothers and sisters were alike to the same degree. The home cannot change the colour of one's eyes. So it does not make the character either, he concluded, though it may foster it. We inherit our parents' tempers as we inherit their height.
 
-The institutional legacy is direct. The Galton Laboratory, under Pearson and then Fisher, was the centre of British eugenics and the birthplace of population genetics. University College London's 2020 review of its eugenics history examined the institutional context in which Pearson and Fisher worked and renamed buildings and professorships that had carried their names.
+---
+
+## Critics
+
+**Peirce.** "Not at all!", said [Charles Sanders Peirce](#peirce-1901) (1901) of the telephone clerk. We do not begin with something inside our heads. I see an inkstand. It is out there on the table, and if I leave the room, a camera will show that it is still there. That there are sense-impressions we only work out afterwards. And if laws are made by the mind, he adds, how is it that things obey them?
+
+Pearson had written that science is good because it makes society more stable. Peirce would have none of it. He counts himself among those who want "to look the truth in the face, whether doing so be conducive to the interests of society or not".
+
+**Were the tools made for eugenics?** For the sociologist [Donald MacKenzie](#mackenzie-1981) (1981) eugenics entered into the content of the statistics (quoted by [Edwards](#edwards-1981)). The historian [Eileen Magnello](#magnello-1999) (1999) disagrees. Pearson kept his laboratories for biometry and for eugenics apart, she shows. For eugenics he used pedigrees and death rates, since he thought his own statistics unsuitable. Eugenics did not lead him to a single new method. [Theodore Porter](#porter-2008) (2008) stands between them. Much of the work had nothing directly to do with eugenics. But it was never far below the surface.
 
 ---
 
 ## References
 
-- <span id="fisher-1918"></span>**[Fisher, R. A.](/positioning/persons/f/fisher/)** (1918). [The correlation between relatives on the supposition of Mendelian inheritance](https://doi.org/10.1017/S0080456800012163). *Transactions of the Royal Society of Edinburgh* 52(2): 399–433.
-- <span id="pearson-1888"></span>**Pearson, Karl** (1888). [*The Ethic of Freethought: A Selection of Essays and Lectures*](https://archive.org/details/ethicfreethought00peariala). London: T. Fisher Unwin.
+- <span id="edwards-1981"></span>**[Edwards, A. W. F.](https://en.wikipedia.org/wiki/A._W._F._Edwards)** (1981). [Hereditary genius](https://www.lrb.co.uk/v03/n14/awf-edwards/hereditary-genius). *London Review of Books* 3(14), 6 August 1981.
+- <span id="mackenzie-1981"></span>**[MacKenzie, Donald A.](https://en.wikipedia.org/wiki/Donald_Angus_MacKenzie)** (1981). *Statistics in Britain 1865–1930: The Social Construction of Scientific Knowledge*. Edinburgh: Edinburgh University Press.
+- <span id="magnello-1999"></span>**Magnello, M. Eileen** (1999). The non-correlation of biometrics and eugenics: rival forms of laboratory work in Karl Pearson's career at University College London. *History of Science* 37: [79–106](https://doi.org/10.1177/007327539903700103), [123–150](https://doi.org/10.1177/007327539903700201).
 - <span id="pearson-1892"></span>**Pearson, Karl** (1892). [*The Grammar of Science*](https://archive.org/details/grammarofscience00pearrich). London: Walter Scott.
+- <span id="pearson-1896"></span>**Pearson, Karl** (1896). [Mathematical contributions to the theory of evolution. III. Regression, heredity, and panmixia](https://doi.org/10.1098/rsta.1896.0007). *Philosophical Transactions of the Royal Society of London, Series A* 187: 253–318.
 - <span id="pearson-1900"></span>**Pearson, Karl** (1900). [On the criterion that a given system of deviations from the probable in the case of a correlated system of variables is such that it can be reasonably supposed to have arisen from random sampling](https://doi.org/10.1080/14786440009463897). *Philosophical Magazine* 50(302): 157–175.
+- <span id="pearson-1901"></span>**Pearson, Karl** (1901). [*National Life from the Standpoint of Science*](https://archive.org/details/galtonlab017). London: Adam and Charles Black.
 - <span id="pearson-1904"></span>**Pearson, Karl** (1904). [On the laws of inheritance in man: II. On the inheritance of the mental and moral characters in man, and its comparison with the inheritance of the physical characters](https://doi.org/10.1093/biomet/3.2-3.131). *Biometrika* 3(2–3): 131–190.
-- <span id="pearson-1914"></span>**Pearson, Karl** (1914–30). [*The Life, Letters and Labours of Francis Galton*](https://archive.org/details/lifeletterslabou01pearuoft), 3 vols. Cambridge: Cambridge University Press.
-- <span id="pearson-1925"></span>**Pearson, Karl** and Margaret Moul (1925). [The problem of alien immigration into Great Britain, illustrated by an examination of Russian and Polish Jewish children](https://doi.org/10.1111/j.1469-1809.1925.tb02037.x). *Annals of Eugenics* 1(1): 5–54.
+- <span id="pearson-1911"></span>**Pearson, Karl** (1911). [*The Grammar of Science*](https://archive.org/details/grammarofscience01pearrich), 3rd edition, part 1. London: Adam and Charles Black.
+- <span id="peirce-1901"></span>**[Peirce, Charles Sanders](/positioning/persons/p/peirce/)** (1901). [Pearson's *Grammar of Science*: annotations on the first three chapters](https://en.wikisource.org/wiki/Popular_Science_Monthly/Volume_58/January_1901/Pearson%27s_Grammar_of_Science). *Popular Science Monthly* 58: 296–306.
+- <span id="porter-2008"></span>**[Porter, Theodore M.](https://en.wikipedia.org/wiki/Theodore_M._Porter)** (2008). [Pearson, Karl](https://www.encyclopedia.com/people/science-and-technology/genetics-and-genetic-engineering-biographies/karl-pearson). *New Dictionary of Scientific Biography*.
 
 ---
 
-See also: [Darwinism](/positioning/subjects/d/darwinism/)
+See also: [Philosophy of science](/positioning/subjects/p/philosophy-of-science/)

@@ -27,7 +27,7 @@ For. The closing chapter of the *Origin*, in the [first edition](#darwin-1859) a
 
 ## The twentieth century
 
-[Julian Huxley](/positioning/persons/h/huxley-j/) put progress back at the centre of the synthesis: *[Evolution: The Modern Synthesis](#huxley-1942)* (1942) has a chapter titled "Evolutionary progress", and his definition, as later quoted, made evolution "a directional and essentially irreversible process occurring in time".
+[Julian Huxley](/positioning/persons/h/huxley-j/) put progress back at the centre of the synthesis: *[Evolution: The Modern Synthesis](#huxley-1942)* (1942) has a chapter titled "Evolutionary progress", which sets progress, an all-round gain in control over the environment and independence of it, against specialisation, a gain for one way of life.
 
 Two books of 1996 restated the question from opposite sides. [Gould](#gould-1996)'s *Full House* argued that apparent progress is an artefact of a skewed distribution: life began near a wall of minimal complexity and could only spread away from it, so the mean drifts upward while the mode stays with the bacteria, and no trend toward complexity is built into the process. [Michael Ruse](#ruse-1996)'s *Monad to Man* argued the reverse for the idea's history: that progress was the hidden motor of evolutionary thought from its beginnings and was never removed, only made unrespectable to say.
 

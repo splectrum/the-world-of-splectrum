@@ -1,46 +1,70 @@
 ---
 layout: default
-lastmod: 2026-05-28
+lastmod: 2026-12-23
 title: "Tomoko Ohta (1933–)"
-description: "Japanese population geneticist and author of the nearly neutral theory of molecular evolution: slightly deleterious mutations, drift and weak selection."
+description: "Tomoko Ohta, geneticist: slightly harmful changes, why population size decides, the puzzle of generation time, and why harm does not pile up."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Ohta
 
 # Tomoko Ohta (1933–)
 
-Tomoko Ohta, the population geneticist of the nearly neutral theory of molecular evolution, was born on 7 September 1933 in Miyoshi, Aichi Prefecture, Japan. She was educated at the University of Tokyo (BS in agriculture, 1956). After graduating, she worked at the Kihara Institute for Biological Research, focusing on the cytogenetics of wheat and sugar beets. She took her PhD at North Carolina State University (1966), under [Ken-Ichi Kojima](https://en.wikipedia.org/wiki/Ken-Ichi_Kojima) — where she shifted from plant cytogenetics to population genetics.
-
-She joined [Kimura](/positioning/persons/k/kimura/)'s Department of Population Genetics at the National Institute of Genetics in Mishima (1967) as a postdoctoral researcher. The collaboration with Kimura continued until his death in 1994; many of their key papers were co-authored. Ohta was the junior partner in the early years, but the nearly neutral theory was her independent contribution — building on Kimura's framework while departing from his strict-neutrality assumption. She became full professor at NIG (1984) and was Vice President of the National Institute of Genetics (1996–97). Among the co-authored papers, "[Protein polymorphism as a phase of molecular evolution](#kimura-1971)" (1971) connected polymorphism and neutral substitution.
-
-She was elected to the Japan Academy (2002) and became a Foreign Associate of the National Academy of Sciences (USA, 2002). She received the [Crafoord Prize](https://en.wikipedia.org/wiki/Crafoord_Prize) (2015, shared with [Richard Lewontin](/positioning/persons/l/lewontin/)) — the prize came late. Through the 1970s and 1980s, Kimura received the bulk of the attention for the neutral theory, while Ohta's nearly neutral extension — which resolved the empirical anomalies the strict theory could not handle — was comparatively underrecognised. The pattern of credit distribution between Kimura and Ohta has been noted explicitly in the field: Kimura's programme carried the name and the debate, while Ohta's refinement quietly became the version that worked. The Crafoord Prize was the major institutional acknowledgment that the nearly neutral theory, not the strict neutral theory, was the lasting framework.
+[Tomoko Ohta](https://reflectionsonpaperspast.com/2020/11/22/revisiting-ohta-1973/), the geneticist who argued that chance and selection work on the same changes, was born in Miyoshi, Japan, in 1933. She studied agriculture in Tokyo, worked for a publisher, and then studied the chromosomes of wheat and sugar beet. In the 1960s she took her doctorate in North Carolina under Ken-ichi Kojima. Back in Japan she joined [Motoo Kimura](/positioning/persons/k/kimura/) at the National Institute of Genetics in Mishima, where she stayed. In 2015 she shared the Crafoord Prize with [Richard Lewontin](/positioning/persons/l/lewontin/).
 
 ---
 
-## The nearly neutral theory
+## Between good, bad and neutral
 
-[Kimura](#kimura-1968)'s neutral theory (1968) proposed that the majority of molecular evolutionary change is selectively neutral — governed by random genetic drift rather than natural selection. The theory was powerful and parsimonious, but it faced empirical difficulties. Two in particular:
+**Three boxes.** Mutations are often sorted into three boxes. Good ones spread by selection. Bad ones are removed. Neutral ones make no difference, and chance decides whether they spread. Kimura's theory of [1968](#kimura-1968) says that most changes in the molecules are of the third kind. Ohta asked about the borders between the boxes. What of a change that is bad, but only very slightly? "Natural selection cannot be so simple as to be 'all or nothing'", she [wrote](#ohta-1993) in 1993. Between nil and slightly bad there is no jump.
 
-**The generation-time effect.** If molecular evolution is strictly neutral, the substitution rate should equal the neutral mutation rate per generation and be independent of generation time. But protein evolution appeared to proceed more slowly per year in organisms with long generation times (mammals) than in those with short generation times (rodents, *Drosophila*). The strict neutral theory could not explain this without invoking ad hoc differences in mutation rate.
+**Slightly bad.** Selection works against such a change, but only faintly, and chance may still carry it through the whole population. This is the *nearly neutral theory*, set out in the early 1970s, above all in a paper of [1973](#ohta-1973).
 
-**Population-size effects on polymorphism.** The neutral theory predicts that genetic diversity (heterozygosity) should be proportional to effective population size — large populations should be far more polymorphic than small ones. Observed differences in protein heterozygosity between species with very different population sizes were much smaller than the neutral prediction.
+What decides is not only how bad it is. It is also how many animals there are. Imagine a coin that comes down heads a little less often than tails. If you toss it a million times, you will notice. If you toss it twenty times, you will not, for luck makes a much greater difference. A large population is like the million tosses. There the slight harm shows, and in the end the change is lost. A small population is like the twenty. There the same change may well become common to all.
 
-Ohta's resolution: many mutations are not strictly neutral but nearly neutral — they have small deleterious effects (selection coefficients on the order of 1/2N_e, where N_e is the effective population size), so small that their fate is determined by the interaction of drift and weak selection: the boundary between neutral and selected mutations is not sharp. In large populations, these mutations are efficiently removed by purifying selection and do not contribute to substitution. In small populations, the selection coefficient is too weak relative to drift, and the mutations behave as if neutral — drifting to fixation or loss. The rate of nearly neutral substitution therefore depends on population size: smaller populations accumulate more slightly deleterious substitutions. This explains the generation-time effect (organisms with small effective population sizes, often those with long generation times, have higher rates of nearly neutral substitution) and narrows the predicted difference in heterozygosity between large and small populations.
+So one cannot say of a mutation alone that it is nearly neutral. One has to say in how large a population. She drew a conclusion that can be tested. Where there are few animals, as when a new species splits off, the molecules should change faster. Later she [counted in](#ohta-2002) changes that are slightly good as well.
 
-The framework was developed across a series of papers: "[Slightly deleterious mutant substitutions in evolution](#ohta-1973)" (*Nature*, 1973) was the foundational statement. Subsequent papers extended the theory to include slightly advantageous mutations, developed the mathematical treatment, and applied it to protein and DNA sequence data. A review, "[The nearly neutral theory of molecular evolution](#ohta-1992)", followed in 1992; "[Near-neutrality in evolution of genes and gene regulation](#ohta-2002)" (2002) extends it to regulatory evolution.
+---
 
-The nearly neutral theory extended the neutral framework but retained its fundamental orientation: molecular evolution is primarily a stochastic process, with the great majority of substitutions being neutral or nearly neutral. Genomic studies since the 2000s have revealed that positive selection at the molecular level is more common than either the strict neutral theory or the nearly neutral theory predicted, particularly in species with large effective population sizes and in regulatory regions of the genome. The nearly neutral theory has become part of the standard framework of molecular evolution and provides the null model against which adaptive evolution is measured.
+## The puzzle of the generations
+
+**What one would expect.** Mutations come with each generation. A mouse has young after some weeks, and an elephant after many years. In a hundred years there are many more generations of mice. So if all changes were strictly neutral, mice should change much faster per year than elephants.
+
+**What was found.** For most of the DNA it is so. For proteins it is not. They change at nearly the same rate per year in animals with short lives and in those with long ones.
+
+**Her answer.** Most changes in the DNA make no difference to a protein, or to anything else. Those that do change a protein are often slightly bad. Now animals that have young late are mostly large, and there are few of them. Fewer generations bring fewer mutations. But in a small population more of the slightly bad ones slip through. The one makes up, in part, for the other. She [thinks](#ohta-2020) that this is probably the most original part of her work, and calls it perhaps "a small eureka".
+
+In 1993 she [tested it](#ohta-1993) on seventeen genes in rodents, cattle and primates. Changes that leave the protein as it was had come three times as fast in rodents as in primates. Changes in the protein itself had come less than twice as fast. This holds for genes that have done the same work for a long time, she adds. It need not hold for a gene that has just been doubled.
+
+---
+
+## Why it does not end badly
+
+If slightly bad changes keep spreading, should a species not slowly go to ruin? This was an early objection ([2020](#ohta-2020)). Her answer is that one change can make good another. There is a kind of RNA that folds back on itself and holds together because its two sides fit, link by link. If a link on one side changes, the fit is a little worse. Later a change on the other side may restore it. Two steps, the first slightly bad and the second slightly good, and the fold holds as before.
+
+**From molecules to bodies.** Drift may also reach what can be seen. Much depends on when and where a gene is switched on, and this too can change slightly and by chance. Some changes stay hidden, because helper molecules in the cell put right their effects. In heat, or when there are too few helpers, the changes come to light ([2002](#ohta-2002)). In 2011 she [put it](#ohta-2011) in this way: near-neutrality prevails in the genes, and selection may prevail in the body that comes of them.
+
+---
+
+## Critics
+
+**Kimura.** In his theory a change is either neutral or clearly harmful. Whether slightly harmful ones are common, he [wrote](#kimura-1991) in 1991, still had to be found out, gene by gene and species by species.
+
+**Hard to test.** It is harder than with the neutral theory, writes the philosopher [Roberta Millstein](#millstein-2016), to find an outcome that only this theory would lead one to expect. It may fit what is found better, but it is harder to test, and less useful as a first assumption. Ohta and her co-authors [grant](#akashi-2012) (2012) that much hangs on the exact numbers one puts in.
 
 ---
 
 ## References
 
+- <span id="akashi-2012"></span>**Akashi, Hiroshi**, Naoki Osada and Tomoko Ohta (2012). [Weak selection and protein evolution](https://doi.org/10.1534/genetics.112.140178). *Genetics* 192(1): 15–31.
 - <span id="kimura-1968"></span>**[Kimura, Motoo](/positioning/persons/k/kimura/)** (1968). [Evolutionary rate at the molecular level](https://doi.org/10.1038/217624a0). *Nature* 217: 624–626.
-- <span id="kimura-1971"></span>**[Kimura, Motoo](/positioning/persons/k/kimura/)** and Tomoko Ohta (1971). [Protein polymorphism as a phase of molecular evolution](https://doi.org/10.1038/229467a0). *Nature* 229: 467–469.
+- <span id="kimura-1991"></span>**[Kimura, Motoo](/positioning/persons/k/kimura/)** (1991). [The neutral theory of molecular evolution: a review of recent evidence](https://doi.org/10.1266/jjg.66.367). *Japanese Journal of Genetics* 66(4): 367–386.
+- <span id="millstein-2016"></span>**[Millstein, Roberta L.](https://en.wikipedia.org/wiki/Roberta_Millstein)** (2016, revised 2026). [Genetic drift](https://plato.stanford.edu/entries/genetic-drift/). *Stanford Encyclopedia of Philosophy*.
 - <span id="ohta-1973"></span>**Ohta, Tomoko** (1973). [Slightly deleterious mutant substitutions in evolution](https://doi.org/10.1038/246096a0). *Nature* 246: 96–98.
-- <span id="ohta-1992"></span>**Ohta, Tomoko** (1992). [The nearly neutral theory of molecular evolution](https://doi.org/10.1146/annurev.es.23.110192.001403). *Annual Review of Ecology and Systematics* 23: 263–286.
+- <span id="ohta-1993"></span>**Ohta, Tomoko** (1993). [Interaction of selection and drift in molecular evolution](https://doi.org/10.1266/jjg.68.529). *Japanese Journal of Genetics* 68(6): 529–537.
 - <span id="ohta-2002"></span>**Ohta, Tomoko** (2002). [Near-neutrality in evolution of genes and gene regulation](https://doi.org/10.1073/pnas.252626899). *Proceedings of the National Academy of Sciences* 99(25): 16134–16137.
+- <span id="ohta-2011"></span>**Ohta, Tomoko** (2011). [Near-neutrality, robustness, and epigenetics](https://doi.org/10.1093/gbe/evr012). *Genome Biology and Evolution* 3: 1034–1038.
+- <span id="ohta-2020"></span>**Ohta, Tomoko** (2020). [Revisiting Ohta 1973](https://reflectionsonpaperspast.com/2020/11/22/revisiting-ohta-1973/). Interview by Hari Sridhar. *Reflections on Papers Past*, 22 November.
 
 ---
 
-See also: [Darwinism](/positioning/subjects/d/darwinism/)
+See also: [Darwinism: after the synthesis](/positioning/subjects/d/darwinism/after-the-synthesis/)

@@ -1,65 +1,73 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-23
 title: "Francis Galton (1822–1911)"
-description: "Francis Galton, British polymath, coined the word 'eugenics' and developed regression to the mean and correlation to measure human heredity."
+description: "Francis Galton, measurer of human differences: inherited talent, nature and nurture, regression, correlation, eugenics, and his critics."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Galton
 
 # Francis Galton (1822–1911)
 
-Francis Galton, the polymath — explorer, meteorologist, statistician, psychometrician — who coined the word "eugenics", was born on 16 February 1822 near Sparkbrook, Birmingham, into a prosperous Quaker family. He was a half-cousin of [Charles Darwin](/positioning/persons/d/darwin/) — they shared the grandfather [Erasmus Darwin](https://en.wikipedia.org/wiki/Erasmus_Darwin). Galton was a child prodigy by his family's account; he could read by two and a half. He studied medicine at Birmingham General Hospital and King's College London, then mathematics at Trinity College, Cambridge — he sat the Tripos but did not take honours, suffering a breakdown during the examination period.
-
-After his father's death in 1844 left him financially independent, Galton travelled extensively. His expedition to South West Africa (present-day Namibia) in 1850–52 earned him the Royal Geographical Society's gold medal. He published [*The Art of Travel*](#galton-1855) (1855), a practical guide for explorers that went through multiple editions. His meteorological work in the 1860s included the discovery of the anticyclone and the first published weather maps.
-
-The turn to heredity came after reading [Darwin](#darwin-1859)'s *On the Origin of Species* (1859). Galton's [*Hereditary Genius*](#galton-1869) (1869) was the first systematic attempt to demonstrate that human abilities — intellectual, physical, and temperamental — are inherited. The book assembled family pedigrees of judges, statesmen, scientists, poets, musicians, and athletes, arguing that eminence runs in families at rates far exceeding chance. The methodology was crude by later standards, and the conflation of inherited ability with social advantage was not adequately addressed — but the book opened the question of heredity in human populations as a scientific rather than purely speculative one. Eminence runs in families — but so does wealth, education, social connection, and opportunity. Galton's pedigree method cannot separate the heritable component from the environmental component, because the two are confounded in exactly the cases he studied (eminent families provide both genes and environments).
-
-Galton became a Fellow of the Royal Society in 1860. He endowed the Galton Laboratory for National Eugenics at University College London, which became the institutional home of British eugenics and later of population genetics under [Karl Pearson](/positioning/persons/p/pearson/) and [R. A. Fisher](/positioning/persons/f/fisher/). He was knighted in 1909. He died on 17 January 1911 in Haslemere, Surrey.
+[Francis Galton](https://mathshistory.st-andrews.ac.uk/DSB/Galton.pdf), who made human differences a matter of measurement, was born in Birmingham in 1822. [Charles Darwin](/positioning/persons/d/darwin/) was his cousin. He began to study medicine and took a degree at Cambridge. When his father died he was rich enough to do as he liked, and never held a post. He travelled in the south-west of Africa and wrote on the weather. Darwin's *Origin* opened a new world to him, and from then on his subject was heredity. He died in 1911.
 
 ---
 
-## Statistical innovations
+## What we are born with
 
-Galton's statistical work was motivated by the heredity question — how to measure variation, determine its heritability, and predict its transmission — but the tools he developed have far outlived the programme that produced them.
+**Famous families.** Judges, poets and generals often have gifted relatives. Galton counted them in [*Hereditary Genius*](#galton-1869) (1869), and found far more than chance would give. So talent is inherited, he concluded, as the shape of the body is. But a judge's son also has a judge for a father, who can open doors. Galton saw this. For a comparison he took the popes, who often gave a nephew the help that others give a son. The nephews had the same help, but less of the blood. Fewer of them became great.
 
-**Regression to the mean.** Galton discovered the phenomenon while studying the heights of parents and their adult children. Tall parents tend to have children who are tall but less extreme than themselves; short parents tend to have children who are short but less extreme. [Galton](#galton-1886) initially called this "regression towards mediocrity" — a name that reflected his eugenic anxiety (the gifted regress toward the average). The phenomenon is now understood as a general statistical effect, not a biological law: it arises whenever two variables are imperfectly correlated.
+**Nature and nurture.** The botanist [Alphonse de Candolle](https://en.wikipedia.org/wiki/Alphonse_Pyramus_de_Candolle) answered that surroundings count for much. In his reply of [1874](#galton-1874) Galton found the pair of words that is still used. *Nature* is what one brings into the world. *Nurture* is everything that works on one afterwards. Neither is enough by itself.
 
-**Correlation.** Galton developed the concept of correlation — the degree to which two variables covary — and the graphical methods for visualising it (the bivariate scatter plot, the elliptical contours of the normal distribution). [Karl Pearson](#pearson-1896) formalised Galton's intuition into the product-moment correlation coefficient (r), which remains the standard measure. Galton's insight was that heredity could be studied statistically, without knowing the mechanism of inheritance — a commitment to the phenotypic level that put the biometric school in eventual tension with the Mendelians.
+How can one tell them apart? He thought of twins. Some are very much alike at birth. Do they grow apart if they live differently? Others are unlike. Do they grow alike if they are brought up together? He sent printed questions to twins and their near relations. Nature, he [concluded](#galton-1883), is far stronger than nurture. He adds a limit: as long as the differences in nurture are no greater than one finds among people of the same class in the same country.
 
-**The biometric programme.** Galton and Pearson developed the biometric approach: study heredity through the statistical relationships among measurable traits in populations, without assuming a particular mechanism of inheritance. This was a productive research programme, but it put them in conflict with the Mendelians ([William Bateson](/positioning/persons/b/bateson-w/) and others), who argued that heredity operates through discrete factors. The conflict was resolved — mathematically — by [Fisher](#fisher-1918) in "The Correlation Between Relatives on the Supposition of Mendelian Inheritance" (1918), which showed that continuous variation is compatible with Mendelian genetics when many genes of small effect are involved. [*Natural Inheritance*](#galton-1889) (1889) carries regression, the law of ancestral heredity, and the biometric programme.
+---
 
-**Other innovations.** Galton developed fingerprint identification as a method of personal identification (his 1892 book [*Finger Prints*](#galton-1892) established the classification system), the questionnaire as a research instrument, composite photography (superimposing multiple photographic exposures to create an "average" face), and the Galton board (a physical device demonstrating the normal distribution). [*Inquiries into Human Faculty and Its Development*](#galton-1883) (1883) carries composite photography and anthropometric methods.
+## The use of differences
+
+**Mountains and lakes.** Measure the height of a thousand men. Most are near the middle, few are very tall or very short, and the numbers fall away on both sides in the shape of a bell. Astronomers used this curve to get rid of errors. They wanted the one true value. Galton wanted the differences themselves. Those who care only for averages, he [wrote](#galton-1889), are like the man from the flat part of England who had been to Switzerland. If one threw the mountains into the lakes, the man said, one would be rid of two nuisances at once.
+
+He had a box built with rows of pins. Small shot is poured in at the top, and each pin throws it to the left or to the right. At the bottom the shot lies in the shape of the bell. Out of many small accidents comes an order.
+
+**Back to the middle.** Tall fathers have tall sons. But the sons are, on the average, less tall than the fathers, and the sons of short men are less short. They stand about a third as far from the middle ([*Natural Inheritance*](#galton-1889), 1889). He had found the same in sweet peas. He called it *regression*. How does it come about? A child, he thought, inherits from its parents and also from all who came before them. These were a mixed crowd, and on the average they stood at the middle. So something exceptional is thinned out, as wine is with water. It is fair, he says: the bad is taxed as the good is. *Mediocrity*, his word for the middle, was no insult.
+
+**Going together.** A person with long arms mostly has long legs. It is not so always. There is a tie, and it may be closer or looser. In [1888](#galton-1888) he showed that one number can say how close it is. He called this *co-relation*. It comes about, he says, where two things have some of their causes in common. [Karl Pearson](/positioning/persons/p/pearson/) gave it the [formula](#pearson-1896) that is used today.
+
+**Fingers.** The ridges on our fingertips stay the same through life and differ from one person to the next, and they can be sorted, so that one can look them up. He showed this in [1892](#galton-1892). Others had used fingerprints before him.
 
 ---
 
 ## Eugenics
 
-Galton coined the term in [*Inquiries into Human Faculty and Its Development*](#galton-1883) (1883), and later defined eugenics as "the science which deals with all influences that improve the inborn qualities of a race; also with those that develop them to the utmost advantage" ([*Essays in Eugenics*](#galton-1909), 1909, p. 35). He distinguished positive eugenics (encouraging reproduction among the "fit") from negative eugenics (discouraging reproduction among the "unfit"), though he emphasised the positive form.
+In 1883 he made up a word, from the Greek for *well born*. In [1904](#galton-1904) he said what he meant: *eugenics* is the science of all influences that improve the inborn qualities of a race. "What Nature does blindly, slowly, and ruthlessly, man may do providently, quickly, and kindly." People of good stock should have more children, and others fewer. In 1901 he thought the first much more important. In 1908 he called the second more pressing ([*Essays in Eugenics*](#galton-1909)). He also said that too little was known yet for making laws, except in extreme cases. What came of it is told under [social Darwinism](/positioning/subjects/d/darwinism/social-darwinism/).
 
-The programme rested on two claims: that human traits (including intelligence, temperament, and moral character) are substantially heritable, and that selective breeding can improve the quality of the population over generations. Galton's [*Hereditary Genius*](#galton-1869) (1869) and [*Natural Inheritance*](#galton-1889) (1889) provided the empirical case; the Eugenics Education Society (founded 1907, with Galton's support) provided the institutional apparatus.
+---
 
-The eugenics movement grew after Galton's death into a programme with broad institutional support — in Britain, the United States, Scandinavia, and elsewhere. The American programme included compulsory sterilisation laws in many states (upheld by the Supreme Court in *Buck v. Bell*, 1927); the catastrophic culmination came in Nazi Germany, where eugenic ideology was integrated into state policy as racial hygiene. The criteria of "fitness" and "unfitness" tracked existing social hierarchies — race, class, disability. The post-war reckoning with eugenics was slow and uneven — the underlying attitudes persisted longer than the label — and the field's reckoning with this history is ongoing.
+## Critics
 
-Galton himself did not live to see the worst consequences. But the logic of the programme — that the state should intervene in reproduction to improve the population — was present from the start, and the slide from voluntary encouragement to coercive sterilisation was not an aberration but a consequence of the programme's internal logic: if the goal is population improvement and voluntary measures prove insufficient, the pressure toward compulsion follows.
+**Cooley.** Someone sows a bag of mixed seed over uneven ground. By the harvest you cannot tell what was in the bag, for the soil has had a part in it. The sociologist [Charles Horton Cooley](#cooley-1897) (1897) grants that genius may be inherited. He denies that fame shows it. All the writers that Galton counts had learnt to read as boys and had some good books. Of those who had not, we hear nothing.
 
-The programme was inseparable from his statistical innovations: regression to the mean, correlation, and the biometric approach to heredity were developed in the service of measuring human variation, ranking it, and determining which traits were heritable enough to be selected for. Galton's career demonstrates how technical innovation and ideological commitment can be mutually constitutive — the statistics were not neutral tools later misapplied; they were built for the eugenic question from the start.
+**The soil or the seed.** When Galton gave his paper in 1904, the physician Robert Hutchison said that there was not much wrong with the children who are born. One should better the homes they grow up in. L. T. Hobhouse said that stock was still very largely unknown. Much of what had been said, [answered](#galton-1904) Galton, might have been said forty years ago, before heredity was measured. And one baby differs from another by nature, as dogs and horses do.
+
+**Did it shape the mathematics?** The statistics that he began are used everywhere. For the sociologist [Donald MacKenzie](#mackenzie-1981) (1981) eugenics was not only the reason why he did this work. It entered into what the methods are. The geneticist [A. W. F. Edwards](#edwards-1981) (1981), who quotes him, was not convinced. It shows only that Galton thought like Galton, he says.
 
 ---
 
 ## References
 
-- <span id="darwin-1859"></span>**[Darwin, Charles](/positioning/persons/d/darwin/)** (1859). [*On the Origin of Species by Means of Natural Selection, or the Preservation of Favoured Races in the Struggle for Life*](https://darwin-online.org.uk/content/frameset?itemID=F373&viewtype=text&pageseq=1). London: John Murray.
-- <span id="fisher-1918"></span>**[Fisher, R. A.](/positioning/persons/f/fisher/)** (1918). [The correlation between relatives on the supposition of Mendelian inheritance](https://doi.org/10.1017/S0080456800012163). *Transactions of the Royal Society of Edinburgh* 52(2): 399–433.
-- <span id="galton-1855"></span>**Galton, Francis** (1855). [*The Art of Travel; or, Shifts and Contrivances Available in Wild Countries*](https://archive.org/details/arttravelorshif02galtgoog). London: John Murray.
+- <span id="cooley-1897"></span>**[Cooley, Charles Horton](https://en.wikipedia.org/wiki/Charles_Cooley)** (1897). [Genius, fame and the comparison of races](https://archive.org/details/jstor-1009668). *Annals of the American Academy of Political and Social Science* 9: 317–358.
+- <span id="edwards-1981"></span>**[Edwards, A. W. F.](https://en.wikipedia.org/wiki/A._W._F._Edwards)** (1981). [Hereditary genius](https://www.lrb.co.uk/v03/n14/awf-edwards/hereditary-genius). *London Review of Books* 3(14), 6 August 1981.
 - <span id="galton-1869"></span>**Galton, Francis** (1869). [*Hereditary Genius: An Inquiry into Its Laws and Consequences*](https://archive.org/details/hereditarygenius1869galt). London: Macmillan.
+- <span id="galton-1874"></span>**Galton, Francis** (1874). [*English Men of Science: Their Nature and Nurture*](https://archive.org/details/cu31924031010535). London: Macmillan.
 - <span id="galton-1883"></span>**Galton, Francis** (1883). [*Inquiries into Human Faculty and Its Development*](https://archive.org/details/cu31924028925332). London: Macmillan.
-- <span id="galton-1886"></span>**Galton, Francis** (1886). [Regression towards mediocrity in hereditary stature](https://doi.org/10.2307/2841583). *Journal of the Anthropological Institute of Great Britain and Ireland* 15: 246–263.
+- <span id="galton-1888"></span>**Galton, Francis** (1888). [Co-relations and their measurement, chiefly from anthropometric data](https://archive.org/details/philtrans08024445). *Proceedings of the Royal Society of London* 45: 135–145.
 - <span id="galton-1889"></span>**Galton, Francis** (1889). [*Natural Inheritance*](https://archive.org/details/naturalinheritan00galt_0). London: Macmillan.
 - <span id="galton-1892"></span>**Galton, Francis** (1892). [*Finger Prints*](https://archive.org/details/b20444163). London: Macmillan.
+- <span id="galton-1904"></span>**Galton, Francis** (1904). Eugenics: its definition, scope and aims. With discussion, in [*Sociological Papers* 1904](https://archive.org/details/sociologicalpape01sociiala). London: Macmillan, 1905. Quoted from [*Essays in Eugenics*](#galton-1909), 35–43.
 - <span id="galton-1909"></span>**Galton, Francis** (1909). [*Essays in Eugenics*](https://archive.org/details/essaysineugenics00galt). London: Eugenics Education Society.
+- <span id="mackenzie-1981"></span>**[MacKenzie, Donald A.](https://en.wikipedia.org/wiki/Donald_Angus_MacKenzie)** (1981). *Statistics in Britain 1865–1930: The Social Construction of Scientific Knowledge*. Edinburgh: Edinburgh University Press.
 - <span id="pearson-1896"></span>**[Pearson, Karl](/positioning/persons/p/pearson/)** (1896). [Mathematical contributions to the theory of evolution. III. Regression, heredity, and panmixia](https://doi.org/10.1098/rsta.1896.0007). *Philosophical Transactions of the Royal Society of London, Series A* 187: 253–318.
 
 ---
 
-See also: [Darwinism](/positioning/subjects/d/darwinism/) · [Social Darwinism](/positioning/subjects/d/darwinism/social-darwinism/)
+See also: [Integration with genetics](/positioning/subjects/d/darwinism/integration-with-genetics/)
