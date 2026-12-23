@@ -120,6 +120,6 @@ Added 2026-12-05.
 
 - The post: Jules's to write, when and if.
 - 2.4 (a human problem, not AI): a turn in this post or a post of its own; may be split out when the post is dealt with.
-- Where the corridor is worked out: Cognition continued, the AI strand, or a seed-side piece. Jules's call.
+- Where the corridor is worked out: the AI strand, or a seed-side piece. Jules's call.
 - Widen life or uncouple cognition from alive: which SPLectrum leans on.
 - A research round on the field's corridor (basal cognition, information thermodynamics, free-energy principle, minimal cognition) before anything backs a page.

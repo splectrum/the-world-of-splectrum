@@ -304,7 +304,7 @@ Options, not decisions. No page by default.
 
 **Option C: the resonance side.** The philosophical strand (use, inference, operation, exemplar, derivation pattern) is material for a piece in one of the affinity rings on language; every thinker in it except Bridgman and Gentzen already has a page.
 
-**Person pages to discuss, not assumed.** Heaviside has the strongest case: a principal of one of the four cases, with quotable primary text, currently an external link on the Maxwell page. Feynman and Poincaré are important on their own account. Iverson is already carried by a subject. Bridgman would come with operationalism if that became a subject. The machine-learning authors are better kept external.
+**Person pages.** Heaviside, Feynman and Poincaré have pages. Iverson is already carried by a subject. Bridgman would come with operationalism if that became a subject. The machine-learning authors are better kept external.
 
 **Before any page states the following, the source must be opened:** Kaiser on how the diagrams spread; Born's own account; Iverson's wording; all cognitive-science figures (59% and 23%, 15 and 3, 64 studies); conference venues not stated on the arXiv page. Grokking and the DreamCoder mechanism are opened (section 1 and 2); a page should quote the papers' own limits with them.
 

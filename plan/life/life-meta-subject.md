@@ -1,10 +1,10 @@
 # Life as a meta subject — working document
 
-*Opened 2026-10-07; gathered into the meaningful-information document 2026-10-11; lifted back out as its own document 2026-10-12. Section numbers kept from the gathering document.*
+*Opened 2026-10-07. Section numbers kept from an earlier gathering document.*
 
 ## How to read this document
 
-Same provenance marks as the meta-subject working documents.
+Provenance marks:
 
 - **[A]** — the author's claim or decision, verbatim or near-verbatim.
 - **[C]** — material or a formulation supplied by Claude in discussion. Where marked *checked*, it was read at source or confirmed in this session; otherwise it was recalled from memory. **Verify unchecked items before using them on any page.**
@@ -14,13 +14,11 @@ Same provenance marks as the meta-subject working documents.
 
 ## 6. Life as a meta subject
 
-*Opened 2026-10-07 as a working document of its own (from the handoff of that session); gathered here 2026-10-11. Same shape as the language and vocabularies documents.*
-
 ### 6.1 Aim
 
 To work out how a neutral meta subject (keyword doorway) for **life** should be shaped: the field's material on what life is, including the field's own stretches of "living" beyond the cellular case, gathered and organised so the diversity becomes visible, in the field's voice, with SPLectrum-inspired categorisation. Origin of life is one part of it.
 
-**Where it stands (2026-12-21).** Built 2026-11-07: the landing `/positioning/subjects/l/life/` (the word across its homes, with pointers to existing pages) and its first page, *Definitions of life* (one sense of the word, sorted by what each definition goes by, with those who decline and the questions across the families, "how far the word reaches" among them). The post *Life, Alive or What?* (2026-11-08) is out. Next: which homes get pages and which persons are discussed (`homes-of-life-research.md`), then origin of life as its own subsection (§ 6.9a).
+**Where it stands (2026-12-23).** Built 2026-11-07: the landing `/positioning/subjects/l/life/` (the word across its homes, with pointers to existing pages) and its first page, *Definitions of life* (one sense of the word, sorted by what each definition goes by, with those who decline and the questions across the families, "how far the word reaches" among them). The post *Life, Alive or What?* (2026-11-08) is out. Since then: the coverage report (`life-coverage.md`, 2026-12-22) with its improvement plan (below) and the backing check (§ 6.9, 2026-12-23). Next: which homes get pages and which persons are discussed (`homes-of-life-research.md`), then origin of life as its own subsection (§ 6.9a).
 
 ### 6.3 The author's suspicion
 
@@ -48,7 +46,7 @@ To work out how a neutral meta subject (keyword doorway) for **life** should be 
 
 - **Meta subject** (neutral, SPLectrum-inspired categorisation): the field's material and the field's own stretches of the word, each reported with its critics.
 - **Wider landscape** (SPLectrum-coloured report): "life of a different nature, not the lego-blocks version" — SPLectrum's interpretation of the neutral material. The author's suspicion lives here, not on the doorway.
-- **Reality** (theory): self-sustaining differentiations against a specific other; the aliveness sketch; being implies becoming. If the suspicion hardens into theory, that part moves here.
+- **Reality** (theory): self-sustaining differentiations against a specific other; being implies becoming. If the suspicion hardens into theory, that part moves here.
 
 ### 6.7 What needs care
 
@@ -61,7 +59,7 @@ To work out how a neutral meta subject (keyword doorway) for **life** should be 
 - **Evolution core** (`plan/evolution-follow-on/evolution-follow-on.md`, "Concepts in motion"): "life" may itself be a concept in motion — same name, content drifting from substrate to organisation to information. Whether that becomes a discontinuity (a new landscape where minerals and the technosphere count) is the core's question, with life as the case.
 - **Evolution of evolution.** At the origin, the means of evolving themselves arise (Calvin's selection inside chemistry, Eigen) — the clearest case of "the algorithm is not exempt".
 - **Agency sketch.** "Direction embedded in the landscape" fits the mineral–life coupling — the landscape changes because of what walks it.
-- **Sequencing decision of 2026-10-05** (in git history on the old repository, not in the current plan): the evolution posts are parked until the origin-of-life work, combined with Hazen's mineral evolution and tied to language as the medium, creates a contrast situation. Two post candidates were flagged 2026-09-06 with backing live: *Origin of life — assembly theory* and *Origin of life — Robert Hazen, the living earth*. These could go first while the life doorway matures.
+- **Sequencing decision of 2026-10-05:** the evolution posts are parked until the origin-of-life work, combined with Hazen's mineral evolution and tied to language as the medium, creates a contrast situation. Two post candidates were flagged 2026-09-06 with backing live: *Origin of life — assembly theory* and *Origin of life — Robert Hazen, the living earth*. These could go first while the life doorway matures.
 
 ### 6.9 Backing check (site state, 2026-12-23)
 
@@ -96,15 +94,13 @@ Each step names the page or subsection and what it would hold. The order runs fr
 - **Life made:** complex adaptive systems, Langton, Bedau and von Neumann; Levin's xenobots.
 - **Other traditions:** rebirth on the Buddhists page.
 
-Housekeeping in the same move: mark homes note B2 ("no Henry page") as stale in `plan/life/homes-of-life-research.md`.
-
 **Step 2: one line on *Definitions of life*.** Add a pointer from its scope sentence to the hub's lived senses, so that a reader who arrives there finds them.
 
 **Step 3 (use side): "The life lived" page under the life subject.** Lebensphilosophie as a movement (Nietzsche, Dilthey, Bergson, Simmel). The two phenomenologies of life side by side: Henry's affective life, and the line from Jonas through Merleau-Ponty to Thompson's continuity of life and mind, with Barbaras's and Wheeler's doubts. Life against death: being-toward-death, natality, conatus. Persons stay person-scoped; the page carries the tradition.
 
 **Step 4 (use side): "Meaning in life and ways of living" page.** The SEP's families (supernaturalist, subjectivist, objectivist, hybrid, nihilist) and the *in*/*of* distinction. The African vital-force and communal theories, linked to ubuntu and Tempels. Philosophy as a way of life (Hadot). Eudaimonia. *Buen vivir* and *yangsheng* as ways of living in other traditions.
 
-**Step 5 (use side): "The living world" page, the plan's B7 "Life and value" home.** Biosphere history (Suess, Vernadsky). Gaia, its teleology charge, and Gaia 2.0 with the Anthropocene. Then the value positions in the field's own words: biocentrism, land ethic, deep ecology, reverence for life. This takes Gaia out of the boundary-case slot on *Definitions*, which then points here.
+**Step 5 (use side): "The living world" page, the homes note's A3 home.** Biosphere history (Suess, Vernadsky). Gaia, its teleology charge, and Gaia 2.0 with the Anthropocene. Then the value positions in the field's own words: biocentrism, land ethic, deep ecology, reverence for life. This takes Gaia out of the boundary-case slot on *Definitions*, which then points here.
 
 **Step 6 (use side): "Life in other traditions" page.** Breath, blood, water, rebirth and eternal life, arranged by tradition as the *Encyclopedia of Religion* arranges them. *Sheng* and *yangsheng*, *prāṇa* and *jīva*, vital force. This is also the material that § 6.9a's broad origin subsection draws on.
 

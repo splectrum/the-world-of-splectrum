@@ -80,7 +80,7 @@ The book has six chapters. Each began as a lecture, given between 2009 and 2012.
 - "Our questions are ours" reads like P1, where a language's reach is bounded by its relations.
 - Symbiosis against capture (pp. 73–74) reads like the 05-08 post's "interrelational does not imply hierarchy, imposition from the outside inwards".
 - "Relaying… always 'adding to'" (p. 128) reads like creation at the overlap (P4) and the growing web (P5). It is also anti-representational: "adding to", not "reflecting on".
-- "There is no representative of the cosmos as such" (p. 153) reads like the A3 decision: no language sits above the others.
+- "There is no representative of the cosmos as such" (p. 153) reads like the site's decision that no language sits above the others.
 
 **Reliability is situated.** [S] This is the book's strongest single idea for SPLectrum.
 - A result is reliable where it was made, and it is exposed to the objections of the people concerned there (p. 117).
@@ -196,10 +196,6 @@ These are shared tools and practices, not oversight.
 
 ## 5. What the site holds now
 
-- **The Stengers person page** (lastmod 2026-05-18) gives the book one line: "sciences slowed down enough to take their entanglements with the world seriously, against the competitive metrics of fast science". [S] That misplaces the target.
-  - Fast science is Liebig's nineteenth-century model (pp. 112–113). The metrics belong to the knowledge economy, which is a later capture.
-  - Stengers rejects the Slow Science Manifesto's "back to the Golden Age" (p. 98).
-  - Slow science "is not about scientists taking full account of the messy complications of the world" but about "collective awareness of the particularity and selective character of their own thought-style" (p. 100).
 - **The Cosmopolitics subject** has none of this book's apparatus:
   - the amalgam and its dissolving;
   - symbiosis and capture;
@@ -209,7 +205,6 @@ These are shared tools and practices, not oversight.
   - experts, diplomats and witnesses;
   - the cosmos as equalising operator.
 - **Post 08-28 ("Practices Without a Referee")** names fast science and infernal alternatives in its closing paragraph.
-- **No pages for Fleck or Haraway.** Haraway is linked externally.
 
 ## 6. What the document is for
 
@@ -230,5 +225,4 @@ Reference-library side effects, separate and minor:
 ## 7. Open
 
 - Which of the positions in section 6 to develop further, and where they would be expressed.
-- Fleck and Haraway pages: a collaborative call, if they come up.
 - [U] Fleck's "Zur Krise der 'Wirklichkeit'" (1929) is quoted only via Fehr (2012). If it is used, open Fehr or Fleck.

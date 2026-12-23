@@ -27,10 +27,10 @@ A grep of `docs/` (excluding `_site/`) on 2026-12-22 gives a clear picture. **Al
 - Process and emergence: Alexander (space-time as the stuff of the world; the page says Broad took the growing block from him); Whitehead; Heraclitus.
 - Other pages with a seam: Piaget (the categories, time among them, constructed in development); Reid (named by the SEP as a cinematic theorist, though his page does not cover time); Nishida and Nāgārjuna; the Japanese Buddhism page (Dōgen, but not *uji*).
 
-The plan's §4 list of "persons present" (eight names) understates this by about twenty.
+The plan's §4 list of "persons present" understates this by about twenty.
 
 **The empty regions are just as clear in the counts:**
-- Passage and tense: "McTaggart" appears once, biographically, on the Broad page. "A-series"/"A-theory" and "eternalism" return zero hits. "Growing block" appears once (Alexander) and "moving spotlight" never. The Broad page does not mention his own growing block, his moving spotlight, or absolute becoming.
+- Passage and tense: McTaggart has a person page. "A-series"/"A-theory" and "eternalism" return zero hits. "Growing block" appears once (Alexander) and "moving spotlight" never. The Broad page does not mention his own growing block, his moving spotlight, or absolute becoming.
 - Relativity and timeless physics: "Minkowski" and "Barbour" return zero hits. "Block universe" appears in four files, always in passing.
 - Lived and studied time: "specious present", "circadian", "chronobiology" and "kalpa" return zero hits. "Calendar" appears in two incidental files.
 - Society: Zerubavel returns zero hits. The only "Elias" on the site is the late-antique Neoplatonist.
@@ -57,15 +57,15 @@ The ranking weighs field weight, the owner's lived-first guidance, the seam on t
 
 | Rank | Gap | Field weight | Seam on the site |
 |---|---|---|---|
-| 1 | **The lived present as a gathered treatment**: specious present, the three models, Augustine | A full SEP entry; Callender handbook part; IEP §2 | Husserl, Bergson, Heidegger, James, Ricoeur, Reid; "specious present" zero hits; Augustine named on 14 files with no page |
+| 1 | **The lived present as a gathered treatment**: specious present, the three models, Augustine | A full SEP entry; Callender handbook part; IEP §2 | Husserl, Bergson, Heidegger, James, Ricoeur, Reid; "specious present" zero hits; Augustine (person page) |
 | 2 | **The time of societies**: social time, clocks and calendars, time-discipline (Durkheim, Hubert and Mauss, Elias, Zerubavel, E. P. Thompson) | A sociological subfield with its own surveys | Mumford, Durkheim, *Historical Time*; "calendar" incidental only |
 | 3 | **Time not at the root**: frozen formalism, Barbour, thermal time, against Smolin | Isham and Kuchař reviews; Anderson's eight facets; Rovelli's book | Rovelli and Smolin pages; Wheeler and DeWitt; Barbour zero hits |
 | 4 | **Passage and tense**: McTaggart, A/B, presentism, eternalism, growing block, moving spotlight | Core of SEP Time and Savitt | Broad and Alexander pages; **owned by the being-and-becoming doorway**, so a summary here |
 | 5 | **No universal now**: relativity of simultaneity, Minkowski, the block, minimalist becoming | Savitt §3; SEP Time §11 | Einstein, Penrose, Bergson's exchange; Minkowski zero hits |
 | 6 | **The living clock**: rhythms by period, entrainment, the 2017 Nobel clock | A field with its own founding symposium and a Nobel | None ("circadian" zero hits); the life meta subject is a neighbour |
-| 7 | **Time in the traditions**: *uji*, momentariness, cycles, the Hopi caution | SEP Time §13; SEP Japanese Zen §7.3 | Nishida, Nāgārjuna, Zhuangzi, the Japan pages; Whorf on the candidates list |
+| 7 | **Time in the traditions**: *uji*, momentariness, cycles, the Hopi caution | SEP Time §13; SEP Japanese Zen §7.3 | Nishida, Nāgārjuna, Zhuangzi, the Japan pages; Whorf (person page) |
 | 8 | **The timing mind**: perception against estimation, the internal clock, attention and memory | Block and Grondin; Buhusi and Meck | Tulving (mental time travel); Piaget |
-| 9 | **The earth's time**: Hutton, Playfair, the arrow and the cycle | A standard chapter in the history of geology | Lyell, Gould, *Deep Time and Evolution*; Hutton absent |
+| 9 | **The earth's time**: Hutton, Playfair, the arrow and the cycle | A standard chapter in the history of geology | Lyell, Gould, *Deep Time and Evolution*; Hutton (person page) |
 | 10 | **Stage or relations**: absolute against relational time | SEP Time §2 | Newton, Leibniz and Mach pages |
 | 11 | **Engineering and economics**: Lamport's logical time, time preference and discounting | Not researched this round | Kleppmann page, the DSL page; plan §3 only |
 
@@ -143,7 +143,7 @@ The ideas come first, and the models stay light. Check the boundary with the lif
 - Time not at the root: Wheeler–DeWitt and the frozen formalism, Barbour's Platonia and time capsules, Connes and Rovelli's thermal time, Rovelli's "Forget time", and Smolin's time reborn as the other pole.
 This takes the problem of time off Rovelli's page alone. Note Pauli's parameter-not-operator point. Keep the §7 caution on physics sortings.
 
-**Step 10 (light): the passage-and-tense summary.** A short paragraph on the doorway with a cross-link: McTaggart's A and B, the three ontologies, the moving spotlight. The full treatment goes on being and becoming. If being and becoming is built later, this paragraph points to its plan until then.
+**Step 10 (light): the passage-and-tense summary.** A short paragraph on the doorway with a cross-link: McTaggart's A and B, the three ontologies, the moving spotlight. The full treatment goes on being and becoming. If being and becoming is built later, the paragraph says nothing of it until the page exists.
 
 **Step 11 (light): "Time under other names" page, if rule 5 confirms it.** Temporality and *Zeitlichkeit*, durée and *longue durée*, timing, circadian and rhythm, deep time, chronology and calendar, tense, each pointing to its home.
 
@@ -151,22 +151,19 @@ This takes the problem of time off Rovelli's page alone. Note Pauli's parameter-
 
 ## Strong person candidates
 
-Existing person pages were checked with `ls docs/positioning/persons/*/` and the page titles (2026-12-22). Names marked **[listed]** are already in `plan/person-housekeeping/candidates.md`. Who earns a page is a collaborative call on importance; this list admits no one.
+Existing person pages were checked with `ls docs/positioning/persons/*/` and the page titles (2026-12-22). Names marked **[listed]** are already in `plan/person-housekeeping/candidates.md`. Who earns a page is a collaborative call on importance; this list admits no one. Augustine, McTaggart, Hutton, Huw Price (`price-h`), Gödel, Parmenides and Whorf, whom the steps lean on, have pages.
 
 **Slug clashes:**
-- `price` is George Price, so Huw Price needs `price-h`.
+- `price` is George Price; Huw Price's page is `price-h`.
 - `stein` is Edith Stein, so Howard Stein needs `stein-h`.
 - `arthur` is W. Brian Arthur, so Richard T. W. Arthur needs `arthur-r`.
-- `james` is William James; James Hutton takes `hutton`, but watch mislinks.
+- `james` is William James; James Hutton's page is `hutton`; watch mislinks.
 - `kelly` is George Kelly, so Sean Kelly needs `kelly-s`. The candidates list already reserves `kelly-gm` for Max Kelly.
 - There is no `elias` page, but the site's only Elias is the Neoplatonist, so Norbert Elias needs `elias-n`.
 - There is no `thompson` page, but Evan Thompson is listed from the life check, so E. P. Thompson needs `thompson-ep`.
 - There is no `minkowski` page, but Hermann (spacetime) and Eugène (*Le temps vécu*) can both come up in this doorway, so use `minkowski-h` and `minkowski-e`.
 
 **First tier:**
-- **Augustine** (steps 4, 2) **[listed, strong]**: "what then is time?" and duration measured in memory. He is pivotal for experience and for history, and is named on 14 site files.
-- **J. M. E. McTaggart** (step 10; mainly the being-and-becoming doorway) **[listed, time]**: the A and B series and the argument for the unreality of time, the centre of SEP Time and of Savitt.
-- **James Hutton** (step 6) **[listed, time]**: deep time's founder. Lyell has a page and Hutton does not.
 - **Julian Barbour** (step 9) **[listed, weak]**: the principal of timeless physics, with zero site hits. Without him, "time not at the root" is Rovelli alone. The research argues for promoting him to strong.
 - **Norbert Elias** (step 5): time as social synthesis, "timing" as a verb. Not listed.
 - **E. P. Thompson** (step 5): time-discipline and industrial capitalism, the classic of social time. Not listed.
@@ -174,10 +171,8 @@ Existing person pages were checked with `ls docs/positioning/persons/*/` and the
 
 **Second tier:**
 - **Fernand Braudel** (step 5): the *longue durée*, central on *Historical Time* and linked out. Not listed.
-- **Huw Price** (step 9) **[listed, time]**: the temporal double standard, *Time's Arrow and Archimedes' Point*, perspectivalism. Already named on the thermodynamics pages.
 - **A. N. Prior** (step 10; being and becoming): temporal logic and tense realism. Not listed. The slug `prior` is free.
 - **Hermann Minkowski** (step 9): the spacetime geometry of 1908, with zero site hits. Not listed.
-- **Kurt Gödel** (step 9) **[listed, strong]**: the 1949 argument against an objective lapse of time. He is already strong for *Mathematics as language*, and time adds a second home.
 - **Dōgen** (steps 3, 7): *uji*, being-time. Already on the Japanese Buddhism page. Not listed.
 
 **Third tier:** these become strong only if their step is built.
@@ -188,5 +183,3 @@ Existing person pages were checked with `ls docs/positioning/persons/*/` and the
 - Eviatar Zerubavel (step 5).
 - Eugène Minkowski (step 4; lived time; unresearched).
 - Leslie Lamport (step 12; parked).
-- **Parmenides** **[listed, being and becoming]** stays with that doorway.
-- **Benjamin Lee Whorf** **[listed, strong]** comes into step 7 only through the Hopi controversy.

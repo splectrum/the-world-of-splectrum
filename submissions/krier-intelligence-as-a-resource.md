@@ -38,7 +38,7 @@ Capture, 2026-12-08, from a discussion on 2026-12-05/07. Source: Sébastien Krie
 
 [C] His own limit: "Progress in continual learning will likely blur this line, and it is hard to say ex ante how much that weakens the separation" (p. 8).
 
-[S] These fit the corridor's step 1 ("the rule is designed") and its open question of where the criterion comes from. The difference: Krier concludes that a criterion set from outside makes the system a resource, not a subject; the corridor lets a system be far along in acquiring understanding while its criterion still comes from outside. His concession on continual learning is the corridor's step 3. A counterpart to place the corridor against, not a backing for it. Maturana, Varela and Deacon already have pages on the site.
+[S] These fit the corridor's step 1 ("the rule is designed") and its open question of where the criterion comes from. The difference: Krier concludes that a criterion set from outside makes the system a resource, not a subject; the corridor lets a system be far along in acquiring understanding while its criterion still comes from outside. His concession on continual learning is the corridor's step 3. A counterpart to place the corridor against, not a backing for it. Maturana and Varela already have pages on the site; Deacon has none.
 
 ### 2.3 Resonance, not order, and pluralism (`submissions/resonance-not-order.md`)
 

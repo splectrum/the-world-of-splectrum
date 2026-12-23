@@ -37,7 +37,7 @@ The sort used throughout is the doorway's: **unfolding** (a single thing or syst
 - Word test: *avatāra* is from *ava-* "down" + *tṛ* "to cross": a **descent** of a deity into a form; the term is post-Vedic, Purāṇic [C, S9]. The Bhagavad Gītā (4.7–8) gives the purpose: whenever dharma declines, "I body Myself forth … I manifest Myself from age to age" [C, S9]. In its own terms the sequence fish, tortoise, boar, man-lion, dwarf … is a series of divine descents to restore order within the yuga cycle, not a series of ascents of animal forms. The lists also vary (Buddha or Balarāma, regional substitutes) [C, S10].
 - Reception, with dates: Blavatsky, *Isis Unveiled* (1877), presented the avatars as "an allegorical presentation of Darwinian evolution" [C, S10]; Bhaktivinoda Ṭhākura (1873–80) proposed ascending complexity [C, S10]; Keshub Chunder Sen's Calcutta lecture of 1882, "That Marvellous Mystery, the Trinity": "The Hindu Avatar rises from the lowest scale of life through the fish, the tortoise, and the hog up to the perfection of humanity" [C, S10; the lecture itself not fetched]. Monier-Williams wrote that Hindus were "Darwinians centuries before the birth of Darwin" [C, S10]. J. B. S. Haldane gave it as a "rough idea" of vertebrate sequence [C, S10].
 - Critics and historians: C. Mackenzie Brown names the view "avataric evolutionism" and traces it to Western roots in colonial India, Keshub being apparently the first Indian to develop it; a second article follows N. B. Pavgee and Aurobindo [C, S11, abstracts via search; articles not opened — Wiley 403]. Meera Nanda counters that Hinduism teaches "endless cycles of creationism" [C, S10]. Some Vaiṣṇavas reject avataric evolutionism as ranking Rāma and Kṛṣṇa in a hierarchy [C, S10]; ISKCON's founder was openly anti-Darwinian [C, S12].
-- Placement: a **reception** case for "The word's travels", not a tradition's own account of evolution. No priority.
+- Placement: a **reception** case for "The word abroad", not a tradition's own account of evolution. No priority.
 
 ### Aurobindo: the evolution of consciousness
 
@@ -71,7 +71,7 @@ The sort used throughout is the doorway's: **unfolding** (a single thing or syst
 - Shao Yong's numerical world-cycle (the *yuan* of 129,600 years) is a further Song-dynasty recurrence scheme [U — memory; not checked].
 - Placement: **recurrence** of condensation and dispersal; no arrow. Not a candidate for the evolution doorway except as the Chinese background against which *tianyan* and *jinhua* were coined.
 
-### The word's arrival (summary; detail in "The word's travels")
+### The word's arrival (summary; detail in "The word abroad")
 
 Yan Fu's *Tianyan lun* (1898) rendered "evolution" as 天演; the Japanese coinage 進化 (*jinhua*) displaced it. See below.
 
@@ -153,7 +153,7 @@ Looked at properly; the result is that the leads are about **recurrence** and cr
 
 ---
 
-## 5. The word's travels
+## 5. The word abroad
 
 The cleanest finding of the round: in every language checked, the word chosen for "evolution" carried a **direction** in its own root — ascent, perfecting, advance — which the Darwinian theory does not require. The choices are facts about translators.
 

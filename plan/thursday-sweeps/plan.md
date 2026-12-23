@@ -1,14 +1,14 @@
 # Thursday 2026-12-24: the big sweeps
 
-Jules, 2026-12-21: extra usage until the free reset on Friday morning, so Thursday runs as many tasks as possible. Pilots on Tuesday morning (2026-12-22), after the language work in progress; their briefs and batch lists are written here before Thursday, so Thursday is pure execution. No scheduled jobs: Jules opens the session. Every batch gets its own cold review; commits on Jules's word.
+Jules, 2026-12-21: extra usage until the free reset on Friday morning, so Thursday runs as many tasks as possible. Briefs and batch lists are written here before Thursday, so Thursday is pure execution. No scheduled jobs: Jules opens the session. Every batch gets its own cold review; commits on Jules's word.
 
-**Where it stands (2026-12-23):** the References sweep is deployed; the 53 strong-candidate person pages and the queue cleanup of their flags are committed and pushed, not deployed; what stays open from them sits in `plan/person-housekeeping/queue.md` (the N1–N8 sections and "From the queue cleanup"). The link check (section 4) has run: its report is on the branch `link-check-2026-12-23` on GitHub, the fixes to apply. Next: the full-site review (section 5), staged; the remaining person candidates (section 7) come after it.
+**Where it stands (2026-12-23):** the References sweep is deployed; the 53 strong-candidate person pages and the queue cleanup of their flags are committed and pushed, not deployed; what stays open from them sits in `plan/person-housekeeping/queue.md` (the N1–N8 sections and "From the queue cleanup"). Next: the full-site review (section 5), staged; the remaining person candidates (section 7) come after it.
 - Deploy (Jules): the person pages and the queue cleanup wait for it; Friday after the site review is the suggested moment.
 - **Thursday starts with:** the full-site review (section 5): Run 1a (Part 0), Run 1b (Part 3), then Part 2 in phases (rings, posts, own surfaces, then subjects and persons).
 
 ## Order on the day (Jules, 2026-12-22)
 
-**Unattended** (runs without Jules, in sequence; each batch cold-reviewed). Commits (Jules, 2026-12-22, for Thursday's unattended run): each batch is committed and pushed once its cold review is clean and the fixes are applied, one commit per batch; nothing is deployed until Jules says. The full-site review at the end doubles as the sanity check of the day's commits.
+**Unattended** (runs without Jules, in sequence; each batch cold-reviewed). Commits (Jules, 2026-12-22, for Thursday's unattended run): each batch is committed and pushed once its cold review is clean and the fixes are applied, one commit per batch; nothing is deployed until Jules says.
 1. **Full-site cold review** (section 5), on the new state: staged, Run 1a (Part 0) and Run 1b (Part 3) first, then Part 2 in phases, one section per run.
 2. **New person pages** (section 7): the remaining candidates, after the review.
 
@@ -20,32 +20,19 @@ Local: everything runs in this session with background agents; rendering checked
 
 ## Models per task (Jules, 2026-12-21: more Fable, Opus as the fallback)
 
-Fable 5.2 for the judgement-heavy work, falling back to Opus 5.5 if Fable is unavailable, runs out, or a batch comes back weaker. The pilots on 2026-12-22 run one page each on Fable and on Opus, so the choice rests on what they produce on this site's rules.
+Fable 5.2 for the judgement-heavy work, falling back to Opus 5.5 if Fable is unavailable, runs out, or a batch comes back weaker.
 
 | Task | Model | Why |
 |---|---|---|
 | Housekeeping (unnecessary detail, one home per story, See also, one phrasing) | Fable 5.2 (fallback Opus) | cutting and moving text without losing backing |
 | Cold review of every batch | Fable 5.2 (fallback Opus) | a fresh reader at least as strong as the writer |
-| Link check (cloud) | Sonnet 5.5 | mostly mechanical, with a judgement whether a link lands on the right person or work |
 | Full-site cold review (cloud) | Fable 5.2 | the widest judgement of the day |
-| New person pages (strong candidates) | Fable 5.2 (fallback Opus) | a reading of a whole person in the site's person template; research note first, cold check, cold review |
+| New person pages (remaining candidates) | Fable 5.2 (fallback Opus) | a reading of a whole person in the site's person template; research note first, cold check, cold review |
 | AI research rounds (optional) | Fable 5.2 (fallback Opus) | sources, exact quotation, the map of a new field |
 
 ## 3. Housekeeping
 
-From `plan/person-housekeeping/background-plan.md` (Track A sweeps from `submissions/site-review-2026-11-23.md`; Track B person rounds from `plan/person-housekeeping/queue.md`): unnecessary detail (first targets), same story on many pages (one home each), weak See also entries, persons nothing links to. Batches: to write.
-
-## 4. Link check across the site
-
-Runs Thursday night in the cloud (Sonnet 5.5), after the day's batches are committed and pushed, so it covers their new links. Read-only on the site; one report.
-
-Brief (paste into the cloud session):
-- **Repo:** `splectrum/the-world-of-splectrum`, branch `main`, at the day's last commit. Pages are Markdown under `docs/`; the live site is https://splectrum.world. Do not edit, commit or push anything except the report file on a branch (or return it as text if pushing is not possible).
-- **Scope:** every external link in `docs/**/*.md` except `docs/_site/` and the blog posts' tweet blocks: Wikipedia, DOIs, open copies (archive.org, Wikisource, Gutenberg, university and publisher pages), the Stanford and Internet Encyclopedias. Internal links (`/positioning/...`) checked against the built site's paths or the source files.
-- **Checks per link:** status (follow redirects); for DOIs, a Crossref lookup (`api.crossref.org/works/<doi>`) — a DOI registered with the right title counts as good even when the publisher returns 403 or 202 (`process/page-structure.md`, Detailed rules); for Wikipedia, the API summary (with pauses: it rate-limits after about ten quick calls) to confirm the article is the person or work the text means, not a namesake or disambiguation page (known traps: see `plan/person-housekeeping/candidates.md` and the research notes' name-trap lists); for open copies, that the title and edition match the entry; for internal links, that the target exists.
-- **Publisher links** that block automated checks (Science, PNAS, Royal Society, Wiley, OUP, MIT Press, eLife and others) are settled here by Crossref, not by Jules in a browser (Jules, 2026-12-22).
-- **Lawful copies only** (`process/working-rules.md`): flag any link to a shadow library or a user upload of a copyrighted work.
-- **Report:** `submissions/link-check-2026-12-24.md`: a table per page of broken, redirected, wrong-target and unlawful links, each with the line, the link and a proposed fix (the replacement URL checked, or "remove link, keep text"); a short summary at the top with counts. Fixes are applied locally the next day.
+From `plan/person-housekeeping/background-plan.md` (Track A sweeps from `submissions/site-review-2026-11-23.md`; Track B person rounds from `plan/person-housekeeping/queue.md`): unnecessary detail (first targets), same story on many pages (one home each), weak See also entries. Batches: to write.
 
 ## 5. Full-site cold review
 
@@ -84,7 +71,7 @@ The AI doorway (`plan/ai/ai-meta-subject.md`): research for the landing on AI in
 
 ## 7. New person pages
 
-Still to come (Jules, 2026-12-22: the remaining persons are done later, after the link check and site review): the candidates from the other coverage and scoping checks (the groups headed "From the <subject> … check" in `plan/person-housekeeping/candidates.md`), in the priority order Jules set: those named by two or more reports first (Evan Thompson, Jablonka, Hadot, Herbert Simon), then the rest, as the reports' improvement plans need them. The brief below stands for them.
+Still to come (Jules, 2026-12-22: the remaining persons are done later, after the site review): the candidates from the other coverage and scoping checks (the strand groups in `plan/person-housekeeping/candidates.md`), in the priority order Jules set: those named by two or more reports first (Evan Thompson, Jablonka, Hadot, Herbert Simon), then the rest, as the reports' improvement plans need them. The brief below stands for them.
 
 **Brief** (pilot: Davidson, 2026-12-22, `docs/positioning/persons/d/davidson.md`; its research note with the cold check, a model of the format, is in git at 95cad7a, `submissions/davidson-research.md`):
 1. **Research note** (researcher, Fable): `submissions/<slug>-research.md`. First: grep `docs/` for the name *and* the person's main ideas, and `submissions/` and `plan/` for earlier research; list every page that names the person, what it attributes and how it links now (the ripple table). Sources: the encyclopedias (SEP, IEP) re-fetched for exact wording and for whose words a line is (encyclopedia author or thinker); primary texts only from lawful copies (`process/working-rules.md`); otherwise quotations as the encyclopedia quotes them, marked. Conflicts of dates and pages: the year the field cites, pages from Crossref or a lawful scan, the conflict recorded. Wikipedia identity checked through the API with pauses (it rate-limits after about ten quick calls); slug clashes checked against `docs/positioning/persons/` titles (see the candidates list). Ends with a page outline in the person template, entries ready to paste (checked against existing entries on the site: one work, one entry text), the ripple list, a persons-index entry, open checks.

@@ -76,10 +76,10 @@ destinations: seed ring, reality (epistemology), positioning (decoherence), post
 ## 4. Where it might live
 
 - **[S]** The process itself (stability by spreading; the asymmetry) is a statement in SPLectrum's voice. Candidates:
-  - the reality side: the epistemology pillar ("converged subjectivity as reachable objectivity") gains the process and the asymmetry; or the planned reality page on objectivity (see the objectivity capture in `scheduled-tasks.md`), which this note feeds directly;
+  - the reality side: the epistemology pillar ("converged subjectivity as reachable objectivity") gains the process and the asymmetry; or a reality page on objectivity if one is planned, which this note would feed directly;
   - the seed: P3 (shared reality as the convergent outcome) is the principle it unfolds; a seed page would state it only in the principles' vocabulary, the thinkers left to the ring;
   - the seed ring: From Arrow to Historicity carries the physics side as resonance; a later ring piece could take the whole arc (decoherence → records → shared language → "facts").
-- **[S]** Decoherence on the positioning side: a subject page `/positioning/subjects/d/decoherence/` (what it is; Zeh 1970, Zurek, Joos–Zeh 1985, the experiments; effective irreversibility; what it does not settle, the measurement problem as headline, Zurek's "largely settled" against the SEP, Schlosshauer, Adler, Zeh, Rovelli; quantum Darwinism and its critics). Zurek and Zeh person pages: Jules's call. The full material and placement options are in the research note of 2026-11-29.
+- **[S]** Decoherence on the positioning side: a subject page `/positioning/subjects/d/decoherence/` (what it is; Zeh 1970, Zurek, Joos–Zeh 1985, the experiments; effective irreversibility; what it does not settle, the measurement problem as headline, Zurek's "largely settled" against the SEP, Schlosshauer, Adler, Zeh, Rovelli; quantum Darwinism and its critics). Zurek and Zeh have person pages. The full material and placement options are in the research note of 2026-11-29.
 
 ## 5. The post
 
@@ -97,5 +97,4 @@ destinations: seed ring, reality (epistemology), positioning (decoherence), post
 
 ## 6. Open
 
-- Zurek / Zeh person pages (Jules's call).
 - Where the process statement lives (§4), and the post (§5).

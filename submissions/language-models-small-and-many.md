@@ -36,7 +36,7 @@ Sources opened in the verification round of 2026-12-13: on arXiv, 2305.07759 (ab
 
 ## 4. Small models to train further, and how much data fluency takes
 
-Added 2026-12-13; noted, not yet checked (Jules: a researcher round later).
+Added 2026-12-13; its research round is filed in `small-models-research.md`.
 
 [A] Jules's questions: are there small language models that have natural language but can be trained further on specific data sets; how much data is needed to achieve natural language fluency.
 
@@ -75,4 +75,4 @@ Added 2026-12-14; corrected the same day after a research round (sources opened 
 
 ## 6. Where it could go
 
-[S] Jules's call. Candidates: the *What is a language?* rework (the language barrier, domain languages); the *Generative AI – A Blinding Light?* post (many centres against one). A researcher round would check the model studies above (multilingual interpretability, the Llama pivot, embedding alignment, the Platonic representation hypothesis, TinyStories, BabyLM, Physics of Language Models, Othello-GPT, ESM and Evo) and the brain-learning literature in section 3. Open (Jules): training small models himself, to watch concept sets form.
+[S] Jules's call. Candidates: the *Generative AI – A Blinding Light?* post (many centres against one). A researcher round would check the model studies above (multilingual interpretability, the Llama pivot, embedding alignment, the Platonic representation hypothesis, TinyStories, BabyLM, Physics of Language Models, Othello-GPT, ESM and Evo) and the brain-learning literature in section 3. Open (Jules): training small models himself, to watch concept sets form.

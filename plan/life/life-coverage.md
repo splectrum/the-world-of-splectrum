@@ -25,13 +25,13 @@ The table sets each home's own map against what the site holds and whether the h
 | African meaning (vital force, communal) | Tempels on the [ethnophilosophy debate](https://splectrum.world/positioning/subjects/m/metaphilosophy/africa/ethnophilosophy-debate/); [ubuntu](https://splectrum.world/positioning/subjects/u/ubuntu/) | No |
 | Way of life, good life | Hadot on [continental philosophy](https://splectrum.world/positioning/subjects/m/metaphilosophy/western/continental-philosophy/); eudaimonia; *buen vivir* on [indigenous voices](https://splectrum.world/positioning/subjects/m/metaphilosophy/latin-america/indigenous-voices/); Navajo *iiná* | No |
 | Normativity of the living, vitalism (Canguilhem, Driesch) | "Vitalism" on six pages; Canguilhem and Driesch: zero hits | No |
-| Biosphere, Gaia, Anthropocene; scale (SEP §6) | Lovelock, Margulis, Latour, Stengers; [cosmopolitics](https://splectrum.world/positioning/subjects/c/cosmopolitics/); Vernadsky named once | Only as a boundary case inside *Definitions* |
+| Biosphere, Gaia, Anthropocene; scale (SEP §6) | Lovelock, Margulis, Latour, Stengers; [cosmopolitics](https://splectrum.world/positioning/subjects/c/cosmopolitics/); Vernadsky (person page) | Only as a boundary case inside *Definitions* |
 | Life valued (biocentrism, land ethic, deep ecology) | Biophilia on E. O. Wilson; otherwise none | No |
-| Biopolitics | Foucault named on about 13 pages with no page of his own; "biopolitics"/"biopower": zero hits | No |
+| Biopolitics | Foucault named on about 13 pages, with a person page; "biopolitics"/"biopower": zero hits | No |
 | Life course, lifespan | Only the carried-over sense (stars, civilisations) | Carried-over only |
 | Religion and other traditions (breath, blood, rebirth, *sheng*, *prāṇa*) | Rebirth on the [Buddhists](https://splectrum.world/positioning/subjects/m/metaphilosophy/india/buddhists/) page; Zhuangzi without "nourishing life" | No |
 | Origin(s) as divisions (SEP §4; Preiner) | [Chemical evolution](https://splectrum.world/positioning/subjects/e/evolution/chemical-evolution/) (soup, Miller–Urey, Calvin, Eigen); zero hits for Wächtershäuser, Lane, Russell's vents, Sutherland, Szostak, LUCA as an origin question, the chemoton | Yes, pointers only |
-| Organisation after autopoiesis | [Autopoiesis](https://splectrum.world/positioning/subjects/a/autopoiesis/); Rosen only on *Definitions*; Moreno, Mossio, "closure of constraints": zero hits | Autopoiesis, biosemiotics |
+| Organisation after autopoiesis | [Autopoiesis](https://splectrum.world/positioning/subjects/a/autopoiesis/); Rosen on *Definitions* and his person page (`rosen-r`); Moreno, Mossio, "closure of constraints": zero hits | Autopoiesis, biosemiotics |
 | Chemistry becoming biology | Eigen; Pross's dynamic kinetic stability, England, Deacon's autogen: zero hits | No |
 | Search for life (SEP §5; NASA) | SETI, technosignature, habitability, Europa: zero hits; "biosignature" only in the assembly-theory bundle | No |
 | Made life (SEP §3; ALife soft, hard, wet) | [Complex adaptive systems](https://splectrum.world/positioning/subjects/c/complex-adaptive-systems/) covers ALife; Langton, Bedau, von Neumann, Levin's xenobots; minimal cells, xenobiology, mirror life: zero hits | No |
@@ -46,7 +46,7 @@ Four ideas missing from the study side are ideas about life *happening* rather t
 
 The arrangement inverts the fields' weighting. The fields give "what life is" one entry among many. The use side, what a life is for, how it goes and what it is owed, has whole encyclopedias of entries. **The site gives "what life is" eight families and about 2,330 words, and the lived senses a single bulleted pointer line.** On the study side the weighting is also uneven. Definitions are dense. Origin, the search for life and made life appear only as pointers, and the SEP's last two axes, scale and ethics, are absent. The origin pointers lead to chemical evolution, mineral evolution and assembly theory, each built from the evolution side. None of them presents origin as the field presents itself: a set of open divisions about where, with what energy, which came first, and whether to work top-down or bottom-up.
 
-Some of the arrangement holds up on reflection. Sorting the hub by senses of the word is a coherent doorway principle, and arguably better than the SEP's scatter across unconnected entries. Keeping the author's "life of a different nature" suspicion off the doorway, as the plan does (`plan/life/life-meta-subject.md` § 6.6), keeps the hub reporting. The plan also intends origin as its own subsection in the broad sense, religious and non-Western accounts included (§ 6.9a). The arrangement misleads in one place: **the hub promises the lived senses and delivers none.** The pointers it does give were fixed on 2026-11-07, so the [Henry](https://splectrum.world/positioning/persons/h/henry/) page, built two weeks later, is not among them. The homes research note (B2) still reads "no Henry page", which is now stale.
+Some of the arrangement holds up on reflection. Sorting the hub by senses of the word is a coherent doorway principle, and arguably better than the SEP's scatter across unconnected entries. Keeping the author's "life of a different nature" suspicion off the doorway, as the plan does (`plan/life/life-meta-subject.md` § 6.6), keeps the hub reporting. The plan also intends origin as its own subsection in the broad sense, religious and non-Western accounts included (§ 6.9a). The arrangement misleads in one place: **the hub promises the lived senses and delivers none.** The pointers it does give were fixed on 2026-11-07, so the [Henry](https://splectrum.world/positioning/persons/h/henry/) page, built two weeks later, is not among them.
 
 ## Three leans shape the selection
 
@@ -64,7 +64,7 @@ The ranking weighs four things together, as the owner asked. Use comes before st
 |---|---|---|---|
 | 1 | **The life lived**: Lebensphilosophie (Nietzsche, Dilthey, Bergson, Simmel); phenomenology of life in both strands (Henry; Jonas–Merleau-Ponty–Thompson); existence and death; natality; conatus | SEP Henry; the life–mind continuity literature | Promised by the hub; persons exist for nearly all of it |
 | 2 | **Meaning in life and ways of living**: SEP's families, *in* against *of*; African vital-force and communal theories; philosophy as a way of life; *buen vivir* | Full SEP entry; IEP African entry | Hub promises "a way of living"; Hadot, ubuntu, Tempels, indigenous voices |
-| 3 | **The living world and what it is owed**: biosphere (Suess, Vernadsky), Gaia 2.0, Anthropocene; biocentrism, land ethic, deep ecology | SEP §6–7; SEP Environmental Ethics | Lovelock, Margulis, Latour, Stengers, cosmopolitics; plan B7 "Life and value" |
+| 3 | **The living world and what it is owed**: biosphere (Suess, Vernadsky), Gaia 2.0, Anthropocene; biocentrism, land ethic, deep ecology | SEP §6–7; SEP Environmental Ethics | Lovelock, Margulis, Latour, Stengers, cosmopolitics; homes note A3 |
 | 4 | **Normativity of the living** (Canguilhem), with vitalism | Central in French philosophy of biology and medicine | Bridges *Definitions* and the lived senses; plan A4 |
 | 5 | **Other traditions' words for life**: breath, blood, rebirth, *sheng*/*yangsheng*, *prāṇa*, vital force | *Encyclopedia of Religion* entry by tradition | Metaphilosophy pages; feeds § 6.9a's broad origin |
 | 6 | **Life governed**: biopower, bare life, affirmative biopolitics, Lemke's map | Large field; Foucault central | Foucault named on about 13 pages; lighter under "thinking, not arguing" |
@@ -92,21 +92,19 @@ Each step names the page or subsection and what it would hold. The order runs fr
 - **Life made:** complex adaptive systems, Langton, Bedau and von Neumann; Levin's xenobots.
 - **Other traditions:** rebirth on the Buddhists page.
 
-Housekeeping in the same move: mark homes note B2 ("no Henry page") as stale in `plan/life/homes-of-life-research.md`.
-
 **Step 2: one line on *Definitions of life*.** Add a pointer from its scope sentence to the hub's lived senses, so that a reader who arrives there finds them.
 
 **Step 3 (use side): "The life lived" page under the life subject.** Lebensphilosophie as a movement (Nietzsche, Dilthey, Bergson, Simmel). The two phenomenologies of life side by side: Henry's affective life, and the line from Jonas through Merleau-Ponty to Thompson's continuity of life and mind, with Barbaras's and Wheeler's doubts. Life against death: being-toward-death, natality, conatus. Persons stay person-scoped; the page carries the tradition.
 
 **Step 4 (use side): "Meaning in life and ways of living" page.** The SEP's families (supernaturalist, subjectivist, objectivist, hybrid, nihilist) and the *in*/*of* distinction. The African vital-force and communal theories, linked to ubuntu and Tempels. Philosophy as a way of life (Hadot). Eudaimonia. *Buen vivir* and *yangsheng* as ways of living in other traditions.
 
-**Step 5 (use side): "The living world" page, the plan's B7 "Life and value" home.** Biosphere history (Suess, Vernadsky). Gaia, its teleology charge, and Gaia 2.0 with the Anthropocene. Then the value positions in the field's own words: biocentrism, land ethic, deep ecology, reverence for life. This takes Gaia out of the boundary-case slot on *Definitions*, which then points here.
+**Step 5 (use side): "The living world" page, the homes note's A3 home.** Biosphere history (Suess, Vernadsky). Gaia, its teleology charge, and Gaia 2.0 with the Anthropocene. Then the value positions in the field's own words: biocentrism, land ethic, deep ecology, reverence for life. This takes Gaia out of the boundary-case slot on *Definitions*, which then points here.
 
 **Step 6 (use side): "Life in other traditions" page.** Breath, blood, water, rebirth and eternal life, arranged by tradition as the *Encyclopedia of Religion* arranges them. *Sheng* and *yangsheng*, *prāṇa* and *jīva*, vital force. This is also the material that § 6.9a's broad origin subsection draws on.
 
 **Step 7 (bridge): "Norms of the living" page, or a section on The life lived.** Vitalism's history (Driesch, the élan vital) and Canguilhem's normativity: the normal and the pathological, *le vivant* producing its own norms. Placed so that it links *Definitions* and the lived pages.
 
-**Step 8 (use side, lighter): biopolitics section.** A section on the living-world or meaning page, or a short page "Life governed": Lemke's naturalistic/politicist map, Foucault's biopower, Agamben's bare life, Esposito's affirmative biopolitics. It waits for Foucault's person page.
+**Step 8 (use side, lighter): biopolitics section.** A section on the living-world or meaning page, or a short page "Life governed": Lemke's naturalistic/politicist map, Foucault's biopower, Agamben's bare life, Esposito's affirmative biopolitics.
 
 **Step 9 (study side, light): origin-of-life subsection (§ 6.9a).** Arranged by the field's own divisions (where, with what energy, which came first, top-down or bottom-up, LUCA), not by theory names. It holds Oparin and Haldane as the founding pair and the chemistry-becoming-biology ideas (chemoton, dynamic kinetic stability, autogen). It points to chemical evolution, mineral evolution and assembly theory rather than duplicating them, and takes the broad accounts from step 6.
 
@@ -118,21 +116,17 @@ Housekeeping in the same move: mark homes note B2 ("no Henry page") as stale in 
 
 ## Strong person candidates
 
-None of the names below has a person page (checked with `ls docs/positioning/persons/*/` and the page titles, 2026-12-22). Names marked **[listed]** are already in `plan/person-housekeeping/candidates.md`. Who earns a page is a collaborative call.
+None of the names below has a person page (checked with `ls docs/positioning/persons/*/` and the page titles, 2026-12-22). Foucault, Vernadsky, Oparin and Robert Rosen (`rosen-r`), whom the steps lean on, have pages. Names marked **[listed]** are already in `plan/person-housekeeping/candidates.md`. Who earns a page is a collaborative call.
 
-- **Michel Foucault** (steps 8, 4) **[listed, strong]**: principal of biopolitics; named on about 13 pages already. No `foucault` slug.
 - **Georg Simmel** (step 3): Lebensphilosoph, "more-life, more-than-life"; zero hits on the site.
 - **Georges Canguilhem** (step 7) **[listed, weak]**: principal of the normativity of the living; the strongest lived-life idea missing. The research argues for promoting him to strong.
 - **Evan Thompson** (steps 3, 10): *Mind in Life*; joins enactivism, autopoiesis and phenomenology on the life question. There is no `thompson` slug, but the site's Thompson hits are mixed (Kelvin, D'Arcy Thompson), so the page needs care with names.
 - **Pierre Hadot** (step 4): principal of philosophy as a way of life; named on six pages.
 - **Albert Camus** (step 4): the absurd, named under nihilism in the SEP; one hit on the site.
 - **Susan Wolf** (step 4): the hybrid theory, the SEP's central contemporary voice on meaning. No `wolf` slug (`wolfram` is Stephen Wolfram).
-- **Vladimir Vernadsky** (step 5) **[listed, strong]**: founder of the biosphere concept.
 - **Aldo Leopold** (step 5): the land ethic, named in the SEP. The one site hit on the *Our America* page was not checked and may be another Leopold.
 - **Paul W. Taylor** (step 5): biocentrism. **Slug clash:** `taylor` is Charles Taylor, so he would need `taylor-p`.
 - **Arne Naess** (step 5): deep ecology.
-- **Alexander Oparin** (step 9) **[listed, strong]**: with Haldane (page exists), the founding pair every origin map starts from.
-- **Robert Rosen** (step 10) **[listed, strong]**: relational biology, closure. The candidates list already notes other Rosens named on the site.
 - **Tibor Gánti** (steps 9, 10): the chemoton.
 - **Carol Cleland** (step 11): the N = 1 problem; joins definitions, astrobiology and ALife.
 - **Alvaro Moreno and Matteo Mossio** (step 10): biological autonomy. They belong together, and a shared treatment on the autopoiesis subject is likely enough. The one site hit for "Moreno" (on the Kelly page) is unrelated.
