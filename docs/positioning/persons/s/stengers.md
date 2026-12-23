@@ -60,7 +60,7 @@ Many of Stengers's books are written with others. Prigogine (the physics of time
 ## References
 
 - <span id="bensaude-vincent-1993"></span>**Bensaude-Vincent, Bernadette** and Isabelle Stengers (1993). *Histoire de la chimie*. Paris: La Découverte. English: *A History of Chemistry*. Cambridge, Mass.: Harvard University Press, 1996.
-- <span id="bryant-2011"></span>**Bryant, Levi**, Nick Srnicek and [Graham Harman](/positioning/persons/h/harman/) (eds) (2011). [*The Speculative Turn: Continental Materialism and Realism*](https://re-press.org/book-files/OA_Version_Speculative_Turn_9780980668346.pdf). Melbourne: re.press.
+- <span id="bryant-2011"></span>**Bryant, Levi**, Nick Srnicek and [Graham Harman](https://en.wikipedia.org/wiki/Graham_Harman) (eds) (2011). [*The Speculative Turn: Continental Materialism and Realism*](https://re-press.org/book-files/OA_Version_Speculative_Turn_9780980668346.pdf). Melbourne: re.press.
 - <span id="chertok-1992"></span>**[Chertok, Léon](https://en.wikipedia.org/wiki/L%C3%A9on_Chertok)** and Isabelle Stengers (1992). *A Critique of Psychoanalytic Reason*. Stanford: Stanford University Press.
 - <span id="despret-2011"></span>**[Despret, Vinciane](https://en.wikipedia.org/wiki/Vinciane_Despret)** and Isabelle Stengers (2011). *Les Faiseuses d'histoires*. Paris: La Découverte.
 - <span id="latour-2005"></span>**[Latour, Bruno](/positioning/persons/l/latour/)** (2005). [What is given in experience?](https://doi.org/10.1215/01903659-32-1-223) *boundary 2* 32(1). Review of Isabelle Stengers, *Penser avec Whitehead*.
