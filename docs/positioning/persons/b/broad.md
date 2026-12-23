@@ -1,15 +1,15 @@
 ---
 layout: default
-lastmod: 2026-09-09
+lastmod: 2026-12-23
 title: "C. D. Broad (1887–1971)"
-description: "English philosopher C. D. Broad, systematiser of British emergentism: emergent properties, trans-ordinal laws, The Mind and Its Place in Nature."
+description: "English philosopher C. D. Broad, systematiser of British emergentism: emergent properties, trans-ordinal laws, and a growing block theory of time."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Broad
 
 # C. D. Broad (1887–1971)
 
-C. D. Broad, the Cambridge philosopher of [*The Mind and Its Place in Nature*](#broad-1925) (1925), was born on 30 December 1887 in Harlesden, Middlesex, an only child. He entered Trinity College, Cambridge in 1906 as a natural-sciences scholar — the scientific formation shows across the corpus — before turning to the moral sciences. He became a Fellow of Trinity (1911), held posts at St Andrews and a chair at Bristol (1920), and was recalled to Trinity in 1922 to succeed [McTaggart](/positioning/persons/m/mctaggart/)'s teaching, becoming Knightbridge Professor of Moral Philosophy (1933–1953). He lived in Newton's old rooms at Trinity and stayed there past retirement until his death in 1971. His method was proudly unheroic — "critical" rather than "speculative" philosophy: state every tenable position, distinguish its senses, weigh it, and say plainly which considerations point where. The books that resulted ([*Scientific Thought*](#broad-1923), 1923; [*Five Types of Ethical Theory*](#broad-1930), 1930; the two-volume [*Examination of McTaggart's Philosophy*](#broad-1933)) became models of philosophical bookkeeping, and his lucidity kept them read after their conclusions dated. He served as president of the Society for Psychical Research — twice — treating the evidence for paranormal phenomena as an empirical question philosophy had no business dismissing unexamined, a stance that puzzled colleagues and that he defended with the same bookkeeping care.
+C. D. Broad, the Cambridge philosopher of [*The Mind and Its Place in Nature*](#broad-1925) (1925), was born on 30 December 1887 in Harlesden, Middlesex, an only child. He entered Trinity College, Cambridge in 1906 as a natural-sciences scholar — the scientific formation shows across the corpus — before turning to the moral sciences. He became a Fellow of Trinity (1911), held posts at St Andrews and a chair at Bristol (1920), and in 1922 was invited back to Trinity to succeed [McTaggart](/positioning/persons/m/mctaggart/), who was retiring, in his College Lectureship in Moral Science; he returned in October 1923, later becoming Knightbridge Professor of Moral Philosophy (1933–1953). He lived in Newton's old rooms at Trinity and stayed there past retirement until his death in 1971. His method was proudly unheroic — "critical" rather than "speculative" philosophy: state every tenable position, distinguish its senses, weigh it, and say plainly which considerations point where. The books that resulted ([*Scientific Thought*](#broad-1923), 1923; [*Five Types of Ethical Theory*](#broad-1930), 1930; the two-volume [*Examination of McTaggart's Philosophy*](#broad-1933)) became models of philosophical bookkeeping, and his lucidity kept them read after their conclusions dated. He served as president of the Society for Psychical Research — twice — treating the evidence for paranormal phenomena as an empirical question philosophy had no business dismissing unexamined, a stance that puzzled colleagues and that he defended with the same bookkeeping care.
 
 ---
 
@@ -25,14 +25,23 @@ C. D. Broad, the Cambridge philosopher of [*The Mind and Its Place in Nature*](#
 
 ---
 
+## Time
+
+**The growing block.** [*Scientific Thought*](#broad-1923) (1923) sets out a theory of time that "accepts the reality of the present and the past, but holds that the future is simply nothing at all" (p. 66), a theory whose roots, [Emily Thomas](#thomas-2019) argues, lie in [Alexander](/positioning/persons/a/alexander-s/)'s [*Space, Time and Deity*](#alexander-1920). The view he set against it pictures the present "like the spot of light from a policeman's bull's-eye traversing the fronts of the houses in a street" (p. 59); the term "moving spotlight theory", [Nina Emery, Ned Markosian and Meghan Sullivan](#emery-2025) write in the *Stanford Encyclopedia*, "was coined by C.D. Broad—himself a growing blocker". Of [McTaggart](/positioning/persons/m/mctaggart/)'s argument for the unreality of time Broad wrote that "It is certainly the best of the arguments which have been used for this purpose" (p. 79). His answer, that "no event ever does have the characteristic of futurity" (pp. 80–81), McTaggart's reply and the later debate are told under [McTaggart](/positioning/persons/m/mctaggart/).
+
+---
+
 ## References
 
 - <span id="alexander-1920"></span>**[Alexander, Samuel](/positioning/persons/a/alexander-s/)** (1920). *Space, Time and Deity: The Gifford Lectures at Glasgow, 1916–1918*, 2 vols ([vol. 1](https://archive.org/details/spacetimedeitygi01alexuoft), [vol. 2](https://archive.org/details/cihm_66276)). London: Macmillan.
-- <span id="broad-1923"></span>**Broad, C. D.** (1923). *Scientific Thought*. London: Kegan Paul, Trench, Trubner.
+- <span id="broad-1923"></span>**Broad, C. D.** (1923). [*Scientific Thought*](https://archive.org/details/scientificthough00broauoft). London: Kegan Paul, Trench, Trubner. Quoted from the New York printing (Harcourt, Brace, 1923).
 - <span id="broad-1925"></span>**Broad, C. D.** (1925). [*The Mind and Its Place in Nature*](https://archive.org/details/dli.bengal.10689.8832). The Tarner Lectures. London: Kegan Paul, Trench, Trubner (linked: a later printing).
 - <span id="broad-1930"></span>**Broad, C. D.** (1930). *Five Types of Ethical Theory*. London: Kegan Paul, Trench, Trubner.
 - <span id="broad-1933"></span>**Broad, C. D.** (1933–38). *Examination of McTaggart's Philosophy*, 2 vols. Cambridge: Cambridge University Press.
+- <span id="emery-2025"></span>**Emery, Nina**, [Ned Markosian](https://en.wikipedia.org/wiki/Ned_Markosian) and Meghan Sullivan (2025). [Time](https://plato.stanford.edu/entries/time/). *Stanford Encyclopedia of Philosophy* (first published 25 November 2002; substantive revision 4 December 2025).
 - <span id="heitler-1927"></span>**[Heitler, Walter](https://en.wikipedia.org/wiki/Walter_Heitler)** and [Fritz London](https://en.wikipedia.org/wiki/Fritz_London) (1927). [Wechselwirkung neutraler Atome und homöopolare Bindung nach der Quantenmechanik](https://doi.org/10.1007/BF01397394). *Zeitschrift für Physik* 44: 455–472.
+
+- <span id="thomas-2019"></span>**Thomas, Emily** (2019). [The roots of C. D. Broad's growing block theory of time](https://doi.org/10.1093/mind/fzx020). *Mind* 128(510): 527–549.
 
 ---
 

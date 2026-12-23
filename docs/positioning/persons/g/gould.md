@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-05-26
+lastmod: 2026-12-23
 title: "Stephen Jay Gould (1941–2002)"
 description: "American paleontologist and evolutionary biologist: punctuated equilibrium, the Spandrels critique, contingency, hierarchy theory, and popular science."
 ---
@@ -55,7 +55,7 @@ Gould's "This View of Life" column in *Natural History* ran from January 1974 to
 
 The essays made Gould the most visible evolutionary biologist of his generation. They also shaped the public perception of evolutionary biology in ways that some colleagues considered misleading — presenting minority positions (contingency, hierarchy, anti-adaptationism) as more central to the field than the mainstream judged them to be. The tension between Gould as public educator and Gould as scientific advocate was a live issue throughout his career.
 
-[*The Mismeasure of Man*](#gould-1981) (1981) is a critique of biological determinism in intelligence testing.
+[*The Mismeasure of Man*](#gould-1981) (1981) is a critique of biological determinism in intelligence testing. [*Time's Arrow, Time's Cycle*](#gould-1987) (1987) is on the discovery of geological time and the two metaphors of its title; its reading of [Hutton](/positioning/persons/h/hutton/), and Dennis Dean's answer, are told on the Hutton page.
 
 ---
 
@@ -66,6 +66,7 @@ The essays made Gould the most visible evolutionary biologist of his generation.
 - <span id="gould-1977"></span>**Gould, Stephen Jay** (1977). *Ever Since Darwin: Reflections in Natural History*. New York: W. W. Norton.
 - <span id="gould-1979"></span>**Gould, Stephen Jay** and [Richard C. Lewontin](/positioning/persons/l/lewontin/) (1979). [The spandrels of San Marco and the Panglossian paradigm: a critique of the adaptationist programme](https://doi.org/10.1098/rspb.1979.0086). *Proceedings of the Royal Society of London B* 205(1161): 581–598.
 - <span id="gould-1981"></span>**Gould, Stephen Jay** (1981). *The Mismeasure of Man*. New York: W. W. Norton.
+- <span id="gould-1987"></span>**Gould, Stephen Jay** (1987). *Time's Arrow, Time's Cycle: Myth and Metaphor in the Discovery of Geological Time*. Cambridge, MA: Harvard University Press.
 - <span id="gould-1989"></span>**Gould, Stephen Jay** (1989). *Wonderful Life: The Burgess Shale and the Nature of History*. New York: W. W. Norton.
 - <span id="gould-1996"></span>**Gould, Stephen Jay** (1996). *Full House: The Spread of Excellence from Plato to Darwin*. New York: Harmony Books.
 - <span id="gould-1997"></span>**Gould, Stephen Jay** (1997). [Darwinian fundamentalism](https://www.nybooks.com/articles/1997/06/12/darwinian-fundamentalism/). *The New York Review of Books* 44(10), 12 June 1997.

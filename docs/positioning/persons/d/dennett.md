@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-10-12
+lastmod: 2026-12-23
 title: "Daniel Dennett (1942–2024)"
 description: "American philosopher of mind: the intentional stance, Consciousness Explained, Darwin's Dangerous Idea, memes, free will, and a deflationary naturalism."
 ---
@@ -23,7 +23,7 @@ Dennett's foundational move in philosophy of mind, developed from the 1970s onwa
 
 The argument: when we predict and explain the behaviour of a complex system — a person, an animal, a chess computer — we adopt the "intentional stance," treating the system as a rational agent with beliefs, desires, and goals. This is a predictive strategy, not a claim about the system's inner constitution. The intentional stance works — it generates reliable predictions — because the system has been designed (by evolution, by engineering, by learning) to behave as if it were rational. But the beliefs and desires we ascribe are patterns in behaviour, not inner objects that the system literally possesses.
 
-The position is instrumentalist about mental states, in a carefully qualified sense. Dennett did not deny that people have minds; he denied that mental states are a special class of inner objects that only introspection can reveal. The intentional stance is to folk psychology what the centre of gravity is to physics — a useful, real pattern that is not a physical thing. His early essays on intentionality, consciousness, and artificial intelligence are collected in [*Brainstorms*](#dennett-1978) (1978).
+The position is instrumentalist about mental states, in a carefully qualified sense. Dennett did not deny that people have minds; he denied that mental states are a special class of inner objects that only introspection can reveal. The intentional stance is to folk psychology what the centre of gravity is to physics — a useful, real pattern that is not a physical thing. His early essays on intentionality, consciousness, and artificial intelligence are collected in [*Brainstorms*](#dennett-1978) (1978). The phrase is the title of a paper of 1991, ["Real patterns"](#dennett-1991b). [David Wallace](/positioning/persons/w/wallace-d/) names his criterion for macro-objects, and so for Everettian worlds, after Dennett; he "places his discussion in the wider context of an approach to emergence based on Dennett's notion of 'real patterns'", [Guido Bacciagaluppi](#bacciagaluppi-2025) writes in the *Stanford Encyclopedia*.
 
 ---
 
@@ -69,6 +69,7 @@ Dennett's programme is deflationary and mechanistic. It takes phenomena that see
 
 ## References
 
+- <span id="bacciagaluppi-2025"></span>**Bacciagaluppi, Guido** (2025). [The role of decoherence in quantum mechanics](https://plato.stanford.edu/entries/qm-decoherence/). *Stanford Encyclopedia of Philosophy* (first published 3 November 2003; substantive revision 23 January 2025).
 - <span id="chalmers-1995"></span>**[Chalmers, David J.](/positioning/persons/c/chalmers/)** (1995). [Facing up to the problem of consciousness](https://consc.net/papers/facing.pdf). *Journal of Consciousness Studies* 2(3): 200–219.
 - <span id="dawkins-1976"></span>**[Dawkins, Richard](/positioning/persons/d/dawkins/)** (1976). *The Selfish Gene*. Oxford: Oxford University Press.
 - <span id="dawkins-2006"></span>**[Dawkins, Richard](/positioning/persons/d/dawkins/)** (2006). *The God Delusion*. London: Bantam Press.
@@ -76,6 +77,7 @@ Dennett's programme is deflationary and mechanistic. It takes phenomena that see
 - <span id="dennett-1984"></span>**Dennett, Daniel C.** (1984). *Elbow Room: The Varieties of Free Will Worth Wanting*. Cambridge, MA: MIT Press. (Linked: the [new edition](https://doi.org/10.7551/mitpress/10470.001.0001), 2015.)
 - <span id="dennett-1987"></span>**Dennett, Daniel C.** (1987). *The Intentional Stance*. Cambridge, MA: MIT Press.
 - <span id="dennett-1991"></span>**Dennett, Daniel C.** (1991). *Consciousness Explained*. Boston: Little, Brown.
+- <span id="dennett-1991b"></span>**Dennett, Daniel C.** (1991). [Real patterns](https://doi.org/10.2307/2027085). *The Journal of Philosophy* 88(1): 27–51.
 - <span id="dennett-1995"></span>**Dennett, Daniel C.** (1995). *Darwin's Dangerous Idea: Evolution and the Meanings of Life*. New York: Simon & Schuster.
 - <span id="dennett-2003"></span>**Dennett, Daniel C.** (2003). *Freedom Evolves*. New York: Viking.
 - <span id="dennett-2006"></span>**Dennett, Daniel C.** (2006). *Breaking the Spell: Religion as a Natural Phenomenon*. New York: Viking.

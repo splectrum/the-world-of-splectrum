@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-16
+lastmod: 2026-12-23
 title: "Ernst Mach (1838–1916)"
 description: "Austrian physicist and philosopher: Mach's principle, the critique of atomism and Newtonian mechanics, the economy of thought, and Mach bands."
 ---
@@ -33,7 +33,7 @@ Mach's other major contribution to physics was his critique of [Newton](/positio
 
 **Newton's bucket.** [Newton](#newton-1687) argued that the curvature of water in a spinning bucket demonstrates the reality of absolute rotation — rotation with respect to absolute space itself, not with respect to any material body. Mach objected: all we observe is the water's motion relative to the distant stars. If the stars were removed, we would have no way to detect "absolute" rotation. The concept of absolute space is empirically empty — it does no work that relative motion with respect to the distribution of matter in the universe cannot do.
 
-**Mach's principle** (the name was given by Einstein): the inertia of a body is determined by the distribution of all other matter in the universe, not by its relation to an absolute space. The principle is not precisely formulated (Mach stated it in philosophical terms, not in equations), and whether general relativity fully incorporates it is debated — Einstein was inspired by Mach but general relativity admits solutions (such as the rotating Gödel universe) that appear to violate the principle. The precise content of "Mach's principle" remains a topic in the foundations of general relativity.
+**Mach's principle** (the name was given by Einstein): the inertia of a body is determined by the distribution of all other matter in the universe, not by its relation to an absolute space. The principle is not precisely formulated (Mach stated it in philosophical terms, not in equations), and Einstein was inspired by it, but general relativity, [Nick Huggett, Carl Hoefer and James Read](#huggett-2021) write in the *Stanford Encyclopedia*, "does not fulfill all the goals of Mach-heavy, at least as understood by Einstein, and he recognized this fact by 1918"; "Mach-heavy" is their name for "a speculation that an effect something like electromagnetic induction should be built into gravity theory". The precise content of "Mach's principle" remains a topic in the foundations of general relativity.
 
 ---
 
@@ -68,6 +68,7 @@ Mach's positivism also drew a major attack from Marxism. [Lenin](#lenin-1909)'s 
 - <span id="gori-2026"></span>**Gori, Pietro** and Luca Guzzardi (2026). [Ernst Mach](https://plato.stanford.edu/entries/ernst-mach/). *Stanford Encyclopedia of Philosophy* (first published 15 September 2026).
 - <span id="hahn-1929"></span>**[Hahn, Hans](https://en.wikipedia.org/wiki/Hans_Hahn_%28mathematician%29)**, [Otto Neurath](/positioning/persons/n/neurath/) and [Rudolf Carnap](/positioning/persons/c/carnap/) (1929). *Wissenschaftliche Weltauffassung: Der Wiener Kreis*. Vienna: Artur Wolf. English: "The scientific conception of the world: the Vienna Circle", in Otto Neurath, [*Empiricism and Sociology*](https://doi.org/10.1007/978-94-010-2525-6), ed. Marie Neurath and Robert S. Cohen, 299–318. Dordrecht: Reidel, 1973.
 - <span id="howard-2025"></span>**Howard, Don A.** and Marco Giovanelli (2025). [Einstein's philosophy of science](https://plato.stanford.edu/entries/einstein-philscience/). *Stanford Encyclopedia of Philosophy* (first published 11 February 2004; substantive revision 2 February 2025).
+- <span id="huggett-2021"></span>**Huggett, Nick**, Carl Hoefer and James Read (2021). [Absolute and relational space and motion: post-Newtonian theories](https://plato.stanford.edu/entries/spacetime-theories/). *Stanford Encyclopedia of Philosophy* (first published 11 August 2006; substantive revision 19 July 2021).
 - <span id="lenin-1909"></span>**[Lenin, Vladimir](https://en.wikipedia.org/wiki/Vladimir_Lenin)** (1909). *Materializm i empiriokrititsizm*. Moscow: Zveno. English: *Materialism and Empirio-Criticism*.
 - <span id="mach-1868"></span>**Mach, Ernst** (1868). Über die physiologische Wirkung räumlich vertheilter Lichtreize auf die Netzhaut (4. Abhandlung). *Sitzungsberichte der Kaiserlichen Akademie der Wissenschaften in Wien, Mathematisch-Naturwissenschaftliche Classe* 57(2): 11–19.
 - <span id="mach-1883"></span>**Mach, Ernst** (1883). [*Die Mechanik in ihrer Entwickelung historisch-kritisch dargestellt*](https://archive.org/details/diemechanikinih03machgoog). Leipzig: F. A. Brockhaus. English: [*The Science of Mechanics: A Critical and Historical Exposition of Its Principles*](https://archive.org/details/sciencemechanic02machgoog), tr. Thomas J. McCormack. Chicago: Open Court, 1893.

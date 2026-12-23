@@ -39,7 +39,7 @@ description: "J. M. E. McTaggart, Cambridge philosopher: the A series and B seri
 
 ## References
 
-- <span id="broad-1923"></span>**[Broad, C. D.](/positioning/persons/b/broad/)** (1923). *Scientific Thought*. London: Kegan Paul, Trench, Trubner.
+- <span id="broad-1923"></span>**[Broad, C. D.](/positioning/persons/b/broad/)** (1923). [*Scientific Thought*](https://archive.org/details/scientificthough00broauoft). London: Kegan Paul, Trench, Trubner. Quoted from the New York printing (Harcourt, Brace, 1923).
 - <span id="broad-1927"></span>**[Broad, C. D.](/positioning/persons/b/broad/)** (1927). [John McTaggart Ellis McTaggart, 1866–1925](https://www.thebritishacademy.ac.uk/documents/5281/13p307.pdf). *Proceedings of the British Academy* 13: 307–334. Quoted from pp. 312–313.
 - <span id="broad-1933"></span>**[Broad, C. D.](/positioning/persons/b/broad/)** (1933–38). *Examination of McTaggart's Philosophy*, 2 vols. Cambridge: Cambridge University Press.
 - <span id="broad-1959"></span>**[Broad, C. D.](/positioning/persons/b/broad/)** (1959). A reply to my critics. In Paul Arthur Schilpp (ed.), [*The Philosophy of C. D. Broad*](https://archive.org/details/philosophyofcdbr00schi), 711–830. New York: Tudor. Quoted from p. 765.

@@ -32,7 +32,7 @@ A third takes the subject to be **the direction of time** — the one place phys
 
 A fourth locates the subject in **the relation between macroscopic and microscopic descriptions** — though that is a claim about statistical mechanics, and treating the two as one field already takes a side in the dispute below.
 
-A fifth, more recent: **control**. [David Wallace](#wallace-2014)'s "Thermodynamics as Control Theory" (2014) reads the subject as the theory of what an agent with limited control over a system's degrees of freedom can and cannot make it do — indexing thermodynamics not to a scale but to a degree of access.
+A fifth, more recent: **control**. [David Wallace](#wallace-2014)'s "Thermodynamics as Control Theory" (2014) treats it "as a control theory: A theory of which transitions between states can be induced on a system (assumed to obey some known underlying dynamics) by means of operations from a fixed list". Read so, thermodynamics is indexed not to a scale but to the operations available.
 
 One finding cuts across all of these, and [Uffink](#uffink-2001) is its source: **there is no single second law.** The formulations of Clausius, Kelvin, Planck, Carathéodory, and Lieb and Yngvason are not straightforwardly equivalent to one another. Speaking of "the" second law conceals a family.
 

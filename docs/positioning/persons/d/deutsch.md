@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-05-28
+lastmod: 2026-12-23
 title: "David Deutsch (1953–)"
 description: "David Deutsch, British physicist, described the universal quantum computer, proposed constructor theory and defends the many-worlds interpretation."
 ---
@@ -45,7 +45,7 @@ The field Deutsch launched has since produced [Shor's algorithm](#shor-1994) (19
 
 The many-worlds argument from quantum computation has been challenged. [Adrian Kent](https://en.wikipedia.org/wiki/Adrian_Kent), [Tim Maudlin](https://en.wikipedia.org/wiki/Tim_Maudlin), and others have argued that quantum computation does not require many-worlds — that the computational speedup can be explained within other interpretive frameworks (including Bohmian mechanics and information-theoretic approaches) without invoking parallel branches. On the critics' reading, Deutsch's claim is stronger than the physics strictly supports: the computation works regardless of which interpretation is correct.
 
-The probability problem — what "probability" means in many-worlds, where all outcomes occur with certainty — affects Deutsch's programme directly. [Deutsch](#deutsch-1999) proposed a decision-theoretic derivation of the Born rule, which [David Wallace](#wallace-2012) developed into an axiomatic treatment: a rational agent in a many-worlds universe should make decisions as if the Born probabilities are real. [David Albert](#albert-2010) and others have challenged the derivation. The debate is ongoing.
+The probability problem — what "probability" means in many-worlds, where all outcomes occur with certainty — affects Deutsch's programme directly. [Deutsch](#deutsch-1999) proposed a decision-theoretic derivation of the Born rule, which [David Wallace](#wallace-2012) developed into an axiomatic treatment: a rational agent in a many-worlds universe should make decisions as if the Born probabilities are real. Among its critics [Lev Vaidman](#vaidman-2026) names [David Albert](#albert-2010), [Adrian Kent](#kent-2010) and [Huw Price](#price-2010) (2010), when "criticism turned to the decision-theoretic assumptions being made"; their objections and Wallace's replies are told under [David Wallace](/positioning/persons/w/wallace-d/).
 
 ---
 
@@ -61,7 +61,10 @@ The probability problem — what "probability" means in many-worlds, where all o
 - <span id="deutsch-2013"></span>**Deutsch, David** (2013). [Constructor theory](https://doi.org/10.1007/s11229-013-0279-z). *Synthese* 190(18): 4331–4359.
 - <span id="feynman-1982"></span>**[Feynman, Richard P.](/positioning/persons/f/feynman/)** (1982). [Simulating physics with computers](https://doi.org/10.1007/BF02650179). *International Journal of Theoretical Physics* 21(6–7): 467–488.
 - <span id="grover-1996"></span>**[Grover, Lov K.](https://en.wikipedia.org/wiki/Lov_Grover)** (1996). [A fast quantum mechanical algorithm for database search](https://doi.org/10.1145/237814.237866). In *Proceedings of the Twenty-Eighth Annual ACM Symposium on Theory of Computing (STOC '96)*, 212–219. New York: ACM.
+- <span id="kent-2010"></span>**[Kent, Adrian](https://en.wikipedia.org/wiki/Adrian_Kent)** (2010). [One world versus many: the inadequacy of Everettian accounts of evolution, probability, and scientific confirmation](https://doi.org/10.1093/acprof:oso/9780199560561.003.0012). In Simon Saunders, Jonathan Barrett, Adrian Kent and David Wallace (eds), *Many Worlds? Everett, Quantum Theory, and Reality*, 307–354. Oxford: Oxford University Press.
+- <span id="price-2010"></span>**[Price, Huw](/positioning/persons/p/price-h/)** (2010). [Decisions, decisions, decisions: can Savage salvage Everettian probability?](https://doi.org/10.1093/acprof:oso/9780199560561.003.0014) In Simon Saunders, Jonathan Barrett, Adrian Kent and David Wallace (eds), *Many Worlds? Everett, Quantum Theory, and Reality*, 369–390. Oxford: Oxford University Press. Quoted from the author's preprint, [arXiv:0802.1390](https://arxiv.org/abs/0802.1390).
 - <span id="shor-1994"></span>**[Shor, Peter W.](https://en.wikipedia.org/wiki/Peter_Shor)** (1994). [Algorithms for quantum computation: discrete logarithms and factoring](https://doi.org/10.1109/SFCS.1994.365700). In *Proceedings of the 35th Annual Symposium on Foundations of Computer Science*, 124–134. Los Alamitos: IEEE Computer Society.
+- <span id="vaidman-2026"></span>**[Vaidman, Lev](https://en.wikipedia.org/wiki/Lev_Vaidman)** (2026). [Many-worlds interpretation of quantum mechanics](https://plato.stanford.edu/entries/qm-manyworlds/). *Stanford Encyclopedia of Philosophy* (first published 24 March 2002; substantive revision 17 June 2026).
 - <span id="wallace-2012"></span>**[Wallace, David](/positioning/persons/w/wallace-d/)** (2012). [*The Emergent Multiverse: Quantum Theory according to the Everett Interpretation*](https://doi.org/10.1093/acprof:oso/9780199546961.001.0001). Oxford: Oxford University Press.
 
 ---

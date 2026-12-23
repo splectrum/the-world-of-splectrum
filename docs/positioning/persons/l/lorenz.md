@@ -1,8 +1,8 @@
 ---
 layout: default
 title: "Edward Lorenz (1917–2008)"
-description: "American mathematician and meteorologist who discovered deterministic chaos: sensitive dependence on initial conditions and the Lorenz attractor."
-lastmod: 2026-05-25
+description: "American mathematician and meteorologist whose 1963 model showed deterministic chaos: sensitive dependence on initial conditions and the Lorenz attractor."
+lastmod: 2026-12-23
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Lorenz
@@ -13,11 +13,11 @@ Edward Lorenz, the mathematician and meteorologist of chaos theory, was born on 
 
 ## The 1963 paper
 
-"[Deterministic Nonperiodic Flow](#lorenz-1963)" (*Journal of the Atmospheric Sciences*, 1963) is the founding document of chaos theory. Lorenz was running a simplified model of atmospheric convection — three coupled ordinary differential equations with twelve terms. The model was deterministic: given exact initial conditions, the equations produce a unique trajectory. But Lorenz noticed that when he restarted a simulation from a printout that had rounded the state variables from six decimal places to three, the new trajectory rapidly diverged from the original.
+"[Deterministic Nonperiodic Flow](#lorenz-1963)" (*Journal of the Atmospheric Sciences*, 1963) is a founding document of chaos theory. Lorenz was running a simplified model of atmospheric convection — three coupled ordinary differential equations with twelve terms. The model was deterministic: given exact initial conditions, the equations produce a unique trajectory. But Lorenz noticed that when he restarted a simulation from a printout that had rounded the state variables from six decimal places to three, the new trajectory rapidly diverged from the original.
 
-The implication was radical. The divergence was not a numerical error or a modelling deficiency — it was a property of the system itself. Nearby initial conditions produce trajectories that separate exponentially fast. For a system with this property, long-range prediction requires infinite precision in the initial conditions — which is physically impossible. Determinism does not guarantee predictability. Lorenz discovered that simple deterministic systems can produce behaviour indistinguishable from randomness — the phenomenon that became known as chaos.
+The implication was radical. The divergence was not a numerical error or a modelling deficiency — it was a property of the system itself. Nearby initial conditions produce trajectories that separate exponentially fast. For a system with this property, long-range prediction requires infinite precision in the initial conditions — which is physically impossible. Determinism does not guarantee predictability. Lorenz's model showed that simple deterministic systems can produce behaviour indistinguishable from randomness — the phenomenon that became known as chaos.
 
-The paper introduced what is now called sensitive dependence on initial conditions. The popular name — the butterfly effect — came later, from the title of a [1972 talk](#lorenz-1972): "Does the Flap of a Butterfly's Wings in Brazil Set Off a Tornado in Texas?" Lorenz did not claim that butterflies cause tornadoes; he used the image to convey that in a chaotic system, perturbations too small to measure can have consequences too large to ignore.
+The paper showed in a computed model what is now called sensitive dependence on initial conditions, which [Henri Poincaré](/positioning/persons/p/poincare/) had described in [*Science and Method*](#poincare-1908) (1908): "it may happen that slight differences in the initial conditions produce very great differences in the final phenomena" (Book I, ch. IV, pp. 397–398). The popular name — the butterfly effect — came later, from the title of a [1972 talk](#lorenz-1972): "Does the Flap of a Butterfly's Wings in Brazil Set Off a Tornado in Texas?" Lorenz did not claim that butterflies cause tornadoes; he used the image to convey that in a chaotic system, perturbations too small to measure can have consequences too large to ignore.
 
 ## The Lorenz attractor
 
@@ -47,4 +47,5 @@ The 1963 paper was published in a meteorology journal and went largely unnoticed
 - <span id="lorenz-1972"></span>**Lorenz, Edward N.** (1972). Predictability: does the flap of a butterfly's wings in Brazil set off a tornado in Texas? Talk at the meeting of the American Association for the Advancement of Science, Washington, DC, 29 December 1972.
 - <span id="lorenz-1993"></span>**Lorenz, Edward N.** (1993). *The Essence of Chaos*. Seattle: University of Washington Press.
 - <span id="may-1976"></span>**[May, Robert M.](https://en.wikipedia.org/wiki/Robert_May,_Baron_May_of_Oxford)** (1976). [Simple mathematical models with very complicated dynamics](https://doi.org/10.1038/261459a0). *Nature* 261(5560): 459–467.
+- <span id="poincare-1908"></span>**[Poincaré, Henri](/positioning/persons/p/poincare/)** (1908). [*Science et méthode*](https://fr.wikisource.org/wiki/Science_et_m%C3%A9thode). Paris: Flammarion (the French text linked is the undated "Édition définitive"). English: *Science and Method*, in [*The Foundations of Science*](https://www.gutenberg.org/ebooks/39713), tr. George Bruce Halsted. New York and Garrison, N.Y.: The Science Press, 1913. "L'invention mathématique" is chapter III of Book I, "Mathematical Creation" in the translation, pp. 383–394.
 - <span id="ruelle-1971"></span>**[Ruelle, David](https://en.wikipedia.org/wiki/David_Ruelle)** and [Floris Takens](https://en.wikipedia.org/wiki/Floris_Takens) (1971). [On the nature of turbulence](https://doi.org/10.1007/BF01646553). *Communications in Mathematical Physics* 20(3): 167–192.

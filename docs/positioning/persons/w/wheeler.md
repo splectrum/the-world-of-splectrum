@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-05-28
+lastmod: 2026-12-23
 title: "John Archibald Wheeler (1911–2008)"
 description: "John Archibald Wheeler, American physicist: 'it from bit', geometrodynamics, the delayed-choice experiment, the participatory universe, quantum gravity."
 ---
@@ -35,7 +35,7 @@ The **Wheeler-DeWitt equation** (1967, with [DeWitt](#dewitt-1967)) was the firs
 
 **"It from bit"** ([1989](#wheeler-1989)). Wheeler's late proposal: every physical quantity — every "it" — derives its meaning from a binary choice — a "bit" — a yes-or-no question posed by an observation. Physics is not about things existing independently of observation; it is about the information obtained through acts of measurement. "Every particle, every field of force, even the space-time continuum itself, derives its function, its meaning, its very existence entirely — even if in some contexts indirectly — from the apparatus-eliciting answers to yes-or-no questions." The proposal anticipated the information-theoretic turn in physics that [Landauer](/positioning/persons/l/landauer/)'s "information is physical" programme, quantum information theory, and recent work on the holographic principle and black-hole information have pursued.
 
-**The participatory universe.** Wheeler drew a stronger conclusion from the delayed-choice experiment and "it from bit": the universe is participatory — observers are not passive witnesses but active participants whose observations bring physical reality into being. The claim is not solipsism (the observer does not create the universe by thinking about it) but a specific quantum-mechanical point: the outcomes of quantum measurements are not predetermined, and the act of measurement is constitutive. Whether Wheeler's participatory universe is a coherent physical proposal or a philosophical metaphor that outruns the physics has been debated; it has influenced both the Copenhagen tradition and more recent information-theoretic approaches.
+**The participatory universe.** Wheeler drew a stronger conclusion from the delayed-choice experiment and "it from bit": the universe is participatory — observers are not passive witnesses but active participants whose observations bring physical reality into being. The claim is not solipsism (the observer does not create the universe by thinking about it) but a specific quantum-mechanical point: the outcomes of quantum measurements are not predetermined, and the act of measurement is constitutive. [Christopher Fuchs](#fuchs-2017), once his student, groups the views from Copenhagen through Wheeler and Rovelli to QBism under the name "participatory realism", which, he writes (2017), "seemed a worthy tribute to John Wheeler, as I thought he captured the appropriate sentiment with his phrase 'participatory universe'".
 
 ---
 
@@ -43,6 +43,7 @@ The **Wheeler-DeWitt equation** (1967, with [DeWitt](#dewitt-1967)) was the firs
 
 - <span id="bohr-1939"></span>**[Bohr, Niels](/positioning/persons/b/bohr/)** and John Archibald Wheeler (1939). [The mechanism of nuclear fission](https://doi.org/10.1103/PhysRev.56.426). *Physical Review* 56(5): 426–450.
 - <span id="dewitt-1967"></span>**[DeWitt, Bryce S.](/positioning/persons/d/dewitt/)** (1967). [Quantum theory of gravity. I. The canonical theory](https://doi.org/10.1103/PhysRev.160.1113). *Physical Review* 160(5): 1113–1148.
+- <span id="fuchs-2017"></span>**[Fuchs, Christopher A.](/positioning/persons/f/fuchs/)** (2017). [On participatory realism](https://doi.org/10.1007/978-3-319-43760-6_7). In Ian T. Durham and Dean Rickles (eds), *Information and Interaction: Eddington, Wheeler, and the Limits of Knowledge*, 113–134. Cham: Springer. Quoted from the author's preprint, [arXiv:1601.04360](https://arxiv.org/abs/1601.04360).
 - <span id="jacques-2007"></span>**Jacques, Vincent**, E. Wu, Frédéric Grosshans, François Treussart, Philippe Grangier, Alain Aspect and Jean-François Roch (2007). [Experimental realization of Wheeler's delayed-choice gedanken experiment](https://doi.org/10.1126/science.1136303). *Science* 315(5814): 966–968.
 - <span id="misner-1973"></span>**[Misner, Charles W.](https://en.wikipedia.org/wiki/Charles_W._Misner)**, [Kip S. Thorne](https://en.wikipedia.org/wiki/Kip_Thorne) and John Archibald Wheeler (1973). *Gravitation*. W. H. Freeman.
 - <span id="wheeler-1945"></span>**Wheeler, John Archibald** and [Richard P. Feynman](/positioning/persons/f/feynman/) (1945). [Interaction with the absorber as the mechanism of radiation](https://doi.org/10.1103/RevModPhys.17.157). *Reviews of Modern Physics* 17(2–3): 157–181.

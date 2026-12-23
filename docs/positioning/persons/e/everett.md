@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-05-28
+lastmod: 2026-12-23
 title: "Hugh Everett III (1930–1982)"
 description: "Hugh Everett III, American physicist, proposed the relative-state formulation of quantum mechanics, later named the many-worlds interpretation."
 ---
@@ -40,13 +40,13 @@ Everett's thesis was [published in 1957](#everett-1957) and largely ignored. DeW
 
 The many-worlds interpretation is now one of the four major interpretive frameworks (alongside Copenhagen, Bohmian mechanics, and dynamical-collapse theories). It is defended by a significant minority of physicists and philosophers, including Carroll and Deutsch. Its defenders argue that it is the most parsimonious interpretation: it adds nothing to the formalism (no collapse postulate, no hidden variables, no pilot wave). Its critics argue that the parsimony is illusory — that the interpretation requires the existence of an immense (possibly infinite) number of unobservable branches, and that the probability problem (what does "probability" mean when all outcomes occur?) has not been solved.
 
-The preferred-basis problem is related. The wave function can be decomposed into branches in many ways — why does the branching happen in the basis that corresponds to classical outcomes (position, energy) rather than in some other basis? The standard answer appeals to decoherence: the interaction between a quantum system and its environment selects a preferred basis (the "pointer basis") in which the off-diagonal elements of the density matrix are suppressed. [H. Dieter Zeh](#zeh-1970) wrote in 1970: "Everett's relative state interpretation is ambiguous, however, since the dynamical stability conditions are not considered."
+The preferred-basis problem is related. The wave function can be decomposed into branches in many ways — why does the branching happen in the basis that corresponds to classical outcomes (position, energy) rather than in some other basis? Since "extensive research on decoherence", [Lev Vaidman](#vaidman-2026) writes in the *Stanford Encyclopedia*, "the problem of preferred basis is no longer considered a serious objection": the interaction between a quantum system and its environment selects a preferred basis (the "pointer basis") in which the off-diagonal elements of the density matrix are suppressed. [H. Dieter Zeh](#zeh-1970) wrote in 1970: "Everett's relative state interpretation is ambiguous, however, since the dynamical stability conditions are not considered."
 
 ---
 
 ## Where Everett stops
 
-The probability problem is the central open question. If every branch is real and every outcome occurs, what does it mean to say that one outcome is more probable than another? The Born rule assigns probabilities to outcomes; in many-worlds, all outcomes happen with certainty (in different branches). Everettians have proposed several solutions: decision-theoretic arguments ([David Deutsch](#deutsch-1999), [David Wallace](#wallace-2012)), self-locating uncertainty ([Carroll](#sebens-2018)), and derivations of the Born rule from symmetry principles. [David Albert](#albert-2010) has challenged each of these proposals.
+The probability problem is the central open question. If every branch is real and every outcome occurs, what does it mean to say that one outcome is more probable than another? The Born rule assigns probabilities to outcomes; in many-worlds, all outcomes happen with certainty (in different branches). Everettians have proposed several solutions: decision-theoretic arguments ([David Deutsch](#deutsch-1999), [David Wallace](#wallace-2012)), self-locating uncertainty ([Carroll](#sebens-2018)), and derivations of the Born rule from symmetry principles. [David Albert](#albert-2010) objects to the question the decision-theoretic programme asks; as [Amit Hagar](#hagar-2010) quotes him: "The questions to which this program is addressed are questions about what we would do if we believed that the fission hypothesis … were correct. But the question at issue here is precisely whether to believe that the fission hypothesis is correct!" The critics of the derivation and the replies are told under [David Wallace](/positioning/persons/w/wallace-d/).
 
 ---
 
@@ -57,7 +57,9 @@ The probability problem is the central open question. If every branch is real an
 - <span id="dewitt-1970"></span>**[DeWitt, Bryce S.](/positioning/persons/d/dewitt/)** (1970). [Quantum mechanics and reality](https://doi.org/10.1063/1.3022331). *Physics Today* 23(9): 30–35.
 - <span id="everett-1957"></span>**Everett, Hugh, III** (1957). ["Relative state" formulation of quantum mechanics](https://doi.org/10.1103/RevModPhys.29.454). *Reviews of Modern Physics* 29(3): 454–462.
 - <span id="everett-1973"></span>**Everett, Hugh, III** (1973). The theory of the universal wave function. In [Bryce S. DeWitt](/positioning/persons/d/dewitt/) and Neill Graham (eds), *The Many-Worlds Interpretation of Quantum Mechanics*. Princeton: Princeton University Press. The full thesis of 1956.
+- <span id="hagar-2010"></span>**Hagar, Amit** (2010). [Review of *Many Worlds? Everett, Quantum Theory, and Reality*](https://ndpr.nd.edu/reviews/many-worlds-everett-quantum-theory-and-reality/). *Notre Dame Philosophical Reviews*, 15 October 2010.
 - <span id="sebens-2018"></span>**Sebens, Charles T.** and [Sean M. Carroll](/positioning/persons/c/carroll/) (2018). [Self-locating uncertainty and the origin of probability in Everettian quantum mechanics](https://doi.org/10.1093/bjps/axw004). *British Journal for the Philosophy of Science* 69(1): 25–74.
+- <span id="vaidman-2026"></span>**[Vaidman, Lev](https://en.wikipedia.org/wiki/Lev_Vaidman)** (2026). [Many-worlds interpretation of quantum mechanics](https://plato.stanford.edu/entries/qm-manyworlds/). *Stanford Encyclopedia of Philosophy* (first published 24 March 2002; substantive revision 17 June 2026).
 - <span id="wallace-2012"></span>**[Wallace, David](/positioning/persons/w/wallace-d/)** (2012). [*The Emergent Multiverse: Quantum Theory according to the Everett Interpretation*](https://doi.org/10.1093/acprof:oso/9780199546961.001.0001). Oxford: Oxford University Press.
 - <span id="zeh-1970"></span>**[Zeh, H. Dieter](/positioning/persons/z/zeh/)** (1970). [On the interpretation of measurement in quantum theory](https://doi.org/10.1007/BF00708656). *Foundations of Physics* 1(1): 69–76. Quoted from the [author's copy](https://www.thp.uni-koeln.de/gravitation/zeh/FP70.pdf).
 

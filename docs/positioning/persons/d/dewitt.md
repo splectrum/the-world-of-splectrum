@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-05-28
+lastmod: 2026-12-23
 title: "Bryce DeWitt (1923–2004)"
 description: "Bryce DeWitt, American physicist, revived and named the many-worlds interpretation and gave quantum gravity the Wheeler-DeWitt equation."
 ---
@@ -23,7 +23,7 @@ DeWitt was married to [Cécile DeWitt-Morette](https://en.wikipedia.org/wiki/C%C
 
 DeWitt's revival was not passive rediscovery but active advocacy. ["Quantum Mechanics and Reality"](#dewitt-1970) (*Physics Today*, 1970) presented Everett's proposal clearly and argued for it forcefully — insisting that the many-worlds interpretation is the most economical reading of the quantum formalism and that its apparent extravagance (the proliferation of branches) is a feature, not a bug: the formalism already contains the branching; the interpretation merely takes it seriously. The article provoked letters and debate in *Physics Today* and brought many-worlds into mainstream physics discourse for the first time.
 
-[*The Many-Worlds Interpretation of Quantum Mechanics*](#dewitt-1973) (1973, edited with [Neill Graham](#dewitt-1973)) published Everett's full thesis, unpublished for sixteen years, alongside interpretive essays by DeWitt and Graham, along with related papers. The anthology established the interpretation as a serious alternative to Copenhagen. The volume was the canonical reference for the many-worlds programme until Deutsch, [David Wallace](/positioning/persons/w/wallace-d/) and others developed the interpretation further.
+[*The Many-Worlds Interpretation of Quantum Mechanics*](#dewitt-1973) (1973, edited with [Neill Graham](#dewitt-1973)) published Everett's full thesis, unpublished for sixteen years, alongside interpretive essays by DeWitt and Graham, along with related papers. The anthology established the interpretation as a serious alternative to Copenhagen. The volume was the canonical reference for the many-worlds programme until Deutsch, [Simon Saunders](https://en.wikipedia.org/wiki/Simon_Saunders), [David Wallace](/positioning/persons/w/wallace-d/) and others developed the interpretation further. The role of decoherence, [Guido Bacciagaluppi](#bacciagaluppi-2025) writes in the *Stanford Encyclopedia*, "has been emphasised most prominently by Saunders (e.g. 1993) and by Wallace (e.g. 2003), and is in fact responsible for the extraordinary renaissance of the Everett theory within the philosophy of physics since the mid-1990s".
 
 The "many-worlds" label was DeWitt's, not Everett's. Everett called his proposal the "relative-state formulation" — a more austere and technically precise name. DeWitt's label emphasised the ontological picture (many worlds) over the formal content (relative states), and the label shaped how the interpretation was received — both attracting attention (the science-fiction resonance) and inviting misunderstanding (the image of literal parallel universes splitting off at every measurement). Whether the label helped or hindered the interpretation's reception is debated.
 
@@ -45,6 +45,7 @@ DeWitt also made major contributions to quantum field theory in curved spacetime
 
 ## References
 
+- <span id="bacciagaluppi-2025"></span>**Bacciagaluppi, Guido** (2025). [The role of decoherence in quantum mechanics](https://plato.stanford.edu/entries/qm-decoherence/). *Stanford Encyclopedia of Philosophy* (first published 3 November 2003; substantive revision 23 January 2025).
 - <span id="dewitt-1967"></span>**DeWitt, Bryce S.** (1967). [Quantum theory of gravity. I. The canonical theory](https://doi.org/10.1103/PhysRev.160.1113). *Physical Review* 160(5): 1113–1148.
 - <span id="dewitt-1970"></span>**DeWitt, Bryce S.** (1970). [Quantum mechanics and reality](https://doi.org/10.1063/1.3022331). *Physics Today* 23(9): 30–35.
 - <span id="dewitt-1973"></span>**DeWitt, Bryce S.** and Neill Graham (eds) (1973). *The Many-Worlds Interpretation of Quantum Mechanics*. Princeton: Princeton University Press. (Linked: the [Princeton Legacy Library reissue](https://doi.org/10.1515/9781400868056), 2015.)

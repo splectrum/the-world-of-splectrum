@@ -15,7 +15,7 @@ Jules, 2026-12-21: extra usage until the free reset on Friday morning, so Thursd
 1. **References sweep** (section 2): done 2026-12-22.
 2. **New person pages** (section 7): the 53 strong candidates done 2026-12-22; the remaining candidates after the link check and review.
 3. **Link check** (section 4), after the References and person batches, so it covers their links.
-4. **Full-site cold review** (section 5), last, on the new state.
+4. **Full-site cold review** (section 5), last, on the new state: staged, Run 1 (Parts 0, 1, 3) first, then Part 2 in phases, one section per run.
 
 **Collaborative** (with Jules):
 6. **Subjects restructure** (section 1): done 2026-12-22.
@@ -65,17 +65,30 @@ Brief (paste into the cloud session):
 
 ## 5. Full-site cold review
 
-Runs Thursday night in the cloud (Fable 5.2), after the link check is started (both read-only, no conflict) and after the day's batches are pushed. It is also the sanity check of the day's unattended commits (Jules, 2026-12-22).
+Runs in the cloud (Fable 5.2), after the link check is started (both read-only, no conflict) and after the day's batches are pushed, the queue cleanup of 2026-12-23 included. It is also the sanity check of the unattended commits (Jules, 2026-12-22).
 
-Brief (paste into the cloud session):
+**Staged** (Jules, 2026-12-23): a full read of every page in one session would cost many times the rest of the day's work, since the site is about 946,000 words (persons 520k, subjects 277k, the rest about 150k). So the cheap parts run first in one session, and Part 2 comes at the end in phases, one section per run, as far as the budget stretches. Every run writes to the same report; after Run 1, each run reads the report's Part 0 summary instead of redoing Part 0. The report can be read after any run.
+
+**Run 1: Parts 0, 1 and 3.**
 - **Repo:** as for the link check; read-only; one report file.
 - **Model of the review:** the review of 2026-11-23 (`submissions/site-review-2026-11-23.md`): persons, subjects, SPLectrum's own surfaces, outward-facing pages, posts, repo rules; findings sorted into consistency work, breadth and the like. The rules to review against: `CLAUDE.md` and the files it indexes, above all `tone-of-voice/` and `process/` (`tone-of-voice/positioning-section.md` incl. "where the thinking is, not the arguing"; `process/page-structure.md` incl. References and its Detailed rules; `process/working-rules.md`); the reviewer agent's tests in `.claude/agents/reviewer.md`.
 - **Part 0, the project first** (Jules, 2026-12-22): before reviewing, read where SPLectrum is and where it wants to go, so findings are judged against the project's direction, not only against rules. Where it is: `docs/index.md` (home), `docs/about.md`, `docs/seed/` (the principles), `docs/reality/` (the own voice: five pillars, core values), `docs/language/`, `docs/real-life/`, `docs/haicc.md`, `docs/p2p.md`, `docs/engineering/` (vision, principles, HAICC, Mycelium). Where it wants to be: `scheduled-tasks.md` (the open strands), `plan/why-a-cathedral/plan.md` (the current thread), the meta subjects' plan files (`plan/*/`), the improvement reports in `plan/improvement-reports/` (eight meta-subject reports, the subjects audit, the missing-subjects report), `plan/person-housekeeping/candidates.md`. A short summary of both opens the report.
-- **Part 1, the sweep commits:** `git log` from 2026-12-22 (the References and person-page batches were brought forward to that day); for each batch commit, sample its pages (at least one in five) and check the References rule was applied as briefed (`plan/thursday-sweeps/plan.md` section 2), no claims added beyond the page, anchors match, the new person pages (section 7) follow the template and agree with the pages that name them, the ripple links point to the right pages. List any commit that should be reverted or fixed, with the reason.
-- **Part 2, the whole site:** the state after the sweeps, by section; what is wrong now (register slips, page-voice verdicts, SPLectrum vocabulary on neutral pages, upward links, broken structure, stale statements, duplicate stories without a home, index entries missing or out of order).
-  Each finding is marked **already planned** (with a pointer to the plan or report that holds it) or **new**; the new ones lead.
+- **Part 1, the sweep commits:** `git log` from 2026-12-22 (the References and person-page batches were brought forward to that day; the queue cleanup clusters of 2026-12-23 follow them); for each batch commit, sample its pages (at least one in five) and check the References rule was applied as briefed (section 2), no claims added beyond the page, anchors match, the new person pages (section 7) follow the template and agree with the pages that name them, the ripple links point to the right pages. List any commit that should be reverted or fixed, with the reason.
 - **Part 3, the planned work itself:** overlaps (the same item owned by two plans, e.g. social cognition in the cognition and missing-subjects reports; attachment in the belonging plan), conflicts (a plan step against a rule or a later decision), stale items (plan entries the site has overtaken), and ordering (dependencies between plans, e.g. AI and cognition sharing connectionism; the being-and-becoming doorway taking tense from time). Read-only; Jules decides what changes.
-- **Report:** `submissions/site-review-2026-12-24.md`: Part 0's summary first, then Part 1 (per commit: fine / fix / revert), then Part 2 (new findings first, then already planned), grouped as the 2026-11-23 review was, then Part 3 (the plans), each finding with the page, the line and a proposed fix; a summary with the three to five things that matter most. Nothing is applied by the review; Jules decides.
+
+**Part 2, the whole site, in phases at the end.** Each phase is one run over one section, in this order (highest stakes and smallest first; the persons last, since they were just swept twice with cold reviews and Part 1 samples them already); Jules says after each phase whether the next one runs:
+
+| Phase | Section | Size |
+|---|---|---|
+| 2a | SPLectrum's own surfaces: home, about, `seed/`, `reality/`, `language/`, `real-life/`, `vocabulary/`, `tools/`, `engineering/`, `haicc.md`, `p2p.md` | ~120 pages, ~57k words |
+| 2b | Posts (`_posts/`) | 90 posts, ~64k words |
+| 2c | Positioning rings: `positioning/seed/`, `close-affinity/`, `wider-landscape/` | ~32 pages, ~27k words |
+| 2d | Subjects (`positioning/subjects/`), split by meta subject if one run cannot hold it | 276 pages, ~277k words |
+| 2e | Persons (`positioning/persons/`), by letter groups | 380 pages, ~520k words |
+
+For each section: the state after the sweeps; what is wrong now (register slips, page-voice verdicts, SPLectrum vocabulary on neutral pages, upward links, broken structure, stale statements, duplicate stories without a home, index entries missing or out of order). Each finding is marked **already planned** (with a pointer to the plan or report that holds it) or **new**; the new ones lead.
+
+**Report:** `submissions/site-review-2026-12-24.md`. Run 1 writes Part 0's summary first, then Part 1 (per commit: fine / fix / revert), then Part 3 (the plans), and leaves a Part 2 heading with one subsection per phase, filled as the phases run (new findings first, then already planned, grouped as the 2026-11-23 review was). Each finding gives the page, the line and a proposed fix. Each run updates the summary at the top with the three to five things that matter most so far, and says which phases are done. Nothing is applied by the review; Jules decides.
 
 ## 6. Optional: AI research rounds
 
