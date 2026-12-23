@@ -546,7 +546,100 @@ One line in a working file is wrong against the rule and belongs to Part 3: `pla
 
 ### 2b. Posts published or ready (`_posts/`)
 
-*To be filled.*
+Run 2b, on `main` at f9ef6b3 (branch `site-review-2b` from `site-review-2026-12-24`). Read in full: the 78 posts in `docs/_posts/` dated 2026-03-07 to 2026-12-24, all `status: ready` (about 56,000 words); the four drafts dated after 12-24 and the eight parked on 2030 dates were left out. Read against `posting-guide.md` (the review checklist, link direction, labels), `tone-of-voice/post-vs-ref-lib.md`, `tone-of-voice/tone-of-voice.md`, `process/drafted-posts.md` and `process/page-done.md` ("Who applies what"). Scripts ran the mechanical side over every post (front matter, labels against the series lists, footer against label, image and credit, headings, link form and targets, external links against the person pages, names of persons and subjects with a page, word counts, and every quotation of 25 characters or more against the library). Statements about thinkers were checked against the person and subject pages; one doubt (05-01, Bohm in Frauchiger and Renner's table) was checked at the paper and the post is right. Posts are named by date (MM-DD); line numbers are those of the file. Posts are Jules's dated records: every fix below is the smallest one, and none is applied.
+
+#### 2b.0 Summary
+
+**Counts.** 40 findings: 26 new (11 factual or broken pointers, 5 checklist, 4 links, 6 on later posts and series), 4 being thought through, 10 already planned. The link findings stand for many places each: 3 external links to a person who has a page, 52 first mentions of a person with a page left plain in 14 posts, 17 subjects likewise.
+
+**What holds.** All 78 posts have complete front matter, an image without inline style, no headings and no Blogger artefacts. Every internal link is absolute with a trailing slash and resolves; the 42 links from post to post all resolve to the right month. The footer's series matches the label on every post, and the labels in use all have a label page and stand in both series lists. From August onward the posts link most persons and subjects internally, and their quotations are on the person pages word for word (Newton, Keynes, Marx, Nagel, Walker, Ito and Sagawa, Einstein, Clausius). The factual load of the later posts (dates, page counts of years, names, who wrote with whom) held on every check made.
+
+**What matters most.**
+1. **The early posts were never backfilled with links.** The posts of March to June name persons who now have pages and leave them plain: 13 physicists in 04-26, the nine traditions of 05-10 without one link, the seven pluralists of 05-20, Whitehead and Rorty in the post named after them (05-28). And 12-20 names four people whose pages were built two days after it was last touched (N17–N20).
+2. **Pointers to "the next post" and "the previous post" no longer lead there.** The interleaving of series moved the neighbours: 06-04 promises "the next post in this seed series" and the post that takes it up is in the reality series; 07-20's "previous post" is, by date, a preamble post; 08-24's "next post" is the Stengers portrait (N7, N8).
+3. **Most factual flags on the early portraits are already in the queue** (`plan/person-housekeeping/queue.md`, l.479: James, Merleau-Ponty, Husserl, Heidegger, Stengers, Feyerabend, Renouvier). This run found four of them again from the pages alone, which confirms them: the James misquotation ("the expedient in our way of thinking"), Heidegger as Husserl's "student", "27-page" and the SEP link for Rovelli (P1–P4). New on top: the three-layer brain stated as fact in 06-28, a count of six fields where seven are named, and Di Paolo credited alone for work his page gives to De Jaegher and Di Paolo (N1–N3).
+4. **Five early statements read against a later post**, and a reader who lands on the early one could take it for the position: the seed as "the entirety of your foundation" (05-06, before the coin), alignment with Whitehead on "process and methodological rigour" (05-28), ownness as "prior to sharing" (05-16, where 09-04 has "There is no first"), creativity as "a difference experienced in private" (08-16, before uncovering), and "you make your reality" (06-12, before "neither, or both") (N21–N24). They may stand as dated records; none carries a pointer forward.
+5. **Checklist breaches are few**: one image without a photo credit (07-12), five posts without a category label, one image still served from Blogger, three `words` fields well off (N12–N15).
+
+**Per post.** No finding of any kind on 27 of the 78; on most of the others it is one link or one dated statement. Most to do: 04-26 and 05-01 (links; 05-01 is also 1,200 words against a range of 300 to 900), 05-10 and 05-28 (no person linked at all), 06-28 (N1, N2, N13, N19), 07-28 and 04-01 (the queue's flags), 12-20 (four links).
+
+**Models.** 11-12 (*The Last of the Magicians*): told in Newton's and his assistant's words, every quotation on his page. 10-20 (*The Society That Cannot Recognise*): a dispute read as a dispute over a word, the facts agreed, no verdict given. 12-01, l.24: joining and parting stated in the thinker's own terms ("for Nagel, objectivity explains convergence; here, objectivity is what convergence comes to"). 10-04, l.27: the likeness kept a likeness ("Which rhymes with the seed's pluralism, reached here by microscope"). 11-08: the linking as the checklist asks, every person with a page linked internally and external links only for those without one. 10-28, l.26–30: a quotation given with the clause that is usually left off.
+
+#### 2b.1 New findings
+
+**Factual, and pointers that no longer hold**
+
+| # | Post, line | What | Smallest fix |
+|---|---|---|---|
+| N1 | 06-28:22 "Our brain reflects this through different layers: the reptilian brain, the limbic brain, the neocortex" | The three-layer (triune) brain is stated as fact in SPLectrum's present voice; comparative neuroscience does not hold it (the older structures were not kept unchanged with new ones stacked on top). No page on the site carries it. The preamble posts 06-08 and 07-08:13 say the same, as texts of 2022 and 2024 | Drop the three names and keep "through different layers"; the preamble posts stand as dated |
+| N2 | 06-28:18 "Six serious fields" | Seven are named: aesthetics, poetics, rhetoric, hermeneutics, semiotics, structuralism, philosophy of language | "Seven" |
+| N3 | 09-04:15 "And Di Paolo put meaning in the encounter itself"; 09-04:23 "Di Paolo's coupling" | Participatory sense-making is De Jaegher and Di Paolo (2007), as the Di Paolo page has it (l.28); the same slip as 2a, N13, on the ring page of the same name | "De Jaegher and Di Paolo" at l.15, the link kept on Di Paolo |
+| N4 | 05-12:21 "In Rorty's view: there is no language that escapes its own contingency … Every language is the language of the cut that produced it." | "The cut" is the post of 05-10's own word; after the colon nothing marks where Rorty's view ends, so the sentence reads as his | A full stop and a new sentence start after "more formal", so that the cut is the post's |
+| N5 | 06-24:31 "It took me another two years to figure out that it was language that I was after" | From the post's own date (24/11/2024, l.33) to the seed (03-07) is sixteen months; 07-24:13 counts "fifteen months" from January 2025 | "another year and more", or the count Jules holds |
+| N6 | 12-20:13 "When I started with the seed principles about a year ago" | 03-07 and 05-06:13 ("born only two months ago") put the seed in March 2026, nine months before | "earlier this year" |
+| N7 | 03-22:13 "Two posts ago I started [unpacking the seed]" | The link goes to 03-07 (three posts back); the unpacking post, two back, is 03-12 | Link to `/blog/2026/03/lets-make-the-seed-concrete/` |
+| N8 | 06-04:23 "The next post in this seed series takes that up"; 07-20:13 "In the previous post"; 08-24:33 "The next post will focus on cognition and the seed principles" | None is linked, and none is the neighbour any more. 06-04: the post that takes it up is 06-12, labelled reality; the next seed post is 09-01. 07-20: the previous post by date is the preamble post of 07-16; meant is 07-12. 08-24: the next post is 08-28 (Stengers); meant is 09-01 | Link the words to the post meant (06-12, 07-12, 09-01); in 06-04 drop "in this seed series" |
+| N9 | 09-08:24 "the close-affinity piece on [cognition and core philosophy](/positioning/seed/cognition/)" | The page is a seed-ring piece | "the seed-ring piece" |
+| N10 | 07-24:13 "half a year before SPLectrum was concieved (07/01/2025) as a software DSL engine project" | The date is the post's own but stands after "conceived" and reads as the date of conception; the footer (l.39) is the only preamble footer without its date | Move the date to the footer, as on the other preamble posts |
+| N11 | 06-24:13 "was were it failed"; 07-24:13 "concieved" | Typos | "where"; "conceived" |
+
+**Checklist**
+
+| # | Post, line | What | Smallest fix |
+|---|---|---|---|
+| N12 | 07-12 (end) | An Unsplash image (l.11) and no photo credit; the only post without one (05-22 shows the site's own screenshot) | Add the `---` and credit line |
+| N13 | 06-01, 06-08, 06-16, 06-24 `[preamble]`; 06-28 `[reality]` | A series label and no category ("Every post has at least one category") | 06-28: add philosophy; the four preamble posts: a category each, as 07-01, 07-08, 07-16 and 07-24 have |
+| N14 | 06-08:11 | The image is served from `blogger.googleusercontent.com`; the credit names Hal Gatewood on Unsplash. The only remote image not on Unsplash | The Unsplash URL of the same photo at `w=700` |
+| N15 | 05-12 `words: 640` (about 540); 05-22 `words: 487` (about 605); 09-12 `words: 757` (about 640) | The field is off by 15 to 25 per cent; elsewhere it is within about a tenth. 05-01 runs to about 1,200 words, 04-26 to about 900, against the range of 300 to 900 | Update the three fields; the length is Jules's |
+| N16 | 03-22:17 | *Tractatus Logico-Philosophicus* linked to Wikipedia; the checklist keeps work links to the person pages. The only one in the posts | Drop the link (Wittgenstein is linked at l.13) |
+
+Noted, not counted: 10-04:31 and 12-12:32 give "Basal cognition in close affinity" and "The basal cognition subject" where the form asks page titles, because both pages are titled *Basal Cognition*; the person See-alsos leave out the years of the page titles, consistently; 05-06:32 carries "Continued in …" inside the footer; 05-24:45 gives the home page as its See also.
+
+**Links** (posts may link down; all are first mentions)
+
+| # | Post, line | What | Smallest fix |
+|---|---|---|---|
+| N17 | 04-11:41 David Wheeler (Wikipedia); 08-12:17 Galileo (Wikipedia) | Both have a page. With 07-24:21 (P4) these are the only external links to a name with a page, of 113 external links, photo credits included | `/positioning/persons/w/wheeler-d/`; `/positioning/persons/g/galileo/` |
+| N18 | 03-27: Descartes (17), Dewey (23). 04-01: Ryle (27), Kant (31). 04-26: Galileo (13), Newton (15), Maxwell (21), Einstein (23), Planck (25), de Broglie and Schrödinger (27), Heisenberg (29), Born (31), Bohr, Bohm and Everett (35), Bell (39). 05-01: Bohm and Everett (17), Bell (19), Gell-Mann (23), van Fraassen (33), Einstein (35). 05-04: Rorty (17). 05-10: Heidegger (13), Heraclitus (20), Fichte (24), Derrida (33), Saussure (38), Nagarjuna (57). 05-20: James, Whitehead, Feyerabend, Goodman, Berlin, Wittgenstein, Arendt (15). 05-28: Whitehead, Rorty (13). 06-04: Russell (17), Rorty (23). 11-04: Newton (31), Kuhn (35). 11-20: Plato (13), Locke (19), Collingwood (21). 12-08: Cronin (20). 12-12: Ito (18). 12-20: Tai-Danae Bradley (15, `b/bradley-td`), Terilla (19), Vlassopoulos (21), Gastaldi (23) | 52 persons with a page named without a link, in 14 posts. The backfill rule (`posting-guide.md`, "Backfill when a new person/subject page is created") asks the first mention on each page to point inward; the guide's "about 5 links per post" speaks against linking all 13 in 04-26 | Jules's choice per post. First: 12-20 (the four pages were built for this cast on 12-22), 05-10 and 05-28 (no person linked in either), 05-20 |
+| N19 | 11-08:15 "definitions of life" (`subjects/l/life/definitions/`, the post's own subject, not in its See also); 12-20:21 (`subjects/c/ct/category-theory-of-language/`, `…/enriched-category-theory/`); 05-06:13 and 07-24:21 relational quantum mechanics; 06-04:13 philosophy of organism; 06-12:13 category theory; 06-28:18 hermeneutics, semiotics, structuralism, philosophy of language; 09-12:15, 17 behaviourism, psychoanalysis; 05-10:24, 28, 32 German idealism, phenomenology, structuralism; 08-28:17 cosmopolitics; 11-04:35 philosophy of science | 17 subjects with a page named plain, where the subject is what the sentence is about | As N18; first 11-08 (See also) and 12-20 |
+| N20 | 05-10:63; 05-28:27 | Both give `/seed/` as See also; each has a ring piece on exactly its matter (`/positioning/seed/being-as-tension/`, `/positioning/seed/two-pronged-anti-representationalism/`) | Add the ring piece to the See also |
+
+**Against a later post, and series**
+
+| # | Post, line | What | Note or smallest fix |
+|---|---|---|---|
+| N21 | 05-06:13 "those 6 lines, to us as the entirety of your foundation to build on" | 06-12:15–21: the seed is one side of the coin; the content side is built "from three core values, not from seed principles" | Dated; a reader starting at *SPLectrum and First Principles* meets the seed as the whole. No fix needed beyond a pointer if Jules wants one |
+| N22 | 05-28:17 "aims for alignment with Whitehead on process and methodological rigour"; 05-28:25 | 06-04:21–23 and 06-12:17 make Whitehead the case of a content language claiming to be structure; 06-12:13 sends the formal wish to category theory | Dated; the post's closing question is answered in 06-12, which it does not point to ("A future post", l.17) |
+| N23 | 05-16:23 "ownness … the more fundamental layer — prior to sharing, not produced by it"; 05-16:17 | 06-20:17–19 says "privacy first, belonging second" and takes it back in the next paragraph; 09-04:21 "There is no first"; 12-01:20 "the tools belong to the sharing before they belong to the thinker" | Dated; with "ownness", "luminosity" (05-18) and "pathological P3" (05-24) it is vocabulary that did not return (Part 0, 0.3) |
+| N24 | 06-12:23 creativity as "an expression of difference against what we have in common"; 08-16:19, 23 "a difference experienced in private"; 06-12:25 "you make your reality" | 12-16:23 puts one act under the faces, uncovering; 12-24:17 answers found or made with "Neither, or both". 12-16:17 links back to 08-16; nothing points forward | Dated. The same half is what the ring pages still carry (2a, N1) |
+| N25 | 05-04:13 "published as GitHub pages"; 05-04:29 the layered cadence; 06-16:21 "The bacteria that outnumber our own cells" | The site is on Cloudflare Pages and the cadence is the fixed grid (`posting-guide.md`); 12-08:24 has "about as many as the cells we are made of" | Dated records; no fix |
+| N26 | Series labels | The guide's own example of *positioning* (Whitehead) is labelled seed (05-28, 06-04). The five pluralism portraits share one form ("Where does he stop?") and sit in two series: James and Renouvier in positioning, Feyerabend, Berlin and Stengers in conversations. Three conversations posts meet no thinker and speak in the own voice (08-08, 08-24, 10-01), as does 09-16 in positioning. The cognition run of 08-24 to 10-04 passes through four series | Per-post calls, Jules's; listed so the label pages can be read with it in mind |
+
+#### 2b.2 Being thought through
+
+| # | Post, line | What | Capture |
+|---|---|---|---|
+| T1 | 05-20:35 "Shared subjective objectivity … There are many objectivities"; 06-20:21, 31; 08-08:29 "Will it eventually converge into one …? I don't know, and I don't think it matters" | Three wordings before 12-01:24 ("objectivity is what convergence comes to", convergence "in widths"); the reality side has a fourth, the limit never reached | `the-nowhere-context.md`, `stability-by-spreading.md`; 2a, T6; Part 3, Q3 |
+| T2 | 05-06:24 life as "a region on the gradient of self-sustaining language"; 09-24 and 10-04:13 cognition "below the nervous system" | 11-08:31–33 parts life from alive and 12-08 reads technology as life, not alive; 12-12:28 reads cognition off the demon, with no life in it | `blinding-light-and-the-cognition-corridor.md`; `plan/life/`; 2a, T2 |
+| T3 | 05-20:37 "remedial response where it isn't, aimed at minimising cross-community harm" | 07-20:15 makes the ethics "not normative but descriptive" and the reality page stops at the surfacing of collisions; what follows a collision is the open chain | `resonance-not-order.md`, `absolutes-safety-and-enforcement.md`; 2a, T5 |
+| T4 | 05-01:23–25, 43–47 | Decoherence is introduced under the decoherent histories of Griffiths, Gell-Mann and Hartle, without Zeh or Zurek (both have pages now), and "anchoring" is the post's word for what the capture calls spreading | `stability-by-spreading.md`, `decoherence-zurek-research.md`; Part 3, Q2; 2a, P10 |
+
+#### 2b.3 Already planned
+
+All are in `plan/person-housekeeping/queue.md` as "Post flags from the person rounds, Jules's call" (l.479) unless another line is given. P1 to P4 were found again in this run from the pages alone.
+
+| # | Post, line | What | Smallest fix, where there is one |
+|---|---|---|---|
+| P1 | 07-28:15 "the expedient in our way of thinking" | James: "the expedient in the way of our thinking" (*Pragmatism*, Lecture VI; so on his page, l.30) | Correct the quotation |
+| P2 | 04-06:31 "Heidegger, Husserl's student"; 04-21:30 "who was his student" | Assistant, 1919–23; habilitated under Rickert (both pages) | "assistant" |
+| P3 | 05-01:33 "a 27-page engagement" | pp. 390–417, 28 pages (van Fraassen page, l.39) | "28-page" |
+| P4 | 07-24:21 | Carlo Rovelli linked to the SEP entry on relational quantum mechanics; he has a page | `/positioning/persons/r/rovelli/` |
+| P5 | 07-28:15, 17, 19, 21 | "held the chair of philosophy"; "the first self-avowed pluralist" (James credited Renouvier); "pluriverse" (his word is "multiverse"); "He kept pragmatism personal" against "We trade on each other's truth" | As the queue has them |
+| P6 | 04-01:17, 25, 27; 04-21:32 | Husserl's "abyss" as a separation of consciousness from reality; mirror neurons as "proof"; "I do not see much that separates us" (Royaumont) not found; the hand shielding the face not in *Phenomenology of Perception* | As the queue has them |
+| P7 | 08-28:13, 17, 21 | Stengers: the cosmos "what would have to be constructed", "the ecology is meant literally", tolerance as "the referee smiling" put in her mouth, "widely credited", Prigogine's "research team" | As the queue has them |
+| P8 | 03-22:23; 04-06:17, 23; 08-04:19; 08-12; 11-04:15; 05-12:25; 09-01:19 | §43 without "though not for all"; "poses no threat to theologians" (l.26, left as a dated record); "what works, goes, no strings attached"; "the second of the *Essais*" (the first part of the second); the Feyerabend story; Rovelli's line as an argument he credits to Aristotle; the pointer to the historicity seed page for Bergson; "meaning expressed in language" read on from Bergson | As the queue has them |
+| P9 | 11-01:27–29; 08-12:19; 12-04:24 and 12-12:18; 11-08:23; 11-16:14 | What the posts say and the person page does not yet carry: Putnam's "error" and the unrecoverable past (l.34), "flippant Dadaist" (l.68), methylation as the demon's memory (l.73), Margulis's sentence (l.348), "December 1867" and "to pick a hole" (l.349) | Page-side work; the posts stand |
+| P10 | The posts as a whole | "Posts and affinity pieces do not link to person pages" (`queue.md`, l.454) runs against the checklist's item 4 and the link-direction rule; 2a noted it for the rings, and it is as wrong for posts (N17, N18) | Correct the line with Part 3 |
 
 ### 2c. SPLectrum's own surfaces (home, about, `seed/`, `reality/`, `language/`, `real-life/`, `vocabulary/`, `tools/`, `engineering/`, `haicc.md`, `p2p.md`)
 
