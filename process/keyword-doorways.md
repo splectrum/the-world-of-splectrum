@@ -36,7 +36,7 @@ They are three jobs, not three versions of one job, and the register differs in 
 
 Keywords, and the state of each doorway. To be kept current; not every keyword will warrant one, and that call is collaborative.
 
-- **Cognition** — built. Meta subject with Philosophy / Biology / Neuroscience facets; pointer layer plus insight overlay, no externals. First instance.
+- **Cognition** — built. Meta subject with Philosophy / Biology / Neuroscience / Cognitive science facets; pointer layer, no insight overlay since the rebuild of 2026-12-23. First instance.
 - **Emergence** — built. Eight-page bundle: landing, the types, paradigm cases, the field's own sortings, relation with mechanism, the overviews, the principals, under other names. Second instance; the one that established the strategy is reusable.
 - **Belonging** — parked. A core value, so the position already holds it central; scoped separately. Backing is thin (Durkheim, Moffett, Tomasello, Henrich exist; the social-identity, belongingness and nationalism clusters do not), and the field's own words are membership / group identity / social identity / solidarity — so rule 5 applies.
 - **Evolution** — built 2026-09-30: the doorway at `/positioning/subjects/e/evolution/`, sorted by meaning rather than domain, with the reality page linking to it. The agency/telescopic thread is its living case and proceeds independently.

@@ -82,4 +82,4 @@ Workers were accused of *sabotage* when they worked slowly on purpose. But the o
 
 ---
 
-See also: [Economic change](/positioning/subjects/e/evolution/economic-change/) · [Social construction of reality](/positioning/subjects/s/social-construction-of-reality/)
+See also: [Economic change](/positioning/subjects/e/evolution/economic-change/)

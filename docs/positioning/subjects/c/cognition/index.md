@@ -1,12 +1,12 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-23
 title: "Cognition"
-description: "Resources on cognition as the process of acquiring knowledge and understanding through experience, gathered across biology, neuroscience and philosophy."
+description: "Cognition across its fields: cognitive science and its rival accounts, the brain, the mind in philosophy, growing up, animals, cells and machines."
 index_name: "Cognition"
 field: "meta subject"
 meta_subject: true
-summary: "Cognition is the process of acquiring knowledge and understanding through experience. This meta subject gathers the work on that process across biology, neuroscience and philosophy: cognition below the nervous system, models of the brain at work, and the philosophical traditions on experience and knowing."
+summary: "Cognition, from the Latin for getting to know, is used of human thinking and knowing, of what brains and computers do with information, and, disputedly, of what every living thing does to stay alive. This meta subject gathers the work under that word: cognitive science and its rival accounts, the brain, the mind in philosophy, learning and growing up, language, animals and cells."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Cognition
@@ -15,18 +15,26 @@ summary: "Cognition is the process of acquiring knowledge and understanding thro
 
 {% include subject-summary.html %}
 
-Everything that falls within that definition and is actively considered by this site belongs here, across disciplines and sources; the bundle grows as more facets are taken up.
+**[Cognitive science](/positioning/subjects/c/cognition/cognitive-science/)** asks what the word covers, and what kind of thing cognition is: working on symbols by rules, a network that learns, something that changes all the time like the governor of a steam engine, something done with body and world, a guess at what comes next, or what every living thing does. For each there are people who hold it and others who object.
 
-## Biology
+**[The brain](/positioning/subjects/c/cognition/neuroscience/process-models/)** has three well-known theories here: [Edelman](/positioning/persons/e/edelman/) on how it learns to find its way, [Baars](/positioning/persons/b/baars/) and Dehaene on what we notice, Rao, Ballard and [Friston](/positioning/persons/f/friston/) on guessing. What the brain expects when it hears music is told under [expectation, prediction and the brain](/positioning/subjects/l/language/music-and-meaning/expectation-prediction-and-the-brain/).
 
-- **[Basal cognition](/positioning/subjects/b/basal-cognition/)** — the research field studying cognition below the nervous system; what it brings to cognition is the spread of cases — acquisition through experience readable at every scale of life, from bacterium to cell collective, with no complexity threshold.
+**[Behaviourism](/positioning/subjects/b/behaviourism/)** wanted to do without the inside. Cognitive science began by turning against it.
 
+**[Philosophy](/positioning/subjects/c/cognition/philosophy/core/)** asks where our knowledge comes from, whether the mind adds something to what the senses give, whether we see things or pictures of them, and whether knowing is first of all doing. [Epistemology](/positioning/subjects/e/epistemology/) asks when a belief is knowledge, [phenomenology](/positioning/subjects/p/phenomenology/) how things are given to us, and [Yogācāra](/positioning/subjects/y/yogacara/) looks at how experience is made up.
 
-## Neuroscience
+**[Enactivism](/positioning/subjects/e/enactivism/)** and **[ecological psychology](/positioning/subjects/e/ecological-psychology/)** look for cognition not in the head alone but between a living thing and its world. That a notebook can belong to the mind is argued by [Clark](/positioning/persons/c/clark-a/).
 
-- **[Process models of the brain](/positioning/subjects/c/cognition/neuroscience/process-models/)** — what it brings to cognition is insight per aspect: three models, each a different kind of thing — structure built over time, activation in the moment, a world model corrected against arrival.
+**[Developmental psychology](/positioning/subjects/d/developmental-psychology/)** asks how children come to know and to speak. What they bring with them is argued under [nativism](/positioning/subjects/n/nativism/), and that they build what they know under [constructivism](/positioning/subjects/c/constructivism/).
 
-## Philosophy
+**Memory** is for [Bartlett](/positioning/persons/b/bartlett/) not a store. We put what happened together anew.
 
-- **[Cognition in core philosophy](/positioning/subjects/c/cognition/philosophy/core/)** — what it brings to cognition is convergence: independent traditions, Western and Eastern, arriving at the same refusal — no experiencing first and cognising after.
-- **[Cognition as a property of life](/positioning/subjects/c/cognition/philosophy/biology/)** — what it brings to cognition is reach: the philosophical case that the process extends as far as life itself, stated long before the empirical field existed.
+**With others** we learn to think, for [Vygotsky](/positioning/persons/v/vygotsky/) through language and for [Tomasello](/positioning/persons/t/tomasello/) because we can intend something together.
+
+**[Language and thought](/positioning/subjects/l/language/language-and-thought/)** asks whether we think differently in different languages.
+
+**[Animals and cells](/positioning/subjects/c/cognition/philosophy/biology/)**: how far does cognition reach? [Basal cognition](/positioning/subjects/b/basal-cognition/) studies it in living things without nerves, [autopoiesis](/positioning/subjects/a/autopoiesis/) starts from how a cell makes itself, and [biosemiotics](/positioning/subjects/b/biosemiotics/) speaks of signs where others speak of cognition.
+
+**Machines**: can one think? [Turing](/positioning/persons/t/turing/) proposed to ask instead how well it does in a game. [Searle](/positioning/persons/s/searle/) used a room to argue that running a program is not enough.
+
+**The mind as it evolved** is what [Cosmides](/positioning/persons/c/cosmides/) and [Tooby](/positioning/persons/t/tooby/) study. They think of many special abilities that were once useful to our ancestors.

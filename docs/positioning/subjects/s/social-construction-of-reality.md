@@ -1,11 +1,11 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-23
 title: "The Social Construction of Reality"
-description: "The social construction of reality: Berger and Luckmann's dialectic of externalisation, objectivation and internalisation, Searle, and the realism debates."
+description: "The social construction of reality: how what people do becomes a world that stands over them. Berger and Luckmann, money, names, scientific facts, power."
 index_name: "Social construction of reality"
 field: "sociology, philosophy"
-summary: "The social construction of reality is the position that the everyday world people take as given, with its institutions, roles and categories, is a human product, made through shared activity and held in place by continued practice. Its classic statement is Peter Berger and Thomas Luckmann's 1966 treatise in the sociology of knowledge, with its dialectic of externalisation, objectivation and internalisation. The wider family includes John Searle's institutional facts and Ian Hacking's looping kinds, and is disputed over realism and relativism."
+summary: "The social construction of reality is the view that much of the world we take for granted, such as money, marriage or the law, exists because people act as they do and take it to exist. Peter Berger and Thomas Luckmann gave it its name in 1966. Others have said the same of kinds of people and even of scientific facts, and over this last claim there has been a long dispute."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > The Social Construction of Reality
@@ -14,94 +14,89 @@ summary: "The social construction of reality is the position that the everyday w
 
 {% include subject-summary.html %}
 
-The phrase is the title of Peter [Berger](#berger-1966) and Thomas [Luckmann](#berger-1966)'s *The Social Construction of Reality: A Treatise in the Sociology of Knowledge* (1966), the work that gave the idea its name and its most developed statement, and it now labels a wider family of positions in sociology and philosophy about how a shared world becomes objective for those who live in it. The [International Sociological Association](#isa-1998) ranked the book among the most influential works of twentieth-century sociology.
-
-The claim is easily overstated and easily dismissed on the overstatement. It is not that individuals invent the world at will, nor that anything can be made real by wishing it so. The constructed world confronts each person as a massive, resistant fact they did not choose and cannot simply revise — that resistance is central to the account, not an embarrassment to it. What is claimed is that this facticity is *produced and sustained socially*: real, objective, and constraining for those inside it, while depending for its existence on the ongoing activity that keeps it in being.
+"Well, it's time for me to get to the station." "Fine, darling, have a good day at the office." People who talk like this take a whole world for granted: a marriage, work, a city in which nothing will happen. "Fine, darling, don't forget to take along your gun" would be another world. The example comes from [Peter Berger](/positioning/persons/b/berger/) and [Thomas Luckmann](/positioning/persons/l/luckmann/). Their book [*The Social Construction of Reality*](#berger-1966) (1966) asks how something that people do can become a world that stands over against them. In a vote of the [International Sociological Association](#isa-1998) it came fifth among the books of the century.
 
 ---
 
-## Berger and Luckmann's dialectic
+## How does a habit become an institution?
 
-The core of the 1966 book is a three-moment account of how a shared world is produced and passed on. The moments are simultaneous and continuous, not stages in a sequence — society is described as a dialectic running all three at once.
+*Society is a human product; society is an objective reality; man is a social product.* In this sentence they put it together. It names three things that go on at the same time.
 
-**Externalisation.** Human activity pours out into the world — habits, ways of doing things, arrangements between people. Because human beings are, on the authors' reading (following Gehlen), biologically underdetermined — not fitted by instinct to a fixed environment — they must build a stable world for themselves, and they do so through activity that lays down regularities.
+**Externalisation.** Human activity pours out into the world: habits, ways of doing things, arrangements between people. An animal has instincts that fit it to its surroundings. We have hardly any, they say after Arnold Gehlen. So we must build ourselves a world that lasts.
 
-**Objectivation.** Those regularities congeal into a facticity that confronts their makers as something outside them. Repeated action becomes **habitualisation**; shared, reciprocal habitualisation becomes **institutionalisation**; and an institution, once established, stands over against the individual as an external, objective given — experienced as having a reality of its own, though it is a human product. Language is the primary vehicle: it objectivates shared experience and makes it available as a stock of knowledge.
+**Objectivation.** What one does often becomes a habit. When certain people always do certain things for certain others, and all count on it, it is an institution, such as marriage or the law. It was there before I was born and will be there after me. I cannot wish it away. And still it is nothing but what people do. Language keeps it fast and makes it possible to pass it on.
 
-**Internalisation.** The next generation takes the objectivated world back in through **socialisation**, and comes to inhabit it as simply the way things are. **Primary socialisation** — childhood induction into the world, emotionally charged and not experienced as one option among others — installs the first and deepest layer; **secondary socialisation** adds the role-specific knowledge of particular institutional sub-worlds. What was made by human activity is received by those who inherit it as objective reality, and the loop closes.
+**Internalisation.** A child takes in the world of those who bring it up. It does not learn it as one of many possible worlds, but as *the* world. What comes later, at school and at work, does not go so deep.
 
-The book's summary formula compresses the dialectic: *society is a human product; society is an objective reality; man is a social product.* Each moment is true at once, and holding all three together — without collapsing into either the claim that society is merely subjective or the claim that it is simply given — is the account's distinctive move.
+**What everybody knows.** [Max Scheler](/positioning/persons/s/scheler/) and Karl Mannheim, who studied knowledge as sociologists, had mostly thought of worked-out ideas. The two look at "the sum total of *what everybody knows*", proverbs, morals, values and beliefs, myths. For things on a larger scale there is something that explains why all this must be so, a religion for example. They call it a *symbolic universe*.
 
-Around this core sit the book's other central terms. The **paramount reality of everyday life** is the intersubjective world taken for granted in the natural attitude, against which other "finite provinces of meaning" (dreams, theory, play) are set off. **Symbolic universes** are the overarching frames — religion, myth, philosophy, science — that legitimate the institutional order and locate it within a total scheme of meaning; when a symbolic universe is challenged, **legitimation** and its machineries work to maintain it. **Plausibility structures** are the social bases — the communities and conversations — that keep a given world credible to those who hold it; a reality persists only as long as its plausibility structure does.
-
-[Berger and Luckmann](#berger-1966) also redefined the **sociology of knowledge** itself. Where Mannheim and [Scheler](/positioning/persons/s/scheler/) had, on the book's account, trained it on ideas, ideologies, and theoretical thought, Berger and Luckmann turned it toward the **knowledge of everyday life** — "the sum total of *what everybody knows*" about the social world, the common-sense stock of typifications and recipes through which ordinary reality is handled. The theoretical constructions of intellectuals became, on this view, a thin and specialised layer atop the vast body of taken-for-granted knowledge that actually holds a society together.
+**Where they had it from.** "Most of the book is of course [Schutz](/positioning/persons/s/schutz/)", Luckmann said later ([interview](#dreher-2016)). Both had studied with him in New York. From [Émile Durkheim](/positioning/persons/d/durkheim/) they took that society acts on us from outside ([1895](#durkheim-1895)), from Max Weber that it consists of what people mean by what they do, and from [George Herbert Mead](https://en.wikipedia.org/wiki/George_Herbert_Mead) that one becomes somebody through others.
 
 ---
 
-## Lineage
+## What makes a piece of paper money?
 
-The account is a synthesis, and its architects were explicit about the debts.
+Not the paper. It is money because all of us treat it as money. For [John Searle](/positioning/persons/s/searle/) ([1995](#searle-1995)) this is how it is with presidents, borders and marriages too. Something counts as something under certain conditions. That is a fact, and one can be mistaken about it. But without people there would be no such fact. With the height of a mountain it is otherwise. This is there without us, and Searle insists on it.
 
-**[Alfred Schutz](#schutz-1932)** is the most direct. Berger and Luckmann both studied under him at the New School, and the book's phenomenological foundation — the lifeworld, the natural attitude, typifications, the stock of knowledge at hand, the structure of the everyday world as intersubjectively given — is Schutz's, applied to the sociology of knowledge. Schutz in turn had married [Husserl](/positioning/persons/h/husserl/)'s phenomenology to Weber's interpretive sociology of meaningful action.
-
-**Émile [Durkheim](/positioning/persons/d/durkheim/)** supplies the objectivity side: social facts as "exterior and constraining," collective representations, the reality of society *sui generis*. **George Herbert Mead** and symbolic interactionism supply the internalisation side: the self arising through social interaction, the "generalised other" taken inward. The book is in part an attempt to hold Durkheim's "society as objective reality" and Weber's and Mead's "society as subjective meaning" together in a single frame — which is what the externalisation/internalisation dialectic is built to do.
-
-Behind these stand **Karl [Marx](/positioning/persons/m/marx/)** (social being conditioning consciousness; the world as human activity objectified), **[Hegel](/positioning/persons/h/hegel/)** (objective spirit — *Geist* externalised in institutions, law, and custom — the deep proto-source of the whole externalisation figure), and philosophical anthropology: [Max Scheler](#scheler-1928), whose lecture of 1928 calls a being with spirit "world-open" (*weltoffen*, p. 47), Arnold Gehlen (the world-openness of the biologically underdetermined human) and Helmuth Plessner.
+[Francesco Guala](#guala-2016) (2016) objects that belief alone is not enough. All could take a currency to be good, and it would still be worthless if one gets nothing for it. For [Cornelius Castoriadis](/positioning/persons/c/castoriadis/) a society goes further than to agree on things. It creates out of itself what is to have meaning for it at all.
 
 ---
 
-## The wider family
+## Can a name make people?
 
-"Social construction" spread well beyond the 1966 book, and the positions travelling under the name are not all the same.
+A mountain does not care what it is called. People do. If a doctor says to somebody that he has a multiple personality, he may begin to behave like this. Then what the word means changes too. [Ian Hacking](#hacking-1999) (1999) speaks of *looping*: the name changes people, and people change the name.
 
-**John [Searle](#searle-1995)**, in *The Construction of Social Reality* (1995), gave a philosophical account of one part of the territory: how there can be **objective facts that exist only by human agreement**. His apparatus is the **status function** — the assignment of a function to something that it does not perform by its physical nature but only because it is collectively accepted as having it — captured in the formula *"X counts as Y in context C."* A piece of paper counts as money, a person counts as president, a line counts as a boundary. These **institutional facts** rest on **collective intentionality** and **constitutive rules**, and are distinguished from **brute facts** (a mountain's height) that hold independently of any agreement. Searle's account is notable for combining social construction about institutions with a firm realism about the brute physical world — he is not a global constructionist, and read himself as opposing the relativist uses of the phrase.
-
-Neighbouring this are Margaret Gilbert's **plural subjects** and joint commitment, Raimo Tuomela's **we-mode** intentionality, and, in economics and law, the treatment of institutions as settled, self-reproducing practice: money as pure collective acceptance, and H. L. A. Hart's **rule of recognition** (law existing because officials continue to treat certain rules as authoritative). Maurice Halbwachs's **collective memory** treats even the shared past as an inherited construction; [Cornelius Castoriadis](/positioning/persons/c/castoriadis/)'s **social imaginary** casts society as self-instituting; [Mary Douglas](#douglas-1986)'s *How Institutions Think* and the institutional economics of [Veblen](/positioning/persons/v/veblen/), Commons, and North all read institutions as objectivated habits of thought.
-
-A separate and much-contested extension runs through the **sociology of scientific knowledge** and science studies, where "social construction" was applied to scientific facts themselves — the claim that what counts as scientific knowledge is shaped by social processes, not dictated by nature alone. This is where the phrase became a flashpoint (see below), and where its defenders and critics most often talk past each other over what "constructed" is being claimed.
+**Race and sex.** One is not born a woman but becomes one, [Simone de Beauvoir](/positioning/persons/b/beauvoir/) had written in 1949. In the United States somebody long counted as black if he had a single black ancestor. No law of nature says this. It was a rule, and it served to keep certain people down, wrote the philosopher Charles Mills. Many philosophers today hold that races are real in the way in which such rules are real, and not as kinds in biology. [Ron Mallon](#mallon-2024) (2024) gives a survey. He also shows how much the same words can mean. Is it only our idea of something that has been made, or the thing itself? Has society caused it, or does it consist in what society does?
 
 ---
 
-## Objectivity and the philosophical neighbours
+## Are scientific facts made too?
 
-The book's central puzzle — how something made by us can nonetheless be genuinely objective — is one that several philosophical traditions approach from their own directions, and the subject sits in conversation with them.
+**In the laboratory.** [Bruno Latour](/positioning/persons/l/latour/) and Steve Woolgar watched researchers at work ([1979](#latour-1979)). A sentence begins as a guess. It is doubted, tested and quoted, and one day it is a fact, and nobody asks any more who said it. They do not say that there are no facts. But that something is *out there* is for them the result of the work and not its cause. In Edinburgh others argued that quarrels in science ended because of the interests of those who took part.
 
-The pragmatist line ties objectivity to **inquiry**: [Peirce](/positioning/persons/p/peirce/)'s truth as the opinion fated to be agreed by all who investigate, the ideal point on which inquiry converges, with the real as the object that opinion represents, and [Putnam](/positioning/persons/p/putnam/)'s internal realism, which he held until about 1990 and on which truth is idealised rational acceptability rather than correspondence to a mind-independent order. [Habermas](/positioning/persons/h/habermas/)'s discourse theory grounds validity in the conditions of communication oriented toward agreement — though its idealised consensus is itself contested. [Wittgenstein](/positioning/persons/w/wittgenstein/)'s later work runs alongside all of these: forms of life, agreement in judgments as the bedrock of shared practice, and the inherited world-picture of [*On Certainty*](#wittgenstein-1969) that one is socialised into rather than argued into.
+**Against it.** Dinosaurs were there before anyone spoke of them. Science can make us believe in them, says Paul Boghossian, but it cannot make *them* ([Maria Baghramian](#baghramian-2011) tells the dispute). That science is the work of many people does not speak against it, says [Philip Kitcher](/positioning/persons/k/kitcher/) ([1993](#kitcher-1993)). Under some conditions it is just this that helps it to find the truth.
 
-The critical-realist tradition of Roy Bhaskar and Margaret Archer offers a pointed alternative from within social theory: a **stratified social ontology** on which social structure is real and causally efficacious yet dependent on the activity it governs — [Archer](#archer-1995)'s morphogenetic cycle (structure inherited, conditioning agency, reproduced or transformed by it) is a direct rival account of the same dialectic Berger and Luckmann describe, and one that insists construction does not exhaust reality.
-
-Ian **[Hacking](#hacking-1999)**'s *The Social Construction of What?* (1999) is the standing critical clarification: much construction-talk, he argued, is confused about *what* is claimed to be constructed — the idea, the object, or the experience — and about how radical the claim is meant to be. His notion of **looping kinds** — classifications of people that change the people classified, who then react back on the classification ("making up people") — marks the place where social construction is least disputable and most illuminating, and is itself a contribution to the subject as much as a critique of it.
-
-Non-Western thought carries cognate positions without the individualist starting point the Western debate assumes: **Ubuntu**, on which the shared relational order is the *condition* of personhood rather than a construction laid over pre-social individuals, and the Confucian account of ritual (*li*) as the cultivated form through which a shared human world is sustained.
+**The hoax.** In 1996 the physicist Alan Sokal sent a journal an article that imitated this kind of theory and was, in his words, "liberally salted with nonsense". It was printed, and he revealed it. The physicist [Steven Weinberg](#weinberg-1996) (1996) agreed with him. The laws of nature are as real as the stones in the fields, and not like the rules of baseball. But it does not help, he adds, to make fun of views that one's opponent denies holding. Latour [wrote](#latour-2004) later that he had never wanted to get away from the facts, but closer to them.
 
 ---
 
-## Disputes and contested reception
+## What exactly is said to be made?
 
-The subject is defined as much by the arguments over it as by its statements.
+Hacking finds that the two sides differ on three points. Could science have gone quite another way and been just as successful? Is the world itself divided into kinds, or do we divide it? Why does a result last, because of the thing, or because of those who hold it? Clear and honest people can go on disagreeing about this for ever, he thinks.
 
-**The realism question.** The sharpest and most persistent dispute is over how far the claim reaches. That *institutions* are socially constructed is close to uncontested; that *scientific facts*, or the natural world itself, are socially constructed is fiercely contested, and the "science wars" of the 1990s were fought largely over this. Critics — forcefully the physicist Alan Sokal — charged that strong constructionist claims about scientific knowledge either trade on an equivocation (the *process* of inquiry is social; the *findings* need not be merely social) or collapse into an untenable relativism. Defenders reply that the target was always the social shaping of what gets accepted as knowledge, not the denial of a mind-independent world. Hacking placed himself between the camps. Berger and Luckmann themselves stayed with the everyday and social world and did not make the strong claim about natural science; much of the controversy attaches to later, more radical extensions of the phrase.
+If much is made by people, is then everything equally right? No, says Baghramian. There can be plain truths about money and universities, although there need not have been either.
 
-**The relativism charge.** If reality is constructed, does anything go? The standard construction­ist reply distinguishes *constructed* from *arbitrary*: a construction is a collective achievement with its own stubborn facticity, binding on those within it and revisable only through social process, not a free choice open to the individual. Whether that reply fully escapes relativism, or only relocates it, is a live argument — and one the subject shares with [pluralism](/positioning/subjects/p/pluralism/) and the constructivist [epistemologies](/positioning/subjects/e/epistemology/) it borders.
+Berger and Luckmann had spoken of daily life. They said nothing of the kind about nature. The sociologists of science were hardly influenced by their book, said Luckmann. [Herman Paul](#paul-2025) (2025) finds that many who quote it have taken over little more than its title.
 
-**The agency and structure problem.** Berger and Luckmann were criticised, from within sociology, for an account in which the objectivated world can seem to overwhelm the agency that produced it — internalisation running so deep that the scope for individuals to remake their world drops out of view. The critical-realist and later practice-theoretic accounts (Bourdieu's habitus, Giddens's structuration) can be read as attempts to restore the balance the dialectic was meant to hold.
+---
 
-**Over-extension.** As the phrase spread, "socially constructed" was applied to almost everything, often as a gesture rather than an analysis. Hacking's book is in part a plea to say *what* is being claimed and *how strongly*; the looseness of the popular usage is a real feature of the subject's reception, not merely a misunderstanding of it.
+## And where is power?
+
+The book forgets power, objected Pierre Bourdieu. Yet it says: "He who has the bigger stick has the better chance of imposing his definitions of reality." [Jochen Dreher](#dreher-2015) (2015) quotes this and shows that there is more on power in it than one has seen.
+
+If society makes us, how can we change it? [Margaret Archer](#archer-1995) (1995) keeps the two apart. What people have made then has an effect of its own, and those who come later find it there. They can go on with it or change it. For Anthony Giddens the two belong together. The rules exist only as long as we follow them, and only because there are rules can we do anything.
 
 ---
 
 ## References
 
 - <span id="archer-1995"></span>**[Archer, Margaret S.](https://en.wikipedia.org/wiki/Margaret_Archer)** (1995). [*Realist Social Theory: The Morphogenetic Approach*](https://doi.org/10.1017/CBO9780511557675). Cambridge: Cambridge University Press.
+- <span id="baghramian-2011"></span>**Baghramian, Maria** (2011). [Constructed worlds, contested truths](https://doi.org/10.1515/9783110325904.105). In *The Problem of Relativism in the Sociology of (Scientific) Knowledge*, 105–130. De Gruyter.
 - <span id="berger-1966"></span>**[Berger, Peter L.](/positioning/persons/b/berger/)** and [Thomas Luckmann](/positioning/persons/l/luckmann/) (1966). *The Social Construction of Reality: A Treatise in the Sociology of Knowledge*. Garden City, NY: Doubleday.
-- <span id="douglas-1986"></span>**[Douglas, Mary](https://en.wikipedia.org/wiki/Mary_Douglas)** (1986). *How Institutions Think*. Syracuse, NY: Syracuse University Press.
+- <span id="dreher-2015"></span>**Dreher, Jochen** (2015). [The social construction of power: reflections beyond Berger/Luckmann and Bourdieu](https://doi.org/10.1177/1749975515615623). *Cultural Sociology* 10(1): 53–68.
+- <span id="dreher-2016"></span>**Dreher, Jochen** and Andreas Göttlich (2016). [Structures of a life-work: a reconstruction of the oeuvre of Thomas Luckmann](https://doi.org/10.1007/s10746-016-9392-6). *Human Studies* 39(1): 27–49.
+- <span id="durkheim-1895"></span>**[Durkheim, Émile](/positioning/persons/d/durkheim/)** (1895). *Les Règles de la méthode sociologique*. Paris: Félix Alcan. Second edition, with a new preface, 1901. English: *The Rules of Sociological Method*.
+- <span id="guala-2016"></span>**Guala, Francesco** (2016). [*Understanding Institutions: The Science and Philosophy of Living Together*](https://doi.org/10.1515/9781400880911). Princeton: Princeton University Press.
 - <span id="hacking-1999"></span>**[Hacking, Ian](https://en.wikipedia.org/wiki/Ian_Hacking)** (1999). [*The Social Construction of What?*](https://doi.org/10.2307/j.ctv1bzfp1z) Cambridge, MA: Harvard University Press.
 - <span id="isa-1998"></span>**International Sociological Association** (1998). [Books of the XX Century](https://www.isa-sociology.org/en/about-isa/history-of-isa/books-of-the-xx-century).
-- <span id="scheler-1928"></span>**[Scheler, Max](/positioning/persons/s/scheler/)** (1928). [*Die Stellung des Menschen im Kosmos*](https://archive.org/details/die-stellung-des-menschen-im-kosmos). Darmstadt: Otto Reichl. Quoted in the page's own English. Published translations (not quoted): *Man's Place in Nature*, tr. Hans Meyerhoff. Boston: Beacon Press, 1961; *The Human Place in the Cosmos*, tr. Manfred S. Frings. Evanston: Northwestern University Press, 2009.
-- <span id="schutz-1932"></span>**[Schutz, Alfred](/positioning/persons/s/schutz/)** (1932). [*Der sinnhafte Aufbau der sozialen Welt*](https://doi.org/10.1007/978-3-7091-3108-4). Vienna: Springer. English: *The Phenomenology of the Social World*, tr. George Walsh and Frederick Lehnert. Evanston, IL: Northwestern University Press, 1967.
+- <span id="kitcher-1993"></span>**[Kitcher, Philip](/positioning/persons/k/kitcher/)** (1993). [*The Advancement of Science: Science Without Legend, Objectivity Without Illusions*](https://doi.org/10.1093/0195096533.001.0001). New York: Oxford University Press.
+- <span id="latour-1979"></span>**[Latour, Bruno](/positioning/persons/l/latour/)** and [Steve Woolgar](https://en.wikipedia.org/wiki/Steve_Woolgar) (1979). *Laboratory Life: The Social Construction of Scientific Facts*. Beverly Hills: Sage. Second edition, *Laboratory Life: The Construction of Scientific Facts*. Princeton: Princeton University Press, 1986.
+- <span id="latour-2004"></span>**[Latour, Bruno](/positioning/persons/l/latour/)** (2004). [Why has critique run out of steam? From matters of fact to matters of concern](https://doi.org/10.1086/421123). *Critical Inquiry* 30(2): 225–248.
+- <span id="mallon-2024"></span>**Mallon, Ron** (2024). [Naturalistic approaches to social construction](https://plato.stanford.edu/entries/social-construction-naturalistic/). *Stanford Encyclopedia of Philosophy* (first published 10 November 2008; substantive revision 5 June 2024).
+- <span id="paul-2025"></span>**Paul, Herman** (2025). [Historicizing a classic: Berger and Luckmann's *The Social Construction of Reality* (1966)](https://doi.org/10.1353/ssc.00005). *History of Social Science* 1(1): 126–144.
 - <span id="searle-1995"></span>**[Searle, John R.](/positioning/persons/s/searle/)** (1995). *The Construction of Social Reality*. New York: Free Press.
-- <span id="wittgenstein-1969"></span>**[Wittgenstein, Ludwig](/positioning/persons/w/wittgenstein/)** (1969). *On Certainty*, ed. G. E. M. Anscombe and G. H. von Wright. Oxford: Blackwell.
+- <span id="weinberg-1996"></span>**[Weinberg, Steven](https://en.wikipedia.org/wiki/Steven_Weinberg)** (1996). [Sokal's hoax](https://www.nybooks.com/articles/1996/08/08/sokals-hoax/). *The New York Review of Books*, 8 August 1996.
 
 ---
 
-See also: [Constructivism](/positioning/subjects/c/constructivism/) · [Phenomenology](/positioning/subjects/p/phenomenology/) · [Pragmatism](/positioning/subjects/p/pragmatism/) · [Emergence](/positioning/subjects/e/emergence/)
+See also: [Constructivism](/positioning/subjects/c/constructivism/) · [Emergence](/positioning/subjects/e/emergence/)

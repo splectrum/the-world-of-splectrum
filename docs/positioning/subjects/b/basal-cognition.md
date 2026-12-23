@@ -36,7 +36,7 @@ Whether any of this is *cognition* is the field's standing argument. [Fred Adams
 
 ## Adjacencies
 
-The field's conceptual ancestry runs through [Maturana](/positioning/persons/m/maturana/) and the Santiago theory's widest reading — living as such already a process of cognition — and through [autopoiesis](/positioning/subjects/a/autopoiesis/) and [enactivism](/positioning/subjects/e/enactivism/)'s life–mind continuity; the philosophical statement of the wide reading is at [Cognition as a Property of Life](/positioning/subjects/c/cognition/philosophy/biology/). On the engineering side the field overlaps AI at the margins: the xenobots were designed by evolutionary algorithms, and a small "diverse intelligence" research community bridges reinforcement learning and cellular behaviour.
+The field's conceptual ancestry runs through [Maturana](/positioning/persons/m/maturana/) and his claim that living is already a process of cognition, and through [autopoiesis](/positioning/subjects/a/autopoiesis/) and [enactivism](/positioning/subjects/e/enactivism/)'s life–mind continuity; how far cognition reaches, with the objections, is told at [Cognition as a Property of Life](/positioning/subjects/c/cognition/philosophy/biology/). On the engineering side the field overlaps AI at the margins: the xenobots were designed by evolutionary algorithms, and a small "diverse intelligence" research community bridges reinforcement learning and cellular behaviour.
 
 ## References
 

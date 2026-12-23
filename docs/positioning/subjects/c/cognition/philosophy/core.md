@@ -1,69 +1,75 @@
 ---
 layout: default
-lastmod: 2026-08-20
+lastmod: 2026-12-23
 title: "Cognition in Core Philosophy"
-description: "Cognition as a process within experience in core philosophy: the Western movement from Kant's turn through phenomenology and pragmatism, and the East."
+description: "Philosophers on cognition, by question: where knowledge comes from, what the mind adds, whether we see things or pictures, and whether knowing is doing."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Cognition](/positioning/subjects/c/cognition/) > Philosophy > Core
 
 # Cognition in Core Philosophy
 
-The approaches in core philosophy that hold cognising as something running *within* experience — not an inner process that receives experience first and works it up after.
+How do we come to know anything? Philosophers have asked this in several ways, and here they are arranged by question. What cognitive science has made of it is told under [cognitive science](/positioning/subjects/c/cognition/cognitive-science/). When a belief counts as knowledge is a question for [epistemology](/positioning/subjects/e/epistemology/).
 
-## Western philosophy
+---
 
-The Western angles below follow in historical order from Kant's turn: constitution, world and body; practice; performance; process.
+## Where does it come from?
 
-### The turn
+In a dialogue by [Plato](/positioning/persons/p/plato/) a boy who has never learnt geometry finds a solution when he is only asked questions. To learn, says Socrates, is to remember. Does a child bring something with it, then, or does everything come from outside? [René Descartes](/positioning/persons/d/descartes/) held that a few ideas are innate, God and the mind among them. He does not mean that a child thinks them. It is as with gout, which runs in some families. [John Locke](/positioning/persons/l/locke/) answered that the mind is at first white paper, and that what is written on it is experience. We are born with abilities, but not with knowledge. For [G. W. Leibniz](/positioning/persons/l/leibniz/) the mind is rather a block of marble with veins in it. They already show where the figure lies, and still one has to work to bring it out. [David Hume](/positioning/persons/h/hume/) made a test of it: nobody can imagine the taste of a pineapple who has never eaten one.
 
-The deep root of cognition-talk, and the move nearly every later angle descends from — the turn: the reversal that put the mind's own activity inside all experience. It became possible when [Descartes](/positioning/persons/d/descartes/) placed the thinking subject at the centre of philosophy; with the subject there, the question could be asked.
+The dispute goes on under [nativism](/positioning/subjects/n/nativism/).
 
-- **[Kant](/positioning/persons/k/kant/)** made the turn itself. He reversed the question — not how the mind conforms to objects, but how objects conform to the mind — and the understanding's synthesis runs in all experience: "thoughts without content are empty, intuitions without concepts are blind." No experiencing first and cognising after.
+---
 
-### The phenomenological angle
+## Is something added to what the senses give?
 
-[Phenomenology](/positioning/subjects/p/phenomenology/) radicalised the turn: meaning already at work in experience before any deliberate act of knowing — in constitution, world, body, and tradition.
+**A question turned round.** Until now, said [Immanuel Kant](/positioning/persons/k/kant/), it was assumed that our knowledge must fit things. He tried it the other way round: things must fit our knowledge. The senses give us something, and the understanding joins it together and orders it. Each needs the other: "Thoughts without content are void; intuitions without conceptions, blind" ([1781](#kant-1781)). What we call experience is already made of both. But does nothing at all come to us without concepts? Kant's readers disagree, and there are sentences in him for either side.
 
-- **[Husserl](/positioning/persons/h/husserl/)** found sense-constitution running beneath active thought — his passive synthesis: experience arrives already structured before attention does any work.
-- **[Heidegger](/positioning/persons/h/heidegger/)** placed us always already in a world disclosed through involvement, making the detached knowing subject a derivative stance rather than the basic relation.
-- **[Merleau-Ponty](/positioning/persons/m/merleau-ponty/)** carried the argument into the body: perception arrives whole and significant, the habitual body doing the work the intellectualist picture assigns to inference.
-- **[Gadamer](/positioning/persons/g/gadamer/)** grounded understanding in pre-judgement delivered by tradition — the ground of cognition, not its contamination.
+**Before I do anything.** For [Edmund Husserl](/positioning/persons/h/husserl/) experience is already ordered before I attend to anything or judge it. What I have seen before leaves traces, and they help to shape what I see now. [Charles Sanders Peirce](/positioning/persons/p/peirce/) found no sharp line between seeing and guessing. Look at a line drawing of a flight of steps. One sees it from above, and suddenly from below. So there is already an interpretation in the seeing. It is for him an extreme case of a guess, but one that I cannot check. And whoever wants to understand a text already brings expectations with him, says [Hans-Georg Gadamer](/positioning/persons/g/gadamer/). Without them he would not understand anything at all. They may turn out to be wrong when the text says something else.
 
-### The pragmatist angle
+**Or is there something before all concepts?** In India the Buddhists [Dignāga](https://en.wikipedia.org/wiki/Dignaga) and [Dharmakīrti](https://en.wikipedia.org/wiki/Dharmakirti) let only that count as perception in which there is no concept yet. In America [William James](/positioning/persons/j/james/) spoke of *pure experience*. Even how things hang together is experienced, he said, and is not added afterwards. In Japan [Nishida Kitarō](/positioning/persons/n/nishida/) began here. One hears a sound, and in the first moment there is only the hearing, without an *I* and without a thing that makes the sound. Thinking begins when one takes this apart.
 
-[Pragmatism](/positioning/subjects/p/pragmatism/) reached the same territory by its own route, relocating knowing inside practice and the stream of experience — dissolving the gap between undergoing the world and making sense of it.
+Against such a beginning stands [Wilfrid Sellars](/positioning/persons/s/sellars/). If something is to be a reason for what I believe, I must already know other things. That there is something simply given is a myth.
 
-- **[Peirce](/positioning/persons/p/peirce/)** dissolved the line between perceiving and inferring, treating perceptual judgments as extreme cases of abduction.
-- **[James](/positioning/persons/j/james/)** put the relations inside experience itself: on his radical empiricism the connective tissue is given in the stream, not added by a cognitive act afterwards.
-- **[Dewey](/positioning/persons/d/dewey/)** retired the "spectator theory of knowledge" and made knowing a mode of doing — inquiry as the reworking of a situation from within it.
+**Going through something.** [G. W. F. Hegel](/positioning/persons/h/hegel/) looks at how experience goes on. I compare what I think I know with the thing, and it does not fit. So I must change what I know. But then the thing is a different one for me too, and I am no longer the same.
 
-### The anti-intellectualist angle
+---
 
-The analytic wing of the same refusal: intelligent performance does not require an inner act of cognising running behind it.
+## Do we see things, or pictures of them?
 
-- **[Ryle](/positioning/persons/r/ryle/)** showed that the inner-act picture ends in regress — knowing-how is not knowing-that applied.
-- **[Wittgenstein](/positioning/persons/w/wittgenstein/)** told philosophy to stop thinking of understanding as a mental process at all: understanding shows itself in what one can do, against a background of custom and practice.
-- **[Polanyi](/positioning/persons/p/polanyi/)** made the same point through tacit knowing: we know more than we can tell, and the explicit always rides on a tacit ground.
+Philosophers since Descartes, as [Thomas Reid](/positioning/persons/r/reid/) read them, thought that the mind has to do only with its own ideas and must infer from them what is outside. Then one can also doubt whether there is anything outside. Reid concluded that the starting point must be wrong. We perceive the things themselves.
 
-### The process angle
+For [Henri Bergson](/positioning/persons/b/bergson/) perceiving is above all leaving out. Of everything that is there we notice what we can do something with. And in what we notice there is always memory: "there is no perception which is not full of memories" ([1896](#bergson-1896)).
 
-[Process philosophy](/positioning/subjects/p/process-philosophy/) took it furthest: experience as ongoing process, reaching far beyond the human case.
+In the Buddhist school of [Yogācāra](/positioning/subjects/y/yogacara/) it is said that we never meet a thing apart from how it appears to us. Every experience leaves seeds, and they shape the next one. Does this mean that there are no things outside? Some read the school so, others do not. [Candrakīrti](/positioning/persons/c/candrakirti/) argued against this at length. Without things outside one could no longer say which perception is right and which is a deception. In everyday life, he held, there are such things, even if in the end nothing exists by itself.
 
-- **[Bergson](#bergson-1896)** held that there is no perception which is not full of memories — a "pure perception" "exists in theory rather than in fact" — and that perception selects what is relevant to action out of a richer whole.
-- **[Whitehead](/positioning/persons/w/whitehead/)** generalised furthest: every actual entity *prehends* its world, so something like experience goes all the way down and human cognition is a highly elaborated case of something utterly general.
-- **[Hegel](/positioning/persons/h/hegel/)** stands behind both as the philosopher of *Erfahrung* — experience as self-transforming, the experiencing reshaping the experiencer.
+For [Abhinavagupta](/positioning/persons/a/abhinavagupta/) in Kashmir everything is one consciousness. It is the light in which anything at all appears, and it knows itself in it. The two cannot be separated.
 
-## Eastern philosophy
+---
 
-Several Asian traditions reached the same territory independently, and earlier: awareness and what appears held to be inseparable, and knowing located in conditioned arising and skilled doing.
+## Is knowing first of all doing?
 
-- **[Yogācāra](/positioning/subjects/y/yogacara/)** analysed experience as arising with no split between grasper and grasped, each perception conditioned by the seeds of past experience — the *ālaya-vijñāna*, the storehouse consciousness.
-- **[Candrakīrti](/positioning/persons/c/candrakirti/)** and the Madhyamaka made dependent origination basic: knower, known, and knowing each arise with their conditions, none standing on its own essence.
-- **[Abhinavagupta](/positioning/persons/a/abhinavagupta/)**'s Pratyabhijñā school — the school of *recognition* — held manifestation (*prakāśa*) and reflective awareness (*vimarśa*) strictly inseparable.
-- **[Zhuangzi](/positioning/persons/z/zhuangzi/)**'s craftsman stories locate knowing in skilled doing, with nothing deliberative running behind the knife.
-- **[Nishida Kitarō](/positioning/persons/n/nishida/)**'s "pure experience" — prior to any subject–object split, developed under the influence of James and Mach — carried the theme into modern philosophy from the Kyoto School.
+Whoever is hammering does not look at the hammer. Only when it breaks does he look at it as a thing with properties. For [Martin Heidegger](/positioning/persons/h/heidegger/) this is how we first have to do with things. Looking at them from a distance comes later. For [Maurice Merleau-Ponty](/positioning/persons/m/merleau-ponty/) it is the body that has a world. It has learned to dance, and knows how without thinking about it.
+
+[John Dewey](/positioning/persons/d/dewey/) objected to a picture that he found throughout philosophy, in which whoever knows is a spectator. For Dewey one stands in the middle of it, and changes something by finding something out.
+
+Must one think before one does something cleverly? Then thinking too would be something that one can do cleverly, and one would have to think before it, and so on for ever. So [Gilbert Ryle](/positioning/persons/r/ryle/) argued that knowing how to do something is different from knowing that something is so. Jason [Stanley and Timothy Williamson](#stanley-2001) (2001) disagree. Whoever knows how to ride a bicycle knows of a certain way that it is a way to do it. [Michael Polanyi](/positioning/persons/p/polanyi/) could ride one and could not say how he did it. We know more than we can tell.
+
+In the Chinese book [*Zhuangzi*](/positioning/persons/z/zhuangzi/) a cook cuts up an ox. He no longer looks with his eyes. His knife goes where there is room, and after nineteen years it is still sharp. When he comes to a difficult place he slows down and is careful.
+
+---
+
+## Does it happen inside us?
+
+Somebody suddenly understands how a series of numbers goes on. What has happened? One would like to say, something in his mind. "Try not to think of understanding as a 'mental process' at all", advises [Ludwig Wittgenstein](/positioning/persons/w/wittgenstein/) ([1953](#wittgenstein-1953), §154). That he has understood is shown by his being able to go on.
+
+[Jerry Fodor](/positioning/persons/f/fodor/) thinks the opposite. Thinking is a computation, and it goes on inside, in a language of its own that nobody speaks. The arguments for and against this are told under [cognitive science](/positioning/subjects/c/cognition/cognitive-science/).
+
+---
 
 ## References
 
 - <span id="bergson-1896"></span>**[Bergson, Henri](/positioning/persons/b/bergson/)** (1896). *Matière et mémoire*. Paris: Alcan. Quoted from [*Matter and Memory*](https://archive.org/details/matterandmemory00berguoft), tr. Nancy Margaret Paul and W. Scott Palmer. London: Swan Sonnenschein, 1911.
+- <span id="kant-1781"></span>**[Kant, Immanuel](/positioning/persons/k/kant/)** (1781). *Critik der reinen Vernunft*. Riga: Johann Friedrich Hartknoch; 2nd edition 1787. AA III (2nd edition) and IV (1st edition); cited by AA page or by A (1781) and B (1787) page. Quoted from [*Critique of Pure Reason*](https://www.gutenberg.org/ebooks/4280), tr. J. M. D. Meiklejohn. London: Henry G. Bohn, 1855.
+- <span id="stanley-2001"></span>**[Stanley, Jason](https://en.wikipedia.org/wiki/Jason_Stanley)** and [Timothy Williamson](/positioning/persons/w/williamson/) (2001). [Knowing how](https://doi.org/10.2307/2678403). *The Journal of Philosophy* 98(8): 411–444.
+- <span id="wittgenstein-1953"></span>**[Wittgenstein, Ludwig](/positioning/persons/w/wittgenstein/)** (1953). [*Philosophical Investigations*](https://archive.org/details/philosophicalinv0000ludw), tr. [G. E. M. Anscombe](https://en.wikipedia.org/wiki/G._E._M._Anscombe). New York: Macmillan.

@@ -16,9 +16,7 @@ The persons are done (160 pages, batches one to fourteen). The 62 subject pages 
 
 | Batch | Topic | Pages |
 |---|---|---|
-| S1 | Mind and language | nativism, social-construction-of-reality, structuralism, developmental-psychology, phenomenology, psychoanalysis, the cognition doorway (hub, core, process models) |
-| S2 | Emergence, complexity, assembly | emergence (hub, mechanisms, overview, principals, names), complex adaptive systems (key people, contrasts, adjacent), assembly theory (reception, extensions) |
-| S3 | Pillars and traditions | ethics, epistemology, aesthetics (subordination arc), German idealism, hermeneutics (hub, ontology), deconstruction, phase transitions, pragmatism, process philosophy, and the entry coded EN in 2d-2 |
+| S3 | Pillars and traditions | ethics, epistemology, entropy, aesthetics (subordination arc), German idealism, hermeneutics (hub, ontological turn), deconstruction, phase transitions, pragmatism, process philosophy |
 | S4 | Society and history | pluralism (dimensions, disputes), political philosophy (hub, authority, liberty, radical, one), philosophy of history (hub, speculative, deep time), Darwinism (social, cultural) |
 | S5 | Metaphysics and physics | metaphysics (hub, counter-case, combinations, beyond), Madhyamaka, mineral evolution (hub, ten stages), mutualism (hub, biology, society), relational quantum mechanics, thermodynamics (entropy, away), symbolic forms |
 | S6 | Technical | translation theory (hub), Git (distribution), Kafka (log), URI (identity), XPath (addressing), DSL (the pattern beyond software) |

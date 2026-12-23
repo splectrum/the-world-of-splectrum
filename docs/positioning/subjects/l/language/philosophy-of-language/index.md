@@ -35,7 +35,7 @@ Philosophy of language asks how words mean: what an expression means and what ma
 
 **Communicative action.** For Habermas, speakers who communicate implicitly raise validity claims, that what they say is true, normatively right and sincerely meant, told under [Habermas](/positioning/persons/h/habermas/).
 
-**The social construction of reality.** How institutions, roles and categories become an objective world for those who live among them, with language as "the primary vehicle" of that objectivation, from Berger and Luckmann to Searle's institutional facts, which rest, like his speech acts, on constitutive rules: [the social construction of reality](/positioning/subjects/s/social-construction-of-reality/).
+**The social construction of reality.** How institutions, roles and categories become an objective world for those who live among them, with language as what keeps it fast and passes it on, from Berger and Luckmann to Searle's institutional facts, which rest, like his speech acts, on constitutive rules: [the social construction of reality](/positioning/subjects/s/social-construction-of-reality/).
 
 ## References
 

@@ -97,3 +97,24 @@ Lines on seed, ring and glossary pages that a rebuilt person page and its source
 ## From batch fourteen (last persons)
 
 53. **Seed, *Tools shared, use private*, l.30 and 32.** Kelly's sentence is "Persons differ from each other in their construction of events". And "a construing that is nobody else's" goes further than he does: people can construe alike, he says, and are then alike in mind.
+
+## From batch S1 (subjects: mind and language)
+
+On the rebuilt subject pages, theses that no named author holds were left out. They are listed here with the open choices.
+
+54. **Cognition.** New page `/positioning/subjects/c/cognition/cognitive-science/` inside the existing subject: the field's own history was missing. Left out: "there is no experiencing first and cognising after", and three "insights" in the pages' own voice.
+55. **Seed, `seed/cognition/index.md`, l.12, and post 2026-09-08, l.24.** Both describe the page *The philosophical core* as it was before the rebuild. Seed l.32: the name "Santiago theory" was not found in Maturana's or Varela's works.
+56. **Post 2026-09-20.** "New groups keep forming" was not found in Edelman.
+57. **Structuralism.** Left out: "a commitment to relation over substance", and that its "own logic led beyond it".
+58. **Phenomenology.** Left out: "not a doctrine but a method", as what holds it together.
+59. **Psychoanalysis.** Left out: "what unites" the schools. Keep it as a subject page?
+60. **Nativism.** Left out: Tomasello as "the exact inverse of Fodor", and culture reaching "downward" into the mind.
+61. **Developmental psychology.** The title was "Developmental psychology — the Three Streams"; the page now treats the field, and the three streams are gone as a frame. To check: seed *Human ways of sharing*, l.12, *Tools shared, use private*, l.14 ("divide by which end"), and post 2026-09-04, l.15.
+62. **Social construction of reality.** Left out: the walk through Peirce, Putnam, Habermas and Wittgenstein, and Ubuntu and *li*, which no source connects with the book. Should Ian Hacking have a person page?
+
+## From batch S2 (emergence, complexity, assembly)
+
+63. **Complex adaptive systems.** Left out: "coexistence is productive", "mathematics transfers; ontology does not", and the thesis on predictability. *Key persons* was kept, ordered by question; it could also be folded.
+64. **Assembly theory.** Left out: the reading of the technosphere, and the likeness to Kauffman's adjacent possible.
+65. **Emergence.** Left out: the table of three relations with mechanism, the section "What the pairing shows", and assembly theory and social construction as "other names". *The overviews* is now a short reading list, and *The principals* one argument told in order; both could be folded.
+66. **Posts 2026-10-12 and 2026-10-16.** They call chemistry (silver chloride) Broad's confident example. Broad left chemistry open; the smell of ammonia was his certain case.

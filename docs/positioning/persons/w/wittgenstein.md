@@ -80,4 +80,4 @@ Philosophical problems arise when "language goes on holiday" (§38); "the confus
 
 ---
 
-See also: [Metaphilosophy: Analytic Philosophy](/positioning/subjects/m/metaphilosophy/western/analytic-philosophy/) · [Metaphilosophy: The End of Philosophy](/positioning/subjects/m/metaphilosophy/western/the-end-of-philosophy/) · [Cognition in Core Philosophy](/positioning/subjects/c/cognition/philosophy/core/) · [The dimensions of pluralism](/positioning/subjects/p/pluralism/the-dimensions/) · [The Social Construction of Reality](/positioning/subjects/s/social-construction-of-reality/) · [Ethics](/positioning/subjects/e/ethics/)
+See also: [Metaphilosophy: Analytic Philosophy](/positioning/subjects/m/metaphilosophy/western/analytic-philosophy/) · [Metaphilosophy: The End of Philosophy](/positioning/subjects/m/metaphilosophy/western/the-end-of-philosophy/) · [Cognition in Core Philosophy](/positioning/subjects/c/cognition/philosophy/core/) · [The dimensions of pluralism](/positioning/subjects/p/pluralism/the-dimensions/) · [Ethics](/positioning/subjects/e/ethics/)
