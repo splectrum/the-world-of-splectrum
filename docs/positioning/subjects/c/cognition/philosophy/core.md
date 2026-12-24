@@ -41,7 +41,7 @@ Philosophers since Descartes, as [Thomas Reid](/positioning/persons/r/reid/) rea
 
 For [Henri Bergson](/positioning/persons/b/bergson/) perceiving is above all leaving out. Of everything that is there we notice what we can do something with. And in what we notice there is always memory: "there is no perception which is not full of memories" ([1896](#bergson-1896)).
 
-In the Buddhist school of [Yogācāra](/positioning/subjects/y/yogacara/) it is said that we never meet a thing apart from how it appears to us. Every experience leaves seeds, and they shape the next one. Does this mean that there are no things outside? Some read the school so, others do not. [Candrakīrti](/positioning/persons/c/candrakirti/) argued against this at length. Without things outside one could no longer say which perception is right and which is a deception. In everyday life, he held, there are such things, even if in the end nothing exists by itself.
+In the Buddhist school of [Yogācāra](/positioning/subjects/y/yogacara/) it is said that we never meet a thing apart from how it appears to us. Every experience leaves seeds, and they shape the next one. Does this mean that there are no things outside? Some read the school so, others do not. [Candrakīrti](/positioning/persons/c/candrakirti/) argued against this at length. If seeing needed no object, he said, then when a diseased eye sees hairs that are not there, a healthy eye looking at the same spot would see them too. In everyday life, he held, there are such things, even if in the end nothing exists by itself.
 
 For [Abhinavagupta](/positioning/persons/a/abhinavagupta/) in Kashmir everything is one consciousness. It is the light in which anything at all appears, and it knows itself in it. The two cannot be separated.
 

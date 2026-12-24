@@ -68,7 +68,7 @@ When were you born? You know it because others have told you. May one believe wh
 
 Think of a maid. She knows how her masters live, and also how her own people live. Her masters know only the one. Whoever is below must know both worlds. For [Sandra Harding](#harding-1991) (1991) and [Patricia Hill Collins](#collins-1990) (1990) one can learn something from this that is not seen from above. One does not have such a *standpoint* simply by being poor or black or a woman. One has to work for it. The model for this is Marxist: there it is the workers who see more ([Elizabeth Anderson](#anderson-2024) gives a survey).
 
-[Donna Haraway](/positioning/persons/h/haraway/) ([1988](#haraway-1988)) agrees that one always sees from somewhere. But those below are not innocent either, she says.
+[Donna Haraway](/positioning/persons/h/haraway/) ([1988](#haraway-1988)) agrees that one always sees from somewhere. But those below are not innocent either, she says, though she prefers their view.
 
 Who decides which standpoint is the better one? One can only do so from a standpoint again, objects Longino. And women do not all share one oppression, says Kimberlé Crenshaw, nor one view of it.
 

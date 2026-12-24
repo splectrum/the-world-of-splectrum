@@ -1,16 +1,4 @@
 # Older person pages still to rework, most linked first (page, number of linking pages, counted 2026-12-24). A finished page leaves this list.
-t/tooby 6
-v/van-fraassen 6
-w/wigner 6
-b/blackburn 5
-b/brouwer 5
-c/candrakirti 5
-g/grice 5
-h/haraway 5
-l/lakatos 5
-l/lambek 5
-l/langer 5
-m/morgan-lh 5
 p/parmenides 5
 p/price-h 5
 r/reid 5

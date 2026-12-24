@@ -1,38 +1,50 @@
 ---
 layout: default
-lastmod: 2026-07-03
+lastmod: 2026-12-24
 title: "Simon Blackburn (1944–)"
-description: "Blackburn's quasi-realism starts from attitudes, not facts, and earns back the right to talk of moral truth from inside the practice."
-summary: 'A British moral philosopher of quasi-realism: starting from projectivism and expressivism, moral talk earns back truth and knowledge without a realm of moral facts behind it. Known for his answer to the Frege–Geach problem, minimalism about truth, and popular books such as *Think* (1999).'
+description: "Simon Blackburn: projectivism and quasi-realism in ethics, moral truth, the Frege–Geach problem and the argument from supervenience."
+summary: 'Simon Blackburn is the British philosopher of *quasi-realism*. To call something wrong, he holds, is not to describe it but to voice an attitude. Yet we may still speak of moral truth and knowledge, if that right is earned from the attitudes themselves. He proposed an answer to the *Frege–Geach problem*, how such words keep their meaning in an argument. Critics ask whether, once all is earned back, this is still different from realism.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Blackburn
 
 # Simon Blackburn (1944–)
 
-[Simon Blackburn](https://en.wikipedia.org/wiki/Simon_Blackburn), the British moral philosopher of quasi-realism, was educated at Cambridge and held chairs at Oxford (as a Fellow of Pembroke College), the University of North Carolina at Chapel Hill, and Cambridge, where he was Professor of Philosophy until 2011. His technical work is gathered in [*Spreading the Word*](#blackburn-1984) (1984), [*Essays in Quasi-Realism*](#blackburn-1993) (1993), and [*Ruling Passions*](#blackburn-1998) (1998), the fullest statement of the position. He is also among the most successful philosophical popularisers of his generation — [*Think*](#blackburn-1999) (1999), [*Being Good*](#blackburn-2001) (2001), and [*Lust*](#blackburn-2004) (2004) reached a wide general readership, and he edited the [*Oxford Dictionary of Philosophy*](#blackburn-1994).
+{% include person-summary.html %}
+
+[Blackburn](https://en.wikipedia.org/wiki/Simon_Blackburn) was born near Bristol in 1944 and studied at Cambridge. He was a Fellow of Pembroke College, Oxford, from 1969, professor at the University of North Carolina from 1990, and then Bertrand Russell Professor at Cambridge until 2011. He has also written widely read introductions, such as *Think* ([1999](#blackburn-1999)).
 
 ---
 
-## Key concepts
+## Ethics
 
-**Projectivism.** Inherited from [Hume](#hume-1751), for whom taste "has a productive faculty, and gilding or staining all natural objects with the colours, borrowed from internal sentiment, raises in a manner a new creation": we then experience value as though it were a feature of things themselves. Moral qualities are projections of our attitudes onto conduct and character, not properties discovered in them. Blackburn takes projectivism as the honest starting point and treats the appearance of objectivity as something to be explained rather than taken at face value. He stands in the expressivist line that runs from Hume through the emotivists, and alongside [Bernard Williams](/positioning/persons/w/williams-b/) among the British moral philosophers who took ethics away from the theory-building of the mid-century.
+**Projectivism** is the view that we colour the world with our feelings and then take the colour for a property of things, an idea he takes from [Hume](/positioning/persons/h/hume/) ([1984](#blackburn-1984)).
 
-**Quasi-realism.** The programme's core move. If moral thought only expresses attitudes, it should — on the face of it — lack the trappings of fact-stating discourse: truth, knowledge, doubt, proof, the ability to embed in conditionals. Quasi-realism argues that the practice earns those trappings anyway. Once attitudes are held toward attitudes, disciplined by consistency and by the demand to stand up under scrutiny, the practice generates its own standards of correctness — and the realist-sounding talk is licensed by what the practice constitutively involves, not by a property the world supplies. The realist and the quasi-realist may end up saying the same things; they differ on what entitles the saying. Blackburn holds that the genealogy matters — that beginning from attitudes rather than facts remains a substantive claim about what moral thought *is*, however much surface vocabulary is recovered. [*Spreading the Word*](#blackburn-1984) (1984) is the first full statement of projectivism and quasi-realism.
+**Expressivism** is the view that someone who calls an act wrong does not describe it but voices an attitude to it ([2023](#blackburn-2023)). It goes back to the emotivists before him, and he shares it with [Gibbard](/positioning/persons/g/gibbard/).
 
-**The Frege–Geach problem.** The sharpest technical challenge to any expressivism, and much of Blackburn's ingenuity is spent on it. If "lying is wrong" merely expresses disapproval, what does the phrase mean in an unasserted context — "*if* lying is wrong, then getting your brother to lie is wrong" — where no disapproval is voiced? A theory of meaning that starts from expressed attitude owes an account of logical embedding. Blackburn's answer builds a logic of attitudes: consistency among the commitments a speaker undertakes, so that endorsing the premises while rejecting the conclusion is a kind of fractured sensibility rather than a formal contradiction. The papers collected in [*Essays in Quasi-Realism*](#blackburn-1993) refine the programme and answer the challenge.
+**Quasi-realism** is his view that, starting from attitudes, one may still speak of what is *true*, *false* or *known* in ethics, but must earn the right to do so ([1993](#blackburn-1993); [*Ruling Passions*](#blackburn-1998), 1998). For him it is earned within ethics itself: we can doubt our own attitudes, and may find that some would not survive improvement ([1998](#blackburn-1998)). Quasi-realism, he insisted, is not make-believe, as if we spoke of duties while knowing there are none ([1993](#blackburn-1993)).
 
-**Truth without correspondence.** On the quasi-realist account, calling a moral claim true is a way of endorsing it and signalling that it withstands the pressures the practice applies, not a claim that it corresponds to a moral fact. Blackburn is willing to speak of moral truth, moral knowledge, and even moral facts, and of the mind-independence of moral demands, as internal achievements of the practice — a *minimalism* about truth that lets the vocabulary run without the metaphysics.
-
-**Practical stances and the quasi-realist of everything.** Blackburn extends the projectivist-then-earn-back strategy beyond ethics to causation, modality, and probability — domains where we seem to talk of objective structure but where he argues the objectivity is a projection disciplined into the shape of fact. The method generalises: begin with the human stance, then reconstruct the objective-seeming discourse from it.
+**Minimalism about truth.** "It is true that cruelty is wrong" says, for him, no more than "cruelty is wrong". Nor, he holds, is cruelty wrong only because we disapprove: we condemn it also where people approve of it, and saying so is itself a moral judgement ([1998](#blackburn-1998)).
 
 ---
 
-## Where Blackburn stops
+## Arguments
 
-Quasi-realism sets out to *mimic* realism so exactly that, by its own account, nothing in first-order moral practice comes out different: the quasi-realist says everything the realist says. This raises a persistent objection — whether a view that reproduces realism's whole surface has genuinely stayed on the anti-realist side, or has collapsed into a notational variant of the realism it meant to replace. Blackburn treats the indistinguishability as the success condition; critics treat it as the point at which the distinction stops doing work.
+**The Frege–Geach problem**, named after Frege and Peter Geach, is this: if moral words voice attitudes, what do they mean in a sentence that does not call anything wrong? "If lying is wrong, telling your little brother to lie is wrong" condemns nothing yet. His answer: whoever says it approves of joining the two attitudes, disapproving of lying and disapproving of telling a brother to lie ([1984](#blackburn-1984)). We have the word "wrong", and not just "boo", because we want to reason ([2023](#blackburn-2023)).
 
-The companion worry is *creeping minimalism*. To earn back moral truth, knowledge, and facts, quasi-realism leans on deflationary readings of each — truth as endorsement, a fact as whatever a true claim states. Critics press that once enough of the realist vocabulary is deflated and handed back, it is no longer clear the position has kept anything distinctively anti-realist to disagree with; the expressivist starting point risks being absorbed by its own success.
+**Supervenience.** Moral qualities *supervene* on an act's other qualities: two acts alike in all else cannot differ in that one is good and the other bad. A realist about moral facts, he argued, can hardly say why. But if moral judgement is a guide for choosing, it is clear: a guide that treated like cases unlike would be useless ([1984](#blackburn-1984); [1993](#blackburn-1993); [Mark van Roojen](#van-roojen-2023)).
+
+**Beyond ethics** he treats cause, necessity and probability in the same way. [Price](/positioning/persons/p/price-h/) goes further, to all talk, a step Blackburn resists ([van Roojen](#van-roojen-2023)).
+
+---
+
+## Criticism
+
+**It collapses into realism.** If "true" and "fact" say so little, what still divides the two sides? [Crispin Wright](#wright-1988) pressed the question, and [James Dreier](#dreier-2004) named it *creeping minimalism*. Blackburn answers that what counts is how one gets there: from attitudes, not from facts ([2023](#blackburn-2023)).
+
+**A contradiction, not a clash of attitudes.** Someone who breaks the inference about lying contradicts themselves, and does not merely have attitudes that fit badly together, Bob Hale, van Roojen and others have objected ([van Roojen](#van-roojen-2023)).
+
+**No room for one's own deepest errors.** On his view no one could think their own deepest convictions wrong, though they can think this of others, [Andy Egan](#egan-2007) argued. Blackburn answered that this does not follow ([2009](#blackburn-2009)).
 
 ---
 
@@ -40,12 +52,14 @@ The companion worry is *creeping minimalism*. To earn back moral truth, knowledg
 
 - <span id="blackburn-1984"></span>**Blackburn, Simon** (1984). *Spreading the Word: Groundings in the Philosophy of Language*. Oxford: Clarendon Press.
 - <span id="blackburn-1993"></span>**Blackburn, Simon** (1993). [*Essays in Quasi-Realism*](https://doi.org/10.1093/oso/9780195080414.001.0001). New York: Oxford University Press.
-- <span id="blackburn-1994"></span>**Blackburn, Simon** (1994). *The Oxford Dictionary of Philosophy*. Oxford: Oxford University Press.
 - <span id="blackburn-1998"></span>**Blackburn, Simon** (1998). [*Ruling Passions: A Theory of Practical Reasoning*](https://doi.org/10.1093/oso/9780198247852.001.0001). Oxford: Clarendon Press.
 - <span id="blackburn-1999"></span>**Blackburn, Simon** (1999). *Think: A Compelling Introduction to Philosophy*. Oxford: Oxford University Press.
-- <span id="blackburn-2001"></span>**Blackburn, Simon** (2001). *Being Good: A Short Introduction to Ethics*. Oxford: Oxford University Press.
-- <span id="blackburn-2004"></span>**Blackburn, Simon** (2004). *Lust*. New York: Oxford University Press.
-- <span id="hume-1751"></span>**[Hume, David](/positioning/persons/h/hume/)** (1751). *An Enquiry Concerning the Principles of Morals*. London: A. Millar. Linked: the 1777 edition, [Project Gutenberg](https://www.gutenberg.org/ebooks/4320).
+- <span id="blackburn-2009"></span>**Blackburn, Simon** (2009). [Truth and a priori possibility: Egan's charge against quasi-realism](https://doi.org/10.1080/00048400802362182). *Australasian Journal of Philosophy* 87(2): 201–213. [Author's copy](https://swb24.user.srcf.net/PAPERS/Egan%20final.htm).
+- <span id="blackburn-2023"></span>**Blackburn, Simon** (2023). [Real ethics](https://doi.org/10.1093/oxfordhb/9780190068226.013.24). In Paul Bloomfield and David Copp (eds), *The Oxford Handbook of Moral Realism*, 173–190. New York: Oxford University Press. [Author's copy](https://swb24.user.srcf.net/PAPERS/Real%20Ethics.pdf).
+- <span id="dreier-2004"></span>**Dreier, James** (2004). [Meta-ethics and the problem of creeping minimalism](https://doi.org/10.1111/j.1520-8583.2004.00019.x). *Philosophical Perspectives* 18: 23–44.
+- <span id="egan-2007"></span>**Egan, Andy** (2007). [Quasi-realism and fundamental moral error](https://doi.org/10.1080/00048400701342988). *Australasian Journal of Philosophy* 85(2): 205–219.
+- <span id="van-roojen-2023"></span>**van Roojen, Mark** (2023). [Moral cognitivism vs. non-cognitivism](https://plato.stanford.edu/entries/moral-cognitivism/). *Stanford Encyclopedia of Philosophy* (first published 23 January 2004; substantive revision 18 December 2023).
+- <span id="wright-1988"></span>**[Wright, Crispin](https://en.wikipedia.org/wiki/Crispin_Wright)** (1988). [Realism, antirealism, irrealism, quasi-realism](https://doi.org/10.1111/j.1475-4975.1988.tb00157.x). *Midwest Studies in Philosophy* 12: 25–49.
 
 ---
 

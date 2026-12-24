@@ -1,55 +1,67 @@
 ---
 layout: default
-lastmod: 2026-08-20
+lastmod: 2026-12-24
 title: "Candrakīrti (c. 600–c. 650 CE)"
-description: "Indian Buddhist philosopher Candrakīrti: Prāsaṅgika Madhyamaka, the Prasannapadā on Nāgārjuna, and the defence of reductio over independent argument."
-summary: 'A seventh-century Indian Buddhist philosopher of Prāsaṅgika Madhyamaka. Known for the *Prasannapadā*, his commentary on Nāgārjuna''s *Mūlamadhyamakakārikā*, the *Madhyamakāvatāra*, reductio (*prasaṅga*) against Bhāviveka''s independent arguments, the two truths, and his critique of Yogācāra.'
+description: "Candrakīrti, Buddhist philosopher: refuting without a thesis of one's own, the two truths, the emptiness of emptiness, and the chariot."
+summary: 'Candrakīrti was an Indian Buddhist philosopher of the *Middle Way* (Madhyamaka) and commentator on Nāgārjuna. The school holds that nothing exists by its own nature. Candrakīrti argued that its followers should put forward no proof of their own, but only show where an opponent''s claims lead. He taught *two truths*, the ordinary and the ultimate, and held that even emptiness is empty. By the rules of Indian debate, such attacking without asserting counted as mere wrangling.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Candrakīrti
 
 # Candrakīrti (c. 600–c. 650 CE)
 
-Of Candrakīrti, the Indian Buddhist philosopher of Prāsaṅgika Madhyamaka and commentator on [Nāgārjuna](/positioning/persons/n/nagarjuna/)'s *Mūlamadhyamakakārikā* (MMK), almost nothing is known with certainty. The traditional accounts place Candrakīrti in southern India and at [Nālandā](https://en.wikipedia.org/wiki/Nalanda), the great Buddhist monastic university, in the seventh century CE. Tibetan hagiographies describe him as an abbot of Nālandā, but this cannot be confirmed independently. His floruit is estimated from his engagement with [Bhāviveka](https://en.wikipedia.org/wiki/Bhavaviveka) (c. 500–570), Dharmapāla (c. 530–561, a Yogācāra philosopher), and [Dignāga](https://en.wikipedia.org/wiki/Dignaga) (c. 480–540, the Buddhist logician whose epistemology Bhāviveka adopted). These references place Candrakīrti after Bhāviveka and make a seventh-century date probable.
+{% include person-summary.html %}
 
-Candrakīrti's influence during his own period appears to have been limited. In India, the Svātantrika approach of Bhāviveka (and later [Śāntarakṣita](https://en.wikipedia.org/wiki/Shantarakshita)) was more prominent. The decisive shift came in Tibet, where [Tsongkhapa](https://en.wikipedia.org/wiki/Tsongkhapa) (1357–1419) — the founder of the [Gelug](https://en.wikipedia.org/wiki/Gelug) school — established Candrakīrti's Prāsaṅgika reading as the correct interpretation of Nāgārjuna and the highest philosophical view. Through the Gelug school's institutional dominance, Candrakīrti, as Tsongkhapa read him, became the standard in the Geluk school; others, such as Gorampa of the Sakya school, disputed this reading. His dominance in the Tibetan tradition — and the question of whether the Prāsaṅgika-Svātantrika distinction is a genuine Indian difference or a Tibetan interpretive construct — belongs to the school's reception and is treated on the [Madhyamaka](/positioning/subjects/m/madhyamaka/) page.
-
----
-
-## The Prāsaṅgika method
-
-The dispute between what Tibetan scholars much later called the Prāsaṅgika and Svātantrika sides of Madhyamaka turns on the question of how a philosopher who holds that all things are empty of self-nature can make philosophical arguments.
-
-**Bhāviveka's position (Svātantrika).** The Mādhyamika can and should advance independent syllogistic arguments (*svātantra-anumāna*) for emptiness, using the logical tools developed by Dignāga. The premises of these arguments are commonly accepted (*prasiddha*) by both parties in the debate; the conclusion (emptiness) follows by valid inference. Bhāviveka criticised [Buddhapālita](https://en.wikipedia.org/wiki/Buddhapalita) for merely refuting opponents without offering positive arguments, which Bhāviveka regarded as philosophically incomplete.
-
-**Candrakīrti's response (Prāsaṅgika).** The Mādhyamika cannot advance independent arguments for emptiness without contradiction. Any syllogistic argument requires premises that are taken to have a definite truth-value — to refer to things that exist in a determinate way. But the Mādhyamika denies that anything exists in a determinate way (everything is empty of self-nature). To use independent arguments is to implicitly accept the opponent's framework — to grant that things have the kind of determinate existence that makes syllogistic reasoning applicable. The only consistent method is *prasaṅga*: take the opponent's own premises, show that they generate contradiction, and leave the opponent to draw the conclusion. The Mādhyamika has no thesis of their own — "If I had any thesis, I would have this fault; but I have no thesis, and so I am not at fault" ([Nāgārjuna](#nagarjuna-1978), *Vigrahavyāvartanī* 29; the site's translation).
-
-Candrakīrti's [*Prasannapadā*](#candrakirti-1903) ("Clear Words") — a verse-by-verse commentary on the MMK — is the only surviving Sanskrit commentary on the text and the standard point of access for both traditional and modern scholars. Candrakīrti defended Buddhapālita's approach in detail in the *Prasannapadā*, arguing that *prasaṅga* is not merely preliminary (clearing the ground for positive argument) but constitutive — it is the whole method. Emptiness is not a thesis to be proved but a result to be arrived at through the dissolution of all theses.
+Almost nothing is known of [Candrakīrti](https://plato.stanford.edu/entries/madhyamaka/)'s life. He worked in India around 600 to 650. His influence was small in India and much greater later in Tibet ([Dan Arnold](#arnold-madhyamaka)). His main works are the [*Prasannapadā*](#candrakirti-1903), a commentary on the chief work of [Nāgārjuna](/positioning/persons/n/nagarjuna/) and the only complete one that survives in Sanskrit, and the [*Madhyamakāvatāra*](#candrakirti-1911), a treatise of his own.
 
 ---
 
-## The Madhyamakāvatāra
+## Method
 
-The [*Madhyamakāvatāra*](#candrakirti-1907) ("Entering the Middle Way") is Candrakīrti's independent treatise — not a commentary but an original exposition of the Madhyamaka path structured around the ten stages (*bhūmi*) of the bodhisattva's spiritual development. The sixth chapter, on the perfection of wisdom (*prajñāpāramitā*), contains the philosophical core: a systematic presentation of emptiness, the two truths, the critique of Yogācāra idealism, and the positive account of conventional reality. It is the primary Madhyamaka textbook in the Tibetan monastic curriculum.
+**No argument of one's own.** A follower of the [Middle Way](/positioning/subjects/m/madhyamaka/), he held, should not put forward an independent proof, since such a person holds no rival position ([*Prasannapadā*](#candrakirti-1903), on verse 1.1). One uses only what the opponent admits and shows where it leads. This reduction to unwanted consequences is *prasaṅga*, and Tibetans later named the approach *Prāsaṅgika* ([Richard Hayes](#hayes-2023)). To someone who holds that things come from something other than themselves, for instance, one answers that a sprout could then as well come from glowing coals as from a seed ([Arnold](#arnold-madhyamaka)).
 
-**Against Yogācāra.** Candrakīrti argues at length that the position he attributes to [Yogācāra](/positioning/subjects/y/yogacara/) — that external objects do not exist and that consciousness alone is real — cannot be sustained. Whether Yogācāra's representation-only doctrine is that idealism is itself a contested question, then and now; Candrakīrti's target is the idealist reading. If there are no external objects, there is no basis for distinguishing veridical from non-veridical consciousness; the distinction collapses. Candrakīrti defends the conventional reality of external objects — not as ultimately real (everything is empty) but as conventionally functional. The empirical world, including external objects and other minds, is real at the conventional level and provides the context for the Buddhist path.
-
-**The two truths.** Candrakīrti's account of the two truths (conventional and ultimate) is more developed than Nāgārjuna's. Conventional truth is not merely "what ordinary people believe" but what is established by the *conventions* (*saṃvṛti*) of ordinary, undistorted [cognition](/positioning/subjects/c/cognition/). Ultimate truth is the emptiness of self-nature. The two are not independent realities but two modes of understanding the same dependently originated world. Dependent origination reaches into cognition itself: knower, known, and knowing arise together, each dependent on the others and on its conditions, none standing on its own essence — the analysis of perception and its objects in the [*Madhyamakāvatāra*](#candrakirti-1907)'s sixth chapter runs the emptiness of self-nature through all three at once. Candrakīrti insists that the Mādhyamika must accept and operate within conventional truth — the rejection of conventional reality is nihilism, which Nāgārjuna explicitly disavowed.
+**Against Bhāviveka.** In this way he defended an earlier commentator, Buddhapālita, against Bhāviveka, who demanded independent proofs. This defence opens the *Prasannapadā*.
 
 ---
 
-## Where Candrakīrti stops
+## The two truths
 
-The Prāsaṅgika method raises a structural question: if the Mādhyamika has no thesis of their own, how is the Madhyamaka position communicated? Candrakīrti's answer — that emptiness is arrived at through the dissolution of all positions rather than through the assertion of a new one — invites the objection that it is parasitic: it can only operate against an opponent who holds a thesis and has nothing to say in the absence of opposition. The Svātantrika response is that a Madhyamaka *can* make positive conventional-level arguments without compromising the ultimate emptiness of all things.
+**Ordinary and ultimate.** Everything, he held, has two natures, one, the *ultimate*, seen by those who see rightly and one seen by people whose sight ignorance clouds ([*Madhyamakāvatāra*](#candrakirti-1911) 6.23; [Sonam Thakchoe](#thakchoe-2022)). *Ordinary* or *conventional truth* (saṃvṛti) still has right and wrong: what healthy senses perceive is true for the world, and a mirage is not (6.24–25).
+
+**Knowing and the known.** The means of knowledge and their objects are, he argued, established only in dependence on each other ([*Prasannapadā*](#candrakirti-1903), on 1.3).
+
+**The emptiness of emptiness.** *Emptiness* means that nothing has a nature of its own, and this holds of emptiness too ([Thakchoe](#thakchoe-2022)). One who clings to it is like a customer who is told "I have nothing to sell" and asks to buy some of that nothing ([*Prasannapadā*](#candrakirti-1903), on 13.8).
+
+**The chariot.** A thing cannot be found when one looks for it, he argued, yet one may rightly speak of it. A chariot is not its parts, nor something beside them; yet because of the parts people rightly speak of a chariot. So it is with a person ([*Madhyamakāvatāra*](#candrakirti-1911) 6.151 onwards).
+
+**Not a nihilist.** A follower of the Middle Way, he held, is not someone who simply denies everything. Two people accuse a thief, one who saw the theft and one who did not. They say the same words, but only one speaks knowing. So it is with the denier and the follower of the Middle Way ([*Prasannapadā*](#candrakirti-1903), on 18.7).
+
+---
+
+## Against the "mind only" school
+
+**Outer objects and mind.** The [Yogācāra](/positioning/subjects/y/yogacara/) school was read by him as holding that only mind exists. An eye disease makes one see hairs that are not there; but if awareness needed no object, a healthy person looking at the same spot would see them too ([*Madhyamakāvatāra*](#candrakirti-1911) 6.54–55). In ordinary life, he held, both mind and outer things exist, and in the last resort neither does (6.91–92). Where the Buddha says that all is mind, he took it as a remedy for certain listeners and not as literally true (6.94 onwards).
+
+**The storehouse consciousness.** That school's deep store of mind was, he held, taught only as a first step, to those whom emptiness would frighten (6.42–43). Its defenders, he reports, make it the seed of everything, much as others make God the cause of all, except that God does not change and the store does (before 6.47).
+
+---
+
+## Criticism
+
+**Mere wrangling.** In Indian debate, to attack without stating a view of one's own counted as mere wrangling (*vitaṇḍā*). Bhāviveka had wanted to spare the school this charge, and blamed Buddhapālita, whom Candrakīrti defends, for inviting it ([Hayes](#hayes-2023)).
+
+**Ordinary usage left unexamined.** Refusing to analyse common ways of speaking leaves his project open to the charge of incoherence, [Arnold](#arnold-madhyamaka) has argued.
 
 ---
 
 ## References
 
-- <span id="candrakirti-1903"></span>**Candrakīrti**. [*Prasannapadā*](https://archive.org/details/madhyamakavrttih01ngrjuoft). In *Mūlamadhyamakakārikās (Mādhyamikasūtras) de Nāgārjuna avec la Prasannapadā commentaire de Candrakīrti*, ed. [Louis de La Vallée Poussin](https://en.wikipedia.org/wiki/Louis_de_La_Vall%C3%A9e-Poussin). Bibliotheca Buddhica 4. St Petersburg: Imperial Academy of Sciences, 1903–1913.
-- <span id="candrakirti-1907"></span>**Candrakīrti**. [*Madhyamakāvatāra*](https://archive.org/details/madhyamakavatara00canduoft), Tibetan translation, ed. Louis de La Vallée Poussin. Bibliotheca Buddhica 9. St Petersburg: Imperial Academy of Sciences, 1907–1912.
-- <span id="nagarjuna-1978"></span>**[Nāgārjuna](/positioning/persons/n/nagarjuna/)**. *Vigrahavyāvartanī*, verse 29. Sanskrit text ed. E. H. Johnston and Arnold Kunst, in *The Dialectical Method of Nāgārjuna*, tr. Kamaleswar Bhattacharya. Delhi: Motilal Banarsidass, 1978.
+- <span id="arnold-madhyamaka"></span>**Arnold, Dan**. [Madhyamaka Buddhist philosophy](https://iep.utm.edu/madhyamaka/). *Internet Encyclopedia of Philosophy*.
+- <span id="candrakirti-1903"></span>**Candrakīrti**. [*Prasannapadā*](https://archive.org/details/madhyamakavrttih01ngrjuoft). In *Mūlamadhyamakakārikās (Mādhyamikasūtras) de Nāgārjuna avec la Prasannapadā commentaire de Candrakīrti*, ed. [Louis de La Vallée Poussin](https://en.wikipedia.org/wiki/Louis_de_La_Vall%C3%A9e-Poussin). Bibliotheca Buddhica 4. St Petersburg: Imperial Academy of Sciences, 1903–1913. Sanskrit text also at [GRETIL](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_candrakIrti-prasannapada.htm).
+- <span id="candrakirti-1911"></span>**Candrakīrti**. *Madhyamakāvatāra*, cited by chapter and verse. [French translation](https://archive.org/details/CANDRAKIRTIMadhyamakavatarabhasyaFrenchTranslationByLouisDeLaValleePousinMuseon8) (to 6.165) by [Louis de La Vallée Poussin](https://en.wikipedia.org/wiki/Louis_de_La_Vall%C3%A9e-Poussin). *Le Muséon*, n.s. 8 (1907): 249–317; 11 (1910): 271–358; 12 (1911): 235–328.
+- <span id="hayes-2023"></span>**[Hayes, Richard P.](https://en.wikipedia.org/wiki/Richard_Hayes_%28professor%29)** (2023). [Madhyamaka](https://plato.stanford.edu/entries/madhyamaka/). *Stanford Encyclopedia of Philosophy* (first published 6 November 2010; substantive revision 18 August 2023).
+- <span id="thakchoe-2022"></span>**Thakchoe, Sonam** (2022). [The theory of two truths in India](https://plato.stanford.edu/entries/twotruths-india/). *Stanford Encyclopedia of Philosophy* (first published 17 February 2011; substantive revision 16 May 2022).
 
 ---
 
-See also: [Cognition in Core Philosophy](/positioning/subjects/c/cognition/philosophy/core/)
+See also: [Cognition in core philosophy](/positioning/subjects/c/cognition/philosophy/core/)

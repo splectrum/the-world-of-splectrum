@@ -153,6 +153,10 @@ What the reports agree on:
 - **Post of 2026-09-24**: it calls Pamela Lyon a former "investigative journalist"; Lyon says newspaper journalist.
 - **Person page Spengler**: the vote for Hitler in 1932 stays in the life, as the page had it; under *Ideas first* it could go.
 - **Batch 23, not opened**: the books of Sober, Fitch (2010) and Mac Lane, Harris's own works, the second volume of Spengler and *Anti-Spengler*, Doolittle (1981), Sedley (2016); the Rice University link for Mac Lane (1963) gave an error to a plain request; the last edits after the second checks were not checked again.
+- **Person page Lakatos**: the passage on Éva Izsák's death and on informing for the secret police is out of the life, under *Ideas first*. The old text is in git if it should return.
+- **Seed *cognition***: "differently conditioned, differently knowing" fits Candrakīrti's example of the diseased eye; but he counts the healthy eye as right by the world's standard.
+- **Person pages Grice, Tooby and others, batch 24**: the voice review and the source check were both applied; the last corrections after the second checks were not checked again.
+- **Batch 24, not opened**: most of the books of the twelve (van Fraassen, Grice, Haraway, Buller, Fodor, Trautmann); Lakatos (1970, 1971), Brouwer's papers, the Haraway articles of 1988 and 2015 (refused).
 
 ## Lessons of batch 1 for the next batches
 

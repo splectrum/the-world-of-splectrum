@@ -1,40 +1,79 @@
 ---
 layout: default
-lastmod: 2026-12-16
+lastmod: 2026-12-24
 title: "Bas van Fraassen (1941–)"
-description: "Bas van Fraassen's constructive empiricism: science aims at empirical adequacy, not truth about the unobservable, with acceptance without belief."
-summary: 'A philosopher of science whose constructive empiricism (*The Scientific Image*, 1980) holds that science aims at empirical adequacy, not truth about the unobservable. Known also for the bad-lot argument, the semantic view of theories, the empirical stance and a modal interpretation of quantum mechanics.'
+description: "Bas van Fraassen: constructive empiricism, what can be observed, explanation, laws of nature, the empirical stance and belief."
+summary: 'Bas van Fraassen is the philosopher of science who holds that science aims at theories that are right about what can be observed, not at the truth about everything behind it. This is *constructive empiricism*. Accepting a theory about electrons need not mean believing in them. Empiricism itself is for him not a doctrine but a *stance*. Critics ask why the line of the observable should matter so much.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > van Fraassen
 
 # Bas van Fraassen (1941–)
 
-Bas van Fraassen, the philosopher of science of [*The Scientific Image*](#van-fraassen-1980) (1980), was born on 5 April 1941 in Goes, in the German-occupied Netherlands. His father, a steam fitter, was conscripted to factory work in Hamburg while the family remained in the Netherlands; reunited after the war, they emigrated to Edmonton, Canada, in 1956. He took his BA at the University of Alberta (1963) and his PhD at Pittsburgh (1966) under Adolf Grünbaum, with a dissertation on the causal theory of time. He taught at Yale, the University of Southern California, and Toronto before Princeton, where he was McCosh Professor of Philosophy; after retiring from Princeton in 2008 he joined San Francisco State University. Alongside the philosophy of science he did foundational work in philosophical logic — free logic, the semantics of presupposition, and supervaluations, a technique he introduced that became standard well beyond its origin. He has written on the relation between empiricism and religious life.
+{% include person-summary.html %}
+
+[Van Fraassen](https://en.wikipedia.org/wiki/Bas_van_Fraassen) was born in Goes in 1941 and moved to Canada as a boy. He took his doctorate at Pittsburgh in 1966, taught at Yale, Southern California and Toronto, was a professor at Princeton from 1982 to 2008, and then moved to San Francisco State University. An early work in *free logic* treats sentences with empty names, which may be neither true nor false ([1966](#van-fraassen-1966)).
 
 ---
 
-## Constructive empiricism
+## Science
 
-**The claim.** Science aims to give us theories that are empirically adequate: what a theory says about the *observable* things and events is true. Acceptance of a theory involves belief only in its empirical adequacy — plus a pragmatic commitment to live and work inside the theory's conceptual world. A scientist can accept atomic theory, work inside it, build careers and instruments on it, without believing that its unobservable posits are real. Truth about the unobservable is not the aim; belief about it is supererogatory. The position is agnostic, not atheist, about electrons: the theory may be true, and the constructive empiricist simply does not take that further step. The move re-founded empiricism after logical positivism's collapse, on new ground: no verificationist theory of meaning, no reduction of theory to observation-talk — theories are true or false as they stand. Published at the high tide of scientific realism, [*The Scientific Image*](#van-fraassen-1980) became the position realists measure themselves against.
+**Constructive empiricism.** For van Fraassen, science aims at theories that are *empirically adequate*, that is, right about everything observable, and whoever accepts one need believe no more than that ([*The Scientific Image*](#van-fraassen-1980), 1980). This says what science aims at, not what anyone may believe: one may also believe in electrons. Theories are still true or false as they stand.
 
-**Observable is a scientific distinction.** The load-bearing line — observable versus unobservable — is drawn by science itself, not by philosophy: observable is what beings like us, with our actual sensory endowment, can detect unaided. Moons of Jupiter are observable (fly closer); electrons are not, for any creature like us. Critics from Grover Maxwell onward pressed the continuum objection — glasses, binoculars, microscopes, where does observation stop? — and Paul Churchland asked why our sensory endowment should carry epistemic weight at all. Van Fraassen's reply is that vagueness does not erase a distinction, and that the empiricist is describing *our* epistemic situation, the only one we have: the limits of observation are contingent facts about us, and empirical adequacy is adequacy to what is within those limits.
+**Observable** is what we could see unaided if we were there: the moons of Jupiter, but not electrons. The line is vague, but it has clear cases ([Chad Mohler and Bradley Monton](#mohler-2025)).
 
-**Against inference to the best explanation.** The realist's central engine — the theory best explains the phenomena, therefore it is probably true — van Fraassen attacked twice. Explanatory goodness, first, is a pragmatic virtue: explanation is an answer to a *why*-question, interest-relative and context-bound (his account of explanation in [*The Scientific Image*](#van-fraassen-1980) develops this), and a theory's being lovely is no mark of its being likely. Second, the "bad lot" argument ([*Laws and Symmetry*](#van-fraassen-1989), 1989): inferring the best of the available explanations assumes the true one is among them — the best of a bad lot is still a bad explanation. The realist replies — Boyd's, Psillos's — hold that the reliability of explanatory inference is itself empirically vindicated; the argument continues, and the miracle argument (realism as the only philosophy that doesn't make science's success a miracle — [Putnam](/positioning/persons/p/putnam/)'s formulation) meets van Fraassen's Darwinist deflation: theories that weren't empirically adequate didn't survive; no miracle, and no truth about the invisible required.
+**The no-miracles argument.** [Putnam](/positioning/persons/p/putnam/) argued that only the truth of theories keeps the success of science from being a miracle ([1975](#putnam-1975)). No miracle is needed, van Fraassen answered: only the successful theories survive ([1980](#van-fraassen-1980)).
 
-**Laws, symmetry, and models.** [*Laws and Symmetry*](#van-fraassen-1989) argues that the concept of a law of nature — a necessity in the world answering to our best generalisations — should be given up: the philosophical accounts of laws all fail, and science can be understood without them, through symmetry principles and the structure of models. The semantic view of theories, which van Fraassen championed, carries the same shift: a theory is not a set of sentences but a family of models, and a theory is empirically adequate when the appearances are isomorphic to the empirical substructures of some model of the family. [*Scientific Representation*](#van-fraassen-2008) (2008) completes the arc: models represent *for* users, in contexts — representation is a practice, not a mirror-relation.
+**Explanation**, for him, answers someone's question, "why this and not that?", so what explains depends on what is asked. A good explanation need not be true ([1980](#van-fraassen-1980)).
 
-**The empirical stance.** [*The Empirical Stance*](#van-fraassen-2002) (2002) turns the method on empiricism itself. If empiricism were a doctrine — a thesis like "experience is the sole source of knowledge" — it would be self-defeating, itself unwarranted by experience. Empiricism is instead a *stance*: a cluster of commitments, attitudes, and values — respect for experience, suspicion of metaphysical explanation-demands — that one can adopt without contradiction and without proof. Rationality, on his voluntarist epistemology, is permission rather than compulsion: what reason requires is consistency, and much that we believe is decision, not derivation. The stance idea has had a career of its own beyond his position — developed and debated by Anjan Chakravartty and Paul Teller among others. The most frequent criticism, made by James Ladyman (2004) and Stathis Psillos (2007) among many, is that voluntarism permits too much: any view counts as rational as long as it is consistent. Van Fraassen's aim was an account on which a scientific revolution can be rational although nothing compels it. Absurd views, he and others replied, can still be criticised from within the stance one holds.
+**The bad lot.** *Inference to the best explanation* takes the best explanation for the true one. But the best we have thought of, he argued, may be only "the best of a bad lot" ([*Laws and Symmetry*](#van-fraassen-1989), 1989).
 
-**Quantum mechanics.** [*Quantum Mechanics: An Empiricist View*](#van-fraassen-1991) (1991) develops a modal interpretation — his "Copenhagen variant," distinct from the versions of Kochen and Dieks: the quantum state describes what is possible, and measurement outcomes are actual without the state's collapse being a physical process. The empiricist refusal to demand a picture behind the phenomena is the orientation he brings to relational quantum mechanics: ["Rovelli's World"](#van-fraassen-2010) (*Foundations of Physics*, 2010) works through [Rovelli](/positioning/persons/r/rovelli/)'s programme and presses its hardest question — whether relative facts can be coherently stated at all, given that any statement of them seems to require a vantage no relative fact provides. He concludes that the view can be stated consistently, and proposes to add a postulate that ties the accounts of different observers together.
+**The semantic view of theories.** A theory, he held, is a family of *models*, not a list of sentences, and what we observe must fit into one of them ([1980](#van-fraassen-1980)).
+
+**No laws of nature.** Every account of what a *law of nature* is fails, he argued, and science can do without them ([1989](#van-fraassen-1989)).
+
+**Representation.** Nothing, he argued, is a picture of something all by itself; someone has to use it as one ([*Scientific Representation*](#van-fraassen-2008), 2008).
+
+**Two images.** [Sellars](/positioning/persons/s/sellars/) wanted to join the everyday and the scientific picture of the world. For van Fraassen there are no such images to join: the everyday one is supposed to do without unseen things, yet the philosophers who are said to have worked it out added them freely ([1999](#van-fraassen-1999)).
+
+---
+
+## Belief
+
+**The empirical stance.** The claim that all knowledge comes from experience is, he argued, not itself known from experience. So empiricism is a *stance*, a set of attitudes and aims ([*The Empirical Stance*](#van-fraassen-2002), 2002).
+
+**What reason permits.** For him reason forbids inconsistency and permits much else: "rationality is only bridled irrationality" ([1989](#van-fraassen-1989)).
+
+**The reflection principle** ties today's belief to what one expects to believe: if I am sure that tomorrow I shall think rain likely, I should think so today ([1984](#van-fraassen-1984)).
+
+---
+
+## Quantum theory
+
+**The modal interpretation**, which he first proposed and named, lets one state say what is possible and another what is actual, with no collapse ([*Quantum Mechanics*](#van-fraassen-1991), 1991). Studying [Rovelli](/positioning/persons/r/rovelli/)'s relational theory, he asked how the accounts of different observers fit together. He concluded that they do not contradict each other, and proposed an added rule to tie them together ([2010](#van-fraassen-2010)).
+
+---
+
+## Criticism
+
+**The line is arbitrary.** We can change where we stand but not our size, so why should unaided sight matter? So objected [Paul Churchland](#churchland-1985). In the same volume [Ian Hacking](#churchland-1985) asked why one should distrust a microscope.
+
+**A stance is not told apart from beliefs.** He does not say clearly how a stance differs from a set of beliefs, [Rorty](#rorty-2002) objected.
 
 ---
 
 ## References
 
+- <span id="churchland-1985"></span>**[Churchland, Paul M.](https://en.wikipedia.org/wiki/Paul_Churchland)** and Clifford A. Hooker (eds) (1985). *Images of Science: Essays on Realism and Empiricism*. Chicago: University of Chicago Press. With contributions by Churchland and [Ian Hacking](https://en.wikipedia.org/wiki/Ian_Hacking).
+- <span id="mohler-2025"></span>**Mohler, Chad** and Bradley Monton (2025). [Constructive empiricism](https://plato.stanford.edu/entries/constructive-empiricism/). *Stanford Encyclopedia of Philosophy* (first published 1 October 2008; substantive revision 30 July 2025).
+- <span id="putnam-1975"></span>**[Putnam, Hilary](/positioning/persons/p/putnam/)** (1975). [What is mathematical truth?](https://doi.org/10.1017/CBO9780511625268.006) In *Mathematics, Matter and Method* (Philosophical Papers 1), 60–78. Cambridge: Cambridge University Press.
+- <span id="rorty-2002"></span>**[Rorty, Richard](/positioning/persons/r/rorty/)** (2002). [Review of *The Empirical Stance*](https://ndpr.nd.edu/reviews/the-empirical-stance/). *Notre Dame Philosophical Reviews*, 7 July 2002.
+- <span id="van-fraassen-1966"></span>**van Fraassen, Bas C.** (1966). [Singular terms, truth-value gaps, and free logic](https://doi.org/10.2307/2024549). *The Journal of Philosophy* 63(17): 481–495.
 - <span id="van-fraassen-1980"></span>**van Fraassen, Bas C.** (1980). [*The Scientific Image*](https://doi.org/10.1093/0198244274.001.0001). Oxford: Oxford University Press.
+- <span id="van-fraassen-1984"></span>**van Fraassen, Bas C.** (1984). [Belief and the will](https://doi.org/10.2307/2026388). *The Journal of Philosophy* 81(5): 235–256.
 - <span id="van-fraassen-1989"></span>**van Fraassen, Bas C.** (1989). [*Laws and Symmetry*](https://doi.org/10.1093/0198248601.001.0001). Oxford: Oxford University Press.
 - <span id="van-fraassen-1991"></span>**van Fraassen, Bas C.** (1991). [*Quantum Mechanics: An Empiricist View*](https://doi.org/10.1093/0198239807.001.0001). Oxford: Oxford University Press.
+- <span id="van-fraassen-1999"></span>**van Fraassen, Bas C.** (1999). [The manifest image and the scientific image](https://doi.org/10.1007/978-94-011-4704-0_3). In Diederik Aerts (ed.), *Einstein Meets Magritte: An Interdisciplinary Reflection*, 29–52. Dordrecht: Kluwer. [Author's copy](https://princeton.edu/~fraassen/articles/pdfs/MANIFEST.pdf).
 - <span id="van-fraassen-2002"></span>**van Fraassen, Bas C.** (2002). [*The Empirical Stance*](https://doi.org/10.12987/9780300127966). New Haven: Yale University Press.
 - <span id="van-fraassen-2008"></span>**van Fraassen, Bas C.** (2008). [*Scientific Representation: Paradoxes of Perspective*](https://doi.org/10.1093/acprof:oso/9780199278220.001.0001). Oxford: Oxford University Press.
 - <span id="van-fraassen-2010"></span>**van Fraassen, Bas C.** (2010). [Rovelli's world](https://doi.org/10.1007/s10701-009-9326-5). *Foundations of Physics* 40(4): 390–417.
