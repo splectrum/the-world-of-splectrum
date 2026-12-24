@@ -14,13 +14,13 @@ summary: "Ecological psychology is the tradition in perceptual psychology that t
 
 {% include subject-summary.html %}
 
-Its home question is what perception is: not the construction of an inner picture from impoverished sensory input, but the detection of information that is already structured — the ambient array reaching an active animal specifies the layout of its environment and the animal's own movement through it. The position was built by [James J. Gibson](/positioning/persons/g/gibson-j/) across three books culminating in *[The Ecological Approach to Visual Perception](#gibson-1979)* (1979), with the tradition's account of learning supplied by [Eleanor J. Gibson](/positioning/persons/g/gibson-e/); both principals are treated in full on their own pages.
+Its home question is what perception is: not the construction of an inner picture from impoverished sensory input, but the detection of information that is already structured — the ambient array reaching an active animal specifies the layout of its environment and the animal's own movement through it. The position was built by [James J. Gibson](/positioning/persons/g/gibson-j/) over three decades, culminating in *[The Ecological Approach to Visual Perception](#gibson-1979)* (1979), with the tradition's account of learning supplied by [Eleanor J. Gibson](/positioning/persons/g/gibson-e/); both principals have their own pages.
 
 ---
 
 ## Roots
 
-The position did not start with its conclusion. Behind it stand the new realism and radical empiricism that reached James Gibson through his mentor Edwin Holt — a lineage running back through [William James](/positioning/persons/j/james/), and further back to [Reid](/positioning/persons/r/reid/)'s direct realism; the Gestalt psychology of his Smith College colleague Kurt Koffka, whose conviction that the world is perceived already meaningful Gibson kept while rejecting the framework around it; and the wartime aviation research that broke the laboratory's frozen stimuli against the problem of what a pilot actually sees. The formation is told in full on the [James Gibson](/positioning/persons/g/gibson-j/) page; the tradition's realism and its insistence on the moving observer both arrived with histories.
+The position did not start with its conclusion. Behind it stand the new realism and radical empiricism that reached James Gibson through his mentor Edwin Holt — a lineage running back through [William James](/positioning/persons/j/james/), and further back to [Reid](/positioning/persons/r/reid/)'s direct realism; the Gestalt psychology of his Smith College colleague Kurt Koffka, whose conviction that the world is perceived already meaningful Gibson kept while rejecting the framework around it; and the wartime aviation research that broke the laboratory's frozen stimuli against the problem of what a pilot actually sees. More on his formation is on the [James Gibson](/positioning/persons/g/gibson-j/) page; the tradition's realism and its insistence on the moving observer both arrived with histories.
 
 ## The commitments
 
@@ -38,7 +38,7 @@ The position did not start with its conclusion. Behind it stand the new realism 
 
 ## Schools and afterlife
 
-**The formalising line.** Michael Turvey, Robert Shaw, and colleagues restated the framework in the language of dynamical systems and lawful information, founding the programme now called ecological dynamics. The tradition's institutions grew around this line: the International Society for Ecological Psychology and the journal *Ecological Psychology*.
+**The formalising line.** Michael Turvey, Robert Shaw, and colleagues restated the framework in the language of dynamical systems and lawful information, work on which the programme now called ecological dynamics draws. The tradition's institutions grew around this line: the International Society for Ecological Psychology and the journal *Ecological Psychology*.
 
 **Radical embodied cognitive science.** Anthony Chemero's line extends the framework past perception, arguing that dynamical explanation without representation can reach cognition generally — an active programme that takes the tradition into territory its founders only gestured at, and whose reach is itself one of the field's open questions.
 

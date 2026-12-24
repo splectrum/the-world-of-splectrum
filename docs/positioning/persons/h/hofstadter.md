@@ -1,61 +1,65 @@
 ---
 layout: default
-lastmod: 2026-10-12
+lastmod: 2026-12-24
 title: "Richard Hofstadter (1916–1970)"
-description: "Richard Hofstadter, American historian, wrote on Social Darwinism in American thought, anti-intellectualism and the paranoid style in politics."
-summary: 'An American historian at Columbia. *Social Darwinism in American Thought* (1944) made "Social Darwinism" a standard term; *The American Political Tradition* (1948) set out the consensus interpretation; he also wrote on anti-intellectualism and "the paranoid style" in American politics.'
+description: "Richard Hofstadter, American historian: social Darwinism, the consensus view, status politics and the paranoid style in politics."
+summary: 'Richard Hofstadter was the American historian who argued that Darwin''s ideas were taken into American social thought at first to defend competition. Darwinism, he held, could serve opposite causes. He argued that America''s leading politicians shared a belief in property and competition, and he described a *paranoid style* in politics. Critics said that few had in fact argued from Darwin as he claimed.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Hofstadter
 
 # Richard Hofstadter (1916–1970)
 
-Richard Hofstadter, the American historian of [*Social Darwinism in American Thought*](#hofstadter-1944) (1944), was born on 6 August 1916 in Buffalo, New York. His father was a Jewish immigrant from Poland; his mother was German-American and Lutheran. Hofstadter identified as secular. He was an undergraduate at the University of Buffalo (BA, 1937) and took his PhD in history at Columbia University (1942), where he spent the rest of his career — DeWitt Clinton Professor of American History (1959–70). The Columbia history department in Hofstadter's era was one of the strongest in the country, and Hofstadter was its most celebrated member.
+{% include person-summary.html %}
 
-He was briefly a member of the Communist Party in the late 1930s (he joined in 1938 and left within a year); the experience left him permanently wary of ideological commitment — a wariness that shaped his later historiography. His first wife Felice Swados died in 1945; he married Beatrice Kevitt in 1947. He won Pulitzer Prizes for [*The Age of Reform*](#hofstadter-1955) (1955; prize 1956) and [*Anti-Intellectualism in American Life*](#hofstadter-1963) (1963; prize 1964). He died on 24 October 1970 in New York, of leukaemia, at fifty-four — at the height of his influence.
-
----
-
-## Social Darwinism in American Thought
-
-The [1944 book](#hofstadter-1944) — Hofstadter's first, his revised doctoral dissertation — argued that [Herbert Spencer](/positioning/persons/s/spencer/)'s evolutionary philosophy provided the intellectual justification for the laissez-faire economics and anti-reform politics of the Gilded Age. The key figures in Hofstadter's account: Spencer himself, whose "survival of the fittest" was applied to economic competition; [William Graham Sumner](/positioning/persons/s/sumner/), the Yale sociologist who argued that state intervention in the economy interfered with the natural selection of the economically fit; and Andrew Carnegie, who articulated a "Gospel of Wealth" that combined competitive individualism with philanthropic obligation.
-
-Hofstadter's framing: Social Darwinism was a misapplication of biological theory to social questions — an ideological appropriation of evolutionary language to defend existing inequalities. The reform tradition ([Lester Ward](https://en.wikipedia.org/wiki/Lester_Frank_Ward), the pragmatists, the Progressives) represented the corrective: human intelligence can direct social development rather than submitting to the "natural" outcome of unregulated competition.
-
-The book was enormously influential — it defined "Social Darwinism" as a category in intellectual history for half a century. But its historical claims have been substantially revised. [Robert Bannister](#bannister-1979) ([*Social Darwinism: Science and Myth in Anglo-American Social Thought*](#bannister-1979), 1979) argued that Hofstadter's category was retrospectively constructed — that the figures Hofstadter grouped as "Social Darwinists" did not see themselves that way, and that the label served Hofstadter's mid-century liberal politics (specifically, the New Deal liberalism he favoured) more than it illuminated the historical actors. [Thomas Leonard](#leonard-2016) ([*Illiberal Reformers*](#leonard-2016), 2016) complicated the picture further: eugenic and Social-Darwinist thinking was not confined to laissez-faire conservatives but was equally present among Progressive reformers — the very tradition Hofstadter presented as the corrective.
+[Hofstadter](https://en.wikipedia.org/wiki/Richard_Hofstadter) was born in Buffalo in 1916, took his doctorate at Columbia University in 1942, and taught at the University of Maryland and then, from the mid-1940s, at Columbia until his death in 1970. He twice won a Pulitzer Prize ([Benjamin Serby](#serby-nd)).
 
 ---
 
-## The consensus school and after
+## Ideas and interests
 
-Hofstadter's mature work moved from the Social Darwinism framework to a broader reinterpretation of American political culture. [*The American Political Tradition*](#hofstadter-1948) (1948) argued that the apparent conflicts of American politics — Jeffersonians vs. Hamiltonians, Jacksonians vs. Whigs, New Dealers vs. Republicans — mask a deeper consensus on individualism, property rights, and competitive capitalism. The American political tradition is not a story of fundamental conflict but of shared premises expressed in different idioms.
+**Social Darwinism** is the use of [Darwin](/positioning/persons/d/darwin/)'s ideas in social thought. In America, he argued, they served first to defend competition and *laissez-faire*, as with [Spencer](/positioning/persons/s/spencer/) and [Sumner](/positioning/persons/s/sumner/), and by 1900 a second kind, about nations and races, had overtaken this ([1944](#hofstadter-1944); [Serby](#serby-nd); [Thomas Leonard](#leonard-2009)). His first book, [*Social Darwinism in American Thought*](#hofstadter-1944) (1944), made the term, rare until then, a common one ([Leonard](#leonard-2009)).
 
-The consensus interpretation displaced the Progressive historians ([Charles Beard](https://en.wikipedia.org/wiki/Charles_A._Beard), [Vernon Parrington](https://en.wikipedia.org/wiki/Vernon_Louis_Parrington)) who had read American history as a story of class conflict between economic interests. Hofstadter's version was more psychologically inflected: he was interested in the anxieties, resentments, and symbolic politics that drive political movements, not just in their economic interests.
+**Darwinism fits any side.** It was "a neutral instrument, capable of supporting opposite ideologies", he wrote, and ideas such as survival of the fittest do not help to understand society ([1944](#hofstadter-1944); [Leonard](#leonard-2009)). Whether such ideas are accepted depends, on his account, less on their truth than on whether they suit social interests ([Serby](#serby-nd)).
 
-[*The Age of Reform*](#hofstadter-1955) (1955) applied this approach to Populism and Progressivism, arguing that both movements were driven partly by status anxiety — the resentment of declining social groups (small farmers, old-stock Protestants) against the new economic order — rather than purely by economic grievances. The interpretation was controversial: it was read as patronising toward the reform movements, reducing their political commitments to psychological pathology.
-
-[*Anti-Intellectualism in American Life*](#hofstadter-1963) (1963) traced the recurring hostility to intellectual life in American culture — from evangelical revivalism through business culture to McCarthyism. [*The Paranoid Style in American Politics*](#hofstadter-1964) (1964) identified a recurring mode of political rhetoric — conspiratorial, apocalyptic, convinced of vast and sinister plots — that runs through American political history from the anti-Masonic movement to McCarthyism. The essay's contemporary relevance has been noted repeatedly since.
+**Consensus.** Behind their quarrels America's leading politicians shared, he argued, a belief in property, individualism and competition. He meant this as a charge against them, not as praise ([*The American Political Tradition*](#hofstadter-1948), 1948; [Serby](#serby-nd)).
 
 ---
 
-## Where Hofstadter stops
+## Movements and moods
 
-The consensus interpretation was the dominant framework in American historiography through the 1960s and was displaced by the New Left historians ([Howard Zinn](https://en.wikipedia.org/wiki/Howard_Zinn), [Eugene Genovese](https://en.wikipedia.org/wiki/Eugene_Genovese), [Herbert Gutman](https://en.wikipedia.org/wiki/Herbert_Gutman)) who argued that Hofstadter's consensus masked real and consequential conflicts — racial, economic, and gendered — that the consensus framework could not accommodate. The consensus school lost its institutional dominance by the 1970s.
+**The agrarian myth** is the picture of the American farmer as a simple, self-sufficient man of the soil. The farmer was in fact, he argued, a hard-pressed small businessman who moved often and gambled with land. Among the Populists, a farmers' movement, he saw talk of conspiracy and some anti-Semitism ([*The Age of Reform*](#hofstadter-1955), 1955; [Serby](#serby-nd)).
 
-The "status anxiety" and "paranoid style" analyses have been criticised as condescending — explaining political movements by the psychological states of their participants rather than by the substance of their grievances.
+**Status politics** is politics about standing and not only about income. The Progressive reformers, he argued, were well-off, educated townspeople who had lost standing as the large corporations rose. He used the idea for the American right of the 1950s too, and in 1965 granted that he had relied on it too much ([Serby](#serby-nd)).
+
+**Anti-intellectualism** is resentment of the life of the mind. He traced it in religion, business, politics and schooling ([*Anti-Intellectualism in American Life*](#hofstadter-1963), 1963).
+
+**The paranoid style** is a way of speaking marked by "heated exaggeration, suspiciousness, and conspiratorial fantasy", used by ordinary people and not only on the right. His examples begin in the 1790s ([1964](#hofstadter-1964)).
+
+---
+
+## Criticism
+
+**Hardly anyone argued so.** Social Darwinism was a label used by opponents, and almost nobody defended the free market with Darwin, [Robert Bannister](#bannister-1979) argued.
+
+**A label for enemies.** Hofstadter turned it on free-market economics, while the reformers he admired used biology too, for eugenics, [Leonard](#leonard-2009) argued, granting that Hofstadter had noted part of this.
+
+**Unfair to the Populists.** He overstated their dark side and passed over what was truly radical in them, C. Vann Woodward and David Potter objected; Norman Pollack said that he denied their real hardship ([Serby](#serby-nd)). [Robert Johnston](#johnston-2007) defends much of *The Age of Reform* but faults its stress on status.
 
 ---
 
 ## References
 
-- <span id="bannister-1979"></span>**[Bannister, Robert C.](https://en.wikipedia.org/wiki/Robert_C._Bannister)** (1979). *Social Darwinism: Science and Myth in Anglo-American Social Thought*. Philadelphia: Temple University Press.
+- <span id="bannister-1979"></span>**[Bannister, Robert C.](https://en.wikipedia.org/wiki/Robert_C._Bannister)** (1979). *Social Darwinism: Science and Myth in Anglo-American Social Thought*. Philadelphia: Temple University Press. Preface to the paperback edition [online](https://archive.swarthmore.edu/www1/SocSci/rbannis1/SD.preface.html).
 - <span id="hofstadter-1944"></span>**Hofstadter, Richard** (1944). *Social Darwinism in American Thought, 1860–1915*. Philadelphia: University of Pennsylvania Press (revised edition, Boston: Beacon Press, 1955).
 - <span id="hofstadter-1948"></span>**Hofstadter, Richard** (1948). *The American Political Tradition and the Men Who Made It*. New York: Alfred A. Knopf.
 - <span id="hofstadter-1955"></span>**Hofstadter, Richard** (1955). *The Age of Reform: From Bryan to F.D.R.* New York: Alfred A. Knopf.
 - <span id="hofstadter-1963"></span>**Hofstadter, Richard** (1963). *Anti-Intellectualism in American Life*. New York: Alfred A. Knopf.
 - <span id="hofstadter-1964"></span>**Hofstadter, Richard** (1964). [The paranoid style in American politics](https://harpers.org/archive/1964/11/the-paranoid-style-in-american-politics/). *Harper's Magazine*, November 1964. Collected in *The Paranoid Style in American Politics and Other Essays*. New York: Alfred A. Knopf, 1965.
-- <span id="leonard-2016"></span>**[Leonard, Thomas C.](https://en.wikipedia.org/wiki/Thomas_C._Leonard)** (2016). [*Illiberal Reformers: Race, Eugenics, and American Economics in the Progressive Era*](https://doi.org/10.2307/j.ctvc77cqn). Princeton: Princeton University Press.
+- <span id="johnston-2007"></span>**Johnston, Robert D.** (2007). [*The Age of Reform*: a defense of Richard Hofstadter fifty years on](https://doi.org/10.1017/S1537781400001961). *Journal of the Gilded Age and Progressive Era* 6(2): 127–137.
+- <span id="leonard-2009"></span>**Leonard, Thomas C.** (2009). [Origins of the myth of social Darwinism](https://doi.org/10.1016/j.jebo.2007.11.004). *Journal of Economic Behavior & Organization* 71(1): 37–51.
+- <span id="serby-nd"></span>**Serby, Benjamin** (n.d.). [Richard Hofstadter at 100](https://richardhofstadter100.omeka.net/exhibits/show/hofstadter-at-100). Online exhibition, Columbia University.
 
 ---
 
-See also: [Darwin](/positioning/persons/d/darwin/) · [Darwinism](/positioning/subjects/d/darwinism/) · [Social Darwinism](/positioning/subjects/d/darwinism/social-darwinism/)
+See also: [Social Darwinism](/positioning/subjects/d/darwinism/social-darwinism/)

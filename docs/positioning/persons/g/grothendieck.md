@@ -1,54 +1,62 @@
 ---
 layout: default
-lastmod: 2026-05-28
+lastmod: 2026-12-24
 title: "Alexander Grothendieck (1928–2014)"
-description: "German-French mathematician who refounded algebraic geometry: schemes, topos theory, étale cohomology, his school, and the memoir Récoltes et Semailles."
-summary: 'A mathematician who refounded algebraic geometry on categorical language at the IHÉS (1958–70), with schemes, toposes and étale cohomology, and led the Grothendieck school. A Fields Medallist (1966), he broke with the scientific establishment and wrote *Récoltes et Semailles*.'
+description: "Alexander Grothendieck, the mathematician who rebuilt algebraic geometry: schemes, toposes, étale cohomology and motives."
+summary: 'Alexander Grothendieck was the Berlin-born mathematician who rebuilt algebraic geometry in France. He gave it *schemes* as its foundation, spaces built from rings, and introduced the *topos*, a setting in which one can work as in a space. His *abelian categories* helped make category theory a field of its own. With others he created *étale cohomology*, which led to the proof of the Weil conjectures. In 1970 he left his institute over military funding.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Grothendieck
 
 # Alexander Grothendieck (1928–2014)
 
-Alexander Grothendieck, the mathematician who refounded algebraic geometry on categorical language, was born on 28 March 1928 in Berlin, Germany. His father Alexander Schapiro was a Russian anarchist; his mother Hanka Grothendieck was a German journalist. Both parents were politically active; his father had participated in the Russian Revolution and fought in the Spanish Civil War. After the Nazi rise to power, the family fled to France (1933). During the German occupation, Grothendieck's father was interned at [Le Vernet](https://en.wikipedia.org/wiki/Camp_Vernet) and then deported to Auschwitz, where he was killed in 1942. Grothendieck and his mother survived the war in southern France; he was interned briefly at the [Rieucros](https://en.wikipedia.org/wiki/Rieucros_Camp) camp as a child.
+{% include person-summary.html %}
 
-After the war, Grothendieck studied mathematics at the University of Montpellier (1945–48), then moved to Paris, where he attended [Henri Cartan](https://en.wikipedia.org/wiki/Henri_Cartan)'s seminar at the École Normale Supérieure. He took his PhD at the University of Nancy (1953), under [Laurent Schwartz](https://en.wikipedia.org/wiki/Laurent_Schwartz) and [Jean Dieudonné](https://en.wikipedia.org/wiki/Jean_Dieudonné), on topological vector spaces — a subject unrelated to his later work but already displaying his characteristic approach: rebuilding a subject from its foundations rather than solving problems within an existing framework.
-
-He was appointed professor at the Institut des Hautes Études Scientifiques (IHÉS) in Bures-sur-Yvette (1958). The IHÉS period (1958–70) was the most productive mathematical decade of the twentieth century by any measure: Grothendieck, with a group of collaborators (the "Grothendieck school"), produced the [*Éléments de géométrie algébrique*](#grothendieck-1960a) (EGA) and the [*Séminaire de Géométrie Algébrique du Bois Marie*](#grothendieck-1960b) (SGA) — thousands of pages refounding algebraic geometry. He was awarded the Fields Medal (1966) — though Grothendieck boycotted the Moscow ICM rather than accept the medal in person, in protest against Soviet military intervention in Eastern Europe. The boycott prefigured the pattern of political refusal that marked his later career.
-
-Grothendieck left the IHÉS in 1970 over the institute's acceptance of military funding — a departure driven by political and moral conviction. He became increasingly involved in anti-war and ecological activism (founding the group Survivre et Vivre). He held a position at the University of Montpellier (1973–88) but published little mathematics. In 1988, he publicly declined the Crafoord Prize in a letter citing his break with the scientific establishment and his conviction that the prize system corrupts the values of science — completing the arc from the 1966 boycott through the 1970 departure. In 1991, he retreated to a village in the Pyrenees (Lasserre), where he lived in near-total isolation for the last twenty-three years of his life, writing voluminously but publishing nothing. [*Récoltes et Semailles*](#grothendieck-2022) ("Reaping and Sowing"), a long, autobiographical, and often bitter reflection on mathematics and the mathematical community, circulated in manuscript from the late 1980s and was published posthumously in 2022. He died on 13 November 2014 in Saint-Girons, Ariège.
+[Grothendieck](https://en.wikipedia.org/wiki/Alexander_Grothendieck) was born in Berlin in 1928 and came to France in 1939. He studied at Montpellier and Paris, took his doctorate at Nancy in 1953, and worked at the new institute for advanced study near Paris (IHÉS), and received the Fields Medal in 1966. In 1970 he left the institute because it took military money, and largely stopped publishing. Later he was a professor at Montpellier, declined the Crafoord Prize in 1988, and in 1991 withdrew to a village in the Pyrenees. He died in 2014 ([MacTutor](#mactutor-grothendieck); [Wolfgang Bietenholz and Tatiana Peixoto](#bietenholz-2016)).
 
 ---
 
-## The refounding of algebraic geometry
+## Foundations
 
-The method that would define the programme was already visible before the IHÉS period. **Grothendieck-Riemann-Roch** (c. 1957, published by [Armand Borel](#borel-1958) and [Jean-Pierre Serre](#borel-1958) in 1958) generalised the classical Hirzebruch-Riemann-Roch theorem from a statement about a single variety to a statement about morphisms between varieties — proving a theorem about relationships rather than about objects considered in isolation. The relativising move — prove the general (morphism) case and recover the classical (object) case as a special instance — became the signature of Grothendieck's method. GRR also introduced the Grothendieck group (K-group) — the "K" is from the German *Klasse* — which gave rise to algebraic K-theory, an entire field of mathematics connecting algebra, topology, and number theory. His "Tôhoku paper", ["Sur quelques points d'algèbre homologique"](#grothendieck-1957) (1957), treats abelian categories and enough injectives.
+**Abelian categories** are a general setting for *homological algebra*, so that the same proofs serve groups, sheaves and much else ([1957](#grothendieck-1957)). With this work and Daniel Kan's, [category theory](/positioning/subjects/c/ct/) became more than a convenient language ([Jean-Pierre Marquis](#marquis-2019)).
 
-The programme depended on categorical thinking at every level: Grothendieck's objects are defined by their relationships (functors, natural transformations, representability), not by their internal construction. Grothendieck's programme can be understood through three further constructions that display the method at full scale.
+**Maps before objects.** He studied maps between spaces rather than single spaces; a theorem about one space then becomes a special case of a theorem about maps. His main example, the *Grothendieck–Riemann–Roch theorem*, brought with it *K-theory* ([Borel and Serre](#borel-1958), 1958).
 
-**Schemes.** Classical algebraic geometry studies algebraic varieties — the solution sets of polynomial equations in some number of variables. Grothendieck generalised varieties to schemes: geometric objects defined not over a specific number field (like the rational or complex numbers) but over an arbitrary commutative ring. The generalisation unified algebraic geometry over the complex numbers (where the geometric intuition lives) with algebraic number theory (where the arithmetic lives). A scheme is defined by its functor of points — its relationships to all other schemes — rather than by its internal construction. The approach is categorical at its core: objects are characterised by morphisms, not by elements.
+**Schemes.** A *ring* is a system of things that can be added, subtracted and multiplied, such as the whole numbers, negative ones included. To every commutative ring belongs a space, and a *scheme* is glued together from such spaces, so that whole numbers and curves can be studied in one way. The word was older; he made schemes the foundation ([with Jean Dieudonné](#grothendieck-1960a), from 1960).
 
-**Toposes.** Grothendieck introduced the concept of a topos (plural: toposes or topoi) as a generalisation of the notion of a topological space. A topos is a category that behaves like the category of sheaves on a topological space — it supports a notion of "local" and "global" without requiring an underlying point-set topology. The generalisation made it possible to do geometry in settings where no classical topological space exists — particularly in algebraic geometry over finite fields. [Lawvere](/positioning/persons/l/lawvere/) and [Myles Tierney](https://en.wikipedia.org/wiki/Myles_Tierney) later abstracted the topos concept into elementary topos theory, connecting it to logic and foundations.
+**A topos** is a category that behaves like the sheaves on a space, so that one can work as in a space where there is no ordinary one ([1960–73](#grothendieck-1960b)). [Lawvere](/positioning/persons/l/lawvere/) and Myles Tierney later made the notion more general, as the *elementary topos*.
 
-**Étale cohomology.** The technical achievement that made the Weil conjectures accessible. [André Weil](#weil-1949) had conjectured (1949) deep connections between the number of solutions of equations over finite fields and the topology of the corresponding variety over the complex numbers. Proving the conjectures required a cohomology theory for varieties over finite fields — a topological invariant in a setting where classical topology does not apply. Grothendieck constructed étale cohomology for this purpose, using the étale topology (a generalisation of the Zariski topology that captures more geometric information). The Weil conjectures were eventually proved by [Pierre Deligne](#deligne-1974) (1974), Grothendieck's most distinguished student, using the tools Grothendieck had built. The tools he built — schemes, sheaves, toposes, étale cohomology, motives — are now the standard infrastructure of algebraic geometry and large parts of number theory.
+**"Equal" for "the same in a natural way".** He wrote an equals sign between things that are *canonically isomorphic*, matched in one natural way though not the same. Kevin Buzzard's judgement of the habit ([2024](#buzzard-2024)) is told under [what category theory is](/positioning/subjects/c/ct/what-is-category-theory/).
 
-The "Grothendieck school" produced a generation of extraordinary mathematicians (Deligne, [Luc Illusie](https://en.wikipedia.org/wiki/Luc_Illusie), [Michel Raynaud](https://en.wikipedia.org/wiki/Michel_Raynaud), [Jean-Louis Verdier](https://en.wikipedia.org/wiki/Jean-Louis_Verdier)), but the programme's demands on its practitioners were extreme, and the community outside the school often found the material inaccessible.
+---
 
-Grothendieck outlined a programme of "motives" — a universal cohomology theory that would unify all existing cohomology theories (étale, de Rham, crystalline, Hodge) into a single framework. The motive programme remains unfinished and is one of the central open problems in algebraic geometry and number theory. The "anabelian geometry" programme, outlined in [*Esquisse d'un Programme*](#grothendieck-1984) (1984), proposed connections between algebraic geometry and the absolute Galois group that have been partially developed by others but remain largely unrealised. The [*Esquisse*](#grothendieck-1984) also carries the dessins d'enfants.
+## Cohomology
+
+**Étale cohomology**, developed with Michael Artin and others, is a way of counting holes, so to speak, in spaces where the usual methods fail. It was made for the [Weil conjectures](https://en.wikipedia.org/wiki/Weil_conjectures), on how many solutions equations have in finite number systems ([1949](#weil-1949); [1960–73](#grothendieck-1960b)); he and others proved all but the last, which [Pierre Deligne](#deligne-1974) proved in 1974 by another route than the one Grothendieck had planned.
+
+**Motives** are the single theory he supposed to lie behind all the kinds of cohomology used in algebraic geometry. It is still largely conjecture.
+
+---
+
+## Later writings
+
+**Anabelian geometry** holds that some curves can be recovered from their fundamental group; he sketched the programme in [1984](#grothendieck-1984).
+
+**[*Récoltes et semailles*](#grothendieck-2022)**, written in the 1980s, is his long account of how he did mathematics, with the complaint that his work had been buried.
 
 ---
 
 ## References
 
+- <span id="bietenholz-2016"></span>**Bietenholz, Wolfgang** and Tatiana Peixoto (2016). [To the memory of Alexander Grothendieck: a great and mysterious genius of mathematics](https://arxiv.org/abs/1605.08112). Preprint, arXiv:1605.08112.
 - <span id="borel-1958"></span>**[Borel, Armand](https://en.wikipedia.org/wiki/Armand_Borel)** and [Jean-Pierre Serre](https://en.wikipedia.org/wiki/Jean-Pierre_Serre) (1958). [Le théorème de Riemann–Roch](https://doi.org/10.24033/bsmf.1500). *Bulletin de la Société Mathématique de France* 86: 97–136.
+- <span id="buzzard-2024"></span>**[Buzzard, Kevin](https://en.wikipedia.org/wiki/Kevin_Buzzard)** (2024). [Grothendieck's use of equality](https://arxiv.org/abs/2405.10387). Preprint, arXiv:2405.10387.
 - <span id="deligne-1974"></span>**[Deligne, Pierre](https://en.wikipedia.org/wiki/Pierre_Deligne)** (1974). [La conjecture de Weil. I](https://doi.org/10.1007/BF02684373). *Publications Mathématiques de l'IHÉS* 43: 273–307.
 - <span id="grothendieck-1957"></span>**Grothendieck, Alexander** (1957). [Sur quelques points d'algèbre homologique](https://doi.org/10.2748/tmj/1178244839). *Tôhoku Mathematical Journal* 9(2): 119–221.
 - <span id="grothendieck-1960a"></span>**Grothendieck, Alexander** and [Jean Dieudonné](https://en.wikipedia.org/wiki/Jean_Dieudonn%C3%A9) (1960–67). *Éléments de géométrie algébrique*, I–IV. *Publications Mathématiques de l'IHÉS* 4, 8, 11, 17, 20, 24, 28, 32. [EGA I](https://www.numdam.org/item/PMIHES_1960__4__5_0/) on Numdam.
 - <span id="grothendieck-1960b"></span>**Grothendieck, Alexander** et al. (1960–73). *Séminaire de Géométrie Algébrique du Bois Marie*, SGA 1–7. Bures-sur-Yvette: IHÉS.
 - <span id="grothendieck-1984"></span>**Grothendieck, Alexander** (1984). Esquisse d'un programme. Circulated in manuscript; published in Leila Schneps and Pierre Lochak (eds), [*Geometric Galois Actions*, vol. 1](https://doi.org/10.1017/CBO9780511758874.003), 5–48. Cambridge: Cambridge University Press, 1997.
 - <span id="grothendieck-2022"></span>**Grothendieck, Alexander** (2022). *Récoltes et semailles: Réflexions et témoignage sur un passé de mathématicien*, 2 vols. Paris: Gallimard.
+- <span id="mactutor-grothendieck"></span>**MacTutor** (n.d.). [Alexander Grothendieck](https://mathshistory.st-andrews.ac.uk/Biographies/Grothendieck/). University of St Andrews.
+- <span id="marquis-2019"></span>**Marquis, Jean-Pierre** (2019). [Category theory](https://plato.stanford.edu/entries/category-theory/). *Stanford Encyclopedia of Philosophy* (first published 6 December 1996; substantive revision 29 August 2019).
 - <span id="weil-1949"></span>**[Weil, André](https://en.wikipedia.org/wiki/Andr%C3%A9_Weil)** (1949). [Numbers of solutions of equations in finite fields](https://doi.org/10.1090/S0002-9904-1949-09219-4). *Bulletin of the American Mathematical Society* 55(5): 497–508.
-
----
-
-See also: [Category theory](/positioning/subjects/c/ct/)

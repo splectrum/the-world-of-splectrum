@@ -1,30 +1,44 @@
 ---
 layout: default
-lastmod: 2026-12-19
+lastmod: 2026-12-24
 title: "Yiannis Vlassopoulos"
-description: "Yiannis Vlassopoulos: noncommutative geometry with Kontsevich, tensor-network language models, text as an enriched category, tropical geometry of texts."
-summary: 'A mathematician who has worked both in noncommutative geometry, with Maxim Kontsevich at the IHÉS, and, since 2015, on the mathematics of language models. Known for tensor-network models of language (2017), text as a category enriched over probabilities with Tai-Danae Bradley (2020) and with Bradley and John Terilla (2021), and the tropical geometry of text extensions with Stéphane Gaubert (2024).'
+description: "Yiannis Vlassopoulos, mathematician: tensor networks for language, texts as an enriched category and a geometry of meanings."
+summary: 'Yiannis Vlassopoulos is a mathematician who has worked on noncommutative geometry and, since 2015, on the mathematics of language. With others he proposed to treat texts as an *enriched category*, weighted by the probability that one text grows into another, and to look for a text''s meaning in its extensions. From the probabilities they draw distances, and from those a many-sided body they see as a space of meanings.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Vlassopoulos
 
 # Yiannis Vlassopoulos
 
-[Yiannis Vlassopoulos](https://www.ilsp.gr/en/members/yannis-vlassopoulos-en/), a mathematician who has worked both in algebraic geometry and on the mathematics of language models, took a degree in mathematics at the University of Athens in 1992 and a PhD at Duke University in 1998 under David Morrison, with the dissertation ["Quantum Cohomology and the Loop Space"](#vlassopoulos-1998), on algebraic geometry related to string theory and mirror symmetry. In 2002 he went to the IHÉS at Bures-sur-Yvette on a Marie Curie fellowship with [Maxim Kontsevich](https://en.wikipedia.org/wiki/Maxim_Kontsevich), and afterwards worked there as a researcher, for an extended period until 2019, on noncommutative derived algebraic geometry and topological quantum field theories. Since 2015 he has focused on modelling natural language, first with tensor networks; his papers of 2020–21 give his affiliation as Tunnel, a company in New York. The Institute for Language and Speech Processing of the Athena Research Center in Athens lists him as an adjunct researcher, and his papers of 2024–26 give the Athena Research Center and the IHÉS. He has co-organised the IHÉS's annual conference "Mathematics for and by Large Language Models" since 2024, at first with François Charton and Michael Douglas.
+{% include person-summary.html %}
+
+[Vlassopoulos](https://www.ilsp.gr/en/members/yannis-vlassopoulos-en/) took a degree in mathematics in Athens and a doctorate at Duke University in 1998. In 2002 he went to the Institut des Hautes Études Scientifiques near Paris, at first working with Maxim Kontsevich, and worked there for a long period, until 2019. He has worked on natural language since 2015 and is now at the Athena Research Center in Athens.
 
 ---
 
-## Geometry and language
+## Geometry
 
-**Geometry.** In a paper of 2002 he formulated a conjecture, following Givental, for computing the quantum cohomology D-module of a symplectic manifold from Morse-theoretic data on its loop space, and proved it for a class of toric manifolds. With [Kontsevich](#kontsevich-2025), and later with [Alex Takeda](#kontsevich-2025), he introduced pre-Calabi–Yau algebras, "a notion generalizing Calabi-Yau structures on A-infinity algebras and categories", a noncommutative analogue of a Poisson structure (["Pre-Calabi-Yau algebras and topological quantum field theories"](#kontsevich-2025), *European Journal of Mathematics*, 2025).
+**Pre-Calabi–Yau algebras** are a notion he developed with Kontsevich and later Alex Takeda in *noncommutative geometry*, which treats algebras, in which *ab* and *ba* may differ, as if they were spaces. They are the counterpart there of the *Poisson structure*, which mechanics needs in ordinary geometry ([2025](#kontsevich-2025)).
 
-**Language as a tensor network.** With [Vasily Pestun](#pestun-2017a), in ["Tensor network language model"](#pestun-2017a) (arXiv 2017), he proposed a statistical model for "systems with long distance correlations such as natural languages", built from tensor networks of the kind used in renormalisation-group computations. With [Pestun](#pestun-2017b) and [John Terilla](#pestun-2017b), in ["Language as a matrix product state"](#pestun-2017b) (arXiv 2017), he modelled language as a matrix product state, a model given on [Category Theory of Language](/positioning/subjects/c/ct/category-theory-of-language/#the-enriched-category-of-texts).
+---
 
-**Text as an enriched category.** With [Tai-Danae Bradley](#bradley-2021), in ["Language Modeling with Reduced Densities"](#bradley-2021) (arXiv 2020; *Compositionality*, 2021), he showed "that sequences of symbols from a finite alphabet, such as those found in a corpus of text, form a category enriched over probabilities", naming the tensor network models as a "source of inspiration". With [Bradley](#bradley-2022) and [Terilla](#bradley-2022), in ["An Enriched Category Theory of Language: From Syntax to Semantics"](#bradley-2022) (arXiv 2021; *La Matematica*, 2022), he made it a category whose arrows carry the probability that one text extends another, each text's profile of possible extensions being what the authors take as its meaning, told on [Category Theory of Language](/positioning/subjects/c/ct/category-theory-of-language/#the-enriched-category-of-texts). An algebraic picture of language runs through both papers; in the words of [the paper with Bradley and Terilla](#bradley-2022), translating between languages "involves a change of coordinates on the space of meanings", a picture it calls "inspirational, but incomplete".
+## Language
 
-**Directed metrics and tropical geometry.** In ["Directed Metric Structures arising in Large Language Models"](#gaubert-2024) (arXiv 2024), he and [Stéphane Gaubert](#gaubert-2024) present the work as "continuing the approach introduced in" [the paper with Bradley and Terilla](#bradley-2022), and change "the view point from probabilities to -log probabilities", a step that paper already takes: the probabilities of text extensions give a directed distance between texts. The texts embed isometrically, by what the authors call the Yoneda embedding, as generators of extremal rays of a polyhedron, their "(min,+) (tropical) linear span", which "has generally exponentially many additional extremal rays – that are not in the image of" the texts and "can be considered as a space parameterizing semantics". The polyhedron is compatible with adding text, which gives "a Boltzmann weighted linear combination of the vectors for words in that text", which the authors call "similar to the one calculated by transformer neural networks in the self attention module". The polyhedron is "the lattice closure of (a version of) the so called, Isbell completion", for which, in the case of such distances, they credit Simon Willerton. "All constructions have interpretations in category theory but we don't use category theory explicitly." In an appendix they place syntax and semantics in "a very basic duality in mathematics", between algebra and geometry, and since "we can translate between languages", the categories of presheaves of different languages "should be equivalent. This is a well known notion called Morita equivalence", with Hochschild homology as a candidate for "semantic invariants": "a future direction of research".
+**Tensor networks.** In a text, words far apart depend on one another. A *tensor network* builds one huge table of numbers out of many small linked ones, as physicists do for many particles that depend on one another. With Vasily Pestun he proposed such a model of language ([2017a](#pestun-2017a)), and with Pestun and [Terilla](/positioning/persons/t/terilla/) studied the form that is a chain, the *matrix product state* ([2017b](#pestun-2017b)).
 
-**Neural networks as games.** In [a further paper with Gaubert](#gaubert-2025) (arXiv 2025), "the output of a ReLU neural network can be interpreted as the value of a zero-sum, turn-based, stopping game", evaluating the network "is the same as running the Shapley-Bellman backward recursion", and training becomes "an inverse game problem".
+**Texts as an enriched category.** A *category* is a collection of things with arrows between them; it is [*enriched*](/positioning/subjects/c/ct/enriched-category-theory/) when each arrow carries a value. Here the things are texts: an arrow leads from a text to every text that contains it, and carries the probability of that extension. A text's meaning is, they propose, the whole of its extensions with their probabilities ([with Tai-Danae Bradley](#bradley-2021), 2021; [with Bradley and Terilla](#bradley-2022)).
+
+**Distances.** Take minus the logarithm of a probability: a likely continuation is then near, an unlikely one far. The distance has a direction: there is a way from "red" to "red firetruck", and none back ([Bradley and others](#bradley-2022)). Such a distance is a *directed metric* ([with Stéphane Gaubert](#gaubert-2024), 2024).
+
+**The space of meanings.** From these distances he and Gaubert build a many-dimensional body with flat sides, a *polyhedron*. Each text lies on one of its edges, at the right distances from the others. The body has in general many more edges than there are texts, and can, they suggest, be seen as a space of meanings. A text is approximated by a weighted sum of its words, and this they compare to the *attention* step of a language model. The geometry is called *tropical*: it rests on an arithmetic in which one takes the smaller of two numbers instead of adding, and adds instead of multiplying ([2024](#gaubert-2024)).
+
+**Comparing languages.** Since one can translate, the spaces of meaning of two languages should, they expect, be equivalent in a sense that algebra makes precise (*Morita equivalence*). This is a plan, not yet a result ([2024](#gaubert-2024)).
+
+---
+
+## Networks
+
+**Neural networks as games.** The output of a common kind of neural network is, they show, the value of a game in which one player wins what the other loses, and training is finding the game from its values ([with Gaubert](#gaubert-2025), 2025).
 
 ---
 
@@ -35,6 +49,9 @@ summary: 'A mathematician who has worked both in noncommutative geometry, with M
 - <span id="gaubert-2024"></span>**Gaubert, Stéphane** and Yiannis Vlassopoulos (2024). [Directed metric structures arising in large language models](https://arxiv.org/abs/2405.12264). Preprint, arXiv:2405.12264.
 - <span id="gaubert-2025"></span>**Gaubert, Stéphane** and Yiannis Vlassopoulos (2025). [Relu and softplus neural nets as zero-sum turn-based games](https://arxiv.org/abs/2512.20582). Preprint, arXiv:2512.20582.
 - <span id="kontsevich-2025"></span>**[Kontsevich, Maxim](https://en.wikipedia.org/wiki/Maxim_Kontsevich)**, Alex Takeda and Yiannis Vlassopoulos (2025). [Pre-Calabi–Yau algebras and topological quantum field theories](https://doi.org/10.1007/s40879-024-00802-9). *European Journal of Mathematics* 11(1).
-- <span id="pestun-2017a"></span>**Pestun, Vasily** and Yiannis Vlassopoulos (2017). [Tensor network language model](https://arxiv.org/abs/1710.10248). Preprint, arXiv:1710.10248.
-- <span id="pestun-2017b"></span>**Pestun, Vasily**, [John Terilla](/positioning/persons/t/terilla/) and Yiannis Vlassopoulos (2017). [Language as a matrix product state](https://arxiv.org/abs/1711.01416). Preprint, arXiv:1711.01416.
-- <span id="vlassopoulos-1998"></span>**Vlassopoulos, Yiannis** (1998). *Quantum Cohomology and the Loop Space*. PhD dissertation, Duke University.
+- <span id="pestun-2017a"></span>**Pestun, Vasily** and Yiannis Vlassopoulos (2017a). [Tensor network language model](https://arxiv.org/abs/1710.10248). Preprint, arXiv:1710.10248.
+- <span id="pestun-2017b"></span>**Pestun, Vasily**, [John Terilla](/positioning/persons/t/terilla/) and Yiannis Vlassopoulos (2017b). [Language as a matrix product state](https://arxiv.org/abs/1711.01416). Preprint, arXiv:1711.01416.
+
+---
+
+See also: [Category theory of language](/positioning/subjects/c/ct/category-theory-of-language/)

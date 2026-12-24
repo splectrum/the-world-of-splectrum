@@ -1,50 +1,63 @@
 ---
 layout: default
-lastmod: 2026-05-28
+lastmod: 2026-12-24
 title: "Hugo de Vries (1848–1935)"
-description: "Hugo de Vries, Dutch botanist, was one of the three who brought Mendel's paper back in 1900 and argued that new species arise by sudden mutation."
-summary: 'A botanist, one of the three who brought Mendel''s paper back in 1900. His mutation theory held that new species arise through sudden mutations; his *Intracellular Pangenesis* (1889) proposed the pangenes from which the word gene was later shortened.'
+description: "Hugo de Vries, Dutch botanist: plasmolysis, pangenes, the rediscovery of Mendel's laws and the mutation theory of new species."
+summary: 'Hugo de Vries was the Dutch botanist who argued that new species arise in sudden leaps, which he called *mutations*. He rested this *mutation theory* on the evening primrose, which in his garden threw up new forms, many of which bred true. Selection, he held, only decides which of them survive. In 1900 he was one of three who brought back Mendel''s laws of inheritance. Few of the primrose''s new forms would now be called mutations.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > De Vries
 
 # Hugo de Vries (1848–1935)
 
-Hugo de Vries, the botanist of mutation theory and one of the three who brought [Mendel](/positioning/persons/m/mendel/)'s paper back, was born on 16 February 1848 in Haarlem, Netherlands. He studied at Leiden, Heidelberg, and Würzburg and took his PhD at Leiden (1870). He was professor of botany at the University of Amsterdam (1878–1918) and became a Fellow of the Royal Society (1905). De Vries was a serious experimental botanist; his research programme on heredity and variation was built on years of breeding experiments with plants, particularly evening primroses (*Oenothera lamarckiana*).
+{% include person-summary.html %}
 
-In 1900 de Vries, [Carl Correns](https://en.wikipedia.org/wiki/Carl_Correns) and [Erich von Tschermak](https://en.wikipedia.org/wiki/Erich_von_Tschermak) brought [Mendel](#mendel-1866)'s paper of 1866 back to notice. De Vries had found such ratios in his own crosses. His [first short paper](#vries-1900) did not name Mendel; a fuller one did.
-
-He retired from Amsterdam in 1918. He died on 21 March 1935 in Lunteren, Netherlands.
+[De Vries](https://en.wikipedia.org/wiki/Hugo_de_Vries) was born in Haarlem in 1848, took his doctorate at Leiden in 1870 and then worked in Germany with the plant physiologist Julius Sachs. He was professor at Amsterdam from 1878 to 1918 and died in 1935 ([*Dictionary of Scientific Biography*](#dsb-vries)).
 
 ---
 
-## Mutation theory
+## Cells and heredity
 
-[*Die Mutationstheorie*](#vries-1901) ("The Mutation Theory," 2 vols., 1901–03) is de Vries's major theoretical work. The argument: new species arise not through the gradual accumulation of small, continuous variations ([Darwin](/positioning/persons/d/darwin/)'s view) but through sudden, discontinuous changes — mutations — that produce markedly different organisms in a single generation. [*Species and Varieties: Their Origin by Mutation*](#vries-1905) (1905) is the English-language statement of the theory.
+**Plasmolysis** is the shrinking of a plant cell's content from its wall in a strong salt solution. With it he compared the pressure of solutions, which led J. H. van 't Hoff to a formula for osmotic pressure ([DSB](#dsb-vries)).
 
-The empirical basis was de Vries's breeding experiments with *Oenothera lamarckiana*, in which he observed plants that differed dramatically from their parents — new forms that appeared abruptly and bred true. De Vries interpreted these as new species, produced by mutations.
+**Pangenes** are his name for material bearers in the cell, each hereditary character having its own, which can be active or latent and which divide ([*Intracellular Pangenesis*](#vries-1889), 1889). The name honours [Darwin](/positioning/persons/d/darwin/), but he dropped Darwin's idea that such grains travel through the body. The word *gene* was later made from it.
 
-The interpretation was wrong. The *Oenothera* "mutations" were later shown to be consequences of the plant's unusual genetics: *Oenothera* has a ring of chromosomes that segregate as a unit, producing chromosomal rearrangements that look like dramatic mutations but are not speciation events. The genuine mutations that [Thomas Hunt Morgan](/positioning/persons/m/morgan/) and his students observed in *Drosophila* (fruit flies) from 1910 onward were changes in single characters, some as plain to see as white eyes, and not the large-effect saltations de Vries had proposed.
+**The law of segregation** says that characters joined in a hybrid part again when it forms its germ cells. When two varieties differ in one character, three plants of the second generation show one form for every one that shows the other. He found this in many kinds of plants ([1900a](#vries-1900); [Alfred Sturtevant](#sturtevant-1965)).
 
-The reconciliation came through [Fisher](/positioning/persons/f/fisher/)'s population genetics: many small mutations, each of small effect, produce the continuous variation on which natural selection acts. The Modern Synthesis adopted mutations as the source of variation but rejected de Vries's saltational model of speciation. The question of whether large-effect mutations can play a role in evolution has been revisited — [Gould](/positioning/persons/g/gould/) and [Eldredge](/positioning/persons/e/eldredge/)'s punctuated equilibrium reopened the gradualism question, and the evo-devo literature has identified cases where single mutations in regulatory genes produce substantial morphological change — but the saltational model as de Vries formulated it (new species in one generation through macromutation) has not been rehabilitated.
-
-The lasting contribution was conceptual: de Vries introduced the term "mutation" into biology (drawing on the word's Latin meaning of "change") and established the idea that hereditary variation arises through discrete, heritable changes in the genetic material. The term survived the refutation of the specific theory; modern genetics uses "mutation" in the sense de Vries established (a heritable change in DNA sequence), not in the saltational sense he intended. The theory forced a reckoning with the question of whether evolution is gradual or saltational — a question that remained live through the Modern Synthesis and resurfaced in the punctuated-equilibrium debate.
+**The recognition of Mendel.** He was one of three, with Carl Correns and Erich von Tschermak, to report Mendel's laws in 1900. His first paper to be printed, in French, does not name [Mendel](/positioning/persons/m/mendel/); the German one gives Mendel full credit ([1900b](#vries-1900b); [Sturtevant](#sturtevant-1965)). De Vries said he had the law before he read Mendel ([Sturtevant](#sturtevant-1965)), and [Ida Stamhuis and others](#stamhuis-1999) support him. How these laws were joined with Darwin's theory is told under [the integration with genetics](/positioning/subjects/d/darwinism/integration-with-genetics/).
 
 ---
 
-## Intracellular pangenesis
+## Mutation
 
-[*Intracellulare Pangenesis*](#vries-1889) (1889) — de Vries's earlier theoretical work — proposed a mechanism of heredity based on discrete particles he called "pangenes" (later shortened to "genes" by [Wilhelm Johannsen](https://en.wikipedia.org/wiki/Wilhelm_Johannsen)). The proposal modified Darwin's pangenesis hypothesis: where Darwin imagined particles circulating through the body and collecting in the germ cells, de Vries confined the pangenes to the cell. Each pangene determined a specific character; heredity was the transmission of pangenes from parent to offspring.
+**The mutation theory** holds that new species arise from old ones in sudden leaps, while the parent form remains. Small everyday differences (*fluctuations*), he held, do not add up to a new species, as far as selection had been tried ([*Die Mutationstheorie*](#vries-1901), 1901–03; [*Species and Varieties*](#vries-1905), 1905). He gave *mutation*, an older word, this sense.
 
-The proposal was speculative and the details were wrong, but it anticipated the gene concept: discrete hereditary units, each responsible for a specific trait, transmitted from generation to generation. When Mendel's laws were rediscovered, de Vries's pangenes provided a ready conceptual framework — Mendelian "factors" could be identified with de Vries's particulate units.
+**The evening primrose.** In a field near Hilversum in 1886 he saw odd forms of *Oenothera lamarckiana*. In his garden it gave new forms year after year, and many bred true; he took them for new species ([DSB](#dsb-vries)).
+
+**Selection as a sieve.** Selection does not make the new step, he held; it only decides what survives, and so keeps evolution on its main lines ([1905](#vries-1905), 6–7).
+
+**Progressive and retrogressive mutation.** The first adds a new character, the second makes one latent ([1905](#vries-1905), 221–222).
+
+**Mutation periods.** A species, he argued, mutates only at certain times. Evolution by leaps, he added, would need less time than Darwin's slow steps, and so meets a common objection ([1905](#vries-1905), 29).
+
+---
+
+## Criticism
+
+**The primrose is no normal plant.** [William Bateson](/positioning/persons/b/bateson-w/) suspected in 1902 that it was a hybrid. It carries two unlike sets of chromosomes, each passed on whole, and seeds that get two like sets die; so it seems to breed true. Few of its new forms would now be called mutations ([Sturtevant](#sturtevant-1965); [DSB](#dsb-vries)).
+
+**Other species do not do it.** [Thomas Hunt Morgan](/positioning/persons/m/morgan/), who bred fruit flies partly to test the theory, found only changes in single characters.
 
 ---
 
 ## References
 
-- <span id="mendel-1866"></span>**[Mendel, Gregor](/positioning/persons/m/mendel/)** (1866). [Versuche über Pflanzen-Hybriden](https://archive.org/details/versucheberpflan00mend). *Verhandlungen des naturforschenden Vereines in Brünn* 4: 3–47.
+- <span id="dsb-vries"></span>**Dictionary of Scientific Biography** (n.d.). [Vries, Hugo de](https://www.encyclopedia.com/people/science-and-technology/botany-biographies/hugo-de-vries). Read in the text hosted by Encyclopedia.com.
+- <span id="stamhuis-1999"></span>**Stamhuis, Ida H.**, Onno G. Meijer and Erik J. A. Zevenhuizen (1999). [Hugo de Vries on heredity, 1889–1903: statistics, Mendelian laws, pangenes, mutations](https://doi.org/10.1086/384323). *Isis* 90(2): 238–267.
+- <span id="sturtevant-1965"></span>**[Sturtevant, Alfred H.](https://en.wikipedia.org/wiki/Alfred_Sturtevant)** (1965). [*A History of Genetics*](http://www.esp.org/books/sturt/history/). New York: Harper & Row.
 - <span id="vries-1889"></span>**Vries, Hugo de** (1889). [*Intracellulare Pangenesis*](https://archive.org/details/intracellularepa00vrie). Jena: Gustav Fischer.
-- <span id="vries-1900"></span>**Vries, Hugo de** (1900). Sur la loi de disjonction des hybrides. *Comptes Rendus de l'Académie des Sciences* 130: 845–847.
+- <span id="vries-1900"></span>**Vries, Hugo de** (1900a). Sur la loi de disjonction des hybrides. *Comptes Rendus de l'Académie des Sciences* 130: 845–847.
+- <span id="vries-1900b"></span>**Vries, Hugo de** (1900b). [Das Spaltungsgesetz der Bastarde](https://doi.org/10.1111/j.1438-8677.1900.tb04884.x). *Berichte der Deutschen Botanischen Gesellschaft* 18(3): 83–90.
 - <span id="vries-1901"></span>**Vries, Hugo de** (1901–03). *Die Mutationstheorie: Versuche und Beobachtungen über die Entstehung von Arten im Pflanzenreich*, [vol. 1](https://archive.org/details/diemutationstheo01vrie) and [vol. 2](https://archive.org/details/diemutationstheo02vrie). Leipzig: Veit.
 - <span id="vries-1905"></span>**Vries, Hugo de** (1905). [*Species and Varieties: Their Origin by Mutation*](https://archive.org/details/speciesvarieties00vrie_0), ed. Daniel Trembly MacDougal. Chicago: Open Court.
 

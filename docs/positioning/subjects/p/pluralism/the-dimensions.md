@@ -53,7 +53,7 @@ Christians, Muslims, Hindus and Buddhists believe different things. Is only one 
 
 Politics is there only because people are different, says [Hannah Arendt](/positioning/persons/a/arendt/) ([1958](#arendt-1958)). If all were the same, nobody would need to speak or act to be understood.
 
-**Who governs?** For [Robert Dahl](/positioning/persons/d/dahl/) ([1961](#dahl-1961)) pluralism is something one can look for in a town. In New Haven different people decided about building, about schools and about who should stand for office. The choir of the many groups sings with an upper-class accent, objected [E. E. Schattschneider](#schattschneider-1960) (1960).
+**Who governs?** For [Robert Dahl](/positioning/persons/d/dahl/) ([1961](#dahl-1961)) pluralism is something one can look for in a town. In New Haven different people decided about building, about schools and about who should stand for office. The choir of the many groups sings with an upper-class accent, [E. E. Schattschneider](#schattschneider-1960) had already written (1960).
 
 **Church, union and state.** For the early [Harold Laski](/positioning/persons/l/laski/) ([1917](#laski-1917)) the state is one association among others. A Quaker who is called to war must decide whom to follow, and the state must earn their obedience. This is a game without an umpire, objected [William Elliott](#elliott-1928) (1928).
 

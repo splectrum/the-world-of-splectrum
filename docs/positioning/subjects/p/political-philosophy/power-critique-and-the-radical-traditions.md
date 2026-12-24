@@ -13,7 +13,7 @@ A state no longer asks what people own before it lets them vote. Is everybody no
 
 ## Who has power?
 
-One has power over others, says [Robert Dahl](/positioning/persons/d/dahl/), if one can get them to do something that they would not otherwise do. This one can look at. In the town of New Haven he found that in different matters different groups got their way ([1961](#dahl-1961)). But what if some matters never come up for decision at all? This too is power, answered [Peter Bachrach and Morton Baratz](#bachrach-1962) (1962). And it is greatest, says [Steven Lukes](#lukes-1974) (1974), where people do not even notice that something is against their interests.
+One has power over others, says [Robert Dahl](/positioning/persons/d/dahl/), if one can get them to do something that they would not otherwise do ([1957](#dahl-1957)). This one can look at. In the town of New Haven he found that in different matters different groups got their way ([1961](#dahl-1961)). But what if some matters never come up for decision at all? This too is power, answered [Peter Bachrach and Morton Baratz](#bachrach-1962) (1962). And it is greatest, says [Steven Lukes](#lukes-1974) (1974), where people do not even notice that something is against their interests.
 
 [Michel Foucault](/positioning/persons/f/foucault/) ([1975](#foucault-1975)) thinks of a prison with a tower in the middle. The prisoner never knows whether someone is looking. So in the end he watches himself. Such power does not only forbid. It makes people into what they are. Why then should one fight it, asks [Nancy Fraser](#fraser-1989) (1989)? To say this one needs a measure of right and wrong, and he does not give one.
 
@@ -71,6 +71,7 @@ Is there something that makes a question political?
 - <span id="bachrach-1962"></span>**Bachrach, Peter** and Morton S. Baratz (1962). [Two faces of power](https://doi.org/10.2307/1952796). *American Political Science Review* 56(4): 947–952.
 - <span id="bakunin-1882"></span>**Bakunin, Mikhail** (1882). *Dieu et l'État*. English: [*God and the State*](https://www.gutenberg.org/ebooks/36568).
 - <span id="cudd-2025"></span>**Cudd, Ann and Seena Eftekhari** (2025). [Contractarianism](https://plato.stanford.edu/entries/contractarianism/). *Stanford Encyclopedia of Philosophy*.
+- <span id="dahl-1957"></span>**Dahl, Robert A.** (1957). [The concept of power](https://doi.org/10.1002/bs.3830020303). *Behavioral Science* 2(3): 201–215.
 - <span id="dahl-1961"></span>**[Dahl, Robert A.](/positioning/persons/d/dahl/)** (1961). *Who Governs? Democracy and Power in an American City*. New Haven: Yale University Press.
 - <span id="fanon-1961"></span>**[Fanon, Frantz](https://en.wikipedia.org/wiki/Frantz_Fanon)** (1961). *Les Damnés de la terre*. Paris: Maspero. English: *The Wretched of the Earth*.
 - <span id="foucault-1975"></span>**[Foucault, Michel](/positioning/persons/f/foucault/)** (1975). *Surveiller et punir: Naissance de la prison*. Paris: Gallimard. English: [*Discipline and Punish: The Birth of the Prison*](https://archive.org/details/disciplinepunish0000fouc_j5k6), tr. Alan Sheridan. New York: Pantheon, 1977.

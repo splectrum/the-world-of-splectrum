@@ -1,54 +1,68 @@
 ---
 layout: default
-lastmod: 2026-05-27
+lastmod: 2026-12-24
 title: "Robert Dahl (1915–2014)"
-description: "Robert Dahl, American theorist of pluralist democracy, argued in Who Governs? that power is dispersed among groups and called real democracies polyarchies."
-summary: 'An American political scientist, the theorist of pluralist democracy. *Who Governs?* (1961), a study of New Haven, found power dispersed among competing groups rather than held by a single elite; *Polyarchy* (1971) named the real-world approximations of democracy polyarchies.'
+description: "Robert Dahl, American political scientist: what power is, Who Governs?, pluralism, polyarchy and the criteria of democracy."
+summary: 'Robert Dahl was the Yale political scientist who studied who actually holds power in a democracy. A has power over B, he wrote, to the extent that A can get B to do what B would not otherwise do. In New Haven he found no single ruling group; this spread of power he called *pluralism*. Real democracies he called *polyarchies*. Critics said that power also keeps questions from being raised.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Dahl
 
 # Robert Dahl (1915–2014)
 
-Robert Dahl, the American theorist of [pluralist](/positioning/subjects/p/pluralism/) democracy and of polyarchy, was born on 17 December 1915 in Inwood, Iowa. He was an undergraduate at the University of Washington (BA, 1936) and took his PhD in political science at Yale (1940). He served in the U.S. Army during the Second World War. He then returned to Yale, where he spent his entire career — Sterling Professor of Political Science (1963–86), emeritus until his death. The Yale political science department under Dahl was one of the strongest in the world, and Dahl's combination of empirical method and democratic theory shaped the department's identity.
+{% include person-summary.html %}
 
-Dahl was a methodological innovator: he insisted that claims about power must be tested empirically — by studying actual decisions and identifying who prevails — rather than inferred from social position or institutional structure. This "decisional" method was both the strength of his approach (it produced concrete findings) and the source of its most sustained critique (it may miss power that operates through agenda-setting and non-decisions rather than through overt conflict). Dahl acknowledged the critiques but maintained that his empirical approach, while incomplete, was more rigorous than the alternatives.
-
-He died on 5 February 2014 in Hamden, Connecticut, at ninety-eight.
+[Dahl](https://en.wikipedia.org/wiki/Robert_Dahl) was born in Iowa in 1915 and grew up in Alaska. After a doctorate at Yale in 1940 he worked for the government and fought in Europe ([David Mayhew](#mayhew-2017)), and then taught at Yale for the rest of his career. He died in 2014.
 
 ---
 
-## Pluralist democracy and polyarchy
+## Power
 
-**Pluralism.** Dahl's pluralist theory: in a modern democracy, power is dispersed among multiple groups — business, labour, ethnic communities, professional associations, neighbourhood organisations, political parties. No single group dominates all domains. Power is issue-specific: the groups that prevail on economic policy are not necessarily the groups that prevail on education, foreign policy, or urban planning. The competition among groups is the mechanism through which democratic responsiveness is achieved — not through direct popular sovereignty (which is practically impossible in a large polity) but through the ongoing contestation of organised interests. Dahl laid the theoretical foundations of pluralism in [*A Preface to Democratic Theory*](#dahl-1956) (1956), and gave its mature theoretical statement, with his responses to the critiques, in [*Democracy and Its Critics*](#dahl-1989) (1989).
+**Power.** "A has power over B to the extent that he can get B to do something that B would not otherwise do" ([1957](#dahl-1957)). For Dahl, then, power shows in what people do; money or rank are only means to it.
 
-**Polyarchy.** [*Polyarchy: Participation and Opposition*](#dahl-1971) (1971) distinguishes between democracy (the ideal: rule by the people) and polyarchy (the real approximation: a political system characterised by broad participation and open contestation). A polyarchy is not a perfect democracy; it is a system in which multiple groups can organise, compete for influence, and contest government decisions. The two dimensions — participation (who can take part) and contestation (how freely groups can oppose the government) — define a space in which actual political systems can be located. The concept allowed comparative analysis: different countries approximate polyarchy to different degrees, and the movement toward polyarchy (democratisation) can be studied empirically. The concept became a standard framework in comparative politics. Dahl's later work ([*How Democratic Is the American Constitution?*](#dahl-2001), 2001; [*On Political Equality*](#dahl-2006), 2006) increasingly acknowledged that economic inequality undermines the conditions for genuine polyarchy.
+**The study of decisions.** Whoever claims that an elite rules, he held, must show it in actual decisions: whose proposals win and whose are stopped ([1958](#dahl-1958); [1961](#dahl-1961)). He aimed this at C. Wright Mills's account of a [power elite](#mills-1956).
 
-**Who Governs?** [*Who Governs? Democracy and Power in an American City*](#dahl-1961) (1961), a study of decision-making in New Haven, Connecticut, examined three policy areas — urban renewal, public education, and political nominations — and found that different groups dominated in each. The result challenged both Marxist class analysis (which predicted that economic elites would dominate all arenas) and [C. Wright Mills](#mills-1956)'s power-elite thesis (*The Power Elite*, 1956, which argued that a cohesive military-industrial-political elite controlled American society). The finding was presented as evidence against the power-elite thesis: if a single elite controlled New Haven, it would prevail across all three domains. Dahl's alternative: pluralist democracy — a political system in which power is fragmented, multiple groups compete, and no group achieves dominance across all issues. The methodology — studying actual decisions — became known as the "decisional approach" and set the standard for empirical power analysis in the 1960s and 1970s.
+**Who governs New Haven?** In his study of New Haven, Connecticut, he looked at urban renewal, schools and party nominations. Those who decided in one had little part in the others, and he found no sign that the rich ruled behind the scenes. Only the mayor counted in more than one, and he had to face elections ([*Who Governs?*](#dahl-1961), 1961).
+
+**Dispersed inequalities** are inequalities that do not all fall together: whoever lacks money may have votes or knowledge. In the late eighteenth century, he found, one small group had had them all; by the 1950s they were spread ([1961](#dahl-1961); [Mayhew](#mayhew-2015)).
 
 ---
 
-## Where Dahl stops
+## Democracy
 
-The decisional approach — studying who prevails in actual decisions — was challenged by [Peter Bachrach and Morton Baratz](#bachrach-1962) in "Two Faces of Power" (1962): power operates not only through winning decisions but through controlling the agenda — preventing certain issues from being decided at all. The "non-decision" is a form of power that the decisional method cannot detect, because it looks only at decisions that were made, not at decisions that were suppressed. [Steven Lukes](#lukes-1974) extended the critique in *Power: A Radical View* (1974), arguing for a three-dimensional view of power that includes the capacity to shape people's preferences and perceptions — so that they do not even recognise their own interests.
+**[Pluralism](/positioning/subjects/p/pluralism/the-dimensions/)** is for Dahl the spread of power in a democracy over many groups and leaders. He denied that this makes all groups equally free to organise ([1961](#dahl-1961)).
 
-The pluralist framework has been pressed on the question of inequality. Dahl's pluralism assumes that all groups can organise and compete effectively, but the capacity to organise is itself unequally distributed — wealthier, better-connected, and more established groups have systematic advantages in the pluralist competition. [E. E. Schattschneider](#schattschneider-1960)'s observation — "The flaw in the pluralist heaven is that the heavenly chorus sings with a strong upper-class accent" — captures the objection: pluralist democracy may be formally open but substantively tilted.
+**Polyarchy**, an old word that he and Charles Lindblom took up in 1953, is his name for the actual systems that come nearest to the ideal of democracy ([1984](#dahl-1984)). Such systems tolerate opposition and let many take part ([*Polyarchy*](#dahl-1971), 1971). Later he listed what they need, such as free elections, free speech and the right to form parties ([1984](#dahl-1984)).
+
+**A democratic process**, he held, needs equal votes, effective participation, enlightened understanding, control of the agenda and the inclusion of all adults ([*Democracy and Its Critics*](#dahl-1989), 1989).
+
+**Later doubts.** Organised interests, he later held, can keep up inequality and distort what comes onto the agenda ([1984](#dahl-1984)), and the American constitution is, he argued, not very democratic ([2001](#dahl-2001)).
+
+---
+
+## Criticism
+
+**Power also keeps matters from being decided.** Power also lies in keeping a matter from being raised, [Peter Bachrach and Morton Baratz](#bachrach-1962) objected to *Who Governs?*.
+
+**Power also shapes what people want**, so that they do not see what goes against their interests and no conflict appears, [Steven Lukes](#lukes-1974) argued.
 
 ---
 
 ## References
 
 - <span id="bachrach-1962"></span>**Bachrach, Peter** and Morton S. Baratz (1962). [Two faces of power](https://doi.org/10.2307/1952796). *American Political Science Review* 56(4): 947–952.
-- <span id="dahl-1956"></span>**Dahl, Robert A.** (1956). *A Preface to Democratic Theory*. Chicago: University of Chicago Press. (Linked: the [expanded edition](https://doi.org/10.7208/chicago/9780226118727.001.0001), 2006.)
+- <span id="dahl-1957"></span>**Dahl, Robert A.** (1957). [The concept of power](https://doi.org/10.1002/bs.3830020303). *Behavioral Science* 2(3): 201–215.
+- <span id="dahl-1958"></span>**Dahl, Robert A.** (1958). [A critique of the ruling elite model](https://doi.org/10.2307/1952327). *American Political Science Review* 52(2): 463–469.
 - <span id="dahl-1961"></span>**Dahl, Robert A.** (1961). *Who Governs? Democracy and Power in an American City*. New Haven: Yale University Press.
 - <span id="dahl-1971"></span>**Dahl, Robert A.** (1971). *Polyarchy: Participation and Opposition*. New Haven: Yale University Press.
+- <span id="dahl-1984"></span>**Dahl, Robert A.** (1984). [Polyarchy, pluralism, and scale](https://doi.org/10.1111/j.1467-9477.1984.tb00304.x). *Scandinavian Political Studies* 7(4): 225–240.
 - <span id="dahl-1989"></span>**Dahl, Robert A.** (1989). *Democracy and Its Critics*. New Haven: Yale University Press.
 - <span id="dahl-2001"></span>**Dahl, Robert A.** (2001). *How Democratic Is the American Constitution?* New Haven: Yale University Press.
-- <span id="dahl-2006"></span>**Dahl, Robert A.** (2006). [*On Political Equality*](https://doi.org/10.12987/9780300133745). New Haven: Yale University Press.
 - <span id="lukes-1974"></span>**[Lukes, Steven](https://en.wikipedia.org/wiki/Steven_Lukes)** (1974). [*Power: A Radical View*](https://doi.org/10.1007/978-1-349-02248-9). London: Macmillan.
+- <span id="mayhew-2015"></span>**[Mayhew, David](https://en.wikipedia.org/wiki/David_R._Mayhew)** (2015). [Robert A. Dahl: questions, concepts, proving it](https://politicalscience.yale.edu/sites/default/files/2015-02-25_-_dahl_-_questions_concepts_proving_it.pdf). Yale University.
+- <span id="mayhew-2017"></span>**[Mayhew, David](https://en.wikipedia.org/wiki/David_R._Mayhew)** (2017). [Robert A. Dahl](https://www.amphilsoc.org/sites/default/files/2018-03/attachments/Dahl.pdf). *Proceedings of the American Philosophical Society* 161(4): 344–347.
 - <span id="mills-1956"></span>**[Mills, C. Wright](https://en.wikipedia.org/wiki/C._Wright_Mills)** (1956). *The Power Elite*. New York: Oxford University Press.
-- <span id="schattschneider-1960"></span>**[Schattschneider, E. E.](https://en.wikipedia.org/wiki/E._E._Schattschneider)** (1960). *The Semisovereign People: A Realist's View of Democracy in America*. New York: Holt, Rinehart and Winston.
 
 ---
 
-See also: [The dimensions of pluralism](/positioning/subjects/p/pluralism/the-dimensions/)
+See also: [Power critique and the radical traditions](/positioning/subjects/p/political-philosophy/power-critique-and-the-radical-traditions/)

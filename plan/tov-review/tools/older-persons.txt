@@ -1,16 +1,4 @@
 # Older person pages still to rework, most linked first (page, number of linking pages, counted 2026-12-24). A finished page leaves this list.
-v/vlassopoulos 4
-w/white-l 4
-b/baumgarten 3
-b/berger 3
-b/bowlby 3
-d/dahl 3
-d/de-vries 3
-f/foot 3
-g/gibson-j 3
-g/grothendieck 3
-h/hofstadter 3
-h/hymes 3
 i/ito 3
 l/luckmann 3
 m/mctaggart 3

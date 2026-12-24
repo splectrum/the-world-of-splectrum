@@ -179,6 +179,15 @@ What the reports agree on:
 - **Longino**: "Doing science as a feminist" still gives no answer of hers; it needs a sentence from the 1987 paper, which was not open.
 - **Batch 27, not opened**: Hoffmeyer's books, Hutchinson's papers of 1957, 1959 and 1961, Price's own papers, Neurath's papers of 1913 to 1934, Geyl's *Debates with Historians*, Toynbee's *Study*, Turchin's books, Zhao's review, Longino's books; the last edits after the second checks were not checked again.
 
+**From batch 28 (older person pages, 2026-12-24).**
+
+- **Post "The cathedral cavern"** (2026-12-20): names Vlassopoulos without a link. Jules's text; not changed.
+- **Hymes**: Wikipedia reports harassment allegations; left out by the page rule.
+- **Ecological psychology** (subject): said both principals are treated in full on their own pages; now says that they have their own pages.
+- **The subordination arc**: has Baumgarten hold that art shows us something true (from Guyer); the person page does not carry this.
+- **Sources worth opening by hand**: the British Academy memoir of Foot; Allyn Jackson's life of Grothendieck in the *Notices of the AMS* (2004); Johnstone and Marcellino on Hymes (the repository refused the last check).
+- **Batch 28, not opened**: Gibson's books, Hofstadter's books, Dahl's and Foot's books, Bowlby's books, De Vries (1889, 1901–03), White (1949), Steward (1955), several of Berger's books; the last edits after the second checks were not checked again.
+
 ## Lessons of batch 1 for the next batches
 
 - Keep "he held", "he argued" where the page shows the point is disputed; the year in brackets is not enough.
