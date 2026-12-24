@@ -1,8 +1,8 @@
 ---
 layout: default
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 title: "Structuralism"
-description: "Structuralism: chess pieces, uncles and fairy tales as parts of a system, from Saussure and Prague to Lévi-Strauss and Barthes, with its critics."
+description: "Structuralism from Saussure and Prague to Lévi-Strauss and Barthes: signs and value, kinship and myth, its critics and what came after."
 index_name: "Structuralism"
 field: "linguistics, philosophy"
 summary: "Structuralism is a way of studying language, kinship, myth and literature as systems, in which a part is understood by its relations to the other parts. It began in linguistics between the wars, building on Ferdinand de Saussure, and spread through the human sciences in the 1950s and 1960s. Critics hold that it leaves out history, the speaker and what people do."
@@ -14,73 +14,67 @@ summary: "Structuralism is a way of studying language, kinship, myth and literat
 
 {% include subject-summary.html %}
 
-Mr Ditter, Mr Bitter and Mr Fitter are three people. One sound at the beginning makes another man of him, and the sound by itself means nothing. The example is [Roman Jakobson's](/positioning/persons/j/jakobson/). Structuralism begins with such cases, and then asks whether it is not the same with many other things.
+---
+
+## Saussure: the sign and its value
+
+[Ferdinand de Saussure](/positioning/persons/s/saussure/)'s [*Course in General Linguistics*](#saussure-1916) (1916), put together after Saussure's death from students' notes of the lectures, takes a **sign** to join a **signifier** (a sound-image) and a **signified** (a concept), and the tie between them to be **arbitrary**. It separates ***langue***, the language as a shared system, from ***parole***, what people say, and the study of a language at one time (**synchrony**) from the study of its history (**diachrony**).
+
+A sign has its **value** from the other signs around it. French *mouton* serves for the animal and the meat; English *sheep* stands beside *mutton*, so the two words do not have the same value. "In language there are only differences without positive terms" holds, the *Course* says, of sound and meaning each taken by itself; the sign that joins them is something positive. More is told under [semiotics](/positioning/subjects/s/semiotics/).
 
 ---
 
-## What is a chess piece worth?
+## Prague and Copenhagen
 
-If a knight is lost, one can put anything else in its place, and the game goes on. What it is made of does not matter. What counts is what it can do among the other pieces. So it is with a word, said [Ferdinand de Saussure](/positioning/persons/s/saussure/) in the lectures from which the [*Course in General Linguistics*](#saussure-1916) (1916) was made. French has *mouton* for the animal and for the meat. English has *sheep* and *mutton*. So *sheep* has not the same value as *mouton*, for beside it there is another word that takes a part of the work.
+In the Prague circle, meeting since 1926, [Roman Jakobson](/positioning/persons/j/jakobson/) proposed the name *structuralism* in 1929: the sciences of the day treated their objects not as heaps of parts but as structured wholes (quoted by [W. Keith Percival](#percival-2011), 2011). The circle rejected Saussure's sharp split of synchrony from history. Its **phonology** describes the sounds of a language as a system of **phonemes**, units that tell words apart without meaning anything themselves ([Nikolai Trubetzkoy](#trubetzkoy-1939), 1939). In an example of Jakobson's, Mr *Ditter* differs from Mr *Bitter* by one sound. In Copenhagen [Louis Hjelmslev](#hjelmslev-1943) sought a theory of language as pure form (**glossematics**).
 
-"In language there are only differences without positive terms." This sentence is often quoted. The *Course* limits it at once. It is true if one takes the sound by itself and the meaning by itself. If one takes the two together, as a sign, then one has something positive. What a sign is for him is told on his page and under [semiotics](/positioning/subjects/s/semiotics/).
-
----
-
-## Where the word comes from
-
-Saussure did not use the word. In Prague a circle of linguists had met since 1926, Jakobson among them. In 1929 he wrote that all the sciences of his time looked at things in the same way: not as a heap of parts, but as a whole with a structure. For this he proposed the name *structuralism* (quoted by [W. Keith Percival](#percival-2011)). The circle did not take over everything from Saussure. He had separated the state of a language from its history, and this they rejected. [Nikolai Trubetzkoy](#trubetzkoy-1939) described the sounds of many languages as systems (1939).
-
-In Copenhagen [Louis Hjelmslev](#hjelmslev-1943) sought a theory of language as pure form. In America another tradition grew up beside it, and its story is told under [linguistics](/positioning/subjects/l/language/linguistics/). In the philosophy of mathematics the word has a meaning of its own: mathematics is there the study of abstract structures.
+American structuralism, after Bloomfield, is told under [linguistics](/positioning/subjects/l/language/linguistics/). Structuralism in mathematics, the view that mathematics studies abstract structures, is another thing; see [mathematics as language](/positioning/subjects/l/language/formal-languages/mathematics-as-language/).
 
 ---
 
-## An uncle and a nephew
+## Lévi-Strauss: kinship and myth
 
-In some societies a boy is close to his mother's brother and stands in awe of his father. In others it is the other way round. [Claude Lévi-Strauss](/positioning/persons/l/levi-strauss/) saw that one cannot explain the uncle by himself. One must look at four people together: the mother, her brother, her husband and her son. Then one sees how the relations between them balance.
+**Structural anthropology** is [Claude Lévi-Strauss](/positioning/persons/l/levi-strauss/)'s. In some societies a boy is close to his mother's brother and in awe of his father, in others the reverse; this cannot be explained from the uncle alone, only from the relations among a woman, her brother, her husband and her son (the **atom of kinship**). Lévi-Strauss credits Trubetzkoy with the method: go from what people know to what they do without knowing it, study relations rather than terms, treat them as a system and look for general laws ([1958](#levi-strauss-1958)). Lévi-Strauss also warned that kinship terms must not be treated as if they were speech sounds.
 
-He had learnt this from Trubetzkoy, he [says](#levi-strauss-1958). One goes from what people know to what they do without knowing it. One looks not at the things but at the relations between them. One takes these as a system. And one looks for laws that hold everywhere. As a sound counts only within a language, so a word such as *uncle* counts only within a system of kinship.
-
-He read myths in the same way. The story of Oedipus is for him like the score of an orchestra. One reads it from left to right, and also from top to bottom. Then one finds opposites: relatives who are too close, and relatives who are too hostile. In other myths they are raw and cooked, or nature and culture. What he calls a structure is not what one sees. It is a model, made by whoever studies it. It must be such that no part can change without the others changing.
+Myths are read through **binary oppositions** such as raw and cooked, nature and culture. The story of Oedipus is read like an orchestral score, across and also downwards. A structure, for Lévi-Strauss, is not what one sees but a model, in which no part can change without the others changing.
 
 ---
 
-## Fairy tales, magazines and clothes
+## Narrative, literature and culture
 
-A hundred Russian fairy tales have quite different heroes. But the same steps come back in them, found [Vladimir Propp](#propp-1928) (1928). Somebody leaves home, something is forbidden, the ban is broken. He counted thirty-one such steps. No tale needs to have them all, but they always come in the same order.
+[Vladimir Propp](#propp-1928) (1928) found in a hundred Russian fairy tales the same thirty-one **functions** (someone leaves home, something is forbidden, the ban is broken), not all in every tale but always in one order. The structural study of stories is **narratology**.
 
-[Roland Barthes](/positioning/persons/b/barthes/) looked at the France of his time in this way. On the cover of a magazine a young black soldier salutes. One sees the soldier, and one is told at the same time that France is a great empire in which all serve gladly ([*Mythologies*](#barthes-1957), 1957). What history has made looks natural in this way, and this is what he wants to show. [Tzvetan Todorov](#todorov-1971) read stories in the same spirit. In the tales of Henry James, he found, there is always something absent at the centre. Later Barthes read fashion as a language ([1967](#barthes-1967)).
-
----
-
-## Who is speaking?
-
-If the system decides what a word is worth, what is left for the one who speaks? For the psychoanalyst [Jacques Lacan](#lacan-1966) the unconscious itself is "structured like a language". The philosopher [Louis Althusser](#althusser-1965) read Marx so that history is a process without a subject. Nobody makes it, not even humanity, and it has no goal. The American philosopher [Alan Schrift](#schrift-2006) names this as one of two marks that structuralists have in common. The other is that they look at a system as it is at one moment.
-
-[Michel Foucault](/positioning/persons/f/foucault/) was counted among them, since in [*The Order of Things*](#foucault-1966) (1966) he too asks what made it possible to think in a certain way at a certain time. He refused the name.
+[Roland Barthes](/positioning/persons/b/barthes/) read everyday culture as systems of signs. A magazine cover with a young black soldier saluting says also that France is a great empire that all serve gladly: a **second-order** sign, which Barthes called **myth**, making what history has made look natural ([*Mythologies*](#barthes-1957), 1957). Barthes later analysed fashion as a language ([1967](#barthes-1967)); [Tzvetan Todorov](#todorov-1971) studied narratives in the same spirit.
 
 ---
 
-## What do critics miss in it?
+## The subject and history
 
-**History.** The system is described as if it stood still. How then does a new one come about? [Jacques Derrida](/positioning/persons/d/derrida/) says that whoever describes a structure cannot tell this. Lévi-Strauss had written earlier, against [Jean-Paul Sartre](/positioning/persons/s/sartre/), that history is no better kind of knowledge. It too chooses what it tells.
+[Jacques Lacan](#lacan-1966) held that the unconscious is "structured like a language". [Louis Althusser](#althusser-1965) read Marx so that history is a process without a subject or goal. [Alan Schrift](#schrift-2006) (2006) finds two marks that structuralists share: they take no human subject to be the author of history, and they study a system as it is at one time. [Michel Foucault](/positioning/persons/f/foucault/), counted among them for [*The Order of Things*](#foucault-1966) (1966), refused the name.
 
-**Somebody who says something.** In speech somebody says something to somebody about something, objects [Paul Ricoeur](/positioning/persons/r/ricoeur/). The method is good, he finds, as long as one does not make a philosophy of it ([1969](#ricoeur-1969)). [Valentin Voloshinov](#voloshinov-1929)'s *Marxism and the Philosophy of Language* (1929) had already rejected the linguistics of Saussure as *abstract objectivism*. It looks at a finished system, and speaking has become something secondary.
+---
 
-**What people do.** Among the Kabyle in Algeria the rule says that a man marries the daughter of his father's brother. [Pierre Bourdieu](#bourdieu-1972) (1972) counted. It happened in three or four marriages of a hundred. People do not carry out rules, he concludes. They have a feeling for what one does.
+## Criticism
 
-**New sentences.** A child understands sentences that nobody has said before. For this it is not enough to have a list of signs, says [Noam Chomsky](#chomsky-1965) (1965). There must be rules that can bring forth ever new sentences.
+**History.** A system described at one time does not show how a new one arises; [Jacques Derrida](/positioning/persons/d/derrida/) argued that a description of structure cannot tell this ([1966](#derrida-1966)).
 
-**In whose head?** Are the structures in the myths, or only in the one who studies them? This is what the anthropologist [Edmund Leach](#leach-1967) (1967) asks Lévi-Strauss.
+**Is history privileged?** [Jean-Paul Sartre](/positioning/persons/s/sartre/) gave history a special standing; Lévi-Strauss answered in *The Savage Mind* ([1962](#levi-strauss-1962)) that history too selects what it tells, and is no better kind of knowledge, nor Western history the measure of other peoples.
 
-[Jean Piaget](/positioning/persons/p/piaget/) wrote a small book on it all ([1968](#piaget-1968)). He keeps the word, but for him structures are not simply there. They have been built, step by step, by those who act.
+**The speaker.** In speech somebody says something to somebody about something, objected [Paul Ricoeur](/positioning/persons/r/ricoeur/), who found the method sound so long as it is not made into a philosophy ([1969](#ricoeur-1969)). [Valentin Voloshinov](#voloshinov-1929) (1929) had already rejected Saussure's linguistics as **abstract objectivism**, the study of a finished system in which speaking is secondary.
+
+**Practice.** Among the Kabyle of Algeria the rule was that a man marries his father's brother's daughter; [Pierre Bourdieu](#bourdieu-1972) (1972) counted it in three or four marriages in a hundred. People do not execute rules, Bourdieu concluded, but act from lasting dispositions, the ***habitus***, also called a feel for the game.
+
+**New sentences.** A list of signs does not explain how a child understands sentences never heard before; there must be rules that generate them ([Noam Chomsky](#chomsky-1965), 1965: **generative grammar**).
+
+**Where are the structures?** [Edmund Leach](#leach-1967) (1967) asked Lévi-Strauss whether they are in the myths or only in the analyst.
+
+**Construction.** [Jean Piaget](/positioning/persons/p/piaget/) ([1968](#piaget-1968)) kept structuralism but held that structures are built step by step by those who act.
 
 ---
 
 ## After structuralism
 
-In 1966 Derrida spoke in Baltimore about Lévi-Strauss ([*Structure, Sign, and Play*](#derrida-1966)). Every structure had been thought of as having a centre that holds it together and does not itself take part in the play. What if there is none? Then, he says, no meaning comes to rest. More is told under [deconstruction](/positioning/subjects/d/deconstruction/). [Jean-François Lyotard](/positioning/persons/l/lyotard/) argued against structuralism in [*Discours, figure*](#lyotard-1971) (1971). What one can see or feel does not let itself be wholly turned into signs.
-
-In English these two, Foucault, [Gilles Deleuze](/positioning/persons/d/deleuze/), Julia Kristeva and others are called *post-structuralists*. In France they are often placed far apart, says Schrift.
+At Baltimore in 1966 [Derrida](#derrida-1966) argued that structures had been thought of as having a centre that holds them and does not itself take part in their play; without one, the play of meaning has no fixed limit (see [deconstruction](/positioning/subjects/d/deconstruction/)). [Jean-François Lyotard](/positioning/persons/l/lyotard/) argued in [*Discours, figure*](#lyotard-1971) (1971) that what is seen and felt cannot be wholly turned into signs. In English these, with Foucault, [Gilles Deleuze](/positioning/persons/d/deleuze/) and Julia Kristeva, are called **post-structuralists**; in France they are often placed far apart (Schrift).
 
 ---
 
@@ -114,6 +108,7 @@ Can one tell what a word means from the words that stand around it? The more two
 - <span id="lacan-1966"></span>**[Lacan, Jacques](https://en.wikipedia.org/wiki/Jacques_Lacan)** (1966). *Écrits*. Paris: Éditions du Seuil.
 - <span id="leach-1967"></span>**[Leach, Edmund](https://en.wikipedia.org/wiki/Edmund_Leach)** (1967). [Brain-twister](https://www.nybooks.com/articles/1967/10/12/brain-twister/). *The New York Review of Books*, 12 October.
 - <span id="levi-strauss-1958"></span>**[Lévi-Strauss, Claude](/positioning/persons/l/levi-strauss/)** (1958). *Anthropologie structurale*. Paris: Plon. *Anthropologie structurale deux*. Paris: Plon, 1973. English: *Structural Anthropology*, tr. Claire Jacobson and Brooke Grundfest Schoepf. New York: Basic Books, 1963; *Structural Anthropology*, vol. 2, tr. Monique Layton. New York: Basic Books, 1976.
+- <span id="levi-strauss-1962"></span>**[Lévi-Strauss, Claude](/positioning/persons/l/levi-strauss/)** (1962). *La pensée sauvage*. Paris: Plon. English: *The Savage Mind*. London: Weidenfeld & Nicolson, 1966.
 - <span id="levy-2014"></span>**Levy, Omer** and Yoav Goldberg (2014). [Neural word embedding as implicit matrix factorization](https://papers.nips.cc/paper/5477-neural-word-embedding-as-implicit-matrix-factorization). *Advances in Neural Information Processing Systems* 27.
 - <span id="lyotard-1971"></span>**[Lyotard, Jean-François](/positioning/persons/l/lyotard/)** (1971). *Discours, figure*. Paris: Klincksieck. English: *Discourse, Figure*, tr. Antony Hudek and Mary Lydon. Minneapolis: University of Minnesota Press, 2011.
 - <span id="percival-2011"></span>**Percival, W. Keith** (2011). [Roman Jakobson and the birth of linguistic structuralism](https://doi.org/10.12697/SSS.2011.39.1.09). *Sign Systems Studies* 39(1): 236–262.

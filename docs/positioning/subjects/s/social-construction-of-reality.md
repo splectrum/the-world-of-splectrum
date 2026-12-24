@@ -1,8 +1,8 @@
 ---
 layout: default
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 title: "The Social Construction of Reality"
-description: "The social construction of reality: how what people do becomes a world that stands over them. Berger and Luckmann, money, names, scientific facts, power."
+description: "Social construction from Berger and Luckmann to Searle and Hacking: institutions, money, race, gender, scientific facts, power and agency."
 index_name: "Social construction of reality"
 field: "sociology, philosophy"
 summary: "The social construction of reality is the view that much of the world we take for granted, such as money, marriage or the law, exists because people act as they do and take it to exist. Peter Berger and Thomas Luckmann gave it its name in 1966. Others have said the same of kinds of people and even of scientific facts, and over this last claim there has been a long dispute."
@@ -14,67 +14,65 @@ summary: "The social construction of reality is the view that much of the world 
 
 {% include subject-summary.html %}
 
-"Well, it's time for me to get to the station." "Fine, darling, have a good day at the office." People who talk like this take a whole world for granted: a marriage, work, a city in which nothing will happen. "Fine, darling, don't forget to take along your gun" would be another world. The example comes from [Peter Berger](/positioning/persons/b/berger/) and [Thomas Luckmann](/positioning/persons/l/luckmann/). Their book [*The Social Construction of Reality*](#berger-1966) (1966) asks how something that people do can become a world that stands over against them. In a vote of the [International Sociological Association](#isa-1998) it came fifth among the books of the century.
+---
+
+To say that something is **socially constructed** is to say that it exists, or is as it is, because of what people do and take to be so, and might have been otherwise. The phrase comes from [Peter Berger](/positioning/persons/b/berger/) and [Thomas Luckmann](/positioning/persons/l/luckmann/)'s [*The Social Construction of Reality*](#berger-1966) (1966), a treatise in the **sociology of knowledge**, the study of how what people know depends on their society. In a survey of the [International Sociological Association](#isa-1998) it came fifth among the books of the century that had most influenced its members' own work.
 
 ---
 
-## How does a habit become an institution?
+## Berger and Luckmann: how institutions arise
 
-*Society is a human product; society is an objective reality; man is a social product.* In this sentence they put it together. It names three things that go on at the same time.
+Berger and Luckmann sum up three processes that go on together: "Society is a human product. Society is an objective reality. Man is a social product."
 
-**Externalisation.** Human activity pours out into the world: habits, ways of doing things, arrangements between people. An animal has instincts that fit it to its surroundings. We have hardly any, they say after Arnold Gehlen. So we must build ourselves a world that lasts.
+**Externalisation.** Human beings, with few instincts to fit them to their surroundings (a point taken from Arnold Gehlen), build a world of habits and arrangements.
 
-**Objectivation.** What one does often becomes a habit. When certain people always do certain things for certain others, and all count on it, it is an institution, such as marriage or the law. It was there before I was born and will be there after me. I cannot wish it away. And still it is nothing but what people do. Language keeps it fast and makes it possible to pass it on.
+**Objectivation.** What is done often becomes habit (**habitualisation**). When types of people regularly do types of things and all count on it, there is an **institution**. It was there before a child was born and cannot be wished away; language preserves it and passes it on. What explains and justifies the institutions is their **legitimation**; at its widest, as in a religion, it is a **symbolic universe**.
 
-**Internalisation.** A child takes in the world of those who bring it up. It does not learn it as one of many possible worlds, but as *the* world. What comes later, at school and at work, does not go so deep.
+**Internalisation.** A child takes in the world of those who bring it up as *the* world (**primary socialisation**); what comes later, at school or work, goes less deep (**secondary socialisation**). A world stays believable as long as the people around one keep confirming it (what Berger calls its **plausibility structure**).
 
-**What everybody knows.** [Max Scheler](/positioning/persons/s/scheler/) and Karl Mannheim, who studied knowledge as sociologists, had mostly thought of worked-out ideas. The two look at "the sum total of *what everybody knows*", proverbs, morals, values and beliefs, myths. For things on a larger scale there is something that explains why all this must be so, a religion for example. They call it a *symbolic universe*.
-
-**Where they had it from.** "Most of the book is of course [Schutz](/positioning/persons/s/schutz/)", Luckmann said later ([interview](#dreher-2016)). Both had studied with him in New York. From [Émile Durkheim](/positioning/persons/d/durkheim/) they took that society acts on us from outside ([1895](#durkheim-1895)), from Max Weber that it consists of what people mean by what they do, and from [George Herbert Mead](https://en.wikipedia.org/wiki/George_Herbert_Mead) that one becomes somebody through others.
+Earlier sociology of knowledge, in [Max Scheler](/positioning/persons/s/scheler/) and Karl Mannheim, dealt mostly with worked-out ideas; Berger and Luckmann turned to "what everybody knows" in daily life. "Most of the book is of course [Schutz](/positioning/persons/s/schutz/)", Luckmann said later ([interview](#dreher-2016)): Alfred Schutz had carried Husserl's **life-world** into sociology. From [Marx](/positioning/persons/m/marx/) they took that consciousness depends on social being, from [Durkheim](/positioning/persons/d/durkheim/) that social facts act on us from outside ([1895](#durkheim-1895)), from Max Weber that action is what people mean by it, and from [George Herbert Mead](https://en.wikipedia.org/wiki/George_Herbert_Mead) that a self is formed through others.
 
 ---
 
-## What makes a piece of paper money?
+## Searle: institutional facts
 
-Not the paper. It is money because all of us treat it as money. For [John Searle](/positioning/persons/s/searle/) ([1995](#searle-1995)) this is how it is with presidents, borders and marriages too. Something counts as something under certain conditions. That is a fact, and one can be mistaken about it. But without people there would be no such fact. With the snow on top of a mountain it is otherwise. This is there without us, and Searle insists on it.
+[John Searle](/positioning/persons/s/searle/) ([1995](#searle-1995)) separates **brute facts**, such as snow on a mountain, from **institutional facts**, such as money, marriage or a presidency. An institutional fact rests on **collective intentionality** and on **constitutive rules** of the form "X counts as Y in context C": this paper counts as money. It is a fact, one can be wrong about it, and without people there would be none.
 
-[Francesco Guala](#guala-2016) (2016) objects that belief alone is not enough. All could take a currency to be good, and it would still be worthless if one gets nothing for it. For [Cornelius Castoriadis](/positioning/persons/c/castoriadis/) a society goes further than to agree on things. It creates out of itself what is to have meaning for it at all.
-
----
-
-## Can a name make people?
-
-A mountain does not care what it is called. People do. If a doctor says to somebody that he has a multiple personality, he may begin to behave like this. Then what the word means changes too. [Ian Hacking](#hacking-1999) (1999) speaks of *looping*: the name changes people, and people change the name.
-
-**Race and sex.** One is not born a woman but becomes one, [Simone de Beauvoir](/positioning/persons/b/beauvoir/) had written in 1949. In the United States somebody long counted as black if he had a single black ancestor. No law of nature says this. It was a rule, and it served to keep certain people down, wrote the philosopher Charles Mills. Many philosophers today hold that races are real in the way in which such rules are real, and not as kinds in biology. [Ron Mallon](#mallon-2024) (2024) gives a survey. He also shows how much the same words can mean. Is it only our idea of something that has been made, or the thing itself? Has society caused it, or does it consist in what society does?
+[Francesco Guala](#guala-2016) (2016) objects that collective belief is not enough: a currency all took to be good would be worthless if nothing could be got for it. [Cornelius Castoriadis](/positioning/persons/c/castoriadis/) held that a society does more than agree: through its **social imaginary** it creates what can have meaning for it at all.
 
 ---
 
-## Are scientific facts made too?
+## Kinds of people
 
-**In the laboratory.** [Bruno Latour](/positioning/persons/l/latour/) and Steve Woolgar watched researchers at work ([1979](#latour-1979)). A sentence begins as a guess. It is doubted, tested and quoted, and one day it is a fact, and nobody asks any more who said it. They do not say that there are no facts. But that something is *out there* is for them the result of the work and not its cause. In Edinburgh others argued that quarrels in science ended because of the interests of those who took part.
+[Ian Hacking](#hacking-1999) (1999) argues that classifying people differs from classifying mountains: people respond to the name and change, as with the diagnosis of multiple personality, and so change what the name applies to (the **looping effect**).
 
-**Against it.** Dinosaurs were there before anyone spoke of them. Science can make us believe in them, says Paul Boghossian, but it cannot make *them* ([Maria Baghramian](#baghramian-2011) tells the dispute). That science is the work of many people does not speak against it, says [Philip Kitcher](/positioning/persons/k/kitcher/) ([1993](#kitcher-1993)). Under some conditions it is just this that helps it to find the truth.
-
-**The hoax.** In 1996 the physicist Alan Sokal sent a journal an article that imitated this kind of theory and was, in his words, "liberally salted with nonsense". It was printed, and he revealed it. The physicist [Steven Weinberg](#weinberg-1996) (1996) agreed with him. The laws of nature are as real as the stones in the fields, and not like the rules of baseball. But it does not help, he adds, to make fun of views that one's opponent denies holding. Latour [wrote](#latour-2004) later that he had never wanted to get away from the facts, but closer to them.
+Much of the debate concerns **gender** and **race**. "One is not born, but rather becomes, a woman", [Simone de Beauvoir](/positioning/persons/b/beauvoir/) wrote in [1949](#beauvoir-1949). The "one-drop rule" counted anyone with a single black ancestor in the United States as black; it served, wrote Charles Mills (quoted by Mallon), to keep some people subordinate. Constructionists about race hold that it is real, though not grounded in biology. [Ron Mallon](#mallon-2024) (2024) surveys the views and separates what may be claimed to be constructed (an idea, or the thing itself) and how (caused by society, or consisting in what it does).
 
 ---
 
-## What exactly is said to be made?
+## Science and the science wars
 
-Hacking finds that the two sides differ on three points. Could science have gone quite another way and been just as successful? Is the world itself divided into kinds, or do we divide it? Why does a result last, because of the thing, or because of those who hold it? Clear and honest people can go on disagreeing about this for ever, he thinks.
+[Bruno Latour](/positioning/persons/l/latour/) and Steve Woolgar watched a laboratory ([1979](#latour-1979)): a claim is doubted, tested and cited until it is taken as fact and its authors are forgotten. Latour and Woolgar do not deny that there are facts; but that something is "out there" is on their account the outcome of the work, not its cause. The **strong programme** of David Bloor, Barry Barnes and others explained the closing of scientific quarrels by the interests of those involved ([Helen Longino](#longino-2025), 2025).
 
-If much is made by people, is then everything equally right? No, says Baghramian. There can be plain truths about money and universities, although there need not have been either.
+Paul Boghossian answers that science may make us believe in dinosaurs but cannot make dinosaurs ([Maria Baghramian](#baghramian-2011), 2011, reports the dispute). [Philip Kitcher](/positioning/persons/k/kitcher/) ([1993](#kitcher-1993)) argues that the social character of science can help it find truth.
 
-Berger and Luckmann had spoken of daily life. They said nothing of the kind about nature. The sociologists of science were hardly influenced by their book, said Luckmann. [Herman Paul](#paul-2025) (2025) finds that many who quote it have taken over little more than its title.
+The quarrel came to be called the **science wars**. In 1996 the physicist Alan Sokal had a journal print a parody, in Sokal's words "liberally salted with nonsense", and then revealed it. [Steven Weinberg](#weinberg-1996) (1996) held the laws of nature to be as real as the stones in the fields, while granting that nothing is gained by attacking views one's opponents disown. Latour [wrote](#latour-2004) later that the aim had never been to get away from facts but to get closer to them.
 
 ---
 
-## And where is power?
+## What the dispute is about
 
-The book forgets power, objected Pierre Bourdieu. Yet it says: "He who has the bigger stick has the better chance of imposing his definitions of reality." [Jochen Dreher](#dreher-2015) (2015) quotes this and shows that there is more on power in it than one has seen.
+Hacking finds three points of difference: **contingency** (could a successful science have gone otherwise?), **nominalism** (are the kinds in the world, or do we make the divisions?) and **stability** (does a result last because of the thing, or because of those who hold it?).
 
-If society makes us, how can we change it? [Margaret Archer](#archer-1995) (1995) keeps the two apart. What people have made then has an effect of its own, and those who come later find it there. They can go on with it or change it. For Anthony Giddens the two belong together. The rules exist only as long as we follow them, and only because there are rules can we do anything.
+That much is made by people, argues Baghramian, does not make everything equally right: there are plain truths about money and universities, although neither had to exist. Berger and Luckmann wrote of daily life and not of nature; Luckmann said the sociology of science owed them little, and [Herman Paul](#paul-2025) (2025) finds that many who cite the book have taken over little more than its title.
+
+---
+
+## Power and agency
+
+Pierre Bourdieu objected that the book neglects power. The book does say that "he who has the bigger stick has the better chance of imposing his definitions of reality", and [Jochen Dreher](#dreher-2015) (2015), who discusses the objection, finds more on power in it than has been seen.
+
+A second question is how people formed by society can change it. [Margaret Archer](#archer-1995) (1995) keeps structure and agency apart: what people have made then has effects of its own, and later people reproduce or transform it (**morphogenesis**), a view within Roy Bhaskar's **critical realism**. Anthony Giddens holds the two inseparable: rules exist only in being followed, and make action possible (**structuration**).
 
 ---
 
@@ -82,6 +80,7 @@ If society makes us, how can we change it? [Margaret Archer](#archer-1995) (1995
 
 - <span id="archer-1995"></span>**[Archer, Margaret S.](https://en.wikipedia.org/wiki/Margaret_Archer)** (1995). [*Realist Social Theory: The Morphogenetic Approach*](https://doi.org/10.1017/CBO9780511557675). Cambridge: Cambridge University Press.
 - <span id="baghramian-2011"></span>**Baghramian, Maria** (2011). [Constructed worlds, contested truths](https://doi.org/10.1515/9783110325904.105). In *The Problem of Relativism in the Sociology of (Scientific) Knowledge*, 105–130. De Gruyter.
+- <span id="beauvoir-1949"></span>**[Beauvoir, Simone de](/positioning/persons/b/beauvoir/)** (1949). *Le Deuxième Sexe*, 2 vols. Paris: Gallimard. Quoted from *The Second Sex*, tr. H. M. Parshley. New York: Knopf, 1953.
 - <span id="berger-1966"></span>**[Berger, Peter L.](/positioning/persons/b/berger/)** and [Thomas Luckmann](/positioning/persons/l/luckmann/) (1966). *The Social Construction of Reality: A Treatise in the Sociology of Knowledge*. Garden City, NY: Doubleday.
 - <span id="dreher-2015"></span>**Dreher, Jochen** (2015). [The social construction of power: reflections beyond Berger/Luckmann and Bourdieu](https://doi.org/10.1177/1749975515615623). *Cultural Sociology* 10(1): 53–68.
 - <span id="dreher-2016"></span>**Dreher, Jochen** and Andreas Göttlich (2016). [Structures of a life-work: a reconstruction of the oeuvre of Thomas Luckmann](https://doi.org/10.1007/s10746-016-9392-6). *Human Studies* 39(1): 27–49.
@@ -92,6 +91,7 @@ If society makes us, how can we change it? [Margaret Archer](#archer-1995) (1995
 - <span id="kitcher-1993"></span>**[Kitcher, Philip](/positioning/persons/k/kitcher/)** (1993). [*The Advancement of Science: Science Without Legend, Objectivity Without Illusions*](https://doi.org/10.1093/0195096533.001.0001). New York: Oxford University Press.
 - <span id="latour-1979"></span>**[Latour, Bruno](/positioning/persons/l/latour/)** and [Steve Woolgar](https://en.wikipedia.org/wiki/Steve_Woolgar) (1979). *Laboratory Life: The Social Construction of Scientific Facts*. Beverly Hills: Sage. Second edition, *Laboratory Life: The Construction of Scientific Facts*. Princeton: Princeton University Press, 1986.
 - <span id="latour-2004"></span>**[Latour, Bruno](/positioning/persons/l/latour/)** (2004). [Why has critique run out of steam? From matters of fact to matters of concern](https://doi.org/10.1086/421123). *Critical Inquiry* 30(2): 225–248.
+- <span id="longino-2025"></span>**Longino, Helen** (2025). [The social dimensions of scientific knowledge](https://plato.stanford.edu/entries/scientific-knowledge-social/). *Stanford Encyclopedia of Philosophy* (first published 12 April 2002; substantive revision 24 January 2025).
 - <span id="mallon-2024"></span>**Mallon, Ron** (2024). [Naturalistic approaches to social construction](https://plato.stanford.edu/entries/social-construction-naturalistic/). *Stanford Encyclopedia of Philosophy* (first published 10 November 2008; substantive revision 5 June 2024).
 - <span id="paul-2025"></span>**Paul, Herman** (2025). [Historicizing a classic: Berger and Luckmann's *The Social Construction of Reality* (1966)](https://doi.org/10.1353/ssc.00005). *History of Social Science* 1(1): 126–144.
 - <span id="searle-1995"></span>**[Searle, John R.](/positioning/persons/s/searle/)** (1995). *The Construction of Social Reality*. New York: Free Press.

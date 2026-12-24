@@ -1,45 +1,53 @@
 ---
 layout: default
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 title: "Addressing and influence"
-description: "Where in the document? XPath's way down, up and sideways, the fifth warning, addresses inside addresses, and what JSONPath took from it."
+description: "XPath's steps, axes and predicates, pointing into a document with XPointer and text fragments, XQuery, CSS selectors and JSONPath."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [XPath](/positioning/subjects/x/xpath/) > Addressing and influence
 
 # Addressing and influence
 
-An address on the Web leads to a document. But where in the document is what I am looking for? In a book one says: chapter five, the second section. In XPath this is `/doc/chapter[5]/section[2]`. XPath answers "where *within* a document".
+**XPath** is a language for saying where something is *within* a document, in the first place an **XML** document, whose elements nest as a tree: chapters holding sections holding paragraphs.
 
-## Down, up and sideways
+---
 
-A document of this kind is built like a tree. It has chapters, these have sections, and these have paragraphs. A path leads from one to the next, as with folders on a computer. But one can also go in other directions. From a chapter one gets to the one that follows it: `following-sibling::chapter[1]`. One can go up, to the chapter in which a paragraph stands, and one can go backwards. Then the nearest one is number one ([XPath 1.0](#clark-1999), 1999). How such a tree is built is told under [the model](/positioning/subjects/x/xpath/the-model/).
+## Steps, axes and predicates
 
-## The fifth warning
+A path such as `/doc/chapter[5]/section[2]` is a series of **steps**. Each has an **axis** (the direction: down to children, up to parents, sideways to **siblings**, backwards or forwards), a **node test** (which kind or name) and any number of **predicates**, conditions in square brackets ([XPath 1.0](#clark-1999), 1999; see [the model](/positioning/subjects/x/xpath/the-model/)). Predicates apply in order: `para[5][@type="warning"]` is the fifth paragraph, if it is a warning; `para[@type="warning"][5]` is the fifth warning.
 
-In square brackets one says which one is meant. This can be a number or a condition. `chapter[title="Introduction"]` is the chapter with this title. The order matters. In a manual some paragraphs are warnings. Is the fifth paragraph meant, if it is a warning? This is `para[5][@type="warning"]`. Or the fifth of all the warnings? This is `para[@type="warning"][5]`.
+---
 
-## An address inside an address
+## Fragments of a web address
 
-After a `#` an address on the Web can say which place in the document is meant. For this there was to be *XPointer*. The [framework](#grosso-2003) (2003) became a standard. It lets one name a place, or use other ways of pointing. The one that was built on XPath went furthest. With it one could point from the middle of one paragraph to the middle of another. It stayed a [draft](#derose-2002) (2002). Today there is another way: `#:~:text=` and then the words one is looking for. The big browsers understand it, though its description is still a draft.
+The **fragment identifier**, after `#`, can point to a place inside a document. For XML the [XPointer Framework](#grosso-2003) (2003) became a W3C Recommendation; its scheme built on XPath, which could point from the middle of one paragraph into another, stayed a [draft](#derose-2002) (2002). The major browsers now support **text fragments**, `#:~:text=` followed by the words sought, from a [community group draft](#text-fragments).
 
-## From path to language
+---
 
-At first XPath could find something, count, compare, do simple sums and cut up text. With the later versions it can do much more, for example go through a whole list and put together something new. The [version of 2017](#robie-2017) also reads JSON, another way of writing down data. It is a part of XQuery, a language for questioning whole collections of documents. A group is working on a fourth version. In the browsers there is still only the first.
+## From paths to a query language
 
-## Neighbours and an heir
+XPath 1.0 selected nodes and did simple sums and string handling. From version 2.0 ([2007](#berglund-2007)) it works on **sequences** with a richer type system and is the core of **XQuery**; [version 3.1](#robie-2017) (2017) also handles JSON. Version 4.0 is being [drafted](#xpath-40). Web browsers still implement only 1.0.
 
-**CSS** says how a web page should look. There too one must say what is meant: `h1 b` means what is bold within a heading. This looks as if it were learnt from XPath. But it was there first, in [1996](#lie-1996).
+---
 
-**JSONPath** did learn from it. In 2007 Stefan Gössner put the two side by side. `/store/book[1]/title` became `$.store.book[0].title`. Both mean the title of the first book. The one begins to count at one, the other at zero. JSONPath took over only what one needs most. One can go down and not up again. In [2024](#gossner-2024) it was published as a proposed standard for the internet.
+## CSS selectors and JSONPath
+
+**CSS selectors** also pick out parts of a document: `h1 b` is bold text inside a heading. They are older than XPath, going back to [CSS level 1](#lie-1996) (1996).
+
+**JSONPath** took its idea from XPath. Stefan Gössner set the two side by side in [2007](#gossner-2007): `/store/book[1]/title` becomes `$.store.book[0].title`, counting from zero where XPath counts from one. JSONPath keeps only what is most needed, going down and never up, and became a proposed internet standard in [2024](#gossner-2024).
 
 ---
 
 ## References
 
+- <span id="berglund-2007"></span>**Berglund, Anders**, Scott Boag, Don Chamberlin, Mary F. Fernández, Michael Kay, Jonathan Robie and Jérôme Siméon (eds) (2007). [XML Path Language (XPath) 2.0](https://www.w3.org/TR/2007/REC-xpath20-20070123/). W3C Recommendation, 23 January 2007.
 - <span id="clark-1999"></span>**[Clark, James](/positioning/persons/c/clark/)** and [Steven DeRose](/positioning/persons/d/derose/) (eds) (1999). [XML Path Language (XPath) Version 1.0](https://www.w3.org/TR/1999/REC-xpath-19991116/). W3C Recommendation, 16 November 1999.
 - <span id="derose-2002"></span>**[DeRose, Steven](/positioning/persons/d/derose/)**, Eve Maler and Ron Daniel (eds) (2002). [XPointer xpointer() scheme](https://www.w3.org/TR/xptr-xpointer/). W3C Working Draft, 19 December 2002.
-- <span id="gossner-2024"></span>**Gössner, Stefan**, Glyn Normington and Carsten Bormann (eds) (2024). [JSONPath: query expressions for JSON](https://www.rfc-editor.org/rfc/rfc9535). RFC 9535. Internet Engineering Task Force.
 - <span id="grosso-2003"></span>**Grosso, Paul**, Eve Maler, Jonathan Marsh and Norman Walsh (eds) (2003). [XPointer Framework](https://www.w3.org/TR/xptr-framework/). W3C Recommendation, 25 March 2003.
+- <span id="gossner-2007"></span>**Gössner, Stefan** (2007). [JSONPath: XPath for JSON](https://goessner.net/articles/JsonPath/).
+- <span id="gossner-2024"></span>**Gössner, Stefan**, Glyn Normington and Carsten Bormann (eds) (2024). [JSONPath: query expressions for JSON](https://www.rfc-editor.org/rfc/rfc9535). RFC 9535. Internet Engineering Task Force.
 - <span id="lie-1996"></span>**Lie, Håkon Wium** and Bert Bos (1996). [Cascading Style Sheets, level 1](https://www.w3.org/TR/REC-CSS1/). W3C Recommendation, 17 December 1996.
 - <span id="robie-2017"></span>**Robie, Jonathan**, Michael Dyck and Josh Spiegel (eds) (2017). [XML Path Language (XPath) 3.1](https://www.w3.org/TR/xpath-31/). W3C Recommendation, 21 March 2017.
+- <span id="text-fragments"></span>**Web Platform Incubator Community Group** (2023). [URL Fragment Text Directives](https://wicg.github.io/scroll-to-text-fragment/). Draft Community Group Report, 13 December 2023.
+- <span id="xpath-40"></span>**XQuery and XSLT Extensions Community Group (QT4CG)** (n.d.). [XML Path Language (XPath) 4.0](https://qt4cg.org/specifications/xquery-40/xpath-40.html). Editor's draft.

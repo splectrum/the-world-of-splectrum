@@ -260,6 +260,14 @@ What the reports agree on:
 - Rests on earlier notes, not reopened: the driving-on-the-left example (Garfield and Priest 2003), Śaṅkara 3.2.22.
 - For Jules: the Gould article of 1988 is linked on the Gould and Kropotkin person pages to a copy on marxists.org that shows no permission. The subject page gives it without a link. The source agent also opened two modern translations on the Anarchist Library, against its instructions; nothing is cited or linked from them.
 
+### Subject pages, batch 10
+
+- The last eight: two thermodynamics pages, structuralism, social construction of reality, symbolic forms, the translation theory landing, URI identity and XPath addressing. With these all 62 are done.
+- Errors the source check found and that are fixed: the Clausius condition, Albert's objection to Rovelli at the wrong paper, the free energy of RNA credited to the Jarzynski equality, two claims of Rupe and Crutchfield run into one, Jakobson's example hung on Trubetzkoy, a paraphrase of the curved-line example that changed it, and the name of the group behind text fragments.
+- One sentence added outside the 62: Pym's point about Brazil moved from the translation landing to *The foreign and the home*.
+- Not confirmed against a book: "plausibility structure" in Berger and Luckmann 1966, what they took from Marx, Latour and Woolgar on not denying facts.
+- For Jules: *Identity and significance* keeps its title, although "what a URI identifies" says better what the page does.
+
 ## Lessons of batch 1 for the next batches
 
 - Keep "he held", "he argued" where the page shows the point is disputed; the year in brackets is not enough.

@@ -47,7 +47,7 @@ One finding cuts across all of these, and [Uffink](#uffink-2001) is its source: 
 
 **Regimes**
 
-- **[Away from equilibrium](/positioning/subjects/t/thermodynamics/away-from-equilibrium/)** — Onsager and the way to rest, the dispute over least entropy production, order that needs a supply, and the stochastic thermodynamics of small systems.
+- **[Away from equilibrium](/positioning/subjects/t/thermodynamics/away-from-equilibrium/)** — Onsager's reciprocal relations, the dispute over minimum entropy production, dissipative structures, stochastic thermodynamics with its fluctuation theorems, the cost of precision, and speed limits.
 
 **Readings**
 

@@ -32,7 +32,7 @@ The URL was introduced by [Tim Berners-Lee](/positioning/persons/b/berners-lee/)
 ## Pages
 
 - [The syntax](/positioning/subjects/u/uri/the-syntax/) — the generic five-part grammar (scheme, authority, path, query, fragment), percent-encoding, absolute and relative references, and IRIs.
-- [Identity and significance](/positioning/subjects/u/uri/identity-and-significance/) — the resource and what one receives, URI, URL and URN, whether an address can name a car, why links break, and names meant to last.
+- [Identity and significance](/positioning/subjects/u/uri/identity-and-significance/) — resource and representation, URI, URL and URN, what a URI can name (httpRange-14), link rot and persistent identifiers.
 
 ## Persons
 

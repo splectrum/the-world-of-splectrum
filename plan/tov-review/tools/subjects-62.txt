@@ -2,11 +2,3 @@
 # Jules, 2026-12-24: after the person pages, rework these in batches, commit and push after each,
 # then wait for Jules's review. Rework only these; pages that link to them may be corrected.
 # Paths under docs/positioning/subjects/. Remove a line when its batch is committed.
-t/thermodynamics/what-entropy-is
-t/thermodynamics/away-from-equilibrium
-s/structuralism
-s/social-construction-of-reality
-s/symbolic-forms
-t/translation-theory/index
-u/uri/identity-and-significance
-x/xpath/addressing-and-influence

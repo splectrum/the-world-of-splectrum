@@ -1,61 +1,87 @@
 ---
 layout: default
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 title: "What Entropy Is"
-description: "Is entropy in the thing or in our knowledge of it? A thousand coins, a heater in a closed room, Jaynes's two kinds of argon, and Rovelli's pistons."
+description: "Is entropy in the system or in our knowledge? Boltzmann and Gibbs entropy, and the objective, epistemic, relative and resource-relative readings."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Thermodynamics](/positioning/subjects/t/thermodynamics/) > What entropy is
 
 # What Entropy Is
 
-Toss a thousand coins. About half of them will show heads. Not because the coins want it so, but because there are far more ways of getting five hundred heads than of getting ten. With the molecules of a gas it is the same. They can be spread evenly through a room in very many more ways than they can be gathered in one corner. [Ludwig Boltzmann](/positioning/persons/b/boltzmann/) ([1877](#boltzmann-1877)) counted such ways. A state that can come about in very many ways has a high entropy.
+Is entropy a property of a physical system, or a measure of what somebody knows about it, or can do with it? The formulas are not in dispute. What is disputed is what they are about, and which of them is basic. The word and its other homes are told under [entropy](/positioning/subjects/e/entropy/).
 
-Entropy had come into physics before this, with [Rudolf Clausius](https://en.wikipedia.org/wiki/Rudolf_Clausius), as heat divided by temperature. [Josiah Willard Gibbs](/positioning/persons/g/gibbs/) later asked something else: how likely is each of the states in which the gas might be? The same formula turned up again with [Claude Shannon](/positioning/persons/s/shannon/), for messages. How all this hangs together is told under [entropy](/positioning/subjects/e/entropy/). Here the question is: is entropy something in the thing, or something in our knowledge of it?
+---
 
-## A heater in a closed room
+## Clausius, Boltzmann and Gibbs
 
-In a closed room stands a heater, and we do not know whether it is on. If entropy were our ignorance, it would have a value somewhere in between. But the room is either warm or not, and its entropy is either high or low. So entropy must be something in the room, say [Sheldon Goldstein and others](#goldstein-2020) (2020). The molecules are where they are, "even if we observers do not know it". Whoever asks what we know about them is doing psychology and not physics.
+[Rudolf Clausius](https://en.wikipedia.org/wiki/Rudolf_Clausius) introduced entropy in thermodynamics (1865): its *change* is the heat exchanged, divided by the temperature at which it is exchanged, for a **reversible** exchange, one so slow and even that it could be run backwards.
 
-But who decides which arrangements count as *the same state*? We do, they admit. We take together what looks the same to us. Yet however one does this, by far most arrangements belong to the even state, more than 99.99 per cent.
+[Ludwig Boltzmann](/positioning/persons/b/boltzmann/) ([1877](#boltzmann-1877)) counted. A **macrostate** (a gas with this pressure and temperature) can be realised by very many **microstates** (positions and speeds of the molecules), and **Boltzmann entropy** is the logarithm of their number, *S = k* log *W* in the form [Max Planck](/positioning/persons/p/planck/) gave it. A thousand tossed coins come out near half heads because there are far more ways of getting that than of getting ten heads.
 
-Why does the gas go there, then? Because almost every arrangement leads there, they say. A lottery ticket is typically a blank. This does not explain it, object Roman Frigg and Jos Uffink. That a state is rare is no reason to leave it. One must also look at how the molecules move ([Frigg and Werndl](#frigg-2023), 2023). Others, they report, hold that this is not needed.
+[Josiah Willard Gibbs](/positioning/persons/g/gibbs/) started from an **ensemble**, a probability distribution over the states the system might be in; **Gibbs entropy** is computed from the probabilities. [Claude Shannon](/positioning/persons/s/shannon/) later used a formula of the same form for messages.
 
-## What do we know when we know the temperature?
+---
 
-I know how hot the gas is and how large the vessel. Of the single molecules I know nothing. What should I expect of them? [Edwin Jaynes](https://en.wikipedia.org/wiki/Edwin_Thompson_Jaynes) ([1957](#jaynes-1957)) answers: just what I know, and otherwise nothing. Among all the ways of spreading the probabilities I should take the one that claims least. This is the one with the greatest entropy. In this way one gets the formulas of Gibbs. Entropy then says how much I do not know.
+## The objective reading
 
-But water does not boil because somebody knows too little about it, say the critics. The molecules do it.
+A heater stands in a closed room, and we do not know whether it is on. The room is nevertheless either warm or not, and its entropy is one value or the other, not something in between. Entropy is therefore a property of the system, argue [Sheldon Goldstein and others](#goldstein-2020) (2020): the molecules are where they are, "even if we observers do not know it".
 
-Jaynes answers with a story ([1992](#jaynes-1992)). There are two kinds of argon, and nobody can tell them apart. If one mixes them, nothing seems to happen, and the entropy stays the same. Then a substance is found that dissolves only one of the two. Now one could have got work out of it, by letting them mix slowly. So entropy has arisen in mixing. And yet every atom has moved just as before. Entropy belongs not to the atoms alone but also to what we can measure and control. Is it then only in the head? How many fish you catch is a plain fact, he writes. But it depends on what you know about fish.
+Which microstates count as the same macrostate is our choice (**coarse-graining**), they grant, but however one reasonably chooses, the equilibrium macrostate takes in almost all of them. On their view a gas goes there because almost every microstate leads there: this is the appeal to **typicality**. Roman Frigg and Jos Uffink object that rarity is no reason for a system to leave a state; one must also look at how the molecules move ([Frigg and Werndl](#frigg-2023), 2023). Others hold that this is not needed.
 
-## Hot tea
+---
 
-Does tea cool only for someone? [Carlo Rovelli](/positioning/persons/r/rovelli/) goes a middle way ([2017](#rovelli-2017), [2019](#rovelli-2019)). A box of air has a piston. The gas pushes on it, and so has a certain entropy. Another box has two pistons, and one of them lets only oxygen through and the other only nitrogen. For it the entropy of the same air is another. It depends on what acts on what, and not on what anybody knows. What matters is "not our abstract 'knowledge'". It is relative like speed, and as real.
+## The epistemic reading
 
-He takes one more step, and says that it is a guess. Perhaps time has a direction only with respect to things like us, as the sky turns only with respect to the earth. There are only a few forces in nature, David Albert objected. Is there then room for so many points of view? The forces are few, Rovelli answers, but the ways of being touched by them are countless.
+[Edwin Jaynes](https://en.wikipedia.org/wiki/Edwin_Thompson_Jaynes) ([1957](#jaynes-1957)) asked what one should expect of the molecules, knowing only the temperature and the volume, and answered: take the probabilities that assume nothing beyond that, those with the greatest entropy (the **maximum entropy principle**). The formulas of Gibbs follow, and entropy measures how much is not known.
 
-## What can be done with it?
+[Michael Redhead](#redhead-1995) (1995), [David Albert](#albert-2000) (2000) and [Barry Loewer](#loewer-2001) (2001) object that physical processes happen because of what molecules do, not because of what anyone knows. A defender can take the probabilities only over the states that look like the actual one; but then, [Goldstein and others](#goldstein-2020) reply, one is back at Boltzmann's entropy.
 
-Let one look at what somebody can do, others propose. If I can push only on the piston and not on the single molecules, I cannot get back the work that has been lost. A being with other means could. [Katie Robertson and Carina Prunkl](#robertson-2023) (2023) ask whether thermodynamics is therefore subjective. No, they answer: it depends on the means one has, not on what one thinks. [David Wallace](/positioning/persons/w/wallace-d/) takes the whole of thermodynamics as a theory of what one can control.
+Jaynes argued from the **Gibbs paradox**: mixing two different gases raises entropy, however alike they are, and mixing a gas with itself does not ([1992](#jaynes-1992)). Mix two kinds of argon that nobody can tell apart, and entropy does not rise. Find a substance that dissolves only one of them, and work could be got from the mixing: now entropy does rise, though every atom moves as before. So entropy depends on which variables one can measure and control.
 
-## Two ways of working
+---
 
-Whoever wants to calculate something mostly uses the way of Gibbs. Whoever wants to know why gases spread mostly thinks with Boltzmann. Gibbs starts from very many imagined copies of the one gas, as if one drew one ball from an urn. Boltzmann starts from the one gas that is there. Mostly the two come to the same result, but not always. Which one is the basic one? For Wallace the way of Gibbs is the more general one, and Boltzmann's is a case of it. For [Frigg and Charlotte Werndl](#frigg-2021) (2021) it is the other way round. Gibbs gives us a tool with which one gets the right numbers.
+## The relative reading
 
-And is the entropy of a message the same as that of a gas, since the formula is the same? For Jaynes both say how much is not known. That the formula is the same does not show this, says [Owen Maroney](#maroney-2005) (2005). More about this is told under [information and computation](/positioning/subjects/t/thermodynamics/information-and-computation/).
+For [Carlo Rovelli](/positioning/persons/r/rovelli/) entropy is relative to a physical coupling, not to knowledge ([2017](#rovelli-2017)). Gas in a box with one piston has one entropy; with two pistons, one letting only oxygen pass and the other only nitrogen, the same air has another. What matters is "not our abstract 'knowledge'" ([2017](#rovelli-2017)) but the physical coupling: such an entropy is "objective but relative" to the system coupled with ([2019](#rovelli-2019)).
+
+Rovelli adds a conjecture: the low entropy of the early universe, and with it the direction of time, may be a matter of the perspective of systems coupled as we are, as the turning of the sky is (the **perspectival** reading of the low past; [2017](#rovelli-2017), [2019](#rovelli-2019)). In 2017 Rovelli reports the objection of David Albert that the few forces of nature leave no room for so many perspectives, and answers that the ways of coupling are countless.
+
+---
+
+## The resource-relative reading
+
+What one can get out of a system depends on the means of manipulating it. [David Wallace](/positioning/persons/w/wallace-d/) treats thermodynamics as a **theory of control**: of which changes can be brought about with a given set of operations ([2014](#wallace-2014)). [Katie Robertson and Carina Prunkl](#robertson-2023) (2023) argue that this does not make it subjective: it depends on the means one has, not on what one believes.
+
+---
+
+## Boltzmann or Gibbs
+
+Working physics mostly calculates with Gibbs ([Frigg and Werndl](#frigg-2023), 2023); discussions of why a gas spreads mostly reason with Boltzmann, about the one system that is there. The two usually agree, but not always. Wallace holds the Gibbsian framework to be the more general ([2020](#wallace-2020)); [Frigg and Charlotte Werndl](#frigg-2021) (2021) hold Gibbs to be a calculating device resting on Boltzmann's account. [Wayne Myrvold](#myrvold-2021) (2021) argues that the difference between the two approaches has been exaggerated.
+
+---
+
+## Entropy and information
+
+Is Shannon's entropy the same quantity as that of a gas? For Jaynes both measure what is not known. [Owen Maroney](#maroney-2005) (2005) answers that a shared formula does not show it. The counting itself does not depend on what is being counted; what follows for the physics is taken up under [information and computation](/positioning/subjects/t/thermodynamics/information-and-computation/).
 
 ---
 
 ## References
 
+- <span id="albert-2000"></span>**[Albert, David Z.](/positioning/persons/a/albert/)** (2000). [*Time and Chance*](https://doi.org/10.4159/9780674020139). Cambridge, MA: Harvard University Press.
 - <span id="boltzmann-1877"></span>**[Boltzmann, Ludwig](/positioning/persons/b/boltzmann/)** (1877). Über die Beziehung zwischen dem zweiten Hauptsatze der mechanischen Wärmetheorie und der Wahrscheinlichkeitsrechnung respective den Sätzen über das Wärmegleichgewicht. *Sitzungsberichte der Kaiserlichen Akademie der Wissenschaften in Wien, Mathematisch-Naturwissenschaftliche Classe* 76(2): 373–435. English: [tr. Kim Sharp and Franz Matschinsky](https://doi.org/10.3390/e17041971), *Entropy* 17(4): 1971–2009, 2015.
 - <span id="frigg-2021"></span>**[Frigg, Roman](https://en.wikipedia.org/wiki/Roman_Frigg)** and [Charlotte Werndl](https://en.wikipedia.org/wiki/Charlotte_Werndl) (2021). [Can somebody please say what Gibbsian statistical mechanics says?](https://doi.org/10.1093/bjps/axy057) *British Journal for the Philosophy of Science* 72(1): 105–129.
 - <span id="frigg-2023"></span>**[Frigg, Roman](https://en.wikipedia.org/wiki/Roman_Frigg)** and [Charlotte Werndl](https://en.wikipedia.org/wiki/Charlotte_Werndl) (2023). [Philosophy of statistical mechanics](https://plato.stanford.edu/entries/statphys-statmech/). *Stanford Encyclopedia of Philosophy* (first published 10 January 2023).
 - <span id="goldstein-2020"></span>**[Goldstein, Sheldon](https://en.wikipedia.org/wiki/Sheldon_Goldstein)**, [Joel L. Lebowitz](https://en.wikipedia.org/wiki/Joel_Lebowitz), Roderich Tumulka and Nino Zanghì (2020). [Gibbs and Boltzmann entropy in classical and quantum mechanics](https://doi.org/10.1142/9789811211720_0014). In *Statistical Mechanics and Scientific Explanation*, 519–581. World Scientific. [arXiv:1903.11870](https://arxiv.org/abs/1903.11870).
 - <span id="jaynes-1957"></span>**[Jaynes, E. T.](https://en.wikipedia.org/wiki/Edwin_Thompson_Jaynes)** (1957). Information theory and statistical mechanics. *Physical Review* [106(4): 620–630](https://doi.org/10.1103/PhysRev.106.620) and (II) [108(2): 171–190](https://doi.org/10.1103/PhysRev.108.171).
-- <span id="jaynes-1992"></span>**Jaynes, E. T.** (1992). [The Gibbs paradox](https://bayes.wustl.edu/etj/articles/gibbs.paradox.pdf). In C. R. Smith, G. J. Erickson and P. O. Neudorfer (eds), *Maximum Entropy and Bayesian Methods*, 1–22. Dordrecht: Kluwer.
+- <span id="jaynes-1992"></span>**[Jaynes, E. T.](https://en.wikipedia.org/wiki/Edwin_Thompson_Jaynes)** (1992). [The Gibbs paradox](https://bayes.wustl.edu/etj/articles/gibbs.paradox.pdf). In C. R. Smith, G. J. Erickson and P. O. Neudorfer (eds), *Maximum Entropy and Bayesian Methods*, 1–22. Dordrecht: Kluwer.
+- <span id="loewer-2001"></span>**[Loewer, Barry](https://en.wikipedia.org/wiki/Barry_Loewer)** (2001). [Determinism and chance](https://doi.org/10.1016/S1355-2198%2801%2900028-4). *Studies in History and Philosophy of Modern Physics* 32(4): 609–620.
 - <span id="maroney-2005"></span>**Maroney, O. J. E.** (2005). [The (absence of a) relationship between thermodynamic and logical reversibility](https://doi.org/10.1016/j.shpsb.2004.11.006). *Studies in History and Philosophy of Modern Physics* 36(2): 355–374. [arXiv:physics/0406137](https://arxiv.org/abs/physics/0406137).
+- <span id="myrvold-2021"></span>**Myrvold, Wayne C.** (2021). [*Beyond Chance and Credence: A Theory of Hybrid Probabilities*](https://doi.org/10.1093/oso/9780198865094.001.0001). Oxford: Oxford University Press.
+- <span id="redhead-1995"></span>**[Redhead, Michael](https://en.wikipedia.org/wiki/Michael_Redhead)** (1995). [*From Physics to Metaphysics*](https://doi.org/10.1017/CBO9780511622847). Cambridge: Cambridge University Press.
 - <span id="robertson-2023"></span>**Robertson, Katie** and Carina Prunkl (2023). [Is thermodynamics subjective?](https://doi.org/10.1017/psa.2023.58) *Philosophy of Science* 90(5): 1320–1330.
 - <span id="rovelli-2017"></span>**[Rovelli, Carlo](/positioning/persons/r/rovelli/)** (2017). [Is time's arrow perspectival?](https://doi.org/10.1017/9781316535783.015) In Khalil Chamcham, Joseph Silk, John D. Barrow and Simon Saunders (eds), *The Philosophy of Cosmology*, 285–296. Cambridge: Cambridge University Press.
 - <span id="rovelli-2019"></span>**[Rovelli, Carlo](/positioning/persons/r/rovelli/)** (2019). [Where was past low-entropy?](https://doi.org/10.3390/e21050466) *Entropy* 21(5): 466.
+- <span id="wallace-2014"></span>**[Wallace, David](/positioning/persons/w/wallace-d/)** (2014). [Thermodynamics as control theory](https://doi.org/10.3390/e16020699). *Entropy* 16(2): 699–725.
+- <span id="wallace-2020"></span>**[Wallace, David](/positioning/persons/w/wallace-d/)** (2020). [The necessity of Gibbsian statistical mechanics](https://doi.org/10.1142/9789811211720_0015). In *Statistical Mechanics and Scientific Explanation*, 583–616. World Scientific.

@@ -1,51 +1,57 @@
 ---
 layout: default
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 title: "Away from Equilibrium"
-description: "What happens on the way to rest, and in what never rests? Onsager's sugar in tea, a rod between hot and cold, a bead in a laser, and the cost of a clock."
+description: "Non-equilibrium thermodynamics: Onsager, entropy production, dissipative structures, fluctuation theorems and the cost of precision."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Thermodynamics](/positioning/subjects/t/thermodynamics/) > Away from equilibrium
 
 # Away from Equilibrium
 
-Drop a piece of cold sugar into hot tea. Heat flows into the sugar, and the sugar spreads through the tea. After a while everything is equally warm and equally sweet, and nothing more happens. This is *equilibrium*. Classical thermodynamics says where it will end. But what happens on the way? And what of things that never come to rest, because something is always being supplied to them, such as a pan on the stove or a living being?
+Classical thermodynamics says where a system ends up: in **equilibrium**, where nothing more happens. **Non-equilibrium thermodynamics** asks what happens on the way, and what holds for things that are kept from rest by a steady supply, such as a pan on a stove or a living cell.
 
-## Sugar in hot tea
+---
 
-The heat flows and the sugar flows, and each has an effect on the other. A difference in temperature also moves the sugar, and a difference in sugar also moves heat. [Lars Onsager](https://en.wikipedia.org/wiki/Lars_Onsager) ([1931](#onsager-1931)) proved that these two cross-effects are equally strong. It is so in metals too, with heat and electric current. Why? If one filmed the single molecules and ran the film backwards, one would not notice it. The proof rests on this. It holds as long as the differences are not too great. In a magnetic field a sign may change.
+## Onsager's reciprocal relations
 
-## A rod between hot and cold
+In hot tea in which sugar is dissolving, a difference of temperature moves sugar as well as heat, and a difference of concentration moves heat as well as sugar. [Lars Onsager](https://en.wikipedia.org/wiki/Lars_Onsager) ([1931](#onsager-1931)) proved that the two cross-effects are equally strong (**reciprocal relations**). The proof rests on **microscopic reversibility**, that the motion of single molecules run backwards is also a possible motion, and holds in the **linear regime**, close to equilibrium; in a magnetic field a sign may change.
 
-A metal rod is hot at one end and cold at the other. Heat flows through it, always equally much. What marks out this state from others? It loses as little as is possible, said [Ilya Prigogine](/positioning/persons/p/prigogine/) in 1945: entropy arises as slowly as it can. He said this only of small differences.
+---
 
-Along a real rod the temperature falls in a straight line. If one works out where the least entropy arises, one gets a curve. If the difference is small, the two lie close together. Exactly the same they are only if there is no difference at all. So [Adam Rupe and James Crutchfield](#rupe-2023) (2023) go through the matter. Where the principle holds, it says nothing new. They take this from [Edwin Jaynes](https://en.wikipedia.org/wiki/Edwin_Thompson_Jaynes) ([1980](#jaynes-1980)). Others think that nature does the opposite, and makes as much entropy as it can. [Leonid Martyushev and Vladimir Seleznev](#martyushev-2014) (2014) say where this holds and where it does not. There is no principle of this kind on which all agree.
+## Minimum and maximum entropy production
 
-## A pan on the stove
+A rod hot at one end and cold at the other carries a steady flow of heat. [Ilya Prigogine](/positioning/persons/p/prigogine/) proposed in 1945 that near equilibrium such a **steady state** is the one that produces entropy most slowly (**minimum entropy production**). [Rolf Landauer](#landauer-1975) (1975) gave a counterexample with simple electrical circuits. [Adam Rupe and James Crutchfield](#rupe-2023) (2023) argue that for the rod the principle gives only approximately the right temperatures and, with [Jaynes](#jaynes-1980) (1980), that where it holds it adds nothing new. Others propose the opposite, **maximum entropy production**; [Leonid Martyushev and Vladimir Seleznev](#martyushev-2014) (2014) set out where that holds and where it does not.
 
-If one heats a thin layer of liquid from below, the heat at first just passes through. Above a certain difference the liquid begins to roll, in regular cells. An order arises that is there only as long as heat is supplied. Prigogine called this a *dissipative structure*. A town is another example: it lives on what is brought in and taken away. How he thought of this, and what his critics say, is told on his page. For Rupe and Crutchfield his theory does not explain how such order comes about. One can describe the patterns without speaking of entropy.
+---
 
-For him it followed too that the direction of time is something basic and not only a matter of large numbers. This is disputed, and is told on his page too.
+## Order that needs a supply
 
-## A bead in a laser
+Heat a thin layer of liquid from below, and above a certain difference it begins to roll in regular **Bénard cells**. Prigogine called such order, kept up only by a flow of energy, a **dissipative structure**. Rupe and Crutchfield hold that the theory does not explain how the pattern comes about. The critics, and Prigogine's further claim about the direction of time, are told on [Prigogine's page](/positioning/persons/p/prigogine/).
 
-A tiny bead of plastic floats in water. A laser holds it like a pair of tweezers. If one moves the laser, the bead comes along, and one needs a little work for this. If one does it again, one needs a little more or less, for the water molecules push the bead now this way and now that. For each single run one can say how much work was done, how much heat went into the water, and how much entropy arose. In the 1990s [Ken Sekimoto](#sekimoto-1998) saw that one can define this. [Udo Seifert](#seifert-2012) (2012) gives an account of the field. It is called *stochastic thermodynamics*.
+---
 
-Now and then the water pushes just the right way, and entropy becomes less for a moment. Does this break the second law? The law speaks of the average, and on average it holds. With larger things such runs become rarer and rarer, and with a teacup nobody will ever see one. With a bead one has [measured](#wang-2002) them (2002).
+## Stochastic thermodynamics
 
-## Pushing a piston
+A small bead in water, held and moved by a laser, is pushed about by the molecules, so that the work needed differs from run to run. **Stochastic thermodynamics** defines work, heat and entropy for each single path, or **trajectory** ([Ken Sekimoto](#sekimoto-1998), 1998; [Udo Seifert](#seifert-2012), 2012). In a single run entropy can fall for a moment; the second law holds for the average. Such runs have been [observed](#wang-2002) (2002).
 
-In a cylinder there is gas. Push the piston in quickly, and measure how much work it took. Do this many times. Then let everything come to rest with the piston in, and pull it out just as fast. [Gavin Crooks](#crooks-1999) (1999) found how the two belong together. That something is lost in the one direction and that the same is gained in the other: between the two chances there is a ratio that depends only on the amount. The greater the loss, the rarer the gain.
+---
 
-Whoever hurries needs on average more work than whoever goes slowly. So one would think that one can find the least possible work only by going very slowly. But one can also hurry many times, and take the right kind of average. Then the least possible work comes out exactly. This was found by [Christopher Jarzynski](#jarzynski-1997) (1997).
+## Fluctuation theorems
 
-One can use this. A molecule of RNA is folded up. One pulls it open and lets it close again, hundreds of times. From this one can read how much energy the folding is worth ([Delphine Collin and others](#collin-2005), 2005). It has a limit. In the average the rare lucky runs count most, and one may have to wait very long for them ([2006](#jarzynski-2006)).
+Push a piston into a gas quickly, many times, and record the work; then let the gas come to rest and do the same pulling the piston out. The **Crooks fluctuation theorem** ([1999](#crooks-1999)) relates the two: the larger an amount of work wasted in one direction, the rarer it is that the same amount is gained in the other, and the ratio of the two chances depends only on the amount. The **Jarzynski equality** ([1997](#jarzynski-1997)) shows that a suitable average over many fast, wasteful runs gives the **free energy** difference, the least work that a slow run would need. Because rare runs weigh most in this average, it may take very long to settle ([Jarzynski](#jarzynski-2006), 2006). With the Crooks theorem the free energy of folding a molecule of RNA was found by pulling it open and letting it close again many times ([Delphine Collin and others](#collin-2005), 2005).
 
-## What does an exact clock cost?
+---
 
-In our cells there are molecules that walk like motors. Mostly they take a step forward, and sometimes one back. To run evenly they must use up fuel. The more evenly, the more. [Andre Barato and Udo Seifert](#barato-2015) (2015) gave a limit for this, and [Todd Gingrich and others](#gingrich-2016) (2016) proved it for a large class of such processes.
+## The cost of precision
 
-Does it hold for every clock? No. A clock that is driven from outside in a steady rhythm can be as exact as one likes and cost as little as one likes ([Barato and Seifert](#barato-2016), 2016). A pendulum clock can do better than the limit, since a pendulum keeps swinging ([Patrick Pietzonka](#pietzonka-2022), 2022). And in the quantum world it can fail too ([Agarwalla and Segal](#agarwalla-2018), 2018). There it is not even clear what the *work* of a single run is. Two things that one would like to demand of it cannot both be had ([Perarnau-Llobet and others](#perarnau-llobet-2017), 2017).
+A molecular motor that steps forward more regularly must burn more fuel. This limit is the **thermodynamic uncertainty relation** ([Andre Barato and Udo Seifert](#barato-2015), 2015), proved for a large class of processes by [Todd Gingrich and others](#gingrich-2016) (2016). It does not bind every clock: one driven from outside in a steady rhythm can be precise at little cost ([Barato and Seifert](#barato-2016), 2016), and a pendulum can beat it ([Patrick Pietzonka](#pietzonka-2022), 2022). In quantum systems it can fail ([Agarwalla and Segal](#agarwalla-2018), 2018), and even what the *work* of a single run is becomes a problem ([Martí Perarnau-Llobet and others](#perarnau-llobet-2017), 2017; see [the quantum regime](/positioning/subjects/t/thermodynamics/the-quantum-regime/)).
+
+---
+
+## Distance and speed
+
+How far apart are two states, and how fast can a system get from one to the other? **Thermodynamic length** measures the distance, and sets a lower limit to the work lost in a change made in finite time ([Peter Salamon and Stephen Berry](#salamon-1983), 1983). **Speed limits** bound how fast a quantity can change by its fluctuations and by the thermodynamic cost ([Sosuke Ito](#ito-2018), 2018; [Ito and Andreas Dechant](#ito-2020), 2020; see [Ito](/positioning/persons/i/ito/)).
 
 ---
 
@@ -57,14 +63,18 @@ Does it hold for every clock? No. A clock that is driven from outside in a stead
 - <span id="collin-2005"></span>**Collin, D.**, F. Ritort, C. Jarzynski, S. B. Smith, I. Tinoco and C. Bustamante (2005). [Verification of the Crooks fluctuation theorem and recovery of RNA folding free energies](https://doi.org/10.1038/nature04061). *Nature* 437(7056): 231–234.
 - <span id="crooks-1999"></span>**Crooks, Gavin E.** (1999). [Entropy production fluctuation theorem and the nonequilibrium work relation for free energy differences](https://doi.org/10.1103/PhysRevE.60.2721). *Physical Review E* 60(3): 2721–2726.
 - <span id="gingrich-2016"></span>**Gingrich, Todd R.**, Jordan M. Horowitz, Nikolay Perunov and Jeremy L. England (2016). [Dissipation bounds all steady-state current fluctuations](https://doi.org/10.1103/PhysRevLett.116.120601). *Physical Review Letters* 116(12): 120601.
+- <span id="ito-2018"></span>**Ito, Sosuke** (2018). [Stochastic thermodynamic interpretation of information geometry](https://doi.org/10.1103/PhysRevLett.121.030605). *Physical Review Letters* 121(3): 030605.
+- <span id="ito-2020"></span>**Ito, Sosuke** and Andreas Dechant (2020). [Stochastic time evolution, information geometry, and the Cramér–Rao bound](https://doi.org/10.1103/PhysRevX.10.021056). *Physical Review X* 10(2): 021056.
 - <span id="jarzynski-1997"></span>**[Jarzynski, C.](https://en.wikipedia.org/wiki/Christopher_Jarzynski)** (1997). [Nonequilibrium equality for free energy differences](https://doi.org/10.1103/PhysRevLett.78.2690). *Physical Review Letters* 78(14): 2690–2693.
-- <span id="jarzynski-2006"></span>**Jarzynski, C.** (2006). [Rare events and the convergence of exponentially averaged work values](https://doi.org/10.1103/PhysRevE.73.046105). *Physical Review E* 73(4): 046105.
-- <span id="jaynes-1980"></span>**Jaynes, E. T.** (1980). [The minimum entropy production principle](https://doi.org/10.1146/annurev.pc.31.100180.003051). *Annual Review of Physical Chemistry* 31: 579–601.
+- <span id="jarzynski-2006"></span>**[Jarzynski, C.](https://en.wikipedia.org/wiki/Christopher_Jarzynski)** (2006). [Rare events and the convergence of exponentially averaged work values](https://doi.org/10.1103/PhysRevE.73.046105). *Physical Review E* 73(4): 046105.
+- <span id="jaynes-1980"></span>**[Jaynes, E. T.](https://en.wikipedia.org/wiki/Edwin_Thompson_Jaynes)** (1980). [The minimum entropy production principle](https://doi.org/10.1146/annurev.pc.31.100180.003051). *Annual Review of Physical Chemistry* 31: 579–601.
+- <span id="landauer-1975"></span>**[Landauer, Rolf](/positioning/persons/l/landauer/)** (1975). [Inadequacy of entropy and entropy derivatives in characterizing the steady state](https://doi.org/10.1103/PhysRevA.12.636). *Physical Review A* 12(2): 636–638.
 - <span id="martyushev-2014"></span>**Martyushev, L. M.** and V. D. Seleznev (2014). [The restrictions of the maximum entropy production principle](https://doi.org/10.1016/j.physa.2014.05.014). *Physica A* 410: 17–21.
 - <span id="onsager-1931"></span>**[Onsager, Lars](https://en.wikipedia.org/wiki/Lars_Onsager)** (1931). Reciprocal relations in irreversible processes. *Physical Review* [37(4): 405–426](https://doi.org/10.1103/PhysRev.37.405) (I) and [38(12): 2265–2279](https://doi.org/10.1103/PhysRev.38.2265) (II).
 - <span id="perarnau-llobet-2017"></span>**Perarnau-Llobet, Martí** and others (2017). [No-go theorem for the characterization of work fluctuations in coherent quantum systems](https://doi.org/10.1103/PhysRevLett.118.070601). *Physical Review Letters* 118(7): 070601.
 - <span id="pietzonka-2022"></span>**Pietzonka, Patrick** (2022). [Classical pendulum clocks break the thermodynamic uncertainty relation](https://doi.org/10.1103/PhysRevLett.128.130606). *Physical Review Letters* 128(13): 130606.
 - <span id="rupe-2023"></span>**Rupe, Adam** and James P. Crutchfield (2023). [On principles of emergent organization](https://arxiv.org/abs/2311.13749). arXiv:2311.13749.
+- <span id="salamon-1983"></span>**Salamon, Peter** and R. Stephen Berry (1983). [Thermodynamic length and dissipated availability](https://doi.org/10.1103/PhysRevLett.51.1127). *Physical Review Letters* 51(13): 1127–1130.
 - <span id="seifert-2012"></span>**Seifert, Udo** (2012). [Stochastic thermodynamics, fluctuation theorems and molecular machines](https://doi.org/10.1088/0034-4885/75/12/126001). *Reports on Progress in Physics* 75(12): 126001.
 - <span id="sekimoto-1998"></span>**Sekimoto, Ken** (1998). [Langevin equation and thermodynamics](https://doi.org/10.1143/PTPS.130.17). *Progress of Theoretical Physics Supplement* 130: 17–27.
 - <span id="wang-2002"></span>**Wang, G. M.**, E. M. Sevick, Emil Mittag, Debra J. Searles and Denis J. Evans (2002). [Experimental demonstration of violations of the second law of thermodynamics for small systems and short time scales](https://doi.org/10.1103/PhysRevLett.89.050601). *Physical Review Letters* 89(5): 050601.
