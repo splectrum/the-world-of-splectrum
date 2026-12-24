@@ -1,64 +1,76 @@
 ---
 layout: default
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 title: "Philip Kitcher (1947–)"
-description: "British-American philosopher of science: the organisation of cognitive labour, The Advancement of Science, credit and truth, and mathematics."
-summary: 'A philosopher of science who argued in *The Advancement of Science* (1993) that how science divides its cognitive labour is an epistemic question. Known also for *Vaulting Ambition*, a critique of sociobiology, a naturalistic account of mathematical knowledge, and *The Ethical Project*.'
+description: "Philip Kitcher: explanation as unification, the division of cognitive labour, well-ordered science, species, mathematics, and the ethical project."
+summary: 'Philip Kitcher is the British-born American philosopher who studies science as something people do together. Even scientists who look for fame can serve the truth, he argued, since they spread over different lines of work (*division of cognitive labour*). What is worth finding out should be decided, he holds, as well-informed representatives of the public would decide it together (*well-ordered science*). To explain is for him to bring many facts under few patterns. Ethics began, he holds, as a remedy where people''s sympathy for one another ran out.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Kitcher
 
 # Philip Kitcher (1947–)
 
-Philip Kitcher, the philosopher of science of [*The Advancement of Science*](#kitcher-1993) (1993), was born on 20 August 1947 in London, England. He was educated at Christ's College, Cambridge (BA in mathematics and history and philosophy of science), and Princeton University (PhD in philosophy, 1974). He taught at the University of Vermont, Vassar College, the University of California at San Diego, and the University of Minnesota. He is Professor of philosophy at Columbia University (2002–present), where he holds the John Dewey Chair of Philosophy — a title that reflects his engagement with the pragmatist tradition.
+{% include person-summary.html %}
 
-Kitcher's range is unusual: he has published on the philosophy of mathematics, the philosophy of biology, the social epistemology of science, ethical theory, and the public role of science. [*The Lives to Come*](#kitcher-1996) (1996) addressed the ethical implications of the Human Genome Project; [*Science, Truth, and Democracy*](#kitcher-2001) (2001) argued that the direction of scientific research should be subject to democratic deliberation; [*The Ethical Project*](#kitcher-2011) (2011) offered a naturalistic genealogy of ethics. The term well-ordered science comes from [*Science, Truth, and Democracy*](#kitcher-2001). The first chapter of [*What's the Use of Philosophy?*](#kitcher-2023) (2023), in the publisher's abstract, "expresses skepticism about the value of much professional Anglophone philosophy, while recognizing virtues in work often viewed as peripheral"; [Timothy Williamson](#williamson-2024b)'s review of it appeared in an issue of *Philosophia* (2024) that also carries Kitcher's reply to his commentators.
-
----
-
-## The organisation of cognitive labour
-
-The organisation of cognitive labour is Kitcher's central contribution to the epistemology of science. The argument: the reliability of science depends not only on individual scientists' methods but on how the scientific community distributes its researchers across competing research programmes.
-
-The larger polemical target of [*The Advancement of Science*](#kitcher-1993) (subtitled "Science Without Legend, Objectivity Without Illusions") was the sociology of scientific knowledge — the social-constructivist turn of the 1980s associated with the [Edinburgh Strong Programme](https://en.wikipedia.org/wiki/Strong_programme), [David Bloor](https://en.wikipedia.org/wiki/David_Bloor), and [Barry Barnes](https://en.wikipedia.org/wiki/S._Barry_Barnes). The constructivists had argued that the content of scientific knowledge is determined by social factors — interests, power, negotiation — rather than by nature. Kitcher's response was not to deny the social dimension but to make it epistemic: yes, science is social, and its social structure is what makes it reliably truth-tracking. The cognitive-labour model is the constructive alternative — an account of how social organisation produces epistemic progress rather than merely reflecting social interests.
-
-**The division-of-labour model.** Consider a scientific question with two possible approaches, one more promising than the other. If all scientists pursue the more promising approach, the community may miss the truth if the less promising approach turns out to be correct. Optimal epistemic strategy for the community requires that some researchers pursue the less promising line — even though, for each individual, the more promising approach is the rational choice. The social structure of science (competition for credit, the reward structure for novelty, the distribution of funding) can, under some conditions, produce the right distribution of effort across approaches — not because any individual is acting for the common good but because the incentive structure channels individual ambition into a collectively productive pattern.
-
-Kitcher's model sits within a broader field of social epistemology — [Alvin Goldman](https://en.wikipedia.org/wiki/Alvin_Goldman)'s veritistic social epistemology, [Helen Longino](/positioning/persons/l/longino/)'s critical contextual empiricism, and [Miriam Solomon](https://en.wikipedia.org/wiki/Miriam_Solomon)'s social empiricism all address the same territory. [Longino](#longino-2025) counts Kitcher among the "reconciliationists", who "tend to argue that what is correct in the sociologists' accounts can be accommodated in orthodox accounts of scientific knowledge", and writes that with his External Standard he "joins Goldman, Haack, and Laudan in the view that it is possible to articulate a priori conditions of rationality or of epistemic warrant that operate independently of, or, perhaps one might say, orthogonally to, the social relations of science". Kitcher, reviewing *The Fate of Knowledge*, called her positive account "interesting and fruitful, although her favorite version of pluralism seems unclear and unmotivated" ([2002](#kitcher-2002): 549); she answered that their views "are closer to one another than either of us might have anticipated on the basis of our previously published work" ([2002](#longino-2002c): 573).
-
-**Credit and truth.** [Hull](#hull-1988)'s *Science as a Process* (1988) argued that scientists' wish for credit serves science. Kitcher took up the question with formal models in [*The Advancement of Science*](#kitcher-1993): even where people want credit more than truth, he argued, a community's rewards can be so arranged that truth is served ([Longino](#longino-2025)).
+[Kitcher](https://en.wikipedia.org/wiki/Philip_Kitcher) was born in London in 1947. He studied in Cambridge and took his doctorate in Princeton in 1974, where he worked with Carl Hempel and [Thomas Kuhn](/positioning/persons/k/kuhn/). He taught at several American universities, among them San Diego, and then at Columbia University in New York as John Dewey Professor of Philosophy. He is now emeritus.
 
 ---
 
-## Philosophy of biology and mathematics
+## Science
 
-**Philosophy of biology.** [*Vaulting Ambition: Sociobiology and the Quest for Human Nature*](#kitcher-1985) (1985) was one of the most sustained philosophical critiques of the sociobiological programme of [Wilson](/positioning/persons/w/wilson/) and [Dawkins](/positioning/persons/d/dawkins/). Kitcher argued that the inferences from animal behaviour to human nature were methodologically weak — that the adaptationist programme, as applied to human social behaviour, relied on just-so stories rather than rigorous testing. The critique was influential in establishing the standards of evidence that evolutionary psychology would later need to meet.
+**Explanation as unification.** To explain is to derive many facts from few patterns of argument that are used again and again, Kitcher held ([1981](#kitcher-1981)). What counts as a cause depends for him on what explains, and not the other way round. Other accounts are told under [philosophy of science](/positioning/subjects/p/philosophy-of-science/).
 
-**Philosophy of mathematics.** [*The Nature of Mathematical Knowledge*](#kitcher-1983) (1983) argued for a naturalistic account of mathematical knowledge — that mathematical knowledge is not a priori (knowable independently of experience) but empirically grounded, originating in practices of measurement, counting, and spatial reasoning that are extended by idealisation and abstraction. The account challenged the dominant Platonist and logicist views and placed mathematical epistemology in continuity with the epistemology of the natural sciences.
+**The division of cognitive labour** is the way in which scientists spread over different lines of work. If all follow the one that looks most promising, a solution that lies elsewhere is missed. But somebody who joins a less crowded line may have a better chance of becoming known for a result. The wish for fame can therefore serve the truth, Kitcher argued in [*The Advancement of Science*](#kitcher-1993) (1993). [David Hull](/positioning/persons/h/hull/) had argued in [1988](#hull-1988) that the wish for credit serves science.
+
+**Science is social and can still find the truth.** Sociologists had explained what scientists believe by social causes. Kitcher granted that science is the work of many people with many motives. But a change of view is rational, he held, only if the process behind it leads to success at least as often as any other that human beings have ever used (his *External Standard*, [1993](#kitcher-1993)).
+
+**Well-ordered science** is science whose aims are those that well-informed representatives of the public would choose after discussing them together ([*Science, Truth, and Democracy*](#kitcher-2001), 2001). Nothing in nature, Kitcher argued, says which questions matter.
 
 ---
 
-## Where Kitcher stops
+## Biology and mathematics
 
-The naturalistic ethics programme ([*The Ethical Project*](#kitcher-2011), 2011) argues that ethical concepts emerged through a historical process of social problem-solving and that ethical progress is real but contingent. If ethics is a product of social negotiation, what grounds the claim that some outcomes are genuinely better than others? Kitcher's answer — that ethical progress consists in expanding the capacity for sympathetic responsiveness — has been challenged as importing a substantive moral commitment (sympathy matters) into a framework that claims to be merely naturalistic.
+**Species pluralism** is the view that there is more than one right way of sorting organisms into species. Some biologists ask how organisms are built, and others how they descend from one another. Each question needs its own way of sorting organisms into species, Kitcher argued ([1984a](#kitcher-1984)). A species is for him a set of organisms. For Hull it is instead an individual with a history.
+
+**Genes and molecules.** The genetics that began with [Gregor Mendel](/positioning/persons/m/mendel/) cannot be reduced to molecular biology, Kitcher argued ([1984b](#kitcher-1984b)). How genes are passed on is explained, he held, by the way in which chromosomes pair and separate, and what they are made of adds nothing to this explanation.
+
+**Sociobiology** explains social behaviour by evolution. In [*Vaulting Ambition*](#kitcher-1985) (1985) Kitcher kept apart the careful study of animals and what he called *pop sociobiology*, bold claims about human nature for a wide public, which he rejected. He defended [E. O. Wilson](/positioning/persons/w/wilson/), however, against the charge that he held everything to be fixed by the genes.
+
+**Mathematics** is not known independently of all experience (*a priori*), Kitcher argued in [*The Nature of Mathematical Knowledge*](#kitcher-1983) (1983). It began with things that people do, such as collecting and matching. It speaks of what an ideal agent could do in this way, and each generation has built on what the one before had handed down.
+
+---
+
+## Ethics and philosophy
+
+**The ethical project** is Kitcher's name for the long work of human groups on rules to live by ([2011a](#kitcher-2011)). Human beings have sympathy for one another, he argued, but it soon runs out (*altruism failures*). Ethics began, on his account, when groups agreed on rules that hold where sympathy fails. There is progress in ethics, for him, when such problems are solved. This is progress away from something bad, and not towards a goal that is fixed beforehand.
+
+**Philosophy inside out.** What passes for the core of philosophy, the theory of knowledge and metaphysics, should no longer stand at the centre, Kitcher holds ([2011b](#kitcher-2011b); [2023](#kitcher-2023)). Philosophers should "turn the contemporary conception inside out" ([2011b](#kitcher-2011b)) and work on the questions of their own time. [John Dewey](/positioning/persons/d/dewey/) is his model.
+
+---
+
+## Criticism
+
+**Scientists do not know enough to divide the work in this way**, objected [Ryan Muldoon and Michael Weisberg](#muldoon-2011) (2011): they know only in part what others are working on ([Longino](#longino-2025)).
+
+**What counts as a good reason is itself social.** Kitcher measures reason by a standard that stands apart from how scientists work together, writes [Helen Longino](/positioning/persons/l/longino/) ([2025](#longino-2025)), who holds that the two belong together.
+
+**That ethics began in this way is hard to show**, objected [Ron Mallon](#mallon-2012) (2012). One can also ask, he added, whether something is good because it serves the purpose for which ethics began.
 
 ---
 
 ## References
 
 - <span id="hull-1988"></span>**[Hull, David L.](/positioning/persons/h/hull/)** (1988). [*Science as a Process: An Evolutionary Account of the Social and Conceptual Development of Science*](https://doi.org/10.7208/chicago/9780226360492.001.0001). Chicago: University of Chicago Press.
+- <span id="kitcher-1981"></span>**Kitcher, Philip** (1981). [Explanatory unification](https://doi.org/10.1086/289019). *Philosophy of Science* 48(4): 507–531.
 - <span id="kitcher-1983"></span>**Kitcher, Philip** (1983). [*The Nature of Mathematical Knowledge*](https://doi.org/10.1093/0195035410.001.0001). New York: Oxford University Press.
+- <span id="kitcher-1984"></span>**Kitcher, Philip** (1984a). [Species](https://doi.org/10.1086/289182). *Philosophy of Science* 51(2): 308–333.
+- <span id="kitcher-1984b"></span>**Kitcher, Philip** (1984b). [1953 and all that: a tale of two sciences](https://doi.org/10.2307/2184541). *Philosophical Review* 93(3): 335–373.
 - <span id="kitcher-1985"></span>**Kitcher, Philip** (1985). *Vaulting Ambition: Sociobiology and the Quest for Human Nature*. Cambridge, MA: MIT Press.
 - <span id="kitcher-1993"></span>**Kitcher, Philip** (1993). [*The Advancement of Science: Science Without Legend, Objectivity Without Illusions*](https://doi.org/10.1093/0195096533.001.0001). New York: Oxford University Press.
-- <span id="kitcher-1996"></span>**Kitcher, Philip** (1996). *The Lives to Come: The Genetic Revolution and Human Possibilities*. New York: Simon & Schuster.
 - <span id="kitcher-2001"></span>**Kitcher, Philip** (2001). [*Science, Truth, and Democracy*](https://doi.org/10.1093/0195145836.001.0001). New York: Oxford University Press.
-- <span id="kitcher-2002"></span>**Kitcher, Philip** (2002). [The third way: reflections on Helen Longino's *The Fate of Knowledge*](https://doi.org/10.1086/344617). *Philosophy of Science* 69(4): 549–559. Quoted from the first page, as the publisher shows it.
-- <span id="kitcher-2011"></span>**Kitcher, Philip** (2011). [*The Ethical Project*](https://doi.org/10.4159/harvard.9780674063075). Cambridge, MA: Harvard University Press.
-- <span id="kitcher-2023"></span>**Kitcher, Philip** (2023). [*What's the Use of Philosophy?*](https://doi.org/10.1093/oso/9780197657249.001.0001) New York: Oxford University Press. Quoted from the publisher's abstract.
-- <span id="longino-2002c"></span>**[Longino, Helen E.](/positioning/persons/l/longino/)** (2002). [Reply to Philip Kitcher](https://doi.org/10.1086/344620). *Philosophy of Science* 69(4): 573–577. Quoted from the first page, as the publisher shows it.
+- <span id="kitcher-2011"></span>**Kitcher, Philip** (2011a). [*The Ethical Project*](https://doi.org/10.4159/harvard.9780674063075). Cambridge, MA: Harvard University Press.
+- <span id="kitcher-2011b"></span>**Kitcher, Philip** (2011b). [Philosophy inside out](https://doi.org/10.1111/j.1467-9973.2011.01684.x). *Metaphilosophy* 42(3): 248–260. Quoted from the abstract.
+- <span id="kitcher-2023"></span>**Kitcher, Philip** (2023). [*What's the Use of Philosophy?*](https://doi.org/10.1093/oso/9780197657249.001.0001) New York: Oxford University Press.
 - <span id="longino-2025"></span>**[Longino, Helen](/positioning/persons/l/longino/)** (2025). [The social dimensions of scientific knowledge](https://plato.stanford.edu/entries/scientific-knowledge-social/). *Stanford Encyclopedia of Philosophy* (first published 12 April 2002; substantive revision 24 January 2025).
-- <span id="williamson-2024b"></span>**[Williamson, Timothy](/positioning/persons/w/williamson/)** (2024). [Philip Kitcher's purge of philosophy](https://doi.org/10.1007/s11406-024-00721-9). *Philosophia* 52(3): 527–535.
-
----
-
-See also: [Dewey](/positioning/persons/d/dewey/) · [Darwinism](/positioning/subjects/d/darwinism/)
+- <span id="mallon-2012"></span>**Mallon, Ron** (2012). [Review of *The Ethical Project*](https://ndpr.nd.edu/reviews/the-ethical-project/). *Notre Dame Philosophical Reviews*.
+- <span id="muldoon-2011"></span>**Muldoon, Ryan** and Michael Weisberg (2011). [Robustness and idealization in models of cognitive labor](https://doi.org/10.1007/s11229-010-9757-8). *Synthese* 183(2): 161–174.

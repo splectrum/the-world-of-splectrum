@@ -1,50 +1,83 @@
 ---
 layout: default
-lastmod: 2026-11-27
+lastmod: 2026-12-24
 title: "Thomas Nagel (1937–)"
-description: "Nagel on what it is like to be a bat, the view from nowhere as a method of stepping back, and the universal authority of reason in The Last Word."
-summary: 'An analytic philosopher, long at NYU, who argued that subjective experience cannot be captured by any objective description. Known for "What Is It Like to Be a Bat?", *The View from Nowhere*, the defence of reason''s authority in *The Last Word*, and *Mind and Cosmos*.'
+description: "Thomas Nagel: what it is like to be a bat, the view from nowhere, moral luck, reasons and altruism, the authority of reason, and Mind and Cosmos."
+summary: 'Thomas Nagel is the American philosopher who asked "What is it like to be a bat?". We could know everything about its sonar, he argued, and still not know what it is like to perceive with it. How can the view of one person inside the world be joined with an objective view of the same world (*the view from nowhere*)? This is the question of his book of that name. He also wrote on *moral luck*, defended the authority of reason, and argued in *Mind and Cosmos* that physics as we have it cannot explain the mind.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Nagel
 
 # Thomas Nagel (1937–)
 
-[Thomas Nagel](https://en.wikipedia.org/wiki/Thomas_Nagel), the analytic philosopher of "[What Is It Like to Be a Bat?](#nagel-1974)", was born in 1937. He was University Professor at NYU until his retirement in 2013 and is now emeritus; he was previously at Princeton. He was named the 2026 laureate of the Berggruen Prize for Philosophy & Culture (announced 17 November 2026). Working within the analytic tradition at a time when physicalism and functionalism dominated philosophy of mind, Nagel was the internal critic: he argued that the tradition had left out the most important thing. There is something it is *like* to be a conscious subject — and that something cannot be captured by any objective description.
+{% include person-summary.html %}
+
+[Nagel](https://en.wikipedia.org/wiki/Thomas_Nagel) was born in Belgrade in 1937, to Jewish refugees from Germany, and came to the United States in 1939. He studied at Cornell, at Oxford and at Harvard, where he took his doctorate under [John Rawls](/positioning/persons/r/rawls/) in 1963. He taught at Berkeley, at Princeton, and from 1980 at New York University. In 2026 he was awarded the Berggruen Prize.
 
 ---
 
-## Key concepts
+## Consciousness
 
-**What is it like to be a bat?** The [question](#nagel-1974) that made the point: the subject's experience is irreducible. A bat perceives the world through echolocation — there is something it is like to be that bat, to have that experience. No amount of knowledge about bat neurology, sonar physics, or behavioural data tells you what it is like from the inside. The barrier is not privacy: "I am not adverting here to the alleged privacy of experience to its possessor. The point of view in question is not one accessible only to a single individual. Rather it is a type." It lies between kinds of experiencer, human and bat. And the usual road to knowledge leads away from the experience. Objectivity proceeds by "reducing our dependence on individual or species-specific points of view", but applied to experience, any shift to greater objectivity—"that is, less attachment to a specific viewpoint—does not take us nearer to the real nature of the phenomenon: it takes us farther away from it". The paper closes with a proposal: "an objective phenomenology not dependent on empathy or the imagination", which would describe at least the structure of experience "in a form comprehensible to beings incapable of having those experiences".
+**What it is like.** A being is conscious if there is something it is like to be that being ([1974](#nagel-1974)). A bat finds its way by echoes. We could know everything about this sense, Nagel argued, and still not know what it is like for the bat. Such facts, he held, can be grasped only from a certain kind of point of view, and an objective description leaves every particular point of view behind. He did not mean that each mind is closed to all others: the point of view in question is that of a kind of being.
 
-**The subjective–objective gap.** Objective knowledge proceeds by abstracting away from particular points of view. But consciousness *is* a point of view. In [*Mind and Cosmos*](#nagel-2012) (2012) the physical sciences "leave out something essential, without which there would be no mind. And what they leave out is just what was deliberately left out of the physical world by Descartes and Galileo in order to form the modern concept of the physical, namely, subjective appearances" (as quoted in [H. Allen Orr](#orr-2013)'s review, *New York Review of Books*, 2013).
+**What this shows about physicalism.** *Physicalism* is the view that everything is physical. In [1974](#nagel-1974) Nagel concluded not that it is false, but that we do not yet understand how it could be true. In an interview he went further: "a purely physical theory cannot explain the existence of consciousness" ([2026](#lewis-2026)).
 
-**The reality of the subjective.** Nagel does not deny that consciousness depends on the brain. He denies that a complete physical description of the brain would constitute an explanation of consciousness. Something is left out — the subjective character of experience. His positive claim: a complete account of reality must include the subjective, not as an add-on to physics but as something physics in its current form cannot capture. Physicalism is not wrong about what it includes; it is incomplete about what it leaves out.
+**Objective phenomenology** is Nagel's name for a way of describing experience that beings with other senses could understand in part. Perhaps it can be found, he proposed at the end of the essay ([1974](#nagel-1974)).
 
-**The view from nowhere.** The [book of that title](#nagel-1986) (1986) opens on "a single problem: how to combine the perspective of a particular person inside the world with an objective view of that same world, the person and his viewpoint included". In his words, "Objectivity is a method of understanding": one steps back from one's initial view and forms "a new conception which has that view and its relation to the world as its object… The process can be repeated, yielding a still more objective conception." It comes in degrees — a view is more objective "if it relies less on the specifics of the individual's makeup and position in the world" — and "The standpoint of morality is more objective than that of private life, but less objective than the standpoint of physics. We may think of reality as a set of concentric spheres, progressively revealed as we detach gradually from the contingencies of the self." The capacity to step back is the *objective self*, which each person has, "developed to different degrees in different persons and at different stages of life and civilization" ("[The Objective Self](#nagel-1983)", 1983). The full view from nowhere is never reached: it is the ideal the pursuit of objectivity aims at, not a standpoint anyone occupies. And the method has limits built in: "Realism underlies the claims of objectivity and detachment, but it supports them only up to a point." Where [Rorty](/positioning/persons/r/rorty/) dissolved the view from nowhere by rejecting the question, Nagel took it seriously and argued that the tension between subjective and objective cannot be resolved by choosing one side.
+**An illusion is an experience too.** [Daniel Dennett](/positioning/persons/d/dennett/), as Nagel understands him, calls consciousness an illusion. This cannot be, Nagel objected, since "every illusion is itself a conscious experience" ([2017](#nagel-2017)).
 
-**The last word.** Nagel extends the argument from consciousness to reason itself, in logic, science and ethics alike. [*The Last Word*](#nagel-1997) (1997) argues that reason has an authority "not merely personal, or societal, but universal". Its validity "is unconditional because it is necessarily employed in every purported challenge to itself": there are "some thoughts which we cannot get outside of". The title names the dispute — whether "the last word in philosophical disputes about the objectivity of any form of thought" lies with our language and practices, or with "unqualified thoughts about how things are". Nagel gives it to the second. He answers the reply that thought is always in someone's language: "the truth of solipsism is not shown by the fact that the language in which I describe the world is my language, and the truth of some other form of subjectivism is not shown by the fact that justification comes to an end at certain points at which there is natural agreement in judgments" (p. 34). And the reply that a correct thought must still be thought by someone: "If there were nonsubjective thoughts, someone would still have to think them. So the formula that simply notes this cannot be used to demonstrate that everything is based on our responses. A tautology with which all parties to a dispute must agree cannot show that one of them is right" (p. 35). His targets are a general tendency he calls subjectivism, found in [Hume](/positioning/persons/h/hume/), [Kant](/positioning/persons/k/kant/), [Wittgenstein](/positioning/persons/w/wittgenstein/) "on a common reading", [Quine](/positioning/persons/q/quine/), [Goodman](/positioning/persons/g/goodman/), [Putnam](/positioning/persons/p/putnam/), [Bernard Williams](/positioning/persons/w/williams-b/), and Rorty, whom he answers at length. The book ends: "If we think at all, we must think of ourselves, individually and collectively, as submitting to the order of reasons rather than creating it."
+**Panpsychism** is the view that the basic stuff of the world has something of mind in it. If mind cannot be derived from matter as physics describes it, and does not come from nothing, this view is hard to avoid, Nagel argued in [*Mortal Questions*](#nagel-1979) (1979).
 
-**Objectivity and intersubjectivity.** Nagel gives agreement a place, but downstream. "Because a centerless view of the world is one on which different persons can converge, there is a close connection between objectivity and intersubjectivity" ("[The Objective Self](#nagel-1983)"). Agreement is not what makes a view objective, since even what is most subjective can be agreed on ("[Subjective and Objective](#nagel-1979)", 1979); consensus is an effect of reasoning, not its ground: "where consensus is available, it arises from the convergence among different individuals, all reasoning to get at the truth" ([*The Last Word*](#nagel-1997)). Consensus alone is "the wrong kind of generality — since at its outer bounds it is statistical, not rational". In [*Mind and Cosmos*](#nagel-2012) the growth of objective thought "has become a collective cultural process as well", while an individual's correct reasoning stays correct "even independent of the community of thinkers to which he belongs". [*Mortal Questions*](#nagel-1979) (1979), where "Subjective and Objective" appears, collects essays on death, the absurd, moral luck, and the subjective.
+---
 
-**Teleological naturalism.** [*Mind and Cosmos*](#nagel-2012) — subtitled "Why the Materialist Neo-Darwinian Conception of Nature Is Almost Certainly False" — argues that nature has an inherent tendency toward the development of consciousness. Not design, not religion, but a teleology built into the natural order. The book was explosively controversial: materialists rejected the critique, creationists tried to claim him, fellow philosophers were divided. Nagel accepted none of the appropriations.
+## The view from nowhere
 
-**On artificial intelligence.** [*Mind and Cosmos*](#nagel-2012) already assumed "that the attribution of knowledge to a computer is a metaphor". In an interview with [Steven Levy](#levy-2026) for *Wired* (18 November 2026), Nagel called the readiness of some philosophers to take seriously whether language models are conscious "just ridiculous": it assumes "that the physical substrate is irrelevant", while consciousness more likely requires "something analogous to a nervous system", and "language by itself is not a natural manifestation of consciousness". He did not exclude conscious life forms physically very different from us, but judged it "premature" to think such a thing can now be made: "We know so little about how this happens, even in the human brain."
+**The view from nowhere** is Nagel's name for the view of the world as it is apart from any point of view. How can it be joined with the view of one person inside that world? This is the question of his book of the same name ([1986](#nagel-1986)). We step back from our own view and form a new one, in which we ourselves appear with our view. This can be done again and again. For Nagel it brings us closer to the truth, but what only one's own point of view shows is real too, and is lost on the way. The wholly objective view remains for him an ideal.
+
+**The objective self.** Each of us can look at the world as if from no place in it, and is then surprised to be just this one person in it. The part of us that can do this Nagel calls the *objective self* ([1986](#nagel-1986)).
+
+**The authority of reason.** That something is so only for us, or only in our culture, cannot be said of reason as a whole, Nagel argued in [*The Last Word*](#nagel-1997) (1997). Whoever tries to show it must use reason, and so take it to hold for everybody. People agree because something is objectively right, on his view, and it is not right because they agree.
+
+---
+
+## How to live
+
+**Moral luck** is the part that chance has in how we judge people. We think that people can be judged only for what they control, and yet we judge them for much that they do not. Two drivers are equally careless, and a child runs in front of one of them. Only that driver is blamed for a death. Nagel described this as a paradox in our idea of responsibility ([1979](#nagel-1979)). His paper answered one of the same name by [Bernard Williams](/positioning/persons/w/williams-b/) ([1976](#williams-1976)).
+
+**Altruism.** That something is good for another person can by itself be a reason for me to do it, Nagel argued in [*The Possibility of Altruism*](#nagel-1970) (1970). To see this one only has to see oneself as one person among others. Some reasons refer back to the person who acts, such as that something would help *my* friend (*agent-relative*). Others do not, such as that it would help somebody (*agent-neutral*). This distinction goes back to Nagel, and the names to Derek Parfit.
+
+**Death** is bad for the one who dies, whenever it comes, Nagel held, because to be alive and to experience is itself good ([1979](#nagel-1979)).
+
+**Global justice.** Justice in the full sense holds only among people who live under a common authority that makes laws for all of them, Nagel argued in [2005](#nagel-2005). Between states there are for him only weaker duties. More is told under [the one and the many](/positioning/subjects/p/political-philosophy/the-one-and-the-many/).
+
+---
+
+## Mind and Cosmos
+
+***Mind and Cosmos*** ([2012](#nagel-2012)) argues that the usual scientific picture of the world is incomplete. Modern physics began by leaving the mind out, Nagel holds, and so it cannot explain the mind. But evolution has produced the mind, and so, on his view, evolution must be more than a physical process. He also doubts that natural selection as we understand it can account for the mind. Perhaps there are laws of nature that lead towards life and mind (*teleological* laws). Nagel is an atheist, and does not think that a designer is the answer.
+
+---
+
+## Criticism
+
+**The doubt about natural selection rests largely on intuition**, objected [H. Allen Orr](#orr-2013) (2013) to *Mind and Cosmos*. Living things often become simpler in the course of evolution, he added, and this does not fit a direction towards mind.
 
 ---
 
 ## References
 
-- <span id="levy-2026"></span>**[Levy, Steven](https://en.wikipedia.org/wiki/Steven_Levy)** (2026). Interview with Thomas Nagel. *Wired*, 18 November 2026.
+- <span id="lewis-2026"></span>**Lewis, Rick** (2026). [Thomas Nagel](https://philosophynow.org/issues/177/Thomas_Nagel) (interview). *Philosophy Now* 177.
+- <span id="nagel-1970"></span>**Nagel, Thomas** (1970). [*The Possibility of Altruism*](https://doi.org/10.1515/9781400884490). Oxford: Clarendon Press (linked: the Princeton University Press edition).
 - <span id="nagel-1974"></span>**Nagel, Thomas** (1974). [What is it like to be a bat?](https://doi.org/10.2307/2183914) *Philosophical Review* 83(4): 435–450.
 - <span id="nagel-1979"></span>**Nagel, Thomas** (1979). *Mortal Questions*. Cambridge: Cambridge University Press (linked: [the Canto Classics edition](https://doi.org/10.1017/CBO9781107341050), 2012).
-- <span id="nagel-1983"></span>**Nagel, Thomas** (1983). The objective self. In Carl Ginet and Sydney Shoemaker (eds), *Knowledge and Mind: Philosophical Essays*, 211–232. New York: Oxford University Press.
 - <span id="nagel-1986"></span>**Nagel, Thomas** (1986). *The View from Nowhere*. New York: Oxford University Press.
 - <span id="nagel-1997"></span>**Nagel, Thomas** (1997). [*The Last Word*](https://doi.org/10.1093/0195149831.001.0001). New York: Oxford University Press.
+- <span id="nagel-2005"></span>**Nagel, Thomas** (2005). [The problem of global justice](https://doi.org/10.1111/j.1088-4963.2005.00027.x). *Philosophy & Public Affairs* 33(2): 113–147.
 - <span id="nagel-2012"></span>**Nagel, Thomas** (2012). [*Mind and Cosmos: Why the Materialist Neo-Darwinian Conception of Nature Is Almost Certainly False*](https://doi.org/10.1093/acprof:oso/9780199919758.001.0001). New York: Oxford University Press.
+- <span id="nagel-2017"></span>**Nagel, Thomas** (2017). [Is consciousness an illusion?](https://www.nybooks.com/articles/2017/03/09/is-consciousness-an-illusion-dennett-evolution/) *The New York Review of Books*, 9 March 2017.
 - <span id="orr-2013"></span>**[Orr, H. Allen](https://en.wikipedia.org/wiki/H._Allen_Orr)** (2013). [Awaiting a new Darwin](https://www.nybooks.com/articles/2013/02/07/awaiting-new-darwin/). *The New York Review of Books*, 7 February 2013.
+- <span id="williams-1976"></span>**[Williams, Bernard](/positioning/persons/w/williams-b/)** and Thomas Nagel (1976). [Moral luck](https://doi.org/10.1093/aristoteliansupp/50.1.115). *Proceedings of the Aristotelian Society*, Supplementary Volume 50: 115–152.
 
 ---
 
-See also: [Phenomenology](/positioning/subjects/p/phenomenology/)
+See also: [Phenomenology](/positioning/subjects/p/phenomenology/) · [Philosophy of science](/positioning/subjects/p/philosophy-of-science/)

@@ -74,7 +74,6 @@ The working list for `process/person-housekeeping.md`: who is next, and what is 
 | [Allan Gibbard (1942–)](/positioning/persons/g/gibbard/) | critics unnamed, twice (Schroeder? Dreier? unchecked) (closers 3) |
 | [Gilbert Harman (1938–2021)](/positioning/persons/h/harman/) | critics unnamed (Thomson 1996? unchecked) (closers 4) |
 | [Jesper Hoffmeyer (1942–2019)](/positioning/persons/h/hoffmeyer/) | critics unnamed; "his own answer" unsourced; Barbieri's objection missing (closers 4); the biologists' charge against biosemiotics needs a name (subject closers) |
-| [Philip Kitcher (1947–)](/positioning/persons/k/kitcher/) | challengers of *The Ethical Project* unnamed, no body entry; "turn the contemporary conception inside out" used on two pages, missing here (closers 5) |
 | [Susanne K. Langer (1895–1985)](/positioning/persons/l/langer/) | no critical reception left (Nagel 1943, Beardsley 1958, Kivy 1989 in the SEP); "unconsummated symbol" and levelling the hierarchy missing (closers 5) |
 | [Bruno Latour (1947–2022)](/positioning/persons/l/latour/) |  |
 | [Lynn Margulis (1938–2011)](/positioning/persons/m/margulis/) |  |

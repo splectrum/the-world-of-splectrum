@@ -1,46 +1,71 @@
 ---
 layout: default
-lastmod: 2026-06-24
+lastmod: 2026-12-24
 title: "Jakob von Uexküll (1864–1944)"
-description: "Jakob von Uexküll's Umwelt, the subjective world each organism builds from what carries meaning for it, his political writings, and biosemiotics."
-summary: 'A Baltic German biologist for whom each animal lives in its own *Umwelt*, a world of what carries meaning for it, in which perception and action close into a functional circle. Known for the tick''s world and the *Bedeutungslehre*; Thomas Sebeok reclaimed him for semiotics in the 1970s.'
+description: "Jakob von Uexküll: the Umwelt of each animal, the functional circle, the tick, signs and meaning in nature, his Plan against Darwin, and his politics."
+summary: 'Jakob von Uexküll was the Baltic German biologist who described how every animal lives in a world of its own, its *Umwelt*, made up of what it can perceive and what it can do. In the tick''s world there are only a smell, warmth and bare skin. What an animal perceives leads it to act, and its act changes what it perceives (*functional circle*). Nature follows a plan, he held, and he rejected Darwin. The study of signs in living nature (*biosemiotics*) builds on him. In 1933 he signed a vow of allegiance to Hitler.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > von Uexküll
 
 # Jakob von Uexküll (1864–1944)
 
-[Jakob Johann von Uexküll](https://en.wikipedia.org/wiki/Jakob_Johann_von_Uexküll), the Baltic German biologist of the *Umwelt*, was born a baron (*Freiherr*) in 1864 at Keblas Manor in the Governorate of Estonia, and died in Capri in 1944. He studied zoology at the Imperial University of Dorpat (Tartu) and did early experimental work on the physiology of marine invertebrates — muscle and nerve responses in sea urchins and related animals — before turning to theoretical biology. From 1924 he was at the University of Hamburg, where he founded the *Institut für Umweltforschung* (Institute for Environmental Research). He worked largely outside the mainstream of a biology then consolidating around Darwinian and mechanist explanation; his rejection of natural selection made him a marginal, even eccentric figure to his contemporaries, and his rehabilitation came later and from outside biology — in semiotics, where [Thomas A. Sebeok](/positioning/persons/s/sebeok/) reclaimed him in the 1970s as a neglected figure of the field's own history and made the *Umwelt* a foundation of biosemiotics, and in philosophy.
+{% include person-summary.html %}
+
+[Von Uexküll](https://en.wikipedia.org/wiki/Jakob_Johann_von_Uexk%C3%BCll) was born in 1864 on an estate in Estonia, into the Baltic German nobility. He studied zoology in Dorpat, now Tartu, and physiology in Heidelberg, and made experiments on frogs, squid and sea urchins. The First World War and the revolution cost him his property. From 1925 to 1940 he led an institute in Hamburg that he had founded for the study of *Umwelten*. He died on Capri in 1944.
 
 ---
 
-## Key concepts
+## The worlds of animals
 
-**Umwelt.** The organism's *surrounding-world* — not the objective environment (*Umgebung*) but the world as it appears to that creature, made up only of the things that matter to it. Each species, and in a sense each individual, lives in its own Umwelt; the worlds of the tick, the sea urchin, and the human do not coincide. Meaning, for Uexküll, is not added to a neutral world afterward — it is what an object *is* for the organism within its Umwelt. Meaning becomes a biological category rather than a human one. [*Umwelt und Innenwelt der Tiere*](#von-uexkull-1909) (1909) is the first statement of the Umwelt; [*Theoretische Biologie*](#von-uexkull-1920b) (1920) is his theoretical biology.
+**Umwelt** is the world in which an animal lives, made up only of what it can perceive and what it can do ([1909](#von-uexkull-1909)). It is not the same as the surroundings that we see around the animal (*Umgebung*). The worlds of a tick, a sea urchin and a human being differ, and strictly each single animal has its own. The word is older, but Uexküll gave it this sense.
 
-**The functional circle (*Funktionskreis*).** Perception and action form a closed loop. The receptor organs (*Merkorgane*) pick out perceptual cues, marking a *Merkwelt* (perceptual world); the effector organs (*Werkorgane*) act back on the carrier of those cues, a *Wirkwelt* (effector world). Object and organism lock together into a single unit of meaning — an account of feedback that anticipated cybernetic ideas by decades.
+**The animal as subject.** An animal is not a machine but a subject, Uexküll held in [*Theoretical Biology*](#von-uexkull-1920b) (1920). For [Immanuel Kant](/positioning/persons/k/kant/) the human mind gives experience its form. Uexküll extended this to every animal and its body: "All reality is subjective appearance."
 
-**The tick.** His best-known illustration. The tick, waiting on a stem, lives in a world of three signs: the butyric acid in mammalian sweat, which makes it drop; warmth at around 37°C, telling it it has landed on a host; and bare skin, which it searches out to bore in. A whole, sufficient world built from three cues — the Umwelt at its starkest.
+**The functional circle** (*Funktionskreis*). What an animal perceives leads it to act, and its act changes what it perceives. The world of its perceiving (*Merkwelt*) and the world of its acting (*Wirkwelt*) make up the Umwelt together. There are such circles for food, for enemies, for the other sex and for the medium in which the animal moves ([1920b](#von-uexkull-1920b)). Some have seen in this an early form of the idea of *feedback* ([Gottfried Schnödl and Florian Sprenger](#schnodl-2021)).
 
-**A theory of meaning (*Bedeutungslehre*).** In [*Bedeutungslehre*](#von-uexkull-1940) (1940), printed with the [*Foray*](#von-uexkull-1934) in later editions, Uexküll generalised the Umwelt into a doctrine of meaning: organism and world are tuned to each other like the two halves of a duet, and nature is composed as a meaningful whole — a "Plan." On this basis he rejected Darwinism, holding that natural selection could not account for the planful fit between creature and world. Later workers kept the Umwelt and the functional circle while setting the Plan aside, carrying sign-relations across the whole of the living world in the [biosemiotics](/positioning/subjects/b/biosemiotics/) that grew from his work.
+**The tick** is his best-known example ([*A Foray into the Worlds of Animals and Humans*](#von-uexkull-1934), 1934). In its world there are only three signs. It smells the sweat of a mammal, and lets itself fall. It feels warmth, and so has landed on an animal. It finds a place without hair, and there it bores in. Such a world is poor, he held, but just because of this the tick acts with certainty, and that is more important than riches.
 
 ---
 
-## The political writings
+## Meaning and signs
 
-Uexküll also turned his organicism on society. [*Staatsbiologie*](#von-uexkull-1920a) (1920) treated the state as a living body whose health required each part to keep its place — a conservative, anti-parliamentary organicism that later readers have found troubling. In the Nazi period he signed the 1933 *Confession of the German Professors to Adolf Hitler* and helped found the Committee for the Philosophy of Law within the Academy for German Law (1934), alongside Heidegger and Carl Schmitt. The record is mixed: he dedicated the 1934 [*Foray*](#von-uexkull-1934) to his Jewish colleague Otto Cohnheim and later voiced disapproval of Nazi antisemitism, yet earlier writing used the antisemitic trope of the "parasite." Recent scholarship ([Schnödl and Sprenger](#schnodl-2021), 2021) has documented the involvement more fully than mid-century accounts allowed.
+**The theory of meaning** (*Bedeutungslehre*, [1940](#von-uexkull-1940)). For an animal there are no neutral things, Uexküll held, but only things that mean something to it. Living things, he held, fit one another like the voices in a piece of music (*counterpoint*). The spider's web fits the fly, although the spider does not know the fly.
+
+**Signs in living nature.** Uexküll described what an animal perceives as signs. [Thomas Sebeok](/positioning/persons/s/sebeok/) made him known from the 1970s as a forerunner of *biosemiotics*, the study of signs in living nature ([1998](#sebeok-1998)). More is told under [biosemiotics](/positioning/subjects/b/biosemiotics/).
+
+**The Plan, against Darwin.** Nature follows a plan (*Planmäßigkeit*), Uexküll held. Every animal, on his view, fits its world perfectly, and so none is better adapted than another. For him natural selection could not explain this, and he rejected Darwinism.
+
+---
+
+## Politics
+
+**The state as an organism.** In *Staatsbiologie* ([1920a](#von-uexkull-1920a)) Uexküll described the state as a living body, in which everybody has to stay in their place. The book speaks of people of foreign race as "parasites", and says that the downfall of the European states is only a question of time. The edition of 1933 adds that for Germany Hitler had averted this danger ([Schnödl and Sprenger](#schnodl-2021)).
+
+**Under the Nazis.** In 1933 Uexküll signed the vow of allegiance of German professors to Hitler, and in the same year he wrote a letter against the dismissal of Jewish colleagues. In 1934 he took part in the first meetings of a committee for the philosophy of law, with [Martin Heidegger](/positioning/persons/h/heidegger/) and Carl Schmitt. The theory of the Umwelt and these politics cannot be separated, hold [Schnödl and Sprenger](#schnodl-2021) (2021), since in both everything has its right place.
+
+---
+
+## Criticism
+
+**Without history there is no adaptation.** Uexküll left out how animals have evolved, objected the zoologist Konrad Lorenz, who had learned much from him. Lorenz also objected that Uexküll shuts every animal up in a world of its own ([Carlo Brentari](#brentari-2009)).
+
+**There is one world and not many**, objected the ecological psychologists Martin Fultot and Michael Turvey in 2019. Animals live in one world, on their view. What a thing in it means for an animal depends on that animal, but is not made by it ([Tim Elmo Feiten](#feiten-2020)).
 
 ---
 
 ## References
 
+- <span id="brentari-2009"></span>**Brentari, Carlo** (2009). [Konrad Lorenz's epistemological criticism towards Jakob von Uexküll](https://doi.org/10.12697/SSS.2009.37.3-4.13). *Sign Systems Studies* 37(3/4): 637–660.
+- <span id="feiten-2020"></span>**Feiten, Tim Elmo** (2020). [Mind after Uexküll](https://doi.org/10.3389/fpsyg.2020.00480). *Frontiers in Psychology* 11.
 - <span id="schnodl-2021"></span>**Schnödl, Gottfried** and Florian Sprenger (2021). [*Uexkülls Umgebungen: Umweltlehre und rechtes Denken*](https://doi.org/10.14619/1921). Lüneburg: meson press. English: [*Uexküll's Surroundings: Umwelt Theory and Right-Wing Thought*](https://doi.org/10.14619/2010). Lüneburg: meson press, 2022.
+- <span id="sebeok-1998"></span>**[Sebeok, Thomas A.](/positioning/persons/s/sebeok/)** (1998). [The Estonian connection](https://web.archive.org/web/20070610011251/http://www.ut.ee/SOSE/sss/articles/sebeok_26.htm). *Sign Systems Studies* 26: 20–41.
 - <span id="von-uexkull-1909"></span>**von Uexküll, Jakob** (1909). [*Umwelt und Innenwelt der Tiere*](https://doi.org/10.5962/bhl.title.1150). Berlin: J. Springer.
-- <span id="von-uexkull-1920a"></span>**von Uexküll, Jakob** (1920). *Staatsbiologie*.
-- <span id="von-uexkull-1920b"></span>**von Uexküll, Jakob** (1920). *Theoretische Biologie* (linked: the [2nd edition](https://doi.org/10.1007/978-3-662-36634-9), Berlin: Springer, 1928).
+- <span id="von-uexkull-1920a"></span>**von Uexküll, Jakob** (1920a). *Staatsbiologie: Anatomie, Physiologie, Pathologie des Staates*. 2nd edition, Hamburg: Hanseatische Verlagsanstalt, 1933.
+- <span id="von-uexkull-1920b"></span>**von Uexküll, Jakob** (1920b). *Theoretische Biologie* (linked: the [2nd edition](https://doi.org/10.1007/978-3-662-36634-9), Berlin: Springer, 1928). English: [*Theoretical Biology*](https://archive.org/details/theoreticalbiolo00uexk), tr. Doris L. Mackinnon. New York: Harcourt, Brace, 1926.
 - <span id="von-uexkull-1934"></span>**von Uexküll, Jakob** and Georg Kriszat (1934). [*Streifzüge durch die Umwelten von Tieren und Menschen: Ein Bilderbuch unsichtbarer Welten*](https://doi.org/10.1007/978-3-642-98976-6). Berlin: Springer. English: *A Foray into the Worlds of Animals and Humans*, with *A Theory of Meaning*, tr. Joseph D. O'Neil. Minneapolis: University of Minnesota Press, 2010.
-- <span id="von-uexkull-1940"></span>**von Uexküll, Jakob** (1940). *Bedeutungslehre*.
+- <span id="von-uexkull-1940"></span>**von Uexküll, Jakob** (1940). *Bedeutungslehre*. Leipzig: Barth.
 
 ---
 
-See also: [Semiotics](/positioning/subjects/s/semiotics/) · [Cognition](/positioning/subjects/c/cognition/) · [Cognition as a Property of Life](/positioning/subjects/c/cognition/philosophy/biology/) · [Heidegger](/positioning/persons/h/heidegger/)
+See also: [Semiotics](/positioning/subjects/s/semiotics/) · [Cognition and biology](/positioning/subjects/c/cognition/philosophy/biology/) · [Ecological psychology](/positioning/subjects/e/ecological-psychology/)

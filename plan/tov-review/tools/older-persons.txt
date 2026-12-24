@@ -1,16 +1,4 @@
 # Older person pages still to rework, most linked first (page, number of linking pages, counted 2026-12-24). A finished page leaves this list.
-n/nagel 10
-t/turing 10
-v/von-uexkull 10
-a/albert 9
-a/alexander-s 9
-a/augustine 9
-a/austin-jl 9
-b/benjamin 9
-c/cassirer 9
-e/everett 9
-f/foucault 9
-k/kitcher 9
 k/kripke 9
 l/lamarck 9
 r/ryle 9

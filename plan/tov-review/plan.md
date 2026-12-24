@@ -2,13 +2,13 @@
 
 Jules, 2026-12-24. Every section is reviewed for tone of voice and form only, one section at a time, and every page that fails is rebuilt where possible. Why: in the rebuild rounds of 2026-12-23 source checks took the place of the tone-of-voice review and the pages drifted from the template. Results and recommendations: `report.md` beside this file. Finished steps leave this file.
 
-**Now:** persons. All of the 160 person pages rebuilt on 2026-12-23 are reworked, and so is Gould. Of the 217 older person pages the first forty-eight are done (batches 15 to 18); 169 remain, listed in `tools/older-persons.txt`, most linked first. Batch 18 is done. Jules, 2026-12-24: go on batch after batch until all persons are done, commit and push after each, no deploy.
+**Now:** persons. All of the 160 person pages rebuilt on 2026-12-23 are reworked, and so is Gould. Of the 217 older person pages the first sixty are done (batches 15 to 19); 157 remain, listed in `tools/older-persons.txt`, most linked first. Batch 19 is done. Jules, 2026-12-24: go on batch after batch until all persons are done, commit and push after each, no deploy.
 
-**Next, batch 19:** Nagel, Turing, von Uexküll, Albert, Alexander (Samuel), Augustine, Austin (J. L.), Benjamin, Cassirer, Everett, Foucault, Kitcher.
+**Next, batch 20:** Kripke, Lamarck, Ryle, Sapir, Smolin, Wilson, Zahavi, Arendt, Bennett, Boyd, Di Paolo, Godfrey-Smith. The pages are written and being checked; batch 21 is being prepared. **Read `work/status.md` first**: what is done, what is left, and where the drafts are.
 
 ## How a batch of person pages goes
 
-The page writing stays in the main conversation; agents (Opus) prepare and check. The tools and the briefs are in `tools/`; drafts, inbound files and frozen copies go in the session's scratch folder, one folder per batch.
+The page writing stays in the main conversation; agents (Opus) prepare and check. The tools and the briefs are in `tools/`; drafts, inbound files and frozen copies go in `work/`, one folder per batch, which stays out of the commits. `tools/place.sh` runs the three tools on a draft, `tools/rep.py` changes a draft, `tools/changed.py` lists the sentences changed since the frozen copy.
 
 1. `tools/inbound.py` writes for each person every passage on the site that leans on the page.
 2. Researchers, about three persons each, write `submissions/<name>-tov-notes.md` (`tools/briefs.md`, 1). The facts of the older pages were not checked before, so every statement kept is checked at a source.

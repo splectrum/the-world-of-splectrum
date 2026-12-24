@@ -118,6 +118,20 @@ What the reports agree on:
 - **Post of 2026-08-04** (James): not an instructor in the late 1870s, but assistant professor from 1876.
 - **Ring *Core values*** (Whitehead): "from an electron to God". For him an electron is itself a group of occasions; his own span is from God to "the most trivial puff of existence". And the other categories *presuppose* creativity; that it "generates" them is not his wording.
 
+**From batch 19 (older person pages, 2026-12-24).**
+
+- **Draft post of 2027-01-08** (Benjamin): "He places it outside time" is a reading. The text puts pure language at the messianic end of the languages' history and speaks of a distance from revelation.
+- **Seed, cognition** (von Uexküll): "as many worlds as kinds of subject". For him strictly one for each single animal (*Theoretical Biology*, p. 70).
+- **Post of 2026-12-01** (Nagel): "the standpoint Nagel himself says no one occupies" is not checked at the source.
+- **Ring *Core values*** (Nagel): "no objective description absorbs it" stands beside his own proposal of an objective phenomenology.
+- **Ring on the philosophy of art** (Cassirer): the forms "holding equal standing" is one side of a dispute; he also calls science the highest attainment.
+- **Seed *From arrow to historicity*** (Albert): the passage goes from Reichenbach's branch systems straight to Albert, who rejects them.
+- **Seed *The turn in science*** (Everett): "branching worlds" is DeWitt's word.
+- **Post of 2026-10-12** (emergence): "Chemistry was their confident example": Alexander's working case was the mind.
+- **Wider landscape, *Natural philosophy in evolution*** (Kitcher): "inside out" has no reference there; it is now on Kitcher's page.
+- **Person page Turing**: the conviction and the pardon take two of seven sentences of the life; an exception to *Ideas first*, your call.
+- Not opened: Nagel's *The View from Nowhere*, Uexküll's *Foray*, Austin's and Foucault's books, Benjamin's letters, Albert's books.
+
 ## Lessons of batch 1 for the next batches
 
 - Keep "he held", "he argued" where the page shows the point is disputed; the year in brackets is not enough.

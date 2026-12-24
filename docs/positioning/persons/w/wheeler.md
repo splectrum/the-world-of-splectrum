@@ -50,7 +50,7 @@ summary: 'John Archibald Wheeler was the American physicist who asked how much c
 
 **It from bit** is Wheeler's proposal that everything physical rests in the end on answers to yes-or-no questions ([1989](#wheeler-1989)). Every *it*, every particle and field and even space and time, has its existence from such answers, from *bits*. A photon, for instance, is known only by the click of a counter. Wheeler offered this as a hypothesis to work with. Many who work on quantum information see him as a grandfather of their field, Zurek writes, for the questions that he asked (quoted by [Thorne](#thorne-2019)).
 
-**Everett's thesis.** Wheeler was the adviser of Everett's thesis on quantum mechanics without *collapse*, the jump to a single result at a measurement. He insisted on the much shorter version that was defended ([Barrett](#barrett-2023)). His support for the work, and the meeting with Bohr that he arranged, are told on [Everett](/positioning/persons/e/everett/)'s page.
+**Everett's thesis.** Wheeler was the adviser of Everett's thesis on quantum mechanics without *collapse*, the jump to a single result at a measurement. He insisted on the much shorter version that was defended ([Barrett](#barrett-2023)). How Bohr received the work is told on [Everett](/positioning/persons/e/everett/)'s page.
 
 ---
 
