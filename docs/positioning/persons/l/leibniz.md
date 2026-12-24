@@ -1,85 +1,83 @@
 ---
 layout: default
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 title: "Gottfried Wilhelm Leibniz (1646–1716)"
-description: "Gottfried Wilhelm Leibniz, philosopher: space as the order of things, a town from many sides, nothing without a reason, the sea and the marble."
-summary: 'A rationalist philosopher and mathematician who co-invented calculus independently of Newton. Against Newton''s absolute space he held that space is the order of coexisting things; his metaphysics has monads, pre-established harmony and the principle of sufficient reason, and he dreamed of a universal characteristic.'
+description: "Gottfried Wilhelm Leibniz, German philosopher and mathematician: sufficient reason, monads, relational space, innate ideas, the calculus and its notation."
+summary: 'Gottfried Wilhelm Leibniz was the German philosopher and mathematician who, with Descartes and Spinoza, stands for rationalism: everything has a sufficient reason, and some knowledge has its ground in the mind itself. He built a metaphysics of simple substances, the monads, each of which mirrors the whole world from its own place, and a view of space as nothing but the order of things. He found the calculus independently of Newton and gave it the notation most used today. He also dreamed of a universal script that would turn reasoning into calculation, an idea later logicians took up.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Leibniz
 
 # Gottfried Wilhelm Leibniz (1646–1716)
 
-[Gottfried Wilhelm Leibniz](https://plato.stanford.edu/entries/leibniz/) was born in Leipzig in 1646, the son of a professor of moral philosophy. He studied there and in Altdorf and became a doctor of law in 1667. From 1672 to 1676 he was in Paris. There he learnt mathematics from Christiaan Huygens, built a machine that calculates, and began the work that led to his differential calculus. After this he served the dukes in Hanover for forty years, as librarian, historian and councillor. He wrote to more than 1,100 people. There is no single book in which one finds his philosophy. It is in letters and short papers. He died in Hanover in 1716.
+{% include person-summary.html %}
+
+[Leibniz](https://plato.stanford.edu/entries/leibniz/) was born in Leipzig in 1646 and became a doctor of law in 1667. In Paris from 1672 to 1676 he learnt mathematics from Christiaan Huygens and built a calculating machine. After that he served the dukes in Hanover for forty years as librarian, historian and councillor. He never set out his philosophy in a single book; it is in short papers and in letters to more than 1,100 people. He died in Hanover in 1716.
 
 ---
 
-## What is space?
+## Metaphysics
 
-For [Isaac Newton](/positioning/persons/n/newton/) space is something in itself. It would be there even if nothing were in it. In the last two years of his life Leibniz argued about this in letters with Samuel Clarke, who defended Newton ([1717](#clarke-1717)). Space, he says, is "an Order of Coexistences, as Time is an Order of Successions". That is to say, there are things, and they lie in a certain way beside one another. This order is space. Take the things away, and nothing is left but the possibility of placing things.
+**The principle of sufficient reason.** Nothing is so without a reason why it is so and not otherwise, even if we mostly cannot know it ([*Monadology*](#leibniz-1898), §32). Much else in Leibniz follows from this. One consequence is the *identity of indiscernibles*: no two things can be alike in everything and differ only in number, for there would be no reason for the one to be here and the other there ([Look](#look-2013)).
 
-He gives a reason. Suppose space were something in itself. Then one place in it would be like every other. Why then did God put the world here and not a little further on? Why did he not turn it round, so that east is where west is now? For this there could be no reason. But nothing happens without a reason. If space is only the order of things, the question falls away. The one world and the other would not differ at all. They would be one and the same. It is the same if one asks why the world was not made a year sooner.
+**Monads.** Whatever is composed must consist of something simple. Leibniz calls the simple substances *monads* ([*Monadology*](#leibniz-1898), 1714). They have no parts, shape or size; what they do is perceive, and pass from one perception to the next. Nothing enters them from outside (they "have no windows", §7), and yet each mirrors the whole world from its own point of view, as the same town looks different from different sides (§57). That perceiving cannot be explained by a mechanism he argues with the image of a mill: inside a thinking machine as large as a mill one would find parts pushing one another, and nothing that explains a perception ([§17](#leibniz-1890b)).
 
-**Two leaves.** If two things do not differ in anything, they are not two. In the garden of Herrenhausen a gentleman thought that he could find two leaves that were quite alike. The princess challenged him to do it. He ran about for a long time and looked, but in vain.
+**Pre-established harmony.** Created substances do not act on one another. God made each to unfold by its own law, in step with all the others. Body and mind agree in this way, like two clocks so well made that they always show the same time ([1696](#leibniz-1898)).
 
-**The family tree.** How do people come to believe in a space that is there by itself? They see that things change their places. So they think of the places as something that remains. A family tree also has places, and everybody in the family has his own. These places say something true, but they are only thought. It is similar with two lines, of which one is longer. One can say of the first that it is longer, or of the second that it is shorter. But what holds between the two is in neither. It is "a mere Ideal Thing", he says, though it is useful to think it.
-
----
-
-## A town from many sides
-
-If one divides a body, one gets parts that can be divided again, and so on without end. What then is really there? It must be something that has no parts. Leibniz calls it a *monad* ([*Monadology*](#leibniz-1898), §1). It has no shape and no size. What it does is to perceive, and to pass from one perception to the next. Nothing comes in from outside: the monads "have no windows" (§7).
-
-All the same the whole world is in each of them. Each mirrors it from where it stands. "As the same town, looked at from various sides, appears quite different", so it seems as if there were as many worlds as there are monads. But it is one world, seen each time from another point (§57).
-
-**The two clocks.** If nothing gets in, why do I feel a pain when I am pricked? How do body and soul agree? Leibniz thinks of two clocks that always show the same time. Perhaps the one drives the other. Or somebody stands beside them and keeps putting them right. Or both have been made so well that they go together of themselves. This last is how it is. God has made each thing so that it only follows its own course, and yet fits all the others ([1696](#leibniz-1898)).
-
-**The mill.** Can one explain by a mechanism that something perceives? Suppose there were a machine that thinks and feels, and it were as large as a mill, so that one could go in. Inside one would find parts that push one another, and never anything that explains a perception ([§17](#leibniz-1890b)).
+**Possible worlds, and the best.** A possible world is a set of things that can exist together. There are infinitely many, and that this one exists must have a reason: God chose the best. This is his answer to the question why there is evil ([*Theodicy*](#leibniz-1710), 1710). Modern logic took up the idea of possible worlds to explain necessity, in [Rudolf Carnap](/positioning/persons/c/carnap/) and [Saul Kripke](/positioning/persons/k/kripke/) ([Look](#look-2013b); [Ballarin](#ballarin-2021)).
 
 ---
 
-## Nothing without a reason
+## Space and time
 
-No fact is real and no sentence is true without there being a reason why it is so and not otherwise, though mostly we cannot know it ([*Monadology*](#leibniz-1898), §32). For God it is different. When he thinks of Alexander, he sees everything in the concept of him, also that he will conquer Darius and Porus ([*Discourse on Metaphysics*](#leibniz-1902), 1686, §8).
-
-There are infinitely many worlds that would have been possible. That this one exists must have a reason too. God has chosen the best of them ([*Theodicy*](#leibniz-1710), 1710).
+**Relational space.** For [Isaac Newton](/positioning/persons/n/newton/) space exists in itself, with or without things in it. Leibniz held against this, in letters to Newton's defender Samuel Clarke ([1717](#clarke-1717)), that space is "an Order of Coexistences, as Time is an Order of Successions". It is the way things lie beside one another, and without things there is no space, only the possibility of placing them. His argument is the principle of sufficient reason. If space were something in itself, every place in it would be like every other, and there could be no reason why the world is here and not a little further on. Clarke answered that motion has real effects: if the world turned round, its parts would be driven outwards. Until the twentieth century no one offered a rival theory that did without absolute space ([Huggett and others](#huggett-2021)).
 
 ---
 
-## The sea and the marble
+## Knowledge
 
-[John Locke](/positioning/persons/l/locke/) had written that the mind is at first an empty sheet of paper. Everything on it comes from experience. Leibniz answered him with a [whole book](#leibniz-1896). He would rather compare the mind to a block of marble with veins in it. If they already run in the shape of a Hercules, then Hercules is in a way in the stone. But one must still work to bring him out. Nothing is in the understanding that was not in the senses before, says an old sentence. Leibniz adds: except the understanding itself.
+**Innate ideas.** [John Locke](/positioning/persons/l/locke/) had compared the mind to white paper on which experience writes. Leibniz replied with the [*New Essays*](#leibniz-1896), written in 1704 and printed in 1765. The mind is rather like a block of marble whose veins already trace a figure, though work is needed to bring it out. Nothing is in the understanding that was not first in the senses, except the understanding itself. The debate goes on under [nativism](/positioning/subjects/n/nativism/).
 
-And there is much in us that we do not notice. We hear the sea roar. So we must also hear each single wave, if only a little, for a hundred thousand times nothing would not be something.
+**Small perceptions** (*petites perceptions*). The mind perceives much more than it notices. We hear the sea roar, and so we must in some way hear each single wave, although we are not aware of it ([*New Essays*](#leibniz-1896)).
 
----
-
-## Let us calculate
-
-All his life he thought of a language in which thinking would be like reckoning. For each simple concept there is to be a sign, and from these one puts the others together. A mistake in thinking would then be noticed like a mistake in a sum. If two people quarrel, they need only take a pen in hand and say to each other: let us calculate ([Gerhardt VII 200](#leibniz-1890); [Volker Peckhaus](#peckhaus-2024) tells how this worked on later).
+**Clear and confused knowledge.** Knowledge is *clear* if I can recognise the thing, and *confused* if I cannot say by which marks I do so. Painters judge a work well, yet can often say only that something is missing. Through Christian Wolff this distinction reached [Alexander Baumgarten](/positioning/persons/b/baumgarten/), who built aesthetics on it ([Guyer](#guyer-2026)).
 
 ---
 
-## Critics
+## Mathematics and logic
 
-**What if the world suddenly stopped?** Then one would feel it, wrote [Clarke](#clarke-1717). But if space is only an order, nothing has changed. Leibniz granted that there is a difference between what truly moves and what only changes its place among the others. What truly moves has the cause of the motion in itself. Clarke replied: is not the thing given up with this? And if the world as a whole turned round, its parts would be driven outwards. Leibniz died before he could answer.
+**The calculus.** Leibniz and Newton found the calculus independently: Newton first, Leibniz first in print, in 1684 ([Look](#look-2013)). The signs most used today are Leibniz's, the *d* of *dx* and the long ∫ of the integral. He studied carefully how to choose such signs ([Cajori](#cajori-1928)), and the history is told under [Domain-specific languages](/positioning/subjects/d/domain-specific-languages/the-pattern-beyond-software/).
 
-**The *longer* cannot be got rid of.** L is longer than M. [Bertrand Russell](/positioning/persons/r/russell/) takes up this example ([1903](#russell-1903)). One can try to turn it into something that belongs to L alone. But then one has to say: L has the property of being longer than M. And there is M again. So there really are relations between things, and one cannot dissolve them into properties of single things.
+**The universal characteristic** (*characteristica universalis*). All his life he planned a script in which every simple concept has its sign, and complex ones are put together from these. Arithmetic and geometry were the model, since there an error in thought shows as an error in calculation. Two people who disagree could then take up their pens and say: let us calculate ([Gerhardt VII 200](#leibniz-1890)). The plan was never carried out, but it was a point of reference for [Gottlob Frege](/positioning/persons/f/frege/) and the logic of the nineteenth century ([Peckhaus](#peckhaus-2024)).
+
+---
+
+## China
+
+The preface of the [*Novissima Sinica*](#leibniz-1699) (1697, second edition 1699) sets Europe and China side by side as the two high cultures of the world. Europe leads in logic and mathematics, China in ethics and politics, and he proposed that the Chinese send missionaries to Europe to teach natural theology. How European philosophers of the time read China is told under [Reading other traditions](/positioning/subjects/m/metaphilosophy/western/reading-other-traditions/open-interest/).
+
+---
+
+## Criticism
+
+[Bertrand Russell](/positioning/persons/r/russell/) ([1903](#russell-1903)) attacked the view, which he found in Leibniz, that a relation between two things can be resolved into properties of each. If *L* is longer than *M*, one can try to make this a property of *L* alone; but the property is that of being longer than *M*, and *M* is there again. So relations between things are real, and cannot be dissolved into properties of single things.
 
 ---
 
 ## References
 
+- <span id="ballarin-2021"></span>**Ballarin, Roberta** (2021). [Modern origins of modal logic](https://plato.stanford.edu/entries/logic-modal-origins/). *Stanford Encyclopedia of Philosophy* (first published 16 November 2010; substantive revision 25 June 2021).
+- <span id="cajori-1928"></span>**[Cajori, Florian](https://en.wikipedia.org/wiki/Florian_Cajori)** (1928–29). *A History of Mathematical Notations*, [vol. 1](https://archive.org/details/b29980343_0001) and [vol. 2](https://archive.org/details/b29980343_0002). Chicago: Open Court.
 - <span id="clarke-1717"></span>**[Clarke, Samuel](https://en.wikipedia.org/wiki/Samuel_Clarke)** (ed.) (1717). [*A Collection of Papers, which Passed between the Late Learned Mr. Leibnitz, and Dr. Clarke, in the Years 1715 and 1716*](https://archive.org/details/b30520022). London: James Knapton.
+- <span id="guyer-2026"></span>**Guyer, Paul** (2026). [18th century German aesthetics](https://plato.stanford.edu/entries/aesthetics-18th-german/). *Stanford Encyclopedia of Philosophy* (first published 2007).
+- <span id="huggett-2021"></span>**Huggett, Nick**, Carl Hoefer and James Read (2021). [Absolute and relational space and motion: post-Newtonian theories](https://plato.stanford.edu/entries/spacetime-theories/). *Stanford Encyclopedia of Philosophy* (first published 2006).
+- <span id="leibniz-1699"></span>**Leibniz, Gottfried Wilhelm** (1699). [*Novissima Sinica historiam nostri temporis illustratura*](https://archive.org/details/bub_gb_l335fd0Ku6UC), 2nd edition. First edition 1697.
 - <span id="leibniz-1710"></span>**Leibniz, Gottfried Wilhelm** (1710). *Essais de théodicée*. Amsterdam. Quoted from [*Theodicy*](https://www.gutenberg.org/ebooks/17147), tr. E. M. Huggard.
 - <span id="leibniz-1890"></span>**Leibniz, Gottfried Wilhelm**. Fragment XIV of the preparatory papers on the general characteristic. In C. I. Gerhardt (ed.), [*Die philosophischen Schriften*, vol. 7](https://archive.org/details/11172348bsb). Berlin: Weidmann, 1890.
 - <span id="leibniz-1890b"></span>**Leibniz, Gottfried Wilhelm** (1890). [*The Philosophical Works of Leibnitz*](https://archive.org/details/philosophicalwor00leibuoft), tr. George Martin Duncan. New Haven: Tuttle, Morehouse & Taylor.
 - <span id="leibniz-1896"></span>**Leibniz, Gottfried Wilhelm** (1896). [*New Essays Concerning Human Understanding*](https://archive.org/details/newessaysconcern00leibuoft), tr. Alfred Gideon Langley. New York: Macmillan.
 - <span id="leibniz-1898"></span>**Leibniz, Gottfried Wilhelm** (1898). [*The Monadology and Other Philosophical Writings*](https://archive.org/details/themonadology00leibuoft), tr. Robert Latta. Oxford: Clarendon Press.
-- <span id="leibniz-1902"></span>**Leibniz, Gottfried Wilhelm** (1902). [*Discourse on Metaphysics, Correspondence with Arnauld, and Monadology*](https://archive.org/details/discourseonmetap00leibuoft), tr. George R. Montgomery. Chicago: Open Court.
+- <span id="look-2013"></span>**Look, Brandon C.** (2013). [Gottfried Wilhelm Leibniz](https://plato.stanford.edu/entries/leibniz/). *Stanford Encyclopedia of Philosophy* (first published 2007).
+- <span id="look-2013b"></span>**Look, Brandon C.** (2013). [Leibniz's modal metaphysics](https://plato.stanford.edu/entries/leibniz-modal/). *Stanford Encyclopedia of Philosophy* (first published 2008).
 - <span id="peckhaus-2024"></span>**Peckhaus, Volker** (2024). [Leibniz's influence on 19th century logic](https://plato.stanford.edu/entries/leibniz-logic-influence/). *Stanford Encyclopedia of Philosophy* (first published 4 September 2009; substantive revision 2 February 2024).
 - <span id="russell-1903"></span>**[Russell, Bertrand](/positioning/persons/r/russell/)** (1903). [*The Principles of Mathematics*](https://archive.org/details/principlesofmath01russ). Cambridge: Cambridge University Press.
-
----
-
-See also: [Newton](/positioning/persons/n/newton/) · [Locke](/positioning/persons/l/locke/)

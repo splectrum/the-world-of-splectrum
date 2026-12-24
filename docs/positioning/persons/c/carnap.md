@@ -1,64 +1,64 @@
 ---
 layout: default
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 title: "Rudolf Carnap (1891–1970)"
-description: "Rudolf Carnap, philosopher of the Vienna Circle: building the world, overcoming metaphysics, tolerance in logic, internal and external questions."
-summary: 'A German-American philosopher of logical empiricism and a member of the Vienna Circle. Known for *The Logical Structure of the World* (the *Aufbau*, 1928), the elimination of metaphysics, explication, the tolerance principle of *The Logical Syntax of Language* (1934), internal and external questions, and inductive logic.'
+description: "Rudolf Carnap, philosopher of the Vienna Circle: logical empiricism, verification and confirmation, the principle of tolerance, linguistic frameworks."
+summary: 'Rudolf Carnap was the German-American philosopher for whom the method of philosophy was the logical analysis of language. As a leading member of the Vienna Circle he came to stand for logical empiricism: knowledge of the world rests on experience, logic and mathematics are true by their form, and the sentences of metaphysics are neither true nor false but empty. He then came to think that no logic or language is the one right one. Whether to adopt a linguistic framework is a practical choice; only within it do questions of truth and existence have answers.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Carnap
 
 # Rudolf Carnap (1891–1970)
 
-[Rudolf Carnap](https://iep.utm.edu/carnap/), the philosopher of logical analysis in the Vienna Circle, was born in Ronsdorf, now part of Wuppertal, in 1891. He studied at Jena and Freiburg, heard [Gottlob Frege](/positioning/persons/f/frege/) lecture, and served at the front in the First World War. From 1926 he taught in Vienna, where he wrote the [manifesto of the Circle](#hahn-1929) (1929) with Hans Hahn and [Otto Neurath](/positioning/persons/n/neurath/). With [Hans Reichenbach](/positioning/persons/r/reichenbach/) he edited the journal *Erkenntnis*. He moved to Prague in 1931 and to the United States in 1935, where he taught at Chicago and then in Los Angeles. He died in Santa Monica in 1970 ([Hannes Leitgeb and André Carus](#leitgeb-2026); [Mauro Murzi](#murzi-iep)).
+{% include person-summary.html %}
+
+[Carnap](https://iep.utm.edu/carnap/) was born in Ronsdorf, now part of Wuppertal, in 1891. He studied at Jena and Freiburg and heard [Gottlob Frege](/positioning/persons/f/frege/) lecture. From 1926 he taught in Vienna, where he wrote the [manifesto of the Vienna Circle](#hahn-1929) (1929) with Hans Hahn and [Otto Neurath](/positioning/persons/n/neurath/), and with [Hans Reichenbach](/positioning/persons/r/reichenbach/) he edited the journal *Erkenntnis*. He moved to Prague in 1931 and to the United States in 1935, where he taught at Chicago and in Los Angeles. He died in 1970 ([Leitgeb and Carus](#leitgeb-2026)).
 
 ---
 
-## Building the world
+## Logical empiricism
 
-[*Der logische Aufbau der Welt*](#carnap-1928) (1928), the logical structure of the world, asks how far one can get with very little. It starts from whole moments of experience, and from one relation between them: that a present one is recalled as like an earlier one. Out of these Carnap sets out to define qualities, then things, then other minds, then culture. Each step is to be a definition, so that whatever is said of the higher can be traced down to the lower. This is one order among several. One could also begin with physical things.
+Carnap was a leading member of the movement known as *logical empiricism* or *logical positivism*. It held that knowledge of the world rests on experience, that logic and mathematics are true by their form, and that philosophy analyses the language of science ([Creath](#creath-2022)). Its place in the field is told under [philosophy of science](/positioning/subjects/p/philosophy-of-science/).
 
-Each of us starts from experience that no one else has. How can there be a science for all? Carnap's answer is that science states structure, and structure can be the same for everyone, however different the experiences are. For a long time the book was read as an attempt to reduce all knowledge to sense impressions. [Michael Friedman](#friedman-1999) (1999) reads it as a book about objectivity, with roots in the followers of [Kant](/positioning/persons/k/kant/).
+**The *Aufbau*.** [*Der logische Aufbau der Welt*](#carnap-1928) (1928), the logical structure of the world, asks how the concepts of science could be built up from very little: whole moments of experience, and one relation of remembered likeness between them. Out of these Carnap sets out to define qualities, then things, then other minds, then culture, each step by a definition. Everyone starts from experience that no one else has, and science can still be shared, because it states structure, and structure can be the same for all. The book was long read as an attempt to reduce knowledge to sense impressions. [Michael Friedman](#friedman-1999) (1999) reads it as a book about objectivity, with roots in the followers of [Kant](/positioning/persons/k/kant/).
 
----
-
-## Overcoming metaphysics
-
-**Sentences that say nothing.** "The Elimination of Metaphysics through Logical Analysis of Language" ([1932](#carnap-1932)) does not hold that metaphysics is false. It holds that its sentences are "entirely meaningless". This can come about in two ways. A word may have no criterion for its use, like the invented word "teavy" when nobody can say how to tell what is teavy. Or proper words may be put together in a way that logic forbids: "Caesar is a prime number". Grammar does not stop us, and so we are taken in. His example from philosophy is [Heidegger](/positioning/persons/h/heidegger/)'s [sentence](#heidegger-1929) "The Nothing itself nothings".
-
-What metaphysics does do is to express an attitude towards life. For this, he thought, art is the better means; metaphysicians are "musicians without musical ability". To philosophy he left "only a method: the method of logical analysis".
-
-**Confirming.** A scientific law speaks of all cases and can never be checked in all of them. Carnap had said so in 1926. Strict verification as the test of meaning, his interpreters write, was never held by him or by any other leading member of the Circle ([Leitgeb and Carus](#leitgeb-2026)). In ["Testability and meaning"](#carnap-1936) (1936–37) he speaks instead of the "gradually increasing *confirmation* of the law". In the end he gave up looking for a sharp boundary around what counts as philosophy ([1963](#carnap-1963)).
+**Physicalism.** In discussion with [Neurath](/positioning/persons/n/neurath/) Carnap came to hold, in 1931–32, that all of science can be stated in one language, that of physics. This is a thesis about language, not about what exists ([Leitgeb and Carus](#leitgeb-2026)). It covers psychology too: a sentence about someone's mind is to be translated into one about body and behaviour ([1932](#carnap-1932c)). With Carl Hempel's work this is known as *logical behaviourism* ([Hauser](#hauser-iep)), and is kept apart from the psychological movement under [behaviourism](/positioning/subjects/b/behaviourism/).
 
 ---
 
-## Choosing a language
+## Meaning and metaphysics
 
-**Tolerance.** In the early 1930s Carnap came to think that there is no one right logic. [*The Logical Syntax of Language*](#carnap-1934) (1934) puts it in a principle. "It is not our business to set up prohibitions, but to arrive at conventions." And: "In logic, there are no morals. Everyone is at liberty to build up his own logic, i.e., his own form of language, as he wishes" (quoted by [Leitgeb and Carus](#leitgeb-2026)). One has only to say clearly what the rules are.
+**The elimination, or overcoming, of metaphysics** (*Überwindung*). The essay of [1932](#carnap-1932) does not hold that metaphysics is false, but that its sentences are meaningless. Either a word in them has no criterion for its use, or proper words are put together in a way that logic forbids, as in "Caesar is a prime number". His example is [Martin Heidegger](/positioning/persons/h/heidegger/)'s "The Nothing itself nothings" ([1929](#heidegger-1929)). Metaphysics, he thought, expresses an attitude towards life, for which art is the better means. What is left for philosophy is "only a method: the method of logical analysis".
 
-**Making words exact.** Much of the work of philosophy and science he saw as *explication*: putting a new and exact concept in the place of an old and vague one. People say that something is warm; then that one thing is warmer than another; then how many degrees it has. Or biology redraws the word "fish", so that whales are no longer among them. The new concept has to stay close to the old, but may differ from it a good deal, and the question to ask of it is whether it serves ([Leitgeb and Carus](https://plato.stanford.edu/entries/carnap/methodology.html)).
-
-**Inside and outside.** ["Empiricism, semantics, and ontology"](#carnap-1950a) (1950) applies tolerance to the question of what there is. "Is there a white piece of paper on my desk?" is asked within our way of speaking about things, and one answers it by looking. "Is there a prime number greater than a hundred?" is asked within our way of speaking about numbers, and one answers it by proof. These are *internal* questions. Whether there really are things, or numbers, is asked from outside, and has no answer of this kind. It is "a practical question, a matter of a practical decision concerning the structure of our language". To accept a framework is not to say something true or false. The choice is "more or less expedient, fruitful, conducive to the aim for which the language is intended". The essay ends: "Let us be cautious in making assertions and critical in examining them, but tolerant in permitting linguistic forms."
+**Verification and confirmation.** Behind this stands the *verification principle* of the Vienna Circle: a statement about the world has meaning only if experience could count for or against it. Carnap never asked for conclusive verification, since a law of science speaks of all cases and cannot be checked in all of them. In ["Testability and meaning"](#carnap-1936) (1936–37) he put *confirmation*, which comes in degrees, in its place. Critics, [Hilary Putnam](/positioning/persons/p/putnam/) among them, objected that the principle fails its own test ([1981](#putnam-1981)). Carnap had taken up the charge in [1935](#carnap-1935), and offered the principle as a proposal for the language of science, not as a truth ([Creath](#creath-2022); [Uebel](#uebel-2024)).
 
 ---
 
-## Meaning, evidence, information
+## The choice of language
 
-**Meaning.** After [Alfred Tarski](/positioning/persons/t/tarski/)'s work on truth he turned from the form of languages to what their sentences mean. [*Meaning and Necessity*](#carnap-1947) (1947) works with complete descriptions of how things might be. A statement is necessary if it holds in every one of them. Later theories of possible worlds took a similar way.
+**The logic of science.** In [*The Logical Syntax of Language*](#carnap-1934) (1934) philosophy gives way to the logical analysis of the language of science. The book studies languages by their form alone, by the rules for making and transforming sentences. Mathematics took the word *functor* from it, as told under [Samuel Eilenberg](/positioning/persons/e/eilenberg/).
 
-**Evidence.** [*Logical Foundations of Probability*](#carnap-1950b) (1950) separates two things that go by one name. One is how often something happens. The other is how strongly the evidence supports a hypothesis. For the second Carnap looked for a logic, in which the degree of support can be worked out. In his first system a law about infinitely many cases always got the degree zero, whatever the evidence, and he measured instead the support for the next case.
+**The principle of tolerance.** There is, Carnap held, no one right logic. "In logic, there are no morals. Everyone is at liberty to build up his own logic, i.e., his own form of language, as he wishes" (quoted by [Leitgeb and Carus](#leitgeb-2026)), provided the rules are stated clearly. [Kurt Gödel](/positioning/persons/g/godel/) argued, in [drafts of the 1950s](#godel-1995b) printed in 1995, against the view that mathematics is only the syntax of a language. Whether this touches the principle of tolerance is disputed ([Leitgeb and Carus](#leitgeb-2026)).
 
-**Information.** With [Yehoshua Bar-Hillel](#carnap-1952) he outlined in 1952 a measure of what a sentence tells us: the less likely it is to be true, the more it says. A contradiction then says the most of all. They accepted this ([Sebastian Sequoiah-Grayson and Luciano Floridi](#sequoiah-grayson-2022)).
+**Linguistic frameworks: internal and external questions.** ["Empiricism, semantics, and ontology"](#carnap-1950a) (1950) applies tolerance to the question of what exists. A framework is a language with its rules. Whether there is a prime number greater than a hundred is an *internal* question: it is asked within the framework of numbers and answered by proof. Whether there really are numbers is an *external* question, asked from outside every framework, and it has no such answer. It can only be the practical question whether to adopt the framework, and the choice is more or less useful, not true or false. What later philosophers made of it is told under [the deflationary branch](/positioning/subjects/m/metaphysics/the-deflationary-branch/) of metaphysics and [Hilary Putnam](/positioning/persons/p/putnam/).
+
+**Explication.** Much of the work of philosophy and science consists in replacing a vague concept by an exact and more useful one: first *warm*, then *warmer than*, then degrees of temperature. The new concept stays close to the old, and the question to ask of it is not whether it is correct but whether it serves ([Leitgeb and Carus](#leitgeb-2026)).
 
 ---
 
-## Critics and replies
+## Semantics, evidence and information
 
-**Quine.** Much of Carnap's work uses a line between two kinds of truth: those that hold by the rules of a language and those that depend on the world. [W. V. O. Quine](/positioning/persons/q/quine/) denied that anyone had drawn it. "That there is such a distinction to be drawn at all is an unempirical dogma of empiricists" ([1951](#quine-1951)). Without it, Quine held, the division of internal from external questions falls too. Carnap answered that in a language we construct, the line is drawn by a rule that we lay down ([1952](#carnap-1952b)), and that in a natural language it can be looked for in how people speak ([1955](#carnap-1955)). Many now hold that the two were in part talking past each other ([Leitgeb and Carus](#leitgeb-2026)).
+**State-descriptions.** After [Alfred Tarski](/positioning/persons/t/tarski/)'s work on truth Carnap turned from the form of languages to meaning. [*Meaning and Necessity*](#carnap-1947) (1947) works with *state-descriptions*, each of which says of every simple sentence whether it or its negation holds: one full way the world could be. A sentence is necessary if it holds in all of them. He took the idea from [Ludwig Wittgenstein](/positioning/persons/w/wittgenstein/)'s *Tractatus*, and more distantly it goes back to the possible worlds of [Leibniz](/positioning/persons/l/leibniz/). It was a step towards the possible-worlds semantics of [Saul Kripke](/positioning/persons/k/kripke/).
 
-**Does the test pass its own test?** That a sentence has meaning only if it is a matter of logic or can be tested is itself neither, [Hilary Putnam](#putnam-1981) (1981) and others objected. Carnap put it forward, after 1934, as a proposal for the language of science, and not as a truth ([Thomas Uebel](#uebel-2024)).
+**Inductive logic.** [*Logical Foundations of Probability*](#carnap-1950b) (1950) separates two things called probability: how often something happens, and how strongly evidence supports a hypothesis. For the second Carnap looked for a logic in which the degree of support can be calculated. Putnam [proved](#putnam-1963b) (1963) a limit to it: whatever computable measure of support is chosen, there is a computable pattern that it will fail to learn.
 
-**Putnam on induction.** Putnam also [proved](#putnam-1963b) (1963) that no measure of support that can be computed is able to learn every pattern that can be computed. Carnap granted part of the point in the same volume.
+**Semantic information.** With [Yehoshua Bar-Hillel](#carnap-1952) (1952) he proposed that a sentence tells us more the less likely it is to be true. A contradiction then tells most of all, which they accepted. The measure is told under [Signals and codes](/positioning/subjects/l/language/information/signals-and-codes/).
+
+---
+
+## Quine's criticism
+
+Carnap's work rests on a line between two kinds of truth: *analytic* truths, which hold by the rules of a language, and *synthetic* ones, which depend on the world. [W. V. O. Quine](/positioning/persons/q/quine/) ([1951](#quine-1951)) denied that anyone had drawn such a line, and held that the division between internal and external questions falls with it. Carnap answered that in a constructed language the line is drawn by a rule that we lay down ([1952](#carnap-1952b)), and that in a natural one it can be looked for in how people speak ([1955](#carnap-1955)). Many now think that the two were in part talking past each other ([Leitgeb and Carus](#leitgeb-2026)).
 
 ---
 
@@ -66,7 +66,9 @@ What metaphysics does do is to express an attitude towards life. For this, he th
 
 - <span id="carnap-1928"></span>**Carnap, Rudolf** (1928). *Der logische Aufbau der Welt*. Berlin-Schlachtensee: Weltkreis-Verlag. English: *The Logical Structure of the World*, tr. Rolf A. George. Berkeley: University of California Press, 1967.
 - <span id="carnap-1932"></span>**Carnap, Rudolf** (1932). [Überwindung der Metaphysik durch logische Analyse der Sprache](https://doi.org/10.1007/BF02028153). *Erkenntnis* 2: 219–241. English: "The elimination of metaphysics through logical analysis of language", tr. Arthur Pap, in A. J. Ayer (ed.), *Logical Positivism*, 60–81. Glencoe, IL: Free Press, 1959.
+- <span id="carnap-1932c"></span>**Carnap, Rudolf** (1932). [Psychologie in physikalischer Sprache](https://doi.org/10.1007/BF01886414). *Erkenntnis* 3: 107–142.
 - <span id="carnap-1934"></span>**Carnap, Rudolf** (1934). *Logische Syntax der Sprache*. Vienna: Springer. English: [*The Logical Syntax of Language*](https://archive.org/details/logicalsyntaxofl0000carn). London: Kegan Paul, Trench, Trubner, 1937.
+- <span id="carnap-1935"></span>**Carnap, Rudolf** (1935). *Philosophy and Logical Syntax*. London: Kegan Paul, Trench, Trubner.
 - <span id="carnap-1936"></span>**Carnap, Rudolf** (1936–37). Testability and meaning. *Philosophy of Science* [3(4): 419–471](https://doi.org/10.1086/286432) and [4(1): 1–40](https://doi.org/10.1086/286443).
 - <span id="carnap-1947"></span>**Carnap, Rudolf** (1947). *Meaning and Necessity: A Study in Semantics and Modal Logic*. Chicago: University of Chicago Press.
 - <span id="carnap-1950a"></span>**Carnap, Rudolf** (1950). Empiricism, semantics, and ontology. *Revue Internationale de Philosophie* 4(11): 20–40.
@@ -74,18 +76,14 @@ What metaphysics does do is to express an attitude towards life. For this, he th
 - <span id="carnap-1952"></span>**Carnap, Rudolf** and [Yehoshua Bar-Hillel](https://en.wikipedia.org/wiki/Yehoshua_Bar-Hillel) (1952). [An outline of a theory of semantic information](https://dspace.mit.edu/handle/1721.1/4821). Technical Report 247, Research Laboratory of Electronics, Massachusetts Institute of Technology.
 - <span id="carnap-1952b"></span>**Carnap, Rudolf** (1952). [Meaning postulates](https://doi.org/10.1007/bf02350366). *Philosophical Studies* 3(5): 65–73.
 - <span id="carnap-1955"></span>**Carnap, Rudolf** (1955). [Meaning and synonymy in natural languages](https://doi.org/10.1007/bf02330951). *Philosophical Studies* 6(3): 33–47.
-- <span id="carnap-1963"></span>**Carnap, Rudolf** (1963). The philosopher replies. In Paul Arthur Schilpp (ed.), *The Philosophy of Rudolf Carnap*, 859–1013. La Salle, IL: Open Court.
+- <span id="creath-2022"></span>**Creath, Richard** (2022). [Logical empiricism](https://plato.stanford.edu/entries/logical-empiricism/). *Stanford Encyclopedia of Philosophy* (first published 2011).
 - <span id="friedman-1999"></span>**[Friedman, Michael](https://en.wikipedia.org/wiki/Michael_Friedman_%28philosopher%29)** (1999). [*Reconsidering Logical Positivism*](https://doi.org/10.1017/CBO9781139173193). Cambridge: Cambridge University Press.
+- <span id="godel-1995b"></span>**[Gödel, Kurt](/positioning/persons/g/godel/)** (1995). Is mathematics syntax of language? In [*Collected Works*, vol. III](https://doi.org/10.1093/oso/9780195072556.001.0001), 334–362. Written 1953–59. As reported in Leitgeb and Carus (2026).
 - <span id="hahn-1929"></span>**[Hahn, Hans](https://en.wikipedia.org/wiki/Hans_Hahn_%28mathematician%29)**, [Otto Neurath](/positioning/persons/n/neurath/) and Rudolf Carnap (1929). *Wissenschaftliche Weltauffassung: Der Wiener Kreis*. Vienna: Artur Wolf. English: "The scientific conception of the world: the Vienna Circle", in Otto Neurath, [*Empiricism and Sociology*](https://doi.org/10.1007/978-94-010-2525-6), ed. Marie Neurath and Robert S. Cohen, 299–318. Dordrecht: Reidel, 1973.
+- <span id="hauser-iep"></span>**Hauser, Larry** (no date). [Behaviorism](https://iep.utm.edu/behaviorism/). *Internet Encyclopedia of Philosophy*.
 - <span id="heidegger-1929"></span>**[Heidegger, Martin](/positioning/persons/h/heidegger/)** (1929). *Was ist Metaphysik?* Bonn: Friedrich Cohen.
 - <span id="leitgeb-2026"></span>**[Leitgeb, Hannes](https://en.wikipedia.org/wiki/Hannes_Leitgeb)** and André Carus (2026). [Rudolf Carnap](https://plato.stanford.edu/entries/carnap/). *Stanford Encyclopedia of Philosophy* (first published 24 February 2020; substantive revision 2 July 2026).
-- <span id="murzi-iep"></span>**Murzi, Mauro** (no date). [Rudolf Carnap](https://iep.utm.edu/carnap/). *Internet Encyclopedia of Philosophy*.
 - <span id="putnam-1963b"></span>**[Putnam, Hilary](/positioning/persons/p/putnam/)** (1963). ["Degree of confirmation" and inductive logic](https://doi.org/10.1017/cbo9780511625268.019). In Schilpp (ed.), *The Philosophy of Rudolf Carnap*, 761–784. Reprinted in *Mathematics, Matter and Method*, 270–292.
 - <span id="putnam-1981"></span>**[Putnam, Hilary](/positioning/persons/p/putnam/)** (1981). [*Reason, Truth and History*](https://doi.org/10.1017/CBO9780511625398). Cambridge: Cambridge University Press.
 - <span id="quine-1951"></span>**[Quine, W. V. O.](/positioning/persons/q/quine/)** (1951). [Two dogmas of empiricism](https://doi.org/10.2307/2181906). *Philosophical Review* 60(1): 20–43.
-- <span id="sequoiah-grayson-2022"></span>**Sequoiah-Grayson, Sebastian** and [Luciano Floridi](https://en.wikipedia.org/wiki/Luciano_Floridi) (2022). [Semantic conceptions of information](https://plato.stanford.edu/entries/information-semantic/). *Stanford Encyclopedia of Philosophy* (first published 5 October 2005; substantive revision 14 January 2022).
 - <span id="uebel-2024"></span>**[Uebel, Thomas](https://en.wikipedia.org/wiki/Thomas_Uebel)** (2024). [Vienna Circle](https://plato.stanford.edu/entries/vienna-circle/). *Stanford Encyclopedia of Philosophy* (first published 28 June 2006; substantive revision 7 May 2024).
-
----
-
-See also: [Philosophy of science](/positioning/subjects/p/philosophy-of-science/) · [The deflationary branch](/positioning/subjects/m/metaphysics/the-deflationary-branch/)

@@ -1,58 +1,60 @@
 ---
 layout: default
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 title: "B.F. Skinner (1904–1990)"
-description: "B. F. Skinner, American psychologist: behaviour shaped by its consequences, radical behaviourism, Verbal Behavior and Chomsky, and society."
-summary: 'A Harvard psychologist who built the experimental analysis of behaviour on operant conditioning, schedules of reinforcement and shaping, and the philosophy of radical behaviourism. He extended it to language in *Verbal Behavior* (1957) and to society in *Walden Two* (1948) and *Beyond Freedom and Dignity* (1971).'
+description: "B. F. Skinner, psychologist: operant conditioning, the three-term contingency, radical behaviourism, Verbal Behavior and Chomsky's review, and society."
+summary: 'B. F. Skinner was the American psychologist who explained behaviour by its consequences. What an animal or a person does becomes more or less frequent through what follows it, a process he called operant conditioning and studied in single animals under controlled conditions. His radical behaviourism includes thoughts and feelings: they are behaviour too, and no explanation of what we do. He extended the account to language in *Verbal Behavior* (1957), which Chomsky attacked, and to society in *Walden Two* (1948) and *Beyond Freedom and Dignity* (1971).'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Skinner
 
 # B.F. Skinner (1904–1990)
 
-[B. F. Skinner](https://www.bfskinner.org/archival-materials/biographical-information/), the American psychologist who explained behaviour by its consequences, was born in Susquehanna, Pennsylvania, in 1904. He wanted to be a writer, gave it up after a year, and came upon the works of [Pavlov](/positioning/persons/p/pavlov/) and [Watson](/positioning/persons/w/watson/) while he was working in a bookshop. He took his doctorate at Harvard in 1931, taught at Minnesota and Indiana, and was back at Harvard from 1948. During the Second World War he trained pigeons to steer missiles; the project was dropped before they were used. He died in 1990, on the day he finished his last article.
+{% include person-summary.html %}
+
+[Skinner](https://www.bfskinner.org/archival-materials/biographical-information/) was born in Susquehanna, Pennsylvania, in 1904. He gave up the plan to become a writer after a year, came upon the works of [Pavlov](/positioning/persons/p/pavlov/) and [Watson](/positioning/persons/w/watson/), and took his doctorate at Harvard in 1931. He taught at Minnesota and Indiana, and at Harvard from 1948. He died in 1990.
 
 ---
 
 ## Behaviour and its consequences
 
-**The operant.** A dog's mouth waters when food is shown; something comes first and draws the response out. But most of what animals and people do is not of this kind. A rat in a box presses a bar, and a pellet of food drops. From then on it presses more often. What counts is not what came before but what came after. Behaviour that works on the world in this way, and is changed by what the world gives back, Skinner called *operant*. A consequence that makes behaviour more frequent is a *reinforcement*, and the process is *operant conditioning*. The book is [*The Behavior of Organisms*](#skinner-1938) (1938). That what is followed by satisfaction is done again had been stated before him by Edward Thorndike, as he says himself.
+**Operant conditioning.** In the conditioning that Pavlov studied, called *respondent* or classical, a stimulus comes to draw out a response because it was paired with another. Most of what animals and people do is not of this kind. A rat in what is now called a *Skinner box* presses a bar, food drops, and from then on it presses more often: the behaviour is changed by what follows it. Skinner called such behaviour *operant* ([1938](#skinner-1938)). A consequence that makes behaviour more frequent is a *reinforcement*. It is positive when something is given and negative when something unpleasant is taken away; punishment does the reverse and is used to suppress behaviour ([1953](#skinner-1953)). That what is followed by satisfaction tends to be repeated had been stated before him by Edward Thorndike.
 
-**Schedules.** Food need not come each time. With Charles Ferster he studied what happens when it comes at every tenth press, or once a minute, or after a number of presses that nobody can foresee ([1957](#ferster-1957)). The last of these produces a very high rate of activity for little reward. It is, he remarked, how gambling machines are made.
+**The three-term contingency.** To describe a piece of behaviour one has to state three things: the occasion on which it occurs, the response itself, and its reinforcing consequences. A pigeon that is fed for stretching its neck only while a light is on soon does so mostly when the light is on. The light is a *discriminative stimulus*: it does not force the response, but marks the occasion on which it pays ([1953](#skinner-1953), p. 108; [1969](#skinner-1969)).
 
-**Shaping.** No pigeon bowls. But one can reward it for looking at the ball, then only for touching it, then only for a swipe in the right direction. Within minutes the ball was coming off the walls "as if the pigeon had been a champion squash player" (1958, quoted by [Sutton and Barto](#sutton-2018)). A form of behaviour that would never have come by itself is built up in small steps.
+**Shaping and schedules.** Behaviour that would never occur by itself can be built up in small steps, by rewarding whatever comes nearer to it; in this way Skinner and his colleagues taught a pigeon to bowl ([Sutton and Barto](#sutton-2018)). Nor need the reward come every time. With [Charles Ferster](#ferster-1957) (1957) he studied how the pattern of rewards governs the rate of behaviour. Reward after a number of responses that cannot be foreseen, a *variable-ratio schedule*, produces a very high rate for little reward, as in gambling.
 
-**Where it stops.** [Keller and Marian Breland](#breland-1961) (1961) trained animals for shows by these methods, and met a limit. A raccoon that had learnt to drop coins in a box began to rub them together and would not let go. Pigs rooted their coins along the ground. The training slid back towards what the species does to get its food. The Brelands called it *instinctive drift*.
+**The experimental analysis of behaviour.** His method was to follow how often a single animal responds under controlled conditions, and not to compare averages over groups. It became a field of its own, with techniques such as behaviour modification and programmed instruction, told under [behaviourism](/positioning/subjects/b/behaviourism/). [Keller and Marian Breland](#breland-1961) (1961), who trained animals for shows by its methods, met a limit: the training slid back towards what a species does by nature to get its food, which they called *instinctive drift*.
 
 ---
 
-## The inner and the outer
+## Radical behaviourism
 
-**Radical behaviourism.** Other behaviourists left thoughts and feelings out, because no one else can observe them. Skinner did not. His behaviourism "does not call these events unobservable, and it does not dismiss them as subjective" ([1974](#skinner-1974)). A toothache, he wrote, is as physical as a typewriter, though not public ([1945](#skinner-1945)). What he denied is that inner events explain what we do. "The objection to inner states is not that they do not exist, but that they are not relevant in a functional analysis" ([1953](#skinner-1953)). To say that someone drinks because of being thirsty leaves us asking why they are thirsty. An inner cause that is not itself explained only makes us stop asking. The causes that help are to be found in what has happened between the person and the world.
+**Private events.** The *methodological* behaviourism of Watson kept to what everyone can observe and left thoughts and feelings out of science. Skinner's *radical* behaviourism, set out in [*About Behaviorism*](#skinner-1974) (1974), takes them in. A toothache is as physical as a typewriter, though only one person has access to it ([1945](#skinner-1945)), and what happens within the skin is itself behaviour ([1969](#skinner-1969)). What he denied is that inner events explain what we do. To say that people drink because they are thirsty leaves open why they are thirsty, and the answer lies in their history with their surroundings ([1953](#skinner-1953)). [George Graham](#graham-2023) (2023) notes that he says little about how inner behaviour could be described in the same terms as public behaviour.
 
-[George Graham](#graham-2023) (2023) notes that Skinner does not say much about how inner behaviour could be described in the same way as behaviour that everyone can see.
-
-**Selection.** ["Selection by consequences"](#skinner-1981) (1981) puts this into a larger picture. A trait spreads in a species because it has helped survival. A response becomes frequent in one animal because of what followed it. A custom spreads because it helped the group that kept it. At all three levels something varies, and the consequences choose. What a person does is the product of all three together. Biology, psychology and anthropology would then study one kind of cause at three speeds.
+**Selection by consequences.** An [article of 1981](#skinner-1981) sets this in a larger picture. A trait spreads in a species because it helped survival; a response becomes frequent in one individual because of what followed it; a custom spreads because it helped the group that kept it. At each of the three levels something varies and the consequences select, and what a person does is the product of all three.
 
 ---
 
 ## Language
 
-***Verbal Behavior*.** A thirsty child says "water" and is given water. It says "water" at the sight of a lake, and is told that it is right. It says "water" after its mother. The word is the same, and for Skinner these are three different things, because different circumstances bring them about. He called them a *mand*, a *tact* and an *echoic*. [*Verbal Behavior*](#skinner-1957) (1957) tries to account in this way for all that people say, without a store of meanings in the head.
+***Verbal Behavior*.** The book of [1957](#skinner-1957) treats speech as behaviour like any other, without a store of meanings in the head. The same word can be different behaviour, because different circumstances bring it about: "water" as a request, as the naming of a lake, or as the repetition of what someone else has said. Skinner called these a *mand*, a *tact* and an *echoic*.
 
-**Chomsky's review.** [Noam Chomsky](#chomsky-1959) (1959) granted that "stimulus" and "reinforcement" mean something exact in the laboratory. Applied to speech, he argued, they are the same words with little of the meaning left. Someone looks at a painting and says "Dutch". Skinner says that this response is under the control of properties of the painting. But the person could have said "clashes with the wallpaper". The property is then found by looking at what was said, and nothing has been predicted. Nor do children need the careful teaching that Skinner's account asks for: the child of immigrants picks up the language in the street.
-
-The book, [Kenneth MacCorquodale](#maccorquodale-1970) answered (1970), offers a hypothesis, and that it has not been tested does not make it wrong. Why should speech obey other laws than the rest of behaviour, "as if somehow nature maintains two sets of natural laws"? [David Palmer](#palmer-2006) (2006), who defends Skinner, allows that Chomsky had a real question: whether terms made for a lever and a pellet keep their sense when they are carried so far.
+**Chomsky's review.** [Noam Chomsky](/positioning/persons/c/chomsky/) ([1959](#chomsky-1959)) argued that "stimulus" and "reinforcement", exact in the laboratory, lose their meaning when they are applied to speech. Someone who looks at a painting and says "Dutch" is said to respond to some property of it; but which property is known only after hearing what was said, so nothing has been predicted. And the account cannot explain how we understand sentences we have never heard, or how all normal children acquire a grammar so quickly. The review became a landmark in the turn to [cognitive science](/positioning/subjects/c/cognition/cognitive-science/). [Kenneth MacCorquodale](#maccorquodale-1970) (1970) answered for Skinner that the book offers a hypothesis, which is not wrong because it has not been tested, and that nothing shows speech to obey other laws than the rest of behaviour. [David Palmer](#palmer-2006) (2006), who also defends Skinner, allows that Chomsky had a real question: whether terms made for the laboratory keep their sense when they are carried so far.
 
 ---
 
 ## Society
 
-**Arranging the world.** If behaviour depends on its surroundings, one can change it by changing them, and both credit and blame pass to the surroundings ([1971](#skinner-1971)). In school the pupils got their answers back only when the whole page was done, and Skinner built *teaching machines* that answered after every step. [*Walden Two*](#skinner-1948) (1948), a novel, describes a community of about a thousand people planned in this way. The community of Twin Oaks in Virginia began from it, and has moved away from it since. Graham finds that the novel gives only the haziest picture of daily life there, and says little on how conflicts are settled.
+**Teaching machines and *Walden Two*.** If behaviour depends on its surroundings, it can be changed by changing them. Skinner built *teaching machines*, which divide the material into small steps and show the pupil at once whether each answer is right. The novel [*Walden Two*](#skinner-1948) (1948) describes a community planned on such lines.
 
-[*Beyond Freedom and Dignity*](#skinner-1971) (1971) draws a further consequence. We praise people for what we cannot explain in them. The more is known about the surroundings, the less is left for the free inner person to have done. Who then controls the controllers? One should not look at the person who controls, he answered, but at the arrangements under which that person acts.
+**Beyond freedom and dignity.** People are praised, Skinner argues, for what cannot be explained in them. The more is known about the causes of behaviour, the less is left for *autonomous man*, the free inner person credited with the rest ([1971](#skinner-1971)). Skinner concluded that a society should give up the idea and design its surroundings with care. The book was condemned as a denial of freedom and a step towards totalitarian control, and praised as a science of society. [Chomsky](#chomsky-1971) (1971) made a different objection: its claims are empty as science, so that nothing about freedom follows from them.
 
-**Machines that learn.** Computer programs that learn by reward belong to *reinforcement learning*. [Richard Sutton and Andrew Barto](#sutton-2018) (2018), who shaped the field, take the main idea back to Thorndike, and count Skinner among those who carried it on.
+---
+
+## Influence on machine learning
+
+**Reinforcement learning.** This is the field of computer programs that learn from reward. [Richard Sutton and Andrew Barto](#sutton-2018) (2018), who shaped the field, trace its main idea to Thorndike and count Skinner among those who carried it on.
 
 ---
 
@@ -60,6 +62,7 @@ The book, [Kenneth MacCorquodale](#maccorquodale-1970) answered (1970), offers a
 
 - <span id="breland-1961"></span>**Breland, Keller** and [Marian Breland](https://en.wikipedia.org/wiki/Marian_Breland_Bailey) (1961). [The misbehavior of organisms](https://doi.org/10.1037/h0040090). *American Psychologist* 16(11): 681–684. [Full text](https://psychclassics.yorku.ca/Breland/misbehavior.htm).
 - <span id="chomsky-1959"></span>**[Chomsky, Noam](/positioning/persons/c/chomsky/)** (1959). [Review of B. F. Skinner, *Verbal Behavior*](https://doi.org/10.2307/411334). *Language* 35(1): 26–58.
+- <span id="chomsky-1971"></span>**[Chomsky, Noam](/positioning/persons/c/chomsky/)** (1971). [The case against B. F. Skinner](https://chomsky.info/19711230/). *The New York Review of Books*, 30 December 1971.
 - <span id="ferster-1957"></span>**[Ferster, Charles B.](https://en.wikipedia.org/wiki/Charles_Ferster)** and B. F. Skinner (1957). *Schedules of Reinforcement*. New York: Appleton-Century-Crofts.
 - <span id="graham-2023"></span>**Graham, George** (2023). [Behaviorism](https://plato.stanford.edu/entries/behaviorism/). *Stanford Encyclopedia of Philosophy* (first published 26 May 2000; substantive revision 13 January 2023).
 - <span id="maccorquodale-1970"></span>**[MacCorquodale, Kenneth](https://en.wikipedia.org/wiki/Kenneth_MacCorquodale)** (1970). [On Chomsky's review of Skinner's *Verbal Behavior*](https://doi.org/10.1901/jeab.1970.13-83). *Journal of the Experimental Analysis of Behavior* 13(1): 83–99.
@@ -67,13 +70,10 @@ The book, [Kenneth MacCorquodale](#maccorquodale-1970) answered (1970), offers a
 - <span id="skinner-1938"></span>**Skinner, B. F.** (1938). *The Behavior of Organisms: An Experimental Analysis*. New York: D. Appleton-Century.
 - <span id="skinner-1945"></span>**Skinner, B. F.** (1945). [The operational analysis of psychological terms](https://doi.org/10.1037/h0062535). *Psychological Review* 52: 270–277.
 - <span id="skinner-1948"></span>**Skinner, B. F.** (1948). *Walden Two*. New York: Macmillan.
-- <span id="skinner-1953"></span>**Skinner, B. F.** (1953). *Science and Human Behavior*. New York: Macmillan.
+- <span id="skinner-1953"></span>**Skinner, B. F.** (1953). [*Science and Human Behavior*](https://www.bfskinner.org/wp-content/uploads/2014/02/ScienceHumanBehavior.pdf). New York: Macmillan.
 - <span id="skinner-1957"></span>**Skinner, B. F.** (1957). *Verbal Behavior*. New York: Appleton-Century-Crofts.
+- <span id="skinner-1969"></span>**Skinner, B. F.** (1969). [*Contingencies of Reinforcement: A Theoretical Analysis*](https://www.bfskinner.org/wp-content/uploads/2014/07/CoR.pdf). New York: Appleton-Century-Crofts.
 - <span id="skinner-1971"></span>**Skinner, B. F.** (1971). *Beyond Freedom and Dignity*. New York: Knopf.
 - <span id="skinner-1974"></span>**Skinner, B. F.** (1974). *About Behaviorism*. New York: Knopf.
 - <span id="skinner-1981"></span>**Skinner, B. F.** (1981). [Selection by consequences](https://doi.org/10.1126/science.7244649). *Science* 213(4507): 501–504.
 - <span id="sutton-2018"></span>**[Sutton, Richard S.](https://en.wikipedia.org/wiki/Richard_S._Sutton)** and [Andrew G. Barto](https://en.wikipedia.org/wiki/Andrew_Barto) (2018). [*Reinforcement Learning: An Introduction*](http://incompleteideas.net/book/RLbook2020.pdf), 2nd ed. Cambridge, MA: MIT Press.
-
----
-
-See also: [Behaviourism](/positioning/subjects/b/behaviourism/)

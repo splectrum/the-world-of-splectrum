@@ -48,3 +48,18 @@ What the reports agree on:
 |---|---|---|---|
 | Epistemology | rewrite | positions told but not named; riddle headings; addressed to "you" | justified true belief, scepticism, foundationalism, coherentism, internalism, testimony, contextualism, fallibilism, situated knowledges, division of cognitive labour |
 | Mutualism, social and economic | rewrite | never says what mutualism is; headings hide the strands | anarchism, First International and Bakunin, individualist anarchism, Spooner, mutual credit, Owen, the Rochdale principles, labour theory of value, solidarity economy, Sahlins |
+
+## Points for Jules from the rework
+
+- **Post *The box, the basement and the factory setting*** (2026-09-12): "[Watson] and [Skinner] made a virtue of the closure" fits Watson; Skinner counted private events as behaviour. And "correction is rare and ignored" is given as part of Chomsky's argument of 1959, but was not found in the review.
+- **Ring *Core values***: gives Bakhtin's outsideness under privacy; the sources stress what others see of me and I cannot.
+- **Ring *Dialogism, pragmatism, deconstruction, cybernetics***: uses *heteroglossia* for the voices in one utterance; the usual term for that is double-voiced discourse, and heteroglossia is the many social languages within one language.
+- **Post of 2026-04-06**: that Frege "shifted the structuring from the mind to language" is one reading of him.
+
+## Lessons of batch 1 for the next batches
+
+- Keep "he held", "he argued" where the page shows the point is disputed; the year in brackets is not enough.
+- Give the technical name beside the plain statement; do not replace it.
+- State the idea before the example.
+- Firm short phrases ("founded", "first", "still the standard", "shows") are where the overclaims were.
+- When a linking page is reworded, check that the page it points to holds the point.

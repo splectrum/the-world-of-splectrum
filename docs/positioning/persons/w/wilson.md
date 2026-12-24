@@ -46,7 +46,7 @@ The response was immediate and polarising. [Lewontin, Gould, and other members o
 
 ## The group selection turn
 
-In his late career, Wilson reversed his position on the units of selection. [*The Social Conquest of Earth*](#wilson-2012) (2012) and a 2010 *Nature* paper (with [Martin Nowak and Corina Tarnita](#nowak-2010)) argued that inclusive fitness theory is mathematically flawed and that group selection — selection acting on groups of organisms, favouring groups whose members cooperate — is the correct framework for understanding the evolution of eusociality and human social behaviour.
+In his late career, Wilson reversed his position on the units of selection. A 2010 *Nature* paper (with [Martin Nowak and Corina Tarnita](#nowak-2010)) argued that inclusive fitness theory is limited and that standard natural selection theory explains eusociality better. [*The Social Conquest of Earth*](#wilson-2012) (2012) argued for group selection, which favours groups whose members cooperate, in insects and in humans.
 
 The reversal provoked sharp criticism from the inclusive fitness community. [A response letter in *Nature*](#abbot-2011) signed by 137 evolutionary biologists defended inclusive fitness theory and challenged the Nowak-Tarnita-Wilson paper's mathematical claims. With [David Sloan Wilson](#wilson-2007) he had set out the case for multilevel selection in 2007. The debate is told on [D. S. Wilson's page](/positioning/persons/w/wilson-ds/).
 
