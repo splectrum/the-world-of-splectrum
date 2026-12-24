@@ -39,7 +39,7 @@ Is it the same subject? For the journalist [John Horgan](#horgan-1997) there is 
 
 ## How much can come from one rule?
 
-Take a sheet of squares. At each tick every square looks at its neighbours and changes by a rule that is the same for all. This is a *cellular automaton*. [John von Neumann](/positioning/persons/v/von-neumann/) thought out one in which a pattern makes a copy of itself. [Stephen Wolfram](/positioning/persons/w/wolfram/) looked at the simplest rules there are, and found one whose pattern looks like chance.
+Take a sheet of squares. At each tick every square looks at its neighbours and changes by a rule that is the same for all. This is a *cellular automaton*. [John von Neumann](/positioning/persons/v/von-neumann/) thought out one in which a pattern makes a copy of itself. [Stephen Wolfram](/positioning/persons/w/wolfram/) looked at the simplest rules there are, on a single row of squares, and found one whose pattern looks like chance.
 
 The squares do not learn. But one can let the *rules* evolve. Mitchell and others did so with a row of 149 cells that had to find out together whether there were more black or more white ones at the beginning. Edges between two patterns wandered along the row like messages, and nobody had put this in.
 

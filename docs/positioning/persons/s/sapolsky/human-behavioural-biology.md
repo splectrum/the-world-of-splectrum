@@ -29,11 +29,11 @@ In the spring of 2010 [Robert Sapolsky](/positioning/persons/s/sapolsky/) gave t
 
 [***9. Ethology***](https://www.youtube.com/watch?v=ISVaoLlW104)
 
-[***10. Introduction to Neuroscience I***](https://www.youtube.com/watch?v=5031rWXgdYo) (Nathan Woodling and Anthony Chung-Ming Ng) (Nathan Woodling and Anthony Chung-Ming Ng)
+[***10. Introduction to Neuroscience I***](https://www.youtube.com/watch?v=5031rWXgdYo) (Nathan Woodling and Anthony Chung-Ming Ng)
 
-[***11. Introduction to Neuroscience II***](https://www.youtube.com/watch?v=uqU9lmFztOU) (Patrick House and Dana Turker) (Patrick House and Dana Turker)
+[***11. Introduction to Neuroscience II***](https://www.youtube.com/watch?v=uqU9lmFztOU) (Patrick House and Dana Turker)
 
-[***12. Endocrinology***](http://youtube.com/watch?v=yETVsV4zfFw) (William Peterson and Tom McFadden)
+[***12. Endocrinology***](https://youtube.com/watch?v=yETVsV4zfFw) (William Peterson and Tom McFadden)
 
 [***13. Advanced Neurology and Endocrinology***](https://www.youtube.com/watch?v=kAfz0yAcOyQ)
 
