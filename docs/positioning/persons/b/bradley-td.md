@@ -1,49 +1,69 @@
 ---
 layout: default
-lastmod: 2026-12-19
+lastmod: 2026-12-24
 title: "Tai-Danae Bradley"
-description: "Tai-Danae Bradley: language as a category of texts enriched over probabilities, formal concepts, magnitude and entropy, and the Math3ma blog."
-summary: 'A mathematician who applies category theory to language and to the text statistics language models learn from. Known for treating language as a category of texts enriched over probabilities (with Terilla and Vlassopoulos, 2021), for work on formal concepts in text statistics and on the magnitude and entropy of such categories, and for the Math3ma blog.'
+description: "Tai-Danae Bradley: category theory and language, texts and their continuations, formal concepts, a return to structuralism, and magnitude."
+summary: 'Tai-Danae Bradley is the mathematician who uses *category theory*, the mathematics of things and the arrows between them, to study language. With Yiannis Vlassopoulos and John Terilla she treated texts as things, with an arrow from each text to every longer one that contains it, weighted by how probable the continuation is. The meaning of a text they look for in all the ways it can go on. With others she argues that such mathematics supports a return to *structuralism*, which finds meaning in relations within language.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Tai-Danae Bradley
 
 # Tai-Danae Bradley
 
-[Tai-Danae Bradley](https://www.math3ma.com/about), a mathematician who applies [category theory](/positioning/subjects/c/ct/) to language and to the text statistics that language models learn from, graduated in mathematics and physics from the City College of New York in 2014. She took her PhD in mathematics at the CUNY Graduate Center in 2020 under [John Terilla](/positioning/persons/t/terilla/), with the dissertation [*At the Interface of Algebra and Statistics*](#bradley-2020a). In 2015, while preparing for her qualifying exams, she began the Math3ma blog to explain graduate mathematics accessibly, and from 2017 to 2018 she co-hosted PBS Digital Studios' *Infinite Series*. She held a postdoctoral position at X, the Moonshot Factory, was a research mathematician on Alphabet's Sandbox team in 2021 and, by 2024, at SandboxAQ, a spinout from Alphabet. Since 2021 she has been visiting research professor of mathematics and computer science at The Master's University in Santa Clarita, California, where she co-founded the Math3ma Institute and is its executive director.
+{% include person-summary.html %}
+
+[Bradley](https://www.math3ma.com/about) studied mathematics and physics at the City College of New York and took her doctorate at the CUNY Graduate Center in 2020 under [John Terilla](/positioning/persons/t/terilla/). She then worked at X, Google's research laboratory, and is now a research mathematician at the company SandboxAQ. She is a visiting research professor at The Master's University in California, and co-founded and directs the Math3ma Institute. On her blog Math3ma and in *Topology* ([with Bryson and Terilla](#bradley-2020b), 2020) she also explains mathematics to learners.
 
 ---
 
-## Algebra, statistics and language
+## Language
 
-**Quantum probability for statistics.** [Her dissertation](#bradley-2020a) "takes inspiration from quantum physics to investigate mathematical structure that lies at the interface of algebra and statistics". A joint probability distribution is modelled as a rank-one density operator; the partial trace gives reduced density operators, whose eigenvectors carry information about how the parts of the system interact, and the dissertation investigates "the extent to which the eigenvectors capture 'concepts'". Its initial inspiration, she writes, "comes from formal concept analysis", and it closes on a construction in which "the 'fixed points' of a morphism with its adjoint encode interesting information"; the 2024 article on nuclei (below) cites the dissertation. With [E. Miles Stoudenmire and Terilla](#bradley-2020c) she used such states to model sequences ("[Modeling Sequences with Quantum States: A Look Under the Hood](#bradley-2020c)", 2020): the reduced densities "also carry information about the complementary subsystem", where classical marginals leave it "integrated out and lost", and a tensor network is trained on that extra information.
+**Language as an enriched category.** A *category*, the basic notion of [category theory](/positioning/subjects/c/ct/), is a collection of things with arrows between them. Here the things are texts, and an arrow leads from a text to every longer text that contains it. Each arrow carries the probability that the one goes on as the other. A category whose arrows carry such values is called *enriched* ([with Vlassopoulos](#bradley-2021a), 2021; [with Terilla and Vlassopoulos](#bradley-2022), 2022).
 
-**Language as an enriched category.** With [Yiannis Vlassopoulos](#bradley-2021a), in "[Language Modeling with Reduced Densities](#bradley-2021a)" (arXiv 2020; *Compositionality*, 2021), she asked "What mathematical structure exists in unstructured text data?" and answered that sequences of symbols form a category enriched over probabilities; with [Terilla and Vlassopoulos](#bradley-2022), in "[An Enriched Category Theory of Language: From Syntax to Semantics](#bradley-2022)" (arXiv 2021; *La Matematica*, 2022), she made it a category whose arrows carry the probability that one text extends another, each text's profile of possible extensions being what the authors take as its meaning. The construction is on [Category Theory of Language](/positioning/subjects/c/ct/category-theory-of-language/#the-enriched-category-of-texts). She has described the approach as starting from what the data hold rather than proposing a model of language: "we just looked at what LLMs have access to — namely, loads of strings of text — and started identifying some mathematical structure that's there" ([Math3ma](#bradley-2025b), 2025). Of the models themselves she said, "I don't know what's actually happening inside transformers. I'm not sure anybody does", and she noted that the claim that meaning can be found in bare syntax is "not an agreed-upon fact" among linguists, who "have debated over whether you need a world model to extract meaning from written language" ([*Quanta Magazine*](#howlett-2025), 2025).
+**Meaning as all the ways a text can go on.** Each text is replaced by the whole of its continuations with their probabilities, its *profile*, and there the authors look for meaning. The step is called the *Yoneda embedding* ([2022](#bradley-2022)). The word *red*, in her example, is known by all the expressions it occurs in ([2021c](#bradley-2021c)).
 
-**Formal concepts from the nucleus.** With [Juan Luis Gastaldi and Terilla](#bradley-2024), in "[The Structure of Meaning in Language: Parallel Narratives in Linear Algebra and Category Theory](#bradley-2024)" (*Notices of the AMS*, 2024), she drew formal concepts from tables of words against their contexts, as the [nuclei](/positioning/subjects/c/ct/enriched-category-theory/#isbell-conjugation-and-the-nucleus) of those tables; the three authors argue that the mathematics supports "a return to a structuralist approach to language". The mathematics is on [Category Theory of Language](/positioning/subjects/c/ct/category-theory-of-language/#formal-concepts-from-the-nucleus), and the argument under [the structuralist claim](/positioning/subjects/c/ct/category-theory-of-language/#the-structuralist-claim-and-the-view-it-argues-against).
+**Combining meanings.** From what is known of *big* and of *yellow*, a simple operation gives a third profile. It rates "big yellow sun" high and "big yellow ruby" low ([Joseph Howlett](#howlett-2025)).
 
-**Magnitude and entropy.** In "[Entropy as a Topological Operad Derivation](#bradley-2021b)" (2021) she showed that Shannon entropy defines a derivation of the operad of topological simplices, and that every such derivation is, at a point, a constant multiple of Shannon entropy, building on [Faddeev](#faddeev-1956)'s characterisation of 1956 and [Leinster](#leinster-2021)'s variation of it. With [Juan Pablo Vigneaux](#bradley-2025a), in "[The magnitude of categories of texts enriched by language models](#bradley-2025a)" (2025), she built a category of texts from a language model's next-token probabilities and computed the [magnitude](/positioning/subjects/c/ct/probability-and-entropy/#magnitude-and-diversity), Tom Leinster's measure of size, of an associated generalized metric space of texts; the result, in Tsallis and Shannon entropies, is on [Category Theory of Language](/positioning/subjects/c/ct/category-theory-of-language/#the-enriched-category-of-texts). "This feels like just the first rung in a very tall ladder," she told [*Quanta Magazine*](#howlett-2025) (2025).
+**Structure found, not proposed.** She and her co-authors did not propose a model of language, she says. They looked at the texts that language models learn from, and asked what structure is there ([2025b](#bradley-2025b)).
 
 ---
 
-## Exposition
+## Structure and meaning
 
-Besides the Math3ma blog and *Infinite Series*, her exposition includes "[What is Applied Category Theory?](#bradley-2018)" (2018), written after the Applied Category Theory workshop of that year, which introduces the field through functorial semantics, compositionality, monoidal categories and decorated cospans, with chemical reaction networks and natural language processing as examples. [*Topology: A Categorical Approach*](#bradley-2020b) (2020), with Tyler Bryson and Terilla, is a graduate textbook that teaches basic topology in categorical terms.
+**Formal concepts.** A *formal concept* is a class of things together with all that they share, each fixing the other. With Juan Luis Gastaldi and Terilla she showed how such classes come out of a table of words and their contexts, for example the vowels ([2024](#bradley-2024)). In category theory these classes are the *nucleus* of the table. More is told under [category theory of language](/positioning/subjects/c/ct/category-theory-of-language/#formal-concepts-from-the-nucleus).
+
+**A return to structuralism.** The three argue that this speaks for "a return to a structuralist approach to language" ([2024](#bradley-2024)). For [structuralism](/positioning/subjects/s/structuralism/), meaning lies in the relations among the parts of a language. It is not agreed that syntax holds meaning, Bradley grants, and she does not know what happens inside language models ([Howlett](#howlett-2025)).
+
+---
+
+## Other work
+
+**Statistics with quantum mathematics.** If one looks at only one part of a set of linked probabilities, what tied it to the rest is lost. Written as a quantum state, the part keeps a trace of it ([2020a](#bradley-2020a)). With Miles Stoudenmire and Terilla she used such states to model sequences ([2020c](#bradley-2020c)).
+
+**Magnitude** is [Tom Leinster](#leinster-2021)'s measure of the size of a category. For the texts of a language model, she and Juan Pablo Vigneaux showed, it is a sum of *entropies*, one for each beginning of a text, plus the number of possible outputs ([2025a](#bradley-2025a)).
+
+**The product rule.** Shannon's entropy, she showed, obeys a form of the rule for the derivative of a product ([2021b](#bradley-2021b)).
+
+---
+
+## Criticism
+
+**Form alone gives no meaning**, argued [Emily Bender and Alexander Koller](#bender-2020) (2020): a system trained only on text cannot learn what the words are about. The [article of 2024](#bradley-2024) argues against this view.
 
 ---
 
 ## References
 
-- <span id="bradley-2018"></span>**Bradley, Tai-Danae** (2018). [What is applied category theory?](https://arxiv.org/abs/1809.05923) arXiv:1809.05923.
-- <span id="bradley-2020a"></span>**Bradley, Tai-Danae** (2020). [*At the Interface of Algebra and Statistics*](https://arxiv.org/abs/2004.05631). PhD dissertation, CUNY Graduate Center.
-- <span id="bradley-2020b"></span>**Bradley, Tai-Danae**, Tyler Bryson and [John Terilla](/positioning/persons/t/terilla/) (2020). *Topology: A Categorical Approach*. Cambridge, MA: MIT Press.
-- <span id="bradley-2020c"></span>**Bradley, Tai-Danae**, E. Miles Stoudenmire and [John Terilla](/positioning/persons/t/terilla/) (2020). [Modeling sequences with quantum states: a look under the hood](https://doi.org/10.1088/2632-2153/ab8731). *Machine Learning: Science and Technology* 1(3): 035008.
-- <span id="bradley-2021a"></span>**Bradley, Tai-Danae** and [Yiannis Vlassopoulos](/positioning/persons/v/vlassopoulos/) (2021). [Language modeling with reduced densities](https://doi.org/10.32408/compositionality-3-4). *Compositionality* 3: 4.
-- <span id="bradley-2021b"></span>**Bradley, Tai-Danae** (2021). [Entropy as a topological operad derivation](https://doi.org/10.3390/e23091195). *Entropy* 23(9): 1195.
+- <span id="bender-2020"></span>**[Bender, Emily M.](https://en.wikipedia.org/wiki/Emily_M._Bender)** and Alexander Koller (2020). [Climbing towards NLU: on meaning, form, and understanding in the age of data](https://doi.org/10.18653/v1/2020.acl-main.463). In *Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics*, 5185–5198.
+- <span id="bradley-2020a"></span>**Bradley, Tai-Danae** (2020a). [*At the Interface of Algebra and Statistics*](https://arxiv.org/abs/2004.05631). PhD dissertation, CUNY Graduate Center.
+- <span id="bradley-2020b"></span>**Bradley, Tai-Danae**, Tyler Bryson and [John Terilla](/positioning/persons/t/terilla/) (2020b). *Topology: A Categorical Approach*. Cambridge, MA: MIT Press.
+- <span id="bradley-2020c"></span>**Bradley, Tai-Danae**, E. Miles Stoudenmire and [John Terilla](/positioning/persons/t/terilla/) (2020c). [Modeling sequences with quantum states: a look under the hood](https://doi.org/10.1088/2632-2153/ab8731). *Machine Learning: Science and Technology* 1(3): 035008.
+- <span id="bradley-2021a"></span>**Bradley, Tai-Danae** and [Yiannis Vlassopoulos](/positioning/persons/v/vlassopoulos/) (2021a). [Language modeling with reduced densities](https://doi.org/10.32408/compositionality-3-4). *Compositionality* 3: 4.
+- <span id="bradley-2021b"></span>**Bradley, Tai-Danae** (2021b). [Entropy as a topological operad derivation](https://doi.org/10.3390/e23091195). *Entropy* 23(9): 1195.
+- <span id="bradley-2021c"></span>**Bradley, Tai-Danae** (2021c). [Language, statistics, & category theory, part 1](https://www.math3ma.com/blog/language-statistics-category-theory-part-1). *Math3ma*, 29 June 2021.
 - <span id="bradley-2022"></span>**Bradley, Tai-Danae**, [John Terilla](/positioning/persons/t/terilla/) and [Yiannis Vlassopoulos](/positioning/persons/v/vlassopoulos/) (2022). [An enriched category theory of language: from syntax to semantics](https://doi.org/10.1007/s44007-022-00021-2). *La Matematica* 1(2): 551–580. Open copy: [arXiv:2106.07890](https://arxiv.org/abs/2106.07890) (2021).
 - <span id="bradley-2024"></span>**Bradley, Tai-Danae**, [Juan Luis Gastaldi](/positioning/persons/g/gastaldi/) and [John Terilla](/positioning/persons/t/terilla/) (2024). [The structure of meaning in language: parallel narratives in linear algebra and category theory](https://doi.org/10.1090/noti2868). *Notices of the American Mathematical Society* 71(2).
-- <span id="bradley-2025a"></span>**Bradley, Tai-Danae** and Juan Pablo Vigneaux (2025). [The magnitude of categories of texts enriched by language models](https://arxiv.org/abs/2501.06662). *Theory and Applications of Categories* 44(37): 1256–1281.
-- <span id="bradley-2025b"></span>**Bradley, Tai-Danae** (2025). [Magnitude, enriched categories, and LLMs](https://www.math3ma.com/blog/magnitude-enriched-categories-and-llms). *Math3ma*, 1 February 2025.
-- <span id="faddeev-1956"></span>**[Faddeev, D. K.](https://en.wikipedia.org/wiki/Dmitry_Faddeev)** (1956). On the concept of entropy of a finite probabilistic scheme (in Russian). *Uspekhi Matematicheskikh Nauk* 11(1): 227–231.
+- <span id="bradley-2025a"></span>**Bradley, Tai-Danae** and Juan Pablo Vigneaux (2025a). [The magnitude of categories of texts enriched by language models](https://arxiv.org/abs/2501.06662). *Theory and Applications of Categories* 44(37): 1256–1281.
+- <span id="bradley-2025b"></span>**Bradley, Tai-Danae** (2025b). [Magnitude, enriched categories, and LLMs](https://www.math3ma.com/blog/magnitude-enriched-categories-and-llms). *Math3ma*, 1 February 2025.
 - <span id="howlett-2025"></span>**Howlett, Joseph** (2025). [Where does meaning live in a sentence? Math might tell us](https://www.quantamagazine.org/where-does-meaning-live-in-a-sentence-math-might-tell-us-20250409/). *Quanta Magazine*, 9 April 2025.
 - <span id="leinster-2021"></span>**[Leinster, Tom](https://en.wikipedia.org/wiki/Tom_Leinster)** (2021). [*Entropy and Diversity: The Axiomatic Approach*](https://doi.org/10.1017/9781108963558). Cambridge: Cambridge University Press.

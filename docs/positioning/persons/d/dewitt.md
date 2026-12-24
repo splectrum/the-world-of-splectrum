@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 title: "Bryce DeWitt (1923–2004)"
 description: "Bryce DeWitt, American physicist, revived and named the many-worlds interpretation and gave quantum gravity the Wheeler-DeWitt equation."
 summary: 'A physicist who revived Hugh Everett''s relative-state formulation and gave it the name many-worlds interpretation. His 1967 paper on quantum gravity set out the Wheeler-DeWitt equation; he also worked on quantum field theory in curved spacetime and the effective-action method.'
@@ -12,7 +12,7 @@ summary: 'A physicist who revived Hugh Everett''s relative-state formulation and
 
 Bryce DeWitt, the physicist of the many-worlds revival and of the Wheeler-DeWitt equation, was born on 8 January 1923 in Dinuba, California. He was educated at Harvard University (BA, 1943; PhD, 1950), under [Julian Schwinger](https://en.wikipedia.org/wiki/Julian_Schwinger). The PhD was on the quantisation of the gravitational field — one of the earliest rigorous treatments of the problem that would occupy DeWitt for his career.
 
-He worked at the Institute for Advanced Study in Princeton (1950–51), the Radiation Laboratory at the University of California, Berkeley, and the Lawrence Livermore National Laboratory. He was professor of physics at the University of North Carolina at Chapel Hill (1956–72), where he founded the Institute of Field Physics — a centre for research in general relativity, quantum gravity, and quantum field theory in curved spacetime. He moved to the University of Texas at Austin (1972–2004), where he held the Jane and Roland Blumberg Centennial Professorship in Physics and where [David Deutsch](/positioning/persons/d/deutsch/) was among his students.
+He worked at the Institute for Advanced Study in Princeton (1950–51), the Radiation Laboratory at the University of California, Berkeley, and the Lawrence Livermore National Laboratory. He was professor of physics at the University of North Carolina at Chapel Hill (1956–72), where he founded the Institute of Field Physics — a centre for research in general relativity, quantum gravity, and quantum field theory in curved spacetime. He moved to the University of Texas at Austin (1972–2004), where he held the Jane and Roland Blumberg Centennial Professorship in Physics and where [David Deutsch](/positioning/persons/d/deutsch/) spent several years.
 
 DeWitt was married to [Cécile DeWitt-Morette](https://en.wikipedia.org/wiki/C%C3%A9cile_DeWitt-Morette), a mathematical physicist who founded the Les Houches Summer School of Theoretical Physics — one of the most important postgraduate institutions in theoretical physics. He died on 23 September 2004 in Austin, Texas.
 

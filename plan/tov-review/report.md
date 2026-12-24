@@ -138,6 +138,11 @@ What the reports agree on:
 - **Ring *Tools shared, use private*** (Di Paolo): "two minds"; "two people" would fit De Jaegher and Di Paolo better.
 - **Person page Smolin**: the pause of February 2026 over contact with Epstein is left out, by *Ideas first*.
 - Not opened: the books of Kripke, Ryle, Smolin, Wilson, Arendt, Zahavi, Di Paolo, Godfrey-Smith and Boyd (but for the introduction of 2018).
+- **Post of 2026-12-20** (*The cathedral cavern*): it is about Tai-Danae Bradley's work and does not link the person page.
+- **Seed *Semantic information*** ("very little, little, a great deal") and **post of 2027-01-04** (*The empty chair*; "worked examples"): in the paper of Kolchinsky and Wolpert the rock and the hurricane are both low and only the bird is high, and these are illustrations, not computed cases.
+- **Ring *Basal cognition***: the voltage pattern of the face stands under Levin's programme; the paper is by Vandenberg, Morrie and Adams (2011).
+- **Person page Trivers**: payments from Jeffrey Epstein and Trivers's public defence of him (Wikipedia) are left out, by *Ideas first*, as with Smolin.
+- **Batch 21, not opened**: the books of Born, Campbell, Clark, Deutsch, Humboldt, Schutz and Trivers that the pages cite were mostly not opened; *Science and knowledge* gives Thagard's argument of 1980 from reports of it, not from the paper.
 
 ## Lessons of batch 1 for the next batches
 

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 title: "Paul Dirac (1902–1984)"
 description: "British theoretical physicist: the Dirac equation, the prediction of antimatter, Fermi-Dirac statistics, and the mathematics of quantum mechanics."
 summary: 'A physicist whose equation for the electron (1928), the Dirac equation, was a quantum theory of the electron consistent with special relativity, and predicted antimatter. Known also for bra-ket notation, Fermi-Dirac statistics, the founding paper of quantum field theory and *The Principles of Quantum Mechanics* (1930).'
@@ -34,7 +34,7 @@ The Dirac sea interpretation of antimatter has been replaced by the modern quant
 
 Dirac's [*The Principles of Quantum Mechanics*](#dirac-1930) (1930) established the mathematical language that physicists use to this day, and remained the standard reference for decades. Dirac's contributions to the mathematical structure of quantum mechanics — the bra-ket notation, the delta function, the general transformation theory — gave the theory its modern mathematical form.
 
-**Transformation theory.** Dirac showed that the apparently different formulations of quantum mechanics — [Heisenberg](/positioning/persons/h/heisenberg/)'s matrix mechanics, Schrödinger's wave mechanics, [Born](/positioning/persons/b/born/)'s probability interpretation — are all special cases of a single, more general theory. The general theory operates on abstract state vectors in a Hilbert space; the different formulations correspond to different choices of representation (different bases for the space). The unification showed that quantum mechanics is a single theory, not a collection of competing formalisms.
+**Transformation theory.** Dirac showed that the apparently different formulations of quantum mechanics — [Heisenberg](/positioning/persons/h/heisenberg/)'s matrix mechanics and Schrödinger's wave mechanics — are all special cases of a single, more general theory. The general theory operates on abstract state vectors in a Hilbert space; the different formulations correspond to different choices of representation (different bases for the space). The unification showed that quantum mechanics is a single theory, not a collection of competing formalisms.
 
 **Bra-ket notation.** Dirac introduced the notation that became universal: ⟨ψ| (a "bra") and |ψ⟩ (a "ket") for state vectors, with ⟨φ|ψ⟩ for inner products. The notation is not merely convenient — it encodes the mathematical structure of quantum mechanics in a way that makes calculations transparent and generalisable across different physical systems.
 

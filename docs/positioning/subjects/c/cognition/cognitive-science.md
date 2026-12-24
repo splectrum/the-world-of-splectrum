@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 title: "Cognitive Science"
 description: "What is cognition? Symbols and rules, networks, the governor of a steam engine, body and world, guessing, or life itself: the accounts and their critics."
 ---
@@ -59,7 +59,7 @@ Perhaps cognition is more like this than like a computer, wrote [Tim van Gelder]
 
 How much is a quarter of eight? Children find it more easily when they may move pieces about than when they only look at them. So does one think with one's hands too?
 
-Four views go by words that begin with an *e*. Thinking is *embodied* if it depends on what kind of body one has. It is *embedded* if the surroundings take some of the work off us. It is *extended* if something outside the head belongs to it. [Andy Clark](/positioning/persons/c/clark-a/) and [David Chalmers](/positioning/persons/c/chalmers/) ([1998](#clark-1998)) tell of Otto, who forgets everything and writes it in his notebook. The notebook is his memory, they say. And it is *enactive* if living things bring forth their world in dealing with it. This is told under [enactivism](/positioning/subjects/e/enactivism/).
+Four views go by words that begin with an *e*. Thinking is *embodied* if it depends on what kind of body one has. It is *embedded* if the surroundings take some of the work off us. It is *extended* if something outside the head belongs to it. [Andy Clark](/positioning/persons/c/clark-a/) and [David Chalmers](/positioning/persons/c/chalmers/) ([1998](#clark-1998)) tell of Otto, who has Alzheimer's disease and writes things down in a notebook. The notebook is his memory, they say. And it is *enactive* if living things bring forth their world in dealing with it. This is told under [enactivism](/positioning/subjects/e/enactivism/).
 
 Rodney Brooks built robots that made no model of the room. They "use the world as its own model" ([1991](#brooks-1991)). James Gibson had said of seeing that the light already contains what we need. This is told under [ecological psychology](/positioning/subjects/e/ecological-psychology/).
 

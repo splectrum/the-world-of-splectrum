@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-10-05
+lastmod: 2026-12-24
 title: "Science and Knowledge"
 description: "Evolutionary epistemology: Popper's selection of hypotheses, Campbell's blind variation and selective retention, Toulmin, Kuhn, and Hull on science."
 ---
@@ -33,7 +33,7 @@ Philosophers of science have used "evolution" for the growth of knowledge in two
 
 ## Two programmes
 
-The literature distinguishes the evolution of cognitive mechanisms, the account of how the capacities for perceiving and reasoning were shaped by natural selection, from an evolutionary account of theories, in [Michael Bradie](#bradie-1986)'s terms, and holds that the two can succeed or fail independently. The first reaches back to [Konrad Lorenz](https://en.wikipedia.org/wiki/Konrad_Lorenz)'s reading of [Kant](/positioning/persons/k/kant/)'s a priori as what the species learned a posteriori; the second is the line of Popper, Campbell, Toulmin and Hull. Its standing objection is to the blindness of the variation. [Paul Thagard](#thagard-1980)'s "Against Evolutionary Epistemology" (1980) argued that scientists generate hypotheses by reasoning aimed at the problem, so that variation in science is guided rather than blind, and that selection among theories works by criteria of evaluation that have no counterpart in natural selection. [Campbell](#campbell-1974)'s answer, in the vicarious selectors of 1974, was that guidance is itself the product of earlier selection; Dean Keith Simonton, defending the model since, has treated blindness as a matter of degree rather than an all-or-nothing condition.
+The literature distinguishes the evolution of cognitive mechanisms, the account of how the capacities for perceiving and reasoning were shaped by natural selection, from an evolutionary account of theories, in [Michael Bradie](#bradie-1986)'s terms, and holds that the two can succeed or fail independently. The first reaches back to [Konrad Lorenz](https://en.wikipedia.org/wiki/Konrad_Lorenz)'s reading of [Kant](/positioning/persons/k/kant/)'s a priori as what the species learned a posteriori; the second is the line of Popper, Campbell, Toulmin and Hull. Its standing objection is to the blindness of the variation. [Paul Thagard](#thagard-1980)'s "Against Evolutionary Epistemology" (1980) argued that scientists generate hypotheses by reasoning aimed at the problem, so that variation in science is guided rather than blind, and that selection among theories works by criteria of evaluation that have no counterpart in natural selection. [Campbell](#campbell-1974) had already held, with the vicarious selectors of 1974, that guidance is itself the product of earlier selection; Dean Keith Simonton, defending the model since, has treated blindness as a matter of degree rather than an all-or-nothing condition.
 
 ## References
 

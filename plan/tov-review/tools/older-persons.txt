@@ -1,16 +1,4 @@
 # Older person pages still to rework, most linked first (page, number of linking pages, counted 2026-12-24). A finished page leaves this list.
-h/humboldt 8
-k/kolchinsky 8
-l/levin 8
-s/schutz 8
-t/trivers 8
-w/wright 8
-b/beauvoir 7
-b/born 7
-b/bradley-td 7
-c/campbell 7
-c/clark-a 7
-d/deutsch 7
 k/kolmogorov 7
 l/latour 7
 m/mach 7
