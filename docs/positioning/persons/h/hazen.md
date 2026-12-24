@@ -1,72 +1,70 @@
 ---
 layout: default
-lastmod: 2026-05-28
+lastmod: 2026-12-24
 title: "Robert Hazen (1948–)"
-description: "American mineralogist and astrobiologist: mineral evolution, the evolutionary system of mineralogy, mineral ecology, and his critique of assembly theory."
-summary: 'A mineralogist and astrobiologist at the Carnegie Institution for Science. Known for mineral evolution, the claim that Earth''s mineral diversity was built up in stages over geological time, the evolutionary system of mineralogy, mineral ecology, and his exchange with assembly theory over its biosignature threshold.'
+description: "Robert Hazen, mineralogist: mineral evolution, life and minerals, sorting minerals by origin, and the law of increasing functional information."
+summary: 'Robert Hazen is the American mineralogist who asked when each kind of mineral first came about, and why not before (*mineral evolution*). He and his colleagues tell in ten stages how the number grew from about a dozen to some six thousand. By his count life has a part in almost half of them. He proposes to sort minerals not only by what they are made of but also by how they came about. With Michael Wong and others he put forward a law by which *functional information* grows in stars, minerals and living things alike. The law is disputed.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Hazen
 
 # Robert Hazen (1948–)
 
-Robert Hazen, the mineralogist and astrobiologist of mineral evolution, was born on 1 November 1948. He took a BS (1970) and SM (1971) in geology from MIT and a PhD in mineralogy and crystallography from Harvard University (1975), with thesis work on olivine crystal physics under Charles Burnham. He did postdoctoral research at Cambridge University. He joined the Carnegie Institution for Science (Geophysical Laboratory, now Earth and Planets Laboratory) in 1976 and has been senior staff scientist since 1978. He was Clarence Robinson Professor of Earth Sciences at George Mason University (1989–2019) and is now emeritus. He was Executive Director of the Deep Carbon Observatory (2008–2019), a decade-long international collaboration studying carbon's role in Earth. He is a Fellow of the American Association for the Advancement of Science. [*Symphony in C*](#hazen-2019) (2019) treats carbon's role across mineralogy, biology, and Earth systems.
+{% include person-summary.html %}
 
-He is also a professional trumpet player — he performed with Washington-area orchestras and as an extra trumpeter with major ensembles, an unusual dual career that predates his scientific prominence.
-
----
-
-## Mineral evolution
-
-[Hazen and collaborators](#hazen-2008) proposed (from 2008 onward) that Earth's mineral diversity is the product of a historical sequence of stages, each enabled by conditions that accumulated over geological time:
-
-**The stages.** About a dozen minerals were there before the solar system; some 60 formed near the young sun. Planetary accretion, differentiation, and volcanism expanded the inventory. Water cycles, plate tectonics, and mantle activity opened further mineral-forming pathways. The Great Oxidation Event (approximately 2.4 billion years ago), driven by biological oxygen production, made possible more than 2,500 new mineral species that could not have formed in a reducing atmosphere. Biology continued to act back on mineralogy through biomineralisation and organic weathering. [Grew and Hazen](#grew-2014) (2014) worked through beryllium as a case study in element-specific mineral evolution.
-
-**The count.** Earth has over 5,900 recognised mineral species. Hazen's argument is that this diversity could not have arisen from chondrite-style chemistry alone — the diversification required enabling conditions to accumulate. The early Earth could not have produced ewingite or turquoise because the geological, atmospheric, and biological conditions for their formation did not yet exist. In [2022](#hazen-2022) he and Shaunna Morrison found that only about 34% of species arise exclusively through life, and that water has a part in 81%.
-
-**The implication.** Mineral diversity is a historical record. A planet's mineral inventory encodes its geological and biological history. This gives mineral evolution astrobiological applications: the mineral diversity of a planetary body could in principle indicate whether it has undergone the geological and biological processes that produce complex mineralogy. Hazen gave a popular treatment of Earth's co-evolution of life and minerals in [*The Story of Earth*](#hazen-2012) (2012).
+[Hazen](https://en.wikipedia.org/wiki/Robert_Hazen) was born in Rockville Centre, New York, in 1948. He studied geology at MIT and took his doctorate in mineralogy at Harvard in 1975. Since 1976 he has worked at the Carnegie Institution in Washington, at first on crystals under high pressure, and he was also a professor at George Mason University. For ten years he led the Deep Carbon Observatory, in which scientists from many countries studied the carbon inside the Earth.
 
 ---
 
-## The evolutionary system of mineralogy
+## Minerals and their history
 
-A formal classification system ([Hazen and Morrison](#hazen-2022), 2022, *American Mineralogist*) that classifies minerals not only by chemistry and crystal structure — the traditional basis — but also by their paragenetic mode: how and when they formed. The same chemical composition and crystal structure can arise through different formation pathways (igneous, hydrothermal, biological, etc.), and the evolutionary system treats these as distinct mineral kinds.
+**Mineral evolution** is the study of when each kind of mineral first came about, and why not before ([2008](#hazen-2008), with seven colleagues). Before the solar system there were about a dozen kinds. Today some six thousand are known on Earth. Hazen and his colleagues tell this history in ten stages, and living things take part in the last five. More is told under [mineral evolution](/positioning/subjects/m/mineral-evolution/) and [the ten stages](/positioning/subjects/m/mineral-evolution/the-ten-stages/).
 
-The system identifies over 10,500 mineral kinds across the 5,900+ recognised species — roughly doubling the effective diversity by attending to formation history. The classification is load-bearing: it says that a mineral's identity is not fully captured by what it is made of but includes how it came to be.
+**Life and minerals.** Many minerals exist only because there is life. When living things set oxygen free, more than 2,500 new kinds became possible ([2010b](#hazen-2010b)). Hazen and Shaunna Morrison later counted for each kind in what ways it can arise ([2022](#hazen-2022)). By their count life has a part in almost half, but only about a third arise through life alone. Water has a part in four of five.
 
----
+**In what sense evolution.** By *evolution* Hazen and his colleagues mean change over time, with growing variety. They do not mean evolution as Darwin described it, since minerals neither mutate nor compete ([2008](#hazen-2008)). How far the word fits is told under [mineral evolution: the word](/positioning/subjects/e/evolution/mineral-evolution/).
 
-## Mineral ecology
+**Complex systems compared.** With [Niles Eldredge](/positioning/persons/e/eldredge/) he compared chemical elements, minerals, languages, tools and living things ([2010a](#hazen-2010)). In all of them, they find, the number of kinds grows.
 
-A parallel programme applying ecological methods — species-area relationships, frequency distributions, network analysis — to the mineral kingdom. Mineral ecology maps the distribution of mineral species across geological settings, identifies which minerals are common and which are rare, and estimates how many mineral species remain undiscovered. The Large Number of Rare Events (LNRE) distribution models predict that Earth harbours a substantial number of undiscovered mineral species, many of which will be found in only one or two localities.
+**Mineral ecology** studies how minerals are spread over the Earth ([Grethe Hystad, Robert Downs and Hazen](#hystad-2015), 2015). A few are found almost everywhere, while a third of all are known from only one or two places. From this one can estimate how many are still undiscovered, as linguists do with the rare words in a text.
 
----
-
-## Functional information
-
-A 2023 *PNAS* paper, ["On the roles of function and selection in evolving systems"](#wong-2023) (first author [Wong](#wong-2023), with Hazen among the co-authors), generalises the argument from minerals to "the evolution of varied systems, including stars, minerals, atmospheres, and life". It names three kinds of selection — static persistence, dynamic persistence and novelty generation — and proposes a "law of increasing functional information": the functional information of a system will increase, that is, the system will evolve, if many different configurations of it undergo selection for one or more functions.
+**Sorting minerals by their origin.** The official list sorts minerals by what they consist of and how their atoms are arranged. Hazen wants a second way of sorting beside it, by how a mineral came about, which he calls the *evolutionary system of mineralogy* ([2019](#hazen-2019b)). A diamond from an old star and a diamond from deep in the Earth are then two kinds.
 
 ---
 
-## The assembly theory exchange
+## Information and life
 
-[Hazen and collaborators](#hazen-2024) challenged the biosignature threshold of [assembly theory](/positioning/subjects/a/assembly-theory/), developed by [Lee Cronin](/positioning/persons/c/cronin/) and [Sara Walker](/positioning/persons/w/walker/), by calculating assembly indices for inorganic mineral subunits — ewingite, ilmajokite, and others — and finding values up to 21, above the threshold of about 15 that the assembly theorists measured on organic molecules. The [mineral exchange](/positioning/subjects/a/assembly-theory/the-mineral-exchange/) carries the full three-round debate.
+**Functional information** measures how rare the arrangements are that do a certain job ([2007](#hazen-2007), with Jack Szostak and others). A thing can be put together in very many ways, and only a few of them may work. The fewer they are, the more functional information there is in those that do.
 
-The exchange is productive rather than merely adversarial. Hazen's evolutionary mineralogy and assembly theory share the structural claim that construction history is materially significant for complex objects. They disagree on where the biosignature cut falls and whether the threshold transfers across chemical regimes (organic covalent molecules vs inorganic mineral structures). On whether mineral evolution is open-ended, as life's is, [Hazen and Wong](#hazen-2024b) concluded in 2024 that it "is not"; the study and its reply are told under [*Mineral evolution*](/positioning/subjects/e/evolution/mineral-evolution/).
+**The law of increasing functional information** says that this quantity grows in every system in which many different arrangements come about, and some of them are kept because they work or simply because they last ([Michael Wong, Hazen and others](#wong-2023), 2023). For its authors it holds of stars and minerals as well as of life, and Darwin's natural selection is one case of it. For minerals, Hazen and Wong added in [2024b](#hazen-2024b), the growth comes near a limit, while in life it seems to be open ([2023](#wong-2023)).
+
+**Complex minerals without life.** In [assembly theory](/positioning/subjects/a/assembly-theory/) a high *assembly index*, a count of the steps needed to build a molecule, is a sign of life if the molecule is found in many copies. Hazen and others calculated high values for groups of atoms in some rare minerals, and concluded that a high value alone is no sure sign of life ([2024a](#hazen-2024)). [Leroy Cronin](/positioning/persons/c/cronin/), [Sara Walker](/positioning/persons/w/walker/) and others replied that the limit above which they take the index as a sign of life holds only for organic molecules on which it has been measured. The debate is told under [the mineral exchange](/positioning/subjects/a/assembly-theory/the-mineral-exchange/).
+
+**Minerals and the origin of life.** The molecules of life mostly occur in only one of two mirror-image forms, like a left and a right hand. Some faces of calcite crystals attract the left-handed form of an amino acid more, and others the right-handed one, Hazen and his colleagues found ([2001](#hazen-2001)). Minerals, they suggest, may therefore have helped to give life its one-handed molecules.
+
+---
+
+## Criticism
+
+**Nobody has shown that evolution has a direction**, objected [Meredith Root-Bernstein](#root-bernstein-2024) (2024) to the law of 2023: bacteria are among the most successful living things of all, and they have stayed simple. To speak of *selection for* something suggests, she added, that somebody has an aim. [Wong, Hazen and the others](#wong-2024) answered that complex things can arise while simple ones remain, and that information is no more an agent than mass is.
+
+**Hazen describes the official list wrongly** in part, objected [Frédéric Hatert and others](#hatert-2021) (2021), although for them the new way of sorting can stand beside it.
 
 ---
 
 ## References
 
-- <span id="grew-2014"></span>**Grew, Edward S.** and Robert M. Hazen (2014). [Beryllium mineral evolution](https://doi.org/10.2138/am.2014.4675). *American Mineralogist* 99(5–6): 999–1021.
+- <span id="hatert-2021"></span>**Hatert, Frédéric**, Stuart J. Mills, Frank C. Hawthorne and Mike S. Rumsey (2021). [A comment on "An evolutionary system of mineralogy"](https://doi.org/10.2138/am-2021-7590). *American Mineralogist* 106(1): 150–153.
+- <span id="hazen-2001"></span>**Hazen, Robert M.**, Timothy R. Filley and Glenn A. Goodfriend (2001). [Selective adsorption of L- and D-amino acids on calcite: implications for biochemical homochirality](https://doi.org/10.1073/pnas.101085998). *Proceedings of the National Academy of Sciences* 98(10): 5487–5490.
+- <span id="hazen-2007"></span>**Hazen, Robert M.**, Patrick L. Griffin, James M. Carothers and [Jack W. Szostak](https://en.wikipedia.org/wiki/Jack_W._Szostak) (2007). [Functional information and the emergence of biocomplexity](https://doi.org/10.1073/pnas.0701744104). *Proceedings of the National Academy of Sciences* 104(suppl. 1): 8574–8581.
 - <span id="hazen-2008"></span>**Hazen, Robert M.**, Dominic Papineau, Wouter Bleeker, Robert T. Downs, John M. Ferry, Timothy J. McCoy, Dimitri A. Sverjensky and Hexiong Yang (2008). [Mineral evolution](https://doi.org/10.2138/am.2008.2955). *American Mineralogist* 93(11–12): 1693–1720.
-- <span id="hazen-2012"></span>**Hazen, Robert M.** (2012). *The Story of Earth: The First 4.5 Billion Years, from Stardust to Living Planet*. New York: Viking.
-- <span id="hazen-2019"></span>**Hazen, Robert M.** (2019). *Symphony in C: Carbon and the Evolution of (Almost) Everything*. New York: W. W. Norton.
+- <span id="hazen-2010"></span>**Hazen, Robert M.** and [Niles Eldredge](/positioning/persons/e/eldredge/) (2010a). [Themes and variations in complex systems](https://doi.org/10.2113/gselements.6.1.43). *Elements* 6(1): 43–46.
+- <span id="hazen-2010b"></span>**Hazen, Robert M.** (2010b). [Evolution of minerals](https://www.scientificamerican.com/article/evolution-of-minerals/). *Scientific American* 302(3).
+- <span id="hazen-2019b"></span>**Hazen, Robert M.** (2019). [An evolutionary system of mineralogy: proposal for a classification of planetary materials based on natural kind clustering](https://doi.org/10.2138/am-2019-6709ccbyncnd). *American Mineralogist* 104(6): 810–816.
 - <span id="hazen-2022"></span>**Hazen, Robert M.** and Shaunna M. Morrison (2022). [On the paragenetic modes of minerals: a mineral evolution perspective](https://doi.org/10.2138/am-2022-8099). *American Mineralogist* 107(7): 1262–1287.
-- <span id="hazen-2024"></span>**Hazen, Robert M.**, Peter C. Burns, H. James Cleaves, Robert T. Downs, Sergey V. Krivovichev and Michael L. Wong (2024). [Molecular assembly indices of mineral heteropolyanions: some abiotic molecules are as complex as large biomolecules](https://doi.org/10.1098/rsif.2023.0632). *Journal of the Royal Society Interface* 21(211): 20230632.
-- <span id="hazen-2024b"></span>**Hazen, Robert M.** and Michael L. Wong (2024). [Open-ended versus bounded evolution: mineral evolution as a case study](https://doi.org/10.1093/pnasnexus/pgae248). *PNAS Nexus* 3(7): pgae248.
+- <span id="hazen-2024"></span>**Hazen, Robert M.**, Peter C. Burns, H. James Cleaves, Robert T. Downs, Sergey V. Krivovichev and Michael L. Wong (2024a). [Molecular assembly indices of mineral heteropolyanions: some abiotic molecules are as complex as large biomolecules](https://doi.org/10.1098/rsif.2023.0632). *Journal of the Royal Society Interface* 21(211): 20230632.
+- <span id="hazen-2024b"></span>**Hazen, Robert M.** and Michael L. Wong (2024b). [Open-ended versus bounded evolution: mineral evolution as a case study](https://doi.org/10.1093/pnasnexus/pgae248). *PNAS Nexus* 3(7): pgae248.
+- <span id="hystad-2015"></span>**Hystad, Grethe**, Robert T. Downs and Robert M. Hazen (2015). [Mineral species frequency distribution conforms to a large number of rare events model: prediction of Earth's missing minerals](https://doi.org/10.1007/s11004-015-9600-3). *Mathematical Geosciences* 47(6): 647–661.
+- <span id="root-bernstein-2024"></span>**Root-Bernstein, Meredith** (2024). [Evolution is not driven by and toward increasing information and complexity](https://doi.org/10.1073/pnas.2318689121). *Proceedings of the National Academy of Sciences* 121(34): e2318689121.
 - <span id="wong-2023"></span>**Wong, Michael L.**, Carol E. Cleland, Daniel Arend, Stuart Bartlett, H. James Cleaves, Heather Demarest, Anirudh Prabhu, Jonathan I. Lunine and Robert M. Hazen (2023). [On the roles of function and selection in evolving systems](https://doi.org/10.1073/pnas.2310223120). *Proceedings of the National Academy of Sciences* 120(43): e2310223120.
-
----
-
-See also: [Mineral Evolution](/positioning/subjects/m/mineral-evolution/) · [Evolution](/positioning/subjects/e/evolution/) · [Mineral Evolution: The Word](/positioning/subjects/e/evolution/mineral-evolution/) · [Mineral Evolution — The Ten Stages](/positioning/subjects/m/mineral-evolution/the-ten-stages/)
+- <span id="wong-2024"></span>**Wong, Michael L.**, Stuart Bartlett, Carol E. Cleland, Heather Demarest, H. James Cleaves, Anirudh Prabhu, Jonathan I. Lunine and Robert M. Hazen (2024). [Reply to Root-Bernstein: increasing complexity allows for the pervasiveness of low-complexity entities and is not anthropocentric](https://doi.org/10.1073/pnas.2406598121). *Proceedings of the National Academy of Sciences* 121(34): e2406598121.

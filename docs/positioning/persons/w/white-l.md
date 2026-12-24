@@ -22,7 +22,7 @@ summary: 'An anthropologist and critic of the Boasian school. Known for the ener
 
 **Culturology.** White held that culture is a level of reality with its own laws, to be explained in cultural terms rather than by psychology or biology, and called its study culturology, a term he took from the chemist Wilhelm Ostwald. Individuals, on this view, do not make culture so much as carry it; culture determines their behaviour more than they determine it.
 
-**Against the Boasians.** White made himself the leading critic of [Franz Boas](/positioning/persons/b/boas/) and his school, arguing in essays from the 1940s to [*The Ethnography and Ethnology of Franz Boas*](#white-1963) (1963) that historical particularism was an anti-evolutionary reaction that had left American anthropology collecting particulars without a theory. He presented his own work as a return to the programme of [Lewis Henry Morgan](/positioning/persons/m/morgan-lh/), whom he defended against the Boasians' dismissal. White brought evolution back into American anthropology at a time when the Boasian school had turned away from it.
+**Against the Boasians.** White made himself the leading critic of [Franz Boas](/positioning/persons/b/boas/) and his school, arguing in essays from the 1940s to [*The Ethnography and Ethnology of Franz Boas*](#white-1963) (1963) that their approach, later called historical particularism, was an anti-evolutionary reaction that had left American anthropology collecting particulars without a theory. He presented his own work as a return to the programme of [Lewis Henry Morgan](/positioning/persons/m/morgan-lh/), whom he defended against the Boasians' dismissal. White brought evolution back into American anthropology at a time when the Boasian school had turned away from it.
 
 ---
 
@@ -40,7 +40,7 @@ His fellow neo-evolutionist [Julian Steward](#steward-1955) pressed the single l
 - <span id="white-1943"></span>**White, Leslie A.** (1943). [Energy and the evolution of culture](https://doi.org/10.1525/aa.1943.45.3.02a00010). *American Anthropologist* 45(3): 335–356.
 - <span id="white-1949"></span>**White, Leslie A.** (1949). *The Science of Culture: A Study of Man and Civilization*. New York: Farrar, Straus.
 - <span id="white-1959"></span>**White, Leslie A.** (1959). *The Evolution of Culture: The Development of Civilization to the Fall of Rome*. New York: McGraw-Hill.
-- <span id="white-1963"></span>**White, Leslie A.** (1963). *The Ethnography and Ethnology of Franz Boas*. Bulletin of the Texas Memorial Museum 6. Austin: Texas Memorial Museum.
+- <span id="white-1963"></span>**White, Leslie A.** (1963). [*The Ethnography and Ethnology of Franz Boas*](https://archive.org/details/tmm-0082-3074-bulletin-06). Bulletin of the Texas Memorial Museum 6. Austin: Texas Memorial Museum.
 
 ---
 

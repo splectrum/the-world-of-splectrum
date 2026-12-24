@@ -1,60 +1,66 @@
 ---
 layout: default
-lastmod: 2026-05-26
+lastmod: 2026-12-24
 title: "Theodosius Dobzhansky (1900–1975)"
-description: "Ukrainian-American geneticist of Genetics and the Origin of Species and the line 'nothing in biology makes sense except in the light of evolution'."
-summary: 'A geneticist and evolutionary biologist whose *Genetics and the Origin of Species* (1937) joined mathematical population genetics to field studies of *Drosophila*, a bridge work of the Modern Synthesis. Known for isolating mechanisms and "Nothing in biology makes sense except in the light of evolution".'
+description: "Theodosius Dobzhansky: genetics in wild populations, isolating mechanisms and species, the balance view, hybrid sterility, and evolution and faith."
+summary: 'Theodosius Dobzhansky was the Ukrainian-American geneticist who joined the mathematics of heredity with the study of wild populations. His *Genetics and the Origin of Species* (1937) is one of the founding books of the *modern synthesis*. Evolution was for him a change in the genetic make-up of populations. A species is held together, he argued, by what keeps it from breeding with others (*isolating mechanisms*). In wild fruit flies he found selection at work from season to season. "Nothing in biology makes sense except in the light of evolution", he wrote. This agreed for him with faith in God.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Dobzhansky
 
 # Theodosius Dobzhansky (1900–1975)
 
-Theodosius Dobzhansky, the geneticist and evolutionary biologist of [*Genetics and the Origin of Species*](#dobzhansky-1937) (1937), was born on 25 January 1900 in Nemyriv, Ukraine (then Russian Empire). He studied biology at the University of Kiev (graduated 1921). He taught at the Polytechnic Institute in Kiev and then at the University of Leningrad, working on *Drosophila* genetics and the genetics of ladybird beetles (*Coccinellidae*). He emigrated to the United States in 1927 on a Rockefeller Fellowship to work in Thomas Hunt Morgan's *Drosophila* laboratory at Columbia University — then the world centre of genetics.
+{% include person-summary.html %}
 
-He followed Morgan to the California Institute of Technology (1930). He was appointed professor of genetics at Columbia University (1940), where he remained until 1962. He was then professor of genetics at the Rockefeller Institute (later Rockefeller University), 1962–71. He was finally adjunct professor at the University of California, Davis, until his death. He was elected to the National Academy of Sciences (1941) and received the National Medal of Science (1964).
-
-Dobzhansky was a devout Russian Orthodox Christian throughout his life — unusual among twentieth-century evolutionary biologists — and saw no conflict between his faith and his science. He died on 18 December 1975 in Davis, California.
+[Dobzhansky](https://en.wikipedia.org/wiki/Theodosius_Dobzhansky) was born in Nemyriv, Ukraine, in 1900, and studied in Kiev. In 1927 he went to New York to work with the geneticist T. H. Morgan, and soon after moved with him to California. He was professor at Columbia University from 1940 to 1962, then at the Rockefeller Institute, and finally taught at Davis, California. He died there in 1975. [Richard Lewontin](/positioning/persons/l/lewontin/) was his student.
 
 ---
 
-## Genetics and the Origin of Species
+## Genetics and evolution
 
-The [1937 book](#dobzhansky-1937) — revised in 1941 and 1951, and replaced in 1970 by [*Genetics of the Evolutionary Process*](#dobzhansky-1970) — made the Modern Synthesis real. The contribution was not new theory but a new kind of integration: Dobzhansky took the mathematical models of population genetics and showed, species by species and population by population, that the predicted phenomena existed in nature.
+**The modern synthesis** is the union of Darwin's natural selection with genetics. Dobzhansky's book [*Genetics and the Origin of Species*](#dobzhansky-1937) (1937) brought two fields together. [Ronald Fisher](/positioning/persons/f/fisher/), [J. B. S. Haldane](/positioning/persons/h/haldane/) and [Sewall Wright](/positioning/persons/w/wright/) had worked out the mathematics of heredity and selection. Dobzhansky joined it with what is seen in living populations. For [Jerry Coyne](#coyne-2016) (2016) the synthesis began with this book. More is told under [integration with genetics](/positioning/subjects/d/darwinism/integration-with-genetics/).
 
-**Genetic variation in natural populations.** Dobzhansky's field studies of *Drosophila pseudoobscura* across the American West demonstrated that natural populations carry far more genetic variation than the prevailing theory (which expected populations to be largely homogeneous) predicted. The variation was structured geographically and seasonally — different chromosome inversions predominated at different altitudes and at different times of year, indicating that selection maintained the variation rather than eliminating it.
+**Evolution as change in populations.** Evolution is "a change in the genetic composition of populations", Dobzhansky wrote in [the same book](#dobzhansky-1937). The usual definition in textbooks says much the same: a change in how common the forms of a gene are in a population. What works in small steps within a population (*microevolution*) can in the end also bring forth new species (*macroevolution*), he held. More is told under [evolution in biology](/positioning/subjects/e/evolution/biology/).
 
-**The bridge.** The book connected the mathematical population genetics of [Fisher](/positioning/persons/f/fisher/), [Wright](/positioning/persons/w/wright/), and [Haldane](/positioning/persons/h/haldane/) with field observations of natural populations. Fisher and Wright had shown mathematically how gene frequencies change under selection, drift, and migration. Dobzhansky showed that these processes were operating in real populations, at measurable rates, producing observable patterns. The bridge was empirical: he made population genetics an observational science as well as a mathematical one.
+**Variation and selection in the wild.** Wild populations carry much inherited variation, Dobzhansky found, and selection acts on it. Selection can be seen at work in nature within a single year, Dobzhansky concluded from his studies of the fruit fly *Drosophila pseudoobscura*. In these flies pieces of a chromosome are sometimes turned round, and how common each form is changes with the height of the place and with the season ([1948](#dobzhansky-1948)). The studies form a long series, *Genetics of Natural Populations*, and some of them he wrote with Wright.
 
-**Isolating mechanisms and the species concept.** Dobzhansky developed the concept of reproductive isolating mechanisms — the biological barriers (behavioural, mechanical, temporal, gametic, hybrid inviability, hybrid sterility) that prevent gene flow between species. This gave the biological species concept its mechanistic content: species are reproductively isolated not by definition but by specific evolved barriers. [Mayr](/positioning/persons/m/mayr/) later gave the concept its most systematic treatment, but Dobzhansky's mechanistic framework preceded and shaped Mayr's formulation.
-
----
-
-## "Nothing in biology makes sense except in the light of evolution"
-
-Dobzhansky was a lifelong advocate for the centrality of [evolution](/positioning/subjects/e/evolution/) to all of biology.
-
-"Nothing in biology makes sense except in the light of evolution" is the title of Dobzhansky's [1973 essay](#dobzhansky-1973) in *The American Biology Teacher*, written, characteristically, as a defence of teaching evolution in schools from the perspective of a religious believer. The essay argues that the unity of biology — the shared genetic code, the homologies of anatomy, the patterns of biogeography — is unintelligible without the historical process that produced it. The phrase has become the most quoted single sentence in evolutionary biology.
+**The balance view.** Within a population many genes keep two or more forms, because selection itself holds them there, Dobzhansky argued. On the *classical* view of H. J. Muller there is one normal form of each gene, and the others are rare and mostly harmful. Lewontin and John Hubby took up the question with a new method in [1966](#lewontin-1966), and found much variation, but not what holds it there ([Brian Charlesworth and others](#charlesworth-2016)).
 
 ---
 
-## Students and influence
+## Species
 
-Dobzhansky trained a generation of evolutionary geneticists. His doctoral students include [Richard Lewontin](/positioning/persons/l/lewontin/), Bruce Wallace, and Francisco Ayala, among others. The Lewontin lineage is particularly significant: [Lewontin's gel electrophoresis studies](#lewontin-1966) of the 1960s, which revealed the extent of genetic variation in natural populations, were a direct extension of the programme Dobzhansky had begun with chromosome inversions in the 1930s.
+**Isolating mechanisms** is Dobzhansky's name for whatever keeps species from exchanging genes ([1937](#dobzhansky-1937); [Francisco Ayala and Walter Fitch](#ayala-1997)). They may live in different places, or not mate with each other. Or their offspring die, or are sterile.
 
-Dobzhansky's broader influence was as a synthesiser and communicator — he made population genetics accessible to field biologists, and he made evolutionary biology accessible to the public. His combination of fieldwork, mathematical sophistication, philosophical breadth, and rhetorical clarity has been widely cited as a model for what evolutionary biology could be.
+**The biological species concept.** A species is for Dobzhansky a group whose members can breed with one another, but not with other such groups ([1935](#dobzhansky-1935)). [Ernst Mayr](/positioning/persons/m/mayr/) gave this its best-known form in 1942.
 
-The Synthesis that Dobzhansky helped build treated macroevolution as the cumulative product of microevolutionary processes; whether that extrapolation holds became the central question of the punctuated equilibrium debate that [Gould](/positioning/persons/g/gould/) and [Eldredge](/positioning/persons/e/eldredge/) opened a generation later.
+**Allopatric speciation** is the forming of a new species where populations are cut off from one another, by a mountain or by the sea. While they are apart they change in different ways, and when they meet again their offspring may be sterile ([Coyne](#coyne-2016)).
+
+**The Dobzhansky–Muller model** explains how the hybrids of two species can be sterile, although selection works against sterility. Two populations that live apart change in different genes. Each change does no harm where it arises. Only when they meet, in the hybrid, do they not fit together. Dobzhansky tested this in 1936 on two kinds of *Drosophila pseudoobscura* ([Coyne](#coyne-2016)). William Bateson had had the thought before him, in 1909.
+
+---
+
+## Evolution and faith
+
+**"Nothing in biology makes sense except in the light of evolution"** is the title of an essay of [1973](#dobzhansky-1973). Without evolution, Dobzhansky wrote, biology is only a pile of facts. The great number of species can be understood, he argued, only if living things have adapted to many ways of living. That all of them use the same genetic code, and that embryos resemble one another, comes for him from common ancestors.
+
+**Creation by evolution.** "I am a creationist and an evolutionist", he wrote in the same essay: evolution is "God's, or Nature's method of creation". He admired the Jesuit Pierre Teilhard de Chardin, for whom evolution moves towards a final unity, and called him "one of the great thinkers of our age". But selection does not follow a plan laid down beforehand, Dobzhansky held ([1973](#dobzhansky-1973)). More is told under [evolution in metaphysics](/positioning/subjects/e/evolution/metaphysics/).
+
+---
+
+## Criticism
+
+**Most variation is not held by selection.** Against the balance view, later data on whole genomes favour Muller's side, concluded [Charlesworth and others](#charlesworth-2016) (2016): selection keeps several forms of a gene only in a small minority of cases.
 
 ---
 
 ## References
 
+- <span id="ayala-1997"></span>**[Ayala, Francisco J.](https://en.wikipedia.org/wiki/Francisco_J._Ayala)** and Walter M. Fitch (1997). [Genetics and the origin of species: an introduction](https://doi.org/10.1073/pnas.94.15.7691). *Proceedings of the National Academy of Sciences* 94(15): 7691–7697.
+- <span id="charlesworth-2016"></span>**Charlesworth, Brian**, Deborah Charlesworth, Jerry A. Coyne and Charles H. Langley (2016). [Hubby and Lewontin on protein variation in natural populations: when molecular genetics came to the rescue of population genetics](https://doi.org/10.1534/genetics.115.185975). *Genetics* 203(4): 1497–1503.
+- <span id="coyne-2016"></span>**Coyne, Jerry A.** (2016). [Theodosius Dobzhansky on hybrid sterility and speciation](https://doi.org/10.1534/genetics.115.184770). *Genetics* 202(1): 5–7.
+- <span id="dobzhansky-1935"></span>**Dobzhansky, Theodosius** (1935). [A critique of the species concept in biology](https://doi.org/10.1086/286379). *Philosophy of Science* 2(3): 344–355.
 - <span id="dobzhansky-1937"></span>**Dobzhansky, Theodosius** (1937). *Genetics and the Origin of Species*. New York: Columbia University Press. Revised editions 1941, 1951.
-- <span id="dobzhansky-1970"></span>**Dobzhansky, Theodosius** (1970). *Genetics of the Evolutionary Process*. New York: Columbia University Press.
+- <span id="dobzhansky-1948"></span>**Dobzhansky, Theodosius** (1948). [Genetics of natural populations. XVI. Altitudinal and seasonal changes produced by natural selection in certain populations of *Drosophila pseudoobscura* and *Drosophila persimilis*](https://doi.org/10.1093/genetics/33.2.158). *Genetics* 33(2): 158–176.
 - <span id="dobzhansky-1973"></span>**Dobzhansky, Theodosius** (1973). [Nothing in biology makes sense except in the light of evolution](https://doi.org/10.2307/4444260). *The American Biology Teacher* 35(3): 125–129.
 - <span id="lewontin-1966"></span>**[Lewontin, Richard C.](/positioning/persons/l/lewontin/)** and John L. Hubby (1966). [A molecular approach to the study of genic heterozygosity in natural populations. II. Amount of variation and degree of heterozygosity in natural populations of *Drosophila pseudoobscura*](https://doi.org/10.1093/genetics/54.2.595). *Genetics* 54(2): 595–609.
-
----
-
-See also: [Darwinism](/positioning/subjects/d/darwinism/) · [Evolution in Metaphysics](/positioning/subjects/e/evolution/metaphysics/)

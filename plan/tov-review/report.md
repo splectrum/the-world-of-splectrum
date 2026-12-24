@@ -142,3 +142,8 @@ What the reports agree on:
 - **Seed *Philosophical*** and **vocabulary, *Determinatio est negatio***: "every determination requires what it negates" is Hegel's sense of the formula. In Letter 50 Spinoza says that a limit belongs to what a thing is not; Robert Stern calls the two readings opposite.
 - **Seed *The arrow of time***: "independently developing" (Boltzmann and Gibbs): Gibbs names Boltzmann as a founder and says that the thought of the ensemble is perhaps first found in him (also author point 21).
 - **Seed *From arrow to historicity***: "importing low entropy … exporting high entropy" is later wording, not Schrödinger's own.
+- **Seed *The arrow of time***, l. 44 (Hawking): the quotation is not checked; the paper by Hawking, Laflamme and Lyons (1993, open at arXiv) says the same. "Is physical" stands under Landauer 1961, but the phrase is from his paper of 1991.
+- **Post of 2026-11-16** (Landauer): the quotation from the paper of 1996 is not checked (the paper is closed). Its open abstract has "Information is inevitably tied to a physical representation".
+- **Post of 2026-09-20** (Friston): "predictions descend and prediction errors ascend" stands under the free energy principle. It is *predictive coding* (Rao and Ballard, 1999), which Friston took up.
+- **Person page Boas**: the paragraph on the six Greenland Inuit whom Robert Peary brought to New York in 1897 after Boas had asked for one (Harper, 1986), is no longer on the page, by the rule *Ideas first*. It can come back if you want it there.
+- **Collingwood**: *The Principles of Art* and *The Idea of Nature* are only for loan at archive.org. If you can borrow them, most open quotations on five pages can be settled.

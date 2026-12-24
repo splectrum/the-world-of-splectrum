@@ -1,11 +1,10 @@
 # Open points for pages still to come
 
-Noted during batches 1 to 17 of the tone-of-voice review (`plan/tov-review/plan.md`). Each is to be settled when its page is reworked; it then leaves this list.
+Noted during batches 1 to 18 of the tone-of-voice review (`plan/tov-review/plan.md`). Each is to be settled when its page is reworked; it then leaves this list.
 
 **Person pages**
 
 - `de-vries`: "anticipated the gene concept".
-- `dobzhansky`: "direct extension".
 - `price`: the year 1972.
 - `mac-lane`: a reference; Lambek's "semantic types" ascribed to Husserl was not checked.
 - `arendt`: Habermas's objection names no work (also in `power-critique-and-the-radical-traditions`).

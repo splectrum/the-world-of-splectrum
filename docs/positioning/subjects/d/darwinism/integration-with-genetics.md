@@ -35,7 +35,7 @@ The population geneticists had reconciled Darwin and Mendel mathematically. The 
 
 [Theodosius Dobzhansky](#dobzhansky-1937)'s *Genetics and the Origin of Species* (1937) was the bridge work — connecting population genetics with field observations of natural populations. Dobzhansky showed that the genetic variation population geneticists modelled mathematically was observable in real populations and subject to natural selection in the wild.
 
-[Ernst Mayr](#mayr-1942)'s *Systematics and the Origin of Species* (1942) contributed the biological species concept — species as reproductively isolated populations — and the theory of geographic speciation: new species arise when populations are isolated by geographic barriers and diverge under different selection pressures until they can no longer interbreed.
+[Ernst Mayr](#mayr-1942)'s *Systematics and the Origin of Species* (1942) gave the biological species concept — species as reproductively isolated populations, as Dobzhansky had put it in 1935 — its best-known form, and contributed the theory of geographic speciation: new species arise when populations are isolated by geographic barriers and diverge under different selection pressures until they can no longer interbreed.
 
 [George Gaylord Simpson](#simpson-1944)'s *Tempo and Mode in Evolution* (1944) brought paleontology into the synthesis, arguing that the patterns visible in the fossil record — including apparently rapid evolutionary change — were compatible with the gradual, gene-frequency-change processes of population genetics.
 

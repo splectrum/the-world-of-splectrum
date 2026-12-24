@@ -83,7 +83,7 @@ One can also begin elsewhere. "A person is a person through other persons," one 
 - <span id="locke-1689c"></span>**[Locke, John](/positioning/persons/l/locke/)** (1689). *Epistola de tolerantia*. Gouda: Justus van der Hoeve. English: [*A Letter Concerning Toleration*](https://archive.org/details/nby_540263), tr. William Popple. London: Awnsham Churchill, 1689.
 - <span id="miller-1995"></span>**Miller, David** (1995). [*On Nationality*](https://doi.org/10.1093/0198293569.001.0001). Oxford: Clarendon Press.
 - <span id="mouffe-2000"></span>**[Mouffe, Chantal](https://en.wikipedia.org/wiki/Chantal_Mouffe)** (2000). *The Democratic Paradox*. London: Verso.
-- <span id="nagel-2005"></span>**Nagel, Thomas** (2005). [The problem of global justice](https://doi.org/10.1111/j.1088-4963.2005.00027.x). *Philosophy & Public Affairs* 33(2): 113–147.
+- <span id="nagel-2005"></span>**[Nagel, Thomas](/positioning/persons/n/nagel/)** (2005). [The problem of global justice](https://doi.org/10.1111/j.1088-4963.2005.00027.x). *Philosophy & Public Affairs* 33(2): 113–147.
 - <span id="okin-1999"></span>**[Okin, Susan Moller](https://en.wikipedia.org/wiki/Susan_Moller_Okin)** (1999). *Is Multiculturalism Bad for Women?* With respondents. Princeton: Princeton University Press.
 - <span id="popper-1945"></span>**[Popper, Karl](/positioning/persons/p/popper/)** (1945). *The Open Society and Its Enemies*, 2 vols. London: Routledge.
 - <span id="rawls-1993"></span>**[Rawls, John](/positioning/persons/r/rawls/)** (1993). *Political Liberalism*. New York: Columbia University Press.

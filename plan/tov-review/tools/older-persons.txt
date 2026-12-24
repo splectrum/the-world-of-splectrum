@@ -1,16 +1,4 @@
 # Older person pages still to rework, most linked first (page, number of linking pages, counted 2026-12-24). A finished page leaves this list.
-w/wallace-d 11
-a/aquinas 10
-b/boas 10
-c/collingwood 10
-d/dobzhansky 10
-f/friston 10
-g/galileo 10
-h/hawking 10
-h/hazen 10
-h/hilbert 10
-l/landauer 10
-m/morgan-cl 10
 n/nagel 10
 t/turing 10
 v/von-uexkull 10

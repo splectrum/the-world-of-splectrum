@@ -20,7 +20,7 @@ Draw a curved line. A geometer sees a relation between two quantities. A physici
 
 ## From science to culture
 
-Cassirer came from a school in Marburg that began with science. There is physics. What must one presuppose if it is to be possible? [Hermann Cohen](/positioning/persons/c/cohen/) had asked so. In [1910](#cassirer-1910) Cassirer showed how science had changed. It no longer asks what things are made of, but how they are related.
+Cassirer came from a school in Marburg that began with science. There is physics. What must one presuppose if it is to be possible? [Hermann Cohen](/positioning/persons/c/cohen/) had asked so. In [1910](#cassirer-1910) Cassirer argued that science had changed. It no longer asks what things are made of, but how they are related.
 
 Then he took a further step. There is not only physics. There are languages, myths, prayers and paintings. For each of them one can ask how it orders the world. "The critique of reason becomes a critique of culture", he writes in the first volume of the [*Philosophy of Symbolic Forms*](#cassirer-1923) (1923, as [Jeremy Heis](#heis-2026) quotes it). In Einstein's theory every observer measures in another way, and none has a privileged place. In a similar way he wanted to think of the forms. In Hamburg a library helped him, which Aby Warburg had collected on myths and rituals ([Michael Friedman](#friedman-2022) tells of this way).
 

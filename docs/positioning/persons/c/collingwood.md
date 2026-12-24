@@ -1,75 +1,89 @@
 ---
 layout: default
-lastmod: 2026-12-16
+lastmod: 2026-12-24
 title: "R. G. Collingwood (1889–1943)"
-description: "Collingwood identified art with expression and language with art — failed expression produces corrupt consciousness, the worst disease of mind."
-summary: 'An Oxford philosopher, historian and archaeologist of Roman Britain. Known for the expression theory of *The Principles of Art* (1938): art as expression, art and language as one, corrupt consciousness; for re-enactment in *The Idea of History*, and for metaphysics as the study of absolute presuppositions.'
+description: "R. G. Collingwood: history as re-enactment of thought, question and answer, absolute presuppositions, art as expression, and the idea of nature."
+summary: 'R. G. Collingwood was the English philosopher and archaeologist for whom the historian must think the thoughts of the past again (*re-enactment*). An action is explained by the reasons that somebody had, he held, and not by a general law. A statement, in his view, can be understood only as the answer to a question. All inquiry rests for him on *absolute presuppositions*, which are neither true nor false. An artist, in his view, does not start with a finished feeling, but finds out by expressing it what it is (*art as expression*).'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Collingwood
 
 # R. G. Collingwood (1889–1943)
 
-[R. G. Collingwood](https://plato.stanford.edu/entries/collingwood/), the Oxford philosopher, historian and archaeologist of [*The Principles of Art*](#collingwood-1938) (1938) and [*The Idea of History*](#collingwood-1946), was born in 1889 in Cartmel Fell, Lancashire, the son of the painter and antiquary W. G. Collingwood (John Ruskin's secretary). He was educated at Rugby and University College Oxford, and was a Fellow of Pembroke College from 1912. [*Speculum Mentis*](#collingwood-1924) (1924) set out five forms of experience: art, religion, science, history, philosophy; [*An Essay on Philosophical Method*](#collingwood-1933) (1933) the overlap of classes and the scale of forms. He spent summers directing excavations of Roman sites in northern England — [*The Archaeology of Roman Britain*](#collingwood-1930) (1930) and contributions to [*Roman Britain and the English Settlements*](#collingwood-1936) (1936). The archaeological work was not a hobby alongside philosophy; it was the laboratory in which his [philosophy of history](/positioning/subjects/p/philosophy-of-history/) was forged. He was Waynflete Professor of Metaphysical Philosophy at Oxford from 1935. A series of strokes from 1938 left him increasingly debilitated; he died in 1943, at fifty-three.
+{% include person-summary.html %}
+
+[Collingwood](https://plato.stanford.edu/entries/collingwood/) was born in 1889 near Windermere in the north of England. His father, an artist and archaeologist, was the secretary of John Ruskin. He studied in Oxford and taught there from 1912, from 1935 as professor of metaphysical philosophy. In the summers he led excavations in the north of England, and he became a leading expert on Roman Britain. He died in Coniston in 1943. *The Idea of Nature* and *The Idea of History* came out after his death.
 
 ---
 
-## Key concepts
+## History
 
-**Art as expression of emotion.** Collingwood held that art is expression: not imitation, not craft, not amusement, but the process by which confused feeling becomes articulate, so that a person "becomes conscious of what it is that he is expressing". The artist does not begin with a known emotion and then find a vehicle for it. The artist begins in a condition of agitation — "I feel... I don't know what I feel." The act of expression is the process by which this confused psychic disturbance becomes articulate. The emotion and its expression arise together; neither precedes the other. This rules out the craft model, where the end precedes the means: in art proper, the artist cannot know what they feel until the work is done.
+**Re-enactment** is Collingwood's name for what historians do: they think again what somebody thought in the past ([*The Idea of History*](#collingwood-1946), 1946). An event in history has an outside, the movements of bodies, and an inside, the thoughts of those who acted. To understand why Caesar crossed the Rubicon, one must think through what he thought. "All history is the history of thought" (quoted by [Jouni-Matti Kuukkanen](#kuukkanen-2026)). What geologists tell of the Earth is for him therefore not history.
 
-**Art, craft, amusement, magic.** Collingwood distinguishes what art is from what it is not. Craft has a plan, separates means from ends, works with raw material toward a predetermined result. Amusement stimulates emotion and discharges it — the audience leaves satisfied but unchanged. Magic arouses emotions for their practical utility — a war dance instils courage. Art proper is what remains when you strip away the craft-structure, the amusement-function, and the magical-function.
+**Reasons, not laws.** An action is explained when one sees the thought that makes sense of it, Collingwood held. A general law, as in the sciences of nature, is not needed. William Dray later used this against Carl Hempel ([Giuseppina D'Oro and James Connelly](#doro-2026)). More is told under [the critical tradition](/positioning/subjects/p/philosophy-of-history/the-critical-tradition/).
 
-**Corrupt consciousness.** When a person is aware of a feeling but refuses to acknowledge it — disowns it, represses it, projects it — the feeling remains shut up at the psychic level, excluded from conscious articulation. "If he deceives himself in this matter, he has sown in himself a seed which, unless he roots it up again, may grow into any kind of wickedness". Corrupt consciousness extends from the individual to the collective: "no community altogether knows its own heart; and by failing in this knowledge a community deceives itself on the one subject concerning which ignorance means death". Art is "the community's medicine for the worst disease of mind."
-
-**Language and art.** Language in its original state is not referential — it does not begin as a system for labelling objects. "In its original or native state, language is imaginative or expressive"; it is "an imaginative activity whose function is to express emotion" ([*The Principles of Art*](#collingwood-1938), p. 225). Since all expression is linguistic and all art is expression, every artistic act is a linguistic act and every genuinely expressive linguistic act is an artistic act. "Every utterance and every gesture that each one of us makes is a work of art" (p. 285). "Art must be language", he concluded: both are the one activity of making emotion lucid and intelligible.
-
-**The three levels of mind.** Collingwood distinguishes psychical experience (raw feeling, shared with animals), consciousness or imagination (where feeling is retained, transformed, and made articulate — where art happens), and intellect (analytical thought, relations between ideas). The crucial transition is from the first level to the second: psychic feelings must be raised to the imaginative level through an act of consciousness.
-
-**The community's role.** This is where Collingwood departs from [Croce](/positioning/persons/c/croce/). The artist "undertakes his artistic labour not as a personal effort on his own private behalf, but as a public labour on behalf of the community." The audience is collaborative, not receptive — understanding a work means re-performing the expressive act. Artists are formed by their communities and borrow freely from existing achievements. Expression is communal in its source and its destination.
+**Against closed cultures.** [Oswald Spengler](/positioning/persons/s/spengler/) cut history into cultures that are closed in themselves, Collingwood objected in [1927](#collingwood-1927), and so could not say what one age takes over from another.
 
 ---
 
-## Beyond aesthetics
+## Philosophy
 
-**[The Idea of Nature](#collingwood-1945)** (1945, posthumous). On [Galileo](/positioning/persons/g/galileo/): "the exclusion of everything qualitative and the restriction of natural reality to a complex of quantities … The principle of science as understood by Galileo is that nothing is scientifically knowable except what is measurable." What is left out has to go somewhere: "that which has been extruded from the concept of nature must find a lodgement somewhere else in metaphysical theory. These homeless entities fall into two main divisions: first, qualities in general; secondly, minds. According to Galileo, whose views on this subject were adopted by Descartes and Locke and became what may be called the orthodoxy of the seventeenth century, minds form a class of beings outside nature, and qualities are explained as appearances to minds." Each cosmological movement "was followed by a movement in which the focus of interest shifted from nature to mind": in the eighteenth century "the centre of gravity in philosophical thought swung over from the theory of nature to the theory of mind, Berkeley being the critical point here as Socrates was for the Greeks". The book follows the idea of nature in Greek, Renaissance and modern cosmology.
+**The logic of question and answer.** A statement can be understood, and can be true or false, only as the answer to a question, Collingwood held ([*An Autobiography*](#collingwood-1939), 1939). Whoever does not know the question does not know what is being said. [Hans-Georg Gadamer](/positioning/persons/g/gadamer/) took this up.
 
-**[The Idea of History](#collingwood-1946)** (1946, posthumous). The historian's task is to discover the thought behind the action — to re-enact past thought in the historian's own mind. Not psychological reproduction but recovery of propositional content: the reasons, intentions, and beliefs that made the action intelligible. From his archaeological work, Collingwood learned that "knowledge comes only by answering questions" — evidence means nothing apart from the question it is summoned to answer. The logic of question and answer is set out in [*An Autobiography*](#collingwood-1939) (1939).
+**Absolute presuppositions** are assumptions that do not answer any question, but make questions possible ([*An Essay on Metaphysics*](#collingwood-1940), 1940). Medicine, for example, asks for the cause of an illness, and takes it that illnesses have causes which one can bring about or prevent. Such presuppositions are for Collingwood neither true nor false. The task of metaphysics is in his view to find out which ones people have made, and when.
 
-**[An Essay on Metaphysics](#collingwood-1940)** (1940). Metaphysics is the historical study of absolute presuppositions — the foundational assumptions that make particular forms of inquiry possible. Absolute presuppositions do not answer questions; they are what makes questions possible. They are not true or false. Different epochs rest on different presuppositions. Metaphysics is necessarily historical. Honest historical comparison, he writes, "will convince the metaphysician … that there are no 'eternal' or 'crucial' or 'central' problems in metaphysics" (ch. VII), and "The metaphysicians who believe in eternal problems are bad historians, or they would not believe in eternal problems" (ch. VIII, note). [*An Autobiography*](#collingwood-1939) (1939) makes the same case from the history of political theory. Whether he rejected eternal problems outright is disputed: [E. F. Bertoldi](#bertoldi-1985) (1985) reads the late works as denying them, while [G. Vanheeswijck](#vanheeswijck-2001) (2001) holds that for Collingwood philosophical questions are "à la fois historiques et éternelles".
+**No eternal problems.** Collingwood wrote that "there are no 'eternal' or 'crucial' or 'central' problems in metaphysics", and that those who believe in them "are bad historians" ([1940](#collingwood-1940)). [E. F. Bertoldi](#bertoldi-1985) (1985) finds this denial in his last writings, while for [Guido Vanheeswijck](#vanheeswijck-2001) (2001) philosophical questions are for Collingwood both historical and eternal.
 
-**[The New Leviathan](#collingwood-1942)** (1942). Written during the war, debilitated by strokes. Civilisation is the progressive refinement of moral understanding; barbarism is not primitive simplicity but the active revolt against civilisation — the deliberate rejection of duty, reason, and self-knowledge. His target is Nazism and Fascism, understood not as throwbacks but as modern forms of barbarism that attack civilisation from within.
+**The overlap of classes.** The concepts of philosophy overlap, Collingwood held, while those of the sciences exclude one another ([*An Essay on Philosophical Method*](#collingwood-1933), 1933). One and the same act can be pleasant, useful and right.
+
+**Nature without mind.** Since [Galileo Galilei](/positioning/persons/g/galileo/) nature has been what can be measured, Collingwood argued in [*The Idea of Nature*](#collingwood-1945) (1945). Whatever does not fit, colours and tastes on the one side and minds on the other, had to be put somewhere else. "Minds form a class of beings outside nature" on this view. In this way philosophy turned from nature to the mind, he held. More is told under [philosophy and the special sciences](/positioning/subjects/m/metaphilosophy/western/philosophy-and-the-special-sciences/).
+
+**Civilisation and barbarism.** [*The New Leviathan*](#collingwood-1942) (1942) defends civilisation against those who attack it from within and without. Collingwood saw it as his contribution to the war effort ([D'Oro and Connelly](#doro-2026)).
 
 ---
 
-## Contested receptions
+## Art
 
-**Wollheim's critical study.** [Richard Wollheim](#wollheim-1968)'s *Art and Its Objects* (1968) read the "Croce-Collingwood theory" as holding that the work of art is an inner mental state that may be externalised but need not be, and he held that Book I of [*The Principles of Art*](#collingwood-1938), which says so, contradicts Book III, where the audience is a collaborator. Collingwood called Book I "avowedly provisional", yet Book III repeats that "the painted picture is not the work of art in the proper sense of that phrase" (p. 305). [Aaron Ridley](#ridley-1997) (1997) answered that Collingwood never held the ideal theory; [Damla Dönmez](#donmez-2015) (2015), who sets out both, that he held it, and consistently.
+**Art as expression.** Art is for Collingwood the expression of a feeling that becomes clear only by being expressed. Somebody who is about to make a work of art feels "a perturbation or excitement" and does not yet know what it is, Collingwood held in [*The Principles of Art*](#collingwood-1938) (1938). By expressing it they find out ([Gary Kemp](#kemp-2021)). [Benedetto Croce](/positioning/persons/c/croce/) had also taken art as expression, but for him it begins with something that is already clear.
 
-**The "Croce-Collingwood theory" label.** The label treats the two theories as interchangeable. The [*Stanford Encyclopedia*](#kemp-2021) grants that there are differences but finds that "the established picture is not inaccurate".
+**Art and craft.** Craft begins with a plan and knows its end beforehand, while art proper does not, Collingwood held ([1938](#collingwood-1938)). Whoever sets out to arouse a feeling practises a craft. If the feeling is to be used, as in a war dance, he calls this *magic*, and if it is only to be enjoyed and let go, *amusement*.
 
-**Recent revivals.** Ridley, Davies, Wiltsher, and others have argued that the real Collingwood — the one who wrote Books II and III — has never been properly engaged with by his critics. Davies proposes a performance reading: the work of art as an activity rather than the product of an activity.
+**Art and language** are for Collingwood at bottom the same. Language is first of all expression, and only later does it name things. "Every utterance and every gesture that each one of us makes is a work of art" ([1938](#collingwood-1938), quoted by [Kemp](#kemp-2021)).
+
+**The work of art** proper is for Collingwood not the painted canvas, but the experience of the person who makes or understands it. Because Croce held something similar, this is often called the *Croce–Collingwood theory* ([Kemp](#kemp-2021)).
+
+**Corrupt consciousness.** Somebody can disown a feeling instead of becoming aware of it. This Collingwood calls a *corruption of consciousness*, and art is for him the medicine against it ([1938](#collingwood-1938)).
+
+**The audience.** Whoever understands a work of art goes through the same experience again, Collingwood held. Artist and public therefore work together ([Kemp](#kemp-2021)). Croce had stayed with the individual.
+
+---
+
+## Criticism
+
+**Nobody can look into the minds of others**, objected critics of re-enactment, among them Patrick Gardiner. [D'Oro and Connelly](#doro-2026) name a second possible objection, that much of what people do is not reasonable. For them both miss the point: Collingwood says what history is about, and does not offer a method.
+
+**If the work of art is an experience, two people cannot disagree about it**, objected [Gary Kemp](#kemp-2021) (2021). Whether this view agrees with what Collingwood says of the audience was examined by [Richard Wollheim](#wollheim-1972) (1972). For [Aaron Ridley](#ridley-1997) (1997) Collingwood never held that the work is only in the head. For [Damla Dönmez](#donmez-2015) (2015) he did, and without contradiction.
 
 ---
 
 ## References
 
 - <span id="bertoldi-1985"></span>**Bertoldi, E. F.** (1985). [Collingwood and eternal philosophical problems](https://doi.org/10.1017/S0012217300040270). *Dialogue* 24(3): 387–397.
-- <span id="collingwood-1924"></span>**Collingwood, R. G.** (1924). [*Speculum Mentis, or The Map of Knowledge*](https://archive.org/details/speculummentisor0000rgco). Oxford: Clarendon Press.
-- <span id="collingwood-1930"></span>**Collingwood, R. G.** (1930). [*The Archaeology of Roman Britain*](https://archive.org/details/archaeologyofrom0000rgco). London: Methuen.
+- <span id="collingwood-1927"></span>**Collingwood, R. G.** (1927). [Oswald Spengler and the theory of historical cycles](https://doi.org/10.1017/S0003598X00000685). *Antiquity* 1(3): 311–325.
 - <span id="collingwood-1933"></span>**Collingwood, R. G.** (1933). *An Essay on Philosophical Method*. Oxford: Clarendon Press.
-- <span id="collingwood-1936"></span>**Collingwood, R. G.** and J. N. L. Myres (1936). *Roman Britain and the English Settlements*. Oxford: Clarendon Press.
 - <span id="collingwood-1938"></span>**Collingwood, R. G.** (1938). *The Principles of Art*. Oxford: Clarendon Press.
 - <span id="collingwood-1939"></span>**Collingwood, R. G.** (1939). *An Autobiography*. Oxford: Oxford University Press.
 - <span id="collingwood-1940"></span>**Collingwood, R. G.** (1940). *An Essay on Metaphysics*. Oxford: Clarendon Press.
 - <span id="collingwood-1942"></span>**Collingwood, R. G.** (1942). *The New Leviathan, or Man, Society, Civilization and Barbarism*. Oxford: Clarendon Press.
 - <span id="collingwood-1945"></span>**Collingwood, R. G.** (1945). *The Idea of Nature*. Oxford: Clarendon Press.
 - <span id="collingwood-1946"></span>**Collingwood, R. G.** (1946). *The Idea of History*, ed. T. M. Knox. Oxford: Clarendon Press.
+- <span id="doro-2026"></span>**D'Oro, Giuseppina** and James Connelly (2026). [Robin George Collingwood](https://plato.stanford.edu/entries/collingwood/). *Stanford Encyclopedia of Philosophy*.
 - <span id="donmez-2015"></span>**Dönmez, Damla** (2015). [Collingwood and 'art proper': from idealism to consistency](https://doi.org/10.33134/eeja.137). *Estetika: The European Journal of Aesthetics* 52(2): 152–163.
 - <span id="kemp-2021"></span>**Kemp, Gary** (2021). [Collingwood's aesthetics](https://plato.stanford.edu/entries/collingwood-aesthetics/). *Stanford Encyclopedia of Philosophy* (first published 21 August 2007; substantive revision 30 November 2021).
+- <span id="kuukkanen-2026"></span>**Kuukkanen, Jouni-Matti** (2026). [Philosophy of history and historiography](https://plato.stanford.edu/entries/history/). *Stanford Encyclopedia of Philosophy* (first published 18 November 2026).
 - <span id="ridley-1997"></span>**Ridley, Aaron** (1997). [Not ideal: Collingwood's expression theory](https://doi.org/10.2307/431797). *Journal of Aesthetics and Art Criticism* 55(3): 263–272.
 - <span id="vanheeswijck-2001"></span>**Vanheeswijck, Guido** (2001). [Robin George Collingwood on eternal philosophical problems](https://doi.org/10.1017/S0012217300018928). *Dialogue* 40(3): 555–570.
-- <span id="wollheim-1968"></span>**[Wollheim, Richard](https://en.wikipedia.org/wiki/Richard_Wollheim)** (1968). *Art and Its Objects: An Introduction to Aesthetics*. New York: Harper & Row.
+- <span id="wollheim-1972"></span>**[Wollheim, Richard](https://en.wikipedia.org/wiki/Richard_Wollheim)** (1972). On an alleged inconsistency in Collingwood's aesthetic. In Michael Krausz (ed.), *Critical Essays on the Philosophy of R. G. Collingwood*. Oxford: Clarendon Press.
 
 ---
 

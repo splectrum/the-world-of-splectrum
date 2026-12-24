@@ -1,50 +1,91 @@
 ---
 layout: default
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 title: "Karl Friston (1959–)"
-description: "British neuroscientist of the free energy principle, active inference and predictive coding, and earlier of brain-imaging statistics: SPM, VBM and DCM."
-summary: 'A neuroscientist who built standard tools of brain imaging (SPM, VBM, DCM) and then proposed the free energy principle: a persisting system must act as if it minimises variational free energy. Known also for active inference, predictive coding and the Markov blanket.'
+description: "Karl Friston: the free energy principle, predictive coding, active inference, the Markov blanket, brain imaging methods, and what critics object."
+summary: 'Karl Friston is the British neuroscientist who holds that every living thing must avoid being surprised too much. This is his *free energy principle*, proposed for the brain and for all living things. To avoid surprise it can change its picture of the world, or act on the world (*active inference*). The brain is for him a *generative model* of its world, which predicts what the senses will report. His methods for analysing images of the brain are widely used. The principle itself cannot be refuted, he grants, and critics doubt that it says what a living thing is.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Friston
 
 # Karl Friston (1959–)
 
-Karl Friston, the neuroscientist of the free energy principle and of brain-imaging statistics, was born on 12 July 1959 in York, England. He read natural sciences — physics and psychology — at Cambridge, took his medical degree in London, then trained in psychiatry; his research career began in schizophrenia, where he developed the dysconnection hypothesis — schizophrenia as a disorder of connectivity between brain regions rather than of any single region. The clinical question of how to measure connectivity led to the methodological work that made his name: statistical parametric mapping (SPM), the framework that became the standard for analysing functional brain images, followed by voxel-based morphometry (VBM) and dynamic causal modelling (DCM). These tools are universally adopted infrastructure, and have had their own contested moment: [Eklund, Nichols and Knutsson](#eklund-2016) (2016) showed that widely used cluster-inference settings, in SPM among other packages, could inflate false-positive rates well beyond their nominal levels, prompting corrections across the field. He became a Fellow of the Royal Society (2006). He became Scientific Director of the Wellcome Centre for Human Neuroimaging at University College London.
+{% include person-summary.html %}
 
-The free energy principle emerged in the mid-2000s — ["A theory of cortical responses"](#friston-2005) (2005), ["A free energy principle for the brain"](#friston-2006) (2006), and the full statement ["The free-energy principle: a unified brain theory?"](#friston-2010) (2010). Later phases extended the ambition beyond the brain to life as such, via the Markov blanket formalism. In 2022 he joined VERSES AI as Chief Scientist, proposing active inference as an alternative paradigm to mainstream machine learning.
+[Friston](https://en.wikipedia.org/wiki/Karl_J._Friston) was born in York in 1959. He studied natural sciences in Cambridge and medicine in London, and trained as a psychiatrist in Oxford. He is professor at University College London, where he led the centre for brain imaging. In 2006 he became a Fellow of the Royal Society.
 
 ---
 
-## The free energy principle
+## Images of the brain
 
-**The principle.** [Friston](#friston-2010) proposed that everything a brain does — perceiving, learning, acting — is one process: minimising the gap between what its model of the world predicts and what actually arrives. The free energy principle states it at full generality: any self-organising system that persists must act as if it minimises variational free energy, an information-theoretic bound on surprise. Organisms persist by keeping themselves within viable states, and mathematically this is equivalent to minimising surprise — how improbable the current sensory input is under the organism's model. Surprise itself cannot be computed directly, but variational free energy is a computable upper bound on it; minimise the bound and surprise is kept low. On the principle, the brain maintains a generative model — a model of the world that projects predictions of incoming signals; predictions descend the cortical hierarchy, prediction errors ascend, and the system revises itself continuously toward better prediction. The principle is deliberately general: it applies to any system that maintains its form against dissipation. ["Life as we know it"](#friston-2013) (2013) makes the case for life as such: life is an inevitable and emergent property of any random dynamical system with a Markov blanket, and living systems, unlike a stone, act on their environment.
+**Statistical parametric mapping** (*SPM*) asks at each point of a brain image whether the activity there follows the task that the person is doing, and draws a map of the results. Friston developed it with others ([1994](#friston-1994)). It is widely used.
 
-**Predictive coding — the process theory.** The principle says what must happen; process theories say how a brain might do it. The leading one is predictive coding, whose lineage predates the principle ([Rajesh Rao and Dana Ballard](#rao-1999)'s 1999 model of visual cortex) and was later absorbed into it: each cortical level predicts the activity of the level below, only the errors — the differences between prediction and arrival — propagate upward, and the model revises until the errors quiet. The evidence attaches to the process theory, not the principle: repetition suppression (responses falling as a stimulus becomes predictable), the mismatch negativity (a signal thrown up precisely when a prediction fails), and laminar recordings looking for predictions and errors in separate cortical layers — with suggestive but still contested results. In philosophy of mind the process theory became a movement of its own: [Andy Clark](#clark-2013) and [Jakob Hohwy](#hohwy-2013) developed predictive processing into a general account of mind, carrying Friston's framework to audiences well beyond neuroscience.
+**Voxel-based morphometry** compares the anatomy of brains point by point ([John Ashburner and Friston](#ashburner-2000), 2000).
 
-**Active inference.** Perception updates the model to fit the world; action changes the world to fit the model. Both minimise the same quantity. Planning becomes inference over futures — selecting the actions expected to minimise free energy going forward. This is the part Friston advances as a paradigm for artificial intelligence, distinct from the mathematics machine learning already shares with him: variational free energy is the negative of the evidence lower bound that variational autoencoders optimise, so the objective is unremarkable in the field — the distinctive claim is the mechanism.
+**Dynamic causal modelling** infers which regions of the brain act on which others ([2003](#friston-2003)).
 
-**The live disputes.** Four run through the reception. *Falsifiability:* Friston himself concedes the principle is not falsifiable — like Hamilton's principle of least action, it is to be judged by usefulness rather than test. [Andrews](#andrews-2021) (2021) argues that demands for falsifiability rest on a category error — the principle is a model structure, not an empirical theory; [Colombo and Wright](#colombo-2021) (2021) find its status "muddled": if it is a tautology it may be trivial, and it does not uncover mechanisms. *The Markov blanket:* the formalism draws a statistical boundary between a system's internal states and the world, and the wider literature treats that boundary as the boundary of the organism or the mind. [Bruineberg, Dołęga, Dewhurst and Baltieri](#bruineberg-2022) (2022) argue this conflates a modest statistical construct with a metaphysically loaded one, and that the ontological conclusions do not follow from the mathematics; enactivist critics press the related objection that inference and internal models are the wrong ontology for life and mind. *Dopamine:* the best-evidenced prediction-error result in neuroscience — [Schultz, Dayan and Montague](#schultz-1997)'s 1997 finding that midbrain dopamine neurons signal reward prediction error — belongs to reinforcement learning's frame, not perceptual inference. Friston reinterprets dopamine as encoding the precision of prediction errors; the mainstream reading keeps it as reward error. *The dark room:* this objection comes from inside the programme's own logic: if a system exists by minimising surprise, why does it not seek out the least surprising environment available — a dark, quiet corner — and stay there forever? The standard reply is that an organism's generative model encodes expectations of the states its kind occupies — a fish expects water — so the dark room is itself surprising relative to the model; in [Friston, Christopher Thornton and Andy Clark](#friston-2012)'s paper of 2012, "a dark room will afford low levels of surprise if, and only if, the agent has been optimized by evolution (or neurodevelopment) to predict and inhabit it". [Daniel Little and Friedrich Sommer](#little-2013) (2013) answered that "The default to an evolutionarily encoded prior to avoid such untenable behaviors is unsatisfying".
+**The dysconnection hypothesis** says that in schizophrenia the trouble lies less in single regions of the brain than in the way they are connected. Friston proposed it with Chris Frith in [1995](#friston-1995).
+
+---
+
+## The brain as a model of the world
+
+**The free energy principle** says that whatever lives must keep low the surprise that its senses give it ([2006](#friston-2006); [2010](#friston-2010)). A living thing can last only in a few of all possible states. *Surprise* is not meant as a feeling here: it says how improbable a state is for such a being. For a fish, to be out of the water is a surprising one. No living thing can calculate its surprise, Friston holds. But it can keep low another quantity, the *free energy*, which is never smaller than the surprise.
+
+**Variational free energy** is the full name of this quantity. In the simplest case it is the difference between what the model predicts and what the senses report ([2010](#friston-2010)). It comes from statistics, and is not the free energy that is spoken of in [thermodynamics](/positioning/subjects/t/thermodynamics/).
+
+**The generative model** is a model from which one can work out what the senses should report. The brain is such a model of its world, Friston holds ([2010](#friston-2010)). The thought goes back to Hermann von Helmholtz in the nineteenth century, for whom perceiving is an unconscious inference.
+
+**Predictive coding** is the idea that the brain guesses what will come. Higher levels send predictions down, and lower levels send back only what does not fit, the *prediction errors*. For Friston this is one way to keep free energy low. [Rajesh Rao and Dana Ballard](#rao-1999) proposed it for vision in 1999. Friston made it part of a theory of the whole cortex ([2005](#friston-2005)). As a general account of the mind it is called *predictive processing*, which [Andy Clark](/positioning/persons/c/clark-a/) and Jakob Hohwy developed. More is told under [process models of the brain](/positioning/subjects/c/cognition/neuroscience/process-models/).
+
+**Active inference** is the thought that acting, too, serves to keep free energy low. Either I change my model until it fits what I sense, which is perceiving. Or I act until I sense what I expected. Somebody who expects to be warm puts on a coat. For Friston and his colleagues one can explain behaviour in this way without speaking of rewards ([2009](#friston-2009)).
+
+**Precision and attention.** Not every prediction error counts the same. The more reliable it is, the more weight it has. This weight is its *precision*, and to attend to something is to raise this weight, Friston argues ([2010](#friston-2010)). The usual view is that the messenger substance dopamine signals errors in the prediction of rewards ([Wolfram Schultz and others](#schultz-1997), 1997). Friston and his colleagues propose that it signals such weights instead ([2012b](#friston-2012b)).
+
+---
+
+## Life
+
+**The Markov blanket** is a border in the statistical sense. It is made up of states that stand between an inside and an outside, so that the two act on each other only through them. For Friston a cell with its membrane is an example. Whatever has such a border and lasts behaves as if it had a model of what is outside, Friston argues in ["Life as we know it"](#friston-2013) (2013). Life is for him therefore "an inevitable and emergent property" of such systems. Living systems "act on their environment", he writes there, "unlike a petrified stone".
+
+---
+
+## Criticism
+
+**The principle cannot be refuted.** As a mathematical statement it is "not falsifiable", Friston and his colleagues grant ([2023](#friston-2023)). What can be tested is each model that one builds with its help. What kind of statement the principle is remains unclear, object [Matteo Colombo and Cory Wright](#colombo-2021) (2021).
+
+**Whoever avoids surprise should stay in a dark room** where nothing happens, critics object. Why does no animal do this? Because it does not expect to be in the dark, answered [Friston, Christopher Thornton and Andy Clark](#friston-2012) (2012), and so the room itself would surprise it. [Daniel Little and Friedrich Sommer](#little-2013) (2013) find this answer unsatisfying. They propose another measure: how much an animal can learn.
+
+**A statistical border is not a real one.** The Markov blanket is a tool of calculation, object [Jelle Bruineberg and others](#bruineberg-2022) (2022). From the mathematics alone it does not follow that this is where a living thing or a mind ends.
+
+**The evidence for predictive coding is mixed**, found [Kevin Walsh and others](#walsh-2020) (2020) when they went through the measurements of the brain.
+
+**False alarms in brain images.** Common programs for brain imaging, SPM among them, found activity where there was none far more often than they should, showed [Anders Eklund and others](#eklund-2016) (2016) for one widely used kind of test.
 
 ---
 
 ## References
 
-- <span id="andrews-2021"></span>**Andrews, Mel** (2021). [The math is not the territory: navigating the free energy principle](https://doi.org/10.1007/s10539-021-09807-0). *Biology & Philosophy* 36(3): 30.
+- <span id="ashburner-2000"></span>**Ashburner, John**, and Karl Friston (2000). [Voxel-based morphometry: the methods](https://doi.org/10.1006/nimg.2000.0582). *NeuroImage* 11(6): 805–821.
 - <span id="bruineberg-2022"></span>**Bruineberg, Jelle**, Krzysztof Dołęga, Joe Dewhurst and Manuel Baltieri (2022). [The emperor's new Markov blankets](https://doi.org/10.1017/S0140525X21002351). *Behavioral and Brain Sciences* 45: e183 (with open peer commentary).
-- <span id="clark-2013"></span>**[Clark, Andy](/positioning/persons/c/clark-a/)** (2013). [Whatever next? Predictive brains, situated agents, and the future of cognitive science](https://doi.org/10.1017/S0140525X12000477). *Behavioral and Brain Sciences* 36(3): 181–204.
 - <span id="colombo-2021"></span>**Colombo, Matteo** and Cory Wright (2021). [First principles in the life sciences: the free-energy principle, organicism, and mechanism](https://doi.org/10.1007/s11229-018-01932-w). *Synthese* 198(Suppl 14): 3463–3488.
 - <span id="eklund-2016"></span>**Eklund, Anders**, Thomas E. Nichols and Hans Knutsson (2016). [Cluster failure: why fMRI inferences for spatial extent have inflated false-positive rates](https://doi.org/10.1073/pnas.1602413113). *Proceedings of the National Academy of Sciences* 113(28): 7900–7905.
+- <span id="friston-1994"></span>**Friston, Karl** and others (1994). [Statistical parametric maps in functional imaging: a general linear approach](https://doi.org/10.1002/hbm.460020402). *Human Brain Mapping* 2(4): 189–210.
+- <span id="friston-1995"></span>**Friston, Karl**, and Christopher Frith (1995). Schizophrenia: a disconnection syndrome? *Clinical Neuroscience* 3(2): 89–97.
+- <span id="friston-2003"></span>**Friston, Karl**, Lee Harrison and Will Penny (2003). [Dynamic causal modelling](https://doi.org/10.1016/S1053-8119(03)00202-7). *NeuroImage* 19(4): 1273–1302.
 - <span id="friston-2005"></span>**Friston, Karl** (2005). [A theory of cortical responses](https://doi.org/10.1098/rstb.2005.1622). *Philosophical Transactions of the Royal Society B* 360(1456): 815–836.
 - <span id="friston-2006"></span>**Friston, Karl**, James Kilner and Lee Harrison (2006). [A free energy principle for the brain](https://doi.org/10.1016/j.jphysparis.2006.10.001). *Journal of Physiology-Paris* 100(1–3): 70–87.
+- <span id="friston-2009"></span>**Friston, Karl**, Jean Daunizeau and Stefan J. Kiebel (2009). [Reinforcement learning or active inference?](https://doi.org/10.1371/journal.pone.0006421) *PLoS ONE* 4(7): e6421.
 - <span id="friston-2010"></span>**Friston, Karl** (2010). [The free-energy principle: a unified brain theory?](https://doi.org/10.1038/nrn2787) *Nature Reviews Neuroscience* 11(2): 127–138.
-- <span id="friston-2012"></span>**Friston, Karl**, Christopher Thornton and [Andy Clark](/positioning/persons/c/clark-a/) (2012). [Free-energy minimization and the dark-room problem](https://doi.org/10.3389/fpsyg.2012.00130). *Frontiers in Psychology* 3: 130.
+- <span id="friston-2012"></span>**Friston, Karl**, Christopher Thornton and [Andy Clark](/positioning/persons/c/clark-a/) (2012a). [Free-energy minimization and the dark-room problem](https://doi.org/10.3389/fpsyg.2012.00130). *Frontiers in Psychology* 3: 130.
+- <span id="friston-2012b"></span>**Friston, Karl** and others (2012b). [Dopamine, affordance and active inference](https://doi.org/10.1371/journal.pcbi.1002327). *PLoS Computational Biology* 8(1): e1002327.
 - <span id="friston-2013"></span>**Friston, Karl** (2013). [Life as we know it](https://doi.org/10.1098/rsif.2013.0475). *Journal of the Royal Society Interface* 10(86): 20130475.
-- <span id="hohwy-2013"></span>**Hohwy, Jakob** (2013). [*The Predictive Mind*](https://doi.org/10.1093/acprof:oso/9780199682737.001.0001). Oxford: Oxford University Press.
-- <span id="little-2013"></span>**Little, Daniel Ying-Jeh** and Friedrich Tobias Sommer (2013). [Maximal mutual information, not minimal entropy, for escaping the "Dark Room"](https://doi.org/10.1017/S0140525X12002415). *Behavioral and Brain Sciences* 36(3): 220–221. The abstract quoted.
+- <span id="friston-2023"></span>**Friston, Karl** and others (2023). [The free energy principle made simpler but not too simple](https://arxiv.org/abs/2201.06387). *Physics Reports* 1024: 1–29.
+- <span id="little-2013"></span>**Little, Daniel Ying-Jeh** and Friedrich Tobias Sommer (2013). [Maximal mutual information, not minimal entropy, for escaping the "Dark Room"](https://doi.org/10.1017/S0140525X12002415). *Behavioral and Brain Sciences* 36(3): 220–221.
 - <span id="rao-1999"></span>**[Rao, Rajesh P. N.](https://en.wikipedia.org/wiki/Rajesh_P._N._Rao)** and Dana H. Ballard (1999). [Predictive coding in the visual cortex: a functional interpretation of some extra-classical receptive-field effects](https://doi.org/10.1038/4580). *Nature Neuroscience* 2(1): 79–87.
 - <span id="schultz-1997"></span>**[Schultz, Wolfram](https://en.wikipedia.org/wiki/Wolfram_Schultz)**, Peter Dayan and P. Read Montague (1997). [A neural substrate of prediction and reward](https://doi.org/10.1126/science.275.5306.1593). *Science* 275(5306): 1593–1599.
+- <span id="walsh-2020"></span>**Walsh, Kevin S.**, David P. McGovern, [Andy Clark](/positioning/persons/c/clark-a/) and Redmond G. O'Connell (2020). [Evaluating the neurophysiological evidence for predictive processing as a model of perception](https://doi.org/10.1111/nyas.14321). *Annals of the New York Academy of Sciences* 1464(1): 242–268.
 
 ---
 
-See also: [Enactivism](/positioning/subjects/e/enactivism/) · [Process models of the brain](/positioning/subjects/c/cognition/neuroscience/process-models/)
+See also: [Life: the definitions](/positioning/subjects/l/life/definitions/) · [Cognition and biology](/positioning/subjects/c/cognition/philosophy/biology/)

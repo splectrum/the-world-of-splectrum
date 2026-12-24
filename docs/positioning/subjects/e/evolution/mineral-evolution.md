@@ -25,7 +25,7 @@ The word drew reservations. The objections Hazen and Eldredge later acknowledged
 
 ## Selection widened
 
-In 2023 [Michael Wong, Hazen and colleagues](#wong-2023) proposed a law ("On the Roles of Function and Selection in Evolving Systems", *PNAS*): in any system of many components that can combine into vast numbers of configurations, some of which persist because of their function, functional information increases over time. Selection here includes the mere persistence of stable configurations, so that minerals, stars and living things fall under one law, with Darwinian natural selection as one instance. A [2024 study](#hazen-2024b) by the same group found functional information rising across the stages of mineral evolution but concluded that "mineral evolution is not open-ended", unlike life. [Meredith Root-Bernstein](#root-bernstein-2024) replied in *PNAS* (2024) that evolution is not driven toward increasing information and complexity.
+In 2023 [Michael Wong, Hazen and colleagues](#wong-2023) proposed a law ("On the Roles of Function and Selection in Evolving Systems", *PNAS*): in any system of many components that can combine into vast numbers of configurations, some of which persist because of their function, functional information increases over time. Selection here includes the mere persistence of stable configurations, so that minerals, stars and living things fall under one law, with Darwinian natural selection as one instance. A [2024 study](#hazen-2024b) by the same group found functional information rising across the stages of mineral evolution but concluded that "mineral evolution is not open-ended", unlike life. [Meredith Root-Bernstein](#root-bernstein-2024) replied in *PNAS* (2024) that evolution is not driven toward increasing information and complexity, and [Wong and his co-authors](#wong-2024) answered in the same issue that complex things can arise while simple ones remain.
 
 ## References
 
@@ -37,6 +37,7 @@ In 2023 [Michael Wong, Hazen and colleagues](#wong-2023) proposed a law ("On the
 - <span id="root-bernstein-2024"></span>**Root-Bernstein, Meredith** (2024). [Evolution is not driven by and toward increasing information and complexity](https://doi.org/10.1073/pnas.2318689121). *Proceedings of the National Academy of Sciences* 121(34): e2318689121.
 - <span id="rosing-2008"></span>**Rosing, Minik T.** (2008). [On the evolution of minerals](https://doi.org/10.1038/456456a). *Nature* 456(7221): 456–458.
 - <span id="wong-2023"></span>**Wong, Michael L.**, Carol E. Cleland, Daniel Arend, Stuart Bartlett, H. James Cleaves, Heather Demarest, Anirudh Prabhu, Jonathan I. Lunine and [Robert M. Hazen](/positioning/persons/h/hazen/) (2023). [On the roles of function and selection in evolving systems](https://doi.org/10.1073/pnas.2310223120). *Proceedings of the National Academy of Sciences* 120(43): e2310223120.
+- <span id="wong-2024"></span>**Wong, Michael L.**, Stuart Bartlett, Carol E. Cleland, Heather Demarest, H. James Cleaves, Anirudh Prabhu, Jonathan I. Lunine and Robert M. Hazen (2024). [Reply to Root-Bernstein: increasing complexity allows for the pervasiveness of low-complexity entities and is not anthropocentric](https://doi.org/10.1073/pnas.2406598121). *Proceedings of the National Academy of Sciences* 121(34): e2406598121.
 
 ---
 

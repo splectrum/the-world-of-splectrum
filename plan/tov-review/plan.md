@@ -2,9 +2,9 @@
 
 Jules, 2026-12-24. Every section is reviewed for tone of voice and form only, one section at a time, and every page that fails is rebuilt where possible. Why: in the rebuild rounds of 2026-12-23 source checks took the place of the tone-of-voice review and the pages drifted from the template. Results and recommendations: `report.md` beside this file. Finished steps leave this file.
 
-**Now:** persons. All of the 160 person pages rebuilt on 2026-12-23 are reworked, and so is Gould. Of the 217 older person pages the first thirty-six are done (batches 15 to 17); 181 remain, listed in `tools/older-persons.txt`, most linked first. Batch 17 is done. Jules, 2026-12-24: go on batch after batch until all persons are done, commit and push after each, no deploy.
+**Now:** persons. All of the 160 person pages rebuilt on 2026-12-23 are reworked, and so is Gould. Of the 217 older person pages the first forty-eight are done (batches 15 to 18); 169 remain, listed in `tools/older-persons.txt`, most linked first. Batch 18 is done. Jules, 2026-12-24: go on batch after batch until all persons are done, commit and push after each, no deploy.
 
-**Next, batch 18:** Wallace (David), Aquinas, Boas, Collingwood, Dobzhansky, Friston, Galileo, Hawking, Hazen, Hilbert, Landauer, Morgan (C. Lloyd).
+**Next, batch 19:** Nagel, Turing, von Uexküll, Albert, Alexander (Samuel), Augustine, Austin (J. L.), Benjamin, Cassirer, Everett, Foucault, Kitcher.
 
 ## How a batch of person pages goes
 

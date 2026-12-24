@@ -1,65 +1,80 @@
 ---
 layout: default
-lastmod: 2026-10-27
+lastmod: 2026-12-24
 title: "Thomas Aquinas (1225–1274)"
-description: "Thomas Aquinas, Italian Dominican friar, joined Aristotle's philosophy to Christian theology in the Summa Theologiae, with the five ways and natural law."
-summary: 'An Italian Dominican friar, theologian and philosopher who joined Aristotle''s philosophy to Christian theology. Known for the *Summa Theologiae* and its five ways, faith and reason as complementary, and natural law, and for the Thomistic tradition named after him.'
+description: "Thomas Aquinas: faith and reason, the five ways, essence and existence, analogy, the soul as form of the body, natural law, happiness, and beauty."
+summary: 'Thomas Aquinas was the Dominican theologian and philosopher who brought the thought of Aristotle together with Christian teaching. Reason and faith, he held, cannot contradict each other. Reason can show that God exists, and for this he gave five arguments (*five ways*), while the Trinity is known by faith alone. What a thing is, is for him different from that it is, except in God. The soul is for him the *form* of the living body. *Natural law* he called the share that human beings have, through their reason, in God''s plan for the world.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Aquinas
 
 # Thomas Aquinas (1225–1274)
 
-Thomas Aquinas, the Dominican theologian and philosopher of the [*Summa Theologiae*](#aquinas-1947), was born c. 1225 at Roccasecca, near Aquino, in the Kingdom of Sicily (present-day Lazio, Italy). His family was minor nobility; they intended him for a career as a Benedictine abbot, which would have been politically and financially advantageous. He was educated at the Benedictine abbey of Monte Cassino (from age five), then at the University of Naples (from 1239), where he encountered [Aristotle](/positioning/persons/a/aristotle/)'s philosophy for the first time through the newly available Latin translations.
+{% include person-summary.html %}
 
-He joined the Dominican order c. 1244 — a mendicant order devoted to study and preaching, not a cloistered monastic order. His family was opposed; his brothers reportedly kidnapped him and held him for a year to dissuade him. He persisted. He was sent to Paris, then to Cologne to study under [Albertus Magnus](https://en.wikipedia.org/wiki/Albertus_Magnus) ("Albert the Great"), the Dominican scholar who was among the first to take Aristotle seriously as a philosophical authority within the Latin Christian tradition.
-
-He taught at the University of Paris (1256–59, 1269–72) and at various Dominican houses in Italy. The [*Summa contra Gentiles*](#aquinas-1923) (c. 1259–65) was written partly as a manual for missionaries engaging with Islamic and Jewish philosophy. The [*Summa Theologiae*](#aquinas-1947) was begun in 1265 and left unfinished: in December 1273, after a mystical experience during Mass, Aquinas stopped writing, reportedly saying: "Everything I have written seems like straw compared to what has now been revealed to me." He died on 7 March 1274 at Fossanova Abbey, on his way to the Council of Lyon.
-
-He was canonised in 1323 and declared Doctor of the Church in 1567. The [*Summa Theologiae*](#aquinas-1947) became the standard text of Catholic philosophical theology; the Thomistic tradition remains the dominant intellectual tradition within Catholic philosophy.
+[Aquinas](https://plato.stanford.edu/entries/aquinas/) was born about 1225 near Aquino, between Rome and Naples. As a student in Naples he joined the Dominicans, against the will of his family. He then studied in Paris, and in Cologne under Albert the Great. Twice he held the Dominican chair of theology in Paris, and between these times he taught in Italy. He died in 1274, before his main work, the [*Summa Theologiae*](#aquinas-1947), was finished.
 
 ---
 
-## The synthesis
+## Faith and reason
 
-Aquinas's central achievement is the integration of two intellectual systems that appeared incompatible: Aristotelian philosophy (pagan, naturalistic, focused on the natural world) and Christian theology (revealed, supernatural, focused on salvation). The synthesis was not obvious — Aristotle's philosophy had entered the Latin West through Arabic translations and commentaries (principally [Averroes](https://en.wikipedia.org/wiki/Averroes)) and was regarded by many churchmen as dangerous, because Aristotle's conclusions (the eternity of the world, the mortality of the individual soul, the sufficiency of natural reason) conflicted with Christian doctrine. [MacIntyre](/positioning/persons/m/macintyre/) identifies Aquinas's synthesis as the paradigm of how a tradition in epistemological crisis can survive by incorporating the resources of a rival tradition — and holds that the Thomistic tradition has so far been confirmed in its encounters with others.
+**Aristotle and Christian teaching.** Aquinas took over the framework of [Aristotle](/positioning/persons/a/aristotle/), whose works had only lately become known in full in the Latin West, and held that faith can only gain from philosophy ([Robert Pasnau](#pasnau-2022)). [Alasdair MacIntyre](/positioning/persons/m/macintyre/) sees in him the model of a thinker who brings two rival traditions together, those of [Augustine](/positioning/persons/a/augustine/) and Aristotle.
 
-**Reason and revelation.** Aquinas distinguishes truths accessible to natural reason (the existence of God, the basic principles of morality, the structure of the natural world) from truths accessible only through revelation (the Trinity, the Incarnation, the specific content of salvation history). The two domains overlap but do not conflict: reason and revelation are complementary paths to truth, because both originate in God. Philosophy can demonstrate God's existence and certain of his attributes; it cannot demonstrate the Trinity or the Incarnation. Theology begins where philosophy reaches its limit.
+**Faith and reason** cannot contradict each other, Aquinas held, since both come from God. That God exists, is one and is perfect can for him be shown by reason. The Trinity, and that God became a human being, are known, he held, by revelation alone. Where a philosopher contradicts the faith, reason must in his view have made a mistake somewhere ([*Summa contra Gentiles*](#aquinas-1923), book I).
 
-**Philosophy and sacred doctrine.** The [*Summa Theologiae*](#aquinas-1947) opens on the question (I q.1). "It was necessary for man's salvation that there should be a knowledge revealed by God besides philosophical science built up by human reason" (a.1, tr. English Dominican Fathers). Sacred doctrine uses the "philosophical disciplines" as inferiors and handmaidens, *tanquam inferioribus et ancillis*: "Other sciences are called the handmaidens of this one" (a.5). The formula *philosophia ancilla theologiae*, philosophy the handmaid of theology, is not his wording; he speaks of the sciences and the philosophical disciplines in the plural. Sacred doctrine "makes use even of human reason, not, indeed, to prove faith … but to make clear other things"; "since therefore grace does not destroy nature but perfects it, natural reason should minister to faith" (a.8). The *Summa*'s own form is the scholastic article: the objections, then "On the contrary", then the answer ("I answer that"), then the replies to the objections.
-
-**Natural philosophy.** Its subject is movable being: "ens mobile sit subiectum naturalis philosophiae". Aristotle's *Physics* "etiam dicitur de physico sive naturali auditu, quia per modum doctrinae ad audientes traditus fuit", is also called *On Natural Hearing*, because it was handed down by way of teaching to listeners ([*In Physic.*](#aquinas-1954) I lect. 1). The reading serves the things: "studium philosophiae non est ad hoc quod sciatur quid homines senserint, sed qualiter se habeat veritas rerum", the study of philosophy is not for knowing what men have thought, but how the truth of things stands ([*In De caelo*](#aquinas-1886) I lect. 22; English rendered from the Latin). His commentaries on Aristotle (on the *Physics*, *Metaphysics*, *Nicomachean Ethics*, *De Anima*, and others) were the vehicle through which he worked out his reading of Aristotle.
-
-**The five ways.** [*Summa Theologiae*](#aquinas-1947) I, q.2, a.3. Five arguments for the existence of God, each starting from an observable feature of the natural world:
-1. Motion — whatever is in motion is moved by something else; the chain of movers cannot extend infinitely; there must be a first unmoved mover.
-2. Efficient causation — every effect has a cause; the chain of causes cannot extend infinitely; there must be a first uncaused cause.
-3. Contingency — contingent beings (which might not exist) require a necessary being to ground their existence.
-4. Degrees of perfection — things are more or less good, true, noble; there must be a maximum that is the cause of all perfection.
-5. Governance — natural bodies act toward ends even though they lack intelligence; they must be directed by an intelligent being.
-
-The five ways are demonstrations, not proofs in the modern formal sense. They proceed from premises Aquinas takes to be evident from experience and reach conclusions about what must exist to make the observed features of the world intelligible.
-
-**Natural law.** The moral law is grounded in human nature — in the natural inclinations that human beings share (self-preservation, reproduction, social life, the pursuit of truth). These inclinations are not mere biological drives; they are expressions of the rational order God has built into creation. The first principle of natural law — "good is to be done and pursued, and evil is to be avoided" ([*Summa Theologiae*](#aquinas-1947) I-II q.94 a.2) — is self-evident. The specific precepts of natural law are derived from it through practical reason. The natural-law tradition that Aquinas developed became the foundation of Catholic moral theology and influenced secular natural-law theory through [Grotius](https://en.wikipedia.org/wiki/Hugo_Grotius), [Locke](/positioning/persons/l/locke/), and the natural-rights tradition. Thomistic natural-law theorists ([John Finnis](https://en.wikipedia.org/wiki/John_Finnis), [Germain Grisez](https://en.wikipedia.org/wiki/Germain_Grisez)) have attempted to reformulate natural law without dependence on teleological biology.
+**Sacred doctrine**, or theology founded on revelation, stands beside philosophy as a science of its own ([*Summa*](#aquinas-1947) I, q. 1). It uses philosophy to make its own teaching clearer, and not to prove the faith. The other sciences are for him its handmaids. Natural reason should serve faith, he wrote, since "grace does not destroy nature but perfects it".
 
 ---
 
-## Where Aquinas stops
+## God and being
 
-The cosmological arguments (the first three of the five ways) depend on the impossibility of infinite causal regress — a premise [Hume](/positioning/persons/h/hume/) questioned. The argument from design (the fifth way) was challenged by Hume before [Darwin](/positioning/persons/d/darwin/) and more decisively after: natural selection provides a non-intelligent mechanism that produces the appearance of design.
+**The five ways** are five arguments for the existence of God ([*Summa*](#aquinas-1947) I, q. 2). They start from motion, from causes, from the fact that things can be and not be, from degrees of perfection, and from the fact that things without intelligence act towards an end. The first three hold that a series of causes cannot go on without end. Most commentators understand by this causes that act together now, and not a series back into the past ([Pasnau](#pasnau-2022)). Aquinas's own example is a hand that moves a stick, and the stick a stone ([*Summa*](#aquinas-1947) I, q. 46).
 
-The natural-law framework depends on there being a determinate human nature with a determinate telos — natural inclinations that ground moral norms. The Darwinian challenge is that if human nature is the product of evolution — contingent, variable, without a designer's purpose — then the "natural inclinations" Aquinas identifies may be evolved dispositions rather than expressions of rational order, and the inference from natural inclination to moral norm may not hold.
+**Essence and existence.** What a thing is, is different from that it is, Aquinas held in [*On Being and Essence*](#aquinas-1933). One can understand what a human being is, or a phoenix, he argued, without knowing whether there is one. Existence must therefore be added to the essence, he concluded, except in God, for whom to be and to be what he is are the same. The distinction comes from Ibn Sina (Avicenna), as is told under [the constructive branch](/positioning/subjects/m/metaphysics/the-constructive-branch/).
 
-The synthesis itself — Aristotelian philosophy integrated with Christian theology — depends on the compatibility of two systems that pull in different directions. Aristotle's [metaphysics](/positioning/subjects/m/metaphysics/) knows no creation: the unmoved mover, which Aristotle calls God, is a living being that thinks, but Aristotle does not say that it made the world or cares for it. Aquinas identifies the unmoved mover with the God of Christian revelation, but the identification requires adding content (creation, providence, love) that Aristotle's metaphysics does not supply. The condemnation of 1277, in which the Bishop of Paris condemned 219 propositions including several associated with Thomistic Aristotelianism, shows that the tension was recognised immediately.
+**The eternity of the world.** That the world had a beginning is known only by faith, Aquinas held. Reason can prove neither this nor the opposite ([*Summa*](#aquinas-1947) I, q. 46).
+
+**Analogy.** Words such as *good* do not mean the same when they are said of God and of a human being, Aquinas held, but they do not mean something wholly different either ([*Summa*](#aquinas-1947) I, q. 13). They are said *by analogy*, as *healthy* is said both of an animal and of the medicine that heals it.
+
+---
+
+## Nature and the soul
+
+**The soul is the form of the living body**, that which makes it a living body, Aquinas held with Aristotle ([*Summa*](#aquinas-1947) I, q. 76). A human being is therefore not a soul that uses a body, but both together. The human soul can think without an organ of the body, he argued, and so it can go on when the body dies. Every person has an intellect of their own. This he defended in [*On the Unity of the Intellect*](#aquinas-1954b) against [Ibn Rushd](/positioning/subjects/m/metaphilosophy/islamic-world/al-ghazali-and-ibn-rushd/) (Averroes), for whom all human beings share one.
+
+**Natural philosophy** has as its subject whatever can move or change (*ens mobile*, movable being), Aquinas wrote in his commentary on Aristotle's [*Physics*](#aquinas-1954). More is told under [natural philosophy](/positioning/subjects/m/metaphilosophy/western/natural-philosophy/).
+
+---
+
+## How to live
+
+**Natural law** is for Aquinas the share that beings with reason have in the *eternal law*, by which God guides the world ([*Summa*](#aquinas-1947) I-II, q. 91). Its first rule is that "good is to be done and pursued, and evil is to be avoided" (q. 94). For Aquinas, what is good for human beings can be seen from what they strive for by nature: to stay alive, to raise children, to know the truth and to live together. Later forms are told by [Mark Murphy](#murphy-2025).
+
+**Happiness** that is complete is found only in seeing God, and so not in this life, Aquinas held ([*Summa*](#aquinas-1947) I-II, q. 3). The happiness that can be had here is incomplete.
+
+**Beauty.** "Beautiful things are those which please when seen" ([*Summa*](#aquinas-1947) I, q. 5). Whether everything that exists is for him also beautiful is disputed, as is told under [the subordination arc](/positioning/subjects/a/aesthetics-in-philosophy/the-subordination-arc/).
+
+---
+
+## Criticism
+
+**A series of causes needs no first member.** Whoever has explained each member of a series has explained the series, objects a speaker in the [*Dialogues concerning Natural Religion*](#hume-1779) (1779) of [David Hume](/positioning/persons/h/hume/). The speaker is answering a later argument of this kind, by Samuel Clarke, and means causes that follow one another in time, not causes that act together.
+
+**What people strive for does not show what they ought to do**, critics of natural law object, and people do not all strive for the same. [Murphy](#murphy-2025) reports both objections and the answers to them.
 
 ---
 
 ## References
 
-- <span id="aquinas-1886"></span>**Aquinas, Thomas**. [*In libros Aristotelis De caelo et mundo expositio*](https://www.corpusthomisticum.org/ccm1.html), I lect. 22. Latin text of the Leonine edition (Rome, 1886) in the Corpus Thomisticum, ed. Enrique Alarcón.
 - <span id="aquinas-1923"></span>**Aquinas, Thomas**. *Summa contra Gentiles*. In English: [*The Summa contra Gentiles of Saint Thomas Aquinas*](https://archive.org/details/summacontragenti01thomuoft), tr. the English Dominican Fathers, 4 books in 5 vols. London: Burns Oates & Washbourne, 1923–1929.
+- <span id="aquinas-1933"></span>**Aquinas, Thomas**. [*De ente et essentia*](https://www.corpusthomisticum.org/oee.html). Written 1252–56. Latin text ed. L. Baur (Münster, 1933) in the Corpus Thomisticum, ed. Enrique Alarcón.
 - <span id="aquinas-1947"></span>**Aquinas, Thomas**. *Summa Theologiae*. Quoted from *Summa Theologica*, tr. Fathers of the English Dominican Province. New York: Benziger Brothers, 1947 ([Part I](https://www.gutenberg.org/ebooks/17611); [Part I-II](https://www.gutenberg.org/ebooks/17897)).
 - <span id="aquinas-1954"></span>**Aquinas, Thomas**. [*In octo libros Physicorum Aristotelis expositio*](https://www.corpusthomisticum.org/cpy011.html), I lect. 1. Latin text of the Leonine edition (Turin, 1954) in the Corpus Thomisticum, ed. Enrique Alarcón.
+- <span id="aquinas-1954b"></span>**Aquinas, Thomas**. [*De unitate intellectus contra Averroistas*](https://www.corpusthomisticum.org/oca.html). Latin text ed. L. W. Keeler (Turin, 1954) in the Corpus Thomisticum, ed. Enrique Alarcón.
+- <span id="hume-1779"></span>**[Hume, David](/positioning/persons/h/hume/)** (1779). [*Dialogues concerning Natural Religion*](https://www.gutenberg.org/ebooks/4583). London.
+- <span id="murphy-2025"></span>**Murphy, Mark** (2025). [The natural law tradition in ethics](https://plato.stanford.edu/entries/natural-law-ethics/). *Stanford Encyclopedia of Philosophy* (first published 23 September 2002; substantive revision 30 April 2025).
+- <span id="pasnau-2022"></span>**Pasnau, Robert** (2022). [Thomas Aquinas](https://plato.stanford.edu/entries/aquinas/). *Stanford Encyclopedia of Philosophy*.
 
 ---
 
-See also: [The constructive branch](/positioning/subjects/m/metaphysics/the-constructive-branch/) · [Ethics](/positioning/subjects/e/ethics/)
+See also: [The schools and the universities](/positioning/subjects/m/metaphilosophy/western/schools-and-universities/) · [Ethics](/positioning/subjects/e/ethics/)

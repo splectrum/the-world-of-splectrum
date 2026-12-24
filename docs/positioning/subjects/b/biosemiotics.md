@@ -16,7 +16,7 @@ summary: "Biosemiotics is the study of sign processes in living systems, on the 
 
 Meaning-making, interpretation, and communication are on this view not confined to human language; to interpret is to take something as a sign of something else. So read, biology is, at bottom, a science of meaning, and the line between the living and the merely physical is the line at which signs begin.
 
-The field draws its two main resources from outside biology proper. From [Charles Peirce](/positioning/persons/p/peirce/) it takes a model of the sign — *triadic*, and needing no human in it — general enough to hold wherever one thing stands for another. From [Jakob von Uexküll](/positioning/persons/v/von-uexkull/) it takes the *Umwelt*, the species-specific world an organism builds from what carries meaning for it. [Thomas Sebeok](/positioning/persons/s/sebeok/) joined the two, reviving Uexküll and anchoring the field on Peirce rather than Saussure. The fuller account of the sign-theory it builds on is on the [semiotics](/positioning/subjects/s/semiotics/) subject.
+The field draws its two main resources from semiotics and from the biology of behaviour. From [Charles Peirce](/positioning/persons/p/peirce/) it takes a model of the sign — *triadic*, and needing no human in it — general enough to hold wherever one thing stands for another. From [Jakob von Uexküll](/positioning/persons/v/von-uexkull/) it takes the *Umwelt*, the species-specific world an organism builds from what carries meaning for it. [Thomas Sebeok](/positioning/persons/s/sebeok/) joined the two, reviving Uexküll and anchoring the field on Peirce rather than Saussure. The fuller account of the sign-theory it builds on is on the [semiotics](/positioning/subjects/s/semiotics/) subject.
 
 ---
 
