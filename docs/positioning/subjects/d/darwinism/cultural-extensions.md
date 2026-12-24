@@ -2,7 +2,7 @@
 layout: default
 title: "Cultural Extensions"
 description: "Can songs, firms and habits evolve by selection? Milk and cassava, memes, the evolved mind, the economy, and what the critics of each have said."
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Darwinism](/positioning/subjects/d/darwinism/) > Cultural Extensions
@@ -47,7 +47,7 @@ Most philosophers of science find the field deeply flawed, reports [Stephen Down
 
 ## The economy
 
-"Why is economics not an evolutionary science?" asked [Thorstein Veblen](/positioning/persons/v/veblen/) in [1898](#veblen-1898). For [Richard Nelson and Sidney Winter](/positioning/persons/n/nelson/) ([1982](#nelson-1982)) firms have routines, as living beings have genes. Whoever has good ones grows. But firms can also learn and pass on what they have learnt, and this is not Darwin but Lamarck. The story is told under [economic change](/positioning/subjects/e/evolution/economic-change/).
+"Why is economics not an evolutionary science?" asked [Thorstein Veblen](/positioning/persons/v/veblen/) in [1898](#veblen-1898). For [Richard Nelson and Sidney Winter](/positioning/persons/n/nelson/) ([1982](#nelson-1982)) firms have routines, as living beings have genes. Whoever has good ones grows. But firms can also learn and pass on what they have learnt, and so the authors called their theory Lamarckian. The story is told under [economic change](/positioning/subjects/e/evolution/economic-change/).
 
 ## Everything that evolves
 

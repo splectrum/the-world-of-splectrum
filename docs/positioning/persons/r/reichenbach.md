@@ -1,55 +1,72 @@
 ---
 layout: default
-lastmod: 2026-12-16
+lastmod: 2026-12-24
 title: "Hans Reichenbach (1891–1953)"
-description: "Hans Reichenbach, logical empiricist: probability and induction, discovery and justification, relativity, the common cause and the direction of time."
-summary: 'A logical empiricist, leader of the Berlin Group and later at UCLA, who held that what we know of the world is inferred and never certain. Known for the frequency theory of probability, the context of discovery and the context of justification, the philosophy of space and time, and *The Direction of Time*, with its branch systems and common cause principle.'
+description: "Hans Reichenbach: discovery and justification, probability, induction, simultaneity as convention, the direction of time and the common cause."
+summary: 'Hans Reichenbach was the German philosopher of science who led the *Berlin Group* of logical empiricists. How one comes upon an idea, he held, is one question and how well it is supported another. A probability is for him the share that a long series of cases tends to. Whether two distant events happen at once is, he held, partly laid down by us. He offered an explanation of why we have traces of the past and not of the future, and held that an unlikely coincidence points to a *common cause*.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Reichenbach
 
 # Hans Reichenbach (1891–1953)
 
-Hans Reichenbach, the logical empiricist philosopher of probability, relativity and [*The Direction of Time*](#reichenbach-1956), was born on 26 September 1891 in Hamburg, Germany. He studied civil engineering, then physics and mathematics at the universities of Berlin, Munich, and Göttingen, and took his PhD in philosophy at the University of Erlangen (1915) with a dissertation on probability. He served in the German army during the First World War. In 1917 he attended [Einstein's](/positioning/persons/e/einstein/) first lectures on general relativity in Berlin, an encounter that shaped the direction of his philosophical work.
+{% include person-summary.html %}
 
-He was Privatdozent in physics at the Technische Hochschule in Stuttgart (1920–26) and professor of philosophy at the University of Berlin (1926–33), where he led the Berlin Group of logical empiricists, allied with the Vienna Circle. He founded and edited the journal *Erkenntnis* (1930) with [Rudolf Carnap](/positioning/persons/c/carnap/).
-
-He was dismissed from Berlin in 1933, when Hitler came to power. His father was half-Jewish and baptised, his mother not Jewish; to the National Socialists he counted as Jewish. He emigrated to Turkey, where he held a professorship in philosophy at the University of Istanbul (1933–38) — part of Atatürk's programme of importing European academics to modernise Turkish universities. In 1938 he moved to the University of California, Los Angeles, where he spent the remainder of his career, building a significant philosophy department and training a generation of American [philosophers of science](/positioning/subjects/p/philosophy-of-science/).
-
-He died on 9 April 1953 in Los Angeles, aged sixty-one. [*The Direction of Time*](#reichenbach-1956) was published posthumously in 1956, edited by Maria Reichenbach.
+[Reichenbach](https://en.wikipedia.org/wiki/Hans_Reichenbach) was born in Hamburg in 1891. He studied engineering, physics, mathematics and philosophy, took his doctorate at Erlangen in 1915, and heard [Einstein](/positioning/persons/e/einstein/)'s lectures on relativity. From 1926 he taught in Berlin, where he led the Berlin Group of logical empiricists, allied with the Vienna Circle, and from 1930 edited the journal *Erkenntnis* with [Carnap](/positioning/persons/c/carnap/). Dismissed in 1933, he went to Istanbul and in 1938 to Los Angeles, where he died in 1953.
 
 ---
 
-## The direction of time
+## Knowledge and probability
 
-[*The Direction of Time*](#reichenbach-1956) (1956) asks: what gives time its direction? The laws of physics are time-symmetric; the thermodynamic arrow is statistical. Reichenbach's contribution is to connect the statistical arrow to the formation of records and traces — the asymmetry that makes the past knowable and the future not.
+**Discovery and justification.** Reichenbach separated two questions, and the [philosophy of science](/positioning/subjects/p/philosophy-of-science/) took the distinction over. How someone came upon an idea is one (the *context of discovery*), how well the facts support it the other (the *context of justification*). The theory of knowledge, he held, deals only with the second ([*Experience and Prediction*](#reichenbach-1938), 1938).
 
-**Branch systems.** The central concept. A branch system is a subsystem that interacts with a larger system, acquires a low-entropy imprint through that interaction, and then evolves in quasi-isolation toward equilibrium. A footprint in sand, a fossil in rock, a crater on the moon — each is a branch system whose current ordered state is only explicable by reference to a past interaction. Its order degrades over time: the footprint erodes, the fossil weathers.
+**Probable knowledge.** There is a world outside us, he held, but we infer it and never with certainty. Statements about tables and about atoms are alike only probable ([1938](#reichenbach-1938); [Clark Glymour and Frederick Eberhardt](#glymour-2025)).
 
-The asymmetry: branch systems acquire their low-entropy states from interactions in the past, because the larger system was at lower entropy in the past. We find records of past events and not future events because record-formation requires the entropy gradient that the cosmological boundary condition provides. The direction of records is the direction of the thermodynamic arrow. The concept connects [Boltzmann's](/positioning/persons/b/boltzmann/) statistical mechanics to the everyday experience of records and traces.
+**The frequency theory.** A probability is, for him, the limit that the share of cases tends to in an ever longer series ([1935](#reichenbach-1935)).
 
-**The common cause principle.** Reichenbach formalised a related idea: if two events are correlated but neither causes the other, there is a common cause that explains the correlation. This "screening off" principle connects probability theory to causal structure and has been influential in the philosophy of causation, in Bayesian network theory, and in the foundations of causal inference. It is also disputed: counterexamples have been proposed, and quantum mechanics appears to violate it.
-
----
-
-## Probability and induction
-
-Reichenbach's earlier work addressed the problem of induction — how empirical generalisation can be justified — through a frequentist theory of probability. [*The Theory of Probability*](#reichenbach-1935) (1935; English translation 1949) developed probability as the limit of relative frequency in a sequence of trials, and argued that the "pragmatic justification" of induction is the best available: if regularities exist in nature, the inductive method will find them; if they do not, no method will succeed. The argument does not prove that induction works; it proves that induction is the best available bet.
-
-[*Experience and Prediction*](#reichenbach-1938) (1938) carried probability through the whole of knowledge. There is a real world outside us, Reichenbach held, but what we know of it is inferred and never certain; claims about everyday objects and claims about atoms are alike only probable. In it he also named the distinction between the context of discovery and the context of justification: how someone came upon an idea is one question, how well the facts support it another.
+**Justifying induction.** Induction, reasoning from past cases to new ones, cannot be proved to work, he held. But if any method can find the limit, this one can, he argued ([1938](#reichenbach-1938)). This is the *pragmatic justification* of induction.
 
 ---
 
-## Philosophy of space and time
+## Space and time
 
-[*The Philosophy of Space and Time*](#reichenbach-1928) (1928; English translation 1958) is Reichenbach's analysis of the conceptual foundations of relativity theory. It argues that the geometry of physical space is not known a priori (contra [Kant](/positioning/persons/k/kant/)) but is an empirical question, to be settled by measurement. The conventionalist element — that certain aspects of spacetime description (the simultaneity convention in special relativity, the choice of geometry in general relativity) involve conventional choices rather than empirical discoveries — became a central topic in the philosophy of physics. [*Relativitätstheorie und Erkenntnis apriori*](#reichenbach-1920) (*The Theory of Relativity and A Priori Knowledge*, 1920) is the empiricist response to Kant on space.
+**Coordinative definitions** lay down, before anything is measured, what counts as equal length. Only then, he argued, is the geometry of space a question of fact ([1928](#reichenbach-1928); [Glymour and Eberhardt](#glymour-2025)).
+
+**Simultaneity is partly conventional.** In [special relativity](/positioning/persons/e/einstein/) no signal is faster than light. So, Reichenbach held, no fact decides whether two distant events happen at the same time, and within limits we lay it down ([1928](#reichenbach-1928); [Allen Janis](#janis-2018)). The matter is still argued.
+
+**The direction of time.** *Branch systems* are parts of the universe that split off, are nearly cut off for a time, and rejoin it. Reichenbach assumed that the [entropy](/positioning/subjects/e/entropy/) of the whole is now low and rising, and also that nearly all of these parts run down in the same direction as the whole ([*The Direction of Time*](#reichenbach-1956), 1956). With this he sought to explain why there are records of the past and none of the future ([Alison Fernandes](#fernandes-2022)). The usual example is a footprint in the sand: from its order we infer that something acted on it earlier ([Craig Callender](#callender-2026)).
+
+---
+
+## Causes, language and quantum theory
+
+**The common cause principle.** Two events that go together more often than chance allows, without one causing the other, have a common cause, he held: "If an improbable coincidence has occurred, there must exist a common cause" ([1956](#reichenbach-1956)). Once the cause is taken into account, the two events no longer depend on each other: the cause *screens off* one from the other ([Christopher Hitchcock and Miklós Rédei](#hitchcock-2020)).
+
+**Three times of tense.** A tense relates the time of speaking, the time of the event and a time of reference. In "she had slept" the sleep comes before the time spoken of, and that before the speaking ([1947](#reichenbach-1947)). The account has had great influence in linguistics ([Glymour and Eberhardt](#glymour-2025)).
+
+**Three-valued logic.** Statements that quantum theory does not let us test he gave a third value, *indeterminate*, in 1944 ([Glymour and Eberhardt](#glymour-2025)).
+
+---
+
+## Criticism
+
+**Not every trace is a sign of low entropy.** A bombed city is a record of what happened, but not a state of low entropy, objected John Earman ([Craig Callender](#callender-2026)). [Fernandes](#fernandes-2022) defends a repaired version.
+
+**Common causes are not always there.** There are counterexamples, and quantum mechanics appears to break the principle ([Hitchcock and Rédei](#hitchcock-2020)).
+
+**Theories have no frequencies.** Among which cases should one count how often a theory is true? asked Ernest Nagel ([Glymour and Eberhardt](#glymour-2025)).
 
 ---
 
 ## References
 
-- <span id="reichenbach-1920"></span>**Reichenbach, Hans** (1920). [*Relativitätstheorie und Erkenntnis apriori*](https://doi.org/10.1007/978-3-642-50774-8). Berlin: Springer. English: *The Theory of Relativity and A Priori Knowledge*.
+- <span id="callender-2026"></span>**[Callender, Craig](https://en.wikipedia.org/wiki/Craig_Callender)** (2026). [Thermodynamic asymmetry in time](https://plato.stanford.edu/entries/time-thermo/). *Stanford Encyclopedia of Philosophy* (first published 15 November 2001; substantive revision 12 June 2026).
+- <span id="fernandes-2022"></span>**Fernandes, Alison** (2022). [How to explain the direction of time](https://doi.org/10.1007/s11229-022-03818-4). *Synthese* 200: 389 ([preprint](https://philsci-archive.pitt.edu/20955/)).
+- <span id="glymour-2025"></span>**[Glymour, Clark](https://en.wikipedia.org/wiki/Clark_Glymour)** and Frederick Eberhardt (2025). [Hans Reichenbach](https://plato.stanford.edu/entries/reichenbach/). *Stanford Encyclopedia of Philosophy* (first published 24 August 2008; substantive revision 31 October 2025).
+- <span id="hitchcock-2020"></span>**Hitchcock, Christopher** and Miklós Rédei (2020). [Reichenbach's common cause principle](https://plato.stanford.edu/entries/physics-Rpcc/). *Stanford Encyclopedia of Philosophy* (first published 13 January 2020).
+- <span id="janis-2018"></span>**Janis, Allen** (2018). [Conventionality of simultaneity](https://plato.stanford.edu/entries/spacetime-convensimul/). *Stanford Encyclopedia of Philosophy* (first published 31 August 1998; substantive revision 21 July 2018).
 - <span id="reichenbach-1928"></span>**Reichenbach, Hans** (1928). [*Philosophie der Raum-Zeit-Lehre*](https://doi.org/10.1515/9783111485676). Berlin: de Gruyter. English: *The Philosophy of Space and Time*, 1958.
 - <span id="reichenbach-1935"></span>**Reichenbach, Hans** (1935). *Wahrscheinlichkeitslehre: Eine Untersuchung über die logischen und mathematischen Grundlagen der Wahrscheinlichkeitsrechnung*. Leiden: Sijthoff. English: *The Theory of Probability*, 1949.
-- <span id="reichenbach-1938"></span>**Reichenbach, Hans** (1938). *Experience and Prediction: An Analysis of the Foundations and the Structure of Knowledge*. Chicago: University of Chicago Press.
-- <span id="reichenbach-1956"></span>**Reichenbach, Hans** (1956). *The Direction of Time*. Berkeley and Los Angeles: University of California Press.
+- <span id="reichenbach-1938"></span>**Reichenbach, Hans** (1938). [*Experience and Prediction*](https://archive.org/details/experiencepredic00reic). Chicago: University of Chicago Press.
+- <span id="reichenbach-1947"></span>**Reichenbach, Hans** (1947). *Elements of Symbolic Logic*. New York: Macmillan.
+- <span id="reichenbach-1956"></span>**Reichenbach, Hans** (1956). *The Direction of Time*. Berkeley and Los Angeles: University of California Press. Quoted as in Glymour and Eberhardt (2025).

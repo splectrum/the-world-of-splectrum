@@ -2,7 +2,7 @@
 layout: default
 title: "The counter-current — aesthetics as foundational"
 description: "The thinkers who argued aesthetics belongs at the foundation of philosophy, from Schiller through Schopenhauer, Nietzsche, Dewey and Heidegger to Rancière."
-lastmod: 2026-12-16
+lastmod: 2026-12-24
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [The standing of aesthetics](/positioning/subjects/a/aesthetics-in-philosophy/) > The counter-current
@@ -65,7 +65,7 @@ This is a radical reordering. Aesthetics is not a department of philosophy but i
 
 [R.G. Collingwood's](#collingwood-1938) [*The Principles of Art*](#collingwood-1938) (1938) develops Croce's expression theory with a crucial shift. For Collingwood, the artist begins not with a fully formed intuition but with "a perturbation or excitement" that clarifies through the act of expression. Expression is not communication (which assumes you already know what you want to say) but the process by which confused feeling becomes articulate awareness.
 
-"Art must be language", [Collingwood](#collingwood-1938) concluded: both are the process of moving from inarticulate to articulate consciousness. When expression fails, consciousness itself becomes "corrupt" — not just aesthetically impoverished but fundamentally compromised. This makes the quality of expression a condition of conscious life, not an optional refinement. Collingwood also emphasised community's role in expression, where Croce stayed with the individual.
+"Art must be language", [Collingwood](#collingwood-1938) concluded: both are the process of moving from inarticulate to articulate consciousness. When expression fails, consciousness itself becomes "corrupt" — not just aesthetically impoverished but fundamentally compromised. This makes the quality of expression a condition of conscious life, not an optional refinement. Collingwood also emphasised community's role in expression: for Croce too the spectator makes the work again in the mind, but Collingwood gives the public a part in the making.
 
 ---
 

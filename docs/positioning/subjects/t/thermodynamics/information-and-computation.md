@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-16
+lastmod: 2026-12-24
 title: "Information and Computation"
 description: "Maxwell's demon, Szilard's engine and Landauer's principle that erasing a bit has a cost: experiments, the dispute, and the thermodynamics of computation."
 ---
@@ -47,7 +47,7 @@ The standard anthology is [Harvey Leff](#leff-2003) and [Andrew Rex](#leff-2003)
 
 A distinct field has grown from the same root. Information thermodynamics in the sense above concerns single bits and single demons. The thermodynamics of computation concerns the entropic costs of *computational structures* — circuits, logically reversible circuits, information ratchets, Turing machines.
 
-[David Wolpert](#wolpert-2019)'s "The stochastic thermodynamics of computation" (2019) is the field's programmatic statement, and makes a historical point about why it changed: the pre-2000 thermodynamics of computation was built on equilibrium statistical mechanics because that was the tool available, while the questions were about processes far from equilibrium. Stochastic thermodynamics supplied the machinery the subject had needed all along.
+[David Wolpert](#wolpert-2019)'s "The stochastic thermodynamics of computation" (2019) is a review of the field, and makes a historical point about why it changed: the earlier thermodynamics of computation was built on equilibrium statistical mechanics because that was the tool available, while the questions were about processes far from equilibrium. Stochastic thermodynamics, on this account, supplies what was missing.
 
 ## References
 

@@ -1,50 +1,63 @@
 ---
 layout: default
-lastmod: 2026-08-20
+lastmod: 2026-12-24
 title: "Abhinavagupta (c. 950–c. 1016)"
-description: "Kashmiri Shaiva philosopher and aesthetician: the rasa theory of aesthetic experience, sadharanikarana, the Tantraloka, and non-dual recognition."
-summary: 'A philosopher of non-dual Kashmir Shaivism and of Indian aesthetics, active around the turn of the eleventh century. Known for the *Tantraloka*, the summa of the Trika system, the philosophy of recognition, and his commentaries on rasa: aesthetic experience as generalisation (*sadharanikarana*), *dhvani* or suggestion, and *shanta*, the ninth rasa.'
+description: "Abhinavagupta: recognition of the self as Shiva, light and self-awareness, rasa in the spectator, generalisation and suggestion."
+summary: 'Abhinavagupta was the philosopher of *Kashmir Shaivism* of about the year 1000 who held that one''s own self is Shiva, the one consciousness, and that to be freed is to *recognise* it. The world is for him real, as that consciousness''s free act. In the theory of art he held that the flavour of a play or poem (*rasa*) is tasted by the responsive spectator, whose feeling is freed from what is merely one''s own, and he defended the *peaceful* as a flavour of its own.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Abhinavagupta
 
 # Abhinavagupta (c. 950–c. 1016)
 
-Abhinavagupta, the philosopher of non-dual Kashmir Shaivism and of the theory of rasa, worked in Kashmir around the turn of the eleventh century; his dates are not documented but reconstructed from the dated colophons of his own works, which record literary activity from roughly 990 to 1015. He belonged to a learned Brahman family that traced its descent to Atrigupta, a scholar brought from Kanyakubja (Kannauj) to Kashmir generations earlier. His father, Narasimhagupta, was his first teacher in grammar, logic, and literature; his mother, Vimala, died in his childhood. By tradition he never married, devoting himself wholly to study and practice. He sought out an extraordinary number of teachers — he names fifteen and more across the Shaiva systems and beyond, with exposure to Buddhist, Jaina, and Vaishnava thought — and treated this breadth as a discipline in itself. His most revered guru was Shambhunatha, from whom he received the Kaula initiation that shapes the [*Tantraloka*](#abhinavagupta-1918a); for the philosophy of recognition his teacher was Lakshmanagupta, a disciple in the line of Utpaladeva.
+{% include person-summary.html %}
 
-Of his death nothing is documented. Tradition holds that he walked into a cave near Birwa, in the hills beyond Srinagar, accompanied by his disciples and reciting a hymn to Bhairava, and was not seen again — a legend, like much of the life, rather than a record.
-
----
-
-## Non-dual Kashmir Shaivism
-
-Abhinavagupta's metaphysics belongs to the monistic Shaiva traditions that flourished in Kashmir after the ninth century. The tradition defined itself against Advaita Vedanta as it read it — the manifest world as *maya*, an appearance to be seen through — by affirming the world as real: the genuine self-expression of consciousness rather than a veil over it. (Advaita's own account of *maya* is more layered than the Shaiva polemic allows — see [Śaṅkara](/positioning/persons/s/sankara/).)
-
-**Trika and Pratyabhijna.** Abhinavagupta's vast [*Tantraloka*](#abhinavagupta-1918a) synthesises the Trika, the "triadic" system named for the three powers (supreme, intermediate, and individual) through which the one consciousness articulates itself, and remains its central summa. Its philosophical spine is the *Pratyabhijna*, the doctrine of "recognition," founded by Somananda and systematised by Utpaladeva: bondage is the soul's forgetting of its identity with Shiva, universal consciousness, and liberation is the sudden *recognition* — "I am Shiva" — of what was always the case. Running through it is the *Spanda* or "vibration" doctrine, which conceives consciousness as a dynamic pulsation rather than an inert ground. His own prose digest of the *Tantraloka* is the [*Tantrasara*](#abhinavagupta-1918b) ("Essence of Tantra"). Abhinavagupta's shorter and longer commentaries on Utpaladeva's philosophy of recognition are the [*Ishvarapratyabhijna-vimarshini*](#abhinavagupta-1918c) and the [*Ishvarapratyabhijna-vivritivimarshini*](#abhinavagupta-1938).
-
-**Light and self-awareness.** The core thesis is that reality is a single consciousness, Shiva, manifesting the entire universe through its own power, Shakti, by an act of absolute freedom. That consciousness has two inseparable aspects: *prakasha*, self-luminosity, the sheer light by which anything appears at all; and *vimarsha*, self-awareness, the reflexive "I" by which that light knows itself as itself. Everything that exists is a configuration of this self-aware light. The world is not other than consciousness; it is consciousness recognising — or failing to recognise — its own activity.
+[Abhinavagupta](https://en.wikipedia.org/wiki/Abhinavagupta) lived in Kashmir and was active around the year 1000 ([Alexis Sanderson](#sanderson-1987); [David Lawrence](#lawrence-iep)). He came from a learned Brahman family. His mother died early, and his father was his first teacher. He studied with many teachers, among them a pupil of Utpaladeva.
 
 ---
 
-## The theory of aesthetic experience
+## Consciousness
 
-Abhinavagupta's aesthetics is carried by two commentaries: the [*Abhinavabharati*](#abhinavagupta-1926), on [Bharata](#abhinavagupta-1926)'s *Natya Shastra* — the ancient treatise on drama that contains the founding formula of [rasa](/positioning/subjects/r/rasa/) theory — and the [*Locana*](#abhinavagupta-1990) ("the Eye"), on [Anandavardhana](#abhinavagupta-1990)'s *Dhvanyaloka*, the foundational text of the theory of poetic suggestion (*dhvani*).
+**Recognition** (*pratyabhijna*). One's own self, he taught, is Shiva, the one consciousness, and one has only failed to notice it. To be freed is to recognise this. Somananda founded this teaching of Kashmir Shaivism and Utpaladeva worked it out, and Abhinavagupta wrote the two great commentaries on it ([*Ishvarapratyabhijna-vimarshini*](#abhinavagupta-1918c); [Lawrence](#lawrence-iep)).
 
-His own contribution was an answer to the tradition's long dispute over *where* and *how* rasa, aesthetic flavour, comes to be. Against the views that rasa is produced in a depicted character or inferred by the spectator from the actor's performance, Abhinavagupta held that it is *manifested* (*abhivyakti*) in the cultivated spectator, the *sahridaya*. He took the idea of generalisation (*sadharanikarana*) from his predecessor Bhatta Nayaka and made it central: in the aesthetic moment the depicted emotion is lifted free both of the particular character and of the spectator's own ego, so that what is relished is grief or love as such — savoured rather than suffered. What the spectator then undergoes he called *camatkara*, an active wonder that is a kind of repose in the bliss of consciousness itself; and to Bharata's eight rasas he gave philosophical foundation to a ninth, *shanta*, the peaceful, whose object is tranquillity and ultimately liberation. The fuller development of these moves, and the commentators' debate they answer, belongs to the tradition of [rasa](/positioning/subjects/r/rasa/) itself.
+**Light and self-awareness.** Nothing appears, he argued, unless there is awareness, the *light* (*prakasha*). And awareness always grasps itself too (*vimarsha*). The two, he held, cannot be parted. Since no object is ever met without awareness, there is, he held, no ground for supposing things outside it ([Lawrence](#lawrence-iep)).
 
-Here his two enterprises meet. The generalised, egoless relish of rasa resembles, he held, the bliss of resting in pure consciousness — aesthetic savour the *twin* of the tasting of the absolute, alike in its self-luminous, objectless joy and unlike only in that the relisher remains an individual rather than a liberated soul. For Abhinavagupta, the relish of art is a window, opened for a moment, onto the nature of consciousness itself.
+**A real world.** He took [Vedanta](/positioning/persons/s/sankara/) to say that the world is an illusion. For him it is real, Shiva's own free act ([Sanderson](#sanderson-1987)).
+
+**The *Tantraloka*** brings the Trika and other traditions of Shiva worship into one system ([*Tantraloka*](#abhinavagupta-1918a)).
+
+---
+
+## Art
+
+**Rasa is in the spectator.** [*Rasa*](/positioning/subjects/r/rasa/) is the flavour of a play or poem. It is not produced in the hero or inferred from the actor: a responsive spectator tastes it, he held in his commentary on Bharata's treatise on drama ([*Abhinavabharati*](#abhinavagupta-1926)). He took the turn towards the spectator from Bhatta Nayaka, whom he both attacked and built on ([Sheldon Pollock](#pollock-2016)).
+
+**Generalisation** (*sadharanikarana*). In art a feeling is freed from the particular person it belongs to, and so can be shared. In a play by Kalidasa a deer flees from a hunter. We feel its fear, but it is no longer this deer's, nor our own, and all who watch share it. The self is "neither completely obscured nor specifically referenced" ([Pollock](#pollock-2010)). This idea too came from Bhatta Nayaka.
+
+**Rapture** (*camatkara*). The tasting is a kind of wonder or delight, named with a word from the theology of Shiva ([Pollock](#pollock-2016)).
+
+**The peaceful** (*shanta*) is the ninth rasa, beside the eight of Bharata. He did not add it, but defended it as a flavour of its own ([Pollock](#pollock-2016)).
+
+**Suggestion** (*dhvani*). A poem can say what its words do not, by a power of language beside the literal and the figurative. So Anandavardhana had taught, and Abhinavagupta defended the idea in his commentary on Anandavardhana's book ([*Locana*](#abhinavagupta-1990); [Sanderson](#sanderson-1987)).
+
+**Art and liberation.** Tasting rasa is like the bliss of pure consciousness. But he firmly denied that they are the same: the yogin is wholly absorbed, and beauty is absent there ([Pollock](#pollock-2012)).
+
+**After him.** Later handbooks in Sanskrit followed him, but the Vaishnavas of Bengal and writers in Hindi took other paths ([Pollock](#pollock-2012)).
 
 ---
 
 ## References
 
 - <span id="abhinavagupta-1918a"></span>**Abhinavagupta**. [*Tantraloka*](https://archive.org/details/tantralokaofabhi01abhiuoft), with the commentary of Jayaratha, ed. Mukunda Rama Shastri and Madhusudan Kaul Shastri, 12 vols. Kashmir Series of Texts and Studies, 1918–1938 (linked: volume 1).
-- <span id="abhinavagupta-1918b"></span>**Abhinavagupta**. [*Tantrasara*](https://archive.org/details/tantrasaraofabhi00abhiuoft), ed. Mukunda Rama Shastri. Kashmir Series of Texts and Studies, 1918.
 - <span id="abhinavagupta-1918c"></span>**Abhinavagupta**. *Ishvarapratyabhijna-vimarshini*, ed. Mukunda Rama Shastri, 2 vols. Kashmir Series of Texts and Studies, 1918–1921.
 - <span id="abhinavagupta-1926"></span>**Abhinavagupta**. *Abhinavabharati*, in *Natyasastra of Bharatamuni with the Commentary Abhinavabharati*, vol. 1, ed. M. Ramakrishna Kavi. Gaekwad's Oriental Series 36. Baroda: Central Library, 1926.
-- <span id="abhinavagupta-1938"></span>**Abhinavagupta**. *Ishvarapratyabhijna-vivritivimarshini*, ed. Madhusudan Kaul Shastri, 3 vols. Kashmir Series of Texts and Studies, 1938–1943.
 - <span id="abhinavagupta-1990"></span>**Abhinavagupta**. *Locana*, in *The Dhvanyaloka of Anandavardhana with the Locana of Abhinavagupta*, tr. [Daniel H. H. Ingalls](https://en.wikipedia.org/wiki/Daniel_H._H._Ingalls_Sr.), Jeffrey Moussaieff Masson and M. V. Patwardhan. Harvard Oriental Series 49. Cambridge, MA: Harvard University Press, 1990.
+- <span id="lawrence-iep"></span>**Lawrence, David Peter** (n.d.). [Kashmiri Shaiva philosophy](https://iep.utm.edu/kashmiri/). *Internet Encyclopedia of Philosophy*.
+- <span id="pollock-2010"></span>**Pollock, Sheldon** (2010). [What was Bhaṭṭa Nāyaka saying?](https://sheldonpollock.org/archive/pollock_what_2010.pdf) In *Epic and Argument in Sanskrit Literary History*, 143–184. Delhi: Manohar.
+- <span id="pollock-2012"></span>**Pollock, Sheldon** (2012). [Rasa after Abhinava](https://sheldonpollock.org/archive/pollock_abhinava_2012.pdf). In *Saṁskṛta-sādhutā: Goodness of Sanskrit*. New Delhi: D. K. Printworld.
+- <span id="pollock-2016"></span>**[Pollock, Sheldon](https://en.wikipedia.org/wiki/Sheldon_Pollock)** (2016). [*A Rasa Reader: Classical Indian Aesthetics*](https://doi.org/10.7312/poll17390). New York: Columbia University Press.
+- <span id="sanderson-1987"></span>**Sanderson, Alexis** (1987). [Abhinavagupta](https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/abhinavagupta). *Encyclopedia of Religion*.
 
 ---
 
-See also: [Yogācāra](/positioning/subjects/y/yogacara/) · [Cognition](/positioning/subjects/c/cognition/) · [Cognition in Core Philosophy](/positioning/subjects/c/cognition/philosophy/core/)
+See also: [Cognition in Core Philosophy](/positioning/subjects/c/cognition/philosophy/core/)

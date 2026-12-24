@@ -1,56 +1,79 @@
 ---
 layout: default
-lastmod: 2026-09-29
+lastmod: 2026-12-24
 title: "Richard R. Nelson (1930–2025)"
-description: "American economist: An Evolutionary Theory of Economic Change with Sidney Winter, routines, search and selection, and national innovation systems."
-summary: 'An economist of technical change. With Sidney Winter he wrote *An Evolutionary Theory of Economic Change* (1982), on firms'' routines, search and selection; he also wrote on the economics of basic research, compared national innovation systems, and separated physical from social technologies.'
+description: "Richard Nelson: the evolutionary theory of economic change, routines, search and selection, basic research and social technologies."
+summary: 'Richard R. Nelson was the American economist who, with Sidney Winter, proposed an *evolutionary theory of economic change*. Firms do not calculate the best choice, they held, but do what they have learned to do (*routines*) and search for something new when results disappoint. Routines that serve well spread. Nelson also asked why know-how advances in some fields and hardly in others, and called ways of working together *social technologies*. The authors called the theory *Lamarckian*, which Geoffrey Hodgson and Thorbjørn Knudsen dispute.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Nelson
 
 # Richard R. Nelson (1930–2025)
 
-[Richard R. Nelson](https://en.wikipedia.org/wiki/Richard_R._Nelson), the economist of [*An Evolutionary Theory of Economic Change*](#nelson-1982) and national innovation systems, was born in New York City in 1930. After two years at the University of Wisconsin he transferred to Oberlin College, where he took his BA in 1952, and he took his PhD in economics at Yale in 1956. A postdoctoral year at MIT and a post as assistant professor at Oberlin came before the RAND Corporation, where he worked as a research economist from 1957; he became associate professor at the Carnegie Institute of Technology in 1960, served on the staff of President Kennedy's Council of Economic Advisers from 1961 to 1963, and returned to RAND before moving to Yale, where he was professor of economics from 1968 to 1986 and for a period directed the Institution for Social and Policy Studies. In 1962 he organised and introduced [*The Rate and Direction of Inventive Activity*](#nelson-1962), the National Bureau of Economic Research volume that, in the words of his [*Research Policy* obituary](#martin-2025), "can be said to have launched the field of innovation studies, at least in the United States". At Columbia University he was Henry Luce Professor and later George Blumenthal Professor at the School of International and Public Affairs, and from 2005 directed the Earth Institute's Program on Science, Technology and Global Development. His honours included the Tinbergen, Leontief and Veblen-Commons awards and the Honda Prize. He died in 2025.
+{% include person-summary.html %}
+
+[Nelson](https://en.wikipedia.org/wiki/Richard_R._Nelson) was born in New York in 1930. He studied at Oberlin and took his doctorate at Yale in 1956. He worked at the RAND Corporation and for President Kennedy's Council of Economic Advisers, taught at Yale from 1968 and at Columbia from 1986. He died in 2025.
 
 ---
 
-## Key concepts
+## How economies change
 
-**The economics of basic research.** "[The Simple Economics of Basic Scientific Research](#nelson-1959)" (*Journal of Political Economy*, 1959) argued that private firms will invest too little in basic research, since its results are uncertain, long in coming and hard to keep private, and that the loose definition of goals in basic research is a rational response to the great uncertainty it involves. The paper became one of the foundations of the case for public funding of science. With [Edmund Phelps](#nelson-1966) he argued in 1966 that education matters for growth chiefly because it speeds the diffusion of new technology. [*The Moon and the Ghetto*](#nelson-1977) (1977) asked why a society that could land men on the moon could not solve the problems of its cities. He returned to the question in "[On the Uneven Evolution of Human Know-How](#nelson-2003)" (*Research Policy*, 2003) and "[The Moon and the Ghetto Revisited](#nelson-2011)" (*Science and Public Policy*, 2011), treating it as the unevenness of technological advance across areas of human need, great in medicine and slight in education, and analysing it through the concept of the innovation system.
+**The evolutionary theory of economic change.** Nelson and [Sidney Winter](#nelson-1982) explained how an economy changes by variation and selection among the ways firms work. Standard theory has firms work out the best of all choices. Nelson and Winter held instead that firms do what they have learned to do, and look for something new when results no longer satisfy ([1982](#nelson-1982); [Jan Fagerberg](#fagerberg-2003)).
 
-**Routines, search and selection.** Nelson spent his career on how economies change technically and why they differ, and he came to think that the equilibrium theory he was trained in could not answer either question. With [Sidney Winter](#nelson-1982) he wrote [*An Evolutionary Theory of Economic Change*](#nelson-1982) (1982), which revived evolutionary economics as a field and replaced the maximising firm with a firm that does what it has learned to do. Its routines, the regular and predictable patterns of its behaviour, "play the role that genes play in biological evolutionary theory": they persist, they are passed on as successful firms grow and are imitated, and they are selected by the market. When performance falls short, firms search for new routines, and that search, part deliberate and part blind, is the source of variation; the authors found the distinction between the two "unhelpful and distracting" for a theory of the firm. Because firms change their routines in response to their circumstances and pass on what they learn, the theory "contemplates both the 'inheritance' of acquired characteristics and the timely appearance of variation under the stimulus of adversity". The book called itself "unabashedly Lamarckian". The book also distinguished formal theorising from what it called appreciative theorising, the looser account of a phenomenon that practitioners and historians give, and treated the two as working together. Nelson and Winter "emphatically" disavowed any aim of pursuing biological analogies for their own sake or toward a higher-level evolutionary theory. In economics they built on [Joseph Schumpeter](/positioning/persons/s/schumpeter/)'s picture of competition through innovation, uncertainty and disequilibrium: "neo-Schumpeterian", they wrote, "would be as appropriate a designation for our entire approach as evolutionary" (p. 39, as [Jan Fagerberg](#fagerberg-2003) quotes it).
+**Routines** are the regular ways in which a firm does things. They are its memory, kept up by use. They play the part of genes: they last, are passed on and are selected ([1982](#nelson-1982)).
 
-The routine, the concept the 1982 book rests on, did not stay settled. [Markus Becker](#becker-2004)'s "Organizational Routines: A Review of the Literature" (*Industrial and Corporate Change*, 2004) found that the researchers who followed Nelson and Winter "have not always had the same idea of what routines are and what effect they have on organizations", which had left the literature "riddled with ambiguities". Nelson took part in the sorting: with [Becker, Nathalie Lazaric and Winter](#becker-2005) he wrote "[Applying Organizational Routines in Understanding Organizational Change](#becker-2005)" (*Industrial and Corporate Change*, 2005).
+**Search and selection.** A firm in trouble tries to improve its routines or copies those of others. Firms with better routines earn more and grow, so their routines spread ([1982](#nelson-1982)).
 
-**National innovation systems.** [*National Innovation Systems: A Comparative Analysis*](#nelson-1993) (1993), which Nelson edited, compared fifteen countries' arrangements of firms, universities, government laboratories and policy for producing and absorbing technology. It came from his interest in how institutions shape what an economy can learn. The concept was [Christopher Freeman](#freeman-1987)'s (1987), given its fuller statement by [Bengt-Åke Lundvall](#lundvall-1992) (1992); Nelson's volume, together with Lundvall's book, helped establish it as a standard unit of analysis in innovation studies.
+**Lamarckian change.** Firms change on purpose, in response to trouble, and keep what they learned. So the authors called their theory *Lamarckian* ([1982](#nelson-1982)). See [Lamarck](/positioning/subjects/e/evolution/lamarck/).
 
-**Physical and social technologies.** In later work Nelson distinguished physical technologies, ways of transforming materials, from social technologies, ways of organising people, and treated institutions as the social technologies that have become standard. With [Bhaven Sampat](#nelson-2001) he developed this as a way of bringing institutions into growth theory (2001), and in essays collected in [*Technology, Institutions, and Economic Growth*](#nelson-2005) (2005) he argued that technologies and the institutions that support them co-evolve, each shaping the conditions under which the other changes.
+**Computer models** of competing firms gave growth figures like those that standard theory explains ([Fagerberg](#fagerberg-2003)).
 
-**Universal Darwinism.** In "[Evolutionary Social Science and Universal Darwinism](#nelson-2006)" (*Journal of Evolutionary Economics*, 2006) Nelson separated two forms of the programme. The narrow form looks for close counterparts between cultural and biological mechanisms, with memes as the units of culture, and he rejected it. The broad form is a "roomy intellectual tent" unified by a theory of variation and selection, in which mechanisms may differ greatly from one domain to another, and social scientists inclined to evolutionary theory, he wrote, "can be happy in that camp". "[Universal Darwinism and Evolutionary Social Science](#nelson-2007)" (*Biology and Philosophy*, 2007) set out the differences between cultural and biological evolution that a universal [Darwinism](/positioning/subjects/d/darwinism/) needs to encompass if it is to be broad enough to cover both. Nelson's broad universal Darwinism shares with the generalised Darwinism of Geoffrey Hodgson and Thorbjørn Knudsen the view that mechanisms differ from domain to domain.
+**Competition through innovation.** From [Schumpeter](/positioning/persons/s/schumpeter/) the authors took the picture of competition as innovation under uncertainty, never at rest. Their approach, they wrote, could as well be called *neo-Schumpeterian* ([Fagerberg](#fagerberg-2003)).
+
+**Universal Darwinism** is the view that variation and selection explain change in every field, and not only in biology. Nelson rejected a narrow form, with memes as the counterparts of genes, and accepted a broad one, in which variation and selection work by different means in each field. In culture new variants are often sought on purpose, and people choose by their own aims ([2006a](#nelson-2006)).
+
+---
+
+## Research and know-how
+
+**Basic research.** A firm cannot keep the gains of basic research to itself, Nelson argued, so firms do too little of it ([1959](#nelson-1959)). Later he found this too narrow a reason for public support ([2006b](#nelson-2006b)).
+
+**Education and growth.** Education pays most, he argued, where technology changes fast ([with Edmund Phelps](#nelson-1966), 1966).
+
+**Uneven progress.** Know-how grows fast in some fields and hardly in others. It grows, Nelson argued, where a practice can be described exactly, tried out under controlled conditions and backed by strong science. Medicine is such a field and teaching is not ([1977](#nelson-1977); [2003a](#nelson-2003)). His book *The Moon and the Ghetto* asked why a country that can reach the moon cannot mend its slums.
+
+**National innovation systems** are the firms, universities, state laboratories and policies that together make new technology in a country. He led a comparison of fifteen countries ([1993](#nelson-1993)). Others had used the idea first, among them [Christopher Freeman](#freeman-1987) and [Bengt-Åke Lundvall](#lundvall-1992).
+
+**Physical and social technologies.** The first are ways of handling matter, the second ways of working together, and the two develop together ([with Bhaven Sampat](#nelson-2001), 2001). *Institutions* are social technologies in general use. Social technologies advance less surely, he argued, being harder to test ([2003b](#nelson-2003b)).
+
+---
+
+## Criticism
+
+**"Lamarckian" misleads.** If routines are the genes, a changed routine is a changed gene, and not something learned that is written back into the genes, argued [Geoffrey Hodgson and Thorbjørn Knudsen](#hodgson-2006) (2006).
+
+**The central term is unclear.** Researchers do not agree on what a routine is, [Markus Becker](#becker-2004) found (2004).
 
 ---
 
 ## References
 
 - <span id="becker-2004"></span>**Becker, Markus C.** (2004). [Organizational routines: a review of the literature](https://doi.org/10.1093/icc/dth026). *Industrial and Corporate Change* 13(4): 643–678.
-- <span id="becker-2005"></span>**Becker, Markus C.**, Nathalie Lazaric, Richard R. Nelson and Sidney G. Winter (2005). [Applying organizational routines in understanding organizational change](https://doi.org/10.1093/icc/dth071). *Industrial and Corporate Change* 14(5): 775–791.
 - <span id="fagerberg-2003"></span>**Fagerberg, Jan** (2003). [Schumpeter and the revival of evolutionary economics: an appraisal of the literature](https://doi.org/10.1007/s00191-003-0144-1). *Journal of Evolutionary Economics* 13(2): 125–159. Open copy: [working paper, University of Oslo](https://www.sv.uio.no/tik/forskning/forskergrupper/innovasjonsgruppen/InnoWP/archive/wpno001-2003.pdf).
 - <span id="freeman-1987"></span>**[Freeman, Christopher](https://en.wikipedia.org/wiki/Christopher_Freeman)** (1987). *Technology Policy and Economic Performance: Lessons from Japan*. London: Pinter.
+- <span id="hodgson-2006"></span>**[Hodgson, Geoffrey M.](https://en.wikipedia.org/wiki/Geoffrey_Hodgson)** and Thorbjørn Knudsen (2006). [Dismantling Lamarckism: why descriptions of socio-economic evolution as Lamarckian are misleading](https://doi.org/10.1007/s00191-006-0019-3). *Journal of Evolutionary Economics* 16(4): 343–366.
 - <span id="lundvall-1992"></span>**[Lundvall, Bengt-Åke](https://en.wikipedia.org/wiki/Bengt-%C3%85ke_Lundvall)** (ed.) (1992). *National Systems of Innovation: Towards a Theory of Innovation and Interactive Learning*. London: Pinter.
-- <span id="martin-2025"></span>**Martin, Ben R.** and W. Edward Steinmueller (2025). [Richard R Nelson (1930–2025): evolutionary economist and innovation scholar](https://doi.org/10.1016/j.respol.2025.105211). *Research Policy* 54(4): 105211.
 - <span id="nelson-1959"></span>**Nelson, Richard R.** (1959). [The simple economics of basic scientific research](https://doi.org/10.1086/258177). *Journal of Political Economy* 67(3): 297–306.
-- <span id="nelson-1962"></span>**Nelson, Richard R.** (ed.) (1962). *The Rate and Direction of Inventive Activity: Economic and Social Factors*. Princeton: Princeton University Press, for the National Bureau of Economic Research.
 - <span id="nelson-1966"></span>**Nelson, Richard R.** and [Edmund S. Phelps](https://en.wikipedia.org/wiki/Edmund_Phelps) (1966). Investment in humans, technological diffusion, and economic growth. *American Economic Review* 56(1/2): 69–75.
 - <span id="nelson-1977"></span>**Nelson, Richard R.** (1977). *The Moon and the Ghetto: An Essay on Public Policy Analysis*. New York: W. W. Norton.
 - <span id="nelson-1982"></span>**Nelson, Richard R.** and [Sidney G. Winter](https://en.wikipedia.org/wiki/Sidney_G._Winter) (1982). *An Evolutionary Theory of Economic Change*. Cambridge, MA: Belknap Press of Harvard University Press.
 - <span id="nelson-1993"></span>**Nelson, Richard R.** (ed.) (1993). *National Innovation Systems: A Comparative Analysis*. New York: Oxford University Press.
 - <span id="nelson-2001"></span>**Nelson, Richard R.** and Bhaven N. Sampat (2001). [Making sense of institutions as a factor shaping economic performance](https://doi.org/10.1016/S0167-2681(00)00152-9). *Journal of Economic Behavior and Organization* 44(1): 31–54.
-- <span id="nelson-2003"></span>**Nelson, Richard R.** (2003). [On the uneven evolution of human know-how](https://doi.org/10.1016/S0048-7333(02)00093-8). *Research Policy* 32(6): 909–922.
-- <span id="nelson-2005"></span>**Nelson, Richard R.** (2005). [*Technology, Institutions, and Economic Growth*](https://doi.org/10.2307/j.ctv23dxd5h). Cambridge, MA: Harvard University Press.
-- <span id="nelson-2006"></span>**Nelson, Richard R.** (2006). [Evolutionary social science and universal Darwinism](https://doi.org/10.1007/s00191-006-0025-5). *Journal of Evolutionary Economics* 16(5): 491–510.
-- <span id="nelson-2007"></span>**Nelson, Richard R.** (2007). [Universal Darwinism and evolutionary social science](https://doi.org/10.1007/s10539-005-9005-7). *Biology and Philosophy* 22(1): 73–94.
-- <span id="nelson-2011"></span>**Nelson, Richard R.** (2011). [The Moon and the Ghetto revisited](https://doi.org/10.1093/scipol/38.9.681). *Science and Public Policy* 38(9): 681–690.
+- <span id="nelson-2003"></span>**Nelson, Richard R.** (2003a). [On the uneven evolution of human know-how](https://doi.org/10.1016/S0048-7333(02)00093-8). *Research Policy* 32(6): 909–922.
+- <span id="nelson-2003b"></span>**Nelson, Richard R.** (2003b). [Physical and social technologies, and their evolution](https://www.lem.sssup.it/WPLem/files/2003-09.pdf). LEM Working Paper 2003/09. Pisa: Sant'Anna School of Advanced Studies.
+- <span id="nelson-2006"></span>**Nelson, Richard R.** (2006a). [Evolutionary social science and universal Darwinism](https://doi.org/10.1007/s00191-006-0025-5). *Journal of Evolutionary Economics* 16(5): 491–510.
+- <span id="nelson-2006b"></span>**Nelson, Richard R.** (2006b). [Reflections on "The simple economics of basic scientific research": looking back and looking forward](https://doi.org/10.1093/icc/dtl022). *Industrial and Corporate Change* 15(6): 903–917.
 
 ---
 
-See also: [Evolution](/positioning/subjects/e/evolution/) · [Economic and institutional change](/positioning/subjects/e/evolution/economic-change/) · [The criterion](/positioning/subjects/e/evolution/the-criterion/) · [Lamarck and the inheritance of acquired characters](/positioning/subjects/e/evolution/lamarck/) · [Cultural Extensions](/positioning/subjects/d/darwinism/cultural-extensions/) · [Veblen](/positioning/persons/v/veblen/)
+See also: [Economic and institutional change](/positioning/subjects/e/evolution/economic-change/)

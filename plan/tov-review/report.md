@@ -143,6 +143,13 @@ What the reports agree on:
 - **Ring *Basal cognition***: the voltage pattern of the face stands under Levin's programme; the paper is by Vandenberg, Morrie and Adams (2011).
 - **Person page Trivers**: payments from Jeffrey Epstein and Trivers's public defence of him (Wikipedia) are left out, by *Ideas first*, as with Smolin.
 - **Batch 21, not opened**: the books of Born, Campbell, Clark, Deutsch, Humboldt, Schutz and Trivers that the pages cite were mostly not opened; *Science and knowledge* gives Thagard's argument of 1980 from reports of it, not from the paper.
+- **Post *Five stories*** (Zhuangzi): at the grave it is the axeman who can no longer do it, because the man with the plaster has died; "written in the fourth century BCE" holds for part of the book at most; no basis was found for "opponent for thirty chapters".
+- **Post *Cognition is core***: "nothing deliberative running behind the knife" goes too far; the cook stops and takes care at the hard places.
+- **Ring *Hermeneutics and rasa***: "lifted free … of the spectator's own ego" is too strong, and generalisation was Bhatta Nayaka's idea.
+- **Seed *Cognition***, fourth resonance: Abhinavagupta's is one universal consciousness, not another reality for each knower.
+- **Ring *Philosophy of art*** (Croce, Collingwood): the audience's performing the act again is already in Croce.
+- **Seed *From arrow to historicity***: the crater and fossil examples were not traced to Reichenbach's book, and "Thermodynamics establishes that traces require irreversibility" is firmer than the field (Earman's bombed city).
+- **Batch 22, not opened**: Latour and Bloor's exchange of 1999, Fernandes (2022), Gadamer (1960), Pollock (2016), Van Norden (2016), *On Religion*, *The Christian Faith* and Abhinavagupta's own works; the last edits after the second checks were not checked again.
 
 ## Lessons of batch 1 for the next batches
 

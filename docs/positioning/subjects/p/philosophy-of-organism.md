@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-24
 title: "Philosophy of organism"
 description: "Whitehead's philosophy of organism, a speculative metaphysics of actual entities, prehension and creativity built to heal the bifurcation of nature."
 index_name: "Philosophy of organism"
@@ -66,7 +66,7 @@ A distinct revival, beginning in the late 1990s and accelerating in the 2000s, r
 
 ### A contested partition
 
-Harman has argued that there is a substantive divide within the contemporary revival: Whitehead and Latour on one side, Deleuze and the Deleuzian Whiteheadians on the other. The dispute turns on whether entities are fully constituted by their relations or retain a withdrawn surplus beyond them. The question is live, not settled.
+[Graham Harman](#harman-2009) has argued that there is a divide within the contemporary revival: Whitehead and Latour, for whom the world consists of definite single things, on one side, and Bergson and Deleuze, for whom becoming comes first, on the other. His own objection, to Whitehead and Latour alike, is that things keep something back beyond their relations. The question is open.
 
 ---
 
@@ -90,6 +90,7 @@ Harman has argued that there is a substantive divide within the contemporary rev
 - <span id="debaise-2017"></span>**Debaise, Didier** (2017). [*Nature as Event: The Lure of the Possible*](https://doi.org/10.1215/9780822372424), tr. Michael Halewood. Durham: Duke University Press.
 - <span id="deleuze-1988"></span>**[Deleuze, Gilles](/positioning/persons/d/deleuze/)** (1988). *Le Pli: Leibniz et le baroque*. Paris: Éditions de Minuit. English: *The Fold: Leibniz and the Baroque*, tr. Tom Conley. Minneapolis: University of Minnesota Press, 1993.
 - <span id="gaskill-2014"></span>**Gaskill, Nicholas** and A. J. Nocek (eds) (2014). [*The Lure of Whitehead*](https://doi.org/10.5749/minnesota/9780816679959.001.0001). Minneapolis: University of Minnesota Press.
+- <span id="harman-2009"></span>**[Harman, Graham](https://en.wikipedia.org/wiki/Graham_Harman)** (2009). [*Prince of Networks: Bruno Latour and Metaphysics*](https://re-press.org/book-files/OA_Version_780980544060_Prince_of_Networks.pdf). Melbourne: re.press.
 - <span id="hartshorne-1948"></span>**[Hartshorne, Charles](https://en.wikipedia.org/wiki/Charles_Hartshorne)** (1948). *The Divine Relativity*. New Haven: Yale University Press.
 - <span id="shaviro-2009"></span>**[Shaviro, Steven](https://en.wikipedia.org/wiki/Steven_Shaviro)** (2009). [*Without Criteria: Kant, Whitehead, Deleuze, and Aesthetics*](https://doi.org/10.7551/mitpress/7870.001.0001). Cambridge, MA: MIT Press.
 - <span id="stengers-2002"></span>**[Stengers, Isabelle](/positioning/persons/s/stengers/)** (2002). *Penser avec Whitehead: Une libre et sauvage création de concepts*. Paris: Seuil. English: *Thinking with Whitehead: A Free and Wild Creation of Concepts*. Cambridge, Mass.: Harvard University Press, 2011.

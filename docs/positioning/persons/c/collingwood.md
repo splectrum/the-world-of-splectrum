@@ -54,7 +54,7 @@ summary: 'R. G. Collingwood was the English philosopher and archaeologist for wh
 
 **Corrupt consciousness.** Somebody can disown a feeling instead of becoming aware of it. This Collingwood calls a *corruption of consciousness*, and art is for him the medicine against it ([1938](#collingwood-1938)).
 
-**The audience.** Whoever understands a work of art goes through the same experience again, Collingwood held. Artist and public therefore work together ([Kemp](#kemp-2021)). Croce had stayed with the individual.
+**The audience.** Whoever understands a work of art goes through the same experience again, Collingwood held. Artist and public therefore work together ([Kemp](#kemp-2021)). For Croce too the spectator makes the work again in the mind, but Collingwood gives the public a part in the making.
 
 ---
 

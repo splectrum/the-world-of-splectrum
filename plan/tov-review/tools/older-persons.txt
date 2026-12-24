@@ -1,16 +1,4 @@
 # Older person pages still to rework, most linked first (page, number of linking pages, counted 2026-12-24). A finished page leaves this list.
-k/kolmogorov 7
-l/latour 7
-m/mach 7
-n/nelson 7
-r/reichenbach 7
-s/scheler 7
-s/schleiermacher 7
-w/wallace 7
-w/wolpert 7
-z/zhuangzi 7
-a/abhinavagupta 6
-c/croce 6
 d/dewitt 6
 d/doolittle 6
 e/empedocles 6
