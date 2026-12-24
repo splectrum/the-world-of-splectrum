@@ -22,7 +22,7 @@ At the hospital there was an old computer that was to be replaced. But the progr
 
 ## The loop
 
-Take a large sheet of squares. Each square is in one of a few states. At every tick it looks at its neighbours, and then changes by a rule that is the same for all. This is a *cellular automaton*. John von Neumann had worked on one, left unfinished, in which a pattern makes a copy of itself. It was huge, for it could build other things as well. Langton asked for less. It need only copy itself.
+Take a large sheet of squares. Each square is in one of a few states. At every tick it looks at its neighbours, and then changes by a rule that is the same for all. This is a *cellular automaton*. [John von Neumann](/positioning/persons/v/von-neumann/) had worked on one, left unfinished, in which a pattern makes a copy of itself. It was huge, for it could build other things as well. Langton asked for less. It need only copy itself.
 
 What he found in [1984](#langton-1984) looks on the screen like a small blue Q. The instructions run round and round in it. They are only 94 signs long. They let it put out an arm, which goes round corners until it closes, and then there are two.
 

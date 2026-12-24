@@ -2,7 +2,9 @@
 
 Jules, 2026-12-24. Every section is reviewed for tone of voice and form only, one section at a time, and every page that fails is rebuilt where possible. Why: in the rebuild rounds of 2026-12-23 source checks took the place of the tone-of-voice review and the pages drifted from the template. Results and recommendations: `report.md` beside this file. Finished steps leave this file.
 
-**Now:** persons. The two model pages, Woese (scientist) and Saussure (thinker), are reworked and source-checked, uncommitted; the voice files and the reviewer agent are in line. The 160 rebuilt person pages are reviewed: 118 rewrite, 41 light (`report.md`, reports in `persons/`). Each reworked page opens with a summary of the contribution (at most 100 words, target 50), stored in the front matter and shown on the persons page too; all 378 entries have moved into the person files, and the summary shows on a page when it is reworked. Next step: the rework, in batches, the pages with broken pointers first.
+**Now:** persons. The two model pages, Woese (scientist) and Saussure (thinker), are reworked and source-checked; the voice files and the reviewer agent are in line. The 160 rebuilt person pages are reviewed: 118 rewrite, 41 light (`report.md`, reports in `persons/`). Each reworked page opens with a summary of the contribution (at most 100 words, target 50), stored in the front matter and shown on the persons page too; all 378 entries have moved into the person files, and the summary shows on a page when it is reworked. Next step: the rework, in batches, the pages with broken pointers first.
+
+**Batches.** Commit and push after each finished batch (Jules, 2026-12-24); no deploy. Done, 24 of the 160: the models Woese and Saussure; batch 1: Frege, D. S. Wilson, Lovelock, Pinker, Skinner, Mayr, Bakhtin, Leibniz, von Neumann, Carnap; batch 2: Nishida, Kelly, Tomasello, Nāgārjuna, Carroll, Fichte, Wong, B. Williams, Planck, Prigogine, Taylor, Kauffman. Under way, batch 3: Darwin, Dawkins, Gould (an older page, not one of the 160), Haldane, Russell, Putnam, Chomsky, Hume, Aristotle, G. Bateson, Vygotsky, Ostrom. Then the rest of the 160, then the 217 or so older person pages. After each batch the inbound points are checked again on the finished pages: every place on the site that says "told under" or "told on" one of them, every point a linking page gives as this person's, and that a person link goes to the right person.
 
 ## Order
 
@@ -24,7 +26,8 @@ Jules, 2026-12-24. Every section is reviewed for tone of voice and form only, on
 5. Before a page is reworked: read every passage that links to it, in full, and list what each expects to find; check the list again afterwards.
 6. Rework one page as a sample for Jules. Then the rest, always against the model page, never against the batch before. The checked facts, references and critics stay. Research notes: in `submissions/`, the removed ones in git at f8b77218.
 7. Second review by the reviewer agent; a source check, separately, of every statement that is new or came back from the older version.
-8. Commit on Jules's word.
+8. Apply the findings, then check what was added or changed in doing so, in the same two ways (`process/page-done.md` step 4b). Only then is the page shown to Jules.
+9. Commit on Jules's word.
 
 Persons and subjects: Claude reworks. Rings, seed, reality: wording that interprets goes to Jules one point at a time. Blog: Jules's voice, reported only.
 

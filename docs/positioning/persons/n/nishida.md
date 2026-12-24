@@ -1,60 +1,56 @@
 ---
 layout: default
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 title: "Nishida Kitarō (1870–1945)"
-description: "Nishida Kitarō, philosopher of the Kyoto School: hearing before one knows it, where things are, and a world that makes itself."
-summary: 'A Japanese philosopher whose chair at Kyoto became the founding seat of the Kyoto School. Known for pure experience in *An Inquiry into the Good* (1911), the logic of place (*basho*), absolute nothingness, action-intuition and absolutely contradictory self-identity.'
+description: "Nishida Kitarō, Japanese philosopher of the Kyoto School: pure experience, self-awareness, the logic of place, absolute nothingness, and action-intuition."
+summary: 'Nishida Kitarō was the Japanese philosopher with whom the Kyoto School begins. His starting point is pure experience, which comes before the division into someone who knows and something known. From there he asked how thinking and self arise, and came to ask *where* they do: whatever is, is in some place, and the last place, in which everything is, he called absolute nothingness. Later this became a philosophy of the historical world, in which individuals make each other what they are, and form things and are formed by them. He drew on Zen and European philosophy together.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Nishida
 
 # Nishida Kitarō (1870–1945)
 
-[Nishida Kitarō](https://plato.stanford.edu/entries/nishida-kitaro/), with whom the Kyoto School begins, was born in 1870 in a village near Kanazawa on the west coast of Japan. He studied in Tokyo and wrote his thesis on [David Hume](/positioning/persons/h/hume/). He then taught at schools in the provinces and practised Zen. From 1910 he taught at the university in Kyoto, where others gathered round him, among them Tanabe Hajime and Nishitani Keiji. At the end of the 1920s he retired to Kamakura, and he went on writing until his death in June 1945.
+{% include person-summary.html %}
+
+[Nishida](https://plato.stanford.edu/entries/nishida-kitaro/) was born in 1870 in a village near Kanazawa, on the west coast of Japan. He studied in Tokyo, taught at schools in the provinces and practised Zen for years. From 1910 he taught at the university in Kyoto, where Tanabe Hajime, Nishitani Keiji and others gathered round him; their work is told under [the Kyoto School](/positioning/subjects/m/metaphilosophy/japan/kyoto-school/). At the end of the 1920s he retired to Kamakura, and he went on writing until his death in June 1945.
 
 ---
 
-## Before one knows that one is hearing
+## Experience and self
 
-One hears a sound. In the first moment one does not yet think that something outside is making it, nor that *I* am hearing it. One does not even know yet what kind of sound it is. There is only the hearing. This Nishida calls *pure experience* ([*Zen no kenkyū*](#nishida-1911), An Inquiry into the Good, 1911). What knows and what is known are here still one.
+**Pure experience** (*junsui keiken*). Experience comes before the division into a subject who has it and an object that is had. When one hears a sound, there is at first only the hearing, and not yet the thought that something outside is making it or that *I* am hearing it. In [*An Inquiry into the Good*](#nishida-1911) (1911) this is the only reality, from which both self and things are to be explained. There is not experience because there is an individual, he writes, but an individual because there is experience. [William James](/positioning/persons/j/james/) and [Ernst Mach](/positioning/persons/m/mach/) stand behind the idea. For Nishida, unlike them, pure experience belongs to no individual, and unfolds as one whole ([Maraldo](#maraldo-2024)). Others who give up the picture of a mind facing a world are told under [where the stances combine](/positioning/subjects/m/metaphysics/where-the-stances-combine/).
 
-It need not be only a moment. Somebody climbs a cliff with all his strength. A musician plays a piece that he has mastered. They attend now to this and now to that, but no thought comes between.
+**Self-awareness** (*jikaku*). If experience is undivided at first, how can thinking arise from it? Nishida's answer ([1917](#nishida-1917)) is that consciousness mirrors itself within itself, so that what reflects and what is reflected are the same. This needs no self that is there beforehand. The Japanese word also means *self-awakening*, in a Buddhist sense, and later he said it of the world too.
 
-Thinking begins only when one takes this apart. *The horse is running*: first there was the running horse. We have made two of it. So he can say that it is not because there is somebody that there is experience. It is because there is experience that there is somebody. [William James](/positioning/persons/j/james/) and Ernst [Mach](/positioning/persons/m/mach/) had had similar thoughts. But for Nishida this experience is one whole that unfolds itself.
-
-What is good? To become what one truly is. For this one has to know oneself, and not with the head alone.
-
-**Not wonder.** Philosophy is said to begin with wonder. No, says Nishida, it begins with the deep sorrow of life ([1932](#nishida-1932)). We stand in contradiction to ourselves.
+**Philosophy and the problem of life.** The preface of 1911 to the [*Inquiry*](#nishida-1911) calls religion, the subject of its last part, the conclusion of philosophy, and the problem of life the centre of the book. In [1932](#nishida-1932) he wrote that the motive of philosophy must be not wonder but the deep sorrow of life.
 
 ---
 
-## Where something is
+## Place and nothingness
 
-If everything is one at first, how does thinking come into it? To this he sought an answer for years ([1917](#nishida-1917)). Consciousness mirrors itself, and in itself. What does the mirroring and what is mirrored are not two.
+**The logic of place** (*basho*). Whatever is, is *in* something. [Aristotle](/positioning/persons/a/aristotle/) had looked for that of which something can be said and which cannot itself be said of anything else, the single thing. Nishida goes to the other end ([1927](#nishida-1927)): to the field within which judging takes place, and which can never itself be made an object. The places lie one within another. Nature, with its things, is the first. It lies within consciousness, which compared with things is a relative nothingness. The last is absolute nothingness ([Maraldo](#maraldo-2024)).
 
-Then he put the question in another way ([1927](#nishida-1927)). Whatever is, is *in* something. [Aristotle](/positioning/persons/a/aristotle/) had looked for what one can say something about, and what cannot itself be said of anything else: this single thing here. Nishida goes in the other direction. He asks for that within which all this takes place. He calls it *basho*, place.
-
-There are several, one within the other. The first is nature with its things. It lies within consciousness. Consciousness is not a thing among things. Compared with them it is nothing. But it too lies within something. The last place, in which everything is, is *absolute nothingness*. It is no hole and no lack. It is only that there is nothing further round it that could determine it. It takes on form as the world. For just this reason, he writes (Davis quotes it), the mountain is a mountain and the river is a river, and everything is just as it is.
+**Absolute nothingness** (*zettai mu*). The last place, in which everything is, is not a thing behind things, nor a mere absence. It has nothing further round it that could determine it, and it takes form as the world. The word *mu* comes above all from Zen, with the Mahāyāna Buddhist idea of emptiness behind it. The means of thinking it through, a theory of judgement, he worked out from Aristotle and in dispute with the later followers of [Kant](/positioning/persons/k/kant/) ([Maraldo](#maraldo-2024)). Nishida wanted to give what lies at the base of Eastern culture a philosophical foundation ([Davis](#davis-2026)).
 
 ---
 
-## The world makes itself
+## The historical world
 
-From the early 1930s on he thinks more of history and of what people do. The world consists of many single things, and each makes the others what they are. Neither the many come first nor the one. It is one world of many, and it remains a contradiction. "Absolutely contradictory self-identity" he calls this ([1939](#nishida-1939)). It is close to [Hegel](/positioning/persons/h/hegel/). But he does not resolve the opposites in something higher. He leaves them standing together.
+**Mutual determination.** From the early 1930s the world itself is the place where individuals make each other what they are. It does not stand ready before them. The case of two persons is told in his essay on *I and Thou*: that you know me as someone who is not you makes me who I am, and the same holds for you through me. This is not yet enough for him: each must also find within themselves something absolutely other ([Maraldo](#maraldo-2024)).
 
-The world goes from what is made to what makes. A thing has been made, and then it has effects in its turn. If everything only repeated itself, or if there were only a plan that is being carried out, nothing would really act on anything.
+**Action-intuition** (*kōiteki chokkan*). Seeing and doing are one process: people form things and are formed by them. An artist sees further through what they have made, and the work forms them in turn. Work with tools and experiments in science are further examples. In this way the world goes from what is made to what makes ([1939](#nishida-1939)).
 
-**I and you.** That you know me as somebody who is not you makes me who I am. It is the same with you through me ([John Maraldo](#maraldo-2024) explains it).
+**Absolutely contradictory self-identity.** The world is one and many at once, and neither comes first. Such opposites belong together, and they are not dissolved in a higher unity ([Maraldo](#maraldo-2024)). His language here is close to that of [Hegel](/positioning/persons/h/hegel/), to whom he appeals in the essay of [1939](#nishida-1939).
 
-**To see by doing.** One does not look first and then act. The artist sees what he is doing, and through what he has made he sees further. So the work forms him too. A carpenter who builds a house changes how things hang together, but he follows what they are. The sciences are no exception. There it is called an experiment. We know with our bodies and with tools.
+**One line of thought.** Looking back in the preface of 1936 to the [*Inquiry*](#nishida-1911), he described these ideas as steps of one development: from pure experience to place, and from place to action-intuition, whose world "is none other than the world of pure experience".
 
 ---
 
-## Critics
+## Criticism
 
-**Religion instead of philosophy.** With his absolute nothingness he has left philosophy behind, wrote [Tanabe](#tanabe-1930) in 1930. He claims to have seen something from which everything flows. And a nothingness that lies unmoved round everything is in the end again something that is. One should think of it as a movement. (So [Bret Davis](#davis-2026) reports it.) Nishida answered that religious experience does come into it. But he does not mean an ecstasy, nor a highest being. Tanabe and Tosaka Jun, who had been his student, also objected that he thought only of consciousness, and that history and society were missing. This is where he went next.
+**Philosophy or religion.** [Tanabe Hajime](#tanabe-1930) (1930) objected that Nishida's absolute nothingness turns philosophy into religion, since Nishida claims to have seen something from which everything flows. A nothingness that lies unmoved round everything, Tanabe held, is in the end again something that is. Nishida answered that religious experience has a part in it, but that he means neither religious ecstasy nor a substance such as the One of [Plotinus](https://en.wikipedia.org/wiki/Plotinus) ([Davis](#davis-2026)). Tanabe, Tosaka Jun and Miki Kiyoshi also missed history and society in his thought, and his later work went in this direction ([Maraldo](#maraldo-2024)).
 
-**An essay from the war.** In 1943 he wrote about [a new order of the world](#nishida-1943). Every people was to keep its own life, and yet go beyond itself into one world. The time of the empires was over. But at the centre of this world he put the Japanese imperial house, and he used the slogans of the government. In East Asia, he wrote, only Japan could stand at the centre. Ueda Shizuteru speaks of a tug-of-war over the meaning of these words, which he lost. Davis finds his political writings "highly ambivalent".
+**The war.** In 1943 he wrote on the principle of [a new world order](#nishida-1943), in which every people keeps its own life and goes beyond itself into one world. He placed the Japanese imperial house at the centre and used slogans of the government. [Bret Davis](#davis-2026) finds his political writings highly ambivalent.
 
 ---
 
@@ -69,7 +65,3 @@ The world goes from what is made to what makes. A thing has been made, and then 
 - <span id="nishida-1939"></span>**Nishida Kitarō** (1939). [Zettai mujunteki jiko dōitsu](https://www.aozora.gr.jp/cards/000182/card1755.html) (絶対矛盾的自己同一).
 - <span id="nishida-1943"></span>**Nishida Kitarō** (1943). [Sekai shinchitsujo no genri](https://www.aozora.gr.jp/cards/000182/card3668.html) (世界新秩序の原理). *Nishida Kitarō zenshū* XII: 426–434.
 - <span id="tanabe-1930"></span>**[Tanabe Hajime](https://en.wikipedia.org/wiki/Hajime_Tanabe)** (1930). [Nishida sensei no oshie o aogu](https://doi.org/10.14989/JPS_15_05_429) (西田先生の敎を仰ぐ). *Tetsugaku kenkyū* 15(5): 429–468.
-
----
-
-See also: [The Kyoto School](/positioning/subjects/m/metaphilosophy/japan/kyoto-school/)

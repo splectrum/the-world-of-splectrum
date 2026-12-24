@@ -44,7 +44,7 @@ Foot's framework is naturalistic in a specific sense: it grounds moral evaluatio
 
 ## Where Foot stops
 
-The natural-goodness argument depends on the claim that there is a determinate human life-form — a set of characteristic human needs, activities, and excellences — that grounds moral evaluation. Against the older argument in [Aristotle](/positioning/persons/a/aristotle/), [Bernard Williams](/positioning/persons/w/williams-b/) ([1972](#williams-1972)) had objected that other things too are characteristic of human beings, such as waging wars over ideas and laying waste to nature.
+The natural-goodness argument depends on the claim that there is a determinate human life-form — a set of characteristic human needs, activities, and excellences — that grounds moral evaluation. Against the older argument in [Aristotle](/positioning/persons/a/aristotle/), [Bernard Williams](/positioning/persons/w/williams-b/) ([1972](#williams-1972)) had objected that not everything characteristic of human beings is good.
 
 ---
 

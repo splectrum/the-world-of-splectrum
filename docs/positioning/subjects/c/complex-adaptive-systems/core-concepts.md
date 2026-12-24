@@ -39,7 +39,7 @@ The vocabulary CAS has built for adaptive dynamics. The concepts group naturally
 
 **Path dependence.** The trajectory matters; current state is not reducible to proximate causes. History shapes what futures are available and which are favoured. [Arthur](/positioning/persons/a/arthur/)'s increasing returns in economics: small initial advantages lock in through positive feedback, producing path-dependent outcomes that depend on early chance events.
 
-**Fitness landscape / dynamical landscape.** Topology over which agents or populations move; shape favours some routes and makes others harder. Kauffman's NK landscapes formalise this: N components, K epistatic interactions per component; at low K the landscape is smooth with a single peak; at high K it is rugged with many local optima. The landscape is reshaped by agents' trajectories through it.
+**Fitness landscape / dynamical landscape.** Topology over which agents or populations move; shape favours some routes and makes others harder. Kauffman's NK landscapes formalise this: N components, K epistatic interactions per component; at low K the landscape is smooth with a single peak; at high K it is rugged with many local optima. In the NK model the landscape is fixed; in models of coevolution each species' moves reshape the landscape of the others.
 
 **Adjacent possible.** Kauffman's concept: from any current state, the set of states reachable by a single step. The adjacent possible expands as the system explores — each step opens new possibilities that were previously out of reach. Creativity and innovation as exploration of the expanding adjacent possible.
 

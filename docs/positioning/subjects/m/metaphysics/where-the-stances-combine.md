@@ -53,7 +53,7 @@ Does the bacterium then already take the world to be so and so? No, say [Daniel 
 
 You hear a sound. Only afterwards do you say: *I* hear something. So [Nishida Kitarō](/positioning/persons/n/nishida/) ([1911](#nishida-1911)) begins. It is not that there is first somebody who then has experiences. There is experience, and because of it there is somebody. Later he asks in what all this takes place. It cannot be another thing. He calls it *absolute nothingness*. For this he draws on Zen and on European philosophy at once.
 
-His younger colleague [Tanabe Hajime](#tanabe-1930) objected (1930). If one makes nothingness the ground of a system, one has made something of it again ([Bret Davis](#davis-2026) explains the dispute). Nishida answered that he meant neither an ecstasy nor a highest being. More is told under [the Kyoto School](/positioning/subjects/m/metaphilosophy/japan/kyoto-school/).
+His younger colleague [Tanabe Hajime](#tanabe-1930) objected (1930). If one makes nothingness the ground of a system, one has made something of it again ([Bret Davis](#davis-2026) explains the dispute). Nishida answered that he meant neither religious ecstasy nor a substance such as the One of Plotinus. More is told under [the Kyoto School](/positioning/subjects/m/metaphilosophy/japan/kyoto-school/).
 
 ---
 

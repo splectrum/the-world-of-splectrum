@@ -56,6 +56,17 @@ What the reports agree on:
 - **Ring *Dialogism, pragmatism, deconstruction, cybernetics***: uses *heteroglossia* for the voices in one utterance; the usual term for that is double-voiced discourse, and heteroglossia is the many social languages within one language.
 - **Post of 2026-04-06**: that Frege "shifted the structuring from the mind to language" is one reading of him.
 
+- **Seed *Being as tension***: "Explicitly creational", "The positing *is* the boundary" and "Being comes into existence through the act of differentiation" are given as Fichte's; not found in the sources read. "Nothing exists without relation" and "Being is constitutively relational" are modern readings of Nāgārjuna, not his wording.
+- **Vocabulary, *Differentiation***: "the cut that separates being from not-being" as Fichte's: not found. ***Philosophical***: "no I without the not-I" holds for the finite I, not for the absolute one.
+- **Ring *Ethics***: Wong's limits on moralities also come from what morality is for, not only from human nature, and "floor" is not his word. Williams turning Wittgenstein's agreement in judgement against the morality system: no source found.
+- **Ring *Core values***: "co-original, three faces of one act" as Nishida's philosophy was not found; he orders the three as steps of one development. The gloss on mutual determination describes action-intuition.
+- **Seed *Tools shared, use private***: "nobody else's" and "barely overlap" are stronger than Kelly, who also has constructs people share.
+- **Seed *Human ways of sharing***: gives emulation as the first of Tomasello's grades and leaves out collaborative learning. In 1993 the three forms are imitative, instructed and collaborative; emulation is the contrast.
+- **Seed *The arrow of time***: Carroll's sentence "The reason we remember the past and not the future…" could not be found again. A checked replacement from 2010 is in `submissions/carroll-tov-notes.md`.
+- **Seed *From arrow to historicity***: the sentence quoted from *The End of Certainty* is unchecked (book closed), and that Prigogine "generalised the point" of Schrödinger has no source.
+- **Seed *The turn in science***: Planck's quanta as "the move that removes the catastrophe" is true only in hindsight; the catastrophe was argued in 1905 and named in 1911. **Post of 2026-04-26** has the same order, and says the data required packets; his law fitted the data before the quanta came in.
+- **Post of 2026-08-28**: that thermodynamics "was dismantling" the view of time's arrow as an illusion is Prigogine's claim, and disputed.
+
 ## Lessons of batch 1 for the next batches
 
 - Keep "he held", "he argued" where the page shows the point is disputed; the year in brackets is not enough.
@@ -63,3 +74,12 @@ What the reports agree on:
 - State the idea before the example.
 - Firm short phrases ("founded", "first", "still the standard", "shows") are where the overclaims were.
 - When a linking page is reworded, check that the page it points to holds the point.
+
+## Lessons of batches 1 and 2 after their second reviews
+
+- Corrections bring in faults of their own. A sentence put between two others breaks the "it" or "he" that follows: read the whole paragraph again after every insertion.
+- A preparation note can be wrong. Check who said or did a thing first, and where an example really stands, at the source.
+- A reference must carry the whole sentence it follows; a merged paragraph often keeps only one of the two it had.
+- A summary may not say more than the body, nor lean on an idea the body has lost.
+- A link check must ask whose page it is, not only whether it exists (Thomas Schelling, the economist, stood in for the philosopher). A pointer "told there" is checked on the target page.
+- The list of incoming links shows only the paragraph with the link; the linking page may lean on the person elsewhere too.
