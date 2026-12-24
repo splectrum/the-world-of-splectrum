@@ -11,7 +11,7 @@ description: "Claims that philosophy has ended or should end, from Hegel and Com
 
 Since the early nineteenth century, philosophers and scientists have announced that philosophy has ended, is ending, or should end. The claims can be sorted by the word each author uses, by what ends, and by what carries on.
 
-The scientists' version and the replies to it have [their own page](/positioning/subjects/m/metaphilosophy/western/scientists-on-philosophy/), as do the conditions behind the claims ([The context of the end claims](/positioning/subjects/m/metaphilosophy/western/context-of-the-end-claims/)) and the question of whether philosophy has a task that could be finished ([A finite task?](/positioning/subjects/m/metaphilosophy/western/a-finite-task/)). The end of history (Kojève, Fukuyama) belongs to the [philosophy of history](/positioning/subjects/p/philosophy-of-history/).
+The scientists' version and the replies to it have [their own page](/positioning/subjects/m/metaphilosophy/western/scientists-on-philosophy/), as do the conditions behind the claims ([The context of the end claims](/positioning/subjects/m/metaphilosophy/western/context-of-the-end-claims/)) and the question of whether philosophy has a task that could be finished ([A finite task?](/positioning/subjects/m/metaphilosophy/western/a-finite-task/)). The end of history (Kojève, Fukuyama) is told under [the speculative tradition](/positioning/subjects/p/philosophy-of-history/the-speculative-tradition/) in the philosophy of history.
 
 ---
 

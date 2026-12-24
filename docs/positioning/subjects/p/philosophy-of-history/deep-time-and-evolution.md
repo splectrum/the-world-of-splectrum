@@ -1,43 +1,47 @@
 ---
 layout: default
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 title: "Deep Time and Evolution"
-description: "When does history begin? Histories from before writing and from the Big Bang on, one ladder for all peoples and Boas's reply, and whether culture evolves."
+description: "Deep history and big history, social evolutionism with Tylor and Morgan, Boas's reply, and whether culture evolves: the arguments on each side."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Philosophy of history](/positioning/subjects/p/philosophy-of-history/) > Deep time and evolution
 
 # Deep Time and Evolution
 
-When does history begin? With writing, it says in many books. What came before is called *prehistory*. But people had lived for a very long time by then. They had made tools, buried their dead and settled most of the earth. Did nothing happen to them?
+Where does history begin, and can the change of human societies be described as evolution? The answers come from **deep history** and **big history**, from the older **social evolutionism** and Boas's reply to it, and from the present dispute over **cultural evolution**.
 
-## Before writing
+---
 
-Writing is only one kind of trace, says [Daniel Lord Smail](#smail-2008) (2008). A tool is a trace, and so is a gene. He wants to give up the idea of prehistory, and to tell one history of human beings. [He and Andrew Shryock](#shryock-2011) have written such a history with others (2011). It is about the body, food, kinship and goods, and it does not always begin with the first cities.
+## Deep history
 
-## From the Big Bang
+History has often been taken to begin with writing, and what came before has been called **prehistory**. [Daniel Lord Smail](#smail-2008) (2008) argues for giving the division up: writing is only one kind of trace, and a tool or a gene is another. Smail and [Andrew Shryock](#shryock-2011) edited such a **deep history**, written with others (2011), on the body, food, kinship and goods.
 
-One can begin still earlier. [David Christian](#christian-2004) (2004) begins with the Big Bang, 13.7 billion years ago. The stars, the earth, life and people are for him steps on which things grow more complex. "Human history marks the sudden and unexpected emergence of a new level of complexity." He wants to tell an origin story, as every people has had one, and this time for all of mankind ([2017](#christian-2017)). He calls it *big history*.
+---
 
-## Is that still history?
+## Big history
 
-It is more like biology or physics, the education scholar Sam Wineburg is reported to have objected. Historians read what somebody has written, and ask who wrote it and why. In [Ian Hesketh](#hesketh-2023)'s account (2023) big history stands in a long line. People have often before told one story of everything.
+**Big history** begins with the Big Bang. [David Christian](#christian-2004) (2004) puts it 13.7 billion years ago and tells of the stars, earth, life and humans as growing complexity; for Christian, "human history marks the sudden and unexpected emergence of a new level of complexity". Christian offers it as an origin story for all humanity ([2017](#christian-2017)). The field divides this story into **thresholds**, told under [cosmic evolution](/positioning/subjects/e/evolution/cosmic-evolution/).
 
-Others answer that a geologist was not there either when the mountains rose. From a fossil, as from a letter, one can work out what happened. This can be used to defend such histories, notes [Jouni-Matti Kuukkanen](#kuukkanen-2026) (2026). [R. G. Collingwood](/positioning/persons/c/collingwood/) had drawn the line here: history asks what people thought when they acted.
+Whether this is still history is disputed. One objection is that historians work from what people wrote. For [R. G. Collingwood](/positioning/persons/c/collingwood/) ([1946](#collingwood-1946)) history asks what people thought when they acted. Others answer that a geologist infers from a fossil as a historian does from a letter; [Jouni-Matti Kuukkanen](#kuukkanen-2026) (2026) notes that this can be used to defend such histories. [Ian Hesketh](#hesketh-2023) (2023) places big history in a long line of attempts to tell one story of everything.
 
-## One ladder for all?
+---
 
-An old woman in Somerset wove by throwing the shuttle from one hand to the other. A machine for this had long been invented. [Edward Burnett Tylor](#tylor-1871) (1871) calls such a thing a *survival*. From it one can see how others once worked too. So he and [Lewis Henry Morgan](/positioning/persons/m/morgan-lh/) ([1877](#morgan-1877)) put the peoples of the world on one ladder. "The history of the human race is one in source, one in experience, and one in progress," writes Morgan. Whoever is further down shows us how we once were.
+## Social evolutionism and Boas
 
-Many peoples have masks, answered [Franz Boas](/positioning/persons/b/boas/) ([1896](#boas-1896)). Some wear them so that spirits do not recognise them. Others want to frighten people, or remember the dead, or act in a play. So the same thing can come about in quite different ways. "We cannot say that the occurrence of the same phenomenon is always due to the same causes." One must follow the history of each people. In the twentieth century some have tried again to order societies by steps. This is told under [the stage schemes](/positioning/subjects/e/evolution/the-stage-schemes/).
+**Social evolutionism** in the 19th century ordered all societies on one scale. [Edward Burnett Tylor](#tylor-1871) (1871) read **survivals**, old customs that persist, as traces of earlier stages. [Lewis Henry Morgan](/positioning/persons/m/morgan-lh/) ([1877](#morgan-1877)) divided history into **savagery**, **barbarism** and **civilisation**: "The history of the human race is one in source, one in experience, and one in progress." Living peoples lower on the scale were taken to show what the ancestors of others had once been.
 
-## How skills spread and are lost
+[Franz Boas](/positioning/persons/b/boas/) ([1896](#boas-1896)) attacked the **comparative method** behind this, which took it that the same custom always has the same cause. Masks, for example, serve quite different purposes in different places: "We cannot say that the occurrence of the same phenomenon is always due to the same causes." One must study the history of each people, an approach later named **historical particularism**. In the twentieth century Leslie White, Julian Steward, Marshall Sahlins and Elman Service took up social evolution again, in different forms, told under [the stage schemes](/positioning/subjects/e/evolution/the-stage-schemes/).
 
-Around 1820 a sickness came to the Inuit in the north-west of Greenland. Those who knew how to build kayaks died. For forty years the others lived without kayaks, although they could have used them. Then people came from elsewhere and showed them how. [Joseph Henrich](/positioning/persons/h/henrich/) tells this, with Boyd and Richerson ([2011](#boyd-2011)). For him, [Robert Boyd](/positioning/persons/b/boyd/) and [Peter Richerson](/positioning/persons/r/richerson/) ([1985](#boyd-1985)) culture evolves. They mean something else by it than Morgan did: with no ladder, no terminus and no ranking of societies. They ask who learns from whom, and what is kept in this way and what is lost. [Luigi Luca Cavalli-Sforza and Marcus Feldman](#cavalli-sforza-1981) (1981) had begun to calculate this.
+---
 
-**A picture, and no more?** "It is unclear what useful work is done by substituting the metaphor of evolution for history," write [Joseph Fracchia and Richard Lewontin](#fracchia-1999) (1999). Ideas do not have offspring. And whoever speaks only of learning and copying forgets that some have the power to force something on others.
+## Cultural evolution and its critics
 
-**The reply.** What is passed on need not come in little pieces like genes, answer [Henrich, Boyd and Richerson](#henrich-2008) (2008). It is enough that people take over more from some than from others. "Culture does evolve", [W. G. Runciman](#runciman-2005) (2005) called his reply. In both cases, he holds, information is passed on, varies and is selected, and this is no metaphor. More of this is told under [cultural evolution](/positioning/subjects/e/evolution/cultural-evolution/).
+**Cultural evolution** in the newer sense has no ladder and no ranking. It asks who learns from whom, and what is kept or lost. [Luigi Luca Cavalli-Sforza and Marcus Feldman](#cavalli-sforza-1981) (1981) modelled this mathematically; [Robert Boyd](/positioning/persons/b/boyd/) and [Peter Richerson](/positioning/persons/r/richerson/) ([1985](#boyd-1985)) developed **dual inheritance theory**, on which humans inherit both genes and culture. **Cumulative culture** is skill built up over generations, which no one person could invent, and which a small group can lose, as some Inuit of north-west Greenland lost the kayak ([Boyd, Richerson and Henrich](#boyd-2011), 2011).
+
+**The objection.** [Joseph Fracchia and Richard Lewontin](#fracchia-1999) (1999) hold that "it is unclear what useful work is done by substituting the metaphor of evolution for history": ideas do not have offspring, and talk of copying forgets that some have the power to force things on others.
+
+**Replies.** What is passed on need not come in gene-like units; it is enough that people copy some more than others ([Henrich, Boyd and Richerson](#henrich-2008), 2008). [W. G. Runciman](#runciman-2005) (2005) holds that information is passed on, varies and is selected, and that this is no metaphor. More is told under [cultural evolution](/positioning/subjects/e/evolution/cultural-evolution/).
 
 ---
 
@@ -49,6 +53,7 @@ Around 1820 a sickness came to the Inuit in the north-west of Greenland. Those w
 - <span id="cavalli-sforza-1981"></span>**[Cavalli-Sforza, Luigi Luca](https://en.wikipedia.org/wiki/Luigi_Luca_Cavalli-Sforza)** and [Marcus W. Feldman](https://en.wikipedia.org/wiki/Marcus_Feldman) (1981). [*Cultural Transmission and Evolution: A Quantitative Approach*](https://doi.org/10.1515/9780691209357). Princeton: Princeton University Press.
 - <span id="christian-2004"></span>**[Christian, David](https://en.wikipedia.org/wiki/David_Christian_(historian))** (2004). *Maps of Time: An Introduction to Big History*. Berkeley: University of California Press.
 - <span id="christian-2017"></span>**[Christian, David](https://en.wikipedia.org/wiki/David_Christian_(historian))** (2017). [What is big history?](https://doi.org/10.22339/jbh.v1i1.2241) *Journal of Big History* 1(1): 4–19.
+- <span id="collingwood-1946"></span>**[Collingwood, R. G.](/positioning/persons/c/collingwood/)** (1946). *The Idea of History*, ed. T. M. Knox. Oxford: Clarendon Press.
 - <span id="fracchia-1999"></span>**Fracchia, Joseph** and [Richard C. Lewontin](/positioning/persons/l/lewontin/) (1999). [Does culture evolve?](https://doi.org/10.1111/0018-2656.00104) *History and Theory* 38(4): 52–78.
 - <span id="henrich-2008"></span>**[Henrich, Joseph](/positioning/persons/h/henrich/)**, [Robert Boyd](/positioning/persons/b/boyd/) and [Peter J. Richerson](/positioning/persons/r/richerson/) (2008). [Five misunderstandings about cultural evolution](https://doi.org/10.1007/s12110-008-9037-1). *Human Nature* 19(2): 119–137.
 - <span id="hesketh-2023"></span>**Hesketh, Ian** (2023). [*A History of Big History*](https://doi.org/10.1017/9781009036399). Cambridge: Cambridge University Press.

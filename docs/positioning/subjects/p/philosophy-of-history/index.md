@@ -1,11 +1,11 @@
 ---
 layout: default
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 title: "Philosophy of History"
-description: "What do we know when we know history, and does it go anywhere? The two questions of the philosophy of history, and the five pages that follow them."
+description: "Speculative and critical philosophy of history: direction and meaning in events, historical knowledge, progress, historical time and deep history."
 index_name: "Philosophy of history"
 field: "philosophy, historiography"
-summary: "Philosophy of history asks two questions that are often run together: whether the course of human events has a shape, a direction or a meaning, and what kind of knowledge history is. The first leads from Augustine and Ibn Khaldun to Hegel, Marx and Fukuyama, the second from Dilthey and Collingwood to Hempel, Danto and White. Beside them stand the critics of progress and those who begin history before writing."
+summary: "Philosophy of history asks two questions that are often run together: whether the course of human events has a shape, a direction or a meaning, and what kind of knowledge history is. The first leads from Augustine and Ibn Khaldun to Hegel, Marx and Fukuyama, the second from Dilthey and Collingwood to Hempel, Danto and White. Beside them stand the critics of progress, the study of historical time, and those who begin history before writing."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Philosophy of history
@@ -14,19 +14,19 @@ summary: "Philosophy of history asks two questions that are often run together: 
 
 {% include subject-summary.html %}
 
-"The Thirty Years' War began in 1618." Nobody could have said so in 1618, for nobody knew how long it would last. One can tell what happened only from later on. This example is from [Arthur Danto](#danto-1965) (1965). What do we know, then, when we know history? And does history go anywhere, or does one thing just follow another?
+The first question, about the course of events, is often called **speculative** philosophy of history, a name often meant as a reproach; the second **critical** or **analytic**. [C. D. Broad](/positioning/persons/b/broad/) used the two words in 1924 for two kinds of philosophy in general, and they were later carried over to history ([Jouni-Matti Kuukkanen](#kuukkanen-2026), 2026). The name *philosophy of history* itself is said to come from Voltaire ([Anthony Jensen](#jensen-iep)).
 
-These are two questions. The second is the older one. It is often called *speculative* philosophy of history, and the name has often been meant as a reproach. The first is called *critical* or *analytic*. The two words go back to [C. D. Broad](/positioning/persons/b/broad/), who in 1924 told two kinds of philosophy apart in this way ([Jouni-Matti Kuukkanen](#kuukkanen-2026), 2026). The name *philosophy of history* itself is said to come from Voltaire ([Anthony Jensen](#jensen-iep)).
+An example of the critical question is [Arthur Danto](#danto-1965)'s (1965): "The Thirty Years' War began in 1618" could not have been said in 1618, since nobody knew how long the war would last. Historians, Danto holds, describe events in the light of what came after.
 
-- **[The speculative tradition](/positioning/subjects/p/philosophy-of-history/the-speculative-tradition/)**: whether history has a direction, or turns in circles, or is over. From Augustine and Ibn Khaldun to Hegel, Marx and Fukuyama.
-- **[The critical tradition](/positioning/subjects/p/philosophy-of-history/the-critical-tradition/)**: what kind of knowledge history is, whether it explains as physics does, and what a story adds. From Dilthey and Collingwood to Hempel, Danto and White.
-- **[Critiques of progress](/positioning/subjects/p/philosophy-of-history/critiques-of-progress/)**: those who deny that things get better by themselves, or that anyone can foretell where they go. Benjamin, Löwith, Popper, Foucault.
-- **[Historical time](/positioning/subjects/p/philosophy-of-history/historical-time/)**: how a society puts together its past, its present and what it hopes for. Koselleck, Braudel, Chakrabarty.
-- **[Deep time and evolution](/positioning/subjects/p/philosophy-of-history/deep-time-and-evolution/)**: histories that begin before writing, or with the Big Bang, and whether culture evolves.
+- **[The speculative tradition](/positioning/subjects/p/philosophy-of-history/the-speculative-tradition/)**: whether history runs in cycles, progresses, or has ended. Augustine, Ibn Khaldun, Vico, Kant, Hegel, Marx, Spengler, Toynbee, Fukuyama.
+- **[The critical tradition](/positioning/subjects/p/philosophy-of-history/the-critical-tradition/)**: how historians explain, and what **narrative** adds. Dilthey, Collingwood, Hempel, Danto, White, Ricoeur.
+- **[Critiques of progress](/positioning/subjects/p/philosophy-of-history/critiques-of-progress/)**: those who deny that things improve by themselves or that their course can be foretold. Benjamin, Löwith, Popper, Foucault.
+- **[Historical time](/positioning/subjects/p/philosophy-of-history/historical-time/)**: how a society relates its past, present and expectations. Koselleck, Braudel and the *Annales* school, Chakrabarty and postcolonial history.
+- **[Deep time and evolution](/positioning/subjects/p/philosophy-of-history/deep-time-and-evolution/)**: history before writing and from the Big Bang, social evolutionism and Boas, and cultural evolution.
 
-The word *historicism* means two things here. For some it is the view that one should understand every age in its own terms and not by the measure of another ([Friedrich Meinecke](#meinecke-1936), 1936). "Every age is next to God", said Leopold von Ranke, who wanted to show how it had really been (Jensen). For [Karl Popper](/positioning/persons/p/popper/) ([1957](#popper-1957)) it is the belief that history follows laws by which one can foretell it. He fought against this belief.
+**Historicism** has two meanings. For some it is the view that each age must be understood in its own terms ([Friedrich Meinecke](#meinecke-1936), 1936): "every age is next to God", said Leopold von Ranke, who wanted to show how it had really been ([Jensen](#jensen-iep)). For [Karl Popper](/positioning/persons/p/popper/) ([1957](#popper-1957)) it is the belief that history follows laws by which its course can be foretold, a belief that Popper attacked; see [critiques of progress](/positioning/subjects/p/philosophy-of-history/critiques-of-progress/).
 
-[Benedetto Croce](/positioning/persons/c/croce/) gave his own answer to what history is: "Every true history is contemporary history" ([1917](#croce-1917)). We ask about the past because something matters to us now.
+[Benedetto Croce](/positioning/persons/c/croce/) held that "every true history is contemporary history" ([1917](#croce-1917)): for Croce it is an interest of the present that sends us to the past.
 
 ---
 

@@ -2,12 +2,6 @@
 # Jules, 2026-12-24: after the person pages, rework these in batches, commit and push after each,
 # then wait for Jules's review. Rework only these; pages that link to them may be corrected.
 # Paths under docs/positioning/subjects/. Remove a line when its batch is committed.
-p/political-philosophy/liberty-and-the-self
-p/political-philosophy/power-critique-and-the-radical-traditions
-p/political-philosophy/the-one-and-the-many
-p/philosophy-of-history/index
-p/philosophy-of-history/the-speculative-tradition
-p/philosophy-of-history/deep-time-and-evolution
 p/psychoanalysis
 r/relational-quantum-mechanics
 m/metaphysics/index

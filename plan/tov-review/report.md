@@ -237,6 +237,14 @@ What the reports agree on:
 - Not opened: *Everything Flows* (Nicholson and Dupré, reported through Seibt), Goodman 1978, Rawls, Nozick, Anderson and several other books; statements on them rest on encyclopedia entries or the earlier text.
 - For Jules: the post of 28 July 2026 quotes James as "the expedient in our way of thinking"; the James page has "the expedient in the way of our thinking". Not changed.
 
+### Subject pages, batch 7
+
+- The three other political philosophy pages (liberty, power and critique, the one and the many) and three philosophy of history pages (hub, speculative tradition, deep time) rebuilt. Linking pages corrected: *The critical tradition* (one line on who named the two kinds) and *The end of philosophy* (link to the speculative tradition).
+- Errors the source check found and that are fixed: the work of Stanley Fish cited, whose example Augsburg is, Devlin's lecture coming before Hart's reply, whom the "liberal theory of justice" criticism is aimed at, and what Leslie Green's review says.
+- Not opened: several books (Kymlicka 1989, Christian 2004, Fukuyama 1992, Habermas 1985 and others); statements rest on encyclopedia entries or the earlier text. The end page of Crenshaw 1989 is unverified.
+- Gaps for Jules: *Marxism* on the power page tells only Marx (nothing on Gramsci and after); Tim Ingold dropped out of the deep time page and is named nowhere else on the site, for want of an opened source.
+- For Jules: the ring page on politics calls the question of the one and the many the field's "own oldest problem"; the subject page does not back this (author point 83). Not changed.
+
 ## Lessons of batch 1 for the next batches
 
 - Keep "he held", "he argued" where the page shows the point is disputed; the year in brackets is not enough.
