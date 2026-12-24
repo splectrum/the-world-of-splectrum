@@ -245,6 +245,14 @@ What the reports agree on:
 - Gaps for Jules: *Marxism* on the power page tells only Marx (nothing on Gramsci and after); Tim Ingold dropped out of the deep time page and is named nowhere else on the site, for want of an opened source.
 - For Jules: the ring page on politics calls the question of the one and the many the field's "own oldest problem"; the subject page does not back this (author point 83). Not changed.
 
+### Subject pages, batch 8
+
+- Psychoanalysis, relational quantum mechanics and four metaphysics pages (hub, constructive branch, where the stances combine, beyond the Western frame) rebuilt.
+- **Choice made for you to check:** *Beyond the Western frame* keeps its title and address and is widened with short summaries that link to existing pages (Vaiśeṣika and Nyāya, Buddhists, Vedānta, Jainas, emptiness, China). The other option was a narrower title naming India and China.
+- Errors the source check found and that are fixed: who told the Wigner's friend story first, what Masson charges, "transactions" given to Dewey in 1925, the objection to James's neutral monism, and the age of the problems of time and mind as "old" metaphysics.
+- Not opened: Huntington 2007 and Garfield 2008 (the earlier wording kept), Erikson 1950 (*identity crisis* rests on Wikipedia), Kohut 1977, Mitchell 1988.
+- For Jules: the ring page on conceptual relativity and the seed page *The turn in science* say van Fraassen found that the consistency questions resolve once the relational character is "taken fully seriously"; the subject page and the van Fraassen page say van Fraassen proposed an added postulate. Two ring pages call the metaphysics stances "recurring" or "perennial", which the hub no longer says. Not changed.
+
 ## Lessons of batch 1 for the next batches
 
 - Keep "he held", "he argued" where the page shows the point is disputed; the year in brackets is not enough.

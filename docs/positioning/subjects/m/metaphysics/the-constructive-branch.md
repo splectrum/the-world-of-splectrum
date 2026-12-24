@@ -1,79 +1,75 @@
 ---
 layout: default
 title: "The constructive branch"
-description: "What exists in its own right? Aristotle, Avicenna, Descartes, Spinoza and Leibniz, then Quine, Kripke and Lewis, grounding, and things or happenings."
-lastmod: 2026-12-23
+description: "Substance, universals, essence, rationalism, ontological commitment, possible worlds, grounding and process: metaphysics that says what there is."
+lastmod: 2026-12-24
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Metaphysics](/positioning/subjects/m/metaphysics/) > The constructive branch
 
 # The constructive branch
 
-A smile needs a face. A haircut needs somebody's hair, and a hole needs something that it is in. But a person does not in the same way need something else to be in. What exists in its own right, and what only in something else? Whoever asks like this expects that there is an answer, and that one can find it. In this bundle this is called the constructive branch of metaphysics.
+The **constructive branch** of metaphysics, as it is called here, holds that reality has a basic structure and that it can be described: what exists, what it is, and what depends on what.
 
 ---
 
-## What exists in its own right?
+## Substance and being
 
-The syllable *ba* consists of *b* and *a*. But it is not simply these two letters. They can be there without the syllable. So something else must make it one thing. [Aristotle](/positioning/persons/a/aristotle/) calls it the form (*[Metaphysics](#aristotle-1928b)* VII.17). A living being too is not just its flesh and bones. He called this study "first philosophy". The word *metaphysics* he did not know. An editor later put these books *after the Physics*, and named them so.
+[Aristotle](/positioning/persons/a/aristotle/) called the study of **being qua being**, of what is just insofar as it is, "first philosophy" (*[Metaphysics](#aristotle-1928b)*). Its central notion is **substance** (*ousia*): what exists in its own right. A person does; a smile exists only in a face. A syllable is more than its letters, and a living thing more than its flesh and bones; what makes it one is its **form** (VII.17).
 
-**One white for all?** Two buildings are white. Is there one thing, whiteness, that is in both? For [Plato](/positioning/persons/p/plato/) it exists apart from them. For Aristotle it exists only in white things. For others there is no such thing. There is only our word ([Peter van Inwagen and others](#van-inwagen-2023) give a survey).
+**Universals.** Is there one thing, whiteness, in two white buildings? For [Plato](/positioning/persons/p/plato/) such a universal exists apart from them, for Aristotle only in things; **nominalism** holds that there are only particular things and our words ([Peter van Inwagen, Meghan Sullivan and Sara Bernstein](#van-inwagen-2023), 2023).
 
-**That something is.** One can know, for example, what a unicorn is without knowing whether there are any. For Ibn Sina, called Avicenna in Latin, this is a basic distinction. What a thing is, is one matter, and that it is, another ([Amos Bertolacci](#bertolacci-2025)). [Thomas Aquinas](/positioning/persons/a/aquinas/) took it over two centuries later. Only in God are the two the same.
-
----
-
-## Can one find it by thinking alone?
-
-[Descartes](/positioning/persons/d/descartes/) holds a piece of wax to the fire ([1641](#descartes-1641)). It loses its smell, its colour and its shape, and yet it is still the same wax. So it is not the senses that tell him what it is, but the mind. And because he can think of himself without a body, body and mind are for him two different things.
-
-[Spinoza](/positioning/persons/s/spinoza/) ([1677](#spinoza-1677)) begins with definitions, as in geometry. At the end there is only one thing that exists by itself, *God or Nature*. We and everything else are ways in which it is.
-
-For [Leibniz](/positioning/persons/l/leibniz/) ([1898](#leibniz-1898)) there are infinitely many. Each of them, a *monad*, mirrors the whole world from its own place, as a town looks different from different sides. They do not act on each other. They agree all the same, as body and soul do: like two clocks that have been well made.
-
-All three proceeded strictly, and they came to three different results. For [Kant](/positioning/persons/k/kant/) reason undertakes something here that it is not able to do. It "falls into confusion and contradictions", and "the arena of these endless contests is called Metaphysic" ([*Critique of Pure Reason*](#kant-1781), A viii, tr. Meiklejohn). What he did instead is told under [the critical branch](/positioning/subjects/m/metaphysics/the-critical-branch/).
+**Essence and existence.** For [Ibn Sina](/positioning/subjects/m/metaphilosophy/islamic-world/ibn-sina/) (**Avicenna**) what a thing is differs from the fact that it is ([Amos Bertolacci](#bertolacci-2025), 2025). [Thomas Aquinas](/positioning/persons/a/aquinas/) took this up: one can know what a phoenix is without knowing whether there is one, and only in God are the two the same.
 
 ---
 
-## What do the sciences say there is?
+## Rationalism
 
-Physicists calculate with numbers. Whoever believes what they say then also believes that there are numbers. [W. V. O. Quine](/positioning/persons/q/quine/) ([1948](#quine-1948)) proposes to settle the question in this way. Take the best theory one has, and look at what must exist if it is to be true. He did not believe that one could know better than the sciences.
+The **rationalists** held that reason alone can find the structure of reality. [Descartes](/positioning/persons/d/descartes/) ([1641](#descartes-1641)) argued that mind and body are two different substances (**dualism**), since one can clearly conceive the one without the other. [Spinoza](/positioning/persons/s/spinoza/) ([1677](#spinoza-1677)), arguing as in geometry, held that there is only one substance, *God or Nature*, and that all else consists of its **modes**. [Leibniz](/positioning/persons/l/leibniz/) held in the *Monadology* ([1714](#leibniz-1898)) that there are infinitely many simple substances, **monads**, which do not act on one another but agree by **pre-established harmony**, and that nothing happens without a **sufficient reason**.
 
-**Do they decide it?** Two particles of the same kind may share all their properties. Are they then two things, as two chairs are? One can understand quantum physics in this way, and in another way too. It fits both ([Steven French and Tomasz Bigaj](#french-2024) go through the arguments). [James Ladyman](#ladyman-1998) (1998) draws a conclusion from this. What is real is not the things but the relations that the equations describe. Anjan Chakravartty replied that there can be no relation unless "some things are related" (as [Ladyman](#ladyman-2023) quotes him). One can also think about *larger than* without asking which things are larger, say those who defend the view.
-
----
-
-## What could have been different?
-
-Hubert Humphrey lost the American election of 1968. He could have won it. What makes this sentence true? For David Lewis ([1986](#lewis-1986)) there are other worlds, as real as ours, and in one of them somebody very like Humphrey has won. He admitted that this goes very much against common sense. But he thought that nothing else explains so much. But then it is somebody else who wins, and not Humphrey, objected Kripke. No, answered Lewis: that there is such a winner is just what it means that Humphrey himself could have won. Others believe in no such worlds, or only in descriptions of them.
-
-Could water have been something else than H₂O? This had to be discovered. And yet, says [Saul Kripke](/positioning/persons/k/kripke/) ([1972](#kripke-1972)), a liquid made of something else would not have been water, even if it looked just like it. So there are things that must be so, and that one can still know only by experience. Quine had doubted that a thing has anything by necessity at all. It depends on how one describes it.
+[Kant](/positioning/persons/k/kant/) judged that reason here attempts what it cannot do: it "falls into confusion and contradictions", and "the arena of these endless contests is called Metaphysic" ([*Critique of Pure Reason*](#kant-1781), A viii, tr. Meiklejohn). Kant's answer is told under [the critical branch](/positioning/subjects/m/metaphysics/the-critical-branch/).
 
 ---
 
-## What rests on what?
+## Ontology and science
 
-Lorry drivers stand at the gate and let nobody through. They are on strike. Is this something more, or just the same? The strike exists *because* they do this. One speaks of *grounding* here ([Ricki Bliss and Kelly Trogdon](#bliss-2021)). So one may ask what everything rests on in the end. On the smallest parts, one would think. For [Jonathan Schaffer](#schaffer-2010) (2010) it is the other way round. The world as a whole comes first. [Jessica Wilson](/positioning/persons/w/wilson-jm/) ([2014](#wilson-2014b)) finds that one does not need this general word. A whole and its parts, a colour and red: there one can say exactly how the one depends on the other.
+**Ontological commitment.** [W. V. O. Quine](/positioning/persons/q/quine/) ([1948](#quine-1948)) proposed that we are committed to whatever must exist for our best theory to be true: "to be is to be the value of a variable". Whoever accepts a physics that cannot do without numbers accepts, on this view, that there are numbers (the **indispensability argument**).
 
-**Money.** A banknote is paper, and it is money only because we treat it so. In the same way one asks today what it is to be a woman or a man. For [Sally Haslanger](#haslanger-2000) (2000) it is, roughly, a place in society, in which one is treated worse for being taken for a woman.
+**Underdetermination.** Theory may leave the question open: quantum particles can be understood as individuals or as non-individuals ([Steven French and Tomasz Bigaj](#french-2024), 2024). From this [James Ladyman](#ladyman-1998) (1998) argued for **ontic structural realism**: what is real is the structure of relations that the equations describe. Anjan Chakravartty objects that there can be no relation unless "some things are related" (as [Ladyman](#ladyman-2023) quotes Chakravartty).
 
 ---
 
-## Things or happenings?
+## Possibility and necessity
 
-Mostly one has thought that there are first things, and that then something happens to them. [Bergson](/positioning/persons/b/bergson/) and [Whitehead](/positioning/persons/w/whitehead/) turn this round. In a tune there is nothing that stays the same and changes. "There are changes, but no things that change" ([1911](#bergson-1911)). For Whitehead ([1929](#whitehead-1929)) the world consists of happenings, each of which is over at once. A stone is a great many of them. Whoever takes the stone for what comes first has taken something thought for something real, says Whitehead ([1925](#whitehead-1925)).
+**Possible worlds.** For David Lewis ([1986](#lewis-1986)) what could have happened does happen in other worlds as real as ours (**modal realism**); that Humphrey could have won in 1968 means that in some world a **counterpart** of Humphrey wins. [Kripke](/positioning/persons/k/kripke/) had objected to an earlier version that this is then someone else who wins ([1972](#kripke-1972)); Lewis answered that to have such a counterpart is just what it means that Humphrey himself could have won. Others take possible worlds to be only descriptions.
 
-But to speak of something one must be able to find it again, objected [P. F. Strawson](#strawson-1959) (1959). For this we need bodies that last. How the others answer is told under [process philosophy](/positioning/subjects/p/process-philosophy/).
+**Necessary a posteriori.** Kripke holds that names and kind terms are **rigid designators**, picking out the same thing in every possible world, so that "water is H₂O" is necessary although it had to be discovered ([1972](#kripke-1972)). [Quine](/positioning/persons/q/quine/) had doubted that a thing has any property necessarily, apart from how it is described.
+
+---
+
+## Grounding and social ontology
+
+**Grounding.** A strike exists *because* drivers picket: this relation of one fact holding in virtue of another is called **grounding** ([Ricki Bliss and Kelly Trogdon](#bliss-2021), 2021). [Jonathan Schaffer](#schaffer-2010) (2010) argues for **priority monism**: the world as a whole is prior to its parts. [Jessica Wilson](/positioning/persons/w/wilson-jm/) ([2014](#wilson-2014b)) holds that the general notion is not needed, since the particular relations, such as part to whole, do the work.
+
+**Social ontology** asks what things like money, strikes or genders are. For [Sally Haslanger](#haslanger-2000) (2000) to be a woman or a man is to occupy a social position marked by subordination or privilege.
+
+---
+
+## Process
+
+Others hold that happenings come before things. [Bergson](/positioning/persons/b/bergson/) held that what is real is **duration**: "there are changes, but no things that change" ([1911](#bergson-1911)). For [Whitehead](/positioning/persons/w/whitehead/) ([1929](#whitehead-1929)) the world consists of **actual occasions**, momentary happenings that take one another up (**prehending**), so that their relations make them what they are, and "the many become one, and are increased by one". To take an abstraction, such as a bit of matter at one place at one moment, for the concrete reality is the **fallacy of misplaced concreteness** ([1925](#whitehead-1925)).
+
+[P. F. Strawson](#strawson-1959) (1959) objected that to speak of anything we must be able to identify it again, which needs bodies that last. The replies are told under [process philosophy](/positioning/subjects/p/process-philosophy/).
 
 ---
 
 ## References
 
-- <span id="aristotle-1928b"></span>**[Aristotle](/positioning/persons/a/aristotle/)**. [*Metaphysics*](https://archive.org/details/worksofaristotle0008wdro_z2x3), IV.3, IV.7, VII.17, IX.6, XII.7. Trans. W. D. Ross, in J. A. Smith and W. D. Ross (eds), *The Works of Aristotle*, vol. 8, 2nd edition. Oxford: Clarendon Press, 1928.
+- <span id="aristotle-1928b"></span>**[Aristotle](/positioning/persons/a/aristotle/)**. [*Metaphysics*](https://archive.org/details/worksofaristotle0008wdro_z2x3), IV.1, VI.1, VII.17. Trans. W. D. Ross, in J. A. Smith and W. D. Ross (eds), *The Works of Aristotle*, vol. 8, 2nd edition. Oxford: Clarendon Press, 1928.
 - <span id="bergson-1911"></span>**[Bergson, Henri](/positioning/persons/b/bergson/)** (1911). [*La Perception du changement*](https://archive.org/details/perceptionchange00berguoft). Oxford: Clarendon Press.
 - <span id="bertolacci-2025"></span>**Bertolacci, Amos** (2025). [Arabic and Islamic metaphysics](https://plato.stanford.edu/entries/arabic-islamic-metaphysics/). *Stanford Encyclopedia of Philosophy* (first published 5 July 2012; substantive revision 30 June 2025).
 - <span id="bliss-2021"></span>**Bliss, Ricki** and Kelly Trogdon (2021). [Metaphysical grounding](https://plato.stanford.edu/entries/grounding/). *Stanford Encyclopedia of Philosophy* (first published 25 November 2014; substantive revision 6 December 2021).
-- <span id="descartes-1641"></span>**[Descartes, René](/positioning/persons/d/descartes/)** (1641). *Meditationes de prima philosophia*, with the Objections and Replies. Paris: Michel Soly. AT VII. Quoted from *Meditations on First Philosophy*, in [*The Philosophical Works of Descartes*](https://archive.org/details/philosophicalwor0001eliz_g7m7), vol. 1, tr. [Elizabeth S. Haldane](https://en.wikipedia.org/wiki/Elizabeth_Haldane) and G. R. T. Ross. Cambridge: Cambridge University Press, 1911.
+- <span id="descartes-1641"></span>**[Descartes, René](/positioning/persons/d/descartes/)** (1641). *Meditationes de prima philosophia*, with the Objections and Replies. Paris: Michel Soly. AT VII. English: *Meditations on First Philosophy*, in [*The Philosophical Works of Descartes*](https://archive.org/details/philosophicalwor0001eliz_g7m7), vol. 1, tr. [Elizabeth S. Haldane](https://en.wikipedia.org/wiki/Elizabeth_Haldane) and G. R. T. Ross. Cambridge: Cambridge University Press, 1911.
 - <span id="french-2024"></span>**French, Steven** and Tomasz Bigaj (2024). [Identity and individuality in quantum theory](https://plato.stanford.edu/entries/qt-idind/). *Stanford Encyclopedia of Philosophy* (first published 15 February 2000; substantive revision 29 February 2024).
 - <span id="haslanger-2000"></span>**[Haslanger, Sally](https://en.wikipedia.org/wiki/Sally_Haslanger)** (2000). [Gender and race: (what) are they? (What) do we want them to be?](https://doi.org/10.1111/0029-4624.00201) *Noûs* 34(1): 31–55.
 - <span id="kant-1781"></span>**[Kant, Immanuel](/positioning/persons/k/kant/)** (1781). *Critik der reinen Vernunft*. Riga: Johann Friedrich Hartknoch; 2nd edition 1787. AA III (2nd edition) and IV (1st edition); cited by AA page or by A (1781) and B (1787) page. Quoted from [*Critique of Pure Reason*](https://www.gutenberg.org/ebooks/4280), tr. J. M. D. Meiklejohn. London: Henry G. Bohn, 1855.
