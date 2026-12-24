@@ -31,7 +31,7 @@ It leaves out what the parts are. In a complex adaptive system, say Heylighen an
 
 ## Can one calculate the weather?
 
-[Edward Lorenz](/positioning/persons/l/lorenz/) had three equations for air that is heated from below ([1963](#lorenz-1963)). Nothing in them is left to chance. And yet, if one begins with numbers that are a very little different, after a while one gets something else altogether. This is called *chaos*. The rules stay the same the whole time. Air learns nothing.
+The meteorologist [Edward Lorenz](/positioning/persons/l/lorenz/) had three equations for a fluid that is heated from below ([1963](#lorenz-1963)). Nothing in them is left to chance. And yet, if one begins with numbers that are a very little different, after a while one gets something else altogether. This is called *chaos*. The rules stay the same the whole time. The fluid learns nothing.
 
 Is it the same subject? For the journalist [John Horgan](#horgan-1997) there is no difference worth mentioning, and he makes one word of the two, *chaoplexity*. [Melanie Mitchell](/positioning/persons/m/mitchell/) counts chaos as a part of the study of complexity, the part that shows how much can come from simple rules. The anthropologist [J. Stephen Lansing](#lansing-2003) (2003) puts it the other way round. Complex adaptive systems are for him one kind of nonlinear dynamical system.
 

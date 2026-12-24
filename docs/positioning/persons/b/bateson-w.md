@@ -44,7 +44,7 @@ summary: 'William Bateson was the English biologist who defended Mendel in Brita
 
 ## The debate with the biometricians
 
-**Mendelians and biometricians.** The *biometricians*, led by Karl Pearson and W. F. R. Weldon, studied continuous traits such as height by statistics, and held to Darwin's small steps. The *Mendelians*, led by Bateson, held that single steps could bring about great change. [R. A. Fisher](/positioning/persons/f/fisher/) ([1918](#fisher-1918)) showed that the two views fit together ([Okasha](#okasha-2022)). Bateson and Saunders had already seen the possibility in [1902b](#bateson-1902b): if as few as four or five pairs of factors act on height, the result might come near a continuous curve. They left the question open. The debate is told under [integration with genetics](/positioning/subjects/d/darwinism/integration-with-genetics/).
+**Mendelians and biometricians.** The *biometricians*, led by [Karl Pearson](/positioning/persons/p/pearson/) and W. F. R. Weldon, studied continuous traits such as height by statistics, and held to Darwin's small steps. The *Mendelians*, led by Bateson, held that single steps could bring about great change. [R. A. Fisher](/positioning/persons/f/fisher/) ([1918](#fisher-1918)) showed that the two views fit together ([Okasha](#okasha-2022)). Bateson and Saunders had already seen the possibility in [1902b](#bateson-1902b): if as few as four or five pairs of factors act on height, the result might come near a continuous curve. They left the question open. The debate is told under [integration with genetics](/positioning/subjects/d/darwinism/integration-with-genetics/).
 
 ---
 

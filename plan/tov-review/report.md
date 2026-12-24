@@ -104,6 +104,7 @@ What the reports agree on:
 - **Seed *The arrow of time*** (Eddington): "Everything else is indifferent to direction" is his view of physics only; consciousness too, he holds, knows the direction.
 - **Post of 2026-09-20** (Baars): an unseen stimulus "produces only early, local activation", and seen and unseen part "cleanly", is too strong. Safe: "mainly early activation that soon fades".
 - **Vocabulary, *SPLectrum* index** (Lyotard): a metanarrative that "would subordinate other language games" is a derived gloss. For Lyotard it is a story by which knowledge justifies itself.
+- **Post of 2026-10-20** (Moffett): "Nothing about interaction", although the definition it quotes begins with "cooperative", a word Moffett later dropped. "A genetic relationship" is Gordon's wording of 2010 and was not found to stand in the commentary of 2012. Moffett softened the threshold of a million because of the commentators. What the post says of Lester and Gruber and of Suarez and Suhr could not be checked (texts closed).
 
 ## Lessons of batch 1 for the next batches
 

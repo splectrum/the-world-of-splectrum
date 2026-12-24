@@ -46,7 +46,7 @@ The *neutrino* is a light particle without charge, which Pauli supposed in order
 
 ## Images behind theories
 
-**Archetypes.** A theory does not come from measurements alone, Pauli thought. For many years he was in contact with [Carl Jung](/positioning/persons/j/jung/), who called inborn images that people share *archetypes*. In 1952 the two brought out a [book](#jung-1952) with an essay by each. Pauli's is on Johannes Kepler. Behind Kepler's main ideas about the heavens he finds the image of the Trinity, and holds that such images start a theory and guide it.
+**Archetypes.** A theory does not come from measurements alone, Pauli thought. For many years he was in contact with [Carl Jung](/positioning/persons/j/jung/). Behind the images that people share Jung saw inborn patterns, which he called *archetypes*. In 1952 the two brought out a [book](#jung-1952) with an essay by each. Pauli's is on Johannes Kepler. Behind Kepler's main ideas about the heavens he finds the image of the Trinity, and holds that such images start a theory and guide it.
 
 **The Pauli–Jung conjecture** is today's name for the thought that mind and matter are two sides of one reality, which is itself neither ([Atmanspacher](#atmanspacher-2024)). What orders our ideas and what orders nature, Pauli thought, must be sought beyond the division into physical and psychic ([Atmanspacher and Primas](#atmanspacher-1996)). Jung's essay in the book of 1952 is about *synchronicity*, events that belong together by their meaning and not by a cause.
 

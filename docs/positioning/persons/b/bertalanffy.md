@@ -1,54 +1,64 @@
 ---
 layout: default
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 title: "Ludwig von Bertalanffy (1901–1972)"
-description: "Ludwig von Bertalanffy, biologist: half a sea urchin, living things as open systems, laws for systems of every kind, and his critics."
-summary: 'An Austrian biologist who proposed general system theory: principles shared by systems across biology, physics and society. Known for organismic biology, open systems, steady state and equifinality, and *General System Theory* (1968).'
+description: "Ludwig von Bertalanffy, biologist: organismic biology, open systems, steady state, equifinality and general system theory."
+summary: 'Ludwig von Bertalanffy was the Austrian biologist who proposed a *general system theory*: principles that hold for systems as such, whether they are made of cells, animals or people. He came to it from biology. A living thing, he argued, is neither a machine nor ruled by a special force of life. For him it is ordinary matter, ordered as a whole, and an *open system*, which takes in and gives off matter and energy and so keeps itself in a *steady state*. It can also reach the same end from different beginnings (*equifinality*).'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Bertalanffy
 
 # Ludwig von Bertalanffy (1901–1972)
 
-[Ludwig von Bertalanffy](https://web.archive.org/web/20160119214744/http://www.isss.org/lumLVB.htm), the biologist who asked what holds for every system, was born near Vienna in 1901. He studied philosophy and the history of art, was a pupil of Moritz Schlick, and took his doctorate in 1926. He became professor in Vienna, and left the city in 1948. After that he worked in Canada and the United States, in Ottawa, Los Angeles, Edmonton and Buffalo among other places. He was one of the founders of the Society for General Systems Research. He died in 1972.
+{% include person-summary.html %}
+
+[Bertalanffy](https://web.archive.org/web/20160119214744/http://www.isss.org/lumLVB.htm) was born near Vienna in 1901. He studied philosophy and the history of art, was a pupil of the philosopher Moritz Schlick, and took his doctorate in 1926. He became professor in Vienna, left the city in 1948, and from 1949 worked in Canada and the United States. He was one of the founders of the Society for General Systems Research. He died in 1972.
 
 ---
 
-## What makes a thing alive
+## Life as organisation
 
-**Half a sea urchin.** The biologist Hans Driesch divided the embryo of a sea urchin at an early stage. From each half came a whole larva. No machine would do this. So there must be something in it that is not matter and sees to it that a whole comes about, concluded Driesch. Bertalanffy thought that this was the right question and the wrong answer. That a living thing is a whole is the first thing to be said about it. But this is a riddle for science, and not a place where one may stop asking (in his [book of 1928](#bertalanffy-1928) and later, quoted by [Manfred Drack](#drack-2008)).
+**Organismic biology** is Bertalanffy's name for the view that an organism is an organised whole, and that biology must look for the laws of this organisation ([1928](#bertalanffy-1928), [1932](#bertalanffy-1932)). Such views are also called *organicism*. The English biologist Joseph Henry Woodger, who translated Bertalanffy's book of 1928, held a similar one.
 
-**It is the order.** He called his view *organismic*. Taken one by one, the processes in a living being can be explained by physics and chemistry. An enzyme works in a test tube as it does in the gut. What is special is how everything that happens is ordered. That the whole is more than its parts is often said, and he says what it means. If one studies each part alone, one will not understand the whole. But if one knows all the parts *and* all the relations between them, one can derive it from them. Two substances can consist of the very same atoms and still behave differently. The atoms are arranged in another way.
+**Neither mechanism nor vitalism.** *Mechanism* explains life by physics and chemistry alone, and *vitalism* by a force that is not material. Bertalanffy rejected both. A living thing is made of ordinary matter, he held, and what is special is how everything in it is ordered as a whole. This order is what science has to explain. Hans Driesch had divided the embryo of a sea urchin, got a whole larva from each half, and concluded that a force of life was at work. For Bertalanffy that was the right question and the wrong answer (quoted by [Manfred Drack](#drack-2008)).
 
-**A jet of water, a flame, a machine.** In his [*Theoretische Biologie*](#bertalanffy-1932) (1932) he defines a living thing. It consists of many parts in an order of several levels. Matter and energy flow through it all the time. And all this is ordered so that it keeps itself as it is, or builds itself up, or brings forth others like it. Then he tests this. A crystal keeps its form, but nothing flows through it. A jet of water keeps its form while the water changes. But it is held up from outside. A flame lacks the organisation. A machine has it, but what happens in it is ordered to make something else, not to keep the machine itself. He does not say that there is an absolute gulf between the living and the rest.
+**The whole and its parts.** Whoever studies each part alone will not understand the whole, Bertalanffy held. But whoever knew all the parts *and* all the relations between them, he added, could derive the whole from them. So he did not accept *emergence* in the stronger sense, a novelty that nobody could derive even from complete knowledge ([Drack and others](#drack-2007), 2007). Even so, his writings were one of the sources of [Friedrich Hayek](/positioning/persons/h/hayek/)'s idea of emergence, finds [Paul Lewis](#lewis-2016) (2016).
+
+**Hierarchy.** An organism is for him ordered in levels, from the parts of a cell to the cell, and on to what is made of cells ([1932](#bertalanffy-1932)), and this order increases as it develops ([Drack and others](#drack-2007)). In a very young embryo every part still acts on every other. Later the regions become more independent, and fixed mechanisms arise in them (*progressive mechanisation*). So for him the machine-like in a living thing is a result, and not the beginning.
 
 ---
 
 ## Open systems
 
-**Always new, always the same.** A closed vessel comes to rest in the end. A living being does not. It takes in and gives off, breaks down and builds up. Its material is exchanged, and it remains. He calls it an *open system*. It is not in equilibrium, though it looks as if it were. His German word is *Fließgleichgewicht*, a balance in flow, in English *steady state* ([1950](#bertalanffy-1950)). In the same way he calculated growth. An animal grows as long as more is built up than broken down. When the two are equal, it is full-grown.
+**An open system** exchanges matter and energy with its surroundings, and keeps up its organisation through this exchange ([1950](#bertalanffy-1950)). A *closed system* comes to rest in the end, and a living being does not. Others had spoken of this before him. Bertalanffy brought it together and carried it further ([Drack and others](#drack-2007)).
 
-**Many ways to the same end.** A whole embryo becomes a sea urchin, and so does half of one. A system of this kind arrives at the same state from different beginnings and on different ways. Bertalanffy calls this *equifinality*. It looks as if it had a goal. But nobody has to lead it there. What is a balance of forces when one looks at the whole appears as a purpose when one looks at the part.
+**Steady state** is the state of an open system that keeps its form while its material is replaced. In German he called it *Fließgleichgewicht*, a balance in flow. It looks like equilibrium but is not. His *growth equation* rests on the same idea: an animal grows as long as more is built up than broken down, and is full-grown when the two are equal.
 
-**First free, then like a machine.** In a very young embryo every part still acts on every other. Later the regions become more and more independent. In this way fixed mechanisms arise. So there is something like a machine in it. But it comes afterwards.
+**Equifinality** means that an open system can reach the same end from different beginnings and by different ways. A whole embryo becomes a sea urchin, and so does half of one. This looks as if the system had a goal, but for Bertalanffy nothing has to lead it there.
 
----
-
-## What holds for all systems
-
-One can write down an equation for how an animal grows, and the same equation holds for how a population grows. The things are quite different. The form is the same. Are there laws that hold for systems simply because they are systems, whatever they are made of? This is what he called *general system theory*. He lectured on it for the first time in Chicago in 1937. His [book](#bertalanffy-1968) of 1968 sets it out. One could then carry a model from one field into another. And one would be protected, he says, from likenesses that are only vague, for these have often done harm.
-
-**Man is no robot.** When cybernetics came up, it explained much by feedback. Bertalanffy found that this takes for granted what has to be explained ([1951](#bertalanffy-1951)). The parts are there from the start and do not change. In a living being even the structures come and go. Feedback explains how we keep our temperature, not how we grow. And if we think of man in this way, he feared in 1956 (quoted by [Drack and Pouvreau](#drack-2015b)), then education will aim at a well-oiled robot that keeps itself in balance.
-
-**No view from everywhere.** Knowledge is something that happens between the one who knows and what is known. It depends on our senses, on our language and on our culture. So no model has a monopoly (quoted by [Drack and Pouvreau](#drack-2015b)). It does not follow that they are all equally good. What remains the same through different views shows something of the world itself.
+**Far from equilibrium.** His open systems settle into a steady state. [Ilya Prigogine](/positioning/persons/p/prigogine/) later showed that new patterns can arise in open systems that are kept far from equilibrium. He called them *dissipative structures* ([1977](#prigogine-1977)).
 
 ---
 
-## Critics
+## General system theory
 
-**Is feedback something else?** The biologist [Robert Rosen](#rosen-1969) (1969) found one important shortcoming in the book. Bertalanffy keeps separating dynamical systems from systems with feedback. Mathematically they belong together. How a thing really works remains a difference, Bertalanffy answered. But he admitted that in certain cases one description can be translated into the other. How the numbers of hunters and hunted go up and down can be written in both ways (told by [Drack and Pouvreau](#drack-2015b)).
+**General system theory** looks for principles that hold for systems of every kind, biological, social or physical, simply because they are systems. Bertalanffy lectured on it from 1937, published on it after the war, and collected his papers in a [book](#bertalanffy-1968) in 1968. With such principles, he hoped, a model could be carried from one field into another.
 
-**From below or from above?** [W. Ross Ashby](#ashby-1958) (1958) saw two ways to a general theory. Bertalanffy goes out into the world, collects systems and compares them. One can also begin with all systems that are thinkable, and then narrow them down. Bertalanffy answered that there is no royal road. Experience, a good idea and strict derivation have to work together. [Drack and David Pouvreau](#drack-2015b), who tell this, see less of a difference: he too derives laws from what a system is.
+**Isomorphism** is his word for laws that have the same form in different fields. One equation, for example, describes how an animal grows and also how a population grows. Exact models of this kind, he argued, guard against likenesses that are only vague.
+
+**Systems and feedback.** *Cybernetics* explains much by feedback, but this presupposes a device that is already there, Bertalanffy objected ([1951](#bertalanffy-1951)). In a living being even the parts come and go, he argued, and it is the order of the process that lasts. So feedback explains for him how we keep our temperature, but not how we grow. Where people are pictured as such devices, he feared, education would aim at a well-oiled robot (quoted by [Drack and Pouvreau](#drack-2015b)).
+
+**Perspectivism** is his view that all knowledge depends on our senses, our language and our culture, so that no model has a monopoly. Models are not all equally good, he added: what stays the same through different views shows something of the world itself (quoted by [Drack and Pouvreau](#drack-2015b)).
+
+---
+
+## Criticism
+
+**The price of generality.** One pays for generality with content, warned [Kenneth Boulding](#boulding-1956) (1956), himself a founder of the society, and a theory of practically everything would say almost nothing. General system theory does not aim at this, he wrote, but at the right degree of generality for each purpose.
+
+**Two ways to a general theory.** Bertalanffy compares the systems that he finds in the world. One can also begin with all conceivable systems and narrow them down, wrote [W. Ross Ashby](#ashby-1958) (1958). Bertalanffy answered that both ways must work together ([Drack and Pouvreau](#drack-2015b)).
+
+**Feedback systems are not a separate kind.** Mathematically systems with feedback and other dynamical systems belong together, objected the biologist [Robert Rosen](#rosen-1969) (1969). Bertalanffy admitted that in certain cases one description can be translated into the other ([Drack and Pouvreau](#drack-2015b)).
 
 ---
 
@@ -60,10 +70,14 @@ One can write down an equation for how an animal grows, and the same equation ho
 - <span id="bertalanffy-1950"></span>**Bertalanffy, Ludwig von** (1950). [The theory of open systems in physics and biology](https://doi.org/10.1126/science.111.2872.23). *Science* 111(2872): 23–29.
 - <span id="bertalanffy-1951"></span>**Bertalanffy, Ludwig von** (1951). Toward a physical theory of organic teleology: feedback and dynamics. *Human Biology* 23: 346–361.
 - <span id="bertalanffy-1968"></span>**Bertalanffy, Ludwig von** (1968). *General System Theory: Foundations, Development, Applications*. New York: George Braziller.
+- <span id="boulding-1956"></span>**[Boulding, Kenneth E.](https://en.wikipedia.org/wiki/Kenneth_E._Boulding)** (1956). [General systems theory—the skeleton of science](https://doi.org/10.1287/mnsc.2.3.197). *Management Science* 2(3): 197–208.
+- <span id="drack-2007"></span>**Drack, Manfred**, Wilfried Apfalter and David Pouvreau (2007). [On the making of a system theory of life: Paul A Weiss and Ludwig von Bertalanffy's conceptual connection](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2874664/). *Quarterly Review of Biology* 82(4): 349–373.
 - <span id="drack-2008"></span>**Drack, Manfred** (2008). [Ludwig von Bertalanffy's early system approach](https://journals.isss.org/index.php/proceedings52nd/article/view/1032). *Proceedings of the 52nd Annual Meeting of the ISSS*.
 - <span id="drack-2015b"></span>**Drack, Manfred** and David Pouvreau (2015). [On the history of Ludwig von Bertalanffy's "General Systemology", and on its relationship to cybernetics – part III: convergences and divergences](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4610108/). *International Journal of General Systems* 44(5): 523–571.
+- <span id="lewis-2016"></span>**Lewis, Paul** (2016). [The emergence of "emergence" in the work of F. A. Hayek: a historical analysis](https://doi.org/10.1215/00182702-3452315). *History of Political Economy* 48(1): 111–150.
+- <span id="prigogine-1977"></span>**Prigogine, Ilya** (1977a). [Time, structure and fluctuations](https://www.nobelprize.org/uploads/2018/06/prigogine-lecture.pdf). Nobel lecture, 8 December 1977.
 - <span id="rosen-1969"></span>**[Rosen, Robert](/positioning/persons/r/rosen-r/)** (1969). [Putting a science back on the track](https://doi.org/10.1126/science.164.3880.681). *Science* 164: 681–682.
 
 ---
 
-See also: [Complex adaptive systems](/positioning/subjects/c/complex-adaptive-systems/)
+See also: [Complex adaptive systems](/positioning/subjects/c/complex-adaptive-systems/) · [Emergence under other names](/positioning/subjects/e/emergence/under-other-names/)

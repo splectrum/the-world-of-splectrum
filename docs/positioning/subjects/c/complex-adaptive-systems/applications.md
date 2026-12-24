@@ -21,7 +21,7 @@ CAS vocabulary has travelled across disciplines in three registers. The substant
 
 Systems biology treats the cell as a network of interacting components rather than a set of independent pathways. [Hiroaki Kitano](https://en.wikipedia.org/wiki/Hiroaki_Kitano)'s computational systems biology programme and [Uri Alon](https://en.wikipedia.org/wiki/Uri_Alon)'s work on network motifs — recurring circuit patterns in gene regulatory and signalling networks — brought CAS-style thinking into molecular biology. [Kauffman](/positioning/persons/k/kauffman/)'s work on gene regulatory networks underpins the approach: Boolean network models of gene regulation showed that ordered behaviour can arise from the way a network is connected, without fine-tuning by selection. He took each pattern the network settles into to stand for a kind of cell.
 
-[C.S. Holling](/positioning/persons/h/holling/)'s adaptive cycle describes how ecological and social systems move through four phases: exploitation (rapid growth), conservation (consolidation), release (collapse), and reorganisation (renewal). In Holling's account a system grows more tightly connected until a sudden change releases what it had stored, and renewal can follow. [Brian Walker](https://en.wikipedia.org/wiki/Brian_Walker_%28ecologist%29) and [Carl Folke](https://en.wikipedia.org/wiki/Carl_Folke) developed Holling's framework into a full resilience theory, centring the question of how systems absorb disturbance while maintaining function — and when they cross thresholds into qualitatively different regimes.
+[C.S. Holling](/positioning/persons/h/holling/)'s adaptive cycle describes how ecological and social systems move through four phases: exploitation (rapid growth), conservation (consolidation), release (collapse), and reorganisation (renewal). In Holling's account a system grows more tightly connected until a sudden change releases what it had stored, and renewal can follow. [Brian Walker](https://en.wikipedia.org/wiki/Brian_Walker_%28ecologist%29) and [Carl Folke](https://en.wikipedia.org/wiki/Carl_Folke) were among those who developed Holling's framework into a wider theory of resilience, centring the question of how systems absorb disturbance while maintaining function — and when they cross thresholds into qualitatively different regimes.
 
 ## Artificial life
 
@@ -35,7 +35,7 @@ CAS vocabulary becomes natural where ecosystems are studied as adaptive rather t
 
 ## Network science
 
-[Barabási](/positioning/persons/b/barabasi/)'s scale-free networks, [Watts](https://en.wikipedia.org/wiki/Duncan_J._Watts) and [Strogatz](https://en.wikipedia.org/wiki/Steven_Strogatz)'s small-world networks. CAS and network science overlap substantially; the distinction is that CAS foregrounds adaptation while network science foregrounds structure. Where the two converge — adaptive networks whose topology coevolves with the dynamics running on them — the boundary dissolves.
+[Barabási](/positioning/persons/b/barabasi/) and [Réka Albert](https://en.wikipedia.org/wiki/R%C3%A9ka_Albert)'s scale-free networks, [Watts](https://en.wikipedia.org/wiki/Duncan_J._Watts) and [Strogatz](https://en.wikipedia.org/wiki/Steven_Strogatz)'s small-world networks. CAS and network science overlap substantially; the distinction is that CAS foregrounds adaptation while network science foregrounds structure. Where the two converge — adaptive networks whose topology coevolves with the dynamics running on them — the boundary dissolves.
 
 ## Organisational and management theory
 

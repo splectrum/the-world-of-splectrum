@@ -31,7 +31,7 @@ Ants find a short way to their food, and none of them has planned it. This is ca
 
 A cell makes its own skin, and only within this skin can it make anything. [Humberto Maturana](/positioning/persons/m/maturana/) and [Francisco Varela](/positioning/persons/v/varela/) called this [*autopoiesis*](/positioning/subjects/a/autopoiesis/). Varela himself drew the line to our word. Autopoiesis is to say what is special about the emergence that brings forth life as a cell ([1995](#varela-1995)).
 
-Before them there were biologists who wanted neither a machine nor a special force of life. A living thing is made of ordinary matter, but it is ordered as a whole. [Ludwig von Bertalanffy](/positioning/persons/b/bertalanffy/) was one of them, and Joseph Henry Woodger another. In what they wrote emergence played an important part, finds [Paul Lewis](#lewis-2016) (2016).
+Before them there were biologists for whom a living thing was neither a machine nor ruled by a special force of life. It is made of ordinary matter, they held, but it is ordered as a whole. [Ludwig von Bertalanffy](/positioning/persons/b/bertalanffy/) was one of them, and Joseph Henry Woodger another. In their writings [Paul Lewis](#lewis-2016) (2016) finds one of the three main sources of [Friedrich Hayek](/positioning/persons/h/hayek/)'s idea of emergence. More on this idea below.
 
 [Federico Pigozzi, Adam Goldstein and Michael Levin](#pigozzi-2025) (2025) try to measure how far a whole is more than its parts. They took models of how genes switch each other, and trained them as one trains an animal. Afterwards this measure was higher in 17 of the 19 that could learn.
 
