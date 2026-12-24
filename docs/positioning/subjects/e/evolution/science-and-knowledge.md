@@ -29,7 +29,7 @@ Philosophers of science have used "evolution" for the growth of knowledge in two
 
 ## Hull's selection process
 
-[David Hull](#hull-1988)'s *Science as a Process* (1988) carried the fullest apparatus into the case. Using the distinction between replicators, which pass on their structure, and interactors, whose interaction with the environment makes replication differential, he argued that scientific ideas are replicated through publication and teaching and that scientists and research groups are the interactors, competing for credit in a system that rewards the use of one's ideas by others. His evidence was a participant-observer's history of the cladistics dispute in systematics.
+[David Hull](#hull-1988)'s *Science as a Process* (1988) carried the fullest apparatus into the case. Using the distinction between replicators, which pass on their structure, and interactors, whose interaction with the environment makes replication differential, he argued that scientific ideas are replicated through publication and teaching and that scientists are the interactors, competing for credit in a system that rewards the use of one's ideas by others. New ideas, he held, grow in small groups of researchers. His evidence was a participant-observer's history of the cladistics dispute in systematics.
 
 ## Two programmes
 

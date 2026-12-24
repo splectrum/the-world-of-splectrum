@@ -1,87 +1,96 @@
 ---
 layout: default
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 title: "Paul Ricoeur (1913–2005)"
-description: "Paul Ricoeur, philosopher: the long way to oneself, listening and suspecting, living metaphor, time and story, and keeping one's word."
-summary: 'A French philosopher of hermeneutics, for whom the self comes to understand itself only through interpretation. Known for the hermeneutics of suspicion, which he named, *The Rule of Metaphor*, narrative identity in *Time and Narrative*, and the capable human being of *Oneself as Another*.'
+description: "Paul Ricoeur, philosopher of interpretation: the hermeneutics of suspicion, living metaphor, narrative identity, the capable human being, and translation."
+summary: 'Paul Ricoeur was the French philosopher of *hermeneutics*, the theory of interpretation. We come to know ourselves, he held, only by a detour, through the signs, texts and stories in which people have expressed themselves. Interpretation has to listen for what a text says, and also to suspect what it hides. New meaning comes about in a *living metaphor*, which lets us see things anew, and in the plot of a story, which makes a whole out of scattered events. Who somebody is, is likewise told in a story (*narrative identity*), and shows in the keeping of promises.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Ricoeur
 
 # Paul Ricoeur (1913–2005)
 
-[Paul Ricoeur](https://plato.stanford.edu/entries/ricoeur/) was born in Valence in 1913. He lost his mother soon after his birth and his father in the war, and grew up with his grandparents in Rennes. In Paris he belonged to the circle round Gabriel Marcel, where one was not to quote great books but to look for one's own answers. For five years he was a prisoner of war. In the camp he read Karl Jaspers, and in the margins of a book by [Edmund Husserl](/positioning/persons/h/husserl/) he wrote a translation of it. Later he taught in Strasbourg and Paris, and for more than twenty years in Chicago too. In 2000 he received the Kyoto Prize. He died in 2005.
+{% include person-summary.html %}
+
+[Ricoeur](https://plato.stanford.edu/entries/ricoeur/) was born in Valence in 1913 and grew up with his grandparents in Rennes. During five years as a prisoner of war he read Karl Jaspers and translated a book by [Edmund Husserl](/positioning/persons/h/husserl/). Later he taught in Strasbourg and Paris, and for more than twenty years in Chicago too. In 2000 he received the Kyoto Prize. He died in 2005 ([Pellauer and others](#pellauer-2026)).
 
 ---
 
-## The long way to oneself
+## Interpretation
 
-Who am I? One might think that one need only look inside. Ricoeur does not believe this. I find it out by a detour, through what people have said and made and told.
+**The long route.** Ricoeur's subject is [hermeneutics](/positioning/subjects/h/hermeneutics/), the theory of interpretation. Who we are, he holds, cannot be found by looking inside. We understand ourselves only by a detour, through signs, symbols and texts. He calls this the *long route*. [Heidegger](/positioning/persons/h/heidegger/) had taken a short one, straight to the kind of being that understands ([George](#george-2025)). "The symbol gives rise to thought", he writes in [*The Symbolism of Evil*](#ricoeur-1960) (1960): people have spoken of evil as a stain or a burden long before there was a theory of it, and philosophy begins with what has already been said.
 
-He came to this through the question of guilt. Nobody has first a theory of evil. One speaks of a stain, of a burden, of having gone astray, and one tells stories of how evil came into the world. "The symbol gives rise to thought", he says ([*The Symbolism of Evil*](#ricoeur-1960), 1960). Philosophy does not begin with nothing. It begins with what has already been said.
+**The hermeneutics of suspicion.** There are two kinds of interpretation. One wants to recover what a text or symbol says to us. The other suspects that a meaning hides something. This is the *hermeneutics of suspicion*, a phrase of Ricoeur's own ([Buzási](#buzasi-2022)). [Marx](/positioning/persons/m/marx/), [Nietzsche](/positioning/persons/n/nietzsche/) and [Freud](/positioning/persons/f/freud/) are the *masters of suspicion*, because for them consciousness itself can deceive. Ricoeur wants both kinds. False meanings must be seen through, so that one can listen again to what the symbols say ([1965](#ricoeur-1965)).
 
-**To listen and to suspect.** One can interpret in two ways. One can listen for what something wants to say to us. Or one can suspect that something is hidden behind it. Three have taught us this suspicion: [Karl Marx](/positioning/persons/m/marx/), [Friedrich Nietzsche](/positioning/persons/n/nietzsche/) and [Sigmund Freud](/positioning/persons/f/freud/). For them consciousness itself can lie. Ricoeur wants both. The idols must die, he writes, so that the symbols may live ([1965](#ricoeur-1965)). In the same way explaining does not stand in the way of understanding. One should explain more in order to understand better ([2000](#ricoeur-2000b)).
+**Freud as an interpreter.** [*Freud and Philosophy*](#ricoeur-1965) (1965) argues that [psychoanalysis](/positioning/subjects/p/psychoanalysis/) does two things at once. It explains by forces in the mind, and it interprets meanings, those of dreams above all. It cannot do without either.
 
----
+**Explaining and understanding** are often opposed, the one as the way of the natural sciences and the other as that of the humanities. For Ricoeur they need each other: one should explain more in order to understand better ([2000b](#ricoeur-2000b)).
 
-## A living metaphor
+**Tradition and the critique of ideology.** Between [Hans-Georg Gadamer](/positioning/persons/g/gadamer/), for whom all understanding stands in a tradition, and [Jürgen Habermas](/positioning/persons/h/habermas/), who wants to criticise what tradition hands down, Ricoeur mediates. Criticism lives from a tradition of its own, which it interprets anew, and interpretation needs criticism ([1981](#ricoeur-1981); [Marcelo](#marcelo-2012)).
 
-"A watch runs" was once a metaphor, and nobody notices it any longer (the example is the [*Stanford Encyclopedia*](https://plato.stanford.edu/entries/ricoeur/)'s). A living metaphor is different. It is not a pretty word in place of an ordinary one. A whole sentence brings together what does not go together. It says that something is so, and at the same time one hears that it is not so. For a moment one sees the thing anew ([*The Rule of Metaphor*](#ricoeur-1975), 1975).
-
-What occupied him in this was a larger question. How does new meaning come about at all? In a sentence it happens through metaphor, and in a story through the plot.
+**The limits of structuralism.** [Structuralism](/positioning/subjects/s/structuralism/) studies language as a system of signs. As a method Ricoeur finds this good, but not as a philosophy, because it leaves out what speaking is: somebody says something about something to somebody ([1969](#ricoeur-1969)).
 
 ---
 
-## Time and story
+## New meaning
 
-"Today is my birthday" ([Kim Atkins](https://iep.utm.edu/ricoeur/)'s example). There is a date in this. It stands in the calendar, and the calendar goes on without me. And there is a day that means something to me, with what has been and what I hope for. How do the two times go together? One cannot get either from the other. But one can *tell* it ([*Time and Narrative*](#ricoeur-1983), 1983–85).
+**A living metaphor** makes new meaning, because a whole sentence brings together what does not go together. Such a sentence says that something is so, and we hear at once that it is not so. In this way a metaphor can redescribe reality and let us see it anew ([*The Rule of Metaphor*](#ricoeur-1975), 1975). It is more than a pretty word in place of an ordinary one. In time it dies: nobody notices any longer that "the watch runs" is a metaphor. [Jacques Derrida](/positioning/persons/d/derrida/) had argued that philosophy cannot say from outside what a metaphor is, because it speaks in metaphors itself ([1971](#derrida-1971)). Ricoeur grants that there is no place outside, but philosophy and poetry remain for him two different ways of speaking ([Driscoll](#driscoll-2020)).
 
-In a story one thing does not just come after another. It comes *because of* it. Accidents and surprises come in too, and yet in the end it is one story.
+**Emplotment** is the making of a plot. It does for stories what metaphor does for sentences ([*Time and Narrative*](#ricoeur-1983), 1983–85). A plot turns scattered events into one story, in which a thing does not only come after another but because of it. Ricoeur takes the thought from [Aristotle](/positioning/persons/a/aristotle/). The making of a story has three steps: our life is already such that it can be told, somebody tells it and gives it a form, and readers take it back into their own lives. He calls this *threefold mimesis*.
 
-This happens in three steps. When we act, it is already so that one could tell of it. Then somebody tells it and gives it a form. And then somebody reads it, and takes it back with him into his life.
+**Time and narrative.** The time of the calendar goes on without us, and the time we live through has a past and hopes. [Augustine](/positioning/persons/a/augustine/), in the eleventh book of his *Confessions*, had found this lived time in the soul. For Ricoeur neither of the two can be derived from the other, but a story joins them. Time becomes human time when it is told.
 
----
-
-## To keep one's word
-
-In what sense am I the same as ten years ago? In one sense as a fingerprint is the same. In another sense I am the same because it is still *I* who answer for it. Ricoeur keeps the two apart, with the Latin words *idem* and *ipse* ([*Oneself as Another*](#ricoeur-1990), 1990).
-
-One sees the difference in a promise. Perhaps I no longer feel like it. Perhaps I think differently today. I keep my word all the same. My character is what has become fixed in me. That I keep my word is something else. And between the two is the story that I and others tell of me.
-
-**I can.** I can speak, I can act, I can tell, and I can answer for what I do. That I can do this cannot be proved. But I trust in it. He calls this *attestation*. It is less than the certainty of which [René Descartes](/positioning/persons/d/descartes/) dreamt, and more than nothing.
-
-From this comes his ethics, in a single line: to aim at a good life with and for others in just institutions. What I aim at must also stand up to the question whether everybody could do so. And in the end one must again judge the single case, as a doctor does together with a patient, or a judge.
+**The debt to the past.** Those who write history also tell stories, but they are not as free as a novelist. For Ricoeur we are heirs of the past, and owe it a debt ([Gagnebin](#gagnebin-2018)), as told under [the critical tradition](/positioning/subjects/p/philosophy-of-history/the-critical-tradition/). In [*Memory, History, Forgetting*](#ricoeur-2000) (2000a) Ricoeur asks how memory can be abused, what history adds to it, and how there can be forgiveness.
 
 ---
 
-## At home in another language
+## The self
 
-There is no perfect translation. For this one would need a third language, standing above the two, by which one could test it. One has to say goodbye to this dream, and it hurts. But then something is gained: one lives for a while in the other's language, and takes in the foreign word at one's own home. He calls this *linguistic hospitality* ([*On Translation*](#ricoeur-2004), 2004; told by [Lisa Foran](https://doi.org/10.5195/errs.2015.285)).
+**Idem and ipse.** Ricoeur uses two Latin words for two ways in which somebody remains the same person ([*Oneself as Another*](#ricoeur-1990), 1990). *Idem* is sameness, as a fingerprint stays the same. *Ipse* is selfhood: it is still I who answer for what I said. A promise shows the difference, since one can keep it although one's wishes and opinions have changed.
+
+**Narrative identity** stands between the two. It answers the question who somebody is by the story that the person and others tell of that life.
+
+**The capable human being** can speak, act, tell, and answer for what was done. That we can do this cannot be proved, but we trust in it. Ricoeur calls this trust *attestation*. It is less than the certainty that [Descartes](/positioning/persons/d/descartes/) looked for.
+
+**Ethics.** His ethics has a single aim: a good life with and for others in just institutions. What is aimed at must also stand up to the question whether everybody could do so. In the end the single case has to be judged with *practical wisdom*, as a doctor or a judge does it. For [Emmanuel Levinas](/positioning/persons/l/levinas/) ethics begins with the claim that the other person makes on me. Ricoeur answers that such a claim can reach me only if it can awaken self-esteem in me, and that there is giving and taking between the two ([Sautereau](#sautereau-2013)).
 
 ---
 
-## Critics
+## Translation
 
-**Not everybody lives in a story.** That we experience our life as a story is not true, and that we ought to do so is not true either, wrote the philosopher [Galen Strawson](#strawson-2004) (2004). There are people who do not feel at all that they were already there long ago. And whoever tells his life again and again is only getting further away from it. [Kristofer Arca](https://doi.org/10.5195/errs.2018.387), who reports this, answers for Ricoeur. On his reading, Ricoeur too would deny that life naturally *feels* like a story. We need one because we cannot see ourselves directly.
+**Linguistic hospitality** is Ricoeur's name for what translation gives us: we live for a while in the other's language, and receive the foreign word in our own. A perfect translation would need a third language above the two, by which it could be tested, and there is none. What a translation can reach is an *equivalence without identity*. To give up the dream of the perfect one is a kind of mourning ([*On Translation*](#ricoeur-2004), 2004; [Foran](#foran-2015)). The discussion is told under [the original and the untranslatable](/positioning/subjects/t/translation-theory/the-original-and-the-untranslatable/).
 
-**Philosophy itself speaks in metaphors.** So one cannot stand outside and say what a metaphor is, wrote [Jacques Derrida](/positioning/persons/d/derrida/) ([1971](#derrida-1971)). Even its definition of metaphor is made with metaphors. Ricoeur grants that there is no place outside. But to him philosophy and poetry remain two different ways of speaking ([Sean Driscoll](https://doi.org/10.5195/errs.2020.494) defends him, and reports that most think he missed Derrida's point).
+---
 
-**A task, not yet done.** The two ways of interpreting belong together, agrees the philosopher [Richard Bernstein](https://doi.org/10.5195/errs.2013.163) (2013). But how suspicion and faith in symbols can be reconciled "must be shown and not simply affirmed". Ricoeur knew, he adds, that he had only outlined the task.
+## Criticism
+
+**Do we live in stories?** It is not true that everybody lives life as a story, nor that everybody ought to, wrote [Galen Strawson](#strawson-2004) (2004). [Kristofer Arca](#arca-2018) (2018) answers for Ricoeur that he does not say that life feels like a story. We need stories because we cannot see ourselves directly.
+
+**Suspicion and recovery.** How the two kinds of interpretation can be reconciled "must be shown and not simply affirmed", wrote [Richard Bernstein](#bernstein-2013) (2013). Ricoeur knew, he adds, that he had only outlined the task.
 
 ---
 
 ## References
 
+- <span id="arca-2018"></span>**Arca, Kristofer** (2018). [Opaque selves: a Ricœurian response to Galen Strawson's anti-narrative arguments](https://doi.org/10.5195/errs.2018.387). *Études Ricœuriennes / Ricœur Studies* 9(1): 70–89.
+- <span id="bernstein-2013"></span>**[Bernstein, Richard J.](https://en.wikipedia.org/wiki/Richard_J._Bernstein)** (2013). [Ricœur's Freud](https://doi.org/10.5195/errs.2013.163). *Études Ricœuriennes / Ricœur Studies* 4(1): 130–139.
+- <span id="buzasi-2022"></span>**Buzási, Áron** (2022). [Paul Ricœur and the idea of second naivety](https://doi.org/10.5195/errs.2022.606). *Études Ricœuriennes / Ricœur Studies* 13(2): 39–58.
 - <span id="derrida-1971"></span>**[Derrida, Jacques](/positioning/persons/d/derrida/)** (1971). La mythologie blanche. *Poétique* 5. Collected in *Marges de la philosophie*. Paris: Éditions de Minuit, 1972. English: "White Mythology", in *Margins of Philosophy*, tr. Alan Bass. Chicago: University of Chicago Press, 1982.
+- <span id="driscoll-2020"></span>**Driscoll, Sean** (2020). [Metaphor as *lexis*: Ricoeur on Derrida on Aristotle](https://doi.org/10.5195/errs.2020.494). *Études Ricœuriennes / Ricœur Studies* 11(1): 117–129.
+- <span id="foran-2015"></span>**Foran, Lisa** (2015). [An ethics of discomfort: supplementing Ricœur on translation](https://doi.org/10.5195/errs.2015.285). *Études Ricœuriennes / Ricœur Studies* 6(1): 25–45.
+- <span id="gagnebin-2018"></span>**Gagnebin, Jeanne Marie** (2018). [Faute, culpabilité et dette](https://doi.org/10.5195/errs.2018.424). *Études Ricœuriennes / Ricœur Studies* 9(2): 138–148.
+- <span id="george-2025"></span>**George, Theodore** (2025). [Hermeneutics](https://plato.stanford.edu/entries/hermeneutics/). *Stanford Encyclopedia of Philosophy* (first published 9 December 2020; substantive revision 30 April 2025).
+- <span id="marcelo-2012"></span>**Marcelo, Gonçalo** (2012). [Making sense of the social](https://doi.org/10.5195/errs.2012.131). *Études Ricœuriennes / Ricœur Studies* 3(1): 67–85.
+- <span id="pellauer-2026"></span>**Pellauer, David**, Bernard Dauenhauer and Scott Davidson (2026). [Paul Ricoeur](https://plato.stanford.edu/entries/ricoeur/). *Stanford Encyclopedia of Philosophy* (first published 11 November 2002; substantive revision 5 January 2026).
 - <span id="ricoeur-1960"></span>**Ricoeur, Paul** (1960). *La Symbolique du mal*. English: *The Symbolism of Evil*.
 - <span id="ricoeur-1965"></span>**Ricoeur, Paul** (1965). *De l'interprétation: Essai sur Freud*. Paris: Éditions du Seuil. English: *Freud and Philosophy: An Essay on Interpretation*, tr. Denis Savage. New Haven: Yale University Press, 1970.
+- <span id="ricoeur-1969"></span>**Ricoeur, Paul** (1969). *Le Conflit des interprétations*. Paris: Éditions du Seuil.
 - <span id="ricoeur-1975"></span>**Ricoeur, Paul** (1975). *La Métaphore vive*. English: *The Rule of Metaphor*.
+- <span id="ricoeur-1981"></span>**Ricoeur, Paul** (1981). [*Hermeneutics and the Human Sciences*](https://doi.org/10.1017/CBO9781316534984), ed. and tr. John B. Thompson. Cambridge: Cambridge University Press (linked: the edition of 2016). With "Hermeneutics and the critique of ideology".
 - <span id="ricoeur-1983"></span>**Ricoeur, Paul** (1983–85). *Temps et récit*, 3 vols. English: *Time and Narrative*.
 - <span id="ricoeur-1990"></span>**Ricoeur, Paul** (1990). *Soi-même comme un autre*. English: *Oneself as Another*.
-- <span id="ricoeur-2000b"></span>**Ricoeur, Paul** (2000). [Critique and conviction](https://www.kyotoprize.org/wp-content/uploads/2019/07/2000_C.pdf). Kyoto Prize commemorative lecture. Inamori Foundation.
+- <span id="ricoeur-2000"></span>**Ricoeur, Paul** (2000a). *La Mémoire, l'histoire, l'oubli*. Paris: Éditions du Seuil. English: *Memory, History, Forgetting*, tr. Kathleen Blamey and David Pellauer. Chicago: University of Chicago Press, 2004.
+- <span id="ricoeur-2000b"></span>**Ricoeur, Paul** (2000b). [Critique and conviction](https://www.kyotoprize.org/wp-content/uploads/2019/07/2000_C.pdf). Kyoto Prize commemorative lecture. Inamori Foundation.
 - <span id="ricoeur-2004"></span>**Ricoeur, Paul** (2004). *Sur la traduction*. Paris: Bayard. English: [*On Translation*](https://doi.org/10.4324/9780203003831), tr. Eileen Brennan. London: Routledge, 2006.
+- <span id="sautereau-2013"></span>**Sautereau, Cyndie** (2013). [Subjectivité et vulnérabilité chez Ricœur et Levinas](https://doi.org/10.5195/errs.2013.190). *Études Ricœuriennes / Ricœur Studies* 4(2).
 - <span id="strawson-2004"></span>**[Strawson, Galen](https://en.wikipedia.org/wiki/Galen_Strawson)** (2004). [Against narrativity](https://doi.org/10.1111/j.1467-9329.2004.00264.x). *Ratio* 17(4): 428–452.
-
----
-
-See also: [Hermeneutics](/positioning/subjects/h/hermeneutics/) · [Translation theory](/positioning/subjects/t/translation-theory/)

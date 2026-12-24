@@ -27,7 +27,7 @@ This can be wiser than thinking for oneself. Bitter cassava contains cyanide. Wh
 
 **They are not copied.** If you laugh because others laugh, you have not copied their laughter. You could laugh already, and theirs set it off. So it is mostly, says [Dan Sperber](/positioning/persons/s/sperber/) ([2000](#sperber-2000)). We build an idea again from what we hear and what we already have.
 
-**They have no parents.** Whoever believes in God mostly does not have it from one person, say Boyd and Richerson (Lewens).
+**They have no parents.** An idea is seldom copied from a single person, say Boyd and Richerson. Whoever believes in God, for example, mostly does not have it from one person (Lewens).
 
 **Where does one end?** One cannot cut the idea of God out of a religion and count it, objects Adam Kuper (2000).
 

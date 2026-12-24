@@ -58,7 +58,7 @@ If one lives in too one-sided a way, the other side makes itself felt. The uncon
 
 A woman dreamed that she wanted to go through a stream. There was a crab in it that seized her by the foot. For years she had been living in constant quarrels with a friend. One can ask where the dream comes from. Then the crab is the friend, and before that it was her mother. But one can also ask where it is leading. Then the crab is something in herself, and it will not let her get across. Only with this, thinks Jung, can she begin to do something ([1917](#jung-1917)).
 
-**The beetle.** A patient was telling him a dream of a golden beetle. Then something knocked at the window. Jung opened it, and in flew a rose-chafer. The one had not brought about the other, and yet they belonged together. For this he had the word *synchronicity*. He published on it together with the physicist [Wolfgang Pauli](/positioning/persons/p/pauli/) ([1952](#jung-1952b)).
+**The beetle.** A patient was telling him a dream of a golden beetle. Then something knocked at the window. Jung opened it, and in flew a rose-chafer. The one had not brought about the other, and yet they belonged together. For this he had the word *synchronicity*. His essay on it appeared in a book that he brought out with the physicist [Wolfgang Pauli](/positioning/persons/p/pauli/) ([1952](#jung-1952b)). Pauli's own essay there is on Kepler.
 
 ---
 

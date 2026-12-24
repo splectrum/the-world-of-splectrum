@@ -1,82 +1,94 @@
 ---
 layout: default
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 title: "David Chalmers (1966–)"
-description: "David Chalmers, Australian philosopher: the hard problem of consciousness, zombies, experience as basic, strong emergence, and his critics."
-summary: 'An Australian philosopher of mind at NYU. Known for the hard problem of consciousness, named in "Facing Up to the Problem of Consciousness" (1995), the zombie conceivability argument and naturalistic dualism of *The Conscious Mind* (1996), the extended mind (with Andy Clark), strong and weak emergence, and the meta-problem.'
+description: "David Chalmers, philosopher of mind: the hard problem of consciousness, zombies, naturalistic dualism, strong and weak emergence, the extended mind."
+summary: 'David Chalmers is the Australian philosopher who named the *hard problem* of consciousness: why is the working of the brain accompanied by experience at all? With the thought of *zombies*, beings physically like us but without experience, he argues that consciousness does not follow from the physical facts. He therefore takes experience to be basic in nature, with laws of its own that tie it to the physical (*naturalistic dualism*), and sees in it the one clear case of *strong emergence* (what cannot be derived from below). With Andy Clark he proposed that the mind can extend beyond the head.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Chalmers
 
 # David Chalmers (1966–)
 
-[David Chalmers](https://en.wikipedia.org/wiki/David_Chalmers), the Australian philosopher of the hard problem of consciousness, was born in Sydney in 1966. He studied mathematics at Adelaide and went on with it at Oxford as a Rhodes scholar, then changed to philosophy and cognitive science, in which he took his doctorate at Indiana in 1993, in the research centre of [Douglas Hofstadter](https://en.wikipedia.org/wiki/Douglas_Hofstadter). In 1994 he set out the hard problem in a talk at a conference in Tucson. He taught at Santa Cruz and Arizona, where he directed the Center for Consciousness Studies from 2002 to 2004, then at the Australian National University, and has been professor at New York University since 2012. In 1998 the neuroscientist Christof Koch bet him that within twenty-five years a signature of consciousness would be found in the brain; in June 2023 Chalmers was [declared the winner](#lenharo-2023).
+{% include person-summary.html %}
+
+[Chalmers](https://en.wikipedia.org/wiki/David_Chalmers) was born in Sydney in 1966. He studied mathematics at Adelaide and at Oxford, then changed to philosophy and cognitive science, in which he took his doctorate at Indiana in 1993. He taught at Santa Cruz, Arizona and the Australian National University, and has been professor at New York University since 2012.
 
 ---
 
-## The hard problem
+## Consciousness
 
-["Facing up to the problem of consciousness"](#chalmers-1995) (1995) divides the question in two. The *easy* problems ask how a system does something: how it tells one stimulus from another, attends, reports on its own states, is awake or asleep. They may take a century or two, but science knows how to go about them, which is to find the mechanism. "The really hard problem of consciousness is the problem of *experience*": "the felt quality of redness", "the sound of a clarinet, the smell of mothballs". When every function has been explained, "there may still remain a further unanswered question: *Why is the performance of these functions accompanied by experience?*" With the gene it is otherwise. Whoever shows how DNA stores and passes on hereditary information has explained the gene, and nothing is left over.
+**The hard problem.** The *easy* problems of consciousness ask how a system does something: how it tells one stimulus from another, directs its attention, or reports its own states. They can take a very long time, but science knows how to go about them, by finding the mechanism. The *hard* problem is why any of this is accompanied by experience, such as the redness of red or the sound of a clarinet ([1995a](#chalmers-1995)). The name is Chalmers's. The problem is older. [Thomas Nagel](/positioning/persons/n/nagel/) ([1974](#nagel-1974)) had asked what it is like to be a bat, and Joseph Levine had spoken of an *explanatory gap*.
 
-Chalmers names those who came before. That there is something it is like to be a conscious creature is [Thomas Nagel](/positioning/persons/n/nagel/)'s phrase ([1974](#nagel-1974)), and Joseph Levine had written of an explanatory gap.
+**The comparison with life.** For [Daniel Dennett](/positioning/persons/d/dennett/) the hard problem is like asking what life is once every function of living things has been explained ([2003](#chalmers-2003)). Life too was once thought to lie beyond physics. But what was doubted there, Chalmers answers, was whether physical mechanisms could *do* all that living things do, and the doubt ended when the mechanisms were found. With experience the mechanisms may all be known, and the question remains.
 
-**Life.** Was life not once thought just as hard? Those who doubted that physics could explain it doubted "whether physical mechanisms could perform the many remarkable functions associated with life", Chalmers answers, and the doubt fell when the mechanisms were found. With experience "physical explanation of the functions is not in question".
+**The conceivability argument.** A philosophical *zombie* is physically identical to a conscious being and has no experience. Hardly anyone thinks that there are such beings. But they can be conceived, Chalmers argues, and what can be conceived without contradiction is possible. If zombies are possible, then the physical facts do not settle the facts of consciousness ([*The Conscious Mind*](#chalmers-1996), 1996; [2003](#chalmers-2003)). The reason is for him that physics describes structure and change, and that from these only more structure and change can be derived. Others had used such beings before him ([Kirk](#kirk-2023)).
 
----
+**Naturalistic dualism** is Chalmers's own view: experience is a basic feature of the world beside the physical ones, with laws that science can look for ([1995a](#chalmers-1995)). These *psychophysical laws* would tie it to physical processes. They would be added to the laws of physics and not interfere with them. In the same way physicists took electric charge as basic when mechanics could not explain electricity.
 
-## Zombies
+**Organisational invariance** may be one such law: systems with the same fine-grained organisation have the same experience, whatever they are made of. If the neurons of a brain were replaced one by one with chips that do the same work, the experience would stay. [John Searle](/positioning/persons/s/searle/) denies this, since for him consciousness is a biological product of the brain.
 
-A philosopher's zombie is "a system that is physically identical to a conscious being but that lacks consciousness entirely". Hardly anyone thinks that there are any. But they seem conceivable, and from this the argument starts, in [*The Conscious Mind*](#chalmers-1996) (1996) and more fully in [2003](#chalmers-2003). What can be coherently conceived, on ideal reflection, is possible; if zombies are possible, then the physical facts do not settle the facts of consciousness, and consciousness is something further. The argument is older than Chalmers; [Robert Kirk](#kirk-2023) had given a form of it in 1974.
+**Three options.** If experience is not physical, there are three ways to place it ([2003](#chalmers-2003)). It may act on the physical (*interactionism*). It may be caused by the physical and itself cause nothing (*epiphenomenalism*), so that pain would play no part in pulling the hand from the flame. Or it may be the inner nature of matter, of which physics tells only what it does. This is *Russellian monism*, after [Bertrand Russell](/positioning/persons/r/russell/) ([1927](#russell-1927); [Alter and Pereboom](#alter-2023)). Chalmers does not decide between them, and finds the last in some ways the most appealing. It meets the *combination problem*: how could many tiny experiences add up to one like ours ([2016](#chalmers-2016))?
 
-The reason underneath is about what physics tells us. "From truths about structure and dynamics, one can deduce only further truths about structure and dynamics", he writes, and "truths about consciousness are not truths about structure and dynamics" ([2003](#chalmers-2003)).
-
----
-
-## Experience as basic
-
-**Naturalistic dualism.** When mechanics could not explain electromagnetism, physicists took electric charge as a basic feature of the world and looked for its laws. Chalmers proposes the same for experience ([1995](#chalmers-1995)). There would be laws that tie it to physical processes, added to the laws of physics and not interfering with them. One of these might be that "any two systems with the same fine-grained functional organization will have qualitatively identical experiences". Replace the neurons of a brain one by one with chips that do the same work, and the experience stays. [Searle](/positioning/persons/s/searle/), he notes, denies this.
-
-**The price.** The [paper of 2003](#chalmers-2003) counts what such views cost. If experience does nothing, then "a sensation of pain will play no causal role in my hand's moving away from a flame". This is counterintuitive, and gives "a fragmented picture of nature"; but "inelegance and counterintuitiveness are better than incoherence". Two other ways are open: that experience acts on the physical, or that it is the inner nature of physical things, of which physics describes only the outer relations. "I give some credence to each of them", he writes, and finds the last in some ways the most appealing. It leads towards panpsychism, on which he said in [1997](#chalmers-1997b) that he remained agnostic. The difficulty there he calls the *combination problem*: how the experiences of quarks and photons could add up to one like ours ([2016](#chalmers-2016)).
-
-**Emergence.** A pattern is *weakly* emergent if it is unexpected, given the rules below it, and could still be worked out from them. It is *strongly* emergent if it could not be deduced from them even in principle. "I think there is exactly one clear case of a strongly emergent phenomenon, and that is the phenomenon of consciousness" ([2006](#chalmers-2006)). The debate is told under [the sortings of emergence](/positioning/subjects/e/emergence/the-sortings/).
+**The meta-problem** asks why we *think* that there is a hard problem ([2018](#chalmers-2018)). An answer would explain something that we say and do, and so it belongs to the easy problems. It might show which theories of consciousness can be right.
 
 ---
 
-## Critics and replies
+## Emergence
 
-**Dennett.** [Daniel Dennett](/positioning/persons/d/dennett/) denied that there is a separate hard problem, and thought that those who find zombies conceivable "invariably underestimate the task of conception (or imagination), and end up imagining something that violates their own definition" (quoted by [Kirk](#kirk-2023)). The exchange is told on Dennett's page.
-
-**Searle.** Reviewing the book, John Searle wrote that the consequences of its views "are absurd" ([1997](#searle-1997)). To say that the brain causes consciousness, Chalmers [replied](#chalmers-1997b), "is simply a statement of the problem, not a solution". Searle, last in the exchange, held that "irreducibility by itself is not a proof of property dualism".
-
-**Conceivable, not possible.** Many materialists grant that zombies can be conceived and deny that they are possible. One can conceive of water without H₂O, and yet water is H₂O; pain and a state of the brain may be one in the same way. For Brian Loar and others the gap lies between our concepts, not in the world ([Josh Weisberg](#weisberg-iep)). Chalmers finds little reason to believe in identities of this kind, which nothing further explains, and thinks that "the best reason to postulate them is to save materialism" ([2003](#chalmers-2003)). [Daniel Stoljar](#stoljar-2006) (2006) answers differently: zombies only seem conceivable, because we do not know all the physical facts on which experience depends. The dispute is open. That zombies are conceivable was once widely accepted, Kirk writes, but "skepticism has grown".
-
-**Illusionism.** For [Keith Frankish](#frankish-2016) (2016) looking inward misleads us: it shows brain states as having felt qualities that they do not have. If our beliefs about consciousness can be explained without consciousness, he argues, "we shouldn't trust those beliefs" ([2019](#frankish-2019)). Chalmers has taken up the question of why we think that there is a hard problem, which he calls the *meta-problem* ([2018](#chalmers-2018)). An answer would explain something we say and do, so it is in principle an easy problem, and it might limit what a theory of consciousness can be. If he were a materialist, he writes, he would be an illusionist. But "people sometimes feel pain", and strong illusionism says that no one does.
+For Chalmers something is *weakly emergent* if it is unexpected, given the rules on the level below, and can still be derived from them, like the patterns in the Game of Life, a simple computer world. It is *strongly emergent* if it cannot be derived from them even in principle ([2006](#chalmers-2006)). Strong emergence would call for new basic laws of nature. Chalmers knows one clear case of it, consciousness. Some critics, such as Dennett, deny that consciousness cannot be derived. Others, such as Brian Loar, grant this and deny that new laws follow from it ([2003](#chalmers-2003)). The debate over weak and strong emergence is told under [the sortings of emergence](/positioning/subjects/e/emergence/the-sortings/).
 
 ---
 
-## Beyond the skull
+## Mind and world
 
-With [Andy Clark](/positioning/persons/c/clark-a/) he argued in ["The extended mind"](#clark-1998) (1998) that a notebook one always relies on can be part of one's memory; the argument is told on Clark's page. [*Reality+*](#chalmers-2022) (2022) holds that "virtual reality is genuine reality", and that we cannot know that we are not living in a simulation. Of the large language models of 2023 he wrote that it is "somewhat unlikely" that they are conscious, and that the possibility should be taken seriously for those that come after them ([2023](#chalmers-2023)).
+**The extended mind.** Things outside the head can be part of the mind, [Andy Clark](/positioning/persons/c/clark-a/) and Chalmers argue, if they do for us what we would count as thinking if it were done in the head ([1998](#clark-1998)). Otto has Alzheimer's disease and looks up the address of the museum in his notebook. Inga remembers it. The notebook does for Otto what memory does for Inga, and so it is part of his mind. This holds for beliefs. Whether experience too can reach beyond the head they leave open.
+
+**Virtual worlds.** What happens in a virtual world is for Chalmers real, and we cannot know that we are not living in a simulation ([*Reality+*](#chalmers-2022), 2022).
+
+**Machines.** For Chalmers it is the organisation that counts and not the material, and so machines could in principle be conscious. Of the large language models of 2023 he thought this somewhat unlikely, and of their successors a possibility to be taken seriously ([2023](#chalmers-2023)).
+
+---
+
+## Two objections to others
+
+**Crick and Koch.** [Francis Crick](/positioning/persons/c/crick/) and Christof Koch ([1990](#crick-1990)) proposed that a common rhythm of nerve cells binds the features of a thing together in consciousness. This may explain the binding, Chalmers objects, but not why what is bound is experienced ([1995a](#chalmers-1995)).
+
+**Penrose.** [Roger Penrose](/positioning/persons/p/penrose/) argues from Gödel's theorem that the mind is not a computer. The argument needs us to be certain that our own reasoning is sound, and nobody, human or machine, can be certain of this, Chalmers answers ([1995b](#chalmers-1995b)).
+
+---
+
+## Criticism
+
+**Zombies cannot be conceived.** This is Dennett's answer ([Kirk](#kirk-2023)). Whoever thinks that they can has not thought the case through, and imagines something that does not fit the definition of a zombie. For Dennett the hard problem is no separate problem.
+
+**Conceivable, but not possible.** What can be conceived need not be possible, answer Brian Loar and others. One can conceive of water without H₂O, and yet water is H₂O. In the same way pain may be a state of the brain. The gap then lies between our concepts and not in the world, they hold (the *phenomenal-concept strategy*; [Weisberg](#weisberg-iep)). Chalmers finds little reason to believe in an identity that nothing further explains ([2003](#chalmers-2003)). For [Daniel Stoljar](#stoljar-2006) (2006) zombies only seem conceivable, because we do not know all the physical facts.
+
+**Illusionism.** For [Keith Frankish](#frankish-2016) (2016) there is no experience of the kind that the hard problem speaks of. Looking inward misleads us about our own states. Chalmers replies that people do feel pain ([2018](#chalmers-2018)).
+
+**The brain as cause.** The brain causes consciousness, says Searle, and what follows from Chalmers's view is absurd, above all that consciousness would be everywhere in nature ([1997](#searle-1997)). Chalmers replied that he only explores this last idea, and that to name the brain as the cause is to state the problem and not to solve it ([exchange of 1997](#chalmers-1997b)).
 
 ---
 
 ## References
 
-- <span id="chalmers-1995"></span>**Chalmers, David J.** (1995). [Facing up to the problem of consciousness](https://consc.net/papers/facing.pdf). *Journal of Consciousness Studies* 2(3): 200–219.
+- <span id="alter-2023"></span>**Alter, Torin** and Derk Pereboom (2023). [Russellian monism](https://plato.stanford.edu/entries/russellian-monism/). *Stanford Encyclopedia of Philosophy* (first published 3 July 2019; substantive revision 4 July 2023).
+- <span id="chalmers-1995"></span>**Chalmers, David J.** (1995a). [Facing up to the problem of consciousness](https://consc.net/papers/facing.pdf). *Journal of Consciousness Studies* 2(3): 200–219.
+- <span id="chalmers-1995b"></span>**Chalmers, David J.** (1995b). [Minds, machines, and mathematics](https://consc.net/papers/penrose.html). *Psyche* 2.
 - <span id="chalmers-1996"></span>**Chalmers, David J.** (1996). *The Conscious Mind: In Search of a Fundamental Theory*. New York: Oxford University Press.
 - <span id="chalmers-1997b"></span>**Chalmers, David J.** and [John R. Searle](/positioning/persons/s/searle/) (1997). ["Consciousness and the philosophers": an exchange](https://www.nybooks.com/articles/1997/05/15/consciousness-and-the-philosophers-an-exchange/). *The New York Review of Books*, 15 May 1997.
-- <span id="chalmers-2003"></span>**Chalmers, David J.** (2003). [Consciousness and its place in nature](https://doi.org/10.1002/9780470998762.ch5). In Stephen P. Stich and Ted A. Warfield (eds), *The Blackwell Guide to Philosophy of Mind*, 102–142. Oxford: Blackwell. Quoted from the author's [online copy](https://consc.net/papers/nature.html).
-- <span id="chalmers-2006"></span>**Chalmers, David J.** (2006). [Strong and weak emergence](https://doi.org/10.1093/acprof:oso/9780199544318.003.0011). In Philip Clayton and Paul Davies (eds), *The Re-Emergence of Emergence*, 244–254. Oxford: Oxford University Press.
-- <span id="chalmers-2016"></span>**Chalmers, David J.** (2016). [The combination problem for panpsychism](https://doi.org/10.1093/acprof:oso/9780199359943.003.0008). In Godehard Brüntrup and Ludwig Jaskolla (eds), *Panpsychism: Contemporary Perspectives*, 179–214. New York: Oxford University Press. Quoted from the author's [online copy](https://consc.net/papers/combination.pdf).
+- <span id="chalmers-2003"></span>**Chalmers, David J.** (2003). [Consciousness and its place in nature](https://doi.org/10.1002/9780470998762.ch5). In Stephen P. Stich and Ted A. Warfield (eds), *The Blackwell Guide to Philosophy of Mind*, 102–142. Oxford: Blackwell. [Author's copy](https://consc.net/papers/nature.html).
+- <span id="chalmers-2006"></span>**Chalmers, David J.** (2006). [Strong and weak emergence](https://doi.org/10.1093/acprof:oso/9780199544318.003.0011). In Philip Clayton and Paul Davies (eds), *The Re-Emergence of Emergence*, 244–254. Oxford: Oxford University Press. [Author's copy](https://consc.net/papers/emergence.pdf).
+- <span id="chalmers-2016"></span>**Chalmers, David J.** (2016). [The combination problem for panpsychism](https://doi.org/10.1093/acprof:oso/9780199359943.003.0008). In Godehard Brüntrup and Ludwig Jaskolla (eds), *Panpsychism: Contemporary Perspectives*, 179–214. New York: Oxford University Press. [Author's copy](https://consc.net/papers/combination.pdf).
 - <span id="chalmers-2018"></span>**Chalmers, David J.** (2018). [The meta-problem of consciousness](https://consc.net/papers/metaproblem.pdf). *Journal of Consciousness Studies* 25(9–10): 6–61.
 - <span id="chalmers-2022"></span>**Chalmers, David J.** (2022). *Reality+: Virtual Worlds and the Problems of Philosophy*. New York: W. W. Norton.
 - <span id="chalmers-2023"></span>**Chalmers, David J.** (2023). [Could a large language model be conscious?](https://arxiv.org/abs/2303.07103) Preprint, arXiv:2303.07103.
-- <span id="clark-1998"></span>**[Clark, Andy](/positioning/persons/c/clark-a/)** and David J. Chalmers (1998). [The extended mind](https://doi.org/10.1093/analys/58.1.7). *Analysis* 58(1): 7–19.
+- <span id="clark-1998"></span>**[Clark, Andy](/positioning/persons/c/clark-a/)** and David J. Chalmers (1998). [The extended mind](https://doi.org/10.1093/analys/58.1.7). *Analysis* 58(1): 7–19. [Author's copy](https://consc.net/papers/extended.html).
+- <span id="crick-1990"></span>**[Crick, Francis](/positioning/persons/c/crick/)** and [Christof Koch](https://en.wikipedia.org/wiki/Christof_Koch) (1990). Towards a neurobiological theory of consciousness. *Seminars in the Neurosciences* 2: 263–275.
 - <span id="frankish-2016"></span>**[Frankish, Keith](https://en.wikipedia.org/wiki/Keith_Frankish)** (2016). Illusionism as a theory of consciousness. *Journal of Consciousness Studies* 23(11–12): 11–39.
-- <span id="frankish-2019"></span>**[Frankish, Keith](https://en.wikipedia.org/wiki/Keith_Frankish)** (2019). [The consciousness illusion](https://aeon.co/essays/what-if-your-consciousness-is-an-illusion-created-by-your-brain). *Aeon*, 26 September 2019.
 - <span id="kirk-2023"></span>**[Kirk, Robert](https://en.wikipedia.org/wiki/Robert_Kirk_%28philosopher%29)** (2023). [Zombies](https://plato.stanford.edu/entries/zombies/). *Stanford Encyclopedia of Philosophy* (first published 8 September 2003; substantive revision 25 March 2023).
-- <span id="lenharo-2023"></span>**Lenharo, Mariana** (2023). [Decades-long bet on consciousness ends — and it's philosopher 1, neuroscientist 0](https://www.nature.com/articles/d41586-023-02120-8). *Nature*, 24 June 2023.
 - <span id="nagel-1974"></span>**[Nagel, Thomas](/positioning/persons/n/nagel/)** (1974). [What is it like to be a bat?](https://doi.org/10.2307/2183914) *Philosophical Review* 83(4): 435–450.
+- <span id="russell-1927"></span>**[Russell, Bertrand](/positioning/persons/r/russell/)** (1927). *The Analysis of Matter*. London: Kegan Paul, Trench, Trubner.
 - <span id="searle-1997"></span>**[Searle, John R.](/positioning/persons/s/searle/)** (1997). [Consciousness & the philosophers](https://www.nybooks.com/articles/1997/03/06/consciousness-the-philosophers/). *The New York Review of Books*, 6 March 1997.
 - <span id="stoljar-2006"></span>**[Stoljar, Daniel](https://en.wikipedia.org/wiki/Daniel_Stoljar)** (2006). [*Ignorance and Imagination: The Epistemic Origin of the Problem of Consciousness*](https://doi.org/10.1093/0195306589.001.0001). New York: Oxford University Press.
 - <span id="weisberg-iep"></span>**Weisberg, Josh** (n.d.). [The hard problem of consciousness](https://iep.utm.edu/hard-problem-of-conciousness/). *Internet Encyclopedia of Philosophy*.

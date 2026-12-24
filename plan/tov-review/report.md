@@ -85,6 +85,9 @@ What the reports agree on:
 - **Seed *Human ways of sharing***: "No structure without a construction" reads as Piaget's own sentence; the wording was not found, the thought is his. **Post of 2026-09-04**: "the child constructs alone, and the social arrives into a construction already under way": Piaget's first books, and the one of 1932, make exchange with others a main driver of thought.
 - **Ring *Philosophy of art*** (corrects author point 43): "redescribes reality" is Ricoeur's own expression too (*The Rule of Metaphor*, Study VII, seen in an article that cites it). "An event of thought" was still not found.
 - **Ring *Conceptual relativity***: "no ready-made world" is known as a title of Putnam's (1982); as Goodman's thought it is fair, as his wording not found. The same for "rightness of fit".
+- **Post of 2026-04-26**: uncertainty as "not a limit of instruments, a feature of nature" is the usual reading, not something Heisenberg showed; the argument from waves given there is Bohr's.
+- **Post of 2026-08-20**: Berlin met Akhmatova twice (November 1945 and January 1946), and his words are "the central event of my entire life"; the *Stanford Encyclopedia* has "the first Jew to be elected to a Prize Fellowship at All Souls", without "unconverted"; "practical wisdom" was not found as his term; the three assumptions he traces back to Plato, not only to the Enlightenment.
+- **Ring *Core values***: "separation first, encounter second" is a disputed reading of Levinas; "condition" would be safer than a sequence. **Ring *Epistemology***: "The generality of the word institutes a common world" could not be checked (book closed); a checked sentence on the same point is in `submissions/levinas-tov-notes.md`.
 
 ## Lessons of batch 1 for the next batches
 
