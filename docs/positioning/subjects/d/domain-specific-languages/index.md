@@ -24,7 +24,7 @@ Where a general-purpose language like Python or Java can address a wide range of
 - [Language workbenches](/positioning/subjects/d/domain-specific-languages/language-workbenches/) — integrated environments for defining DSLs, from JetBrains MPS to Eclipse Xtext.
 - [Design considerations](/positioning/subjects/d/domain-specific-languages/design-considerations/) — when to build a DSL, the costs and benefits, common pitfalls, and patterns for evolution.
 - [History](/positioning/subjects/d/domain-specific-languages/history/) — the lineage from 1950s proto-DSLs through the Unix small-languages tradition, the internal DSL renaissance, and the language workbench era.
-- [The pattern beyond software](/positioning/subjects/d/domain-specific-languages/the-pattern-beyond-software/) — chemists' names, Linnaeus's rose, the signs of the calculus and the musical staff, and whether notation helps us think.
+- [Notation beyond software](/positioning/subjects/d/domain-specific-languages/the-pattern-beyond-software/) — chemical and botanical names, mathematical and musical notation, and whether notation shapes thought.
 
 ## Examples
 

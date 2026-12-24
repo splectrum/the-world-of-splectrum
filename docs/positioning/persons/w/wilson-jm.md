@@ -28,7 +28,7 @@ summary: 'Jessica Wilson is the American philosopher who explains *emergence* by
 
 **Strong emergence** is having at least one power that the base lacks. Physicalism would then be false. Many think this unscientific, and Wilson does not. Physicists, she answers, have assumed new forces before, when their calculations did not fit what was observed. Whether there is one that appears only in complex things is for her an open question.
 
-**Two forms, and no more.** These two are for Wilson the only ways in which something can be dependent and independent at once ([2024a](#wilson-2024)). How this stands beside other accounts is told under [the principals of the emergence debate](/positioning/subjects/e/emergence/the-principals/).
+**Two forms, and no more.** These two are for Wilson the only ways in which something can be dependent and independent at once ([2024a](#wilson-2024)). How this stands beside other accounts is told under [the philosophical debate on emergence](/positioning/subjects/e/emergence/the-principals/).
 
 **What is emergent.** Among complex systems, ordinary objects, consciousness and free will there are in her view cases that are plausibly weakly emergent. For free will she sees good reason to accept the strong kind. We experience ourselves as choosing freely, and may trust this experience as long as nothing speaks against it. The well-known experiments in which brain activity comes before the reported decision do not refute it, she argues, because the choice and the activity may begin together ([2024a](#wilson-2024)).
 

@@ -29,9 +29,9 @@ The pattern of small focused languages around Unix is where DSL practice first b
 
 ## 1979–80 — Iverson's Turing Award lecture
 
-[Kenneth Iverson](#iverson-1980)'s 1979 Turing Award lecture, *Notation as a Tool of Thought* (published 1980), argued that a programming language can be a tool of thought as mathematical notation is. Iverson quoted from [Cajori](#cajori-1928)'s history of mathematical notations and named [Lavoisier](https://en.wikipedia.org/wiki/Antoine_Lavoisier)'s chemical nomenclature, on [Linnaeus](https://en.wikipedia.org/wiki/Carl_Linnaeus)'s system as examples from chemistry and botany. He argued that the choice of notation shapes what can be thought — that a well-designed notation is not just convenient but cognitively enabling.
+[Kenneth Iverson](#iverson-1980)'s 1979 Turing Award lecture, *Notation as a Tool of Thought* (published 1980), argued that a programming language can be a tool of thought as mathematical notation is. Iverson quoted from [Cajori](#cajori-1928)'s history of mathematical notations and named [Lavoisier](https://en.wikipedia.org/wiki/Antoine_Lavoisier)'s chemical nomenclature and [Linnaeus](https://en.wikipedia.org/wiki/Carl_Linnaeus)'s system as examples from chemistry and botany. He argued that the choice of notation shapes what can be thought — that a well-designed notation is not just convenient but cognitively enabling.
 
-The lecture did not use the term "domain-specific language," and its immediate influence was on the APL community rather than on DSL practice broadly. Iverson's aim was one general language, not many special ones. Older notations are compared with DSLs under [the pattern beyond software](/positioning/subjects/d/domain-specific-languages/the-pattern-beyond-software/).
+The lecture did not use the term "domain-specific language," and its immediate influence was on the APL community rather than on DSL practice broadly. Iverson's aim was one general language, not many special ones. Older notations are compared with DSLs under [notation beyond software](/positioning/subjects/d/domain-specific-languages/the-pattern-beyond-software/).
 
 ## 1980s — Lisp and the origins of internal DSLs
 

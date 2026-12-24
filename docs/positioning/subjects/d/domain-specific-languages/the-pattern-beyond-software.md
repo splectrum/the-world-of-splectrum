@@ -1,58 +1,73 @@
 ---
 layout: default
-lastmod: 2026-12-23
-title: "The Pattern Beyond Software"
-description: "Languages made for one purpose, long before computers: chemists' names, Linnaeus's rose, Newton's dot, lines for the voice, and whether notation helps us think."
+lastmod: 2026-12-24
+title: "Notation beyond software"
+description: "Specialised notations outside computing: chemical and botanical names, mathematical and musical notation, and whether notation shapes thought."
 ---
 
-[Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [DSL](/positioning/subjects/d/domain-specific-languages/) > The Pattern Beyond Software
+[Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [DSL](/positioning/subjects/d/domain-specific-languages/) > Notation beyond software
 
-# The Pattern Beyond Software
+# Notation beyond software
 
-A chemist writes `CCO` and means alcohol. A musician sees five lines with dots and hears a tune. A botanist says *Rosa canina*, and another in another country knows which rose is meant. Programmers call a small computer language made for one task a *domain-specific language*. People made such languages for one purpose long before there were computers. To call these by the same name is a comparison.
+A **domain-specific language** is, for Martin Fowler, a computer language made for one kind of problem, and not for every kind ([2019](#fowler-dsl)). Specialised notations were made for single fields long before there were computers; to call them by the same name extends the word.
 
-## Butter of antimony
+---
 
-In the eighteenth century there were substances called *butter of antimony*, *oil of vitriol* and *flowers of zinc*. None of them had anything to do with butter, oil or flowers. In 1787 four French chemists drew up new names ([Guyton de Morveau and others](#guyton-de-morveau-1787)). A name should say what a substance is made of. *Sulphuric* and *sulphurous* acid both contain sulphur, and the ending says that they contain different amounts of oxygen. One cannot improve a science without improving its language, and one cannot improve the language without the science, wrote [Antoine Lavoisier](#lavoisier-1790) in 1789. He had this from the philosopher Condillac.
+## Chemical nomenclature
 
-Today a computer must be able to read the names too. In *SMILES* `CCO` is alcohol, and `c1ccccc1` is benzene, a ring of six carbon atoms. In another system, *InChI*, each substance has one label only, so that one can look it up.
+In the eighteenth century there were substances called *butter of antimony*, *oil of vitriol* and *flowers of zinc*, none of them butter, oil or flowers. In 1787 four French chemists proposed a **systematic nomenclature**, in which a name says what a substance is made of ([Guyton de Morveau and others](#guyton-de-morveau-1787)): *sulphuric* and *sulphurous* acid both have their name from sulphur, and the endings show that they contain different amounts of oxygen. One cannot improve a science without improving its language, nor the language without the science, wrote [Antoine Lavoisier](#lavoisier-1790) in 1789, following the philosopher Condillac. Systematic names today follow the recommendations of IUPAC, the International Union of Pure and Applied Chemistry.
 
-## One rose, many names
+For computers there are *line notations*, which write a molecule as a row of characters. In [SMILES](#daylight-smiles) `CCO` is ethanol and `c1ccccc1` benzene, a ring of six carbon atoms. [InChI](#inchi) gives each structure a unique label, so that it can be looked up.
 
-The wild rose was once called *Rosa sylvestris inodora seu canina* by some and *Rosa sylvestris alba cum rubore, folio glabro* by others. These were not so much names as descriptions. And anyone could change them. [Carl Linnaeus](https://en.wikipedia.org/wiki/Carl_Linnaeus) called it *Rosa canina*. Two words are enough to name it. What it is like stands elsewhere.
+---
 
-## Newton's dot and Leibniz's *d*
+## Binomial nomenclature
 
-How fast does something change? [Newton](/positioning/persons/n/newton/) put a dot over a letter for this. For him it was not important how one writes it. [Leibniz](/positioning/persons/l/leibniz/) tried out signs for a long time, and asked others what they thought of them. He wrote *dx* and *dy*. So one can see *what* changes. Both ways are still in use. Before there were such signs one wrote algebra in words. Al-Khwārizmī, from whose book algebra has its name, used no signs at all. [Florian Cajori](#cajori-1928) (1928) tells the history of all these signs.
+The wild rose was once called *Rosa sylvestris inodora seu canina* by some and *Rosa sylvestris alba cum rubore, folio glabro* by others: descriptions rather than names, which anyone could change. [Carl Linnaeus](https://en.wikipedia.org/wiki/Carl_Linnaeus) called it *Rosa canina* ([UCMP](#ucmp-linnaeus)). Such a **binomial name** gives genus and species; what the plant is like is said elsewhere.
 
-## Lines for the voice
+---
 
-At first singers had signs over the words that said only that the voice goes up or down here. Whoever did not know the tune could not learn it from them. In the tenth century one drew a red line for one note, and then a yellow one for another. In the end it became the staff.
+## Mathematical notation
 
-What does such a score lay down? Which notes are to be played, says [Nelson Goodman](/positioning/persons/g/goodman/) ([1968](#goodman-1968)). Whoever plays a single wrong note has strictly not played the work. How fast *allegro* is, the score does not say so exactly.
+Algebra was long written in words; al-Khwārizmī, from whose book it has its name, used no symbols. For the rate at which a quantity changes, [Newton](/positioning/persons/n/newton/) put a dot over a letter, and for him the sign was a minor matter. [Leibniz](/positioning/persons/l/leibniz/) tried out signs for a long time and asked others about them. His *dx* and *dy* show *what* changes, and with the long ∫ for the **integral** they are the signs most used today. [Florian Cajori](#cajori-1928) (1928) tells the history of mathematical notation.
 
-## Does notation help us to think?
+---
 
-**Yes.** [Kenneth Iverson](#iverson-1980) gave a lecture on this in 1979. `+/⍳5` means: add up the numbers from one to five. With good signs one sees connections that one would otherwise not see. They let one leave out what does not matter at the moment, and one can prove something with them. But the signs of mathematics mean different things in different fields and to different authors. Programming languages are clear, and a machine can carry them out, but most of them are poor tools for thinking. He wanted to join the advantages of both in a single language.
+## Musical notation
 
-**It can also do harm.** The tools we use shape how we think, wrote the computer scientist [Edsger Dijkstra](#dijkstra-1975) in 1975. In the same note he called Iverson's language, APL, a mistake, "carried through to perfection".
+The first signs over the words of a chant, **neumes**, showed that the voice goes up or down, but did not fix how far: one master sang the same marks as thirds, another as fourths. In the tenth century a red line was drawn for the note F, then a yellow one for C, and from such lines came the **staff** ([*Encyclopædia Britannica*](#britannica-1911), 1911). For [Nelson Goodman](/positioning/persons/g/goodman/) a score fixes which performances are of the work, so that one with a single wrong note is, strictly, not of it; tempo words such as *allegro* are not part of the notation in this strict sense ([1968](#goodman-1968)).
 
-**It depends on what else one has.** Somebody has numbered the sections of a book by hand and now puts in another one. All later numbers must be changed. If a program does the numbering, this is no trouble. So one cannot judge a notation without the tools for it, says [Thomas Green](#green-1989) (1989).
+---
 
-## What a special language cannot do
+## Notation as a tool of thought
 
-[Gottlob Frege](/positioning/persons/f/frege/) ([1879](#frege-1879)) made a script for logic alone. It is to everyday language as the microscope is to the eye. With it one sees much more sharply, and for that very reason it is no use for anything else. For [Ludwig Wittgenstein](/positioning/persons/w/wittgenstein/) ([1953](#wittgenstein-1953), §18) the signs of chemistry and of the calculus are "suburbs of our language". They have straight streets, and they were built on to an old city.
+**Iverson.** A good notation lets one see connections, leave out details that do not matter at the moment, and prove things, argued [Kenneth Iverson](#iverson-1980) in his Turing Award lecture of 1979, *Notation as a Tool of Thought*. In his language APL `+/⍳5` adds the numbers from one to five. Mathematical notation is not uniform, he held, and cannot be run by a machine, while most programming languages are poor tools of thought; he wanted to join the advantages of both in one language.
+
+**Dijkstra.** The tools we use shape how we think, wrote the computer scientist [Edsger Dijkstra](#dijkstra-1975) (1975), and in the same note he called APL a mistake, "carried through to perfection".
+
+**Viscosity.** A notation cannot be judged without the tools around it, argued [Thomas Green](#green-1989) (1989). One of his *cognitive dimensions* is *viscosity*, how much work a single change makes: number the sections of a book by hand, put in a new one, and all later numbers must be changed. With a program that does the numbering this is no trouble.
+
+---
+
+## Special and everyday language
+
+[Gottlob Frege](/positioning/persons/f/frege/) made a script for logic alone. Everyday language is like the eye, he wrote, and his script like a microscope: it sees more sharply, and for that very reason is no use for other things ([1879](#frege-1879)). For [Ludwig Wittgenstein](/positioning/persons/w/wittgenstein/) language is like an old city to which new quarters are added; the signs of chemistry and of the calculus are such "suburbs of our language" ([1953](#wittgenstein-1953), §18).
 
 ---
 
 ## References
 
 - <span id="cajori-1928"></span>**[Cajori, Florian](https://en.wikipedia.org/wiki/Florian_Cajori)** (1928–29). *A History of Mathematical Notations*, [vol. 1](https://archive.org/details/b29980343_0001) and [vol. 2](https://archive.org/details/b29980343_0002). Chicago: Open Court.
+- <span id="daylight-smiles"></span>**Daylight Chemical Information Systems** (n.d.). [SMILES: a simplified chemical language](https://www.daylight.com/dayhtml/doc/theory/theory.smiles.html). *Daylight Theory Manual*.
 - <span id="dijkstra-1975"></span>**Dijkstra, Edsger W.** (1975). [How do we tell truths that might hurt?](https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD498.html) EWD498, 18 June 1975.
+- <span id="britannica-1911"></span>**Encyclopædia Britannica** (1911). [Musical notation](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Musical_Notation). 11th edition.
+- <span id="fowler-dsl"></span>**[Fowler, Martin](https://en.wikipedia.org/wiki/Martin_Fowler_(software_engineer))** (2019). [Domain-specific languages guide](https://martinfowler.com/dsl.html).
 - <span id="frege-1879"></span>**[Frege, Gottlob](/positioning/persons/f/frege/)** (1879). [*Begriffsschrift, eine der arithmetischen nachgebildete Formelsprache des reinen Denkens*](https://archive.org/details/11388662). Halle: Louis Nebert.
 - <span id="goodman-1968"></span>**[Goodman, Nelson](/positioning/persons/g/goodman/)** (1968). *Languages of Art: An Approach to a Theory of Symbols*. Indianapolis: Bobbs-Merrill.
 - <span id="green-1989"></span>**Green, T. R. G.** (1989). Cognitive dimensions of notations. In Alistair Sutcliffe and Linda Macaulay (eds), *People and Computers V*, 443–460. Cambridge: Cambridge University Press.
 - <span id="guyton-de-morveau-1787"></span>**[Guyton de Morveau, Louis-Bernard](https://en.wikipedia.org/wiki/Louis-Bernard_Guyton_de_Morveau)**, [Antoine Lavoisier](https://en.wikipedia.org/wiki/Antoine_Lavoisier), [Claude-Louis Berthollet](https://en.wikipedia.org/wiki/Claude_Louis_Berthollet) and [Antoine-François de Fourcroy](https://en.wikipedia.org/wiki/Antoine_Fran%C3%A7ois_de_Fourcroy) (1787). [*Méthode de nomenclature chimique*](https://archive.org/details/b2803806x). Paris: Cuchet.
+- <span id="inchi"></span>**InChI Trust** (n.d.). [About the IUPAC InChI Standard](https://www.inchi-trust.org/about-the-inchi-standard/).
 - <span id="iverson-1980"></span>**[Iverson, Kenneth E.](https://en.wikipedia.org/wiki/Kenneth_E._Iverson)** (1980). [Notation as a tool of thought](https://doi.org/10.1145/358896.358899). *Communications of the ACM* 23(8): 444–465.
 - <span id="lavoisier-1790"></span>**Lavoisier, Antoine** (1790). [*Elements of Chemistry*](https://www.gutenberg.org/ebooks/30775), tr. Robert Kerr. Edinburgh: William Creech.
+- <span id="ucmp-linnaeus"></span>**University of California Museum of Paleontology** (n.d.). [Carl Linnaeus](https://ucmp.berkeley.edu/history/linnaeus.html).
 - <span id="wittgenstein-1953"></span>**[Wittgenstein, Ludwig](/positioning/persons/w/wittgenstein/)** (1953). [*Philosophical Investigations*](https://archive.org/details/philosophicalinv0000ludw), tr. [G. E. M. Anscombe](https://en.wikipedia.org/wiki/G._E._M._Anscombe). New York: Macmillan.

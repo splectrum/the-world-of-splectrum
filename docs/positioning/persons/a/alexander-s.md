@@ -32,7 +32,7 @@ summary: 'Samuel Alexander was an Australian-born British philosopher who made a
 
 **What cannot be foretold.** Alexander imagines a calculator, a person with sufficient powers of reckoning, who knows the state of the world and its law and could work out every future motion in the world. But this calculator could not say which qualities would come with these motions, "unless he lived to observe them" ([1920](#alexander-1920), vol. 2).
 
-**Natural piety** is the attitude in which one accepts that a new quality has come. No explanation of this is possible, Alexander held ([1920](#alexander-1920), vol. 2). The phrase comes from a poem by William Wordsworth. More is told under [the principals of emergence](/positioning/subjects/e/emergence/the-principals/).
+**Natural piety** is the attitude in which one accepts that a new quality has come. No explanation of this is possible, Alexander held ([1920](#alexander-1920), vol. 2). The phrase comes from a poem by William Wordsworth. More is told under [the philosophical debate on emergence](/positioning/subjects/e/emergence/the-principals/).
 
 **Deity** is Alexander's name for the next quality above any level. For living things without a mind it would be mind. The world has a drive towards higher qualities, he held, its *nisus*, and what comes after mind would be deity for us. God is for him not the creator of the world, but the whole world on its way to deity ([1920](#alexander-1920), vol. 2).
 

@@ -46,7 +46,7 @@ summary: 'Gottfried Wilhelm Leibniz was the German philosopher and mathematician
 
 ## Mathematics and logic
 
-**The calculus.** Leibniz and Newton found the calculus independently: Newton first, Leibniz first in print, in 1684 ([Look](#look-2013)). The signs most used today are Leibniz's, the *d* of *dx* and the long ∫ of the integral. He studied carefully how to choose such signs ([Cajori](#cajori-1928)), and the history is told under [Domain-specific languages](/positioning/subjects/d/domain-specific-languages/the-pattern-beyond-software/).
+**The calculus.** Leibniz and Newton found the calculus independently: Newton first, Leibniz first in print, in 1684 ([Look](#look-2013)). The signs most used today are Leibniz's, the *d* of *dx* and the long ∫ of the integral. He studied carefully how to choose such signs ([Cajori](#cajori-1928)), and the history is told under [notation beyond software](/positioning/subjects/d/domain-specific-languages/the-pattern-beyond-software/).
 
 **The universal characteristic** (*characteristica universalis*). All his life he planned a script in which every simple concept has its sign, and complex ones are put together from these. Arithmetic and geometry were the model, since there an error in thought shows as an error in calculation. Two people who disagree could then take up their pens and say: let us calculate ([Gerhardt VII 200](#leibniz-1890)). The plan was never carried out. In the nineteenth century [Gottlob Frege](/positioning/persons/f/frege/) and Ernst Schröder referred to it, but the new logic had not grown out of it ([Peckhaus](#peckhaus-2024)). The languages of logic are told under [formal languages](/positioning/subjects/l/language/formal-languages/).
 

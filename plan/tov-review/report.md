@@ -214,6 +214,11 @@ What the reports agree on:
 - **CAS key persons.** Now short entries, one idea or two for each person, without the critics, who are on the persons' pages. The alternative is to fold it into the hub.
 - **Deconstruction.** The Cambridge protest of 1992 against Derrida's honorary degree was on the page before the December rebuild and is not on it now. One sentence, or leave it out?
 
+### Subject pages, batch 3
+
+- **New titles, yours to change back.** *The pattern beyond software* is now *Notation beyond software* (the old title stated a thesis the text no longer has); *The principals of the emergence debate* is now *The philosophical debate on emergence*; *The overviews of emergence* is now *Reading on emergence*; *Relation with mechanism* is now *Emergence and mechanism*. The URLs are unchanged. The post of 2026-10-12 still links the reading page under its old name.
+- **language/types/dsl** says the beyond-software page covers "philosophical vocabularies". It no longer does; that page is not one of the 62 and was left.
+
 ## Lessons of batch 1 for the next batches
 
 - Keep "he held", "he argued" where the page shows the point is disputed; the year in brackets is not enough.

@@ -54,7 +54,7 @@ A fluid and a magnet have nothing in common, one would think. And yet the number
 
 In water every direction is like every other. A crystal has directions of its own. So when water freezes, it loses symmetry. This is called *symmetry breaking*. For [Philip Anderson](/positioning/persons/a/anderson/) ([1972](#anderson-1972)) it shows how something new comes about when there are very many parts, although the laws remain the same.
 
-In a crystal sound travels in a certain way, whatever atoms it is made of. One can therefore learn little about the atoms from the sound. [Robert Laughlin and David Pines](#laughlin-2000) (2000) call such a state a *protectorate*. A higher principle of order protects it from the details. They count superconductors and certain magnets among them. What this means for philosophy is told under [emergence](/positioning/subjects/e/emergence/).
+In a crystal sound travels in a certain way, whatever atoms it is made of. One can therefore learn little about the atoms from the sound. [Robert Laughlin and David Pines](#laughlin-2000) (2000) call such a state a *protectorate*. A higher principle of order protects it from the details. They count superconductors and certain magnets among them. What philosophers make of such independence from the details is told under [emergence and mechanism](/positioning/subjects/e/emergence/relation-with-mechanism/).
 
 ---
 

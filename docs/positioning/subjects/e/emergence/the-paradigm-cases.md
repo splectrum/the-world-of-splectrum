@@ -86,4 +86,4 @@ Every definition in [the list of types](/positioning/subjects/e/emergence/the-ty
 
 ---
 
-See also: [Emergence](/positioning/subjects/e/emergence/) (the subject landing) · [Emergence — relation with mechanism](/positioning/subjects/e/emergence/relation-with-mechanism/)
+See also: [Emergence](/positioning/subjects/e/emergence/) (the subject landing) · [Emergence and mechanism](/positioning/subjects/e/emergence/relation-with-mechanism/)
