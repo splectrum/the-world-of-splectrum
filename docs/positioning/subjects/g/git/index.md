@@ -5,7 +5,7 @@ title: "Git"
 description: "Git, the distributed version-control system that stores history as content-addressed snapshots, keeps it in every clone, and checks integrity by hash."
 index_name: "Git"
 field: "version control, software engineering"
-summary: "Git is a distributed version-control system: a tool for recording the history of a set of files and coordinating work on them across many people and machines. It stores history as content-addressed snapshots, keeps the complete history in every clone and guarantees integrity by hashing. Linus Torvalds wrote it in 2005 for the Linux kernel, and it has become the near-universal standard for source control."
+summary: "Git is a distributed version-control system: a tool for recording the history of a set of files and coordinating work on them across many people and machines. It stores history as content-addressed snapshots, keeps the complete history in every clone and checks integrity by hashing. Linus Torvalds wrote it in 2005 for the Linux kernel, and it has become the near-universal standard for source control."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Git

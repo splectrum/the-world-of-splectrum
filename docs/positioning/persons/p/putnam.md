@@ -32,7 +32,7 @@ summary: 'Hilary Putnam was the American philosopher who gave the philosophy of 
 
 **The division of linguistic labour.** Meaning depends on other people too. Most speakers cannot tell gold from what only looks like it, or an elm from a beech, and rely on those who can ([1975a](#putnam-1975)).
 
-**Inborn concepts.** If all concepts are innate, as [Jerry Fodor](/positioning/persons/f/fodor/) held, then early humans already had the concept of a quantum potential, a term of modern physics. Putnam found this impossible to believe ([2015](#putnam-2014)).
+**Inborn concepts.** If all concepts are innate, as [Jerry Fodor](/positioning/persons/f/fodor/) held, how could the brains of early humans have come by the concept of a quantum potential, a term of modern physics? Fodor does not say, Putnam objected ([2015](#putnam-2014)).
 
 ---
 

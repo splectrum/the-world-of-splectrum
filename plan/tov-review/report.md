@@ -224,6 +224,12 @@ What the reports agree on:
 - **Cut.** *Emergence under other names* no longer tells Pigozzi and Levin's measurement (it is on Levin's page). *Entropy* no longer tells the information theory of ageing (Sinclair and the reply); no page linked here for it.
 - **Ethics and Nussbaum.** The page now says that Nussbaum is often counted with virtue ethics and rejects the label, as their own page has it.
 
+### Subject pages, batch 5
+
+- **The general turn** (hermeneutics) still argues in the page's own voice ("Hermeneutics here is still epistemology"). It is not one of the 62 and was left.
+- **Corrections on person pages that link to these pages.** Fodor: in 2008 no concept at all is learned, where the page said "again". Putnam: the objection about *quantum potential* now says what Putnam wrote, that Fodor does not say how early humans could have come by it. The Git landing page now says Git *checks* integrity by hashing, not *guarantees* it.
+- **Nativism, no negative evidence.** Brown and Hanlon (1970) is new on the page; the book chapter was not opened, and the finding is checked through a later study that repeated it.
+
 ## Lessons of batch 1 for the next batches
 
 - Keep "he held", "he argued" where the page shows the point is disputed; the year in brackets is not enough.
