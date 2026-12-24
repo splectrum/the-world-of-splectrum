@@ -200,6 +200,10 @@ What the reports agree on:
 - **Batch 31, not opened**: Anderson's *Imagined Communities*, Chatterjee, Lomnitz, Burke's *A Rhetoric of Motives*, *Permanence and Change* and *Language as Symbolic Action*, McNeill's books, Mumford's books, the ACM biography of McCarthy, *Life Itself* and both 1958 papers of Rosen, Mossio and Cárdenas in full; the last edits after the second checks were not checked again.
 - **Cutting's year of birth** (1961) stands in the title, heading and persons index; no source for it was found. Jules: drop the dates, or keep the year unsourced.
 
+- **Batch 32, not opened**: Hanslick's Wagner passage of 1869 and Kivy 1980; Naur's papers of 1982 and 1985 and Barn and Clark; Ong's *Orality and Literacy*, *The Presence of the Word* and Scribner and Cole's book of 1981; Levinson 1997 and 2015 on Gumperz (refused; three statements rest on the research note of 22 December); Ghiselin's book of 1974; Simard's *Finding the Mother Tree*; Tulving's own works of 1973 and 1985 and Craik and Lockhart. The last edits after the second checks were not checked again.
+- **Tajfel, harassment paragraph taken off** (your rule of 23 December, *Ideas first*), with its three references. It held against the source, and the December site review had praised it. Say if it should go back.
+- **Post of 11 April 2026** (your text, not changed): "The first assembler" is often said but disputed; "written by hand in binary" was not found, and the EDSAC started with Wheeler's orders, set on switches.
+
 ## Lessons of batch 1 for the next batches
 
 - Keep "he held", "he argued" where the page shows the point is disputed; the year in brackets is not enough.

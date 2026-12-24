@@ -24,7 +24,7 @@ summary: 'Dell Hymes was the American linguistic anthropologist who held that kn
 
 **Four questions.** Of anything said one can ask whether it is formally possible, whether it is feasible, whether it is appropriate, and whether it is in fact done. Without rules of use, he argued, the rules of grammar would be useless ([1972b](#hymes-1972b)).
 
-**A speech community** is a group that shares rules for using speech, and not only a language ([1972a](#hymes-1972)).
+**A speech community** is for him a group that shares rules for using speech, and not only a language ([1972a](#hymes-1972)).
 
 **Ways of speaking** have two sides, he held: the *means of speech* open to speakers, and the *speech economy* they take part in ([Sherzer and others](#sherzer-2010)).
 

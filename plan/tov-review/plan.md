@@ -2,9 +2,11 @@
 
 Jules, 2026-12-24. Every section is reviewed for tone of voice and form only, one section at a time, and every page that fails is rebuilt where possible. Why: in the rebuild rounds of 2026-12-23 source checks took the place of the tone-of-voice review and the pages drifted from the template. Results and recommendations: `report.md` beside this file. Finished steps leave this file.
 
-**Now:** persons. All of the 160 person pages rebuilt on 2026-12-23 are reworked, and so is Gould. Of the 217 older person pages the first two hundred and four are done (batches 15 to 31); 13 remain, listed in `tools/older-persons.txt`, most linked first. Batch 31 is done. Jules, 2026-12-24: go on batch after batch until all persons are done, commit and push after each, no deploy.
+**Now:** the person pages are all done (2026-12-24, batch 32): the 160 rebuilt ones, Gould, and the older ones. Each batch is committed and pushed. Not deployed.
 
-**Next, batch 32:** the last 13 in `tools/older-persons.txt` (Dirac to Wheeler). **Read `work/status.md` first**: what is done, what is left, and where the drafts are.
+**Next:** the 62 subject pages (`tools/subjects-62.txt`), then stop for Jules's review. **Read `work/status.md` first**: what is done, what is left, and where the drafts are.
+
+**After the persons** (Jules, 2026-12-24): the 62 subject pages rated substantial (`tools/subjects-62.txt`), in batches, commit and push after each, no deploy; then stop and wait for Jules's review. Rework only these pages; pages that link to them may be corrected as before. The rest of the subjects and the other sections wait.
 
 ## How a batch of person pages goes
 
@@ -16,7 +18,7 @@ The page writing stays in the main conversation; agents (Opus) prepare and check
 4. Correct the errors the notes found on linking subject and person pages. Errors in posts, seed, ring and vocabulary pages go into `report.md` § Points for Jules; those texts are not changed.
 5. Freeze a copy of the pages. Two reviewers and two researchers, six pages each, check voice and sources (`tools/briefs.md`, 2 and 3).
 6. Apply the findings, and have the changed sentences checked again by the same agents (4). Apply, and read the changed paragraphs once more.
-7. Check the inbound points again on the finished pages.
+7. Check the inbound points again on the finished pages. Then consistency with the whole site (Jules, 2026-12-24): search `docs/` for the name and the reworked ideas, linked or not, and bring every page that tells the same fact, term, date or credit into line with the reworked page (posts, seed, ring, vocabulary and reality texts: report only).
 8. Take the finished names out of `tools/older-persons.txt`, bring *Now* and *Next* above up to date, add the points to the report, commit everything pending and push to both remotes. Unreviewed pages of a next batch are left out.
 
 Open points on pages still to come: `submissions/older-persons-open-points.md`.

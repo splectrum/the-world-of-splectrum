@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 title: "Human Behavioural Biology — Stanford lecture series"
 description: "Robert Sapolsky's Stanford lecture series on human behavioural biology, listed in order with links to the full lectures."
 ---
@@ -9,7 +9,7 @@ description: "Robert Sapolsky's Stanford lecture series on human behavioural bio
 
 # Human Behavioural Biology — Stanford lecture series
 
-In the spring of 2010 [Robert Sapolsky](/positioning/persons/s/sapolsky/) gave this course at Stanford, and the university filmed it. First each science has its say by itself: evolution, genetics, the brain, hormones. Then all of them are brought to bear on one kind of behaviour after another. Three of the lectures were given by others, who are named here.
+In the spring of 2010 the neuroscientist and primatologist [Robert Sapolsky](/positioning/persons/s/sapolsky/) gave [this course](https://www.youtube.com/playlist?list=PL848F2368C90DDC3D) at Stanford, and the university filmed it. The first half goes through the sciences of behaviour one by one: evolution, genetics, ethology (the study of how animals behave where they live), the brain and hormones. The second half uses them to explain one kind of behaviour after another: sex, aggression, language, and also an illness, schizophrenia. Two lectures along the way, on chaos and on emergence, ask how far a thing can be understood from its parts. Three of the lectures were given by others, who are named here.
 
 [***1. Introduction to Human Behavioral Biology***](https://www.youtube.com/watch?v=NNnIGh9g6fA)
 

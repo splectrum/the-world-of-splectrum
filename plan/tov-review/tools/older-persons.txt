@@ -1,14 +1,1 @@
 # Older person pages still to rework, most linked first (page, number of linking pages, counted 2026-12-24). A finished page leaves this list.
-d/dirac 1
-f/faraday 1
-g/ghiselin 1
-g/gumperz 1
-h/hanslick 1
-n/naur 1
-o/ong 1
-s/sapolsky/human-behavioural-biology 1
-s/simard 1
-s/sole 1
-t/tajfel 1
-t/tulving 1
-w/wheeler-d 1

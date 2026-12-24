@@ -1,40 +1,62 @@
 ---
 layout: default
-lastmod: 2026-06-24
+lastmod: 2026-12-24
 title: "Eduard Hanslick (1825–1904)"
-description: "Eduard Hanslick, music critic and founder of musical formalism: music's meaning lies in tonally moving forms, not the feelings it depicts or arouses."
-summary: 'A Bohemian-born Austrian music critic and aesthetician, the founder of musical formalism. *On the Musically Beautiful* (1854) held that music''s content is "tonally moving forms", not feeling; he championed absolute music and Brahms against Wagner in the War of the Romantics.'
+description: "Eduard Hanslick, Austrian music critic: formalism, tonally moving forms, the musically beautiful, absolute music, Brahms against Wagner."
+summary: 'Eduard Hanslick was an Austrian music critic who held that the beauty of music lies in the tones and how they are joined, not in feelings. Music moves us, he granted, but it cannot represent a definite feeling, since that needs a thought. What it contains, for him, is *tonally moving forms*. The view is called *formalism*.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Hanslick
 
 # Eduard Hanslick (1825–1904)
 
-[Eduard Hanslick](https://en.wikipedia.org/wiki/Eduard_Hanslick), the Bohemian-born Austrian music critic and aesthetician who founded musical formalism, was born in Prague in 1825. Trained in law and music, he became from 1864 the chief music critic of Vienna's *Neue Freie Presse* — the most influential musical voice in the city — and from 1870 professor of the history and aesthetics of music at the University of Vienna, among the first to hold such a chair. An early admirer of Wagner, he turned decisively against him. He died in Baden, near Vienna, in 1904.
+{% include person-summary.html %}
+
+[Hanslick](https://en.wikipedia.org/wiki/Eduard_Hanslick) was born in Prague in 1825, studied music there and took a doctorate in law in Vienna. He became the critic of the *Neue Freie Presse* in 1864 and professor of the history and aesthetics of music at the university in 1870. He died near Vienna in 1904 ([Alexander Wilfing and Christoph Landerer](#wilfing-iep); [University of Vienna](#uni-wien)).
 
 ---
 
-## Key concepts
+## Music
 
-**The musically beautiful.** In [*Vom Musikalisch-Schönen*](#hanslick-1854) (*On the Musically Beautiful*, 1854), Hanslick argued that the content of music is neither the representation nor the arousal of definite feelings but *tönend bewegte Formen* — "tonally moving forms," shapes set in motion in sound. Music's beauty is specifically musical: it resides in the play of melodic, harmonic, and rhythmic figures, not in anything extra-musical they might be taken to point at. His short treatise *On the Musically Beautiful* set the terms for the modern argument over what, if anything, music means.
+**[Formalism](/positioning/subjects/l/language/music-and-meaning/formalism-and-expression/)** about music is the view that its beauty and meaning lie in the music itself. It is commonly traced to his [*On the Musically Beautiful*](#hanslick-1854) (1854) ([Wilfing and Landerer](#wilfing-iep)).
 
-**Against the aesthetics of feeling.** He attacked the reigning *Gefühlsästhetik* — the doctrine that music's purpose is to portray or excite emotion. A piece may stir feelings, but that is an effect, not its content and not the measure of its worth; the same words and feeling can be set to opposite music, and a work can be grasped as beautiful without any emotion being named. Form is not the vehicle of the content; in music, form *is* the content. He did not deny that music has expressive character: he allowed that the *motion* of music can run parallel to the dynamics of feeling — rising and falling, hurrying and resting — only denying that definite, nameable emotions are music's content.
+**The musically beautiful.** The beauty of music, Hanslick held, lies in the tones and how they are joined, and in nothing outside them ([1854](#hanslick-1854)).
 
-**Absolute music.** Hanslick became the great champion of absolute — autonomous, instrumental — music, and of Brahms as its living exemplar, against the "Music of the Future": Wagner, Liszt, and the New German School, whose programme music and music-drama bound music to words, drama, and depicted scenes. The opposition made him the critical general of one wing of the *War of the Romantics*. He advanced the conservative camp against Bruckner too, and later the moderns.
+**Tonally moving forms** (*tönend bewegte Formen*) are, he held, what music contains: forms made of moving sound, like an arabesque that comes alive and keeps changing. They are not empty, since mind shapes itself in them: for him form and content are one ([1854](#hanslick-1854)).
+
+**Against the aesthetics of feeling.** Music often moves us, he granted, but to arouse feelings is not its purpose, and to represent them is not its content. So the feeling it stirs, he concluded, does not measure its worth ([1854](#hanslick-1854)).
+
+**Feelings need thoughts.** Hope, Hanslick argued, is hope only through the idea of something better to come, sadness through the idea of a lost happiness. So music, which cannot state such ideas, cannot represent a definite feeling ([1854](#hanslick-1854); [Matteo Ravasio](#ravasio-2025)).
+
+**What music can show** is, for him, only the movement of a feeling: fast or slow, strong or weak, swelling or fading. The same movement can belong to love and to anger ([1854](#hanslick-1854)).
+
+**The same tune, opposite words.** In Gluck's opera Orpheus laments that he has lost Eurydice. The tune would suit as well the words that he has found her, a contemporary of Gluck had remarked, and Hanslick took this over in the second edition of his book, 1858, to show that a tune fixes no definite feeling ([digital edition](#hanslick-1854); [Ravasio](#ravasio-2025)).
+
+**Absolute music** is instrumental music, without words or story. Only this, he held, is pure music: what it cannot do, music as such cannot do ([1854](#hanslick-1854)).
+
+**Two ways of listening.** One can follow how the music unfolds, or only bathe in its effect, which he called *pathological*, meaning passive ([Wilfing and Landerer](#wilfing-iep)).
 
 ---
 
-## The Wagner feud
+## Brahms and Wagner
 
-Wagner, whom Hanslick had once praised, turned on him sharply; a revised version of his essay [*Das Judenthum in der Musik*](#wagner-1869) (1869) attacked Hanslick in antisemitic terms, fixing on his partly Jewish ancestry. It is widely held — though disputed by scholars — that the pedantic, rule-bound town clerk Beckmesser in *Die Meistersinger von Nürnberg* is a caricature of Hanslick; an early prose draft named the character "Veit Hanslich." The episode made Hanslick, for later generations, the type of the conservative critic set against the artist of the future — a reputation his actual position only partly fits.
+As a critic, in what is called the *War of the Romantics*, he sided with Brahms against Wagner's music drama and Liszt's *programme music*, which follows a story or a poem, though he praised parts of Wagner's operas ([Wilfing and Landerer](#wilfing-iep)). Wagner attacked him by name in 1869, in antisemitic terms ([*Das Judenthum in der Musik*](#wagner-1869)).
+
+---
+
+## Criticism
+
+**Gluck's tune is too handy an example.** Music that is clearly anguished would not suit happy words in that way, [Ravasio](#ravasio-2025) objects.
+
+**Music can be sad.** [Peter Kivy](#kivy-1980), who renewed formalism, argued that music can be sad without anyone's feeling sad, since it moves as a sad person does; Hanslick, in his view, had stopped short of that ([Wilfing and Landerer](#wilfing-iep)).
 
 ---
 
 ## References
 
-- <span id="hanslick-1854"></span>**Hanslick, Eduard** (1854). [*Vom Musikalisch-Schönen: Ein Beitrag zur Revision der Ästhetik der Tonkunst*](https://archive.org/details/VomMusikalischSchnen1tea1854). Leipzig: Rudolph Weigel. English: *On the Musically Beautiful*, tr. Geoffrey Payzant. Indianapolis: Hackett, 1986.
+- <span id="hanslick-1854"></span>**Hanslick, Eduard** (1854). [*Vom Musikalisch-Schönen: Ein Beitrag zur Revision der Ästhetik der Tonkunst*](https://archive.org/details/VomMusikalischSchnen1tea1854). Leipzig: Rudolph Weigel. [Digital edition of all ten printings](https://hanslick.acdh.oeaw.ac.at/t__VMS_Auflage_01_1854.html). English: *On the Musically Beautiful*, tr. Geoffrey Payzant. Indianapolis: Hackett, 1986; earlier as [*The Beautiful in Music*](https://archive.org/details/beautifulinmusic00hansiala), tr. Gustav Cohen, 1891.
+- <span id="kivy-1980"></span>**[Kivy, Peter](https://en.wikipedia.org/wiki/Peter_Kivy)** (1980). [*The Corded Shell: Reflections on Musical Expression*](https://archive.org/details/cordedshellrefle0000kivy). Princeton: Princeton University Press.
+- <span id="ravasio-2025"></span>**Ravasio, Matteo** (2025). [History of Western philosophy of music: since 1800](https://plato.stanford.edu/entries/hist-westphilmusic-since-1800/). *Stanford Encyclopedia of Philosophy* (first published 13 July 2021; substantive revision 2 September 2025).
+- <span id="uni-wien"></span>**University of Vienna** (n.d.). [Eduard Hanslick](https://geschichte.univie.ac.at/de/personen/eduard-hanslick). In German.
 - <span id="wagner-1869"></span>**[Wagner, Richard](https://en.wikipedia.org/wiki/Richard_Wagner)** (1869). [*Das Judenthum in der Musik*](https://archive.org/details/dasjudenthuminde00wagn). Leipzig: J. J. Weber.
-
----
-
-See also: [Music and meaning](/positioning/subjects/l/language/music-and-meaning/)
+- <span id="wilfing-iep"></span>**Wilfing, Alexander** and Christoph Landerer (n.d.). [Eduard Hanslick (1825–1904)](https://iep.utm.edu/hanslick/). *Internet Encyclopedia of Philosophy*.

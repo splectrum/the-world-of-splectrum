@@ -20,7 +20,7 @@ summary: 'Richard Feynman was the American physicist who shared the 1965 Nobel P
 
 **Absorber theory.** The *absorber theory*, made with Wheeler, does without a field: charges act directly on one another, and none acts on itself. In the theory each acts half forward and half backward in time, and the surrounding matter that absorbs radiation answers back. Together this gives what we see: waves that only spread outward from their source ([1945](#wheeler-1945); [Nobel lecture](#feynman-1965)). The idea was Feynman's; how to make it work came mainly from Wheeler ([Nobel lecture](#feynman-1965)). Feynman later gave up the idea that charges do not act on themselves.
 
-**The sum over paths** (*path integrals*). To find how likely a particle is to get from one place to another, one adds up a contribution from every possible path. The results are those of the usual theory; the picture is new ([1948](#feynman-1948); [Kaiser](#kaiser-2007)).
+**The sum over paths** (*path integrals*). To find how likely a particle is to get from one place to another, one adds up a contribution from every possible path. The results are those of the usual theory; the picture is new ([1948](#feynman-1948); [Kaiser](#kaiser-2007)). He started from a paper by [Dirac](/positioning/persons/d/dirac/) of 1933 ([Nobel lecture](#feynman-1965)).
 
 **Positrons backward in time.** A positron, the electron's opposite, can be treated as an electron going backward in time ([1949b](#feynman-1949b)). He had the idea from Wheeler ([Nobel lecture](#feynman-1965)).
 

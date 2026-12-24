@@ -1,38 +1,75 @@
 ---
 layout: default
-lastmod: 2026-08-24
+lastmod: 2026-12-24
 title: "Endel Tulving (1927–2023)"
-description: "Endel Tulving's distinction between episodic and semantic memory, encoding specificity, and autonoetic consciousness as the ground of mental time travel."
-summary: 'A psychologist of memory who distinguished episodic from semantic memory (1972) and built a taxonomy of memory systems. Known also for encoding specificity, autonoetic consciousness, mental time travel and the remember/know paradigm.'
+description: "Endel Tulving, psychologist of memory: episodic and semantic memory, mental time travel, encoding specificity and memory systems."
+summary: 'Endel Tulving was an Estonian-born psychologist in Canada who set *episodic memory*, the remembering of what one has lived through, apart from *semantic memory*, what one knows. He held that the power which takes us back in thought also takes us forward, and that a cue helps memory when it was taken in with the event.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Tulving
 
 # Endel Tulving (1927–2023)
 
-Endel Tulving, the psychologist of episodic and semantic memory, was born in 1927 in Petseri, Estonia. The war broke his family in two: sent west in 1944, he did not see his parents again for two decades, finishing his schooling in Germany and emigrating to Canada in 1949. He took his PhD at Harvard (1957); from 1956 he was at the University of Toronto, where he remained for the whole career, latterly at the Rotman Research Institute. The 1972 chapter ["Episodic and semantic memory"](#tulving-1972) made the distinction; [*Elements of Episodic Memory*](#tulving-1983) (1983) is the systematic statement. He was an Officer of the Order of Canada, a Fellow of the Royal Society, and winner of the Gairdner International Award; by the end of his life the distinction he drew was standard vocabulary across psychology, neuropsychology, and brain imaging.
+{% include person-summary.html %}
+
+[Tulving](https://en.wikipedia.org/wiki/Endel_Tulving) was born in Petseri, Estonia, in 1927. In 1944 the war separated him from his parents; he finished school in Germany and went to Canada in 1949. He took a doctorate at Harvard in 1957, taught at Toronto, with some years at Yale in the 1970s, later worked at the Rotman Research Institute, and died in 2023 ([Washington University](#washu-tulving); [FABBS](#fabbs-tulving); [Wikipedia](https://en.wikipedia.org/wiki/Endel_Tulving)).
 
 ---
 
-## The architecture of memory
+## Kinds of memory
 
-**Episodic and semantic.** His [1972 distinction](#tulving-1972) cut what had been a single faculty in two. The founding observation is that knowing and remembering are different achievements. Semantic memory serves up what one knows with no experience attached (that Paris is the capital of France, remembered by people who cannot recall any moment of learning it); episodic memory re-presents a particular past happening as *one's own* past. Tulving later sharpened the difference into kinds of consciousness: retrieval from semantic memory is *noetic* — knowing — while episodic retrieval is *autonoetic* — a self-knowing awareness in which the rememberer mentally travels back to the event. The remember/know experimental paradigm operationalised the difference, and mental time travel became the formulation under which the distinction is now widely known: episodic memory as the backward half of a capacity whose forward half is imagining one's future. Why one system should do both is the question the constructive turn answered — on Daniel Schacter and Donna Rose Addis's constructive episodic simulation hypothesis, episodic memory is a recombination engine, storing the past in pieces so that the pieces can be flexibly reassembled, for remembering and for simulating futures alike — an account that also reads the system's characteristic errors as the cost of its flexibility, and that carries [Bartlett](/positioning/persons/b/bartlett/)'s reconstruction into the very system Tulving named. ["Memory and consciousness"](#tulving-1985) (1985) sets out autonoetic, noetic and anoetic consciousness and remember/know; ["Episodic memory: from mind to brain"](#tulving-2002) (2002) covers mental time travel.
+**Episodic and semantic memory.** In 1972 Tulving set two kinds of memory apart. *Semantic* memory is what one knows, such as that Paris is the capital of France. *Episodic* memory is what one has lived through, at a time and place, such as a day in Paris ([1972](#tulving-1972); [*Elements of Episodic Memory*](#tulving-1983), 1983).
 
-**The full taxonomy.** The two-way distinction is where the cutting began, not where it stopped. Tulving's mature framework holds five systems — procedural, the perceptual representation system, semantic, primary (working) memory, and episodic — arranged in the SPI model: encoding is serial (information enters higher systems through lower ones), storage is parallel, retrieval is independent. The monotonic arrangement, with episodic memory at the top depending on all the rest, is a stronger and more contestable claim than the original binary, and he made it deliberately.
+**Three ways of being aware.** In *autonoetic*, "self-knowing", awareness I live a past event again as mine; in *noetic* awareness I know it; in *anoetic* I act on what I have learnt without knowing it ([1985](#tulving-1985)).
 
-**Encoding specificity.** With [Donald Thomson](#tulving-1973) he established that remembering is a joint product of the trace and the cue: what is retrievable depends on the relation between how an event was encoded and what the retrieval situation provides — a principle under which forgetting can be cue failure rather than trace loss, and a "stored" memory is only half of what a remembering needs.
+**The remember/know test** asks which kind of awareness comes with a memory. People learn a list, and say of each word that comes back whether they remember seeing it or only know it was there ([1985](#tulving-1985)).
 
-**The evidence of dissociation.** The case that episodic and semantic memory are different systems leaned on their coming apart. The frame was set by the amnesia literature Tulving inherited — above all H.M., whose surgery established the medial temporal lobes as the ground the disputes still run through. Tulving's emblematic case was the patient K.C., who after a motorcycle accident retained his general knowledge — including knowledge about his own life — while losing entirely the ability to re-experience a single personal event, past or future. Faraneh Vargha-Khadem's developmental amnesia cases cut from the other side: children with early hippocampal damage whose episodic memory never developed but who acquired language, schooling, and semantic knowledge in the normal range — acquisition running without the system it was supposed to depend on. Brain-imaging work followed, including Tulving's own HERA proposal on the hemispheric asymmetry of encoding and retrieval.
+**Mental time travel.** For Tulving the same power that takes us back in thought to what we have lived through also takes us forward, to what may happen to us ([1985](#tulving-1985); [2002](#tulving-2002)). [Daniel Schacter and Donna Rose Addis](#schacter-2007) later proposed that memory builds the past out of pieces, partly because the same system must imagine the future: *constructive episodic simulation*, told on the page of [Bartlett](/positioning/persons/b/bartlett/).
 
-**The live disputes.** The deepest dispute is whether systems are the right unit at all. [Fergus Craik and Robert Lockhart](#craik-1972)'s levels-of-processing framework (1972), and Henry Roediger's transfer-appropriate processing after it, hold that memory phenomena are explained by what the mind does at encoding and retrieval — depth of processing, match between study and test — not by which store an item sits in; the processing view ran alongside Tulving's programme for decades as its standing alternative, and encoding specificity is claimed as evidence by both sides. Within the systems view, Larry Squire's declarative-memory framework treats episodic and semantic memory as two expressions of one medial-temporal system, reading the dissociations as differences of degree; the multiple-systems and single-system readings of the same patient data remain in open argument. And Tulving's claim that autonoetic episodic memory is uniquely human — evolutionarily recent, absent in other animals — met Nicola Clayton's scrub-jay experiments, in which birds remember what they cached, where, and how long ago. Tulving's reply was that "episodic-like" what-where-when memory does not establish autonoetic awareness; the constructive account sharpens the question from both sides — if episodic memory is a recombination engine, the test becomes whether an animal can flexibly recombine its past, not whether it can report an awareness — and that is where the argument now stands.
+**The patient K.C.** After a motorcycle accident K.C. still knew much about the world and about himself, but could not call back one event of his life, nor picture his tomorrow ([Shayna Rosenbaum and others](#rosenbaum-2005); [Schacter and Addis](#schacter-2007)).
+
+---
+
+## How memory works
+
+**Encoding specificity.** A cue helps us to remember if it was part of what we took in at the time. So we may forget not because something is lost but for want of the right cue ([Tulving and Donald Thomson](#tulving-1973), 1973).
+
+**Memory systems.** He held that memory is not one thing but several systems, among them skill (*procedural*), semantic and episodic memory, each resting on the one before ([1985](#tulving-1985)).
+
+**Priming.** Having met a word or a thing helps us to recognise it later, without our knowing it. With Schacter he took this as the work of a memory system of its own, the *perceptual representation system* ([1990](#tulving-1990)).
+
+**Left and right.** From brain scans he and others proposed that the left forebrain works more when we take in an event, and the right when we call one back (*HERA*; [1994](#tulving-1994)).
+
+---
+
+## Criticism
+
+**The two do not come apart.** [Larry Squire and Stuart Zola](#squire-1998) found no good evidence that damage to the inner temporal lobe hurts one kind more than the other. Against that stand three people with early damage to the hippocampus, who forgot daily events yet learnt language and facts at school ([Faraneh Vargha-Khadem and others](#vargha-khadem-1997)).
+
+**Depth, not store.** How well we remember depends on how deeply we worked something through (*levels of processing*), not on which store it is kept in, [Fergus Craik and Robert Lockhart](#craik-1972) held.
+
+**Animals may remember too.** Scrub jays know what food they hid, where and how long ago, [Nicola Clayton and Anthony Dickinson](#clayton-1998) found, and called this *episodic-like*, since no behaviour shows reliving. Tulving held that reliving is human only ([2005](#tulving-2005)).
+
+**Remembering need not be reliving.** One can remember an event without reliving it, [Felipe De Brigard](#debrigard-2024) argues.
 
 ---
 
 ## References
 
+- <span id="clayton-1998"></span>**Clayton, Nicola S.** and Anthony Dickinson (1998). [Episodic-like memory during cache recovery by scrub jays](https://doi.org/10.1038/26216). *Nature* 395(6699): 272–274.
 - <span id="craik-1972"></span>**[Craik, Fergus I. M.](https://en.wikipedia.org/wiki/Fergus_I._M._Craik)** and Robert S. Lockhart (1972). [Levels of processing: a framework for memory research](https://doi.org/10.1016/S0022-5371(72)80001-X). *Journal of Verbal Learning and Verbal Behavior* 11(6): 671–684.
+- <span id="debrigard-2024"></span>**De Brigard, Felipe** (2024). [Episodic memory without autonoetic consciousness](https://pmc.ncbi.nlm.nih.gov/articles/PMC11496718/). *Philosophical Transactions of the Royal Society B* (open access).
+- <span id="fabbs-tulving"></span>**Federation of Associations in Behavioral and Brain Sciences** (n.d.). [Endel Tulving, PhD](https://fabbs.org/about/in-honor-of/endel-tulving-phd/).
+- <span id="rosenbaum-2005"></span>**Rosenbaum, R. Shayna** and others (2005). [The case of K.C.: contributions of a memory-impaired person to memory theory](https://doi.org/10.1016/j.neuropsychologia.2004.10.007). *Neuropsychologia* 43(7): 989–1021.
+- <span id="schacter-2007"></span>**[Schacter, Daniel L.](https://en.wikipedia.org/wiki/Daniel_Schacter)** and Donna Rose Addis (2007). [The cognitive neuroscience of constructive memory: remembering the past and imagining the future](https://doi.org/10.1098/rstb.2007.2087). *Philosophical Transactions of the Royal Society B* 362(1481): 773–786.
+- <span id="squire-1998"></span>**Squire, Larry R.** and Stuart M. Zola (1998). [Episodic memory, semantic memory, and amnesia](https://pubmed.ncbi.nlm.nih.gov/9662135/). *Hippocampus* 8(3): 205–211.
 - <span id="tulving-1972"></span>**Tulving, Endel** (1972). Episodic and semantic memory. In Endel Tulving and Wayne Donaldson (eds), *Organization of Memory*. New York: Academic Press.
 - <span id="tulving-1973"></span>**Tulving, Endel** and Donald M. Thomson (1973). [Encoding specificity and retrieval processes in episodic memory](https://doi.org/10.1037/h0020071). *Psychological Review* 80(5): 352–373.
 - <span id="tulving-1983"></span>**Tulving, Endel** (1983). *Elements of Episodic Memory*. Oxford: Oxford University Press.
 - <span id="tulving-1985"></span>**Tulving, Endel** (1985). [Memory and consciousness](https://doi.org/10.1037/h0080017). *Canadian Psychology* 26(1): 1–12.
+- <span id="tulving-1990"></span>**Tulving, Endel** and Daniel L. Schacter (1990). [Priming and human memory systems](https://doi.org/10.1126/science.2296719). *Science* 247(4940): 301–306.
+- <span id="tulving-1994"></span>**Tulving, Endel** and others (1994). [Hemispheric encoding/retrieval asymmetry in episodic memory: positron emission tomography findings](https://doi.org/10.1073/pnas.91.6.2016). *Proceedings of the National Academy of Sciences* 91(6): 2016–2020.
 - <span id="tulving-2002"></span>**Tulving, Endel** (2002). [Episodic memory: from mind to brain](https://doi.org/10.1146/annurev.psych.53.100901.135114). *Annual Review of Psychology* 53: 1–25.
+- <span id="tulving-2005"></span>**Tulving, Endel** (2005). [Episodic memory and autonoesis: uniquely human?](https://doi.org/10.1093/acprof:oso/9780195161564.003.0001) In Herbert S. Terrace and Janet Metcalfe (eds), *The Missing Link in Cognition*, 3–56. New York: Oxford University Press.
+- <span id="vargha-khadem-1997"></span>**Vargha-Khadem, Faraneh** and others (1997). [Differential effects of early hippocampal pathology on episodic and semantic memory](https://doi.org/10.1126/science.277.5324.376). *Science* 277(5324): 376–380.
+- <span id="washu-tulving"></span>**Washington University in St. Louis** (2023). [Endel Tulving](https://psych.washu.edu/node/16869). Department of Psychological and Brain Sciences.

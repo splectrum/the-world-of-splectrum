@@ -22,7 +22,7 @@ summary: 'William Graham Sumner was the American sociologist and political econo
 
 **Mores** are folkways that are held to be good for the group, and are therefore binding ([1906](#sumner-1906)). Sumner took the word from Latin. People cannot test their mores by a standard outside them, he argued, since it is from the mores that they have learnt what is right. So the mores "can make anything right". A law that has no support in them achieves little.
 
-**In-group and out-group.** The *in-group* is the group one belongs to, the "we", and the *out-group* is everybody else ([1906](#sumner-1906)). Peace inside and hostility outside belong together for Sumner, since the danger from outside holds the group together. Later [Henri Tajfel](/positioning/persons/t/tajfel/) studied by experiment how little it takes for people to form such groups.
+**In-group and out-group.** The *in-group* is the group one belongs to, the "we", and the *out-group* is everybody else ([1906](#sumner-1906)). Peace inside and hostility outside belong together for Sumner, since the danger from outside holds the group together. Later [Henri Tajfel](/positioning/persons/t/tajfel/) studied by experiment how little it takes for people to favour their own group.
 
 **Ethnocentrism** is to see one's own group as the centre of everything and to measure all others by it ([1906](#sumner-1906)). Sumner did not coin the word, as is often said. Ludwig Gumplowicz had used it from 1879. But Sumner had an important part in making it known ([Boris Bizumic](#bizumic-2014), 2014).
 

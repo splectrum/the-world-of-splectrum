@@ -18,7 +18,7 @@ summary: 'Robert Sapolsky is the American neuroscientist and primatologist who s
 
 ## Explaining behaviour
 
-**Explanation at every level.** To explain an act, Sapolsky argues, one has to go back from it step by step ([*Behave*](#sapolsky-2017), 2017). One asks what happened in the brain a second before, which hormones were in the blood hours before, what the childhood was like, what culture the ancestors handed on, and what evolution had made of the species. No single science has the key, he holds, neither genetics nor the study of the brain or of hormones (conversation with [Sean Carroll](#carroll-2021), 2021). His lecture course brings the sciences together too: each first speaks by itself, and then all are brought to bear on one kind of behaviour after another.
+**Explanation at every level.** To explain an act, Sapolsky argues, one has to go back from it step by step ([*Behave*](#sapolsky-2017), 2017). One asks what happened in the brain a second before, which hormones were in the blood hours before, what the childhood was like, what culture the ancestors handed on, and what evolution had made of the species. No single science has the key, he holds, neither genetics nor the study of the brain or of hormones (conversation with [Sean Carroll](#carroll-2021), 2021). His lecture course brings the sciences together too: the first half goes through them one by one, and the second uses them to explain one kind of behaviour after another.
 
 ---
 

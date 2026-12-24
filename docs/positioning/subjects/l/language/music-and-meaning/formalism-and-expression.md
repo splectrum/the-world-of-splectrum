@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-20
+lastmod: 2026-12-24
 title: "Formalism and Expression"
 description: "Formalism and expression in music: Hanslick and Kivy against the language of the feelings, Meyer's divisions, and absolute against programme music."
 ---
@@ -21,7 +21,7 @@ The argument was not only philosophical; it was fought out among composers as th
 
 - <span id="cooke-1959"></span>**[Cooke, Deryck](https://en.wikipedia.org/wiki/Deryck_Cooke)** (1959). [*The Language of Music*](https://archive.org/details/languageofmusic0000cook_q0c2). London: Oxford University Press.
 - <span id="dahlhaus-1978"></span>**[Dahlhaus, Carl](https://en.wikipedia.org/wiki/Carl_Dahlhaus)** (1978). *Die Idee der absoluten Musik*. Kassel: Bärenreiter. English: [*The Idea of Absolute Music*](https://archive.org/details/ideaofabsolutemu0000dahl), tr. Roger Lustig. Chicago: University of Chicago Press, 1989.
-- <span id="hanslick-1854"></span>**[Hanslick, Eduard](/positioning/persons/h/hanslick/)** (1854). [*Vom Musikalisch-Schönen: Ein Beitrag zur Revision der Ästhetik der Tonkunst*](https://archive.org/details/VomMusikalischSchnen1tea1854). Leipzig: Rudolph Weigel. English: *On the Musically Beautiful*, tr. Geoffrey Payzant. Indianapolis: Hackett, 1986.
+- <span id="hanslick-1854"></span>**[Hanslick, Eduard](/positioning/persons/h/hanslick/)** (1854). [*Vom Musikalisch-Schönen: Ein Beitrag zur Revision der Ästhetik der Tonkunst*](https://archive.org/details/VomMusikalischSchnen1tea1854). Leipzig: Rudolph Weigel. [Digital edition of all ten printings](https://hanslick.acdh.oeaw.ac.at/t__VMS_Auflage_01_1854.html). English: *On the Musically Beautiful*, tr. Geoffrey Payzant. Indianapolis: Hackett, 1986; earlier as [*The Beautiful in Music*](https://archive.org/details/beautifulinmusic00hansiala), tr. Gustav Cohen, 1891.
 - <span id="kivy-1980"></span>**[Kivy, Peter](https://en.wikipedia.org/wiki/Peter_Kivy)** (1980). [*The Corded Shell: Reflections on Musical Expression*](https://archive.org/details/cordedshellrefle0000kivy). Princeton: Princeton University Press.
 - <span id="kivy-1990"></span>**[Kivy, Peter](https://en.wikipedia.org/wiki/Peter_Kivy)** (1990). [*Music Alone: Philosophical Reflections on the Purely Musical Experience*](https://archive.org/details/musicalonephilos00kivy). Ithaca, NY: Cornell University Press.
 - <span id="langer-1942"></span>**[Langer, Susanne K.](/positioning/persons/l/langer/)** (1942). [*Philosophy in a New Key: A Study in the Symbolism of Reason, Rite, and Art*](https://archive.org/details/philosophyinnewk0000susa_o2s9). Cambridge, MA: Harvard University Press.
