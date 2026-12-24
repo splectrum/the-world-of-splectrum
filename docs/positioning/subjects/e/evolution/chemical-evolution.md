@@ -13,7 +13,7 @@ description: "Chemical evolution before life: the Oparin-Haldane soup, Miller-Ur
 
 ## The soup
 
-In the 1920s [Alexander Oparin](#oparin-1924) (1924) and [J. B. S. Haldane](#haldane-1929) (1929), separately, proposed that life arose from organic compounds that formed without life under an atmosphere without oxygen and gathered in the early oceans, which Haldane called a "hot dilute soup". In Oparin's account they came from hydrocarbons that carbides and steam had produced; in Haldane's, from the action of ultraviolet light. In 1953 [Stanley Miller](#miller-1953), working with Harold Urey, passed electric sparks through a mixture of gases standing in for that atmosphere and obtained amino acids, and the synthesis of life's building blocks became an experimental programme.
+In the 1920s [Alexander Oparin](#oparin-1924) (1924) and [J. B. S. Haldane](#haldane-1929) (1929), separately, proposed that life arose from organic compounds that formed without life and gathered in the early oceans, which Haldane called a "hot dilute soup". Haldane, and Oparin in his later book, took the early air to have little or no free oxygen ([Lazcano](#lazcano-2010)). In Oparin's account the compounds came from hydrocarbons that carbides and steam had produced; in Haldane's, from the action of ultraviolet light. In 1953 [Stanley Miller](#miller-1953), working with Harold Urey, passed electric sparks through a mixture of gases standing in for that atmosphere and obtained amino acids, and the synthesis of life's building blocks became an experimental programme.
 
 ## Calvin's four evolutions
 
@@ -33,6 +33,7 @@ Chemical evolution also meets physics. The far-from-equilibrium thermodynamics o
 - <span id="calvin-1969"></span>**[Calvin, Melvin](https://en.wikipedia.org/wiki/Melvin_Calvin)** (1969). *Chemical Evolution: Molecular Evolution towards the Origin of Living Systems on the Earth and Elsewhere*. New York: Oxford University Press.
 - <span id="eigen-1971"></span>**[Eigen, Manfred](/positioning/persons/e/eigen/)** (1971). [Selforganization of matter and the evolution of biological macromolecules](https://doi.org/10.1007/BF00623322). *Die Naturwissenschaften* 58(10): 465–523.
 - <span id="haldane-1929"></span>**[Haldane, J. B. S.](/positioning/persons/h/haldane/)** (1929). [The origin of life](https://www.uv.es/~orilife/textos/Haldane.pdf). *The Rationalist Annual* 148: 3–10.
+- <span id="lazcano-2010"></span>**[Lazcano, Antonio](https://en.wikipedia.org/wiki/Antonio_Lazcano)** (2010). [Historical development of origins research](https://doi.org/10.1101/cshperspect.a002089). *Cold Spring Harbor Perspectives in Biology* 2(11): a002089. Open copy: [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC2964185/).
 - <span id="miller-1953"></span>**[Miller, Stanley L.](https://en.wikipedia.org/wiki/Stanley_Miller)** (1953). [A production of amino acids under possible primitive earth conditions](https://doi.org/10.1126/science.117.3046.528). *Science* 117(3046): 528–529.
 - <span id="oparin-1924"></span>**[Oparin, A. I.](/positioning/persons/o/oparin/)** (1924). *Proiskhozhdenie zhizni*. Moscow: Moskovskii Rabochii. English: "The origin of life", tr. Ann Synge, in [J. D. Bernal](https://en.wikipedia.org/wiki/J._D._Bernal), [*The Origin of Life*](https://archive.org/details/originoflife00bern). Cleveland: World Publishing, 1967.
 

@@ -171,6 +171,14 @@ What the reports agree on:
 - **Person page Eigen** and the persons index: "biophysical chemist" in the index is now "physical chemist", as on the page.
 - **Batch 26, not opened**: Buber's books, Eigen (1971, 1977–79) and Maynard Smith (1979), Feynman's papers, Harman's own works, Hockett's books, several of Zurek's early papers; the last edits after the second checks were not checked again. Harman on Hitler is told from memory of the 1975 article and from Lomasky's use of it, not opened.
 
+**From batch 27 (older person pages, 2026-12-24).**
+
+- **Chemical evolution**: gave Oparin's account of 1924 an early air without oxygen; by Lazcano that came with the later book. The page is corrected.
+- **MacArthur**: the doctorate with Hutchinson is 1957 on the person page and 1958 in Slack's dictionary entry; left as it is.
+- **The log and the record**: gives the principle of the two machines to Kreps's book of 2014; it stands in the essay of 2013. Left as it is.
+- **Longino**: "Doing science as a feminist" still gives no answer of hers; it needs a sentence from the 1987 paper, which was not open.
+- **Batch 27, not opened**: Hoffmeyer's books, Hutchinson's papers of 1957, 1959 and 1961, Price's own papers, Neurath's papers of 1913 to 1934, Geyl's *Debates with Historians*, Toynbee's *Study*, Turchin's books, Zhao's review, Longino's books; the last edits after the second checks were not checked again.
+
 ## Lessons of batch 1 for the next batches
 
 - Keep "he held", "he argued" where the page shows the point is disputed; the year in brackets is not enough.

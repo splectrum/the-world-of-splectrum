@@ -1,16 +1,4 @@
 # Older person pages still to rework, most linked first (page, number of linking pages, counted 2026-12-24). A finished page leaves this list.
-h/hoffmeyer 4
-h/hutchinson 4
-h/hutton 4
-k/kleppmann 4
-k/kreps 4
-l/longino 4
-n/neurath 4
-o/oparin 4
-p/price 4
-s/schleicher 4
-t/toynbee 4
-t/turchin 4
 v/vlassopoulos 4
 w/white-l 4
 b/baumgarten 3

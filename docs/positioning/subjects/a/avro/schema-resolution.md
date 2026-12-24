@@ -11,7 +11,7 @@ description: "Avro schema resolution: reconciling writer and reader schemas by n
 
 Schema resolution is what makes Avro distinctive. Data is always written with one schema — the **writer's schema** — and read with another — the **reader's schema**. When the two differ, Avro reconciles them at read time according to a fixed set of rules. The two schemas are often the same, but they need not be, and the gap between them is exactly where schema evolution happens.
 
-This is the mechanism [Martin Kleppmann](#kleppmann-2012) treats most clearly, in [Schema evolution in Avro, Protocol Buffers and Thrift](#kleppmann-2012) and in [*Designing Data-Intensive Applications*](#kleppmann-2017) (Ch. 4); this page gives the shape and the [specification](#avro-spec) gives the exhaustive rules.
+This is the mechanism [Martin Kleppmann](#kleppmann-2012) treats most clearly, in [Schema evolution in Avro, Protocol Buffers and Thrift](#kleppmann-2012) and in [*Designing Data-Intensive Applications*](#kleppmann-2017) (first edition, ch. 4); this page gives the shape and the [specification](#avro-spec) gives the exhaustive rules.
 
 ## Matching by name
 

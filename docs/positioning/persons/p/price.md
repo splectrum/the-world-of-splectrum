@@ -1,68 +1,65 @@
 ---
 layout: default
-lastmod: 2026-05-28
+lastmod: 2026-12-24
 title: "George Price (1922–1975)"
-description: "American-British theoretical biologist: the Price equation and the covariance form of natural selection, and evolutionary game theory with Maynard Smith."
-summary: 'A chemist turned theoretical biologist who, in a few years at University College London, derived the Price equation, the covariance formulation of selection behind multilevel selection theory, and with John Maynard Smith introduced the evolutionarily stable strategy, the foundation of evolutionary game theory.'
+description: "George Price, the American scientist behind the Price equation, which splits evolutionary change into selection and transmission."
+summary: 'George Price was the American chemist who came to biology in his forties and, in London, found a general equation for evolutionary change. The *Price equation* splits the change in a trait into what selection does and what happens in passing it on. It holds by definition for any population. With it he showed how selection can act at several levels, and he helped bring game theory into biology with the *evolutionarily stable strategy*.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Price
 
 # George Price (1922–1975)
 
-George Price, the theoretical biologist of the Price equation, was born on 16 October 1922 in New York City. His father was an electrician. He was educated at Stuyvesant High School and the University of Chicago (BS in chemistry, 1943; PhD in chemistry, 1946). He worked on the Manhattan Project at Argonne National Laboratory during the war. After the war, he held positions in chemistry, science journalism, and computing — including work at IBM on early computer-aided design and on medical research at the University of Minnesota.
+{% include person-summary.html %}
 
-Price had no connection to evolutionary biology until 1967, when — living in London on savings, having left the United States after a thyroid operation and a period of personal crisis — he read [Hamilton](#hamilton-1964)'s 1964 papers on inclusive fitness and became convinced that he could contribute to the mathematics of selection. He walked into the Galton Laboratory at University College London and began working on what became the Price equation. [Cedric Smith](https://en.wikipedia.org/wiki/Cedric_Smith_(statistician)), head of the Galton Laboratory, recognised the quality of Price's work and gave him an honorary appointment.
-
-The productive period was approximately 1968–73. During this time Price derived the equation, collaborated with [John Maynard Smith](/positioning/persons/m/maynard-smith/) on the ESS concept, corresponded extensively with Hamilton (who later described Price as having "the most remarkable mind" he had encountered), and extended his equation to selection within and between groups. The influence ran both ways: Price's covariance formulation gave Hamilton a far more general derivation of his own kin-selection result than the 1964 papers had provided, and Hamilton adopted the Price equation to re-derive and extend inclusive fitness theory. That Hamilton — who had produced the foundational result — found Price's framework superior to his own is much of why he rated Price so highly.
-
-In 1970, Price underwent a religious conversion — to a fervent Christianity — that increasingly dominated his life. He gave away his possessions, devoted himself to helping homeless people in London, and deteriorated financially and physically. He died by suicide on 6 January 1975, in a squat in Euston. The intellectual-biographical arc — that the man who produced the formal mathematics of the evolution of altruism then turned to living a radically self-emptying altruism — has been a persistent theme in the literature on Price. [Oren Harman](#harman-2010)'s biography *The Price of Altruism* (2010) develops the arc in detail.
+[Price](https://en.wikipedia.org/wiki/George_R._Price) was born in New York in 1922, took a doctorate in chemistry at Chicago in 1946 and worked there for the Manhattan Project ([Steven Frank](#frank-1995)). He moved to London in 1967 and took up questions of evolution on his own, with an office at University College London from 1968. Converted to Christianity, he gave what he had to homeless people. He died by suicide in January 1975 ([Oren Harman](#harman-2020)).
 
 ---
 
-## The Price equation
+## The equation
 
-The covariance approach to selection was not entirely without precedent: [Alan Robertson](#robertson-1966)'s 1966 "secondary theorem of natural selection" had expressed the response to selection as the covariance between breeding value and fitness. Price's equation generalises Robertson's result — it applies to any trait, any fitness measure, any population structure — and does so in a framework that makes the multilevel partition natural. Robertson's theorem is a special case; the Price equation is the general identity.
+**The Price equation** splits the change in the average of a trait into two parts. *Selection*: those with more of the trait may leave more offspring. *Transmission*: offspring may differ from their parents. In symbols: w̄Δz̄ = Cov(w, z) + E(wΔz), with *z* the trait, *w* the number of offspring, a bar for the average and Δ for the change ([1970](#price-1970); [Samir Okasha and Jun Otsuka](#okasha-2020)). Alan Robertson and others had the first part before him ([Frank](#frank-1995)).
 
-The equation, published in ["Selection and Covariance"](#price-1970) (*Nature*, 1970), reads:
+**True by definition.** It is not a model of how things work. It follows from the definitions of its terms and holds for any population ([Andy Gardner](#gardner-2020)).
 
-Δz̄ = Cov(w, z) / w̄
+**Multilevel selection** is selection between groups and within them at the same time. Written for groups, the first part of the equation is selection between them, and the second can be split again to show selection within them ([1972a](#price-1972a); [Okasha and Otsuka](#okasha-2020)); The debate over group selection is told under [D. S. Wilson](/positioning/persons/w/wilson-ds/).
 
-where Δz̄ is the change in the population mean of a trait z, w is individual fitness, and w̄ is mean fitness. The equation states that the change in the mean value of a trait under selection is proportional to the covariance between the trait and fitness: traits positively correlated with fitness increase; traits negatively correlated with fitness decrease.
-
-**Generality.** The equation is not a model — it does not assume any particular genetics, any particular population structure, or any particular mechanism. It is a mathematical identity that holds for any population in which entities vary in a trait and in their contribution to the next generation. Its scope extends beyond biology: any selection process (including cultural selection, economic competition, or the differential adoption of scientific theories) can be described by the Price equation.
-
-**Multilevel selection.** The Price equation can be expanded to partition selection into within-group and between-group components. [D. S. Wilson](/positioning/persons/w/wilson-ds/)'s first model, of 1975, does not use it; later work on multilevel selection does. If groups vary in the frequency of a trait, and groups with more of the trait contribute more to the next generation, then between-group selection favours the trait — even if within-group selection opposes it. The outcome depends on the relative magnitudes of the two components. The Price equation makes this partition exact and provides the framework within which the group-selection debate can be stated with mathematical precision. The multilevel partition depends on how groups are defined. Different groupings produce different partitions.
-
-**The full Price equation** (1972). Price's second paper, ["Extension of Covariance Selection Mathematics"](#price-1972a) (*Annals of Human Genetics*), extended the equation to include a transmission term — changes in trait value between parent and offspring that are not due to selection (mutation, developmental noise, cultural transmission). The full equation separates selection (covariance between trait and fitness) from transmission (expected change in trait conditional on ancestry). The extension made the equation applicable to any heritable variation, including cultural and epigenetic variation. ["Fisher's 'Fundamental Theorem' Made Clear"](#price-1972b) (1972) is a clarification of Fisher's theorem using the Price equation.
+**Kinship as covariance.** With the equation [Hamilton](/positioning/persons/h/hamilton/) derived his rule of kin selection anew: what counts is that helper and helped tend to carry the same genes. The tendency can also be negative, and then *spite*, costly harm to another, can evolve, he argued, as Price also saw ([Hamilton](#hamilton-1970); [Frank](#frank-1995)).
 
 ---
 
-## Evolutionary game theory
+## Selection in general
 
-Price's collaboration with Maynard Smith produced the concept of the evolutionarily stable strategy (ESS) — a strategy that, if adopted by most members of a population, cannot be invaded by a rare mutant playing a different strategy. Maynard Smith first wrote about it in an essay of 1972. The two published it in ["The Logic of Animal Conflict"](#maynard-smith-1973) (*Nature*, 1973), and it became the foundation of evolutionary game theory.
+**A general theory of selection.** Picking things out of a set, and natural selection, where the offspring are new things, are for him cases of one idea. He hoped for a mathematical theory of every kind of selection, as [Shannon](/positioning/persons/s/shannon/) had given one of communication ([1995](#price-1995); [Frank](#frank-1995)). In this wide sense there can be selection without copying, as [Chrisantha Fernando and others](#fernando-2012) say of the groups of nerve cells in [Gerald Edelman](/positioning/persons/e/edelman/)'s theory.
 
-The collaboration was productive but the credit distribution has been discussed. Maynard Smith developed the ESS concept further in his 1982 book [*Evolution and the Theory of Games*](#maynard-smith-1982); Price's contributions to the foundational work are acknowledged in the 1973 paper but were overshadowed by Maynard Smith's subsequent programme. Hamilton, who knew both men's contributions intimately, argued that Price's mathematical contribution was underrecognised.
+**Fisher's theorem.** [Fisher](/positioning/persons/f/fisher/)'s "fundamental theorem" says that fitness rises at a rate equal to its genetic variance, and was read as saying that average fitness always rises. Price argued that it speaks only of the part of the change due to selection, with the surroundings held constant, and that so read it is exact ([1972b](#price-1972b); [Frank](#frank-1995)).
+
+**An evolutionarily stable strategy** is one against which, once nearly all follow it, no rare other can spread. With it one can explain why animals fight with restraint: holding back can pay the animal itself, given what the others do. Price's unpublished paper on antlers gave [Maynard Smith](/positioning/persons/m/maynard-smith/) the idea, and they published it together ([1973](#maynard-smith-1973); [Frank](#frank-1995)).
 
 ---
 
-## Where Price stops
+## Criticism
 
-The Price equation is a mathematical identity, not a causal model. It tells you that the change in a trait is the covariance between the trait and fitness, but it does not tell you *why* the covariance exists — what causal mechanism produces the correlation between trait value and reproductive success. The equation describes the bookkeeping of selection without specifying the ecology, the genetics, or the developmental biology that makes selection happen. Whether the Price equation is the deepest statement about selection or a tautology dressed in mathematics is debated: [Steven Frank](https://en.wikipedia.org/wiki/Steven_A._Frank) has defended its causal content; [Samir Okasha](#okasha-2006)'s *Evolution and the Levels of Selection* (2006) treats it as the right formal framework for the levels-of-selection debate while acknowledging the bookkeeping concern.
+**It says nothing new.** It is true of any change whatever, so it predicts nothing and may give an illusion of understanding, [Matthijs van Veelen](#van-veelen-2020) argues. [Andy Gardner](#gardner-2020), answering an earlier form of the objection, holds that its use is to say what selection is.
+
+**Its terms are not causes.** Selection and transmission stand for separate causes only if one assumes a model of the causes, [Okasha and Otsuka](#okasha-2020) argue.
 
 ---
 
 ## References
 
-- <span id="hamilton-1964"></span>**[Hamilton, W. D.](/positioning/persons/h/hamilton/)** (1964). The genetical evolution of social behaviour, [I](https://doi.org/10.1016/0022-5193%2864%2990038-4) and [II](https://doi.org/10.1016/0022-5193%2864%2990039-6). *Journal of Theoretical Biology* 7(1): 1–16, 17–52.
-- <span id="harman-2010"></span>**[Harman, Oren](https://en.wikipedia.org/wiki/Oren_Harman)** (2010). *The Price of Altruism*. New York: W. W. Norton.
+- <span id="fernando-2012"></span>**Fernando, Chrisantha**, [Eörs Szathmáry](https://en.wikipedia.org/wiki/E%C3%B6rs_Szathm%C3%A1ry) and Phil Husbands (2012). [Selectionist and evolutionary approaches to brain function: a critical appraisal](https://doi.org/10.3389/fncom.2012.00024). *Frontiers in Computational Neuroscience* 6: 24.
+- <span id="frank-1995"></span>**Frank, Steven A.** (1995). [George Price's contributions to evolutionary genetics](https://doi.org/10.1006/jtbi.1995.0148). *Journal of Theoretical Biology* 175(3): 373–388. [Author's copy](https://stevefrank.org/reprints-pdf/95JTB-Price.pdf).
+- <span id="gardner-2020"></span>**Gardner, Andy** (2020). [Price's equation made clear](https://doi.org/10.1098/rstb.2019.0361). *Philosophical Transactions of the Royal Society B* 375(1797): 20190361.
+- <span id="hamilton-1970"></span>**[Hamilton, W. D.](/positioning/persons/h/hamilton/)** (1970). [Selfish and spiteful behaviour in an evolutionary model](https://doi.org/10.1038/2281218a0). *Nature* 228(5277): 1218–1220.
+- <span id="harman-2020"></span>**[Harman, Oren](https://en.wikipedia.org/wiki/Oren_Harman)** (2020). [When science mirrors life: on the origins of the Price equation](https://doi.org/10.1098/rstb.2019.0352). *Philosophical Transactions of the Royal Society B* 375(1797): 20190352.
 - <span id="maynard-smith-1973"></span>**[Maynard Smith, John](/positioning/persons/m/maynard-smith/)** and George R. Price (1973). [The logic of animal conflict](https://doi.org/10.1038/246015a0). *Nature* 246(5427): 15–18.
-- <span id="maynard-smith-1982"></span>**[Maynard Smith, John](/positioning/persons/m/maynard-smith/)** (1982). [*Evolution and the Theory of Games*](https://doi.org/10.1017/CBO9780511806292). Cambridge: Cambridge University Press.
-- <span id="okasha-2006"></span>**[Okasha, Samir](https://en.wikipedia.org/wiki/Samir_Okasha)** (2006). [*Evolution and the Levels of Selection*](https://doi.org/10.1093/acprof:oso/9780199267972.001.0001). Oxford: Oxford University Press.
+- <span id="okasha-2020"></span>**[Okasha, Samir](https://en.wikipedia.org/wiki/Samir_Okasha)** and Jun Otsuka (2020). [The Price equation and the causal analysis of evolutionary change](https://doi.org/10.1098/rstb.2019.0365). *Philosophical Transactions of the Royal Society B* 375(1797): 20190365.
 - <span id="price-1970"></span>**Price, George R.** (1970). [Selection and covariance](https://doi.org/10.1038/227520a0). *Nature* 227(5257): 520–521.
-- <span id="price-1972a"></span>**Price, George R.** (1972). [Extension of covariance selection mathematics](https://doi.org/10.1111/j.1469-1809.1957.tb01874.x). *Annals of Human Genetics* 35(4): 485–490.
-- <span id="price-1972b"></span>**Price, George R.** (1972). [Fisher's 'fundamental theorem' made clear](https://doi.org/10.1111/j.1469-1809.1972.tb00764.x). *Annals of Human Genetics* 36(2): 129–140.
-- <span id="robertson-1966"></span>**[Robertson, Alan](https://en.wikipedia.org/wiki/Alan_Robertson_(geneticist))** (1966). [A mathematical model of the culling process in dairy cattle](https://doi.org/10.1017/S0003356100037752). *Animal Production* 8(1): 95–108.
+- <span id="price-1972a"></span>**Price, George R.** (1972a). [Extension of covariance selection mathematics](https://doi.org/10.1111/j.1469-1809.1957.tb01874.x). *Annals of Human Genetics* 35(4): 485–490.
+- <span id="price-1972b"></span>**Price, George R.** (1972b). [Fisher's 'fundamental theorem' made clear](https://doi.org/10.1111/j.1469-1809.1972.tb00764.x). *Annals of Human Genetics* 36(2): 129–140.
+- <span id="price-1995"></span>**Price, George R.** (1995). [The nature of selection](https://doi.org/10.1006/jtbi.1995.0149). *Journal of Theoretical Biology* 175(3): 389–396. Written about 1971.
+- <span id="van-veelen-2020"></span>**van Veelen, Matthijs** (2020). [The problem with the Price equation](https://doi.org/10.1098/rstb.2019.0355). *Philosophical Transactions of the Royal Society B* 375(1797): 20190355.
 
 ---
 

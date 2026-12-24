@@ -1,75 +1,88 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-24
 title: "Helen Longino (1944–)"
-description: "Helen Longino, philosopher of science: contextual empiricism, objectivity as transformative criticism within a community, tempered equality, pluralism."
-summary: 'A philosopher of science at Stanford. *Science as Social Knowledge* (1990) set out contextual empiricism: evidence bears on a hypothesis only in the light of background assumptions, and a method is objective to the degree that it permits transformative criticism within a community. Known also for the four criteria of that criticism, *The Fate of Knowledge*, and scientific pluralism.'
+description: "Helen Longino, American philosopher of science: background assumptions, values in science, objectivity through criticism."
+summary: 'Helen Longino is the American philosopher of science known for *contextual empiricism*: data count as evidence only in the light of background assumptions, she argues, and values can enter with them. Science can still be objective, on her account, because others can criticise what one person does not see; objectivity thus belongs to a community and comes in degrees. She holds that knowing is itself social, and that for some things several accounts will stay, which need not fit together.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Longino
 
 # Helen Longino (1944–)
 
-[Helen Longino](https://philosophy.stanford.edu/people/helen-longino), the philosopher of science of [*Science as Social Knowledge*](#longino-1990) (1990), was born in 1944 ([Library of Congress](#loc-longino)). She took a BA at Barnard College in 1966, an MA at the University of Sussex in 1967 and her doctorate in philosophy at Johns Hopkins University in 1973. She taught, as the [American Philosophical Association](#apa-2020) lists it, at the University of California, San Diego, Mills College, Rice University and the University of Minnesota, and then at [Stanford](#stanford-longino), which names her Clarence Irving Lewis Professor of Philosophy, Emerita. Her [Stanford profile](#stanford-profiles-longino) records the degrees and the offices: President of the Philosophy of Science Association in 2013–2014, election to the American Academy of Arts and Sciences in 2016, the Association's Hempel Award in 2022. She was elected a Fellow of the [American Association for the Advancement of Science](#aaas-2018) in 2018 and was named in 2020 to give the American Philosophical Association's Romanell Lecture for 2021.
+{% include person-summary.html %}
+
+[Longino](https://philosophy.stanford.edu/people/helen-longino) was born in 1944. She studied at Barnard College and the University of Sussex and took her doctorate at Johns Hopkins University in 1973 ([Stanford Profiles](#stanford-profiles-longino)). She taught at several American universities, among them Stanford, where she is professor emerita. She was president of the Philosophy of Science Association in 2013 and 2014.
 
 ---
 
 ## Evidence and values
 
-**Background assumptions.** Longino's paper of [1979](#longino-1979) has as its subject "the dependence of evidential relations on background beliefs and assumptions": "what is identifiable as the same state of affairs can be taken as evidence for conflicting hypotheses". In the [1990](#longino-1990) book a state of affairs counts as evidence for a hypothesis "in light of background assumptions one accepts", and the position gets its name: "I call this view of scientific knowledge contextual empiricism". In the *Stanford Encyclopedia* entry she wrote on the field, she describes her starting point, in the third person, as "a version of the underdetermination argument: the semantic gap between statements describing data and statements expressing hypotheses or theories to be confirmed or disconfirmed by that data" ([2025](#longino-2025)).
+**Background assumptions.** The same facts, she argues, can count as evidence for different hypotheses, depending on what one already assumes. Between data and theory, on her account, there is a gap, which assumptions fill ([1979](#longino-1979); [2025](#longino-2025)).
 
-**Constitutive and contextual values.** "It is, of course, nonsense to assert the value-freedom of natural science", the [1990](#longino-1990) book says. It tells two kinds of value apart: *constitutive values*, which come from an understanding of the goals of science, and *contextual values*, so called "to indicate that they belong to the social and cultural" surroundings in which science is done. Later she questioned the line itself. [Julian Reiss and Jan Sprenger](#reiss-2020) report that she "has argued that traditional cognitive values such as consistency, simplicity, breadth of scope and fruitfulness are not purely cognitive or epistemic after all, and that their use imports political and social values into contexts of scientific judgment" ([1996](#longino-1996)), an argument that "casts the very distinction between cognitive and contextual values into doubt". Other feminist empiricists differ on how values are judged: [Sharon Crasnow](#crasnow-2025) names Anderson, Clough and Nelson, "all of whom, unlike Longino, argue that values should answer to empirical evidence". [Christopher ChoGlueck and Elisabeth Lloyd](#choglueck-2023) (2023), defending contextual empiricism against its critics, write that "many of these criticisms are based on mischaracterizations of Longino's position, overstatements of certain claims, and false dichotomies"; on their reading values are "heuristic tools to build models whose use can be validated or invalidated by communities".
+**Contextual empiricism** is her name for this view: knowledge rests on experience, but what experience is evidence for depends on assumptions, and values can come in with them ([*Science as Social Knowledge*](#longino-1990), 1990).
 
----
+**Constitutive and contextual values.** *Constitutive* values come from the aims of science itself, *contextual* values from the society around it. It is, she wrote, "nonsense to assert the value-freedom of natural science" ([1990](#longino-1990)).
 
-## Objectivity as a social achievement
-
-**Transformative criticism.** Where background assumptions decide what counts as evidence, Longino writes in her entry, "the only check against the arbitrary dominance of subjective (metaphysical, political, aesthetic) preference in such cases is critical interaction among the members of the scientific community or among members of different communities" ([2025](#longino-2025)). The [1990](#longino-1990) book makes this the measure: a method of inquiry is "objective to the degree that it permits transformative criticism". It gives four criteria for a community's critical discourse: "recognized avenues for the criticism of evidence, of methods" and of assumptions and reasoning; "(2) there must exist shared standards that critics can invoke; (3) the community as a whole must be responsive to such criticism; (4) intellectual authority must be shared equally among qualified practitioners". The fourth she calls "This Habermasian criterion", after [Habermas](/positioning/persons/h/habermas/). [Reiss and Sprenger](#reiss-2020) set her beside [Popper](/positioning/persons/p/popper/), for whom the objectivity of scientific statements lies in their being tested intersubjectively, "but unlike Popper, she conceives scientific knowledge essentially as a social product". [Daniel Hicks](#hicks-2011) (2011) takes up a critique he calls "especially compelling": "far from vindicating or privileging the work of feminist scientists, Longino's account actually requires the active cultivation of anti-feminist and misogynist scientists to balance out the possibility of feminist bias. I call this objection the Nazi problem".
-
-**Tempered equality.** [*The Fate of Knowledge*](#longino-2002) (2002), which received the Robert K. Merton Professional Award, as the [American Philosophical Association](#apa-2020) reports, has a chapter on "Disassembling the Rational-Social Dichotomy". In her entry's words, "the cognitive processes of science, such as observation and reasoning, are themselves social processes" ([2025](#longino-2025)). The four criteria return as norms: venues for criticism, uptake of criticism, public standards, and "tempered equality of intellectual authority". She calls the last "perhaps the most controversial of her proposed norms" and explains it: "any perspective has a prima facie capacity to contribute to the critical interactions of a community, though equal standing can be lost owing to failure to engage or to respond to criticism". The book also renames the view: "A more accurate, if more cumbersome, label might be 'critical contextual empiricism'". Among objections [Reiss and Sprenger](#reiss-2020) list against [Sandra Harding](https://en.wikipedia.org/wiki/Sandra_Harding), one echoes the 1990 criterion: "To whom does the condition of equally shared intellectual authority apply?" Their conclusion names her view among the candidates: "Perhaps it is the fact that many voices are heard, equally respected and subjected to accepted standards, as Longino defends".
-
-**Kitcher.** In her entry Longino sorts the philosophers who answered the sociologists of science into isolationists, "reconciliationists" and "integrationists", herself among the last ([2025](#longino-2025)). [Kitcher](/positioning/persons/k/kitcher/)'s [*The Advancement of Science*](#kitcher-1993) (1993) is for her "The most elaborate reconciliationist position"; with its External Standard he "joins Goldman, Haack, and Laudan in the view that it is possible to articulate a priori conditions of rationality or of epistemic warrant that operate independently of, or, perhaps one might say, orthogonally to, the social relations of science". Kitcher, reviewing *The Fate of Knowledge*, found her positive account "interesting and fruitful, although her favorite version of pluralism seems unclear and unmotivated" ([2002](#kitcher-2002): 549). Her reply: "The views Kitcher and I defend in our new books are closer to one another than either of us might have anticipated on the basis of our previously published work"; yet "Kitcher represents some of my views as more closely aligned with his than I recognize. Others are dismissed as incoherent, unmotivated, or just plain wrong" ([2002](#longino-2002c): 573). His review also argues that her "attempt to distinguish her own views from earlier ventures in social epistemology suffers from obsession with an allegedly pervasive Rational-Social dichotomy" (549).
-
-**Goldman.** Her entry counts Alvin Goldman among the isolationists, for whom "sociality is understood as a matter of the aggregation of individuals, not their interactions" ([2025](#longino-2025)), and her paper of [2022](#longino-2022) widens the charge: "A thin conception of the social pervades much philosophical writing in social epistemology. A thicker form of sociality is to be found in scientific practice". [Goldman](#goldman-1999), in *Knowledge in a Social World* (1999), had read her criteria, "which contain some Habermasian overtones", in the terms of his own approach: "So although Longino does not say so, the ultimate rationale for her favored social practices seems to be veritistic in character".
+**Simplicity is not neutral.** Later she questioned the line between the two kinds of value. Consistency, simplicity and breadth pass for purely scientific standards, but using them, she argued, brings in political values ([1996](#longino-1996); [Julian Reiss and Jan Sprenger](#reiss-2020)).
 
 ---
 
-## Plural sciences
+## Objectivity
 
-**Pluralism.** With Stephen Kellert and C. Kenneth Waters, Longino edited [*Scientific Pluralism*](#kellert-2006) (2006). In her entry's words the three "advance a pluralism that sees multiplicity not only among but within levels of analysis. Furthermore they see no reason to require that the multiple accounts be compatible" ([2025](#longino-2025)). [*Studying Human Behavior*](#longino-2013) (2013) surveys the sciences of aggression and sexuality, and concludes, as [Angela Potochnik](#potochnik-2013) reports it, that "each approach provides partial understanding, but the approaches resist integration and indeed are incommensurable with one another". Potochnik sees "a tension between Longino's pluralism, with its commitment to multiple, incommensurable approaches, and her suggestion that there should be much more uptake of research findings across approaches". Pluralism across the fields is told under [pluralism](/positioning/subjects/p/pluralism/).
+**Transformative criticism.** No one is free of bias, she grants, but others can criticise. Objectivity, for her, therefore belongs to a community, not to a single person, and comes in degrees: a method is objective "to the degree that it permits transformative criticism", that is, lets criticism change what is believed ([1990](#longino-1990); [Elizabeth Anderson](#anderson-2024)).
 
-**Doing science as a feminist.** The [1990](#longino-1990) book comes at the idea of a feminist science "through that of doing science as a feminist"; part of its ninth chapter is drawn from the paper ["Can there be a feminist science?"](#longino-1987) (1987). Standpoint theory Longino does not follow: she "argues that standpoint theory cannot provide a noncircular basis for deciding which standpoints have epistemic privilege", [Elizabeth Anderson](#anderson-2024) reports of a paper of 1993.
+**Four conditions.** A community makes such criticism possible, she argues, if it has places for criticism, takes criticism up, has public standards and grants *tempered equality* of intellectual authority: every view can at first have its say, though one who will not answer criticism can lose that standing ([*The Fate of Knowledge*](#longino-2002), 2002; [2025](#longino-2025)).
+
+**Knowing is social.** Observing and reasoning are themselves social, she holds; being rational and being social are not opposites ([2002](#longino-2002)).
+
+**Social epistemology is not social enough.** Much of it, such as Alvin Goldman's, adds up individuals, she objects, and has too thin an idea of what happens between them ([2022](#longino-2022); [2025](#longino-2025)).
+
+**Against Kitcher.** [Kitcher](/positioning/persons/k/kitcher/), she argues, judges reasons by a standard that stands apart from how scientists work together; for her the two belong together ([2025](#longino-2025)).
+
+**Credit and cheating.** [Hull](/positioning/persons/h/hull/) held that the wish for credit keeps scientists honest ([1988](#hull-1988)). Only where cheating is likely to be found out, she replied ([2025](#longino-2025)).
+
+---
+
+## Feminism and plural sciences
+
+**Doing science as a feminist.** She asks not what a feminist science would be, but what it is to do science as a feminist ([1987](#longino-1987); [1990](#longino-1990)).
+
+**Against standpoint theory.** Standpoint theory holds that those lower in society can see what those above do not. It cannot say, without arguing in a circle, which standpoint knows better, she argued ([Anderson](#anderson-2024)).
+
+**[Pluralism](/positioning/subjects/p/pluralism/).** For some things, she holds, several accounts will stay, and they need not fit together ([with Kellert and Waters](#kellert-2006), 2006). In research on aggression and sexuality each approach, she concluded, gives a part, but they cannot be joined into one or measured against one another ([2013](#longino-2013); [Angela Potochnik](#potochnik-2013)).
+
+---
+
+## Criticism
+
+**Sexists would have to be cultivated.** To balance a possible feminist bias, her account would require science to foster anti-feminist scientists as well, some feminist philosophers have objected. [Daniel Hicks](#hicks-2011), who calls this the *Nazi problem*, finds one answer to it, which appeals to good faith, just as objectionable.
+
+**Separate accounts cannot help each other.** If approaches cannot be compared, how can they learn more from one another? [Potochnik](#potochnik-2013) asked.
+
+**Values should answer to evidence**, other feminist empiricists hold ([Sharon Crasnow](#crasnow-2025)). On Longino's account they can, [Christopher ChoGlueck and Elisabeth Lloyd](#choglueck-2023) reply.
 
 ---
 
 ## References
 
-- <span id="aaas-2018"></span>**American Association for the Advancement of Science** (2018). [AAAS honors accomplished scientists as 2018 elected fellows](https://www.aaas.org/news/aaas-honors-accomplished-scientists-2018-elected-fellows). News release, 27 November 2018.
-- <span id="apa-2020"></span>**American Philosophical Association** (2020). [Helen Longino to give the 2021 Romanell Lecture on philosophical naturalism](https://blog.apaonline.org/2020/06/01/helen-longino-to-give-the-2021-romanell-lecture-on-philosophical-naturalism/). *Blog of the APA*, 1 June 2020.
 - <span id="anderson-2024"></span>**Anderson, Elizabeth** (2024). [Feminist epistemology and philosophy of science](https://plato.stanford.edu/entries/feminism-epistemology/). *Stanford Encyclopedia of Philosophy* (first published 9 August 2000; substantive revision 1 August 2024).
-- <span id="choglueck-2023"></span>**ChoGlueck, Christopher** and [Elisabeth A. Lloyd](https://en.wikipedia.org/wiki/Elisabeth_Lloyd) (2023). [Values as heuristics: a contextual empiricist account of assessing values scientifically](https://doi.org/10.1007/s11229-023-04198-z). *Synthese* 201(6): 220. Quoted from the abstract.
+- <span id="choglueck-2023"></span>**ChoGlueck, Christopher** and [Elisabeth A. Lloyd](https://en.wikipedia.org/wiki/Elisabeth_Lloyd) (2023). [Values as heuristics: a contextual empiricist account of assessing values scientifically](https://doi.org/10.1007/s11229-023-04198-z). *Synthese* 201(6): 220.
 - <span id="crasnow-2025"></span>**Crasnow, Sharon** (2025). [Feminist perspectives on science](https://plato.stanford.edu/entries/feminist-science/). *Stanford Encyclopedia of Philosophy* (first published 23 December 2009; substantive revision 28 January 2025).
-- <span id="goldman-1999"></span>**[Goldman, Alvin](https://en.wikipedia.org/wiki/Alvin_Goldman)** (1999). [*Knowledge in a Social World*](https://archive.org/details/knowledgeinsocia0000gold). Oxford: Clarendon Press. Quoted from the search text of the lending copy.
-- <span id="hicks-2011"></span>**Hicks, Daniel** (2011). [Is Longino's conception of objectivity feminist?](https://doi.org/10.1111/j.1527-2001.2010.01160.x) *Hypatia* 26(2): 333–351. Quoted from the abstract.
+- <span id="hicks-2011"></span>**Hicks, Daniel** (2011). [Is Longino's conception of objectivity feminist?](https://doi.org/10.1111/j.1527-2001.2010.01160.x) *Hypatia* 26(2): 333–351.
+- <span id="hull-1988"></span>**[Hull, David L.](/positioning/persons/h/hull/)** (1988). [*Science as a Process: An Evolutionary Account of the Social and Conceptual Development of Science*](https://doi.org/10.7208/chicago/9780226360492.001.0001). Chicago: University of Chicago Press.
 - <span id="kellert-2006"></span>**Kellert, Stephen H.**, Helen E. Longino and [C. Kenneth Waters](https://en.wikipedia.org/wiki/C._Kenneth_Waters) (eds) (2006). *Scientific Pluralism* (Minnesota Studies in the Philosophy of Science 19). Minneapolis: University of Minnesota Press.
-- <span id="kitcher-1993"></span>**[Kitcher, Philip](/positioning/persons/k/kitcher/)** (1993). [*The Advancement of Science: Science Without Legend, Objectivity Without Illusions*](https://doi.org/10.1093/0195096533.001.0001). New York: Oxford University Press.
-
-- <span id="kitcher-2002"></span>**[Kitcher, Philip](/positioning/persons/k/kitcher/)** (2002). [The third way: reflections on Helen Longino's *The Fate of Knowledge*](https://doi.org/10.1086/344617). *Philosophy of Science* 69(4): 549–559. Quoted from the first page, as the publisher shows it.
-
-- <span id="loc-longino"></span>**Library of Congress** (n.d.). [Longino, Helen E.](https://id.loc.gov/authorities/names/n86035805). Name authority record.
-- <span id="longino-1979"></span>**Longino, Helen E.** (1979). [Evidence and hypothesis: an analysis of evidential relations](https://doi.org/10.1086/288849). *Philosophy of Science* 46(1): 35–56. Quoted from the abstract.
+- <span id="longino-1979"></span>**Longino, Helen E.** (1979). [Evidence and hypothesis: an analysis of evidential relations](https://doi.org/10.1086/288849). *Philosophy of Science* 46(1): 35–56.
 - <span id="longino-1987"></span>**Longino, Helen E.** (1987). [Can there be a feminist science?](https://doi.org/10.1111/j.1527-2001.1987.tb01341.x) *Hypatia* 2(3): 51–64.
 - <span id="longino-1990"></span>**Longino, Helen E.** (1990). [*Science as Social Knowledge: Values and Objectivity in Scientific Inquiry*](https://doi.org/10.1515/9780691209753). Princeton: Princeton University Press. Quoted from the search text of the [lending copy](https://archive.org/details/scienceassocialk0000long).
 - <span id="longino-1996"></span>**Longino, Helen E.** (1996). [Cognitive and non-cognitive values in science: rethinking the dichotomy](https://doi.org/10.1007/978-94-009-1742-2_3). In Lynn Hankinson Nelson and Jack Nelson (eds), *Feminism, Science, and the Philosophy of Science*, 39–58. Springer Netherlands.
-- <span id="longino-2002"></span>**Longino, Helen E.** (2002). [*The Fate of Knowledge*](https://doi.org/10.1515/9780691187013). Princeton: Princeton University Press. Quoted from the search text of the [lending copy](https://archive.org/details/fateofknowledge0000long).
-- <span id="longino-2002c"></span>**Longino, Helen E.** (2002). [Reply to Philip Kitcher](https://doi.org/10.1086/344620). *Philosophy of Science* 69(4): 573–577. Quoted from the first page, as the publisher shows it.
+- <span id="longino-2002"></span>**Longino, Helen E.** (2002). [*The Fate of Knowledge*](https://doi.org/10.1515/9780691187013). Princeton: Princeton University Press. [Lending copy](https://archive.org/details/fateofknowledge0000long).
 - <span id="longino-2013"></span>**Longino, Helen E.** (2013). [*Studying Human Behavior: How Scientists Investigate Aggression and Sexuality*](https://doi.org/10.7208/chicago/9780226921822.001.0001). Chicago: University of Chicago Press.
-- <span id="longino-2022"></span>**Longino, Helen E.** (2022). [What's social about social epistemology?](https://doi.org/10.5840/jphil2022119413) *The Journal of Philosophy* 119(4): 169–195. Quoted from the abstract.
+- <span id="longino-2022"></span>**Longino, Helen E.** (2022). [What's social about social epistemology?](https://doi.org/10.5840/jphil2022119413) *The Journal of Philosophy* 119(4): 169–195.
 - <span id="longino-2025"></span>**Longino, Helen** (2025). [The social dimensions of scientific knowledge](https://plato.stanford.edu/entries/scientific-knowledge-social/). *Stanford Encyclopedia of Philosophy* (first published 12 April 2002; substantive revision 24 January 2025).
 - <span id="potochnik-2013"></span>**Potochnik, Angela** (2013). [Review of Helen Longino, *Studying Human Behavior*](https://ndpr.nd.edu/reviews/studying-human-behavior-how-scientists-investigate-aggression-and-sexuality/). *Notre Dame Philosophical Reviews*, 2013.05.10.
 - <span id="reiss-2020"></span>**Reiss, Julian** and Jan Sprenger (2020). [Scientific objectivity](https://plato.stanford.edu/entries/scientific-objectivity/). *Stanford Encyclopedia of Philosophy* (first published 25 August 2014; substantive revision 30 October 2020).
 - <span id="stanford-profiles-longino"></span>**Stanford Profiles** (n.d.). [Helen Longino](https://profiles.stanford.edu/helen-longino?tab=bio).
-- <span id="stanford-longino"></span>**Stanford University, Department of Philosophy** (n.d.). [Helen Longino](https://philosophy.stanford.edu/people/helen-longino). Faculty page.
 
 ---
 

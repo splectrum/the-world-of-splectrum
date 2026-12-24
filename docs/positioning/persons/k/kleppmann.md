@@ -1,38 +1,42 @@
 ---
 layout: default
-lastmod: 2026-05-29
+lastmod: 2026-12-24
 title: "Martin Kleppmann"
-description: "Cambridge computer scientist, author of Designing Data-Intensive Applications and a founder of local-first software, working on CRDTs and Automerge."
-summary: 'A computer scientist at Cambridge, author of *Designing Data-Intensive Applications* (2017) on the trade-offs behind data systems. He co-wrote the essay that named local-first software (2019); his research centres on CRDTs and the Automerge library.'
+description: "Martin Kleppmann, computer scientist: Designing Data-Intensive Applications, schema evolution, local-first software, CRDTs."
+summary: 'Martin Kleppmann is the Cambridge computer scientist who wrote *Designing Data-Intensive Applications*, on how large data systems are built and what each design costs. He explained how data can change their form over time without breaking the programs that read them. With others he named *local-first software*, in which the copy on one''s own device comes first. He works on *CRDTs*, data types whose copies can be changed separately and then merged.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Kleppmann
 
 # Martin Kleppmann
 
-Martin Kleppmann, the computer scientist of [*Designing Data-Intensive Applications*](#kleppmann-2017) (2017), studied computer science at Cambridge as an undergraduate, graduating in 2006, and returned there for doctoral work on collaborative-editing algorithms. Before his academic career he worked in industry: he co-founded the startups Go Test It (acquired by Red Gate Software in 2009) and Rapportive (acquired by LinkedIn in 2012), and worked on large-scale stream processing at LinkedIn, where he became a committer on the [Apache Samza](https://en.wikipedia.org/wiki/Apache_Samza) project. He held research fellowships at Cambridge and at the Technical University of Munich before being appointed Associate Professor in Cambridge's Department of Computer Science and Technology in 2024. His [personal site](https://martin.kleppmann.com/) collects his writing, talks, and papers; his [university profile](https://martin.kleppmann.com/) lists current research and teaching.
+{% include person-summary.html %}
+
+[Kleppmann](https://martin.kleppmann.com/) studied computer science at Cambridge, co-founded two companies and worked at LinkedIn on processing streams of data ([2015](#kleppmann-2015)). He returned to research, at Cambridge and Munich, and has been an associate professor at Cambridge since 2024.
 
 ---
 
-## Designing Data-Intensive Applications
+## Data
 
-Published by O'Reilly in 2017, [*Designing Data-Intensive Applications*](#kleppmann-2017) is a synthesis of the knowledge needed to reason about systems that store and process data at scale. Rather than advocate particular technologies, it works through the underlying concerns — data models, storage and retrieval, encoding and evolution, replication, partitioning, transactions, consistency, and the design of batch and stream processing — and the trade-offs that distinguish one design from another. The book is widely used as a reference by engineers building data systems, and it is what established Kleppmann's reputation in the field. A second edition, co-authored with [Chris Riccomini](#kleppmann-2017), is published by O'Reilly in 2026.
+**Designing Data-Intensive Applications** (2017; second edition with Chris Riccomini, 2026) explains the ideas behind databases and *distributed systems*, which run on many machines, and what each design gains and gives up ([2017a](#kleppmann-2017)).
 
-The book's chapter on encoding and evolution gives one of the clearest available accounts of how serialization formats handle schema change, comparing [Apache Avro](/positioning/subjects/a/avro/), Protocol Buffers, and Thrift; the same comparison appears in his [2012 essay](#kleppmann-2012) on the subject.
+**Schema evolution** is changing the form of data, its *schema*, while old and new programs can still read them; it is needed because data written earlier are still in store when the program changes. Protocol Buffers and Thrift give every field a number, which must never be given to another field. [Avro](/positioning/subjects/a/avro/) stores no numbers: the reading program has the *writer's schema* beside its own, the *reader's schema*, and matches the fields by name ([2012](#kleppmann-2012)). The book treats it too (first edition, ch. 4).
+
+**Turning the database inside out.** A database keeps an internal list of all changes. He proposed to make that list the public centre and to derive tables, indexes and caches from it, each of which can be rebuilt at any time. The ideas, he says, are not new ([2015](#kleppmann-2015)). On the list itself, the *log*, see [Jay Kreps](/positioning/persons/k/kreps/).
 
 ---
 
 ## Local-first software
 
-In 2019 Kleppmann, with [Adam Wiggins, Peter van Hardenberg, and Mark McGranaghan](#kleppmann-2019), published the essay "[Local-first software: you own your data, in spite of the cloud](#kleppmann-2019)" through the [Ink & Switch](https://www.inkandswitch.com/) research lab, presented at the Onward! symposium. The essay names and argues for a class of software in which data lives primarily on the user's own devices and synchronises between them without depending on a central server, while still supporting the real-time collaboration that cloud applications provide. It sets out a series of ideals — fast local access, working offline, cross-device sync, longevity, privacy, and user ownership and control — and frames local-first as a research and design agenda for meeting them. The essay has become the reference point for the movement of the same name; how far local-first can displace the server-centred model in mainstream software is still open.
+**Local-first software** is the name he and three others gave in 2019 to software in which the copy on one's own device is the main one, and copies on servers are secondary. They set it seven aims: fast, on several devices, usable offline, good for working together, lasting, private and under the user's control ([2019](#kleppmann-2019)).
 
----
+**CRDTs**, *conflict-free replicated data types*, are forms of data whose copies can be changed separately and then merged automatically ([Marc Shapiro and others](#shapiro-2011), who defined them). He and his co-authors see in them a foundation for local-first software. If two people change the same thing, both values are kept, and the program or the user must choose ([2019](#kleppmann-2019)).
 
-## CRDTs and Automerge
+**Automerge** is an open-source library of CRDTs, which grew from his work with Alastair Beresford ([2017b](#kleppmann-2017b); [2019](#kleppmann-2019)).
 
-A [conflict-free replicated data type](https://en.wikipedia.org/wiki/Conflict-free_replicated_data_type) (CRDT) is a data structure that can be modified independently on several devices and then merged automatically, without conflicts and without a central coordinator. CRDTs are the technical foundation of the local-first programme, and they are the centre of Kleppmann's research.
+**Machine-checked proof.** With others he had a computer check proofs that three CRDTs bring all copies to the same state ([Victor Gomes and others](#gomes-2017)).
 
-He is one of the people behind [Automerge](https://automerge.org/), an open-source CRDT library that provides a JSON-like data structure editable concurrently and merged automatically; its 2.0 release was rewritten in Rust, compiling to WebAssembly for browsers and to native libraries for other languages. On the theoretical side, Kleppmann and colleagues produced a machine-checked proof of CRDT correctness — "[Verifying Strong Eventual Consistency in Distributed Systems](#gomes-2017)" (2017), which uses the [Isabelle/HOL](https://en.wikipedia.org/wiki/Isabelle_(proof_assistant)) proof assistant to verify the convergence of replicated data structures, and which received a distinguished paper award at OOPSLA.
+**Limits of local-first software.** It suits documents and personal data, the authors say, not banking or trade. With CRDTs the stored history of changes keeps growing, and they do not solve how changes travel between devices ([2019](#kleppmann-2019)).
 
 ---
 
@@ -40,8 +44,11 @@ He is one of the people behind [Automerge](https://automerge.org/), an open-sour
 
 - <span id="gomes-2017"></span>**Gomes, Victor B. F.**, Martin Kleppmann, Dominic P. Mulligan and Alastair R. Beresford (2017). [Verifying strong eventual consistency in distributed systems](https://doi.org/10.1145/3133933). *Proceedings of the ACM on Programming Languages* 1(OOPSLA). Open copy: [author's site](https://martin.kleppmann.com/papers/crdt-isabelle-oopsla17.pdf).
 - <span id="kleppmann-2012"></span>**Kleppmann, Martin** (2012). [Schema evolution in Avro, Protocol Buffers and Thrift](https://martin.kleppmann.com/2012/12/05/schema-evolution-in-avro-protocol-buffers-thrift.html). Blog post, 5 December 2012.
-- <span id="kleppmann-2017"></span>**Kleppmann, Martin** (2017). *Designing Data-Intensive Applications*. Sebastopol, CA: O'Reilly Media. Second edition, with Chris Riccomini, 2026 ([publisher's page](https://www.oreilly.com/library/view/designing-data-intensive-applications/9781098119058/)).
+- <span id="kleppmann-2015"></span>**Kleppmann, Martin** (2015). [Turning the database inside-out with Apache Samza](https://martin.kleppmann.com/2015/03/04/turning-the-database-inside-out.html). Blog post, 4 March 2015; transcript of a talk at Strange Loop 2014.
+- <span id="kleppmann-2017"></span>**Kleppmann, Martin** (2017a). *Designing Data-Intensive Applications*. Sebastopol, CA: O'Reilly Media. Second edition, with Chris Riccomini, 2026 ([publisher's page](https://www.oreilly.com/library/view/designing-data-intensive-applications/9781098119058/)).
+- <span id="kleppmann-2017b"></span>**Kleppmann, Martin** and Alastair R. Beresford (2017b). [A conflict-free replicated JSON datatype](https://doi.org/10.1109/TPDS.2017.2697382). *IEEE Transactions on Parallel and Distributed Systems* 28(10): 2733–2746.
 - <span id="kleppmann-2019"></span>**Kleppmann, Martin**, Adam Wiggins, Peter van Hardenberg and Mark McGranaghan (2019). [Local-first software: you own your data, in spite of the cloud](https://doi.org/10.1145/3359591.3359737). In *Proceedings of the 2019 ACM SIGPLAN International Symposium on New Ideas, New Paradigms, and Reflections on Programming and Software (Onward! 2019)*, 154–178. Open copy: [Ink & Switch](https://www.inkandswitch.com/essay/local-first/).
+- <span id="shapiro-2011"></span>**Shapiro, Marc**, Nuno Preguiça, Carlos Baquero and Marek Zawirski (2011). [Conflict-free replicated data types](https://doi.org/10.1007/978-3-642-24550-3_29). In *Stabilization, Safety, and Security of Distributed Systems*, 386–400. Berlin: Springer.
 
 ---
 

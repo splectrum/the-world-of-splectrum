@@ -41,7 +41,7 @@ Avro was created by [Doug Cutting](/positioning/persons/c/cutting/) — the crea
 ## Persons
 
 - [Doug Cutting](/positioning/persons/c/cutting/) — creator of Avro, Lucene, and Hadoop.
-- [Martin Kleppmann](/positioning/persons/k/kleppmann/) — whose [account of schema evolution in Avro, Protocol Buffers, and Thrift](#kleppmann-2012) and [*Designing Data-Intensive Applications*](#kleppmann-2017) (Ch. 4) are the clearest narrative treatments of the reader/writer model.
+- [Martin Kleppmann](/positioning/persons/k/kleppmann/) — whose [account of schema evolution in Avro, Protocol Buffers, and Thrift](#kleppmann-2012) and [*Designing Data-Intensive Applications*](#kleppmann-2017) (first edition, ch. 4) are the clearest narrative treatments of the reader/writer model.
 
 ## References
 

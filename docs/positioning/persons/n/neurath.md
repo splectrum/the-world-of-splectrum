@@ -1,70 +1,81 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-24
 title: "Otto Neurath (1882–1945)"
-description: "Otto Neurath, Austrian philosopher and social scientist: the Vienna Circle, physicalism, protocol statements, the boat, unified science, Isotype."
-summary: 'An Austrian philosopher of science, economist and sociologist, a member of the Vienna Circle and the organiser of the Unity of Science movement. Known for physicalism, protocol statements, the image of sailors rebuilding their ship at sea (Neurath''s boat), the encyclopedia as the model of science, and Isotype, a picture language for statistics.'
+description: "Otto Neurath, Austrian philosopher of the Vienna Circle: physicalism, protocol statements, the boat at sea, unified science and Isotype."
+summary: 'Otto Neurath was the Austrian philosopher and social scientist who gave the *Vienna Circle* its name. All science, he held, can be said in one language of things in space and time (*physicalism*). No statement, for him, is a sure foundation: we are like sailors who rebuild their ship at sea. He wanted the sciences joined like an encyclopedia, not a system, argued for an economy without money and created *Isotype*, a picture language.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Neurath
 
 # Otto Neurath (1882–1945)
 
-[Otto Neurath](https://plato.stanford.edu/entries/neurath/), the Austrian philosopher and social scientist of ["Protocol statements"](#neurath-1932) (1932), who gave the Vienna Circle its name and devised the picture language Isotype, was born in Vienna in 1882. He took his doctorate in Berlin in 1906, in the history of economics. Back in Vienna he formed, around 1910, a discussion group with the mathematician Hans Hahn and the physicist Philipp Frank on [Mach](/positioning/persons/m/mach/) and the French conventionalists. In 1919 the Bavarian socialist government made him head of its Central Planning Office; after the fall of the Soviet Republic that followed he lost his teaching post at Heidelberg. [*Anti-Spengler*](#neurath-1921) (1921) was his answer to [Spengler](/positioning/persons/s/spengler/). In Vienna from 1921 he worked in housing and adult education and established the Social and Economic Museum. When the Verein Ernst Mach was founded in November 1928, with Moritz Schlick as president, Neurath and [Carnap](/positioning/persons/c/carnap/) joined its secretariat; the next year, in [Thomas Uebel](#uebel-2024)'s words in the *Stanford Encyclopedia*, "the Circle stepped out under its own name (invented by Neurath) with a manifesto", which [Hahn, Neurath and Carnap](#hahn-1929) signed. In 1934 he went into exile in The Hague. The International Congresses for the Unity of Science from 1935 to 1939 were, Uebel writes, "all in the main organized by Neurath", and from 1938 he was editor-in-chief of the *International Encyclopedia of Unified Science*, with Carnap and Charles Morris as co-editors. In 1940 he fled with Marie Reidemeister, later Marie Neurath, to England, spent nine months in an internment camp, and resumed the picture work at the Isotype Institute in Oxford, where he died in 1945.
+{% include person-summary.html %}
+
+[Neurath](https://plato.stanford.edu/entries/neurath/) was born in Vienna in 1882 and took his doctorate in Berlin in 1906. In 1919 he headed economic planning for the socialist government in Bavaria; when the Soviet Republic that followed it fell, he lost his post at Heidelberg. In Vienna from 1921 he worked on housing and adult education and ran a museum of society and economy. He fled in 1934 to the Netherlands and in 1940 to England, and died in Oxford in 1945 ([Jordi Cat](#cat-2024)).
 
 ---
 
-## Economy and decision
+## Knowledge
 
-**Economy in kind.** From his studies of war economies Neurath drew a programme: an economy in kind (*Naturalwirtschaft*), planned and without money, that in [Jordi Cat](#cat-2024)'s words "sought to maximize human happiness rather than private profit, and was based on a set of incommensurable indicators rather than the uniform monetary measurement unit". Cat names Max Weber, Ludwig von Mises and [Friedrich Hayek](/positioning/persons/h/hayek/) among the critics. For Mises, in Cat's report, a moneyless socialism of Neurath's kind is by its own assumption "the abolition of rational economy"; Hayek held the market to be an efficient carrier of information in a society with "dispersed knowledge". In exile, Cat adds, Neurath's arguments "shifted towards the weaker claim": calculation in kind, without the moneyless economy.
+**The Vienna Circle** was a group of philosophers and scientists who wanted a scientific view of the world. Neurath gave it its name and signed its manifesto with [Hans Hahn and Carnap](#hahn-1929) (1929). In 1928 he joined the secretariat of the *Verein Ernst Mach*, the society named for [Mach](/positioning/persons/m/mach/) through which the Circle addressed the public ([Thomas Uebel](#uebel-2024)).
 
-**The auxiliary motive.** ["The lost wanderers of Descartes and the auxiliary motive"](#neurath-1913) (1913) is about decisions that insight cannot settle. They need what [Cat](#cat-2024) lists as "judgement, external goals or just a coin flip": auxiliary motives. The belief that calculation alone can settle them Neurath called pseudorationalism.
+**Physicalism**, for him, is the rule that all science be said in one language, that of things and events in space and time, which anyone can check. It is a rule about language, not a claim about what exists. [Carnap](/positioning/persons/c/carnap/)'s version was narrower: the language of physics ([Cat](#cat-2024)).
 
----
+**No private language.** Every language is shared, he argued: even Robinson Crusoe, alone, must understand today what he wrote yesterday ([1932](#neurath-1932)).
 
-## The language of science
+**Protocol statements** record an observation: who saw what, and when, in ordinary, inexact words. They too, he held, can be given up: if one conflicts with a theory, one may drop either ([1932](#neurath-1932); [1934](#neurath-1934)).
 
-**Physicalism.** In 1931 Neurath set physicalism against the phenomenalist language of Carnap's *Aufbau* (1928). [Cat](#cat-2024) gives it as "the view that the unity, intelligibility and objectivity of science rest on using statements in a language of public things, events and processes in space and time", behaviour included, and as "a methodological and linguistic rule, and not an ontological thesis". Every language, for Neurath, is intersubjective: "The Robinson of yesterday and the Robinson of today stand in precisely the same relation in which Robinson stands to Friday" (["Protocol statements"](#neurath-1932), in the English of 1983). Statements, in Cat's report of Neurath, "can be compared only with statements", not with a reality. "Carnap promptly adopted a more technical version of physicalism", Cat writes.
+**Statements meet statements.** A statement is not compared with reality, on his account, but with the other statements; it is called correct if it fits into those already accepted ([Cat](#cat-2024)).
 
-**Protocol statements.** In the Circle's debate over the evidence statements of science (*Protokollsätze*: "protocol statements" in the 1983 translation, "protocol sentences" elsewhere), Neurath's example, as [Cat](#cat-2024) quotes it, was: "Otto's protocol at 3:17 o'clock: [Otto's speech-thinking at 3:16 was: (at 3:15 o'clock there was a table in the room perceived by Otto)]". Such statements are worded in ordinary, imprecise language, and they too can be given up: the statements of science, the protocol statements among them, "are selected on the basis of decisions and can be altered in principle" (["Radical physicalism and 'the real world'"](#neurath-1934), 1934). [Carnap](#carnap-1932b) replied in the same issue of *Erkenntnis*; there, in [Uebel](#uebel-2024)'s account, he "conceded that it was more 'convenient' to reconstruct the language of science on a physicalistic than a phenomenalist basis, but allowed for both". [Schlick](#schlick-1934), Uebel writes, "explicitly defended the idea of foundations", though he too conceded that all scientific statements are fallible, and the point of his foundations "remained less than wholly clear". Neurath [rejected](#neurath-1934) "Schlick's doctrines as metaphysical" (Cat). Schlick's complaint, in [Cat](#cat-2024)'s words, was that protocol statements were "left by Neurath with the status of little more than mere hypotheses"; his "affirmations" (*Konstatierungen*), such as "blue here now", carry certainty, though they, as Cat quotes him, "do not occur within science itself, and can neither be derived from scientific propositions, nor the latter from them".
-
-**The boat.** There is, says ["Protocol statements"](#neurath-1932), no "way to establish fully secured, neat protocol statements as starting points of the sciences". We are, in the English of 1983, "like sailors who have to rebuild their ship on the open sea, without ever being able to dismantle it in dry-dock and reconstruct it from the best components. Only metaphysics can disappear without trace." Imprecise "verbal clusters" (*Ballungen*), the passage adds, always remain. [Uebel](#uebel-2024) dates the simile's first use to 1913. [Quine](#quine-1960) set the sentence, in German, at the head of *Word and Object* (1960): "Wie Schiffer sind wir, die ihr Schiff auf offener See umbauen müssen, ohne es jemals in einem Dock zerlegen und aus besten Bestandteilen neu errichten zu können." In the book he wrote: "Neurath has likened science to a boat which, if we are to rebuild it, we must rebuild plank by plank while staying afloat in it. The philosopher and the scientist are in the same boat."
-
-**Against semantics.** In later years Neurath, [Cat](#cat-2024) writes, "opposed and denounced Carnap's defense of semantics and Schlick's talk of reality as metaphysical", in "heated terminological disputes that ignored Carnap's commitment to ontological neutrality". For [Uebel](#uebel-2024) he resisted the semantics of [Tarski](/positioning/persons/t/tarski/) "precisely because he wrongly suspected it of resurrecting correspondentism".
+**Neurath's boat.** We are "like sailors who have to rebuild their ship on the open sea", never able to take it into dock ([1932](#neurath-1932)). So knowledge, for him, has no sure ground to start from; one mends it part by part. [Quine](/positioning/persons/q/quine/) took up the image ([1960](#quine-1960)).
 
 ---
 
-## Unified science
+## Unity
 
-**Encyclopedia, not system.** "Unified science" is the goal the [manifesto of 1929](#hahn-1929) names. Neurath's ground was prediction, which draws on laws of several kinds at once. Whether a forest burns down, runs an example of 1931 that [Cat](#cat-2024) quotes, "depends as much on the weather as on whether human intervention takes place or not". The unity was not to be a pyramid of sciences. ["Encyclopedia as 'model'"](#neurath-1936b) (1936) speaks of a "great, rather badly coordinated mass of statements" within which "scientific systems develop like little islands, which we must try to enlarge". His [opening essay](#neurath-1938) in the Encyclopedia (1938) has: "An encyclopedia and not a system is the genuine model of science as a whole. An encyclopedic integration of scientific statements, with all the discrepancies and difficulties which appear, is the maximum of integration which we can achieve." Criticism of his foundations for the social sciences came, Cat reports, from Karl Menger, Edgar Zilsel and Felix Kaufmann, who all "objected to the narrow strictures on the relation between the natural and the human sciences imposed by physicalism"; Zilsel's objection to Neurath's foundational work was "that it was empiricism without empirical research". When Neurath died, [Uebel](#uebel-2024) records, "only 10 monographs" of the Encyclopedia had appeared; the series was wound up in 1970 with twenty, [Kuhn](/positioning/persons/k/kuhn/)'s *Structure of Scientific Revolutions* among them. The unity of science since is told under [Philosophy of science](/positioning/subjects/p/philosophy-of-science/).
+**Unified science** is the aim of joining all the sciences through one language. To foresee a single event, he argued, one needs laws of many sciences: whether a forest burns depends on the weather and on what people do ([Cat](#cat-2024)).
+
+**An encyclopedia, not a system.** The sciences, he held, are joined by cross-links and a shared language, with gaps and disagreements, and none stands above the others: "An encyclopedia and not a system is the genuine model of science as a whole" ([1938](#neurath-1938)). He led the *Unity of Science movement*, organised its congresses from 1935 and edited the *International Encyclopedia of Unified Science* ([Uebel](#uebel-2024)). What became of the unity of science is told under [philosophy of science](/positioning/subjects/p/philosophy-of-science/).
+
+**Common ground.** Against [Spengler](/positioning/persons/s/spengler/), for whom each culture has its own truth, he argued that what people have inherited and built together lets them form communities and understand one another, so that in practice truth does not fall apart into separate worlds ([*Anti-Spengler*](#neurath-1921), 1921; [Cat](#cat-2024)).
 
 ---
 
-## Picture language
+## Economy and pictures
 
-**Isotype.** At the Vienna museum Neurath developed the "Vienna method" of picture statistics, renamed in exile. [*International Picture Language*](#neurath-1936) (1936) calls it "the international picture Language 'ISOTYPE': International System Of Typographic Picture Education". The Cologne artist Gerd Arntz was hired in 1928 for the design, and Marie Reidemeister was a chief "transformer" (*Transformator*), the expert who turned the figures into a picture ([Cat](#cat-2024)). The [book](#neurath-1936) claims that "pictures, whose details are clear to everybody, are free from the limits of language: they are international. WORDS MAKE DIVISION, PICTURES MAKE CONNECTION." It also marks the limit: "The ISOTYPE picture language is not a sign-for-sign parallel of a word language. It is a language which may be put into words in very different ways". Cat's judgement is that "the pictorial language is semantically, syntactically and pragmatically limited and underdeveloped", and that its transmission "relied on exemplars and training rather than an explicit theory".
+**Economy in kind** is the planned economy without money that Neurath argued for; it reckons in several measures that cannot be turned into one ([Cat](#cat-2024)).
+
+**The auxiliary motive** is what settles a decision that insight cannot settle, if need be the toss of a coin. To believe that reasoning always settles it he called *pseudorationalism* ([1913](#neurath-1913); [Cat](#cat-2024)).
+
+**Isotype** is a picture language for statistics, meant to be understood by everyone: one sign stands for a fixed number of things, and more things are shown by more signs, not bigger ones ([1936](#neurath-1936); [Cat](#cat-2024)). Gerd Arntz drew the signs, and Marie Reidemeister turned figures into pictures.
+
+---
+
+## Criticism
+
+**Without money one cannot reckon**, so such an economy cannot be rational, Ludwig von Mises objected; [Hayek](/positioning/persons/h/hayek/) added that knowledge is spread over many people and carried by prices ([Cat](#cat-2024)).
+
+**Without a foundation nothing is sure.** If protocol statements can be given up, they are little more than hypotheses, Moritz Schlick objected; he wanted a foundation in what one sees at this moment ([1934](#schlick-1934); [Cat](#cat-2024)).
+
+**Empiricism without research.** Neurath's work on foundations, Edgar Zilsel objected, was an empiricism without empirical research ([Cat](#cat-2024)).
 
 ---
 
 ## References
 
-- <span id="carnap-1932b"></span>**[Carnap, Rudolf](/positioning/persons/c/carnap/)** (1932). [Über Protokollsätze](https://doi.org/10.1007/BF01886421). *Erkenntnis* 3: 215–228. English: ["On protocol sentences"](https://doi.org/10.2307/2215667), tr. Richard Creath and Richard Nollan. *Noûs* 21(4): 457–470, 1987.
 - <span id="cat-2024"></span>**Cat, Jordi** (2024). [Otto Neurath](https://plato.stanford.edu/entries/neurath/). *Stanford Encyclopedia of Philosophy* (first published 15 August 2010; substantive revision 1 March 2024). With the supplements [Political economy](https://plato.stanford.edu/entries/neurath/political-economy.html) and [Visual education](https://plato.stanford.edu/entries/neurath/visual-education.html).
 - <span id="hahn-1929"></span>**[Hahn, Hans](https://en.wikipedia.org/wiki/Hans_Hahn_%28mathematician%29)**, Otto Neurath and [Rudolf Carnap](/positioning/persons/c/carnap/) (1929). *Wissenschaftliche Weltauffassung: Der Wiener Kreis*. Vienna: Artur Wolf. English: "The scientific conception of the world: the Vienna Circle", in Otto Neurath, [*Empiricism and Sociology*](https://doi.org/10.1007/978-94-010-2525-6), ed. Marie Neurath and Robert S. Cohen, 299–318. Dordrecht: Reidel, 1973.
 - <span id="neurath-1913"></span>**Neurath, Otto** (1913). Die Verirrten des Cartesius und das Auxiliarmotiv (Zur Psychologie des Entschlusses). *Jahrbuch der Philosophischen Gesellschaft an der Universität zu Wien 1913*, 45–59. English: ["The lost wanderers of Descartes and the auxiliary motive (on the psychology of decision)"](https://doi.org/10.1007/978-94-009-6995-7_1), in *Philosophical Papers 1913–1946*, ed. Robert S. Cohen and Marie Neurath, 1–12. Dordrecht: Reidel, 1983.
 - <span id="neurath-1921"></span>**Neurath, Otto** (1921). *Anti-Spengler*. Munich: G. D. W. Callwey.
 - <span id="neurath-1932"></span>**Neurath, Otto** (1932). [Protokollsätze](https://doi.org/10.1007/BF01886420). *Erkenntnis* 3: 204–214. English: ["Protocol statements"](https://doi.org/10.1007/978-94-009-6995-7_7), in *Philosophical Papers 1913–1946*, ed. Robert S. Cohen and Marie Neurath, 91–99. Dordrecht: Reidel, 1983. Quoted from the English of 1983.
-- <span id="neurath-1934"></span>**Neurath, Otto** (1934). [Radikaler Physikalismus und "Wirkliche Welt"](https://doi.org/10.1007/BF01793498). *Erkenntnis* 4: 346–362. English: ["Radical physicalism and 'the real world'"](https://doi.org/10.1007/978-94-009-6995-7_8), in *Philosophical Papers 1913–1946*, ed. Robert S. Cohen and Marie Neurath, 100–114. Dordrecht: Reidel, 1983. Quoted from the English of 1983.
+- <span id="neurath-1934"></span>**Neurath, Otto** (1934). [Radikaler Physikalismus und "Wirkliche Welt"](https://doi.org/10.1007/BF01793498). *Erkenntnis* 4: 346–362. English: ["Radical physicalism and 'the real world'"](https://doi.org/10.1007/978-94-009-6995-7_8), in *Philosophical Papers 1913–1946*, ed. Robert S. Cohen and Marie Neurath, 100–114. Dordrecht: Reidel, 1983.
 - <span id="neurath-1936"></span>**Neurath, Otto** (1936). [*International Picture Language: The First Rules of Isotype*](https://archive.org/details/internationalpic00neur). London: Kegan Paul, Trench, Trubner.
-- <span id="neurath-1936b"></span>**Neurath, Otto** (1936). L'encyclopédie comme "modèle". *Revue de Synthèse* 12: 187–201. English: ["Encyclopedia as 'model'"](https://doi.org/10.1007/978-94-009-6995-7_13), in *Philosophical Papers 1913–1946*, ed. Robert S. Cohen and Marie Neurath, 145–158. Dordrecht: Reidel, 1983. Quoted from the English of 1983.
 - <span id="neurath-1938"></span>**Neurath, Otto** (1938). Unified science as encyclopedic integration. In *Encyclopedia and Unified Science* (*International Encyclopedia of Unified Science* 1(1)). Chicago: University of Chicago Press. Quoted from the 1955 combined volume, [vol. 1, nos. 1–5](https://archive.org/details/internationalenc115neur).
 - <span id="quine-1960"></span>**[Quine, W. V. O.](/positioning/persons/q/quine/)** (1960). [*Word and Object*](https://archive.org/details/wordobject0000quin). Cambridge, MA: Technology Press of the Massachusetts Institute of Technology; [new edition](https://doi.org/10.7551/mitpress/9636.001.0001), MIT Press, 2013.
-- <span id="schlick-1934"></span>**[Schlick, Moritz](https://en.wikipedia.org/wiki/Moritz_Schlick)** (1934). [Über das Fundament der Erkenntnis](https://doi.org/10.1007/BF01793485). *Erkenntnis* 4: 79–99. English: "The foundation of knowledge", in A. J. Ayer (ed.), *Logical Positivism*, 209–227. Glencoe, IL: Free Press, 1959. Quoted as Cat (2024) quotes it.
+- <span id="schlick-1934"></span>**[Schlick, Moritz](https://en.wikipedia.org/wiki/Moritz_Schlick)** (1934). [Über das Fundament der Erkenntnis](https://doi.org/10.1007/BF01793485). *Erkenntnis* 4: 79–99. English: "The foundation of knowledge", in A. J. Ayer (ed.), *Logical Positivism*, 209–227. Glencoe, IL: Free Press, 1959.
 - <span id="uebel-2024"></span>**[Uebel, Thomas](https://en.wikipedia.org/wiki/Thomas_Uebel)** (2024). [Vienna Circle](https://plato.stanford.edu/entries/vienna-circle/). *Stanford Encyclopedia of Philosophy* (first published 28 June 2006; substantive revision 7 May 2024).
 
 ---
 
-## See also
-
-- [Analytic philosophy](/positioning/subjects/m/metaphilosophy/western/analytic-philosophy/)
-- [Philosophy and the special sciences](/positioning/subjects/m/metaphilosophy/western/philosophy-and-the-special-sciences/)
+See also: [Analytic philosophy](/positioning/subjects/m/metaphilosophy/western/analytic-philosophy/) · [Philosophy and the special sciences](/positioning/subjects/m/metaphilosophy/western/philosophy-and-the-special-sciences/)

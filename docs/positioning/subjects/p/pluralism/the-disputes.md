@@ -33,7 +33,7 @@ Whoever says that no view stands above the others must say what kind of view thi
 
 [Paul Feyerabend](/positioning/persons/f/feyerabend/) wrote that the only principle that does not inhibit progress is *anything goes* ([1975](#feyerabend-1975)). Two physicists called him the "worst enemy" of science for this ([Theocharis and Psimopoulos](#theocharis-1987), 1987). He himself later said that this was no principle of his. It was "the terrified exclamation of a rationalist who takes a closer look at history".
 
-Many pluralists about science reject this. They are fighting a straw man, says Martin Kusch. But then where is the limit? [Helen Longino](https://en.wikipedia.org/wiki/Helen_Longino) names conditions for the way in which a science is carried on. There must be places for criticism, and it must be taken up. There must be standards that all know. And different groups must count as equals ([Ludwig and Ruphy](#ludwig-2026), 2026).
+Many pluralists about science reject this. They are fighting a straw man, says Martin Kusch. But then where is the limit? [Helen Longino](/positioning/persons/l/longino/) names conditions for the way in which a science is carried on. There must be places for criticism, and it must be taken up. There must be standards that all know. And different groups must count as equals ([Ludwig and Ruphy](#ludwig-2026), 2026).
 
 Critics have also come from the other side. The pluralism of [Popper](/positioning/persons/p/popper/)'s followers, said the critical theorists, is a free market of ideas that in truth shuts some out.
 

@@ -41,7 +41,7 @@ Each of us, says [Auguste Comte](https://plato.stanford.edu/entries/comte/) ([18
 
 ## Do civilisations live and die?
 
-For [Oswald Spengler](/positioning/persons/s/spengler/) ([1918](#spengler-1918)) there is no history of mankind. There are eight great cultures. Each has its spring, its summer and its winter, and ours is in its winter. For [Arnold Toynbee](/positioning/persons/t/toynbee/) ([1934](#toynbee-1934)) it need not end so. A civilisation grows as long as it finds answers to what challenges it. He picks the examples that suit him, objected the historian [Pieter Geyl](#geyl-1948) (1948). More is told under [civilisation as morphology](/positioning/subjects/e/evolution/civilisation-as-morphology/).
+For [Oswald Spengler](/positioning/persons/s/spengler/) ([1918](#spengler-1918)) there is no history of mankind. There are eight great cultures. Each has its spring, its summer and its winter, and ours is in its winter. For [Arnold Toynbee](/positioning/persons/t/toynbee/) ([1934](#toynbee-1934)) it need not end so. A civilisation grows as long as it finds answers to what challenges it. He picks the examples that suit him, objected the historian [Pieter Geyl](#geyl-1955). More is told under [civilisation as morphology](/positioning/subjects/e/evolution/civilisation-as-morphology/).
 
 ## Is it over?
 
@@ -61,7 +61,7 @@ Now cultures will clash and no longer ideologies, answered [Samuel Huntington](#
 - <span id="fukuyama-1989"></span>**[Fukuyama, Francis](https://en.wikipedia.org/wiki/Francis_Fukuyama)** (1989). The end of history? *The National Interest* 16: 3–18.
 - <span id="fukuyama-1992"></span>**[Fukuyama, Francis](https://en.wikipedia.org/wiki/Francis_Fukuyama)** (1992). *The End of History and the Last Man*. New York: Free Press.
 - <span id="fukuyama-2018"></span>**[Fukuyama, Francis](https://en.wikipedia.org/wiki/Francis_Fukuyama)** (2018). [Socialism ought to come back](https://www.newstatesman.com/politics/2018/10/francis-fukuyama-interview-socialism-ought-come-back). Interview. *New Statesman*, October 2018.
-- <span id="geyl-1948"></span>**[Geyl, Pieter](https://en.wikipedia.org/wiki/Pieter_Geyl)** and Arnold J. Toynbee (1948). *Can We Know the Pattern of the Past?* Bussum: F. G. Kroonder.
+- <span id="geyl-1955"></span>**[Geyl, Pieter](https://en.wikipedia.org/wiki/Pieter_Geyl)** (1955). *Debates with Historians*. Groningen: J. B. Wolters.
 - <span id="hegel-1837"></span>**[Hegel, Georg Wilhelm Friedrich](/positioning/persons/h/hegel/)** (1837). *Vorlesungen über die Philosophie der Geschichte*, ed. Eduard Gans. Berlin: Duncker und Humblot. Quoted from [*Lectures on the Philosophy of History*](https://archive.org/details/lecturesonphilos01hege_0), tr. J. Sibree. London: Henry G. Bohn, 1857 (linked: the Bell & Daldy printing, 1872).
 - <span id="herder-1774"></span>**[Herder, Johann Gottfried](https://en.wikipedia.org/wiki/Johann_Gottfried_Herder)** (1774). *Auch eine Philosophie der Geschichte zur Bildung der Menschheit*.
 - <span id="huntington-1993"></span>**[Huntington, Samuel P.](https://en.wikipedia.org/wiki/Samuel_P._Huntington)** (1993). [The clash of civilizations?](https://doi.org/10.2307/20045621) *Foreign Affairs* 72(3): 22–49.
