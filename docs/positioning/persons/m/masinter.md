@@ -16,7 +16,7 @@ summary: 'An American computer scientist at Xerox PARC and later Adobe, and for 
 
 ## Work
 
-**The URI specifications.** Masinter is a co-author of the lineage of IETF documents that standardised web addressing: [RFC 1738](#berners-lee-1994) (1994, which defined URLs, with [Tim Berners-Lee](#berners-lee-1994) and [Mark McCahill](#berners-lee-1994)), [RFC 2396](#berners-lee-1998) (1998, which separated the generic URI syntax, with [Berners-Lee](#berners-lee-1998) and [Roy Fielding](#berners-lee-1998)), and [RFC 3986 / STD 66](#berners-lee-2005) (2005, the current standard, with the same three). The [URI subject pages](/positioning/subjects/u/uri/) carry the full treatment of that addressing layer.
+**The URI specifications.** Masinter is a co-author of the lineage of IETF documents that standardised web addressing: [RFC 1738](#berners-lee-1994) (1994, which defined URLs, with [Tim Berners-Lee](#berners-lee-1994) and [Mark McCahill](#berners-lee-1994)), [RFC 2396](#berners-lee-1998) (1998, which separated the generic URI syntax, with [Berners-Lee](#berners-lee-1998) and [Roy Fielding](#berners-lee-1998)), and [RFC 3986 / STD 66](#berners-lee-2005) (2005, the current standard, with the same two). The [URI subject pages](/positioning/subjects/u/uri/) carry the full treatment of that addressing layer.
 
 **Web and internet standards.** Beyond the URI work, Masinter contributed across a broad range of standards — among them the [`data:` URL scheme](#masinter-1998), internationalisation work, and HTTP and MIME-related specifications — much of it the unglamorous but essential business of making the Web's formats interoperable.
 

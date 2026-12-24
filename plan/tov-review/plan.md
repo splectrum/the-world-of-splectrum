@@ -2,9 +2,9 @@
 
 Jules, 2026-12-24. Every section is reviewed for tone of voice and form only, one section at a time, and every page that fails is rebuilt where possible. Why: in the rebuild rounds of 2026-12-23 source checks took the place of the tone-of-voice review and the pages drifted from the template. Results and recommendations: `report.md` beside this file. Finished steps leave this file.
 
-**Now:** persons. All of the 160 person pages rebuilt on 2026-12-23 are reworked, and so is Gould. Of the 217 older person pages the first hundred and thirty-two are done (batches 15 to 25); 85 remain, listed in `tools/older-persons.txt`, most linked first. Batch 25 is done. Jules, 2026-12-24: go on batch after batch until all persons are done, commit and push after each, no deploy.
+**Now:** persons. All of the 160 person pages rebuilt on 2026-12-23 are reworked, and so is Gould. Of the 217 older person pages the first hundred and forty-four are done (batches 15 to 26); 73 remain, listed in `tools/older-persons.txt`, most linked first. Batch 26 is done. Jules, 2026-12-24: go on batch after batch until all persons are done, commit and push after each, no deploy.
 
-**Next, batch 26:** Wojciech H. Zurek (1951–), Tim Berners-Lee (1955–), Martin Buber (1878–1965), Louis de Broglie (1892–1987), Democritus (c. 460–c. 370 BCE), Manfred Eigen (1927–2019), Evelina Fedorenko (1980–), Richard Feynman (1918–1988), Roy Fielding (1965–), Juan Luis Gastaldi, Gilbert Harman (1938–2021), Charles F. Hockett (1916–2000). **Read `work/status.md` first**: what is done, what is left, and where the drafts are.
+**Next, batch 27:** Jesper Hoffmeyer, G. Evelyn Hutchinson, James Hutton, Martin Kleppmann, Jay Kreps, Helen Longino, Otto Neurath, Alexander Oparin, George Price, August Schleicher, Arnold J. Toynbee, Peter Turchin. **Read `work/status.md` first**: what is done, what is left, and where the drafts are.
 
 ## How a batch of person pages goes
 

@@ -164,6 +164,13 @@ What the reports agree on:
 - **Person page Darwin**: the open point on unlabelled embryos is settled; Darwin credits von Baer from the third edition (1861), and in 1859 told it of Agassiz.
 - **Batch 25, not opened**: Guthrie, Owen and Russell on Parmenides (from Palmer), most of Price's books, Simpson's books, Voloshinov on reported speech and the essay of 1926, Williamson's books, Harris (1979) beyond the abstract; the last edits after the second checks were not checked again.
 
+**From batch 26 (older person pages, 2026-12-24).**
+
+- **Chemical evolution**: says Eigen's paper of 1971 drew on Prigogine; not checked (Springer gave errors), and the person page no longer says it.
+- **Ring *Core values***: "the framework centres on the pair" holds for *I and Thou*; later Buber adds a "We".
+- **Person page Eigen** and the persons index: "biophysical chemist" in the index is now "physical chemist", as on the page.
+- **Batch 26, not opened**: Buber's books, Eigen (1971, 1977–79) and Maynard Smith (1979), Feynman's papers, Harman's own works, Hockett's books, several of Zurek's early papers; the last edits after the second checks were not checked again. Harman on Hitler is told from memory of the 1975 article and from Lomasky's use of it, not opened.
+
 ## Lessons of batch 1 for the next batches
 
 - Keep "he held", "he argued" where the page shows the point is disputed; the year in brackets is not enough.

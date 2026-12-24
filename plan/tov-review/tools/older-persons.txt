@@ -1,16 +1,4 @@
 # Older person pages still to rework, most linked first (page, number of linking pages, counted 2026-12-24). A finished page leaves this list.
-z/zurek 5
-b/berners-lee 4
-b/buber 4
-d/de-broglie 4
-d/democritus 4
-e/eigen 4
-f/fedorenko 4
-f/feynman 4
-f/fielding 4
-g/gastaldi 4
-h/harman 4
-h/hockett 4
 h/hoffmeyer 4
 h/hutchinson 4
 h/hutton 4

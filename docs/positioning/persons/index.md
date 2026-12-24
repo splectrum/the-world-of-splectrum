@@ -132,7 +132,7 @@ Individual thinkers referenced across the positioning section, each with a short
 - [Eco, Umberto (1932–2016)](/positioning/persons/e/eco/) · semiotician, philosopher, novelist<span class="kw">{% include person-summary.html of="e/eco" %}</span>
 - [Eddington, Arthur (1882–1944)](/positioning/persons/e/eddington/) · astrophysicist<span class="kw">{% include person-summary.html of="e/eddington" %}</span>
 - [Edelman, Gerald (1929–2014)](/positioning/persons/e/edelman/) · biologist<span class="kw">{% include person-summary.html of="e/edelman" %}</span>
-- [Eigen, Manfred (1927–2019)](/positioning/persons/e/eigen/) · biophysical chemist<span class="kw">{% include person-summary.html of="e/eigen" %}</span>
+- [Eigen, Manfred (1927–2019)](/positioning/persons/e/eigen/) · physical chemist<span class="kw">{% include person-summary.html of="e/eigen" %}</span>
 - [Eilenberg, Samuel (1913–1998)](/positioning/persons/e/eilenberg/) · mathematician<span class="kw">{% include person-summary.html of="e/eilenberg" %}</span>
 - [Einstein, Albert (1879–1955)](/positioning/persons/e/einstein/) · physicist<span class="kw">{% include person-summary.html of="e/einstein" %}</span>
 - [Eldredge, Niles (1943–)](/positioning/persons/e/eldredge/) · paleontologist<span class="kw">{% include person-summary.html of="e/eldredge" %}</span>
