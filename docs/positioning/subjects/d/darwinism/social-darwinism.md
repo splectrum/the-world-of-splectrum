@@ -43,7 +43,7 @@ A tiger that kills does nothing wrong. Does it follow that we may do the same?
 
 At American county fairs families competed for prizes, much as livestock did. In 1907 Indiana passed a law by which people could be sterilised against their will. More than thirty states followed. In *Buck v. Bell* ([1927](#holmes-1927)) the Supreme Court upheld such a law. "Three generations of imbeciles are enough," wrote Justice Oliver Wendell Holmes. Carrie Buck, of whom he wrote this, was eighteen when it began. In the United States more than 60,000 people were sterilised ([National Human Genome Research Institute](#nhgri)).
 
-Many who wanted this wanted to reform society. Some economists were for a minimum wage because then those they held to be unfit would find no work (Leonard). Others were against it from the start. At Galton's lecture the physician Robert Hutchison said that one should better the homes in which children grow up. In Britain a law failed, also because of the Catholics ([United States Holocaust Memorial Museum](#ushmm)).
+Many who wanted this wanted to reform society. Some economists were for a minimum wage because then those they held to be unfit would find no work (Leonard). Others were against it from the start. At Galton's lecture the physician Robert Hutchison said that one should better the surroundings in which children grow up, and above all their food. In Britain a law failed, also because of the Catholics ([United States Holocaust Memorial Museum](#ushmm)).
 
 Today parents can have an embryo tested. Is it still eugenics if they choose and not the state? Nicholas Agar defends this. Critics who speak for disabled people object that this strengthens prejudice against them ([Sara Goering](#goering-2022), 2022).
 

@@ -43,7 +43,7 @@ Is harm the only reason? A society may also defend its morals by law, said the j
 
 ## What has grown
 
-What if one does not first ask how free the single person is? A state is not a partnership "in a trade of pepper and coffee", writes [Edmund Burke](#burke-1790) (1790), which one can end as one likes. It joins the living with the dead and with "those who are to be born". Only "with infinite caution" should one pull down a building that has served people for ages. And one does not learn to cook from a cookery book, says [Michael Oakeshott](/positioning/persons/o/oakeshott/). In politics too one can do more than one can put into rules.
+What if one does not first ask how free the single person is? A state is not a partnership "in a trade of pepper and coffee", writes [Edmund Burke](#burke-1790) (1790), which one can end as one likes. It joins the living with the dead and with "those who are to be born". Only "with infinite caution" should one pull down a building that has served people for ages. And one does not learn to cook from a cookery book, says [Michael Oakeshott](/positioning/persons/o/oakeshott/) ([1947](#oakeshott-1947)). In politics too one can do more than one can put into rules.
 
 ---
 
@@ -57,6 +57,7 @@ What if one does not first ask how free the single person is? A state is not a p
 - <span id="maccallum-1967"></span>**MacCallum, Gerald C.** (1967). [Negative and positive freedom](https://doi.org/10.2307/2183622). *Philosophical Review* 76(3): 312–334.
 - <span id="macintyre-1981"></span>**[MacIntyre, Alasdair](/positioning/persons/m/macintyre/)** (1981). *After Virtue: A Study in Moral Theory*. London: Duckworth.
 - <span id="mill-1859"></span>**[Mill, John Stuart](https://en.wikipedia.org/wiki/John_Stuart_Mill)** (1859). [*On Liberty*](https://archive.org/details/onlibertyxero00milluoft). London: John W. Parker and Son.
+- <span id="oakeshott-1947"></span>**[Oakeshott, Michael](/positioning/persons/o/oakeshott/)** (1947). Rationalism in politics. *The Cambridge Journal* 1. Collected in *Rationalism in Politics and Other Essays* (1962).
 - <span id="pettit-1997"></span>**[Pettit, Philip](https://en.wikipedia.org/wiki/Philip_Pettit)** (1997). [*Republicanism: A Theory of Freedom and Government*](https://doi.org/10.1093/0198296428.001.0001). Oxford: Oxford University Press.
 - <span id="rawls-1993"></span>**[Rawls, John](/positioning/persons/r/rawls/)** (1993). *Political Liberalism*. New York: Columbia University Press.
 - <span id="sandel-1982"></span>**[Sandel, Michael J.](/positioning/persons/s/sandel/)** (1982). [*Liberalism and the Limits of Justice*](https://doi.org/10.1017/CBO9780511810152). Cambridge: Cambridge University Press (linked: the second edition, 1998).

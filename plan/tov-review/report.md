@@ -102,6 +102,8 @@ What the reports agree on:
 - **Post of 2026-09-20** (Edelman): "Edelman was explicit" about the heap of groups, and "nothing is inherited" as a caution of his own, were not found in his work.
 - **Seed *Interrelational pluralism*** (Connolly): "from a noun into a verb" and "not yet legible" were not found as his wording.
 - **Seed *The arrow of time*** (Eddington): "Everything else is indifferent to direction" is his view of physics only; consciousness too, he holds, knows the direction.
+- **Post of 2026-09-20** (Baars): an unseen stimulus "produces only early, local activation", and seen and unseen part "cleanly", is too strong. Safe: "mainly early activation that soon fades".
+- **Vocabulary, *SPLectrum* index** (Lyotard): a metanarrative that "would subordinate other language games" is a derived gloss. For Lyotard it is a story by which knowledge justifies itself.
 
 ## Lessons of batch 1 for the next batches
 

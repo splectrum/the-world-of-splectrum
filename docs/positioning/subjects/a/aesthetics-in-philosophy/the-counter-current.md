@@ -113,11 +113,11 @@ Murdoch ultimately subordinates aesthetics to "the Good" as sovereign — she is
 
 ### Rancière — the distribution of the sensible (2000)
 
-[Jacques Rancière's](#ranciere-2000) [*Le partage du sensible*](#ranciere-2000) (2000; English: *The Politics of Aesthetics*, 2004) redefines aesthetics as "the system of a priori forms determining what presents itself to sense experience." This is not a branch of philosophy dealing with art but the foundational framework governing what is visible, sayable, and thinkable in a given order. The "distribution of the sensible" defines "the mode of articulation between forms of action, production, perception, and art."
+[Jacques Rancière's](#ranciere-2000) [*Le partage du sensible*](#ranciere-2000) (2000; English: *The Politics of Aesthetics*, 2004) redefines aesthetics as "the system of a priori forms determining what presents itself to sense experience." This is not a branch of philosophy that deals with art. It is the order that settles what can be seen, said and thought in a society, and by whom. Rancière calls this order the *distribution of the sensible*.
 
-Aesthetics is "at the core of politics" because the distribution of the sensible determines who can speak, what counts as speech (versus noise), and what is perceptible at all — before any ethical or political claim is made. Politics disrupts the prevailing aesthetic order by making visible what was invisible, audible what was noise.
+Politics is therefore "an aesthetic affair" for him ([2009](#ranciere-2009)). In every such order some are heard as speakers and others only as noise. Politics changes it, by making visible what was invisible, and audible what was noise.
 
-This is the widest version: aesthetics, in his sense of the word, is not a department that should rank higher but the condition that precedes all departments. The field of the sensible — what can be seen, heard, thought — is prior to every claim that epistemology, ethics, or politics might make within it.
+This is the widest version: aesthetics, in his sense of the word, is not a department that should rank higher but a condition on which the others depend, since it decides who can make a claim at all.
 
 ---
 
@@ -137,7 +137,7 @@ Each figure names something different as the condition aesthetics provides:
 - **Perception:** Merleau-Ponty — the painter shows the perception that all knowledge rests on.
 - **Truth:** Heidegger, Gadamer — art is where truth (unconcealment) happens.
 - **Attention:** Murdoch — the capacity to see justly is the foundation of ethics.
-- **The sensible field:** Rancière — the distribution of what can be perceived is prior to all politics and ethics.
+- **The sensible field:** Rancière — the distribution of what can be perceived is what politics is about, and is itself open to change.
 
 No single thinker makes all of these moves.
 
@@ -159,6 +159,7 @@ No single thinker makes all of these moves.
 - <span id="nietzsche-1872"></span>**[Nietzsche, Friedrich](/positioning/persons/n/nietzsche/)** (1872). *Die Geburt der Tragödie aus dem Geiste der Musik*. Leipzig: E. W. Fritzsch. New edition with "Versuch einer Selbstkritik" (Attempt at a Self-Criticism), 1886. English: *The Birth of Tragedy*.
 - <span id="nietzsche-1980"></span>**[Nietzsche, Friedrich](/positioning/persons/n/nietzsche/)**. *Sämtliche Werke: Kritische Studienausgabe*, ed. Giorgio Colli and Mazzino Montinari, 15 vols. Berlin: de Gruyter, 1980. The notebooks (*Nachlass*) are in vols 7–13; open text of the critical edition: [Nietzsche Source](http://www.nietzschesource.org/).
 - <span id="ranciere-2000"></span>**[Rancière, Jacques](/positioning/persons/r/ranciere/)** (2000). *Le Partage du sensible*. English: *The Politics of Aesthetics: The Distribution of the Sensible*, ed. and tr. [Gabriel Rockhill](https://en.wikipedia.org/wiki/Gabriel_Rockhill), 2004.
+- <span id="ranciere-2009"></span>**[Rancière, Jacques](/positioning/persons/r/ranciere/)** (2009). [The method of equality: an answer to some questions](https://library.oapen.org/bitstream/handle/20.500.12657/25780/1004309.pdf). In *Jacques Rancière: History, Politics, Aesthetics*, ed. Gabriel Rockhill and Philip Watts. Durham: Duke University Press, 273–288.
 - <span id="schelling-1800"></span>**[Schelling, Friedrich Wilhelm Joseph](https://en.wikipedia.org/wiki/Friedrich_Wilhelm_Joseph_Schelling)** (1800). [*System des transcendentalen Idealismus*](https://archive.org/details/bub_gb_pNcAAAAAcAAJ_2). Cotta. English: *System of Transcendental Idealism*, tr. P. Heath. Charlottesville: University Press of Virginia, 1978. Quoted as [Andrew Bowie](https://en.wikipedia.org/wiki/Andrew_Bowie_%28philosopher%29) gives it in [Friedrich Wilhelm Joseph von Schelling](https://plato.stanford.edu/entries/schelling/), *Stanford Encyclopedia of Philosophy* (substantive revision 9 February 2023).
 - <span id="schiller-1795"></span>**[Schiller, Friedrich](/positioning/persons/s/schiller/)** (1795). *Über die ästhetische Erziehung des Menschen in einer Reihe von Briefen*. *Die Horen*. English: *On the Aesthetic Education of Man: In a Series of Letters*, tr. Elizabeth M. Wilkinson and L. A. Willoughby. Oxford: Clarendon Press, 1967; quoted from the open translation, [*Aesthetical Essays of Friedrich Schiller*](https://www.gutenberg.org/ebooks/6798) (Project Gutenberg).
 - <span id="schopenhauer-1818"></span>**[Schopenhauer, Arthur](/positioning/persons/s/schopenhauer/)** (1818). [*Die Welt als Wille und Vorstellung*](https://archive.org/details/10860419). Leipzig: F. A. Brockhaus (title page dated 1819); second edition 1844. Quoted from [*The World as Will and Idea*, vol. 1](https://www.gutenberg.org/ebooks/38427), tr. R. B. Haldane and J. Kemp, seventh edition. London: Kegan Paul, Trench, Trübner, 1909.

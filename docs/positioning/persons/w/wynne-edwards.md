@@ -1,54 +1,58 @@
 ---
 layout: default
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 title: "V. C. Wynne-Edwards (1906–1997)"
-description: "V. C. Wynne-Edwards, zoologist: animals that keep their own numbers in check, displays as a census, group selection, and the critics."
-summary: 'A zoologist whose *Animal Dispersion in Relation to Social Behaviour* (1962) argued that animals regulate their own numbers for the good of the group, through group selection and displays that work as a census. John Maynard Smith and George C. Williams answered that selection between groups is nearly always too weak.'
+description: "V. C. Wynne-Edwards, zoologist: self-regulating animal populations, reproductive restraint, epideictic displays and group selection."
+summary: 'V. C. Wynne-Edwards was the British zoologist who held that animals keep their own numbers in check. They breed less than they could, he argued, so that the food of the group is not used up. On his account they compete for territory and rank instead of for food, and gather in displays that show how many they are. Since such restraint costs the single animal something, he explained it by *group selection*: groups that hold back outlast groups that do not. Most biologists found such selection too weak. A later theory, *multilevel selection*, took up the question again.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Wynne-Edwards
 
 # V. C. Wynne-Edwards (1906–1997)
 
-[Vero Copner Wynne-Edwards](https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/wynne-edwards-vero-copner), the zoologist who held that animals keep their own numbers in check, was born in Leeds in 1906. He studied zoology at Oxford, where Charles Elton, a student of animal numbers, was among his teachers. He worked at the marine laboratory in Plymouth and from 1930 at McGill University in Montreal. On his crossings of the Atlantic he counted seabirds. From 1946 to 1974 he was professor of natural history at Aberdeen. [*Animal Dispersion in Relation to Social Behaviour*](#wynne-edwards-1962) (1962) is his main work. He died in 1997.
+{% include person-summary.html %}
+
+[Wynne-Edwards](https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/wynne-edwards-vero-copner) was born in Leeds in 1906 and studied zoology at Oxford. He worked at the marine laboratory in Plymouth and from 1930 at McGill University in Montreal, and counted seabirds on his crossings of the Atlantic. From 1946 to 1974 he was professor of natural history at Aberdeen. He died in 1997.
 
 ---
 
-## Animals that hold back
+## Animals that limit their numbers
 
-**A puzzle.** Most animals could multiply many times over. Yet from year to year there are about as many of them as before. What keeps them level? In 1954 the ornithologist [David Lack](#lack-1954) gave the usual answer: things from outside, hunger above all. Each pair raises as many young as it can feed. Wynne-Edwards reviewed the book and turned the question round. Perhaps the animals do it themselves.
+**The self-regulation of populations** means that animals keep their own numbers below the level at which food would run out ([1959](#wynne-edwards-1959), and [*Animal Dispersion in Relation to Social Behaviour*](#wynne-edwards-1962), 1962). Most animals could multiply many times over, and yet there are about as many of them from year to year. For the ornithologist [David Lack](#lack-1954) (1954) they are limited from outside, above all by hunger. Wynne-Edwards held that the animals do it themselves. Otherwise, he argued, food would be eaten faster than it grows back.
 
-**Why it would be good.** Where each takes all it can get, food is eaten faster than it grows back, and later all go hungry. It would be better to stay at a number that leaves enough to grow again. In an [article of 1959](#wynne-edwards-1959) he speaks of "a safe level, which will protect the food-supply from long-term depletion and assure its renewal for the future". Seabirds were his first example. If they limited the size of their colonies, they could have good feeding and large numbers together.
+**Reproductive restraint** means that some animals breed less, or not at all, while there is still food. Many birds, for example, do not breed unless they have a territory. For Lack there is no such restraint, since each pair raises as many young as it can feed.
 
-**Fighting for places instead of food.** How would they do it? "Instead of competing directly for food, animals compete for conventional substitutes, e.g. territory or social position." Many birds do not breed unless they have a territory. There are only so many territories, and those who get none go without young, though there is food for them. So numbers stop rising before hunger stops them. The struggle goes on, but over something that stands for food.
+**Conventional substitutes** are what animals compete for in place of food, "e.g. territory or social position" ([1959](#wynne-edwards-1959)). There are only so many territories, and those who get none go without young. So numbers, in his view, stop rising before hunger stops them.
 
-**Counting themselves.** For this the animals must have some sign of how many they are. Starlings gather in the evening in great flocks before they roost. Other animals display to one another. Wynne-Edwards, who had watched the roosts of starlings since his first years in Plymouth, proposed that such gatherings do the work of a census. The more crowded it is, the keener the contest, and this tells the animals how things stand. He calls it "the 'feed-back' for the machinery of density-adjustment". When there are too many, some move away, fewer young are born or fewer live. In this way a population regulates itself.
-
----
-
-## Selection between groups
-
-**Who pays?** A bird that goes without young helps the others and loses by it. How can such behaviour have evolved? His answer is *group-selection*. A stock that eats up its food dies out, and one that holds back lives on and takes its place. Selection between animals is about how well each of them is made. Selection between groups is about whether the whole stock can last. "Where the two conflict, as they do when the short-term advantage of the individual undermines the future safety of the race, group selection is bound to win" (*Animal Dispersion*, quoted by [Mark Borrello](#borrello-dsb)). By *race* he means a local stock of animals. He speaks of groups inside a species, and not of the good of the species as a whole.
-
-**The objection.** [John Maynard Smith](#maynard-smith-1964) (1964) granted that he had made a good case that behaviour regulates numbers. But can selection between groups bring it about? The objection that became the standard one is this ([Samir Okasha](#okasha-2013)). Take a group in which all hold back, and let one be born that does not. It has more young than the others, and so have its young. Soon the whole group is of its kind, long before the group as a whole can die out. Animals are born and die much faster than groups do. [George C. Williams](#williams-1966) (1966) concluded that selection between groups is possible and hardly ever matters.
-
-Lack kept to a simpler account. A bird lays as many eggs as it can raise young from. It holds nothing back, and there is nothing to explain.
-
-**Giving way and coming back.** In a [paper printed in 1978](#wynne-edwards-1978) Wynne-Edwards gave in. Theoretical biologists, he wrote, agree that no believable model can be made in which the slow march of group selection overtakes the faster spread of selfish genes. "I therefore accept their opinion" (quoted by [Borrello](#borrello-dsb)). It did not last. [*Evolution through Group Selection*](#wynne-edwards-1986) (1986) takes the idea up again. He had become convinced that his theory fitted the early models of [Sewall Wright](/positioning/persons/w/wright/), in which a species is split into many small stocks. And he no longer thought that the two kinds of selection must pull against each other. A [last paper](#wynne-edwards-1993) on it came out in 1993.
+**Epideictic displays** are gatherings by which animals show one another how many they are. The word is Wynne-Edwards's own. It means literally "meant for display", and in Greek it also suggested the presenting of a sample ([F. W. Braestrup](#braestrup-1963), 1963). Starlings, for example, gather in great flocks in the evening before they roost. The more crowded it is, he held, the keener the contest. Then, on his account, some animals move away or fewer young are born, so that the display works like a census.
 
 ---
 
-## Looking back
+## Group selection
 
-**Two questions in one.** The philosopher [Elisabeth Lloyd](#lloyd-2024) finds that both sides mixed up two things. That something is good for a group does not show that it evolved because groups were selected. Nor does it show that groups cannot be selected, and experiments have since found that they can. What was refuted in the 1960s, she holds, was a way of arguing from the good of the group.
+**Group selection** is selection between groups, in which some last and others die out. Wynne-Edwards needed it to explain restraint, since a bird that goes without young loses by it while the others gain. A group that eats up its food dies out, he argued, and one that holds back lives on and takes its place. Where the good of the single animal and the future of the group conflict, group selection "is bound to win" (quoted by [Mark Borrello](#borrello-dsb)). He meant local groups within a species, and not the species as a whole.
 
-**What came after.** From the 1970s [David Sloan Wilson](/positioning/persons/w/wilson-ds/) and later [Elliott Sober](#sober-1998) made a new theory of selection between groups. It does not take for granted that groups are adapted, but weighs in each case what is gained inside a group against what is gained between groups. The debate is told on Wilson's page.
+**The later version.** In 1978 he accepted the opinion of his critics that no believable model of such selection can be made ([1978](#wynne-edwards-1978)). In [*Evolution through Group Selection*](#wynne-edwards-1986) (1986) he returned to the idea. Now he held that selection between animals and selection between groups need not pull against each other. He had come to think that his theory agreed with the early models of [Sewall Wright](/positioning/persons/w/wright/). This version was not generally accepted either ([Borrello](#borrello-dsb)).
+
+**Multilevel selection** is the later theory of [David Sloan Wilson](/positioning/persons/w/wilson-ds/) and [Elliott Sober](#sober-1998) (1998). It does not assume that groups are adapted, but weighs in each case what is gained within a group against what is gained between groups. How the debate went on is told under [Darwinism after the synthesis](/positioning/subjects/d/darwinism/after-the-synthesis/).
+
+---
+
+## Criticism
+
+**Subversion from within**, as [Richard Dawkins](#dawkins-1976) (1976) called it, is the spread of selfish animals inside a group that holds back. It is the usual objection. One animal that does not hold back will have more young than the others, and so will its young. Its kind would probably take over long before the group died out ([Samir Okasha](#okasha-2013)). [John Maynard Smith](#maynard-smith-1964) (1964) granted that behaviour may regulate numbers, but doubted that selection between groups could bring this about.
+
+**Possible but weak.** Something is an adaptation of a group only if groups were selected for it, argued [George C. Williams](#williams-1966) (1966). On this principle he and Wynne-Edwards agree. They differ about the facts. For Williams selection between groups is possible but nearly always too weak. And where the advantage of single animals or genes explains a behaviour, he held, this simpler explanation is to be preferred (*parsimony*).
+
+**Benefit and selection** were mixed up by both sides, finds the philosopher [Elisabeth Lloyd](#lloyd-2024). That something is good for a group, she argues, does not show that it evolved because groups were selected. Nor did the criticism show that groups cannot be selected, and later experiments, she notes, found that they can.
 
 ---
 
 ## References
 
 - <span id="borrello-dsb"></span>**Borrello, Mark E.** [Wynne-Edwards, Vero Copner](https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/wynne-edwards-vero-copner). *Complete Dictionary of Scientific Biography*.
+- <span id="braestrup-1963"></span>**Braestrup, F. W.** (1963). [The functions of communal displays](https://pub.dof.dk/artikler/1223/download/doft-57-1963-133-142-the-functions-of-communal-displays). *Dansk Ornitologisk Forenings Tidsskrift* 57: 133–142.
+- <span id="dawkins-1976"></span>**[Dawkins, Richard](/positioning/persons/d/dawkins/)** (1976). *The Selfish Gene*. Oxford: Oxford University Press.
 - <span id="lack-1954"></span>**[Lack, David](https://en.wikipedia.org/wiki/David_Lack)** (1954). *The Natural Regulation of Animal Numbers*. Oxford: Clarendon Press.
 - <span id="lloyd-2024"></span>**[Lloyd, Elisabeth](https://en.wikipedia.org/wiki/Elisabeth_Lloyd)** (2024). [Units and levels of selection](https://plato.stanford.edu/entries/selection-units/). *Stanford Encyclopedia of Philosophy* (first published 22 August 2005; substantive revision 12 June 2024).
 - <span id="maynard-smith-1964"></span>**[Maynard Smith, John](/positioning/persons/m/maynard-smith/)** (1964). [Group selection and kin selection](https://doi.org/10.1038/2011145a0). *Nature* 201(4924): 1145–1147.
@@ -59,8 +63,3 @@ Lack kept to a simpler account. A bird lays as many eggs as it can raise young f
 - <span id="wynne-edwards-1962"></span>**Wynne-Edwards, V. C.** (1962). *Animal Dispersion in Relation to Social Behaviour*. Edinburgh: Oliver and Boyd.
 - <span id="wynne-edwards-1978"></span>**Wynne-Edwards, V. C.** (1978). Intrinsic population control: an introduction. In F. J. Ebling and D. M. Stoddart (eds), *Population Control by Social Behaviour*. London: Institute of Biology.
 - <span id="wynne-edwards-1986"></span>**Wynne-Edwards, V. C.** (1986). *Evolution Through Group Selection*. Oxford: Blackwell Scientific.
-- <span id="wynne-edwards-1993"></span>**Wynne-Edwards, V. C.** (1993). [A rationale for group selection](https://doi.org/10.1006/jtbi.1993.1073). *Journal of Theoretical Biology* 162(1): 1–22.
-
----
-
-See also: [Darwinism: after the synthesis](/positioning/subjects/d/darwinism/after-the-synthesis/)

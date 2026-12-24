@@ -1,56 +1,60 @@
 ---
 layout: default
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 title: "Cornelius Castoriadis (1922–1997)"
-description: "Cornelius Castoriadis, philosopher: the factory and its rules, the social imaginary, creation out of nothing, the psyche, and autonomy."
-summary: 'A Greek-French philosopher and psychoanalyst, co-founder of *Socialisme ou Barbarie*. Known for *The Imaginary Institution of Society* (1975): the social imaginary, the radical imagination, and autonomy and heteronomy, autonomy being a society''s conscious self-institution.'
+description: "Cornelius Castoriadis, philosopher: the social imaginary, the radical imagination, the self-institution of society, and autonomy and heteronomy."
+summary: 'Cornelius Castoriadis was the Greek-French philosopher for whom every society creates itself. It lives, he argued, by meanings that it has made itself, such as God, the nation or capital (the *social imaginary*). Such creations have conditions, but cannot be derived from them. So for him history does not follow laws, and here he broke with Marxism. Most societies believe that their laws come from God, nature or the ancestors (*heteronomy*). *Autonomy* is the project of a society that knows its laws to be its own, and keeps asking whether they are good.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Castoriadis
 
 # Cornelius Castoriadis (1922–1997)
 
-[Cornelius Castoriadis](https://iep.utm.edu/cornelius-castoriadis/), the philosopher who held that societies create themselves, was born in Constantinople in 1922 and grew up in Athens. In 1945 he came to France on a scholarship and stayed. With Claude Lefort he founded a group and a journal, *Socialisme ou Barbarie*, and wrote in it under false names, since a foreigner could be sent out of the country. He was an economist at the OECD until 1970, then a psychoanalyst, and from 1979 he taught in Paris. His main book is [*The Imaginary Institution of Society*](#castoriadis-1975) (1975). He died in 1997.
+{% include person-summary.html %}
+
+[Castoriadis](https://iep.utm.edu/cornelius-castoriadis/) was born in Constantinople in 1922 and grew up in Athens. In 1945 he came to France on a scholarship and stayed. With Claude Lefort he founded the group and journal *Socialisme ou Barbarie*, for which he wrote under other names. He was an economist at the OECD until 1970, became a psychoanalyst, and from 1979 taught in Paris. He died in 1997.
 
 ---
 
-## From the factory to history
+## Society creates itself
 
-**Working to rule.** If workers want to stop a factory without a strike, they keep to every rule. Soon nothing works any more. So on other days it must be the workers who keep it going, by doing what no rule foresees. The factory needs them to think, and it forbids them to. In this Castoriadis saw what divides society today, in the East as in the West. It is not so much that some own and others do not. Some give [orders and others carry them out](#castoriadis-1955) (1955). So it is not enough if the state takes over the factories. Socialism means that people run their own work and their own affairs.
+**The social imaginary** is the power of a society to create the meanings by which it lives ([*The Imaginary Institution of Society*](#castoriadis-1975), 1975). God, the nation and capital are such *social imaginary significations*. They tell people what counts as true and what is worth living for. For Castoriadis such meanings stand for no real thing outside the society, and reason has not discovered them. *Imaginary* does not mean here that they are unreal. A machine, for example, really is *capital*, but only where people live with one another in a certain way.
 
-**Against laws of history.** [Marx](/positioning/persons/m/marx/) had taught that history follows laws, and that they come from how people produce. Castoriadis gave this up in the 1960s. What people do can change the laws themselves. And that everything turns on production is an idea of capitalism. Marx had read it [back](#castoriadis-1990) into all other ages.
+**The radical imaginary** is for Castoriadis the general power to bring forth what was not there. It works in two places, and neither can be derived from the other. In a society it is the social imaginary. In the single psyche it is the *radical imagination*, a stream of images, wishes and feelings ([Lorena Ferrer Rey](#ferrer-rey-2020)). [Immanuel Kant](/positioning/persons/k/kant/) had seen that nothing would be given to us without imagination. But Kant's imagination always produces the same fixed forms of experience, Castoriadis objects, while the radical imagination can bring up what is new.
 
----
+**Instituting and instituted society.** A society is both the forms that it already has (*instituted*) and the power that makes and changes them (*instituting*). In this *self-institution* it makes itself, mostly without knowing it. Language is a prime example. Nobody made it, and yet it is a human creation, by which all live.
 
-## The imaginary
+**Creation out of nothing** (*ex nihilo*) means that what is new in history cannot be derived from what was there before. There are always conditions, he holds, but they do not determine it. For the democracy of the Greeks one can name many conditions, and it still does not follow from them. To call something a creation is not to praise it. Creation "can be democracy and the Parthenon and Macbeth, but it is also Auschwitz, the Gulag and all that" ([1990](#castoriadis-1990)).
 
-**What God stands for.** Every society has things that everyone in it takes for real: God, the nation, the empire. What do they stand for? God, he says, is not the sign for some real thing, nor for something that reason has found out. Nothing stands behind him to which one could point. And yet a whole world was built around him. Such meanings a society makes for itself. They tell it what counts as true and what is worth living for. It is the same with a machine, he says after Marx. In itself it is not *capital*. It is that only where people live in a certain way with one another.
-
-He calls this the *social imaginary*. The word does not mean that it is unreal. It means that there is a power to set up what was not there before.
-
-**Who made language?** Nobody did, and we all live by it. No one could be a human being without it. For Castoriadis it is the best example of an *institution*. It shows that an anonymous collective can create. A society is always both. It is what it has become, and it is what goes on making it.
-
-**Out of nothing.** Why did the Greeks invent democracy? One can say much about the conditions. None of it is enough to derive the thing itself. History is creation, he says, "the creation of total forms of human life" (quoted by [Kavoulakos](#kavoulakos-2006)). It comes out of nothing. It does not happen *in* nothing, or *with* nothing: there are always conditions, but they do not determine it. To say that something is created is not to praise it. Creation "can be democracy and the Parthenon and Macbeth, but it is also Auschwitz, the Gulag and all that" ([1990](#castoriadis-1990)).
-
----
-
-## The psyche
-
-**Imagination first.** In each of us images, wishes and moods well up without end. He calls this the *radical imagination*. [Kant](/positioning/persons/k/kant/) had seen that without imagination nothing would be given to us at all. But with him it always has to imagine the same thing, the fixed forms of experience. For Castoriadis it can bring up what is new.
-
-A psyche left to itself would stay shut in its own world. Society draws the child out of it, through language and other people, and makes a person of it. It never succeeds wholly. Something remains that society has not made. Neither can be explained by the other.
-
-**Are they enemies?** [Jürgen Habermas](#habermas-1985) (1985) objects that they now stand over against each other, and one no longer sees how they come together. He has overlooked something, [Stuart Winchester](#winchester-2008) (2008) replies. Castoriadis tells how the psyche takes up what society offers and makes it its own aim. He uses Freud's word for it, *sublimation*. [Vaki](#vaki-2022) does not find his answer to Habermas convincing.
+**Psyche and society.** The psyche left to itself would stay shut in its own world, Castoriadis holds. Society draws the child out of it, through language and other people, and makes a person of it, though never wholly.
 
 ---
 
 ## Autonomy
 
-**Whose laws?** Most societies do not know that they have made their own laws. They say that the laws come from God, or from nature, or from the ancestors. He calls this *heteronomy*, law from another. Twice, he thinks, people have seen that the laws are theirs, and so could ask whether they are good: in Athens in the fifth century BC, and in Europe in modern times. This is *autonomy*. For a single person it means something like it. Nearly everything in my head has come from others. But I can look at it, and to some degree say yes or no. It does not mean that I would be freer without others. They and the law make me free as well.
+**Heteronomy** is the state of a society that believes its laws to come from somewhere else, from God, nature, history or the ancestors. **Autonomy** is that of a society which knows that its laws are its own, and can put them in question. All societies create themselves, he holds, but only an autonomous one does so knowingly, and most are not.
 
-**Why should one want it?** If every society makes its own meanings, is one as good as another? Habermas presses this. Whether something has a meaning for people and whether it is right are two questions, and here they run into one. Agnes Heller (1989) puts it in this way: the imagination brings forth good and evil alike, and gives no measure to tell them apart (both reported by [Vaki](#vaki-2022)).
+**The project of autonomy** is the attempt of a society to create itself knowingly. It is never finished, because laws and aims stay open to question. It needs institutions that form people who are able to ask. It appeared twice, Castoriadis thinks, in Athens in the fifth century BC and in modern Western Europe, and neither is a model to copy ([John Garner](#garner)).
 
-Castoriadis was [asked](#castoriadis-1990) about it in 1990. He granted that his account of being gives no ground for values. Whoever asks for reasons has already chosen to live by reasons. One cannot prove to somebody that one should want proofs. One can show what comes of it, and give examples. "But you can't force somebody rationally to be rational."
+**The autonomy of a person** is the ability to look at what has come from others, which is nearly everything in one's head, and to some degree to accept or refuse it. Other people and laws are for Castoriadis not only limits but also a source of freedom ([1990](#castoriadis-1990)).
+
+---
+
+## Socialism and Marxism
+
+**Bureaucratic capitalism** is Castoriadis's name for the order of both East and West after the war. Its basic division, he argues, is not that between owners and workers but between those who give orders and those who carry them out, the *directors and executants* ([1955](#castoriadis-1955)). A factory, he says, forbids its workers to think, and yet needs them to. If they keep strictly to every rule (*working to rule*), it comes to a standstill ([1990](#castoriadis-1990)).
+
+**Self-management** means that workers run production themselves, through councils. This is socialism for Castoriadis, and it is not enough for the state to take over the factories. His later idea of autonomy grew out of this ([Garner](#garner)).
+
+**The break with Marxism.** [Karl Marx](/positioning/persons/m/marx/) had taught that history follows laws that come from how people produce. By the early 1960s Castoriadis had given this up. What people do can change the laws themselves, he argued. *Economic determinism*, for which everything turns on production, is for him an idea of capitalism, which Marx had read back into all other ages ([1990](#castoriadis-1990)).
+
+---
+
+## Criticism
+
+**Psyche against society.** In this theory the single psyche and society stand opposed, and one no longer sees how they come together, objects [Jürgen Habermas](#habermas-1985) (1985). Castoriadis does explain it, replies [Stuart Winchester](#winchester-2008) (2008), by *sublimation*, [Sigmund Freud](/positioning/persons/f/freud/)'s word for the way in which the psyche makes its own what society offers.
+
+**No measure for what is good.** The imagination brings forth good and evil alike, and gives no measure to tell them apart, objected Agnes Heller in 1989 (reported by [Fotini Vaki](#vaki-2022)). Asked about values in an interview in 1990, Castoriadis granted that his account of being gives no ground for values. Whoever asks for reasons has already chosen to live by reasons, he [said](#castoriadis-1990), and "you can't force somebody rationally to be rational".
 
 ---
 
@@ -59,8 +63,9 @@ Castoriadis was [asked](#castoriadis-1990) about it in 1990. He granted that his
 - <span id="castoriadis-1955"></span>**Castoriadis, Cornelius** (1955). [On the content of socialism, I](https://www.marxists.org/archive/castoriadis/1955/socialism-1.htm). First published in *Socialisme ou Barbarie*, as Pierre Chaulieu; part II [1957](https://www.marxists.org/archive/castoriadis/1957/socialism-2.htm).
 - <span id="castoriadis-1975"></span>**Castoriadis, Cornelius** (1975). *L'institution imaginaire de la société*. Paris: Éditions du Seuil. English: *The Imaginary Institution of Society*, tr. Kathleen Blamey. Cambridge: Polity Press, 1987.
 - <span id="castoriadis-1990"></span>**Castoriadis, Cornelius** (1990). [Interview](https://radicalphilosophyarchive.com/interview/cornelius-castoriadis/) with Peter Dews and Peter Osborne. *Radical Philosophy* 56: 35–43.
+- <span id="ferrer-rey-2020"></span>**Ferrer Rey, Lorena** (2020). [El pozo y su brocal: imaginario y quiasmo en Castoriadis](https://revistas.ucm.es/index.php/LTDL/article/view/75181). *Las Torres de Lucca* 9(16): 179–202.
+- <span id="garner"></span>**Garner, John V.** [Cornelius Castoriadis](https://iep.utm.edu/cornelius-castoriadis/). *Internet Encyclopedia of Philosophy*.
 - <span id="habermas-1985"></span>**[Habermas, Jürgen](/positioning/persons/h/habermas/)** (1985). *Der philosophische Diskurs der Moderne: Zwölf Vorlesungen*. Frankfurt am Main: Suhrkamp. English: *The Philosophical Discourse of Modernity: Twelve Lectures*, tr. Frederick G. Lawrence. Cambridge, MA: MIT Press, 1987.
-- <span id="kavoulakos-2006"></span>**Kavoulakos, Konstantinos** (2006). [Cornelius Castoriadis on social imaginary and truth](https://ejournals.lib.uoc.gr/Ariadne/article/download/967/870/1736). *Ariadne* 12: 201 ff.
 - <span id="vaki-2022"></span>**Vaki, Fotini** (2022). [Radical imaginary and *sensus communis*: judgment and praxis in Castoriadis and Kant](https://doi.org/10.13137/1825-5167/34570). *Etica & Politica* 24(3): 179–190.
 - <span id="winchester-2008"></span>**Winchester, Stuart** (2008). [The great resistance](https://nome.unak.is/previous-issues/issues/vol3_2/winchester.html). *Nordicum-Mediterraneum* 3(2).
 

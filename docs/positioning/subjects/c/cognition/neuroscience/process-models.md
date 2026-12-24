@@ -31,7 +31,7 @@ That learning strengthens connections had already been said by Donald [Hebb](#he
 
 In the brain very much goes on at once, and we are aware of very little of it. Why is this so?
 
-[Bernard Baars](/positioning/persons/b/baars/) ([1988](#baars-1988)) thinks of a great many specialists who all work at the same time, and of one place from which something can be made known to all. He compares it with a fire alarm. One does not know who can help, and so everybody must hear it. But only one thing at a time can be announced. This he calls the *global workspace*. It is a theory of what is conscious. Most of what the brain does goes on without it.
+[Bernard Baars](/positioning/persons/b/baars/) ([1988](#baars-1988)) thinks of a great many specialists who all work at the same time, and of one place from which something can be made known to all. He compares it with a fire alarm ([2013](#baars-2013)). One does not know who can help, and so everybody must hear it. But only one thing at a time can be announced. This he calls the *global workspace*. It is a theory of what is conscious. Most of what the brain does goes on without it.
 
 Stanislas [Dehaene, Michel Kerszberg and Jean-Pierre Changeux](#dehaene-1998) (1998) looked for it among the nerve cells. Some have long connections to many parts of the brain. When something becomes conscious, these should suddenly become active together, far and wide. They call this *ignition* ([2020](#mashour-2020)).
 
@@ -56,6 +56,7 @@ One could think that light falls into the eye, and then the brain works out what
 ## References
 
 - <span id="baars-1988"></span>**[Baars, Bernard J.](/positioning/persons/b/baars/)** (1988). *A Cognitive Theory of Consciousness*. Cambridge: Cambridge University Press.
+- <span id="baars-2013"></span>**[Baars, Bernard J.](/positioning/persons/b/baars/)**, Stan Franklin and Thomas Zoega Ramsoy (2013). [Global workspace dynamics: cortical "binding and propagation" enables conscious contents](https://doi.org/10.3389/fpsyg.2013.00200). *Frontiers in Psychology* 4: 200.
 - <span id="block-1995"></span>**[Block, Ned](https://en.wikipedia.org/wiki/Ned_Block)** (1995). [On a confusion about a function of consciousness](https://doi.org/10.1017/S0140525X00038188). *Behavioral and Brain Sciences* 18(2): 227–247.
 - <span id="buckner-2019"></span>**Buckner, Cameron** and James Garson (2019). [Connectionism](https://plato.stanford.edu/entries/connectionism/). *Stanford Encyclopedia of Philosophy* (first published 18 May 1997; substantive revision 16 August 2019).
 - <span id="cogitate-2025"></span>**Cogitate Consortium** (2025). [Adversarial testing of global neuronal workspace and integrated information theories of consciousness](https://doi.org/10.1038/s41586-025-08888-1). *Nature* 642: 133–142.
