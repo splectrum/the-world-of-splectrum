@@ -25,7 +25,7 @@ Ejnar Hertzsprung and Henry Norris Russell's diagram of stellar brightness again
 
 ## The nuclear track
 
-[Arthur Eddington](#eddington-1924)'s mass–luminosity relation (1924) raised the first serious objection to the giant-to-dwarf sequence, and [Hans Bethe](#bethe-1939) (1939) identified the fusion of hydrogen as the source of stellar energy. The modern account, built between the 1930s and the 1950s, gives each star a single irreversible path through stages of nuclear burning, fixed mainly by its mass: a long residence on the main sequence, expansion into a giant as the core's hydrogen runs out, and an end determined by how much mass remains. The course is still read off many stars at once, now with the help of models that follow a single star through time.
+[Arthur Eddington](#eddington-1924)'s mass–luminosity relation (1924) raised a serious objection to the giant-to-dwarf sequence, and [Hans Bethe](#bethe-1939) (1939) identified the fusion of hydrogen as the source of stellar energy. The modern account, built between the 1930s and the 1950s, gives each star a single irreversible path through stages of nuclear burning, fixed mainly by its mass: a long residence on the main sequence, expansion into a giant as the core's hydrogen runs out, and an end determined by how much mass remains. The course is still read off many stars at once, now with the help of models that follow a single star through time.
 
 ## Stellar populations
 

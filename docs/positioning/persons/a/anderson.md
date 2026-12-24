@@ -1,54 +1,60 @@
 ---
 layout: default
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 title: "Philip Anderson (1923–2020)"
-description: "Philip W. Anderson, physicist: why more is different, broken symmetry, waves caught by disorder, frustrated magnets, and his critics."
-summary: 'An American condensed-matter physicist at Bell Labs and Princeton, Nobel laureate in 1977. Known for "More Is Different" (1972) on emergence and reductionism, for Anderson localisation, spin glasses, symmetry breaking and the Anderson-Higgs mechanism, and as a co-founder of the Santa Fe Institute.'
+description: "Philip W. Anderson, physicist: more is different, broken symmetry, the Anderson–Higgs mechanism, localisation, spin glasses and frustration."
+summary: 'Philip W. Anderson was the American physicist who wrote that *more is different*. Everything obeys the same basic laws, he held, but one cannot start from these laws and rebuild the world from them. At each level of complexity new properties appear, and they need laws and concepts of their own. His main example of this *emergence* is *broken symmetry*: many particles together take a state that is less symmetrical than their laws. He also showed that disorder can hold an electron in one place (*Anderson localisation*), and studied *spin glasses*.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Anderson
 
 # Philip Anderson (1923–2020)
 
-[Philip W. Anderson](https://www.nobelprize.org/prizes/physics/1977/anderson/biographical/), the physicist who wrote that *more is different*, was born in Indianapolis in 1923. He took his doctorate at Harvard in 1949. For thirty-five years he worked at Bell Laboratories, where theory and experiment were close together. He also taught in Cambridge, and from 1975 at Princeton. He received the Nobel Prize in 1977, for work on magnetic and disordered materials. He was one of the founders of the Santa Fe Institute for the study of complex systems. He died in 2020.
+{% include person-summary.html %}
+
+[Anderson](https://www.nobelprize.org/prizes/physics/1977/anderson/biographical/) was born in Indianapolis in 1923 and took his doctorate at Harvard in 1949. For thirty-five years he worked at Bell Laboratories, and he also taught in Cambridge and from 1975 at Princeton. He shared the Nobel Prize in 1977 for work on magnetic and disordered materials. He helped to found the Santa Fe Institute for the study of complex systems, and headed two workshops on economics there together with Kenneth Arrow ([1992](#anderson-1992)). He died in 2020.
 
 ---
 
 ## More is different
 
-**There and not back.** Everything consists of the same few particles, and they obey the same few laws. Anderson accepts this without reserve. But many conclude from it that only those who look for these laws do basic science, and all others merely apply them. In an [essay of 1972](#anderson-1972) he objects. One can take the world apart down to simple laws. It does not follow that one can start from the laws and put the world together again.
+**The limit of reductionism.** *Reductionism* is the view that everything can be traced back to a few basic laws. Anderson accepts it. What he denies is the reverse, which he calls the *constructionist hypothesis*: that one can start from the basic laws and "reconstruct the universe" ([*More is different*](#anderson-1972), 1972). One can take the world apart, but it does not follow that one can put it together again.
 
-Why not? With every new level of complexity something entirely new appears. To understand it one needs new laws, new concepts and new ideas. Finding them is work just as basic as the other. "Psychology is not applied biology, nor is biology applied chemistry" (quoted by [Joon-Young Moon and Eric LaRock](#moon-2021)).
+**Emergence** means that a higher level has properties which the level below does not have. Anderson describes it without the word ([Chandra, Coleman and Yu](#chandra-2025)): "At each level of complexity entirely new properties appear" (quoted by [Moon and LaRock](#moon-2021)). To understand them, he holds, one needs new laws, concepts and generalisations, and finding these is as fundamental as any other research.
 
-**From four atoms to very many.** He shows it by going from small to large. The molecule of ammonia is a small pyramid with a nitrogen atom at the top. The nitrogen slips through to the other side and back again, very fast. On the average the molecule is as symmetrical as the laws themselves. A molecule of sugar has about forty atoms. It could exist in two forms, like a left and a right hand. The laws prefer neither. But the sugar that living things make is always of one kind, and it does not change over. In a crystal there are so many atoms that one cannot count them. They stand in rows. It has an order of which there is nothing in the laws. "The whole becomes not merely more, but very different from the sum of its parts."
+**The hierarchy of the sciences.** The things that one science studies obey the laws of the science below it, from particle physics up to the social sciences. But no science is therefore just the one below it applied. "Psychology is not applied biology, nor is biology applied chemistry" (quoted by [Joon-Young Moon and Eric LaRock](#moon-2021)).
 
 ---
 
 ## Broken symmetry
 
-**Why a crystal is less symmetrical than water.** Water looks the same from every side, wherever one is in it. Now it freezes. The atoms stand in rows, and one can tell one direction from another. So the ice, regular as it is, has *less* symmetry than the water. The law that holds for the atoms has no preferred direction. The ice has one. The symmetrical state was no longer stable, and one of many others had to be taken. This is called *broken symmetry*. Anderson explains it in this way in a book of [1984](#anderson-1984).
+**Broken symmetry** means that a large system takes a state which has less symmetry than the laws that its parts obey ([1984](#anderson-1984)). Water looks the same in every direction. When it freezes, the atoms stand in rows, and one direction can be told from another. The laws prefer none of the directions. But the symmetrical state has become unstable, and one of many equal states is taken. So ice, regular as it is, has *less* symmetry than water ([Moon and LaRock](#moon-2021)). Anderson did not invent the idea. He came to it through *antiferromagnets*, in which neighbouring atoms point in opposite directions, and used it to explain how something new arises when very many parts are together ([Premala Chandra, Piers Coleman and Clare Yu](#chandra-2025)).
 
-**Something new.** Push a stick at one end, and the other end moves too. Between the atoms there are only forces from neighbour to neighbour. None reaches from one end to the other. And yet the stick is rigid. This belongs to the whole, he writes with [Daniel Stein](#anderson-1987), and not to any of the atoms. Here one sees why one does not get back from the laws to the things.
+**Size and symmetry.** The larger a system is, the less its state need show the symmetry of its laws. The essay of 1972 shows this in three steps. In a small molecule such as ammonia the symmetry of the laws is still to be seen. Its nitrogen atom swings from one side to the other so fast that on the average neither is preferred. A sugar molecule is larger. The laws would allow two forms of it, like a left and a right hand. But the sugar that living things make has always the same form and does not change over. A crystal, finally, has an order of which nothing can be found in the laws.
 
-**Heavy light.** In a metal that conducts without resistance, light behaves as if it had weight. That is why a magnetic field gets only a little way into it. In [1963](#anderson-1963) he proposed that something like this could happen in empty space, and that the particles that carry the nuclear forces have their mass from it. [Peter Higgs](#higgs-1964) and others worked this out the year after.
+**Rigidity** means that a body moves as one. If one pushes a stick at one end, the other end moves too, though the atoms act only on their neighbours. So it belongs to the whole and to no single atom. It follows from broken symmetry, Anderson and [Daniel Stein](#anderson-1987) write (1987).
+
+**Dissipative structures** are patterns that last only while energy flows through them. [Ilya Prigogine](/positioning/persons/p/prigogine/) had put forward a theory of them. Anderson and [Stein](#anderson-1987) doubt that they can have a theory like that of crystals.
+
+**The Anderson–Higgs mechanism** explains how particles that carry a force can get their mass. In a *superconductor*, a metal that conducts without resistance, light behaves as if it had mass, and so a magnetic field enters it only a little way. In [1963](#anderson-1963) Anderson suggested that something similar might give mass to the particles that carry the nuclear forces. How a broken symmetry can do this in agreement with relativity was shown the year after by [François Englert and Robert Brout](#englert-1964) and by [Peter Higgs](#higgs-1964).
 
 ---
 
 ## Disorder
 
-**Caught.** An electron runs through a perfect crystal like a wave. It was thought that impurities only slow it down. In [1958](#anderson-1958) Anderson showed that with enough disorder it does not get through at all. The wave stays in one place, and the metal is no longer a metal. Hardly anyone believed it, he said in his [Nobel lecture](#anderson-1977), and hardly anyone saw what it meant. And one of those who did not fully understand it at first was the author.
+**Anderson localisation** means that with enough disorder an electron no longer passes through a material ([1958](#anderson-1958)). An electron moves through a perfect crystal like a wave, and it had been thought that impurities only slow it down. Anderson showed that the wave can come to be held in one region, so that the metal turns into an insulator.
 
-**Two neighbours who want opposite things.** Put a few atoms of manganese into copper. Each is a small magnet. Some pairs want to point the same way and others the opposite way. So it happens that one neighbour asks an atom to point upwards and another asks it to point downwards. It cannot please both. This is called *frustration*. There is then not one best arrangement but very many good ones. With Sam Edwards he found in [1975](#edwards-1975) how one can calculate with this. Gérard Toulouse and Giorgio Parisi led it to a full solution. It was then used for quite different things: for computer science, for the folding of proteins, for networks of nerve cells.
+**Spin glasses** are magnets in which the small magnets of the atoms are frozen in directions without order, such as copper with a few atoms of manganese. Some pairs of these atoms want to point the same way and others opposite ways. With Sam Edwards Anderson found in [1975](#edwards-1975) a way to calculate with such disorder. Gérard Toulouse and Giorgio Parisi led it to a full solution, he says in his [Nobel biography](https://www.nobelprize.org/prizes/physics/1977/anderson/biographical/), and it was then used for computer science, the folding of proteins and networks of nerve cells.
 
-**Wholes that do not last.** Can one understand living things in the same way? A living being is ordered, and energy flows through it all the time. [Ilya Prigogine](/positioning/persons/p/prigogine/) had put forward a theory for such cases. Anderson and Stein doubted that there is one. A crystal is rigid and lasts. The patterns in a heated liquid do not.
+**Frustration** means that not all parts of a system can be satisfied at once. One neighbour asks an atom to point upwards, another asks it to point downwards. So there is not one best arrangement but very many good ones. Anderson used the word in a lecture of 1976, and Toulouse gave it its exact meaning ([Stein](#stein-2015)).
 
 ---
 
-## Critics
+## Criticism
 
-**All arrows point the same way.** The physicist [Steven Weinberg](#weinberg-1987) (1987) does not deny that something new appears at each level. But some laws explain others. The arrows of explanation run together, and they do so in nature and not only in our plans for research. In this sense particle physics is more basic. Anderson accepts the common laws. The two differ, says [Elena Castellani](#castellani-2002), about what is *fundamental*. For the one it is where the questions end. For the other it is wherever one has to find new principles.
+**The arrows of explanation.** Particle physics is more fundamental in one sense, argued [Steven Weinberg](#weinberg-1987) (1987). If one asks again and again why something is so, the explanations lead there from everywhere. He does not deny that new things appear at each level. The two differ about the word *fundamental*, says [Elena Castellani](#castellani-2002) (2002). For Weinberg it is where the questions end, and for Anderson wherever new principles have to be found.
 
-**New and still derived.** The philosopher [Jeremy Butterfield](#butterfield-2011) (2011) calls his answer "Less is different". One need not choose. When water freezes something new happens. All the same one can derive it, if one calculates as if there were infinitely many atoms. And a weaker form of it appears already when there are only many. So something can be new and still follow from the parts.
+**New and still derivable.** Emergence and reduction do not exclude each other, argues [Jeremy Butterfield](#butterfield-2011) (2011). When water freezes something new happens, and yet one can derive it, if one calculates as if there were infinitely many atoms.
 
 ---
 
@@ -57,14 +63,17 @@ Why not? With every new level of complexity something entirely new appears. To u
 - <span id="anderson-1958"></span>**Anderson, P. W.** (1958). [Absence of diffusion in certain random lattices](https://doi.org/10.1103/PhysRev.109.1492). *Physical Review* 109(5): 1492–1505.
 - <span id="anderson-1963"></span>**Anderson, P. W.** (1963). [Plasmons, gauge invariance, and mass](https://doi.org/10.1103/PhysRev.130.439). *Physical Review* 130(1): 439–442.
 - <span id="anderson-1972"></span>**Anderson, P. W.** (1972). [More is different: broken symmetry and the nature of the hierarchical structure of science](https://doi.org/10.1126/science.177.4047.393). *Science* 177(4047): 393–396.
-- <span id="anderson-1977"></span>**Anderson, P. W.** (1977). [Local moments and localized states](https://www.nobelprize.org/uploads/2018/06/anderson-lecture-1.pdf). Nobel lecture, 8 December 1977.
 - <span id="anderson-1984"></span>**Anderson, P. W.** (1984). [*Basic Notions of Condensed Matter Physics*](https://doi.org/10.4324/9780429494116). Menlo Park, CA: Benjamin/Cummings (linked: the CRC Press reissue, 2018).
 - <span id="anderson-1987"></span>**Anderson, P. W.** and Daniel L. Stein (1987). [Broken symmetry, emergent properties, dissipative structures, life: are they related?](https://doi.org/10.1007/978-1-4613-0883-6_24) In F. Eugene Yates (ed.), *Self-Organizing Systems: The Emergence of Order*, 445–457. New York: Plenum.
+- <span id="anderson-1992"></span>**Anderson, P. W.** (1992). [Complexity II: the Santa Fe Institute](https://doi.org/10.1063/1.2809684). *Physics Today* 45(6): 9–11.
 - <span id="butterfield-2011"></span>**[Butterfield, Jeremy](https://en.wikipedia.org/wiki/Jeremy_Butterfield)** (2011). [Less is different: emergence and reduction reconciled](https://doi.org/10.1007/s10701-010-9516-1). *Foundations of Physics* 41(6): 1065–1135.
 - <span id="castellani-2002"></span>**Castellani, Elena** (2002). [Reductionism, emergence, and effective field theories](https://arxiv.org/abs/physics/0101039). *Studies in History and Philosophy of Modern Physics* 33(2): 251–267.
+- <span id="chandra-2025"></span>**Chandra, Premala**, Piers Coleman and Clare C. Yu (2025). [Philip Warren Anderson](https://arxiv.org/abs/2510.20865). Royal Society biographical memoir. arXiv:2510.20865.
 - <span id="edwards-1975"></span>**[Edwards, S. F.](https://en.wikipedia.org/wiki/Sam_Edwards_%28physicist%29)** and P. W. Anderson (1975). [Theory of spin glasses](https://doi.org/10.1088/0305-4608/5/5/017). *Journal of Physics F: Metal Physics* 5(5): 965–974.
+- <span id="englert-1964"></span>**[Englert, François](https://en.wikipedia.org/wiki/Fran%C3%A7ois_Englert)** and [Robert Brout](https://en.wikipedia.org/wiki/Robert_Brout) (1964). [Broken symmetry and the mass of gauge vector mesons](https://doi.org/10.1103/PhysRevLett.13.321). *Physical Review Letters* 13(9): 321–323.
 - <span id="higgs-1964"></span>**[Higgs, Peter W.](https://en.wikipedia.org/wiki/Peter_Higgs)** (1964). [Broken symmetries and the masses of gauge bosons](https://doi.org/10.1103/PhysRevLett.13.508). *Physical Review Letters* 13(16): 508–509.
 - <span id="moon-2021"></span>**Moon, Joon-Young** and Eric LaRock (2021). [On emergence from the perspective of symmetry-breaking in physical science](https://arxiv.org/abs/1705.11075). arXiv: 1705.11075.
+- <span id="stein-2015"></span>**Stein, Daniel L.** (2015). [Frustration and fluctuations in systems with quenched disorder](https://arxiv.org/abs/1406.0816). In *PWA90: A Lifetime of Emergence*, 169–186. Singapore: World Scientific.
 - <span id="weinberg-1987"></span>**[Weinberg, Steven](https://en.wikipedia.org/wiki/Steven_Weinberg)** (1987). [Newtonianism, reductionism and the art of congressional testimony](https://doi.org/10.1038/330433a0). *Nature* 330(6147): 433–437.
 
 ---

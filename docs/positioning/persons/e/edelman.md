@@ -1,66 +1,70 @@
 ---
 layout: default
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 title: "Gerald Edelman (1929–2014)"
-description: "Gerald Edelman, biologist: antibodies chosen and not taught, selection in the brain, the to and fro between its parts, and consciousness."
-summary: 'A biologist who shared the 1972 Nobel Prize for the chemical structure of antibodies, then turned to the brain. His Neural Darwinism, the theory of neuronal group selection, holds that experience selects among neuronal groups, coordinated by reentrant signalling, which he also proposed as a basis of consciousness.'
+description: "Gerald Edelman, biologist: antibodies, the theory of neuronal group selection, reentry, degeneracy, primary consciousness and the dynamic core."
+summary: 'Gerald Edelman was the American biologist who saw the brain as formed by selection within a single lifetime. In the body a germ does not teach the cells what to make. It selects those that already fit. Edelman, who helped to show how antibodies are built, looked for the same principle in the brain. His *theory of neuronal group selection*, or *Neural Darwinism*, says that a growing brain forms very many different circuits, and that experience strengthens some of them. Signals that run back and forth between brain areas (*reentry*) bring them together, and are to explain consciousness.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Edelman
 
 # Gerald Edelman (1929–2014)
 
-[Gerald Edelman](https://www.nobelprize.org/prizes/medicine/1972/edelman/biographical/), who helped to show how antibodies are built and then sought the same principle in the brain, was born in New York in 1929. He studied medicine in Pennsylvania and took a second doctorate at the Rockefeller Institute in New York in 1960, where he stayed as professor until 1992. In 1972 he received the Nobel Prize together with Rodney Porter. In 1981 he founded an institute for the neurosciences, which later moved to La Jolla in California. He died there in 2014.
+{% include person-summary.html %}
+
+[Edelman](https://www.nobelprize.org/prizes/medicine/1972/edelman/biographical/) was born in New York in 1929. He studied medicine in Pennsylvania, and in 1960 took a second doctorate at the Rockefeller Institute in New York, where he remained as professor until 1992. In 1972 he shared the Nobel Prize with Rodney Porter for discoveries about the chemical structure of antibodies. After that he turned to the brain. In 1981 he founded the Neurosciences Institute, which later moved to La Jolla in California. He died there in 2014.
 
 ---
 
-## Many first, then choice
+## Selection in the body
 
-How does the body find a weapon against a germ that it has never met? One could think that it takes the measure of the germ and makes something that fits. It is not so. The body holds a very large stock of different antibodies. Most of them are never needed. If a germ comes, the cells whose antibodies happen to fit multiply. It is not taught but chosen. The theory came from Niels Jerne and Macfarlane Burnet, as Edelman says in his [Nobel lecture](#edelman-1972). He himself had taken the antibody apart. It consists of long and short chains. One part of them is the same in all of one kind. The other differs from one antibody to the next, and so there can be so many.
+**Clonal selection** is the theory that the body makes many different antibodies beforehand, and that a germ only selects among them. The cells whose antibody happens to fit the germ multiply. The theory came from Niels Jerne and Macfarlane Burnet, as Edelman says in his [Nobel lecture](#edelman-1972). His own work on the structure of the antibody showed how it is possible in chemical terms. An antibody consists of long and short chains. One part of them is the same in all antibodies of a kind. The other part varies from one antibody to the next, and so there can be a very great number.
 
 ---
 
-## And in the brain?
+## Selection in the brain
 
-In a piece of the cortex of a cubic millimetre there are about a billion connections. They cannot all be written in the genes. So even in twins they are not the same. Nor does the world tell us what is in it. There is no label on the things. How does a brain come to find its way?
+**The theory of neuronal group selection**, which Edelman also called **Neural Darwinism**, says that the brain is not programmed like a computer, but formed by selection. He set it out first in [*The Mindful Brain*](#edelman-1978) (1978) and in full in [*Neural Darwinism*](#edelman-1987) (1987). What is selected is not single nerve cells but *neuronal groups*, cells that are closely connected and mostly fire together. This is *somatic selection*, among groups of cells within one body during its lifetime, and not among organisms over generations ([Oliver Sacks](#sacks-1993), 1993). The theory is told beside other theories of the brain under [process models](/positioning/subjects/c/cognition/neuroscience/process-models/). It has three parts ([2011](#edelman-2011)): developmental selection, experiential selection and reentry.
 
-Not like a computer, says Edelman. It is not given a program. Here too there is first a great number, and then a choice. This is the thought of [*Neural Darwinism*](#edelman-1987) (1987). While the brain grows, the nerves branch and connect in many ways, and no two brains come out alike. Then what one lives through makes some connections stronger and others weaker. Not single cells are chosen but groups of them that are active together. What counts as good is not left entirely open. Something inborn tells us what is good and bad for us, ([2011](#edelman-2011)); it can signal hunger or fear ([Krichmar](https://arxiv.org/abs/2105.10461)).
+**Developmental selection** is the forming of very many different circuits while the brain grows. Nerve cells branch and connect in many ways, and the genes cannot determine every connection. So no two brains are alike, not even those of twins. The circuits that result are the *primary repertoire*.
 
-**To and fro.** In the brain one place deals with colour, another with movement, and none sees the whole. How do they come together? They talk to each other all the time, on very many paths and in both directions at once. Edelman calls this [*reentry*](#edelman-2013). It is not the same as feedback. In feedback something is reported back so that a mistake can be put right. Here nobody knows what would be right.
+**Experiential selection** is the strengthening of some connections and the weakening of others by what an animal experiences. It goes on throughout life, and the circuits that result are the *secondary repertoire*. The selection is not left entirely open. Inborn *value systems* tell the animal what is good or bad for it, such as food or danger.
 
-An experiment by others shows what he means. One eye is shown one picture and the other eye another. One does not see both. One sees now the one and now the other, and it changes every few seconds. What comes from outside has remained the same. But while one sees a picture, distant places of the brain that have to do with it are more in step with each other.
+**Reentry** is the constant passing of signals between brain areas, in both directions and along many parallel paths ([2013](#edelman-2013)). It brings the activity of the areas into step. One area deals with colour and another with movement, and no area sees the whole. That we still see one thing is for Edelman the work of reentry. It is not *feedback*, by which an error is reported back and corrected.
 
-**Different, and yet the same.** Many antibodies can seize the same germ. One can lift an arm with different muscles. In some people the bridge between the two halves of the brain is missing from birth, and in several it was found only by a scan, though fine tests show small differences. With [Joseph Gally](#edelman-2001) (2001) he calls this *degeneracy*. It is not the same as having a part twice. Here different things can do the same. Without this there could be no selection, they say, and wherever there has been selection one finds it.
+**Perceptual categorisation** is the sorting of what one meets into kinds. The world carries no labels, Edelman holds, and so the brain has to do this by itself. For him selection and reentry explain how it can.
+
+**Degeneracy** is the ability of parts with a different structure to do the same thing ([Edelman and Joseph Gally](#edelman-2001), 2001). Different antibodies can bind the same germ, and one can lift an arm with different muscles. It is not the same as having one part twice. Selection needs degeneracy, they argue, and also always brings it about.
+
+**Brain-based devices** are robots that are built according to the theory. At Edelman's institute they had wheels, sensors for sight and touch, and a simulated brain. Their behaviour was not programmed. They were given only simple values, such as that light is better than no light, and learnt from there ([Sacks](#sacks-1993); [Jeffrey Krichmar](#krichmar-2021)).
 
 ---
 
 ## Consciousness
 
-An animal without language also sees a scene before it. It joins what it sees now to what it has learnt to be good or bad. Edelman calls this *primary* consciousness, or [*the remembered present*](#edelman-1989) (1989). We have language, and so we also know that we are conscious. We can speak of yesterday and of tomorrow.
+**Primary consciousness** is the awareness of a scene in the present. For Edelman an animal has it when it joins what it perceives now to what it has learnt to be good or bad. He therefore called it [*the remembered present*](#edelman-1989) (1989).
 
-Every such moment is one out of very many that it could have been. This comes about, he thinks, when groups in the cortex and in the thalamus, which lies deep in the brain, are joined by the to and fro. Which groups they are changes from one moment to the next. With Giulio Tononi he called this the *dynamic core* ([*A Universe of Consciousness*](#edelman-2000), 2000).
+**Higher-order consciousness** is the consciousness of being conscious. It brings with it a self, a past and a future, and in human beings it is bound up with language.
 
-Does consciousness then do anything? No, he says. What does something is the nerves that go with it. [David Chalmers](/positioning/persons/c/chalmers/) asks why there is any experience at all, and calls this the hard problem. It needs no solution, answers Edelman, but a cure. And no measure of integration alone, he says, explains consciousness ([2011](#edelman-2011), with Joseph Gally and [Bernard Baars](/positioning/persons/b/baars/)).
+**The dynamic core** is a changing set of neuronal groups in the cortex and the thalamus that are joined by reentry. For Edelman and Giulio Tononi consciousness arises from it ([1998](#tononi-1998), and [*A Universe of Consciousness*](#edelman-2000), 2000). Which groups belong to it changes from moment to moment, and so each conscious moment is one out of very many that were possible. Tononi went on from here to his *integrated information theory*, which measures consciousness by how far a system integrates information ([2004](#tononi-2004)). Edelman did not follow him in this. No measure of integration alone, he said, can explain consciousness ([2011](#edelman-2011), with Gally and [Bernard Baars](/positioning/persons/b/baars/)).
 
-**On wheels.** If the theory is right, one should be able to build something according to it. At his institute there were wheeled robots with sensors for sight and touch and a brain in the computer. One did not tell them what to do. One only gave them something that they found good. Then they learnt ([Jeffrey Krichmar](https://arxiv.org/abs/2105.10461) describes them).
+**The hard problem** is the question of [David Chalmers](/positioning/persons/c/chalmers/) why there is any experience at all. It needs no solution, Edelman answers, but a cure. Consciousness does nothing by itself, he holds. What has effects is the activity of the brain that goes with it.
 
 ---
 
-## Critics
+## Criticism
 
-**Where is the likeness to Darwin?** The biologist [Francis Crick](/positioning/persons/c/crick/) could not find any that was of use ([1989](#crick-1989)). That connections become stronger or weaker is said by almost all theories of neural nets. One should simply speak of the forming of groups. The biologist Richard Michod came to the opposite result. Groups that react differently are like animals that have different numbers of young.
+**The likeness to Darwin.** That connections become stronger or weaker is part of almost every theory of nerve networks, objected [Francis Crick](/positioning/persons/c/crick/) ([1989](#crick-1989)). He found no useful likeness to evolution, and preferred to speak of the formation of groups. Richard Michod came to the opposite result: groups that respond differently are for him like organisms that reproduce differently (both in [Fernando and others](#fernando-2012)).
 
-**Nobody has children here.** What the quarrel was about is explained by [Chrisantha Fernando, Eörs Szathmáry and Phil Husbands](#fernando-2012) (2012). If something succeeds in evolution, there are copies of it, and the copies inherit what made it succeed. A group of nerves becomes stronger. But it is not copied. In a wide sense, as [George Price](/positioning/persons/p/price/) has put it, one can call this selection. Darwin's evolution it is not. The three ask whether there may not be real copying in the brain after all.
-
-**From the animal to language.** The evidence is about how animals tell things apart. And yet an article on the theory used it to explain language too. A link has been skipped, wrote the biologist [Francisco Ayala](#ayala-1987) (1987).
+**Selection without copies.** In evolution what succeeds is copied, and the copies inherit what made it succeed. A group of nerve cells becomes stronger, but it is not copied, object [Chrisantha Fernando, Eörs Szathmáry and Phil Husbands](#fernando-2012) (2012). In the wide sense of [George Price](/positioning/persons/p/price/) this can still be called selection, they grant, but it is not Darwin's evolution.
 
 ---
 
 ## References
 
-- <span id="ayala-1987"></span>**[Ayala, Francisco J.](https://en.wikipedia.org/wiki/Francisco_J._Ayala)** and others (1987). [Neural Darwinism: an exchange](https://www.nybooks.com/articles/1987/03/12/neural-darwinism-an-exchange/). *New York Review of Books*, 12 March 1987.
 - <span id="crick-1989"></span>**[Crick, Francis](/positioning/persons/c/crick/)** (1989). [Neural Edelmanism](https://doi.org/10.1016/0166-2236%2889%2990019-2). *Trends in Neurosciences* 12(7): 240–248.
 - <span id="edelman-1972"></span>**Edelman, Gerald M.** (1972). [Antibody structure and molecular immunology](https://www.nobelprize.org/uploads/2018/06/edelman-lecture.pdf). Nobel Lecture, 12 December 1972. Also in [*Science*](https://doi.org/10.1126/science.180.4088.830) 180(4088): 830–840, 1973.
+- <span id="edelman-1978"></span>**Edelman, Gerald M.** and [Vernon B. Mountcastle](https://en.wikipedia.org/wiki/Vernon_Benjamin_Mountcastle) (1978). *The Mindful Brain: Cortical Organization and the Group-Selective Theory of Higher Brain Function*. Cambridge, MA: MIT Press.
 - <span id="edelman-1987"></span>**Edelman, Gerald M.** (1987). *Neural Darwinism: The Theory of Neuronal Group Selection*. New York: Basic Books.
 - <span id="edelman-1989"></span>**Edelman, Gerald M.** (1989). *The Remembered Present: A Biological Theory of Consciousness*. New York: Basic Books.
 - <span id="edelman-2000"></span>**Edelman, Gerald M.** and [Giulio Tononi](https://en.wikipedia.org/wiki/Giulio_Tononi) (2000). *A Universe of Consciousness: How Matter Becomes Imagination*. New York: Basic Books.
@@ -68,3 +72,7 @@ Does consciousness then do anything? No, he says. What does something is the ner
 - <span id="edelman-2011"></span>**Edelman, Gerald M.**, Joseph A. Gally and [Bernard J. Baars](/positioning/persons/b/baars/) (2011). [Biology of consciousness](https://doi.org/10.3389/fpsyg.2011.00004). *Frontiers in Psychology* 2: 4.
 - <span id="edelman-2013"></span>**Edelman, Gerald M.** and Joseph A. Gally (2013). [Reentry: a key mechanism for integration of brain function](https://doi.org/10.3389/fnint.2013.00063). *Frontiers in Integrative Neuroscience* 7: 63.
 - <span id="fernando-2012"></span>**Fernando, Chrisantha**, [Eörs Szathmáry](https://en.wikipedia.org/wiki/E%C3%B6rs_Szathm%C3%A1ry) and Phil Husbands (2012). [Selectionist and evolutionary approaches to brain function: a critical appraisal](https://doi.org/10.3389/fncom.2012.00024). *Frontiers in Computational Neuroscience* 6: 24.
+- <span id="krichmar-2021"></span>**Krichmar, Jeffrey L.** (2021). [Edelman's steps toward a conscious artifact](https://arxiv.org/abs/2105.10461). arXiv:2105.10461.
+- <span id="sacks-1993"></span>**[Sacks, Oliver](https://en.wikipedia.org/wiki/Oliver_Sacks)** (1993). [Making up the mind](https://www.nybooks.com/articles/1993/04/08/making-up-the-mind/). *New York Review of Books*, 8 April 1993.
+- <span id="tononi-1998"></span>**[Tononi, Giulio](https://en.wikipedia.org/wiki/Giulio_Tononi)** and Gerald M. Edelman (1998). [Consciousness and complexity](https://doi.org/10.1126/science.282.5395.1846). *Science* 282(5395): 1846–1851.
+- <span id="tononi-2004"></span>**[Tononi, Giulio](https://en.wikipedia.org/wiki/Giulio_Tononi)** (2004). [An information integration theory of consciousness](https://doi.org/10.1186/1471-2202-5-42). *BMC Neuroscience* 5: 42.

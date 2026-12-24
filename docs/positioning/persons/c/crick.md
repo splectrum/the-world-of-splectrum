@@ -48,7 +48,7 @@ summary: 'Francis Crick was the English biologist who with James Watson found th
 
 **The astonishing hypothesis** is that the whole mental life of a person is the work of nerve cells. Your joys and sorrows, your memories and your sense of who you are "are in fact no more than the behavior of a vast assembly of nerve cells" ([1994](#crick-1994), quoted by [Siegel and Callaway](#siegel-2004)). Crick saw no need for any force in life or mind that is not material.
 
-**Against neural Darwinism.** [Gerald Edelman](/positioning/persons/e/edelman/) held that groups of nerve cells are selected in the growing brain, as living things are in evolution. Crick found no useful likeness between the two ([1989](#crick-1989)). Nearly every theory of nerve networks, he objected, has connections that become stronger or weaker, and he would rather speak of groups being formed.
+**Against neural Darwinism.** [Gerald Edelman](/positioning/persons/e/edelman/) held that groups of nerve cells are selected, first in the growing brain and then by experience, as living things are in evolution. Crick found no useful likeness between the two ([1989](#crick-1989)). Nearly every theory of nerve networks, he objected, has connections that become stronger or weaker, and he would rather speak of groups being formed.
 
 ---
 

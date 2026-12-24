@@ -47,7 +47,7 @@ They are not a blueprint, and she thought later that *best practices* might have
 
 ## Institutions
 
-**Polycentric governance.** A *polycentric* system has many centres of decision that are formally independent of each other. The idea comes from [Vincent Ostrom, Charles Tiebout and Robert Warren](#ostrom-v-1961) (1961). Elinor Ostrom tested it on the police in eighty American city regions. No large force did better on patrol than the small and middling ones, while for laboratories and radio a few large units were better. Many centres, she concluded, need not mean chaos ([prize lecture](#ostrom-2009)). She applied the same thought to the climate: towns, countries and groups of countries can begin without waiting for the whole world to agree, though not without risks ([2009b](#ostrom-2009b)).
+**Polycentric governance.** A *polycentric* system has many centres of decision that are formally independent of each other. [Michael Polanyi](/positioning/persons/p/polanyi/) had used the word in 1951 ([Paul Aligica and Vlad Tarko](#aligica-2012)). For government the idea was worked out by [Vincent Ostrom, Charles Tiebout and Robert Warren](#ostrom-v-1961) (1961). Elinor Ostrom tested it on the police in eighty American city regions. No large force did better on patrol than the small and middling ones, while for laboratories and radio a few large units were better. Many centres, she concluded, need not mean chaos ([prize lecture](#ostrom-2009)). She applied the same thought to the climate: towns, countries and groups of countries can begin without waiting for the whole world to agree, though not without risks ([2009b](#ostrom-2009b)).
 
 **Institutional diversity.** Rules differ widely from place to place, and there is no arrangement that is best for all. Handing everything to the state, to private owners or to communities can each fail ([prize lecture](#ostrom-2009); [*Understanding Institutional Diversity*](#ostrom-2005), 2005).
 
@@ -66,6 +66,7 @@ The geographer [David Harvey](#harvey-2011) (2011) objects that most of her case
 ## References
 
 - <span id="acheson-2011"></span>**Acheson, James M.** (2011). [Ostrom for anthropologists](https://doi.org/10.18352/ijc.245). *International Journal of the Commons* 5(2): 319–339.
+- <span id="aligica-2012"></span>**Aligica, Paul D.** and Vlad Tarko (2012). [Polycentricity: from Polanyi to Ostrom, and beyond](https://doi.org/10.1111/j.1468-0491.2011.01550.x). *Governance* 25(2): 237–262.
 - <span id="cox-2010"></span>**Cox, Michael**, Gwen Arnold and Sergio Villamayor-Tomás (2010). [A review of design principles for community-based natural resource management](https://www.ecologyandsociety.org/vol15/iss4/art38/). *Ecology and Society* 15(4): 38.
 - <span id="hardin-1968"></span>**[Hardin, Garrett](https://en.wikipedia.org/wiki/Garrett_Hardin)** (1968). [The tragedy of the commons](https://doi.org/10.1126/science.162.3859.1243). *Science* 162(3859): 1243–1248.
 - <span id="hardin-1998"></span>**[Hardin, Garrett](https://en.wikipedia.org/wiki/Garrett_Hardin)** (1998). [Extensions of "The tragedy of the commons"](https://doi.org/10.1126/science.280.5364.682). *Science* 280(5364): 682–683.

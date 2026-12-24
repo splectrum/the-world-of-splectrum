@@ -1,56 +1,54 @@
 ---
 layout: default
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 title: "W. Ross Ashby (1903–1972)"
-description: "W. Ross Ashby, psychiatrist: the kitten and the fire, a machine that adapts by chance, variety against variety, and the regulator as model."
-summary: 'A British psychiatrist who asked how behaviour comes to fit, and built a machine that adapts. Known for the homeostat and ultrastability of *Design for a Brain* (1952), the law of requisite variety of *An Introduction to Cybernetics* (1956), and the good regulator theorem (with Roger Conant).'
+description: "W. Ross Ashby, psychiatrist and cyberneticist: ultrastability and the homeostat, the law of requisite variety and the good regulator theorem."
+summary: 'W. Ross Ashby was the psychiatrist and cyberneticist who asked how a mechanism can adapt. An animal changes at random when something vital goes wrong, he argued, and keeps what works (*ultrastability*). His machine, the *homeostat*, did the same. In *cybernetics*, the science of control in animals and machines, he stated the *law of requisite variety*: to hold something steady one needs at least as many different answers as there are disturbances that each need their own. With Roger Conant he argued that the simplest of the best regulators is a model of what it regulates.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Ashby
 
 # W. Ross Ashby (1903–1972)
 
-[W. Ross Ashby](http://www.rossashby.info/biography.html), the psychiatrist who built a machine that adapts, was born in London in 1903. He studied zoology in Cambridge and then medicine in London. From 1930 he worked in mental hospitals, as a psychiatrist and in the laboratory. From 1928 to the end of his life he kept a journal on how the brain might work, in 25 volumes. In Gloucester he built the *homeostat*, which first ran in March 1948. From 1961 to 1970 he taught at the University of Illinois, in the laboratory of [Heinz von Foerster](/positioning/persons/v/von-foerster/). He died near Bristol in 1972.
+{% include person-summary.html %}
+
+[Ashby](http://www.rossashby.info/biography.html) was born in London in 1903. He studied zoology in Cambridge and then medicine in London, and from 1930 worked in mental hospitals as a psychiatrist and researcher. From 1928 to the end of his life he kept a journal on how the brain might work. From 1961 to 1970 he taught at the University of Illinois, in the Biological Computer Laboratory of [Heinz von Foerster](/positioning/persons/v/von-foerster/). He died near Bristol in 1972.
 
 ---
 
-## How behaviour comes to fit
+## Adaptation
 
-**The kitten and the fire.** A kitten that meets a fire for the first time may walk almost into it, or spit at it, or dab at it with a paw. Later the cat sits where it is neither too hot nor too cold. When the fire burns lower it moves nearer. This was not born with it. What has changed in its brain? And why is the change usually for the better? So Ashby asks in [*Design for a Brain*](#ashby-1952) (1952).
+**Essential variables** are what must stay within limits if an animal is to live, such as the warmth of its skin ([*Design for a Brain*](#ashby-1952), 1952). Behaviour is *adapted*, for Ashby, when it keeps them there. A kitten may walk almost into its first fire. Later the cat sits where it is neither too hot nor too cold, and moves nearer when the fire burns lower. Ashby wants to explain such a change without a special force of life, and without saying that the cat acts for the sake of a later use.
 
-He sets himself strict rules. No special force of life may be brought in. And one may not say that the cat does something because it will be useful later. That it looks like this is just what has to be explained.
+**Ultrastability** is the ability of a system to change itself until its essential variables are back within their limits. It has two loops. In the first the animal and its surroundings act on each other. When an essential variable goes out of bounds, a second loop makes a random change in the animal itself, and so a new way of behaving comes about. If this does not help, there is another change. If it does, the changes stop. No change has a goal, but what works is kept.
 
-**What must not go wrong.** An animal can only live if certain things stay within limits, the warmth of its skin for example. He calls these the *essential variables*. Behaviour fits when it keeps them there.
+**The homeostat** was a machine that adapts by ultrastability. Ashby built it to test the idea, and it first ran in 1948. It had four parts, each with a magnet that could swing, and each acted on the others. When a magnet swung too far, a switch gave its part a new setting. The machine went on in this way until all four were at rest in the middle, even after somebody had reversed one of its connections.
 
-**Trying until it works.** For this, says the [second edition](#ashby-1960) (1960), one needs two loops. In the first, the animal acts on its surroundings and they act on it. As long as all is well, nothing else happens. But when an essential variable goes out of bounds, a second loop sets in. It changes something in the animal itself, by chance and with a jump. A new way of behaving is the result. If this does not help, there is another jump. When it does help, the jumps stop, and the way of behaving stays. No jump has a goal. It is only that what works is kept. He calls such a system *ultrastable*.
-
-**The pilot that is wired the wrong way round.** Suppose somebody connects an automatic pilot to the ailerons on the wings the wrong way round. When the plane tilts it makes the tilt worse, and it goes on like that to the end. An ultrastable pilot would at first do the same. But when the tilt becomes too great, it changes its own settings, until it finds one that brings the plane level again. One could connect it in any way one liked.
-
-**The machine.** The homeostat had four parts, each with a magnet that could swing. Each acted on the others. When a magnet swung too far, a switch gave this part a new setting. There were 390,625 combinations. The machine went on until all four magnets were at rest in the middle. Then one could disturb it, or even turn round one of its connections, and it would find its way again.
-
-**Is chance not much too slow?** Ashby raises this [himself](#ashby-1960) in the second edition (1960). Imagine a thousand wheels, and each is to show an A. If one has to spin all of them until they show it at the same time, the world will not last long enough. But if each wheel that shows an A may stay as it is, it is done in a few seconds. So a brain must be able to keep its partial successes. Its parts must adapt with some independence from each other.
-
-And it does not have to do everything by itself. The genes leave a part of the work to the world outside. The kitten gets from them the wish to play. The finer points of catching mice it learns from the mouse.
+**Partial adaptation** means that a brain adapts part by part and keeps each success ([second edition](#ashby-1960), 1960). If everything had to come right at once by chance, it would take far too long. Think of a thousand wheels with letters on them, which are all to show an A. If they must do so at the same moment, one could spin them for ever. If each wheel that shows an A may stay as it is, it is soon done. So the parts of a brain must be able to adapt with some independence from one another. Nor, for Ashby, need everything be inborn. The genes can leave a part of the work to the world: the finer points of catching mice a kitten learns from the mouse.
 
 ---
 
-## What a machine can do
+## Cybernetics
 
-**All possible machines.** In [*An Introduction to Cybernetics*](#ashby-1956) (1956) he describes the new science. It does not ask what a thing is, but what it does. Whether it is a point on a wheel or a voltage in a circuit makes no difference. And it looks at each thing against all that might have happened instead. Why does this egg become a rabbit, and not a dog or a fish?
+**Cybernetics** is the science of "control and communication, in the animal and the machine". [Norbert Wiener](/positioning/persons/w/wiener/) had given it the name and the definition ([1948](#wiener-1948)), and Ashby took over both. Ashby's [*An Introduction to Cybernetics*](#ashby-1956) (1956) sets out its general ideas for physiologists, psychologists and sociologists. Cybernetics asks of a thing not what it is made of, but what it does, and it compares what happens with everything that could have happened instead. *Feedback*, in which parts act on each other in a circle, is for Ashby a natural idea in simple cases, but of little use where very many parts are connected.
 
-**What is the system?** Point at a pendulum and say: that is the system. One has not yet said anything. The pendulum has a length and a position, but also a temperature, impurities in its metal. There is no end to what could be measured. Somebody has to choose what counts. The system is this choice.
+**System and observer.** A *system* is for Ashby a choice that an observer makes. A pendulum has a length and a position, but also a temperature and impurities in its metal, and there is no end to what could be measured. So somebody has to select.
 
-**Variety against variety.** A photographer has twenty subjects. Each needs another distance and another light. If all pictures are to be good, the camera must have at least twenty settings. This holds in general, says Ashby. Something disturbs from outside and can do so in many ways. A regulator is to keep the result the same. If every disturbance needs an answer of its own, and it has fewer answers than there are disturbances, some differences will come through. "Variety can destroy variety", he writes. He calls it the *law of requisite variety*.
+**The law of requisite variety.** *Variety* is Ashby's word for the number of different states that something can be in. The law says that a regulator can hold a result steady only if it has enough different answers for the different disturbances. "Variety can destroy variety", Ashby writes. If a photographer has twenty subjects, and each needs its own setting, the camera must have at least twenty settings. Stafford Beer applied the law to firms and other organisations ([Carlos Gershenson](#gershenson-2014)).
 
-**A good regulator is a model.** A hunter shoots at a pheasant. He has to reckon with its flight, the wind and the light. With Roger Conant he argued in [1970](#conant-1970) that whoever regulates something as well and as simply as possible must be built like the thing itself. Everything in it has a counterpart. So a brain that is to regulate well has to form models of its surroundings as it learns.
+**The good regulator theorem** says that the simplest of the best possible regulators of a system is a model of that system ([Roger Conant and Ashby](#conant-1970), 1970). The paper is called "Every good regulator of a system must be a model of that system". What the regulator does corresponds to what the system does, though not every detail need be there. There may be others that are just as good, the authors grant, but they are needlessly complicated. The two authors conclude that a brain which regulates well must form a model of its surroundings.
+
+**Error correction** is for Ashby the whole work of the brain. "The whole function of the brain is summed up in: error correction", Ashby wrote on one of his [index cards](http://www.rossashby.info/aphorisms.html). [Andy Clark](/positioning/persons/c/clark-a/) put the sentence at the head of his account of the predicting brain ([2013](#clark-2013)).
+
+**Two ways to a general theory of systems.** One can compare the systems that there are and look for what they have in common, as [Ludwig von Bertalanffy](/positioning/persons/b/bertalanffy/) did. Or one can begin with all conceivable systems and narrow them down. The second is Ashby's own way ([1958](#ashby-1958)), and Bertalanffy accepted the distinction, but held that the two ways must work together ([Manfred Drack and David Pouvreau](#drack-2015b)).
 
 ---
 
-## Critics
+## Criticism
 
-**Is there really a model in it?** The proof does not show quite what the title says, find [Nathaniel Virgo and colleagues](#virgo-2025) (2025). It shows that some good regulators are models, not that every one is. There are many artificial creatures that do their task well, and one finds no model in them. What one can always do is to look at a good regulator from outside *as if* it had beliefs about its world. That says something about us as well. The model may be very poor.
+**The model in the regulator.** The proof of 1970 does not carry as far as its title, find [Nathaniel Virgo and colleagues](#virgo-2025) (2025). Many artificial creatures do their task well, and yet no model can be found in them. What one can always do is to describe a good regulator from outside *as if* it had beliefs about its world.
 
-**Is survival all?** [Ezequiel Di Paolo](#di-paolo-2003) sees in the homeostat how a dumb mechanism can look clever. But in an experiment by Ivo Kohler someone wore glasses that were blue on one side and yellow on the other. After some days the wearer saw the colours as before. This person's life had not been in danger for one moment. So why did the wearer adapt? There must be other things that a living being tries to keep. Di Paolo looks for them in its habits.
+**Survival is not everything.** For Ashby adaptation serves to stay alive. But people also adapt where their life is in no danger, objects [Ezequiel Di Paolo](/positioning/persons/d/di-paolo/) ([2003](#di-paolo-2003)). Somebody who wears coloured glasses for some days sees the colours as before. So there must be, he concludes, other things that living beings try to keep, and Di Paolo looks for them in their habits.
 
 ---
 
@@ -58,10 +56,15 @@ And it does not have to do everything by itself. The genes leave a part of the w
 
 - <span id="ashby-1952"></span>**Ashby, W. Ross** (1952). [*Design for a Brain: The Origin of Adaptive Behaviour*](https://archive.org/details/designforbrain00ashb). London: Chapman and Hall (linked: the Wiley printing, New York, 1954); 2nd edition 1960.
 - <span id="ashby-1956"></span>**Ashby, W. Ross** (1956). [*An Introduction to Cybernetics*](https://pespmc1.vub.ac.be/books/IntroCyb.pdf). London: Chapman and Hall (linked: the Principia Cybernetica edition, 1999, with the permission of the Ashby estate).
+- <span id="ashby-1958"></span>**Ashby, W. Ross** (1958). [General systems theory as a new discipline](https://doi.org/10.1007/978-1-4899-0718-9_16). *General Systems* 3: 1–6 (linked: the reprint in *Facets of Systems Science*, 1991, 249–257).
 - <span id="ashby-1960"></span>**Ashby, W. Ross** (1960). [*Design for a Brain: The Origin of Adaptive Behaviour*](https://archive.org/details/designforbrainor00ashb), 2nd edition. London: Chapman and Hall; New York: Wiley (linked: the Wiley printing).
+- <span id="clark-2013"></span>**Clark, Andy** (2013). [Whatever next? Predictive brains, situated agents, and the future of cognitive science](https://doi.org/10.1017/S0140525X12000477). *Behavioral and Brain Sciences* 36(3): 181–204.
 - <span id="conant-1970"></span>**Conant, Roger C.** and W. Ross Ashby (1970). [Every good regulator of a system must be a model of that system](https://doi.org/10.1080/00207727008920220). *International Journal of Systems Science* 1(2): 89–97.
 - <span id="di-paolo-2003"></span>**[Di Paolo, Ezequiel A.](/positioning/persons/d/di-paolo/)** (2003). [Organismically-inspired robotics: homeostatic adaptation and teleology beyond the closed sensorimotor loop](https://users.sussex.ac.uk/~ezequiel/dp-erasmus.pdf). Author's copy.
+- <span id="drack-2015b"></span>**Drack, Manfred** and David Pouvreau (2015). [On the history of Ludwig von Bertalanffy's "General Systemology", and on its relationship to cybernetics – part III: convergences and divergences](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4610108/). *International Journal of General Systems* 44(5): 523–571.
+- <span id="gershenson-2014"></span>**Gershenson, Carlos** (2014). [Requisite variety, autopoiesis, and self-organization](https://arxiv.org/abs/1409.7475). arXiv:1409.7475.
 - <span id="virgo-2025"></span>**Virgo, Nathaniel**, Martin Biehl, Manuel Baltieri and Matteo Capucci (2025). [A "good regulator theorem" for embodied agents](https://doi.org/10.48550/arXiv.2508.06326). arXiv:2508.06326.
+- <span id="wiener-1948"></span>**Wiener, Norbert** (1948). [*Cybernetics: Or Control and Communication in the Animal and the Machine*](https://doi.org/10.7551/mitpress/11810.001.0001). Cambridge, MA: Technology Press; New York: Wiley (linked: the MIT Press reissue of the second edition, 2019).
 
 ---
 

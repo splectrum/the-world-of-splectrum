@@ -99,6 +99,9 @@ What the reports agree on:
 - **Seed *Interrelational pluralism*** (Luhmann): "communication across a system boundary triggers internal operations" holds only loosely, between the systems within society. Between society and what lies outside it Luhmann has no communication.
 - **Ring *Metaphysics***: Luhmann among the process-relational thinkers is a reading of him, not his own label.
 - **Post of 2026-11-08**: has Langton say that life "is" a property of organisation; his sentence is that artificial life "views life as" one.
+- **Post of 2026-09-20** (Edelman): "Edelman was explicit" about the heap of groups, and "nothing is inherited" as a caution of his own, were not found in his work.
+- **Seed *Interrelational pluralism*** (Connolly): "from a noun into a verb" and "not yet legible" were not found as his wording.
+- **Seed *The arrow of time*** (Eddington): "Everything else is indifferent to direction" is his view of physics only; consciousness too, he holds, knows the direction.
 
 ## Lessons of batch 1 for the next batches
 
