@@ -1,51 +1,59 @@
 ---
 layout: default
-lastmod: 2026-09-30
+lastmod: 2026-12-24
 title: "Oswald Spengler (1880–1936)"
-description: "Oswald Spengler's The Decline of the West: cultures as organisms with a fixed life course, culture and civilisation, the prime symbol, Man and Technics."
-summary: 'A philosopher of history whose *The Decline of the West* (1918–22), a morphology of history after Goethe, read world history as the lives of separate high Cultures, each with its prime symbol and a fixed course ending in Civilisation. *Man and Technics* (1931) followed.'
+description: "Oswald Spengler: the morphology of history, high Cultures with a fixed course of life, Culture and Civilisation, The Decline of the West."
+summary: 'Oswald Spengler was the German philosopher of history who held in *The Decline of the West* that world history is not one line from ancient to modern but the lives of separate high *Cultures*. Each, he held, grows, ripens and dies, ending as a *Civilisation* of great cities, money and expansion. Even truth and mathematics differ, for him, from Culture to Culture. A critic answers that if no Culture could understand another, his own book could not have been written.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Spengler
 
 # Oswald Spengler (1880–1936)
 
-[Oswald Spengler](https://en.wikipedia.org/wiki/Oswald_Spengler), the author of [*The Decline of the West*](#spengler-1918) (1918–22), was born on 29 May 1880 in Blankenburg, in the Duchy of Brunswick. He studied at Munich, Berlin and Halle, and took his doctorate at Halle in 1904 with a [dissertation on the metaphysics of Heraclitus](#spengler-1904). After brief posts elsewhere he taught mathematics, science and history at a Hamburg Gymnasium from 1908 to 1911, then gave up teaching and lived in Munich as a private scholar on a small inheritance, writing the *Decline* through the war years. The book made him famous in the years after Germany's defeat. His later books include [*Preussentum und Sozialismus*](#spengler-1919) (1919), [*Der Mensch und die Technik*](#spengler-1931) (1931) and [*Jahre der Entscheidung*](#spengler-1933) (1933). A nationalist and an opponent of the Weimar Republic, he voted for Hitler in 1932 but, after meeting him in 1933, was unimpressed, and his criticism of the regime's racial doctrine left him isolated; *Jahre der Entscheidung*, a bestseller in 1933, was soon suppressed. He died in Munich on 8 May 1936.
+{% include person-summary.html %}
+
+[Spengler](https://en.wikipedia.org/wiki/Oswald_Spengler) was born in Blankenburg in the Harz in 1880. He studied at Munich, Berlin and Halle, taught at a school in Hamburg until 1911, and then lived in Munich as a private scholar on a small inheritance. The first volume of his book made him famous in 1918. A nationalist and an opponent of the Weimar Republic, he voted for Hitler in 1932, was unimpressed on meeting him in 1933, and rejected the Nazis' racial doctrine. He died in 1936.
 
 ---
 
-## Key concepts
+## History
 
-**Morphology of history.** "Goethe gave me method, Nietzsche the questioning faculty," Spengler [wrote](#spengler-1918). From [Goethe](/positioning/persons/g/goethe/) he took the study of living form, reading a type from its instances and grasping each by its shape rather than explaining it by causes. He applied it to history: each Culture is an organism, the comparison of Cultures is a comparison of forms, and what a historian needs is not causal explanation but physiognomic insight into the character of a whole. He called the familiar sequence of ancient, medieval and modern "the Ptolemaic system of history", which puts the West at the centre, and offered his own as its Copernican replacement, in which no Culture holds a privileged place. He set the method against the evolutionary thinking of Darwin's century as well.
+**Morphology of history.** *Morphology*, the study of living form, was [Goethe](/positioning/persons/g/goethe/)'s, and Spengler applied it to history, comparing whole Cultures by their form. "Goethe gave me method, Nietzsche the questioning faculty," he [wrote](#spengler-1918). Nature, he held, is known through causes and laws, while history is a becoming, felt as *destiny*. A form, he held against [Darwin](/positioning/persons/d/darwin/), unfolds from within and is not made by the struggle for existence. By comparing the Cultures he set out to foretell the course of the West.
 
-**The high Cultures.** Spengler counted eight: the Egyptian, Babylonian, Indian, Chinese, Mexican, Classical or Apollonian, Magian or Arabian, and Western or Faustian. Each is expressed by a prime symbol that shapes its mathematics, art, religion and politics alike: the Apollonian by the bounded, present body, the Faustian by infinite space, the Magian by the world as a cavern. Each runs the same course through springtime, summer, autumn and winter, and epochs at the same stage of different Cultures are "contemporaneous", homologous in the way organs of different species are, whatever their dates. [*Der Untergang des Abendlandes*](#spengler-1918) (*The Decline of the West*, 1918–22) laid the Cultures side by side and read them by their corresponding stages, and on that comparison foretold the West's entry into its final phase.
+**Against ancient, medieval and modern.** The usual division of history into ancient, medieval and modern he called "the Ptolemaic system of history", since it puts the West at the centre. His own was to be the Copernican one, in which no Culture has a privileged place (vol. 1).
 
-**Culture and Civilisation.** Civilisation is the last stage of a Culture, what a Culture becomes once its creative impulse is spent: the world city in place of the country, money and mass politics in place of tradition, expansion in place of inner growth, and at the end Caesarism, rule by force and personality. Rome was the Civilisation of the Classical Culture, and the West, on Spengler's reading, had entered its own Civilisation in the nineteenth century. The decline of the title is this passage, not a collapse.
+**The high Cultures.** He counted eight: Egyptian, Babylonian, Indian, Chinese, Mexican, Classical, Arabian and Western. Each is for him an organism with a fixed course: childhood, youth, manhood and old age, or spring, summer, autumn and winter; it dies when it has carried out what was possible to it. Two events are *contemporary*, in his sense, if they stand at the same point of their Cultures, as with Alexander and Napoleon.
 
-**Pseudomorphosis.** Borrowing a term from mineralogy, where a crystal forms inside the cast of another, Spengler described a young Culture that grows up within the forms of an older one and cannot find its own expression. His principal case was the Magian Culture, arising under the dominance of the late Classical world.
+**The prime symbol.** Each Culture has, for Spengler, one basic sense of space that shapes its art, religion and mathematics: the single body for the Classical (*Apollonian*), endless space for the Western (*Faustian*), the cavern for the Arabian (*Magian*).
 
-**Man and technics.** [*Der Mensch und die Technik*](#spengler-1931) (1931) treated technics as the tactics of life, and man as a beast of prey whose technics, in the Faustian machine age, had become a power that its makers could no longer master.
+**Truth belongs to a Culture.** All truths, Spengler held, hold only for a particular kind of humanity, and this goes even for mathematics: "There are several number-worlds as there are several Cultures" ([vol. 1](#spengler-1918)). Greek mathematics dealt with bodies and sizes, Western mathematics with functions and the infinite.
+
+**Culture and Civilisation.** *Civilisation* is for him the last and unavoidable stage of a Culture: the great city in place of the country, money, expansion, and at the end the personal rule of single men (*Caesarism*). The West, he held, entered it in the nineteenth century. The *decline* of the title is this passage, which takes centuries, and not a sudden fall.
+
+**Pseudomorphosis**, a word from the study of minerals, is what happens when a young Culture has to grow in the forms of an older one, as a crystal fills a foreign mould. His chief example was the Arabian Culture under Rome.
+
+**Man and technics.** Technics is for him the tactics of all living things, not of machines alone. The human being, he held, is a beast of prey, and the master of the world is now becoming the slave of the machine ([*Man and Technics*](#spengler-1931), 1931).
 
 ---
 
-## Where Spengler stops
+## Criticism
 
-His contemporaries pressed the method before the conclusions. [Otto Neurath](#neurath-1921)'s *Anti-Spengler* (1921) took the book apart doctrine by doctrine, from its phases of culture to its morphology and its characterisation of cultures. [R. G. Collingwood](#collingwood-1927), in "Oswald Spengler and the Theory of Historical Cycles" (*Antiquity*, 1927), objected that Spengler cut history into self-contained Cultures, each with its own essence, and so could not account for what one age inherits from another; for Collingwood history was a continuous process in which later periods take up the problems earlier ones left.
+**The Cultures are not closed.** Spengler's Cultures are closed in themselves, [R. G. Collingwood](#collingwood-1927) objected (1927), while in truth each builds on earlier ones: Euclid lives on in modern geometry. And if no Culture could understand another, he added, Spengler could not have written his book. Collingwood also held that Spengler bent the facts to one idea for each Culture.
 
-The fixed life course was the point at which [Arnold Toynbee](/positioning/persons/t/toynbee/), the other great comparative historian of civilisations, parted from him: Toynbee kept the comparison but held that civilisations rise and fall by how they meet challenges, not by a predetermined span.
+**Shared history gives common ground.** Against Spengler, in [*Anti-Spengler*](#neurath-1921) (1921), [Otto Neurath](/positioning/persons/n/neurath/) argued that what people have inherited and built together lets them form communities and communicate, so that in practice truth does not fall apart into separate worlds ([Jordi Cat](#cat-2024)).
+
+**No fixed span.** [Toynbee](/positioning/persons/t/toynbee/) kept the comparison of civilisations but held that they rise and fall by how they meet challenges.
 
 ---
 
 ## References
 
+- <span id="cat-2024"></span>**Cat, Jordi** (2024). [Otto Neurath](https://plato.stanford.edu/entries/neurath/). *Stanford Encyclopedia of Philosophy* (first published 15 August 2010; substantive revision 1 March 2024). With the supplements [Political economy](https://plato.stanford.edu/entries/neurath/political-economy.html) and [Visual education](https://plato.stanford.edu/entries/neurath/visual-education.html).
 - <span id="collingwood-1927"></span>**[Collingwood, R. G.](/positioning/persons/c/collingwood/)** (1927). [Oswald Spengler and the theory of historical cycles](https://doi.org/10.1017/S0003598X00000685). *Antiquity* 1(3): 311–325.
 - <span id="neurath-1921"></span>**[Neurath, Otto](/positioning/persons/n/neurath/)** (1921). *Anti-Spengler*. Munich: G. D. W. Callwey.
-- <span id="spengler-1904"></span>**Spengler, Oswald** (1904). [*Der metaphysische Grundgedanke der Heraklitischen Philosophie*](https://archive.org/details/dermetaphysische00spenuoft). Dissertation. Halle: C. A. Kaemmerer.
-- <span id="spengler-1918"></span>**Spengler, Oswald** (1918–22). *Der Untergang des Abendlandes: Umrisse einer Morphologie der Weltgeschichte*, vol. 1, Vienna and Leipzig, 1918 (revised 1923); vol. 2, Munich: C. H. Beck, 1922. Quoted from *The Decline of the West*, tr. Charles Francis Atkinson, [vol. 1](https://archive.org/details/declineofwestfor01spen). New York: Knopf, 1926; vol. 2, 1928.
-- <span id="spengler-1919"></span>**Spengler, Oswald** (1919). *Preussentum und Sozialismus*. Munich.
+- <span id="spengler-1918"></span>**Spengler, Oswald** (1918–22). *Der Untergang des Abendlandes: Umrisse einer Morphologie der Weltgeschichte*, vol. 1, Vienna and Leipzig, 1918 (revised 1923); vol. 2, Munich: C. H. Beck, 1922. Quoted from *The Decline of the West*, tr. Charles Francis Atkinson, [vol. 1](https://archive.org/details/declineofwestfor01spen), New York: Knopf, 1926; [vol. 2](https://archive.org/details/declineofwestper0002oswa), 1928.
 - <span id="spengler-1931"></span>**Spengler, Oswald** (1931). *Der Mensch und die Technik*. Munich. English: *Man and Technics*.
-- <span id="spengler-1933"></span>**Spengler, Oswald** (1933). *Jahre der Entscheidung*. Munich. English: *The Hour of Decision*.
 
 ---
 
-See also: [Evolution](/positioning/subjects/e/evolution/) · [Civilisation as morphology](/positioning/subjects/e/evolution/civilisation-as-morphology/) · [Philosophy of history](/positioning/subjects/p/philosophy-of-history/)
+See also: [Civilisation as morphology](/positioning/subjects/e/evolution/civilisation-as-morphology/) · [Philosophy of history](/positioning/subjects/p/philosophy-of-history/)

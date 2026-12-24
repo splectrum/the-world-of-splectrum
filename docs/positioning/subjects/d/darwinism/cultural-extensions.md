@@ -19,7 +19,7 @@ So people inherit twice, from their parents and from all from whom they learn. [
 
 This can be wiser than thinking for oneself. What is passed on and improved in this way over generations is called *cumulative culture*. Bitter cassava contains cyanide. When it is prepared, the bitter taste goes before the root is safe. The harm shows only much later. So hardly anyone could have found out alone how one must prepare it, says [Joseph Henrich](/positioning/persons/h/henrich/) ([2015](#henrich-2015), as reported by [Lewens and Buskell](#lewens-2023)). Pregnant women on Fiji avoid just those fish that are most often poisonous. Asked why, they give all sorts of other reasons ([2010](#henrich-2010b)).
 
-**Does this explain anything?** Whoever tells which ideas spread, and by what power, tells history. To press it into Darwin's scheme cuts away just this, say [Joseph Fracchia and Richard Lewontin](#fracchia-1999) (1999). And the real question, says Elliott Sober, is *why* people prefer one idea to another. But hardly anyone can work out in their head what comes of many small preferences in a large population, answer Boyd and Richerson ([Tim Lewens](#lewens-2023) goes through this dispute).
+**Does this explain anything?** Whoever tells which ideas spread, and by what power, tells history. To press it into Darwin's scheme cuts away just this, say [Joseph Fracchia and Richard Lewontin](#fracchia-1999) (1999). And the real question, says [Elliott Sober](/positioning/persons/s/sober/), is *why* people prefer one idea to another. But hardly anyone can work out in their head what comes of many small preferences in a large population, answer Boyd and Richerson ([Tim Lewens](#lewens-2023) goes through this dispute).
 
 ## Memes
 

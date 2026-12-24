@@ -2,9 +2,9 @@
 
 Jules, 2026-12-24. Every section is reviewed for tone of voice and form only, one section at a time, and every page that fails is rebuilt where possible. Why: in the rebuild rounds of 2026-12-23 source checks took the place of the tone-of-voice review and the pages drifted from the template. Results and recommendations: `report.md` beside this file. Finished steps leave this file.
 
-**Now:** persons. All of the 160 person pages rebuilt on 2026-12-23 are reworked, and so is Gould. Of the 217 older person pages the first ninety-six are done (batches 15 to 22); 121 remain, listed in `tools/older-persons.txt`, most linked first. Batch 22 is done. Jules, 2026-12-24: go on batch after batch until all persons are done, commit and push after each, no deploy.
+**Now:** persons. All of the 160 person pages rebuilt on 2026-12-23 are reworked, and so is Gould. Of the 217 older person pages the first hundred and eight are done (batches 15 to 23); 109 remain, listed in `tools/older-persons.txt`, most linked first. Batch 23 is done. Jules, 2026-12-24: go on batch after batch until all persons are done, commit and push after each, no deploy.
 
-**Next, batch 23:** DeWitt, Doolittle, Empedocles, Fitch, Harris, Lyon, Mac Lane, Poincaré, Sober, Spengler, Stein, Terilla. **Read `work/status.md` first**: what is done, what is left, and where the drafts are.
+**Next, batch 24:** Tooby, van Fraassen, Wigner, Blackburn, Brouwer, Candrakirti, Grice, Haraway, Lakatos, Lambek, Langer, L. H. Morgan. **Read `work/status.md` first**: what is done, what is left, and where the drafts are.
 
 ## How a batch of person pages goes
 

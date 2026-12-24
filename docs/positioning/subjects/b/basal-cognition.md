@@ -14,7 +14,7 @@ summary: "Basal cognition is the research field that studies cognitive capacitie
 
 {% include subject-summary.html %}
 
-The biogenic approach is [Pamela Lyon](#lyon-2006)'s (2006), a methodological move away from starting with human cognition and working down. On the field's working definition, cognition is the suite of capacities by which organisms become familiar with, value, and exploit their environment while avoiding harm. The term itself is Lyon's, coined around 2018; the field's convening documents are the double *Philosophical Transactions of the Royal Society B* theme issue of 2021, guest-edited by [Lyon, Fred Keijzer, Detlev Arendt and Michael Levin](#lyon-2021), with the editors' agenda paper ["Reframing cognition: getting down to biological basics"](#lyon-2021) at its head.
+The biogenic approach is [Pamela Lyon](#lyon-2006)'s (2006), a methodological move away from starting with human cognition and working down. On the field's working definition, cognition is the suite of capacities by which organisms become familiar with, value, and exploit their environment while avoiding harm. The term was used by Lyon and Fred Keijzer at a workshop in 2018; the field's convening documents are the double *Philosophical Transactions of the Royal Society B* theme issue of 2021, guest-edited by [Lyon, Fred Keijzer, Detlev Arendt and Michael Levin](#lyon-2021), with the editors' agenda paper ["Reframing cognition: getting down to biological basics"](#lyon-2021) at its head.
 
 ---
 

@@ -46,7 +46,7 @@ summary: 'Conwy Lloyd Morgan was the English psychologist who studied the minds 
 
 ## Criticism
 
-**That the lower explanation is better still has to be shown**, objects [Elliott Sober](/positioning/persons/s/sober/) ([2005](#sober-2005)). The rule prefers lower abilities, Sober argues. That is not the same as preferring simpler explanations, and so it needs a ground of its own.
+**The lower ability should not be preferred without evidence**, objected [Elliott Sober](/positioning/persons/s/sober/) ([2005](#sober-2005)): that the higher abilities may not yet have evolved does not show that an animal lacks them. With Hayley Clatterbuck, Sober has since argued that Morgan had a good argument after all, given two assumptions of Morgan's own ([2025](#clatterbuck-2025)).
 
 **One can also credit animals with too little**, objects [Frans de Waal](#waal-1999) (1999). To refuse from the start that they share abilities with us is a mistake too, which he calls *anthropodenial*.
 
@@ -57,6 +57,7 @@ summary: 'Conwy Lloyd Morgan was the English psychologist who studied the minds 
 ## References
 
 - <span id="baldwin-1896"></span>**[Baldwin, J. Mark](https://en.wikipedia.org/wiki/James_Mark_Baldwin)** (1896). [A new factor in evolution](https://doi.org/10.1086/276408). *The American Naturalist* 30(354): 441–451; [continued](https://doi.org/10.1086/276428), 30(355): 536–553.
+- <span id="clatterbuck-2025"></span>**Clatterbuck, Hayley** and [Elliott Sober](/positioning/persons/s/sober/) (2025). [C. Lloyd Morgan's good argument for his canon](https://doi.org/10.5937/BPA2502053C). *Belgrade Philosophical Annual* 38(2): 53–61.
 - <span id="lewes-1875"></span>**[Lewes, George Henry](https://en.wikipedia.org/wiki/George_Henry_Lewes)** (1875). [*Problems of Life and Mind*, first series: *The Foundations of a Creed*, vol. 2](https://archive.org/details/problemsoflifean009676mbp). London: Trübner (linked: the Boston edition, James R. Osgood, 1875).
 - <span id="mclaughlin-1992"></span>**McLaughlin, Brian P.** (1992). [The rise and fall of British emergentism](https://doi.org/10.1515/9783110870084.49). In Ansgar Beckermann, Hans Flohr and Jaegwon Kim (eds), *Emergence or Reduction? Essays on the Prospects of Nonreductive Physicalism*, 49–93. Berlin: de Gruyter.
 - <span id="morgan-1894"></span>**Morgan, C. Lloyd** (1894). [*An Introduction to Comparative Psychology*](https://archive.org/details/introductiontoco00morg). London: Walter Scott; revised edition 1903.

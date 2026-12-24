@@ -150,6 +150,9 @@ What the reports agree on:
 - **Ring *Philosophy of art*** (Croce, Collingwood): the audience's performing the act again is already in Croce.
 - **Seed *From arrow to historicity***: the crater and fossil examples were not traced to Reichenbach's book, and "Thermodynamics establishes that traces require irreversibility" is firmer than the field (Earman's bombed city).
 - **Batch 22, not opened**: Latour and Bloor's exchange of 1999, Fernandes (2022), Gadamer (1960), Pollock (2016), Van Norden (2016), *On Religion*, *The Christian Faith* and Abhinavagupta's own works; the last edits after the second checks were not checked again.
+- **Post of 2026-09-24**: it calls Pamela Lyon a former "investigative journalist"; Lyon says newspaper journalist.
+- **Person page Spengler**: the vote for Hitler in 1932 stays in the life, as the page had it; under *Ideas first* it could go.
+- **Batch 23, not opened**: the books of Sober, Fitch (2010) and Mac Lane, Harris's own works, the second volume of Spengler and *Anti-Spengler*, Doolittle (1981), Sedley (2016); the Rice University link for Mac Lane (1963) gave an error to a plain request; the last edits after the second checks were not checked again.
 
 ## Lessons of batch 1 for the next batches
 

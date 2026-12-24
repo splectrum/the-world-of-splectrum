@@ -1,36 +1,48 @@
 ---
 layout: default
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 title: "Edith Stein (1891–1942)"
-description: "Edith Stein's phenomenology of empathy: the experience of another's consciousness, a we that keeps the I, and empathy as the ground of a shared world."
-summary: 'A German phenomenologist, Husserl''s student and assistant, later a Carmelite nun murdered at Auschwitz and canonised in 1998. *On the Problem of Empathy* (1917) treats empathy as the experience of foreign consciousness; her later work turned to community and the state, and to Thomism.'
+description: "Edith Stein on empathy: how we experience what others feel, a we that keeps the I, community and the state, and her later thought."
+summary: 'Edith Stein was the German phenomenologist who held that in *empathy* we experience what goes on in another person, without inferring it and without taking it for our own. We see another''s distress in the face, she argued, and do not work it out. People who share a joy form a *we* in which each remains an I, and only through others, she held, do we learn that the world is more than it looks to us. A student of Husserl, she became a Carmelite nun and was murdered at Auschwitz.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Stein
 
 # Edith Stein (1891–1942)
 
-[Edith Stein](https://en.wikipedia.org/wiki/Edith_Stein), the German philosopher of empathy, was born in Breslau (now Wrocław) in 1891 into an observant Jewish family, the youngest of eleven children. She studied under [Husserl](/positioning/persons/h/husserl/) at Göttingen from 1913, served as a Red Cross nurse in a military hospital in 1915, and took her doctorate at Freiburg in 1916 with the thesis published as [*On the Problem of Empathy*](#stein-1917). She was Husserl's assistant at Freiburg from 1916 to 1918, transcribing and editing his manuscripts, among them *Ideas II* and the lectures on inner time-consciousness; her attempts to habilitate were blocked. She converted to Catholicism in 1922, taught at a Catholic school in Speyer and later in Münster, from which she was dismissed under the Nazi laws of 1933, and entered the Carmelite convent in Cologne as Teresa Benedicta of the Cross. Moved to the Carmel at Echt in the Netherlands in 1938, she was arrested by the Gestapo in 1942 and murdered at Auschwitz-Birkenau with her sister Rosa. She was canonised in 1998.
+{% include person-summary.html %}
+
+[Stein](https://en.wikipedia.org/wiki/Edith_Stein) was born in Breslau in 1891 into a Jewish family. She studied with [Husserl](/positioning/persons/h/husserl/) at Göttingen, took her doctorate at Freiburg in 1916 and was his assistant until 1918, but was not allowed to qualify as a university teacher. She became a Catholic in 1922, taught at Speyer and Münster until she was dismissed in 1933, and then entered a Carmelite convent. She was murdered at Auschwitz in 1942 with her sister Rosa, and declared a saint in 1998.
 
 ---
 
-## Key concepts
+## Empathy
 
-**Empathy as experience.** Empathy (*Einfühlung*) is, in [Waltraut Stein's translation](#stein-1917), "a kind of act of perceiving sui generis": "the experience of foreign consciousness in general". It is not my own experience copied onto another, and not a conclusion drawn from behaviour. What makes it distinct is its double structure: "Empathy in our strictly defined sense as the experience of foreign consciousness can only be the non-primordial experience which announces a primordial one." I live the empathising act now and originally; what it gives me, the other's joy or pain, is lived originally only by the other. In the dissertation, [Thomas Szanto and Dermot Moran](#szanto-2024) report, she "reviews critically" the accounts of empathy of Theodor Lipps, [Wilhelm Dilthey](/positioning/persons/d/dilthey/) and [Max Scheler](/positioning/persons/s/scheler/), whose lectures at Göttingen she had attended and which "left a deep impression".
+**Empathy** (*Einfühlung*) is the experience of what goes on in another ([*On the Problem of Empathy*](#stein-1917), 1917). I carry out the act myself, but the joy it shows me is lived at first hand only by the other. So it is not, she argued, a conclusion drawn from behaviour, not an inner copying, not catching a mood and not sympathy.
 
-**The we that keeps the I.** Shared experience does not abolish the individual. Asking whether, in feeling together, the barriers between one "I" and another break down, Stein answers: "Not entirely… from the 'I' and 'you' arises the 'we' as a subject of a higher level." The shared feeling is richer than any single one — "we empathically enrich our feeling so that 'we' now feel a different joy from 'I,' 'you,' and 'he' in isolation" — and yet "'I,' 'you,' and 'he' are retained in 'we'."
+**Seen in the body.** We see the distress in a face, Stein held, and do not work it out, for another's body is to us a living body and not a mere thing ([Thomas Szanto and Dermot Moran](#szanto-2024)). [Scheler](/positioning/persons/s/scheler/) had argued in 1913 that we see what others feel and do not infer it.
 
-**Empathy and the world.** Empathy is also the condition of knowing a world that is more than my own appearance of it: "Were I imprisoned within the boundaries of my individuality, I could not go beyond 'the world as it appears to me'". Seeing the world as others see it, from their places, is what lets it stand as one world: "empathy as the basis of intersubjective experience becomes the condition of possible knowledge of the existing outer world."
+**Three steps.** Empathy, for Stein, can go through three steps. First I see that someone is sad. Then I may be drawn in and follow what the sadness is about. Last, it stands before me again, as theirs ([Szanto and Moran](#szanto-2024)).
 
-**Community, people and state.** In two treatises in Husserl's *Jahrbuch* Stein carried the analysis past the meeting of persons. A community's experiences can outlast its members, extending "über ganze Generationen von Individuen" (over whole generations of individuals); a people shares a common world of tales, morals, law and poetry; and what makes a community is that its members are "nicht aufeinander gerichtet, sondern gemeinsam einem Gegenständlichen zugewendet": not directed at one another, but turned together toward something objective (["Individual and Community"](#stein-1922), 1922). In [*An Investigation Concerning the State*](#stein-1925) (1925), communal life develops fixed forms that different individuals can fill in succession, and the state rests on its own sovereignty rather than on society or community alone. The volume in which "Individual and Community" appeared, [*Philosophy of Psychology and the Humanities*](#stein-1922), also treats psychic causality.
+**Learning about oneself.** By empathy with people unlike me I also learn what I am not ([1917](#stein-1917)).
 
-**Phenomenology and Thomism.** After her conversion Stein translated [Aquinas](/positioning/persons/a/aquinas/) and set [phenomenology](/positioning/subjects/p/phenomenology/) in dialogue with scholastic philosophy, culminating in [*Finite and Eternal Being*](#stein-1950a), written in the Cologne Carmel from 1935 and published posthumously: an account of finite being as open to eternal being. Her last work, [*The Science of the Cross*](#stein-1950b), on John of the Cross, written 1941–42, was left unfinished at her arrest.
+**The we that keeps the I.** People who share a feeling form a *we*, and in it each remains an I. Stein's example is a special edition of a newspaper: the fortress has fallen, and all who hear it rejoice. Do the walls between them come down? Not entirely, she answered. A *we* arises, "a subject of a higher level", and by empathy each finds sides of the joy that were closed to them. Yet I, you and he remain within it ([1917](#stein-1917)).
+
+**One shared world** (*intersubjectivity*). Alone, she argued, I would know the world only as it appears to me. By empathy I learn that it appears to others from other sides, and so that it does not depend on me ([1917](#stein-1917)).
 
 ---
 
-## Where Stein stops
+## Community and later work
 
-Stein's account of community reaches far past the face-to-face. What she holds fixed throughout is that the constituting consciousness stays individual. Communal experiences have their origin, in the end, in the individual I's that belong to the community: "Ein Gemeinschaftssubjekt als Analogon des reinen Ich besteht nicht" (there is no community subject analogous to the pure I) ([1922](#stein-1922)). After her conversion, as the [*Stanford Encyclopedia*](#szanto-2024) reports, she came to criticise Husserl's transcendental philosophy for seeking objectivity from within subjectivity, and her later ontology starts from being instead.
+**Community.** In a *community*, Stein held, the members turn together to something; in a *society* they treat each other as objects; in a mere *mass* they only catch one another's mood. When a troop mourns its leader, each mourns as a member, and the troop mourns in them. A community can outlast its members. Yet there is, she held, no I of the community beside the single ones ([1922](#stein-1922)).
+
+**The state.** What makes a state is for Stein its *sovereignty*: it gives itself its own laws. It rests neither on a contract nor simply on a people ([1925](#stein-1925)).
+
+**Life-power** (*Lebenskraft*), a term older than Stein, is for her the store of strength behind our feeling fresh or tired, which colours all we experience. It works as a *cause*. A *motive* is something else, a reason that we see ([1922](#stein-1922)).
+
+**Feelings and values.** Feelings, she held, show us what has value, and they reach to different depths of the person ([Szanto and Moran](#szanto-2024)).
+
+**From consciousness to being.** After her conversion she translated [Aquinas](/positioning/persons/a/aquinas/) and set phenomenology in dialogue with Thomism. Husserl, she objected, looks for what is objective from within the subject ([Szanto and Moran](#szanto-2024)). Her own [*Finite and Eternal Being*](#stein-1950a), published after her death, starts from being instead.
 
 ---
 
@@ -40,5 +52,8 @@ Stein's account of community reaches far past the face-to-face. What she holds f
 - <span id="stein-1922"></span>**Stein, Edith** (1922). Beiträge zur philosophischen Begründung der Psychologie und der Geisteswissenschaften: I. Psychische Kausalität; II. Individuum und Gemeinschaft. *Jahrbuch für Philosophie und phänomenologische Forschung* 5. English: *Philosophy of Psychology and the Humanities*.
 - <span id="stein-1925"></span>**Stein, Edith** (1925). Eine Untersuchung über den Staat. *Jahrbuch für Philosophie und phänomenologische Forschung* 7. English: *An Investigation Concerning the State*.
 - <span id="stein-1950a"></span>**Stein, Edith** (1950). *Endliches und ewiges Sein*. Louvain: Nauwelaerts. English: *Finite and Eternal Being*.
-- <span id="stein-1950b"></span>**Stein, Edith** (1950). *Kreuzeswissenschaft*. Written 1941–42. English: *The Science of the Cross*.
 - <span id="szanto-2024"></span>**Szanto, Thomas** and [Dermot Moran](https://en.wikipedia.org/wiki/Dermot_Moran) (2024). [Edith Stein](https://plato.stanford.edu/entries/stein/). *Stanford Encyclopedia of Philosophy* (first published 18 March 2020; substantive revision 8 May 2024).
+
+---
+
+See also: [Phenomenology](/positioning/subjects/p/phenomenology/)

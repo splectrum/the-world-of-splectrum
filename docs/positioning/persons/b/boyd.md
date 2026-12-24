@@ -20,7 +20,7 @@ summary: 'Robert Boyd is the American anthropologist who, with Peter Richerson, 
 
 **Dual inheritance** is the view that people inherit genes from their parents and culture from those they learn from, and that both change over time and act on each other. Boyd and Richerson studied culture with the mathematics of population genetics ([1985](#boyd-1985)), as [Luigi Luca Cavalli-Sforza and Marcus Feldman](#cavalli-sforza-1981) had begun to do. In this way Boyd and Richerson carried *population thinking* over to culture: they ask what the ways in which single people learn add up to in a whole population. More is told under [Richerson](/positioning/persons/r/richerson/).
 
-**Models of culture** are needed, Boyd and Richerson answer Elliott Sober, because we are not all good at working out in our heads what comes of many small preferences in a large population ([Tim Lewens and Andrew Buskell](#lewens-2023)).
+**Models of culture** are needed, Boyd and Richerson answer [Elliott Sober](/positioning/persons/s/sober/), because we are not all good at working out in our heads what comes of many small preferences in a large population ([Tim Lewens and Andrew Buskell](#lewens-2023)).
 
 **Content bias** is the tendency to take over some things rather than others because of what they are, for example because they are more attractive ([1985](#boyd-1985)).
 

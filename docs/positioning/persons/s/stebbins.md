@@ -44,7 +44,7 @@ Stebbins treated these as additional mechanisms within the framework, not as cha
 
 ## Where Stebbins stops
 
-Molecular phylogenetics revealed that hybridisation and horizontal gene transfer are far more pervasive than mid-century botany had documented — not only in plants but in bacteria, archaea, and even animals. The tree model of evolution that the Synthesis assumed (and that Stebbins's own work implicitly relied on) is inadequate for large swathes of life's diversity, where the history of genes and the history of species do not coincide; [W. Ford Doolittle](/positioning/persons/d/doolittle/) and others have argued that the "tree of life" is more accurately a network, at least for prokaryotes and for plant lineages where hybridisation is frequent.
+Molecular phylogenetics revealed that hybridisation and horizontal gene transfer are far more pervasive than mid-century botany had documented — not only in plants but in bacteria, archaea, and even animals. The tree model of evolution that the Synthesis assumed (and that Stebbins's own work implicitly relied on) is inadequate for large swathes of life's diversity, where the history of genes and the history of species do not coincide; [W. Ford Doolittle](/positioning/persons/d/doolittle/) and others have argued that the history of life cannot properly be drawn as a single tree, at least for microbes.
 
 The species concept was the deepest tension. Stebbins adopted the biological species concept but documented case after case where it breaks down in plants — hybridisation blurs boundaries, polyploidy creates instant isolation, apomixis decouples reproduction from sex.
 

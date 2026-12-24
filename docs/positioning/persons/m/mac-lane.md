@@ -1,60 +1,67 @@
 ---
 layout: default
-lastmod: 2026-12-18
+lastmod: 2026-12-24
 title: "Saunders Mac Lane (1909–2005)"
-description: "Saunders Mac Lane, American mathematician, created category theory with Eilenberg and wrote its textbook, Categories for the Working Mathematician."
-summary: 'An American mathematician who created category theory with Samuel Eilenberg in the founding papers of 1942–45 and wrote its standard textbook, *Categories for the Working Mathematician* (1971). Known also for coherence theorems for monoidal categories and for mathematical structuralism in *Mathematics: Form and Function* (1986).'
+description: "Saunders Mac Lane: category theory with Eilenberg, constructions by arrows, coherence, and mathematics as the study of forms."
+summary: 'Saunders Mac Lane was the American mathematician who created *category theory* with Samuel Eilenberg, a theory of mathematical objects and the maps between them. Many constructions, he showed, can be described by such maps alone, without saying what the objects are made of. He held that mathematics studies forms that can be applied to the world, and that no single foundation justifies it. Some mathematicians at first found category theory too abstract for practical work.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Mac Lane
 
 # Saunders Mac Lane (1909–2005)
 
-Saunders Mac Lane, the mathematician who created category theory with [Samuel Eilenberg](/positioning/persons/e/eilenberg/), was born on 4 August 1909 in Norwich, Connecticut. His father was a minister. He was an undergraduate at Yale (BA, 1930), then went to the University of Chicago (MA, 1931). He took his PhD at the University of Göttingen (1934), under [Paul Bernays](https://en.wikipedia.org/wiki/Paul_Bernays) and [Hermann Weyl](https://en.wikipedia.org/wiki/Hermann_Weyl) — the last cohort of American mathematicians to study at Göttingen before the Nazi destruction of German mathematics. The Göttingen training shaped Mac Lane's mathematical taste: algebraic, structural, with a commitment to clarity and generality.
+{% include person-summary.html %}
 
-He taught at Harvard (1934–38), then Cornell (1938–47), then the University of Chicago (1947–), where he spent the rest of his career. The Chicago mathematics department under [Marshall Stone](https://en.wikipedia.org/wiki/Marshall_Harvey_Stone) and later Mac Lane himself became one of the strongest in the world. Mac Lane served as department chair and shaped the department's hiring and curriculum.
-
-He was President of the American Mathematical Society (1973–74) and vice president of the National Academy of Sciences (1973–81), and received the National Medal of Science (1989). Mac Lane was active in scientific policy and in mathematics education. He died on 14 April 2005 in San Francisco.
+[Mac Lane](https://mathshistory.st-andrews.ac.uk/Biographies/MacLane/) was born in Norwich, Connecticut, in 1909. He studied at Yale and Chicago and took his doctorate at Göttingen, with a thesis in logic, just as the Nazis came to power. He taught at Harvard, Cornell and Chicago, at Harvard from 1938 to 1947 and at Chicago from then on. He died in San Francisco in 2005.
 
 ---
 
 ## Category theory
 
-The collaboration with Eilenberg began in the early 1940s and produced the founding papers ([1942](#eilenberg-1942)–[45](#eilenberg-1945)). Mac Lane's account of the origin: they needed to make precise the concept of "naturality" — the distinction between canonical constructions (which arise from the mathematical structure) and constructions that depend on arbitrary choices. Natural transformations were the answer; categories and functors were the machinery needed to state the answer precisely. The two wrote together until about 1954. Mac Lane remained category theory's most visible champion and philosopher. He shaped its concepts, defended its utility against skeptics, and articulated its philosophical implications. [*Homology*](#mac-lane-1963) (1963) treated homological algebra from the categorical perspective.
+**Category theory** studies mathematical objects through the maps, or *arrows*, between them. Mac Lane and [Samuel Eilenberg](/positioning/persons/e/eilenberg/) made it to say exactly when a construction is *natural*, made in the same way everywhere with no arbitrary choice. A *natural transformation* is such a step from one construction to another. To define it they needed *functors*, which lead from one kind of mathematical thing to another, maps included, and for functors *categories*, objects with the arrows between them ([1942](#eilenberg-1942); [1945](#eilenberg-1945); [Jean-Pierre Marquis](#marquis-2019)). He called it a general theory of mathematical structures ([Erich Reck and Georg Schiemer](#reck-2025)). More is told under [Eilenberg](/positioning/persons/e/eilenberg/) and [category theory](/positioning/subjects/c/ct/).
 
-Mac Lane's subsequent contributions developed the framework:
+**Universal constructions.** A basic construction, such as the product of two groups, can be defined by the maps into and out of it alone, without saying what it is made of ([1950](#mac-lane-1950); [Colin McLarty](#mclarty-2005)).
 
-**Coherence theorems.** When mathematical structures come with operations that satisfy equations only "up to isomorphism" (not on the nose but through specified isomorphisms), the question arises: are the isomorphisms themselves coherent — do they satisfy the equations they should? Mac Lane's coherence theorems for monoidal categories showed that they do, under appropriate conditions. The coherence machinery became essential for the categorical treatment of tensor products, braided categories, and the higher-categorical structures that now pervade algebraic topology and theoretical physics.
+**Coherence** is the question whether different routes to the same result agree. Three things can be combined in two ways, by bracketing the first two or the last two, and often the results are not equal but only match. With four or more there are several routes from one bracketing to another. He proved that in a *monoidal category*, where objects can be combined in this way, all routes built from the basic matches agree ([1963b](#mac-lane-1963b)).
 
-**Enriched categories.** In [Max Kelly](#kelly-1982)'s account Mac Lane was "perhaps the first to advocate in print the study of enriched categories", in a [paper of 1965](#mac-lane-1965) from his Colloquium Lectures at Boulder in 1963: categories in which the arrows between two objects form an object of some other chosen kind (see [enriched category theory](/positioning/subjects/c/ct/enriched-category-theory/)).
-
-**[Categories for the Working Mathematician](#mac-lane-1971)** (1971; 2nd ed. 1998). The textbook that taught category theory to a generation. Its intended audience — "the working mathematician" who needs categorical tools without being a specialist in foundations — set the pedagogical standard. The book covers categories, functors, natural transformations, limits and colimits, adjunctions, monads (triples), and abelian categories. Its influence is partly in what it includes and partly in what it frames as central: the adjoint-functor concept, which Mac Lane (following [Lawvere](/positioning/persons/l/lawvere/) and [Daniel Kan](https://en.wikipedia.org/wiki/Daniel_Kan)) regarded as the key unifying idea.
+**Enriched categories** are categories in which the arrows between two objects form an object of some other chosen kind. By [Max Kelly](#kelly-1982)'s account Mac Lane was perhaps the first to advocate them in print ([1965](#mac-lane-1965)). See [enriched category theory](/positioning/subjects/c/ct/enriched-category-theory/).
 
 ---
 
-## Mathematical structuralism
+## Algebra and topology
 
-Mac Lane was an explicit philosophical voice for mathematical structuralism — the position that mathematics studies structures (patterns of relationship) rather than objects (things with intrinsic properties). [*Mathematics: Form and Function*](#mac-lane-1986) (1986) presents this view: mathematical objects are positions in structures, characterised by their relationships to other positions, not by any intrinsic nature. The category-theoretic practice — objects known entirely by their morphisms, no internal structure visible — is the mathematical embodiment of this philosophy.
+**Eilenberg–Mac Lane spaces.** Topology describes a space by a series of groups, one for each dimension, its *homotopy groups*. With Eilenberg he built spaces in which only one of these is not trivial ([1953](#eilenberg-1953)). Maps into them give an important measure of any other space (its *cohomology*).
 
-The structuralist position connects to broader philosophical debates. In the philosophy of mathematics, it sits alongside the structuralism of [Paul Benacerraf](#benacerraf-1965) (who argued that numbers are not particular objects but positions in a structure) and [Stewart Shapiro](#shapiro-1997) (who developed structuralism as a philosophy of mathematics). Mac Lane's version is distinctive in being grounded in categorical practice rather than in philosophical argument: the structuralism is what the mathematics does, not an interpretation imposed on it.
+**Cohomology of groups.** Cohomology began as a way of studying shapes by algebra. Eilenberg and Mac Lane were among those who applied it to groups themselves ([Wikipedia](https://en.wikipedia.org/wiki/Group_cohomology); [McLarty](#mclarty-2005); [*Homology*](#mac-lane-1963), 1963).
 
-The foundational question — can category theory serve as the foundation of mathematics, replacing set theory? — was one Mac Lane engaged with. He was sympathetic to the categorical alternative but cautious about claiming it had succeeded. [*Sheaves in Geometry and Logic*](#mac-lane-1992) (1992, with [Ieke Moerdijk](#mac-lane-1992)) treats toposes as a categorical foundation.
+**Textbooks.** *A Survey of Modern Algebra*, with [Garrett Birkhoff](#birkhoff-1941) (1941), brought the new abstract algebra to American students, as a colleague judged it ([MacTutor](#mactutor-maclane)). [*Categories for the Working Mathematician*](#mac-lane-1971) (1971) was so called, a colleague reported, because some mathematicians at first found the theory too abstract for practical mathematics ([University of Chicago](#chicago-2005)).
+
+---
+
+## Philosophy
+
+**Form and function.** Mathematics, he held, studies forms that can be applied to physical things. For him its statements are proved or not, but not true or false about the world, and it makes no claim about what exists ([*Mathematics: Form and Function*](#mac-lane-1986), 1986; [McLarty](#mclarty-2005)).
+
+**Foundations.** No single foundation justifies mathematics, he held: foundations are proposals for organising it ([McLarty](#mclarty-2005)). He came to think a theory of sets built with categories, as [Lawvere](/positioning/persons/l/lawvere/) proposed, the best working one, and treated *toposes*, categories in which most of ordinary mathematics can be done, as it is with sets ([Marquis](#marquis-2019)), with Ieke Moerdijk ([1992](#mac-lane-1992)).
 
 ---
 
 ## References
 
-- <span id="benacerraf-1965"></span>**[Benacerraf, Paul](https://en.wikipedia.org/wiki/Paul_Benacerraf)** (1965). [What numbers could not be](https://doi.org/10.2307/2183530). *The Philosophical Review* 74(1): 47–73.
+- <span id="birkhoff-1941"></span>**[Birkhoff, Garrett](https://en.wikipedia.org/wiki/Garrett_Birkhoff)** and Saunders Mac Lane (1941). [*A Survey of Modern Algebra*](https://doi.org/10.1201/9781315275499). New York: Macmillan (linked: the reprint by A K Peters/CRC Press).
 - <span id="eilenberg-1942"></span>**[Eilenberg, Samuel](/positioning/persons/e/eilenberg/)** and Saunders Mac Lane (1942). [Natural isomorphisms in group theory](https://doi.org/10.1073/pnas.28.12.537). *Proceedings of the National Academy of Sciences* 28(12): 537–543.
 - <span id="eilenberg-1945"></span>**[Eilenberg, Samuel](/positioning/persons/e/eilenberg/)** and Saunders Mac Lane (1945). [General theory of natural equivalences](https://doi.org/10.1090/S0002-9947-1945-0013131-6). *Transactions of the American Mathematical Society* 58: 231–294.
+- <span id="eilenberg-1953"></span>**[Eilenberg, Samuel](/positioning/persons/e/eilenberg/)** and Saunders Mac Lane (1953). [On the groups *H*(Π, *n*), I](https://doi.org/10.2307/1969820). *Annals of Mathematics* 58(1): 55–106.
 - <span id="kelly-1982"></span>**[Kelly, G. M.](https://en.wikipedia.org/wiki/Max_Kelly)** (1982). [*Basic Concepts of Enriched Category Theory*](http://www.tac.mta.ca/tac/reprints/articles/10/tr10.pdf). London Mathematical Society Lecture Note Series 64. Cambridge: Cambridge University Press (linked: the reprint in *Reprints in Theory and Applications of Categories* 10, 2005).
-- <span id="mac-lane-1963"></span>**Mac Lane, Saunders** (1963). [*Homology*](https://doi.org/10.1007/978-3-642-62029-4). Berlin: Springer.
+- <span id="mac-lane-1950"></span>**Mac Lane, Saunders** (1950). [Duality for groups](https://doi.org/10.1090/S0002-9904-1950-09427-0). *Bulletin of the American Mathematical Society* 56(6): 485–516.
+- <span id="mac-lane-1963"></span>**Mac Lane, Saunders** (1963a). [*Homology*](https://doi.org/10.1007/978-3-642-62029-4). Berlin: Springer.
+- <span id="mac-lane-1963b"></span>**Mac Lane, Saunders** (1963b). [Natural associativity and commutativity](https://repository.rice.edu/handle/1911/62865). *Rice University Studies* 49(4): 28–46.
 - <span id="mac-lane-1965"></span>**Mac Lane, Saunders** (1965). [Categorical algebra](https://doi.org/10.1090/S0002-9904-1965-11234-4). *Bulletin of the American Mathematical Society* 71(1): 40–106.
 - <span id="mac-lane-1971"></span>**Mac Lane, Saunders** (1971). [*Categories for the Working Mathematician*](https://doi.org/10.1007/978-1-4612-9839-7). New York: Springer; 2nd edition 1998.
 - <span id="mac-lane-1986"></span>**Mac Lane, Saunders** (1986). [*Mathematics: Form and Function*](https://doi.org/10.1007/978-1-4612-4872-9). New York: Springer.
 - <span id="mac-lane-1992"></span>**Mac Lane, Saunders** and [Ieke Moerdijk](https://en.wikipedia.org/wiki/Ieke_Moerdijk) (1992). [*Sheaves in Geometry and Logic: A First Introduction to Topos Theory*](https://doi.org/10.1007/978-1-4612-0927-0). New York: Springer.
-- <span id="shapiro-1997"></span>**[Shapiro, Stewart](https://en.wikipedia.org/wiki/Stewart_Shapiro)** (1997). *Philosophy of Mathematics: Structure and Ontology*. New York: Oxford University Press.
-
----
-
-See also: [Category theory](/positioning/subjects/c/ct/)
+- <span id="mactutor-maclane"></span>**MacTutor History of Mathematics** (n.d.). [Saunders Mac Lane](https://mathshistory.st-andrews.ac.uk/Biographies/MacLane/). University of St Andrews.
+- <span id="marquis-2019"></span>**Marquis, Jean-Pierre** (2019). [Category theory](https://plato.stanford.edu/entries/category-theory/). *Stanford Encyclopedia of Philosophy* (first published 6 December 1996; substantive revision 29 August 2019).
+- <span id="mclarty-2005"></span>**[McLarty, Colin](https://en.wikipedia.org/wiki/Colin_McLarty)** (2005). [Saunders Mac Lane (1909–2005): his mathematical life and philosophical works](https://celebratio.org/MacLane_S/article/320/). *Philosophia Mathematica* 13(3): 237–251.
+- <span id="reck-2025"></span>**Reck, Erich**, and Georg Schiemer (2025). [Structuralism in the philosophy of mathematics](https://plato.stanford.edu/entries/structuralism-mathematics/). *Stanford Encyclopedia of Philosophy* (first published 18 November 2019; substantive revision 17 September 2025).
+- <span id="chicago-2005"></span>**University of Chicago** (2005). [Saunders Mac Lane, mathematician](https://mathshistory.st-andrews.ac.uk/Obituaries/MacLane_Chigaco). Obituary, reprinted by the MacTutor archive.

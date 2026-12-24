@@ -2,57 +2,56 @@
 layout: default
 lastmod: 2026-12-24
 title: "Bryce DeWitt (1923–2004)"
-description: "Bryce DeWitt, American physicist, revived and named the many-worlds interpretation and gave quantum gravity the Wheeler-DeWitt equation."
-summary: 'A physicist who revived Hugh Everett''s relative-state formulation and gave it the name many-worlds interpretation. His 1967 paper on quantum gravity set out the Wheeler-DeWitt equation; he also worked on quantum field theory in curved spacetime and the effective-action method.'
+description: "Bryce DeWitt: many worlds in quantum mechanics, the Wheeler-DeWitt equation and its missing time, and the quantum theory of gravity."
+summary: 'Bryce DeWitt was the American physicist who named Hugh Everett''s reading of quantum mechanics *many worlds* and made it known. On this reading every outcome happens, each in its own world. He spent his career on the quantum theory of gravity. The *Wheeler-DeWitt equation*, which describes the shape of space as a whole, contains no time. He himself preferred another approach. Against many worlds a critic objects that the mathematics alone cannot say what there is.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > DeWitt
 
 # Bryce DeWitt (1923–2004)
 
-Bryce DeWitt, the physicist of the many-worlds revival and of the Wheeler-DeWitt equation, was born on 8 January 1923 in Dinuba, California. He was educated at Harvard University (BA, 1943; PhD, 1950), under [Julian Schwinger](https://en.wikipedia.org/wiki/Julian_Schwinger). The PhD was on the quantisation of the gravitational field — one of the earliest rigorous treatments of the problem that would occupy DeWitt for his career.
+{% include person-summary.html %}
 
-He worked at the Institute for Advanced Study in Princeton (1950–51), the Radiation Laboratory at the University of California, Berkeley, and the Lawrence Livermore National Laboratory. He was professor of physics at the University of North Carolina at Chapel Hill (1956–72), where he founded the Institute of Field Physics — a centre for research in general relativity, quantum gravity, and quantum field theory in curved spacetime. He moved to the University of Texas at Austin (1972–2004), where he held the Jane and Roland Blumberg Centennial Professorship in Physics and where [David Deutsch](/positioning/persons/d/deutsch/) spent several years.
-
-DeWitt was married to [Cécile DeWitt-Morette](https://en.wikipedia.org/wiki/C%C3%A9cile_DeWitt-Morette), a mathematical physicist who founded the Les Houches Summer School of Theoretical Physics — one of the most important postgraduate institutions in theoretical physics. He died on 23 September 2004 in Austin, Texas.
+[DeWitt](https://en.wikipedia.org/wiki/Bryce_DeWitt) was born in California in 1923 and took his doctorate at Harvard in 1950, on the quantum theory of gravity. He worked at the University of North Carolina from 1956 and at the University of Texas at Austin from the early 1970s, where [David Deutsch](/positioning/persons/d/deutsch/) also worked for some years. He married the physicist Cécile Morette and died in Austin in 2004 ([Steven Weinberg](#weinberg-2008)).
 
 ---
 
-## The many-worlds revival
+## Many worlds
 
-[Everett](#everett-1957)'s 1957 thesis was published in a shortened form and attracted almost no attention. [Wheeler](/positioning/persons/w/wheeler/), who had supervised the thesis, supported the ideas but was cautious about promoting them against [Bohr](/positioning/persons/b/bohr/)'s view of quantum mechanics. Everett left physics. For thirteen years, the relative-state formulation was effectively forgotten.
-
-DeWitt's revival was not passive rediscovery but active advocacy. ["Quantum Mechanics and Reality"](#dewitt-1970) (*Physics Today*, 1970) presented Everett's proposal clearly and argued for it forcefully — insisting that the many-worlds interpretation is the most economical reading of the quantum formalism and that its apparent extravagance (the proliferation of branches) is a feature, not a bug: the formalism already contains the branching; the interpretation merely takes it seriously. The article provoked letters and debate in *Physics Today* and brought many-worlds into mainstream physics discourse for the first time.
-
-[*The Many-Worlds Interpretation of Quantum Mechanics*](#dewitt-1973) (1973, edited with [Neill Graham](#dewitt-1973)) published Everett's full thesis, unpublished for sixteen years, alongside interpretive essays by DeWitt and Graham, along with related papers. The anthology established the interpretation as a serious alternative to Copenhagen. The volume was the canonical reference for the many-worlds programme until Deutsch, [Simon Saunders](https://en.wikipedia.org/wiki/Simon_Saunders), [David Wallace](/positioning/persons/w/wallace-d/) and others developed the interpretation further. The role of decoherence, [Guido Bacciagaluppi](#bacciagaluppi-2025) writes in the *Stanford Encyclopedia*, "has been emphasised most prominently by Saunders (e.g. 1993) and by Wallace (e.g. 2003), and is in fact responsible for the extraordinary renaissance of the Everett theory within the philosophy of physics since the mid-1990s".
-
-The "many-worlds" label was DeWitt's, not Everett's. Everett had published his proposal as the "relative state" formulation, and in his long thesis had spoken of the universal wave function and of pure wave mechanics. DeWitt's label emphasised the ontological picture (many worlds) over the formal content (relative states), and the label shaped how the interpretation was received — both attracting attention (the science-fiction resonance) and inviting misunderstanding (the image of literal parallel universes splitting off at every measurement). Whether the label helped or hindered the interpretation's reception is debated.
+**The many-worlds interpretation** is the name DeWitt gave to [Everett](/positioning/persons/e/everett/)'s theory ([Wikipedia](https://en.wikipedia.org/wiki/Many-worlds_interpretation)). A measurement in quantum mechanics seems to pick one result out of several. On this reading all of them happen, each in its own world, and the universe keeps splitting into worlds that cannot observe each other ([*Quantum mechanics and reality*](#dewitt-1970), 1970; [Jeffrey Barrett](#barrett-2023)). Nothing need be added to the mathematics, he held, which itself yields this reading. In 1957 he had still objected: "I simply do not branch" ([Barrett](#barrett-2023)). With Neill Graham he published the collection that first printed Everett's long thesis ([1973](#dewitt-1973)), seventeen years after it was written.
 
 ---
 
-## Quantum gravity and the Wheeler-DeWitt equation
+## Quantum gravity
 
-DeWitt's 1967 paper ["Quantum Theory of Gravity. I. The Canonical Theory"](#dewitt-1967) (*Physical Review*) is the foundational paper of canonical quantum gravity. The paper applies the standard quantisation procedure (canonical quantisation) to general relativity, treating the three-dimensional geometry of space as the dynamical variable and the Hamiltonian constraint of general relativity as the quantum equation that the wave function must satisfy.
+**The Wheeler-DeWitt equation** is a quantum equation for the shape of space as a whole. Its *wave function*, which in quantum mechanics gives the odds of what is found, ranges over every shape space could have ([1967a](#dewitt-1967)). DeWitt formed the basic ideas with [Wheeler](/positioning/persons/w/wheeler/) ([Kip Thorne](#thorne-2019)). Much of its form was already in earlier work, [Blum, Rickles and Thébault](#blum-2026) find. What DeWitt added, they argue, was above all a rule for calculating with its solutions, though not a well-defined one, and that is a main reason why it bears his name. He himself preferred the covariant theory (below), and said in 1997 that the equation should be "confined to the dustbin of history" ([Blum, Rickles and Thébault](#blum-2026)).
 
-The result is the **Wheeler-DeWitt equation**: HΨ = 0, where H is the Hamiltonian constraint operator and Ψ is the wave function of the universe — a function on superspace (the space of all possible three-dimensional geometries). The equation is Wheeler's programme (geometrodynamics, the wave function of the universe) given mathematical form by DeWitt. It is a quantum equation for the geometry of space, and parts of it are older than DeWitt's paper ([Blum, Rickles and Thébault](https://arxiv.org/abs/2605.29696), 2026).
+**The problem of time.** The equation contains no time. How anything can then change is an open question ([Steven Weinstein and Dean Rickles](#weinstein-2024)).
 
-The equation's most striking feature: it contains no time variable. The wave function of the universe does not evolve in time; it simply is. The appearance of time — the experience of change, succession, history — must emerge from within the timeless framework, not be imposed from outside. How time emerges from a timeless equation is the "problem of time" in quantum gravity, and it remains one of the deepest open problems in theoretical physics.
+**The covariant theory** treats space and time together, without singling out time. Taking up work by [Feynman](/positioning/persons/f/feynman/), he had by the end of 1965 the rules for calculating it to every order of approximation ([1967b](#dewitt-1967b)). The same rules apply to the fields of particle physics. His lectures of 1963 also gave the now standard definition of the *effective action*, which sums up the quantum effects on a field ([Weinberg](#weinberg-2008)).
 
-The inner product on the space of solutions — which would determine what the equation predicts — is not specified; the operator-ordering problem (how to turn the classical Hamiltonian constraint into a quantum operator) is not resolved. [Loop quantum gravity](https://en.wikipedia.org/wiki/Loop_quantum_gravity) ([Rovelli](/positioning/persons/r/rovelli/), [Ashtekar](https://en.wikipedia.org/wiki/Abhay_Ashtekar), [Smolin](/positioning/persons/s/smolin/)) can be understood as one attempt to give the Wheeler-DeWitt equation a well-defined mathematical setting; string theory takes a different route entirely.
+**Quantum field theory in curved spacetime.** He also studied how quantum fields behave against a curved space and time taken as given ([1975](#dewitt-1975)).
 
-DeWitt also made major contributions to quantum field theory in curved spacetime — the study of quantum fields on a classical gravitational background — including the development of the background-field method and the effective-action approach, tools that are now standard in quantum field theory and in the study of Hawking radiation and the cosmological constant. [*The Global Approach to Quantum Field Theory*](#dewitt-2003) (2003) is his mature treatment of quantum field theory, the effective action and background-field methods.
+---
+
+## Criticism
+
+**Mathematics does not say what there is.** The mathematics alone cannot yield an account of the world, [Barrett](#barrett-2023) objects, and Everett, he adds, was never committed to worlds that cannot observe each other.
+
+**The universe does not keep splitting.** [Lev Vaidman](#vaidman-2026), who defends many worlds, rejects the picture of a universe that keeps splitting.
 
 ---
 
 ## References
 
-- <span id="bacciagaluppi-2025"></span>**Bacciagaluppi, Guido** (2025). [The role of decoherence in quantum mechanics](https://plato.stanford.edu/entries/qm-decoherence/). *Stanford Encyclopedia of Philosophy* (first published 3 November 2003; substantive revision 23 January 2025).
-- <span id="dewitt-1967"></span>**DeWitt, Bryce S.** (1967). [Quantum theory of gravity. I. The canonical theory](https://doi.org/10.1103/PhysRev.160.1113). *Physical Review* 160(5): 1113–1148.
+- <span id="barrett-2023"></span>**[Barrett, Jeffrey A.](https://en.wikipedia.org/wiki/Jeffrey_A._Barrett)** (2023). [Everettian quantum mechanics](https://plato.stanford.edu/entries/qm-everett/). *Stanford Encyclopedia of Philosophy* (first published 3 June 1998; substantive revision 20 June 2023).
+- <span id="blum-2026"></span>**Blum, Alexander S.**, Dean Rickles and Karim Thébault (2026). [That damned equation: rigour, credit attribution, and the Wheeler-DeWitt equation 1962–1967](https://arxiv.org/abs/2605.29696). arXiv:2605.29696.
+- <span id="dewitt-1967"></span>**DeWitt, Bryce S.** (1967a). [Quantum theory of gravity. I. The canonical theory](https://doi.org/10.1103/PhysRev.160.1113). *Physical Review* 160(5): 1113–1148.
+- <span id="dewitt-1967b"></span>**DeWitt, Bryce S.** (1967b). [Quantum theory of gravity. II. The manifestly covariant theory](https://doi.org/10.1103/PhysRev.162.1195). *Physical Review* 162(5): 1195–1239.
 - <span id="dewitt-1970"></span>**DeWitt, Bryce S.** (1970). [Quantum mechanics and reality](https://doi.org/10.1063/1.3022331). *Physics Today* 23(9): 30–35.
 - <span id="dewitt-1973"></span>**DeWitt, Bryce S.** and Neill Graham (eds) (1973). *The Many-Worlds Interpretation of Quantum Mechanics*. Princeton: Princeton University Press. (Linked: the [Princeton Legacy Library reissue](https://doi.org/10.1515/9781400868056), 2015.)
-- <span id="dewitt-2003"></span>**DeWitt, Bryce S.** (2003). *The Global Approach to Quantum Field Theory*, 2 vols. Oxford: Oxford University Press.
-- <span id="everett-1957"></span>**[Everett, Hugh, III](/positioning/persons/e/everett/)** (1957). ["Relative state" formulation of quantum mechanics](https://doi.org/10.1103/RevModPhys.29.454). *Reviews of Modern Physics* 29(3): 454–462.
-
----
-
-See also: [Relational quantum mechanics](/positioning/subjects/r/relational-quantum-mechanics/)
+- <span id="dewitt-1975"></span>**DeWitt, Bryce S.** (1975). [Quantum field theory in curved spacetime](https://doi.org/10.1016/0370-1573%2875%2990051-4). *Physics Reports* 19(6): 295–357.
+- <span id="thorne-2019"></span>**[Thorne, Kip S.](https://en.wikipedia.org/wiki/Kip_Thorne)** (2019). [John Archibald Wheeler: a biographical memoir](https://arxiv.org/abs/1901.06623). arXiv:1901.06623.
+- <span id="vaidman-2026"></span>**[Vaidman, Lev](https://en.wikipedia.org/wiki/Lev_Vaidman)** (2026). [Many-worlds interpretation of quantum mechanics](https://plato.stanford.edu/entries/qm-manyworlds/). *Stanford Encyclopedia of Philosophy* (first published 24 March 2002; substantive revision 17 June 2026).
+- <span id="weinberg-2008"></span>**[Weinberg, Steven](https://en.wikipedia.org/wiki/Steven_Weinberg)** (2008). [Bryce Seligman DeWitt, 1923–2004](https://web.archive.org/web/20190620190641/https://web2.ph.utexas.edu/utphysicshistory/BryceSDeWitt.html). Biographical memoir, National Academy of Sciences. Read as reprinted by the University of Texas.
+- <span id="weinstein-2024"></span>**Weinstein, Steven** and Dean Rickles (2024). [Quantum gravity](https://plato.stanford.edu/entries/quantum-gravity/). *Stanford Encyclopedia of Philosophy* (first published 26 December 2005; substantive revision 26 February 2024).

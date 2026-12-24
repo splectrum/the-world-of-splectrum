@@ -59,7 +59,7 @@ Some definitions go by information. [Walker and Paul Davies](#walker-2013) wrote
 
 [Herbert Spencer](#spencer-1864) gave "the broadest and most complete definition of Life" as "the continuous adjustment of internal relations to external relations". [Bernard](#bernard-1878) made the same turn against [Kant](/positioning/persons/k/kant/): "le principe d'action des corps vivants n'est pas intérieur", the principle of action of living bodies is not internal, since it cannot be separated from external conditions. [Trifonov](#trifonov-2011) has environment among his groups, and [Malaterre and Chartier](#malaterre-2019) have environmental interactions.
 
-At the largest scale the question is the planet. [Lovelock](#lovelock-1974) and [Margulis](#lovelock-1974) wrote in 1974 that "early after life began it acquired control of the planetary environment". Many held that the Earth "could not evolve in principle", as [Mariscal](#mariscal-2026) reports, citing W. Ford Doolittle, and Stephen Jay Gould called the idea "a metaphor, not a mechanism". [Margulis](#margulis-1998) herself: "Gaia is not an organism" (as quoted by [Clarke](#clarke-2019)).
+At the largest scale the question is the planet. [Lovelock](#lovelock-1974) and [Margulis](#lovelock-1974) wrote in 1974 that "early after life began it acquired control of the planetary environment". Many held that the Earth "could not evolve in principle", as [Mariscal](#mariscal-2026) reports, citing [W. Ford Doolittle](/positioning/persons/d/doolittle/), and Stephen Jay Gould called the idea "a metaphor, not a mechanism". [Margulis](#margulis-1998) herself: "Gaia is not an organism" (as quoted by [Clarke](#clarke-2019)).
 
 ## How it acts
 

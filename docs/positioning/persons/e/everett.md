@@ -34,7 +34,7 @@ summary: 'Hugh Everett was the American physicist who proposed that quantum mech
 
 ## What became of it
 
-**Many worlds** is the name that [Bryce DeWitt](/positioning/persons/d/dewitt/) gave to the theory when he made it known from [1970](#dewitt-1970). For DeWitt the world splits at every measurement into worlds that cannot observe one another. Everett was never committed to worlds that cannot observe one another, argues [Barrett](#barrett-2023). [Lev Vaidman](#vaidman-2026) rejects DeWitt's picture, and holds that many worlds without it comes very near to what Everett proposed. The theory was later developed by [David Deutsch](/positioning/persons/d/deutsch/), [David Wallace](/positioning/persons/w/wallace-d/), [Sean Carroll](/positioning/persons/c/carroll/) and others.
+**Many worlds** is the name that [Bryce DeWitt](/positioning/persons/d/dewitt/) gave to the theory when he made it known from [1970](#dewitt-1970). For DeWitt the world keeps splitting, at measurements and wherever systems become linked, into worlds that cannot observe one another. Everett was never committed to worlds that cannot observe one another, argues [Barrett](#barrett-2023). [Lev Vaidman](#vaidman-2026) rejects DeWitt's picture, and holds that many worlds without it comes very near to what Everett proposed. The theory was later developed by [David Deutsch](/positioning/persons/d/deutsch/), [David Wallace](/positioning/persons/w/wallace-d/), [Sean Carroll](/positioning/persons/c/carroll/) and others.
 
 ---
 

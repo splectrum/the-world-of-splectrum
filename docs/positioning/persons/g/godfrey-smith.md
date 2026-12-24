@@ -54,7 +54,7 @@ summary: 'Peter Godfrey-Smith is the Australian philosopher of biology who studi
 
 ## Criticism
 
-**Selection does not need reproduction.** Things can also be selected by lasting longer or growing bigger without producing offspring, argue [Ford Doolittle](/positioning/persons/d/doolittle/), Frédéric Bouchard and others ([Wilkins and Bourrat](#wilkins-2022)).
+**Selection does not need reproduction.** Things can also be selected by lasting, without producing offspring, argue [Ford Doolittle](/positioning/persons/d/doolittle/), Frédéric Bouchard and others ([Wilkins and Bourrat](#wilkins-2022)).
 
 ---
 
