@@ -1,52 +1,66 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-24
 title: "Pāṇini (c. 5th–4th century BCE)"
-description: "Pāṇini, ancient Indian grammarian: the Aṣṭādhyāyī, a grammar of Sanskrit in about 4,000 rules, with rules about its own rules and its own notation."
-summary: 'An ancient Indian grammarian whose *Aṣṭādhyāyī* describes Sanskrit in about 4,000 short rules. Known for rules about rules (*paribhāṣā*), a technical notation of markers and abbreviations, the precedence of special over general rules, the *kāraka* roles, and the grammar''s influence on Western linguistics.'
+description: "Pāṇini, ancient Indian grammarian: the Aṣṭādhyāyī, a grammar that builds Sanskrit forms by rule, rules about rules, zero and the kāraka roles."
+summary: 'Pāṇini was an ancient Indian grammarian whose *Aṣṭādhyāyī* describes Sanskrit in about 4,000 short rules. The rules do not list correct words: they build them from roots and endings. He also gave rules about how to read rules, called *metarules*, and a cut-down Sanskrit for stating them.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Pāṇini
 
 # Pāṇini (c. 5th–4th century BCE)
 
-Of Pāṇini, the grammarian of the [*Aṣṭādhyāyī*](#panini-1969) ("eight chapters"), almost nothing is known with certainty. No year of his life is recorded, and the *Stanford Encyclopedia of Philosophy* dates him two ways: "400 bce" in [Madhav Deshpande](#deshpande-2020)'s entry and the fifth century BCE in its chronology; [Paul Kiparsky](#kiparsky-1994) writes "ca. 500 B.C." He was not the first grammarian. The grammar, Kiparsky notes, "cites a number of earlier grammarians, whose works have not survived", and its technique "probably evolved from related but less sophisticated methods like those used in the Prātiśākhyas", the treatises that relate the word-by-word version of Vedic works to their connected text. The text was handed down by word of mouth and, in [Kiparsky](#kiparsky-2026)'s judgement, "has been transmitted rather accurately"; "The problems lie in its interpretation" ([1994](#kiparsky-1994)). It has been read ever since through its commentators: Kātyāyana, the grammarian Patañjali, and the seventh-century [*Kāśikā*](#vamana-1969) of Vāmana and Jayāditya.
+{% include person-summary.html %}
+
+Of [Pāṇini](https://en.wikipedia.org/wiki/P%C4%81%E1%B9%87ini) almost nothing is known. He lived somewhere about the fifth or fourth century BCE, and he names earlier grammarians whose works are lost ([Paul Kiparsky](#kiparsky-1994); [Madhav Deshpande](#deshpande-2020)). Tradition places him at Śalātura, probably in Gandhāra, in the north-west of the Indian subcontinent.
 
 ---
 
 ## The grammar
 
-**Eight chapters and three lists.** The [*Aṣṭādhyāyī*](#panini-1969) has about 4,000 short rules (*sūtras*) in eight chapters of four quarters each; a rule is cited by chapter, quarter and number (1.4.2). Three lists belong to it, as [Kiparsky](#kiparsky-1994) sets them out: the *Śivasūtras*, "the inventory of phonological segments, partitioned by markers (anubandhas)"; the *Dhātupāṭha*, "a list of about 2000 verbal roots"; and the *Gaṇapāṭha*, lists of the words that particular rules apply to. "While none of the components is intelligible in isolation, together they constitute a complete integrated system of grammar". Its aim, in his words, is "to provide a complete, maximally concise, and theoretically consistent analysis of Sanskrit grammatical structure".
+**The *Aṣṭādhyāyī*** ("eight chapters") is a set of about 4,000 short rules (*sūtras*) which, with lists of sounds, of about 2,000 verbal roots and of words, describe Sanskrit ([Pāṇini](#panini-1969); [Kiparsky](#kiparsky-1994)).
 
-**What it describes.** The grammar, [Kiparsky](#kiparsky-1994) writes, "is based on the spoken language (bhāṣā) of Pāṇini's time", and gives "rules on Vedic usage and on regional variants". Seven sūtras mark a form as belonging to the spoken language (*bhāṣāyām*, as at [3.2.108](#panini-1969)), more than a hundred mark Vedic usage (*chandas*), and some limit a form, in Kiparsky's gloss, to "the country of the Easterners" (*prācāṃ deśe*, 1.1.75). There is no history in it: "It is entirely synchronic: variants are simply treated as alternate forms". [Deshpande](#deshpande-2020) puts it that Pāṇini treats the regional, the scriptural and the contemporary as "sub-domains of a unified language, which is not restricted by any temporality". A word is derived by adding affixes to roots and stems and then applying rules of replacement until none applies. Of the grammar's organisation Kiparsky adds that "one should beware of mechanically imposing categories of Western linguistics on it".
+**A generative grammar**, as linguists now call it, does not list correct words but builds them. Begin with a root or stem, add endings, and apply the rules that fit until none does. ([Kiparsky](#kiparsky-1994)).
 
----
+**The *kāraka* roles.** A sentence is an action with those who take part in it: agent, object, instrument, recipient, place and source. The same roles serve the active and the passive ([Kiparsky](#kiparsky-1994)).
 
-## Rules and metarules
+**Speech of his day.** The grammar is based on the spoken Sanskrit of his time, with rules for Vedic usage and regional variants ([Kiparsky](#kiparsky-1994)).
 
-**Kinds of rule.** [Kiparsky](#kiparsky-1994) divides the rules into four kinds: definitions (*saṃjñā*), metarules (*paribhāṣā*), headings (*adhikāra*) and operational rules. "Metarules constrain the application of other rules throughout the grammar". "Metarule" is his rendering; *paribhāṣā* is the later tradition's word and does not occur in the sūtras. [Śrīśa Chandra Vasu](#vasu-1891)'s translation of 1891 calls such a rule a "key to interpretation". The grammar opens with a definition: [1.1.1](#panini-1969) gives the sounds ā, ai and au the name *vṛddhi*.
-
-**A language for rules.** The grammar, [Kiparsky](#kiparsky-1994) writes, "is formulated in a morphologically, syntactically, and lexically regimented form of Sanskrit". The cases mark the parts of a rule: what is replaced stands in the genitive, the replacement in the nominative, what precedes in the ablative, what follows in the locative. Rules of the grammar itself say so: [1.1.49](#panini-1969) gives the genitive the sense "in the place of" where no special rule qualifies it ([Vasu](#vasu-1891), p. 36), and 1.1.66 and 1.1.67 fix what the locative and the ablative point to. Kiparsky's example is 6.1.77, *iko yaṇ aci*: three words, a genitive, a nominative and a locative, saying that i, u, ṛ and ḷ are replaced by y, v, r and l before a vowel. "This use of the cases to mark the elements of rules is absolutely consistent", he writes, and "Pāṇini's metalanguage allows ambiguity but not inconsistency".
-
-**Words, markers and blanks.** A word in a rule stands for its own form. Sūtra [1.1.68](#panini-1969) reads, in [Vasu](#vasu-1891)'s translation: "In this Grammar, when an operation is directed with regard to a word, the individual form of the word possessing meaning is to be understood, except with regard to a word which is a definition" (p. 61). Vasu comments: "As when a person is called to bring a 'cow,' he brings the animal cow, and not the letters c, o, w." The sounds are listed in groups, each closed by a marker (*it*), and by 1.1.71 a sound joined to a later marker names itself and every sound between the two. Deletion is a replacement like any other: "The substitution of a blank (lopa) signifies disappearance" (1.1.60, in Vasu's translation, p. 55), and Vasu's note says that "this grammatical zero has all the rights and liabilities of the thing which it replaces" (p. 56). [Kiparsky](#kiparsky-1994) describes it as "replacement by a null element (defined as invisibility)".
-
-**Economy.** Rules are shortened, in [Kiparsky](#kiparsky-1994)'s account, "by systematically omitting repeated expressions from them", and a heading "must be read into every rule in the domain", in some cases across more than a thousand rules. A special rule needs no mark to prevail over a general one: where its forms are properly included in the other's, it supersedes the other "in the shared domain (a convention which has been taken over in modern linguistics)".
-
-**Which rule wins.** Sūtra [1.4.2](#panini-1969), *vipratiṣedhe paraṃ kāryam*, says, in [Kiparsky](#kiparsky-2009)'s gloss, that "in case of conflict, the last (rule) is to be applied". The [*Kāśikā*](#vamana-1969) reads the conflict as one between rules of equal strength, and [Vasu](#vasu-1891), who states in his preface that he follows that commentary, translates accordingly: "When rules of equal force prohibit each other, then the last in the order herein given is to take effect" (p. 167). The tradition took the rule to hold for the whole grammar. [Kiparsky](#kiparsky-2026) reports that Barend Faddegon in 1936, and then Buiskool, Cardona and others, confined it to the section it heads, a reading on which, in his [1994](#kiparsky-1994) article, "Modern scholars agree"; the other principles of precedence "must be inferred", and the one he and S. D. Joshi propose he himself calls "more controversial". One block is ordered outright: from 8.2.1 to the end, the *Tripādī* ([Kiparsky 2009](#kiparsky-2009)). [Rishi Rajpopat](#rajpopat-2021)'s Cambridge thesis reads 1.4.2 another way, as choosing the rule that applies to the right-hand part of a word, and the [University of Cambridge](#cambridge-2022) announced that scholars had "misinterpreted this metarule". [Peter Scharf](#scharf-2022)'s review of the thesis sets out "how his proposed interpretation of 1.4.2 … falls short of his claim"; [Kiparsky](#kiparsky-2026), reviewing the [book](#rajpopat-2025) of 2025, concludes that one half of Rajpopat's theory is "ill-defined" and the other "wrong".
+***Āstika* and *nāstika*.** One rule ([4.4.60](#panini-1969)) forms these words, for one whose view is "there is" and one whose view is "there is not"; the commentary known as the [*Kāśikā*](#vamana-1969) says that the other world is meant.
 
 ---
 
-## Sentences
+## The language of the rules
 
-**The kārakas.** A section headed by the single word *kārake* ([1.4.23](#panini-1969)) defines the roles that participants have in an action: point of departure (1.4.24), instrument (1.4.42), locus (1.4.45), object (1.4.49) and agent. "Whatever the speaker chooses as the independent, principal and absolute source of action is called kartâ or agent" (1.4.54, in [Vasu](#vasu-1891)'s translation, p. 191). In [Kiparsky](#kiparsky-1994)'s words, "A sentence is seen as a little drama played out by an Agent and a set of other actors", and on his reading the roles make "the category of 'subject' unnecessary". The grammar "says nothing about word order".
+**A metalanguage** is a language for describing a language. Pāṇini's is a Sanskrit cut to fixed forms: the genitive names what is replaced, the nominative what comes instead, the ablative and locative what stands before and after. So three words, *iko yaṇ aci*, say that *i, u, ṛ* and *ḷ* become *y, v, r* and *l* before a vowel ([Kiparsky](#kiparsky-1994)).
+
+**Metarules** (*paribhāṣā*, the later tradition's word) say nothing about Sanskrit but tell how other rules are to be read ([Kiparsky](#kiparsky-1994)); one says the genitive names what is replaced (1.1.49; [Vasu](#vasu-1891)).
+
+**Words that name themselves.** In a rule a word stands for its own form, not for the thing, unless it is a technical term. Someone asked to bring a cow brings the animal, "and not the letters c, o, w", as [Śrīśa Chandra Vasu](#vasu-1891) explains it.
+
+**Short names for sounds.** The sounds are listed, in the *Śivasūtras*, so that one sound and a closing marker name everything between them (a *pratyāhāra*): *aC* means all the vowels ([Kiparsky](#kiparsky-1994)).
+
+**Zero.** What disappears is treated as replaced by nothing, and the nothing keeps its place, so rules can still apply to it (*lopa*; [Vasu](#vasu-1891)).
+
+**The special rule wins.** A rule for fewer cases sets aside the rule for more, without saying so. Linguists took this over as the *Elsewhere Condition* ([Kiparsky](#kiparsky-1994)).
+
+**Shortness.** Nothing is said twice: a word once given carries on into the rules that follow ([Kiparsky](#kiparsky-1994)).
 
 ---
 
-## Readers
+## Influence
 
-**The commentators.** Kātyāyana wrote notes (*vārttika*) on the rules, and Patañjali's *Mahābhāṣya*, the "Great Commentary", in [Kiparsky](#kiparsky-1994)'s words "incorporates and discusses" them; the tradition names the three together as its sages. The [*Kāśikā*](#vamana-1969) "provides an explicit rule-by-rule paraphrase", and modern translations "are largely based on it". [Bhartṛhari](/positioning/persons/b/bhartrhari/)'s *Vākyapadīya*, in Kiparsky's words, "deals with topics in the philosophy of language from a grammatically sophisticated point of view". How far the commentators carry Pāṇini's own intention is itself in question: Franz Kielhorn, [Kiparsky](#kiparsky-2026) writes, "had already shown conclusively that Patañjali had no direct paramparā line of connection to Pāṇini".
+In India grammarians commented on his rules, Kātyāyana and then Patañjali first among them, and [Bhartṛhari](/positioning/persons/b/bhartrhari/) turned to the philosophy of language ([Kiparsky](#kiparsky-1994)).
 
-**Modern linguistics.** [Kiparsky](#kiparsky-1994), a generative linguist, gives this account of the grammar's place in [linguistics](/positioning/subjects/l/language/linguistics/): "Western grammatical theory has been influenced by it at every stage of its development for the last two centuries." He quotes, as [Leonard Bloomfield](https://en.wikipedia.org/wiki/Leonard_Bloomfield)'s, the phrase "One of the greatest monuments of human intelligence". The caution is Kiparsky's as well: "Each school of linguistics seems to fashion its own portrait of Pāṇini", and the grammar's devices "seem to uncannily anticipate ideas of modern linguistic theory (if only because many of them were originally borrowed from Pāṇini in the first place)" ([2009](#kiparsky-2009)); he warns there against "anachronistic judgments".
+Kiparsky holds that [Western grammatical theory](/positioning/subjects/l/language/linguistics/) has been influenced by the work at every stage of the last two centuries, and quotes [Leonard Bloomfield](https://en.wikipedia.org/wiki/Leonard_Bloomfield): "One of the greatest monuments of human intelligence" ([1994](#kiparsky-1994)).
+
+---
+
+## Criticism
+
+**We read our own ideas into him.** Every school of linguistics seems to fashion its own Pāṇini, writes [Kiparsky](#kiparsky-2009), and his devices seem to foresee ours partly because many of ours were taken from him.
+
+**What his rule for conflicts means is disputed.** The tradition read one rule (1.4.2) as giving the later rule the win; most modern scholars limit it to one section ([Kiparsky](#kiparsky-2026)). [Rishi Rajpopat](#rajpopat-2021) reads it as choosing the rule for the right-hand part of a word; Kiparsky [rejects this](#kiparsky-2026).
 
 ---
 
@@ -58,8 +72,5 @@ Of Pāṇini, the grammarian of the [*Aṣṭādhyāyī*](#panini-1969) ("eight 
 - <span id="kiparsky-2026"></span>**[Kiparsky, Paul](https://en.wikipedia.org/wiki/Paul_Kiparsky)** (2026). [Reparsing Pāṇini](https://web.stanford.edu/~kiparsky/Papers/panini-2026.rev.pdf). Author's copy; announced for *Cracow Indological Studies*.
 - <span id="panini-1969"></span>**Pāṇini**. *Aṣṭādhyāyī*, cited by chapter, quarter and sūtra. Sanskrit text after the edition by Aryendra Sharma, Hyderabad: Osmania University, 1969–85; [GRETIL e-text](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_pANini-aSTAdhyAyI.txt). The e-text lacks sūtras 1.1.46–75; these are cited as Vasu (1891) prints them.
 - <span id="rajpopat-2021"></span>**Rajpopat, Rishi** (2021). [*In Pāṇini We Trust: Discovering the Algorithm for Rule Conflict Resolution in the Aṣṭādhyāyī*](https://doi.org/10.17863/CAM.80099). PhD thesis, University of Cambridge. Dated 2021; made public in 2022.
-- <span id="rajpopat-2025"></span>**Rajpopat, Rishi** (2025). [*Pāṇini's Perfect Rule*](https://www.hup.harvard.edu/books/9780674297647). Cambridge, MA and London: Harvard University Press.
-- <span id="scharf-2022"></span>**Scharf, Peter M.** (2022). [Review of *In Pāṇini We Trust*](https://sanskritlibrary.org/pub/scharf-ReviewOfRajpopat-InPaniniWeTrust.pdf). The Sanskrit Library, 23 December 2022.
-- <span id="cambridge-2022"></span>**University of Cambridge** (2022). [Solving grammar's greatest puzzle](https://www.cam.ac.uk/stories/solving-grammars-greatest-puzzle). Press story on Rajpopat's thesis.
-- <span id="vamana-1969"></span>**Vāmana** and Jayāditya. *Kāśikāvṛtti*. Sanskrit text after the edition by Aryendra Sharma, Hyderabad: Osmania University, 1969–85; [GRETIL e-text](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/1_gram/jvkasipu.htm).
 - <span id="vasu-1891"></span>**[Vasu, Śrīśa Chandra](https://en.wikipedia.org/wiki/Sris_Chandra_Basu)** (tr.) (1891). [*The Ashṭádhyáyí of Páṇini*, Book I](https://archive.org/details/in.gov.ignca.27182). Allahabad: Indian Press.
+- <span id="vamana-1969"></span>**Vāmana** and Jayāditya. *Kāśikāvṛtti*. Sanskrit text after the edition by Aryendra Sharma, Hyderabad: Osmania University, 1969–85; [GRETIL e-text](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/1_gram/jvkasipu.htm).

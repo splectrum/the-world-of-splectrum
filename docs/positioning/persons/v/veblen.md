@@ -50,7 +50,7 @@ summary: 'Thorstein Veblen was the American economist who asked why economics wa
 
 **Business against industry.** Industry makes things and business earns money, and for Veblen the two pull against each other. Industry hangs together like one large machine, and wants to run without a break. But it belongs to business people, who want to earn, and one can also earn from a disturbance ([*The Theory of Business Enterprise*](#veblen-1904), 1904). Owners regularly produce less than they could, so that prices stay high, he says, and he applies to them the word that was used of workers who work slowly on purpose: *sabotage* ([*The Engineers and the Price System*](#veblen-1921), 1921).
 
-**Trained incapacity** is the inability that comes from training itself ([1914](#veblen-1914)). Employers and workers have learned to think of money, and so they find it hard to see what industry as a whole needs.
+**Trained incapacity** is the inability that comes from training itself ([1914](#veblen-1914)). Employers and workers have learned to think of money, and so they find it hard to see what industry as a whole needs. [Kenneth Burke](/positioning/persons/b/burke-k/) later widened the idea to everyone.
 
 ---
 

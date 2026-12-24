@@ -26,7 +26,7 @@ summary: 'Mark Moffett is the American biologist who asks what a society is. For
 
 **Identity markers** are the signs by which members know one another ([2025a](#moffett-2025)). With ants it is a smell. With humans it is language, dress, greetings, rituals and much else, often without our noticing it. An ant cannot change its smell for that of another society. Humans can go over to another society, and a society can take in strangers.
 
-**All societies are imagined**, Moffett holds: their members carry a picture of the whole in their minds, even in a troop of gorillas ([2025a](#moffett-2025)). [Benedict Anderson](/positioning/persons/a/anderson-b/) had said this of nations, and called them *imagined communities* ([1983](#anderson-1983)).
+**All societies are imagined**, Moffett holds: their members carry a picture of the whole in their minds, even in a troop of gorillas ([2025a](#moffett-2025)). [Benedict Anderson](/positioning/persons/a/anderson-b/) had said this of nations, and of every community too large for its members to know one another, and called them *imagined communities* ([1983](#anderson-1983)).
 
 ---
 

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-10-05
+lastmod: 2026-12-24
 title: "Evolution in Metaphysics"
 description: "Evolution in metaphysics: Peirce's three modes, Bergson's creative evolution, emergent evolution, Whitehead's organism, Teilhard's Omega Point, Aurobindo."
 ---
@@ -29,7 +29,7 @@ Around the turn of the twentieth century several philosophers made evolution a p
 
 ## Teilhard's Omega Point
 
-The Jesuit palaeontologist [Pierre Teilhard de Chardin](#teilhard-1955), in *Le Phénomène humain* (written 1938–40, published 1955), gave the arrow reading a theological form: evolution is a rise in complexity accompanied by a rise in consciousness, from matter through life to humanity and the layer of thought he called the noosphere, converging on a final point of unity, the Omega Point, which he identified with Christ. The book divided biologists. [Julian Huxley](#teilhard-1955) wrote the introduction to its English translation (1959), and [Theodosius Dobzhansky](/positioning/persons/d/dobzhansky/) defended Teilhard's reading of evolution as directional and gave it a place in his own thought ([1973](#dobzhansky-1973)). [Peter Medawar](#medawar-1961)'s review in *Mind* (1961) held that "the greater part of it, I shall show, is nonsense, tricked out with a variety of metaphysical conceits, and its author can be excused of dishonesty only on the grounds that before deceiving others he has taken great pains to deceive himself."
+The Jesuit palaeontologist [Pierre Teilhard de Chardin](#teilhard-1955), in *Le Phénomène humain* (written 1938–40, published 1955), gave the arrow reading a theological form: evolution is a rise in complexity accompanied by a rise in consciousness, from matter through life to humanity and the layer of thought he called the noosphere (a word [Vernadsky](/positioning/persons/v/vernadsky/) credits to Édouard Le Roy), converging on a final point of unity, the Omega Point, which he identified with Christ. The book divided biologists. [Julian Huxley](#teilhard-1955) wrote the introduction to its English translation (1959), and [Theodosius Dobzhansky](/positioning/persons/d/dobzhansky/) defended Teilhard's reading of evolution as directional and gave it a place in his own thought ([1973](#dobzhansky-1973)). [Peter Medawar](#medawar-1961)'s review in *Mind* (1961) held that "the greater part of it, I shall show, is nonsense, tricked out with a variety of metaphysical conceits, and its author can be excused of dishonesty only on the grounds that before deceiving others he has taken great pains to deceive himself."
 
 ## Aurobindo's involution
 

@@ -1,46 +1,49 @@
 ---
 layout: default
 title: "Pierre-Joseph van Beneden (1809–1894)"
-description: "Belgian zoologist who introduced the terms commensalism and mutualism into biology — categories on a continuum, not discrete kinds."
-summary: 'A zoologist of parasitology, marine biology and fossil cetaceans who introduced the terms commensalism and mutualism (1873). *Les commensaux et les parasites* (1875) saw "almost insensible gradations" between parasites, messmates and free animals.'
-lastmod: 2026-12-16
+description: "Pierre-Joseph van Beneden, Belgian zoologist: commensals or messmates, mutualism, and how tapeworms pass from one host to another."
+summary: 'Pierre-Joseph van Beneden was a Belgian zoologist who studied how animals live on and with one another. Besides parasites he set apart *messmates*, or commensals, which share a host''s table without harming it, and animals that do each other a service, which he called *mutualists*. He also argued that bladder worms are young tapeworms.'
+lastmod: 2026-12-24
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Van Beneden
 
 # Pierre-Joseph van Beneden (1809–1894)
 
-Pierre-Joseph van Beneden, the zoologist who named [commensalism and mutualism](/positioning/subjects/m/mutualism/), was born in Mechelen on 19 December 1809 and died in Leuven on 8 January 1894. He was apprenticed first to the pharmacist Louis Stoffels in Mechelen, whose natural history collection prompted his decision to study zoology. He studied medicine at the State University of Leuven, then zoology in Paris under Georges Cuvier. He became curator of the Leuven natural history museum in 1831 and professor of zoology at the Catholic University of Leuven, where he remained until his death — a career of over sixty years at a single institution. He was elected to the Académie des sciences de Belgique in 1842 and served as its president in 1881; he was a foreign member of the Royal Society of London from 1875 and an honorary fellow of the Royal Society of Edinburgh from 1884. His son [Edouard van Beneden](https://en.wikipedia.org/wiki/Edouard_van_Beneden) (1846–1910) became a distinguished cell biologist.
+{% include person-summary.html %}
 
-## Parasitology
+[Van Beneden](https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Pierre-Joseph_Van_Beneden) was born in Mechelen in 1809, studied medicine at Leuven and zoology in Paris, and was professor at the Catholic University of Leuven from 1836. In 1843 he set up at his own cost a small laboratory on the coast at Ostend, one of the first of its kind ([Flanders Marine Institute](#vliz-2010)). He held that species do not change, and [Darwin](/positioning/persons/d/darwin/)'s theory does not seem to have impressed him ([Geert Vanpaemel](#vanpaemel-2001)). He died in 1894.
 
-Van Beneden's first sustained focus, from the early 1840s, was parasitology. His work on the life cycles of tapeworms (Cestoda), beginning in 1845, demonstrated the link between adult worms in human intestines and the larval cysticerci found in pork and beef — establishing the transmission path that had eluded earlier investigators. His treatise on parasitic worms was awarded the *Grand prix des sciences physiques* of the Institut de France in 1858. The parasitology is the body of his career, not a preface to the later work on interspecific relations; [the 1875 book](#van-beneden-1875) emerged from decades of observing how organisms live together and at each other's expense.
+---
 
-## The Ostend marine station
+## Living together
 
-In 1843 van Beneden established at his own expense a small marine laboratory and aquarium at Ostend — the "laboratoire des Dunes" — on the grounds of the Valcke-Deknuyt oyster farm, which belonged to his in-laws. It was one of the first marine research stations in the world, set up to avoid the long trips between Leuven and the coast with living specimens. The station gave him sustained access to the marine fauna of the Belgian coast and fed directly into the observational base from which [the 1875 book](#van-beneden-1875) was written.
+**Commensalism** is sharing a host's table or home without living at the host's expense. The *messmate*, or commensal, is for him a companion at table, while a parasite makes a trade of living at another's expense. Naturalists, he argued, often saw parasites where there were only messmates ([1869](#van-beneden-1869)). Barnacles on a whale ask only for a place, like a traveller in a train, and catch their own food.
 
-## *Animal Parasites and Messmates* (1875/76)
+**Mutualism.** Some animals do each other a service, and it is fairer, he held, to call them neither parasites nor messmates but *mutualists* ([1873](#van-beneden-1873)). His examples include the plover that cleans the crocodile's teeth and small crustaceans that clean the skin of fishes ([*Animal Parasites and Messmates*](#van-beneden-1875), 1876).
 
-The terms *commensalism* and *mutualism* were introduced in 1873 in a discussion titled *La Vie sociale des Animaux inférieurs*. The full treatment appeared as [*Les commensaux et les parasites dans le règne animal*](#van-beneden-1875) (Paris, 1875), translated into English as [*Animal Parasites and Messmates*](#van-beneden-1875) (London, 1876).
+**A wider sense than today's.** His mutualists are all animals living on one another that are neither parasites nor messmates, some only towed along or given shelter ([1876](#van-beneden-1875)). Today the word asks that both gain.
 
-The book is an account of interspecific relations across the animal kingdom, building on van Beneden's parasitology. Three categories are named:
+**No sharp borders.** Between parasites, messmates and free animals there are, he wrote, "almost insensible gradations", and one animal may pass for a messmate or a parasite according to circumstances ([1876](#van-beneden-1875)).
 
-**Parasitism** — already in use as a term, but worked through systematically across taxa. One organism benefits at the expense of the other.
+How biology uses *mutualism* today, and Proudhon's earlier use of the word, is told under [mutualism](/positioning/subjects/m/mutualism/).
 
-**Commensalism** — newly named. The commensal, or messmate, "is he who is received at the table of his neighbour to partake with him of the produce of his day's fishing". He "does not live at the expense of his host; all that he desires is a home or his friend's superfluities" ([ch. I](#van-beneden-1875)).
+---
 
-**Mutualism** — newly named. Mutualists are "animals which live on each other, without being either parasites or messmates." The category covers a range of arrangements: animals towed by others, animals rendering each other mutual services, animals affording each other asylum. The political and economic use of *mutualism*, by [Proudhon](/positioning/persons/p/proudhon/) from the 1840s, runs parallel to van Beneden's biological use and is not a development out of it. Nor is the *mutual aid* of [Kropotkin](/positioning/persons/k/kropotkin/) (1902).
+## Other work
 
-The structural observation that gives the book its conceptual weight is that these categories are not discrete kinds: "there exist almost insensible gradations of difference between parasites, messmates, and free animals" ([ch. III](#van-beneden-1875)), more especially, he says, among the crustacean messmates. The categories name regions on a continuum, and the boundaries between them are not fixed.
+**The life cycle of tapeworms.** Bladder worms are young tapeworms, he argued in 1849, which grow up only when their host is eaten by another animal. Before that they had been taken for strayed or sick tapeworms, or for a kind of their own. Friedrich Küchenmeister first showed the change from bladder worm to tapeworm by feeding dogs, and van Beneden confirmed it ([1858](#van-beneden-1858); [1876](#van-beneden-1875)).
 
-## Paleontology
-
-Van Beneden's paleontological work centred on fossil cetaceans, undertaken with the French zoologist [Paul Gervais](#van-beneden-1880). Their joint [*Ostéographie des Cétacés, vivants et fossiles*](#van-beneden-1880) was completed in 1880. The interest began with bones of fossil whales exposed during the fortification of Antwerp. He also worked on fossil seals from the Antwerp Miocene.
+**Fossil whales.** From bones found when Antwerp was fortified he went on, with Paul Gervais, to a large work on the skeletons of whales, living and fossil (1868–[1880](#van-beneden-1880)).
 
 ---
 
 ## References
 
+- <span id="vliz-2010"></span>**Flanders Marine Institute** (2010). [World first from Ostend dusted off](https://www.vliz.be/en/news/press-release-world-first-ostend-dusted). Press release.
+- <span id="van-beneden-1858"></span>**van Beneden, Pierre-Joseph** (1858). [*Mémoire sur les vers intestinaux*](https://archive.org/details/mmoiresurlesver00benegoog). Paris: J.-B. Baillière.
+- <span id="van-beneden-1869"></span>**van Beneden, Pierre-Joseph** (1869). [Le commensalisme dans le règne animal](https://www.vliz.be/imisdocs/publications/ocrd/321485.pdf). *Bulletins de l'Académie royale de Belgique*, 2nd series, 28: 621–648.
+- <span id="van-beneden-1873"></span>**van Beneden, Pierre-Joseph** (1873). [Un mot sur la vie sociale des animaux inférieurs](https://archive.org/details/bulletinsdelacad2361873acad). *Bulletins de l'Académie royale de Belgique*, 2nd series, 36: 779–796. English: [The social life of the lower animals](https://archive.org/details/jstor-2448420). *The American Naturalist* 8(9), 1874: 521–530.
 - <span id="van-beneden-1875"></span>**van Beneden, Pierre-Joseph** (1875). [*Les commensaux et les parasites dans le règne animal*](https://archive.org/details/lescommensauxetl0000vanb_r7t6). Paris: Germer Baillière. English: [*Animal Parasites and Messmates*](https://archive.org/details/animalparasitesm00bene_1). London: Henry S. King, 1876.
 - <span id="van-beneden-1880"></span>**van Beneden, Pierre-Joseph** and [Paul Gervais](https://en.wikipedia.org/wiki/Paul_Gervais) (1880). [*Ostéographie des cétacés vivants et fossiles*](https://archive.org/details/ostographiedes00ben). Paris: A. Bertrand.
+- <span id="vanpaemel-2001"></span>**Vanpaemel, Geert** (2001). [De darwinistische revolutie](https://www.dbnl.org/tekst/hall014gesc02_01/hall014gesc02_01_0023.php). In Robert Halleux, Geert Vanpaemel, Jan Vandersmissen and Andrée Despy-Meyer (eds), *Geschiedenis van de wetenschappen in België, 1815–2000*.

@@ -197,6 +197,9 @@ What the reports agree on:
 
 - **Batch 30, not opened**: Gibson's books, Henry's books, Kendon's books and papers of 1967 to 1990, Fleck's book and Kuhn's foreword, Gibbard's books, Eco's books, Chaisson's books, Bonnet (bot check, rests on the preparation note), the 1996 W3C messages at the second check; the last edits after the second checks were not checked again.
 
+- **Batch 31, not opened**: Anderson's *Imagined Communities*, Chatterjee, Lomnitz, Burke's *A Rhetoric of Motives*, *Permanence and Change* and *Language as Symbolic Action*, McNeill's books, Mumford's books, the ACM biography of McCarthy, *Life Itself* and both 1958 papers of Rosen, Mossio and Cárdenas in full; the last edits after the second checks were not checked again.
+- **Cutting's year of birth** (1961) stands in the title, heading and persons index; no source for it was found. Jules: drop the dates, or keep the year unsourced.
+
 ## Lessons of batch 1 for the next batches
 
 - Keep "he held", "he argued" where the page shows the point is disputed; the year in brackets is not enough.

@@ -1,42 +1,58 @@
 ---
 layout: default
-lastmod: 2026-09-29
+lastmod: 2026-12-24
 title: "Lewis Mumford (1895–1990)"
-description: "American historian of technology and cities: Technics and Civilization, the clock as key machine, The City in History, and the megamachine."
-summary: 'An American historian of technology and cities, and architecture critic of *The New Yorker*. Known for *Technics and Civilization* (1934), with the clock as key-machine and the eotechnic, paleotechnic and neotechnic phases, *The City in History* (1961), authoritarian and democratic technics, and the megamachine.'
+description: "Lewis Mumford, American historian of technology and cities: the clock, three phases of technics, democratic technics and the megamachine."
+summary: 'Lewis Mumford was an American historian of technology and cities who held that machines first live in our habits and in how we order people. In his history the clock, not the steam engine, is the key machine of the industrial age, and the first great machine, the *megamachine*, was made of people.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Mumford
 
 # Lewis Mumford (1895–1990)
 
-[Lewis Mumford](https://en.wikipedia.org/wiki/Lewis_Mumford), the historian of technology and cities, was born on 19 October 1895 in Flushing, New York. He studied at the City College of New York and the New School for Social Research but took no degree, his studies interrupted by tuberculosis, and he served as a radio electrician in the Navy in 1918–19. The Scottish biologist and town planner Patrick Geddes was his formative influence. He was an editor at *The Dial*, a founder with Clarence Stein and others of the Regional Planning Association of America in the 1920s, and for more than three decades the architecture critic of *The New Yorker*, writing its "Sky Line" column. [*The City in History*](#mumford-1961) (1961) won the National Book Award. He was awarded the Presidential Medal of Freedom in 1964 and the National Medal of Arts in 1986, and died at his home in Amenia, New York, on 26 January 1990.
+{% include person-summary.html %}
+
+[Mumford](https://en.wikipedia.org/wiki/Lewis_Mumford) was born in New York in 1895, studied without taking a degree, and learned most from the Scottish town planner Patrick Geddes. He wrote on architecture for *The New Yorker* for over thirty years and died in 1990.
 
 ---
 
-## Key concepts
+## Technics
 
-**The clock and the three phases.** [*Technics and Civilization*](#mumford-1934) opened with the claim that "the clock, not the steam-engine, is the key-machine of the modern industrial age". Mumford traced the mechanical ordering of time to the Benedictine monasteries, whose rule gave human activity "the regular collective beat and rhythm of the machine", and argued that a culture had to become mechanical in its habits before it produced its machines. [Geddes](#geddes-1915) had named the paleotechnic and neotechnic phases; Mumford added an eotechnic phase before them and divided the history of technics into three overlapping phases, each a complex of materials and energy: the eotechnic, of water, wind and wood; the paleotechnic, of coal and iron, the phase of the early industrial town; and the neotechnic, of electricity and alloys, which he hoped would allow a more decentralised and humane order.
+**Technics** is for him wider than machines: tools and skills together with the habits and aims behind them. Technics follow the purposes of a culture, he argued: people had to want order and measure before they built machines for them, and what they made by choice they can change ([*Technics and Civilization*](#mumford-1934), 1934).
 
-**The city.** [*The Culture of Cities*](#mumford-1938) (1938) and [*The City in History*](#mumford-1961) (1961) followed the city from its origins as a meeting place and shrine to the metropolis, which Mumford saw as swollen past any human scale. He argued for regional planning, garden cities and cities organised around the needs of life rather than of traffic, trade or display, and he opposed the urban highways and renewal schemes of the post-war decades.
+**The clock.** "The clock, not the steam-engine, is the key-machine of the modern industrial age": it taught people to live and work by measured time, and the fixed hours of the monasteries, he held, had prepared this ([1934](#mumford-1934)).
 
-**Authoritarian and democratic technics.** In a [short essay of 1964](#mumford-1964) in *Technology and Culture* he set out two traditions running side by side since the neolithic: democratic technics, small in scale, under the control of those who use them, relatively weak but durable; and authoritarian technics, system-centred, immensely powerful and inherently unstable. The irony he drew was that as political life moved toward democracy, technology was moving the other way.
+**Three phases.** He divided the history of technics into three: *eotechnic*, of water, wind and wood; *paleotechnic*, of coal and iron; *neotechnic*, of electricity and alloys. They overlap, and each is a whole of energy, materials and ways of working. The last two terms are [Geddes](#geddes-1915)'s; he added the first. Later he gave up the exact dates and kept the idea that each age has its own energy and materials ([Jonatan Palmblad](#palmblad-2023)).
 
-**The megamachine.** [*The Myth of the Machine*](#mumford-1967) argued that the first complex machine was the organisation of human beings under the kings of the Bronze Age, labour armies, which built the pyramids, and bureaucracies directed from a centre, which he called the megamachine. Its modern form, in [*The Pentagon of Power*](#mumford-1970) (1970), joined the old organisation of people to modern science, the military and the state. The first volume, [*Technics and Human Development*](#mumford-1967) (1967), also rejected the picture of humans as tool-makers first: "man is pre-eminently a mind-making, self-mastering, and self-designing animal", and language, ritual and symbol came before and shaped the tool.
+**Democratic and authoritarian technics** have stood side by side since the late Stone Age, he argued: one small, under its users' control, weak but durable; the other centred on a system, immensely powerful and unstable ([1964](#mumford-1964); [Langdon Winner](#winner-1980)).
+
+**Biotechnics** was his alternative: technology modelled on living things, seeking enough and not always more ([Palmblad](#palmblad-2023)).
 
 ---
 
-## Where Mumford stops
+## People and cities
 
-The history he built on did not all hold. [Gerhard Dohrn-van Rossum](#dohrn-van-rossum-1992)'s [*History of the Hour*](#dohrn-van-rossum-1992) (1992; English 1996) rejected the reading of monastic timekeeping as mechanical: the monks ordered a sequence of observances beginning at set moments, not a measure of time in equal units, and he disengaged monastic practice from the equal hours on which Mumford's line from the Benedictine rule to the clock depends.
+**More than a toolmaker.** What made us human, he held, was language, ritual and the shaping of our own minds; only through these did tools become human: "man is pre-eminently a mind-making, self-mastering, and self-designing animal" ([*Technics and Human Development*](#mumford-1967), 1967).
 
-From 1934 Mumford held that technics are shaped by human purposes and could be reshaped by them; by 1970 he described the megamachine as a system with its own momentum, drawing science, state and industry together, that no one in it controlled. His remedy remained a change of values, an organic view of life in place of the mechanical.
+**The megamachine** is a machine made of people. The first, on his account, was the workers and officials of early Egypt, ordered like parts, who built the pyramids. It returned, he held, in the twentieth century as state, army, science and industry, in the United States and the Soviet Union alike ([1967](#mumford-1967); [*The Pentagon of Power*](#mumford-1970), 1970; [Palmblad](#palmblad-2023)).
+
+**The city** should, he held, fit people's lives and the human scale. He argued for garden cities and planning by region ([*The Culture of Cities*](#mumford-1938), 1938; [*The City in History*](#mumford-1961), 1961), and fought Robert Moses's roads through New York ([*Dictionary of Art Historians*](#arthistorians-mumford)).
+
+---
+
+## Criticism
+
+**The monks did not keep clock time.** They kept an order of prayers, each begun at its moment, not a measure of equal hours, so their day was not yet the clock's, [Gerhard Dohrn-van Rossum](#dohrn-van-rossum-1992) argued ([Constantin Fasolt](#fasolt-1993)). He held too that the usual story of the clock, to which Mumford contributed, is too simple.
+
+**From choice to a system nobody controls.** In the book of 1934 the machine had only to be brought under human control; in that of 1970 nobody in the megamachine is its master ([Palmblad](#palmblad-2023)). Mumford still held that people can walk out of it ([1970](#mumford-1970)).
 
 ---
 
 ## References
 
+- <span id="arthistorians-mumford"></span>**Dictionary of Art Historians** (n.d.). [Mumford, Lewis](https://arthistorians.info/mumfordl).
 - <span id="dohrn-van-rossum-1992"></span>**Dohrn-van Rossum, Gerhard** (1992). *Die Geschichte der Stunde: Uhren und moderne Zeitordnungen*. Munich: Carl Hanser. English: *History of the Hour: Clocks and Modern Temporal Orders*, tr. Thomas Dunlap. Chicago: University of Chicago Press, 1996.
+- <span id="fasolt-1993"></span>**Fasolt, Constantin** (1993). [Review of Gerhard Dohrn-van Rossum, *Die Geschichte der Stunde*](https://bmcr.brynmawr.edu/1993/1993.06.19/). *Bryn Mawr Classical Review* 1993.06.19.
 - <span id="geddes-1915"></span>**[Geddes, Patrick](https://en.wikipedia.org/wiki/Patrick_Geddes)** (1915). [*Cities in Evolution: An Introduction to the Town Planning Movement and to the Study of Civics*](https://archive.org/details/citiesinevolutio00gedduoft). London: Williams & Norgate.
 - <span id="mumford-1934"></span>**Mumford, Lewis** (1934). *Technics and Civilization*. New York: Harcourt, Brace.
 - <span id="mumford-1938"></span>**Mumford, Lewis** (1938). *The Culture of Cities*. New York: Harcourt, Brace.
@@ -44,6 +60,8 @@ From 1934 Mumford held that technics are shaped by human purposes and could be r
 - <span id="mumford-1964"></span>**Mumford, Lewis** (1964). [Authoritarian and democratic technics](https://doi.org/10.2307/3101118). *Technology and Culture* 5(1): 1–8.
 - <span id="mumford-1967"></span>**Mumford, Lewis** (1967). *The Myth of the Machine*, vol. 1: *Technics and Human Development*. New York: Harcourt, Brace & World.
 - <span id="mumford-1970"></span>**Mumford, Lewis** (1970). *The Myth of the Machine*, vol. 2: *The Pentagon of Power*. New York: Harcourt Brace Jovanovich.
+- <span id="palmblad-2023"></span>**Palmblad, Jonatan** (2023). [*Organic Humanism: Lewis Mumford and the Ecological Crisis*](https://edoc.ub.uni-muenchen.de/37876/). Dissertation, Ludwig-Maximilians-Universität München.
+- <span id="winner-1980"></span>**[Winner, Langdon](https://en.wikipedia.org/wiki/Langdon_Winner)** (1980). [Do artifacts have politics?](https://www.amacad.org/publication/daedalus/artifacts-politics) *Daedalus*, Winter 1980.
 
 ---
 

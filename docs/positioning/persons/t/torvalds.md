@@ -1,30 +1,64 @@
 ---
 layout: default
-lastmod: 2026-05-29
+lastmod: 2026-12-24
 title: "Linus Torvalds (1969–)"
-description: "Linus Torvalds, Finnish-American software engineer: creator of the Linux kernel and of Git, and long-time coordinator of Linux kernel development."
-summary: 'A Finnish-American software engineer who began the Linux kernel in 1991 and has remained its final authority on what is merged. In 2005 he wrote Git to manage kernel development.'
+description: "Linus Torvalds, Finnish-American software engineer: the Linux kernel, free licensing, a chain of trust, and the design of Git."
+summary: 'Linus Torvalds is a Finnish-American software engineer who began the Linux kernel in 1991 and wrote Git in 2005. Linux is free for all to use and change, and changes reach him through people he trusts. In Git everyone has a full copy of the history.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Torvalds
 
 # Linus Torvalds (1969–)
 
-Linus Torvalds, the Finnish-American software engineer who created the [Linux kernel](https://en.wikipedia.org/wiki/Linux_kernel) and [Git](/positioning/subjects/g/git/), was born on 28 December 1969 in Helsinki, Finland, and studied computer science at the University of Helsinki. In 1991, as a student, he began the Linux kernel — a Unix-like operating-system kernel he released publicly that year and placed under the [GNU General Public License](https://en.wikipedia.org/wiki/GNU_General_Public_License) v2 in 1992, after encountering the free-software movement. Linux grew into the kernel at the heart of an enormous range of systems, from servers and supercomputers to Android devices; Torvalds has remained its final authority on what is merged, coordinating thousands of contributors. He holds the Linux trademark.
+{% include person-summary.html %}
 
-In 2005 he wrote Git to manage Linux kernel development after the kernel lost access to [BitKeeper](https://en.wikipedia.org/wiki/BitKeeper), handing maintainership to Junio Hamano within months. He has also written Subsurface, a dive-logging application (2011).
-
-Torvalds is known for a direct, often blunt communication style on the kernel mailing list; in 2018 he temporarily stepped back from kernel maintenance and apologised for past conduct, around the time the kernel adopted a code of conduct. He holds dual Finnish and American citizenship (naturalised American in 2010). Recognition includes the 2012 Millennium Technology Prize, the 2014 IEEE Computer Pioneer Award, and induction into the Internet Hall of Fame (2012).
+[Torvalds](https://en.wikipedia.org/wiki/Linus_Torvalds) was born in Helsinki in 1969, took a master's degree in computer science at the university there, and went to work in California in 1997. From 2003 he worked full time on the kernel ([IEEE Computer Society](#ieee-torvalds)).
 
 ---
 
-## The Linux kernel
+## Linux
 
-Begun in 1991, the Linux kernel is the part of an operating system that manages hardware, processes, memory, and devices. Torvalds released it as open source and adopted the GPL, which allowed a global community to contribute while keeping the result free; combined with the GNU project's tools, it produced complete operating systems. The kernel became one of the most widely deployed pieces of software in existence. Torvalds's continuing role is less writing code than integration — deciding what is merged and maintaining the coherence of a codebase developed by thousands of hands.
+**The Linux kernel** is the part of an operating system that shares out the machine among the programs. As a student he wanted to learn what his new computer could do, and wanted something better than Minix, a small teaching system. In August 1991 he announced his work as "just a hobby, won't be big and professional like gnu" ([1992a](#torvalds-1992)). Android's kernel, among others, is now built on Linux ([Android documentation](#android-doc)).
+
+**Free licensing.** At first his licence forbade taking money. From 1992 he put the kernel under the GNU General Public License, because users asked ([0.12 notes](#torvalds-1992b)). That [licence](#fsf-1991) lets anyone use, change and pass on the program, and what is passed on stays under the same terms. A kernel alone gets you nowhere, he had noted: with the GNU project's tools it made a whole system ([1991](#torvalds-1991)).
+
+**Release often.** He put out new versions constantly and treated users as fellow developers, as [Eric Raymond](#raymond-2000) tells it. Raymond drew from this the rule that "given enough eyeballs, all bugs are shallow", and named it *Linus's Law*.
+
+**A chain of trust.** Only he takes changes into the official kernel. Those who look after its parts send him what they have accepted, and they trust others in turn ([kernel documentation](#kernel-process)). "I only need to trust 5, 10, 15 people," he said ([2007](#torvalds-2007)).
 
 ---
 
 ## Git
 
-Torvalds wrote Git in 2005 to solve an immediate problem: the Linux kernel had lost access to the proprietary BitKeeper system it had relied on, and no existing free tool met his requirements for speed and a genuinely distributed model. He built the core in a matter of days and handed maintainership to Junio Hamano within months. Linux and Git each became, in their domains, close to a default. The [Git subject pages](/positioning/subjects/g/git/) carry the full treatment of the system itself.
+**[Git](/positioning/subjects/g/git/)** keeps the history of a project's files. He wrote it in 2005, after the kernel lost its free licence for BitKeeper, the system it had used ([Robert McMillan](#mcmillan-2005)). He wanted it distributed, fast, and giving back exactly what was put in ([2007](#torvalds-2007)). Within months he handed it to Junio Hamano ([2005](#torvalds-2005)).
 
+**Distributed version control.** Everyone has a full copy of the history. With one central store, he argued, somebody must decide who may write to it, and people quarrel; with your own copy you may change what you like. Asked whether this only moved the politics, he agreed that somebody must still decide what to merge, but said that this rests on trust ([2007](#torvalds-2007)).
+
+**Names made from content.** Each thing Git stores is named by a number worked out from its content (a *hash*), so that damage shows. He meant this against accidents more than attackers ([2007](#torvalds-2007)).
+
+---
+
+## Criticism
+
+**The design is out of date.** A system whose core is one large block is "a giant step back into the 1970s", [Andrew Tanenbaum](#tanenbaum-1992) wrote in 1992: it should be many small parts (a *microkernel*). Torvalds granted that this is nicer in theory and defended Linux as made for the machine it ran on, and free ([the debate](#debate-wp)).
+
+**His tone drives people away.** In 2018 he apologised for having hurt people and perhaps driven them away, and took time off ([Steven Vaughan-Nichols](#vaughan-nichols-2018)).
+
+---
+
+## References
+
+- <span id="android-doc"></span>**Android Open Source Project** (n.d.). [Kernel overview](https://source.android.com/docs/core/architecture/kernel).
+- <span id="fsf-1991"></span>**Free Software Foundation** (1991). [GNU General Public License, version 2](https://spdx.org/licenses/GPL-2.0-only.html).
+- <span id="ieee-torvalds"></span>**IEEE Computer Society** (n.d.). [Linus Torvalds](https://www.computer.org/profiles/linus-torvalds).
+- <span id="kernel-process"></span>**Linux kernel project** (n.d.). [How the development process works](https://docs.kernel.org/process/2.Process.html). The Linux Kernel documentation.
+- <span id="mcmillan-2005"></span>**McMillan, Robert** (2005). [After controversy, Torvalds begins work on "git"](https://www.computerworld.com/article/1457456/after-controversy-torvalds-begins-work-on-git.html). *Computerworld*, 20 April 2005.
+- <span id="raymond-2000"></span>**[Raymond, Eric S.](https://en.wikipedia.org/wiki/Eric_S._Raymond)** (2000). [*The Cathedral and the Bazaar*](http://www.catb.org/~esr/writings/cathedral-bazaar/cathedral-bazaar/ar01s04.html). Version 3.0.
+- <span id="tanenbaum-1992"></span>**[Tanenbaum, Andrew S.](https://en.wikipedia.org/wiki/Andrew_S._Tanenbaum)** (1992). [LINUX is obsolete](https://groups.google.com/g/comp.os.minix/c/wlhw16QWltI). *comp.os.minix*, 29 January 1992.
+- <span id="torvalds-1991"></span>**Torvalds, Linus** (1991). [Notes for Linux release 0.01](https://www.kernel.org/pub/linux/kernel/Historic/old-versions/RELNOTES-0.01).
+- <span id="torvalds-1992"></span>**Torvalds, Linus** (1992a). [Linux's history](https://www.cs.cmu.edu/~awb/linux.history.html). 31 July 1992.
+- <span id="torvalds-1992b"></span>**Torvalds, Linus** (1992b). [Release notes for Linux 0.12](https://www.kernel.org/pub/linux/kernel/Historic/old-versions/RELNOTES-0.12).
+- <span id="torvalds-2005"></span>**Torvalds, Linus** (2005). [Meet the new maintainer..](https://marc.info/?l=git&m=112243466603239). Git mailing list, 27 July 2005.
+- <span id="torvalds-2007"></span>**Torvalds, Linus** (2007). [Talk on Git at Google](https://archive.kernel.org/oldwiki/git.wiki.kernel.org/index.php/LinusTalk200705Transcript.html), May 2007. Transcript.
+- <span id="vaughan-nichols-2018"></span>**Vaughan-Nichols, Steven** (2018). [Linus Torvalds takes a break from Linux](https://www.zdnet.com/article/linus-torvalds-takes-a-break-from-linux/). *ZDNET*, 16 September 2018.
+- <span id="debate-wp"></span>**Wikipedia** (n.d.). [Tanenbaum–Torvalds debate](https://en.wikipedia.org/wiki/Tanenbaum%E2%80%93Torvalds_debate).

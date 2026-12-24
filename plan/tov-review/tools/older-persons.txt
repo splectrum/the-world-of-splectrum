@@ -1,16 +1,4 @@
 # Older person pages still to rework, most linked first (page, number of linking pages, counted 2026-12-24). A finished page leaves this list.
-m/masinter 2
-m/mccarthy-j 2
-m/mcneill 2
-m/mumford 2
-p/panini 2
-r/rosen-r 2
-t/torvalds 2
-v/van-beneden 2
-v/vernadsky 2
-a/anderson-b 1
-b/burke-k 1
-c/cutting 1
 d/dirac 1
 f/faraday 1
 g/ghiselin 1

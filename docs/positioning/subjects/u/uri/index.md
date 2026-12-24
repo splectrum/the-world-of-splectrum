@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-24
 title: "Uniform Resource Identifier (URI)"
 description: "The Uniform Resource Identifier (URI): one syntax for identifying any resource, the addressing layer beneath the Web, whether it locates a thing, names it, or both."
 index_name: "URI"
@@ -26,7 +26,7 @@ The URL was introduced by [Tim Berners-Lee](/positioning/persons/b/berners-lee/)
 
 - [RFC 1630](#berners-lee-1994a) (1994; Berners-Lee) — the first formal URI syntax.
 - [RFC 1738](#berners-lee-1994b) (1994; Berners-Lee, [Masinter](#berners-lee-1994b), McCahill) — defined URLs.
-- [RFC 2396](#berners-lee-1998) (1998; Berners-Lee, [Fielding](#berners-lee-1998), [Masinter](#berners-lee-1998)) — separated the generic URI syntax, and changed the "U" from "Universal" to "Uniform."
+- [RFC 2396](#berners-lee-1998) (1998; Berners-Lee, [Fielding](#berners-lee-1998), [Masinter](#berners-lee-1998)) — separated the generic URI syntax.
 - [RFC 3986 / STD 66](#berners-lee-2005) (2005; Berners-Lee, Fielding, Masinter) — the current standard.
 
 ## Pages

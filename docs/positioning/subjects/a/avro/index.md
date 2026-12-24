@@ -1,11 +1,11 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-24
 title: "Apache Avro"
 description: "Apache Avro, a data serialization system: schemas defined in JSON, compact binary encoding, and the schema carried with the data, with no generated code."
 index_name: "Avro"
 field: "data serialization, software engineering"
-summary: "Apache Avro is a data serialization system and remote-procedure-call framework, created by Doug Cutting for Hadoop and now most visibly used in the Kafka ecosystem. Its schemas are written in JSON and its data encoded in a compact binary form, with the schema carried alongside the data. A reader reconciles the schema the data was written with against the one it expects, so no generated code is needed."
+summary: "Apache Avro is a data serialization system and remote-procedure-call framework, created by Doug Cutting and Sharad Agarwal for Hadoop and now most visibly used in the Kafka ecosystem. Its schemas are written in JSON and its data encoded in a compact binary form, with the schema carried alongside the data. A reader reconciles the schema the data was written with against the one it expects, so no generated code is needed."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Apache Avro
@@ -29,7 +29,7 @@ Four commitments distinguish Avro from the binary serialization formats it grew 
 
 ## Origin
 
-Avro was created by [Doug Cutting](/positioning/persons/c/cutting/) — the creator of [Lucene](https://en.wikipedia.org/wiki/Apache_Lucene) and [Hadoop](https://en.wikipedia.org/wiki/Apache_Hadoop) — and proposed as a Hadoop sub-project in 2009. Hadoop needed a serialization format and a wire protocol for moving data between processes written in different languages, and the existing options required code generation and stable field tags that sat awkwardly with Hadoop's dynamic, multi-language environment. Avro's answer was to keep the schema with the data and resolve differences at read time. It graduated to a top-level [Apache](https://www.apache.org/) project in May 2010 and is now used well beyond its origin — most visibly in the [Apache Kafka](https://en.wikipedia.org/wiki/Apache_Kafka) ecosystem, in [Apache Spark](https://en.wikipedia.org/wiki/Apache_Spark), and across data lakes and pipelines where schemas change over time.
+Avro was created by [Doug Cutting](/positioning/persons/c/cutting/) and Sharad Agarwal. Cutting had already written [Lucene](https://en.wikipedia.org/wiki/Apache_Lucene) and, with Mike Cafarella, [Hadoop](https://en.wikipedia.org/wiki/Apache_Hadoop). The format was proposed as a Hadoop sub-project in 2009. Hadoop needed a serialization format and a wire protocol for moving data between processes written in different languages, and the existing options required code generation and stable field tags that sat awkwardly with Hadoop's dynamic, multi-language environment. Avro's answer was to keep the schema with the data and resolve differences at read time. It graduated to a top-level [Apache](https://www.apache.org/) project in May 2010 and is now used well beyond its origin — most visibly in the [Apache Kafka](https://en.wikipedia.org/wiki/Apache_Kafka) ecosystem, in [Apache Spark](https://en.wikipedia.org/wiki/Apache_Spark), and across data lakes and pipelines where schemas change over time.
 
 ## Pages
 
@@ -40,7 +40,7 @@ Avro was created by [Doug Cutting](/positioning/persons/c/cutting/) — the crea
 
 ## Persons
 
-- [Doug Cutting](/positioning/persons/c/cutting/) — creator of Avro, Lucene, and Hadoop.
+- [Doug Cutting](/positioning/persons/c/cutting/) — creator of Lucene, and co-creator of Avro and Hadoop.
 - [Martin Kleppmann](/positioning/persons/k/kleppmann/) — whose [account of schema evolution in Avro, Protocol Buffers, and Thrift](#kleppmann-2012) and [*Designing Data-Intensive Applications*](#kleppmann-2017) (first edition, ch. 4) are the clearest narrative treatments of the reader/writer model.
 
 ## References
