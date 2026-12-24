@@ -1,56 +1,56 @@
 ---
 layout: default
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 title: "Motoo Kimura (1924–1994)"
-description: "Motoo Kimura, geneticist: chance in small and large populations, the neutral theory of molecular evolution, the molecular clock, and critics."
-summary: 'A population geneticist whose neutral theory of molecular evolution (1968) held that most molecular change is selectively neutral, spread by random genetic drift. Known also for the mathematics of drift, and for offering a cause for the molecular clock.'
+description: "Motoo Kimura, population geneticist: genetic drift, diffusion equations, the neutral theory of molecular evolution and the molecular clock."
+summary: 'Motoo Kimura was the Japanese geneticist who proposed the *neutral theory of molecular evolution*. Most changes that spread through a species at the level of the molecules, he held, are not selected. They make no difference, or almost none, and spread by *genetic drift*, that is, by chance. Selection still explains adaptations such as eyes and wings, and it removes what is harmful. The theory gives a reason for the *molecular clock*, the steady rate at which proteins change. He also developed the mathematics of drift.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Kimura
 
 # Motoo Kimura (1924–1994)
 
-[Motoo Kimura](https://www.encyclopedia.com/people/history/historians-miscellaneous-biographies/motoo-kimura), the geneticist who held that most change in the molecules of life is a matter of chance, was born in Okazaki, Japan, in 1924. He studied botany in Kyoto and wanted "to do something in genetics like what theoretical physicists were doing in physics". He spent a whole year on one long paper by [Sewall Wright](/positioning/persons/w/wright/). From 1949 he worked at the National Institute of Genetics in Mishima, apart from some years in America, where he took his doctorate with James Crow. He died in Mishima in 1994.
+{% include person-summary.html %}
+
+[Kimura](https://www.encyclopedia.com/people/history/historians-miscellaneous-biographies/motoo-kimura) was born in Okazaki, Japan, in 1924 and studied botany in Kyoto. From 1949 he worked at the National Institute of Genetics in Mishima, apart from some years in America, where he took his doctorate with James Crow. He died in Mishima in 1994.
 
 ---
 
-## Chance
+## Chance in populations
 
-**Drift.** Suppose that a gene comes in two forms that do equally well. A mother and a father hand on one form or the other, as it falls out. So from one generation to the next the share of each form goes a little up or down. Nothing pulls it back. In the end one form is lost, and every member of the species has the other. This is called *genetic drift*. It goes faster where there are few animals, as a short run of coin tosses often strays far from half and half. Wright had [described it](#wright-1931) in 1931. Kimura found the [complete mathematics](#kimura-1955) of it (1955). He also worked out how likely it is that a form which is now rare will one day be the one all have.
+**Genetic drift** is the chance change in how common a form of a gene is. Each parent hands on one of two forms, as it falls out, and so the share of each form goes a little up or down in every generation. In the end one of them may be lost and the other spread to all, which is called *fixation*. Drift is stronger in small populations. [Sewall Wright](/positioning/persons/w/wright/) had made it a part of the theory of evolution ([1931](#wright-1931)).
+
+**Diffusion equations** are the equations by which physics describes how heat spreads. Wright had used one kind of them for genes. Kimura developed the method, and in [1955](#kimura-1955) gave a complete solution for the course of drift. With it he also worked out how likely a rare form is to reach fixation.
 
 ---
 
 ## The neutral theory
 
-**The claim.** Most changes that have spread through a species, at the level of the molecules, were not selected. They spread by drift, because they made no difference, or almost none. This is the *neutral theory of molecular evolution*, set out in [1968](#kimura-1968) and at length in a [book of 1983](#kimura-1983). *Neutral* does not mean useless. It means that the new form does the job as well as the old one.
+**The neutral theory of molecular evolution** says that most changes which have spread through a species at the level of the molecules spread by drift, because they made no difference to survival, or almost none ([1968](#kimura-1968); [1983](#kimura-1983)). *Neutral* does not mean useless. A neutral form does the job as well as the old one. Nor does the theory deny [Charles Darwin](/positioning/persons/d/darwin/)'s natural selection. Eyes and wings are as they are because of it, but few molecular changes have to do with such things. And selection is always at work to remove what is harmful. Jack King and Thomas Jukes made the same case in [1969](#king-1969), under the title "Non-Darwinian evolution". The papers led to a long dispute between *neutralists* and *selectionists* ([Dietrich and Crow](https://www.encyclopedia.com/people/history/historians-miscellaneous-biographies/motoo-kimura)).
 
-It does not deny [Darwin](/positioning/persons/d/darwin/)'s selection. Eyes and wings are as they are because of it. But very few of the changes in the molecules have to do with such things. And selection is always at work in another way: it removes what is harmful. What is left to chance is whatever passes this test.
+**The argument from the cost of selection** says that molecules change faster than selection could pay for. By comparing proteins of different mammals one can learn how fast they change. For all the DNA of a mammal Kimura reckoned about one change every two years. But [J. B. S. Haldane](/positioning/persons/h/haldane/) had estimated that a species can afford one selected change in about three hundred generations, since each is paid for with deaths ([1957](#haldane-1957)). This limit was later called *Haldane's dilemma*. So most of the changes, Kimura concluded, must be neutral or nearly so.
 
-Some spoke of neutral changes as noise. He did not like the word. Noise spoils a message, and these changes do not. The new form carries as good a message as the old one did ([1991](#kimura-1991)).
+**The molecular clock.** A protein changes at a fairly steady rate, whatever the animal, Emile Zuckerkandl and Linus Pauling had noticed ([1965](#zuckerkandl-1965)). Kimura offered a reason. In the long run a gene takes on neutral changes in the whole species at the same rate at which neutral mutations arise in a single copy of it. In a large population there are more new mutations, and each has a smaller chance to spread to all, and the two cancel out. So the size of the population makes no difference. The clock would be exact only if neutral mutations were equally frequent per year in all living things, and this he thought unlikely ([1991](#kimura-1991)).
 
-**The sum of 1968.** Take the same protein from a horse and a human, and count the places in which they differ. From the time since their last common ancestor one learns how fast it changes. On average over three proteins, a piece of a hundred links has one change in about 28 million years. That is very slow. But a mammal has a great many such pieces. Over all of its DNA, Kimura reckoned, one change must have spread through the species about every two years.
+**Selective constraint** is the limit that a molecule's function sets on how it can change. The less a part matters, the faster it changes. Where a part has to be just so, nearly every change is harmful and is removed. Insulin is cut out of a longer chain, for example, and the piece that is thrown away has changed fastest ([Dietrich and Crow](https://www.encyclopedia.com/people/history/historians-miscellaneous-biographies/motoo-kimura)). Changes in a gene that leave the protein as it is also spread faster than those that alter it. If selection drove evolution, Kimura argued, one would expect the opposite ([1991](#kimura-1991)).
 
-Could selection have done that? [J. B. S. Haldane](#haldane-1957) had estimated that a species can afford one selected change in some three hundred generations, since each is paid for with deaths. One in two years would be far too many. So most of the changes, Kimura concluded, must cost nothing, because they are neutral or nearly so. Some allowed chance a part only when a few animals found a new population. That, he added, is like explaining deep valleys by a great flood and leaving out the slow work of running water.
+**Polymorphism** is the presence of several forms of a gene in one species. [Richard Lewontin](/positioning/persons/l/lewontin/) and John Hubby had found much more of it than expected ([1966](#lewontin-1966)). With [Tomoko Ohta](/positioning/persons/o/ohta/) Kimura explained it by drift too: these are neutral changes on their way, to be lost or to spread to all ([1971](#kimura-1971)).
 
----
+**Nearly neutral mutations.** Kimura's theory has in the main two classes of mutation, neutral and clearly harmful. Whether mutations that are only slightly harmful are common had for him still to be found out ([1991](#kimura-1991)). For Ohta they are, and her *nearly neutral theory* ([1973](#ohta-1973)) is built on this. It is told on her page.
 
-## Rate and clock
+**Not noise.** Some spoke of neutral changes as noise. Kimura rejected the word: noise spoils a message, and the new form carries as good a message as the old one ([1991](#kimura-1991)).
 
-**Why the clock runs.** [Emile Zuckerkandl and Linus Pauling](#zuckerkandl-1965) had noticed that a protein changes at a fairly steady rate, in whatever animal it is. Such a protein can serve as a clock. Kimura offered a reason. In a large population there are more new mutations, since there are more genes in which they can happen. But each has a smaller chance to be the one that all will have some day. The two cancel out. What is left is only how often neutral mutations happen. It makes no difference how many animals there are or what goes on around them. The clock is exact only if they come equally often per year in all animals, and he thought that unlikely ([1991](#kimura-1991)).
+**From neutral to useful.** A change that makes no difference today may make one in other surroundings. So chance, Kimura thought, may prepare what selection later takes up ([1991](#kimura-1991)).
 
-There is a shark off Australia that looks much as its ancestors did in very old rocks. Its blood protein has two kinds of chain, which go back to one gene that was doubled some 500 million years ago. Since then they have grown apart as much as the two in our own blood have. The body stood still, and the molecule went on changing ([1991](#kimura-1991)).
-
-**What matters least changes fastest.** If selection drove the changes, one would expect most of them in the parts that matter most. The neutral theory expects the reverse. Where a part has to be just so, nearly every change is harmful and is removed. Where little depends on it, changes can stay. This is what was found. Insulin is cut out of a longer chain. The piece that is thrown away has changed much faster than insulin itself. Genes that no longer work change fastest of all. The blind mole rat still has the gene for a protein of the eye's lens. Since it no longer sees, the protein has changed several times as fast as in other animals.
-
-**From neutral to new.** Something that makes no difference today may make one tomorrow. When selection slackens, as when a new way of life opens up, neutral changes gather, and some of them turn out to be useful in new surroundings. So chance may prepare what selection then takes up ([1991](#kimura-1991)). With [Tomoko Ohta](/positioning/persons/o/ohta/) he had [argued](#kimura-1971) that the variety within a species belongs to the same process: these are changes on their way, to be lost or to become common to all. What happens when changes are not quite neutral is told on her page.
+**The null hypothesis.** The neutral theory also serves as a first assumption, or *null hypothesis*, in studies of selection. One asks what chance alone would bring about, and only then looks for selection ([Dietrich and Crow](https://www.encyclopedia.com/people/history/historians-miscellaneous-biographies/motoo-kimura)). The later history is told under [after the synthesis](/positioning/subjects/d/darwinism/after-the-synthesis/).
 
 ---
 
-## Critics and replies
+## Criticism
 
-**Gillespie.** The clock is not very regular. [John Gillespie](#gillespie-1984) (1984) saw in this a sign of selection. When surroundings change, several changes are selected in quick succession, and then little happens for a long time. Kimura [answered](#kimura-1991) that selection is brought in here at will to fit the figures. The neutral theory is simpler, and can be proved wrong. Nor does the clock decide it: believers in selection, notes [Roberta Millstein](#millstein-2016), came to predict one as well.
+**The irregular clock.** The molecular clock does not run evenly, objected [John Gillespie](#gillespie-1984) (1984), and he saw selection at work in this. When surroundings change, several changes are selected in quick succession, and then little happens for a long time. Kimura [answered](#kimura-1991) that selection is brought in here at will to fit the figures, and that the neutral theory is simpler and can be tested.
 
-**Kern and Hahn.** Whole genomes can now be compared. [Andrew Kern and Matthew Hahn](#kern-2018) (2018) find selection at work everywhere in them, and think that the neutral theory has to be given up as a general account. [Jeffrey Jensen and others](#jensen-2019) (2019) reply that this evidence comes mostly from genes that make proteins, and in humans these are less than 2 per cent of the DNA. Without a first assumption of this kind, they add, stories of adaptation will spread. His biographers [Michael Dietrich and James Crow](https://www.encyclopedia.com/people/history/historians-miscellaneous-biographies/motoo-kimura) describe this use too: one asks first what chance alone would bring about, and then looks for selection.
+**Selection throughout the genome.** Whole genomes can now be compared, and [Andrew Kern and Matthew Hahn](#kern-2018) (2018) find selection at work everywhere in them. They think that the neutral theory has to be given up as a general account. Their evidence comes mostly from genes that make proteins, reply [Jeffrey Jensen and others](#jensen-2019) (2019), and in humans these are less than 2 per cent of the DNA.
 
 ---
 
@@ -65,10 +65,8 @@ There is a shark off Australia that looks much as its ancestors did in very old 
 - <span id="kimura-1971"></span>**Kimura, Motoo** and [Tomoko Ohta](/positioning/persons/o/ohta/) (1971). [Protein polymorphism as a phase of molecular evolution](https://doi.org/10.1038/229467a0). *Nature* 229: 467–469.
 - <span id="kimura-1983"></span>**Kimura, Motoo** (1983). [*The Neutral Theory of Molecular Evolution*](https://doi.org/10.1017/CBO9780511623486). Cambridge: Cambridge University Press.
 - <span id="kimura-1991"></span>**Kimura, Motoo** (1991). [The neutral theory of molecular evolution: a review of recent evidence](https://doi.org/10.1266/jjg.66.367). *Japanese Journal of Genetics* 66(4): 367–386.
-- <span id="millstein-2016"></span>**[Millstein, Roberta L.](https://en.wikipedia.org/wiki/Roberta_Millstein)** (2016, revised 2026). [Genetic drift](https://plato.stanford.edu/entries/genetic-drift/). *Stanford Encyclopedia of Philosophy*.
+- <span id="king-1969"></span>**[King, Jack Lester](https://en.wikipedia.org/wiki/Jack_Lester_King)** and [Thomas H. Jukes](https://en.wikipedia.org/wiki/Thomas_H._Jukes) (1969). [Non-Darwinian evolution](https://doi.org/10.1126/science.164.3881.788). *Science* 164(3881): 788–798.
+- <span id="lewontin-1966"></span>**[Lewontin, Richard C.](/positioning/persons/l/lewontin/)** and John L. Hubby (1966). [A molecular approach to the study of genic heterozygosity in natural populations. II. Amount of variation and degree of heterozygosity in natural populations of *Drosophila pseudoobscura*](https://doi.org/10.1093/genetics/54.2.595). *Genetics* 54(2): 595–609.
+- <span id="ohta-1973"></span>**[Ohta, Tomoko](/positioning/persons/o/ohta/)** (1973). [Slightly deleterious mutant substitutions in evolution](https://doi.org/10.1038/246096a0). *Nature* 246: 96–98.
 - <span id="wright-1931"></span>**[Wright, Sewall](/positioning/persons/w/wright/)** (1931). [Evolution in Mendelian populations](https://doi.org/10.1093/genetics/16.2.97). *Genetics* 16(2): 97–159.
 - <span id="zuckerkandl-1965"></span>**[Zuckerkandl, Emile](https://en.wikipedia.org/wiki/Emile_Zuckerkandl)** and [Linus Pauling](https://en.wikipedia.org/wiki/Linus_Pauling) (1965). [Evolutionary divergence and convergence in proteins](https://doi.org/10.1016/B978-1-4832-2734-4.50017-6). In Vernon Bryson and Henry J. Vogel (eds.), *Evolving Genes and Proteins*. New York: Academic Press, 97–166.
-
----
-
-See also: [Darwinism: after the synthesis](/positioning/subjects/d/darwinism/after-the-synthesis/)

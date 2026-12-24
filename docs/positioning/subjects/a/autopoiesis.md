@@ -36,7 +36,7 @@ The word is Greek, *auto* = self, *poiesis* = making. [Humberto Maturana](/posit
 
 Three lines extended autopoiesis beyond its biological origin.
 
-**Social systems.** [Niklas Luhmann](/positioning/persons/l/luhmann/) imported autopoiesis into sociology from the early 1980s. Social systems are self-reproducing networks of *communications* — not actions, not people. This is the most consequential extension and the most contested. Maturana granted that Luhmann had marked out a closed system of communications, but denied that it is what everyday life calls social; the exchange is told under Luhmann. [*Social Systems*](#luhmann-1984) (1984/1995) is the sociological import.
+**Social systems.** [Niklas Luhmann](/positioning/persons/l/luhmann/) imported autopoiesis into sociology from the early 1980s. Social systems are self-reproducing networks of *communications* — not actions, not people. This is the most consequential extension and the most contested. Maturana granted that Luhmann had marked out a closed system of communications, but denied that it is what everyday life calls social; his objection is told under Luhmann. [*Social Systems*](#luhmann-1984) (1984/1995) is the sociological import.
 
 **Enactivist cognitive science.** [Varela, with Evan Thompson and Eleanor Rosch](#varela-1991), developed the enactive approach in [*The Embodied Mind*](#varela-1991) (1991): cognition as the bringing forth of a world in and through embodied action. This founded the enactive strand of 4E cognitive science (embodied, embedded, enacted, extended) and drew on phenomenology (Husserl, Merleau-Ponty) and Buddhist meditative psychology.
 

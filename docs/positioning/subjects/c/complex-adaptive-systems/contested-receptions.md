@@ -23,7 +23,7 @@ What counts as a complex adaptive system? Two of the founders used the word diff
 
 ## One science, or the hope of one?
 
-Not yet a single science, says Mitchell, but "[the hope of a science](https://melaniemitchell.me/EssaysContent/MitchellBigQuestionsEssay.pdf)". The phrase comes from [William James](/positioning/persons/j/james/). She also names the danger. It could go the way of general systems theory and of cybernetics, which had asked many of the same questions. But she thinks that the hope has great promise.
+Not yet a single science, says Mitchell, but "[the hope of a science](https://melaniemitchell.me/EssaysContent/MitchellBigQuestionsEssay.pdf)". The phrase comes from [William James](/positioning/persons/j/james/). She also names the danger, in an [interview of 2008](https://melaniemitchell.me/EssaysContent/Mitchell5Q.pdf). It could go the way of general systems theory and of cybernetics, which had asked many of the same questions. But the hope, she writes in the essay, has great promise.
 
 [Francis Heylighen, Paul Cilliers and Carlos Gershenson](#heylighen-2007) (2007) work in the field themselves. So far, they write, it is "little more than an amalgam of methods, models and metaphors from a variety of disciplines". What holds it together is for them a way of thinking.
 

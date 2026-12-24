@@ -1,78 +1,73 @@
 ---
 layout: default
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 title: "Jay Garfield (1955–)"
-description: "Jay Garfield, philosopher: a room empty of elephants, no hidden depth, contradictions at the limit of thought, and asking the old texts."
-summary: 'A philosopher of Buddhist and cross-cultural philosophy, whose 1995 translation of and commentary on Nāgārjuna''s *Mūlamadhyamakakārikā* reads Madhyamaka alongside Western philosophy. Known also for the dialetheist reading of Nāgārjuna with Graham Priest and for urging philosophy departments to teach non-Western traditions.'
+description: "Jay Garfield, philosopher: Nāgārjuna's Fundamental Wisdom of the Middle Way, emptiness, two truths, dialetheism and cross-cultural philosophy."
+summary: 'Jay Garfield is the American philosopher who reads the Buddhist thinkers of India and Tibet as partners in present-day philosophy. He translated and explained Nāgārjuna''s main work. To be *empty*, on his reading, is not to be nothing. It is to exist only in dependence on other things, and emptiness itself is empty in this way too. So there is no deeper reality behind the everyday one. With the logician Graham Priest he finds in Nāgārjuna contradictions that are true (*dialetheism*). Philosophy departments that teach only Western thought should say so in their name, he argues.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Garfield
 
 # Jay Garfield (1955–)
 
-[Jay Garfield](https://jaygarfield.org/cv/), the philosopher who reads the Buddhist thinkers of India and Tibet as partners in an argument, was born in 1955. He studied at Oberlin and took his doctorate in Pittsburgh. His first work was on the philosophy of mind. About 1990 he turned to the Buddhist philosophers and went to India to study them. He taught at Hampshire College and in Tasmania, and since 1999 at Smith College in Massachusetts. He has translated the main work of [Nāgārjuna](/positioning/persons/n/nagarjuna/) ([1995](#garfield-1995)), and with Geshe Ngawang Samten the great commentary on it by the Tibetan Tsongkhapa ([2006](#garfield-2006)).
+{% include person-summary.html %}
+
+[Garfield](https://jaygarfield.org/cv/) was born in 1955. He studied at Oberlin and took his doctorate in Pittsburgh. His first work was on the philosophy of mind. About 1990 he turned to Buddhist philosophy and went to India to study it. He taught at Hampshire College and in Tasmania, and since 1999 at Smith College in Massachusetts.
 
 ---
 
-## No elephants in the room
+## Reading Nāgārjuna
 
-Everything is empty, says Nāgārjuna. Is there nothing, then?
+***The Fundamental Wisdom of the Middle Way*** ([1995](#garfield-1995)) is his translation of the *Mūlamadhyamakakārikā*, the main work of [Nāgārjuna](/positioning/persons/n/nagarjuna/), with a philosophical commentary. With Geshe Ngawang Samten he also translated the great commentary on it by the Tibetan philosopher Tsongkhapa ([2006](#garfield-2006)). Nāgārjuna's school is told under [Madhyamaka](/positioning/subjects/m/madhyamaka/).
 
-If somebody says that something is empty, one must ask: of what? The room in which he is writing is empty of elephants, says Garfield. It is not empty of people. He has this thought from Tsongkhapa. Things are empty of one thing only, of existing by themselves. They are not empty of existing. So to say that something is empty is not to say that it does not exist. It is to say *how* it exists ([*Madhyamaka is not nihilism*](#garfield-nihilism)). What we took to be more than this, a being that needs nothing else, is a fantasy that cannot even be thought through.
+**Emptiness** (*śūnyatā*) is on Garfield's reading the lack of *intrinsic existence*. Things do not exist by themselves, but in dependence on causes, on parts and on our concepts. Emptiness is not a lack of existence, and it is always emptiness *of* something, he explains after Tsongkhapa, as a room may be empty of elephants and not of people. To depend on other things is for him the only way to be real, and so Madhyamaka is no *nihilism*. It says how things exist, and not that they do not ([*Madhyamaka is not nihilism*](#garfield-nihilism)).
 
----
+**The emptiness of emptiness.** Emptiness too is empty: it is no deeper reality that lies under things ([Garfield and Priest](#garfield-2003), 2003). Garfield's commentary says the same of relations, with *inherent* for *intrinsic*: "Not only are compounded phenomena empty of inherent existence, but so is the relation among their constituents" (quoted by [Benson](#benson-2026)).
 
-## The surface of things
-
-In Australia one drives on the left. In America one drives on the right. People have settled it so. And yet it is *true* that in Australia the left is the right side of the road. So something can hold by agreement and be true.
-
-The Buddhists speak of two truths, that of everyday life and the highest. One would like to think that behind the first there lies the second, the real one, which we do not see. According to Garfield and the logician Graham Priest ([2003](#garfield-2003)) this is just what Nāgārjuna denies. For emptiness too is empty. It is not something that lies deeper. If one goes to the bottom of things, one finds oneself back on their surface. They think that this may be the most important thing that Western philosophy can learn from him: there is no hidden depth.
+**The two truths.** Buddhist philosophers distinguish *conventional truth*, that of everyday life, from *ultimate truth*, that everything is empty. For Garfield conventional truth is really truth. That one drives on the left in Australia rests on agreement, and it is true. The two truths are not about two worlds. Whoever looks for the ultimate nature of things finds only that they have none, and is back among everyday things. That there is no hidden depth is perhaps the most important thing that Western philosophy can learn from Nāgārjuna, he and Priest think ([2003](#garfield-2003)).
 
 ---
 
-## Contradictions at the limit
+## Contradictions that are true
 
-What happens when thinking wants to say where it ends? To draw a limit one would have to know both sides of it, and so one would already be across. This was Ludwig [Wittgenstein](/positioning/persons/w/wittgenstein/)'s difficulty. For Priest there are contradictions here that are true.
+**Dialetheism** is the view that some contradictions are true. Graham Priest defends it for the limits of thought. Whoever draws such a limit must already think of what lies beyond it, a difficulty known from [Ludwig Wittgenstein](/positioning/persons/w/wittgenstein/).
 
-He and Garfield find two of them in Nāgārjuna ([2003](#garfield-2003)).
-
-- The highest truth is that there is no highest truth. The sentence is Mark Siderits's. If it is true, there is one after all.
-- Everything is empty, so nothing has a nature. This holds of everything. So to have no nature is the nature of everything.
-
-In everyday matters Nāgārjuna thinks without contradiction, they say. It is only at the limit that this happens. They think that he saw this and accepted it. But they do not claim that he had a theory of logic or of the limits of thought. They call what they are doing a rational reconstruction and not history.
+**Nāgārjuna's paradox** is that everything lacks a nature, and that just this is the nature of everything. It is one of two contradictions that Garfield and Priest find in Nāgārjuna and hold to be true ([2003](#garfield-2003)). The other concerns what can be said: the ultimate truth is that there is no ultimate truth, as Mark Siderits had put it. In everyday matters, they hold, he reasons without contradiction. They do not claim that he had a theory of logic, and call their account a "rational reconstruction" and not history.
 
 ---
 
-## Asking the texts
+## Philosophy across cultures
 
-One can report what a text says. One can also ask whether it is right. For Garfield doing Buddhist philosophy is the second. One takes a serious question and looks for what these thinkers contribute to it. For this one may also use means that they did not yet have, such as modern logic, if they bring out something that is in the text ([with Yasuo Deguchi and Priest](#deguchi-2013), 2013).
+**Doing Buddhist philosophy** is for Garfield more than reporting what the texts say. One takes a serious question and asks what these thinkers contribute to it ([Two truths and method](#garfield-method)). For this one may also use means that they did not have, if these bring out what is implicit in the texts ([Deguchi, Garfield and Priest](#deguchi-2013b), 2013). In [*Engaging Buddhism*](#garfield-2015) (2015) he argues that Western philosophers can gain from it on the self, on consciousness and in ethics.
 
-**What a department should be called.** Most philosophy departments in America teach only what comes from Europe and America. With Bryan Van Norden he wrote in the *New York Times* that they should then say so ([2016](#garfield-2016)). They should call themselves departments of European and American philosophy. For these have their own answers to questions that are asked here too.
+**What a department should be called.** Philosophy departments that teach only Western philosophy should call themselves departments of European and American philosophy, he wrote with Bryan Van Norden in the *New York Times* ([2016](#garfield-2016)). The debate is told under [present disputes](/positioning/subjects/m/metaphilosophy/western/reading-other-traditions/present-disputes/).
 
 ---
 
-## Critics
+## Criticism
 
-**Nāgārjuna accepts no contradictions.** So [Tom Tillemans](#tillemans-2009) (2009). When he lists four possibilities, *both at once* is one of them, and he rejects it along with the others. His commentator [Candrakīrti](/positioning/persons/c/candrakirti/) did not want to argue at all with somebody whom a contradiction does not trouble. At most each side is granted in its own place, but never the two together. [Garfield and his co-authors](#deguchi-2013) reply that the contradictions follow from what the school teaches. (Tillemans's view is given here as they report it.)
+**Contradictions in Nāgārjuna.** Nāgārjuna does not accept contradictions in the strong sense, in which something and its opposite are asserted together, answers [Tom Tillemans](#tillemans-2009) (2009). At most each side is asserted in its own place. Garfield and his co-authors [reply](#deguchi-2013) that the contradictions follow from what the school teaches. The reading is possible but highly disputed, holds [Charles Goodman](#goodman-2015) (2015), who adds that many of the best Tibetan writers rejected it.
 
-**It is no treatise.** Garfield and Tillemans both want to make an analytic philosopher of Nāgārjuna, objects [C. W. Huntington](#huntington-2007) (2007). They take it for granted that he has doctrines and proves them, though he says himself that he puts forward no proposition. His images are lost in this, and so is what he wanted: that one should give up the wish for certainty.
+**Argument or cure.** To read Nāgārjuna as a philosopher who proves doctrines is to miss him, objects [C. W. Huntington](#huntington-2007) (2007), since he says himself that he puts forward no thesis. What he wants is that we give up the wish for certainty. Garfield has [replied](#garfield-2008) (2008).
 
-**A doubtful compliment.** Whoever calls everything philosophy that is deep and good takes away from philosophy what is its own, wrote [Nicholas Tampio](#tampio-2016) (2016). It began with [Plato](/positioning/persons/p/plato/), and it seeks the truth by arguing with others. To the other traditions one says with this only that they are just like us.
+**What is called philosophy.** Philosophy began with [Plato](/positioning/persons/p/plato/) and seeks the truth by argument, objects [Nicholas Tampio](#tampio-2016) (2016) to the article of 2016. Whoever gives the name to everything that is wise and good takes from philosophy what is its own.
 
 ---
 
 ## References
 
-- <span id="deguchi-2013"></span>**Deguchi, Yasuo**, Jay L. Garfield and [Graham Priest](https://en.wikipedia.org/wiki/Graham_Priest) (2013). [How we think Mādhyamikas think: a response to Tom Tillemans](https://doi.org/10.1353/pew.2013.0038). *Philosophy East and West* 63(3): 426–435.
+- <span id="benson-2026"></span>**Benson, Peter** (2026). [Helgoland by Carlo Rovelli](https://philosophynow.org/issues/175/Helgoland_by_Carlo_Rovelli). *Philosophy Now* 175.
+- <span id="deguchi-2013"></span>**Deguchi, Yasuo**, Jay L. Garfield and [Graham Priest](https://en.wikipedia.org/wiki/Graham_Priest) (2013a). [How we think Mādhyamikas think: a response to Tom Tillemans](https://doi.org/10.1353/pew.2013.0038). *Philosophy East and West* 63(3): 426–435.
+- <span id="deguchi-2013b"></span>**Deguchi, Yasuo**, Jay L. Garfield and [Graham Priest](https://en.wikipedia.org/wiki/Graham_Priest) (2013b). [Does a table have Buddha-nature?](https://doi.org/10.1353/pew.2013.0030) *Philosophy East and West* 63(3): 387–398.
 - <span id="garfield-1995"></span>**Garfield, Jay L.** (1995). [*The Fundamental Wisdom of the Middle Way: Nāgārjuna's Mūlamadhyamakakārikā*](https://doi.org/10.1093/oso/9780195103175.001.0001), translation and commentary. New York: Oxford University Press.
 - <span id="garfield-2003"></span>**Garfield, Jay L.** and [Graham Priest](https://en.wikipedia.org/wiki/Graham_Priest) (2003). [Nāgārjuna and the limits of thought](https://doi.org/10.1353/pew.2003.0004). *Philosophy East and West* 53(1): 1–21.
 - <span id="garfield-2006"></span>**Garfield, Jay L.** and Geshe Ngawang Samten (tr.) (2006). *Ocean of Reasoning: A Great Commentary on Nāgārjuna's Mūlamadhyamakakārikā*, by [Tsongkhapa](https://en.wikipedia.org/wiki/Tsongkhapa). New York: Oxford University Press.
+- <span id="garfield-2008"></span>**Garfield, Jay L.** (2008). [Turning a Madhyamaka trick: reply to Huntington](https://doi.org/10.1007/s10781-008-9045-9). *Journal of Indian Philosophy* 36(4): 507–527.
+- <span id="garfield-2015"></span>**Garfield, Jay L.** (2015). [*Engaging Buddhism: Why It Matters to Philosophy*](https://doi.org/10.1093/acprof:oso/9780190204334.001.0001). New York: Oxford University Press.
 - <span id="garfield-2016"></span>**Garfield, Jay L.** and [Bryan W. Van Norden](https://en.wikipedia.org/wiki/Bryan_W._Van_Norden) (2016). [If philosophy won't diversify, let's call it what it really is](https://www.nytimes.com/2016/05/11/opinion/if-philosophy-wont-diversify-lets-call-it-what-it-really-is.html). *The New York Times*, The Stone, 11 May 2016.
+- <span id="garfield-method"></span>**Garfield, Jay L.** [Two truths and method](https://jaygarfield.org/wp-content/uploads/2014/01/garfield_two_truths1.pdf). Author's copy.
 - <span id="garfield-nihilism"></span>**Garfield, Jay L.** [Madhyamaka is not nihilism](https://jaygarfield.org/wp-content/uploads/2014/01/garfield_nihilism1.pdf). Author's copy.
+- <span id="goodman-2015"></span>**Goodman, Charles** (2015). [Review of Jay L. Garfield, *Engaging Buddhism*](https://ndpr.nd.edu/reviews/engaging-buddhism-why-it-matters-to-philosophy/). *Notre Dame Philosophical Reviews*, 1 September 2015.
 - <span id="huntington-2007"></span>**Huntington, C. W., Jr.** (2007). [The nature of the Mādhyamika trick](https://doi.org/10.1007/s10781-007-9018-4). *Journal of Indian Philosophy* 35(2): 103–131.
 - <span id="tampio-2016"></span>**Tampio, Nicholas** (2016). [Not all things wise and good are philosophy](https://aeon.co/ideas/not-all-things-wise-and-good-are-philosophy). *Aeon*, 13 September 2016.
 - <span id="tillemans-2009"></span>**[Tillemans, Tom J. F.](https://en.wikipedia.org/wiki/Tom_Tillemans)** (2009). [How do Mādhyamikas think? Notes on Jay Garfield, Graham Priest, and paraconsistency](https://doi.org/10.1093/acprof:oso/9780195381559.003.0007). In *Pointing at the Moon*. New York: Oxford University Press, 83–97.
-
----
-
-See also: [Madhyamaka](/positioning/subjects/m/madhyamaka/)

@@ -41,7 +41,7 @@ The handbook by [Sophie Gibb, Robin Hendry and Tom Lancaster](#gibb-2019) (2019)
 
 [Carl Gillett](#gillett-2016) (2016) finds that the debate is stuck. Both sides say that the facts speak for them. Case by case, he thinks, research can settle it.
 
-[Jessica Wilson](/positioning/persons/w/wilson-jm/) ([2021](#wilson-2021)) says that there are two forms and no more. What depends has either fewer powers than what it depends on, or one more.
+[Jessica Wilson](/positioning/persons/w/wilson-jm/) ([2021](#wilson-2021)) says that there are two forms and no more. What depends has either only some of the powers of what it depends on, or at least one that this lacks.
 
 ---
 

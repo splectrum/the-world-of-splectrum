@@ -1,54 +1,62 @@
 ---
 layout: default
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 title: "Michael Sandel (1953–)"
-description: "Michael Sandel, political philosopher: the self and its ties, rights and what they serve, what money should not buy, merit, and his critics."
-summary: 'An American political philosopher at Harvard. *Liberalism and the Limits of Justice* (1982) answered Rawls with the encumbered self and a critique of liberal neutrality; he argues for civic republicanism and, in *What Money Can''t Buy* (2012), for the moral limits of markets.'
+description: "Michael Sandel, political philosopher: the unencumbered self, liberal neutrality, civic republicanism, the moral limits of markets, and merit."
+summary: 'Michael Sandel is the American political philosopher who argues that public life cannot leave out the question of what is good. Liberalism, he objects to John Rawls, assumes an *unencumbered self*, which is there before its aims and free to choose every tie. But some ties make us who we are. The worth of a right depends for him on the good that it serves. To be free is to share in self-government, and this needs civic virtues. Some goods are degraded when they are bought and sold, and a society that rewards *merit* alone breeds pride and humiliation.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Sandel
 
 # Michael Sandel (1953–)
 
-[Michael Sandel](https://www.fpa.es/en/princess-of-asturias-awards/laureates/2018-michael-j-sandel/), the political philosopher who argues that public life cannot leave out the question of what is good, was born in Minnesota in 1953. He went to Oxford to study economics and came away with philosophy, which he learnt there from Charles Taylor, Ronald Dworkin and Alan Montefiore. Since 1980 he has taught at Harvard. His course *Justice* has had more than 15,000 students. His books include [*Liberalism and the Limits of Justice*](#sandel-1982) (1982), [*Democracy's Discontent*](#sandel-1996) (1996), [*Justice*](#sandel-2009) (2009) and [*The Tyranny of Merit*](#sandel-2020) (2020).
+{% include person-summary.html %}
+
+[Sandel](https://www.fpa.es/en/princess-of-asturias-awards/laureates/2018-michael-j-sandel/) was born in Minnesota in 1953. He went to Oxford to study economics and turned there to philosophy, which he learned from [Charles Taylor](/positioning/persons/t/taylor/), Ronald Dworkin and Alan Montefiore. Since 1980 he has taught at Harvard, where more than 15,000 students have taken his course *Justice*. A book with [the same title](#sandel-2009) appeared in 2009.
 
 ---
 
-## The self behind justice
+## The self and its ties
 
-**Who does the choosing?** People want different things from life. A fair society, say many liberals, should have rules that take no side. [John Rawls](/positioning/persons/r/rawls/) had worked this out in [*A Theory of Justice*](#rawls-1971). Sandel's first book asks what we would have to be for this to be the whole story. We would have to be there first, and pick our aims afterwards. He later called this the [*unencumbered self*](#sandel-1984).
+**Liberal neutrality** is the view that a just state takes no side between different ideas of the good life. The right then comes before the good. Sandel attacks this view in [*Liberalism and the Limits of Justice*](#sandel-1982) (1982), above all in the form that [John Rawls](/positioning/persons/r/rawls/) had given it in [*A Theory of Justice*](#rawls-1971). He does not deny that some rights outweigh the general welfare. He denies that rights can be justified without any view of what is good ([1998a](#sandel-1998)).
 
-But this, he says, is not how we know ourselves. We are "members of this family or community or nation or people", "bearers of this history" (quoted by [Bell](#bell-2024)). Such ties were not chosen, and we would not be who we are without them. Some of them ask things of us that we never agreed to.
+**The unencumbered self** is a self that is there before its aims and is free to choose each of its ties. Liberal neutrality has to assume it, Sandel argues ([1984](#sandel-1984)), since only for such a self can justice come first.
 
-**The Sabbath.** Why does the law protect religion? Because people should be free to choose, many would say. For many who keep the Sabbath, says [Sandel](#sandel-1998), it is no choice. It is a duty, and it is part of who they are. Somebody else would like the day off to watch football. If one looks only at what people prefer, the two cases are alike.
+**The encumbered self** is a self partly made up of ties that it did not choose. This, Sandel holds, is how we in fact know ourselves. We are "members of this family or community or nation or people", "bearers of this history" (quoted by [Bell](#bell-2024)). Such ties *constitute* us: without them we would not be who we are, and they lay duties on us to which we never agreed. For many who keep the Sabbath it is no choice but a duty. A law that protects only choices cannot tell them from somebody who would like the day off to watch football. To be bound in this way is no merit in itself, he adds: such selves can also be narrow-minded ([1998a](#sandel-1998)). The debate is told under [liberty and the self](/positioning/subjects/p/political-philosophy/liberty-and-the-self/).
 
-**Must we be stuck with our ties?** No, answers [Will Kymlicka](#kymlicka-1989) (1989). Liberals can grant that we find ourselves with ties and aims. They need only one thing, that none of these is beyond question. I may find that I was brought up to believe something, and I may still ask whether it is true (reported by Bell).
+**Communitarianism** is the name that others, mostly critics, gave to this critique, and to those of Charles Taylor, [Alasdair MacIntyre](/positioning/persons/m/macintyre/) and Michael Walzer. Sandel accepts it only in part ([1998a](#sandel-1998)). He does hold that liberalism gives a poor account of community. He does not hold that what a community values is therefore right.
 
-**Two marches.** Sandel is called a *communitarian*. In [1998](#sandel-1998) he wrote that the name fits only in part. If it means that what is right is what the community thinks right, he does not hold it. He gives an example. In the 1970s American Nazis wanted to march through Skokie, a town where many survivors of the Holocaust lived. In the 1960s Martin Luther King had marched through the segregated South. The segregationists there did not want him any more than the people of Skokie wanted the Nazis. Whoever says that the state must not look at what a march is for has to treat both alike. So does whoever says that the town decides. Sandel would tell them apart by what they were for. For him, what makes a right worth having is the good that it serves.
+**Rights and the good.** For Sandel himself a right is justified by the moral importance of the end that it serves ([1998a](#sandel-1998)). In the 1970s, for example, American Nazis wanted to march through Skokie, where many survivors of the Holocaust lived. In the 1960s Martin Luther King had marched through the segregated South. Whoever says that the state must not look at what a march is for has to treat both alike, and so does whoever lets the town decide. Sandel tells them apart by their aims.
 
 ---
 
 ## Citizens
 
-**What factories make.** Thomas Jefferson was against large factories in America. He was not thinking of prices. He thought that farmers make better citizens. *Democracy's Discontent* recalls a time when one asked of the economy what sort of people it brings forth. Today one asks only whether it makes us rich and whether it is fair. Yet to be free, on this older view, is to have a share in governing. One has to learn it, and a country has to care whether its people do.
+**Civic republicanism** is the view that to be free is to share in governing oneself with others. In [*Democracy's Discontent*](#sandel-1996) (1996) Sandel sets it against what he calls the *procedural republic*, which only secures rights and fair procedures. Self-government, he argues, needs virtues that a society has to cultivate. An economy, too, should therefore be judged by the kind of citizens it brings forth, and not only by wealth and fairness. Thomas Jefferson had opposed large factories for this reason.
+
+**The common good** is for Sandel what citizens have to deliberate about together. It is more than the sum of what each prefers.
 
 ---
 
-## What money should not buy
+## Markets and merit
 
-**The late parents.** At some kindergartens in Israel parents came late to fetch their children. So a fine was brought in. More parents came late. Before, they had felt bad about keeping the teachers waiting. Now they paid for it, and it was a service like others. For Sandel, who told this in his [Reith Lectures](#sandel-2009b), it shows that money is not neutral. It changes the thing that is paid for.
+**The moral limits of markets.** There are two objections to buying and selling everything, Sandel holds ([1998b](#sandel-1998b); [*What Money Can't Buy*](#sandel-2012), 2012). The first is about *fairness*: the poor who sell a kidney do not choose freely. Under fair conditions this objection falls away. The second is about *corruption*: some goods are degraded when they are sold, whoever sells them. It would stand even if everybody were well off.
 
-**Two objections.** Should one be allowed to sell a kidney? One may object that only the desperate will sell. This is an objection to poverty. Under fair conditions this objection falls away. The other objection is that some things are spoilt when they are sold, whoever sells them. It would stand even if everyone were well off ([1998](#sandel-1998b), and [*What Money Can't Buy*](#sandel-2012), 2012). Then who says how a thing should be valued? If custom does, the argument cannot be turned against custom. If the nature of the thing does, one must believe that things have a purpose. He names this difficulty himself. His way is to start from what we feel about particular cases, and to correct it by comparing them.
+**Money is not neutral.** It can change the thing that is paid for, Sandel holds. Some kindergartens in Israel introduced a fine for parents who came late, and more parents came late. What had been an obligation to the teachers was now a service with a price ([Reith Lectures](#sandel-2009b), 2009).
 
-[Jason Brennan and Peter Jaworski](#brennan-2015) (2015) object to arguments of this kind. What a sale says about a thing differs from culture to culture. So that a sale seems disrespectful to us does not yet show that it is wrong.
+**Meritocracy** is rule and reward by *merit*, by talent and effort. In [*The Tyranny of Merit*](#sandel-2020) (2020) Sandel does not object to choosing the best surgeon. He objects to the belief that the successful deserve what they earn. Even with perfectly equal chances it would make the winners proud and forgetful of their luck, and teach the others that they have only themselves to blame. This, he says, wears away the common good ([2021](#sandel-2021)). He suggests that universities [draw lots](#sandel-2021) among all applicants who are qualified.
 
 ---
 
-## Merit
+## Criticism
 
-**The winners.** If you need an operation, you want the best surgeon. There is nothing wrong with that. But we have made more of it, says *The Tyranny of Merit*. We believe that whoever gets to the top by talent and work deserves what they earn. Suppose that everyone really had the same chances. It would still not be good. The winners would think that they owe it to nobody, and forget their luck. The losers would have to think that it was their own fault. The one side grows proud, and the other ashamed and angry. He suggests that universities with too many applicants set aside those who are not qualified, and among the rest [draw lots](#sandel-2021).
+**Ties can be questioned.** Liberals need not deny that we find ourselves with ties and aims, answered [Will Kymlicka](#kymlicka-1989) (1989). They need only hold that none of these is beyond question ([Bell](#bell-2024)).
 
-[Elizabeth Anderson](#anderson-2021) (2021) finds this well said, and the blame put in the wrong place. He speaks of proud graduates, and not enough of those who own the firms. It is not enough that the educated stop looking down on workers. Workers need the power to demand it from their employers.
+**A political conception.** In [*Political Liberalism*](#rawls-1993) (1993) Rawls offers justice as a political conception for citizens who disagree about the good, and not as a theory of the self. Sandel replied to it in a [review](#sandel-1994) of 1994.
+
+**What a sale expresses.** Some object to a sale because of what it says about the thing that is sold. What a sale expresses differs from culture to culture, answer [Jason Brennan and Peter Jaworski](#brennan-2015) (2015). So that a sale seems disrespectful to us does not yet show that it is wrong.
+
+**Pride or power.** *The Tyranny of Merit* blames proud graduates too much, and the owners of firms too little, objects [Elizabeth Anderson](#anderson-2021) (2021). For her it is not enough that the educated respect workers. Workers need power against their employers.
 
 ---
 
@@ -59,17 +67,15 @@ But this, he says, is not how we know ourselves. We are "members of this family 
 - <span id="brennan-2015"></span>**Brennan, Jason** and Peter Martin Jaworski (2015). [Markets without symbolic limits](https://doi.org/10.1086/680907). *Ethics* 125(4): 1053–1077.
 - <span id="kymlicka-1989"></span>**[Kymlicka, Will](https://en.wikipedia.org/wiki/Will_Kymlicka)** (1989). *Liberalism, Community and Culture*. Oxford: Clarendon Press.
 - <span id="rawls-1971"></span>**[Rawls, John](/positioning/persons/r/rawls/)** (1971). [*A Theory of Justice*](https://doi.org/10.4159/9780674042605). Cambridge, Mass.: Belknap Press of Harvard University Press.
+- <span id="rawls-1993"></span>**[Rawls, John](/positioning/persons/r/rawls/)** (1993). *Political Liberalism*. New York: Columbia University Press.
 - <span id="sandel-1982"></span>**Sandel, Michael J.** (1982). [*Liberalism and the Limits of Justice*](https://doi.org/10.1017/CBO9780511810152). Cambridge: Cambridge University Press (linked: the second edition, 1998).
 - <span id="sandel-1984"></span>**Sandel, Michael J.** (1984). [The procedural republic and the unencumbered self](https://doi.org/10.1177/0090591784012001005). *Political Theory* 12(1): 81–96.
+- <span id="sandel-1994"></span>**Sandel, Michael J.** (1994). [Political liberalism](https://doi.org/10.2307/1341828). *Harvard Law Review* 107(7): 1765 ff.
 - <span id="sandel-1996"></span>**Sandel, Michael J.** (1996). *Democracy's Discontent: America in Search of a Public Philosophy*. Cambridge, Mass.: Belknap Press of Harvard University Press.
-- <span id="sandel-1998"></span>**Sandel, Michael J.** (1998). [Preface to the second edition: The limits of communitarianism](https://assets.cambridge.org/97805215/67411/frontmatter/9780521567411_frontmatter.pdf). In *Liberalism and the Limits of Justice*, 2nd ed., ix–xvi. Cambridge: Cambridge University Press.
-- <span id="sandel-1998b"></span>**Sandel, Michael J.** (1998). [What money can't buy: the moral limits of markets](https://tannerlectures.org/lectures/what-money-cant-buy-the-moral-limits-of-markets/). Tanner Lectures on Human Values, Brasenose College, Oxford.
-- <span id="sandel-2009"></span>**Sandel, Michael J.** (2009). *Justice: What's the Right Thing to Do?* New York: Farrar, Straus and Giroux.
-- <span id="sandel-2009b"></span>**Sandel, Michael J.** (2009). [Markets and morals](https://www.bbc.co.uk/programmes/b00kt7rg). First Reith Lecture, BBC Radio 4, 9 June.
+- <span id="sandel-1998"></span>**Sandel, Michael J.** (1998a). [Preface to the second edition: The limits of communitarianism](https://assets.cambridge.org/97805215/67411/frontmatter/9780521567411_frontmatter.pdf). In *Liberalism and the Limits of Justice*, 2nd ed., ix–xvi. Cambridge: Cambridge University Press.
+- <span id="sandel-1998b"></span>**Sandel, Michael J.** (1998b). [What money can't buy: the moral limits of markets](https://tannerlectures.org/lectures/what-money-cant-buy-the-moral-limits-of-markets/). Tanner Lectures on Human Values, Brasenose College, Oxford.
+- <span id="sandel-2009"></span>**Sandel, Michael J.** (2009a). *Justice: What's the Right Thing to Do?* New York: Farrar, Straus and Giroux.
+- <span id="sandel-2009b"></span>**Sandel, Michael J.** (2009b). [Markets and morals](https://www.bbc.co.uk/programmes/b00kt7rg). First Reith Lecture, BBC Radio 4, 9 June.
 - <span id="sandel-2012"></span>**Sandel, Michael J.** (2012). *What Money Can't Buy: The Moral Limits of Markets*. New York: Farrar, Straus and Giroux.
 - <span id="sandel-2020"></span>**Sandel, Michael J.** (2020). *The Tyranny of Merit: What's Become of the Common Good?* New York: Farrar, Straus and Giroux.
 - <span id="sandel-2021"></span>**Sandel, Michael J.** (2021). [The dark side of meritocracy](https://www.noemamag.com/the-dark-side-of-meritocracy/). Interview, *Noema*, 7 December.
-
----
-
-See also: [Liberty and the self](/positioning/subjects/p/political-philosophy/liberty-and-the-self/)

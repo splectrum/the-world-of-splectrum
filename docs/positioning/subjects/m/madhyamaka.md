@@ -74,7 +74,7 @@ In **China** Kumārajīva translated the main texts around 400. A school arose t
 
 ## How is it read today?
 
-**As a contradiction that is true.** There is no last truth, and this is the last truth. For [Jay Garfield and Graham Priest](#garfield-2003) (2003) Nāgārjuna accepts this. [Tom Tillemans](#tillemans-2009) (2009) finds that he does not accept them in the strong sense, in which something and its opposite are asserted together. Garfield, Priest and [Yasuo Deguchi](#deguchi-2013) replied (2013) that the contradictions follow from what the school teaches.
+**As a contradiction that is true.** There is no last truth, and this is the last truth. For [Jay Garfield and Graham Priest](#garfield-2003) (2003) Nāgārjuna accepts this. [Tom Tillemans](#tillemans-2009) (2009) finds that Nāgārjuna does not accept contradictions in the strong sense, in which something and its opposite are asserted together. At most each side is accepted by itself. Garfield, Priest and [Yasuo Deguchi](#deguchi-2013) replied (2013) that the contradictions follow from what the school teaches.
 
 **As a denial of any last truth.** "The ultimate truth is that there is no ultimate truth", says Mark Siderits.
 

@@ -23,7 +23,7 @@ What follows is the counter-current told as a connected history.
 
 "To arrive at a solution even in the political problem, the road of aesthetics must be pursued, because it is through beauty that we arrive at freedom" (Letter 2, [Gutenberg edition](https://www.gutenberg.org/ebooks/6798)).
 
-Here he departs from [Kant](#kant-1790), for whom taste eases the passage "from the charm of Sense to habitual moral interest" ([*Critique of Judgment*](#kant-1790), AA V 354, tr. Bernard) — preparing us for morality without substituting for it. For Schiller beauty fulfils no duty for us (Letter 21), but there is no other way to make sensuous human beings rational than first to make them aesthetic (Letter 23). Whether the aesthetic state is the means or already the end, he leaves unclear ([Moland](https://plato.stanford.edu/entries/schiller/)). Without wholeness, moral programmes imposed on fragmented ground produce new barbarism, not liberty.
+Here he departs from [Kant](#kant-1790), for whom taste makes possible the passage "from the charm of Sense to habitual moral interest" ([*Critique of Judgment*](#kant-1790), AA V 354, tr. Bernard) — preparing us for morality without substituting for it. For Schiller beauty fulfils no duty for us (Letter 21), but there is no other way to make sensuous human beings rational than first to make them aesthetic (Letter 23). Whether the aesthetic state is the means or already the end, he leaves unclear ([Moland](https://plato.stanford.edu/entries/schiller/)). Without wholeness, moral programmes imposed on fragmented ground produce new barbarism, not liberty.
 
 ### Schelling — art as the organ of philosophy (1800)
 

@@ -94,6 +94,10 @@ What the reports agree on:
 - **Seed *Philosophical*** ("not attachment to a referent") and **post of 2026-05-12** ("Language is not representation"): Brandom explains representation from inference, he does not drop it.
 - **Seed *Being as tension*** and **post of 2026-05-10** (Heraclitus): "held together by logos" and "Logos is the medium of expression" stand in no fragment; the fragment on tension is B51 (bow and lyre), not B60, which is quoted there.
 - **Same post** and **SPLectrum 101, *Being implies language***: the way up and the way down "are one and the same"; Burnet's translation has "is".
+- **Seed *The turn in science*** and **posts of 2026-04-26 and 2026-05-01** (Bell): quantum correlations "violate any classical, locally deterministic picture". The theorem covers any local theory, deterministic or not, and "any classical explanation" should be "any local explanation". "Separability fails" is one reading, not the result.
+- **Seed *The arrow of time*** (Zermelo): "must eventually return" leaves out the rare exceptions. Minor.
+- **Seed *Interrelational pluralism*** (Luhmann): "communication across a system boundary triggers internal operations" holds only loosely, between the systems within society. Between society and what lies outside it Luhmann has no communication.
+- **Ring *Metaphysics***: Luhmann among the process-relational thinkers is a reading of him, not his own label.
 - **Post of 2026-11-08**: has Langton say that life "is" a property of organisation; his sentence is that artificial life "views life as" one.
 
 ## Lessons of batch 1 for the next batches

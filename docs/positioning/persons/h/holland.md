@@ -64,7 +64,7 @@ summary: 'John Holland was the American computer scientist who developed the *ge
 
 ## Criticism
 
-**The Royal Road.** Melanie Mitchell, Stephanie Forrest and Holland tested whether building blocks do the work. They made up a problem that consists of nothing but building blocks, in which the genetic algorithm should be at its best ([1992](#mitchell-1992)). A much simpler program (*hill climbing*), which changed one sign at a time and kept what did no harm, was about ten times faster. When a good piece spreads, the useless signs next to it are carried along (*hitchhiking*), and good pieces elsewhere are lost ([1993](#mitchell-1993b)). How far real systems follow Holland's principles is still disputed ([Forrest and Mitchell](#forrest-2016)).
+**The Royal Road.** Melanie Mitchell, Stephanie Forrest and Holland tested whether building blocks do the work. They made up a problem that consists of nothing but building blocks, in which the genetic algorithm should be at its best ([1992](#mitchell-1992)). In later experiments a much simpler program (*hill climbing*), which changed one sign at a time and kept what did no harm, was about ten times faster. When a good piece spreads, the useless signs next to it are carried along (*hitchhiking*), and good pieces elsewhere are lost ([1993](#mitchell-1993b)). How far real systems follow Holland's principles is still disputed ([Forrest and Mitchell](#forrest-2016)).
 
 **What Echo shows.** [Richard Smith and Mark Bedau](#smith-2000) (2000) ran Echo and found no groups that formed larger groups. Tags and models were there only because they had been built in. They conclude that the theory is not yet well understood, and not that it is wrong.
 

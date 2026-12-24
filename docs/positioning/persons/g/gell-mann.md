@@ -1,73 +1,76 @@
 ---
 layout: default
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 title: "Murray Gell-Mann (1929–2019)"
-description: "Murray Gell-Mann, physicist: strangeness, quarks and whether they are real, what makes a thing complex, frozen accidents, and histories."
-summary: 'A particle physicist who proposed the Eightfold Way (1961) and quarks (1964), introduced with Harald Fritzsch the colour charge of the quarks, and received the 1969 Nobel Prize. He co-founded the Santa Fe Institute and wrote *The Quark and the Jaguar*, on effective complexity.'
+description: "Murray Gell-Mann, physicist: strangeness, the Eightfold Way, quarks and colour, effective complexity, schemata, frozen accidents and decoherent histories."
+summary: 'Murray Gell-Mann was the American physicist who brought order into the elementary particles. He introduced *strangeness*, arranged the particles in families by the *Eightfold Way*, and explained the families by three kinds of *quark*. Later he helped to found an institute for complex systems. The complexity of a thing is for him the length of a description of what is regular in it (*effective complexity*). It grows through chance events on which much is then built, *frozen accidents*. With James Hartle he worked out a quantum mechanics of *decoherent histories*, for a universe that nobody observes from outside.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Gell-Mann
 
 # Murray Gell-Mann (1929–2019)
 
-[Murray Gell-Mann](https://www.nobelprize.org/prizes/physics/1969/gell-mann/biographical/), the physicist who found the order among the elementary particles, was born in New York in 1929. He studied at Yale and took his doctorate at MIT in 1951. After some years in Chicago he taught at the California Institute of Technology from 1955 to 1993. He received the Nobel Prize in 1969. In 1984 he was one of the founders of the Santa Fe Institute, where physicists, biologists and economists study complex systems together. He died in Santa Fe in 2019.
+{% include person-summary.html %}
+
+[Gell-Mann](https://www.nobelprize.org/prizes/physics/1969/gell-mann/biographical/) was born in New York in 1929. He studied at Yale and took his doctorate at MIT in 1951. From 1955 to 1993 he taught at the California Institute of Technology, and in 1969 he received the Nobel Prize. In 1984 he was one of the founders of the Santa Fe Institute, where physicists, biologists and economists study complex systems together. His book for general readers, [*The Quark and the Jaguar*](#gell-mann-1994) (1994), joins the two parts of his work. He died in Santa Fe in 2019.
 
 ---
 
 ## Order among the particles
 
-**Easily made, slow to break.** Around 1950 new particles were found that did not behave as they should. They were easily made, so the strong force must have made them. But the strong force also breaks things up at once, and these lived far too long. Gell-Mann gave each particle a new number ([1953](#gell-mann-1953)), which came to be called *strangeness*. The strong force leaves the sum of these numbers as it is. So it can make strange particles only several at a time, and it cannot break up a single one. The weak force can, but it is slow.
+**Strangeness** is a number that Gell-Mann gave to each particle in [1953](#gell-mann-1953), to explain why some new particles were easily made and yet lived long. The strong force, which makes them, leaves the sum of these numbers as it is. So it can make strange particles only several at a time, and cannot break up a single one. The weak force can, but it is slow. Tadao Nakano and Kazuhiko Nishijima found this independently ([Jain and Wadia](#jain-2019)).
 
-**Families.** In [1961](#gell-mann-1961) he put the known particles into families of eight and of ten. The members of a family belong together because one can be turned into another by the same few steps. In one family of ten a place was empty. He said which particle should be there and how heavy it would be. It was found in 1964. He called the scheme the *Eightfold Way*, after the path of the Buddha. [Yuval Ne'eman](#neeman-1961) had found it independently.
+**The Eightfold Way** is the arrangement of the particles in families, among them families of eight and of ten, by a symmetry that mathematicians call SU(3) ([1961](#gell-mann-1961)). In one family of ten a place was empty. Gell-Mann predicted the particle that belonged there, the *omega-minus*, with its mass, and it was found in 1964. [Yuval Ne'eman](#neeman-1961) had found the scheme independently.
 
-**Three quarks.** Why these families? In [1964](#gell-mann-1964) he showed that they follow if a proton, for example, is put together from three pieces. A few kinds of piece are enough for all of them. He called them *quarks*, after a line in *Finnegans Wake*. [George Zweig](#zweig-1964) had the same thought independently.
+**Quarks** are the parts of which protons, neutrons and similar particles consist. The families follow if there are three kinds of them, Gell-Mann showed in [1964](#gell-mann-1964). The name goes back to a line in *Finnegans Wake*. [George Zweig](#zweig-1964) had the same idea independently. Whether quarks exist was at first open. Gell-Mann called them mathematical, by which he meant, he said later, that they can never be seen singly (*confinement*; [conversation of 1997](https://www.webofstories.com/play/10667)). Zweig reads the papers of the time as doubting that they exist ([2010](#zweig-2010)). In the late 1960s experiments at Stanford showed small hard things inside the proton. [Richard Feynman](/positioning/persons/f/feynman/) called them *partons*, and they were later identified with quarks.
 
-Do they exist? At the end of the paper Gell-Mann says it is fun to think about how quarks would behave if they were real particles and not only mathematics. A search for them, he adds, would help to reassure us that there are no real quarks (quoted by [Zweig](#zweig-2010)). In another paper of that year he compares his method with French cooking. A piece of pheasant is cooked between two slices of veal, and then the veal is thrown away. The model is the veal. What one keeps are the relations.
+**Colour** is a property of quarks, with three values, from which the strong force arises. It has nothing to do with seeing. Others had proposed such a property from 1964 on ([Greenberg](#greenberg-2008)). Yoichiro Nambu had taken it for the source of a force. Gell-Mann and Harald Fritzsch made this into a theory in 1972, in which *gluons* carry the force, and Heinrich Leutwyler joined them for the details ([1973](#fritzsch-1973); [Fritzsch](#fritzsch-2012)). The theory is called *quantum chromodynamics*. That quarks are nearly free when they are very close together (*asymptotic freedom*) was shown by others in 1973.
 
-In a [conversation of 1997](https://www.webofstories.com/play/10667) he explained it in another way. He had called *real* only what can be seen by itself in the laboratory, and *mathematical* what can never come out. That had been a huge mistake, he said, for many people took it to mean that he did not believe in quarks. Zweig reads the old papers as doubt. In the late 1960s experiments at Stanford showed that there are small hard things inside the proton.
-
-**What holds them together.** With [Harald Fritzsch](#fritzsch-1973) he gave the quarks a further property, which they called *colour*, though it has nothing to do with seeing. It is the source of the force between them. How this force can hold them so firmly and yet leave them nearly free when they are very close together was found by others in 1973.
+**The V−A theory** gives one form to all processes of the weak force, by which particles decay. Gell-Mann proposed it with Feynman in [1958](#feynman-1958). George Sudarshan and Robert Marshak had it independently and earlier ([Jain and Wadia](#jain-2019)).
 
 ---
 
-## What is complex?
+## Complexity
 
-**Shakespeare and the monkeys.** How complex is a text? One measure is the length of the shortest computer program that prints it. But by this measure a page typed at random by monkeys is more complex than a page of Shakespeare. It has no order that would allow one to shorten it. So it measures disorder.
+**Effective complexity** is the length of a short description of what is regular in a thing ([1995a](#gell-mann-1995); [1996](#gell-mann-1996), with Seth Lloyd). An older measure, due to [Andrey Kolmogorov](/positioning/persons/k/kolmogorov/) and others, is the length of the shortest program that prints a text. By this measure a page typed at random by monkeys is more complex than a page of Shakespeare, since nothing in it can be shortened. Effective complexity leaves out what is random. It is small for a page of random letters and also for a page of nothing but zeros. It is large in between, where there is much order of many kinds.
 
-Gell-Mann [proposes](#gell-mann-1995) to count only the description of what is regular in a thing. A page of random letters has hardly any rules, so there is little to describe. A page of nothing but zeros has one rule, and it is short. In both cases this *effective complexity* is small. It is large only in between, where there is much order of many kinds.
+**Complex adaptive systems** are for Gell-Mann systems that find what is regular in what they meet, compress it into a *schema*, a kind of rule of thumb, and act on it. Several schemata compete, and those that do better remain. A child that learns, biological evolution and science all work in this way. [John Holland](/positioning/persons/h/holland/) thinks rather of many *adaptive agents* that act on one another.
 
-**What learns.** Some systems do this themselves. They find what is regular in what they meet, and shorten it to a rule of thumb, which he calls a *schema*. With this they act. Several schemata compete, and the better one remains. Evolution does it, and so does a child that learns, and so does science. [John Holland](/positioning/persons/h/holland/) says *internal model* for the same thing. Gell-Mann quotes an old saying: a scientist would rather use another's toothbrush than another's words.
-
-**Frozen accidents.** Henry VIII became king of England because his elder brother Arthur died. From this one death come all the coins with Henry's head, all the documents, all the books about him. That is how much of the world is, he says in [a conversation](#gell-mann-1995b) of 1995. Something happens by chance, and it stays, and much is built on it. So the basic laws are basic, but one cannot derive everything else from them. One must also know what has happened.
+**Frozen accidents** are chance events whose outcomes last, and on which much is then built. Henry VIII became king of England because his elder brother died, and all the coins and documents with his name go back to that. The basic laws of physics are therefore not enough to explain the world, Gell-Mann holds. One must also know what has happened, and the accumulation of such accidents is what gives the world its effective complexity ([1995b](#gell-mann-1995b)).
 
 ---
 
-## A world without anyone looking
+## Quantum mechanics without an outside observer
 
-Quantum mechanics usually says what someone will find who measures from outside. But there is nothing outside the universe. And when it was young there was nobody in it who could have measured. With [James Hartle](#gell-mann-1990) he looked for an account in which measuring does not come first.
-
-They ask about whole histories. An electron passes a wall with two slits. Which of them did it take? If the two ways interfere with each other, one cannot give either of them a probability. If the interference has become too small to matter, one can. With a planet this happens at once, for the faint radiation that fills space is scattered by it all the time. Nobody has to look. In the large things around us this is nearly always the case. Observers come later. They are systems that have learnt to make use of a world on which one can rely. The two built on [Hugh Everett](/positioning/persons/e/everett/) and on others.
+**Decoherent histories**, or *consistent histories*, is an account of quantum mechanics that gives probabilities to whole courses of events, whether or not anything is measured ([Gell-Mann and Hartle](#gell-mann-1990), 1990). The usual account says what somebody will find who measures from outside, and there is nothing outside the universe. Two histories can have probabilities only if they no longer interfere with each other (*decoherence*). For large things this is nearly always so. A planet, for example, is constantly hit by the faint radiation that fills space. Observers are on this account systems inside the universe, which make use of what is regular in it. Robert Griffiths and Roland Omnès had begun this approach ([Griffiths](#griffiths-2024)), and the two authors also built on [Hugh Everett](/positioning/persons/e/everett/).
 
 ---
 
-## Critics
+## Criticism
 
-**Regular for whom?** Gell-Mann had granted that all such measures depend in part on who describes the thing. [James McAllister](#mcallister-2003) (2003) goes further. What counts as a regularity depends on what one wants to know, so effective complexity is no fixed quantity and cannot measure how much information a thing contains.
+**Regularities depend on interests.** What counts as a regularity depends on what one wants to know, objects [James McAllister](#mcallister-2003) (2003), so that effective complexity is no fixed quantity of a thing. Gell-Mann had granted that it depends in part on who describes the thing.
 
-**Too many histories.** One can cut up the same world into very many sets of histories, and these do not fit together. Which one do we live in? The theory does not say, find [Fay Dowker and Adrian Kent](#dowker-1996) (1996). It needs a further rule. Robert Griffiths, who works on the same approach, [answers](https://plato.stanford.edu/entries/qm-consistent-histories/) that this would be a fault only if there had to be one correct set.
+**Too many histories.** The same world can be divided into very many sets of histories that do not fit together, and the theory does not say in which of them we live, object [Fay Dowker and Adrian Kent](#dowker-1996) (1996). This would be a fault, answers [Griffiths](#griffiths-2024), only if there had to be one correct set.
 
 ---
 
 ## References
 
 - <span id="dowker-1996"></span>**[Dowker, Fay](https://en.wikipedia.org/wiki/Fay_Dowker)** and [Adrian Kent](https://en.wikipedia.org/wiki/Adrian_Kent) (1996). [On the consistent histories approach to quantum mechanics](https://arxiv.org/abs/gr-qc/9412067). *Journal of Statistical Physics* 82(5–6): 1575–1646.
+- <span id="feynman-1958"></span>**[Feynman, Richard P.](/positioning/persons/f/feynman/)** and Murray Gell-Mann (1958). [Theory of the Fermi interaction](https://doi.org/10.1103/PhysRev.109.193). *Physical Review* 109(1): 193–198.
 - <span id="fritzsch-1973"></span>**[Fritzsch, Harald](https://en.wikipedia.org/wiki/Harald_Fritzsch)**, Murray Gell-Mann and [Heinrich Leutwyler](https://en.wikipedia.org/wiki/Heinrich_Leutwyler) (1973). [Advantages of the color octet gluon picture](https://doi.org/10.1016/0370-2693%2873%2990625-4). *Physics Letters B* 47(4): 365–368.
+- <span id="fritzsch-2012"></span>**[Fritzsch, Harald](https://en.wikipedia.org/wiki/Harald_Fritzsch)** (2012). [The history of QCD](https://cerncourier.com/a/the-history-of-qcd/). *CERN Courier*, 27 September 2012.
 - <span id="gell-mann-1953"></span>**Gell-Mann, Murray** (1953). [Isotopic spin and new unstable particles](https://doi.org/10.1103/PhysRev.92.833). *Physical Review* 92(3): 833–834.
 - <span id="gell-mann-1961"></span>**Gell-Mann, Murray** (1961). [The Eightfold Way: a theory of strong interaction symmetry](https://doi.org/10.2172/4008239). Report CTSL-20, California Institute of Technology Synchrotron Laboratory.
 - <span id="gell-mann-1964"></span>**Gell-Mann, Murray** (1964). [A schematic model of baryons and mesons](https://doi.org/10.1016/S0031-9163%2864%2992001-3). *Physics Letters* 8(3): 214–215.
 - <span id="gell-mann-1990"></span>**Gell-Mann, Murray** and [James Hartle](https://en.wikipedia.org/wiki/James_Hartle) (1990). [Quantum mechanics in the light of quantum cosmology](https://arxiv.org/abs/1803.04605). In Wojciech H. Zurek (ed.), *Complexity, Entropy and the Physics of Information*. Redwood City, CA: Addison-Wesley.
-- <span id="gell-mann-1995"></span>**Gell-Mann, Murray** (1995). [What is complexity?](https://doi.org/10.1002/cplx.6130010105) *Complexity* 1(1): 16–19.
-- <span id="gell-mann-1995b"></span>**Gell-Mann, Murray** (1995). [Plectics](https://www.edge.org/conversation/murray_gell_mann-chapter-19-plectics). In John Brockman, *The Third Culture: Beyond the Scientific Revolution*. New York: Simon & Schuster.
+- <span id="gell-mann-1994"></span>**Gell-Mann, Murray** (1994). *The Quark and the Jaguar: Adventures in the Simple and the Complex*. New York: W. H. Freeman.
+- <span id="gell-mann-1995"></span>**Gell-Mann, Murray** (1995a). [What is complexity?](https://doi.org/10.1002/cplx.6130010105) *Complexity* 1(1): 16–19.
+- <span id="gell-mann-1995b"></span>**Gell-Mann, Murray** (1995b). [Plectics](https://www.edge.org/conversation/murray_gell_mann-chapter-19-plectics). In John Brockman, *The Third Culture: Beyond the Scientific Revolution*. New York: Simon & Schuster.
+- <span id="gell-mann-1996"></span>**Gell-Mann, Murray** and [Seth Lloyd](https://en.wikipedia.org/wiki/Seth_Lloyd) (1996). [Information measures, effective complexity, and total information](https://doi.org/10.1002/%28SICI%291099-0526%28199609/10%292:1%3C44::AID-CPLX10%3E3.0.CO;2-X). *Complexity* 2(1): 44–52.
+- <span id="greenberg-2008"></span>**[Greenberg, Oscar W.](https://en.wikipedia.org/wiki/Oscar_W._Greenberg)** (2008). [The color charge degree of freedom in particle physics](https://arxiv.org/abs/0805.0289). arXiv:0805.0289.
+- <span id="griffiths-2024"></span>**[Griffiths, Robert B.](https://en.wikipedia.org/wiki/Robert_B._Griffiths)** (2024). [The consistent histories approach to quantum mechanics](https://plato.stanford.edu/entries/qm-consistent-histories/). *Stanford Encyclopedia of Philosophy* (first published 7 August 2014; substantive revision 19 June 2024).
+- <span id="jain-2019"></span>**Jain, Sanjay** and [Spenta R. Wadia](https://en.wikipedia.org/wiki/Spenta_R._Wadia) (2019). [The science of Murray Gell-Mann](https://arxiv.org/abs/1909.07354). arXiv:1909.07354.
 - <span id="mcallister-2003"></span>**McAllister, James W.** (2003). [Effective complexity as a measure of information content](https://doi.org/10.1086/375469). *Philosophy of Science* 70(2): 302–307.
 - <span id="neeman-1961"></span>**[Ne'eman, Yuval](https://en.wikipedia.org/wiki/Yuval_Ne%27eman)** (1961). [Derivation of strong interactions from a gauge invariance](https://doi.org/10.1016/0029-5582%2861%2990134-1). *Nuclear Physics* 26(2): 222–229.
 - <span id="zweig-1964"></span>**[Zweig, George](https://en.wikipedia.org/wiki/George_Zweig)** (1964). [An SU(3) model for strong interaction symmetry and its breaking](https://doi.org/10.17181/CERN-TH-401). CERN preprint CERN-TH-401.

@@ -1,74 +1,62 @@
 ---
 layout: default
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 title: "Friedrich Schiller (1759–1805)"
-description: "Friedrich Schiller, poet and philosopher: beauty as freedom in appearance, grace, people as fragments, play, and what we once were."
-summary: 'A poet, dramatist and philosopher of Weimar Classicism, Goethe''s partner. *On the Aesthetic Education of Man* (1795) holds that freedom is reached through beauty and the play drive; other essays treat beauty as freedom in appearance, grace and dignity, and naive and sentimental poetry.'
+description: "Friedrich Schiller, poet and philosopher: beauty as freedom in appearance, grace, the play drive, aesthetic education, naive and sentimental poetry."
+summary: 'Friedrich Schiller was the German poet, dramatist and philosopher who made beauty a condition of freedom. Modern culture, he held, has split human beings: feeling and reason have come apart in them, and each person develops only one power. In *play*, for which beauty is the occasion, the two work together and neither compels. An *aesthetic education* must therefore come before political freedom. Beauty itself he explained as *freedom in appearance*. He set *grace*, duty done with ease, beside *dignity*, and he distinguished *naive* poets, who are at one with nature, from *sentimental* ones, who seek it.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Schiller
 
 # Friedrich Schiller (1759–1805)
 
-[Friedrich Schiller](https://plato.stanford.edu/entries/schiller/) was born in Marbach on the Neckar in 1759. The Duke of Württemberg had him educated at his military academy, in the end as a doctor. In 1782 his first play, *The Robbers*, was performed in Mannheim. In the same year he fled from the duke. In 1789 he became professor in Jena and taught history. From 1791 he read [Immanuel Kant](/positioning/persons/k/kant/), and in the next few years he wrote his philosophical essays. From 1794 he worked with [Goethe](/positioning/persons/g/goethe/). He died in Weimar in 1805. (The quotations are from [an old English edition](https://www.gutenberg.org/ebooks/6798), or translated here from the German.)
+{% include person-summary.html %}
+
+[Schiller](https://plato.stanford.edu/entries/schiller/) was born in Marbach on the Neckar in 1759. The Duke of Württemberg had him educated at his military academy, in the end as a doctor. His first play, *The Robbers*, was performed in Mannheim in 1782, and in the same year he fled from the duke. In 1789 he became a professor in Jena and taught history. From 1791 he read [Immanuel Kant](/positioning/persons/k/kant/), and in the next few years he wrote his philosophical essays. From 1794 he worked with [Goethe](/positioning/persons/g/goethe/), and the movement around the two is known as *Weimar Classicism*. He died in Weimar in 1805.
 
 ---
 
-## As if it were free
+## Beauty and grace
 
-When is a tree beautiful? A birch when it is slim and upright, and an oak when it is crooked. Each looks as if nobody had meddled with it. A vase with a heavy belly is not beautiful, for one sees that the weight has decided its form. A thing cannot be free. But it can look as if it were. Beauty is "freedom in appearance", Schiller writes to his friend Körner ([1793](#schiller-1793a)).
+**Beauty is freedom in appearance,** Schiller writes in letters to his friend Körner ([1793a](#schiller-1793a)). A thing cannot be free, but it can look as if nothing outside it had decided its form. A slim birch looks so, and a crooked oak. A vase with a heavy belly does not, because one sees that its weight has shaped it. For Kant the judgement of taste rests on a feeling. Schiller looked for something in the object itself on which it could rest, and did not think that he had fully succeeded ([Moland](#moland-2025)).
 
-In an English dance many couples move through one another. They turn off and come back, and nobody collides with anybody. Each seems to be following only his own head, and yet he always makes way for the other. For him there is no better image of how people can be free together.
+**Grace** is duty done with ease, because feeling and reason agree ([*On Grace and Dignity*](#schiller-1793b), 1793). Schiller agrees with Kant that the moral worth of an action lies in duty. But whoever has only forced their inclinations down has not yet won them over, he holds. A person who likes to do what they ought to do has a *beautiful soul*, and one sees it in their movements.
 
-**The fifth traveller.** A man is lying by the road, robbed and half frozen. One is sorry for him and gives him money. One wants to be paid. One helps because it is his duty, though it is hard for him. Two are his enemies: they offer help, but do not forgive him. The fifth puts down his load and helps, without having been asked and without having to think about it. What he does is beautiful.
-
----
-
-## Grace
-
-Kant had said that an action has moral worth only if one does it from duty. With this Schiller agrees. But Kant speaks of duty so harshly that the Graces take fright. An enemy whom one has only thrown down can get up again, he writes. Only when one is reconciled with him has one really won. It is so with our inclinations too. If somebody has come so far that he likes doing what he ought to do, he has a *beautiful soul*. One sees it in his movements, and this is *grace* ([*On Grace and Dignity*](#schiller-1793b), 1793).
-
-It does not always go like this. Somebody is in great pain, and his face remains calm. Here nothing is in harmony. But one sees that the pain is not master of him. This is *dignity*.
+**Dignity** is calm in suffering, when feeling and reason cannot agree. Somebody is in great pain, and yet the pain is not their master.
 
 ---
 
-## Only a fragment
+## Aesthetic education
 
-Why had the French Revolution failed? People had been offered freedom, and they had not been ready for it. This is where his letters [*On the Aesthetic Education of Man*](#schiller-1795a) (1795) begin. Some follow only their feelings. Others have principles, and with these they have killed what they feel. And one cannot stop the state in order to repair it, any more than a clock that has to go on striking.
+**The divided human being.** Culture has split people, Schiller holds in [*On the Aesthetic Education of Man*](#schiller-1795a) (1795), a series of letters that are cited here by number. Sciences, ranks and occupations have separated, and each person develops only one power and remains a fragment (Letter 6). Humankind gained by this, and the single person paid for it. One can be at odds with oneself in two ways (Letter 4). In the *savage*, feelings rule over principles. In the *barbarian*, principles have destroyed the feelings.
 
-Culture itself has made us so. The sciences have separated, and so have ranks and occupations. Each does only one small thing. He always hears the same wheel turning, and in the end he is himself only a fragment. But one cannot go back. The powers of humankind could develop only by separating. The whole gained by it, and each single person paid.
+**The play drive** (*Spieltrieb*) is for Schiller the drive in which two others work together and neither compels (Letters 12–15). The *sense drive* (*sinnlicher Trieb*) wants life, change and what can be felt. The *form drive* (*Formtrieb*) wants what lasts: order and law. If one of them rules alone, half of the human being is lost. So Schiller can say: "Man only plays when in the full meaning of the word he is a man, and he is only completely a man when he plays" (Letter 15).
 
-So what is to be done? The way to the head must go through the heart. "It is through beauty that we arrive at freedom."
+**Living form** (*lebende Gestalt*) is what the play drive is directed to, and it is Schiller's definition of beauty in the *Letters* (Letter 15). Neither mere life nor mere form is beautiful. His example is the head of a goddess, the Juno Ludovisi, which draws us to her and keeps us at a distance, both at once.
 
----
+**Beauty comes before freedom.** The French Revolution offered freedom to people who were not ready for it: so Schiller's Letter 5 is understood ([Moland](#moland-2025)). The lower classes ran wild, he writes there, and the civilised had sunk into lethargy. Political freedom needs people in whom feeling and reason are in balance, and art can help to bring this about: "it is through beauty that we arrive at freedom" (Letter 2). Beauty teaches nothing and commands nothing. It gives us back the possibility of becoming what we will (Letter 21). But there is no other way to make people who live by their senses reasonable than first to make them aesthetic (Letter 23). For Kant taste had made the passage from the charm of the senses to moral interest possible without a violent leap ([1790](#kant-1790), § 59), but he had not called it the only way. For Schiller the aesthetic condition comes before knowledge and morals, though truth and duty still have their force from themselves. The place of this thought in philosophy is told under [the counter-current](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/).
 
-## Play
+**The aesthetic state** has two meanings for Schiller. It is the condition of mind in which nothing compels us (Letters 20–21). And it is a society in which people meet in free play, beside the states that rest on rights and on duty. Its one law is to give freedom through freedom, and it exists, he says, only in a few select circles (Letter 27).
 
-Two things drive us. One wants life, something new, what can be felt. The other wants what remains: order, a law, to be the same tomorrow as today. We need both. If one of them becomes too strong, half of us is lost.
-
-There are moments in which both are at work together. This is *play*. Then nothing forces us, neither need nor duty. "Man only plays when in the full meaning of the word he is a man, and he is only completely a man when he plays" (Letter 15). One plays with beauty. A sculptor can make a block of marble into something that is form and yet lives. In front of the head of a great Juno one is drawn to her and kept at a distance, both at once.
-
-**Good for nothing.** What does one learn from beauty? Nothing. It does not tell us either what we ought to do. But for a moment nothing is pulling at us, and so we could become anything. It gives us back the possibility of being human. What we make of it is our affair.
-
-Art shows only an appearance, and does not pretend to be more. But it can preserve something. When the Romans had long been on their knees before their emperors, their statues still stood upright.
-
-At the end he imagines a state in which people meet only in play. It has one law: to give freedom through freedom. Where does it exist? In a few small circles, he says.
+**Semblance** (*Schein*) is appearance enjoyed as appearance. Art does not pretend to be real, and for Schiller this is what sets it apart from deception (Letter 26).
 
 ---
 
-## What we once were
+## Two kinds of poetry
 
-A flower, a birdsong, a child: why do they move us? "They are what we were; they are what we should become again." Some poets are still like nature themselves. They simply show what is. Homer is like this, and Goethe. Schiller calls them *naive*. Others have lost nature and look for it, and they always write of this distance too. These are the *sentimental* ones. They love nature as a sick man loves health ([1795–96](#schiller-1795b)).
+**Naive and sentimental poetry** are for Schiller the two kinds of poetry ([1795–96](#schiller-1795b)). *Naive* poets are at one with nature and simply show what is: Homer, Shakespeare, Goethe. *Sentimental* poets have lost nature, and they reflect on the distance between what is and what ought to be. Most modern poets are of this kind. "Sentimental" does not mean tearful here. Their way aims higher for Schiller, because its goal is a unity with nature that is won back through reason and freedom.
 
 ---
 
-## Critics
+## Criticism and influence
 
-**Duty has no grace.** The essay is masterly, wrote [Kant](#kant-1793), and in the main they were agreed. But duty commands without conditions. Grace does not go together with this. It may accompany a good person. But it has no say when it is a question of what one ought to do.
+**Duty and grace.** Duty commands without conditions, answered [Kant](#kant-1793), and grace cannot be joined to it. In the main, he added, he and Schiller were agreed.
 
-**Not only an appearance.** Schiller had gone beyond Kant, and had looked for the unity of what Kant had kept apart. For this [Hegel](/positioning/persons/h/hegel/) praises him in his [lectures on art](#hegel-1835). But for Hegel freedom does not only *appear* in beauty. It is really there in it ([Stephen Houlgate](#houlgate-2024) explains the difference).
+**Freedom in beauty.** Schiller had looked for the unity of what Kant had kept apart, and for this [Hegel](/positioning/persons/h/hegel/) praises him in his [lectures on art](#hegel-1835). But for Hegel freedom does not only appear in beauty. It is really there in it ([Houlgate](#houlgate-2024)).
 
-**A way or the goal?** Is beauty to lead us to freedom, or is it already what we were looking for? This he leaves open, according to [Lydia Moland](#moland-2025). And Marxists have objected that he withdraws from politics into small circles. [Herbert Marcuse](/positioning/persons/m/marcuse/) and [Jacques Rancière](/positioning/persons/r/ranciere/) on the other hand took up his thought of play.
+**Means or end.** Schiller does not make clear whether beauty is to lead to freedom or is already the goal, [Lydia Moland](#moland-2025) notes. Marxist critics, she reports, have objected that he withdraws from politics into small circles.
+
+**Play as a promise.** [Herbert Marcuse](/positioning/persons/m/marcuse/) took up the play drive in [*Eros and Civilization*](#marcuse-1955) (1955) as a cure for alienated life. [Jacques Rancière](/positioning/persons/r/ranciere/) ([2002](#ranciere-2002)) finds in the passage on the Juno the first scene of modern aesthetics. It promises, he says, "both a new world of Art and a new life" for all.
 
 ---
 
@@ -76,13 +64,16 @@ A flower, a birdsong, a child: why do they move us? "They are what we were; they
 
 - <span id="hegel-1835"></span>**[Hegel, Georg Wilhelm Friedrich](/positioning/persons/h/hegel/)** (1835–38). *Vorlesungen über die Ästhetik*, ed. Heinrich Gustav Hotho, 3 vols. Berlin: Duncker und Humblot. English: [*The Philosophy of Fine Art*, vol. 1](https://www.gutenberg.org/ebooks/55334), tr. F. P. B. Osmaston.
 - <span id="houlgate-2024"></span>**Houlgate, Stephen** (2024). [Hegel's aesthetics](https://plato.stanford.edu/entries/hegel-aesthetics/). *Stanford Encyclopedia of Philosophy* (first published 20 January 2009; substantive revision 3 April 2024).
+- <span id="kant-1790"></span>**[Kant, Immanuel](/positioning/persons/k/kant/)** (1790). [*Critik der Urtheilskraft*](https://archive.org/details/11273291bsb). Berlin and Libau: Lagarde und Friederich. Quoted from [*Kant's Critique of Judgement*](https://www.gutenberg.org/ebooks/48433), tr. J. H. Bernard, 2nd edition. London: Macmillan, 1914.
 - <span id="kant-1793"></span>**[Kant, Immanuel](/positioning/persons/k/kant/)** (1793). [*Die Religion innerhalb der Grenzen der bloßen Vernunft*](http://www.zeno.org/Philosophie/M/Kant,+Immanuel/Die+Religion+innerhalb+der+Grenzen+der+blo%C3%9Fen+Vernunft). Königsberg: Friedrich Nicolovius (second edition, with the note on Schiller, 1794).
+- <span id="marcuse-1955"></span>**[Marcuse, Herbert](/positioning/persons/m/marcuse/)** (1955). *Eros and Civilization: A Philosophical Inquiry into Freud*. Boston: Beacon Press.
 - <span id="moland-2025"></span>**Moland, Lydia L.** (2025). [Friedrich Schiller](https://plato.stanford.edu/entries/schiller/). *Stanford Encyclopedia of Philosophy* (first published 21 April 2017; substantive revision 11 April 2025).
-- <span id="schiller-1793a"></span>**Schiller, Friedrich** (1793). *Kallias oder über die Schönheit*, letters to Christian Gottfried Körner. English: ["Kallias or concerning beauty: letters to Gottfried Körner"](https://doi.org/10.1017/CBO9780511803734.008), tr. Stefan Bird-Polan, in J. M. Bernstein (ed.), *Classic and Romantic German Aesthetics*, 145–184. Cambridge: Cambridge University Press, 2003.
-- <span id="schiller-1793b"></span>**Schiller, Friedrich** (1793). [*Ueber Anmuth und Würde*](https://de.wikisource.org/wiki/Ueber_Anmuth_und_W%C3%BCrde). *Neue Thalia*. English: "On grace and dignity", tr. Jane V. Curran, in Jane V. Curran and Christophe Fricker (eds), *Schiller's "On Grace and Dignity" in Its Cultural Context: Essays and a New Translation*, 123–170. Rochester, NY: Camden House, 2005.
-- <span id="schiller-1795a"></span>**Schiller, Friedrich** (1795). *Über die ästhetische Erziehung des Menschen in einer Reihe von Briefen*. *Die Horen*. English: "Letters on the aesthetical education of man", in [*Aesthetical Essays of Friedrich Schiller*](https://www.gutenberg.org/ebooks/6798) (Project Gutenberg); and "Letters on the aesthetic education of man", tr. Elizabeth M. Wilkinson and L. A. Willoughby, in Daniel O. Dahlstrom and Walter Hinderer (eds), *Essays*. New York: Continuum, 1993.
+- <span id="ranciere-2002"></span>**[Rancière, Jacques](/positioning/persons/r/ranciere/)** (2002). [The aesthetic revolution and its outcomes](https://doi.org/10.64590/jwi). *New Left Review* 14: 133–151.
+- <span id="schiller-1793a"></span>**Schiller, Friedrich** (1793a). *Kallias oder über die Schönheit*, letters to Christian Gottfried Körner. English: ["Kallias or concerning beauty: letters to Gottfried Körner"](https://doi.org/10.1017/CBO9780511803734.008), tr. Stefan Bird-Polan, in J. M. Bernstein (ed.), *Classic and Romantic German Aesthetics*, 145–184. Cambridge: Cambridge University Press, 2003.
+- <span id="schiller-1793b"></span>**Schiller, Friedrich** (1793b). [*Ueber Anmuth und Würde*](https://de.wikisource.org/wiki/Ueber_Anmuth_und_W%C3%BCrde). *Neue Thalia*. English: "On grace and dignity", tr. Jane V. Curran, in Jane V. Curran and Christophe Fricker (eds), *Schiller's "On Grace and Dignity" in Its Cultural Context: Essays and a New Translation*, 123–170. Rochester, NY: Camden House, 2005.
+- <span id="schiller-1795a"></span>**Schiller, Friedrich** (1795). *Über die ästhetische Erziehung des Menschen in einer Reihe von Briefen*. *Die Horen*. English: "Letters on the aesthetical education of man", in [*Aesthetical Essays of Friedrich Schiller*](https://www.gutenberg.org/ebooks/6798) (Project Gutenberg), quoted here; and "Letters on the aesthetic education of man", tr. Elizabeth M. Wilkinson and L. A. Willoughby, in Daniel O. Dahlstrom and Walter Hinderer (eds), *Essays*. New York: Continuum, 1993.
 - <span id="schiller-1795b"></span>**Schiller, Friedrich** (1795–96). *Über naive und sentimentalische Dichtung*. English: "On naïve and sentimental poetry", tr. Daniel O. Dahlstrom, in Daniel O. Dahlstrom and Walter Hinderer (eds), *Essays*. New York: Continuum, 1993.
 
 ---
 
-See also: [Goethe](/positioning/persons/g/goethe/) · [Aesthetics in philosophy](/positioning/subjects/a/aesthetics-in-philosophy/)
+See also: [Aesthetics in philosophy](/positioning/subjects/a/aesthetics-in-philosophy/)
