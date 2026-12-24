@@ -54,7 +54,7 @@ summary: 'Peter Richerson is the American ecologist who, with Robert Boyd, devel
 
 **Selection of groups.** For [Steven Pinker](/positioning/persons/p/pinker/) ([2012](#pinker-2012)) natural selection of groups is a poor model of cultural change, and adds nothing to ordinary history. Richerson answered in the same discussion that selection works on any variation that is inherited, and that groups differ far more in culture than in genes. Later he and his colleagues granted that only the first of the three ways, in which the group does better and grows, is natural selection in the strict sense ([2016](#richerson-2016)).
 
-**Copying or rebuilding?** Traditions last because they suit the human mind, and people rebuild them each time more than they copy them, hold [Dan Sperber](/positioning/persons/s/sperber/) and [Olivier Morin](#morin-2016) (2016). Richerson ([2017](#richerson-2017)) points to local skills such as building a kayak, which a common human nature does not supply. Boyd and Richerson set the two views side by side in [2024](#boyd-2024).
+**Copying or rebuilding?** Traditions last because they suit people's minds and surroundings, and people rebuild them each time more than they copy them, hold [Dan Sperber](/positioning/persons/s/sperber/) and [Olivier Morin](#morin-2016) (2016). Richerson ([2017](#richerson-2017)) points to local skills such as building a kayak, which a common human nature does not supply. Boyd and Richerson set the two views side by side in [2024](#boyd-2024).
 
 ---
 

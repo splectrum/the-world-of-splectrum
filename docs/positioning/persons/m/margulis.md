@@ -1,67 +1,78 @@
 ---
 layout: default
-lastmod: 2026-05-26
+lastmod: 2026-12-24
 title: "Lynn Margulis (1938–2011)"
-description: "American biologist of endosymbiosis: the symbiotic origin of eukaryotic cells, symbiosis as an evolutionary mechanism, and the Gaia hypothesis."
-summary: 'An American biologist who proposed in 1967 that mitochondria and chloroplasts descend from engulfed free-living bacteria, the endosymbiotic theory now established. Known also for serial endosymbiosis theory, symbiosis as a mechanism of evolutionary innovation, and the Gaia hypothesis with James Lovelock.'
+description: "Lynn Margulis: the endosymbiotic origin of cells with a nucleus, symbiogenesis, the Gaia hypothesis, autopoiesis and the five kingdoms of life."
+summary: 'Lynn Margulis was the American biologist who argued in 1967 that cells with a nucleus arose when some microbes came to live inside others for good (*endosymbiosis*). For the mitochondria, which supply energy, and the chloroplasts of plants this is now accepted; for the whips with which cells swim, which she added, it is not. Most of what is new in evolution, she thought, comes from such mergers and little from random mutation (*symbiogenesis*), and this is disputed. With James Lovelock she worked out the hypothesis that living things keep the Earth fit for life (*Gaia*).'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Margulis
 
 # Lynn Margulis (1938–2011)
 
-Lynn Margulis, the biologist of the endosymbiotic origin of eukaryotic cells, was born on 5 March 1938 in Chicago, Illinois, as Lynn Petra Alexander. She was a precocious student and entered the University of Chicago at fourteen through its early-entry programme. She received a BA from Chicago (1957). She received an MSc in genetics and zoology from the University of Wisconsin-Madison (1960), studying under Walter Plaut and Hans Ris, who introduced her to the idea that organelles contain their own DNA. She married the astronomer Carl Sagan in 1957; they had two sons (Dorion Sagan and Jeremy Sagan) before divorcing in 1965. She received her PhD from the University of California, Berkeley (1965), under Max Alfert.
+{% include person-summary.html %}
 
-She was on the faculty at Boston University (1966–88), where she spent over two decades and where the endosymbiosis work was done. She was Distinguished University Professor at the University of Massachusetts Amherst (1988–2011). She was elected to the National Academy of Sciences (1983) and received the National Medal of Science (1999). She married the chemist Thomas Margulis in 1967 (divorced 1980) and retained the surname.
-
-She died on 22 November 2011 in Amherst, Massachusetts, aged seventy-three, following a haemorrhagic stroke.
+[Margulis](https://en.wikipedia.org/wiki/Lynn_Margulis) was born in Chicago in 1938. She studied there and at the University of Wisconsin, and took her doctorate at Berkeley in 1965. From 1966 she taught at Boston University, and from 1988 at the University of Massachusetts in Amherst. Her paper of 1967 is signed Lynn Sagan, the name of her first marriage. In 1999 she received the National Medal of Science. She died in Amherst in 2011.
 
 ---
 
-## Endosymbiosis
+## The origin of our cells
 
-["On the origin of mitosing cells"](#sagan-1967) appeared in the *Journal of Theoretical Biology* 14 (1967), under the name Lynn Sagan. It was rejected by fifteen journals before publication. The paper proposed that three organelles of the eukaryotic cell have endosymbiotic origins:
+**Endosymbiosis** means that one living being lives inside another. The cells of animals, plants and fungi have a nucleus, and those of bacteria do not. The former arose, Margulis argued in ["On the origin of mitosing cells"](#sagan-1967) (1967), when some microbes came to live inside others for good. She claimed this of three parts of the cell ([Michael Gray](#gray-2017)).
 
-**Mitochondria** — descended from aerobic alpha-proteobacteria engulfed by an ancestral anaerobic cell. The engulfed bacterium was not digested but retained, eventually becoming an obligate intracellular symbiont providing aerobic respiration. The evidence: mitochondria have their own circular DNA genome, bacterial-type (70S) ribosomes, double membranes (the inner membrane from the original bacterium, the outer from the host's engulfment), and replicate by binary fission independently of the host cell cycle.
+- **Mitochondria** supply the cell with energy. They descend from bacteria, as is now accepted. They still have genes of their own, and these are related to the genes of a certain group of bacteria.
+- **Chloroplasts**, or *plastids*, catch the light of the sun in plants and algae. They descend from *cyanobacteria*. This too is accepted, on the same kind of evidence.
+- **Flagella** are the whips with which some cells swim. She held that they descend from *spirochaetes*, bacteria shaped like a corkscrew, and did not give this up. This is not accepted, since no genes of their own have been found in them.
 
-**Chloroplasts** — descended from photosynthetic cyanobacteria engulfed by a eukaryotic cell that already contained mitochondria. The same lines of evidence apply: own genome, bacterial ribosomes, double membranes, independent replication.
+**Forerunners.** The idea was older, as she said herself. Konstantin Mereschkowski had argued for it in 1905 for the chloroplasts, and Paul Portier (1918) and Ivan Wallin in the 1920s for the mitochondria. It was then largely forgotten ([William Martin and others](#martin-2015)). Margulis brought the cases together in one account of the whole cell ([Gray](#gray-2017)).
 
-**Undulipodia (flagella and cilia)** — Margulis also proposed that eukaryotic flagella and cilia originated from spirochete bacteria that became permanently attached to the host cell surface. This third claim — the spirochete origin of motility — has not been supported by subsequent evidence and is not part of the current consensus. The mitochondrial and chloroplast claims are now established; the spirochete claim remains Margulis' alone.
-
-[*Origin of Eukaryotic Cells*](#margulis-1970) (1970) treated endosymbiosis at book length; [*Symbiosis in Cell Evolution*](#margulis-1981) (1981) and its second edition (1993) developed the theory, integrating cell biology, microbiology, geology, and atmospheric chemistry into a single evolutionary narrative. The serial endosymbiosis theory (SET) proposed a specific sequence: first the acquisition of mitochondria (enabling aerobic metabolism), then the acquisition of cilia/flagella (enabling motility), then the acquisition of chloroplasts (enabling photosynthesis in the plant lineage). The first and third steps are now established; the second remains unsupported.
-
----
-
-## Symbiosis as evolutionary mechanism
-
-Margulis' broader programme extended beyond the origin of organelles. She argued throughout her career that symbiosis — the long-term association of organisms from different species — is not a curiosity or a marginal phenomenon but a major mechanism of evolutionary innovation. Her claim: the most consequential evolutionary events in the history of life — the origin of the eukaryotic cell, the colonisation of land by plants (via mycorrhizal fungi), the origin of lichens, the diversification of coral reefs — involve symbiotic partnerships, not competitive displacement.
-
-This put her at odds with the gene-centric mainstream. [Dawkins'](/positioning/persons/d/dawkins/) programme centres competition between replicators; Margulis' centres cooperation between organisms from different lineages. She argued that the gene-centric view systematically underestimates the role of symbiosis, and that the neo-Darwinian emphasis on gradual change within lineages misses the events — mergers, acquisitions, incorporations — that produce the major transitions in the history of life. [*Acquiring Genomes*](#margulis-2002) (2002, with [Dorion Sagan](#margulis-2002)) took symbiogenesis as a speciation mechanism.
-
-The reception of this broader programme was mixed. The endosymbiotic origin of mitochondria and chloroplasts, initially rejected by the mainstream, is established science. The claim that symbiosis is a primary evolutionary mechanism comparable in importance to natural selection remains contested — most evolutionary biologists treat symbiosis as an important phenomenon within the neo-Darwinian framework rather than a challenge to it.
+**Serial endosymbiosis** is the name for her view that the guests came one after another. In 1967 the order was mitochondria, flagella, chloroplasts. Later she put the spirochaetes first ([Martin and others](#martin-2015)).
 
 ---
 
-## Gaia
+## How new life comes about
 
-Margulis collaborated with the atmospheric chemist [James Lovelock](#lovelock-1974) on the [Gaia hypothesis](#lovelock-1974), beginning in the 1970s. Lovelock's original formulation proposed that the Earth's biosphere, atmosphere, oceans, and geochemistry form a self-regulating system that maintains conditions favourable to life. Margulis contributed the biological dimension: it is the metabolic activity of microorganisms — methanogens, photosynthesisers, nitrogen fixers — that maintains atmospheric composition, ocean chemistry, and surface temperature within the range that life requires.
+**Symbiogenesis** means that new forms of life come about when different kinds join for good. For Margulis this is the main source of what is new in evolution ([1995](#margulis-1995); [*Acquiring Genomes*](#margulis-2002), 2002, with Dorion Sagan). This is disputed.
 
-The Gaia hypothesis provoked sharp criticism from biologists, particularly [W. Ford Doolittle](/positioning/persons/d/doolittle/) and [Richard Dawkins](/positioning/persons/d/dawkins/), who argued that it implied planetary-scale natural selection without a population of planets for selection to act on. How could the biosphere be "self-regulating" in a Darwinian sense if there is only one Earth? Lovelock's [Daisyworld model](#watson-1983) (1983) showed in an invented world that daisies which only grow where they can may keep a planet's temperature steady; the dispute is told under [Lovelock](/positioning/persons/l/lovelock/). The Gaia concept has since been reframed in less teleological terms as Earth system science — the study of biogeochemical feedbacks — a framework that is mainstream, though the stronger versions of the Gaia claim (the biosphere as a quasi-organism) remain contested.
+**Against neo-Darwinism.** *Neo-Darwinism* explains evolution by natural selection among random changes in the genes (*mutations*). Selection only sorts what is there, Margulis objected ([1995](#margulis-1995)), and random mutations mostly do harm, so that most of the useful variation must come from elsewhere. Those who describe evolution by the mathematics of genes leave out chemistry and the microbes, she held. She did not doubt common descent or natural selection, and called herself a Darwinist.
 
-With [Dorion Sagan](#margulis-1986), Margulis took up [Maturana](/positioning/persons/m/maturana/) and [Varela](/positioning/persons/v/varela/)'s autopoiesis: [*Microcosmos*](#margulis-1986) (1986) calls life today an autopoietic, photosynthetic phenomenon on a planetary scale. The book gives the microbial perspective on the history of life.
+**The five kingdoms** are the highest groups in a scheme of Robert Whittaker's: bacteria, protoctists (mostly single cells with a nucleus), animals, fungi and plants. Margulis revised it in [1971](#margulis-1971) and defended it in later books. She did not accept the three *domains* of [Carl Woese](/positioning/persons/w/woese/), and kept the archaea among the bacteria.
+
+---
+
+## Life and the Earth
+
+**Gaia** is the hypothesis that living things keep the Earth fit for life. Margulis worked it out with [James Lovelock](/positioning/persons/l/lovelock/) in the early 1970s ([1974](#lovelock-1974)). Her share was the microbes, whose gases make the air what it is. The Earth is for her not itself a living being: "Gaia is not an organism" ([1998](#margulis-1998), quoted by [Bruce Clarke](#clarke-2019)). No organism eats its own waste, she explained, and she preferred to call the Earth an ecosystem ([1995](#margulis-1995)).
+
+**Autopoiesis**, *self-making*, is the word of [Humberto Maturana](/positioning/persons/m/maturana/) and [Francisco Varela](/positioning/persons/v/varela/) for what a living thing does when it keeps bringing forth its own parts. Margulis took it over: "To be alive, an entity must first be autopoietic—that is, it must actively maintain itself against the mischief of the world" ([*Microcosmos*](#margulis-1986), 1986, with Dorion Sagan, quoted by [Clarke](#clarke-2019)). Other answers to the question what life is are told under [definitions of life](/positioning/subjects/l/life/definitions/).
+
+---
+
+## Criticism
+
+**The Earth cannot have evolved by selection.** Selection needs many things that vary and leave offspring, and there is only one Earth, objected [Richard Dawkins](/positioning/persons/d/dawkins/) in [*The Extended Phenotype*](#dawkins-1982) (1982). Why, [Ford Doolittle](#doolittle-1981) had asked in 1981, should organisms that help to keep the Earth fit leave more offspring than others ([Boyle](#boyle-2025))?
+
+**Endosymbiosis does not overturn neo-Darwinism.** It fits well enough with Darwin's ideas and with the genetics of populations, objected [Maureen O'Malley](#omalley-2015) (2015).
 
 ---
 
 ## References
 
+- <span id="boyle-2025"></span>**Boyle, Richard** (2025). [Overlapping attempts to falsify and Darwinize the Gaia hypothesis](https://pmc.ncbi.nlm.nih.gov/articles/PMC12329434/). *Philosophical Transactions of the Royal Society B* 380(1931): 20240087.
+- <span id="clarke-2019"></span>**Clarke, Bruce** (2019). [Margulis, autopoiesis, Gaia](https://electronicbookreview.com/essay/margulis-autopoiesis-gaia/). *Electronic Book Review*, 7 July 2019.
+- <span id="dawkins-1982"></span>**[Dawkins, Richard](/positioning/persons/d/dawkins/)** (1982). *The Extended Phenotype: The Gene as the Unit of Selection*. Oxford: W. H. Freeman.
+- <span id="doolittle-1981"></span>**[Doolittle, W. Ford](/positioning/persons/d/doolittle/)** (1981). [Is nature really motherly?](https://archive.org/details/coevolutionquart00unse_25) *CoEvolution Quarterly*, Spring: 58–63. With replies by Lovelock and Margulis.
+- <span id="gray-2017"></span>**Gray, Michael W.** (2017). [Lynn Margulis and the endosymbiont hypothesis: 50 years later](https://doi.org/10.1091/mbc.e16-07-0509). *Molecular Biology of the Cell* 28(10): 1285–1287.
 - <span id="lovelock-1974"></span>**[Lovelock, James E.](/positioning/persons/l/lovelock/)** and Lynn Margulis (1974). [Atmospheric homeostasis by and for the biosphere: the Gaia hypothesis](https://doi.org/10.3402/tellusa.v26i1-2.9731). *Tellus* 26(1–2): 2–10.
-- <span id="margulis-1970"></span>**Margulis, Lynn** (1970). *Origin of Eukaryotic Cells*. New Haven: Yale University Press.
-- <span id="margulis-1981"></span>**Margulis, Lynn** (1981). *Symbiosis in Cell Evolution*. San Francisco: W. H. Freeman; 2nd edition 1993.
+- <span id="margulis-1971"></span>**Margulis, Lynn** (1971). [Whittaker's five kingdoms of organisms: minor revisions suggested by considerations of the origin of mitosis](https://doi.org/10.1111/j.1558-5646.1971.tb01876.x). *Evolution* 25(1): 242–245.
 - <span id="margulis-1986"></span>**Margulis, Lynn** and [Dorion Sagan](https://en.wikipedia.org/wiki/Dorion_Sagan) (1986). *Microcosmos: Four Billion Years of Microbial Evolution*. New York: Summit Books.
+- <span id="margulis-1995"></span>**Margulis, Lynn** (1995). [Gaia is a tough bitch](https://www.edge.org/conversation/lynn_margulis-chapter-7-gaia-is-a-tough-bitch). In John Brockman, *The Third Culture*. New York: Simon & Schuster.
+- <span id="margulis-1998"></span>**Margulis, Lynn** (1998). *Symbiotic Planet*. New York: Basic Books.
 - <span id="margulis-2002"></span>**Margulis, Lynn** and [Dorion Sagan](https://en.wikipedia.org/wiki/Dorion_Sagan) (2002). *Acquiring Genomes: A Theory of the Origins of Species*. New York: Basic Books.
+- <span id="martin-2015"></span>**[Martin, William F.](https://en.wikipedia.org/wiki/William_F._Martin)**, Sriram Garg and Verena Zimorski (2015). [Endosymbiotic theories for eukaryote origin](https://doi.org/10.1098/rstb.2014.0330). *Philosophical Transactions of the Royal Society B* 370(1678).
+- <span id="omalley-2015"></span>**O'Malley, Maureen A.** (2015). [Endosymbiosis and its implications for evolutionary theory](https://doi.org/10.1073/pnas.1421389112). *PNAS* 112(33): 10270–10277.
 - <span id="sagan-1967"></span>**Sagan, Lynn** [Lynn Margulis] (1967). [On the origin of mitosing cells](https://doi.org/10.1016/0022-5193%2867%2990079-3). *Journal of Theoretical Biology* 14(3): 225–274.
-- <span id="watson-1983"></span>**[Watson, Andrew J.](https://en.wikipedia.org/wiki/Andy_Watson_%28scientist%29)** and [James E. Lovelock](/positioning/persons/l/lovelock/) (1983). [Biological homeostasis of the global environment: the parable of Daisyworld](https://doi.org/10.3402/tellusb.v35i4.14616). *Tellus B* 35(4): 284–289.
 
 ---
 
-See also: [Darwinism](/positioning/subjects/d/darwinism/) · [Darwin](/positioning/persons/d/darwin/)
+See also: [Common descent](/positioning/subjects/d/darwinism/common-descent/)

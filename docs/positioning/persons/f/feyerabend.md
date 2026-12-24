@@ -1,45 +1,72 @@
 ---
 layout: default
-lastmod: 2026-12-16
+lastmod: 2026-12-24
 title: "Paul Feyerabend (1924–1994)"
-description: "Feyerabend argued that science has no single method — theoretical pluralism, anything goes, and every tradition has its own standards."
-summary: 'A philosopher of science, once Popper''s student, who argued that science has no single method and no inherent authority over other traditions. Known for *Against Method* and "anything goes", theoretical pluralism, incommensurability, and *Science in a Free Society*.'
+description: "Paul Feyerabend: Against Method and \"anything goes\", proliferation of theories, counterinduction, incommensurability, and science in a free society."
+summary: 'Paul Feyerabend was the Austrian philosopher of science who argued that science has no fixed method, since every rule has been broken at some time to good effect. "Anything goes" was for him not advice, but what is left to somebody who insists on one rule for every case. Science needs competing theories (*proliferation*), he held, since some facts come to light only with the help of a rival. Rival theories can be so different that neither can be derived from the other (*incommensurability*). Science was for him one tradition among others, without a right to rule society.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Feyerabend
 
 # Paul Feyerabend (1924–1994)
 
-[Paul Feyerabend](https://plato.stanford.edu/entries/feyerabend/), the [philosopher of science](/positioning/subjects/p/philosophy-of-science/) of [*Against Method*](#feyerabend-1975) (1975), argued that science has no single method — and that this is a strength, not a weakness. Wounded on the Eastern Front in WWII, he studied under [Popper](/positioning/persons/p/popper/) in London. He first supported Popper's philosophy of science, criticised falsificationism from 1962, and broke with Popper's school in 1967. Against the rationalist tradition that sought universal rules for scientific inquiry, Feyerabend argued that the breakthroughs in the history of science consistently violated the methodological principles that were supposed to govern them. He died in 1994. His autobiography, [*Killing Time*](#feyerabend-1995) (1995), and [*Conquest of Abundance*](#feyerabend-1999) (1999), on the richness of reality against the abstractions that reduce it, appeared after his death.
+{% include person-summary.html %}
+
+[Feyerabend](https://plato.stanford.edu/entries/feyerabend/) was born in Vienna in 1924. In the war he was shot, and he walked with a stick for the rest of his life. He took his doctorate in Vienna in 1951 and then studied in London with [Karl Popper](/positioning/persons/p/popper/), whose views he at first shared and later attacked. He taught at Bristol from 1955, at Berkeley from 1958 to 1990, and in the 1980s also in Zürich. He died in Switzerland in 1994. His autobiography is called [*Killing Time*](#feyerabend-1995) (1995).
 
 ---
 
-## Key concepts
+## Method
 
-**Against method.** There is no fixed set of rules that governs successful science. Every methodological principle — however reasonable — has been productively violated at some point in the history of science. Where Popper sought a universal demarcation criterion, [Feyerabend](#feyerabend-1975) argued that the history of science violates whatever criterion is set. [Galileo](/positioning/persons/g/galileo/), on his account, succeeded not by following method but by breaking it: using rhetoric, ignoring counter-evidence, reinterpreting observations to fit his theory. [*Against Method*](#feyerabend-1975) (1975) was planned as one half of a joint work with his friend [Imre Lakatos](/positioning/persons/l/lakatos/), who was to defend method and died before writing his part.
+**Against method.** There is no rule of method that is both useful and without exception, Feyerabend argued in [*Against Method*](#feyerabend-1975) (1975). Each rule, he held, has its limits, and each has been broken at some time to the benefit of science. His main example is [Galileo Galilei](/positioning/persons/g/galileo/), who for him won people over to the moving Earth against the evidence of the day, with rhetoric and with tricks. The book was planned as one half of a joint work. His friend [Imre Lakatos](/positioning/persons/l/lakatos/) was to defend method, but never wrote his part.
 
-**Epistemological anarchism.** "The only principle that does not inhibit progress is: anything goes" ([*Against Method*](#feyerabend-1975), ch. 1). "Anything goes", he explained later, "is not a 'principle' I hold … but the terrified exclamation of a rationalist who takes a closer look at history" ([preface to the revised edition](#feyerabend-1975), 1988). The point is not that there are no standards, but that no standard can be fixed in advance across all contexts.
+**Anything goes** is what is left, for Feyerabend, to somebody who insists on one rule for all cases. "The only principle that does not inhibit progress is: anything goes" ([*Against Method*](#feyerabend-1975), ch. 1). This "is not a 'principle' I hold", Feyerabend explained later, "but the terrified exclamation of a rationalist who takes a closer look at history" (preface of 1988). There are standards, on his view, but none can be fixed in advance for every case.
 
-**Theoretical pluralism.** Feyerabend made the case for [pluralism](/positioning/subjects/p/pluralism/) from inside the philosophy of science. Science advances not by refining a single theory but by proliferating alternatives. Competing theories expose what a dominant theory hides — anomalies become visible only against a different background. A monopoly of ideas is as dangerous as a monopoly of power.
+**Epistemological anarchism** is his name for the view that no fixed rules bind the search for knowledge. It is not a view about the state: political anarchism he rejected ([Eric Oberheim and John Preston](#oberheim-2025)).
 
-**Incommensurability.** Theories operating within different frameworks may not be fully translatable into each other. The terms change meaning across paradigms — "mass" in Newton is not "mass" in Einstein. [Feyerabend](#feyerabend-1962) (alongside [Kuhn](#kuhn-1962), his colleague at Berkeley, who used the word in print in the same year, 1962) argued that this is not a failure of science but a feature of how deep change works.
+**Counterinduction** means to work out hypotheses that go against accepted theories or facts. This is useful, Feyerabend held, since facts are already interpreted in ways that nobody notices any more, and only a rival view brings this to light. A stone dropped from a tower falls straight down. This seemed to show that the Earth is at rest, until Galileo answered that the stone shares in the motion of the Earth, which nobody notices ([1975](#feyerabend-1975)).
 
-**Science as one tradition among many.** In [*Science in a Free Society*](#feyerabend-1978) (1978) and later work, Feyerabend argued that science has no inherent authority over other traditions — indigenous knowledge, religious practice, craft traditions. Each has its own standards, its own achievements. Privileging science is a political choice, not an epistemological necessity. In [*Against Method*](#feyerabend-1975) he called for a separation of state and science, to be added to that of state and church. In the late 1970s he openly endorsed relativism; later he had second thoughts, and in the third edition of [*Against Method*](#feyerabend-1975) (1993) he recalled having called it "only a first step towards an understanding of live traditions". The essays of [*Farewell to Reason*](#feyerabend-1987) (1987) take up relativism, pluralism, and the limits of rationality. [Two physicists](#theocharis-1987) writing in *Nature* in 1987 called him science's "worst enemy", and *Scientific American* made "The Worst Enemy of Science" the title of its profile of him (1993); he denied that he was against science (both as the profile's author, [John Horgan](#horgan-1993), reports).
+---
+
+## Theories
+
+**Proliferation**, or *theoretical pluralism*, is the demand that there should always be several theories that compete, however good the present one is ([1962](#feyerabend-1962)). Some facts that speak against a theory are found only with the help of a rival. The trembling of tiny grains in water (*Brownian motion*) spoke against the older theory of heat. But this was seen, he argued, only when a rival, the theory of moving molecules, had predicted it. More is told under [pluralism](/positioning/subjects/p/pluralism/).
+
+**Incommensurability.** When one theory takes the place of another, their words can change in meaning, Feyerabend argued in ["Explanation, reduction, and empiricism"](#feyerabend-1962) (1962). *Mass* in Newton is not *mass* in Einstein. Then, he held, neither theory can be derived from the other, and strictly speaking they do not even contradict each other. He did not mean that they cannot be tested against each other. [Thomas Kuhn](/positioning/persons/k/kuhn/), his colleague at Berkeley, used the word in the same year in a somewhat wider sense ([Oberheim and Paul Hoyningen-Huene](#oberheim-2024)). In 1975 Feyerabend widened the idea to whole views of the world, with the help of [Benjamin Lee Whorf](/positioning/persons/w/whorf/)'s distinction between open and hidden categories in a language.
+
+**The richness of the world.** The world is richer than any account of it, he wrote in his last, unfinished book, [*Conquest of Abundance*](#feyerabend-1999) (1999). What there is answers to several ways of approaching it, though not to all. For him it is a mistake to take one of these answers for the whole ([Matthew Brown](#brown-2016)).
+
+---
+
+## Science and society
+
+**Science is one tradition among others**, and it has no authority by nature over the rest, Feyerabend held. In a free society all traditions have equal rights ([*Science in a Free Society*](#feyerabend-1978), 1978). State and science should be separated, like state and church, and lay people should have control over the experts. He denied that he was against science ([John Horgan](#horgan-1993)).
+
+**Relativism** is the view that what is true or right depends on the tradition in which one stands. Feyerabend openly held it from the late 1970s and defended it in [*Farewell to Reason*](#feyerabend-1987) (1987). Later he grew more and more discontented with it ([Oberheim and Preston](#oberheim-2025)).
+
+---
+
+## Criticism
+
+**There are rules that make good science good.** Lakatos was to put this case against Feyerabend, and defended method in his [last lectures](#lakatos-1999). Lakatos's own standards bind nobody, Feyerabend answered: they judge a research programme only afterwards, and never tell a scientist when to give it up ([1970](#feyerabend-1970)).
 
 ---
 
 ## References
 
+- <span id="brown-2016"></span>**Brown, Matthew J.** (2016). [The abundant world: Paul Feyerabend's metaphysics of science](https://www.matthewjbrown.net/professional/papers/feyerabend-abundance.pdf). *Studies in History and Philosophy of Science* 57: 142–154.
 - <span id="feyerabend-1962"></span>**Feyerabend, Paul** (1962). [Explanation, reduction, and empiricism](https://hdl.handle.net/11299/184633). In Herbert Feigl and Grover Maxwell (eds), *Scientific Explanation, Space, and Time* (Minnesota Studies in the Philosophy of Science 3), 28–97. Minneapolis: University of Minnesota Press.
+- <span id="feyerabend-1970"></span>**Feyerabend, Paul** (1970). [Consolations for the specialist](https://doi.org/10.1017/CBO9781139171434.010). In Imre Lakatos and Alan Musgrave (eds), *Criticism and the Growth of Knowledge*, 197–230. Cambridge: Cambridge University Press.
 - <span id="feyerabend-1975"></span>**Feyerabend, Paul** (1975). *Against Method: Outline of an Anarchistic Theory of Knowledge*. London: New Left Books. Revised edition, London: Verso, 1988; third edition, London: Verso, 1993.
 - <span id="feyerabend-1978"></span>**Feyerabend, Paul** (1978). *Science in a Free Society*. London: New Left Books.
 - <span id="feyerabend-1987"></span>**Feyerabend, Paul** (1987). *Farewell to Reason*. London: Verso.
 - <span id="feyerabend-1995"></span>**Feyerabend, Paul** (1995). *Killing Time: The Autobiography of Paul Feyerabend*. Chicago: University of Chicago Press.
 - <span id="feyerabend-1999"></span>**Feyerabend, Paul** (1999). *Conquest of Abundance: A Tale of Abstraction versus the Richness of Being*, ed. Bert Terpstra. Chicago: University of Chicago Press.
 - <span id="horgan-1993"></span>**[Horgan, John](https://en.wikipedia.org/wiki/John_Horgan_(journalist))** (1993). [The worst enemy of science](https://doi.org/10.1038/scientificamerican0593-36). *Scientific American* 268(5): 36–37.
-- <span id="kuhn-1962"></span>**[Kuhn, Thomas S.](/positioning/persons/k/kuhn/)** (1962). *The Structure of Scientific Revolutions*. Chicago: University of Chicago Press.
-- <span id="theocharis-1987"></span>**Theocharis, T.** and M. Psimopoulos (1987). [Where science has gone wrong](https://doi.org/10.1038/329595a0). *Nature* 329: 595–598.
+- <span id="lakatos-1999"></span>**[Lakatos, Imre](/positioning/persons/l/lakatos/)** and Paul Feyerabend (1999). [*For and Against Method*](https://press.uchicago.edu/ucp/books/book/chicago/F/bo3629717.html), ed. [Matteo Motterlini](https://en.wikipedia.org/wiki/Matteo_Motterlini). Chicago: University of Chicago Press.
+- <span id="oberheim-2024"></span>**Oberheim, Eric** and [Paul Hoyningen-Huene](https://en.wikipedia.org/wiki/Paul_Hoyningen-Huene) (2024). [The incommensurability of scientific theories](https://plato.stanford.edu/entries/incommensurability/). *Stanford Encyclopedia of Philosophy* (first published 25 February 2009; substantive revision 7 May 2024).
+- <span id="oberheim-2025"></span>**Oberheim, Eric** and John Preston (2025). [Paul Feyerabend](https://plato.stanford.edu/entries/feyerabend/). *Stanford Encyclopedia of Philosophy* (first published 26 August 1997; substantive revision 23 February 2025).
 
 ---
 
-See also: [The dimensions of pluralism](/positioning/subjects/p/pluralism/the-dimensions/)
+See also: [Philosophy of science](/positioning/subjects/p/philosophy-of-science/) · [The disputes about pluralism](/positioning/subjects/p/pluralism/the-disputes/)

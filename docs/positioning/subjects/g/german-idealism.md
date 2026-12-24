@@ -48,7 +48,7 @@ Where does one see both at once? In a work of art. The artist knows what he is d
 
 Think *being*, and nothing more than this. Then you think nothing in particular, and so just as much *nothing*. Neither stays what it is. Each passes over into the other, and this is *becoming*. So Hegel begins his [*Science of Logic*](#hegel-1812). A thought by itself is always one-sided. If one thinks it through, one comes to its opposite, and to a third in which both are kept. In German *aufheben* means both to do away with and to keep.
 
-He took a sentence from [Spinoza](/positioning/persons/s/spinoza/) for this: to determine something is to negate something. Whoever says that a figure is round has said that it is not angular.
+He took a sentence from [Spinoza](/positioning/persons/s/spinoza/) for this, and read it in his own way: to determine something is to negate something. Whoever says that a figure is round has said that it is not angular.
 
 **The other person.** I know who I am only if somebody else recognises me, says Hegel ([1807](#hegel-1807)). And the other needs the same from me. "The truth is the whole", he writes there. It cannot be had at the beginning. One must have gone the whole way.
 

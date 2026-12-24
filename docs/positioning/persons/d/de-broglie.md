@@ -28,7 +28,7 @@ For macroscopic objects, the wavelength is unimaginably small (a baseball has a 
 
 The hypothesis explained [Bohr](/positioning/persons/b/bohr/)'s quantisation condition — the rule that electron orbits in the hydrogen atom have angular momenta that are integer multiples of ℏ. De Broglie showed that this condition is equivalent to requiring that the electron wave fit an integer number of wavelengths around the orbit — a standing-wave condition. Bohr had said that his rule could have no mechanical foundation. Now it followed from the wave picture.
 
-The hypothesis provided the physical basis for [Schrödinger](/positioning/persons/s/schrodinger/)'s wave equation (1926): if particles have wavelengths, they need a wave equation. [Schrödinger](#schrodinger-1926) later acknowledged that de Broglie's thesis was the direct stimulus for his wave equation: "My theory was inspired by L. de Broglie, … and by brief, yet infinitely far-seeing remarks of A. Einstein".
+The hypothesis provided the physical basis for [Schrödinger](/positioning/persons/s/schrodinger/)'s wave equation (1926): if particles have wavelengths, they need a wave equation. [Schrödinger](#schrodinger-1926) acknowledged in the same year that de Broglie's thesis was the direct stimulus for his wave equation: "My theory was inspired by L. de Broglie, … and by brief, yet infinitely far-seeing remarks of A. Einstein".
 
 ---
 

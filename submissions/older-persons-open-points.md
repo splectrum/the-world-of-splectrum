@@ -1,10 +1,9 @@
 # Open points for pages still to come
 
-Noted during batches 1 to 16 of the tone-of-voice review (`plan/tov-review/plan.md`). Each is to be settled when its page is reworked; it then leaves this list.
+Noted during batches 1 to 17 of the tone-of-voice review (`plan/tov-review/plan.md`). Each is to be settled when its page is reworked; it then leaves this list.
 
 **Person pages**
 
-- `kim`: "caused twice over".
 - `de-vries`: "anticipated the gene concept".
 - `dobzhansky`: "direct extension".
 - `price`: the year 1972.
@@ -18,5 +17,4 @@ Noted during batches 1 to 16 of the tone-of-voice review (`plan/tov-review/plan.
 - Ghiselin and the "essentialism story"; Levinas and "no limit"; Pinker and "massive modularity"; Oparin and "life began with the gene", tied to Morgan.
 - Economic change: two quotations from Hayek. `the-original-and-the-untranslatable`. `the-paradigm-cases`: the cases from Anderson are not checked, nor Anderson and Stein 1987.
 - `the-one-and-the-many` cites Connolly 1995; 1999b is safer.
-- `cosmopolitics`: that Stengers disclaims any connection to Kant has no source.
 - `context-of-the-end-claims` and `the-end-of-philosophy`: the source of the quotation from "K. Mom" is not found.

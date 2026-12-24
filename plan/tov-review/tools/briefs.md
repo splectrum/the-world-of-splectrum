@@ -26,6 +26,7 @@ Read first, whole: `process/page-structure.md` § Person page and Conventions, `
 - Is a bold term defined in its first sentence?
 - Is a disputed claim ascribed in every sentence that states it? (The commonest fault: ascribed in one sentence, bare in the next.)
 - Does a heading under *Criticism* state the objection?
+- Is the summary ascribed too? It is the index entry, and the commonest place for a bare claim.
 - Do pronouns refer clearly? Does the summary say more than the body? Is there a loose last sentence?
 - Lost: main ideas of the version at HEAD or of the note that are missing. Inbound: points a linking page relies on that are missing or hidden. Too much: disputes, timelines, detail that no page uses.
 

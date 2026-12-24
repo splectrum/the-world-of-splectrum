@@ -68,7 +68,7 @@ summary: 'Joseph Henrich is the American anthropologist who explains human succe
 
 ## References
 
-- <span id="baumard-2010"></span>**Baumard, Nicolas** and [Dan Sperber](https://en.wikipedia.org/wiki/Dan_Sperber) (2010). [Weird people, yes, but also weird experiments](https://doi.org/10.1017/S0140525X10000038). *Behavioral and Brain Sciences* 33(2–3): 84–85.
+- <span id="baumard-2010"></span>**Baumard, Nicolas** and [Dan Sperber](/positioning/persons/s/sperber/) (2010). [Weird people, yes, but also weird experiments](https://doi.org/10.1017/S0140525X10000038). *Behavioral and Brain Sciences* 33(2–3): 84–85.
 - <span id="boyd-1985"></span>**[Boyd, Robert](/positioning/persons/b/boyd/)** and [Peter J. Richerson](/positioning/persons/r/richerson/) (1985). *Culture and the Evolutionary Process*. Chicago: University of Chicago Press.
 - <span id="boyd-2011"></span>**[Boyd, Robert](/positioning/persons/b/boyd/)**, [Peter J. Richerson](/positioning/persons/r/richerson/) and Joseph Henrich (2011). [The cultural niche: why social learning is essential for human adaptation](https://doi.org/10.1073/pnas.1100290108). *PNAS* 108(suppl. 2): 10918–10925.
 - <span id="henrich-1998"></span>**Henrich, Joseph** and [Robert Boyd](/positioning/persons/b/boyd/) (1998). [The evolution of conformist transmission and the emergence of between-group differences](https://doi.org/10.1016/S1090-5138%2898%2900018-X). *Evolution and Human Behavior* 19(4): 215–241.

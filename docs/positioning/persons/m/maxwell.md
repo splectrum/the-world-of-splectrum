@@ -67,7 +67,7 @@ Maxwell wanted "to pick a hole" in the law, as he put it in the letter of 1867. 
 ## References
 
 - <span id="everitt-dsb"></span>**Everitt, C. W. F.** (n.d.). [James Clerk Maxwell](https://www.encyclopedia.com/people/science-and-technology/physics-biographies/james-clerk-maxwell). *Dictionary of Scientific Biography*, at Encyclopedia.com.
-- <span id="gibbs-1902"></span>**Gibbs, J. Willard** (1902). [*Elementary Principles in Statistical Mechanics, Developed with Especial Reference to the Rational Foundation of Thermodynamics*](https://archive.org/details/elementaryprinc00gibbgoog). New York: Charles Scribner's Sons.
+- <span id="gibbs-1902"></span>**[Gibbs, J. Willard](/positioning/persons/g/gibbs/)** (1902). [*Elementary Principles in Statistical Mechanics, Developed with Especial Reference to the Rational Foundation of Thermodynamics*](https://archive.org/details/elementaryprinc00gibbgoog). New York: Charles Scribner's Sons.
 - <span id="heaviside-1885"></span>**Heaviside, Oliver** (1885–87). Electromagnetic induction and its propagation. *The Electrician*, 3 January 1885 to 30 December 1887. Reprinted in *Electrical Papers*, [vol. 1](https://archive.org/details/electricalpapers01heavuoft), 429–560, and [vol. 2](https://archive.org/details/electricalpapers02heavrich), 39–155. London: Macmillan, 1892.
 - <span id="hertz-1893"></span>**[Hertz, Heinrich](https://en.wikipedia.org/wiki/Heinrich_Hertz)** (1893). [*Electric Waves*](https://archive.org/details/electricwavesbe00hertgoog), tr. D. E. Jones. London: Macmillan.
 - <span id="maxwell-1856"></span>**Maxwell, James Clerk** (1856). [On Faraday's lines of force](https://en.wikisource.org/wiki/On_Faraday%27s_Lines_of_Force). *Transactions of the Cambridge Philosophical Society* 10: 27–83.

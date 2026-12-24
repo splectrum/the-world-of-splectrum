@@ -1,75 +1,78 @@
 ---
 layout: default
 title: "Thomas Henry Huxley (1825–1895)"
-description: "Victorian comparative anatomist, public defender of Darwinian evolution, coiner of 'agnostic', education reformer and author of Evolution and Ethics."
-summary: 'A comparative anatomist and paleontologist, Darwin''s most visible public champion, known as "Darwin''s bulldog". He coined "agnostic", argued in *Man''s Place in Nature* (1863) for human continuity with the apes, and in *Evolution and Ethics* (1893) against deriving ethics from evolution.'
-lastmod: 2026-05-28
+description: "Thomas Henry Huxley: man's place in nature, the defence of Darwin, agnosticism, animals as automata, protoplasm, and Evolution and Ethics."
+summary: 'Thomas Henry Huxley was the English biologist who defended Darwin''s theory in public and argued in 1863 that human beings, too, descend from animals. In build, he showed, we differ less from the gorilla than the gorilla does from the lower apes. He doubted whether natural selection was proved, but not that species descend from one another. He made the word *agnostic* for those who claim no certainty where nothing can be shown. Consciousness does nothing in the body, he held. Society gets better, he argued, not by copying the struggle in nature but by working against it.'
+lastmod: 2026-12-24
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Huxley
 
 # Thomas Henry Huxley (1825–1895)
 
-Thomas Henry Huxley, comparative anatomist, paleontologist and public defender of Darwinian [evolution](/positioning/subjects/e/evolution/), was born on 4 May 1825 in Ealing, above a butcher's shop — the second-youngest of eight children of George Huxley, a schoolmaster, and Rachel Withers. He had only two years of formal schooling at his father's Ealing School and was largely self-taught. He taught himself German, Latin, and some Greek. He was apprenticed in medicine from age thirteen and entered Charing Cross School of Medicine on a scholarship in 1842. He did not complete the MB but passed the first MB examination at the University of London in 1845, winning the gold medal in anatomy and physiology.
+{% include person-summary.html %}
 
-He joined the Royal Navy as assistant surgeon and sailed on HMS *Rattlesnake* (December 1846 – October 1850) on a surveying voyage to Australia, the Great Barrier Reef, and New Guinea. During the voyage he conducted original research on marine invertebrates — medusae, tunicates — mailing papers back to England. In Sydney he became engaged to Henrietta ("Nettie") Anne Heathorn in 1847; they married in 1855 and had eight children. His grandchildren included Aldous Huxley, Julian Huxley, and Andrew Huxley.
+[Huxley](https://en.wikipedia.org/wiki/Thomas_Henry_Huxley) was born in Ealing in 1825 and studied medicine in London. From 1846 to 1850 he sailed to Australia as a surgeon on HMS *Rattlesnake*, and studied sea animals on the way. From 1854 to 1885 he taught natural history at the School of Mines in London, and from 1883 to 1885 he was President of the Royal Society. He worked to give the sciences a place in the schools. He died in Eastbourne in 1895. [Julian Huxley](/positioning/persons/h/huxley-j/) was his grandson.
 
-He was elected Fellow of the Royal Society in 1851, aged twenty-five, and awarded its Royal Medal in 1852. He left active naval service in 1854 and was appointed lecturer in natural history at the Royal School of Mines and paleontologist to the Geological Survey of Great Britain — posts he held for over three decades. He was President of the Royal Society 1883–85 and a member of eight royal commissions on education, fisheries, and public health. He was made a Privy Counsellor in 1892. He died on 29 June 1895 in Eastbourne.
+---
 
-## Comparative anatomy and paleontology
+## Evolution
 
-Huxley was a working scientist before he was a public intellectual. His [*Rattlesnake* research](#huxley-1859) established the two-layered body plan of medusae and positioned tunicates — sea squirts — as structural relatives of vertebrates, the latter through the observation that the ascidian larva has a tail muscle structurally like a tadpole's. By comparing the tissue layers of adult jellyfish with the germ layers of vertebrate embryos, he drew a structural connection between ontogeny and phylogeny that [Ernst Haeckel](https://en.wikipedia.org/wiki/Ernst_Haeckel) later elaborated.
+**The defence of Darwin.** Huxley [reviewed](#huxley-1859b) *On the Origin of Species* in *The Times* in 1859 and became the best-known defender of [Charles Darwin](/positioning/persons/d/darwin/)'s theory. In Oxford in 1860 he answered Bishop Samuel Wilberforce, who had made fun of it. He said there, as he told a friend in September, that he would rather have an ape for a grandfather than a gifted man who brings ridicule into a grave scientific discussion ([letter](#huxley-1860b)). There is no word-for-word record, and the reports of the time differ. The best-known version of the story is decades younger.
 
-He produced over twenty memoirs on fossil anatomy. Two lines are particularly notable: the argument from *Archaeopteryx* and *Compsognathus* (1867–68) that birds descend from small carnivorous dinosaurs — a thesis dormant for a century, now mainstream — and work on crossopterygian fishes as ancestors of amphibians.
+**Man's place in nature.** In the build of the body humans differ less from the gorilla than the gorilla does from the lower apes, Huxley showed in [*Man's Place in Nature*](#huxley-1863) (1863). If species come about by natural causes, he concluded, then so did we. The anatomist Richard Owen had said that certain parts of the brain are found in humans alone. Huxley showed that apes have them too.
 
-## Defence of Darwinian evolution
+**Doubts about natural selection.** Huxley did not doubt that species descend from one another. But that natural selection brings them about was for him a hypothesis, though the only one worth anything. No breeder had yet made two varieties that are infertile with each other, as species often are ([1860a](#huxley-1860)). He also thought that nature sometimes makes small jumps, and wrote to Darwin that by denying this Darwin had taken on "an unnecessary difficulty" ([1859c](#huxley-1859c)).
 
-Huxley [reviewed](#huxley-1859b) *On the Origin of Species* in *The Times* in December 1859 and became [Darwin](/positioning/persons/d/darwin/)'s most visible public champion: lectures, popular essays, Working Men's College addresses, school board work. He had been a critic of earlier transmutation theories ([Lamarck](/positioning/persons/l/lamarck/), Robert Chambers's *Vestiges*) on the grounds of insufficient evidence and residual progressionism.
+**Birds and dinosaurs.** From 1868 on Huxley argued that birds are related to the dinosaurs. The early bird *Archaeopteryx* resembles small dinosaurs such as *Compsognathus*. Others had suggested this shortly before him. That birds descend from dinosaurs is generally accepted today.
 
-His support for Darwin was not uncritical. He doubted gradualism — [writing to Darwin](#huxley-1859c) before *Origin* was published, "You have loaded yourself with an unnecessary difficulty in adopting *Natura non facit saltum* so unreservedly" — and was uncommitted on natural selection itself, since it had not been demonstrated experimentally. He took on the public role that Darwin, reclusive at Down House, could not. He was later known as "Darwin's bulldog" — an epithet that appears to be his own coinage but became standard only after his death.
+**The word *evolution*.** In an article of [1878](#huxley-1878) Huxley set apart two senses. In the older one, *evolution* is the unfolding of a germ in which everything is already there. In the newer one it is the series of steps by which a living being, or the living world as a whole, has come to be what it is. More is told under [the word](/positioning/subjects/e/evolution/the-word/).
 
-The 1860 exchange with Bishop Samuel Wilberforce at the British Association meeting in Oxford (30 June 1860) is the famous public moment. No verbatim transcript exists. The familiar exchange — Wilberforce asking whether Huxley was descended from an ape on his grandfather's or grandmother's side, and Huxley's riposte — comes from accounts written years later. Huxley's own retelling in a letter is less dramatic than the popular version: *"If then, said I, the question is put to me would I rather have a miserable ape for a grandfather or a man highly endowed by nature and possessed of great means of influence & yet who employs these faculties & that influence for the mere purpose of introducing ridicule into a grave scientific discussion, I unhesitatingly affirm my preference for the ape."* Contemporary accounts disagreed on who had the better of it. The narrative of decisive triumph was consolidated later; Wilberforce and Huxley subsequently worked together on the Zoological Society's council.
+**The Wallace Line** divides the animals of Asia from those of Australia. [Alfred Russel Wallace](/positioning/persons/w/wallace/) had found it, and Huxley gave it its name in 1868. He drew it further to the west in one part, with the Philippines on the Australian side.
 
-Huxley arranged Darwin's burial at Westminster Abbey in 1882.
+**Slow change and upheaval.** In geology one school held that the Earth changes slowly and evenly, and another that it changes by great upheavals. For Huxley the two go together, as a clock runs evenly and also strikes ([1869](#huxley-1869)). In the same address he answered the physicist William Thomson, later Lord Kelvin, that a limit to the age of the Earth need not overturn geology. Both disputes are told under [Charles Lyell](/positioning/persons/l/lyell/).
 
-## *Evidence as to Man's Place in Nature* (1863)
+---
 
-[The book](#huxley-1863) was the first substantial scientific argument that humans are anatomically continuous with the apes. Darwin had avoided the question in *Origin*; Huxley took it up directly. The central claim — that human and ape brains do not differ in the structural features [Richard Owen](https://en.wikipedia.org/wiki/Richard_Owen) had asserted — was prosecuted in a long, public dispute with Owen across 1861–63. The book also discussed Neanderthal fossils, then newly recognised.
+## Life and mind
 
-## Agnosticism
+**Protoplasm.** All living things consist of one kind of matter, *protoplasm*, Huxley argued in ["On the physical basis of life"](#huxley-1868) (1868). Life, he held, is a property of this matter, just as water has its own properties, and no special force has to be added. All the same he did not call himself a materialist, since for him we do not know what matter is in the end.
 
-Huxley coined the term *agnostic* at a meeting of the Metaphysical Society in London in 1869, [framing it](#huxley-1889a) as the antithesis of *gnostic*: *"So I took thought, and invented what I conceived to be the appropriate title of 'agnostic.' It came into my head as suggestively antithetic to the 'gnostic' of Church history, who professed to know so much about the very things of which I was ignorant."*
+**Animals as automata.** Consciousness comes about through the work of the brain, but does nothing in it, Huxley held ([1874](#huxley-1874)). It is like the whistle of a steam engine, which does not help to drive the engine. Humans too are for him "conscious automata". The view is now called *epiphenomenalism*. Huxley himself does not seem to have used the word.
 
-The developed position came in the essays ["Agnosticism"](#huxley-1889a) and ["Agnosticism and Christianity"](#huxley-1889b) (both 1889). His formulation, in ["Agnosticism"](#huxley-1889a): *"Agnosticism is not a creed, but a method… Positively the principle may be expressed: In matters of the intellect, follow your reason as far as it will take you, without regard to any other consideration. And negatively: In matters of the intellect do not pretend that conclusions are certain which are not demonstrated or demonstrable."*
+---
 
-Agnosticism as Huxley framed it is a method, not a creed — a principle of intellectual conduct rather than a doctrinal position. He explicitly distinguished it from atheism: agnosticism does not assert God's nonexistence, only that the question is not currently answerable on evidence. The philosophical precursors he recognised were [Hume](/positioning/persons/h/hume/) and [Kant](/positioning/persons/k/kant/); he wrote a book-length study, [*Hume*](#huxley-1879) (1879), in the English Men of Letters series. The agnosticism essays and the Hume study are reprinted in his [*Collected Essays*](#huxley-1893b) (1893–94).
+## Belief and ethics
 
-## Scientific education
+**Agnosticism.** Huxley made the word *agnostic* in 1869, as the opposite of the *gnostic* of church history, "who professed to know so much about the very things of which I was ignorant" ([1889](#huxley-1889a)). "Agnosticism, in fact, is not a creed, but a method": one should not call certain what has not been shown or cannot be shown. Today the word mostly means that one neither believes in God nor denies that there is one.
 
-Huxley campaigned to establish science as a publicly taught and publicly funded discipline in Britain. He helped found the Imperial College lineage (Royal School of Mines, Normal School of Science, Royal College of Science). His [*Lessons in Elementary Physiology*](#huxley-1866) (1866) and [*Physiography*](#huxley-1877) (1877) were widely used textbooks; the latter sold over 100,000 copies.
+**Evolution and Ethics.** The good that people do works against the struggle for existence, Huxley held in [*Evolution and Ethics*](#huxley-1893) (1893). It is directed not so much to the survival of the fittest as to "the fitting of as many as possible to survive". An introduction of 1894 compares society with a garden, which grows wild again if nobody tends it. Though ethics works against nature, he grants that we, and our ethics too, are part of it. Yan Fu translated the book into Chinese in 1898. More is told under [social Darwinism](/positioning/subjects/d/darwinism/social-darwinism/).
 
-The X Club (1864–93), an informal dining society of nine evolution-sympathetic scientists including [John Tyndall](https://en.wikipedia.org/wiki/John_Tyndall), [Joseph Hooker](https://en.wikipedia.org/wiki/Joseph_Dalton_Hooker), Herbert Spencer, and [John Lubbock](https://en.wikipedia.org/wiki/John_Lubbock,_1st_Baron_Avebury), was an instrument of the same campaign to break the hold of Oxbridge classics and clerical natural theology on British scientific institutions.
+**The struggle for existence in human society.** For the moralist, Huxley wrote in [1888](#huxley-1888), the world of animals is "on about the same level as a gladiator's show". The first people lived no better, he held: outside the family there was a war of each against all. Society, for him, came about by setting limits to the struggle.
 
-## *Evolution and Ethics* (1893)
+---
 
-[The Romanes Lecture](#huxley-1893), delivered at Oxford on 18 May 1893. The argument: ethical conduct is not derivable from the evolutionary process. *"Ethical nature, while born of cosmic nature, is necessarily at enmity with its parent."* ([Preface](#huxley-1893), 1894). [Spencer](/positioning/persons/s/spencer/), who grounded morality in the workings of evolution, is not named, but the lecture was read as aimed at him, and he replied to it. Huxley insisted that the cosmic process of struggle and the ethical process of cooperation pull in opposite directions, and that human moral progress consists precisely in setting itself against the natural process from which it arose. The lecture was widely influential, particularly in China through Yan Fu's 1898 translation, which transformed the reception of [Darwinism](/positioning/subjects/d/darwinism/) there.
+## Criticism
+
+**Ethics has itself evolved**, objected [Herbert Spencer](/positioning/persons/s/spencer/) ([1897](#spencer-1897)). How then can it work against evolution?
+
+**Animals and early people help one another**, objected [Pyotr Kropotkin](/positioning/persons/k/kropotkin/), and he gathered cases of such help in [*Mutual Aid*](#kropotkin-1902) (1902).
 
 ---
 
 ## References
 
-- <span id="huxley-1859"></span>**Huxley, Thomas Henry** (1859). [*The Oceanic Hydrozoa: A Description of the Calycophoridae and Physophoridae Observed during the Voyage of H.M.S. "Rattlesnake," in the Years 1846–1850*](https://archive.org/details/oceanichydrozoad00huxl). London: Ray Society.
-- <span id="huxley-1859b"></span>**Huxley, Thomas Henry** (1859). Darwin on the origin of species. *The Times*, 26 December 1859 (unsigned). Collected as "The Darwinian hypothesis", in *Collected Essays*, vol. 2: *Darwiniana*. London: Macmillan, 1893.
-- <span id="huxley-1859c"></span>**Huxley, Thomas Henry** (1859). [Letter to Charles Darwin, 23 November 1859](https://www.darwinproject.ac.uk/view/letters/DCP-LETT-2544). Darwin Correspondence Project, letter no. 2544.
-- <span id="huxley-1863"></span>**Huxley, Thomas Henry** (1863). [*Evidence as to Man's Place in Nature*](https://www.gutenberg.org/ebooks/2931). London: Williams and Norgate.
-- <span id="huxley-1866"></span>**Huxley, Thomas Henry** (1866). *Lessons in Elementary Physiology*. London: Macmillan.
-- <span id="huxley-1877"></span>**Huxley, Thomas Henry** (1877). *Physiography: An Introduction to the Study of Nature*. London: Macmillan.
-- <span id="huxley-1879"></span>**Huxley, Thomas Henry** (1879). [*Hume*](https://www.gutenberg.org/ebooks/18819). English Men of Letters. London: Macmillan.
+- <span id="huxley-1859b"></span>**Huxley, Thomas Henry** (1859b). Darwin on the origin of species. *The Times*, 26 December 1859 (unsigned). Collected as "The Darwinian hypothesis", in *Collected Essays*, vol. 2: *Darwiniana*. London: Macmillan, 1893.
+- <span id="huxley-1859c"></span>**Huxley, Thomas Henry** (1859c). [Letter to Charles Darwin, 23 November 1859](https://www.darwinproject.ac.uk/view/letters/DCP-LETT-2544). Darwin Correspondence Project, letter no. 2544.
+- <span id="huxley-1860"></span>**Huxley, Thomas Henry** (1860a). [The origin of species](https://mathcs.clarku.edu/huxley/CE2/OrS.html). In *Collected Essays*, vol. 2.
+- <span id="huxley-1860b"></span>**Huxley, Thomas Henry** (1860b). [Letter to Frederick Dyster, 9 September](https://mathcs.clarku.edu/huxley/letters/60.html).
+- <span id="huxley-1863"></span>**Huxley, Thomas Henry** (1863). [*Evidence as to Man's Place in Nature*](https://mathcs.clarku.edu/huxley/CE7/index.html). London: Williams and Norgate. In *Collected Essays*, vol. 7.
+- <span id="huxley-1868"></span>**Huxley, Thomas Henry** (1868). [On the physical basis of life](https://mathcs.clarku.edu/huxley/CE1/PhysB.html). In *Collected Essays*, vol. 1.
+- <span id="huxley-1869"></span>**Huxley, Thomas Henry** (1869). [Geological reform](https://mathcs.clarku.edu/huxley/CE8/GeoR.html). Presidential address, Geological Society of London.
+- <span id="huxley-1874"></span>**Huxley, Thomas Henry** (1874). [On the hypothesis that animals are automata, and its history](https://mathcs.clarku.edu/huxley/CE1/AnAuto.html). In *Collected Essays*, vol. 1.
+- <span id="huxley-1878"></span>**Huxley, Thomas Henry** (1878). [Evolution in biology](https://darwin-online.org.uk/converted/Ancillary/1878_Huxley_Evolution_in_biology_EB_A4672.html). In "Evolution", *Encyclopaedia Britannica*, 9th edition, vol. 8.
+- <span id="huxley-1888"></span>**Huxley, Thomas Henry** (1888). The struggle for existence: a programme. *The Nineteenth Century* 23, February 1888. Reprinted in [*The Popular Science Monthly* 32, April 1888](https://en.wikisource.org/wiki/Popular_Science_Monthly/Volume_32/April_1888/The_Struggle_for_Existence:_A_Programme); later collected as "The struggle for existence in human society".
 - <span id="huxley-1889a"></span>**Huxley, Thomas Henry** (1889). Agnosticism. *The Nineteenth Century* 25: 169–194. Quoted from [*Collected Essays*, vol. 5: *Science and Christian Tradition*](https://www.gutenberg.org/ebooks/15905). London: Macmillan, 1894.
-- <span id="huxley-1889b"></span>**Huxley, Thomas Henry** (1889). Agnosticism and Christianity. *The Nineteenth Century* 25: 937–964. Collected in *Collected Essays*, vol. 5: *Science and Christian Tradition*. London: Macmillan, 1894.
 - <span id="huxley-1893"></span>**Huxley, Thomas Henry** (1893). *Evolution and Ethics*. The Romanes Lecture. London: Macmillan. Quoted from [*Evolution and Ethics and Other Essays*](https://www.gutenberg.org/ebooks/2940), *Collected Essays*, vol. 9 (with the Prolegomena and a Preface). London: Macmillan, 1894.
-- <span id="huxley-1893b"></span>**Huxley, Thomas Henry** (1893–94). *Collected Essays*, 9 vols. London: Macmillan.
-
----
-
-See also: [Philosophy of science](/positioning/subjects/p/philosophy-of-science/) · [Mutualism](/positioning/subjects/m/mutualism/) · [The Word](/positioning/subjects/e/evolution/the-word/) · [Social Darwinism](/positioning/subjects/d/darwinism/social-darwinism/)
+- <span id="kropotkin-1902"></span>**[Kropotkin, Peter](/positioning/persons/k/kropotkin/)** (1902). [*Mutual Aid: A Factor of Evolution*](https://archive.org/details/mutualaidfactoro1902krop). London: William Heinemann.
+- <span id="spencer-1897"></span>**[Spencer, Herbert](/positioning/persons/s/spencer/)** (1897). [*Various Fragments*](https://archive.org/details/cu31924029047657). London: Williams and Norgate. The scan is of the New York edition of 1910.

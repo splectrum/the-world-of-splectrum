@@ -1,61 +1,69 @@
 ---
 layout: default
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 title: "Josiah Willard Gibbs (1839–1903)"
-description: "American physicist and mathematician: statistical mechanics, chemical thermodynamics, Gibbs free energy, phase diagrams, and physical chemistry."
-summary: 'A mathematical physicist at Yale. "On the Equilibrium of Heterogeneous Substances" (1876–78) founded chemical thermodynamics, with chemical potential, Gibbs free energy and the phase rule; *Elementary Principles in Statistical Mechanics* (1902) gave statistical mechanics its ensembles.'
+description: "J. Willard Gibbs: chemical potential, free energy and the phase rule, the ensembles of statistical mechanics, the Gibbs entropy, and vector analysis."
+summary: 'J. Willard Gibbs was the American physicist who worked out when a mixture of substances is at rest and when it changes. From this come the *chemical potential*, what is now called *Gibbs free energy*, and the *phase rule*. He also gave *statistical mechanics*, which explains heat by the motion of very many particles, its general form. One imagines a great number of systems of the same kind, each in another state (an *ensemble*), and asks how probable each state is. *Entropy* is then calculated from these probabilities. The dot and the cross of vector algebra are his as well.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Gibbs
 
 # Josiah Willard Gibbs (1839–1903)
 
-Josiah Willard Gibbs, the mathematical physicist of statistical mechanics and chemical [thermodynamics](/positioning/subjects/t/thermodynamics/), was born on 11 February 1839 in New Haven, Connecticut. His father Josiah Willard Gibbs Sr. was a professor of sacred literature at Yale — a linguist notable for his role in the [Amistad](https://en.wikipedia.org/wiki/La_Amistad) case, where he helped identify the captives' language. The younger Gibbs spent his entire life in New Haven. He was an undergraduate at Yale (BA, 1858) and took his PhD at Yale (1863) — one of the first PhDs in engineering awarded in the United States, with a thesis on the design of gears.
+{% include person-summary.html %}
 
-He spent three years of study in Europe (1866–69): Paris, Berlin, Heidelberg. He attended lectures by the leading mathematicians and physicists of the era, including [Kirchhoff](https://en.wikipedia.org/wiki/Gustav_Kirchhoff) and [Helmholtz](https://en.wikipedia.org/wiki/Hermann_von_Helmholtz). He returned to New Haven and was appointed professor of mathematical physics at Yale (1871) — a position he held, unpaid for the first nine years, for the rest of his life. He never married. He lived with his sister's family in the house where he grew up. He published slowly, in the *Transactions of the Connecticut Academy of Arts and Sciences* — a journal of minimal circulation — and made little effort to promote his work. His vector formalism, from lecture notes circulated privately from 1881, replaced Hamilton's quaternions in physics. [Oliver Heaviside](#heaviside-1893), who had used his own vector algebra in his papers from 1883, received a copy in 1888 and found in it "essentially the same vectorial algebra and analysis to which I had been led" (*Electromagnetic Theory*, vol. 3, 1912, p. 136); Gibbs, in [Bruce Hunt](#hunt-2012)'s account, "had followed a similar path a few years earlier, though he did not publish an account of his vector system until after Heaviside", and "it was Gibbs who introduced 'dot' and 'cross'". [Edwin Bidwell Wilson](#wilson-1901)'s textbook *Vector Analysis* (1901) was founded on his lectures.
+[Gibbs](https://en.wikipedia.org/wiki/Josiah_Willard_Gibbs) was born in New Haven, Connecticut, in 1839. He took his doctorate at Yale in 1863 with a thesis on the teeth of gear wheels, and from 1866 to 1869 he studied in Paris, Berlin and Heidelberg. From 1871 he was professor of mathematical physics at Yale, for the first years without pay. In 1901 he received the Copley Medal of the Royal Society. He died in New Haven in 1903.
 
-[Maxwell](/positioning/persons/m/maxwell/) was among the first to recognise Gibbs's importance; he constructed a plaster model of Gibbs's thermodynamic surface and sent a cast to Gibbs. [Wilhelm Ostwald](#gibbs-1876) translated ["On the Equilibrium of Heterogeneous Substances"](#gibbs-1876) into German (1892), making it accessible to the European scientific community. The recognition that followed was primarily European. Gibbs was elected to the Royal Society (1897) and received the Copley Medal (1901), but remained largely unknown to the American public. He died on 28 April 1903 in New Haven.
+---
+
+## Thermodynamics
+
+**The equilibrium of heterogeneous substances** is the state in which a mixture of substances, solid, liquid or gas, no longer changes. Gibbs derived the conditions for it from the two laws of thermodynamics ([1876–78](#gibbs-1876)). In this way he brought chemistry under the theory of heat, and his work, wrote his editor H. A. Bumstead, "founded a new department of chemical science" ([1906](#gibbs-1906), vol. I).
+
+**Chemical potential** is the amount by which the energy of a body grows for each unit of a substance that is added to it, while its entropy and its volume stay the same. When a mixture is at rest, the potential of each substance is the same in all parts where the substance is found. Gibbs himself wrote only *potential* ([1906](#gibbs-1906), vol. I).
+
+**Gibbs free energy** is the energy of a body, less its temperature times its entropy, plus its pressure times its volume. At constant temperature and pressure, a change can go by itself only if this quantity falls. It therefore tells the chemist whether a reaction can go by itself. The name is later; Gibbs used the letter ζ. More is told under [the working subject](/positioning/subjects/t/thermodynamics/the-working-subject/).
+
+**The phase rule** says how many quantities, such as temperature and pressure, one can still choose freely when substances in several states are in equilibrium. The number is that of the *components*, the substances that can vary independently of one another, less that of the *phases* (solid, liquid, gas and so on), plus two. Water is one component. If ice, water and vapour are there together, nothing is left to choose, so the three meet at only one temperature and one pressure.
+
+**The thermodynamic surface.** Gibbs showed in 1873 that the volume, the entropy and the energy of a substance can be drawn together as one surface, from which its states can be read. [James Clerk Maxwell](/positioning/persons/m/maxwell/) made a plaster model of it.
+
+**The Gibbs paradox.** If two different gases mix, entropy grows, and by the same amount however alike the two gases are. If the two are the same gas, it does not grow at all. Gibbs pointed out this jump ([1906](#gibbs-1906), vol. I); the name is later. How it is to be understood is discussed to this day ([Roman Frigg and Charlotte Werndl](#frigg-2023)).
 
 ---
 
 ## Statistical mechanics
 
-[*Elementary Principles in Statistical Mechanics*](#gibbs-1902) (1902) — Gibbs's last major work — developed statistical mechanics in a form that is both more abstract and more general than [Boltzmann](/positioning/persons/b/boltzmann/)'s. Its preface names Clausius, Maxwell and Boltzmann as the principal founders of the field, and says that the explicit study of a great number of systems and their distribution in phase "is perhaps first found in Boltzmann's paper" of 1871.
+**An ensemble** is a great number of imagined bodies of the same kind, each in another state. Nobody can know the state of every particle in one body. One therefore asks how the bodies of the ensemble are spread over the possible states. Gibbs made this the basis of statistical mechanics in his [*Elementary Principles in Statistical Mechanics*](#gibbs-1902) (1902). In the preface he names Rudolf Clausius, Maxwell and [Ludwig Boltzmann](/positioning/persons/b/boltzmann/) as the founders of the field, and says that the thought of many bodies at once is perhaps first found in Boltzmann.
 
-**Ensembles.** Gibbs defined a statistical ensemble: not a single system but a collection of copies of the system, each in a different possible state, distributed according to a probability law. The thermodynamic properties of the system are averages over the ensemble. The approach is powerful because it does not require tracking individual particles — it works with the probability distribution over states, which can be specified even when the detailed dynamics are unknown.
+- In the **microcanonical** ensemble all the systems have the same energy.
+- In the **canonical** ensemble the energy varies, and a state is the less probable the higher its energy. It describes a body that is kept at one temperature.
+- In the **grand** ensemble the number of particles varies too.
 
-**The canonical ensemble** — the centrepiece. A system in thermal contact with a heat bath at temperature T has a probability of being in any particular state proportional to e^(−E/k_BT), where E is the energy of the state. This is the Boltzmann distribution , and from it all of classical thermodynamics can be recovered: temperature, [entropy](/positioning/subjects/e/entropy/), free energy, specific heat, and the conditions for equilibrium.
+For bodies with very many particles the microcanonical and the canonical ensemble give nearly the same results.
 
-**The microcanonical and grand canonical ensembles.** Gibbs developed three ensemble types: the microcanonical (isolated system, fixed energy), the canonical (system in contact with a heat bath, fixed temperature), and the grand canonical (system exchanging both energy and particles with a reservoir). The three ensembles give equivalent results for large systems (the thermodynamic limit), but each is mathematically convenient for different problems.
+**The Gibbs entropy** is calculated from the probabilities of the states: one takes the average of their logarithms and reverses the sign. It is now written −*k* Σ *p* log *p*, where *p* is the probability of a state and *k* is Boltzmann's constant. The formula turned up again with [Claude Shannon](/positioning/persons/s/shannon/), as a measure of information. How it stands to Boltzmann's entropy is told under [what entropy is](/positioning/subjects/t/thermodynamics/what-entropy-is/).
 
-The ensemble framework does not depend on specific models of molecular interaction; it extends naturally to quantum systems (Gibbs's formalism was adopted almost unchanged when quantum statistical mechanics was developed in the 1920s); and it provides a direct connection between microscopic states and macroscopic thermodynamics through the partition function — the mathematical object from which all thermodynamic quantities can be derived. It applies to any physical system, not just gases. How the two frameworks stand to each other — Gibbs's predominant in practice, Boltzmann's in foundational accounts, on the *Stanford Encyclopedia*'s description — is told under [*What entropy is*](/positioning/subjects/t/thermodynamics/what-entropy-is/).
+**Why entropy grows.** If one follows the motion exactly, the Gibbs entropy always stays the same. Yet entropy does grow in nature. On Gibbs's account it can grow if one looks less closely. He compared this with a colour that is stirred into a liquid. Seen closely enough, there are still ribbons of colour and ribbons without. But every small part that one can look at has become evenly coloured. To look only at such small parts is now called *coarse-graining* ([Frigg and Werndl](#frigg-2023)). Whether this is enough is disputed, as is told under [the laws and the reduction](/positioning/subjects/t/thermodynamics/the-laws-and-the-reduction/).
 
-Gibbs's statistical mechanics is a theory of equilibrium — it describes systems that have reached thermal equilibrium and whose macroscopic properties are stable. Boltzmann's H-theorem and transport equation address the approach to equilibrium for gases. Non-equilibrium statistical mechanics was developed by [Onsager](https://en.wikipedia.org/wiki/Lars_Onsager), [Prigogine](/positioning/persons/p/prigogine/), and others in the twentieth century.
-
-During the energeticists' opposition to atomism, Gibbs's abstract framework was sometimes invoked as evidence that the atomic hypothesis was unnecessary (a conclusion Gibbs himself did not draw).
+**No hypotheses about matter.** Gibbs rested statistical mechanics on what holds for any mechanical system, and not on assumptions about the build of matter. Whoever rests on these "is building on an insecure foundation", Gibbs wrote in the preface of [1902](#gibbs-1902). For a gas of two atoms, for example, the theory of his time did not give the specific heat that was measured.
 
 ---
 
-## Chemical thermodynamics
+## Mathematics
 
-["On the Equilibrium of Heterogeneous Substances"](#gibbs-1876) (1876–78), published in two parts in the *Transactions of the Connecticut Academy*, is a 300-page monograph that founded modern chemical thermodynamics. It introduced the concepts of chemical potential, Gibbs free energy, phase diagrams, and the phase rule, and provided the theoretical foundation for physical chemistry, chemical engineering, and materials science.
-
-**Chemical potential.** Gibbs introduced the concept: the energy cost of adding one particle (or one mole) of a substance to a system at constant temperature and pressure. Chemical equilibrium is reached when the chemical potentials of each species are equal across all phases and all regions — a condition that determines which reactions proceed and which do not.
-
-**Gibbs free energy** (G = H − TS, where H is enthalpy, T is temperature, S is entropy). A reaction proceeds spontaneously if it reduces the Gibbs free energy of the system. The concept is the working tool of chemical thermodynamics: it determines whether a reaction is thermodynamically favourable, and it governs the equilibrium composition of chemical systems.
-
-**The phase rule** (F = C − P + 2, where F is the number of degrees of freedom, C the number of chemical components, and P the number of phases). The rule specifies how many independent variables (temperature, pressure, composition) can be varied without changing the number of phases present. It is one of the most-used results in physical chemistry and materials science.
+**Vector analysis** calculates with quantities that have a size and a direction, such as forces. Gibbs set it out in notes for his students, which he had printed in 1881 and 1884, to take the place of the *quaternions* of William Rowan Hamilton. The signs · and × for the two products of vectors are his. [Edwin Wilson](#wilson-1901) made a textbook from his lectures (1901). [Oliver Heaviside](/positioning/persons/h/heaviside/) had come to nearly the same vector algebra by himself.
 
 ---
 
 ## References
 
+- <span id="frigg-2023"></span>**[Frigg, Roman](https://en.wikipedia.org/wiki/Roman_Frigg)** and [Charlotte Werndl](https://en.wikipedia.org/wiki/Charlotte_Werndl) (2023). [Philosophy of statistical mechanics](https://plato.stanford.edu/entries/statphys-statmech/). *Stanford Encyclopedia of Philosophy* (first published 10 January 2023).
 - <span id="gibbs-1876"></span>**Gibbs, J. Willard** (1876–78). On the equilibrium of heterogeneous substances. [*Transactions of the Connecticut Academy of Arts and Sciences* 3](https://archive.org/details/11368713bsb): 108–248 and 343–524. German: *Thermodynamische Studien*, tr. [Wilhelm Ostwald](https://en.wikipedia.org/wiki/Wilhelm_Ostwald). Leipzig: Wilhelm Engelmann, 1892.
 - <span id="gibbs-1902"></span>**Gibbs, J. Willard** (1902). [*Elementary Principles in Statistical Mechanics, Developed with Especial Reference to the Rational Foundation of Thermodynamics*](https://archive.org/details/elementaryprinc00gibbgoog). New York: Charles Scribner's Sons.
-- <span id="heaviside-1893"></span>**[Heaviside, Oliver](/positioning/persons/h/heaviside/)** (1893–1912). *Electromagnetic Theory*, 3 vols ([vol. 1](https://archive.org/details/electromagnetict01heavrich), 1893; [vol. 2](https://archive.org/details/electromagnetict02heavrich), 1899; [vol. 3](https://archive.org/details/electromagnetict03heavuoft), 1912). London: "The Electrician" Printing and Publishing Company.
-- <span id="hunt-2012"></span>**Hunt, Bruce J.** (2012). [Oliver Heaviside: a first-rate oddity](https://doi.org/10.1063/PT.3.1788). *Physics Today* 65(11): 48–54.
+- <span id="gibbs-1906"></span>**Gibbs, J. Willard** (1906). *The Scientific Papers*, ed. H. A. Bumstead and R. G. Van Name, 2 vols: [vol. I, *Thermodynamics*](https://archive.org/details/scientificpapers01gibbuoft); [vol. II](https://archive.org/details/scientificpapers02gibbuoft). London: Longmans, Green.
 - <span id="wilson-1901"></span>**[Wilson, Edwin Bidwell](https://en.wikipedia.org/wiki/Edwin_Bidwell_Wilson)** (1901). [*Vector Analysis: A Text-Book for the Use of Students of Mathematics and Physics, Founded upon the Lectures of J. Willard Gibbs*](https://archive.org/details/cu31924001246341). New York: Charles Scribner's Sons.
 
 ---
 
-See also: [The Working Subject](/positioning/subjects/t/thermodynamics/the-working-subject/)
+See also: [Thermodynamics](/positioning/subjects/t/thermodynamics/) · [Entropy](/positioning/subjects/e/entropy/)

@@ -86,5 +86,5 @@ summary: 'Herbert Spencer was the English philosopher who looked for one law of 
 - <span id="spencer-1884"></span>**Spencer, Herbert** (1884). [*The Man Versus the State*](https://archive.org/details/manversusstate00spen_0). London: Williams and Norgate.
 - <span id="spencer-1891"></span>**Spencer, Herbert** (1891). *Essays: Scientific, Political, and Speculative*, [vol. 1](https://www.gutenberg.org/ebooks/29869) and [vol. 3](https://www.gutenberg.org/ebooks/54076). London: Williams and Norgate.
 - <span id="spencer-1893"></span>**Spencer, Herbert** (1893). [*The Inadequacy of "Natural Selection"*](https://archive.org/details/b28110043). London: Williams and Norgate. Reprinted from *The Contemporary Review*.
-- <span id="spencer-1897"></span>**Spencer, Herbert** (1897). [*Various Fragments*](https://archive.org/details/cu31924029047657). London: Williams and Norgate.
+- <span id="spencer-1897"></span>**Spencer, Herbert** (1897). [*Various Fragments*](https://archive.org/details/cu31924029047657). London: Williams and Norgate. The scan is of the New York edition of 1910.
 - <span id="weinstein-2026"></span>**Weinstein, David** (2026). [Herbert Spencer](https://plato.stanford.edu/entries/spencer/). *Stanford Encyclopedia of Philosophy* (first published 15 December 2002; substantive revision 5 November 2026).

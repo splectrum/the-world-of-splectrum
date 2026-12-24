@@ -1,54 +1,52 @@
 ---
 layout: default
-lastmod: 2026-05-26
+lastmod: 2026-12-24
 title: "W. D. Hamilton (1936–2000)"
-description: "British evolutionary biologist: inclusive fitness, Hamilton's rule, the genetical evolution of social behaviour, sex and parasites, and sex ratios."
-summary: 'An evolutionary biologist whose 1964 papers on the genetical evolution of social behaviour set out inclusive fitness and Hamilton''s rule, from which kin selection follows. He later argued that sex is maintained by host–parasite coevolution, the Red Queen hypothesis.'
+description: "W. D. Hamilton, evolutionary biologist: inclusive fitness, Hamilton's rule, kin selection, social insects, sex ratios, and sex against parasites."
+summary: 'W. D. Hamilton was the English biologist who asked how animals can come to help others at a cost to themselves. A gene for helping can spread, he argued, if it helps relatives, since they are likely to carry it too. What counts for him is therefore not only an animal''s own young but also its effect on the young of its relatives (*inclusive fitness*). *Hamilton''s rule* says when the help pays. He also studied when mothers should have more daughters than sons, how cooperation can begin without kinship, and whether sex exists because it protects against parasites.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Hamilton
 
 # W. D. Hamilton (1936–2000)
 
-W. D. Hamilton, the evolutionary biologist of inclusive fitness and Hamilton's rule, was born on 1 August 1936 in Cairo, Egypt (British family; his father was an engineer). He grew up in Kent, England, with a childhood fascination with natural history — insects, especially. He took a BA in genetics from Cambridge (1960), though he found the Cambridge genetics department unsympathetic to the theoretical work he wanted to do, and a PhD from University College London (1968) — the thesis was essentially the 1964 papers, which had been rejected and delayed by multiple journals and supervisors before publication. [John Maynard Smith](/positioning/persons/m/maynard-smith/), a referee, advised dividing the work into two papers, and later said that Hamilton blamed him for the delay.
+{% include person-summary.html %}
 
-The early career was marked by isolation. Hamilton developed inclusive fitness theory largely alone, without institutional support or a sympathetic supervisor. The work was initially ignored or misunderstood; recognition came slowly, primarily through others ([Wilson](/positioning/persons/w/wilson/), [Dawkins](/positioning/persons/d/dawkins/), [Trivers](/positioning/persons/t/trivers/)) who built on his foundations.
-
-He was lecturer at Imperial College London (1964–77), professor of evolutionary biology at the University of Michigan (1978–84), and Royal Society Research Professor at the University of Oxford (1984–2000), based at the Department of Zoology. He became a Fellow of the Royal Society (1980) and received the Crafoord Prize (1993) and the Kyoto Prize (1993).
-
-He died on 7 March 2000, aged sixty-three, from complications of malaria contracted during a field trip to the Congo. He had travelled to investigate the hypothesis that the origin of HIV was connected to contaminated oral polio vaccines — a controversial hypothesis he took seriously though it remained unproven.
+[Hamilton](https://en.wikipedia.org/wiki/W._D._Hamilton) was born in Cairo in 1936, to parents from New Zealand, and grew up in Kent. He studied in Cambridge and London, and worked on his theory of altruism in some isolation ([Abigail Lustig](#lustig-dsb)). He taught at Imperial College in London from 1964 and in Michigan from 1978, and was a research professor in Oxford from 1984. In 1993 he received the Crafoord Prize and the Kyoto Prize. He died in London in 2000, after falling ill on a journey to the Congo.
 
 ---
 
-## Inclusive fitness and Hamilton's rule
+## Helping others
 
-Hamilton's two papers ["The genetical evolution of social behaviour"](#hamilton-1964) (I and II, *Journal of Theoretical Biology*, 1964) founded the modern study of social evolution.
+**Inclusive fitness** counts not only an animal's own young but also its effect on the young of its relatives. Natural selection seems to favour the animal that leaves the most young of its own. How then can an animal come to help others at a cost to itself? One must count more than its own young, Hamilton answered ([1964](#hamilton-1964)). The closer the others are related to the animal, the more its effect on them counts. From the animal's own young one leaves out those that it owes to the help of others ([Jonathan Birch](#birch-2016)).
 
-The problem: how can natural selection favour a behaviour that reduces the actor's own reproductive success? [Darwin](/positioning/persons/d/darwin/) saw the difficulty with sterile insect castes and answered that selection may act on the family; [Fisher](/positioning/persons/f/fisher/) and [Haldane](/positioning/persons/h/haldane/) had gestured at the answer (legend has Haldane ready to jump into a river for two brothers or eight cousins), but neither had formalised it.
+**Hamilton's rule** says that a gene for helping can spread if the gain to the other (*B*), times their relatedness (*r*), is greater than the loss to the helper (*C*). It is now written *rB* > *C*. Full brothers and sisters share half of their genes, so an animal would give up its life for "more than two brothers, but not for less", he wrote in [1963](#hamilton-1963) (quoted by [Lustig](#lustig-dsb)).
 
-Hamilton's solution: an allele for altruism can spread if the benefit to recipients, weighted by their probability of carrying the same allele (which correlates with relatedness), exceeds the cost to the actor. The rule — rB > C — is exact under certain assumptions and gives a quantitative prediction for when altruism, spite, selfishness, and mutual benefit are each favoured by selection. The rule became the central principle of sociobiology and the gene's-eye view of evolution, taken up by Wilson, Dawkins, and Trivers as the keystone of their programmes.
+**Kin selection** is the spread of a trait because it helps relatives. The name was given by [John Maynard Smith](#maynard-smith-1964) in 1964. [Charles Darwin](/positioning/persons/d/darwin/), [Ronald Fisher](/positioning/persons/f/fisher/) and [J. B. S. Haldane](/positioning/persons/h/haldane/) had touched on the idea, and Hamilton gave it its general form.
 
-The implications were wide. Kin selection ([Maynard Smith](#maynard-smith-1964)'s term, 1964) — the preferential direction of altruism toward relatives — follows directly. The extraordinary social organisation of the Hymenoptera (ants, bees, wasps) is explained by their haplodiploid genetics, which makes sisters more closely related to each other (r = 0.75) than mothers are to daughters (r = 0.5), favouring worker sterility. Hamilton's haplodiploidy hypothesis has since been complicated — eusociality has evolved in diploid species too. Inclusive fitness theory has been challenged on mathematical grounds ([Nowak, Tarnita, and Wilson](#nowak-2010), 2010) and defended in a reply signed by 137 evolutionary biologists ([Abbot and others](#abbot-2011), 2011); the exchange is told under [Wilson](/positioning/persons/w/wilson/).
+**Social insects.** In ants, bees and wasps the males come from eggs that have not been fertilised. For this reason full sisters share three quarters of their genes, more than a mother shares with her daughters. This could explain, Hamilton argued, why workers rear their sisters and have no young themselves (*haplodiploidy hypothesis*). It holds only if the queen mates with a single male, and he saw himself that this is a difficulty. How much this explains is disputed today ([Samir Okasha](#okasha-2013)). Termites, for example, live in the same way without such males ([Lustig](#lustig-dsb)).
 
-With [Robert Axelrod](#axelrod-1981) (1981) he asked how cooperation can arise without kinship. If the same two are likely to meet again, answering like with like can hold, even among bacteria.
+**Beyond kin.** With the equation of [George Price](/positioning/persons/p/price/) ([1970](#price-1970)) Hamilton derived his rule anew ([1970](#hamilton-1970)). What matters, he now stressed, is not kinship itself but that those who are helped carry the same gene, for whatever reason. In 1975 he used the equation for selection among groups too, and held that kin selection and group selection mostly come to the same ([Okasha](#okasha-2013)). Whether they do is disputed, as is told under [David Sloan Wilson](/positioning/persons/w/wilson-ds/). The rule also allows for *spite*, which harms another at a cost to the one who does it.
 
----
-
-## Sex and parasites
-
-Hamilton's later major contribution: the theory that sexual reproduction is maintained by host-parasite coevolution. The problem: sex is costly (the twofold cost of males — a sexual population devotes half its reproductive effort to producing males, who do not themselves bear offspring). Why does sex persist when asexual reproduction would be more efficient?
-
-Hamilton proposed (from [1980](#hamilton-1980), and with [Robert Axelrod](#hamilton-1990) and [Reiko Tanese](#hamilton-1990) in 1990) that parasites impose frequency-dependent selection on hosts: common genotypes are disproportionately targeted by co-evolving parasites, giving rare genotypes an advantage. Sexual reproduction generates the genetic diversity that keeps host populations moving through genotype space, staying ahead of parasites. This is the Red Queen hypothesis in its most developed form — named after the Red Queen in [*Through the Looking-Glass*](#carroll-1871), who tells Alice that "it takes all the running you can do, to keep in the same place."
-
-The hypothesis is one of several competing explanations for the maintenance of sex (others include Muller's ratchet, the Fisher-Muller hypothesis, and the lottery model). Empirical support is mixed; the parasite (Red Queen) hypothesis remains influential and contested.
-
-With [Marlene Zuk](#hamilton-1982) (1982) he carried the same host–parasite cycles over to sexual selection: across North American passerine birds, striking display was associated with chronic blood parasites, which fits a model in which animals choose mates for heritable disease resistance by judging traits whose full expression depends on health and vigour. This is the Hamilton–Zuk hypothesis.
+**Cooperation without kinship.** Those who are not related can also come to help one another, Hamilton argued with [Robert Axelrod](#axelrod-1981) (1981). If the same two are likely to meet again, answering like with like can spread and last. More is told under [Axelrod](/positioning/persons/a/axelrod/).
 
 ---
 
-## Extraordinary sex ratios and selfish genetic elements
+## Conflict and sex
 
-Hamilton's work on [extraordinary sex ratios](#hamilton-1967) (1967) and later on selfish genetic elements anticipated the study of intragenomic conflict. He showed that sex ratios can be distorted by genetic elements that bias transmission in their own favour — at the expense of the organism's fitness. This work, alongside his broader commitment to the gene's-eye view, contributed to the recognition that the genome is not a harmonious parliament but a site of conflict between elements with different transmission interests.
+**Extraordinary sex ratios** are those that are far from one male to one female. In some small wasps brothers fertilise their own sisters, and then a mother has the most grandchildren if she has only a few sons ([1967](#hamilton-1967)). A ratio that no other can better Hamilton called an *unbeatable strategy*. This came close to what Maynard Smith and Price later called an *evolutionarily stable strategy*.
+
+**The selfish herd.** Animals that crowd together need not do so for the good of the herd. Each of them, Hamilton argued, puts others between itself and the enemy ([1971](#hamilton-1971)).
+
+**Sex and parasites.** Sexual reproduction exists because it protects the young against parasites, Hamilton argued ([1980](#hamilton-1980)). This is known as the *Red Queen hypothesis*, after the queen in Lewis Carroll who has to run to stay in the same place. That there is sex at all needs explaining, since a female that reproduced without males could have twice as many daughters. But parasites, he argued, evolve fast and adapt to the commonest hosts. Sex mixes the genes anew, so that the young are unlike the hosts that the parasites have adapted to. He tested the idea in a computer model with Axelrod and Reiko Tanese ([1990](#hamilton-1990)). Other explanations of sex have been proposed as well.
+
+**The Hamilton–Zuk hypothesis.** Bright feathers and lively song may show that a bird resists parasites well, Hamilton and [Marlene Zuk](#hamilton-1982) proposed (1982). A female who chooses such a male would then have healthier young.
+
+---
+
+## Criticism
+
+**Inclusive fitness is not needed**, objected [Martin Nowak, Corina Tarnita and Edward Wilson](#nowak-2010) (2010): ordinary natural selection explains the social insects more simply and better, and the theory has its limits. [Patrick Abbot and 136 others](#abbot-2011) (2011) defended it. The dispute is told under [Wilson](/positioning/persons/w/wilson/).
 
 ---
 
@@ -56,15 +54,21 @@ Hamilton's work on [extraordinary sex ratios](#hamilton-1967) (1967) and later o
 
 - <span id="abbot-2011"></span>**Abbot, Patrick** and 136 others (2011). [Inclusive fitness theory and eusociality](https://doi.org/10.1038/nature09831). *Nature* 471(7339): E1–E4.
 - <span id="axelrod-1981"></span>**[Axelrod, Robert](/positioning/persons/a/axelrod/)** and W. D. Hamilton (1981). [The evolution of cooperation](https://doi.org/10.1126/science.7466396). *Science* 211(4489): 1390–1396.
-- <span id="carroll-1871"></span>**[Carroll, Lewis](https://en.wikipedia.org/wiki/Lewis_Carroll)** (1871). [*Through the Looking-Glass, and What Alice Found There*](https://www.gutenberg.org/ebooks/12). London: Macmillan.
+- <span id="birch-2016"></span>**Birch, Jonathan** (2016). [Hamilton's two conceptions of social fitness](https://doi.org/10.1086/687869). *Philosophy of Science* 83(5): 848–860.
+- <span id="hamilton-1963"></span>**Hamilton, W. D.** (1963). [The evolution of altruistic behavior](https://doi.org/10.1086/497114). *The American Naturalist* 97(896): 354–356.
 - <span id="hamilton-1964"></span>**Hamilton, W. D.** (1964). The genetical evolution of social behaviour, [I](https://doi.org/10.1016/0022-5193%2864%2990038-4) and [II](https://doi.org/10.1016/0022-5193%2864%2990039-6). *Journal of Theoretical Biology* 7(1): 1–16, 17–52.
 - <span id="hamilton-1967"></span>**Hamilton, W. D.** (1967). [Extraordinary sex ratios](https://doi.org/10.1126/science.156.3774.477). *Science* 156(3774): 477–488.
+- <span id="hamilton-1970"></span>**Hamilton, W. D.** (1970). [Selfish and spiteful behaviour in an evolutionary model](https://doi.org/10.1038/2281218a0). *Nature* 228(5277): 1218–1220.
+- <span id="hamilton-1971"></span>**Hamilton, W. D.** (1971). [Geometry for the selfish herd](https://doi.org/10.1016/0022-5193%2871%2990189-5). *Journal of Theoretical Biology* 31(2): 295–311.
 - <span id="hamilton-1980"></span>**Hamilton, W. D.** (1980). [Sex versus non-sex versus parasite](https://doi.org/10.2307/3544435). *Oikos* 35(2): 282–290.
 - <span id="hamilton-1982"></span>**Hamilton, W. D.** and [Marlene Zuk](https://en.wikipedia.org/wiki/Marlene_Zuk) (1982). [Heritable true fitness and bright birds: a role for parasites?](https://doi.org/10.1126/science.7123238) *Science* 218(4570): 384–387.
 - <span id="hamilton-1990"></span>**Hamilton, W. D.**, [Robert Axelrod](/positioning/persons/a/axelrod/) and Reiko Tanese (1990). [Sexual reproduction as an adaptation to resist parasites (a review)](https://doi.org/10.1073/pnas.87.9.3566). *Proceedings of the National Academy of Sciences* 87(9): 3566–3573.
+- <span id="lustig-dsb"></span>**Lustig, Abigail** (n.d.). [Hamilton, William Donald](https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/hamilton-william-donald). *Complete Dictionary of Scientific Biography*.
 - <span id="maynard-smith-1964"></span>**[Maynard Smith, John](/positioning/persons/m/maynard-smith/)** (1964). [Group selection and kin selection](https://doi.org/10.1038/2011145a0). *Nature* 201(4924): 1145–1147.
 - <span id="nowak-2010"></span>**[Nowak, Martin A.](https://en.wikipedia.org/wiki/Martin_Nowak)**, [Corina E. Tarnita](https://en.wikipedia.org/wiki/Corina_Tarnita) and [Edward O. Wilson](/positioning/persons/w/wilson/) (2010). [The evolution of eusociality](https://doi.org/10.1038/nature09205). *Nature* 466(7310): 1057–1062.
+- <span id="okasha-2013"></span>**[Okasha, Samir](https://en.wikipedia.org/wiki/Samir_Okasha)** (2013). [Biological altruism](https://plato.stanford.edu/entries/altruism-biological/). *Stanford Encyclopedia of Philosophy* (first published 3 June 2003; substantive revision 21 July 2013).
+- <span id="price-1970"></span>**[Price, George R.](/positioning/persons/p/price/)** (1970). [Selection and covariance](https://doi.org/10.1038/227520a0). *Nature* 227(5257): 520–521.
 
 ---
 
-See also: [Darwinism](/positioning/subjects/d/darwinism/) · [After the Synthesis](/positioning/subjects/d/darwinism/after-the-synthesis/)
+See also: [After the Synthesis](/positioning/subjects/d/darwinism/after-the-synthesis/)

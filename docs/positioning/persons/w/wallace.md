@@ -32,7 +32,7 @@ Wallace is commonly called the father of biogeography. [*The Geographical Distri
 
 ## The Wallace Line
 
-The Wallace Line is a faunal discontinuity running between Bali and Lombok and northward through the Makassar Strait, separating Asian-affiliated fauna to the west from Australasian-affiliated fauna to the east. Wallace discovered it serendipitously: having missed a boat from Singapore to Makassar in 1856, he took a detour via Bali and Lombok and noticed sharp differences in bird communities between the two adjacent islands. The line was named by [Huxley](/positioning/persons/h/huxley/).
+The Wallace Line is a faunal discontinuity running between Bali and Lombok and northward through the Makassar Strait, separating Asian-affiliated fauna to the west from Australasian-affiliated fauna to the east. Wallace discovered it serendipitously: having missed a boat from Singapore to Makassar in 1856, he took a detour via Bali and Lombok and noticed sharp differences in bird communities between the two adjacent islands. The line was named by [Huxley](/positioning/persons/h/huxley/), who drew it to the west of the Philippines.
 
 ## Spiritualism and the limits of natural selection
 

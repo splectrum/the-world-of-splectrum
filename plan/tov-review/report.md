@@ -137,3 +137,8 @@ What the reports agree on:
 - **Post of 2026-11-12** (Newton), l. 17: "som thing" is one word in the manuscript, "somthing".
 - **Post of 2026-04-26**, description: "Newton's clockwork" gives him an image that the *Stanford Encyclopedia* says was added by Laplace. The post itself gives the clockwork to Laplace.
 - **Seed *The turn in science*** and **ring *Conceptual relativity*** (van Fraassen on Rovelli): that the questions about consistency resolve is only half of his conclusion; he proposed an added postulate for it.
+- **Post of 2026-08-12** (Feyerabend): "a monopoly of ideas, he held, is as dangerous as a monopoly of power": no source found. "Lakatos died before writing his half": the *Stanford Encyclopedia* says that he had already backed out of the joint book.
+- **Post of 2026-08-28** (Stengers): "conflicting practices" for *reciprocal capture*: no source; she speaks of two practices or beings that take account of each other. "Is widely credited with returning Whitehead to serious philosophical reading": no source found.
+- **Seed *Philosophical*** and **vocabulary, *Determinatio est negatio***: "every determination requires what it negates" is Hegel's sense of the formula. In Letter 50 Spinoza says that a limit belongs to what a thing is not; Robert Stern calls the two readings opposite.
+- **Seed *The arrow of time***: "independently developing" (Boltzmann and Gibbs): Gibbs names Boltzmann as a founder and says that the thought of the ensemble is perhaps first found in him (also author point 21).
+- **Seed *From arrow to historicity***: "importing low entropy … exporting high entropy" is later wording, not Schrödinger's own.

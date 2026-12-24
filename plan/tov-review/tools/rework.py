@@ -2,7 +2,7 @@
 # Draft: header lines, then a line ====, then the body (biography, ---, the sections; no H1, no references).
 #   DESC: description (max 156 characters)   SUM: summary (max 100 words)   SEE: See also line (optional; none removes it)
 #   REF: a full reference line, <span id="x-1999"></span>**Name** (1999)...
-#   FROM: <path under docs/positioning> <reference id>   copies a reference from another page
+#   FROM: <path under docs/positioning> <reference id>   copies a reference from another page; from a person's own page the name is linked, and links to the page being made are taken out
 # Keeps title and order, drops references that are not used, sorts the rest, reports broken links.
 # Running it again overwrites edits made by hand on the page.
 import re,sys,os
@@ -18,7 +18,13 @@ def run(k,bf):
         if a=='REF': D['REF'].append(b)
         elif a=='FROM':
             ff,i=b.split(); s=open(P+'../'+ff).read(); m=re.search(r'(?m)^- (<span id="%s">.*)$'%re.escape(i),s); assert m,(k,'no ref',b)
-            x=re.sub(r'\*\*\[([^\]]+)\]\(/positioning/persons/'+re.escape(k)+r'/\)\*\*',r'**\1**',m.group(1)); D['REF'].append(x)
+            x=re.sub(r'\*\*\[([^\]]+)\]\(/positioning/persons/'+re.escape(k)+r'/\)\*\*',r'**\1**',m.group(1))
+            x=re.sub(r'(?<!\*)\[([^\]]+)\]\(/positioning/persons/'+re.escape(k)+r'/\)(?!\*)',r'\1',x)  # own name elsewhere in the line
+            o=re.match(r'persons/(\w/[\w-]+)(/index)?\.md$',ff)
+            if o and o.group(1)!=k:  # first author, unlinked on the author's own page
+                w=re.search(r'(?m)^title: "?([^"(\n]+)',s).group(1).split()[-1].lower()
+                x=re.sub(r'^(<span id="[^"]*"></span>)\*\*([^\[\]*]+)\*\*',lambda y:y.group(1)+('**[%s](/positioning/persons/%s/)**'%(y.group(2),o.group(1)) if y.group(2).split(',')[0].split()[-1].lower()==w else '**'+y.group(2)+'**'),x)
+            D['REF'].append(x)
         else: D[a]=b
     n=len(D['SUM'].split()); assert n<=100,(k,'summary',n); assert len(D['DESC'])<=156,(k,'desc',len(D['DESC']))
     t=re.sub(r"(?m)^summary: .*$",lambda m:"summary: '"+D['SUM'].replace("'","''")+"'",t,count=1)

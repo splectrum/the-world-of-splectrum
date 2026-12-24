@@ -5,7 +5,7 @@ title: "Cosmopolitics"
 description: "Isabelle Stengers' cosmopolitics, the practice of holding multiple worlds together without a meta-frame to rank them, its Whitehead axis and its afterlife."
 index_name: "Cosmopolitics"
 field: "philosophy of science, political ecology"
-summary: "Cosmopolitics is Isabelle Stengers' concept of how divergent practices and worlds can coexist without a meta-frame that ranks them: the cosmos is not given in advance but is what cosmopolitical practice makes room for. Drawn from her reading of Whitehead, its apparatus includes the ecology of practices, reciprocal capture, the idiot and a critique of tolerance."
+summary: "Cosmopolitics is Isabelle Stengers' concept of how divergent practices and worlds can coexist without a meta-frame that ranks them: the cosmos is not given in advance but is what cosmopolitical practice makes room for. Close to her reading of Whitehead, its apparatus includes the ecology of practices, reciprocal capture, the idiot and a critique of tolerance."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Cosmopolitics
@@ -14,7 +14,7 @@ summary: "Cosmopolitics is Isabelle Stengers' concept of how divergent practices
 
 {% include subject-summary.html %}
 
-The concept is [Isabelle Stengers](/positioning/persons/s/stengers/)', and the distinction from cosmopolitanism is sharp. *Cosmos* names the unknown constituted by multiple divergent worlds, not the unified citizen-world of Kantian cosmopolitanism; *politics* names the question of their coexistence. Stengers explicitly disclaims any connection to [Kant](/positioning/persons/k/kant/).
+The concept is [Isabelle Stengers](/positioning/persons/s/stengers/)', and the distinction from cosmopolitanism is sharp. *Cosmos* names the unknown constituted by multiple divergent worlds, not the unified citizen-world of Kantian cosmopolitanism; *politics* names the question of their coexistence. [Stengers](#stengers-2005a) explicitly disclaims any connection to [Kant](/positioning/persons/k/kant/).
 
 The body of work: [*Cosmopolitiques*](#stengers-1996) in seven volumes (La Découverte, 1996–97), consolidated as two volumes in 2003 and translated as [*Cosmopolitics I*](#stengers-1996) (Minnesota, 2010) and [*Cosmopolitics II*](#stengers-1996) (Minnesota, 2011). The trajectory matters: volumes 1–3 work through the science wars and classical physics, 4–5 through quantum mechanics and time (the Prigogine inheritance), 6 through biology and emergence, 7 (*Pour en finir avec la tolérance*) lands the political payoff. ["The Cosmopolitical Proposal"](#stengers-2005a) (2005, in [Latour](#stengers-2005a) & [Weibel](#stengers-2005a) eds., *Making Things Public*) is the most distilled statement and the most-cited entry point.
 
@@ -22,7 +22,7 @@ The body of work: [*Cosmopolitiques*](#stengers-1996) in seven volumes (La Déco
 
 ## The Whitehead axis
 
-Stengers' cosmopolitics draws on her sustained reading of [Whitehead](/positioning/persons/w/whitehead/). [*Thinking with Whitehead*](#stengers-2002) (2002, English 2011) is where she finds the metaphysical resources — process, prehension, the refusal of the bifurcation of nature, creativity as ultimate category. Cosmopolitics carries the process-relational line forward into contemporary terrain: the question of how practices that produce different realities can be held together without the move to a transcendent arbiter.
+Stengers' cosmopolitics (1996–97) stands close to her sustained reading of [Whitehead](/positioning/persons/w/whitehead/). [*Thinking with Whitehead*](#stengers-2002) (2002, English 2011) came a few years later and works out the metaphysical side — process, prehension, the refusal of the bifurcation of nature, creativity as ultimate category. Cosmopolitics carries the process-relational line forward into contemporary terrain: the question of how practices that produce different realities can be held together without the move to a transcendent arbiter.
 
 ---
 
