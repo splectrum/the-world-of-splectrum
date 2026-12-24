@@ -38,7 +38,7 @@ This was an estimate from examples. The exact rule, for how widely position and 
 
 ## Between possible and real
 
-**A tendency.** With dice, *one in six* says how little we know of the throw. The probability wave that Bohr and two others brought in in 1924 meant more, he writes in [*Physics and Philosophy*](#heisenberg-1958) (1958): a tendency for something. He reads quantum mechanics in the same way. He recalls [Aristotle](/positioning/persons/a/aristotle/)'s word, *potentia*. It is "a strange kind of physical reality just in the middle between possibility and reality". When the atom meets a measuring device, and with it the rest of the world, one of the possibilities becomes real. This does not wait for somebody to read the result. What changes then is our knowledge.
+**A tendency.** With dice, *one in six* says how little we know of the throw. The probability wave that Bohr and two others introduced in 1924 meant more, he writes in [*Physics and Philosophy*](#heisenberg-1958) (1958): a tendency for something. He reads quantum mechanics in the same way. He recalls [Aristotle](/positioning/persons/a/aristotle/)'s idea of *potentia* (in Greek *dynamis*). It is "a strange kind of physical reality just in the middle between possibility and reality". When the atom meets a measuring device, and with it the rest of the world, one of the possibilities becomes real. This does not wait for somebody to read the result. What changes then is our knowledge.
 
 The devices we have to describe in the words of the older physics, though we know that these do not fit the atom. This is the paradox from which one has to start. And so we never see nature by itself. We see nature "exposed to our method of questioning".
 

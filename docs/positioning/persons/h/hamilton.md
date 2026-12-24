@@ -24,7 +24,7 @@ He died on 7 March 2000, aged sixty-three, from complications of malaria contrac
 
 Hamilton's two papers ["The genetical evolution of social behaviour"](#hamilton-1964) (I and II, *Journal of Theoretical Biology*, 1964) founded the modern study of social evolution.
 
-The problem: how can natural selection favour a behaviour that reduces the actor's own reproductive success? [Darwin](/positioning/persons/d/darwin/) noted the difficulty with sterile insect castes; [Fisher](/positioning/persons/f/fisher/) and [Haldane](/positioning/persons/h/haldane/) had gestured at the answer (legend has Haldane ready to jump into a river for two brothers or eight cousins), but neither had formalised it.
+The problem: how can natural selection favour a behaviour that reduces the actor's own reproductive success? [Darwin](/positioning/persons/d/darwin/) saw the difficulty with sterile insect castes and answered that selection may act on the family; [Fisher](/positioning/persons/f/fisher/) and [Haldane](/positioning/persons/h/haldane/) had gestured at the answer (legend has Haldane ready to jump into a river for two brothers or eight cousins), but neither had formalised it.
 
 Hamilton's solution: an allele for altruism can spread if the benefit to recipients, weighted by their probability of carrying the same allele (which correlates with relatedness), exceeds the cost to the actor. The rule — rB > C — is exact under certain assumptions and gives a quantitative prediction for when altruism, spite, selfishness, and mutual benefit are each favoured by selection. The rule became the central principle of sociobiology and the gene's-eye view of evolution, taken up by Wilson, Dawkins, and Trivers as the keystone of their programmes.
 

@@ -50,7 +50,7 @@ Major evolutionary transitions — the origin of flight, the invasion of land, t
 
 ## Where Simpson stops
 
-The question pressed by the next generation is whether compatibility constitutes explanation. [Gould and Eldredge](#eldredge-1972) argued in 1972 that it does not — that stasis (the persistence of species without significant morphological change, often for millions of years) is the dominant signal in the fossil record, not the exception, and that the Synthesis had explained it away rather than accounting for it. Simpson had treated stasis as one end of the rate distribution (bradytely); Gould and Eldredge argued it is the default mode that requires its own explanation. Simpson did not endorse punctuated equilibrium; he saw it as a relabelling of what he had already said. Whether the two frameworks are substantively different or terminologically different remains debated.
+The question pressed by the next generation is whether compatibility constitutes explanation. [Eldredge and Gould](#eldredge-1972) argued in 1972 that stasis (the persistence of species without significant morphological change, often for millions of years) is the dominant signal in the fossil record, not the exception, and that palaeontologists had wrongly explained the missing transitions between species by gaps in the record. They built on the Synthesis's own account of how species form. Simpson had treated stasis as one end of the rate distribution (bradytely); Eldredge and Gould argued it is the default mode that requires its own explanation. Simpson did not endorse punctuated equilibrium; he saw it as a relabelling of what he had already said. Whether the two frameworks are substantively different or terminologically different remains debated.
 
 ---
 

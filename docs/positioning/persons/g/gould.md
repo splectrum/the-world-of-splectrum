@@ -1,79 +1,95 @@
 ---
 layout: default
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 title: "Stephen Jay Gould (1941–2002)"
-description: "American paleontologist and evolutionary biologist: punctuated equilibrium, the Spandrels critique, contingency, hierarchy theory, and popular science."
-summary: 'A paleontologist, evolutionary biologist and essayist. Known for punctuated equilibrium (with Niles Eldredge), the Spandrels critique of adaptationism (with Lewontin), contingency and the replayed tape of *Wonderful Life*, hierarchy theory and species selection, and his "This View of Life" essays.'
+description: "Stephen Jay Gould, American palaeontologist: punctuated equilibrium, spandrels, exaptation, contingency, evolution without progress, and NOMA."
+summary: 'Stephen Jay Gould was the American palaeontologist who argued that there is more to evolution than the slow improvement of adaptations. With Niles Eldredge he proposed *punctuated equilibrium*: species mostly stay as they are and change quickly when new ones split off. Many features of living things, he said, were never selected for what they now do; some are by-products of others (*spandrels*). The course of life depends on accidents (*contingency*), would turn out differently if it were run again, and has no drive towards the higher or more complex. His essays brought these questions to a wide public.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Gould
 
 # Stephen Jay Gould (1941–2002)
 
-Stephen Jay Gould, the paleontologist, evolutionary biologist and essayist of punctuated equilibrium, was born on 10 September 1941 in Queens, New York. He grew up in a working-class Jewish family; his father was a court reporter, his mother an artist. He decided to become a paleontologist at age five, after seeing the *Tyrannosaurus rex* skeleton at the American Museum of Natural History. He received a BA in geology from Antioch College, Ohio (1963), and his PhD in paleontology from Columbia University (1967), working on the land snail genus *Cerion* in the Bahamas — a research programme he continued for the rest of his life.
+{% include person-summary.html %}
 
-He joined Harvard in 1967 as assistant professor of geology and became professor of zoology and Alexander Agassiz Professor of Zoology. He also held a position at the American Museum of Natural History. He was diagnosed with peritoneal mesothelioma in 1982 and survived twenty years beyond the diagnosis. He died on 20 May 2002, aged sixty.
-
----
-
-## Punctuated equilibrium
-
-Proposed with [Niles Eldredge](#eldredge-1972) in 1972 (["Punctuated Equilibria: An Alternative to Phyletic Gradualism"](#eldredge-1972)). The claim: the fossil record's dominant pattern — long periods of morphological stasis within species, interrupted by geologically rapid change associated with speciation — is not an artefact of incomplete preservation but a real biological phenomenon.
-
-The theory challenged the gradualist expectation built into the Modern Synthesis — that [evolution](/positioning/subjects/e/evolution/) proceeds by the slow, steady accumulation of small changes within lineages. Drawing on [Ernst Mayr](/positioning/persons/m/mayr/)'s theory of allopatric speciation, Gould and Eldredge argued that most change occurs in small peripheral populations during speciation events, and that species, once established, are resistant to change. The implication is that speciation and anagenesis (within-lineage change) are partly decoupled: a species can persist for millions of years without significant morphological evolution.
-
-The initial reception was heated. Critics accused Gould and Eldredge of denying natural selection, which they did not — punctuated equilibrium invokes selection but concentrates it in speciation events. Defenders of phyletic gradualism argued that the pattern could be explained by variable rates of gradual change rather than a distinct punctuational mode. The debate has settled toward a recognition that both patterns exist: some lineages show gradualism, others show punctuation, and the relative prevalence is an empirical question that varies across taxa. Gould's later work pushed further, arguing in [*The Structure of Evolutionary Theory*](#gould-2002b) that punctuated equilibrium requires a hierarchical theory of selection operating at multiple levels — species selection as well as organismal selection.
+[Gould](https://www.encyclopedia.com/people/science-and-technology/geology-and-oceanography-biographies/stephen-jay-gould) was born in New York in 1941. He took his doctorate at Columbia in 1967 with work on land snails, which he went on studying, and taught at Harvard from that year. From 1974 to 2001 he wrote a monthly essay for *Natural History*, collected in books from [*Ever Since Darwin*](#gould-1977) (1977) to [*I Have Landed*](#gould-2002a) (2002). He died in 2002.
 
 ---
 
-## The Spandrels critique
+## How species change
 
-Co-authored with [Lewontin](#gould-1979): ["The spandrels of San Marco and the Panglossian paradigm: A critique of the adaptationist programme"](#gould-1979) (*Proceedings of the Royal Society of London B*, 1979). The Lewontin person page carries the fuller treatment; the contribution is joint.
+**Punctuated equilibrium.** Most species, on this view, stay much the same for millions of years, and change is concentrated in the time when a new species splits off, which is short as geology counts. Gould proposed it with [Niles Eldredge](/positioning/persons/e/eldredge/), from whom the idea first came ([1972](#eldredge-1972)). That species stay the same (*stasis*) is for them a fact to be explained. That fossils between one species and the next are mostly missing is then what one should expect, and not only a gap in the record. The opposing view, that whole lineages change slowly and steadily, they called *phyletic gradualism*. For the splitting they relied on [Ernst Mayr](/positioning/persons/m/mayr/), according to whom new species form in small populations cut off from the rest (*allopatric speciation*).
 
-Gould's distinctive emphasis within the Spandrels argument was structural constraint. Organisms are not collections of independently optimisable traits; they are integrated wholes whose developmental architecture constrains what forms are available for selection to work on. A trait may exist not because it was selected for but because it is a structural by-product of another feature, a consequence of developmental correlation, or a remnant of phylogenetic history. The adaptationist programme, in Gould's view, systematically neglects these alternatives.
-
----
-
-## Contingency
-
-A theme running through Gould's work from the 1980s onward, given its most sustained treatment in [*Wonderful Life*](#gould-1989) (1989), his book on the Burgess Shale. The argument: the history of life is radically contingent. Replay the tape of life from the Cambrian, and you would not get the same outcome — not because the laws of nature would change, but because the specific sequence of accidents, extinctions, and opportunities that shaped actual history is unrepeatable. Mass extinctions in particular reshape the biosphere not by selecting the fittest but by eliminating entire lineages regardless of their adaptive success — clearing ecological space for survivors whose subsequent radiation is shaped by opportunity as much as by adaptation. [*Full House*](#gould-1996) (1996) argues against progress in evolution.
-
-The contingency thesis was challenged by [Simon Conway Morris](#conway-morris-2003) (*Life's Solution*, 2003), who argued that evolutionary convergence — the independent evolution of similar forms in unrelated lineages — demonstrates that the space of viable biological solutions is constrained, and that something like the major features of life on Earth would re-emerge in any replay. The Gould-Conway Morris disagreement remains unresolved and structures ongoing debate about the predictability of evolution.
+**Species selection.** Some species leave more daughter species than others do, and this too can shape the history of life. The palaeontologist Steven Stanley gave the idea its name in 1975, and Gould and Eldredge adopted it ([1977b](#gould-1977b)). In [*The Structure of Evolutionary Theory*](#gould-2002b) (2002) it is part of a *hierarchical* theory, in which selection acts at several levels, from genes to species. The view of [Richard Dawkins](/positioning/persons/d/dawkins/) that genes alone struggle for success he called a caricature of Darwin ([1997a](#gould-1997)).
 
 ---
 
-## Hierarchy theory and species selection
+## Not everything is an adaptation
 
-Gould argued throughout his career that selection operates at multiple levels of the biological hierarchy — not only on organisms but on species, clades, and possibly genes. [Dawkins](/positioning/persons/d/dawkins/)'s narrowing of it to genes he called, in ["Darwinian Fundamentalism"](#gould-1997) (*New York Review of Books*, 1997), a "caricature of Darwin's genuinely radical intent". Species selection — the differential origination and extinction of species, analogous to the differential survival and reproduction of organisms — is the macroevolutionary mechanism that punctuated equilibrium requires if stasis is real and species are genuine individuals with their own characteristics.
+**Spandrels.** Some features of living things were never selected for but are by-products of others. With [Richard Lewontin](/positioning/persons/l/lewontin/) Gould criticised the habit of explaining every feature by what it is good for, which they called the *adaptationist programme* ([1979](#gould-1979)). A dome on arches leaves tapering spaces between the arches, the *spandrels*. They can hold fine pictures but were not made for them. Gould stressed *constraint*: an organism is built as a whole, and its way of growing and its ancestry limit what selection can do.
 
-[*The Structure of Evolutionary Theory*](#gould-2002b) (2002) — 1,433 pages, published shortly before his death — was his attempt to integrate these threads: punctuated equilibrium, constraint, contingency, and hierarchy into a revised framework for evolutionary biology. The book was received as ambitious and uneven — praised for its historical scholarship, criticised for its length and for arguments that many in the field considered insufficiently supported.
+**Exaptation.** A feature may be useful now in a way for which selection did not build it. Feathers may first have kept animals warm and only later served for flight. With [Elisabeth Vrba](/positioning/persons/v/vrba/) he called such features *exaptations*, and kept *adaptation* for what was selected for its present use ([1982](#gould-1982)).
+
+**The human mind.** Much of what the mind can do may be a by-product as well. Reading and writing cannot have been selected for, since they are too recent. For this reason he rejected [*evolutionary psychology*](/positioning/subjects/d/darwinism/cultural-extensions/), which in his account takes nearly every trait of the mind for an adaptation ([1997b](#gould-1997b)). [Steven Pinker](/positioning/persons/p/pinker/) denied that it does ([1997](#pinker-1997)).
 
 ---
 
-## Popular science writing
+## The course of life
 
-Gould's "This View of Life" column in *Natural History* ran from January 1974 to January 2001 — three hundred consecutive monthly essays, an unmatched run in science journalism. The essays ranged across evolutionary biology, the history of science, baseball statistics, architecture, and the politics of scientific claims. Ten collected volumes, from [*Ever Since Darwin*](#gould-1977) (1977) to [*I Have Landed*](#gould-2002a) (2002).
+**Contingency.** If the tape of life were run again from an early point, the result would be different. Small events early on change all that follows, and mass extinctions remove whole groups regardless of how well adapted they were. Human beings are therefore no necessary outcome ([*Wonderful Life*](#gould-1989), 1989).
 
-The essays made Gould the most visible evolutionary biologist of his generation. They also shaped the public perception of evolutionary biology in ways that some colleagues considered misleading — presenting minority positions (contingency, hierarchy, anti-adaptationism) as more central to the field than the mainstream judged them to be. The tension between Gould as public educator and Gould as scientific advocate was a live issue throughout his career.
+**No trend towards progress.** Life began near the lowest possible complexity and could spread in one direction only. That some forms became more complex shows no drive towards complexity, and most life has remained bacterial ([*Full House*](#gould-1996), 1996). The debate is told under [progress and direction](/positioning/subjects/e/evolution/progress-and-direction/).
 
-[*The Mismeasure of Man*](#gould-1981) (1981) is a critique of biological determinism in intelligence testing. [*Time's Arrow, Time's Cycle*](#gould-1987) (1987) is on the discovery of geological time and the two metaphors of its title; its reading of [Hutton](/positioning/persons/h/hutton/), and Dennis Dean's answer, are told on the Hutton page.
+**Culture.** Human culture, unlike life, passes on what has been acquired, by teaching and writing. In this sense he called it *Lamarckian* ([1980](#gould-1980)); see [Lamarck](/positioning/subjects/e/evolution/lamarck/).
+
+**Mutual aid.** Gould defended [Peter Kropotkin](/positioning/persons/k/kropotkin/)'s view of cooperation in nature as part of a Russian tradition that understood Darwin's *struggle* mainly as a struggle with hard surroundings. He added that nature does not answer moral questions ([1988](#gould-1988)).
+
+**Gaia.** The hypothesis of [James Lovelock](/positioning/persons/l/lovelock/) that life regulates the Earth he called "a metaphor, not a mechanism": it only says in other words what the study of the Earth's chemical cycles already knew ([1988](#gould-1988)).
+
+---
+
+## Science, history and society
+
+**Uniformity in geology.** The principle that the present explains the past, linked with [Charles Lyell](/positioning/persons/l/lyell/), joins two things: a rule of method, that the laws of nature stay the same, and a claim about the world, that change has always gone on at the same rate. The first, Gould held, belongs to all science, and the second is false ([1965](#gould-1965)). [*Time's Arrow, Time's Cycle*](#gould-1987) (1987) reads three authors on the history of the Earth, Thomas Burnet, [James Hutton](/positioning/persons/h/hutton/) and Lyell, through two images of time: a line of unique events and a return of the same.
+
+**Biological determinism.** This is the claim that the rank and behaviour of people and groups are fixed by their biology. [*The Mismeasure of Man*](#gould-1981) (1981) follows it through the history of measuring skulls and intelligence, and rejects it. With others he signed a letter against [Edward O. Wilson](/positioning/persons/w/wilson/)'s sociobiology ([1975](#allen-1975)).
+
+**Non-overlapping magisteria** (NOMA). Science is concerned with facts and theories about nature, religion with meaning and moral value. Each has its own domain, and neither can decide the questions of the other ([*Rocks of Ages*](#gould-1999), 1999).
+
+---
+
+## Criticism
+
+**The debate on punctuated equilibrium.** The theory was at first no challenge to the Modern Synthesis, on whose account of new species it built. In the 1980s Gould made bolder claims. He took stasis to mean that steady selection in one direction counts for less in evolution than many had thought, and this met with much opposition ([Turner and Havstad](#turner-2025)). [Gene Hunt](#hunt-2007) (2007) examined more than 250 series of measurements on fossils, each following one trait through time. Steady change in one direction was rare, about five per cent; the rest were divided about equally between stasis and change without direction. What keeps species the same is still not agreed ([Turner and Havstad](#turner-2025)). More on the debate is told under [after the Synthesis](/positioning/subjects/d/darwinism/after-the-synthesis/).
+
+**Adaptation.** To the paper on spandrels [Mayr](#mayr-1983) (1983) replied that to ask what a structure is for has led to the advances of physiology. Pinker argued that selection is the only known cause of complex design in living things. Gould answered that complex design need not be adaptive ([1997](#pinker-1997)). [Daniel Dennett](/positioning/persons/d/dennett/) attacked punctuated equilibrium, the spandrels and contingency, and described selection as an *algorithm*, a procedure that is sure to give a certain kind of result whenever it is run. Gould replied that evolution includes much more than natural selection and so cannot be algorithmic in this sense ([1997a](#gould-1997); [1997b](#gould-1997b)).
+
+**Contingency.** [Simon Conway Morris](#conway-morris-2003) (2003) objected that similar forms have arisen many times independently (*convergence*), so that something like the present main features of life would come about again.
 
 ---
 
 ## References
 
+- <span id="allen-1975"></span>**Allen, Elizabeth**, Barbara Beckwith, Jon Beckwith and others, among them [Stephen Jay Gould](/positioning/persons/g/gould/) and [Richard Lewontin](/positioning/persons/l/lewontin/) (1975). [Against "Sociobiology"](https://www.nybooks.com/articles/1975/11/13/against-sociobiology/). *The New York Review of Books*, 13 November 1975.
 - <span id="conway-morris-2003"></span>**[Conway Morris, Simon](https://en.wikipedia.org/wiki/Simon_Conway_Morris)** (2003). [*Life's Solution: Inevitable Humans in a Lonely Universe*](https://doi.org/10.1017/CBO9780511535499). Cambridge: Cambridge University Press.
 - <span id="eldredge-1972"></span>**[Eldredge, Niles](/positioning/persons/e/eldredge/)** and Stephen Jay Gould (1972). Punctuated equilibria: an alternative to phyletic gradualism. In Thomas J. M. Schopf (ed.), *Models in Paleobiology*, 82–115. San Francisco: Freeman, Cooper.
-- <span id="gould-1977"></span>**Gould, Stephen Jay** (1977). *Ever Since Darwin: Reflections in Natural History*. New York: W. W. Norton.
+- <span id="gould-1965"></span>**Gould, Stephen Jay** (1965). [Is uniformitarianism necessary?](https://doi.org/10.2475/ajs.263.3.223) *American Journal of Science* 263(3): 223–228.
+- <span id="gould-1977"></span>**Gould, Stephen Jay** (1977a). *Ever Since Darwin: Reflections in Natural History*. New York: W. W. Norton.
+- <span id="gould-1977b"></span>**Gould, Stephen Jay** and Niles Eldredge (1977b). [Punctuated equilibria: the tempo and mode of evolution reconsidered](https://doi.org/10.1017/S0094837300005224). *Paleobiology* 3(2): 115–151.
 - <span id="gould-1979"></span>**Gould, Stephen Jay** and [Richard C. Lewontin](/positioning/persons/l/lewontin/) (1979). [The spandrels of San Marco and the Panglossian paradigm: a critique of the adaptationist programme](https://doi.org/10.1098/rspb.1979.0086). *Proceedings of the Royal Society of London B* 205(1161): 581–598.
+- <span id="gould-1980"></span>**Gould, Stephen Jay** (1980). *The Panda's Thumb: More Reflections in Natural History*. New York: W. W. Norton.
 - <span id="gould-1981"></span>**Gould, Stephen Jay** (1981). *The Mismeasure of Man*. New York: W. W. Norton.
+- <span id="gould-1982"></span>**Gould, Stephen Jay** and [Elisabeth S. Vrba](/positioning/persons/v/vrba/) (1982). [Exaptation: a missing term in the science of form](https://doi.org/10.1017/S0094837300004310). *Paleobiology* 8(1): 4–15.
 - <span id="gould-1987"></span>**Gould, Stephen Jay** (1987). *Time's Arrow, Time's Cycle: Myth and Metaphor in the Discovery of Geological Time*. Cambridge, MA: Harvard University Press.
+- <span id="gould-1988"></span>**Gould, Stephen Jay** (1988). [Kropotkin was no crackpot](https://www.marxists.org/subject/science/essays/kropotkin.htm). *Natural History* 97(7): 12–21.
 - <span id="gould-1989"></span>**Gould, Stephen Jay** (1989). *Wonderful Life: The Burgess Shale and the Nature of History*. New York: W. W. Norton.
 - <span id="gould-1996"></span>**Gould, Stephen Jay** (1996). *Full House: The Spread of Excellence from Plato to Darwin*. New York: Harmony Books.
-- <span id="gould-1997"></span>**Gould, Stephen Jay** (1997). [Darwinian fundamentalism](https://www.nybooks.com/articles/1997/06/12/darwinian-fundamentalism/). *The New York Review of Books* 44(10), 12 June 1997.
-- <span id="gould-2002a"></span>**Gould, Stephen Jay** (2002). *I Have Landed: The End of a Beginning in Natural History*. New York: Harmony Books.
-- <span id="gould-2002b"></span>**Gould, Stephen Jay** (2002). *The Structure of Evolutionary Theory*. Cambridge, MA: Belknap Press of Harvard University Press.
-
----
-
-See also: [Darwinism](/positioning/subjects/d/darwinism/) · [Progress and Direction](/positioning/subjects/e/evolution/progress-and-direction/) · [After the Synthesis](/positioning/subjects/d/darwinism/after-the-synthesis/) · [Darwin](/positioning/persons/d/darwin/)
+- <span id="gould-1997"></span>**Gould, Stephen Jay** (1997a). [Darwinian fundamentalism](https://www.nybooks.com/articles/1997/06/12/darwinian-fundamentalism/). *The New York Review of Books* 44(10), 12 June 1997.
+- <span id="gould-1997b"></span>**Gould, Stephen Jay** (1997b). [Evolution: the pleasures of pluralism](https://www.nybooks.com/articles/1997/06/26/evolution-the-pleasures-of-pluralism/). *The New York Review of Books*, 26 June 1997.
+- <span id="gould-1999"></span>**Gould, Stephen Jay** (1999). *Rocks of Ages: Science and Religion in the Fullness of Life*. New York: Ballantine.
+- <span id="gould-2002a"></span>**Gould, Stephen Jay** (2002a). *I Have Landed: The End of a Beginning in Natural History*. New York: Harmony Books.
+- <span id="gould-2002b"></span>**Gould, Stephen Jay** (2002b). *The Structure of Evolutionary Theory*. Cambridge, MA: Belknap Press of Harvard University Press.
+- <span id="hunt-2007"></span>**Hunt, Gene** (2007). [The relative importance of directional change, random walks, and stasis in the evolution of fossil lineages](https://doi.org/10.1073/pnas.0704088104). *Proceedings of the National Academy of Sciences* 104(47): 18404–18408.
+- <span id="mayr-1983"></span>**Mayr, Ernst** (1983). [How to carry out the adaptationist program?](https://doi.org/10.1086/284064) *The American Naturalist* 121(3): 324–334.
+- <span id="pinker-1997"></span>**[Pinker, Steven](/positioning/persons/p/pinker/)**, Stephen Jay Gould and others (1997). [Evolutionary psychology: an exchange](https://www.nybooks.com/articles/1997/10/09/evolutionary-psychology-an-exchange/). *The New York Review of Books*, 9 October 1997.
+- <span id="turner-2025"></span>**Turner, Derek** and Joyce C. Havstad (2025). [Philosophy of macroevolution](https://plato.stanford.edu/entries/macroevolution/). *Stanford Encyclopedia of Philosophy* (first published 3 June 2019; substantive revision 12 March 2025).

@@ -1,72 +1,82 @@
 ---
 layout: default
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 title: "Bertrand Russell (1872–1970)"
-description: "Bertrand Russell, logician and philosopher: external relations, the paradox, the theory of descriptions, neutral monism, and what philosophy is for."
-summary: 'A British logician and philosopher, a founder with Frege of analytic philosophy, and one of the best-known public intellectuals of the twentieth century. Known for *Principia Mathematica* (with Whitehead), Russell''s paradox, the theory of descriptions and logical atomism.'
+description: "Bertrand Russell, British philosopher and logician: external relations, logicism, Russell's paradox, types, descriptions, logical atomism, neutral monism."
+summary: 'Bertrand Russell was the British philosopher and logician who made logical analysis a central method of philosophy. He set out to show that mathematics is part of logic (*logicism*), and on the way found the paradox that bears his name. His *theory of descriptions* showed how the real form of a sentence can differ from its grammar. Against the idealists he held that relations are real and that the world is made of many things, not one whole, a view he worked out as *logical atomism*. He thought that philosophy matters more for its questions than for its answers.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Russell
 
 # Bertrand Russell (1872–1970)
 
-[Bertrand Russell](https://www.nobelprize.org/prizes/literature/1950/russell/biographical/), the logician and philosopher of the theory of descriptions, was born in Monmouthshire in 1872 and brought up by his grandmother, the widow of a prime minister. He studied mathematics and then philosophy at Trinity College, Cambridge, and began to teach there in 1899. With [Alfred North Whitehead](/positioning/persons/w/whitehead/) he wrote [*Principia Mathematica*](#whitehead-1910) (1910–13), which was to derive mathematics from logic. In 1911 [Ludwig Wittgenstein](/positioning/persons/w/wittgenstein/) came to him as a student. His opposition to the First World War cost him his post in 1916 and put him in prison in 1918, where he wrote an [introduction](#russell-1919a) to mathematical philosophy. He received the Nobel Prize in Literature in 1950 and died in Wales in 1970 ([Andrew Irvine](#irvine-2024)).
+{% include person-summary.html %}
+
+[Russell](https://www.nobelprize.org/prizes/literature/1950/russell/biographical/) was born in Monmouthshire in 1872 and brought up by his grandmother, the widow of a prime minister. He studied mathematics and philosophy at Trinity College, Cambridge, and taught there from 1899; [Ludwig Wittgenstein](/positioning/persons/w/wittgenstein/) came to him as a student in 1911. His opposition to the First World War cost him his post and put him in prison. He was known to a wide public for his books and his political engagement, received the Nobel Prize in Literature in 1950, and in 1955 issued a manifesto against nuclear weapons with [Albert Einstein](/positioning/persons/e/einstein/). He died in 1970 ([Irvine](#irvine-2024)).
 
 ---
 
-## Relations
+## Logic and mathematics
 
-Russell began as an idealist, for whom reality is in the end one whole. At the end of 1898 he broke away, together with G. E. Moore. The point on which it turned was relations. The idealist holds that "every relation is grounded in the natures of the related terms". Then nothing can be fully understood apart from everything it is related to, and only the truth about the whole is quite true. Russell denied the premise. One thing may be earlier than another, or to the left of it, without this being part of what either of them is ([1910](#russell-1910a)). Relations are *external*: they hold between things, as real as the things are, and the world is many and not one.
+**Logicism** is the view that mathematics is part of logic: its concepts can be defined in logical terms and its theorems derived from logical principles. A number, for example, is a class of classes, so that 2 is the class of all pairs. [Gottlob Frege](/positioning/persons/f/frege/) had held this for arithmetic. Russell argued for it in [*The Principles of Mathematics*](#russell-1903) (1903) and carried it out with [Alfred North Whitehead](/positioning/persons/w/whitehead/) in [*Principia Mathematica*](#whitehead-1910) (1910–13). Around 1930 the programme lost ground ([Tennant](#tennant-2023)).
 
-His case was order. That A is earlier than B cannot be turned into one fact about A and another about B. If this is right, a logic that knows only subjects and their properties is too poor, and there had to be a new one.
+**Russell's paradox.** Most classes are not members of themselves: the class of teacups is not a teacup. Now take the class of all classes that are not members of themselves. If it is a member of itself, it is not; if it is not, it is. Russell found this contradiction in 1901, and it showed that Frege's foundation for arithmetic could not stand.
 
----
-
-## The paradox
-
-Most classes are not members of themselves: the class of all teacups is not a teacup. Take the class of all the classes that are not members of themselves. Is it a member of itself? If it is, it is not; if it is not, it is. Russell found this in 1901, and it undid the foundation that [Gottlob Frege](/positioning/persons/f/frege/) had given to arithmetic.
-
-His own answer is the theory of *types*, sketched in [*The Principles of Mathematics*](#russell-1903) (1903) and worked out in 1908. Classes are ranked in levels, and a class may contain only what stands below it. The question whether a class is a member of itself can then not be asked. To get mathematics back, *Principia* needed a further axiom, which critics called ad hoc ([Irvine](#irvine-2024)). The exchange with [Henri Poincaré](/positioning/persons/p/poincare/), who traced the paradoxes to a vicious circle, is told on Poincaré's page.
+**The theory of types.** Russell's solution to the paradox ranks things in levels: individuals, classes of individuals, classes of such classes, and so on. A class may contain only what belongs to the level below it, so that the question whether a class is a member of itself cannot be asked ([1908b](#russell-1908b)). Behind the full theory stands the *vicious circle principle*: no totality may contain members that are defined only by means of that totality. The exchange about it with [Henri Poincaré](/positioning/persons/p/poincare/) is told on Poincaré's page.
 
 ---
 
-## Descriptions
+## Language and analysis
 
-"The present King of France is bald." There is no king of France, and yet the sentence is not nonsense, Russell says, "since it is plainly false". What is it about? ["On denoting"](#russell-1905) (1905) answers that it is not about anyone. The words "the present King of France" have no meaning by themselves. The whole sentence says that there is one and only one person who is now king of France, and that this person is bald. The first part is false, and so is the whole.
+**The theory of descriptions.** "The present King of France is bald" is not nonsense, though France has no king. ["On denoting"](#russell-1905) (1905) explains how this can be. The words "the present King of France" name no one, and have no meaning by themselves. The whole sentence says that there is one and only one person who is now king of France, and that this person is bald. So it is simply false. The gain is that philosophy need not suppose that things exist merely because we can speak of them.
 
-A second puzzle goes the same way. George IV wished to know whether Scott was the author of *Waverley*. He did not wish to know whether Scott was Scott. If "the author of *Waverley*" were simply another name for Scott, the two questions would be one. Analysed, the first asks whether one and only one person wrote *Waverley* and that person was Scott.
+**Logical form.** The real structure of a sentence, its *logical form*, can thus be hidden by its grammar, and philosophy has to bring it out by analysis. Russell and G. E. Moore are counted among the founders of [*analytic philosophy*](/positioning/subjects/m/metaphilosophy/western/analytic-philosophy/), and this kind of analysis became one of its methods.
 
-What a sentence says can thus be hidden by its grammar, and it is the work of analysis to bring it out. The gain is to have no need of beings that do not exist. Logic, he wrote later, "must no more admit a unicorn than zoology can" ([1919](#russell-1919a)).
+**Names as descriptions** (*descriptivism*). Ordinary proper names, Russell held, are usually descriptions in disguise. Whoever says "Bismarck" without having known him means something like "the first Chancellor of the German Empire" ([*The Problems of Philosophy*](#russell-1912), ch. 5). [Saul Kripke](/positioning/persons/k/kripke/) later argued against this.
+
+**A logically perfect language.** In such a language there would be one word for each simple object, and the form of a sentence would show the form of the fact. The symbols of *Principia* were meant as a framework for one. Everyday language cannot be like this, he added, and could not serve daily life if it were ([1918](#russell-1918)).
 
 ---
 
-## What there is, and how we know it
+## What there is
 
-**Logical atoms.** The lectures on [*The Philosophy of Logical Atomism*](#russell-1918) (1918) carry analysis through to the end. What remains there are "logical atoms and not physical atoms": particular things such as "little patches of color or sounds, momentary things", and the qualities and relations they have. A fact is a thing with a quality, or things in a relation, and a simple true sentence answers to one fact. Russell opens by saying that the lectures explain ideas learnt from Wittgenstein.
+**External relations.** The British idealists held, as Russell read them, that every relation is grounded in the nature of the things it relates, so that in the end only the whole is fully real. From this, as Russell noted, [F. H. Bradley](/positioning/persons/b/bradley/) had concluded that in the end there are no relations at all, and only one thing. Russell held that relations are *external*. One thing can be earlier than another, or to its left, without this being part of what either is ([1910a](#russell-1910a)). Relations are as real as things, and the world is many and not one.
 
-**Acquaintance and description.** Some things we know directly, by being aware of them; Russell calls this *acquaintance*. Others we know only as whatever fits a description. In [*The Problems of Philosophy*](#russell-1912) (1912) the colour and hardness we sense when we look at a table and touch it are of the first kind. The table itself is of the second: it is "the physical object which causes such-and-such sense-data".
+**Why relations cannot be reduced.** A relation cannot be turned into a property of the things it relates. Take "A is greater than B". [Gottfried Wilhelm Leibniz](/positioning/persons/l/leibniz/) had tried to make this a property of A alone. But the property is that of being greater than B, and so B is there again. Nor is it a property of A and B together, since that does not say which of them is the greater. Order needs real relations ([*The Principles of Mathematics*](#russell-1903), §§212–216).
 
-**Neither mind nor matter.** From 1919 Russell held a view that he had earlier criticised in [William James](/positioning/persons/j/james/). "The stuff of which the world of our experience is composed is, in my belief, neither mind nor matter, but something more primitive than either", says [*The Analysis of Mind*](#russell-1921) (1921). In the [atomism lectures](#russell-1918) he had explained the view by the Post Office directory, which lists the same people by place and by name. In the same way one set of items, taken in one order, makes up a mind, and in another order a physical thing.
+**Logical atomism.** Analysis ends with simple things, such as patches of colour that last a moment, with their qualities and relations. A thing with a quality, or things in a relation, make up an *atomic fact*, and a simple true sentence answers to one such fact ([1918](#russell-1918)). Russell said that he owed these ideas to Wittgenstein.
 
-**Structure.** Physics, he added in [*The Analysis of Matter*](#russell-1927) (1927), "reveals only mathematical characteristics of the material with which it deals". What that material is in itself, it does not say. The thought has come back in the present debate on consciousness as Russellian monism ([Leopold Stubenberg and Donovan Wishon](#stubenberg-2023)); [David Chalmers](/positioning/persons/c/chalmers/) is among those who weigh it.
+**Neutral monism.** From 1919 he held, as [William James](/positioning/persons/j/james/) had before him, that the world is made of something that is neither mental nor physical ([*The Analysis of Mind*](#russell-1921), 1921). The same items taken in one order make up a mind, and in another order a physical thing. In the lectures on logical atomism he had compared this with a directory, which lists the same people by name and by street ([1918](#russell-1918)).
+
+**Matter as known only by its structure.** Physics tells us only the structure of matter and not what it is in itself ([*The Analysis of Matter*](#russell-1927), 1927). In the debate on consciousness this has returned as *Russellian monism*: experience may belong to the inner nature of matter, on which physics is silent ([Stubenberg and Wishon](#stubenberg-2023)). [David Chalmers](/positioning/persons/c/chalmers/) is among those who consider it.
+
+**Change.** That a thing changes means only that something is true of it at one time and false at another ([*The Principles of Mathematics*](#russell-1903), §442). [J. M. E. McTaggart](/positioning/persons/m/mctaggart/) held that this leaves out what is essential to time.
+
+---
+
+## Knowledge and truth
+
+**Knowledge by acquaintance and by description.** Some things we know directly, such as the colour and hardness we sense when we look at a table and touch it. Others we know only as whatever fits a description. The table itself is known in this second way, as the cause of what we sense ([*The Problems of Philosophy*](#russell-1912), 1912).
+
+**Truth is not usefulness.** Against [pragmatism](/positioning/subjects/p/pragmatism/) he argued that to call a belief true is not to say that it serves our purposes. On James's account it could be true that something exists although it does not ([1908a](#russell-1908)). Against [John Dewey](/positioning/persons/d/dewey/) he objected that thought which is only an instrument leaves us with a world of our own making ([1919](#russell-1919)).
+
+**Against Bergson.** In [Henri Bergson](/positioning/persons/b/bergson/) Russell saw a philosophy turned against the intellect ([1912b](#russell-1912b)).
 
 ---
 
 ## What philosophy is for
 
-"All sound philosophy should begin with an analysis of propositions", he wrote in his book on [Leibniz](#russell-1900) (1900). In [*Our Knowledge of the External World*](#russell-1914a) (1914) every philosophical problem, once analysed, turns out "to be not really philosophical at all, or else to be … logical".
-
-The last chapter of [*The Problems of Philosophy*](#russell-1912) gives a wider answer. "As soon as definite knowledge concerning any subject becomes possible, this subject ceases to be called philosophy, and becomes a separate science." Astronomy went this way, and psychology. What has no answer yet remains "to form the residue which is called philosophy". It is worth studying all the same, "not for the sake of any definite answers to its questions, since no definite answers can, as a rule, be known to be true, but rather for the sake of the questions themselves". [*A History of Western Philosophy*](#russell-1946) (1946) draws the map once more: between science, which has definite knowledge, and theology, which has dogma, lies "a No Man's Land", open to attack from both sides, and this is philosophy.
+**Questions more than answers.** When definite knowledge about a subject becomes possible, the subject stops being called philosophy and becomes a science of its own, as astronomy and psychology did. What has no answer yet remains as "the residue which is called philosophy". It is worth studying "for the sake of the questions themselves", which widen our idea of what is possible ([*The Problems of Philosophy*](#russell-1912), ch. 15). In [*A History of Western Philosophy*](#russell-1946) he calls philosophy a "No Man's Land" between science and theology. How the sciences left philosophy is told under [philosophy and the special sciences](/positioning/subjects/m/metaphilosophy/western/philosophy-and-the-special-sciences/).
 
 ---
 
-## Critics
+## Criticism
 
-**Bradley.** [F. H. Bradley](/positioning/persons/b/bradley/), the idealist he had left behind, pressed him in [1910](#bradley-1910). Russell wants a world of simple terms and external relations, and also speaks of unities "which cannot be analysed into terms and relations". "These two positions to my mind are irreconcilable." Russell [answered](#russell-1910b) that a unity can be analysed, but that no list of its parts will put it together again (both quoted by [Katarina Perovic](#perovic-2025)).
+**Descriptions.** [P. F. Strawson](#strawson-1950) (1950) held that someone who speaks of the present King of France does not assert that there is a king but takes it for granted (*presupposes* it). If there is none, what they say is neither true nor false. [Keith Donnellan](#donnellan-1966) (1966) added that a description can also be used just to point someone out, whether it fits or not. The debate continues ([Ludlow](#ludlow-2022)).
 
-**Strawson.** [P. F. Strawson](#strawson-1950) (1950) held that someone who says "The present King of France is bald" does not assert that there is a king, but takes it for granted. If there is none, the question of true or false does not arise. [Keith Donnellan](#donnellan-1966) (1966) found something right on both sides. A description may be used to speak of whoever fits it, or to point out someone the speaker has in view. The debate is still going on ([Peter Ludlow](#ludlow-2022)).
+**Relations.** Bradley found it inconsistent to hold that the world consists of simple things and also of unities that cannot be analysed into them ([1910](#bradley-1910)). Russell [answered](#russell-1910b) that a unity can be analysed, though a list of its parts does not make it up again ([Perovic](#perovic-2025)).
 
-**Newman.** If physics tells us only the structure of the world, it tells us almost nothing, the mathematician [Max Newman](#newman-1928) (1928) replied. Any collection of things can be given any structure, so long as there are enough of them. Russell wrote to Newman that he had been wrong about structure ([Russell Archives](https://bracers.mcmaster.ca/78793)).
+**Structure.** If physics tells us only structure, it tells us almost nothing, replied [Max Newman](#newman-1928) (1928), since any collection of enough things can be given any structure. Russell admitted this in a [letter](https://bracers.mcmaster.ca/78793).
 
 ---
 
@@ -78,18 +88,20 @@ The last chapter of [*The Problems of Philosophy*](#russell-1912) gives a wider 
 - <span id="ludlow-2022"></span>**[Ludlow, Peter](https://en.wikipedia.org/wiki/Peter_Ludlow)** (2022). [Descriptions](https://plato.stanford.edu/entries/descriptions/). *Stanford Encyclopedia of Philosophy* (first published 2 March 2004; substantive revision 21 September 2022).
 - <span id="newman-1928"></span>**[Newman, M. H. A.](https://en.wikipedia.org/wiki/Max_Newman)** (1928). [Mr. Russell's "causal theory of perception"](https://doi.org/10.1093/mind/XXXVII.146.137). *Mind* 37(146): 137–148.
 - <span id="perovic-2025"></span>**Perovic, Katarina** (2025). [Bradley's regress](https://plato.stanford.edu/entries/bradley-regress/). *Stanford Encyclopedia of Philosophy* (first published 1 November 2017; substantive revision 31 January 2025).
-- <span id="russell-1900"></span>**Russell, Bertrand** (1900). [*A Critical Exposition of the Philosophy of Leibniz*](https://archive.org/details/cu31924052172271). Cambridge: Cambridge University Press.
 - <span id="russell-1903"></span>**Russell, Bertrand** (1903). [*The Principles of Mathematics*](https://archive.org/details/principlesofmath01russ). Cambridge: Cambridge University Press.
 - <span id="russell-1905"></span>**Russell, Bertrand** (1905). [On denoting](https://doi.org/10.1093/mind/XIV.4.479). *Mind* 14(4): 479–493. Open text: [Wikisource](https://en.wikisource.org/wiki/On_Denoting).
-- <span id="russell-1910a"></span>**Russell, Bertrand** (1910). [*Philosophical Essays*](https://archive.org/details/philosophicaless00russ). London: Longmans, Green.
-- <span id="russell-1910b"></span>**Russell, Bertrand** (1910). [Some explanations in reply to Mr. Bradley](https://doi.org/10.1093/mind/XIX.1.373). *Mind* 19: 373–378.
-- <span id="russell-1912"></span>**Russell, Bertrand** (1912). [*The Problems of Philosophy*](https://www.gutenberg.org/ebooks/5827). London: Williams and Norgate.
-- <span id="russell-1914a"></span>**Russell, Bertrand** (1914). [*Our Knowledge of the External World as a Field for Scientific Method in Philosophy*](https://archive.org/details/cu31924093827008). Chicago and London: Open Court.
-- <span id="russell-1918"></span>**Russell, Bertrand** (1918). The philosophy of logical atomism. *The Monist* 28 (1918) and 29 (1919).
-- <span id="russell-1919a"></span>**Russell, Bertrand** (1919). [*Introduction to Mathematical Philosophy*](https://archive.org/details/cu31924001598188). London: George Allen and Unwin.
+- <span id="russell-1908"></span>**Russell, Bertrand** (1908a). Transatlantic "truth". *The Albany Review*, January 1908. Reprinted as "William James's conception of truth" in [*Philosophical Essays*](https://archive.org/details/philosophicaless00russ), 127–149. London: Longmans, Green, 1910 (quoted from p. 140).
+- <span id="russell-1908b"></span>**Russell, Bertrand** (1908b). [Mathematical logic as based on the theory of types](https://doi.org/10.2307/2369948). *American Journal of Mathematics* 30(3): 222–262.
+- <span id="russell-1910a"></span>**Russell, Bertrand** (1910a). [*Philosophical Essays*](https://archive.org/details/philosophicaless00russ). London: Longmans, Green.
+- <span id="russell-1910b"></span>**Russell, Bertrand** (1910b). [Some explanations in reply to Mr. Bradley](https://doi.org/10.1093/mind/XIX.1.373). *Mind* 19: 373–378.
+- <span id="russell-1912"></span>**Russell, Bertrand** (1912a). [*The Problems of Philosophy*](https://www.gutenberg.org/ebooks/5827). London: Williams and Norgate.
+- <span id="russell-1912b"></span>**Russell, Bertrand** (1912b). [The philosophy of Bergson](https://doi.org/10.5840/monist191222324). *The Monist* 22(3): 321–347.
+- <span id="russell-1918"></span>**Russell, Bertrand** (1918). The philosophy of logical atomism. *The Monist* 28 (1918; [lectures 1–2](https://archive.org/details/jstor-27900704)) and 29 (1919).
+- <span id="russell-1919"></span>**Russell, Bertrand** (1919). [Professor Dewey's "Essays in Experimental Logic"](https://archive.org/details/jstor-2940531). *The Journal of Philosophy, Psychology and Scientific Methods* 16(1): 5–26.
 - <span id="russell-1921"></span>**Russell, Bertrand** (1921). [*The Analysis of Mind*](https://www.gutenberg.org/ebooks/2529). London: George Allen and Unwin.
 - <span id="russell-1927"></span>**Russell, Bertrand** (1927). *The Analysis of Matter*. London: Kegan Paul, Trench, Trubner.
 - <span id="russell-1946"></span>**Russell, Bertrand** (1946). *A History of Western Philosophy*. London: George Allen and Unwin.
 - <span id="strawson-1950"></span>**[Strawson, P. F.](https://en.wikipedia.org/wiki/P._F._Strawson)** (1950). [On referring](https://doi.org/10.1093/mind/LIX.235.320). *Mind* 59(235): 320–344.
 - <span id="stubenberg-2023"></span>**Stubenberg, Leopold** and Donovan Wishon (2023). [Neutral monism](https://plato.stanford.edu/entries/neutral-monism/). *Stanford Encyclopedia of Philosophy* (first published 3 February 2005; substantive revision 31 January 2023).
+- <span id="tennant-2023"></span>**Tennant, Neil** (2023). [Logicism and neologicism](https://plato.stanford.edu/entries/logicism/). *Stanford Encyclopedia of Philosophy* (first published 21 August 2013; substantive revision 2 December 2023).
 - <span id="whitehead-1910"></span>**[Whitehead, Alfred North](/positioning/persons/w/whitehead/)** and Bertrand Russell (1910–13). *Principia Mathematica*, 3 volumes. Cambridge: Cambridge University Press.

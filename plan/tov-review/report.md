@@ -66,6 +66,12 @@ What the reports agree on:
 - **Seed *From arrow to historicity***: the sentence quoted from *The End of Certainty* is unchecked (book closed), and that Prigogine "generalised the point" of Schrödinger has no source.
 - **Seed *The turn in science***: Planck's quanta as "the move that removes the catastrophe" is true only in hindsight; the catastrophe was argued in 1905 and named in 1911. **Post of 2026-04-26** has the same order, and says the data required packets; his law fitted the data before the quanta came in.
 - **Post of 2026-08-28**: that thermodynamics "was dismantling" the view of time's arrow as an illusion is Prigogine's claim, and disputed.
+- **Post of 2026-04-11**: "languages in the way that Russell always wanted them to be": he wanted this for logic only, and said that daily language cannot be so.
+- **Post of 2026-09-04**: presents scaffolding as Vygotsky's idea worked into practice; word and practice come from Wood, Bruner and Ross (1976). (Also author point 16.)
+- **Post of 2026-09-12**: "nobody supplies a list of the impossible sentences" is given, like the point on correction, to Chomsky's review of 1959; both belong to the later argument from the poverty of the stimulus.
+- **Post of 2026-11-01**: Putnam "a realist again, if not a metaphysical one": he later called himself one, in a simple sense.
+- **Ring *Conceptual relativity***: "rational acceptability governs within a scheme" is a view Putnam gave up; it reads as if it lasted.
+- **Ring *Dialogism, pragmatism, deconstruction, cybernetics*** (twice) and **seed *Interrelational pluralism***: Bateson wrote "a difference which makes a difference", not "that makes"; the source is the lecture of 1970, which neither page lists.
 
 ## Lessons of batch 1 for the next batches
 

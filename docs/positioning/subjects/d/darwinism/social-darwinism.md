@@ -13,7 +13,7 @@ Among animals the strong survive and the weak die out. Is it the same among peop
 
 ## A phrase and its travels
 
-"This survival of the fittest, which I have here sought to express in mechanical terms, is that which Mr. Darwin has called 'natural selection, or the preservation of favoured races in the struggle for life'." So wrote [Herbert Spencer](/positioning/persons/s/spencer/) in [1864](#spencer-1864). The fittest are not the better ones, he explained later. Often what we find lower survives, as with parasites. [Alfred Russel Wallace](/positioning/persons/w/wallace/) pressed the phrase on Darwin, because *selection* sounds as if somebody chose. From 1869 Darwin used both.
+"This survival of the fittest, which I have here sought to express in mechanical terms, is that which Mr. Darwin has called 'natural selection, or the preservation of favoured races in the struggle for life'." So wrote [Herbert Spencer](/positioning/persons/s/spencer/) in [1864](#spencer-1864). The fittest are not the better ones, he explained later. Often what we find lower survives, as with parasites. [Alfred Russel Wallace](/positioning/persons/w/wallace/) pressed the phrase on Darwin, because *selection* sounds as if somebody chose. From 1868 Darwin used both expressions.
 
 ## Letting things run
 

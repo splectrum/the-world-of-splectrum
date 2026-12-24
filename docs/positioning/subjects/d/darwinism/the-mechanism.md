@@ -29,7 +29,7 @@ Sexual selection was historically underweighted in popular and even professional
 
 ## Common misunderstandings
 
-**"Survival of the fittest."** The phrase was coined by [Herbert Spencer](#spencer-1864) in *Principles of Biology* (1864), not by Darwin. [Darwin](#darwin-1869) adopted it in the fifth edition of *On the Origin of Species* (1869). As a shorthand it misleads: "fittest" suggests the strongest or most capable, where the technical meaning is differential reproductive success — a quiet, context-dependent, population-level quantity, not a measure of individual superiority.
+**"Survival of the fittest."** The phrase was coined by [Herbert Spencer](#spencer-1864) in *Principles of Biology* (1864), not by Darwin. [Darwin](#darwin-1869) used it from 1868, and in the *Origin of Species* from the fifth edition (1869). As a shorthand it misleads: "fittest" suggests the strongest or most capable, where the technical meaning is differential reproductive success — a quiet, context-dependent, population-level quantity, not a measure of individual superiority.
 
 **Selection as goal-directed.** The language of adaptation invites teleological reading — organisms evolve "in order to" survive, traits exist "for" a purpose. The mechanism itself contains no goals and no foresight. Traits that increase reproductive success in a given environment tend to persist; traits that do not tend to disappear. The apparent purposiveness of biological design is a product of cumulative selection, not evidence of directedness in the process.
 

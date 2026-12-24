@@ -29,7 +29,7 @@ Psychology, linguistics, computer science, philosophy and the study of the brain
 
 The robot Shakey, around 1970, was built in this way. With a camera it made itself a model of the room. It worked out a plan, and then it pushed a block. For some tasks it needed days ([Shapiro, Spaulding and Dove](#shapiro-2026)).
 
-**Against it.** Following rules is not yet understanding. This is what [John Searle](/positioning/persons/s/searle/) wanted to show with the man in the Chinese room, and he was answered that it is not the man who understands but the whole system. Let him learn all the rules by heart, Searle replied, and he still understands nothing. Hubert [Dreyfus](#dreyfus-1965) had said from 1965 on that what we know about our world cannot be put into explicit rules. Putnam later gave up his own idea.
+**Against it.** Following rules is not yet understanding. This is what [John Searle](/positioning/persons/s/searle/) wanted to show with the man in the Chinese room, and he was answered that it is not the man who understands but the whole system. Let him learn all the rules by heart, Searle replied, and he still understands nothing. Hubert [Dreyfus](#dreyfus-1965) had said from 1965 on that what we know about our world cannot be put into explicit rules. Putnam later gave the idea up: mental states, he came to hold, are not states of a computer.
 
 ---
 
