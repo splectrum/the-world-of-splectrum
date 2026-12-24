@@ -26,7 +26,7 @@ Lives in `plan/`, one folder per topic; discussion captures not yet placed go to
 
 - [ ] **Points from the rebuild rounds** (2026-12-23): the seed, ring, glossary and post wording the rebuilt pages no longer support, and the theses set aside, go to Jules one point at a time: `submissions/rebuild-rounds-author-points.md`. Outside the batches, still open: the light findings of 2d and 2e, among them *Indigenous North America* and the pages without critics (`submissions/site-review-2026-12-24.md`).
 
-- [ ] **Tone-of-voice review of the whole site** (Jules, 2026-12-24), active — `plan/tov-review/`: section by section, persons first; failed pages rebuilt where possible. Start at `plan.md`: where the work stands, the next batch, how a batch goes; tools and briefs in `tools/`, verdicts and recommendations in `report.md`. All person pages done (batch 32, 2026-12-24); next the 62 subject pages (first forty-eight done, 14 left). No deploy from `main` before the rework is done.
+- [ ] **Tone-of-voice review of the whole site** (Jules, 2026-12-24), active — `plan/tov-review/`: section by section, persons first; failed pages rebuilt where possible. Start at `plan.md`: where the work stands, the next batch, how a batch goes; tools and briefs in `tools/`, verdicts and recommendations in `report.md`. All person pages done (batch 32, 2026-12-24); next the 62 subject pages (first fifty-four done, 8 left). No deploy from `main` before the rework is done.
 
 - [ ] **New person pages** — `plan/thursday-sweeps/plan.md`: the remaining candidates (`plan/person-housekeeping/candidates.md`), with the brief for a page.
 

@@ -15,7 +15,7 @@ The surface disagreement is technical: can inorganic minerals exceed the biosign
 
 ## Hazen's broader programme
 
-[Robert Hazen](/positioning/persons/h/hazen/) (Carnegie Science) and collaborators have developed an account of mineral evolution: the evolutionary system of mineralogy. Earth's 5,000+ mineral species could not have arisen from chondrite-style chemistry alone. Minerals diversified through stages over Earth's history, driven by progressively richer geological conditions — initial cooling, water cycles, plate tectonics, mantle activity, oxygenation (driven by life), and eventually biology acting back on mineralogy.
+[Robert Hazen](/positioning/persons/h/hazen/) (Carnegie Science) and collaborators have developed the account of [mineral evolution](/positioning/subjects/m/mineral-evolution/) and the evolutionary system of mineralogy. Earth's 5,000+ mineral species could not have arisen from chondrite-style chemistry alone. Minerals diversified through stages over Earth's history, driven by progressively richer geological conditions — initial cooling, water cycles, plate tectonics, mantle activity, oxygenation (driven by life), and eventually biology acting back on mineralogy.
 
 The diversification required enabling conditions to accumulate over geological time. This is a path-matters claim about minerals, structurally similar to assembly theory's path-matters claim about molecules. The intellectual sympathy runs deeper than the specific dispute about threshold values.
 

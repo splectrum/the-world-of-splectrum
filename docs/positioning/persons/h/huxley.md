@@ -56,7 +56,7 @@ lastmod: 2026-12-24
 
 **Ethics has itself evolved**, objected [Herbert Spencer](/positioning/persons/s/spencer/) ([1897](#spencer-1897)). How then can it work against evolution?
 
-**Animals and early people help one another**, objected [Pyotr Kropotkin](/positioning/persons/k/kropotkin/), and he gathered cases of such help in [*Mutual Aid*](#kropotkin-1902) (1902).
+**Animals and early people help one another**, objected [Peter Kropotkin](/positioning/persons/k/kropotkin/), and he gathered cases of such help in [*Mutual Aid*](#kropotkin-1902) (1902).
 
 ---
 

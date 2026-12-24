@@ -48,7 +48,7 @@ Almost nothing is known of [Candrakīrti](https://plato.stanford.edu/entries/mad
 
 ## Criticism
 
-**Mere wrangling.** In Indian debate, to attack without stating a view of one's own counted as mere wrangling (*vitaṇḍā*). Bhāviveka had wanted to spare the school this charge, and blamed Buddhapālita, whom Candrakīrti defends, for inviting it ([Hayes](#hayes-2023)).
+**Cavil.** In Indian debate, to attack without stating a view of one's own counted as cavil, mere attack (*vitaṇḍā*). Bhāviveka had wanted to spare the school this charge, and blamed Buddhapālita, whom Candrakīrti defends, for inviting it ([Hayes](#hayes-2023)).
 
 **Ordinary usage left unexamined.** Refusing to analyse common ways of speaking leaves his project open to the charge of incoherence, [Arnold](#arnold-madhyamaka) has argued.
 

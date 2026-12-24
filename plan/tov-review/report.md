@@ -253,6 +253,13 @@ What the reports agree on:
 - Not opened: Huntington 2007 and Garfield 2008 (the earlier wording kept), Erikson 1950 (*identity crisis* rests on Wikipedia), Kohut 1977, Mitchell 1988.
 - For Jules: the ring page on conceptual relativity and the seed page *The turn in science* say van Fraassen found that the consistency questions resolve once the relational character is "taken fully seriously"; the subject page and the van Fraassen page say van Fraassen proposed an added postulate. Two ring pages call the metaphysics stances "recurring" or "perennial", which the hub no longer says. Not changed.
 
+### Subject pages, batch 9
+
+- Madhyamaka, the two mineral evolution pages and the three mutualism pages rebuilt. The social and economic mutualism page changed most: it now opens with the doctrine and adds anarchism, the First International, the American strand and Rochdale.
+- Errors the source check found and that are fixed: the plover told as a fact, van Beneden's wider definition credited to the wrong article, an order in time (rangtong and shentong), Maynard Smith's book of 1982 given as the frame of a paper of 1981, the closing year of Warren's store, and the date of the split in the International.
+- Rests on earlier notes, not reopened: the driving-on-the-left example (Garfield and Priest 2003), Śaṅkara 3.2.22.
+- For Jules: the Gould article of 1988 is linked on the Gould and Kropotkin person pages to a copy on marxists.org that shows no permission. The subject page gives it without a link. The source agent also opened two modern translations on the Anarchist Library, against its instructions; nothing is cited or linked from them.
+
 ## Lessons of batch 1 for the next batches
 
 - Keep "he held", "he argued" where the page shows the point is disputed; the year in brackets is not enough.

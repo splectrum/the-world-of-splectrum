@@ -1,11 +1,11 @@
 ---
 layout: default
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 title: "Mutualism"
-description: "Mutualism, give and take that serves both sides: among species in biology, and among people in Proudhon and after him. Does nature teach mutual help?"
+description: "Mutualism between species in biology and between people in Proudhon's social thought, and the dispute over whether nature teaches mutual aid."
 index_name: "Mutualism"
 field: "biology, social and economic thought"
-summary: "Mutualism names give and take that serves both sides. Biologists use it for species that help each other to live, and ask why neither cheats; Proudhon and those after him used it for a society built on fair exchange."
+summary: "Mutualism names give and take that serves both sides. Biologists, beginning with van Beneden, use it for species that gain from one another, and ask why neither cheats; Proudhon and those after him used it for a society built on fair exchange, an early form of anarchism. Whether nature teaches mutual aid was disputed between Huxley and Kropotkin."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Mutualism
@@ -14,25 +14,23 @@ summary: "Mutualism names give and take that serves both sides. Biologists use i
 
 {% include subject-summary.html %}
 
-A small bird, the plover, cleans the teeth of the crocodile. The bird is fed, and the crocodile has clean teeth. The zoologist [Pierre-Joseph van Beneden](/positioning/persons/v/van-beneden/) ([1875](#van-beneden-1875)) tells this. He called animals *mutualists* that live with one another without one of them being the parasite.
+---
 
-"Service for service, product for product, loan for loan, insurance for insurance, credit for credit," writes [Pierre-Joseph Proudhon](/positioning/persons/p/proudhon/) ([1865](#proudhon-1865)). So people should deal with one another. This too is called *mutualism*, and he had used the word before the zoologist did. That one of them took it from the other nobody has shown.
+The word has two uses. In **biology**, mutualism is a relation between species from which both gain, as when ants guard the tree that feeds them. In **social and economic thought**, it is [Pierre-Joseph Proudhon](/positioning/persons/p/proudhon/)'s name for a society built on fair exchange and free contract: "service for service, product for product, loan for loan" ([1865](#proudhon-1865)). Workers in Lyon had called themselves *Mutuellists* before Proudhon ([Shawn Wilbur](#wilbur-mutualism)), and Proudhon used the word before the zoologists did; that one took it from the other has not been shown. The zoologist [Pierre-Joseph van Beneden](/positioning/persons/v/van-beneden/) gave the name *mutualists* to animals that do one another a service ([1873](#van-beneden-1873)). A later book used it more widely than today, for animals that live on one another without being parasites or messmates ([1875](#van-beneden-1875)).
 
-- **[Mutualism in biology](/positioning/subjects/m/mutualism/biology/)**: ants and acacias, cleaner fish and their clients. Why does neither cheat? And what happens when it no longer pays?
-- **[Mutualism in social and economic thought](/positioning/subjects/m/mutualism/social-and-economic-thought/)**: Proudhon's fair exchange, the Americans who thought alike or built on it, the shop of the weavers of Rochdale, and the critics.
+Does nature teach mutual help? [Thomas Henry Huxley](/positioning/persons/h/huxley/) ([1888](#huxley-1888)) saw the animal world as "on about the same level as a gladiator's show", and society as setting limits to the struggle. [Peter Kropotkin](/positioning/persons/k/kropotkin/) ([1902](#kropotkin-1902)) answered with **mutual aid**, "as much a law of animal life as mutual struggle", so that people need no state to make them help one another. [Stephen Jay Gould](/positioning/persons/g/gould/) ([1988](#gould-1988)) holds that Kropotkin was right in the main, though Kropotkin sometimes wrote as if animals helped for the good of the species; and that nature does not tell us how to live.
 
-**Does nature teach us to help one another?** The world of animals is "on about the same level as a gladiator's show", wrote [Thomas Henry Huxley](/positioning/persons/h/huxley/) ([1888](#huxley-1888)). The first people lived no better. But society wants something else than nature does. It sets limits to the struggle.
-
-[Peter Kropotkin](/positioning/persons/k/kropotkin/) ([1902](#kropotkin-1902)) saw something else in nature. Pelicans fish together. Deer that have to cross the Amur gather from far and wide and go over together. Mutual aid is "as much a law of animal life as mutual struggle", and probably matters more. So people need not first be tamed by a state before they help one another.
-
-Kropotkin was right in the main, says [Stephen Jay Gould](/positioning/persons/g/gould/) ([1988](#gould-1988)), though he sometimes wrote as if animals helped for the good of the species. There is struggle against others, and there is struggle against the cold. But from neither can one learn how people should live.
+- **[Mutualism in biology](/positioning/subjects/m/mutualism/biology/)**: kinds of mutualism, why partners do not simply cheat, sanctions, breakdown and networks.
+- **[Mutualism in social and economic thought](/positioning/subjects/m/mutualism/social-and-economic-thought/)**: Proudhon's mutualism and its critics, anarchism, the American individualists and the co-operative movement.
 
 ---
 
 ## References
 
-- <span id="gould-1988"></span>**[Gould, Stephen Jay](/positioning/persons/g/gould/)** (1988). Kropotkin was no crackpot. *Natural History*.
+- <span id="gould-1988"></span>**[Gould, Stephen Jay](/positioning/persons/g/gould/)** (1988). Kropotkin was no crackpot. *Natural History* 97(7): 12–21.
 - <span id="huxley-1888"></span>**[Huxley, Thomas Henry](/positioning/persons/h/huxley/)** (1888). The struggle for existence: a programme. *The Nineteenth Century* 23, February 1888. Reprinted in [*The Popular Science Monthly* 32, April 1888](https://en.wikisource.org/wiki/Popular_Science_Monthly/Volume_32/April_1888/The_Struggle_for_Existence:_A_Programme); later collected as "The struggle for existence in human society".
 - <span id="kropotkin-1902"></span>**[Kropotkin, Peter](/positioning/persons/k/kropotkin/)** (1902). [*Mutual Aid: A Factor of Evolution*](https://archive.org/details/mutualaidfactoro1902krop). London: William Heinemann.
 - <span id="proudhon-1865"></span>**[Proudhon, Pierre-Joseph](/positioning/persons/p/proudhon/)** (1865). [*De la capacité politique des classes ouvrières*](https://archive.org/details/bub_gb_jy0x8gwYtFQC). Paris: E. Dentu.
+- <span id="van-beneden-1873"></span>**[van Beneden, Pierre-Joseph](/positioning/persons/v/van-beneden/)** (1873). [Un mot sur la vie sociale des animaux inférieurs](https://archive.org/details/bulletinsdelacad2361873acad). *Bulletins de l'Académie royale de Belgique*, 2nd series, 36: 779–796. English: [The social life of the lower animals](https://archive.org/details/jstor-2448420). *The American Naturalist* 8(9), 1874: 521–530.
 - <span id="van-beneden-1875"></span>**[van Beneden, Pierre-Joseph](/positioning/persons/v/van-beneden/)** (1875). [*Les commensaux et les parasites dans le règne animal*](https://archive.org/details/lescommensauxetl0000vanb_r7t6). Paris: Germer Baillière. English: [*Animal Parasites and Messmates*](https://archive.org/details/animalparasitesm00bene_1). London: Henry S. King, 1876.
+- <span id="wilbur-mutualism"></span>**Wilbur, Shawn P.** (n.d.). [Notes on the origins of the term mutualism, 1822–1850](https://libertarian-labyrinth.org/contrun/notes-on-the-origins-of-the-term-mutualism-1822-1850). Libertarian Labyrinth.
