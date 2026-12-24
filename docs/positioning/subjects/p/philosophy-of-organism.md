@@ -56,7 +56,7 @@ The reception runs on two largely distinct lines, with a partial bridge in recen
 
 [Charles Hartshorne](#hartshorne-1948) (1897–2000) at the University of Chicago was Whitehead's most systematic theological inheritor. His dipolar theism — God as in some respects eternal and immutable, in other respects temporal and passible — developed the God concept doctrinally in *The Divine Relativity* (1948). [John B. Cobb Jr.](https://en.wikipedia.org/wiki/John_B._Cobb) (1925–2024) at Claremont brought process thought into direct conversation with Christian doctrine — Christology, ecclesiology, economic justice. [David Ray Griffin](https://en.wikipedia.org/wiki/David_Ray_Griffin) (1939–2022), Cobb's student, worked on the problem of evil and panentheism, and co-edited the standard corrected edition of [*Process and Reality*](#whitehead-1978) (Free Press, 1978). The [Center for Process Studies](https://en.wikipedia.org/wiki/Center_for_Process_Studies), founded 1973 by Cobb and Griffin at Claremont, remains the institutional home. Feminist process theology (Marjorie Suchocki and others) developed substantially from the 1970s onward. [Cobb and Griffin](#cobb-1976)'s *Process Theology: An Introductory Exposition* appeared in 1976.
 
-This line takes Whitehead's God seriously, develops it doctrinally, and kept the corpus continuously in print through the second half of the twentieth century when analytic philosophy had largely set him aside.
+This line takes Whitehead's God seriously and develops it doctrinally.
 
 ### Continental-scholarly line
 
@@ -76,7 +76,7 @@ Harman has argued that there is a substantive divide within the contemporary rev
 
 **Eternal objects.** Whether they represent unwanted Platonist residue or a necessary feature of any account of stable form is a live question. The tension sits at the heart of how the system handles potentiality.
 
-**The speculative ambition.** Whitehead's project is unapologetically speculative — a categoreal scheme adequate to "any and all elements of human experience." For some this ambition is the philosophy of organism's strength; for others it is why mid-twentieth-century analytic philosophy set him aside and why the continental revival has been able to take him up.
+**The speculative ambition.** Whitehead's project is unapologetically speculative — a categoreal scheme adequate to "every element of our experience" ([1929](#whitehead-1929)). For some this ambition is the philosophy of organism's strength; for others it is why mid-twentieth-century analytic philosophy set him aside and why the continental revival has been able to take him up.
 
 ---
 

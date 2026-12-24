@@ -86,7 +86,7 @@ Did we then make the stars as well? That we have made our descriptions is easy t
 - <span id="cassirer-1944"></span>**[Cassirer, Ernst](/positioning/persons/c/cassirer/)** (1944). *An Essay on Man: An Introduction to a Philosophy of Human Culture*. New Haven: Yale University Press.
 - <span id="cassirer-1946"></span>**[Cassirer, Ernst](/positioning/persons/c/cassirer/)** (1946). *The Myth of the State*. New Haven: Yale University Press.
 - <span id="floyd-2026"></span>**[Floyd, Juliet](https://en.wikipedia.org/wiki/Juliet_Floyd)** (2026). [Susanne Langer](https://plato.stanford.edu/entries/langer/). *Stanford Encyclopedia of Philosophy* (first published 21 May 2026).
-- <span id="friedman-2000"></span>**[Friedman, Michael](https://en.wikipedia.org/wiki/Michael_Friedman_%28philosopher%29)** (2000). *A Parting of the Ways: Carnap, Cassirer, and Heidegger*. Chicago: Open Court.`
+- <span id="friedman-2000"></span>**[Friedman, Michael](https://en.wikipedia.org/wiki/Michael_Friedman_%28philosopher%29)** (2000). *A Parting of the Ways: Carnap, Cassirer, and Heidegger*. Chicago: Open Court.
 - <span id="friedman-2022"></span>**[Friedman, Michael](https://en.wikipedia.org/wiki/Michael_Friedman_%28philosopher%29)** (2022). [Ernst Cassirer](https://plato.stanford.edu/entries/cassirer/). *Stanford Encyclopedia of Philosophy* (first published 30 June 2004; substantive revision 27 February 2022).
 - <span id="goodman-1968"></span>**[Goodman, Nelson](/positioning/persons/g/goodman/)** (1968). *Languages of Art: An Approach to a Theory of Symbols*. Indianapolis: Bobbs-Merrill.
 - <span id="goodman-1978"></span>**[Goodman, Nelson](/positioning/persons/g/goodman/)** (1978). *Ways of Worldmaking*. Indianapolis: Hackett.

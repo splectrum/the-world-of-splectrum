@@ -23,7 +23,7 @@ The disclosive stance neither builds metaphysical systems nor declares the quest
 
 ## Embodiment and interpretation
 
-[Merleau-Ponty](/positioning/persons/m/merleau-ponty/) seated disclosure in the body. The world is given first through perception, and perception is not a mental operation on raw data but the body's lived engagement with its surroundings; the world arrives already structured by the body's orientation and habit. His late work on the *flesh* presses toward a notion of a single sensible fabric in which perceiver and perceived are folded together, dissolving the spectator's distance entirely.
+[Merleau-Ponty](/positioning/persons/m/merleau-ponty/) seated disclosure in the body. The world is given first through perception, and perception is not a mental operation on raw data but the body's lived engagement with its surroundings; the world arrives already structured by the body's orientation and habit. His late work on the *flesh* presses toward a notion of a single sensible fabric in which perceiver and perceived are folded together, so that the spectator is no longer outside what is seen.
 
 The hermeneutic tradition ([hermeneutics](/positioning/subjects/h/hermeneutics/)) extends the stance from perception to understanding. For [Gadamer](/positioning/persons/g/gadamer/), understanding is not a method an interpreter applies from outside but the way a situated, historically formed interpreter is always already underway within what is to be understood. There is no neutral vantage; the interpreter's own horizon is the condition of any disclosure, not an obstacle to it. Meaning emerges in the meeting of horizons rather than being recovered intact from a text or a world held at arm's length.
 

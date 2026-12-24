@@ -91,7 +91,7 @@ His later work on painting ([*"Eye and Mind"*](#merleau-ponty-1961), 1961; [*"C�
 
 [Martin Heidegger's](#heidegger-1935) ["The Origin of the Work of Art"](#heidegger-1935) (1935/36) treats art not as representation or expression but as a "setting-to-work of truth" — truth (*aletheia*, unconcealment) happens in the artwork. Art is not subordinate to philosophy; it is an independent site where truth occurs. In the [*Letter on Humanism*](#heidegger-1947) (1947) he says it of language itself: "Language is the house of Being. In its home man dwells." Poetry is the paradigmatic form of language because it preserves language's capacity to disclose Being rather than merely representing entities.
 
-Heidegger explicitly rejects "aesthetics" as a discipline — a product, he argues, of the subjectivisation of art completed by Kant. He is placed here all the same: what aesthetics is about — the artwork, poetry, language — is in these texts a place where truth happens.
+Heidegger explicitly rejects "aesthetics" as a discipline — a product, he argues, of the turn to the subject in modern thought. He is placed here all the same: what aesthetics is about — the artwork, poetry, language — is in these texts a place where truth happens.
 
 ### Gadamer — art as truth, against Kant (1960)
 

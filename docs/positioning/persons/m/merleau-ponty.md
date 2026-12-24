@@ -1,48 +1,74 @@
 ---
 layout: default
-lastmod: 2026-12-04
+lastmod: 2026-12-24
 title: "Maurice Merleau-Ponty (1908–1961)"
-description: "Merleau-Ponty's phenomenology of the body: perception and habit, expression and language, the other and the common world, and the late ontology of flesh."
-summary: 'A French philosopher of phenomenology who made the lived body the subject of perception in *Phenomenology of Perception* (1945). Known for the habitual body, motor intentionality, speech as gesture, intercorporeality, institution, and the late ontology of flesh and chiasm in *The Visible and the Invisible*.'
+description: "Maurice Merleau-Ponty, philosopher of the body: perception, motor intentionality, habit, speech as gesture, situated freedom, painting and flesh."
+summary: 'Maurice Merleau-Ponty was the French philosopher who made the *lived body* the centre of phenomenology. We do not first have a mind and then a body that serves it, he argued: the body itself perceives, moves among things with a sense of its own (*motor intentionality*), and speaks. Perception is neither a sum of sensations nor a judgement about them, but our first contact with a world that already has meaning (*primacy of perception*). Others we meet through the body too, and our freedom always works from a situation. Later he described body and world as one element, the *flesh*.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Merleau-Ponty
 
 # Maurice Merleau-Ponty (1908–1961)
 
-[Maurice Merleau-Ponty](https://plato.stanford.edu/entries/merleau-ponty/), the French philosopher of [*Phenomenology of Perception*](#merleau-ponty-1945), was born in Rochefort-sur-Mer in 1908. He studied at the École Normale Supérieure. As a young man he befriended [Beauvoir](/positioning/persons/b/beauvoir/) and [Lévi-Strauss](/positioning/persons/l/levi-strauss/), heard [Husserl](/positioning/persons/h/husserl/)'s 1929 Paris lectures, and in 1939 was the first outside visitor to the Husserl Archives in Louvain. [*The Structure of Behavior*](#merleau-ponty-1942) (1942) and [*Phenomenology of Perception*](#merleau-ponty-1945) (1945) were his two doctoral theses. In 1945 he founded *Les Temps modernes* with [Sartre](/positioning/persons/s/sartre/) and Beauvoir, and was its political editor until 1952. He taught psychology at Lyon, held the chair of child psychology and pedagogy at the Sorbonne (1949–1952), and in 1952 was elected to the chair of philosophy at the Collège de France, at forty-four the youngest ever elected to it. He was the leading academic proponent of existentialism and [phenomenology](/positioning/subjects/p/phenomenology/) in post-war France. Political differences with Sartre led him to leave the journal in 1952–53; the break became public with [*Adventures of the Dialectic*](#merleau-ponty-1955) (1955). He died of a heart attack in Paris on 3 May 1961, at 53. [*The Visible and the Invisible*](#merleau-ponty-1964) (1964) and [*The Prose of the World*](#merleau-ponty-1969) (1969) were published from his manuscripts by [Claude Lefort](#merleau-ponty-1964).
+{% include person-summary.html %}
 
-He drew on Gestalt psychology and neurology, [psychoanalysis](/positioning/subjects/p/psychoanalysis/), Marxism and [Saussure](/positioning/persons/s/saussure/)'s linguistics, and on [Bergson](/positioning/persons/b/bergson/), Husserl, [Heidegger](/positioning/persons/h/heidegger/) and [Scheler](/positioning/persons/s/scheler/). His work runs on in the French thinkers who followed him, among them [Foucault](/positioning/persons/f/foucault/), [Deleuze](/positioning/persons/d/deleuze/) and [Derrida](/positioning/persons/d/derrida/), in feminist and critical phenomenology, in environmental philosophy, and in embodied and [enactive](/positioning/subjects/e/enactivism/) cognitive science.
-
----
-
-## Key concepts
-
-**The lived body (*le corps propre*).** The body is, in his words, "a natural self and, as it were, the subject of perception" ([tr. Smith](#merleau-ponty-1945), p. 206); it forms "between the pure subject and the object a third genus of being", at which point "the subject loses its purity and its transparency" (p. 350). Perception, movement, and expression are not separate faculties but aspects of a single bodily involvement. "The body is our general medium for having a world" (p. 146). The phantom limb shows "the ambiguity of knowledge": "our body comprises as it were two distinct layers, that of the customary body and that of the body at this moment", and the amputee's habitual body still reaches for a world his present body can no longer act in (p. 82). The brain-injured patient Schneider, studied by Gelb and Goldstein, shows by its loss what lies between movement as a mechanical process and thought about movement: a "motor intentionality" (p. 110). The body's pre-conscious system of movements and spatial equivalences is the *body schema* (as the [*Stanford Encyclopedia*](#toadvine-2023) glosses it).
-
-**The habitual body.** Past activity sediments into habit, which takes on a general and anonymous character: the body "develops our personal acts into stable dispositional tendencies", as in "motor habits such as dancing" ([p. 146](#merleau-ponty-1945)). Each new perception meets a body already shaped by what came before.
-
-**Perception as primary.** Against both empiricism (perception as passive reception of sense data) and intellectualism (perception as judgement applied to sensations), Merleau-Ponty argues that perception is the body's direct engagement with its surroundings — always perspectival, always partial, always from here. For him the figure on a background is "the very definition of the phenomenon of perception": "Each part arouses the expectation of more than it contains, and this elementary perception is therefore already charged with meaning" ([p. 4](#merleau-ponty-1945)). [*The Primacy of Perception*](#merleau-ponty-1947a) (lecture 1946, published 1947) is his summary and defence of *Phenomenology of Perception*.
-
-**The reduction.** [*Phenomenology of Perception*](#merleau-ponty-1945) keeps Husserl's reduction but marks its limit: "The most important lesson which the reduction teaches us is the impossibility of a complete reduction." Because we are in the world, and our reflection runs in the very flux it tries to seize, "there is no thought which embraces all our thought" (Preface, p. xiv).
-
-**Behaviour and form.** [*The Structure of Behavior*](#merleau-ponty-1942) (1942), drawing on Kurt Goldstein and the Gestalt theorists, holds, in the [*Stanford Encyclopedia*](#toadvine-2023)'s summary, that the organism "is not passive but imposes its own conditions between the given stimulus and the expected response"; physiology and behaviour are "forms", "total processes whose properties are not the sum of those which the isolated parts would possess". Matter, life and mind are successive orders of such structures, and their integration "is never absolute and always fails" (both as the [*Stanford Encyclopedia*](#toadvine-2023) quotes them).
-
-**Expression and language.** Speech, in [*Phenomenology of Perception*](#merleau-ponty-1945), is a bodily gesture: "The spoken word is a gesture, and its meaning, a world." Its meaning is read in it, not inferred behind it: "The gesture does not make me think of anger, it is anger itself" (p. 184). Nor does speech clothe a finished thought: "speech, in the speaker, does not translate ready-made thought, but accomplishes it" (p. 178). He distinguishes "the word in the speaking", where meaning is still coming into being, from "the spoken word", which "enjoys available significances as one might enjoy an acquired fortune" (p. 197; often rendered "speaking speech" and "spoken speech"). After 1945 expression moved to the centre of his work. From Saussure he took that "taken singly, signs do not signify anything", so that language is "made of differences without terms" ("Indirect Language and the Voices of Silence", 1952, in [*Signs*](#merleau-ponty-1960), tr. McCleary, p. 39). He set painting beside language, from ["Cézanne's Doubt"](#merleau-ponty-1948) to ["Eye and Mind"](#merleau-ponty-1961) (1961). "Eye and Mind" takes up painting, vision and the critique of [Descartes](/positioning/persons/d/descartes/)'s *Optics*. [*The Prose of the World*](#merleau-ponty-1969) (drafted 1950–51) treats expression and literary language.
-
-**The other and the common world.** [*Phenomenology of Perception*](#merleau-ponty-1945) grants solipsism its truth. There is "the indeclinable I" (p. 358), and "a solipsism rooted in living experience and quite insurmountable" (p. 358): "The truth of solipsism is there" (p. 360). In the Cogito chapter he speaks of a tacit cogito, "myself experienced by myself" (p. 403). Then the book refuses the dilemma: "Solitude and communication cannot be the two horns of a dilemma, but two 'moments' of one phenomenon, since in fact other people do exist for me" (p. 359). The way to the other runs first through the body: my body discovers in the other's body "a miraculous prolongation of my own intentions", and "my body and the other person's are one whole, two sides of one and the same phenomenon" (p. 354). And it runs through language: "In the experience of dialogue, there is constituted between the other person and myself a common ground… we co-exist through a common world" (p. 354). Even the solipsist depends on it: "I can evolve a solipsist philosophy but, in doing so, I assume the existence of a community of men endowed with speech, and I address myself to it" (p. 360). Against Sartre's look he answers that "the other's gaze transforms me into an object, and mine him, only if both of us withdraw into the core of our thinking nature", and that the objectification is felt as unbearable "only because it takes the place of possible communication"; "The refusal to communicate, however, is still a form of communication" (p. 361). The term *intercorporeality* comes later, in [*Signs*](#merleau-ponty-1960) (1960): "he and I are like organs of one single intercorporeality" (p. 168). Understanding another is not a mental operation but a bodily and a spoken one.
-
-**Institution, history and politics.** In ["Indirect Language and the Voices of Silence"](#merleau-ponty-1960) (1952) he took up Husserl's *Stiftung* as *institution*, which the [*Stanford Encyclopedia*](#toadvine-2023) glosses as "the creative establishment of a new field of meaning that opens an historical development"; his 1954–55 Collège de France course developed it (published as [*Institution and Passivity*](#merleau-ponty-2003)). [*Humanism and Terror*](#merleau-ponty-1947b) (1947), an answer to Koestler's *Darkness at Noon*, read the Moscow trials and ended in a wait-and-see Marxism. [*Adventures of the Dialectic*](#merleau-ponty-1955) (1955) gave that position up for a non-communist left: against a philosophy for which, as he read it, there are only "things" and "men", he set an "interworld, which we call history, symbolism, truth-to-be made" ([tr. Bien](#merleau-ponty-1955), p. 200, as [Landes](#landes-2013) quotes it), and he charged Sartre's politics with "ultrabolshevism". Reading Mauss in the light of Lévi-Strauss's social anthropology, he suggested that exchange "would not be an effect of society but society itself in act" ([*Signs*](#merleau-ponty-1960), p. 116). [*Adventures of the Dialectic*](#merleau-ponty-1955) also treats Weber, Lukács and the dialectic.
-
-**Nature.** His Collège de France [lectures on nature](#merleau-ponty-1995) (published 1995) took up, among others, Schelling and Bergson, reconstructed [Whitehead](/positioning/persons/w/whitehead/)'s account of nature as "process", and turned in the second year to biology and a critique of [von Uexküll](/positioning/persons/v/von-uexkull/)'s *Umwelt* (as [Landes](#landes-2013) reports them).
-
-**Flesh and chiasm.** In [*The Visible and the Invisible*](#merleau-ponty-1964) — a manuscript and working notes from 1959–61, Merleau-Ponty turns the body–world relation into an ontology. The touching hand can be touched, the seeing eye can be seen: the body is sensible and sentient at once, and to see, as the [*Stanford Encyclopedia*](#toadvine-2023) puts it, "my body must be part of the visible and capable of being seen". The same reversibility runs between the body and things, between bodies ("The handshake too is reversible", as the [*Stanford Encyclopedia*](#toadvine-2023) quotes it) and between perception and language. He calls the common element *flesh* (*la chair*), which "has no name in any philosophy" (p. 147, as [Landes](#landes-2013) quotes it), closest to the classical notion of an element; *chiasm*, a crossing, names its structure, and his *entrelacs*, intertwining, renders Husserl's *Verflechtung*. The reversal never closes: touching and touched never strictly coincide, and the gap between them (*écart*) belongs to the account.
+[Merleau-Ponty](https://plato.stanford.edu/entries/merleau-ponty/) was born in Rochefort-sur-Mer in 1908 and studied at the École Normale Supérieure in Paris. In 1939 he was the first visitor from outside to the archives of [Edmund Husserl](/positioning/persons/h/husserl/) in Louvain. In 1945 he founded the journal *Les Temps modernes* with [Jean-Paul Sartre](/positioning/persons/s/sartre/), [Simone de Beauvoir](/positioning/persons/b/beauvoir/) and others, and he left it in 1953 over politics. He taught in Lyon, then child psychology at the Sorbonne, and from 1952 philosophy at the Collège de France. He died in Paris in 1961. *The Visible and the Invisible* was left unfinished and published by Claude Lefort.
 
 ---
 
-## Where Merleau-Ponty stops
+## Perception and the body
 
-Merleau-Ponty died in 1961 with *The Visible and the Invisible* unfinished; his accounts of institution and of nature survive in course notes. The late ontology has been pressed from two sides, as the [*Stanford Encyclopedia*](#toadvine-2023) reports them: [Derrida](#derrida-2000), in [*On Touching*](#derrida-2000) (2000), criticises the account of touch and flesh for a tendency to privilege immediacy, continuity and coincidence over rupture and distance, while suspending judgement on how the two tendencies relate in the final writings; [Irigaray](#irigaray-1984) suggests that the ontology of flesh leans on feminine and maternal metaphors while leaving sexual difference unseen.
+**The primacy of perception** means that all knowledge rests on perception, our first contact with the world ([1947a](#merleau-ponty-1947a)). Perception is neither a sum of sensations (*empiricism*) nor a judgement about them (*intellectualism*), Merleau-Ponty argued in [*Phenomenology of Perception*](#merleau-ponty-1945) (1945). Both take a finished world for granted, he held, while we always see a figure on a background, from somewhere, and already with meaning.
+
+**The lived body** (*corps propre*) is the body that we are, and not a thing that we have. Husserl had begun to describe it, and Merleau-Ponty put it at the centre of [phenomenology](/positioning/subjects/p/phenomenology/). It is neither a pure subject nor an object, Merleau-Ponty held, but the way in which there is a world for us: "The body is our general medium for having a world" ([1945](#merleau-ponty-1945), tr. Smith). In a *phantom limb* people still feel an arm that they have lost. He explained this by habit: the body still reaches for what it can no longer grasp. [Enactivism](/positioning/subjects/e/enactivism/) later built on this view of the body.
+
+**Motor intentionality** is the directedness of a movement at a thing, without a thought in between. A hand that reaches for a cup already knows the cup's place and shape. Merleau-Ponty showed this by its loss. A brain-injured man called Schneider could still slap a mosquito on his skin, but could not simply point to the spot when he was asked.
+
+**The body schema** is the order in which the movements and positions of our body belong together, before we are conscious of it. By it we know without looking where our body is and what it can do here and now ([Ted Toadvine](#toadvine-2023)).
+
+**Habit**, or the *habitual body*, is past activity that has settled in the body. Whoever has learnt to dance no longer thinks of the steps. For Merleau-Ponty such a skill becomes general and almost anonymous, and every new perception meets a body that has been shaped in this way ([1945](#merleau-ponty-1945)).
+
+**Behaviour as form.** A living thing does not merely receive stimuli, he had argued in [*The Structure of Behavior*](#merleau-ponty-1942) (1942), but helps to settle what counts as one. Its behaviour is a whole that is more than its parts (*form*, or *Gestalt*). Matter, life and mind are for him three levels of such order.
+
+---
+
+## Speech, others, freedom
+
+**Speech as gesture.** A word carries its meaning in itself, as an angry gesture carries the anger, and does not only stand for a thought behind it, Merleau-Ponty held. "The gesture does not make me think of anger, it is anger itself." So speech does not translate a finished thought, but "accomplishes it" ([1945](#merleau-ponty-1945), tr. Smith).
+
+**Speaking and spoken speech.** Merleau-Ponty distinguished *speaking speech*, in which a meaning comes into being for the first time, from *spoken speech*, which uses meanings that are settled already. What is new in the one becomes settled in the other.
+
+**Signs and their differences.** From [Ferdinand de Saussure](/positioning/persons/s/saussure/) he later took the idea that signs mean something only by their differences ([*Signs*](#merleau-ponty-1960), 1960).
+
+**Intercorporeality** is Merleau-Ponty's later word for the way in which people meet each other: through the body, before they infer anything about each other. The other and I "are like organs of one single intercorporeality", he wrote ([1960](#merleau-ponty-1960), tr. McCleary). In dialogue two people come to share a common ground. Yet I never live the experience of another, and this is for him the truth in *solipsism*, the view that I can be sure only of myself. But one need not choose, he held: "Solitude and communication cannot be the two horns of a dilemma, but two 'moments' of one phenomenon" ([1945](#merleau-ponty-1945), tr. Smith).
+
+**Situated freedom.** Freedom is neither total nor nothing, Merleau-Ponty held in the last chapter of the book of [1945](#merleau-ponty-1945). Habits, earlier choices and circumstances have weight, but they are also the ground from which we act. He argued this against Sartre, for whom freedom was absolute.
+
+**The reduction cannot be completed.** Husserl had asked philosophers to step back from their belief in the world (*reduction*). What one learns by trying, Merleau-Ponty held, is that it can never be done completely, since we are in the world already when we begin to think.
+
+---
+
+## Painting and flesh
+
+**Painting** shows how things become visible, Merleau-Ponty held. On his reading, Paul Cézanne tried to paint how the world comes to be seen, before we have sorted it into things (["Cézanne's Doubt"](#merleau-ponty-1948), 1945). In ["Eye and Mind"](#merleau-ponty-1961) (1961) he argued against [René Descartes](/positioning/persons/d/descartes/), who explained seeing as a work of thought. A painter can see and paint things, he answered, because the painter's body is of the same stuff as they are. More is told under [the counter-current](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/).
+
+**Flesh** (*la chair*) is his name for what body and world have in common. He did not mean a material, but an *element* in the old sense, as people once spoke of water or air ([*The Visible and the Invisible*](#merleau-ponty-1964), 1964). Whoever sees can be seen, and the hand that touches can be touched (*reversibility*). The two sides cross over into each other, and he called this crossing the *chiasm*. But they never coincide: a gap always remains between touching and being touched (*écart*). More is told under [the disclosive branch](/positioning/subjects/m/metaphysics/the-disclosive-branch/).
+
+---
+
+## History and politics
+
+**Institution** is an event that opens a field in which more can follow, such as a new way of painting ([lectures of 1954–55](#merleau-ponty-2003)). With it Merleau-Ponty described how meaning arises in history.
+
+**From Marxism to a non-communist left.** In [*Humanism and Terror*](#merleau-ponty-1947b) (1947) he still wanted to wait and see what would come of communism. In [*Adventures of the Dialectic*](#merleau-ponty-1955) (1955) he gave this up, and charged Sartre with *ultrabolshevism*, a defence of communism that rests on pure will.
+
+---
+
+## Criticism
+
+**Too much closeness.** Merleau-Ponty's account of touch tends to favour closeness and unity over distance, objected [Jacques Derrida](#derrida-2000) (2000), though he left the final judgement open ([Toadvine](#toadvine-2023)).
+
+**Sexual difference.** The *flesh* borrows images of the feminine and maternal, and passes over the difference between the sexes, objected [Luce Irigaray](#irigaray-1984) (1984; [Toadvine](#toadvine-2023)).
 
 ---
 
@@ -50,7 +76,6 @@ Merleau-Ponty died in 1961 with *The Visible and the Invisible* unfinished; his 
 
 - <span id="derrida-2000"></span>**[Derrida, Jacques](/positioning/persons/d/derrida/)** (2000). *Le toucher, Jean-Luc Nancy*. Paris: Galilée. English: *On Touching—Jean-Luc Nancy*, tr. Christine Irizarry. Stanford: Stanford University Press, 2005.
 - <span id="irigaray-1984"></span>**[Irigaray, Luce](https://en.wikipedia.org/wiki/Luce_Irigaray)** (1984). *Éthique de la différence sexuelle*. Paris: Minuit. English: *An Ethics of Sexual Difference*, tr. Carolyn Burke and Gillian C. Gill. Ithaca: Cornell University Press, 1993.
-- <span id="landes-2013"></span>**Landes, Donald A.** (2013). *The Merleau-Ponty Dictionary*. London: Bloomsbury.
 - <span id="merleau-ponty-1942"></span>**Merleau-Ponty, Maurice** (1942). *La structure du comportement*. Paris: Presses Universitaires de France. English: *The Structure of Behavior*, tr. Alden L. Fisher. Boston: Beacon Press, 1963.
 - <span id="merleau-ponty-1945"></span>**Merleau-Ponty, Maurice** (1945). *Phénoménologie de la perception*. Paris: Gallimard. Quoted from *Phenomenology of Perception*, tr. Colin Smith. London: Routledge & Kegan Paul, 1962.
 - <span id="merleau-ponty-1947a"></span>**Merleau-Ponty, Maurice** (1947a). Le primat de la perception et ses conséquences philosophiques. *Bulletin de la Société française de philosophie* 41(4). English: "The primacy of perception and its philosophical consequences", in *The Primacy of Perception*, ed. James M. Edie. Evanston: Northwestern University Press, 1964.
@@ -60,11 +85,9 @@ Merleau-Ponty died in 1961 with *The Visible and the Invisible* unfinished; his 
 - <span id="merleau-ponty-1960"></span>**Merleau-Ponty, Maurice** (1960). *Signes*. Paris: Gallimard. Quoted from *Signs*, tr. Richard C. McCleary. Evanston: Northwestern University Press, 1964.
 - <span id="merleau-ponty-1961"></span>**Merleau-Ponty, Maurice** (1961). L'Œil et l'esprit. *Art de France* 1. English: "Eye and mind", tr. Carleton Dallery, in *The Primacy of Perception*, ed. James M. Edie. Evanston: Northwestern University Press, 1964.
 - <span id="merleau-ponty-1964"></span>**Merleau-Ponty, Maurice** (1964). *Le visible et l'invisible*, ed. [Claude Lefort](https://en.wikipedia.org/wiki/Claude_Lefort). Paris: Gallimard. English: *The Visible and the Invisible*, tr. Alphonso Lingis. Evanston: Northwestern University Press, 1968.
-- <span id="merleau-ponty-1969"></span>**Merleau-Ponty, Maurice** (1969). *La prose du monde*, ed. Claude Lefort. Paris: Gallimard. English: *The Prose of the World*, tr. John O'Neill. Evanston: Northwestern University Press, 1973.
-- <span id="merleau-ponty-1995"></span>**Merleau-Ponty, Maurice** (1995). *La nature: Notes, cours du Collège de France*, ed. Dominique Séglard. Paris: Seuil. English: *Nature: Course Notes from the Collège de France*, tr. Robert Vallier. Evanston: Northwestern University Press, 2003.
 - <span id="merleau-ponty-2003"></span>**Merleau-Ponty, Maurice** (2003). *L'institution, la passivité: Notes de cours au Collège de France (1954–1955)*. Paris: Belin. English: *Institution and Passivity*, tr. Leonard Lawlor and Heath Massey. Evanston: Northwestern University Press, 2010.
 - <span id="toadvine-2023"></span>**Toadvine, Ted** (2023). [Maurice Merleau-Ponty](https://plato.stanford.edu/entries/merleau-ponty/). *Stanford Encyclopedia of Philosophy* (first published 14 September 2016; substantive revision 28 September 2023).
 
 ---
 
-See also: [The counter-current](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/) · [Cognition in Core Philosophy](/positioning/subjects/c/cognition/philosophy/core/) · [The disclosive branch](/positioning/subjects/m/metaphysics/the-disclosive-branch/) · [Where the stances combine](/positioning/subjects/m/metaphysics/where-the-stances-combine/) · [Metaphysics](/positioning/subjects/m/metaphysics/)
+See also: [Cognition in core philosophy](/positioning/subjects/c/cognition/philosophy/core/) · [Where the stances combine](/positioning/subjects/m/metaphysics/where-the-stances-combine/)

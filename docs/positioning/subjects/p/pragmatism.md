@@ -46,7 +46,7 @@ Descartes wanted to doubt everything first. One cannot do this on purpose, says 
 
 All three ask what we are doing when we call something true ([John Capps](#capps-2023) compares them). [Bertrand Russell](/positioning/persons/r/russell/) ([1910](#russell-1910a)) objected: "when we say that a belief is true, the thought we wish to convey is not the same thought as when we say that the belief furthers our purposes" (as Capps quotes him). James had already answered an article by Russell of 1908. He had been misunderstood, he said: good consequences are not a sign by which one tells that a belief is true, but the reason why we call beliefs true at all ([1909](#james-1909b)).
 
-**May one believe without enough evidence?** Never, said W. K. Clifford ([1877](#clifford-1877)). James ([1897](#james-1897)) allowed it where the choice is living, forced and momentous. Peirce found this very exaggerated.
+**May one believe without enough evidence?** Never, said W. K. Clifford ([1877](#clifford-1877)). James ([1897](#james-1897)) allowed it where the choice is living, forced and momentous. In a letter to James, Peirce called the essay "a very exaggerated utterance" ([Legg and Hookway](#legg-2024), after [Cheryl Misak](#misak-2013)).
 
 ---
 

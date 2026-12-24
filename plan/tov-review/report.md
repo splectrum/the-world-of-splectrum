@@ -105,6 +105,18 @@ What the reports agree on:
 - **Post of 2026-09-20** (Baars): an unseen stimulus "produces only early, local activation", and seen and unseen part "cleanly", is too strong. Safe: "mainly early activation that soon fades".
 - **Vocabulary, *SPLectrum* index** (Lyotard): a metanarrative that "would subordinate other language games" is a derived gloss. For Lyotard it is a story by which knowledge justifies itself.
 - **Post of 2026-10-20** (Moffett): "Nothing about interaction", although the definition it quotes begins with "cooperative", a word Moffett later dropped. "A genetic relationship" is Gordon's wording of 2010 and was not found to stand in the commentary of 2012. Moffett softened the threshold of a million because of the commentators. What the post says of Lester and Gruber and of Suarez and Suhr could not be checked (texts closed).
+- **Post of 2026-04-01** (Husserl, Merleau-Ponty): mirror neurons "found proof" is too strong, since what they show is disputed. The Royaumont quotation "I do not see much that separates us" was not found. "From outside" and "from the inside" look exchanged.
+- **Post of 2026-04-21** (Merleau-Ponty): "Decades before neuroscience confirmed it" has the same difficulty.
+- **Seed *Philosophical*** and **post of 2026-04-06**: experience "from the inside" does not fit Husserl well: consciousness is for him always directed at something, and is not an inside that one looks out of.
+- **Post of 2026-03-22** (Wittgenstein): quotes *Philosophical Investigations* § 43 with a cut that is not marked.
+- **Seed *Philosophical*** (Wittgenstein): the point about signs that it gives him is Saussure's.
+- **Seed *Two-pronged anti-representationalism*** (Rorty, Wittgenstein, Whitehead): gives Rorty a theory of truth, which he said he did not have; counts the later Wittgenstein among the pragmatists; and has Whitehead trace the split of nature in 1920 to Galileo and Descartes, whom he names only in 1925.
+- **Post of 2026-08-20** (Kant): "Out of the crooked timber of humanity, no straight thing was ever made" is Isaiah Berlin's English. Kant says that nothing *entirely* straight can be made of it.
+- **Seed *From arrow to historicity*** (Hegel): "Nothing is simply left behind …" is cited to the *Science of Logic*, but was this site's own sentence, now gone from Hegel's page.
+- **Post of 2026-04-06** (Descartes): a mechanistic world "poses no threat to theologians". Against it stand the book he held back, the condemnation in Utrecht in 1642 and the Index in 1663.
+- **Post of 2026-07-28** (James): the text is "the expedient in the way of our thinking"; "stream of consciousness" is older than James (Alexander Bain, 1855); truth is for him what works "in the long run and on the whole" and not "for me"; "the first self-avowed pluralist" was not found.
+- **Post of 2026-08-04** (James): not an instructor in the late 1870s, but assistant professor from 1876.
+- **Ring *Core values*** (Whitehead): "from an electron to God". For him an electron is itself a group of occasions; his own span is from God to "the most trivial puff of existence". And the other categories *presuppose* creativity; that it "generates" them is not his wording.
 
 ## Lessons of batch 1 for the next batches
 

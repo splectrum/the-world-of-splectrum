@@ -2,13 +2,28 @@
 
 Jules, 2026-12-24. Every section is reviewed for tone of voice and form only, one section at a time, and every page that fails is rebuilt where possible. Why: in the rebuild rounds of 2026-12-23 source checks took the place of the tone-of-voice review and the pages drifted from the template. Results and recommendations: `report.md` beside this file. Finished steps leave this file.
 
-**Now:** persons. The two model pages, Woese (scientist) and Saussure (thinker), are reworked and source-checked; the voice files and the reviewer agent are in line. The 160 rebuilt person pages are reviewed: 118 rewrite, 41 light (`report.md`, reports in `persons/`). Each reworked page opens with a summary of the contribution (at most 100 words, target 50), stored in the front matter and shown on the persons page too; all 378 entries have moved into the person files, and the summary shows on a page when it is reworked. Next step: the rework, in batches, the pages with broken pointers first.
+**Now:** persons. All of the 160 person pages rebuilt on 2026-12-23 are reworked, and so is Gould. Of the 217 older person pages the first twelve are done (batch 15: Kant, Hegel, Descartes, Heidegger, Husserl, Merleau-Ponty, Wittgenstein, Rorty, Habermas, Whitehead, James, Peirce); 205 remain, listed in `tools/older-persons.txt`, most linked first. Jules, 2026-12-24: continue with them, commit and push after each batch, no deploy. The work was stopped after batch 15 at Jules's request and goes on when Jules says so.
 
-**Batches.** Commit and push after each finished batch (Jules, 2026-12-24); no deploy. Done, all of the 160: the models Woese and Saussure; batch 1: Frege, D. S. Wilson, Lovelock, Pinker, Skinner, Mayr, Bakhtin, Leibniz, von Neumann, Carnap; batch 2: Nishida, Kelly, Tomasello, Nāgārjuna, Carroll, Fichte, Wong, B. Williams, Planck, Prigogine, Taylor, Kauffman. batch 3: Darwin, Dawkins, Gould (an older page, not one of the 160), Haldane, Russell, Putnam, Chomsky, Hume, Aristotle, G. Bateson, Vygotsky, Ostrom; batch 4: Plato, Locke, Dewey, Popper, Einstein, Boltzmann, Maxwell, Walker, Derrida, Sartre, Varela, Maturana; batch 5: Dennett, Searle, Fodor, Nietzsche, Spencer, Lewontin, Mendel, Holland, Cronin, Lawvere, Bohr, Broad; batch 6: Jakobson, Deleuze, Piaget, Hull, Richerson, Chalmers, Goodman, Goethe, Penrose, Pauli, Ricoeur, Wiener; batch 7: Levinas, Dilthey, Berlin, Sebeok, Lyell, Eldredge, J. Huxley, G. C. Williams, Wheeler, Heisenberg, Bedau, Arthur. Batch 8: Renouvier, Sellars, MacIntyre, Brandom, Fisher, Langton, Henrich, Crick, Hayek, Lévi-Strauss, Śaṅkara, Eilenberg. Batch 9: William Bateson, Jessica Wilson, Kimura, Bohm, von Foerster, Melanie Mitchell, Garfield, Gell-Mann, Schiller, Adam Smith, Heraclitus, Sandel. Batch 10: Cosmides, Sen, Hobbes, Luhmann, Marcuse, Durkheim, Zermelo, Proudhon, De Man, John Bell, Schumpeter, Veblen. Batch 11: Michael Polanyi, Philip Anderson, Loschmidt, Eddington, MacArthur, Ashby, Bradley, Axelrod, Edelman, Kropotkin, Connolly, Jonas. Batch 12: T. H. Morgan, Baars, Zenil, Bak, Rancière, Lyotard, Murdoch, Nussbaum, Wynne-Edwards, Galton, Castoriadis, Oakeshott. Batch 13: Jung, Moffett, Lorenz, Pearson, Hutcheson, Barabási, Bartlett, Thomas Schelling, Bertalanffy, Holling, Kierkegaard, Sumner. Batch 14, the last six: Laski, Wolfram, Ohta, Hermann Cohen, Malthus, Sapolsky. **The older person pages** (216, not part of the rebuild; their facts were not checked before, so every statement kept is checked at a source first), most linked first. Under way, batch 15: Kant, Hegel, Descartes, Heidegger, Husserl, Merleau-Ponty, Wittgenstein, Rorty, Habermas, Whitehead, James, Peirce. After each batch the inbound points are checked again on the finished pages: every place on the site that says "told under" or "told on" one of them, every point a linking page gives as this person's, and that a person link goes to the right person.
+**Next, batch 16:** Bergson, Gadamer, Quine, Marx, Rovelli, Maynard Smith, Shannon, Kuhn, Rawls, Freud, Newton, Davidson.
+
+## How a batch of person pages goes
+
+The page writing stays in the main conversation; agents (Opus) prepare and check. The tools and the briefs are in `tools/`; drafts, inbound files and frozen copies go in the session's scratch folder, one folder per batch.
+
+1. `tools/inbound.py` writes for each person every passage on the site that leans on the page.
+2. Researchers, about three persons each, write `submissions/<name>-tov-notes.md` (`tools/briefs.md`, 1). The facts of the older pages were not checked before, so every statement kept is checked at a source.
+3. Write a draft per page and put it in place with `tools/rework.py` (it holds the format of a draft). Then `tools/letters.py`, `tools/check.py`, and see that each page loads on the dev server.
+4. Correct the errors the notes found on linking subject and person pages. Errors in posts, seed, ring and vocabulary pages go into `report.md` § Points for Jules; those texts are not changed.
+5. Freeze a copy of the pages. Two reviewers and two researchers, six pages each, check voice and sources (`tools/briefs.md`, 2 and 3).
+6. Apply the findings, and have the changed sentences checked again by the same agents (4). Apply, and read the changed paragraphs once more.
+7. Check the inbound points again on the finished pages.
+8. Take the finished names out of `tools/older-persons.txt`, bring *Now* and *Next* above up to date, add the points to the report, commit everything pending and push to both remotes. Unreviewed pages of a next batch are left out.
+
+Open points on pages still to come: `submissions/older-persons-open-points.md`.
 
 ## Order
 
-1. **Persons** (377 files): first the 160 rebuilt on 2026-12-23, then the others. Two groups: thinkers (they argued) and scientists (they found).
+1. **Persons** (378 files): the 160 rebuilt on 2026-12-23 are done, now the older ones. Two groups: thinkers (they argued) and scientists (they found).
 2. **Subjects** (277): standalone subjects, pages within a subject, technical pages, landing pages last. Model pages to be chosen per kind.
 3. **Rings** (about 32).
 4. **Seed** (12), then **Reality** (10).
