@@ -51,7 +51,7 @@ If facts hold only for somebody, why do we agree that the table is over there?
 
 ## Two particles far apart
 
-Two particles come from the same place and fly far apart. If one measures both, the results fit together in a way that one cannot explain by something they have carried with them, as [John Bell](/positioning/persons/b/bell/) showed in [1964](#bell-1964). They are *entangled*. Does the one then act on the other over any distance?
+Two particles come from the same place and fly far apart. If one measures both, the results fit together in a way that one cannot explain by something they have carried with them, unless the one acts on the other, as [John Bell](/positioning/persons/b/bell/) showed in [1964](#bell-1964). They are *entangled*. Does the one then act on the other over any distance?
 
 One need not say so, answer [Matteo Smerlak and Rovelli](#smerlak-2007) (2007). As long as the two results are far apart, there is nobody for whom both are facts. Only when somebody brings them together can one compare them, and this happens in one place. This has a price: one gives up that both results were there for everybody all along. [Federico Laudisa](#laudisa-2019) (2019) is not convinced. This view too, it seems, must accept that something in the quantum world is not local.
 

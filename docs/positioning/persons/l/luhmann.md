@@ -1,57 +1,64 @@
 ---
 layout: default
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 title: "Niklas Luhmann (1927–1998)"
-description: "Niklas Luhmann, German sociologist: society as communication, functional differentiation, autopoiesis in social systems, and the dispute with Habermas."
-summary: 'A sociologist at Bielefeld whose systems theory describes society as made of communications, not people. Modern society, on his account, differentiates into operationally closed, autopoietic subsystems (law, economy, science, politics), each with its own code; *Theory of Society* (1997) is the full statement.'
+description: "Niklas Luhmann, sociologist: social systems theory, society as communication, autopoiesis, structural coupling and functional differentiation."
+summary: 'Niklas Luhmann was the German sociologist who described society as a system of communications. People do not belong to it, but to its surroundings: only communication follows on communication. Such a system makes all its own parts and is in this sense closed, which he called *autopoiesis*, a word from biology. Modern society is for him divided into systems such as law, science, politics and the economy. Each sees the world in its own terms, and none stands above the others. So there is no place from which the whole could be seen or steered.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Luhmann
 
 # Niklas Luhmann (1927–1998)
 
-[Niklas Luhmann](https://en.wikipedia.org/wiki/Niklas_Luhmann), the German sociologist of [*Social Systems*](#luhmann-1984) (1984), was born in Lüneburg in 1927. He was a soldier in 1944 and an American prisoner of war in 1945. He studied law at Freiburg and worked in the administration of Lower Saxony until 1962. A stipend took him to Harvard for the year 1960–61, where he studied mainly with [Talcott Parsons](https://en.wikipedia.org/wiki/Talcott_Parsons). After research posts at Speyer and Dortmund he took his doctorate and his habilitation at Münster in 1966, and in 1968 became the first professor of the new University of Bielefeld, where he taught until 1993 ([Stichweh](#stichweh-2011)). Asked at about that time for his research project, he gave: "Theorie der Gesellschaft; Laufzeit: 30 Jahre; Kosten: keine", theory of society, duration 30 years, costs none. The controversy with [Habermas](/positioning/persons/h/habermas/), printed as their joint volume [*Theorie der Gesellschaft oder Sozialtechnologie*](#habermas-1971) (1971), made him widely known. [*Theory of Society*](#luhmann-1997) (*Die Gesellschaft der Gesellschaft*) appeared in 1997, close to the thirty years. He died in Oerlinghausen, near Bielefeld, in 1998. The card index he worked from, some 90,000 notes, is being published online.
+{% include person-summary.html %}
+
+[Luhmann](https://en.wikipedia.org/wiki/Niklas_Luhmann) was born in Lüneburg in 1927. He studied law in Freiburg and worked in the administration of Lower Saxony. In 1960 he went to Harvard for a year and studied with the sociologist [Talcott Parsons](https://en.wikipedia.org/wiki/Talcott_Parsons). From 1968 until 1993 he taught at the new University of Bielefeld. He died near Bielefeld in 1998.
 
 ---
 
-## Society as communication
+## Social systems
 
-The account here and under *Modern society* follows [Rudolf Stichweh](#stichweh-2011)'s (2011) where no other source is named.
+**Social systems theory** is Luhmann's theory of everything social as systems that set themselves off from their surroundings ([*Social Systems*](#luhmann-1984), 1984). There are three kinds: *interactions* between people who are present, *organisations* and *society* as a whole. The account here follows [Rudolf Stichweh](#stichweh-2011) (2011), and the lexicon of [Claudio Baraldi, Giancarlo Corsi and Elena Esposito](#baraldi-2021), where no other source is named.
 
-**Communication, not persons.** [*Social Systems*](#luhmann-1984) takes communications as the elements of which social systems consist, not persons and not actions. A communication unites three selections: some information, the utterance of it, and an understanding. Understanding includes misunderstanding; whether what was understood is accepted or rejected is decided by the communication that follows, and so the system goes on. Persons, with their bodies and minds, belong to the environment of social systems. "Humans cannot communicate; not even their brains can communicate; not even their conscious minds can communicate. Only communication can communicate" (["How can the mind participate in communication?"](#luhmann-1994), 1994, as quoted on [Wikiquote](https://en.wikiquote.org/wiki/Niklas_Luhmann)). To the charge that this leaves people out, Luhmann answered that the theory "could bear the title Taking Individuals Seriously, certainly more seriously than our humanistic tradition" ([1992](#luhmann-1992), as quoted on Wikipedia).
+**Communication** is for Luhmann what social systems consist of, and not people or actions. It joins three things: some information, its utterance and an understanding, which may also be a misunderstanding. Each communication follows on earlier ones and makes later ones possible. It is an event and is gone as soon as it appears, and so a system must keep producing new ones. People with their bodies and minds belong for him to the surroundings of society, though it could not exist without them.
 
-**Meaning and double contingency.** Meaning (*Sinn*), a concept he took from [Husserl](/positioning/persons/h/husserl/), is a way of selecting: something is chosen, and the possibilities not chosen stay in view. Double contingency, taken from Parsons, is the situation in which each of two parties makes its conduct depend on the other's. For Luhmann it is what social systems arise from.
+**Operational closure** means that a system makes its elements only out of its own earlier elements. Communications come only from communications, and thoughts only from thoughts. So *consciousness* is a closed system too, and no thought passes as a thought into society. Closed does not mean unaffected. What happens outside can irritate a system, but the system itself determines how it responds.
 
-**Observation.** To observe is to draw a distinction and to mark one side of it, in the terms of George Spencer-Brown's *Laws of Form*. Every observation has a blind spot, the distinction it uses, which it cannot observe at the same time. Another observer can, with a distinction and a blind spot of its own; this is the second-order observation of [Heinz von Foerster](/positioning/persons/v/von-foerster/).
+**Autopoiesis** means that a system itself produces the parts of which it consists. [Humberto Maturana](/positioning/persons/m/maturana/) and [Francisco Varela](/positioning/persons/v/varela/) had made the word for living things. Luhmann took it over in [1982](#luhmann-1982) for the closure just described, since in society communications produce communications, and made it the basis of *Social Systems*. He did not mean it as a comparison with biology, but as a general concept. The wider story is told under [autopoiesis](/positioning/subjects/a/autopoiesis/).
+
+**Structural coupling**, also Maturana's term, is lasting contact between closed systems. Their structures form through this contact, but the systems do not merge, and each reacts in its own way. Consciousness and society are coupled through language. The economy is coupled to politics by taxes, and to law by contracts and property.
+
+**Meaning** (*Sinn*), a concept that Luhmann took from [Edmund Husserl](/positioning/persons/h/husserl/), is a way of selecting in which something is chosen and the possibilities not chosen stay in view. Consciousness and society both work with it.
+
+**Double contingency** is the situation in which each of two parties makes what it does depend on what the other does. Luhmann took the term from Parsons, and for him social systems arise from this situation.
 
 ---
 
 ## Modern society
 
-**Functional differentiation.** [*Theory of Society*](#luhmann-1997) tells how societies have been divided: into segments of the same kind; into centre and periphery; into ranks; and, in modern society, by function. Law, science, the economy, politics, art and others stand side by side, and no order of rank holds among them. Each is, for Luhmann, a closed system of its own kind of communication. Many work with a binary code, lawful and unlawful in law, true and untrue in science, beautiful and ugly in art. Luhmann explains the change by an evolution of variation, selection and stabilisation, a scheme adapted from [Donald T. Campbell](https://en.wikipedia.org/wiki/Donald_T._Campbell).
+**Functional differentiation** is the division of society into systems that each do one kind of thing: law, science, the economy, politics, art and others ([*Theory of Society*](#luhmann-1997), 1997). Earlier societies were divided into parts of the same kind, into centre and periphery, or into ranks. Modern society has for Luhmann no centre and no top, and no part of it stands above the others. Each part is a closed system with its own kind of communication. He explains the change by variation, selection and stabilisation, a scheme that he adapted from [Donald T. Campbell](/positioning/persons/c/campbell/).
 
-**Ecological communication.** [*Ecological Communication*](#luhmann-1986) (1986) draws a sober conclusion. A society divided by function has no place from which it could respond to a danger to its environment as a whole: each system takes up the danger only in its own terms.
+**Binary codes** are the distinctions by which these systems sort what concerns them. Law asks whether something is lawful or unlawful, science whether it is true or untrue, and the economy whether something is paid or not. Politics distinguishes, among other things, government and opposition.
 
----
+**Observation** is for Luhmann drawing a distinction and marking one side of it, as in George Spencer-Brown's *Laws of Form*. Every observation has a blind spot, the distinction that it uses. Another observer can see it, but has a blind spot of their own. To observe how others observe he calls *second-order observation*, and here he takes up the cybernetics of [Heinz von Foerster](/positioning/persons/v/von-foerster/). Every description of society is itself made within society, and so there is no view of it from outside.
 
-## Autopoiesis and its critics
-
-**A closed system.** In the early 1980s Luhmann took over [autopoiesis](/positioning/subjects/a/autopoiesis/), the term of [Maturana](/positioning/persons/m/maturana/) and [Varela](/positioning/persons/v/varela/) for a living system that produces its own components. He used it first in [an article of 1982](#luhmann-1982) directed at Habermas's theory of communicative action, and in *Social Systems* made it the basis of the theory: communications are produced only by communications. Such systems are closed in their operations but not cut off. Their structures form in contact with one another, which he calls, again with Maturana, structural coupling. [*Law as a Social System*](#luhmann-1993) (1993) works this out for the law.
-
-**Maturana.** In a comment of 1992, quoted by [Darío Rodríguez and Javier Torres](#rodriguez-2003), Maturana granted that Luhmann had marked out a closed system of communications, but denied that it is what is called social in daily life: "The social does not belong to sociology, it belongs to everyday life" (translated here from the Spanish). What Luhmann explains by leaving human beings in the environment can, he held, be explained without doing so, and more besides, such as the origin of language.
-
-**A biological concept?** Against the wider charge that he had carried biology into sociology, Luhmann said in [an interview with David Sciulli](#sciulli-1994) (1994) that a concept is not reserved for the case it was first used for: cars run on engines, and that does not make engine a concept for cars alone (reported by [Rodríguez and Torres](#rodriguez-2003)). Whether the transfer succeeds is the question of [John Mingers](#mingers-2002)'s "Can social systems be autopoietic?" (2002).
+**Ecological communication** is how society speaks about dangers to its natural surroundings. A society that is divided by function has no place from which it could answer a danger to its environment as a whole ([*Ecological Communication*](#luhmann-1986), 1986). The economy takes up the danger only as prices, the law only as a question of lawful and unlawful, and so on. Stichweh calls this a rather pessimistic diagnosis.
 
 ---
 
-## The dispute with Habermas
+## Criticism
 
-The [volume of 1971](#habermas-1971) turned on what a theory of society owes. [Habermas](/positioning/persons/h/habermas/) wanted from it a standard by which society can be criticised; Luhmann held that sociology describes how society functions, and that moral judgement belongs to politics and ethics. Habermas also rejected Luhmann's account of legitimacy, which makes of it, in the words of [Gordon Finlayson and Dafydd Rees](#finlayson-2023), the "motiveless acquiescence" of citizens. In [*The Philosophical Discourse of Modernity*](#habermas-1985) (1985) he returned to the theory in its later form: he praised its power of description, but argued, in [Loet Leydesdorff](#leydesdorff-2009)'s paraphrase, that it replaces metaphysics with a "meta-biology" and leaves each consciousness shut up in itself.
+**What is called social.** Luhmann marks out a system of communications that is possible, granted [Maturana](/positioning/persons/m/maturana/) in 1992, but it is not what we call social in daily life. That is made of living people ([Darío Rodríguez and Javier Torres](#rodriguez-2003), 2003).
+
+**Legitimacy.** A government is legitimate for Luhmann when citizens accept its decisions, even without a reason of their own. [Jürgen Habermas](/positioning/persons/h/habermas/) rejected this ([Gordon Finlayson and Dafydd Rees](#finlayson-2023)).
+
+**Describing or judging.** In their joint volume of [1971](#habermas-1971) [Jürgen Habermas](/positioning/persons/h/habermas/) demanded that a theory of society give a standard by which society can be criticised. Luhmann held that sociology describes how society works, and that moral judgement is not its task. Later Habermas praised the theory's power to describe, but objected that it shuts each consciousness up in itself ([1985](#habermas-1985), as reported by [Loet Leydesdorff](#leydesdorff-2009)).
 
 ---
 
 ## References
 
+- <span id="baraldi-2021"></span>**Baraldi, Claudio**, Giancarlo Corsi and [Elena Esposito](https://en.wikipedia.org/wiki/Elena_Esposito) (2021). [*Unlocking Luhmann: A Keyword Introduction to Systems Theory*](https://doi.org/10.14361/9783839456743), tr. Katherine Walker. Bielefeld: Bielefeld University Press.
 - <span id="finlayson-2023"></span>**Finlayson, James Gordon** and Dafydd Huw Rees (2023). [Jürgen Habermas](https://plato.stanford.edu/entries/habermas/). *Stanford Encyclopedia of Philosophy* (first published 15 September 2023).
 - <span id="habermas-1971"></span>**[Habermas, Jürgen](/positioning/persons/h/habermas/)** and Niklas Luhmann (1971). *Theorie der Gesellschaft oder Sozialtechnologie: Was leistet die Systemforschung?* Frankfurt am Main: Suhrkamp.
 - <span id="habermas-1985"></span>**[Habermas, Jürgen](/positioning/persons/h/habermas/)** (1985). *Der philosophische Diskurs der Moderne: Zwölf Vorlesungen*. Frankfurt am Main: Suhrkamp. English: *The Philosophical Discourse of Modernity: Twelve Lectures*, tr. Frederick G. Lawrence. Cambridge, MA: MIT Press, 1987.
@@ -59,11 +66,6 @@ The [volume of 1971](#habermas-1971) turned on what a theory of society owes. [H
 - <span id="luhmann-1982"></span>**Luhmann, Niklas** (1982). [Autopoiesis, Handlung und kommunikative Verständigung](https://doi.org/10.1515/zfsoz-1982-0403). *Zeitschrift für Soziologie* 11(4): 366–379.
 - <span id="luhmann-1984"></span>**Luhmann, Niklas** (1984). *Soziale Systeme: Grundriß einer allgemeinen Theorie*. Frankfurt am Main: Suhrkamp. English: *Social Systems*, tr. John Bednarz Jr. with Dirk Baecker. Stanford: Stanford University Press, 1995.
 - <span id="luhmann-1986"></span>**Luhmann, Niklas** (1986). *Ökologische Kommunikation: Kann die moderne Gesellschaft sich auf ökologische Gefährdungen einstellen?* Opladen: Westdeutscher Verlag. English: *Ecological Communication*, tr. John Bednarz Jr. Chicago: University of Chicago Press, 1989.
-- <span id="luhmann-1992"></span>**Luhmann, Niklas** (1992). Operational closure and structural coupling. *Cardozo Law Review* 13.
-- <span id="luhmann-1993"></span>**Luhmann, Niklas** (1993). *Das Recht der Gesellschaft*. Frankfurt am Main: Suhrkamp. English: *Law as a Social System*, tr. Klaus A. Ziegert. Oxford: Oxford University Press, 2004.
-- <span id="luhmann-1994"></span>**Luhmann, Niklas** (1994). How can the mind participate in communication? In Hans Ulrich Gumbrecht and K. Ludwig Pfeiffer (eds.), *Materialities of Communication*. Stanford: Stanford University Press.
 - <span id="luhmann-1997"></span>**Luhmann, Niklas** (1997). *Die Gesellschaft der Gesellschaft*, 2 vols. Frankfurt am Main: Suhrkamp. English: *Theory of Society*, tr. Rhodes Barrett, 2 vols. Stanford: Stanford University Press, 2012–13.
-- <span id="mingers-2002"></span>**Mingers, John** (2002). [Can social systems be autopoietic? Assessing Luhmann's social theory](https://doi.org/10.1111/1467-954X.00367). *The Sociological Review* 50(2): 278–299.
 - <span id="rodriguez-2003"></span>**Rodríguez, Darío** and Javier Torres (2003). [Autopoiesis, la unidad de una diferencia: Luhmann y Maturana](https://www.scielo.br/j/soc/a/FGbCQNG5DBVHjSR78fTjpVP/). *Sociologias* 9: 106–140.
-- <span id="sciulli-1994"></span>**Sciulli, David** (1994). [An interview with Niklas Luhmann](https://doi.org/10.1177/026327694011002003). *Theory, Culture & Society* 11(2): 37–68.
 - <span id="stichweh-2011"></span>**Stichweh, Rudolf** (2011). [Niklas Luhmann](https://doi.org/10.1002/9781444396621.ch31). In George Ritzer and Jeffrey Stepnisky (eds.), *The Wiley-Blackwell Companion to Major Social Theorists*, 287–309. Chichester: Wiley-Blackwell.

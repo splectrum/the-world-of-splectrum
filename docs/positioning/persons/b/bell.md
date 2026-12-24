@@ -1,62 +1,58 @@
 ---
 layout: default
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 title: "John Bell (1928–1990)"
-description: "John Bell, physicist: Dr Bertlmann's socks, the count that quantum mechanics breaks, what it shows about distance, and his critics."
-summary: 'A Northern Irish physicist at CERN whose theorem (1964) showed that no theory in which things are influenced only by what is near them can reproduce all the predictions of quantum mechanics. Known also for the Bell inequalities and his critique of "measurement" in quantum theory.'
+description: "John Bell, physicist: Bell's theorem, the Bell inequalities, local causality, entanglement, hidden variables and the measurement problem."
+summary: 'John Bell was the Northern Irish physicist who made it possible to test in the laboratory whether distant things are really independent of each other. *Bell''s theorem* of 1964 shows that no theory in which each thing is influenced only by what is near it can give all the predictions of quantum mechanics. Experiments have since agreed with quantum mechanics. Bell also objected that the theory rests on *measurement* and never says what counts as one.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Bell
 
 # John Bell (1928–1990)
 
-[John Stewart Bell](https://mathshistory.st-andrews.ac.uk/Biographies/Bell_John/), the physicist who made it possible to test whether distant things are really independent, was born in Belfast in 1928. He studied physics there, and worked on accelerators at the British centre for atomic research at Harwell. From 1960 he was at CERN in Geneva, as a theoretical physicist. The foundations of quantum mechanics he called his hobby. A year of leave in America in 1963 and 1964 gave him time for the two papers for which he is known. They are collected in [*Speakable and Unspeakable in Quantum Mechanics*](#bell-1987) (1987). He died in Geneva in 1990.
+{% include person-summary.html %}
+
+[Bell](https://mathshistory.st-andrews.ac.uk/Biographies/Bell_John/) was born in Belfast in 1928 and studied physics there. He worked on particle accelerators at Harwell in England, and from 1960 as a theoretical physicist at CERN in Geneva. The foundations of quantum mechanics he called his hobby. A year of leave in America in 1963 and 1964 gave him time for the two papers for which he is best known. His writings on the subject are collected in [*Speakable and Unspeakable in Quantum Mechanics*](#bell-1987) (1987). He died in Geneva in 1990.
 
 ---
 
-## Is something missing?
+## Bell's theorem
 
-**The proof that proved too much.** Quantum mechanics gives only probabilities. Could the particles have further properties, unknown to us, that settle each result? [John von Neumann](#von-neumann-1932) had proved in 1932 that this is impossible, or so it was thought. Bell looked for what the proof [takes for granted](#bell-1966).
+**Entanglement** is the state of two things when quantum mechanics cannot make up its description of the pair from a description of each. Two particles that come from one source can be entangled. In the pairs that Bell considers, the results always fit together if the same is measured on both, however far apart the particles are.
 
-Add up two quantities. In quantum mechanics the average of the sum is always the sum of the averages. Von Neumann demanded the same of the hidden properties, for every single case. There is no reason for this, says Bell. The spin of a particle along one direction, along a second, and along the direction between the two are measured with the magnet in three different positions. Why should the third result be the sum of the first two?
+**The Einstein–Podolsky–Rosen argument** ([1935](#einstein-1935)) starts from such pairs. Whoever measures the one particle knows at once what the other will show. If nothing acts over a distance, the argument goes, the other must have had this property already. Quantum mechanics does not mention it, and so it is incomplete. What is missing would be *hidden variables*, further properties that fix the results.
 
-And there was an example. "But in 1952 I saw the impossible done", he [wrote later](#bell-1982). [David Bohm](/positioning/persons/b/bohm/) had put forward a theory in which the particles always have a definite place. It had one odd feature. What is done to one particle has an effect at once on another that is far away. Bell asked whether this can be avoided.
+**Bell's theorem** ([1964](#bell-1964)) says that no theory in which each result depends only on what is near it can give all the predictions of quantum mechanics. This does not make hidden variables impossible, but they cannot be local. The theory of [David Bohm](/positioning/persons/b/bohm/) has them, and in it one particle does depend on another far away.
 
----
+**The Bell inequalities** are limits that every local theory must keep to and that quantum mechanics exceeds. In [1981](#bell-1981) Bell explains one of them with socks. His colleague Dr Bertlmann likes to wear two of different colours. Whoever sees that one is pink knows at once that the other is not, and there is no mystery in this. Is it not the same with the particles? Then take many pairs of socks, and ask which socks would survive a wash at 0, at 45 and at 90 degrees. Those that would pass at 0 but not at 90 can never be more than those that pass at 0 but not at 45, together with those that pass at 45 but not at 90. For a sock that passes at 0 but not at 90 either fails at 45 or passes there, and so it belongs to one of the two other groups. Now put magnets for washing machines, and angles for degrees. For the particles, quantum mechanics gives 0.25 for the first group, and 0.146 for the two others together, as shares of all pairs. So the particles do not carry their answers with them like socks, unless what is done to the one affects the other.
 
-## Dr Bertlmann's socks
-
-**No mystery.** His colleague Dr Bertlmann likes to wear two socks of different colours. Nobody knows which colour he will have on which foot. But if you see that the one is pink, you know at once that the other is not pink. There is no mystery in this. In [1981](#bell-1981) Bell asks: is it not just the same with the particles?
-
-Two particles fly apart from one source. Each comes to a magnet and goes up or down. If both magnets stand alike, the one particle always goes up when the other goes down. [Einstein, Podolsky and Rosen](#einstein-1935) had drawn a conclusion from cases of this kind. Each particle must have carried its answer with it from the start, like a sock its colour.
-
-**Washing.** Now take a heap of new socks, and ask which of them would survive a wash at 0 degrees, at 45 and at 90. Count three groups. In the first are those that would pass at 0 and not at 45. In the second are those that would pass at 45 and not at 90. In the third are those that would pass at 0 and not at 90. The third group can never be larger than the first two together. For a sock of the third group either passes at 45, and then it is in the second. Or it does not, and then it is in the first.
-
-One cannot give the same sock its first wash twice. But the socks of a pair are alike. So one tests the one at one temperature and the other at another.
-
-**The count that fails.** Now read magnets for washing machines, and angles for degrees. The particles of a pair are opposite, not alike. So if the partner goes up at 45, this one would not. As shares of all pairs, quantum mechanics gives 0.073 for each of the first two groups, together 0.146. For the third it gives 0.25. That is more, and it should never be more. The experiments agree with quantum mechanics. So the particles have not simply carried their answers with them like socks, unless what is done to the one also affects the other. Bell took this way of counting from Bernard d'Espagnat. It is a simple form of the theorem he had proved in [1964](#bell-1964).
+**Local causality** is Bell's name for the principle that the theorem puts in question: what happens here is influenced only by what is near. Science explains what goes together by a common cause. When there are many heart attacks in Lille there are many in Lyons too, but the weather is the same, and so is the day of the week. With the particles no such common cause is enough. That the results are fixed beforehand is not assumed, Bell insists, but follows, if nothing acts over a distance. Where the principle fails one speaks of *non-locality*. It cannot be used to send messages.
 
 ---
 
-## What it shows
+## What follows from the theorem
 
-**Lille and Lyons.** When there are many heart attacks in Lille, there are many in Lyons too. Nobody thinks that the one town acts on the other. The weather is the same, and so is the day of the week. If one takes this into account, nothing is left to be explained. This is how science deals with things that go together. With the particles it does not work. No common cause can account for it, as long as each side is acted on only by what is near it.
+**Ways out.** Bell names four ([1981](#bell-1981)). Quantum mechanics may be wrong somewhere, which he could hardly believe. Something may travel faster than light. The settings of the magnets may not be free, but bound up with the particles from the start, which is now called *superdeterminism*. This he found even more mind-boggling than influences faster than light. Or [Niels Bohr](/positioning/persons/b/bohr/) may be right, and there is no reality to be described beneath the world of large things. A fifth is not in his list: the theorem assumes that each measurement has one result, and the *many-worlds* view denies this ([Myrvold and colleagues](#myrvold-2024)).
 
-He called this *local causality*, and for him this was what the theorem puts in question. That the answers are fixed beforehand is not assumed, he insists. It follows, if nothing acts at a distance and the results always match. One cannot use it to send messages.
-
-**Four ways out.** He names four, and does not claim that there are no more. Perhaps quantum mechanics is wrong somewhere. He could hardly believe that. Perhaps the settings of the magnets are not really free, but bound up with the particles from the start. Perhaps something does travel faster than light. The second he found even more mind-boggling than this. Or perhaps Bohr was right, and beneath the world of large things there is no reality to be described. Then physics would remain vague until words like *large* are made sharper.
-
-**In the laboratory.** John Clauser and three colleagues gave the count a [form](#clauser-1969) that can be measured (1969). The first tests left two gaps. A signal might have passed from one side to the other, unless the magnets are set at the last moment. And if many particles are lost, those that are caught may not be a fair sample. In [Alain Aspect](#aspect-1982)'s experiment of 1982 the settings were changed while the particles were on their way. In 2015 three groups closed both gaps in one experiment ([Hensen](#hensen-2015), [Giustina](#giustina-2015), [Shalm](#shalm-2015) and their colleagues).
-
-**A forbidden word.** For practical purposes quantum mechanics is just fine, he wrote in [1990](#bell-1990). But its rules say that something happens at a *measurement*, and nobody says what that is. Did the world have to wait for thousands of millions of years until there was a living cell to measure it? Or a little longer, "for some better qualified system … with a PhD"? The word should not stand in the rules of a theory. In Bohm's theory it does not.
+**The experiments** agree with quantum mechanics. John Clauser and three colleagues gave the inequality a form that can be measured, the *CHSH inequality* ([1969](#clauser-1969)). [Alain Aspect](#aspect-1982)'s group changed the settings while the particles were on their way (1982). Two gaps remained: a signal might pass between the sides, or the particles that are caught might not be a fair sample. In 2015 three groups closed both at once ([Hensen](#hensen-2015), [Giustina](#giustina-2015), [Shalm](#shalm-2015) and their colleagues). Aspect, Clauser and Anton Zeilinger received the [Nobel Prize for 2022](#nobel-2022) for such work.
 
 ---
 
-## Critics
+## Quantum mechanics itself
 
-**Is it really the action at a distance?** [Marek Żukowski and Časlav Brukner](#zukowski-2014) (2014) deny it. What Bell calls local causality has a second assumption in it, that there are hidden properties at all. One can give up that one, and then nothing need act at a distance. [Tim Maudlin](#maudlin-2014) (2014) holds with Bell that this second assumption is derived. [Howard Wiseman](#wiseman-2014) (2014) finds that there are two theorems, one of 1964 and one of 1976. Whoever wants a cause behind what goes together must give up that no influence is faster than light. Whoever is content with predictions gives up that the results are fixed beforehand.
+**The proof against hidden variables** by [John von Neumann](/positioning/persons/v/von-neumann/) ([1932](#von-neumann-1932)) asks too much, Bell found ([1966](#bell-1966)). In quantum mechanics the average of a sum is always the sum of the averages. Von Neumann demanded the same of the hidden variables in every single case, and for this, says Bell, there is no reason.
 
-**Is there a problem?** [Rudolf Peierls](#peierls-1991) (1991), once his teacher, found that there is not. The wave function says what we know of a thing. When we look, we know more, and so it changes. Nothing else happens. Whose knowledge, Bell had asked, and of what? That of each observer, answers Peierls. Different observers may know different things, within the limits that the uncertainty relation sets.
+**Bohm's theory** gives the particles definite places at all times, guided by a wave. For Bell it was the living counter-example to the proof. "But in 1952 I saw the impossible done", he [wrote](#bell-1982). It shows "that vagueness, subjectivity, and indeterminism, are not forced on us by experimental facts, but by deliberate theoretical choice" (quoted by [Goldstein](#goldstein-2025)). Its odd feature was that one particle acts at once on another far away. Bell asked whether this could be avoided, and his theorem shows that it cannot, if the results are to be those of quantum mechanics.
+
+**The measurement problem** is that quantum mechanics says what happens at a *measurement*, but not what counts as one ([1990](#bell-1990)). Its *wave function* allows many results, and at a measurement it jumps to one (*collapse*). Did the world have to wait thousands of millions of years for a living cell to measure it, asks Bell, or a little longer, "for some better qualified system … with a PhD"? For practical purposes the theory is just fine, he says, but the word *measurement* should not stand in its basic rules. Two theories do without it. One is Bohm's. In the other, by GianCarlo Ghirardi, Alberto Rimini and Tullio Weber, the wave function now and then collapses by itself (*spontaneous collapse*).
+
+---
+
+## Criticism
+
+**Locality or realism.** It is often said that the theorem refutes *local realism*, and that one may keep locality and give up the hidden properties instead. So [Marek Żukowski and Časlav Brukner](#zukowski-2014) (2014) argue. [Tim Maudlin](#maudlin-2014) (2014) holds with Bell that these properties are not assumed but derived, so that giving them up saves nothing.
+
+**What the wave function is.** For [Rudolf Peierls](#peierls-1991) (1991) the measurement problem is not a difficult one. The wave function says what an observer knows. When the observer looks, they know more, and so it changes.
 
 ---
 
@@ -72,10 +68,16 @@ He called this *local causality*, and for him this was what the theorem puts in 
 - <span id="clauser-1969"></span>**[Clauser, John F.](https://en.wikipedia.org/wiki/John_Clauser)**, [Michael A. Horne](https://en.wikipedia.org/wiki/Michael_Horne_%28physicist%29), [Abner Shimony](https://en.wikipedia.org/wiki/Abner_Shimony) and Richard A. Holt (1969). [Proposed experiment to test local hidden-variable theories](https://doi.org/10.1103/PhysRevLett.23.880). *Physical Review Letters* 23(15): 880–884.
 - <span id="einstein-1935"></span>**[Einstein, Albert](/positioning/persons/e/einstein/)**, [Boris Podolsky](https://en.wikipedia.org/wiki/Boris_Podolsky) and [Nathan Rosen](https://en.wikipedia.org/wiki/Nathan_Rosen) (1935). [Can quantum-mechanical description of physical reality be considered complete?](https://doi.org/10.1103/PhysRev.47.777) *Physical Review* 47(10): 777–780.
 - <span id="giustina-2015"></span>**[Giustina, Marissa](https://en.wikipedia.org/wiki/Marissa_Giustina)**, and colleagues (2015). [Significant-loophole-free test of Bell's theorem with entangled photons](https://doi.org/10.1103/PhysRevLett.115.250401). *Physical Review Letters* 115(25): 250401.
+- <span id="goldstein-2025"></span>**[Goldstein, Sheldon](https://en.wikipedia.org/wiki/Sheldon_Goldstein)** (2025). [Bohmian mechanics](https://plato.stanford.edu/entries/qm-bohm/). *Stanford Encyclopedia of Philosophy* (first published 26 October 2001; substantive revision 20 September 2025).
 - <span id="hensen-2015"></span>**Hensen, Bas**, and colleagues (2015). [Loophole-free Bell inequality violation using electron spins separated by 1.3 kilometres](https://doi.org/10.1038/nature15759). *Nature* 526(7575): 682–686.
 - <span id="maudlin-2014"></span>**[Maudlin, Tim](https://en.wikipedia.org/wiki/Tim_Maudlin)** (2014). [What Bell did](https://doi.org/10.1088/1751-8113/47/42/424010). *Journal of Physics A* 47(42): 424010.
+- <span id="myrvold-2024"></span>**Myrvold, Wayne C.**, Marco Genovese and [Abner Shimony](https://en.wikipedia.org/wiki/Abner_Shimony) (2024). [Bell's theorem](https://plato.stanford.edu/entries/bell-theorem/). *Stanford Encyclopedia of Philosophy* (first published 21 July 2004; substantive revision 25 January 2024).
+- <span id="nobel-2022"></span>**Nobel Foundation** (2022). [The Nobel Prize in Physics 2022](https://www.nobelprize.org/prizes/physics/2022/summary/). NobelPrize.org.
 - <span id="peierls-1991"></span>**[Peierls, Rudolf](https://en.wikipedia.org/wiki/Rudolf_Peierls)** (1991). [In defence of 'measurement'](https://physicsworld.com/a/rudolf-peierls-in-defence-of-measurement/). *Physics World* 4(1): 19–21.
 - <span id="shalm-2015"></span>**Shalm, Lynden K.** and colleagues (2015). [Strong loophole-free test of local realism](https://doi.org/10.1103/PhysRevLett.115.250402). *Physical Review Letters* 115(25): 250402.
 - <span id="von-neumann-1932"></span>**[von Neumann, John](/positioning/persons/v/von-neumann/)** (1932). *Mathematische Grundlagen der Quantenmechanik*. Berlin: Springer (linked: the [1996 reprint](https://doi.org/10.1007/978-3-642-61409-5)).
-- <span id="wiseman-2014"></span>**[Wiseman, Howard M.](https://en.wikipedia.org/wiki/Howard_M._Wiseman)** (2014). [The two Bell's theorems of John Bell](https://doi.org/10.1088/1751-8113/47/42/424001). *Journal of Physics A* 47(42): 424001.
 - <span id="zukowski-2014"></span>**[Żukowski, Marek](https://en.wikipedia.org/wiki/Marek_%C5%BBukowski)** and [Časlav Brukner](https://en.wikipedia.org/wiki/%C4%8Caslav_Brukner) (2014). [Quantum non-locality—it ain't necessarily so…](https://doi.org/10.1088/1751-8113/47/42/424009) *Journal of Physics A* 47(42): 424009.
+
+---
+
+See also: [Relational quantum mechanics](/positioning/subjects/r/relational-quantum-mechanics/)

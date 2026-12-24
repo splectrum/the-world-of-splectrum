@@ -79,7 +79,7 @@ Lines on seed, ring and glossary pages that a rebuilt person page and its source
 
 ## From batch twelve (aesthetics, hermeneutics and ethics)
 
-42. **Paul de Man's wartime journalism.** The page no longer mentions it, by the rule that we want the ideas and not the life. It now stands only on *Deconstruction* and in the persons index. The site review had asked for it to be named on his page (N42). Which of the two holds is yours.
+42. **Paul de Man's wartime journalism.** The page no longer mentions it, by the rule that we want the ideas and not the life. It now stands only on *Deconstruction* and in the persons index. The site review had asked for it to be named on his page (N42). Which of the two holds is yours. *Since 2026-12-24 his page names it again, in three sentences of the biography, with a link to* Deconstruction*; whether that is right is still for Jules.*
 43. **Ring, *Philosophy of art*, l.20.** Ricoeur's "an event of thought" was not found in any source, and "redescribes reality" is the Stanford Encyclopedia's wording, not his.
 44. **Ethics ring, l.20.** That Williams turns Wittgenstein against the morality system was not found in any source.
 45. **Post 2026-08-04 (Renouvier and James).** Five small points: "sustaining of a thought" is in James's wording, not Renouvier's; James had finished the first part of the second *Essai*, not all of it; the certainty quotation differs from Boas's version, now on the page; "autumn of 1903", where he died on 1 September; "private income" and "corresponded for thirty years" are without a source.

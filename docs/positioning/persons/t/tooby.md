@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-05-28
 title: "John Tooby (1952–2023)"
 description: "John Tooby, founder of evolutionary psychology: the adapted mind, the environment of evolutionary adaptedness, the Standard Social Science Model critique."
-summary: 'An evolutionary anthropologist and biologist who, with Leda Cosmides, gave evolutionary psychology its theoretical architecture: the environment of evolutionary adaptedness (Bowlby''s phrase), the critique of the Standard Social Science Model in *The Adapted Mind* (1992), and massive modularity.'
+summary: 'An evolutionary anthropologist and biologist who, with Leda Cosmides, gave evolutionary psychology its theoretical architecture: the environment of evolutionary adaptedness (Bowlby''s phrase), the critique of the Standard Social Science Model in *The Adapted Mind* (1992), and the mind as many specialised parts.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Tooby
@@ -24,7 +24,7 @@ Cosmides ran the experiments on cheater detection. The theory, she wrote in 1989
 
 **The critique of the Standard Social Science Model.** [Tooby and Cosmides](#tooby-1992) argued in [their introductory chapter](#tooby-1992) to [*The Adapted Mind*](#barkow-1992) that the dominant model in the social sciences — the SSSM — treats the mind as a general-purpose learning device, blank at birth, shaped entirely by socialisation and culture. The SSSM, they argued, is both empirically false (the mind has evolved structure that shapes what and how we learn) and conceptually incoherent (a genuinely blank device could not learn anything, because learning requires innate structure to guide it). The critique was intended to clear the ground for an alternative: a mind with rich, evolved, domain-specific structure.
 
-**Massive modularity.** Tooby's theoretical argument for why the mind must be modular: a general-purpose mechanism cannot solve all adaptive problems efficiently, because different problems have different computational requirements. A device that detects visual edges needs different algorithms from a device that navigates social hierarchies. Natural selection produces specialised solutions to specific problems — just as the body has specialised organs (hearts, livers, kidneys), the mind has specialised cognitive mechanisms. The analogy is explicit and load-bearing for the theoretical framework.
+**Massive modularity** is [Dan Sperber](/positioning/persons/s/sperber/)'s name for the view that the mind consists throughout of specialised parts. Tooby and Cosmides's argument for such a mind is this: a general-purpose mechanism cannot solve all adaptive problems efficiently, because different problems have different computational requirements. A device that detects visual edges needs different algorithms from a device that navigates social hierarchies. Natural selection produces specialised solutions to specific problems — just as the body has specialised organs (hearts, livers, kidneys), the mind has specialised cognitive mechanisms. The analogy is explicit and load-bearing for the theoretical framework.
 
 ---
 
