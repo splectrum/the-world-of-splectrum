@@ -70,4 +70,4 @@ summary: 'John Tooby was the American anthropologist who with Leda Cosmides was 
 
 ---
 
-See also: [Darwinism: cultural extensions](/positioning/subjects/d/darwinism/cultural-extensions/)
+See also: [Cultural extensions of Darwinism](/positioning/subjects/d/darwinism/cultural-extensions/)

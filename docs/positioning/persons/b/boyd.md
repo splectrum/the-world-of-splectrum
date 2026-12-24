@@ -67,4 +67,4 @@ summary: 'Robert Boyd is the American anthropologist who, with Peter Richerson, 
 
 ---
 
-See also: [Cultural Extensions](/positioning/subjects/d/darwinism/cultural-extensions/) · [Cultural Evolution](/positioning/subjects/e/evolution/cultural-evolution/)
+See also: [Cultural extensions of Darwinism](/positioning/subjects/d/darwinism/cultural-extensions/) · [Cultural Evolution](/positioning/subjects/e/evolution/cultural-evolution/)

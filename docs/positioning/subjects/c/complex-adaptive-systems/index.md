@@ -28,10 +28,10 @@ CAS vocabulary has been taken up across economics, biology, ecology, artificial 
 
 - [Formation and roots](/positioning/subjects/c/complex-adaptive-systems/formation-and-roots/) — the Santa Fe Institute formation, founding figures, and the intellectual roots in cybernetics, systems theory, chaos, and evolutionary biology.
 - [Core concepts](/positioning/subjects/c/complex-adaptive-systems/core-concepts/) — agent, emergence, self-organization, adaptation, coevolution, heterogeneity, path dependence, fitness landscapes, the adjacent possible, criticality.
-- [Key persons](/positioning/subjects/c/complex-adaptive-systems/key-persons/) — what each of them wanted to know: Holland, Kauffman, Gell-Mann, Mitchell, Arthur, Bak, Langton, Schelling, Axelrod and Holling.
+- [Key persons](/positioning/subjects/c/complex-adaptive-systems/key-persons/) — the main people and the idea each is known for: Holland, Kauffman, Bak, Langton, Gell-Mann, Mitchell, Arthur, Schelling, Axelrod and Holling.
 - [Methodologies](/positioning/subjects/c/complex-adaptive-systems/methodologies/) — agent-based modeling, genetic algorithms, network analysis, generative simulation.
 - [Applications](/positioning/subjects/c/complex-adaptive-systems/applications/) — economics, biology, artificial life, ecology, network science, organisational theory, climate and epidemiology.
-- [Contested receptions](/positioning/subjects/c/complex-adaptive-systems/contested-receptions/) — what counts as a complex adaptive system, whether this is a science, whether an explanation must predict, two famous ideas under test, and whether a firm is such a system.
+- [Contested receptions](/positioning/subjects/c/complex-adaptive-systems/contested-receptions/) — what counts as a complex adaptive system, whether this is a science, whether an explanation must predict, the edge of chaos and self-organized criticality, and whether a firm is such a system.
 - [Adjacent traditions](/positioning/subjects/c/complex-adaptive-systems/adjacent-traditions/) — cybernetics, general systems theory, chaos, cellular automata, networks, physics, evolution and ecology.
 
 See also: [Autopoiesis](/positioning/subjects/a/autopoiesis/) · [Darwinism](/positioning/subjects/d/darwinism/) · [Assembly Theory](/positioning/subjects/a/assembly-theory/) · [Emergence](/positioning/subjects/e/emergence/)

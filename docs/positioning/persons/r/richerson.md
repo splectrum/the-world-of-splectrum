@@ -84,4 +84,4 @@ summary: 'Peter Richerson is the American ecologist who, with Robert Boyd, devel
 
 ---
 
-See also: [Cultural Extensions](/positioning/subjects/d/darwinism/cultural-extensions/)
+See also: [Cultural extensions of Darwinism](/positioning/subjects/d/darwinism/cultural-extensions/)

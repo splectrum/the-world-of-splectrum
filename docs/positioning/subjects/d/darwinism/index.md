@@ -23,7 +23,7 @@ The theory begins with [Charles Darwin](#darwin-1859)'s *On the Origin of Specie
 - [The integration with genetics](/positioning/subjects/d/darwinism/integration-with-genetics/) — from Mendel's rediscovery in 1900 through population genetics to the Modern Synthesis of the 1930s–40s and the molecular era.
 - [After the Synthesis](/positioning/subjects/d/darwinism/after-the-synthesis/) — where the Modern Synthesis has been extended, contested, or supplemented: neutral theory, kin selection, evo-devo, niche construction, and the Extended Evolutionary Synthesis debate.
 - [Social Darwinism](/positioning/subjects/d/darwinism/social-darwinism/) — what was drawn from the struggle for existence for politics, nations and eugenics, the dispute about Darwin's part in it, and the history of the name.
-- [Cultural extensions](/positioning/subjects/d/darwinism/cultural-extensions/) — the extension of evolutionary thinking beyond biology into culture, psychology, economics, and elsewhere. What the critics of each have said.
+- [Cultural extensions of Darwinism](/positioning/subjects/d/darwinism/cultural-extensions/) — dual inheritance, memes, evolutionary psychology and universal Darwinism, with their critics.
 
 ## References
 

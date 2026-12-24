@@ -208,6 +208,12 @@ What the reports agree on:
 
 - **The subordination of aesthetics.** The page is rebuilt under plain headings. Its title and H1 still state a thesis that the body gives only to Arthur Danto, who says it of art (author point 76). Keep the title, or rename it?
 
+### Subject pages, batch 2
+
+- **Cultural extensions of Darwinism.** The page's title and H1 are now the name by which other pages call it (before: "Cultural Extensions").
+- **CAS key persons.** Now short entries, one idea or two for each person, without the critics, who are on the persons' pages. The alternative is to fold it into the hub.
+- **Deconstruction.** The Cambridge protest of 1992 against Derrida's honorary degree was on the page before the December rebuild and is not on it now. One sentence, or leave it out?
+
 ## Lessons of batch 1 for the next batches
 
 - Keep "he held", "he argued" where the page shows the point is disputed; the year in brackets is not enough.

@@ -41,7 +41,7 @@ The word returned to biology with epigenetic inheritance, the passing on of stat
 
 Outside biology "Lamarckian" is usually a placement a field makes of itself. [Stephen Jay Gould](#gould-1980), in "Shades of Lamarck" (1979, collected in *The Panda's Thumb*, 1980), put it directly: "Human cultural evolution, in strong opposition to our biological history, is Lamarckian in character. What we learn in one generation, we transmit directly by teaching and writing." [Richard Nelson](#nelson-1982) and [Sidney Winter](#nelson-1982)'s *An Evolutionary Theory of Economic Change* (1982) casts routines in the role of genes and states that "our theory is unabashedly Lamarckian: it contemplates both the 'inheritance' of acquired characteristics and the timely appearance of variation under the stimulus of adversity." [John Ziman](#ziman-2000)'s *Technological Innovation as an Evolutionary Process* (2000) asks whether design makes invention Lamarckian rather than Darwinian, with Jablonka contributing the biological models, and [Joel Mokyr](#mokyr-2000)'s chapter there finds the biological paradigm too limiting for technology because "in nature there is no feedback from the manifest entity to the underlying structure."
 
-Whether inheritance of this kind is decisive for how these fields should be modelled is argued under [Cultural extensions of Darwinism](/positioning/subjects/d/darwinism/cultural-extensions/).
+Whether *Lamarckian* is the right word for such theories is disputed; see [cultural extensions of Darwinism](/positioning/subjects/d/darwinism/cultural-extensions/).
 
 ## References
 
