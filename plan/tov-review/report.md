@@ -78,6 +78,13 @@ What the reports agree on:
 - **Seed *Cognition***: "the Santiago theory of Maturana and Varela" is a later label (found only in Capra, 1996), and the sentence that living is a process of cognition is Maturana's alone (1970).
 - **Seed *Being as tension*** and **post of 2026-05-10**: "the cut that never closes" is a reading of Derrida, not his words.
 - **Post of 2026-11-04**: "I do not say the end", given as Derrida's, could not be checked (book closed); the thought is right.
+- **Persons, *Searle***: his title of professor emeritus was withdrawn in 2019 after findings on harassment. The page leaves it out, since it is about his ideas. Jules's call.
+- **Post of 2026-09-12**: Dennett on Aristotle and the aeroplane could not be checked; "so *car* is innate" fits Fodor's view of 1975 to 1981 only.
+- **Post of 2026-04-26**: gives complementarity to "Bohr and Heisenberg"; it is Bohr's. "God does not play dice" is not Einstein's exact wording.
+- **Post of 2026-11-01**: the clause on the *Philosophical Lexicon* is unchecked.
+- **Seed *Human ways of sharing***: "No structure without a construction" reads as Piaget's own sentence; the wording was not found, the thought is his. **Post of 2026-09-04**: "the child constructs alone, and the social arrives into a construction already under way": Piaget's first books, and the one of 1932, make exchange with others a main driver of thought.
+- **Ring *Philosophy of art*** (corrects author point 43): "redescribes reality" is Ricoeur's own expression too (*The Rule of Metaphor*, Study VII, seen in an article that cites it). "An event of thought" was still not found.
+- **Ring *Conceptual relativity***: "no ready-made world" is known as a title of Putnam's (1982); as Goodman's thought it is fair, as his wording not found. The same for "rightness of fit".
 
 ## Lessons of batch 1 for the next batches
 

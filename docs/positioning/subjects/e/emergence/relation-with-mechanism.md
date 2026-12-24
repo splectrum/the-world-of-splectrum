@@ -17,7 +17,7 @@ If one can say how a thing comes about, is it still emergent? Some say no: a thi
 
 Whoever knows every wheel in a clock, and how they are put together, can work out what the clock does. Is it so with a living thing too? [C. D. Broad](/positioning/persons/b/broad/) ([1925](#broad-1925)) saw three possible answers. Something else has been added, a special force of life. Or it is like the clock, only more complicated. Or it depends on its parts and on nothing else, and one could still not have derived it, even if one had known everything about these parts in other combinations. This third answer he calls *emergence*.
 
-For him it excludes the second. Which of them is right he leaves open, for living things as for chemistry.
+For him it excludes the second. Which of them is right he leaves open for chemistry. For living things he on the whole prefers the third (p. 93).
 
 About 1900 the first two stood against each other, as the [*Internet Encyclopedia of Philosophy*](#vintiadis-iep) tells it. The mechanists saw a machine, and the vitalists saw something that had come in from outside. Emergence was to be a way between them. The whole is more than the sum, but nothing has been added.
 

@@ -1,84 +1,82 @@
 ---
 layout: default
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 title: "C. D. Broad (1887–1971)"
-description: "C. D. Broad, philosopher: when a whole behaves as one could not foresee, the archangel and ammonia, the penny, and a world that keeps growing."
-summary: 'A Cambridge philosopher whose *The Mind and Its Place in Nature* (1925) set out British emergentism: emergent properties, trans-ordinal laws, and the trilemma of mechanism, emergence and vitalism. Known also for his account of sense perception and the growing block theory of time.'
+description: "C. D. Broad, philosopher: emergence and trans-ordinal laws, the mathematical archangel, sense-data, the growing block theory of time, and free will."
+summary: 'C. D. Broad was the Cambridge philosopher who gave *British emergentism* its most developed form (1925). A property of a whole is *emergent*, he held, if it depends entirely on the parts and their arrangement and yet could not be deduced from the most complete knowledge of the parts, even in theory. Colours and smells are his certain case, and he thought it likeliest that mind emerges too. He also proposed the *growing block* theory of time, in which past and present are real and the future is nothing yet, and held that we perceive things only through *sense-data*.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Broad
 
 # C. D. Broad (1887–1971)
 
-[C. D. Broad](https://plato.stanford.edu/entries/broad/), the philosopher who asked when a whole is more than its parts let one foresee, was born in Harlesden near London in 1887. He came to Trinity College in Cambridge to study the sciences and went over to philosophy. He taught in St Andrews and Dundee and worked during the war in a chemical laboratory. In 1920 he became professor in Bristol. In 1923 he went back to Trinity, and from 1933 to 1953 he was professor in Cambridge. He had no system of his own worth the name, he said. He also wrote on ethics. He died in Cambridge in 1971.
+{% include person-summary.html %}
+
+[Broad](https://plato.stanford.edu/entries/broad/) was born in Harlesden near London in 1887. He came to Trinity College, Cambridge, to study the sciences and went over to philosophy, as a pupil of [J. M. E. McTaggart](/positioning/persons/m/mctaggart/), the second volume of whose main work he later edited. He taught in St Andrews, Dundee and Bristol, returned to Trinity in 1923, and was professor in Cambridge from 1933 to 1953. He died there in 1971.
 
 ---
 
-## When does a whole behave as one could not foresee?
+## Emergence
 
-A clock tells the time. No single wheel can do this. But whoever knows the wheels and the springs, and how they are put together, can work it out. There is nothing in the clock that is not found elsewhere as well.
+**Mechanism and its alternatives.** How does the behaviour of a whole depend on its parts? In *The Mind and Its Place in Nature* ([1925](#broad-1925), ch. II) Broad distinguishes three answers for living things. In *substantial vitalism* they contain something found nowhere else, a special force of life. In *biological mechanism* they are like a clock: whoever knows the parts and their arrangement can work out what the whole does. In *emergent vitalism* the behaviour depends entirely on the parts and their arrangement, and yet cannot be worked out from them. He rejects the first, and on the whole prefers the third to the second.
 
-Is it so with a living thing too? Or with common salt, which is made of two substances and is like neither? In *The Mind and Its Place in Nature* ([1925](#broad-1925), ch. II) Broad distinguishes three answers.
+**Emergence.** A property of a whole is *emergent* if it could not, even in theory, be deduced from the most complete knowledge of the parts by themselves or in other wholes ([1925](#broad-1925), p. 61). One has to meet with the whole to know it. Earlier writers in this line, such as John Stuart Mill, [Samuel Alexander](/positioning/persons/a/alexander-s/) and [C. Lloyd Morgan](/positioning/persons/m/morgan-cl/), are now grouped with Broad as the *British emergentists*. In him the view reached its most developed form ([O'Connor](#oconnor-2020)). It is compared with other views under [emergence](/positioning/subjects/e/emergence/).
 
-- Something is in it that is found nowhere else, a special force of life. He sees grave objections to this.
-- It is like the clock. One could calculate it from the parts, if one knew enough about them. This is *mechanism*.
-- It depends entirely on the parts and on how they are put together. Nevertheless one could not calculate it, even if one knew everything about each part by itself and in other wholes. One has to see the whole. This he calls *emergence*.
+**Trans-ordinal laws.** If there is emergence, says Broad, nature is built in levels ([1925](#broad-1925), pp. 77–79). *Intra-ordinal* laws hold within one level. *Trans-ordinal* laws join one level to the next: when these parts are arranged in this way, this property appears. Such a law cannot be explained by others and can only be found by meeting with a case, but it is as good a law as any.
 
-He does not say straight away which of them is right. Where chemistry is concerned, one can so far not calculate the properties of salt. But this proves nothing. Perhaps we do not know enough, or are not good enough at mathematics.
+**The mathematical archangel.** What is emergent does not depend on how well we can calculate. Broad imagines an archangel for whom no calculation is too hard and who sees atoms as easily as we see haystacks. If chemistry is a matter of mechanism, he could calculate everything about ammonia except its smell ([1925](#broad-1925), pp. 70–72). For that he would have to smell it, or be told. Whether the properties of chemical compounds are emergent Broad leaves open. That colours, tastes and smells are he takes as certain. The thought is now seen as an early form of the *knowledge argument*, by which someone who knows all physical facts can still learn what an experience is like ([Gustavsson](#gustavsson-2021)).
 
-**The archangel.** Suppose there is an archangel for whom no calculation is too hard, and who sees atoms as easily as we see haystacks. If chemistry is a matter of emergence, not even he could know what silver chloride is like before he had met with some. If it goes like clockwork, he could calculate everything about ammonia. Only one thing he could not: what it smells like. For this somebody would have to tell him, or he would have to smell it himself. So with colours, tastes and smells Broad is certain. They depend on what goes on among the particles, but one cannot derive them from it.
-
-**Laws from one level to the next.** If there is emergence, nature is built in levels. Within a level there are laws. And there are others that join one level to the next: when these parts lie together in this way, then this property appears. Such a law is as good as any other. But one can only find it when one has met with a case.
+**Emergent materialism.** At the end of the book Broad compares seventeen theories of mind and matter. If one leaves the claims of psychical research aside, the most reasonable seems to him to be that matter is the basis and mind emerges when it is arranged in certain ways ([1925](#broad-1925), p. 647). If one counts them in, a mind may be made up of the body and a *psychic factor*, and only the two together think and feel (the *compound theory*, pp. 651–652).
 
 ---
 
-## Mind and matter
+## Perception
 
-At the end of the book there are seventeen theories of how mind and matter are connected. Among them is one that says: matter is the basis, and mind is something that emerges when matter is put together in certain ways. On the whole this seems to him the most reasonable. But he makes a condition. It is so if one leaves aside the unusual facts with which psychical research is concerned. If one counts them in, then a mind is perhaps put together out of the body and something else, and only the two together can think and feel.
-
----
-
-## The penny
-
-A penny is round. Seen from the side it looks oval. A straight stick that is half in the water looks bent. Something oval is there, says Broad, and it is not the penny. He calls it a *sensum* ([*Scientific Thought*](#broad-1923), 1923). How do we come from them to a penny? We do not find it in experience. We bring with us the thought that there are things, and we understand by means of it what we see ([1925](#broad-1925), p. 217).
+**Sense-data.** What we are directly aware of in perception is for Broad not the thing itself but a *sensum*, now usually called a *sense-datum* ([*Scientific Thought*](#broad-1923), 1923). A round penny looks oval from the side. Something oval is then there, he holds, and it is not the penny. Things are known through such sensa (*representative realism*). That there are things at all we do not find in experience. We bring the thought with us and understand by it what we see ([1925](#broad-1925), p. 217).
 
 ---
 
-## The sum of what exists grows
+## Time
 
-One often imagines time like this. In a dark street a policeman walks along with his lamp. The light falls on one house after another. The houses were there before, and they are still there afterwards. The light is the present. But this explains nothing, says Broad. That the light falls on a house is itself something that happens in time.
+**The moving spotlight.** The view now called the *moving spotlight theory* takes all times to be equally there, while the present moves along them. Broad compares it to a policeman's lamp that lights up one house after another in a dark street, and rejects it. That the light falls on a house is itself something that happens in time, and so the picture presupposes what it should explain ([1923](#broad-1923)).
 
-In [1923](#broad-1923) he proposes something else. What is past is real, and so is what is now. The future is nothing at all. Nothing happens to something when it becomes past, except that something more has come after it. So the sum of what exists keeps growing.
+**The growing block.** Past and present are real, and the future is nothing at all. When something becomes past, nothing happens to it except that something more has come after it, and so the sum of what exists keeps growing ([1923](#broad-1923)). [Emily Thomas](#thomas-2019) (2019) finds the theory first stated by Alexander ([1920](#alexander-1920)), whom Broad had [reviewed](#broad-1921), and first defended by Broad. The theory is now discussed beside *presentism*, for which only the present exists, and *eternalism*, for which past, present and future do ([Emery and others](#emery-2025)).
 
-Two years before he had held past, present and future to be equally real. And later he gave up the growing whole as well. That picture too, he now says, treats what is over as if it were in some way still there beside what is now. One thing passes, and the next comes. This cannot be traced back to anything else ([1959](#broad-1959)). He had come to this in his long examination of [J. M. E. McTaggart](/positioning/persons/m/mctaggart/) ([1933](#broad-1933) and 1938), for whom time was not real.
-
----
-
-## Could he have done otherwise?
-
-Somebody slowly becomes addicted to morphine. At the beginning he could have stopped, if he had wanted to strongly enough. This can be said at the end too. And yet at the end we no longer reproach him. So it is not enough that somebody could have acted differently *if* he had wanted. There would have to be a choice that is not already settled by what went before, and that is nevertheless his. Broad thinks that one can hardly make sense of this. So he said in his inaugural lecture of 1934 (after [Kent Gustavsson](#gustavsson-2021)).
+**Absolute becoming.** McTaggart had argued that time is not real, because every event would have to be future, present and past. Broad answers that what is future is nothing yet, and so no event ever changes from future to present: it comes to be. Later he gave up the growing block, since it too treats what is past as if it were still there. That one thing passes and the next comes (*absolute becoming*) is, he then held, the basic fact about time and cannot be traced back to anything else ([1959](#broad-1959)). McTaggart's reply to the growing block is told on [his page](/positioning/persons/m/mctaggart/).
 
 ---
 
-## Critics
+## Philosophy
 
-**It could have been so, but it is not.** Soon after 1925 quantum mechanics began to explain why atoms join together. The philosopher [Brian McLaughlin](#mclaughlin-1992) (1992) says of Broad and his forerunners that there was nothing confused in their view. It was the facts that decided against it: there is no sign of new forces that belong only to higher levels (quoted by [O'Connor](#oconnor-2020)). Others object that the matter is not settled even for chemistry. Two molecules can be made of the same atoms and have a different shape ([Timothy O'Connor](#oconnor-2020) tells of the discussion).
+**Critical and speculative philosophy.** *Critical* philosophy examines the basic concepts and beliefs that science and daily life take for granted. *Speculative* philosophy seeks a view of the world as a whole ([1924](#broad-1924)). The two words were later carried over to the [philosophy of history](/positioning/subjects/p/philosophy-of-history/).
 
-**It says something about us.** Whether something is emergent depends on what we know today, wrote the philosophers [Carl Hempel and Paul Oppenheim](#hempel-1948) (1948). It is not a property of the thing. For chemistry and for living things Broad had granted that this may be so. For the mind he had not.
+**Relations.** [F. H. Bradley](/positioning/persons/b/bradley/) had argued that a relation must itself be related to the things it joins, and so on without end. Broad replied that this treats a relation as if it were one more thing, like a bit of string that has to be tied to what it holds together ([1933](#broad-1933), p. 85).
+
+**Free will.** Broad doubted that the freedom which responsibility needs is possible (*free will pessimism*). To be responsible, it is not enough that we could have acted differently *if* we had wanted. We should need a choice that is not settled by what went before, and yet is ours and not chance. This, he thinks, can hardly be made sense of ([1934](#broad-1934); [Gustavsson](#gustavsson-2021)).
+
+---
+
+## Criticism
+
+**The fall of British emergentism.** Soon after 1925 quantum mechanics began to explain why atoms join together. For [Brian McLaughlin](#mclaughlin-1992) (1992) British emergentism was not confused, but the facts went against it: there is no sign of forces that belong only to higher levels. Whether the matter is settled even for chemistry is still discussed ([O'Connor](#oconnor-2020)).
+
+**Relative to knowledge.** For [Carl Hempel and Paul Oppenheim](#hempel-1948) (1948) emergence is not a property of a thing. It only says what cannot be derived from what we know today. For chemistry and living things Broad had granted that this may be so, but not for smells and colours.
 
 ---
 
 ## References
 
+- <span id="alexander-1920"></span>**Alexander, Samuel** (1920). *Space, Time and Deity: The Gifford Lectures at Glasgow, 1916–1918*, 2 vols ([vol. 1](https://archive.org/details/spacetimedeitygi01alexuoft), [vol. 2](https://archive.org/details/cihm_66276)). London: Macmillan.
+- <span id="broad-1921"></span>**Broad, C. D.** (1921). Prof. Alexander's Gifford Lectures, [part I](https://doi.org/10.1093/mind/XXX.117.25) and [part II](https://doi.org/10.1093/mind/XXX.118.129). *Mind* 30: 25–39 and 129–150.
 - <span id="broad-1923"></span>**Broad, C. D.** (1923). [*Scientific Thought*](https://archive.org/details/scientificthough00broauoft). London: Kegan Paul, Trench, Trubner. Quoted from the New York printing (Harcourt, Brace, 1923).
+- <span id="broad-1924"></span>**Broad, C. D.** (1924). Critical and speculative philosophy. In J. H. Muirhead (ed.), *Contemporary British Philosophy*, first series. London: Allen & Unwin.
 - <span id="broad-1925"></span>**Broad, C. D.** (1925). [*The Mind and Its Place in Nature*](https://archive.org/details/dli.bengal.10689.8832). The Tarner Lectures. London: Kegan Paul, Trench, Trubner (linked: a later printing).
 - <span id="broad-1933"></span>**Broad, C. D.** (1933–38). *Examination of McTaggart's Philosophy*, 2 vols. Cambridge: Cambridge University Press.
+- <span id="broad-1934"></span>**Broad, C. D.** (1934). Determinism, indeterminism, and libertarianism. Inaugural lecture, Cambridge. Reprinted in *Ethics and the History of Philosophy*. London: Routledge & Kegan Paul, 1952.
 - <span id="broad-1959"></span>**Broad, C. D.** (1959). A reply to my critics. In Paul Arthur Schilpp (ed.), [*The Philosophy of C. D. Broad*](https://archive.org/details/philosophyofcdbr00schi), 711–830. New York: Tudor. See pp. 766–767.
+- <span id="emery-2025"></span>**Emery, Nina**, [Ned Markosian](https://en.wikipedia.org/wiki/Ned_Markosian) and Meghan Sullivan (2025). [Time](https://plato.stanford.edu/entries/time/). *Stanford Encyclopedia of Philosophy* (first published 25 November 2002; substantive revision 4 December 2025).
 - <span id="gustavsson-2021"></span>**Gustavsson, Kent** (2021). [Charlie Dunbar Broad](https://plato.stanford.edu/entries/broad/). *Stanford Encyclopedia of Philosophy* (first published 3 September 2010; substantive revision 9 August 2021).
 - <span id="hempel-1948"></span>**[Hempel, Carl G.](https://en.wikipedia.org/wiki/Carl_Gustav_Hempel)** and [Paul Oppenheim](https://en.wikipedia.org/wiki/Paul_Oppenheim) (1948). [Studies in the logic of explanation](https://doi.org/10.1086/286983). *Philosophy of Science* 15(2): 135–175.
 - <span id="mclaughlin-1992"></span>**McLaughlin, Brian P.** (1992). [The rise and fall of British emergentism](https://doi.org/10.1515/9783110870084.49). In Ansgar Beckermann, Hans Flohr and Jaegwon Kim (eds), *Emergence or Reduction? Essays on the Prospects of Nonreductive Physicalism*, 49–93. Berlin: de Gruyter.
 - <span id="oconnor-2020"></span>**O'Connor, Timothy** (2020). [Emergent properties](https://plato.stanford.edu/entries/properties-emergent/). *Stanford Encyclopedia of Philosophy* (first published 10 August 2020).
-
----
-
-See also: [The principals of the emergence debate](/positioning/subjects/e/emergence/the-principals/) · [McTaggart](/positioning/persons/m/mctaggart/) · [Alexander](/positioning/persons/a/alexander-s/)
+- <span id="thomas-2019"></span>**Thomas, Emily** (2019). [The roots of C. D. Broad's growing block theory of time](https://doi.org/10.1093/mind/fzx020). *Mind* 128(510): 527–549.

@@ -17,7 +17,7 @@ Assembly theory is the joint work of [Lee Cronin](/positioning/persons/c/cronin/
 
 Lee Cronin's work on chemical complexity and self-assembling chemical systems at the University of Glasgow in the 2000s and early 2010s set the ground — the question of how complex molecules arise from simpler ones, and whether the complexity of a molecule can be quantified through its construction history. Sara Imari Walker's astrobiology and origin-of-life work at Arizona State University set the question from the other end — what distinguishes biological from abiotic complexity, and whether the distinction can be made measurable.
 
-They met at a NASA astrobiology workshop in 2012. The concept began in Cronin's group as pathway complexity ([Marshall, Murray and Cronin](#marshall-2017), 2017); Walker is a co-author from the [2021 mass-spectrometry paper](#marshall-2021) on.
+They met at a NASA astrobiology workshop in 2012. The concept began in Cronin's group as pathway complexity ([Marshall, Murray and Cronin](#marshall-2017), 2017); Walker has been a co-author since a [preprint of 2019](https://arxiv.org/abs/1907.04649), and in journals since the [2021 mass-spectrometry paper](#marshall-2021).
 
 ---
 

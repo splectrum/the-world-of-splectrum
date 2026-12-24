@@ -3,14 +3,14 @@ layout: default
 lastmod: 2026-12-23
 title: "John Archibald Wheeler (1911–2008)"
 description: "John Wheeler, physicist: matter as curved space, the choice that comes late, twenty questions with no word, it from bit, and his critics."
-summary: 'A physicist of nuclear fission (the liquid-drop model, with Bohr), general relativity and quantum gravity: geometrodynamics, quantum foam, the Wheeler-DeWitt equation. He proposed the delayed-choice experiment, "it from bit" and the participatory universe, and made the name "black hole" current.'
+summary: 'A physicist of nuclear fission (with Bohr, on the liquid-drop model of the nucleus), general relativity and quantum gravity: geometrodynamics, quantum foam, the Wheeler-DeWitt equation. He proposed the delayed-choice experiment, "it from bit" and the participatory universe, and made the name "black hole" current.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Wheeler (John Archibald)
 
 # John Archibald Wheeler (1911–2008)
 
-[John Archibald Wheeler](https://arxiv.org/abs/1901.06623), the physicist who asked whether the world is made of answers, was born in Jacksonville, Florida, in 1911. He took his doctorate at Johns Hopkins and spent a year with [Niels Bohr](/positioning/persons/b/bohr/) in Copenhagen. At Princeton, where he taught until 1976, he and Bohr worked out in [1939](#bohr-1939) how an atomic nucleus splits. He then went to Texas. [Richard Feynman](/positioning/persons/f/feynman/), [Hugh Everett](/positioning/persons/e/everett/) and Kip Thorne were his students. Thorne writes of him that he liked to take a law that is well tested and to follow it to the very end. He died in New Jersey in 2008.
+[John Archibald Wheeler](https://arxiv.org/abs/1901.06623), the physicist who asked whether the world is made of answers, was born in Jacksonville, Florida, in 1911. He took his doctorate at Johns Hopkins and spent a year with [Niels Bohr](/positioning/persons/b/bohr/) in Copenhagen. At Princeton, where he taught until 1976, he and Bohr worked out in [1939](#bohr-1939) how an atomic nucleus splits, treating it as a drop of liquid. He then went to Texas. [Richard Feynman](/positioning/persons/f/feynman/), [Hugh Everett](/positioning/persons/e/everett/) and Kip Thorne were his students. Thorne writes of him that he liked to take a law that is well tested and to follow it to the very end. He died in New Jersey in 2008.
 
 ---
 

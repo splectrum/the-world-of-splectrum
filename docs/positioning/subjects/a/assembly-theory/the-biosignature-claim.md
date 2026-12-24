@@ -27,9 +27,9 @@ Three techniques map molecular components to the theoretical assembly index.
 
 **Tandem mass spectrometry (MS/MS)** is the most developed and most frequently invoked. High-assembly molecules fracture into more complex fragment mixtures than low-assembly molecules, giving a measurable signature. The fragmentation pattern under controlled conditions maps to the construction depth of the molecule.
 
-**Infrared spectroscopy** provides complementary measurement by detecting the complexity of molecular vibrations, which correlates with structural complexity.
+**Infrared spectroscopy** provides complementary measurement by detecting the complexity of molecular vibrations, which correlates with structural complexity ([Jirasek and others](#jirasek-2024), 2024).
 
-**Nuclear magnetic resonance (NMR)** offers a third measurement route through the complexity of atomic environments within the molecule.
+**Nuclear magnetic resonance (NMR)** offers a third measurement route through the complexity of atomic environments within the molecule ([Jirasek and others](#jirasek-2024), 2024).
 
 All three count molecular components, which then map to the theoretical assembly index. Mass spectrometry carries the most published empirical work; the other two extend the measurement base.
 
@@ -52,5 +52,6 @@ The threshold rests on the specific molecular systems tested and the specific me
 ## References
 
 - <span id="cronin-2026"></span>**[Cronin, Leroy](/positioning/persons/c/cronin/)** and Sara I. Walker (2026). [The physics of causation](https://arxiv.org/abs/2601.00515). Preprint, arXiv:2601.00515.
+- <span id="jirasek-2024"></span>**Jirasek, Michael**, and others, with [Leroy Cronin](/positioning/persons/c/cronin/) (2024). [Investigating and quantifying molecular complexity using assembly theory and spectroscopy](https://doi.org/10.1021/acscentsci.4c00120). *ACS Central Science* 10(5): 1054–1064.
 - <span id="marshall-2021"></span>**Marshall, Stuart M.**, Cole Mathis, Emma Carrick, Graham Keenan, Geoffrey J. T. Cooper, Heather Graham, Matthew Craven, Piotr S. Gromski, Douglas G. Moore, [Sara I. Walker](/positioning/persons/w/walker/) and [Leroy Cronin](/positioning/persons/c/cronin/) (2021). [Identifying molecules as biosignatures with assembly theory and mass spectrometry](https://doi.org/10.1038/s41467-021-23258-x). *Nature Communications* 12: 3033.
 - <span id="glasgow-2023"></span>**University of Glasgow** (2023). [Assembly theory unifies physics and biology to explain evolution & complexity](https://www.gla.ac.uk/colleges/scienceengineering/news/archive/headline_1015903_en.html). College of Science & Engineering news, 26 October 2023.

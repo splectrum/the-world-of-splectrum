@@ -42,7 +42,7 @@ This was an estimate from examples. The exact rule, for how widely position and 
 
 The devices we have to describe in the words of the older physics, though we know that these do not fit the atom. This is the paradox from which one has to start. And so we never see nature by itself. We see nature "exposed to our method of questioning".
 
-He called this the *Copenhagen interpretation*, and the name seems to appear first in a text of his from 1955 ([Jan Faye](https://plato.stanford.edu/entries/qm-copenhagen/)). Bohr did not agree with all of it. He did not speak of possibilities that become real at a measurement. And where does the atom end and the device begin? Heisenberg thought that one can move the line. For Bohr the experiment fixes it ([Schlosshauer and Camilleri](https://arxiv.org/abs/0804.1609)).
+He called this the *Copenhagen interpretation*, and the name seems to appear first in a text of his from 1955 ([Jan Faye](https://plato.stanford.edu/entries/qm-copenhagen/)). Bohr did not agree with all of it. He did not speak of possibilities that become real at a measurement. And where does the atom end and the device begin? Heisenberg thought that one can move the line. By Heisenberg's account Bohr held that the experiment fixes it ([Schlosshauer and Camilleri](https://arxiv.org/abs/0804.1609)).
 
 **In and out.** During the war he proposed to leave out what goes on while particles collide, and to calculate only what comes out from what went in. He saw this as his method of 1925 once more. It came back in the 1950s and 1960s, and led on to string theory (told by [Robert van Leeuwen](https://arxiv.org/abs/2403.06690)).
 

@@ -36,7 +36,7 @@ summary: "The social construction of reality is the view that much of the world 
 
 ## What makes a piece of paper money?
 
-Not the paper. It is money because all of us treat it as money. For [John Searle](/positioning/persons/s/searle/) ([1995](#searle-1995)) this is how it is with presidents, borders and marriages too. Something counts as something under certain conditions. That is a fact, and one can be mistaken about it. But without people there would be no such fact. With the height of a mountain it is otherwise. This is there without us, and Searle insists on it.
+Not the paper. It is money because all of us treat it as money. For [John Searle](/positioning/persons/s/searle/) ([1995](#searle-1995)) this is how it is with presidents, borders and marriages too. Something counts as something under certain conditions. That is a fact, and one can be mistaken about it. But without people there would be no such fact. With the snow on top of a mountain it is otherwise. This is there without us, and Searle insists on it.
 
 [Francesco Guala](#guala-2016) (2016) objects that belief alone is not enough. All could take a currency to be good, and it would still be worthless if one gets nothing for it. For [Cornelius Castoriadis](/positioning/persons/c/castoriadis/) a society goes further than to agree on things. It creates out of itself what is to have meaning for it at all.
 

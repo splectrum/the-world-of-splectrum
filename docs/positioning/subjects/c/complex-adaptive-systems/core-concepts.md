@@ -29,7 +29,7 @@ The vocabulary CAS has built for adaptive dynamics. The concepts group naturally
 
 **Self-organization.** Systems shaping their own order without external imposition. Kauffman's contribution is the sharpest version of this: "order for free" in randomly connected networks of genes and, as a second idea, sets of molecules that make each other. The claim is that selection is not the only source of biological order — that the structure of the network itself generates organisation independently. This puts self-organization in productive tension with the neo-Darwinian emphasis on selection as the primary organising force. Kauffman does not reject selection; he argues it works alongside — and is constrained by — the order that network topology provides for free.
 
-**Adaptation.** Agents and populations changing through feedback with environment and one another. Holland distinguishes adaptation (population-level selection of successful strategies) from learning (individual-level adjustment of internal models). Both operate in CAS; neither is primary.
+**Adaptation.** Agents and populations changing through feedback with environment and one another. It can take the form of the selection of successful strategies in a population, or of learning, in which a single agent adjusts its internal models. Both operate in CAS; neither is primary.
 
 **Coevolution.** Agents and environments shaping each other across time. The distinction from one-sided adaptation matters: in coevolution, the environment is not a fixed backdrop against which agents adapt — it is itself composed of other agents, and their adaptations change the conditions for everyone. The fitness landscape is not static; agents' actions reshape it, and the reshaped landscape alters agents' prospects.
 

@@ -30,7 +30,7 @@ summary: 'An Australian-born British philosopher at Manchester. In *Space, Time 
 
 [Brian McLaughlin](#mclaughlin-1992)'s "The Rise and Fall of British Emergentism" (1992) argued that British emergentism, the tradition Alexander shared with Lloyd Morgan and [C. D. Broad](/positioning/persons/b/broad/), lost its empirical footing when quantum mechanics explained chemical bonding: its central case, chemical and biological properties that could not in principle be derived from physics, was undercut. The debate over emergence that followed is set out under [Emergence](/positioning/subjects/e/emergence/).
 
-[Broad](#broad-1921) reviewed [*Space, Time and Deity*](#alexander-1920) at length and critically in *Mind* (1921), and, as [Emily Thomas](#thomas-2019) has shown, took from it the conviction that time has a direction, which became his theory of a growing block universe. [Whitehead](#whitehead-1925) wrote in the preface to *Science and the Modern World* (1925) that he was "especially indebted to Alexander's great work".
+[Broad](#broad-1921) reviewed [*Space, Time and Deity*](#alexander-1920) at length and critically in *Mind* (1921), and, as [Emily Thomas](#thomas-2019) argues, took from it the conviction that time has a direction, and perhaps also his theory of a growing block universe. [Whitehead](#whitehead-1925) wrote in the preface to *Science and the Modern World* (1925) that he was "especially indebted to Alexander's great work".
 
 ---
 
