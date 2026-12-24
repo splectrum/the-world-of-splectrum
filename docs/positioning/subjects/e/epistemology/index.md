@@ -1,11 +1,11 @@
 ---
 layout: default
 title: "Epistemology — the naturalistic turn"
-description: "Epistemology and its naturalistic turn: a stopped clock, Gettier, Quine's psychology, Goldman's reliabilism, the word of others, standpoints, knowledge first."
-lastmod: 2026-12-23
+description: "Epistemology and its naturalistic turn: Gettier, Quine, reliabilism, social and feminist epistemology, and knowledge-first epistemology."
+lastmod: 2026-12-24
 index_name: "Epistemology — the naturalistic turn"
 field: "philosophy, history of ideas"
-summary: "Epistemology asks what knowledge is, how one comes to it, and when one may believe something. In the twentieth century its naturalistic turn asked how much of this should be left to the sciences of the mind and of society: Quine's naturalised epistemology, Goldman's reliabilism and social epistemology. Knowledge-first epistemology answers the failure to define knowledge in another way."
+summary: "Epistemology asks what knowledge is, how one comes to it, and when one may believe something. In the twentieth century its naturalistic turn asked how much of this should be left to the sciences of the mind and of society: Quine's naturalised epistemology, Goldman's reliabilism and social epistemology. Since Edmund Gettier's counterexamples of 1963 no definition of knowledge has been widely accepted; knowledge-first epistemology takes knowledge itself as basic."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Epistemology — the naturalistic turn
@@ -14,73 +14,71 @@ summary: "Epistemology asks what knowledge is, how one comes to it, and when one
 
 {% include subject-summary.html %}
 
-You look at a clock. It says twelve, and it is twelve. But the clock stopped yesterday. Did you know what time it was? You had a good reason to think so, and it was true. Still most people say no. The example is Bertrand Russell's. Epistemology asks what knowing is, and how one comes to it. In the twentieth century some said that one should rather ask those who study how people really come to their beliefs. This page is above all about that turn.
+The **naturalistic turn** holds that the theory of knowledge should draw on the sciences that study how people in fact come to their beliefs. Where knowledge comes from, reason (*rationalism*) or experience (*empiricism*), is told under [cognition in core philosophy](/positioning/subjects/c/cognition/philosophy/core/).
 
 ---
 
-## What is it to know?
+## The analysis of knowledge
 
-Knowledge is a belief that is true and for which one has good reasons. This sounds convincing. In 1963 [Edmund Gettier](#gettier-1963) published three pages against it. Smith has good reasons to think that Jones owns a Ford. So he also thinks: Jones owns a Ford, or Brown is in Barcelona. He has no idea where Brown is. Now Jones has no Ford, and Brown happens to be in Barcelona. The belief is true, and he had reasons, and still he did not know it. The Indian philosopher Dharmottara had thought of such cases about 770. One sees water in the heat. It is a mirage. But under a stone at that very place there is water ([Jonathan Ichikawa and Matthias Steup](#ichikawa-2026) tell of both).
+The traditional analysis says that knowledge is **justified true belief**. What knowledge adds to true opinion was already asked by [Plato](/positioning/persons/p/plato/), in the *Meno* and the *Theaetetus*. That everybody since held the analysis is something of a legend, say [Jonathan Ichikawa and Matthias Steup](#ichikawa-2026).
 
-One tried to add something to the definition. One must not have been merely lucky. Or what one believes must have been caused by the thing itself. But for each proposal somebody found a new case. [Linda Zagzebski](#zagzebski-1994) (1994) shows why. Take a belief with good reasons that is false. Then let it be true by luck. Mary sees her husband in the living room. It is his brother. But by luck her husband is in the room too. As long as good reasons do not guarantee the truth, one can always make up such a case. "No analysis has been widely accepted", write Ichikawa and Steup. That everybody had held the old definition since Plato is, they say, something of a legend.
+**The Gettier problem.** [Edmund Gettier](#gettier-1963) (1963) showed that a belief can be justified and true and still not be knowledge. Smith has good reasons to think that Jones owns a Ford, and infers that Jones owns a Ford or Brown is in Barcelona. Jones has no Ford, but Brown happens to be in Barcelona. A stopped clock that shows the right time by chance, Bertrand Russell's example, is a case of the same kind, and the Indian philosopher Dharmottara had described one about 770: a mirage of water where, under a stone, there is water.
 
----
+Proposals to add a condition, that the belief must not be true by luck or must be caused by the fact, met new counterexamples. [Linda Zagzebski](#zagzebski-1994) (1994) argued that they always will, as long as justification does not guarantee truth, which is what **fallibilism** allows. "No analysis has been widely accepted", write Ichikawa and Steup.
 
-## Do you know that you have hands?
+**Scepticism.** I cannot rule out that I am a brain in a vat, fed all my experience by a computer. Do I then know that I have hands? [Matthias Steup and Ram Neta](#steup-2024) go through the answers.
 
-Perhaps you are only a brain in a vat, and a computer gives you everything you experience. You cannot rule it out. But if you cannot, do you know that you have hands ([Matthias Steup and Ram Neta](#steup-2024) go through the answers)?
-
-And what does what I know rest on? For each thing I have a reason, and for this reason another. For some it stops somewhere, at something that needs no further reason. For others our beliefs hold each other, like the threads of a web. That something could simply be given to us, before we know anything else, [Wilfrid Sellars](/positioning/persons/s/sellars/) called a myth ([1956](#sellars-1956)).
+**The structure of justification.** A reason needs a reason in turn. **Foundationalism** holds that the chain ends in beliefs that need no further reason, **coherentism** that beliefs support one another. [Wilfrid Sellars](/positioning/persons/s/sellars/) rejected as the *myth of the given* the idea that something is simply given to us before we know anything else ([1956](#sellars-1956)).
 
 ---
 
-## Why not settle for psychology?
+## Naturalised epistemology
 
-For centuries philosophers had tried to show that we may trust the sciences. [W. V. O. Quine](/positioning/persons/q/quine/) ([1969](#quine-1969)) gives this up. A little light falls on our eyes, and in the end we have a theory of the whole world. How does this happen? That is a question for research. Epistemology "simply falls into place as a chapter of psychology and hence of natural science".
+[W. V. O. Quine](/positioning/persons/q/quine/) ([1969](#quine-1969)) gave up the attempt to justify science from outside it. How we get from the light that falls on our eyes to a theory of the world is a matter for research, and epistemology "simply falls into place as a chapter of psychology and hence of natural science".
 
-The best-known objection comes from [Jaegwon Kim](#kim-1988) (1988). Quine, he wrote, "is asking us to set aside the entire framework of justification-centered epistemology"; and: "For epistemology to go out of the business of justification is for it to go out of business" (as [Patrick Rysiew](#rysiew-2026) quotes him). Whoever only describes how we come to our beliefs does not yet say which of them are good. Quine answered that this does not get lost. It becomes a question of technique: how does one best get at the truth?
+[Jaegwon Kim](#kim-1988) (1988) objected that Quine "is asking us to set aside the entire framework of justification-centered epistemology", and that "for epistemology to go out of the business of justification is for it to go out of business" (quoted by [Patrick Rysiew](#rysiew-2026)): to describe how beliefs arise is not to say which are good. Quine answered that the normative question stays, as a matter of technique, of how best to get at the truth.
 
-Not every naturalist goes all the way. The *replacement* reading would dissolve epistemology into psychology entirely, while a *cooperative* reading keeps the normative questions and lets empirical findings inform them. [Hilary Kornblith](#kornblith-2002) (2002) wants to study knowledge as one studies a metal. One takes clear samples and looks at what they have in common. One finds it in animals too, he says. It is true belief that has come about reliably, and it helps an animal to get what it needs.
-
----
-
-## Must I be able to say why?
-
-A child sees that the ball is red, and it cannot explain how it knows. For [Alvin Goldman](#goldman-1979) (1979) this does not matter. A belief is justified if it has come about in a way that mostly leads to the truth, and good eyes do. Whether one can show this oneself is another question. This view is called *reliabilism*. It is *externalist*, for what counts may lie outside what the believer knows ([Clayton Littlejohn](#littlejohn-2025) on the dispute).
-
-**Three cases against it.** Norman is a clairvoyant, and always right. But he does not know it. One day he simply believes that the President is in New York, and he is. May he believe it? ([Laurence BonJour](#bonjour-1980), 1980.) In another world a demon deceives everybody. They see and feel just what we do, and everything is false. Have they less right to their beliefs than we have to ours? Stewart Cohen asked this in 1984. And Smith sees a maple on a sunny afternoon. In what way has he come to his belief: by seeing, by seeing trees, or by seeing maples in the sunshine? Each is reliable to a different degree ([Earl Conee and Richard Feldman](#conee-1998), 1998). [Goldman and Bob Beddor](#goldman-2021) (2021) report what one has answered. The last question, some say, is one that every theory has.
-
-**Who is a good knower?** One can also look at the person and not at the single belief. This is what *virtue epistemology* does. Some think of good eyes and a good memory, others of being open and careful ([John Turri, Mark Alfano and John Greco](#turri-2021)).
+Readings of the turn differ: **replacement** naturalism dissolves epistemology into psychology, **cooperative** naturalism keeps its normative questions and lets findings inform them. [Hilary Kornblith](#kornblith-2002) (2002) studies knowledge as a natural kind, as one studies a metal, and finds it in animals too: true belief reliably produced, which helps an animal get what it needs.
 
 ---
 
-## On the word of others
+## Reliabilism and virtue
 
-When were you born? You know it because others have told you. May one believe what one is told? Only as far as experience has shown that such people are mostly right, said [David Hume](/positioning/persons/h/hume/). For [Thomas Reid](/positioning/persons/r/reid/) ([1764](#reid-1764)) it lies in our nature to speak the truth and to believe others, just as it does to trust our eyes. *Social epistemology* takes up this question ([Cailin O'Connor, Sanford Goldberg and Alvin Goldman](#oconnor-2024) give a survey).
+For [Alvin Goldman](#goldman-1979) (1979) a belief is justified if it is produced by a process that mostly leads to truth, as good eyesight does, whether or not the believer can show this (**reliabilism**). It is a form of **externalism**: what justifies may lie outside what the believer is aware of. **Internalism** denies this ([Clayton Littlejohn](#littlejohn-2025)).
 
-[Goldman](#goldman-1999) (1999) asks which institutions lead to more truth: which kind of court, which kind of press. For [Helen Longino](/positioning/persons/l/longino/) this is not yet social enough. Knowledge for her comes about only where people criticise each other.
+Three objections are well known. A clairvoyant who is always right, but has no reason to think so, does not seem justified ([Laurence BonJour](#bonjour-1980), 1980). People deceived by a demon, whose experience is just like ours, seem as justified as we are, though their processes are unreliable (the **new evil demon problem**, Stewart Cohen, 1984). And a single belief comes from processes of many kinds, seeing, seeing trees, seeing maples in sunshine, each of different reliability (the **generality problem**, [Earl Conee and Richard Feldman](#conee-1998), 1998). [Goldman and Bob Beddor](#goldman-2021) (2021) report the replies.
 
-**The bill.** Five friends share a bill. I work out forty-three dollars each. One of the others works out forty-five, and she is as good at sums as I am. Must I now be less sure ([David Christensen](#christensen-2007), 2007)? Some say yes. For others I may stand by it if I have calculated rightly.
+**Virtue epistemology** looks at the knower: for some at good faculties such as sight and memory, for others at traits such as open-mindedness and care ([John Turri, Mark Alfano and John Greco](#turri-2021)).
 
 ---
 
-## From where one stands
+## Social epistemology
 
-Think of a maid. She knows how her masters live, and also how her own people live. Her masters know only the one. Whoever is below must know both worlds. For [Sandra Harding](#harding-1991) (1991) and [Patricia Hill Collins](#collins-1990) (1990) one can learn something from this that is not seen from above. One does not have such a *standpoint* simply by being poor or black or a woman. One has to work for it. The model for this is Marxist: there it is the workers who see more ([Elizabeth Anderson](#anderson-2024) gives a survey).
+**Testimony.** Much of what I know, such as when I was born, I know from others. For [David Hume](/positioning/persons/h/hume/) testimony deserves belief only so far as experience has shown such reports to be mostly right; for [Thomas Reid](/positioning/persons/r/reid/) ([1764](#reid-1764)) we are made to tell the truth and to believe others, as we trust our eyes.
 
-[Donna Haraway](/positioning/persons/h/haraway/) ([1988](#haraway-1988)) agrees that one always sees from somewhere. But those below are not innocent either, she says, though she prefers their view.
+[Goldman](#goldman-1999) (1999) asks which institutions, courts or the press, lead to more truth. For [Helen Longino](/positioning/persons/l/longino/) this is not social enough: knowledge arises only where people criticise one another. [Cailin O'Connor, Sanford Goldberg and Alvin Goldman](#oconnor-2024) survey the field.
 
-Who decides which standpoint is the better one? One can only do so from a standpoint again, objects Longino. And women do not all share one oppression, says Kimberlé Crenshaw, nor one view of it.
+**Peer disagreement.** Five friends share a bill; I work out forty-three dollars each, and a friend as good at sums as I am works out forty-five. Some say that I must now be less sure, others that I may stand by my answer if I calculated rightly ([David Christensen](#christensen-2007), 2007).
 
-**Not being believed.** In the novel *To Kill a Mockingbird* Tom Robinson tells the truth in court. The jury do not believe him, because he is black. [Miranda Fricker](#fricker-2007) (2007) calls this *epistemic injustice*. Somebody is wronged as one who knows something. It can also happen that the words are missing. Before one spoke of *sexual harassment*, it was hard for women to make clear to others what had been done to them.
+---
+
+## Feminist epistemology
+
+**Standpoint theory** holds that those lower in a social order can see what those above do not, as a maid knows both her own world and her employers'. A standpoint is not had merely by being in a position but has to be achieved ([Sandra Harding](#harding-1991), 1991; [Patricia Hill Collins](#collins-1990), 1990). The model is Marxist ([Elizabeth Anderson](#anderson-2024) surveys it). [Donna Haraway](/positioning/persons/h/haraway/) ([1988](#haraway-1988)) holds that all knowledge is *situated*; the view from below is preferable, though not innocent. Longino objects that one could only judge between standpoints from another standpoint, and Kimberlé Crenshaw argues that women do not share one oppression or one view of it (both in [Anderson](#anderson-2024)).
+
+**Epistemic injustice** is [Miranda Fricker](#fricker-2007)'s name (2007) for a wrong done to someone as a knower: a jury disbelieves a witness because he is black, as in *To Kill a Mockingbird* (*testimonial injustice*), or people lack the concepts for what is done to them, as women did before there was the term *sexual harassment* (*hermeneutical injustice*).
 
 ---
 
 ## Knowledge first
 
-Another response to the unfinished analysis is [Timothy Williamson](/positioning/persons/w/williamson/)'s. [*Knowledge and its Limits*](#williamson-2000) (2000), in its publisher's abstract, "reverses the traditional programme of trying to analyse knowledge as a combination of truth, belief, and other factors, such as justification". If one cannot put knowledge together out of other things, perhaps it does not consist of them. Then one should begin with it, and explain by it what a belief is. A mere belief is for him something that wanted to be knowledge and has failed. As critics [Ichikawa and Steup](#ichikawa-2026) name [Aidan McGlynn](#mcglynn-2014)'s *Knowledge First?* (2014) "and many of the essays" in [Patrick Greenough and Duncan Pritchard](#greenough-2009)'s *Williamson on Knowledge* (2009).
+[Timothy Williamson](/positioning/persons/w/williamson/)'s [*Knowledge and its Limits*](#williamson-2000) (2000), in the words of its publisher's abstract, "reverses the traditional programme of trying to analyse knowledge as a combination of truth, belief, and other factors, such as justification". Knowledge is taken as basic and used to explain belief: a mere belief is a failed attempt at knowing. For critics, Ichikawa and Steup name [Aidan McGlynn](#mcglynn-2014)'s *Knowledge First?* (2014) "and many of the essays" in [Patrick Greenough and Duncan Pritchard](#greenough-2009)'s *Williamson on Knowledge* (2009).
 
-**How sure must one be to know?** It says in Smith's travel plan that the plane stops in Chicago. So he says that he knows it. But Mary and John must meet somebody important there. Does he really know it? For some the word itself asks more when more is at stake. Others deny this ([Rysiew](#rysiew-2026b)). And some would rather not speak of knowing at all, but of how sure one is, and how much a new observation should change this ([Hanti Lin](#lin-2022)).
+---
+
+## Contexts and degrees of belief
+
+Smith says he knows from his itinerary that the plane stops in Chicago; Mary and John, who must meet someone there, doubt that he does. **Contextualism** holds that what "knows" demands depends on the context of the person who uses the word, for instance on how much is at stake for them; *invariantists* deny it ([Rysiew](#rysiew-2026b)). **Bayesian epistemology** speaks instead of degrees of belief and how new evidence should change them ([Hanti Lin](#lin-2022)).
 
 ---
 
@@ -94,7 +92,7 @@ Another response to the unfinished analysis is [Timothy Williamson](/positioning
 - <span id="fricker-2007"></span>**[Fricker, Miranda](https://en.wikipedia.org/wiki/Miranda_Fricker)** (2007). [*Epistemic Injustice*](https://doi.org/10.1093/acprof:oso/9780198237907.001.0001). Oxford: Oxford University Press.
 - <span id="gettier-1963"></span>**[Gettier, Edmund L.](https://en.wikipedia.org/wiki/Edmund_Gettier)** (1963). [Is justified true belief knowledge?](https://doi.org/10.1093/analys/23.6.121) *Analysis* 23(6): 121–123.
 - <span id="goldman-1979"></span>**[Goldman, Alvin](https://en.wikipedia.org/wiki/Alvin_Goldman)** (1979). [What is justified belief?](https://doi.org/10.1007/978-94-009-9493-5_1) In George S. Pappas (ed.), *Justification and Knowledge*, 1–23. Dordrecht: Reidel.
-- <span id="goldman-1999"></span>**[Goldman, Alvin](https://en.wikipedia.org/wiki/Alvin_Goldman)** (1999). [*Knowledge in a Social World*](https://archive.org/details/knowledgeinsocia0000gold). Oxford: Clarendon Press. Quoted from the search text of the lending copy.
+- <span id="goldman-1999"></span>**[Goldman, Alvin](https://en.wikipedia.org/wiki/Alvin_Goldman)** (1999). [*Knowledge in a Social World*](https://archive.org/details/knowledgeinsocia0000gold). Oxford: Clarendon Press.
 - <span id="goldman-2021"></span>**[Goldman, Alvin](https://en.wikipedia.org/wiki/Alvin_Goldman)** and Bob Beddor (2021). [Reliabilist epistemology](https://plato.stanford.edu/entries/reliabilism/). *Stanford Encyclopedia of Philosophy* (first published 21 April 2008; substantive revision 21 May 2021).
 - <span id="greenough-2009"></span>**Greenough, Patrick** and [Duncan Pritchard](https://en.wikipedia.org/wiki/Duncan_Pritchard) (eds) (2009). [*Williamson on Knowledge*](https://doi.org/10.1093/acprof:oso/9780199287512.001.0001). Oxford: Oxford University Press. As cited in Ichikawa and Steup (2026).
 - <span id="haraway-1988"></span>**[Haraway, Donna](/positioning/persons/h/haraway/)** (1988). [Situated knowledges: the science question in feminism and the privilege of partial perspective](https://doi.org/10.2307/3178066). *Feminist Studies* 14(3): 575–599.

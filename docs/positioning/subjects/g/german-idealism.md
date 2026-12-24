@@ -1,8 +1,8 @@
 ---
 layout: default
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 title: "German idealism"
-description: "German idealism: Kant's limit, Fichte's act, Schelling's nature and Hegel's way from one thought to the next, with what they disputed and what came after."
+description: "German idealism: from Kant's transcendental idealism through Fichte and Schelling to Hegel's dialectic, its critics and its afterlife."
 index_name: "German idealism"
 field: "philosophy"
 summary: "German idealism is the philosophical movement that arose in response to Kant's critical philosophy, from the 1780s to the 1830s or 1840s. Fichte, Schelling and Hegel gave up the thing in itself that nobody can know. They asked how mind and world, freedom and nature belong together, and sought a philosophy that would show this as a whole."
@@ -14,69 +14,59 @@ summary: "German idealism is the philosophical movement that arose in response t
 
 {% include subject-summary.html %}
 
-What are things like when nobody is looking? We cannot know, says [Immanuel Kant](/positioning/persons/k/kant/). We know things only as they appear to us, in space and time and ordered by our own concepts. What they are *in themselves* we cannot know. The philosophers who came after him in Germany, above all [Fichte](/positioning/persons/f/fichte/), [Schelling](https://en.wikipedia.org/wiki/Friedrich_Wilhelm_Joseph_Schelling) and [Hegel](/positioning/persons/h/hegel/), took over much from him. But they would not leave it at this limit.
+Its main figures after [Immanuel Kant](/positioning/persons/k/kant/) are [Fichte](/positioning/persons/f/fichte/), [Schelling](https://en.wikipedia.org/wiki/Friedrich_Wilhelm_Joseph_Schelling) and [Hegel](/positioning/persons/h/hegel/).
 
 ---
 
-## May one speak of things that one cannot know?
+## Kant and the thing in itself
 
-Kant says that we can know nothing of things in themselves. But he also says that they are there and act on our senses. How does he know this? "Without that presupposition [of the thing in itself], I could not enter into [Kant's] system, but with it I could not stay within it," wrote [Friedrich Heinrich Jacobi](#jacobi-1787) in 1787 (after [Paolo Livieri](#livieri-2023)). Hegel says later that this unknown thing is "still only a product of thought" ([*Encyclopaedia Logic*](#hegel-1817) § 44, tr. Wallace). One gets it by leaving out everything one knows of a thing.
-
----
-
-## Where can philosophy begin?
-
-Kant had described many abilities of the mind side by side. Karl Leonhard Reinhold wanted to derive everything from a single sentence that nobody can doubt. It says that in consciousness we distinguish a representation from the one who has it and from the thing it is of. But whoever says this already uses the laws of logic, objected Gottlob Ernst Schulze. So the sentence cannot be the first ([Colin McQuillan](#mcquillan-iep) tells this).
-
-**An act and not a fact.** Fichte ([1794](#fichte-1794)) learnt from this. The beginning is not something that one finds, but something that one does. The I is there only in being aware of itself. "To posit itself and to be is, applied to the Ego, the same" (tr. Kroeger). And it can do this only by setting something against itself that it is not.
-
-Did Fichte then think that we make the world? No, says [Dan Breazeale](#breazeale-2022). The I comes up against something that it has not made. Walls, trees and people keep their place, add [Guyer and Horstmann](#guyer-horstmann-2026). What is to be explained is how there can be things *for us*.
+Kant's **transcendental idealism** holds that we know things only as they appear to us, in space and time and ordered by our own concepts, and not as they are **in themselves**. Yet he also holds that things in themselves affect our senses. [Friedrich Heinrich Jacobi](#jacobi-1787) pressed the difficulty in 1787: without that presupposition one could not enter Kant's system, and with it one could not stay within it ([Paolo Livieri](#livieri-2023)). For Hegel the thing in itself is "still only a product of thought", what is left when everything known of a thing is taken away ([*Encyclopaedia Logic*](#hegel-1817) § 44, tr. Wallace).
 
 ---
 
-## Is nature only what stands against us?
+## A first principle: Reinhold and Fichte
 
-For Schelling this was too little. Nature must be more than an obstacle for the I. "Nature should be made Mind visible, Mind the invisible Nature" ([1797](#schelling-1797)). In a stream there are eddies. They keep their form for a time, though the water flows on. So it is with all single things in nature, he thought. What is lasting is the activity. And a magnet has two poles, and one cannot have one without the other. In this way nature and mind belong together too ([Andrew Bowie](#bowie-2023) explains this).
+Karl Leonhard Reinhold wanted to derive the whole of philosophy from one certain principle, that in consciousness a representation is distinguished from the subject and the object. Gottlob Ernst Schulze objected that the principle already presupposes the laws of logic, and so cannot be first ([Colin McQuillan](#mcquillan-iep)).
 
-Where does one see both at once? In a work of art. The artist knows what he is doing, and yet more comes into being than he knows ([1800](#schelling-1800)). More about this is told under [the counter-current](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/).
-
-**The Romantics** in Jena doubted that one can ever reach the whole. "We seek the unconditioned and always find only [conditioned] things," wrote Novalis (as [Keren Gorodeisky](#gorodeisky-2016) quotes him).
+Fichte ([1794](#fichte-1794)) concluded that the first principle is not a fact but an act (*Tathandlung*): the I *posits* itself. To posit is to be aware of something, not to create it; the I exists only in being aware of itself. "To posit itself and to be is, applied to the Ego, the same" (tr. Kroeger). It can do so only by positing over against itself a *not-I*. This does not mean that we make the world: the I comes up against what it has not made, and what is to be explained is how there can be things *for us* ([Dan Breazeale](#breazeale-2022); [Guyer and Horstmann](#guyer-horstmann-2026)). Kant disowned Fichte's system in 1799.
 
 ---
 
-## How does one thought lead to the next?
+## Schelling: nature and art
 
-Think *being*, and nothing more than this. Then you think nothing in particular, and so just as much *nothing*. Neither stays what it is. Each passes over into the other, and this is *becoming*. So Hegel begins his [*Science of Logic*](#hegel-1812). A thought by itself is always one-sided. If one thinks it through, one comes to its opposite, and to a third in which both are kept. In German *aufheben* means both to do away with and to keep.
+Schelling held that nature is more than an obstacle for the I: "Nature should be made Mind visible, Mind the invisible Nature" ([1797](#schelling-1797)). In his **philosophy of nature** (*Naturphilosophie*) nature is productive activity, and single things are like eddies in a stream, which keep their form while the water flows on; nature's forces come in opposed pairs, like the poles of a magnet. In the *System of Transcendental Idealism* ([1800](#schelling-1800)) art is where mind and nature meet: the artist knows what they are doing, and more comes into being than they know (see [the counter-current](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/)). The **identity philosophy**, from 1801, holds that nature and mind are at bottom one; this one he called the *absolute* ([Andrew Bowie](#bowie-2023)).
 
-He took a sentence from [Spinoza](/positioning/persons/s/spinoza/) for this, and read it in his own way: to determine something is to negate something. Whoever says that a figure is round has said that it is not angular.
-
-**The other person.** I know who I am only if somebody else recognises me, says Hegel ([1807](#hegel-1807)). And the other needs the same from me. "The truth is the whole", he writes there. It cannot be had at the beginning. One must have gone the whole way.
+**Early German Romanticism**, at Jena, doubted that the whole can ever be reached: "We seek the unconditioned and always find only [conditioned] things," wrote Novalis (as quoted by [Keren Gorodeisky](#gorodeisky-2016)).
 
 ---
 
-## When is somebody free?
+## Hegel: dialectic and spirit
 
-For Kant one is free if one gives oneself the law. Fichte adds that nobody becomes aware of this alone. Somebody must first call on me to act freely ([1796](#fichte-1796)). Then I must leave the other person room too, and so there is *right*. For Hegel ([1820](#hegel-1820)) one is not yet told by this what one should do. It is in a family, in one's work and in a state that one learns it.
+**Dialectic** is Hegel's way from one concept to the next. A concept taken by itself is one-sided, and thought through it turns into its opposite; both are then kept in a third. The word for this, *aufheben* (in English *sublation*), means both to cancel and to preserve. The [*Science of Logic*](#hegel-1812) begins with *being*, which, with nothing more said of it, is no different from *nothing*; each passes into the other, and that is *becoming*. What drives this is **determinate negation**, a *no* that leaves something definite behind, from which the next step begins. Hegel tied it to a remark of [Spinoza](/positioning/persons/s/spinoza/)'s, which he read in his own way: every determination is a negation.
 
-A sentence from the preface has often been held against him: "What is rational is actual and what is actual is rational" (as [David Duquette](#duquette-iep) quotes it). Did he mean that everything is right as it is? He later denied it. Not everything that exists is *actual* in his sense. Much of it is mere appearance.
-
----
-
-## What kind of idealism is it?
-
-For George Berkeley there are only minds and what they perceive. This is not what is meant here. For the Germans mind is not a thing beside others, but something that is active. One cannot separate being and thinking ([Paul Guyer and Rolf-Peter Horstmann](#guyer-horstmann-2026), 2026).
-
-How far they meant to go is still disputed. For [Robert Pippin](https://en.wikipedia.org/wiki/Robert_B._Pippin) Hegel goes on with Kant's question: under what conditions can something be an object for us at all? Robert Stern and others read him in another way. He wants to say what there is.
-
-They also disputed with each other. If everything is one in the absolute, how do the many things come out of it? In the *Phenomenology* Hegel mocks such an absolute. It is the night in which all cows are black. This is usually taken to be aimed at Schelling. Bowie finds that it does not fit him: Schelling himself wanted to turn this night into day.
+**Recognition.** In the [*Phenomenology of Spirit*](#hegel-1807) one is conscious of oneself only through being recognised by another, who needs the same in return; *master and slave* is his story of how this fails when only one side is recognised. "The truth is the whole": it cannot be had at the start. **Spirit** (*Geist*) is his word for mind: in the single person, as people share it in law, custom and institutions, and as it knows itself in art, religion and philosophy. **Absolute idealism** is the usual name for his view that everything finite belongs to one whole, which develops and comes to know itself; how far this is a claim about reality is disputed (see below).
 
 ---
 
-## Afterwards
+## Freedom, right and the state
 
-Schelling outlived Hegel. In Berlin he taught that one can derive from Hegel's logic how one thought follows from another. But reason cannot derive the fact *that* anything exists at all. [Kierkegaard](/positioning/persons/k/kierkegaard/) was among his hearers. For him the single human being who has to live and decide is forgotten in the system. Whether he meant Hegel himself or rather the Danish Hegelians is disputed. Ludwig Feuerbach wanted to begin again with nature and with human beings who have bodies ([Todd Gooch](#gooch-2023)). Schopenhauer abused all three. Behind the appearances he put a will without reason. He is not always counted among the German idealists (Guyer and Horstmann). [Marx](/positioning/persons/m/marx/) said in [1873](#marx-1867) that Hegel's dialectic stood on its head.
+For Kant one is free in giving oneself the law. Fichte adds that nobody becomes aware of this alone: someone must first summon me to act freely ([1796](#fichte-1796)), and I must then leave the other room to act, which is the ground of *right*. For Hegel ([1820](#hegel-1820)) this does not yet say what one should do; that is learned in the family, civil society and the state, the forms of **ethical life** (*Sittlichkeit*). His sentence "What is rational is actual and what is actual is rational" (as quoted by [David Duquette](#duquette-iep)) has been read as approving whatever exists; he denied this, since much that exists is not *actual* in his sense.
 
-By the middle of the century many turned to the natural sciences. Others called for a return "back to Kant". His philosophy offered itself "as an alternative to both speculative metaphysics and materialism" ([Jeremy Heis](#heis-2026)). In the twentieth century [Karl Popper](/positioning/persons/p/popper/) condemned Hegel as an enemy of the open society. Pippin and [Robert Brandom](/positioning/persons/b/brandom/) have taken him up again.
+---
+
+## Disputes
+
+**The absolute.** If all is one in the absolute, how do the many things come out of it? In the *Phenomenology* Hegel mocks an absolute that is the night in which all cows are black, usually taken as aimed at Schelling; Bowie holds that it does not fit him, since Schelling wanted to turn this night into day.
+
+**How to read Hegel.** For [Robert Pippin](https://en.wikipedia.org/wiki/Robert_B._Pippin) Hegel carries on Kant's question of what makes it possible for something to be an object for us (the *non-metaphysical* reading); Robert Stern and others hold that he is saying what there is (the *revised metaphysical* reading; [Paul Redding](#redding-2025)). Either way, German idealism is not George Berkeley's view that there are only minds and what they perceive: mind here is activity, and being and thinking are not to be separated ([Guyer and Horstmann](#guyer-horstmann-2026)).
+
+---
+
+## After Hegel
+
+In his late lectures in Berlin Schelling argued that reason can show how one concept follows from another, but not *that* anything exists. [Kierkegaard](/positioning/persons/k/kierkegaard/), who heard him, held that the system forgets the single human being who has to live and decide; whether he meant Hegel or the Danish Hegelians is disputed. Ludwig Feuerbach began again from nature and embodied human beings ([Todd Gooch](#gooch-2023)). [Arthur Schopenhauer](/positioning/persons/s/schopenhauer/), who abused all three, put behind the appearances a will without reason; he is not always counted among the German idealists ([Guyer and Horstmann](#guyer-horstmann-2026)). [Marx](/positioning/persons/m/marx/) wrote in [1873](#marx-1867) that Hegel's dialectic stood on its head.
+
+By the middle of the century many turned to the natural sciences, and others "back to Kant": **neo-Kantianism** offered Kant "as an alternative to both speculative metaphysics and materialism" ([Jeremy Heis](#heis-2026)). In the twentieth century [Karl Popper](/positioning/persons/p/popper/) condemned Hegel as an enemy of the open society, and Pippin and [Robert Brandom](/positioning/persons/b/brandom/) have taken him up again.
 
 ---
 
@@ -99,5 +89,6 @@ By the middle of the century many turned to the natural sciences. Others called 
 - <span id="livieri-2023"></span>**Livieri, Paolo** (2023). [Friedrich Heinrich Jacobi](https://plato.stanford.edu/entries/friedrich-jacobi/). *Stanford Encyclopedia of Philosophy* (first published 6 December 2001; substantive revision 22 August 2023).
 - <span id="marx-1867"></span>**[Marx, Karl](/positioning/persons/m/marx/)** (1867). *Das Kapital: Kritik der politischen Oekonomie*, vol. 1. Hamburg: Otto Meissner (second edition, with the afterword, 1873). Quoted from [*Capital: A Critical Analysis of Capitalist Production*](https://archive.org/details/capitalcriticala00marxrich), tr. Samuel Moore and Edward Aveling, ed. Frederick Engels. London: Swan Sonnenschein, 1887 (linked: the 1889 printing).
 - <span id="mcquillan-iep"></span>**McQuillan, Colin** (n.d.). [German idealism](https://iep.utm.edu/germidea/). *Internet Encyclopedia of Philosophy*.
+- <span id="redding-2025"></span>**Redding, Paul** (2025). [Georg Wilhelm Friedrich Hegel](https://plato.stanford.edu/entries/hegel/). *Stanford Encyclopedia of Philosophy* (first published 13 February 1997; substantive revision 19 September 2025).
 - <span id="schelling-1797"></span>**[Schelling, Friedrich Wilhelm Joseph](https://en.wikipedia.org/wiki/Friedrich_Wilhelm_Joseph_Schelling)** (1797). *Ideen zu einer Philosophie der Natur*. English: *Ideas for a Philosophy of Nature*, 1988. Quoted as [Guyer and Horstmann](#guyer-horstmann-2026) give it.
 - <span id="schelling-1800"></span>**[Schelling, Friedrich Wilhelm Joseph](https://en.wikipedia.org/wiki/Friedrich_Wilhelm_Joseph_Schelling)** (1800). [*System des transcendentalen Idealismus*](https://archive.org/details/bub_gb_pNcAAAAAcAAJ_2). Cotta. English: *System of Transcendental Idealism*, tr. P. Heath. Charlottesville: University Press of Virginia, 1978. Quoted as [Andrew Bowie](https://en.wikipedia.org/wiki/Andrew_Bowie_%28philosopher%29) gives it in [Friedrich Wilhelm Joseph von Schelling](https://plato.stanford.edu/entries/schelling/), *Stanford Encyclopedia of Philosophy* (substantive revision 9 February 2023).

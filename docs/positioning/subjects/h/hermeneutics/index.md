@@ -1,11 +1,11 @@
 ---
 layout: default
 title: "Hermeneutics"
-description: "Hermeneutics asks what it is to understand a text, a law or another person: the circle of part and whole, the art of interpreting, and what happens to us."
+description: "Hermeneutics, the theory of interpretation and understanding: the hermeneutic circle, the art of interpreting, and understanding as a way of existing."
 lastmod: 2026-12-24
 index_name: "Hermeneutics"
 field: "philosophy"
-summary: "Hermeneutics is the theory of interpretation and understanding. It grew out of the arts of reading scripture, the classics and the law. Schleiermacher and Dilthey asked how one can interpret well; Heidegger, Gadamer and Ricoeur asked what happens to us whenever we understand something."
+summary: "Hermeneutics is the theory of interpretation and understanding. It grew out of the arts of reading scripture, the classics and the law, and its best-known idea is the *hermeneutic circle* of part and whole. Schleiermacher and Dilthey asked how one can interpret well; Heidegger, Gadamer and Ricoeur asked what happens whenever we understand something."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Hermeneutics
@@ -14,17 +14,15 @@ summary: "Hermeneutics is the theory of interpretation and understanding. It gre
 
 {% include subject-summary.html %}
 
-What does it mean to understand a text? A judge must know what a law asks for in a case of which it says nothing. A believer wants to know what an old scripture means today. Hermeneutics began as a set of practical arts for reading difficult texts: rules for expounding scripture, for restoring and construing classical works, for interpreting laws. In the nineteenth century one asked what these arts have in common. The name comes from the Greek *hermeneuein*, to interpret, to translate, to make clear.
+The name comes from the Greek *hermeneuein*, to interpret, to translate, to make clear. The field began as practical rules for reading scripture, classical works and laws. In the eighteenth century some asked what these arts have in common, and in the nineteenth [Schleiermacher](/positioning/persons/s/schleiermacher/) gave the general art its classic form. For him and [Dilthey](/positioning/persons/d/dilthey/) it was a *method*, a matter of how to interpret well. [Heidegger](/positioning/persons/h/heidegger/) and [Gadamer](/positioning/persons/g/gadamer/) made of it an account of how we exist, which is called the *ontological turn*, and [Ricoeur](/positioning/persons/r/ricoeur/) sought to join interpretation with explanation and critique.
 
-In all of this one meets the same difficulty. One understands a sentence only if one knows its words. But often one sees only from the sentence what a word means. And the sentence one understands from the book, and the book from its sentences. This is called the *hermeneutic circle*.
+One difficulty runs through all of it, the **hermeneutic circle**: one understands a text from its words and sentences, and these in turn from the whole. For Heidegger the circle is not to be escaped but entered in the right way.
 
-One can ask two different questions here. How does one interpret well? This was asked by [Schleiermacher](/positioning/persons/s/schleiermacher/) and [Dilthey](/positioning/persons/d/dilthey/). And what happens to us whenever we understand something, whether we do it well or badly? This was asked by [Heidegger](/positioning/persons/h/heidegger/), [Gadamer](/positioning/persons/g/gadamer/) and, in his own way, [Ricoeur](/positioning/persons/r/ricoeur/).
-
-- **[The general turn and the human sciences](/positioning/subjects/h/hermeneutics/the-general-turn/)**: how the arts of reading the Bible, the classics and the law became one art of understanding, given its classic form by Schleiermacher, and how Dilthey wanted to base the study of history and culture on it.
-- **[The ontological turn and the disputes](/positioning/subjects/h/hermeneutics/the-ontological-turn/)**: Heidegger's hammer, Gadamer on prejudice and conversation, Ricoeur between listening and suspicion, and the questions of the critics. Can an interpretation be wrong? What if the tradition deceives us?
+- **[The general turn and the human sciences](/positioning/subjects/h/hermeneutics/the-general-turn/)**: from the arts of reading the Bible, the classics and the law to Schleiermacher's general art of understanding, then Dilthey's *Verstehen* as the method of the *human sciences*, and his project of a critique of historical reason.
+- **[The ontological turn and the disputes](/positioning/subjects/h/hermeneutics/the-ontological-turn/)**: Heidegger on understanding as a way of existing, Gadamer's *prejudice* and *fusion of horizons*, Ricoeur's *hermeneutics of suspicion*, and the critics: Betti and Hirsch on the author's meaning, Habermas on ideology, Derrida.
 
 Every translation is also an interpretation, says Gadamer. What follows from this is told under [translation theory](/positioning/subjects/t/translation-theory/).
 
 ---
 
-See also: [Phenomenology](/positioning/subjects/p/phenomenology/) · [Structuralism](/positioning/subjects/s/structuralism/)
+See also: [Phenomenology](/positioning/subjects/p/phenomenology/)

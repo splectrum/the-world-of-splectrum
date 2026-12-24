@@ -219,6 +219,11 @@ What the reports agree on:
 - **New titles, yours to change back.** *The pattern beyond software* is now *Notation beyond software* (the old title stated a thesis the text no longer has); *The principals of the emergence debate* is now *The philosophical debate on emergence*; *The overviews of emergence* is now *Reading on emergence*; *Relation with mechanism* is now *Emergence and mechanism*. The URLs are unchanged. The post of 2026-10-12 still links the reading page under its old name.
 - **language/types/dsl** says the beyond-software page covers "philosophical vocabularies". It no longer does; that page is not one of the 62 and was left.
 
+### Subject pages, batch 4
+
+- **Cut.** *Emergence under other names* no longer tells Pigozzi and Levin's measurement (it is on Levin's page). *Entropy* no longer tells the information theory of ageing (Sinclair and the reply); no page linked here for it.
+- **Ethics and Nussbaum.** The page now says that Nussbaum is often counted with virtue ethics and rejects the label, as their own page has it.
+
 ## Lessons of batch 1 for the next batches
 
 - Keep "he held", "he argued" where the page shows the point is disputed; the year in brackets is not enough.

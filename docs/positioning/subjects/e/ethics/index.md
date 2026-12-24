@@ -1,8 +1,8 @@
 ---
 layout: default
 title: "Ethics"
-description: "Ethics by its questions: consequences, duties, agreement, character and care; what 'wrong' means; what facts can tell; and how it is asked in China and Africa."
-lastmod: 2026-12-23
+description: "Ethics: consequentialism, deontology, virtue ethics and care; moral realism and its rivals; is and ought; ethics in China, India and Africa."
+lastmod: 2026-12-24
 index_name: "Ethics"
 field: "philosophy"
 summary: "Ethics, or moral philosophy, asks how one ought to live and act. Normative ethics asks which acts are right and which traits good: some look at the consequences, others at duties, at what all could agree to, or at character. Metaethics asks what a moral claim is, and whether there are moral facts. Applied ethics takes both to single questions such as medicine, animals or war."
@@ -14,73 +14,67 @@ summary: "Ethics, or moral philosophy, asks how one ought to live and act. Norma
 
 {% include subject-summary.html %}
 
-Somebody needs help. Why should I help? Because it does good, says one. Because one ought to treat others as one would like to be treated, says another. Because it is kind, says a third. **Normative ethics** asks what one should do and what makes it right. **Metaethics** asks what we are saying at all when we call something wrong. **Applied ethics** takes both into medicine, war or the keeping of animals.
+The field is usually divided in three, though whoever begins with a single case soon needs the other two.
 
 ---
 
-## What should one do?
+## Normative ethics
 
-**Look at what comes of it.** An act is right if nothing better could have come of another. So thought [Jeremy Bentham](https://en.wikipedia.org/wiki/Jeremy_Bentham), [John Stuart Mill](https://en.wikipedia.org/wiki/John_Stuart_Mill) and [Henry Sidgwick](https://en.wikipedia.org/wiki/Henry_Sidgwick), and today [Peter Singer](https://en.wikipedia.org/wiki/Peter_Singer). This is called *consequentialism*. But a surgeon could save five patients by cutting up one healthy visitor. May he? And if I buy new shoes, I could have done more good with the money. Must I never buy any ([Walter Sinnott-Armstrong](#sinnott-armstrong-2023) goes through such cases)? Some accept what follows. Others are content if enough good comes of it.
+**Consequentialism** judges an act by what comes of it: it is right if nothing better could have come of another. Its classic form is **utilitarianism**, which looks for the greatest sum of happiness or welfare, everyone's counting alike, in [Jeremy Bentham](https://en.wikipedia.org/wiki/Jeremy_Bentham), [John Stuart Mill](https://en.wikipedia.org/wiki/John_Stuart_Mill), [Henry Sidgwick](https://en.wikipedia.org/wiki/Henry_Sidgwick) and today [Peter Singer](https://en.wikipedia.org/wiki/Peter_Singer). The standard objections are that it would let a surgeon cut up one healthy visitor to save five patients, and that it demands too much, since the money for new shoes could always do more good elsewhere ([Walter Sinnott-Armstrong](#sinnott-armstrong-2023)). Some accept what follows; others require only that enough good come of an act (*satisficing*), or judge rules rather than single acts by their results (*rule consequentialism*).
 
-**Some things one does not do.** For [Immanuel Kant](/positioning/persons/k/kant/) I may act only in a way that I could want everybody to act. I may never use a human being merely as a means ([1785](#kant-1785)). [W. D. Ross](https://en.wikipedia.org/wiki/W._D._Ross) thought that there are several duties, and that they can clash. [Philippa Foot](/positioning/persons/f/foot/) ([1967](#foot-1967)) compares two cases. A tram driver may steer towards one man and not towards five. A judge may not have an innocent man hanged to save five. The duty not to harm weighs more than the duty to help. Such ethics of duty is called *deontology*. It is asked in return: if breaking a duty is so bad, why may I not break it once to prevent five others from doing so? And must one keep to it even if a disaster follows? The duty is mine, some answer: I am not to do it, whatever others do. And some give way when the disaster is great enough.
+**Deontology**, the ethics of duty, holds in its familiar form that some acts are wrong whatever comes of them. [Immanuel Kant](/positioning/persons/k/kant/)'s **categorical imperative** says to act only in a way one could want everybody to act, and never to use a human being merely as a means ([1785](#kant-1785)). [W. D. Ross](https://en.wikipedia.org/wiki/W._D._Ross) held that there are several duties, which can clash. [Philippa Foot](/positioning/persons/f/foot/) ([1967](#foot-1967)) sets a tram driver who steers towards one man instead of five beside a judge who may not have an innocent man hanged to save five: the duty not to harm weighs more than the duty to help. Why the one is allowed and the other not was later called the *trolley problem*. Critics ask why one may not break a duty once to stop five others from breaking it; some deontologists reply that the duty is about what *I* do, and some give way when the disaster would be great enough.
 
-**What could nobody refuse?** For [T. M. Scanlon](#scanlon-1998) (1998) an act is wrong if it is forbidden by rules that nobody could reasonably reject. [John Rawls](/positioning/persons/r/rawls/) ([1971](#rawls-1971)) asks which rules for a society people would choose if none of them knew what their own place in it would be.
+**Contractualism** asks what people could agree to. For [T. M. Scanlon](#scanlon-1998) (1998) an act is wrong if it is forbidden by principles that nobody could reasonably reject. [John Rawls](/positioning/persons/r/rawls/) ([1971](#rawls-1971)), against utilitarianism, asks which rules for a society people would choose if none knew their own place in it.
 
-**What would a good person do?** No rule says how much Milo the wrestler should eat, writes [Aristotle](/positioning/persons/a/aristotle/). For a beginner it would be too much. It is so with acting too. One needs a good character and an eye for the single case, and one gets both by practice. Since [Elizabeth Anscombe](#anscombe-1958) (1958) many have come back to this *virtue ethics*, among them [Alasdair MacIntyre](/positioning/persons/m/macintyre/) and [Martha Nussbaum](/positioning/persons/n/nussbaum/). It does not tell one what to do, say others. Neither does life, comes the reply.
+**Virtue ethics** asks what a good person would do. [Aristotle](/positioning/persons/a/aristotle/)'s **mean** is not the same for everyone, as the right amount of food for the wrestler Milo is too much for a beginner; it takes a good character and an eye for the single case, both got by practice. Since [Elizabeth Anscombe](#anscombe-1958) (1958) many have returned to it, among them [Alasdair MacIntyre](/positioning/persons/m/macintyre/); [Martha Nussbaum](/positioning/persons/n/nussbaum/), often counted with them, rejects the label. Critics say that it does not tell one what to do; its defenders reply that neither does life.
 
----
-
-## Who looks after whom?
-
-The psychologist Lawrence Kohlberg had put those highest who judge by rights that hold for all. [Carol Gilligan](#gilligan-1982) (1982) found that many, women above all, ask something else: for whom am I responsible? This is not a lower stage, she says, only a different one. [Nel Noddings](#noddings-1984) (1984) and others made an *ethics of care* of this. What counts there is first of all what we owe to those who need us.
+**The ethics of care** puts first what we owe to those who need us. [Carol Gilligan](#gilligan-1982) (1982) found that many people, women above all, ask who they are responsible for, where Lawrence Kohlberg had ranked highest those who judge by rights that hold for all; this, she argued, is a different voice and not a lower stage. [Nel Noddings](#noddings-1984) (1984) and others built the ethics of care on such work.
 
 ---
 
-## Does one need principles at all?
+## Principles and their critics
 
-That something is against the law is often a reason not to do it. But when I protest against that very law, it is a reason to do it. So nothing counts in the same way everywhere, says [Jonathan Dancy](#dancy-2004) (2004).
-
-In the 1980s several went further. A theory of morality is of no use, or even does harm ([Stanley Clarke](#clarke-1987) describes this, 1987). [Bernard Williams](/positioning/persons/w/williams-b/) ([1985](#williams-1985)) finds that morality, as we have it, knows nothing but obligation, and leaves out most of what counts in a life. For [Iris Murdoch](/positioning/persons/m/murdoch/) it begins before one decides anything. A woman thinks her daughter-in-law is vulgar. Then she looks again, and more justly. Nothing has happened outside, and yet she has done something.
+**Particularism** denies that morality needs principles: a feature that counts against an act in one case can count for it in another, as its being against the law does when the law itself is under protest ([Jonathan Dancy](#dancy-2004), 2004). In the 1980s **anti-theory** held that moral theory is of no use or does harm ([Stanley Clarke](#clarke-1987), 1987, describes it). [Bernard Williams](/positioning/persons/w/williams-b/) ([1985](#williams-1985)) argued that the *morality system*, built on obligation alone, leaves out most of what counts in a life. For [Iris Murdoch](/positioning/persons/m/murdoch/) moral life goes on before any choice: a woman who finds her daughter-in-law vulgar looks again, more justly, and has done something though nothing outward has happened.
 
 ---
 
-## What does *wrong* say?
+## Metaethics
 
-Is something holy because the gods love it, or do they love it because it is holy? [Plato](/positioning/persons/p/plato/) lets Socrates ask this in the *Euthyphro*. Later the question was asked of what is good. If what is good is good because the gods love it, they could have loved anything. If they love it because it is good, it is good without them.
+A question from [Plato](/positioning/persons/p/plato/)'s *Euthyphro* is still asked: is something holy because the gods love it, or do they love it because it is holy? Asked of the good: if things are good because the gods love them, the gods could have loved anything; if they love them because they are good, the good does not depend on the gods.
 
-**It names a fact.** "I know that he is a bachelor, but is he unmarried?" is a foolish question. "I know that it is pleasant, but is it good?" is not. So *good* cannot simply mean something that one finds in nature, concluded [G. E. Moore](#moore-1903) (1903). It is something of its own. But perhaps one has only not yet noticed that both are the same ([Michael Ridge](#ridge-2025) reports the dispute). For others it is a fact of nature after all. Some would study it as the sciences study theirs. When a wolf does not hunt with its pack, something is wrong with it. In this way a human being too can be good or bad as a human being, says Foot ([2001](#foot-2001)). But making war seems just as characteristic of us, one replies to her. What marks us, she answers, is that we can reason well about what to do, and such wars are not reasonable. The tradition of [natural law](#murphy-2025) from [Thomas Aquinas](/positioning/persons/a/aquinas/) on also begins from what a human being is.
+**Moral realism** holds that there are moral facts. [G. E. Moore](#moore-1903) (1903) argued that *good* cannot simply mean something found in nature, since "it is pleasant, but is it good?" remains a sensible question (the **open question argument**; to define it so is what he called the *naturalistic fallacy*), and took good to be a property of its own (*non-naturalism*; [Michael Ridge](#ridge-2025) reports the dispute). **Naturalists** hold that moral facts are natural facts: for Foot ([2001](#foot-2001)) a human being can be good or bad as a human being, much as a wolf that does not hunt with its pack is defective. The tradition of [natural law](#murphy-2025), from [Thomas Aquinas](/positioning/persons/a/aquinas/) on, also begins from what a human being is.
 
-**We believe in such facts, but there are none.** We speak as if something were demanded of us, whatever we want. [J. L. Mackie](#mackie-1977) (1977) thinks that nothing in the world is like that. It would be a very queer thing. So all such sentences are false.
+**Error theory.** [J. L. Mackie](#mackie-1977) (1977) held that moral talk claims that something is demanded of us whatever we want. Nothing in the world is like that, he argued, for it would be a very strange thing (the **argument from queerness**), and so such claims are false.
 
-**It expresses something.** Whoever says *wrong* does not describe anything. It is a way of voicing one's disapproval ([A. J. Ayer](https://en.wikipedia.org/wiki/A._J._Ayer)), or of prescribing something for everybody ([R. M. Hare](https://en.wikipedia.org/wiki/R._M._Hare)). [Simon Blackburn](/positioning/persons/b/blackburn/) and [Allan Gibbard](/positioning/persons/g/gibbard/) have worked this out further. But what about the sentence *If lying is wrong, then it is also wrong to mislead with the truth*? Here nobody has disapproved of lying, and yet *wrong* means the same ([Mark van Roojen](#van-roojen-2023) explains this difficulty, named after Frege and Geach). Blackburn and Gibbard have each tried to solve it.
+**Non-cognitivism and expressivism** hold that to call something wrong is not to describe it but to express disapproval ([A. J. Ayer](https://en.wikipedia.org/wiki/A._J._Ayer)) or to prescribe for everyone ([R. M. Hare](https://en.wikipedia.org/wiki/R._M._Hare)). The **Frege–Geach problem** is that *wrong* seems to mean the same in "if lying is wrong, so is misleading with the truth", where nobody disapproves of anything ([Mark van Roojen](#van-roojen-2023)). [Simon Blackburn](/positioning/persons/b/blackburn/), whose **quasi-realism** would earn the right to speak of moral truth while starting from attitudes, and [Allan Gibbard](/positioning/persons/g/gibbard/), for whom moral words voice acceptance of norms (**norm-expressivism**), have each tried to solve it.
 
-**We make it, but not as we like.** I can step back from every wish and ask whether I should follow it. What I can stand by as the one I take myself to be then binds me, says [Christine Korsgaard](#korsgaard-1996) (1996). But why should I want to be somebody who acts for reasons at all? One cannot get out of this, she and others reply.
+**Constructivism** holds that moral truths are made by us, but not as we like. For [Christine Korsgaard](#korsgaard-1996) (1996) I can step back from any wish, and what I can endorse as the one I take myself to be then binds me.
 
-**It holds only among us.** *You ought to* presupposes that we have agreed on something, says [Gilbert Harman](/positioning/persons/h/harman/) ([1975](#harman-1975)). If so, was it only a change when slavery was abolished, and not progress? One can reply that those who fought slavery appealed to values that people already held. [David Wong](/positioning/persons/w/wong/) ([2006](#wong-2006)) thinks that there are several true moralities, but not any number. They must make it possible for people to live together. Whether this is enough is disputed ([Chris Gowans](#gowans-2026) goes through the arguments).
-
----
-
-## Can facts tell us what to do?
-
-[David Hume](/positioning/persons/h/hume/) ([1739](#hume-1739)) noticed that writers on morals speak for a long time of what *is*, and suddenly of what *ought to be*. How they get from one to the other they do not say. In the twentieth century most read him to mean that one cannot. Others think he meant only that reason alone cannot. [Francis Hutcheson](/positioning/persons/h/hutcheson/) and [Adam Smith](/positioning/persons/s/smith-adam/) looked for the origin of morality in what we feel.
-
-But facts about us may matter all the same. Students were on their way to give a talk, and passed somebody who was plainly in distress. Of those who had time 63 in a hundred stopped, and of those in a hurry 10 ([John Darley and Daniel Batson](#darley-1973), 1973). Then is there such a thing as character? The situation does more, concludes [John Doris](#doris-2002) (2002). Others reply that to have a virtue is just to have a feeling for different situations.
+**Relativism** holds that moral claims are true only relative to what a group has agreed or accepted. For [Gilbert Harman](/positioning/persons/h/harman/) ([1975](#harman-1975)) "you ought to" presupposes such agreement. One objection is that the abolition of slavery would then be change and not progress; a reply is that its opponents appealed to values people already held. [David Wong](/positioning/persons/w/wong/) ([2006](#wong-2006)) holds that there are several true moralities, but that not every morality is true, since a true one must make it possible for people to live together ([Chris Gowans](#gowans-2026) goes through the arguments).
 
 ---
 
-## Asked elsewhere
+## Is, ought and moral psychology
 
-**China.** Whoever sees a child about to fall into a well is alarmed, says Mencius. In this there is the beginning of goodness, and one can let it grow. One should not love all in the same way. It begins with one's own family. The followers of Mozi, as he understood them, wanted equal care for all. Some scholars today doubt that they meant this ([David Wong](#wong-2023) tells of it).
+**The is–ought problem.** [David Hume](/positioning/persons/h/hume/) ([1739](#hume-1739)) noticed that writers on morals pass from what *is* to what *ought to be* without saying how. In the twentieth century most read him to mean that the step cannot be made; others, only that reason alone cannot make it. [Francis Hutcheson](/positioning/persons/h/hutcheson/) and [Adam Smith](/positioning/persons/s/smith-adam/) sought the origin of morality in what we feel.
 
-**Buddhists in India** begin with suffering, and count the animals in ([Charles Goodman and Aaron Schultz](#goodman-2024)).
-
-**In Africa** duty often comes before rights, writes the Ghanaian philosopher [Kwame Gyekye](#gyekye-2010) (2010). One becomes a person by how one lives with others. More is told under [ubuntu](/positioning/subjects/u/ubuntu/).
+**Situationism.** Students on their way to give a talk passed a man in distress: 63 in a hundred of those with time stopped, and 10 of those in a hurry ([John Darley and Daniel Batson](#darley-1973), 1973). [John Doris](#doris-2002) (2002) concludes from such studies that the situation does more than character; defenders of virtue ethics reply that a virtue just is a sensitivity to different situations.
 
 ---
 
-## At the bedside, on the farm, in the state
+## Other traditions
 
-May one let somebody die, but not kill him, even if dying then takes weeks? James Rachels asked this in 1975 ([Joel Dittmer](#dittmer-iep) reports it). What do we owe to the animals that we eat, and to people who are starving far away? Such questions belong to applied ethics. Whoever begins with them soon needs the others too. And where it is about what a state may do and what is just, one is already in [political philosophy](/positioning/subjects/p/political-philosophy/).
+**China.** For Mencius the alarm anyone feels at seeing a child about to fall into a well is a beginning of goodness that can be cultivated, and love rightly begins with one's own family. The followers of Mozi, as he understood them, wanted equal care for all, though some scholars doubt that they meant this ([David Wong](#wong-2023)).
+
+**Buddhist ethics** in India begins with suffering and counts the animals in ([Charles Goodman and Aaron Schultz](#goodman-2024)).
+
+**African ethics** often puts duties before rights, writes [Kwame Gyekye](#gyekye-2010) (2010); one becomes a person by how one lives with others. See [ubuntu](/positioning/subjects/u/ubuntu/).
+
+---
+
+## Applied ethics
+
+Typical questions are whether it may be right to let someone die but not to kill them, even if dying then takes weeks (James Rachels, 1975; [Joel Dittmer](#dittmer-iep)), and what we owe to the animals we eat and to people starving far away. Where the question is what a state may do, it belongs to [political philosophy](/positioning/subjects/p/political-philosophy/).
 
 ---
 

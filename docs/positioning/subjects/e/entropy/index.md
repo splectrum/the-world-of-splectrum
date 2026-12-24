@@ -1,11 +1,11 @@
 ---
 layout: default
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 title: "Entropy"
-description: "Entropy, one word in many fields: heat, quantum states, black holes, messages, moving systems, species and incomes, and whether it is one idea or several."
+description: "Entropy in thermodynamics, statistical mechanics, information theory, dynamical systems, ecology and economics, and whether it is one idea."
 index_name: "Entropy"
 field: "physics, information theory, mathematics"
-summary: "Entropy is a technical quantity in many fields, among them thermodynamics, information theory, dynamical systems, ecology and economics, coined by Rudolf Clausius in 1865 and adopted by Claude Shannon in 1948. Its uses form a family related by shared mathematics, with the thermodynamic and topological entropies as the outsiders in Frigg and Werndl's survey, and whether the recurrence amounts to unity or coincidence is a live argument."
+summary: "Entropy is a quantity used in many fields. In physics its change is heat divided by temperature, and it grows with the number of arrangements of the smallest parts that look the same; in information theory it measures how uncertain a message is. Rudolf Clausius coined the word in 1865 and Claude Shannon took it over in 1948. Whether its uses are one idea is disputed."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Entropy
@@ -14,79 +14,65 @@ summary: "Entropy is a technical quantity in many fields, among them thermodynam
 
 {% include subject-summary.html %}
 
-Heat flows from the warm to the cold, and never back by itself. In physics the word *entropy* has to do with this. But one also speaks of the entropy of a text, of a forest and of incomes. Is it always the same thing? This page tells what the word means in each field. What is disputed about it in physics is told under [thermodynamics](/positioning/subjects/t/thermodynamics/what-entropy-is/).
+The word belongs first to physics, and was later taken into information theory, mathematics, ecology and economics. What is disputed about it in physics is told under [thermodynamics](/positioning/subjects/t/thermodynamics/what-entropy-is/).
 
 ---
 
-## Where does the word come from?
+## The word
 
-[Rudolf Clausius](#clausius-1865) coined it in 1865, and explained his reasoning in the paper (tr. W. F. Magie):
-
-> If we wish to designate S by a proper name we can say of it that it is the transformation content of the body… However, since I think it is better to take the names of such quantities as these, which are important for science, from the ancient languages, so that they can be introduced without change into all the modern languages, I proposed to name the magnitude S the entropy of the body, from the Greek word ἡ τροπή, a transformation. I have intentionally formed the word entropy so as to be as similar as possible to the word energy, since both these quantities… are so nearly related to each other in their physical significance that a certain similarity in their names seemed to me advantageous.
-
-[Claude Shannon](/positioning/persons/s/shannon/) ([1948](#shannon-1948)) took it over for messages. He gives a reason. His formula has the same form as one of [Ludwig Boltzmann](/positioning/persons/b/boltzmann/)'s.
-
-There is a well-known story about this. [John von Neumann](/positioning/persons/v/von-neumann/) is said to have advised him to use the word. For "nobody knows what entropy really is, so in a debate you will always have the advantage" ([Myron Tribus and Edward McIrvine](#tribus-1971), 1971). When Robert Price asked him about it in 1982, Shannon did not think that it had been so.
+[Rudolf Clausius](#clausius-1865) coined it in 1865 from the Greek *tropē*, a transformation, and made it "as similar as possible to the word energy" (tr. W. F. Magie), since the two quantities are so nearly related. [Claude Shannon](/positioning/persons/s/shannon/) ([1948](#shannon-1948)) took it over for messages, his formula having the form of one in statistical mechanics. [John von Neumann](/positioning/persons/v/von-neumann/) is said to have advised him to use the word, since "nobody knows what entropy really is, so in a debate you will always have the advantage" ([Myron Tribus and Edward McIrvine](#tribus-1971), 1971); asked in 1982, Shannon did not think it had been so.
 
 ---
 
-## What is it in physics?
+## Thermodynamics and statistical mechanics
 
-**Heat.** For Clausius, what counts is how much heat goes into a body, divided by the temperature at which it goes in. If a body is shut off from everything else, its entropy never falls.
+**Clausius entropy** changes by the heat that goes into a body divided by the temperature at which it goes in. The **second law of thermodynamics** says that the entropy of an isolated system never falls; so heat passes by itself only from the warmer body to the colder, and the law is linked with the direction of time.
 
-**Counting.** Put a drop of ink into water. There are very many ways in which the ink can be spread through the glass, and very few in which it stays together as a drop. So it spreads. In the picture that goes back to Boltzmann, entropy says how many ways there are in which the smallest parts could be arranged without our noticing any difference.
+**Boltzmann and Gibbs.** In **statistical mechanics** a state as we observe it, a *macrostate*, can be realised by many arrangements of the smallest parts, its *microstates*. For [Ludwig Boltzmann](/positioning/persons/b/boltzmann/) entropy grows with their number: on his account a drop of ink spreads because there are far more ways for it to be spread than to stay together. The second law then becomes a law of probability: a fall is not impossible, only extremely improbable. [J. Willard Gibbs](/positioning/persons/g/gibbs/) gave the entropy of a probability distribution over microstates, of the same form as Shannon's measure.
 
-**In the quantum world.** For von Neumann ([1927](#von-neumann-1927)) the entropy is nought if one knows the state of a thing exactly. The more mixed it is, the larger it is. Here something strange can happen. Two particles can be connected in such a way that one knows the state of the two together exactly, and of each by itself hardly anything. The entropy of the one then says how closely they are *entangled* ([Vlatko Vedral](#vedral-2002) explains this).
+**Von Neumann entropy** is its quantum counterpart ([1927](#von-neumann-1927)). It is zero if the state is known exactly. If the joint state of two particles is known exactly, the entropy of each by itself measures how far they are *entangled* (**entanglement entropy**; [Vlatko Vedral](#vedral-2002) explains it).
 
-**Black holes.** They have an entropy too, and it depends on their surface. For a hole as heavy as the sun it is about a hundred million million million times as large as that of the sun itself ([Jacob Bekenstein](#bekenstein-2008)). Whether it is really the same quantity is discussed [there](/positioning/subjects/t/thermodynamics/black-holes/).
-
----
-
-## How much does a message tell one?
-
-Somebody tosses a coin and tells me what came. I learn one *bit*. If I know that the coin always falls heads, I learn nothing. For Shannon it does not matter what a message means. What matters is how many others could have come in its place, and how probable each was. The entropy of a source is what one learns from it on the average.
-
-**A single text.** A thousand noughts one can describe in three words. A thousand tosses of a coin one can mostly describe only by writing them all down. The length of the shortest description is named after [Andrei Kolmogorov](/positioning/persons/k/kolmogorov/). This is something different from Shannon's measure, for it belongs to the single text and not to a source. But on the average they agree, as long as the source itself is simple ([Peter Grünwald and Paul Vitányi](#grunwald-2004)).
+**Black hole entropy**, the *Bekenstein–Hawking* entropy, grows with the area of a black hole's surface ([Jacob Bekenstein](#bekenstein-2008)). Whether it is the same quantity, literally or by analogy, is disputed; see [black holes](/positioning/subjects/t/thermodynamics/black-holes/).
 
 ---
 
-## What should one assume when one knows little?
+## Information theory
 
-Of a die one knows only that it shows four and a half on the average. How often will the six come? One should assume no more than one knows, says [Edwin Jaynes](#jaynes-1957) (1957). The die is his own example, from lectures of 1962. Of all the possibilities that fit, take the one with the largest entropy. He built the physics of heat on this. Then it is about what we know, and not about the world alone. Whether this is right is still disputed ([Roman Frigg and Charlotte Werndl](#frigg-2023)).
+**Shannon entropy**, H = −Σ p log p, where p is the probability of each symbol, is the average amount of information, or uncertainty, in what a source sends: a fair coin gives one *bit* a toss, a coin that always falls heads nothing. What a message means does not enter.
 
----
-
-## How much news does something that moves bring?
-
-One looks at a moving thing again and again. How much does each new look tell one that one could not have known from the earlier ones? This is measured by a quantity named after [Kolmogorov](#kolmogorov-1958) and Yakov Sinai. A clock brings nothing new. But there are systems that follow fixed rules and still surprise one at every step. Many had not expected this.
-
-It can also show that two things are the same. Tossing a coin for ever and throwing a die for ever are different games, and with a fair coin and a fair die they stay so, for the die brings more news. But if two games of this kind have the same entropy, one can translate one into the other completely ([Donald Ornstein](#ornstein-1970), 1970).
-
-There is also a *topological* entropy. It counts only how fast the number of different ways grows, and asks nothing about how probable they are.
+**Kolmogorov complexity**, after [Andrey Kolmogorov](/positioning/persons/k/kolmogorov/), is the length of the shortest description of a single text. A thousand noughts can be described in a few words, a thousand tosses of a coin mostly only by writing them out. For simple sources its average agrees with Shannon's measure ([Peter Grünwald and Paul Vitányi](#grunwald-2004)).
 
 ---
 
-## How many species, and how unequal the incomes?
+## The maximum entropy principle
 
-**Species.** On a continent live a million species, all equally common. A plague wipes out nine species in ten. The usual index, which is Shannon's entropy, falls by only about a sixth. It hardly shows the disaster. So [Lou Jost](#jost-2006) (2006) proposes to convert it: how many equally common species would give the same value? Then it falls to a tenth ([Tom Leinster](#leinster-2021) goes through this and other examples). [Stuart Hurlbert](#hurlbert-1971) (1971) thought that one should give up the word. *Diversity* had come to mean nothing, and he proposed other measures.
-
-**Genes.** In many pieces of genetic material the same letter always stands at a certain place. At another it may be any. Drawn as columns of letters, the height shows how much is fixed at each place, in bits ([Thomas Schneider and Michael Stephens](#schneider-1990), 1990).
-
-**Incomes.** Henri Theil measured inequality with it in 1967 ([Pedro Conceição and Pedro Ferreira](#conceicao-2000) explain how). If all have the same, the entropy is as large as it can be. How much is missing to this is the inequality. One can then say how much of it lies between regions and how much within each of them.
-
-**Material.** An economy takes ordered material and leaves waste, wrote [Nicholas Georgescu-Roegen](#georgescu-roegen-1971) (1971). One can never get all of it back. [Robert Ayres](#ayres-1999) (1999) disagrees. With enough energy one can take what one needs even from a heap of waste.
+The **maximum entropy principle** of [Edwin Jaynes](#jaynes-1957) (1957) says that one should assume no more than one knows: among the probability distributions that fit what is known, take the one with the largest entropy. He built statistical mechanics on it. Entropy then concerns what we know, and not the world alone. Whether this is right is disputed ([Roman Frigg and Charlotte Werndl](#frigg-2023)).
 
 ---
 
-## One idea or many?
+## Dynamical systems
 
-[Frigg and Werndl](#frigg-2011) (2011) compared the notions. With two exceptions, that of heat and the topological one, all can be understood as kinds of information. They add at once that "different notions of entropy have different meanings and play different roles". They leave the quantum world and the universe aside.
+**Kolmogorov–Sinai entropy** measures how much each new observation of a system adds to what could be known from the earlier ones ([Kolmogorov](#kolmogorov-1958) and Yakov Sinai). A clock adds nothing; some systems that follow fixed rules add something at every step (often taken as a mark of *chaos*). [Donald Ornstein](#ornstein-1970) (1970) proved that two random processes of the kind called Bernoulli shifts, such as endless coin tossing, are *isomorphic*, one translatable into the other, if they have the same entropy. **Topological entropy** counts how fast the number of different courses grows, and asks nothing about their probability.
 
-They take over a distinction from Mary Hesse. Two things can be alike because the same formula holds for both. Or they can be alike because they have something in common beyond the formula. The topological entropy and that of Kolmogorov are for them alike only in the first way.
+---
 
-**Why the same formula?** One can write down four conditions that a measure of uncertainty should fulfil. For example, it should be largest when everything is equally probable. Then only Shannon's formula is left. The fourth says how the uncertainty of a whole is made up from that of its parts. If one drops it, others are possible too ([Rudolf Hanel and Stefan Thurner](#hanel-2011), 2011). One of them comes from [Constantino Tsallis](#tsallis-1988) (1988). It is to hold for systems whose parts all act on each other. Critics object that with it one can no longer say what it means for two such systems to have the same temperature, if they differ in Tsallis's number *q* ([Michael Nauenberg](#nauenberg-2003), 2003). It also brings something into the result that is not in the data ([Steve Pressé and others](#presse-2013), 2013).
+## Ecology, biology, economics
 
-**And growing old?** In the course of a life cells lose the marks that tell them which genes to use. For [David Sinclair and others](#yang-2023) (2023) this loss of information is a cause of ageing, and one can partly undo it. This has not been tested, [James Timmons and Charles Brenner](#timmons-2024) (2024) objected. The authors [answered](#yang-2024).
+**Diversity.** The *Shannon index* is used to measure the diversity of species. [Lou Jost](#jost-2006) (2006) proposes to convert it into an *effective number of species*, the number of equally common species that would give the same value, since the index itself can hide a great loss ([Tom Leinster](#leinster-2021) goes through examples). [Stuart Hurlbert](#hurlbert-1971) (1971) held that the word *diversity* had lost its meaning.
+
+**Sequence logos** show, as columns of letters, how much is fixed at each place in a stretch of genetic material, in bits ([Thomas Schneider and Michael Stephens](#schneider-1990), 1990).
+
+**The Theil index** of inequality, of 1967, is largest when incomes are most unequal, and can be divided into inequality between groups and within them ([Pedro Conceição and Pedro Ferreira](#conceicao-2000)).
+
+**Economics and the second law.** An economy takes ordered material and leaves waste that can never wholly be recovered, argued [Nicholas Georgescu-Roegen](#georgescu-roegen-1971) (1971); with enough energy it can, replies [Robert Ayres](#ayres-1999) (1999).
+
+---
+
+## One idea or several?
+
+[Frigg and Werndl](#frigg-2011) (2011) find that the notions they compare can be understood as kinds of information, except thermodynamic and topological entropy, and that "different notions of entropy have different meanings and play different roles". After Mary Hesse they distinguish a *formal analogy*, the same formula, from a *material* one, something shared beyond it.
+
+**Why the same formula?** Four conditions on a measure of uncertainty, the **Shannon–Khinchin axioms**, leave only Shannon's. If the fourth, on how the uncertainty of a whole is made up from that of its parts, is dropped, others are possible ([Rudolf Hanel and Stefan Thurner](#hanel-2011), 2011). One is **Tsallis entropy** ([1988](#tsallis-1988)), meant for systems whose parts all act on one another, in which a number *q* sets how far it departs from Shannon's. Critics object that systems that differ in *q* can then have no common temperature ([Michael Nauenberg](#nauenberg-2003), 2003), and that it brings into the result biases that the data do not warrant ([Steve Pressé and others](#presse-2013), 2013).
 
 ---
 
@@ -94,7 +80,7 @@ They take over a distinction from Mary Hesse. Two things can be alike because th
 
 - <span id="ayres-1999"></span>**Ayres, Robert U.** (1999). [The second law, the fourth law, recycling and limits to growth](https://doi.org/10.1016/S0921-8009(98)00098-6). *Ecological Economics* 29(3): 473–483.
 - <span id="bekenstein-2008"></span>**Bekenstein, Jacob D.** (2008). [Bekenstein-Hawking entropy](https://doi.org/10.4249/scholarpedia.7375). *Scholarpedia* 3(10): 7375.
-- <span id="clausius-1865"></span>**[Clausius, Rudolf](https://en.wikipedia.org/wiki/Rudolf_Clausius)** (1865). [Ueber verschiedene für die Anwendung bequeme Formen der Hauptgleichungen der mechanischen Wärmetheorie](https://doi.org/10.1002/andp.18652010702). *Annalen der Physik* 201(7): 353–400.
+- <span id="clausius-1865"></span>**[Clausius, Rudolf](https://en.wikipedia.org/wiki/Rudolf_Clausius)** (1865). [Ueber verschiedene für die Anwendung bequeme Formen der Hauptgleichungen der mechanischen Wärmetheorie](https://doi.org/10.1002/andp.18652010702). *Annalen der Physik* 201(7): 353–400. Quoted in the translation of W. F. Magie, *A Source Book in Physics*, 1935.
 - <span id="conceicao-2000"></span>**Conceição, Pedro** and Pedro Ferreira (2000). [The young person's guide to the Theil index: suggesting intuitive interpretations and exploring analytical applications](https://utip.lbj.utexas.edu/papers/utip_14.pdf). UTIP Working Paper 14. University of Texas at Austin.
 - <span id="frigg-2011"></span>**[Frigg, Roman](https://en.wikipedia.org/wiki/Roman_Frigg)** and [Charlotte Werndl](https://en.wikipedia.org/wiki/Charlotte_Werndl) (2011). [Entropy: a guide for the perplexed](https://doi.org/10.1093/acprof:oso/9780199577439.003.0005). In Claus Beisbart and Stephan Hartmann (eds), *Probabilities in Physics*, 115–142. Oxford: Oxford University Press.
 - <span id="frigg-2023"></span>**[Frigg, Roman](https://en.wikipedia.org/wiki/Roman_Frigg)** and [Charlotte Werndl](https://en.wikipedia.org/wiki/Charlotte_Werndl) (2023). [Philosophy of statistical mechanics](https://plato.stanford.edu/entries/statphys-statmech/). *Stanford Encyclopedia of Philosophy* (first published 10 January 2023).
@@ -104,17 +90,14 @@ They take over a distinction from Mary Hesse. Two things can be alike because th
 - <span id="hurlbert-1971"></span>**Hurlbert, Stuart H.** (1971). [The nonconcept of species diversity: a critique and alternative parameters](https://doi.org/10.2307/1934145). *Ecology* 52(4): 577–586.
 - <span id="jaynes-1957"></span>**[Jaynes, E. T.](https://en.wikipedia.org/wiki/Edwin_Thompson_Jaynes)** (1957). Information theory and statistical mechanics. *Physical Review* [106(4): 620–630](https://doi.org/10.1103/PhysRev.106.620) and (II) [108(2): 171–190](https://doi.org/10.1103/PhysRev.108.171).
 - <span id="jost-2006"></span>**Jost, Lou** (2006). [Entropy and diversity](https://doi.org/10.1111/j.2006.0030-1299.14714.x). *Oikos* 113(2): 363–375.
-- <span id="kolmogorov-1958"></span>**[Kolmogorov, Andrey N.](/positioning/persons/k/kolmogorov/)** (1958). New metric invariant of transitive dynamical systems and endomorphisms of Lebesgue spaces. *Doklady Akademii Nauk SSSR* 119(5): 861–864. As reported in Sinai (2009).
+- <span id="kolmogorov-1958"></span>**[Kolmogorov, Andrey N.](/positioning/persons/k/kolmogorov/)** (1958). New metric invariant of transitive dynamical systems and endomorphisms of Lebesgue spaces. *Doklady Akademii Nauk SSSR* 119(5): 861–864.
 - <span id="leinster-2021"></span>**Leinster, Tom** (2021). [*Entropy and Diversity: The Axiomatic Approach*](https://doi.org/10.1017/9781108963558). Cambridge: Cambridge University Press.
 - <span id="nauenberg-2003"></span>**Nauenberg, Michael** (2003). [Critique of *q*-entropy for thermal statistics](https://doi.org/10.1103/PhysRevE.67.036114). *Physical Review E* 67: 036114.
 - <span id="ornstein-1970"></span>**[Ornstein, Donald](https://en.wikipedia.org/wiki/Donald_Samuel_Ornstein)** (1970). [Bernoulli shifts with the same entropy are isomorphic](https://doi.org/10.1016/0001-8708%2870%2990029-0). *Advances in Mathematics* 4(3): 337–352.
 - <span id="presse-2013"></span>**Pressé, Steve**, Kingshuk Ghosh, Julian Lee and Ken A. Dill (2013). [Nonadditive entropies yield probability distributions with biases not warranted by the data](https://doi.org/10.1103/PhysRevLett.111.180604). *Physical Review Letters* 111: 180604.
 - <span id="schneider-1990"></span>**Schneider, Thomas D.** and R. Michael Stephens (1990). [Sequence logos: a new way to display consensus sequences](https://doi.org/10.1093/nar/18.20.6097). *Nucleic Acids Research* 18(20): 6097–6100.
 - <span id="shannon-1948"></span>**[Shannon, Claude E.](/positioning/persons/s/shannon/)** (1948). [A mathematical theory of communication](https://doi.org/10.1002/j.1538-7305.1948.tb01338.x). *Bell System Technical Journal* 27(3): 379–423 (July) and [27(4): 623–656](https://doi.org/10.1002/j.1538-7305.1948.tb00917.x) (October).
-- <span id="timmons-2024"></span>**Timmons, James A.** and Charles Brenner (2024). [The information theory of aging has not been tested](https://doi.org/10.1016/j.cell.2024.01.013). *Cell* 187(5): 1101–1102.
 - <span id="tribus-1971"></span>**[Tribus, Myron](https://en.wikipedia.org/wiki/Myron_Tribus)** and Edward C. McIrvine (1971). [Energy and information](https://doi.org/10.1038/scientificamerican0971-179). *Scientific American* 225(3): 179–188.
 - <span id="tsallis-1988"></span>**Tsallis, Constantino** (1988). [Possible generalization of Boltzmann-Gibbs statistics](https://doi.org/10.1007/BF01016429). *Journal of Statistical Physics* 52(1–2): 479–487.
 - <span id="vedral-2002"></span>**Vedral, Vlatko** (2002). [The role of relative entropy in quantum information theory](https://doi.org/10.1103/RevModPhys.74.197). *Reviews of Modern Physics* 74: 197–234.
 - <span id="von-neumann-1927"></span>**[von Neumann, John](/positioning/persons/v/von-neumann/)** (1927). Thermodynamik quantenmechanischer Gesamtheiten. *Nachrichten von der Gesellschaft der Wissenschaften zu Göttingen* 1927: 273–291.
-- <span id="yang-2023"></span>**Yang, Jae-Hyun**, [David A. Sinclair](https://en.wikipedia.org/wiki/David_A._Sinclair) and colleagues (2023). [Loss of epigenetic information as a cause of mammalian aging](https://doi.org/10.1016/j.cell.2022.12.027). *Cell* 186(2): 305–326.
-- <span id="yang-2024"></span>**Yang, Jae-Hyun**, Motoshi Hayano, Luis A. Rajman and David A. Sinclair (2024). [Response to: The information theory of aging has not been tested](https://doi.org/10.1016/j.cell.2024.01.014). *Cell* 187(5): 1103–1105.
