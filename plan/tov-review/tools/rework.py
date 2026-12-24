@@ -30,7 +30,7 @@ def run(k,bf):
     t=re.sub(r"(?m)^summary: .*$",lambda m:"summary: '"+D['SUM'].replace("'","''")+"'",t,count=1)
     t=re.sub(r'(?m)^description: .*$',lambda m:'description: "'+D['DESC'].replace('"','\\"')+'"',t,count=1)
     t=re.sub(r'(?m)^lastmod: .*$','lastmod: '+datetime.date.today().isoformat(),t,count=1)
-    i=t.index('\n',t.index('\n# '))+0; i=t.index('\n',t.index('\n# ')+1); j=t.index('## References')
+    i=t.index('\n',t.index('\n# '))+0; i=t.index('\n',t.index('\n# ')+1); j=t.index('## References') if '## References' in t else len(t)
     refs=t[j:]; m=re.search(r'\n---\n\s*\nSee also:.*',refs,re.S); see=m.group(0) if m else ''
     core=refs[:m.start()] if m else refs
     R=re.findall(r'(?m)^- <span id="([^"]+)"></span>.*$',core); L={re.search(r'id="([^"]+)"',x).group(1):x for x in re.findall(r'(?m)^- <span id=.*$',core)}

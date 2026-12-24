@@ -39,7 +39,7 @@ The population geneticists had reconciled Darwin and Mendel mathematically. The 
 
 [George Gaylord Simpson](#simpson-1944)'s *Tempo and Mode in Evolution* (1944) brought paleontology into the synthesis, arguing that the patterns visible in the fossil record — including apparently rapid evolutionary change — were compatible with the gradual, gene-frequency-change processes of population genetics.
 
-[G. Ledyard Stebbins](#stebbins-1950)' *Variation and Evolution in Plants* (1950) integrated plant biology, showing that the mechanisms identified by the animal-focused synthesists applied across the plant kingdom as well.
+[G. Ledyard Stebbins](#stebbins-1950)' *Variation and Evolution in Plants* (1950) integrated plant biology, showing that the mechanisms identified by the animal-focused synthesists applied across seed plants as well.
 
 ## What the Synthesis settled and what it didn't
 

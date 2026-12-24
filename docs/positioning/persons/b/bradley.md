@@ -36,7 +36,7 @@ summary: 'F. H. Bradley was the English philosopher for whom reality is one. We 
 
 **Immediate experience** is Bradley's name for what we feel before we divide it into things and relations. When I am angry this is at first one whole, with much in it. Thinking divides it, he holds, but it remains there all the time and carries everything (1914, ch. VI). The Absolute is like it, but above thought and not below it.
 
-**Absolute idealism** is the view that reality is one and consists of experience. It is the usual name for Bradley's philosophy. He is counted with T. H. Green, Bernard Bosanquet and J. M. E. McTaggart among the *British idealists*. He owed much to [G. W. F. Hegel](/positioning/persons/h/hegel/), he said, but never could have called himself a Hegelian ([*The Principles of Logic*](#bradley-1883), 1883, preface).
+**Absolute idealism** is the view that reality is one and consists of experience. It is the usual name for Bradley's philosophy. He is counted with T. H. Green, Bernard Bosanquet and [J. M. E. McTaggart](/positioning/persons/m/mctaggart/) among the *British idealists*. He owed much to [G. W. F. Hegel](/positioning/persons/h/hegel/), he said, but never could have called himself a Hegelian ([*The Principles of Logic*](#bradley-1883), 1883, preface).
 
 ---
 

@@ -48,7 +48,7 @@ He read myths in the same way. The story of Oedipus is for him like the score of
 
 A hundred Russian fairy tales have quite different heroes. But the same steps come back in them, found [Vladimir Propp](#propp-1928) (1928). Somebody leaves home, something is forbidden, the ban is broken. He counted thirty-one such steps. No tale needs to have them all, but they always come in the same order.
 
-[Roland Barthes](/positioning/persons/b/barthes/) looked at the France of his time in this way. On the cover of a magazine a young black soldier salutes. One sees the soldier, and one is told at the same time that France is a great empire in which all serve gladly ([*Mythologies*](#barthes-1957), 1957). What history has made looks natural in this way, and this is what he wants to show. [Tzvetan Todorov](#todorov-1971) read stories in the same spirit. In the tales of Henry James, he found, there is always something absent at the centre. Later he read fashion as a language ([1967](#barthes-1967)).
+[Roland Barthes](/positioning/persons/b/barthes/) looked at the France of his time in this way. On the cover of a magazine a young black soldier salutes. One sees the soldier, and one is told at the same time that France is a great empire in which all serve gladly ([*Mythologies*](#barthes-1957), 1957). What history has made looks natural in this way, and this is what he wants to show. [Tzvetan Todorov](#todorov-1971) read stories in the same spirit. In the tales of Henry James, he found, there is always something absent at the centre. Later Barthes read fashion as a language ([1967](#barthes-1967)).
 
 ---
 

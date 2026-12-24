@@ -1,50 +1,60 @@
 ---
 layout: default
-lastmod: 2026-06-28
+lastmod: 2026-12-24
 title: "Ivan Pavlov (1849–1936)"
-description: "Ivan Pavlov, Russian physiologist and Nobel laureate for digestion, whose study of the conditioned reflex became a foundation of behavioural science."
-summary: 'A Russian physiologist, Nobel laureate (1904) for his work on digestion, known for the conditioned reflex: classical conditioning, which he studied as the physiology of the brain''s "higher nervous activity", of excitation and inhibition, not as psychology.'
+description: "Ivan Pavlov, Russian physiologist: digestion under nervous control, the conditioned reflex, higher nervous activity and the second signal system."
+summary: 'Ivan Pavlov was a Russian physiologist who received the Nobel prize in 1904 for his work on digestion, and is best known for the conditioned reflex (*classical conditioning*): a signal that regularly comes just before food in the end draws saliva by itself. He studied it as the work of the brain, not as psychology.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Pavlov
 
 # Ivan Pavlov (1849–1936)
 
-[Ivan Petrovich Pavlov](https://en.wikipedia.org/wiki/Ivan_Pavlov), the Russian physiologist of the conditioned reflex, was born in Ryazan in 1849, the son of an Orthodox priest. He left seminary for natural science at the University of St Petersburg after reading [Darwin](/positioning/persons/d/darwin/) and the physiologist [Ivan Sechenov](https://en.wikipedia.org/wiki/Ivan_Sechenov), whose work on the reflexes of the brain shaped his sense that behaviour could be studied objectively. He spent most of his career at the Institute of Experimental Medicine in St Petersburg, working through the Tsarist period, the Revolution, and into the Soviet era. His relations with the Bolshevik state were uneasy — he criticised the regime openly, yet his laboratory was protected and supported, the government valuing the prestige of his work — and he died in 1936, shortly before his name was systematically canonised in Soviet science.
+{% include person-summary.html %}
+
+[Pavlov](https://en.wikipedia.org/wiki/Ivan_Pavlov) was born in Ryazan in 1849, the son of a priest. He left a seminary for science, influenced by the critic Dmitry Pisarev and the physiologist Ivan Sechenov, and went to St Petersburg. From 1890 he was professor at the Military Medical Academy and headed physiology at the Institute of Experimental Medicine ([biography](#nobel-bio-1904)). He openly attacked the Soviet government, which still paid for his laboratories ([Michael Specter](#specter-2014), from Daniel Todes's biography). He died in 1936.
 
 ---
 
-## The physiology of digestion
+## Digestion
 
-Pavlov's reputation, and his 1904 [Nobel Prize in Physiology or Medicine](https://www.nobelprize.org/prizes/medicine/1904/pavlov/biographical/), rest first on **digestion**, not conditioning — a fact the later fame tends to obscure. His central methodological achievement was the *chronic experiment*: studying a conscious, functioning animal over long periods rather than through acute terminal surgery. He devised the *sham feeding* technique, surgically diverting the oesophagus so that food was swallowed but never reached the stomach, isolating pure reflex secretion; and the *Pavlov pouch*, a surgically isolated pocket of the stomach with a permanent opening, which let him observe digestive secretion in a healthy animal across time. With these he established the **nervous control of digestive secretion** — that the nervous system orchestrates the digestive glands. [*The Work of the Digestive Glands*](#pavlov-1897) (1897) gathered this research and made him an internationally recognised physiologist in his own right.
+**Digestion under the nerves.** The nerves, Pavlov argued, govern the glands of digestion: food in the mouth, and appetite alone, make the stomach secrete. Appetite he called "the first and mightiest exciter" of its nerves ([*The Work of the Digestive Glands*](#pavlov-1897), 1897; English 1902).
 
----
-
-## The conditioned reflex
-
-The conditioning work grew directly out of the digestion experiments. Pavlov noticed that his dogs salivated not only at food but at its anticipation — the sight of the bowl, the approach of the attendant — responses he called "psychic secretions." Rather than set them aside as beyond objective study, he resolved to investigate them rigorously, and that reorientation occupied the last three decades of his life. The conditioning research is set out in [*Conditioned Reflexes*](#pavlov-1927) (1927, translated by G. V. Anrep).
-
-**The terms.** A natural, unlearned reflex — food producing salivation — is the *unconditioned stimulus* and *unconditioned response*. When a neutral stimulus is repeatedly paired with the food, it comes to elicit salivation on its own: the *conditioned stimulus* and *conditioned response*. (Pavlov's Russian is closer to "conditional" and "unconditional"; the English terms became standard in translation.) The familiar image of "Pavlov's bell" is partly myth — he more often used a metronome, a buzzer, or other precisely controllable stimuli.
-
-**The phenomena he mapped.** *Acquisition* (the response building over paired trials), *extinction* (its fading when the conditioned stimulus is presented without food), *spontaneous recovery* (its return after a rest), *generalization* (similar stimuli evoking the response), and *discrimination* (telling the stimulus apart from near neighbours through differential pairing). Pushing discrimination past what an animal could manage produced what he called *experimental neurosis* — a breakdown of trained behaviour under stress, which he read as the cortex's excitation and inhibition falling into pathological imbalance.
-
-**Higher nervous activity.** Pavlov framed all of this as the physiology of the cerebral cortex — *higher nervous activity* — governed by the spread of *excitation* and its suppression by *inhibition*. He held it to be brain physiology, not psychology, and had little patience for introspective method or mentalistic explanation. Late in his career he proposed a typology of nervous systems based on the balance and dynamics of excitation and inhibition, an early biologically grounded account of temperament that was later taken up in Soviet psychology.
+**The chronic experiment** is the study of a healthy animal over years, instead of one opened on the table. In *sham feeding* the food a dog swallows leaves through an opening in the gullet; the *Pavlov pouch* is a part of the stomach set apart with its nerves whole, so that its juice can be collected ([1897](#pavlov-1897); [biography](#nobel-bio-1904)).
 
 ---
 
-## Influence and reputation
+## Reflexes
 
-Pavlov's objective method and the conditioned reflex became a foundation of twentieth-century behavioural science. John [Watson](/positioning/persons/w/watson/) from 1915 built early [behaviourism](/positioning/subjects/b/behaviourism/) explicitly on classical conditioning; the conditioned reflex entered learning theory and, later, neuroscience, where Pavlovian conditioning remains a standard paradigm for studying memory, fear, and reward. In ordinary language the "Pavlovian response" became a byword for automatic, stimulus-driven reaction. There is a real gap, though, between the exacting physiologist and the popular caricature: the behaviourists built a psychological movement on his findings that Pavlov himself did not endorse, and the Soviet state later claimed him as a pioneer of materialist science despite his private hostility to the regime.
+**The conditioned reflex** is a response that a signal comes to draw through experience. If a signal comes just before food, again and again, in the end it draws saliva by itself; this is now called *classical conditioning*. The response to the food itself is *unconditioned*: it needs no such experience. That the sight of food makes the mouth water was long known, and in his work on digestion he had met it as "psychic" secretion; he then set out to study it by strict experiment ([1904](#pavlov-1904); [*Conditioned Reflexes*](#pavlov-1927), 1927). *Conditional* is the closer translation of his word. The famous bell is partly myth: he used metronomes and buzzers far more often ([Specter](#specter-2014)).
+
+**Extinction.** A signal no longer followed by food loses its effect, but the effect returns after a rest (*spontaneous recovery*). So, he argued, it had been held down, not wiped out. A dog can also take a like signal for the same one (*generalisation*) or learn to tell them apart (*discrimination*) ([1927](#pavlov-1927)).
+
+**Experimental neurosis** is the breakdown of a trained animal set a task beyond it. A dog had to tell a circle from an ellipse that was made ever rounder; in the end it lost what it had learned ([1927](#pavlov-1927)).
+
+**Higher nervous activity** is his name for the work of the cerebral cortex, a play of *excitation* and *inhibition*. By the balance of the two he sorted dogs into types, like the temperaments of the ancients ([1927](#pavlov-1927)).
+
+**The second signal system** is language. Things seen and heard are first signals; words are "the signals of signals", and only human beings have them, he held in 1932 ([Richard Leblanc](#leblanc-2024)).
+
+**Not a behaviourist.** [Watson](/positioning/persons/w/watson/) built [behaviourism](/positioning/subjects/b/behaviourism/) on conditioning from 1915, but Pavlov saw his own work as physiology, not psychology ([1927](#pavlov-1927)), and never shared the behaviourists' view that only what can be observed matters: "It would be stupid to reject the subjective world" ([Specter](#specter-2014)).
 
 ---
 
-## Contested questions
+## Criticism
 
-The animal experimentation — the surgical fistulas and oesophageal diversions, the dogs maintained for years of study — was accepted practice in the physiology of his time and is ethically troubling by present-day standards. The "Pavlov's bell" iconography is a simplification of more varied and precise apparatus. And his posthumous standing is doubly contested: a Tsarist-era scientist claimed by the Soviet state as ideologically congenial, and a physiologist of the brain claimed by a psychology — behaviourism — whose framework he would not fully have owned. How much of "Pavlovian psychology" Pavlov himself would have endorsed is a genuine question.
+**Pairing is not enough.** A rat learns nothing about a tone if shocks come just as often without it, Robert Rescorla showed in 1968. What counts, on this view, is what a signal tells of what will follow ([Eric Mandelbaum](#mandelbaum-2025)).
+
+**Not everything goes through the nerves.** Pavlov held that acid in the gut can act on the pancreas only by reflex. [William Bayliss and Ernest Starling](#bayliss-1902) cut the nerves, and it still did, through a substance carried in the blood, *secretin*.
 
 ---
 
 ## References
 
+- <span id="bayliss-1902"></span>**Bayliss, W. M.** and E. H. Starling (1902). [The mechanism of pancreatic secretion](https://doi.org/10.1113/jphysiol.1902.sp000920). *Journal of Physiology* 28(5): 325–353.
+- <span id="leblanc-2024"></span>**Leblanc, Richard** (2024). [The Pavlovian interpretation of speech and aphasia](https://doi.org/10.3389/fpsyg.2024.1404953). *Frontiers in Psychology* 15.
+- <span id="mandelbaum-2025"></span>**Mandelbaum, Eric** (2025). [Associationist theories of thought](https://plato.stanford.edu/entries/associationist-thought/). *Stanford Encyclopedia of Philosophy*.
+- <span id="nobel-bio-1904"></span>**NobelPrize.org** (n.d.). [Ivan Pavlov: biographical](https://www.nobelprize.org/prizes/medicine/1904/pavlov/biographical/).
 - <span id="pavlov-1897"></span>**Pavlov, Ivan** (1897). Lectures on the work of the digestive glands, in Russian. English: [*The Work of the Digestive Glands*](https://archive.org/details/workofdigestiveg00pavluoft), tr. W. H. Thompson. London: Charles Griffin, 1902.
+- <span id="pavlov-1904"></span>**Pavlov, Ivan** (1904). [Physiology of digestion](https://www.nobelprize.org/prizes/medicine/1904/pavlov/lecture/). Nobel lecture.
 - <span id="pavlov-1927"></span>**Pavlov, Ivan** (1927). [*Conditioned Reflexes: An Investigation of the Physiological Activity of the Cerebral Cortex*](https://archive.org/details/conditioned-reflexes-an-investigation-of-the-physiological-activity-of-the-cerebral-cortex), tr. G. V. Anrep. London: Oxford University Press.
+- <span id="specter-2014"></span>**Specter, Michael** (2014). [Drool](https://www.newyorker.com/magazine/2014/11/24/drool). *The New Yorker*, 24 November 2014.

@@ -1,48 +1,54 @@
 ---
 layout: default
-lastmod: 2026-05-26
+lastmod: 2026-12-24
 title: "Peter Medawar (1915–1987)"
-description: "Brazilian-British biologist and Nobel laureate: acquired immunological tolerance, the mutation accumulation theory of ageing, and scientific method."
-summary: 'An immunologist and biologist who, with Rupert Billingham and Leslie Brent, demonstrated acquired immunological tolerance, the foundation of organ transplantation, and shared the 1960 Nobel Prize with Frank Macfarlane Burnet. He proposed the mutation accumulation theory of ageing and wrote essays on science.'
+description: "Peter Medawar, biologist: acquired immunological tolerance, the ageing theory of mutation accumulation, and how science really works."
+summary: 'Peter Medawar was a British biologist born in Brazil who shared the 1960 Nobel prize for showing that an immune system can learn to accept foreign tissue (*acquired tolerance*). He argued that ageing arises because selection acts ever more weakly on what shows itself late in life, and that science begins with imagining, not with gathering facts.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Medawar
 
 # Peter Medawar (1915–1987)
 
-Peter Medawar, the immunologist and biologist of acquired immunological tolerance, was born on 28 February 1915 in Petrópolis, Brazil, to a Lebanese father (a businessman) and a British mother. The family moved to England when Medawar was young. He was educated at Marlborough College and Magdalen College, Oxford, where he studied zoology under [J. Z. Young](https://en.wikipedia.org/wiki/J._Z._Young). He received his DPhil from Oxford (1941), working on tissue culture and the biology of wound healing — research that began during the Second World War, when he was asked to investigate why skin grafts from donors were rejected by burn patients.
+{% include person-summary.html %}
 
-He was Fellow and lecturer at Magdalen College, Oxford (1938–47), Mason Professor of Zoology at the University of Birmingham (1947–51), Jodrell Professor of Zoology and Comparative Anatomy at University College London (1951–62), and Director of the National Institute for Medical Research at Mill Hill, London (1962–71).
-
-He suffered a severe cerebral haemorrhage in 1969 while reading the lesson at the British Association meeting in Exeter — a stroke that left him partially paralysed. He continued working despite the disability for the remaining eighteen years of his life. He received the Nobel Prize in Physiology or Medicine (1960, shared with Frank Macfarlane Burnet). He was knighted (1965) and received the Order of Merit (1981); he was a Fellow of the Royal Society (1949). He died on 2 October 1987, aged seventy-two.
+[Medawar](https://en.wikipedia.org/wiki/Peter_Medawar) was born in Brazil in 1915 to a Lebanese father and a British mother, and studied zoology at Oxford. He was professor at Birmingham and at University College London, and from 1962 directed the National Institute for Medical Research. A stroke in 1969 left him partly disabled; he went on writing, and died in 1987.
 
 ---
 
-## Immunological tolerance
+## Tolerance
 
-The problem Medawar addressed: why does the body reject transplanted tissue from other individuals? His wartime work on burn patients showed that skin grafts from donors were destroyed by an immune response — and that second grafts from the same donor were rejected faster than the first, indicating immunological memory. The rejection was specific, learned, and cumulative.
+**Graft rejection is an immune reaction**, Medawar showed, coming to the question through skin grafts for burns in the war: a second graft from the same donor is rejected faster than the first, as the body does with what it has met before ([Elizabeth Simpson](#simpson-2015)).
 
-The breakthrough came from a prediction by [Frank Macfarlane Burnet](#burnet-1949) and [Frank Fenner](#burnet-1949) ([*The Production of Antibodies*](#burnet-1949), 1949): if the immune system learns during embryonic development to distinguish self from non-self, then exposing an embryo to foreign tissue before the immune system matures should teach it to accept that tissue as self. Medawar and his colleagues ([Rupert Billingham](#billingham-1953) and [Leslie Brent](#billingham-1953)) tested this experimentally. They injected cells from one strain of mouse into embryos of another strain. When the injected mice matured, they accepted skin grafts from the donor strain that would normally have been rejected — acquired immunological tolerance.
+**Acquired tolerance** is an immune system's learned acceptance of foreign tissue. Mice given cells of another strain before birth later accept skin from that strain, and still reject skin from others, he showed with Rupert Billingham and Leslie Brent ([1953](#billingham-1953)). [Frank Macfarlane Burnet](#burnet-1949) and Frank Fenner had predicted it, and Ray Owen had found that most twin cattle carry each other's blood cells, and may do so for life ([1960](#medawar-1960)). Medawar shared the Nobel prize with Burnet.
 
-The [1953 paper](#billingham-1953) (Billingham, Brent, and Medawar, "Actively acquired tolerance of foreign cells," *Nature* 172) demonstrated that immune tolerance is not hardwired but learned during development, and that the learning can be manipulated. The result confirmed the clonal selection theory (later developed fully by Burnet) and established the immunological foundation for organ transplantation.
-
----
-
-## The evolution of ageing
-
-["An Unsolved Problem of Biology"](#medawar-1952) (1952) was an inaugural lecture, delivered at University College London and published as a pamphlet. In it Medawar asked: why do organisms age? Natural selection should, in principle, favour indefinite survival — a longer-lived organism has more opportunities to reproduce. Yet ageing is universal among complex organisms.
-
-Medawar's answer: the force of natural selection declines with age. In any population subject to external mortality (predation, disease, accident), fewer individuals survive to older ages regardless of their intrinsic condition. A gene with harmful effects that manifest only late in life faces weak selection against it — most of its carriers have already reproduced, and many are already dead from other causes. Such genes accumulate in the genome because selection cannot efficiently remove them. Ageing is the cumulative result of this mutation accumulation.
-
-[George C. Williams'](#williams-1957) antagonistic pleiotropy hypothesis (1957) proposed a complementary mechanism: that selection actively favours genes with early benefits and late costs. Where Medawar's theory is about what selection fails to remove, Williams' is about what selection actively promotes. Together, the two theories form the twin pillars of the evolutionary biology of ageing. They are not mutually exclusive: mutation accumulation and antagonistic pleiotropy may both contribute, and distinguishing their relative importance in particular organisms is an active area of research. Subsequent work in biogerontology (Michael Rose, Linda Partridge, and others) has built the experimental and comparative programme that tests both theories against data.
+**What it meant for transplants.** The experiment gave hope that rejection could be overcome. Transplants of organs, however, advanced through drugs that hold the immune system back ([Simpson](#simpson-2015)).
 
 ---
 
-## Writing on science
+## Ageing
 
-Medawar was an essayist of unusual range and precision. [*The Art of the Soluble*](#medawar-1967) (1967) and [*Pluto's Republic*](#medawar-1982) (1982) collected essays on the practice and philosophy of science. [*Advice to a Young Scientist*](#medawar-1979) (1979) was a practical and philosophical guide. His book reviews — particularly the [review of Teilhard de Chardin's *The Phenomenon of Man*](#medawar-1961) in *Mind* (1961), which held that "the greater part of it, I shall show, is nonsense, tricked out with a variety of metaphysical conceits" — are remembered for their clarity and sharpness.
+**Mutation accumulation**, as his theory of ageing was later called, says that harmful mutations which show themselves only late in life pile up over the generations, because selection fails to remove them. Even without ageing, he argued, fewer individuals are alive at a higher age, since accidents and disease take some every year. So selection acts ever more weakly on what shows itself late ([*An Unsolved Problem of Biology*](#medawar-1952), 1952; [Michael Ringel](#ringel-2025)). [George C. Williams](/positioning/persons/w/williams/) added that selection may even favour genes that help early and harm late ([1957](#williams-1957)).
 
-His philosophical position was broadly [Popperian](/positioning/persons/p/popper/): science advances by conjecture and refutation, not by induction from observation. [*The Limits of Science*](#medawar-1984) (1984) explored what science can and cannot address. He was widely regarded as one of the finest scientific prose stylists of his generation; [Dawkins](#dawkins-1982) dedicated [*The Extended Phenotype*](#dawkins-1982) to him.
+---
+
+## Science
+
+**Science begins with imagination.** Scientists, Medawar held, do not gather facts and draw laws from them; they imagine what might be true and then test it. He took this from [Popper](/positioning/persons/p/popper/) and made it known among scientists ([Neil Calver](#calver-2013)).
+
+**"Is the scientific paper a fraud?"** he asked in a broadcast of 1963: a paper hides how the work was really thought out ([Calver](#calver-2013)).
+
+**The art of the soluble.** As politics is the art of the possible, research is, he wrote, the art of the soluble ([*The Art of the Soluble*](#medawar-1967), 1967).
+
+**No control over evolution yet.** "It is not true that we now know how to control our own evolution", he said in his Reith Lectures; by control he meant steering it to a set goal ([*The Future of Man*](#medawar-1959), 1959).
+
+**Against Teilhard de Chardin.** Teilhard's *The Phenomenon of Man* read evolution as a rise towards a final unity ([Evolution in Metaphysics](/positioning/subjects/e/evolution/metaphysics/)). Of the book Medawar wrote that "the greater part of it, I shall show, is nonsense" ([1961](#medawar-1961)).
+
+---
+
+## Criticism
+
+**Weak selection is not enough**, [Michael Ringel](#ringel-2025) argues: ageing already shows while enough individuals are alive for selection to act, and harmful genes of the kind Medawar meant are rare.
 
 ---
 
@@ -50,15 +56,16 @@ His philosophical position was broadly [Popperian](/positioning/persons/p/popper
 
 - <span id="billingham-1953"></span>**[Billingham, Rupert E.](https://en.wikipedia.org/wiki/Rupert_E._Billingham)**, [Leslie Brent](https://en.wikipedia.org/wiki/Leslie_Brent) and Peter B. Medawar (1953). ['Actively acquired tolerance' of foreign cells](https://doi.org/10.1038/172603a0). *Nature* 172(4379): 603–606.
 - <span id="burnet-1949"></span>**[Burnet, F. Macfarlane](https://en.wikipedia.org/wiki/Frank_Macfarlane_Burnet)** and [Frank Fenner](https://en.wikipedia.org/wiki/Frank_Fenner) (1949). *The Production of Antibodies*, 2nd edition. Melbourne: Macmillan.
-- <span id="dawkins-1982"></span>**[Dawkins, Richard](/positioning/persons/d/dawkins/)** (1982). *The Extended Phenotype: The Gene as the Unit of Selection*. Oxford: W. H. Freeman.
+- <span id="calver-2013"></span>**Calver, Neil** (2013). [Sir Peter Medawar: science, creativity and the popularization of Karl Popper](https://doi.org/10.1098/rsnr.2013.0022). *Notes and Records of the Royal Society* 67(4): 301–314.
 - <span id="medawar-1952"></span>**Medawar, Peter B.** (1952). *An Unsolved Problem of Biology*. London: H. K. Lewis.
+- <span id="medawar-1959"></span>**Medawar, Peter B.** (1959). *The Future of Man*. The Reith Lectures. New York: New American Library.
+- <span id="medawar-1960"></span>**Medawar, Peter B.** (1960). [Immunological tolerance](https://www.nobelprize.org/prizes/medicine/1960/medawar/lecture/). Nobel lecture, 12 December 1960.
 - <span id="medawar-1961"></span>**Medawar, Peter B.** (1961). [Critical notice: *The Phenomenon of Man*, by Pierre Teilhard de Chardin](https://doi.org/10.1093/mind/LXX.277.99). *Mind* 70(277): 99–106.
 - <span id="medawar-1967"></span>**Medawar, Peter B.** (1967). *The Art of the Soluble*. London: Methuen.
-- <span id="medawar-1979"></span>**Medawar, Peter B.** (1979). *Advice to a Young Scientist*. New York: Harper & Row.
-- <span id="medawar-1982"></span>**Medawar, Peter B.** (1982). *Pluto's Republic*. Oxford: Oxford University Press.
-- <span id="medawar-1984"></span>**Medawar, Peter B.** (1984). *The Limits of Science*. New York: Harper & Row.
+- <span id="ringel-2025"></span>**Ringel, Michael S.** (2025). [Why we age](https://doi.org/10.1002/brv.70109). *Biological Reviews* 101(2): 911–925.
+- <span id="simpson-2015"></span>**Simpson, Elizabeth** (2015). [Medawar's legacy to cellular immunology and clinical transplantation](https://doi.org/10.1098/rstb.2014.0382). *Philosophical Transactions of the Royal Society B* 370(1666): 20140382.
 - <span id="williams-1957"></span>**[Williams, George C.](/positioning/persons/w/williams/)** (1957). [Pleiotropy, natural selection, and the evolution of senescence](https://doi.org/10.1111/j.1558-5646.1957.tb02911.x). *Evolution* 11(4): 398–411.
 
 ---
 
-See also: [Darwinism](/positioning/subjects/d/darwinism/) · [Evolution](/positioning/subjects/e/evolution/) · [Evolution in Metaphysics](/positioning/subjects/e/evolution/metaphysics/)
+See also: [Darwinism](/positioning/subjects/d/darwinism/) · [Evolution](/positioning/subjects/e/evolution/)

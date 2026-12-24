@@ -1,68 +1,71 @@
 ---
 layout: default
-lastmod: 2026-05-28
+lastmod: 2026-12-24
 title: "Elisabeth Vrba (1942–2025)"
-description: "Elisabeth Vrba, palaeontologist: the turnover pulse hypothesis, the effect hypothesis, exaptation with Gould, and African mammalian macroevolution."
-summary: 'A paleontologist of African mammals, chiefly the bovids, whose turnover pulse hypothesis (1985) tied bursts of speciation and extinction to climate change and, as habitat theory, to human origins. She also set out the effect hypothesis and, with Stephen Jay Gould, exaptation.'
+description: "Elisabeth Vrba, palaeontologist: the turnover pulse, habitat theory, exaptation with Stephen Jay Gould, the effect hypothesis and species sorting."
+summary: 'Elisabeth Vrba was a palaeontologist of African antelopes. Her *turnover pulse hypothesis* says that new species appear and old ones die out together, in pulses, when the climate changes. Long trends in evolution, she also argued, may be side effects that nothing selected for. With Stephen Jay Gould she named *exaptation*: a feature useful now that selection did not build for that use.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Vrba
 
 # Elisabeth Vrba (1942–2025)
 
-Elisabeth Vrba, the paleontologist of the turnover pulse hypothesis, was born in 1942 in Hamburg, Germany. After her father's death the family moved in 1944 to a sheep farm in South West Africa (now Namibia). She studied zoology at the University of Cape Town from 1964 and took her PhD in zoology and palaeontology there in 1974. Her doctoral work was on the systematics and evolution of African bovids (antelopes and their relatives) — the group that became the empirical foundation of her macroevolutionary programme.
+{% include person-summary.html %}
 
-At the Transvaal Museum in Pretoria from 1969, and its deputy director from 1977 to 1986, she built the bovid fossil collections that anchored her work and produced substantial systematic revisions of African bovid groups — particularly the Antilopini and Aepycerotini — establishing the cladistic structure of the bovid radiation and the species-level taxonomy on which her macroevolutionary analyses depended. The systematics was a body of work in its own right, not simply data-gathering for the bigger theory. The Transvaal Museum period was her most productive: the turnover pulse hypothesis, the effect hypothesis, and [the exaptation paper](#gould-1982) with [Stephen Jay Gould](#gould-1982) all originated during these years. She moved to Yale University in 1986 as professor of geology and geophysics, where she continued her research on African mammalian evolution, paleoclimate, and macroevolutionary theory until her retirement. She died on 5 February 2025 in New Haven, Connecticut, aged 82.
-
----
-
-## The turnover pulse hypothesis
-
-The hypothesis, developed through a series of papers from [1985](#vrba-1985) onward, rests on Vrba's analysis of the African bovid fossil record.
-
-**The empirical pattern.** Vrba reported that major first and last appearances of bovid species in the East African record cluster around 2.8–2.5 million years ago — a period that coincides with a major episode of global cooling, increased aridity, and the expansion of grasslands at the expense of woodland and forest in East Africa. The clustering is not uniform across lineages: specialist species tied to specific habitats (forest bovids, for example) show high rates of turnover, while generalist species that tolerate a range of habitats show relative stability.
-
-**The causal claim.** Environmental change — particularly habitat fragmentation driven by climate shifts — fragments the ranges of specialist species into isolated populations, creating the geographic barriers that are the precondition for [allopatric speciation](https://en.wikipedia.org/wiki/Allopatric_speciation) (as described by [Mayr](/positioning/persons/m/mayr/)). The same fragmentation drives extinction of populations that cannot adapt to the new conditions. The result is a coordinated pulse of speciation and extinction — a turnover pulse — that is detectable across multiple lineages in the fossil record. The same environmental forcing that drives speciation drives extinction: the two are coupled effects of the same cause.
-
-**Habitat theory.** Vrba generalised the turnover pulse into a broader framework she called habitat theory: the claim that most speciation is initiated by changes in the physical environment (particularly climate-driven habitat change), rather than by biotic interactions (competition, predation) or lineage-internal genetic dynamics. The framework predicts that speciation rates should correlate with the degree of environmental change and with the ecological specificity of the lineage — specialists are more vulnerable to habitat fragmentation than generalists and should show higher turnover rates. ["Turnover-pulses, the Red Queen, and related topics"](#vrba-1993) (1993) develops and defends the turnover pulse hypothesis.
-
-**Hominin evolution.** The 2.8–2.5 mya turnover pulse that Vrba identified in the bovid record coincides with the period associated with the emergence of the genus *Homo* and the divergence of *Paranthropus* — the robust australopithecines. Vrba argued that the same aridification pulse that drove bovid speciation and extinction also fragmented hominin habitats, driving the speciation events that produced the hominin radiation. The "habitat theory of hominin evolution" became one of the major frameworks in paleoanthropology: the claim that human ancestors emerged not through gradual adaptation but as part of a coordinated environmental pulse that reshaped the entire East African mammalian fauna. The 1995 volume [*Paleoclimate and Evolution, with Emphasis on Human Origins*](#vrba-1995), which Vrba co-edited, developed this connection in detail and is much of why her work matters outside paleontology proper.
+[Vrba](https://en.wikipedia.org/wiki/Elisabeth_Vrba) was born in Hamburg in 1942, took a doctorate at Cape Town in 1974 on fossil antelopes, worked at the Transvaal Museum in Pretoria, and from 1986 at Yale, until 2014. She died in 2025.
 
 ---
 
-## Exaptation
+## Pulses
 
-Gould and Vrba's paper ["Exaptation — A Missing Term in the Science of Form"](#gould-1982) (*Paleobiology*, 1982) introduced a terminological distinction that clarified a long-standing confusion in evolutionary biology.
+**The turnover pulse hypothesis** says that species arise and die out mainly when the physical environment changes, above all the climate. So these events should come in pulses, at the same time in very different groups ([1985](#vrba-1985); [1993](#vrba-1993)).
 
-**Adaptation** is a feature built by natural selection for its current function — a bird's wing adapted for flight, for example. **Exaptation** is a feature that now enhances fitness but was not originally built by selection for its current role — [feathers](https://en.wikipedia.org/wiki/Feather#Evolution), for instance, evolved originally for thermoregulation and were later co-opted for flight. The distinction is between a feature's current utility (what it does now) and its historical origin (what selective pressures, if any, originally shaped it). [Darwin](/positioning/persons/d/darwin/) had recognised the phenomenon — it was long called "preadaptation" — but the older term was misleading, implying that the trait was somehow prepared in advance for its later function. "Exaptation" replaced the teleological connotation with a neutral term.
+**How a pulse works.** On her account each species needs its own kind of habitat: when the climate shifts, that habitat shrinks or breaks up, and small cut-off populations die out or become new species ([1993](#vrba-1993)).
 
-The concept has been applied widely: in evolutionary developmental biology (regulatory genes co-opted for new developmental functions), in the evolution of language (neural structures originally selected for other functions, co-opted for linguistic processing), and in technology studies (inventions repurposed for functions not originally intended).
+**Necessary, not sufficient.** A change of climate, she held, is needed but is not enough: a species may simply move, or survive. The pulse, she wrote, tells the species: "*whether* you respond or not is none of my business, but *if* you do then you must do it together" ([1993](#vrba-1993), 431–432).
+
+**The antelopes.** Many African species of antelope first appear about 2.5 million years ago, more than chance would give, she found ([1993](#vrba-1993)).
+
+**Habitat theory** is her wider account: new species arise mainly through changes in the physical environment, less through competition between species ([1993](#vrba-1993); [*Paleoclimate and Evolution*](#vrba-1995), 1995). On the rival *Red Queen* view, species drive one another to change ([1993](#vrba-1993)).
+
+**Human origins.** The drying of Africa about 2.5 million years ago, she suggested, may also have brought about our own genus ([Yale tribute](#yale-2014)).
+
+**The resource-use hypothesis.** Species tied to one habitat, she argued, split and die out more often than those that can live in several ([1980](#vrba-1980); [Ana Gómez Cano and others](#gomez-cano-2013)).
 
 ---
 
-## The effect hypothesis
+## Levels
 
-Vrba's effect hypothesis ([1980](#vrba-1980)) proposed that macroevolutionary patterns — trends in morphology, diversity, or ecological range across clades — can arise without species-level selection. If a trait is correlated with speciation or extinction rate, then clades carrying that trait will diversify or decline differentially, producing a macroevolutionary trend. The trend is an effect of the differential speciation and extinction rates, not a result of selection at the species level. The hypothesis anticipated later work on species sorting and clarified the distinction between species selection (where the selected trait causally produces the differential rate) and species sorting (where the differential rate is a by-product of organism-level traits). With [Niles Eldredge](#vrba-1984) she set sorting in a hierarchy of levels ([1984](#vrba-1984)): differences in birth and death at one level may be caused from below, from above, or at that level itself.
+**Exaptation** is a feature that is useful now but was not built by selection for that use, such as feathers, which may first have served for warmth. *Adaptation* is kept for what selection built for its present role ([with Gould](#gould-1982), 1982).
+
+**The effect hypothesis.** A long evolutionary trend, she argued, need not be selected for. Features that helped single organisms may, as a side effect, make their species split or die out more often ([1980](#vrba-1980); [1983](#vrba-1983)).
+
+**Species sorting** is the fact that some species split more often, or last longer, than others, whatever the cause. The cause, she and her co-authors held, may lie below, at or above the level of species, and selection is only one cause ([with Niles Eldredge](#vrba-1984), 1984; [with Gould](#vrba-1986), 1986).
 
 ---
 
-## Where Vrba stops
+## Criticism
 
-The turnover pulse hypothesis makes a strong empirical prediction: speciation and extinction events should cluster in time and correlate with documented environmental changes. Testing this prediction requires high-resolution stratigraphic data, accurate dating of both fossil first/last appearances and paleoclimatic events, and careful controls for sampling biases in the fossil record. Critics — including [Anna K. Behrensmeyer](#behrensmeyer-1997) and others working on the East African record — have argued that some of the apparent clustering in bovid turnover may reflect variations in the quality and density of fossil sampling rather than genuine biological pulses. The [1997 study](#behrensmeyer-1997) by Behrensmeyer and colleagues of the mammals of the Turkana Basin concluded: "No distinct turnover pulse is seen between 2.8 and 2.5 Ma; instead, the most significant period of faunal change began after 2.5 Ma and continued through 1.8 Ma."
+**No pulse in the Turkana Basin.** After correcting for uneven sampling, [Anna Behrensmeyer and others](#behrensmeyer-1997) concluded: "No distinct turnover pulse is seen between 2.8 and 2.5 Ma". They found the greatest change after that. Vrba had herself warned that a gap in the record can look like a pulse ([1993](#vrba-1993)).
 
-Habitat theory predicts that environmental change is the dominant driver of speciation, but biotic interactions — competition, predation, sexual selection, coevolution — are well-documented drivers of speciation in living taxa. Whether Vrba's environmental forcing is the primary driver of speciation in the African mammalian record or one driver among several is an empirical question that the paleontological record alone may not be able to resolve.
+**Extinction without new species.** In South Africa climate drove extinction and migration, but no new species were seen ([Tyler Faith and Behrensmeyer](#faith-2013)).
 
 ---
 
 ## References
 
 - <span id="behrensmeyer-1997"></span>**[Behrensmeyer, Anna K.](https://en.wikipedia.org/wiki/Kay_Behrensmeyer)**, Nancy E. Todd, Richard Potts and Geraldine E. McBrinn (1997). [Late Pliocene faunal turnover in the Turkana Basin, Kenya and Ethiopia](https://doi.org/10.1126/science.278.5343.1589). *Science* 278(5343): 1589–1594.
+- <span id="faith-2013"></span>**Faith, J. Tyler** and Anna K. Behrensmeyer (2013). [Climate change and faunal turnover](https://doi.org/10.1666/12043). *Paleobiology* 39(4): 609–627.
 - <span id="gould-1982"></span>**[Gould, Stephen Jay](/positioning/persons/g/gould/)** and Elisabeth S. Vrba (1982). [Exaptation — a missing term in the science of form](https://doi.org/10.1017/S0094837300004310). *Paleobiology* 8(1): 4–15.
-- <span id="vrba-1980"></span>**Vrba, Elisabeth S.** (1980). Evolution, species and fossils: how does life evolve? *South African Journal of Science* 76.
+- <span id="gomez-cano-2013"></span>**Gómez Cano, Ana R.** and others (2013). [Global climate changes drive ecological specialization of mammal faunas](https://doi.org/10.1186/1471-2148-13-94). *BMC Evolutionary Biology* 13: 94.
+- <span id="vrba-1980"></span>**Vrba, Elisabeth S.** (1980). Evolution, species and fossils: how does life evolve? *South African Journal of Science* 76: 61–84.
+- <span id="vrba-1983"></span>**Vrba, Elisabeth S.** (1983). [Macroevolutionary trends: new perspectives on the roles of adaptation and incidental effect](https://doi.org/10.1126/science.221.4608.387). *Science* 221: 387–389.
 - <span id="vrba-1984"></span>**Vrba, Elisabeth S.** and [Niles Eldredge](/positioning/persons/e/eldredge/) (1984). [Individuals, hierarchies and processes: towards a more complete evolutionary theory](https://doi.org/10.1017/S0094837300008149). *Paleobiology* 10(2): 146–171.
-- <span id="vrba-1985"></span>**Vrba, Elisabeth S.** (1985). Environment and evolution: alternative causes of the temporal distribution of evolutionary events. *South African Journal of Science* 81.
-- <span id="vrba-1993"></span>**Vrba, Elisabeth S.** (1993). [Turnover-pulses, the Red Queen, and related topics](https://doi.org/10.2475/ajs.293.A.418). *American Journal of Science* 293-A: 418–452.
+- <span id="vrba-1985"></span>**Vrba, Elisabeth S.** (1985). Environment and evolution: alternative causes of the temporal distribution of evolutionary events. *South African Journal of Science* 81: 229–236.
+- <span id="vrba-1986"></span>**Vrba, Elisabeth S.** and Stephen Jay Gould (1986). [The hierarchical expansion of sorting and selection](https://doi.org/10.1017/S0094837300013671). *Paleobiology* 12(2): 217–228.
+- <span id="vrba-1993"></span>**Vrba, Elisabeth S.** (1993). [Turnover-pulses, the Red Queen, and related topics](https://earth.geology.yale.edu/~ajs/1993/11.1993.16Vrba.pdf). *American Journal of Science* 293-A: 418–452.
 - <span id="vrba-1995"></span>**Vrba, Elisabeth S.**, George H. Denton, Timothy C. Partridge and Lloyd H. Burckle (eds) (1995). *Paleoclimate and Evolution, with Emphasis on Human Origins*. New Haven: Yale University Press.
+- <span id="yale-2014"></span>**Yale Faculty of Arts and Sciences** (2014). [Faculty retirement tributes: Elisabeth Vrba](https://fas.yale.edu/news-announcements/faculty-retirement-and-memorial-tributes/faculty-retirement-tributes-2014/elisabeth-vrba).
 
 ---
 

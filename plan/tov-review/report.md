@@ -188,6 +188,13 @@ What the reports agree on:
 - **Sources worth opening by hand**: the British Academy memoir of Foot; Allyn Jackson's life of Grothendieck in the *Notices of the AMS* (2004); Johnstone and Marcellino on Hymes (the repository refused the last check).
 - **Batch 28, not opened**: Gibson's books, Hofstadter's books, Dahl's and Foot's books, Bowlby's books, De Vries (1889, 1901–03), White (1949), Steward (1955), several of Berger's books; the last edits after the second checks were not checked again.
 
+**From batch 29 (older person pages, 2026-12-24).**
+
+- **Julian Huxley and Medawar**: the reference for *The Future of Man* gives 1959 with New American Library; that edition may be of 1961.
+- **Could be added to linking pages**: *Lamarck*, that Mokyr himself calls the feedback Lamarckian; *Kafka: distribution and durability*, a link to Rao's account of why there is no majority vote; the Kafka landing page, "in 2010" for "around 2010".
+- **Left out**: Bhartṛhari on time as a power (only our own reading of the verses); Pavlov on a signal given after food (the book of 1927 takes it back in a later lecture).
+- **Batch 29, not opened**: Mokyr's and Allen's books, Stebbins's books of 1950, 1969 and 1974, Vrba's volume of 1995, Barthes's books, Luckmann's books, Houben on Bhartṛhari; the last edits after the second checks were not checked again.
+
 ## Lessons of batch 1 for the next batches
 
 - Keep "he held", "he argued" where the page shows the point is disputed; the year in brackets is not enough.
