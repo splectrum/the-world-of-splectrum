@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-10-05
+lastmod: 2026-12-24
 title: "Cultural Evolution"
 description: "Cultural evolution: dual inheritance and transmission biases, why memetics faltered, Sperber's cultural attraction, and cultural group selection's critics."
 ---
@@ -29,7 +29,7 @@ The most ambitious use of the apparatus is at the level of groups. Boyd, Richers
 
 ## Placement
 
-In the space [Peter Godfrey-Smith](/positioning/persons/g/godfrey-smith/) built for grading Darwinian populations, culture sits toward the marginal side: transmission is low in fidelity, and in human societies success often depends on position rather than on the intrinsic character of a variant. The grading itself is on [the criterion](/positioning/subjects/e/evolution/the-criterion/) page. The objection that the whole framework misdescribes culture, from Joseph Fracchia and [Richard Lewontin](/positioning/persons/l/lewontin/), is set out with the replies to it in [Deep time and evolution](/positioning/subjects/p/philosophy-of-history/deep-time-and-evolution/).
+In the space [Peter Godfrey-Smith](/positioning/persons/g/godfrey-smith/) built for grading Darwinian populations, culture sits toward the marginal side: where people combine and rework what they learn from many sources inheritance fades, and in human societies success often depends on position rather than on the intrinsic character of a variant. The grading itself is on [the criterion](/positioning/subjects/e/evolution/the-criterion/) page. The objection that the whole framework misdescribes culture, from Joseph Fracchia and [Richard Lewontin](/positioning/persons/l/lewontin/), is set out with the replies to it in [Deep time and evolution](/positioning/subjects/p/philosophy-of-history/deep-time-and-evolution/).
 
 ## References
 

@@ -1,55 +1,70 @@
 ---
 layout: default
-lastmod: 2026-07-03
+lastmod: 2026-12-24
 title: "Gilbert Ryle (1900–1976)"
-description: "Gilbert Ryle's The Concept of Mind: Cartesian dualism as a category mistake, mental concepts as dispositions, and knowing-how versus knowing-that."
-summary: 'A central figure of Oxford philosophy. *The Concept of Mind* attacked the picture of the mind as a "ghost in the machine" living inside the body; philosophy, for him, was drawing the map of our concepts.'
+description: "Gilbert Ryle: the ghost in the machine, the category mistake, knowing how and knowing that, dispositions, and ordinary language."
+summary: 'Gilbert Ryle was the Oxford philosopher who attacked the picture of the mind as a "ghost in the machine". To take the mind for a second thing beside the body is, he argued, a *category mistake*, like asking where the university is after one has seen all its colleges. Much talk of minds, he held, speaks of what people can or tend to do (*dispositions*). *Knowing how* to do something is for him not the same as *knowing that* something is so. Readers dispute how far he was a behaviourist.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Ryle
 
 # Gilbert Ryle (1900–1976)
 
-[Gilbert Ryle](https://plato.stanford.edu/entries/ryle/), the Oxford philosopher of [*The Concept of Mind*](#ryle-1949) (1949), was born in Brighton in 1900. He read Classics and then philosophy at Queen's College, Oxford, spent his career at the university and held the Waynflete Professorship of Metaphysical Philosophy from 1945. His early work was unusual in Anglophone philosophy for taking Continental thought seriously: he [reviewed](#ryle-1929) [Heidegger](/positioning/persons/h/heidegger/)'s *Being and Time* and lectured on [Husserl](/positioning/persons/h/husserl/), Bolzano, and Meinong, before the analytic turn that came to define him. He served in intelligence during the war. As editor of *Mind* from 1947 to 1971 he held a powerful gatekeeping role in British philosophy, and with [J.L. Austin](/positioning/persons/a/austin-jl/) he was central to the Oxford "ordinary-language" school. [*Plato's Progress*](#ryle-1966) (1966) is a study of the Platonic dialogues. He taught and supervised widely — Daniel [Dennett](/positioning/persons/d/dennett/) among his students — and died in 1976.
+{% include person-summary.html %}
+
+[Ryle](https://plato.stanford.edu/entries/ryle/) was born in Brighton in 1900. He studied at Oxford and taught there until 1968, from 1945 as professor of metaphysical philosophy. In the war he worked in intelligence. He edited the journal *Mind* from 1947 to 1971, and [Daniel Dennett](/positioning/persons/d/dennett/) wrote his doctorate with him. He died in 1976.
 
 ---
 
-## The Concept of Mind
+## Mind
 
-[*The Concept of Mind*](#ryle-1949) (1949) is his masterwork. Its target is what he memorably called **"the dogma of the Ghost in the Machine"** — Cartesian substance dualism, the picture of mind as a private, non-physical inner theatre causally linked to the body. Ryle's claim is that this picture rests on a logical error, not a factual one.
+**The ghost in the machine** is Ryle's name for a view that goes back to [René Descartes](/positioning/persons/d/descartes/) ([*The Concept of Mind*](#ryle-1949), 1949). On this view a person is a body in space and a mind outside space, which only its owner can look into, and which yet moves the body. Then, Ryle argued, nobody could know what another person hopes or intends. But we say such things all the time, and mostly rightly.
 
-**The category mistake.** His central diagnostic tool. A category mistake treats a term as belonging to a logical type other than the one it actually belongs to. His examples are exact: a visitor shown Oxford's colleges, libraries, and departments who then asks "but where is the *University*?" — mistaking the University for a further thing of the same kind as the colleges, when it is their organisation; the foreigner who watches the bowling and batting and fielding and asks which player supplies the "team spirit"; the onlooker who sees the battalions march past and asks where the *division* is. [Descartes](/positioning/persons/d/descartes/)' dualism, Ryle argues, is this error writ large: it treats "mind" as a thing of the same category as "body," a second substance alongside the first, when the logic of mental talk is categorically different.
+A **category mistake** is to speak of a thing as if it belonged to another kind than it does. A visitor has been shown the colleges, libraries and offices of a university, and then asks where the University is. It is not one more building, but the way they all belong together. Mind and body are likewise not two things of one kind that could act on each other, Ryle argued ([1949](#ryle-1949)).
 
-**Dispositions.** In place of inner episodes, Ryle analyses most mental predicates as **dispositional** — knowing, believing, being clever, wanting name tendencies and capacities to behave in certain ways in certain circumstances, not hidden ghostly occurrences. As glass is *brittle* not by harbouring an inner state but by being liable to shatter when struck, so a person *knows French* or *is vain* by being disposed to act in characteristic ways. This dissolves what he called the "official doctrine," that mental words label secret inner processes.
-
-**Knowing-how and knowing-that.** His most enduring distinction. *Knowing-how* — skill, competence, intelligent performance — is not the application of prior *knowing-that*, a stock of propositions consulted before acting. The "intellectualist legend" that intelligent action must be preceded by an inner act of theorising launches a vicious regress: if acting on a rule requires first knowing a rule for applying it, the demand never ends. Rules and principles *codify* practices; they do not underlie them — "there were reasoners before Aristotle." The distinction remains live in epistemology and cognitive science, and has drawn substantial later challenge (notably from [Stanley and Williamson](#stanley-2001), who argue knowing-how is a species of knowing-that after all).
+**Dispositions.** To know French, or to be vain, is not a hidden event, on Ryle's account. It is what somebody can do or tends to do, in countless ways. To say that Jones knows French lets us expect that he can read a French newspaper ([1949](#ryle-1949)).
 
 ---
 
-## Ordinary-language philosophy
+## Knowing and doing
 
-Ryle was a leading figure of the Oxford "ordinary-language" movement, alongside Austin and in dialogue with the later [Wittgenstein](/positioning/persons/w/wittgenstein/). On this view many philosophical problems arise from misreading the logic of everyday language — applying the grammar of one kind of talk where it does not belong — and the philosopher's task is to dissolve them by making that logic clear. His early paper ["Systematically Misleading Expressions"](#ryle-1932) (1932) had already pursued this: surface forms of speech can misrepresent their own logical character, and confusion follows. He described philosophy as a kind of cartography — mapping the *logical geography* of concepts, the implications and boundaries that competent speakers navigate by habit but rarely make explicit. [*Dilemmas*](#ryle-1954) (1954) collects essays on conceptual puzzles, and [*On Thinking*](#ryle-1979) (1979, posthumous) late essays on thinking and reasoning.
+**Knowing how and knowing that.** To know how to do something is, for Ryle, different from knowing that something is so. To do something cleverly is not first to think of a rule and then to act on it, Ryle argued ([1946](#ryle-1946); [1949](#ryle-1949)). For thinking of a rule is itself something one can do well or badly. If every clever act needed such a thought first, the thought would need another before it, and so on without end (a *regress*). Rules are drawn, he held, from practices that are already there. He called the view he attacked the *intellectualist legend*.
+
+**Theory.** In Ryle's sense, a person who has a theory can do what it is about, and can also explain it, justify it and answer questions about it. [Peter Naur](/positioning/persons/n/naur/) took the word in this sense from Ryle, to say what programmers build.
 
 ---
 
-## The "logical behaviourism" question
+## Words and concepts
 
-Because [*The Concept of Mind*](#ryle-1949) analyses mental concepts in terms of dispositions to behave, it was widely labelled **behaviourist** — and the label needs care, because it names something quite distinct from the behaviourism of psychology. Ryle's "logical" or "analytical" behaviourism is a thesis in the **philosophy of language and mind**: that statements about mental states can be analysed as statements about dispositions to behave. It concerns the *meaning* of mental talk. The psychological [behaviourism](/positioning/subjects/b/behaviourism/) of [Watson](/positioning/persons/w/watson/) and [Skinner](/positioning/persons/s/skinner/) is a different kind of thing — a research programme and method for the science of behaviour, a claim about how psychology should be done. Ryle was analysing concepts, not proposing a laboratory science, and he resisted the behaviourist label; his dispositions, he stressed, are not mere muscular twitches, and his point left room for dreams, imaginings, and silent thinking.
+**The logical geography of concepts.** Philosophy, for Ryle, maps how our common concepts hang together. We use them as a villager finds the way through the village without a map. To draw one is another task ([Julia Tanney](#tanney-2026)).
 
-His position also differed from the reductive logical behaviourism of the Vienna Circle ([Carnap](/positioning/persons/c/carnap/), Hempel), which sought to translate mental sentences into physical-thing language: Ryle did not aim to eliminate mental vocabulary, holding it irreducibly dispositional. The standard objections that later told against logical behaviourism — that the felt quality of experience (qualia) exceeds any disposition; [Putnam](/positioning/persons/p/putnam/)'s "super-spartan" and perfect-actor cases, where the dispositions and the mental state come apart; and the circularity that a disposition can only be specified by reference to further mental states — helped move the philosophy of mind on toward identity theory and then functionalism. That later turn runs partly through his own student [Dennett](/positioning/persons/d/dennett/). His positive doctrine is largely rejected today; his critique of dualism and his diagnostic method are not.
+**Misleading forms of words.** Sentences that look alike can work in different ways, Ryle argued in ["Systematically Misleading Expressions"](#ryle-1932) (1932). "The meaning of x is doubtful" looks as if it spoke of a thing.
+
+**Ordinary-language philosophy** holds that many problems of philosophy come from misreading how everyday language works, and go away when one looks at how words are used. Ryle and [J. L. Austin](/positioning/persons/a/austin-jl/) are counted among its main figures.
+
+**Thick description.** A *thick* description says what somebody is trying to do, a *thin* one only the bare doing. Of the man in Rodin's *The Thinker* a thin description says that he murmurs words to himself, a thick one that he is trying out whether they lead him where he wants to go ([Tanney](#tanney-2026)).
+
+---
+
+## Criticism
+
+**Knowing how is a kind of knowing that**, argue [Jason Stanley and Timothy Williamson](#stanley-2001) (2001). To know how to ride a bicycle is to know, of some way of riding, that it is a way to ride. And one does not have to set out to think of what one knows in order to use it, they add, so Ryle's chain of thoughts breaks off.
+
+**He reduces the mind to behaviour.** So he is usually read. This *logical behaviourism* is a view of what words for the mind mean, and not the psychology called [behaviourism](/positioning/subjects/b/behaviourism/). [Tanney](#tanney-2026) calls the reading wrong: he offered no translation of talk of the mind into talk of behaviour, and on her reading he left room for dreams and silent thought.
+
+**Some feel pain and never show it**, objected [Hilary Putnam](/positioning/persons/p/putnam/) ([1963](#putnam-1963)) against the view that a feeling is a disposition to behave.
 
 ---
 
 ## References
 
-- <span id="ryle-1929"></span>**Ryle, Gilbert** (1929). [Critical notice: Martin Heidegger, *Sein und Zeit*](https://doi.org/10.1093/mind/XXXVIII.151.355). *Mind* 38(151): 355–370.
+- <span id="putnam-1963"></span>**[Putnam, Hilary](/positioning/persons/p/putnam/)** (1963). Brains and behavior. Reprinted in [*Mind, Language and Reality*](https://doi.org/10.1017/CBO9780511625251.018) (Philosophical Papers 2), Cambridge University Press, 1975, 325–341.
 - <span id="ryle-1932"></span>**Ryle, Gilbert** (1932). [Systematically misleading expressions](https://doi.org/10.1093/aristotelian/32.1.139). *Proceedings of the Aristotelian Society* 32(1): 139–170.
-- <span id="ryle-1949"></span>**Ryle, Gilbert** (1949). *The Concept of Mind*. London: Hutchinson.
-- <span id="ryle-1954"></span>**Ryle, Gilbert** (1954). [*Dilemmas*](https://doi.org/10.1017/CBO9781316286586). Cambridge: Cambridge University Press (linked: the 2015 reissue).
-- <span id="ryle-1966"></span>**Ryle, Gilbert** (1966). *Plato's Progress*. Cambridge: Cambridge University Press.
-- <span id="ryle-1979"></span>**Ryle, Gilbert** (1979). *On Thinking*, ed. Konstantin Kolenda. Oxford: Blackwell.
+- <span id="ryle-1946"></span>**Ryle, Gilbert** (1946). [Knowing how and knowing that](https://doi.org/10.1093/aristotelian/46.1.1). *Proceedings of the Aristotelian Society* 46(1): 1–16.
+- <span id="ryle-1949"></span>**Ryle, Gilbert** (1949). [*The Concept of Mind*](https://doi.org/10.4324/9780203875858). London: Hutchinson (linked: Routledge, 2009).
 - <span id="stanley-2001"></span>**[Stanley, Jason](https://en.wikipedia.org/wiki/Jason_Stanley)** and [Timothy Williamson](/positioning/persons/w/williamson/) (2001). [Knowing how](https://doi.org/10.2307/2678403). *The Journal of Philosophy* 98(8): 411–444.
+- <span id="tanney-2026"></span>**Tanney, Julia** (2026). [Gilbert Ryle](https://plato.stanford.edu/entries/ryle/). *Stanford Encyclopedia of Philosophy*.
 
 ---
 
-See also: [Cognition](/positioning/subjects/c/cognition/) · [Cognition in Core Philosophy](/positioning/subjects/c/cognition/philosophy/core/)
+See also: [Cognition in Core Philosophy](/positioning/subjects/c/cognition/philosophy/core/)

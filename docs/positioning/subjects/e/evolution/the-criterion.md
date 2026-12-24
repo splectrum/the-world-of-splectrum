@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-10-05
+lastmod: 2026-12-24
 title: "The Criterion"
 description: "Biology's criterion for what evolves in the Darwinian sense: Lewontin's three conditions, universal and generalised Darwinism, Godfrey-Smith's populations."
 ---
@@ -27,7 +27,7 @@ In economics the same move is called generalised Darwinism. [Geoffrey Hodgson an
 
 [Peter Godfrey-Smith](#godfrey-smith-2009)'s *Darwinian Populations and Natural Selection* (2009) turns the recipe into a space. A Darwinian population is any collection of particular things with the capacity to undergo evolution by natural selection, and a Darwinian individual is any member of one. Populations differ in degree along several parameters, three of which carry most of the weight: the fidelity of heredity, H, how closely offspring resemble parents; the continuity or smoothness of the fitness landscape, C, whether small changes in character make small changes in fitness; and S, how far differences in reproductive success depend on the intrinsic character of the individuals rather than on their position or surroundings. A fourth, V, is the abundance of variation. Paradigm populations sit high on all of these; marginal ones sit low on one or more, and "does it evolve?" gets a graded answer rather than a yes or a no.
 
-Godfrey-Smith uses the space to place cases the field argues about. Cultural evolution he sets toward the marginal side, and memes lower still, on the ground that cultural transmission is low in fidelity and that the asymmetric power relations of human societies make reproductive success depend on position rather than intrinsic character, which is low S. His conclusion is that "Darwinism is not likely to unify and transform the social sciences." The book also argues that the replicator, the unit universal Darwinism had built on, is not what selection requires: what it requires is reproduction with heredity, and copying is only one way of getting that.
+Godfrey-Smith uses the space to place cases the field argues about. Cultural evolution he sets toward the marginal side, and memes lower still, on the ground that where people combine and rework what they learn from many sources inheritance fades, and that the asymmetric power relations of human societies make reproductive success depend on position rather than intrinsic character, which is low S. His conclusion is that "Darwinism is not likely to unify and transform the social sciences." The book also argues that the replicator, the unit universal Darwinism had built on, is not what selection requires: what it requires is reproduction with heredity, and copying is only one way of getting that.
 
 ## What the criterion does not measure
 

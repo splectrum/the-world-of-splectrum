@@ -132,6 +132,13 @@ What the reports agree on:
 - **Person page Turing**: the conviction and the pardon take two of seven sentences of the life; an exception to *Ideas first*, your call.
 - Not opened: Nagel's *The View from Nowhere*, Uexküll's *Foray*, Austin's and Foucault's books, Benjamin's letters, Albert's books.
 
+**From batch 20 (older person pages, 2026-12-24).**
+
+- **Seed, cognition, and post of 2026-09-08** (Ryle): that the regress "shows" or "closed the escape route" is disputed by Stanley and Williamson (2001).
+- **Ring *Tools shared, use private*** (Di Paolo): "two minds"; "two people" would fit De Jaegher and Di Paolo better.
+- **Person page Smolin**: the pause of February 2026 over contact with Epstein is left out, by *Ideas first*.
+- Not opened: the books of Kripke, Ryle, Smolin, Wilson, Arendt, Zahavi, Di Paolo, Godfrey-Smith and Boyd (but for the introduction of 2018).
+
 ## Lessons of batch 1 for the next batches
 
 - Keep "he held", "he argued" where the page shows the point is disputed; the year in brackets is not enough.

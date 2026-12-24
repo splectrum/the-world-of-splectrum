@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 title: "Phenomenology"
 description: "Phenomenology: how things are given to us. Husserl's table and melody, Heidegger's hammer, the body, the café without Pierre, other people, and the critics."
 index_name: "Phenomenology"
@@ -110,7 +110,7 @@ On the other and the shared world the tradition divides. Husserl ([1931](#husser
 - <span id="stein-1917"></span>**[Stein, Edith](/positioning/persons/s/stein/)** (1917). [*Zum Problem der Einfühlung*](https://archive.org/details/zum-problem-der-einfuhlung). Dissertation, Freiburg. Halle: Buchdruckerei des Waisenhauses. Quoted from *On the Problem of Empathy*, tr. Waltraut Stein. The Hague: Martinus Nijhoff, 1964.
 - <span id="varela-1991"></span>**[Varela, Francisco J.](/positioning/persons/v/varela/)**, [Evan Thompson](https://en.wikipedia.org/wiki/Evan_Thompson) and [Eleanor Rosch](https://en.wikipedia.org/wiki/Eleanor_Rosch) (1991). [*The Embodied Mind: Cognitive Science and Human Experience*](https://doi.org/10.7551/mitpress/6730.001.0001). Cambridge, MA: MIT Press.
 - <span id="young-1980"></span>**[Young, Iris Marion](https://en.wikipedia.org/wiki/Iris_Marion_Young)** (1980). [Throwing like a girl: a phenomenology of feminine body comportment, motility and spatiality](https://doi.org/10.1007/BF02331805). *Human Studies* 3(1): 137–156.
-- <span id="zahavi-1999"></span>**[Zahavi, Dan](/positioning/persons/z/zahavi/)** (1999). *Self-awareness and Alterity: A Phenomenological Investigation*. Evanston: Northwestern University Press. ([Expanded edition](https://doi.org/10.2307/j.ctv128fnz4), 2020.)
+- <span id="zahavi-1999"></span>**[Zahavi, Dan](/positioning/persons/z/zahavi/)** (1999). [Michel Henry and the phenomenology of the invisible](https://doi.org/10.1023/A:1006922530863). *Continental Philosophy Review* 32(3): 223–240.
 - <span id="zahavi-2004"></span>**[Zahavi, Dan](/positioning/persons/z/zahavi/)** (2004). [Phenomenology and the project of naturalization](https://doi.org/10.1023/B:PHEN.0000048935.94012.4e). *Phenomenology and the Cognitive Sciences* 3(4): 331–347.
 - <span id="zahavi-2007"></span>**[Zahavi, Dan](/positioning/persons/z/zahavi/)** (2007). [Killing the straw man: Dennett and phenomenology](https://cfs.ku.dk/staff/zahavi-publications/dennett.pdf). *Phenomenology and the Cognitive Sciences* 6(1–2): 21–43.
 - <span id="zahavi-2011c"></span>**[Zahavi, Dan](/positioning/persons/z/zahavi/)** (2011). [Intersubjectivity](https://doi.org/10.4324/9780203816936.ch16). In Sebastian Luft and Søren Overgaard (eds.), *The Routledge Companion to Phenomenology*. New York: Routledge.

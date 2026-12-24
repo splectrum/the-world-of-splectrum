@@ -1,53 +1,70 @@
 ---
 layout: default
-lastmod: 2026-05-28
+lastmod: 2026-12-24
 title: "Robert Boyd (1948–)"
-description: "American anthropologist Robert Boyd: dual-inheritance theory with Richerson, models of cultural evolution, transmission biases, group selection."
-summary: 'An anthropologist who with Peter Richerson developed dual-inheritance theory, the study of culture as an evolutionary process. Known for mathematical models of cultural transmission and its biases (conformist, prestige, content), and for cultural group selection.'
+description: "Robert Boyd: dual inheritance of genes and culture, how people learn from others, cumulative culture, punishment and cooperation."
+summary: 'Robert Boyd is the American anthropologist who, with Peter Richerson, worked out how people inherit twice, genes from their parents and culture from those they learn from (*dual inheritance*). Learners, they hold, do not copy at random: they favour some ideas, the common way and admired people. Humans live almost everywhere, Boyd argues, because know-how builds up over generations. Punishment can keep up cooperation in large groups. Critics hold that he gives people too little credit for deciding for themselves.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Boyd
 
 # Robert Boyd (1948–)
 
-Robert Boyd, the anthropologist who with [Peter Richerson](/positioning/persons/r/richerson/) developed dual-inheritance theory, was born in 1948. He took a degree in physics at the University of California, San Diego, in 1970, and his PhD in ecology at Davis, where he met Richerson, then in his first years of teaching. The collaboration became a lifelong intellectual partnership spanning four decades. Boyd's doctoral training in mathematical ecology gave him the formal tools — population dynamics, evolutionary game theory, stability analysis — that he applied to cultural transmission.
+{% include person-summary.html %}
 
-He taught at Duke from 1980 to 1984 and then, until 2012, was professor of anthropology at UCLA, where he built a research group that trained many of the next generation of cultural-evolution researchers. He then became professor at Arizona State University's Institute of Human Origins (2012–). The institutional position in anthropology rather than biology or economics is significant: it kept the cultural-evolution programme in contact with ethnographic data and fieldwork traditions that a purely mathematical approach might have lost.
-
-Boyd has consistently argued that the mathematical models must be disciplined by empirical observation — that the elegance of the formal framework is valuable only insofar as it identifies dynamics that are actually operating in human populations. This empirical insistence distinguishes his work from the more speculative applications of evolutionary thinking to culture.
+[Boyd](https://en.wikipedia.org/wiki/Robert_Boyd_(anthropologist)) was born in San Francisco in 1948. He studied physics at San Diego and took a doctorate in ecology at Davis in 1975, where he met [Peter Richerson](/positioning/persons/r/richerson/). He taught at Duke and Emory, was professor of anthropology at the University of California, Los Angeles, from 1988 to 2012, and then moved to Arizona State University.
 
 ---
 
-## The formal framework
+## Learning from others
 
-[*Culture and the Evolutionary Process*](#boyd-1985) (1985, with Richerson) treats humans as inheriting through two channels — genes and culture — and models the dynamics of cultural transmission using the population-genetic tools Boyd was trained in. The framework specifies the transmission biases that shape what cultural variants spread, and it models the interaction between genetic and cultural inheritance that makes human [evolution](/positioning/subjects/e/evolution/) distinctive. Their collected papers are [*The Origin and Evolution of Cultures*](#boyd-2005) (2005); [*Not by Genes Alone*](#richerson-2005) (2005) makes the case for a general audience.
+**Dual inheritance** is the view that people inherit genes from their parents and culture from those they learn from, and that both change over time and act on each other. Boyd and Richerson studied culture with the mathematics of population genetics ([1985](#boyd-1985)), as [Luigi Luca Cavalli-Sforza and Marcus Feldman](#cavalli-sforza-1981) had begun to do. In this way Boyd and Richerson carried *population thinking* over to culture: they ask what the ways in which single people learn add up to in a whole population. More is told under [Richerson](/positioning/persons/r/richerson/).
 
-Boyd's modelling contributions include:
+**Models of culture** are needed, Boyd and Richerson answer Elliott Sober, because we are not all good at working out in our heads what comes of many small preferences in a large population ([Tim Lewens and Andrew Buskell](#lewens-2023)).
 
-**Transmission biases formalised.** Content bias (some cultural variants are intrinsically easier to learn), conformist bias (adopt what the majority does), and prestige bias (copy successful individuals) — each modelled as a force acting on the frequency of cultural variants in a population, analogous to selection, drift, and migration in population genetics. The biases interact: conformism stabilises cultural differences between groups; prestige bias can spread adaptive or maladaptive variants depending on the reliability of the prestige cue.
+**Content bias** is the tendency to take over some things rather than others because of what they are, for example because they are more attractive ([1985](#boyd-1985)).
 
-**Cultural group selection.** With Richerson and [Joseph Henrich](/positioning/persons/h/henrich/), Boyd has been a leading proponent of the claim that competition between groups with different cultural norms has been a significant force in human evolution. The formal models specify the conditions: between-group cultural variation maintained by conformism, group-level competition for resources or territory, and norms that affect group-level outcomes. Boyd's models show that cultural group selection can operate under conditions where genetic group selection cannot — because cultural transmission can maintain larger between-group differences than genetic transmission typically does. Boyd and Richerson hold that it helps to explain the scale of human cooperation.
+**Conformist bias** is a heightened tendency to do what most people around us do. With [Joseph Henrich](/positioning/persons/h/henrich/), Boyd showed with a model that it keeps a common custom steady in a group and keeps groups different ([1998](#henrich-1998)).
 
-**Punishment and cooperation.** Boyd's game-theoretic models of punishment (with [Richerson and Herbert Gintis](#boyd-2003)) explore how costly punishment of norm violators can sustain cooperation in large groups — a mechanism that is not available to non-cultural species and that may explain human ultrasociality.
+**Prestige bias** is the tendency to copy those whom others look up to. It pays, Boyd and Richerson argue, because it is much easier to see who does well than how they do it ([Lewens and Buskell](#lewens-2023); [Henrich and Gil-White](#henrich-2001), 2001).
+
+**Guided variation** is the change people make to what they have learned before they pass it on ([1985](#boyd-1985)). So in culture, what is acquired in a lifetime is inherited.
 
 ---
 
-## Where Boyd stops
+## What culture makes possible
 
-[Kim Sterelny](https://en.wikipedia.org/wiki/Kim_Sterelny) has argued that dual-inheritance theory is more productive as a modelling framework than as an empirical research programme — that the models specify what parameters matter but that measuring them in real populations is far harder than constructing the models.
+**The cultural niche.** Humans live almost everywhere, Boyd argues, because they learn from one another, and not because each of them is so clever. Over generations know-how builds up that no one could invent alone (*cumulative culture*) ([2011](#boyd-2011); [*A Different Kind of Animal*](#boyd-2018), 2018).
 
-The cultural-group-selection claim has faced sustained criticism. [Steven Pinker](#pinker-2012)'s "The False Allure of Group Selection" (2012) argued that the idea is used loosely, and that where it is made precise it either reduces to ordinary individual-level processes or fails to hold. Boyd and Sarah Mathew answered that selection among groups "can create design at the group level which does not entail altruistic sacrifice at the individual level". [Stuart West](https://en.wikipedia.org/wiki/Stuart_West) and others from the inclusive-fitness tradition have argued that the multilevel framework adds complexity without empirical payoff.
+**Punishment** can keep up cooperation in large groups, and any other custom as well, Boyd and Richerson showed with a model ([1992](#boyd-1992)). Punishing is cheaper when many do it together, and so it can spread from a few, as a further model shows ([2010](#boyd-2010)). The Turkana of East Africa are an example of cooperation kept up by punishment. Several hundred men, who are neither kin nor everyday companions, go on raids together. Cowards and those who run away are punished by the community ([Sarah Mathew and Boyd](#mathew-2011), 2011).
+
+**Cultural group selection** is the spread of customs that help a group in competition with others. Rewards and punishments can hold any custom in place, good or bad ([1992](#boyd-1992)). Competition between groups, Boyd and Richerson argue, can then decide which spread ([2009](#boyd-2009)).
+
+---
+
+## Criticism
+
+**Group selection is not needed for what people do**, argued [Steven Pinker](/positioning/persons/p/pinker/) ([2012](#pinker-2012)). It is needed, he held, only where a trait harms its bearer and helps the group. In the discussion of the essay, Boyd and Mathew answered that selection among groups can also shape a group where no one pays such a price.
+
+**People decide more for themselves.** Kim Sterelny, Ruth Mace and Paul Seabright, in comments printed in Boyd's book of [2018](#boyd-2018), held that he does not give people enough credit for making informed decisions. Boyd answered that choice matters, but that people's basic beliefs come from those around them.
 
 ---
 
 ## References
 
 - <span id="boyd-1985"></span>**Boyd, Robert** and [Peter J. Richerson](/positioning/persons/r/richerson/) (1985). *Culture and the Evolutionary Process*. Chicago: University of Chicago Press.
-- <span id="boyd-2003"></span>**Boyd, Robert**, [Herbert Gintis](https://en.wikipedia.org/wiki/Herbert_Gintis), [Samuel Bowles](https://en.wikipedia.org/wiki/Samuel_Bowles_(economist)) and [Peter J. Richerson](/positioning/persons/r/richerson/) (2003). [The evolution of altruistic punishment](https://doi.org/10.1073/pnas.0630443100). *Proceedings of the National Academy of Sciences* 100(6): 3531–3535.
-- <span id="boyd-2005"></span>**Boyd, Robert** and [Peter J. Richerson](/positioning/persons/r/richerson/) (2005). [*The Origin and Evolution of Cultures*](https://doi.org/10.1093/oso/9780195165241.001.0001). New York: Oxford University Press.
+- <span id="boyd-1992"></span>**Boyd, Robert** and [Peter J. Richerson](/positioning/persons/r/richerson/) (1992). [Punishment allows the evolution of cooperation (or anything else) in sizable groups](https://doi.org/10.1016/0162-3095(92)90032-Y). *Ethology and Sociobiology* 13(3): 171–195.
+- <span id="boyd-2009"></span>**Boyd, Robert** and Peter J. Richerson (2009). [Culture and the evolution of human cooperation](https://doi.org/10.1098/rstb.2009.0134). *Philosophical Transactions of the Royal Society B* 364(1533): 3281–3288.
+- <span id="boyd-2010"></span>**Boyd, Robert**, Herbert Gintis and Samuel Bowles (2010). [Coordinated punishment of defectors sustains cooperation and can proliferate when rare](https://doi.org/10.1126/science.1183665). *Science* 328(5978): 617–620.
+- <span id="boyd-2011"></span>**Boyd, Robert**, [Peter J. Richerson](/positioning/persons/r/richerson/) and Joseph Henrich (2011). [The cultural niche: why social learning is essential for human adaptation](https://doi.org/10.1073/pnas.1100290108). *PNAS* 108(suppl. 2): 10918–10925.
+- <span id="boyd-2018"></span>**Boyd, Robert** (2018). [*A Different Kind of Animal: How Culture Transformed Our Species*](https://press.princeton.edu/books/hardcover/9780691177731/a-different-kind-of-animal). Princeton: Princeton University Press.
+- <span id="cavalli-sforza-1981"></span>**[Cavalli-Sforza, Luigi Luca](https://en.wikipedia.org/wiki/Luigi_Luca_Cavalli-Sforza)** and [Marcus W. Feldman](https://en.wikipedia.org/wiki/Marcus_Feldman) (1981). [*Cultural Transmission and Evolution: A Quantitative Approach*](https://doi.org/10.1515/9780691209357). Princeton: Princeton University Press.
+- <span id="henrich-1998"></span>**[Henrich, Joseph](/positioning/persons/h/henrich/)** and Robert Boyd (1998). [The evolution of conformist transmission and the emergence of between-group differences](https://doi.org/10.1016/S1090-5138%2898%2900018-X). *Evolution and Human Behavior* 19(4): 215–241.
+- <span id="henrich-2001"></span>**[Henrich, Joseph](/positioning/persons/h/henrich/)** and Francisco J. Gil-White (2001). [The evolution of prestige](https://doi.org/10.1016/S1090-5138%2800%2900071-4). *Evolution and Human Behavior* 22(3): 165–196.
+- <span id="lewens-2023"></span>**Lewens, Tim** and Andrew Buskell (2023). [Cultural evolution](https://plato.stanford.edu/entries/evolution-cultural/). *Stanford Encyclopedia of Philosophy* (first published 23 December 2007; substantive revision 22 May 2023).
+- <span id="mathew-2011"></span>**Mathew, Sarah** and Robert Boyd (2011). [Punishment sustains large-scale cooperation in prestate warfare](https://doi.org/10.1073/pnas.1105604108). *Proceedings of the National Academy of Sciences* 108(28): 11375–11380.
 - <span id="pinker-2012"></span>**[Pinker, Steven](/positioning/persons/p/pinker/)** (2012). [The false allure of group selection](https://www.edge.org/conversation/steven_pinker-the-false-allure-of-group-selection). *Edge*, 18 June 2012.
-- <span id="richerson-2005"></span>**[Richerson, Peter J.](/positioning/persons/r/richerson/)** and Robert Boyd (2005). [*Not by Genes Alone: How Culture Transformed Human Evolution*](https://doi.org/10.7208/chicago/9780226712130.001.0001). Chicago: University of Chicago Press.
 
 ---
 
-See also: [Darwinism](/positioning/subjects/d/darwinism/) · [Cultural Extensions](/positioning/subjects/d/darwinism/cultural-extensions/) · [Cultural Evolution](/positioning/subjects/e/evolution/cultural-evolution/)
+See also: [Cultural Extensions](/positioning/subjects/d/darwinism/cultural-extensions/) · [Cultural Evolution](/positioning/subjects/e/evolution/cultural-evolution/)

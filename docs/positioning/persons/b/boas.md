@@ -36,7 +36,7 @@ summary: 'Franz Boas was the German-American anthropologist who rejected the ide
 
 **Languages divide the world differently.** What one language calls by one word, another calls by several unrelated ones ([1911b](#boas-1911b)). English has *lake*, *river* and *rain*, where another language might speak each time of water. The language of the Eskimo, as he called the Inuit, has separate words for snow on the ground, falling snow, drifting snow and a snowdrift. The well-known example of the many words for snow goes back to this passage.
 
-**Language does not fix thought.** A language is shaped by the culture of its speakers rather than the culture by the language, Boas held ([1911b](#boas-1911b)). Sapir and [Benjamin Lee Whorf](/positioning/persons/w/whorf/) later saw this differently, as is told under [language and thought](/positioning/subjects/l/language/language-and-thought/).
+**Language does not fix thought.** A language is shaped by the culture of its speakers rather than the culture by the language, Boas held ([1911b](#boas-1911b)). Sapir, in 1929, and [Benjamin Lee Whorf](/positioning/persons/w/whorf/) saw this differently, as is told under [language and thought](/positioning/subjects/l/language/language-and-thought/).
 
 ---
 

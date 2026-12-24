@@ -2,7 +2,7 @@
 layout: default
 title: "After the Synthesis"
 description: "How the Modern Synthesis was extended and contested: neutral theory, kin selection, punctuated equilibrium, evo-devo, niche construction, the EES debate."
-lastmod: 2026-05-26
+lastmod: 2026-12-24
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Darwinism](/positioning/subjects/d/darwinism/) > After the Synthesis
@@ -33,7 +33,7 @@ Inclusive fitness theory offered an account of the extreme sociality of hymenopt
 
 [E. O. Wilson](#wilson-1975)'s *Sociobiology: The New Synthesis* (1975) drew together Hamilton's inclusive fitness, Trivers' reciprocal altruism, and the gene-centric perspective into a systematic account of social behaviour across the animal kingdom. The book's final chapter extended the framework to human societies — proposing that aggression, sex roles, and other social patterns have evolutionary origins amenable to biological analysis.
 
-The response was immediate and polarising. [Lewontin, Gould, and other members of the Sociobiology Study Group](#allen-1975) at Harvard published a public critique in *The New York Review of Books* (1975), arguing that Wilson's extension to humans amounted to genetic determinism and carried political implications — echoes of Social Darwinism and biological justifications for inequality. Wilson denied the charges; the controversy became one of the most visible public disputes in twentieth-century biology. The substance of the debate — how far evolutionary analysis of behaviour can be extended to humans, and what the political stakes are of doing so — has continued through [evolutionary psychology](/positioning/subjects/d/darwinism/cultural-extensions/) and remains contested.
+The response was polarising. [Lewontin, Gould, and other members of the Sociobiology Study Group](#allen-1975) published a public critique in *The New York Review of Books* (1975), arguing that Wilson's extension to humans amounted to genetic determinism and carried political implications — echoes of Social Darwinism and biological justifications for inequality. Wilson denied the charges; the controversy became one of the most visible public disputes in twentieth-century biology. The substance of the debate — how far evolutionary analysis of behaviour can be extended to humans, and what the political stakes are of doing so — has continued through [evolutionary psychology](/positioning/subjects/d/darwinism/cultural-extensions/) and remains contested.
 
 Within biology, however, the non-human chapters of *Sociobiology* were less controversial and broadly influential. The systematic application of inclusive fitness and game theory to animal social behaviour became a mainstream research programme — behavioural ecology — that has continued to develop since.
 

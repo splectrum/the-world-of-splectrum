@@ -2,7 +2,7 @@
 layout: default
 title: "The disclosive branch"
 description: "Phenomenology's relocation of the metaphysical questions: from theories built about reality to how reality shows up to a situated subject."
-lastmod: 2026-12-16
+lastmod: 2026-12-24
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Metaphysics](/positioning/subjects/m/metaphysics/) > The disclosive branch
@@ -31,10 +31,11 @@ The hermeneutic tradition ([hermeneutics](/positioning/subjects/h/hermeneutics/)
 
 Truth as unconcealment, Ernst Tugendhat objected, loses what makes truth truth, its opposition to falsehood. [Heidegger](#heidegger-1964) later granted that it was "misleading" to call unconcealment "truth" (["The End of Philosophy and the Task of Thinking"](#heidegger-1964)), though, as the [*Stanford Encyclopedia*](#wrathall-2025) notes, he never gave up the view itself.
 
-On the shared world the tradition divides, and it has been pressed there from inside and out: [Alfred Schutz](#schutz-1957) surmised that intersubjectivity is not a problem of constitution within the transcendental sphere but a datum of the life-world, and [Habermas](/positioning/persons/h/habermas/), as Zahavi reads him, charged phenomenology with solipsism. The [phenomenology](/positioning/subjects/p/phenomenology/) page walks the positions.
+On the shared world the tradition divides, and it has been pressed there from inside and out: [Alfred Schutz](#schutz-1957) surmised that intersubjectivity is not a problem of constitution within the transcendental sphere but a datum of the life-world, and [Habermas](/positioning/persons/h/habermas/), as [Dan Zahavi](/positioning/persons/z/zahavi/) reads him ([2011](#zahavi-2011c)), charged phenomenology with solipsism. The [phenomenology](/positioning/subjects/p/phenomenology/) page walks the positions.
 
 ## References
 
 - <span id="heidegger-1964"></span>**[Heidegger, Martin](/positioning/persons/h/heidegger/)** (1964). La fin de la philosophie et la tâche de la pensée. In *Kierkegaard vivant*. Paris: Gallimard, 1966. German: "Das Ende der Philosophie und die Aufgabe des Denkens", in *Zur Sache des Denkens*. Tübingen: Max Niemeyer, 1969. Quoted from "The end of philosophy and the task of thinking", tr. Joan Stambaugh, in [David Farrell Krell](https://en.wikipedia.org/wiki/David_Farrell_Krell) (ed.), *Basic Writings*. New York: Harper & Row, 1977.
 - <span id="schutz-1957"></span>**[Schutz, Alfred](/positioning/persons/s/schutz/)** (1957). Das Problem der transzendentalen Intersubjektivität bei Husserl. *Philosophische Rundschau* 5: 81–106. English: "The problem of transcendental intersubjectivity in Husserl", tr. Fred Kersten with Aron Gurwitsch and Thomas Luckmann, in [*Collected Papers III*](https://doi.org/10.1007/978-94-015-3456-7), 51–84. The Hague: Martinus Nijhoff, 1966.
 - <span id="wrathall-2025"></span>**[Wrathall, Mark](https://en.wikipedia.org/wiki/Mark_Wrathall)** (2025). [Martin Heidegger](https://plato.stanford.edu/entries/heidegger/). *Stanford Encyclopedia of Philosophy* (first published 31 January 2025).
+- <span id="zahavi-2011c"></span>**[Zahavi, Dan](/positioning/persons/z/zahavi/)** (2011). [Intersubjectivity](https://doi.org/10.4324/9780203816936.ch16). In Sebastian Luft and Søren Overgaard (eds.), *The Routledge Companion to Phenomenology*. New York: Routledge.

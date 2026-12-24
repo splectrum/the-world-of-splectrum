@@ -2,7 +2,7 @@
 layout: default
 title: "Power, critique, and the radical traditions"
 description: "Who has power, and what do the usual questions leave out? Dahl and Foucault, Marx, critical theory, feminism, critics of empire, and the anarchists."
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Political philosophy](/positioning/subjects/p/political-philosophy/) > Power, critique, and the radical traditions
@@ -59,7 +59,7 @@ Is there something that makes a question political?
 
 **Friend and enemy.** For [Carl Schmitt](#schmitt-1927) (1927) this is the distinction on which politics rests. The enemy need not be bad, and one need not hate him. But one must be ready to fight him. Must it be so? [Chantal Mouffe](#mouffe-2000) (2000) keeps the conflict, but wants to make enemies into opponents. How, is told under [the one and the many](/positioning/subjects/p/political-philosophy/the-one-and-the-many/).
 
-**To act and speak among equals.** This is politics for Arendt ([1958](#arendt-1958)). Bread and housing belong for her to another sphere. Habermas objects that then just those are left out who must first worry about bread.
+**To act and speak among equals.** This is politics for Arendt ([1958](#arendt-1958)). Bread and housing belong for her to another sphere. [Jürgen Habermas](/positioning/persons/h/habermas/) objects that no modern society can have a politics freed from social policy ([1977](#habermas-1977)).
 
 **Those who do not count.** The common people of Rome leave the city, and a patrician comes to talk to them. He tells them the fable of the stomach and the limbs, so that they learn their place. But whoever explains something to others takes it that they understand. So he has already treated them as equals. Politics happens for [Jacques Rancière](/positioning/persons/r/ranciere/) ([1995](#ranciere-1995)) where those who do not count show in this way that they do.
 
@@ -75,6 +75,7 @@ Is there something that makes a question political?
 - <span id="fanon-1961"></span>**[Fanon, Frantz](https://en.wikipedia.org/wiki/Frantz_Fanon)** (1961). *Les Damnés de la terre*. Paris: Maspero. English: *The Wretched of the Earth*.
 - <span id="foucault-1975"></span>**[Foucault, Michel](/positioning/persons/f/foucault/)** (1975). *Surveiller et punir: Naissance de la prison*. Paris: Gallimard. English: [*Discipline and Punish: The Birth of the Prison*](https://archive.org/details/disciplinepunish0000fouc_j5k6), tr. Alan Sheridan. New York: Pantheon, 1977.
 - <span id="fraser-1989"></span>**[Fraser, Nancy](https://en.wikipedia.org/wiki/Nancy_Fraser)** (1989). [*Unruly Practices: Power, Discourse and Gender in Contemporary Social Theory*](https://archive.org/details/unrulypracticesp0000fras). Minneapolis: University of Minnesota Press. The essay on Foucault, "Foucault on modern power: empirical insights and normative confusions", first appeared in *Praxis International* in 1981.
+- <span id="habermas-1977"></span>**[Habermas, Jürgen](/positioning/persons/h/habermas/)** (1977). Hannah Arendt's communications concept of power. Reprinted in Lewis P. Hinchman and Sandra K. Hinchman (eds), *Hannah Arendt: Critical Essays*. Albany: SUNY Press, 1994.
 - <span id="honneth-1992"></span>**Honneth, Axel** (1992). *Kampf um Anerkennung*. Frankfurt: Suhrkamp. English: *The Struggle for Recognition*. Cambridge, Mass.: MIT Press, 1995.
 - <span id="horkheimer-1944"></span>**[Horkheimer, Max](https://en.wikipedia.org/wiki/Max_Horkheimer)** and [Theodor W. Adorno](https://en.wikipedia.org/wiki/Theodor_W._Adorno) (1944). *Philosophische Fragmente*, circulated 1944; published as *Dialektik der Aufklärung: Philosophische Fragmente*. Amsterdam: Querido, 1947. English: *Dialectic of Enlightenment*.
 - <span id="kohn-2023"></span>**Kohn, Margaret and Kavita Reddy** (2023). [Colonialism](https://plato.stanford.edu/entries/colonialism/). *Stanford Encyclopedia of Philosophy*.

@@ -1,59 +1,80 @@
 ---
 layout: default
-lastmod: 2026-12-20
+lastmod: 2026-12-24
 title: "Peter Godfrey-Smith (1965–)"
-description: "Australian philosopher of biology: Darwinian populations, reproducers rather than replicators, the environmental complexity thesis, and the octopus mind."
-summary: 'A philosopher of biology and mind. *Darwinian Populations and Natural Selection* (2009) makes evolution by natural selection a matter of degree and puts reproducers in place of replicators; *Other Minds* (2016) reads the octopus as an independent evolution of mind.'
+description: "Peter Godfrey-Smith: Darwinian populations, reproducers, minds and environments, the octopus, how experience arose, and signals."
+summary: 'Peter Godfrey-Smith is the Australian philosopher of biology who studies evolution and the origins of minds. Things can evolve by natural selection to a greater or lesser degree, he argues (*Darwinian populations*), and need no exact copying to do so. Minds, he holds, serve living things in coping with complex surroundings. In the octopus he finds a mind that arose apart from ours, and felt experience, he argues, came gradually. Talk of a genetic code, on his account, helps to explain how genes specify proteins, and probably little else.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Godfrey-Smith
 
 # Peter Godfrey-Smith (1965–)
 
-[Peter Godfrey-Smith](https://en.wikipedia.org/wiki/Peter_Godfrey-Smith), the philosopher of [*Darwinian Populations and Natural Selection*](#godfrey-smith-2009) (2009) and [*Other Minds*](#godfrey-smith-2016) (2016), was born in Sydney in 1965. He took his first degree at the University of Sydney and a PhD at the University of California, San Diego, in 1991, under [Philip Kitcher](/positioning/persons/k/kitcher/), with a dissertation on teleonomy and the philosophy of mind. He taught at Stanford from 1991 to 2003, then divided his time between the Australian National University and Harvard before becoming professor of philosophy at Harvard in 2006. In 2011 he moved to the Graduate Center of the City University of New York as Distinguished Professor, and since 2015 he has been professor of history and philosophy of science at the University of Sydney. *Darwinian Populations and Natural Selection* won the Lakatos Award in 2010, and he was elected to the American Philosophical Society in 2022. He is also the author of [*Theory and Reality: An Introduction to the Philosophy of Science*](#godfrey-smith-2003) (2003) and [*Philosophy of Biology*](#godfrey-smith-2014b) (2014).
+{% include person-summary.html %}
+
+[Godfrey-Smith](https://en.wikipedia.org/wiki/Peter_Godfrey-Smith) was born in 1965 and grew up in Sydney. He studied at the University of Sydney and took his doctorate in San Diego in 1991 under [Philip Kitcher](/positioning/persons/k/kitcher/). He taught at Stanford, the Australian National University, Harvard and the City University of New York, and is now at Sydney.
 
 ---
 
-## Key concepts
+## Evolution
 
-**The environmental complexity thesis.** His first book, [*Complexity and the Function of Mind in Nature*](#godfrey-smith-1996) (1996), proposed a single functional account of cognition: the function of cognition is to enable the agent to deal with environmental complexity. Mind is explained from outside in, by the structure of the environment an organism has to cope with, and the thesis places the philosophy of mind inside the general pattern of externalist explanation in biology, where features of organisms are accounted for by features of the world they live in. It set the direction the later work on animal minds would follow.
+**Lewontin's recipe** is the list of three conditions that [Richard Lewontin](/positioning/persons/l/lewontin/) gave for evolution by natural selection: variation, heredity and differences in fitness. It is neither enough nor always needed, Godfrey-Smith argued: some cases meet the conditions and do not evolve, and some evolve without meeting them ([2007](#godfrey-smith-2007)).
 
-**Darwinian populations.** [*Darwinian Populations and Natural Selection*](#godfrey-smith-2009) (2009) begins from the classical recipe for evolution by natural selection, [Lewontin](#lewontin-1970)'s three conditions of variation, heredity and differential fitness, and argues that the recipe is necessary but not sufficient, and that treating it as a definition hides how much the dynamics change as its ingredients vary. In its place he offers a population and a space. A Darwinian population is a collection of things that can undergo evolution by natural selection; a Darwinian individual is a member of one. Populations are located along parameters, the three most important being **H**, the fidelity of heredity, **C**, the continuity or smoothness of the fitness landscape, and **S**, the degree to which differences in reproductive success depend on an individual's intrinsic character rather than its circumstances. Paradigm Darwinian populations occupy the high corner on all three. Move toward low H and heredity collapses into error catastrophe; toward low C and the landscape becomes too rugged for adaptation to climb; toward low S and what looks like selection is drift by another name. The framework replaces the question of whether something is a Darwinian population with the question of how paradigmatic a one it is, and handles the major transitions, the levels-of-selection debate and the limits of selfish-gene and memetic thinking as movements within one space. The recipe is examined in ["Conditions for Evolution by Natural Selection"](#godfrey-smith-2007) (2007).
+**Darwinian populations** are collections of things that can evolve by natural selection. They are so by degrees, from *paradigm* cases to *marginal* ones. It matters, for example, how faithfully the young take after their parents, and how far success depends on what an individual is like rather than on luck ([2009](#godfrey-smith-2009)).
 
-**Reproducers, not replicators.** The book's second argument is against the replicator as the unit of evolutionary theory. He built the framework against the replicator picture of [Dawkins](#dawkins-1976) and [Hull](#hull-1980). Genes, he argues, are not the stable copying units the gene's-eye view requires: crossing-over does not respect their boundaries, and they are late-comers, products of measures cells evolved to suppress conflict within the chromosome. What evolution needs is not replication but reproduction, and reproduction comes in kinds. **Simple reproducers** make more of themselves with their own machinery, given energy and materials, as a bacterial cell does. **Collective reproducers** are made of parts that can themselves reproduce, largely on their own resources: organisms like us, colonies, herds, lichens. **Scaffolded reproducers** depend entirely on external machinery, as viruses depend on cells. The taxonomy lets the theory say which entities are Darwinian individuals in their own right and which reproduce only by courtesy of something else, and the scaffolded category is the one he applies to cultural evolution.
+**Reproducers, not replicators.** *Replicators* are things of which copies are made. Selection needs no copying, he argues, only offspring that resemble their parents. Genes, on his account, are "late-comers" in evolution, products of the measures by which cells keep down conflict ([2009](#godfrey-smith-2009); [Massimo Pigliucci](#pigliucci-2009)).
 
-**Culture as marginal.** Where memetics and universal Darwinism see culture as a second Darwinian realm, Godfrey-Smith places it at the margins of the space. Two features push it there: asymmetric power relations among people, which make reproductive success depend on position rather than intrinsic character and so lower S; and the deliberate manipulation of what is transmitted, which lowers H. His conclusion is stated plainly: Darwinism is not likely to unify and transform the social sciences. This is a placement, not a denial that cultural change can be modelled populationally: in the same space he uses for everything else, it says how much of the Darwinian apparatus the cultural case can carry. The dual-inheritance theorists he engages have taken the same placement as a reason to keep modelling.
+**Three kinds of reproducer.** A *simple* reproducer, like a bacterium, reproduces with its own machinery. A *collective* one is made of parts that reproduce themselves. A *scaffolded* one, like a virus, is reproduced by something else ([2009](#godfrey-smith-2009); [John Wilkins and Pierrick Bourrat](#wilkins-2022)).
 
-**The other evolution of mind.** [*Other Minds*](#godfrey-smith-2016) (2016) turns to the cephalopods, whose complex nervous systems evolved independently of the vertebrate line from a common ancestor that was little more than a worm. The octopus, with more neurons in its arms than in its brain, is a distributed form of mind built on embodied engagement rather than central control, and Godfrey-Smith reads it as the nearest thing to meeting an intelligent alien. [*Metazoa*](#godfrey-smith-2020) (2020) widens the argument to animal life as a whole, treating subjective experience as something that arose gradually in bodies that sense and act, rather than as a threshold crossed once, and [*Living on Earth*](#godfrey-smith-2024) (2024) extends it to life's remaking of the planet it evolved on.
+**Culture** is for him a marginal case in the main. "Darwinism is not likely to unify and transform the social sciences" ([2009](#godfrey-smith-2009)). Two of his reasons are these. Where people combine and rework what they learn from many sources, inheritance fades. And where power is unequal, success depends on position. He grants that some changes in culture are Darwinian.
 
-**Signals and genetic coding.** In 2000 he argued that the concept of genetic coding "makes a real contribution to solving a specific problem in cell biology", while attempts to make it do theoretical work elsewhere in biology "are probably mistaken" (["On the Theoretical Role of 'Genetic Coding'"](#godfrey-smith-2000b)); in [comments](#godfrey-smith-2000a) on [Maynard Smith](#maynard-smith-2000)'s paper on information in biology the same year he raised the worry, as the [*Stanford Encyclopedia*](#artiga-2024) puts it, that "any relationship might look arbitrary if there are enough causal links". In his [2011 review](#godfrey-smith-2011) of [Skyrms](#skyrms-2010)'s *Signals* he gave the work on signalling "dual origins: Shannon (1948) and Lewis (1969)", noted that Lewis's model "presupposes rational agents who have thoughts with intentional properties", counted [Dretske](#dretske-1981) and [Millikan](#millikan-1984) a "second generation", found that Skyrms's measure of content "does not fit well with what receivers get from senders", set the probabilities after the signal beside it, and concluded: "There is probably no need to choose one view". With [Nicholas Shea and Rosa Cao](#shea-2018) (2018) he defined two contents, informational and functional. He later read the genome as "a cell-level memory with no sender" (["Sender-Receiver Systems within and between Organisms"](#godfrey-smith-2014), 2014), and the [*Stanford Encyclopedia*](#artiga-2024) reports him warning in that paper of a tendency to force a sender–receiver reading onto any interaction that seems to involve information.
+**Adaptationism** he splits into three claims: that selection is the strongest cause, that design is biology's great question and selection the answer, and that one should look for design first ([2001](#godfrey-smith-2001)).
+
+---
+
+## Minds
+
+**The environmental complexity thesis** says that the function of cognition is to enable a living thing to deal with a complex environment ([1996](#godfrey-smith-1996)).
+
+**The octopus.** Octopuses and their relatives came to have minds separately from us, he argues. Theirs is also built differently: most of an octopus's nerve cells are in its arms ([*Other Minds*](#godfrey-smith-2016), 2016).
+
+**Experience came gradually.** If felt experience is a matter of physical processes, it arose by degrees, he thinks, together with sensing and acting ([2020b](#godfrey-smith-2020b); [*Metazoa*](#godfrey-smith-2020), 2020).
+
+---
+
+## Information and signals
+
+**Genetic coding.** To speak of a code helps with one question in the cell, how genes specify proteins. Elsewhere in biology such talk is, he argues, probably mistaken ([2000b](#godfrey-smith-2000b)). [John Maynard Smith](/positioning/persons/m/maynard-smith/) found the link between gene and effect as arbitrary as that between word and meaning. Any link may look arbitrary if enough causes lie in between, objects Godfrey-Smith ([2000a](#godfrey-smith-2000a), as [Artiga](#artiga-2024) reports it).
+
+**Sender and receiver.** A signal is made by a sender and acted on by a receiver. He describes such pairs between organisms and within them, and warns against finding them in every interaction. The genome he reads as a memory of the cell, but one without a sender ([2014](#godfrey-smith-2014); [Marc Artiga](#artiga-2024)).
+
+**Two contents of a signal.** With Nicholas Shea and Rosa Cao he keeps apart what a signal tells about how things are (*informational content*) and what has kept the signal in use (*functional content*) ([2018](#shea-2018)). More is told under [signals and codes](/positioning/subjects/l/language/information/signals-and-codes/).
+
+---
+
+## Criticism
+
+**Selection does not need reproduction.** Things can also be selected by lasting longer or growing bigger without producing offspring, argue [Ford Doolittle](/positioning/persons/d/doolittle/), Frédéric Bouchard and others ([Wilkins and Bourrat](#wilkins-2022)).
 
 ---
 
 ## References
 
 - <span id="artiga-2024"></span>**Artiga, Marc** (2024). [Biological information](https://plato.stanford.edu/entries/information-biological/). *Stanford Encyclopedia of Philosophy* (first published 19 July 2024).
-- <span id="dawkins-1976"></span>**[Dawkins, Richard](/positioning/persons/d/dawkins/)** (1976). *The Selfish Gene*. Oxford: Oxford University Press.
-- <span id="dretske-1981"></span>**[Dretske, Fred I.](https://en.wikipedia.org/wiki/Fred_Dretske)** (1981). [*Knowledge and the Flow of Information*](https://archive.org/details/knowledgeflowofi0000dret). Cambridge, MA: MIT Press.
 - <span id="godfrey-smith-1996"></span>**Godfrey-Smith, Peter** (1996). [*Complexity and the Function of Mind in Nature*](https://doi.org/10.1017/CBO9781139172714). Cambridge: Cambridge University Press.
 - <span id="godfrey-smith-2000a"></span>**Godfrey-Smith, Peter** (2000a). [Information, arbitrariness, and selection: comments on Maynard Smith](https://doi.org/10.1086/392770). *Philosophy of Science* 67(2): 202–207.
 - <span id="godfrey-smith-2000b"></span>**Godfrey-Smith, Peter** (2000b). [On the theoretical role of "genetic coding"](https://doi.org/10.1086/392760). *Philosophy of Science* 67(1): 26–44.
-- <span id="godfrey-smith-2003"></span>**Godfrey-Smith, Peter** (2003). [*Theory and Reality: An Introduction to the Philosophy of Science*](https://doi.org/10.7208/chicago/9780226300610.001.0001). Chicago: University of Chicago Press.
+- <span id="godfrey-smith-2001"></span>**Godfrey-Smith, Peter** (2001). [Three kinds of adaptationism](https://petergodfreysmith.com/PGS-Adapt3.pdf). In Steven Hecht Orzack and Elliott Sober (eds), *Adaptationism and Optimality*. Cambridge: Cambridge University Press.
 - <span id="godfrey-smith-2007"></span>**Godfrey-Smith, Peter** (2007). [Conditions for evolution by natural selection](https://doi.org/10.5840/jphil2007104103). *The Journal of Philosophy* 104(10): 489–516.
 - <span id="godfrey-smith-2009"></span>**Godfrey-Smith, Peter** (2009). [*Darwinian Populations and Natural Selection*](https://doi.org/10.1093/acprof:osobl/9780199552047.001.0001). Oxford: Oxford University Press.
-- <span id="godfrey-smith-2011"></span>**Godfrey-Smith, Peter** (2011). [Review of *Signals: Evolution, Learning, and Information*, by Brian Skyrms](https://doi.org/10.1093/mind/fzs002). *Mind* 120(480): 1288–1297.
 - <span id="godfrey-smith-2014"></span>**Godfrey-Smith, Peter** (2014). [Sender–receiver systems within and between organisms](https://doi.org/10.1086/677686). *Philosophy of Science* 81(5): 866–878.
-- <span id="godfrey-smith-2014b"></span>**Godfrey-Smith, Peter** (2014). *Philosophy of Biology*. Princeton: Princeton University Press.
 - <span id="godfrey-smith-2016"></span>**Godfrey-Smith, Peter** (2016). *Other Minds: The Octopus, the Sea, and the Deep Origins of Consciousness*. New York: Farrar, Straus and Giroux.
-- <span id="godfrey-smith-2020"></span>**Godfrey-Smith, Peter** (2020). *Metazoa: Animal Life and the Birth of the Mind*. New York: Farrar, Straus and Giroux.
-- <span id="godfrey-smith-2024"></span>**Godfrey-Smith, Peter** (2024). *Living on Earth: Forests, Corals, Consciousness, and the Making of the World*. New York: Farrar, Straus and Giroux.
-- <span id="hull-1980"></span>**[Hull, David L.](/positioning/persons/h/hull/)** (1980). [Individuality and selection](https://doi.org/10.1146/annurev.es.11.110180.001523). *Annual Review of Ecology and Systematics* 11: 311–332.
-- <span id="lewontin-1970"></span>**[Lewontin, Richard C.](/positioning/persons/l/lewontin/)** (1970). [The units of selection](https://doi.org/10.1146/annurev.es.01.110170.000245). *Annual Review of Ecology and Systematics* 1: 1–18.
-- <span id="maynard-smith-2000"></span>**[Maynard Smith, John](/positioning/persons/m/maynard-smith/)** (2000). [The concept of information in biology](https://doi.org/10.1086/392768). *Philosophy of Science* 67(2): 177–194.
-- <span id="millikan-1984"></span>**[Millikan, Ruth Garrett](https://en.wikipedia.org/wiki/Ruth_Millikan)** (1984). [*Language, Thought, and Other Biological Categories: New Foundations for Realism*](https://doi.org/10.7551/mitpress/4124.001.0001). Cambridge, MA: MIT Press.
+- <span id="godfrey-smith-2020"></span>**Godfrey-Smith, Peter** (2020a). *Metazoa: Animal Life and the Birth of the Mind*. New York: Farrar, Straus and Giroux.
+- <span id="godfrey-smith-2020b"></span>**Godfrey-Smith, Peter** (2020b). [Gradualism and the evolution of experience](https://doi.org/10.5840/philtopics202048110). *Philosophical Topics* 48(1): 201–220 ([preprint](https://petergodfreysmith.com/wp-content/uploads/2021/09/Gradualism-Exp-for-Topics-PGS-2021-N3.pdf)).
+- <span id="pigliucci-2009"></span>**[Pigliucci, Massimo](https://en.wikipedia.org/wiki/Massimo_Pigliucci)** (2009). [Review of *Darwinian Populations and Natural Selection*](https://ndpr.nd.edu/reviews/darwinian-populations-and-natural-selection/). *Notre Dame Philosophical Reviews*, 15 August 2009.
 - <span id="shea-2018"></span>**[Shea, Nicholas](https://en.wikipedia.org/wiki/Nicholas_Shea)**, Peter Godfrey-Smith and Rosa Cao (2018). [Content in simple signalling systems](https://doi.org/10.1093/bjps/axw036). *British Journal for the Philosophy of Science* 69(4): 1009–1035.
-- <span id="skyrms-2010"></span>**[Skyrms, Brian](https://en.wikipedia.org/wiki/Brian_Skyrms)** (2010). [*Signals: Evolution, Learning, and Information*](https://doi.org/10.1093/acprof:oso/9780199580828.001.0001). Oxford: Oxford University Press.
+- <span id="wilkins-2022"></span>**Wilkins, John S.** and Pierrick Bourrat (2022). [Replication and reproduction](https://plato.stanford.edu/entries/replication/). *Stanford Encyclopedia of Philosophy* (first published 5 December 2001; substantive revision 27 October 2022).
 
 ---
 
-See also: [Evolution](/positioning/subjects/e/evolution/) · [The criterion](/positioning/subjects/e/evolution/the-criterion/) · [Darwinism](/positioning/subjects/d/darwinism/) · [Cultural extensions of Darwinism](/positioning/subjects/d/darwinism/cultural-extensions/)
+See also: [Evolution](/positioning/subjects/e/evolution/) · [Signals and codes](/positioning/subjects/l/language/information/signals-and-codes/)

@@ -46,7 +46,7 @@ summary: 'W. D. Hamilton was the English biologist who asked how animals can com
 
 ## Criticism
 
-**Inclusive fitness is not needed**, objected [Martin Nowak, Corina Tarnita and Edward Wilson](#nowak-2010) (2010): ordinary natural selection explains the social insects more simply and better, and the theory has its limits. [Patrick Abbot and 136 others](#abbot-2011) (2011) defended it. The dispute is told under [Wilson](/positioning/persons/w/wilson/).
+**Inclusive fitness is not needed**, objected [Martin Nowak, Corina Tarnita and Edward Wilson](#nowak-2010) (2010): ordinary natural selection explains the social insects more simply and better, and the theory has its limits. [Patrick Abbot and 136 others](#abbot-2011) (2011) defended it. The dispute is told under [D. S. Wilson](/positioning/persons/w/wilson-ds/).
 
 ---
 

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-10-05
+lastmod: 2026-12-24
 title: "Lamarck and the Inheritance of Acquired Characters"
 description: "Lamarck and the inheritance of acquired characters: Weismann's barrier, the neo-Lamarckians, Lysenko, epigenetics, and the word Lamarckian beyond biology."
 ---
@@ -13,7 +13,7 @@ When a field that uses "evolution" in the descent sense finds that what it passe
 
 ## Lamarck's theory and the name
 
-[Jean-Baptiste Lamarck](#lamarck-1809)'s *Philosophie zoologique* (1809) made the inheritance of acquired characters the engine of the transformation of species: changed circumstances change needs, needs change habits, habits strengthen or weaken organs, and what is gained or lost is preserved in the offspring. The idea was not his. It had been assumed for some two thousand years before him, and what attached his name to it was the use he made of it. The earliest known use of the noun "evolution" for species in English, in [Lyell](#lyell-1830)'s *Principles of Geology* (1832), is a hostile summary of Lamarck (see [The word](/positioning/subjects/e/evolution/the-word/)).
+[Jean-Baptiste Lamarck](#lamarck-1809)'s *Philosophie zoologique* (1809) held that species are transformed by a tendency to build more complex bodies and, turning them aside from it, by the inheritance of acquired characters: changed circumstances change needs, needs change habits, habits strengthen or weaken organs, and what is gained or lost is preserved in the offspring. The inheritance of acquired characters was not his idea. It had been assumed for some two thousand years before him, and what attached his name to it was the use he made of it. The earliest known use of the noun "evolution" for species in English, in [Lyell](#lyell-1830)'s *Principles of Geology* (1832), is a hostile summary of Lamarck (see [The word](/positioning/subjects/e/evolution/the-word/)).
 
 ## Darwin's own use
 

@@ -1,60 +1,76 @@
 ---
 layout: default
-lastmod: 2026-07-03
+lastmod: 2026-12-24
 title: "Ezequiel Di Paolo (1970–)"
-description: "Ezequiel Di Paolo's enactive approach to mind and life: adaptivity added to autopoiesis, and participatory sense-making, developed with Hanne De Jaegher."
-summary: 'An Argentine cognitive scientist and philosopher, one of the leading developers of the enactive approach to mind and life. Known for adding adaptivity to autopoiesis, for participatory sense-making (with Hanne De Jaegher), and for the linguistic body of *Linguistic Bodies* (2018).'
+description: "Ezequiel Di Paolo: the enactive view of mind, adaptivity and sense-making, agency, participatory sense-making, linguistic bodies and habits."
+summary: 'Ezequiel Di Paolo is the Argentine-born researcher who works on the *enactive* view, on which mind arises in what a living being does. He follows it from simple life to language. To keep itself alive is not enough for a being to have things matter to it, he argues: it must also notice when it is getting worse off, and act (*adaptivity*). With Hanne De Jaegher he described how meaning can arise between people as they deal with one another (*participatory sense-making*). Critics object that it has not been shown why the study of single minds should fall short.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Di Paolo
 
 # Ezequiel Di Paolo (1970–)
 
-[Ezequiel Di Paolo](https://en.wikipedia.org/wiki/Ezequiel_Di_Paolo), one of the leading developers of the [enactive approach](/positioning/subjects/e/enactivism/) to cognition, is an Argentine cognitive scientist and philosopher. (His birth year is usually given as 1970 and his birthplace as Buenos Aires, though he does not record either in his own curriculum vitae.) He came to the study of mind from the physical sciences — studies in physics and mathematics at the University of Buenos Aires, then a master's in nuclear engineering at the Instituto Balseiro — before a doctorate at the University of Sussex (1999) in the evolutionary-and-adaptive-systems tradition, on the dynamics of social coordination. Sussex, with its evolutionary-robotics and artificial-life group, was where his approach formed: cognition modelled as a brain–body–environment coupled dynamical system rather than as computation over representations. He taught there for a decade and remains a visiting professor, and since 2010 has been an Ikerbasque Research Professor at the IAS-Research Centre for Life, Mind and Society at the University of the Basque Country, in San Sebastián.
+{% include person-summary.html %}
+
+[Di Paolo](https://en.wikipedia.org/wiki/Ezequiel_Di_Paolo) was born in 1970 in Buenos Aires. He studied physics and nuclear engineering in Argentina and took a doctorate in artificial intelligence at the University of Sussex. He taught at Sussex from 2000 to 2009. Since 2010 he has been a research professor of Ikerbasque, the Basque science foundation, in San Sebastián.
 
 ---
 
-## The enactive approach
+## Life and mind
 
-The enactive approach was founded in [*The Embodied Mind*](#varela-1991) (1991) by [Francisco Varela](#varela-1991), [Evan Thompson](#varela-1991), and [Eleanor Rosch](#varela-1991), building on the earlier theory of [autopoiesis](/positioning/subjects/a/autopoiesis/) developed by [Maturana](/positioning/persons/m/maturana/) and Varela. Its core thesis is anti-representational: cognition is not the mirroring of an external world by an inner model but the *enactment* of a world by an agent through its history of activity — the *sense-making* of a living being coupled to its surroundings. Di Paolo belongs to the generation that took this founding and built it out, and he is identified specifically with its *autopoietic*, life–mind-continuity strand, alongside Thompson — as distinct from the *sensorimotor* enactivism of O'Regan and Noë and the *radical* enactivism of Hutto and Myin, which rejects mental content more aggressively. He co-edited [*Enaction: Toward a New Paradigm for Cognitive Science*](#stewart-2010) (2010), the field-defining collection, including "Horizons for the Enactive Mind". His own work is best read as three extensions of the founding idea: down into the conditions of life, across into the social, and up into language.
+Di Paolo works within [enactivism](/positioning/subjects/e/enactivism/), the view that the mind is not a picture of the world inside the head, but arises as a living being acts in its world.
 
----
+**Adaptivity** is the ability of a living being to notice that it is nearing its limits, and to act on this ([2005](#di-paolo-2005)). That it keeps producing itself (*autopoiesis*) is not enough, Di Paolo argued, for that is all or nothing: organisms "live as long as they don't die". Only with adaptivity can one speak of stress, fatigue or illness.
 
-## Key concepts
+**Sense-making** is the way a living being finds meaning in its surroundings, because it can fare well or badly. The idea is [Varela](/positioning/persons/v/varela/)'s. Di Paolo holds that it needs both self-production and adaptivity ([2005](#di-paolo-2005)).
 
-**Autonomy and sense-making.** Di Paolo takes from Varela the idea of *autonomy* as operational closure, a network of processes that depend on each other, and adds that the network is *precarious*: it must keep producing itself or disintegrate. That precariousness is doing real work: it is what gives the system an intrinsic either/or stake, a perspective from which things in the world come to *matter*. *Sense-making* is the establishing of that natural perspective — the way encounters become meaningful for the organism, relative to the norm set by its own continued self-production. Cognition, on this account, is the agent's regulation of its coupling with the environment according to its own viability.
+**Agency.** An agent is a being that regulates its dealings with the world for its own sake ([2005](#di-paolo-2005)).
 
-**Adaptivity.** His central theoretical addition, set out in ["Autopoiesis, Adaptivity, Teleology, Agency"](#di-paolo-2005) (2005). Autopoiesis alone, he argued, cannot ground sense-making, because it admits no degrees: a system is producing itself or it is not, and "organisms live as long as they don't die." A bare either/or cannot generate the graded valence — better and worse, attraction and repulsion — that meaning requires; on conservation alone, balancing on a cliff edge and falling off it are equally "alive" until the ground is reached. What is missing is *adaptivity*: the capacity of a system to monitor and regulate itself *with respect to the boundaries of its own viability*, to register that it is approaching the edge and act to recede from it, rather than merely persisting until it fails. Adaptivity is graded, and it is what makes stress, fatigue, dysfunction, and recovery intelligible — all of them states of a system that is still alive. Sense-making, on his thesis, needs both: autopoiesis for the self-distinct centre with a stake, adaptivity for the graded appreciation of how things stand relative to it. He pairs this with a distinction between mere *behaviour* — passively undergoing a coupling — and *agency*, the active regulation of coupling for the sake of one's own continued viability.
+**Precariousness** means that the processes which make up a living thing would stop if they did not keep one another going ([De Jaegher and Di Paolo](#de-jaegher-2007), 2007).
 
-**Participatory sense-making.** His most influential contribution, developed with [Hanne De Jaegher](#de-jaegher-2007) (["Participatory Sense-Making,"](#de-jaegher-2007) 2007). Social understanding, on this account, is not primarily a matter of what goes on inside an individual head — not the inferring of hidden mental states (theory-theory) nor the offline modelling of the other by running one's own mind (simulation theory). Meaning is *generated and transformed in the interaction itself*: in the real-time coordination of two or more embodied, autonomous agents. The decisive move is that the interaction process can take on *its own autonomy* — an emergent, operationally closed organisation in the domain of relational dynamics, not reducible to either participant. Their image, after Goffman, is of a conversation as a little social system with a life of its own; their canonical illustration is two people who, trying to pass in a narrow corridor, keep mirroring each other's sidesteps — the interaction sustaining itself *against* each one's intention to stop. The constitutive constraint is that this interactional autonomy must not *destroy* the agents' own autonomy, or the other collapses into a mere object and the encounter stops being social; the interaction can enlarge or shrink the scope of an agent's sense-making without abolishing it. This is engagement between agents as the *coordination* of sense-making rather than the *transmission* of content: the interaction can open up sense-making that was not available to either party on their own.
+**Habits.** Staying alive does not explain all adaptation, Di Paolo objects to [Ross Ashby](/positioning/persons/a/ashby/). Living beings, he suggests, also keep up a way of life. Someone who wears coloured glasses for some days comes to see normally again, though nothing threatens their life ([2003](#di-paolo-2003)).
 
-**Linguistic bodies.** With [Elena Cuffari and De Jaegher](#di-paolo-2018), in [*Linguistic Bodies*](#di-paolo-2018) (2018), Di Paolo carried the enactive account up into language — a fully embodied and fully social treatment that posits no mental representations. Language is not an add-on to cognition but "a new way of being embodied"; a person is a *linguistic body* among other linguistic bodies. The book argues a *continuity thesis* — from biological organisation, through sensorimotor engagement, through participatory sense-making, to linguistic agency, as a graded progression rather than a leap — and pursues it by an explicitly dialectical method, building each form of agency out of the one before without reducing language away. It is openly a "scaling-up" project: a step-by-step bridge from basic minds to specifically human ones.
+**Purpose in machines.** A machine with feedback reaches a goal, but the goal is not its own. In this Di Paolo follows [Hans Jonas](/positioning/persons/j/jonas/) ([2003](#di-paolo-2003)).
 
-**Sensorimotor agency.** In [*Sensorimotor Life*](#di-paolo-2017) (2017, with [Buhrmann and Barandiaran](#di-paolo-2017)) he develops a non-representational theory of perception and action, reworking the sensorimotor-contingency theory of [O'Regan and Noë](#oregan-2001) in a world-involving, dynamical key, and recasting agency as organised networks of habits and sensorimotor schemes — building, among other things, on a dynamical reinterpretation of [Piaget](/positioning/persons/p/piaget/)'s equilibration.
+**Life–mind continuity** is the idea that life and mind have the same basic form. If it has not yet led from simple life to human thinking, [Tom Froese and Di Paolo](#froese-2009) argue (2009), that is mainly because one looked at single beings. Life with others must come in.
 
----
+**Sensorimotor agency.** With Thomas Buhrmann and Xabier Barandiaran he explains perceiving and acting without inner representations. An agent is here an organised network of *sensorimotor schemes*, practised ways of dealing with things ([*Sensorimotor Life*](#di-paolo-2017), 2017).
 
-## Lineage and influences
-
-The decisive inheritance is from Varela — autopoiesis and the enactive approach itself — with Maturana behind it as autopoiesis's co-author, and Evan Thompson alongside him as a fellow developer of the life–mind-continuity strand. The philosophical depth of the adaptivity account comes from [Hans Jonas](/positioning/persons/j/jonas/)'s philosophy of biology, and in particular his notion of *needful freedom* — the organism precarious and in need, yet free to act on that need — which is the dialectic Di Paolo formalises. From [Merleau-Ponty](/positioning/persons/m/merleau-ponty/) and [phenomenology](/positioning/subjects/p/phenomenology/) comes the emphasis on embodiment; from [von Uexküll](/positioning/persons/v/von-uexkull/), the Umwelt, the animal's own meaningful world. His method descends from the dynamical-systems tradition in cognitive science and the Sussex school of evolutionary robotics, where cognition is studied through minimal models of agents coupled to their worlds. And his closest and most sustained collaboration is with Hanne De Jaegher, co-author of participatory sense-making; [*Linguistic Bodies*](#di-paolo-2018) adds explicit debts to [Hegel](/positioning/persons/h/hegel/) and Simondon for its dialectical and individuative method.
+**Against the free-energy principle.** The principle, developed by [Karl Friston](/positioning/persons/f/friston/), assumes a system that settles into a steady state, argue Di Paolo, Evan Thompson and Randall Beer. But a living being changes even the rules by which it changes ([2022](#di-paolo-2022)).
 
 ---
 
-## Disputes and context
+## Between people
 
-The enactive approach is itself a standing challenge to the computational and representational theory of mind, and Di Paolo is among its active defenders — arguing, for instance, against the attempt to fold enactivism into the predictive-processing and free-energy framework, on the grounds that the two rest on incompatible foundations. Within enactivism he sits in the autopoietic strand, and the differences between it and the sensorimotor and radical strands are live.
+**Participatory sense-making** is, for De Jaegher and Di Paolo, the making of meaning between people, in their dealings with each other and not inside one head alone. These dealings can take on a life of their own: two people in a narrow corridor keep stepping to the same side, though both want to get past. Meaning can arise in them that neither would have reached alone, while each stays an agent ([De Jaegher and Di Paolo](#de-jaegher-2007), 2007).
 
-Two disputes bear directly on his own contributions. The first is the *scaling-up* objection — the charge that enactivism handles basic, sensorimotor cognition but cannot reach abstract thought and language without smuggling representation back in; [*Linguistic Bodies*](#di-paolo-2018) is his explicit answer, and it is a proposal under debate rather than a settled result, its dialectical method now itself contested. The second concerns the strong reading of participatory sense-making: the claim that social interaction can *constitute* social cognition, not merely enable or scaffold it. Pressed in ["Can social interaction constitute social cognition?"](#de-jaegher-2010) (2010, with [De Jaegher and Gallagher](#de-jaegher-2010); the paper of the interactive turn), this constitutive claim has drawn sustained criticism, to which the enactivists have replied that they never denied a role for individual mechanisms. The debate is open, and the influence of the idea — across social cognition, psychiatry, autism research, education, and beyond — has been large.
+**Interaction in social understanding.** Dealing with others, they argue, can be more than the setting in which we understand them. It can make understanding possible, or be part of it ([De Jaegher, Di Paolo and Gallagher](#de-jaegher-2010), 2010).
+
+**Linguistic bodies.** Language, on this account, is not something added on top of other abilities but a way of having a body, among others who have it too ([Di Paolo, Cuffari and De Jaegher](#di-paolo-2018), 2018).
+
+---
+
+## Criticism
+
+**Studying single minds has not been shown to fall short**, argued [Søren Overgaard and John Michael](#overgaard-2015) (2015), against those who put interaction first.
+
+**Some thinking needs representations.** To think about what is absent one needs something in the mind that stands for it (an *inner representation*), argued [Andy Clark and Josefa Toribio](#clark-1994) (1994). Critics therefore doubt that the enactive account reaches up to human thinking. More is told under [enactivism](/positioning/subjects/e/enactivism/).
 
 ---
 
 ## References
 
+- <span id="clark-1994"></span>**[Clark, Andy](/positioning/persons/c/clark-a/)** and Josefa Toribio (1994). [Doing without representing?](https://doi.org/10.1007/BF01063896) *Synthese* 101(3): 401–431.
 - <span id="de-jaegher-2007"></span>**De Jaegher, Hanne** and Ezequiel Di Paolo (2007). [Participatory sense-making: an enactive approach to social cognition](https://doi.org/10.1007/s11097-007-9076-9). *Phenomenology and the Cognitive Sciences* 6(4): 485–507.
 - <span id="de-jaegher-2010"></span>**De Jaegher, Hanne**, Ezequiel Di Paolo and [Shaun Gallagher](https://en.wikipedia.org/wiki/Shaun_Gallagher) (2010). [Can social interaction constitute social cognition?](https://doi.org/10.1016/j.tics.2010.06.009) *Trends in Cognitive Sciences* 14(10): 441–447.
+- <span id="di-paolo-2003"></span>**Di Paolo, Ezequiel A.** (2003). [Organismically-inspired robotics: homeostatic adaptation and teleology beyond the closed sensorimotor loop](https://users.sussex.ac.uk/~ezequiel/dp-erasmus.pdf). Author's copy.
 - <span id="di-paolo-2005"></span>**Di Paolo, Ezequiel A.** (2005). [Autopoiesis, adaptivity, teleology, agency](https://doi.org/10.1007/s11097-005-9002-y). *Phenomenology and the Cognitive Sciences* 4(4): 429–452.
 - <span id="di-paolo-2017"></span>**Di Paolo, Ezequiel A.**, Thomas Buhrmann and Xabier E. Barandiaran (2017). [*Sensorimotor Life: An Enactive Proposal*](https://doi.org/10.1093/acprof:oso/9780198786849.001.0001). Oxford: Oxford University Press.
 - <span id="di-paolo-2018"></span>**Di Paolo, Ezequiel A.**, Elena Clare Cuffari and Hanne De Jaegher (2018). [*Linguistic Bodies: The Continuity between Life and Language*](https://doi.org/10.7551/mitpress/11244.001.0001). Cambridge, MA: MIT Press.
-- <span id="oregan-2001"></span>**[O'Regan, J. Kevin](https://en.wikipedia.org/wiki/J._Kevin_O%27Regan)** and [Alva Noë](https://en.wikipedia.org/wiki/Alva_No%C3%AB) (2001). [A sensorimotor account of vision and visual consciousness](https://doi.org/10.1017/S0140525X01000115). *Behavioral and Brain Sciences* 24(5): 939–973.
-- <span id="stewart-2010"></span>**Stewart, John**, Olivier Gapenne and Ezequiel A. Di Paolo (eds) (2010). [*Enaction: Toward a New Paradigm for Cognitive Science*](https://doi.org/10.7551/mitpress/9780262014601.001.0001). Cambridge, MA: MIT Press.
-- <span id="varela-1991"></span>**[Varela, Francisco J.](/positioning/persons/v/varela/)**, [Evan Thompson](https://en.wikipedia.org/wiki/Evan_Thompson) and [Eleanor Rosch](https://en.wikipedia.org/wiki/Eleanor_Rosch) (1991). [*The Embodied Mind: Cognitive Science and Human Experience*](https://doi.org/10.7551/mitpress/6730.001.0001). Cambridge, MA: MIT Press.
+- <span id="di-paolo-2022"></span>**Di Paolo, Ezequiel A.**, [Evan Thompson](https://en.wikipedia.org/wiki/Evan_Thompson) and Randall Beer (2022). [Laying down a forking path: tensions between enaction and the free energy principle](https://doi.org/10.33735/phimisci.2022.9187). *Philosophy and the Mind Sciences* 3.
+- <span id="froese-2009"></span>**Froese, Tom** and Ezequiel A. Di Paolo (2009). [Sociality and the life–mind continuity thesis](https://doi.org/10.1007/s11097-009-9140-8). *Phenomenology and the Cognitive Sciences* 8(4): 439–463.
+- <span id="overgaard-2015"></span>**Overgaard, Søren** and John Michael (2015). [The interactive turn in social cognition research: a critique](https://doi.org/10.1080/09515089.2013.827109). *Philosophical Psychology* 28(2): 160–183.
+
+---
+
+See also: [Enactivism](/positioning/subjects/e/enactivism/) · [Varela](/positioning/persons/v/varela/)

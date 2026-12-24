@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-24
 title: "Behaviourism"
 description: "Behaviourism, psychology as the objective science of observable behaviour: Watson's founding, Skinner's radical behaviourism, and the cognitive revolution."
 index_name: "Behaviourism"
@@ -38,7 +38,7 @@ The movement began with [Watson](#watson-1913)'s 1913 manifesto ["Psychology as 
 
 **Skinner and radical behaviourism.** B.F. [Skinner](/positioning/persons/s/skinner/) became the central figure of the mature movement, and his position is importantly different from Watson's — a distinction at the heart of the field. Where Watson's methodological behaviourism set inner events outside science, Skinner's **radical behaviourism** did not deny that private events — thoughts, feelings, sensations — exist; it treated them as *themselves behaviour* (covert behaviour), to be analysed in the same terms as public behaviour, and rejected them only as *initiating causes*, on the grounds that explaining behaviour by an inner state leaves the cause of that state — in the environment and the organism's history — unexplained. His science of *operant conditioning* — behaviour shaped by its consequences, structured as a three-term contingency of stimulus, response, and reinforcement — is set out on his page. [*The Behavior of Organisms*](#skinner-1938) (1938) and [*About Behaviorism*](#skinner-1974) (1974) are the systematic science and the philosophical statement of radical behaviourism.
 
-**Logical behaviourism in philosophy — a distinct sense.** Separately from the psychological movement, a thesis sharing its name arose in philosophy: that statements about mental states can be analysed as statements about dispositions to behave. Gilbert [Ryle](#ryle-1949)'s [*The Concept of Mind*](#ryle-1949) (1949) is its best-known statement, though Ryle was analysing the *meaning* of mental concepts, not proposing a science, and resisted the label — his position is taken up on [his own page](/positioning/persons/r/ryle/) as a distinct philosophical sense rather than the movement's wing. A different, reductive version came from the Vienna Circle, where [Carnap](/positioning/persons/c/carnap/) and Hempel sought to translate mental sentences into physical-thing language. Three things share the word "behaviourism": a psychology, a thesis about the meaning of mental talk, and a programme of reductive translation.
+**Logical behaviourism in philosophy — a distinct sense.** Separately from the psychological movement, a thesis sharing its name arose in philosophy: that statements about mental states can be analysed as statements about dispositions to behave. Gilbert [Ryle](#ryle-1949)'s [*The Concept of Mind*](#ryle-1949) (1949) is usually read as its best-known statement, though [Julia Tanney](#tanney-2026) disputes the reading. Ryle was analysing the *meaning* of mental concepts and not proposing a science — his position is taken up on [his own page](/positioning/persons/r/ryle/) as a distinct philosophical sense rather than the movement's wing. A different, reductive version came from the Vienna Circle, where [Carnap](/positioning/persons/c/carnap/) and Hempel sought to translate mental sentences into physical-thing language. Three things share the word "behaviourism": a psychology, a thesis about the meaning of mental talk, and a programme of reductive translation.
 
 ---
 
@@ -78,6 +78,7 @@ As a complete theory of mind, behaviourism is rejected — it could not accommod
 - <span id="skinner-1957"></span>**[Skinner, B. F.](/positioning/persons/s/skinner/)** (1957). *Verbal Behavior*. New York: Appleton-Century-Crofts.
 - <span id="skinner-1971"></span>**[Skinner, B. F.](/positioning/persons/s/skinner/)** (1971). *Beyond Freedom and Dignity*. New York: Knopf.
 - <span id="skinner-1974"></span>**[Skinner, B. F.](/positioning/persons/s/skinner/)** (1974). *About Behaviorism*. New York: Knopf.
+- <span id="tanney-2026"></span>**Tanney, Julia** (2026). [Gilbert Ryle](https://plato.stanford.edu/entries/ryle/). *Stanford Encyclopedia of Philosophy*.
 - <span id="watson-1913"></span>**[Watson, John B.](/positioning/persons/w/watson/)** (1913). [Psychology as the behaviorist views it](https://doi.org/10.1037/h0074428). *Psychological Review* 20(2): 158–177.
 
 ---
