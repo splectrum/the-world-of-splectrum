@@ -42,7 +42,7 @@ Descartes wanted to doubt everything first. One cannot do this on purpose, says 
 
 **What proves itself.** "Truth *happens* to an idea," writes James. "It *becomes* true, is *made* true by events." It must lead one well, and it must fit with everything else one believes.
 
-**What answers a situation.** A sentence should fit as a key fits a lock, says Dewey ([1941](#dewey-1941)). He prefers to speak of *warranted assertibility*, of what one may rightly assert.
+**What answers a situation.** A solution should answer its problem as a key answers the conditions set by a lock, says Dewey ([1941](#dewey-1941)). He prefers to speak of *warranted assertibility*, of what one may rightly assert.
 
 All three ask what we are doing when we call something true ([John Capps](#capps-2023) compares them). [Bertrand Russell](/positioning/persons/r/russell/) ([1910](#russell-1910a)) objected: "when we say that a belief is true, the thought we wish to convey is not the same thought as when we say that the belief furthers our purposes" (as Capps quotes him). James had already answered an article by Russell of 1908. He had been misunderstood, he said: good consequences are not a sign by which one tells that a belief is true, but the reason why we call beliefs true at all ([1909](#james-1909b)).
 

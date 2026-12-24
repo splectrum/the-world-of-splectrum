@@ -72,6 +72,12 @@ What the reports agree on:
 - **Post of 2026-11-01**: Putnam "a realist again, if not a metaphysical one": he later called himself one, in a simple sense.
 - **Ring *Conceptual relativity***: "rational acceptability governs within a scheme" is a view Putnam gave up; it reads as if it lasted.
 - **Ring *Dialogism, pragmatism, deconstruction, cybernetics*** (twice) and **seed *Interrelational pluralism***: Bateson wrote "a difference which makes a difference", not "that makes"; the source is the lecture of 1970, which neither page lists.
+- **Ring *Dialogism, pragmatism, deconstruction, cybernetics***: Dewey "widens the aesthetic to all experience": he ties it to complete experience, and what merely drifts by is not aesthetic. The aesthetic as the quality of a *transaction* in *Art as Experience*: the passage found has *interaction* (already author point 12).
+- **Post of 2026-04-06**: pragmatism as "what works, goes, no strings attached" is too loose for Dewey, for whom a solution has to meet the requirements of a problem and stand up to test.
+- **Post of 2026-05-01**: Einstein "had dismissed" entanglement as "spooky action at a distance". The phrase (to Born, 1947) says what physics should be free of; he argued from entanglement that quantum mechanics is incomplete.
+- **Seed *Cognition***: "the Santiago theory of Maturana and Varela" is a later label (found only in Capra, 1996), and the sentence that living is a process of cognition is Maturana's alone (1970).
+- **Seed *Being as tension*** and **post of 2026-05-10**: "the cut that never closes" is a reading of Derrida, not his words.
+- **Post of 2026-11-04**: "I do not say the end", given as Derrida's, could not be checked (book closed); the thought is right.
 
 ## Lessons of batch 1 for the next batches
 

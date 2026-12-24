@@ -46,7 +46,7 @@ In the 1980s several went further. A theory of morality is of no use, or even do
 
 ## What does *wrong* say?
 
-Is something good because the gods love it, or do they love it because it is good? [Plato](/positioning/persons/p/plato/) lets Socrates ask this in the *Euthyphro*. If the first is so, they could have loved anything. If the second is so, it is good without them.
+Is something holy because the gods love it, or do they love it because it is holy? [Plato](/positioning/persons/p/plato/) lets Socrates ask this in the *Euthyphro*. Later the question was asked of what is good. If what is good is good because the gods love it, they could have loved anything. If they love it because it is good, it is good without them.
 
 **It names a fact.** "I know that he is a bachelor, but is he unmarried?" is a foolish question. "I know that it is pleasant, but is it good?" is not. So *good* cannot simply mean something that one finds in nature, concluded [G. E. Moore](#moore-1903) (1903). It is something of its own. But perhaps one has only not yet noticed that both are the same ([Michael Ridge](#ridge-2025) reports the dispute). For others it is a fact of nature after all. Some would study it as the sciences study theirs. When a wolf does not hunt with its pack, something is wrong with it. In this way a human being too can be good or bad as a human being, says Foot ([2001](#foot-2001)). But making war seems just as characteristic of us, one replies to her. What marks us, she answers, is that we can reason well about what to do, and such wars are not reasonable. The tradition of [natural law](#murphy-2025) from [Thomas Aquinas](/positioning/persons/a/aquinas/) on also begins from what a human being is.
 

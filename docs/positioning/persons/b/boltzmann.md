@@ -1,84 +1,87 @@
 ---
 layout: default
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 title: "Ludwig Boltzmann (1844–1906)"
-description: "Ludwig Boltzmann, physicist: why heat goes one way, entropy as a count of ways, the lottery drum, and why the world began so improbably."
-summary: 'An Austrian physicist of statistical mechanics who read the second law of thermodynamics as statistical, with entropy as S = k log W. Known for the Boltzmann equation, the H-theorem, his answers to the reversibility and recurrence objections, and the arrow of time.'
+description: "Ludwig Boltzmann, physicist: entropy as a count of arrangements, the H-theorem, the second law as a law of probability, and the arrow of time."
+summary: 'Ludwig Boltzmann was the Austrian physicist who explained heat by the motion of countless molecules, and with Maxwell and Gibbs founded *statistical mechanics*. *Entropy*, he argued, measures in how many ways the molecules can be arranged without a visible difference. Things mix and cool because there are vastly more mixed states than ordered ones. The second law of thermodynamics is therefore a law of probability and not of necessity. That leaves a question which is still open: why the world began in so improbable a state, and with it, what gives time its direction.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Boltzmann
 
 # Ludwig Boltzmann (1844–1906)
 
-[Ludwig Boltzmann](https://mathshistory.st-andrews.ac.uk/Biographies/Boltzmann/), the physicist who explained the second law of thermodynamics by counting, was born in Vienna in 1844. He studied there with Josef Stefan and with [Josef Loschmidt](/positioning/persons/l/loschmidt/), who became a lifelong friend. He held chairs in Graz, Vienna, Munich and Leipzig, in mathematics, in experimental and in theoretical physics. In his last years in Vienna he also took over [Ernst Mach](/positioning/persons/m/mach/)'s lectures on the philosophy of science. In 1884 he derived from theory the law that Stefan had found by experiment, of how much a hot body radiates. He died at Duino, near Trieste, in 1906.
+{% include person-summary.html %}
+
+[Boltzmann](https://mathshistory.st-andrews.ac.uk/Biographies/Boltzmann/) was born in Vienna in 1844. He studied there with Josef Stefan and with [Josef Loschmidt](/positioning/persons/l/loschmidt/), who became a lifelong friend. He held chairs in Graz, Vienna, Munich and Leipzig, and in his last years in Vienna he also took over [Ernst Mach](/positioning/persons/m/mach/)'s lectures on the philosophy of science. In 1884 he derived from theory the law, found by Stefan in experiments, of how much a hot body radiates (the *Stefan–Boltzmann law*). He died at Duino, near Trieste, in 1906.
 
 ---
 
-## One way only
+## Statistical mechanics
 
-Heat goes from the hot to the cold. Two gases mix. Neither ever undoes itself. This is the second law, and the quantity that measures it, entropy, never falls. Yet a gas is made of molecules, and molecules obey the laws of motion. Those laws have no preferred direction. How does the one come out of the other? Boltzmann worked on this for thirty years.
+**The kinetic theory of gases** explains heat by the motion of molecules. A gas is a very large number of them. Nobody can follow each, but one can ask how many have which speed, and derive from this how the gas behaves as a whole. [Josiah Willard Gibbs](/positioning/persons/g/gibbs/), who gave *statistical mechanics* its general form ([1902](#gibbs-1902)), named Rudolf Clausius, [James Clerk Maxwell](/positioning/persons/m/maxwell/) and Boltzmann as its founders. Boltzmann also considered a great number of like systems at once, which Gibbs made the basis of the theory as *ensembles*.
 
-**Collisions.** In [1872](#boltzmann-1872) he asked how many molecules of a gas have each speed, and how collisions change these numbers. He found a quantity, later called *H*, which collisions can only make smaller. It stops falling when the speeds are spread in the way that [Maxwell](/positioning/persons/m/maxwell/) had found for a gas in equilibrium. Turn the sign round, and one has something that behaves as entropy does. This, he wrote, "provides an analytical proof of the Second Law" (quoted by [Jos Uffink](#uffink-2024)).
+**The Maxwell–Boltzmann distribution.** In a gas in equilibrium the speeds of the molecules are spread in one definite way. Maxwell had found it in 1860. Boltzmann extended it to gases under outside forces such as gravity and to molecules of several atoms ([Uffink](#uffink-2024)). It follows that a column of gas in equilibrium is equally warm at every height, which he defended against Loschmidt.
 
-There was a step in it that he took for almost self-evident. He assumed that two molecules about to collide have nothing to do with each other.
+**The Boltzmann equation** ([1872](#boltzmann-1872)) is a *transport equation*: it describes how the numbers of molecules at each speed change through collisions, also in a gas that is not yet in equilibrium.
 
----
-
-## Entropy as a count
-
-**Seven molecules.** In a paper of [1877](#boltzmann-1877) he lets seven molecules share seven units of energy. In how many ways can they do it? If one of them has everything, there are seven ways, since it can be any of the seven. If each has one unit, there is only one way. But suppose that three have nothing, two have one unit, one has two, and one has three. Then there are 420 ways of saying which molecule has what. No other way of sharing has as many. All together there are 1,716.
-
-Each of the 1,716 is as likely as any other. He compares it with the lottery: 12345 is as likely to be drawn as any other five numbers. But the kind of sharing that can come about in 420 ways turns up far more often than the kind that can come about in one.
-
-So the gas goes from an improbable state to more probable ones, and ends in the most probable. That is the even heat we find in the end. Entropy measures how probable a state is, which is to say, in how many ways it can come about. The energy does not really come in units, he adds. They are there to make the counting possible. [Planck](/positioning/persons/p/planck/) later took up the method, and there the units stayed.
-
-On his tombstone stands *S = k* log *W*: entropy goes with the logarithm of the number of ways. He never wrote it down like that. The form is Planck's.
+**Atoms as pictures.** Boltzmann defended atoms against Mach and against *energeticists* such as [Wilhelm Ostwald](https://en.wikipedia.org/wiki/Wilhelm_Ostwald), who wanted to do physics with energy alone. No science does without hypotheses, he argued, and one should judge them by what they achieve ([Uffink](#uffink-2024)). Atoms were for him a picture of reality and not a dogma ([lectures on gases](#boltzmann-1896)). Jean Perrin's experiments on Brownian motion, which followed a theory of [Albert Einstein](/positioning/persons/e/einstein/), later settled the question in favour of atoms.
 
 ---
 
-## Probable, not certain
+## Entropy
 
-**What if everything ran back?** Loschmidt had objected that every motion can be turned round. Boltzmann took the case of a mixture. Turn round the velocity of every molecule at once, and it un-mixes. No law of motion forbids it. Boltzmann [granted this](#boltzmann-1877a). But the states from which gases mix are so much more numerous than those from which they un-mix that we shall never see it. The objection shows, he said, how closely the second law and probability belong together. In 1895 he wrote in [*Nature*](#boltzmann-1895) that the law is a theorem of probability. The probability of the other case "is not mathematically zero, only extremely small".
+**The second law.** Heat passes from the hot to the cold and gases mix, and neither ever undoes itself. This is the *second law of thermodynamics*. *Entropy* is the quantity in which the law is stated: in a system left to itself it never falls. Boltzmann asked how this follows from the motion of molecules.
 
-**How small?** Take two gases in a tenth of a litre. To see them un-mix one would have to wait longer than 10 to the power 10¹⁰ years. In his [lectures on gases](#boltzmann-1896) he helps the reader with a city. In so long a time there would also be many years in which by chance a fire broke out in every building of a large city on the same day. The insurers do not reckon with that.
+**The H-theorem** ([1872](#boltzmann-1872)). Collisions can only lower a certain quantity, later called *H*, until Maxwell's distribution is reached. With the sign reversed it behaves as entropy does. Boltzmann took this for a proof of the second law from mechanics.
 
-**The drum.** Then where does the direction come from? From the way things started, and from nothing else. Put white balls into a lottery drum, black ones underneath, and turn it. Everything that happens is mechanics. Still the balls only get more mixed, for they were in order when the turning began ([*Populäre Schriften*](#boltzmann-1905)).
+**Molecular chaos** (*Stosszahlansatz*). The proof assumes that molecules about to collide are independent of each other. This independence holds before a collision and not after it. So it is this assumption, and not the laws of motion, that makes the result run one way in time ([Uffink](#uffink-2024)). [Samuel Burbury](#burbury-1894) and George Bryan brought this out in 1894.
 
----
+**Entropy as a count** ([1877b](#boltzmann-1877)). The same visible state of a gas (*macrostate*) can come about through many different arrangements of its molecules (*microstates*). Entropy measures how many there are. If seven molecules share seven units of energy, there is only one way in which each has one unit, but 420 ways in which three have none, two have one, one has two and one has three. A gas moves towards equilibrium because by far the most arrangements belong to it. Entropy grows with the logarithm of the number of arrangements: *S = k* log *W*. The formula stands on Boltzmann's tombstone, but this form, and the constant *k*, now called *Boltzmann's constant*, come from [Max Planck](/positioning/persons/p/planck/) ([1901](#planck-1901)). What the count means is told under [what entropy is](/positioning/subjects/t/thermodynamics/what-entropy-is/).
 
-## Why was the start so improbable?
-
-One may assume that the world began so. Or one may think of something else, and here he credits an idea of his assistant, Dr Schuetz. The universe as a whole is at rest, everything mixed, for ever. But it is very large. Somewhere in it there will by chance be a region that is not at rest, and there we live. In the lectures he goes on. For the whole universe the two directions of time are alike, as in space there is no up and down. We call *down* the direction towards the middle of the Earth. In the same way, beings in such a region will call the less probable direction the past. He calls it a speculation.
-
-**What life lives on.** Living things do not struggle for matter, he said in a lecture of 1886, nor for energy. There is plenty of both. They struggle for the entropy that becomes available as energy passes from the hot Sun to the cold Earth ([*Populäre Schriften*](#boltzmann-1905), p. 40). Plants spread out their leaves to make use of it on its way.
-
-**Atoms.** He defended the atom against those who wanted to do without it. But for him it was a picture of reality, and he wanted no dogma about it, for or against ([lectures on gases](#boltzmann-1896), vol. I).
+**The second law as a law of probability.** It is not impossible for entropy to fall; the probability is "only extremely small" ([1895](#boltzmann-1895)). For two gases in a tenth of a litre to separate again by chance, one would have to wait a time beyond all imagining ([lectures on gases](#boltzmann-1896), 1896–98).
 
 ---
 
-## Critics
+## The direction of time
 
-**Samuel Burbury** ([1894](#burbury-1894)) found the place where the proof of 1872 stops. It assumes that molecules meet at random. If one turns the motion round, they do not, and so the proof is not wrong but no longer applies. So the assumption itself brings in the direction, Uffink adds, and it does not come from the laws of motion.
+**The reversibility objection.** The laws of motion hold equally in both directions of time. If all the velocities in a mixed gas were reversed, it would separate again. How then can entropy always rise, asked [Loschmidt](#loschmidt-1876) (1876)? Boltzmann replied that such states exist, but are extremely few compared with those that lead to mixing ([1877a](#boltzmann-1877a)).
 
-**Uffink** does not find the answer to Loschmidt good enough. A state and its reverse should be equally probable. If I may leave out the one because it is so improbable, then the other goes too.
+**The recurrence objection.** A closed mechanical system must at some time come back near to where it started, by the *recurrence theorem* of [Henri Poincaré](/positioning/persons/p/poincare/). [Ernst Zermelo](/positioning/persons/z/zermelo/) ([1896](#zermelo-1896)) concluded that entropy cannot rise for ever. Boltzmann granted the theorem and replied that the time needed is too long ever to matter ([1896](#boltzmann-1896b)).
 
-**Arthur Eddington** ([1931](#eddington-1931)) looked at the chance region. Small deviations are far more frequent than large ones. So if we owe our world to chance, there should be just enough order in it for us to exist, and no more (quoted by [Sean Carroll](#carroll-2017)). We find far more. Where the direction comes from is still being discussed, in [The laws and the reduction](/positioning/subjects/t/thermodynamics/the-laws-and-the-reduction/). To [Ernst Zermelo](/positioning/persons/z/zermelo/)'s objection, that every such system must at some time come back to where it was, he answered that this is true, but that one would have to wait far too long.
+**The arrow of time.** The *arrow of time* is the difference between past and future, which the laws of motion do not have. For Boltzmann it comes from the start: the world is still on its way from a very improbable state to more probable ones. By the count alone, entropy should have been higher in the past as well, and so a special beginning has to be assumed. That the universe began with very low entropy is now called the *Past Hypothesis*, a name given by [David Albert](/positioning/persons/a/albert/) ([2000](#albert-2000); [Callender](#callender-2026)). Boltzmann also weighed a second account, as a speculation: the universe as a whole is in equilibrium, and we live in a region that by chance is not, a *fluctuation*. Beings in such a region would call the less probable direction the past ([lectures on gases](#boltzmann-1896)).
+
+---
+
+## Life and entropy
+
+**What life lives on.** Living things do not struggle for matter or for energy, of which there is plenty, but for entropy, as he put it (today one would say *low* entropy), which becomes available as energy passes from the hot Sun to the cold Earth ([*Populäre Schriften*](#boltzmann-1905), 1905). Where everything is equally warm, no life and no intelligence can exist.
+
+---
+
+## Criticism
+
+**Boltzmann brains.** Small chance deviations are far more frequent than large ones. If our world were a chance fluctuation, we should find just enough order for us to exist and no more, objected [Arthur Eddington](/positioning/persons/e/eddington/) ([1931](#eddington-1931)). In its later form the argument says that a single brain with false memories, a *Boltzmann brain*, would be far more probable than a whole world. [Sean Carroll](/positioning/persons/c/carroll/) ([2017](#carroll-2017)) uses it to rule out theories in which such brains would be the rule.
+
+**The reply to Loschmidt.** For [Jos Uffink](#uffink-2024) the reply does not suffice. A state and its reverse should be equally probable, so that whoever dismisses the one as too improbable must dismiss the other as well. Where the direction comes from is still discussed, as told under [the laws and the reduction](/positioning/subjects/t/thermodynamics/the-laws-and-the-reduction/).
 
 ---
 
 ## References
 
+- <span id="albert-2000"></span>**[Albert, David Z.](/positioning/persons/a/albert/)** (2000). [*Time and Chance*](https://doi.org/10.4159/9780674020139). Cambridge, MA: Harvard University Press.
 - <span id="boltzmann-1872"></span>**Boltzmann, Ludwig** (1872). Weitere Studien über das Wärmegleichgewicht unter Gasmolekülen. *Sitzungsberichte der Kaiserlichen Akademie der Wissenschaften in Wien, Mathematisch-Naturwissenschaftliche Classe* 66(2): 275–370.
-- <span id="boltzmann-1877"></span>**Boltzmann, Ludwig** (1877). Über die Beziehung zwischen dem zweiten Hauptsatze der mechanischen Wärmetheorie und der Wahrscheinlichkeitsrechnung respective den Sätzen über das Wärmegleichgewicht. *Sitzungsberichte der Kaiserlichen Akademie der Wissenschaften in Wien, Mathematisch-Naturwissenschaftliche Classe* 76(2): 373–435. English: [tr. Kim Sharp and Franz Matschinsky](https://doi.org/10.3390/e17041971), *Entropy* 17(4): 1971–2009, 2015.
-- <span id="boltzmann-1877a"></span>**Boltzmann, Ludwig** (1877). Bemerkungen über einige Probleme der mechanischen Wärmetheorie. *Sitzungsberichte der Kaiserlichen Akademie der Wissenschaften in Wien, Mathematisch-Naturwissenschaftliche Classe* 75(2). Partial English translation in Giovanni Gallavotti, [*Nonequilibrium and Irreversibility*](https://arxiv.org/abs/1311.6448), §6.11.
+- <span id="boltzmann-1877"></span>**Boltzmann, Ludwig** (1877b). Über die Beziehung zwischen dem zweiten Hauptsatze der mechanischen Wärmetheorie und der Wahrscheinlichkeitsrechnung respective den Sätzen über das Wärmegleichgewicht. *Sitzungsberichte der Kaiserlichen Akademie der Wissenschaften in Wien, Mathematisch-Naturwissenschaftliche Classe* 76(2): 373–435. English: [tr. Kim Sharp and Franz Matschinsky](https://doi.org/10.3390/e17041971), *Entropy* 17(4): 1971–2009, 2015.
+- <span id="boltzmann-1877a"></span>**Boltzmann, Ludwig** (1877a). Bemerkungen über einige Probleme der mechanischen Wärmetheorie. *Sitzungsberichte der Kaiserlichen Akademie der Wissenschaften in Wien, Mathematisch-Naturwissenschaftliche Classe* 75(2). Partial English translation in Giovanni Gallavotti, [*Nonequilibrium and Irreversibility*](https://arxiv.org/abs/1311.6448), §6.11.
 - <span id="boltzmann-1895"></span>**Boltzmann, Ludwig** (1895). [On certain questions of the theory of gases](https://doi.org/10.1038/051413b0). *Nature* 51(1322): 413–415.
 - <span id="boltzmann-1896"></span>**Boltzmann, Ludwig** (1896–98). *Vorlesungen über Gastheorie*, 2 vols. Leipzig: J. A. Barth (linked: [vol. II](https://archive.org/details/bub_gb_kzIbAAAAYAAJ), 1898). English: *Lectures on Gas Theory*, tr. Stephen G. Brush. Berkeley: University of California Press, 1964.
+- <span id="boltzmann-1896b"></span>**Boltzmann, Ludwig** (1896). [Entgegnung auf die wärmetheoretischen Betrachtungen des Hrn. E. Zermelo](https://doi.org/10.1002/andp.18962930414). *Annalen der Physik* 293(4): 773–784.
 - <span id="boltzmann-1905"></span>**Boltzmann, Ludwig** (1905). [*Populäre Schriften*](https://archive.org/details/populreschrifte02boltgoog). Leipzig: J. A. Barth.
 - <span id="burbury-1894"></span>**[Burbury, S. H.](https://en.wikipedia.org/wiki/Samuel_Hawksley_Burbury)** (1894). [Boltzmann's minimum function](https://doi.org/10.1038/051078a0). *Nature* 51(1308): 78.
+- <span id="callender-2026"></span>**[Callender, Craig](https://en.wikipedia.org/wiki/Craig_Callender)** (2026). [Thermodynamic asymmetry in time](https://plato.stanford.edu/entries/time-thermo/). *Stanford Encyclopedia of Philosophy* (first published 15 November 2001; substantive revision 12 June 2026).
 - <span id="carroll-2017"></span>**[Carroll, Sean](/positioning/persons/c/carroll/)** (2017). [Why Boltzmann brains are bad](https://arxiv.org/abs/1702.00850). arXiv:1702.00850.
 - <span id="eddington-1931"></span>**[Eddington, Arthur](/positioning/persons/e/eddington/)** (1931). [The end of the world: from the standpoint of mathematical physics](https://doi.org/10.1038/127447a0). *Nature* 127(3203): 447–453. Quoted as in Carroll (2017).
+- <span id="gibbs-1902"></span>**Gibbs, J. Willard** (1902). [*Elementary Principles in Statistical Mechanics, Developed with Especial Reference to the Rational Foundation of Thermodynamics*](https://archive.org/details/elementaryprinc00gibbgoog). New York: Charles Scribner's Sons.
+- <span id="loschmidt-1876"></span>**Loschmidt, Josef** (1876). Über den Zustand des Wärmegleichgewichtes eines Systems von Körpern mit Rücksicht auf die Schwerkraft. *Sitzungsberichte der Kaiserlichen Akademie der Wissenschaften in Wien, Mathematisch-Naturwissenschaftliche Classe* 73(2): 128–142.
+- <span id="planck-1901"></span>**Planck, Max** (1901). [Ueber das Gesetz der Energieverteilung im Normalspectrum](https://doi.org/10.1002/andp.19013090310). *Annalen der Physik* 309(3): 553–563.
 - <span id="uffink-2024"></span>**Uffink, Jos** (2024). [Boltzmann's work in statistical physics](https://plato.stanford.edu/entries/statphys-Boltzmann/). *Stanford Encyclopedia of Philosophy* (first published 17 November 2004; substantive revision 10 October 2024).
-
----
-
-See also: [The laws and the reduction](/positioning/subjects/t/thermodynamics/the-laws-and-the-reduction/)
+- <span id="zermelo-1896"></span>**Zermelo, Ernst** (1896). [Ueber einen Satz der Dynamik und die mechanische Wärmetheorie](https://doi.org/10.1002/andp.18962930314). *Annalen der Physik* 57(3): 485–494.

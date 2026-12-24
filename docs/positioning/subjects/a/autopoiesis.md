@@ -14,7 +14,7 @@ summary: "Autopoiesis is the theory that life is the maintenance of a self-produ
 
 {% include subject-summary.html %}
 
-The word is Greek, *auto* = self, *poiesis* = making. It was coined by [Humberto Maturana](/positioning/persons/m/maturana/) and developed jointly with [Francisco Varela](/positioning/persons/v/varela/) in [*Autopoiesis and Cognition*](#maturana-1980) (1980) and [*The Tree of Knowledge*](#maturana-1984) (1987). Its roots lie in Maturana's neurophysiology of vision — at MIT he was one of the authors of a study of the frog's eye (1959), and work on pigeons followed. In [1970](#maturana-1970) he described the nervous system as closed in its working. [*Autopoiesis and Cognition*](#maturana-1980) is the foundational statement, [*The Tree of Knowledge*](#maturana-1984) an accessible presentation for a broader audience.
+The word is Greek, *auto* = self, *poiesis* = making. [Humberto Maturana](/positioning/persons/m/maturana/) coined it, and he and [Francisco Varela](/positioning/persons/v/varela/) worked out the theory in Santiago in the early 1970s. Its roots lie in Maturana's neurophysiology of vision — at MIT he was one of the authors of a study of the frog's eye (1959), and work on pigeons followed. In [1970](#maturana-1970) he described the nervous system as closed in its working. [*Autopoiesis and Cognition*](#maturana-1980) (1980) reprints *Biology of Cognition* of 1970 and the essay of 1972 that sets out the theory, and [*The Tree of Knowledge*](#maturana-1984) (1984) presents it to a broader audience.
 
 ---
 

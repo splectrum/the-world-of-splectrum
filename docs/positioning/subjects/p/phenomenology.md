@@ -48,7 +48,7 @@ Somebody has lost an arm and still wants to take hold of something with it. For 
 
 ## Pierre is not there
 
-I have arranged to meet Pierre, and he is not there. I do not only see tables and people. I see that he is *not* there. For [Jean-Paul Sartre](/positioning/persons/s/sartre/) ([1943](#sartre-1943)) consciousness brings this *not* into the world. It is itself no thing. So it is not fixed by anything, and is free. "Existence precedes essence", he says later ([1946](#sartre-1946)).
+I have arranged to meet Pierre, and he is not there. I do not only see tables and people. I see that he is *not* there. For [Jean-Paul Sartre](/positioning/persons/s/sartre/) ([1943](#sartre-1943)) consciousness brings this *not* into the world. It is itself no thing. So it is not fixed by anything, and is free. "Existence precedes essence" is his formula for this ([1946](#sartre-1946)).
 
 [Hans Jonas](/positioning/persons/j/jonas/) ([1966](#jonas-1966)) found freedom much earlier. A living thing must always take in something new in order to remain what it is. In this there is a first form of it. All that lives has for him an inside, in some degree.
 
