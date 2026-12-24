@@ -48,7 +48,7 @@ summary: 'Heraclitus of Ephesus was the Presocratic philosopher for whom the wor
 
 **Opposites and contradiction.** Nobody can believe that the same thing is and is not, writes Aristotle, as some think that Heraclitus says ([*Metaphysics*](#aristotle-1928b) IV.3). Barnes too finds a contradiction here. Graham answers that there is none. The sea is good for one creature and bad for another, and one is awake at one time and asleep at another.
 
-**Later readers.** The Stoics took his physics as the inspiration for their own ([Graham](#graham-2023)). [Parmenides](/positioning/persons/p/parmenides/), who denied all change, may have been answering him: Burnet reads one of his fragments so, while on the earlier dating of Parmenides, writes [Jeremy DeLong](#delong-iep), an influence is very unlikely. [Hegel](/positioning/persons/h/hegel/) said that there was no proposition of Heraclitus which he had not taken up in his *Logic* ([1833](#hegel-1833)). [Nietzsche](/positioning/persons/n/nietzsche/) felt warmer and more at ease near him than anywhere else ([1908](#nietzsche-1908)).
+**Later readers.** The Stoics took his physics as the inspiration for their own ([Graham](#graham-2023)). [Parmenides](/positioning/persons/p/parmenides/), who is usually read as denying all change, may have been answering him: Burnet reads one of his fragments so, while on the earlier dating of Parmenides, writes [Jeremy DeLong](#delong-iep), an influence is very unlikely. [Hegel](/positioning/persons/h/hegel/) said that there was no proposition of Heraclitus which he had not taken up in his *Logic* ([1833](#hegel-1833)). [Nietzsche](/positioning/persons/n/nietzsche/) felt warmer and more at ease near him than anywhere else ([1908](#nietzsche-1908)).
 
 ---
 

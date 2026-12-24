@@ -1,50 +1,72 @@
 ---
 layout: default
-lastmod: 2026-06-28
+lastmod: 2026-12-24
 title: "John B. Watson (1878–1958)"
-description: "John B. Watson founded behaviourism: psychology as the objective science of observable behaviour, the Little Albert experiment, and his fall from academia."
-summary: 'The psychologist whose 1913 manifesto founded behaviourism: psychology as the objective study of observable behaviour, aimed at its prediction and control. Known for methodological behaviourism, classical conditioning in humans, the Little Albert experiment and radical environmentalism.'
+description: "John B. Watson and behaviourism: psychology as the study of behaviour, conditioning, inborn emotions, Little Albert and upbringing."
+summary: 'John B. Watson was the American psychologist who launched *behaviourism*. Psychology, he held in 1913, should study what people and animals do, not what they find by looking into their minds, so as to predict and control behaviour. Later he made *conditioning* the key to learning and gave little place to inheritance. His experiment on a small child, "Little Albert", has been sharply criticised.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Watson
 
 # John B. Watson (1878–1958)
 
-[John Broadus Watson](https://www.britannica.com/biography/John-B-Watson), the psychologist of the [1913 behaviourist manifesto](#watson-1913), was born in 1878 near Greenville, South Carolina, into a hard rural childhood with a strict religious mother and an absent father. He took his PhD at the University of Chicago in 1903, working on the learning and neurological maturation of rats within the functionalist Chicago school of [John Dewey](/positioning/persons/d/dewey/) and James Rowland Angell — heir to the psychology of William [James](/positioning/persons/j/james/) — though he grew impatient with its preoccupation with consciousness and would found [behaviourism](/positioning/subjects/b/behaviourism/) as a self-conscious movement in reaction against it. Appointed to Johns Hopkins in 1908, he rose quickly — editor of *Psychological Review*, president of the American Psychological Association in 1915 — and by the early 1920s was the most prominent voice in American psychology. The movement he founded became the dominant school of American psychology for decades, until the cognitive revolution of the 1960s and 1970s; its later development belongs to its other figures and to the field of behaviourism itself.
+{% include person-summary.html %}
+
+[Watson](https://www.encyclopedia.com/social-sciences/applied-and-social-sciences-magazines/watson-john-b) was born in South Carolina in 1878 and took his doctorate at Chicago in 1903 with work on learning in rats. He taught at Johns Hopkins from 1908 and was president of the American Psychological Association in 1915. The scandal of his divorce cost him the post in 1920, and he went into advertising. He died in 1958.
 
 ---
 
-## Founding behaviourism
+## Behaviourism
 
-Watson's founding statement was the 1913 paper **"[Psychology as the Behaviorist Views It](#watson-1913),"** delivered to the American Psychological Association. Psychology, he argued, must become a *purely objective, experimental branch of natural science* whose goal is the *prediction and control of behaviour*; introspection and consciousness are not proper subjects of a science, which should study only what can be observed — stimulus and response. This was **methodological behaviourism**: a directive about what psychology may study. (It is distinct from the later *radical* behaviourism developed by B.F. [Skinner](/positioning/persons/s/skinner/), a broader position about how inner events relate to behaviour, which is not Watson's and belongs with Skinner and the field.) His popular book [*Behaviorism*](#watson-1924) (1924) carried the programme to a general audience. [*Behavior: An Introduction to Comparative Psychology*](#watson-1914) (1914) set out animal psychology on objective lines; [*Psychology from the Standpoint of a Behaviorist*](#watson-1919) followed in 1919.
+**[Behaviourism](/positioning/subjects/b/behaviourism/)** is the view that psychology should study what people and animals do, not what goes on in their minds. Its goal, Watson argued, is "the prediction and control of behavior". Looking into one's own mind (*introspection*) is no method, since someone who finds something else there is only told that they are badly trained ([1913](#watson-1913)). One can study how a rat learns without asking what it feels, and so too with people.
 
-Watson grounded the approach in **classical conditioning**, drawing on Ivan [Pavlov](/positioning/persons/p/pavlov/)'s work on the conditioned reflex. He took over Pavlov's objective method and the conditioned reflex itself — but not Pavlov's neurophysiology, the framework of "higher nervous activity" and cortical excitation and inhibition. Behaviourism kept the conditioning and the objective stance and set the brain physiology aside, a simplification that sharpened its claims while narrowing its scope.
+**Methodological behaviourism** is the later name for treating mental states as private and leaving them out of science ([George Graham](#graham-2023)). [Skinner](/positioning/persons/s/skinner/)'s radical behaviourism does not leave them out.
 
-His most quoted claim was a **radical environmentalism**. In [*Behaviorism*](#watson-1924) he wrote that, given a dozen healthy infants and a free hand to raise them, he could train any one at random into "any type of specialist I might select — doctor, lawyer, artist, merchant-chief and, yes, even beggar-man and thief" — and immediately added the caveat that he was going beyond his evidence. Amplified in popular discussion without the caveat, the line became his signature: human nature is plastic, behaviour is shaped by conditioning rather than instinct or inheritance. His radical environmentalism placed him at one pole of the nature–nurture debate, where he remains a reference point. In his later work he rejected instinct as an explanatory principle and treated thinking as *subvocal speech* — silent motor activity, in principle objectively observable.
+**Stimulus and response.** Given the stimulus, psychology should predict the reaction; given the reaction, it should name the stimulus ([*Behaviorism*](#watson-1924), 1924–25).
 
----
-
-## The Little Albert experiment
-
-In 1920, with his graduate student [Rosalie Rayner](#watson-1920), Watson carried out his most famous and most criticised study. Presenting a nine-month-old infant, "Albert B.," with a white laboratory rat while striking a steel bar behind him, they conditioned the child to fear the rat after repeated pairings; the fear then *generalised* to other furry things — a rabbit, cotton wool, a fur coat. It was taken as the first rigorous demonstration that human emotional responses could be classically conditioned, carrying animal-learning research into human psychology, and it became a textbook fixture.
-
-By present standards its ethics are serious: the fear was never reversed, the infant was removed from the study while still frightened, and there was no informed consent in any modern sense. ([Mary Cover Jones](https://en.wikipedia.org/wiki/Mary_Cover_Jones) would soon show, with another child, that such fears could be deconditioned — a step Watson never took, and an early ancestor of later behaviour therapy.) The child's identity stayed unknown for decades and remains contested: a 2009 identification as Douglas Merritte, a child with hydrocephalus who died young, was later challenged in favour of William Albert Barger, and the question is unresolved.
+**Thinking** is, on his account, talking to oneself, *subvocal speech*: the habits of speech go on without sound ([1913](#watson-1913); [1924](#watson-1924)).
 
 ---
 
-## The fall and the second career
+## Learning
 
-Watson's prominence sharpened the scandal that ended his academic life. In 1920 his affair with Rayner surfaced during his divorce, made headlines, and forced his resignation from Johns Hopkins in October that year — an academic exile at the peak of his influence. He married Rayner in 1921.
+**Classical conditioning** ties a response to a new signal. From 1915 Watson took up the *conditioned reflex* studied by [Pavlov](/positioning/persons/p/pavlov/), in place of introspection ([1916](#watson-1916)), and later made it his main explanation of learning.
 
-Unable to return to a university, he joined the **J. Walter Thompson** advertising agency, rose to vice-president, and became a pioneer of psychologically informed, emotion-based advertising, working on major brands of the day — an early marriage of psychology and marketing. In 1928 he published [*Psychological Care of Infant and Child*](#watson-1928), applying behaviourist principles to parenting: do not coddle, treat children with objective restraint rather than affection. The book was influential and later widely criticised for its emotional coldness, and Watson is reported to have come to regret its harshness. He retired from advertising in his sixties and died in 1958. Before his death he burned much of his personal correspondence and papers.
+**Three inborn emotions.** Fear, rage and love are inborn, he held ([with Rosalie Rayner](#watson-1920), 1920). A small child, on his account, fears only a loud sound and the loss of support; all other fears are learned ([1924](#watson-1924)).
+
+**Little Albert.** Watson and Rayner set out to show that a fear can be learned and can spread to similar things. A small boy who feared no animal saw a white rat while a steel bar was struck behind him. After seven such pairings he cried at the rat alone, and then at a rabbit, a dog and a fur coat too ([1920](#watson-1920)).
+
+**Unlearning a fear.** In 1924 [Mary Cover Jones](#jones-1924), advised by Watson, freed a boy, Peter, from his fear of a rabbit by bringing it nearer step by step while he ate.
+
+---
+
+## Upbringing
+
+**Environmentalism.** What people become is made by their surroundings, he held: no talent or temperament is inherited, and there are no human instincts. "Give me a dozen healthy infants", he wrote, and he would make any of them any kind of specialist, adding that he was going beyond his facts ([1924](#watson-1924)).
+
+**Bringing up children.** Parents, he advised, should hold back their affection: "Never hug and kiss them" ([*Psychological Care of Infant and Child*](#watson-1928), 1928).
+
+---
+
+## Criticism
+
+**It harmed the child.** The experiment frightened a small child and left the fear in place ([1920](#watson-1920)).
+
+**Badly done and wrongly reported.** The study is now widely held to have been poorly carried out ([Richard Littman](#littman-watson)), and [Ben Harris](#harris-1979) (1979) showed how it has been misreported since, by Watson himself too.
+
+**Watson did not begin it alone.** Objective methods were already forty years old, and it took more than ten years for the movement to gain ground, [Robert Wozniak](#wozniak-1997) has argued.
 
 ---
 
 ## References
 
+- <span id="graham-2023"></span>**Graham, George** (2023). [Behaviorism](https://plato.stanford.edu/entries/behaviorism/). *Stanford Encyclopedia of Philosophy* (first published 26 May 2000; substantive revision 13 January 2023).
+- <span id="harris-1979"></span>**Harris, Ben** (1979). [Whatever happened to Little Albert?](https://doi.org/10.1037/0003-066X.34.2.151) *American Psychologist* 34(2): 151–160.
+- <span id="jones-1924"></span>**[Jones, Mary Cover](https://en.wikipedia.org/wiki/Mary_Cover_Jones)** (1924). [A laboratory study of fear: the case of Peter](https://psychclassics.yorku.ca/Jones/). *The Pedagogical Seminary and Journal of Genetic Psychology* 31(4): 308–315.
+- <span id="littman-watson"></span>**Littman, Richard A.** (n.d.). [Watson, John Broadus](https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/watson-john-broadus). In *Complete Dictionary of Scientific Biography*. Read in the text hosted by Encyclopedia.com.
 - <span id="watson-1913"></span>**Watson, John B.** (1913). [Psychology as the behaviorist views it](https://doi.org/10.1037/h0074428). *Psychological Review* 20(2): 158–177.
-- <span id="watson-1914"></span>**Watson, John B.** (1914). [*Behavior: An Introduction to Comparative Psychology*](https://archive.org/details/behaviorintroduc00watsuoft). New York: Henry Holt.
-- <span id="watson-1919"></span>**Watson, John B.** (1919). [*Psychology from the Standpoint of a Behaviorist*](https://archive.org/details/psychologyfromst00watsuoft). Philadelphia: Lippincott.
+- <span id="watson-1916"></span>**Watson, John B.** (1916). [The place of the conditioned-reflex in psychology](https://doi.org/10.1037/h0070003). *Psychological Review* 23(2): 89–116.
 - <span id="watson-1920"></span>**Watson, John B.** and [Rosalie Rayner](https://en.wikipedia.org/wiki/Rosalie_Rayner) (1920). [Conditioned emotional reactions](https://doi.org/10.1037/h0069608). *Journal of Experimental Psychology* 3(1): 1–14.
 - <span id="watson-1924"></span>**Watson, John B.** (1924). [*Behaviorism*](https://archive.org/details/behaviorism00wats). New York: People's Institute Publishing Company; W. W. Norton edition, 1925, quoted here. Revised edition 1930.
 - <span id="watson-1928"></span>**Watson, John B.** (1928). [*Psychological Care of Infant and Child*](https://archive.org/details/psychologicalcar0000john). New York: W. W. Norton.
+- <span id="wozniak-1997"></span>**Wozniak, Robert H.** (1997). [Behaviorism](https://psychclassics.yorku.ca/Watson/commentary.htm). In W. G. Bringmann, H. E. Lück, R. Miller and C. E. Early (eds), *A Pictorial History of Psychology*. Chicago: Quintessence.

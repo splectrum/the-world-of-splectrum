@@ -1,82 +1,86 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-24
 title: "Timothy Williamson (1955–)"
-description: "Timothy Williamson, Oxford philosopher: knowledge first, evidence as knowledge, vagueness as ignorance, necessitism, and the philosophy of philosophy."
-summary: 'An Oxford philosopher, Wykeham Professor of Logic from 2000 to 2023. Known for knowledge-first epistemology in *Knowledge and its Limits* (2000), the view that vagueness is ignorance, the knowledge norm of assertion, necessitism, and *The Philosophy of Philosophy* (2007) on what armchair philosophy can know.'
+description: "Timothy Williamson: knowledge first, evidence, assertion, what we cannot know about ourselves, vagueness and the method of philosophy."
+summary: 'Timothy Williamson is the British philosopher of *knowledge first*: knowledge is not belief plus something more, but the thing by which belief is to be understood. One''s evidence, he argues, is what one knows, and one should assert only what one knows. A vague word such as "heap", he holds, has a sharp edge that we cannot know. Philosophy, he argues, is not a special kind of inquiry. Critics doubt the sharp edges.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Williamson
 
 # Timothy Williamson (1955–)
 
-[Timothy Williamson](https://www.philosophy.ox.ac.uk/people/timothy-williamson), the Oxford philosopher of [*Knowledge and its Limits*](#williamson-2000) (2000) and [*The Philosophy of Philosophy*](#williamson-2007) (2007), was born in Uppsala, Sweden, in 1955 ([faculty page](#oxford-williamson)). His [curriculum vitae](#williamson-cv) lists mathematics and philosophy at Balliol College, Oxford (1973–76), and an Oxford doctorate in 1981. He was Wykeham Professor of Logic at Oxford from 2000 to 2023, since then emeritus.
+{% include person-summary.html %}
+
+[Williamson](https://en.wikipedia.org/wiki/Timothy_Williamson) was born in Uppsala, Sweden, in 1955 and studied mathematics and philosophy at Oxford. He taught in Dublin, Oxford and Edinburgh, and was Wykeham Professor of Logic at Oxford from 2000 to 2023.
 
 ---
 
-## Knowledge first
+## Knowledge
 
-**The reversal.** "If I had to summarize this book in two words, they would be: knowledge first", [*Knowledge and its Limits*](#williamson-2000) begins. The attempts after [Edmund Gettier](#gettier-1963) (1963) to say what must be added to true belief to make knowledge are told under [epistemology](/positioning/subjects/e/epistemology/). The book, in its publisher's abstract, "reverses the traditional programme of trying to analyse knowledge as a combination of truth, belief, and other factors, such as justification. Rather, belief is a state whose successful form is knowledge, and justification is on the basis of knowledge". In the [book](#williamson-2000)'s own words: "Mere believing is a kind of botched knowing." Knowledge may still figure in analyses, [Jonathan Ichikawa and Matthias Steup](#ichikawa-2026) write in the *Stanford Encyclopedia*, "but it will do so in the analysans, not in the analysandum". Of the case for the reversal they write: "There is no very straightforward argument for this conclusion; its case consists largely in the attempted demonstration of the theoretical success of the knowledge first stance".
+**Knowledge first.** Philosophers had tried to build knowledge out of belief, truth and something more. He turned this round: knowledge is not made of other things, and belief is to be explained by it ([*Knowledge and its Limits*](#williamson-2000), 2000). We understand trying, he argues, by the case where one succeeds, and in the same way believing by the case where one knows ([2024](#williamson-2024)). A mere belief is for him "a kind of botched knowing" ([2000](#williamson-2000)). He does not deny that whoever knows also believes.
 
-**Knowing as a state of mind.** A section of the [book](#williamson-2000) is headed "Knowing as the most general factive mental state"; its first chapters grew from ["Is knowing a state of mind?"](#williamson-1995) (1995). Of who can know Williamson writes in a [retrospective chapter](#williamson-2024) (2024): "I recognized that young children, non-human animals, and perhaps robots with AI can know truths." He does not claim the approach as his own: "The general knowledge-first approach is not at all original with me, though of course I hope to have taken it further". He names [John Cook Wilson](https://en.wikipedia.org/wiki/John_Cook_Wilson), "my predecessor as Wykeham Professor of Logic at Oxford from 1889 to 1915", who "explicitly rejected the demand for a definition of knowledge".
+**A state of mind.** Knowing is for him a mental state of its own, not a belief plus a fact outside, and animals and small children can be in it ([1995](#williamson-1995); [2024](#williamson-2024)).
 
-**Evidence and assertion.** "According to one recent and influential study, one's evidence consists of the totality of propositions that one knows", [Thomas Kelly](#kelly-2014) writes of the book in the *Stanford Encyclopedia*; the formula is E = K. Kelly sets beside it a view "more liberal than either Williamson's or the phenomenal conception", which "might thus take one's evidence to include both one's experiences and one's knowledge". On assertion the [book](#williamson-2000)'s rule is "that one should assert p only if one knows p", first argued in ["Knowing and asserting"](#williamson-1996) (1996).
+**Evidence is knowledge** (*E = K*): on his account a person's evidence is all that the person knows, and nothing else ([Thomas Kelly](#kelly-2014)).
 
-**The limits and the critics.** The arguments for unknowable truths and the anti-luminosity arguments, he writes in the [retrospective](#williamson-2024), "are the limits of knowledge to which the book's title alludes"; the second are aimed at the idea of a "cognitive home", an inner realm supposed open to view. Against the stance as a whole [Ichikawa and Steup](#ichikawa-2026) name [Aidan McGlynn](#mcglynn-2014)'s *Knowledge First?* (2014) "and many of the essays" in [Patrick Greenough and Duncan Pritchard](#greenough-2009)'s *Williamson on Knowledge* (2009). [Paul Silva Jr.](#silva-iep), in the *Internet Encyclopedia*, finds the attempts at a knowledge-first account of justified belief "reminiscent of the history of attempts to solve the Gettier problem: knowledge-first theories are proposed, counterexamples are given, new knowledge-first theories (or error theories) are developed, new counterexamples are given, and so on".
+**The knowledge rule of assertion.** One should say that something is so, he argued, only if one knows it ([1996](#williamson-1996)).
 
----
-
-## The philosophy of philosophy
-
-**Armchair knowledge.** The [2007 book](#williamson-2007) is, in Williamson's [own abstract](#williamson-2009) of it, "primarily an essay on the epistemology of the sort of armchair knowledge that we can hope to achieve in philosophy". The abstract continues: "Although there are philosophical questions about words and concepts, most philosophical questions are not about words or concepts: they are, just as they seem to be, about the things, many of them independent of us, to which the words or concepts refer." His [inaugural lecture](#williamson-2004b) had said: "Over the last twenty years, fewer and fewer of those who would accept the label 'analytic philosophy' for their work would also claim to take the linguistic turn (I am not one of those few)". The book's title, and his preference for it over "metaphilosophy", are told under [The name](/positioning/subjects/m/metaphilosophy/western/the-name/).
-
-**Anti-exceptionalism.** The book's first part works, in [Andrew Melnyk](#melnyk-2010)'s review essay, "toward the conclusion that philosophy, unlike, say, astronomy, has no special subject matter"; its second starts an epistemology on which "the knowledge achieved and methods used in philosophy are no different in kind from the knowledge achieved and methods used in everyday inquiry and in science". "Anti-exceptionalism" is Williamson's own word in titles from 2010 on, among them [*Good as Usual: Anti-Exceptionalist Essays on Norms, Values, and Action*](#williamson-2025) (2025). Williamson, Melnyk writes, "has something to offend everyone"; the book "sets a new standard for philosophical inquiry into philosophy itself", but "too often fails to be sufficiently clear". [Paul Horwich](#horwich-2011)'s study of the book (2011) was printed with Williamson's reply. Williamson's review ([2024](#williamson-2024b)) of [Philip Kitcher](#kitcher-2023)'s *What's the Use of Philosophy?* (2023), a book whose first chapter, in the publisher's abstract, "expresses skepticism about the value of much professional Anglophone philosophy, while recognizing virtues in work often viewed as peripheral", appeared in an issue of *Philosophia* that also carries Kitcher's reply to his commentators. [P. M. S. Hacker](#hacker-2009), in a critical notice, charges that the book "misrepresents the methodology of the empirical sciences and the differences between the sciences and philosophy".
-
-**Thought experiments and "intuitions".** The use of imaginary cases in philosophy, the abstract of his [Aristotelian Society address](#williamson-2005) (2005) says, "is often thought to involve some sort of a priori rational intuition"; it argues that "what is involved is simply an application of our general cognitive capacity to handle counterfactual conditionals, which is not exclusively a priori". A paper of [2004](#williamson-2004) holds that "What are called 'intuitions' in philosophy are just applications of our ordinary capacities for judgement." In the same paper the charity principle told under [Davidson](/positioning/persons/d/davidson/) "is examined but rejected", for a principle "on which the nature of reference is to maximize knowledge rather than truth". [Melnyk](#melnyk-2010) calls the book's version "an elegant and intriguing idea, but it is so underdeveloped as to be very hard to assess".
-
-**"Must do better".** The essay of that title ([2006](#williamson-2006)), reprinted as the book's afterword, holds that "Philosophy has never been done for an extended period according to standards as high as those that are now already available, if only the profession will take them seriously to heart". It ends: "This is not the end of philosophy. It is not even the beginning of the end. But it is, perhaps, the end of the beginning". [Hacker](#hacker-2009), in his critical notice of the 2007 book, hears "ringing Churchillian tones" in the afterword's close and answers that the end of the beginning "took place in Greece more than 2,000 years ago". That philosophy errs in taking its evidence to consist of intuitions is, Hacker grants, "one point in Williamson's book which is dead right". His closing charges begin: "*The Philosophy of Philosophy* fails to characterize the linguistic turn in analytic philosophy. It fails to explain why many of the greatest analytic philosophers thought philosophy to be a conceptual investigation. It does not explain what a conceptual truth is or was taken to be, but mistakenly assimilates conceptual truths to analytic ones. It holds that philosophy can discover truths about reality by reflection alone, but does not explain how."
+**Anti-luminosity.** Hardly any state of mind, he argues, is always open to the one who is in it. Someone wakes up freezing and warms very slowly until noon. There are moments when she still feels cold but cannot know it, for a moment later the belief that she is cold would be false ([2000](#williamson-2000); [Amia Srinivasan](#srinivasan-2015)).
 
 ---
 
-## Vagueness, modality, knowing how
+## Language and logic
 
-**Vagueness as ignorance.** [*Vagueness*](#williamson-1994) (1994) had, in his later words ([2024](#williamson-2024)), "a much simpler and clearer take-home message: vagueness is ignorance": a vague word has a threshold, whose place cannot be known. [Roy Sorensen](#sorensen-2022)'s *Stanford Encyclopedia* entry records the commentators who grant such thresholds are logically possible but "just think it would be a miracle", and the answer: "Epistemicists counter that this bafflement rests on an over-estimate of stipulation's role in meaning".
+**Vagueness is ignorance.** There is an exact number of grains at which a heap stops being one, he holds, but we cannot know which. This is *epistemicism* ([*Vagueness*](#williamson-1994), 1994).
 
-**Necessitism.** In [*Modal Logic as Metaphysics*](#williamson-2013) (2013), [Christopher Menzel](#menzel-2025) reports, Williamson proposes to replace the distinction between possibilism and actualism with that between necessitism, "the thesis that, necessarily, all things exist necessarily", and its denial, contingentism.
+**Knowing how.** Against [Ryle](/positioning/persons/r/ryle/), he and Jason Stanley argued that knowing how is a kind of knowing that: someone who knows how to ride a bicycle knows of some way that it is a way to ride ([2001](#stanley-2001)).
 
-**Knowing how.** With [Jason Stanley](#stanley-2001) (2001) he argued that knowing how to do something is a kind of knowing that. The view, [Matthias Steup and Ram Neta](#steup-2024) write, "was elaborated in considerable detail by Stanley and Williamson 2001, and then challenged or refined by many subsequent writers"; the distinction it answers is told under [Ryle](/positioning/persons/r/ryle/).
+**Charity** is the rule for understanding others. Where [Davidson](/positioning/persons/d/davidson/) would understand them so that they are mostly right, he would understand them so that they know as much as possible ([2007](#williamson-2007)).
+
+**Necessitism** says that everything there is exists necessarily, and so does everything there could be. On this view the child someone might have had is something, though not a living child ([*Modal Logic as Metaphysics*](#williamson-2013), 2013; [Christopher Menzel](#menzel-2025)).
+
+---
+
+## Philosophy
+
+**Anti-exceptionalism.** Most questions of philosophy, he argues, are about things and not about words or concepts, and philosophy comes to know in the ways we know elsewhere ([*The Philosophy of Philosophy*](#williamson-2007), 2007; [author's abstract](#williamson-2009); [Andrew Melnyk](#melnyk-2010)). He prefers the title "philosophy of philosophy" to "metaphilosophy", a word that to him suggests looking down on philosophy from above, as told under [the name](/positioning/subjects/m/metaphilosophy/western/the-name/).
+
+**Thought experiments** need no special faculty of *intuition*, he argued: we judge what would be so, as we do every day ([2007](#williamson-2007)).
+
+---
+
+## Criticism
+
+**No simple argument for knowledge first.** Its case is only what it manages to explain ([Jonathan Ichikawa and Matthias Steup](#ichikawa-2026)).
+
+**Experience may be evidence too**, even where it gives no knowledge, [Kelly](#kelly-2014) points out.
+
+**A miraculous sharp line.** To many it seems a miracle that our use of a word should fix one exact number. Epistemicists answer that our decisions alone do not settle what words mean ([Roy Sorensen](#sorensen-2022)).
+
+**The method is left open.** How reflection alone can find out truths about reality is not explained, [P. M. S. Hacker](#hacker-2009) objected.
 
 ---
 
 ## References
 
-- <span id="gettier-1963"></span>**[Gettier, Edmund L.](https://en.wikipedia.org/wiki/Edmund_Gettier)** (1963). [Is justified true belief knowledge?](https://doi.org/10.1093/analys/23.6.121) *Analysis* 23(6): 121–123.
-- <span id="greenough-2009"></span>**Greenough, Patrick** and [Duncan Pritchard](https://en.wikipedia.org/wiki/Duncan_Pritchard) (eds) (2009). [*Williamson on Knowledge*](https://doi.org/10.1093/acprof:oso/9780199287512.001.0001). Oxford: Oxford University Press. As cited in Ichikawa and Steup (2026).
-- <span id="hacker-2009"></span>**[Hacker, P. M. S.](https://en.wikipedia.org/wiki/P._M._S._Hacker)** (2009). [A philosopher of philosophy](https://doi.org/10.1111/j.1467-9213.2008.587.x). *The Philosophical Quarterly* 59(235): 337–348. Quoted from the author's copy.
-- <span id="horwich-2011"></span>**[Horwich, Paul](https://en.wikipedia.org/wiki/Paul_Horwich)** (2011). [Williamson's *Philosophy of Philosophy*](https://doi.org/10.1111/j.1933-1592.2010.00396.x). *Philosophy and Phenomenological Research* 82(2): 524–533. With Timothy Williamson, [Reply to Horwich](https://doi.org/10.1111/j.1933-1592.2010.00402.x), 534–542. Neither read.
+- <span id="hacker-2009"></span>**[Hacker, P. M. S.](https://en.wikipedia.org/wiki/P._M._S._Hacker)** (2009). [A philosopher of philosophy](https://doi.org/10.1111/j.1467-9213.2008.587.x). *The Philosophical Quarterly* 59(235): 337–348.
 - <span id="ichikawa-2026"></span>**Ichikawa, Jonathan** and Matthias Steup (2026). [The analysis of knowledge](https://plato.stanford.edu/entries/knowledge-analysis/). *Stanford Encyclopedia of Philosophy* (first published 6 February 2001; substantive revision 21 January 2026).
 - <span id="kelly-2014"></span>**Kelly, Thomas** (2014). [Evidence](https://plato.stanford.edu/entries/evidence/). *Stanford Encyclopedia of Philosophy* (first published 11 August 2006; substantive revision 28 July 2014).
-- <span id="kitcher-2023"></span>**[Kitcher, Philip](/positioning/persons/k/kitcher/)** (2023). [*What's the Use of Philosophy?*](https://doi.org/10.1093/oso/9780197657249.001.0001) New York: Oxford University Press. Quoted from the publisher's abstract.
-- <span id="mcglynn-2014"></span>**McGlynn, Aidan** (2014). [*Knowledge First?*](https://doi.org/10.1057/9781137026460) Basingstoke: Palgrave Macmillan. As cited in Ichikawa and Steup (2026).
-- <span id="melnyk-2010"></span>**Melnyk, Andrew** (2010). [What do philosophers know?](https://doi.org/10.1163/18756735-90000884) *Grazer Philosophische Studien* 80(1): 297–307. Quoted from the author's copy.
+- <span id="melnyk-2010"></span>**Melnyk, Andrew** (2010). [What do philosophers know?](https://doi.org/10.1163/18756735-90000884) *Grazer Philosophische Studien* 80(1): 297–307.
 - <span id="menzel-2025"></span>**Menzel, Christopher** (2025). [The possibilism-actualism debate](https://plato.stanford.edu/entries/possibilism-actualism/). *Stanford Encyclopedia of Philosophy* (first published 28 November 2022; substantive revision 31 January 2025).
-- <span id="silva-iep"></span>**Silva, Paul, Jr.** (n.d.). [Knowledge-first theories of justification](https://iep.utm.edu/knowledge-first-theories-of-justification/). *Internet Encyclopedia of Philosophy*.
 - <span id="sorensen-2022"></span>**Sorensen, Roy** (2022). [Vagueness](https://plato.stanford.edu/entries/vagueness/). *Stanford Encyclopedia of Philosophy* (first published 8 February 1997; substantive revision 16 June 2022).
+- <span id="srinivasan-2015"></span>**[Srinivasan, Amia](https://en.wikipedia.org/wiki/Amia_Srinivasan)** (2015). [Are we luminous?](https://doi.org/10.1111/phpr.12067) *Philosophy and Phenomenological Research* 90(2): 294–319.
 - <span id="stanley-2001"></span>**[Stanley, Jason](https://en.wikipedia.org/wiki/Jason_Stanley)** and Timothy Williamson (2001). [Knowing how](https://doi.org/10.2307/2678403). *The Journal of Philosophy* 98(8): 411–444.
-- <span id="steup-2024"></span>**Steup, Matthias** and Ram Neta (2024). [Epistemology](https://plato.stanford.edu/entries/epistemology/). *Stanford Encyclopedia of Philosophy* (first published 14 December 2005; substantive revision 26 October 2024).
-- <span id="oxford-williamson"></span>**University of Oxford, Faculty of Philosophy** (n.d.). [Timothy Williamson](https://www.philosophy.ox.ac.uk/people/timothy-williamson). Faculty page.
 - <span id="williamson-1994"></span>**Williamson, Timothy** (1994). [*Vagueness*](https://doi.org/10.4324/9780203014264). London: Routledge.
 - <span id="williamson-1995"></span>**Williamson, Timothy** (1995). [Is knowing a state of mind?](https://doi.org/10.1093/mind/104.415.533) *Mind* 104(415): 533–565.
 - <span id="williamson-1996"></span>**Williamson, Timothy** (1996). [Knowing and asserting](https://doi.org/10.2307/2998423). *The Philosophical Review* 105(4): 489–523.
-- <span id="williamson-2000"></span>**Williamson, Timothy** (2000). [*Knowledge and its Limits*](https://doi.org/10.1093/019925656X.001.0001). Oxford: Oxford University Press. Quoted from the search text of the [lending copy](https://archive.org/details/knowledgeitslimi00will_0) and from the publisher's abstract.
-- <span id="williamson-2004"></span>**Williamson, Timothy** (2004). [Philosophical "intuitions" and scepticism about judgement](https://doi.org/10.48106/dial.v58.i1.06). *Dialectica* 58(1): 109–153. Quoted from the abstract of the author's copy.
-- <span id="williamson-2004b"></span>**Williamson, Timothy** (2004). Past the linguistic turn? In Brian Leiter (ed.), *The Future for Philosophy*, 106–128. Oxford: Oxford University Press. Quoted from [the author's copy](http://media.philosophy.ox.ac.uk/assets/pdf_file/0005/1310/inaugural.pdf).
-- <span id="williamson-2005"></span>**Williamson, Timothy** (2005). [Armchair philosophy, metaphysical modality and counterfactual thinking](https://doi.org/10.1111/j.0066-7373.2004.00100.x). *Proceedings of the Aristotelian Society* 105(1): 1–23. Quoted from the abstract of the author's copy.
-- <span id="williamson-2006"></span>**Williamson, Timothy** (2006). Must do better. In Patrick Greenough and Michael P. Lynch (eds), *Truth and Realism*, 177–187. Oxford: Oxford University Press. Reprinted as the afterword of *The Philosophy of Philosophy*. Quoted from [the author's copy](http://media.philosophy.ox.ac.uk/assets/pdf_file/0012/1317/Must_Do_Better.pdf).
-- <span id="williamson-2007"></span>**Williamson, Timothy** (2007). [*The Philosophy of Philosophy*](https://doi.org/10.1002/9780470696675). Blackwell. Not read: told from the author's abstract (Williamson 2009) and as in Melnyk (2010) and Hacker (2009).
-- <span id="williamson-2009"></span>**Williamson, Timothy** (2009). [Abstract of *The Philosophy of Philosophy*](https://doi.org/10.1093/analys/ann018). *Analysis* 69(1): 99–100. Quoted from the abstract in the [Oxford University Research Archive](https://ora.ox.ac.uk/objects/uuid:321b67a7-09b7-4b4c-b45e-f238c6b5c39c).
-- <span id="williamson-2013"></span>**Williamson, Timothy** (2013). [*Modal Logic as Metaphysics*](https://doi.org/10.1093/acprof:oso/9780199552078.001.0001). Oxford: Oxford University Press. As reported in Menzel (2025).
+- <span id="williamson-2000"></span>**Williamson, Timothy** (2000). [*Knowledge and its Limits*](https://doi.org/10.1093/019925656X.001.0001). Oxford: Oxford University Press. Text: [lending copy](https://archive.org/details/knowledgeitslimi00will_0).
+- <span id="williamson-2007"></span>**Williamson, Timothy** (2007). [*The Philosophy of Philosophy*](https://doi.org/10.1002/9780470696675). Blackwell.
+- <span id="williamson-2009"></span>**Williamson, Timothy** (2009). [Abstract of *The Philosophy of Philosophy*](https://doi.org/10.1093/analys/ann018). *Analysis* 69(1): 99–100.
+- <span id="williamson-2013"></span>**Williamson, Timothy** (2013). [*Modal Logic as Metaphysics*](https://doi.org/10.1093/acprof:oso/9780199552078.001.0001). Oxford: Oxford University Press.
 - <span id="williamson-2024"></span>**Williamson, Timothy** (2024). Where did it come from? Where will it go? In Arturs Logins and Jacques-Henri Vollet (eds), [*Putting Knowledge to Work: New Directions for Knowledge-First Epistemology*](https://doi.org/10.1093/9780191976766.001.0001), 21–70. Oxford: Oxford University Press. Quoted from [the author's draft](https://philosophy.site.ox.ac.uk/sites/g/files/vzsiac2486/files/philosophy/documents/media/kail20paper_0.pdf), revised 17 November 2022.
-- <span id="williamson-2024b"></span>**Williamson, Timothy** (2024). [Philip Kitcher's purge of philosophy](https://doi.org/10.1007/s11406-024-00721-9). *Philosophia* 52(3): 527–535.
-- <span id="williamson-2025"></span>**Williamson, Timothy** (2025). [*Good as Usual: Anti-Exceptionalist Essays on Norms, Values, and Action*](https://doi.org/10.1093/9780191982439.001.0001). Oxford: Oxford University Press.
-- <span id="williamson-cv"></span>**Williamson, Timothy** (2026). Curriculum vitae, 1 May 2026. University of Oxford, Faculty of Philosophy.
+
+---
+
+See also: [Epistemology](/positioning/subjects/e/epistemology/)

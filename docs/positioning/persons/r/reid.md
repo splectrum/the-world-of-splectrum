@@ -1,41 +1,60 @@
 ---
 layout: default
-lastmod: 2026-05-27
+lastmod: 2026-12-24
 title: "Thomas Reid (1710–1796)"
-description: "Thomas Reid, Scottish philosopher of common sense, answered Hume's skepticism by rejecting the theory of ideas and defending direct realism."
-summary: 'The Scottish philosopher of common sense, Hume''s correspondent and critic. He rejected the theory of ideas behind Hume''s skepticism and defended direct realism in perception.'
+description: "Thomas Reid: against the theory of ideas, direct perception, common sense, testimony, the brave officer and active power."
+summary: 'Thomas Reid was the Scottish philosopher of *common sense*. Philosophers from Descartes to Hume, he argued, had held that we perceive only ideas in our own minds, and so ended in doubting the world. Reid held that we perceive the things themselves. Some principles, he argued, everyone holds by nature and need not prove, such as trust in memory. Kant replied that appealing to common opinion misses Hume''s question.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Reid
 
 # Thomas Reid (1710–1796)
 
-Thomas Reid, the Scottish philosopher of common sense, was born on 26 April 1710 in Strachan, Kincardineshire, to a family of Presbyterian ministers. He was educated at Marischal College, Aberdeen (MA, 1726), and was minister in the Church of Scotland at New Machar (1737–52). He was then regent (a teaching position covering all subjects) at King's College, Aberdeen (1752–64), where he founded the Aberdeen Philosophical Society (the "Wise Club") and developed the common-sense philosophy in response to [Hume](#hume-1739)'s *Treatise*. From 1764 to 1780 he was professor of moral philosophy at the University of Glasgow, succeeding [Adam Smith](/positioning/persons/s/smith-adam/) — who had left for the tutoring appointment with the Duke of Buccleuch.
+{% include person-summary.html %}
 
-Reid corresponded with Hume and admired him personally while rejecting his conclusions. He sent Hume a draft of his [*Inquiry into the Human Mind*](#reid-1764) (1764) before publication; Hume responded courteously but was not persuaded. Reid retired from teaching in 1780 and spent his remaining years writing the *Essays* ([1785](#reid-1785), [1788](#reid-1788)). He died on 7 October 1796 in Glasgow.
-
-The common-sense philosophy was influential in the eighteenth and nineteenth centuries (particularly in Scottish and American academic philosophy) but was marginalised by [Kant](/positioning/persons/k/kant/)'s critical philosophy, which offered a response to Hume that did not rely on the appeal to common sense. Kant argued that the mind structures experience through the categories of the understanding. [G. E. Moore](https://en.wikipedia.org/wiki/G._E._Moore)'s twentieth-century "defence of common sense" and [Wittgenstein](#wittgenstein-1969)'s *On Certainty* (1969) have revived interest in Reidian themes from within analytic philosophy.
+[Reid](https://plato.stanford.edu/entries/reid/) was born in Strachan, Scotland, in 1710, the son of a minister. He was himself a parish minister before he taught at King's College, Aberdeen, from 1751. In 1758 he founded a philosophical society there with John Gregory, and in 1764 he took [Adam Smith](/positioning/persons/s/smith-adam/)'s chair at Glasgow. It was reading [Hume](/positioning/persons/h/hume/), whose reasoning seemed to him sound, that made him question the principles it started from ([*Inquiry*](#reid-1764), dedication). He died in 1796 ([Leslie Stephen](#stephen-1896)).
 
 ---
 
-## Common-sense philosophy
+## Perception
 
-[*An Inquiry into the Human Mind on the Principles of Common Sense*](#reid-1764) (1764) and the [*Essays on the Intellectual Powers of Man*](#reid-1785) (1785) and [*Essays on the Active Powers of Man*](#reid-1788) (1788) develop the position. The *Intellectual Powers* treat perception, memory, conception, abstraction, judgment and reasoning; the *Active Powers* treat the will, moral principles, and liberty and necessity.
+**The theory of ideas.** Philosophers from [Descartes](/positioning/persons/d/descartes/) to Hume held, as Reid read them, that the mind perceives only its own ideas. Then one can doubt whether there is a world outside. If that follows, he argued, the starting point is wrong ([*Inquiry*](#reid-1764), 1764).
 
-**The rejection of the theory of ideas.** The philosophical tradition from [Descartes](/positioning/persons/d/descartes/) through [Locke](/positioning/persons/l/locke/) to Hume assumes that the mind has direct access only to its own ideas (sense impressions, perceptions) and must infer the external world from them. Locke is often read as holding that perception is indirect: we perceive our own ideas (mental representations), which are caused by external objects. What his account involves is still debated. Hume radicalised this: if all we have are ideas, we cannot prove that external objects exist, that causation is real, or that the self persists. Reid argued that the problem lies in the premise, not in the conclusion: Hume's skepticism is not a discovery about the limits of knowledge but a reductio ad absurdum of the philosophical tradition that produced it. Perception is direct: when I see a tree, I perceive the tree, not an idea of the tree. The theory of ideas generates skepticism because it interposes a mental intermediary between the perceiver and the world; remove the intermediary, and the skeptical problems do not arise.
+**Direct realism.** We perceive the tree itself, he held, not an image of it. What exactly "direct" means here is debated ([Ryan Nichols and Gideon Yaffe](#nichols-2014)).
 
-**Common sense as first principles.** Reid argued that certain beliefs are held universally, cannot be proved (because any proof would have to rely on something less certain than the beliefs themselves), and cannot be coherently denied (because denying them undermines the conditions of rational discourse). The existence of the external world, the reliability of memory, the uniformity of nature, the existence of other minds — these are common-sense beliefs that philosophy must accept as starting points rather than attempting to prove or disprove.
+**Sensation and perception.** A *sensation* is only what we feel; *perception* is the thought of a thing and the belief in it. The sensation is a sign of the thing, he held, and does not resemble it: the pain of a pinprick is nothing like a pin. By our nature the sign makes us think of the thing and believe in it, without any inference ([1764](#reid-1764)).
 
-The charge of conservatism — that common-sense philosophy immunises existing beliefs against philosophical challenge by declaring them first principles — has been pressed since Hume's time. Reid would respond that the charge applies only if common sense is treated as dogma; properly understood, common sense is the shared starting point from which inquiry begins, not a set of conclusions it cannot reach.
+---
 
-**Direct realism.** Perception provides direct, non-inferential access to the external world. Reid did not hold naive realism (the claim that things are exactly as they appear); he acknowledged that perception involves complex physiological processes. But the output of perception is a direct awareness of external objects, not an awareness of internal representations from which external objects must be inferred.
+## Common sense
+
+**Principles of common sense** are, for Reid, things everyone holds by nature and nobody needs to prove: that what I clearly remember did happen, that the people I talk with have minds, that nature will go on much as before ([*Intellectual Powers*](#reid-1785), 1785). The sceptic trusts reason and not the senses, he answered, yet "they came both out of the same shop" ([1764](#reid-1764)).
+
+**Testimony.** We are inclined by nature to speak the truth, he held, and to believe others. These are the principles of *veracity* and *credulity*. The second is strongest in children, and experience limits it ([1764](#reid-1764)).
+
+---
+
+## The person and the cause
+
+**The brave officer.** [Locke](/positioning/persons/l/locke/)'s rule, that the same consciousness makes the same person, contradicts itself, Reid objected. A boy is flogged for robbing an orchard. As an officer he remembers this and does a brave deed; as a general he remembers the deed but not the flogging. By the rule the general is the officer and the officer is the boy, yet the general is not the boy ([1785](#reid-1785)).
+
+**Day and night.** Against Hume's account he objected that, if a cause were only what is constantly followed by its effect, night would be the cause of day and day of night ([*Active Powers*](#reid-1788), 1788).
+
+**Active power.** A cause in the full sense is for Reid a being with a power, who uses it. Laws of nature are only rules: "The rules of navigation never navigated a ship" ([1788](#reid-1788)). People cause their own acts, he held, and so are free.
+
+---
+
+## Criticism
+
+**He missed the question.** Hume never doubted that we need the idea of cause, [Kant](/positioning/persons/k/kant/) objected; he asked where it comes from. To appeal to common sense, Kant wrote, is to appeal to the opinion of the crowd ([*Prolegomena*](#kant-1783), 1783). Reid held that whether people really do hold a principle can be examined ([1785](#reid-1785)).
 
 ---
 
 ## References
 
-- <span id="hume-1739"></span>**[Hume, David](/positioning/persons/h/hume/)** (1739–40). [*A Treatise of Human Nature*](https://www.gutenberg.org/ebooks/4705), 3 vols. London: John Noon (Books I–II, 1739) and Thomas Longman (Book III, 1740). Quoted from [Hume Texts Online](https://davidhume.org/).
+- <span id="kant-1783"></span>**Kant, Immanuel** (1783). *Prolegomena zu einer jeden künftigen Metaphysik, die als Wissenschaft wird auftreten können*. Riga: Johann Friedrich Hartknoch. AA IV. Quoted from [*Kant's Prolegomena to Any Future Metaphysics*](https://www.gutenberg.org/ebooks/52821), ed. [Paul Carus](https://en.wikipedia.org/wiki/Paul_Carus). Chicago: Open Court, 1902 (linked: the third edition, 1912).
+- <span id="nichols-2014"></span>**Nichols, Ryan** and Gideon Yaffe (2014). [Thomas Reid](https://plato.stanford.edu/entries/reid/). *Stanford Encyclopedia of Philosophy* (first published 28 August 2000; substantive revision 23 September 2014).
 - <span id="reid-1764"></span>**Reid, Thomas** (1764). [*An Inquiry into the Human Mind, on the Principles of Common Sense*](https://archive.org/details/bim_eighteenth-century_an-inquiry-into-the-huma_reid-thomas_1764). Edinburgh: A. Millar, A. Kincaid and J. Bell.
 - <span id="reid-1785"></span>**Reid, Thomas** (1785). [*Essays on the Intellectual Powers of Man*](https://archive.org/details/essaysonintellec00reiduoft). Edinburgh: John Bell; London: G. G. J. and J. Robinson.
 - <span id="reid-1788"></span>**Reid, Thomas** (1788). [*Essays on the Active Powers of Man*](https://archive.org/details/essaysonactivepo00reid). Edinburgh: John Bell; London: G. G. J. and J. Robinson.
-- <span id="wittgenstein-1969"></span>**[Wittgenstein, Ludwig](/positioning/persons/w/wittgenstein/)** (1969). *On Certainty*, ed. G. E. M. Anscombe and G. H. von Wright. Oxford: Blackwell.
+- <span id="stephen-1896"></span>**[Stephen, Leslie](https://en.wikipedia.org/wiki/Leslie_Stephen)** (1896). [Reid, Thomas (1710–1796)](https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Reid,_Thomas_(1710-1796)). *Dictionary of National Biography*, vol. 47. London: Smith, Elder.

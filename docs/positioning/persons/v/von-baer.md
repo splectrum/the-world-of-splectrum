@@ -1,46 +1,63 @@
 ---
 layout: default
-lastmod: 2026-05-28
+lastmod: 2026-12-24
 title: "Karl Ernst von Baer (1792–1876)"
-description: "Karl Ernst von Baer, embryologist: von Baer's laws of embryology, the discovery of the mammalian ovum, and shared development as evidence of descent."
-summary: 'An embryologist who discovered the mammalian ovum (1827) and formulated the laws of embryology: development runs from the general to the special. He read the shared early stages as a common type; Darwin read them as evidence of common descent.'
+description: "Karl Ernst von Baer: the mammalian egg, from uniform to varied, the four laws of development, germ layers and four animal types."
+summary: 'Karl Ernst von Baer was the Estonian-born embryologist who found the egg of mammals in 1827. An embryo, he held, grows from the uniform to the varied and from the general to the special: it shows the features of its large group before those of its kind. Nor, he argued, does it pass through the forms of lower animals. He doubted Darwin''s theory that all animals share descent.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Von Baer
 
 # Karl Ernst von Baer (1792–1876)
 
-Karl Ernst von Baer, the embryologist whose laws [Darwin](/positioning/persons/d/darwin/) read as evidence for common descent, was born on 28 February 1792 in Piep, Governorate of Estonia, Russian Empire (now Estonia), into a Baltic German noble family. He studied medicine at the University of Dorpat (now Tartu, 1810–14), then anatomy and embryology at the University of Würzburg under [Ignaz Döllinger](https://en.wikipedia.org/wiki/Ignaz_D%C3%B6llinger). He was appointed professor at the University of Königsberg (1817–34), where he produced the major embryological work.
+{% include person-summary.html %}
 
-In 1827, Von Baer discovered the mammalian ovum — the egg cell — in the ovary of a dog. The discovery was fundamental: it established that mammals, like birds and reptiles, develop from eggs, and it unified the study of animal development across vertebrate classes. The discovery is described in his letter ["De Ovi Mammalium et Hominis Genesi"](#von-baer-1827) ("On the Genesis of the Ovum of Mammals and of Man," 1827).
-
-[*Über Entwickelungsgeschichte der Thiere*](#von-baer-1828) ("On the Developmental History of Animals," 2 vols., 1828–37) is his major work — the systematic study of vertebrate embryology that established the laws bearing his name. The second volume was left incomplete.
-
-He moved to the Imperial Academy of Sciences in St. Petersburg (1834), where he shifted from embryology to geography, anthropology, and the natural history of the Russian Arctic. He led expeditions to Novaya Zemlya and the Caspian region. His later career was devoted primarily to physical geography and to the administration of Russian scientific institutions. He died on 28 November 1876 in Dorpat.
+[Von Baer](https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/baer-karl-ernst-von-0) was born in Estonia in 1792 and studied medicine at Dorpat and Würzburg. He taught at Königsberg from 1817, and from 1834 worked at the Academy of Sciences in St Petersburg, where he also took up geography and the study of peoples. He died in Dorpat in 1876 ([Jane Oppenheimer](#oppenheimer-baer)).
 
 ---
 
-## Von Baer's laws
+## Development
 
-The laws, formulated in [*Über Entwickelungsgeschichte der Thiere*](#von-baer-1828) (1828), describe the pattern of vertebrate embryonic development:
+**The mammalian egg.** In 1827 he found the egg in the ovary of a dog: every animal that springs from the mating of male and female, he wrote, develops from an egg ([Oppenheimer](#oppenheimer-baer)).
 
-**First law.** The general characters of a large group of animals appear earlier in their embryos than the special characters. A vertebrate embryo develops vertebrate features before it develops the features specific to its class, order, family, or species.
+**From the homogeneous to the heterogeneous.** An embryo, he held, begins as a nearly uniform mass whose parts grow more and more different ([1828](#von-baer-1828)). [Spencer](/positioning/persons/s/spencer/) made this a law of all progress.
 
-**Second law.** From the most general forms, the less general develop, and so on, until the most specific appears. Development proceeds from the general to the particular — from "vertebrate" to "mammal" to "primate" to the specific species. A fish embryo, a bird embryo, and a mammal embryo look strikingly similar in their earliest stages, diverging only as development proceeds.
+**Von Baer's laws.** He set out four. The general features of a large group appear in the embryo before the special ones. The less general grow out of the more general, until the most special arise. An embryo of one form does not pass through other forms but parts from them. And the embryo of a higher animal never resembles another animal, only its embryo ([1828](#von-baer-1828); [translation](#von-baer-1853)).
 
-**Third law.** Every embryo of a given animal form, instead of passing through the adult stages of other animals, departs more and more from them. A human embryo never passes through an adult fish stage or an adult reptile stage; it passes through stages that resemble the embryos of those groups.
+**Alike when young.** Young embryos of different classes, he held, can look so alike that they cannot be told apart. He had two in spirit without labels, he wrote, and could not say whether they were lizards, birds or mammals ([1853](#von-baer-1853)).
 
-**Fourth law.** The embryo of a higher form never resembles the adult of another animal form but only its embryo. This was directed against the recapitulation theory of Meckel (1808) and Serres, on which embryos pass through the adult forms of lower animals; it tells equally against [Haeckel](https://en.wikipedia.org/wiki/Ernst_Haeckel)'s later version ("ontogeny recapitulates phylogeny", 1866), which claimed that embryonic development replays the evolutionary history of the species through adult ancestral forms. Von Baer's observation is more careful: resemblance is between embryos, not between an embryo and an adult ancestor. The recapitulation theory has been abandoned.
+**Against recapitulation.** Meckel and Serres held that a higher embryo passes through the forms of lower animals; his last two laws deny it. Ernst Haeckel's version of that idea came later.
 
-The laws describe a pattern; they do not explain it. Von Baer interpreted the pattern as reflecting a "type" — a shared plan of organisation that vertebrates share and that each species elaborates differently. Darwin reinterpreted the same pattern as reflecting common descent: the shared early stages are inherited from a common ancestor, and the later divergence results from natural selection acting on different species in different environments. Von Baer rejected Darwin's theory of [evolution](/positioning/subjects/e/evolution/) by natural selection. He accepted that species change over time (a position compatible with various pre-Darwinian ideas about transmutation) but denied that natural selection is the mechanism and doubted that all species share a common ancestor. The Darwinian reading became standard; von Baer's typological reading was displaced. Modern developmental biology ([evo-devo](https://en.wikipedia.org/wiki/Evolutionary_developmental_biology)) has substantially confirmed and refined Von Baer's observations while explaining them in evolutionary and molecular terms: embryos share conserved developmental mechanisms (homologous gene-regulatory networks) that produce similar early morphology, with divergence arising from later differences in gene expression.
+**Germ layers.** Taking further the work of his friend Christian Pander, he showed how organs grow from layers of the embryo, and he described the *notochord*, the rod that comes before the backbone ([Oppenheimer](#oppenheimer-baer)).
+
+**Against preformation.** Development, he held, makes new parts; it does not unfold a ready miniature ([Oppenheimer](#oppenheimer-baer)).
+
+---
+
+## Animals and purpose
+
+**Four types.** Animals, he held, are built on four plans, the radiate, the articulated, the molluscs and the backboned, and so form no single ladder ([1828](#von-baer-1828)).
+
+**Goal-directedness.** Living development runs towards an end, he argued, and this was one ground for his doubts about natural selection ([1876](#von-baer-1876)).
+
+**Doubts about common descent.** He allowed that near relatives, such as all kinds of deer, might have come from one common form, but found no likelihood that all animals did ([1876](#von-baer-1876)). [Darwin](/positioning/persons/d/darwin/) read the same likeness of embryos as evidence for common descent.
+
+---
+
+## Criticism
+
+**The earliest stages are not the most alike.** Embryos differ at the very start, are most alike in a middle stage and then part again, on the *hourglass model* ([Einat Hazkani-Covo and others](#hazkani-covo-2005)).
 
 ---
 
 ## References
 
-- <span id="von-baer-1827"></span>**von Baer, Karl Ernst** (1827). [*De ovi mammalium et hominis genesi: epistolam ad Academiam Imperialem Scientiarum Petropolitanam*](https://archive.org/details/deovimammaliumet00baeruoft). Leipzig: L. Voss.
+- <span id="hazkani-covo-2005"></span>**Hazkani-Covo, Einat**, David Wool and Dan Graur (2005). [In search of the vertebrate phylotypic stage: a molecular examination of the developmental hourglass model and von Baer's third law](https://doi.org/10.1002/jez.b.21033). *Journal of Experimental Zoology Part B* 304B(2): 150–158.
+- <span id="oppenheimer-baer"></span>**Oppenheimer, Jane** (1970). [Baer, Karl Ernst von](https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/baer-karl-ernst-von-0). In *Dictionary of Scientific Biography*, vol. 1. New York: Scribner.
 - <span id="von-baer-1828"></span>**von Baer, Karl Ernst** (1828–37). *Über Entwickelungsgeschichte der Thiere: Beobachtung und Reflexion*, 2 vols ([vol. 1](https://archive.org/details/berentwickelun01baer), 1828; [vol. 2](https://archive.org/details/berentwickelun1837baer), 1837). Königsberg: Gebrüder Bornträger.
+- <span id="von-baer-1853"></span>**von Baer, Karl Ernst** (1853). [Fragments relating to philosophical zoology](https://archive.org/details/scientificmemoi09huxlgoog), tr. T. H. Huxley. In Arthur Henfrey and T. H. Huxley (eds), *Scientific Memoirs: Natural History*, 176–238. London: Taylor and Francis.
+- <span id="von-baer-1876"></span>**von Baer, Karl Ernst** (1876). [Über Darwins Lehre](https://archive.org/details/redengehaltenin04baergoog). In *Reden*, vol. 2. St Petersburg.
 
 ---
 
-See also: [Darwinism](/positioning/subjects/d/darwinism/) · [Evolution in Biology](/positioning/subjects/e/evolution/biology/)
+See also: [Darwinism](/positioning/subjects/d/darwinism/) · [Evolution in biology](/positioning/subjects/e/evolution/biology/)

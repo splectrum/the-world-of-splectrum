@@ -1,16 +1,4 @@
 # Older person pages still to rework, most linked first (page, number of linking pages, counted 2026-12-24). A finished page leaves this list.
-p/parmenides 5
-p/price-h 5
-r/reid 5
-s/schopenhauer 5
-s/simpson 5
-v/voloshinov 5
-v/von-baer 5
-v/von-glasersfeld 5
-w/watson 5
-w/whorf 5
-w/williamson 5
-z/zeh 5
 z/zurek 5
 b/berners-lee 4
 b/buber 4

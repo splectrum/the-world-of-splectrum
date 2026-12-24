@@ -28,7 +28,7 @@ Behaviourism built on two bodies of work that were not themselves behaviourist. 
 
 ## Watson and the founding
 
-The movement began with [Watson](#watson-1913)'s 1913 manifesto ["Psychology as the Behaviorist Views It,"](#watson-1913) which declared that psychology should be a purely objective natural science aimed at the prediction and control of behaviour, studying only what can be observed and setting inner mental events outside its scope. This is **methodological behaviourism** — a directive about what psychology may study. Watson grounded it in classical conditioning and pressed a radical *environmentalism*, the claim that experience rather than inheritance shapes what a person becomes. The detail of his work, and the controversies around it, sit on his [own page](/positioning/persons/w/watson/); what the movement took from him was the objective stance, the conditioning model, and the programmatic ambition.
+The movement began with [Watson](#watson-1913)'s 1913 manifesto ["Psychology as the Behaviorist Views It,"](#watson-1913) which declared that psychology should be a purely objective natural science aimed at the prediction and control of behaviour, studying only what can be observed and setting inner mental events outside its scope. This is **methodological behaviourism** — a directive about what psychology may study. From 1915 Watson grounded it in classical conditioning, and he pressed a radical *environmentalism*, the claim that experience rather than inheritance shapes what a person becomes. The detail of his work, and the controversies around it, sit on his [own page](/positioning/persons/w/watson/); what the movement took from him was the objective stance, the conditioning model, and the programmatic ambition.
 
 ---
 

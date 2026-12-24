@@ -158,6 +158,12 @@ What the reports agree on:
 - **Person pages Grice, Tooby and others, batch 24**: the voice review and the source check were both applied; the last corrections after the second checks were not checked again.
 - **Batch 24, not opened**: most of the books of the twelve (van Fraassen, Grice, Haraway, Buller, Fodor, Trautmann); Lakatos (1970, 1971), Brouwer's papers, the Haraway articles of 1988 and 2015 (refused).
 
+**From batch 25 (older person pages, 2026-12-24).**
+
+- **Common descent page**: states the likeness of the earliest embryos as plain fact; on the hourglass model embryos differ at the start and are most alike in a middle stage.
+- **Person page Darwin**: the open point on unlabelled embryos is settled; Darwin credits von Baer from the third edition (1861), and in 1859 told it of Agassiz.
+- **Batch 25, not opened**: Guthrie, Owen and Russell on Parmenides (from Palmer), most of Price's books, Simpson's books, Voloshinov on reported speech and the essay of 1926, Williamson's books, Harris (1979) beyond the abstract; the last edits after the second checks were not checked again.
+
 ## Lessons of batch 1 for the next batches
 
 - Keep "he held", "he argued" where the page shows the point is disputed; the year in brackets is not enough.

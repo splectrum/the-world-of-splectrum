@@ -37,9 +37,9 @@ The Romantic elevation was short-lived as a philosophical programme — [Hegel's
 
 ## The will and the aesthetic
 
-### Schopenhauer — aesthetic experience as precondition for ethics
+### Schopenhauer — aesthetic experience as the first release
 
-[Arthur Schopenhauer's](#schopenhauer-1818) [*The World as Will and Representation*](#schopenhauer-1818) (1818/1844) places aesthetic contemplation as the first release from the will's blind, purposeless striving — a temporary abolition of individual desire in which the subject perceives reality's essential forms. What places him here is the order of his system: aesthetic experience is a necessary precondition for making the fundamental ethical choice. Without the cognitive clarity that aesthetic will-lessness provides, the compassion that grounds Schopenhauer's ethics cannot arise. Aesthetics logically precedes ethics in his system — not as an alternative to moral life but as its enabling condition.
+[Arthur Schopenhauer's](#schopenhauer-1818) [*The World as Will and Representation*](#schopenhauer-1818) (1818/1844) places aesthetic contemplation as the first release from the will's blind, purposeless striving — a temporary abolition of individual desire in which the subject perceives reality's essential forms. What places him here is the order of his system. [Sandra Shapshay](https://plato.stanford.edu/entries/schopenhauer-aesthetics/) argues that the calm knowledge won in aesthetic experience is what makes it possible to affirm or deny the will, so that aesthetics comes before the last choice of ethics. Compassion itself Schopenhauer held to be seen every day.
 
 ### Nietzsche — existence justified aesthetically (1872)
 
@@ -129,7 +129,7 @@ Each figure names something different as the condition aesthetics provides:
 
 - **Freedom:** Schiller — aesthetic wholeness is the precondition for moral and political freedom.
 - **Access:** Schelling — art accesses what philosophy can only represent in concepts.
-- **Self-knowledge:** Schopenhauer — aesthetic experience is necessary for the ethical choice.
+- **Self-knowledge:** Schopenhauer — on Shapshay's reading, aesthetic experience prepares the choice to affirm or deny the will.
 - **Existence:** Nietzsche — existence is justified aesthetically, not morally or rationally.
 - **Knowledge:** Croce — intuition/expression is the first form of knowledge; everything else presupposes it.
 - **Conscious life:** Collingwood — expression is the foundation of articulate awareness.
