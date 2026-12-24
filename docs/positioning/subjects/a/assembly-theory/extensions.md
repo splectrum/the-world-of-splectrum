@@ -1,67 +1,55 @@
 ---
 layout: default
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 title: "Assembly Theory — Extensions"
-description: "Assembly theory beyond molecules: languages, computers, the cat and the sofa, chips and crystals, the air of planets, and the size of the future."
+description: "Assembly theory beyond molecules: technology as part of life, computer chips and crystals, planetary atmospheres, the size of the future."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Assembly Theory](/positioning/subjects/a/assembly-theory/) > Extensions
 
 # Extensions
 
-Assembly theory began with molecules. One counts how many steps are needed at least to put a thing together, and how many copies of it there are. Can one also count in this way for other things? Here are the proposals, from the nearest to the furthest.
+[Assembly theory](/positioning/subjects/a/assembly-theory/) began with molecules, measured by their *assembly index*, the fewest joining steps that build them, and their *copy number*. These are the proposals for other things.
 
 ---
 
-## Where else could one count steps?
+## Other kinds of object
 
-The authors name a number of things: polymers, the shapes of cells, images, computer programs, "human languages and memes" ([2023](#sharma-2023)). They add at once what is difficult about it. One must be able to say what the steps are. A molecule is put together by joining bonds, and one bond after another can really be joined. What would be the steps by which a language is made? In each case, they write, the task is to find steps that have "a clear physical meaning".
-
-For languages and memes this is a proposal.
+The authors name polymers, the shapes of cells, images, computer programs, "human languages and memes" ([2023](#sharma-2023)). The difficulty, they add, is to find for each kind steps with "a clear physical meaning", as joining bonds has for molecules. The paper names languages and memes but works out neither.
 
 ---
 
-## Why were there no computers at the beginning?
+## Technology and life
 
-The early universe may not have been able to compute, write [Lee Cronin](/positioning/persons/c/cronin/) and [Sara Imari Walker](/positioning/persons/w/walker/) ([2023](#walker-2023)), "simply because not enough history existed yet". First there had to be stars, then the heavier elements, then life, and then tools. A lorry does not fit into an ordinary garage. In the same way there are things that do not fit into a short time.
+**Life** is, for [Michael Lachmann and Sara Imari Walker](#lachmann-2019) (2019), the long line in which things come about that could not have come about otherwise. **Alive** is a thing only while it takes in food and keeps itself going: "The cat and sofa are both life, but only the cat is alive". In a world where nothing had ever lived there would be no sofa either, they argue.
 
----
+**The technosphere.** Walker counts technology as part of life in this sense: it "is not artificially replacing life — it is life" ([2023a](#walker-2023a)). Life and technology together form a *technosphere*, she says ([2024c](#walker-2024c)). [Lee Cronin](/positioning/persons/c/cronin/) and Walker name two great turning points in the history of the Earth: living things coming out of its chemistry, and technology coming out of living things ([2026](#cronin-2026)).
 
-## Is a sofa life?
-
-A sofa is not alive. But in a world in which nothing had ever lived there would be no sofa either. "The cat and sofa are both life, but only the cat is alive", write [Michael Lachmann and Walker](#lachmann-2019) (2019). *Life* is for them the long line in which things come about that could not have come about otherwise. *Alive* is a thing only as long as it takes in food and keeps itself going, as the cat does.
-
-Then technology belongs to the line as well. It "is not artificially replacing life — it is life", writes [Walker](#walker-2023a) (2023). A satellite needs somebody who knows Newton's laws, and this somebody had ancestors. In [2026](#cronin-2026) Cronin and Walker name the two greatest turning points in the history of the Earth. The first was when living things came out of its chemistry. The second was when technology came out of living things.
+**Not enough history.** The early universe may not have been able to compute, "simply because not enough history existed yet" ([Walker and Cronin](#walker-2023), 2023): before there could be a computer, there had to be stars, heavier elements, life and tools.
 
 ---
 
-## Can one tell a chip from a crystal?
+## Materials and technosignatures
 
-A crystal consists of very many atoms, but it repeats the same small piece again and again. A computer chip repeats something too, and what it repeats is large and intricate. [Keith Patarroyo and others](#patarroyo-2025) (2025), among them Walker and Cronin, have worked this out. They count what comes back again and again within a single piece of matter. In this way they want to tell what was made from what has grown, in crystals, in minerals and in microprocessors. Perhaps one could find traces of a foreign technology like this. The paper is a preprint.
-
----
-
-## Can one count for a whole planet?
-
-From the light of a distant planet one can sometimes tell which gases there are around it. [Walker and others](#walker-2026) (2026) propose not to look for a single gas that betrays life. One should count for all the molecules of the air together how few steps are needed to build them all from the bonds that are there. In a first comparison the Earth is ahead. Venus has about the same kinds of bonds, but fewer kinds of molecules. Whether there is a number above which there must be life still has to be shown, they write. This too is a preprint.
+A crystal repeats one small piece again and again; a computer chip repeats pieces that are large and intricate. [Keith Patarroyo and others](#patarroyo-2025) (2025, a preprint), Walker and Cronin among them, count what recurs within a single piece of matter, to tell what has been made from what has grown, in crystals, minerals and microprocessors. Such a measure might find traces of a foreign technology, a *technosignature*. Crystals also come up in [the mineral exchange](/positioning/subjects/a/assembly-theory/the-mineral-exchange/).
 
 ---
 
-## How large is the future?
+## Atmospheres of planets
 
-Cronin and Walker go further still. The more there is, the more can be made from it. So there is more possible now than there was before. "When time is an object, the future is the size of the Universe" ([2023](#walker-2023)). They suppose that the universe is expanding in time and not in space, or that space perhaps comes out of time. This holds if they are on the right track, they say.
-
-In [2026](#cronin-2026) they ask how far chance alone could get. Suppose that there are as many molecules as there are atoms in the universe that we can see, and that only chance puts them together. Then one would come to things of about 71 steps, and no further. It is a very rough estimate, they say, and probably too high.
-
-[Philip Moriarty](#moriarty-2026) (2026) objects that steps are not yet time. One must also know how long each of them lasts. More on this is told under [time as an object](/positioning/subjects/a/assembly-theory/time-as-object/).
+From the light of a distant planet one can sometimes tell which gases surround it. Instead of looking for one gas that betrays life, [Walker and others](#walker-2026) (2026, a preprint) propose to count how few steps are needed to build all the molecules of an atmosphere together from the bonds present. In a first comparison the Earth is ahead of Venus, which has about the same kinds of bonds but fewer kinds of molecules. Whether there is a value above which there must be life remains to be shown, they write.
 
 ---
 
-## A neighbour: how fast does the new come?
+## The size of the future
 
-Take all the things that there are, and count what new ones could be made by joining them. Add these, and count again. For a long time little happens. Then the number shoots up. [Marina Cortês, Stuart Kauffman, Andrew Liddle and Lee Smolin](#cortes-2023) have an equation for this. It may hold for molecules and kinds of animals as well as for inventions and songs. They call it the theory of the *adjacent possible*. The word is [Kauffman's](/positioning/persons/k/kauffman/), and it means what is only one step away from what exists.
+"When time is an object, the future is the size of the Universe", write Walker and Cronin ([2023](#walker-2023)): the more there is, the more can be made from it. If they are right, they add, the universe is expanding in time and not in space, or space perhaps comes out of time. In [2026](#cronin-2026) they estimate that chance alone, with as many molecules as there are atoms in the visible universe, would reach an assembly index of about 71 and no further, a rough figure and probably too high in their own view. [Philip Moriarty](#moriarty-2026) (2026) objects to measuring time in this way: a count of steps gives no time unless one says how long a step lasts. This is told under [time as an object](/positioning/subjects/a/assembly-theory/time-as-object/).
 
-This is a theory of its own. The paper does not mention assembly theory. Jaeger ([2024](#jaeger-2024)) links assembly theory with Kauffman's idea. He does not speak of this equation.
+---
+
+## The adjacent possible
+
+The **adjacent possible** is [Stuart Kauffman](/positioning/persons/k/kauffman/)'s name for what can arise next, given what now exists. He and others have an equation for how the number of things grows when new ones are made by combining those that exist: for a long time little happens, and then it shoots up ([Marina Cortês, Kauffman, Andrew Liddle and Lee Smolin](#cortes-2023)); this is a theory of its own, told on Kauffman's page. [Johannes Jaeger](#jaeger-2024) (2024) links assembly theory with Kauffman's idea.
 
 ---
 
@@ -74,6 +62,7 @@ This is a theory of its own. The paper does not mention assembly theory. Jaeger 
 - <span id="moriarty-2026"></span>**[Moriarty, Philip](https://en.wikipedia.org/wiki/Philip_Moriarty)** (2026). [What time is it in Assembly Space? Cronin and Walker's "The Physics of Causation" fails elementary dimensional analysis](https://arxiv.org/abs/2611.31339). Preprint, arXiv:2611.31339.
 - <span id="patarroyo-2025"></span>**Patarroyo, Keith Y.**, and others, [Sara I. Walker](/positioning/persons/w/walker/) and [Leroy Cronin](/positioning/persons/c/cronin/) among them (2025). [Quantifying the complexity of materials with assembly theory](https://arxiv.org/abs/2502.09750). Preprint, arXiv:2502.09750.
 - <span id="sharma-2023"></span>**Sharma, Abhishek**, Dániel Czégel, Michael Lachmann, Christopher P. Kempes, Sara I. Walker and [Leroy Cronin](/positioning/persons/c/cronin/) (2023). [Assembly theory explains and quantifies selection and evolution](https://doi.org/10.1038/s41586-023-06600-9). *Nature* 622(7982): 321–328.
-- <span id="walker-2023"></span>**[Walker, Sara Imari](/positioning/persons/w/walker/)** and Lee Cronin (2023). [Time is an object](https://aeon.co/essays/time-is-not-an-illusion-its-an-object-with-physical-size). *Aeon*, 19 May 2023 (page title: "Time is not an illusion. It's an object with physical size").
-- <span id="walker-2023a"></span>**[Walker, Sara Imari](/positioning/persons/w/walker/)** (2023a). [AI Is Life](https://www.noemamag.com/ai-is-life/). *Noema*, 27 April 2023.
 - <span id="walker-2026"></span>**[Walker, Sara I.](/positioning/persons/w/walker/)**, Estelle Janin, Evgenya Shkolnik, Louie Slocombe and [Leroy Cronin](/positioning/persons/c/cronin/) (2026). [Searching for life-as-we-don't-know-it: mission-relevant application of assembly theory for exoplanet life detection](https://arxiv.org/abs/2603.11086). Preprint, arXiv:2603.11086.
+- <span id="walker-2023a"></span>**[Walker, Sara Imari](/positioning/persons/w/walker/)** (2023a). [AI Is Life](https://www.noemamag.com/ai-is-life/). *Noema*, 27 April 2023.
+- <span id="walker-2024c"></span>**[Walker, Sara Imari](/positioning/persons/w/walker/)** (2024c). [Physics of life, time, complexity, and aliens](https://lexfridman.com/sara-walker-3-transcript). *Lex Fridman Podcast* 433, transcript.
+- <span id="walker-2023"></span>**[Walker, Sara Imari](/positioning/persons/w/walker/)** and Lee Cronin (2023). [Time is an object](https://aeon.co/essays/time-is-not-an-illusion-its-an-object-with-physical-size). *Aeon*, 19 May 2023 (page title: "Time is not an illusion. It's an object with physical size").

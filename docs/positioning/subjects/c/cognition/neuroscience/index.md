@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 title: "Cognition — Neuroscience"
 description: "Cognition in neuroscience: theories of how a brain learns, what it notices and whether it predicts, with the evidence and the objections to each."
 ---
@@ -9,4 +9,4 @@ description: "Cognition in neuroscience: theories of how a brain learns, what it
 
 # Cognition — Neuroscience
 
-- **[Process models of the brain](/positioning/subjects/c/cognition/neuroscience/process-models/)**: how a brain learns its way, what it notices, and whether it guesses what comes.
+- **[Process models of the brain](/positioning/subjects/c/cognition/neuroscience/process-models/)**: neuronal group selection, global workspace theory, predictive coding and the free energy principle.

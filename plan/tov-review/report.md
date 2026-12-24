@@ -204,6 +204,10 @@ What the reports agree on:
 - **Tajfel, harassment paragraph taken off** (your rule of 23 December, *Ideas first*), with its three references. It held against the source, and the December site review had praised it. Say if it should go back.
 - **Post of 11 April 2026** (your text, not changed): "The first assembler" is often said but disputed; "written by hand in binary" was not found, and the EDSAC started with Wheeler's orders, set on switches.
 
+### Subject pages, batch 1
+
+- **The subordination of aesthetics.** The page is rebuilt under plain headings. Its title and H1 still state a thesis that the body gives only to Arthur Danto, who says it of art (author point 76). Keep the title, or rename it?
+
 ## Lessons of batch 1 for the next batches
 
 - Keep "he held", "he argued" where the page shows the point is disputed; the year in brackets is not enough.

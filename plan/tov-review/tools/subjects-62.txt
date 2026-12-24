@@ -2,12 +2,6 @@
 # Jules, 2026-12-24: after the person pages, rework these in batches, commit and push after each,
 # then wait for Jules's review. Rework only these; pages that link to them may be corrected.
 # Paths under docs/positioning/subjects/. Remove a line when its batch is committed.
-a/aesthetics-in-philosophy/the-subordination-arc
-a/assembly-theory/other-reception
-a/assembly-theory/extensions
-c/cognition/index
-c/cognition/philosophy/core
-c/cognition/neuroscience/process-models
 c/complex-adaptive-systems/key-persons
 c/complex-adaptive-systems/contested-receptions
 c/complex-adaptive-systems/adjacent-traditions

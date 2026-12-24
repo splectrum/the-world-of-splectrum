@@ -1,69 +1,85 @@
 ---
 layout: default
 title: "The subordination of aesthetics"
-description: "Has art to do with truth and a good life? Plato's painter, Aristotle, Baumgarten, Kant, Hegel, an evil film, and how much aesthetics counts in philosophy."
-lastmod: 2026-12-23
+description: "Art, truth and a good life in philosophy: Plato on imitation and beauty, Aristotle, Baumgarten, Kant, Hegel, and the standing of aesthetics."
+lastmod: 2026-12-24
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [The standing of aesthetics](/positioning/subjects/a/aesthetics-in-philosophy/) > The subordination arc
 
 # The subordination of aesthetics
 
-A carpenter makes a bed. A painter paints how it looks from one side. So the painter is further away from what a bed is, says Socrates in [Plato](/positioning/persons/p/plato/)'s [*Republic*](#plato-1892a). And in the theatre we enjoy it when a hero wails in a way of which we should be ashamed ourselves. In a good city there is therefore room only for hymns to the gods and praise of famous men. Has art to do with the truth, and with a good life? Philosophers have asked this ever since, and with it how important it is to think about art and beauty at all.
+This page follows two questions from [Plato](/positioning/persons/p/plato/) to today: what art has to do with truth and a good life, and how much the thinking about art and beauty counts in philosophy.
 
 ---
 
-## Is beauty as dangerous as art?
+## Plato: imitation and beauty
 
-For Plato it is not. In the [*Symposium*](#plato-1892h) somebody falls in love with one beautiful body. Then he sees that others are beautiful too. He goes on to beautiful ways of living, to beautiful knowledge and at last to the beautiful itself. So art leads away from the truth, and beauty leads up to it ([Nickolas Pappas](#pappas-2024) sets the two side by side). And if somebody can defend the poets, they may come back, says Socrates.
+**Imitation** (*mimesis*) is Plato's word for what painters and poets do. In the [*Republic*](#plato-1892a) there is the Form of a bed, what a bed is; a carpenter makes a bed after it; a painter paints how that bed looks from one side. The painter is thus further from the truth than the carpenter. And in the theatre we enjoy a hero's wailing, of which we should be ashamed in ourselves. So the good city keeps only hymns to the gods and praise of good men, and the other poets may return if somebody can defend them.
 
----
-
-## What does one learn from a play?
-
-[Aristotle](/positioning/persons/a/aristotle/) defends them. Children learn by imitating. We like to look even at pictures of things that we should not like to meet. The historian tells what has happened, and the poet what might happen. So poetry is "a more philosophical and a higher thing than history" ([*Poetics*](#aristotle-1902) 9). It says what people of a certain kind will do. In a tragedy we feel pity and fear, and through them something happens to these feelings. He calls it *katharsis*. What he meant is disputed.
-
-In the Middle Ages one asked rather what beauty is. "Beautiful things are those which please when seen," writes [Thomas Aquinas](/positioning/persons/a/aquinas/) ([*Summa*](#aquinas-1947) I, q. 5). Is everything that exists beautiful, just as for him everything that exists is good? His readers still dispute this ([Michael Spicher](#spicher-iep)).
+**Beauty** he treats the opposite way. In the [*Symposium*](#plato-1892h) love of one beautiful body leads to love of beautiful ways of living, of knowledge and at last of the beautiful itself. Art leads away from the truth, and beauty leads up to it ([Nickolas Pappas](#pappas-2024)).
 
 ---
 
-## Is *art* a modern idea?
+## Aristotle
 
-Today painting, music, poetry and architecture belong together for us. For the Greeks they did not, or not in this way. This grouping, wrote [Paul Oskar Kristeller](#kristeller-1951) (1951), "did not assume definite shape before the eighteenth century". [James Porter](#porter-2009) (2009) answers that there never was such a fixed system, not even then. For [James Young](#young-2015) (2015) the ancients already had it: poetry, painting, music, sculpture and dance were for them the arts that imitate.
+**Poetry as learning.** [Aristotle](/positioning/persons/a/aristotle/) defends the poets. Imitating is natural to us and a way of learning. The historian tells what has happened, the poet what might happen, so poetry is "a more philosophical and a higher thing than history" ([*Poetics*](#aristotle-1902) 9). Tragedy rouses pity and fear and works a *katharsis* of them; what he meant by it is disputed.
 
----
-
-## A name, and three answers
-
-[Alexander Baumgarten](/positioning/persons/b/baumgarten/) gave the subject its name in [1735](#baumgarten-1735). It is to be a science of what we know through the senses. Is this not beneath a philosopher? He answered that "the philosopher is a man among men", and that this is "such a major part of human cognition" ([*Aesthetica*](#baumgarten-1750) § 6). He himself called it a *lower* kind of knowledge. But he did not mean that it is only a worse kind of reason, says Guyer. It has a perfection of its own.
-
-In the eighteenth century [Paul Guyer](#guyer-2026) finds three answers to Plato's question. *Art shows us something true.* So thought Baumgarten too. *Art moves us*, and this is a good part of its worth. So the Frenchman Jean-Baptiste Du Bos. *Beauty sets our powers playing*, and need not be good for anything else. So Joseph Addison and [Francis Hutcheson](/positioning/persons/h/hutcheson/), and later Kant.
+He also divided knowledge by its aim: *theoretical* knowledge seeks truth, *practical* knowledge how to act, *productive* knowledge how to make things. The art of poetry belongs to the third.
 
 ---
 
-## A rose, and a thing of the past
+## The Middle Ages
 
-I find a rose beautiful. I do not want to have it, and I do not learn anything about roses by this. And yet I expect everybody to agree. How is this possible? This is [Kant](/positioning/persons/k/kant/)'s question ([1790](#kant-1790)). When I look at it, imagination and understanding play together, and in this we are all alike. Taste gives no knowledge. But beauty is for him a symbol of the good.
-
-For [Hegel](/positioning/persons/h/hegel/) ([1835](#hegel-1835)) art does show us something true, the same as religion and philosophy. It shows it to the senses. The Greeks saw their gods in the statues. For us this is no longer enough. Therefore "art, considered in its highest vocation, is and remains for us a thing of the past". This does not mean art stops being produced. Hegel hopes that it will become better and better ([Stephen Houlgate](#houlgate-2024) points this out).
-
-What philosophers have said for whom art comes first is told under [the counter-current](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/).
+**Is beauty a transcendental?** The *transcendentals* are what can be said of everything that is, such as one, true and good. "Beautiful things are those which please when seen," wrote [Thomas Aquinas](/positioning/persons/a/aquinas/) ([*Summa*](#aquinas-1947) I, q. 5). Whether beauty belongs to the transcendentals for him is disputed: Jan Aertsen holds that it does not, Jacques Maritain, Étienne Gilson and Umberto Eco that it does ([Michael Spicher](#spicher-iep)).
 
 ---
 
-## Can a beautiful film be evil?
+## The modern system of the arts
 
-In *Triumph of the Will* Leni Riefenstahl made a powerful film of a rally of the National Socialists. Is it a good film? Some say yes. What is bad about it does not concern it as art. Others say that one cannot always separate this. The film, says Mary Devereaux, wants us to find the regime beautiful. Whoever sees through this can no longer enter into it, however good the pictures are. So it fails as a film too, or in part. [Ella Peek](#peek-iep) goes through these answers.
-
-**And knowledge?** Does one know more after reading a novel? No, said Jerome Stolnitz: art yields no truths. Others hold that one learns to see something that cannot be put into a sentence ([Sarah Worth](#worth-iep)). "Is there to be no knowledge in art?" asks [Gadamer](/positioning/persons/g/gadamer/) too ([1960](#gadamer-1960)).
+**The modern system of the arts** is the grouping of painting, sculpture, architecture, music and poetry as one family. It "did not assume definite shape before the eighteenth century", [Paul Oskar Kristeller](#kristeller-1951) argued (1951). [James Porter](#porter-2009) (2009) answers that there never was such a fixed system, and [James Young](#young-2015) (2015) that the ancients already had it, in the arts that imitate.
 
 ---
 
-## How much does it count in philosophy?
+## Baumgarten and the eighteenth century
 
-[Arthur Danto](#danto-1986) (1986) thought that philosophers have always wanted to make art harmless. Plato drove it out. Later one said that it only gives pleasure, and wants nothing. Then it is free, but it no longer matters. [Noël Carroll](#carroll-2016) (2016) thinks that this is perhaps exaggerated, but that it "points us in the direction of truth". Guyer tells the story in another way: Aristotle already answered Plato, and the argument has gone on since.
+**Aesthetics.** [Alexander Baumgarten](/positioning/persons/b/baumgarten/) gave the subject its name in [1735](#baumgarten-1735), from the Greek word for perceiving. It is to be the science of what we know through the senses, and beauty is the perfection of such knowledge ([*Aesthetica*](#baumgarten-1750), 1750). He expected the objection that this is beneath a philosopher, and answered that "the philosopher is a man among men" and that this is "such a major part of human cognition". He called it a *lower* kind of knowledge; [Paul Guyer](#guyer-2026) reads him as giving it a perfection of its own, beside that of reason.
 
-It is another question how much the subject counts among philosophers today. [Nick Wiltsher](#wiltsher-2017) (2017) finds that it stands at the edge. In the twenty years or so after 1945, he says, those who worked on it settled on a few narrow questions about art, and this has marked it ever since. This can be changed, and it is changing. [Mary Devereaux](#devereaux-2001) (2001) also sees it at the edge, but not because it belongs there.
+**Three answers to Plato.** Guyer finds three in the eighteenth century. Art shows us something true, as Baumgarten held too. Art moves us, and this is much of its worth, as Jean-Baptiste Du Bos held. Beauty sets our powers in free play and needs no other justification: Joseph Addison and [Francis Hutcheson](/positioning/persons/h/hutcheson/), and later Kant. The pleasure in beauty does not depend on any advantage to us, Hutcheson held; such pleasure is called *disinterested* ([James Shelley](#shelley-2026)).
+
+---
+
+## Kant
+
+**The judgement of taste**, "this is beautiful", rests on a feeling and still claims that everyone should agree, [Immanuel Kant](/positioning/persons/k/kant/) held ([1790](#kant-1790)). The pleasure is *disinterested*: we do not want to have or use the thing. In it imagination and understanding are in *free play*, powers that everybody needs in order to know anything, and so we may expect the pleasure of everybody. Taste gives no knowledge of the object, but beauty is for him a symbol of the morally good.
+
+---
+
+## Hegel
+
+**The end of art.** For [Georg Wilhelm Friedrich Hegel](/positioning/persons/h/hegel/) art, religion and philosophy have the same content, in the form of the senses, of images and of thought. The Greeks met their gods in statues. We no longer look for the highest truth in art, he held, but in religion and philosophy, and so in its highest task it is for us "a thing of the past" ([lectures on aesthetics](#hegel-1835)). He did not mean that no more art would be made, and hoped that it would rise ever higher ([Stephen Houlgate](#houlgate-2024)).
+
+Those for whom something aesthetic comes first are told under [the counter-current](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/).
+
+---
+
+## Art and morals
+
+**Can a work be good as art and bad morally?** Leni Riefenstahl's *Triumph of the Will* is a powerfully made film of a National Socialist rally. *Autonomism* holds that a moral fault is no fault of a work as art. *Moderate moralism*, Noël Carroll's position, holds that it sometimes is; *ethicism*, Berys Gaut's, holds that it always counts against the work to that extent. Mary Devereaux argues of the film that it wants us to find the regime beautiful, so that whoever sees through this cannot fully enter into it ([Ella Peek](#peek-iep)).
+
+---
+
+## Art and knowledge
+
+**Do we learn from art?** Jerome Stolnitz answered no: art yields no truths of its own. Others hold that it lets us see and understand what cannot be put into a statement ([Sarah Worth](#worth-iep)). "Is there to be no knowledge in art?" asked [Hans-Georg Gadamer](/positioning/persons/g/gadamer/) ([1960](#gadamer-1960)).
+
+---
+
+## The standing of aesthetics
+
+**Art made harmless.** Philosophy has worked from the start to deprive art of any part in life, the American philosopher Arthur Danto argued: Plato drove it out, and the later doctrine that it only pleases and wants nothing left it free and harmless ([1986](#danto-1986); [Noël Carroll](#carroll-2016)). Carroll thinks that Danto may exaggerate, but that he points in the direction of the truth. Guyer tells a continuing argument instead, in which Aristotle already answered Plato.
+
+**At the edge today.** How much the subject counts among philosophers is another question. [Nick Wiltsher](#wiltsher-2017) (2017) finds that it stands at the edge, because those who worked on it in the twenty years or so after 1945 settled on a few narrow questions about art; he holds that this can change and is changing. [Mary Devereaux](#devereaux-2001) (2001) rejects the view that it is marginal by nature: it is an integral part of philosophy. But few graduate programmes in Britain and America, she wrote, asked for any acquaintance with it, few departments had anybody to teach it, and it was seldom thought of when they hired.
 
 ---
 
@@ -80,13 +96,14 @@ It is another question how much the subject counts among philosophers today. [Ni
 - <span id="guyer-2026"></span>**[Guyer, Paul](https://en.wikipedia.org/wiki/Paul_Guyer)** (2026). [18th century German aesthetics](https://plato.stanford.edu/entries/aesthetics-18th-german/). *Stanford Encyclopedia of Philosophy* (first published 16 January 2007; substantive revision 6 May 2026).
 - <span id="hegel-1835"></span>**[Hegel, Georg Wilhelm Friedrich](/positioning/persons/h/hegel/)** (1835–38). *Vorlesungen über die Ästhetik*, ed. Heinrich Gustav Hotho, 3 vols. Berlin: Duncker und Humblot. Quoted from *Aesthetics: Lectures on Fine Art*, tr. T. M. Knox, 2 vols. Oxford: Clarendon Press, 1975.
 - <span id="houlgate-2024"></span>**Houlgate, Stephen** (2024). [Hegel's aesthetics](https://plato.stanford.edu/entries/hegel-aesthetics/). *Stanford Encyclopedia of Philosophy* (first published 20 January 2009; substantive revision 3 April 2024).
-- <span id="kant-1790"></span>**[Kant, Immanuel](/positioning/persons/k/kant/)** (1790). [*Critik der Urtheilskraft*](https://archive.org/details/11273291bsb). Berlin and Libau: Lagarde und Friederich. Quoted from [*Kant's Critique of Judgement*](https://www.gutenberg.org/ebooks/48433), tr. J. H. Bernard, 2nd edition. London: Macmillan, 1914.
+- <span id="kant-1790"></span>**[Kant, Immanuel](/positioning/persons/k/kant/)** (1790). [*Critik der Urtheilskraft*](https://archive.org/details/11273291bsb). Berlin and Libau: Lagarde und Friederich. In English: [*Kant's Critique of Judgement*](https://www.gutenberg.org/ebooks/48433), tr. J. H. Bernard, 2nd edition. London: Macmillan, 1914.
 - <span id="kristeller-1951"></span>**[Kristeller, Paul Oskar](https://en.wikipedia.org/wiki/Paul_Oskar_Kristeller)** (1951–52). The modern system of the arts: a study in the history of aesthetics. *Journal of the History of Ideas* [12(4)](https://doi.org/10.2307/2707484): 496ff.; [13(1)](https://doi.org/10.2307/2707724): 17ff.
 - <span id="pappas-2024"></span>**Pappas, Nickolas** (2024). [Plato's aesthetics](https://plato.stanford.edu/entries/plato-aesthetics/). *Stanford Encyclopedia of Philosophy* (first published 27 June 2008; substantive revision 22 July 2024).
 - <span id="peek-iep"></span>**Peek, Ella** (n.d.). [Ethical criticism of art](https://iep.utm.edu/ethical-criticism-of-art/). *Internet Encyclopedia of Philosophy*.
 - <span id="plato-1892a"></span>**[Plato](/positioning/persons/p/plato/)**. [*Republic*](https://archive.org/details/b24750189_0003), X. Trans. [Benjamin Jowett](https://en.wikipedia.org/wiki/Benjamin_Jowett), in *The Dialogues of Plato*, 3rd edition, vol. 3. Oxford: Clarendon Press, 1892.
 - <span id="plato-1892h"></span>**[Plato](/positioning/persons/p/plato/)**. [*Symposium*](https://archive.org/details/b24750189_0001). Trans. [Benjamin Jowett](https://en.wikipedia.org/wiki/Benjamin_Jowett), in *The Dialogues of Plato*, 3rd edition, vol. 1. Oxford: Clarendon Press, 1892.
 - <span id="porter-2009"></span>**Porter, James I.** (2009). [Is art modern? Kristeller's "Modern System of the Arts" reconsidered](https://doi.org/10.1093/aesthj/ayn054). *British Journal of Aesthetics* 49(1): 1–24.
+- <span id="shelley-2026"></span>**Shelley, James** (2026). [18th century British aesthetics](https://plato.stanford.edu/entries/aesthetics-18th-british/). *Stanford Encyclopedia of Philosophy* (first published 6 July 2006; substantive revision 20 December 2026).
 - <span id="spicher-iep"></span>**Spicher, Michael R.** (n.d.). [Medieval theories of aesthetics](https://iep.utm.edu/medieval-theories-of-aesthetics/). *Internet Encyclopedia of Philosophy*.
 - <span id="wiltsher-2017"></span>**Wiltsher, Nick** (2017). [Lonely arts: the status of aesthetics as a sub-discipline](https://doi.org/10.1111/meta.12260). *Metaphilosophy* 48(5): 798–812.
 - <span id="worth-iep"></span>**Worth, Sarah E.** (n.d.). [Art and epistemology](https://iep.utm.edu/art-and-epistemology/). *Internet Encyclopedia of Philosophy*.

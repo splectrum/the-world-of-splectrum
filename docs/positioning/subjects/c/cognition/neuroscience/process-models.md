@@ -1,55 +1,65 @@
 ---
 layout: default
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 title: "Process Models of the Brain"
-description: "Three theories of what a brain does: Edelman on selection, Baars and Dehaene on the global workspace, Rao, Ballard and Friston on prediction, with critics."
+description: "Theories of what a brain does: neuronal group selection, the global workspace, predictive coding and the free energy principle, with critics."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Cognition](/positioning/subjects/c/cognition/) > Neuroscience > Process models
 
 # Process Models of the Brain
 
-What does a brain do when it learns something, when it notices something, when it sees? Three theories are told here. Each answers a different question, and there are attempts to join them, the second with the third for example.
+This page gathers theories that say how a brain works as a process: how it forms, which of its contents become conscious, and whether it predicts what its senses will report. They answer different questions.
 
 ---
 
-## How does a brain find its way?
+## Neuronal group selection
 
-The world does not tell us what is in it. There are no labels on things. And in the genes there is not enough room to lay down all the connections in a brain. How does it come to know what is what?
+**The theory of neuronal group selection**, or *Neural Darwinism*, is [Gerald Edelman](/positioning/persons/e/edelman/)'s view that the brain is not programmed like a computer but formed by selection, as the body does not design an antibody for a germ but selects one that already fits ([1987](#edelman-1987)). What is selected are *neuronal groups*, cells that mostly fire together, and the selection happens within one body during its lifetime. It has three parts ([Edelman and others](#edelman-2011), 2011).
 
-[Gerald Edelman](/positioning/persons/e/edelman/) compared it with how the body fends off germs. It has a very large stock of different antibodies, and those that happen to fit multiply. So it is in the brain, he wrote in [*Neural Darwinism*](#edelman-1987) (1987). While it grows, nerve cells connect in very many ways, and no two brains become the same. What one then lives through makes some connections stronger and others weaker. It is always groups of cells that are chosen. Something inborn says what is good and bad for us.
+**Developmental selection** is the forming of very many different circuits while the brain grows, the *primary repertoire*; the genes cannot determine every connection. **Experiential selection** is the strengthening and weakening of connections by what the animal experiences, guided by inborn *value systems* that mark what is good or bad for it; the result is the *secondary repertoire*. That experience strengthens connections between nerve cells was already proposed by [Donald Hebb](#hebb-1949) (1949).
 
-Different groups can do the same thing, as one can lift an arm with different muscles. And distant groups are joined because they signal to each other all the time, to and fro.
+**Reentry**, the third part, is the constant passing of signals between brain areas in both directions, which brings their activity into step. **Degeneracy** is the ability of parts with a different structure to do the same thing, as different muscles can lift one arm ([Edelman and Joseph Gally](#edelman-2001), 2001).
 
-That learning strengthens connections had already been said by Donald [Hebb](#hebb-1949) in 1949.
-
-**Is this Darwin?** Nearly every theory of nerve networks says that connections become stronger or weaker, wrote [Francis Crick](/positioning/persons/c/crick/) ([1989](#crick-1989)). The comparison adds nothing, he found. And in evolution what succeeds is copied, objected [Chrisantha Fernando, Eörs Szathmáry and Phil Husbands](#fernando-2012) (2012). A group of nerve cells is not copied. It only becomes stronger. The biologist Richard Michod defends the comparison.
+The world carries no labels, Edelman holds, so the brain has to sort what it meets into kinds by itself, by selection and reentry.
 
 ---
 
-## What do we notice?
+## Global workspace theory
 
-In the brain very much goes on at once, and we are aware of very little of it. Why is this so?
+**Global workspace theory** says that what is conscious is what is made available to the whole brain ([Bernard Baars](#baars-1988), 1988). Many specialised processes work side by side without consciousness. What gains the *global workspace* is *broadcast* to all of them. *Competition* between groups of nerve cells decides what that is, and *limited capacity* means that we are conscious of few things, one after another. [Baars](/positioning/persons/b/baars/) compares a broadcast to a fire alarm: nobody knows beforehand who can help, so everybody must hear it ([Baars and others](#baars-2013)).
 
-[Bernard Baars](/positioning/persons/b/baars/) ([1988](#baars-1988)) thinks of a great many specialists who all work at the same time, and of one place from which something can be made known to all. He compares it with a fire alarm ([2013](#baars-2013)). One does not know who can help, and so everybody must hear it. But only one thing at a time can be announced. This he calls the *global workspace*. It is a theory of what is conscious. Most of what the brain does goes on without it.
+**The global neuronal workspace** is the model that places the workspace in nerve cells with long connections, above all in the front of the brain ([Stanislas Dehaene, Michel Kerszberg and Jean-Pierre Changeux](#dehaene-1998), 1998). **Ignition** is Dehaene and Changeux's word for the sudden spread of activity by which a content becomes conscious: below a *threshold* the activity fades, and above it, it sustains itself ([2005](#dehaene-2005)). When a digit is shown briefly and then hidden by letters (*masking*), the brain's response to digits that are seen parts from its response to unseen ones after about 300 milliseconds ([Antoine Del Cul and others](#del-cul-2007), 2007).
 
-Stanislas [Dehaene, Michel Kerszberg and Jean-Pierre Changeux](#dehaene-1998) (1998) looked for it among the nerve cells. Some have long connections to many parts of the brain. When something becomes conscious, these should suddenly become active together, far and wide. They call this *ignition* ([2020](#mashour-2020)).
+**The dynamic core** is, for Edelman, a changing set of nerve cell groups, joined by reentry, from which consciousness arises. It and the workspace complement each other, he, Gally and Baars hold: a broadcast would be like a snapshot of the core at one moment ([2011](#edelman-2011)).
 
-**Against it.** Knowing about something is not yet experiencing it, says [Ned Block](#block-1995) (1995). The workspace explains at most the first. In a large experiment, which followers of rival theories had planned together, ignition was mostly missing when the picture disappeared ([2025](#cogitate-2025)). Lionel [Naccache and others](#naccache-2025) object that one should have compared what is seen with what is not.
-
-**Other answers.** For [Victor Lamme](#lamme-2006) (2006) it is enough that signals run back within the part of the brain that sees. Others say that one is conscious of something only if one also represents that one is seeing it (David Rosenthal, Hakwan Lau). For Giulio Tononi consciousness is integrated information: the whole carries more than its parts do added together. This theory did not come off unharmed in the experiment either. ([Wayne Wu](#wu-2024) sets the theories side by side.)
+**Other theories of consciousness.** For [Victor Lamme](#lamme-2006) (2006) signals running back within the sensory areas, *recurrent processing*, are enough. *Higher-order theories* (David Rosenthal, Hakwan Lau) hold that a state is conscious only if one also represents being in it. Giulio Tononi's *integrated information theory* measures consciousness by how far a system integrates information. [Wayne Wu and Jorge Morales](#wu-2024) set the theories side by side.
 
 ---
 
-## Does the brain guess?
+## Predictive coding and the free energy principle
 
-One could think that light falls into the eye, and then the brain works out what is there. Or is it the other way round? The brain guesses what will come, and looks only at what is different.
+**Predictive coding** is the idea that the brain guesses what will come. Higher levels send predictions down, and only what does not fit, the *prediction error*, is passed up. [Rajesh Rao and Dana Ballard](#rao-1999) (1999) built such a model of vision. It has been used to explain *binocular rivalry*: when each eye is shown a different picture, one sees now one and now the other, since the guess that explains one leaves the other unexplained ([Cameron Buckner and James Garson](#buckner-2019)). As a general account of the mind it is called *predictive processing*, developed by [Andy Clark](/positioning/persons/c/clark-a/) and Jakob Hohwy.
 
-[Rajesh Rao and Dana Ballard](#rao-1999) (1999) built a model of this for seeing. Each level predicts what the level below is doing. Only the error is passed on upwards, until the guess is right. This is *predictive coding*. An example is given for it. One eye is shown one picture and the other eye another. One does not see a mixture but now the one and now the other. The guess that explains the one picture leaves the other unexplained, and so the error grows until it tips over ([Cameron Buckner and James Garson](#buckner-2019) describe it).
+**The free energy principle** is [Karl Friston](/positioning/persons/f/friston/)'s statement that whatever lives must keep low the surprise its senses give it ([2006](#friston-2006); [2010](#friston-2010)). Surprise is meant statistically, as how improbable a state is for such a being. Since it cannot be calculated, a living thing keeps low a quantity that is never smaller, the *free energy*. The brain, on this view, is a *generative model* of its world: a model from which one can work out what the senses should report.
 
-[Karl Friston](/positioning/persons/f/friston/) made something much more general of it ([2010](#friston-2010)). Whatever lives must see to it that it is not surprised too much. Either it changes its picture of the world, or it changes the world. This is the *free energy principle*. It does not say how a brain does it. Friston himself says that one cannot refute it, but only the models that are built with it.
+**Active inference** is the thought that acting serves the same end: either I change my model until it fits what I sense, or I act until I sense what I expected ([Friston and others](#friston-2009), 2009).
 
-**Against it.** Nerve cells respond less when something is expected, and this fits. But [Kevin Walsh and others](#walsh-2020) (2020) went through the measurements. They found the support "mixed", though no "clear-cut counterevidence" either. What kind of statement the principle is remains unclear, find [Matteo Colombo and Cory Wright](#colombo-2021) (2021). If I do not want to be surprised, why do I not sit down in a dark room and stay there? Because we do not expect to sit in the dark, answers [Friston](#friston-2012) (2012), and so it would surprise us. For [Daniel Little and Friedrich Sommer](#little-2013) (2013) this is not enough. In [ecological psychology](/positioning/subjects/e/ecological-psychology/), finally, nothing has to be guessed, because the light already holds what we need.
+---
+
+## Criticism
+
+**Is it like evolution?** Almost every theory of nerve networks lets connections grow stronger or weaker, objected [Francis Crick](/positioning/persons/c/crick/) ([1989](#crick-1989)), and [Chrisantha Fernando, Eörs Szathmáry and Phil Husbands](#fernando-2012) (2012) add that a group of nerve cells is not copied, as what succeeds in evolution is. Richard Michod defends the likeness: groups that respond differently are for him like organisms that reproduce differently (in [Fernando and others](#fernando-2012)).
+
+**Access is not yet experience.** [Ned Block](#block-1995) (1995) distinguishes *access consciousness*, a content's being available for thinking and speaking, from *phenomenal consciousness*, what an experience is like. Dehaene's account does not say which of the two it is meant to explain ([Wu and Morales](#wu-2024)).
+
+**A joint test.** Followers of rival theories planned a test together. Both Dehaene's model and integrated information theory failed some of their predictions, and ignition was mostly missing when a picture disappeared ([Cogitate Consortium](#cogitate-2025), 2025). [Lionel Naccache and others](#naccache-2025) object that seen pictures should have been compared with unseen ones.
+
+**The free energy principle cannot be refuted.** As a mathematical statement it is "not falsifiable", Friston and others grant; what can be tested are the models built with it ([2023](#friston-2023)). What kind of statement it is remains unclear, object [Matteo Colombo and Cory Wright](#colombo-2021) (2021). Whoever avoids surprise should stay in a dark room, others object. We do not expect to be in the dark, Friston answers, and so it would surprise us. The exchange is told under [Karl Friston](/positioning/persons/f/friston/).
+
+**The evidence for prediction is mixed.** Nerve cells respond less when something is expected, which fits; but [Kevin Walsh and others](#walsh-2020) (2020) found the measurements as a whole mixed.
+
+**Nothing has to be guessed.** [Ecological psychology](/positioning/subjects/e/ecological-psychology/), following James Gibson, denies the premise: the light already holds what a perceiver needs.
 
 ---
 
@@ -62,15 +72,19 @@ One could think that light falls into the eye, and then the brain works out what
 - <span id="cogitate-2025"></span>**Cogitate Consortium** (2025). [Adversarial testing of global neuronal workspace and integrated information theories of consciousness](https://doi.org/10.1038/s41586-025-08888-1). *Nature* 642: 133–142.
 - <span id="colombo-2021"></span>**Colombo, Matteo** and Cory Wright (2021). [First principles in the life sciences: the free-energy principle, organicism, and mechanism](https://doi.org/10.1007/s11229-018-01932-w). *Synthese* 198(Suppl 14): 3463–3488.
 - <span id="crick-1989"></span>**[Crick, Francis](/positioning/persons/c/crick/)** (1989). [Neural Edelmanism](https://doi.org/10.1016/0166-2236%2889%2990019-2). *Trends in Neurosciences* 12(7): 240–248.
+- <span id="dehaene-2005"></span>**[Dehaene, Stanislas](https://en.wikipedia.org/wiki/Stanislas_Dehaene)** and [Jean-Pierre Changeux](https://en.wikipedia.org/wiki/Jean-Pierre_Changeux) (2005). [Ongoing spontaneous activity controls access to consciousness: a neuronal model for inattentional blindness](https://doi.org/10.1371/journal.pbio.0030141). *PLOS Biology* 3(5): e141.
 - <span id="dehaene-1998"></span>**[Dehaene, Stanislas](https://en.wikipedia.org/wiki/Stanislas_Dehaene)**, Michel Kerszberg and [Jean-Pierre Changeux](https://en.wikipedia.org/wiki/Jean-Pierre_Changeux) (1998). [A neuronal model of a global workspace in effortful cognitive tasks](https://doi.org/10.1073/pnas.95.24.14529). *Proceedings of the National Academy of Sciences* 95(24): 14529–14534.
+- <span id="del-cul-2007"></span>**Del Cul, Antoine**, Sylvain Baillet and [Stanislas Dehaene](https://en.wikipedia.org/wiki/Stanislas_Dehaene) (2007). [Brain dynamics underlying the nonlinear threshold for access to consciousness](https://doi.org/10.1371/journal.pbio.0050260). *PLOS Biology* 5(10): e260.
 - <span id="edelman-1987"></span>**[Edelman, Gerald M.](/positioning/persons/e/edelman/)** (1987). *Neural Darwinism: The Theory of Neuronal Group Selection*. New York: Basic Books.
+- <span id="edelman-2001"></span>**[Edelman, Gerald M.](/positioning/persons/e/edelman/)** and Joseph A. Gally (2001). [Degeneracy and complexity in biological systems](https://doi.org/10.1073/pnas.231499798). *Proceedings of the National Academy of Sciences* 98(24): 13763–13768.
+- <span id="edelman-2011"></span>**[Edelman, Gerald M.](/positioning/persons/e/edelman/)**, Joseph A. Gally and [Bernard J. Baars](/positioning/persons/b/baars/) (2011). [Biology of consciousness](https://doi.org/10.3389/fpsyg.2011.00004). *Frontiers in Psychology* 2: 4.
 - <span id="fernando-2012"></span>**Fernando, Chrisantha**, [Eörs Szathmáry](https://en.wikipedia.org/wiki/E%C3%B6rs_Szathm%C3%A1ry) and Phil Husbands (2012). [Selectionist and evolutionary approaches to brain function: a critical appraisal](https://doi.org/10.3389/fncom.2012.00024). *Frontiers in Computational Neuroscience* 6: 24.
 - <span id="friston-2010"></span>**[Friston, Karl](/positioning/persons/f/friston/)** (2010). [The free-energy principle: a unified brain theory?](https://doi.org/10.1038/nrn2787) *Nature Reviews Neuroscience* 11(2): 127–138.
-- <span id="friston-2012"></span>**[Friston, Karl](/positioning/persons/f/friston/)**, Christopher Thornton and Andy Clark (2012). [Free-energy minimization and the dark-room problem](https://doi.org/10.3389/fpsyg.2012.00130). *Frontiers in Psychology* 3: 130.
+- <span id="friston-2023"></span>**[Friston, Karl](/positioning/persons/f/friston/)** and others (2023). [The free energy principle made simpler but not too simple](https://arxiv.org/abs/2201.06387). *Physics Reports* 1024: 1–29.
+- <span id="friston-2006"></span>**[Friston, Karl](/positioning/persons/f/friston/)**, James Kilner and Lee Harrison (2006). [A free energy principle for the brain](https://doi.org/10.1016/j.jphysparis.2006.10.001). *Journal of Physiology-Paris* 100(1–3): 70–87.
+- <span id="friston-2009"></span>**[Friston, Karl](/positioning/persons/f/friston/)**, Jean Daunizeau and Stefan J. Kiebel (2009). [Reinforcement learning or active inference?](https://doi.org/10.1371/journal.pone.0006421) *PLoS ONE* 4(7): e6421.
 - <span id="hebb-1949"></span>**[Hebb, Donald O.](https://en.wikipedia.org/wiki/Donald_O._Hebb)** (1949). *The Organization of Behavior*. New York: Wiley.
 - <span id="lamme-2006"></span>**Lamme, Victor A. F.** (2006). [Towards a true neural stance on consciousness](https://doi.org/10.1016/j.tics.2006.09.001). *Trends in Cognitive Sciences* 10(11): 494–501.
-- <span id="little-2013"></span>**Little, Daniel Ying-Jeh** and Friedrich Tobias Sommer (2013). [Maximal mutual information, not minimal entropy, for escaping the "Dark Room"](https://doi.org/10.1017/S0140525X12002415). *Behavioral and Brain Sciences* 36(3): 220–221. The abstract quoted.
-- <span id="mashour-2020"></span>**Mashour, George A.**, Pieter Roelfsema, [Jean-Pierre Changeux](https://en.wikipedia.org/wiki/Jean-Pierre_Changeux) and [Stanislas Dehaene](https://en.wikipedia.org/wiki/Stanislas_Dehaene) (2020). [Conscious processing and the global neuronal workspace hypothesis](https://doi.org/10.1016/j.neuron.2020.01.026). *Neuron* 105(5): 776–798.
 - <span id="naccache-2025"></span>**Naccache, Lionel**, and others (2025). [GNW theoretical framework and the "Adversarial testing of global neuronal workspace and integrated information theories of consciousness"](https://doi.org/10.31219/osf.io/6mrzg_v1). OSF preprint.
 - <span id="rao-1999"></span>**[Rao, Rajesh P. N.](https://en.wikipedia.org/wiki/Rajesh_P._N._Rao)** and Dana H. Ballard (1999). [Predictive coding in the visual cortex: a functional interpretation of some extra-classical receptive-field effects](https://doi.org/10.1038/4580). *Nature Neuroscience* 2(1): 79–87.
 - <span id="walsh-2020"></span>**Walsh, Kevin S.**, David P. McGovern, [Andy Clark](/positioning/persons/c/clark-a/) and Redmond G. O'Connell (2020). [Evaluating the neurophysiological evidence for predictive processing as a model of perception](https://doi.org/10.1111/nyas.14321). *Annals of the New York Academy of Sciences* 1464(1): 242–268.
