@@ -18,7 +18,7 @@ A pluralist metaphysics counts many kinds of things; a pluralist epistemology co
 
 ## The dimensions
 
-The map of who says what, dimension by dimension — from [James](/positioning/persons/j/james/)'s pluralistic universe and [Whitehead](/positioning/persons/w/whitehead/)'s actual occasions, through [Feyerabend](/positioning/persons/f/feyerabend/) and [Goodman](/positioning/persons/g/goodman/) on knowing, [Wittgenstein](/positioning/persons/w/wittgenstein/) and [Rorty](/positioning/persons/r/rorty/) on language, [Berlin](/positioning/persons/b/berlin/) on value, to [Arendt](/positioning/persons/a/arendt/), [Dahl](/positioning/persons/d/dahl/) and [Laski](/positioning/persons/l/laski/) on politics — is walked in [The dimensions of pluralism](/positioning/subjects/p/pluralism/the-dimensions/).
+The map of who says what, dimension by dimension — from [James](/positioning/persons/j/james/)'s pluralistic universe and [Whitehead](/positioning/persons/w/whitehead/)'s actual occasions, through [Feyerabend](/positioning/persons/f/feyerabend/) on science, [Goodman](/positioning/persons/g/goodman/), [Wittgenstein](/positioning/persons/w/wittgenstein/) and [Rorty](/positioning/persons/r/rorty/) on language, logic and truth, [Berlin](/positioning/persons/b/berlin/) on value, John Hick on religion, to [Arendt](/positioning/persons/a/arendt/), [Dahl](/positioning/persons/d/dahl/) and [Laski](/positioning/persons/l/laski/) on politics — is walked in [The dimensions of pluralism](/positioning/subjects/p/pluralism/the-dimensions/).
 
 ## Pluralism and pluralisation
 

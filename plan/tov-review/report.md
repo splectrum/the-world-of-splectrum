@@ -230,6 +230,13 @@ What the reports agree on:
 - **Corrections on person pages that link to these pages.** Fodor: in 2008 no concept at all is learned, where the page said "again". Putnam: the objection about *quantum potential* now says what Putnam wrote, that Fodor does not say how early humans could have come by it. The Git landing page now says Git *checks* integrity by hashing, not *guarantees* it.
 - **Nativism, no negative evidence.** Brown and Hanlon (1970) is new on the page; the book chapter was not opened, and the finding is checked through a later study that repeated it.
 
+### Subject pages, batch 6
+
+- Pragmatism, process philosophy, the two pluralism pages, and the political philosophy hub with its authority page rebuilt: plain headings, the usual terms named, positions ascribed. Linking pages corrected: the pluralism landing page (map sentence) and Dewey (publisher of Lippmann 1925).
+- Errors the source check found and that are fixed: the order of James's answer and Russell's article, a first name (Stefan Sciaraffa), the judge example against the two theories of rights, the reply to Schmitt, and the speaker in the *Crito*.
+- Not opened: *Everything Flows* (Nicholson and Dupré, reported through Seibt), Goodman 1978, Rawls, Nozick, Anderson and several other books; statements on them rest on encyclopedia entries or the earlier text.
+- For Jules: the post of 28 July 2026 quotes James as "the expedient in our way of thinking"; the James page has "the expedient in the way of our thinking". Not changed.
+
 ## Lessons of batch 1 for the next batches
 
 - Keep "he held", "he argued" where the page shows the point is disputed; the year in brackets is not enough.

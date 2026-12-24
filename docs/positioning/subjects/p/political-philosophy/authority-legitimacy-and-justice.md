@@ -1,71 +1,79 @@
 ---
 layout: default
 title: "Authority, legitimacy, and justice"
-description: "Why obey, who should decide, and who should get what? Socrates in prison, Hume's sleeper, Plato's ship, Rawls and Nozick, rights, and rightful power."
-lastmod: 2026-12-23
+description: "Political obligation, democracy, Rawls and Nozick on justice, rights and legitimacy: the main positions and their critics."
+lastmod: 2026-12-24
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Political philosophy](/positioning/subjects/p/political-philosophy/) > Authority, legitimacy, and justice
 
 # Authority, legitimacy, and justice
 
-Socrates sits in prison, sentenced to death. His friends can get him out. But he asks what the laws of Athens would say to him. He has lived in the city all his life, and so he has agreed to them. They have brought him up, as parents do. And can a city last if the verdicts of its courts have no force ([*Crito*](#plato-crito) 50a–b)? What obliges anyone to obey, and why is it a duty and not just a matter of being made to? And who should get how much of what people have? The two questions belong together, for a power that takes and gives must be able to say why.
+Two main questions of political philosophy are why anyone should obey (**political obligation**) and who should get how much of what people have (**distributive justice**). The two are often kept apart: many hold that a state can be rightful without being wholly just.
 
-## Why obey?
+---
 
-**Because one has agreed.** Without a common power, says [Hobbes](/positioning/persons/h/hobbes/) ([1651](#hobbes-1651)), life is "solitary, poor, nasty, brutish, and short". So people agree to obey one power, and the duty lasts as long as it can protect them. For [Locke](/positioning/persons/l/locke/) ([1689](#locke-1689b)) even someone "barely travelling freely on the highway" has agreed without saying so (§119). [Hume](/positioning/persons/h/hume/) thinks of a man who was carried on board a ship asleep. Has he agreed to obey the captain because he does not jump into the sea? Too few people have really agreed to anything, says [A. John Simmons](#simmons-1979) (1979), and to receive something good is not yet to accept it.
+## Political obligation
 
-One can ask instead what reasonable people *would* agree to. But a contract that one only imagines, answers [Ronald Dworkin](https://en.wikipedia.org/wiki/Ronald_Dworkin), "is no contract at all" ([Dagger and Lefkowitz](#dagger-2021), 2021).
+In [*Crito*](#plato-crito) (50a–54d) Socrates, under sentence of death, imagines the laws of Athens saying that by living there he has agreed to them, that they have reared him like parents, and that a city cannot last if its verdicts have no force.
 
-**Because one gives the law to oneself.** In a rightful state, says [Jean-Jacques Rousseau](#rousseau-1762) (1762), all together make the laws which each obeys. This is the *general will*. Whoever refuses to follow it "will be forced to be free" (I.7). Can one be forced to be free? Readers disagree already on what the general will is: what the citizens decide together, or a common good that stands above their decisions.
+**Social contract** theories ground the duty in agreement. For [Thomas Hobbes](/positioning/persons/h/hobbes/) ([1651](#hobbes-1651)) life without a common power, in the **state of nature**, is "solitary, poor, nasty, brutish, and short"; so people agree with one another to obey one power, and the duty lasts as long as it protects. For [John Locke](/positioning/persons/l/locke/) ([1689](#locke-1689b)) people have natural rights, set up government to secure them, and may resist it when it betrays that trust; even someone "barely travelling freely on the highway" has given **tacit consent** (§119). [David Hume](/positioning/persons/h/hume/) replied that a man carried asleep on board a ship has not consented to obey the captain by not leaping into the sea, and held that we obey because society could not exist without it ([1748](#hume-1748)). [A. John Simmons](#simmons-1979) (1979) argues that very few have ever consented, and that receiving a benefit is not accepting it. **Hypothetical consent**, what reasonable people would agree to, meets [Ronald Dworkin](https://en.wikipedia.org/wiki/Ronald_Dworkin)'s objection that a hypothetical contract "is no contract at all" ([Richard Dagger and David Lefkowitz](#dagger-2021), 2021).
 
-**Because it is fair.** Whoever has a share in the benefits of what others do together must also take a share of the burden, says [H. L. A. Hart](#hart-1955) (1955). [Robert Nozick](#nozick-1974) (1974) imagines that the neighbours set up a public entertainment system, and give each a day on which to run it. Must I give up a day because I have listened? Surely not, he says. But entertainment is something one can do without, others reply. With safety it is different.
+**The general will.** For [Jean-Jacques Rousseau](#rousseau-1762) (1762) the citizens make together the laws each obeys, and whoever refuses the general will "will be forced to be free" (I.7). Whether it is what the citizens decide or a common good above their decisions is disputed.
 
-**Because the institutions are just.** We have a natural duty to support just institutions, says [John Rawls](/positioning/persons/r/rawls/) ([1971](#rawls-1971)). Why then those of my own state, asks Simmons, and not those of another just one?
+**Fair play.** Whoever shares in the benefits of a joint enterprise owes a share of its burdens ([H. L. A. Hart](#hart-1955), 1955). [Robert Nozick](#nozick-1974) (1974) objects that neighbours who set up a public entertainment system cannot thereby make me give up a day to run it; George Klosko and others answer that goods such as safety are different from ones we can do without ([Dagger and Lefkowitz](#dagger-2021)).
 
-**Because one belongs.** In a family too one has duties that one has never chosen. But fellow citizens mostly do not know one another, say the critics (Dagger and Lefkowitz).
+**Natural duty.** For [John Rawls](/positioning/persons/r/rawls/) ([1971](#rawls-1971)) we have a duty to support just institutions, and most citizens have no general *obligation* beyond it. Simmons asks why that duty binds us to our own state rather than to another just one ([Dagger and Lefkowitz](#dagger-2021)).
 
-## Must anyone obey?
+**Associative obligation** holds that membership itself binds, as in a family; critics answer that fellow citizens mostly do not know one another ([Dagger and Lefkowitz](#dagger-2021)).
 
-To obey is to do something because another tells one to do it. Whoever wants to be their own master must judge for themselves. So no state has a right to be obeyed, says [Robert Paul Wolff](#wolff-1970) (1970). He may still do what the law says, if he finds it right. Simmons goes less far: there could be a rightful state, but those that exist are not.
+**Philosophical anarchism** denies that states have a right to be obeyed, without concluding that they must be abolished. [Robert Paul Wolff](#wolff-1970) (1970) argues that autonomy, judging for oneself what to do, rules that right out for any state; Simmons holds the weaker view that a legitimate state is possible but existing ones are not ([Dagger and Lefkowitz](#dagger-2021)).
 
-[Joseph Raz](#raz-1986) (1986) asks what authority is good for. I follow it rightly if in this way I do better what I already have reason to do. But there are things in which it matters more that I decide than that I decide well. A government office might find better friends for me than I do ([Christiano and Sciaraffa](#christiano-2025), 2025).
+**The service conception.** For [Joseph Raz](#raz-1986) (1986) an authority is legitimate if by following it one better does what one already has reason to do, except where deciding for oneself matters more than deciding well ([Tom Christiano and Stefan Sciaraffa](#christiano-2025), 2025).
 
-May one break a law in the open, to show that it is wrong? Rosa Parks broke the very law that she objected to. This is called *civil disobedience*.
+**Civil disobedience** is the open breaking of a law in order to change a law or policy ([Candice Delmas and Kimberley Brownlee](#delmas-2026)). The law broken may be the one opposed, as when Rosa Parks broke it, or another. Rawls ([1971](#rawls-1971)) describes it as public, non-violent and done with willingness to take the punishment.
 
-## Who should decide?
+---
 
-On [Plato](/positioning/persons/p/plato/)'s ship the sailors fight over the helm. None of them has learnt to steer. The one who can they call a star-gazer. So it goes, he thinks, in a city where all rule (*Republic* VI). [Aristotle](/positioning/persons/a/aristotle/) answers with a meal to which many bring something: it can be better than one that a single person pays for. So many together may judge better than a few (*Politics* III).
+## Who should decide
 
-This can be worked out. If each of ten thousand voters is right in 51 cases out of 100, the majority is almost certainly right. This follows from a theorem of Condorcet. But it holds only if each judges on their own, and people listen to one another. Others say that what counts is not whether the majority is right. Each has a claim to an equal say. What then of a minority that loses every time ([Tom Christiano](#christiano-2024))?
+[Plato](/positioning/persons/p/plato/) compares rule by all to a ship whose sailors fight over the helm, none trained to steer, and mock the one who can as a star-gazer (*Republic* VI). [Aristotle](/positioning/persons/a/aristotle/) answers that the many together may judge better than a few, as a meal many contribute to can be better than one paid for by one (*Politics* III), though he allows that this may not hold for every people.
 
-[Joseph Schumpeter](/positioning/persons/s/schumpeter/) ([1942](#schumpeter-1942)) expects less. A majority may also want to burn witches. Democracy is for him a method: leaders compete for votes. For [Jürgen Habermas](/positioning/persons/h/habermas/) ([1992](#habermas-1992)) more is needed than counting. A law is rightful if it could come out of a free and open debate of all.
+**Condorcet's jury theorem** says that if each of many voters is right slightly more often than not, and they judge independently, a majority is almost certainly right. Others hold that the case for democracy is that each has a claim to an equal say; then the problem is the **persistent minority** that always loses ([Christiano](#christiano-2024)).
 
-## Who gets what?
+**Competitive democracy.** For [Joseph Schumpeter](/positioning/persons/s/schumpeter/) ([1942](#schumpeter-1942)) democracy is a method in which leaders compete for votes, not the expression of a common will. **Deliberative democracy**, as in [Jürgen Habermas](/positioning/persons/h/habermas/) ([1992](#habermas-1992)), holds that a law is legitimate if it could come out of free and open debate of all.
 
-**Rawls.** What rules would we choose for a society if we did not know who we would be in it, rich or poor, gifted or not? The same freedoms for all, thinks Rawls ([1971](#rawls-1971)). The same chances for people with the same gifts and the same will to use them. And inequalities only where they do most for those who have least.
+---
 
-**Nozick.** Let the goods be shared out as you find just, Nozick answers. Now a million people each give the basketball player Wilt Chamberlain 25 cents to see him play. He is rich, and the just pattern is gone. Who has been wronged? Whoever wants to keep the pattern must interfere all the time. What counts is not who has how much, but whether each came by it rightly. For [Hayek](/positioning/persons/h/hayek/) only what somebody does can be unjust, and nobody has dealt out what people earn in a market.
+## Distributive justice
 
-**The talented.** Rawls lets the gifted earn more if this helps the poorest. But if they themselves believed in this principle, says [G. A. Cohen](https://en.wikipedia.org/wiki/G._A._Cohen), they would not ask for more money only because they are gifted. More pay for hard or dangerous work is another matter.
+**Justice as fairness.** Rawls ([1971](#rawls-1971)) asks what principles we would choose in the **original position**, behind a **veil of ignorance** that hides who we will be. He answers: equal basic liberties; fair equality of opportunity; and inequalities only where they benefit the least advantaged (the **difference principle**).
 
-**Bad luck and bad choices.** Dworkin ([1981](#dworkin-1981)) imagines people washed up on an island. Each gets the same number of shells, and they bid for what is there until nobody would rather have what another has. Many since have wanted to make good what is nobody's own fault, and to leave to each what they have chosen. This is hard on those who were careless, objects [Elizabeth Anderson](#anderson-1999) (1999). Equality is for her not first a matter of goods. It means that nobody must bow to another.
+**Entitlement theory.** Nozick replies that a holding is just if it was justly acquired or transferred, whatever pattern results: if a million people each give the basketball player Wilt Chamberlain 25 cents to see him play, any pattern is upset, and keeping it would mean constant interference. For [Hayek](/positioning/persons/h/hayek/) only conduct can be unjust, and no one distributes what a market yields.
 
-**What people can do.** With the same income a disabled person can often do less than others. So one should not count the money, says [Amartya Sen](/positioning/persons/s/sen/), but what people are able to do and to be. The right to vote is worth little to a woman who is threatened with violence if she leaves the house, says [Martha Nussbaum](/positioning/persons/n/nussbaum/). How this *capabilities approach* is disputed is told on their pages.
+**Egalitarianism.** [G. A. Cohen](https://en.wikipedia.org/wiki/G._A._Cohen) argued that the talented who believed in the difference principle would not demand more pay for their talent, though hard or dangerous work is another matter. Dworkin's **equality of resources** ([1981](#dworkin-1981)) imagines islanders who bid for what is there with equal numbers of shells until none prefers another's lot. The view that one should make good what is nobody's fault and leave to people what they chose is called **luck egalitarianism**; [Elizabeth Anderson](#anderson-1999) (1999) objects that it abandons the careless, and holds that equality is first a relation in which nobody has to bow to another (a view now called **relational equality**).
 
-**Each thing in its own way.** Medicine should go to the sick, and offices to those who can fill them. For [Michael Walzer](#walzer-1983) (1983) each good has its own rule, and what is bad is when money also buys power. But the rules come from what a society understands by its goods. Then a caste society could be just by its own standards, say his critics.
+**Capabilities.** [Amartya Sen](/positioning/persons/s/sen/) and [Martha Nussbaum](/positioning/persons/n/nussbaum/) ask what people are able to do and be. Sen points out that the same income gives a disabled person less; Nussbaum, that a vote is worth little to a woman threatened if she leaves the house.
 
-## What is a right?
+**Complex equality.** For [Michael Walzer](#walzer-1983) (1983) each good has its own rule of distribution, and injustice is when one, such as money, buys the others. Critics answer that if the rules come from what a society understands by its goods, a caste society could be just by its own standards.
 
-You may use my computer only if I allow it. For some a right is just this: that I can decide about another's duty. But small children can neither allow nor claim anything. And yet they have a right not to be tortured. For others, therefore, a right protects something that is important for the one who has it ([Wenar and Cruft](#wenar-2025), 2025). But a judge has the right to send somebody to prison, and not because it is good for the judge. Whoever has a right can also hold it against what would be best for all together. It is like a trump at cards, says Dworkin.
+---
 
-## Must a power be just to be rightful?
+## Rights
 
-No, says Rawls in his later book ([1993](#rawls-1993)): institutions may be rightful although they are not wholly just. But the state should force people only for reasons that all reasonable citizens could accept. Is this fair to those who take their reasons from their faith, some believers ask? Others hold that a power must be just at least to a small degree to be rightful ([Fabienne Peter](#peter-2023), 2023).
+The **will theory** holds that to have a right is to control another's duty, to waive or enforce it (Hart); the **interest theory** that a right protects an interest of its holder (Raz) ([Leif Wenar and Rowan Cruft](#wenar-2025), 2025). The will theory has trouble with small children, who can control nothing; the interest theory with a judge's right to sentence, which does not rest on the judge's interest. Dworkin's **rights as trumps** ([1977](#dworkin-1977)) means that a right holds even against what would be best for all together.
 
-[Bernard Williams](/positioning/persons/w/williams-b/) ([2005](#williams-2005)) begins elsewhere. First there must be order and safety. Then the power must have something to say to each of those it rules, and not only be stronger than they are.
+---
 
-And when the law has not foreseen what happens? Then somebody must decide, says [Carl Schmitt](#schmitt-1922) (1922), and "he who decides on the state of exception" is sovereign. But the law can say in advance who may decide this, others reply ([Lars Vinx](#vinx-2025), 2025).
+## Legitimacy
+
+**Legitimacy** in the normative sense is the right to rule; in [Max Weber](https://en.wikipedia.org/wiki/Max_Weber)'s descriptive sense it is the belief of the ruled in that right ([Peter](#peter-2023)).
+
+**Public reason.** For Rawls ([1993](#rawls-1993)) institutions can be legitimate without being wholly just, but coercion on basic questions must be justified by reasons all reasonable citizens could accept. Critics ask whether this is fair to those who take their reasons from faith. Others hold that legitimacy requires at least some measure of justice ([Fabienne Peter](#peter-2023), 2023).
+
+**Political realism.** [Bernard Williams](/positioning/persons/w/williams-b/) ([2005](#williams-2005)) holds that the first question is order and safety, and that a state must offer a justification to each of those it rules (the **Basic Legitimation Demand**), not merely be stronger.
+
+**State of exception.** For [Carl Schmitt](#schmitt-1922) (1922) "he who decides on the state of exception" is sovereign; others reply that law can lay down when an emergency may be declared and what may be done in it ([Lars Vinx](#vinx-2025), 2025).
 
 ---
 
@@ -75,10 +83,13 @@ And when the law has not foreseen what happens? Then somebody must decide, says 
 - <span id="christiano-2024"></span>**Christiano, Tom** and Sameer Bajaj (2024). [Democracy](https://plato.stanford.edu/entries/democracy/). *Stanford Encyclopedia of Philosophy* (first published 27 July 2006; substantive revision 18 June 2024).
 - <span id="christiano-2025"></span>**Christiano, Tom and Stefan Sciaraffa** (2025). [Authority](https://plato.stanford.edu/entries/authority/). *Stanford Encyclopedia of Philosophy*.
 - <span id="dagger-2021"></span>**Dagger, Richard and David Lefkowitz** (2021). [Political obligation](https://plato.stanford.edu/entries/political-obligation/). *Stanford Encyclopedia of Philosophy*.
+- <span id="delmas-2026"></span>**Delmas, Candice** and Kimberley Brownlee (2026). [Civil disobedience](https://plato.stanford.edu/entries/civil-disobedience/). *Stanford Encyclopedia of Philosophy* (first published 4 January 2007; substantive revision 22 December 2026).
+- <span id="dworkin-1977"></span>**[Dworkin, Ronald](https://en.wikipedia.org/wiki/Ronald_Dworkin)** (1977). *Taking Rights Seriously*. Cambridge, MA: Harvard University Press.
 - <span id="dworkin-1981"></span>**Dworkin, Ronald** (1981). What is equality? Part 2: Equality of resources. *Philosophy & Public Affairs* 10(4): 283–345.
 - <span id="habermas-1992"></span>**[Habermas, Jürgen](/positioning/persons/h/habermas/)** (1992). *Faktizität und Geltung: Beiträge zur Diskurstheorie des Rechts und des demokratischen Rechtsstaats*. Frankfurt am Main: Suhrkamp. English: *Between Facts and Norms: Contributions to a Discourse Theory of Law and Democracy*, tr. William Rehg. Cambridge, MA: MIT Press, 1996.
 - <span id="hart-1955"></span>**Hart, H. L. A.** (1955). [Are there any natural rights?](https://doi.org/10.2307/2182586). *Philosophical Review* 64(2): 175–191.
 - <span id="hobbes-1651"></span>**[Hobbes, Thomas](/positioning/persons/h/hobbes/)** (1651). [*Leviathan, or The Matter, Forme, & Power of a Common-Wealth Ecclesiasticall and Civill*](https://archive.org/details/leviathanormatte00hobb_3). London: Andrew Crooke. Quoted by chapter, in modern spelling, from [Project Gutenberg](https://www.gutenberg.org/ebooks/3207).
+- <span id="hume-1748"></span>**[Hume, David](/positioning/persons/h/hume/)** (1748). [Of the original contract](https://davidhume.org/texts/empl2/oc). In *Essays, Moral, Political, and Literary* (1777 edition).
 - <span id="locke-1689b"></span>**[Locke, John](/positioning/persons/l/locke/)** (1689). [*Two Treatises of Government*](https://archive.org/details/twotreatisesofgo00lock_1). London: Awnsham Churchill (title page dated 1690).
 - <span id="nozick-1974"></span>**[Nozick, Robert](https://en.wikipedia.org/wiki/Robert_Nozick)** (1974). *Anarchy, State, and Utopia*. New York: Basic Books.
 - <span id="peter-2023"></span>**Peter, Fabienne** (2023). [Political legitimacy](https://plato.stanford.edu/entries/legitimacy/). *Stanford Encyclopedia of Philosophy*.

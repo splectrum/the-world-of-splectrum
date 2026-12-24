@@ -4,7 +4,7 @@ Jules, 2026-12-24. Every section is reviewed for tone of voice and form only, on
 
 **Now:** the person pages are all done (2026-12-24, batch 32): the 160 rebuilt ones, Gould, and the older ones. Each batch is committed and pushed. Not deployed.
 
-**Next:** the 62 subject pages, then stop for Jules's review. Batches 1 to 5 (thirty pages) are done and committed; `tools/subjects-62.txt` holds the 32 left. **Read `work/status.md` first**: what is done, what is left, and where the drafts are.
+**Next:** the 62 subject pages, then stop for Jules's review. Batches 1 to 6 (thirty-six pages) are done and committed; `tools/subjects-62.txt` holds the 26 left. **Read `work/status.md` first**: what is done, what is left, and where the drafts are.
 
 **After the persons** (Jules, 2026-12-24): the 62 subject pages rated substantial (`tools/subjects-62.txt`), in batches, commit and push after each, no deploy; then stop and wait for Jules's review. Rework only these pages; pages that link to them may be corrected as before. The rest of the subjects and the other sections wait.
 
