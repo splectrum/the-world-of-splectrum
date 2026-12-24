@@ -76,7 +76,7 @@ Freud thought that a girl envies the boy his body. For [Simone de Beauvoir](/pos
 
 ## Is it a science, and does it help?
 
-**Can it be refuted?** Whatever somebody does, it can be explained, objected [Karl Popper](/positioning/persons/p/popper/) ([1963](#popper-1963)). So nothing can ever speak against it. But it holds most interesting suggestions about the mind, he added. [Adolf Grünbaum](#grunbaum-1984) (1984) disagreed. It can very well be tested, and it does badly. Only the couch is not the place for it, for the patient may find what the analyst has suggested.
+**Can it be refuted?** Whatever somebody does, it can be explained, objected [Karl Popper](/positioning/persons/p/popper/) ([1963](#popper-1963)). So nothing can ever speak against it. But it holds most interesting suggestions about the mind, he added. [Adolf Grünbaum](#grunbaum-1984) (1984) disagreed. It can very well be tested, he held. Only the couch is not the place for it, for the patient may find what the analyst has suggested. So what is heard there proves little.
 
 **Or is it something else?** [Paul Ricoeur](/positioning/persons/r/ricoeur/) ([1965](#ricoeur-1965)) and [Jürgen Habermas](/positioning/persons/h/habermas/) ([1968](#habermas-1968)) see in it a way of understanding. One reads a dream as one reads a text. For Habermas somebody becomes freer by it.
 

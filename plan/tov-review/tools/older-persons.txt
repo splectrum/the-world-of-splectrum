@@ -1,16 +1,4 @@
 # Older person pages still to rework, most linked first (page, number of linking pages, counted 2026-12-24). A finished page leaves this list.
-b/bergson 29
-g/gadamer 29
-q/quine 28
-m/marx 27
-r/rovelli 21
-m/maynard-smith 19
-s/shannon 19
-k/kuhn 17
-r/rawls 16
-f/freud 14
-n/newton 14
-d/davidson 12
 g/gibbs 12
 h/hamilton 12
 h/huxley 12

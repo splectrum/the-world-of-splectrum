@@ -86,5 +86,5 @@ Is there something that makes a question political?
 - <span id="pateman-1988"></span>**[Pateman, Carole](https://en.wikipedia.org/wiki/Carole_Pateman)** (1988). *The Sexual Contract*. Stanford: Stanford University Press.
 - <span id="ranciere-1995"></span>**[Rancière, Jacques](/positioning/persons/r/ranciere/)** (1995). *La Mésentente: Politique et philosophie*. Paris: Galilée. English: *Disagreement: Politics and Philosophy*, tr. Julie Rose. Minneapolis: University of Minnesota Press, 1999.
 - <span id="schmitt-1927"></span>**[Schmitt, Carl](https://en.wikipedia.org/wiki/Carl_Schmitt)** (1927). Der Begriff des Politischen. *Archiv für Sozialwissenschaft und Sozialpolitik* 58: 1–33. English: *The Concept of the Political*.
-- <span id="wolff-2025"></span>**Wolff, Jonathan and David Leopold** (2025). [Karl Marx](https://plato.stanford.edu/entries/marx/). *Stanford Encyclopedia of Philosophy*.
+- <span id="wolff-2025"></span>**Wolff, Jonathan and David Leopold** (2025). [Karl Marx](https://plato.stanford.edu/entries/marx/). *Stanford Encyclopedia of Philosophy* (first published 26 August 2003; substantive revision 27 March 2025).
 - <span id="young-1990"></span>**[Young, Iris Marion](https://en.wikipedia.org/wiki/Iris_Marion_Young)** (1990). *Justice and the Politics of Difference*. Princeton: Princeton University Press.

@@ -1,12 +1,10 @@
 # Open points for pages still to come
 
-Noted during batches 1 to 15 of the tone-of-voice review (`plan/tov-review/plan.md`). Each is to be settled when its page is reworked; it then leaves this list.
+Noted during batches 1 to 16 of the tone-of-voice review (`plan/tov-review/plan.md`). Each is to be settled when its page is reworked; it then leaves this list.
 
 **Person pages**
 
-- `rawls`: "partly a response" has no source.
 - `kim`: "caused twice over".
-- `freud`: "formalised in 1913" is split over two places; the point about Marcuse.
 - `de-vries`: "anticipated the gene concept".
 - `dobzhansky`: "direct extension".
 - `price`: the year 1972.

@@ -134,3 +134,6 @@ What the reports agree on:
 - A summary may not say more than the body, nor lean on an idea the body has lost.
 - A link check must ask whose page it is, not only whether it exists (Thomas Schelling, the economist, stood in for the philosopher). A pointer "told there" is checked on the target page.
 - The list of incoming links shows only the paragraph with the link; the linking page may lean on the person elsewhere too.
+- **Post of 2026-11-12** (Newton), l. 17: "som thing" is one word in the manuscript, "somthing".
+- **Post of 2026-04-26**, description: "Newton's clockwork" gives him an image that the *Stanford Encyclopedia* says was added by Laplace. The post itself gives the clockwork to Laplace.
+- **Seed *The turn in science*** and **ring *Conceptual relativity*** (van Fraassen on Rovelli): that the questions about consistency resolve is only half of his conclusion; he proposed an added postulate for it.

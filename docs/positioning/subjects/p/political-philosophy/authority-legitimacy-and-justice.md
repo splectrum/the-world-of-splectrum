@@ -43,7 +43,7 @@ This can be worked out. If each of ten thousand voters is right in 51 cases out 
 
 ## Who gets what?
 
-**Rawls.** What rules would we choose for a society if we did not know who we would be in it, rich or poor, gifted or not? The same freedoms for all, thinks Rawls ([1971](#rawls-1971)). The same chances for people of the same gifts. And inequalities only where they do most for those who have least.
+**Rawls.** What rules would we choose for a society if we did not know who we would be in it, rich or poor, gifted or not? The same freedoms for all, thinks Rawls ([1971](#rawls-1971)). The same chances for people with the same gifts and the same will to use them. And inequalities only where they do most for those who have least.
 
 **Nozick.** Let the goods be shared out as you find just, Nozick answers. Now a million people each give the basketball player Wilt Chamberlain 25 cents to see him play. He is rich, and the just pattern is gone. Who has been wronged? Whoever wants to keep the pattern must interfere all the time. What counts is not who has how much, but whether each came by it rightly. For [Hayek](/positioning/persons/h/hayek/) only what somebody does can be unjust, and nobody has dealt out what people earn in a market.
 

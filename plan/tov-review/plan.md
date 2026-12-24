@@ -2,9 +2,9 @@
 
 Jules, 2026-12-24. Every section is reviewed for tone of voice and form only, one section at a time, and every page that fails is rebuilt where possible. Why: in the rebuild rounds of 2026-12-23 source checks took the place of the tone-of-voice review and the pages drifted from the template. Results and recommendations: `report.md` beside this file. Finished steps leave this file.
 
-**Now:** persons. All of the 160 person pages rebuilt on 2026-12-23 are reworked, and so is Gould. Of the 217 older person pages the first twelve are done (batch 15: Kant, Hegel, Descartes, Heidegger, Husserl, Merleau-Ponty, Wittgenstein, Rorty, Habermas, Whitehead, James, Peirce); 205 remain, listed in `tools/older-persons.txt`, most linked first. Jules, 2026-12-24: continue with them, commit and push after each batch, no deploy. The work was stopped after batch 15 at Jules's request and goes on when Jules says so.
+**Now:** persons. All of the 160 person pages rebuilt on 2026-12-23 are reworked, and so is Gould. Of the 217 older person pages the first twenty-four are done (batches 15 and 16); 193 remain, listed in `tools/older-persons.txt`, most linked first. Jules, 2026-12-24: continue with them, commit and push after each batch, no deploy. Batch 16 is done; batch 17 has not been started.
 
-**Next, batch 16:** Bergson, Gadamer, Quine, Marx, Rovelli, Maynard Smith, Shannon, Kuhn, Rawls, Freud, Newton, Davidson.
+**Next, batch 17:** Gibbs, Hamilton, Huxley (T. H.), Schrödinger, Tarski, Feyerabend, Gödel, Kim, Margulis, Sperber, Spinoza, Stengers.
 
 ## How a batch of person pages goes
 

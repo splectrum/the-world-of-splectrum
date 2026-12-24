@@ -91,4 +91,4 @@ One can also begin elsewhere. "A person is a person through other persons," one 
 - <span id="song-2024"></span>**Song, Sarah** (2024). [Multiculturalism](https://plato.stanford.edu/entries/multiculturalism/). *Stanford Encyclopedia of Philosophy* (first published 24 September 2010; substantive revision 14 October 2024).
 - <span id="taylor-1992"></span>**[Taylor, Charles](/positioning/persons/t/taylor/)** (1992). The politics of recognition. In Amy Gutmann (ed.), *Multiculturalism and "The Politics of Recognition"*. Princeton: Princeton University Press.
 - <span id="vazquez-arroyo-2004"></span>**Vázquez-Arroyo, Antonio Y.** (2004). [Agonized liberalism: the liberal theory of William E. Connolly](https://www.radicalphilosophy.com/article/agonized-liberalism). *Radical Philosophy* 127.
-- <span id="wenar-rawls"></span>**Wenar, Leif** (2025). [John Rawls](https://plato.stanford.edu/entries/rawls/). *Stanford Encyclopedia of Philosophy*.
+- <span id="wenar-rawls"></span>**Wenar, Leif** (2025). [John Rawls](https://plato.stanford.edu/entries/rawls/). *Stanford Encyclopedia of Philosophy* (first published 25 March 2008; substantive revision 3 September 2025).

@@ -40,7 +40,7 @@ where Δz̄ is the change in the population mean of a trait z, w is individual f
 
 ## Evolutionary game theory
 
-Price's collaboration with Maynard Smith produced the concept of the evolutionarily stable strategy (ESS) — a strategy that, if adopted by most members of a population, cannot be invaded by a rare mutant playing a different strategy. The concept was published in Maynard Smith and Price, ["The Logic of Animal Conflict"](#maynard-smith-1973) (*Nature*, 1973), and became the foundation of evolutionary game theory.
+Price's collaboration with Maynard Smith produced the concept of the evolutionarily stable strategy (ESS) — a strategy that, if adopted by most members of a population, cannot be invaded by a rare mutant playing a different strategy. Maynard Smith first wrote about it in an essay of 1972. The two published it in ["The Logic of Animal Conflict"](#maynard-smith-1973) (*Nature*, 1973), and it became the foundation of evolutionary game theory.
 
 The collaboration was productive but the credit distribution has been discussed. Maynard Smith developed the ESS concept further in his 1982 book [*Evolution and the Theory of Games*](#maynard-smith-1982); Price's contributions to the foundational work are acknowledged in the 1973 paper but were overshadowed by Maynard Smith's subsequent programme. Hamilton, who knew both men's contributions intimately, argued that Price's mathematical contribution was underrecognised.
 

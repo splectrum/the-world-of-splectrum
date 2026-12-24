@@ -1,75 +1,100 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-24
 title: "Willard Van Orman Quine (1908–2000)"
-description: "Willard Van Orman Quine, American philosopher, rejected two dogmas of empiricism for a web of belief and argued that translation is indeterminate."
-summary: 'An American philosopher at Harvard. "Two Dogmas of Empiricism" (1951) rejected the analytic-synthetic distinction and reductionism for holism, the web of belief; *Word and Object* (1960) argued for the indeterminacy of translation and ontological relativity. Known also for naturalised epistemology.'
+description: "W. V. O. Quine: two dogmas of empiricism, the web of belief, ontological commitment, indeterminacy of translation and naturalised epistemology."
+summary: 'Willard Van Orman Quine was the American philosopher for whom philosophy is a part of science (*naturalism*). He denied that anyone had drawn a clear line between truths of meaning and truths of fact (*analytic–synthetic distinction*). For him our beliefs face experience only together, as a *web*, and none is safe from revision. What exists we learn, he held, from what our best theory needs in order to be true. Translation is for him *indeterminate*: different translations can fit all that speakers do. The theory of knowledge should, he argued, study how we come to our beliefs (*naturalised epistemology*).'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Quine
 
 # Willard Van Orman Quine (1908–2000)
 
-[Willard Van Orman Quine](https://plato.stanford.edu/entries/quine/), the philosopher of "[Two Dogmas of Empiricism](#quine-1951)" and the web of belief, was born in Akron, Ohio, in 1908. He studied mathematics and philosophy at Oberlin College and completed his doctorate at Harvard under Alfred North Whitehead in 1932, writing on the foundations of Whitehead and Russell's [*Principia Mathematica*](https://en.wikipedia.org/wiki/Principia_Mathematica). A travelling fellowship took him to Vienna (where he attended meetings of the [Vienna Circle](https://en.wikipedia.org/wiki/Vienna_Circle), though briefly) and to Prague, where he worked intensively with [Rudolf Carnap](/positioning/persons/c/carnap/) — the single most important intellectual relationship of his career, and the one he spent decades working against.
+{% include person-summary.html %}
 
-He spent his entire academic career at Harvard (1936–2000), becoming Edgar Pierce Professor of Philosophy. He was the dominant figure in American analytic philosophy from the 1950s through the 1980s — the philosopher other philosophers had to address. His writing is compressed, precise, and occasionally witty; his personal style was austere and systematic. He died in Boston in 2000.
-
----
-
-## Two Dogmas of Empiricism
-
-"[Two Dogmas of Empiricism](#quine-1951)" (1951) is Quine's most influential paper. The two dogmas are:
-
-**The analytic-synthetic distinction.** Analytic truths are true by virtue of meaning ("All bachelors are unmarried"); synthetic truths are true by virtue of fact ("There is a cat on the mat"). Quine argues that no satisfactory account of "true by virtue of meaning" can be given without circularity. Attempts to define analyticity through synonymy, through definition, through semantic rules — all presuppose what they are trying to explain. The distinction is not so much refuted as shown to lack a clear foundation.
-
-**Reductionism.** Each meaningful statement can be translated into statements about immediate experience. Quine argues this fails: statements do not have their own individual empirical content. They face experience only as parts of larger theories. A failed prediction can be accommodated by revising any of several statements in the web — the logic, the auxiliary hypotheses, the observation reports, or the theory itself. The doctrine, Quine noted, "was well argued" by [Pierre Duhem](#duhem-1906); Duhem had meant it of physics, and Quine extended it to the whole of our knowledge.
-
-The positive alternative is **holism**: the unit of empirical significance is not the individual statement but the whole of science. Beliefs form an interconnected web; experience impinges at the edges; revisions propagate inward. Statements near the centre (logic, mathematics) are more resistant to revision than those at the periphery (particular empirical claims), but none is in principle unrevisable, and any can be "held true come what may, if we make drastic enough adjustments elsewhere in the system". For Quine the web is the web of science, the tribunal of experience is sensory experience, and natural science is the final arbiter of ontology. This holism about meaning and confirmation reshaped analytic philosophy and opened the path that [Rorty](/positioning/persons/r/rorty/) would later take toward the abandonment of [epistemology](/positioning/subjects/e/epistemology/) as a foundational enterprise. The holism is also set out in [*The Web of Belief*](#quine-1970) (1970), with Joseph Ullian.
+[Quine](https://plato.stanford.edu/entries/quine/) was born in Akron, Ohio, in 1908. He studied mathematics at Oberlin College and took his doctorate at Harvard in 1932 with a work on *Principia Mathematica*, under [Alfred North Whitehead](/positioning/persons/w/whitehead/). In the following year he travelled to Vienna, Warsaw and Prague, where he worked with [Rudolf Carnap](/positioning/persons/c/carnap/). From 1936 to 1978 he taught at Harvard. Among his students were [Donald Davidson](/positioning/persons/d/davidson/) and [Daniel Dennett](/positioning/persons/d/dennett/). He died in Boston in 2000.
 
 ---
 
-## Ontological relativity
+## Knowledge as a whole
 
-[*Word and Object*](#quine-1960) (1960) develops the **indeterminacy of [translation](/positioning/subjects/t/translation-theory/)**: Quine argued that given all possible evidence (the totality of speech dispositions of a linguistic community), there is no fact of the matter about which translation of a foreign language is the correct one, since multiple incompatible translation manuals can fit all the evidence equally well. He meant not a practical limitation (translation is hard) but a principled indeterminacy (there is no fact to be right about). [Davidson](#davidson-1973) took the indeterminacy of translation in a different direction — radical interpretation rather than radical translation.
+**Naturalism** is the view that there is no philosophy which comes before science and judges it from outside. Philosophy is for Quine part of the same work, and only asks more general questions ([*Theories and Things*](#quine-1981), 1981).
 
-The [*Stanford Encyclopedia*](#hylton-2023)'s Quine entry ([Hylton and Kemp](#hylton-2023) 2023) separates two kinds. The **indeterminacy of reference**, also called the inscrutability of reference or ontological relativity, concerns what single terms pick out; in the example of *Word and Object*, the native's "gavagai" may be rendered "rabbit" or "undetached rabbit part". Quine held, as the entry quotes him (1986), that the argument from proxy functions amounts to a "trivial proof" of it. The **holophrastic indeterminacy** concerns the import of whole sentences; for it "there is also nothing resembling a proof; in some late works, indeed, Quine refers to it as a 'conjecture'". Quine's criterion was behavioural: "Success in communication is judged by smoothness of conversation, by frequent predictability of verbal and nonverbal reactions, and by coherence and plausibility of native testimony" (1990), as the entry quotes it. Some philosophers, the entry reports, hold the idea absurd or an extreme scepticism about whether we ever understand one another, [Searle](#searle-1987) (1987) among them; [Dagfinn Føllesdal](#follesdal-1990) (1990) replied.
+**Neurath's boat** is the image that he took for this from [Otto Neurath](/positioning/persons/n/neurath/). We rebuild our knowledge as sailors rebuild a ship at sea, "plank by plank while staying afloat in it" ([*Word and Object*](#quine-1960), 1960). There is no dry dock, and philosopher and scientist are in the same boat.
 
-In its wider sense the relativity reaches ontology: what there is (the ontology of a theory) is relative to a background language. "To be is to be the value of a variable," Quine's famous slogan, means that ontological commitments are read off from the variables a theory quantifies over. The criterion builds on [Bertrand Russell](#russell-1905)'s theory of descriptions, by which, Quine argued in "[On What There Is](#quine-1948)" (1948), any name can be recast as a description, leaving only bound variables to refer. Since, on his argument, translation between theories is indeterminate, ontology is for Quine not absolute but relative to a choice of interpretive framework.
+**The analytic–synthetic distinction** divides truths that hold by the meaning of words alone, such as that all bachelors are unmarried, from truths that depend on the world. In ["Two dogmas of empiricism"](#quine-1951) (1951) Quine argued that nobody has made this line clear. Whoever explains it by *definition* or by *sameness of meaning* already presupposes what is to be explained. And even what we call analytic can be given up, for the same kinds of reasons as any other sentence. The belief in this distinction is the first of two that he called *dogmas of empiricism*. Later he allowed that a sentence may be called analytic if one learns that it is true by learning its words, but held that nothing much follows from this ([1991](#quine-1991)).
 
-Quine, and separately [Putnam](/positioning/persons/p/putnam/), argued from the criterion to mathematics. Mathematics is so bound into physical theory that, in [Colyvan](#colyvan-2023)'s words in the *Stanford Encyclopedia* (2023), "it is hard to imagine how theories such as quantum mechanics and general relativity could even be stated without employing a substantial amount of mathematics"; since we are committed to what our best theories quantify over, the argument runs, we are committed to mathematical entities. The argument is known as the Quine–Putnam indispensability argument.
+**Reductionism** is the second dogma, the belief that each statement taken by itself can be tested by experience. For Quine it cannot, since every test involves many statements at once ([1951](#quine-1951)).
+
+**Holism, or the web of belief.** Our beliefs hang together like a web and meet experience only as a whole, Quine held ([1951](#quine-1951)). When a prediction fails, we choose what to change. "Any statement can be held true come what may, if we make drastic enough adjustments elsewhere in the system", and "no statement is immune to revision". Logic and mathematics lie at the centre of the web, and so we hardly ever touch them.
+
+**The Duhem–Quine thesis** is the name for the first part of this thought, that a failed test does not tell which statement is wrong. [Pierre Duhem](#duhem-1906) had said it of [physics](/positioning/subjects/p/philosophy-of-science/) (1906), and Quine said it of all knowledge. That any statement can also be kept is Quine's alone ([Roger Ariew](#ariew-2026)).
 
 ---
 
-## Naturalised epistemology
+## What there is
 
-"[Epistemology Naturalized](#quine-1969)" (1969) proposes replacing traditional epistemology (the philosophical justification of knowledge from first principles) with the empirical study of how human beings actually acquire beliefs from sensory input. If the foundationalist programme has failed — if there is no Archimedean point from which to justify science — then the right response is not scepticism but the recognition that epistemology is itself a branch of natural science: psychology, cognitive science, the study of the causal relation between sensory stimulation and theoretical output. In Quine's words: "Epistemology, or something like it, simply falls into place as a chapter of psychology and hence of natural science." The direction of containment reverses: "The old epistemology aspired to contain, in a sense, natural science … Epistemology in its new setting, conversely, is contained in natural science, as a chapter of psychology."
+**Ontological commitment.** A theory is committed to the things that must exist if it is to be true, Quine held in ["On what there is"](#quine-1948) (1948). "To be is to be the value of a variable" is his short form for this. It does not say what there is, but what a theory says there is. A name such as *Pegasus* does not commit us to a winged horse, since each name can be turned into a description, as [Bertrand Russell](#russell-1905) had shown how to do.
 
-This was controversial: critics (notably [Putnam](#putnam-1982) and [Kim](#kim-1988)) argued it confuses the question of how we *do* form beliefs with the question of how we *should* — it eliminates the normative dimension of epistemology. Quine's response was that the normative survives within science: we evaluate beliefs by their predictive success, coherence, and simplicity, but we do so from within the web, not from outside it.
+**The indispensability argument.** Science cannot do without numbers, and so we have good reason to accept that they exist, Quine argued. The argument is named after Quine and [Hilary Putnam](/positioning/persons/p/putnam/) ([Mark Colyvan](#colyvan-2023)). Earlier Quine had tried with [Nelson Goodman](#goodman-1947) to do without all abstract objects (1947).
 
-On ontology, [*From a Logical Point of View*](#quine-1953) has "Ontological questions … are on a par with questions of natural science", and in [*Theories and Things*](#quine-1981) (1981) "it is within science itself, and not in some prior philosophy, that reality is to be identified and described" (both as the [*Internet Encyclopedia of Philosophy*](#sinclair-iep) quotes them).
+**Regimentation.** To see what a theory commits us to, one should rewrite it in simple logic, Quine held ([1960](#quine-1960)). This does not replace ordinary language, but makes it clearer for this purpose.
+
+**Against necessity.** Whether something belongs to a thing *necessarily* depends on how we describe the thing, Quine argued, and not on the thing itself ([1953](#quine-1953)). For him science has no need of such necessity, and the logic that deals with it (*modal logic*) is a mistake. [Saul Kripke](/positioning/persons/k/kripke/) later defended such necessity.
+
+---
+
+## Language and translation
+
+**The indeterminacy of translation.** Different translations of a language can fit all that its speakers do and still disagree with one another, Quine argued in [*Word and Object*](#quine-1960) (1960). Nothing decides between them, and so there is for him no fact about which is the right one. This does not mean that translation fails: its measure is that conversation goes smoothly. More is told under [how words mean](/positioning/subjects/l/language/philosophy-of-language/how-words-mean/) and [equivalence and its limits](/positioning/subjects/t/translation-theory/equivalence-and-its-limits/).
+
+**Ontological relativity**, also called the *inscrutability of reference*, means that what a word refers to can be asked only against the background of a language that one takes for granted ([1968](#quine-1968)). Somebody says *gavagai* when a rabbit runs past. The word may mean *rabbit* or *undetached rabbit part*, and nothing that he does will tell which. For Quine this holds for our own language too. Of this he thought that he had a proof. The indeterminacy of translation, which is about whole sentences, he later called a conjecture ([Peter Hylton and Gary Kemp](#hylton-2023)).
+
+**Learning a language.** Quine was a behaviourist about language: what we say about it has to rest on what can be observed in how people behave. But he did not deny that much is inborn. How much of it serves language alone is discussed under [nativism](/positioning/subjects/n/nativism/).
+
+---
+
+## The theory of knowledge
+
+**Naturalised epistemology.** Philosophers have tried in vain to justify science from outside, Quine argued in ["Epistemology naturalized"](#quine-1969) (1969). We should rather study how people get from the little that reaches their senses to a theory of the world. "Epistemology, or something like it, simply falls into place as a chapter of psychology and hence of natural science." More is told under [epistemology](/positioning/subjects/e/epistemology/).
+
+**Norms.** How we *should* form our beliefs is for Quine still a question, but a technical one: how does one best get at the truth? The normative is "naturalized, not dropped", he wrote ([Patrick Rysiew](#rysiew-2026)).
+
+**No single best theory.** We have no reason to suppose that one system of science must in the end be better than all others, Quine held against [Charles Sanders Peirce](/positioning/persons/p/peirce/) ([1960](#quine-1960); [Catherine Legg and Christopher Hookway](#legg-2024)).
+
+---
+
+## Criticism
+
+**The distinction is hardly empty.** People agree widely on which sentences are analytic, and so it is unlikely that there is nothing to it, objected [Paul Grice and P. F. Strawson](#grice-1956) (1956).
+
+**How we think is not how we should think.** Quine sets aside the question of whether our beliefs are justified, objected [Jaegwon Kim](#kim-1988) (1988) and [Hilary Putnam](#putnam-1982) (1982).
+
+**Speakers know what they mean.** That a translation can be right or wrong we know from our own case, objected [John Searle](#searle-1987) (1987). 
+**Every theory goes beyond its evidence**, not only a theory of meaning, objected [Noam Chomsky](#chomsky-1969) (1969). He also found Quine's picture of how a language is learnt too thin.
 
 ---
 
 ## References
 
+- <span id="ariew-2026"></span>**Ariew, Roger** (2026). [Pierre Duhem](https://plato.stanford.edu/entries/duhem/). *Stanford Encyclopedia of Philosophy* (first published 13 July 2007; substantive revision 13 February 2026).
+- <span id="chomsky-1969"></span>**[Chomsky, Noam](/positioning/persons/c/chomsky/)** (1969). [Quine's empirical assumptions](https://doi.org/10.1007/978-94-010-1709-1_5). In Donald Davidson and Jaakko Hintikka (eds), *Words and Objections*, 53–68.
 - <span id="colyvan-2023"></span>**[Colyvan, Mark](https://en.wikipedia.org/wiki/Mark_Colyvan)** (2023). [Indispensability arguments in the philosophy of mathematics](https://plato.stanford.edu/entries/mathphil-indis/). *Stanford Encyclopedia of Philosophy* (first published 21 December 1998; substantive revision 6 March 2023).
-- <span id="davidson-1973"></span>**[Davidson, Donald](/positioning/persons/d/davidson/)** (1973). [Radical interpretation](https://doi.org/10.1111/j.1746-8361.1973.tb00623.x). *Dialectica* 27(3–4): 313–328.
 - <span id="duhem-1906"></span>**[Duhem, Pierre](https://en.wikipedia.org/wiki/Pierre_Duhem)** (1906). [*La Théorie physique: son objet et sa structure*](https://archive.org/details/lathoriephysiq00duhe). Paris: Chevalier et Rivière.
-- <span id="follesdal-1990"></span>**[Føllesdal, Dagfinn](https://en.wikipedia.org/wiki/Dagfinn_F%C3%B8llesdal)** (1990). Indeterminacy and mental states. In Robert Barrett and Roger Gibson (eds), *Perspectives on Quine*, 98–109. Oxford: Basil Blackwell.
+- <span id="goodman-1947"></span>**[Goodman, Nelson](/positioning/persons/g/goodman/)** and W. V. Quine (1947). [Steps toward a constructive nominalism](https://doi.org/10.2307/2266485). *The Journal of Symbolic Logic* 12(4): 105–122.
+- <span id="grice-1956"></span>**[Grice, H. P.](/positioning/persons/g/grice/)** and [P. F. Strawson](https://en.wikipedia.org/wiki/P._F._Strawson) (1956). [In defense of a dogma](https://doi.org/10.2307/2182828). *The Philosophical Review* 65(2): 141–158.
 - <span id="hylton-2023"></span>**Hylton, Peter** and Gary Kemp (2023). [Willard Van Orman Quine](https://plato.stanford.edu/entries/quine/). *Stanford Encyclopedia of Philosophy* (first published 9 April 2010; substantive revision 6 July 2023).
 - <span id="kim-1988"></span>**[Kim, Jaegwon](/positioning/persons/k/kim/)** (1988). [What is "naturalized epistemology"?](https://doi.org/10.2307/2214082) *Philosophical Perspectives* 2: 381–405.
+- <span id="legg-2024"></span>**Legg, Catherine** and Christopher Hookway (2024). [Pragmatism](https://plato.stanford.edu/entries/pragmatism/). *Stanford Encyclopedia of Philosophy* (first published 16 August 2008; substantive revision 30 September 2024).
 - <span id="putnam-1982"></span>**[Putnam, Hilary](/positioning/persons/p/putnam/)** (1982). [Why reason can't be naturalized](https://doi.org/10.1007/BF00485252). *Synthese* 52(1): 3–23.
-- <span id="quine-1948"></span>**Quine, W. V. O.** (1948). On what there is. *The Review of Metaphysics* 2(5): 21–38. Reprinted in *From a Logical Point of View* (1953).
+- <span id="quine-1948"></span>**Quine, W. V. O.** (1948). On what there is. *The Review of Metaphysics* 2(5): 21–38. Reprinted in *From a Logical Point of View* (1953). Open text: [Wikisource](https://en.wikisource.org/wiki/On_What_There_Is).
 - <span id="quine-1951"></span>**Quine, W. V. O.** (1951). [Two dogmas of empiricism](https://doi.org/10.2307/2181906). *Philosophical Review* 60(1): 20–43.
 - <span id="quine-1953"></span>**Quine, W. V. O.** (1953). *From a Logical Point of View: Nine Logico-Philosophical Essays*. Cambridge, MA: Harvard University Press.
 - <span id="quine-1960"></span>**Quine, W. V. O.** (1960). [*Word and Object*](https://archive.org/details/wordobject0000quin). Cambridge, MA: Technology Press of the Massachusetts Institute of Technology; [new edition](https://doi.org/10.7551/mitpress/9636.001.0001), MIT Press, 2013.
+- <span id="quine-1968"></span>**Quine, W. V. O.** (1968). [Ontological relativity](https://doi.org/10.2307/2024305). *The Journal of Philosophy* 65(7): 185–212.
 - <span id="quine-1969"></span>**Quine, W. V. O.** (1969). Epistemology naturalized. In *Ontological Relativity and Other Essays*, 69–90. New York: Columbia University Press.
-- <span id="quine-1970"></span>**Quine, W. V. O.** and Joseph S. Ullian (1970). *The Web of Belief*. New York: Random House.
 - <span id="quine-1981"></span>**Quine, W. V. O.** (1981). *Theories and Things*. Cambridge, MA: Belknap Press of Harvard University Press.
+- <span id="quine-1991"></span>**Quine, W. V. O.** (1991). [Two dogmas in retrospect](https://doi.org/10.1080/00455091.1991.10717246). *Canadian Journal of Philosophy* 21(3): 265–274.
 - <span id="russell-1905"></span>**[Russell, Bertrand](/positioning/persons/r/russell/)** (1905). [On denoting](https://doi.org/10.1093/mind/XIV.4.479). *Mind* 14(4): 479–493. Open text: [Wikisource](https://en.wikisource.org/wiki/On_Denoting).
+- <span id="rysiew-2026"></span>**Rysiew, Patrick** (2026). [Naturalism in epistemology](https://plato.stanford.edu/entries/epistemology-naturalized/). *Stanford Encyclopedia of Philosophy* (first published 8 January 2016; substantive revision 4 December 2026).
 - <span id="searle-1987"></span>**[Searle, John R.](/positioning/persons/s/searle/)** (1987). [Indeterminacy, empiricism, and the first person](https://doi.org/10.2307/2026595). *The Journal of Philosophy* 84(3): 123–146.
-- <span id="sinclair-iep"></span>**Sinclair, Robert** (n.d.). [Willard Van Orman Quine: philosophy of science](https://iep.utm.edu/quine-sc/). *Internet Encyclopedia of Philosophy*.
-
----
-
-See also: [Philosophy of science](/positioning/subjects/p/philosophy-of-science/)

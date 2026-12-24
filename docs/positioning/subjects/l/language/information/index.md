@@ -11,7 +11,7 @@ description: "Information and communication theory and the word language: the me
 
 Information and communication theory treats a message as a sequence of symbols, sent over a channel and received at the other end. A signal on this view needs neither words nor a speaker. Its measures leave aside what a message means; how meaning is brought back in has been taken up from Weaver onwards, in philosophy, biology and physics.
 
-**Information as a quantity** is what [Shannon](#shannon-1948) measured: how much a message carries, not what it means; he found written English about half redundant. The measure is told under [entropy](/positioning/subjects/e/entropy/).
+**Information as a quantity** is what [Shannon](#shannon-1948) measured: how much a message carries, not what it means; he put written English at about half redundant, counting over some eight letters. The measure is told under [entropy](/positioning/subjects/e/entropy/).
 
 **Communication and control** were placed in one frame by [Wiener](/positioning/persons/w/wiener/), for machines and living things alike.
 

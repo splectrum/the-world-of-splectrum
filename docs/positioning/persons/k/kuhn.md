@@ -1,49 +1,79 @@
 ---
 layout: default
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 title: "Thomas Kuhn (1922–1996)"
-description: "Kuhn argued that science alternates between normal puzzle-solving and revolutionary paradigm shifts — incommensurability, not cumulative progress."
-summary: 'A historian and philosopher of science, trained as a physicist. *The Structure of Scientific Revolutions* (1962) argued that science alternates between normal science within a paradigm and revolutions that replace it, and that rival paradigms are incommensurable.'
+description: "Thomas Kuhn: paradigms, normal science, crisis and scientific revolutions, incommensurability, theory choice, and progress in science without a goal."
+summary: 'Thomas Kuhn was the American historian and philosopher of science who argued that science does not grow by steady addition. Most of the time scientists solve puzzles within a framework that they share and do not test, a *paradigm* (*normal science*). When too many puzzles resist, a *scientific revolution* puts another paradigm in its place. For Kuhn the two have no common measure (*incommensurability*), though they can be compared. Science makes progress, he held, since it solves more and more puzzles, but it does not come nearer to a final truth.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Kuhn
 
 # Thomas Kuhn (1922–1996)
 
-[Thomas Kuhn](https://plato.stanford.edu/entries/thomas-kuhn/), the historian and philosopher of science of [*The Structure of Scientific Revolutions*](#kuhn-1962) (1962), was born in 1922. He trained as a physicist (PhD from Harvard, 1949); his turn came from teaching a general education course on science for humanities students — reading [Aristotle](/positioning/persons/a/aristotle/)'s physics, he realised it made no sense as bad modern physics but perfect sense as a different way of doing science. That experience became the origin of the paradigm concept. He taught at Berkeley, Princeton, and MIT. His historical case study [*Black-Body Theory and the Quantum Discontinuity, 1894–1912*](#kuhn-1978) (1978) treats Planck and the birth of quantum theory. He died in 1996.
+{% include person-summary.html %}
 
-Against the picture of steady cumulative progress, Kuhn argued that science alternates between periods of normal science — puzzle-solving within an established framework — and revolutionary episodes that replace one framework with another.
+[Kuhn](https://plato.stanford.edu/entries/thomas-kuhn/) was born in Cincinnati in 1922. He studied physics at Harvard and took his doctorate there in 1949. Teaching science to students of the humanities brought him to its history. He taught at Berkeley from 1956, at Princeton from 1964 and at the Massachusetts Institute of Technology from 1979. His main work, [*The Structure of Scientific Revolutions*](#kuhn-1962), appeared in 1962. He died in Cambridge, Massachusetts, in 1996.
 
 ---
 
-## Key concepts
+## How science works
 
-**Paradigms.** The shared framework — theories, methods, standards, exemplary results — that defines a scientific community at a given time. A paradigm is not just a theory; it is the entire way of seeing, questioning, and practising that makes normal science possible. It is learned from examples and practice more than from rules; [Michael Polanyi](#polanyi-1958), Kuhn noted, had "brilliantly developed a very similar theme" in his account of tacit knowledge ([*The Structure of Scientific Revolutions*](#kuhn-1962), 1962, p. 44). In the same [book](#kuhn-1962)'s preface Kuhn names [Ludwik Fleck](#fleck-1935)'s monograph of 1935, "an essay that anticipates many of my own ideas", which, with a remark of Francis X. Sutton's, made him "realize that those ideas might require to be set in the sociology of the scientific community"; asked in his [foreword](#kuhn-1979) to its translation (1979) what he took from Fleck, he could "only respond that I am almost totally uncertain". How readers weigh the debt is told under [Fleck](/positioning/persons/f/fleck/).
+**Paradigms.** A *paradigm* is what a community of scientists shares: theories, methods, standards and above all model solutions ([*Structure*](#kuhn-1962), 1962). [Margaret Masterman](#masterman-1970) counted twenty-one senses of the word in the book. Partly for this reason Kuhn kept two apart in a postscript of 1969. The *disciplinary matrix* is everything that the community shares. An *exemplar* is a single solution that serves as a model. [Ludwik Fleck](/positioning/persons/f/fleck/) had thought in a similar direction in 1935, as Kuhn says in his preface.
 
-**Normal science.** The everyday work of science: solving puzzles within the paradigm. Normal science does not aim to produce novelty — it aims to articulate and extend what the paradigm already provides. Anomalies are set aside, not celebrated. Most science, most of the time, is normal science. Against [Popper](/positioning/persons/p/popper/), Kuhn found the mark of science here: "it is normal science, in which Sir Karl's sort of testing does not occur, rather than extraordinary science which most nearly distinguishes science from other enterprises" (as the [*Stanford Encyclopedia*](#hansson-2025) quotes him).
+**Learning by example.** Students learn a paradigm from solved problems, and not from rules, Kuhn held. They come to see a new problem as like one that they know. He noted that [Michael Polanyi](/positioning/persons/p/polanyi/) had developed a very similar thought with his *tacit knowledge* ([1962](#kuhn-1962)).
 
-**Crisis and revolution.** When anomalies accumulate and resist resolution, the paradigm enters crisis. Confidence erodes, alternatives emerge, and eventually a new paradigm replaces the old. This is not a correction but a transformation — the new paradigm redefines the problems, the methods, and what counts as a solution.
+**Normal science** is research within a paradigm ([1962](#kuhn-1962)). It solves puzzles, and it neither tests the paradigm nor looks for something wholly new. Most science is of this kind, and by it one can best tell science from other pursuits, Kuhn held against [Karl Popper](/positioning/persons/p/popper/) ([1970b](#kuhn-1974)).
 
-**Incommensurability.** Scientists working before and after a revolution do not simply disagree. In [*Structure*](#kuhn-1962) three things change with the paradigm: the standards and problems, what scientists perceive, and the meaning of terms; "mass" in Newtonian mechanics is not "mass" in relativity. "In a sense that I am unable to explicate further," Kuhn wrote, "the proponents of competing paradigms practice their trades in different worlds". Incommensurability — the lack of a common measure between paradigms, an idea [Feyerabend](#feyerabend-1962) introduced independently, also in 1962 — named the result. [Later](#kuhn-2000) Kuhn narrowed the idea to meaning: full translation between paradigms is impossible, though communication across them is not. Nor, he stressed, does incommensurable mean incomparable: the theories can still be compared.
+**Crisis and revolution.** Some puzzles resist every attempt (*anomalies*). When they pile up, Kuhn held, scientists lose trust in the paradigm (*crisis*), and in the end another may take its place (*scientific revolution*, or *paradigm shift*). No rule says when this has to happen ([1962](#kuhn-1962)).
 
-**Progress without convergence.** Does the cycle of revolutions bring science closer to truth? Kuhn held that science does progress: each revolution increases its power to solve puzzles, even though the new paradigm also loses some things the old one handled well. He denied that this progress brings science nearer the truth ([*Structure*](#kuhn-1962), 1962, 170–1), and later denied that any sense could be made of nearness to the truth (the 1969 Postscript). He closed *Structure* with [Darwin](/positioning/persons/d/darwin/): as species evolve away from primitive beginnings without any goal set in advance, science develops from its beginnings without evolving toward a fixed end. The position provoked fierce debate: Popper and [Lakatos](/positioning/persons/l/lakatos/) attacked the apparent irrationality of paradigm shifts; sociologists of science embraced Kuhn further than he was comfortable with. He spent much of his later career [distancing himself](#kuhn-2000) from the relativist readings. The sharpest form of the charge: if the paradigm sets the standards, what separates the revolutionary from the crank — both are out of step with the standing frame. Kuhn's answer ("[Objectivity, Value Judgment, and Theory Choice](#kuhn-1977)," 1973) was a set of values that persist across paradigms — accuracy, consistency, scope, simplicity, fruitfulness — shared criteria that guide theory choice without functioning as an algorithm: scientists weigh them differently, which is why rational people can disagree, and why the choice is judgment rather than either proof or caprice. [*The Essential Tension*](#kuhn-1977) (1977) collects that essay with essays on tradition, innovation, and the balance between convergent and divergent thinking.
+---
 
-**The 1969 Postscript.** In response to criticism that "paradigm" was used in too many senses — one critic counted twenty-one — Kuhn added a postscript to the second edition of [*Structure*](#kuhn-1962). He introduced "disciplinary matrix" as a more precise replacement and distinguished the sociological sense of paradigm (what a community shares) from the exemplar sense (a concrete problem-solution that serves as a model).
+## Between two paradigms
+
+**Incommensurability** means that two paradigms have no common measure ([1962](#kuhn-1962)). Standards change, scientists see things differently, and words change their meaning. *Mass* is always conserved for Newton, and for Einstein it can be turned into energy. This does not mean that the two cannot be compared, Kuhn stressed. He came to the thought when he read the physics of [Aristotle](/positioning/persons/a/aristotle/). It seemed absurd to him, until he gave the central words their old meanings, and then it made sense ([Eric Oberheim and Paul Hoyningen-Huene](#oberheim-2024)). [Paul Feyerabend](/positioning/persons/f/feyerabend/) used the word in print in the same year. Later Kuhn limited it to groups of words that belong together: they cannot be translated, but one can learn both languages ([2000](#kuhn-2000)).
+
+**Different worlds.** Those who follow different paradigms "practice their trades in different worlds", Kuhn wrote ([1962](#kuhn-1962)). But he denied that a theory makes the world ([Alexander Bird](#bird-2025)).
+
+**Theory choice.** Scientists share certain values, Kuhn held: a theory should be accurate, consistent, wide in scope, simple and fruitful ([1977](#kuhn-1977)). These values guide the choice between two theories but do not settle it, since people weigh them differently. So reasonable scientists can disagree.
+
+---
+
+## Progress
+
+**Progress without a goal.** After a revolution science solves more puzzles than before, though some explanations are lost (*Kuhn loss*). But it does not come nearer to a truth that is waiting for it, Kuhn held. Here he compared the growth of science with evolution as [Charles Darwin](/positioning/persons/d/darwin/) described it: rival paradigms are selected in the scientific community, and science develops from simple beginnings, but not towards a goal ([1962](#kuhn-1962)). More is told under [science and knowledge](/positioning/subjects/e/evolution/science-and-knowledge/).
+
+**Specialisation.** As science develops, it works out its theories further and divides into more and more fields. Its stages are "marked by an increase in articulation and specialization", Kuhn wrote ([1962](#kuhn-1962)). Later he compared the branching of fields, each with its own words, with the branching of species ([James Marcum](#marcum-iep)).
+
+**Planck and the quantum.** The break with the older physics did not come in 1900 with Max Planck, Kuhn argued in [*Black-Body Theory and the Quantum Discontinuity*](#kuhn-1978) (1978), but with Albert Einstein and Paul Ehrenfest in 1905 and 1906. Others disagree, as is told under [Max Planck](/positioning/persons/p/planck/).
+
+---
+
+## Criticism
+
+**Without a rule, a revolution is "a matter for mob psychology"**, of crowds and not of reasons, objected [Imre Lakatos](#lakatos-1970b) (1970). Kuhn rejected this ([1970a](#kuhn-1970)), and the charge of *relativism* too ([Marcum](#marcum-iep)), and pointed to the values that scientists share.
+
+**We can break out of our framework at any time**, if we try, objected [Karl Popper](#popper-1970) (1970), though he granted that we are its prisoners.
+
+**What can be explained is not so different.** Kuhn tells us in our own words how the older scientists thought. Then their scheme is not so different from ours, objected [Donald Davidson](#davidson-1974) (1974).
 
 ---
 
 ## References
 
-- <span id="feyerabend-1962"></span>**[Feyerabend, Paul](/positioning/persons/f/feyerabend/)** (1962). [Explanation, reduction, and empiricism](https://hdl.handle.net/11299/184633). In Herbert Feigl and Grover Maxwell (eds), *Scientific Explanation, Space, and Time* (Minnesota Studies in the Philosophy of Science 3), 28–97. Minneapolis: University of Minnesota Press.
-- <span id="fleck-1935"></span>**[Fleck, Ludwik](/positioning/persons/f/fleck/)** (1935). *Entstehung und Entwicklung einer wissenschaftlichen Tatsache: Einführung in die Lehre vom Denkstil und Denkkollektiv*. Basel: Benno Schwabe. Reissued, ed. Lothar Schäfer and Thomas Schnelle, [Frankfurt am Main: Suhrkamp, 1980](https://archive.org/details/entstehungundent0000flec). English: [*Genesis and Development of a Scientific Fact*](https://archive.org/details/genesisdevelopme0000flec), tr. Fred Bradley and Thaddeus J. Trenn, ed. Thaddeus J. Trenn and [Robert K. Merton](https://en.wikipedia.org/wiki/Robert_K._Merton). Chicago: University of Chicago Press, 1979.
-- <span id="hansson-2025"></span>**[Hansson, Sven Ove](https://en.wikipedia.org/wiki/Sven_Ove_Hansson)** (2025). [Science and pseudo-science](https://plato.stanford.edu/entries/pseudo-science/). *Stanford Encyclopedia of Philosophy* (first published 3 September 2008; substantive revision 28 July 2025).
-- <span id="kuhn-1962"></span>**Kuhn, Thomas S.** (1962). *The Structure of Scientific Revolutions*. Chicago: University of Chicago Press. The preface quoted from the search text of the [lending copy](https://archive.org/details/structureofscie00kuhn).
+- <span id="bird-2025"></span>**[Bird, Alexander](https://en.wikipedia.org/wiki/Alexander_Bird)** (2025). [Thomas Kuhn](https://plato.stanford.edu/entries/thomas-kuhn/). *Stanford Encyclopedia of Philosophy* (first published 13 August 2004; substantive revision 2 September 2025).
+- <span id="davidson-1974"></span>**[Davidson, Donald](/positioning/persons/d/davidson/)** (1974). [On the very idea of a conceptual scheme](https://doi.org/10.2307/3129898). *Proceedings and Addresses of the American Philosophical Association* 47: 5–20.
+- <span id="kuhn-1962"></span>**Kuhn, Thomas S.** (1962). *The Structure of Scientific Revolutions*. Chicago: University of Chicago Press. Quoted from the search text of the [lending copy](https://archive.org/details/structureofscie00kuhn).
+- <span id="kuhn-1970"></span>**Kuhn, Thomas S.** (1970a). [Reflections on my critics](https://doi.org/10.1017/CBO9781139171434.011). In Imre Lakatos and Alan Musgrave (eds), *Criticism and the Growth of Knowledge*, 231–278. Cambridge: Cambridge University Press.
+- <span id="kuhn-1974"></span>**Kuhn, Thomas S.** (1970b). [Logic of discovery or psychology of research?](https://doi.org/10.1017/CBO9781139171434.003) In Imre Lakatos and Alan Musgrave (eds), *Criticism and the Growth of Knowledge*, 1–24. Cambridge: Cambridge University Press. Also in Paul Arthur Schilpp (ed.), *The Philosophy of Karl Popper*, book 2, 798–819. La Salle, IL: Open Court, 1974.
 - <span id="kuhn-1977"></span>**Kuhn, Thomas S.** (1977). [*The Essential Tension: Selected Studies in Scientific Tradition and Change*](https://doi.org/10.7208/chicago/9780226217239.001.0001). Chicago: University of Chicago Press.
 - <span id="kuhn-1978"></span>**Kuhn, Thomas S.** (1978). *Black-Body Theory and the Quantum Discontinuity, 1894–1912*. Oxford: Clarendon Press.
-- <span id="kuhn-1979"></span>**Kuhn, Thomas S.** (1979). Foreword. In [Ludwik Fleck](/positioning/persons/f/fleck/), [*Genesis and Development of a Scientific Fact*](https://archive.org/details/genesisdevelopme0000flec), vii–xi. Chicago: University of Chicago Press. Quoted from the search text of the lending copy.
 - <span id="kuhn-2000"></span>**Kuhn, Thomas S.** (2000). *The Road Since Structure: Philosophical Essays, 1970–1993, with an Autobiographical Interview*, ed. James Conant and John Haugeland. Chicago: University of Chicago Press.
-- <span id="polanyi-1958"></span>**[Polanyi, Michael](/positioning/persons/p/polanyi/)** (1958). *Personal Knowledge: Towards a Post-Critical Philosophy*. Chicago: University of Chicago Press.
+- <span id="lakatos-1970b"></span>**[Lakatos, Imre](/positioning/persons/l/lakatos/)** (1970). [Falsification and the methodology of scientific research programmes](https://doi.org/10.1017/CBO9781139171434.009). In Imre Lakatos and Alan Musgrave (eds), *Criticism and the Growth of Knowledge*, 91–196. Cambridge: Cambridge University Press.
+- <span id="marcum-iep"></span>**Marcum, James A.** (n.d.). [Thomas S. Kuhn](https://iep.utm.edu/kuhn-ts/). *Internet Encyclopedia of Philosophy*.
+- <span id="masterman-1970"></span>**[Masterman, Margaret](https://en.wikipedia.org/wiki/Margaret_Masterman)** (1970). [The nature of a paradigm](https://doi.org/10.1017/CBO9781139171434.008). In Imre Lakatos and Alan Musgrave (eds), *Criticism and the Growth of Knowledge*, 59–90. Cambridge: Cambridge University Press.
+- <span id="oberheim-2024"></span>**Oberheim, Eric** and [Paul Hoyningen-Huene](https://en.wikipedia.org/wiki/Paul_Hoyningen-Huene) (2024). [The incommensurability of scientific theories](https://plato.stanford.edu/entries/incommensurability/). *Stanford Encyclopedia of Philosophy* (first published 25 February 2009; substantive revision 7 May 2024).
+- <span id="popper-1970"></span>**[Popper, Karl](/positioning/persons/p/popper/)** (1970). [Normal science and its dangers](https://doi.org/10.1017/CBO9781139171434.007). In Imre Lakatos and Alan Musgrave (eds), *Criticism and the Growth of Knowledge*, 51–58. Cambridge: Cambridge University Press.
 
 ---
 
-See also: [Philosophy of science](/positioning/subjects/p/philosophy-of-science/) · [Evolution](/positioning/subjects/e/evolution/) · [Science and Knowledge](/positioning/subjects/e/evolution/science-and-knowledge/) · [Pluralism](/positioning/subjects/p/pluralism/) · [Pluralism and its disputes](/positioning/subjects/p/pluralism/the-disputes/)
+See also: [Philosophy of science](/positioning/subjects/p/philosophy-of-science/) · [Pluralism](/positioning/subjects/p/pluralism/)

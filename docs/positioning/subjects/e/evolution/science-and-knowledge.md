@@ -25,7 +25,7 @@ Philosophers of science have used "evolution" for the growth of knowledge in two
 
 ## Kuhn's closing analogy
 
-[Thomas Kuhn](#kuhn-1962) ended *The Structure of Scientific Revolutions* (1962) with [Darwin](/positioning/persons/d/darwin/). The resolution of revolutions is "the selection by conflict within the scientific community of the fittest way to practice future science", and scientific development "is a process of evolution from primitive beginnings" but "not a process of evolution toward anything". The analogy was meant to answer the charge that a science without a goal of truth could not progress: Darwin had shown how directed-looking change could come about with no goal set in advance. Kuhn also warned that "the analogy that relates the evolution of organisms to the evolution of scientific ideas can easily be pushed too far", and he pulled back from it when critics pressed it.
+[Thomas Kuhn](#kuhn-1962) ended *The Structure of Scientific Revolutions* (1962) with [Darwin](/positioning/persons/d/darwin/). The resolution of revolutions is "the selection by conflict within the scientific community of the fittest way to practice future science", and scientific development "has been a process of evolution from primitive beginnings", but nothing "makes it a process of evolution toward anything". The analogy was meant to answer the charge that a science without a goal of truth could not progress: Darwin had shown how directed-looking change could come about with no goal set in advance. Kuhn warned that the analogy can be pushed too far, but he held to it and developed it in his later work, where the fields of science branch as species do.
 
 ## Hull's selection process
 
