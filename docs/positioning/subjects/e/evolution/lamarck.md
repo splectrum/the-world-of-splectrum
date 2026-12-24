@@ -13,7 +13,7 @@ When a field that uses "evolution" in the descent sense finds that what it passe
 
 ## Lamarck's theory and the name
 
-[Jean-Baptiste Lamarck](#lamarck-1809)'s *Philosophie zoologique* (1809) made the inheritance of acquired characters the engine of the transformation of species: changed circumstances change needs, needs change habits, habits strengthen or weaken organs, and what is gained or lost is preserved in the offspring. The idea was not his. It had been assumed for some two thousand years before him, and what attached his name to it was the use he made of it. The first English application of "evolution" to species, in [Lyell](#lyell-1830)'s *Principles of Geology* (1832), is a hostile summary of Lamarck (see [The word](/positioning/subjects/e/evolution/the-word/)).
+[Jean-Baptiste Lamarck](#lamarck-1809)'s *Philosophie zoologique* (1809) made the inheritance of acquired characters the engine of the transformation of species: changed circumstances change needs, needs change habits, habits strengthen or weaken organs, and what is gained or lost is preserved in the offspring. The idea was not his. It had been assumed for some two thousand years before him, and what attached his name to it was the use he made of it. The earliest known use of the noun "evolution" for species in English, in [Lyell](#lyell-1830)'s *Principles of Geology* (1832), is a hostile summary of Lamarck (see [The word](/positioning/subjects/e/evolution/the-word/)).
 
 ## Darwin's own use
 

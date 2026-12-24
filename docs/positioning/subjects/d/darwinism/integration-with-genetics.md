@@ -31,7 +31,7 @@ The three frameworks are not identical. Fisher emphasised large populations and 
 
 ## The Modern Synthesis
 
-The population geneticists had reconciled Darwin and Mendel mathematically. The Modern Synthesis, consolidating between the mid-1930s and late 1940s, brought this reconciliation into contact with the empirical biological disciplines — field biology, systematics, paleontology, botany — producing a unified framework for evolutionary biology.
+The population geneticists had reconciled Darwin and Mendel mathematically. The Modern Synthesis, consolidating between the mid-1930s and late 1940s, brought this reconciliation into contact with the empirical biological disciplines — field biology, systematics, paleontology, botany — producing a unified framework for evolutionary biology. The name comes from [Julian Huxley](/positioning/persons/h/huxley-j/)'s *Evolution: The Modern Synthesis* (1942).
 
 [Theodosius Dobzhansky](#dobzhansky-1937)'s *Genetics and the Origin of Species* (1937) was the bridge work — connecting population genetics with field observations of natural populations. Dobzhansky showed that the genetic variation population geneticists modelled mathematically was observable in real populations and subject to natural selection in the wild.
 

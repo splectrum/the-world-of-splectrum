@@ -1,60 +1,58 @@
 ---
 layout: default
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 title: "Niles Eldredge (1943–)"
-description: "Niles Eldredge, palaeontologist: species that stay the same, the two hierarchies of life, the sloshing bucket, and whether made things evolve."
-summary: 'A paleontologist who with Stephen Jay Gould proposed punctuated equilibrium (1972): species stay stable for long periods and change at speciation, so that stasis in the fossil record is a finding, not a gap. He also developed hierarchy theory, with its genealogical and ecological hierarchies.'
+description: "Niles Eldredge, palaeontologist: punctuated equilibria and stasis, the two hierarchies of life, species sorting, and whether made things evolve."
+summary: 'Niles Eldredge is the American palaeontologist who took it as a finding that fossil species hardly change (*stasis*). From this came *punctuated equilibria*, which he set out with Stephen Jay Gould: a species stays much the same for most of its time, and most change comes quickly, when a new species splits off. In his *hierarchy theory* life has two orders at once, one of descent and one of living together in ecosystems, and large disturbances of the second drive change in the first. He has also asked how far the things we make evolve as living things do.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Eldredge
 
 # Niles Eldredge (1943–)
 
-[Niles Eldredge](https://reflectionsonpaperspast.com/?p=1895), the palaeontologist who took it seriously that fossils stay the same, was born in 1943. He studied at Columbia University and took his doctorate there in 1969. His subject was trilobites, sea animals with a jointed shell that lived hundreds of millions of years ago. He spent his working life as a curator at the American Museum of Natural History in New York. He also plays and collects cornets, and has studied how they changed.
+{% include person-summary.html %}
+
+[Eldredge](https://reflectionsonpaperspast.com/?p=1895) was born in 1943, and took his doctorate at Columbia University in 1969. His subject was trilobites, sea animals with a jointed shell that lived hundreds of millions of years ago. He spent his working life as a curator at the American Museum of Natural History in New York. He also plays and collects cornets, small brass instruments, and has studied how they changed.
 
 ---
 
-## Species that stay the same
+## Punctuated equilibria
 
-**The trilobites.** In the 1960s a young palaeontologist was expected to find fossils that change little by little from one layer to the next. Eldredge collected trilobites of one group from New York to the Midwest. "The problem was that things, seemingly, were not evolving!" Over six to eight million years they all looked the same. One day in a laundromat in Michigan he took a specimen from his pocket and could not tell it from those of New York. It was another species, but one had to look at the eyes to see it ([interview, 2016](#eldredge-2016)).
+**Stasis** is the long stretch in which a species stays much the same. Palaeontologists had expected fossils to change little by little from layer to layer, and where they did not, they supposed that layers were missing. Eldredge found trilobites that had hardly changed in six to eight million years ([interview](#eldredge-2016), 2016). With [Stephen Jay Gould](/positioning/persons/g/gould/) he took such stasis as a fact about species and not as a gap in the record.
 
-At first this looked like a failure. Then he saw what it might mean. Students of living animals held that a new species forms where a small population is cut off from the rest. If so, the change happens fast, for a geologist, and in one small place. Hardly any of it will be found as fossil. Everywhere else one sees the old species, and one day the new one beside it or in its place. He published this in [1971](#eldredge-1971).
+**Punctuated equilibria**, also *punctuated equilibrium*, is the view that species do not change for most of their time, and that most change comes, fast in geological terms, when a new species splits off. Eldredge and Gould gave it this name in [1972](#eldredge-1972). They set it against *phyletic gradualism*, the view that whole lines of descent change slowly and steadily, and postulated no new kind of selection at the time. The idea was first Eldredge's ([1971](#eldredge-1971); [Turner and Havstad](#turner-2025)). The debate that followed is told on [Gould](/positioning/persons/g/gould/)'s page.
 
-**With Gould.** The next year he and [Stephen Jay Gould](/positioning/persons/g/gould/) made it into a general claim, under the name [punctuated equilibria](#eldredge-1972). Species do not change for most of their time, and most change comes when a new one splits off. By his own account Eldredge wrote the first draft. Until then, when fossils did not change, palaeontologists had thought that the layers with the changes were missing. The two said that the record is more complete than it seems. That species stay the same is itself something found. They did not claim a new kind of selection. The debate that followed is told on Gould's page.
+**Allopatric speciation** is the forming of a new species where a population is cut off from the rest. [Theodosius Dobzhansky](/positioning/persons/d/dobzhansky/) and [Ernst Mayr](/positioning/persons/m/mayr/) had described it, and Mayr added that it often happens in a small population at the edge. Punctuated equilibria rests on this. If the cut-off population is small, the change happens in one small place, and hardly any of it will be found as fossils. Elsewhere the old species is seen, and then the new one beside it or in its place.
 
-**Why they stay the same.** One reason is that animals move. When the ice came, the forest shifted south and its animals went along. "As long as you can find the stuff you've already adapted to, it doesn't matter where you are. There were lions in Trafalgar Square" ([1998](#eldredge-1998)). The other is that a species is spread out. Blue jays live from the Atlantic to the Rockies, and what is good for them in one place is not what is good in another. It is unlikely that all of them will be pushed in one direction for long. Selection is the engine, he says. "The question is, who's driving the car?"
-
----
-
-## Two hierarchies
-
-**Living and breeding.** An animal does two kinds of things. It eats, keeps warm and escapes its enemies, so as to live. And it breeds. It does not need to breed in order to live. *[Unfinished Synthesis](#eldredge-1985)* (1985) takes this as a sign that every animal belongs to two orders at once.
-
-In the first, genes are parts of organisms, organisms of breeding groups, these of species, and species of larger branches of the tree of life. What is passed on here is information. In the second, organisms are parts of local populations, these of local ecosystems, and these of larger ones. What passes here is matter and energy. A squirrel belongs to its species by descent, and to its wood by what it eats and what eats it.
-
-**The sloshing bucket.** Evolution comes about where the two meet. After a fire, a wood grows back with the animals and plants from around it. Little new evolves. After a worldwide disaster, whole branches are gone, and what comes after may be very different. Most evolution, he [argues](#eldredge-2008) (2008), happens in between. When the climate of a whole region changes, many species die out there at about the same time, and new ones form quickly. He calls this the *sloshing bucket*: the greater the disturbance, the greater the change.
-
-With [Elisabeth Vrba](#vrba-1984) (1984) he asked what it means that some branches have many species and others few. He was never fond of the idea that whole species are selected. Her work persuaded him that what single animals do can bring it about.
+**Why species stay the same.** Eldredge gives two reasons. When the climate shifts, animals move with the surroundings to which they are adapted (*habitat tracking*). And a species is spread over many places with different conditions, so that it is seldom pushed in one direction as a whole ([1998](#eldredge-1998)).
 
 ---
 
-## Do the things we make evolve?
+## Large-scale evolution
 
-**Cornets.** A cornet is a small brass instrument with valves. Eldredge described 36 of them by 17 features and gave them to the computer program that drew family trees of trilobites for him. The trees came out tangled. An animal has its traits, with few exceptions, from its parents. A maker of cornets who sees a good valve in another workshop takes it over. "Makers copy each other" ([interview, 2004](#barnet-2004)). Family trees need one line of descent, and here everything crosses.
+**Macroevolution** is evolution above the level of species. The common view had been that it is nothing but many small changes within populations, added up. If species mostly stand still, Eldredge argues, this cannot be the whole story. He is among those who want a theory of evolution with levels above the single population ([Turner and Havstad](#turner-2025)).
 
-There are also clean breaks. The transistor did not evolve from the vacuum tube. It does the same work in another way. In animals this does not happen. A flatfish has two eyes on one side of its head, and they come from an ordinary pair.
+**Hierarchy theory.** Every organism, Eldredge holds, belongs to two orders at once ([*Unfinished Synthesis*](#eldredge-1985), 1985). In the *genealogical hierarchy* genes are parts of organisms, organisms of breeding groups, these of species, and species of larger branches of the tree of life. What is passed on in it is information. In the *ecological hierarchy* organisms are parts of local populations, and these of local and then larger ecosystems. What passes through it is matter and energy.
 
-And yet the patterns over time are alike. In both one finds long stretches without change, slow change and sudden change, "but for very different reasons". He took the subject up for archaeologists in [2009](#eldredge-2009).
+**The sloshing bucket** is Eldredge's image for how the ecological hierarchy acts on the genealogical one ([2008](#eldredge-2008)). The greater the disturbance of the ecosystems, the greater is the evolutionary change that follows. After a small disturbance species from the surroundings move back in, and little evolves. After a worldwide disaster whole branches are gone, and what follows may be very different. Most evolution happens in between, when the climate of a region changes and many of its species die out at about the same time.
 
-**Minerals and languages.** With the mineralogist [Robert Hazen](#hazen-2010) (2010) he widened the comparison: chemical elements, minerals, the chemistry before life, languages, tools and living cells. In all of them there are in time more kinds than before, and in all something selects among them, though not the same thing. In all there are bursts of new kinds, and kinds that vanish. What this means for stones is told under [mineral evolution](/positioning/subjects/e/evolution/mineral-evolution/).
+**Species sorting** is the name that he and [Elisabeth Vrba](/positioning/persons/v/vrba/) use for the fact that some branches come to have many species and others few ([1984](#vrba-1984)). Its cause, they hold, may lie below the level of species, in the organisms, or above it, or at the level itself. *Selection* is only one of the processes that sort. *Species selection*, the idea that whole species are selected, he and Gould had accepted in [1977](#gould-1977b), but later he said that he had never been much in favour of it ([1998](#eldredge-1998)).
 
 ---
 
-## Critics
+## Do made things evolve?
 
-**How often?** [Gene Hunt](#hunt-2007) (2007) went through more than 250 series of fossils. Steady change in one direction he found in only one of twenty. About half stayed much as they were. The other half drifted, with no set direction, and could end far from where they began. That steady change is so rare, he says, supports a main claim of punctuated equilibria.
+**Material cultural evolution.** Made things and living things, Eldredge holds, show the same patterns over time, long stretches without change, slow change and sudden change, "but for very different reasons" ([interview](#barnet-2004), 2004). Animals have nearly all their traits from their parents, while makers copy one another. When he described cornets by their features and had a computer program for fossils draw their family tree, the result was therefore tangled. In made things he also finds clean breaks, as when the transistor took the place of the vacuum tube. In [2009](#eldredge-2009) he took the subject up for archaeologists.
 
-**Why?** [Jerry Coyne and Brian Charlesworth](#coyne-1996) (1996) pressed the question of cause. Living populations are often seen to change within a few years. Why then should a species stand still for millions? Eldredge's moving and spread-out animals are one answer. Another is that selection itself holds a species in place, when those nearest the average do best. The matter is [not settled](https://plato.stanford.edu/entries/macroevolution/).
+**Minerals, languages and life.** With [Robert Hazen](/positioning/persons/h/hazen/) he compared chemical elements, minerals, languages, tools and living things ([2010](#hazen-2010)). In all of them, they find, the number of kinds grows, there are bursts of new ones, and some disappear. In each, they say, there is selection of some kind, though it works in different ways, and the comparison points to general principles by which systems grow more complex. How far the word *evolution* fits minerals is told under [mineral evolution](/positioning/subjects/e/evolution/mineral-evolution/).
+
+---
+
+## Criticism
+
+**How common stasis is.** In more than 250 series of fossils [Gene Hunt](#hunt-2007) (2007) found steady change in one direction in only one of twenty. About half stayed much as they were, and the other half drifted without a direction. That steady change is so rare speaks in his view for punctuated equilibria.
+
+**The cause of stasis.** No clear cause had been given, objected [Jerry Coyne and Brian Charlesworth](#coyne-1996) (1996). Living populations are also often seen to change within a few years, which makes stasis the harder to explain. Many biologists answer that selection itself favours the average, or that species move with their surroundings, as Eldredge says too. Whether this is enough is not settled ([Turner and Havstad](#turner-2025)).
 
 ---
 
@@ -69,10 +67,8 @@ And yet the patterns over time are alike. In both one finds long stretches witho
 - <span id="eldredge-2008"></span>**Eldredge, Niles** (2008). [Hierarchies and the sloshing bucket: toward the unification of evolutionary biology](https://doi.org/10.1007/s12052-007-0007-6). *Evolution: Education and Outreach* 1(1): 10–15.
 - <span id="eldredge-2009"></span>**Eldredge, Niles** (2009). [Material cultural macroevolution](https://doi.org/10.1007/978-1-4419-0682-3_12). In Anna Prentiss, Ian Kuijt and James C. Chatters (eds), *Macroevolution in Human Prehistory*, 297–316. Springer.
 - <span id="eldredge-2016"></span>**Eldredge, Niles** (2016). [Interview with Hari Sridhar](https://reflectionsonpaperspast.com/?p=1895). *Reflections on Papers Past*, December 2016.
+- <span id="gould-1977b"></span>**[Gould, Stephen Jay](/positioning/persons/g/gould/)** and Niles Eldredge (1977). [Punctuated equilibria: the tempo and mode of evolution reconsidered](https://doi.org/10.1017/S0094837300005224). *Paleobiology* 3(2): 115–151.
 - <span id="hazen-2010"></span>**[Hazen, Robert M.](/positioning/persons/h/hazen/)** and Niles Eldredge (2010). [Themes and variations in complex systems](https://doi.org/10.2113/gselements.6.1.43). *Elements* 6(1): 43–46.
 - <span id="hunt-2007"></span>**Hunt, Gene** (2007). [The relative importance of directional change, random walks, and stasis in the evolution of fossil lineages](https://doi.org/10.1073/pnas.0704088104). *Proceedings of the National Academy of Sciences* 104(47): 18404–18408.
+- <span id="turner-2025"></span>**Turner, Derek** and Joyce C. Havstad (2025). [Philosophy of macroevolution](https://plato.stanford.edu/entries/macroevolution/). *Stanford Encyclopedia of Philosophy* (first published 3 June 2019; substantive revision 12 March 2025).
 - <span id="vrba-1984"></span>**[Vrba, Elisabeth S.](/positioning/persons/v/vrba/)** and Niles Eldredge (1984). [Individuals, hierarchies and processes: towards a more complete evolutionary theory](https://doi.org/10.1017/S0094837300008149). *Paleobiology* 10(2): 146–171.
-
----
-
-See also: [Darwinism: after the synthesis](/positioning/subjects/d/darwinism/after-the-synthesis/)

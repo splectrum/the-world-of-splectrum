@@ -88,6 +88,11 @@ What the reports agree on:
 - **Post of 2026-04-26**: uncertainty as "not a limit of instruments, a feature of nature" is the usual reading, not something Heisenberg showed; the argument from waves given there is Bohr's.
 - **Post of 2026-08-20**: Berlin met Akhmatova twice (November 1945 and January 1946), and his words are "the central event of my entire life"; the *Stanford Encyclopedia* has "the first Jew to be elected to a Prize Fellowship at All Souls", without "unconverted"; "practical wisdom" was not found as his term; the three assumptions he traces back to Plato, not only to the Enlightenment.
 - **Ring *Core values***: "separation first, encounter second" is a disputed reading of Levinas; "condition" would be safer than a sequence. **Ring *Epistemology***: "The generality of the word institutes a common world" could not be checked (book closed); a checked sentence on the same point is in `submissions/levinas-tov-notes.md`.
+- **Post of 2026-08-04** (Renouvier): James had finished "the first part" of the second *Essai* when he made his resolution, not the whole; "the sustaining of a thought" is James's wording of the definition of free will, not Renouvier's; "the first Frenchman since Malebranche" comes from the *Britannica* of 1911, not from the time of his death; the sentence on certitude reads in Boas "Strictly speaking, there is no certitude; there are only men who are certain." The thirty years of letters, the rank beside Comte and Bergson and the private income could not be checked.
+- **Ring *Core values***: MacIntyre under "communitarian critique of the unencumbered self": he refused the label, and "unencumbered" is Sandel's word.
+- **Ring *Ethics***: norms held to account "by the community" is doubtful for Brandom, who gives no privileged place to the community; people hold one another to them.
+- **Seed *Philosophical*** ("not attachment to a referent") and **post of 2026-05-12** ("Language is not representation"): Brandom explains representation from inference, he does not drop it.
+- **Post of 2026-11-08**: has Langton say that life "is" a property of organisation; his sentence is that artificial life "views life as" one.
 
 ## Lessons of batch 1 for the next batches
 

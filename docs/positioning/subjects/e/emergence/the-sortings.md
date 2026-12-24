@@ -13,7 +13,7 @@ The field sorts its own notions with a small set of recurring distinctions. This
 
 ## Weak against strong
 
-The field's most-used cut, dividing claims by strength. Its canonical statements do not coincide: [Chalmers](#chalmers-2006)'s version (2006) draws the line at deducibility-in-principle — weak emergence is unexpected but deducible, strong is not deducible even in principle; [Bedau](#bedau-1997)'s (1997) draws it operationally — weak is derivable only by simulation, strong carries irreducible causal powers; [Wilson](#wilson-2015)'s (2015) recasts both metaphysically, by whether the emergent's powers are a proper subset of the base's or exceed it. The published difficulties come from every side: [Humphreys](#humphreys-2016a)' handbook chapter notes that the terminology's use "is not uniform" and confines his own use accordingly; Wilson objects that Bedau's weak emergence is epistemic rather than metaphysical; [Bedau](#bedau-1997) holds that the strong pole is "uncomfortably like magic" and scientifically irrelevant if real. The sorting is universal in use and contested at both poles and the line between them.
+The field's most-used cut, dividing claims by strength. Its canonical statements do not coincide: [Chalmers](#chalmers-2006)'s version (2006) draws the line at deducibility-in-principle — weak emergence is unexpected but deducible, strong is not deducible even in principle; [Bedau](#bedau-1997)'s (1997) draws it operationally — weak is derivable only by simulation, strong carries irreducible causal powers; [Wilson](#wilson-2015)'s (2015) recasts both metaphysically, by whether the emergent's powers are a proper subset of the base's or exceed it. The published difficulties come from every side: [Humphreys](#humphreys-2016a)' handbook chapter notes that the terminology's use "is not uniform" and confines his own use accordingly; Wilson counts Bedau's version among the accounts that use an epistemic criterion for the autonomy of the whole ([2024](#wilson-2024)); [Bedau](#bedau-1997) holds that the strong pole is "uncomfortably like magic" and scientifically irrelevant if real. The sorting is universal in use and contested at both poles and the line between them.
 
 ## Epistemic against ontological
 
@@ -49,6 +49,7 @@ Authors also differ in what it is that emerges. Properties are the default (the 
 - <span id="sperry-1969"></span>**[Sperry, R. W.](https://en.wikipedia.org/wiki/Roger_Wolcott_Sperry)** (1969). [A modified concept of consciousness](https://doi.org/10.1037/h0028156). *Psychological Review* 76(6): 532–536.
 - <span id="stephan-1999"></span>**Stephan, Achim** (1999). Varieties of emergentism. *Evolution and Cognition* 5: 49–59.
 - <span id="wilson-2015"></span>**[Wilson, Jessica](/positioning/persons/w/wilson-jm/)** (2015). [Metaphysical emergence: weak and strong](https://doi.org/10.1163/9789004310827_015). In Tomasz Bigaj and Christian Wüthrich (eds.), *Metaphysics in Contemporary Physics*, 345–402. Leiden: Brill.
+- <span id="wilson-2024"></span>**[Wilson, Jessica](/positioning/persons/w/wilson-jm/)** (2024). [Précis of *Metaphysical Emergence*](https://www.argumenta.org/article/precis-of-metaphysical-emergence/). *Argumenta* 10(1): 191–224.
 
 ---
 
