@@ -41,7 +41,7 @@ Here the mark is organisation. [Lamarck](#lamarck-1809) in 1809: "un ordre et un
 
 [Maturana](#maturana-1980) and [Varela](#maturana-1980) defined an "autopoietic machine", a network of processes of production that regenerates the network that produced it and constitutes it as a unity in space, and they claim the notion is necessary and sufficient to characterise a living system. Their defined term is not "life". [Margulis](#margulis-1986) took it over for the word alive: "To be alive, an entity must first be autopoietic—that is, it must actively maintain itself against the mischief of the world" (as quoted by [Clarke](#clarke-2019)). [Robert Rosen](#rosen-1991)'s "a material system is an organism if, and only if, it is closed to efficient causation" defines the organism; it is his readers, [Ivo Siekmann](#siekmann-2017) among them, who call it a definition of life. Against autopoiesis, Luisi's group built "autopoietic vesicles" that are not alive (as reported by [Deplazes-Zemp](#deplazes-zemp-2016)).
 
-[Langton](#langton-1989) also names form. Artificial life, he wrote, "views life as a property of the organization of matter, rather than a property of the matter which is so organized" (as quoted on Wikiquote), and it places "life-as-we-know-it" within "life-as-it-could-be". This states a field's view and does not say what the organisation is.
+[Langton](#langton-1989) also names form. Artificial life, he wrote, "views life as a property of the organization of matter, rather than a property of the matter which is so organized" (p. 2, as quoted on Wikiquote), and it places "life-as-we-know-it" within "life-as-it-could-be". This states a field's view and does not say what the organisation is.
 
 ## How it evolves
 

@@ -49,7 +49,7 @@ The word "emergence" names many things. This page lists the named types, each wi
 | Top-down causation, five classes | [Ellis](#ellis-2012), 2008–12 | Five distinct mechanisms of downward influence, from algorithmic control to intelligent causation |
 | Multiscale variety | [Bar-Yam](#bar-yam-2004), 2004 | Macro-properties determined only at system scale through multiscale structure, not from the parts pairwise |
 | Social emergence | [Durkheim](#durkheim-1895), 1895; [Sawyer](#sawyer-2005), 2005 | [Social facts](/positioning/subjects/s/social-construction-of-reality/) sui generis — exterior, constraining, irreducible to members; Sawyer maps the philosophical taxonomy onto the social case |
-| Spontaneous order | [Hayek](/positioning/persons/h/hayek/), 1940s–70s; the word itself in [1964](#hayek-1964), as [Lewis](#lewis-2015) (2015) points out | Order resulting from human action but not human design, carrying knowledge no participant holds |
+| Spontaneous order | [Hayek](/positioning/persons/h/hayek/), 1940s–70s; the word itself in this sense in [1964](#hayek-1964), as [Lewis](#lewis-2015) (2015) points out | Order resulting from human action but not human design, carrying knowledge no participant holds |
 | Emergent abilities (LLMs) | [Wei et al.](#wei-2022), 2022 | Capabilities absent at small scale appearing discontinuously at large scale — contested: [Schaeffer et al.](#schaeffer-2023) (2023) argue the discontinuities are artifacts of discontinuous metrics |
 
 ## Aliases and near-misses

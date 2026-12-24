@@ -47,7 +47,7 @@ Copper is soft and tin is soft, and bronze is hard. So it is with a society, wro
 
 ## Prices and languages
 
-Nobody has invented the rules of a language, and yet it has rules. For [Friedrich Hayek](/positioning/persons/h/hayek/) it is so with morals, with much of the law and with prices too. This is what he calls *spontaneous order*. In an essay of 1964 he once used the word itself. When the number of parts grows, there is an "emergence" of "new" patterns, he writes, and these have features that hold whatever the single parts are like ([1964](#hayek-1964)).
+Nobody has invented the rules of a language, and yet it has rules. For [Friedrich Hayek](/positioning/persons/h/hayek/) it is so with morals, with much of the law and with prices too. This is what he calls *spontaneous order*. In an essay of 1964 he once used the word *emergence* itself in this sense. When the number of parts grows, there is an "emergence" of "new" patterns, he writes, and these have features that hold whatever the single parts are like ([1964](#hayek-1964)).
 
 It is the one place where he names the idea, says [Lewis](#lewis-2015) (2015). But he finds it in the rest of the work as well. When prices and shared rules bring the plans of very many people into agreement, this is something that the market can do and that no one in it can.
 

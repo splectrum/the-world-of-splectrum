@@ -1,60 +1,66 @@
 ---
 layout: default
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 title: "Francis Crick (1916–2004)"
-description: "Francis Crick, biologist: the double helix, the central dogma, adaptors, the code read by threes, the frozen accident, and consciousness."
-summary: 'A British molecular biologist who with James Watson determined the double-helix structure of DNA (1953). Known also for the central dogma, the sequence and adaptor hypotheses, the triplet code and wobble hypothesis, the frozen-accident hypothesis, and the search for the neural correlates of consciousness in *The Astonishing Hypothesis* (1994).'
+description: "Francis Crick, biologist: the double helix, the sequence hypothesis and the central dogma, the genetic code, the frozen accident, and consciousness."
+summary: 'Francis Crick was the English biologist who with James Watson found the double helix of DNA, whose two chains each carry the pattern for the other. He held that the order of the parts in DNA stands for the order of the parts in a protein (the *sequence hypothesis*), and that this information never comes back out of the protein (the *central dogma*). With others he found evidence that the genetic code is read in threes, and he proposed that it may be a *frozen accident*. Later he looked with Christof Koch for what in the brain goes with consciousness.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Crick
 
 # Francis Crick (1916–2004)
 
-[Francis Crick](https://www.encyclopedia.com/people/science-and-technology/genetics-and-genetic-engineering-biographies/francis-harry-compton-crick), the biologist who asked how a molecule can carry a message, was born near Northampton in 1916. He studied physics in London and worked on mines for the navy during the war. In 1947 he turned to biology, drawn by [Schrödinger](/positioning/persons/s/schrodinger/)'s *What Is Life?*. At Cambridge he met James Watson, and in 1953 they proposed the double helix. With Watson and Maurice Wilkins he received the Nobel Prize in 1962. From 1977 he studied the brain, at the Salk Institute in California. He died in 2004.
+{% include person-summary.html %}
+
+[Crick](https://www.encyclopedia.com/people/science-and-technology/genetics-and-genetic-engineering-biographies/francis-harry-compton-crick) was born near Northampton in 1916. He studied physics in London and worked on mines for the navy during the war. In 1947 he turned to biology, drawn by [Erwin Schrödinger](/positioning/persons/s/schrodinger/)'s *What Is Life?*. At Cambridge he met James Watson, and with Watson and Maurice Wilkins he received the Nobel Prize in 1962. From 1977 he studied the brain, at the Salk Institute in California. He died in 2004.
 
 ---
 
-## The message
+## DNA and proteins
 
-**Two chains.** DNA consists of two chains wound around each other. Each is a row of four kinds of link, called *bases* and written A, T, G and C. Across from an A there is always a T, and across from a G a C. So if the chains are parted, each shows how to build the other. This [did not escape](#watson-1953) Watson and Crick's notice, as they wrote (1953). The model rested on measurements by Rosalind Franklin, Raymond Gosling and Wilkins, and on Erwin Chargaff's finding that there is as much A as T and as much G as C.
+**The double helix.** DNA consists of two chains wound around each other, Watson and Crick proposed in [1953](#watson-1953). Each is a row of four kinds of link, called *bases* and written A, T, G and C. Across from an A there is always a T, and across from a G a C (*base pairing*). If the chains are parted, each shows how to build the other, and so the molecule can be copied (*replication*). The model rested on measurements by Rosalind Franklin, Raymond Gosling and Wilkins, and on Erwin Chargaff's finding that there is as much A as T and as much G as C.
 
-**A row for a row.** What do the chains say? Proteins do most of the work in a cell, and a protein too is a chain, of twenty kinds of link. In a [lecture of 1957](#crick-1958) Crick proposed that in DNA only the order of the bases counts, and that it stands for the order of the links in a protein. This is the *sequence hypothesis*. Given the right order, he thought it likely that the protein folds by itself, perhaps with exceptions. There was hardly any direct evidence for this, he said. It was something to work with.
+**The sequence hypothesis** says that in DNA only the order of the bases counts, and that it stands for the order of the links in a protein ([1958](#crick-1958)). A protein is a chain too, of twenty kinds of link, the *amino acids*. There was hardly any direct evidence for it then, as Crick said, and he offered it as something to work with. Given the right order, he thought it likely that the protein folds by itself.
 
-**The central dogma.** The same lecture has a second idea. "Once 'information' has passed into protein it cannot get out again." By *information* he meant only this: the exact order of the links. From DNA one can get DNA, or RNA, a related chain, and from RNA protein. But no cell, he held, reads the order off a protein and writes it back. A cake is made by a recipe, and from the cake one cannot get back the words of the recipe.
+**The central dogma** says that information can pass into protein but not back out of it: "Once 'information' has passed into protein it cannot get out again" ([1958](#crick-1958)). By *information* Crick meant only the exact order of the links. From DNA the cell makes more DNA, or RNA, a related chain (*transcription*), and from RNA protein (*translation*). The dogma is often given as "DNA makes RNA makes protein", which says more than he had claimed. When in 1970 viruses were found that make DNA from RNA, he could [answer](#crick-1970) that he had never excluded this.
 
-It is often given as "DNA makes RNA makes protein". But he did not say that this is the only way. In 1970 Howard Temin and David Baltimore found that some viruses make DNA from RNA. That is no objection, he [answered](#crick-1970), since he had never said that it cannot happen. He had said what does not happen. One cell that wrote the order of a protein back into DNA or RNA would prove him wrong. Nor does the dogma say anything about when a gene is used, and how much.
-
-**Adaptors.** How does a row of bases call up the right links of a protein? The two do not fit each other. In a [note of 1955](https://wellcomecollection.org/works/j7qpsmdm) he supposed small go-betweens, one end of which fits the bases while the other carries the link, much as a travel plug joins an appliance to a foreign socket. Such molecules were soon [found](#hoagland-1958). They are called transfer RNA.
+**The adaptor hypothesis.** The bases do not fit the amino acids, and so there must be small go-betweens, one end of which fits the bases while the other carries the amino acid. Crick supposed this in [1955](#crick-1955), and Sydney Brenner gave the idea its name. Such molecules were soon [found](#hoagland-1958), and are now called *transfer RNA*.
 
 ---
 
-## The code
+## The genetic code
 
-**By threes.** Take the sentence THE CAT ATE THE RAT, which is read in threes. Put in one letter near the beginning, and all the words after it are nonsense. Take out a letter a little further on, and the rest can be read again. Put in three, and that too will do. Crick, Sydney Brenner and two colleagues did this in 1961 with the genes of a virus. They [concluded](#crick-1961) that the message is read from a fixed point, most likely by threes, and that several threes probably mean the same. In the same year [Marshall Nirenberg and Heinrich Matthaei](#nirenberg-1961) found out what the first of them means. Why do several mean the same? In part because the third base need not fit exactly. He called this [*wobble*](#crick-1966) (1966).
+**A code of triplets.** Three bases stand for one amino acid. George Gamow had proposed this first ([1954](#gamow-1954)). Crick, Brenner and two colleagues found evidence for it in [1961](#crick-1961), by adding bases to the genes of a virus and taking them away. One change spoils the message, and three together do not, as in a sentence that is read in groups of three letters. The message, they concluded, is read from a fixed point, most likely by threes that do not overlap. Such a triplet is called a *codon*. What the first of them means was found in the same year by [Marshall Nirenberg and Heinrich Matthaei](#nirenberg-1961).
 
-**Why this code?** Nearly all living things use the same one. [The origin of the genetic code](#crick-1968) (1968) sets out two extreme answers. By the first, each three belongs to its link because the shapes fit. Crick named [Carl Woese](/positioning/persons/w/woese/) as its main defender. By the second, it might as well have been otherwise. It was settled by chance, and then so much was built on it that no change was possible any more, since it would have spoilt so many proteins at once. This is the *frozen accident*. The keys on a typewriter stay where they are for a like reason.
+**Wobble** is the looseness with which the third base of a codon pairs with the transfer RNA ([1966](#crick-1966)). One transfer RNA can therefore serve several codons. This is one reason why the code can be *degenerate*: several codons stand for the same amino acid.
 
-He believed neither of them wholly. The code may have begun with a few links, he thought. Others were added where they did least harm, so that like stands beside like, and one day it was fixed. He saw what is wrong with his own account: it can explain anything. So it was essential to go on testing the first answer. Since then more than twenty small departures from the code have been found, so that change is not always deadly. The code is also good at making errors harmless, though better ones are possible. [Eugene Koonin and Artem Novozhilov](#koonin-2009) (2009) expect the answer in some mixture of accident and selection.
+**The frozen accident** is the idea that the genetic code was settled by chance and then could no longer change ([1968](#crick-1968)). So many proteins came to depend on it that any change would have been deadly, or at least a great disadvantage. This would explain why nearly all living things use the same code, though it could have been another. The idea was not Crick's alone, as he says himself. Against it stood the view that each codon belongs to its amino acid because their shapes fit, and he named [Carl Woese](/positioning/persons/w/woese/) as its main defender. In that case, Crick writes, the code is not *arbitrary*, and if life began again, some features of the code would come back. He believed neither view wholly. As the code grew, he thought, like amino acids got like codons, since this disturbed the early proteins least.
+
+**Directed panspermia** is the idea that life was sent to the earth on purpose by intelligent beings elsewhere. Crick and Leslie Orgel ([1973](#crick-1973)) called it possible, and the evidence not enough to judge how probable it is. Crick set it out for general readers in [*Life Itself*](#crick-1981) (1981).
 
 ---
 
 ## The brain
 
-**One friend.** You are talking with a friend. Their face, the colour of their coat, how they move and what they say are dealt with in different parts of your brain. Yet you see one friend. How does it come together? With [Christof Koch](#crick-1990) (1990) he proposed that nerve cells that have to do with the same thing fire in step, some forty to seventy times a second, when we attend to it. One should leave aside for now what it feels like to see red, they said, and look first for what happens in the brain when we see.
+**The neural correlates of consciousness** are what happens in the brain when somebody has a conscious experience. Crick and [Christof Koch](#crick-1990) proposed in 1990 to look for them first, and to leave aside for now such questions as whether the red that I see is the same as the red that you see.
 
-[*The Astonishing Hypothesis*](#crick-1994) (1994) says it bluntly. Your joys and sorrows, your memories and your sense of who you are "are in fact no more than the behavior of a vast assembly of nerve cells" (quoted by [Siegel and Callaway](#siegel-2004)).
+**Binding by synchrony.** Nerve cells that have to do with the same thing fire in step when we attend to it, some forty to seventy times a second, Crick and Koch proposed ([1990](#crick-1990)), and this common rhythm binds its features together in consciousness. Colour, shape and movement are dealt with in different parts of the brain, and yet we see one thing. That such cells fire at the same time had been suggested before, in particular by Christoph von der Malsburg. The rhythm had been found in experiments on cats.
 
-**Selection in the brain.** [Gerald Edelman](/positioning/persons/e/edelman/) held that in the growing brain groups of nerve cells are selected, as animals are in evolution. Crick could find [no useful likeness](#crick-1989) between the two (1989). The strength of single connections may be selected, he allowed, but he would rather speak of groups being formed (quoted by [Fernando and others](https://doi.org/10.3389/fncom.2012.00024)).
+**The astonishing hypothesis** is that the whole mental life of a person is the work of nerve cells. Your joys and sorrows, your memories and your sense of who you are "are in fact no more than the behavior of a vast assembly of nerve cells" ([1994](#crick-1994), quoted by [Siegel and Callaway](#siegel-2004)). Crick saw no need for any force in life or mind that is not material.
+
+**Against neural Darwinism.** [Gerald Edelman](/positioning/persons/e/edelman/) held that groups of nerve cells are selected in the growing brain, as living things are in evolution. Crick found no useful likeness between the two ([1989](#crick-1989)). Nearly every theory of nerve networks, he objected, has connections that become stronger or weaker, and he would rather speak of groups being formed.
 
 ---
 
-## Critics
+## Criticism
 
-**Chalmers.** Suppose that the cells do fire in step. Why should that be felt as anything? The theory takes for granted that binding and experience go together, [David Chalmers](#chalmers-1995) (1995) objected, and so it cannot explain it. He added that Crick and Koch do not seem to claim that it does.
+**The step to experience.** Why should it be felt as anything if cells fire in step, asked [David Chalmers](/positioning/persons/c/chalmers/) ([1995](#chalmers-1995)). The theory, he says, takes for granted that binding and experience go together, and so cannot explain it. Crick and Koch, he adds, do not seem to claim that it does.
 
-**Is it information?** Crick had given *information* one narrow meaning, the order of the links. Sahotra Sarkar, looking at how molecular biology went on in the 1960s and 1970s, held in 1996 that the word is a figure of speech that passes for a concept, and that it misleads about what biology can explain ([*Stanford Encyclopedia*](#artiga-2024)).
+**Information as a figure of speech.** Crick had given *information* one narrow meaning. As molecular biology went on to use it, Sahotra Sarkar held in 1996, the word is a figure of speech that passes for a concept, and it misleads about what biology can explain ([Artiga](#artiga-2024)).
 
-**The dogma today.** Some proteins, the prions, make others take on their own faulty shape. That is a shape passed on, and not an order, notes [Matthew Cobb](#cobb-2017) (2017). No case is known, he adds, in which a protein's order was written back into DNA.
+**How frozen the code is.** More than twenty small departures from the common code have been found, so that a change is not always deadly. The code is also good at making errors harmless, which speaks for selection. [Eugene Koonin and Artem Novozhilov](#koonin-2009) (2009) expect the answer in some mixture of accident and selection.
+
+**The dogma today.** In [1970](#crick-1970) Crick himself named a disease of sheep, scrapie, that might bring a surprise. It is now put down to *prions*, proteins that make others take on their own faulty shape. What they pass on is a shape and not an order, notes [Matthew Cobb](#cobb-2017) (2017), and no case is known in which the order of a protein was written back into DNA.
 
 ---
 
@@ -63,14 +69,18 @@ He believed neither of them wholly. The code may have begun with a few links, he
 - <span id="artiga-2024"></span>**Artiga, Marc** (2024). [Biological information](https://plato.stanford.edu/entries/information-biological/). *Stanford Encyclopedia of Philosophy* (first published 19 July 2024).
 - <span id="chalmers-1995"></span>**[Chalmers, David J.](/positioning/persons/c/chalmers/)** (1995). [Facing up to the problem of consciousness](https://consc.net/papers/facing.pdf). *Journal of Consciousness Studies* 2(3): 200–219.
 - <span id="cobb-2017"></span>**[Cobb, Matthew](https://en.wikipedia.org/wiki/Matthew_Cobb)** (2017). [60 years ago, Francis Crick changed the logic of biology](https://doi.org/10.1371/journal.pbio.2003243). *PLoS Biology* 15(9): e2003243.
+- <span id="crick-1955"></span>**Crick, Francis H. C.** (1955). [On degenerate templates and the adaptor hypothesis](https://wellcomecollection.org/works/j7qpsmdm). Note for the RNA Tie Club.
 - <span id="crick-1958"></span>**Crick, Francis H. C.** (1958). On protein synthesis. *Symposia of the Society for Experimental Biology* 12: 138–163.
 - <span id="crick-1961"></span>**Crick, Francis H. C.**, Leslie Barnett, [Sydney Brenner](https://en.wikipedia.org/wiki/Sydney_Brenner) and R. J. Watts-Tobin (1961). [General nature of the genetic code for proteins](https://doi.org/10.1038/1921227a0). *Nature* 192: 1227–1232.
 - <span id="crick-1966"></span>**Crick, Francis H. C.** (1966). [Codon–anticodon pairing: the wobble hypothesis](https://doi.org/10.1016/S0022-2836%2866%2980022-0). *Journal of Molecular Biology* 19(2): 548–555.
 - <span id="crick-1968"></span>**Crick, Francis H. C.** (1968). [The origin of the genetic code](https://doi.org/10.1016/0022-2836%2868%2990392-6). *Journal of Molecular Biology* 38(3): 367–379.
 - <span id="crick-1970"></span>**Crick, Francis** (1970). [Central dogma of molecular biology](https://doi.org/10.1038/227561a0). *Nature* 227: 561–563.
+- <span id="crick-1973"></span>**Crick, Francis H. C.** and [Leslie E. Orgel](https://en.wikipedia.org/wiki/Leslie_Orgel) (1973). [Directed panspermia](https://doi.org/10.1016/0019-1035%2873%2990110-3). *Icarus* 19(3): 341–346. [Open scan](https://wellcomecollection.org/works/g3ppukvh).
+- <span id="crick-1981"></span>**Crick, Francis** (1981). *Life Itself: Its Origin and Nature*. New York: Simon & Schuster.
 - <span id="crick-1989"></span>**Crick, Francis** (1989). [Neural Edelmanism](https://doi.org/10.1016/0166-2236%2889%2990019-2). *Trends in Neurosciences* 12(7): 240–248.
 - <span id="crick-1990"></span>**Crick, Francis** and [Christof Koch](https://en.wikipedia.org/wiki/Christof_Koch) (1990). Towards a neurobiological theory of consciousness. *Seminars in the Neurosciences* 2: 263–275.
 - <span id="crick-1994"></span>**Crick, Francis** (1994). *The Astonishing Hypothesis: The Scientific Search for the Soul*. New York: Scribner.
+- <span id="gamow-1954"></span>**[Gamow, George](https://en.wikipedia.org/wiki/George_Gamow)** (1954). [Possible relation between deoxyribonucleic acid and protein structures](https://doi.org/10.1038/173318a0). *Nature* 173: 318.
 - <span id="hoagland-1958"></span>**[Hoagland, Mahlon B.](https://en.wikipedia.org/wiki/Mahlon_Hoagland)**, Mary Louise Stephenson, Jesse F. Scott, Liselotte I. Hecht and [Paul C. Zamecnik](https://en.wikipedia.org/wiki/Paul_Zamecnik) (1958). [A soluble ribonucleic acid intermediate in protein synthesis](https://doi.org/10.1016/S0021-9258%2819%2977302-5). *Journal of Biological Chemistry* 231(1): 241–257.
 - <span id="koonin-2009"></span>**[Koonin, Eugene V.](https://en.wikipedia.org/wiki/Eugene_Koonin)** and Artem S. Novozhilov (2009). [Origin and evolution of the genetic code: the universal enigma](https://doi.org/10.1002/iub.146). *IUBMB Life* 61(2): 99–111.
 - <span id="nirenberg-1961"></span>**[Nirenberg, Marshall W.](https://en.wikipedia.org/wiki/Marshall_Warren_Nirenberg)** and J. Heinrich Matthaei (1961). [The dependence of cell-free protein synthesis in *E. coli* upon naturally occurring or synthetic polyribonucleotides](https://doi.org/10.1073/pnas.47.10.1588). *Proceedings of the National Academy of Sciences* 47(10): 1588–1602.

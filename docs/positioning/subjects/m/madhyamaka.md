@@ -60,7 +60,7 @@ Yogācāra taught that experience is consciousness only. Its opponents understoo
 
 **From logic.** The thinkers of [Nyāya](/positioning/subjects/m/metaphilosophy/india/nyaya/) say: if there is no way of knowing anything, then there is also no way of knowing this ([*Nyāyasūtra*](#gautama-1913) 2.1).
 
-**From Vedānta.** For [Śaṅkara](/positioning/persons/s/sankara/) (eighth century) the view is contradicted by everything by which we know, and "requires no special refutation" ([on the *Brahmasūtra*](#sankara-1890), 2.2.31). One can deny something only if something else remains. The snake turns out to be nothing, but the rope is there. By *empty* he understands that there is nothing at all. Just this Nāgārjuna had rejected. Śaṅkara's own opponents in turn called him a Buddhist in disguise.
+**From Vedānta.** For [Śaṅkara](/positioning/persons/s/sankara/) (eighth century) the view is contradicted by everything by which we know, and "requires no special refutation" ([on the *Brahmasūtra*](#sankara-1890), 2.2.31). One can deny something only if something else remains. The snake turns out to be nothing, but the rope is there. By *empty* he understands that there is nothing at all. Just this Nāgārjuna had rejected. Opponents of Śaṅkara's own school in turn called its followers Buddhists in disguise.
 
 ---
 
@@ -74,7 +74,7 @@ In **China** Kumārajīva translated the main texts around 400. A school arose t
 
 ## How is it read today?
 
-**As a contradiction that is true.** There is no last truth, and this is the last truth. For [Jay Garfield and Graham Priest](#garfield-2003) (2003) Nāgārjuna accepts this. [Tom Tillemans](#tillemans-2009) (2009) does not find that he accepts contradictions. Garfield, Priest and [Yasuo Deguchi](#deguchi-2013) replied (2013) that the contradictions follow from what the school teaches.
+**As a contradiction that is true.** There is no last truth, and this is the last truth. For [Jay Garfield and Graham Priest](#garfield-2003) (2003) Nāgārjuna accepts this. [Tom Tillemans](#tillemans-2009) (2009) finds that he does not accept them in the strong sense, in which something and its opposite are asserted together. Garfield, Priest and [Yasuo Deguchi](#deguchi-2013) replied (2013) that the contradictions follow from what the school teaches.
 
 **As a denial of any last truth.** "The ultimate truth is that there is no ultimate truth", says Mark Siderits.
 

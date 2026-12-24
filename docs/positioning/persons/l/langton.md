@@ -1,66 +1,56 @@
 ---
 layout: default
-lastmod: 2026-12-23
-title: "Christopher Langton (1948–)"
-description: "Christopher Langton, computer scientist: a loop that copies itself, life as it could be, the narrow stretch between order and disorder."
-summary: 'A computer scientist who founded artificial life, the study of life-as-it-could-be, organising its first workshop at Los Alamos in 1987. Known for the λ parameter in cellular automata, with Norman Packard for the edge of chaos, and for Langton''s self-reproducing loops.'
+lastmod: 2026-12-24
+title: "Christopher Langton (c. 1948–)"
+description: "Christopher Langton, computer scientist: artificial life, life as organisation, self-reproducing loops, the λ parameter and the edge of chaos."
+summary: 'Christopher Langton is the American computer scientist who gave *artificial life* its name and its programme: to study life by making systems that behave like it, "life as it could be" beside life as we know it. Life is here a matter of organisation, not of material. His *loops* are small patterns in a computer that copy themselves. In *cellular automata*, simple worlds of cells that follow one rule, he looked for the conditions under which something can begin to compute. He supposed that they lie between order and disorder, at the *edge of chaos*, and called this a conjecture.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Langton
 
-# Christopher Langton (1948–)
+# Christopher Langton (c. 1948–)
 
-[Christopher Langton](https://www.edge.org/memberbio/christopher_g_langton), the computer scientist who gave artificial life its name and its programme, was born in 1948. During the war in Vietnam he refused military service and worked in a hospital in Boston instead, where he came to program the computers. He took his doctorate at the University of Michigan in 1991. He worked at Los Alamos and at the Santa Fe Institute, where he led the programme on artificial life. He called together the first meeting on it in 1987, and was editor of the journal *Artificial Life*.
+{% include person-summary.html %}
 
----
-
-## It can move
-
-At the hospital there was an old computer that was to be replaced. But the programs ran only on the old one. So Langton wrote a program that made the new machine behave like the old. Now everything ran as before. What counted was not the machine, he told [Kevin Kelly](#kelly-1994), but what went on in it, and this could move from one machine to another. If so, could life also move, from carbon to something else?
+[Langton](https://www.edge.org/memberbio/christopher_g_langton) was born in 1948 or 1949 ([Wikipedia](https://en.wikipedia.org/wiki/Christopher_Langton)). During the war in Vietnam he refused military service and worked in a hospital in Boston instead, where he came to program computers. He took his doctorate at the University of Michigan. He worked at Los Alamos and at the Santa Fe Institute, where he led the programme on artificial life, and was editor of the journal *Artificial Life*.
 
 ---
 
-## The loop
+## Artificial life
 
-Take a large sheet of squares. Each square is in one of a few states. At every tick it looks at its neighbours, and then changes by a rule that is the same for all. This is a *cellular automaton*. [John von Neumann](/positioning/persons/v/von-neumann/) had worked on one, left unfinished, in which a pattern makes a copy of itself. It was huge, for it could build other things as well. Langton asked for less. It need only copy itself.
+**Artificial life** is the study of life by making systems that behave like it, in programs, machines or chemicals. All the life that we know has a single origin, Langton argues, and one cannot learn from one example what belongs to every kind of life and what is chance. Biology studies life as we know it, and artificial life is to study "life-as-it-could-be" ([1989](#langton-1989), quoted at [Wikiquote](https://en.wikiquote.org/wiki/Christopher_Langton)). The name is his. In September 1987 he called together the first workshop, at Los Alamos, and others in 1990 and 1992. With them it became a field of research.
 
-What he found in [1984](#langton-1984) looks on the screen like a small blue Q. The instructions run round and round in it. They are only 94 signs long. They let it put out an arm, which goes round corners until it closes, and then there are two.
+**Life as organisation.** Artificial life views life, he writes, "as a property of the organization of matter, rather than a property of the matter which is so organized" ([1989](#langton-1989)). If the organisation is right, it does not matter what it is made of, and a computer could carry it too ([Kelly](#kelly-1994)). The other views of life are told under [definitions of life](/positioning/subjects/l/life/definitions/).
 
-Is this more than a crystal that grows? Langton named a condition ([Hiroki Sayama and Chrystopher Nehaniv](#sayama-2024) explain it). The instructions must be used twice. They are carried out, and then the daughter is built. And they are copied without being read, and then the daughter has them too. Von Neumann had seen that it must be so. Later it was found that living cells do it with their DNA. One thing is missing in the loop. All the daughters are alike, and so nothing evolves.
+**Strong artificial life** is the later name for the claim that such a system can really be alive ([Mariscal](#mariscal-2026)). Langton had stated it in [1986](#langton-1986). He wanted models "so life-like that they cease to be models of life and become examples of life themselves" (quoted by [Jean-Philippe Rennard](https://arxiv.org/abs/cs/0502060)).
 
----
-
-## Life as it could be
-
-All the life we know has a single origin. One cannot learn from one example what belongs to every kind of life and what is chance. So one must make others, wrote Langton in [1989](#langton-1989). Biology looks at life as we know it. *Artificial life* asks about "life-as-it-could-be" (quoted at [Wikiquote](https://en.wikiquote.org/wiki/Christopher_Langton)).
-
-Behind this is a certain idea of what life is. It is not a kind of stuff, but a way in which stuff is ordered. If the order is right, it does not matter what it is made of. In [1986](#langton-1986) he said what this leads to: "We would like to build models that are so life-like that they cease to be models of life and become examples of life themselves" (quoted by [Jean-Philippe Rennard](https://arxiv.org/abs/cs/0502060)).
-
-**The birds of Craig Reynolds.** On a screen birds fly. Each keeps to a few rules about those next to it, and what one sees is a flock. The birds are not real. But is the flock real? Yes, says Langton ([Kelly](#kelly-1994)). What is artificial is only the material. The thing itself really happens.
-
-**From below.** No ant tells the others what to do. Each does something small, and out of this comes the order of the colony. This order then acts on the ants. In 1995 he said that one can be a mechanist and a vitalist at the same time ([in *The Third Culture*](#langton-1995)). There is nothing in the colony except the ants. And yet the pattern that they form acts on them.
+**Emergence** is for him the key concept of the field: the order of a whole that comes about from simple parts acting on their neighbours. On a screen Craig Reynolds let birds fly by a few rules about the birds next to them, and a flock appeared. The birds are not real, says Langton, but the flock is ([Kelly](#kelly-1994)). The order of the whole then acts on the parts again, as the order of an ant colony acts on the ants, though there is nothing in the colony except ants ([1995](#langton-1995)).
 
 ---
 
-## Between solid and fluid
+## Self-reproduction
 
-When can something that merely follows the laws of physics begin to compute? It must be able to keep something, to pass it on and to change it. This is the question of a paper of [1990](#langton-1990).
+**Langton's loops** are small patterns that make copies of themselves ([1984](#langton-1984)). They live in a *cellular automaton*, a sheet of squares, each in one of a few states, which all change at every step by the same rule, according to the states of their neighbours. [John von Neumann](/positioning/persons/v/von-neumann/) had shown how a pattern in such a world can reproduce itself ([1966](#von-neumann-1966)). Von Neumann's pattern was huge, because it could build any other pattern as well, and E. F. Codd had made it simpler. Langton asked only that the pattern should be able to copy itself. Its instructions run round in the loop and let it put out an arm, which turns corners until it closes and becomes a second loop.
 
-Langton builds a dial. Among the states of a square one is *rest*. He counts how many entries in the rule do not lead to rest. This share he calls λ. At nought everything becomes still. Then he turns it up slowly. First every movement dies at once. Then some figures remain, which stand still or repeat. Then there comes a narrow stretch in which figures last very long, and some of them travel. And beyond this everything is in disorder.
-
-One can compute best in the narrow stretch, he supposes. In the *Game of Life* there are small figures that stay where they are. They can serve as memory. Others travel, and can serve as messages. Where all is stiff nothing can be passed on, and where all is in turmoil nothing can be kept. He compares it with matter that is just between solid and fluid. Perhaps life began at such a place, and has had to take care ever since that it slips neither to the one side nor to the other.
-
-He calls this a conjecture. He also says that the narrow stretch is not always at the same place, and that there may be better dials than his. For the place itself there is a name that has gone far beyond the subject, *the edge of chaos*. It is in the title of his paper, and [Norman Packard](#packard-1988) had already used it in 1988.
+**What counts as self-reproduction.** For Langton a pattern reproduces itself only if its instructions are used in two ways ([1984](#langton-1984)). They are carried out, and so the daughter is built. And they are copied without being read, and so the daughter has them as well. A growing crystal does not do this, and living cells do it with their DNA. The daughters are all alike, so that nothing evolves in Langton's world. In Hiroki Sayama's *evoloops* of 1999 something does ([Sayama and Nehaniv](#sayama-2024)).
 
 ---
 
-## Critics
+## The edge of chaos
 
-**Is it at the edge that one computes?** Packard had set rules a task: find out whether more than half the squares were black at the beginning. He let the rules evolve, and reported that the good ones came to lie at the edge of chaos. [Melanie Mitchell, James Crutchfield and Peter Hraber](#mitchell-1993c) (1993) did it again. Theirs did not. The task treats black and white alike. So a good rule must do so too, and this alone puts it in the middle of the dial. Which rules are good depends on the task. If the conjecture means that every rule that computes something hard lies near the edge, it is false, they say. If it is meant only on the average, it has not been put exactly enough to be tested.
+**The λ parameter** is the share of entries in the rule of a cellular automaton that do not lead to *rest*, one of the states of a square ([1990](#langton-1990)). If it is raised step by step, what one sees changes on average from frozen through repeating to disorder. [Stephen Wolfram](/positioning/persons/w/wolfram/) ([1984](#wolfram-1984)) had sorted the behaviour of cellular automata into four classes. The first two are uniform or repeat, and the third is chaotic. The fourth, in which figures last long and move about, lies for Langton in the narrow stretch between.
 
-**A creature that does not eat.** The philosopher [Margaret Boden](#boden-1999) (1999) thinks that something is missing in the computer. A living body builds itself and keeps itself going, and for this it takes in energy and uses it sparingly. It needs matter. The creature on the screen gets its current from the wall. When it "eats", this is only shown. So there can be models of life in a computer, but no life.
+**The edge of chaos** is the narrow stretch between order and disorder. There, Langton supposes, computing can come about by itself, and life may have begun there. To compute, a system must be able to keep something, to pass it on and to change it. Where all is frozen nothing can be passed on, and where all is disorder nothing can be kept. He compares the stretch to a *phase transition*, the point at which matter goes over from solid to fluid. He calls the thought "only a conjecture", and λ "not necessarily the best parameter" ([1990](#langton-1990)). [Norman Packard](#packard-1988) had used the name before him, in 1988, and [Stuart Kauffman](/positioning/persons/k/kauffman/) had found a like transition in his networks. How far the idea has gone is told under [complex adaptive systems](/positioning/subjects/c/complex-adaptive-systems/core-concepts/).
 
-**The pattern and its history.** [Francisco Varela](/positioning/persons/v/varela/) (1995) disagreed with him that the pattern is the thing itself. A living being is always in a certain place, and has a certain history, and one cannot take these away from it ([in the same book](#langton-1995)).
+---
+
+## Criticism
+
+**The repeated experiment.** Packard had set rules one task, to tell whether more than half the squares were black at the beginning. He let them evolve, and reported that the good ones came to lie at the edge of chaos, as the conjecture would have it. [Melanie Mitchell, James Crutchfield and Peter Hraber](#mitchell-1993c) (1993) repeated the experiment, and their rules did not. This task treats black and white alike, and that alone puts good rules in the middle of the λ scale. Which rules are good depends on the task. The general conjecture is not disproved by this, they say, but it has not been stated exactly enough to be tested.
+
+**Metabolism.** A living thing builds and maintains itself, and for this it takes in energy and budgets it (*metabolism*), objects [Margaret Boden](#boden-1999) (1999) to strong artificial life. A creature on a screen does not do so, even if the screen shows it eating. There can therefore be models of life in a computer, but no life, Boden concludes.
+
+**The pattern and its history.** For Langton the pattern is the thing itself. [Francisco Varela](/positioning/persons/v/varela/) disagrees (in Brockman's *The Third Culture*, [1995](#langton-1995)). A living being is always in a certain place and has a certain history, and these cannot be taken away from it.
 
 ---
 
@@ -73,10 +63,9 @@ He calls this a conjecture. He also says that the narrow stretch is not always a
 - <span id="langton-1989"></span>**Langton, Christopher G.** (ed.) (1989). *Artificial Life: The Proceedings of an Interdisciplinary Workshop on the Synthesis and Simulation of Living Systems* (Santa Fe Institute Studies in the Sciences of Complexity 6). Redwood City, CA: Addison-Wesley.
 - <span id="langton-1990"></span>**Langton, Christopher G.** (1990). [Computation at the edge of chaos: phase transitions and emergent computation](https://doi.org/10.1016/0167-2789%2890%2990064-V). *Physica D: Nonlinear Phenomena* 42(1–3): 12–37.
 - <span id="langton-1995"></span>**Langton, Christopher G.** (1995). [A dynamical pattern](https://edge.org/node/21010). In John Brockman, *The Third Culture: Beyond the Scientific Revolution*. New York: Simon & Schuster.
+- <span id="mariscal-2026"></span>**Mariscal, Carlos** (2026). [Life](https://plato.stanford.edu/entries/life/). *Stanford Encyclopedia of Philosophy* (first published 30 November 2021; substantive revision 23 January 2026).
 - <span id="mitchell-1993c"></span>**[Mitchell, Melanie](/positioning/persons/m/mitchell/)**, [James P. Crutchfield](https://en.wikipedia.org/wiki/James_P._Crutchfield) and Peter T. Hraber (1993). [Dynamics, computation, and the "edge of chaos": a re-examination](https://arxiv.org/abs/adap-org/9306003). arXiv: adap-org/9306003.
 - <span id="packard-1988"></span>**[Packard, Norman H.](https://en.wikipedia.org/wiki/Norman_Packard)** (1988). Adaptation toward the edge of chaos. In J. A. S. Kelso, A. J. Mandell and M. F. Shlesinger (eds), *Dynamic Patterns in Complex Systems*, 293–301. Singapore: World Scientific.
 - <span id="sayama-2024"></span>**Sayama, Hiroki** and Chrystopher L. Nehaniv (2024). [Self-reproduction and evolution in cellular automata: 25 years after evoloops](https://arxiv.org/abs/2402.03961). *Artificial Life* 31(1): 81–95.
-
----
-
-See also: [Complex adaptive systems](/positioning/subjects/c/complex-adaptive-systems/) · [Life: definitions](/positioning/subjects/l/life/definitions/)
+- <span id="von-neumann-1966"></span>**von Neumann, John** (1966). [*Theory of Self-Reproducing Automata*](https://archive.org/details/theoryofselfrepr00vonn_0), ed. [Arthur W. Burks](https://en.wikipedia.org/wiki/Arthur_Burks). Urbana: University of Illinois Press.
+- <span id="wolfram-1984"></span>**Wolfram, Stephen** (1984). [Universality and complexity in cellular automata](https://doi.org/10.1016/0167-2789%2884%2990245-8). *Physica D: Nonlinear Phenomena* 10(1–2): 1–35.

@@ -92,6 +92,8 @@ What the reports agree on:
 - **Ring *Core values***: MacIntyre under "communitarian critique of the unencumbered self": he refused the label, and "unencumbered" is Sandel's word.
 - **Ring *Ethics***: norms held to account "by the community" is doubtful for Brandom, who gives no privileged place to the community; people hold one another to them.
 - **Seed *Philosophical*** ("not attachment to a referent") and **post of 2026-05-12** ("Language is not representation"): Brandom explains representation from inference, he does not drop it.
+- **Seed *Being as tension*** and **post of 2026-05-10** (Heraclitus): "held together by logos" and "Logos is the medium of expression" stand in no fragment; the fragment on tension is B51 (bow and lyre), not B60, which is quoted there.
+- **Same post** and **SPLectrum 101, *Being implies language***: the way up and the way down "are one and the same"; Burnet's translation has "is".
 - **Post of 2026-11-08**: has Langton say that life "is" a property of organisation; his sentence is that artificial life "views life as" one.
 
 ## Lessons of batch 1 for the next batches

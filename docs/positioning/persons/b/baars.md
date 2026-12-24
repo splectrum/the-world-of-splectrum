@@ -80,7 +80,7 @@ With others he also looked for signs by which one could recognise consciousness 
 - <span id="dennett-2001"></span>**[Dennett, Daniel C.](/positioning/persons/d/dennett/)** (2001). [Are we explaining consciousness yet?](https://doi.org/10.1016/S0010-0277%2800%2900130-X) *Cognition* 79(1–2): 221–237.
 - <span id="naccache-2025"></span>**Naccache, Lionel**, and others (2025). [GNW theoretical framework and the "Adversarial testing of global neuronal workspace and integrated information theories of consciousness"](https://doi.org/10.31219/osf.io/6mrzg_v1). OSF preprint.
 - <span id="seth-2005"></span>**[Seth, Anil K.](https://en.wikipedia.org/wiki/Anil_Seth)**, Bernard J. Baars and David B. Edelman (2005). [Criteria for consciousness in humans and other mammals](https://doi.org/10.1016/j.concog.2004.08.006). *Consciousness and Cognition* 14(1): 119–139.
-- <span id="wu-2024"></span>**Wu, Wayne** (2024). [The neuroscience of consciousness](https://plato.stanford.edu/entries/consciousness-neuroscience/). *Stanford Encyclopedia of Philosophy* (first published 9 October 2018; substantive revision 3 April 2024).
+- <span id="wu-2024"></span>**Wu, Wayne** and Jorge Morales (2024). [The neuroscience of consciousness](https://plato.stanford.edu/entries/consciousness-neuroscience/). *Stanford Encyclopedia of Philosophy* (first published 9 October 2018; substantive revision 3 April 2024).
 
 ---
 

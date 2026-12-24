@@ -52,7 +52,7 @@ The same book turns against the system of [Hegel](/positioning/persons/h/hegel/)
 
 ## Critics and replies
 
-**MacIntyre.** In [*After Virtue*](#macintyre-1981) (1981) [Alasdair MacIntyre](/positioning/persons/m/macintyre/) took issue with *Either/Or*: the choice between the aesthetic and the ethical life is, as Lippitt and Evans put his charge, "arbitrary or 'criterionless'". Kierkegaard scholars were "almost unanimous in their rejection" of the reading. MacIntyre amended it, and held to a version of it in ["Once more on Kierkegaard"](#macintyre-2001) (2001).
+**MacIntyre.** In *A Short History of Ethics* (1966), and again in [*After Virtue*](#macintyre-1981) (1981), [Alasdair MacIntyre](/positioning/persons/m/macintyre/) took issue with *Either/Or*: the choice between the aesthetic and the ethical life is, as Lippitt and Evans put his charge, "arbitrary or 'criterionless'". Kierkegaard scholars were "almost unanimous in their rejection" of the reading. MacIntyre amended it, and held to a version of it in ["Once more on Kierkegaard"](#macintyre-2001) (2001).
 
 **Mackie.** For [J. L. Mackie](#mackie-1982) (1982), "what Kierkegaard himself is advocating is a sort of intellectual Russian roulette" (quoted by [Amesbury](https://plato.stanford.edu/entries/fideism/)). Defenders answer that Christianity looks groundless only from the outside, and that those who believe need not be embarrassed that their faith does not follow from neutral premises.
 
