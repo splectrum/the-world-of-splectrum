@@ -195,6 +195,8 @@ What the reports agree on:
 - **Left out**: Bhartṛhari on time as a power (only our own reading of the verses); Pavlov on a signal given after food (the book of 1927 takes it back in a later lecture).
 - **Batch 29, not opened**: Mokyr's and Allen's books, Stebbins's books of 1950, 1969 and 1974, Vrba's volume of 1995, Barthes's books, Luckmann's books, Houben on Bhartṛhari; the last edits after the second checks were not checked again.
 
+- **Batch 30, not opened**: Gibson's books, Henry's books, Kendon's books and papers of 1967 to 1990, Fleck's book and Kuhn's foreword, Gibbard's books, Eco's books, Chaisson's books, Bonnet (bot check, rests on the preparation note), the 1996 W3C messages at the second check; the last edits after the second checks were not checked again.
+
 ## Lessons of batch 1 for the next batches
 
 - Keep "he held", "he argued" where the page shows the point is disputed; the year in brackets is not enough.

@@ -1,48 +1,71 @@
 ---
 layout: default
-lastmod: 2026-06-26
+lastmod: 2026-12-24
 title: "Umberto Eco (1932–2016)"
-description: "Umberto Eco, the semiotician who systematised the field and then set its limits: a theory of codes, the open work, and the limits of interpretation."
-summary: 'An Italian semiotician, philosopher and novelist. Known for the theory of codes of *A Theory of Semiotics* (1975), *The Open Work* (1962) and its later check, *The Limits of Interpretation* (1990), the model reader, unlimited semiosis, and the novel *The Name of the Rose* (1980).'
+description: "Umberto Eco, Italian semiotician and novelist: the open work, signs as what can be used to lie, unlimited semiosis and limits of interpretation."
+summary: 'Umberto Eco was an Italian semiotician and novelist who studied how signs work and how texts are read. Some modern works, he argued, are left open for the reader or performer to complete (*the open work*); but he also held that a text rules some readings out (*the limits of interpretation*). He wrote *The Name of the Rose*.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Eco
 
 # Umberto Eco (1932–2016)
 
-[Umberto Eco](https://en.wikipedia.org/wiki/Umberto_Eco), the Italian semiotician, philosopher, and novelist, theorist of the open work and the limits of interpretation, was born in Alessandria in 1932. He took a doctorate on the aesthetics of [Thomas Aquinas](/positioning/persons/a/aquinas/) at Turin, worked in television and publishing, and became professor of semiotics at the University of Bologna, where he founded its programme in the discipline. [*The Name of the Rose*](#eco-1980) (1980) made him internationally famous; he kept writing fiction and essays — and serious semiotic theory — until his death in 2016.
+{% include person-summary.html %}
+
+[Eco](https://en.wikipedia.org/wiki/Umberto_Eco) was born in Alessandria in 1932 and wrote a thesis on the aesthetics of [Aquinas](/positioning/persons/a/aquinas/) at Turin. He worked in television and publishing, was professor of semiotics at Bologna from 1975 to 2007, and died in 2016.
 
 ---
 
-## Key concepts
+## Signs
 
-Eco was the rare figure who gave semiotics both one of its most complete theoretical systems and its most influential check against its own excesses — and who then reached an audience far beyond the academy as a novelist. His career describes an arc from the celebration of interpretive openness to the insistence that interpretation has limits.
+**Semiotics**, the study of signs, is, in his words, "in principle the discipline studying everything which can be used in order to lie": a sign can stand for what is not there ([*A Theory of Semiotics*](#eco-1975), 1975; [Winfried Nöth](#noth-2000)). In 1995 he put it more mildly: a sign is what can be used to say something that is "not necessarily the case" ([Nöth](#noth-2000)).
 
-**A theory of codes.** [*A Theory of Semiotics*](#eco-1975) (1975) set out semiotics as two linked theories: a theory of *codes*, which accounts for how signification is organised, and a theory of *sign production*, which accounts for how signs are made and used. It is among the field's most thorough systematisations, holding the Peircean and structuralist inheritances together within one framework.
+**Codes and sign production.** A *code* is a rule by which a culture ties an expression to a content. The theory of codes treats these rules, the theory of *sign production* how signs are made and used ([1975](#eco-1975); [Norma Bouchard](#bouchard-2006)).
 
-**The open work.** Eco's early [*Opera aperta*](#eco-1962) (*The Open Work*, 1962) argued that modern works are deliberately open — structured to invite a plurality of readings and to require the reader's active completion. The idea was widely taken up as a warrant for treating interpretation as boundless.
+**Encyclopedia, not dictionary.** A word's meaning, he held, is not a closed definition but the open net of what a culture knows about the thing ([Claudia Stancati](#stancati-2017)).
 
-**The limits of interpretation.** Against that reading of his own early work, Eco's later [*The Limits of Interpretation*](#eco-1990) (1990) and his Tanner Lectures ([*Interpretation and Overinterpretation*](#eco-1992), 1992) insisted that a text constrains its readings: openness is not unlimited, and "overinterpretation" can simply be wrong. The corrective became as influential as the opening it qualified.
-
-**The model reader.** Eco's *model reader* is the reader a text constructs and presupposes — the competence the text calls for and the standard against which an interpretation answers. It is the device by which he held openness and constraint together: a text invites readings, but not just any reading, because it builds the reader it requires.
-
-**Unlimited semiosis.** Eco named [Peirce](/positioning/persons/p/peirce/)'s endless chain of interpretants "unlimited semiosis" — every sign giving rise to a further sign — and spent much of his later work distinguishing this productive openness of the sign-process from the licence to read a particular text however one likes.
+**Unlimited semiosis** is his name for [Peirce](/positioning/persons/p/peirce/)'s thought that every sign is explained by a further sign. For Eco it is not endless drift: habit and agreement bring it to rest ([Bouchard](#bouchard-2006)).
 
 ---
 
-## Where Eco stops
+## Reading
 
-Eco's lifelong subject is the tension between openness and constraint, and he never dissolved it — he held it. He resisted the temptation, on one side, to fix a single correct meaning, and on the other, the post-structuralist drift toward reading as free play; his *model reader* and his "limits" are attempts to find a defensible middle, where a text neither dictates nor permits everything. Whether that middle is stable is the question his critics press: the line between interpretation and overinterpretation is one he insisted exists but could specify only case by case, through the competence a text presupposes rather than through a rule.
+**The open work** is a work left unfinished on purpose, to be completed by its performer or reader, such as a piano piece by Stockhausen whose parts the player puts in order ([*The Open Work*](#eco-1962), 1962). He spoke of certain avant-garde works, and did not mean that any reading will do, though Claude Lévi-Strauss, among others, took him to say so ([Nicolas Bonnet](#bonnet-2007)).
+
+**The model reader** is the reader a text counts on, who fills in what it leaves out ([1979](#eco-1979); [Bonnet](#bonnet-2007)). It is an ideal, beside which real readers fall short ([Stancati](#stancati-2017)).
+
+**The limits of interpretation.** Many readings of a text are good, Eco argued, but some are wrong. Beside what the author meant and what the reader wants, there is what the text itself supports, the *intention of the work*; the text as a whole can throw out bad readings, though not prove one right ([*The Limits of Interpretation*](#eco-1990), 1990; [Bonnet](#bonnet-2007)). A reading the text does not support he called *overinterpretation* ([1992](#eco-1992)).
+
+**Use and interpretation.** One may use a text for anything, he held, but that is not yet interpreting it ([1992](#eco-1992); [Bonnet](#bonnet-2007)).
+
+**Popular culture.** He studied comic strips, television and advertisements as well as literature and art ([Stancati](#stancati-2017)).
+
+**[*The Name of the Rose*](#eco-1980)** (1980), his novel, has a friar solve murders by reading signs.
+
+---
+
+## Criticism
+
+**There is only use.** "All anybody ever does with anything is to use it", [Richard Rorty](/positioning/persons/r/rorty/) answered, as Jonathan Culler quotes him; Rorty thus drops the line between using and interpreting ([1992](#eco-1992)).
+
+**The reader still draws the line.** [Bonnet](#bonnet-2007) asks whether it is not in the end a reader who settles what counts as interpretation.
+
+**Nature left out.** Signs, for Eco, rest on convention, so what happens inside a cell lies below the *threshold* of semiotics; Peirce's wider notion lets it in ([Nöth](#noth-2000)).
 
 ---
 
 ## References
 
+- <span id="bonnet-2007"></span>**Bonnet, Nicolas** (2007). [Umberto Eco, de « l'œuvre ouverte » aux « limites de l'interprétation »](https://doi.org/10.4000/books.puc.21111). In Mariella Colin and Stefano Lazzarin (eds), *La critique littéraire du XXe siècle en France et en Italie*, 291–309. Caen: Presses universitaires de Caen.
+- <span id="bouchard-2006"></span>**Bouchard, Norma** (2006). [Eco, Umberto (b. 1932)](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/eco-umberto-b-1932). In John Merriman and Jay Winter (eds), *Europe Since 1914*. Detroit: Charles Scribner's Sons.
 - <span id="eco-1962"></span>**Eco, Umberto** (1962). *Opera aperta*. Milan: Bompiani. English: *The Open Work*, tr. Anna Cancogni. Cambridge, MA: Harvard University Press, 1989.
-- <span id="eco-1975"></span>**Eco, Umberto** (1975). *Trattato di semiotica generale*. Milan: Bompiani. English: *A Theory of Semiotics*. Bloomington: Indiana University Press, 1976.
+- <span id="eco-1975"></span>**Eco, Umberto** (1975). *Trattato di semiotica generale*. Milan: Bompiani. English: [*A Theory of Semiotics*](https://doi.org/10.2979/3140.0). Bloomington: Indiana University Press, 1976.
+- <span id="eco-1979"></span>**Eco, Umberto** (1979). *Lector in fabula*. Milan: Bompiani. In part in English: [*The Role of the Reader*](https://doi.org/10.2979/2846.0). Bloomington: Indiana University Press, 1979.
 - <span id="eco-1980"></span>**Eco, Umberto** (1980). *Il nome della rosa*. Milan: Bompiani. English: *The Name of the Rose*, tr. William Weaver. San Diego: Harcourt Brace Jovanovich, 1983.
 - <span id="eco-1990"></span>**Eco, Umberto** (1990). *I limiti dell'interpretazione*. Milan: Bompiani. English: *The Limits of Interpretation*. Bloomington: Indiana University Press, 1990.
 - <span id="eco-1992"></span>**Eco, Umberto**, with [Richard Rorty](/positioning/persons/r/rorty/), [Jonathan Culler](https://en.wikipedia.org/wiki/Jonathan_Culler) and [Christine Brooke-Rose](https://en.wikipedia.org/wiki/Christine_Brooke-Rose) (1992). [*Interpretation and Overinterpretation*](https://doi.org/10.1017/CBO9780511627408), ed. [Stefan Collini](https://en.wikipedia.org/wiki/Stefan_Collini). Cambridge: Cambridge University Press.
+- <span id="noth-2000"></span>**Nöth, Winfried** (2000). [Umberto Eco's semiotic threshold](https://doi.org/10.12697/sss.2000.28.03). *Sign Systems Studies* 28: 49–61.
+- <span id="stancati-2017"></span>**Stancati, Claudia** (2017). [Umberto Eco](https://laviedesidees.fr/Umberto-Eco), tr. Michael C. Behrent. *Books and Ideas*, 25 September 2017.
 
 ---
 

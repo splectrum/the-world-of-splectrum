@@ -1,82 +1,69 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-24
 title: "Ludwik Fleck (1896–1961)"
-description: "Ludwik Fleck, Polish-Jewish microbiologist: thought collectives and thought styles, how a scientific fact arises, the book of 1935, what Kuhn said of it."
-summary: 'A Polish-Jewish microbiologist from Lwów who wrote on how scientific knowledge is made. Known for thought collectives and thought styles, the account of how a fact arises in his book of 1935, in English *Genesis and Development of a Scientific Fact*, his use of the word "incommensurable", and what Kuhn''s preface to *The Structure of Scientific Revolutions* says of the book.'
+description: "Ludwik Fleck, microbiologist: thought collectives and thought styles, and how a scientific fact arises, in his book of 1935."
+summary: 'Ludwik Fleck was a Polish-Jewish microbiologist who argued that knowing is something people do together. A *thought collective* shares a *thought style*, a readiness to see and think in a certain direction. A scientific fact, he held, is not found ready but grows as a collective works, errs and corrects itself.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Fleck
 
 # Ludwik Fleck (1896–1961)
 
-[Ludwik Fleck](https://plato.stanford.edu/entries/fleck/), the Polish-Jewish microbiologist of [*Entstehung und Entwicklung einer wissenschaftlichen Tatsache*](#fleck-1935) (1935; in English *Genesis and Development of a Scientific Fact*, 1979), was born in Lwów (then Lemberg, in Austria-Hungary; now Lviv) in 1896. He studied medicine at the city's Jan Kazimierz University, graduated in 1922 and was an assistant to the typhus specialist [Rudolf Weigl](https://en.wikipedia.org/wiki/Rudolf_Weigl). From 1923 he ran a private laboratory of medical analysis, outside the university. In the interwar period, [Wojciech Sady](#sady-2025) writes in the *Stanford Encyclopedia* from [Ilana Löwy](#lowy-1990), "Poland was probably the only country where faculties of medicine had chairs for the philosophy and history of medicine". Two philosophical papers came first, one in Polish on [medical thinking](#fleck-1927) (1927) and one in German on [the crisis of "reality"](#fleck-1929) (1929). Benno Schwabe in Basel published the book in 1935. After the German capture of Lwów in 1941 he was sent to the ghetto, where, [Sady](#sady-2025) writes, "he developed and produced an anti-typhus vaccine from the urine of sick people", then with his wife and son to Auschwitz, and in December 1943 to Buchenwald, where he was liberated in April 1945. From 1945 he headed the Institute of Medical Microbiology at the Maria Curie-Skłodowska University in Lublin, and from 1952 a laboratory in Warsaw. In 1957 he emigrated with his wife to Israel, where their son lived. Most of his philosophical papers are in English in [Robert S. Cohen and Thomas Schnelle](#cohen-1986)'s *Cognition and Fact* (1986). He died in 1961.
+{% include person-summary.html %}
+
+[Fleck](https://en.wikipedia.org/wiki/Ludwik_Fleck) was born in Lwów, now Lviv, in 1896, took a medical degree there and ran his own laboratory for medical analysis. Under the German occupation he was held in the ghetto, then in Auschwitz and Buchenwald. After the war he headed an institute of microbiology in Lublin and then a laboratory in Warsaw, moved to Israel in 1957 and died there in 1961 ([Wojciech Sady](#sady-2025)).
 
 ---
 
 ## Collective and style
 
-**Thought collective.** The book's subtitle names its two terms, *Denkstil* and *Denkkollektiv*. A thought collective, in the [translation of 1979](#fleck-1935), is "a community of persons mutually exchanging ideas or maintaining intellectual interaction". "Cognition is the most socially-conditioned activity of man, and knowledge is the paramount social creation [*Gebilde*]", Fleck wrote, and he quoted the sociologist [Ludwig Gumplowicz](https://en.wikipedia.org/wiki/Ludwig_Gumplowicz): "What actually thinks within a person is not the individual himself but his social community". Collectives are not only scientific. In [Sady](#sady-2025)'s summary, "almost everybody belongs to many thought collectives". [Kuhn](/positioning/persons/k/kuhn/) objected to the notion itself. "I find the notion intrinsically misleading and a source of recurrent tensions in Fleck's text", he wrote in his [foreword](#kuhn-1979) to the translation; a thought collective "seems to function as an individual mind writ large".
+**A thought collective** is a community of people who exchange ideas. Knowing, Fleck held, is a collective activity: nobody sees or thinks without what others have taught. Religion and politics have collectives too, and almost everybody belongs to several ([*Genesis and Development of a Scientific Fact*](#fleck-1935), 1935; [Sady](#sady-2025)).
 
-**Thought style.** The [translation](#fleck-1935) has: "We can therefore define thought style as [the readiness for] directed perception, with corresponding mental and objective assimilation of what has been so perceived." The bracketed words are the translators'. The German sentence, in the reissue of 1980, has "gerichtetes Wahrnehmen". A style reaches into perception: "We look with our own eyes, but we see with the eyes of the collective body" ([1947](#fleck-1947), as [Sady](#sady-2025) quotes it).
+**A thought style** is the readiness, shared by a collective, to see and think in a certain direction: which problems count, what is evident, which methods serve. The members of a collective hardly notice their own style ([1935a](#fleck-1935); [Sady](#sady-2025)).
 
-**Circles.** A developed collective has, in [Sady](#sady-2025)'s words, "a small esoteric circle" of specialists and "a wide exoteric circle" around it. The [book](#fleck-1935) sorts scientific writing the same way: journal science (*Zeitschriftwissenschaft*), vademecum science (*Handbuchwissenschaft*) and popular science.
+**Learning to see.** A layperson in the laboratory sees chaos; training teaches the form ([1935b](#fleck-1935b), in [Sady](#sady-2025)). "We look with our own eyes, but we see with the eyes of the collective body" ([1947](#fleck-1947), in [Sady](#sady-2025)).
 
----
-
-## How a fact arises
-
-**The case.** The [book](#fleck-1935)'s case is the history of the concept of syphilis and of the Wassermann reaction. Scientific facts, Fleck held, are "undeniably linked, in their development, to prescientific, somewhat hazy, related proto-ideas or pre-ideas, even though such links cannot be substantiated". Looking back, the route is straightened. In the passage [Sady](#sady-2025) quotes, the "meandering process of development" had "become a straight, goal-directed path".
-
-**Signal of resistance.** "This is how a fact arises. At first there is a signal of resistance in the chaotic initial thinking, then a definite thought constraint, and finally a form to be directly perceived." So the [book](#fleck-1935), which concludes: "The fact thus represents a stylized signal of resistance in thinking". Its short name for a fact is *denkkollektives Widerstandsaviso*, "the signal of resistance by the thought collective".
-
-**Active and passive.** "Cognition therefore means, primarily, to ascertain those results which must follow, given certain preconditions." The preconditions, the [book](#fleck-1935) goes on, "correspond to active linkages", the collective's part; the results correspond to "passive linkages and constitute that which is experienced as objective reality". [Sady](#sady-2025)'s comment: "The distinction between active and passive elements is still not clear".
+**Inner and outer circles.** Round a small circle of specialists (*esoteric*) lies a wide one of those who trust them (*exoteric*) ([1935a](#fleck-1935)). Popular books turn "it seems" into "it is a fact", and future scientists begin with them ([Sady](#sady-2025)).
 
 ---
 
-## Truth and incommensurability
+## Facts
 
-**Truth within a style.** "In science, just as in art and in life, only that which is true to culture is true to nature", the [book](#fleck-1935) says. Of truth: "It is always, or almost always, completely determined within a thought style. One can never say that the same thought is true for A and false for B." If the two belong to different thought collectives, "it will just not be the same thought!" Readers differ on what this amounts to. [Sady](#sady-2025) notes that Fleck "emphasizes that truth is neither subjective nor relative" and reads the position as "an extremely anti-realistic standpoint. The thought style creates reality". For [Koterski](#koterski-2016), "a non-relativist rendition of Fleck's thought still represents a demanding challenge to Fleck's commentators".
+**How a fact arises.** A fact, Fleck held, is not found ready: it grows as a collective works, misunderstands and corrects itself, and nobody foresees the result. Afterwards the winding road is remembered as a straight one. His case is syphilis and the Wassermann reaction, a blood test for it ([1935a](#fleck-1935); [Sady](#sady-2025)).
 
-**Bilikiewicz.** In 1939 [Fleck](#fleck-1939) charged that the approach to styles of the historian of medicine [Tadeusz Bilikiewicz](#bilikiewicz-1939) would lead "either to dogmatism or relativism" (in [Artur Koterski](#koterski-2016)'s words). Bilikiewicz, in Koterski's report, held that Fleck's position involves "the rejection of objective reality", and he "concludes that his and Fleck's viewpoints are too far apart to continue the debate".
+**Proto-ideas** are vague old ideas from which research usually starts, such as "syphilitic blood" long before the test ([1935a](#fleck-1935); [Sady](#sady-2025)).
 
-**Incommensurable.** Fleck used the word *inkommensurabel* in 1927, 1935 and 1939, and, [Sady](#sady-2025) writes, "does not develop this issue". A "quite well developed theory" of incommensurability is got, Sady says, "by looking through the Kuhnian glasses". [Eric Oberheim and Paul Hoyningen-Huene](#oberheim-2024) mark the differences: "Fleck treats meaning and meaning change as a function of how concepts are received and developed by collectives, while for Kuhn it is individuals who develop and apply concepts that advance science", and "for Fleck, meaning change is a gradual, continuous feature of scientific development".
+**Active and passive elements.** Knowledge, he held, has active elements, which the collective puts in, and passive ones, which then follow whether one likes it or not and are felt as objective reality. If oxygen is set at 16, hydrogen must come out at 1.008: the first is chosen, the second not ([1935a](#fleck-1935); [Sady](#sady-2025)).
+
+**Truth.** Within a style, Fleck held, a thought is true or false for everybody; between two styles it is no longer the same thought. So he denied that truth is relative ([1935a](#fleck-1935); [Sady](#sady-2025)). Sady nevertheless reads the position as "extremely anti-realistic": the style creates reality.
+
+**Incommensurability.** Old ideas, he wrote, are *incommensurable* with today's: they cannot be put in today's words ([Sady](#sady-2025)). Unlike [Kuhn](/positioning/persons/k/kuhn/), he saw meanings change all the time, not only in revolutions ([Eric Oberheim and Paul Hoyningen-Huene](#oberheim-2024)).
 
 ---
 
-## Kuhn and the rediscovery
+## Rediscovery
 
-**Kuhn's account.** The preface of [*The Structure of Scientific Revolutions*](#kuhn-1962) (1962) names "Ludwik Fleck's almost unknown monograph, *Entstehung und Entwicklung einer wissenschaftlichen Tatsache* (Basel, 1935), an essay that anticipates many of my own ideas. Together with a remark from another Junior Fellow, Francis X. Sutton, Fleck's work made me realize that those ideas might require to be set in the sociology of the scientific community. Though readers will find few references to either these works or conversations below, I am indebted to them in more ways than I can now reconstruct or evaluate." In the [foreword of 1979](#kuhn-1979) Kuhn recalls that he "first read the book during the year 1949 or early in 1950". Asked what he took from Fleck, he could "only respond that I am almost totally uncertain". The book "remains a brilliant and largely unexploited resource". [Oberheim and Hoyningen-Huene](#oberheim-2024) write that "Kuhn acknowledged a deep debt to Ludwik Fleck". [Sady](#sady-2025) writes that Kuhn "mentioned Fleck's book in the Preface, which no one seemed to notice", and "remained silent about Fleck's theory of thought communities and thought styles". [Paweł Jarnicki and Hajo Greif](#jarnicki-2022) hold that Kuhn "read it as early as 1949, but never fully acknowledged it as a source of inspiration".
+After the war the book was forgotten. In 1962 Kuhn's preface to [*The Structure of Scientific Revolutions*](#kuhn-1962) named it as an essay "that anticipates many of my own ideas", but hardly anybody took notice. A wider interest followed only in the late 1970s ([Sady](#sady-2025)).
 
-**Forgotten and found.** After the war, [Sady](#sady-2025) writes, Fleck's epistemology "was completely forgotten"; after Kuhn's preface, "between 1962 and 1966, Benno Schwabe und Co. did not sell a single copy", and "the remaining 258 copies were processed as waste paper". Then, in Sady's words, "It was only a paper by Wilhelm Baldamus (1977) and a book by his student Thomas Schnelle (1982) that awakened a broader interest". The [English translation](#fleck-1935) by Fred Bradley and Thaddeus J. Trenn appeared in 1979, the German reissue in 1980. Sady sees two receptions: "Today, in the English speaking world, Fleck is mostly considered to be an unappreciated forerunner of Thomas Kuhn's theory of scientific revolutions", while among German speakers he "is considered to be a highly original epistemologist". [David Östlund](#ostlund-2016) objects to the first: "probably the most harmful effect of Kuhn's book …", he writes, "is the tendency to turn Fleck's attempt to initiate a *vergleichende Erkenntnistheorie* into a mere and narrow 'theory of science'".
+---
 
-**Buchenwald.** Against "the received view of Fleck, notably that he manufactured an anti-typhus vaccine while imprisoned in Buchenwald", [Eva Hedfors](#hedfors-2008) (2008) argued that "what was attempted in Buchenwald in the name of science amounted to pseudoscience" and that "the mythology about Fleck, established in the 1980s, has been accomplished by a selective reading of his papers". [Olga Amsterdamska](#amsterdamska-2008) and twelve co-authors answered under the title "Medical science in the light of a flawed study of the Holocaust"; [Hedfors](#hedfors-2008b)'s "Reply to a biased reading" stands in the same issue.
+## Criticism
+
+**A collective is not a mind.** The notion of a thought collective is misleading, since it makes a group work like "an individual mind writ large", [Kuhn](#kuhn-1979) objected.
 
 ---
 
 ## References
 
-- <span id="amsterdamska-2008"></span>**Amsterdamska, Olga**, Christian Bonah, Cornelius Borck, Johannes Fehr, Michael Hagner, Marcus Klingberg, [Ilana Löwy](https://en.wikipedia.org/wiki/Ilana_L%C3%B6wy), Martina Schlünder, Florian Schmaltz, Thomas Schnelle, Antke Tammen, Paul Weindling and Claus Zittel (2008). [Medical science in the light of a flawed study of the Holocaust: a comment on Eva Hedfors' paper on Ludwik Fleck](https://doi.org/10.1177/0306312708098609). *Social Studies of Science* 38(6): 937–944. Named by its title.
-- <span id="bilikiewicz-1939"></span>**Bilikiewicz, Tadeusz** (1939). Uwagi nad artykułem Ludwika Flecka "Nauka a środowisko". *Przegląd Współczesny* 18(8–9): 157–167; Odpowiedź na replikę Ludwika Flecka, 175–176. English in Löwy (1990), 257–266 and 274–275. As reported in Koterski (2016).
-- <span id="cohen-1986"></span>**Cohen, Robert S.** and Thomas Schnelle (eds) (1986). [*Cognition and Fact: Materials on Ludwik Fleck*](https://doi.org/10.1007/978-94-009-4498-5) (Boston Studies in the Philosophy of Science 87). Dordrecht: D. Reidel.
-- <span id="fleck-1927"></span>**Fleck, Ludwik** (1927). O niektórych swoistych cechach myślenia lekarskiego. *Archiwum Historii i Filozofii Medycyny oraz Historii Nauk Przyrodniczych* 6: 55–64. English: "Some specific features of the medical way of thinking", in Robert S. Cohen and Thomas Schnelle (eds), [*Cognition and Fact: Materials on Ludwik Fleck*](https://doi.org/10.1007/978-94-009-4498-5), 39–46. Dordrecht: D. Reidel, 1986.
-- <span id="fleck-1929"></span>**Fleck, Ludwik** (1929). [Zur Krise der "Wirklichkeit"](https://doi.org/10.1007/BF01513488). *Die Naturwissenschaften* 17(23): 425–430. English: "On the crisis of 'reality'", in *Cognition and Fact*, 47–58.
-- <span id="fleck-1935"></span>**Fleck, Ludwik** (1935). *Entstehung und Entwicklung einer wissenschaftlichen Tatsache: Einführung in die Lehre vom Denkstil und Denkkollektiv*. Basel: Benno Schwabe. Reissued, ed. Lothar Schäfer and Thomas Schnelle, [Frankfurt am Main: Suhrkamp, 1980](https://archive.org/details/entstehungundent0000flec). Quoted from [*Genesis and Development of a Scientific Fact*](https://archive.org/details/genesisdevelopme0000flec), tr. Fred Bradley and Thaddeus J. Trenn, ed. Thaddeus J. Trenn and [Robert K. Merton](https://en.wikipedia.org/wiki/Robert_K._Merton). Chicago: University of Chicago Press, 1979. Quoted from the search text of the lending copies.
-- <span id="fleck-1939"></span>**Fleck, Ludwik** (1939). Nauka a środowisko. *Przegląd Współczesny* 18(8–9): 149–156; Odpowiedź na uwagi Tadeusza Bilikiewicza, 168–174. English: "Science and social context" and "Rejoinder to the comments of Tadeusz Bilikiewicz", tr. Ilana Löwy, in Löwy (1990), 249–256 and 267–273. As reported in Koterski (2016).
+- <span id="fleck-1935"></span>**Fleck, Ludwik** (1935a). *Entstehung und Entwicklung einer wissenschaftlichen Tatsache: Einführung in die Lehre vom Denkstil und Denkkollektiv*. Basel: Benno Schwabe. Reissued, ed. Lothar Schäfer and Thomas Schnelle, [Frankfurt am Main: Suhrkamp, 1980](https://archive.org/details/entstehungundent0000flec). Quoted from [*Genesis and Development of a Scientific Fact*](https://archive.org/details/genesisdevelopme0000flec), tr. Fred Bradley and Thaddeus J. Trenn, ed. Thaddeus J. Trenn and [Robert K. Merton](https://en.wikipedia.org/wiki/Robert_K._Merton). Chicago: University of Chicago Press, 1979. Quoted from the search text of the lending copies.
+- <span id="fleck-1935b"></span>**Fleck, Ludwik** (1935b). O obserwacji naukowej i postrzeganiu w ogóle. *Przegląd Filozoficzny* 38: 57–76. English: "Scientific observation and perception in general", in Robert S. Cohen and Thomas Schnelle (eds), [*Cognition and Fact*](https://doi.org/10.1007/978-94-009-4498-5), 59–78. Dordrecht: D. Reidel, 1986.
 - <span id="fleck-1947"></span>**Fleck, Ludwik** (1947). Patrzeć, widzieć, wiedzieć. *Problemy* 2: 74–84. English: "To look, to see, to know", in *Cognition and Fact*, 129–152. Quoted as Sady (2025) quotes it.
-- <span id="hedfors-2008"></span>**Hedfors, Eva** (2008). [Medical science in the light of the Holocaust: departing from a post-war paper by Ludwik Fleck](https://doi.org/10.1177/0306312707082953). *Social Studies of Science* 38(2): 259–283. Quoted from the abstract.
-- <span id="hedfors-2008b"></span>**Hedfors, Eva** (2008). [Medical science in the light of the Holocaust: reply to a biased reading](https://doi.org/10.1177/0306312708098610). *Social Studies of Science* 38(6): 945–950. Named by its title.
-- <span id="jarnicki-2022"></span>**Jarnicki, Paweł** and Hajo Greif (2022). [The "Aristotle experience" revisited: Thomas Kuhn meets Ludwik Fleck on the road to *Structure*](https://doi.org/10.1515/agph-2020-0160). *Archiv für Geschichte der Philosophie* 106(2): 313–349. Quoted from the abstract.
-- <span id="koterski-2016"></span>**Koterski, Artur** (2016). [Tadeusz Bilikiewicz's background in the debate with Ludwik Fleck](https://doi.org/10.24117/2526-2270.2016.i1.06). *Transversal: International Journal for the Historiography of Science* 1: 31–45.
 - <span id="kuhn-1962"></span>**[Kuhn, Thomas S.](/positioning/persons/k/kuhn/)** (1962). *The Structure of Scientific Revolutions*. Chicago: University of Chicago Press.
 - <span id="kuhn-1979"></span>**[Kuhn, Thomas S.](/positioning/persons/k/kuhn/)** (1979). Foreword. In Ludwik Fleck, [*Genesis and Development of a Scientific Fact*](https://archive.org/details/genesisdevelopme0000flec), vii–xi. Chicago: University of Chicago Press. Quoted from the search text of the lending copy.
-- <span id="lowy-1990"></span>**[Löwy, Ilana](https://en.wikipedia.org/wiki/Ilana_L%C3%B6wy)** (1990). [*The Polish School of Philosophy of Medicine: From Tytus Chalubinski (1820–1889) to Ludwik Fleck (1896–1961)*](https://doi.org/10.1007/978-94-009-2135-1) (Philosophy and Medicine 37). Dordrecht: Kluwer. As reported in Sady (2025).
 - <span id="oberheim-2024"></span>**Oberheim, Eric** and [Paul Hoyningen-Huene](https://en.wikipedia.org/wiki/Paul_Hoyningen-Huene) (2024). [The incommensurability of scientific theories](https://plato.stanford.edu/entries/incommensurability/). *Stanford Encyclopedia of Philosophy* (first published 25 February 2009; substantive revision 7 May 2024).
-- <span id="ostlund-2016"></span>**Östlund, David** (2016). [Ludwik Fleck as a theorist of thought as *res gestae*, or, Does a pair of dots in Swedish matter?](https://doi.org/10.24117/2526-2270.2016.i1.04) *Transversal: International Journal for the Historiography of Science* 1: 12–20.
 - <span id="sady-2025"></span>**Sady, Wojciech** (2025). [Ludwik Fleck](https://plato.stanford.edu/entries/fleck/). *Stanford Encyclopedia of Philosophy* (first published 19 March 2012; substantive revision 18 December 2025).
 
 ---
 
-## See also
-
-- [Philosophy of science](/positioning/subjects/p/philosophy-of-science/)
+See also: [Philosophy of science](/positioning/subjects/p/philosophy-of-science/)

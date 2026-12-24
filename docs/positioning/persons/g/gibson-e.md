@@ -1,42 +1,72 @@
 ---
 layout: default
-lastmod: 2026-08-24
+lastmod: 2026-12-24
 title: "Eleanor J. Gibson (1910–2002)"
-description: "Eleanor Gibson's perceptual learning as differentiation: learning to detect structure already present in stimulation, and the visual cliff experiment."
-summary: 'A psychologist of perceptual learning, which she took to be differentiation: learning to detect structure already present in stimulation. Known for the visual cliff experiment with Richard Walk, *The Psychology of Reading*, and an ecological account of development; she received the National Medal of Science.'
+description: "Eleanor J. Gibson, psychologist of perceptual learning: learning as making finer distinctions, the visual cliff, affordances and reading."
+summary: 'Eleanor J. Gibson was an American psychologist who argued that learning to perceive is learning to make finer distinctions, not adding to what the senses give. With Richard Walk she built the visual cliff, which tests whether crawling babies will cross a drop. She also studied how children learn what their surroundings offer them (*affordances*) and how they learn to read.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Gibson, Eleanor J.
 
 # Eleanor J. Gibson (1910–2002)
 
-Eleanor J. Gibson, the psychologist of perceptual learning and the visual cliff, was born Eleanor Jack in Peoria, Illinois, in 1910. She did her undergraduate and master's work at Smith College, where she met [James Gibson](/positioning/persons/g/gibson-j/), her teacher and later husband. Her doctorate was at Yale in 1938 — though not where she intended: Robert Yerkes refused to admit women to his primate laboratory, and she completed the degree under Clark Hull, on differentiation in learning, a topic she made her own against the grain of his framework. At Cornell from 1949, anti-nepotism rules kept her from a faculty post for seventeen years; she ran her research as an unpaid research associate until Cornell appointed her professor in 1966. The work continued into her eighties, and in 1992 she received the National Medal of Science, one of very few psychologists ever to do so. [*An Odyssey in Learning and Perception*](#gibson-1991) (1991) is her retrospective.
+{% include person-summary.html %}
+
+[Eleanor Gibson](https://en.wikipedia.org/wiki/Eleanor_J._Gibson), born Eleanor Jack in Illinois in 1910, studied at Smith College, married [James Gibson](/positioning/persons/g/gibson-j/) in 1932 and took a doctorate at Yale in 1938 under Clark Hull. At Cornell, from 1949, she was for years only a research associate and had to find her own support, since close relatives could not both be on the faculty; she became professor in 1966. She died in 2002 ([Anne Pick](#pick-nd)).
 
 ---
 
 ## Perceptual learning
 
-Eleanor Gibson answered the question the ecological approach owed: if the information for perception is already sufficient, what is *learning*? The mainstream said enrichment — a poor input supplemented ever more elaborately by association and stored knowledge, so that learning adds to what the senses deliver. Gibson's answer is differentiation: the stimulation was rich all along, and what changes is the perceiver. Learning to perceive is coming to detect distinctions and structure that were always present but not yet picked up — the wine-taster and the chick-sexer do not infer more, they notice more. Where the enrichment view has experience growing away from the stimulus, differentiation has it growing into it: an ever-finer fit between what the world offers and what the perceiver can find in it. It is [ecological psychology](/positioning/subjects/e/ecological-psychology/)'s account of acquisition, and she built its empirical foundations across half a century of experiments.
+**Differentiation** is learning to perceive by making finer distinctions. What reaches the senses, she and James Gibson argued, already holds enough; we learn to find in it what matters, as a wine taster does ([1955](#gibson-1955); [*Principles of Perceptual Learning*](#gibson-1969), 1969).
 
-**Differentiation against enrichment.** The programme's founding statement is the 1955 paper with [James Gibson](#gibson-1955), ["Perceptual learning: differentiation or enrichment?"](#gibson-1955) — the question put as a fork. Her experiments made the differentiation answer empirical: with practice, observers come to distinguish stimuli they at first could not tell apart, without feedback, reward, or any added information — nothing is supplied to them except further exposure to the same structured stimulation. What improves is the pickup: sensitivity to the distinguishing features, the invariants that separate one thing from another. [*Principles of Perceptual Learning and Development*](#gibson-1969) (1969) is the framework's book-length statement.
+**Against enrichment.** *Enrichment* is the view that a poor input is filled out by associations, guesses or memories. Before two things can be linked to different names, she argued, they must already be told apart ([1966](#gibson-1966); [Pick](#pick-nd)).
 
-**The visual cliff.** With [Richard Walk](#gibson-1960) at Cornell she built the experiment for which she is most widely known (1960): a sheet of strong glass extending over an apparent drop, with a patterned surface directly beneath the glass on one side and far below it on the other. Crawling infants would cross the shallow side and refuse the deep side, mothers beckoning notwithstanding. What the finding shows has been argued since. The strong early reading had depth perceived and its danger registered from the onset of locomotion; [Joseph Campos](#campos-1970)'s heart-rate studies found interest rather than fear in pre-locomotor infants on the deep side, and [Karen Adolph](#adolph-2000)'s work found that avoidance is tied to locomotor experience and does not transfer across postures — an experienced crawler's caution at a drop has to be learned again when the same infant begins to walk.
+**The scribble experiment.** In their experiment the Gibsons asked people to pick out one coiled line among many like it. All improved, though nobody told them what was right; adults managed it in about three rounds and ten-year-olds in five ([1955](#gibson-1955); [1966](#gibson-1966)).
 
-**Learning to detect affordances.** Her later infant work took the programme to the point where it meets her husband's directly: what infants learn to perceive, she argued, is first of all affordances — whether a slope can be descended, a surface supports crossing, a gap is passable — each new action capability opening new affordances to be learned. Perceptual learning and the affordance concept are, in this late statement, one account seen from its two sides: what the environment offers, and how the perceiver comes to detect the offer.
+**Distinctive features and invariants** are what is learned, on her account: the features that set one thing apart from another, as with letters; what stays the same through change; and larger patterns ([1966](#gibson-1966)).
 
-**Reading.** She took the framework to the acquired skill par excellence: [*The Psychology of Reading*](#gibson-1975) (1975, with [Harry Levin](#gibson-1975)) treats learning to read as perceptual learning — differentiation of the distinctive features of letters, then of the higher-order structure of spelling patterns and words — the same progression from coarse to fine pickup, run on a surface of marks that a culture built. Differentiation accounts for the perceptual half of reading — the features of letters, the structure of spelling patterns are there in the marks, waiting to be detected. But that a given spelling pattern maps to a given sound is a fact of a writing system, not a structure of the stimulation, and in her own treatment that half is supplied by instruction and the surrounding practice while differentiation does the rest.
+---
 
-**The programme in development.** Her later work folded perceptual learning into an ecological account of development as a whole: the infant as an active explorer whose developing action capabilities — reaching, sitting, crawling, walking — successively open new information and new affordances to be learned. Development on this picture is not a timetable of internal stages but a spiral of perceiving and acting, each new capability changing what there is to perceive. With [Anne D. Pick](#gibson-2000) she gave the programme its culminating statement in [*An Ecological Approach to Perceptual Learning and Development*](#gibson-2000) (2000).
+## Development
+
+**The visual cliff** is a sheet of glass laid over a drop, built to test whether a baby or a young animal will cross it. Most crawling babies crossed the shallow side and not the deep one. Rats, goats, chicks and others, she and Walk reported, also avoided the drop as soon as they could move about ([with Richard Walk](#gibson-1960), 1960).
+
+**Affordances**, a word of James Gibson's, are what the surroundings offer an animal. Children, she held, learn to see them for their own way of moving: babies who could walk hesitated before a waterbed, while crawlers went straight over it ([Pick](#pick-nd)).
+
+**The ecological approach to development.** Babies, she held, are born with the means to find out about the world, not with a picture of it. Each new ability, such as crawling, opens new things to learn ([*An Ecological Approach to Perceptual Learning and Development*](#gibson-2000), 2000; [Pick](#pick-nd)).
+
+**Reading.** Learning to read is, for her, in good part perceptual learning. A child learns to speak, to tell letters apart, to turn letters into sounds and then to take in larger units. Turning letters into sounds needs more than rote: the child must find the order in the system ([1965](#gibson-1965); [1966](#gibson-1966); [*The Psychology of Reading*](#gibson-1975), with Harry Levin, 1975).
+
+---
+
+## Criticism
+
+**Enrichment is not the only other choice.** One may instead learn to give different responses to things, [Leo Postman](#postman-1955) argued. She replied that such theories still add something to what is given ([1966](#gibson-1966)).
+
+**Learning does not carry over from one posture to the next.** Babies who judge a gap well when sitting may fall into it when crawling, [Karen Adolph](#adolph-2000) found, and what is learned in one posture, she holds, does not carry over to the next ([2020](#adolph-2020)). But [David Witherington and others](#witherington-2005) found that new walkers avoided the visual cliff even more than crawlers did.
+
+**Avoiding a drop comes with weeks of crawling, and need not be fear.** Babies too young to crawl notice the drop: their heart slows, and they are no more upset than on the shallow side ([Joseph Campos and others](#campos-1970)). Avoiding it takes weeks of crawling, and Gibson herself did not hold that fear was needed ([Adolph and others](#adolph-2014)).
 
 ---
 
 ## References
 
 - <span id="adolph-2000"></span>**[Adolph, Karen E.](https://en.wikipedia.org/wiki/Karen_Adolph)** (2000). [Specificity of learning: why infants fall over a veritable cliff](https://doi.org/10.1111/1467-9280.00258). *Psychological Science* 11(4): 290–295.
+- <span id="adolph-2014"></span>**[Adolph, Karen E.](https://en.wikipedia.org/wiki/Karen_Adolph)**, Kari S. Kretch and Vanessa LoBue (2014). [Fear of heights in infants?](https://pmc.ncbi.nlm.nih.gov/articles/PMC4175923/) *Current Directions in Psychological Science* 23(1): 60–66.
+- <span id="adolph-2020"></span>**[Adolph, Karen E.](https://en.wikipedia.org/wiki/Karen_Adolph)** (2020). [An ecological approach to learning in (not and) development](https://pmc.ncbi.nlm.nih.gov/articles/PMC8048368/). *Human Development* 63(3–4): 180–201.
 - <span id="campos-1970"></span>**Campos, Joseph J.**, Alfred Langer and Alice Krowitz (1970). [Cardiac responses on the visual cliff in prelocomotor human infants](https://doi.org/10.1126/science.170.3954.196). *Science* 170(3954): 196–197.
 - <span id="gibson-1955"></span>**[Gibson, James J.](/positioning/persons/g/gibson-j/)** and Eleanor J. Gibson (1955). [Perceptual learning: differentiation or enrichment?](https://doi.org/10.1037/h0048826) *Psychological Review* 62(1): 32–41.
 - <span id="gibson-1960"></span>**Gibson, Eleanor J.** and Richard D. Walk (1960). [The "visual cliff"](https://doi.org/10.1038/scientificamerican0460-64). *Scientific American* 202(4): 64–71.
+- <span id="gibson-1965"></span>**Gibson, Eleanor J.** (1965). [Learning to read](https://doi.org/10.1126/science.148.3673.1066). *Science* 148(3673): 1066–1072.
+- <span id="gibson-1966"></span>**Gibson, Eleanor J.** (1966). [Perceptual learning in educational situations](https://files.eric.ed.gov/fulltext/ED011955.pdf). Symposium paper, Berkeley. ERIC ED011955.
 - <span id="gibson-1969"></span>**Gibson, Eleanor J.** (1969). *Principles of Perceptual Learning and Development*. New York: Appleton-Century-Crofts.
 - <span id="gibson-1975"></span>**Gibson, Eleanor J.** and Harry Levin (1975). *The Psychology of Reading*. Cambridge, MA: MIT Press.
-- <span id="gibson-1991"></span>**Gibson, Eleanor J.** (1991). *An Odyssey in Learning and Perception*. Cambridge, MA: MIT Press.
 - <span id="gibson-2000"></span>**Gibson, Eleanor J.** and Anne D. Pick (2000). *An Ecological Approach to Perceptual Learning and Development*. New York: Oxford University Press.
+- <span id="pick-nd"></span>**Pick, Anne D.** (n.d.). [Gibson, Eleanor Jack](https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/gibson-eleanor-jack). *Complete Dictionary of Scientific Biography*.
+- <span id="postman-1955"></span>**Postman, Leo** (1955). [Association theory and perceptual learning](https://doi.org/10.1037/h0049201). *Psychological Review* 62(6): 438–446.
+- <span id="witherington-2005"></span>**Witherington, David C.** and others (2005). [Avoidance of heights on the visual cliff in newly walking infants](https://doi.org/10.1207/s15327078in0703_4). *Infancy* 7(3): 285–298.
+
+---
+
+See also: [Ecological psychology](/positioning/subjects/e/ecological-psychology/)

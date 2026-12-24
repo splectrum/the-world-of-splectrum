@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-10-05
+lastmod: 2026-12-24
 title: "Cosmic Evolution"
 description: "Cosmic evolution as the history of the universe: Shapley, Jantsch, Chaisson's widened selection, big history's thresholds, Smolin's cosmological selection."
 ---
@@ -17,11 +17,11 @@ Harlow Shapley's Harvard course of 1952–53 combined the sciences in a single h
 
 ## Widening selection
 
-[Chaisson](#chaisson-2009) uses "evolution" in the broad sense on purpose, and widens selection with it: "selection can be generally taken to mean preferential interaction of any object with its environment", so that "selection occurs in the inanimate world as well as among animate objects". Biological evolution becomes "just one, albeit important, subset of broader evolutionary action". The direction he describes has no goal: cosmic evolution "is an aimless, meandering process". The [mineralogists who coined mineral evolution](#hazen-2008) placed their subject as "a fascinating specific example of the more general process of cosmic evolution", while insisting that it is not Darwinian (see [Mineral evolution](/positioning/subjects/e/evolution/mineral-evolution/)).
+[Chaisson](#chaisson-2009) uses "evolution" in the broad sense on purpose, and widens selection with it: "selection can be generally taken to mean preferential interaction of any object with its environment", so that "selection occurs in the inanimate world as well as among animate objects". Biological evolution becomes "just one, albeit important, subset of broader evolutionary action" ([2014](#chaisson-2014)). The direction he describes has no goal: cosmic evolution "is an aimless, meandering process". The [mineralogists who coined mineral evolution](#hazen-2008) placed their subject as "a fascinating specific example of the more general process of cosmic evolution", while insisting that it is not Darwinian (see [Mineral evolution](/positioning/subjects/e/evolution/mineral-evolution/)).
 
 ## Big history
 
-Big history took the sequence into teaching history. [David Christian](#christian-2004)'s *Maps of Time: An Introduction to Big History* (2004) set human history inside the history of the universe, and the field organises the story as a series of thresholds of increasing complexity, from the Big Bang and the first stars to life, humans, agriculture and the modern world. Chaisson's epochs and energy metric are among its scientific sources.
+Big history took the sequence into teaching history. [David Christian](#christian-2004)'s *Maps of Time: An Introduction to Big History* (2004) set human history inside the history of the universe, and the field organises the story as a series of thresholds of increasing complexity, from the Big Bang and the first stars to life, humans, agriculture and the modern world. Chaisson's energy metric is among its scientific sources.
 
 ## Cosmological natural selection
 
@@ -31,6 +31,7 @@ Big history took the sequence into teaching history. [David Christian](#christia
 
 - <span id="chaisson-1981"></span>**[Chaisson, Eric](/positioning/persons/c/chaisson/)** (1981). *Cosmic Dawn: The Origins of Matter and Life*. Boston: Little, Brown.
 - <span id="chaisson-2009"></span>**[Chaisson, Eric J.](/positioning/persons/c/chaisson/)** (2009). [Cosmic evolution: state of the science](https://www.nasa.gov/pdf/607104main_CosmosCulture-ebook.pdf). In Steven J. Dick and Mark L. Lupisella (eds), *Cosmos and Culture: Cultural Evolution in a Cosmic Context*, NASA SP-2009-4802, 3–23. Washington, DC: NASA.
+- <span id="chaisson-2014"></span>**[Chaisson, Eric J.](/positioning/persons/c/chaisson/)** (2014). [The natural science underlying big history](https://doi.org/10.1155/2014/384912). *The Scientific World Journal* 2014: 384912.
 - <span id="christian-2004"></span>**[Christian, David](https://en.wikipedia.org/wiki/David_Christian_(historian))** (2004). *Maps of Time: An Introduction to Big History*. Berkeley: University of California Press.
 - <span id="hazen-2008"></span>**[Hazen, Robert M.](/positioning/persons/h/hazen/)**, Dominic Papineau, Wouter Bleeker, Robert T. Downs, John M. Ferry, Timothy J. McCoy, Dimitri A. Sverjensky and Hexiong Yang (2008). [Mineral evolution](https://doi.org/10.2138/am.2008.2955). *American Mineralogist* 93(11–12): 1693–1720.
 - <span id="jantsch-1980"></span>**[Jantsch, Erich](https://en.wikipedia.org/wiki/Erich_Jantsch)** (1980). *The Self-Organizing Universe: Scientific and Human Implications of the Emerging Paradigm of Evolution*. Oxford: Pergamon Press.

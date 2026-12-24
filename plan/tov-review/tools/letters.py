@@ -4,7 +4,7 @@ import re,sys
 P='docs/positioning/persons/'
 for p in sys.argv[1:]:
     f=P+p+'.md'; t=open(f).read(); g={}
-    for i,a,y in re.findall(r'(?m)^- <span id="([^"]+)"></span>\*\*(.*?)\*\*[^(]*?(?:\([^)0-9]*\)[^(]*?)*\((\d{4})[a-z]?\)',t):
+    for i,a,y in re.findall(r'(?m)^- <span id="([^"]+)"></span>\*\*(.*?)\*\*[^(\n]*?(?:\([^)0-9\n]*\)[^(\n]*?)*\((\d{4})[a-z]?\)',t):
         g.setdefault((re.sub(r'\[|\]|\(.*?\)','',a),y),[]).append(i)
     for (a,y),ids in g.items():
         if len(ids)<2: continue

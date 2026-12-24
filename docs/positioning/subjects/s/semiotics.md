@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-24
 title: "Semiotics"
 description: "Semiotics, the theory of signs: Peirce's triadic sign and Saussure's dyadic sign, the semiotics of culture from Barthes and Eco to Lotman, biosemiotics."
 index_name: "Semiotics"
@@ -14,7 +14,7 @@ summary: "Semiotics is the theory of signs: of how anything comes to stand for s
 
 {% include subject-summary.html %}
 
-It is a peer of the other great accounts of meaning the twentieth century produced, neither a branch of linguistics nor of philosophy alone but a discipline that claims as its object signification wherever it occurs: in language, but also in images, gestures, garments, rituals, music, traffic lights, the markings of animals, the signalling of cells. Its widest ambition was stated by [Umberto Eco](#eco-1975): semiotics studies "everything which can be used in order to lie" — for whatever can stand for something can also stand for what is not the case.
+It is a peer of the other great accounts of meaning the twentieth century produced, neither a branch of linguistics nor of philosophy alone but a discipline that claims as its object signification wherever it occurs: in language, but also in images, gestures, garments, rituals, music, traffic lights, the markings of animals, the signalling of cells. Its widest ambition was stated by [Umberto Eco](#eco-1975): semiotics studies "everything which can be used in order to lie" — for whatever can stand for something can also stand for what is not the case. In 1995 he put it more mildly: a sign is what can be used to say something that is "not necessarily the case" ([Winfried Nöth](#noth-2000)).
 
 The tradition has two sources, which arose independently and have never quite merged. [Charles Sanders Peirce](/positioning/persons/p/peirce/), working in the United States within logic and the theory of inquiry, built a *triadic* account of the sign and called the field "semiotic." [Ferdinand de Saussure](/positioning/persons/s/saussure/), working in Geneva within linguistics, built a *dyadic* account and projected a future science he called "semiology." Their two models of what a sign is — and the different worlds they opened, one reaching down into biology, the other across into culture — set the lines along which the whole subject has developed, and the division between them is the tradition's standing question.
 
@@ -62,7 +62,7 @@ Each line is also pressed on its own ground. Saussure had argued that meaning is
 - <span id="barthes-1964"></span>**[Barthes, Roland](/positioning/persons/b/barthes/)** (1964). [Éléments de sémiologie](https://doi.org/10.3406/comm.1964.1029). *Communications* 4: 91–135. English: *Elements of Semiology*, tr. Annette Lavers and Colin Smith. London: Jonathan Cape, 1967.
 - <span id="barthes-1967"></span>**[Barthes, Roland](/positioning/persons/b/barthes/)** (1967). *Système de la mode*. Paris: Seuil. English: *The Fashion System*, tr. Matthew Ward and Richard Howard. New York: Hill and Wang, 1983.
 - <span id="eco-1962"></span>**[Eco, Umberto](/positioning/persons/e/eco/)** (1962). *Opera aperta*. Milan: Bompiani. English: *The Open Work*, tr. Anna Cancogni. Cambridge, MA: Harvard University Press, 1989.
-- <span id="eco-1975"></span>**[Eco, Umberto](/positioning/persons/e/eco/)** (1975). *Trattato di semiotica generale*. Milan: Bompiani. English: *A Theory of Semiotics*. Bloomington: Indiana University Press, 1976.
+- <span id="eco-1975"></span>**[Eco, Umberto](/positioning/persons/e/eco/)** (1975). *Trattato di semiotica generale*. Milan: Bompiani. English: [*A Theory of Semiotics*](https://doi.org/10.2979/3140.0). Bloomington: Indiana University Press, 1976.
 - <span id="eco-1990"></span>**[Eco, Umberto](/positioning/persons/e/eco/)** (1990). *I limiti dell'interpretazione*. Milan: Bompiani. English: *The Limits of Interpretation*. Bloomington: Indiana University Press, 1990.
 - <span id="greimas-1966"></span>**[Greimas, Algirdas Julien](https://en.wikipedia.org/wiki/Algirdas_Julien_Greimas)** (1966). *Sémantique structurale*. Paris: Larousse. English: *Structural Semantics: An Attempt at a Method*, tr. Daniele McDowell, Ronald Schleifer and Alan Velie. Lincoln: University of Nebraska Press, 1983.
 - <span id="hjelmslev-1943"></span>**[Hjelmslev, Louis](https://en.wikipedia.org/wiki/Louis_Hjelmslev)** (1943). *Omkring sprogteoriens grundlæggelse*. Copenhagen: Munksgaard. English: *Prolegomena to a Theory of Language*, tr. Francis J. Whitfield. Baltimore: Waverly Press, 1953.
@@ -71,6 +71,7 @@ Each line is also pressed on its own ground. Saussure had argued that meaning is
 - <span id="jakobson-1960"></span>**[Jakobson, Roman](/positioning/persons/j/jakobson/)** (1960). Closing statement: linguistics and poetics. In [Thomas A. Sebeok](https://en.wikipedia.org/wiki/Thomas_Sebeok) (ed.), *Style in Language*, 350–377. Cambridge, MA: MIT Press.
 - <span id="lotman-1984"></span>**[Lotman, Juri](https://en.wikipedia.org/wiki/Juri_Lotman)** (1984). O semiosfere. *Trudy po znakovym sistemam* (*Sign Systems Studies*) 17: 5–23. Quoted from [On the semiosphere](https://doi.org/10.12697/sss.2005.33.1.09), tr. Wilma Clark. *Sign Systems Studies* 33(1): 205–229, 2005.
 - <span id="martinet-1960"></span>**[Martinet, André](https://en.wikipedia.org/wiki/Andr%C3%A9_Martinet)** (1960). [*Éléments de linguistique générale*](https://archive.org/details/elementsdelingui0000andr). Paris: Armand Colin (linked copy: 1967 printing).
+- <span id="noth-2000"></span>**Nöth, Winfried** (2000). [Umberto Eco's semiotic threshold](https://doi.org/10.12697/sss.2000.28.03). *Sign Systems Studies* 28: 49–61.
 - <span id="saussure-1916"></span>**[Saussure, Ferdinand de](/positioning/persons/s/saussure/)** (1916). *Cours de linguistique générale*, ed. [Charles Bally](https://en.wikipedia.org/wiki/Charles_Bally) and [Albert Sechehaye](https://en.wikipedia.org/wiki/Albert_Sechehaye), with the collaboration of Albert Riedlinger. Lausanne and Paris: Payot. Quoted from [*Course in General Linguistics*](https://archive.org/details/courseingenerall00saus), tr. Wade Baskin. New York: Philosophical Library, 1959.
 
 ---

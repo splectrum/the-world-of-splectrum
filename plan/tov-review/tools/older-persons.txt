@@ -1,16 +1,4 @@
 # Older person pages still to rework, most linked first (page, number of linking pages, counted 2026-12-24). A finished page leaves this list.
-c/chaisson 2
-c/clark 2
-d/derose 2
-e/eco 2
-f/fleck 2
-f/fuchs 2
-g/gause 2
-g/gibbard 2
-g/gibson-e 2
-h/heaviside 2
-h/henry 2
-k/kendon 2
 m/masinter 2
 m/mccarthy-j 2
 m/mcneill 2

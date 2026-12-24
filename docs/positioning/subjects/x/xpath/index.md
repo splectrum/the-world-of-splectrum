@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-24
 title: "XPath (XML Path Language)"
 description: "XPath, the XML Path Language for navigating tree-structured documents: location paths of steps along axes that select nodes, grown into a query language."
 index_name: "XPath"
@@ -28,7 +28,7 @@ XPath was defined by the [W3C](https://www.w3.org/) in 1999, with [James Clark](
 ## Persons
 
 - [James Clark](/positioning/persons/c/clark/) — co-editor of the XPath 1.0 specification.
-- [Steven DeRose](/positioning/persons/d/derose/) — co-editor of XPath 1.0 and designer of XPointer; descriptive markup, XML, and hypertext.
+- [Steven DeRose](/positioning/persons/d/derose/) — co-editor of XPath 1.0 and of the `xpointer()` scheme of XPointer; descriptive markup, XML, and hypertext.
 
 ## References
 
