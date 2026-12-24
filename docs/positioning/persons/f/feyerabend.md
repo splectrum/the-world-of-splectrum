@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-16
 title: "Paul Feyerabend (1924–1994)"
 description: "Feyerabend argued that science has no single method — theoretical pluralism, anything goes, and every tradition has its own standards."
+summary: 'A philosopher of science, once Popper''s student, who argued that science has no single method and no inherent authority over other traditions. Known for *Against Method* and "anything goes", theoretical pluralism, incommensurability, and *Science in a Free Society*.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Feyerabend

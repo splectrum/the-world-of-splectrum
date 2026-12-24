@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-05-28
 title: "Georgy Gause (1910–1986)"
 description: "Georgy Gause, Soviet biologist, showed by experiment that two species cannot share one limiting resource for long, the competitive exclusion principle."
+summary: 'A Soviet biologist whose *Paramecium* experiments, published in *The Struggle for Existence* (1934), showed that two species competing for one limiting resource cannot coexist indefinitely: the competitive exclusion principle, or Gause''s law. He later turned to antibiotic research.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Gause

@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "C. D. Broad (1887–1971)"
 description: "C. D. Broad, philosopher: when a whole behaves as one could not foresee, the archangel and ammonia, the penny, and a world that keeps growing."
+summary: 'A Cambridge philosopher whose *The Mind and Its Place in Nature* (1925) set out British emergentism: emergent properties, trans-ordinal laws, and the trilemma of mechanism, emergence and vitalism. Known also for his account of sense perception and the growing block theory of time.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Broad

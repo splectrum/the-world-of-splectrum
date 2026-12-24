@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Philip Kitcher (1947–)"
 description: "British-American philosopher of science: the organisation of cognitive labour, The Advancement of Science, credit and truth, and mathematics."
+summary: 'A philosopher of science who argued in *The Advancement of Science* (1993) that how science divides its cognitive labour is an epistemic question. Known also for *Vaulting Ambition*, a critique of sociobiology, a naturalistic account of mathematical knowledge, and *The Ethical Project*.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Kitcher

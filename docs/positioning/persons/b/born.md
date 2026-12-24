@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-05-27
 title: "Max Born (1882–1970)"
 description: "German-British physicist Max Born: the Born rule and the probability interpretation of quantum mechanics, matrix mechanics, Born-Oppenheimer."
+summary: 'A German-British physicist, Nobel laureate (1954), who proposed that the squared amplitude of the wave function gives probabilities, the Born rule. Known for matrix mechanics with Heisenberg and Jordan, the Born-Oppenheimer approximation, lattice dynamics, and his correspondence with Einstein.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Born

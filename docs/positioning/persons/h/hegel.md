@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-16
 title: "Georg Wilhelm Friedrich Hegel (1770–1831)"
 description: "Hegel held that things and ideas are what they are through what they are not, and develop for that reason: the dialectic, recognition, history."
+summary: 'The German idealist philosopher of the dialectic, determinate negation and sublation (*Aufhebung*). The *Phenomenology of Spirit* gives the master–slave dialectic of recognition; the *Philosophy of Right* and the lectures on history treat ethical life, and history as the progress of the consciousness of freedom.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Hegel

@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Karl Pearson (1857–1936)"
 description: "Karl Pearson, founder of statistics: science as description, correlation in place of cause, the test of chance, eugenics, and Peirce's reply."
+summary: 'A statistician, a leader of the biometric programme and co-founder of the journal *Biometrika*, and a committed eugenicist who directed the Galton Laboratory at University College London. Known for the correlation coefficient, the chi-squared test, the method of moments and the conflict with the Mendelians.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Pearson

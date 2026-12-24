@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Rudolf Carnap (1891–1970)"
 description: "Rudolf Carnap, philosopher of the Vienna Circle: building the world, overcoming metaphysics, tolerance in logic, internal and external questions."
+summary: 'A German-American philosopher of logical empiricism and a member of the Vienna Circle. Known for *The Logical Structure of the World* (the *Aufbau*, 1928), the elimination of metaphysics, explication, the tolerance principle of *The Logical Syntax of Language* (1934), internal and external questions, and inductive logic.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Carnap

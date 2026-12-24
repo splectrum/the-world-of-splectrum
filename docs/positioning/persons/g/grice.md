@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-22
 title: "Paul Grice (1913–1988)"
 description: "Paul Grice, British philosopher of language: meaning by speakers' intentions, conversational implicature, the Cooperative Principle and its maxims."
+summary: 'A British philosopher of language, at Oxford and then Berkeley. Known for the analysis of meaning by speakers'' intentions ("Meaning", 1957), for conversational implicature, and for the Cooperative Principle with its maxims ("Logic and Conversation", 1975); with P. F. Strawson he defended the analytic-synthetic distinction against Quine.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Grice

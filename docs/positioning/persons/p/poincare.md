@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-22
 title: "Henri Poincaré (1854–1912)"
 description: "Henri Poincaré, French mathematician and philosopher of science: the three-body problem, conventions in geometry, relations, sudden illumination."
+summary: 'A French mathematician, physicist and philosopher of science. Known for the three-body problem and the recurrence theorem, the beginnings of algebraic topology, conventionalism about geometry, the view that science reaches relations and not things, his critique of logicism, his part in special relativity, and his account of sudden illumination in mathematical invention.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Poincaré

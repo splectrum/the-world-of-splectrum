@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-22
 title: "Willard Van Orman Quine (1908–2000)"
 description: "Willard Van Orman Quine, American philosopher, rejected two dogmas of empiricism for a web of belief and argued that translation is indeterminate."
+summary: 'An American philosopher at Harvard. "Two Dogmas of Empiricism" (1951) rejected the analytic-synthetic distinction and reductionism for holism, the web of belief; *Word and Object* (1960) argued for the indeterminacy of translation and ontological relativity. Known also for naturalised epistemology.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Quine

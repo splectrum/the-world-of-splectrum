@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-22
 title: "Vladimir Vernadsky (1863–1945)"
 description: "Vladimir Vernadsky, Russian geochemist: living matter, The Biosphere (1926), man as a geological force and the noosphere; his critics and his reception."
+summary: 'A Russian and Soviet mineralogist and geochemist, first president of the Ukrainian Academy of Sciences. Known for *The Biosphere* (1926), living matter, man as a geological force, and the noosphere, the stage at which human thought and labour reshape the biosphere.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Vernadsky

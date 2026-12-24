@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-19
 title: "John Terilla"
 description: "John Terilla: homotopy algebra, language as quantum states, the enriched category of texts, nuclei and types, and a categorical topology textbook."
+summary: 'A mathematician at Queens College and the CUNY Graduate Center whose work runs from homotopy algebra and mathematical physics to models of language. Known for the enriched category theory of language with Tai-Danae Bradley and Yiannis Vlassopoulos (2021), nuclei and formal concepts in text with Bradley and Juan Luis Gastaldi (2024), and *Topology: A Categorical Approach* with Bradley and Tyler Bryson (2020).'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Terilla

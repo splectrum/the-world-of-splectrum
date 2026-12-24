@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-04
 title: "Isabelle Stengers (1949–)"
 description: "Isabelle Stengers, philosopher of science: the books with Prigogine, cosmopolitics and the ecology of practices, thinking with Whitehead, slow science."
+summary: 'A Brussels philosopher of science, trained as a chemist. She wrote *Order Out of Chaos* with Ilya Prigogine; *Cosmopolitiques* (1996–97) sets out cosmopolitics and the ecology of practices, followed by *Thinking with Whitehead* (2002) and *Another Science is Possible* (2013), on slow science.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Stengers

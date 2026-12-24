@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Paul Ricoeur (1913–2005)"
 description: "Paul Ricoeur, philosopher: the long way to oneself, listening and suspecting, living metaphor, time and story, and keeping one's word."
+summary: 'A French philosopher of hermeneutics, for whom the self comes to understand itself only through interpretation. Known for the hermeneutics of suspicion, which he named, *The Rule of Metaphor*, narrative identity in *Time and Narrative*, and the capable human being of *Oneself as Another*.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Ricoeur

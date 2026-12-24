@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-22
 title: "Christopher A. Fuchs (1964–)"
 description: "Christopher A. Fuchs, physicist of quantum information: QBism, quantum states as an agent's beliefs, the Born rule as a norm, participatory realism."
+summary: 'An American physicist of quantum information at the University of Massachusetts Boston. Known for Quantum Bayesianism, with Carlton Caves and Rüdiger Schack, from which he developed QBism, with Schack and later N. David Mermin: quantum states as an agent''s personal degrees of belief, the Born rule as a norm for the agent''s expectations, and the stance he calls participatory realism; also for the no-broadcasting theorem and the Fuchs–van de Graaf inequalities.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Fuchs

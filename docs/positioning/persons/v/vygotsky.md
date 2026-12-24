@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Lev Vygotsky (1896–1934)"
 description: "Lev Vygotsky, psychologist: from between people to within, tools for the mind, inner speech, how concepts grow, learning, play and the texts."
+summary: 'A psychologist whose cultural-historical theory holds that the higher mental functions appear first between people and are then internalised, mediated by signs, language above all. Known also for the zone of proximal development and for inner speech.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Vygotsky

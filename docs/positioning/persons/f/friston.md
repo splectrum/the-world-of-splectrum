@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Karl Friston (1959–)"
 description: "British neuroscientist of the free energy principle, active inference and predictive coding, and earlier of brain-imaging statistics: SPM, VBM and DCM."
+summary: 'A neuroscientist who built standard tools of brain imaging (SPM, VBM, DCM) and then proposed the free energy principle: a persisting system must act as if it minimises variational free energy. Known also for active inference, predictive coding and the Markov blanket.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Friston

@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-06-28
 title: "Ivan Pavlov (1849–1936)"
 description: "Ivan Pavlov, Russian physiologist and Nobel laureate for digestion, whose study of the conditioned reflex became a foundation of behavioural science."
+summary: 'A Russian physiologist, Nobel laureate (1904) for his work on digestion, known for the conditioned reflex: classical conditioning, which he studied as the physiology of the brain''s "higher nervous activity", of excitation and inhibition, not as psychology.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Pavlov

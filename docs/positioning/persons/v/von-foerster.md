@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Heinz von Foerster (1911–2002)"
 description: "Heinz von Foerster, physicist: the observer in the description, the gap we do not see, order from noise, and questions only we can decide."
+summary: 'A physicist and cyberneticist whose second-order cybernetics, the cybernetics of observing systems, puts the observer inside what is observed. Known also for order from noise, undecidable questions, trivial and non-trivial machines, and the Biological Computer Laboratory he founded at Illinois.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Von Foerster

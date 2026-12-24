@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Max Planck (1858–1947)"
 description: "Max Planck, physicist: how the quantum came in with a count of energy in equal pieces, what he made of it, and a real world without us."
+summary: 'A physicist, Nobel laureate (1918), who introduced the quantum of action in his radiation law of 1900. Known for Planck''s constant and Planck''s law, and for his defence of a real world independent of us.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Planck

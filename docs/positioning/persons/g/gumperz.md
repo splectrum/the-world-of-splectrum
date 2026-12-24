@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-22
 title: "John J. Gumperz (1922–2013)"
 description: "John J. Gumperz, linguistic anthropologist at Berkeley: interactional sociolinguistics, contextualization cues, code-switching, the speech community."
+summary: 'A German-born American linguist and anthropologist at Berkeley. Known for interactional sociolinguistics, contextualization cues and conversational inference, his definition of the speech community, studies of code-switching in Norway and of language convergence in India, and the film *Crosstalk* on misunderstanding in interethnic encounters.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Gumperz

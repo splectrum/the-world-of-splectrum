@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "David Hull (1935–2010)"
 description: "David Hull, philosopher of biology: species as individuals, replicators and interactors, science as a process of selection, and credit in science."
+summary: 'A philosopher of biology. *Science as a Process* (1988) treated scientific change as a selection process, with his replicator–interactor framework and a case study of the cladistics revolution; after Michael Ghiselin he argued that species are individuals, not natural kinds.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Hull

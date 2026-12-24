@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Philip Anderson (1923–2020)"
 description: "Philip W. Anderson, physicist: why more is different, broken symmetry, waves caught by disorder, frustrated magnets, and his critics."
+summary: 'An American condensed-matter physicist at Bell Labs and Princeton, Nobel laureate in 1977. Known for "More Is Different" (1972) on emergence and reductionism, for Anderson localisation, spin glasses, symmetry breaking and the Anderson-Higgs mechanism, and as a co-founder of the Santa Fe Institute.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Anderson

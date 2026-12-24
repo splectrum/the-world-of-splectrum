@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-05-29
 title: "Martin Kleppmann"
 description: "Cambridge computer scientist, author of Designing Data-Intensive Applications and a founder of local-first software, working on CRDTs and Automerge."
+summary: 'A computer scientist at Cambridge, author of *Designing Data-Intensive Applications* (2017) on the trade-offs behind data systems. He co-wrote the essay that named local-first software (2019); his research centres on CRDTs and the Automerge library.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Kleppmann

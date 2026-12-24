@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Jean Piaget (1896–1980)"
 description: "Jean Piaget, Swiss investigator of how knowledge grows: to know is to act, assimilation and accommodation, the stages, his tasks and critics."
+summary: 'A Swiss psychologist who called his life''s work genetic epistemology: how knowledge develops, studied in the child. Known for constructivism between nativism and empiricism, assimilation, accommodation and equilibration, the four stages, conservation and object permanence, and the *méthode clinique*.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Piaget

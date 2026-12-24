@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Francis Hutcheson (1694–1746)"
 description: "Francis Hutcheson, philosopher: the sense of beauty, the moral sense, goodwill against self-interest, the greatest happiness, and his critics."
+summary: 'A professor of moral philosophy at Glasgow, where he taught Adam Smith. He grounded moral judgement in a moral sense, argued against Hobbes and Mandeville that benevolence is real, and wrote of an internal sense of beauty and of "the greatest happiness for the greatest numbers".'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Hutcheson

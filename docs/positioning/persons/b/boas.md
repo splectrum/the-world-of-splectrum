@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-09-30
 title: "Franz Boas (1858–1942)"
 description: "German-American anthropologist Franz Boas: against stage theories of social evolution, historical particularism, the case against scientific racism."
+summary: 'A German-born American anthropologist who trained the first generation of American anthropologists at Columbia. Known for his critique of the comparative method and stage theories, historical particularism, culture in the plural, the four fields, and his immigrant study against scientific racism.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Boas

@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-22
 title: "Benjamin Lee Whorf (1897–1941)"
 description: "Benjamin Lee Whorf, American linguist and fire-prevention engineer: linguistic relativity, Hopi time, Standard Average European, cryptotypes."
+summary: 'A fire-prevention engineer with a Hartford insurance company who studied linguistics with Sapir at Yale and worked on Aztec, Maya writing and Hopi. Known for the principle of linguistic relativity ("We dissect nature along lines laid down by our native languages"), his account of Hopi time, the terms Standard Average European and cryptotype, and *Language, Thought, and Reality* (1956).'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Whorf

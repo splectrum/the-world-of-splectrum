@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Jay Garfield (1955–)"
 description: "Jay Garfield, philosopher: a room empty of elephants, no hidden depth, contradictions at the limit of thought, and asking the old texts."
+summary: 'A philosopher of Buddhist and cross-cultural philosophy, whose 1995 translation of and commentary on Nāgārjuna''s *Mūlamadhyamakakārikā* reads Madhyamaka alongside Western philosophy. Known also for the dialetheist reading of Nāgārjuna with Graham Priest and for urging philosophy departments to teach non-Western traditions.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Garfield

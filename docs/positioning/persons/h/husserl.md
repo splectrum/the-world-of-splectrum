@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-05
 title: "Edmund Husserl (1859–1938)"
 description: "Husserl founded phenomenology: intentionality, the epoché, transcendental idealism, time-consciousness, the lived body, intersubjectivity, the lifeworld."
+summary: 'The founder of phenomenology. The *Logical Investigations* (1900–01) attacked psychologism and analysed intentionality; *Ideas I* (1913) brought the epoché and transcendental idealism. Known also for time-consciousness (retention and protention), the lived body, empathy and intersubjectivity, and the lifeworld of the *Crisis*.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Husserl

@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Thomas Schelling (1921–2016)"
 description: "Thomas Schelling, economist: meeting without a word, the burnt bridge, fear that feeds on fear, pennies and nickels, and his critics."
+summary: 'An American economist and game theorist. *The Strategy of Conflict* (1960) introduced focal points and influenced nuclear strategy and arms control; his segregation model, in "Dynamic models of segregation" (1971) and taken up in *Micromotives and Macrobehavior* (1978), showed strong segregation when each wants half its neighbours alike, and slight when each wants a third.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Schelling

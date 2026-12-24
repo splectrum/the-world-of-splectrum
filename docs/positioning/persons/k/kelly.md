@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "George Kelly (1905–1967)"
 description: "George Kelly, psychologist: explanations that were wrong and helped, everybody as a scientist, constructs with two ends, and asking the person."
+summary: 'An American clinical psychologist whose *The Psychology of Personal Constructs* (1955) cast the person as an anticipator, reading the world through bipolar constructs. Known for constructive alternativism, the Repertory Grid and fixed-role therapy.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Kelly

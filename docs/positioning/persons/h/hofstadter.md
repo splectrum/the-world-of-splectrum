@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-10-12
 title: "Richard Hofstadter (1916–1970)"
 description: "Richard Hofstadter, American historian, wrote on Social Darwinism in American thought, anti-intellectualism and the paranoid style in politics."
+summary: 'An American historian at Columbia. *Social Darwinism in American Thought* (1944) made "Social Darwinism" a standard term; *The American Political Tradition* (1948) set out the consensus interpretation; he also wrote on anti-intellectualism and "the paranoid style" in American politics.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Hofstadter

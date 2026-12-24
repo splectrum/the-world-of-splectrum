@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-22
 title: "Ludwik Fleck (1896–1961)"
 description: "Ludwik Fleck, Polish-Jewish microbiologist: thought collectives and thought styles, how a scientific fact arises, the book of 1935, what Kuhn said of it."
+summary: 'A Polish-Jewish microbiologist from Lwów who wrote on how scientific knowledge is made. Known for thought collectives and thought styles, the account of how a fact arises in his book of 1935, in English *Genesis and Development of a Scientific Fact*, his use of the word "incommensurable", and what Kuhn''s preface to *The Structure of Scientific Revolutions* says of the book.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Fleck

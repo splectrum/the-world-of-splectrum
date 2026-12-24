@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Jean-François Lyotard (1924–1998)"
 description: "Jean-François Lyotard, French philosopher of The Postmodern Condition: metanarratives, performativity, the differend, the figural and the sublime."
+summary: 'A philosopher whose *The Postmodern Condition* (1979) defined the postmodern as incredulity toward metanarratives, leaving a plurality of language games; *The Differend* (1983) named conflicts with no shared rule of judgment. He rejected consensus as the aim of discourse, against Habermas.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Lyotard

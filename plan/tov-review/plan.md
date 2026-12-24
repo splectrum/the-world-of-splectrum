@@ -1,0 +1,33 @@
+# Tone-of-voice review of the whole site
+
+Jules, 2026-12-24. Every section is reviewed for tone of voice and form only, one section at a time, and every page that fails is rebuilt where possible. Why: in the rebuild rounds of 2026-12-23 source checks took the place of the tone-of-voice review and the pages drifted from the template. Results and recommendations: `report.md` beside this file. Finished steps leave this file.
+
+**Now:** persons. The two model pages, Woese (scientist) and Saussure (thinker), are reworked and source-checked, uncommitted; the voice files and the reviewer agent are in line. The 160 rebuilt person pages are reviewed: 118 rewrite, 41 light (`report.md`, reports in `persons/`). Each reworked page opens with a summary of the contribution (at most 100 words, target 50), stored in the front matter and shown on the persons page too; all 378 entries have moved into the person files, and the summary shows on a page when it is reworked. Next step: the rework, in batches, the pages with broken pointers first.
+
+## Order
+
+1. **Persons** (377 files): first the 160 rebuilt on 2026-12-23, then the others. Two groups: thinkers (they argued) and scientists (they found).
+2. **Subjects** (277): standalone subjects, pages within a subject, technical pages, landing pages last. Model pages to be chosen per kind.
+3. **Rings** (about 32).
+4. **Seed** (12), then **Reality** (10).
+5. **Language, Vocabulary, Tools** (about 25).
+6. **Real life** (15). First its guidance: `tone-of-voice/real-life-section.md` is out of date.
+7. **Engineering** (57).
+8. **Blog** (78 posts): report only.
+
+## How a section goes
+
+1. Check that the guidance is current; settle what is not.
+2. Agree one model page per kind.
+3. Review by the reviewer agent, about eight pages each, voice and form only, compared with the model page and with the older version of the page (for the rebuilt pages, `git show 1f16c096:<path>`). Per page: keep, light or rewrite; the reasons with a quotation; ideas and terms lost. Verdicts go into the report.
+4. Compare with the findings of `submissions/site-review-2026-12-24.md` on the same pages; nothing is put to Jules twice.
+5. Before a page is reworked: read every passage that links to it, in full, and list what each expects to find; check the list again afterwards.
+6. Rework one page as a sample for Jules. Then the rest, always against the model page, never against the batch before. The checked facts, references and critics stay. Research notes: in `submissions/`, the removed ones in git at f8b77218.
+7. Second review by the reviewer agent; a source check, separately, of every statement that is new or came back from the older version.
+8. Commit on Jules's word.
+
+Persons and subjects: Claude reworks. Rings, seed, reality: wording that interprets goes to Jules one point at a time. Blog: Jules's voice, reported only.
+
+**Afterwards, a job of its own (Jules, 2026-12-24):** compact the person summaries, all together, from the limit of 100 words towards the target of 50.
+
+**Deploy:** the pages rebuilt on 2026-12-23 are on `main` and not live. No deploy from `main` before their rework is done, unless Jules decides otherwise.

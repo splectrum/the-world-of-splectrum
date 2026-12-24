@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Gregor Mendel (1822–1884)"
 description: "Gregor Mendel, monk and naturalist: the pea crosses, what vanishes and returns, the ratios, beans and hawkweeds, and the later debates."
+summary: 'An Augustinian friar and naturalist in Brno whose pea plant experiments (1856–63, published 1866) showed characters returning in fixed ratios. The laws of heredity named after him were drawn from them after 1900.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Mendel

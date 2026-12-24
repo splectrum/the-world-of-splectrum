@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-06-26
 title: "Jun Rao"
 description: "Jun Rao, distributed-systems engineer, is co-creator of Apache Kafka and, with Jay Kreps and Neha Narkhede, co-founder of the company Confluent."
+summary: 'A distributed-systems engineer, one of the three creators of Apache Kafka at LinkedIn and co-founder of Confluent, the company built around it.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Rao

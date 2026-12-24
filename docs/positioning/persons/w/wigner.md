@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-22
 title: "Eugene Wigner (1902–1995)"
 description: "Eugene Wigner, Hungarian-American physicist: symmetry in quantum mechanics, the unreasonable effectiveness of mathematics, Wigner's friend."
+summary: 'A Hungarian-American physicist at Princeton, among the first to bring group theory and symmetry principles into quantum mechanics (Nobel Prize 1963), who led the design of the Hanford reactors of the Manhattan Project. Known also for "The unreasonable effectiveness of mathematics in the natural sciences" (1960) and for the thought experiment called Wigner''s friend.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Wigner

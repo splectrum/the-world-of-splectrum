@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-06-13
 title: "Martin Buber (1878–1965)"
 description: "Martin Buber, Austrian-Israeli philosopher of dialogue, put relation first in I and Thou and set the I-Thou attitude apart from the I-It."
+summary: 'A Jewish philosopher of dialogue who taught at Frankfurt and Jerusalem. *I and Thou* (1923) set the I-Thou relation of meeting against the I-It of use and experience. Known also for the between, the eternal Thou, his readings of Hasidism, and binational Zionism.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Buber

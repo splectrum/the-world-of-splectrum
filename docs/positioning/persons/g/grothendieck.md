@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-05-28
 title: "Alexander Grothendieck (1928–2014)"
 description: "German-French mathematician who refounded algebraic geometry: schemes, topos theory, étale cohomology, his school, and the memoir Récoltes et Semailles."
+summary: 'A mathematician who refounded algebraic geometry on categorical language at the IHÉS (1958–70), with schemes, toposes and étale cohomology, and led the Grothendieck school. A Fields Medallist (1966), he broke with the scientific establishment and wrote *Récoltes et Semailles*.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Grothendieck

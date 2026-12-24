@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Ernst Zermelo (1871–1953)"
 description: "Ernst Zermelo, mathematician: why everything comes round again, the dice, choosing without a rule, what sets there are, and chess."
+summary: 'A mathematician who raised the recurrence objection to the mechanical explanation of the second law (1896), proved the well-ordering theorem with the axiom of choice (1904) and gave the first axiomatisation of set theory (1908), later refined into Zermelo-Fraenkel set theory.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Zermelo

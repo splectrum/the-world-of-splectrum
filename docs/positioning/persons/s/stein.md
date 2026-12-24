@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Edith Stein (1891–1942)"
 description: "Edith Stein's phenomenology of empathy: the experience of another's consciousness, a we that keeps the I, and empathy as the ground of a shared world."
+summary: 'A German phenomenologist, Husserl''s student and assistant, later a Carmelite nun murdered at Auschwitz and canonised in 1998. *On the Problem of Empathy* (1917) treats empathy as the experience of foreign consciousness; her later work turned to community and the state, and to Thomism.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Stein

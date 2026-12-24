@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Niles Eldredge (1943–)"
 description: "Niles Eldredge, palaeontologist: species that stay the same, the two hierarchies of life, the sloshing bucket, and whether made things evolve."
+summary: 'A paleontologist who with Stephen Jay Gould proposed punctuated equilibrium (1972): species stay stable for long periods and change at speciation, so that stasis in the fossil record is a finding, not a gap. He also developed hierarchy theory, with its genealogical and ecological hierarchies.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Eldredge

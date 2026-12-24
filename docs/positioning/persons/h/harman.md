@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-07-03
 title: "Gilbert Harman (1938–2021)"
 description: "Harman defended moral relativism as a semantic thesis and argued that moral facts explain nothing — two sharp challenges to moral objectivity."
+summary: 'An American philosopher at Princeton. Known for moral relativism as a semantic thesis ("Moral Relativism Defended"), the explanatory argument against moral facts in *The Nature of Morality*, naming inference to the best explanation, and the situationist challenge to character traits.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Harman

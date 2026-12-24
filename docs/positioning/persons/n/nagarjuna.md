@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Nāgārjuna (c. 150–c. 250 CE)"
 description: "Nāgārjuna, Buddhist philosopher: nothing is what it is by itself, empty is not nothing, two truths, no view, and how he has been read."
+summary: 'An Indian Buddhist philosopher of the second or early third century CE, founder of the Madhyamaka ("Middle Way") school. His *Mūlamadhyamakakārikā* argues that all things are empty (*śūnyatā*) of inherent self-nature because they arise through dependent origination; known also for the two truths.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Nāgārjuna

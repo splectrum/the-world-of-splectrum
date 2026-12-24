@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Noam Chomsky (1928–)"
 description: "Noam Chomsky, linguist: grammar as rules that generate, language as part of human nature, one operation, language models, and politics."
+summary: 'An American linguist, at MIT from 1955 and at Arizona from 2017. Known for generative grammar (*Syntactic Structures*, 1957), competence and performance, the poverty of the stimulus and universal grammar, the Minimalist Program and Merge, and the propaganda model of *Manufacturing Consent* (1988, with Edward Herman).'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Chomsky

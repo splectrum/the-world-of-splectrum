@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Hans Jonas (1903–1993)"
 description: "Hans Jonas, philosopher of The Phenomenon of Life: metabolism and needful freedom, inwardness, Gnosticism, and the imperative of responsibility."
+summary: 'A philosopher, a student of Heidegger, who brought phenomenology to biology in *The Phenomenon of Life* (1966): organic life as "the first form of freedom", and inwardness, in degrees, in all living things. *The Imperative of Responsibility* (1979) set out an ethics of responsibility for future life.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Jonas

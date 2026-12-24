@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "C.S. Holling (1930–2019)"
 description: "C. S. Holling, ecologist: resilience is not stability, success that weakens, learning by doing, and the four seasons of a forest."
+summary: 'An ecologist who distinguished resilience from stability ("Resilience and Stability of Ecological Systems", 1973), a pair later named engineering and ecological resilience. Known for the adaptive cycle, panarchy (with Lance Gunderson), and resilience in social-ecological systems; he founded the Resilience Alliance.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Holling

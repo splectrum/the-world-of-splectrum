@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-05-28
 title: "Karl Ernst von Baer (1792–1876)"
 description: "Karl Ernst von Baer, embryologist: von Baer's laws of embryology, the discovery of the mammalian ovum, and shared development as evidence of descent."
+summary: 'An embryologist who discovered the mammalian ovum (1827) and formulated the laws of embryology: development runs from the general to the special. He read the shared early stages as a common type; Darwin read them as evidence of common descent.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Von Baer

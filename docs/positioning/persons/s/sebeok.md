@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Thomas A. Sebeok (1920–2001)"
 description: "Thomas Sebeok, semiotician: a fish that lies, signs in a cell, language for thinking first, the clever horse, and a warning for ten thousand years."
+summary: 'A Hungarian-born American linguist and semiotician at Indiana University, founding editor of *Semiotica*. He coined zoosemiotics, helped to found biosemiotics, revived Uexküll and anchored the field in Peirce rather than Saussure; known also for modeling systems theory and the "atomic priesthood".'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Sebeok

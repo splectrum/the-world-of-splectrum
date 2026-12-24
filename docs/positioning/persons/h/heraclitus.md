@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Heraclitus (c. 535–c. 475 BCE)"
 description: "Heraclitus of Ephesus: the river that stays by changing, the bow and the lyre, the logos, fire with its measures, and his readers."
+summary: 'A Pre-Socratic philosopher from Ephesus, called "the Obscure" even in antiquity, whose thought survives in over a hundred fragments. Known for flux and constancy (the river fragment), the unity of opposites, the *logos*, and fire.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Heraclitus

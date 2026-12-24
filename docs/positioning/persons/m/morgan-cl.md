@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-09-30
 title: "Conwy Lloyd Morgan (1852–1936)"
 description: "British comparative psychologist: Morgan's canon, animal learning, organic selection, and Emergent Evolution as the appearance of genuinely new qualities."
+summary: 'A comparative psychologist and philosopher at Bristol who helped make comparative psychology an experimental science. Known for Morgan''s canon, experiments on instinct and habit, organic selection, and *Emergent Evolution* (1923), with its resultants and emergents.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Morgan (C. L.)

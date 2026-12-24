@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-19
 title: "Yiannis Vlassopoulos"
 description: "Yiannis Vlassopoulos: noncommutative geometry with Kontsevich, tensor-network language models, text as an enriched category, tropical geometry of texts."
+summary: 'A mathematician who has worked both in noncommutative geometry, with Maxim Kontsevich at the IHÉS, and, since 2015, on the mathematics of language models. Known for tensor-network models of language (2017), text as a category enriched over probabilities with Tai-Danae Bradley (2020) and with Bradley and John Terilla (2021), and the tropical geometry of text extensions with Stéphane Gaubert (2024).'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Vlassopoulos

@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-05
 title: "Charles Sanders Peirce (1839–1914)"
 description: "Charles Sanders Peirce: pragmatism and pragmaticism, the triadic sign, abduction, fallibilism, truth as the end of inquiry, chance and habit."
+summary: 'A philosopher and logician, the founder of pragmatism (later "pragmaticism") and, independently of Saussure, of modern semiotics, with its triadic sign. Known also for abduction, fallibilism, truth as the opinion a community of inquirers is fated to reach, and the cosmology of tychism and synechism.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Peirce

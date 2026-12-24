@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Werner Heisenberg (1901–1976)"
 description: "Werner Heisenberg, physicist: a mechanics of what can be observed, the uncertainty relation, and possibilities that become real."
+summary: 'A German physicist known for matrix mechanics (1925) and the uncertainty principle (1927), and for the Copenhagen interpretation of quantum mechanics. He received the Nobel Prize in Physics (1932) and during the Second World War led the German nuclear project.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Heisenberg

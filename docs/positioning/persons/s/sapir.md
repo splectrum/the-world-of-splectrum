@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-22
 title: "Edward Sapir (1884–1939)"
 description: "Edward Sapir, American linguist and anthropologist: Language (1921), drift, the phoneme, the languages of North America, distinct worlds, culture."
+summary: 'A German-born American linguist and anthropologist, trained by Boas, who described and classified the Indigenous languages of North America. Known for *Language* (1921), linguistic drift, the phoneme as a unit speakers feel, his 1929 passage on languages as "distinct worlds", which the Sapir–Whorf hypothesis was later named for, and the place of the individual in culture.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Sapir

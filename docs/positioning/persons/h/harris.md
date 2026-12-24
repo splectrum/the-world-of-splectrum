@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-22
 title: "Zellig Harris (1909–1992)"
 description: "Zellig Harris, American linguist: the distributional method, the distributional hypothesis, transformations, sublanguages, language and information."
+summary: 'An American structural linguist at the University of Pennsylvania, Chomsky''s teacher. Known for the distributional method and the paper "Distributional structure" (1954), to which the distributional hypothesis behind word embeddings is usually traced, and for transformations, sublanguages and a mathematical theory of language and information.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Harris

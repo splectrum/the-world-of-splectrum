@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-22
 title: "Henri Tajfel (1919–1982)"
 description: "Henri Tajfel, social psychologist: categorisation and prejudice, the minimal group experiments, social identity theory with John Turner, and the critics."
+summary: 'A Polish-born social psychologist who worked in Britain, at Oxford and Bristol. Known for the minimal group experiments (1970–71), in which schoolboys favoured their own group on the basis of an arbitrary classification, for social identity theory, developed with John Turner, and for a cognitive account of prejudice.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Tajfel

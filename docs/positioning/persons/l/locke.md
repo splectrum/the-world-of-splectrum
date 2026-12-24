@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "John Locke (1632–1704)"
 description: "John Locke, philosopher: the mind as white paper, ideas and words, the same person over time, government by consent, property and toleration."
+summary: 'An empiricist philosopher. The *Essay Concerning Human Understanding* (1689) argued that all knowledge comes from experience: no innate ideas, the mind at first like white paper, primary and secondary qualities. The *Two Treatises of Government* grounded government in consent and natural rights.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Locke

@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Śaṅkara (c. 700–750 CE)"
 description: "Śaṅkara, philosopher of Advaita Vedānta: the clay and the pots, mistaking oneself, the tenth man, what is left when all is denied."
+summary: 'An Indian philosopher of Advaita Vedānta, known for his commentary on the *Brahma Sūtras*. He taught that only Brahman is ultimately real, that the self is not different from it, and that one becomes free by knowing this, not by deeds.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Śaṅkara

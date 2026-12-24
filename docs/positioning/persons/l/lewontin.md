@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Richard Lewontin (1929–2021)"
 description: "Richard Lewontin, geneticist: what selection needs, spandrels, organism and environment, why causes cannot be shared out, and human variety."
+summary: 'An evolutionary biologist and population geneticist. Known for the three conditions of natural selection (1970), the Spandrels critique of adaptationism with Gould (1979), the organism-environment dialectic with Richard Levins, the finding that most human genetic variety lies within populations, and the critique of biological determinism.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Lewontin

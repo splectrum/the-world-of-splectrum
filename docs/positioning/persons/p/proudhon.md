@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Pierre-Joseph Proudhon (1809–1865)"
 description: "Pierre-Joseph Proudhon, anarchist and thinker on property: property and possession, collective force, mutual exchange, and federation."
+summary: 'A French social theorist, the first person known to have called himself an anarchist. *What is Property?* (1840) answered "property is theft", and set against property the possession of what one uses; he set out mutualism in the economy and federalism in politics.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Proudhon

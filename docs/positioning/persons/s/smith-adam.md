@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Adam Smith (1723–1790)"
 description: "Adam Smith, philosopher and economist: in another's place, the impartial spectator, China and the little finger, pins, and the invisible hand."
+summary: 'A Scottish philosopher and political economist. *The Theory of Moral Sentiments* (1759) grounded ethics in sympathy and the impartial spectator; *The Wealth of Nations* (1776) traced national wealth to the division of labour, capital and free markets. The invisible hand appears in both.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Smith (Adam)

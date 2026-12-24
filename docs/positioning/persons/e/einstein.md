@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Albert Einstein (1879–1955)"
 description: "Albert Einstein, physicist: the papers of 1905, gravitation and the universe, his case against quantum theory, and what he held about concepts."
+summary: 'The physicist of special (1905) and general relativity (1915), which recast gravity as the curvature of spacetime. In 1905 he also wrote on light quanta (the photoelectric effect), Brownian motion and E = mc²; the EPR paper (1935) argued that quantum mechanics is incomplete.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Einstein

@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Søren Kierkegaard (1813–1855)"
 description: "Søren Kierkegaard, Danish philosopher: the pseudonyms, ways of existing, the leap, subjectivity as truth, anxiety and despair, and his critics."
+summary: 'A philosopher of Copenhagen who set the individual against the philosophical system, Hegel''s included. Known for the three stages of existence (aesthetic, ethical, religious), the leap, subjectivity as truth, indirect communication through pseudonyms, and his analysis of anxiety and despair.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Kierkegaard

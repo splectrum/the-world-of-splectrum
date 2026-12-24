@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Friedrich Nietzsche (1844–1900)"
 description: "Friedrich Nietzsche, philosopher: how concepts come about, the death of God, where good and evil come from, many eyes, and no second world."
+summary: 'A philosopher, first a professor of classical philology at Basel, known for *The Birth of Tragedy*, the death of God, the will to power, eternal recurrence and the *Übermensch*, perspectivism, and the genealogy of morality.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Nietzsche

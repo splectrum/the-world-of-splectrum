@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-22
 title: "Robert Rosen (1934–1998)"
 description: "Robert Rosen, theoretical biologist: relational biology, (M,R)-systems, closure to efficient causation in Life Itself, anticipatory systems; the critics."
+summary: 'An American theoretical biologist, a pupil of Nicolas Rashevsky, who taught at Buffalo and Dalhousie. Known for relational biology, (M,R)-systems, the definition of an organism as closed to efficient causation in *Life Itself* (1991), the disputed claim that such systems have no computable models, and anticipatory systems.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Rosen (Robert)

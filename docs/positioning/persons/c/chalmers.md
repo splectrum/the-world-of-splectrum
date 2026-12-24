@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "David Chalmers (1966–)"
 description: "David Chalmers, Australian philosopher: the hard problem of consciousness, zombies, experience as basic, strong emergence, and his critics."
+summary: 'An Australian philosopher of mind at NYU. Known for the hard problem of consciousness, named in "Facing Up to the Problem of Consciousness" (1995), the zombie conceivability argument and naturalistic dualism of *The Conscious Mind* (1996), the extended mind (with Andy Clark), strong and weak emergence, and the meta-problem.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Chalmers
@@ -55,7 +56,7 @@ The reason underneath is about what physics tells us. "From truths about structu
 
 ## Beyond the skull
 
-With [Andy Clark](/positioning/persons/c/clark/) he argued in ["The extended mind"](#clark-1998) (1998) that a notebook one always relies on can be part of one's memory; the argument is told on Clark's page. [*Reality+*](#chalmers-2022) (2022) holds that "virtual reality is genuine reality", and that we cannot know that we are not living in a simulation. Of the large language models of 2023 he wrote that it is "somewhat unlikely" that they are conscious, and that the possibility should be taken seriously for those that come after them ([2023](#chalmers-2023)).
+With [Andy Clark](/positioning/persons/c/clark-a/) he argued in ["The extended mind"](#clark-1998) (1998) that a notebook one always relies on can be part of one's memory; the argument is told on Clark's page. [*Reality+*](#chalmers-2022) (2022) holds that "virtual reality is genuine reality", and that we cannot know that we are not living in a simulation. Of the large language models of 2023 he wrote that it is "somewhat unlikely" that they are conscious, and that the possibility should be taken seriously for those that come after them ([2023](#chalmers-2023)).
 
 ---
 

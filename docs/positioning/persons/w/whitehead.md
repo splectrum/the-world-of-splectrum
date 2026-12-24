@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-11-25
 title: "Alfred North Whitehead (1861–1947)"
 description: "Whitehead built reality from events, not substances — every actual entity constituted by its relations, creativity the universal of universals."
+summary: 'A mathematician and philosopher, co-author with Russell of *Principia Mathematica*, who later built a speculative metaphysics, the philosophy of organism of *Process and Reality*. Known for actual occasions, prehension, creativity, the bifurcation of nature and the fallacy of misplaced concreteness.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Whitehead

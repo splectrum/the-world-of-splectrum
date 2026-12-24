@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-07-03
 title: "Ezequiel Di Paolo (1970–)"
 description: "Ezequiel Di Paolo's enactive approach to mind and life: adaptivity added to autopoiesis, and participatory sense-making, developed with Hanne De Jaegher."
+summary: 'An Argentine cognitive scientist and philosopher, one of the leading developers of the enactive approach to mind and life. Known for adding adaptivity to autopoiesis, for participatory sense-making (with Hanne De Jaegher), and for the linguistic body of *Linguistic Bodies* (2018).'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Di Paolo

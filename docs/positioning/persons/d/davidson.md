@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-22
 title: "Donald Davidson (1917–2003)"
 description: "Donald Davidson, American philosopher: truth and meaning, radical interpretation and charity, conceptual schemes, anomalous monism, reasons as causes."
+summary: 'An American philosopher of language, mind and action. Known for a theory of meaning built on Tarski''s theory of truth, radical interpretation and the principle of charity, the argument against conceptual schemes, anomalous monism, reasons as causes, and triangulation.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Davidson

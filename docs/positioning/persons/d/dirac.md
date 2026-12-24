@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Paul Dirac (1902–1984)"
 description: "British theoretical physicist: the Dirac equation, the prediction of antimatter, Fermi-Dirac statistics, and the mathematics of quantum mechanics."
+summary: 'A physicist whose equation for the electron (1928), the Dirac equation, was a quantum theory of the electron consistent with special relativity, and predicted antimatter. Known also for bra-ket notation, Fermi-Dirac statistics, the founding paper of quantum field theory and *The Principles of Quantum Mechanics* (1930).'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Dirac

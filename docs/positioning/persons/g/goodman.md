@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Nelson Goodman (1906–1998)"
 description: "Nelson Goodman, American philosopher: the new riddle of induction, symbols and notation in the arts, worldmaking, irrealism, and his critics."
+summary: 'A Harvard philosopher who argued that there is no one true description of the world but many versions, each made through a symbol system. Known for *Ways of Worldmaking*, rightness over truth, irrealism, the new riddle of induction ("grue"), and *Languages of Art*.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Goodman

@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-22
 title: "Bhartṛhari (c. 5th century CE)"
 description: "Bhartṛhari, Indian grammarian and philosopher of language: the Vākyapadīya, the word-principle, the sentence as the unit of meaning, and sphoṭa."
+summary: 'An Indian grammarian and philosopher of language, author of the *Vākyapadīya*. Known for the word-principle (*śabdatattva*; later *śabdabrahman*), language as the ultimate principle of reality, of which words and things alike are transformations, for the view that no cognition is free of language, for the sentence as the indivisible unit of meaning grasped in a flash (*pratibhā*), and for *sphoṭa*.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Bhartṛhari

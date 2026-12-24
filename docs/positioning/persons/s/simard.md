@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-16
 title: "Suzanne Simard (1960–)"
 description: "Suzanne Simard, Canadian forest ecologist, studies the mycorrhizal fungal networks between trees, popularly the 'wood wide web'."
+summary: 'A Canadian forest ecologist who reported that trees are linked by mycorrhizal fungal networks, popularly the "wood wide web", through which carbon moves between them, with "mother trees" as hubs; the mother-tree claims are contested. *Finding the Mother Tree* (2021) is her memoir.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Simard

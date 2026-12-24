@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Lee Cronin (1973–)"
 description: "Leroy Cronin, chemist: recipes for a machine, four texts of sixty letters, a test for life that does not ask what life is, and his critics."
+summary: 'A British chemist, appointed to the Regius Chair of Chemistry at Glasgow. Known for polyoxometalate chemistry, the Chemputer and digitised chemistry, the company Chemify, and assembly theory, developed with Sara Walker, which measures molecular complexity through the assembly index.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Cronin

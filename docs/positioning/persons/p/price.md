@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-05-28
 title: "George Price (1922–1975)"
 description: "American-British theoretical biologist: the Price equation and the covariance form of natural selection, and evolutionary game theory with Maynard Smith."
+summary: 'A chemist turned theoretical biologist who, in a few years at University College London, derived the Price equation, the covariance formulation of selection behind multilevel selection theory, and with John Maynard Smith introduced the evolutionarily stable strategy, the foundation of evolutionary game theory.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Price

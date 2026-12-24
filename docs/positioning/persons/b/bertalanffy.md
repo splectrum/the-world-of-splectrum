@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Ludwig von Bertalanffy (1901–1972)"
 description: "Ludwig von Bertalanffy, biologist: half a sea urchin, living things as open systems, laws for systems of every kind, and his critics."
+summary: 'An Austrian biologist who proposed general system theory: principles shared by systems across biology, physics and society. Known for organismic biology, open systems, steady state and equifinality, and *General System Theory* (1968).'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Bertalanffy

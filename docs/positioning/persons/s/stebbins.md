@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-05-27
 title: "G. Ledyard Stebbins (1906–2000)"
 description: "G. Ledyard Stebbins, botanist of the Modern Synthesis: Variation and Evolution in Plants, polyploidy, hybridisation and the evolution of plant species."
+summary: 'A botanist and geneticist at Berkeley and Davis whose *Variation and Evolution in Plants* (1950) brought botany into the Modern Synthesis, with polyploidy, hybridisation and apomixis as the plant-specific complications. He later wrote *The Basis of Progressive Evolution* (1969).'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Stebbins

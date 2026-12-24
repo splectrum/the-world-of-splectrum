@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-05-15
 title: "Baruch Spinoza (1632–1677)"
 description: "Spinoza dissolved the distinction between God and nature — one substance, determination through negation, conatus as the striving to persist in being."
+summary: 'A rationalist philosopher from Amsterdam''s Portuguese-Jewish community, excommunicated in 1656. His *Ethics* sets out one substance, God or Nature, its modes and the conatus; the *Theological-Political Treatise* (1670) defends freedom of thought and democratic government. Hegel took up his remark that determination is negation.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Spinoza

@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-06-26
 title: "Neha Narkhede"
 description: "Neha Narkhede, American software engineer, is co-creator of Apache Kafka and co-founder and former chief technology officer of the company Confluent."
+summary: 'An American software engineer, one of the three creators of Apache Kafka at LinkedIn and co-founder and former CTO of Confluent, the company built around it. She later co-founded Oscilar, a risk- and fraud-detection platform.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Narkhede

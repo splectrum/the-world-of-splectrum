@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Bernard Baars (1946–)"
 description: "Bernard Baars, psychologist: comparing the conscious with the unconscious, the blackboard for all, the theatre, and what broadcasting does."
+summary: 'A Dutch-American cognitive scientist, the author of Global Workspace Theory: unconscious specialist processes compete for a limited workspace, and what wins is broadcast across the brain. Known for the theatre metaphor of consciousness and *A Cognitive Theory of Consciousness* (1988).'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Baars

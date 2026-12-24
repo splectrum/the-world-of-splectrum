@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-09-15
 title: "David Wolpert"
 description: "David Wolpert, physicist and computer scientist: the No Free Lunch theorems, the stochastic thermodynamics of computation, physical limits on inference."
+summary: 'A physicist and computer scientist known for the No Free Lunch theorems of machine learning and optimisation, and for stacked generalization. His later work is on the stochastic thermodynamics of computation and the physical limits of inference.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Wolpert

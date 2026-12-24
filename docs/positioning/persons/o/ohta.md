@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Tomoko Ohta (1933–)"
 description: "Tomoko Ohta, geneticist: slightly harmful changes, why population size decides, the puzzle of generation time, and why harm does not pile up."
+summary: 'A Japanese population geneticist, long Kimura''s colleague at the National Institute of Genetics, who developed the nearly neutral theory of molecular evolution (1973): slightly deleterious mutations whose fate depends on the interaction of drift and weak selection, and so on population size.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Ohta

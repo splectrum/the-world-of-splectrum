@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Niklas Luhmann (1927–1998)"
 description: "Niklas Luhmann, German sociologist: society as communication, functional differentiation, autopoiesis in social systems, and the dispute with Habermas."
+summary: 'A sociologist at Bielefeld whose systems theory describes society as made of communications, not people. Modern society, on his account, differentiates into operationally closed, autopoietic subsystems (law, economy, science, politics), each with its own code; *Theory of Society* (1997) is the full statement.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Luhmann

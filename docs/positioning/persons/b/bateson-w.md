@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "William Bateson (1861–1926)"
 description: "William Bateson, biologist: gaps in variation, parts and patterns, Mendel's champion, the word genetics, and his doubts about chromosomes."
+summary: 'An English biologist who coined the word "genetics" and was Mendel''s principal English advocate after 1900. Known for his work on discontinuous variation and for the Mendelian-biometrician debate against Pearson and Weldon.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Bateson (William)

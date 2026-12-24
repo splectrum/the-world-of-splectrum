@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-05-28
 title: "John Tooby (1952–2023)"
 description: "John Tooby, founder of evolutionary psychology: the adapted mind, the environment of evolutionary adaptedness, the Standard Social Science Model critique."
+summary: 'An evolutionary anthropologist and biologist who, with Leda Cosmides, gave evolutionary psychology its theoretical architecture: the environment of evolutionary adaptedness (Bowlby''s phrase), the critique of the Standard Social Science Model in *The Adapted Mind* (1992), and massive modularity.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Tooby

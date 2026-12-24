@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-07-03
 title: "Simon Blackburn (1944–)"
 description: "Blackburn's quasi-realism starts from attitudes, not facts, and earns back the right to talk of moral truth from inside the practice."
+summary: 'A British moral philosopher of quasi-realism: starting from projectivism and expressivism, moral talk earns back truth and knowledge without a realm of moral facts behind it. Known for his answer to the Frege–Geach problem, minimalism about truth, and popular books such as *Think* (1999).'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Blackburn

@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Stuart Kauffman (1939–)"
 description: "Stuart Kauffman, biologist: lamps that settle by themselves, buttons and threads, what the next step makes possible, and his critics."
+summary: 'A theoretical biologist and complex-systems researcher who argues that self-organisation, "order for free", accounts for some of the order in living things and works together with natural selection. Known for random Boolean networks of gene regulation, autocatalytic sets and the origin of life, NK fitness landscapes and the adjacent possible.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Kauffman

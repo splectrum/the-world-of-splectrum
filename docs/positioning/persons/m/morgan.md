@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Thomas Hunt Morgan (1866–1945)"
 description: "Thomas Hunt Morgan, zoologist: the white-eyed fly, genes on chromosomes, the first gene map, what a gene is, and the open question of growth."
+summary: 'An American geneticist whose fly room at Columbia tied Mendel''s factors to the chromosomes with *Drosophila*: sex-linked inheritance, linkage, crossing over and chromosome mapping. He received the 1933 Nobel Prize, the first awarded for genetics.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Morgan

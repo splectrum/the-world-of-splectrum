@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-05-26
 title: "G. Evelyn Hutchinson (1903–1991)"
 description: "British-American ecologist and limnologist: the niche concept, 'why are there so many kinds of animals?', biogeochemistry, and theoretical ecology."
+summary: 'A limnologist and ecologist at Yale. He formalised the ecological niche as an *n*-dimensional hypervolume (1957), asked "Why are there so many kinds of animals?" in "Homage to Santa Rosalia" (1959), wrote the *Treatise on Limnology*, and trained or influenced MacArthur and many other ecologists.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Hutchinson

@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Claude Lévi-Strauss (1908–2009)"
 description: "Claude Lévi-Strauss, anthropologist: how the puzzle was cut, marriage as a gift, a myth read like a score, and thinking with what there is."
+summary: 'An anthropologist who brought the structural phonology of Trubetzkoy and Jakobson into anthropology. Known for structural anthropology, binary oppositions, *The Elementary Structures of Kinship* (1949), the four volumes of *Mythologiques* and the science of the concrete of *The Savage Mind*.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Lévi-Strauss

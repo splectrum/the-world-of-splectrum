@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-22
 title: "Richard Rorty (1931–2007)"
 description: "Richard Rorty: the mirror of nature, philosophy and Philosophy, truth without a theory, the liberal ironist, solidarity, and a contested pragmatism."
+summary: 'An American pragmatist philosopher. *Philosophy and the Mirror of Nature* (1979) attacked the idea of knowledge as accurate representation; *Contingency, Irony, and Solidarity* (1989) set out the contingency of language, the liberal ironist, and the split between private self-creation and public solidarity.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Rorty

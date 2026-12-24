@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-05-28
 title: "Elisabeth Vrba (1942–2025)"
 description: "Elisabeth Vrba, palaeontologist: the turnover pulse hypothesis, the effect hypothesis, exaptation with Gould, and African mammalian macroevolution."
+summary: 'A paleontologist of African mammals, chiefly the bovids, whose turnover pulse hypothesis (1985) tied bursts of speciation and extinction to climate change and, as habitat theory, to human origins. She also set out the effect hypothesis and, with Stephen Jay Gould, exaptation.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Vrba

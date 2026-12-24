@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Aristotle (384–322 BCE)"
 description: "Aristotle: four ways of asking why, what a thing can become, the soul of a living body, what follows from what, living well, and poetry."
+summary: 'The Greek philosopher who studied with Plato and founded the Lyceum. Known for the four causes, form and matter, the possible and the actual, the soul as form of the body, the syllogism, the virtue ethics of the *Nicomachean Ethics*, and the *Poetics*.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Aristotle

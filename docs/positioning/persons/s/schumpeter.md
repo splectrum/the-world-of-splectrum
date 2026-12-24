@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Joseph Schumpeter (1883–1950)"
 description: "Joseph Schumpeter, economist: creative destruction, the one who gets it done, what one understands only afterwards, and what voting is for."
+summary: 'An Austrian-American economist, later at Harvard. *Capitalism, Socialism and Democracy* (1942) saw creative destruction by innovating entrepreneurs as the engine of capitalism and held that it would be undone by its own success, and described democracy as a competition for votes; *Business Cycles* (1939) traced cycles and long waves to innovation.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Schumpeter

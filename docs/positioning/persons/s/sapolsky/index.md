@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Robert Sapolsky (1957–)"
 description: "Robert Sapolsky, biologist: going back from the act, stress without a lion, a gentler troop of baboons, and why he finds no free will."
+summary: 'A Stanford neuroendocrinologist and primatologist who studied stress and social rank in wild baboons. Known for *Why Zebras Don''t Get Ulcers* (1994) on stress, *Behave* (2017), which explains behaviour across every layer from genes to culture, and *Determined* (2023), against free will.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Sapolsky

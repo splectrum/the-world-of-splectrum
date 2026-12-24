@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-10-27
 title: "Thomas Aquinas (1225–1274)"
 description: "Thomas Aquinas, Italian Dominican friar, joined Aristotle's philosophy to Christian theology in the Summa Theologiae, with the five ways and natural law."
+summary: 'An Italian Dominican friar, theologian and philosopher who joined Aristotle''s philosophy to Christian theology. Known for the *Summa Theologiae* and its five ways, faith and reason as complementary, and natural law, and for the Thomistic tradition named after him.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Aquinas

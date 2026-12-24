@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "David Albert (1954–)"
 description: "David Albert, American philosopher of physics, works on the Past Hypothesis, the foundations of statistical mechanics and the quantum measurement problem."
+summary: 'An American philosopher of physics at Columbia who works on why time has a direction and on the quantum measurement problem. Known for the Past Hypothesis in *Time and Chance* (2000), the foundations of statistical mechanics, the mentaculus (with Barry Loewer), and his defence of the GRW collapse theory.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Albert

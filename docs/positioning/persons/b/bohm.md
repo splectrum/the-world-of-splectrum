@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "David Bohm (1917–1992)"
 description: "David Bohm, physicist: a wave that leads the particle, the drop of ink and the implicate order, dialogue in a circle, and his critics."
+summary: 'An American-born physicist whose 1952 hidden-variable theory, Bohmian mechanics or the de Broglie–Bohm pilot-wave theory, gives a deterministic, non-local account of quantum mechanics. Known also for the implicate order and dialogue.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Bohm

@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Hermann Cohen (1842–1918)"
 description: "Hermann Cohen, philosopher: Kant as a theory of science, the infinitely small, thinking to which nothing is given, socialism, and religion."
+summary: 'A German philosopher, founder of the Marburg school of neo-Kantianism. Known for reading Kant as a theory of science, for the *Logic of Pure Cognition* (1902), in which thought generates its objects, for ethical socialism, and for the ethical monotheism of *Religion of Reason Out of the Sources of Judaism*.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Cohen

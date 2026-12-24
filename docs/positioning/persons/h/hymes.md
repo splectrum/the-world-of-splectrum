@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-22
 title: "Dell Hymes (1927–2009)"
 description: "Dell Hymes, American linguistic anthropologist: the ethnography of communication, communicative competence, the SPEAKING grid, ethnopoetics."
+summary: 'An American linguistic anthropologist and folklorist, at Berkeley, Pennsylvania and Virginia. Known for the ethnography of speaking, later of communication, for communicative competence as an answer to Chomsky''s linguistic competence, the SPEAKING grid for describing speech events, ethnopoetics in Native American narrative, and the journal *Language in Society*, which he founded.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Hymes

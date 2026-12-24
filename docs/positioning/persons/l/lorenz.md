@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Edward Lorenz (1917–2008)"
 description: "Edward Lorenz, meteorologist: the rounded numbers, three equations, what the butterfly was meant to say, and a limit to forecasting."
+summary: 'A mathematician and meteorologist at MIT whose 1963 paper "Deterministic Nonperiodic Flow" showed sensitive dependence on initial conditions in a simple model of atmospheric convection: deterministic chaos. Known also for the Lorenz attractor and the butterfly effect.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Lorenz

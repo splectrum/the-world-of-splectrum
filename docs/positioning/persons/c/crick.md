@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Francis Crick (1916–2004)"
 description: "Francis Crick, biologist: the double helix, the central dogma, adaptors, the code read by threes, the frozen accident, and consciousness."
+summary: 'A British molecular biologist who with James Watson determined the double-helix structure of DNA (1953). Known also for the central dogma, the sequence and adaptor hypotheses, the triplet code and wobble hypothesis, the frozen-accident hypothesis, and the search for the neural correlates of consciousness in *The Astonishing Hypothesis* (1994).'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Crick

@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-22
 title: "Peter Naur (1928–2016)"
 description: "Peter Naur, Danish computer scientist: editor of the ALGOL 60 report, Backus–Naur form, general snapshots, datalogi, and programming as theory building."
+summary: 'A Danish computer scientist, first an astronomer, professor of *datalogi* at Copenhagen. Known as editor of the report on ALGOL 60 (1960), whose syntax notation became known as Backus–Naur form, for general snapshots, an early technique for proving programs correct, and for "Programming as theory building" (1985), which holds that what programmers build is first of all a theory, with primacy over the program text.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Naur

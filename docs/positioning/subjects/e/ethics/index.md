@@ -40,7 +40,7 @@ The psychologist Lawrence Kohlberg had put those highest who judge by rights tha
 
 That something is against the law is often a reason not to do it. But when I protest against that very law, it is a reason to do it. So nothing counts in the same way everywhere, says [Jonathan Dancy](#dancy-2004) (2004).
 
-In the 1980s several went further. A theory of morality is of no use, or even does harm ([Stanley Clarke](#clarke-1987) describes this, 1987). [Bernard Williams](/positioning/persons/w/williams/) ([1985](#williams-1985)) finds that morality, as we have it, knows nothing but obligation, and leaves out most of what counts in a life. For [Iris Murdoch](/positioning/persons/m/murdoch/) it begins before one decides anything. A woman thinks her daughter-in-law is common. Then she looks again, and more justly. Nothing has happened outside, and yet she has done something.
+In the 1980s several went further. A theory of morality is of no use, or even does harm ([Stanley Clarke](#clarke-1987) describes this, 1987). [Bernard Williams](/positioning/persons/w/williams-b/) ([1985](#williams-1985)) finds that morality, as we have it, knows nothing but obligation, and leaves out most of what counts in a life. For [Iris Murdoch](/positioning/persons/m/murdoch/) it begins before one decides anything. A woman thinks her daughter-in-law is common. Then she looks again, and more justly. Nothing has happened outside, and yet she has done something.
 
 ---
 

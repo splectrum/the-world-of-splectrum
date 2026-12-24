@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "William E. Connolly (1938–2026)"
 description: "William Connolly, political theorist: who we are through others, respect for an opponent, when something new comes, and sticks in a stream."
+summary: 'A political theorist who taught at Johns Hopkins. Known for agonistic respect between opponents, for separating pluralism from pluralization, for his criticism of secularism, and for resonance machines; earlier for *The Terms of Political Discourse* (1974).'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Connolly

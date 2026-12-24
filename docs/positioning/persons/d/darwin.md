@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Charles Darwin (1809–1882)"
 description: "Charles Darwin, naturalist: natural selection, descent with modification, sexual selection, the descent of man, expression, and his critics."
+summary: 'The naturalist who proposed natural selection as the mechanism of evolution. After the *Beagle* voyage and decades of gathering evidence, he published *On the Origin of Species* (1859), then *The Descent of Man*, on human origins and sexual selection, and *The Expression of the Emotions*.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Darwin

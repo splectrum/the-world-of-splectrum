@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-22
 title: "James Hutton (1726–1797)"
 description: "James Hutton, Scottish geologist: the Theory of the Earth, the cycle of erosion and uplift, Siccar Point, 'no vestige of a beginning'; his critics."
+summary: 'An Edinburgh natural philosopher, physician by training and farmer. Known for the "Theory of the Earth" (1788), in which land is worn down, laid on the sea floor and raised again by heat in a cycle with "no vestige of a beginning, no prospect of an end", for the unconformity at Siccar Point, and for the igneous origin of granite; often called the founder of modern geology.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Hutton

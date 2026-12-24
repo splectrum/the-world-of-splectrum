@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "David Hilbert (1862–1943)"
 description: "David Hilbert, German mathematician: the axiomatic method, the 23 problems, Hilbert's program and formalism, the disputes with Frege and Brouwer."
+summary: 'A German mathematician at Göttingen. Known for the axiomatic method of *Foundations of Geometry* (1899), the twenty-three problems of 1900, Hilbert''s program for a finitary consistency proof of mathematics and the position called formalism, the disputes with Frege and Brouwer, the decision problem (*Entscheidungsproblem*), and Hilbert space.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Hilbert

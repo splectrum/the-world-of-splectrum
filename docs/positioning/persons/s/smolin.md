@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-10-27
 title: "Lee Smolin (1955–)"
 description: "Lee Smolin, American-Canadian theoretical physicist, works on loop quantum gravity, cosmological natural selection and the reality of time."
+summary: 'An American-Canadian theoretical physicist at the Perimeter Institute, a co-developer of loop quantum gravity. He proposed cosmological natural selection in *The Life of the Cosmos* (1997), argued for the reality of time in *Time Reborn* (2013), and criticised string theory in *The Trouble with Physics* (2006).'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Smolin

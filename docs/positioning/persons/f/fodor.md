@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Jerry Fodor (1935–2017)"
 description: "Jerry Fodor, American philosopher of mind: the language of thought, innate concepts, the modularity of mind, and his case against natural selection."
+summary: 'A philosopher of mind and cognitive scientist, a leading proponent of the computational theory of mind. Known for the language of thought hypothesis, *The Modularity of Mind* (1983), and his later attacks on massive modularity and adaptationism, as in *What Darwin Got Wrong*.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Fodor

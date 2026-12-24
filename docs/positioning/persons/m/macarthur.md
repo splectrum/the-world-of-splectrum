@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Robert MacArthur (1930–1972)"
 description: "Robert MacArthur, ecologist: how like species live together, the balance of species on islands, fast and slow lives, and the test of chance."
+summary: 'A Canadian-American ecologist who looked for simple mathematical rules behind the distribution of species. Known for the warbler niche study, *The Theory of Island Biogeography* (1967, with E. O. Wilson), limiting similarity and species packing, and r/K selection.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > MacArthur

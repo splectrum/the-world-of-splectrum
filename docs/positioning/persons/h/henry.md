@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-11-21
 title: "Michel Henry (1922–2002)"
 description: "Michel Henry's material phenomenology: life as self-revelation in radical immanence, and community lying in the one life all the living share."
+summary: 'A French philosopher, also a novelist, known for radical immanence: life as self-revelation, felt without distance and never appearing in the world. Known for material phenomenology, the subjective body, a reading of Marx, a critique of modern culture in *La barbarie*, and a late philosophy of Christianity.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Henry

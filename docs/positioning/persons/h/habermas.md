@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-11-21
 title: "Jürgen Habermas (1929–2026)"
 description: "Habermas relocated rationality from the individual to the space between subjects — communicative action, discourse ethics, the public sphere."
+summary: 'A philosopher and social theorist, the central figure of the second generation of critical theory. Known for communicative action, the ideal speech situation, discourse ethics, lifeworld and system in *The Theory of Communicative Action*, and *The Structural Transformation of the Public Sphere*.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Habermas

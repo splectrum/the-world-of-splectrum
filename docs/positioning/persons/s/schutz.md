@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-22
 title: "Alfred Schutz (1899–1959)"
 description: "Alfred Schutz, Austrian-American philosopher: the meaningful structure of the social world, typification, multiple realities, the life-world, Weber."
+summary: 'An Austrian philosopher of the social sciences who worked in Vienna and, from 1939, New York. Known for *Der sinnhafte Aufbau der sozialen Welt* (1932), which set Weber''s interpretive sociology on Husserl''s phenomenology, and for typification, the stock of knowledge, multiple realities and the life-world; teacher of Thomas Luckmann and Peter Berger.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Schutz

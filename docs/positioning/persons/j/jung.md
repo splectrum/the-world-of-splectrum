@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Carl Gustav Jung (1875–1961)"
 description: "Carl Gustav Jung, psychologist: the stolen purse, what does not belong to me alone, the mask and the shadow, and the overcoat."
+summary: 'A psychiatrist who broke with Freud in 1912–13 and founded analytical psychology. Known for the complex, the collective unconscious and its archetypes (the Self, the shadow, anima and animus, the persona), individuation, the psychological types of introversion and extraversion, and synchronicity.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Jung

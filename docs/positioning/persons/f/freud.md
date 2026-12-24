@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-06-28
 title: "Sigmund Freud (1856–1939)"
 description: "Sigmund Freud, founder of psychoanalysis: the dynamic unconscious, a clinical method, and an interpretive vision of mind that reshaped modern thought."
+summary: 'The founder of psychoanalysis, a Viennese neurologist turned theorist of the dynamic unconscious. Known for repression and the defences, id, ego and superego, the drives, the Oedipus complex, *The Interpretation of Dreams*, the Freudian slip, free association and transference.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Freud

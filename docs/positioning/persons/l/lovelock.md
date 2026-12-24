@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "James Lovelock (1919–2022)"
 description: "James Lovelock, scientist: life read from the air of a planet, the Gaia hypothesis, the world of daisies, and what his critics answered."
+summary: 'An independent scientist who proposed the Gaia hypothesis of a self-regulating Earth, developed with Lynn Margulis and later restated as life and Earth evolving as one system. He invented the electron capture detector and, with Andrew Watson, built the Daisyworld model.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Lovelock

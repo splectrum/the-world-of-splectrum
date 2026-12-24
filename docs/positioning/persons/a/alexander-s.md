@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-09-30
 title: "Samuel Alexander (1859–1938)"
 description: "British philosopher of Space, Time and Deity: space-time as the stuff of the world, emergent levels from matter to mind and deity, emergent evolution."
+summary: 'An Australian-born British philosopher at Manchester. In *Space, Time and Deity* (1920) space-time is the stuff of the world, from which matter, life, mind and, still to come, deity emerge as new qualities, to be accepted with "natural piety". With Lloyd Morgan he was a principal of emergent evolution.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Alexander (S.)

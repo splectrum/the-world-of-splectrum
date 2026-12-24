@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-06-26
 title: "Umberto Eco (1932–2016)"
 description: "Umberto Eco, the semiotician who systematised the field and then set its limits: a theory of codes, the open work, and the limits of interpretation."
+summary: 'An Italian semiotician, philosopher and novelist. Known for the theory of codes of *A Theory of Semiotics* (1975), *The Open Work* (1962) and its later check, *The Limits of Interpretation* (1990), the model reader, unlimited semiosis, and the novel *The Name of the Rose* (1980).'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Eco

@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "F. William Lawvere (1937–2023)"
 description: "F. William Lawvere, mathematician: sets described by maps, the best way back, one reason for many riddles, and where something is true."
+summary: 'A mathematician who proposed foundations for mathematics that begin with maps instead of membership. Known for the elementary theory of the category of sets (ETCS), elementary topos theory (with Myles Tierney), categorical logic, adjoint functors and his fixed-point theorem.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Lawvere

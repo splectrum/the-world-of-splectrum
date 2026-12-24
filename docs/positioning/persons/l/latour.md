@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-16
 title: "Bruno Latour (1947–2022)"
 description: "French philosopher and sociologist of science: actor-network theory, We Have Never Been Modern, the Parliament of Things, and the common world."
+summary: 'A philosopher and sociologist of science. With Callon and Law he developed actor-network theory, which treats non-humans as actors; *We Have Never Been Modern* (1991) argued that the modern division between nature and society never held, and called for a Parliament of Things.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Latour

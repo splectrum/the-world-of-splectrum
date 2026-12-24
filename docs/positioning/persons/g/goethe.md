@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Johann Wolfgang von Goethe (1749–1832)"
 description: "Goethe on nature and art: forms that never stand still, an idea one can see, colours between light and dark, and the symbol."
+summary: 'A German poet, dramatist and novelist, author of *Werther* and *Faust*, who shaped Weimar Classicism with Schiller and served in the Weimar government. As a natural scientist he used the word morphology for the study of living form, proposed the archetypal plant, and wrote the anti-Newtonian *Theory of Colours*.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Goethe

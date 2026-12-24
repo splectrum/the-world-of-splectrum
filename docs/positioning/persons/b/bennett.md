@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-16
 title: "Charles Bennett (1943–)"
 description: "American physicist Charles Bennett: reversible computation, Maxwell's demon, quantum teleportation and cryptography, logical depth."
+summary: 'An IBM physicist who showed that any computation can be done reversibly (1973), placing its thermodynamic cost in erasure, and applied this to Maxwell''s demon. With Brassard he founded quantum cryptography (BB84); known also for quantum teleportation (1993) and logical depth.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Bennett

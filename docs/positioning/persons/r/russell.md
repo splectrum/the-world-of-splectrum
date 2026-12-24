@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Bertrand Russell (1872–1970)"
 description: "Bertrand Russell, logician and philosopher: external relations, the paradox, the theory of descriptions, neutral monism, and what philosophy is for."
+summary: 'A British logician and philosopher, a founder with Frege of analytic philosophy, and one of the best-known public intellectuals of the twentieth century. Known for *Principia Mathematica* (with Whitehead), Russell''s paradox, the theory of descriptions and logical atomism.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Russell

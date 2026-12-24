@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Josiah Willard Gibbs (1839–1903)"
 description: "American physicist and mathematician: statistical mechanics, chemical thermodynamics, Gibbs free energy, phase diagrams, and physical chemistry."
+summary: 'A mathematical physicist at Yale. "On the Equilibrium of Heterogeneous Substances" (1876–78) founded chemical thermodynamics, with chemical potential, Gibbs free energy and the phase rule; *Elementary Principles in Statistical Mechanics* (1902) gave statistical mechanics its ensembles.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Gibbs

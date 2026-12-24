@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Gerald Edelman (1929–2014)"
 description: "Gerald Edelman, biologist: antibodies chosen and not taught, selection in the brain, the to and fro between its parts, and consciousness."
+summary: 'A biologist who shared the 1972 Nobel Prize for the chemical structure of antibodies, then turned to the brain. His Neural Darwinism, the theory of neuronal group selection, holds that experience selects among neuronal groups, coordinated by reentrant signalling, which he also proposed as a basis of consciousness.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Edelman

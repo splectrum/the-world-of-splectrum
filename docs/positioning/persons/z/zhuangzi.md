@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-08-22
 title: "Zhuangzi (c. 369–286 BCE)"
 description: "Zhuangzi, Daoist philosopher, located knowing in skilled doing through his craftsman stories, and wrote of the butterfly dream and the equality of things."
+summary: 'One of the two founding voices of philosophical Daoism, with Laozi. The *Zhuangzi*, whose Inner Chapters are held to be substantially his, is known for the skill stories of Cook Ding and Wheelwright Bian, wu-wei, the equality of things, the butterfly dream and words as fish traps.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Zhuangzi

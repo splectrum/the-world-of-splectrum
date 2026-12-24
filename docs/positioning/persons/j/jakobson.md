@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Roman Jakobson (1896–1982)"
 description: "Roman Jakobson, linguist: how one hears Mr Ditter, what a child says first, I like Ike, what is lost with language, and translating cheese."
+summary: 'A Russian-American linguist and literary theorist, a founder of the Moscow and Prague Linguistic Circles. Known for the distinctive features of speech sounds, the six functions of language and the poetic function, metaphor and metonymy as the two axes of language, the three kinds of translation, and his use of Peirce''s theory of signs.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Jakobson

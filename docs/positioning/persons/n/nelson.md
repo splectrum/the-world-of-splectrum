@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-09-29
 title: "Richard R. Nelson (1930–2025)"
 description: "American economist: An Evolutionary Theory of Economic Change with Sidney Winter, routines, search and selection, and national innovation systems."
+summary: 'An economist of technical change. With Sidney Winter he wrote *An Evolutionary Theory of Economic Change* (1982), on firms'' routines, search and selection; he also wrote on the economics of basic research, compared national innovation systems, and separated physical from social technologies.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Nelson

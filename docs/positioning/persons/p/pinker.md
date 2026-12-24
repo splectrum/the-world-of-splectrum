@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Steven Pinker (1954–)"
 description: "Steven Pinker, Canadian-American psychologist: words and rules, language as an adaptation, the evolved mind, the decline of violence, and critics."
+summary: 'A cognitive scientist and public intellectual. *The Language Instinct* (1994) treated language as a biological adaptation; *The Blank Slate* (2002) brought evolutionary psychology to a wide audience; *The Better Angels of Our Nature* and *Enlightenment Now* argued for the decline of violence and for the Enlightenment programme of reason, science and humanism.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Pinker

@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Francisco Varela (1946–2001)"
 description: "Francisco Varela, biologist: how selves come about, systems that are closed and in contact, colour, sugar, and experience as a source."
+summary: 'A biologist and cognitive scientist who developed autopoiesis with Maturana and the enactive approach in *The Embodied Mind* (1991). Known also for *Principles of Biological Autonomy* (1979), neurophenomenology, and joining brain research with Buddhist practice.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Varela

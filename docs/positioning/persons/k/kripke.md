@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-22
 title: "Saul Kripke (1940–2022)"
 description: "Saul Kripke, American logician and philosopher: possible-worlds semantics, rigid designators, the causal picture of names, the rule-following paradox."
+summary: 'An American logician and philosopher. Known for the possible-worlds semantics of modal logic (Kripke models) and for *Naming and Necessity* (1980): names as rigid designators, the causal picture, known as the causal theory of reference, and necessary truths known a posteriori. *Wittgenstein on Rules and Private Language* (1982) read the rule-following remarks as a sceptical paradox about meaning; he also outlined a theory of truth (1975).'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Kripke

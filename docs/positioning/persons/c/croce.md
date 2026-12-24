@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-06-11
 title: "Benedetto Croce (1866–1952)"
 description: "Croce identified aesthetics with general linguistics and put it first in his Philosophy of Spirit: beauty as the precision of expression."
+summary: 'A philosopher who worked outside the university, from Naples, a senator and an opponent of Mussolini''s regime. Known for the *Aesthetic* (1902): intuition as expression, aesthetics as general linguistics, beauty as the precision of expression; for the Philosophy of Spirit and its four forms, and for "every true history is contemporary history".'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Croce

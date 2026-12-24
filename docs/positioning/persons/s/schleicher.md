@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-09-29
 title: "August Schleicher (1821–1868)"
 description: "August Schleicher, German linguist: the first family tree of languages, the reconstructed Indo-European parent language, languages as natural organisms."
+summary: 'A German linguist who drew the first family tree of languages (1853) and reconstructed the Indo-European parent language in his *Compendium* (1861–62). He held languages to be natural organisms that grow and decay, and wrote an open letter to Haeckel on Darwin and linguistics (1863).'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Schleicher

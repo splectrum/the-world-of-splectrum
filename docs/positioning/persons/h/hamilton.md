@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-05-26
 title: "W. D. Hamilton (1936–2000)"
 description: "British evolutionary biologist: inclusive fitness, Hamilton's rule, the genetical evolution of social behaviour, sex and parasites, and sex ratios."
+summary: 'An evolutionary biologist whose 1964 papers on the genetical evolution of social behaviour set out inclusive fitness and Hamilton''s rule, from which kin selection follows. He later argued that sex is maintained by host–parasite coevolution, the Red Queen hypothesis.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Hamilton

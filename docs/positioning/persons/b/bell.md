@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "John Bell (1928–1990)"
 description: "John Bell, physicist: Dr Bertlmann's socks, the count that quantum mechanics breaks, what it shows about distance, and his critics."
+summary: 'A Northern Irish physicist at CERN whose theorem (1964) showed that no theory in which things are influenced only by what is near them can reproduce all the predictions of quantum mechanics. Known also for the Bell inequalities and his critique of "measurement" in quantum theory.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Bell

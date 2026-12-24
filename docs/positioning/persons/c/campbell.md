@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-09-29
 title: "Donald T. Campbell (1916–1996)"
 description: "American psychologist Donald T. Campbell: blind variation and selective retention, evolutionary epistemology, downward causation, quasi-experiments."
+summary: 'An American psychologist and social-science methodologist. Known for blind variation and selective retention (1960), evolutionary epistemology and vicarious selectors, downward causation, quasi-experimental design and threats to validity, the multitrait-multimethod matrix (with Fiske), and Campbell''s law.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Campbell

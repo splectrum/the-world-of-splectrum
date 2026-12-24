@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-22
 title: "Otto Neurath (1882–1945)"
 description: "Otto Neurath, Austrian philosopher and social scientist: the Vienna Circle, physicalism, protocol statements, the boat, unified science, Isotype."
+summary: 'An Austrian philosopher of science, economist and sociologist, a member of the Vienna Circle and the organiser of the Unity of Science movement. Known for physicalism, protocol statements, the image of sailors rebuilding their ship at sea (Neurath''s boat), the encyclopedia as the model of science, and Isotype, a picture language for statistics.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Neurath

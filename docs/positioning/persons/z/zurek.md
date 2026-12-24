@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-22
 title: "Wojciech H. Zurek (1951–)"
 description: "Wojciech H. Zurek, physicist at Los Alamos: decoherence, pointer states and einselection, quantum Darwinism, the Kibble–Zurek mechanism."
+summary: 'A Polish-born theoretical physicist at Los Alamos who developed the theory of decoherence from 1981: pointer states, einselection, and quantum Darwinism, in which the environment carries many records of a system''s preferred states. Known also for the no-cloning theorem (with Wootters), the Kibble–Zurek mechanism and a proposed derivation of Born''s rule from envariance.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Zurek

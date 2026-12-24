@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Paul de Man (1919–1983)"
 description: "Paul de Man, literary critic: Archie's question, seeing where one is blind, a dove that is not peace, Rousseau's ribbon, and fragments."
+summary: 'A Belgian-born literary critic and theorist, a principal of deconstructive criticism. Known for rhetoric read against grammar, *Allegories of Reading* (1979) and *The Resistance to Theory*; the discovery of his wartime journalism in 1987 set off a lasting scandal.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > de Man

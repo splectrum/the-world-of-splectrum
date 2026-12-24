@@ -2,6 +2,7 @@
 layout: default
 title: "Robert Trivers (1943–2026)"
 description: "Robert Trivers, evolutionary biologist: reciprocal altruism, parental investment, parent-offspring conflict, self-deception, and intragenomic conflict."
+summary: 'An evolutionary biologist whose papers of 1971–74 set out reciprocal altruism, parental investment and sexual selection, the Trivers–Willard hypothesis and parent–offspring conflict; he later argued that self-deception is adaptive. *Genes in Conflict* (2006, with Austin Burt) took conflict to the level of genes.'
 lastmod: 2026-05-15
 ---
 

@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Gregory Bateson (1904–1980)"
 description: "Gregory Bateson, anthropologist: how groups grow apart, the double bind, information as difference, the blind man's stick, and the crab."
+summary: 'An anthropologist and cyberneticist, son of William Bateson. Known for schismogenesis in *Naven* (1936), the double bind, information as a difference which makes a difference, the pattern which connects, and the ecology of mind of *Steps to an Ecology of Mind* (1972).'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Bateson

@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-05-28
 title: "Michael Faraday (1791–1867)"
 description: "British experimental physicist and chemist: electromagnetic induction, the field concept, the laws of electrolysis, and the foundations of field theory."
+summary: 'An experimental physicist and chemist at the Royal Institution, without formal mathematical training. Known for electromagnetic induction, lines of force and the field concept, the laws of electrolysis, benzene, diamagnetism and the Faraday effect, and the Christmas Lectures.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Faraday

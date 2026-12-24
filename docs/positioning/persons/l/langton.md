@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Christopher Langton (1948–)"
 description: "Christopher Langton, computer scientist: a loop that copies itself, life as it could be, the narrow stretch between order and disorder."
+summary: 'A computer scientist who founded artificial life, the study of life-as-it-could-be, organising its first workshop at Los Alamos in 1987. Known for the λ parameter in cellular automata, with Norman Packard for the edge of chaos, and for Langton''s self-reproducing loops.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Langton

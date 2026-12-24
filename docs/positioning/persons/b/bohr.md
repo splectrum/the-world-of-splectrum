@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Niels Bohr (1885–1962)"
 description: "Niels Bohr, physicist: the atom that does not fall in, two demands that exclude each other, two slits, and his answers to Einstein."
+summary: 'A Danish physicist, Nobel laureate (1922), whose 1913 model of the atom quantised electron orbits. Known for complementarity, the correspondence principle, his Copenhagen institute, and the Bohr-Einstein debate.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Bohr

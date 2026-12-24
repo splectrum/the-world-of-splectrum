@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-20
 title: "Peter Godfrey-Smith (1965–)"
 description: "Australian philosopher of biology: Darwinian populations, reproducers rather than replicators, the environmental complexity thesis, and the octopus mind."
+summary: 'A philosopher of biology and mind. *Darwinian Populations and Natural Selection* (2009) makes evolution by natural selection a matter of degree and puts reproducers in place of replicators; *Other Minds* (2016) reads the octopus as an independent evolution of mind.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Godfrey-Smith

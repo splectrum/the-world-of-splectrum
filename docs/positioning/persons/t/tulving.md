@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-08-24
 title: "Endel Tulving (1927–2023)"
 description: "Endel Tulving's distinction between episodic and semantic memory, encoding specificity, and autonoetic consciousness as the ground of mental time travel."
+summary: 'A psychologist of memory who distinguished episodic from semantic memory (1972) and built a taxonomy of memory systems. Known also for encoding specificity, autonoetic consciousness, mental time travel and the remember/know paradigm.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Tulving

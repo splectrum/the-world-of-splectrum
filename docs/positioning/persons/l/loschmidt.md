@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Josef Loschmidt (1821–1895)"
 description: "Josef Loschmidt, chemist and physicist: how large a molecule is, how many there are, and what happens if every motion is turned round."
+summary: 'A physicist and chemist at the University of Vienna. He made the first estimate of molecular size from the theory of gases (1865), gave his name to the number of molecules in a volume of gas (Loschmidt''s number), and raised the reversibility objection to Boltzmann''s H-theorem (1876).'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Loschmidt

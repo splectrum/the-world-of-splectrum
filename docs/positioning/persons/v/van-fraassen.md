@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-16
 title: "Bas van Fraassen (1941–)"
 description: "Bas van Fraassen's constructive empiricism: science aims at empirical adequacy, not truth about the unobservable, with acceptance without belief."
+summary: 'A philosopher of science whose constructive empiricism (*The Scientific Image*, 1980) holds that science aims at empirical adequacy, not truth about the unobservable. Known also for the bad-lot argument, the semantic view of theories, the empirical stance and a modal interpretation of quantum mechanics.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > van Fraassen

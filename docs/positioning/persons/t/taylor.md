@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Charles Taylor (1931–)"
 description: "Charles Taylor, Canadian philosopher: the modern identity, negative liberty, recognition, language as constitutive, and the making of a secular age."
+summary: 'A Canadian philosopher of the modern identity. *Sources of the Self* (1989) traced inwardness, the affirmation of ordinary life and expressivism; he is also known for authenticity and the politics of recognition, the critiques of negative liberty and of atomism, language as constitutive, and *A Secular Age* (2007).'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Taylor

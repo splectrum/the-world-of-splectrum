@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-22
 title: "John McCarthy (1927–2011)"
 description: "John McCarthy, computer scientist: the Dartmouth proposal and the term artificial intelligence, Lisp, time-sharing, logic-based AI, the frame problem."
+summary: 'An American computer scientist at Stanford, earlier at Dartmouth and MIT. Known for the 1955 Dartmouth proposal, which carries the term "artificial intelligence" in its title, for the programming language Lisp (1960), for proposing time-sharing, and for the logic-based approach to AI: the Advice Taker, the situation calculus and the frame problem (with Patrick Hayes, 1969), and circumscription.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > McCarthy (John)

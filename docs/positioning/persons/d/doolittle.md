@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-05-28
 title: "W. Ford Doolittle (1941–)"
 description: "W. Ford Doolittle, Canadian biochemist, argued that horizontal gene transfer makes the early history of life a web rather than a universal tree."
+summary: 'A biochemist who argued that horizontal gene transfer among bacteria and archaea undoes the tree of life at deep timescales, leaving a web of gene histories rather than a single tree. Known for "Uprooting the Tree of Life" (2000) and pattern pluralism.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Doolittle

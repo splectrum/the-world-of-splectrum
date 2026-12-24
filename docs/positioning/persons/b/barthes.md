@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-06-26
 title: "Roland Barthes (1915–1980)"
 description: "Roland Barthes, the critic who turned semiology on everyday culture: myth as second-order signification, connotation, the death of the author."
+summary: 'A French literary theorist and critic who read everyday culture as a system of signs. Known for myth as second-order signification in *Mythologies* (1957), connotation, "The Death of the Author", *S/Z*, *The Pleasure of the Text*, and the punctum of *Camera Lucida*.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Barthes

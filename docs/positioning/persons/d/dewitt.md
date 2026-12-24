@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Bryce DeWitt (1923–2004)"
 description: "Bryce DeWitt, American physicist, revived and named the many-worlds interpretation and gave quantum gravity the Wheeler-DeWitt equation."
+summary: 'A physicist who revived Hugh Everett''s relative-state formulation and gave it the name many-worlds interpretation. His 1967 paper on quantum gravity set out the Wheeler-DeWitt equation; he also worked on quantum field theory in curved spacetime and the effective-action method.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > DeWitt

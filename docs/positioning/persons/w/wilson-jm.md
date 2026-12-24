@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Jessica Wilson"
 description: "Jessica M. Wilson, philosopher: how a thing can depend on its parts and still act, fewer powers and new ones, free will, and her critics."
+summary: 'A metaphysician at Toronto known for her powers-based account of weak and strong emergence in *Metaphysical Emergence* (2021), the proper-subset reply to Kim''s causal exclusion argument, and work on Hume''s Dictum and grounding.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Wilson, Jessica

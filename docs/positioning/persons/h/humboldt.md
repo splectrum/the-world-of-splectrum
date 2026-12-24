@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-22
 title: "Wilhelm von Humboldt (1767–1835)"
 description: "Wilhelm von Humboldt, Prussian scholar and statesman: language as activity (energeia), each language a view of the world, Bildung, the Berlin university."
+summary: 'A Prussian scholar and statesman, friend of Schiller and Goethe. Known for language as activity rather than product (*energeia*), language as the formative organ of thought, the view of the world (*Weltansicht*) in each language, the comparative study of the world''s languages, his essay on the limits of the state''s action, the ideal of *Bildung*, and the founding of the University of Berlin.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Humboldt

@@ -2,6 +2,7 @@
 layout: default
 title: "Karl Marx (1818–1883)"
 description: "Karl Marx, philosopher and political economist: the critique of political economy, the materialist conception of history, alienation, ideology, and class."
+summary: 'A philosopher and political economist, born in Trier, who lived in London from 1849. Known for the critique of political economy in *Capital* (1867), the materialist conception of history, alienation, the critique of ideology, and, with Engels, the *Communist Manifesto* (1848).'
 lastmod: 2026-10-19
 ---
 

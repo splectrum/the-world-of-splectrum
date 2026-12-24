@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Elinor Ostrom (1933–2012)"
 description: "Elinor Ostrom, political scientist: how people look after what they share, three places, what lasting rules have in common, many centres."
+summary: 'A political scientist, the first woman to win the Nobel Prize in Economics (2009). *Governing the Commons* (1990) studied when communities manage to look after shared resources by their own rules, and when they fail; known also for the design principles, polycentric governance, institutional diversity and the IAD framework.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Ostrom

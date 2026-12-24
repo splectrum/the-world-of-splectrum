@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-06-24
 title: "Jesper Hoffmeyer (1942–2019)"
 description: "The biochemist who built biosemiotics into a developed theory of life — signs from the cell upward, semiotic freedom, code-duality, semiotic scaffolding."
+summary: 'A Danish biochemist and biosemiotician who argued that sign processes run through the whole of life, from the single cell upward. Known for *Signs of Meaning in the Universe* (1993), semiotic freedom, code-duality (with Claus Emmeche) and semiotic scaffolding.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Hoffmeyer

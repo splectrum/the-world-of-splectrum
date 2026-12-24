@@ -2,6 +2,7 @@
 layout: default
 title: "Pierre-Joseph van Beneden (1809–1894)"
 description: "Belgian zoologist who introduced the terms commensalism and mutualism into biology — categories on a continuum, not discrete kinds."
+summary: 'A zoologist of parasitology, marine biology and fossil cetaceans who introduced the terms commensalism and mutualism (1873). *Les commensaux et les parasites* (1875) saw "almost insensible gradations" between parasites, messmates and free animals.'
 lastmod: 2026-12-16
 ---
 

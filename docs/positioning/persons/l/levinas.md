@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Emmanuel Levinas (1906–1995)"
 description: "Emmanuel Levinas, French philosopher: the face of the other, responsibility without return, the Saying and the Said, justice, and his critics."
+summary: 'A French philosopher, born in Lithuania, who put ethics before ontology: ethics as first philosophy. Known for the face of the Other, *Totality and Infinity* (1961), asymmetric responsibility, and the Saying and the Said of *Otherwise than Being* (1974).'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Levinas

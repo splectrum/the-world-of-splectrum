@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-07-03
 title: "Allan Gibbard (1942–)"
 description: "Allan Gibbard's expressivism: moral and rational judgement analysed as the acceptance of norms, and later as planning, deciding how to live."
+summary: 'A philosopher of norm-expressivism: in *Wise Choices, Apt Feelings* (1990) moral and rational judgements express the acceptance of norms, and in *Thinking How to Live* (2003) they are plans. Known earlier for the Gibbard–Satterthwaite theorem in social choice.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Gibbard

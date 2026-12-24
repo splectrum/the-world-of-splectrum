@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-22
 title: "Charles F. Hockett (1916–2000)"
 description: "Charles F. Hockett, American linguist: the design features of language, duality of patterning, structural linguistics after Bloomfield, critic of Chomsky."
+summary: 'An American linguist and anthropologist at Cornell, in the structuralist tradition of Bloomfield. Known for the design features of language, among them duality of patterning, productivity and displacement; for *A Course in Modern Linguistics* (1958); and for his criticism of Chomsky''s generative grammar in *The State of the Art* (1968).'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Hockett

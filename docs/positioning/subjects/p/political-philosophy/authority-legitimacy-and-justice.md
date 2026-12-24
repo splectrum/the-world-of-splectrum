@@ -47,7 +47,7 @@ This can be worked out. If each of ten thousand voters is right in 51 cases out 
 
 **Nozick.** Let the goods be shared out as you find just, Nozick answers. Now a million people each give the basketball player Wilt Chamberlain 25 cents to see him play. He is rich, and the just pattern is gone. Who has been wronged? Whoever wants to keep the pattern must interfere all the time. What counts is not who has how much, but whether each came by it rightly. For [Hayek](/positioning/persons/h/hayek/) only what somebody does can be unjust, and nobody has dealt out what people earn in a market.
 
-**The talented.** Rawls lets the gifted earn more if this helps the poorest. But if they themselves believed in this principle, says [G. A. Cohen](/positioning/persons/c/cohen/), they would not ask for more money only because they are gifted. More pay for hard or dangerous work is another matter.
+**The talented.** Rawls lets the gifted earn more if this helps the poorest. But if they themselves believed in this principle, says [G. A. Cohen](https://en.wikipedia.org/wiki/G._A._Cohen), they would not ask for more money only because they are gifted. More pay for hard or dangerous work is another matter.
 
 **Bad luck and bad choices.** Dworkin ([1981](#dworkin-1981)) imagines people washed up on an island. Each gets the same number of shells, and they bid for what is there until nobody would rather have what another has. Many since have wanted to make good what is nobody's own fault, and to leave to each what they have chosen. This is hard on those who were careless, objects [Elizabeth Anderson](#anderson-1999) (1999). Equality is for her not first a matter of goods. It means that nobody must bow to another.
 

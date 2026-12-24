@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-10-19
 title: "John Rawls (1921–2002)"
 description: "John Rawls's A Theory of Justice: justice as fairness, the original position and the veil of ignorance, the difference principle, and political liberalism."
+summary: 'The political philosopher of *A Theory of Justice* (1971): justice as fairness, the original position and the veil of ignorance, the difference principle. *Political Liberalism* (1993) recast the theory around reasonable pluralism and an overlapping consensus.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Rawls

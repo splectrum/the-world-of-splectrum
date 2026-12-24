@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Robert Axelrod (1943–)"
 description: "Robert Axelrod, political scientist: the tournament that tit for tat won, the shadow of the future, norms, why cultures stay different."
+summary: 'An American political scientist at Michigan, a member of its BACH group. Known for *The Evolution of Cooperation* (1984): the iterated prisoner''s dilemma tournaments won by tit-for-tat, cooperation among self-interested agents without central enforcement, and the shadow of the future; later for models of norms and of how cultures stay different.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Axelrod

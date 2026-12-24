@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Roger Penrose (1931–)"
 description: "Roger Penrose, mathematician and physicist: the trapped star, the special beginning, Gödel and the mind, a stone in two places."
+summary: 'A mathematician and mathematical physicist, Nobel laureate in Physics (2020). Known for the singularity theorems (with Hawking), Penrose diagrams and tilings, the low-entropy beginning of the universe and conformal cyclic cosmology, twistor theory, and the argument of *The Emperor''s New Mind* that human understanding is not a computation.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Penrose

@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-05-28
 title: "Dan Sperber (1942–)"
 description: "Dan Sperber, French cognitive scientist and anthropologist, explains culture by an epidemiology of representations and co-developed relevance theory."
+summary: 'A French cognitive scientist and anthropologist. *Explaining Culture* (1996) set out the epidemiology of representations, with cultural attractors, against memetics; with Deirdre Wilson he developed relevance theory (1986), and with Hugo Mercier he argued in *The Enigma of Reason* (2017) that reason evolved for argumentation.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Sperber

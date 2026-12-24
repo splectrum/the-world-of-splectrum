@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-05-28
 title: "Elliott Sober (1948–)"
 description: "Elliott Sober, philosopher of biology: multilevel selection, the units-of-selection debate, the nature of natural selection, and parsimony in phylogeny."
+summary: 'A philosopher of biology at the University of Wisconsin-Madison. *The Nature of Selection* (1984) analyses what natural selection is, with selection-of versus selection-for; *Unto Others* (1998), with David Sloan Wilson, revived multilevel selection in the units-of-selection debate. He has also written on parsimony in phylogenetic inference.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Sober

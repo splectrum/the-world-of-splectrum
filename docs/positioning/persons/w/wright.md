@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-05-26
 title: "Sewall Wright (1889–1988)"
 description: "Sewall Wright, American geneticist: adaptive landscapes, genetic drift, the shifting balance theory, path coefficients, and the Wright-Fisher tension."
+summary: 'A geneticist who with Fisher and Haldane founded mathematical population genetics, stressing population structure and genetic drift. Known for the adaptive landscape, the shifting balance theory, and path analysis.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Wright

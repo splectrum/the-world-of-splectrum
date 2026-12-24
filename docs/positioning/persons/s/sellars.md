@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Wilfrid Sellars (1912–1989)"
 description: "Wilfrid Sellars, American philosopher: the myth of the given, the space of reasons, the story of Jones, meaning as use, and the two images."
+summary: 'A philosopher at Iowa, Minnesota, Yale and Pittsburgh. *Empiricism and the Philosophy of Mind* (1956) attacked the myth of the given and placed knowledge in the space of reasons; he also held psychological nominalism and set the manifest image beside the scientific one (1962).'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Sellars

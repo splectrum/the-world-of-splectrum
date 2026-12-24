@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-16
 title: "Imre Lakatos (1922–1974)"
 description: "Imre Lakatos on how knowledge grows: theorems through proofs and refutations, science through progressive and degenerating research programmes."
+summary: 'A Hungarian-born philosopher of mathematics and science at the London School of Economics. *Proofs and Refutations* told how theorems grow through counter-examples; his methodology of scientific research programmes, with a hard core and a protective belt, judged programmes progressive or degenerating.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Lakatos

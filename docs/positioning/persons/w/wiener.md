@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Norbert Wiener (1894–1964)"
 description: "Norbert Wiener, mathematician: steering by feedback, purpose without mystery, information as order, and the machine that takes us at our word."
+summary: 'An MIT mathematician who named cybernetics, the study of communication and control in the animal and the machine, centred on feedback. Known for *Cybernetics* (1948), *The Human Use of Human Beings* (1950), and the mathematics of Brownian motion and of separating a message from noise.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Wiener

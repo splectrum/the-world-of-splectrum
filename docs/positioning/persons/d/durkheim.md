@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Émile Durkheim (1858–1917)"
 description: "Émile Durkheim, sociologist: what nobody forces me to do, the hardness of bronze, why people hold together, wishes without measure, and the flag."
+summary: 'A sociologist who held society to be a reality *sui generis*, and social facts, exterior and constraining, to be studied as things. Known for *The Rules of Sociological Method*, anomie, *Suicide* (1897), and collective representations and effervescence in *The Elementary Forms of Religious Life*.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Durkheim

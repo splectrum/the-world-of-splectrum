@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-05-26
 title: "Lynn Margulis (1938–2011)"
 description: "American biologist of endosymbiosis: the symbiotic origin of eukaryotic cells, symbiosis as an evolutionary mechanism, and the Gaia hypothesis."
+summary: 'An American biologist who proposed in 1967 that mitochondria and chloroplasts descend from engulfed free-living bacteria, the endosymbiotic theory now established. Known also for serial endosymbiosis theory, symbiosis as a mechanism of evolutionary innovation, and the Gaia hypothesis with James Lovelock.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Margulis

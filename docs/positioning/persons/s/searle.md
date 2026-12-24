@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "John Searle (1932–2025)"
 description: "John Searle, American philosopher: speech acts and their rules, the Chinese Room and its critics, consciousness as biology, and social reality."
+summary: 'An American philosopher of language and mind at Berkeley. *Speech Acts* (1969) systematised speech act theory; the Chinese Room argument (1980) attacked strong AI; he held biological naturalism about consciousness, and *The Construction of Social Reality* (1995) built institutions from collective intentionality and status functions.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Searle

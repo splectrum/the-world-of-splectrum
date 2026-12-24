@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Richard Dawkins (1941–)"
 description: "Richard Dawkins, zoologist: the gene's-eye view, replicators and vehicles, the extended phenotype, cumulative selection, memes, and critics."
+summary: 'An evolutionary biologist and science communicator. *The Selfish Gene* (1976) set out the gene-centric view of evolution and introduced the meme; *The Extended Phenotype* (1982) carried a gene''s effects beyond the body. He is also known for his public atheism, in *The God Delusion* (2006).'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Dawkins

@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-16
 title: "Hans Reichenbach (1891–1953)"
 description: "Hans Reichenbach, logical empiricist: probability and induction, discovery and justification, relativity, the common cause and the direction of time."
+summary: 'A logical empiricist, leader of the Berlin Group and later at UCLA, who held that what we know of the world is inferred and never certain. Known for the frequency theory of probability, the context of discovery and the context of justification, the philosophy of space and time, and *The Direction of Time*, with its branch systems and common cause principle.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Reichenbach

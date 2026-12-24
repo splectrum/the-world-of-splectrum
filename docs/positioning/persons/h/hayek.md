@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Friedrich Hayek (1899–1992)"
 description: "Friedrich Hayek, economist: knowledge that nobody has whole, prices as messages, order that nobody made, planning and freedom, and critics."
+summary: 'An economist and political philosopher who shared the 1974 Nobel Memorial Prize in Economic Sciences. Known for the knowledge problem and the price mechanism ("The Use of Knowledge in Society"), spontaneous order, the critique of central planning in *The Road to Serfdom*, and the "fatal conceit" of constructivist rationalism.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Hayek

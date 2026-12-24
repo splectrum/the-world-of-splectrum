@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-05-26
 title: "Peter Medawar (1915–1987)"
 description: "Brazilian-British biologist and Nobel laureate: acquired immunological tolerance, the mutation accumulation theory of ageing, and scientific method."
+summary: 'An immunologist and biologist who, with Rupert Billingham and Leslie Brent, demonstrated acquired immunological tolerance, the foundation of organ transplantation, and shared the 1960 Nobel Prize with Frank Macfarlane Burnet. He proposed the mutation accumulation theory of ageing and wrote essays on science.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Medawar

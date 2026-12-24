@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-22
 title: "Kurt Gödel (1906–1978)"
 description: "Kurt Gödel, logician: the completeness and incompleteness theorems, the continuum hypothesis, mathematical Platonism, the rotating universe and time."
+summary: 'A logician born in Brünn (now Brno), at Vienna and, from 1940, the Institute for Advanced Study in Princeton. Known for the completeness theorem, the incompleteness theorems (1931), the consistency of the axiom of choice and the continuum hypothesis with the axioms of set theory, mathematical Platonism, and the rotating-universe solution of general relativity with its argument about time.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Gödel

@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-09-30
 title: "Arnold J. Toynbee (1889–1975)"
 description: "Arnold J. Toynbee's A Study of History: the comparative study of civilisations, challenge and response, creative minorities, breakdown and disintegration."
+summary: 'A historian whose twelve-volume *A Study of History* (1934–61) took civilisations as the unit of study and traced their growth by challenge and response and their breakdown when the creative minority fails. Pieter Geyl and others contested its method.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Toynbee

@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-22
 title: "Joachim Lambek (1922–2014)"
 description: "Joachim Lambek, Canadian mathematician: the syntactic (Lambek) calculus, pregroup grammars, categories as deductive systems, categorical logic."
+summary: 'A German-born Canadian mathematician at McGill. Known for the syntactic calculus (the Lambek calculus, 1958), which makes grammar a calculation on types, for pregroup grammars (1999), and for categorical logic: categories as deductive systems and the link between the lambda calculus and cartesian closed categories.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Lambek

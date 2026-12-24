@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Hilary Putnam (1926–2016)"
 description: "Hilary Putnam, American philosopher: functionalism, Twin Earth, internal realism and why he left it, conceptual relativity, and facts and values."
+summary: 'A philosopher of mind, language and science at Harvard. Known for functionalism, twin earth and semantic externalism, internal realism and conceptual relativity, and the collapse of the fact/value dichotomy; he later turned to a natural realism.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Putnam

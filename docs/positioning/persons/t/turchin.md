@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-09-30
 title: "Peter Turchin (1957–)"
 description: "Peter Turchin's cliodynamics: secular cycles and structural-demographic theory, elite overproduction, asabiya, cultural multilevel selection, and Seshat."
+summary: 'A population ecologist who turned to history and called the programme cliodynamics: history modelled mathematically and tested against data. Known for secular cycles and elite overproduction, asabiya and metaethnic frontiers, the cultural multilevel selection of *Ultrasociety*, and the Seshat databank.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Turchin

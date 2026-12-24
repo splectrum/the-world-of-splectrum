@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-05-29
 title: "Linus Torvalds (1969–)"
 description: "Linus Torvalds, Finnish-American software engineer: creator of the Linux kernel and of Git, and long-time coordinator of Linux kernel development."
+summary: 'A Finnish-American software engineer who began the Linux kernel in 1991 and has remained its final authority on what is merged. In 2005 he wrote Git to manage kernel development.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Torvalds

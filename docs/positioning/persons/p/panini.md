@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-22
 title: "Pāṇini (c. 5th–4th century BCE)"
 description: "Pāṇini, ancient Indian grammarian: the Aṣṭādhyāyī, a grammar of Sanskrit in about 4,000 rules, with rules about its own rules and its own notation."
+summary: 'An ancient Indian grammarian whose *Aṣṭādhyāyī* describes Sanskrit in about 4,000 short rules. Known for rules about rules (*paribhāṣā*), a technical notation of markers and abbreviations, the precedence of special over general rules, the *kāraka* roles, and the grammar''s influence on Western linguistics.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Pāṇini

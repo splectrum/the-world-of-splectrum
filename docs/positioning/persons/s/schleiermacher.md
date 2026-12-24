@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-06-22
 title: "Friedrich Schleiermacher (1768–1834)"
 description: "Friedrich Schleiermacher, founder of general hermeneutics: grammatical and psychological interpretation, religion as the feeling of absolute dependence."
+summary: 'A theologian and philosopher who founded general hermeneutics, the art of understanding any discourse, with grammatical and psychological interpretation and the hermeneutic circle. *On Religion* (1799) grounded religion in feeling; *The Christian Faith* named it the feeling of absolute dependence; he also translated Plato.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Schleiermacher

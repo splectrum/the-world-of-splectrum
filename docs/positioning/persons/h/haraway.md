@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-22
 title: "Donna Haraway (1944–)"
 description: "Donna Haraway, theorist of science and technology: situated knowledges and the god-trick, the Cyborg Manifesto, companion species, sympoiesis, making kin."
+summary: 'An American theorist of science and technology at the University of California, Santa Cruz, trained as a biologist. Known for "Situated Knowledges" (1988), which set partial, located knowledge against the "god-trick" of seeing everything from nowhere, for "A Cyborg Manifesto", for companion species, and for sympoiesis and the Chthulucene in *Staying with the Trouble*.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Haraway

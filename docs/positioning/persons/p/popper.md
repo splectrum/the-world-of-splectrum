@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Karl Popper (1902–1994)"
 description: "Karl Popper, philosopher of science: falsifiability, conjectures and refutations, the open society, three worlds, and the replies of his critics."
+summary: 'A philosopher of science who made falsifiability the criterion of demarcation between science and non-science: knowledge grows by conjecture and refutation. Known also for *The Open Society and Its Enemies*, the three worlds, verisimilitude, and evolutionary epistemology.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Popper

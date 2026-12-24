@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "David B. Wong (1949–)"
 description: "David Wong, philosopher: his mother and happiness, a letter opened, why there can be more than one good bridge, and getting on with one another."
+summary: 'A philosopher at Duke who defends pluralistic relativism: more than one morality can be true, within universal constraints set by human nature and the function of morality. Known for *Natural Moralities* (2006), the accommodation ideal, and comparative work on Confucian and Daoist ethics.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Wong

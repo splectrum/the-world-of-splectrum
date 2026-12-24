@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-05-27
 title: "Thomas Reid (1710–1796)"
 description: "Thomas Reid, Scottish philosopher of common sense, answered Hume's skepticism by rejecting the theory of ideas and defending direct realism."
+summary: 'The Scottish philosopher of common sense, Hume''s correspondent and critic. He rejected the theory of ideas behind Hume''s skepticism and defended direct realism in perception.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Reid

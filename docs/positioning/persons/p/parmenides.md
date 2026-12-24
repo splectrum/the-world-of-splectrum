@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-22
 title: "Parmenides (c. 6th–5th century BCE)"
 description: "Parmenides of Elea: the poem on what is, the ways of inquiry, the opinions of mortals, its readings from strict monism to the modal, Plato and Aristotle."
+summary: 'A pre-Socratic philosopher from Elea in southern Italy. His poem, in which a goddess sets out the ways of inquiry, argues that what is cannot come to be, pass away or change, and sets beside this the opinions of mortals; whether he held that only one thing exists is disputed among his readers.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Parmenides

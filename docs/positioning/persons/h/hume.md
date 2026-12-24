@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "David Hume (1711–1776)"
 description: "David Hume, philosopher: impressions and ideas, cause and habit, the self as a bundle, feeling in morals, convention, taste and religion."
+summary: 'An empiricist philosopher and historian, author of *A Treatise of Human Nature*. Known for causation as constant conjunction and habit, the problem of induction, the bundle theory of self, reason as the slave of the passions, the is–ought problem, justice as convention, and the *Dialogues Concerning Natural Religion*.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Hume

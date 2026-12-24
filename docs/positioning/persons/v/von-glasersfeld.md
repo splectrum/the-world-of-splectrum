@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-07-03
 title: "Ernst von Glasersfeld (1917–2010)"
 description: "Ernst von Glasersfeld's radical constructivism: knowledge built by the knower to fit experience, not to match an independent reality; viability, not truth."
+summary: 'A philosopher and cyberneticist who developed radical constructivism: knowledge as a construction that organises experience, judged by viability, not truth. He drew it from Piaget, whose work he interpreted in English, and from cybernetics; it shaped mathematics and science education.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Von Glasersfeld

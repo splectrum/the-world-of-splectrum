@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Stephen Wolfram (1959–)"
 description: "Stephen Wolfram, physicist: simple rules with complicated results, four kinds of behaviour, where there is no short cut, and his critics."
+summary: 'A physicist and computer scientist, creator of Mathematica and founder of Wolfram Research. *A New Kind of Science* (2002) argues that nature is best studied through simple programs such as cellular automata; known also for computational irreducibility and the Wolfram Physics Project.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Wolfram

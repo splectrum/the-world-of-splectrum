@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "W. Ross Ashby (1903–1972)"
 description: "W. Ross Ashby, psychiatrist: the kitten and the fire, a machine that adapts by chance, variety against variety, and the regulator as model."
+summary: 'A British psychiatrist who asked how behaviour comes to fit, and built a machine that adapts. Known for the homeostat and ultrastability of *Design for a Brain* (1952), the law of requisite variety of *An Introduction to Cybernetics* (1956), and the good regulator theorem (with Roger Conant).'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Ashby

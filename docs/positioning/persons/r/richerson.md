@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Peter Richerson (1943–)"
 description: "Peter Richerson, ecologist: culture as part of human biology, a changing climate, agriculture, genes led by culture, and replies to critics."
+summary: 'An ecologist who with Robert Boyd developed dual-inheritance theory, also called gene-culture coevolution, the study of culture as an evolutionary process. He is also known for tying culture and the origins of agriculture to a changing climate; *Not by Genes Alone* (2005) presents it for a general audience.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Richerson

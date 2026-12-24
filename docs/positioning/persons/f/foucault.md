@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-22
 title: "Michel Foucault (1926–1984)"
 description: "Michel Foucault, French philosopher and historian: archaeology, genealogy, discipline and power/knowledge, biopower, governmentality, care of the self."
+summary: 'A French philosopher and historian of systems of thought, professor at the Collège de France from 1970. Known for the archaeology of knowledge and the episteme (*The Order of Things*, 1966), genealogy, disciplinary power and the Panopticon (*Discipline and Punish*, 1975), power/knowledge, biopower and governmentality, and the care of the self.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Foucault

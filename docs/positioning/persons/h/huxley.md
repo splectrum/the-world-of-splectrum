@@ -2,6 +2,7 @@
 layout: default
 title: "Thomas Henry Huxley (1825–1895)"
 description: "Victorian comparative anatomist, public defender of Darwinian evolution, coiner of 'agnostic', education reformer and author of Evolution and Ethics."
+summary: 'A comparative anatomist and paleontologist, Darwin''s most visible public champion, known as "Darwin''s bulldog". He coined "agnostic", argued in *Man''s Place in Nature* (1863) for human continuity with the apes, and in *Evolution and Ethics* (1893) against deriving ethics from evolution.'
 lastmod: 2026-05-28
 ---
 

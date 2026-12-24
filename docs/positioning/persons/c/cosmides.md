@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Leda Cosmides (1957–)"
 description: "Leda Cosmides, psychologist: whether the mind has a sense for cheats, the card test and its variations, many mental tools, and her critics."
+summary: 'An American cognitive psychologist at UC Santa Barbara, where she co-directed the Center for Evolutionary Psychology with John Tooby until his death in 2023. Known for the cheater-detection experiments with the Wason selection task, social-contract theory, *The Adapted Mind* (1992), and the mind as domain-specific modules shaped by natural selection.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Cosmides

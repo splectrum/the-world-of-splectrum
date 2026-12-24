@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Sara Imari Walker"
 description: "Sara Imari Walker, physicist: when information begins to act, how much making a thing needs, things large in time, the cat and the sofa."
+summary: 'A theoretical physicist and astrobiologist who treats what life is as a problem for physics. She joined Lee Cronin''s assembly theory as a co-author from 2021, with him treats time as a material property of objects, and separates life from being alive.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Walker

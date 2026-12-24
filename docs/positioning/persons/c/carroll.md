@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Sean Carroll (1966–)"
 description: "Sean Carroll, physicist: why the past was orderly, many worlds and chance, what cannot be seen, and why baseball is real."
+summary: 'An American theoretical physicist and cosmologist, and a public communicator of physics. Known for *From Eternity to Here* (2010) on the arrow of time and the Past Hypothesis as a cosmological problem, the baby-universe scenario, and his defence of the many-worlds interpretation in *Something Deeply Hidden* (2019), and for poetic naturalism.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Carroll

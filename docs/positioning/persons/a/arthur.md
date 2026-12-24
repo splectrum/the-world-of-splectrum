@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "W. Brian Arthur (1945–)"
 description: "W. Brian Arthur, economist: increasing returns, how markets get locked in, the bar problem, and technology made out of technology."
+summary: 'An economist at Stanford and the Santa Fe Institute, where he led the first economics programme. Known for increasing returns, lock-in and path dependence, the Santa Fe Artificial Stock Market, combinatorial evolution in *The Nature of Technology* (2009), and complexity economics.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Arthur

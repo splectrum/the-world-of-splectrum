@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-05-29
 title: "James Clark (1964–)"
 description: "British software engineer James Clark: tech lead of the W3C group behind XML, editor of XSLT 1.0 and XPath 1.0, author of expat, RELAX NG and groff."
+summary: 'A British software engineer, technical lead of the W3C working group that produced XML and editor of XSLT 1.0 and, with Steven DeRose, of XPath 1.0. Known also for open-source tools: the expat parser, the RELAX NG schema language, groff, and Jade for SGML.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Clark

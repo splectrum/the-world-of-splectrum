@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-10-27
 title: "Isaac Newton (1642–1727)"
 description: "Newton named his work natural philosophy: laws, gravity and a method held to the phenomena, with absolute space, God and final causes still inside."
+summary: 'The natural philosopher and mathematician of the *Principia* (1687): the laws of motion, universal gravitation, the Rules of Reasoning and "hypotheses non fingo", absolute space and time, and God within natural philosophy. He also worked out the calculus and wrote on light and colours.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Newton

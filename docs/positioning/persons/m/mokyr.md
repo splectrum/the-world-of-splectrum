@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-09-29
 title: "Joel Mokyr (1946–)"
 description: "Economic historian of technology: The Lever of Riches, useful knowledge and the Industrial Enlightenment, A Culture of Growth, and the 2025 Nobel prize."
+summary: 'An economic historian of technology and growth who shared the 2025 Nobel prize in economics. Known for macroinventions and microinventions (*The Lever of Riches*), propositional and prescriptive useful knowledge, the Industrial Enlightenment, *A Culture of Growth* (2016), and technology as an evolutionary process.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Mokyr

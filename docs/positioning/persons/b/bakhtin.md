@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Mikhail Bakhtin (1895–1975)"
 description: "Mikhail Bakhtin, philosopher and literary scholar: what I cannot see of myself, words that belong half to others, Dostoevsky's voices, and carnival."
+summary: 'A Russian philosopher and literary theorist, suppressed under Stalin and rediscovered in the 1960s, for whom meaning lives in dialogue. Known for dialogism and the utterance, the polyphonic novel of *Problems of Dostoevsky''s Poetics*, heteroglossia, the chronotope, carnival, and outsideness.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Bakhtin

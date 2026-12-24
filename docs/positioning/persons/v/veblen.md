@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Thorstein Veblen (1857–1929)"
 description: "Thorstein Veblen, economist: the silver spoon and the lawn, the pleasure in good work, habits that come too late, and the lightning calculator."
+summary: 'An economist and sociologist who treated institutions as habits of thought and asked "Why is economics not an evolutionary science?" (1898). *The Theory of the Leisure Class* (1899) analysed conspicuous consumption and pecuniary emulation.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Veblen

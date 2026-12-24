@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-05-29
 title: "Doug Cutting (1961–)"
 description: "American software engineer who created the open-source projects Lucene, Nutch, Hadoop and Avro, the infrastructure of text search and big-data processing."
+summary: 'An American software engineer who chaired the Apache Software Foundation from 2010. Known for the open-source projects he created or co-created: the Lucene search library, the Nutch web crawler, Hadoop for distributed storage and processing of large datasets, and the Avro serialization system.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Cutting

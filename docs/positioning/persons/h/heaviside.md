@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-22
 title: "Oliver Heaviside (1850–1925)"
 description: "Oliver Heaviside, English physicist: Maxwell's equations in vector form, vectors against quaternions, the operational calculus, the Heaviside layer."
+summary: 'A self-taught English physicist and former telegraph operator who recast Maxwell''s electromagnetic theory in the four vector equations now called Maxwell''s equations. Known also for vector analysis, developed independently of Gibbs and defended against the quaternionists, for the operational calculus, and for the conducting layer of the upper atmosphere that carries his name.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Heaviside

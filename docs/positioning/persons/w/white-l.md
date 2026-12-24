@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-09-30
 title: "Leslie White (1900–1975)"
 description: "Leslie White revived cultural evolution against the Boasians: the energy law of cultural evolution, the symbol as the basis of culture, and culturology."
+summary: 'An anthropologist and critic of the Boasian school. Known for the energy law of cultural evolution, usually taken as the founding statement of neo-evolutionism, for his essay on the symbol, and for culturology, the study of culture as a level of reality with its own laws.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > White (L.)

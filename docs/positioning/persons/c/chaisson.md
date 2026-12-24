@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-10-12
 title: "Eric Chaisson (1946–)"
 description: "American astrophysicist Eric Chaisson: cosmic evolution from radiation to society, energy rate density as a measure of complexity, and big history."
+summary: 'An American astrophysicist and co-author of the textbook *Astronomy Today*. Known for cosmic evolution, the history of the universe told in seven epochs from radiation to society, energy rate density as a measure of complexity, selection widened to preferential interaction, and his part in big history.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Chaisson

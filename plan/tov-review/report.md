@@ -1,0 +1,50 @@
+# Tone-of-voice review: report and recommendations
+
+Goes with `plan.md`. Verdicts: **keep** (a sentence or two), **light** (edits within the present structure), **rewrite** (form or register redone, facts and references stay).
+
+## Recommendations so far
+
+1. **What a person page is for** (settled by Jules, 2026-12-24): a short biography, then the main contributions to ideas, distilled; little of disputes, timelines and detail; more detail where links from other pages bring it; references and links matter. Now in `process/page-structure.md` § Person page. The voice files and the reviewer agent were brought in line the same day.
+   **Model pages.** The list in `tone-of-voice/standards.md` names passages that tell a dispute well, not whole pages. Tajfel l.14 (misconduct) runs against *Ideas first* (Jules, 2026-12-23, `process/page-structure.md`), and Bowlby is told largely in quotations. The list needs whole-page models per kind.
+2. **An idea stands under its usual name**, in the heading or the bold term, and is stated before its example. This is the main fault of the rebuilt pages, and `process/page-structure.md` could say it outright.
+3. **The opposite fault: quotation chains.** Davidson names one encyclopedia author 19 times. The new person pages of 2026-12-22 looked at so far (Tajfel, Bowlby, Fitch, Feynman, Vernadsky, Hutton, Oparin) quote heavily too. To be judged in the review.
+4. **Person pages grow where the site uses them** (Jules, 2026-12-24). For the tone-of-voice files: a new person page starts from the guidelines only (short biography, main ideas, references). As other pages come to depend on the person and highlight specific points, the person page is updated so that those points are well represented there. It gains detail where it matters for the site, and nowhere else. What follows from it:
+   - Writing or changing a page that leans on a person includes checking, and where needed updating, that person's page.
+   - The review tests both directions: does the page hold what the passages linking to it expect, and is its extra detail there because something uses it?
+   - Example: the first rework of Woese cut the Asgard archaea, which *Common Descent* says are told there; the check of inbound links brought them back.
+   - The rule is in `process/page-structure.md` § Person page, `tone-of-voice/positioning-section.md` and the reviewer agent.
+
+## Persons
+
+**The 160 pages rebuilt on 2026-12-23.** Reviewed 2026-12-24 under the settled rules by twenty reviewers. Saussure is done as a model; of the other 159: **118 rewrite, 41 light, 0 keep**. The full reports, per page the names to restore, the inbound gaps and what can go, are in `persons/01.md` to `20.md`; the number after a name below is its report.
+
+- **Rewrite:** anderson 10, aristotle 2, arthur 8, ashby 9, axelrod 1, baars 2, bak 8, bakhtin 7, barabasi 19, bateson 20, bateson-w 4, bedau 16, bell 17, berlin 17, bertalanffy 14, bohm 19, bohr 3, boltzmann 9, bradley 3, broad 2, carroll 6, castoriadis 14, chomsky 3, cohen 8, connolly 1, cosmides 19, crick 3, cronin 12, dawkins 18, de-man 20, deleuze 1, dilthey 14, durkheim 18, eddington 6, edelman 7, eilenberg 7, eldredge 20, fisher 5, galton 17, garfield 15, gell-mann 9, goethe 15, haldane 9, hayek 7, heisenberg 11, henrich 6, heraclitus 16, hobbes 12, holland 1, holling 13, hull 4, hume 16, hutcheson 11, huxley-j 16, jakobson 3, jung 18, kauffman 8, kelly 6, kimura 12, kropotkin 4, langton 1, laski 9, lawvere 11, leibniz 12, levi-strauss 2, lewontin 13, lorenz 20, loschmidt 11, lovelock 5, macarthur 3, marcuse 18, maturana 16, maxwell 18, mendel 2, mitchell 8, moffett 19, morgan 10, murdoch 5, nagarjuna 6, nietzsche 15, nishida 20, nussbaum 11, oakeshott 16, ostrom 5, pauli 18, pearson 15, penrose 1, planck 4, plato 5, prigogine 19, ranciere 13, renouvier 15, ricoeur 19, sandel 11, sankara 4, sapolsky 2, sartre 20, schelling 16, schiller 13, schumpeter 16, sebeok 13, smith-adam 10, sumner 10, tomasello 6, varela 17, veblen 15, von-foerster 14, von-neumann 7, vygotsky 9, walker 17, wheeler 18, wiener 2, williams-b 12, wilson-jm 5, wolfram 3, wong 12, zenil 7, zermelo 13.
+- **Light:** bartlett 17, brandom 3, carnap 8, chalmers 9, darwin 1, dennett 19, derrida 10, dewey 13, einstein 7, fichte 12, fodor 5, frege 14, goodman 8, jonas 6, kierkegaard 12, levinas 10, locke 15, luhmann 8, lyell 17, lyotard 9, macintyre 14, malthus 4, mayr 14, ohta 7, piaget 5, pinker 10, polanyi 17, popper 11, proudhon 20, putnam 6, richerson 19, russell 4, searle 10, sellars 13, sen 14, skinner 11, spencer 20, taylor 18, williams 2, wilson-ds 4, wynne-edwards 15.
+
+What the reports agree on:
+
+- On the rewrites the idea is told but not named: headings and labels are images or questions, the example comes first, the usual term is late or missing. On most of the light ones the form is right and quotations or critics' exchanges take too much room.
+- The summaries in `docs/positioning/persons/index.md` still carry the lost names: the checklist for each rework. The older versions have the names too, but their unchecked claims do not come back with them.
+- The descriptions in the front matter repeat the images and are redone with the page. Links to subject pages have often gone from the body and come back with it.
+- **First in line, because another page says something is told there and it is missing or thin:** frege, wilson-ds, lovelock, pinker, skinner, mayr, bakhtin, leibniz, von-neumann, carnap, taylor. Then the pages the seed and close-affinity rings lean on: nishida, kelly, tomasello, nagarjuna, carroll, fichte, wong, williams-b, planck, prigogine. Kauffman backs the post of 2026-12-24.
+- Three links went to the wrong person and are corrected: G. A. Cohen (politics, authority), Bernard Williams (*Ethics*), Andy Clark (Chalmers).
+- **For Jules (ring wording):** *The turn in science* calls the quantum "the move that removes the catastrophe" (so does the post of 2026-04-26), while the Planck page reports that the catastrophe played no part in his work. *Interrelational pluralism* and the aesthetics ring quote Bateson as "a difference that makes a difference", his page has "which makes": to be checked at the source first.
+
+**The trial before it.** Trial, 2026-12-24: two reviewers, the same eight pages, the same verdict on all eight.
+
+| Page | Verdict | Main reason | Lost |
+|---|---|---|---|
+| Saussure | keep; reworked 2026-12-24 as the proposed thinker model | too many quotations and too much reception for the settled purpose | Lévi-Strauss, Barthes, Lacan as heirs; "laryngeals" |
+| Woese | not reviewed; reworked 2026-12-24 as the proposed scientist model | long life section, closer on the disputes | source-checked 2026-12-24 |
+| Goodman | light | irrealism only quoted, not explained; "Did we make the stars?" hides the critics; the exchange told blow by blow | projectibility, density and articulation, art as a way of knowing under its own name |
+| Davidson | light | told through Malpas; quotations relayed; Reception too long | nothing |
+| Varela | rewrite | headings and labels are images; ideas unnamed | enactivism, embodied cognition, structural coupling, cognition without representation, the hard problem, Husserl and Merleau-Ponty, Mind and Life Institute, main books |
+| Nussbaum | rewrite | opening does not say who she is; "capabilities approach" absent | the ten capabilities by name, threshold, dignity, emotions as judgements, political liberalism, universalism, main books |
+| Sapolsky | rewrite | told as a post; findings as anecdotes | explanation by layers, stress physiology, rank and health, culture in the Forest Troop, quarantine instead of retribution |
+
+## Subjects
+
+| Page | Verdict | Main reason | Lost |
+|---|---|---|---|
+| Epistemology | rewrite | positions told but not named; riddle headings; addressed to "you" | justified true belief, scepticism, foundationalism, coherentism, internalism, testimony, contextualism, fallibilism, situated knowledges, division of cognitive labour |
+| Mutualism, social and economic | rewrite | never says what mutualism is; headings hide the strands | anarchism, First International and Bakunin, individualist anarchism, Spooner, mutual credit, Owen, the Rochdale principles, labour theory of value, solidarity economy, Sahlins |

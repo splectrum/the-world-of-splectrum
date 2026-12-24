@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Nishida Kitarō (1870–1945)"
 description: "Nishida Kitarō, philosopher of the Kyoto School: hearing before one knows it, where things are, and a world that makes itself."
+summary: 'A Japanese philosopher whose chair at Kyoto became the founding seat of the Kyoto School. Known for pure experience in *An Inquiry into the Good* (1911), the logic of place (*basho*), absolute nothingness, action-intuition and absolutely contradictory self-identity.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Nishida

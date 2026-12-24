@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-22
 title: "David Wallace (1976–)"
 description: "David Wallace, philosopher of physics: the Everett interpretation, worlds as emergent patterns, the Born rule from decision theory, thermodynamics."
+summary: 'A philosopher of physics at Pittsburgh, trained as a physicist at Oxford. Known for *The Emergent Multiverse* (2012), a defence of the Everett (many-worlds) interpretation in which worlds are patterns that emerge through decoherence, for a decision-theoretic derivation of the Born rule, developed from Deutsch''s, and for work on statistical mechanics and black hole thermodynamics.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Wallace (David)

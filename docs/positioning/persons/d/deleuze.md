@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Gilles Deleuze (1925–1995)"
 description: "Gilles Deleuze, philosopher: difference before things, the virtual, wanting a dress, the wasp and the orchid, and making concepts."
+summary: 'A philosopher of difference: *Difference and Repetition* (1968) treats difference as prior to identity. With Félix Guattari he wrote *Anti-Oedipus* (1972) and *A Thousand Plateaus* (1980), known for the rhizome and the assemblage.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Deleuze

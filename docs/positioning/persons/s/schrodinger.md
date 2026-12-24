@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-10-27
 title: "Erwin Schrödinger (1887–1961)"
 description: "Erwin Schrödinger, Austrian physicist, gave quantum mechanics its wave equation and in What is Life? asked the question that shaped molecular biology."
+summary: 'An Austrian physicist who gave quantum mechanics its wave equation (1926), shared the 1933 Nobel Prize in Physics, and devised the cat thought experiment against the Copenhagen interpretation. His *What is Life?* (1944), with negative entropy and the aperiodic crystal, drew physicists into molecular biology.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Schrödinger

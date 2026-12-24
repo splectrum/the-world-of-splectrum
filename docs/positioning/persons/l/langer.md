@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-06-22
 title: "Susanne K. Langer (1895–1985)"
 description: "American philosopher of art and mind: discursive and presentational symbolism, art as forms symbolic of human feeling, and the late biology of mind."
+summary: 'A philosopher of art and mind. *Philosophy in a New Key* (1942) distinguished discursive from presentational symbolism; *Feeling and Form* (1953) defined art as "the creation of forms symbolic of human feeling"; *Mind* traced feeling back to organic life.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Langer

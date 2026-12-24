@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Wilhelm Dilthey (1833–1911)"
 description: "Wilhelm Dilthey, philosopher: explaining nature and understanding people, from outside to inside, chairs in a room, and a dream of three groups."
+summary: 'A philosopher of the human sciences (*Geisteswissenschaften*), which he held understand (*Verstehen*) where the natural sciences explain (*Erklären*). Known for lived experience and expression, the "critique of historical reason", objective spirit, and as a forerunner of twentieth-century hermeneutics.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Dilthey

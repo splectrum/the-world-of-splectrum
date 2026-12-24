@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-22
 title: "H. Dieter Zeh (1932–2018)"
 description: "H. Dieter Zeh, German physicist: the 1970 paper at the root of decoherence, an Everettian many-minds reading of quantum theory, the direction of time."
+summary: 'A German theoretical physicist at Heidelberg whose paper of 1970 laid the foundation of the theory of decoherence: macroscopic systems are never isolated, and entanglement with the environment decouples the components of a superposition. Known also for an Everettian "many minds" reading of quantum theory and for *The Physical Basis of the Direction of Time* (1989).'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Zeh

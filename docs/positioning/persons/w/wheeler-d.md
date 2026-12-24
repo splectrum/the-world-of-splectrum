@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-05-27
 title: "David Wheeler (1927–2004)"
 description: "David Wheeler, British computer scientist: the first assembler, the invention of the subroutine, the Wheeler jump, and programming on the EDSAC."
+summary: 'A Cambridge computer scientist on the EDSAC team who wrote the first assembler, the 31-instruction initial orders of 1949, and invented the subroutine and the Wheeler jump. Co-author of the first textbook on programming (1951).'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Wheeler (David)

@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Bernard Williams (1929–2003)"
 description: "Bernard Williams, philosopher: Jim and George, one thought too many, what counts as a reason, luck, and why tell the truth."
+summary: 'A British moral philosopher and critic of systematic moral theory, utilitarian and Kantian alike. Known for integrity, "one thought too many", internal and external reasons, moral luck, thick ethical concepts, *Ethics and the Limits of Philosophy*, and later *Truth and Truthfulness* and political realism.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Williams (Bernard)

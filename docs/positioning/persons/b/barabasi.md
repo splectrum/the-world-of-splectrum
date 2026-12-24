@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Albert-László Barabási (1967–)"
 description: "Albert-László Barabási, physicist: networks with hubs, why the rich get richer, strength against accident and weakness against attack."
+summary: 'A physicist and network scientist who with Réka Albert described scale-free networks and preferential attachment (1999), and showed their robustness to random failure and vulnerability to targeted attack. He wrote *Linked* (2002) and the textbook *Network Science* (2016).'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Barabási

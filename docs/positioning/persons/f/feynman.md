@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-22
 title: "Richard Feynman (1918–1988)"
 description: "Richard Feynman, American physicist: path integrals, Feynman diagrams and quantum electrodynamics, the absorber theory, partons, quantum simulation."
+summary: 'An American theoretical physicist at Cornell and Caltech who shared the 1965 Nobel Prize for quantum electrodynamics. Known for Feynman diagrams, the path-integral formulation of quantum mechanics, the Wheeler–Feynman absorber theory, partons, an early proposal of quantum simulation, and *The Feynman Lectures on Physics*.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Feynman

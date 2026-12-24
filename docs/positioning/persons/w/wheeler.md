@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "John Archibald Wheeler (1911–2008)"
 description: "John Wheeler, physicist: matter as curved space, the choice that comes late, twenty questions with no word, it from bit, and his critics."
+summary: 'A physicist of nuclear fission (the liquid-drop model, with Bohr), general relativity and quantum gravity: geometrodynamics, quantum foam, the Wheeler-DeWitt equation. He proposed the delayed-choice experiment, "it from bit" and the participatory universe, and made the name "black hole" current.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Wheeler (John Archibald)

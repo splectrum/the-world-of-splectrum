@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "William Graham Sumner (1840–1910)"
 description: "William Graham Sumner, sociologist: the Forgotten Man, the thread and the drunkard, habits that make things right, and we and they."
+summary: 'An American sociologist and political economist at Yale. *What Social Classes Owe to Each Other* (1883) argued for laissez-faire; essays of the same years spoke of the survival of the fittest, later labelled Social Darwinism. *Folkways* (1906) set out folkways and mores and made the word ethnocentrism known.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Sumner

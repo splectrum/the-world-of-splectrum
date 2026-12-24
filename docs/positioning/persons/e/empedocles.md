@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-10-05
 title: "Empedocles (c. 494–c. 434 BCE)"
 description: "Empedocles, Greek philosopher, explained the world as four elements drawn together by Love and driven apart by Strife, in cycles of union and separation."
+summary: 'A pre-Socratic philosopher, poet and physician of Acragas in Sicily. He held that all things are mixtures of four eternal elements, earth, water, air and fire, joined by Love and driven apart by Strife in a cosmic cycle: an early pluralism.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Empedocles

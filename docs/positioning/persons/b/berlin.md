@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Isaiah Berlin (1909–1997)"
 description: "Isaiah Berlin, philosopher and historian of ideas: the great puzzle, wolves and lambs, values that collide, and two kinds of liberty."
+summary: 'An Oxford philosopher and historian of ideas. Known for value pluralism and the incommensurability of genuine values, the negative and positive liberty of "Two Concepts of Liberty" (1958), and his studies of the Counter-Enlightenment.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Berlin

@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Joseph Henrich"
 description: "Joseph Henrich, anthropologist: who the people in psychology are, dividing money, why nobody is clever enough alone, and whom one imitates."
+summary: 'An anthropologist at Harvard who studies cultural evolution. With Steven Heine and Ara Norenzayan he coined "WEIRD" (2010). *The Secret of Our Success* (2015) argues for cumulative culture and the cultural brain; *The WEIRDest People in the World* (2020) traces Western psychology to the medieval Church''s marriage and family programme.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Henrich

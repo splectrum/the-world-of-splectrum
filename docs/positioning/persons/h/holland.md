@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "John Holland (1929–2015)"
 description: "John Holland, computer scientist: designs that mate, building blocks, rules that compete, patterns in chess, and how his idea was tested."
+summary: 'A computer scientist and complex-systems researcher at Michigan and the Santa Fe Institute. *Adaptation in Natural and Artificial Systems* (1975) formalised the genetic algorithm and the schema theorem; later came classifier systems, internal models, the CAS framework of *Hidden Order*, and emergence.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Holland

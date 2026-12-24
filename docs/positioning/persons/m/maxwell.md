@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "James Clerk Maxwell (1831–1879)"
 description: "James Clerk Maxwell, physicist: the field between things, light as a wave in it, the statistics of gases, the demon, and governors."
+summary: 'A Scottish physicist who unified electricity, magnetism and light in the electromagnetic field equations. He derived the Maxwell velocity distribution in the kinetic theory of gases and devised Maxwell''s demon, a thought experiment on the second law of thermodynamics.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Maxwell

@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-22
 title: "Benedict Anderson (1936–2015)"
 description: "Benedict Anderson, scholar of Indonesia and of nationalism: Imagined Communities (1983), the nation as imagined community, print-capitalism, the critics."
+summary: 'A scholar of Indonesia and Southeast Asia at Cornell, born in China to an Irish father and an English mother. Known for *Imagined Communities* (1983): the nation as an imagined political community, limited and sovereign, made thinkable by print-capitalism, the newspaper and the novel; and for placing the first nationalisms in the Americas.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Anderson (Benedict)

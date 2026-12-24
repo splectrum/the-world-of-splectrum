@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-09-30
 title: "Oswald Spengler (1880–1936)"
 description: "Oswald Spengler's The Decline of the West: cultures as organisms with a fixed life course, culture and civilisation, the prime symbol, Man and Technics."
+summary: 'A philosopher of history whose *The Decline of the West* (1918–22), a morphology of history after Goethe, read world history as the lives of separate high Cultures, each with its prime symbol and a fixed course ending in Civilisation. *Man and Technics* (1931) followed.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Spengler

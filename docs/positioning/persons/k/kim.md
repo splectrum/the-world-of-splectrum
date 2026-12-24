@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-22
 title: "Jaegwon Kim (1934–2019)"
 description: "Korean-American philosopher of mind: the causal exclusion argument, supervenience, the critique of non-reductive physicalism, and functional reduction."
+summary: 'A philosopher of mind whose causal exclusion argument, set out in *Mind in a Physical World* (1998), challenged non-reductive physicalism: an irreducible mental cause is pre-empted by its physical base. Known also for formalising supervenience and for functional reduction.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Kim

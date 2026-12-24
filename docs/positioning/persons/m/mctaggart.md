@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-22
 title: "J. M. E. McTaggart (1866–1925)"
 description: "J. M. E. McTaggart, Cambridge philosopher: the A series and B series, the argument for the unreality of time, Hegel studies, The Nature of Existence."
+summary: 'A Cambridge idealist philosopher, teacher of Russell, Moore and Broad. Known for "The unreality of time" (1908), which distinguished the A series (past, present, future) from the B series (earlier, later) and argued that time is unreal, and for *The Nature of Existence*, in which reality consists of selves bound by love.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > McTaggart

@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Samuel Eilenberg (1913–1998)"
 description: "Samuel Eilenberg, mathematician: things and arrows, translating one field into another, what natural means, and what a method must do."
+summary: 'A Polish-born mathematician who with Saunders Mac Lane created category theory, introducing categories, functors and natural transformations. Known also for the Eilenberg-Steenrod axioms for homology, homological algebra with Henri Cartan, and automata theory and formal languages.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Eilenberg

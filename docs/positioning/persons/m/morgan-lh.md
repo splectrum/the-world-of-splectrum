@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-09-30
 title: "Lewis Henry Morgan (1818–1881)"
 description: "American anthropologist: the League of the Iroquois, the comparative study of kinship systems, and Ancient Society's stages from savagery to civilisation."
+summary: 'An American anthropologist who studied the Iroquois and compared kinship systems across the world, distinguishing classificatory from descriptive systems. *Ancient Society* (1877) ordered human history in ethnical periods from savagery through barbarism to civilisation; Engels built on it.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Morgan (L. H.)

@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Mark W. Moffett (1958–)"
 description: "Mark Moffett, biologist of ants: what makes a society, knowing members by sight or by sign, the ant supercolony, war, and the canopy."
+summary: 'A tropical biologist and field photographer, a student of E. O. Wilson, who asks what a society is. Known for anonymous societies held together by shared identity markers, in ants and humans, against societies of individual recognition (*The Human Swarm*, 2019), and for canopy ecology.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Moffett

@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-05-28
 title: "Michael Ghiselin (1939–2024)"
 description: "American biologist and philosopher of biology: the species-as-individuals thesis and The Economy of Nature and the Evolution of Sex."
+summary: 'A biologist and philosopher of biology who argued in 1974 that species are not natural kinds but individuals, an argument David Hull developed from 1976. Author of *The Economy of Nature and the Evolution of Sex*, and a systematist of opisthobranch molluscs (sea slugs).'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Ghiselin

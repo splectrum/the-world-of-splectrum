@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Charles Renouvier (1815–1903)"
 description: "Charles Renouvier, philosopher: nothing by itself, a number of stars, holding on to a thought, the wager on freedom, and a history that never was."
+summary: 'A French philosopher who built his system, neo-criticism, outside the university: Kant without the thing-in-itself or the actual infinite, with relation as the master category and a doctrine of free will at its centre. He coined *uchronie*, ended in personalism, and was a decisive influence on William James.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Renouvier

@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-05-26
 title: "Theodosius Dobzhansky (1900–1975)"
 description: "Ukrainian-American geneticist of Genetics and the Origin of Species and the line 'nothing in biology makes sense except in the light of evolution'."
+summary: 'A geneticist and evolutionary biologist whose *Genetics and the Origin of Species* (1937) joined mathematical population genetics to field studies of *Drosophila*, a bridge work of the Modern Synthesis. Known for isolating mechanisms and "Nothing in biology makes sense except in the light of evolution".'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Dobzhansky

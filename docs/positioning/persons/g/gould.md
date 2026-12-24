@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Stephen Jay Gould (1941–2002)"
 description: "American paleontologist and evolutionary biologist: punctuated equilibrium, the Spandrels critique, contingency, hierarchy theory, and popular science."
+summary: 'A paleontologist, evolutionary biologist and essayist. Known for punctuated equilibrium (with Niles Eldredge), the Spandrels critique of adaptationism (with Lewontin), contingency and the replayed tape of *Wonderful Life*, hierarchy theory and species selection, and his "This View of Life" essays.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Gould

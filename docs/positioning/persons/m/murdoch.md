@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Iris Murdoch (1919–1999)"
 description: "Iris Murdoch, philosopher and novelist: seeing before choosing, the mother-in-law, a just and loving gaze, the kestrel, and the Good."
+summary: 'A philosopher and novelist who placed moral life in attention, a just and loving gaze, before any choice. Known for *The Sovereignty of Good* (1970), unselfing, the example of the mother-in-law, art and morality, and novels such as *The Sea, the Sea* (1978).'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Murdoch

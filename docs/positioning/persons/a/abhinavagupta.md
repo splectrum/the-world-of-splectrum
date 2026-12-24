@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-08-20
 title: "Abhinavagupta (c. 950–c. 1016)"
 description: "Kashmiri Shaiva philosopher and aesthetician: the rasa theory of aesthetic experience, sadharanikarana, the Tantraloka, and non-dual recognition."
+summary: 'A philosopher of non-dual Kashmir Shaivism and of Indian aesthetics, active around the turn of the eleventh century. Known for the *Tantraloka*, the summa of the Trika system, the philosophy of recognition, and his commentaries on rasa: aesthetic experience as generalisation (*sadharanikarana*), *dhvani* or suggestion, and *shanta*, the ninth rasa.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Abhinavagupta

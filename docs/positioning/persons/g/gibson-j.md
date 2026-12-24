@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-08-24
 title: "James J. Gibson (1904–1979)"
 description: "James J. Gibson's ecological psychology: direct perception from the ambient optic array, ecological optics, affordances, and perception-action coupling."
+summary: 'A psychologist whose ecological approach, the root of ecological psychology, holds that perception is the direct pickup of information in the ambient optic array, not inference from a poor image. Known for optic flow, invariants, affordances, and *The Ecological Approach to Visual Perception* (1979).'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Gibson, James J.

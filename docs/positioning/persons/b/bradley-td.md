@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-19
 title: "Tai-Danae Bradley"
 description: "Tai-Danae Bradley: language as a category of texts enriched over probabilities, formal concepts, magnitude and entropy, and the Math3ma blog."
+summary: 'A mathematician who applies category theory to language and to the text statistics language models learn from. Known for treating language as a category of texts enriched over probabilities (with Terilla and Vlassopoulos, 2021), for work on formal concepts in text statistics and on the magnitude and entropy of such categories, and for the Math3ma blog.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Tai-Danae Bradley

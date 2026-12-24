@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "V. C. Wynne-Edwards (1906–1997)"
 description: "V. C. Wynne-Edwards, zoologist: animals that keep their own numbers in check, displays as a census, group selection, and the critics."
+summary: 'A zoologist whose *Animal Dispersion in Relation to Social Behaviour* (1962) argued that animals regulate their own numbers for the good of the group, through group selection and displays that work as a census. John Maynard Smith and George C. Williams answered that selection between groups is nearly always too weak.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Wynne-Edwards

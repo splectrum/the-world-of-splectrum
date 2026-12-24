@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-16
 title: "R. G. Collingwood (1889–1943)"
 description: "Collingwood identified art with expression and language with art — failed expression produces corrupt consciousness, the worst disease of mind."
+summary: 'An Oxford philosopher, historian and archaeologist of Roman Britain. Known for the expression theory of *The Principles of Art* (1938): art as expression, art and language as one, corrupt consciousness; for re-enactment in *The Idea of History*, and for metaphysics as the study of absolute presuppositions.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Collingwood

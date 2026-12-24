@@ -26,6 +26,8 @@ Lives in `plan/`, one folder per topic; discussion captures not yet placed go to
 
 - [ ] **Points from the rebuild rounds** (2026-12-23): the seed, ring, glossary and post wording the rebuilt pages no longer support, and the theses set aside, go to Jules one point at a time: `submissions/rebuild-rounds-author-points.md`. Outside the batches, still open: the light findings of 2d and 2e, among them *Indigenous North America* and the pages without critics (`submissions/site-review-2026-12-24.md`).
 
+- [ ] **Tone-of-voice review of the whole site** (Jules, 2026-12-24), active — `plan/tov-review/`: section by section, persons first; failed pages rebuilt where possible. Plan and order in `plan.md`, verdicts and recommendations in `report.md`. The pages rebuilt on 2026-12-23 are not deployed before their rework.
+
 - [ ] **New person pages** — `plan/thursday-sweeps/plan.md`: the remaining candidates (`plan/person-housekeeping/candidates.md`), with the brief for a page.
 
 - [ ] **Life** — active: next deciding which homes get pages and which persons are discussed, then origin of life in the broad sense (religious and non-Western accounts included) as its own subsection. `plan/life/`: the life doorway (`life-meta-subject.md`), the definitions collected (`definitions-of-life-research.md`), the homes of the word (`homes-of-life-research.md`), origin of life with two post candidates.

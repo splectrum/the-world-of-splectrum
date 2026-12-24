@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Johann Gottlieb Fichte (1762–1814)"
 description: "Johann Gottlieb Fichte, German philosopher after Kant: the I that posits itself, the not-I, the summons of others, language and nation, and critics."
+summary: 'The philosopher who made self-positing the starting point of philosophy, Kant''s immediate successor and a bridge to German idealism. Known for the I that posits itself and the not-I, the three principles of the *Wissenschaftslehre*, striving, and the primacy of the practical.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Fichte

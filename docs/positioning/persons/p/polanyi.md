@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Michael Polanyi (1891–1976)"
 description: "Michael Polanyi, chemist and philosopher: tacit knowing, personal knowledge, levels in living things, the republic of science, and his critics."
+summary: 'A Hungarian-born physical chemist who turned to philosophy at Manchester. Known for tacit knowledge ("we can know more than we can tell"), *Personal Knowledge* (1958), indwelling, emergence, and the republic of science, coordinated without central planning.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Polanyi

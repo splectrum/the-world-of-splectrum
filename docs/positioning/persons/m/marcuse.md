@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Herbert Marcuse (1898–1979)"
 description: "Herbert Marcuse, philosopher: more restraint than is needed, unfree and comfortable, needs that were made for us, tolerance, and art as refusal."
+summary: 'A German-American philosopher of the Frankfurt School. Known for *Eros and Civilization* (1955) and surplus repression, *One-Dimensional Man* (1964) and false needs, the Great Refusal, and *The Aesthetic Dimension* (1978); in the 1960s he was called the guru of the New Left, a title he rejected.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Marcuse

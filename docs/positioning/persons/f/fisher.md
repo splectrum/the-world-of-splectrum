@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "R. A. Fisher (1890–1962)"
 description: "Ronald A. Fisher, statistician: genes and natural selection, the fundamental theorem, runaway selection, the sex ratio, and tests of chance."
+summary: 'A statistician and geneticist. *The Genetical Theory of Natural Selection* (1930) set out the mathematics of population genetics, with the fundamental theorem and runaway sexual selection; at Rothamsted he developed analysis of variance, tests of significance and experimental design. He was a supporter of eugenics.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Fisher

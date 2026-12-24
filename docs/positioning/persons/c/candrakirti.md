@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-08-20
 title: "Candrakīrti (c. 600–c. 650 CE)"
 description: "Indian Buddhist philosopher Candrakīrti: Prāsaṅgika Madhyamaka, the Prasannapadā on Nāgārjuna, and the defence of reductio over independent argument."
+summary: 'A seventh-century Indian Buddhist philosopher of Prāsaṅgika Madhyamaka. Known for the *Prasannapadā*, his commentary on Nāgārjuna''s *Mūlamadhyamakakārikā*, the *Madhyamakāvatāra*, reductio (*prasaṅga*) against Bhāviveka''s independent arguments, the two truths, and his critique of Yogācāra.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Candrakīrti

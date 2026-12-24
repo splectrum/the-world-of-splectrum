@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-22
 title: "Timothy Williamson (1955–)"
 description: "Timothy Williamson, Oxford philosopher: knowledge first, evidence as knowledge, vagueness as ignorance, necessitism, and the philosophy of philosophy."
+summary: 'An Oxford philosopher, Wykeham Professor of Logic from 2000 to 2023. Known for knowledge-first epistemology in *Knowledge and its Limits* (2000), the view that vagueness is ignorance, the knowledge norm of assertion, necessitism, and *The Philosophy of Philosophy* (2007) on what armchair philosophy can know.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Williamson

@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Michael Tomasello (1950–)"
 description: "Michael Tomasello, psychologist: shared intentionality, cultural learning and the ratchet, language from use, and what apes know of minds."
+summary: 'A developmental and comparative psychologist who studied children and great apes side by side. He located the human difference in shared intentionality and joint attention, and is known for the usage-based theory of language acquisition against universal grammar, cultural learning and the ratchet effect.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Tomasello

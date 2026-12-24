@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-05-28
 title: "Louis de Broglie (1892–1987)"
 description: "French physicist of wave-particle duality: the de Broglie hypothesis of matter waves, the pilot-wave theory, and the step from light quanta to matter."
+summary: 'A physicist who proposed in his 1924 thesis that matter has wave properties: the de Broglie hypothesis of matter waves, with a wavelength set by momentum. He also proposed the pilot-wave theory (1927), now called the de Broglie-Bohm theory after Bohm''s 1952 reinvention.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > De Broglie

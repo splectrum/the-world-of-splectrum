@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-05-28
 title: "E. O. Wilson (1929–2021)"
 description: "E. O. Wilson, American biologist, worked on ants, island biogeography and sociobiology, championed biodiversity and turned late to group selection."
+summary: 'A Harvard biologist of ants, and with Robert MacArthur the author of the theory of island biogeography. *Sociobiology* (1975) extended evolutionary analysis to social behaviour, humans included; late in life he turned to group selection, and he campaigned for biodiversity.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Wilson

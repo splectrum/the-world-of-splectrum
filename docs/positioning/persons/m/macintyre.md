@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Alasdair MacIntyre (1929–2025)"
 description: "Alasdair MacIntyre, moral philosopher: the disorder of moral language, practices and virtues, reason within traditions, and his critics."
+summary: 'A Scottish-American philosopher who argued in *After Virtue* (1981) that the Enlightenment project of grounding morality in universal reason had failed, and for a return to Aristotelian virtue. *Whose Justice? Which Rationality?* (1988) held rationality to be constituted within traditions, and described how a tradition meets an epistemological crisis.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > MacIntyre

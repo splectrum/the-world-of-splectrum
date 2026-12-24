@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-05-28
 title: "Robert Hazen (1948–)"
 description: "American mineralogist and astrobiologist: mineral evolution, the evolutionary system of mineralogy, mineral ecology, and his critique of assembly theory."
+summary: 'A mineralogist and astrobiologist at the Carnegie Institution for Science. Known for mineral evolution, the claim that Earth''s mineral diversity was built up in stages over geological time, the evolutionary system of mineralogy, mineral ecology, and his exchange with assembly theory over its biosignature threshold.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Hazen

@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "John Dewey (1859–1952)"
 description: "John Dewey, American philosopher: experience as interaction, inquiry, the task of philosophy, democracy and the public, art, and his critics."
+summary: 'An American pragmatist philosopher, psychologist and educational reformer. Known for experience as the interaction of a living being with its surroundings, inquiry, warranted assertibility, democracy as a way of life, *The Public and Its Problems* and *Art as Experience*.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Dewey

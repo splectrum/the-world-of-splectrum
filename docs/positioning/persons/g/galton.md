@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Francis Galton (1822–1911)"
 description: "Francis Galton, measurer of human differences: inherited talent, nature and nurture, regression, correlation, eugenics, and his critics."
+summary: 'A polymath — explorer, meteorologist, statistician — who coined the word "eugenics" in 1883. He developed regression to the mean and correlation to measure heredity and, with Pearson, the biometric approach, and wrote *Hereditary Genius* (1869); he also devised fingerprint classification.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Galton

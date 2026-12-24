@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-21
 title: "Alan Turing (1912–1954)"
 description: "Alan Turing, British mathematician, defined computability with the Turing machine and worked on codebreaking, the Turing test and morphogenesis."
+summary: 'A mathematician whose 1936 paper defined the Turing machine, proved the halting problem undecidable and resolved the Entscheidungsproblem. He led the breaking of Enigma at Bletchley Park, proposed the imitation game (the Turing test) and a reaction-diffusion account of morphogenesis.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Turing

@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Cornelius Castoriadis (1922–1997)"
 description: "Cornelius Castoriadis, philosopher: the factory and its rules, the social imaginary, creation out of nothing, the psyche, and autonomy."
+summary: 'A Greek-French philosopher and psychoanalyst, co-founder of *Socialisme ou Barbarie*. Known for *The Imaginary Institution of Society* (1975): the social imaginary, the radical imagination, and autonomy and heteronomy, autonomy being a society''s conscious self-institution.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Castoriadis

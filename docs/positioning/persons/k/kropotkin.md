@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Peter Kropotkin (1842–1921)"
 description: "Peter Kropotkin, geographer and anarchist: mutual aid in nature and history, free agreement without government, needs above works, and critics."
+summary: 'A geographer and anarchist theorist. *Mutual Aid* (1902) argued, against Huxley, that mutual aid is most probably a more important factor of evolution than struggle within a species; *The Conquest of Bread* (1892) set out anarchist communism, with voluntary federation and decentralised production.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Kropotkin

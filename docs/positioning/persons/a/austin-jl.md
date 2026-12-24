@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-07-03
 title: "J. L. Austin (1911–1960)"
 description: "J. L. Austin, founder of speech act theory and of Oxford ordinary-language philosophy, who showed that saying is often doing: performatives, illocution."
+summary: 'An English philosopher of the Oxford school of ordinary-language philosophy. Known for the speech act theory of *How to Do Things with Words* (1962): performatives and constatives, locutionary, illocutionary and perlocutionary acts; for "A Plea for Excuses", and for the attack on sense-data in *Sense and Sensibilia*.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Austin

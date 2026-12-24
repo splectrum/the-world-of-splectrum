@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Michael Sandel (1953–)"
 description: "Michael Sandel, political philosopher: the self and its ties, rights and what they serve, what money should not buy, merit, and his critics."
+summary: 'An American political philosopher at Harvard. *Liberalism and the Limits of Justice* (1982) answered Rawls with the encumbered self and a critique of liberal neutrality; he argues for civic republicanism and, in *What Money Can''t Buy* (2012), for the moral limits of markets.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Sandel

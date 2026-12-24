@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-22
 title: "Andrey Kolmogorov (1903–1987)"
 description: "Andrey Kolmogorov, Soviet mathematician: the axioms of probability, algorithmic complexity and randomness, turbulence, KAM theory, intuitionistic logic."
+summary: 'A Soviet mathematician at Moscow. Known for the axioms of probability (1933), Kolmogorov complexity and the algorithmic account of randomness, the 1941 theory of turbulence, KAM theory, Kolmogorov–Sinai entropy, and the reading of intuitionistic logic as a calculus of problems.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Kolmogorov

@@ -1,0 +1,10 @@
+{%- comment -%}
+The person's summary, stored once in the front matter of the person page (`summary:`). On the person page, right under the H1: {% raw %}{% include person-summary.html %}{% endraw %}. In an entry of the persons page: {% raw %}{% include person-summary.html of="s/saussure" %}{% endraw %}.
+{%- endcomment -%}
+{%- if include.of -%}
+{%- assign person_url = "/positioning/persons/" | append: include.of | append: "/" -%}
+{%- assign person = site.pages | where: "url", person_url | first -%}
+{{ person.summary | markdownify | remove: "<p>" | remove: "</p>" | strip }}
+{%- else -%}
+{{ page.summary | markdownify }}
+{%- endif -%}

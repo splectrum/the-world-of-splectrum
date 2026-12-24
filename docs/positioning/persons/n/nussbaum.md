@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Martha Nussbaum (1947–)"
 description: "Martha Nussbaum, philosopher: good people can be broken like a vine, feelings are judgements, and a list of what everybody should be able to do."
+summary: 'A philosopher of ethics, political theory and classical philosophy. Known for the capabilities approach and its list of ten central human capabilities, emotions as judgments in *Upheavals of Thought*, *The Fragility of Goodness*, and, with Sen, the human development approach.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Nussbaum

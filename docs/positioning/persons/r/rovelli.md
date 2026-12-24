@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-05
 title: "Carlo Rovelli (1956–)"
 description: "Rovelli, a founder of loop quantum gravity and author of relational quantum mechanics, writes on time, entropy, meaning and philosophy."
+summary: 'An Italian theoretical physicist, a founder of loop quantum gravity and the author of relational quantum mechanics, who also works on time, entropy and the arrow of time. He writes on physics and philosophy for a wide public, from *Seven Brief Lessons on Physics* to *Helgoland*.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Rovelli

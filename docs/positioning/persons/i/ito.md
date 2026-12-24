@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-09-25
 title: "Sosuke Ito"
 description: "Japanese physicist: information thermodynamics on causal networks, thermodynamic uncertainty relations, and a geometric stochastic thermodynamics."
+summary: 'A physicist at the University of Tokyo working in stochastic thermodynamics. Known for information thermodynamics on causal networks (with Takahiro Sagawa), thermodynamic uncertainty relations, and a geometric thermodynamics that draws on information geometry and optimal transport.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Ito

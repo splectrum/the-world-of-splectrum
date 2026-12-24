@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-10-12
 title: "Jean-Baptiste Lamarck (1744–1829)"
 description: "French naturalist of the first full theory of the transformation of species: complexification, adaptation, Philosophie zoologique, and the caricature."
+summary: 'A French naturalist who set out, in *Philosophie zoologique* (1809), the first comprehensive theory of the transformation of species: a force toward complexity and the influence of circumstances, with use and disuse and the inheritance of acquired characters. He also classified the invertebrates.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Lamarck

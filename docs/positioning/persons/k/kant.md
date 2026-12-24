@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-16
 title: "Immanuel Kant (1724–1804)"
 description: "Kant asked what reason can know, do and hope: the categories, the thing-in-itself, the limits of metaphysics, the moral law, beauty, perpetual peace."
+summary: 'The Königsberg philosopher of the *Critique of Pure Reason* (1781): the Copernican revolution, the categories, the synthetic a priori, things in themselves and the limits of metaphysics. The *Groundwork* (1785) set out the categorical imperative; other works treat beauty, enlightenment and perpetual peace.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Kant

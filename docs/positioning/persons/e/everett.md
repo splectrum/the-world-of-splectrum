@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Hugh Everett III (1930–1982)"
 description: "Hugh Everett III, American physicist, proposed the relative-state formulation of quantum mechanics, later named the many-worlds interpretation."
+summary: 'A physicist whose 1957 Princeton thesis, the relative-state formulation, dropped the collapse postulate and let the universal wave function branch in measurement. Named the many-worlds interpretation by Bryce DeWitt, it was revived in the 1970s; Everett had left physics for defence work.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Everett

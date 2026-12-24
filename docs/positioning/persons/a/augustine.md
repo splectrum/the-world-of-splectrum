@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-22
 title: "Augustine (354–430)"
 description: "Augustine of Hippo: the Confessions and the City of God, time measured in the mind, si fallor sum, signs and the inner teacher, grace, the two cities."
+summary: 'A Latin Church Father from Roman North Africa, bishop of Hippo, and the author of the *Confessions* and the *City of God*. Known for the meditation on time and memory ("What then is time?"), the argument *si fallor, sum*, a theory of signs and the inner teacher, the will, grace and original sin, and the two cities.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Augustine

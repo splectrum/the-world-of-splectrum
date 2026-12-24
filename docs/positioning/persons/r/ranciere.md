@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Jacques Rancière (1940–)"
 description: "Jacques Rancière, philosopher: a joiner at the window, who may see what, the teacher who did not know, and when everything can be art."
+summary: 'A philosopher of aesthetics and politics, a student of Althusser who broke with him in *Althusser''s Lesson* (1974). Known for the distribution of the sensible, police and politics, dissensus, the equality of intelligences of *The Ignorant Schoolmaster*, and the three regimes of art.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Rancière

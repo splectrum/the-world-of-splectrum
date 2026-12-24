@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Ludwig Boltzmann (1844–1906)"
 description: "Ludwig Boltzmann, physicist: why heat goes one way, entropy as a count of ways, the lottery drum, and why the world began so improbably."
+summary: 'An Austrian physicist of statistical mechanics who read the second law of thermodynamics as statistical, with entropy as S = k log W. Known for the Boltzmann equation, the H-theorem, his answers to the reversibility and recurrence objections, and the arrow of time.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Boltzmann

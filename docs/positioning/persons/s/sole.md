@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-05-28
 title: "Ricard Solé (1962–)"
 description: "Solé maps cognitive architectures from liquid to solid — phase transitions, criticality, and the general laws underlying complex adaptive systems."
+summary: 'A complex systems scientist at Universitat Pompeu Fabra and the Santa Fe Institute, trained in physics and biology. Known for the framework of liquid and solid brains, the cognitive morphospace, criticality and phase transitions in living systems (*Phase Transitions*, 2011), and synthetic major transitions.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Solé

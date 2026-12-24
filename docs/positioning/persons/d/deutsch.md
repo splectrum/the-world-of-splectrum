@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "David Deutsch (1953–)"
 description: "David Deutsch, British physicist, described the universal quantum computer, proposed constructor theory and defends the many-worlds interpretation."
+summary: 'A physicist whose 1985 paper described the universal quantum computer and proposed the Church-Turing-Deutsch principle. A defender of the many-worlds interpretation, he also proposed constructor theory (with Chiara Marletto) and wrote *The Fabric of Reality* (1997).'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Deutsch

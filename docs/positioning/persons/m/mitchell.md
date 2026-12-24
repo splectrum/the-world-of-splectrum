@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Melanie Mitchell"
 description: "Melanie Mitchell, computer scientist: letter puzzles and what is the same, cells that vote, water under the bridge, and tests for machines."
+summary: 'A computer scientist and complexity researcher at the Santa Fe Institute. Known for the Copycat model of analogy-making (with Douglas Hofstadter), work on genetic algorithms and evolved cellular automata, tests of analogy in language models, *Complexity: A Guided Tour* (2009), and *Artificial Intelligence: A Guide for Thinking Humans* (2019).'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Mitchell

@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Thomas Hobbes (1588–1679)"
 description: "Thomas Hobbes, philosopher: bodies and motion, words and reasoning, life without a state, the covenant, and what the subject keeps."
+summary: 'An English philosopher, author of *Leviathan* (1651). Everything is body in motion, he held, and reasoning is reckoning with names. Without a common power life would be a war of every man against every man, ended only by a covenant that sets up an undivided sovereign.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Hobbes

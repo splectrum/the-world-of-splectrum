@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Wolfgang Pauli (1900–1958)"
 description: "Wolfgang Pauli, physicist: no two electrons alike, a particle to save the energy, the observer who chooses, and images behind theories."
+summary: 'A physicist among the founders of quantum mechanics, Nobel laureate (1945) for the exclusion principle. Known also for the fourth quantum number of the electron and the Pauli matrices for spin, the neutrino, the spin–statistics theorem, "not even wrong", and his long collaboration with Carl Jung.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Pauli

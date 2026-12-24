@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-22
 title: "Alfred Tarski (1901–1983)"
 description: "Alfred Tarski, Polish-American logician: the semantic conception of truth, object language and metalanguage, logical consequence, model theory."
+summary: 'A Polish-American logician and mathematician. Known for the semantic conception of truth (Convention T, satisfaction, object language and metalanguage), the undefinability of truth, the definition of logical consequence by models, his part in founding model theory, and the Banach–Tarski paradox.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Tarski

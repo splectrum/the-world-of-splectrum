@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "David Sloan Wilson (1949–)"
 description: "David Sloan Wilson, biologist: selection between groups, trait groups, multilevel selection, religion and altruism, and what makes a group work."
+summary: 'An evolutionary biologist who with Elliott Sober argued for multilevel selection in *Unto Others* (1998): selection acts on genes, organisms and groups at once. He has applied it to the evolution of religion in *Darwin''s Cathedral*, to altruism and to prosocial groups.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Wilson (D. S.)

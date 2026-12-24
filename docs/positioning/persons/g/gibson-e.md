@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-08-24
 title: "Eleanor J. Gibson (1910–2002)"
 description: "Eleanor Gibson's perceptual learning as differentiation: learning to detect structure already present in stimulation, and the visual cliff experiment."
+summary: 'A psychologist of perceptual learning, which she took to be differentiation: learning to detect structure already present in stimulation. Known for the visual cliff experiment with Richard Walk, *The Psychology of Reading*, and an ecological account of development; she received the National Medal of Science.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Gibson, Eleanor J.

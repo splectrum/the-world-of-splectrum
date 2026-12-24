@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-09-29
 title: "Lewis Mumford (1895–1990)"
 description: "American historian of technology and cities: Technics and Civilization, the clock as key machine, The City in History, and the megamachine."
+summary: 'An American historian of technology and cities, and architecture critic of *The New Yorker*. Known for *Technics and Civilization* (1934), with the clock as key-machine and the eotechnic, paleotechnic and neotechnic phases, *The City in History* (1961), authoritarian and democratic technics, and the megamachine.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Mumford

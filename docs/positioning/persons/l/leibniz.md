@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Gottfried Wilhelm Leibniz (1646–1716)"
 description: "Gottfried Wilhelm Leibniz, philosopher: space as the order of things, a town from many sides, nothing without a reason, the sea and the marble."
+summary: 'A rationalist philosopher and mathematician who co-invented calculus independently of Newton. Against Newton''s absolute space he held that space is the order of coexisting things; his metaphysics has monads, pre-established harmony and the principle of sufficient reason, and he dreamed of a universal characteristic.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Leibniz

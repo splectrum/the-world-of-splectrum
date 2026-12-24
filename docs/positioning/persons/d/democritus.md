@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-22
 title: "Democritus (c. 460–c. 370 BCE)"
 description: "Democritus, Greek atomist philosopher, argued that reality is nothing but atoms and the void, the earliest systematic materialism and an early pluralism."
+summary: 'A pre-Socratic philosopher who, developing the theory of his teacher Leucippus, held that reality is nothing but atoms and the void. His atomism is the earliest systematic materialism and an early pluralism: "by convention sweet and by convention bitter … but in reality atoms and void".'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Democritus

@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-06-26
 title: "Larry Masinter"
 description: "Larry Masinter, American computer scientist at Xerox PARC and Adobe, co-authored the URI specifications and contributed for decades to web standards."
+summary: 'An American computer scientist at Xerox PARC and later Adobe, and for decades a contributor to internet and web standards at the IETF and the W3C. He co-authored the URI specifications: RFC 1738, RFC 2396 and RFC 3986.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Masinter

@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Peter L. Berger (1929–2017)"
 description: "Peter L. Berger, sociologist, co-author with Luckmann of The Social Construction of Reality, who later revised his own secularisation thesis."
+summary: 'An Austrian-born American sociologist, co-author with Thomas Luckmann of *The Social Construction of Reality* (1966). Known also for the sociology of religion of *The Sacred Canopy* (1967) and for publicly abandoning the secularisation thesis in favour of pluralisation.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Berger

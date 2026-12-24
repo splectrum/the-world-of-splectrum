@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-16
 title: "Hannah Arendt (1906–1975)"
 description: "Hannah Arendt, German-born American political theorist, wrote on human plurality, the vita activa, the origins of totalitarianism and the banality of evil."
+summary: 'A German-born American political theorist, a student of Heidegger and Jaspers. Known for *The Origins of Totalitarianism* (1951), the labour, work and action of *The Human Condition* (1958), plurality, natality and the public realm, and the banality of evil of *Eichmann in Jerusalem* (1963).'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Arendt

@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Michael Oakeshott (1901–1990)"
 description: "Michael Oakeshott, philosopher: ways of seeing the world, the conversation of voices, knowledge that cannot be written down, and civil association."
+summary: 'A political philosopher at the LSE and critic of rationalism in politics, the belief that all knowledge can be made explicit in rules; against it he set practical knowledge. Known also for the modes of experience, civil association in *On Human Conduct*, and the conversation of mankind.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Oakeshott

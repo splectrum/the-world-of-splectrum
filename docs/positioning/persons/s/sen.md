@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Amartya Sen (1933–)"
 description: "Amartya Sen, economist and philosopher: social choice, capability, famine and entitlement, democracy, justice by comparison, and his critics."
+summary: 'An Indian economist and philosopher, Nobel laureate in economics (1998). He developed the capability approach, which judges well-being by what people can do and be, and wrote on social choice, famine and democracy, development as freedom and *The Idea of Justice* (2009).'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Sen

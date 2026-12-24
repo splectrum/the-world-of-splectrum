@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "John von Neumann (1903–1957)"
 description: "John von Neumann, mathematician: where the observer begins, Holmes and Moriarty, orders in the memory, and a machine that makes itself."
+summary: 'A mathematician who gave quantum mechanics its Hilbert-space formulation (1927, 1932), proved the minimax theorem (1928), wrote *Theory of Games and Economic Behavior* with Oskar Morgenstern (1944), described the stored-program computer architecture (1945) and developed the theory of self-reproducing automata. He also worked in set theory and operator algebras.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Von Neumann

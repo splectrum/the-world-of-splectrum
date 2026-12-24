@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-16
 title: "Rolf Landauer (1927–1999)"
 description: "Rolf Landauer, German-American physicist, held that information is physical and that erasing a bit has a minimum energy cost, Landauer's principle."
+summary: 'A German-born physicist who spent his career at IBM and held that information is physical. Landauer''s principle (1961) sets a minimum energy cost on erasing a bit, used in the standard answer to Maxwell''s demon; he also gave the Landauer formula for conductance.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Landauer

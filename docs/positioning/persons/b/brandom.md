@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Robert Brandom (1950–)"
 description: "Robert Brandom, American philosopher: inferentialism, commitment and scorekeeping, logic as making explicit, a reading of Hegel, and his critics."
+summary: 'A philosopher at Pittsburgh, a student of Rorty. Known for inferentialism, meaning as inferential role, and deontic scorekeeping in *Making It Explicit* (1994), for logic as expressive, and for a reading of Hegel in *A Spirit of Trust* (2019).'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Brandom

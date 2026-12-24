@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Humberto Maturana (1928–2021)"
 description: "Humberto Maturana, biologist: the frog's eye, the pilot in the dark, living things that make themselves, and the observer who speaks."
+summary: 'A biologist and philosopher who developed the theory of autopoiesis with Francisco Varela. Known for the biology of cognition, the observer ("Anything said is said by an observer"), languaging, structural determinism and the biology of love.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Maturana

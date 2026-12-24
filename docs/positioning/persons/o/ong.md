@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-22
 title: "Walter J. Ong (1912–2003)"
 description: "Walter J. Ong, American Jesuit and literary scholar: orality and literacy, writing as a technology of the word, secondary orality, Ramus and print."
+summary: 'An American Jesuit and professor of English at Saint Louis University. Known for *Orality and Literacy* (1982), the contrast between primary oral cultures and literate ones, writing as a technology that restructures thought, secondary orality in the electronic media, and an early study of Ramus and print.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Ong

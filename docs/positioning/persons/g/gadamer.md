@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-16
 title: "Hans-Georg Gadamer (1900–2002)"
 description: "Gadamer's philosophical hermeneutics: understanding starts from prejudice and tradition, works as a conversation, and has language as its medium."
+summary: 'A student of Heidegger whose *Truth and Method* (1960) made philosophical hermeneutics an account of what understanding is. Known for prejudice as the condition of understanding, effective history, the hermeneutic circle, the fusion of horizons, and language as the medium of understanding.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Gadamer

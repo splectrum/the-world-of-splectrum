@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-07-03
 title: "Gilbert Ryle (1900–1976)"
 description: "Gilbert Ryle's The Concept of Mind: Cartesian dualism as a category mistake, mental concepts as dispositions, and knowing-how versus knowing-that."
+summary: 'A central figure of Oxford philosophy. *The Concept of Mind* attacked the picture of the mind as a "ghost in the machine" living inside the body; philosophy, for him, was drawing the map of our concepts.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Ryle

@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-22
 title: "W. Tecumseh Fitch (1963–)"
 description: "W. Tecumseh Fitch, American biologist: language evolution, FLN and FLB with Hauser and Chomsky, the descended larynx, musical protolanguage."
+summary: 'An American biologist at the University of Vienna who studies the evolution of speech, language and music by comparing species. Known for the faculty of language in the broad and narrow sense with Hauser and Chomsky (2002) and the exchange with Pinker and Jackendoff, *The Evolution of Language* (2010), speech-ready vocal tracts, dendrophilia, and his revival of Darwin''s musical protolanguage.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Fitch

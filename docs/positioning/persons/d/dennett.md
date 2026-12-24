@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Daniel Dennett (1942–2024)"
 description: "Daniel Dennett, American philosopher: the intentional stance, real patterns, consciousness without a theatre, Darwin's dangerous idea, and free will."
+summary: 'A philosopher of mind and of evolution. Known for the intentional stance, the multiple drafts model of *Consciousness Explained* (1991), natural selection as a substrate-neutral algorithm in *Darwin''s Dangerous Idea* (1995), and a compatibilist account of free will.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Dennett

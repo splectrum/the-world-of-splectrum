@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Ernst Mayr (1904–2005)"
 description: "Ernst Mayr, evolutionary biologist: the biological species concept, population thinking, what selection acts on, two kinds of cause, and critics."
+summary: 'An evolutionary biologist, systematist and ornithologist, one of the architects of the Modern Synthesis. Known for the biological species concept, geographic (allopatric) speciation, population thinking against typological thinking, and the organism, not the gene, as the object of selection.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Mayr

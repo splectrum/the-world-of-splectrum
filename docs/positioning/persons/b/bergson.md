@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-05
 title: "Henri Bergson (1859–1941)"
 description: "Bergson put duration at the centre: lived time against clock time, freedom, memory, creative evolution and the élan vital, intuition against the intellect."
+summary: 'A French philosopher of lived time and Nobel laureate in literature. Known for duration and intuition, *Matter and Memory*, the *élan vital* of *Creative Evolution* (1907), open and closed morality in *The Two Sources*, and his 1922 exchange with Einstein.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Bergson

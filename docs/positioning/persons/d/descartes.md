@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-16
 title: "René Descartes (1596–1650)"
 description: "Descartes made doubt a method and the thinking self the first certainty, and divided mind from a physical world explained as matter in motion."
+summary: 'A philosopher and mathematician who made doubt a method and found the first certainty in the thinking self ("I think, therefore I am"). He held mind and body to be two substances and explained nature as matter in motion; his *Geometry* opened the way to analytic geometry.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Descartes

@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-22
 title: "Huw Price (1953–)"
 description: "Huw Price, philosopher of time and of language: the temporal double standard, the view from nowhen, causal perspectivalism, global expressivism."
+summary: 'A philosopher of physics and of language, at Sydney and then Bertrand Russell Professor at Cambridge. Known for *Time''s Arrow and Archimedes'' Point* (1996) and its charge of a double standard in explanations of the arrow of time, for causal perspectivalism and the retrocausal reading of quantum mechanics, and for subject naturalism and global expressivism in *Naturalism Without Mirrors* (2011).'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Price (Huw)

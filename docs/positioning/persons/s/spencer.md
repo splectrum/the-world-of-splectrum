@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Herbert Spencer (1820–1903)"
 description: "Herbert Spencer, philosopher of evolution: from like to unlike, life as adjustment, survival of the fittest, society as a body, equal freedom."
+summary: 'A philosopher and sociologist whose *System of Synthetic Philosophy* (1862–96) applied one evolutionary principle to the cosmos, life, mind, society and ethics. He coined "survival of the fittest", argued for laissez-faire against the state, and his name was later attached to Social Darwinism.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Spencer

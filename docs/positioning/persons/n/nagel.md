@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-11-27
 title: "Thomas Nagel (1937–)"
 description: "Nagel on what it is like to be a bat, the view from nowhere as a method of stepping back, and the universal authority of reason in The Last Word."
+summary: 'An analytic philosopher, long at NYU, who argued that subjective experience cannot be captured by any objective description. Known for "What Is It Like to Be a Bat?", *The View from Nowhere*, the defence of reason''s authority in *The Last Word*, and *Mind and Cosmos*.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Nagel

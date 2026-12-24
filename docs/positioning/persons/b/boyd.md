@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-05-28
 title: "Robert Boyd (1948–)"
 description: "American anthropologist Robert Boyd: dual-inheritance theory with Richerson, models of cultural evolution, transmission biases, group selection."
+summary: 'An anthropologist who with Peter Richerson developed dual-inheritance theory, the study of culture as an evolutionary process. Known for mathematical models of cultural transmission and its biases (conformist, prestige, content), and for cultural group selection.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Boyd

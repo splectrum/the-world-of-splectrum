@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-16
 title: "Walter Benjamin (1892–1940)"
 description: "Walter Benjamin, German-Jewish critic and philosopher: language and translation, technology and perception, aura, history against progress."
+summary: 'A German-Jewish critic and philosopher. Known for the pure language of "The Task of the Translator", the aura of the work of art essay, the optical unconscious, technology as mastery of the relation between nature and humanity, the Arcades Project, and the angel of history.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Benjamin

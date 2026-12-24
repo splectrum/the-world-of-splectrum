@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Motoo Kimura (1924–1994)"
 description: "Motoo Kimura, geneticist: chance in small and large populations, the neutral theory of molecular evolution, the molecular clock, and critics."
+summary: 'A population geneticist whose neutral theory of molecular evolution (1968) held that most molecular change is selectively neutral, spread by random genetic drift. Known also for the mathematics of drift, and for offering a cause for the molecular clock.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Kimura

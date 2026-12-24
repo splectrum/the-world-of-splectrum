@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-06-13
 title: "Alexander Gottlieb Baumgarten (1714–1762)"
 description: "German philosopher who coined 'aesthetics' as a discipline, the science of sensory cognition, and ranked it beneath logic in the same gesture."
+summary: 'A German philosopher of the Leibniz–Wolff school who coined the word "aesthetics" (1735). His *Aesthetica* defined it as the science of sensory cognition, a *gnoseologia inferior* beneath logic, and beauty as the perfection of sensible cognition.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Baumgarten

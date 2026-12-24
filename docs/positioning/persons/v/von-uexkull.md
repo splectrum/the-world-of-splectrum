@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-06-24
 title: "Jakob von Uexküll (1864–1944)"
 description: "Jakob von Uexküll's Umwelt, the subjective world each organism builds from what carries meaning for it, his political writings, and biosemiotics."
+summary: 'A Baltic German biologist for whom each animal lives in its own *Umwelt*, a world of what carries meaning for it, in which perception and action close into a functional circle. Known for the tick''s world and the *Bedeutungslehre*; Thomas Sebeok reclaimed him for semiotics in the 1970s.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > von Uexküll

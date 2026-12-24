@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Thomas Kuhn (1922–1996)"
 description: "Kuhn argued that science alternates between normal puzzle-solving and revolutionary paradigm shifts — incommensurability, not cumulative progress."
+summary: 'A historian and philosopher of science, trained as a physicist. *The Structure of Scientific Revolutions* (1962) argued that science alternates between normal science within a paradigm and revolutions that replace it, and that rival paradigms are incommensurable.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Kuhn

@@ -2,6 +2,7 @@
 layout: default
 title: "John Maynard Smith (1920–2004)"
 description: "John Maynard Smith, British evolutionary biologist, developed evolutionary game theory, the evolutionarily stable strategy and the major transitions."
+summary: 'An evolutionary biologist, first trained in engineering, who applied game theory to evolution through the evolutionarily stable strategy (ESS) and the Hawk–Dove game. Known also for the two-fold cost of sex, *The Major Transitions in Evolution* (1995, with Eörs Szathmáry), and honest signalling.'
 lastmod: 2026-12-20
 ---
 

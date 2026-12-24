@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-22
 title: "Helen Longino (1944–)"
 description: "Helen Longino, philosopher of science: contextual empiricism, objectivity as transformative criticism within a community, tempered equality, pluralism."
+summary: 'A philosopher of science at Stanford. *Science as Social Knowledge* (1990) set out contextual empiricism: evidence bears on a hypothesis only in the light of background assumptions, and a method is objective to the degree that it permits transformative criticism within a community. Known also for the four criteria of that criticism, *The Fate of Knowledge*, and scientific pluralism.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Longino

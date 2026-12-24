@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "B.F. Skinner (1904–1990)"
 description: "B. F. Skinner, American psychologist: behaviour shaped by its consequences, radical behaviourism, Verbal Behavior and Chomsky, and society."
+summary: 'A Harvard psychologist who built the experimental analysis of behaviour on operant conditioning, schedules of reinforcement and shaping, and the philosophy of radical behaviourism. He extended it to language in *Verbal Behavior* (1957) and to society in *Walden Two* (1948) and *Beyond Freedom and Dignity* (1971).'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Skinner

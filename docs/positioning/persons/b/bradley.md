@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "F. H. Bradley (1846–1924)"
 description: "F. H. Bradley, philosopher: the lump of sugar and the endless chain of relations, what is felt before them, and a reality that is one."
+summary: 'A British idealist philosopher at Oxford. *Appearance and Reality* (1893) argued that relations lead to an endless chain, that the world of things and relations is appearance, and that reality is one experience, the Absolute.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Bradley

@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Thomas Malthus (1766–1834)"
 description: "Thomas Robert Malthus, economist: population and food, the checks on growth, moral restraint, the poor laws, gluts, and what Darwin took."
+summary: 'An English clergyman and political economist, who taught at the East India Company''s college. Known for *An Essay on the Principle of Population* (1798, rewritten 1803), its checks and moral restraint, and for work on rent and on gluts.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Malthus

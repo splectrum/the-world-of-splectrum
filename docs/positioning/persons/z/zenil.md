@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Hector Zenil (1979–)"
 description: "Hector Zenil: how to measure the simplicity of short things, making up chance, taking one piece away, and the debate on assembly theory."
+summary: 'A computer scientist and complexity researcher in algorithmic information theory, who developed the Coding Theorem and Block Decomposition methods for estimating Kolmogorov complexity. With collaborators he argues that assembly theory is a weak version of algorithmic complexity.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Zenil

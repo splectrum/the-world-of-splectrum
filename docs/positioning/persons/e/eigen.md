@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-09-30
 title: "Manfred Eigen (1927–2019)"
 description: "German biophysical chemist and Nobel laureate: selection among self-replicating molecules, the error threshold, the quasispecies, and the hypercycle."
+summary: 'A physical chemist who shared the 1967 Nobel Prize in Chemistry for measuring very fast reactions (relaxation methods), then turned to the origin of life: selection among self-replicating molecules, the error threshold, the quasispecies and, with Peter Schuster, the hypercycle.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Eigen

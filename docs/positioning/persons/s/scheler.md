@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-22
 title: "Max Scheler (1874–1928)"
 description: "Max Scheler, German phenomenologist: the ethics of value and its rank order, sympathy and other minds, ressentiment, philosophical anthropology, politics."
+summary: 'A German phenomenologist of ethics, feeling and the human being. Known for a material ethics of value with a rank order of values, the analysis of sympathy and of how other minds are perceived, ressentiment, the sociology of knowledge, and the philosophical anthropology of *Die Stellung des Menschen im Kosmos* (1928).'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Scheler

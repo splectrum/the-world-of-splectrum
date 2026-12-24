@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-22
 title: "David McNeill (1933–)"
 description: "David McNeill, American psychologist: gesture and speech as one system, Hand and Mind (1992), Kendon's continuum, the growth point."
+summary: 'An American psychologist at the University of Chicago who studied the gestures that accompany speech. Known for *Hand and Mind* (1992), the view that gesture and speech form one system, Kendon''s continuum from gesticulation to sign language, the growth point, and the argument against gesture-first accounts of the origin of language.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > McNeill

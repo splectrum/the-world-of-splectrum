@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-22
 title: "John Bowlby (1907–1990)"
 description: "John Bowlby, British psychiatrist and psychoanalyst: maternal deprivation and the WHO report of 1951, attachment theory, the secure base, and the critics."
+summary: 'A British psychiatrist and psychoanalyst at the Tavistock Clinic. Known for the World Health Organization report *Maternal Care and Mental Health* (1951) and the idea of maternal deprivation, and for attachment theory, set out in *Attachment and Loss* (1969–80): the child''s tie to its mother or mother-figure as an evolved system, working models.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Bowlby

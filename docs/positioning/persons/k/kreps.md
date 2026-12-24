@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-05-29
 title: "Jay Kreps"
 description: "American software engineer: co-creator of Apache Kafka, author of the essay 'The Log', and co-founder and CEO of Confluent, the company built around Kafka."
+summary: 'An American software engineer who co-created Apache Kafka at LinkedIn and co-founded Confluent, the company built around it, which he leads as CEO. His essay "The Log" (2013) argued that an append-only log underlies replication, messaging and data integration.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Kreps

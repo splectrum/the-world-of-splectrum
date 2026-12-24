@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Mark Bedau (1953–)"
 description: "Mark Bedau, philosopher: what one only gets by letting it run, the traffic jam as a real thing, playing the tape of life, and what is alive."
+summary: 'A philosopher of emergence and artificial life. Known for weak emergence (1997), macro-behaviour derivable from the micro-dynamics only by simulation, for measures of open-ended evolution, and for work on protocells and living technology.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Bedau

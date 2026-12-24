@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-22
 title: "Adam Kendon (1934–2022)"
 description: "Adam Kendon, British student of gesture and interaction: gesture as visible action in utterance, gesture units, sign languages, Gesture (2004), Naples."
+summary: 'A British student of face-to-face interaction and of gesture, who worked in the United States, Australia and Naples. Known for the study of gaze in conversation, the F-formation, gesture as visible action that is part of the utterance, the gesture unit and phrase, his accounts of sign languages in New Guinea and Aboriginal Australia, and *Gesture: Visible Action as Utterance* (2004).'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Kendon

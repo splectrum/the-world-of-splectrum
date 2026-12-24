@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-20
 title: "Claude Shannon (1916–2001)"
 description: "Claude Shannon, founder of information theory: the bit, channel capacity, the mathematical theory of communication, and its shared form with entropy."
+summary: 'A mathematician and electrical engineer at Bell Labs and MIT. His master''s thesis (1937) applied Boolean algebra to switching circuits; "A Mathematical Theory of Communication" (1948) founded information theory, with the bit, information entropy, channel capacity and the source coding theorem.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Shannon

@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-07-19
 title: "Thomas Luckmann (1927–2016)"
 description: "Thomas Luckmann, co-author of The Social Construction of Reality, completer of Schutz's Structures of the Life-World, sociologist of language and religion."
+summary: 'A Slovene-Austrian sociologist, co-author with Peter Berger of *The Social Construction of Reality* (1966). He completed Alfred Schutz''s *The Structures of the Life-World*, argued in *The Invisible Religion* (1967) that religion becomes privatised under modernity, and studied communicative genres.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Luckmann

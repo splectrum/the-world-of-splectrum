@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Ilya Prigogine (1917–2003)"
 description: "Ilya Prigogine, chemist: order that needs a constant supply, the chemical clock, the parting of the ways, and whether time is real."
+summary: 'A physical chemist, Nobel laureate (1977), who studied how order arises far from equilibrium in dissipative structures. Known also for non-equilibrium thermodynamics, minimum entropy production, *Order Out of Chaos* (with Isabelle Stengers), and the claim that the arrow of time is fundamental.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Prigogine

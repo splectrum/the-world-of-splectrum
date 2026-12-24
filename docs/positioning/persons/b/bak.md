@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Per Bak (1948–2002)"
 description: "Per Bak, physicist: the sandpile that finds its critical point, earthquakes and extinctions without a usual size, and what a power law proves."
+summary: 'A Danish physicist who with Tang and Wiesenfeld introduced self-organized criticality (1987): systems that drive themselves to a critical state where cascades of any size occur, following power laws. Known for the sand-pile model and *How Nature Works* (1996).'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Bak

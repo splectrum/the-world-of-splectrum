@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Friedrich Schiller (1759–1805)"
 description: "Friedrich Schiller, poet and philosopher: beauty as freedom in appearance, grace, people as fragments, play, and what we once were."
+summary: 'A poet, dramatist and philosopher of Weimar Classicism, Goethe''s partner. *On the Aesthetic Education of Man* (1795) holds that freedom is reached through beauty and the play drive; other essays treat beauty as freedom in appearance, grace and dignity, and naive and sentimental poetry.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Schiller

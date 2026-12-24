@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "J. B. S. Haldane (1892–1964)"
 description: "J. B. S. Haldane, biologist: natural selection in numbers, the cost of change, helping kin, the origin of life, and being the right size."
+summary: 'A British-Indian geneticist and polymath, with Fisher and Wright a co-founder of mathematical population genetics. Known for the cost of natural selection (Haldane''s dilemma), Haldane''s rule, the "hot dilute soup" of the origin of life, and essays such as "On being the right size".'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Haldane

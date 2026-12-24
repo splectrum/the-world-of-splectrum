@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Murray Gell-Mann (1929–2019)"
 description: "Murray Gell-Mann, physicist: strangeness, quarks and whether they are real, what makes a thing complex, frozen accidents, and histories."
+summary: 'A particle physicist who proposed the Eightfold Way (1961) and quarks (1964), introduced with Harald Fritzsch the colour charge of the quarks, and received the 1969 Nobel Prize. He co-founded the Santa Fe Institute and wrote *The Quark and the Jaguar*, on effective complexity.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Gell-Mann

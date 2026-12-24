@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Jean-Paul Sartre (1905–1980)"
 description: "Jean-Paul Sartre, philosopher: running after a tram, the waiter, no plan for a human being, the keyhole and the queue at the bus stop."
+summary: 'A French philosopher, novelist and playwright who took phenomenology into existentialism. *Being and Nothingness* (1943) set out consciousness as nothingness, radical freedom and bad faith; *Existentialism Is a Humanism* (1946) holds that existence precedes essence. He refused the 1964 Nobel Prize in Literature.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Sartre

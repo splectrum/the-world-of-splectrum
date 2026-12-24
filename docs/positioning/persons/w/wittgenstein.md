@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-21
 title: "Ludwig Wittgenstein (1889–1951)"
 description: "Ludwig Wittgenstein: the Tractatus on picturing and showing; the Investigations on meaning as use, language games, rule-following and forms of life."
+summary: 'A philosopher born in Vienna who worked at Cambridge. The *Tractatus* (1921) set out the picture theory, logic as tautology, and saying and showing; the *Philosophical Investigations* (1953) turned to meaning as use, language games, family resemblance, rule-following, the private language argument and forms of life.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Wittgenstein

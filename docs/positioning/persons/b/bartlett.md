@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Frederic Bartlett (1886–1969)"
 description: "Frederic Bartlett, British psychologist: remembering as reconstruction, The War of the Ghosts, the schema, memory in groups, and his critics."
+summary: 'A Cambridge psychologist whose *Remembering* (1932) treated recall as reconstruction rather than retrieval. Known for the War of the Ghosts experiments and serial reproduction, conventionalisation, effort after meaning, and the schema.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Bartlett

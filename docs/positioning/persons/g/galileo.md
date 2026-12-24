@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-10-27
 title: "Galileo Galilei (1564–1642)"
 description: "Galileo read nature as a book written in mathematics, turned a telescope on the sky, and was condemned in 1633 for defending the Copernican system."
+summary: 'A mathematician who claimed the title of philosopher, for whom the book of nature is written in mathematics. Known for the telescope, the law of falling bodies, the ship and the relativity of motion, and his condemnation in 1633 for defending the Copernican system.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Galileo

@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-22
 title: "Evelina Fedorenko (1980–)"
 description: "Evelina Fedorenko, MIT cognitive neuroscientist: the brain's language network, its separation from thought, and language as a tool for communication."
+summary: 'A cognitive neuroscientist at MIT who studies how the brain handles language. Known for the language network, a set of left frontal and temporal regions selective for language, for the evidence that language and thought come apart in the brain, and for the thesis, with Steven Piantadosi and Edward Gibson, that language is primarily a tool for communication rather than thought.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Fedorenko

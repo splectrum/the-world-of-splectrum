@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-04
 title: "William James (1842–1910)"
 description: "William James: the stream of thought, the will to believe, religious experience, pragmatism and truth, radical empiricism and the pluralistic universe."
+summary: 'An American psychologist and philosopher. *The Principles of Psychology* (1890) gave the stream of consciousness, habit and a theory of emotion; in philosophy he wrote on the will to believe, religious experience, pragmatism and its theory of truth, radical empiricism, pure experience and pluralism.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > James

@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Arthur Eddington (1882–1944)"
 description: "Arthur Eddington, astronomer: time's arrow, two tables, the footprint we find to be our own, what holds a star up, and the eclipse."
+summary: 'An astrophysicist who led one of the two 1919 eclipse expeditions that tested general relativity, and who named entropy''s one-way direction "time''s arrow" in *The Nature of the Physical World* (1928). Known also for stellar structure, the mass-luminosity relation and the Eddington limit.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Eddington

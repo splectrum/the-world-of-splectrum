@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Ernst Mach (1838–1916)"
 description: "Austrian physicist and philosopher: Mach's principle, the critique of atomism and Newtonian mechanics, the economy of thought, and Mach bands."
+summary: 'An Austrian physicist and philosopher who held that scientific theories are economical summaries of experience. Known for the economy of thought, the critique of atomism, the critique of Newton''s absolute space and Mach''s principle (the name is Einstein''s), the Mach number, and Mach bands.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Mach

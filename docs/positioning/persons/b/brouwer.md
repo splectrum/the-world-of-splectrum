@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "L. E. J. Brouwer (1881–1966)"
 description: "L. E. J. Brouwer, Dutch mathematician: intuitionism, mathematics as a languageless activity of the mind, the excluded middle, choice sequences, topology."
+summary: 'A Dutch mathematician at Amsterdam, the founder of intuitionism: mathematics as a languageless construction of the mind in time, without the general validity of the excluded middle. Known also for the fixed-point theorem and the invariance of dimension in topology, for choice sequences, and for the foundational dispute with Hilbert.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Brouwer

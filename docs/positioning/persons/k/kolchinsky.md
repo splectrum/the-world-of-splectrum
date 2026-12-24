@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-09-15
 title: "Artemy Kolchinsky"
 description: "Theoretical physicist: semantic information defined through viability and intervention, and the stochastic thermodynamics of computation and replication."
+summary: 'A physicist working between nonequilibrium statistical physics and information theory. With David Wolpert he defined semantic information through viability and counterfactual intervention (2018); his larger body of work is in stochastic thermodynamics: the costs of computation, information flow and self-replication.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Kolchinsky

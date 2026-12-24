@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-11-27
 title: "Martin Heidegger (1889–1976)"
 description: "German philosopher of the question of being: Being and Time, being-in-the-world, the history of being, technology and language, and the Nazi years."
+summary: 'A philosopher of the question of being. *Being and Time* (1927) analysed Dasein as being-in-the-world, care and temporality; the later work turned to the history of being, truth as unconcealment, language, and technology as *Gestell*. He joined the Nazi Party in 1933.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Heidegger

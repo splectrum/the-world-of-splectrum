@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Plato (c. 428–348 BCE)"
 description: "Plato: the square twice as large, the Forms and his own objection to them, the cave, the city and the soul, words and writing."
+summary: 'The Athenian philosopher who founded the Academy and wrote in dialogues. Known for the theory of Forms, the *Republic* with its cave and philosopher-kings, recollection, the banishment of the poets, and the *Cratylus* and *Phaedrus* on words and writing.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Plato

@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Jacques Derrida (1930–2004)"
 description: "Jacques Derrida, French philosopher of deconstruction: the metaphysics of presence, writing and the trace, différance, iterability, justice, his critics."
+summary: 'The philosopher of deconstruction, a practice of reading that traces how texts undermine the oppositions they rely on, such as speech over writing. Known for *différance*, the trace, the supplement and the critique of the metaphysics of presence in *Of Grammatology* (1967).'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Derrida

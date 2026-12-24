@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Julian Huxley (1887–1975)"
 description: "Julian Huxley, biologist: progress without a plan, the courtship of grebes, unequal growth, the modern synthesis, and transhumanism."
+summary: 'A biologist, public intellectual and the first Director-General of UNESCO. *Evolution: The Modern Synthesis* (1942) gave the synthesis its name; he also worked on ethology, relative growth (allometry) and clines, and was a committed eugenicist.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Huxley (Julian)

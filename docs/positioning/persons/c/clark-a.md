@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-22
 title: "Andy Clark (1957–)"
 description: "Andy Clark, philosopher of cognitive science: the extended mind (with David Chalmers), predictive processing, embodied cognition, minds and tools."
+summary: 'A philosopher of cognitive science at Sussex, earlier at Edinburgh. Known for the extended mind (with David Chalmers, 1998), the claim that notebooks and other tools can be parts of a mind, argued from Otto''s notebook and the parity principle; for predictive processing, the brain as a prediction machine, in "Whatever next?" (2013) and *Surfing Uncertainty* (2016); and for *Being There* (1997) and *Natural-Born Cyborgs* (2003).'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Clark (Andy)

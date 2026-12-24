@@ -2,6 +2,7 @@
 layout: default
 title: "Alfred Russel Wallace (1823–1913)"
 description: "Alfred Russel Wallace, co-discoverer of natural selection and founder of biogeography: the Wallace Line, spiritualism, and the limits of selection."
+summary: 'A naturalist and geographer who arrived at natural selection independently of Darwin; their papers were read jointly at the Linnean Society in 1858. Known for his Malay Archipelago fieldwork, the Wallace Line, the biogeography of *Island Life*, and his spiritualism.'
 lastmod: 2026-05-28
 ---
 

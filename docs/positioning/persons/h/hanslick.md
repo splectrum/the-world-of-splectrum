@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-06-24
 title: "Eduard Hanslick (1825–1904)"
 description: "Eduard Hanslick, music critic and founder of musical formalism: music's meaning lies in tonally moving forms, not the feelings it depicts or arouses."
+summary: 'A Bohemian-born Austrian music critic and aesthetician, the founder of musical formalism. *On the Musically Beautiful* (1854) held that music''s content is "tonally moving forms", not feeling; he championed absolute music and Brahms against Wagner in the War of the Romantics.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Hanslick

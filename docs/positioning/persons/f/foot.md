@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-07-03
 title: "Philippa Foot (1920–2010)"
 description: "Philippa Foot, British philosopher, revived virtue ethics, grounded moral goodness in human nature and introduced the trolley problem."
+summary: 'A moral philosopher at Oxford and UCLA who introduced the trolley problem (1967) and carried forward the revival of virtue ethics. *Natural Goodness* (2001) grounds moral evaluation in the human life-form, as plants and animals are judged by theirs: a natural teleology after Aristotle.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Foot

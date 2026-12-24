@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-06-22
 title: "Valentin Voloshinov (1895–1936)"
 description: "Valentin Voloshinov of the Bakhtin Circle: the sign as social and ideological, the multiaccentual word, Marxism and the Philosophy of Language."
+summary: 'A linguist of the Bakhtin Circle whose *Marxism and the Philosophy of Language* (1929) treated the sign as social and ideological, multiaccentual and an arena of class struggle, and consciousness as inner speech. Whether Bakhtin wrote his books is disputed.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Voloshinov

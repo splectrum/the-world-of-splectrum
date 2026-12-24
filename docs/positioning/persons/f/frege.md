@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Gottlob Frege (1848–1925)"
 description: "Gottlob Frege, logician and philosopher: a script for thought, number as a statement about a concept, sense and reference, truth, and his critics."
+summary: 'A mathematician, logician and philosopher, the founder of modern mathematical logic and, with Russell, of the analytic tradition. His *Begriffsschrift* (1879) invented predicate logic; known also for sense and reference, the context principle, anti-psychologism, and the logicism undone by Russell''s paradox.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Frege

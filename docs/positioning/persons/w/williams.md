@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "George C. Williams (1926–2010)"
 description: "George C. Williams, evolutionary biologist: what counts as an adaptation, group selection, genes as information, ageing, sex and illness."
+summary: 'An evolutionary biologist whose *Adaptation and Natural Selection* (1966) argued for gene-level explanation against group selection, and asked for proof before a feature is called an adaptation. He later treated the gene as information. Also known for the evolution of senescence (antagonistic pleiotropy), the evolution of sex, and Darwinian medicine with Randolph Nesse.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Williams

@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-05-29
 title: "Tim Berners-Lee (1955–)"
 description: "English computer scientist Tim Berners-Lee, inventor of the World Wide Web, author of HTTP, HTML and the URL, founder of the W3C, voice of an open web."
+summary: 'An English computer scientist who invented the World Wide Web at CERN (1989–91): HTTP, HTML, the URL, the first browser and server. He founded the W3C and works on the semantic web and Solid; Turing Award 2016.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Berners-Lee

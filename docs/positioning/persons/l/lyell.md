@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Charles Lyell (1797–1875)"
 description: "Charles Lyell, geologist: the Principles of Geology, causes now in action, species against Lamarck, Darwin, his change of mind, and critics."
+summary: 'A geologist whose *Principles of Geology* (1830–33) argued for uniformitarianism, explaining the Earth''s features by causes now in operation over immense time. He divided the Tertiary into Eocene, Miocene, and Older and Newer Pliocene; Darwin took its first volume on the Beagle.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Lyell

@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-19
 title: "Juan Luis Gastaldi"
 description: "Juan Luis Gastaldi: the mathematisation of logic, the structuralist hypothesis behind word embeddings, paradigms as types, and the structure of meaning."
+summary: 'A philosopher of language and historian of logic who reads word embeddings and language models through structural linguistics. Known for the structuralist hypothesis (meaning as the effect of structure), paradigms as types with Luc Pellissier, and, with Tai-Danae Bradley and John Terilla, the argument that the mathematics of word embeddings supports a return to structuralism (2024).'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Gastaldi

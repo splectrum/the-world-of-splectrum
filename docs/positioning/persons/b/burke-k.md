@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-06-13
 title: "Kenneth Burke (1897–1993)"
 description: "Kenneth Burke, American rhetorician and philosopher, treated language as symbolic action, analysed through dramatism, the pentad and identification."
+summary: 'An American rhetorician and critic for whom language is symbolic action. Known for dramatism and the pentad (*A Grammar of Motives*), identification and division (*A Rhetoric of Motives*), the human as "the symbol-using animal", and literature as equipment for living.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Burke, Kenneth

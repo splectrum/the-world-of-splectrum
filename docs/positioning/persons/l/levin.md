@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-08-22
 title: "Michael Levin (1969–)"
 description: "American developmental biologist: the bioelectric code, pattern memory in planaria, xenobots, and the TAME framework of cognition as a scale of agency."
+summary: 'A developmental biologist who studies bioelectric signalling: voltage patterns in non-neural tissue that instruct growth and form. Known for two-headed planaria, xenobots and anthrobots, and for TAME, which treats cognition as a continuous scale of agency measured by the cognitive light cone.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Levin

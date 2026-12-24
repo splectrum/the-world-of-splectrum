@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-23
 title: "Harold Laski (1893–1950)"
 description: "Harold Laski, political thinker: the state as one group among many, divided loyalty, law that must prove itself, and his turn to Marxism."
+summary: 'A political theorist at the London School of Economics. His early pluralism attacked state sovereignty and treated the state as one association among many; from the late 1920s he moved toward Marxism and democratic socialism.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Laski

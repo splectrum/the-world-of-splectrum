@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-12-22
 title: "Alexander Oparin (1894–1980)"
 description: "Alexander Oparin, Soviet biochemist: the origin of life from organic compounds (1924, 1936), coacervates, metabolism first; Lysenko-era politics; critics."
+summary: 'A Soviet biochemist, director of the Academy of Sciences'' Institute of Biochemistry in Moscow. Known for the proposal, made separately from Haldane, that life arose by the slow evolution of organic compounds on the early Earth (1924; *The Origin of Life*, 1936), for coacervate droplets as its forerunners, and for his part in Lysenko''s rule over Soviet biology.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Oparin

@@ -3,6 +3,7 @@ layout: default
 lastmod: 2026-05-28
 title: "Hugo de Vries (1848–1935)"
 description: "Hugo de Vries, Dutch botanist, was one of the three who brought Mendel's paper back in 1900 and argued that new species arise by sudden mutation."
+summary: 'A botanist, one of the three who brought Mendel''s paper back in 1900. His mutation theory held that new species arise through sudden mutations; his *Intracellular Pangenesis* (1889) proposed the pangenes from which the word gene was later shortened.'
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > De Vries
