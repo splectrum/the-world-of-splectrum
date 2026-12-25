@@ -1,8 +1,8 @@
 ---
 layout: default
 title: "Pluralism"
-description: "Pluralism: the view that there are many and not one, of things, ways of knowing, goods or powers. Its kinds, its critics, and pluralisation."
-lastmod: 2026-12-23
+description: "Pluralism, the view that there are many and not one, of things, ways of knowing, goods or powers: its kinds, its critics and their disputes."
+lastmod: 2026-12-25
 index_name: "Pluralism"
 field: "philosophy"
 summary: "Pluralism is the view, about some matter, that there are several and not one: several kinds of being, true descriptions, basic goods, or centres of power. One can be a pluralist about one and not another. Its figures run from James and Whitehead through Goodman and Wittgenstein to Berlin and Arendt. Its critics ask whether it ends in relativism, whether it refutes itself, whether anything goes, and whether there is not one world after all."
@@ -14,24 +14,14 @@ summary: "Pluralism is the view, about some matter, that there are several and n
 
 {% include subject-summary.html %}
 
-A pluralist metaphysics counts many kinds of things; a pluralist epistemology counts many valid ways of knowing; value pluralism counts many ultimate goods that cannot be ranked on one scale.
+The opposite view is **monism**: that there is one of whatever is being counted, one substance, one method of science, or one highest good. **Relativism** is a different view, that what is true or right is so only relative to a person or a society. [Isaiah Berlin](/positioning/persons/b/berlin/) held that a pluralist need not be a relativist, Leo Strauss saw no difference, and [David Wong](/positioning/persons/w/wong/) is both at once. The political theorist [William Connolly](/positioning/persons/c/connolly/) distinguishes the pluralism that already exists from **pluralisation**, the arising of new ways of life that must first win a place.
 
-## The dimensions
+**[The dimensions of pluralism](/positioning/subjects/p/pluralism/the-dimensions/)** goes through the kinds one by one: the world (the ancient Empedocles and Democritus, William James, Whitehead), science (Feyerabend, Stengers), language, logic and truth (Goodman, Putnam, Wittgenstein, Rorty, Carnap), values (Berlin), religion (John Hick) and politics (Arendt, Dahl, Laski).
 
-The map of who says what, dimension by dimension — from [James](/positioning/persons/j/james/)'s pluralistic universe and [Whitehead](/positioning/persons/w/whitehead/)'s actual occasions, through [Feyerabend](/positioning/persons/f/feyerabend/) on science, [Goodman](/positioning/persons/g/goodman/), [Wittgenstein](/positioning/persons/w/wittgenstein/) and [Rorty](/positioning/persons/r/rorty/) on language, logic and truth, [Berlin](/positioning/persons/b/berlin/) on value, John Hick on religion, to [Arendt](/positioning/persons/a/arendt/), [Dahl](/positioning/persons/d/dahl/) and [Laski](/positioning/persons/l/laski/) on politics — is walked in [The dimensions of pluralism](/positioning/subjects/p/pluralism/the-dimensions/).
+**[The disputes](/positioning/subjects/p/pluralism/the-disputes/)** tells the objections and the answers to them: whether pluralism ends in relativism; whether "no view stands above the others" is itself such a view; whether *anything goes*; and whether there is one world or many, with Davidson, Peter van Inwagen and Paul Boghossian among the critics.
 
-## Pluralism and pluralisation
+**[The one and the many](/positioning/subjects/p/political-philosophy/the-one-and-the-many/)**, a page of political philosophy, tells how a society can hold together when its members differ in what they value, and whether value pluralism supports liberal freedom.
 
-[William Connolly](/positioning/persons/c/connolly/) draws a distinction that cuts across all the dimensions: *pluralism* names existing diversity — there are many — while *pluralisation* names the emergence of new diversity — the many keep growing. Most pluralist positions describe a state; Connolly's point is that new ways of living keep arising, and must first fight for their place.
+**[Philosophy of science](/positioning/subjects/p/philosophy-of-science/)** tells the dispute over whether the sciences can be made one.
 
-## What pluralism is not
-
-Pluralism is often set against two neighbours. Against **monism** — the conviction that reality, knowledge, or value reduces to one substance, one method, one good — pluralism holds that the many are not appearances of a deeper one. Against **relativism** — the position that what is true for one person or society may not be true for another, with no place outside from which to decide — many pluralists draw a line. Others, such as [David Wong](/positioning/persons/w/wong/), are both. Whether that boundary holds under pressure is told first among the disputes below.
-
-## The disputes
-
-Pluralism has its own debate space, and the same objections and defences recur whichever dimension they are raised in: the boundary with relativism, the self-refutation charge (is "no privileged view" itself a privileged view?), the anything-goes problem, and the realism disputes — how many true accounts one world can bear. These are walked in [Pluralism and its disputes](/positioning/subjects/p/pluralism/the-disputes/).
-
----
-
-See also: [The one and the many](/positioning/subjects/p/political-philosophy/the-one-and-the-many/) — the political question of holding the many together · [Cosmopolitics](/positioning/subjects/c/cosmopolitics/) · [Philosophy of science](/positioning/subjects/p/philosophy-of-science/) — where methodological pluralism has its home ground
+**[Cosmopolitics](/positioning/subjects/c/cosmopolitics/)** tells how, for Stengers, very different practices and worlds can live together with none of them as the judge.

@@ -19,7 +19,7 @@ Among its problems are **universals** (do two white things share one thing, whit
 One can sort the field by its questions or by its schools. Here it is sorted by what thinkers hold one can do with such questions. This sorting is the work of this site and no common doctrine. That gives five **stances**, as they are called here, and two further pages for what does not fit them.
 
 - **[The constructive branch](/positioning/subjects/m/metaphysics/the-constructive-branch/)**: say what there is. Aristotle, Descartes, Spinoza, Leibniz, and much present-day analytic metaphysics.
-- **[The critical branch](/positioning/subjects/m/metaphysics/the-critical-branch/)**: ask first what we are able to know. Kant, and the German idealists who tried to pass beyond Kant's limit.
+- **[The critical branch](/positioning/subjects/m/metaphysics/the-critical-branch/)**: ask first what we are able to know. Kant, the neo-Kantians, and the critics who hold that to draw Kant's limit is already to stand beyond it.
 - **[The disclosive branch](/positioning/subjects/m/metaphysics/the-disclosive-branch/)**: describe how the world shows itself to one who lives in it. Husserl, Merleau-Ponty, Gadamer, and Heidegger, who also wanted to overcome the older metaphysics.
 - **[The deflationary branch](/positioning/subjects/m/metaphysics/the-deflationary-branch/)**: argue that there was nothing to ask, or that the dispute is about words. Hume, the logical positivists, the pragmatists, and the present debate called **metametaphysics**.
 - **[The genealogical branch](/positioning/subjects/m/metaphysics/the-genealogical-branch/)**: ask where the questions come from and what those who ask them want. Nietzsche, Foucault and Derrida.

@@ -36,7 +36,7 @@ The word is Greek, *auto* = self, *poiesis* = making. [Humberto Maturana](/posit
 
 **Social systems.** [Niklas Luhmann](/positioning/persons/l/luhmann/) took the word into sociology in the early 1980s and made it the basis of [*Social Systems*](#luhmann-1984) (1984). A social system is for him a network of *communications* that produce further communications; it does not consist of actions or of people. Varela had warned in 1981 against calling firms and social life autopoietic ([Whitaker](#whitaker-2003)). Maturana granted that Luhmann had marked out a closed system of communications, but denied that it is what everyday life calls social; his objection is told under Luhmann.
 
-**Enactivist cognitive science.** [Varela, with Evan Thompson and Eleanor Rosch](#varela-1991), developed the [enactive approach](/positioning/subjects/e/enactivism/) in [*The Embodied Mind*](#varela-1991) (1991): cognition as the bringing forth of a world in and through embodied action. This founded the enactive strand of 4E cognitive science (embodied, embedded, enacted, extended) and drew on phenomenology (Husserl, Merleau-Ponty) and Buddhist meditative psychology.
+**Enactivist cognitive science.** [Varela, with Evan Thompson and Eleanor Rosch](#varela-1991), developed the [enactive approach](/positioning/subjects/e/enactivism/) in [*The Embodied Mind*](#varela-1991) (1991): cognition as the bringing forth of a world in and through embodied action. This founded the enactive strand of 4E cognitive science (embodied, embedded, enacted, extended) and drew on phenomenology, above all Merleau-Ponty, and Buddhist meditative psychology.
 
 **Law.** Gunther Teubner applied autopoiesis to law as a self-reproducing system of legal communications.
 

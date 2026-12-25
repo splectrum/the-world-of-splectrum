@@ -1,40 +1,105 @@
 ---
 layout: default
 title: "The critical branch"
-description: "Kant's critical metaphysics, from describing reality to the conditions of knowing it, and German idealism's attempt to overcome the limit he set."
-lastmod: 2026-12-16
+description: "The critical branch of metaphysics: Kant on the conditions and limits of knowledge, neo-Kantianism, transcendental arguments, and the objections."
+lastmod: 2026-12-25
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Metaphysics](/positioning/subjects/m/metaphysics/) > The critical branch
 
 # The critical branch
 
-The critical stance does not ask first what reality is; it asks what a knower would have to be able to do to answer that question, and lets the answer set the limits of what may be claimed. Metaphysics is not abandoned but reformed — turned from the description of a reality beyond experience toward the examination of the conditions under which experience, and so any knowledge at all, is possible. The move is owed almost entirely to one thinker, and the generation after him spent its energy trying to undo the limit he imposed.
+The **critical branch** of metaphysics, as it is called here, asks what we are able to know before it asks what there is. *Critique* is the word of [Immanuel Kant](/positioning/persons/k/kant/), who used it for a test of what reason can and cannot do.
 
 ---
 
-## Kant's turn
+## Kant: a new question
 
-[Kant](/positioning/persons/k/kant/) was provoked by a scandal: metaphysics, alone among the sciences, made no progress, its systems endlessly succeeding and contradicting one another. He located the cause in an overreach. When pure reason leaves all possible experience behind and pronounces on the soul, the world as a completed whole, or God, it falls into illusion. About the world it falls into *antinomies* — pairs of equally cogent proofs of contradictory conclusions. That reason can prove both sides is the sign that it has exceeded its competence.
+**Synthetic a priori.** Some of what we know tells us something new and yet does not rest on experience, Kant held. An example is that everything that happens has a cause. How such knowledge is possible is his main question ([1783](#kant-1783)).
 
-His response, the *Copernican revolution*, reverses the assumed relation of mind and object. Rather than knowledge conforming to objects as they are in themselves, objects as we can know them conform to the forms the mind supplies — the pure intuitions of space and time, and the categories of the understanding, causation among them. These are not read off the world; they are the conditions under which anything can be an object of experience for us at all. Metaphysics survives, transformed: not knowledge of a supersensible reality but the systematic account of these a priori conditions. It becomes *transcendental* — concerned with the structure of possible experience — rather than *transcendent*. The cost is a permanent boundary: the thing as it is in itself, apart from the conditions of our knowing, falls outside what can be known. After Kant no metaphysics in this branch can take its own access to reality for granted; the standpoint of the knower becomes part of the subject matter.
+**The Copernican revolution.** So far, Kant wrote, it had been assumed that our knowledge must conform to objects. He proposed to try the opposite: that objects, as far as we can know them, conform to our way of knowing ([1781](#kant-1781), preface of 1787). Copernicus had likewise explained the movements of the stars by letting the observer turn.
 
-## Idealism's attempt to overcome the limit
+**Transcendental idealism** is Kant's name for the view that follows. Space and time are the forms in which we perceive, and concepts such as *cause* (the **categories**) are the forms in which we think. We therefore know things as they appear to us (**phenomena**), and not as they are **in themselves**.
 
-The generation that followed found the boundary unstable. An unknowable thing-in-itself that nonetheless *affects* us seemed to use, beyond the limit, the very category — causation — that Kant had confined to within it. [German idealism](/positioning/subjects/g/german-idealism/) took this as a reason to remove the limit rather than respect it. [Fichte](/positioning/persons/f/fichte/) dropped the thing-in-itself and derived the structure of experience from the activity of the I positing itself and its other. [Schelling](https://en.wikipedia.org/wiki/Friedrich_Wilhelm_Joseph_Schelling) sought the point of indifference at which nature and mind are one and the same productivity seen from two sides. [Hegel](/positioning/persons/h/hegel/) made the most systematic attempt: there is no fixed boundary between thought and being to begin with, and what looks like a limit is a stage that reason passes through and supersedes. Metaphysics returns as the self-development of the categories themselves, reality and the thinking of it advancing together through their own contradictions. By the middle of the nineteenth century the call to go "back to Kant" offered his philosophy, in the [*Stanford Encyclopedia*](#heis-2026)'s words, "as an alternative to both speculative metaphysics and materialism".
+**What becomes of metaphysics.** It is no longer a knowledge of things beyond experience (*transcendent*), but an account of what makes experience possible (*transcendental*). "The proud name of an ontology", Kant wrote, must give place to the modest one of an analysis of the understanding ([1781](#kant-1781), A 247).
 
-## Where the critical stance stops
+---
 
-To mark off a realm of things as they are in themselves, knowable in no respect, is already to say something about it: that it exists, that it grounds appearances, that it is not itself spatial or temporal. [Jacobi](#jacobi-1787) put it in 1787: "without that presupposition [of things in themselves] I could not enter into the system, but with it I could not stay within it" (as the [*Stanford Encyclopedia*](#rohlf-2024) quotes him). The limit seems to require, in order to be drawn, a glimpse across the line it forbids. "No one knows, or even feels, that anything is a limit or defect, until he is at the same time above and beyond it", [Hegel](#hegel-1817) wrote against it ([*Encyclopaedia Logic*](#hegel-1817), § 60, tr. Wallace).
+## Kant: the limit of reason
 
-In the twentieth century [P. F. Strawson](#strawson-1966)'s [*The Bounds of Sense*](#strawson-1966) (1966) argued that transcendental idealism was a blunder, and that the core arguments of the [*Critique*](#kant-1781) do not rely on it. The "dual aspect" readings that followed take appearance and thing in itself as two ways of considering the same objects, not as two kinds of object (the [*Stanford Encyclopedia*](#stang-2016) reports both).
+**Transcendental illusion.** For everything that depends on something else, reason looks for what it depends on, and in the end for something that depends on nothing (the *unconditioned*). In this way, Kant held, it arrives at the soul, the world as a whole and God, and takes them for objects that it knows. The illusion is natural, and does not go away when one has seen through it ([Grier](#grier-2022), 2022).
+
+**The antinomies.** About the world as a whole, Kant held, reason can prove two opposite things: that the world has a beginning, and that it has none. He concluded that both are false, since the world as a finished whole is never given to us. Of freedom and natural causes he said that both may be true, freedom of things in themselves and causes of appearances ([Grier](#grier-2022), 2022).
+
+**Regulative ideas.** The ideas of soul, world and God give us no knowledge, on his view, but they are of use as guides: they lead research to look for unity ([1781](#kant-1781)).
+
+---
+
+## What is the thing in itself?
+
+**Two worlds or two aspects.** The first review of the *Critique*, by Christian Garve and J. G. H. Feder in 1782, took Kant for an idealist like [Berkeley](https://en.wikipedia.org/wiki/George_Berkeley), for whom the things in space are only our ideas. On such a reading appearances and things in themselves are usually taken to be different things. Later readers, among them [Henry Allison](#allison-1983) (1983), take them to be the same things regarded in two ways: as we must know them, and apart from that ([Stang](#stang-2016), 2016).
+
+**Humility.** On [Rae Langton](#langton-1998)'s reading (1998) we know how things act on one another and on us, but never their inner nature, and Kant thought this a real loss ([Stang](#stang-2016), 2016).
+
+---
+
+## After Kant
+
+**German idealism.** [Fichte](/positioning/persons/f/fichte/) gave up the thing in itself and explained experience from the activity of the mind. [Schelling](https://en.wikipedia.org/wiki/Friedrich_Wilhelm_Joseph_Schelling) held nature and mind to be at bottom one, and [Hegel](/positioning/persons/h/hegel/) held that thought is not shut in by any fixed limit. They are told under [German idealism](/positioning/subjects/g/german-idealism/).
+
+**Neo-Kantianism** was the leading philosophy in Germany from about 1870 to the First World War. Its call was "back to Kant", and also, in Wilhelm Windelband's words, "To understand Kant means to go beyond him". The **Marburg school** of [Hermann Cohen](/positioning/persons/c/cohen/), Paul Natorp and [Ernst Cassirer](/positioning/persons/c/cassirer/) started from the sciences as they are and asked what makes them possible (the *transcendental method*). The **Southwest school** of Windelband and Heinrich Rickert asked what must hold if we are to aim at values such as truth. Both rejected the thing in itself as Kant had it ([Heis](#heis-2026), 2026).
+
+**An a priori that can change.** Einstein's theory of relativity did without principles that Kant had taken to hold for all time. [Hans Reichenbach](/positioning/persons/r/reichenbach/) ([1920](#reichenbach-1920)) therefore divided the a priori in two. That it holds for all time he gave up. That it first makes something an object of knowledge he kept, so that each theory has such principles of its own ([Ryckman](#ryckman-2024), 2024). [Michael Friedman](#friedman-2001) (2001) took this up again. For [C. I. Lewis](#lewis-1923) (1923) the a priori lies in our concepts, which we keep or change as they serve us. [Thomas Kuhn](/positioning/persons/k/kuhn/) acknowledged a parallel between his own view of science and Kant's idealism ([Bird](#bird-2025), 2025).
+
+---
+
+## Transcendental arguments
+
+A **transcendental argument** starts from something that a sceptic too accepts, and argues that it would not be possible unless something else held as well ([Stern and Cheng](#stern-2023), 2023).
+
+**The refutation of idealism** ([1781](#kant-1781), added in 1787) is one of the best-known examples in Kant; the name *transcendental argument* in this sense is later. I am aware of my experiences as coming one after another. For this I need something lasting by which to order them, he argued, and it cannot be found within me. So I must have experience of things outside me.
+
+**Without the idealism.** [P. F. Strawson](#strawson-1966) (1966) held that Kant's best arguments do not need transcendental idealism, and tried to state them without it. He had argued in the same way himself: to think of the world as things in one space and time, we must be able to recognise a thing as the same again, and this is possible only if things go on existing while nobody perceives them ([1959](#strawson-1959); [Stern and Cheng](#stern-2023), 2023).
+
+---
+
+## Objections
+
+**The thing in itself contradicts the theory.** It has to act on our senses, although causes are said to hold only among appearances, objected [Friedrich Heinrich Jacobi](#jacobi-1787) (1787): "without that presupposition I could not enter into the system, but with it I could not stay within it" (as [Rohlf](#rohlf-2024) quotes him). Kant distinguished between *knowing* and *thinking*: what lies beyond experience we cannot know, but we can think it, and think it as a cause ([Stang](#stang-2016), 2016). On the reading of two aspects there is no second thing that could act on us. For Cohen the thing in itself is only the idea of a completed science ([Heis](#heis-2026), 2026).
+
+**Whoever draws a limit is already beyond it.** "No one knows, or even feels, that anything is a limit or defect, until he is at the same time above and beyond it", wrote [Hegel](#hegel-1817) ([1817](#hegel-1817), § 60, tr. Wallace). [Strawson](#strawson-1966) (1966) objected in a like way that Kant draws the bounds of sense from a point outside them, which cannot exist if they are rightly drawn ([Snowdon and Gomes](#snowdon-2023), 2023).
+
+**One cannot test knowing before one knows.** It is like wanting to learn to swim before going into the water, [Hegel](#hegel-1817) objected ([1817](#hegel-1817), § 10).
+
+**Contradiction is not found in the world as a whole only.** For [Hegel](#hegel-1817) it is in all objects and all concepts, and is what moves thinking on ([1817](#hegel-1817), § 48).
+
+**Physics has gone beyond Kant.** Relativity showed that the space of physics is not the space of Euclid's geometry, which Kant had held to be certain, argued members of the [Vienna Circle](/positioning/subjects/p/philosophy-of-science/) ([Uebel](#uebel-2024), 2024). [Cassirer](#cassirer-1921) (1921) held on the contrary that relativity bears out the core of Kant: space and time are not things but principles of order, without which physics would have no objects to know ([Ryckman](#ryckman-2024), 2024).
+
+**To believe it is enough.** What a transcendental argument shows is at most that we must *believe* there are, say, bodies, and not that there are any, objected [Barry Stroud](#stroud-1968) (1968). Strawson later replied that beliefs which nobody can give up need no proof, and Robert Stern that the argument is still of use against a sceptic who asks only what entitles us to them ([Stern and Cheng](#stern-2023), 2023).
+
+---
 
 ## References
 
+- <span id="allison-1983"></span>**[Allison, Henry E.](https://en.wikipedia.org/wiki/Henry_E._Allison)** (1983). *Kant's Transcendental Idealism: An Interpretation and Defense*. New Haven: Yale University Press; [2nd edition](https://doi.org/10.2307/j.ctt1cc2kjc) 2004.
+- <span id="bird-2025"></span>**[Bird, Alexander](https://en.wikipedia.org/wiki/Alexander_Bird)** (2025). [Thomas Kuhn](https://plato.stanford.edu/entries/thomas-kuhn/). *Stanford Encyclopedia of Philosophy* (first published 13 August 2004; substantive revision 2 September 2025).
+- <span id="cassirer-1921"></span>**[Cassirer, Ernst](/positioning/persons/c/cassirer/)** (1921). [*Zur Einstein'schen Relativitätstheorie: Erkenntnistheoretische Betrachtungen*](https://archive.org/details/rcin.org.pl.WA35_13785_5000_Zur-Einsteinschen_5846). Berlin: Bruno Cassirer.
+- <span id="friedman-2001"></span>**[Friedman, Michael](https://en.wikipedia.org/wiki/Michael_Friedman_%28philosopher%29)** (2001). *Dynamics of Reason*. Stanford: CSLI Publications.
+- <span id="grier-2022"></span>**Grier, Michelle** (2022). [Kant's critique of metaphysics](https://plato.stanford.edu/entries/kant-metaphysics/). *Stanford Encyclopedia of Philosophy* (first published 29 February 2004; substantive revision 14 September 2022).
 - <span id="hegel-1817"></span>**[Hegel, Georg Wilhelm Friedrich](/positioning/persons/h/hegel/)** (1817). *Encyklopädie der philosophischen Wissenschaften im Grundrisse* (*Encyclopaedia of the Philosophical Sciences*). Heidelberg: August Oßwald (revised 1827, 1830). The Logic quoted from [*The Logic of Hegel*](https://www.gutenberg.org/ebooks/55108), tr. William Wallace, 2nd edition. Oxford: Clarendon Press, 1892.
 - <span id="heis-2026"></span>**Heis, Jeremy** (2026). [Neo-Kantianism](https://plato.stanford.edu/entries/neo-kantianism/). *Stanford Encyclopedia of Philosophy* (first published 18 May 2018; substantive revision 11 December 2026).
 - <span id="jacobi-1787"></span>**[Jacobi, Friedrich Heinrich](https://en.wikipedia.org/wiki/Friedrich_Heinrich_Jacobi)** (1787). *David Hume über den Glauben, oder Idealismus und Realismus: Ein Gespräch*. Breslau: Gottlieb Löwe. English: *David Hume on Faith, or Idealism and Realism: A Dialogue*, in George di Giovanni (ed. and tr.), *The Main Philosophical Writings and the Novel Allwill*. Montreal: McGill-Queen's University Press, 1994.
 - <span id="kant-1781"></span>**[Kant, Immanuel](/positioning/persons/k/kant/)** (1781). *Critik der reinen Vernunft*. Riga: Johann Friedrich Hartknoch; 2nd edition 1787. AA III (2nd edition) and IV (1st edition); cited by AA page or by A (1781) and B (1787) page. Quoted from [*Critique of Pure Reason*](https://www.gutenberg.org/ebooks/4280), tr. J. M. D. Meiklejohn. London: Henry G. Bohn, 1855.
+- <span id="kant-1783"></span>**[Kant, Immanuel](/positioning/persons/k/kant/)** (1783). *Prolegomena zu einer jeden künftigen Metaphysik, die als Wissenschaft wird auftreten können*. Riga: Johann Friedrich Hartknoch. AA IV. Quoted from [*Kant's Prolegomena to Any Future Metaphysics*](https://www.gutenberg.org/ebooks/52821), ed. [Paul Carus](https://en.wikipedia.org/wiki/Paul_Carus). Chicago: Open Court, 1902 (linked: the third edition, 1912).
+- <span id="langton-1998"></span>**[Langton, Rae](https://en.wikipedia.org/wiki/Rae_Langton)** (1998). [*Kantian Humility: Our Ignorance of Things in Themselves*](https://doi.org/10.1093/0199243174.001.0001). Oxford: Clarendon Press.
+- <span id="lewis-1923"></span>**[Lewis, C. I.](https://en.wikipedia.org/wiki/C._I._Lewis)** (1923). [A pragmatic conception of the a priori](https://doi.org/10.2307/2939833). *The Journal of Philosophy* 20(7): 169ff.
+- <span id="reichenbach-1920"></span>**[Reichenbach, Hans](/positioning/persons/r/reichenbach/)** (1920). [*Relativitätstheorie und Erkenntnis apriori*](https://archive.org/details/relativittstheor00reic). Berlin: Julius Springer.
 - <span id="rohlf-2024"></span>**Rohlf, Michael** (2024). [Immanuel Kant](https://plato.stanford.edu/entries/kant/). *Stanford Encyclopedia of Philosophy* (first published 20 May 2010; substantive revision 31 July 2024).
+- <span id="ryckman-2024"></span>**Ryckman, Thomas A.** (2024). [Early philosophical interpretations of general relativity](https://plato.stanford.edu/entries/genrel-early/). *Stanford Encyclopedia of Philosophy* (first published 28 November 2001; substantive revision 4 April 2024).
+- <span id="snowdon-2023"></span>**Snowdon, Paul** and Anil Gomes (2023). [Peter Frederick Strawson](https://plato.stanford.edu/entries/strawson/). *Stanford Encyclopedia of Philosophy* (first published 16 September 2009; substantive revision 4 May 2023).
 - <span id="stang-2016"></span>**Stang, Nicholas F.** (2016). [Kant's transcendental idealism](https://plato.stanford.edu/entries/kant-transcendental-idealism/). *Stanford Encyclopedia of Philosophy* (first published 4 March 2016).
+- <span id="stern-2023"></span>**[Stern, Robert](https://en.wikipedia.org/wiki/Robert_Stern_%28philosopher%29)** and Tony Cheng (2023). [Transcendental arguments](https://plato.stanford.edu/entries/transcendental-arguments/). *Stanford Encyclopedia of Philosophy* (first published 25 February 2011; substantive revision 7 July 2023).
+- <span id="strawson-1959"></span>**[Strawson, P. F.](https://en.wikipedia.org/wiki/P._F._Strawson)** (1959). *Individuals: An Essay in Descriptive Metaphysics*. London: Methuen.
 - <span id="strawson-1966"></span>**[Strawson, P. F.](https://en.wikipedia.org/wiki/P._F._Strawson)** (1966). *The Bounds of Sense: An Essay on Kant's Critique of Pure Reason*. London: Methuen.
+- <span id="stroud-1968"></span>**[Stroud, Barry](https://en.wikipedia.org/wiki/Barry_Stroud)** (1968). [Transcendental arguments](https://doi.org/10.2307/2024395). *The Journal of Philosophy* 65(9): 241–256.
+- <span id="uebel-2024"></span>**[Uebel, Thomas](https://en.wikipedia.org/wiki/Thomas_Uebel)** (2024). [Vienna Circle](https://plato.stanford.edu/entries/vienna-circle/). *Stanford Encyclopedia of Philosophy* (first published 28 June 2006; substantive revision 7 May 2024).

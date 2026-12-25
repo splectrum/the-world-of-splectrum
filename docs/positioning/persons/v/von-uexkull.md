@@ -50,7 +50,7 @@ summary: 'Jakob von Uexküll was the Baltic German biologist who described how e
 
 **Without history there is no adaptation.** Uexküll left out how animals have evolved, objected the zoologist Konrad Lorenz, who had learned much from him. Lorenz also objected that Uexküll shuts every animal up in a world of its own ([Carlo Brentari](#brentari-2009)).
 
-**There is one world and not many**, objected the ecological psychologists Martin Fultot and Michael Turvey in 2019. Animals live in one world, on their view. What a thing in it means for an animal depends on that animal, but is not made by it ([Tim Elmo Feiten](#feiten-2020)).
+**There is one world and not many**, objected Martin Fultot and Michael Turvey, of the school of [ecological psychology](/positioning/subjects/e/ecological-psychology/), in 2019. Animals live in one world, on their view. What a thing in it means for an animal depends on that animal, but is not made by it ([Tim Elmo Feiten](#feiten-2020)).
 
 ---
 
@@ -68,4 +68,4 @@ summary: 'Jakob von Uexküll was the Baltic German biologist who described how e
 
 ---
 
-See also: [Semiotics](/positioning/subjects/s/semiotics/) · [Cognition and biology](/positioning/subjects/c/cognition/philosophy/biology/) · [Ecological psychology](/positioning/subjects/e/ecological-psychology/)
+See also: [Semiotics](/positioning/subjects/s/semiotics/) · [Cognition and biology](/positioning/subjects/c/cognition/philosophy/biology/)

@@ -44,7 +44,7 @@ summary: 'Alfred North Whitehead was the British mathematician and philosopher w
 
 **The great refusal** is Whitehead's phrase for the part that what is not plays in art. What could have been and is not matters for what is, he held, and art brings this to light ([1925](#whitehead-1925)). [Herbert Marcuse](/positioning/persons/m/marcuse/) took up the phrase, and made it a protest against what is.
 
-**Gravitation.** Whitehead proposed an alternative to the theory of [Albert Einstein](/positioning/persons/e/einstein/) in which space-time is not curved ([1922](#whitehead-1922)).
+**Gravitation.** Whitehead proposed an alternative to the theory of [Albert Einstein](/positioning/persons/e/einstein/) in which space-time is not curved ([1922](#whitehead-1922)). It does not agree with the measurements ([Gary Gibbons and Clifford Will](#gibbons-2008), 2008).
 
 ---
 
@@ -65,15 +65,16 @@ summary: 'Alfred North Whitehead was the British mathematician and philosopher w
 ## References
 
 - <span id="desmet-2022"></span>**Desmet, Ronald** and Andrew David Irvine (2022). [Alfred North Whitehead](https://plato.stanford.edu/entries/whitehead/). *Stanford Encyclopedia of Philosophy* (first published 21 May 1996; substantive revision 10 November 2022).
+- <span id="gibbons-2008"></span>**[Gibbons, Gary](https://en.wikipedia.org/wiki/Gary_Gibbons)** and [Clifford M. Will](https://en.wikipedia.org/wiki/Clifford_Martin_Will) (2008). [On the multiple deaths of Whitehead's theory of gravity](https://doi.org/10.1016/j.shpsb.2007.04.004). *Studies in History and Philosophy of Modern Physics* 39(1): 41–61.
 - <span id="hustwit-iep"></span>**Hustwit, J. R.** (n.d.). [Process philosophy](https://iep.utm.edu/processp/). *Internet Encyclopedia of Philosophy*.
 - <span id="sherburne-1967"></span>**[Sherburne, Donald W.](https://en.wikipedia.org/wiki/Donald_W._Sherburne)** (1967). Whitehead without God. *The Christian Scholar* 50(3). Revised in Delwin Brown, Ralph E. James Jr. and Gene Reeves (eds), *Process Philosophy and Christian Thought*, 305–328. Indianapolis: Bobbs-Merrill, 1971. Linked: [the revised version](https://www.religion-online.org/book-chapter/chapter16-whitehead-without-god-by-donald-w-sherburne/), reprinted by permission on Religion Online.
 - <span id="viney-2026"></span>**Viney, Donald** (2026). [Process theism](https://plato.stanford.edu/entries/process-theism/). *Stanford Encyclopedia of Philosophy* (first published 29 July 2004; substantive revision 28 August 2026).
-- <span id="whitehead-1910"></span>**Whitehead, Alfred North** and [Bertrand Russell](/positioning/persons/r/russell/) (1910–13). *Principia Mathematica*, 3 volumes. Cambridge: Cambridge University Press.
 - <span id="whitehead-1920"></span>**Whitehead, Alfred North** (1920). [*The Concept of Nature*](https://www.gutenberg.org/ebooks/18835). Cambridge: Cambridge University Press.
 - <span id="whitehead-1922"></span>**Whitehead, Alfred North** (1922). [*The Principle of Relativity, with Applications to Physical Science*](https://archive.org/details/theprincipleofre00whituoft). Cambridge: Cambridge University Press.
 - <span id="whitehead-1925"></span>**Whitehead, Alfred North** (1925). [*Science and the Modern World*](https://archive.org/details/sciencemodernwor0000unse_j1s0). New York: Macmillan.
-- <span id="whitehead-1929"></span>**Whitehead, Alfred North** (1929b). [*Process and Reality: An Essay in Cosmology*](https://archive.org/details/processrealityes00whit_1). New York: Macmillan.
 - <span id="whitehead-1929a"></span>**Whitehead, Alfred North** (1929a). [*The Aims of Education and Other Essays*](https://archive.org/details/aimsofeducationo00whitrich). New York: Macmillan.
+- <span id="whitehead-1929"></span>**Whitehead, Alfred North** (1929b). [*Process and Reality: An Essay in Cosmology*](https://archive.org/details/processrealityes00whit_1). New York: Macmillan.
+- <span id="whitehead-1910"></span>**Whitehead, Alfred North** and [Bertrand Russell](/positioning/persons/r/russell/) (1910–13). *Principia Mathematica*, 3 volumes. Cambridge: Cambridge University Press.
 
 ---
 

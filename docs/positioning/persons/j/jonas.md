@@ -28,7 +28,7 @@ summary: 'Hans Jonas was the German-American philosopher who saw freedom and pur
 
 **The critique of cybernetics.** [Norbert Wiener](/positioning/persons/w/wiener/) and others had defined purpose by *feedback*: a torpedo corrects its course by what it registers of its target. Jonas objects that such a device carries out a purpose, but has none. The purpose belongs to those who built it. Wiener and the others confuse "'serving a purpose' with 'having purpose'", he writes (quoted by [Farrell](#farrell-2010)). [Ezequiel Di Paolo](#di-paolo-2003) (2003) agrees in the main, but finds him perhaps too severe.
 
-**The enactivist reading.** [Andreas Weber and Francisco Varela](#weber-2002) (2002) joined Jonas's organism to the theory of [autopoiesis](/positioning/subjects/a/autopoiesis/). A being that must keep itself going has for them a point of view and a purpose of its own. That not being is always near they call its *precariousness*. [Di Paolo](/positioning/persons/d/di-paolo/) and Evan Thompson took this further within [enactivism](/positioning/subjects/e/enactivism/).
+**The enactivist reading.** [Andreas Weber and Francisco Varela](#weber-2002) (2002) joined Jonas's organism to the theory of [autopoiesis](/positioning/subjects/a/autopoiesis/). A being that must keep itself going has for them a point of view and a purpose of its own. [Di Paolo](/positioning/persons/d/di-paolo/), who calls this its *precariousness*, and Evan Thompson took it further within [enactivism](/positioning/subjects/e/enactivism/).
 
 ---
 

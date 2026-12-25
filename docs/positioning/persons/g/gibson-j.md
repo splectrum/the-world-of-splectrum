@@ -63,7 +63,7 @@ summary: 'James J. Gibson was the American psychologist who argued that percepti
 - <span id="heft-nd"></span>**Heft, Harry** (n.d.). [Gibson, James Jerome](https://www.encyclopedia.com/people/medicine/psychology-and-psychiatry-biographies/james-jerome-gibson). *Complete Dictionary of Scientific Biography*.
 - <span id="lobo-2018"></span>**Lobo, Lorena**, Manuel Heras-Escribano and David Travieso (2018). [The history and philosophy of ecological psychology](https://doi.org/10.3389/fpsyg.2018.02228). *Frontiers in Psychology* 9: 2228.
 - <span id="marr-1982"></span>**[Marr, David](https://en.wikipedia.org/wiki/David_Marr_(neuroscientist))** (1982). *Vision: A Computational Investigation into the Human Representation and Processing of Visual Information*. San Francisco: W. H. Freeman.
-- <span id="turvey-1981"></span>**Turvey, M. T.** and others (1981). [Ecological laws of perceiving and acting](https://doi.org/10.1016/0010-0277%2881%2990002-0). *Cognition* 9(3): 237–304.
+- <span id="turvey-1981"></span>**[Turvey, M. T.](https://en.wikipedia.org/wiki/Michael_Turvey)**, R. E. Shaw, [E. S. Reed](https://en.wikipedia.org/wiki/Edward_S._Reed) and W. M. Mace (1981). [Ecological laws of perceiving and acting: in reply to Fodor and Pylyshyn (1981)](https://doi.org/10.1016/0010-0277%2881%2990002-0). *Cognition* 9(3): 237–304.
 - <span id="warren-2012"></span>**Warren, William H.** (2012). [Does this computational theory solve the right problem?](https://pmc.ncbi.nlm.nih.gov/articles/PMC3816718) *Perception* 41(9): 1053–1060.
 
 ---

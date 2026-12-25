@@ -71,6 +71,7 @@ summary: 'Willard Van Orman Quine was the American philosopher for whom philosop
 **How we think is not how we should think.** Quine sets aside the question of whether our beliefs are justified, objected [Jaegwon Kim](#kim-1988) (1988) and [Hilary Putnam](#putnam-1982) (1982).
 
 **Speakers know what they mean.** That a translation can be right or wrong we know from our own case, objected [John Searle](#searle-1987) (1987). 
+
 **Every theory goes beyond its evidence**, not only a theory of meaning, objected [Noam Chomsky](#chomsky-1969) (1969). He also found Quine's picture of how a language is learnt too thin. Quine answered that the choice between translations would stay open even if all the facts of nature were settled ([Ali Hossein Khani](#hossein-khani)).
 
 ---

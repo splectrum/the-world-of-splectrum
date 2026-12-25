@@ -2,7 +2,7 @@
 layout: default
 title: "The dimensions of pluralism"
 description: "Kinds of pluralism: ontological, scientific, logical, truth, value, religious and political, the thinkers who hold each and their critics."
-lastmod: 2026-12-24
+lastmod: 2026-12-25
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Pluralism](/positioning/subjects/p/pluralism/) > The dimensions
@@ -29,9 +29,11 @@ lastmod: 2026-12-24
 
 ## Science
 
-**Scientific pluralism** holds that the sciences may need several theories or classifications that do not reduce to one. Physicists use several models of the atomic nucleus; biologists sort organisms into species by breeding, by descent or by ecological role, and get different lists ([Philip Kitcher](#kitcher-1984), 1984, accepts several species concepts). [Nancy Cartwright](#cartwright-1999) (1999) describes a "dappled world". This is opposed to the **unity of science** in its reductive form, the hypothesis that all sciences can be traced back to physics ([Paul Oppenheim and Hilary Putnam](#oppenheim-1958), 1958). Theories are often compared to maps, each good for its own use; but maps do not contradict one another, and some models do ([David Ludwig and Stéphanie Ruphy](#ludwig-2026), 2026).
+**Scientific pluralism** holds that the sciences may need several theories or classifications that do not reduce to one. Physicists use several models of the atomic nucleus; biologists sort organisms into species by breeding, by descent or by ecological role, and get different lists ([Philip Kitcher](#kitcher-1984), 1984, accepts several species concepts). [Nancy Cartwright](#cartwright-1999) (1999) describes a "dappled world". [Stephen Kellert, Helen Longino and C. Kenneth Waters](#kellert-2006) (2006) hold that for some things several accounts will stay, which need not fit together. Scientific pluralism is opposed to the **unity of science** in its reductive form, the hypothesis that all sciences can be traced back to physics ([Paul Oppenheim and Hilary Putnam](#oppenheim-1958), 1958). Theories are often compared to maps, each good for its own use; but maps do not contradict one another, and some models do ([David Ludwig and Stéphanie Ruphy](#ludwig-2026), 2026).
 
-**Method.** [Paul Feyerabend](/positioning/persons/f/feyerabend/) ([1975](#feyerabend-1975)) argued from Galileo's case that no rule of method holds always: "The only principle that does not inhibit progress is: *anything goes*."
+**Proliferation**, or *theoretical pluralism*. [Paul Feyerabend](/positioning/persons/f/feyerabend/) ([1962](#feyerabend-1962)) held that there should always be several competing theories, however good the present one is, since some facts that speak against a theory are found only with the help of a rival.
+
+**Method.** [Feyerabend](#feyerabend-1975) (1975) argued from Galileo's case that no rule of method holds always: "The only principle that does not inhibit progress is: *anything goes*."
 
 **Practices.** For [Isabelle Stengers](/positioning/persons/s/stengers/) ([1996](#stengers-1996)) physicists, chemists and healers belong to an **ecology of practices** in which none is the judge of the others.
 
@@ -84,17 +86,19 @@ Three positions are distinguished: **exclusivism**, on which one religion is rig
 - <span id="beall-2006"></span>**Beall, JC** and Greg Restall (2006). [*Logical Pluralism*](https://doi.org/10.1093/acprof:oso/9780199288403.001.0001). Oxford: Oxford University Press.
 - <span id="berlin-1988"></span>**[Berlin, Isaiah](/positioning/persons/b/berlin/)** (1988). [The pursuit of the ideal](https://isaiah-berlin.wolfson.ox.ac.uk/sites/default/files/inline-files/bib196%20-%20Pursuit%20of%20the%20Ideal_3.pdf). In *The Crooked Timber of Humanity*, 2nd ed., 2013, 1–20.
 - <span id="carnap-1934"></span>**[Carnap, Rudolf](/positioning/persons/c/carnap/)** (1934). *Logische Syntax der Sprache*. Vienna: Springer. English: [*The Logical Syntax of Language*](https://archive.org/details/logicalsyntaxofl0000carn). London: Kegan Paul, Trench, Trubner, 1937.
-- <span id="cartwright-1999"></span>**Cartwright, Nancy** (1999). [*The Dappled World: A Study of the Boundaries of Science*](https://doi.org/10.1017/cbo9781139167093). Cambridge: Cambridge University Press.
+- <span id="cartwright-1999"></span>**[Cartwright, Nancy](https://en.wikipedia.org/wiki/Nancy_Cartwright_(philosopher))** (1999). [*The Dappled World: A Study of the Boundaries of Science*](https://doi.org/10.1017/cbo9781139167093). Cambridge: Cambridge University Press.
 - <span id="connolly-1995"></span>**[Connolly, William E.](/positioning/persons/c/connolly/)** (1995). [*The Ethos of Pluralization*](https://doi.org/10.5749/9780816686780). Minneapolis: University of Minnesota Press.
 - <span id="curd-2020"></span>**Curd, Patricia** (2020). [Presocratic philosophy](https://plato.stanford.edu/entries/presocratics/). *Stanford Encyclopedia of Philosophy* (first published 10 March 2007; substantive revision 22 June 2020).
 - <span id="dahl-1961"></span>**[Dahl, Robert A.](/positioning/persons/d/dahl/)** (1961). *Who Governs? Democracy and Power in an American City*. New Haven: Yale University Press.
 - <span id="elliott-1928"></span>**[Elliott, William Yandell](https://en.wikipedia.org/wiki/William_Yandell_Elliott)** (1928). [*The Pragmatic Revolt in Politics: Syndicalism, Fascism, and the Constitutional State*](https://archive.org/details/pragmaticrevolti00elli). New York: Macmillan.
+- <span id="feyerabend-1962"></span>**[Feyerabend, Paul](/positioning/persons/f/feyerabend/)** (1962). [Explanation, reduction, and empiricism](https://hdl.handle.net/11299/184633). In Herbert Feigl and Grover Maxwell (eds), *Scientific Explanation, Space, and Time* (Minnesota Studies in the Philosophy of Science 3), 28–97. Minneapolis: University of Minnesota Press.
 - <span id="feyerabend-1975"></span>**[Feyerabend, Paul](/positioning/persons/f/feyerabend/)** (1975). *Against Method: Outline of an Anarchistic Theory of Knowledge*. London: New Left Books. Revised edition, London: Verso, 1988; third edition, London: Verso, 1993.
 - <span id="goodman-1978"></span>**[Goodman, Nelson](/positioning/persons/g/goodman/)** (1978). *Ways of Worldmaking*. Indianapolis: Hackett.
 - <span id="gorisse-2023"></span>**Gorisse, Marie-Hélène** (2023). [Jaina philosophy](https://plato.stanford.edu/entries/jaina-philosophy/). *Stanford Encyclopedia of Philosophy* (first published 13 February 2023).
 - <span id="hick-1989"></span>**Hick, John** (1989). [*An Interpretation of Religion*](https://doi.org/10.1057/9780230371286). London: Palgrave Macmillan.
 - <span id="hurka-1996"></span>**Hurka, Thomas** (1996). [Monism, pluralism, and rational regret](https://doi.org/10.1086/233647). *Ethics* 106(3): 555–575.
 - <span id="james-1909"></span>**[James, William](/positioning/persons/j/james/)** (1909). [*A Pluralistic Universe*](https://www.gutenberg.org/ebooks/11984). New York: Longmans, Green.
+- <span id="kellert-2006"></span>**Kellert, Stephen H.**, [Helen E. Longino](/positioning/persons/l/longino/) and [C. Kenneth Waters](https://en.wikipedia.org/wiki/C._Kenneth_Waters) (eds) (2006). *Scientific Pluralism* (Minnesota Studies in the Philosophy of Science 19). Minneapolis: University of Minnesota Press.
 - <span id="kitcher-1984"></span>**[Kitcher, Philip](/positioning/persons/k/kitcher/)** (1984). [Species](https://doi.org/10.1086/289182). *Philosophy of Science* 51(2): 308–333.
 - <span id="laski-1917"></span>**[Laski, Harold J.](/positioning/persons/l/laski/)** (1917). [*Studies in the Problem of Sovereignty*](https://archive.org/details/studiesinproblem00laskuoft). New Haven: Yale University Press.
 - <span id="ludwig-2026"></span>**Ludwig, David** and Stéphanie Ruphy (2026). [Scientific pluralism](https://plato.stanford.edu/entries/scientific-pluralism/). *Stanford Encyclopedia of Philosophy* (first published 3 November 2021; substantive revision 22 February 2026).
@@ -104,11 +108,11 @@ Three positions are distinguished: **exclusivism**, on which one religion is rig
 - <span id="palmer-2025"></span>**[Palmer, John](https://en.wikipedia.org/wiki/John_Palmer_(philosopher))** (2025). [Parmenides](https://plato.stanford.edu/entries/parmenides/). *Stanford Encyclopedia of Philosophy* (first published 8 February 2008; substantive revision 4 March 2025).
 - <span id="putnam-1987b"></span>**[Putnam, Hilary](/positioning/persons/p/putnam/)** (1987). [Truth and convention: on Davidson's refutation of conceptual relativism](https://doi.org/10.1111/j.1746-8361.1987.tb00880.x). *Dialectica* 41(1–2): 69–77.
 - <span id="rorty-1989"></span>**[Rorty, Richard](/positioning/persons/r/rorty/)** (1989). [*Contingency, Irony, and Solidarity*](https://doi.org/10.1017/CBO9780511804397). Cambridge: Cambridge University Press.
-- <span id="schaffer-2018"></span>**Schaffer, Jonathan** (2018). [Monism](https://plato.stanford.edu/entries/monism/). *Stanford Encyclopedia of Philosophy* (first published 19 March 2007; substantive revision 10 December 2018).
+- <span id="schaffer-2018"></span>**[Schaffer, Jonathan](https://en.wikipedia.org/wiki/Jonathan_Schaffer)** (2018). [Monism](https://plato.stanford.edu/entries/monism/). *Stanford Encyclopedia of Philosophy* (first published 19 March 2007; substantive revision 10 December 2018).
 - <span id="schattschneider-1960"></span>**[Schattschneider, E. E.](https://en.wikipedia.org/wiki/E._E._Schattschneider)** (1960). *The Semisovereign People: A Realist's View of Democracy in America*. New York: Holt, Rinehart and Winston.
 - <span id="stengers-1996"></span>**[Stengers, Isabelle](/positioning/persons/s/stengers/)** (1996–97). *Cosmopolitiques*, 7 vols. Paris: La Découverte / Les Empêcheurs de penser en rond. English: [*Cosmopolitics I*](https://www.upress.umn.edu/9780816656875/cosmopolitics-i/) (2010) and [*Cosmopolitics II*](https://www.upress.umn.edu/9780816656899/cosmopolitics-ii/) (2011). Minneapolis: University of Minnesota Press.
 - <span id="tappolet-2000"></span>**Tappolet, Christine** (2000). [Truth pluralism and many-valued logics: a reply to Beall](https://doi.org/10.1111/1467-9213.00195). *The Philosophical Quarterly* 50(200): 382–385.
 - <span id="turner-2010"></span>**Turner, Jason** (2010). [Ontological pluralism](https://doi.org/10.5840/jphil201010716). *The Journal of Philosophy* 107(1): 5–34.
 - <span id="whitehead-1929"></span>**[Whitehead, Alfred North](/positioning/persons/w/whitehead/)** (1929). *Process and Reality: An Essay in Cosmology*. New York: Macmillan.
 - <span id="wittgenstein-1953"></span>**[Wittgenstein, Ludwig](/positioning/persons/w/wittgenstein/)** (1953). [*Philosophical Investigations*](https://archive.org/details/philosophicalinv0000ludw), tr. [G. E. M. Anscombe](https://en.wikipedia.org/wiki/G._E._M._Anscombe). New York: Macmillan.
-- <span id="wright-1992"></span>**Wright, Crispin** (1992). [*Truth and Objectivity*](https://doi.org/10.4159/9780674045385). Cambridge, MA: Harvard University Press.
+- <span id="wright-1992"></span>**[Wright, Crispin](https://en.wikipedia.org/wiki/Crispin_Wright)** (1992). [*Truth and Objectivity*](https://doi.org/10.4159/9780674045385). Cambridge, MA: Harvard University Press.

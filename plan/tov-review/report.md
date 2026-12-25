@@ -299,6 +299,18 @@ What the reports agree on:
   - `close-affinity/metaphysics` repeats the old openings of the two branches nearly word for word; it stands as the ring's reading. Foucault now gives its "could have been otherwise" a source below.
   - `close-affinity/aesthetics/semiotics`: that Peirce's sign needs no human, and that meaning passes on without end, are both disputed on the semiotics page.
 
+## Subject pages by priority, batch 4 (2026-12-25)
+
+- **Eight pages** (`work/s16`), six rewritten from new research notes: *The critical branch*, *The deflationary branch*, ecological psychology, enactivism, philosophy of organism, rasa. The landings on evolution and pluralism have a short opening and one list.
+- **What the old pages had wrong**, among others: the dispute over direct perception as begun by Fodor and Pylyshyn (Ullman is earlier), with one reply for two different critiques; predictive processing and the free-energy principle as one; *sense-making* as a word of *The Embodied Mind*, and radical enactivism as saying that content "simply arrives with language"; no word that God too is an actual entity for Whitehead; quantifier variance without its author, Eli Hirsch. Critics stood without names on all six.
+- **New on the site**: neo-Kantianism, the a priori that can change, and transcendental arguments; Hirsch, Thomasson, Yablo and their critics; Raja, Withagen and Baggs on ecological psychology; Wheeler, Block, Matthen and Roberts on enactivism; the disputes over rasa (Reich, Bronner, Restifo). On *The dimensions of pluralism*, Feyerabend's proliferation.
+- **Linking pages corrected**: autopoiesis, Carnap, Feyerabend, Fichte, James Gibson, Jonas, Quine, von Uexküll, Whitehead, the metaphysics landing.
+- **Known only through others, or as abstracts**: Strawson, Stroud, Allison, Langton, Cassirer 1921, Reichenbach 1920, Hirsch, Thomasson, Hawley; *The Embodied Mind*, *Mind in Life*, Noë 2004, both books of Hutto and Myin; Gibson 1979, Marr 1982, Neisser 1976, Norman 1988, Fodor and Pylyshyn 1981, Turvey and others 1981; Stengers 2002 and 2008. Not opened, so left open: whether Weber and Varela (2002) use the word *precariousness*; the pages give it to Di Paolo.
+- **Come back**: the page on Friston has none of the disputes that these pages now tell (Raja and others 2021, Di Paolo and others 2022, Bruineberg and others 2016).
+- **For Jules**:
+  - `close-affinity/ontology`, l. 22: it takes quantifier variance for a dispute "with no fact under it". For Hirsch there is one world, and each side speaks the truth in its own language.
+  - `docs/reality/evolution/index`, See also: "how each field grades its own use". The evolution landing no longer speaks of grading.
+
 ## Metaphilosophy by idea (2026-12-25)
 
 - **Decision** (Jules): the 84 pages by tradition go and are replaced by twelve pages: a landing and eleven by idea (`plan/tov-review/metaphilosophy-rework.md`). The old pages are last in commit df36c8ea. About 58,000 words became about 13,000. By the posting guide a removed page gets no redirect.
