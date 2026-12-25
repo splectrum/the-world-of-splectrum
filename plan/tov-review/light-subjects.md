@@ -6,12 +6,13 @@ The subject pages rated *light* in `submissions/site-review-2026-12-24.md`, part
 
 - **Batch 1** (2026-12-25), done and pushed: the aesthetics landing and *The counter-current*, autopoiesis, the Avro landing, basal cognition, behaviourism, biosemiotics, constructivism, cosmopolitics, dialogism, *What is category theory*, `cognition/philosophy/biology`.
 - **Batch 2** (2026-12-25), done and pushed: `a/assembly-theory/` (`index`, `the-conceptual-move`, `the-biosignature-claim`, `time-as-object`, `the-algorithmic-information-theory-debate`, `the-mineral-exchange`, `development`) and `c/complex-adaptive-systems/` (`index`, `formation-and-roots`, `core-concepts`, `methodologies`, `applications`).
-- **Batch 3**, not started, waits for Jules's word. The rest of the 2d-1 *light* list, twelve pages:
-  - `d/darwinism/`: `index`, `the-mechanism`, `common-descent`, `integration-with-genetics`, `after-the-synthesis`. The review before the rework is already done for the first three: `work/s13/review.md`.
-  - `d/domain-specific-languages/`: `index`, `history`, `classification-axes`, `internal-dsls`, `external-dsls`, `language-workbenches`, `design-considerations`
-- After that: runs 2d-2 to 2d-5. The ratings are older than some rebuilds: a page already reworked is left out.
+- **From here on the order is by rework required, not by run** (Jules, 2026-12-25): `submissions/rework-priority-2026-12-25.md`, section 2 for the 102 pages not yet reworked, section 3 for the pages written by Sonnet. First the ten rewrites, then the substantial ones, then the person pages at the head of section 3; targeted fixes last.
+- **Batch 3** (`work/s14`), in progress: the ten rewrites and *Emergence: the paradigm cases*: `t/thermodynamics/index`, `y/yogacara`, `e/emergence/the-types`, `the-sortings`, `the-paradigm-cases`, `u/ubuntu`, `l/life/definitions`, `m/metaphysics/the-disclosive-branch`, `the-genealogical-branch`, `s/semiotics`, `l/language/music-and-meaning/expectation-prediction-and-the-brain`. Jules: the emergence sorting pages are rewritten neutrally, prose on the types that matter in the literature instead of the table.
+- Reviews already done for later use: three Darwinism pages, `work/s13/review.md`.
 
 ## How a batch goes
+
+Models (Jules, 2026-12-25): pages are written with Opus, not Sonnet (a blind comparison of first drafts: `submissions/rework-priority-2026-12-25.md` followed from it); the reviewer runs on Fable, the researcher on Opus, as set in `.claude/agents/`.
 
 Paths under `docs/positioning/subjects/`. Working files go in a new folder `work/sNN/` (batch 1 was `s11`).
 
