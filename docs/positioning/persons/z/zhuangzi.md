@@ -12,7 +12,7 @@ summary: 'Zhuangzi was the Chinese thinker of the fourth century BCE after whom 
 
 {% include person-summary.html %}
 
-[Zhuang Zhou](https://en.wikipedia.org/wiki/Zhuang_Zhou) came from Meng and held a minor post at a lacquer garden there, according to the historian Sima Qian. He lived in the second half of the fourth century BCE, and Hui Shi was his friend and partner in debate. The book has thirty-three chapters. The first seven, the *Inner Chapters*, are usually given to him, though this "remains a hypothesis" ([Chad Hansen](#hansen-2024)). The rest is by later hands, and some hold that we cannot be sure who wrote any of it ([Steve Coutinho](#coutinho-iep)). With the *Laozi* the book is one of the two root texts of what was later called [Daoism](/positioning/subjects/m/metaphilosophy/china/daoists/).
+[Zhuang Zhou](https://en.wikipedia.org/wiki/Zhuang_Zhou) came from Meng and held a minor post at a lacquer garden there, according to the historian Sima Qian. He lived in the second half of the fourth century BCE, and Hui Shi was his friend and partner in debate. The book has thirty-three chapters. The first seven, the *Inner Chapters*, are usually given to him, though this "remains a hypothesis" ([Chad Hansen](#hansen-2024)). The rest is by later hands, and some hold that we cannot be sure who wrote any of it ([Steve Coutinho](#coutinho-iep)). With the *Laozi* the book is one of the two root texts of what was later called [Daoism](https://en.wikipedia.org/wiki/Taoism).
 
 ---
 
@@ -52,7 +52,7 @@ summary: 'Zhuangzi was the Chinese thinker of the fourth century BCE after whom 
 
 ## Criticism
 
-**He saw Heaven and not the human.** Zhuangzi was blinded by Heaven and did not know man, said [Xunzi](#xunzi-1928) (ch. 21). More is told under [the Confucians](/positioning/subjects/m/metaphilosophy/china/confucians/).
+**He saw Heaven and not the human.** Zhuangzi was blinded by Heaven and did not know man, said [Xunzi](#xunzi-1928) (ch. 21).
 
 **Nothing could be condemned.** Whoever holds no judgement better than another would have to stay indifferent even to the worst wrongs: so runs an objection that Hansen reports, citing Bryan Van Norden. Hansen answers that the book pleads for tolerance, not for indifference ([Hansen](#hansen-2024)).
 

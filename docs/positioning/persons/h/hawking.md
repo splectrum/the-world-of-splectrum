@@ -50,7 +50,7 @@ summary: 'Stephen Hawking was the English physicist who studied black holes and 
 
 ## Philosophy
 
-**"Philosophy is dead"**, since it "has not kept up with modern developments in science, particularly physics", Hawking wrote with Leonard Mlodinow in [*The Grand Design*](#hawking-2010) (2010). In [1988](#hawking-1988) he had only regretted that the philosophers had "not been able to keep up with the advance of scientific theories". The replies are told under [scientists on philosophy](/positioning/subjects/m/metaphilosophy/western/scientists-on-philosophy/).
+**"Philosophy is dead"**, since it "has not kept up with modern developments in science, particularly physics", Hawking wrote with Leonard Mlodinow in [*The Grand Design*](#hawking-2010) (2010). In [1988](#hawking-1988) he had only regretted that the philosophers had "not been able to keep up with the advance of scientific theories". The replies are told under [philosophy and the sciences](/positioning/subjects/m/metaphilosophy/philosophy-and-the-sciences/).
 
 **Model-dependent realism** is the view, in the same book, that we only ever have models of the world. If two models fit what we observe equally well, neither can be called the true one. "There is no picture- or theory-independent concept of reality" (quoted by [John Moffat](#moffat-2011)).
 

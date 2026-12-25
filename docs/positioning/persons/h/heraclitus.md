@@ -70,4 +70,4 @@ summary: 'Heraclitus of Ephesus was the Presocratic philosopher for whom the wor
 
 ---
 
-See also: [Inquiry into nature](/positioning/subjects/m/metaphilosophy/greece-and-rome/inquiry-into-nature/)
+See also: [Natural philosophy](/positioning/subjects/m/metaphilosophy/natural-philosophy/)

@@ -299,6 +299,19 @@ What the reports agree on:
   - `close-affinity/metaphysics` repeats the old openings of the two branches nearly word for word; it stands as the ring's reading. Foucault now gives its "could have been otherwise" a source below.
   - `close-affinity/aesthetics/semiotics`: that Peirce's sign needs no human, and that meaning passes on without end, are both disputed on the semiotics page.
 
+## Metaphilosophy by idea (2026-12-25)
+
+- **Decision** (Jules): the 84 pages by tradition go and are replaced by twelve pages: a landing and eleven by idea (`plan/tov-review/metaphilosophy-rework.md`). The old pages are last in commit df36c8ea. About 58,000 words became about 13,000. By the posting guide a removed page gets no redirect.
+- **The list of ideas was tested** against lists in the literature (Cooper, Joll, Overgaard and others). Six are conceptions of philosophy that are found there; reason and faith is a relation, natural philosophy an older sense of the word, beyond words a claim about limits, the last two are questions. Two that were missing are now in: philosophy as foundation (*Philosophy and the sciences*) and as worldview (*Knowledge of the whole*).
+- **Links**: 89 links on 49 pages moved. Where a sentence only needs the name of a school (Nyāya, Mīmāṃsā, Daoism, the Lyceum, the Academy, the Kyoto School) it goes to Wikipedia until the site has a page.
+- **What the old pages had wrong**, among others: Hountondji's sentence on African philosophy as a definition of all philosophy; Zera Yacob's authorship as settled; Schelling's starting assumption as his view; Windelband's voice of despair as his own; Quine and Hegel among those who announce an end; the coinage of *metaphilosophy* on Lazerowitz's word alone.
+- **Gone with the old pages, with no other home on the site**: the detail of the schools, among them kalām beyond a few sentences, Suhrawardī, the Kyoto School after Nishida except Tanabe, the Edo Confucians except Itō Jinsai, Native Studies, the Egyptian instructions except Ptahhotep, the scholars of the Sahel except Ahmad Baba, négritude, comparative philosophy as a field, Lévy-Bruhl, the founders and positivists of Latin America. All of it stands in the history.
+- **Known only through others or not opened**: Moulton 1983, Popper's preface of 1959, Overgaard and others 2013; Collingwood, MacIntyre, Heidegger 1964 and Derrida rest on the person pages.
+- **For Jules**:
+  - *Natural philosophy in evolution*: the quotation from Frodeman and Briggle has no reference there or anywhere on the site. Its phrase "natural philosophy came to mean physics" holds for British universities; Comte still used the name for all the sciences of nature. The link texts in brackets now name the new pages. It says that the schools of the Islamic world too read Aristotle's books on nature; after Ibn Sīnā his own encyclopedia mostly took their place there, and the new page keeps to Latin Europe. It has *historia peri physeos* where Plato has *peri physeōs historia*.
+  - Post of 20 November: Descartes's "my whole physics is nothing other than geometry" is on no page below it.
+  - Person pages that the new pages point at a need for: al-Fārābī, Ibn Sīnā, al-Ghazālī, Ibn Rushd, Plotinus, Epicurus, Zhu Xi, Confucius, Laozi, the Buddha. The site has none of them.
+
 ## Lessons of batch 1 for the next batches
 
 - Keep "he held", "he argued" where the page shows the point is disputed; the year in brackets is not enough.

@@ -20,7 +20,7 @@ The commentary on the *Brahmasūtras* is cited here by its numbers, in the trans
 
 ## Brahman and the self
 
-**Advaita Vedānta.** *Vedānta* is the school that explains the last part of the Vedas, the [*Upaniṣads*](/positioning/subjects/m/metaphilosophy/india/upanishads/), and *advaita* means "not two": the self and Brahman are not different. Śaṅkara did not found this teaching, but he gave it its systematic form.
+**Advaita Vedānta.** *Vedānta* is the school that explains the last part of the Vedas, the [*Upaniṣads*](https://en.wikipedia.org/wiki/Upanishads), and *advaita* means "not two": the self and Brahman are not different. Śaṅkara did not found this teaching, but he gave it its systematic form.
 
 ***Brahman*** is the name in the *Upaniṣads* for what truly is. For Śaṅkara it is one, without parts and unchanging, and everything else depends on it. He explains this by clay (2.1.14). Jars and dishes are many as far as their names and forms go, and what is real in them is the clay. The pot needs the clay, and the clay does not need the pot.
 
@@ -52,7 +52,7 @@ The commentary on the *Brahmasūtras* is cited here by its numbers, in the trans
 
 **Freedom through knowledge.** Freedom, *mokṣa*, is for Śaṅkara nothing that one becomes or earns by deeds. It is knowing what one already is. He refers to the story of the tenth man ([on the *Bṛhadāraṇyaka Upaniṣad*](#sankara-1934) 1.4.7). Ten men have crossed a river. Each of them counts the others and finds only nine, and they mourn the tenth, until somebody says to one of them: you are the tenth. Nothing has been brought about by this, and yet the grief is over.
 
-**Two inquiries.** The inquiry into *dharma*, right action by the Vedas, and the inquiry into Brahman have different fruits (1.1.1). The first brings well-being that passes, and depends on acts that are still to be done. The second brings a good that does not pass, and depends on no act. The two schools are told under [Mīmāṃsā and Vedānta](/positioning/subjects/m/metaphilosophy/india/mimamsa-and-vedanta/).
+**Two inquiries.** The inquiry into *dharma*, right action by the Vedas, and the inquiry into Brahman have different fruits (1.1.1). The first brings well-being that passes, and depends on acts that are still to be done. The second brings a good that does not pass, and depends on no act. The two schools that pursue them, Mīmāṃsā and Vedānta, are told under [reason and faith](/positioning/subjects/m/metaphilosophy/reason-and-faith/).
 
 **The four conditions** say who is ready for the inquiry into Brahman (1.1.1). One must be able to tell the eternal from what passes. One must have given up the desire for rewards, here and hereafter. One must have calm and self-control. And one must wish to be free.
 

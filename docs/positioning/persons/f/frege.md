@@ -52,7 +52,7 @@ summary: 'Gottlob Frege was the German mathematician and philosopher who gave lo
 
 ## Influence and criticism
 
-Frege treated philosophical problems through logic and language, and many count him, with Russell and G. E. Moore, among the founders of [analytic philosophy](/positioning/subjects/m/metaphilosophy/western/analytic-philosophy/). Others call him an influence on it, because he had no programme for reforming philosophy ([Preston](#preston-iep)).
+Frege treated philosophical problems through logic and language, and many count him, with Russell and G. E. Moore, among the founders of [analytic philosophy](/positioning/subjects/m/metaphilosophy/making-thought-clear/). Others call him an influence on it, because he had no programme for reforming philosophy ([Preston](#preston-iep)).
 
 Russell did without sense. In ["On denoting"](#russell-1905) (1905) a phrase like "the present King of France" has no meaning by itself, and only the sentences it occurs in have one. [Saul Kripke](/positioning/persons/k/kripke/) ([1972](#kripke-1972)) argued against the view, associated with both Frege and Russell, that a name refers by way of a description: people who know hardly anything about someone still speak of that person when they use the name.
 

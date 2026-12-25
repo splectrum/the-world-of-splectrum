@@ -48,7 +48,7 @@ summary: 'Lee Smolin is the American-born theoretical physicist who helped to bu
 
 **The adjacent possible** is [Stuart Kauffman](/positioning/persons/k/kauffman/)'s name for what is only one step away from what exists. With him, Marina Cortês and Andrew Liddle, Smolin studied an equation for how new things arise by combining existing ones. For a long time little happens, and then the number explodes ([2023](#cortes-2023)).
 
-**Natural philosophy** has nature itself as its subject, Smolin and Unger hold, while the philosophy of science has science. It cannot be what it was around 1800, and "must turn into something else" ([2015](#unger-2015)). More is told under [natural philosophy](/positioning/subjects/m/metaphilosophy/western/natural-philosophy/).
+**Natural philosophy** has nature itself as its subject, Smolin and Unger hold, while the philosophy of science has science. It cannot be what it was around 1800, and "must turn into something else" ([2015](#unger-2015)). More is told under [natural philosophy](/positioning/subjects/m/metaphilosophy/natural-philosophy/).
 
 ---
 

@@ -26,7 +26,7 @@ summary: 'Ludwig Wittgenstein was the philosopher, born in Vienna, who twice cha
 
 **Saying and showing.** What a sentence has in common with the world can be shown but not said, Wittgenstein argued, and the same holds for ethics, for value and for what he called the mystical. So there is a limit to what can be said: "The limits of my language mean the limits of my world" ([1921](#wittgenstein-1921), 5.6). This limit can be drawn only from inside, in language, for to draw a limit to thinking "we should have to be able to think both sides of this limit" (preface). The book ends: "Whereof one cannot speak, thereof one must be silent" (7).
 
-**Philosophy is an activity** and not a theory: it makes thoughts clear. This view shaped [analytic philosophy](/positioning/subjects/m/metaphilosophy/western/analytic-philosophy/).
+**Philosophy is an activity** and not a theory: it makes thoughts clear. This view shaped [analytic philosophy](/positioning/subjects/m/metaphilosophy/making-thought-clear/).
 
 **Verification.** In talks of 1929–30 Wittgenstein said that the sense of a sentence is the way in which one finds out whether it is true. The Vienna Circle, to which [Rudolf Carnap](/positioning/persons/c/carnap/) belonged and where similar thoughts were already discussed, took this up ([Thomas Uebel](#uebel-2024)).
 
@@ -100,4 +100,4 @@ summary: 'Ludwig Wittgenstein was the philosopher, born in Vienna, who twice cha
 
 ---
 
-See also: [Metaphilosophy: analytic philosophy](/positioning/subjects/m/metaphilosophy/western/analytic-philosophy/) · [Metaphilosophy: the end of philosophy](/positioning/subjects/m/metaphilosophy/western/the-end-of-philosophy/) · [Cognition in core philosophy](/positioning/subjects/c/cognition/philosophy/core/) · [The dimensions of pluralism](/positioning/subjects/p/pluralism/the-dimensions/)
+See also: [The end of philosophy](/positioning/subjects/m/metaphilosophy/the-end-of-philosophy/) · [Cognition in core philosophy](/positioning/subjects/c/cognition/philosophy/core/) · [The dimensions of pluralism](/positioning/subjects/p/pluralism/the-dimensions/)

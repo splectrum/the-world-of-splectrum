@@ -44,7 +44,7 @@ summary: 'Timothy Williamson is the British philosopher of *knowledge first*: kn
 
 ## Philosophy
 
-**Anti-exceptionalism.** Most questions of philosophy, he argues, are about things and not about words or concepts, and philosophy comes to know in the ways we know elsewhere ([*The Philosophy of Philosophy*](#williamson-2007), 2007; [author's abstract](#williamson-2009); [Andrew Melnyk](#melnyk-2010)). He prefers the title "philosophy of philosophy" to "metaphilosophy", a word that to him suggests looking down on philosophy from above, as told under [the name](/positioning/subjects/m/metaphilosophy/western/the-name/).
+**Anti-exceptionalism.** Most questions of philosophy, he argues, are about things and not about words or concepts, and philosophy comes to know in the ways we know elsewhere ([*The Philosophy of Philosophy*](#williamson-2007), 2007; [author's abstract](#williamson-2009); [Andrew Melnyk](#melnyk-2010)). He prefers the title "philosophy of philosophy" to "metaphilosophy", a word that to him suggests looking down on philosophy from above, as told under [metaphilosophy](/positioning/subjects/m/metaphilosophy/).
 
 **Thought experiments** need no special faculty of *intuition*, he argued: we judge what would be so, as we do every day ([2007](#williamson-2007)).
 

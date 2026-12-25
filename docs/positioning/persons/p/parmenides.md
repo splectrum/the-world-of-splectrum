@@ -62,4 +62,4 @@ summary: 'Parmenides was the Greek philosopher who argued in a poem that *what i
 
 ---
 
-See also: [The inquiry into nature](/positioning/subjects/m/metaphilosophy/greece-and-rome/inquiry-into-nature/) · [The dimensions of pluralism](/positioning/subjects/p/pluralism/the-dimensions/)
+See also: [Natural philosophy](/positioning/subjects/m/metaphilosophy/natural-philosophy/) · [The dimensions of pluralism](/positioning/subjects/p/pluralism/the-dimensions/)

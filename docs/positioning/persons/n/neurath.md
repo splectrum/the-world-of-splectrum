@@ -78,4 +78,4 @@ summary: 'Otto Neurath was the Austrian philosopher and social scientist who gav
 
 ---
 
-See also: [Analytic philosophy](/positioning/subjects/m/metaphilosophy/western/analytic-philosophy/) · [Philosophy and the special sciences](/positioning/subjects/m/metaphilosophy/western/philosophy-and-the-special-sciences/)
+See also: [Philosophy and the sciences](/positioning/subjects/m/metaphilosophy/philosophy-and-the-sciences/)

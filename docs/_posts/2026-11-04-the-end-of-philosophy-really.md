@@ -36,7 +36,7 @@ This was not yet in view when Russell wrote. In 1912 the subjects had gone, but 
 
 Knowledge keeps growing, and the quest for it keeps making specialisms. Each one sends questions back as it goes: what its terms mean, what its results show, how it joins up with the others. Philosophy may only look as if it is losing, because its successes leave and take other names. But doesn't each new specialism give it a chance to grow, rather than another subject to lose?
 
-<small>This post is part of the [conversations series](/blog/label/conversations/). See also <a href="/positioning/subjects/m/metaphilosophy/western/the-end-of-philosophy/">Metaphilosophy: The End of Philosophy</a>, <a href="/positioning/subjects/m/metaphilosophy/western/scientists-on-philosophy/">Metaphilosophy: Scientists on Philosophy</a> and <a href="/positioning/subjects/m/metaphilosophy/">Metaphilosophy</a>.</small>
+<small>This post is part of the [conversations series](/blog/label/conversations/). See also <a href="/positioning/subjects/m/metaphilosophy/the-end-of-philosophy/">The End of Philosophy</a>, <a href="/positioning/subjects/m/metaphilosophy/philosophy-and-the-sciences/">Philosophy and the Sciences</a> and <a href="/positioning/subjects/m/metaphilosophy/">Metaphilosophy</a>.</small>
 
 ---
 <small>Photo: <a href="https://unsplash.com/@giamboscaro">giamboscaro</a> / Unsplash</small>

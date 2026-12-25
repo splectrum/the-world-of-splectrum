@@ -4,7 +4,7 @@
 import subprocess,os,re,sys
 W='plan/tov-review/'+sys.argv[1]
 G=[(l.split(':')[0],l.split(':')[1].split()) for l in open(W+'/groups.txt') if ':' in l]
-fs=[l[3:] for l in subprocess.run(['git','status','--short','-uall','docs'],capture_output=True,text=True).stdout.split('\n') if l]
+fs=[l[3:] for l in subprocess.run(['git','status','--short','-uall','docs'],capture_output=True,text=True).stdout.split('\n') if l and os.path.exists(l[3:])]
 S=lambda t:[s for l in t.split('\n') if l for s in re.split(r'(?<=[.!?”"]) (?=[A-Z*\[“"])',l)]
 out={}
 for f in fs:

@@ -58,7 +58,7 @@ Yogācāra taught that experience is representation-only, which its critics took
 
 ## Critics
 
-**Nyāya.** To those who deny every means of knowledge the *[Nyāyasūtra](#gautama-1913)*, naming no school, answers that there is then none for knowing this either (2.1.13). See [Nyāya](/positioning/subjects/m/metaphilosophy/india/nyaya/).
+**[Nyāya](https://en.wikipedia.org/wiki/Nyaya).** To those who deny every means of knowledge the *[Nyāyasūtra](#gautama-1913)*, naming no school, answers that there is then none for knowing this either (2.1.13).
 
 **Vedānta.** For [Śaṅkara](/positioning/persons/s/sankara/) the view is contradicted by every means of knowledge and "requires no special refutation" ([on the *Brahmasūtra*](#sankara-1890), 2.2.31); Śaṅkara takes *empty* to mean that nothing exists, the extreme that Nāgārjuna had set aside. One can deny a thing, Śaṅkara holds, only if something is left: the snake is denied, the rope remains ([3.2.22](#sankara-1896)). Opponents of Śaṅkara's own school in turn called its followers Buddhists in disguise.
 
@@ -68,7 +68,7 @@ Yogācāra taught that experience is representation-only, which its critics took
 
 **Atiśa** (982–1054), an Indian teacher who came to Tibet, may have helped to give Candrakīrti's reading its authority there ([Arnold](#arnold-madhyamaka)). **Tsongkhapa** (1357–1419), founder of the **Gelug** school, to which the Dalai Lamas belong, held that one can deny too little and too much: there are tables, only none that have their nature by themselves ([Gareth Sparham and Chandra Chiara Ehm](#sparham-2024), 2024). **Gorampa** (1429–1489) objected that this takes our thought about ultimate truth for that truth ([Arnold](#arnold-madhyamaka)). The dispute over ***rangtong*** and ***shentong***, whether the ultimate is empty of itself or only of what is other than it, is told under [Yogācāra](/positioning/subjects/y/yogacara/).
 
-In **China** Kumārajīva translated the main texts around 400, and a school of its own, **Sānlùn** (Three Treatises), arose but did not last long. Any influence on [Zen](/positioning/subjects/m/metaphilosophy/japan/buddhism/) was indirect, on [Arnold](#arnold-madhyamaka)'s account; the two also share older sources, the texts on the Perfection of Wisdom.
+In **China** Kumārajīva translated the main texts around 400, and a school of its own, **Sānlùn** (Three Treatises), arose but did not last long. Any influence on [Zen](/positioning/subjects/m/metaphilosophy/beyond-words/) was indirect, on [Arnold](#arnold-madhyamaka)'s account; the two also share older sources, the texts on the Perfection of Wisdom.
 
 ---
 

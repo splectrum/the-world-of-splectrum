@@ -83,4 +83,4 @@ summary: 'Herbert Marcuse was the German-American philosopher who asked why peop
 
 ---
 
-See also: [Continental philosophy](/positioning/subjects/m/metaphilosophy/western/continental-philosophy/)
+See also: [Changing the world](/positioning/subjects/m/metaphilosophy/changing-the-world/)

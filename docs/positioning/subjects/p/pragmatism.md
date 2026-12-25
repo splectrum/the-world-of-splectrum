@@ -76,7 +76,7 @@ The pragmatic method is often used to set metaphysical disputes aside ([the defl
 
 ## Is there one pragmatism?
 
-[Arthur Lovejoy](#lovejoy-1908) counted thirteen in 1908, some contradicting others, and no list of theses would be signed by all pragmatists ([Douglas McDermid](#mcdermid-iep)). Putnam finds four in the classical ones: rejection of scepticism, fallibilism, no sharp divide between fact and value, and the primacy of practice ([Legg and Hookway](#legg-2024)). What pragmatists take philosophy to be for is told under [metaphilosophy](/positioning/subjects/m/metaphilosophy/western/pragmatism/).
+[Arthur Lovejoy](#lovejoy-1908) counted thirteen in 1908, some contradicting others, and no list of theses would be signed by all pragmatists ([Douglas McDermid](#mcdermid-iep)). Putnam finds four in the classical ones: rejection of scepticism, fallibilism, no sharp divide between fact and value, and the primacy of practice ([Legg and Hookway](#legg-2024)). What pragmatists take philosophy to be for is told under [changing the world](/positioning/subjects/m/metaphilosophy/changing-the-world/).
 
 ---
 

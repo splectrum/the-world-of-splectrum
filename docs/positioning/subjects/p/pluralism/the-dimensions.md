@@ -21,7 +21,7 @@ lastmod: 2026-12-24
 
 **Actual occasions.** For [Alfred North Whitehead](/positioning/persons/w/whitehead/) ([1929](#whitehead-1929)) the world consists of momentary happenings, each of which takes up those before it into something new, so that the many become one and are increased by one.
 
-**Many-sidedness.** The [Jainas](/positioning/subjects/m/metaphilosophy/india/jainas/) teach that things have many sides, and that a statement is right only in a certain respect (*anekāntavāda*; [Marie-Hélène Gorisse](#gorisse-2023), 2023).
+**Many-sidedness.** The [Jainas](https://en.wikipedia.org/wiki/Anekantavada) teach that things have many sides, and that a statement is right only in a certain respect (*anekāntavāda*; [Marie-Hélène Gorisse](#gorisse-2023), 2023).
 
 **Ontological pluralism** holds that there are several ways of being, as tables, numbers and holes may exist in different ways ([Kris McDaniel](#mcdaniel-2017), 2017; [Jason Turner](#turner-2010), 2010); most who work on such questions now, McDaniel says, would disagree.
 

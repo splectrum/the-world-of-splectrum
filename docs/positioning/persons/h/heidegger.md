@@ -52,7 +52,7 @@ summary: 'Martin Heidegger was the German philosopher who asked what it means *t
 
 **Onto-theology** is for Heidegger the pattern of Western metaphysics ([Iain Thomson](#thomson-2000), 2000). It explains what there is twice over: by what all beings have in common (ontology), and by a highest being that founds them (theology). In both, he held, it forgets to ask about being itself. More is told under [the disclosive branch](/positioning/subjects/m/metaphysics/the-disclosive-branch/).
 
-**The end of philosophy.** Philosophy is metaphysics, Heidegger held, and it comes to its end by being completed in the sciences ([1964](#heidegger-1964)). What remains is a task for thinking that is no longer philosophy. In ["The Age of the World Picture"](#heidegger-1938) (1938) he had argued that since Descartes the human being is taken as the centre, and the world is grasped as a picture before it. Other views are told under [the end of philosophy](/positioning/subjects/m/metaphilosophy/western/the-end-of-philosophy/).
+**The end of philosophy.** Philosophy is metaphysics, Heidegger held, and it comes to its end by being completed in the sciences ([1964](#heidegger-1964)). What remains is a task for thinking that is no longer philosophy. In ["The Age of the World Picture"](#heidegger-1938) (1938) he had argued that since Descartes the human being is taken as the centre, and the world is grasped as a picture before it. Other views are told under [the end of philosophy](/positioning/subjects/m/metaphilosophy/the-end-of-philosophy/).
 
 **Not an existentialist.** [Jean-Paul Sartre](/positioning/persons/s/sartre/) drew on *Being and Time* for his *existentialism*. Heidegger kept his distance from it. Sartre's principle that existence comes before essence, he objected, only reverses an old statement of metaphysics, and so stays within it ([1947](#heidegger-1947)).
 
@@ -96,4 +96,4 @@ summary: 'Martin Heidegger was the German philosopher who asked what it means *t
 
 ---
 
-See also: [Cognition in core philosophy](/positioning/subjects/c/cognition/philosophy/core/) · [The critical tradition](/positioning/subjects/p/philosophy-of-history/the-critical-tradition/) · [The context of the end claims](/positioning/subjects/m/metaphilosophy/western/context-of-the-end-claims/) · [Continental philosophy](/positioning/subjects/m/metaphilosophy/western/continental-philosophy/)
+See also: [Cognition in core philosophy](/positioning/subjects/c/cognition/philosophy/core/) · [The critical tradition](/positioning/subjects/p/philosophy-of-history/the-critical-tradition/)

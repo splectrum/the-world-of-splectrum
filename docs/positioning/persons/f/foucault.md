@@ -48,7 +48,7 @@ summary: 'Michel Foucault was the French philosopher and historian who asked how
 
 ## The self and critique
 
-**Care of the self.** In Greek and Roman antiquity people worked on themselves to give their lives a form, as Foucault described in [*The Use of Pleasure*](#foucault-1984b) and [*The Care of the Self*](#foucault-1984c) (1984). People are therefore not only made by power, he held, but also make themselves. His disagreement with Pierre Hadot over Descartes is told under [continental philosophy](/positioning/subjects/m/metaphilosophy/western/continental-philosophy/).
+**Care of the self.** In Greek and Roman antiquity people worked on themselves to give their lives a form, as Foucault described in [*The Use of Pleasure*](#foucault-1984b) and [*The Care of the Self*](#foucault-1984c) (1984). People are therefore not only made by power, he held, but also make themselves. His disagreement with Pierre Hadot over Descartes is told under [a way of life](/positioning/subjects/m/metaphilosophy/a-way-of-life/).
 
 **Critique** is an attitude and not a doctrine, Foucault held in ["What Is Enlightenment?"](#foucault-1984) (1984), where he took up an essay by [Immanuel Kant](/positioning/persons/k/kant/). It examines the limits that seem to be set for us, and tries where one can go beyond them.
 

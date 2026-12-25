@@ -48,7 +48,7 @@ summary: 'Isaac Newton was the English natural philosopher and mathematician who
 
 ## God, alchemy and active principles
 
-**God in natural philosophy.** Newton called his main work the *Mathematical Principles of Natural Philosophy*, and natural philosophy for him included God. The order of sun, planets and comets could only come from an intelligent being, he held. To speak of God "from the appearances of things, does certainly belong to Natural Philosophy" ([General Scholium](#newton-1729), tr. Motte). More is told under [natural philosophy](/positioning/subjects/m/metaphilosophy/western/natural-philosophy/).
+**God in natural philosophy.** Newton called his main work the *Mathematical Principles of Natural Philosophy*, and natural philosophy for him included God. The order of sun, planets and comets could only come from an intelligent being, he held. To speak of God "from the appearances of things, does certainly belong to Natural Philosophy" ([General Scholium](#newton-1729), tr. Motte). More is told under [natural philosophy](/positioning/subjects/m/metaphilosophy/natural-philosophy/).
 
 **Active principles.** Matter by itself is passive, Newton held, and what keeps the world moving he called *active principles* ([*Opticks*](#newton-1730), Query 31). Inertia is "a passive Principle", and "By this Principle alone there never could have been any Motion in the World". Motion is kept up "by active Principles, such as are the cause of Gravity ... and the cause of Fermentation".
 

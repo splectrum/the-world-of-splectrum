@@ -22,7 +22,7 @@ The vegetable never left him. In his book on light, inertia is "a passive Princi
 
 The alchemy, marked "not fit to be printed" when he died, waited two centuries for the sale. Keynes's phrase for the man he found there was one "with one foot in the Middle Ages and one foot treading a path for modern science". The new did not come from someone who had left the old behind. It came from someone still living in it, who kept the fire going in the same years he was writing down the laws.
 
-<small>This post is part of the [conversations series](/blog/label/conversations/). See also <a href="/positioning/persons/n/newton/">Isaac Newton</a> and <a href="/positioning/subjects/m/metaphilosophy/western/natural-philosophy/">Metaphilosophy: Natural Philosophy</a>.</small>
+<small>This post is part of the [conversations series](/blog/label/conversations/). See also <a href="/positioning/persons/n/newton/">Isaac Newton</a> and <a href="/positioning/subjects/m/metaphilosophy/natural-philosophy/">Natural Philosophy</a>.</small>
 
 ---
 <small>Photo: <a href="https://unsplash.com/@modry_dinosaurus">modry_dinosaurus</a> / Unsplash</small>

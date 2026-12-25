@@ -30,7 +30,7 @@ summary: 'Bertrand Russell was the British philosopher and logician who made log
 
 **The theory of descriptions.** "The present King of France is bald" is not nonsense, though France has no king. ["On denoting"](#russell-1905) (1905) explains how this can be. The words "the present King of France" name no one, and have no meaning by themselves. The whole sentence says that there is one and only one person who is now king of France, and that this person is bald. So it is simply false. The gain is that philosophy need not suppose that things exist merely because we can speak of them.
 
-**Logical form.** The real structure of a sentence, its *logical form*, can thus be hidden by its grammar, and philosophy has to bring it out by analysis. Russell and G. E. Moore are counted among the founders of [*analytic philosophy*](/positioning/subjects/m/metaphilosophy/western/analytic-philosophy/), and this kind of analysis became one of its methods.
+**Logical form.** The real structure of a sentence, its *logical form*, can thus be hidden by its grammar, and philosophy has to bring it out by analysis. Russell and G. E. Moore are counted among the founders of [*analytic philosophy*](/positioning/subjects/m/metaphilosophy/making-thought-clear/), and this kind of analysis became one of its methods.
 
 **Names as descriptions** (*descriptivism*). Ordinary proper names, Russell held, are usually descriptions in disguise. Whoever says "Bismarck" without having known him means something like "the first Chancellor of the German Empire" ([*The Problems of Philosophy*](#russell-1912), ch. 5). [Saul Kripke](/positioning/persons/k/kripke/) later argued against this.
 
@@ -66,7 +66,7 @@ summary: 'Bertrand Russell was the British philosopher and logician who made log
 
 ## What philosophy is for
 
-**Questions more than answers.** When definite knowledge about a subject becomes possible, the subject stops being called philosophy and becomes a science of its own, as astronomy and psychology did. What has no answer yet remains as "the residue which is called philosophy". It is worth studying "for the sake of the questions themselves", which widen our idea of what is possible ([*The Problems of Philosophy*](#russell-1912), ch. 15). In [*A History of Western Philosophy*](#russell-1946) he calls philosophy a "No Man's Land" between science and theology. How the sciences left philosophy is told under [philosophy and the special sciences](/positioning/subjects/m/metaphilosophy/western/philosophy-and-the-special-sciences/).
+**Questions more than answers.** When definite knowledge about a subject becomes possible, the subject stops being called philosophy and becomes a science of its own, as astronomy and psychology did. What has no answer yet remains as "the residue which is called philosophy". It is worth studying "for the sake of the questions themselves", which widen our idea of what is possible ([*The Problems of Philosophy*](#russell-1912), ch. 15). In [*A History of Western Philosophy*](#russell-1946) he calls philosophy a "No Man's Land" between science and theology. How the sciences left philosophy is told under [philosophy and the sciences](/positioning/subjects/m/metaphilosophy/philosophy-and-the-sciences/).
 
 ---
 

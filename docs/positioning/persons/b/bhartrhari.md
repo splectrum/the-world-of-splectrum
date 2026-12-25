@@ -22,7 +22,7 @@ Little is known of [Bhartṛhari](https://en.wikipedia.org/wiki/Bhart%E1%B9%9Bha
 
 **Grammar as philosophy.** The study of grammar becomes in his work an account of language, knowledge and reality ([Stephanie Theodorou](#theodorou-iep)); grammar, the verses say, is the door to liberation (VP 1.14).
 
-**No thought without words.** There is, he held, no awareness that is not shot through with language (VP 1.131–132). So for him, unlike the [Buddhists](/positioning/subjects/m/metaphilosophy/india/buddhists/), there is no pure perception that comes before words ([Theodorou](#theodorou-iep)).
+**No thought without words.** There is, he held, no awareness that is not shot through with language (VP 1.131–132). So for him, unlike the [Buddhists](https://en.wikipedia.org/wiki/Buddhist_logico-epistemology), there is no pure perception that comes before words ([Theodorou](#theodorou-iep)).
 
 **Words mean concepts.** For the grammarians from Bhartṛhari on, in Deshpande's account, a word means what the mind projects, whether or not such a thing exists: their example is a hare's horn. Whether a sentence is true and whether it has a meaning are for them two things ([Deshpande](#deshpande-2020)).
 
@@ -44,7 +44,7 @@ Little is known of [Bhartṛhari](https://en.wikipedia.org/wiki/Bhart%E1%B9%9Bha
 
 **Letters are enough.** The sounds of a word themselves give its meaning, and no *sphoṭa* is needed, [Śaṅkara](/positioning/persons/s/sankara/) argued, without naming him.
 
-**Words have meanings of their own.** The schools of [Mīmāṃsā](/positioning/subjects/m/metaphilosophy/india/mimamsa-and-vedanta/) and [Nyāya](/positioning/subjects/m/metaphilosophy/india/nyaya/), and later grammarians too, explain the meaning of a sentence from its words, which expect one another, fit together and stand near one another ([Deshpande](#deshpande-2020)).
+**Words have meanings of their own.** The schools of [Mīmāṃsā](https://en.wikipedia.org/wiki/M%C4%ABm%C4%81%E1%B9%83s%C4%81) and [Nyāya](https://en.wikipedia.org/wiki/Nyaya), and later grammarians too, explain the meaning of a sentence from its words, which expect one another, fit together and stand near one another ([Deshpande](#deshpande-2020)).
 
 **How to read him** is disputed: as holding that language is the only reality, or, with Jan Houben, as showing the limits of formal analysis rather than arguing against any one position ([Keating](#keating-2025)).
 
@@ -60,4 +60,4 @@ Little is known of [Bhartṛhari](https://en.wikipedia.org/wiki/Bhart%E1%B9%9Bha
 
 ---
 
-See also: [India](/positioning/subjects/m/metaphilosophy/india/)
+See also: [Beyond words](/positioning/subjects/m/metaphilosophy/beyond-words/)

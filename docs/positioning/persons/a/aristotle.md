@@ -12,7 +12,7 @@ summary: 'Aristotle was the Greek philosopher who studied nearly everything his 
 
 {% include person-summary.html %}
 
-[Aristotle](https://plato.stanford.edu/entries/aristotle/) was born in Stagira, in the north of Greece, in 384 BCE. At about seventeen he came to [Plato](/positioning/persons/p/plato/)'s Academy in Athens and stayed for twenty years. Later he studied sea animals on the island of Lesbos, and for a few years taught the young Alexander, the future king of Macedon. In 335 he set up his own school in Athens, [the Lyceum](/positioning/subjects/m/metaphilosophy/greece-and-rome/aristotle-and-the-lyceum/). He died in Chalcis in 322. Most of what we have from him are notes for teaching.
+[Aristotle](https://plato.stanford.edu/entries/aristotle/) was born in Stagira, in the north of Greece, in 384 BCE. At about seventeen he came to [Plato](/positioning/persons/p/plato/)'s Academy in Athens and stayed for twenty years. Later he studied sea animals on the island of Lesbos, and for a few years taught the young Alexander, the future king of Macedon. In 335 he set up his own school in Athens, [the Lyceum](https://en.wikipedia.org/wiki/Lyceum_(classical)). He died in Chalcis in 322. Most of what we have from him are notes for teaching.
 
 ---
 

@@ -54,7 +54,7 @@ summary: 'Gottfried Wilhelm Leibniz was the German philosopher and mathematician
 
 ## China
 
-The preface of the [*Novissima Sinica*](#leibniz-1699) (1697, second edition 1699) sets Europe and China side by side as the two high cultures of the world. Europe leads in logic and mathematics, China in ethics and politics, he writes, and he proposes that the Chinese send missionaries to Europe to teach natural theology. How European philosophers of the time read China is told under [Reading other traditions](/positioning/subjects/m/metaphilosophy/western/reading-other-traditions/open-interest/).
+The preface of the [*Novissima Sinica*](#leibniz-1699) (1697, second edition 1699) sets Europe and China side by side as the two high cultures of the world. Europe leads in logic and mathematics, China in ethics and politics, he writes, and he proposes that the Chinese send missionaries to Europe to teach natural theology. How European philosophers of the time read China is told under [who has philosophy?](/positioning/subjects/m/metaphilosophy/who-has-philosophy/).
 
 ---
 

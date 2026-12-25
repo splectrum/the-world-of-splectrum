@@ -29,6 +29,6 @@ Seen from there, every field of inquiry is a voice among interrelated voices, ea
 
 ### See also
 
-- [Positioning / Subjects / Metaphilosophy / Natural Philosophy](/positioning/subjects/m/metaphilosophy/western/natural-philosophy/)
+- [Positioning / Subjects / Metaphilosophy / Natural Philosophy](/positioning/subjects/m/metaphilosophy/natural-philosophy/)
 - [The Seed / The seed and Language](/seed/language/)
 - [The Seed / The Seed, Pluralism and the Coin](/seed/pluralism-and-the-coin/)

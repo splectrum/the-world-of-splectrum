@@ -40,9 +40,9 @@ summary: 'Thomas Aquinas was the Dominican theologian and philosopher who brough
 
 ## Nature and the soul
 
-**The soul is the form of the living body**, that which makes it a living body, Aquinas held with Aristotle ([*Summa*](#aquinas-1947) I, q. 76). A human being is therefore not a soul that uses a body, but both together. The human soul can think without an organ of the body, he argued, and so it can go on when the body dies. Every person has an intellect of their own. This he defended in [*On the Unity of the Intellect*](#aquinas-1954b) against [Ibn Rushd](/positioning/subjects/m/metaphilosophy/islamic-world/al-ghazali-and-ibn-rushd/) (Averroes), for whom all human beings share one.
+**The soul is the form of the living body**, that which makes it a living body, Aquinas held with Aristotle ([*Summa*](#aquinas-1947) I, q. 76). A human being is therefore not a soul that uses a body, but both together. The human soul can think without an organ of the body, he argued, and so it can go on when the body dies. Every person has an intellect of their own. This he defended in [*On the Unity of the Intellect*](#aquinas-1954b) against [Ibn Rushd](https://en.wikipedia.org/wiki/Averroes) (Averroes), for whom all human beings share one.
 
-**Natural philosophy** has as its subject whatever can move or change (*ens mobile*, movable being), Aquinas wrote in his commentary on Aristotle's [*Physics*](#aquinas-1954). More is told under [natural philosophy](/positioning/subjects/m/metaphilosophy/western/natural-philosophy/).
+**Natural philosophy** has as its subject whatever can move or change (*ens mobile*, movable being), Aquinas wrote in his commentary on Aristotle's [*Physics*](#aquinas-1954). More is told under [natural philosophy](/positioning/subjects/m/metaphilosophy/natural-philosophy/).
 
 ---
 
@@ -77,4 +77,4 @@ summary: 'Thomas Aquinas was the Dominican theologian and philosopher who brough
 
 ---
 
-See also: [The schools and the universities](/positioning/subjects/m/metaphilosophy/western/schools-and-universities/) · [Ethics](/positioning/subjects/e/ethics/)
+See also: [Reason and faith](/positioning/subjects/m/metaphilosophy/reason-and-faith/) · [Ethics](/positioning/subjects/e/ethics/)

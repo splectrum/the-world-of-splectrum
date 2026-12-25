@@ -18,7 +18,7 @@ lastmod: 2026-12-24
 
 ## Philosophy, religion and alienation
 
-**Philosophy ends by being made real.** Philosophy should not stop at explaining the world, Marx held. It ends when what it asks for has become real. "The philosophers have only interpreted the world, in various ways; the point is to change it", Marx wrote in the eleventh of his [*Theses on Feuerbach*](#marx-1845) (1845). A year before he had said: "You cannot abolish philosophy without making it a reality" ([1844a](#marx-1844a)). The German word for abolish, *aufheben*, also means to keep and to raise. Other such endings are told under [the end of philosophy](/positioning/subjects/m/metaphilosophy/western/the-end-of-philosophy/).
+**Philosophy ends by being made real.** Philosophy should not stop at explaining the world, Marx held. It ends when what it asks for has become real. "The philosophers have only interpreted the world, in various ways; the point is to change it", Marx wrote in the eleventh of his [*Theses on Feuerbach*](#marx-1845) (1845). A year before he had said: "You cannot abolish philosophy without making it a reality" ([1844a](#marx-1844a)). The German word for abolish, *aufheben*, also means to keep and to raise. Other such endings are told under [the end of philosophy](/positioning/subjects/m/metaphilosophy/the-end-of-philosophy/).
 
 **The dialectic turned over.** Hegel had shown how things develop through their contradictions. But with him it is ideas that develop, Marx objected, and so his [dialectic](/positioning/subjects/g/german-idealism/) "is standing on its head" ([*Capital*](#marx-1867), afterword of 1873). It has to be turned over, so that one finds "the rational kernel within the mystical shell".
 

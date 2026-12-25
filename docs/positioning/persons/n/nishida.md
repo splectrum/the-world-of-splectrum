@@ -12,7 +12,7 @@ summary: 'Nishida Kitarō was the Japanese philosopher with whom the Kyoto Schoo
 
 {% include person-summary.html %}
 
-[Nishida](https://plato.stanford.edu/entries/nishida-kitaro/) was born in 1870 in a village near Kanazawa, on the west coast of Japan. He studied in Tokyo, taught at schools in the provinces and practised Zen for years. From 1910 he taught at the university in Kyoto, where Tanabe Hajime, Nishitani Keiji and others gathered round him; their work is told under [the Kyoto School](/positioning/subjects/m/metaphilosophy/japan/kyoto-school/). At the end of the 1920s he retired to Kamakura, and he went on writing until his death in June 1945.
+[Nishida](https://plato.stanford.edu/entries/nishida-kitaro/) was born in 1870 in a village near Kanazawa, on the west coast of Japan. He studied in Tokyo, taught at schools in the provinces and practised Zen for years. From 1910 he taught at the university in Kyoto, where Tanabe Hajime, Nishitani Keiji and others gathered round him ([the Kyoto School](https://en.wikipedia.org/wiki/Kyoto_School)). At the end of the 1920s he retired to Kamakura, and he went on writing until his death in June 1945.
 
 ---
 

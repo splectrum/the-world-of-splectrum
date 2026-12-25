@@ -45,7 +45,7 @@ When my right hand touches my left, the touched hand can also touch. [Maurice Me
 
 ## Nishida: the logic of place
 
-[Nishida Kitarō](/positioning/persons/n/nishida/) ([1911](#nishida-1911)) begins with **pure experience** too: it is not that there is a subject who then has experiences; there is experience, and the subject arises from it. Later, in a **logic of place** (*basho*), Nishida asks in what all this takes place, and calls it **absolute nothingness**, drawing on Zen and European philosophy. [Tanabe Hajime](#tanabe-1930) objected (1930) that this makes nothingness the ground of a system, and so again something that is, and that it rests on mystical intuition; Nishida replied that this nothingness is neither religious ecstasy nor a substance like the One of Plotinus ([Bret Davis](#davis-2026), 2026). More is told under [the Kyoto School](/positioning/subjects/m/metaphilosophy/japan/kyoto-school/).
+[Nishida Kitarō](/positioning/persons/n/nishida/) ([1911](#nishida-1911)) begins with **pure experience** too: it is not that there is a subject who then has experiences; there is experience, and the subject arises from it. Later, in a **logic of place** (*basho*), Nishida asks in what all this takes place, and calls it **absolute nothingness**, drawing on Zen and European philosophy. [Tanabe Hajime](#tanabe-1930) objected (1930) that this makes nothingness the ground of a system, and so again something that is, and that it rests on mystical intuition; Nishida replied that this nothingness is neither religious ecstasy nor a substance like the One of Plotinus ([Bret Davis](#davis-2026), 2026). What Tanabe made of philosophy is told under [the end of philosophy](/positioning/subjects/m/metaphilosophy/the-end-of-philosophy/).
 
 ---
 

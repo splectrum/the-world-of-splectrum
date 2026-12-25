@@ -60,7 +60,7 @@ summary: 'René Descartes was the French philosopher, mathematician and natural 
 
 **The provisional morality** is a set of rules to live by as long as doubt lasts ([1637](#descartes-1637), part III). One of them is to be firm once one has decided. Whoever is lost in a forest should walk straight on, and not wander about.
 
-**The tree of philosophy.** Philosophy is like a tree, Descartes wrote in the letter that opens the French edition of the *Principles* of 1647 ([1644](#descartes-1644)). Its root is [metaphysics](/positioning/subjects/m/metaphysics/), its trunk is physics, and its branches are the other sciences, above all medicine, mechanics and morals. As one picks fruit from the ends of the branches, he added, so the use of philosophy comes from the sciences that are learnt last. More is told under [the new philosophy](/positioning/subjects/m/metaphilosophy/western/new-philosophy/).
+**The tree of philosophy.** Philosophy is like a tree, Descartes wrote in the letter that opens the French edition of the *Principles* of 1647 ([1644](#descartes-1644)). Its root is [metaphysics](/positioning/subjects/m/metaphysics/), its trunk is physics, and its branches are the other sciences, above all medicine, mechanics and morals. As one picks fruit from the ends of the branches, he added, so the use of philosophy comes from the sciences that are learnt last. More is told under [natural philosophy](/positioning/subjects/m/metaphilosophy/natural-philosophy/).
 
 **Analytic geometry** treats figures by means of equations. Descartes's *Geometry* ([1637](#descartes-1637)) made it possible by turning geometrical problems into algebra.
 

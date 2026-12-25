@@ -84,7 +84,7 @@ Sociologists such as [David Bloor](https://en.wikipedia.org/wiki/David_Bloor) ex
 
 ## The single sciences, and the field today
 
-From the 1960s on, physics, biology and others gained [philosophies of their own](/positioning/subjects/m/metaphilosophy/western/philosophy-and-the-special-sciences/). Topics of today include whether results can be reproduced, computer simulation, and big data.
+From the 1960s on, physics, biology and others gained [philosophies of their own](/positioning/subjects/m/metaphilosophy/philosophy-and-the-sciences/). Topics of today include whether results can be reproduced, computer simulation, and big data.
 
 ## References
 

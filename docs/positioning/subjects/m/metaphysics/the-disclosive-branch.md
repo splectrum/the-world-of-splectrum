@@ -43,7 +43,7 @@ The **disclosive branch** of metaphysics, as it is called here, asks how the wor
 
 **Being as presence.** The tradition has understood being as "constant presence", Heidegger said: what truly is, is what lasts and can be grasped ([Wrathall](#wrathall-2025), 2025). In his later work *metaphysics* means less a branch of learning than the way in which everything shows itself in a given age. Each age, on his account, takes its own way as necessary, and does not see that it came about and could have been otherwise ([Wrathall](#wrathall-2025), 2025).
 
-**The end of metaphysics.** Heidegger did not want a better system but a thinking that would step back out of metaphysics ([1964](#heidegger-1964)). What others have made of this is told under [the end of philosophy](/positioning/subjects/m/metaphilosophy/western/the-end-of-philosophy/).
+**The end of metaphysics.** Heidegger did not want a better system but a thinking that would step back out of metaphysics ([1964](#heidegger-1964)). What others have made of this is told under [the end of philosophy](/positioning/subjects/m/metaphilosophy/the-end-of-philosophy/).
 
 ---
 

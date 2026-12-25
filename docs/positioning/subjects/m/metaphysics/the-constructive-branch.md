@@ -19,7 +19,7 @@ The **constructive branch** of metaphysics, as it is called here, holds that rea
 
 **Universals.** Is there one thing, whiteness, in two white buildings? For [Plato](/positioning/persons/p/plato/) such a universal exists apart from them, for Aristotle only in things; **nominalism** holds that there are only particular things and our words ([Peter van Inwagen, Meghan Sullivan and Sara Bernstein](#van-inwagen-2023), 2023).
 
-**Essence and existence.** For [Ibn Sina](/positioning/subjects/m/metaphilosophy/islamic-world/ibn-sina/) (**Avicenna**) what a thing is differs from the fact that it is ([Amos Bertolacci](#bertolacci-2025), 2025). [Thomas Aquinas](/positioning/persons/a/aquinas/) took this up: one can know what a phoenix is without knowing whether there is one, and only in God are the two the same.
+**Essence and existence.** For [Ibn Sina](https://en.wikipedia.org/wiki/Avicenna) (**Avicenna**) what a thing is differs from the fact that it is ([Amos Bertolacci](#bertolacci-2025), 2025). [Thomas Aquinas](/positioning/persons/a/aquinas/) took this up: one can know what a phoenix is without knowing whether there is one, and only in God are the two the same.
 
 ---
 

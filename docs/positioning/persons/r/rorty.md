@@ -18,7 +18,7 @@ summary: 'Richard Rorty was the American philosopher who argued that knowledge i
 
 ## Against the mirror
 
-**Neopragmatism** is the usual name for Rorty's position, a [pragmatism](/positioning/subjects/p/pragmatism/) that starts from language and no longer from experience ([Catherine Legg and Christopher Hookway](#legg-2024)). From [John Dewey](/positioning/persons/d/dewey/) he took the view that our ways of speaking are tools, to be judged by what they are for ([Bjørn Ramberg and Susan Dieleman](#ramberg-2023)), and rejected Dewey's metaphysics of experience. Of this strand more is told under [metaphilosophy: pragmatism](/positioning/subjects/m/metaphilosophy/western/pragmatism/).
+**Neopragmatism** is the usual name for Rorty's position, a [pragmatism](/positioning/subjects/p/pragmatism/) that starts from language and no longer from experience ([Catherine Legg and Christopher Hookway](#legg-2024)). From [John Dewey](/positioning/persons/d/dewey/) he took the view that our ways of speaking are tools, to be judged by what they are for ([Bjørn Ramberg and Susan Dieleman](#ramberg-2023)), and rejected Dewey's metaphysics of experience. Of this strand more is told under [changing the world](/positioning/subjects/m/metaphilosophy/changing-the-world/).
 
 **The mirror of nature.** Philosophy since [René Descartes](/positioning/persons/d/descartes/), [John Locke](/positioning/persons/l/locke/) and [Immanuel Kant](/positioning/persons/k/kant/) has pictured the mind as a great mirror, and knowledge as accurate pictures in it, Rorty argued in [*Philosophy and the Mirror of Nature*](#rorty-1979) (1979, p. 12). Whoever drops the picture no longer has to ask how the mind gets at the world, nor to lay foundations for all knowledge.
 
@@ -36,7 +36,7 @@ summary: 'Richard Rorty was the American philosopher who argued that knowledge i
 
 **Conversation and edification.** Where people share no common ground, there is no neutral standard to decide between them, Rorty held. One can still learn the other's way of speaking and keep the conversation going, and he called this *hermeneutics*. Philosophy is for him one voice in this conversation, in a phrase of [Michael Oakeshott](/positioning/persons/o/oakeshott/)'s ([1979](#rorty-1979), p. 264). Its task is to find new ways of describing ourselves (*edification*).
 
-**Philosophy with a capital.** Rorty told two senses of the word apart ([1982](#rorty-1982), p. xiv). One is the attempt to see how things hang together, in a phrase of Sellars's, and nobody need doubt it. The other, with a capital *P*, looks for the nature of Truth and Goodness, and this he wanted to give up. A *post-Philosophical culture* would do without it. Still, he rejected the label "end of philosophy" ([1979](#rorty-1979), p. 394), since the conversation goes on. Other views are told under [the end of philosophy](/positioning/subjects/m/metaphilosophy/western/the-end-of-philosophy/).
+**Philosophy with a capital.** Rorty told two senses of the word apart ([1982](#rorty-1982), p. xiv). One is the attempt to see how things hang together, in a phrase of Sellars's, and nobody need doubt it. The other, with a capital *P*, looks for the nature of Truth and Goodness, and this he wanted to give up. A *post-Philosophical culture* would do without it. Still, he rejected the label "end of philosophy" ([1979](#rorty-1979), p. 394), since the conversation goes on. Other views are told under [the end of philosophy](/positioning/subjects/m/metaphilosophy/the-end-of-philosophy/).
 
 ---
 
@@ -85,4 +85,4 @@ summary: 'Richard Rorty was the American philosopher who argued that knowledge i
 
 ---
 
-See also: [Metaphilosophy: a finite task?](/positioning/subjects/m/metaphilosophy/western/a-finite-task/) · [The deflationary branch](/positioning/subjects/m/metaphysics/the-deflationary-branch/) · [Hermeneutics: the ontological turn and the disputes](/positioning/subjects/h/hermeneutics/the-ontological-turn/)
+See also: [The deflationary branch](/positioning/subjects/m/metaphysics/the-deflationary-branch/) · [Hermeneutics: the ontological turn and the disputes](/positioning/subjects/h/hermeneutics/the-ontological-turn/)

@@ -78,13 +78,13 @@ The school regards everything in three ways (*trisvabhāva*, the **three natures
 
 ## Logic and the theory of knowledge
 
-*Dignāga* (around 500) and *Dharmakīrti* (sixth or seventh century) founded a line of Buddhist logic that is counted partly with Yogācāra. Dignāga argued that the object of perception must both cause the perception and look like it. Single atoms do not look like what we see, and a heap of atoms is nothing real that could cause anything; so the object is a form within awareness itself ([Szanyi](#szanyi-2024), 2024). More is told under [Buddhist philosophy in India](/positioning/subjects/m/metaphilosophy/india/buddhists/).
+*Dignāga* (around 500) and *Dharmakīrti* (sixth or seventh century) founded a line of Buddhist logic that is counted partly with Yogācāra. Dignāga argued that the object of perception must both cause the perception and look like it. Single atoms do not look like what we see, and a heap of atoms is nothing real that could cause anything; so the object is a form within awareness itself ([Szanyi](#szanyi-2024), 2024).
 
 ---
 
 ## China, Japan and Tibet
 
-**China and Japan.** *Paramārtha* (499–569) translated the school's works in China. With his name goes the teaching of a ninth, pure consciousness (*amalavijñāna*), which arises when the others cease ([Szanyi](#szanyi-2024), 2024). *Xuanzang* (602–664) went to India to settle the disagreements among Chinese teachers and their texts, and brought back the texts on which he based the *Cheng weishi lun*, the main work of the Chinese school. It is known as *Faxiang*, and as *Hossō* in Japan, where it still exists. See [Buddhism in China](/positioning/subjects/m/metaphilosophy/china/buddhism/).
+**China and Japan.** *Paramārtha* (499–569) translated the school's works in China. With his name goes the teaching of a ninth, pure consciousness (*amalavijñāna*), which arises when the others cease ([Szanyi](#szanyi-2024), 2024). *Xuanzang* (602–664) went to India to settle the disagreements among Chinese teachers and their texts, and brought back the texts on which he based the *Cheng weishi lun*, the main work of the Chinese school. It is known as *Faxiang*, and as *Hossō* in Japan, where it still exists.
 
 **Rangtong and shentong.** In Tibet *Dolpopa* (1292–1361), of the Jonang school, taught that the ultimate is a pure awareness, empty only of what is other than it (*shentong*, "empty of other"). He held that Nāgārjuna and Asaṅga had taught the same, and kept this awareness apart from the storehouse, which is defiled. For *Tsongkhapa* (1357–1419) and the Gelug school everything, the ultimate too, is empty of a nature of its own (*rangtong*, "empty of itself"), and Yogācāra ranks below Madhyamaka ([Sparham and Ehm](#sparham-2024), 2024).
 

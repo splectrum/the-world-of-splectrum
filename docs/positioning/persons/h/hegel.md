@@ -56,7 +56,7 @@ summary: 'G. W. F. Hegel was the German philosopher who described everything fin
 
 **The philosophy of history.** World history is the progress of the consciousness of freedom, Hegel held in his [lectures](#hegel-1837). In the East people knew only that one is free, the ruler, in Greece and Rome that some are, and in the modern world that all are. Individuals such as Caesar follow their own passions, and without knowing it do what the time needs (the *cunning of reason*). More is told under [the speculative tradition](/positioning/subjects/p/philosophy-of-history/the-speculative-tradition/).
 
-**Peoples outside history.** Africa was for Hegel no part of world history, and America only the land of the future. [Philosophy proper](/positioning/subjects/m/metaphilosophy/western/reading-other-traditions/philosophy-proper/) began, on his view, in the West. [Daniel James and Franz Knappik](#james-2025) (2025) argue that such judgements served to justify colonial rule. How far his system depends on them is disputed. More is told under [the colonial frame](/positioning/subjects/m/metaphilosophy/western/reading-other-traditions/colonial-frame/).
+**Peoples outside history.** Africa was for Hegel no part of world history, and America only the land of the future. Philosophy proper began, on his view, in the West. [Daniel James and Franz Knappik](#james-2025) (2025) argue that such judgements served to justify colonial rule. How far his system depends on them is disputed. More is told under [who has philosophy?](/positioning/subjects/m/metaphilosophy/who-has-philosophy/).
 
 ---
 
@@ -66,7 +66,7 @@ summary: 'G. W. F. Hegel was the German philosopher who described everything fin
 
 **Philosophy and its history.** The systems of the past are for Hegel stages of one philosophy, each of which is kept in the next ([1833](#hegel-1833)). In his Logic, he said, there is no sentence of [Heraclitus](/positioning/persons/h/heraclitus/) that he has not taken up.
 
-**Its own time in thoughts.** Philosophy is "its time apprehended in thoughts" ([1820](#hegel-1820), tr. Dyde). It understands what is, and does not say how the world ought to be. It always comes late, like the owl of Minerva, which begins its flight at dusk. He wanted to bring it to the point where it is no longer love of knowledge but "actual knowledge" ([1807](#hegel-1807)). Whether it is then at its end is discussed under [the end of philosophy](/positioning/subjects/m/metaphilosophy/western/the-end-of-philosophy/).
+**Its own time in thoughts.** Philosophy is "its time apprehended in thoughts" ([1820](#hegel-1820), tr. Dyde). It understands what is, and does not say how the world ought to be. It always comes late, like the owl of Minerva, which begins its flight at dusk. He wanted to bring it to the point where it is no longer love of knowledge but "actual knowledge" ([1807](#hegel-1807)). Whether it is then at its end is discussed under [the end of philosophy](/positioning/subjects/m/metaphilosophy/the-end-of-philosophy/).
 
 ---
 

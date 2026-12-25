@@ -9,17 +9,17 @@ lastmod: 2026-12-24
 
 # Beyond the Western frame
 
-Questions about what there is were asked in India and China too, often in other terms. This page sets out some of them. Philosophy in the Islamic world is told where it meets the [constructive branch](/positioning/subjects/m/metaphysics/the-constructive-branch/), and the traditions as a whole under [metaphilosophy](/positioning/subjects/m/metaphilosophy/).
+Questions about what there is were asked in India and China too, often in other terms. This page sets out some of them. Philosophy in the Islamic world is told where it meets the [constructive branch](/positioning/subjects/m/metaphysics/the-constructive-branch/), and what the traditions have taken philosophy to be under [metaphilosophy](/positioning/subjects/m/metaphilosophy/).
 
 ---
 
 ## India: wholes, universals and the self
 
-**Vaiśeṣika**, whose account **Nyāya** largely took over, sorts what there is into **categories**, such as substance, quality and motion. On their view a whole is something over and above its parts and **inheres** in them: if a pot were only a heap of atoms too small to see, nothing would be seen (*[Nyāyasūtra](#gautama-1913)* 2.1). **Universals**, such as potness, are real for them, and so is a lasting **self**, which is why one can say "that is the very man I saw a week ago" ([Matthew Dasti](#dasti-iep)). See [Nyāya](/positioning/subjects/m/metaphilosophy/india/nyaya/).
+**Vaiśeṣika**, whose account **Nyāya** largely took over, sorts what there is into **categories**, such as substance, quality and motion. On their view a whole is something over and above its parts and **inheres** in them: if a pot were only a heap of atoms too small to see, nothing would be seen (*[Nyāyasūtra](#gautama-1913)* 2.1). **Universals**, such as potness, are real for them, and so is a lasting **self**, which is why one can say "that is the very man I saw a week ago" ([Matthew Dasti](#dasti-iep)). On their debates see [argument and inquiry](/positioning/subjects/m/metaphilosophy/argument-and-inquiry/).
 
-[Buddhist thinkers](/positioning/subjects/m/metaphilosophy/india/buddhists/) reply with **no-self**: a person is a stream of events, each conditioning the next, and this is enough for memory. Wholes are names for parts arranged in a certain way, as *chariot* or *pot*.
+Buddhist thinkers reply with **no-self**: a person is a stream of events, each conditioning the next, and this is enough for memory. Wholes are names for parts arranged in a certain way, as *chariot* or *pot*.
 
-Other answers include the **non-dualism** of Advaita [Vedānta](/positioning/subjects/m/metaphilosophy/india/mimamsa-and-vedanta/), on which only *brahman* is finally real (see [Śaṅkara](/positioning/persons/s/sankara/)), the [Yogācāra](/positioning/subjects/y/yogacara/) Buddhists' view that all we ever meet is mental presentation (**representation-only**), and the **many-sidedness** of the [Jainas](/positioning/subjects/m/metaphilosophy/india/jainas/), on which a thing can be truly described from several standpoints.
+Other answers include the **non-dualism** of Advaita [Vedānta](https://en.wikipedia.org/wiki/Vedanta), on which only *brahman* is finally real (see [Śaṅkara](/positioning/persons/s/sankara/)), the [Yogācāra](/positioning/subjects/y/yogacara/) Buddhists' view that all we ever meet is mental presentation (**representation-only**), and the **many-sidedness** of the [Jainas](https://en.wikipedia.org/wiki/Anekantavada), on which a thing can be truly described from several standpoints.
 
 ---
 
@@ -33,7 +33,7 @@ For [Nāgārjuna](/positioning/persons/n/nagarjuna/) (around the second century)
 
 [Franklin Perkins](#perkins-2023) (2023) writes that where much European thought asked how separate things are connected, Chinese thinkers mostly started from a connected and changing world and asked how things come to be distinct. The commentary on the *Book of Changes* calls what is above forms the way, ***dao***, and what is below them utensils, concrete things. On Perkins's account the way is not another world behind this one.
 
-There was no old Chinese word for *metaphysics*. Perkins grants that using ours risks reading Chinese thought in European terms, but holds that leaving it out of the discussion would be worse. See [China](/positioning/subjects/m/metaphilosophy/china/), [the Daoists](/positioning/subjects/m/metaphilosophy/china/daoists/), [learning of the way](/positioning/subjects/m/metaphilosophy/china/learning-of-the-way/) and [Chinese Buddhism](/positioning/subjects/m/metaphilosophy/china/buddhism/). For Japan, Nishida is told under [where the stances combine](/positioning/subjects/m/metaphysics/where-the-stances-combine/).
+There was no old Chinese word for *metaphysics*. Perkins grants that using ours risks reading Chinese thought in European terms, but holds that leaving it out of the discussion would be worse. See [beyond words](/positioning/subjects/m/metaphilosophy/beyond-words/) for the Daoists and Zen, [knowledge of the whole](/positioning/subjects/m/metaphilosophy/knowledge-of-the-whole/) for Zhu Xi, and [who has philosophy?](/positioning/subjects/m/metaphilosophy/who-has-philosophy/) for the dispute over the word. For Japan, Nishida is told under [where the stances combine](/positioning/subjects/m/metaphysics/where-the-stances-combine/).
 
 ---
 

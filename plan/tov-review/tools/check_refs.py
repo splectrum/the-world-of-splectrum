@@ -2,7 +2,7 @@
 # Reports ids cited without an entry, entries never cited, doubled ids, internal links without a page, descriptions
 # outside 120-160 characters and working marks ([U], [C]) left in the text.
 import subprocess,re,os,sys,glob
-fs=sys.argv[1:] or [l[3:] for l in subprocess.run(['git','status','--short','-uall','docs'],capture_output=True,text=True).stdout.split('\n') if l.endswith('.md')]
+fs=sys.argv[1:] or [l[3:] for l in subprocess.run(['git','status','--short','-uall','docs'],capture_output=True,text=True).stdout.split('\n') if l.endswith('.md') and os.path.exists(l[3:])]
 urls=set()
 for f in glob.glob('docs/**/*.md',recursive=True):
     m=re.search(r'^permalink:\s*(\S+)',open(f).read(),re.M)

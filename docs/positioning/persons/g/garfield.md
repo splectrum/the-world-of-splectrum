@@ -40,7 +40,7 @@ summary: 'Jay Garfield is the American philosopher who reads the Buddhist thinke
 
 **Doing Buddhist philosophy** is for Garfield more than reporting what the texts say. One takes a serious question and asks what these thinkers contribute to it ([Two truths and method](#garfield-method)). For this one may also use means that they did not have, if these bring out what is implicit in the texts ([Deguchi, Garfield and Priest](#deguchi-2013b), 2013). In [*Engaging Buddhism*](#garfield-2015) (2015) he argues that Western philosophers can gain from it on the self, on consciousness and in ethics.
 
-**What a department should be called.** Philosophy departments that teach only Western philosophy should call themselves departments of European and American philosophy, he wrote with Bryan Van Norden in the *New York Times* ([2016](#garfield-2016)). The debate is told under [present disputes](/positioning/subjects/m/metaphilosophy/western/reading-other-traditions/present-disputes/).
+**What a department should be called.** Philosophy departments that teach only Western philosophy should call themselves departments of European and American philosophy, he wrote with Bryan Van Norden in the *New York Times* ([2016](#garfield-2016)). The debate is told under [who has philosophy?](/positioning/subjects/m/metaphilosophy/who-has-philosophy/).
 
 ---
 

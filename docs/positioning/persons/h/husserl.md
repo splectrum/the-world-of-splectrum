@@ -88,4 +88,4 @@ summary: 'Edmund Husserl was the philosopher who founded *phenomenology*, the st
 
 ---
 
-See also: [The disclosive branch](/positioning/subjects/m/metaphysics/the-disclosive-branch/) · [Cognition in core philosophy](/positioning/subjects/c/cognition/philosophy/core/) · [Continental philosophy](/positioning/subjects/m/metaphilosophy/western/continental-philosophy/) · [Philosophy and the special sciences](/positioning/subjects/m/metaphilosophy/western/philosophy-and-the-special-sciences/)
+See also: [The disclosive branch](/positioning/subjects/m/metaphysics/the-disclosive-branch/) · [Cognition in core philosophy](/positioning/subjects/c/cognition/philosophy/core/) · [Philosophy and the sciences](/positioning/subjects/m/metaphilosophy/philosophy-and-the-sciences/)

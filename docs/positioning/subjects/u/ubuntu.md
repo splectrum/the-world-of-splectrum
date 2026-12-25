@@ -76,7 +76,7 @@ He answers three objections with it, which he calls *vagueness*, *collectivism* 
 
 **The end of ubuntu.** [Bernard Matolino and Wenceslaus Kwindingwi](#matolino-2013) (2013) call it a project of the new black elites. It fits small communities whose members are alike, they argue, and not a modern society. [Metz](#metz-2014) (2014) replies that the inquiry has only just begun, and [Mojalefa Koenane and Cyril-Mary Olatunji](#koenane-2017) (2017) take Metz's side; [Matolino](#matolino-2015) (2015) is not persuaded.
 
-What African philosophy is, and whether a people's sayings are philosophy, is told under [the ethnophilosophy debate](/positioning/subjects/m/metaphilosophy/africa/ethnophilosophy-debate/) and [after the debate](/positioning/subjects/m/metaphilosophy/africa/after-the-debate/).
+What African philosophy is, and whether a people's sayings are philosophy, is told under [who has philosophy?](/positioning/subjects/m/metaphilosophy/who-has-philosophy/).
 
 ---
 

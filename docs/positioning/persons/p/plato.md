@@ -12,7 +12,7 @@ summary: 'Plato was the Athenian philosopher who founded the Academy and the the
 
 {% include person-summary.html %}
 
-[Plato](https://iep.utm.edu/plato/) came of a noble family in Athens and was a follower of Socrates. When Socrates was put to death in 399 BCE he left the city. At about forty he travelled to Italy and Sicily, and on his return he founded [the Academy](/positioning/subjects/m/metaphilosophy/greece-and-rome/plato-and-the-academy/), the school in which [Aristotle](/positioning/persons/a/aristotle/) studied. He died about 348. He wrote dialogues and never speaks in them himself. What he held must therefore be read out of what others say in them, mostly Socrates. The dialogues are usually sorted into early, middle and late ones.
+[Plato](https://iep.utm.edu/plato/) came of a noble family in Athens and was a follower of Socrates. When Socrates was put to death in 399 BCE he left the city. At about forty he travelled to Italy and Sicily, and on his return he founded [the Academy](https://en.wikipedia.org/wiki/Platonic_Academy), the school in which [Aristotle](/positioning/persons/a/aristotle/) studied. He died about 348. He wrote dialogues and never speaks in them himself. What he held must therefore be read out of what others say in them, mostly Socrates. The dialogues are usually sorted into early, middle and late ones.
 
 ---
 

@@ -48,7 +48,7 @@ summary: 'Augustine of Hippo was the North African bishop and philosopher who br
 
 **History runs once.** Some ancient philosophers held that everything comes back in cycles. Against them Augustine set a history with a beginning and an end, from the creation to the last judgement ([*City of God*](#augustine-1887), book XII). Christ died once for all, he argued, and so not everything comes back. God guides history, on his view, but no empire on earth has a holy rank in it, not even the Roman one ([Tornau](#tornau-2024)).
 
-**Philosophy and religion.** True philosophy and true religion are the same, Augustine held, since both seek wisdom, and God is wisdom ([*On True Religion*](#augustine-vera-religione) 5; [*City of God*](#augustine-1887) VIII.1). More is told under [the schools and the universities](/positioning/subjects/m/metaphilosophy/western/schools-and-universities/).
+**Philosophy and religion.** True philosophy and true religion are the same, Augustine held, since both seek wisdom, and God is wisdom ([*On True Religion*](#augustine-vera-religione) 5; [*City of God*](#augustine-1887) VIII.1). More is told under [reason and faith](/positioning/subjects/m/metaphilosophy/reason-and-faith/).
 
 ---
 
