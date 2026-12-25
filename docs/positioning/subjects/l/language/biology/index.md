@@ -11,7 +11,7 @@ description: "Language in biology: the communication of animals, the genetic cod
 
 Biology uses the word "language" for the communication of animals: [Karl von Frisch](#von-frisch-1973) titled his Nobel lecture "Decoding the Language of the Bee" (1973), and [Sebeok](/positioning/persons/s/sebeok/) named the study of animal signs zoosemiotics. It is used of the genetic code too; whether it applies there is disputed. Beyond the word, biosemiotics reads sign processes through all of life, and basal cognition counts communication among the capacities of organisms without nervous systems.
 
-**[Animal communication](/positioning/subjects/l/language/biology/animal-communication/)** follows the bee dance and the dispute over its use, birdsong as ordered sound without composed meaning, calls that combine in birds and primates, sperm whale codas and the machine-learning work on them; duality and composition across the cases.
+**[Animal communication](/positioning/subjects/l/language/biology/animal-communication/)** tells of the bee dance and the dispute over its use, the alarm calls of vervet monkeys, birdsong as ordered sound without composed meaning, calls that combine in birds and apes, the apes that were taught signs, and the codas of sperm whales; and of the dispute over whether language differs from all this in kind or in degree.
 
 **The genetic code** has its own technical terms in the field: code, transcription and translation ([Crick](/positioning/persons/c/crick/)); whether "language" applies to it is the disputed word. Its arbitrariness is told under [signals and codes](/positioning/subjects/l/language/information/signals-and-codes/#the-genetic-code).
 

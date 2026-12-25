@@ -27,7 +27,7 @@ summary: "The word 'language' is used of human languages, of the formal language
 
 **[Formal languages and computing](/positioning/subjects/l/language/formal-languages/)** use the word for languages defined by explicit rules: the languages of logic and programming languages, domain-specific languages among them. The subject also holds formal language theory and the Chomsky hierarchy, computation, how natural and formal languages relate, mathematics as language, and mathematics applied to natural language, the category theory of language included.
 
-**[Biology](/positioning/subjects/l/language/biology/)** uses the word for the communication of animals (the bee dance, birdsong, calls that combine, sperm whale codas) and, disputedly, for the genetic code; biosemiotics reads sign processes through all of life, and basal cognition counts communication among the capacities of organisms without nervous systems.
+**[Biology](/positioning/subjects/l/language/biology/)** uses the word for the communication of animals (the bee dance, alarm calls, birdsong, calls that combine, sperm whale codas) and, disputedly, for the genetic code; biosemiotics reads sign processes through all of life, and basal cognition counts communication among the capacities of organisms without nervous systems.
 
 **[Information and communication theory](/positioning/subjects/l/language/information/)** treats a message as a sequence of symbols: how much it carries, not what it means (Shannon), communication and control in one frame (Wiener), signals and codes without words from signalling games to the genetic code, and an attempt to define meaning physically.
 

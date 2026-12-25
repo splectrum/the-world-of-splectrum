@@ -96,4 +96,4 @@ summary: 'Martin Heidegger was the German philosopher who asked what it means *t
 
 ---
 
-See also: [Cognition in core philosophy](/positioning/subjects/c/cognition/philosophy/core/) · [The critical tradition](/positioning/subjects/p/philosophy-of-history/the-critical-tradition/)
+See also: [Cognition in core philosophy](/positioning/subjects/c/cognition/philosophy/core/)

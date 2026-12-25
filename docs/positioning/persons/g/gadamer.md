@@ -84,4 +84,4 @@ summary: 'Hans-Georg Gadamer was the German philosopher who asked what happens t
 
 ---
 
-See also: [The disclosive branch](/positioning/subjects/m/metaphysics/the-disclosive-branch/) · [Cognition in Core Philosophy](/positioning/subjects/c/cognition/philosophy/core/) · [The Critical Tradition](/positioning/subjects/p/philosophy-of-history/the-critical-tradition/) · [The counter-current](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/)
+See also: [The disclosive branch](/positioning/subjects/m/metaphysics/the-disclosive-branch/) · [Cognition in Core Philosophy](/positioning/subjects/c/cognition/philosophy/core/) · [The counter-current](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/)

@@ -21,7 +21,7 @@ The word is older than the theory of species. It meant the unrolling of a scroll
 
 **[The word](/positioning/subjects/e/evolution/the-word/)**: from the unrolled scroll and the preformed germ to Lyell, whose use of it for species, in order to reject the idea, is the earliest known in English, and to Spencer, who made it the name of a universal law; and whether the later sense grew out of the earlier one.
 
-**[Progress and direction](/positioning/subjects/e/evolution/progress-and-direction/)**: whether evolution leads anywhere. Darwin is quoted on both sides, and Julian Huxley, Gould and Michael Ruse disagree. Also told here is the contrary idea, that everything returns (*recurrence*).
+**[Progress and direction](/positioning/subjects/e/evolution/progress-and-direction/)**: whether evolution leads anywhere. Darwin is quoted on both sides; Julian Huxley saw progress without a plan, Gould only a spread away from the simplest forms, and Conway Morris the same solutions found again and again. Also told here is the contrary idea, that things return (*recurrence*).
 
 **[The criterion](/positioning/subjects/e/evolution/the-criterion/)**: what it takes to evolve in Darwin's sense. Lewontin named three conditions, variation, differences in success and heredity; for Godfrey-Smith they are met to a greater or lesser degree.
 
@@ -29,7 +29,7 @@ The word is older than the theory of species. It meant the unrolling of a scroll
 
 **[Lamarck and the inheritance of acquired characters](/positioning/subjects/e/evolution/lamarck/)**: whether what a living being acquires in its lifetime is passed on, from Lamarck, Darwin and Weismann to epigenetics, and why culture and economics are often called *Lamarckian*.
 
-**[Time evolution in physics](/positioning/subjects/e/evolution/time-evolution/)**: any change of a system's state that follows from a law of motion, and the dispute over whether that change can at bottom be run backwards.
+**[Time evolution in physics](/positioning/subjects/e/evolution/time-evolution/)**: the change of a system's state by a law of motion, in mechanics, in quantum mechanics and in systems open to their surroundings, and the dispute over whether the basic laws can be run backwards.
 
 **[Stellar evolution](/positioning/subjects/e/evolution/stellar-evolution/)**: the life course of a star, read off many stars of different ages, from William Herschel to nuclear burning.
 

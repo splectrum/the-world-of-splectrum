@@ -34,7 +34,7 @@ summary: 'V. C. Wynne-Edwards was the British zoologist who held that animals ke
 
 **The later version.** In 1978 he accepted the opinion of his critics that no believable model of such selection can be made ([1978](#wynne-edwards-1978)). In [*Evolution through Group Selection*](#wynne-edwards-1986) (1986) he returned to the idea. Now he held that selection between animals and selection between groups need not pull against each other. He had come to think that his theory agreed with the early models of [Sewall Wright](/positioning/persons/w/wright/). This version was not generally accepted either ([Borrello](#borrello-dsb)).
 
-**Multilevel selection** is the later theory of [David Sloan Wilson](/positioning/persons/w/wilson-ds/) and [Elliott Sober](#sober-1998) (1998). It does not assume that groups are adapted, but weighs in each case what is gained within a group against what is gained between groups. How the debate went on is told under [Darwinism after the synthesis](/positioning/subjects/d/darwinism/after-the-synthesis/).
+**Multilevel selection** is the later theory of [David Sloan Wilson](/positioning/persons/w/wilson-ds/) and [Elliott Sober](#sober-1998) (1998). It does not assume that groups are adapted, but weighs in each case what is gained within a group against what is gained between groups. How the debate went on is told on David Sloan Wilson's page.
 
 ---
 

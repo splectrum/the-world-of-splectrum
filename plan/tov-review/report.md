@@ -311,6 +311,19 @@ What the reports agree on:
   - `close-affinity/ontology`, l. 22: it takes quantifier variance for a dispute "with no fact under it". For Hirsch there is one world, and each side speaks the truth in its own language.
   - `docs/reality/evolution/index`, See also: "how each field grades its own use". The evolution landing no longer speaks of grading.
 
+## Subject pages by priority, batch 5 (2026-12-25)
+
+- **Seven pages** (`work/s22`), rewritten from new research notes: *Progress and direction*, *Time evolution in physics*, *Animal communication*, *Formalism and expression*, *The general turn* (hermeneutics), *The critical tradition* (philosophy of history), *After the Synthesis* (Darwinism). With these no substantial page is left on the list.
+- **What the old pages had wrong**, among others: *hermeneutica* as first meant for sacred texts (Dannhauer's art of 1630 was for all sciences); Hox genes as standing in the same order on the chromosome everywhere; Maynard Smith and Szathmáry as holding a multilevel view (they took the gene's side); Gould and Ruse as opposite sides (one writes of life, the other of the idea); Kivy as an opponent of expression in music; Levinson's listener as taking up the feeling; the Nahua ages as a return. Critics stood without names on most.
+- **New on the site**: McShea's passive and driven trends and the zero-force law; vervet alarm calls and *functional reference*, vocal learning, Washoe, Nim and Kanzi; persona and arousal theories of music; Dannhauer, Droysen and the defenders of Schleiermacher and Dilthey against Gadamer; Dray's rational explanation with Hempel's reply, Carr against Mink and White, Ginzburg against White on the Holocaust; the later history of the neutral theory, deep homology, and named sides on epigenetic inheritance and niche construction.
+- **Left out**: the turns of Richards and Lewontin's exchange, Heraclitus and Empedocles on cycles, the prebiotic work of Prigogine's school (on Prigogine's page), the history of Project CETI; from *The critical tradition* the lines on Nietzsche (now one sentence on the landing), Heidegger and Gadamer (their own pages).
+- **Linking pages corrected**: Eldredge, Gadamer, Gould, Hanslick, Heidegger, Spinoza, Wynne-Edwards; *The word*; the landings on evolution, Darwinism, hermeneutics, philosophy of history, biology and language, music and meaning, language. The model line in `tone-of-voice/standards.md`.
+- **Known only through others, or as abstracts**: *Full House*, *Monad to Man*, Nisbet 1969, Dawkins 1997, McShea 1994; Prigogine 1980; most of the papers on animals; the books of Kivy, Davies, Levinson, Cooke, Meyer and Dahlhaus; Dannhauer, Chladenius and Meier; Walsh, Dray, Danto, White 1973, Mink, Ankersmit; Ginzburg and Chartier; the *Nature* exchange of 2014 (only its titles are quoted).
+- **For Jules**:
+  - If you can open it, Dawkins's review of *Full House* ("Human chauvinism", *Evolution* 51, 1997, https://doi.org/10.1111/j.1558-5646.1997.tb03686.x) would give the page its missing critic of Gould.
+  - `close-affinity/aesthetics/the-arts`, l. 18: that a melody "is not *about* anything" is said in the page's own voice. In the field it is the formalist side of a dispute (Kivy), and not Langer's, on whom the passage rests.
+  - Seed *The arrow of time*: "Irreversibility is not in the underlying laws" stands as settled. Prigogine and the collapse theories deny it.
+
 ## Metaphilosophy by idea (2026-12-25)
 
 - **Decision** (Jules): the 84 pages by tradition go and are replaced by twelve pages: a landing and eleven by idea (`plan/tov-review/metaphilosophy-rework.md`). The old pages are last in commit df36c8ea. About 58,000 words became about 13,000. By the posting guide a removed page gets no redirect.

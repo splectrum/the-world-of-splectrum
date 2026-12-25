@@ -13,7 +13,7 @@ Music moves listeners as deeply as anything in art and seems unmistakably to *me
 
 No side has won, and the argument persists because of the phenomenon itself: music is at once the most abstract of the arts, pattern that seems to refer to nothing, and the most immediately moving, and no account has fully reconciled the two.
 
-**[Formalism and expression](/positioning/subjects/l/language/music-and-meaning/formalism-and-expression/)** is the field's organising fault line, from Hanslick's tonally moving forms in 1854 to Kivy against Jerrold Levinson today: music as pure structure against music as the language of the feelings, Meyer's distinctions through the dispute, and the same divide among composers, absolute against programme music.
+**[Formalism and expression](/positioning/subjects/l/language/music-and-meaning/formalism-and-expression/)** asks whether music means or expresses anything beyond itself: Hanslick's *formalism*; how music can be sad, by resemblance (Kivy, Davies), through an imagined person (Levinson) or by what it stirs in us; Cooke's language of music and Langer's symbol; Meyer's distinctions; and the quarrel among composers over *absolute* and *programme music*.
 
 **[Expectation, prediction and the brain](/positioning/subjects/l/language/music-and-meaning/expectation-prediction-and-the-brain/)** takes the question up empirically, as it has been since the 1950s: Meyer's meaning as expectation, Narmour and the question whether expectations are inborn or learned, computer models of the next note, surprise and pleasure, predictive coding and its critics, whether music shares a grammar with language, and meaning in the brain.
 

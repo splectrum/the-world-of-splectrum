@@ -52,7 +52,7 @@ summary: 'Baruch Spinoza was the Dutch philosopher who held that there is only o
 
 ## The Bible and the state
 
-**Reading the Bible.** The Bible should be studied as one studies nature, from itself: from its language, and from the history of its books, Spinoza argued in the [*Theological-Political Treatise*](#spinoza-1670) (ch. 7). The five books that bear the name of Moses were not written by him, he held (ch. 8). What the Bible teaches is obedience to God and love of one's neighbour, and not philosophy ([Steven Nadler](#nadler-2023)). More is told under [hermeneutics](/positioning/subjects/h/hermeneutics/the-general-turn/).
+**Reading the Bible.** The Bible should be studied as one studies nature, from itself: from its language, and from the history of its books, Spinoza argued in the [*Theological-Political Treatise*](#spinoza-1670) (ch. 7). The five books that bear the name of Moses were not written by him, he held (ch. 8). What the Bible teaches is obedience to God and love of one's neighbour, and not philosophy ([Steven Nadler](#nadler-2023)). The other arts of reading, and what came of them, are told under [hermeneutics](/positioning/subjects/h/hermeneutics/the-general-turn/).
 
 **The freedom to philosophise** harms neither piety nor peace, he argued, but to suppress it harms both (ch. 20). "The true aim of government is liberty", he wrote there. Democracy is for him the most natural form of government (ch. 16).
 

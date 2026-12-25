@@ -50,7 +50,7 @@ summary: 'Niles Eldredge is the American palaeontologist who took it as a findin
 
 ## Criticism
 
-**How common stasis is.** In more than 250 series of fossils [Gene Hunt](#hunt-2007) (2007) found steady change in one direction in only one of twenty. About half stayed much as they were, and the other half drifted without a direction. That steady change is so rare speaks in his view for punctuated equilibria.
+**How common stasis is.** In more than 250 series of fossils [Gene Hunt](#hunt-2007) (2007) found steady change in one direction in only one of twenty. About half stayed much as they were, and the other half drifted without a direction. That steady change is so rare speaks in his view for punctuated equilibria. A later study with finer methods found it in 13 per cent of the cases ([Hunt, Hopkins and Lidgard](#hunt-2015), 2015).
 
 **The cause of stasis.** No clear cause had been given, objected [Jerry Coyne and Brian Charlesworth](#coyne-1996) (1996). Living populations are also often seen to change within a few years, which makes stasis the harder to explain. Many biologists answer that selection itself favours the average, or that species move with their surroundings, as Eldredge says too. Whether this is enough is not settled ([Turner and Havstad](#turner-2025)).
 
@@ -70,5 +70,6 @@ summary: 'Niles Eldredge is the American palaeontologist who took it as a findin
 - <span id="gould-1977b"></span>**[Gould, Stephen Jay](/positioning/persons/g/gould/)** and Niles Eldredge (1977). [Punctuated equilibria: the tempo and mode of evolution reconsidered](https://doi.org/10.1017/S0094837300005224). *Paleobiology* 3(2): 115–151.
 - <span id="hazen-2010"></span>**[Hazen, Robert M.](/positioning/persons/h/hazen/)** and Niles Eldredge (2010). [Themes and variations in complex systems](https://doi.org/10.2113/gselements.6.1.43). *Elements* 6(1): 43–46.
 - <span id="hunt-2007"></span>**Hunt, Gene** (2007). [The relative importance of directional change, random walks, and stasis in the evolution of fossil lineages](https://doi.org/10.1073/pnas.0704088104). *Proceedings of the National Academy of Sciences* 104(47): 18404–18408.
+- <span id="hunt-2015"></span>**Hunt, Gene**, Melanie J. Hopkins and Scott Lidgard (2015). [Simple versus complex models of trait evolution and stasis as a response to environmental change](https://doi.org/10.1073/pnas.1403662111). *Proceedings of the National Academy of Sciences* 112(16): 4885–4890.
 - <span id="turner-2025"></span>**Turner, Derek** and Joyce C. Havstad (2025). [Philosophy of macroevolution](https://plato.stanford.edu/entries/macroevolution/). *Stanford Encyclopedia of Philosophy* (first published 3 June 2019; substantive revision 12 March 2025).
 - <span id="vrba-1984"></span>**[Vrba, Elisabeth S.](/positioning/persons/v/vrba/)** and Niles Eldredge (1984). [Individuals, hierarchies and processes: towards a more complete evolutionary theory](https://doi.org/10.1017/S0094837300008149). *Paleobiology* 10(2): 146–171.

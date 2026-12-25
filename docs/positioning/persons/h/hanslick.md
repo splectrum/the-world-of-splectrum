@@ -32,7 +32,7 @@ summary: 'Eduard Hanslick was an Austrian music critic who held that the beauty 
 
 **The same tune, opposite words.** In Gluck's opera Orpheus laments that he has lost Eurydice. The tune would suit as well the words that he has found her, a contemporary of Gluck had remarked, and Hanslick took this over in the second edition of his book, 1858, to show that a tune fixes no definite feeling ([digital edition](#hanslick-1854); [Ravasio](#ravasio-2025)).
 
-**Absolute music** is instrumental music, without words or story. Only this, he held, is pure music: what it cannot do, music as such cannot do ([1854](#hanslick-1854)).
+**Absolute music** is instrumental music, without words or story; the term is first known from Wagner, in 1846 ([Ravasio](#ravasio-2025)). Only this, Hanslick held, is pure music: what it cannot do, music as such cannot do ([1854](#hanslick-1854)).
 
 **Two ways of listening.** One can follow how the music unfolds, or only bathe in its effect, which he called *pathological*, meaning passive ([Wilfing and Landerer](#wilfing-iep)).
 
