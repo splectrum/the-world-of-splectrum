@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-23
+lastmod: 2026-12-25
 title: "Cognition as a Property of Life"
 description: "How far does cognition reach? Uexküll's tick, Morgan's canon, Maturana on living as knowing, Piaget's marble, and Levin, Friston and Whitehead beyond."
 ---
@@ -9,45 +9,51 @@ description: "How far does cognition reach? Uexküll's tick, Morgan's canon, Mat
 
 # Cognition as a Property of Life
 
-People think. Does a dog? A tick? A bacterium? Philosophers and biologists have drawn the line in very different places, and some have drawn none.
+Philosophers and biologists disagree about how far cognition reaches: to human beings only, to animals, to everything that lives, or further still.
 
 ---
 
-## An animal's own world
+## Animals
 
-Animals do everything without thinking, as a clock shows the time, said [René Descartes](/positioning/persons/d/descartes/). For [Charles Darwin](/positioning/persons/d/darwin/) the difference between our mind and that of the higher animals is "certainly" one "of degree and not of kind" ([1871](#darwin-1871)).
+**Animals as machines.** Animals do everything without thinking, as a clock shows the time, held [René Descartes](/positioning/persons/d/descartes/).
 
-A tick is sitting on a stem. In its world there are three things. There is a smell, and it lets itself fall. There is warmth, so it has landed on an animal. There is a place without hair, and there it bores in. With this [Jakob von Uexküll](/positioning/persons/v/von-uexkull/) explained what he called an *Umwelt*. Every animal has a world of its own, and in it there is only what matters to it.
+**A difference of degree.** For [Charles Darwin](/positioning/persons/d/darwin/) the difference between our mind and that of the higher animals is "certainly" one "of degree and not of kind" ([1871](#darwin-1871)).
 
-Does one then have to say that the tick knows something? Caution is advised by the rule of [Conwy Lloyd Morgan](/positioning/persons/m/morgan-cl/) ([1894](#morgan-1894)): one should never explain by a higher ability what can be explained by a lower one. His terrier could open the garden gate. Somebody who saw only this might think that it understood the latch. Morgan had seen how it had come to it, by trying again and again. But why should the lower explanation be the better one? The higher abilities came later in evolution, says Morgan, and so an animal may not have them yet. [Elliott Sober](#sober-2005) (2005) finds that this still has to be shown, and has since argued with Hayley Clatterbuck that Morgan had a good argument after all, given two assumptions of Morgan's own ([2025](#clatterbuck-2025)). And one can also go wrong by crediting animals with too little, says [Frans de Waal](#waal-1999) (1999).
+**Umwelt** is [Jakob von Uexküll](/positioning/persons/v/von-uexkull/)'s word for the world of an animal, in which there is only what matters to it. In the world of a tick, his best-known example ([1934](#von-uexkull-1934)), there are three things: a smell, at which it lets itself fall; warmth, which means that it has landed on an animal; and a place without hair, where it bores in.
 
----
+**Morgan's canon** is [Conwy Lloyd Morgan](/positioning/persons/m/morgan-cl/)'s rule that one should never explain by a higher ability what can be explained by a lower one ([1894](#morgan-1894)). His terrier could open the garden gate. Somebody who saw only this might think that it understood the latch, but Morgan had seen it come to this by trying again and again. His reason for the rule was evolution: the higher abilities came later, and so an animal may not have them yet. [Elliott Sober](#sober-2005) (2005) finds that this still has to be shown, and has since argued, together with Hayley Clatterbuck, that Morgan had a good argument after all, given two assumptions of Morgan's own ([2025](#clatterbuck-2025)).
 
-## Down to the single cell
+**Anthropodenial** is [Frans de Waal](#waal-1999)'s word (1999) for the opposite mistake, refusing from the start that animals share abilities with us.
 
-A bacterium swims to where there is more sugar. The sugar would be there without it too. But that it is *food* is so only for the bacterium. [Francisco Varela](/positioning/persons/v/varela/) and [Evan Thompson](https://en.wikipedia.org/wiki/Evan_Thompson) see in this the beginning of meaning.
-
-[Humberto Maturana](/positioning/persons/m/maturana/) had put it in one sentence: "Living systems are cognitive systems, and living as a process is a process of cognition" ([1970](#maturana-1970)). Whatever lives does in its world what it needs in order to go on living. This is knowing, for him. It does not need nerves. Nerves only make the world larger.
-
-**Against it.** Living and knowing do not begin in the same place, find [Michel Bitbol and Pier Luigi Luisi](#bitbol-2004) (2004). For knowing something more is needed. Against Varela and Thompson, [Mario Villalobos and Dave Ward](#villalobos-2015) (2015) object that nothing yet matters to a thing because it keeps itself going. Maturana had not said so.
-
-What bacteria, slime moulds and plants have been shown to do, and how it is argued over, is told under [basal cognition](/positioning/subjects/b/basal-cognition/).
+How animals communicate is told under [animal communication](/positioning/subjects/l/language/biology/animal-communication/).
 
 ---
 
-## From adapting to thinking
+## Cells
 
-[Jean Piaget](/positioning/persons/p/piaget/) was a biologist before he studied children. Give a baby a marble. It will grasp it, suck it and rub it against the cradle, for this is what it can do. It takes the new thing into what it has. At the same time it explores the marble, and fits what it does to the new thing. Every living thing adapts in these two ways, says Piaget. From this, step by step, comes thinking. What others have found out about children since is told under [developmental psychology](/positioning/subjects/d/developmental-psychology/).
+**Living as knowing.** "Living systems are cognitive systems, and living as a process is a process of cognition," wrote [Humberto Maturana](/positioning/persons/m/maturana/) ([1970](#maturana-1970)). Whatever lives does in its world what it needs in order to go on living, and for him this is knowing. It does not need nerves; nerves only make the world larger. See [autopoiesis](/positioning/subjects/a/autopoiesis/).
+
+**Sense-making** is [Francisco Varela](/positioning/persons/v/varela/)'s word for the way a living thing's surroundings come to have meaning for it. Evan Thompson gives an example: sugar is there without the bacterium that swims towards it, but it is *food* only because of the bacterium ([Thompson](#thompson-2011)). That mind is in this way continuous with life is a thesis of [enactivism](/positioning/subjects/e/enactivism/).
+
+**Objections.** Making itself is not yet enough, find [Michel Bitbol and Pier Luigi Luisi](#bitbol-2004) (2004): autopoiesis is necessary for life but not sufficient, and cognition, which life also needs, is more than self-production. Against Varela and Thompson, [Mario Villalobos and Dave Ward](#villalobos-2015) (2015) object that nothing yet matters to a thing because it keeps itself going.
+
+What bacteria, slime moulds and plants have been shown to do, and how it is argued over, is told under [basal cognition](/positioning/subjects/b/basal-cognition/); the signs that cells exchange under [biosemiotics](/positioning/subjects/b/biosemiotics/).
 
 ---
 
-## And beyond what lives?
+## Development
 
-[Michael Levin](/positioning/persons/l/levin/) does not want to say where it begins. He asks how large the goals are that something can pursue. For a cell they are small, and for a human being large. There is no clear line between "true" cognition and "just physics", he holds. Critics such as Massimo Pigliucci call talk of goals and knowing in cells a figure of speech that explains nothing.
+**Assimilation and accommodation** are for [Jean Piaget](/positioning/persons/p/piaget/) the two ways in which every living thing adapts ([1936](#piaget-1936)). Give a baby a marble. It will grasp it, suck it and rub it against the cradle, for this is what it can do: it takes the new thing into what it has (*assimilation*). At the same time it explores the marble, and fits what it does to the new thing (*accommodation*). From this, he held, thinking comes step by step ([1932](#piaget-1932)). What others have found out about children since is told under [developmental psychology](/positioning/subjects/d/developmental-psychology/).
 
-[Karl Friston](/positioning/persons/f/friston/) ([2013](#friston-2013)) speaks of any system that has a border and lasts. In such a system, he argues, life comes about of itself. It behaves as if it had expectations about what is outside. But the border is one in statistics, object [Jelle Bruineberg and others](#bruineberg-2022) (2022). It does not follow that it is the border of a living thing or of a mind.
+---
 
-[Alfred North Whitehead](/positioning/persons/w/whitehead/) went further than all of them, and for reasons of a different kind. The world consists of events, and each takes up in itself what was there before it. This is something like experience, and it is found everywhere. Consciousness presupposes experience, he says, and not the other way round.
+## Beyond the living
+
+**The cognitive light cone** is [Michael Levin](/positioning/persons/l/levin/)'s name for the size, in space and time, of the largest goal something can pursue ([2019](#levin-2019)). It is small for a cell and large for a human being. His *TAME* (*Technological Approach to Mind Everywhere*) holds that cognition is a matter of degree, with no "clear bright line" between "true" cognition and "just physics" ([2022](#levin-2022)). [Johannes Jaeger](#jaeger-2024) (2024) objects that Levin reduces intelligence to solving problems and leaves open where goals come from.
+
+**The Markov blanket** is a border in the statistical sense, between an inside and an outside. Whatever has such a border and lasts behaves as if it had expectations about what is outside, argues [Karl Friston](/positioning/persons/f/friston/) ([2013](#friston-2013)). [Jelle Bruineberg and others](#bruineberg-2022) (2022) object that it does not follow from the mathematics that this is where a living thing or a mind ends.
+
+**Experience all the way down.** For [Alfred North Whitehead](/positioning/persons/w/whitehead/) the world consists of events (*actual occasions*), and each takes up what was there before it (*prehension*). Each has something like experience; later readers call this *panexperientialism*. "Consciousness presupposes experience, and not experience consciousness" ([1929](#whitehead-1929)).
 
 ---
 
@@ -58,8 +64,16 @@ What bacteria, slime moulds and plants have been shown to do, and how it is argu
 - <span id="clatterbuck-2025"></span>**Clatterbuck, Hayley** and [Elliott Sober](/positioning/persons/s/sober/) (2025). [C. Lloyd Morgan's good argument for his canon](https://doi.org/10.5937/BPA2502053C). *Belgrade Philosophical Annual* 38(2): 53–61.
 - <span id="darwin-1871"></span>**[Darwin, Charles](/positioning/persons/d/darwin/)** (1871). *The Descent of Man, and Selection in Relation to Sex*, [vol. 1](https://darwin-online.org.uk/content/frameset?itemID=F937.1&viewtype=text&pageseq=1) and [vol. 2](https://darwin-online.org.uk/content/frameset?itemID=F937.2&viewtype=text&pageseq=1). London: John Murray.
 - <span id="friston-2013"></span>**[Friston, Karl](/positioning/persons/f/friston/)** (2013). [Life as we know it](https://doi.org/10.1098/rsif.2013.0475). *Journal of the Royal Society Interface* 10(86): 20130475.
+- <span id="jaeger-2024"></span>**Jaeger, Johannes** (2024). [Why TAME is lame](https://www.johannesjaeger.eu/blog/why-tame-is-lame). Blog, 23 May 2024.
+- <span id="levin-2019"></span>**[Levin, Michael](/positioning/persons/l/levin/)** (2019). [The computational boundary of a "self": developmental bioelectricity drives multicellularity and scale-free cognition](https://doi.org/10.3389/fpsyg.2019.02688). *Frontiers in Psychology* 10: 2688.
+- <span id="levin-2022"></span>**[Levin, Michael](/positioning/persons/l/levin/)** (2022). [Technological approach to mind everywhere: an experimentally-grounded framework for understanding diverse bodies and minds](https://doi.org/10.3389/fnsys.2022.768201). *Frontiers in Systems Neuroscience* 16: 768201.
 - <span id="maturana-1970"></span>**[Maturana, Humberto R.](/positioning/persons/m/maturana/)** (1970). *Biology of Cognition*. BCL Report 9.0. Urbana: Biological Computer Laboratory, University of Illinois.
 - <span id="morgan-1894"></span>**[Morgan, C. Lloyd](/positioning/persons/m/morgan-cl/)** (1894). [*An Introduction to Comparative Psychology*](https://archive.org/details/introductiontoco00morg). London: Walter Scott; revised edition 1903.
+- <span id="piaget-1932"></span>**[Piaget, Jean](/positioning/persons/p/piaget/)** (1932). *Le jugement moral chez l'enfant*. English: *The Moral Judgment of the Child*. London: Kegan Paul, Trench, Trubner, 1932.
+- <span id="piaget-1936"></span>**[Piaget, Jean](/positioning/persons/p/piaget/)** (1936). *La naissance de l'intelligence chez l'enfant*. English: *The Origins of Intelligence in Children*. New York: International Universities Press, 1952.
 - <span id="sober-2005"></span>**[Sober, Elliott](/positioning/persons/s/sober/)** (2005). Comparative psychology meets evolutionary biology: Morgan's canon and cladistic parsimony. In Lorraine Daston and Gregg Mitman (eds), *Thinking with Animals: New Perspectives on Anthropomorphism*. New York: Columbia University Press.
+- <span id="thompson-2011"></span>**[Thompson, Evan](https://en.wikipedia.org/wiki/Evan_Thompson)** (2011). [Living ways of sense making](https://doi.org/10.5840/philtoday201155Supplement14). *Philosophy Today* 55 (Supplement): 114–123.
 - <span id="villalobos-2015"></span>**Villalobos, Mario** and Dave Ward (2015). [Living systems: autonomy, autopoiesis and enaction](https://doi.org/10.1007/s13347-014-0154-y). *Philosophy & Technology* 28(2): 225–239.
+- <span id="von-uexkull-1934"></span>**[von Uexküll, Jakob](/positioning/persons/v/von-uexkull/)** and Georg Kriszat (1934). [*Streifzüge durch die Umwelten von Tieren und Menschen: Ein Bilderbuch unsichtbarer Welten*](https://doi.org/10.1007/978-3-642-98976-6). Berlin: Springer. English: *A Foray into the Worlds of Animals and Humans*, with *A Theory of Meaning*, tr. Joseph D. O'Neil. Minneapolis: University of Minnesota Press, 2010.
 - <span id="waal-1999"></span>**[Waal, Frans de](https://en.wikipedia.org/wiki/Frans_de_Waal)** (1999). [Anthropomorphism and anthropodenial: consistency in our thinking about humans and other animals](https://doi.org/10.5840/philtopics199927122). *Philosophical Topics* 27(1): 255–280.
+- <span id="whitehead-1929"></span>**[Whitehead, Alfred North](/positioning/persons/w/whitehead/)** (1929). [*Process and Reality: An Essay in Cosmology*](https://archive.org/details/processrealityes00whit_1). New York: Macmillan.

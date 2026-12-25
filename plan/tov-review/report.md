@@ -268,6 +268,14 @@ What the reports agree on:
 - Not confirmed against a book: "plausibility structure" in Berger and Luckmann 1966, what they took from Marx, Latour and Woolgar on not denying facts.
 - For Jules: *Identity and significance* keeps its title, although "what a URI identifies" says better what the page does.
 
+## Light subject pages, batch 1 (2026-12-25)
+
+- Twelve pages from the 2d-1 *light* list: aesthetics landing and *The counter-current*, autopoiesis, the Avro landing, basal cognition, behaviourism, biosemiotics, constructivism, cosmopolitics, dialogism, *What is category theory*, *Cognition as a Property of Life*.
+- "Light" did not hold for four: the counter-current, behaviourism, cosmopolitics and the biology page were rewritten. The ratings are older than the standard.
+- Errors the checks found and that are fixed: the Avro release (now 1.12.2), latent learning credited to Tolman (Blodgett's), Kemp's objection to Collingwood at the wrong article, and Bitbol and Luisi told nearly the opposite way round (that one was live).
+- Without a work, and so cut or left open: *wen* and the *do* traditions on the aesthetics landing (cut); the Schlegel and Novalis quotations and "Pappas, Johnson, Fesmire" on the counter-current (cut); the charge from biologists on biosemiotics, the critics of discovery learning on constructivism, and the names taking up cosmopolitics (stand without one). The decolonial objection to Stengers is off the page until it has a source.
+- For Jules: seed *Category theory*, `language/what-is-a-language/splectrum/` and the vocabulary entry *Category theory* say an object is "fully characterised" by its relationships; the subject page now says determined up to isomorphism. The seed cognition ring speaks of "the Santiago theory", a name no neutral page holds. *Cognition as a Property of Life* names one side's answer in its title; "How Far Cognition Reaches" would name the question.
+
 ## Lessons of batch 1 for the next batches
 
 - Keep "he held", "he argued" where the page shows the point is disputed; the year in brackets is not enough.
