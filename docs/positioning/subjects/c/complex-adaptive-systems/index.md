@@ -14,17 +14,17 @@ summary: "In John Holland's sense a complex adaptive system is one in which many
 
 {% include subject-summary.html %}
 
-The study of complex adaptive systems (CAS) is shared among physicists, biologists, economists and computer scientists. [John Holland](/positioning/persons/h/holland/) asks how many agents adapt to each other, [Stuart Kauffman](/positioning/persons/k/kauffman/) how much order comes about by itself, and [Murray Gell-Mann](/positioning/persons/g/gell-mann/) what makes a thing complex; for Gell-Mann the name covers even a single thing that learns. Patterns of the whole that no part has are discussed as [emergence](/positioning/subjects/e/emergence/).
+The study of complex adaptive systems (CAS) is shared among physicists, biologists, economists and computer scientists. The agents of such a system differ from one another, each deals with those around it, and no central controller directs the whole. [John Holland](/positioning/persons/h/holland/) asks how many agents adapt to each other, [Stuart Kauffman](/positioning/persons/k/kauffman/) how much order comes about by itself, and [Murray Gell-Mann](/positioning/persons/g/gell-mann/) what makes a thing complex; for Gell-Mann the name covers even a single thing that learns.
 
 There is no precise technical definition of a complex system, writes [M. E. J. Newman](#newman-2011) (2011), though most would agree that in one the whole does more than the sum of its parts. [Melanie Mitchell](/positioning/persons/m/mitchell/) calls the study of complexity not yet a single science but "the hope of a science" ([2014](#mitchell-2014)).
 
-- **[Formation and roots](/positioning/subjects/c/complex-adaptive-systems/formation-and-roots/)**: the forerunners in cybernetics, systems theory, chaos, Prigogine's work, self-copying machines and evolution; Holland's and Kauffman's programmes; the Santa Fe Institute.
-- **[Core concepts](/positioning/subjects/c/complex-adaptive-systems/core-concepts/)**: agent, internal model, emergence, self-organisation, adaptation, coevolution, path dependence, fitness landscape, the adjacent possible, criticality and the edge of chaos.
-- **[Key persons](/positioning/subjects/c/complex-adaptive-systems/key-persons/)**: the main people and the idea each is known for: Holland, Kauffman, Bak, Langton, Gell-Mann, Mitchell, Arthur, Schelling, Axelrod and Holling.
-- **[Methodologies](/positioning/subjects/c/complex-adaptive-systems/methodologies/)**: agent-based models from Schelling to Sugarscape, genetic algorithms with the schema theorem and its test, network analysis, and explanation by growing a pattern.
-- **[Applications](/positioning/subjects/c/complex-adaptive-systems/applications/)**: economics, biology, ecology, artificial life, organisations, epidemics and cities.
-- **[Contested receptions](/positioning/subjects/c/complex-adaptive-systems/contested-receptions/)**: what counts as a complex adaptive system, whether this is a science, whether an explanation must predict, the edge of chaos and self-organized criticality, and whether a firm is such a system.
-- **[Adjacent traditions](/positioning/subjects/c/complex-adaptive-systems/adjacent-traditions/)**: cybernetics, general systems theory, chaos, cellular automata, networks, physics, evolution and ecology.
+- **[Ideas and roots](/positioning/subjects/c/complex-adaptive-systems/ideas-and-roots/)**: the adaptive agent, emergence, self-organisation, criticality and the edge of chaos, path dependence, fitness landscapes and the adjacent possible, with the people who proposed them; the roots in cybernetics, systems theory, chaos and evolution; the Santa Fe Institute.
+- **[Methods and uses](/positioning/subjects/c/complex-adaptive-systems/methods-and-uses/)**: agent-based models from Schelling to Sugarscape, genetic algorithms, networks; the uses in economics, biology, ecology, artificial life, organisations, epidemics and cities.
+- **[Disputes and neighbours](/positioning/subjects/c/complex-adaptive-systems/disputes-and-neighbours/)**: what counts as a complex adaptive system, whether this is a science, what a computer model explains, the edge of chaos and self-organized criticality, whether a firm is such a system; how the field stands to cybernetics, chaos theory, physics and evolutionary theory.
+- **[Emergence](/positioning/subjects/e/emergence/)**: patterns of the whole that no part has, and what is meant by the word.
+- **[Evolutionary computation](/positioning/subjects/e/evolution/evolutionary-computation/)**: the genetic algorithm among other methods that search as evolution does.
+
+---
 
 ## References
 

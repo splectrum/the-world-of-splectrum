@@ -77,4 +77,4 @@ summary: 'C. S. Holling was the Canadian ecologist who set *resilience* apart fr
 
 ---
 
-See also: [Complex adaptive systems: applications](/positioning/subjects/c/complex-adaptive-systems/applications/)
+See also: [Complex adaptive systems](/positioning/subjects/c/complex-adaptive-systems/)

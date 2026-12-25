@@ -81,4 +81,4 @@ Wolfram sorted them by eye. For [Christopher Langton](/positioning/persons/l/lan
 
 ---
 
-See also: [Complex adaptive systems: adjacent traditions](/positioning/subjects/c/complex-adaptive-systems/adjacent-traditions/) · [Zenil](/positioning/persons/z/zenil/)
+See also: [Complex adaptive systems: disputes and neighbours](/positioning/subjects/c/complex-adaptive-systems/disputes-and-neighbours/) · [Zenil](/positioning/persons/z/zenil/)

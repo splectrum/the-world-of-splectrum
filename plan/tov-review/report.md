@@ -328,6 +328,12 @@ What the reports agree on:
 - **Nine pages regrouped to four** (`work/s20`), as agreed: the landing, *The theory*, *A sign of life?*, *Is it new?*. The text is that of the pages checked in batch 2, regrouped and without the repeats; the eight old pages were removed after their links had moved.
 - **Left out as detail**: Einstein's words of 1955 on past and future, the estimate that chance alone reaches an index of about 71, the Glasgow press quotation, and the journal step of 2022.
 
+## Complex adaptive systems (2026-12-25)
+
+- **Eight pages regrouped to four** (`work/s21`), as agreed: the landing, *Ideas and roots*, *Methods and uses*, *Disputes and neighbours*. The text is that of the pages checked before, regrouped and without the repeats; the seven old pages were removed after their links had moved. The persons are told with their ideas instead of on a page of their own.
+- **Left out as detail**, each still on the person's own page: Hofstadter and Mitchell's *Copycat*, Bak's book of 1996, the *BACH group* at Michigan, Arthur's article of 1990.
+- **Come back**: Broido and Clauset on scale-free networks (2019), from Barabási's page.
+
 ## Translation theory (2026-12-25)
 
 - **Seven pages regrouped to five** (`work/s19`), as agreed: the landing, *The foreign and the home*, *Equivalence and purpose*, *The original and the untranslatable*, *Machine translation*. Removed after their links had moved: *The words or the sense*, *Target and purpose*, *Equivalence and its limits*.
