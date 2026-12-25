@@ -1,60 +1,46 @@
 ---
 layout: default
-lastmod: 2026-05-26
+lastmod: 2026-12-25
 title: "Assembly Theory — Time as Object"
-description: "Assembly theory's metaphysical extension: time as a material property of complex objects, its identity and contingency claims, and rival views of time."
+description: "Walker and Cronin's claim that time is a property of objects: the assembly index as size in time, the open future, and Philip Moriarty's objection."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Assembly Theory](/positioning/subjects/a/assembly-theory/) > Time as Object
 
 # Time as Object
 
-Assembly theory's boldest claim is not methodological but metaphysical. Time is not a backdrop against which objects exist, not an illusion to be reduced away, not merely emergent from thermodynamics — but a material property of objects with measurable size, encoded in their construction history.
-
-*"Time is the stuff out of which things in the Universe are made."* ([Walker](#walker-2023) and [Cronin](#walker-2023), Aeon, 2023.)
-
-The physicist [Philip Moriarty](#moriarty-2026) (2026) objects to the later version of the claim, in [Cronin and Walker](#cronin-2026) (2026): a count of steps gives no time unless one says how long a step lasts.
+In [assembly theory](/positioning/subjects/a/assembly-theory/) an object carries the history needed to make it, and this history belongs to the object as its size does. [Sara Walker](/positioning/persons/w/walker/) and [Lee Cronin](/positioning/persons/c/cronin/) conclude that time is a property of things: "time is the stuff out of which things in the Universe are made" ([2023](#walker-2023)). The [assembly index](/positioning/subjects/a/assembly-theory/the-conceptual-move/), the fewest joining steps that build an object, measures "how big an object is in time". Just as, in their image, a large lorry will not fit into a home garage, "some objects are too large in time to come into existence in intervals that are smaller than their assembly index". In this theory, they write, "time is essentially the same thing as information, memory, causation and selection". The authors compare the step to [Einstein](/positioning/persons/e/einstein/)'s: as he united time with space, their theory would unite it with matter.
 
 ---
 
-## Against three existing conceptions
+## Three pictures of time
 
-The authors explicitly set assembly theory against three conceptions of time.
+Walker and Cronin set their view against three others, as they draw them.
 
-**Newton: time as absolute backdrop.** Time is a fixed, external container in which events happen. It exists independently of the objects in it and flows uniformly. Assembly theory rejects this: time is not external to objects but constitutive of them.
+**Time as a fixed background.** For [Newton](/positioning/persons/n/newton/) time passes uniformly and independently of what is in it.
 
-**Relativity: time as a block universe.** Relativity is often read as saying that past, present, and future coexist in a four-dimensional block, a reading that is disputed. The separation between past, present and future has, [Einstein](/positioning/persons/e/einstein/) wrote in 1955, "only the meaning of an illusion, albeit a tenacious one". Assembly theory rejects the block universe too: the future is not already there, because the combinatorial space of possible constructions has not yet been explored.
+**The block universe.** For Einstein, they write, past, present and future are equally real and exist together in one four-dimensional whole. Whether relativity says this is disputed, as told on [his page](/positioning/persons/e/einstein/). Einstein himself wrote in 1955 that the separation between them has "only the meaning of an illusion, albeit a tenacious one" ([quoted by Quote Investigator](#quote-investigator-2024)).
 
-**Thermodynamics: time as emergent from entropy.** The arrow of time arises from the second law — the tendency of systems to move from low-entropy to high-entropy states. Time is not fundamental but emergent from statistical mechanics. Assembly theory rejects the reduction: time is fundamental and material, not an epiphenomenon of entropy increase.
+**Time from entropy.** The second law of thermodynamics gives time its direction: entropy, roughly the disorder of a system, increases. The direction of time is then not basic but *emergent*, arising from the behaviour of very many particles.
 
-Assembly theory proposes a fourth position: time is material and fundamental, encoded in objects through their construction history. An object's assembly index measures its size in time.
-
----
-
-## The identity claim
-
-In assembly theory, time is identified with memory, information, causation, and selection — not by analogy but as the same material feature of objects viewed from different angles. Memory is the retention of construction history. Information is the content of that history. Causation is the path-dependent sequence that produced the object. Selection is the process that found and retained viable pathways through combinatorial space.
-
-These identifications are load-bearing. They are what allows the theory to claim unification across physics and biology — and they are what the critics dispute most directly. The [AIT debate](/positioning/subjects/a/assembly-theory/the-algorithmic-information-theory-debate/) challenges whether the information claim is mathematically novel; the [mineral exchange](/positioning/subjects/a/assembly-theory/the-mineral-exchange/) challenges where the selection boundary falls.
+Against all three the authors hold that time is basic and material.
 
 ---
 
-## The contingency claim
+## An open future
 
-The future is determined but not until it happens. The laws of physics are deterministic, but the combinatorial explosion of possible construction paths means that what actually gets built is radically underdetermined by initial conditions.
-
-The size of the future — the space of possible constructions — grows with complexity. The early universe had a small future: few construction paths were available. As objects with deeper construction histories accumulated, the space of what could be built next expanded. The present is larger than the past; the future is larger than the present.
-
-This is assembly theory's account of determinism-vs-contingency: deterministic laws, radically open outcomes. The framing reaches into cosmology — the authors suggest that the universe is expanding in time and not in space, or that space perhaps emerges from time, and novelty becomes possible because accumulated construction history opens paths that did not previously exist.
+In assembly theory, Walker and Cronin write, "the future is determined, but not until it happens". What comes next depends, in their view, on what exists now and not on how things began, and as more comes to exist the possible futures grow in number too. For Walker the information for later things is "in the path", "not the initial conditions" ([Ball](#ball-2023), 2023). In a preprint of 2026 the two go further, calling causation "a material property" and only the past a static block, while the future is "causally undetermined" ([Cronin and Walker](#cronin-2026)). What this means for the size of the future and for the universe is told under [extensions](/positioning/subjects/a/assembly-theory/extensions/).
 
 ---
 
-## The Einstein-sequel framing
+## Steps and time
 
-In the [Aeon essay](#walker-2023) both authors write: "just as Einstein radicalised our notion of time by unifying it with space, assembly theory points to a radically new conception of time by unifying it with matter." Einstein showed that space and time are aspects of the same geometric structure. Assembly theory proposes to show that time and matter are aspects of the same construction-historical structure.
+The preprint of [2026](#cronin-2026) connects the count of steps with time as clocks measure it. In a preprint of his own the physicist [Philip Moriarty](#moriarty-2026) (2026) rejects this: the assembly index is a pure number, and a count of steps gives no time unless one says how long a step lasts. A molecule that needs many easy steps may form sooner than one that needs a single hard one, he argues.
 
 ## References
 
-- <span id="cronin-2026"></span>**[Cronin, Leroy](/positioning/persons/c/cronin/)** and Sara I. Walker (2026). [The physics of causation](https://arxiv.org/abs/2601.00515). Preprint, arXiv:2601.00515.
+- <span id="ball-2023"></span>**[Ball, Philip](https://en.wikipedia.org/wiki/Philip_Ball)** (2023). [A new theory for the assembly of life in the universe](https://www.quantamagazine.org/a-new-theory-for-the-assembly-of-life-in-the-universe-20230504/). *Quanta Magazine*, 4 May 2023.
+- <span id="cronin-2026"></span>**[Cronin, Leroy](/positioning/persons/c/cronin/)** and [Sara I. Walker](/positioning/persons/w/walker/) (2026). [The physics of causation](https://arxiv.org/abs/2601.00515). Preprint, arXiv:2601.00515.
 - <span id="moriarty-2026"></span>**[Moriarty, Philip](https://en.wikipedia.org/wiki/Philip_Moriarty)** (2026). [What time is it in Assembly Space? Cronin and Walker's "The Physics of Causation" fails elementary dimensional analysis](https://arxiv.org/abs/2611.31339). Preprint, arXiv:2611.31339.
+- <span id="quote-investigator-2024"></span>**Quote Investigator** (2024). [Quote origin: the distinction between past, present and future is only a stubbornly persistent illusion](https://quoteinvestigator.com/2024/03/18/stubborn-illusion/).
 - <span id="walker-2023"></span>**[Walker, Sara Imari](/positioning/persons/w/walker/)** and [Lee Cronin](/positioning/persons/c/cronin/) (2023). [Time is an object](https://aeon.co/essays/time-is-not-an-illusion-its-an-object-with-physical-size). *Aeon*, 19 May 2023 (page title: "Time is not an illusion. It's an object with physical size").

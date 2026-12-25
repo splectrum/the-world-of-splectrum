@@ -12,7 +12,7 @@ summary: 'Sara Imari Walker is an American theoretical physicist and astrobiolog
 
 {% include person-summary.html %}
 
-[Walker](https://search.asu.edu/profile/1731899) took her doctorate in physics at Dartmouth in 2010. Since 2013 she has taught at Arizona State University, where she is professor and deputy director of the Beyond Center. She also belongs to the Santa Fe Institute. In 2012 she met the chemist [Lee Cronin](/positioning/persons/c/cronin/). Assembly theory began in his group, and she has been a co-author of its papers since 2019, in journals since 2021. Her book [*Life As No One Knows It*](#walker-2024a) (2024) presents her views to general readers.
+[Walker](https://search.asu.edu/profile/1731899) took her doctorate in physics at Dartmouth in 2010. Since 2013 she has taught at Arizona State University, where she is professor and deputy director of the Beyond Center. She also belongs to the Santa Fe Institute. After a NASA workshop in 2012 she joined forces with the chemist [Lee Cronin](/positioning/persons/c/cronin/). Assembly theory began in his group, and she has been a co-author of its papers since 2019, in journals since 2021. Her book [*Life As No One Knows It*](#walker-2024a) (2024) presents her views to general readers.
 
 ---
 

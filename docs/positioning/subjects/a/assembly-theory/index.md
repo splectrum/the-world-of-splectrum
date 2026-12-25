@@ -1,11 +1,11 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-25
 title: "Assembly Theory"
 description: "Assembly theory measures an object's complexity by its construction history, the fewest joining steps to build it, and treats time as a material property."
 index_name: "Assembly theory"
 field: "complexity science, origin of life"
-summary: "Assembly theory quantifies the complexity of an object through its construction history: its assembly index, the minimum number of joining operations needed to build it from basic building blocks. Developed by Lee Cronin and Sara Imari Walker, it proposes that above a threshold the measure indicates selection-like processes, the basis of a biosignature claim, and extends into the claim that time is a material property of complex objects, not a backdrop or an illusion."
+summary: "Assembly theory measures an object by its *assembly index*, the smallest number of joining steps needed to build it from basic building blocks, and by its *copy number*, how many identical copies there are. Begun by Lee Cronin and developed with Sara Imari Walker and others, it holds that objects with a high index found in many copies are the work of selection, which gives a test for signs of life, and that the history behind an object is a property of the object. Critics, among them Hector Zenil and Robert Hazen, dispute that the index is new and that the threshold holds beyond organic molecules."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Assembly Theory
@@ -14,28 +14,18 @@ summary: "Assembly theory quantifies the complexity of an object through its con
 
 {% include subject-summary.html %}
 
-The [conceptual move](/positioning/subjects/a/assembly-theory/the-conceptual-move/) is methodological: relocate complexity from object-properties to object-trajectories. The [metaphysical extension](/positioning/subjects/a/assembly-theory/time-as-object/) is bolder: time is material and fundamental, encoded in objects through their construction history.
+The theory grew out of *pathway complexity*, a measure proposed in the group of [Lee Cronin](/positioning/persons/c/cronin/) in 2017. [Sara Walker](/positioning/persons/w/walker/) has been a co-author since 2019, the index was measured on molecules in 2021, and a paper of 2023 set out the theory as an account of selection that begins in chemistry, before there is life (see [chemical evolution](/positioning/subjects/e/evolution/chemical-evolution/)).
 
-The theory is a recent proposal under active and unresolved debate. Its reception — running through multiple journals and across disciplinary lines — is part of what assembly theory is at this stage.
+It is under active dispute. [Hector Zenil](/positioning/persons/z/zenil/) and colleagues argue that the index is a known form of compression under a new name, and [Robert Hazen](/positioning/persons/h/hazen/) and colleagues that minerals formed without life pass the threshold. The biologist Johannes Jaeger and the chemist Steven Benner question what the theory says about selection and about chemistry ([other reception](/positioning/subjects/a/assembly-theory/other-reception/)), and the physicist Philip Moriarty its account of [time](/positioning/subjects/a/assembly-theory/time-as-object/).
 
-## Pages
-
-- [The conceptual move](/positioning/subjects/a/assembly-theory/the-conceptual-move/) — relocating complexity from object-properties to object-trajectories. The formal apparatus: assembly index, pathway, copy number, assembly equation.
-- [The biosignature claim](/positioning/subjects/a/assembly-theory/the-biosignature-claim/) — the empirical claim that high assembly index indicates selection-like processes. Measurement techniques, experimental record, the threshold.
-- [Time as object](/positioning/subjects/a/assembly-theory/time-as-object/) — the metaphysical extension: time as a material property of complex objects. The identity claim, the contingency claim, the positioning against Newton, Einstein, and thermodynamics.
-- [The algorithmic information theory debate](/positioning/subjects/a/assembly-theory/the-algorithmic-information-theory-debate/) — whether assembly theory makes a novel mathematical contribution or restates concepts from algorithmic information theory. Zenil and collaborators vs Cronin, Walker, and teams.
-- [The mineral exchange](/positioning/subjects/a/assembly-theory/the-mineral-exchange/) — Hazen and collaborators vs Walker, Cronin, and teams on whether inorganic minerals can exceed the biosignature threshold. A productive exchange over a deeper conceptual question.
-- [Other reception](/positioning/subjects/a/assembly-theory/other-reception/) — what *selection* means in the theory, objections from chemistry, whether the assembly index is new, and what other scientists see in it.
+- [The conceptual move](/positioning/subjects/a/assembly-theory/the-conceptual-move/) — assembly index, pathway, copy number and the quantity *assembly*.
+- [The biosignature claim](/positioning/subjects/a/assembly-theory/the-biosignature-claim/) — a high index in many copies as a sign of life; the threshold of about 15 and how the index is measured.
+- [Time as object](/positioning/subjects/a/assembly-theory/time-as-object/) — the history of an object as a property with a size; the open future; Moriarty's objection.
+- [The algorithmic information theory debate](/positioning/subjects/a/assembly-theory/the-algorithmic-information-theory-debate/) — whether the index is a form of compression: the objection of Zenil and colleagues, and the replies.
+- [The mineral exchange](/positioning/subjects/a/assembly-theory/the-mineral-exchange/) — Hazen and colleagues on minerals that pass the threshold without life, and the authors' reply.
+- [Other reception](/positioning/subjects/a/assembly-theory/other-reception/) — what *selection* means in the theory, objections from chemistry, whether the index is new, and what other scientists see in it.
 - [Extensions](/positioning/subjects/a/assembly-theory/extensions/) — proposals beyond molecules: technology and life, materials and technosignatures, planetary atmospheres, the size of the future; and a neighbouring theory, the adjacent possible.
-- [Development](/positioning/subjects/a/assembly-theory/development/) — how the collaboration started, the sequence of foundational papers, and the people who shaped the framework.
-
-## Adjacent territory
-
-- **Algorithmic information theory and Kolmogorov complexity** — the contested relationship. Whether assembly theory is subsumed by, equivalent to, or distinct from these frameworks is a central open question. See [the AIT debate](/positioning/subjects/a/assembly-theory/the-algorithmic-information-theory-debate/).
-- **Origin-of-life research** — the domain where assembly theory makes its strongest empirical claims.
-- **Self-organisation traditions** — including [Kauffman's](/positioning/persons/k/kauffman/) autocatalytic sets, an adjacent but distinct proposal addressing similar questions about how complex organisation arises without external design.
-- **Complexity science and the Santa Fe lineage** — overlapping concerns, different lineage. See [Complex Adaptive Systems](/positioning/subjects/c/complex-adaptive-systems/).
-
----
-
-See also: [Mineral Evolution](/positioning/subjects/m/mineral-evolution/) · [Autopoiesis](/positioning/subjects/a/autopoiesis/) · [Emergence](/positioning/subjects/e/emergence/)
+- [Development](/positioning/subjects/a/assembly-theory/development/) — from pathway complexity (2017) to the preprint of 2026.
+- [Kolmogorov](/positioning/persons/k/kolmogorov/) — the measure of complexity on which the debate about information turns.
+- [Mineral evolution](/positioning/subjects/m/mineral-evolution/) — Hazen's account of how the kinds of minerals multiplied.
+- [Definitions of life](/positioning/subjects/l/life/definitions/) — where Walker's distinction between *life* and *alive* stands among others.

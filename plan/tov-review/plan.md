@@ -4,7 +4,7 @@ Jules, 2026-12-24. Every section is reviewed for tone of voice and form only, on
 
 **Now:** the person pages are all done (2026-12-24, batch 32): the 160 rebuilt ones, Gould, and the older ones. Each batch is committed and pushed. Not deployed.
 
-**Next:** Jules's review of the 62 subject pages. Batches 1 to 10 are done and committed; nothing further is started until that review, except one batch of twelve light subject pages asked for on 2026-12-25 (done; `report.md` § Light subject pages, batch 1). **Read `work/status.md` first**: what is done, what is left, and where the drafts are.
+**Next:** Jules's review of the 62 subject pages. Batches 1 to 10 are done and committed; nothing further is started until that review, except one batch of twelve light subject pages asked for on 2026-12-25 (done; `report.md` § Light subject pages, batch 1), and a second batch the same day (done; § batch 2). **Light subject batches: `light-subjects.md`** has what is done, the next twelve and how a batch goes. **Read `work/status.md` first**: what is done, what is left, and where the drafts are.
 
 **After the persons** (Jules, 2026-12-24): the 62 subject pages rated substantial (`tools/subjects-62.txt`), in batches, commit and push after each, no deploy; then stop and wait for Jules's review. Rework only these pages; pages that link to them may be corrected as before. The rest of the subjects and the other sections wait.
 

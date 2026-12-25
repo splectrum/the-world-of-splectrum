@@ -276,6 +276,15 @@ What the reports agree on:
 - Without a work, and so cut or left open: *wen* and the *do* traditions on the aesthetics landing (cut); the Schlegel and Novalis quotations and "Pappas, Johnson, Fesmire" on the counter-current (cut); the charge from biologists on biosemiotics, the critics of discovery learning on constructivism, and the names taking up cosmopolitics (stand without one). The decolonial objection to Stengers is off the page until it has a source.
 - For Jules: seed *Category theory*, `language/what-is-a-language/splectrum/` and the vocabulary entry *Category theory* say an object is "fully characterised" by its relationships; the subject page now says determined up to isomorphism. The seed cognition ring speaks of "the Santiago theory", a name no neutral page holds. *Cognition as a Property of Life* names one side's answer in its title; "How Far Cognition Reaches" would name the question.
 
+## Light subject pages, batch 2 (2026-12-25)
+
+- Twelve pages from the 2d-1 *light* list: seven of assembly theory and five of complex adaptive systems.
+- "Light" did not hold for most: eleven were rewritten (the reviews before the rework found only the biosignature page light).
+- Errors the checks found and that are fixed: that the mineral groups of atoms "cannot be isolated in solution" (the paper says they can, and are unstable); the order of steps in tandem mass spectrometry; which paper Mathis answered; a phase transition glossed with freezing, against the site's own page; Kauffman's networks; Holland and Miller's definition of an adaptive agent; Newman quoted on complexity where they speak of a complex system.
+- Also changed: the person pages Cronin and Walker (wording the checks corrected), Langton (a pointer), *Evolutionary computation* (a pointer) and assembly theory *Extensions* (a name link in References).
+- Left open: the detail in the reply of Ozelim and others (that the cases of Kempes and others are too special because longer and more varied ones behave otherwise) was read only in the abstract; the paper did not open.
+- New references to sources not on the site before: Santa Fe Institute on George Cowan, Philip Anderson 1999, MATSim, Huang and others 2014, Ray 1991, Hinch and others 2021.
+
 ## Lessons of batch 1 for the next batches
 
 - Keep "he held", "he argued" where the page shows the point is disputed; the year in brackets is not enough.
