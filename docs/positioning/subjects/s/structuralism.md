@@ -20,7 +20,7 @@ summary: "Structuralism is a way of studying language, kinship, myth and literat
 
 [Ferdinand de Saussure](/positioning/persons/s/saussure/)'s [*Course in General Linguistics*](#saussure-1916) (1916), put together after Saussure's death from students' notes of the lectures, takes a **sign** to join a **signifier** (a sound-image) and a **signified** (a concept), and the tie between them to be **arbitrary**. It separates ***langue***, the language as a shared system, from ***parole***, what people say, and the study of a language at one time (**synchrony**) from the study of its history (**diachrony**).
 
-A sign has its **value** from the other signs around it. French *mouton* serves for the animal and the meat; English *sheep* stands beside *mutton*, so the two words do not have the same value. "In language there are only differences without positive terms" holds, the *Course* says, of sound and meaning each taken by itself; the sign that joins them is something positive. More is told under [semiotics](/positioning/subjects/s/semiotics/).
+A sign has its **value** from the other signs around it. French *mouton* serves for the animal and the meat; English *sheep* stands beside *mutton*, so the two words do not have the same value. "In language there are only differences without positive terms" holds, the *Course* says, of sound and meaning each taken by itself; the sign that joins them is something positive. The wider study of signs is told under [semiotics](/positioning/subjects/s/semiotics/).
 
 ---
 

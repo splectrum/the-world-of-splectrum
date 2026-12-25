@@ -70,7 +70,7 @@ summary: 'Martin Heidegger was the German philosopher who asked what it means *t
 
 ## Criticism
 
-**A misuse of words.** The sentences of metaphysics say nothing, objected [Rudolf Carnap](#carnap-1932) (1932). His example is Heidegger's "The nothing itself nothings" ([1929](#heidegger-1929)), which uses *nothing* as if it were the name of a thing.
+**A misuse of words.** The sentences of metaphysics say nothing, objected [Rudolf Carnap](#carnap-1932) (1932). His example is Heidegger's "The Nothing itself nothings" ([1929](#heidegger-1929)), which uses *nothing* as if it were the name of a thing.
 
 **Some truths hold for everyone.** In a debate in Davos in 1929 Heidegger stressed that human beings are finite in all they know. [Ernst Cassirer](/positioning/persons/c/cassirer/) answered that in mathematics and morality they reach what is valid always and for everyone ([Peter Gordon](#gordon-2010), 2010).
 

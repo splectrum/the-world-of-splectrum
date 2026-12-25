@@ -15,7 +15,7 @@ No side has won, and the argument persists because of the phenomenon itself: mus
 
 **[Formalism and expression](/positioning/subjects/l/language/music-and-meaning/formalism-and-expression/)** is the field's organising fault line, from Hanslick's tonally moving forms in 1854 to Kivy against Jerrold Levinson today: music as pure structure against music as the language of the feelings, Meyer's distinctions through the dispute, and the same divide among composers, absolute against programme music.
 
-**[Expectation, prediction and the brain](/positioning/subjects/l/language/music-and-meaning/expectation-prediction-and-the-brain/)** takes the question up empirically, as it has been since the 1950s: Meyer's meaning as expectation, Huron's ITPRA and statistical models of the next note, grammar shared with language and not shared, meaning in the brain and its critics, and music semantics.
+**[Expectation, prediction and the brain](/positioning/subjects/l/language/music-and-meaning/expectation-prediction-and-the-brain/)** takes the question up empirically, as it has been since the 1950s: Meyer's meaning as expectation, Narmour and the question whether expectations are inborn or learned, computer models of the next note, surprise and pleasure, predictive coding and its critics, whether music shares a grammar with language, and meaning in the brain.
 
 **[Schopenhauer](/positioning/persons/s/schopenhauer/)** held music the most metaphysically significant of the arts, a direct copy of the will itself.
 

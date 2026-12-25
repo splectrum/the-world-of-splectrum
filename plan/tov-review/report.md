@@ -285,6 +285,20 @@ What the reports agree on:
 - Left open: the detail in the reply of Ozelim and others (that the cases of Kempes and others are too special because longer and more varied ones behave otherwise) was read only in the abstract; the paper did not open.
 - New references to sources not on the site before: Santa Fe Institute on George Cowan, Philip Anderson 1999, MATSim, Huang and others 2014, Ray 1991, Hinch and others 2021.
 
+## Subject pages by priority, batch 3 (2026-12-25)
+
+- The ten pages at the head of `submissions/rework-priority-2026-12-25.md` § 2 and *Emergence: the paradigm cases*, written with Opus from new research notes (`work/s14/research-*.md`): thermodynamics landing, Yogācāra, Ubuntu, three emergence pages, definitions of life, the disclosive and genealogical branches of metaphysics, semiotics, music and expectation.
+- **Division of the emergence pages** (Jules: neutral): the types by field, in prose; the sortings as the field's own three divisions; the cases one by one. The tables of 36 types and 31 cases are gone, as are two sortings that were the page's own.
+- **What the old pages had wrong**: on Ubuntu one side of the personhood dispute (Menkiti) stood as the tradition's core, and Sylvia Tamale as a critic; the definitions of life were sorted by a question of the page's own; the genealogical branch had no Foucault; *transformational emergence* was credited to Guay and Sartenaer (it is Humphreys's); "every transformation has a cost" stood as a law of thermodynamics.
+- **Linking pages corrected**: Chalmers, Eco, Foucault, Huxley, Merleau-Ponty, Nietzsche, biosemiotics, ethics, structuralism, the landings of emergence, life, metaphysics and music and meaning, *Reading on emergence*, and two thermodynamics pages.
+- **Read only through others, or closed**: the books of Ramose, Tugendhat and Meillassoux; Menkiti 1984, Machery 2012, Humphreys's handbook chapter, Van Gulick 2001; the *Makwanyane* judgment.
+- **For Jules**:
+  - Post of 12 October (emergence): "each definition of emergence turns out to carry the case it was built on" links to the cases page. No source was found for it, and the page no longer says it. The footer still names "The Overviews of Emergence", now *Reading on emergence*.
+  - Post of 8 November (life): its families follow the old sort of the definitions page, and some of its quotations are no longer on any page below it.
+  - `language/what-is-a-language/beyond-words`: "A model trained on one musical tradition finds another tradition's melodies less predictable than its own". The study is told as two models that together sort 98.5 per cent of the songs by tradition.
+  - `close-affinity/metaphysics` repeats the old openings of the two branches nearly word for word; it stands as the ring's reading. Foucault now gives its "could have been otherwise" a source below.
+  - `close-affinity/aesthetics/semiotics`: that Peirce's sign needs no human, and that meaning passes on without end, are both disputed on the semiotics page.
+
 ## Lessons of batch 1 for the next batches
 
 - Keep "he held", "he argued" where the page shows the point is disputed; the year in brackets is not enough.

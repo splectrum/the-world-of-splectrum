@@ -36,7 +36,7 @@ lastmod: 2026-12-24
 
 ## Life and mind
 
-**Protoplasm.** All living things consist of one kind of matter, *protoplasm*, Huxley argued in ["On the physical basis of life"](#huxley-1868) (1868). Life, he held, is a property of this matter, just as water has its own properties, and no special force has to be added. All the same he did not call himself a materialist, since for him we do not know what matter is in the end.
+**Protoplasm.** All living things consist of one kind of matter, *protoplasm*, Huxley argued in ["On the physical basis of life"](#huxley-1868) (1868). Life, he held, is a property of this matter, just as water has its own properties, and no special force has to be added. Nobody assumes, he said, that something called "aquosity" entered the water when it formed. All the same he did not call himself a materialist, since for him we do not know what matter is in the end.
 
 **Animals as automata.** Consciousness comes about through the work of the brain, but does nothing in it, Huxley held ([1874](#huxley-1874)). It is like the whistle of a steam engine, which does not help to drive the engine. Humans too are for him "conscious automata". The view is now called *epiphenomenalism*. Huxley himself does not seem to have used the word.
 

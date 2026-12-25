@@ -18,7 +18,7 @@ summary: 'Umberto Eco was an Italian semiotician and novelist who studied how si
 
 ## Signs
 
-**Semiotics**, the study of signs, is, in his words, "in principle the discipline studying everything which can be used in order to lie": a sign can stand for what is not there ([*A Theory of Semiotics*](#eco-1975), 1975; [Winfried Nöth](#noth-2000)). In 1995 he put it more mildly: a sign is what can be used to say something that is "not necessarily the case" ([Nöth](#noth-2000)).
+**Semiotics**, the study of signs, is, in his words, "in principle the discipline studying everything which can be used in order to lie": a sign can stand for what is not there ([*A Theory of Semiotics*](#eco-1975), 1975; [Winfried Nöth](#noth-2000)). In 1995 he said only that a sign is what can be used to say something that is "not necessarily the case" ([Nöth](#noth-2000)).
 
 **Codes and sign production.** A *code* is a rule by which a culture ties an expression to a content. The theory of codes treats these rules, the theory of *sign production* how signs are made and used ([1975](#eco-1975); [Norma Bouchard](#bouchard-2006)).
 

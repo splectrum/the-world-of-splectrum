@@ -21,7 +21,7 @@ Each home has its own questions. What is life, and can it be defined? How did it
 
 ## The pages
 
-- **[Definitions of life](/positioning/subjects/l/life/definitions/)** — life in one sense of the word, as in "the origin of life", and what its definitions go by: what life is made of, what it does, what keeps it running, its form, how it evolves, what it carries, how it stands to its surroundings and how it acts; those who decline to define it; and the questions that cut across them.
+- **[Definitions of life](/positioning/subjects/l/life/definitions/)**: what separates what is alive from what is not. Lists of properties, metabolism and *negative entropy*, substance, organisation (*autopoiesis*), evolution and the NASA definition, agency; hard cases such as mules and viruses; and whether life can be defined at all.
 
 ## Elsewhere on the site
 

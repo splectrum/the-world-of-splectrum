@@ -17,7 +17,7 @@ Where to read on: general accounts first, then books that argue a position, then
 
 **[Emergent Properties](#oconnor-2020)** in the *Stanford Encyclopedia of Philosophy*, by Timothy O'Connor: what dependence and independence mean, the accounts that fit *physicalism*, the view that everything is physical, and those that do not, and disputed cases such as consciousness, chemistry, quantum physics, space and time.
 
-**[Emergence](#humphreys-2016a)** by Paul Humphreys, in the *Oxford Handbook of Philosophy of Science*: the senses of the word, and the lack of an agreed set of examples.
+**[Emergence](#humphreys-2016a)** by Paul Humphreys, in the *Oxford Handbook of Philosophy of Science*: the senses of the word, whose division is told under [the sortings](/positioning/subjects/e/emergence/the-sortings/), and the lack of an agreed set of examples.
 
 **[Emergence](#vintiadis-iep)** in the *Internet Encyclopedia of Philosophy*, by Elly Vintiadis: the history from British emergentism through decline and return, and the objections.
 
@@ -35,7 +35,7 @@ Where to read on: general accounts first, then books that argue a position, then
 
 ## Books by one author
 
-***Emergence: A Philosophical Account*** ([Paul Humphreys](#humphreys-2016b), 2016): Humphreys holds that there is no single account, and is interested above all in emergence over time, where something basic is transformed into something of another kind. His divisions are told under [the sortings](/positioning/subjects/e/emergence/the-sortings/).
+***Emergence: A Philosophical Account*** ([Paul Humphreys](#humphreys-2016b), 2016): Humphreys holds that there is no single account, and is interested above all in emergence over time, where something basic is transformed into something of another kind.
 
 ***Reduction and Emergence in Science and Philosophy*** ([Carl Gillett](#gillett-2016), 2016): Gillett finds the debate between defenders of reduction and of emergence stuck, since both say that the facts speak for them, and thinks research can settle it case by case.
 

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-25
 title: "What Entropy Is"
 description: "Is entropy in the system or in our knowledge? Boltzmann and Gibbs entropy, and the objective, epistemic, relative and resource-relative readings."
 ---
@@ -51,7 +51,7 @@ Rovelli adds a conjecture: the low entropy of the early universe, and with it th
 
 ## The resource-relative reading
 
-What one can get out of a system depends on the means of manipulating it. [David Wallace](/positioning/persons/w/wallace-d/) treats thermodynamics as a **theory of control**: of which changes can be brought about with a given set of operations ([2014](#wallace-2014)). [Katie Robertson and Carina Prunkl](#robertson-2023) (2023) argue that this does not make it subjective: it depends on the means one has, not on what one believes.
+What one can get out of a system depends on the means of manipulating it. [David Wallace](/positioning/persons/w/wallace-d/) treats thermodynamics as a **theory of control**, "of which transitions between states can be induced on a system (assumed to obey some known underlying dynamics) by means of operations from a fixed list" ([2014](#wallace-2014)). [Katie Robertson and Carina Prunkl](#robertson-2023) (2023) argue that this does not make it subjective: it depends on the means one has, not on what one believes.
 
 ---
 

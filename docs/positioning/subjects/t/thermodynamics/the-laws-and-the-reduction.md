@@ -31,6 +31,8 @@ One technical fact drives much of what follows: **the Gibbs entropy is a constan
 
 ## Irreversibility, and what the H-theorem does not prove
 
+[Uffink](#uffink-2001) (2001) keeps apart two things that are often run together: a law may fail to hold when time is reversed (*time-reversal non-invariance*), and a process may be impossible to undo (*irreversibility*).
+
 Boltzmann's H-theorem appears to derive the approach to equilibrium from mechanics. Two objections from his own century established that it does not do so alone.
 
 **[Loschmidt](#loschmidt-1876)'s reversibility objection** (1876): the underlying mechanics is time-symmetric, so for every trajectory in which entropy rises there is a reversed trajectory in which it falls. No time-asymmetric conclusion can follow from time-symmetric premises.
@@ -77,7 +79,7 @@ The target of **[Craig Callender](#callender-2001)'s "Taking Thermodynamics Too 
 - <span id="norton-2012"></span>**[Norton, John D.](https://en.wikipedia.org/wiki/John_D._Norton)** (2012). [Approximation and idealization: why the difference matters](https://doi.org/10.1086/664746). *Philosophy of Science* 79(2): 207–232.
 - <span id="price-1996"></span>**[Price, Huw](/positioning/persons/p/price-h/)** (1996). [*Time's Arrow and Archimedes' Point: New Directions for the Physics of Time*](https://doi.org/10.1093/acprof:oso/9780195117981.001.0001). New York: Oxford University Press. Chapter 1 quoted from the [author's copy](https://prce.hu/w/TAAPch1.html).
 - <span id="robertson-2020"></span>**Robertson, Katie** (2020). [Asymmetry, abstraction, and autonomy: justifying coarse-graining in statistical mechanics](https://doi.org/10.1093/bjps/axy020). *British Journal for the Philosophy of Science* 71(2): 547–579.
-- <span id="uffink-2001"></span>**Uffink, Jos** (2001). [Bluff your way in the second law of thermodynamics](https://doi.org/10.1016/S1355-2198%2801%2900016-8). *Studies in History and Philosophy of Modern Physics* 32(3): 305–394.
+- <span id="uffink-2001"></span>**Uffink, Jos** (2001). [Bluff your way in the second law of thermodynamics](https://doi.org/10.1016/S1355-2198%2801%2900016-8). *Studies in History and Philosophy of Modern Physics* 32(3): 305–394. Open copy: [arXiv](https://arxiv.org/abs/cond-mat/0005327).
 - <span id="weinberg-1992"></span>**[Weinberg, Steven](https://en.wikipedia.org/wiki/Steven_Weinberg)** (1992). *Dreams of a Final Theory*.
 - <span id="zermelo-1896"></span>**[Zermelo, Ernst](/positioning/persons/z/zermelo/)** (1896). [Ueber einen Satz der Dynamik und die mechanische Wärmetheorie](https://doi.org/10.1002/andp.18962930314). *Annalen der Physik* 57(3): 485–494.
 

@@ -90,4 +90,4 @@ summary: 'Michel Foucault was the French philosopher and historian who asked how
 
 ---
 
-See also: [Critiques of progress](/positioning/subjects/p/philosophy-of-history/critiques-of-progress/) · [Power, critique and the radical traditions](/positioning/subjects/p/political-philosophy/power-critique-and-the-radical-traditions/)
+See also: [The genealogical branch](/positioning/subjects/m/metaphysics/the-genealogical-branch/) · [Critiques of progress](/positioning/subjects/p/philosophy-of-history/critiques-of-progress/) · [Power, critique and the radical traditions](/positioning/subjects/p/political-philosophy/power-critique-and-the-radical-traditions/)

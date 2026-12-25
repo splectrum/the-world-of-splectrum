@@ -7,7 +7,8 @@ The subject pages rated *light* in `submissions/site-review-2026-12-24.md`, part
 - **Batch 1** (2026-12-25), done and pushed: the aesthetics landing and *The counter-current*, autopoiesis, the Avro landing, basal cognition, behaviourism, biosemiotics, constructivism, cosmopolitics, dialogism, *What is category theory*, `cognition/philosophy/biology`.
 - **Batch 2** (2026-12-25), done and pushed: `a/assembly-theory/` (`index`, `the-conceptual-move`, `the-biosignature-claim`, `time-as-object`, `the-algorithmic-information-theory-debate`, `the-mineral-exchange`, `development`) and `c/complex-adaptive-systems/` (`index`, `formation-and-roots`, `core-concepts`, `methodologies`, `applications`).
 - **From here on the order is by rework required, not by run** (Jules, 2026-12-25): `submissions/rework-priority-2026-12-25.md`, section 2 for the 102 pages not yet reworked, section 3 for the pages written by Sonnet. First the ten rewrites, then the substantial ones, then the person pages at the head of section 3; targeted fixes last.
-- **Batch 3** (`work/s14`), in progress: the ten rewrites and *Emergence: the paradigm cases*: `t/thermodynamics/index`, `y/yogacara`, `e/emergence/the-types`, `the-sortings`, `the-paradigm-cases`, `u/ubuntu`, `l/life/definitions`, `m/metaphysics/the-disclosive-branch`, `the-genealogical-branch`, `s/semiotics`, `l/language/music-and-meaning/expectation-prediction-and-the-brain`. Jules: the emergence sorting pages are rewritten neutrally, prose on the types that matter in the literature instead of the table.
+- **Batch 3** (2026-12-25, `work/s14`), done and pushed: the ten rewrites and *Emergence: the paradigm cases*: `t/thermodynamics/index`, `y/yogacara`, `e/emergence/the-types`, `the-sortings`, `the-paradigm-cases`, `u/ubuntu`, `l/life/definitions`, `m/metaphysics/the-disclosive-branch`, `the-genealogical-branch`, `s/semiotics`, `l/language/music-and-meaning/expectation-prediction-and-the-brain`. Jules: the emergence sorting pages are rewritten neutrally, prose on the types that matter in the literature instead of the table.
+- **Batch 4**, not started, waits for Jules's word: the next twelve of section 2 of the priority list, from *Ecological psychology* (73) down. Metaphilosophy stands high there as strings of quotations: its form is a decision for Jules before those pages are taken.
 - Reviews already done for later use: three Darwinism pages, `work/s13/review.md`.
 
 ## How a batch goes
@@ -35,3 +36,11 @@ Paths under `docs/positioning/subjects/`. Working files go in a new folder `work
 - Scientific disputes drift into page voice: "they hold" is needed on each sentence of an argument, not once per paragraph.
 - A quotation or claim carried from an abstract can say the opposite of the paper's body (the mineral exchange).
 - A short gloss of a technical term (phase transition, *assembly*) is where the errors were; check it against the site's page on that term.
+
+## Lessons of batch 3
+
+- A research note before the writing pays for a page with few sources: four researchers, one note for each page, checked facts with ready entries. The source check afterwards then found mostly drift from the note.
+- After `tools/refs.py` run `tools/link_authors.py` (author links, year letters) and `tools/check_refs.py` (ids, links, descriptions, working marks). `tools/changed.py work/sNN` writes the changed sentences for the second check.
+- Where a dispute is told on several pages of a bundle, decide first which page holds the definition, which the argument and which the example.
+- An example of one's own next to an author's name reads as the author's. Say whose it is, or keep it apart.
+- Check that a point cited from a year is in that year's work: a preface, a later edition or another book of the same author was the commonest wrong credit.

@@ -68,7 +68,7 @@ A question from [Plato](/positioning/persons/p/plato/)'s *Euthyphro* is still as
 
 **Buddhist ethics** in India begins with suffering and counts the animals in ([Charles Goodman and Aaron Schultz](#goodman-2024)).
 
-**African ethics** often puts duties before rights, writes [Kwame Gyekye](#gyekye-2010) (2010); one becomes a person by how one lives with others. See [ubuntu](/positioning/subjects/u/ubuntu/).
+**African ethics** often puts duties before rights, writes [Kwame Gyekye](#gyekye-2010) (2010); whether one becomes a person only by how one lives with others is disputed, as told under [ubuntu](/positioning/subjects/u/ubuntu/).
 
 ---
 
