@@ -1,13 +1,13 @@
 ---
 layout: default
 lastmod: 2026-12-24
-title: "Away from Equilibrium"
+title: "Away from equilibrium"
 description: "Non-equilibrium thermodynamics: Onsager, entropy production, dissipative structures, fluctuation theorems and the cost of precision."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Thermodynamics](/positioning/subjects/t/thermodynamics/) > Away from equilibrium
 
-# Away from Equilibrium
+# Away from equilibrium
 
 Classical thermodynamics says where a system ends up: in **equilibrium**, where nothing more happens. **Non-equilibrium thermodynamics** asks what happens on the way, and what holds for things that are kept from rest by a steady supply, such as a pan on a stove or a living cell.
 

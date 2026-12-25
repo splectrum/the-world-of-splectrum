@@ -323,6 +323,14 @@ What the reports agree on:
   - l. 30: the example of requirements, state machines and test specifications in one document, composition "through the host's type system" and "through monadic structure" no longer have a page below them. The new page says only that several languages can be mixed in one document.
   - l. 24: "hundreds of them" has no source below it.
 
+## Thermodynamics (2026-12-25)
+
+- **Four pages rewritten in place** (`work/s18`): *The laws and the reduction*, *Black holes*, *The working subject*, *The quantum regime*. The dispute between Boltzmann's and Gibbs's entropy now stands on *What entropy is* only. Titles in the bundle are in sentence case.
+- **What the old pages had wrong**, among others: Callender (2001) as an opponent of reduction, where he defends an approximate one; the past hypothesis as named by Albert and Loewer (Albert alone); Frenkel and Warren as writing on small systems; Wallace's two papers and Wald as replies to Dougherty and Callender (one appendix of 2018 is); the engine of Kim and others (2022) as superabsorption with entangled qubits (superradiance, atoms in a combined state); the free energy change, and not the *standard* one, as fixing the equilibrium constant; black hole radiation without a word that it has not been seen.
+- **Corrected elsewhere**: Hawking, on whether information gets out of a black hole.
+- **Not opened**: Earman 2006, Winsberg 2004, Batterman 2002, Robertson 2022 in full, Bardeen and others 1973, Bekenstein 1973, Hawking 1974 and 1976, Deutsch 1991; known through encyclopedias, abstracts or later papers.
+- **For Jules**: post of 28 October: "Carnot found the limit … without knowing what heat was"; Carnot took heat for a substance, *caloric*. Its footer still writes "Black Holes".
+
 ## Lessons of batch 1 for the next batches
 
 - Keep "he held", "he argued" where the page shows the point is disputed; the year in brackets is not enough.

@@ -1,13 +1,13 @@
 ---
 layout: default
 lastmod: 2026-12-25
-title: "What Entropy Is"
+title: "What entropy is"
 description: "Is entropy in the system or in our knowledge? Boltzmann and Gibbs entropy, and the objective, epistemic, relative and resource-relative readings."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Thermodynamics](/positioning/subjects/t/thermodynamics/) > What entropy is
 
-# What Entropy Is
+# What entropy is
 
 Is entropy a property of a physical system, or a measure of what somebody knows about it, or can do with it? The formulas are not in dispute. What is disputed is what they are about, and which of them is basic. The word and its other homes are told under [entropy](/positioning/subjects/e/entropy/).
 
@@ -57,7 +57,11 @@ What one can get out of a system depends on the means of manipulating it. [David
 
 ## Boltzmann or Gibbs
 
-Working physics mostly calculates with Gibbs ([Frigg and Werndl](#frigg-2023), 2023); discussions of why a gas spreads mostly reason with Boltzmann, about the one system that is there. The two usually agree, but not always. Wallace holds the Gibbsian framework to be the more general ([2020](#wallace-2020)); [Frigg and Charlotte Werndl](#frigg-2021) (2021) hold Gibbs to be a calculating device resting on Boltzmann's account. [Wayne Myrvold](#myrvold-2021) (2021) argues that the difference between the two approaches has been exaggerated.
+Working physics mostly calculates with Gibbs ([Frigg and Werndl](#frigg-2023), 2023); discussions of why a gas spreads mostly reason with Boltzmann, about the one system that is there. For a large system in equilibrium the two entropies have nearly the same value, find [Goldstein and others](#goldstein-2020) (2020); away from equilibrium they can differ, and there, they argue, it is Boltzmann's that matches the entropy of thermodynamics. For [Katie Robertson](#robertson-2022) (2022) it is the Gibbs entropy that does what entropy does in thermodynamics (see [the laws and the reduction](/positioning/subjects/t/thermodynamics/the-laws-and-the-reduction/)).
+
+Which account comes first is disputed. Wallace holds the Gibbsian framework to be the more general ([2020](#wallace-2020)); [Frigg and Charlotte Werndl](#frigg-2021) (2021) hold Gibbs to be a calculating device resting on Boltzmann's account. [Wayne Myrvold](#myrvold-2021) (2021) argues that the difference between the two approaches has been exaggerated.
+
+**Negative temperatures.** If the energy of a system has an upper limit, one way of counting states can give it a negative absolute temperature. Such a system is not colder than absolute zero, the lowest temperature there is, but hotter than any ordinary body. [Jörn Dunkel and Stefan Hilbert](#dunkel-2014) (2014) reject such temperatures and argue for another count, of all states up to the given energy, which they trace to Gibbs (it is not the Gibbs entropy described above). [Daan Frenkel and Patrick Warren](#frenkel-2015) (2015) reply that by this count two bodies in equilibrium with each other can have different temperatures.
 
 ---
 
@@ -71,6 +75,8 @@ Is Shannon's entropy the same quantity as that of a gas? For Jaynes both measure
 
 - <span id="albert-2000"></span>**[Albert, David Z.](/positioning/persons/a/albert/)** (2000). [*Time and Chance*](https://doi.org/10.4159/9780674020139). Cambridge, MA: Harvard University Press.
 - <span id="boltzmann-1877"></span>**[Boltzmann, Ludwig](/positioning/persons/b/boltzmann/)** (1877). Über die Beziehung zwischen dem zweiten Hauptsatze der mechanischen Wärmetheorie und der Wahrscheinlichkeitsrechnung respective den Sätzen über das Wärmegleichgewicht. *Sitzungsberichte der Kaiserlichen Akademie der Wissenschaften in Wien, Mathematisch-Naturwissenschaftliche Classe* 76(2): 373–435. English: [tr. Kim Sharp and Franz Matschinsky](https://doi.org/10.3390/e17041971), *Entropy* 17(4): 1971–2009, 2015.
+- <span id="dunkel-2014"></span>**[Dunkel, Jörn](https://en.wikipedia.org/wiki/J%C3%B6rn_Dunkel)** and Stefan Hilbert (2014). [Consistent thermostatistics forbids negative absolute temperatures](https://doi.org/10.1038/nphys2815). *Nature Physics* 10(1): 67–72.
+- <span id="frenkel-2015"></span>**[Frenkel, Daan](https://en.wikipedia.org/wiki/Daan_Frenkel)** and Patrick B. Warren (2015). [Gibbs, Boltzmann, and negative temperatures](https://doi.org/10.1119/1.4895828). *American Journal of Physics* 83(2): 163–170.
 - <span id="frigg-2021"></span>**[Frigg, Roman](https://en.wikipedia.org/wiki/Roman_Frigg)** and [Charlotte Werndl](https://en.wikipedia.org/wiki/Charlotte_Werndl) (2021). [Can somebody please say what Gibbsian statistical mechanics says?](https://doi.org/10.1093/bjps/axy057) *British Journal for the Philosophy of Science* 72(1): 105–129.
 - <span id="frigg-2023"></span>**[Frigg, Roman](https://en.wikipedia.org/wiki/Roman_Frigg)** and [Charlotte Werndl](https://en.wikipedia.org/wiki/Charlotte_Werndl) (2023). [Philosophy of statistical mechanics](https://plato.stanford.edu/entries/statphys-statmech/). *Stanford Encyclopedia of Philosophy* (first published 10 January 2023).
 - <span id="goldstein-2020"></span>**[Goldstein, Sheldon](https://en.wikipedia.org/wiki/Sheldon_Goldstein)**, [Joel L. Lebowitz](https://en.wikipedia.org/wiki/Joel_Lebowitz), Roderich Tumulka and Nino Zanghì (2020). [Gibbs and Boltzmann entropy in classical and quantum mechanics](https://doi.org/10.1142/9789811211720_0014). In *Statistical Mechanics and Scientific Explanation*, 519–581. World Scientific. [arXiv:1903.11870](https://arxiv.org/abs/1903.11870).
@@ -80,6 +86,7 @@ Is Shannon's entropy the same quantity as that of a gas? For Jaynes both measure
 - <span id="maroney-2005"></span>**Maroney, O. J. E.** (2005). [The (absence of a) relationship between thermodynamic and logical reversibility](https://doi.org/10.1016/j.shpsb.2004.11.006). *Studies in History and Philosophy of Modern Physics* 36(2): 355–374. [arXiv:physics/0406137](https://arxiv.org/abs/physics/0406137).
 - <span id="myrvold-2021"></span>**Myrvold, Wayne C.** (2021). [*Beyond Chance and Credence: A Theory of Hybrid Probabilities*](https://doi.org/10.1093/oso/9780198865094.001.0001). Oxford: Oxford University Press.
 - <span id="redhead-1995"></span>**[Redhead, Michael](https://en.wikipedia.org/wiki/Michael_Redhead)** (1995). [*From Physics to Metaphysics*](https://doi.org/10.1017/CBO9780511622847). Cambridge: Cambridge University Press.
+- <span id="robertson-2022"></span>**Robertson, Katie** (2022). [In search of the holy grail: how to reduce the second law of thermodynamics](https://doi.org/10.1086/714795). *British Journal for the Philosophy of Science* 73(4): 987–1020.
 - <span id="robertson-2023"></span>**Robertson, Katie** and Carina Prunkl (2023). [Is thermodynamics subjective?](https://doi.org/10.1017/psa.2023.58) *Philosophy of Science* 90(5): 1320–1330.
 - <span id="rovelli-2017"></span>**[Rovelli, Carlo](/positioning/persons/r/rovelli/)** (2017). [Is time's arrow perspectival?](https://doi.org/10.1017/9781316535783.015) In Khalil Chamcham, Joseph Silk, John D. Barrow and Simon Saunders (eds), *The Philosophy of Cosmology*, 285–296. Cambridge: Cambridge University Press.
 - <span id="rovelli-2019"></span>**[Rovelli, Carlo](/positioning/persons/r/rovelli/)** (2019). [Where was past low-entropy?](https://doi.org/10.3390/e21050466) *Entropy* 21(5): 466.

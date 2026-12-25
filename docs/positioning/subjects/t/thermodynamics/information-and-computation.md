@@ -1,13 +1,13 @@
 ---
 layout: default
 lastmod: 2026-12-24
-title: "Information and Computation"
+title: "Information and computation"
 description: "Maxwell's demon, Szilard's engine and Landauer's principle that erasing a bit has a cost: experiments, the dispute, and the thermodynamics of computation."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Thermodynamics](/positioning/subjects/t/thermodynamics/) > Information and computation
 
-# Information and Computation
+# Information and computation
 
 The thought that information has thermodynamic standing began as a puzzle about whether the second law could be cheated, and became a field with experimental results and a live foundational argument about what those results establish.
 
