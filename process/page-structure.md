@@ -49,7 +49,7 @@ The whole page is outside voice — the subject on its own terms, in full breadt
 7a. **References** (as pages are touched; 2026-12-21): the works the page names, in the form of *References at the bottom of the page* below
 8. **See also**: the only link section at the end — no separate Persons list; persons are linked in the body where the page discusses them (Wikipedia for external, internal for persons with pages). Only pages in direct relation to what this page says, never links found by looking for neighbours, and not pages the body already links. If nothing relates directly, there is no See also. Within-positioning only — subjects and persons. No SPLectrum-side or blog links. The criteria are in `tone-of-voice/positioning-section.md` § See also on person/subject pages
 
-Reference: [Domain Specific Languages](/docs/positioning/subjects/d/domain-specific-languages.md)
+Reference: [Domain-Specific Languages](/docs/positioning/subjects/d/domain-specific-languages/index.md)
 
 ### Growing a subject: skeleton hub (2026-12-15)
 

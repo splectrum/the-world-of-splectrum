@@ -17,17 +17,17 @@ For the full reference treatment — definition, history, classification, intern
 
 What [P4](/seed/interrelational-pluralism/) names — languages are interrelational and have equal standing in potential — DSLs make visible in practice.
 
-Every DSL takes from a wider context. An [internal DSL](/positioning/subjects/d/domain-specific-languages/internal-dsls/) takes from its host language — Ruby, Haskell, Kotlin. An [external DSL](/positioning/subjects/d/domain-specific-languages/external-dsls/) takes from mathematical, engineering, or linguistic resources. In each case, the DSL develops its own vocabulary, its own operators, its own grammar, shaped by the domain it serves.
+Every DSL takes from a wider context. An [internal DSL](/positioning/subjects/d/domain-specific-languages/making-a-dsl/) takes from its host language — Ruby, Haskell, Kotlin. An [external DSL](/positioning/subjects/d/domain-specific-languages/making-a-dsl/) takes from mathematical, engineering, or linguistic resources. In each case, the DSL develops its own vocabulary, its own operators, its own grammar, shaped by the domain it serves.
 
 The resulting language is not a derivative of what spawned it. SQL is not a subset of English. CSS is not a subset of mathematics. Each has its own standing in potential — its own reach, its own way of making a domain visible. The DSL makes meaning in its own terms, even when it was born from terms that do different work elsewhere.
 
-The [proliferation of DSLs in software](/positioning/subjects/d/domain-specific-languages/history/) — hundreds of them, new ones appearing whenever a domain becomes well enough understood — is what P4 looks like when one domain spawns languages of its own. Languages do not just coexist; they produce each other, and each production is a new language with its own standing.
+The [proliferation of DSLs in software](/positioning/subjects/d/domain-specific-languages/) — hundreds of them, new ones appearing whenever a domain becomes well enough understood — is what P4 looks like when one domain spawns languages of its own. Languages do not just coexist; they produce each other, and each production is a new language with its own standing.
 
 ## What DSLs already demonstrate
 
 DSLs are not a hypothesis. The engineering record shows thousands of small focused languages in production, used by millions of practitioners, composing into larger systems.
 
-Composition is already established at multiple levels. Unix pipes compose DSLs at the shell level — a regex inside grep feeds into awk feeds into sed, each a separate language, each doing focused work. [Language workbenches](/positioning/subjects/d/domain-specific-languages/language-workbenches/) compose DSLs inside single documents — requirements, state machines, and test specifications coexisting, each in its own notation. Internal DSLs compose with their hosts through the host's type system and evaluation model. Embedded DSLs in functional languages compose through monadic structure.
+Composition is already established at multiple levels. Unix pipes compose DSLs at the shell level — a regex inside grep feeds into awk feeds into sed, each a separate language, each doing focused work. [Language workbenches](/positioning/subjects/d/domain-specific-languages/making-a-dsl/) compose DSLs inside single documents — requirements, state machines, and test specifications coexisting, each in its own notation. Internal DSLs compose with their hosts through the host's type system and evaluation model. Embedded DSLs in functional languages compose through monadic structure.
 
 The hypothesis that small focused languages can do real work — and can compose into systems larger than any single language could address — is already evidenced by decades of software practice. SPLectrum's reading of this record is that the structural pattern the seed describes is already running in engineering, whether or not it is framed that way. The philosophical framing for *why* this works is still being developed, but the *that* is settled.
 

@@ -4,7 +4,7 @@ Screened by Opus 5.6 agents, one reading per page, no source checks. Score 0-100
 
 ## Breakdown
 
-Brought up to date the same day: section 2 without the 11 pages rewritten in batch 3 and without the 37 metaphilosophy pages, which were replaced by twelve pages by idea. Left in section 2: 54 pages (rewrite 0, substantial 28, targeted 23, fine 3). The table below is the count of the first screening.
+Brought up to date the same day: section 2 without the 11 pages rewritten in batch 3 and without the 37 metaphilosophy pages, which were replaced by twelve pages by idea, nor the seven on domain-specific languages, condensed with an eighth to three. Left in section 2: 47 pages (rewrite 0, substantial 22, targeted 22, fine 3). The table below is the count of the first screening.
 
 | Set | Pages | Rewrite | Substantial | Targeted | Fine |
 |---|---|---|---|---|---|
@@ -12,7 +12,7 @@ Brought up to date the same day: section 2 without the 11 pages rewritten in bat
 | Person pages written by Sonnet | 157 | 0 | 2 | 72 | 83 |
 | Subject pages written by Sonnet | 86 | 0 | 0 | 7 | 79 |
 
-## 1. Subject pages without References (11 of 277)
+## 1. Subject pages without References (11 of 277 at the screening; domain-specific-languages has them since)
 
 All index or landing pages; none quotes anything: subjects index, assembly-theory, cognition, cognition/neuroscience, cognition/philosophy, domain-specific-languages, emergence, hermeneutics, language, life, pluralism.
 
@@ -28,54 +28,47 @@ Run = run of `site-review-2026-12-24.md` part 2d.
 | 4 | 70 | e/enactivism | 2d-2 | Page verdicts ("most philosophically developed", "compelling account"); "Where enactivism stops" closer; O'Regan, Noë, Hutto, Myin unreferenced; critics unnamed; Persons list; dense jargon. |
 | 5 | 70 | m/metaphysics/the-deflationary-branch | 2d-4a | Hume's and positivists' claims stated flat; Carnap's frameworks and quantifier variance without work or name (Hirsch); critics unnamed; closing objection in page voice. |
 | 6 | 68 | t/thermodynamics/black-holes | 2d-5 | Closes a live question itself ("genuine advance", "the accurate summary is"); unnamed objector; Page curve, replica wormholes, Immirzi unexplained; Curiel, Prunkl only listed. |
-| 7 | 66 | d/domain-specific-languages/design-considerations | 2d-1 | Advice manual in page voice; maxims and prescriptions, nearly all unsourced; own conditions blended with Mernik's; pitfalls carry no names; repeats sister pages. |
-| 8 | 66 | m/metaphysics/the-critical-branch | 2d-4a | Kant's claims as fact ("falls into illusion", "the cost is a permanent boundary"); "owed almost entirely to one thinker"; body cites few works; closer argues. |
-| 9 | 66 | r/rasa | 2d-3 | Ornate page-voice theses ("less a doctrine than a problem", "decisive"); Pollock's scholarly disputes absent; many claims on five references; Persons list; term-heavy. |
-| 10 | 66 | t/thermodynamics/the-laws-and-the-reduction | 2d-5 | Verdicts and unexplained technical terms (mixing, coarse-graining, singular limit); two Boltzmann-Gibbs contrasts conflated; entropy undefined; name lists; page rules on H-theorem. |
-| 11 | 64 | l/language/biology/animal-communication | 2d-3 | Study-by-study quotation chain; plain statement of ideas buried; closing sections sum up in page voice; duality explained late; excess detail and names. |
-| 12 | 64 | t/thermodynamics/the-working-subject | 2d-5 | Opens and closes on page-voice theses about the bundle; "not in dispute"; free energy and phase rule thinly explained; two references. |
-| 13 | 64 | t/translation-theory/machine-translation | 2d-5 | One dense paragraph; page's own reading of systems as Nida and Toury; closing rhetorical questions; statistical and neural methods barely explained; three references. |
-| 14 | 62 | h/hermeneutics/the-general-turn | 2d-2 | Page-made storyline and theses; two references for many names; Betti and Hirsch only named; long, ornate sentences; Dilthey read through Gadamer without his defenders. |
-| 15 | 60 | d/domain-specific-languages/history | 2d-1 | Page-voice theses and superlatives ("no longer exotic", "Lisp insight", "most cited"); tool lists with undefined terms; sweeping significance claims unsourced; academic strand as annotated list. |
-| 16 | 58 | d/darwinism/after-the-synthesis | 2d-1 | Closing verdicts per section ("genuinely unresolved", "useful entry point"); epigenetics wholly unnamed "some/others"; replies missing for spandrels; long, over-detailed. |
-| 17 | 58 | d/domain-specific-languages/language-workbenches | 2d-1 | Argues own thesis ("distinct third path", "industrialises"); promotional grading of tools; unexplained EMF, Statix, SDF3; trade-offs unsourced, no critic named. |
-| 18 | 56 | p/pluralism/index | 2d-3 | Hub landing with five headings instead of list; page-made definition "what pluralism is not"; monist critics unnamed; disputes only pointed at; no References. |
-| 19 | 56 | t/translation-theory/equivalence-and-its-limits | 2d-5 | Quine's thesis stated flat and declared "the standing philosophical challenge"; Nida's critics unnamed; no translation scholar's answer to indeterminacy; sibling See also. |
-| 20 | 55 | d/domain-specific-languages/classification-axes | 2d-1 | Page's own thesis and summing-up ("interesting DSLs"); axes called independent, then "not orthogonal"; most axes unsourced; jargon and tool names unexplained. |
-| 21 | 52 | e/evolution/progress-and-direction | 2d-2 | Heavy quotation and exchange blow-by-blow; opening repeats the-word; page theses ("arrow defined against a pole"); recurrence survey crowded, partly unsourced; Ruse and Gould compressed. |
-| 22 | 52 | t/translation-theory/the-foreign-and-the-home | 2d-5 | Venuti's critics on the binary unnamed; Benjamin's pure language hard to follow; ethics summed up in page voice; long paragraphs, sibling See also. |
-| 23 | 50 | d/domain-specific-languages/external-dsls | 2d-1 | Three references for whole page; superlatives ("best error messages", "most widely used"); LL, LALR, PEG unexplained; tool catalogues; "tooling gap has narrowed" thesis. |
-| 24 | 50 | d/domain-specific-languages/internal-dsls | 2d-1 | Largely unsourced; ranks host languages; figurative asides ("domain costume"); monads, combinators, homoiconicity barely explained; three code samples and long tool lists. |
-| 25 | 50 | e/evolution/time-evolution | 2d-2 | Terms unexplained for newcomers (unitary, observables, master equation, Fokker–Planck, decoherence); page thesis on "root" dispute; irreversible section unsourced; Prigogine's critics only elsewhere. |
-| 26 | 50 | l/language/music-and-meaning/formalism-and-expression | 2d-3 | No headings, dense paragraphs; verdicts ("widely judged to overreach", "most philosophical form"); critics of Cooke unnamed; Meyer over-quoted; names clustered. |
-| 27 | 50 | p/philosophy-of-history/the-critical-tradition | 2d-3 | Four dense name-by-name paragraphs, no headings; ideas not findable by name; narrativism's critics unnamed; page verdicts ("best-known", "most systematic"). |
-| 28 | 50 | t/translation-theory/target-and-purpose | 2d-5 | "The move was consequential" and "standing criticism" with no critic named, though description promises critics; Toury's norm types unexplained. |
-| 29 | 48 | p/philosophy-of-history/critiques-of-progress | 2d-3 | Page thesis groups critics as one attack; no reply from Blumenberg or other defenders; repeats opening; ideas unheaded; unexplained "now-time", historicism. |
-| 30 | 48 | p/philosophy-of-history/historical-time | 2d-3 | Dense unheaded paragraphs; closing page-voice verdict on Braudel; no critics of Koselleck, Hartog, Chakrabarty or Annales; untranslated terms. |
-| 31 | 45 | d/darwinism/common-descent | 2d-1 | Page adjudicates ("right about the kinship"); LUCA, tree dispute with unnamed "others"; plasmids, transduction, eocyte unexplained; only five references for many claims. |
-| 32 | 45 | e/evolution/cosmic-evolution | 2d-2 | Page's own sorting ("arrow reading", "sharpest crossing"); critics of Chaisson and Smolin unnamed; quotation-heavy; big history without its critics. |
-| 33 | 45 | e/evolution/the-criterion | 2d-2 | Page-voice theses ("What the criterion does not measure"); dense parameters H, C, S; "consequence that mattered"; replicator, interactor unexplained; Witt gets no reply. |
-| 34 | 44 | t/translation-theory/the-words-or-the-sense | 2d-5 | Clear order; page-voice sum-ups ("the exception matters as much as the rule"); dense, no named-idea headings; See also lists all siblings. |
-| 35 | 42 | d/darwinism/integration-with-genetics | 2d-1 | Verdicts ("real and sharp", "exactly the substrate"); summing-up "what it settled"; Synthesis historiography dispute one-sided; closing debates unnamed; dense name sequence. |
-| 36 | 42 | e/evolution/mineral-evolution | 2d-2 | Objections never stated, only cited; Rosing and Eldredge convoluted; quote-heavy; functional information unexplained; dispute with Root-Bernstein compressed to a line. |
-| 37 | 42 | k/kafka/streaming-and-ecosystem | 2d-2 | Metaphor claims unsourced ("backbone", "central nervous system"); event sourcing, windowing, joins unexplained; note-style list; adoption without evidence or limits. |
-| 38 | 42 | l/language/music-and-meaning/index | 2d-3 | Opening argues in page voice ("No side has won", "seems unmistakably"); no account reconciles thesis; entries for Schopenhauer and Nietzsche thin; page describes itself. |
-| 39 | 40 | d/darwinism/the-mechanism | 2d-1 | Page-voice verdicts ("central insight", "misleads", "historically underweighted"); biological design as settled polemic; levels-of-selection dispute ends in unnamed "contested". |
-| 40 | 40 | e/evolution/cultural-evolution | 2d-2 | Page-voice grading ("most ambitious", memetics "did not establish"); Sterelny and Birch named without argument; placement section repeats criterion; group-selection reply missing. |
-| 41 | 40 | x/xpath/index | 2d-5 | Landing with Origin, Pages, Persons headings and Persons list; "organising idea" gloss; XSLT and XPointer little explained; version list. |
-| 42 | 38 | d/domain-specific-languages/index | 2d-1 | Hub landing with Topics and Examples headings; examples list duplicates pages; intro thin, no origin or principal names; See also unexplained, no References. |
-| 43 | 38 | e/evolution/the-word | 2d-2 | Dense dating and quotation detail; clever phrasing ("word's sponsor", "sat astride"); pointers to "next page"; translations paragraph unsourced; central dispute well named. |
-| 44 | 38 | u/uri/index | 2d-5 | Landing with Origin, Pages, Persons headings and Persons list; RFC list bare; "organising idea" gloss; intro partly repeats summary. |
-| 45 | 36 | k/kafka/index | 2d-2 | Page-voice significance ("reshaped", "general substrate", "seam between systems"); Pages and Persons headings; Persons list; origin detail; quotation unsourced. |
-| 46 | 34 | l/life/index | 2d-3 | Hub landing with headings; one page plus link lists; questions instead of content; elsewhere list unexplained; no principal names in summary. |
-| 47 | 30 | g/git/ecosystem-and-adoption | 2d-2 | Superlatives and ranking ("market leader", "dominant"); implementation list; reach section vague, unsourced thesis; thin. |
-| 48 | 30 | g/git/index | 2d-2 | Pages and Persons headings on hub; Persons list repeats body; dated origin detail; otherwise plain and clear. |
-| 49 | 30 | x/xpath/the-model | 2d-5 | Note style; "conceptual heart" page voice; node-set, sequence and context node not explained; no example with result. |
-| 50 | 28 | k/kafka/distribution-and-durability | 2d-2 | Compressed; in-sync replicas, round-robin, Raft barely explained; one general reference; "a store, not merely a pipe" aphorism. |
-| 51 | 25 | g/git/refs-and-history | 2d-2 | Mostly clear; aphoristic phrases ("encodes causality, not merely time"); commands unexplained; single reference. |
-| 52 | 24 | u/uri/the-syntax | 2d-5 | Accurate and short; terse note style, no worked example, base URI and fragment barely explained. |
-| 53 | 22 | g/git/the-object-model | 2d-2 | Clear, terms glossed; small faults: packfiles, zlib unexplained, "makes integrity intrinsic", Torvalds' account without entry. |
-| 54 | 15 | d/darwinism/index | 2d-1 | Sound hub; list form right; opening paragraph thin, repeats summary, no principal names beyond Darwin. |
+| 7 | 66 | m/metaphysics/the-critical-branch | 2d-4a | Kant's claims as fact ("falls into illusion", "the cost is a permanent boundary"); "owed almost entirely to one thinker"; body cites few works; closer argues. |
+| 8 | 66 | r/rasa | 2d-3 | Ornate page-voice theses ("less a doctrine than a problem", "decisive"); Pollock's scholarly disputes absent; many claims on five references; Persons list; term-heavy. |
+| 9 | 66 | t/thermodynamics/the-laws-and-the-reduction | 2d-5 | Verdicts and unexplained technical terms (mixing, coarse-graining, singular limit); two Boltzmann-Gibbs contrasts conflated; entropy undefined; name lists; page rules on H-theorem. |
+| 10 | 64 | l/language/biology/animal-communication | 2d-3 | Study-by-study quotation chain; plain statement of ideas buried; closing sections sum up in page voice; duality explained late; excess detail and names. |
+| 11 | 64 | t/thermodynamics/the-working-subject | 2d-5 | Opens and closes on page-voice theses about the bundle; "not in dispute"; free energy and phase rule thinly explained; two references. |
+| 12 | 64 | t/translation-theory/machine-translation | 2d-5 | One dense paragraph; page's own reading of systems as Nida and Toury; closing rhetorical questions; statistical and neural methods barely explained; three references. |
+| 13 | 62 | h/hermeneutics/the-general-turn | 2d-2 | Page-made storyline and theses; two references for many names; Betti and Hirsch only named; long, ornate sentences; Dilthey read through Gadamer without his defenders. |
+| 14 | 58 | d/darwinism/after-the-synthesis | 2d-1 | Closing verdicts per section ("genuinely unresolved", "useful entry point"); epigenetics wholly unnamed "some/others"; replies missing for spandrels; long, over-detailed. |
+| 15 | 56 | p/pluralism/index | 2d-3 | Hub landing with five headings instead of list; page-made definition "what pluralism is not"; monist critics unnamed; disputes only pointed at; no References. |
+| 16 | 56 | t/translation-theory/equivalence-and-its-limits | 2d-5 | Quine's thesis stated flat and declared "the standing philosophical challenge"; Nida's critics unnamed; no translation scholar's answer to indeterminacy; sibling See also. |
+| 17 | 52 | e/evolution/progress-and-direction | 2d-2 | Heavy quotation and exchange blow-by-blow; opening repeats the-word; page theses ("arrow defined against a pole"); recurrence survey crowded, partly unsourced; Ruse and Gould compressed. |
+| 18 | 52 | t/translation-theory/the-foreign-and-the-home | 2d-5 | Venuti's critics on the binary unnamed; Benjamin's pure language hard to follow; ethics summed up in page voice; long paragraphs, sibling See also. |
+| 19 | 50 | e/evolution/time-evolution | 2d-2 | Terms unexplained for newcomers (unitary, observables, master equation, Fokker–Planck, decoherence); page thesis on "root" dispute; irreversible section unsourced; Prigogine's critics only elsewhere. |
+| 20 | 50 | l/language/music-and-meaning/formalism-and-expression | 2d-3 | No headings, dense paragraphs; verdicts ("widely judged to overreach", "most philosophical form"); critics of Cooke unnamed; Meyer over-quoted; names clustered. |
+| 21 | 50 | p/philosophy-of-history/the-critical-tradition | 2d-3 | Four dense name-by-name paragraphs, no headings; ideas not findable by name; narrativism's critics unnamed; page verdicts ("best-known", "most systematic"). |
+| 22 | 50 | t/translation-theory/target-and-purpose | 2d-5 | "The move was consequential" and "standing criticism" with no critic named, though description promises critics; Toury's norm types unexplained. |
+| 23 | 48 | p/philosophy-of-history/critiques-of-progress | 2d-3 | Page thesis groups critics as one attack; no reply from Blumenberg or other defenders; repeats opening; ideas unheaded; unexplained "now-time", historicism. |
+| 24 | 48 | p/philosophy-of-history/historical-time | 2d-3 | Dense unheaded paragraphs; closing page-voice verdict on Braudel; no critics of Koselleck, Hartog, Chakrabarty or Annales; untranslated terms. |
+| 25 | 45 | d/darwinism/common-descent | 2d-1 | Page adjudicates ("right about the kinship"); LUCA, tree dispute with unnamed "others"; plasmids, transduction, eocyte unexplained; only five references for many claims. |
+| 26 | 45 | e/evolution/cosmic-evolution | 2d-2 | Page's own sorting ("arrow reading", "sharpest crossing"); critics of Chaisson and Smolin unnamed; quotation-heavy; big history without its critics. |
+| 27 | 45 | e/evolution/the-criterion | 2d-2 | Page-voice theses ("What the criterion does not measure"); dense parameters H, C, S; "consequence that mattered"; replicator, interactor unexplained; Witt gets no reply. |
+| 28 | 44 | t/translation-theory/the-words-or-the-sense | 2d-5 | Clear order; page-voice sum-ups ("the exception matters as much as the rule"); dense, no named-idea headings; See also lists all siblings. |
+| 29 | 42 | d/darwinism/integration-with-genetics | 2d-1 | Verdicts ("real and sharp", "exactly the substrate"); summing-up "what it settled"; Synthesis historiography dispute one-sided; closing debates unnamed; dense name sequence. |
+| 30 | 42 | e/evolution/mineral-evolution | 2d-2 | Objections never stated, only cited; Rosing and Eldredge convoluted; quote-heavy; functional information unexplained; dispute with Root-Bernstein compressed to a line. |
+| 31 | 42 | k/kafka/streaming-and-ecosystem | 2d-2 | Metaphor claims unsourced ("backbone", "central nervous system"); event sourcing, windowing, joins unexplained; note-style list; adoption without evidence or limits. |
+| 32 | 42 | l/language/music-and-meaning/index | 2d-3 | Opening argues in page voice ("No side has won", "seems unmistakably"); no account reconciles thesis; entries for Schopenhauer and Nietzsche thin; page describes itself. |
+| 33 | 40 | d/darwinism/the-mechanism | 2d-1 | Page-voice verdicts ("central insight", "misleads", "historically underweighted"); biological design as settled polemic; levels-of-selection dispute ends in unnamed "contested". |
+| 34 | 40 | e/evolution/cultural-evolution | 2d-2 | Page-voice grading ("most ambitious", memetics "did not establish"); Sterelny and Birch named without argument; placement section repeats criterion; group-selection reply missing. |
+| 35 | 40 | x/xpath/index | 2d-5 | Landing with Origin, Pages, Persons headings and Persons list; "organising idea" gloss; XSLT and XPointer little explained; version list. |
+| 36 | 38 | e/evolution/the-word | 2d-2 | Dense dating and quotation detail; clever phrasing ("word's sponsor", "sat astride"); pointers to "next page"; translations paragraph unsourced; central dispute well named. |
+| 37 | 38 | u/uri/index | 2d-5 | Landing with Origin, Pages, Persons headings and Persons list; RFC list bare; "organising idea" gloss; intro partly repeats summary. |
+| 38 | 36 | k/kafka/index | 2d-2 | Page-voice significance ("reshaped", "general substrate", "seam between systems"); Pages and Persons headings; Persons list; origin detail; quotation unsourced. |
+| 39 | 34 | l/life/index | 2d-3 | Hub landing with headings; one page plus link lists; questions instead of content; elsewhere list unexplained; no principal names in summary. |
+| 40 | 30 | g/git/ecosystem-and-adoption | 2d-2 | Superlatives and ranking ("market leader", "dominant"); implementation list; reach section vague, unsourced thesis; thin. |
+| 41 | 30 | g/git/index | 2d-2 | Pages and Persons headings on hub; Persons list repeats body; dated origin detail; otherwise plain and clear. |
+| 42 | 30 | x/xpath/the-model | 2d-5 | Note style; "conceptual heart" page voice; node-set, sequence and context node not explained; no example with result. |
+| 43 | 28 | k/kafka/distribution-and-durability | 2d-2 | Compressed; in-sync replicas, round-robin, Raft barely explained; one general reference; "a store, not merely a pipe" aphorism. |
+| 44 | 25 | g/git/refs-and-history | 2d-2 | Mostly clear; aphoristic phrases ("encodes causality, not merely time"); commands unexplained; single reference. |
+| 45 | 24 | u/uri/the-syntax | 2d-5 | Accurate and short; terse note style, no worked example, base URI and fragment barely explained. |
+| 46 | 22 | g/git/the-object-model | 2d-2 | Clear, terms glossed; small faults: packfiles, zlib unexplained, "makes integrity intrinsic", Torvalds' account without entry. |
+| 47 | 15 | d/darwinism/index | 2d-1 | Sound hub; list form right; opening paragraph thin, repeats summary, no principal names beyond Darwin. |
 
 ## 3. Sonnet-written person and subject pages, by rework required
 

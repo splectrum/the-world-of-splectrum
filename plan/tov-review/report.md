@@ -312,6 +312,17 @@ What the reports agree on:
   - Post of 20 November: Descartes's "my whole physics is nothing other than geometry" is on no page below it.
   - Person pages that the new pages point at a need for: al-Fārābī, Ibn Sīnā, al-Ghazālī, Ibn Rushd, Plotinus, Epicurus, Zhu Xi, Confucius, Laozi, the Buddha. The site has none of them.
 
+## Domain-specific languages condensed (2026-12-25)
+
+- **Decision** (Jules): eight pages become three: the subject page, *Making a domain-specific language* (new) and *Notation beyond software* (unchanged). *Classification axes*, *Internal DSLs*, *External DSLs*, *Language workbenches*, *Design considerations* and *History* are last in commit 45eab6c2. No redirects.
+- **What the old pages had wrong**, among others: SQL as unable to express any computation (recursive queries since 1999) and regular expressions as unable to repeat; four conditions given to Mernik and others that are not theirs; the markup, modelling and programming division given to van Deursen and others; Fowler's words *internal* and *external* dated to his book of 2010 instead of 2005, and the contrast as his; "a language that cannot loop cannot hang".
+- **Gone, with no other home on the site**: parsing techniques, code samples, lists of tools and host languages, advice on versioning and migration, Iverson's lecture as a step in the history (it is on *Notation beyond software*).
+- **Not opened**: Codd 1970, Chamberlin and Boyce 1974, Bentley 1986, Fowler's book of 2010; Landin 1966 and Steele 1999 are left out for that reason. No source was found for who first used the name.
+- **For Jules**, on `language/types/dsl` (only link targets were changed):
+  - l. 14 announces "classification" and "design considerations" in the reference pages; the first is gone, the second is now part of *Making a domain-specific language*.
+  - l. 30: the example of requirements, state machines and test specifications in one document, composition "through the host's type system" and "through monadic structure" no longer have a page below them. The new page says only that several languages can be mixed in one document.
+  - l. 24: "hundreds of them" has no source below it.
+
 ## Lessons of batch 1 for the next batches
 
 - Keep "he held", "he argued" where the page shows the point is disputed; the year in brackets is not enough.
