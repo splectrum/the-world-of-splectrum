@@ -9,7 +9,12 @@ The subject pages rated *light* in `submissions/site-review-2026-12-24.md`, part
 - **From here on the order is by rework required, not by run** (Jules, 2026-12-25): `submissions/rework-priority-2026-12-25.md`, section 2 for the 102 pages not yet reworked, section 3 for the pages written by Sonnet. First the ten rewrites, then the substantial ones, then the person pages at the head of section 3; targeted fixes last.
 - **Batch 3** (2026-12-25, `work/s14`), done and pushed: the ten rewrites and *Emergence: the paradigm cases*: `t/thermodynamics/index`, `y/yogacara`, `e/emergence/the-types`, `the-sortings`, `the-paradigm-cases`, `u/ubuntu`, `l/life/definitions`, `m/metaphysics/the-disclosive-branch`, `the-genealogical-branch`, `s/semiotics`, `l/language/music-and-meaning/expectation-prediction-and-the-brain`. Jules: the emergence sorting pages are rewritten neutrally, prose on the types that matter in the literature instead of the table.
 - **Metaphilosophy** (2026-12-25, `work/s15`), done and pushed: the 84 pages by tradition replaced by twelve by idea; see `metaphilosophy-rework.md` and the report.
-- **Batch 4**, not started, waits for Jules's word: the first twelve of section 2 of the priority list as brought up to date, from *Ecological psychology* (73) down. 54 pages are left there, 28 of them substantial. Beside them some twenty pages outside metaphilosophy are more than 15 per cent quotation (language, evolution, category theory); most were not screened.
+- **Batch 4**, not started; proposed to Jules 2026-12-25, waits for Jules's word. Eight pages, those closest to the site's own themes: `m/metaphysics/the-critical-branch` and `the-deflationary-branch` (as the disclosive and genealogical branches were done), `e/ecological-psychology`, `e/enactivism`, `p/philosophy-of-organism`, `r/rasa`, and the landings `e/evolution/index` and `p/pluralism/index` (short opening and one list). Working folder `work/s16`.
+- **Batch 5**, after it, ten pages: `t/thermodynamics/black-holes`, `the-laws-and-the-reduction`, `the-working-subject`; `e/evolution/progress-and-direction`, `time-evolution`; `l/language/biology/animal-communication`, `l/language/music-and-meaning/formalism-and-expression`; `h/hermeneutics/the-general-turn`; `p/philosophy-of-history/the-critical-tradition`; `d/darwinism/after-the-synthesis` (review of three other Darwinism pages: `work/s13/review.md`).
+- **To decide with Jules before they are taken**: whether to condense *Domain-specific languages* (eight pages, seven on the list; proposal: two or three) and perhaps *Translation theory* (four on the list), as metaphilosophy was.
+- **After the 28 substantial pages**: 23 with targeted fixes in section 2, then the Sonnet-written person pages at the head of section 3 (Beauvoir, Latour, Humboldt, Ghiselin, Di Paolo first).
+- The faults that recur on the 28: the page argues or judges in its own voice (nearly all); critics missing or unnamed, too few sources, terms unexplained (about half each). Where sources are few, a researcher's note comes before the writing.
+- Beside the list, some twenty pages outside metaphilosophy are more than 15 per cent quotation (language, evolution, category theory); most were not screened.
 - Reviews already done for later use: three Darwinism pages, `work/s13/review.md`.
 
 ## How a batch goes
@@ -45,3 +50,12 @@ Paths under `docs/positioning/subjects/`. Working files go in a new folder `work
 - Where a dispute is told on several pages of a bundle, decide first which page holds the definition, which the argument and which the example.
 - An example of one's own next to an author's name reads as the author's. Say whose it is, or keep it apart.
 - Check that a point cited from a year is in that year's work: a preface, a later edition or another book of the same author was the commonest wrong credit.
+
+## Order of work in batches 3 and metaphilosophy, to keep
+
+1. Folder `work/sNN/` with `inbound/`; reviewer (§1) and researchers at the same time, one note per page (`research-*.md` or `notes-*.md`) with checked facts and entries ready to paste.
+2. Write; `tools/refs.py <page> <note> <old version> <person pages>`; `tools/link_authors.py`; `tools/check_refs.py`; freeze copies to `frozen/` (path without `docs/positioning/`, slashes as hyphens).
+3. Reviewer (§2) and researcher (§3), about six pages each. Do not edit while they read.
+4. Corrections by a script of exact replacements; then `tools/changed.py work/sNN` (needs `groups.txt`: `A: word word`) and the second check by the same agents.
+5. The second check finds faults that the corrections brought in, every time: mostly a "he", "it" or "his" that points at the wrong person after an insertion. Do not skip it.
+6. When pages are replaced or removed: move every link first, look at what the SPLectrum pages and posts quote and keep the backing, then `git rm`; no redirects (posting guide). Name the pages in `process/keyword-doorways.md`, `tone-of-voice/standards.md` and the priority list.
