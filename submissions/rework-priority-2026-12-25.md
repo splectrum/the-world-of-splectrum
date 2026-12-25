@@ -95,7 +95,6 @@ Score is adjusted for the strictness of each screening agent (their page lists w
 | 25 | 35 | 34 | person | d/dahl | b28 | Lost: Preface to Democratic Theory, On Political Equality, polyarchy's two dimensions named (contestation, participation), Schattschneider's upper-class accent, "decisional" method and non-decision as terms. |
 | 26 | 35 | 37 | person | o/ong | b32 | Lost "great divide" and Street's autonomous model, Goody and Watt, Plato's protest against writing, additive/aggregative terms, Interfaces of the Word, Teilhard, Kermode's objection. |
 | 27 | 34 | 38 | person | w/wright | b21 | Lost the landscape's two senses (genotype versus gene-frequency), Kimura's neutral theory, anticipation of Pearl and structural equation modelling, epistasis, the four-volume treatise. |
-| 28 | 33 | 34 | subject | a/assembly-theory/the-mineral-exchange | light | Lost: Hazen's mineral-evolution programme, the ground both camps share (history matters), geological selection as source of complexity without life; calculated-versus-measured point only one bullet. |
 | 29 | 33 | 28 | person | c/campbell | b21 | Lost: Bradie's split between evolution of mechanisms and of theories, Lewontin's generalisation, experimenting society, 1988 papers; emergence and evolution links. Ten levels only mentioned. |
 | 30 | 33 | 28 | person | d/doolittle | b23 | Lost: "Uprooting the Tree of Life" (2000), gene trees against organism trees, web/network image, ring of life, transfer mechanisms, eukaryote case; Margulis and Stebbins links. |
 | 31 | 33 | 35 | person | f/fleck | b30 | Lost signal of resistance/thought constraint, journal, handbook and popular science, comparative epistemology (Östlund), Bilikiewicz relativism dispute, Hedfors vaccine dispute, Gumplowicz; Kuhn's debt shortened. |
@@ -125,7 +124,6 @@ Score is adjusted for the strictness of each screening agent (their page lists w
 | 55 | 29 | 24 | person | m/mctaggart | b29 | Lost: Dummett's defence, Gödel's use, Mellor and Horwich, Broad's linguistic diagnosis, three Hegel books, Some Dogmas of Religion, determining correspondence; contradiction told very briefly. |
 | 56 | 29 | 33 | person | s/simpson | b25 | Lost preadaptation, stasis as default versus bradytely, the compatibility-not-derivation thesis, living-fossil examples, The Meaning of Evolution, Principles of Animal Taxonomy. |
 | 57 | 29 | 31 | person | z/zhuangzi | b22 | Lost knowing-in-the-doing point of the skill stories, nourishing life, goblet words, Mohist/Confucian targets, Huizi's tomb, tortoise, Guo Xiang, Graham, reception in Chan. |
-| 58 | 28 | 27 | subject | a/assembly-theory/development | light | Roles of Marshall, Sharma, Czégel, Mathis, Lachmann and the Santa Fe/ASU groups gone; Cronin's and Walker's backgrounds thin; dated entries in clipped present tense. |
 | 59 | 28 | 32 | person | o/oparin | b27 | Lost genetics-first objection (metabolism must evolve), Muller and Morgan as targets, Engels, whether 1924 was Marxist (Graham), primordial soup by name; stray "; Other answers". |
 | 60 | 28 | 32 | person | s/schleiermacher | b22 | Lost liberal Protestant theology and "founder of modern theology", Heidegger's turn, reply to Gadamer from the grammatical side, Schlegel, Monologen and individuality, Humboldt, Kimmerle's edition. |
 | 61 | 27 | 31 | person | d/democritus | b26 | Lost primary/secondary qualities (Locke), atomism as early materialism and pluralism (link gone, though the pluralism page uses him), Mourelatos, DK68 fragment numbers and Taylor edition. |
@@ -194,7 +192,6 @@ Score is adjusted for the strictness of each screening agent (their page lists w
 | 124 | 18 | 17 | subject | s/structuralism | main | Last two sections (Tesnière; distributional methods) not reworked: long quotation-heavy paragraphs; Saussure's chess and Hjelmslev thin; no introduction. |
 | 125 | 18 | 17 | subject | t/translation-theory/index | main | Entries became lists of names; Jakobson's worker example, Pym's argument, Ricoeur's missing third language and four references gone from the landing (told on subpages). |
 | 126 | 18 | 22 | person | w/watson | b25 | Lost functionalist background (Dewey, Angell, James), Pavlov's physiology set aside, the 1914 and 1919 books, dominance until the cognitive revolution, Albert's identity dispute. |
-| 127 | 17 | 16 | subject | a/assembly-theory/the-algorithmic-information-theory-debate | light | Zenil's 2018 study of 15,000 compounds and the context-free-grammar equivalence dropped; charge of unattributed borrowing gone; objection section short beside replies. |
 | 128 | 17 | 18 | subject | c/complex-adaptive-systems/index | light | Lost from the body: what distinguishes the tradition (heterogeneous agents, local interaction, no central control); links to assembly theory, autopoiesis, Darwinism. Roots are under formation. |
 | 129 | 17 | 12 | person | d/de-broglie | b26 | Lost: formula λ = h/p, Einstein's "corner of the great veil" and his backing, Planck link, Bohm's answer to Pauli. |
 | 130 | 17 | 16 | subject | e/entropy/index | main | Ageing as information loss (Sinclair; Timmons and Brenner) dropped, nowhere else; Jaynes's die and the information-gain examples gone; ecology and economics entries terse. |
@@ -213,7 +210,6 @@ Score is adjusted for the strictness of each screening agent (their page lists w
 | 143 | 15 | 10 | person | m/mumford | b31 | Lost: swollen metropolis, highways and renewal detail, Regional Planning Association. Biotechnics and better criticism added. |
 | 144 | 15 | 14 | person | p/panini | b31 | Lost: Tripādī ordering, "no subject category", Faddegon/Cardona, Scharf's review, Vasu's vṛddhi example, commentators' reliability. Core devices all present. |
 | 145 | 15 | 10 | person | w/white-l | b28 | Lost: E × T formula, "neo-evolutionism" by name, The Evolution of Culture (1959), Marxism, Ostwald as source of culturology. |
-| 146 | 14 | 13 | subject | a/assembly-theory/time-as-object | light | Links to the information-theory and mineral disputes, which contest these identifications, dropped; memory, causation and selection equated without explanation. |
 | 147 | 14 | 18 | person | b/buber | b26 | Lost Eclipse of God, The Knowledge of Man, education as encounter and the term "basic words"; otherwise fuller than before. |
 | 148 | 14 | 18 | person | r/reichenbach | b22 | Lost The Theory of Relativity and A Priori Knowledge and the argument against Kant, Boltzmann link, causal inference/Bayesian networks; otherwise fuller. |
 | 149 | 14 | 15 | subject | s/symbolic-forms | main | No opening paragraph above the rule. Einstein analogy lost; Putnam's Big Dipper point left to Goodman's page, without link; Davos and myth compressed, terms dense. |
@@ -228,14 +224,12 @@ Score is adjusted for the strictness of each screening agent (their page lists w
 | 158 | 13 | 12 | subject | n/nativism | main | Churchland on innate concepts and the Fitch–Jackendoff replies dropped (exchange on Fitch's page); some paragraphs pack many positions. |
 | 159 | 13 | 12 | person | s/smolin | b20 | Lost: spin networks, Three Roads to Quantum Gravity, Newtonian origin of timeless laws, design as rival explanation. Criticism much improved. |
 | 160 | 13 | 8 | person | t/turchin | b27 | Lost: Ages of Discord named, chariots and cavalry detail, population-ecology background (Complex Population Dynamics). Criticism improved. |
-| 161 | 12 | 13 | subject | a/assembly-theory/the-biosignature-claim | light | Measurement and record kept; minor cuts: taxol, E. coli, point that infrared/NMR extend the base. Fine. |
 | 162 | 12 | 14 | person | b/barthes | b29 | Richer than before; only the early/late turn (doubting any vantage outside ideology) and the "birth of the reader" line are lost; some entries very short. |
 | 163 | 12 | 11 | subject | c/complex-adaptive-systems/contested-receptions | main | Schelling's segregation as counter-example in the prediction dispute lost; Kauffman's link gone. Otherwise complete. |
 | 164 | 12 | 13 | subject | g/german-idealism | main | Content kept, terms added. One-line introduction repeats the summary; Pippin/Stern dispute compressed. Fine. |
 | 165 | 12 | 14 | person | k/kleppmann | b27 | Lost list of the book's concerns (replication, partitioning, transactions, consistency), Ink & Switch, Isabelle/HOL; otherwise improved. |
 | 166 | 12 | 11 | subject | m/metaphysics/where-the-stances-combine | main | Boisvert's defence of Dewey reduced to "others defend the project"; James's many stuffs and the Hutto–Myin point on language dropped. |
 | 167 | 12 | 13 | subject | m/mutualism/biology | main | All mechanisms kept with usual names; terse, vampire-bat and acacia examples shortened. Fine. |
-| 168 | 11 | 12 | subject | a/assembly-theory/extensions | main | Only the garage image and detail of the adjacent-possible equation cut (told on Kauffman's page). Fine. |
 | 169 | 11 | 12 | subject | b/basal-cognition | light | Cases and dispute kept; lost AI adjacency (xenobots designed by evolutionary algorithms, diverse intelligence) and "memory" caveat. Fine. |
 | 170 | 11 | 12 | subject | c/complex-adaptive-systems/core-concepts | light | Fuller and better ascribed than before; heterogeneity and the selection/self-organisation tension thinner. Fine. |
 | 171 | 11 | 10 | subject | d/developmental-psychology | main | Fine; stages, conservation, secure base added. De Vries's cat experiment and MacCorquodale detail trimmed; some very compressed sentences. |
@@ -259,8 +253,6 @@ Score is adjusted for the strictness of each screening agent (their page lists w
 | 189 | 10 | 9 | subject | t/thermodynamics/away-from-equilibrium | main | Fine; theorems named, Landauer and thermodynamic length added. Wording of Prigogine's town example and time claim moved off. |
 | 190 | 10 | 11 | subject | u/uri/identity-and-significance | main | All disputes kept with usual names (httpRange-14, link rot, REST). Fine. |
 | 191 | 10 | 14 | person | v/von-baer | b25 | Lost the "type" reading displaced by Darwin's, evo-devo's explanation by shared gene networks; otherwise fuller. |
-| 192 | 9 | 10 | subject | a/assembly-theory/other-reception | main | Reception complete; only the "disassembly theory" quip and Moriarty's sentence reduced to a pointer. |
-| 193 | 9 | 8 | subject | a/assembly-theory/the-conceptual-move | light | Fuller than before; only Walker's "in the path" quotation moved to a sibling. Nothing needed. |
 | 194 | 9 | 13 | person | b/baumgarten | b28 | Fine. Only intensive clarity as the counterpart, the ten objections and Kant's autonomous aesthetics as successor are thinner. |
 | 195 | 9 | 10 | subject | c/cognition/neuroscience/process-models | main | Richer than before; lost only Little and Sommer's dark-room reply. Dense in terms. |
 | 196 | 9 | 8 | subject | d/darwinism/social-darwinism | main | Fine; name first, terms added. Hutchison's objection to Galton, Indiana 1907 and Wallace's socialism dropped, minor. |

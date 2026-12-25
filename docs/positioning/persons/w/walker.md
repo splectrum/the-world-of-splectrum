@@ -50,9 +50,9 @@ summary: 'Sara Imari Walker is an American theoretical physicist and astrobiolog
 
 ## Criticism
 
-**The threshold.** [Robert Hazen](/positioning/persons/h/hazen/) and others ([2024](#hazen-2024)) calculated high assembly indices for minerals that form without life. Walker and her colleagues reply that their threshold holds for molecules whose index has been measured, and that the units of a crystal are not such molecules ([2024b](#walker-2024b)). Hazen's group kept to its objection, as told under [the mineral exchange](/positioning/subjects/a/assembly-theory/the-mineral-exchange/).
+**The threshold.** [Robert Hazen](/positioning/persons/h/hazen/) and others ([2024](#hazen-2024)) calculated high assembly indices for minerals that form without life. Walker and her colleagues reply that their threshold holds for molecules whose index has been measured, and that the units of a crystal are not such molecules ([2024b](#walker-2024b)). Hazen's group kept to its objection, as told under [a sign of life?](/positioning/subjects/a/assembly-theory/a-sign-of-life/)
 
-**Is the measure new?** [Hector Zenil](/positioning/persons/z/zenil/) and others ([2024](#abrahao-2024)) hold that the assembly index is a known measure of how far a description can be compressed. Walker and her co-authors reply that it gives different results from such measures ([Kempes and others](#kempes-2025), 2025). The dispute goes on, as told under [the debate on algorithmic information](/positioning/subjects/a/assembly-theory/the-algorithmic-information-theory-debate/).
+**Is the measure new?** [Hector Zenil](/positioning/persons/z/zenil/) and others ([2024](#abrahao-2024)) hold that the assembly index is a known measure of how far a description can be compressed. Walker and her co-authors reply that it gives different results from such measures ([Kempes and others](#kempes-2025), 2025). The dispute goes on, as told under [is it new?](/positioning/subjects/a/assembly-theory/is-it-new/)
 
 **Selection.** For the biologist [Johannes Jaeger](#jaeger-2024) (2024) the theory can show that some things have been made more often than others, but not why. That need not have been natural selection.
 

@@ -323,6 +323,11 @@ What the reports agree on:
   - l. 30: the example of requirements, state machines and test specifications in one document, composition "through the host's type system" and "through monadic structure" no longer have a page below them. The new page says only that several languages can be mixed in one document.
   - l. 24: "hundreds of them" has no source below it.
 
+## Assembly theory (2026-12-25)
+
+- **Nine pages regrouped to four** (`work/s20`), as agreed: the landing, *The theory*, *A sign of life?*, *Is it new?*. The text is that of the pages checked in batch 2, regrouped and without the repeats; the eight old pages were removed after their links had moved.
+- **Left out as detail**: Einstein's words of 1955 on past and future, the estimate that chance alone reaches an index of about 71, the Glasgow press quotation, and the journal step of 2022.
+
 ## Translation theory (2026-12-25)
 
 - **Seven pages regrouped to five** (`work/s19`), as agreed: the landing, *The foreign and the home*, *Equivalence and purpose*, *The original and the untranslatable*, *Machine translation*. Removed after their links had moved: *The words or the sense*, *Target and purpose*, *Equivalence and its limits*.
