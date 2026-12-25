@@ -323,6 +323,14 @@ What the reports agree on:
   - l. 30: the example of requirements, state machines and test specifications in one document, composition "through the host's type system" and "through monadic structure" no longer have a page below them. The new page says only that several languages can be mixed in one document.
   - l. 24: "hundreds of them" has no source below it.
 
+## Translation theory (2026-12-25)
+
+- **Seven pages regrouped to five** (`work/s19`), as agreed: the landing, *The foreign and the home*, *Equivalence and purpose*, *The original and the untranslatable*, *Machine translation*. Removed after their links had moved: *The words or the sense*, *Target and purpose*, *Equivalence and its limits*.
+- **What the old pages had wrong**, among others: the five kinds of untranslated words as laid down by Xuanzang (known from a glossary of 1143, and in none of Xuanzang's own works); established literatures as translating to fill gaps (Even-Zohar says it of weak ones); "no fact of the matter" as from *Word and Object* (it is quoted from Quine's reply to Chomsky, 1968); the ALPAC report as cutting the funding (it advised); critics of Nida and of skopos theory without names.
+- **Corrected elsewhere**: Goethe's third kind of translation; Davidson's Celsius and Fahrenheit has its source; Quine's answer to Chomsky; Derrida on the original in debt; Ricoeur, "dwell"; the first printing of Chomsky's objection. Links moved on Benjamin, Jakobson, Quine and two pages on the philosophy of language.
+- **Not opened**, known through later papers, reviews or abstracts: Berman 1984 and 1985, Venuti 1995 and 2019, Spivak 1992, Lefevere 1992, Niranjana 1992, Tymoczko 2000, Cronin 1998, Nida and Taber 1969, de Waard and Nida 1986, Meschonnic 1973, Vermeer 1978, Chamberlain 1988, Katz 1978, Hofstadter 2018, Foran 2015.
+- **For Jules**: if you can open them, Derrida's French text (https://journals.openedition.org/ebisu/11140) and Hofstadter's essay (https://www.theatlantic.com/technology/archive/2018/01/the-shallowness-of-google-translate/551570/) would let the pages quote them directly. Nida, Toury and Venuti have no person page: a joint call.
+
 ## Thermodynamics (2026-12-25)
 
 - **Four pages rewritten in place** (`work/s18`): *The laws and the reduction*, *Black holes*, *The working subject*, *The quantum regime*. The dispute between Boltzmann's and Gibbs's entropy now stands on *What entropy is* only. Titles in the bundle are in sentence case.

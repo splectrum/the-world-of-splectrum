@@ -90,7 +90,7 @@ summary: 'Noam Chomsky is the American linguist who changed the subject of lingu
 - <span id="chomsky-1965"></span>**Chomsky, Noam** (1965). *Aspects of the Theory of Syntax*. Cambridge, MA: MIT Press.
 - <span id="chomsky-1966"></span>**Chomsky, Noam** (1966). *Cartesian Linguistics: A Chapter in the History of Rationalist Thought*. New York: Harper & Row.
 - <span id="chomsky-1967"></span>**Chomsky, Noam** (1967). The responsibility of intellectuals. *The New York Review of Books*, 23 February 1967.
-- <span id="chomsky-1969"></span>**Chomsky, Noam** (1969). [Quine's empirical assumptions](https://doi.org/10.1007/978-94-010-1709-1_5). In Donald Davidson and Jaakko Hintikka (eds), *Words and Objections*, 53–68.
+- <span id="chomsky-1969"></span>**Chomsky, Noam** (1969). [Quine's empirical assumptions](https://doi.org/10.1007/978-94-010-1709-1_5). In Donald Davidson and Jaakko Hintikka (eds), *Words and Objections*, 53–68. First in [*Synthese* 19](https://doi.org/10.1007/bf00568049) (1968): 53–68.
 - <span id="chomsky-1972"></span>**Chomsky, Noam** (1972). *Language and Mind*, enlarged edition. New York: Harcourt.
 - <span id="chomsky-1975"></span>**Chomsky, Noam** (1975). *Reflections on Language*. New York: Pantheon.
 - <span id="chomsky-1981"></span>**Chomsky, Noam** (1981). [*Lectures on Government and Binding*](https://doi.org/10.1515/9783110884166). Dordrecht: Foris (linked: the seventh edition, 1993).

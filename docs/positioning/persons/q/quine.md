@@ -46,7 +46,7 @@ summary: 'Willard Van Orman Quine was the American philosopher for whom philosop
 
 ## Language and translation
 
-**The indeterminacy of translation.** Different translations of a language can fit all that its speakers do and still disagree with one another, Quine argued in [*Word and Object*](#quine-1960) (1960). Nothing decides between them, and so there is for him no fact about which is the right one. This does not mean that translation fails: its measure is that conversation goes smoothly. More is told under [how words mean](/positioning/subjects/l/language/philosophy-of-language/how-words-mean/) and [equivalence and its limits](/positioning/subjects/t/translation-theory/equivalence-and-its-limits/).
+**The indeterminacy of translation.** Different translations of a language can fit all that its speakers do and still disagree with one another, Quine argued in [*Word and Object*](#quine-1960) (1960). Nothing decides between them, and so there is for him no fact about which is the right one. This does not mean that translation fails: its measure is that conversation goes smoothly. More is told under [how words mean](/positioning/subjects/l/language/philosophy-of-language/how-words-mean/) and [the original and the untranslatable](/positioning/subjects/t/translation-theory/the-original-and-the-untranslatable/).
 
 **Ontological relativity**, also called the *inscrutability of reference*, means that what a word refers to can be asked only against the background of a language that one takes for granted ([1968](#quine-1968)). Somebody says *gavagai* when a rabbit runs past. The word may mean *rabbit* or *undetached rabbit part*, and nothing that he does will tell which. For Quine this holds for our own language too. Of this he thought that he had a proof. The indeterminacy of translation, which is about whole sentences, he later called a conjecture ([Peter Hylton and Gary Kemp](#hylton-2023)).
 
@@ -71,18 +71,19 @@ summary: 'Willard Van Orman Quine was the American philosopher for whom philosop
 **How we think is not how we should think.** Quine sets aside the question of whether our beliefs are justified, objected [Jaegwon Kim](#kim-1988) (1988) and [Hilary Putnam](#putnam-1982) (1982).
 
 **Speakers know what they mean.** That a translation can be right or wrong we know from our own case, objected [John Searle](#searle-1987) (1987). 
-**Every theory goes beyond its evidence**, not only a theory of meaning, objected [Noam Chomsky](#chomsky-1969) (1969). He also found Quine's picture of how a language is learnt too thin.
+**Every theory goes beyond its evidence**, not only a theory of meaning, objected [Noam Chomsky](#chomsky-1969) (1969). He also found Quine's picture of how a language is learnt too thin. Quine answered that the choice between translations would stay open even if all the facts of nature were settled ([Ali Hossein Khani](#hossein-khani)).
 
 ---
 
 ## References
 
-- <span id="ariew-2026"></span>**Ariew, Roger** (2026). [Pierre Duhem](https://plato.stanford.edu/entries/duhem/). *Stanford Encyclopedia of Philosophy* (first published 13 July 2007; substantive revision 13 February 2026).
-- <span id="chomsky-1969"></span>**[Chomsky, Noam](/positioning/persons/c/chomsky/)** (1969). [Quine's empirical assumptions](https://doi.org/10.1007/978-94-010-1709-1_5). In Donald Davidson and Jaakko Hintikka (eds), *Words and Objections*, 53–68.
+- <span id="ariew-2026"></span>**[Ariew, Roger](https://en.wikipedia.org/wiki/Roger_Ariew)** (2026). [Pierre Duhem](https://plato.stanford.edu/entries/duhem/). *Stanford Encyclopedia of Philosophy* (first published 13 July 2007; substantive revision 13 February 2026).
+- <span id="chomsky-1969"></span>**[Chomsky, Noam](/positioning/persons/c/chomsky/)** (1969). [Quine's empirical assumptions](https://doi.org/10.1007/978-94-010-1709-1_5). In Donald Davidson and Jaakko Hintikka (eds), *Words and Objections*, 53–68. First in [*Synthese* 19](https://doi.org/10.1007/bf00568049) (1968): 53–68.
 - <span id="colyvan-2023"></span>**[Colyvan, Mark](https://en.wikipedia.org/wiki/Mark_Colyvan)** (2023). [Indispensability arguments in the philosophy of mathematics](https://plato.stanford.edu/entries/mathphil-indis/). *Stanford Encyclopedia of Philosophy* (first published 21 December 1998; substantive revision 6 March 2023).
 - <span id="duhem-1906"></span>**[Duhem, Pierre](https://en.wikipedia.org/wiki/Pierre_Duhem)** (1906). [*La Théorie physique: son objet et sa structure*](https://archive.org/details/lathoriephysiq00duhe). Paris: Chevalier et Rivière.
 - <span id="goodman-1947"></span>**[Goodman, Nelson](/positioning/persons/g/goodman/)** and W. V. Quine (1947). [Steps toward a constructive nominalism](https://doi.org/10.2307/2266485). *The Journal of Symbolic Logic* 12(4): 105–122.
 - <span id="grice-1956"></span>**[Grice, H. P.](/positioning/persons/g/grice/)** and [P. F. Strawson](https://en.wikipedia.org/wiki/P._F._Strawson) (1956). [In defense of a dogma](https://doi.org/10.2307/2182828). *The Philosophical Review* 65(2): 141–158.
+- <span id="hossein-khani"></span>**Hossein Khani, Ali**. [The indeterminacy of translation and radical interpretation](https://iep.utm.edu/indeterm/). *Internet Encyclopedia of Philosophy*.
 - <span id="hylton-2023"></span>**Hylton, Peter** and Gary Kemp (2023). [Willard Van Orman Quine](https://plato.stanford.edu/entries/quine/). *Stanford Encyclopedia of Philosophy* (first published 9 April 2010; substantive revision 6 July 2023).
 - <span id="kim-1988"></span>**[Kim, Jaegwon](/positioning/persons/k/kim/)** (1988). [What is "naturalized epistemology"?](https://doi.org/10.2307/2214082) *Philosophical Perspectives* 2: 381–405.
 - <span id="legg-2024"></span>**Legg, Catherine** and Christopher Hookway (2024). [Pragmatism](https://plato.stanford.edu/entries/pragmatism/). *Stanford Encyclopedia of Philosophy* (first published 16 August 2008; substantive revision 30 September 2024).

@@ -19,7 +19,7 @@ Philosophy of language asks how words mean: what an expression means and what ma
 
 **Pragmatics.** What speakers convey beyond what their words say, and how context fills it in: Grice's speaker meaning and Cooperative Principle are on [How words mean](/positioning/subjects/l/language/philosophy-of-language/how-words-mean/); implicature and relevance theory are told under semantics and pragmatics on [linguistics](/positioning/subjects/l/language/linguistics/) and under [Sperber](/positioning/persons/s/sperber/).
 
-**Translation and interpretation.** Whether meaning is determinate enough to survive the move between languages: Quine's indeterminacy and Davidson's radical interpretation are on [How words mean](/positioning/subjects/l/language/philosophy-of-language/how-words-mean/); the question as translators meet it is told under [translation theory](/positioning/subjects/t/translation-theory/equivalence-and-its-limits/).
+**Translation and interpretation.** Whether meaning is determinate enough to survive the move between languages: Quine's indeterminacy and Davidson's radical interpretation are on [How words mean](/positioning/subjects/l/language/philosophy-of-language/how-words-mean/); the question as translators meet it is told under [translation theory](/positioning/subjects/t/translation-theory/the-original-and-the-untranslatable/).
 
 **Convention and signalling.** How meaning can arise from coordination between a sender and a receiver, from the theory of convention to signalling games, told under [Signals and codes](/positioning/subjects/l/language/information/signals-and-codes/).
 

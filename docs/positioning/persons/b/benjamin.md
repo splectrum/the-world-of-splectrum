@@ -24,7 +24,7 @@ summary: 'Walter Benjamin was the German critic and philosopher who asked what p
 
 **Pure language** is what all languages mean together and none of them can say alone ([1923](#benjamin-1923)). The German *Brot* and the French *pain* mean the same thing in different ways. As words they exclude each other, but the whole languages complete each other. All languages grow towards pure language, Benjamin held, "until the messianic end of their history". It would be a "creative word" that no longer has to tell anybody anything.
 
-**The broken vessel.** A translation should fit the original as one shard of a vessel fits another, Benjamin held ([1923](#benjamin-1923)). It should not try to resemble the sense of the original, but take on its way of meaning. He therefore preferred translations that are as literal as possible. His ideal was the Bible with the translation written between the lines. More is told under [the foreign and the home](/positioning/subjects/t/translation-theory/the-foreign-and-the-home/).
+**The broken vessel.** A translation should fit the original as one shard of a vessel fits another, Benjamin held ([1923](#benjamin-1923)). It should not try to resemble the sense of the original, but take on its way of meaning. He therefore preferred translations that are as literal as possible. His ideal was the Bible with the translation written between the lines. More is told under [the original and the untranslatable](/positioning/subjects/t/translation-theory/the-original-and-the-untranslatable/).
 
 ---
 

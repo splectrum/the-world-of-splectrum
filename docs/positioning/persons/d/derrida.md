@@ -50,7 +50,7 @@ summary: 'Jacques Derrida was the French philosopher of *deconstruction*, a way 
 
 **Metaphor.** Philosophy would like to define metaphor from outside, but it does so with words that are themselves metaphors ([1971](#derrida-1971); [Driscoll](#driscoll-2020)). [Paul Ricoeur](/positioning/persons/r/ricoeur/) answered him.
 
-**Translation.** Translation is always necessary and never completed. Derrida reads this, with [Walter Benjamin](/positioning/persons/b/benjamin/), in the name *Babel*, a proper name that has to be translated and cannot be ([1985](#derrida-1985); [Putt](#putt-2015)).
+**Translation.** Translation is always necessary and never completed. Derrida reads this, with [Walter Benjamin](/positioning/persons/b/benjamin/), in the name *Babel*, a proper name that has to be translated and cannot be ([1985](#derrida-1985); [Putt](#putt-2015)). The original itself is for him in debt: it calls for translation, and lives on only by changing ([Rafael Silva](#silva-2016), 2016). More is told under [the original and the untranslatable](/positioning/subjects/t/translation-theory/the-original-and-the-untranslatable/).
 
 ---
 
@@ -111,5 +111,6 @@ summary: 'Jacques Derrida was the French philosopher of *deconstruction*, a way 
 - <span id="reynolds-iep"></span>**Reynolds, Jack** (n.d.). [Jacques Derrida](https://iep.utm.edu/jacques-derrida/). *Internet Encyclopedia of Philosophy*.
 - <span id="searle-1977"></span>**[Searle, John R.](/positioning/persons/s/searle/)** (1977). Reiterating the differences: a reply to Derrida. *Glyph* 1.
 - <span id="searle-1983b"></span>**[Searle, John R.](/positioning/persons/s/searle/)** (1983). [The word turned upside down](https://www.nybooks.com/articles/1983/10/27/the-word-turned-upside-down/). *The New York Review of Books*, 27 October 1983.
+- <span id="silva-2016"></span>**Silva, Rafael Guimarães Tavares** (2016). [Tornos de Babel: Benjamin e Derrida](https://doi.org/10.17851/1982-3053.10.19.147-161). *Arquivo Maaravi* 10(19): 147–161.
 - <span id="zhang-2019"></span>**Zhang, Yijing** (2019). [Is logos a proper noun? Or, is Aristotelian logic translatable into Chinese?](https://www.radicalphilosophy.com/article/is-logos-a-proper-noun), tr. Sophie Eager. *Radical Philosophy* 204: 23–32.
 - <span id="zheng-2021"></span>**Zheng Jiadong** 郑家栋 (2021). [《"中国哲学"的牟宗三时代》导论](https://www.rujiazg.com/article/26813) (introduction to *The Mou Zongsan Era of "Chinese Philosophy"*). *Zhongguo wenzhe yanjiu tongxun* 中国文哲研究通讯 31(2), Taipei, June 2021; online at Rujia wang, 2023.

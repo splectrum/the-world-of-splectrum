@@ -58,7 +58,7 @@ summary: 'Paul Ricoeur was the French philosopher of *hermeneutics*, the theory 
 
 ## Translation
 
-**Linguistic hospitality** is Ricoeur's name for what translation gives us: we live for a while in the other's language, and receive the foreign word in our own. A perfect translation would need a third language above the two, by which it could be tested, and there is none. What a translation can reach is an *equivalence without identity*. To give up the dream of the perfect one is a kind of mourning ([*On Translation*](#ricoeur-2004), 2004; [Foran](#foran-2015)). The discussion is told under [the original and the untranslatable](/positioning/subjects/t/translation-theory/the-original-and-the-untranslatable/).
+**Linguistic hospitality** is Ricoeur's name for what translation gives us: we dwell in the other's language, and receive the foreign word in our own. A perfect translation would need a third language above the two, by which it could be tested, and there is none. What a translation can reach is an *equivalence without identity*. To give up the dream of the perfect one is a kind of mourning ([*On Translation*](#ricoeur-2004), 2004; [Foran](#foran-2015)). The discussion is told under [the original and the untranslatable](/positioning/subjects/t/translation-theory/the-original-and-the-untranslatable/).
 
 ---
 
