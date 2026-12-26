@@ -31,7 +31,7 @@ The first round (Whitehead) was the pilot. Since 2026-12-15 (Jules's decision), 
 
 - **Quote with context.** The research note gives each quotation with the sentences around it in the source, not only its words. A passage can be verbatim and still misplaced: the pilot's "It is an example of…" referred, in the source, to a different error than the page made it define.
 - **Check the Wikipedia links.** Research checks every external link on the page, Key works included; three of five were broken in the pilot. A work without an article stays plain text.
-- **A lead rebuild is shown first.** (The lead is the summary in the page's front matter, `process/page-structure.md`. In the tone-of-voice rework, `plan/tov-review/`, Jules sees the summaries per batch.) A rebuilt lead goes to Jules written out before it goes on the page, together with the body backing it needs.
+- **A lead rebuild is shown first.** (The lead is the summary in the page's front matter, `process/page-structure.md`. In the tone-of-voice rework of December 2026 Jules sees the summaries per batch.) A rebuilt lead goes to Jules written out before it goes on the page, together with the body backing it needs.
 
 ## Learned from the later rounds (Stengers, Merleau-Ponty, James, 2026-12-04/05)
 

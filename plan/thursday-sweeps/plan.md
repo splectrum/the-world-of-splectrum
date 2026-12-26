@@ -1,9 +1,6 @@
-# New person pages (Thursday 2026-12-24 and after)
+# New person pages
 
-What is left of the plan for the big sweeps. The full-site review and the rebuild rounds are done; what the review still holds open is in `submissions/site-review-2026-12-24.md`, the housekeeping in `plan/person-housekeeping/background-plan.md`.
-
-- **Deploy** on 2026-12-24 with *Uncovering the Unwalked Path*, on Jules's word. Not from `main` as it stands: the pages rebuilt on 2026-12-23 wait for their rework (`plan/tov-review/plan.md`).
-- **Next:** the remaining person candidates. No scheduled jobs: Jules opens the session.
+The remaining person candidates and the brief for a page. No scheduled jobs: Jules opens the session.
 
 ## The pages
 

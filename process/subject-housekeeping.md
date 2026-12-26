@@ -46,7 +46,7 @@ As for persons: research note, edit from the note, cold review, report to Jules,
 4. **Edit the persons,** about 20 pages at a time. Every proposal in the note is marked taken or dropped, with the reason.
 5. **Cold review** of each piece, and one last read across all pages of the subject: do they now tell one story? The review opens every quotation again, its place included.
 
-Flags already known stand at the end of `plan/person-housekeeping/queue.md` and in `scheduled-tasks.md` (ripple for the subject rounds). A round takes its flags and removes them when done.
+What is left to do on the pages stands in `plan/housekeeping/`; open checks of quotations and sources in `plan/person-housekeeping/queue.md`. A round takes its flags and removes them when done.
 
 ## Order and reach (Jules, 2026-12-16)
 
