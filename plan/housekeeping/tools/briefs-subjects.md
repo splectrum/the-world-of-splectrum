@@ -11,7 +11,8 @@ Read the rules and the model passages first. For each page: verdict (keep, light
 - Is a disputed claim ascribed in every sentence that states it, and in the summary and description?
 - Too much: quotations, datings, exchanges of replies, lists of names with nothing said. Too little: ideas, terms, names or conflicts the old version had and the page lost, or that the subject cannot do without.
 - Inbound: read the inbound file and report what a linking page relies on that the page lacks or says differently.
-- Front matter: summary (two or three plain sentences, with the names a reader would search for), title and heading against what the page does.
+- Does the opening work with or without the description: does it name and introduce the subject by itself, without leaning on the line above or repeating it?
+- Front matter: summary (one or two full sentences that only say what the subject is, at most 50 words; no names, dates, disputes or terms; nothing the page does not deal with), title and heading against what the page does.
 
 ## 2. Review of the reworked page (reviewer)
 

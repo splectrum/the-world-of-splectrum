@@ -30,7 +30,7 @@ Reviewer report of 2026-12-25 on three pages under `docs/positioning/subjects/d/
 **See also.** "Complex Adaptive Systems · Mutualism · Philosophy of Science · Wallace · Spencer". CAS and Philosophy of Science are neighbours by affinity; Wallace belongs in the body. Keep at most Mutualism (Kropotkin, on social Darwinism) and add Evolution if the body does not link it.
 
 **Front matter**
-- Summary: add Wallace and "the Modern Synthesis" (names a reader searches); otherwise sound.
+- Summary: replaced by a short description on 2026-12-26 (no names in it, by rule). Wallace and "the Modern Synthesis" go into the opening paragraph, which was also mended that day.
 - Description: "Darwinism as a subject: …, and its traditions" talks about the page. Sketch: "Darwinism: Darwin's and Wallace's theory of natural selection and common descent, its synthesis with genetics, and the disputes over it since."
 
 **Entries.** "common misunderstandings of its operation" changes with the mechanism page.
