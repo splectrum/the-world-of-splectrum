@@ -1,11 +1,11 @@
 ---
 layout: default
-lastmod: 2026-12-25
+lastmod: 2026-12-26
 title: "Yogācāra"
 description: "Yogācāra, the Buddhist school of Asaṅga and Vasubandhu: representation-only, the storehouse consciousness, the three natures, critics and modern readings."
 index_name: "Yogācāra"
 field: "Buddhist philosophy"
-summary: "Yogācāra is the school of Indian Mahāyāna Buddhism set out by Asaṅga and Vasubandhu in the fourth and fifth centuries. It teaches that what we take for outer things is *representation-only* (*vijñapti-mātra*), and that past acts leave seeds in a *storehouse consciousness*, from which later experience grows. Whether it denies that there is anything outside the mind, or only that we can know it, is disputed."
+summary: "Yogācāra is the school of Indian Buddhism that teaches that we never meet a thing apart from how it appears to the mind."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Yogācāra
@@ -14,7 +14,7 @@ summary: "Yogācāra is the school of Indian Mahāyāna Buddhism set out by Asa�
 
 {% include subject-summary.html %}
 
-The name means the practice of *yoga*, that is of meditation. The school was also called *Vijñānavāda*, the teaching of consciousness, and *Cittamātra*, "mind only". With [Madhyamaka](/positioning/subjects/m/madhyamaka/) it was one of the two great schools of Mahāyāna philosophy.
+The name *Yogācāra* means the practice of *yoga*, that is of meditation. The school was also called *Vijñānavāda*, the teaching of consciousness, and *Cittamātra*, "mind only". With [Madhyamaka](/positioning/subjects/m/madhyamaka/) it was one of the two great schools of Mahāyāna philosophy. All we ever meet, it teaches, is *representation-only*; whether it thereby denies that there is anything outside the mind is disputed.
 
 ---
 

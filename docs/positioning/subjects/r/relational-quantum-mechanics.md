@@ -1,11 +1,11 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-26
 title: "Relational quantum mechanics"
 description: "Rovelli's relational quantum mechanics: relative facts, Wigner's friend, stable facts, entanglement, the main objections and the replies."
 index_name: "Relational quantum mechanics"
 field: "theoretical physics"
-summary: "Relational quantum mechanics is Rovelli's interpretation of quantum mechanics, in which the quantum state of a system is relative to another physical system: properties are established through interaction, not possessed independently, and there is no observer-independent state. Why different observers still see the same world, and whether the view is consistent, is what its critics and defenders discuss."
+summary: "Relational quantum mechanics is an interpretation of quantum mechanics in which a physical system has its properties only relative to another system, with which it interacts."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Relational quantum mechanics
@@ -13,6 +13,8 @@ summary: "Relational quantum mechanics is Rovelli's interpretation of quantum me
 # Relational quantum mechanics
 
 {% include subject-summary.html %}
+
+[Carlo Rovelli](/positioning/persons/r/rovelli/) proposed relational quantum mechanics in 1996. No state of a thing, on this interpretation, is the same for all observers. Why different observers still see the same world, and whether the view is consistent, is what its critics and defenders discuss.
 
 ---
 

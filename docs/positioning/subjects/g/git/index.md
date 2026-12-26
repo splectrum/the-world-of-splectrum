@@ -1,11 +1,11 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 title: "Git"
 description: "Git, the distributed version-control system that stores history as content-addressed snapshots, keeps it in every clone, and checks integrity by hash."
 index_name: "Git"
 field: "version control, software engineering"
-summary: "Git is a distributed version-control system: a tool for recording the history of a set of files and coordinating work on them across many people and machines. It stores history as content-addressed snapshots, keeps the complete history in every clone and checks integrity by hashing. Linus Torvalds wrote it in 2005 for the Linux kernel, and it has become the near-universal standard for source control."
+summary: "Git is a version-control system: a tool for recording the history of a set of files, and for working on them together across many people and machines."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Git
@@ -14,7 +14,7 @@ summary: "Git is a distributed version-control system: a tool for recording the 
 
 {% include subject-summary.html %}
 
-Its defining choices set it apart from the centralised systems that preceded it.
+Git was written by [Linus Torvalds](/positioning/persons/t/torvalds/) in 2005 for the Linux kernel. Its defining choices set it apart from the centralised version-control systems that preceded it.
 
 Three ideas organise the design:
 

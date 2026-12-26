@@ -1,11 +1,11 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-26
 title: "Phase Transitions"
 description: "Phase transitions: order parameters, critical points, universality and the renormalisation group, and the dispute over the infinite limit."
 index_name: "Phase transitions"
 field: "physics"
-summary: "A phase transition is a change of state, such as water boiling or iron becoming magnetic. Physics distinguishes first-order transitions, with latent heat, from continuous ones, with a critical point. Quite different systems share the same critical exponents (*universality*), which Kenneth Wilson's *renormalisation group* explains, and philosophers dispute what the infinite limit in the calculation means for emergence and reduction."
+summary: "A phase transition is a change of state, such as water boiling or iron becoming magnetic."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Phase transitions
@@ -14,7 +14,7 @@ summary: "A phase transition is a change of state, such as water boiling or iron
 
 {% include subject-summary.html %}
 
-A **phase** is a form a substance takes, such as ice, water or steam; the word also covers states of order, as when iron becomes magnetic.
+A **phase** is a form a substance takes, such as ice, water or steam; the word also covers states of order, as when iron becomes magnetic. Phases can change into one another with a jump or without one, and near the point of change quite different materials behave alike (*universality*).
 
 ---
 

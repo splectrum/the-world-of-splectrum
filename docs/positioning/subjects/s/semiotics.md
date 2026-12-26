@@ -1,11 +1,11 @@
 ---
 layout: default
-lastmod: 2026-12-25
+lastmod: 2026-12-26
 title: "Semiotics"
 description: "Semiotics, the theory of signs: Peirce's sign, object and interpretant, Saussure's signifier and signified, Morris, Hjelmslev, Barthes, Eco and Lotman."
 index_name: "Semiotics"
 field: "philosophy, linguistics"
-summary: "Semiotics is the study of signs: of words, pictures, gestures and anything else that stands for something. It has two main sources: Charles Sanders Peirce, for whom a sign needs a third thing, the *interpretant*, and Ferdinand de Saussure, who joined a *signifier* to a *signified*. Louis Hjelmslev rebuilt Saussure's sign; Roland Barthes, Algirdas Greimas, Umberto Eco and Juri Lotman carried the study to images, stories and whole cultures, and biosemiotics to all living things."
+summary: "Semiotics is the study of signs: of words, pictures, gestures and anything else that stands for something."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Semiotics
@@ -14,7 +14,7 @@ summary: "Semiotics is the study of signs: of words, pictures, gestures and anyt
 
 {% include subject-summary.html %}
 
-Peirce, an American logician, wrote *semeiotic*; Saussure, a linguist in Geneva, spoke of a future *semiology*. The two worked independently of each other. Peirce's theory, writes [Robert Burch](#burch-2021) (2021), is something quite different from what is called semiotics today, which comes rather from Saussure and Charles Morris.
+The study of signs has two main sources, [Charles Sanders Peirce](/positioning/persons/p/peirce/) and [Ferdinand de Saussure](/positioning/persons/s/saussure/). Peirce, an American logician, wrote *semeiotic*; Saussure, a linguist in Geneva, spoke of a future *semiology*. The two worked independently of each other. Peirce's theory, writes [Robert Burch](#burch-2021) (2021), is something quite different from what is called semiotics today, which comes rather from Saussure and Charles Morris.
 
 ---
 

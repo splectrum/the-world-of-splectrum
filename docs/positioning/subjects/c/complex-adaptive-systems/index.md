@@ -1,11 +1,11 @@
 ---
 layout: default
-lastmod: 2026-12-25
+lastmod: 2026-12-26
 title: "Complex Adaptive Systems"
 description: "Complex adaptive systems: many agents that adapt to one another, the Santa Fe Institute, Holland, Kauffman, Gell-Mann, agent-based models and the disputes."
 index_name: "Complex adaptive systems"
 field: "cross-disciplinary"
-summary: "In John Holland's sense a complex adaptive system is one in which many agents adapt to one another, as in a market, a forest or the immune system, so that patterns of the whole arise that none of them planned. Its study took shape at the Santa Fe Institute, founded in 1984, around Holland, Stuart Kauffman and Murray Gell-Mann, with agent-based models as its best-known method. There is no agreed definition of a complex system, and Melanie Mitchell calls the study of complexity not yet a single science."
+summary: "Complex adaptive systems are systems in which many agents adapt to one another, such as markets, forests or the immune system, so that patterns arise that none of them planned."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Complex Adaptive Systems

@@ -1,11 +1,11 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 title: "Category Theory"
 description: "The branch of mathematics that studies structure through relationships: what it is, enriched and higher categories, probability, language, where it lives."
 index_name: "Category theory"
 field: "mathematics"
-summary: "Category theory is the branch of mathematics that studies structure through relationships rather than through internal composition: objects are known by their arrows, and the Yoneda lemma says an object is determined, up to isomorphism, by its relationships to all the others. It is used across mathematics, logic, computer science and theoretical physics, and increasingly in linguistics and philosophy."
+summary: "Category theory is the branch of mathematics that studies structure through the relations between objects, drawn as arrows, and not through what is inside them."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Category Theory
@@ -14,7 +14,7 @@ summary: "Category theory is the branch of mathematics that studies structure th
 
 {% include subject-summary.html %}
 
-Where set theory begins with elements and their membership, category theory begins with arrows: the ways objects relate to one another.
+Where set theory begins with elements and their membership, category theory begins with arrows: the ways objects relate to one another. What it says about an object it says through these arrows, and by the *Yoneda lemma* they determine the object, up to isomorphism.
 
 ## What is category theory?
 

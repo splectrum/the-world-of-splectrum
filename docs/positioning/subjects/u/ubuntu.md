@@ -2,10 +2,10 @@
 layout: default
 title: "Ubuntu"
 description: "Ubuntu, 'a person is a person through other persons': the maxim, personhood and its dispute, Ramose, Tutu and reconciliation, Metz's moral theory, critics."
-lastmod: 2026-12-25
+lastmod: 2026-12-26
 index_name: "Ubuntu"
 field: "philosophy, ethics"
-summary: "Ubuntu is a word of southern Africa for humanity towards others, and the name of a philosophy built on the saying *umuntu ngumuntu ngabantu*, 'a person is a person through other persons'. Mogobe Ramose made it a philosophy of being and Thaddeus Metz a moral theory; Desmond Tutu and South Africa's courts appealed to it after apartheid. Critics find it vague, a danger to the individual, or a recent invention."
+summary: "Ubuntu is a word of southern Africa for humanity towards others, and the name of a philosophy in which a person is a person through other persons."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Ubuntu
@@ -14,7 +14,7 @@ summary: "Ubuntu is a word of southern Africa for humanity towards others, and t
 
 {% include subject-summary.html %}
 
-*Ubuntu* comes from the Nguni languages, among them Zulu and Xhosa, and means humanness. Sotho-Tswana has *botho* and Shona *hunhu* for the same.
+The word *ubuntu* comes from the Nguni languages, among them Zulu and Xhosa, and means humanness. Sotho-Tswana has *botho* and Shona *hunhu* for the same.
 
 ---
 

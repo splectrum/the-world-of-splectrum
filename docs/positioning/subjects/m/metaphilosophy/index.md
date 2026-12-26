@@ -1,12 +1,12 @@
 ---
 layout: default
-lastmod: 2026-12-25
+lastmod: 2026-12-26
 title: "Metaphilosophy"
 description: "What philosophy is, what it is for and how it is done: eleven answers and questions, with thinkers from many traditions, from Socrates to Zen."
 index_name: "Metaphilosophy"
 field: "meta subject"
 meta_subject: true
-summary: "Metaphilosophy asks what philosophy is, what it is for and how it should be done. It has been called a way of life, knowledge of the whole, a way of arguing, the clearing up of thought, and a means to change the world. Thinkers of many traditions have given such answers, most of them without this word."
+summary: "Metaphilosophy asks what philosophy is, what it is for and how it should be done."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Metaphilosophy

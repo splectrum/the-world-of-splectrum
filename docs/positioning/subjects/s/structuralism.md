@@ -1,11 +1,11 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-26
 title: "Structuralism"
 description: "Structuralism from Saussure and Prague to Lévi-Strauss and Barthes: signs and value, kinship and myth, its critics and what came after."
 index_name: "Structuralism"
 field: "linguistics, philosophy"
-summary: "Structuralism is a way of studying language, kinship, myth and literature as systems, in which a part is understood by its relations to the other parts. It began in linguistics between the wars, building on Ferdinand de Saussure, and spread through the human sciences in the 1950s and 1960s. Critics hold that it leaves out history, the speaker and what people do."
+summary: "Structuralism is a way of studying language, kinship, myth and literature as systems, in which a part is understood by its relations to the other parts."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Structuralism
@@ -13,6 +13,8 @@ summary: "Structuralism is a way of studying language, kinship, myth and literat
 # Structuralism
 
 {% include subject-summary.html %}
+
+Structuralism began in linguistics between the wars, building on [Ferdinand de Saussure](/positioning/persons/s/saussure/), and spread through the human sciences in the 1950s and 1960s. Critics hold that it leaves out history, the speaker and what people do.
 
 ---
 

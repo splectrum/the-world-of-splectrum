@@ -2,10 +2,10 @@
 layout: default
 title: "Political philosophy"
 description: "Political philosophy asks what makes power rightful, what justice and freedom are, and how people live together who disagree: questions and traditions."
-lastmod: 2026-12-24
+lastmod: 2026-12-26
 index_name: "Political philosophy"
 field: "philosophy"
-summary: "Political philosophy is the inquiry into how people ought to live together: why anyone should obey, who should get what, what freedom is, and how those who disagree can share a state. Its traditions, from the social contract of Hobbes and Locke to the liberalism of Mill and Rawls, republicanism, communitarianism, Marx's critique, anarchism and feminism, are rival answers to the same questions."
+summary: "Political philosophy asks how people ought to live together: why anyone should obey, who should get what, what freedom is, and how those who disagree can share a state."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Political philosophy
@@ -14,7 +14,7 @@ summary: "Political philosophy is the inquiry into how people ought to live toge
 
 {% include subject-summary.html %}
 
-It is normative where political science is descriptive: not how power is actually held and exercised, but what would make its holding *rightful*, and what those subject to it may justly demand.
+Political philosophy is normative where political science is descriptive: not how power is actually held and exercised, but what would make its holding *rightful*, and what those subject to it may justly demand.
 
 - **[Authority, legitimacy and justice](/positioning/subjects/p/political-philosophy/authority-legitimacy-and-justice/)**: why anyone should obey, who should decide, who should get what, and what a right is.
 - **[Liberty and the self](/positioning/subjects/p/political-philosophy/liberty-and-the-self/)**: whether a slave with a kindly master is free, when others may interfere, and how far we choose who we are.

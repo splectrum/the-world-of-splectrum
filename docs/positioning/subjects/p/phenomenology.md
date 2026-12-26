@@ -1,11 +1,11 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-26
 title: "Phenomenology"
 description: "Phenomenology: intentionality, epoché and lifeworld, Heidegger, the lived body, existentialism, the experience of others, and the critics."
 index_name: "Phenomenology"
 field: "philosophy"
-summary: "Phenomenology is the description of experience as it is lived, from the first person. Edmund Husserl founded it around 1900, with *intentionality*, the *epoché* and the *lifeworld*; Martin Heidegger, Maurice Merleau-Ponty (the *lived body*), Jean-Paul Sartre and Emmanuel Levinas each took it another way. It is disputed whether it can reach other people, and whether it can be joined to the natural sciences."
+summary: "Phenomenology is the description of experience as it is lived, from the first person."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Phenomenology
@@ -14,7 +14,7 @@ summary: "Phenomenology is the description of experience as it is lived, from th
 
 {% include subject-summary.html %}
 
-It began around 1900 with [Edmund Husserl](/positioning/persons/h/husserl/)'s [*Logical Investigations*](#husserl-1900) (1900–01) and the call to go back "to the things themselves", and has since been taken in several directions. It starts from how things are given to us: a table is given from one side at a time, and yet we see a table and not half of one.
+Phenomenology began around 1900 with [Edmund Husserl](/positioning/persons/h/husserl/)'s [*Logical Investigations*](#husserl-1900) (1900–01) and the call to go back "to the things themselves", and has since been taken in several directions. It starts from how things are given to us: a table is given from one side at a time, and yet we see a table and not half of one.
 
 ---
 

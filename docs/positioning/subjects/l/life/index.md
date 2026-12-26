@@ -1,12 +1,12 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 title: "Life"
 description: "The word 'life' across its homes: what is alive, where it came from, the living world, the life a person lives, and the word's uses beyond biology."
 index_name: "Life"
 field: "meta subject"
 meta_subject: true
-summary: "The word 'life' names what separates the living from the non-living, the whole living world, the span between a birth and a death, what a person has lived through and a way of living, and it is also used of stars, civilisations and machines. This meta subject gathers those uses: what life is and how it is defined, where it came from, how far the living world reaches, and what it is to live a life."
+summary: "Life is what separates the living from the non-living, and also the time between a birth and a death and the way it is lived. This meta subject gathers what each field means by the word."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Life
@@ -15,7 +15,7 @@ summary: "The word 'life' names what separates the living from the non-living, t
 
 {% include subject-summary.html %}
 
-Biology, chemistry, physics, astronomy, philosophy, history and everyday speech each use the word, and each means something by it.
+Biology, chemistry, physics, astronomy, philosophy, history and everyday speech each use the word *life*, and each means something by it.
 
 Each home has its own questions. What is life, and can it be defined? How did it begin? How far does the living world reach, on this planet and elsewhere? Can it be made? What is it to live a life, to experience it from the inside, and to die? Each of these has a literature of its own.
 

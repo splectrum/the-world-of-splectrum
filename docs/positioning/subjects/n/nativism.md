@@ -1,11 +1,11 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-26
 title: "Nativism"
 description: "Nativism: what the mind brings before experience. Poverty of the stimulus, Universal Grammar, innate concepts, evolution and the critics."
 index_name: "Nativism"
 field: "linguistics, cognitive science, philosophy of mind"
-summary: "Nativism is the view that much of what the mind knows or can do is there before experience and not drawn from it. Its best-known form is Noam Chomsky's argument from the *poverty of the stimulus*: a child could not learn its language from what it hears without something inborn made for language, *Universal Grammar*. Michael Tomasello and others hold that general learning is enough, and biologists ask whether *innate* is a clear word at all."
+summary: "Nativism is the view that much of what the mind knows or can do is there before experience and not drawn from it."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Nativism
@@ -14,7 +14,7 @@ summary: "Nativism is the view that much of what the mind knows or can do is the
 
 {% include subject-summary.html %}
 
-The question is old, and since the 1950s it has been argued mostly about language. It is not whether anything at all is inborn, which nobody disputes, but what and how much, and whether some of it serves one ability alone (**domain-specific**) or many (**domain-general**).
+How much of the mind is inborn is an old question. Since the 1950s nativism has been argued mostly about language, after [Noam Chomsky](/positioning/persons/c/chomsky/)'s argument that a child could not learn its language from what it hears without something inborn made for language. [Michael Tomasello](/positioning/persons/t/tomasello/) and others hold that general learning is enough. The question is not whether anything at all is inborn, which nobody disputes, but what and how much, and whether some of it serves one ability alone (**domain-specific**) or many (**domain-general**).
 
 ---
 

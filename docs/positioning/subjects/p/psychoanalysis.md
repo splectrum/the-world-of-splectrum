@@ -1,11 +1,11 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-26
 title: "Psychoanalysis"
 description: "Psychoanalysis after Freud: Jung, Klein, Winnicott, Lacan, Kohut and the relational turn, feminist replies, and its standing as a science and a therapy."
 index_name: "Psychoanalysis"
 field: "psychology"
-summary: "Psychoanalysis, founded by Sigmund Freud around 1900, is a theory of the unconscious mind and a way of treating people by letting them talk. After Freud it split into schools, among them ego psychology, the object relations of Klein and Winnicott, the self psychology of Kohut and the school of Jacques Lacan. Whether it is a science, and how well it helps, is disputed."
+summary: "Psychoanalysis is a theory of the unconscious mind and a way of treating people by letting them talk."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Psychoanalysis
@@ -13,6 +13,8 @@ summary: "Psychoanalysis, founded by Sigmund Freud around 1900, is a theory of t
 # Psychoanalysis
 
 {% include subject-summary.html %}
+
+[Sigmund Freud](/positioning/persons/f/freud/) founded psychoanalysis around 1900. After Freud it split into schools, among them ego psychology, object relations, self psychology and the school of Jacques Lacan. Whether it is a science, and how well it helps, is disputed.
 
 ---
 

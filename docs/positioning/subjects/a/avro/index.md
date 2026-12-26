@@ -1,11 +1,11 @@
 ---
 layout: default
-lastmod: 2026-12-25
+lastmod: 2026-12-26
 title: "Apache Avro"
 description: "Apache Avro, a data serialization system: schemas defined in JSON, compact binary encoding, and the schema carried with the data, with no generated code."
 index_name: "Avro"
 field: "data serialization, software engineering"
-summary: "Apache Avro is a system for data serialization: it turns data into bytes to be stored or sent, and handles calls between programs over a network. Doug Cutting and Sharad Agarwal created it for Hadoop, and it is now most visibly used with Kafka. Its schemas are written in JSON, its data are encoded in a compact binary form, and the schema is kept with the data, so that a program needs no code generated beforehand and can reconcile the schema the data was written with against the one it expects."
+summary: "Apache Avro is a system for turning data into compact bytes, to be stored or sent between programs. The description of the data's form, the *schema*, is kept with the data."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Apache Avro
@@ -14,7 +14,7 @@ summary: "Apache Avro is a system for data serialization: it turns data into byt
 
 {% include subject-summary.html %}
 
-A *schema* describes the form of the data: which fields there are and of what type. The current release is [1.12.2](https://avro.apache.org/blog/releases/) (August 2026); the canonical reference is the [Avro specification](#avro-spec).
+Avro stores and sends data by means of a *schema*, which describes the form of the data: which fields there are and of what type. The current release is [1.12.2](https://avro.apache.org/blog/releases/) (August 2026); the canonical reference is the [Avro specification](#avro-spec).
 
 ## Design philosophy
 

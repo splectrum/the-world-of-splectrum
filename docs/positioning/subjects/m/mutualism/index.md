@@ -1,11 +1,11 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-26
 title: "Mutualism"
 description: "Mutualism between species in biology and between people in Proudhon's social thought, and the dispute over whether nature teaches mutual aid."
 index_name: "Mutualism"
 field: "biology, social and economic thought"
-summary: "Mutualism names give and take that serves both sides. Biologists, beginning with van Beneden, use it for species that gain from one another, and ask why neither cheats; Proudhon and those after him used it for a society built on fair exchange, an early form of anarchism. Whether nature teaches mutual aid was disputed between Huxley and Kropotkin."
+summary: "Mutualism is give and take that serves both sides, between species in nature and between people in society."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Mutualism
@@ -16,7 +16,7 @@ summary: "Mutualism names give and take that serves both sides. Biologists, begi
 
 ---
 
-The word has two uses. In **biology**, mutualism is a relation between species from which both gain, as when ants guard the tree that feeds them. In **social and economic thought**, it is [Pierre-Joseph Proudhon](/positioning/persons/p/proudhon/)'s name for a society built on fair exchange and free contract: "service for service, product for product, loan for loan" ([1865](#proudhon-1865)). Workers in Lyon had called themselves *Mutuellists* before Proudhon ([Shawn Wilbur](#wilbur-mutualism)), and Proudhon used the word before the zoologists did; that one took it from the other has not been shown. The zoologist [Pierre-Joseph van Beneden](/positioning/persons/v/van-beneden/) gave the name *mutualists* to animals that do one another a service ([1873](#van-beneden-1873)). A later book used it more widely than today, for animals that live on one another without being parasites or messmates ([1875](#van-beneden-1875)).
+The word *mutualism* has two uses. In **biology**, mutualism is a relation between species from which both gain, as when ants guard the tree that feeds them. In **social and economic thought**, it is [Pierre-Joseph Proudhon](/positioning/persons/p/proudhon/)'s name for a society built on fair exchange and free contract: "service for service, product for product, loan for loan" ([1865](#proudhon-1865)). Workers in Lyon had called themselves *Mutuellists* before Proudhon ([Shawn Wilbur](#wilbur-mutualism)), and Proudhon used the word before the zoologists did; that one took it from the other has not been shown. The zoologist [Pierre-Joseph van Beneden](/positioning/persons/v/van-beneden/) gave the name *mutualists* to animals that do one another a service ([1873](#van-beneden-1873)). A later book used it more widely than today, for animals that live on one another without being parasites or messmates ([1875](#van-beneden-1875)).
 
 Does nature teach mutual help? [Thomas Henry Huxley](/positioning/persons/h/huxley/) ([1888](#huxley-1888)) saw the animal world as "on about the same level as a gladiator's show", and society as setting limits to the struggle. [Peter Kropotkin](/positioning/persons/k/kropotkin/) ([1902](#kropotkin-1902)) answered with **mutual aid**, "as much a law of animal life as mutual struggle", so that people need no state to make them help one another. [Stephen Jay Gould](/positioning/persons/g/gould/) ([1988](#gould-1988)) holds that Kropotkin was right in the main, though Kropotkin sometimes wrote as if animals helped for the good of the species; and that nature does not tell us how to live.
 

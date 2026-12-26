@@ -1,11 +1,11 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-26
 title: "Process philosophy"
 description: "Process philosophy: change before substance. Heraclitus, Bergson, Whitehead's actual occasions, Rescher and Seibt, and Strawson's case for bodies."
 index_name: "Process philosophy"
 field: "philosophy"
-summary: "Process philosophy starts from change and activity, and asks how lasting things come out of them, where *substance* metaphysics starts from things and asks how they change. Bergson and Whitehead gave it its best-known forms; Rescher and Seibt argue for it without Whitehead's system. Its critics, Strawson among them, hold that we cannot do without lasting bodies."
+summary: "Process philosophy starts from change and activity, and asks how lasting things come out of them."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Process philosophy
@@ -14,7 +14,7 @@ summary: "Process philosophy starts from change and activity, and asks how lasti
 
 {% include subject-summary.html %}
 
-**Substance metaphysics** holds that what is basic is things, which stay the same while they change. Process philosophy holds that change and activity are basic, and asks how anything lasts in them. Johanna Seibt calls substance metaphysics "the dominant research paradigm in the history of Western philosophy since Aristotle" ([2022](#seibt-2022)), and describes process philosophy not as a school: what unites it today, she says, is the aim of revising such long-standing habits of thought.
+**Substance metaphysics** holds that what is basic is things, which stay the same while they change. For process philosophy it is the other way round: activity is basic, and what lasts is what has to be explained. Johanna Seibt calls substance metaphysics "the dominant research paradigm in the history of Western philosophy since Aristotle" ([2022](#seibt-2022)), and describes process philosophy not as a school: what unites it today, she says, is the aim of revising such long-standing habits of thought.
 
 ---
 

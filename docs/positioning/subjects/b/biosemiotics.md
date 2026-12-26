@@ -1,11 +1,11 @@
 ---
 layout: default
-lastmod: 2026-12-25
+lastmod: 2026-12-26
 title: "Biosemiotics"
 description: "Biosemiotics, the study of sign processes in living systems, built on Peirce and Uexküll's Umwelt and organised by Sebeok and the Copenhagen–Tartu school."
 index_name: "Biosemiotics"
 field: "biology, semiotics"
-summary: "Biosemiotics is the study of sign processes in living systems, from the signalling of cells to the perceptual worlds of animals. Its mainstream holds, with Thomas Sebeok and Jesper Hoffmeyer, that signs reach as far as life does and that every living thing interprets; Marcello Barbieri's code biology answers that cells have codes and need no interpreter. The field builds on Peirce's model of the sign and Uexküll's Umwelt, and was organised by Sebeok and the Copenhagen–Tartu school of Hoffmeyer and Kalevi Kull."
+summary: "Biosemiotics is the study of signs and their interpretation in living things, from cells to animals and human beings."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Biosemiotics
@@ -14,7 +14,7 @@ summary: "Biosemiotics is the study of sign processes in living systems, from th
 
 {% include subject-summary.html %}
 
-*Semiosis* is the working of signs, and to interpret is to take something as a sign of something else. For the field's mainstream this is not confined to human language: signs begin where life begins ([Sebeok](#sebeok-1991), 1991), and biology therefore needs a theory of interpretation ([Hoffmeyer](#hoffmeyer-2010), 2010).
+Biosemiotics brings the study of signs into biology. *Semiosis* is the working of signs, and to interpret is to take something as a sign of something else. For the field's mainstream this is not confined to human language: signs begin where life begins ([Sebeok](#sebeok-1991), 1991), and biology therefore needs a theory of interpretation ([Hoffmeyer](#hoffmeyer-2010), 2010).
 
 The field draws its two main resources from semiotics and from the biology of behaviour. From [Charles Peirce](/positioning/persons/p/peirce/) it takes a model of the sign as a relation of three (*triadic*): the sign, what it stands for, and the further sign that it calls up, its *interpretant*. On the reading the field follows, such a relation needs neither language nor a human being. From [Jakob von Uexküll](/positioning/persons/v/von-uexkull/) it takes the *Umwelt*, the species-specific world an organism builds from what carries meaning for it. [Thomas Sebeok](/positioning/persons/s/sebeok/) joined the two, making Uexküll known as a forerunner from the 1970s ([1998](#sebeok-1998)) and building on Peirce's sign in place of that of [Saussure](/positioning/persons/s/saussure/), for whom language was the model of all signs. [Hoffmeyer](#hoffmeyer-2008b) counted [Gregory Bateson](/positioning/persons/b/bateson/) among the forerunners too. The fuller account of the sign-theory it builds on is on the [semiotics](/positioning/subjects/s/semiotics/) subject.
 

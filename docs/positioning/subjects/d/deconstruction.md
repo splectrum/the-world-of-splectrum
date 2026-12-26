@@ -1,11 +1,11 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-26
 title: "Deconstruction"
 description: "Deconstruction: Derrida's way of reading, différance and the metaphysics of presence, the dispute with Searle, its uses and its critics."
 index_name: "Deconstruction"
 field: "philosophy"
-summary: "Deconstruction is a way of reading, developed by Jacques Derrida, that takes the oppositions on which a text rests, such as speech and writing, and sets out to show that the higher term depends on the lower. It is directed against what he called the *metaphysics of presence*, and *différance* is its best-known term. It was taken up in literary criticism, law, feminism and architecture; Searle, Habermas and Rorty are among its critics."
+summary: "Deconstruction is a way of reading that takes the oppositions on which a text rests, such as speech and writing, and sets out to show that the higher term depends on the lower."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Deconstruction

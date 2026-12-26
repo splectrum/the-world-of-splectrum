@@ -2,10 +2,10 @@
 layout: default
 title: "Hermeneutics"
 description: "Hermeneutics, the theory of interpretation and understanding: the hermeneutic circle, the art of interpreting, and understanding as a way of existing."
-lastmod: 2026-12-24
+lastmod: 2026-12-26
 index_name: "Hermeneutics"
 field: "philosophy"
-summary: "Hermeneutics is the theory of interpretation and understanding. It grew out of the arts of reading scripture, the classics and the law, and its best-known idea is the *hermeneutic circle* of part and whole. Schleiermacher and Dilthey asked how one can interpret well; Heidegger, Gadamer and Ricoeur asked what happens whenever we understand something."
+summary: "Hermeneutics is the theory of interpretation and understanding."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Hermeneutics
@@ -14,7 +14,7 @@ summary: "Hermeneutics is the theory of interpretation and understanding. It gre
 
 {% include subject-summary.html %}
 
-The name comes from the Greek *hermeneuein*, to interpret, to translate, to make clear. The field began as practical rules for reading scripture, classical works and laws. From the seventeenth century on some asked what these arts have in common, and in the nineteenth [Schleiermacher](/positioning/persons/s/schleiermacher/) gave the general art its classic form. For him and [Dilthey](/positioning/persons/d/dilthey/) it was a *method*, a matter of how to interpret well. [Heidegger](/positioning/persons/h/heidegger/) and [Gadamer](/positioning/persons/g/gadamer/) made of it an account of how we exist, which is called the *ontological turn*, and [Ricoeur](/positioning/persons/r/ricoeur/) sought to join interpretation with explanation and critique.
+The name *hermeneutics* comes from the Greek *hermeneuein*, to interpret, to translate, to make clear. The field began as practical rules for reading scripture, classical works and laws. From the seventeenth century on some asked what these arts have in common, and in the nineteenth [Schleiermacher](/positioning/persons/s/schleiermacher/) gave the general art its classic form. For him and [Dilthey](/positioning/persons/d/dilthey/) it was a *method*, a matter of how to interpret well. [Heidegger](/positioning/persons/h/heidegger/) and [Gadamer](/positioning/persons/g/gadamer/) made of it an account of how we exist, which is called the *ontological turn*, and [Ricoeur](/positioning/persons/r/ricoeur/) sought to join interpretation with explanation and critique.
 
 One difficulty runs through all of it, the **hermeneutic circle**: one understands a text from its words and sentences, and these in turn from the whole. For Heidegger the circle is not to be escaped but entered in the right way.
 

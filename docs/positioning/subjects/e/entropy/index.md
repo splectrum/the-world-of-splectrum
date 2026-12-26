@@ -1,11 +1,11 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-26
 title: "Entropy"
 description: "Entropy in thermodynamics, statistical mechanics, information theory, dynamical systems, ecology and economics, and whether it is one idea."
 index_name: "Entropy"
 field: "physics, information theory, mathematics"
-summary: "Entropy is a quantity used in many fields. In physics its change is heat divided by temperature, and it grows with the number of arrangements of the smallest parts that look the same; in information theory it measures how uncertain a message is. Rudolf Clausius coined the word in 1865 and Claude Shannon took it over in 1948. Whether its uses are one idea is disputed."
+summary: "Entropy is a quantity that in physics grows with the number of arrangements of the smallest parts that look the same, and in information theory measures how uncertain a message is. Many other fields use the word as well."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Entropy
@@ -14,7 +14,7 @@ summary: "Entropy is a quantity used in many fields. In physics its change is he
 
 {% include subject-summary.html %}
 
-The word belongs first to physics, and was later taken into information theory, mathematics, ecology and economics. What is disputed about it in physics is told under [thermodynamics](/positioning/subjects/t/thermodynamics/what-entropy-is/).
+The word *entropy* belongs first to physics, where Rudolf Clausius coined it in 1865. [Claude Shannon](/positioning/persons/s/shannon/) took it into information theory in 1948, and mathematics, ecology and economics have it too. Whether its uses are one idea is disputed. What is disputed about it in physics is told under [thermodynamics](/positioning/subjects/t/thermodynamics/what-entropy-is/).
 
 ---
 

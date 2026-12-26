@@ -1,11 +1,11 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 title: "Apache Kafka"
 description: "Apache Kafka, the distributed event-streaming platform built on a durable append-only log that many producers write and many consumers read and replay."
 index_name: "Kafka"
 field: "event streaming, software engineering"
-summary: "Apache Kafka is a distributed event-streaming platform built on a durable, append-only log of records that many producers write to and many consumers read from independently, each tracking its own offset and able to replay. Built at LinkedIn by Jay Kreps, Neha Narkhede and Jun Rao, it organises the log into topics and partitions, and its creators founded Confluent around it."
+summary: "Apache Kafka is a system for moving and storing streams of events: programs write records to a lasting log, and others read them from it, each keeping its own place."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Apache Kafka
@@ -14,7 +14,7 @@ summary: "Apache Kafka is a distributed event-streaming platform built on a dura
 
 {% include subject-summary.html %}
 
-What began as a messaging system became a general substrate for moving and storing streams of events, and the log abstraction it popularised reshaped how event-driven and data-integration systems are built.
+Kafka began at LinkedIn as a messaging system and became a general substrate for moving and storing streams of events, and the log abstraction it popularised reshaped how event-driven and data-integration systems are built.
 
 The organising idea is the log: an ordered, append-only sequence of records. Producers append; each consumer tracks its own position (an **offset**) and reads forward; records are retained and can be re-read. Because the log is durable and replayable rather than a transient queue, it serves at once as messaging, as a system of record, and as the seam between systems.
 

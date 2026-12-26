@@ -1,11 +1,11 @@
 ---
 layout: default
-lastmod: 2026-12-25
+lastmod: 2026-12-26
 title: "Basal Cognition"
 description: "Basal cognition, the study of cognition below the nervous system: the biogenic approach, from bacteria to slime moulds, and whether it is cognition at all."
 index_name: "Basal cognition"
 field: "biology, cognitive science"
-summary: "Basal cognition is the study of cognition in organisms without a nervous system, such as bacteria and slime moulds, in the simplest that have one, and in cells and tissues. It builds on Pamela Lyon's biogenic approach, which starts from biology and works up to the human case, and includes Michael Levin's work on how cells build bodies. Whether any of this is cognition at all is disputed."
+summary: "Basal cognition is the study of cognition in simple living things, such as bacteria and slime moulds, and in cells and tissues."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Basal cognition
@@ -14,7 +14,7 @@ summary: "Basal cognition is the study of cognition in organisms without a nervo
 
 {% include subject-summary.html %}
 
-The biogenic approach is [Pamela Lyon](#lyon-2006)'s (2006): it starts from the facts of biology and works up, instead of taking human cognition as the model and working down. On the field's working definition ([Lyon and others](#lyon-2021), 2021), cognition is the suite of capacities by which organisms become familiar with, value, and exploit their environment while avoiding harm. For bacteria [Lyon](#lyon-2015) (2015) lists a basic toolkit: sensing, valuing, behaviour, memory, learning, anticipation, decision making and communication. The name *basal cognition* was used by Lyon and Fred Keijzer at a workshop in 2018; the field's convening documents are the double *Philosophical Transactions of the Royal Society B* theme issue of 2021, guest-edited by [Lyon, Fred Keijzer, Detlev Arendt and Michael Levin](#lyon-2021), with the editors' agenda paper ["Reframing cognition: getting down to biological basics"](#lyon-2021) at its head.
+How far down among living things does cognition go? The field of basal cognition takes its *biogenic approach* to this question from [Pamela Lyon](#lyon-2006) (2006): it starts from the facts of biology and works up, instead of taking human cognition as the model and working down. On the field's working definition ([Lyon and others](#lyon-2021), 2021), cognition is the suite of capacities by which organisms become familiar with, value, and exploit their environment while avoiding harm. For bacteria [Lyon](#lyon-2015) (2015) lists a basic toolkit: sensing, valuing, behaviour, memory, learning, anticipation, decision making and communication. The name *basal cognition* was used by Lyon and Fred Keijzer at a workshop in 2018; the field's convening documents are the double *Philosophical Transactions of the Royal Society B* theme issue of 2021, guest-edited by [Lyon, Fred Keijzer, Detlev Arendt and Michael Levin](#lyon-2021), with the editors' agenda paper ["Reframing cognition: getting down to biological basics"](#lyon-2021) at its head.
 
 ---
 

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 title: "Subjects A–Z"
 description: "Movements, theories and themes of importance to SPLectrum, from domain-specific languages and phenomenology to relational quantum mechanics."
 ---
@@ -9,10 +9,12 @@ description: "Movements, theories and themes of importance to SPLectrum, from do
 
 # Subjects A–Z
 
+Meta subjects take a broad view: each looks at one subject across all the fields that use it.<br>
+Click on the letter to expand the subjects with summaries.
+
 {% assign subs = site.pages | where_exp: "p", "p.summary" | where_exp: "p", "p.url contains '/positioning/subjects/'" | sort_natural: "index_name" %}
 
-{% assign metas = subs | where: "meta_subject", true %}**Meta subjects**&nbsp;&nbsp;{% for p in metas %}[{{ p.index_name }}]({{ p.url }}){% unless forloop.last %}&nbsp;· {% endunless %}{% endfor %}<br>
-Meta subjects take a broad view: each looks at one subject across all the fields that use it.
+{% assign metas = subs | where: "meta_subject", true %}**Meta subjects**&nbsp;&nbsp;{% for p in metas %}[{{ p.index_name }}]({{ p.url }}){% unless forloop.last %}&nbsp;· {% endunless %}{% endfor %}
 
 {% assign letters = "A,B,C,D,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X,Y,Z" | split: "," %}
 {% for L in letters %}{% assign group = "" | split: "" %}{% for p in subs %}{% assign first = p.index_name | slice: 0 | upcase %}{% if first == L %}{% assign group = group | push: p %}{% endif %}{% endfor %}{% if group.size > 0 %}

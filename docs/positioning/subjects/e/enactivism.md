@@ -1,11 +1,11 @@
 ---
 layout: default
-lastmod: 2026-12-25
+lastmod: 2026-12-26
 title: "Enactivism"
 description: "Enactivism, the view that living things bring forth their world by acting in it: sense-making, sensorimotor theory, radical enactivism, objections."
 index_name: "Enactivism"
 field: "philosophy of mind, cognitive science"
-summary: "Enactivism is the view that a mind does not make an inner picture of a ready-made world, but that a living being brings forth its world by acting in it. Francisco Varela, Evan Thompson and Eleanor Rosch set it out in The Embodied Mind (1991). One form ties mind to life (*sense-making*), one takes perceiving to be a skill of the moving body (*sensorimotor theory*), and *radical enactivism* denies basic minds any content. Critics doubt that it can explain thinking about what is absent."
+summary: "Enactivism is the view that a mind does not make an inner picture of a ready-made world, but that a living being brings forth its world by acting in it."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Enactivism
@@ -14,7 +14,7 @@ summary: "Enactivism is the view that a mind does not make an inner picture of a
 
 {% include subject-summary.html %}
 
-It is one of the four views known as *4E cognition*: the mind as embodied, embedded, enacted and extended. How the four differ is told under [cognitive science](/positioning/subjects/c/cognition/cognitive-science/).
+[Francisco Varela](/positioning/persons/v/varela/), Evan Thompson and Eleanor Rosch set out enactivism in *The Embodied Mind* (1991). One form of it ties mind to life (*sense-making*), one takes perceiving to be a skill of the moving body (*sensorimotor theory*), and *radical enactivism* denies basic minds any content. Enactivism is one of the four views known as *4E cognition*: the mind as embodied, embedded, enacted and extended. How the four differ is told under [cognitive science](/positioning/subjects/c/cognition/cognitive-science/).
 
 ---
 

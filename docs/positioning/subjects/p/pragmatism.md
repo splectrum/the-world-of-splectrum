@@ -1,11 +1,11 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-26
 title: "Pragmatism"
 description: "Pragmatism, from Peirce, James and Dewey to Rorty: the pragmatic maxim, fallibilism, truth, democracy, neopragmatism and the critics."
 index_name: "Pragmatism"
 field: "philosophy"
-summary: "Pragmatism is a tradition in philosophy, begun in America in the 1870s, that asks of an idea what practical difference it makes. Peirce, William James and Dewey applied this *pragmatic maxim* to meaning, truth, inquiry and democracy, with *fallibilism* in common, and did not agree on the answers. Rorty and Putnam revived it in the late twentieth century."
+summary: "Pragmatism is the tradition in philosophy that asks of an idea what practical difference it makes."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Pragmatism
@@ -14,7 +14,7 @@ summary: "Pragmatism is a tradition in philosophy, begun in America in the 1870s
 
 {% include subject-summary.html %}
 
-Its founders are [Charles S. Peirce](/positioning/persons/p/peirce/), [William James](/positioning/persons/j/james/) and [John Dewey](/positioning/persons/d/dewey/). The **pragmatic method** is James's name for settling a philosophical dispute by asking what practical difference it would make if one side or the other were right ([1907](#james-1907)).
+Pragmatism began in America in the 1870s. Its founders are [Charles S. Peirce](/positioning/persons/p/peirce/), [William James](/positioning/persons/j/james/) and [John Dewey](/positioning/persons/d/dewey/). The **pragmatic method** is James's name for settling a philosophical dispute by asking what practical difference it would make if one side or the other were right ([1907](#james-1907)).
 
 ---
 

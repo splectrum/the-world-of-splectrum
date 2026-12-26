@@ -2,10 +2,10 @@
 layout: default
 title: "Ethics"
 description: "Ethics: consequentialism, deontology, virtue ethics and care; moral realism and its rivals; is and ought; ethics in China, India and Africa."
-lastmod: 2026-12-24
+lastmod: 2026-12-26
 index_name: "Ethics"
 field: "philosophy"
-summary: "Ethics, or moral philosophy, asks how one ought to live and act. Normative ethics asks which acts are right and which traits good: some look at the consequences, others at duties, at what all could agree to, or at character. Metaethics asks what a moral claim is, and whether there are moral facts. Applied ethics takes both to single questions such as medicine, animals or war."
+summary: "Ethics, or moral philosophy, asks how one ought to live and act."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Ethics
@@ -14,7 +14,7 @@ summary: "Ethics, or moral philosophy, asks how one ought to live and act. Norma
 
 {% include subject-summary.html %}
 
-The field is usually divided in three, though whoever begins with a single case soon needs the other two.
+Ethics is usually divided in three. *Normative ethics* asks which acts are right and which traits good: some look at the consequences, others at duties, at what all could agree to, or at character. *Metaethics* asks what a moral claim is, and whether there are moral facts. *Applied ethics* takes both to single questions such as medicine, animals or war, and whoever begins with a single case soon needs the other two.
 
 ---
 

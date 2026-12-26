@@ -1,11 +1,11 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-26
 title: "Symbolic forms"
 description: "Cassirer's symbolic forms: myth, language, art and science as ways of making a world, the Davos debate, and Langer and Goodman after him."
 index_name: "Symbolic forms"
 field: "philosophy"
-summary: "Symbolic forms are Ernst Cassirer's name for the different ways in which people give shape and meaning to their world: language, myth, religion, art and science. He held that none of them can be reduced to another. The subject covers how he came to the idea, his debate with Heidegger at Davos in 1929, and the related work of Susanne Langer and Nelson Goodman."
+summary: "Symbolic forms are the different ways in which people give shape and meaning to their world: language, myth, religion, art and science."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Symbolic forms
@@ -16,7 +16,7 @@ summary: "Symbolic forms are Ernst Cassirer's name for the different ways in whi
 
 ---
 
-To a geometer a curved line is a relation of quantities; to an artist it is light and dark, shape and outline. For [Ernst Cassirer](/positioning/persons/c/cassirer/) neither is the one true way of seeing it ([Anthony Jensen](#jensen-cassirer) reports the example).
+To a geometer a curved line is a relation of quantities; to an artist it is light and dark, shape and outline. For [Ernst Cassirer](/positioning/persons/c/cassirer/) neither is the one true way of seeing it ([Anthony Jensen](#jensen-cassirer) reports the example). Cassirer calls such ways of seeing *symbolic forms*, and holds that none of them can be reduced to another.
 
 ---
 

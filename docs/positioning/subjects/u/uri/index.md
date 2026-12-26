@@ -1,11 +1,11 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-26
 title: "Uniform Resource Identifier (URI)"
 description: "The Uniform Resource Identifier (URI): one syntax for identifying any resource, the addressing layer beneath the Web, whether it locates a thing, names it, or both."
 index_name: "URI"
 field: "web architecture, software engineering"
-summary: "A Uniform Resource Identifier (URI) is a string that identifies a resource, whether a web page, a file, a book or a concept, in a single uniform syntax: the addressing layer of the Web. A URL also says how to reach the resource; a URN is meant as a lasting name; one URI can be both locator and name. Tim Berners-Lee introduced it with the Web, and its syntax is standardised in RFC 3986 by Berners-Lee, Roy Fielding and Larry Masinter."
+summary: "A Uniform Resource Identifier (URI) is a string of characters that identifies a resource, whether a web page, a file, a book or a concept, in one uniform syntax."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Uniform Resource Identifier (URI)
@@ -14,7 +14,7 @@ summary: "A Uniform Resource Identifier (URI) is a string that identifies a reso
 
 {% include subject-summary.html %}
 
-It serves much besides the Web: an agreement that lets anything be named and referred to the same way, whether or not it can be fetched.
+The URI is the addressing layer of the Web, and serves much besides it: an agreement that lets anything be named and referred to the same way, whether or not it can be fetched.
 
 A **URL** ([Uniform Resource Locator](https://en.wikipedia.org/wiki/URL)) identifies a resource by how to locate and access it (`https://example.org/page`); a **URN** ([Uniform Resource Name](https://en.wikipedia.org/wiki/Uniform_Resource_Name)) identifies a resource by a persistent name independent of location (`urn:isbn:9780131103627`). Both are URIs and share one syntax. The standard does not sort every URI into one or the other: it can be a locator, a name, or both.
 

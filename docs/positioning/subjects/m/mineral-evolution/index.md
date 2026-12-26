@@ -2,10 +2,10 @@
 layout: default
 title: "Mineral evolution"
 description: "Robert Hazen's mineral evolution: how some six thousand mineral species arose, the part of life, mineral ecology, and classification by origin."
-lastmod: 2026-12-24
+lastmod: 2026-12-26
 index_name: "Mineral evolution"
 field: "geology, astrobiology"
-summary: "Mineral evolution asks when each kind of mineral first came about, and why not before. Robert Hazen and colleagues proposed it in 2008. They tell the history of the earth's minerals in ten stages, five before life took part and five with it. How large the share of life is, and whether one should sort minerals by their history, has been discussed since."
+summary: "Mineral evolution is the history of the minerals: when each kind first came about, and why not before."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Mineral evolution

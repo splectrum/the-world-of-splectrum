@@ -1,11 +1,11 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-26
 title: "Developmental Psychology"
 description: "Developmental psychology: language, cognitive development, theory of mind, attachment, moral development, culture, the life span, nature and nurture."
 index_name: "Developmental psychology"
 field: "psychology"
-summary: "Developmental psychology studies how people change from infancy to old age: how a child comes to speak and to know, to understand that others think differently, to form attachments and to judge right and wrong. Piaget, Vygotsky, Bowlby and Kohlberg are among its best-known names. Whether development goes in stages, how much is there from birth and whether it is the same everywhere are disputed."
+summary: "Developmental psychology studies how people change from infancy to old age: how they come to speak and to know, to understand that others think differently, to form attachments and to judge right and wrong."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Developmental psychology
@@ -13,6 +13,8 @@ summary: "Developmental psychology studies how people change from infancy to old
 # Developmental Psychology
 
 {% include subject-summary.html %}
+
+Does a child's development go in stages, how much of it is there from birth, and is it the same everywhere? Developmental psychology disputes over all three. Among its best-known names are [Jean Piaget](/positioning/persons/p/piaget/), [Lev Vygotsky](/positioning/persons/v/vygotsky/), [John Bowlby](/positioning/persons/b/bowlby/) and Lawrence Kohlberg.
 
 How inheritance and surroundings together shape development is the question of **nature and nurture**. A **longitudinal** study tests the same children again as they grow; a **cross-sectional** study compares children of different ages at one time. With infants, who cannot answer, one measures **looking time**: they look longer at what surprises them.
 

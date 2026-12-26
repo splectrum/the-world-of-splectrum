@@ -1,11 +1,11 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-26
 title: "Philosophy of History"
 description: "Speculative and critical philosophy of history: direction and meaning in events, historical knowledge, progress, historical time and deep history."
 index_name: "Philosophy of history"
 field: "philosophy, historiography"
-summary: "Philosophy of history asks two questions that are often run together: whether the course of human events has a shape, a direction or a meaning, and what kind of knowledge history is. The first leads from Augustine and Ibn Khaldun to Hegel, Marx and Fukuyama, the second from Dilthey and Collingwood to Hempel, Danto and White. Beside them stand the critics of progress, the study of historical time, and those who begin history before writing."
+summary: "Philosophy of history asks whether the course of human events has a shape, a direction or a meaning, and what kind of knowledge history is."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Philosophy of history
@@ -14,7 +14,7 @@ summary: "Philosophy of history asks two questions that are often run together: 
 
 {% include subject-summary.html %}
 
-The first question, about the course of events, is often called **speculative** philosophy of history, a name often meant as a reproach; the second **critical** or **analytic**. [C. D. Broad](/positioning/persons/b/broad/) used the two words in 1924 for two kinds of philosophy in general, and they were later carried over to history ([Jouni-Matti Kuukkanen](#kuukkanen-2026), 2026). The name *philosophy of history* itself is said to come from Voltaire ([Anthony Jensen](#jensen-iep)).
+Two questions are often run together in the philosophy of history. The one about the course of events is often called **speculative** philosophy of history, a name often meant as a reproach; the one about how the past is known and told, **critical** or **analytic**. [C. D. Broad](/positioning/persons/b/broad/) used the two words in 1924 for two kinds of philosophy in general, and they were later carried over to history ([Jouni-Matti Kuukkanen](#kuukkanen-2026), 2026). The name *philosophy of history* itself is said to come from Voltaire ([Anthony Jensen](#jensen-iep)).
 
 An example of the critical question is [Arthur Danto](#danto-1965)'s (1965): "The Thirty Years' War began in 1618" could not have been said in 1618, since nobody knew how long the war would last. Historians, Danto holds, describe events in the light of what came after.
 

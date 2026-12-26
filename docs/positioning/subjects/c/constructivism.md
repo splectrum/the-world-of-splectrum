@@ -1,11 +1,11 @@
 ---
 layout: default
-lastmod: 2026-12-25
+lastmod: 2026-12-26
 title: "Constructivism"
 description: "Constructivism, the epistemology that knowledge is built to fit experience, not to mirror reality, from Piaget and von Glasersfeld to its social variants."
 index_name: "Constructivism"
 field: "epistemology, psychology of learning"
-summary: "Constructivism is the epistemological position that knowledge is not received ready-made from a mind-independent world but built by the knower to fit its own experience. Its lines run from Jean Piaget's genetic epistemology to Ernst von Glasersfeld's radical constructivism, which puts viability in place of truth, with trivial and social variants beside it and the charge of solipsism against it."
+summary: "Constructivism is the view that knowledge is not received ready-made from the world but built by the knower."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Constructivism
@@ -14,9 +14,9 @@ summary: "Constructivism is the epistemological position that knowledge is not r
 
 {% include subject-summary.html %}
 
-It is a claim about the origin and warrant of knowledge — where it comes from and what makes it good — and its home discipline is epistemology and the psychology of learning, not metaphysics. The *constructive* stance in metaphysics is something else: there the philosopher builds a system to describe a structure taken to be already there ([the constructive branch](/positioning/subjects/m/metaphysics/the-constructive-branch/)).
+Constructivism is a claim about the origin and warrant of knowledge, where it comes from and what makes it good: the knower builds it, to fit their own experience. Its home discipline is epistemology and the psychology of learning, not metaphysics. The *constructive* stance in metaphysics is something else: there the philosopher builds a system to describe a structure taken to be already there ([the constructive branch](/positioning/subjects/m/metaphysics/the-constructive-branch/)).
 
-Constructivists differ on how far the construction goes: whether what is built still corresponds to a reality, or whether that claim is given up.
+Its lines run from [Jean Piaget](/positioning/persons/p/piaget/)'s *genetic epistemology* to [Ernst von Glasersfeld](/positioning/persons/v/von-glasersfeld/)'s *radical constructivism*. Constructivists differ on how far the construction goes: whether what is built still corresponds to a reality, or whether that claim is given up.
 
 ---
 

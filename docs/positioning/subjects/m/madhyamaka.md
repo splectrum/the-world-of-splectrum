@@ -1,11 +1,11 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-26
 title: "Madhyamaka"
 description: "Madhyamaka, the Buddhist Middle Way after Nāgārjuna: emptiness, the two truths, how to argue for them, critics, Tibet and China, and modern readings."
 index_name: "Madhyamaka"
 field: "Buddhist philosophy"
-summary: "Madhyamaka, the Middle Way, is the school of Buddhist philosophy that grew from Nāgārjuna. It teaches emptiness: nothing has a nature all its own, because everything depends on other things, and this is no denial that things exist. It distinguishes two truths, conventional and ultimate. Buddhapālita, Bhāviveka and Candrakīrti differed over how one can argue for such a view, and Tsongkhapa and others in Tibet over what it denies."
+summary: "Madhyamaka, the Middle Way, is the school of Buddhist philosophy that teaches emptiness: nothing has a nature all its own, because everything depends on other things."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Madhyamaka

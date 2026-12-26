@@ -1,12 +1,12 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-26
 title: "Cognition"
 description: "Cognition across its fields: cognitive science and its rival accounts, the brain, the mind in philosophy, growing up, animals, cells and machines."
 index_name: "Cognition"
 field: "meta subject"
 meta_subject: true
-summary: "Cognition, from the Latin for getting to know, is used of human thinking and knowing, of what brains and computers do with information, and, disputedly, of what every living thing does to stay alive. This meta subject gathers the work under that word: cognitive science and its rival accounts, the brain, the mind in philosophy, learning and growing up, language, animals and cells."
+summary: "Cognition is thinking and knowing, in people and, on wider uses of the word, in animals, cells and machines. This meta subject gathers how the sciences and philosophy understand it."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Cognition
@@ -15,7 +15,7 @@ summary: "Cognition, from the Latin for getting to know, is used of human thinki
 
 {% include subject-summary.html %}
 
-The word has no agreed definition: narrow uses, which keep it close to human reasoning, and wide ones, which take in every living thing, stand side by side.
+The word *cognition* has no agreed definition: narrow uses, which keep it close to human reasoning, and wide ones, which take in every living thing, stand side by side.
 
 **[Cognitive science](/positioning/subjects/c/cognition/cognitive-science/)** asks what the word covers and what kind of thing cognition is: computation over symbols, the work of neural networks (*connectionism*), a *dynamical system*, something done with body and world (*embodied cognition*), prediction, or what every living thing does.
 

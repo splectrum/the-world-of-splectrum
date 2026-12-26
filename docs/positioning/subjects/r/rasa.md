@@ -1,11 +1,11 @@
 ---
 layout: default
-lastmod: 2026-12-25
+lastmod: 2026-12-26
 title: "Rasa"
 description: "Rasa, the Indian theory of aesthetic flavour: Bharata's Natya Shastra, suggestion, the debate over where rasa is, Abhinavagupta, and devotional rasa."
 index_name: "Rasa"
 field: "philosophy, aesthetics"
-summary: "Rasa, *taste* or *flavour*, is the central concept of classical Indian aesthetics: the savour an audience tastes in a drama or a poem. The theory begins in Bharata's Natya Shastra, with eight rasas such as the comic and the terrible. Anandavardhana held that rasa can only be suggested (*dhvani*). Whether it lies in the character or in the spectator was long debated; for Abhinavagupta, who built on Bhatta Nayaka, it is the spectator's tasting."
+summary: "Rasa is the central concept of classical Indian aesthetics: the savour an audience tastes in a drama or a poem."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Rasa
@@ -14,7 +14,7 @@ summary: "Rasa, *taste* or *flavour*, is the central concept of classical Indian
 
 {% include subject-summary.html %}
 
-The Sanskrit word means juice, sap, essence and flavour ([Tuske](#tuske-2025), 2025). The classical theory was made for the theatre and then for poetry; painting and music come up only in passing ([Pollock](#pollock-2016), 2016). [Sheldon Pollock](#pollock-2016) (2016) has collected and translated its main texts.
+The Sanskrit word *rasa* means juice, sap, essence and flavour ([Tuske](#tuske-2025), 2025). In classical Indian aesthetics it names what an audience tastes in a play. The classical theory was made for the theatre and then for poetry; painting and music come up only in passing ([Pollock](#pollock-2016), 2016). [Sheldon Pollock](#pollock-2016) (2016) has collected and translated its main texts.
 
 ---
 

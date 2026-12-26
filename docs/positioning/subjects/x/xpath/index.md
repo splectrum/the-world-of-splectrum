@@ -1,11 +1,11 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-26
 title: "XPath (XML Path Language)"
 description: "XPath, the XML Path Language for navigating tree-structured documents: location paths of steps along axes that select nodes, grown into a query language."
 index_name: "XPath"
 field: "query language, software engineering"
-summary: "XPath, the XML Path Language, is a language for navigating and selecting within tree-structured documents: a location path of steps returns the nodes that match. Defined by the W3C in 1999 with James Clark and Steven DeRose as editors, it began as the addressing core shared by XSLT and XPointer and grew, alongside XQuery, into a full query language for trees."
+summary: "XPath is a language for finding and selecting parts of tree-structured documents, such as those written in XML."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > XPath (XML Path Language)
@@ -14,7 +14,7 @@ summary: "XPath, the XML Path Language, is a language for navigating and selecti
 
 {% include subject-summary.html %}
 
-The organising idea is the location path: navigation expressed as steps along **axes**. `/catalog/book/title` reads like a file path, but the model beneath is richer — each step chooses an **axis** (which direction to move: child, descendant, ancestor, parent, sibling, attribute, self…), a **node test** (which nodes to keep), and optional **predicates** (conditions). XPath turns "where in this structure" into a precise, composable expression.
+The organising idea of XPath is the location path: navigation expressed as steps along **axes**. `/catalog/book/title` reads like a file path, but the model beneath is richer — each step chooses an **axis** (which direction to move: child, descendant, ancestor, parent, sibling, attribute, self…), a **node test** (which nodes to keep), and optional **predicates** (conditions). XPath turns "where in this structure" into a precise, composable expression.
 
 ## Origin
 

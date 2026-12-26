@@ -1,11 +1,11 @@
 ---
 layout: default
-lastmod: 2026-12-25
+lastmod: 2026-12-26
 title: "Translation theory"
 description: "Translation theory: word for word or sense for sense, domestication and foreignisation, equivalence, purpose, the untranslatable and machines."
 index_name: "Translation theory"
 field: "translation studies, philosophy of language"
-summary: "Translation theory asks what it is to say in one language what was said in another: what is carried across, what is left behind, and whose language is served. Its questions run from word-for-word against sense-for-sense in Cicero and Jerome, through Schleiermacher's two methods, to equivalence, the purpose of a translation, the untranslatable, and machine translation."
+summary: "Translation theory asks what it is to say in one language what was said in another: what is carried across, what is left behind, and whose language is served."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Translation theory

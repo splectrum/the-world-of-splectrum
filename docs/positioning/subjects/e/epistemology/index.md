@@ -1,20 +1,20 @@
 ---
 layout: default
-title: "Epistemology — the naturalistic turn"
-description: "Epistemology and its naturalistic turn: Gettier, Quine, reliabilism, social and feminist epistemology, and knowledge-first epistemology."
-lastmod: 2026-12-24
-index_name: "Epistemology — the naturalistic turn"
+title: "Epistemology"
+description: "Epistemology, the theory of knowledge: Gettier, scepticism, Quine and the naturalistic turn, reliabilism, social and feminist epistemology, and knowledge-first epistemology."
+lastmod: 2026-12-26
+index_name: "Epistemology"
 field: "philosophy, history of ideas"
-summary: "Epistemology asks what knowledge is, how one comes to it, and when one may believe something. In the twentieth century its naturalistic turn asked how much of this should be left to the sciences of the mind and of society: Quine's naturalised epistemology, Goldman's reliabilism and social epistemology. Since Edmund Gettier's counterexamples of 1963 no definition of knowledge has been widely accepted; knowledge-first epistemology takes knowledge itself as basic."
+summary: "Epistemology, the theory of knowledge, asks what knowledge is, how one comes to it, and when one may believe something."
 ---
 
-[Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Epistemology — the naturalistic turn
+[Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Epistemology
 
-# Epistemology — the naturalistic turn
+# Epistemology
 
 {% include subject-summary.html %}
 
-The **naturalistic turn** holds that the theory of knowledge should draw on the sciences that study how people in fact come to their beliefs. Where knowledge comes from, reason (*rationalism*) or experience (*empiricism*), is told under [cognition in core philosophy](/positioning/subjects/c/cognition/philosophy/core/).
+Whether we know anything at all, and where the chain of reasons ends, are old questions of epistemology. Since Edmund Gettier's counterexamples of 1963 no definition of knowledge has been widely accepted. The **naturalistic turn** holds that the theory of knowledge should draw on the sciences that study how people in fact come to their beliefs. Social and feminist epistemology turn to what knowers owe to one another and to their place in society. Most of the work told here is from the second half of the twentieth century and later; where knowledge comes from, reason (*rationalism*) or experience (*empiricism*), is told under [cognition in core philosophy](/positioning/subjects/c/cognition/philosophy/core/).
 
 ---
 

@@ -1,11 +1,11 @@
 ---
 layout: default
-lastmod: 2026-12-25
+lastmod: 2026-12-26
 title: "Cosmopolitics"
 description: "Cosmopolitics, Isabelle Stengers's question of how diverging worlds can live together with none as judge: ecology of practices, the idiot, Latour's use."
 index_name: "Cosmopolitics"
 field: "philosophy of science, political ecology"
-summary: "Cosmopolitics is Isabelle Stengers's name for the question of how very different practices and worlds can live together without one standard to rank them. The *cosmos* is for her not an order given in advance but the unknown that these diverging worlds make up, and her proposal is to slow down the building of one common world. Its terms include the ecology of practices, reciprocal capture, the idiot and a critique of tolerance; Bruno Latour took the word over for the building of a common world."
+summary: "Cosmopolitics is the question of how very different practices and worlds can live together without one standard to rank them."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Cosmopolitics
@@ -14,7 +14,7 @@ summary: "Cosmopolitics is Isabelle Stengers's name for the question of how very
 
 {% include subject-summary.html %}
 
-The concept is [Isabelle Stengers](/positioning/persons/s/stengers/)'s. *Cosmos* names the unknown constituted by multiple divergent worlds, not the unified citizen-world of Kantian cosmopolitanism; *politics* names the question of their coexistence. [Stengers](#stengers-2005a) disclaims any connection to [Kant](/positioning/persons/k/kant/).
+Cosmopolitics, in the sense meant here, is a concept of [Isabelle Stengers](/positioning/persons/s/stengers/)'s. *Cosmos* names the unknown constituted by multiple divergent worlds, not the unified citizen-world of Kantian cosmopolitanism; *politics* names the question of their coexistence. [Stengers](#stengers-2005a) disclaims any connection to [Kant](/positioning/persons/k/kant/).
 
 She set it out in [*Cosmopolitiques*](#stengers-1996), seven short books of 1996–97, in English in two volumes. The first six work through the sciences, from classical physics and quantum mechanics to biology; the seventh, *The Curse of Tolerance*, draws the political conclusion. A short statement is ["The Cosmopolitical Proposal"](#stengers-2005a) (2005).
 

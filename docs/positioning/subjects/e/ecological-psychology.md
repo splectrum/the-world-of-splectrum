@@ -1,11 +1,11 @@
 ---
 layout: default
-lastmod: 2026-12-25
+lastmod: 2026-12-26
 title: "Ecological psychology"
 description: "Ecological psychology, the school of James and Eleanor Gibson: direct perception, information in the light, affordances, and its critics from Marr on."
 index_name: "Ecological psychology"
 field: "perceptual psychology"
-summary: "Ecological psychology is the school of James J. Gibson and Eleanor J. Gibson, which studies an animal and its surroundings together and not the mind by itself. To perceive, on this view, is not to build a picture in the head but to pick up information that is already there in the light, and what we perceive first is what our surroundings offer us (*affordances*). Most vision science holds instead that the brain has to work out what is there from too little."
+summary: "Ecological psychology studies perceiving as something an animal does in its surroundings, and holds that it picks up what is there instead of building a picture of it in the head."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Ecological psychology
@@ -14,7 +14,7 @@ summary: "Ecological psychology is the school of James J. Gibson and Eleanor J. 
 
 {% include subject-summary.html %}
 
-The main text of the school is the last book of [James J. Gibson](/positioning/persons/g/gibson-j/), [*The Ecological Approach to Visual Perception*](#gibson-1979) (1979). His own path to it, from [1950](#gibson-1950) on, is told on his page. [Eleanor J. Gibson](/positioning/persons/g/gibson-e/) worked out its account of learning.
+Ecological psychology is the school of James and Eleanor Gibson. To perceive, it holds, is to pick up information that is already there in the light, and what the surroundings offer an animal it calls *affordances*. The main text of the school is the last book of [James J. Gibson](/positioning/persons/g/gibson-j/), [*The Ecological Approach to Visual Perception*](#gibson-1979) (1979). His own path to it, from [1950](#gibson-1950) on, is told on his page. [Eleanor J. Gibson](/positioning/persons/g/gibson-e/) worked out its account of learning.
 
 ---
 

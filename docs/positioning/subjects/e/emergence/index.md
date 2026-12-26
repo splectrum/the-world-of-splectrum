@@ -1,12 +1,12 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-26
 title: "Emergence"
 description: "Emergence: when a whole has properties its parts do not have, and what physicists, biologists, social scientists and philosophers mean by it."
 index_name: "Emergence"
 field: "meta subject"
 meta_subject: true
-summary: "Emergence is spoken of when a whole depends on its parts and yet has properties of its own. The word is used in physics, biology, the social sciences, computing and philosophy, and has no agreed definition. *Weak* emergence is mostly said of what follows from the parts but is surprising or hard to calculate, *strong* emergence of what cannot be derived from them even in principle."
+summary: "Emergence is spoken of when a whole depends on its parts and yet has properties of its own."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Emergence

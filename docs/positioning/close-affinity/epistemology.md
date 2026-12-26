@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-11-21
+lastmod: 2026-12-26
 title: "Epistemology"
 description: "Knowing as disclosed and private, stabilised by convergence, read across the disclosive and dissolving stances and the naturalistic and social turns."
 ---
@@ -54,4 +54,4 @@ Across the territory the dynamic surfaces in pieces. Disclosure carries the priv
 
 ---
 
-See also: [Epistemology — the naturalistic turn](/positioning/subjects/e/epistemology/) (subject) · [Metaphysics](/positioning/subjects/m/metaphysics/) (the perennial enterprise-stances) · [Ethics (close affinity)](/positioning/close-affinity/ethics/) — the same convergence, read in the holding of values · [Pluralism](/positioning/close-affinity/pluralism/)
+See also: [Epistemology](/positioning/subjects/e/epistemology/) (subject) · [Metaphysics](/positioning/subjects/m/metaphysics/) (the perennial enterprise-stances) · [Ethics (close affinity)](/positioning/close-affinity/ethics/) — the same convergence, read in the holding of values · [Pluralism](/positioning/close-affinity/pluralism/)

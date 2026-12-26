@@ -1,11 +1,11 @@
 ---
 layout: default
-lastmod: 2026-12-25
+lastmod: 2026-12-26
 title: "Philosophy of organism"
 description: "Whitehead's philosophy of organism: actual entities, prehension, creativity, two modes of perception and God, with its critics from Russell to Harman."
 index_name: "Philosophy of organism"
 field: "philosophy"
-summary: "The philosophy of organism is Alfred North Whitehead's system of metaphysics, set out in Process and Reality (1929). The world, on this view, does not consist of bits of matter that stay the same but of short events, *actual entities*, each of which takes up what went before (*prehension*) and makes something new of it (*creativity*). Theologians such as Charles Hartshorne and philosophers such as Isabelle Stengers took it up; critics object to its God, its *eternal objects* and its language."
+summary: "The philosophy of organism is a system of metaphysics in which the world consists not of lasting bits of matter but of short events, each of which takes up what went before and makes something new of it."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Philosophy of organism
@@ -14,7 +14,7 @@ summary: "The philosophy of organism is Alfred North Whitehead's system of metap
 
 {% include subject-summary.html %}
 
-[Alfred North Whitehead](/positioning/persons/w/whitehead/) used the word *organism* not only for living things. Everything concrete that lasts is for him an organism, down to the electron, and the plan of a larger organism shapes the smaller ones within it. An electron inside a living body, he held, follows the plan of that body and so differs from an electron outside it ([1925](#whitehead-1925)). The philosophy of organism is one form of [process philosophy](/positioning/subjects/p/process-philosophy/), which has others that do without Whitehead's system.
+[Alfred North Whitehead](/positioning/persons/w/whitehead/) set out the philosophy of organism in *Process and Reality* (1929). Whitehead used the word *organism* not only for living things. Everything concrete that lasts is for him an organism, down to the electron, and the plan of a larger organism shapes the smaller ones within it. An electron inside a living body, he held, follows the plan of that body and so differs from an electron outside it ([1925](#whitehead-1925)). The philosophy of organism is one form of [process philosophy](/positioning/subjects/p/process-philosophy/), which has others that do without Whitehead's system.
 
 ---
 

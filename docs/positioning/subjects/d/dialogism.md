@@ -1,11 +1,11 @@
 ---
 layout: default
-lastmod: 2026-12-25
+lastmod: 2026-12-26
 title: "Dialogism"
 description: "Bakhtin's dialogism and the Bakhtin Circle: the dialogic word, heteroglossia, polyphony, chronotope and carnival, the authorship question, its afterlife."
 index_name: "Dialogism"
 field: "philosophy, literary theory"
-summary: "Dialogism is the body of thought developed by Mikhail Bakhtin and the Bakhtin Circle in the Soviet Union from the 1920s on: meaning is never the work of a single voice, and the real unit of language is the utterance, addressed to someone and answering what came before. Its signature concepts are heteroglossia, double-voiced discourse, polyphony, the chronotope and carnival. Its central texts appeared under several names, Voloshinov's among them, and their authorship is disputed."
+summary: "Dialogism is the view that meaning is never the work of a single voice: whatever is said is addressed to someone and answers what came before."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Dialogism
@@ -14,7 +14,7 @@ summary: "Dialogism is the body of thought developed by Mikhail Bakhtin and the 
 
 {% include subject-summary.html %}
 
-The tradition's centre is [Mikhail Bakhtin](/positioning/persons/b/bakhtin/). For the Circle the utterance is an act of speech by someone, addressed to someone, answering what came before and anticipating a response, and every utterance is shaped through and through by its orientation toward others. Language lives, on this view, in the exchange between speakers, not in the abstract structures of grammar nor in the privacy of an individual mind. From this principle the Circle built a philosophy of language, a sociology of the sign, a theory of the novel, and an account of culture.
+Dialogism comes from [Mikhail Bakhtin](/positioning/persons/b/bakhtin/) and the Bakhtin Circle, in the Soviet Union from the 1920s on. For the Circle the utterance is an act of speech by someone, addressed to someone, answering what came before and anticipating a response, and every utterance is shaped through and through by its orientation toward others. Language lives, on this view, in the exchange between speakers, not in the abstract structures of grammar nor in the privacy of an individual mind. From this principle the Circle built a philosophy of language, a sociology of the sign, a theory of the novel, and an account of culture.
 
 ---
 

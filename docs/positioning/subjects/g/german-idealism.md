@@ -1,11 +1,11 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-26
 title: "German idealism"
 description: "German idealism: from Kant's transcendental idealism through Fichte and Schelling to Hegel's dialectic, its critics and its afterlife."
 index_name: "German idealism"
 field: "philosophy"
-summary: "German idealism is the philosophical movement that arose in response to Kant's critical philosophy, from the 1780s to the 1830s or 1840s. Fichte, Schelling and Hegel gave up the thing in itself that nobody can know. They asked how mind and world, freedom and nature belong together, and sought a philosophy that would show this as a whole."
+summary: "German idealism is the movement in philosophy that set out from Kant and sought to show how mind and world, freedom and nature belong together as one whole."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > German idealism
@@ -14,7 +14,7 @@ summary: "German idealism is the philosophical movement that arose in response t
 
 {% include subject-summary.html %}
 
-Its main figures after [Immanuel Kant](/positioning/persons/k/kant/) are [Fichte](/positioning/persons/f/fichte/), [Schelling](https://en.wikipedia.org/wiki/Friedrich_Wilhelm_Joseph_Schelling) and [Hegel](/positioning/persons/h/hegel/).
+German idealism arose in response to [Immanuel Kant](/positioning/persons/k/kant/)'s critical philosophy and lasted from the 1780s to the 1830s or 1840s. Its main figures after Kant are [Fichte](/positioning/persons/f/fichte/), [Schelling](https://en.wikipedia.org/wiki/Friedrich_Wilhelm_Joseph_Schelling) and [Hegel](/positioning/persons/h/hegel/), who gave up Kant's thing in itself, which nobody can know.
 
 ---
 

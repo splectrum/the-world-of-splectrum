@@ -1,11 +1,11 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-26
 title: "The Social Construction of Reality"
 description: "Social construction from Berger and Luckmann to Searle and Hacking: institutions, money, race, gender, scientific facts, power and agency."
 index_name: "Social construction of reality"
 field: "sociology, philosophy"
-summary: "The social construction of reality is the view that much of the world we take for granted, such as money, marriage or the law, exists because people act as they do and take it to exist. Peter Berger and Thomas Luckmann gave it its name in 1966. Others have said the same of kinds of people and even of scientific facts, and over this last claim there has been a long dispute."
+summary: "The social construction of reality is the view that much of the world we take for granted, such as money, marriage or the law, exists because people act as they do and take it to exist."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > The Social Construction of Reality

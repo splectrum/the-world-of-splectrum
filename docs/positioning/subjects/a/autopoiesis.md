@@ -1,11 +1,11 @@
 ---
 layout: default
-lastmod: 2026-12-25
+lastmod: 2026-12-26
 title: "Autopoiesis"
 description: "Autopoiesis, Humberto Maturana and Francisco Varela's theory of life as self-making: closure, structural coupling, the observer, Luhmann and the critics."
 index_name: "Autopoiesis"
 field: "biology, systems theory"
-summary: "Autopoiesis is the theory that life is the maintenance of a self-producing organisation, not a matter of what it is made of: a living system generates the components that constitute the very network that produces them. The word is Humberto Maturana's and the theory his and Francisco Varela's; with it go the ideas of operational closure and structural coupling, and Niklas Luhmann carried it into social theory."
+summary: "Autopoiesis is the theory that a living system is one that continuously produces itself: a network of processes making the very components that keep it going."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Autopoiesis
@@ -14,7 +14,7 @@ summary: "Autopoiesis is the theory that life is the maintenance of a self-produ
 
 {% include subject-summary.html %}
 
-The word is Greek, *auto* = self, *poiesis* = making. [Humberto Maturana](/positioning/persons/m/maturana/) coined it, and he and [Francisco Varela](/positioning/persons/v/varela/) worked out the theory in Santiago in the early 1970s. Its roots lie in Maturana's neurophysiology of vision — at MIT he was one of the authors of [a study of the frog's eye](#lettvin-1959) (1959), and work on pigeons followed. In [1970](#maturana-1970) he described the nervous system as closed in its working. [*Autopoiesis and Cognition*](#maturana-1980) (1980) reprints *Biology of Cognition* of 1970 and the essay of 1972 that sets out the theory, and [*The Tree of Knowledge*](#maturana-1984) (1984) presents it to a broader audience.
+The word *autopoiesis* is made from Greek, *auto* = self, *poiesis* = making: what lives, on this theory, is what makes itself. [Humberto Maturana](/positioning/persons/m/maturana/) coined the word, and he and [Francisco Varela](/positioning/persons/v/varela/) worked out the theory in Santiago in the early 1970s. Its roots lie in Maturana's neurophysiology of vision — at MIT he was one of the authors of [a study of the frog's eye](#lettvin-1959) (1959), and work on pigeons followed. In [1970](#maturana-1970) he described the nervous system as closed in its working. [*Autopoiesis and Cognition*](#maturana-1980) (1980) reprints *Biology of Cognition* of 1970 and the essay of 1972 that sets out the theory, and [*The Tree of Knowledge*](#maturana-1984) (1984) presents it to a broader audience.
 
 ---
 

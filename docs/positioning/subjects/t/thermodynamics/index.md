@@ -1,11 +1,11 @@
 ---
 layout: default
-lastmod: 2026-12-25
+lastmod: 2026-12-26
 title: "Thermodynamics"
 description: "Thermodynamics, the physics of heat, work and entropy: its laws, statistical mechanics, and pages on entropy, information, quantum systems and black holes."
 index_name: "Thermodynamics"
 field: "physics"
-summary: "Thermodynamics is the physics of heat, work and *entropy*. It began in 1824 with Sadi Carnot's question of how much work a heat engine can give; Rudolf Clausius and Lord Kelvin stated its first two laws: that energy is conserved and, as it is now put, that the entropy of an isolated system does not decrease. *Statistical mechanics*, chiefly the work of Ludwig Boltzmann and Josiah Willard Gibbs, explains them by the motions of very many molecules, and how far that explanation reaches is disputed."
+summary: "Thermodynamics is the physics of heat, work and *entropy*."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Thermodynamics
@@ -14,7 +14,9 @@ summary: "Thermodynamics is the physics of heat, work and *entropy*. It began in
 
 {% include subject-summary.html %}
 
-Clausius and Kelvin stated the first and second laws around 1850, when it was not yet settled that matter is made of atoms, and the laws outlived the discovery that it is, though the second then turned out to hold only on the average. [Albert Einstein](#einstein-1919) (1919) called thermodynamics a *principle theory*: it does not build its objects up from a supposed structure but asks what must hold everywhere, starting from the fact that "perpetual motion never occurs in ordinary experience". A *constructive* theory begins from the parts, as the kinetic theory of gases does with its molecules. The laws are used for steam engines, living cells, computers and black holes.
+Thermodynamics began in 1824 with Sadi Carnot's question of how much work a heat engine can give. Rudolf Clausius and Lord Kelvin stated its first two laws around 1850: that energy is conserved and, as it is now put, that the entropy of an isolated system does not decrease. *Statistical mechanics*, chiefly the work of [Ludwig Boltzmann](/positioning/persons/b/boltzmann/) and [Josiah Willard Gibbs](/positioning/persons/g/gibbs/), explains them by the motions of very many molecules, and how far that explanation reaches is disputed.
+
+When the two laws were stated it was not yet settled that matter is made of atoms, and they outlived the discovery that it is, though the second then turned out to hold only on the average. [Albert Einstein](#einstein-1919) (1919) called thermodynamics a *principle theory*: it does not build its objects up from a supposed structure but asks what must hold everywhere, starting from the fact that "perpetual motion never occurs in ordinary experience". A *constructive* theory begins from the parts, as the kinetic theory of gases does with its molecules. The laws are used for steam engines, living cells, computers and black holes.
 
 What the theory is about is described in more than one way. In textbooks it is mostly about *equilibrium*, the state that a system left to itself settles into, and about the few quantities, such as pressure, volume and temperature, that describe it. The second law is also often said to give time its direction. For [Max Planck](/positioning/persons/p/planck/) it states that processes in nature cannot be undone; [Jos Uffink](#uffink-2001) (2001) argues that it "has nothing to do with the arrow of time", and that Clausius, Kelvin and later authors did not all state the same law. For [David Wallace](#wallace-2014) (2014) thermodynamics says which changes can be brought about with given means.
 

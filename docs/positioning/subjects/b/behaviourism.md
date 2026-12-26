@@ -1,11 +1,11 @@
 ---
 layout: default
-lastmod: 2026-12-25
+lastmod: 2026-12-26
 title: "Behaviourism"
 description: "Behaviourism, psychology as the study of behaviour: classical and operant conditioning, Watson, Skinner, logical behaviourism and the cognitive revolution."
 index_name: "Behaviourism"
 field: "psychology"
-summary: "Behaviourism is the movement that made psychology the study of behaviour that can be observed, with *conditioning* as the main form of learning. John Watson launched it in 1913 and from 1915 built it on Pavlov's conditioning, and B. F. Skinner gave it its best-known later form, *operant conditioning* and *radical behaviourism*. From the mid-1950s the cognitive revolution turned psychology back to the mind. Behaviourist methods are still used, above all in applied behaviour analysis."
+summary: "Behaviourism is the movement that made psychology the study of what people and animals do, explained by what happens to them and not by what goes on in their minds."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Behaviourism
@@ -14,7 +14,7 @@ summary: "Behaviourism is the movement that made psychology the study of behavio
 
 {% include subject-summary.html %}
 
-Behaviourism holds that psychology should study what people and animals do, and explain it by what happens to them, and that what people report on looking into their own minds (*introspection*) is no evidence. The word is also used for a view in philosophy about what statements on the mind mean, told below ([George Graham](#graham-2023)).
+In 1913 [John B. Watson](/positioning/persons/w/watson/) declared that psychology may study only what can be observed. What people report on looking into their own minds (*introspection*) is for behaviourists no evidence. [B. F. Skinner](/positioning/persons/s/skinner/) gave behaviourism a later form, *radical behaviourism*. The word is also used for a view in philosophy about what statements on the mind mean, told below ([George Graham](#graham-2023)).
 
 ---
 

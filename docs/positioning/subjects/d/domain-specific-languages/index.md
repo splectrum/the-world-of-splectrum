@@ -1,11 +1,11 @@
 ---
 layout: default
-lastmod: 2026-12-25
+lastmod: 2026-12-26
 title: "Domain-Specific Languages (DSL)"
 description: "What a domain-specific language (DSL) is: a computer language for one problem area, such as SQL; its history, what restriction gains, and its critics."
 index_name: "Domain-specific languages (DSL)"
 field: "software engineering, notation"
-summary: "A domain-specific language (DSL) is a computer language made for one problem area and not for every kind of program: SQL for databases, CSS for the look of web pages, regular expressions for patterns in text. It gives up generality to say more, more briefly, within its field. A DSL is called *internal*, in Martin Fowler's terms, when it is built inside another language, and *external* when it has a syntax of its own. Older notations, such as those of music and chemistry, are often compared with DSLs."
+summary: "A domain-specific language (DSL) is a computer language made for one problem area and not for every kind of program, such as SQL for databases or CSS for the look of web pages."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Domain-Specific Languages (DSL)
@@ -13,6 +13,8 @@ summary: "A domain-specific language (DSL) is a computer language made for one p
 # Domain-Specific Languages (DSL)
 
 {% include subject-summary.html %}
+
+SQL, CSS and regular expressions, which describe patterns in text, are domain-specific languages: each gives up generality to say more, more briefly, within its field. Such a language is called *internal*, in Martin Fowler's terms, when it is built inside another language, and *external* when it has a syntax of its own. Older notations, such as those of music and chemistry, are often compared with them.
 
 Two pages go further: [Making a domain-specific language](/positioning/subjects/d/domain-specific-languages/making-a-dsl/), on the ways to build one, when it pays and what it costs; and [Notation beyond software](/positioning/subjects/d/domain-specific-languages/the-pattern-beyond-software/), on chemical and botanical names, mathematical and musical notation, and whether notation shapes thought.
 

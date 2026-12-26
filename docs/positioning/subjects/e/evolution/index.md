@@ -1,12 +1,12 @@
 ---
 layout: default
-lastmod: 2026-12-25
+lastmod: 2026-12-26
 title: "Evolution"
 description: "What evolution means in each field that uses the word: biology, astronomy, chemistry, physics, language, culture, economics, technology and philosophy."
 index_name: "Evolution"
 field: "meta subject"
 meta_subject: true
-summary: "Evolution is spoken of in biology, and also of stars, minerals, molecules, languages, cultures, economies, technologies, sciences and the universe. The word has two main senses: *unfolding*, in which one thing changes in the course of its history, and *descent with modification*, Darwin's phrase, in which a population changes over generations. Before Spencer the word mostly meant the first. Fields that use the second dispute how far their own case is Darwinian."
+summary: "Evolution is spoken of in biology, and also of stars, minerals, languages, cultures, technologies and the universe. This meta subject gathers what the word means in each field."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Evolution
@@ -15,7 +15,7 @@ summary: "Evolution is spoken of in biology, and also of stars, minerals, molecu
 
 {% include subject-summary.html %}
 
-On these pages the two senses are told apart as follows. A star, a planet's minerals or the universe *unfolds*: there is one thing with one history, and no parents and offspring. This history is told in two ways. Either many cases at different stages are compared, and one course of life is read off them, as with stars and, for [Spengler](/positioning/persons/s/spengler/), with civilisations; the pages call this *morphology*, [Goethe](/positioning/persons/g/goethe/)'s word for the study of living form. Or there is a single history that runs in one direction, as in [Spencer](/positioning/persons/s/spencer/)'s law of progress; the pages call this the *arrow*. Species, and on many accounts words, customs and techniques, change by *descent with modification*: they are passed on with differences, and some variants spread more than others.
+The word *evolution* has two main senses: *unfolding*, in which one thing changes in the course of its history, and *descent with modification*, Darwin's phrase, in which a population changes over generations. Fields that use the second dispute how far their own case is Darwinian. On these pages the two senses are told apart as follows. A star, a planet's minerals or the universe *unfolds*: there is one thing with one history, and no parents and offspring. This history is told in two ways. Either many cases at different stages are compared, and one course of life is read off them, as with stars and, for [Spengler](/positioning/persons/s/spengler/), with civilisations; the pages call this *morphology*, [Goethe](/positioning/persons/g/goethe/)'s word for the study of living form. Or there is a single history that runs in one direction, as in [Spencer](/positioning/persons/s/spencer/)'s law of progress; the pages call this the *arrow*. Species, and on many accounts words, customs and techniques, change by *descent with modification*: they are passed on with differences, and some variants spread more than others.
 
 The word is older than the theory of species. It meant the unrolling of a scroll and then the growth of an embryo before it was used of species, and [Darwin](/positioning/persons/d/darwin/) did not use the noun in the *Origin* of 1859. His theory, evolution by natural selection, is told under [Darwinism](/positioning/subjects/d/darwinism/).
 

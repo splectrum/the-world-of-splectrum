@@ -2,10 +2,10 @@
 layout: default
 title: "Metaphysics"
 description: "Metaphysics: being, universals, modality, time and mind, sorted by what one can do with such questions, with thinkers from India and China."
-lastmod: 2026-12-24
+lastmod: 2026-12-26
 index_name: "Metaphysics"
 field: "philosophy, history of ideas"
-summary: "Metaphysics is the inquiry into the most general features of reality: what there is, and what it is like at the deepest level, from being, existence and substance to cause, identity, possibility and time. The subject sorts it by what people have thought one can do with such questions: construction, critique, disclosure, deflation and genealogy."
+summary: "Metaphysics is the inquiry into the most general features of reality: what there is, and what it is like at the deepest level."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Metaphysics
@@ -14,7 +14,7 @@ summary: "Metaphysics is the inquiry into the most general features of reality: 
 
 {% include subject-summary.html %}
 
-Among its problems are **universals** (do two white things share one thing, whiteness?), **modality** (could things have been otherwise?), **time** (does it pass, or only seem to?), and **mind and body** (is the mind something beside the body?); **ontology** is the study of what there is. The word goes back to an editor who gave certain books of Aristotle a title meaning the ones after the *Physics*. What holds the field together is hard to say ([Peter van Inwagen, Meghan Sullivan and Sara Bernstein](#van-inwagen-2023), 2023).
+Among the problems of metaphysics are **universals** (do two white things share one thing, whiteness?), **modality** (could things have been otherwise?), **time** (does it pass, or only seem to?), and **mind and body** (is the mind something beside the body?); **ontology** is the study of what there is. The word goes back to an editor who gave certain books of Aristotle a title meaning the ones after the *Physics*. What holds the field together is hard to say ([Peter van Inwagen, Meghan Sullivan and Sara Bernstein](#van-inwagen-2023), 2023).
 
 One can sort the field by its questions or by its schools. Here it is sorted by what thinkers hold one can do with such questions. This sorting is the work of this site and no common doctrine. That gives five **stances**, as they are called here, and two further pages for what does not fit them.
 
