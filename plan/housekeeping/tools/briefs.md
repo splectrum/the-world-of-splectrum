@@ -21,13 +21,12 @@ One note per person, `plan/housekeeping/work/<batch>/<name>-notes.md`, at most 8
 
 Read first, whole: `process/page-structure.md` § Person page and Conventions, `tone-of-voice/tone-of-voice.md`, `standards.md`, `positioning-section.md`, and the two models. Judge by the rules, not by what the pages have in common.
 
-- Does the opening say who this is? Is the life one short paragraph?
-- Can each idea be found by its usual name, and is it stated plainly before any example, question or image?
+- Does the page meet § Person page, line by line: description, life, ideas, what is too much?
 - Is a bold term defined in its first sentence?
 - Is a disputed claim ascribed in every sentence that states it? (The commonest fault: ascribed in one sentence, bare in the next.)
 - Does a heading under *Criticism* state the objection?
-- Does the description line (`summary:`) only say who this is and what they are known for, in at most 50 words? A view in it is ascribed ("held that", "for whom"): it is also the index entry.
-- Do pronouns refer clearly? Does the description say anything the body does not deal with? Is there a loose last sentence?
+- Is a view in the description line (`summary:`) ascribed ("held that", "for whom")? It is also the index entry.
+- Do pronouns refer clearly? Is there a loose last sentence?
 - Lost: main ideas of the version at HEAD or of the note that are missing. Inbound: points a linking page relies on that are missing or hidden. Too much: disputes, timelines, detail that no page uses.
 
 Per page at most 300 words: verdict, then each fault with the exact sentence and a proposed wording. A clean page is a valid result.

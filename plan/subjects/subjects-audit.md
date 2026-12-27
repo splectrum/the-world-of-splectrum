@@ -1,3 +1,5 @@
+> **Note (Jules, 2026-12-27):** the rule has changed since: a subject exists because the site requires it or because Jules has approved it (`process/page-structure.md`, *Which subjects*).
+>
 > **Note (Jules, 2026-12-22):** whether a subject is linked from SPLectrum's own pages is immaterial; the only question is its value to the project. The "under-linked" notes below are not recommendations.
 
 # Subjects audit: value to the SPLectrum project

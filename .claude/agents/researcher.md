@@ -10,7 +10,7 @@ You do research for the SPLectrum site (Jekyll, under `docs/`). Your output is a
 
 ## Before starting
 
-- Read `tone-of-voice/positioning-section.md` ("Headlines, not details"; person-page scope; who earns a person page) and `process/backing-flows-down.md`.
+- Read `tone-of-voice/positioning-section.md` ("Headlines, not details"; who earns a person page), `process/page-structure.md` (§ Person page: what a person page holds) and `process/backing-flows-down.md`.
 - For keyword work, read `process/keyword-doorways.md` (rule 5: check the word).
 - Check what the site already holds: grep `docs/` for every name and topic before researching it. Report existing pages and slugs, and watch for same-surname collisions.
 - Read `process/working-notes.md` for where notes live and how they are marked. Use an existing note as the model for format, e.g. `plan/evolution-follow-on/nonwestern-research.md`. A note states its marks at the top.
@@ -19,7 +19,7 @@ You do research for the SPLectrum site (Jekyll, under `docs/`). Your output is a
 
 - **Mark every claim.** [C] checked against a source you actually opened, with the source named; [U] unverified — memory, a search summary, or a secondary paraphrase you could not open. Never upgrade [U] to [C] without opening the source. Quote wording as found.
 - **Primary where it matters.** For a quotation, an attribution or a date that a page will state, go to the text itself (edition, translation, page or section) — secondary summaries get these wrong.
-- **Headlines, not details.** SPLectrum is about the big picture. Propose detail only for what a page on this site leans on (name the page) or what matters to a SPLectrum theme (name it: the seed principles, Reality, the glossary's terms, an open strand); propose everything else as a summary of one to three sentences. Research what shapes how a thinker or subject is understood; note scholarly disputes over details only when they change the headline, and say so.
+- **Headlines, not details.** SPLectrum is about the big picture. What a person or subject page holds is written out in `process/page-structure.md` (§ Person page, § Subject page): propose a main idea, or a point a page on this site leans on (name the page). A dispute is proposed only where it serves the ideas; an idea a subject tells is proposed for the subject, not for the person page.
 - **Word test.** Separate a tradition's or author's own term from a translator's or later reader's choice.
 - **No priority claims.** "X anticipated Darwin" and the like are reception, reported as such with their critics.
 - **Placement after research.** End with a placement proposal as options, not decisions, and a discard list. No page by default.
