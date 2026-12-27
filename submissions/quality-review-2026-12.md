@@ -5,7 +5,127 @@ date: 2026-12-27
 
 # Quality of person and subject pages — review 2026-12
 
-Each person and subject page scored on its own terms, on the template `process/reviews/persons-and-subjects-quality.md`: eight aspects, 1–5 each, verdict from the lowest. This note collects the slices; the layer-wide synthesis comes once all are in. No sources were checked; accuracy items are flags for a research round.
+Each person and subject page scored on its own terms, on the template `process/reviews/persons-and-subjects-quality.md`: eight aspects, 1–5 each, verdict from the lowest of aspects 1–7. No sources were checked; accuracy items are flags for a research round.
+
+What is where:
+- this note: the layer-wide synthesis (below), then the calibration slice as it was run;
+- `quality-review-2026-12/scores.md`: all 567 pages, worst first;
+- `quality-review-2026-12/slice-01.md` to `slice-15.md`: the briefing per slice, each with its scores, patterns, simple fixes, accuracy flags, three things that matter most, notes on the rubric and one benchmark.
+
+## The full run (567 pages, rubric v2, `main` of 2026-12-27)
+
+The whole layer: 379 persons and 188 subject pages, read in 15 slices of 31 to 43 pages, each a subject bundle with the persons its pages discuss, plus the 33 calibration pages. Every reader's verdict matched the rule on every page.
+
+**In one paragraph.** The layer is in good shape and evenly so: 401 pages are fine (71%), 151 need targeted fixes, 15 need repair, none a rewrite. The mean of aspects 1–7 is 4.56, and no slice averages below 4.47. Person pages are the strong half (293 of 379 fine, one repair); subject pages carry 14 of the 15 repairs. 23 pages score 5 on every aspect. What holds the rest back is not knowledge, voice or sourcing: it is three habits, each fixable in a sweep, and one generation of subject pages that the rework has not reached yet.
+
+### Aspect averages
+
+| # | Aspect | All | Persons | Subjects |
+|---|---|---|---|---|
+| 1 | Front matter, opening, form | 4.68 | 4.83 | 4.40 |
+| 2 | Breadth | 4.72 | 4.84 | 4.50 |
+| 3 | Clarity | **4.12** | 4.19 | 3.99 |
+| 4 | Proportion | 4.52 | 4.65 | 4.26 |
+| 5 | Neutral voice | 4.75 | 4.85 | 4.56 |
+| 6 | Say it once, scope | 4.58 | 4.59 | 4.56 |
+| 7 | References, links | 4.58 | 4.69 | 4.37 |
+| 8 | Accuracy signals | 4.62 | 4.67 | 4.50 |
+
+Neutral voice and breadth are the strongest aspects: the layer reads as reference, and it covers its subjects. Clarity is the weakest everywhere, below 5 on 402 of 567 pages, and it is the lowest aspect on 79 of the 166 pages that are not fine.
+
+**Verdicts.** Persons: 293 fine, 85 targeted, 1 repair. Subjects: 108 fine, 66 targeted, 14 repair.
+
+**Per slice** (mean of 1–7, fine / targeted / repair): 00 calibration 4.48 (26/6/1) · 01 evolution 4.54 (30/13/0) · 02 language 4.47 (20/6/5) · 03 metaphilosophy 4.59 (18/11/0) · 04 Darwinism 4.55 (25/9/0) · 05 cognition, translation 4.47 (21/12/2) · 06 unattached persons, hermeneutics 4.69 (37/5/0) · 07 complex adaptive systems, pluralism 4.63 (25/8/1) · 08 thermodynamics, URI 4.56 (25/9/2) · 09 language persons, category theory 4.56 (23/13/2) · 10 emergence, assembly theory 4.49 (16/15/1) · 11 political philosophy, aesthetics, phenomenology 4.66 (23/11/0) · 12 metaphysics, quantum, history 4.51 (25/8/1) · 13 mutualism, ethics, science and others 4.68 (34/5/0) · 14 life, Avro, dialogism and others 4.55 (25/12/0) · 15 technical subjects and others 4.58 (28/8/0).
+
+**At the model standard** (5 on all seven): Saussure; Eigen, Goethe, Schumpeter, Nietzsche, Veblen, Burke (K.), Malthus, Morgan, Sapolsky, Wheeler, Wynne-Edwards, Axelrod, Kauffman, Lorenz, Śaṅkara, Sen, Sartre, Adam Smith, Clark; the thermodynamics landing, *Liberty and the self*, the mineral evolution landing.
+
+### Subjects by bundle
+
+Mean of 1–7 over the bundle's pages; the weakest first, bundles of one page in brackets:
+
+- **Below 4.2:** (cosmopolitics 3.57), Kafka 3.96, cognition 4.00, (epistemology 4.00), aesthetics in philosophy 4.05, category theory 4.06, (basal cognition, entropy, structuralism 4.14), philosophy of history 4.17, URI 4.19.
+- **4.2 to 4.5:** Darwinism 4.20, assembly theory 4.25, evolution 4.25 (20 pages, 11 not fine), language 4.29 (18 pages, 10 not fine), life, hermeneutics, Git, pluralism, XPath, translation theory, thermodynamics, metaphilosophy.
+- **4.5 and above:** Avro, domain-specific languages, mutualism, emergence, metaphysics, complex adaptive systems, political philosophy and most one-page subjects; the best are pragmatism and Yogācāra (4.86) and mineral evolution (4.93).
+
+The two biggest meta subjects, evolution and language, sit in the middle: their newly reworked pieces are near the models, and their older pieces pull them down.
+
+### The 15 repairs
+
+Mean of 1–7 in brackets. Four were already on `plan/housekeeping/pages-to-rework.md`; the other eleven are added there.
+
+1. `subjects/p/philosophy-of-history/critiques-of-progress` (3.14): two paragraphs, no headers; no critique gets a reply. *On the list.*
+2. `subjects/u/uri/index` (3.57): old landing form, RFC timeline. *On the list.*
+3. `subjects/p/philosophy-of-history/historical-time` (3.43): no headers, self-narrating opening, siblings in See also. *On the list.*
+4. `subjects/c/cognition/neuroscience/index` (3.43) and
+5. `subjects/c/cognition/philosophy/index` (3.57): stub landings of one and two bullets, linked from nowhere. Fill them or fold them into the cognition landing: folding removes two pages, so it is Jules's word.
+6. `subjects/l/language/linguistics/functional-and-cognitive-linguistics` (3.57): ideas listed, not explained.
+7. `subjects/l/language/philosophy-of-language/how-words-mean` (3.86),
+8. `.../formal-languages/mathematics-as-language` (4.00),
+9. `.../formal-languages/natural-and-formal-languages` (4.00) and
+10. `.../information/signals-and-codes` (4.00): a third or more of the words quoted, each idea told in an encyclopedia's words. The references and breadth can stay; the telling has to become the page's own, as the three language pieces reworked on 12-25 already do.
+11. `subjects/c/ct/category-theory-of-language` (4.00) and
+12. `subjects/c/ct/probability-and-entropy` (4.14): the same, reports of papers in the papers' words; the plain wording is largely on the person pages already.
+13. `subjects/u/uri/the-syntax` (4.14): note style, no worked example. *On the list.*
+14. `subjects/p/pluralism/index` (4.43): the introduction never says what pluralism is.
+15. `persons/c/cronin` (4.57): three quarters of the body retells the assembly theory subject. The only person repair, and a say-it-once cut, not new writing.
+
+Five of the 15 repairs are the quotation habit (7–12), which the language and category theory subjects took from the References trial. It is the one fault that costs a page its own voice; the rest are old forms and gaps.
+
+### Three habits, layer-wide
+
+**1. Labels that claim instead of naming.** The commonest single fault: 173 of the 567 main faults mention a label or header. The bold label states the idea's claim or an image ("**The Mentaculus claims too much.**", "The fish trap", "Art made harmless.") where the field has a usual name ("the circularity objection", "epistemicism"). It costs a reader the name to look up, and it puts a claim in the page's own voice. Most of it is in **Criticism sections on person pages**, where the objection as a bold claim is the habit on most pages (19 of 26 in evolution, 12 of 18 in metaphilosophy); the Woese model has no labels there, criticism in a paragraph, each objection by critic and work.
+
+*This needs one decision before any sweep:* may a criticism stand under the critic's claim as its label, or does it take a name (or no label, as on the model)? If the claim may stand, a large share of the 402 clarity marks below 5 rise by a point, and many targeted verdicts become fine. If it may not, most Criticism sections on person pages need new labels: mechanical work, prose left alone.
+
+**2. Said twice.** 88 main faults are a telling repeated: subject and person page give the same ideas at the same length, sometimes in the same sentences. The rule (12-27, `page-structure.md`) is that the subject tells and the person page summarises and points, but it has reached few strands yet. The pairs the readers name:
+- hermeneutics: Schleiermacher, Dilthey, Gadamer;
+- complex adaptive systems: Holland, Mitchell, Langton, Bak (the Royal Road, Packard's experiment, Watkins's verdict);
+- emergence and assembly theory: Cronin, Walker, Bedau, Broad, Kim, Wilson; the emergence pieces among themselves;
+- cognition: `process-models` with Edelman, Baars, Friston;
+- Darwinism: Boyd, Richerson, Henrich with cultural extensions; Gould and Eldredge with after the synthesis;
+- metaphysics and neighbours: Peirce, Cassirer, Derrida, Stengers (cosmopolitics is a near-verbatim double), James, Merleau-Ponty, Benjamin, Popper;
+- Dialogism with Bakhtin, Madhyamaka with Nāgārjuna, autopoiesis and enactivism with Varela, biosemiotics with Hoffmeyer (six passages word for word);
+- category theory: Eilenberg, Hockett, Maynard Smith, Putnam (Twin Earth); thermodynamics: Boltzmann, Loschmidt, Zermelo on the direction of time.
+
+Two warnings from the readers. In several pairs the **person page now holds the better telling** (Frege, Austin, Davidson and Grice against `how-words-mean`; Edelman and Friston against `process-models`; Lawvere and Eilenberg against category theory). There the telling moves up to the subject before the person page is cut, or the cut loses the best text. And the decision of carrier for each pair comes before any wording, so it is a list for Jules, not a sweep.
+
+**3. The older generation of subject pages.** 17 faults name the old form outright (Pages and Persons lists, note style), and 37 the page's own verdicts. They sit in the pieces not yet reworked: Kafka, Git and XPath (May), URI, the Avro pieces, the Life, Avro, XPath, category theory and pluralism landings, `thermodynamics/information-and-computation`, the two older Darwinism pieces (`integration-with-genetics`, `common-descent`), and the ten evolution pieces that use the landing's sorting words (*home*, *apparatus*, *placement*, *the unfolding sense*) in their own voice. These are rework, page by page, on `pages-to-rework.md` mostly already.
+
+### Smaller findings worth knowing
+
+- **One wrong link:** *Natural philosophy* links F. W. J. Schelling to Thomas Schelling, the economist. A one-line fix.
+- **Wikipedia in running text:** Wheeler (David) leans on it three times; DeWitt, Solé and Tulving once each.
+- **Promises a landing does not keep:** metaphysics names time and mind and body and tells neither (also the largest gap in its benchmark); the Life landing asks about artificial life, life elsewhere and the biosphere, for which person pages exist; metaphilosophy leaves out method and progress; the cognition landing has two empty children.
+- **Stale or unchecked technical facts:** Git's SHA-1 default against Git 3.0, a 2022 adoption figure, Avro against specification 1.12.
+- **Pointers that do not reach:** Oakeshott, Rancière and Murdoch do not link the piece that tells them.
+- **Cultural evolution has three homes** (`evolution/cultural-evolution`, `darwinism/cultural-extensions`, the philosophy of history piece): a scope decision.
+
+### The benchmarks
+
+One page per slice was set beside its Stanford Encyclopedia entry, or Wikipedia where there is none (metaphilosophy, complex adaptive systems). Fifteen comparisons, and they agree with each other and with `approach-benchmark-2026-12.md`:
+
+- **Ours explains the idea better, almost every time.** Each idea in one to three plain sentences with one homely example, before any name: the chariot and the mirage for emptiness, colour stirred into a liquid for coarse-graining, the burnt diamond for the pragmatic maxim, Frege's puzzle in four sentences. Disputes come with both sides by work and year; the encyclopedias often gather objections in a list at the end or take paragraphs to reach a definition.
+- **Ours is wider.** In most comparisons our page has whole strands the entry does not name: non-Western traditions (metaphysics, Madhyamaka's Tibetan dispute), the critics (phenomenology: Dennett, Janicaud, Fanon), and the newer fields (emergence in machine learning, category theory in language and probability).
+- **Ours stops at the headline.** The other side of the same choice: positions without their arguments (Wilson's subset of powers, Bhāviveka's case, why Boltzmann's equilibrium dominates), the working of a theory not shown (Frege's logic, adjoint functors, the noema), and the methods of a field left out (cognitive science, metaphilosophy). A reader who wants the argument has to leave the site, which is what the links are for.
+- **Gaps with a main idea in them**, worth a line each on our pages: cultural macroevolution and phylogenetic methods (cultural evolution, in both our homes), the ergodic approach (statistical mechanics), limits and universal properties (category theory), noema and noesis (phenomenology), space, time and causation (metaphysics), where the term comes from (complex adaptive systems).
+- **Length and sourcing:** our pages run to an eighth or a twelfth of the entries (about 1,000–1,800 words against 5,000–16,000) with 15–35 references against 40–270. Our references are tied to the sentence that uses them and linked; but several pages lean on Stanford entries for their ascriptions, which the readers note (hermeneutics on six entries, Madhyamaka's commentators, metaphysics through Wrathall and Grier).
+- **Two facts to check, from the comparisons:** the coining of *metaphilosophy* (ours: Hempel 1941; Wikipedia: Lazerowitz, about 1940, printed 1942); and the landing of category theory paraphrasing Marquis more strongly than he wrote ("was a convenient language" for "it was not clear it would amount to more than").
+
+### Simple fixes and accuracy flags
+
+The slices list about **156 simple fixes** (descriptions over 155 characters, anchor and letter mismatches, sibling See also lines, a stray heading, the Schelling link) and about **206 accuracy flags** (unsourced figures and quotations, dates, attributions), each under sections 5 and 6 of the slice briefing. The fixes are not yet applied: several touch labels and See also lines that the two decisions above may change, so they are best applied in one pass after them. The flags go to a research round, slice by slice; the heaviest are in language (18), category theory (18), Darwinism (17), metaphysics (16) and life (16). Among them: an unsourced Hayek quotation in `evolution/economic-change`, unsourced DNA figures in `integration-with-genetics`, and Voloshinov's authorship paragraph, which reads as if a man who died in 1936 claimed the books himself.
+
+### Notes on the rubric (for its tuning log)
+
+- The readers asked the same question in eight slices: does a **Criticism label** fall under aspect 3's "usual names, not claims"? The answer belongs in the template, once Jules decides.
+- Aspect 6 was scored on the page that should point (the template's rule), so a person page that tells better than its subject still loses the mark. The readers flagged this each time; the rubric holds, but the briefing should say which way the telling should move.
+- Quotation share was the readers' measure for proportion on the trial pages (repair from about a third quoted). Worth writing into aspect 4.
+
+### What matters most
+
+1. **Decide the Criticism label.** One decision moves more marks than any rework, then a sweep follows.
+2. **Decide the carrier, pair by pair,** for the said-twice strands above, moving the better telling to the subject first. Then the person pages go back to headline and pointer.
+3. **Rework the quoted pages.** The five language pieces and the two category theory pieces are the only repairs that are about how the layer writes; they need the treatment their reworked siblings already had. The rest of the repairs and most targeted pages are the older generation, on the rework list.
 
 ## Calibration slice (33 pages, rubric v1, current `main` of 2026-12-27)
 

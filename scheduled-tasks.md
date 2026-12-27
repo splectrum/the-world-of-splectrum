@@ -13,7 +13,7 @@ Plan work and research tracking. Drafted posts are not tracked here (`process/dr
 
 - **Layer review, persons and subjects** (`process/reviews/persons-and-subjects.md`, pilot) — started 2026-12-27 in `submissions/layer-review-2026-12.md`: exploration on current `main`; the context phase and the evolution pilot read a stale 12-14 copy (template tuned, recheck in the note). Next: rerun the context phase and the evolution strand on current `main`; settle the Darwinism question (does a subject count as needed one hop through a site-linked meta subject?); then the remaining strands, at most about 50k words each.
 
-- **Quality review, persons and subjects** (`process/reviews/persons-and-subjects-quality.md`, pilot) — started 2026-12-27 in `submissions/quality-review-2026-12.md`: calibration slice of 33 pages scored, rubric tuned to v2. Next: the full run, about 15 slices by strand on Jules's go-ahead; simple fixes from the calibration to apply.
+- **Quality review, persons and subjects** (`process/reviews/persons-and-subjects-quality.md`, pilot) — started 2026-12-27 in `submissions/quality-review-2026-12.md`: full run done the same day, all 567 pages scored (401 fine, 151 targeted, 15 repair); repairs added to `plan/housekeeping/pages-to-rework.md`. Next: Jules decides the Criticism label and the carrier per said-twice pair; then the simple fixes in one pass (calibration and slices); the accuracy flags to a research round. Run again once the older subject pages are reworked.
 
 - **Reading path** (`docs/real-life/spl/start-here/index.md`, part of the Real Life topic) — check when a new blog series starts or a section changes shape.
 

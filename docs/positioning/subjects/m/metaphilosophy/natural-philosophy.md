@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-25
+lastmod: 2026-12-27
 title: "Natural Philosophy"
 description: "Philosophy as the study of nature: the first Greeks, Aristotle, Ibn Sīnā, Bacon and Newton, how the name became physics, and the calls to revive it."
 ---
@@ -55,7 +55,7 @@ In the nineteenth century the branches of the study of nature took names of thei
 
 **Kant's measure.** There is only as much real science in the study of nature as there is mathematics in it, held [Kant](/positioning/persons/k/kant/) ([1786](#kant-1786)). By this measure, he concluded, the chemistry of his day was none.
 
-***Naturphilosophie*** was something else. Nature should be visible mind, and mind invisible nature, wrote [Schelling](/positioning/persons/s/schelling/) in Germany ([1797](#schelling-1797)); he looked for a doctrine of nature as one whole. Such a philosophy had filled the gaps in what was known with ideas out of the head, held [Friedrich Engels](#engels-1886) (1886). Now that the sciences themselves show how nature hangs together, to bring it back would be a step backwards.
+***Naturphilosophie*** was something else. Nature should be visible mind, and mind invisible nature, wrote [F. W. J. Schelling](#schelling-1797) in Germany (1797); he looked for a doctrine of nature as one whole. Such a philosophy had filled the gaps in what was known with ideas out of the head, held [Friedrich Engels](#engels-1886) (1886). Now that the sciences themselves show how nature hangs together, to bring it back would be a step backwards.
 
 **The British name.** The *Treatise on Natural Philosophy* by William Thomson and Peter Guthrie Tait ([1867](#thomson-1867)) is a textbook of physics. The name means "the investigation of laws in the material world", they say; to observe and describe comes before it, and is called natural history. In France Comte still used the name for all the sciences of nature together ([1830](#comte-1830)).
 
