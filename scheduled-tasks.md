@@ -11,6 +11,8 @@ Plan work and research tracking. Drafted posts are not tracked here (`process/dr
 
 - **Site review** — `submissions/site-review-2026-12-24.md` (2026-12-23/24): the full-site review in all its parts (Part 0 the project, Part 3 the plans with 15 questions for Jules, Part 2 the rings, posts and own surfaces; the parts on subjects and persons are overtaken), with the open items of the 2026-11-23 review as its appendix. Findings already done have been removed (2026-12-23); open are the voice points (Jules), the structural passes by rule and Jules's calls (walk-through state in its summary, next point 12). Remove each finding as it is done; the file goes when the review's work is done.
 
+- **Layer review, persons and subjects** (`process/reviews/persons-and-subjects.md`, pilot) — started 2026-12-27 in `submissions/layer-review-2026-12.md`: exploration on current `main`; the context phase and the evolution pilot read a stale 12-14 copy (template tuned, recheck in the note). Next: rerun the context phase and the evolution strand on current `main`; settle the Darwinism question (does a subject count as needed one hop through a site-linked meta subject?); then the remaining strands, at most about 50k words each.
+
 - **Reading path** (`docs/real-life/spl/start-here/index.md`, part of the Real Life topic) — check when a new blog series starts or a section changes shape.
 
 ## Plan documentation

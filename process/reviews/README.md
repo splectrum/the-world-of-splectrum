@@ -1,0 +1,43 @@
+# Review templates
+
+Standard reviews of parts of the site, one template per part. A template is a set of instructions that is used again and again: the frame, the phases, the brief the reviewer agents receive, and the shape of the briefing that comes back to Jules. It is tuned after each use, like any rule (`process/organic-ecosystem.md`).
+
+These reviews look at a whole part of the site: what it holds, what the rest of the site asks of it, where it falls short. A single page done is reviewed under `process/page-done.md`. The recurring upkeep of person pages is `process/person-housekeeping.md`. A review here can feed both: it finds things, and the page work fixes them.
+
+## The templates
+
+| Part of the site | Template | State |
+|---|---|---|
+| Persons and subjects (the neutral layer) | `persons-and-subjects.md` | pilot, 2026-12-27: being tested on the evolution strand |
+| Seed and reality (SPLectrum's own voice) | — | planned |
+| Rings: seed ring, close affinity, wider landscape | — | planned |
+| Top row and Real Life (home, About, HAICC, P2P, the 101) | — | planned |
+| Bottom row (Language, Vocabulary, Tools) | — | planned |
+| Posts | — | planned |
+| Engineering | — | planned |
+| Rules and repo (`process/`, `tone-of-voice/`, guides, agents) | — | planned |
+
+## What every template holds
+
+1. **Frame.** What the part is for, what it is judged against, and what is out of scope. Taken from the tone-of-voice and section rules, and from Jules's instructions when the template was set up, with the date.
+2. **Phases.** Usually these:
+   - **Exploration by script.** Link maps, counts, mechanical checks. Cheap, done in the main conversation, and run before any agent.
+   - **Context.** One reader takes in the parts of the site that use or frame this one, and writes a short project picture and a map of what is needed. That read is shared with every later reader, so no one reads it twice.
+   - **Slices.** The part is divided into slices of about 40–50k words. Slices are grouped by strand or theme rather than by alphabet, so that a slice shows whether its pages hold together.
+   - **Synthesis.** Done in the main conversation.
+3. **The brief.** The text the reviewer agents receive, with placeholders for the context and the slice.
+4. **The briefing.** The shape of what comes back. It is written for Jules to read in a few minutes, as a story first and with the detail last. It always ends with the three things that matter most and notes on the brief.
+5. **After the review.** Where the findings go:
+   - questions for Jules, one at a time;
+   - consistency work Claude applies, saying what was done;
+   - a research round (`.claude/agents/researcher.md`);
+   - the person-housekeeping queue;
+   - `scheduled-tasks.md`.
+6. **Tuning log.** What each use taught, dated, and what changed in the template because of it.
+
+## How a review runs
+
+- Reviewer agents: `.claude/agents/reviewer.md` (Fable, read-only). The template's brief replaces the agent's generic output format for that task.
+- **Pilot, then scale.** Run the context phase and one slice first. Read the briefing with Jules, tune the template, and only then run the rest (`process/working-rules.md` § Delegated editing).
+- The synthesis is a note in `submissions/` (`process/working-notes.md`). Nothing is committed without Jules's word.
+- Scripts a template uses live next to it in this folder. They run from the repo root and write to a scratch directory, never into the repo.

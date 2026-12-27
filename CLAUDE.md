@@ -30,6 +30,10 @@ The site is a Jekyll site under `docs/` (live at https://splectrum.world). This 
 - `process/local-jekyll.md` — the local dev server (Docker, localhost:4000).
 - `process/check-before-commit.md` — check rendering changes in the browser.
 
+## Reviews
+
+- `process/reviews/README.md` — review templates for whole parts of the site (frame, phases, brief, briefing shape, tuning log); `process/reviews/persons-and-subjects.md` the first (pilot).
+
 ## Agents
 
 - `.claude/agents/reviewer.md` — read-only page review.

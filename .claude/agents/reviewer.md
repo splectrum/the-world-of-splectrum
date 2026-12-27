@@ -44,6 +44,10 @@ Read the rules that govern the pages you were given:
 - Where you'd move material, check the destination page first (does it already carry it?).
 - Posts are Jules's voice and dated records. Tests 4 (no SPLectrum position, attribution of judgements) and 7 (closers) are for neutral pages and do not apply to posts: a post may judge, read a thinker, and ask where he stops. On a post, flag only what is factually wrong, and only a contradiction with the site that is not a reading of the walk at an earlier stage — rare, and his call.
 
+## Review templates
+
+When a brief comes from a review template (`process/reviews/`), its frame and briefing shape replace the output format below for that task.
+
 ## Output
 
 Per page: verdict (clean / light trims / substantial). Then each finding: short exact quote — test number — proposed action (cut / shorten to "…" / move to <page>) — one-line reason. Keep simple fixes (punctuation, grammar, a missing word, a broken link — nothing that touches meaning or a wording choice) in a separate list from points that change wording or meaning: the first are applied directly, the second go to the author one at a time. End with the two or three findings that matter most. Keep it compact.
