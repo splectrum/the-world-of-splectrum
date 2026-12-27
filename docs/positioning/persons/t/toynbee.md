@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Arnold J. Toynbee (1889–1975)"
 description: "Arnold J. Toynbee, historian of A Study of History: civilisations, challenge and response, breakdown and the place of religion."
-summary: 'Arnold J. Toynbee was the English historian who compared civilisations in *A Study of History*. A civilisation arises, he held, when a society answers a challenge creatively; a few find the answers and the many imitate them. It breaks down, on his account, from within, when those few only rule, and it has no fixed span of life. Later he put religion above civilisation. Critics said that his scheme came first and the facts after.'
+summary: "Arnold J. Toynbee was an English historian who compared the civilisations of the world, and asked why they rise and break down."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Toynbee

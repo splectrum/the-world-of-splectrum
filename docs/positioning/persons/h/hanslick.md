@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Eduard Hanslick (1825–1904)"
 description: "Eduard Hanslick, Austrian music critic: formalism, tonally moving forms, the musically beautiful, absolute music, Brahms against Wagner."
-summary: 'Eduard Hanslick was an Austrian music critic who held that the beauty of music lies in the tones and how they are joined, not in feelings. Music moves us, he granted, but it cannot represent a definite feeling, since that needs a thought. What it contains, for him, is *tonally moving forms*. The view is called *formalism*.'
+summary: "Eduard Hanslick was an Austrian music critic who held that the beauty of music lies in the tones and how they are joined, not in feelings."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Hanslick

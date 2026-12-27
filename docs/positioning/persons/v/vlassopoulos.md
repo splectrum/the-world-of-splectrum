@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Yiannis Vlassopoulos"
 description: "Yiannis Vlassopoulos, mathematician: tensor networks for language, texts as an enriched category and a geometry of meanings."
-summary: 'Yiannis Vlassopoulos is a mathematician who has worked on noncommutative geometry and, since 2015, on the mathematics of language. With others he proposed to treat texts as an *enriched category*, weighted by the probability that one text grows into another, and to look for a text''s meaning in its extensions. From the probabilities they draw distances, and from those a many-sided body they see as a space of meanings.'
+summary: "Yiannis Vlassopoulos is a mathematician who works on the mathematics of language, and looks for the meaning of a text in the ways it can go on."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Vlassopoulos

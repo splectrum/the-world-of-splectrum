@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Oliver Heaviside (1850–1925)"
 description: "Oliver Heaviside, self-taught English physicist: Maxwell's equations as we know them, vector analysis, the operational calculus and the Heaviside layer."
-summary: 'Oliver Heaviside was a self-taught English physicist and former telegraph operator who put James Clerk Maxwell''s theory of electricity and magnetism into the four equations taught today. He also built up vector analysis, the operational calculus, and the theory of signals on long lines, and proposed a conducting layer in the upper air that keeps radio waves close to the round earth.'
+summary: "Oliver Heaviside was a self-taught English physicist who gave the theory of electricity and magnetism the form in which it is taught today."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Heaviside

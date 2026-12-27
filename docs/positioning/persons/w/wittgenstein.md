@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Ludwig Wittgenstein (1889–1951)"
 description: "Ludwig Wittgenstein, philosopher of language: picture theory, meaning as use, language games, family resemblance, rule-following, private language."
-summary: 'Ludwig Wittgenstein was the philosopher, born in Vienna, who twice changed how philosophers think about language. In the *Tractatus* (1921) a sentence is a picture of how things might be, and what cannot be pictured can only be shown. Later he turned against this. The meaning of a word is mostly the way it is used, he now held, and speaking is part of what people do together (*language games*, *forms of life*). No rule applies itself, he argued, and no language can be private. Philosophical problems, he held, come from language that misleads us.'
+summary: "Ludwig Wittgenstein was a philosopher, born in Vienna, who twice changed how philosophers think about language: first as a picture of the world, later as something people do together."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Wittgenstein

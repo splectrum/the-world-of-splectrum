@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Amartya Sen (1933–)"
 description: "Amartya Sen, economist and philosopher: the capability approach, social choice, entitlement and famine, development as freedom, comparative justice."
-summary: 'Amartya Sen is the Indian economist and philosopher who asks what people are really able to do and to be. By this, and not by income or satisfaction, he judges how well they live and how equal they are. This is the *capability approach*. Famine depends for him on who can get food, and not only on how much there is. To decide for many people (*social choice*), he holds, one must know how well they fare, and not only what they prefer. In justice he asks not for a perfect society, but for ways to compare our options.'
+summary: "Amartya Sen is an Indian economist and philosopher who judges how well people live by what they are really able to do and to be, and not by their income."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Sen

@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "George Kelly (1905–1967)"
 description: "George Kelly, American psychologist: personal construct psychology, constructive alternativism, person as scientist, bipolar constructs, repertory grid."
-summary: 'George Kelly was the American psychologist who saw everyone as a kind of scientist. People, he argued, live by anticipating what will happen, through personal constructs: distinctions with two ends, such as trusting and suspicious. Each person builds up a system of these, tests it against events and can revise it. No reading of the world is the only one possible, which he called constructive alternativism, and therapy can work with this. His theory, set out in *The Psychology of Personal Constructs* (1955), also gave the repertory grid, a way to ask people for their own constructs.'
+summary: "George Kelly was an American psychologist who saw everyone as a kind of scientist, who makes sense of the world by distinctions of their own and tests them against events."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Kelly

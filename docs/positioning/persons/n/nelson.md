@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Richard R. Nelson (1930–2025)"
 description: "Richard Nelson: the evolutionary theory of economic change, routines, search and selection, basic research and social technologies."
-summary: 'Richard R. Nelson was the American economist who, with Sidney Winter, proposed an *evolutionary theory of economic change*. Firms do not calculate the best choice, they held, but do what they have learned to do (*routines*) and search for something new when results disappoint. Routines that serve well spread. Nelson also asked why know-how advances in some fields and hardly in others, and called ways of working together *social technologies*. The authors called the theory *Lamarckian*, which Geoffrey Hodgson and Thorbjørn Knudsen dispute.'
+summary: "Richard R. Nelson was an American economist who described how firms change by evolution: they do what they have learned to do, and what serves well spreads."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Nelson

@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Ezequiel Di Paolo (1970–)"
 description: "Ezequiel Di Paolo: the enactive view of mind, adaptivity and sense-making, agency, participatory sense-making, linguistic bodies and habits."
-summary: 'Ezequiel Di Paolo is the Argentine-born researcher who works on the *enactive* view, on which mind arises in what a living being does. He follows it from simple life to language. To keep itself alive is not enough for a being to have things matter to it, he argues: it must also notice when it is getting worse off, and act (*adaptivity*). With Hanne De Jaegher he described how meaning can arise between people as they deal with one another (*participatory sense-making*). Critics object that it has not been shown why the study of single minds should fall short.'
+summary: "Ezequiel Di Paolo is an Argentine-born researcher for whom mind arises in what a living being does to keep itself going, alone and together with others."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Di Paolo

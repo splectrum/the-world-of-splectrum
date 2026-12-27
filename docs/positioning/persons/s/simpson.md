@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "George Gaylord Simpson (1902–1984)"
 description: "George Gaylord Simpson: fossils and the modern synthesis, tempo and mode, quantum evolution, adaptive zones and gaps in the record."
-summary: 'George Gaylord Simpson was the American palaeontologist who brought the fossil record into the *modern synthesis* of evolution. In *Tempo and Mode in Evolution* (1944) he argued that what fossils show about rates and patterns agrees with genetics and natural selection. Rarely, he held, a small population could shift quickly to a new way of life: *quantum evolution*. Whether this foreshadows punctuated equilibrium is disputed.'
+summary: "George Gaylord Simpson was an American palaeontologist who showed that the fossil record agrees with genetics and natural selection."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Simpson

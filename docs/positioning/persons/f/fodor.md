@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Jerry Fodor (1935–2017)"
 description: "Jerry Fodor, philosopher of mind: the language of thought, functionalism, concept nativism, the modularity of mind, and his case against selection."
-summary: 'Jerry Fodor was the American philosopher who defended the view that thinking is computation over symbols in the mind. These symbols form a *language of thought*, with parts and rules of combination, so that one thought makes many others possible. Simple concepts are not learned but triggered by experience. In *The Modularity of Mind* (1983) he divided the mind into *modules* such as the senses, which work fast and closed off from what we know, and central thought, which draws on everything. Later he argued that natural selection cannot explain why creatures have the traits they have.'
+summary: "Jerry Fodor was an American philosopher for whom thinking is computation over symbols in the mind, which form a language of their own."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Fodor

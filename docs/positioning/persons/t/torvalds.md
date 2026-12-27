@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Linus Torvalds (1969–)"
 description: "Linus Torvalds, Finnish-American software engineer: the Linux kernel, free licensing, a chain of trust, and the design of Git."
-summary: 'Linus Torvalds is a Finnish-American software engineer who began the Linux kernel in 1991 and wrote Git in 2005. Linux is free for all to use and change, and changes reach him through people he trusts. In Git everyone has a full copy of the history.'
+summary: "Linus Torvalds is a Finnish-American software engineer who began the Linux kernel and wrote Git, with which programmers keep track of changes."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Torvalds

@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "David Albert (1954–)"
 description: "David Albert: the Past Hypothesis, records of the past, the Mentaculus, wave function realism, many minds, and probability in many worlds."
-summary: 'David Albert is the American philosopher of physics who asks why time has a direction, and what quantum mechanics says about the world. Entropy was lower in the past, he argues, only because the universe began in a state of very low entropy. This assumption he named the *Past Hypothesis*, and it explains for him also why we have records of the past and none of the future. The *wave function* of quantum mechanics is for him a real thing. With Barry Loewer he holds that a few assumptions and the laws of motion give a probability to everything (*Mentaculus*).'
+summary: "David Albert is an American philosopher of physics who asks why time has a direction, and what quantum mechanics tells us about the world."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Albert

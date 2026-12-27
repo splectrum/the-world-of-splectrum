@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Dan Zahavi (1967–)"
 description: "Dan Zahavi: the experiential self and for-me-ness, empathy as direct perception of others, intersubjectivity, phenomenology and the we."
-summary: 'Dan Zahavi is the Danish philosopher who brings *phenomenology*, the description of experience as it is lived, into today''s debates about the mind. Every experience, he holds, is given to the one who has it in a way it is given to nobody else (*for-me-ness*), and this is the barest form of a self. Other people''s feelings, he argues, we can sometimes see directly, without inferring them. A *we* begins, on his account, where two people turn to each other. Critics deny that experience needs any self.'
+summary: "Dan Zahavi is a Danish philosopher who asks what makes an experience mine, and how we experience others."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Zahavi

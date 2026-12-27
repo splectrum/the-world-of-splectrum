@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Franz Boas (1858–1942)"
 description: "Franz Boas, anthropologist: against one ladder of cultures, cultures in the plural, describing each language in its own terms, and race and mind."
-summary: 'Franz Boas was the German-American anthropologist who rejected the idea that all peoples climb the same ladder from savagery to civilisation. The same custom can have different causes in different places, he argued, and so one must study the history of each people (*historical particularism*). Our own ideas, too, he wrote, are true only as far as our civilisation goes. Each language, he held, should be described in its own terms and not in those of Latin. No race, he held, has been shown to be more gifted than another. He trained many of the first American anthropologists.'
+summary: "Franz Boas was a German-American anthropologist who held that each people has to be understood from its own history, and not as a step on one ladder from savagery to civilisation."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Boas

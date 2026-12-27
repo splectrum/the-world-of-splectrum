@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "David Bohm (1917–1992)"
 description: "David Bohm, physicist: Bohmian mechanics, hidden variables, non-locality, the implicate order, the holomovement and dialogue."
-summary: 'David Bohm was the American-born physicist who showed that quantum mechanics can be told as a story of particles with definite paths. In his theory of 1952, now called *Bohmian mechanics*, a wave guides each particle, and chance is only our ignorance of where it started. The price is *non-locality*: what one particle does can depend at once on another far away. Later he thought of the world as one unbroken movement. Things unfold from a hidden, *implicate* order and fold back into it. He also gave the name *dialogue* to a way of thinking together in a group.'
+summary: "David Bohm was an American-born physicist who showed that quantum mechanics can be told as a story of particles with definite paths, and who came to see the world as one unbroken movement."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Bohm

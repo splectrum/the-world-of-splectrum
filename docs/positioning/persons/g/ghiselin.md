@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Michael Ghiselin (1939–2024)"
 description: "Michael Ghiselin, American biologist and philosopher of biology: species as individuals, sex change and the size advantage, the economy of nature."
-summary: 'Michael Ghiselin was an American biologist and philosopher of biology who argued that a species is not a kind of organism but an *individual*, one larger thing of which organisms are parts. He also proposed an explanation of why some animals change sex, and described the ways in which animals breed as an economy.'
+summary: "Michael Ghiselin was an American biologist and philosopher of biology who argued that a species is not a kind of organism but one larger thing, of which organisms are parts."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Ghiselin

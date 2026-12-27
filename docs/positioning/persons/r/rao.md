@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Jun Rao"
 description: "Jun Rao, distributed-systems engineer: co-creator of Apache Kafka, co-founder of Confluent, on how Kafka keeps copies of its log in step."
-summary: 'Jun Rao is an engineer of distributed systems from China, working in the United States, and one of the three creators of Apache Kafka, which keeps messages between programs in a lasting log. He has explained how Kafka keeps copies of the log on several machines in step, and why it does not decide by majority vote.'
+summary: "Jun Rao is an engineer of distributed systems from China, working in the United States, and one of the three creators of Apache Kafka."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Rao

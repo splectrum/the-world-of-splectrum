@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Candrakīrti (c. 600–c. 650 CE)"
 description: "Candrakīrti, Buddhist philosopher: refuting without a thesis of one's own, the two truths, the emptiness of emptiness, and the chariot."
-summary: 'Candrakīrti was an Indian Buddhist philosopher of the *Middle Way* (Madhyamaka) and commentator on Nāgārjuna. The school holds that nothing exists by its own nature. Candrakīrti argued that its followers should put forward no proof of their own, but only show where an opponent''s claims lead. He taught *two truths*, the ordinary and the ultimate, and held that even emptiness is empty. By the rules of Indian debate, such attacking without asserting counted as mere wrangling.'
+summary: "Candrakīrti was an Indian Buddhist philosopher of the Middle Way and commentator on Nāgārjuna, who put forward no proof of his own but showed where the claims of others lead."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Candrakīrti

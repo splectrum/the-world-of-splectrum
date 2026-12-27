@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Robert Sapolsky (1957–)"
 description: "Robert Sapolsky, neuroscientist and primatologist: explaining behaviour at every level, chronic stress, rank and health, baboon culture, free will."
-summary: 'Robert Sapolsky is the American neuroscientist and primatologist who studies stress, in the laboratory and in wild baboons. The body''s answer to danger, he argues, helps for a short time, and makes us ill when worry keeps it going for months (*chronic stress*). In a troop of baboons he and Lisa Share found gentler manners that lasted as a *culture*. Behaviour, he holds, has to be explained at every level, from the brain a second before to hormones, childhood, culture and evolution. Since nobody controls these causes, he concludes, there is no *free will*, and nobody deserves blame.'
+summary: "Robert Sapolsky is an American neuroscientist and primatologist who studies stress, in the laboratory and in wild baboons, and argues that there is no free will."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Sapolsky

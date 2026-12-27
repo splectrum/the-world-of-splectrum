@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Stephen Jay Gould (1941–2002)"
 description: "Stephen Jay Gould, American palaeontologist: punctuated equilibrium, spandrels, exaptation, contingency, evolution without progress, and NOMA."
-summary: 'Stephen Jay Gould was the American palaeontologist who argued that there is more to evolution than the slow improvement of adaptations. With Niles Eldredge he proposed *punctuated equilibrium*: species mostly stay as they are and change quickly when new ones split off. Many features of living things, he said, were never selected for what they now do; some are by-products of others (*spandrels*). The course of life depends on accidents (*contingency*), would turn out differently if it were run again, and has no drive towards the higher or more complex. His essays brought these questions to a wide public.'
+summary: "Stephen Jay Gould was an American palaeontologist and essayist who argued that there is more to evolution than the slow improvement of adaptations, and that its course depends on accidents."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Gould

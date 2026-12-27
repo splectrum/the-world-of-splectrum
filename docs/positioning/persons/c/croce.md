@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Benedetto Croce (1866–1952)"
 description: "Benedetto Croce: intuition as expression, art and language, the four forms of spirit, against genres and history as contemporary."
-summary: 'Benedetto Croce was the Italian philosopher and historian who held that to have an intuition is already to express it, so that art is not first thought and then put into form. Beauty, truth, usefulness and goodness are for him four distinct *forms of spirit*. Each work of art is to be judged on its own, not by its genre. *All history is contemporary history*, since a present interest sends us to the past. A critic asks how a work that is only in the mind can be compared.'
+summary: "Benedetto Croce was an Italian philosopher and historian for whom to have an intuition is already to express it, and all history is written from the interests of the present."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Croce

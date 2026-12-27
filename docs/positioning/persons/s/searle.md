@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "John Searle (1932–2025)"
 description: "John Searle, philosopher: speech acts and constitutive rules, direction of fit, the Chinese Room, biological naturalism, and social reality."
-summary: 'John Searle was the American philosopher who carried the study of *speech acts* from language to the mind and on to society. To speak is to do something under rules, and these rules, like those of a game, first make the act possible. His *Chinese Room* argues that running a program is not enough to understand. Consciousness is for him a biological feature of the brain, as real as digestion, though it exists only for the one who has it. Money, borders and presidents exist because people together count something as money, a border or a president.'
+summary: "John Searle was an American philosopher who asked how speaking is a way of acting, how the brain gives rise to a mind, and how people together make money, borders and presidents."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Searle

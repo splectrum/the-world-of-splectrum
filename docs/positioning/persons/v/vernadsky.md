@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Vladimir Vernadsky (1863–1945)"
 description: "Vladimir Vernadsky, Russian geochemist: living matter, the biosphere, biogeochemistry, man as a geological force and the noosphere."
-summary: 'Vladimir Vernadsky was a Russian mineralogist and geochemist who saw the *biosphere*, the layer of the earth in which there is life, as one whole and a part of how the planet works. He held that living things drive the chemistry of the earth''s surface, and that the biosphere was passing into the *noosphere*, a stage shaped by human thought and work.'
+summary: "Vladimir Vernadsky was a Russian mineralogist and geochemist who saw all life on Earth as one whole that drives the chemistry of the planet's surface."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Vernadsky

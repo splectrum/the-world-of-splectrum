@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Simone de Beauvoir (1908–1986)"
 description: "Simone de Beauvoir: ambiguity, the ethics of freedom, becoming a woman, woman as the Other, immanence and transcendence, the lived body."
-summary: 'Simone de Beauvoir was the French existentialist philosopher and novelist who held that each of us is at once free and a thing in the world (*ambiguity*), and that to will one''s own freedom is to will the freedom of others. In *The Second Sex* she argued that one is not born a woman but becomes one: man has been taken as the human being as such, and woman as the *Other*. She studied old age in the same way. Critics object that her "woman" is a white woman of the middle class.'
+summary: "Simone de Beauvoir was a French existentialist philosopher and novelist who asked what it is to be free among others, and how one becomes a woman."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Beauvoir

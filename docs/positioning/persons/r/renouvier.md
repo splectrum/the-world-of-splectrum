@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Charles Renouvier (1815–1903)"
 description: "Charles Renouvier, philosopher: neo-criticism, relation as the first category, no actual infinite, freedom and certitude, personalism, and uchronie."
-summary: 'Charles Renouvier was the French philosopher who took over Kant''s critical method and gave up the *thing in itself*. We know only what appears, he held, and nothing stands behind it. To know something is to know its relations, so relation is the first of all categories. Nothing really existing is infinite, and the world cannot be summed up in a single whole. No proof decides between freedom and necessity, and he chose freedom. He called his late philosophy *personalism*, and gave the name *uchronie* to history as it might have been. William James learned from him.'
+summary: "Charles Renouvier was a French philosopher who took over Kant's critical method, held that we know only relations between appearances, and chose freedom where nothing can be proved."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Renouvier

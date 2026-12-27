@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Karl Pearson (1857–1936)"
 description: "Karl Pearson, statistician: the correlation coefficient, the chi-squared test, biometry, science as description, and eugenics."
-summary: 'Karl Pearson was the British statistician who gave statistics some of its basic tools. He gave *correlation*, how closely two things go together, the formula still used today, and with the *chi-squared test* a way to ask whether a difference may be due to chance. For him science describes and does not explain: laws are a shorthand for what our senses give us, and correlation should replace the old idea of cause. He studied heredity in whole populations (*biometry*), against the followers of Mendel. He was also a committed *eugenicist* and saw nations as competing stocks.'
+summary: "Karl Pearson was a British statistician who gave statistics some of its basic tools, held that science describes and does not explain, and was a committed supporter of eugenics."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Pearson

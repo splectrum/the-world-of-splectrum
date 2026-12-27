@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "John B. Watson (1878–1958)"
 description: "John B. Watson and behaviourism: psychology as the study of behaviour, conditioning, inborn emotions, Little Albert and upbringing."
-summary: 'John B. Watson was the American psychologist who launched *behaviourism*. Psychology, he held in 1913, should study what people and animals do, not what they find by looking into their minds, so as to predict and control behaviour. Later he made *conditioning* the key to learning and gave little place to inheritance. His experiment on a small child, "Little Albert", has been sharply criticised.'
+summary: "John B. Watson was an American psychologist who held that psychology should study what people and animals do, and not what they find by looking into their minds."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Watson

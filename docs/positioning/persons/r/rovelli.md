@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Carlo Rovelli (1956–)"
 description: "Carlo Rovelli, physicist: loop quantum gravity, relational quantum mechanics, time, entropy relative to a coupling, meaning, and physics and philosophy."
-summary: 'Carlo Rovelli is the Italian physicist who, with others, founded *loop quantum gravity*, a theory in which space itself is made of tiny units. In his *relational quantum mechanics* the changing properties of a thing exist only with respect to another thing on which it acts. In the same way he holds that entropy, and perhaps the direction of time, depend on how one system is coupled to another, and not on what anybody knows. Meaning is for him a correlation that helps something to survive. He also writes on physics and philosophy for a wide public.'
+summary: "Carlo Rovelli is an Italian physicist who works on the quantum nature of space, and for whom the properties of things exist only in relation to other things."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Rovelli

@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Richard Hofstadter (1916–1970)"
 description: "Richard Hofstadter, American historian: social Darwinism, the consensus view, status politics and the paranoid style in politics."
-summary: 'Richard Hofstadter was the American historian who argued that Darwin''s ideas were taken into American social thought at first to defend competition. Darwinism, he held, could serve opposite causes. He argued that America''s leading politicians shared a belief in property and competition, and he described a *paranoid style* in politics. Critics said that few had in fact argued from Darwin as he claimed.'
+summary: "Richard Hofstadter was an American historian who described how ideas work in politics, among them the use that American social thinkers made of Darwin."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Hofstadter

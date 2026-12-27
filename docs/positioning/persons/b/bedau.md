@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Mark Bedau"
 description: "Mark Bedau, philosopher: weak emergence, the autonomy of the whole, downward causation, artificial life, and life as supple adaptation."
-summary: 'Mark Bedau is the American philosopher who defined *weak emergence* (1997): a pattern of the whole that follows from the rules for the parts, but can be found only by running them step by step, as in a simulation. Such wholes hold no mystery for him, and yet they are more than a way of speaking. He is also one of the philosophers of *artificial life*, which studies life by making systems that behave like it. Life itself he explains as *supple adaptation*, the ability of a population to go on finding new answers to new conditions.'
+summary: "Mark Bedau is an American philosopher who asks how a whole can be something new and still follow from its parts, and what life is."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Bedau

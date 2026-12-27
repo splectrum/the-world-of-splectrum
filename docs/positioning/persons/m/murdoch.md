@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Iris Murdoch (1919–1999)"
 description: "Iris Murdoch, philosopher and novelist: moral perception, attention, unselfing, the sovereignty of Good, moral realism, and art and morality."
-summary: 'Iris Murdoch was the British-Irish philosopher and novelist for whom morality begins with how we see, and not with what we choose. We can only choose within the world that we see, she argued. So the main moral work is *attention*, a just, loving look at another person or thing. The self stands in the way, with its fantasies and its fear for itself. Beauty in nature and good art can draw us out of it (*unselfing*). What guides this work is for her the *Good*, a real standard that we never fully reach.'
+summary: "Iris Murdoch was a British-Irish philosopher and novelist for whom morality begins with how we see others, and not with what we choose."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Murdoch

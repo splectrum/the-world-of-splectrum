@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Hugh Everett III (1930–1982)"
 description: "Hugh Everett: quantum mechanics without collapse, the relative state, the observer in the closed room, probability, and what became many worlds."
-summary: 'Hugh Everett was the American physicist who proposed that quantum mechanics needs no *collapse*, the sudden jump to one result when something is measured. Its equation always holds, he argued, for observers and instruments too. For him an observer finds a result only relative to one part of the whole (*relative state*), and all other results are just as real. Niels Bohr did not accept this. Bryce DeWitt later made his theory known as the *many-worlds interpretation*. What probability can mean in it is still disputed.'
+summary: "Hugh Everett was an American physicist who proposed that in quantum mechanics all results of a measurement are equally real, which is now known as the many-worlds interpretation."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Everett

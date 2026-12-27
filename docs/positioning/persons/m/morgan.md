@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Thomas Hunt Morgan (1866–1945)"
 description: "Thomas Hunt Morgan, geneticist: the chromosome theory of heredity, sex-linked inheritance, linkage, crossing over and the theory of the gene."
-summary: 'Thomas Hunt Morgan was the American geneticist who, with his students, showed that genes lie on the chromosomes. In the fruit fly *Drosophila* he found a character that is inherited together with sex. Genes that lie on the same chromosome tend to be inherited together (*linkage*), he explained, and are parted when paired chromosomes exchange pieces (*crossing over*). From how often this happens his student Alfred Sturtevant drew the first map of genes on a chromosome. Morgan also left a question open: how can the cells of a body differ, if they all have the same genes?'
+summary: "Thomas Hunt Morgan was an American geneticist who, with his students, showed in fruit flies that genes lie on the chromosomes."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Morgan

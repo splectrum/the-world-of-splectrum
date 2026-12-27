@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Sigmund Freud (1856–1939)"
 description: "Sigmund Freud, founder of psychoanalysis: the unconscious and repression, dreams, slips, the Oedipus complex, id, ego and superego, and civilisation."
-summary: 'Sigmund Freud was the Viennese neurologist who founded *psychoanalysis*, a theory of the mind and a way of treating people by letting them talk. Much goes on in us unknown to us, he held, because we have pushed it away (*repression*). It shows itself in dreams, slips and symptoms. In the mind the *ego* has to hold its own between the drives of the *id*, the demands of the *superego* and the world. Sexuality begins for him in infancy, with the *Oedipus complex* at its centre. Civilisation demands that we renounce our drives, and is paid for with guilt.'
+summary: "Sigmund Freud was a Viennese neurologist who founded psychoanalysis: a theory of the mind, in which much goes on unknown to us, and a way of treating people by letting them talk."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Freud

@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "V. C. Wynne-Edwards (1906–1997)"
 description: "V. C. Wynne-Edwards, zoologist: self-regulating animal populations, reproductive restraint, epideictic displays and group selection."
-summary: 'V. C. Wynne-Edwards was the British zoologist who held that animals keep their own numbers in check. They breed less than they could, he argued, so that the food of the group is not used up. On his account they compete for territory and rank instead of for food, and gather in displays that show how many they are. Since such restraint costs the single animal something, he explained it by *group selection*: groups that hold back outlast groups that do not. Most biologists found such selection too weak. A later theory, *multilevel selection*, took up the question again.'
+summary: "V. C. Wynne-Edwards was a British zoologist who held that animals keep their own numbers in check for the good of the group."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Wynne-Edwards

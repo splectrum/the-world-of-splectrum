@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Philippa Foot (1920–2010)"
 description: "Philippa Foot, British moral philosopher: the trolley problem, duties to help and not to harm, virtues and natural goodness."
-summary: 'Philippa Foot was the British moral philosopher who held that not just anything can count as morally good: it must have to do with human good and harm. She put the case of the runaway tram, later the *trolley problem*, and weighed the duty not to harm above the duty to help. In *Natural Goodness* she argued that virtue and vice are like health and defect in other living things.'
+summary: "Philippa Foot was a British moral philosopher who held that virtue and vice in human beings are like health and defect in other living things."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Foot

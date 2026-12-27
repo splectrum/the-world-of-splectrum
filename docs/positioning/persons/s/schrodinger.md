@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Erwin Schrödinger (1887–1961)"
 description: "Erwin Schrödinger: wave mechanics and the Schrödinger equation, the cat, entanglement, What Is Life? with its aperiodic crystal, and negative entropy."
-summary: 'Erwin Schrödinger was the Austrian physicist who described the electron as a wave. The *Schrödinger equation* (1926) says how such waves change in time. He took them for something real. With his *cat*, neither simply living nor simply dead, he argued that quantum theory becomes absurd if it is held to be the full picture. He also gave *entanglement* its name. In *What Is Life?* he asked how physics and chemistry can account for living beings, and held that they keep up their order by feeding upon *negative entropy*.'
+summary: "Erwin Schrödinger was an Austrian physicist who gave quantum mechanics its wave equation, and asked how physics and chemistry can account for life."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Schrödinger

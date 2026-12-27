@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Arthur Schopenhauer (1788–1860)"
 description: "Arthur Schopenhauer: the world as representation and as will, suffering, art and music, compassion and the denial of the will."
-summary: 'Arthur Schopenhauer was the German philosopher for whom the world is our *representation* and, within, *will*: a blind striving with no goal. Life, he concluded, is want, pain or boredom. Art frees us for a while, and music copies the will itself. Only acts from *compassion*, he held, have moral worth, and the last release is the *denial of the will*. Nietzsche turned against this pessimism.'
+summary: "Arthur Schopenhauer was a German philosopher for whom the world is, within, a blind striving with no goal, from which art and compassion free us for a while."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Schopenhauer

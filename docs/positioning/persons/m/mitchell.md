@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Melanie Mitchell"
 description: "Melanie Mitchell, computer scientist: Copycat and analogy-making, genetic algorithms, evolved cellular automata, complexity, and abstraction in AI."
-summary: 'Melanie Mitchell is the American computer scientist who studies how machines and people see that two things are alike. To make an *analogy*, she holds, is to perceive two different things as the same at some abstract level. With Douglas Hofstadter she built *Copycat*, a program that does this with letters. She tested *genetic algorithms*, which breed solutions by selection, and found them slower than expected where they should have been best. With others she evolved rules by which cells solve a task together, and explained the study of *complexity* to general readers. Today''s AI, she argues, lacks humanlike abstraction.'
+summary: "Melanie Mitchell is an American computer scientist who studies how people and machines see that two things are alike, and explains complexity to general readers."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Mitchell

@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Eugene Wigner (1902–1995)"
 description: "Eugene Wigner: symmetry in quantum physics, kinds of particle, the unreasonable effectiveness of mathematics, and Wigner's friend."
-summary: 'Eugene Wigner was the Hungarian-American physicist who worked out how much follows in quantum theory from *symmetry*, and won a Nobel Prize in 1963. He called it a miracle that mathematics fits nature so well. In the story of *Wigner''s friend*, one person has measured something while for another the matter is still open; for a time he held that consciousness settles it. Later he gave that up.'
+summary: "Eugene Wigner was a Hungarian-American physicist who worked out how much follows in quantum theory from symmetry, and wondered why mathematics fits nature so well."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Wigner

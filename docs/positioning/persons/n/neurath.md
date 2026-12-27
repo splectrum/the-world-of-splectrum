@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Otto Neurath (1882–1945)"
 description: "Otto Neurath, Austrian philosopher of the Vienna Circle: physicalism, protocol statements, the boat at sea, unified science and Isotype."
-summary: 'Otto Neurath was the Austrian philosopher and social scientist who gave the *Vienna Circle* its name. All science, he held, can be said in one language of things in space and time (*physicalism*). No statement, for him, is a sure foundation: we are like sailors who rebuild their ship at sea. He wanted the sciences joined like an encyclopedia, not a system, argued for an economy without money and created *Isotype*, a picture language.'
+summary: "Otto Neurath was an Austrian philosopher and social scientist of the Vienna Circle for whom knowledge has no sure foundation: we are like sailors who rebuild their ship at sea."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Neurath

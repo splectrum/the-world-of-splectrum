@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Galileo Galilei (1564–1642)"
 description: "Galileo Galilei: the book of nature, primary and secondary qualities, the telescope, the moving Earth, falling bodies, and his trial of 1633."
-summary: 'Galileo Galilei was the Italian mathematician and physicist who held that the book of nature is written in the language of mathematics. Shape, size and motion belong to things themselves, he argued, while tastes, smells and colours are only in the living being that senses them. With the telescope he saw mountains on the Moon and moons around Jupiter. He found the law by which bodies fall. He defended Copernicus, for whom the Earth moves around the Sun, and for this the Inquisition condemned him in 1633.'
+summary: "Galileo Galilei was an Italian mathematician and physicist who studied motion by measuring it, turned the telescope to the sky, and defended the view that the Earth moves around the Sun."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Galileo

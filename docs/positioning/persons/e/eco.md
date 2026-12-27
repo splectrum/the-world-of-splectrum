@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Umberto Eco (1932–2016)"
 description: "Umberto Eco, Italian semiotician and novelist: the open work, signs as what can be used to lie, unlimited semiosis and limits of interpretation."
-summary: 'Umberto Eco was an Italian semiotician and novelist who studied how signs work and how texts are read. Some modern works, he argued, are left open for the reader or performer to complete (*the open work*); but he also held that a text rules some readings out (*the limits of interpretation*). He wrote *The Name of the Rose*.'
+summary: "Umberto Eco was an Italian novelist and scholar of signs who studied how texts are read, and how far a reader may go."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Eco

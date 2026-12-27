@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Jean Piaget (1896–1980)"
 description: "Jean Piaget, who asked how knowledge grows: genetic epistemology, constructivism, assimilation and accommodation, the stages, conservation, egocentrism."
-summary: 'Jean Piaget was the Swiss psychologist who asked how knowledge grows, and studied it in children. For him it is neither inborn nor stamped in from outside. We build it by acting on things. We take what is new into what we can already do (*assimilation*), change what we do to fit it (*accommodation*), and so reach a wider balance (*equilibration*). He described four stages, from the infant who thinks with hands and eyes to the young person who can reason from mere suppositions. He called this study *genetic epistemology*, and his view of knowledge is known as *constructivism*.'
+summary: "Jean Piaget was a Swiss psychologist who studied how knowledge grows in children, and held that they build it themselves by acting on things."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Piaget

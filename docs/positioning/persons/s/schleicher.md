@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "August Schleicher (1821–1868)"
 description: "August Schleicher, German linguist: the family tree of languages, the reconstructed Indo-European parent language and sound laws."
-summary: 'August Schleicher was the German linguist who is commonly regarded as the first to draw a *family tree of languages*. He worked back from known languages to their lost common parent and derived each from it step by step. Sound changes, he claimed, follow laws without exception. Languages were for him natural organisms that grow and die, and he wrote that Darwin''s ideas fitted them well.'
+summary: "August Schleicher was a German linguist who drew a family tree of languages, and worked back from known languages to their lost common parent."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Schleicher

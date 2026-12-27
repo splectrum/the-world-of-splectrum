@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Juan Luis Gastaldi"
 description: "Juan Luis Gastaldi, philosopher of language and formal science: structuralism behind word embeddings, types and tokenisation."
-summary: 'Juan Luis Gastaldi is a philosopher who reads the way computers handle language through *structuralism*. Meaning, on his *structuralist hypothesis*, comes from a hidden structure in language, which also decides which words can stand where. Language is for him more like a game, with rules that fix the moves, than a tool. With Tai-Danae Bradley and John Terilla he argues that the mathematics of word tables supports a return to structuralism.'
+summary: "Juan Luis Gastaldi is a philosopher who asks what the way computers handle language shows about language, and finds in it a hidden structure from which meaning comes."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Gastaldi

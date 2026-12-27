@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Joseph Schumpeter (1883–1950)"
 description: "Joseph Schumpeter, economist: innovation, the entrepreneur, creative destruction, business cycles and democracy as competition for leadership."
-summary: 'Joseph Schumpeter was the Austrian-American economist who put innovation at the centre of his economics. Capitalism is for him never at rest. New products, methods and markets come up from within, and destroy the old as they create the new. He called this *creative destruction*. Those who push the new through are *entrepreneurs*, and their work comes in waves, which make the economy rise and fall. He expected capitalism to be undone in the end by its own success. Democracy he described as a competition of leaders for votes. Evolutionary economics has built on him.'
+summary: "Joseph Schumpeter was an Austrian-American economist for whom capitalism is never at rest, because innovation keeps destroying the old as it creates the new."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Schumpeter

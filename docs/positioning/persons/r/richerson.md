@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Peter Richerson (1943–)"
 description: "Peter Richerson, ecologist: dual-inheritance theory, population thinking, why humans have culture, climate and agriculture, cultural group selection."
-summary: 'Peter Richerson is the American ecologist who, with Robert Boyd, developed *dual-inheritance theory*. On this theory people inherit twice, genes from their parents and culture from everyone they learn from, and both change over time and act on each other. Culture can therefore be studied as Darwin studied species, by asking which variants spread. Richerson and Boyd propose with it a reason why humans have so much culture, and explain how people came to cooperate in large groups. Richerson also proposed that farming became possible only when the climate grew steady after the last ice age.'
+summary: "Peter Richerson is an American ecologist who, with Robert Boyd, studies how people inherit twice, genes from their parents and culture from others, and how the two act on each other."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Richerson

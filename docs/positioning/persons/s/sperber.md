@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Dan Sperber (1942–)"
 description: "Dan Sperber: the epidemiology of representations, cultural attraction, relevance theory, epistemic vigilance, reasoning as argument, and modularity."
-summary: 'Dan Sperber is the French anthropologist and cognitive scientist who explains culture by asking why some ideas spread and last, and others do not (*epidemiology of representations*). Ideas are seldom copied, he holds: people build them again each time, and traditions last because the changes tend the same way (*cultural attraction*). With Deirdre Wilson he argued that we understand one another by taking the first reading of what is said that is worth our effort (*relevance theory*). With Hugo Mercier he argues that reasoning evolved for giving and judging reasons among people, and not for thinking alone.'
+summary: "Dan Sperber is a French anthropologist and cognitive scientist who asks why some ideas spread and last and others do not, and how people understand one another."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Sperber

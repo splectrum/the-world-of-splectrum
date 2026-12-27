@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Joseph Henrich (1968–)"
 description: "Joseph Henrich, anthropologist: cumulative culture, gene-culture coevolution, prestige and conformity, WEIRD psychology, and cultural group selection."
-summary: 'Joseph Henrich is the American anthropologist who explains human success by culture that builds up over generations (*cumulative culture*). Nobody is clever enough alone, he argues, to work out what a people knows. He studies from whom people learn, how groups with better customs spread, and how culture has steered the evolution of our genes and brains. With Steven Heine and Ara Norenzayan he argued that psychology has mostly tested people from Western, educated, industrialised, rich and democratic societies (*WEIRD*), who are in many ways unusual. He traces their psychology to the marriage rules of the medieval Church.'
+summary: "Joseph Henrich is an American anthropologist who explains human success by culture that builds up over generations, and asks how it has shaped our minds and even our genes."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Henrich

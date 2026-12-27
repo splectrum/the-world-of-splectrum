@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Arthur Eddington (1882–1944)"
 description: "Arthur Eddington, astronomer: the arrow of time, the eclipse of 1919, radiation pressure in stars, the mass–luminosity relation and mind-stuff."
-summary: 'Arthur Eddington was the English astronomer who named *time''s arrow*. The growth of *entropy*, of disorder, is for physics the only difference between past and future, he held. In 1919 he led one of the two expeditions that tested Albert Einstein''s theory of gravity during an eclipse, and the results spoke for Einstein. He explained how a star holds itself up, by the pressure of its gas and its light, and found that its brightness depends mainly on its mass. As a philosopher he held that physics knows only the structure of the world and not what it consists of.'
+summary: "Arthur Eddington was an English astronomer who tested Einstein's theory of gravity, explained how stars hold themselves up, and gave the arrow of time its name."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Eddington

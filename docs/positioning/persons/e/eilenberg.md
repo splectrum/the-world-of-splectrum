@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Samuel Eilenberg (1913–1998)"
 description: "Samuel Eilenberg, mathematician: categories, functors, natural transformations, axioms for homology, homological algebra and automata."
-summary: 'Samuel Eilenberg was the Polish-born American mathematician who with Saunders Mac Lane created *category theory*, a general theory of mathematical structures and the maps between them. They wanted to say exactly when a construction is *natural*, that is, needs no arbitrary choice. For this they defined *natural transformations*, for these *functors*, and for functors *categories*. With Norman Steenrod he stated what every theory of *homology*, which records the holes in a shape, must satisfy. With Henri Cartan he made *homological algebra* a field of its own, and later he put the algebraic theory of *automata* into a general form.'
+summary: "Samuel Eilenberg was a Polish-born American mathematician who with Saunders Mac Lane created category theory, a general theory of mathematical structures and the maps between them."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Eilenberg

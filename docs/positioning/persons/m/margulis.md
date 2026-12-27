@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Lynn Margulis (1938–2011)"
 description: "Lynn Margulis: the endosymbiotic origin of cells with a nucleus, symbiogenesis, the Gaia hypothesis, autopoiesis and the five kingdoms of life."
-summary: 'Lynn Margulis was the American biologist who argued in 1967 that cells with a nucleus arose when some microbes came to live inside others for good (*endosymbiosis*). For the mitochondria, which supply energy, and the chloroplasts of plants this is now accepted; for the whips with which cells swim, which she added, it is not. Most of what is new in evolution, she thought, comes from such mergers and little from random mutation (*symbiogenesis*), and this is disputed. With James Lovelock she worked out the hypothesis that living things keep the Earth fit for life (*Gaia*).'
+summary: "Lynn Margulis was an American biologist who argued that the cells of plants and animals arose when some microbes came to live inside others for good."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Margulis

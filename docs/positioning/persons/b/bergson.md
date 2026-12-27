@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Henri Bergson (1859–1941)"
 description: "Henri Bergson, philosopher of duration: lived time against clock time, freedom, memory, intuition, creative evolution, the élan vital and the open society."
-summary: 'Henri Bergson was the French philosopher of *duration*. The time we live, he held, is not a row of instants: its moments pass into one another like the notes of a tune, while clock time is laid out as if it were space. The intellect is made for action and cuts up what moves, and only *intuition* grasps it from within. Perceiving is choosing what matters for action, and is always full of memory. Life is for him one creative impetus, the *élan vital*, whose forms could not be foreseen. In ethics he set *open* against *closed* societies.'
+summary: "Henri Bergson was a French philosopher of time as we live it, which flows and cannot be cut into instants, and of life as a movement that keeps creating."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Bergson

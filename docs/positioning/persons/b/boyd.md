@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Robert Boyd (1948–)"
 description: "Robert Boyd: dual inheritance of genes and culture, how people learn from others, cumulative culture, punishment and cooperation."
-summary: 'Robert Boyd is the American anthropologist who, with Peter Richerson, worked out how people inherit twice, genes from their parents and culture from those they learn from (*dual inheritance*). Learners, they hold, do not copy at random: they favour some ideas, the common way and admired people. Humans live almost everywhere, Boyd argues, because know-how builds up over generations. Punishment can keep up cooperation in large groups. Critics hold that he gives people too little credit for deciding for themselves.'
+summary: "Robert Boyd is an American anthropologist who studies how people inherit twice: genes from their parents, and culture from those they learn from."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Boyd

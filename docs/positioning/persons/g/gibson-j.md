@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "James J. Gibson (1904–1979)"
 description: "James J. Gibson, American psychologist: direct perception, the optic array, invariants, optic flow, affordances and environment."
-summary: 'James J. Gibson was the American psychologist who argued that perception is *direct*. The light around us, he held, already holds enough to show what is there; an animal picks this up as it moves, rather than working it out from a poor image. What the surroundings offer an animal he called *affordances*, such as a step it can climb. This *ecological approach* takes perceiving as something an animal does in its surroundings. Critics held that he underrated how much the mind must compute.'
+summary: "James J. Gibson was an American psychologist who argued that an animal perceives its surroundings directly, as it moves about in them, and sees in them what it can do."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Gibson, James J.

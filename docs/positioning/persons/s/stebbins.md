@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "G. Ledyard Stebbins (1906–2000)"
 description: "G. Ledyard Stebbins, botanist of the modern synthesis: plant evolution, polyploidy, apomixis, hybridisation and flowers shaped by pollinators."
-summary: 'G. Ledyard Stebbins was an American botanist and geneticist whose *Variation and Evolution in Plants* (1950) brought plants into the modern synthesis of evolution. He set out what is special about them: extra sets of chromosomes (*polyploidy*), crossing between species, and seed set without fertilisation (*apomixis*). Polyploidy, he argued, mostly spreads and mixes what is there.'
+summary: "G. Ledyard Stebbins was an American botanist and geneticist who brought plants into the modern synthesis of evolution."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Stebbins

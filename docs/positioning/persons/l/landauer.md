@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Rolf Landauer (1927–1999)"
 description: "Rolf Landauer: the heat that erasing information costs, \"information is physical\", limits on the laws of physics, and conduction in tiny wires."
-summary: 'Rolf Landauer, the German-American physicist, asked what computing must cost in energy. When a computer loses information, he argued in 1961, heat must arise: resetting a single *bit* has a least price, which depends only on the temperature (*Landauer''s principle*). The principle is much used and also disputed. "Information is physical", he held, since it is always the state of some thing. He also suggested, calling it speculative, that the laws of physics are limited, since nobody can calculate without end in a finite universe. The *Landauer formula* says how well very small wires conduct.'
+summary: "Rolf Landauer was a German-American physicist who asked what computing must cost in energy, and held that information is always something physical."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Landauer

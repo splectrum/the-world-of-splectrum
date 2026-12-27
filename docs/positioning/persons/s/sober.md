@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Elliott Sober (1948–)"
 description: "Elliott Sober, philosopher of biology: selection of and selection for, multilevel selection, two kinds of altruism, parsimony and Morgan's canon."
-summary: 'Elliott Sober is the American philosopher of biology who told apart *selection of* and *selection for*: a trait may spread merely because it goes along with the one that helps. With David Sloan Wilson he argued for *multilevel selection*, on groups as well as individuals, and that altruism in evolution is not the same as altruism in motive. Why a simpler explanation should be preferred depends, he holds, on what one assumes. Critics answer that group selection and kin selection mostly come to the same.'
+summary: "Elliott Sober is an American philosopher of biology who asks what exactly natural selection selects, and when a simpler explanation is a better one."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Sober

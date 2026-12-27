@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "F. H. Bradley (1846–1924)"
 description: "F. H. Bradley, British idealist: the regress of relations, appearance and reality, immediate experience, the Absolute and degrees of truth."
-summary: 'F. H. Bradley was the English philosopher for whom reality is one. We divide the world into things and the relations between them. But a relation that is itself something, he argued, needs a further relation to bind it to each thing, and so on without end. So for him this divided world is only *appearance*, and reality is one experience containing everything, the *Absolute*. No statement, he held, is wholly true, since each takes something out of the whole, and none is wholly false. He belonged to *British idealism*, which Bertrand Russell and G. E. Moore later left.'
+summary: "F. H. Bradley was an English philosopher for whom reality is one, and the world of separate things and their relations only its appearance."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Bradley

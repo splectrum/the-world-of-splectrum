@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Gregory Bateson (1904–1980)"
 description: "Gregory Bateson, British-American anthropologist: schismogenesis, the double bind, metamessages, information as difference, and the ecology of mind."
-summary: 'Gregory Bateson was the British-born anthropologist who looked for mind in the relations between things, not in the things. He described *schismogenesis*, the way interaction drives groups apart. Information, he said, is a difference which makes a difference. From cybernetics he took circuits that correct themselves, and found mind wherever differences travel round such a circuit, in a person with a tool as much as in an ecosystem. His study of ideas in their surroundings he called an *ecology of mind*. He also described the *double bind*, the trap of contradictory demands, and asked what pattern connects living things.'
+summary: "Gregory Bateson was a British-born anthropologist who looked for mind in the relations between things: in what passes between people, and between living beings and their surroundings."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Bateson

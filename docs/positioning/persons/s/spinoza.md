@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Baruch Spinoza (1632–1677)"
 description: "Baruch Spinoza: one substance, God or Nature, mind and body, necessity and freedom, conatus and the affects, the Bible, and freedom to philosophise."
-summary: 'Baruch Spinoza was the Dutch philosopher who held that there is only one thing that exists by itself, *God or Nature*, of which we and everything else are ways of being. Mind and body are for him one thing, expressed in two ways. Whatever happens, happens of necessity, he argued, and we are free as far as we act from our own nature. Each thing strives to go on being (*conatus*), he held, and from this striving he explained joy, sadness and desire. He read the Bible as a book with a history, and defended the freedom to think.'
+summary: "Baruch Spinoza was a Dutch philosopher for whom there is only one thing that exists by itself, God or Nature, of which we and everything else are ways of being."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Spinoza

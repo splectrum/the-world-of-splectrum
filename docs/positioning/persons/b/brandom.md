@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Robert Brandom (1950–)"
 description: "Robert Brandom, American philosopher: inferentialism, normative pragmatics, deontic scorekeeping, logic as making explicit, and a reading of Hegel."
-summary: 'Robert Brandom is the American philosopher who explains meaning by inference. What a claim means is its place among reasons: what follows from it, what supports it, and what it rules out. This is *inferentialism*. It rests on an account of what people do when they speak. Whoever claims something takes on a *commitment* and may be asked for reasons, and speakers keep score of each other''s commitments. Logical words serve to say openly which inferences people already accept. He finds a like picture in Hegel, for whom norms exist where people recognise one another.'
+summary: "Robert Brandom is an American philosopher who explains what we mean by the reasons we give and ask for."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Brandom

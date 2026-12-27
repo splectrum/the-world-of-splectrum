@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Max Scheler (1874–1928)"
 description: "Max Scheler: values grasped by feeling, the person, sympathy, other minds, ressentiment, the sociology of knowledge and philosophical anthropology."
-summary: 'Max Scheler was the German philosopher who used *phenomenology* to study feeling and value. We grasp values directly by feeling them, he held, and some rank higher than others. We see another''s joy in the laugh, he held, without inferring it. From Nietzsche he took up *ressentiment*, the bitterness of those too weak to act, but denied that Christian love grew from it. He was one of the founders of the *sociology of knowledge*, and in his *philosophical anthropology* held that the human being, unlike the animal, is *open to the world*.'
+summary: "Max Scheler was a German philosopher who studied feeling and value, and held that we grasp values directly, by feeling them."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Scheler

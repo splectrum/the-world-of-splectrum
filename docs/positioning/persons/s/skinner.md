@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "B.F. Skinner (1904–1990)"
 description: "B. F. Skinner, psychologist: operant conditioning, the three-term contingency, radical behaviourism, Verbal Behavior and Chomsky's review, and society."
-summary: 'B. F. Skinner was the American psychologist who explained behaviour by its consequences. What an animal or a person does becomes more or less frequent through what follows it, a process he called operant conditioning and studied in single animals under controlled conditions. His radical behaviourism includes thoughts and feelings: they are behaviour too, and no explanation of what we do. He extended the account to language in *Verbal Behavior* (1957), which Chomsky attacked, and to society in *Walden Two* (1948) and *Beyond Freedom and Dignity* (1971).'
+summary: "B. F. Skinner was an American psychologist who explained what animals and people do by what follows from it."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Skinner

@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Georgy Gause (1910–1986)"
 description: "Georgy Gause, Soviet biologist: competitive exclusion, the niche, predator and prey in test tubes, and later the antibiotic gramicidin S."
-summary: 'Georgy Gause was a Soviet biologist who put the mathematics of competing species to the test with single-celled animals. The mathematics said that two species living in the same way on the same limited food cannot both last, and his experiments agreed. Both survive, he held, only in different *niches*. This is *competitive exclusion*, or Gause''s law. He also studied hunter and prey, and helped discover the antibiotic gramicidin S.'
+summary: "Georgy Gause was a Soviet biologist who showed in experiments with single-celled animals that two species living in the same way on the same food cannot both last."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Gause

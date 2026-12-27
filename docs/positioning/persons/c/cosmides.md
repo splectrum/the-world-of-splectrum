@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Leda Cosmides (1957–)"
 description: "Leda Cosmides, psychologist: evolutionary psychology, social contract theory, cheater detection, the Wason selection task and domain specificity."
-summary: 'Leda Cosmides is the American psychologist who tested by experiment whether the human mind has a special sense for cheats. With John Tooby she is among the founders of *evolutionary psychology*. It sees the mind as many specialised abilities that natural selection shaped for problems of our ancestors. One such ability is *cheater detection*: exchange can last only if those who take and do not give are found out. With the *Wason selection task*, a puzzle with four cards, she found that people who fail at a rule of logic do well when it is about somebody who might cheat.'
+summary: "Leda Cosmides is an American psychologist, among the founders of evolutionary psychology, who tested by experiment whether the human mind has a special sense for cheats."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Cosmides

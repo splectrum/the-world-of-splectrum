@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Max Planck (1858–1947)"
 description: "Max Planck, German physicist: Planck's law of black-body radiation, energy quanta and the constant h, entropy, irreversibility, and scientific realism."
-summary: 'Max Planck was the German physicist who brought the quantum into physics. In 1900 he found the law of black-body radiation, the light a glowing body gives off, and to derive it he had to count energy in equal pieces, whose size is set by a new constant of nature, Planck''s constant *h*. He did not at first see how far this would break with the older physics; Einstein and others took it further. He also gave entropy its now familiar formula, and defended the view that physics approaches a real world that does not depend on us.'
+summary: "Max Planck was a German physicist who brought the quantum into physics, when he had to count energy in equal pieces to explain the light of glowing bodies."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Planck

@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "David Hull (1935–2010)"
 description: "David Hull, philosopher of biology: species as individuals, replicator and interactor, a general analysis of selection, and science as a process."
-summary: 'David Hull was the American philosopher of biology who argued that a species is not a kind of thing but a single thing, an *individual*, which begins, spreads and dies out. In natural selection he distinguished two roles: the *replicator*, which is copied, and the *interactor*, which meets the world and so decides what is copied more. Because the two words name roles, the same account can be applied beyond living things. In *Science as a Process* (1988) he applied it to science itself, with ideas as replicators and scientists as interactors, driven by the wish for credit.'
+summary: "David Hull was an American philosopher of biology who asked what a species is and what natural selection needs, and described science itself as an evolutionary process."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Hull

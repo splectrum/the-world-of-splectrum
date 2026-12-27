@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Theodosius Dobzhansky (1900–1975)"
 description: "Theodosius Dobzhansky: genetics in wild populations, isolating mechanisms and species, the balance view, hybrid sterility, and evolution and faith."
-summary: 'Theodosius Dobzhansky was the Ukrainian-American geneticist who joined the mathematics of heredity with the study of wild populations. His *Genetics and the Origin of Species* (1937) is one of the founding books of the *modern synthesis*. Evolution was for him a change in the genetic make-up of populations. A species is held together, he argued, by what keeps it from breeding with others (*isolating mechanisms*). In wild fruit flies he found selection at work from season to season. "Nothing in biology makes sense except in the light of evolution", he wrote. This agreed for him with faith in God.'
+summary: "Theodosius Dobzhansky was a Ukrainian-American geneticist who joined the mathematics of heredity with the study of wild populations, and so helped to found the modern theory of evolution."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Dobzhansky

@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "W. Ford Doolittle (1941–)"
 description: "W. Ford Doolittle: genes passing sideways among microbes, no single tree of life, Gaia, selection by lasting and selfish DNA."
-summary: 'W. Ford Doolittle is the biologist who argued that microbes pass genes sideways between lineages so often that no single *tree of life* can show their history. To share ancestry, he argues, is not the same as to have one common ancestor. He objected to *Gaia*, the idea that life keeps the Earth fit for itself, and later looked for a way to make it Darwinian. Critics answer that a central trend of descent remains among the genes.'
+summary: "W. Ford Doolittle is a biologist who argued that microbes pass genes to one another so often that no single tree of life can show their history."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Doolittle

@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Max Born (1882–1970)"
 description: "Max Born: the Born rule, matrix mechanics, chance and causality, the Born–Oppenheimer approximation, crystal lattices and the letters to Einstein."
-summary: 'Max Born was the German physicist who argued that the wave of quantum theory does not say where a particle is, but how probable it is to find it there (the *Born rule*). With Werner Heisenberg and Pascual Jordan he built *matrix mechanics*, the earlier of the two forms of quantum mechanics. Chance, he held, is more basic than strict causality, and even older physics could not foresee everything. He also studied how atoms vibrate in crystals. Einstein, among others, would not accept that nature plays dice.'
+summary: "Max Born was a German physicist who argued that the wave of quantum theory does not say where a particle is, but how probable it is to find it there."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Born

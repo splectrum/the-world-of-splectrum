@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Edward Sapir (1884–1939)"
 description: "Edward Sapir: language as a system of symbols, drift, the phoneme, types of language, linguistic relativity, genuine culture and the individual."
-summary: 'Edward Sapir was the American linguist and anthropologist who studied how languages are built and how they change. A language moves slowly in one direction without anybody intending it (*drift*), he held. Speakers, he argued, hear a sound by its place in their own language (*phoneme*). He described many languages of North America. Different languages, on his account, take the same event apart differently, and the "real world" is largely built on the habits of speech (later called the *Sapir–Whorf hypothesis*). Culture lives, for him, in particular people.'
+summary: "Edward Sapir was an American linguist and anthropologist who studied how languages are built, how they change, and how they shape the world their speakers live in."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Sapir

@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Daniel Dennett (1942–2024)"
 description: "Daniel Dennett, philosopher: the intentional stance, real patterns, the multiple drafts model of consciousness, universal Darwinism, and free will."
-summary: 'Daniel Dennett was the American philosopher who explained mind without giving it a place outside nature. To say that something has beliefs, he held, is to take the *intentional stance*: to predict it as an agent with reasons. Consciousness has no inner stage and no spectator, only many contents at once that compete for influence (the *multiple drafts model*). Natural selection is an *algorithm*, a mindless process that works on whatever is copied with variation, and so reaches from genes to culture. Free will, in every sense worth wanting, is compatible with such a world.'
+summary: "Daniel Dennett was an American philosopher who explained mind, consciousness and free will as parts of nature that evolution has brought about."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Dennett

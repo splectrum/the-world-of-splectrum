@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Evelina Fedorenko (1980–)"
 description: "Evelina Fedorenko, MIT neuroscientist: the brain's language network, language apart from thought, and language for communication."
-summary: 'Evelina Fedorenko is the Russian-born neuroscientist at MIT who studies the *language network*, a set of areas in the left side of the brain that work whenever we understand or produce language. In her studies these areas stay nearly silent during sums or music, and people who have lost language can still reason. With Edward Gibson and Steven Piantadosi she argues that language is mainly a tool for communication, not for thinking.'
+summary: "Evelina Fedorenko is a Russian-born neuroscientist in the United States who studies the parts of the brain that work when we use language, and finds that they are not those we think with."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Fedorenko

@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Bernard Baars (1946–)"
 description: "Bernard Baars, cognitive scientist: global workspace theory, contrastive analysis, the limited capacity of consciousness and the theatre metaphor."
-summary: 'Bernard Baars is the American cognitive scientist who proposed *global workspace theory*. In the brain, he argues, many specialised processes work side by side without our noticing. On his theory they compete for a workspace that has little room, and what enters it is made known to all the others (*broadcast*). What is conscious is broadcast in this way, and this would explain why we are conscious of few things, one after another. To study this he compares what is conscious with something very similar that is not. Others have built the theory into models of nerve cells.'
+summary: "Bernard Baars is an American cognitive scientist who holds that something becomes conscious by being made known to the whole brain."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Baars

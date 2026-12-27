@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "John von Neumann (1903–1957)"
 description: "John von Neumann, mathematician: quantum mechanics in Hilbert space, game theory and the minimax theorem, the stored program, self-reproducing automata."
-summary: 'John von Neumann was the Hungarian-American mathematician who gave several sciences their exact form. He put quantum mechanics on a rigorous basis, in Hilbert space, and set side by side the two kinds of change from which the measurement problem arises. With Oskar Morgenstern he gave game theory, the mathematics of choices that depend on what others choose, its first general form. His report of 1945 described the computer that keeps program and data in one memory. And he showed how a machine can reproduce, by using its own description twice: once to be read and once to be copied.'
+summary: "John von Neumann was a Hungarian-American mathematician who gave several fields their exact form, among them quantum mechanics, game theory and the design of computers."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Von Neumann

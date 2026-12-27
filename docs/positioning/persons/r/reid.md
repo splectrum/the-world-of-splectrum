@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Thomas Reid (1710–1796)"
 description: "Thomas Reid: against the theory of ideas, direct perception, common sense, testimony, the brave officer and active power."
-summary: 'Thomas Reid was the Scottish philosopher of *common sense*. Philosophers from Descartes to Hume, he argued, had held that we perceive only ideas in our own minds, and so ended in doubting the world. Reid held that we perceive the things themselves. Some principles, he argued, everyone holds by nature and need not prove, such as trust in memory. Kant replied that appealing to common opinion misses Hume''s question.'
+summary: "Thomas Reid was a Scottish philosopher of common sense, who held against the doubters that we perceive things themselves and not only ideas in our minds."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Reid

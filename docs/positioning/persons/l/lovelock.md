@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "James Lovelock (1919–2022)"
 description: "James Lovelock, British scientist: life detected from the air of a planet, the Gaia hypothesis with Lynn Margulis, Daisyworld, and the objections to Gaia."
-summary: 'James Lovelock was the British scientist who proposed that the Earth regulates itself. Asking how one can tell from afar whether a planet carries life, he found the answer in its air, which life keeps far from chemical balance. From this came the Gaia hypothesis, worked out with the biologist Lynn Margulis in the 1970s: living things keep the Earth fit for life. Later he held that life, rocks, sea and air regulate themselves as one system. Daisyworld, a model he built with Andrew Watson, shows that this is possible without a purpose. Gaia helped to inspire Earth system science.'
+summary: "James Lovelock was a British scientist who proposed that living things and their surroundings together keep the Earth fit for life."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Lovelock

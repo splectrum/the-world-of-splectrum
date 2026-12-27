@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "David Hume (1711–1776)"
 description: "David Hume, Scottish philosopher: impressions and ideas, causation and custom, the problem of induction, the bundle theory of the self, is and ought."
-summary: 'David Hume was the Scottish philosopher who asked how much of what we believe rests on reason, and answered: less than we think. All our ideas come from experience. That one thing causes another we never see; we see one following the other, and habit makes us expect it. That the future will be like the past cannot be proved (the *problem of induction*). The self is only a bundle of perceptions. In morals feeling moves us and reason serves it, and the rules of justice are conventions. Nature, custom and feeling support our beliefs where argument cannot.'
+summary: "David Hume was a Scottish philosopher who asked how much of what we believe rests on reason, and found that habit and feeling do most of the work."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Hume

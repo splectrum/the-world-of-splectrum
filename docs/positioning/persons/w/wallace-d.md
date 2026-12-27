@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "David Wallace (1976–)"
 description: "David Wallace: many worlds as patterns, probability from decision theory, thermodynamics as control theory, and theories as mathematical structures."
-summary: 'David Wallace is the British philosopher of physics who defends the many-worlds interpretation of quantum mechanics. All results of a measurement occur, he argues, each in its own world, and these worlds are patterns that emerge, as living things emerge from atoms. Whoever chooses rationally in such a world must, on his view, bet by the usual quantum probabilities (the *Born rule*). Critics doubt this. He also takes *thermodynamics* as a theory of what one can bring about with given means, and holds that black holes are thermodynamic systems in the full sense.'
+summary: "David Wallace is a British philosopher of physics who defends the view that all results of a quantum measurement occur, each in a world of its own."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Wallace (David)

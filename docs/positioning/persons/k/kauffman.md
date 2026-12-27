@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Stuart Kauffman (1939–)"
 description: "Stuart Kauffman, American biologist: self-organisation or order for free, autocatalytic sets, NK fitness landscapes and the adjacent possible."
-summary: 'Stuart Kauffman is the American biologist who argues that natural selection is not the only source of order in living things. Some of it, he holds, arises by self-organisation, order for free, and selection works with it. He found such order in random Boolean networks, models of genes that switch each other on and off, and proposed that life began with an autocatalytic set, molecules that make one another. He then turned to the adjacent possible: each new thing opens possibilities that did not exist before, and these, he argues, cannot be listed beforehand or derived from a law.'
+summary: "Stuart Kauffman is an American biologist who argues that much of the order in living things arises by itself, and that selection works with it."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Kauffman

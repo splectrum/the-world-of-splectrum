@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Adam Smith (1723–1790)"
 description: "Adam Smith, moral philosopher and economist: sympathy, the impartial spectator, the division of labour, natural liberty and the invisible hand."
-summary: 'Adam Smith was the Scottish moral philosopher and political economist who explained both morals and wealth by how people deal with one another. We judge right and wrong, he held, through *sympathy*, by putting ourselves in the place of another, and we learn to judge ourselves as an *impartial spectator* would. The wealth of a nation is what its people produce, and it grows with the *division of labour*, with exchange and with saved capital. People who seek only their own gain can serve the common good without meaning to, as if led by an *invisible hand*.'
+summary: "Adam Smith was a Scottish moral philosopher and political economist who explained both morals and wealth by how people deal with one another."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Smith (Adam)

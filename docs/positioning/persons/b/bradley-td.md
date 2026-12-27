@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Tai-Danae Bradley"
 description: "Tai-Danae Bradley: category theory and language, texts and their continuations, formal concepts, a return to structuralism, and magnitude."
-summary: 'Tai-Danae Bradley is the mathematician who uses *category theory*, the mathematics of things and the arrows between them, to study language. With Yiannis Vlassopoulos and John Terilla she treated texts as things, with an arrow from each text to every longer one that contains it, weighted by how probable the continuation is. The meaning of a text they look for in all the ways it can go on. With others she argues that such mathematics supports a return to *structuralism*, which finds meaning in relations within language.'
+summary: "Tai-Danae Bradley is a mathematician who uses category theory, the mathematics of things and the arrows between them, to study language."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Tai-Danae Bradley

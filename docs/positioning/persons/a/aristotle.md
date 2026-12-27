@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Aristotle (384–322 BCE)"
 description: "Aristotle, Greek philosopher: four causes, matter and form, potentiality and actuality, substance, the syllogism, the soul, virtue and practical wisdom."
-summary: 'Aristotle was the Greek philosopher who studied nearly everything his time could know. To explain something, he held, is to give its causes, of which there are four: matter, form, what set it going, and what it is for. A thing is a unity of matter and form, and change is the passage from potentiality to actuality. His account of the *syllogism* is the earliest formal study of logic that we have, and his study of animals the first systematic one. In ethics he asked what it is to live well, and answered with the virtues and with practical wisdom.'
+summary: "Aristotle was the Greek philosopher who studied nearly everything his time could know, from logic and living things to being itself, and asked of each what makes it what it is."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Aristotle

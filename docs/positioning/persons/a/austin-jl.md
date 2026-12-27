@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "J. L. Austin (1911–1960)"
 description: "J. L. Austin: performative utterances, locutionary, illocutionary and perlocutionary acts, ordinary language, excuses, knowledge, and sense-data."
-summary: 'J. L. Austin was the Oxford philosopher who asked what people do when they say something. Whoever says "I promise" does not describe a promise, he argued, but makes one (*performative utterance*). In the end he found in every utterance three acts: saying something, doing something in saying it, and bringing something about by saying it. This started the theory of *speech acts* in English-language philosophy. Philosophers should begin with ordinary language, he held, since it keeps many distinctions that people have found worth making. Against A. J. Ayer he denied that we see only *sense-data*.'
+summary: "J. L. Austin was an Oxford philosopher who showed that to say something is often to do something, as whoever says “I promise” makes a promise."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Austin

@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Adam Kendon (1934–2022)"
 description: "Adam Kendon, British scholar of gesture: gesture as part of the utterance, the stroke, the F-formation, sign languages and Naples."
-summary: 'Adam Kendon was a British scholar of gesture and of face-to-face talk. When we speak and move our hands, he held, we make one utterance in two ways: the gesture is as much a part of what is said as the words. The line from gesture to sign language that David McNeill named *Kendon''s continuum* is built from kinds of gesture Kendon told apart. He also described sign languages, and the way people stand together when they talk, the F-formation.'
+summary: "Adam Kendon was a British scholar of gesture and of face-to-face talk, for whom the movements of the hands are as much a part of what is said as the words."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Kendon

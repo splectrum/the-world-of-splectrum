@@ -2,7 +2,7 @@
 layout: default
 title: "John Maynard Smith (1920–2004)"
 description: "John Maynard Smith, evolutionary biologist: evolutionary game theory, the ESS, Hawk–Dove, the twofold cost of sex, major transitions and honest signals."
-summary: 'John Maynard Smith was the British biologist who made game theory a tool for the study of evolution. How well a way of behaving does depends on what the others do. An *evolutionarily stable strategy* is one that, once nearly all follow it, no rare other can spread. With it he explained why animals often fight with restraint. He asked why sex is so common although males bear no young (*twofold cost of sex*), why signals can be trusted, and, with Eörs Szathmáry, how life became more complex in a few great steps (*major transitions*).'
+summary: "John Maynard Smith was a British biologist who made game theory a tool for the study of evolution, and asked how life became more complex."
 lastmod: 2026-12-24
 ---
 

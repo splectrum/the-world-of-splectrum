@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Charles Darwin (1809–1882)"
 description: "Charles Darwin, English naturalist: natural selection, common descent, the tree of life, sexual selection, the moral sense and the expression of emotions."
-summary: 'Charles Darwin was the English naturalist who explained how species change (*evolution*) and why living things fit their surroundings. They vary, more are born than can live, and those with helpful differences leave more young. This he called *natural selection*. All species, he argued, have branched from one or a few ancestors, like the twigs of a tree (*common descent*). He also described *sexual selection*, by the choice of mates or the struggle for them, and placed human beings, with their minds and their moral sense, in the same history as other animals.'
+summary: "Charles Darwin was the English naturalist who explained how species change and why living things fit their surroundings: by natural selection, from common ancestors."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Darwin

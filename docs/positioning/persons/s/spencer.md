@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Herbert Spencer (1820–1903)"
 description: "Herbert Spencer, philosopher: one law of evolution for everything, life as adjustment, survival of the fittest, the social organism, equal freedom."
-summary: 'Herbert Spencer was the English philosopher who looked for one law of evolution in everything. Whatever develops, he held, passes from a state in which all is alike to one in which the parts differ and depend on one another. Life is the continuous adjustment of what goes on inside to what goes on outside. He coined *survival of the fittest*, and also held that what is gained by use is inherited. In society each should be free to do whatever leaves others equally free, and the state should only protect this.'
+summary: "Herbert Spencer was an English philosopher who looked for one law of evolution in everything, from the stars to society."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Spencer

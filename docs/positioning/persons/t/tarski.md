@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Alfred Tarski (1901–1983)"
 description: "Alfred Tarski: the semantic conception of truth, Convention T, object language and metalanguage, the undefinability theorem and logical consequence."
-summary: 'Alfred Tarski was the Polish-American logician who showed how *truth* can be defined exactly for a formal language. The definition has to be given, he argued, in a second, richer language (*metalanguage*), since a language that speaks of its own truth runs into the paradox of the liar. No consistent formal language strong enough for arithmetic can define its own truth (*undefinability theorem*). For everyday languages an exact definition is not possible, he held. He also said exactly what it means that one sentence follows from others (*logical consequence*), and was one of the founders of *model theory*.'
+summary: "Alfred Tarski was a Polish-American logician who showed how truth can be defined exactly for a formal language."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Tarski

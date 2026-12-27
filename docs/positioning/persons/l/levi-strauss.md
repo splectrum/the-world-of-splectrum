@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Claude Lévi-Strauss (1908–2009)"
 description: "Claude Lévi-Strauss, anthropologist: structural anthropology, binary oppositions, marriage as exchange, myths as variants, and the science of the concrete."
-summary: 'Claude Lévi-Strauss was the French anthropologist who studied kinship, myth and classification as systems, in which each item counts only through its relations to the others. This *structural anthropology* takes its method from the linguistics of Trubetzkoy and Jakobson. Beneath what people say and do he looked for unconscious structures, often built from opposites such as nature and culture. Marriage he explained as an exchange between groups, and myths as variants of one another. The human mind works everywhere in the same way, he held, and "primitive" thought is as rigorous as science in its own way.'
+summary: "Claude Lévi-Strauss was a French anthropologist who studied kinship, myth and classification as systems, in which each item counts only through its relations to the others."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Lévi-Strauss

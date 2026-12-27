@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Lev Vygotsky (1896–1934)"
 description: "Lev Vygotsky, Soviet psychologist: cultural-historical theory, internalisation, mediation by signs, zone of proximal development, inner speech, concepts."
-summary: 'Lev Vygotsky was the Soviet psychologist for whom the human mind takes shape between people. The higher mental functions, he argued, such as deliberate attention, logical memory and thinking in concepts, appear twice in a child''s development: first in dealings with others, then within the child. This *internalisation* happens by means of signs, above all language, which are tools a culture has made. Two more ideas follow from this: that children''s talk to themselves turns into *inner speech*, and that teaching should aim at the *zone of proximal development*, what a child can do with help today and alone tomorrow.'
+summary: "Lev Vygotsky was a Soviet psychologist for whom the human mind takes shape between people: what a child can do alone, it first did with others."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Vygotsky

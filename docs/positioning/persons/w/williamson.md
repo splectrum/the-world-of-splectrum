@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Timothy Williamson (1955–)"
 description: "Timothy Williamson: knowledge first, evidence, assertion, what we cannot know about ourselves, vagueness and the method of philosophy."
-summary: 'Timothy Williamson is the British philosopher of *knowledge first*: knowledge is not belief plus something more, but the thing by which belief is to be understood. One''s evidence, he argues, is what one knows, and one should assert only what one knows. A vague word such as "heap", he holds, has a sharp edge that we cannot know. Philosophy, he argues, is not a special kind of inquiry. Critics doubt the sharp edges.'
+summary: "Timothy Williamson is a British philosopher who starts from knowledge: it is not belief plus something more, but the thing by which belief is to be understood."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Williamson

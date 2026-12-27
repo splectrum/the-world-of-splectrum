@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "James Clerk Maxwell (1831–1879)"
 description: "James Clerk Maxwell, physicist: the electromagnetic field, light as an electromagnetic wave, the statistics of gases, Maxwell's demon, and governors."
-summary: 'James Clerk Maxwell was the Scottish physicist who brought electricity, magnetism and light together in one theory. Electric and magnetic forces act through a *field* that fills the space between bodies, and light is a wave in it. *Maxwell''s equations* describe this field. He also made statistics a method of physics: in a gas one does not follow each molecule, but asks how many have which speed. The thought experiment known as *Maxwell''s demon* was meant to show that the second law of thermodynamics is only statistically certain.'
+summary: "James Clerk Maxwell was a Scottish physicist who brought electricity, magnetism and light together in one theory, and made statistics a method of physics."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Maxwell

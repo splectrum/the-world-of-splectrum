@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Robert Dahl (1915–2014)"
 description: "Robert Dahl, American political scientist: what power is, Who Governs?, pluralism, polyarchy and the criteria of democracy."
-summary: 'Robert Dahl was the Yale political scientist who studied who actually holds power in a democracy. A has power over B, he wrote, to the extent that A can get B to do what B would not otherwise do. In New Haven he found no single ruling group; this spread of power he called *pluralism*. Real democracies he called *polyarchies*. Critics said that power also keeps questions from being raised.'
+summary: "Robert Dahl was an American political scientist who studied who actually holds power in a democracy, and found it spread over many groups."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Dahl

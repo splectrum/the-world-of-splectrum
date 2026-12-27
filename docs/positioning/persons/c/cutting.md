@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Doug Cutting (1961–)"
 description: "Doug Cutting, American software engineer: the Lucene search library, the Nutch web search engine, Hadoop for very large data and Avro."
-summary: 'Doug Cutting is an American software engineer who has built open-source tools for handling large amounts of text and data. He wrote Lucene, a library for searching text, and created, with others, the search engine Nutch, the Hadoop system for very large data and the Avro data format.'
+summary: "Doug Cutting is an American software engineer who has built widely used open-source tools for searching text and handling large amounts of data."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Cutting

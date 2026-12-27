@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Humberto Maturana (1928–2021)"
 description: "Humberto Maturana, Chilean biologist: the biology of cognition, autopoiesis, structural determinism, the observer, languaging and the biology of love."
-summary: 'Humberto Maturana was the Chilean biologist who argued that living and knowing are one process. A living being is not an instrument that takes in information about the world. It is a closed system that continually produces itself (*autopoiesis*, a word he coined and a theory he worked out with Francisco Varela), and its own structure decides what the surroundings can set off in it. Knowing is acting so as to go on living. Whatever is said about reality is therefore said by an observer, who is a living being too.'
+summary: "Humberto Maturana was a Chilean biologist who described a living being as a system that continually produces itself, and living and knowing as one process."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Maturana

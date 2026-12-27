@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "C. D. Broad (1887–1971)"
 description: "C. D. Broad, philosopher: emergence and trans-ordinal laws, the mathematical archangel, sense-data, the growing block theory of time, and free will."
-summary: 'C. D. Broad was the Cambridge philosopher who gave *British emergentism* its most developed form (1925). A property of a whole is *emergent*, he held, if it depends entirely on the parts and their arrangement and yet could not be deduced from the most complete knowledge of the parts, even in theory. Colours and smells are his certain case, and he thought it likeliest that mind emerges too. He also proposed the *growing block* theory of time, in which past and present are real and the future is nothing yet, and held that we perceive things only through *sense-data*.'
+summary: "C. D. Broad was a Cambridge philosopher who asked whether a whole can have properties that nobody could deduce from its parts, and what it is for time to pass."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Broad

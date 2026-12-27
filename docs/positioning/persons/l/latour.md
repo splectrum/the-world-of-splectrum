@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Bruno Latour (1947–2022)"
 description: "Bruno Latour: laboratory studies, black boxes, actor-network theory, we have never been modern, matters of concern and Gaia."
-summary: 'Bruno Latour was the French philosopher and anthropologist of science who watched a laboratory as one watches a foreign people, and followed how a guess becomes a fact. Things as well as people act, he held (*actor-network theory*). The moderns, he argued, claim to keep nature and society apart and so make ever more mixtures of both: *we have never been modern*. Critique, he later argued, should add to facts and not take them away. Graham Harman objects that for him a thing is nothing beyond its relations.'
+summary: "Bruno Latour was a French philosopher and anthropologist of science who followed how scientific facts are made, and held that things act as well as people."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Latour

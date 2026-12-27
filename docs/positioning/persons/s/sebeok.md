@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Thomas A. Sebeok (1920–2001)"
 description: "Thomas A. Sebeok, semiotician: zoosemiotics and biosemiotics, signs wherever there is life, Peirce and Uexküll, and language as a model of the world."
-summary: 'Thomas A. Sebeok was the Hungarian-born American linguist who widened the study of signs from human language to all living things. He named *zoosemiotics*, the study of signs among animals, and helped to found *biosemiotics*, for which signs begin with life itself, in the single cell. For this he joined the theory of signs of Charles Sanders Peirce with Jakob von Uexküll''s study of the worlds of animals. Language served humans, he held, first to think and only later to speak. Where apes seemed to have learned language, he argued, their trainers had given them hints without noticing it.'
+summary: "Thomas A. Sebeok was a Hungarian-born American linguist who widened the study of signs from human language to all living things."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Sebeok

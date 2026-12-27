@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Henri Tajfel (1919–1982)"
 description: "Henri Tajfel, social psychologist: categorisation and prejudice, the minimal group experiments, social identity theory with John Turner."
-summary: 'Henri Tajfel was a Polish-born social psychologist who found that people favour their own group even when the groups are made on a trifle. With John Turner he proposed *social identity theory*: part of who we are is the groups we belong to, and we want our own to compare well with others.'
+summary: "Henri Tajfel was a Polish-born social psychologist who studied why people favour their own group, even when the groups are made on a trifle."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Tajfel

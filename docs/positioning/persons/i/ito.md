@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Sosuke Ito"
 description: "Sosuke Ito, Japanese physicist: information flow in networks, Maxwell's demon in a bacterium, speed limits and geometric thermodynamics."
-summary: 'Sosuke Ito is a physicist at the University of Tokyo who studies the thermodynamics of small, fluctuating systems. With Takahiro Sagawa he showed how information flowing between the parts of a network limits what each can do. In his *geometric thermodynamics* the cost of a change has a lower limit, set by how far the system must be moved and how fast.'
+summary: "Sosuke Ito is a physicist at the University of Tokyo who studies heat, work and information in small, fluctuating systems, and what the least cost of a change is."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Ito

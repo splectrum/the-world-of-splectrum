@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Alasdair MacIntyre (1929–2025)"
 description: "Alasdair MacIntyre, moral philosopher: the failure of the Enlightenment project, emotivism, practices and virtues, and reason within traditions."
-summary: 'Alasdair MacIntyre was the Scottish-born moral philosopher who argued in *After Virtue* that the Enlightenment had failed to ground morality in reason alone, because it gave up the idea of an end that human life is for. What is left in modern culture is moral words that express preferences. He went back to Aristotle, and explained the virtues by what shared practices, a whole life and a living tradition need. Reason too, he held, always works within a tradition. A tradition can still be found wanting by its own standards, and learn from a rival.'
+summary: "Alasdair MacIntyre was a Scottish-born moral philosopher who argued that modern morality has lost its ground, and went back to Aristotle and the virtues."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > MacIntyre

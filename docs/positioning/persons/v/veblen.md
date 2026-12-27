@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Thorstein Veblen (1857–1929)"
 description: "Thorstein Veblen, economist: evolutionary economics, institutions as habits of thought, conspicuous consumption and pecuniary emulation."
-summary: 'Thorstein Veblen was the American economist who asked why economics was not an evolutionary science. It imagines people as calculating machines, he said, and looks for a state of rest. It should follow how habits and institutions grow out of one another, without a goal. *Institutional economics* started from him. In *The Theory of the Leisure Class* he argued that people buy costly and useless things in order to stand above others, and called this *conspicuous consumption*. Against it he set the *instinct of workmanship*, the pleasure in work well done.'
+summary: "Thorstein Veblen was an American economist who studied how habits and institutions grow out of one another, and why people buy costly things to stand above others."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Veblen

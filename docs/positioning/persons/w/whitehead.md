@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Alfred North Whitehead (1861–1947)"
 description: "Alfred North Whitehead, philosopher of organism: actual occasions, prehension, creativity, the bifurcation of nature, God, and Principia Mathematica."
-summary: 'Alfred North Whitehead was the British mathematician and philosopher who described reality as made of events and not of things that last (*process philosophy*). Each event takes up the ones before it, makes something new of them, and then is material for the next (*actual occasions*, *prehension*, *creativity*). All have some kind of experience, he held, and consciousness is a rare form of it. Nature must not be split into the one that physics describes and the one that we see and hear (*bifurcation of nature*). Earlier, with Bertrand Russell, he tried to derive mathematics from logic.'
+summary: "Alfred North Whitehead was a British mathematician and philosopher for whom reality is made of events that take up the ones before them, and not of things that last."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Whitehead

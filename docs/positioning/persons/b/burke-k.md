@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Kenneth Burke (1897–1993)"
 description: "Kenneth Burke, American rhetorician: language as symbolic action, dramatism and the pentad, identification, terministic screens, the scapegoat."
-summary: 'Kenneth Burke was an American critic and rhetorician who held that language is *symbolic action*: to speak or write is to act. His *dramatism* studies human doings as one studies a play, asking what was done, where, by whom, how and why, and he held that persuasion works by *identification*, showing what speaker and hearers share.'
+summary: "Kenneth Burke was an American critic and rhetorician who held that to speak or write is to act, and studied human doings as one studies a play."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Burke, Kenneth

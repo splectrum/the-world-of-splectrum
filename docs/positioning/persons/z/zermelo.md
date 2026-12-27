@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Ernst Zermelo (1871–1953)"
 description: "Ernst Zermelo, mathematician: axiomatic set theory, the axiom of choice, the well-ordering theorem, the recurrence objection and chess."
-summary: 'Ernst Zermelo was the German mathematician who gave set theory its first axioms. They say which sets there are, and keep out the contradiction that Bertrand Russell and he had each found. With later additions they are the standard foundation of mathematics today. He also brought into the open an assumption that mathematicians used without hesitation, the *axiom of choice*. In physics he raised the *recurrence objection*: in a closed mechanical world almost everything comes back, and so *entropy* cannot grow for ever. And he proved that in chess the outcome of perfect play is fixed from the start.'
+summary: "Ernst Zermelo was a German mathematician who gave set theory, on which mathematics is commonly built, its first axioms."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Zermelo

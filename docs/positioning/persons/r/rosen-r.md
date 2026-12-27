@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Robert Rosen (1934–1998)"
 description: "Robert Rosen, theoretical biologist: relational biology, (M,R)-systems, an organism as closed to efficient causation, anticipatory systems."
-summary: 'Robert Rosen was an American theoretical biologist who worked in *relational biology*, the study of how living things are organised, not what they are made of. An organism, he held, is *closed to efficient causation*: it makes all of its own makers inside itself. He also studied *anticipatory systems*, which act now on what a model says will come.'
+summary: "Robert Rosen was an American theoretical biologist who studied how living things are organised, not what they are made of."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Rosen (Robert)

@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Zellig Harris (1909–1992)"
 description: "Zellig Harris, American linguist: the distributional method and hypothesis, transformations, operator grammar, sublanguages and information."
-summary: 'Zellig Harris was the American linguist who described a language by the *distributional method*, sorting its parts by the surroundings they occur in, without appeal to meaning. He also held that words that differ in meaning tend to differ in their surroundings, an idea, the *distributional hypothesis*, behind today''s word embeddings. He showed how sentences such as active and passive are related by *transformations*. He taught Noam Chomsky. A critic answers that the hypothesis does not say which surroundings count.'
+summary: "Zellig Harris was an American linguist who described a language by the surroundings in which its parts occur, without appeal to their meaning."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Harris

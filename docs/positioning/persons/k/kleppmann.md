@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Martin Kleppmann"
 description: "Martin Kleppmann, computer scientist: Designing Data-Intensive Applications, schema evolution, local-first software, CRDTs."
-summary: 'Martin Kleppmann is the Cambridge computer scientist who wrote *Designing Data-Intensive Applications*, on how large data systems are built and what each design costs. He explained how data can change their form over time without breaking the programs that read them. With others he named *local-first software*, in which the copy on one''s own device comes first. He works on *CRDTs*, data types whose copies can be changed separately and then merged.'
+summary: "Martin Kleppmann is a computer scientist at Cambridge who explains how large data systems are built, and works on software whose data stays with its users."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Kleppmann

@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Gottlob Frege (1848–1925)"
 description: "Gottlob Frege, logician and philosopher: predicate logic, number and logicism, sense and reference, the context principle, and thoughts outside the mind."
-summary: 'Gottlob Frege was the German mathematician and philosopher who gave logic its modern form. To prove that arithmetic is a part of logic he made an exact script of his own, the *Begriffsschrift* (1879), the first predicate logic. The proof failed on a contradiction that Russell pointed out to him in 1902. On the way he asked how words and sentences mean, and distinguished sense from reference. Thoughts and the laws of logic, he held, do not depend on anyone''s mind. Many count him as a founder of analytic philosophy.'
+summary: "Gottlob Frege was a German mathematician and philosopher who gave logic its modern form and asked how words and sentences have meaning."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Frege

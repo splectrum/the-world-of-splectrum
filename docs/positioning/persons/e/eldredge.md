@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Niles Eldredge (1943–)"
 description: "Niles Eldredge, palaeontologist: punctuated equilibria and stasis, the two hierarchies of life, species sorting, and whether made things evolve."
-summary: 'Niles Eldredge is the American palaeontologist who took it as a finding that fossil species hardly change (*stasis*). From this came *punctuated equilibria*, which he set out with Stephen Jay Gould: a species stays much the same for most of its time, and most change comes quickly, when a new species splits off. In his *hierarchy theory* life has two orders at once, one of descent and one of living together in ecosystems, and large disturbances of the second drive change in the first. He has also asked how far the things we make evolve as living things do.'
+summary: "Niles Eldredge is an American palaeontologist who holds that species stay much the same for most of their time, and that most change comes when new ones split off."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Eldredge

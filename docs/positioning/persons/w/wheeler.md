@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "John Archibald Wheeler (1911–2008)"
 description: "John Wheeler, physicist: geometrodynamics, wormholes, quantum foam, the delayed-choice experiment, the participatory universe and \"it from bit\"."
-summary: 'John Archibald Wheeler was the American physicist who asked how much can be built from very little. In *geometrodynamics* he tried to get matter out of curved space alone, and from this came the *wormhole*, *quantum foam* and an equation for the quantum state of all space. With the *delayed-choice experiment* he argued that one cannot speak of a particle''s path before something has been registered. Those who ask questions of the world take part in making it, he held (the *participatory universe*), and everything physical may rest in the end on answers to yes-or-no questions: *it from bit*.'
+summary: "John Archibald Wheeler was an American physicist who asked how much can be built from very little: matter from curved space, and everything physical from answers to yes-or-no questions."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Wheeler (John Archibald)

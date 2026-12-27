@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Michael Faraday (1791–1867)"
 description: "Michael Faraday, British experimental physicist and chemist: electromagnetic induction, lines of force, the field, electrolysis and benzene."
-summary: 'Michael Faraday was a British experimenter who showed that electricity, magnetism and light are linked. He found *electromagnetic induction*, the principle of the generator, and described electric and magnetic action by *lines of force* filling space, from which grew the idea of the *field*.'
+summary: "Michael Faraday was a British experimenter who showed that electricity, magnetism and light are linked, and from whose picture of lines of force the idea of the field grew."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Faraday

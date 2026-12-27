@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Hermann Cohen (1842–1918)"
 description: "Hermann Cohen, founder of Marburg neo-Kantianism: the transcendental method, the infinitesimal, nothing given to thought, ethics and religion."
-summary: 'Hermann Cohen was the German philosopher who founded the *Marburg school* of *neo-Kantianism*. He read Kant as a theory of science: philosophy starts from a science as a fact, and asks what must hold if there is to be such a science (*transcendental method*). In his own system nothing is simply given to thought, and thinking has to generate its objects. In ethics he argued for socialism on Kant''s principles and not on Marx''s (*ethical socialism*). At the end he wrote on Judaism as a religion of reason, for which one God means one humanity (*ethical monotheism*).'
+summary: "Hermann Cohen was a German philosopher who founded the Marburg school of neo-Kantianism, and read Kant as asking what must hold if there is to be science."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Cohen

@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Oswald Spengler (1880–1936)"
 description: "Oswald Spengler: the morphology of history, high Cultures with a fixed course of life, Culture and Civilisation, The Decline of the West."
-summary: 'Oswald Spengler was the German philosopher of history who held in *The Decline of the West* that world history is not one line from ancient to modern but the lives of separate high *Cultures*. Each, he held, grows, ripens and dies, ending as a *Civilisation* of great cities, money and expansion. Even truth and mathematics differ, for him, from Culture to Culture. A critic answers that if no Culture could understand another, his own book could not have been written.'
+summary: "Oswald Spengler was a German philosopher of history for whom world history is not one line, but the lives of separate cultures that each grow, ripen and die."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Spengler

@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Isaac Newton (1642–1727)"
 description: "Isaac Newton: the laws of motion, universal gravitation, absolute space and time, light and colours, fluxions, and natural philosophy, alchemy and God."
-summary: 'Isaac Newton was the English natural philosopher and mathematician who explained falling bodies, the Moon and the planets by the same three laws of motion and one force, *gravitation*. In the *Principia* (1687) he set motion in an *absolute space and time* that exist whatever happens in them. What does not follow from the phenomena has no place in experimental philosophy, he held: "I frame no hypotheses" (*hypotheses non fingo*). He found that white light is a mixture of colours, and worked out the calculus. In private he studied alchemy and theology, and God belonged to his natural philosophy.'
+summary: "Isaac Newton was the English natural philosopher and mathematician who explained falling bodies, the Moon and the planets by the same laws of motion and one force."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Newton

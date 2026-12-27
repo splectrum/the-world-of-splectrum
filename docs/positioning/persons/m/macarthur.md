@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Robert MacArthur (1930–1972)"
 description: "Robert MacArthur, ecologist: niche partitioning, limiting similarity and species packing, island biogeography, r/K selection and the critics."
-summary: 'Robert MacArthur was the ecologist who looked for simple mathematical rules behind the distribution of species. He asked how many species can live together and how much alike they may be. Similar species, he observed, share out what they need (*niche partitioning*), and he calculated a limit to how close they can come (*limiting similarity*). In *island biogeography* he explained with E. O. Wilson the number of species on an island as a balance: new ones arrive, others die out, and the number stays about the same. Critics have asked whether chance could produce the same patterns.'
+summary: "Robert MacArthur was an ecologist who looked for simple mathematical rules behind the question which species live where, and how many can live together."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > MacArthur

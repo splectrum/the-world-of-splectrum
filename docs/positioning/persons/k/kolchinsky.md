@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Artemy Kolchinsky"
 description: "Artemy Kolchinsky: semantic information, viability, autonomous agents, the cost of computation and the thermodynamics of replicators."
-summary: 'Artemy Kolchinsky is the physicist who, with David Wolpert, proposed a measure of meaning in physical terms. On their account information means something to a system when the system needs it to keep on existing (*semantic information*). One finds how much by scrambling, in a model, what the system knows about its surroundings and seeing what it loses. No mind is required. He also studies what computing costs in energy and how molecules that copy themselves compete. A critic objects that meaning is not all tied to survival.'
+summary: "Artemy Kolchinsky is a physicist who studies information in physical and living systems, and asks when it means something to them."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Kolchinsky

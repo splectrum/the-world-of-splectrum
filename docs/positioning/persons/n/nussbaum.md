@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Martha Nussbaum (1947–)"
 description: "Martha Nussbaum, philosopher: the capabilities approach, ten central human capabilities, emotions as judgements of value and the fragility of goodness."
-summary: 'Martha Nussbaum is the American philosopher who developed the *capabilities approach*, begun by Amartya Sen, into a minimal theory of justice. A society, she argues, should be judged by what people are really able to do and to be, and not by its wealth or by rights on paper. She names ten capabilities that everybody needs for a life worthy of human dignity. In ethics she defends the vulnerable side of human life. For her a good life depends partly on luck, and emotions are judgements about what matters to us. Novels, she holds, can show what general rules cannot.'
+summary: "Martha Nussbaum is an American philosopher who holds that a society should be judged by what people are really able to do and to be, and who defends the vulnerable side of human life."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Nussbaum

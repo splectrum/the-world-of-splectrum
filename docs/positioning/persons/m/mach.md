@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Ernst Mach (1838–1916)"
 description: "Ernst Mach: economy of thought, elements and the self, absolute space, atoms, shock waves, Mach bands and the sense of balance."
-summary: 'Ernst Mach was the Austrian physicist and philosopher who held that science describes the facts with the least expenditure of thought (*economy of thought*). The world, for him, consists of colours, sounds and the like (*elements*), neither mental nor material in themselves. His criticism of Newton''s *absolute space* influenced Einstein, and he doubted the reality of atoms. He photographed the shock waves of flying bullets, and the *Mach number* bears his name.'
+summary: "Ernst Mach was an Austrian physicist and philosopher who held that science describes what we experience, as simply as it can, and does not look for anything behind it."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Mach

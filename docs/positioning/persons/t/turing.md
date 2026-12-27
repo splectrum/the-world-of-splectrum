@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Alan Turing (1912–1954)"
 description: "Alan Turing: the Turing machine and the universal machine, the decision problem, the Church–Turing thesis, the Turing test, and patterns in nature."
-summary: 'Alan Turing was the English mathematician who made exact what it is to work something out by rule. He described a simple imagined machine that can do this step by step (*Turing machine*), and a *universal* one that can do what any other does. With these machines he showed that no procedure can decide of every formula of first-order logic whether it is valid. He replaced the question whether machines can think by a test in conversation (*Turing test*). He also proposed how stripes and spots arise in living things, and helped to break the German Enigma cipher.'
+summary: "Alan Turing was an English mathematician who made exact what it is to work something out by rule, and asked whether machines can think."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Turing

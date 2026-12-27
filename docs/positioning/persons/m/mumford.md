@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Lewis Mumford (1895–1990)"
 description: "Lewis Mumford, American historian of technology and cities: the clock, three phases of technics, democratic technics and the megamachine."
-summary: 'Lewis Mumford was an American historian of technology and cities who held that machines first live in our habits and in how we order people. In his history the clock, not the steam engine, is the key machine of the industrial age, and the first great machine, the *megamachine*, was made of people.'
+summary: "Lewis Mumford was an American historian of technology and cities who held that machines first live in our habits and in how we order people."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Mumford

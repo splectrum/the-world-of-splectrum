@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Benedict Anderson (1936–2015)"
 description: "Benedict Anderson, scholar of nationalism: the nation as an imagined community, print-capitalism, creole pioneers, census, map and museum."
-summary: 'Benedict Anderson was a scholar of Southeast Asia who argued that a nation is an *imagined community*: its members will never meet most of one another, yet each carries an image of their belonging together. In his account *print-capitalism*, printing for a market in the languages people spoke, helped to make this possible.'
+summary: "Benedict Anderson was a scholar of Southeast Asia who described the nation as an imagined community: its members will never meet most of one another, and yet feel that they belong together."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Anderson (Benedict)

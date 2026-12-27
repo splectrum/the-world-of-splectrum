@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Norbert Wiener (1894–1964)"
 description: "Norbert Wiener, mathematician who named cybernetics: feedback, purpose, information as order, automation and its dangers, and Brownian motion."
-summary: 'Norbert Wiener was the American mathematician who named *cybernetics*, the study of control and communication in machines and living beings. Its central idea is *feedback*: the difference between what was aimed at and what was done is used to correct the next step. In this sense, he held, machines too can have goals. Information is for him a measure of order, as entropy is a measure of disorder. He warned early that automatic machines would devalue much human work, and would do what we tell them and not what we mean. He also gave *Brownian motion* its mathematics.'
+summary: "Norbert Wiener was an American mathematician who gave cybernetics its name: the study of how machines and living beings steer themselves by the results of what they do."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Wiener

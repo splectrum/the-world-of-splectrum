@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Charles Taylor (1931–)"
 description: "Charles Taylor, Canadian philosopher: strong evaluation, the modern identity, positive liberty, recognition, constitutive language, and the secular age."
-summary: 'Charles Taylor is the Canadian philosopher of the modern self. People, he argues, are beings who interpret themselves, and they do so in the light of what they hold to be good, in dialogue with others, and in a language that makes new thoughts and feelings possible. *Sources of the Self* (1989) tells how the modern identity was made. From this view of the self he criticises a liberalism that starts from separate individuals, for which he is counted among the communitarians, and defends the recognition of cultures. *A Secular Age* (2007) asks how unbelief became possible in the West.'
+summary: "Charles Taylor is a Canadian philosopher who asks how the modern self was made, and holds that people understand themselves in the light of what they hold to be good, and with others."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Taylor

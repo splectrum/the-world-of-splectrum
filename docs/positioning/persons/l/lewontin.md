@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Richard Lewontin (1929–2021)"
 description: "Richard Lewontin, geneticist: the conditions of natural selection, the critique of adaptationism, organism and environment, heritability, human diversity."
-summary: 'Richard Lewontin was the American geneticist who stated what *natural selection* needs: a population whose members differ, leave more or fewer offspring because of it, and pass this on. He measured how much genetic variety living populations hold, and found that most human variety lies within peoples and not between them. He also warned against explaining too much by genes and by selection. Not every trait is there because it was useful. An organism does not simply adapt to an environment but helps to make its own. And what genes and surroundings do together cannot be divided into shares.'
+summary: "Richard Lewontin was an American geneticist who measured how much living populations vary, and warned against explaining too much by genes and by selection."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Lewontin

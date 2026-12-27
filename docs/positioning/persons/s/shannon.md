@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Claude Shannon (1916–2001)"
 description: "Claude Shannon, founder of information theory: the bit, entropy, source coding, channel capacity, redundancy, switching circuits and perfect secrecy."
-summary: 'Claude Shannon was the American mathematician and engineer who founded *information theory* in 1948. He made information a quantity, measured in *bits*: the less a message was to be expected, the more information it carries, whatever it may mean. From this he proved how far messages can be shortened without loss (*source coding theorem*) and how fast they can be sent through a noisy channel almost without error (*channel capacity*). Earlier he had shown that circuits of switches follow the algebra of logic, on which the design of digital circuits rests.'
+summary: "Claude Shannon was an American mathematician and engineer who founded information theory, which makes information a quantity that can be measured, whatever it may mean."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Shannon

@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Bernard Williams (1929–2003)"
 description: "Bernard Williams, British moral philosopher: integrity, internal reasons, moral luck, thick concepts, the morality system, truthfulness, political realism."
-summary: 'Bernard Williams was the British philosopher who argued that ethical life is richer than any theory of morality. Theories that look only for the best outcome, or only for duty, leave out the person who acts: integrity, the commitments that make up a life; moral luck, the part chance plays; and thick concepts such as *brutal*, which describe and judge at once. What he called the morality system, with obligation as its only currency, is a narrow part of ethics. He later defended truthfulness, and a political realism that begins with order and legitimacy.'
+summary: "Bernard Williams was a British philosopher who argued that ethical life is richer than any theory of morality."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Williams (Bernard)

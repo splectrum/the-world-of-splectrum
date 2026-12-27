@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Thomas Hobbes (1588–1679)"
 description: "Thomas Hobbes, philosopher: materialism, nominalism, the state of nature, the social contract, sovereignty, law as command and compatibilism."
-summary: 'Thomas Hobbes was the English philosopher who held that everything, the mind included, is body in motion, and who asked why people need a state. Without a common power, he argued, people must fear one another, and life is "solitary, poor, nasty, brutish, and short". So reason tells them to agree among themselves to obey one sovereign, whose power may not be divided. With this he stands at the beginning of the modern theory of the *social contract*. Thinking is for him a kind of reckoning with names.'
+summary: "Thomas Hobbes was an English philosopher who asked why people need a state, and answered that without a common power they must live in fear of one another."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Hobbes

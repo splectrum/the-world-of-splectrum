@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Philip Kitcher (1947–)"
 description: "Philip Kitcher: explanation as unification, the division of cognitive labour, well-ordered science, species, mathematics, and the ethical project."
-summary: 'Philip Kitcher is the British-born American philosopher who studies science as something people do together. Even scientists who look for fame can serve the truth, he argued, since they spread over different lines of work (*division of cognitive labour*). What is worth finding out should be decided, he holds, as well-informed representatives of the public would decide it together (*well-ordered science*). To explain is for him to bring many facts under few patterns. Ethics began, he holds, as a remedy where people''s sympathy for one another ran out.'
+summary: "Philip Kitcher is a British-born American philosopher who studies science as something people do together, and asks how it can serve a democratic society."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Kitcher

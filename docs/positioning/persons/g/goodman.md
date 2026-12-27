@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Nelson Goodman (1906–1998)"
 description: "Nelson Goodman, philosopher: the new riddle of induction, symbols and notation in the arts, worldmaking, rightness and irrealism."
-summary: 'Nelson Goodman was the American philosopher who held that there is no single true description of the world, but many versions, each made with a system of symbols. No version can be compared with a world that is not described at all. A version must still be *right*, and a false one makes no world. Sciences and arts are for him both ways of making such versions, and so art is a way of knowing. His *new riddle of induction*, with the invented word *grue*, shows that past cases alone do not tell us what to expect.'
+summary: "Nelson Goodman was an American philosopher who held that there is no single true description of the world, but many versions of it, made by the arts as well as by the sciences."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Goodman

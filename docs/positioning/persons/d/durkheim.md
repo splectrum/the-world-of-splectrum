@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Émile Durkheim (1858–1917)"
 description: "Émile Durkheim, sociologist: social facts, society sui generis, solidarity, anomie, suicide, collective effervescence and the sacred."
-summary: 'Émile Durkheim was the French sociologist who argued that a society is more than the people in it. Its laws, customs and beliefs come to each person from outside and have power over them. These *social facts* must be explained by other social facts. His evidence was the rates of suicide, which he explained by how firmly people are tied to one another and by *anomie*, a lack of rules. Religion too he explained by society: in the sacred a group feels its own force. He was one of the principal founders of sociology as a science.'
+summary: "Émile Durkheim was a French sociologist, one of the founders of the science, who argued that a society is more than the people in it and has a power of its own over them."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Durkheim

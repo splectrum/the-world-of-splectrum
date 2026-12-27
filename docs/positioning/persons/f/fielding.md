@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Roy Fielding (1965–)"
 description: "Roy Fielding, American computer scientist who set out REST, the architectural style of the Web, and co-wrote HTTP and URI."
-summary: 'Roy Fielding is the American computer scientist who set out *REST*, the style of architecture behind the Web, in his dissertation of 2000. A style, for him, is a set of rules on how the parts of a system work together. In REST every request stands on its own, things are named by addresses, and links in each answer show what can be done next. He also co-wrote the standards for *HTTP* and *URI* and co-founded the Apache web server.'
+summary: "Roy Fielding is an American computer scientist who described the style of architecture behind the Web and helped to write its standards."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Fielding

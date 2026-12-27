@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Alexander Gottlieb Baumgarten (1714–1762)"
 description: "Alexander Gottlieb Baumgarten, who named aesthetics: knowledge through the senses, extensive clarity, the poem and beauty."
-summary: 'Alexander Gottlieb Baumgarten was the German philosopher who gave *aesthetics* its name. He meant a science of knowing through the senses, beside logic. A poem, on his account, is perfect speech for the senses, rich in images held together at once, and beauty is the perfection of sense knowledge. Wit, memory and taste, he held, together form something like reason. Kant denied that taste could be a science.'
+summary: "Alexander Gottlieb Baumgarten was a German philosopher who gave aesthetics its name and meant by it a science of knowing through the senses."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Baumgarten

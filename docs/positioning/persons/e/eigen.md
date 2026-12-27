@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Manfred Eigen (1927–2019)"
 description: "Manfred Eigen, German physical chemist: fast reactions, selection among molecules, the error threshold and the hypercycle."
-summary: 'Manfred Eigen was the German chemist who received a Nobel Prize in 1967 for measuring very fast reactions and then turned to the origin of life. Molecules that copy themselves with errors, he argued, undergo selection before there is any life. Copying errors, he argued, limit how long they can be: the *error threshold*. His way past this limit was the *hypercycle*, a ring of molecules that help one another to be copied.'
+summary: "Manfred Eigen was a German chemist who measured very fast reactions, and later asked how selection among molecules could lead to life."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Eigen

@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Huw Price (1953–)"
 description: "Huw Price: time seen from outside, the double standard, causation and agency, retrocausality, and asking what our talk is for."
-summary: 'Huw Price is the Australian philosopher who asks how much of time and cause lies in our own standpoint. "Now" is like "here", he holds, and cause and effect depend on the view of someone who acts (*causal perspectivalism*). He has argued that influence may run backwards in time in quantum physics. His *global expressivism* asks what a kind of talk does for us, not what it mirrors.'
+summary: "Huw Price is an Australian philosopher who asks how much of time, cause and meaning lies in our own standpoint and not in the world."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Price (Huw)

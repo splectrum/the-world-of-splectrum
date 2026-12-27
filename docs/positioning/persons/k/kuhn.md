@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Thomas Kuhn (1922–1996)"
 description: "Thomas Kuhn: paradigms, normal science, crisis and scientific revolutions, incommensurability, theory choice, and progress in science without a goal."
-summary: 'Thomas Kuhn was the American historian and philosopher of science who argued that science does not grow by steady addition. Most of the time scientists solve puzzles within a framework that they share and do not test, a *paradigm* (*normal science*). When too many puzzles resist, a *scientific revolution* puts another paradigm in its place. For Kuhn the two have no common measure (*incommensurability*), though they can be compared. Science makes progress, he held, since it solves more and more puzzles, but it does not come nearer to a final truth.'
+summary: "Thomas Kuhn was an American historian and philosopher of science who argued that science does not grow by steady addition, but passes through revolutions."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Kuhn

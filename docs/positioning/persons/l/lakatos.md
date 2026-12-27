@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Imre Lakatos (1922–1974)"
 description: "Imre Lakatos: theorems through proofs and refutations, research programmes with a hard core, and progressive and degenerating science."
-summary: 'Imre Lakatos was the Hungarian philosopher of mathematics and science who held that knowledge grows through criticism and repair. In mathematics, counterexamples improve both a proof and its theorem. In science, he argued, one should judge a whole *research programme*, not a single theory: it is *progressive* if it predicts new facts and some prove true, and *degenerating* if it only explains them afterwards. Paul Feyerabend objected that such a standard binds no one.'
+summary: "Imre Lakatos was a Hungarian philosopher of mathematics and science who held that knowledge grows through criticism and repair."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Lakatos

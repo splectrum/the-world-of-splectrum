@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Ernst Cassirer (1874–1945)"
 description: "Ernst Cassirer: symbolic forms, the human being as animal symbolicum, substance and function, myth, the cultural sciences, and the debate at Davos."
-summary: 'Ernst Cassirer was the German philosopher who studied the ways in which people give shape to their world. Language, myth, religion, art and science are such ways, he held, and none can be derived from another (*symbolic forms*). An animal reacts to signals, but the human being lives in symbols and is for him an *animal symbolicum*. Science asks how things are related, he argued, and no longer what they consist of. At Davos in 1929 he debated with Martin Heidegger what a human being is.'
+summary: "Ernst Cassirer was a German philosopher who studied how people give shape to their world through symbols: in language, myth, religion, art and science."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Cassirer

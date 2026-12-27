@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Nāgārjuna (c. 150–c. 250 CE)"
 description: "Nāgārjuna, Indian Buddhist philosopher: emptiness, dependent origination, the middle way, the two truths, argument by reductio, and letting go of views."
-summary: 'Nāgārjuna was the Indian Buddhist philosopher with whom Madhyamaka, the school of the middle way, begins. All things, he argued, are empty: nothing has a nature of its own, by which it would exist independently of everything else. This does not mean that nothing exists. Things arise in dependence on other things (dependent origination), and to be empty is just this. Emptiness itself is no exception, and is not a deeper reality behind the world. He argues mostly by reductio, showing that opposing views defeat themselves, and holds that emptiness is taught so that one may let go of views.'
+summary: "Nāgārjuna was the Indian Buddhist philosopher with whom the Madhyamaka school begins. All things, he taught, are empty: nothing exists independently of everything else."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Nāgārjuna

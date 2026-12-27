@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Hans Jonas (1903–1993)"
 description: "Hans Jonas, philosopher: metabolism and needful freedom, purpose in living things, the critique of cybernetics and the imperative of responsibility."
-summary: 'Hans Jonas was the German-American philosopher who saw freedom and purpose already in the simplest living thing. An organism keeps its form while its matter is constantly exchanged. So it is free of any particular matter, and yet it must go on exchanging it or die. He called this *needful freedom*. Whatever lives, he held, is therefore concerned with its own existence, as no machine is. From here he came to ethics. Technology, he argued, now reaches so far that it can destroy the conditions of life, and so we are responsible for people who are not yet born.'
+summary: "Hans Jonas was a German-American philosopher who saw freedom and purpose already in the simplest living thing, and argued that technology makes us responsible for people not yet born."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Jonas

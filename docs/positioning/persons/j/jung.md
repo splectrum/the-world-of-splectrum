@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Carl Gustav Jung (1875–1961)"
 description: "Carl Gustav Jung, psychiatrist: analytical psychology, the collective unconscious, archetypes, individuation, introversion and extraversion."
-summary: 'Carl Gustav Jung was the Swiss psychiatrist who broke with Freud and founded *analytical psychology*. Under what each person has forgotten or repressed, he argued, lies a *collective unconscious*, which is the same in everybody. It holds no inherited ideas, but inherited patterns (*archetypes*) that show themselves in dreams, myths and religions. The unconscious balances what is one-sided in us, and to become a whole person is a long task (*individuation*). He set *introverted* people apart from *extraverted* ones, and called events that belong together by their meaning, and not by cause, *synchronicity*.'
+summary: "Carl Gustav Jung was a Swiss psychiatrist who held that under what each person has forgotten or repressed lies an unconscious that is the same in everybody."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Jung

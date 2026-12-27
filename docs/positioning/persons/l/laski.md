@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Harold Laski (1893–1950)"
 description: "Harold Laski, political theorist: political pluralism, the critique of state sovereignty, federalism by function, and his turn to Marxism."
-summary: 'Harold Laski was the British political theorist who argued that the state is one association among many (*political pluralism*). People also belong to churches and unions, and none has the last word in advance. So he attacked the *sovereignty* of the state, the idea of one highest authority which everyone obeys. The state has to earn obedience, he held, and power should be shared out by kinds of work as well as by regions. From the late 1920s he counted himself a Marxist: as long as one class owns the means of production, he argued, the state will serve it.'
+summary: "Harold Laski was a British political theorist who argued that the state is one association among many and has to earn obedience, and who later turned to Marxism."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Laski

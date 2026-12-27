@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Christopher A. Fuchs (1964–)"
 description: "Christopher A. Fuchs, physicist: QBism, quantum states as one person's expectations, the Born rule as a norm and participatory realism."
-summary: 'Christopher A. Fuchs is an American physicist of quantum information who developed *QBism* with Rüdiger Schack. In QBism a quantum state does not describe a thing: it says what one person expects to experience on acting on it. Fuchs holds that this does not give up reality, which those who act in it help to make.'
+summary: "Christopher A. Fuchs is an American physicist for whom a quantum state does not describe a thing, but says what one person expects to experience on acting on it."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Fuchs

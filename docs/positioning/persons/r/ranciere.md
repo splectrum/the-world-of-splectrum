@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Jacques Rancière (1940–)"
 description: "Jacques Rancière, philosopher: the distribution of the sensible, police and politics, dissensus, the equality of intelligences and three regimes of art."
-summary: 'Jacques Rancière is the French philosopher who sees politics and art as questions of who can be seen and heard. Every society, he argues, has an order that settles who belongs where, and whose speech counts as speech (the *distribution of the sensible*). *Politics* is for him the rare event in which those who do not count show that they are equals. Equality is for him not a goal but a starting point, in politics as in teaching. Art too has its orders. In the *aesthetic regime* of the last two centuries anything can be its subject, in any style.'
+summary: "Jacques Rancière is a French philosopher who sees politics and art as questions of who can be seen and heard, and for whom equality is where one starts."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Rancière

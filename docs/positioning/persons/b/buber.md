@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Martin Buber (1878–1965)"
 description: "Martin Buber, philosopher of dialogue: I and Thou, the I-It, the between, the eternal Thou, Hasidism and two peoples in one land."
-summary: 'Martin Buber was the Austrian-born Jewish philosopher of dialogue. In *I and Thou* (1923) he set apart two ways of meeting the world: *I-It*, in which we experience and use things, and *I-Thou*, in which we meet someone with our whole being. A person, he held, becomes an I only in relation. God, for him, is the *eternal Thou*. He also retold the tales of the Hasidim and argued for a shared land of Jews and Arabs.'
+summary: "Martin Buber was an Austrian-born Jewish philosopher of dialogue, for whom a person becomes an I only in meeting a Thou."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Buber

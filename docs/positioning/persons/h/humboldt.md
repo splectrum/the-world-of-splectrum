@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Wilhelm von Humboldt (1767–1835)"
 description: "Wilhelm von Humboldt: language as activity, language and thought, views of the world, translation, the limits of the state and the university."
-summary: 'Wilhelm von Humboldt was the German scholar and statesman who held that language does not only pass on finished thoughts but forms them. For him language is an *activity* more than a finished work, and each language presents a *view of the world* of its own. He compared languages from Basque to the Pacific, argued that the state should protect its citizens and leave their development to them, and founded the University of Berlin, where teaching and research were to go together.'
+summary: "Wilhelm von Humboldt was a German scholar and statesman who held that language does not only pass on thoughts but forms them, and that each language has its own view of the world."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Humboldt

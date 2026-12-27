@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Joachim Lambek (1922–2014)"
 description: "Joachim Lambek: grammar as a calculation with types, pregroup grammars, categories as systems of proof, and the lambda calculus."
-summary: 'Joachim Lambek was the German-born Canadian mathematician who made grammar a calculation that tests whether a string of words is a sentence. Each word gets a *type*, and the types combine like steps of a proof: this is the *Lambek calculus*. Later he gave a simpler version, *pregroup grammar*. Neither kind can describe every language, as he granted for the second. He also added categories to the known likeness between proofs and programs.'
+summary: "Joachim Lambek was a German-born Canadian mathematician who made grammar a calculation that tests whether a string of words is a sentence."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Lambek

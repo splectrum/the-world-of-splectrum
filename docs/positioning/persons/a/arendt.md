@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Hannah Arendt (1906–1975)"
 description: "Hannah Arendt: plurality, labour, work and action, natality, power, totalitarianism, the banality of evil, and judging from where others stand."
-summary: 'Hannah Arendt was the German-born political thinker who asked what people do when they act together. Politics rests, she held, on *plurality*: people are equal enough to understand one another, and each differs from every other. She tied *action* to the power to begin something new (*natality*). Power, for her, arises where people act in concert. *Totalitarianism* she described as a new form of government, by terror and ideology. In Adolf Eichmann, on trial for his part in the murder of the Jews, she saw the *banality of evil*: no demon, but a man who did not think.'
+summary: "Hannah Arendt was a German-born political thinker who asked what people do when they act together, and what happens to them under total rule."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Arendt

@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Jessica Wilson"
 description: "Jessica M. Wilson, metaphysician: weak and strong emergence by powers, the causal exclusion argument, Hume's Dictum, grounding and indeterminacy."
-summary: 'Jessica Wilson is the American philosopher who explains *emergence* by powers. Something can depend wholly on its parts and still be a thing in its own right in two ways, she argues, and only two. If it has some of the powers of its base and not all, it is *weakly* emergent, and everything can still be physical. If it has at least one power that its base lacks, it is *strongly* emergent, and physics is not complete. For free will she sees good reason to accept the second. She also questions what others take for granted, such as *grounding*.'
+summary: "Jessica Wilson is an American philosopher who asks how something can depend wholly on its parts and still be a thing in its own right."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Wilson, Jessica

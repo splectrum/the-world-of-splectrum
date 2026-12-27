@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Thomas Malthus (1766–1834)"
 description: "Thomas Robert Malthus, economist: the principle of population, preventive and positive checks, moral restraint, rent, gluts and effective demand."
-summary: 'Thomas Robert Malthus was the English economist and clergyman who argued that population, if nothing holds it back, grows faster than its food (the *principle of population*). So something always holds the numbers down: people marry late (*preventive check*), or hunger and sickness thin them out (*positive check*). He hoped for *moral restraint* and wanted public relief for the poor brought to an end by degrees. In economics he helped to explain *rent*, and argued that an economy can produce more than people will buy (*general glut*). Reading him helped Charles Darwin to the idea of *natural selection*.'
+summary: "Thomas Robert Malthus was an English economist and clergyman who argued that population, if nothing holds it back, grows faster than its food."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Malthus

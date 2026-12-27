@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Sara Imari Walker"
 description: "Sara Imari Walker, physicist and astrobiologist: life as information that acts, assembly theory, objects large in time, life and being alive."
-summary: 'Sara Imari Walker is an American theoretical physicist and astrobiologist who asks what life is as a question of physics, so that we could also recognise life quite unlike our own. Life begins, in her account, when information starts to act on matter. With the chemist Lee Cronin and others she develops *assembly theory*, which measures how many steps are needed to make an object, and treats the history behind an object as part of what it is. She distinguishes *life*, the long process that brings such objects about, from being *alive*, and counts technology as part of life.'
+summary: "Sara Imari Walker is an American theoretical physicist and astrobiologist who asks what life is as a question of physics, so that we could also recognise life quite unlike our own."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Walker

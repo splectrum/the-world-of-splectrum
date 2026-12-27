@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Albert Einstein (1879–1955)"
 description: "Albert Einstein, physicist: special and general relativity, light quanta, mass and energy, the EPR argument, and principle theories."
-summary: 'Albert Einstein was the physicist who changed what we understand by space, time and gravity. In the *special theory of relativity* (1905) whether two events happen at the same time depends on how the observer moves. In the *general theory* (1915) gravity is the curvature of spacetime. He also proposed that light consists of quanta, showed how the motion of small particles gives evidence of atoms, and found that mass is a measure of energy. He helped to create quantum theory, but argued that it is incomplete. The concepts of physics, he held, are free inventions that experience must test.'
+summary: "Albert Einstein was a German-born physicist who changed what we understand by space, time and gravity, and helped to create the quantum theory that he never held to be complete."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Einstein

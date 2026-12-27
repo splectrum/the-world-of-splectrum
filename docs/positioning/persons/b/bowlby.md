@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "John Bowlby (1907–1990)"
 description: "John Bowlby, British psychiatrist and founder, with Mary Ainsworth, of attachment theory: secure base and working models."
-summary: 'John Bowlby was the British psychiatrist and psychoanalyst who, with Mary Ainsworth, founded *attachment theory*. A small child, he argued, forms a tie to a familiar person and seeks that person''s nearness when alarmed, which protects it. From experience the child builds a *working model* of others and itself. His report on *maternal deprivation* was much criticised.'
+summary: "John Bowlby was a British psychiatrist and psychoanalyst who studied the tie between a small child and the person who cares for it."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Bowlby

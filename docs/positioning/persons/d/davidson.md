@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Donald Davidson (1917–2003)"
 description: "Donald Davidson: reasons as causes, anomalous monism, truth and meaning, radical interpretation, the principle of charity and conceptual schemes."
-summary: 'Donald Davidson was the American philosopher who tied together meaning, truth, belief and action. A theory of meaning, he held, tells for each sentence when it is true. We can understand others only if we take them to be mostly right (*principle of charity*), and so the idea of a wholly different *conceptual scheme* makes no sense. For him the reasons for which we act cause what we do, and every mental event is also a physical one, though no strict laws join the two (*anomalous monism*). Thought, he argued, needs other people and a shared world (*triangulation*).'
+summary: "Donald Davidson was an American philosopher who tied together meaning, truth, belief and action, and held that we can understand others only if we take them to be mostly right."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Davidson

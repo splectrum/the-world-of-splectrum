@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Carl Woese (1928–2012)"
 description: "Carl Woese, microbiologist: ribosomal RNA phylogenetics, the discovery of the Archaea, the three domains of life, and the genetic code and the progenote."
-summary: "Carl Woese was the American microbiologist who redrew the tree of life. By comparing the RNA in the ribosomes of living things he found that the Archaea, until then classed as bacteria, are a separate line of descent (1977), and he proposed three domains as the highest division of life: Bacteria, Archaea and Eukarya (1990). He also worked on how the cell began: on the origin of the genetic code, and on the progenote, the simple ancestor he placed before the modern cell."
+summary: "Carl Woese was an American microbiologist who redrew the tree of life, when he found that the Archaea are not bacteria but a line of their own."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Woese

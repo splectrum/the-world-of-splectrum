@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Paul Feyerabend (1924–1994)"
 description: "Paul Feyerabend: Against Method and \"anything goes\", proliferation of theories, counterinduction, incommensurability, and science in a free society."
-summary: 'Paul Feyerabend was the Austrian philosopher of science who argued that science has no fixed method, since every rule has been broken at some time to good effect. "Anything goes" was for him not advice, but what is left to somebody who insists on one rule for every case. Science needs competing theories (*proliferation*), he held, since some facts come to light only with the help of a rival. Rival theories can be so different that neither can be derived from the other (*incommensurability*). Science was for him one tradition among others, without a right to rule society.'
+summary: "Paul Feyerabend was an Austrian philosopher of science who argued that science has no fixed method and no right to rule society."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Feyerabend

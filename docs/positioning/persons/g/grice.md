@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Paul Grice (1913–1988)"
 description: "Paul Grice: what speakers mean and what they imply, implicature, the Cooperative Principle and its maxims, and meaning as intention."
-summary: 'Paul Grice was the British philosopher of language who gave an account of how people mean more than they say. "I have to work" can tell a friend that the speaker will not come to the party: that is an *implicature*. Hearers work it out, he held, by assuming that the speaker is cooperating, the *Cooperative Principle*. What words mean, he held, is to be explained by what people mean with them. Critics doubt that talk involves such layers of intention.'
+summary: "Paul Grice was a British philosopher of language who asked how people mean more than their words say."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Grice

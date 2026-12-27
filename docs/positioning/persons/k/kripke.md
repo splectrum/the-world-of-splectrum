@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Saul Kripke (1940–2022)"
 description: "Saul Kripke: possible-worlds semantics, rigid designators, names passed along a chain, necessity found by experience, and the rule-following paradox."
-summary: 'Saul Kripke was the American logician and philosopher who gave the logic of necessity and possibility a clear meaning, in terms of *possible worlds*. A name, he argued, does not stand for a description. It picks out the same thing in every possible world (*rigid designator*), and passes from speaker to speaker. Some truths, he held, are necessary and can yet be learnt only by experience, such as that water is H₂O. He described how a language can speak of its own truth. From Ludwig Wittgenstein he drew a puzzle about following rules.'
+summary: "Saul Kripke was an American logician and philosopher who gave the logic of necessity and possibility a clear meaning, and changed how philosophers think about names."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Kripke

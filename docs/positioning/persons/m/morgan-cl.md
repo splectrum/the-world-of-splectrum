@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Conwy Lloyd Morgan (1852–1936)"
 description: "Conwy Lloyd Morgan: Morgan's canon, trial and error, instinct and habit, learning and selection, and emergent evolution, in which new things arise."
-summary: 'Conwy Lloyd Morgan was the English psychologist who studied the minds of animals by experiment and careful watching. What an animal does should not be explained by a higher ability, he held, if a lower one is enough (*Morgan''s canon*). With his own dog he showed how an animal learns by *trial and error*. In *Emergent Evolution* (1923) he argued that evolution brings forth things that are truly new, such as life and mind, and that nobody could have predicted them from what was there before.'
+summary: "Conwy Lloyd Morgan was an English psychologist who studied the minds of animals by experiment and careful watching, and argued that evolution brings forth things that are truly new."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Morgan (C. L.)

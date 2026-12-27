@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Peter Godfrey-Smith (1965–)"
 description: "Peter Godfrey-Smith: Darwinian populations, reproducers, minds and environments, the octopus, how experience arose, and signals."
-summary: 'Peter Godfrey-Smith is the Australian philosopher of biology who studies evolution and the origins of minds. Things can evolve by natural selection to a greater or lesser degree, he argues (*Darwinian populations*), and need no exact copying to do so. Minds, he holds, serve living things in coping with complex surroundings. In the octopus he finds a mind that arose apart from ours, and felt experience, he argues, came gradually. Talk of a genetic code, on his account, helps to explain how genes specify proteins, and probably little else.'
+summary: "Peter Godfrey-Smith is an Australian philosopher of biology who studies how evolution works and how minds arose, in the octopus as well as in us."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Godfrey-Smith

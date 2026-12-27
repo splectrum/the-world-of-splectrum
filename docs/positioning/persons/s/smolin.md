@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Lee Smolin (1955–)"
 description: "Lee Smolin: loop quantum gravity, universes born in black holes, the reality of time, laws of nature that change, and natural philosophy."
-summary: 'Lee Smolin is the American-born theoretical physicist who helped to build *loop quantum gravity*, in which space itself comes in smallest pieces. New universes are born in black holes, he proposed, each a little different from its parent, so that universes that make many black holes are the most common (*cosmological natural selection*). Time is real, he argues, and the laws of nature can change. For him there is nothing outside the universe from which to describe it. Critics doubt that a new universe could inherit anything, and that physics needs a real passing of time.'
+summary: "Lee Smolin is an American-born theoretical physicist who helped to build a quantum theory of space, and argues that time is real and the laws of nature can change."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Smolin

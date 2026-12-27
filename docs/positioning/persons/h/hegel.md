@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Georg Wilhelm Friedrich Hegel (1770–1831)"
 description: "G. W. F. Hegel, philosopher of absolute idealism: dialectic, determinate negation, sublation, recognition, spirit, ethical life, history and art."
-summary: 'G. W. F. Hegel was the German philosopher who described everything finite as part of one whole that develops and comes to know itself (*absolute idealism*). A thought that is taken as fixed proves one-sided and passes into its opposite, he argued, and both are kept in a richer one (*dialectic*, *sublation*). A person becomes a self only by being acknowledged by others (*recognition*). *Spirit*, the mind that people share, takes shape in family, society and state, and knows itself in art, religion and philosophy. World history was for him the progress of the consciousness of freedom.'
+summary: "G. W. F. Hegel was a German philosopher for whom everything finite is part of one whole that develops, through its contradictions, and comes to know itself."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Hegel

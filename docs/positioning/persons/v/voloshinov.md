@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Valentin Voloshinov (1895–1936)"
 description: "Valentin Voloshinov: signs and ideology, many accents, inner speech, the utterance, reported speech and his critique of Freud."
-summary: 'Valentin Voloshinov was the Russian linguist of the *Bakhtin Circle* for whom every *sign* carries social value and lives only between people. In *Marxism and the Philosophy of Language* (1929) he argued that language is neither a fixed system nor the outpouring of one mind, but lives in *utterances* addressed to others. Groups, he held, accent the same words differently, and thought is *inner speech*. His books were long ascribed to Bakhtin.'
+summary: "Valentin Voloshinov was a Russian linguist of the circle around Bakhtin, for whom language lives only between people, in what they say to one another."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Voloshinov

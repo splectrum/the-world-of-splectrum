@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Niklas Luhmann (1927–1998)"
 description: "Niklas Luhmann, sociologist: social systems theory, society as communication, autopoiesis, structural coupling and functional differentiation."
-summary: 'Niklas Luhmann was the German sociologist who described society as a system of communications. People do not belong to it, but to its surroundings: only communication follows on communication. Such a system makes all its own parts and is in this sense closed, which he called *autopoiesis*, a word from biology. Modern society is for him divided into systems such as law, science, politics and the economy. Each sees the world in its own terms, and none stands above the others. So there is no place from which the whole could be seen or steered.'
+summary: "Niklas Luhmann was a German sociologist who described society as made of communications and not of people, and modern society as divided into systems that each see the world in their own terms."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Luhmann

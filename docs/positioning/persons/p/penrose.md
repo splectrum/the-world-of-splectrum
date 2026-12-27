@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Roger Penrose (1931–)"
 description: "Roger Penrose, physicist: singularity theorems, the low-entropy beginning, cyclic cosmology, twistors, tilings, and the mind beyond computation."
-summary: 'Roger Penrose is the English mathematician and physicist who proved in 1965 that the collapse of a heavy star, once it has gone far enough, must end in a *singularity*, whatever the star''s shape. He argued that the beginning of the universe was extraordinarily special, and in *conformal cyclic cosmology* he proposes that it was the far future of an earlier world. He argues from Gödel''s theorem that human understanding is not a computation, and looks for its ground in quantum physics, in a collapse that gravity brings about. He also found tiles whose pattern never repeats.'
+summary: "Roger Penrose is an English mathematician and physicist who works on black holes and the beginning of the universe, and argues that human understanding is not a computation."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Penrose

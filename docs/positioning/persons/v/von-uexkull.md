@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Jakob von Uexküll (1864–1944)"
 description: "Jakob von Uexküll: the Umwelt of each animal, the functional circle, the tick, signs and meaning in nature, his Plan against Darwin, and his politics."
-summary: 'Jakob von Uexküll was the Baltic German biologist who described how every animal lives in a world of its own, its *Umwelt*, made up of what it can perceive and what it can do. In the tick''s world there are only a smell, warmth and bare skin. What an animal perceives leads it to act, and its act changes what it perceives (*functional circle*). Nature follows a plan, he held, and he rejected Darwin. The study of signs in living nature (*biosemiotics*) builds on him. In 1933 he signed a vow of allegiance to Hitler.'
+summary: "Jakob von Uexküll was a Baltic German biologist who described how every animal lives in a world of its own, made up of what it can perceive and what it can do."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > von Uexküll

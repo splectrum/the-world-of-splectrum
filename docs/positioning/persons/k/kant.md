@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Immanuel Kant (1724–1804)"
 description: "Immanuel Kant: the Copernican revolution in philosophy, transcendental idealism, categories, the categorical imperative, beauty and purpose, and peace."
-summary: 'Immanuel Kant was the German philosopher who asked what makes knowledge possible, and answered: objects must conform to the way in which we know them (*Copernican revolution*). Space, time and the basic concepts of the understanding come from us, he argued, and so we know things only as they appear (*transcendental idealism*). Where reason goes beyond all experience, it contradicts itself. In ethics he derived duty from reason alone: act only on a rule that you can want as a law for everyone (*categorical imperative*). He also asked how we judge beauty and living things.'
+summary: "Immanuel Kant was a German philosopher who asked what makes knowledge possible, and found the answer in how we know; and who derived duty from reason alone."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Kant

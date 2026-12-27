@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Friedrich Nietzsche (1844–1900)"
 description: "Friedrich Nietzsche, philosopher: the Apollonian and Dionysian, the death of God, genealogy, perspectivism, the will to power and eternal recurrence."
-summary: 'Friedrich Nietzsche was the German philosopher who asked where our values come from and what they are worth. Belief in God, he held, was coming to an end, and with it the ground of European morality. His *genealogy* traces *good* and *evil* to the revenge of the weak on the strong. For him there is no true world behind the one we live in, and we know only from a *perspective*. Against nihilism he sets the affirmation of this life, even if it returned for ever. What lives wants not so much to survive as to let out its strength.'
+summary: "Friedrich Nietzsche was a German philosopher who asked where our values come from and what they are worth, once belief in God comes to an end."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Nietzsche

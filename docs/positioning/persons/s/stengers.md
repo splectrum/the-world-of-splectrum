@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Isabelle Stengers (1949–)"
 description: "Isabelle Stengers: cosmopolitics, the ecology of practices, reciprocal capture, the idiot, slow science, the intrusion of Gaia, and Whitehead."
-summary: 'Isabelle Stengers is the Belgian philosopher of science who asks how very different practices can live side by side, without one of them being the judge of the rest (*ecology of practices*). With *cosmopolitics* she proposes to slow down where all are to agree on one common world, since, she holds, nobody knows yet what the many worlds may become capable of together. With Ilya Prigogine she wrote on the direction of time and on order far from equilibrium. She has also written on Alfred North Whitehead, on capitalism as a kind of sorcery, and on *slow science*.'
+summary: "Isabelle Stengers is a Belgian philosopher of science who asks how very different practices can live side by side, without one of them being the judge of the rest."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Stengers

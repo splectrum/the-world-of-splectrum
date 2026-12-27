@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Eleanor J. Gibson (1910–2002)"
 description: "Eleanor J. Gibson, psychologist of perceptual learning: learning as making finer distinctions, the visual cliff, affordances and reading."
-summary: 'Eleanor J. Gibson was an American psychologist who argued that learning to perceive is learning to make finer distinctions, not adding to what the senses give. With Richard Walk she built the visual cliff, which tests whether crawling babies will cross a drop. She also studied how children learn what their surroundings offer them (*affordances*) and how they learn to read.'
+summary: "Eleanor J. Gibson was an American psychologist who studied how children learn to perceive, and held that they do so by making finer and finer distinctions."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Gibson, Eleanor J.

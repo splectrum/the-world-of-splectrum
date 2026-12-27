@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Simon Blackburn (1944–)"
 description: "Simon Blackburn: projectivism and quasi-realism in ethics, moral truth, the Frege–Geach problem and the argument from supervenience."
-summary: 'Simon Blackburn is the British philosopher of *quasi-realism*. To call something wrong, he holds, is not to describe it but to voice an attitude. Yet we may still speak of moral truth and knowledge, if that right is earned from the attitudes themselves. He proposed an answer to the *Frege–Geach problem*, how such words keep their meaning in an argument. Critics ask whether, once all is earned back, this is still different from realism.'
+summary: "Simon Blackburn is a British philosopher who holds that to call something wrong is to voice an attitude, and that we may speak of moral truth all the same."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Blackburn

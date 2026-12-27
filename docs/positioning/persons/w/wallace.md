@@ -2,7 +2,7 @@
 layout: default
 title: "Alfred Russel Wallace (1823–1913)"
 description: "Alfred Russel Wallace: natural selection, the Sarawak law, the Wallace Line, islands, zoological regions, warning colours and the human mind."
-summary: 'Alfred Russel Wallace was the British naturalist who found *natural selection* independently of Darwin, after years of collecting in the Amazon and the Malay Archipelago. He drew from the animals of islands their history, and marked the boundary between those of Asia and Australia, now called the *Wallace Line*. He urged the phrase *survival of the fittest* on Darwin and rejected female choice. Land, he argued, should belong to the nation. The human mind, he came to hold, was not wholly the work of selection.'
+summary: "Alfred Russel Wallace was a British naturalist who found natural selection independently of Darwin, and read the history of animals from where they live."
 lastmod: 2026-12-24
 ---
 

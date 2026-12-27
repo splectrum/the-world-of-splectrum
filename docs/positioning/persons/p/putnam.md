@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Hilary Putnam (1926–2016)"
 description: "Hilary Putnam, American philosopher: functionalism, multiple realizability, Twin Earth, the no miracles argument, internal realism, conceptual relativity."
-summary: 'Hilary Putnam was the American philosopher who gave the philosophy of mind *functionalism*, the view that a mental state is defined by what it does and not by what it is made of. With an imagined planet, *Twin Earth*, he argued that what our words mean depends on the world and on other people, and not only on our heads (*semantic externalism*). Through several changes of mind he kept one question: how there can be a real world and yet more than one right way to describe it (*conceptual relativity*). Facts and values, he held, cannot be cleanly separated.'
+summary: "Hilary Putnam was an American philosopher who changed his mind more than once on one question: how there can be a real world and yet more than one right way to describe it."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Putnam

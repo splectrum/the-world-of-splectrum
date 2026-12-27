@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "John Dewey (1859–1952)"
 description: "John Dewey, American philosopher: experience as interaction, inquiry, instrumentalism, warranted assertibility, democracy as a way of life, and art."
-summary: 'John Dewey was the American philosopher who made *pragmatism* a philosophy of learning, democracy and art. Experience is for him not something inside a mind but what happens between a living being and its surroundings. We think when a situation has become a problem, and ideas are tools for solving it (*instrumentalism*). Knowing is thus a kind of doing and not the act of a spectator. Democracy is more than a form of government: it is a way of living together in which people solve their common problems by inquiry and communication.'
+summary: "John Dewey was an American pragmatist philosopher for whom knowing is a kind of doing, and democracy a way of living in which people solve their common problems together."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Dewey

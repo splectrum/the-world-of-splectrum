@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Alexander Oparin (1894–1980)"
 description: "Alexander Oparin, the Soviet biochemist of the origin of life: chemical evolution, coacervates, metabolism before the gene."
-summary: 'Alexander Oparin was the Soviet biochemist who argued in 1924 that life arose by a long chemical evolution. On his account simple substances grew more complex and gathered until the first living things came out of them, which fed on what they found. Later he took small drops, *coacervates*, as a model of what came before cells. For him *metabolism*, not a first gene, marks life. He also backed Lysenko against genetics.'
+summary: "Alexander Oparin was a Soviet biochemist who argued that life arose from lifeless matter by a long chemical evolution."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Oparin

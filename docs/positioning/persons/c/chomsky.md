@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Noam Chomsky (1928–)"
 description: "Noam Chomsky, American linguist: generative grammar, competence, the poverty of the stimulus, universal grammar, Merge, and the evolution of language."
-summary: 'Noam Chomsky is the American linguist who changed the subject of linguistics from recorded speech to what a speaker knows. A language, he argued, can be described by a finite set of rules that generates endlessly many sentences, a *generative grammar*. Children master their language on so little evidence that part of this knowledge must be inborn; that part he calls *universal grammar*. Language is for him first of all an instrument of thought, and only then of communication. His work helped to start the modern science of the mind. He is also a well-known critic of American foreign policy.'
+summary: "Noam Chomsky is an American linguist who holds that a language rests on rules in the mind of its speakers, and that part of this knowledge is inborn."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Chomsky

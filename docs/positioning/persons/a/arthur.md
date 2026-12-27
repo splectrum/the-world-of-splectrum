@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "W. Brian Arthur (1945–)"
 description: "W. Brian Arthur, economist: increasing returns, lock-in, the El Farol problem, complexity economics and combinatorial evolution."
-summary: 'W. Brian Arthur is the economist who worked out what follows when success makes further success easier. With such *increasing returns*, small chances at the beginning can decide which technology wins, and the market is then *locked in*, not always to the best. In *complexity economics*, a name he gave, the economy is not at rest but always in the making, as people act on expectations that their own actions change. Technology for him evolves by combination: new technologies are made of existing ones, and become parts of others in turn.'
+summary: "W. Brian Arthur is an economist who studies what follows when success makes further success easier, and an economy that is never at rest but always in the making."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Arthur

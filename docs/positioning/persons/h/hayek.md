@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Friedrich Hayek (1899–1992)"
 description: "Friedrich Hayek, economist: dispersed knowledge, prices as messages, spontaneous order, the cultural evolution of rules, planning and freedom."
-summary: 'Friedrich Hayek was the Austrian-born economist and political philosopher who asked how a society can use knowledge that nobody has as a whole. In a market, he argued, prices pass on what each person needs to know, and no planning office could do the same (the *knowledge problem*). Language, morals, law and the market are for him *spontaneous orders*, which result from what many people do and were designed by nobody. Their rules spread by *cultural evolution*. He held that a fully planned economy ends in rule by force, and that belief in planning a whole society overrates reason.'
+summary: "Friedrich Hayek was an Austrian-born economist and political philosopher who asked how a society can use knowledge that nobody has as a whole, and found the answer in orders that nobody designed, such as the market."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Hayek

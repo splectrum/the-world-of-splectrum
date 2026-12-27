@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Maurice Merleau-Ponty (1908–1961)"
 description: "Maurice Merleau-Ponty, philosopher of the body: perception, motor intentionality, habit, speech as gesture, situated freedom, painting and flesh."
-summary: 'Maurice Merleau-Ponty was the French philosopher who made the *lived body* the centre of phenomenology. We do not first have a mind and then a body that serves it, he argued: the body itself perceives, moves among things with a sense of its own (*motor intentionality*), and speaks. Perception is neither a sum of sensations nor a judgement about them, but our first contact with a world that already has meaning (*primacy of perception*). Others we meet through the body too, and our freedom always works from a situation. Later he described body and world as one element, the *flesh*.'
+summary: "Maurice Merleau-Ponty was a French philosopher for whom it is the living body that perceives, moves among things and speaks, and not a mind that has a body to serve it."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Merleau-Ponty

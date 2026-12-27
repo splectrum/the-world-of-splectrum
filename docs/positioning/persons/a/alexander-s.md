@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Samuel Alexander (1859–1938)"
 description: "Samuel Alexander: space-time as the stuff of the world, emergent qualities from matter to mind, natural piety, deity, realism, and values."
-summary: 'Samuel Alexander was an Australian-born British philosopher who made a picture of the whole world out of space, time and evolution. In *Space, Time and Deity* (1920) he argued that space and time are one, and that everything is made of them. As it grows more complex, new qualities emerge: matter, life and mind. Why they come cannot be explained, he held. One can only accept it with *natural piety*. The next quality would be deity. He is counted among the British emergentists, and critics hold that later physics took away their best example.'
+summary: "Samuel Alexander was an Australian-born British philosopher who made a picture of the whole world out of space and time, from which matter, life and mind emerge one after another."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Alexander (S.)

@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Josiah Willard Gibbs (1839–1903)"
 description: "J. Willard Gibbs: chemical potential, free energy and the phase rule, the ensembles of statistical mechanics, the Gibbs entropy, and vector analysis."
-summary: 'J. Willard Gibbs was the American physicist who worked out when a mixture of substances is at rest and when it changes. From this come the *chemical potential*, what is now called *Gibbs free energy*, and the *phase rule*. He also gave *statistical mechanics*, which explains heat by the motion of very many particles, its general form. One imagines a great number of systems of the same kind, each in another state (an *ensemble*), and asks how probable each state is. *Entropy* is then calculated from these probabilities. The dot and the cross of vector algebra are his as well.'
+summary: "J. Willard Gibbs was an American physicist who worked out when a mixture of substances is at rest and when it changes, and gave the statistical theory of heat its general form."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Gibbs

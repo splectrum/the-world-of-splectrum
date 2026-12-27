@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "L. E. J. Brouwer (1881–1966)"
 description: "L. E. J. Brouwer: intuitionism, mathematics as construction in the mind, the excluded middle, choice sequences and topology."
-summary: 'L. E. J. Brouwer was the Dutch mathematician who founded *intuitionism*. Mathematics, he held, is made by the mind: a statement is true only once someone has carried out the construction that proves it. So the law of *excluded middle*, that of every statement either it or its denial holds, cannot, he argued, be relied on where infinitely many cases are involved. Hilbert answered that giving up the law would cripple mathematics. Brouwer also proved the *fixed-point theorem* in topology.'
+summary: "L. E. J. Brouwer was a Dutch mathematician who held that mathematics is made by the mind: a statement is true only once someone has carried out its proof."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Brouwer

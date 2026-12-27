@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "J. B. S. Haldane (1892–1964)"
 description: "J. B. S. Haldane, British biologist: mathematical population genetics, the cost of natural selection, Haldane's rule, and the origin of life."
-summary: 'J. B. S. Haldane was the British biologist who, with Ronald Fisher and Sewall Wright, founded *population genetics*, the mathematical study of how the genes in a population change. He calculated how fast selection can work, and later what such change costs in lives (*Haldane''s dilemma*). He saw that helping relatives can spread by selection. In the 1920s he and Alexander Oparin separately proposed that life arose from organic substances gathered on the early Earth, in Haldane''s words a "hot dilute soup". In essays for general readers he explained why a large animal cannot be a small one made bigger.'
+summary: "J. B. S. Haldane was a British biologist who helped to found the mathematical study of evolution, and who asked how life arose from lifeless matter."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Haldane

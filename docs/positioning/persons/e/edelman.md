@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Gerald Edelman (1929–2014)"
 description: "Gerald Edelman, biologist: antibodies, the theory of neuronal group selection, reentry, degeneracy, primary consciousness and the dynamic core."
-summary: 'Gerald Edelman was the American biologist who saw the brain as formed by selection within a single lifetime. In the body a germ does not teach the cells what to make. It selects those that already fit. Edelman, who helped to show how antibodies are built, looked for the same principle in the brain. His *theory of neuronal group selection*, or *Neural Darwinism*, says that a growing brain forms very many different circuits, and that experience strengthens some of them. Signals that run back and forth between brain areas (*reentry*) bring them together, and are to explain consciousness.'
+summary: "Gerald Edelman was an American biologist who saw the brain as formed by selection within a single lifetime."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Edelman

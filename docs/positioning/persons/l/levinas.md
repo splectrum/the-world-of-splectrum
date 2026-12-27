@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Emmanuel Levinas (1906–1995)"
 description: "Emmanuel Levinas, philosopher: ethics as first philosophy, the face, alterity and infinity, enjoyment and separation, the Saying and the Said, justice."
-summary: 'Emmanuel Levinas was the French philosopher who put ethics before every theory of what there is. In the *face* of another person he found a claim that comes before any choice of mine: I am responsible for the other, whether or not the other is for me. The other person is always more than what I can know of them, and this he called *infinity*. To state something is for him always also to address someone, and so the *Saying* comes before the *Said*. Where a third person appears, justice, laws and a state are needed.'
+summary: "Emmanuel Levinas was a French philosopher for whom ethics comes first: in the face of another person I find a claim on me that I did not choose."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Levinas

@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Saunders Mac Lane (1909–2005)"
 description: "Saunders Mac Lane: category theory with Eilenberg, constructions by arrows, coherence, and mathematics as the study of forms."
-summary: 'Saunders Mac Lane was the American mathematician who created *category theory* with Samuel Eilenberg, a theory of mathematical objects and the maps between them. Many constructions, he showed, can be described by such maps alone, without saying what the objects are made of. He held that mathematics studies forms that can be applied to the world, and that no single foundation justifies it. Some mathematicians at first found category theory too abstract for practical work.'
+summary: "Saunders Mac Lane was an American mathematician who with Samuel Eilenberg created category theory, a theory of mathematical objects and the maps between them."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Mac Lane

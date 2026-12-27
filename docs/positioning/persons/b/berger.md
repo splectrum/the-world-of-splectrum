@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Peter L. Berger (1929–2017)"
 description: "Peter L. Berger, sociologist: the social construction of reality, the sacred canopy, the turn from secularisation to pluralism."
-summary: 'Peter L. Berger was the Austrian-born American sociologist who wrote, with Thomas Luckmann, *The Social Construction of Reality*. Society, they argued, is made by people and then stands over against them. Religion, he wrote, shelters this order under a *sacred canopy*. He long held that modern life weakens religion, then gave this up: modern life, he argued, brings many beliefs side by side rather than unbelief.'
+summary: "Peter L. Berger was an Austrian-born American sociologist who described how people make the society that then stands over against them, and what place religion has in it."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Berger

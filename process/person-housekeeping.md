@@ -14,7 +14,7 @@ Person pages make information available to SPLectrum, so the site is self-contai
 6. **One home per story.** A debate told on several pages is told once, on the page where it lives; the others point there (`process/page-structure.md` § Conventions across person pages).
 7. **The link network.** Who links to the person (and whether nothing does); internal links where pages exist; labels that name their target; same-surname slugs checked; See also supported by the body and not repeating its links.
 8. **Against the rules.** The tone of voice and the positioning rules: the field's voice, no SPLectrum vocabulary, no page-voice verdicts or self-narration, closer only in its safe modes, headlines not details.
-9. **Index entry and front matter** match the page: label, summary (keywords on entries not yet changed), dates, description.
+9. **Index entry and front matter** match the page: label, description line (`summary:`), dates, SEO description.
 10. **Does the person still earn a page?** Raised with Jules for discussion when doubtful, never decided alone (positioning-section, on who earns a person page).
 
 ## How it runs
@@ -31,7 +31,7 @@ The first round (Whitehead) was the pilot. Since 2026-12-15 (Jules's decision), 
 
 - **Quote with context.** The research note gives each quotation with the sentences around it in the source, not only its words. A passage can be verbatim and still misplaced: the pilot's "It is an example of…" referred, in the source, to a different error than the page made it define.
 - **Check the Wikipedia links.** Research checks every external link on the page, Key works included; three of five were broken in the pilot. A work without an article stays plain text.
-- **A lead rebuild is shown first.** (The lead is the summary in the page's front matter, `process/page-structure.md`. In the tone-of-voice rework of December 2026 Jules sees the summaries per batch.) A rebuilt lead goes to Jules written out before it goes on the page, together with the body backing it needs.
+- **A lead rebuild is shown first.** (The lead is the description line in the page's front matter, `summary:`; what it says: `process/page-structure.md` § Person page.) A rebuilt lead goes to Jules written out before it goes on the page, together with the body backing it needs.
 
 ## Learned from the later rounds (Stengers, Merleau-Ponty, James, 2026-12-04/05)
 
@@ -56,4 +56,4 @@ What moving text around a page does wrong, found across eleven batches:
 - **"Covered by the body" is a claim to check word by word.** A term, a name, a qualifier, an abbreviation the body goes on using, a phrase another page quotes: if the body does not carry it exactly, it moves rather than goes.
 - **Verdicts travel.** A page-voice verdict from an opening ("the most influential …") does not go into the life or a section opener; cut it when nothing rides on it.
 - **Links.** The link sits on the first mention that says something, with the first name; a pointer ("is treated on the X page") keeps its own link. A link moved onto a name is checked: seven SEP entries on names did not exist.
-- **Index summaries** say what the person did, as the page says it: no nationality, role or attribution the page does not state.
+- **The description line** (`summary:`) says who the person is and what they are known for, as the page says it, and attributes nothing the page does not state. Nationality and profession may stand there alone, if they are checked.

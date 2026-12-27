@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Francisco Varela (1946–2001)"
 description: "Francisco Varela, Chilean biologist: autopoiesis, biological autonomy and operational closure, the virtual self, enactivism, neurophenomenology."
-summary: 'Francisco Varela was the Chilean biologist who worked out the theory of *autopoiesis* with Humberto Maturana: a living thing is a system that continually produces itself. From there he went on to the mind. In *The Embodied Mind* he argued, with Evan Thompson and Eleanor Rosch, that knowing is not picturing a ready-made world, since a living being and its world take shape together through what it does. This is the origin of *enactivism*. He also proposed *neurophenomenology*, in which trained descriptions of one''s own experience and measurements of the brain guide each other.'
+summary: "Francisco Varela was a Chilean biologist who worked on what makes a living thing a unit of its own, and on how mind and world take shape together in what a living being does."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Varela

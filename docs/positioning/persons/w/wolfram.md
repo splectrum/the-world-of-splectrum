@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Stephen Wolfram (1959–)"
 description: "Stephen Wolfram, physicist and computer scientist: cellular automata, rule 30, four classes, computational irreducibility, and his physics project."
-summary: 'Stephen Wolfram is the physicist and computer scientist who argues that very simple rules can bring forth behaviour as complicated as nature''s. He studied such *simple programs*, above all *cellular automata*, and sorted their behaviour into four classes. For some systems, he argued, there is no short way to what they will do, and one has to follow them step by step (*computational irreducibility*). In *A New Kind of Science* (2002) he proposed that almost all processes that are not obviously simple are equally powerful as computations. The *Wolfram Physics Project* looks for one simple rule behind all of physics.'
+summary: "Stephen Wolfram is a physicist and computer scientist who argues that very simple rules can bring forth behaviour as complicated as nature's."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Wolfram

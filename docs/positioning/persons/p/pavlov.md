@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Ivan Pavlov (1849–1936)"
 description: "Ivan Pavlov, Russian physiologist: digestion under nervous control, the conditioned reflex, higher nervous activity and the second signal system."
-summary: 'Ivan Pavlov was a Russian physiologist who received the Nobel prize in 1904 for his work on digestion, and is best known for the conditioned reflex (*classical conditioning*): a signal that regularly comes just before food in the end draws saliva by itself. He studied it as the work of the brain, not as psychology.'
+summary: "Ivan Pavlov was a Russian physiologist who showed how an animal comes to answer a signal that regularly goes before its food."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Pavlov

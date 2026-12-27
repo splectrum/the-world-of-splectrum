@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Allan Gibbard (1942–)"
 description: "Allan Gibbard, philosopher: norm-expressivism, moral judgement as planning, the Frege–Geach problem and the Gibbard–Satterthwaite theorem."
-summary: 'Allan Gibbard is an American philosopher who holds that to call an act rational or right is not to describe it but to voice acceptance of norms or plans. To think that one ought to do something is, on his later account, to plan to do it. He also proved that, with three or more possible winners, every voting rule short of a dictatorship can reward tactical voting.'
+summary: "Allan Gibbard is an American philosopher who holds that to call an act rational or right is not to describe it but to say how one plans to live."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Gibbard

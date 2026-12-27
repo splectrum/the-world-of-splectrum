@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Paul Ricoeur (1913–2005)"
 description: "Paul Ricoeur, philosopher of interpretation: the hermeneutics of suspicion, living metaphor, narrative identity, the capable human being, and translation."
-summary: 'Paul Ricoeur was the French philosopher of *hermeneutics*, the theory of interpretation. We come to know ourselves, he held, only by a detour, through the signs, texts and stories in which people have expressed themselves. Interpretation has to listen for what a text says, and also to suspect what it hides. New meaning comes about in a *living metaphor*, which lets us see things anew, and in the plot of a story, which makes a whole out of scattered events. Who somebody is, is likewise told in a story (*narrative identity*), and shows in the keeping of promises.'
+summary: "Paul Ricoeur was a French philosopher who held that we come to know ourselves only by a detour, through the signs, texts and stories in which people have expressed themselves."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Ricoeur

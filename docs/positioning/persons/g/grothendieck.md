@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Alexander Grothendieck (1928–2014)"
 description: "Alexander Grothendieck, the mathematician who rebuilt algebraic geometry: schemes, toposes, étale cohomology and motives."
-summary: 'Alexander Grothendieck was the Berlin-born mathematician who rebuilt algebraic geometry in France. He gave it *schemes* as its foundation, spaces built from rings, and introduced the *topos*, a setting in which one can work as in a space. His *abelian categories* helped make category theory a field of its own. With others he created *étale cohomology*, which led to the proof of the Weil conjectures. In 1970 he left his institute over military funding.'
+summary: "Alexander Grothendieck was a Berlin-born mathematician who worked in France and rebuilt algebraic geometry on new and more general foundations."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Grothendieck

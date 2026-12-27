@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Charles F. Hockett (1916–2000)"
 description: "Charles F. Hockett, American linguist: the design features of language, duality of patterning, and his break with Chomsky."
-summary: 'Charles F. Hockett was the American linguist who listed the *design features* of human language, to compare it with animal signals. One can speak of what is not there, say what was never said before, and build words that mean from sounds that do not (*duality of patterning*). No animal system known to him had them all. A follower of Bloomfield, he later became a leading critic of Chomsky: a language, he held, is not an exactly fixed system.'
+summary: "Charles F. Hockett was an American linguist who listed the features of human language in order to compare it with the signals of animals."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Hockett

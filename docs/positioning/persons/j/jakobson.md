@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Roman Jakobson (1896–1982)"
 description: "Roman Jakobson, linguist: distinctive features, the six functions of language, the poetic function, metaphor and metonymy, and three kinds of translation."
-summary: 'Roman Jakobson was the Russian-American linguist who described speech sounds as built from a few contrasts, the *distinctive features*, each a choice between two. He distinguished six *functions of language*, according to what an utterance is directed at. One of them is the *poetic function*, in which attention falls on the wording itself. All speech rests for him on two operations, choosing words and joining them, and *metaphor* and *metonymy* go back to these. He also distinguished three kinds of translation, and used the theory of signs of Charles Sanders Peirce to understand language.'
+summary: "Roman Jakobson was a Russian-American linguist who described language, from its sounds to its poetry, as built from a few basic contrasts and operations."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Jakobson

@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Bhartṛhari (c. 5th century CE)"
 description: "Bhartṛhari, Indian grammarian and philosopher: the Vākyapadīya, the word as ultimate reality, the sentence as the unit of meaning, and sphoṭa."
-summary: 'Bhartṛhari was an Indian grammarian and philosopher of language, around the fifth century, who wrote the *Vākyapadīya*. The one reality, he held, has the nature of the word, and no awareness is free of language. What we understand, in his view, is the whole sentence, grasped at once. The whole that carries the meaning he called *sphoṭa*.'
+summary: "Bhartṛhari was an Indian grammarian and philosopher of language, around the fifth century, for whom reality itself has the nature of the word and no awareness is free of language."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Bhartṛhari

@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Karl Popper (1902–1994)"
 description: "Karl Popper, philosopher of science: falsifiability, conjectures and refutations, critical rationalism, the open society, historicism and three worlds."
-summary: 'Karl Popper was the Austrian-British philosopher who asked what makes a theory scientific, and answered: that it could be shown to be wrong (*falsifiability*). Knowledge grows by *conjectures and refutations*. We propose solutions to problems and look for the mistakes in them, and no number of successes proves a theory true. He applied the same attitude, *critical rationalism*, to politics. An *open society* lives by criticism, improves itself in small steps, and can change its rulers without violence. History, he argued against Hegel and Marx, has no laws by which its course could be foretold.'
+summary: "Karl Popper was an Austrian-British philosopher for whom a theory is scientific if it could be shown to be wrong, and who wanted societies, too, to learn from their mistakes."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Popper

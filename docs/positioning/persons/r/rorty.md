@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Richard Rorty (1931–2007)"
 description: "Richard Rorty, neopragmatist: the critique of the mirror of nature, truth and justification, vocabularies, the liberal ironist and solidarity."
-summary: 'Richard Rorty was the American philosopher who argued that knowledge is not a picture of the world in the mind (*anti-representationalism*). To know something, he held, is to be able to justify it to others, and there is no further court of appeal. So philosophy has no foundations to lay for the rest of culture; it takes part in a conversation (*neopragmatism*). We describe the world in *vocabularies* that we have made, and choose between them as between tools. His *liberal ironist* knows that her own could have been another, and still works for a world with less cruelty.'
+summary: "Richard Rorty was an American philosopher who argued that knowledge is not a picture of the world in the mind, but what we can justify to one another."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Rorty

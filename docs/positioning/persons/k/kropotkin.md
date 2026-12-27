@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Peter Kropotkin (1842–1921)"
 description: "Peter Kropotkin, geographer and anarchist: mutual aid as a factor of evolution, anarchist communism, voluntary federation and decentralised production."
-summary: 'Peter Kropotkin was the Russian geographer and anarchist who saw mutual aid as a force in evolution. Animals that help one another, he argued, survive better than those that fight each other, and among human beings too society is older than the state. He also held that people can live together without a government. His *anarchist communism* would hold land and workplaces in common and give to people by their needs, and not by their work. Groups and communes would join in free federations, and each region would produce most of what it needs.'
+summary: "Peter Kropotkin was a Russian geographer and anarchist who saw mutual aid as a force in evolution, and held that people can live together without a government."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Kropotkin

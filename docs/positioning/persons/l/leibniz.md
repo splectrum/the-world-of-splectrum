@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Gottfried Wilhelm Leibniz (1646–1716)"
 description: "Gottfried Wilhelm Leibniz, German philosopher and mathematician: sufficient reason, monads, relational space, innate ideas, the calculus and its notation."
-summary: 'Gottfried Wilhelm Leibniz was the German philosopher and mathematician for whom everything has a sufficient reason, and some knowledge has its ground in the mind itself. He built a metaphysics of simple substances, the monads, each of which mirrors the whole world from its own place, and a view of space as nothing but the order of things. He found the calculus independently of Newton and gave it the notation most used today. He also dreamed of a universal script that would turn reasoning into calculation, an idea in which later logicians recognised their own.'
+summary: "Gottfried Wilhelm Leibniz was a German philosopher and mathematician for whom everything has a reason, and the world consists of simple substances that each mirror the whole."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Leibniz

@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Friedrich Schleiermacher (1768–1834)"
 description: "Friedrich Schleiermacher: a general art of understanding, the hermeneutic circle, two ways of translating and religion as feeling."
-summary: 'Friedrich Schleiermacher was the German theologian and philosopher who gave *hermeneutics*, the art of understanding, its classic general form. Misunderstanding, he held, comes of itself, and understanding has to be sought. One must attend both to the language and to what this author does with it. A translator should move the reader towards the author and let the foreign be felt. Religion he took to be neither knowledge nor morals but feeling, and at its root a feeling of *absolute dependence*.'
+summary: "Friedrich Schleiermacher was a German theologian and philosopher who gave the art of understanding its classic general form, and found the root of religion in feeling."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Schleiermacher

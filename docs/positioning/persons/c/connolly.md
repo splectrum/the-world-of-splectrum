@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "William E. Connolly (1938–2026)"
 description: "William Connolly, political theorist: identity and difference, agonistic respect, pluralism and pluralisation, and a world of becoming."
-summary: 'William Connolly was the American political theorist who asked how people with deeply different beliefs can live together. An identity needs others who are different, he argued, and easily turns them into something bad. Against this he set *agonistic respect*: opponents grant one another that their own deepest belief can be contested. The usual *pluralism*, he argued, only knows groups that already have their place. *Pluralisation* is the coming of new ones. In his later work he saw the whole world in this way, as many open systems that each have their own pace and sometimes meet.'
+summary: "William Connolly was an American political theorist who asked how people with deeply different beliefs can live together, and make room for those who are new."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Connolly

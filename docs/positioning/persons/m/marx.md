@@ -2,7 +2,7 @@
 layout: default
 title: "Karl Marx (1818–1883)"
 description: "Karl Marx: alienation, historical materialism, class struggle, surplus value and exploitation, commodity fetishism, ideology, religion and communism."
-summary: 'Karl Marx was the German philosopher and economist who wanted not only to understand society but to change it. How people produce what they need, he held, shapes their law, their politics and their ways of thinking (*historical materialism*). History is for him a history of *class struggles*. Under capitalism workers create more value than they are paid for (*surplus value*), and they are cut off from their product, their work and one another (*alienation*). The ruling ideas serve those who rule (*ideology*). He expected that capitalism would give way to a society without classes, *communism*.'
+summary: "Karl Marx was a German philosopher and economist who held that how people produce what they need shapes their whole society, and who wanted not only to understand society but to change it."
 lastmod: 2026-12-24
 ---
 

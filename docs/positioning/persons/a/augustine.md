@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Augustine (354–430)"
 description: "Augustine of Hippo: time in the mind, the way inward, signs and language, evil as a lack, will and grace, the two cities, and history as one course."
-summary: 'Augustine of Hippo was the North African bishop and philosopher who brought Christian faith together with Platonism. We measure time in the mind, he held, by memory, attention and expectation. Whoever seeks the truth must turn inward and then go beyond themselves, to God. Evil is for him not a thing, but a lack of good. Since Adam, he taught, people cannot will the good by their own strength, but only by God''s grace. Two loves, of self and of God, make for him two cities, and history runs once, from the creation to the last judgement.'
+summary: "Augustine of Hippo was a North African bishop and philosopher who brought Christian faith together with Platonism, and who sought the truth, and God, by turning inward."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Augustine

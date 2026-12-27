@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Per Bak (1948–2002)"
 description: "Per Bak, physicist: self-organized criticality, the sandpile model, power laws, the Bak–Sneppen model of evolution and the critical brain."
-summary: 'Per Bak was the Danish physicist who, with Chao Tang and Kurt Wiesenfeld, proposed *self-organized criticality*: some systems, when they are slowly driven from outside, bring themselves to a critical state and stay there. In this state a small event can set off a chain of any size. His example was a pile of sand on which grains fall one by one. He looked for the same thing in earthquakes, extinctions and the brain, and argued that a great event needs no great cause.'
+summary: "Per Bak was a Danish physicist who argued that some systems, such as a growing pile of sand, bring themselves to a state in which a small event can set off a chain of any size."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Bak

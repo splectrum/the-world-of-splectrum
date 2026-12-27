@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Larry Masinter"
 description: "Larry Masinter, American computer scientist: URL, URN and URI standards, the data address, file upload in web forms and Interlisp."
-summary: 'Larry Masinter is an American computer scientist who helped write down the rules of the Web. He was one of the authors of the standards for URLs and URIs, set out what a lasting name, the URN, must do, proposed how a web form can send a file, and worked on the Interlisp programming system.'
+summary: "Larry Masinter is an American computer scientist who helped to write the standards of the Web, above all those for its addresses."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Masinter

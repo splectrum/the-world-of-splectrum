@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Śaṅkara (c. 700–750 CE)"
 description: "Śaṅkara, philosopher of Advaita Vedānta: Brahman and the self, superimposition, two orders of reality, māyā, and freedom through knowledge."
-summary: 'Śaṅkara was the Indian philosopher who gave *Advaita Vedānta*, the teaching of non-duality, its systematic form. Only *Brahman*, one and unchanging, is real in the highest sense, he taught, and the self of every being is not different from it. That we take ourselves for a body and a mind is ignorance, a mistaking of one thing for another. The world of many things holds true in everyday life, until Brahman is known. Freedom is not brought about by deeds. It is the knowledge of what one already is, gained through scripture, reasoning and meditation.'
+summary: "Śaṅkara was the Indian philosopher who gave the teaching of non-duality its systematic form: only Brahman is real in the highest sense, and the self is not different from it."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Śaṅkara

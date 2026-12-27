@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Philip Anderson (1923–2020)"
 description: "Philip W. Anderson, physicist: more is different, broken symmetry, the Anderson–Higgs mechanism, localisation, spin glasses and frustration."
-summary: 'Philip W. Anderson was the American physicist who wrote that *more is different*. Everything obeys the same basic laws, he held, but one cannot start from these laws and rebuild the world from them. At each level of complexity new properties appear, and they need laws and concepts of their own. His main example of this *emergence* is *broken symmetry*: many particles together take a state that is less symmetrical than their laws. He also showed that disorder can hold an electron in one place (*Anderson localisation*), and studied *spin glasses*.'
+summary: "Philip W. Anderson was an American physicist who argued that the whole is more than its basic laws let one foresee: at each level of complexity new properties appear, and they need laws of their own."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Anderson

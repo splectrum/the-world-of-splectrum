@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "David McNeill (1933–)"
 description: "David McNeill, American psychologist: gesture and speech as one system, Kendon's continuum, kinds of gesture and the growth point."
-summary: 'David McNeill is an American psychologist who argued that the gestures we make while talking are part of saying what we say. Speech and gesture, on his account, form one system: the hands show a meaning as a whole while the words build it up part by part. Their shared starting point he called the *growth point*.'
+summary: "David McNeill is an American psychologist who argued that the gestures we make while talking are part of saying what we say, and of thinking it."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > McNeill

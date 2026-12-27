@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Alfred Schutz (1899–1959)"
 description: "Alfred Schutz: the life-world, typification and the stock of knowledge, relevance, multiple realities and making music together."
-summary: 'Alfred Schutz was the Austrian-born philosopher who brought *phenomenology* to the study of society. We understand one another, he held, through familiar types that we largely take over from others (*typification*). The *life-world*, the shared world of daily life, we simply take for granted, he held. For him dream, play and science are realities of their own beside the world of work (*multiple realities*). Social science, he argued, must build on how people themselves understand what they do.'
+summary: "Alfred Schutz was an Austrian-born philosopher who described the world of daily life that people share and take for granted, as the ground of all social science."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Schutz

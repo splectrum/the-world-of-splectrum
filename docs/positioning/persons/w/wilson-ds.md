@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "David Sloan Wilson (1949–)"
 description: "David Sloan Wilson, American biologist: group selection, trait groups, multilevel selection, religion, altruism, and what makes groups work."
-summary: 'David Sloan Wilson is the American biologist who revived the case for group selection in evolutionary theory. Natural selection, he argues, works on several levels at once. Within a group the selfish do better than the altruists; between groups, those with more altruists do better than those with fewer; and which effect is the stronger differs from case to case. With Elliott Sober he worked this out as multilevel selection, in *Unto Others* (1998). He has applied it to human life: to religion, to altruism, and, with Elinor Ostrom, to what makes a group work well.'
+summary: "David Sloan Wilson is an American biologist who argues that natural selection works on groups as well as on individuals, and that this explains much of human life."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Wilson (D. S.)

@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Josef Loschmidt (1821–1895)"
 description: "Josef Loschmidt, physicist and chemist: the size of molecules, the Loschmidt number, and the reversibility objection to Boltzmann's H-theorem."
-summary: 'Josef Loschmidt was the Austrian physicist and chemist who calculated how large a molecule is, when it was still in doubt whether molecules exist. The *Loschmidt number* of molecules in a volume of gas is named after him. He also raised the *reversibility objection*. The laws of mechanics hold in both directions of time. So for every motion in which disorder grows there is a reversed one in which it falls. Mechanics alone, he concluded, cannot prove that disorder must grow, though Ludwig Boltzmann''s *H-theorem* seemed to prove it. Boltzmann answered that such motions are only extremely improbable.'
+summary: "Josef Loschmidt was an Austrian physicist and chemist who calculated how large a molecule is, and asked how disorder can always grow if the laws of motion run both ways in time."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Loschmidt

@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Robert Hazen (1948–)"
 description: "Robert Hazen, mineralogist: mineral evolution, life and minerals, sorting minerals by origin, and the law of increasing functional information."
-summary: 'Robert Hazen is the American mineralogist who asked when each kind of mineral first came about, and why not before (*mineral evolution*). He and his colleagues tell in ten stages how the number grew from about a dozen to some six thousand. By his count life has a part in almost half of them. He proposes to sort minerals not only by what they are made of but also by how they came about. With Michael Wong and others he put forward a law by which *functional information* grows in stars, minerals and living things alike. The law is disputed.'
+summary: "Robert Hazen is an American mineralogist who tells how the minerals of the Earth came about one after another, many of them with the help of life."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Hazen

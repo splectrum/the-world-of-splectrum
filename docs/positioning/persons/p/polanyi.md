@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Michael Polanyi (1891–1976)"
 description: "Michael Polanyi, chemist and philosopher: tacit knowledge, personal knowledge, boundary conditions and emergence, and the republic of science."
-summary: 'Michael Polanyi was the Hungarian-British chemist and philosopher of *tacit knowledge*: "we can know more than we can tell". We recognise a face or ride a bicycle without being able to say how. Science too rests on such knowledge, he argued, and so on persons who judge and stand by their judgement. Living things, he held, have levels, and the higher ones work by principles of their own, within what physics and chemistry leave open. Scientists work together without a plan, each adjusting to the others. He called this *spontaneous order*, as in the market.'
+summary: "Michael Polanyi was a Hungarian-British chemist and philosopher who held that we can know more than we can tell, and that science too rests on such knowledge."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Polanyi

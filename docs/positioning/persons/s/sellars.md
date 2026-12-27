@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Wilfrid Sellars (1912–1989)"
 description: "Wilfrid Sellars, American philosopher: the myth of the given, the space of reasons, thoughts modelled on speech, meaning as role, and the two images."
-summary: 'Wilfrid Sellars was the American philosopher who attacked the *myth of the given*, the idea that knowledge rests on something simply given to us. To call a state knowledge is to place it in the *space of reasons*, where one justifies what one says. Our concept of a thought is modelled on speech, and the meaning of a word is the role it plays. Philosophy has to join two images of the world, the *manifest image*, in which there are persons and colours, and the *scientific image*, which has the last word on what there is.'
+summary: "Wilfrid Sellars was an American philosopher who denied that knowledge rests on anything simply given to us, and asked how the world of persons and the world of science fit together."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Sellars

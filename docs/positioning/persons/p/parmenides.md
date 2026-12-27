@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Parmenides (c. 6th–5th century BCE)"
 description: "Parmenides of Elea: the ways of inquiry, judging by argument and not the senses, why what is cannot change, and the opinions of mortals."
-summary: 'Parmenides was the Greek philosopher who argued in a poem that *what is* cannot come to be or perish. Nothing can come from what is not, he held, for what is not cannot even be thought. One should judge by argument, the poem says, and not trust the senses out of habit. The poem goes on to explain the everyday world from light and night. Readers still dispute whether he denied that there are many things.'
+summary: "Parmenides was a Greek philosopher who argued in a poem that what is cannot come to be or perish, whatever the senses tell us."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Parmenides

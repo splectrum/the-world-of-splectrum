@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Pamela Lyon"
 description: "Pamela Lyon, philosopher of biology: the biogenic approach to cognition, the cognitive cell, basal cognition as a field, and valence."
-summary: 'Pamela Lyon is a philosopher of biology who proposes the *biogenic approach*: to study *cognition* starting from what living things do, not from the human case. Cognition is for her how an organism gets to know its surroundings, values them and acts, in order to survive and reproduce. Even a bacterium, she argues, senses, remembers and decides. With others she framed the field of *basal cognition*. Whether such abilities should be called cognitive is disputed.'
+summary: "Pamela Lyon is a philosopher of biology who studies cognition starting from what all living things do, bacteria included, and not from the human case."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Lyon

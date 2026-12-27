@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Jay Kreps"
 description: "Jay Kreps, American software engineer: co-creator of Apache Kafka, author of \"The Log\" on the append-only log under data systems."
-summary: 'Jay Kreps is the American software engineer who co-created *Apache Kafka* and co-founded the company Confluent. In the essay "The Log" (2013) he argued that one simple structure, a list of records to which one only adds at the end, lies under databases and the systems that pass data between programs. From such a *log*, he explained, one can rebuild the present state, and machines that follow the same rules and are fed the same log stay alike.'
+summary: "Jay Kreps is an American software engineer who co-created Apache Kafka, and argued that a simple list of records, to which one only adds at the end, lies under many data systems."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Kreps

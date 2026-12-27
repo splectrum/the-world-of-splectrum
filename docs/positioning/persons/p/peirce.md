@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Charles Sanders Peirce (1839–1914)"
 description: "Charles Sanders Peirce, founder of pragmatism: the pragmatic maxim, inquiry and truth, signs, abduction, three categories and an evolving cosmos."
-summary: 'Charles Sanders Peirce was the American logician and philosopher who founded *pragmatism*: what we mean by a thing is the practical effects we would expect of it. Truth was for him what all who inquire long enough would agree on, and any belief of ours may still be wrong (*fallibilism*). His theory of signs says that a sign stands for something only by calling up a further sign, its *interpretant*. Beside deduction and induction he set a third inference, the guess that would explain a surprising fact (*abduction*). The laws of nature, he thought, have grown like habits.'
+summary: "Charles Sanders Peirce was an American logician and philosopher who founded pragmatism, and worked out a general theory of signs."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Peirce

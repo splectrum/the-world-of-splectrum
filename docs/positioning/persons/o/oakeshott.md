@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Michael Oakeshott (1901–1990)"
 description: "Michael Oakeshott, political philosopher: modes of experience, rationalism in politics, practical knowledge, civil association and conservatism."
-summary: 'Michael Oakeshott was the English philosopher who criticised *rationalism in politics*, the belief that only what can be put into rules is knowledge, and that a society can be built from a plan. Every activity, he argued, also needs practical knowledge, which one gains only by taking part. History, science and practical life were for him different ways of understanding the world (*modes*), none of which can judge another. They meet as voices in a conversation. He set the *civil association*, whose members share the same laws but no common purpose, apart from the *enterprise association*, which has one.'
+summary: "Michael Oakeshott was an English philosopher who criticised the belief that a society can be built from a plan, and held that every activity needs knowledge that no rules contain."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Oakeshott

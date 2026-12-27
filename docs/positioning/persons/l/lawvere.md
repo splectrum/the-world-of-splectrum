@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "F. William Lawvere (1937–2023)"
 description: "F. William Lawvere, mathematician: sets described by maps, categories as a foundation, adjoint functors, the fixed-point theorem and elementary toposes."
-summary: 'F. William Lawvere was the American mathematician who proposed category theory as a foundation for mathematics. He described sets by the maps between them instead of by their elements, theories as categories, and models as functors. In *adjoint functors*, pairs of translations of which each is the best possible way back for the other, he found a pattern that runs through mathematics and logic. His *fixed-point theorem* covers discoveries of Cantor, Russell, Gödel and Tarski. With Myles Tierney he created the theory of the *elementary topos*, a world with its own logic.'
+summary: "F. William Lawvere was an American mathematician who proposed category theory, the study of maps between structures, as a foundation for mathematics and logic."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Lawvere

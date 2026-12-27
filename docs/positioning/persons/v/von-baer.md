@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Karl Ernst von Baer (1792–1876)"
 description: "Karl Ernst von Baer: the mammalian egg, from uniform to varied, the four laws of development, germ layers and four animal types."
-summary: 'Karl Ernst von Baer was the Estonian-born embryologist who found the egg of mammals in 1827. An embryo, he held, grows from the uniform to the varied and from the general to the special: it shows the features of its large group before those of its kind. Nor, he argued, does it pass through the forms of lower animals. He doubted Darwin''s theory that all animals share descent.'
+summary: "Karl Ernst von Baer was an Estonian-born embryologist who found the egg of mammals, and showed that an embryo grows from the general to the special."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Von Baer

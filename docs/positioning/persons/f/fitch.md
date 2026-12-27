@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "W. Tecumseh Fitch (1963–)"
 description: "W. Tecumseh Fitch: language as many abilities, comparing species, the narrow and broad faculty, the descended larynx and musical protolanguage."
-summary: 'W. Tecumseh Fitch is the American biologist who holds that language needs several abilities together, most of which have parallels in other animals. To learn how it arose, he argues, we must compare living species. With Marc Hauser and Noam Chomsky he proposed that only *recursion* is special to human language. A low larynx, once thought to be made for speech, is found in deer too. Critics answer that much else in language is special as well.'
+summary: "W. Tecumseh Fitch is an American biologist who studies how language arose by comparing human beings with other living species."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Fitch

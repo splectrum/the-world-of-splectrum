@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Gregor Mendel (1822–1884)"
 description: "Gregor Mendel, naturalist: dominant and recessive characters, segregation, independent assortment, and hereditary factors that are not blended."
-summary: 'Gregor Mendel was the monk in Brno whose experiments with peas became the foundation of genetics. He crossed plants that differ in one clear character and counted their offspring over generations. A character that disappears in the hybrids comes back unchanged in a quarter of their young. He explained this by *elements* in the germ cells that come together in the hybrid and part again, without being mixed, and that combine by chance. The laws of *segregation* and *independent assortment* were drawn from his paper of 1866 after three botanists brought it to notice in 1900.'
+summary: "Gregor Mendel was a monk in Brno whose experiments with peas became the foundation of genetics."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Mendel

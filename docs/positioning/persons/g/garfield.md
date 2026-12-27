@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Jay Garfield (1955–)"
 description: "Jay Garfield, philosopher: Nāgārjuna's Fundamental Wisdom of the Middle Way, emptiness, two truths, dialetheism and cross-cultural philosophy."
-summary: 'Jay Garfield is the American philosopher who reads the Buddhist thinkers of India and Tibet as partners in present-day philosophy. He translated and explained Nāgārjuna''s main work. To be *empty*, on his reading, is not to be nothing. It is to exist only in dependence on other things, and emptiness itself is empty in this way too. So there is no deeper reality behind the everyday one. With the logician Graham Priest he finds in Nāgārjuna contradictions that are true (*dialetheism*). Philosophy departments that teach only Western thought should say so in their name, he argues.'
+summary: "Jay Garfield is an American philosopher who reads the Buddhist thinkers of India and Tibet as partners in present-day philosophy."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Garfield

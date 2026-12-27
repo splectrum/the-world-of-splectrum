@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Cornelius Castoriadis (1922–1997)"
 description: "Cornelius Castoriadis, philosopher: the social imaginary, the radical imagination, the self-institution of society, and autonomy and heteronomy."
-summary: 'Cornelius Castoriadis was the Greek-French philosopher for whom every society creates itself. It lives, he argued, by meanings that it has made itself, such as God, the nation or capital (the *social imaginary*). Such creations have conditions, but cannot be derived from them. So for him history does not follow laws, and here he broke with Marxism. Most societies believe that their laws come from God, nature or the ancestors (*heteronomy*). *Autonomy* is the project of a society that knows its laws to be its own, and keeps asking whether they are good.'
+summary: "Cornelius Castoriadis was a Greek-French philosopher for whom every society creates itself, by meanings it has made, and is free when it knows its laws to be its own."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Castoriadis

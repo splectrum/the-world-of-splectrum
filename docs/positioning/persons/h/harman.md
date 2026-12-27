@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Gilbert Harman (1938–2021)"
 description: "Gilbert Harman, American philosopher: moral relativism, moral facts that explain nothing, and inference to the best explanation."
-summary: 'Gilbert Harman was the American philosopher known for *moral relativism*: that someone ought to do something holds, he argued, only within an agreement they have joined. Moral facts, he held, are not needed to explain what we observe. He named *inference to the best explanation*, argued that logic is not a theory of how to reason, and doubted that people have character traits as usually conceived.'
+summary: "Gilbert Harman was an American philosopher who held that what someone ought to do depends on an agreement they have joined, and who studied how people actually reason."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Harman

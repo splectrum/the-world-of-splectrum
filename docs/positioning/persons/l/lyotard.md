@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Jean-François Lyotard (1924–1998)"
 description: "Jean-François Lyotard, philosopher: incredulity toward metanarratives, language games, performativity, the differend, the figural and the sublime."
-summary: 'Jean-François Lyotard was the French philosopher who defined the *postmodern* as disbelief in *metanarratives*, stories about the goal of history that are meant to justify knowledge and institutions. What remains, he argued, are many kinds of speech, each with rules of its own. For him agreement can therefore not be the goal of all discourse, and justice must respect the differences. A *differend* is a conflict that cannot be settled fairly, because no rule applies to both sides. In art he looked for what cannot be put into words, and for the *sublime*, which shows that something cannot be presented.'
+summary: "Jean-François Lyotard was a French philosopher who described the postmodern as disbelief in the great stories about the goal of history, and asked how justice is possible without them."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Lyotard

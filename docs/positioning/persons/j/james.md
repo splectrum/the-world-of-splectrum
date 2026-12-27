@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "William James (1842–1910)"
 description: "William James: the stream of consciousness, habit, emotion, the will to believe, pragmatism, truth, pluralism, radical empiricism and pure experience."
-summary: 'William James was the American psychologist and philosopher who described consciousness as a stream, and not as a chain of separate ideas (*stream of consciousness*). As a pragmatist he asked of every idea what difference it makes in practice, and called true what proves itself in the long run. The world was for him not one finished whole, but many things partly joined and still in the making (*pluralism*). We experience the relations between things as directly as the things themselves, he argued (*radical empiricism*). He also studied habit, emotion and religious experience.'
+summary: "William James was an American psychologist and philosopher who described consciousness as a stream, and asked of every idea what difference it makes in practice."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > James

@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Jesper Hoffmeyer (1942–2019)"
 description: "Jesper Hoffmeyer, Danish biosemiotician: signs from the living cell upward, semiotic freedom, code-duality and scaffolding."
-summary: 'Jesper Hoffmeyer was the Danish biochemist who helped build *biosemiotics*, the study of signs in living things. With the first cells, he argued, came interpretation: genes alone do not say how they are to be read. *Semiotic freedom*, the depth of meaning a living thing can handle, tends, he held, to grow in evolution. With Claus Emmeche he proposed that life is carried in two codes.'
+summary: "Jesper Hoffmeyer was a Danish biochemist who studied living things as beings that make and interpret signs, down to the single cell."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Hoffmeyer

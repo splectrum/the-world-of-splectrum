@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Paul Dirac (1902–1984)"
 description: "Paul Dirac, British theoretical physicist: the Dirac equation, antimatter, Fermi–Dirac statistics, the magnetic monopole and bra-ket notation."
-summary: 'Paul Dirac was a British theoretical physicist who gave quantum mechanics much of its mathematical form. His equation for the electron fits both quantum theory and special relativity, and the electron''s spin follows from it. In 1931 he predicted the *anti-electron*, found the next year.'
+summary: "Paul Dirac was a British theoretical physicist who gave quantum mechanics much of its mathematical form, and predicted antimatter from his equation for the electron."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Dirac

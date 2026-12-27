@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "George Price (1922–1975)"
 description: "George Price, the American scientist behind the Price equation, which splits evolutionary change into selection and transmission."
-summary: 'George Price was the American chemist who came to biology in his forties and, in London, found a general equation for evolutionary change. The *Price equation* splits the change in a trait into what selection does and what happens in passing it on. It holds by definition for any population. With it he showed how selection can act at several levels, and he helped bring game theory into biology with the *evolutionarily stable strategy*.'
+summary: "George Price was an American chemist who came to biology in his forties and found a general equation for evolutionary change."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Price

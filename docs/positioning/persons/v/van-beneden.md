@@ -2,7 +2,7 @@
 layout: default
 title: "Pierre-Joseph van Beneden (1809–1894)"
 description: "Pierre-Joseph van Beneden, Belgian zoologist: commensals or messmates, mutualism, and how tapeworms pass from one host to another."
-summary: 'Pierre-Joseph van Beneden was a Belgian zoologist who studied how animals live on and with one another. Besides parasites he set apart *messmates*, or commensals, which share a host''s table without harming it, and animals that do each other a service, which he called *mutualists*. He also argued that bladder worms are young tapeworms.'
+summary: "Pierre-Joseph van Beneden was a Belgian zoologist who studied how animals live on and with one another, as parasites, as guests and as helpers."
 lastmod: 2026-12-24
 ---
 

@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "C.S. Holling (1930–2019)"
 description: "C. S. Holling, ecologist: resilience and stability, the adaptive cycle, panarchy, adaptive management, and the functional response."
-summary: 'C. S. Holling was the Canadian ecologist who set *resilience* apart from *stability*. Stability is how fast a system returns to where it was, and resilience is how much it can bear and still go on. A system that goes up and down, he argued, may last longer than one that is kept even. So whoever tries to get the same high yield every year may weaken what the yield depends on. He described how forests and other systems grow, collapse and begin again (the *adaptive cycle*), and proposed to treat each measure as an experiment (*adaptive management*).'
+summary: "C. S. Holling was a Canadian ecologist who asked how much an ecosystem can bear and still go on, and what this means for those who manage it."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Holling

@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Willard Van Orman Quine (1908–2000)"
 description: "W. V. O. Quine: two dogmas of empiricism, the web of belief, ontological commitment, indeterminacy of translation and naturalised epistemology."
-summary: 'Willard Van Orman Quine was the American philosopher for whom philosophy is a part of science (*naturalism*). He denied that anyone had drawn a clear line between truths of meaning and truths of fact (*analytic–synthetic distinction*). For him our beliefs face experience only together, as a *web*, and none is safe from revision. What exists we learn, he held, from what our best theory needs in order to be true. Translation is for him *indeterminate*: different translations can fit all that speakers do. The theory of knowledge should, he argued, study how we come to our beliefs (*naturalised epistemology*).'
+summary: "Willard Van Orman Quine was an American philosopher for whom philosophy is a part of science, and our beliefs face experience only together, as a web."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Quine

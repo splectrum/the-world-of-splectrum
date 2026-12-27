@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Hector Zenil (1977–)"
 description: "Hector Zenil, computer scientist: estimating algorithmic complexity, the coding theorem method, algorithmic information dynamics and assembly theory."
-summary: 'Hector Zenil is a computer scientist and complexity researcher who works on measuring how simple or complicated things are. In *algorithmic information theory* the complexity of an object is the length of the shortest program that produces it (*Kolmogorov complexity*). It cannot be computed in general. With Jean-Paul Delahaye and others he developed ways to estimate it for small objects, by running very many small programs and counting what they produce. He uses such estimates to look for causes, by removing parts of a system one at a time. With colleagues he argues that *assembly theory* measures nothing new.'
+summary: "Hector Zenil is a computer scientist who works on measuring how simple or complicated things are, by the short programs that can produce them."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Zenil

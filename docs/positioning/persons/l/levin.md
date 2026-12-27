@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Michael Levin (1969–)"
 description: "Michael Levin: bioelectric signals in growth, two-headed worms, xenobots, cells as agents, the cognitive light cone and TAME."
-summary: 'Michael Levin is the American biologist who studies how electrical signals between cells help to shape a body. A brief disturbance of them can make a cut flatworm grow two heads, and keep doing so, with its genes unchanged. With Josh Bongard''s group he built small moving bodies from frog cells (*xenobots*). Cells, he holds, can be treated as agents with goals, and minds compared by how large their goals are (*cognitive light cone*). A critic objects that he reduces intelligence to solving problems.'
+summary: "Michael Levin is an American biologist who studies how electrical signals between cells help to shape a body, and treats cells as agents with goals of their own."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Levin

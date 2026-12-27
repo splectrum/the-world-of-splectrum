@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Bertrand Russell (1872–1970)"
 description: "Bertrand Russell, British philosopher and logician: external relations, logicism, Russell's paradox, types, descriptions, logical atomism, neutral monism."
-summary: 'Bertrand Russell was the British philosopher and logician who made logical analysis a central method of philosophy. He set out to show that mathematics is part of logic (*logicism*), and on the way found the paradox that bears his name. His *theory of descriptions* showed how the real form of a sentence can differ from its grammar. Against the idealists he held that relations are real and that the world is made of many things, not one whole, a view he worked out as *logical atomism*. He thought that philosophy matters more for its questions than for its answers.'
+summary: "Bertrand Russell was a British philosopher and logician who set out to show that mathematics is part of logic, and made logical analysis a central method of philosophy."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Russell

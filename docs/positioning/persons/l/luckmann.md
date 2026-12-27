@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Thomas Luckmann (1927–2016)"
 description: "Thomas Luckmann, sociologist: the social construction of reality, religion in the wide sense, secularisation and communicative genres."
-summary: 'Thomas Luckmann was a sociologist who wrote *The Social Construction of Reality* with Peter Berger and completed Alfred Schutz''s book on the life-world. Every society, he held, has religion, which in modern Western societies has not vanished but withdrawn into private life; the theory of secularisation he never accepted. He also studied *communicative genres*, the ready forms in which people say things.'
+summary: "Thomas Luckmann was a sociologist who described, with Peter Berger, how people make the society they live in, and held that religion has not vanished from modern life but become private."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Luckmann

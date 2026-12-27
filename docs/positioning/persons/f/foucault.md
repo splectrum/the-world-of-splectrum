@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Michel Foucault (1926–1984)"
 description: "Michel Foucault: madness, the episteme, archaeology and genealogy, discipline and the Panopticon, power and knowledge, biopower, and care of the self."
-summary: 'Michel Foucault was the French philosopher and historian who asked how what seems natural today came to be so (*genealogy*). In each age, he held, unspoken rules decide what can count as knowledge (*episteme*). Power does not only forbid, on his view, but brings forth knowledge, wishes and kinds of people. In the modern prison, the school and the barracks people learn, he argued, to watch themselves (*discipline*). Late in life he studied how people in antiquity worked on themselves (*care of the self*). Critics asked by what measure he could call any power wrong.'
+summary: "Michel Foucault was a French philosopher and historian who asked how what seems natural today came to be so, and how power and knowledge make people what they are."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Foucault

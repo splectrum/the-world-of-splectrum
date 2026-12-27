@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Walter J. Ong (1912–2003)"
 description: "Walter J. Ong, American Jesuit and literary scholar: orality and literacy, writing as a technology of the word, secondary orality, Ramus and print."
-summary: 'Walter J. Ong was an American Jesuit and scholar of literature who argued that writing changes how people think. In *Orality and Literacy* he held that in *primary orality*, without writing, knowledge must be remembered and so takes memorable forms, and that telephone, radio and television bring a new, *secondary orality*.'
+summary: "Walter J. Ong was an American Jesuit and scholar of literature who argued that writing changes how people think."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Ong

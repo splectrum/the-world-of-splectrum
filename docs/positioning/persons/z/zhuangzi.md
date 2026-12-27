@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Zhuangzi (c. 369–286 BCE)"
 description: "Zhuangzi: skill, acting without forcing, no neutral judge, the butterfly dream, free wandering, the useless tree and the fish trap."
-summary: 'Zhuangzi was the Chinese thinker of the fourth century BCE after whom the book *Zhuangzi* is named, a source of *Daoism*. It tells of craftsmen whose knowledge shows in what they do: a cook cutting up an ox, a wheelwright who cannot teach his son in words. It asks who could judge a dispute when every judge already takes a view, and whether a man who dreams he is a butterfly may be a butterfly dreaming. A critic asks what such a view can condemn.'
+summary: "Zhuangzi was a Chinese thinker of the fourth century BCE, after whom one of the main books of Daoism is named: stories of craftsmen, dreams and disputes that ask what anyone can know."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Zhuangzi

@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Jean-Baptiste Lamarck (1744–1829)"
 description: "Jean-Baptiste Lamarck: species change into one another, a tendency to complexity, use and disuse, inherited acquired characters, and biology."
-summary: 'Jean-Baptiste Lamarck was the French naturalist who first set out a coherent theory that species change into one another. Life tends, he held, to build more complex bodies. Changing surroundings turn animals aside from this: new needs bring new habits, habits strengthen or weaken organs, and the changes are passed on (*inheritance of acquired characters*). He also named the *invertebrates* and was among the first to use the word *biology*. Georges Cuvier objected that animals do not get organs by wishing for them.'
+summary: "Jean-Baptiste Lamarck was a French naturalist who was the first to set out a coherent theory that species change into one another."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Lamarck

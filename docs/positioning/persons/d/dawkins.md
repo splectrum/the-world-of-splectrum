@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Richard Dawkins (1941–)"
 description: "Richard Dawkins, British evolutionary biologist: the selfish gene, replicators and vehicles, the extended phenotype, cumulative selection and memes."
-summary: 'Richard Dawkins is the British evolutionary biologist who taught a wide public to look at evolution from the point of view of the gene. Bodies live for a while, but genes are copied and go on, so what evolves is what helps genes to last (the *selfish gene*). He distinguished the *replicators* that are copied from the *vehicles*, such as animals, that carry them, and argued that the effects of genes reach beyond the body, as in a beaver''s dam (the *extended phenotype*). The idea that culture has replicators of its own, which he called *memes*, is also his.'
+summary: "Richard Dawkins is a British evolutionary biologist who taught a wide public to look at evolution from the point of view of the gene."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Dawkins

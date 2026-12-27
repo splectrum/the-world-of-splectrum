@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "George C. Williams (1926–2010)"
 description: "George C. Williams, evolutionary biologist: adaptation, group selection, the gene as information, ageing, sex, and Darwinian medicine."
-summary: 'George C. Williams was the American biologist who asked for more than usefulness before a feature is called an *adaptation*: it must have been selected because it serves that end. A trait can be an adaptation of a group, he argued, only if groups have been selected, and such *group selection* hardly ever matters. Selection is in his view best described at the level of genes, and a gene is information. He explained ageing by genes that help early in life and harm late (*antagonistic pleiotropy*), asked why there is sex, and with Randolph Nesse proposed a *Darwinian medicine*.'
+summary: "George C. Williams was an American biologist who asked what may rightly be called an adaptation, and held that selection hardly ever works for the good of the group."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Williams

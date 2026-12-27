@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Motoo Kimura (1924–1994)"
 description: "Motoo Kimura, population geneticist: genetic drift, diffusion equations, the neutral theory of molecular evolution and the molecular clock."
-summary: 'Motoo Kimura was the Japanese geneticist who proposed the *neutral theory of molecular evolution*. Most changes that spread through a species at the level of the molecules, he held, are not selected. They make no difference, or almost none, and spread by *genetic drift*, that is, by chance. Selection still explains adaptations such as eyes and wings, and it removes what is harmful. The theory gives a reason for the *molecular clock*, the steady rate at which proteins change. He also developed the mathematics of drift.'
+summary: "Motoo Kimura was a Japanese geneticist who held that most changes in the molecules of living things make no difference to survival, and spread by chance."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Kimura

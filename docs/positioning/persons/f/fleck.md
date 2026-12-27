@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Ludwik Fleck (1896–1961)"
 description: "Ludwik Fleck, microbiologist: thought collectives and thought styles, and how a scientific fact arises, in his book of 1935."
-summary: 'Ludwik Fleck was a Polish-Jewish microbiologist who argued that knowing is something people do together. A *thought collective* shares a *thought style*, a readiness to see and think in a certain direction. A scientific fact, he held, is not found ready but grows as a collective works, errs and corrects itself.'
+summary: "Ludwik Fleck was a Polish-Jewish microbiologist who argued that knowing is something people do together, and that a scientific fact grows within a group that thinks in the same style."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Fleck

@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Endel Tulving (1927–2023)"
 description: "Endel Tulving, psychologist of memory: episodic and semantic memory, mental time travel, encoding specificity and memory systems."
-summary: 'Endel Tulving was an Estonian-born psychologist in Canada who set *episodic memory*, the remembering of what one has lived through, apart from *semantic memory*, what one knows. He held that the power which takes us back in thought also takes us forward, and that a cue helps memory when it was taken in with the event.'
+summary: "Endel Tulving was an Estonian-born psychologist in Canada who set the remembering of what one has lived through apart from what one simply knows."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Tulving

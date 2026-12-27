@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Isaiah Berlin (1909–1997)"
 description: "Isaiah Berlin, philosopher and historian of ideas: value pluralism against monism, incommensurable values, and negative and positive liberty."
-summary: 'Isaiah Berlin was the Oxford philosopher and historian of ideas who made the case for *value pluralism*. Genuine human values are many, he held, and they can conflict: liberty with equality, justice with mercy. No common measure decides between them, and so people have to choose, and every choice can mean a loss. This is not relativism, because we can understand what others live for. He also separated two ideas of liberty, *negative* liberty, not being hindered by others, and *positive* liberty, being one''s own master, and warned that the second can be turned into its opposite.'
+summary: "Isaiah Berlin was an Oxford philosopher and historian of ideas who held that genuine human values are many and can conflict, so that people have to choose between them."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Berlin

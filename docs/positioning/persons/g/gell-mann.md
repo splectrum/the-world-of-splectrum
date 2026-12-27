@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Murray Gell-Mann (1929–2019)"
 description: "Murray Gell-Mann, physicist: strangeness, the Eightfold Way, quarks and colour, effective complexity, schemata, frozen accidents and decoherent histories."
-summary: 'Murray Gell-Mann was the American physicist who brought order into the elementary particles. He introduced *strangeness*, arranged the particles in families by the *Eightfold Way*, and explained the families by three kinds of *quark*. Later he helped to found an institute for complex systems. The complexity of a thing is for him the length of a description of what is regular in it (*effective complexity*). It grows through chance events on which much is then built, *frozen accidents*. With James Hartle he worked out a quantum mechanics of *decoherent histories*, for a universe that nobody observes from outside.'
+summary: "Murray Gell-Mann was an American physicist who brought order into the elementary particles, and later studied how complex things grow out of simple laws and chance."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Gell-Mann

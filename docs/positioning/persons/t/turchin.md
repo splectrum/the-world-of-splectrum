@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Peter Turchin (1957–)"
 description: "Peter Turchin, the founder of cliodynamics: secular cycles, elite overproduction, asabiya, war and large societies, Seshat."
-summary: 'Peter Turchin is the Russian-born American scientist who named *cliodynamics*, the study of history with mathematical models tested on data. Farming states go through long cycles of growth and unrest, he argues. One cause of crisis is for him *elite overproduction*, more people seeking power than there are positions. Large societies spread, he argues, because their institutions of cooperation let them beat others, above all in war.'
+summary: "Peter Turchin is a Russian-born American scientist who studies history with mathematical models tested on data, and asks why states grow and fall into crisis."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Turchin

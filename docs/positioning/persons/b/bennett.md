@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Charles Bennett (1943–)"
 description: "Charles Bennett: reversible computing, Maxwell's demon, quantum cryptography, quantum teleportation, and logical depth as a measure of complexity."
-summary: 'Charles Bennett is the American physicist who showed that computing need not throw information away, and so has no least amount of heat that it must give off (*reversible computing*). From this he argued that *Maxwell''s demon* cannot beat the second law, because it must clear its memory. With Gilles Brassard he found how to share a secret key that a law of physics protects (*quantum cryptography*), and with others how to pass on the state of a particle (*teleportation*). He also proposed a measure of organised complexity (*logical depth*).'
+summary: "Charles Bennett is an American physicist who studies what the laws of physics allow one to do with information, from computing without waste to keeping a secret."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Bennett

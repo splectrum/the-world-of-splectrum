@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Ernst von Glasersfeld (1917–2010)"
 description: "Ernst von Glasersfeld and radical constructivism: knowledge built by the knower, viability, fit and match, Piaget and teaching."
-summary: 'Ernst von Glasersfeld was the philosopher and psychologist who named *radical constructivism*. Knowledge, he held, is built by the knower and serves to organise experience, not to copy a world as it is in itself. What counts for him is *viability*: an idea is good if it works, as a key fits a lock. He did not deny that there is a reality, only that we can know it. Critics ask whether this is solipsism.'
+summary: "Ernst von Glasersfeld was a philosopher and psychologist for whom knowledge is built by the knower and need not copy the world, only work in it."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Von Glasersfeld

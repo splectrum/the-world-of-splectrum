@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "John Holland (1929–2015)"
 description: "John Holland, computer scientist: genetic algorithms, building blocks, classifier systems, internal models, complex adaptive systems and emergence."
-summary: 'John Holland was the American computer scientist who developed the *genetic algorithm*, a way of finding solutions by evolution. Many designs, written as rows of signs, are tested, and the better ones are crossed with each other, so that good parts, the *building blocks*, spread and are put together. He looked for one theory of everything that adapts, from the immune system to the economy. Such *complex adaptive systems* consist of many agents that adapt to one another and form patterns that none of them planned. *Emergence* is for him compatible with reduction.'
+summary: "John Holland was an American computer scientist who let programs find solutions by evolution, and looked for one theory of everything that adapts."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Holland

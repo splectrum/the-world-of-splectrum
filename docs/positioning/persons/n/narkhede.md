@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Neha Narkhede"
 description: "Neha Narkhede, software engineer from India: one of the three creators of Apache Kafka, co-founder of Confluent and of Oscilar."
-summary: 'Neha Narkhede is a software engineer and entrepreneur from India, working in the United States, and one of the three creators of Apache Kafka, a system that keeps messages between programs in a lasting log. She has explained how applications can be built around such a log (*event sourcing*), and co-founded the companies Confluent and Oscilar.'
+summary: "Neha Narkhede is a software engineer and entrepreneur from India, working in the United States, and one of the three creators of Apache Kafka."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Narkhede

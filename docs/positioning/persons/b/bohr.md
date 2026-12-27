@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Niels Bohr (1885–1962)"
 description: "Niels Bohr, physicist: the model of the atom with energy levels, the correspondence principle, complementarity, and the debate with Einstein."
-summary: 'Niels Bohr was the Danish physicist who in 1913 explained the light of hydrogen by a quantum theory of the atom. An atom has only certain states of fixed energy, and gives off light when it passes to a lower one. He also set out how quantum mechanics is to be understood. Descriptions that exclude each other, such as wave and particle, are both needed: they are *complementary*. What can be said of an atom always belongs to a whole experiment, described in the terms of the older physics. He defended this view in a long debate with Einstein.'
+summary: "Niels Bohr was a Danish physicist who gave a quantum theory of the atom, and an account of how quantum mechanics is to be understood."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Bohr

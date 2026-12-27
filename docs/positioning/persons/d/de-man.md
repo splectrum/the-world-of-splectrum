@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Paul de Man (1919–1983)"
 description: "Paul de Man, literary critic: rhetoric against grammar, undecidability, blindness and insight, allegory and symbol, and the resistance to theory."
-summary: 'Paul de Man was the Belgian-American literary critic who helped to bring *deconstruction* into literary criticism. A text, he held, can often be read in two ways that exclude each other, once by its grammar and once as a figure of speech, and nothing in it decides between them. Critics, he thought, see most where their own beliefs mislead them. How we speak must not be taken for how the world is, and to confuse the two he called *ideology*. After his death it became known that as a young man he had written for newspapers under German control.'
+summary: "Paul de Man was a Belgian-American literary critic who helped to bring deconstruction into literary criticism, and showed how a text can be read in ways that exclude each other."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > de Man

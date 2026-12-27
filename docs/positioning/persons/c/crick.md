@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Francis Crick (1916–2004)"
 description: "Francis Crick, biologist: the double helix, the sequence hypothesis and the central dogma, the genetic code, the frozen accident, and consciousness."
-summary: 'Francis Crick was the English biologist who with James Watson found the double helix of DNA, whose two chains each carry the pattern for the other. He held that the order of the parts in DNA stands for the order of the parts in a protein (the *sequence hypothesis*), and that this information never comes back out of the protein (the *central dogma*). With others he found evidence that the genetic code is read in threes, and he proposed that it may be a *frozen accident*. Later he looked with Christof Koch for what in the brain goes with consciousness.'
+summary: "Francis Crick was an English biologist who with James Watson found the double helix of DNA, and who worked out how it carries the information for living things."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Crick

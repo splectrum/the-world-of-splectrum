@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "John J. Gumperz (1922–2013)"
 description: "John J. Gumperz, linguistic anthropologist: contextualization cues, interactional sociolinguistics, code-switching and the speech community."
-summary: 'John J. Gumperz was a German-born American linguist and anthropologist who studied how people understand and misunderstand one another in talk. Speakers, he held, show how their words are to be taken by small signals, *contextualization cues*, such as intonation or a change of language; people who do not share them may misread one another.'
+summary: "John J. Gumperz was a German-born American linguist and anthropologist who studied how people understand and misunderstand one another in talk."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Gumperz

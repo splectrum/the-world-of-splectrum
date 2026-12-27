@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Ernst Mayr (1904–2005)"
 description: "Ernst Mayr, evolutionary biologist: the biological species concept, allopatric speciation, population thinking, the organism as the target of selection."
-summary: 'Ernst Mayr was the German-American biologist who made species, and how they arise, a central question of evolutionary theory. A species, he held, is defined by who breeds with whom and not by likeness, and new species arise mostly when populations are cut off from each other by geography. This was his part in the modern synthesis, which joined genetics to natural history. From it he drew a philosophy of biology: variation is real and the type an abstraction, selection acts on whole organisms and not on genes, and biology has principles of its own beside those of physics.'
+summary: "Ernst Mayr was a German-American biologist who asked what a species is and how new ones arise, and argued that biology has principles of its own beside those of physics."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Mayr

@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "John Rawls (1921–2002)"
 description: "John Rawls: justice as fairness, the original position and veil of ignorance, the difference principle, reflective equilibrium and political liberalism."
-summary: 'John Rawls was the American philosopher who asked what a just society is, and answered: one whose rules free and equal people would agree to under fair conditions (*justice as fairness*). He imagines them choosing behind a *veil of ignorance*, without knowing who they will be. They would choose equal liberties for all, he argued, and allow inequalities only if chances are fair and the worst-off gain most (*difference principle*). Later he asked how people with different beliefs can share a state, and answered with an *overlapping consensus*: each supports the same principles for reasons of their own.'
+summary: "John Rawls was an American philosopher for whom a society is just if its rules are those that free and equal people would agree to under fair conditions."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Rawls

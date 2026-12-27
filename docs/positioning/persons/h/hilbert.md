@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "David Hilbert (1862–1943)"
 description: "David Hilbert: the axiomatic method, the 23 problems, Hilbert's program and the finitary standpoint, the decision problem, formalism and Hilbert space."
-summary: 'David Hilbert was the German mathematician who wanted to put all of mathematics on a safe basis. In his *axiomatic method* words such as *point* and *line* mean only what the axioms say of them. In 1900 he named 23 problems for the new century. *Hilbert''s program* was to write mathematics as formulas with fixed rules, and to prove by the simplest means that they never lead to a contradiction. Gödel''s theorems are generally taken to show that this cannot be done. *Hilbert space*, used in quantum theory, bears his name.'
+summary: "David Hilbert was a German mathematician who wanted to put all of mathematics on a safe basis of axioms, and to prove that they never lead to a contradiction."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Hilbert

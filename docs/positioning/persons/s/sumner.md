@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "William Graham Sumner (1840–1910)"
 description: "William Graham Sumner, sociologist: folkways and mores, in-group and out-group, ethnocentrism, the Forgotten Man and laissez-faire."
-summary: 'William Graham Sumner was the American sociologist and political economist who argued that the state should leave people to themselves (*laissez-faire*). When a law helps somebody, he held, somebody else has to pay, the *Forgotten Man*. Free competition rewards the industrious, he wrote. For some years he called this the *survival of the fittest*, and he was later called a *social Darwinist*. In *Folkways* he described how habits grow without a plan (*folkways*), and become binding when they are held to be good for the group (*mores*). He also set out *in-group* and *out-group*, and made the word *ethnocentrism* known.'
+summary: "William Graham Sumner was an American sociologist and political economist who argued that the state should leave people to themselves, and described how customs grow without a plan."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Sumner

@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Wojciech H. Zurek (1951–)"
 description: "Wojciech Zurek, physicist of decoherence: pointer states, einselection, quantum Darwinism and the Kibble–Zurek mechanism."
-summary: 'Wojciech H. Zurek is the Polish-born physicist of *decoherence*, the loss of superpositions to a thing''s surroundings. He asked which states survive it: those, he argued, that can be taken note of without being disturbed, the *pointer states*, picked out by *einselection*. On his *quantum Darwinism*, the surroundings carry many copies of them, so many observers can find the same answer. He holds that the measurement problem is largely settled; others doubt it.'
+summary: "Wojciech H. Zurek is a Polish-born physicist who asks how the everyday world arises from the quantum one, and finds the answer in what a thing's surroundings do to it."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Zurek

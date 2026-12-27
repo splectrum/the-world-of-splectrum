@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Bas van Fraassen (1941–)"
 description: "Bas van Fraassen: constructive empiricism, what can be observed, explanation, laws of nature, the empirical stance and belief."
-summary: 'Bas van Fraassen is the philosopher of science who holds that science aims at theories that are right about what can be observed, not at the truth about everything behind it. This is *constructive empiricism*. Accepting a theory about electrons need not mean believing in them. Empiricism itself is for him not a doctrine but a *stance*. Critics ask why the line of the observable should matter so much.'
+summary: "Bas van Fraassen is a philosopher of science who holds that science aims to be right about what can be observed, not about everything behind it."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > van Fraassen

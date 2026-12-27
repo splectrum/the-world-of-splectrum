@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Peter Medawar (1915–1987)"
 description: "Peter Medawar, biologist: acquired immunological tolerance, the ageing theory of mutation accumulation, and how science really works."
-summary: 'Peter Medawar was a British biologist born in Brazil who shared the 1960 Nobel prize for showing that an immune system can learn to accept foreign tissue (*acquired tolerance*). He argued that ageing arises because selection acts ever more weakly on what shows itself late in life, and that science begins with imagining, not with gathering facts.'
+summary: "Peter Medawar was a British biologist who showed that the body can learn to accept foreign tissue, and wrote on why we age and how science works."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Medawar

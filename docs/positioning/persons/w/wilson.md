@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "E. O. Wilson (1929–2021)"
 description: "E. O. Wilson: ants and their scents, island biogeography, sociobiology and human nature, group selection, consilience, and biodiversity."
-summary: 'Edward O. Wilson was the American biologist who studied ants and argued that social behaviour, human behaviour too, can be explained by evolution (*sociobiology*). Ants, he found, signal to one another by scents. With Robert MacArthur he explained how many species an island holds. Late in life he held that selection among groups shapes insect societies more than kinship does. He called for the joining of all knowledge (*consilience*) and for saving the variety of life (*biodiversity*). Critics charged that his sociobiology made behaviour fixed by genes.'
+summary: "Edward O. Wilson was an American biologist who studied ants, argued that social behaviour can be explained by evolution, and called for saving the variety of life."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Wilson

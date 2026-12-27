@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Pāṇini (c. 5th–4th century BCE)"
 description: "Pāṇini, ancient Indian grammarian: the Aṣṭādhyāyī, a grammar that builds Sanskrit forms by rule, rules about rules, zero and the kāraka roles."
-summary: 'Pāṇini was an ancient Indian grammarian whose *Aṣṭādhyāyī* describes Sanskrit in about 4,000 short rules. The rules do not list correct words: they build them from roots and endings. He also gave rules about how to read rules, called *metarules*, and a cut-down Sanskrit for stating them.'
+summary: "Pāṇini was an ancient Indian grammarian who described Sanskrit in about 4,000 short rules that build its words from their parts."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Pāṇini

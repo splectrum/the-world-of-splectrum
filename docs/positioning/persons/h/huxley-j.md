@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Julian Huxley (1887–1975)"
 description: "Julian Huxley, biologist: the modern synthesis, progress in evolution, animal courtship, allometry and clines, and evolutionary humanism."
-summary: 'Julian Huxley was the English biologist whose book *Evolution: The Modern Synthesis* gave a name to the union of Darwin''s natural selection with genetics. He held that evolution shows progress, although nobody planned it: some lines of life have gained more control over their surroundings and more independence of them. In human beings, he thought, evolution has become aware of itself and can be guided. This he called *evolutionary humanism*, and the hope that we may go beyond what we are *transhumanism*. To guide evolution meant for him eugenics too. He also studied the courtship of birds.'
+summary: "Julian Huxley was an English biologist who gave the modern synthesis of evolution its name, and saw in human beings evolution becoming aware of itself."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Huxley (Julian)

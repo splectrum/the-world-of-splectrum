@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Heraclitus (c. 535–c. 475 BCE)"
 description: "Heraclitus of Ephesus, Presocratic philosopher: flux and constancy, the river, the unity of opposites, the logos, and the ever-living fire."
-summary: 'Heraclitus of Ephesus was the Presocratic philosopher for whom the world is a constant change that keeps its measure. His best-known image is the river. On the doctrine of *flux*, which Plato ascribes to him, nothing ever stays. His own words can also be read to say that some things remain the same just by changing. Opposites belong together (*the unity of opposites*), and their strife keeps the world going. All things happen according to the *logos*, which is common to all and which most people miss. The world is an ever-living *fire*, kindled and quenched in measures.'
+summary: "Heraclitus of Ephesus was an early Greek philosopher for whom the world is a constant change that keeps its measure, and in which opposites belong together."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Heraclitus

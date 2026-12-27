@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Michael Sandel (1953–)"
 description: "Michael Sandel, political philosopher: the unencumbered self, liberal neutrality, civic republicanism, the moral limits of markets, and merit."
-summary: 'Michael Sandel is the American political philosopher who argues that public life cannot leave out the question of what is good. Liberalism, he objects to John Rawls, assumes an *unencumbered self*, which is there before its aims and free to choose every tie. But some ties make us who we are. The worth of a right depends for him on the good that it serves. To be free is to share in self-government, and this needs civic virtues. Some goods are degraded when they are bought and sold, and a society that rewards *merit* alone breeds pride and humiliation.'
+summary: "Michael Sandel is an American political philosopher who argues that public life cannot leave out the question of what is good."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Sandel

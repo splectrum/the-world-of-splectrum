@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Lewis Henry Morgan (1818–1881)"
 description: "Lewis Henry Morgan: the Iroquois, kinship systems, the history of the family, savagery, barbarism and civilisation, and property."
-summary: 'Lewis Henry Morgan was the American lawyer and anthropologist who compared the words for relatives across the world and read from them a history of the family. In *Ancient Society* he ordered all human history in one line of progress, from *savagery* through *barbarism* to *civilisation*, marked by advances such as pottery, iron and writing. Marx and Engels built on the book. Franz Boas objected that the same custom can arise from different causes.'
+summary: "Lewis Henry Morgan was an American lawyer and anthropologist who compared the words for relatives across the world, and ordered all human history in one line of progress."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Morgan (L. H.)

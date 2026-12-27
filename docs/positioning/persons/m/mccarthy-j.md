@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "John McCarthy (1927–2011)"
 description: "John McCarthy, computer scientist: the name artificial intelligence, Lisp, time-sharing, logic-based AI, the frame problem and circumscription."
-summary: 'John McCarthy was an American computer scientist who put the name *artificial intelligence* on the field. He made Lisp, a programming language that works with symbols and lists, pressed for time-sharing, many people using one computer at once, named, with Patrick Hayes, the *frame problem*, and held that a thinking machine should reason in logic from what everyone knows.'
+summary: "John McCarthy was an American computer scientist who gave artificial intelligence its name, and held that a thinking machine should reason in logic from what everyone knows."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > McCarthy (John)

@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Suzanne Simard (1960–)"
 description: "Suzanne Simard, Canadian forest ecologist: fungal networks between trees, carbon transfer, the wood-wide web, mother trees and the critics."
-summary: 'Suzanne Simard is a Canadian forest ecologist who traced carbon passing between trees in the field. She holds that fungi on their roots join trees in networks, popularly the *wood-wide web*, with large old trees, which she calls *mother trees*, as hubs. How far trees help one another through these networks is disputed.'
+summary: "Suzanne Simard is a Canadian forest ecologist who studies how trees are joined by the fungi on their roots, and what passes between them."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Simard

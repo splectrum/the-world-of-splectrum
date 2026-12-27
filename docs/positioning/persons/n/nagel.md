@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Thomas Nagel (1937–)"
 description: "Thomas Nagel: what it is like to be a bat, the view from nowhere, moral luck, reasons and altruism, the authority of reason, and Mind and Cosmos."
-summary: 'Thomas Nagel is the American philosopher who asked "What is it like to be a bat?". We could know everything about its sonar, he argued, and still not know what it is like to perceive with it. How can the view of one person inside the world be joined with an objective view of the same world (*the view from nowhere*)? This is the question of his book of that name. He also wrote on *moral luck*, defended the authority of reason, and argued in *Mind and Cosmos* that physics as we have it cannot explain the mind.'
+summary: "Thomas Nagel is an American philosopher who asks how the view of one person inside the world can be joined with an objective view of the same world."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Nagel

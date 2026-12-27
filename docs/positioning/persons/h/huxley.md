@@ -2,7 +2,7 @@
 layout: default
 title: "Thomas Henry Huxley (1825–1895)"
 description: "Thomas Henry Huxley: man's place in nature, the defence of Darwin, agnosticism, animals as automata, protoplasm, and Evolution and Ethics."
-summary: 'Thomas Henry Huxley was the English biologist who defended Darwin''s theory in public and argued in 1863 that human beings, too, descend from animals. In build, he showed, we differ less from the gorilla than the gorilla does from the lower apes. He doubted whether natural selection was proved, but not that species descend from one another. He made the word *agnostic* for those who claim no certainty where nothing can be shown. Consciousness does nothing in the body, he held. Society gets better, he argued, not by copying the struggle in nature but by working against it.'
+summary: "Thomas Henry Huxley was an English biologist who defended Darwin's theory in public, and argued that human beings, too, descend from animals."
 lastmod: 2026-12-24
 ---
 

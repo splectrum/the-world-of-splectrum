@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Rudolf Carnap (1891–1970)"
 description: "Rudolf Carnap, philosopher of the Vienna Circle: logical empiricism, verification and confirmation, the principle of tolerance, linguistic frameworks."
-summary: 'Rudolf Carnap was the German-American philosopher for whom the method of philosophy was the logical analysis of language. As a leading member of the Vienna Circle he came to stand for logical empiricism: knowledge of the world rests on experience, logic and mathematics are true by their form, and the sentences of metaphysics are neither true nor false but empty. Later he held that no logic or language is the one right one. Whether to adopt a linguistic framework is a practical choice; only within it do questions of truth and existence have answers.'
+summary: "Rudolf Carnap was a German-American philosopher and a leading member of the Vienna Circle, for whom philosophy is the logical analysis of language."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Carnap

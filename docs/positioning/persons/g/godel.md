@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Kurt Gödel (1906–1978)"
 description: "Kurt Gödel: the completeness and incompleteness theorems, Hilbert's program, the continuum hypothesis, Platonism, minds and machines, and time."
-summary: 'Kurt Gödel was the logician who proved the *incompleteness theorems* (1931). In every consistent formal system that is strong enough for arithmetic there is a sentence that it can neither prove nor refute. And no such system can prove that it is itself free of contradictions. He also showed that the *axiom of choice* and the *continuum hypothesis* bring no new contradiction into set theory. Numbers and sets, he held, exist independently of us (*Platonism*). From relativity he argued that time does not really pass.'
+summary: "Kurt Gödel was a logician who proved that no consistent formal system strong enough for arithmetic can settle every question that can be put in it."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Gödel

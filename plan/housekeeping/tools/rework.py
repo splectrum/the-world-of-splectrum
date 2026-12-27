@@ -1,6 +1,6 @@
 # Write a reworked person page: python3 plan/housekeeping/tools/rework.py k/kant <draft file>
 # Draft: header lines, then a line ====, then the body (biography, ---, the sections; no H1, no references).
-#   DESC: description (max 156 characters)   SUM: summary (max 100 words)   SEE: See also line (optional; none removes it)
+#   DESC: description (max 156 characters)   SUM: description line, who this is and what they are known for (max 50 words)   SEE: See also line (optional; none removes it)
 #   REF: a full reference line, <span id="x-1999"></span>**Name** (1999)...
 #   FROM: <path under docs/positioning> <reference id>   copies a reference from another page; from a person's own page the name is linked, and links to the page being made are taken out
 # Keeps title and order, drops references that are not used, sorts the rest, reports broken links.
@@ -26,7 +26,7 @@ def run(k,bf):
                 x=re.sub(r'^(<span id="[^"]*"></span>)\*\*([^\[\]*]+)\*\*',lambda y:y.group(1)+('**[%s](/positioning/persons/%s/)**'%(y.group(2),o.group(1)) if y.group(2).split(',')[0].split()[-1].lower()==w else '**'+y.group(2)+'**'),x)
             D['REF'].append(x)
         else: D[a]=b
-    n=len(D['SUM'].split()); assert n<=100,(k,'summary',n); assert len(D['DESC'])<=156,(k,'desc',len(D['DESC']))
+    n=len(D['SUM'].split()); assert n<=50,(k,'summary',n); assert len(D['DESC'])<=156,(k,'desc',len(D['DESC']))
     t=re.sub(r"(?m)^summary: .*$",lambda m:"summary: '"+D['SUM'].replace("'","''")+"'",t,count=1)
     t=re.sub(r'(?m)^description: .*$',lambda m:'description: "'+D['DESC'].replace('"','\\"')+'"',t,count=1)
     t=re.sub(r'(?m)^lastmod: .*$','lastmod: '+datetime.date.today().isoformat(),t,count=1)

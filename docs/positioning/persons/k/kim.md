@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Jaegwon Kim (1934–2019)"
 description: "Jaegwon Kim: the causal exclusion argument, supervenience, non-reductive physicalism, functional reduction, qualia and downward causation."
-summary: 'Jaegwon Kim was the Korean-American philosopher of mind who asked how the mind can cause anything in a physical world. If every physical event already has a sufficient physical cause, he argued, nothing is left for the mind to do, unless it is physical (*causal exclusion argument*). That everything is physical and the mind still cannot be reduced (*non-reductive physicalism*) is therefore for him no stable view. Beliefs and desires can be reduced, in his view, but felt qualities cannot (*qualia*). He turned the same argument against *emergence*, the view that wholes have powers of their own.'
+summary: "Jaegwon Kim was a Korean-American philosopher of mind who asked how the mind can cause anything in a physical world."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Kim

@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Elinor Ostrom (1933–2012)"
 description: "Elinor Ostrom, American political scientist: common-pool resources, the tragedy of the commons, eight design principles, polycentric governance."
-summary: 'Elinor Ostrom was the American political scientist who showed that people can govern what they share. A common pasture or fishing ground will be ruined, so ran the argument of the *tragedy of the commons*, unless the state takes it over or it becomes private property. She found that communities often keep such *common-pool resources* going by rules of their own, and often fail too. What the lasting arrangements have in common she stated as eight *design principles*. No single arrangement, she concluded, suits every case, and decisions can be made in many centres at once (*polycentric governance*).'
+summary: "Elinor Ostrom was an American political scientist who showed that people can govern what they share by rules of their own, without the state or private property."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Ostrom

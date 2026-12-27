@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Hans-Georg Gadamer (1900–2002)"
 description: "Hans-Georg Gadamer's philosophical hermeneutics: prejudice, tradition, effective history, the fusion of horizons, conversation, and truth in art."
-summary: 'Hans-Georg Gadamer was the German philosopher who asked what happens to us whenever we understand something (*philosophical hermeneutics*). We always bring expectations with us, he held, and without these *prejudices* we could not begin. They come from a tradition that has already formed us (*effective history*). To understand is to let one''s own view and the other''s become a new one (*fusion of horizons*), as in a good conversation, and it takes place in language. Truth is not reached by method alone. Works of art too have something true to say.'
+summary: "Hans-Georg Gadamer was a German philosopher who asked what happens to us whenever we understand something, and found that we always do so from within a tradition and in conversation."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Gadamer

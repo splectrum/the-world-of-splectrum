@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Mikhail Bakhtin (1895–1975)"
 description: "Mikhail Bakhtin, Russian philosopher and literary theorist: dialogism, the utterance, heteroglossia, polyphony, the chronotope, carnival and outsideness."
-summary: 'Mikhail Bakhtin was the Russian philosopher and literary theorist for whom meaning arises in dialogue. No word belongs to its speaker alone: it has been used by others before, and it is said to someone who may answer. He found this principle at work in language, where many social languages live within one (heteroglossia); in the novel, above all in Dostoevsky, whose characters speak as independent voices (polyphony); in the laughter of carnival; and in how people know each other, since each sees of the other what that person cannot see.'
+summary: "Mikhail Bakhtin was a Russian philosopher and literary theorist for whom meaning arises in dialogue: whatever is said takes up the words of others and is addressed to someone who may answer."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Bakhtin

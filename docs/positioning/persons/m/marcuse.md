@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Herbert Marcuse (1898–1979)"
 description: "Herbert Marcuse, philosopher of the Frankfurt School: surplus repression, one-dimensional society, false needs, the Great Refusal and art."
-summary: 'Herbert Marcuse was the German-American philosopher who asked why people in rich societies do not want to be free. Such a society gives them comfort, and it also makes the needs that it satisfies. So hardly anybody can still think of a different life, and he called this *one-dimensional*. With Sigmund Freud he held that civilisation demands restraint, but part of it, he argued, serves only those who rule. Without this *surplus repression*, work could come closer to play. The protest against what is he called the *Great Refusal*, and he found it in art and among outcasts.'
+summary: "Herbert Marcuse was a German-American philosopher who asked why people in rich societies do not want to be free."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Marcuse

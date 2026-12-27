@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Ludwig von Bertalanffy (1901–1972)"
 description: "Ludwig von Bertalanffy, biologist: organismic biology, open systems, steady state, equifinality and general system theory."
-summary: 'Ludwig von Bertalanffy was the Austrian biologist who proposed a *general system theory*: principles that hold for systems as such, whether they are made of cells, animals or people. He came to it from biology. A living thing, he argued, is neither a machine nor ruled by a special force of life. For him it is ordinary matter, ordered as a whole, and an *open system*, which takes in and gives off matter and energy and so keeps itself in a *steady state*. It can also reach the same end from different beginnings (*equifinality*).'
+summary: "Ludwig von Bertalanffy was an Austrian biologist who looked for principles that hold for all systems as such, whether they are made of cells, animals or people."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Bertalanffy

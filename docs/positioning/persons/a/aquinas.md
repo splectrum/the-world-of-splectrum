@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Thomas Aquinas (1225–1274)"
 description: "Thomas Aquinas: faith and reason, the five ways, essence and existence, analogy, the soul as form of the body, natural law, happiness, and beauty."
-summary: 'Thomas Aquinas was the Dominican theologian and philosopher who brought the thought of Aristotle together with Christian teaching. Reason and faith, he held, cannot contradict each other. Reason can show that God exists, and for this he gave five arguments (*five ways*), while the Trinity is known by faith alone. What a thing is, is for him different from that it is, except in God. The soul is for him the *form* of the living body. *Natural law* he called the share that human beings have, through their reason, in God''s plan for the world.'
+summary: "Thomas Aquinas was a Dominican theologian and philosopher of the thirteenth century who brought the thought of Aristotle together with Christian teaching."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Aquinas

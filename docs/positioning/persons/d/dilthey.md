@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Wilhelm Dilthey (1833–1911)"
 description: "Wilhelm Dilthey, philosopher: the human sciences, explanation and understanding, lived experience and expression, objective spirit, and worldviews."
-summary: 'Wilhelm Dilthey was the German philosopher who sought a foundation for the *human sciences*, the study of human beings and what they have made. Nature we explain, he held, by joining outer facts through hypotheses. The life of the mind we *understand*, because in it we already find things connected. We understand it, our own life too, by way of its expressions: words, deeds and works. *Hermeneutics*, once the art of interpreting texts, so became a theory of understanding human life. Human beings are for him historical through and through, and no worldview holds the whole truth.'
+summary: "Wilhelm Dilthey was a German philosopher who asked how we can know human life, and held that we explain nature but understand what people say, do and make."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Dilthey

@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Dell Hymes (1927–2009)"
 description: "Dell Hymes, American linguistic anthropologist: ethnography of speaking, communicative competence, SPEAKING and ethnopoetics."
-summary: 'Dell Hymes was the American linguistic anthropologist who held that knowing a language is more than knowing its grammar. A speaker, he argued, must also know what is fitting to say, to whom and when: *communicative competence*. He called for the study of how each community uses speech, the *ethnography of speaking*, and argued that Native American tales written down as prose are ordered in lines and verses.'
+summary: "Dell Hymes was an American linguistic anthropologist who held that to know a language is also to know what is fitting to say, to whom and when."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Hymes

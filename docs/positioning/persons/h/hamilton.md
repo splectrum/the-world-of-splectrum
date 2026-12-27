@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "W. D. Hamilton (1936–2000)"
 description: "W. D. Hamilton, evolutionary biologist: inclusive fitness, Hamilton's rule, kin selection, social insects, sex ratios, and sex against parasites."
-summary: 'W. D. Hamilton was the English biologist who asked how animals can come to help others at a cost to themselves. A gene for helping can spread, he argued, if it helps relatives, since they are likely to carry it too. What counts for him is therefore not only an animal''s own young but also its effect on the young of its relatives (*inclusive fitness*). *Hamilton''s rule* says when the help pays. He also studied when mothers should have more daughters than sons, how cooperation can begin without kinship, and whether sex exists because it protects against parasites.'
+summary: "W. D. Hamilton was an English biologist who explained how animals can come to help others at a cost to themselves, when those others are their relatives."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Hamilton

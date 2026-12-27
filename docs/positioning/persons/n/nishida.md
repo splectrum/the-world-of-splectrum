@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Nishida Kitarō (1870–1945)"
 description: "Nishida Kitarō, Japanese philosopher of the Kyoto School: pure experience, self-awareness, the logic of place, absolute nothingness, and action-intuition."
-summary: 'Nishida Kitarō was the Japanese philosopher with whom the Kyoto School begins. His starting point is pure experience, which comes before the division into someone who knows and something known. From there he asked how thinking and self arise, and came to ask *where* they do: whatever is, is in some place, and the last place, in which everything is, he called absolute nothingness. Later this became a philosophy of the historical world, in which individuals make each other what they are, and form things and are formed by them. He drew on Zen and European philosophy together.'
+summary: "Nishida Kitarō was the Japanese philosopher with whom the Kyoto School begins. He started from experience before it is divided into someone who knows and something known."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Nishida

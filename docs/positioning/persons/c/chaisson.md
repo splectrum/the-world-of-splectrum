@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Eric Chaisson (1946–)"
 description: "Eric Chaisson, American astrophysicist: cosmic evolution from radiation to society, energy rate density and selection among non-living things."
-summary: 'Eric Chaisson is an American astrophysicist who tells the history of the universe as one process of change, *cosmic evolution*, from radiation through galaxies, stars, planets and life to society. He proposed comparing how complex things are by the energy that flows through each gram of them every second, their *energy rate density*.'
+summary: "Eric Chaisson is an American astrophysicist who tells the history of the universe as one process of change, from radiation through galaxies, stars and planets to life and society."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Chaisson

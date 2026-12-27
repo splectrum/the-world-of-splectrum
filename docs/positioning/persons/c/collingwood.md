@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "R. G. Collingwood (1889–1943)"
 description: "R. G. Collingwood: history as re-enactment of thought, question and answer, absolute presuppositions, art as expression, and the idea of nature."
-summary: 'R. G. Collingwood was the English philosopher and archaeologist for whom the historian must think the thoughts of the past again (*re-enactment*). An action is explained by the reasons that somebody had, he held, and not by a general law. A statement, in his view, can be understood only as the answer to a question. All inquiry rests for him on *absolute presuppositions*, which are neither true nor false. An artist, in his view, does not start with a finished feeling, but finds out by expressing it what it is (*art as expression*).'
+summary: "R. G. Collingwood was an English philosopher and archaeologist for whom the historian must think the thoughts of the past again, and every statement is the answer to a question."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Collingwood

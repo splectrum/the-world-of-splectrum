@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Martin Heidegger (1889–1976)"
 description: "Martin Heidegger, philosopher of the question of being: Dasein, being-in-the-world, understanding, temporality, truth, art, language and technology."
-summary: 'Martin Heidegger was the German philosopher who asked what it means *to be*. In *Being and Time* (1927) he began with the entity that we ourselves are (*Dasein*). It does not stand over against a world as a subject facing objects, he argued, but already lives in one, with things to use and with others (*being-in-the-world*). It understands itself out of its past and towards its possibilities, and so time is what its being means (*temporality*). Later he asked how being shows itself in history, in art, language and technology. He turned phenomenology and hermeneutics to this question.'
+summary: "Martin Heidegger was a German philosopher who asked what it means to be, and began from the human being, who already lives in a world, with things to use and with others."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Heidegger

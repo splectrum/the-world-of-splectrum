@@ -60,8 +60,6 @@ In the order agreed for the review:
 
 On rings, seed and reality, wording that interprets goes to Jules one point at a time. The findings of the site review on these sections are in `submissions/site-review-2026-12-24.md`, parts 2a to 2c.
 
-**Person summaries** (Jules, 2026-12-24: a job of its own): compact them all together towards 50 words. They now average 86 words; 372 are over 50.
-
 ## 5. Not checked at the source
 
 - Many books behind the person and subject pages were not open. Statements on them rest on encyclopedias, abstracts, reviews or later papers, and the references mostly say so. What was not opened, batch by batch, is in the old report (`git show fb0186bb:plan/tov-review/report.md`, search "not opened").

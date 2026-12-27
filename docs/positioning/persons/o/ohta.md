@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Tomoko Ohta (1933–)"
 description: "Tomoko Ohta, population geneticist: the nearly neutral theory of molecular evolution, population size, generation time and compensatory change."
-summary: 'Tomoko Ohta is the Japanese population geneticist who set out the *nearly neutral theory* of molecular evolution. Many changes in proteins, she argued, are neither clearly harmful nor quite neutral, but very slightly harmful. Whether such a change spreads through a species depends on chance (*genetic drift*) and on natural selection together, and so on the size of the population. In a small one chance can carry it through, in a large one selection removes it. This was her answer to why proteins change at much the same rate per year in animals with short generations and with long ones.'
+summary: "Tomoko Ohta is a Japanese population geneticist who argued that many changes in proteins are very slightly harmful, so that chance and selection together decide whether they spread."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Ohta

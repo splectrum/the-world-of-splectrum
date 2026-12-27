@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "David Wolpert"
 description: "David Wolpert: the No Free Lunch theorems, stacked generalization, the thermodynamics of computation and the limits of inference."
-summary: 'David Wolpert is the American physicist who proved the *No Free Lunch theorems*: averaged over all possible problems, every method of search or learning does equally well. He also studies what computing costs in energy, and argued that whatever observes or predicts has limits to what it can infer, whatever the laws of physics. With Artemy Kolchinsky he proposed a measure of *semantic information*. Against the conclusion that no method of learning can be justified, critics hold that many can, relative to a model.'
+summary: "David Wolpert is an American physicist who proves what learning, prediction and computing can do, and where their limits lie."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Wolpert

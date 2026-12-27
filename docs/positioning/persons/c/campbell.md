@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Donald T. Campbell (1916–1996)"
 description: "Donald T. Campbell: blind variation and selective retention, evolutionary epistemology, vicarious selectors, downward causation and Campbell's law."
-summary: 'Donald T. Campbell was the American psychologist who argued that all gaining of knowledge, in animals, in thought and in science, works by *blind variation and selective retention*: something is tried, something selects, and what is selected is kept. He named this *evolutionary epistemology*. He also wrote on how selection of a whole shapes its parts (*downward causation*), and on how to find causes where experiments cannot be fully controlled (*quasi-experiments*). Critics object that creative thought is not blind.'
+summary: "Donald T. Campbell was an American psychologist who held that all knowledge, from an animal's to that of science, is gained by trying things out blindly and keeping what works."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Campbell

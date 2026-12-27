@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "David Chalmers (1966–)"
 description: "David Chalmers, philosopher of mind: the hard problem of consciousness, zombies, naturalistic dualism, strong and weak emergence, the extended mind."
-summary: 'David Chalmers is the Australian philosopher who named the *hard problem* of consciousness: why is the working of the brain accompanied by experience at all? With the thought of *zombies*, beings physically like us but without experience, he argues that consciousness does not follow from the physical facts. He therefore takes experience to be basic in nature, with laws of its own that tie it to the physical (*naturalistic dualism*), and sees in it the one clear case of *strong emergence* (what cannot be derived from below). With Andy Clark he proposed that the mind can extend beyond the head.'
+summary: "David Chalmers is an Australian philosopher who asks why the working of the brain is accompanied by experience at all, and holds that experience is something basic in nature."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Chalmers

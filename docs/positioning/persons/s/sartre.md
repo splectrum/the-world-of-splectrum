@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Jean-Paul Sartre (1905–1980)"
 description: "Jean-Paul Sartre, French philosopher of existentialism: consciousness as nothingness, radical freedom, bad faith, the look, commitment and seriality."
-summary: 'Jean-Paul Sartre was the French philosopher who made *existentialism* known to a wide public. *Existence precedes essence*: nothing settles in advance what a human being is, and each of us becomes what we make of ourselves. Consciousness is not a thing but a power to say no to what is given, and in this lies a freedom that we cannot escape. To hide from ourselves this freedom, or what is simply given, is *bad faith*. In his later work he asked how this freedom fares in society, under conditions that people have made and that turn against them.'
+summary: "Jean-Paul Sartre was a French philosopher and writer who made existentialism known to a wide public: each of us becomes what we make of ourselves, and cannot escape this freedom."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Sartre

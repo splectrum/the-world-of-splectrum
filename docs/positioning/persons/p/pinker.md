@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Steven Pinker (1954–)"
 description: "Steven Pinker, psychologist: the language instinct, language as an adaptation, the evolved mind, the blank slate, and the decline of violence."
-summary: 'Steven Pinker is the Canadian-American psychologist who explains language and the mind as products of evolution. Children, he argues, have from birth a specialised ability for language, which arose by natural selection as the eye did (*The Language Instinct*, 1994). He extended the argument to the mind as a whole, a system of organs of computation, and in *The Blank Slate* (2002) defended the idea of an inborn human nature. His later books turn to history and argue that violence has declined over the centuries (*The Better Angels of Our Nature*, 2011), and that reason and science have improved life.'
+summary: "Steven Pinker is a Canadian-American psychologist who explains language and the mind as products of evolution, and argues that reason and science have improved human life."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Pinker

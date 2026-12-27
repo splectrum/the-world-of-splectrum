@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "René Descartes (1596–1650)"
 description: "René Descartes: methodic doubt, the cogito, clear and distinct ideas, mind–body dualism, the mechanical philosophy and analytic geometry."
-summary: 'René Descartes was the French philosopher, mathematician and natural philosopher who looked for a certainty that no doubt can shake. He found it in this, that whoever doubts must exist: "I think, therefore I am" (*cogito*). From there he argued that mind and body are two different kinds of thing, one that thinks and one that takes up space (*dualism*). In the world of bodies he admitted only matter and its movement, and explained even living bodies as machines (*mechanical philosophy*). By turning problems of geometry into equations he prepared *analytic geometry*.'
+summary: "René Descartes was a French philosopher and mathematician who looked for a certainty that no doubt can shake, and took mind and body for two different kinds of thing."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Descartes

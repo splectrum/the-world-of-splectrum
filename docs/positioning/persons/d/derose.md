@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Steven DeRose"
 description: "Steven DeRose, American computer scientist: descriptive markup, text as a hierarchy of content objects, DynaText, XPath and XPointer."
-summary: 'Steven DeRose is an American computer scientist who works on how text is marked up for computers. With colleagues he argued that a document should say what its parts are, not how they should look, and that a text is an ordered hierarchy of parts. He designed DynaText, a program for reading large electronic books, and co-edited XPath.'
+summary: "Steven DeRose is an American computer scientist who works on how text is marked up for computers, and argued that a document should say what its parts are, not how they should look."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > DeRose

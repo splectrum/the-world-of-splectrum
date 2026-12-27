@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Plato (c. 428–348 BCE)"
 description: "Plato, Athenian philosopher: the theory of Forms, recollection, the cave and the Form of the Good, the divided soul, philosopher-kings, words and writing."
-summary: 'Plato was the Athenian philosopher who founded the Academy and the theory of *Forms*. Beside the changing things we see, he argued, there are unchanging objects of thought, in which things share. To know is to grasp these, and learning is a kind of *recollection*. In the *Republic* he compares people without education to prisoners in a *cave*, divides the soul into three parts, and holds that cities will be well governed only when philosophers rule. He wrote in dialogues, mostly led by Socrates, and in one of them raised an objection to his own doctrine.'
+summary: "Plato was the Athenian philosopher for whom behind the changing things we see there are unchanging Forms, which only thought can grasp, and who wrote his philosophy as conversations."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Plato

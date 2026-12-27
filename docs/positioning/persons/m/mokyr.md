@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Joel Mokyr (1946–)"
 description: "Joel Mokyr, economic historian of technology: macroinventions, useful knowledge, the Industrial Enlightenment and A Culture of Growth."
-summary: 'Joel Mokyr is an economic historian who shared the 2025 Nobel prize in economics. He asks why lasting technical progress began in Europe in the eighteenth century. Techniques, he holds, improve further the more is known of why they work, and a culture in which scholars judged new ideas across borders made such *useful knowledge* grow.'
+summary: "Joel Mokyr is an economic historian who asks why lasting technical progress began in Europe in the eighteenth century, and finds the reason in how knowledge was shared."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Mokyr

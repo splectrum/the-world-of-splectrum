@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Louis de Broglie (1892–1987)"
 description: "Louis de Broglie, the French physicist of matter waves: the de Broglie wavelength, the pilot wave and the double solution."
-summary: 'Louis de Broglie was the French physicist of *matter waves*. He proposed in 1923, and in his thesis of 1924, that every moving particle has a wave, just as light, known as a wave, also behaves like particles. The greater the momentum, the shorter the wave. Experiments found such waves in 1927. That year he also proposed the *pilot wave*: a particle always has a place, and a wave guides it. He dropped it, and after 1951 returned to a related idea.'
+summary: "Louis de Broglie was a French physicist who proposed that every moving particle has a wave, as light has."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > De Broglie

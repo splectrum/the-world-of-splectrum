@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Elisabeth Vrba (1942–2025)"
 description: "Elisabeth Vrba, palaeontologist: the turnover pulse, habitat theory, exaptation with Stephen Jay Gould, the effect hypothesis and species sorting."
-summary: 'Elisabeth Vrba was a palaeontologist of African antelopes. Her *turnover pulse hypothesis* says that new species appear and old ones die out together, in pulses, when the climate changes. Long trends in evolution, she also argued, may be side effects that nothing selected for. With Stephen Jay Gould she named *exaptation*: a feature useful now that selection did not build for that use.'
+summary: "Elisabeth Vrba was a palaeontologist of African antelopes who argued that new species appear, and old ones die out, together when the climate changes."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Vrba

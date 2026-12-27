@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "David Deutsch (1953–)"
 description: "David Deutsch: the universal quantum computer, the Church–Turing–Deutsch principle, many worlds, constructor theory and good explanations."
-summary: 'David Deutsch is the British physicist who described a *universal quantum computer*, a machine that can be in many states at once and can do whatever any quantum computer can. Every finite physical system, he proposed, can be simulated by such a machine. It works out its answer, he holds, in many worlds at once. Physics, he holds, should say which changes are possible and which are not (*constructor theory*). Critics reply that quantum computing does not need many worlds.'
+summary: "David Deutsch is a British physicist who described a universal quantum computer, and holds that physics should say which changes are possible and which are not."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Deutsch

@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "David B. Wong (1949–)"
 description: "David B. Wong, American philosopher: pluralistic relativism, constraints on adequate moralities, moral ambivalence, accommodation, and Chinese philosophy."
-summary: 'David Wong is the American philosopher who defends pluralistic relativism: there is more than one true morality, but not every morality is a true one. Moralities are made by people. They must make cooperation possible, give order to a person''s own motives, and suit what human beings are like. These constraints rule some moralities out and leave room for several, which often share the same values and rank them differently. Since agreement is never complete, each must include accommodation, the will to stay in relation with people with whom one disagrees. He draws on Chinese thought, above all Confucian.'
+summary: "David Wong is an American philosopher for whom there is more than one true morality, but not every morality is a true one."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Wong

@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Michael Tomasello (1950–)"
 description: "Michael Tomasello, American psychologist: shared intentionality, cultural learning and the ratchet effect, usage-based language learning, and ape minds."
-summary: 'Michael Tomasello is the American psychologist who compares young children with great apes to find out what makes human beings different. His answer is not greater general intelligence but shared intentionality: people can have a goal, or attend to something, together, each knowing that the other does too. From this he explains human communication, thinking and morality. People also learn from one another so faithfully that each generation keeps and improves what the last one found, the ratchet effect. His usage-based theory explains language without an inborn grammar: children learn it from use, by reading intentions and finding patterns.'
+summary: "Michael Tomasello is an American psychologist who compares young children with great apes, and finds what makes human beings different in what they can do and mean together."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Tomasello

@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Hugo de Vries (1848–1935)"
 description: "Hugo de Vries, Dutch botanist: plasmolysis, pangenes, the rediscovery of Mendel's laws and the mutation theory of new species."
-summary: 'Hugo de Vries was the Dutch botanist who argued that new species arise in sudden leaps, which he called *mutations*. He rested this *mutation theory* on the evening primrose, which in his garden threw up new forms, many of which bred true. Selection, he held, only decides which of them survive. In 1900 he was one of three who brought back Mendel''s laws of inheritance. Few of the primrose''s new forms would now be called mutations.'
+summary: "Hugo de Vries was a Dutch botanist who argued that new species arise in sudden leaps, and one of those who brought Mendel's laws of inheritance back to notice."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > De Vries

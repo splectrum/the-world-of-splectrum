@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "R. A. Fisher (1890–1962)"
 description: "R. A. Fisher, statistician and geneticist: population genetics, the fundamental theorem, runaway selection, the sex ratio, and tests of significance."
-summary: 'R. A. Fisher was the English statistician and geneticist who, with J. B. S. Haldane and Sewall Wright, founded mathematical population genetics. He showed that smooth differences, such as those in human height, can come from many of Mendel''s factors, each with a small effect. His *fundamental theorem* ties the speed of natural selection to the inherited differences in a population. He explained showy ornaments by *runaway selection*. In statistics he set out how the *test of significance* is to be used, developed the *analysis of variance* and required *randomisation* in experiments. He was a supporter of eugenics.'
+summary: "R. A. Fisher was an English statistician and geneticist who helped to found the mathematical study of evolution, and gave statistics many of the methods by which experiments are judged."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Fisher

@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Donna Haraway (1944–)"
 description: "Donna Haraway: situated knowledges and the god-trick, stories in science, the cyborg, companion species, sympoiesis and making kin."
-summary: 'Donna Haraway is the American biologist turned theorist of science who holds that all knowledge is *situated*: whoever knows, knows from somewhere. Claiming to see everything from nowhere is what she calls the *god-trick*, and saying that all views are equal is for her no better. With the *cyborg* and our life with dogs she argues that the lines between human, animal and machine are not fixed.'
+summary: "Donna Haraway is an American theorist of science, trained as a biologist, who holds that whoever knows, knows from somewhere, and that the lines between human, animal and machine are not fixed."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Haraway

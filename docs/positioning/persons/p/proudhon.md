@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Pierre-Joseph Proudhon (1809–1865)"
 description: "Pierre-Joseph Proudhon, social thinker: property and possession, collective force, mutualism, anarchism, federalism and the critics of his ideas."
-summary: 'Pierre-Joseph Proudhon was the French printer and social thinker who wrote that "property is theft". By property he meant the right to live from what others use, and not the use of what one needs oneself. In place of property he put *mutualism*, a society in which people exchange service for service at equal value and lend to one another without interest. He called himself an *anarchist*: order comes for him not from government, but from free contracts. Communities would join in federations and keep most powers to themselves. Karl Marx objected that this changed only exchange, not production.'
+summary: "Pierre-Joseph Proudhon was a French printer and social thinker who attacked property and government alike, and wanted a society of free and equal exchange."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Proudhon

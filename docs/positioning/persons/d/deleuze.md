@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Gilles Deleuze (1925–1995)"
 description: "Gilles Deleuze, philosopher of difference: difference before identity, the virtual, multiplicity, the rhizome, assemblage, and the making of concepts."
-summary: 'Gilles Deleuze was the French philosopher who put difference before identity. For him things are not first the same and then different. What we call a thing is the product of differences, and repetition brings forth something new. The real includes the *virtual*, which has no definite form yet. Nothing outside the world is needed to explain the world (*immanence*). With Félix Guattari he described desire as productive, and an order without a centre, the *rhizome*. Philosophy is for them the making of concepts, neither above the sciences and the arts nor below them.'
+summary: "Gilles Deleuze was a French philosopher for whom difference comes first, and what we call a thing is made by differences and always in the making."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Deleuze

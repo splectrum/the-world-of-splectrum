@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Abhinavagupta (c. 950–c. 1016)"
 description: "Abhinavagupta: recognition of the self as Shiva, light and self-awareness, rasa in the spectator, generalisation and suggestion."
-summary: 'Abhinavagupta was the philosopher of *Kashmir Shaivism* of about the year 1000 who held that one''s own self is Shiva, the one consciousness, and that to be freed is to *recognise* it. The world is for him real, as that consciousness''s free act. In the theory of art he held that the flavour of a play or poem (*rasa*) is tasted by the responsive spectator, whose feeling is freed from what is merely one''s own, and he defended the *peaceful* as a flavour of its own.'
+summary: "Abhinavagupta was a philosopher of Kashmir, of about the year 1000, for whom all that exists is one consciousness, and who held that the flavour of a play or poem lies in the spectator who tastes it."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Abhinavagupta

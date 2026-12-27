@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Edward Lorenz (1917–2008)"
 description: "Edward Lorenz, meteorologist: deterministic chaos, sensitive dependence on initial conditions, the Lorenz attractor and the butterfly effect."
-summary: 'Edward Lorenz was the American meteorologist who showed that a system can follow fixed laws and still be impossible to predict far ahead. With three simple equations he found a movement that never repeats, and in which the smallest difference at the start leads to something quite different later. This is now called *sensitive dependence on initial conditions*, or the *butterfly effect*, and it is a mark of *chaos*. For the weather, he proposed, there may be a limit that no better measurement can push back. He also suggested calculating many forecasts, to see how far they part (*ensemble forecasting*).'
+summary: "Edward Lorenz was an American meteorologist who showed that a system can follow fixed laws and still be impossible to predict far ahead."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Lorenz

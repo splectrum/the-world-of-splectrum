@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Wolfgang Pauli (1900–1958)"
 description: "Wolfgang Pauli, physicist: the exclusion principle, spin and statistics, the neutrino, the observer who is not detached, and archetypes behind theories."
-summary: 'Wolfgang Pauli was the Austrian physicist who found the *exclusion principle*: no two electrons in an atom can be in the same state. So electrons do not all gather in the innermost shell, and matter takes up room. He showed that whether particles exclude each other follows from their *spin*. To save the conservation of energy he supposed a new particle, the *neutrino*, which was found twenty-six years later. In quantum mechanics, he held, the observer is no longer detached from what is observed. With Carl Jung he looked for the inner images that guide the making of theories.'
+summary: "Wolfgang Pauli was an Austrian physicist who found that no two electrons in an atom can be in the same state, and predicted the neutrino."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Pauli

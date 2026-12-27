@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "John Locke (1632–1704)"
 description: "John Locke, English philosopher: empiricism, the blank slate, primary and secondary qualities, personal identity, natural rights, consent and toleration."
-summary: 'John Locke was an English philosopher and one of the first great defenders of empiricism. The mind, he argued, is at birth like white paper (the *blank slate*), and all its ideas come from experience. What makes someone the same person over time is consciousness, not a soul or a body. In politics he argued that people are by nature free and equal and have *natural rights*, that government rests on their consent and exists to protect them, and that they may resist one that turns against them. He also argued that the state has no authority over belief.'
+summary: "John Locke was an English philosopher who held that all our ideas come from experience, and that government rests on the consent of people who are by nature free and equal."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Locke

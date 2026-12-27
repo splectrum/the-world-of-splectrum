@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Jürgen Habermas (1929–2026)"
 description: "Jürgen Habermas, philosopher and social theorist: communicative action, the public sphere, discourse ethics, lifeworld and system, and democracy."
-summary: 'Jürgen Habermas was the German philosopher and social theorist who looked for reason in how people talk with each other. Whoever speaks in order to be understood, he argued, claims that what they say is true, right and sincerely meant (*validity claims*), and can be asked for reasons. On this he built an ethics, for which a norm is valid only if all those affected could agree to it (*discourse ethics*), and a theory of democracy. He described how a *public sphere* arose, and warned that markets and administration take over everyday life. He defended modernity as an unfinished project.'
+summary: "Jürgen Habermas was a German philosopher and social theorist who found reason in how people talk with each other in order to be understood, and built on this an ethics and a theory of democracy."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Habermas

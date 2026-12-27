@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Jacques Derrida (1930–2004)"
 description: "Jacques Derrida, French philosopher of deconstruction: the metaphysics of presence, writing and the trace, différance, iterability, justice, translation."
-summary: 'Jacques Derrida was the French philosopher of *deconstruction*, a way of reading that shows how texts depend on what they push aside. Western philosophy, he argued, has always looked for something simply present, such as a pure origin or a meaning fully given in the speaking voice. But signs mean something only through their relation to other signs, so that meaning is never fully present and never final. This interplay of difference and delay he called *différance*. In his later work he asked in the same way about justice, forgiveness and hospitality, which make demands that no rule can fulfil.'
+summary: "Jacques Derrida was a French philosopher whose way of reading, deconstruction, shows how texts depend on what they push aside, and how meaning is never final."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Derrida

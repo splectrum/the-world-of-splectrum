@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "H. Dieter Zeh (1932–2018)"
 description: "H. Dieter Zeh and decoherence: why large things show no superpositions, the arrow of time, and his many-minds reading of Everett."
-summary: 'H. Dieter Zeh was the German physicist who argued in 1970 that large things do not show two states at once, though quantum theory allows it, because they are never alone: their surroundings carry off traces of their state. This is *decoherence*. It does not by itself explain why we see one result, he granted; his answer was *many minds*. Wojciech Zurek objects that he did not settle which states are picked out.'
+summary: "H. Dieter Zeh was a German physicist who explained why large things do not show two states at once, though quantum theory allows it: they are never alone."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Zeh

@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Gilbert Ryle (1900–1976)"
 description: "Gilbert Ryle: the ghost in the machine, the category mistake, knowing how and knowing that, dispositions, and ordinary language."
-summary: 'Gilbert Ryle was the Oxford philosopher who attacked the picture of the mind as a "ghost in the machine". To take the mind for a second thing beside the body is, he argued, a *category mistake*, like asking where the university is after one has seen all its colleges. Much talk of minds, he held, speaks of what people can or tend to do (*dispositions*). *Knowing how* to do something is for him not the same as *knowing that* something is so. Readers dispute how far he was a behaviourist.'
+summary: "Gilbert Ryle was an Oxford philosopher who argued that the mind is not a second thing beside the body, but shows in what people do and are able to do."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Ryle

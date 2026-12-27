@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Heinz von Foerster (1911–2002)"
 description: "Heinz von Foerster, cybernetician: second-order cybernetics, the observer, the blind spot, eigenbehaviour, order from noise and undecidable questions."
-summary: 'Heinz von Foerster was the Austrian-born physicist and cybernetician who put the observer into what is observed. *Second-order cybernetics*, the cybernetics of observing systems, asks of those who describe a system that they account for themselves too. What we perceive, he held, is computed by our nervous system and not copied from outside, and this made him a source of *constructivism*. Systems that order themselves can make use of disturbance (*order from noise*). And only questions that no rule decides are ours to decide, so that we are responsible for the answer.'
+summary: "Heinz von Foerster was an Austrian-born physicist and cybernetician who asked of those who describe a system that they account for themselves too."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Von Foerster

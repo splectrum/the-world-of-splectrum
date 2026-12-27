@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Roland Barthes (1915–1980)"
 description: "Roland Barthes, French critic: myth, connotation, writing degree zero, the death of the author, S/Z and the punctum in photography."
-summary: 'Roland Barthes was a French critic who read everyday culture as a system of signs. In a *myth*, he argued in *Mythologies*, an ordinary sign carries a second meaning and passes off what history made as natural. In *the death of the author* he argued that a text''s unity lies not in what its writer meant but in its reader.'
+summary: "Roland Barthes was a French critic who read everyday culture and literature as systems of signs."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Barthes

@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Johann Gottlieb Fichte (1762–1814)"
 description: "Johann Gottlieb Fichte, German philosopher after Kant: the self-positing I, the three principles, striving and freedom, the summons, and recognition."
-summary: 'Johann Gottlieb Fichte was the German philosopher who rebuilt Kant''s philosophy from a single act: the I posits itself. In his *Wissenschaftslehre*, the doctrine of science, our experience of objects is explained from this activity, without a thing in itself behind it. Since the I that really exists is finite, it knows itself only in distinction from what it is not, the not-I, and only among other people, whose summons first makes it conscious of being free. Willing, for him, comes before knowing, and freedom is a task never finished. With Schelling and Hegel he belongs to German idealism.'
+summary: "Johann Gottlieb Fichte was a German philosopher who rebuilt Kant's philosophy from the activity of the I, for which freedom is a task that is never finished."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Fichte

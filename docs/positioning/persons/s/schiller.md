@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Friedrich Schiller (1759–1805)"
 description: "Friedrich Schiller, poet and philosopher: beauty as freedom in appearance, grace, the play drive, aesthetic education, naive and sentimental poetry."
-summary: 'Friedrich Schiller was the German poet, dramatist and philosopher who made beauty a condition of freedom. Modern culture, he held, has split human beings: feeling and reason have come apart in them, and each person develops only one power. In *play*, for which beauty is the occasion, the two work together and neither compels. An *aesthetic education* must therefore come before political freedom. Beauty itself he explained as *freedom in appearance*. He set *grace*, duty done with ease, beside *dignity*, and he distinguished *naive* poets, who are at one with nature, from *sentimental* ones, who seek it.'
+summary: "Friedrich Schiller was a German poet, dramatist and philosopher for whom beauty makes people whole, and so prepares them for freedom."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Schiller

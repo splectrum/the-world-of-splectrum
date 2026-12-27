@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Democritus (c. 460–c. 370 BCE)"
 description: "Democritus, Greek philosopher of atoms and the void: perception, knowledge, necessity without purpose, and cheerfulness."
-summary: 'Democritus was the Greek philosopher of *atomism*. Following Leucippus, he held that all there is are *atoms* and the *void*. Atoms never come to be or perish; things are born and die as atoms join and part. Colour and taste, he held, are not in the atoms but arise when atoms act on our senses. What happens, happens by necessity, with no purpose. The aim of life is *cheerfulness*, a calm mind.'
+summary: "Democritus was a Greek philosopher for whom everything there is consists of atoms moving in empty space."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Democritus

@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Henri Poincaré (1854–1912)"
 description: "Henri Poincaré: topology, the three-body problem, chaos, geometry by convention, relations in science and sudden illumination."
-summary: 'Henri Poincaré was the French mathematician who founded *algebraic topology*, the study by algebra of what stays the same when a shape is bent, and found that the motion of three bodies pulling on each other cannot in general be shown to be stable. He held that the axioms of geometry are *conventions*, chosen for convenience, and that science reaches the relations between things, not the things themselves. Mathematics, he argued, cannot be reduced to logic. Many philosophers answer that general relativity does not fit his conventions.'
+summary: "Henri Poincaré was a French mathematician who founded the algebraic study of shapes, and held that the axioms of geometry are conventions that we choose."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Poincaré

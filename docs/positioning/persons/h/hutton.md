@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "James Hutton (1726–1797)"
 description: "James Hutton, Scottish geologist of deep time: the cycle of the land, Earth's inner heat, Siccar Point and unconformities."
-summary: 'James Hutton was the Scottish natural philosopher, often called a founder of modern geology, who argued that the land is worn down, laid down on the sea floor and raised again by inner heat, over and over. He held that the past can be explained by what is at work today, and that the cycle needs a time beyond all human record: he found "no vestige of a beginning". Siccar Point, where level layers lie on upright ones, is famous evidence for it.'
+summary: "James Hutton was a Scottish natural philosopher, often called a founder of modern geology, who saw the land worn down and raised again over a time beyond all human record."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Hutton

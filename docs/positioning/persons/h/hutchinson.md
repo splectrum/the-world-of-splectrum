@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "G. Evelyn Hutchinson (1903–1991)"
 description: "G. Evelyn Hutchinson, ecologist: the niche as a space of many dimensions, why there are so many species, the study of lakes."
-summary: 'G. Evelyn Hutchinson was the English-born ecologist at Yale who described a species'' *niche* as a space of many dimensions, one for each condition that matters to it. He distinguished the niche a species could have from the one it has beside competitors. In "Homage to Santa Rosalia" he asked why there are so many kinds of animals. He was also a leading student of lakes, the field called *limnology*.'
+summary: "G. Evelyn Hutchinson was an English-born ecologist at Yale who asked why there are so many kinds of animals, and what place each has among the others."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Hutchinson

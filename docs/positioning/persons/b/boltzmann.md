@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Ludwig Boltzmann (1844–1906)"
 description: "Ludwig Boltzmann, physicist: entropy as a count of arrangements, the H-theorem, the second law as a law of probability, and the arrow of time."
-summary: 'Ludwig Boltzmann was the Austrian physicist who explained heat by the motion of countless molecules, and with Maxwell and Gibbs founded *statistical mechanics*. *Entropy*, he argued, measures in how many ways the molecules can be arranged without a visible difference. Things mix and cool because there are vastly more mixed states than ordered ones. The second law of thermodynamics is therefore a law of probability and not of necessity. That leaves a question which is still open: why the world began in so improbable a state, and with it, what gives time its direction.'
+summary: "Ludwig Boltzmann was an Austrian physicist who explained heat, and why it flows only one way, by the motion of countless molecules."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Boltzmann

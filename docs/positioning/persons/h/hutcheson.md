@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Francis Hutcheson (1694–1746)"
 description: "Francis Hutcheson, philosopher: the moral sense, moral sentimentalism, the sense of beauty, benevolence and the greatest happiness."
-summary: 'Francis Hutcheson was the Ulster-born philosopher who held that morality rests on feeling (*moral sentimentalism*). We have a *moral sense*, he argued, which makes us approve of kindness before we think of our own gain. Reason can tell us what will come of an action, but does not make us approve of it. Against Hobbes and Mandeville he defended *benevolence*: we really do wish others well. The best action is for him the one that brings "the greatest happiness for the greatest numbers". There is also a sense of *beauty*, which is pleased by things apart from their use.'
+summary: "Francis Hutcheson was an Ulster-born philosopher who held that morality rests on feeling: we have a sense that makes us approve of kindness, as we have one for beauty."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Hutcheson

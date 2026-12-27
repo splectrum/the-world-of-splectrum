@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Frederic Bartlett (1886–1969)"
 description: "Frederic Bartlett, psychologist: reconstructive memory, the schema, effort after meaning, serial reproduction and \"The War of the Ghosts\"."
-summary: 'Frederic Bartlett was the British psychologist who held that remembering is not calling up a stored copy. We put the past together anew, he argued, from a general impression, a few details and what we already know (*reconstructive memory*). What we know works in this as an organised whole, which he called a *schema*. He studied this with stories and pictures instead of syllables without meaning, and saw how people change a strange story until it makes sense to them. What people remember, he added, also depends on the group they live in.'
+summary: "Frederic Bartlett was a British psychologist who held that to remember is not to call up a stored copy but to put the past together anew."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Bartlett

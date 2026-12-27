@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Johann Wolfgang von Goethe (1749–1832)"
 description: "Goethe as a thinker on nature and art: morphology, the archetypal plant, the primal phenomenon, the theory of colours, symbol and allegory."
-summary: 'Johann Wolfgang von Goethe was the German poet of *Faust* who also studied nature, by looking and comparing. He called the study of living form *morphology*. Form is for him always in change, and is understood by following many cases as one series, until the pattern they share can be seen. Leaf, petal and stamen he held to be one organ. In his *Theory of Colours*, against Newton, colours arise where light meets dark. In art he distinguished the *symbol*, in which a single thing shows something more general, from *allegory*, which illustrates a thought.'
+summary: "Johann Wolfgang von Goethe was the German poet of Faust who also studied nature, by looking and comparing, and saw living form as always in change."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Goethe

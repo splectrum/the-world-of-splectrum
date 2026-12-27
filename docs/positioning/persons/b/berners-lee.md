@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Tim Berners-Lee (1955–)"
 description: "Tim Berners-Lee, the inventor of the World Wide Web: URLs, HTTP and HTML, links that may break, the Semantic Web and Solid."
-summary: 'Tim Berners-Lee is the English computer scientist who invented the World Wide Web at CERN in 1989–90. It has three parts: an address for each thing (the *URL*), a way to ask for it (*HTTP*) and a language for pages with links (*HTML*). He left out a central register of links, he says: so the Web could grow, and so links can break. He has since worked for an open Web, for data that programs can read, and for people keeping their own data.'
+summary: "Tim Berners-Lee is an English computer scientist who invented the World Wide Web."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Berners-Lee

@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "William Bateson (1861–1926)"
 description: "William Bateson, biologist: discontinuous variation, homeosis, Mendel's champion, homozygote and heterozygote, gene interaction, and the word genetics."
-summary: 'William Bateson was the English biologist who defended Mendel in Britain and proposed the word *genetics*. Variation, he argued, often comes in clear steps (*discontinuous variation*), and not only by the small degrees on which Darwin had relied. He therefore led the *Mendelians* in the debate with the *biometricians* around Karl Pearson and W. F. R. Weldon. With Edith Saunders he coined *homozygote* and *heterozygote*, and with his group he showed that several factors can work together in one character. He long doubted that chromosomes carry heredity, and gave way on the main point in 1921.'
+summary: "William Bateson was an English biologist who defended Mendel's account of heredity in Britain and gave genetics its name."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Bateson (William)

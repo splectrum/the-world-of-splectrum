@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Ilya Prigogine (1917–2003)"
 description: "Ilya Prigogine, Belgian chemist: non-equilibrium thermodynamics, dissipative structures, order through fluctuations, bifurcation, and the arrow of time."
-summary: 'Ilya Prigogine was the Belgian chemist who studied the order that arises when a system is kept far from equilibrium. Irreversible processes had mostly been seen as loss. He held that they also build: where energy or matter keeps flowing through, new patterns can appear, which he called dissipative structures. At the points where they arise more than one path is open and chance decides, so that history enters physics. From this he drew a larger claim, that the direction of time belongs to the basic laws of nature and not only to our view of them. This remains disputed.'
+summary: "Ilya Prigogine was a Belgian chemist who studied the order that arises when a system is kept far from equilibrium, and held that the direction of time belongs to the laws of nature."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Prigogine

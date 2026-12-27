@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "David Wheeler (1927–2004)"
 description: "David Wheeler, British computer scientist: the initial orders of the EDSAC, the subroutine and the Wheeler jump, compression and encryption."
-summary: 'David Wheeler was a Cambridge computer scientist who wrote the *initial orders* of the EDSAC computer (1949), often called the first assembler, and devised the *Wheeler jump*, the way a *subroutine* finds its way back. Later he was co-author of a method of data compression, the *Burrows–Wheeler transform*.'
+summary: "David Wheeler was a Cambridge computer scientist who worked out how one of the first computers could be programmed."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Wheeler (David)

@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Stephen Hawking (1942–2018)"
 description: "Stephen Hawking: singularities, Hawking radiation, the information paradox, the no-boundary proposal, the three arrows of time, and \"philosophy is dead\"."
-summary: 'Stephen Hawking was the English physicist who studied black holes and the beginning of the universe. With Roger Penrose he showed that by Einstein''s theory the universe began in a *singularity*, where the theory itself breaks down. In 1974 he calculated that black holes radiate like hot bodies (*Hawking radiation*). What becomes of the information that has fallen in is still disputed (*information paradox*). He proposed that the universe is finite but has no edge at which it began (*no-boundary proposal*), and asked why the *arrows of time* all point the same way.'
+summary: "Stephen Hawking was an English physicist who studied black holes and the beginning of the universe."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Hawking

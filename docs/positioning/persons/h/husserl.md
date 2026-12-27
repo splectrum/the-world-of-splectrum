@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Edmund Husserl (1859–1938)"
 description: "Edmund Husserl, founder of phenomenology: intentionality, epoché and reduction, time-consciousness, the lived body, empathy and the lifeworld."
-summary: 'Edmund Husserl was the philosopher who founded *phenomenology*, the study of experience as it is lived, from the first person. Consciousness is directed at something (*intentionality*), he argued, and philosophy should describe how things are given to it. For this one suspends the everyday belief in the world (*epoché*), not to doubt it but to see what consciousness contributes. He analysed how we experience time, our own body and other people. At the end he held that the sciences rest on the everyday world, the *lifeworld*, and have forgotten it. Heidegger, Sartre and Merleau-Ponty began from him.'
+summary: "Edmund Husserl was the philosopher who founded phenomenology, the study of experience as it is lived, from the first person."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Husserl

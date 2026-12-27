@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Francis Galton (1822–1911)"
 description: "Francis Galton, polymath: regression to the mean, correlation, nature and nurture, twin studies, the biometric approach and eugenics."
-summary: 'Francis Galton was the English polymath who made the differences between people a matter of measurement. He found *regression to the mean*: children of very tall parents are on the average less tall than their parents. He also showed how to measure *correlation*, how closely two things go together. Both are basic ideas of statistics today. He wanted to know how much of a person is inborn, made the words *nature and nurture* current, and used twins to compare the two. He held that talent is mostly inherited, and from this came *eugenics*, his programme to improve people''s inborn qualities.'
+summary: "Francis Galton was an English polymath who made the differences between people a matter of measurement, and founded eugenics."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Galton

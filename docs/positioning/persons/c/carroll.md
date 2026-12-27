@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Sean Carroll (1966–)"
 description: "Sean Carroll, American physicist: the arrow of time and the low-entropy past, many worlds and self-locating uncertainty, and poetic naturalism."
-summary: 'Sean Carroll is an American physicist who works on the questions physics shares with philosophy. Time has a direction, he argues, because the universe began in a state of very low entropy, and that beginning itself calls for an explanation, perhaps in a larger multiverse. In quantum mechanics he defends the many-worlds interpretation, and explains the probabilities of the theory by an observer''s not knowing in which branch they are. His poetic naturalism holds that there is one natural world, with many ways of talking about it: whatever an accurate and useful way of talking names is real.'
+summary: "Sean Carroll is an American physicist who works on the questions physics shares with philosophy: why time has a direction, what quantum mechanics says about the world, and what is real."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Carroll

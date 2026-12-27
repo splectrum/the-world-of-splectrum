@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Sewall Wright (1889–1988)"
 description: "Sewall Wright: population genetics, genetic drift, the adaptive landscape, the shifting balance theory, inbreeding and path analysis."
-summary: 'Sewall Wright was the American geneticist who, with R. A. Fisher and J. B. S. Haldane, founded *population genetics*, the mathematics of how genes spread. He gave chance a part in evolution: in small populations above all, it changes how frequent a gene is (*genetic drift*). He pictured evolution as movement over a surface of peaks and valleys (*adaptive landscape*), and argued that a species divided into small groups can best find the higher peaks (*shifting balance theory*), though critics doubt that evolution often works this way. He also invented *path analysis*.'
+summary: "Sewall Wright was an American geneticist who helped to found the mathematical study of evolution, and gave chance a part in it."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Wright

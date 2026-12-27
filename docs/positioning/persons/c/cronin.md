@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Lee Cronin (1973–)"
 description: "Lee Cronin, chemist: digital chemistry and the Chemputer, self-assembling metal oxides, and assembly theory with its test for signs of life."
-summary: 'Lee Cronin is the British chemist who began *assembly theory*, which he developed with Sara Walker and others. It measures an object by the smallest number of steps needed to build it, its *assembly index*. If things that need many steps exist in many identical copies, this is, on the theory, the work of selection. This gives a test for signs of life that does not ask what life is made of. In the laboratory Cronin made the synthesis of molecules something that can be written as a program and carried out by a robot, the *Chemputer*.'
+summary: "Lee Cronin is a British chemist who began assembly theory, which measures an object by the number of steps needed to build it and finds in this a sign of life."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Cronin

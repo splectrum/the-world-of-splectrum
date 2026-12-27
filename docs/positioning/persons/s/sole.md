@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Ricard Solé (1962–)"
 description: "Ricard Solé, Catalan physicist and biologist: liquid and solid brains, the space of possible minds, phase transitions, extinctions and language."
-summary: 'Ricard Solé is a physicist and biologist from Barcelona who uses simple models to look for general laws of living systems. He sets *liquid brains*, such as ant colonies, whose parts move about, beside *solid brains* of fixed nerve cells: both, he argues, take in, store and use information. He also studies sudden changes, *phase transitions*, in ant colonies, ecosystems and language.'
+summary: "Ricard Solé is a physicist and biologist from Barcelona who uses simple models to look for general laws of living systems, from ant colonies to brains and language."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Solé

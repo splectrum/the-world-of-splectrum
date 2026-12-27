@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Mark W. Moffett (1958–)"
 description: "Mark Moffett, biologist: what a society is, anonymous societies and identity markers, the supercolony of ants, and canopy biology."
-summary: 'Mark Moffett is the American biologist who asks what a society is. For him it is a group whose members can tell who belongs and who does not, whether or not they work together. In most societies of vertebrates each member knows every other. In *anonymous societies*, such as those of ants and humans, a shared sign is enough: a smell, or language and dress (*identity markers*). So such societies can grow very large. A *supercolony* of ants with billions of members is for him one society. He also studies the life on plants above the ground (*canopy biology*).'
+summary: "Mark Moffett is an American biologist who asks what holds a society together, among ants and other animals as among human beings."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Moffett

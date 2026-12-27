@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Andy Clark (1957–)"
 description: "Andy Clark: the extended mind, Otto's notebook, predictive processing, natural-born cyborgs, language as a tool and generative AI."
-summary: 'Andy Clark is the British philosopher of mind who argues that the mind is not shut inside the head. A notebook or another tool can be part of it, if it is used as memory would be (the *extended mind*, proposed with David Chalmers). Using tools in this way is, he holds, human nature. The brain he sees as always guessing what comes next and correcting its errors (*predictive processing*). Critics answer that what helps us think is not thereby part of our thinking.'
+summary: "Andy Clark is a British philosopher of mind who argues that the mind is not shut inside the head, but reaches out into the body, tools and surroundings."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Clark (Andy)

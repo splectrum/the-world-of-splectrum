@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "J. M. E. McTaggart (1866–1925)"
 description: "J. M. E. McTaggart, Cambridge philosopher: the A series and B series, the argument that time is unreal, and a world made of persons."
-summary: 'J. M. E. McTaggart was a Cambridge philosopher who argued that time is unreal. Events, he said, can be ordered as past, present and future (the *A series*) or as earlier and later (the *B series*). Only the first, he argued, gives change, which time needs, and it contradicts itself. What really exists, on his account, is persons, bound together by love.'
+summary: "J. M. E. McTaggart was a Cambridge philosopher who argued that time is unreal, and that what really exists is persons, bound together by love."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > McTaggart

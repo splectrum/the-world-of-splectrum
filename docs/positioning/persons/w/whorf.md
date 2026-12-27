@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Benjamin Lee Whorf (1897–1941)"
 description: "Benjamin Lee Whorf: linguistic relativity, Hopi and English, hidden grammatical categories, words and behaviour, and Hopi time."
-summary: 'Benjamin Lee Whorf was the American fire-insurance engineer and linguist who held that people divide up nature largely as their language does. This is *linguistic relativity*. What counts most, for him, is grammar, what a language makes its speakers express: he compared English with Hopi, a language of Arizona, on things, events and time. Critics answer that he was wrong about Hopi time and that the effects on thought are not shown.'
+summary: "Benjamin Lee Whorf was an American fire-insurance engineer and linguist who held that people divide up nature largely as their language does."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Whorf

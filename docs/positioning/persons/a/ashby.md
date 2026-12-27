@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "W. Ross Ashby (1903–1972)"
 description: "W. Ross Ashby, psychiatrist and cyberneticist: ultrastability and the homeostat, the law of requisite variety and the good regulator theorem."
-summary: 'W. Ross Ashby was the psychiatrist and cyberneticist who asked how a mechanism can adapt. An animal changes at random when something vital goes wrong, he argued, and keeps what works (*ultrastability*). His machine, the *homeostat*, did the same. In *cybernetics*, the science of control in animals and machines, he stated the *law of requisite variety*: to hold something steady one needs at least as many different answers as there are disturbances that each need their own. With Roger Conant he argued that the simplest of the best regulators is a model of what it regulates.'
+summary: "W. Ross Ashby was a psychiatrist and cyberneticist who asked how a mechanism can adapt and keep itself steady in a changing world."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Ashby

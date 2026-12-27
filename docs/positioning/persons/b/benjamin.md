@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Walter Benjamin (1892–1940)"
 description: "Walter Benjamin: aura and mechanical reproduction, pure language and translation, constellations and allegory, the angel of history, and violence."
-summary: 'Walter Benjamin was the German critic and philosopher who asked what photography and film do to art. A work of art loses its *aura*, he argued, when it can be copied at will. A translation, he held, lets the original live on, and points to a *pure language* in which all languages complete one another. Against the belief in progress he set the *angel of history*, who sees a single catastrophe where we see a chain of events. From 1927 until his death he collected notes on the arcades of Paris, for a book he never finished.'
+summary: "Walter Benjamin was a German critic and philosopher who wrote on art in the age of photography and film, on translation, and against the belief in progress."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Benjamin

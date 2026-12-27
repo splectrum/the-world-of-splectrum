@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Ferdinand de Saussure (1857–1913)"
 description: "Ferdinand de Saussure, Swiss linguist of the Course in General Linguistics: the arbitrary sign, value and difference, langue and parole, semiology."
-summary: "Ferdinand de Saussure was the Swiss linguist who made language as a system the object of linguistics, in a field then mostly concerned with its history. In the *Course in General Linguistics* (1916) a sign joins a sound and a concept, the bond between the two is arbitrary, and a sign has its value only through its differences from the other signs. To study the system he separated *langue*, the shared language, from *parole*, the act of speaking, and synchrony from diachrony. He also proposed a general science of signs, semiology, and structuralism grew from his work."
+summary: "Ferdinand de Saussure was a Swiss linguist who made language as a system the object of linguistics, in which each sign has its value only through its differences from the others."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Saussure

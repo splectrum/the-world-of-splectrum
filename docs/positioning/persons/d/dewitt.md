@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Bryce DeWitt (1923–2004)"
 description: "Bryce DeWitt: many worlds in quantum mechanics, the Wheeler-DeWitt equation and its missing time, and the quantum theory of gravity."
-summary: 'Bryce DeWitt was the American physicist who named Hugh Everett''s reading of quantum mechanics *many worlds* and made it known. On this reading every outcome happens, each in its own world. He spent his career on the quantum theory of gravity. The *Wheeler-DeWitt equation*, which describes the shape of space as a whole, contains no time. He himself preferred another approach. Against many worlds a critic objects that the mathematics alone cannot say what there is.'
+summary: "Bryce DeWitt was an American physicist who worked on the quantum theory of gravity, and made the many-worlds reading of quantum mechanics known."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > DeWitt

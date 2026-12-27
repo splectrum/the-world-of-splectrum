@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Susanne K. Langer (1895–1985)"
 description: "Susanne Langer: signs and symbols, presentational symbolism, art as the form of feeling, music, virtual space and time, and mind."
-summary: 'Susanne Langer was the American philosopher who held that making *symbols* is a basic human need. Words say things one after another, while pictures, rites and works of art are taken in whole: she called these *presentational symbols*. Art, she held, creates forms that share the shape of *feeling*; music rises and falls as feeling does, but has no fixed meaning. Critics answer that likeness of shape is not yet meaning.'
+summary: "Susanne Langer was an American philosopher who held that making symbols is a basic human need, and that art gives form to feeling."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Langer

@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Leslie White (1900–1975)"
 description: "Leslie White, American anthropologist: the energy law of cultural evolution, the symbol, culturology and culture in three layers."
-summary: 'Leslie White was the American anthropologist who argued that culture evolves, and that the pace is set by energy: culture advances as more energy is harnessed per person, or used more efficiently. He saw culture in three layers, technology at the bottom. What sets humans apart, he held, is the *symbol*, and culture is to be explained by its own laws, in a study he called *culturology*. Critics said that his law passes over how cultures differ.'
+summary: "Leslie White was an American anthropologist who argued that culture evolves, and advances as people harness more energy."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > White (L.)

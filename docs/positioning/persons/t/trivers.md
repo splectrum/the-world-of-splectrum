@@ -2,7 +2,7 @@
 layout: default
 title: "Robert Trivers (1943–2026)"
 description: "Robert Trivers: reciprocal altruism, parental investment, parent–offspring conflict, sex ratios, self-deception and genes in conflict."
-summary: 'Robert Trivers was the American evolutionary biologist who explained how helping those who are not kin can pay, if the help is later returned (*reciprocal altruism*). The sex that spends more on the young, he argued, is the choosier one (*parental investment*), and parents and their young have interests that differ (*parent–offspring conflict*). He studied the sex ratios of ants, proposed that we deceive ourselves the better to deceive others, and wrote with Austin Burt on genes in conflict.'
+summary: "Robert Trivers was an American evolutionary biologist who explained how helping can pay among those who are not kin, and why there is conflict even within a family."
 lastmod: 2026-12-24
 ---
 

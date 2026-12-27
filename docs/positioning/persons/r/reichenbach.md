@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Hans Reichenbach (1891–1953)"
 description: "Hans Reichenbach: discovery and justification, probability, induction, simultaneity as convention, the direction of time and the common cause."
-summary: 'Hans Reichenbach was the German philosopher of science who led the *Berlin Group* of logical empiricists. How one comes upon an idea, he held, is one question and how well it is supported another. A probability is for him the share that a long series of cases tends to. Whether two distant events happen at once is, he held, partly laid down by us. He offered an explanation of why we have traces of the past and not of the future, and held that an unlikely coincidence points to a *common cause*.'
+summary: "Hans Reichenbach was a German philosopher of science who asked what physics teaches about space, time, cause and probability."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Reichenbach

@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Albert-László Barabási (1967–)"
 description: "Albert-László Barabási, physicist: scale-free networks, preferential attachment, hubs, robustness and vulnerability, and network medicine."
-summary: 'Albert-László Barabási is the physicist who, with Réka Albert, proposed an explanation of why a few points in many networks have so many links. Such networks grow, they argued, and whoever comes new joins those who are well connected already (*preferential attachment*). So a few *hubs* arise, and most points have few links. They called such networks *scale-free*. A network with hubs, they showed, bears accidents well and attacks badly. He carried the idea over to diseases (*network medicine*) and wrote a textbook of *network science*. How common scale-free networks really are is disputed.'
+summary: "Albert-László Barabási is a physicist who studies networks, and why in many of them a few points have so many of the links."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Barabási

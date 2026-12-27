@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Charles Lyell (1797–1875)"
 description: "Charles Lyell, geologist: uniformitarianism, the steady state, the incomplete fossil record, the epochs of the Tertiary, and species before Darwin."
-summary: 'Charles Lyell was the Scottish geologist who argued that the earth''s past is to be explained by the causes that are still at work. Rivers, rain, volcanoes and earthquakes were enough for him, given immense time, and no unknown catastrophes were needed. This is *uniformitarianism*, and his *Principles of Geology* made it widely known. He also explained why the fossil record must be full of gaps, and divided the *Tertiary* period into epochs by its fossil shells. Darwin learned from him to think in long times and small changes, though Lyell himself came to accept evolution only late.'
+summary: "Charles Lyell was a Scottish geologist who argued that the Earth's past is to be explained by the causes that are still at work, given immense time."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Lyell

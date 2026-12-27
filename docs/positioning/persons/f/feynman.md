@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Richard Feynman (1918–1988)"
 description: "Richard Feynman, American physicist: Feynman diagrams, path integrals, quantum electrodynamics, partons and quantum computing."
-summary: 'Richard Feynman was the American physicist who shared the 1965 Nobel Prize for *quantum electrodynamics*, the theory of light and electrons. His *Feynman diagrams* are small drawings that keep track of a calculation. In his *sum over paths*, or *path integral*, every way a particle could go counts. He also worked on the weak force and *partons*, and proposed that quantum computers could imitate nature.'
+summary: "Richard Feynman was an American physicist who worked out the theory of light and electrons, and gave physicists the small drawings with which they keep track of such calculations."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Feynman

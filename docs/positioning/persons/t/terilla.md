@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "John Terilla"
 description: "John Terilla, mathematician: homotopy probability theory, matrix product states, the enriched category of texts, formal concepts and tokenisation."
-summary: 'John Terilla is an American mathematician who uses tools from algebra, topology and physics on *probability* and on *language*. Words far apart in a text still depend on each other, which simple statistical models miss, and he and others borrowed a model from the physics of many particles as a first step towards capturing it. With co-authors he has used *category theory* to argue that what a text means is shown by the ways it can continue, and that the mathematics of words and contexts supports a return to *structuralism*.'
+summary: "John Terilla is an American mathematician who uses tools from algebra, topology and physics to study probability and language."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Terilla

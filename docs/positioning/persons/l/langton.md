@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Christopher Langton (c. 1948–)"
 description: "Christopher Langton, computer scientist: artificial life, life as organisation, self-reproducing loops, the λ parameter and the edge of chaos."
-summary: 'Christopher Langton is the American computer scientist who gave *artificial life* its name and its programme: to study life by making systems that behave like it, "life as it could be" beside life as we know it. Life is here a matter of organisation, not of material. His *loops* are small patterns in a computer that copy themselves. In *cellular automata*, simple worlds of cells that follow one rule, he looked for the conditions under which something can begin to compute. He supposed that they lie between order and disorder, at the *edge of chaos*, and called this a conjecture.'
+summary: "Christopher Langton is an American computer scientist who gave artificial life its name and its programme: to study life by making systems that behave like it."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Langton

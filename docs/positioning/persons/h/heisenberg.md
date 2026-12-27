@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Werner Heisenberg (1901–1976)"
 description: "Werner Heisenberg, physicist: matrix mechanics, the uncertainty principle and what it limits, possibility and reality, and the S-matrix."
-summary: 'Werner Heisenberg was the German physicist whose paper of 1925 began quantum mechanics as it is known today. In *matrix mechanics* he let go of the paths of electrons, which nobody can observe, and kept to quantities that can be measured. His *uncertainty principle* says that position and momentum cannot both be known exactly: the more exact the one, the less exact the other. The state of an atom he later understood as a set of possibilities, of which one becomes real at a measurement. The *Copenhagen interpretation*, as it is now commonly told, owes much to him.'
+summary: "Werner Heisenberg was a German physicist who began quantum mechanics as it is known today, and showed that the position and the momentum of a particle cannot both be known exactly."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Heisenberg

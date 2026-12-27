@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Thomas Schelling (1921–2016)"
 description: "Thomas Schelling, economist: the focal point, credible commitment, deterrence, the segregation model, tipping, and micromotives."
-summary: 'Thomas Schelling was the American economist who studied decisions in which each must guess what the others will do. People who cannot speak to each other, he showed, often still find the same solution, because it stands out for all of them (a *focal point*). One can also gain in a conflict, he argued, by visibly giving up the freedom to give way (*credible commitment*). His work shaped thinking about nuclear *deterrence*. His *segregation model* shows that a street can become divided without anybody wanting it. What individuals intend, he concluded, does not tell one what results.'
+summary: "Thomas Schelling was an American economist who studied decisions in which each must guess what the others will do, from bargaining to nuclear deterrence."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Schelling

@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Søren Kierkegaard (1813–1855)"
 description: "Søren Kierkegaard, philosopher: the individual against the system, the stages of existence, the leap, subjectivity as truth, and despair."
-summary: 'Søren Kierkegaard was the Danish philosopher and religious writer who set the single human being against the philosophical system. A system looks at existence from outside, as finished, he argued, but whoever exists is unfinished and must choose how to live. He told of an *aesthetic*, an *ethical* and a *religious* way of living. No proof leads to faith, he held, only a *leap*. How to live cannot be handed over as a result, which is one reason why he wrote under *pseudonyms*. He described *anxiety* before one''s possibilities, and *despair* as the failure to be oneself. He influenced *existentialism*.'
+summary: "Søren Kierkegaard was a Danish philosopher and religious writer who set the single human being, who must choose how to live, against the philosophical system."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Kierkegaard

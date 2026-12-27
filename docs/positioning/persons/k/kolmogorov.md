@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Andrey Kolmogorov (1903–1987)"
 description: "Andrey Kolmogorov: the axioms of probability, the logic of problems, turbulence, KAM theory, entropy, complexity and randomness."
-summary: 'Andrey Kolmogorov was the Russian mathematician who gave probability its *axioms*, the few rules from which the rest is derived. He measured the complexity of a text by the length of the shortest program that prints it (*Kolmogorov complexity*), and called a series of signs random if nothing shorter describes it. He also worked on turbulence in fluids, on whether planetary motion survives small disturbances (*KAM theory*), on the logic of problems and on predicting series that vary by chance.'
+summary: "Andrey Kolmogorov was a Russian mathematician who gave probability its axioms, and measured how complex a thing is by the shortest program that produces it."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Kolmogorov

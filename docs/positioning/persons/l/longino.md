@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Helen Longino (1944–)"
 description: "Helen Longino, American philosopher of science: background assumptions, values in science, objectivity through criticism."
-summary: 'Helen Longino is the American philosopher of science known for *contextual empiricism*: data count as evidence only in the light of background assumptions, she argues, and values can enter with them. Science can still be objective, on her account, because others can criticise what one person does not see; objectivity thus belongs to a community and comes in degrees. She holds that knowing is itself social, and that for some things several accounts will stay, which need not fit together.'
+summary: "Helen Longino is an American philosopher of science who holds that science can be objective because those who take part in it criticise one another."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Longino

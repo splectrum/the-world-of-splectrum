@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Robert Axelrod (1943–)"
 description: "Robert Axelrod, political scientist: the evolution of cooperation, tit for tat, the shadow of the future, metanorms and agent-based models."
-summary: 'Robert Axelrod is the American political scientist who asked how cooperation can arise among people who think of themselves and whom nobody forces. He let computer programs play the *iterated prisoner''s dilemma* against each other, in which cheating always pays if one plays only once. The winner was *tit for tat*, which begins by cooperating and then does what the other did last. Cooperation, he concluded, needs neither trust nor central authority. What it needs above all is that the same two will probably meet again. With similar computer models he studied norms and the spread of culture.'
+summary: "Robert Axelrod is an American political scientist who asks how cooperation can arise among people who think of themselves and whom nobody forces."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Axelrod

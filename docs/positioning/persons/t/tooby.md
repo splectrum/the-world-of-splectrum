@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "John Tooby (1952–2023)"
 description: "John Tooby and evolutionary psychology: many special abilities, a stone age mind, what culture is, emotions, and groups and race."
-summary: 'John Tooby was the American anthropologist who with Leda Cosmides was among the founders of *evolutionary psychology*. They held that the mind is made of many special abilities, each shaped by a problem our ancestors met again and again, and not of one all-purpose power to learn. Culture, for them, is built by and through these abilities. Critics answer that evolution did not stop with the stone age.'
+summary: "John Tooby was an American anthropologist, among the founders of evolutionary psychology, for whom the mind is made of many special abilities shaped by the problems of our ancestors."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Tooby

@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Empedocles (c. 494–c. 434 BCE)"
 description: "Empedocles: four roots of all things, Love and Strife, why nothing is born or dies, living things from parts, and like known by like."
-summary: 'Empedocles was the Greek poet and philosopher of Sicily who held that everything is made of four *roots*, earth, water, air and fire. For him nothing is born and nothing dies: things mix and come apart, drawn together by *Love* and driven apart by *Strife* in an endless cycle. In his account limbs once joined at random, and by Aristotle''s report what happened to fit survived. Aristotle objected that he gave no cause why Love and Strife take turns.'
+summary: "Empedocles was a Greek poet and philosopher of Sicily for whom everything is a mixture of earth, water, air and fire, joined by Love and parted by Strife."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Empedocles

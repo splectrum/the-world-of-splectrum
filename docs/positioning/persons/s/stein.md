@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Edith Stein (1891–1942)"
 description: "Edith Stein on empathy: how we experience what others feel, a we that keeps the I, community and the state, and her later thought."
-summary: 'Edith Stein was the German phenomenologist who held that in *empathy* we experience what goes on in another person, without inferring it and without taking it for our own. We see another''s distress in the face, she argued, and do not work it out. People who share a joy form a *we* in which each remains an I, and only through others, she held, do we learn that the world is more than it looks to us. A student of Husserl, she became a Carmelite nun and was murdered at Auschwitz.'
+summary: "Edith Stein was a German phenomenologist who asked how we experience what goes on in another person, and what makes many people a we."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Stein

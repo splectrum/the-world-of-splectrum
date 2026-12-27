@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "James Clark (1964–)"
 description: "James Clark, British software developer: XML, XSLT and XPath, the RELAX NG schema language, and free tools such as groff and expat."
-summary: 'James Clark is a British programmer who helped make the common languages of marked-up text. He was technical lead of the group that made XML, edited XSLT and, with Steven DeRose, XPath, was one of the designers of the schema language RELAX NG, and wrote widely used free software. He argued that such languages must be kept simple.'
+summary: "James Clark is a British programmer who helped make XML and other common languages of marked-up text."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Clark

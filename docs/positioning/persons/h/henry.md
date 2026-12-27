@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Michel Henry (1922–2002)"
 description: "Michel Henry, French phenomenologist: life that feels itself without distance, the subjective body, barbarism, Marx and Christianity."
-summary: 'Michel Henry was a French philosopher and novelist who held that phenomenology had overlooked one of two ways in which things appear. What we see, he argued, appears at a distance; a pain does not, since nothing separates it from the one who feels it. This self-feeling he called *life*, and he held it to be the ground of all seeing. From it he read the body, Marx, art and Christianity, and criticised a culture that counts only what can be measured.'
+summary: "Michel Henry was a French philosopher and novelist for whom life is what feels itself, before anything is seen or known at a distance."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Henry

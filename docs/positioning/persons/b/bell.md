@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "John Bell (1928–1990)"
 description: "John Bell, physicist: Bell's theorem, the Bell inequalities, local causality, entanglement, hidden variables and the measurement problem."
-summary: 'John Bell was the Northern Irish physicist who made it possible to test in the laboratory whether distant things are really independent of each other. *Bell''s theorem* of 1964 shows that no theory in which each thing is influenced only by what is near it can give all the predictions of quantum mechanics. Experiments have since agreed with quantum mechanics. Bell also objected that the theory rests on *measurement* and never says what counts as one.'
+summary: "John Bell was a Northern Irish physicist who made it possible to test in the laboratory whether distant things are really independent of each other."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Bell
