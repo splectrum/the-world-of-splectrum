@@ -8,7 +8,8 @@ These reviews look at a whole part of the site: what it holds, what the rest of 
 
 | Part of the site | Template | State |
 |---|---|---|
-| Persons and subjects (the neutral layer) | `persons-and-subjects.md` | pilot, 2026-12-27: being tested on the evolution strand |
+| Persons and subjects: what the site needs from the layer | `persons-and-subjects.md` | pilot, 2026-12-27: tested on the evolution strand, tuned |
+| Persons and subjects: quality of each page, scored per aspect | `persons-and-subjects-quality.md` | pilot, 2026-12-27: calibration |
 | Seed and reality (SPLectrum's own voice) | — | planned |
 | Rings: seed ring, close affinity, wider landscape | — | planned |
 | Top row and Real Life (home, About, HAICC, P2P, the 101) | — | planned |

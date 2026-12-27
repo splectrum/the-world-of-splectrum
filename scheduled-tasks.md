@@ -13,6 +13,8 @@ Plan work and research tracking. Drafted posts are not tracked here (`process/dr
 
 - **Layer review, persons and subjects** (`process/reviews/persons-and-subjects.md`, pilot) — started 2026-12-27 in `submissions/layer-review-2026-12.md`: exploration on current `main`; the context phase and the evolution pilot read a stale 12-14 copy (template tuned, recheck in the note). Next: rerun the context phase and the evolution strand on current `main`; settle the Darwinism question (does a subject count as needed one hop through a site-linked meta subject?); then the remaining strands, at most about 50k words each.
 
+- **Quality review, persons and subjects** (`process/reviews/persons-and-subjects-quality.md`, pilot) — started 2026-12-27 in `submissions/quality-review-2026-12.md`: calibration slice of 33 pages scored, rubric tuned to v2. Next: the full run, about 15 slices by strand on Jules's go-ahead; simple fixes from the calibration to apply.
+
 - **Reading path** (`docs/real-life/spl/start-here/index.md`, part of the Real Life topic) — check when a new blog series starts or a section changes shape.
 
 ## Plan documentation
@@ -34,6 +36,8 @@ Lives in `plan/`, one folder per topic; discussion captures not yet placed go to
 - [ ] **AI** — `plan/ai/`: the AI doorway. Page rework with it, as part of "training is sharing" (Jules, 2026-12-23): the sharing-knowledge unit on the seed ring (`/positioning/seed/sharing-knowledge/`: the landing, *Human Ways of Sharing*, *Tools Shared, Use Private*); see the AI plan, §7.
 
 ### Not yet scheduled
+
+- [ ] **Sourcing, authority and currency of the reference pages** — `submissions/approach-benchmark-2026-12.md` (2026-12-27): how the person and subject pages compare with Wikipedia and the SEP. Stronger on getting ideas across, neutrality and linking; less depth by design; visible sourcing and authority are the gap. Jules: the right path, on a project that needs at least five years to mature. To discuss when the work reaches it: how much citing the pages carry, how the site shows who stands behind them, whether upkeep keeps pace; benchmark again as the site matures.
 
 - [ ] **AI on binaries; language games across the stack** — `submissions/ai-binary-modification-research.md` (2026-12-19, with its cold check): AI optimising, decompiling, patching and proving compiled code; Anthropic's Rattle (verification down to x86, the model writes source, contracts and proofs, never the executable) and its binary-level proofs of 22 October 2026; models editing executables directly (Chacón Sartori). Capture `submissions/language-games-across-the-stack.md` (Jules's question: how concepts rewritten down the language stack translate between its language games; erased with structure kept, carried as a contract, recovered from patterns, worked on in the bits from a higher request), research notes `submissions/language-games-across-the-stack-research.md`, `submissions/programming-languages-meaning-research.md` and `submissions/ct-programming-languages-and-ai-research.md`, each cold-checked; simple systems (Z80 and alternatives) for the experiments: `submissions/simple-systems-research.md`, cold-checked (Jules's scope: real but simple machines; no peer-reviewed Z80- or 6502-trained models found). An exploration, filed; no first exercise chosen (Jules, 2026-12-19). For the Language section, the vocabulary strand and the machine-language experiment.
 

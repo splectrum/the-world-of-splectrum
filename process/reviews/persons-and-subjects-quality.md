@@ -1,0 +1,101 @@
+# Review template: quality of person and subject pages
+
+*State: pilot, set up 2026-12-27 (Jules: "a review of subjects and persons only, with a score on all aspects of their quality"). Calibrated on a 33-page slice and tuned (v2). The tuning log is at the end. The general shape of a review template is in `README.md`.*
+
+## Frame
+
+- **What is scored.** Every person page (`docs/positioning/persons/`) and every subject page (`docs/positioning/subjects/`), each on its own terms against the rules for these pages:
+  - `process/page-structure.md` § Person page and § Subject page, the one place where it is written out what the pages hold; it wins where another line differs;
+  - the voice rules in `tone-of-voice/positioning-section.md` and `tone-of-voice/tone-of-voice.md`;
+  - the reference rules in `tone-of-voice/standards.md` § Linking.
+- **Not scored here: whether a page carries what the rest of the site leans on.** That is the layer review (`persons-and-subjects.md`), which reads the site side. The two reviews are kept apart so that each stays one reading.
+- **No source checks.** Accuracy is scored on signals from reading: dates, inferred slots, quotations attached to the wrong claim, contradictions with other layer pages found by grep. A flag goes to a research round.
+- **Models.** Woese (a scientist) and Saussure (a thinker), named in `process/page-structure.md`, are the anchor for a 5.
+
+## The rubric
+
+Eight aspects, each scored 1–5.
+
+| # | Aspect | What a 5 looks like |
+|---|---|---|
+| 1 | **Front matter, opening and form** | `description` says what the page holds, at most 155 characters. `summary` says only who this is (nationality and field) or what the subject is, at most 50 words, with any view ascribed. Title and heading match. **Person:** a short biography (birth, training, posts, death), with no honours beyond one that tells who they were. **Subject:** the introduction names where it comes from, what it is about and who carries it, and works without the summary. **A piece** of a subject has no summary: it works without its landing. **A landing** is in the current form: header and summary per idea, linking its page; no separate Pages or Persons lists. |
+| 2 | **Breadth** | All the main ideas, the headlines, are there, including those SPLectrum does not use, and current. Nothing a reader would expect to find on a page about this person or subject is missing. A predecessor is named where the contribution builds on one (`process/page-structure.md` § Predecessors). On a landing, breadth is whether the set of ideas and pieces covers the subject. |
+| 3 | **Clarity** | Each idea stands under its usual name, not a claim or an image ("**Darwin's tree is a hypothesis.**" is a claim; "**The poisoned arrow**" is an image), and is stated plainly before any example. On a person page the unit is the bold term, defined in its first sentence; on a subject page it is the header. Technical terms are explained. Pronouns refer clearly. No note style, no loose last sentence, no clever phrasing that hides the point. |
+| 4 | **Proportion** | Little detail: no CV minutiae, award lists, timelines or edition apparatus, and no anecdote on a subject page. A dispute appears only where it serves the ideas, with both sides named and their arguments; "is disputed" with no side named counts here, once. Few quotations, judged by reading. Length fits the weight: the models run 900–1,200 words, and a person page past about 2,300 words needs its reason. |
+| 5 | **Neutral voice** | The outside voice throughout. No SPLectrum vocabulary. A disputed claim is ascribed in every sentence that states it; settled science may be stated plainly. No verdicts, grading, assessments of importance or priority claims in the page's own voice. No self-narration ("This page gathers"), and no absence stated on nobody's authority ("he left no answer"). A closer appears only in its safe modes. An unascribed view in the summary is scored under 1, not here. |
+| 6 | **Say it once and scope** | An idea is told on one page, and once within a page: the subject tells it, and the person page gives the headline, a short summary and a pointer. Shared work has one carrier and one pointer. A person page telling an idea in full is no fault where no subject tells it beyond a summary. Within a subject each idea has one page. A person page covers the person and their work, not the tradition's afterlife. When two pages tell one thing, the mark goes to the page that should point, and the other is named. |
+| 7 | **References and links** | A References section ties each contribution, and each quotation, to its work. Internal links go where pages exist, and external links only where they don't (no half-states). Link labels name their targets. See also follows its rules: no siblings or neighbours by affinity. The page is listed in its index. No links leave the layer. Anchor and year-letter mismatches and reference order are simple fixes and cost no point. |
+| 8 | **Accuracy signals** | No date or slot filled by inference, no doubtful living status, quotations attached to the claims they were made about, nothing at odds with other layer pages. Without source checks this counts what reading would send to research: 4 means one or two facts to check, 3 an unsourced passage or quotation, 2 several. |
+
+**Anchors, for every aspect:**
+- **5** meets the model standard;
+- **4** one or two slips: a word, a sentence, an index label;
+- **3** a habit that recurs through the page, or one fault a reader notices, that targeted fixes repair;
+- **2** the aspect needs substantial repair;
+- **1** the page fails the aspect.
+
+**Verdict, from the lowest score of aspects 1–7.** Aspect 8 is reported beside the verdict and goes to research; it does not set the verdict.
+- **fine**: all aspects 4 or 5;
+- **targeted fixes**: the lowest is 3;
+- **repair**: any aspect is 2;
+- **rewrite**: any aspect is 1.
+
+Within a verdict, pages are ordered by the number of aspects below 5, then by the mean of 1–7. Scores a point apart are not a firm order.
+
+## Phases
+
+1. **Update to the live `main`** (`git fetch origin main`, fast-forward). Then run the mechanics:
+   - `python3 -I process/reviews/linkmap.py <scratch>` for the reference checks and the slug table;
+   - `plan/housekeeping/tools/check.py` for summary length, description length, references missing or unused, and repeated sentences on person pages.
+2. **Calibration slice** (one Fable reader, about 35–45k words). The two models, plus pages across the range: persons and subjects, reworked and not, landings and pieces. Compare the scores with earlier readings where they exist, without showing those readings to the reader. Tune the anchors if needed.
+3. **Slices** (one Fable reader each, at most about 45k words; about 16 for the whole layer). Group pages by strand so that say it once and the link network can be judged within a slice. Persons go with their subjects. Every slice gets the two models as anchors.
+4. **Synthesis** (main conversation). Gather the slices into one note in `submissions/`. The note gives:
+   - aspect averages across the layer, and per strand;
+   - the verdict distribution;
+   - the pages by verdict, worst first;
+   - the patterns per aspect.
+
+   Where the findings go:
+   - repairs go into `plan/housekeeping/pages-to-rework.md`;
+   - simple fixes are applied, saying what was done;
+   - accuracy flags go to a research round.
+
+## The slice brief
+
+> You score person and subject pages of the SPLectrum site on the quality of each page on its own terms. Read-only. Return a briefing inline. Repo root: the working copy of the-world-of-splectrum.
+>
+> **Read first, whole:** `process/page-structure.md` (§ Person page, Conventions, § Subject page: the rules; they win where another line differs), `tone-of-voice/positioning-section.md` (voice, headlines not details, closers, See also, never fill a slot by inference), `tone-of-voice/tone-of-voice.md` § Four guiding moves and Craft habits, `tone-of-voice/standards.md` § Linking. Then read the two models, `docs/positioning/persons/w/woese.md` and `docs/positioning/persons/s/saussure.md`: they are the 5.
+>
+> **The rubric.** [The rubric table, the anchors and the verdict rule above, verbatim.]
+>
+> **Your pages.** [The list of files; the mechanics output for them (check.py, refchecks, slugs.md) by path.]
+>
+> **What to do.** Read each page in full and score the eight aspects. Grep the layer where an aspect needs it: say it once, half-states, contradictions, index entry. Judge by the rules, not by what the pages have in common. A clean page is a valid result; do not mark down to spread the scores. Do not check facts against sources: flag them.
+>
+> **Output: a briefing.** Plain and concrete, for Jules to read in a few minutes.
+> 1. **The slice in one paragraph:** its overall quality, and the one thing to know.
+> 2. **Aspect averages:** a table (aspect · mean · lowest page), with one line on what drives each.
+> 3. **Scores:** one row per page: page · scores 1–8 · mean · verdict · the main fault in at most 20 words, quoting the page where it helps.
+> 4. **Patterns:** per aspect where there is one, two or three examples with short exact quotes and the file.
+> 5. **Simple fixes:** punctuation, a doubled sentence, a broken label (nothing that touches wording or meaning), with file and exact text.
+> 6. **Accuracy flags:** with file and exact text.
+> 7. **The three things that matter most.**
+> 8. **Notes on the rubric:** where an aspect was hard to score, where two aspects overlapped, and what to change.
+
+## Tuning log
+
+- **2026-12-27, calibration** (33 pages, one Fable reader, blind to the 12-25 screening).
+  - The scale holds at the top: Saussure 5.00, Woese 4.88. It separates at the bottom, where it agrees with the 12-25 screening on the subjects both read: *Critiques of progress* is the worst in both; *The mechanism*, *The word*, Git and Kafka need targeted fixes; the Darwinism landing and psychoanalysis are fine.
+  - The middle is flat: 26 of 33 fine. That is why ordering within a verdict now goes by the number of aspects below 5.
+  - Clarity was the most useful aspect.
+  - Changes:
+    - landing form moved from aspects 6 and 7 into aspect 1, with separate person and subject openings and a piece tested without its landing;
+    - claim and image labels named under clarity;
+    - a quantity line in the anchors;
+    - "is disputed" with no side counted once, under proportion;
+    - a length band;
+    - settled science may be stated plainly;
+    - anchor and letter mismatches made simple fixes;
+    - accuracy anchors written as research load, and kept out of the verdict;
+    - one honour in a life paragraph allowed (Woese has two).
+- **2026-12-27, set up.** The scoring was kept to the page's own quality; site reliance is the layer review's job. The inbound passages for a 33-page slice ran to 54k words, more than the pages. The 12-25 screening's single "rework required" score is the earlier reading the calibration compares against.
