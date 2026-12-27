@@ -36,7 +36,9 @@ summary: "Peter Godfrey-Smith is an Australian philosopher of biology who studie
 
 **The environmental complexity thesis** says that the function of cognition is to enable a living thing to deal with a complex environment ([1996](#godfrey-smith-1996)).
 
-**The octopus.** Octopuses and their relatives came to have minds separately from us, he argues. Theirs is also built differently: most of an octopus's nerve cells are in its arms ([*Other Minds*](#godfrey-smith-2016), 2016).
+**Cognition in all living things.** All known living things sense what happens and respond in a way that helps to keep them alive, he holds, and this is cognitive or *proto-cognitive*, with no sharp line around it ([2016b](#godfrey-smith-2016b)).
+
+**The octopus.** Octopuses and their relatives came to have minds separately from us, he argues. Theirs is also built differently: most of an octopus's nerve cells are in its arms ([*Other Minds*](#godfrey-smith-2016), 2016a).
 
 **Experience came gradually.** If felt experience is a matter of physical processes, it arose by degrees, he thinks, together with sensing and acting ([2020b](#godfrey-smith-2020b); [*Metazoa*](#godfrey-smith-2020), 2020).
 
@@ -68,7 +70,8 @@ summary: "Peter Godfrey-Smith is an Australian philosopher of biology who studie
 - <span id="godfrey-smith-2007"></span>**Godfrey-Smith, Peter** (2007). [Conditions for evolution by natural selection](https://doi.org/10.5840/jphil2007104103). *The Journal of Philosophy* 104(10): 489–516.
 - <span id="godfrey-smith-2009"></span>**Godfrey-Smith, Peter** (2009). [*Darwinian Populations and Natural Selection*](https://doi.org/10.1093/acprof:osobl/9780199552047.001.0001). Oxford: Oxford University Press.
 - <span id="godfrey-smith-2014"></span>**Godfrey-Smith, Peter** (2014). [Sender–receiver systems within and between organisms](https://doi.org/10.1086/677686). *Philosophy of Science* 81(5): 866–878.
-- <span id="godfrey-smith-2016"></span>**Godfrey-Smith, Peter** (2016). *Other Minds: The Octopus, the Sea, and the Deep Origins of Consciousness*. New York: Farrar, Straus and Giroux.
+- <span id="godfrey-smith-2016"></span>**Godfrey-Smith, Peter** (2016a). *Other Minds: The Octopus, the Sea, and the Deep Origins of Consciousness*. New York: Farrar, Straus and Giroux.
+- <span id="godfrey-smith-2016b"></span>**Godfrey-Smith, Peter** (2016b). [Mind, matter, and metabolism](https://doi.org/10.5840/jphil20161131034). *The Journal of Philosophy* 113(10): 481–506. [Preprint](https://petergodfreysmith.com/metazoan.net/Mind_Matter_Metabolism_PGS_2015_preprint.htm).
 - <span id="godfrey-smith-2020"></span>**Godfrey-Smith, Peter** (2020a). *Metazoa: Animal Life and the Birth of the Mind*. New York: Farrar, Straus and Giroux.
 - <span id="godfrey-smith-2020b"></span>**Godfrey-Smith, Peter** (2020b). [Gradualism and the evolution of experience](https://doi.org/10.5840/philtopics202048110). *Philosophical Topics* 48(1): 201–220 ([preprint](https://petergodfreysmith.com/wp-content/uploads/2021/09/Gradualism-Exp-for-Topics-PGS-2021-N3.pdf)).
 - <span id="pigliucci-2009"></span>**[Pigliucci, Massimo](https://en.wikipedia.org/wiki/Massimo_Pigliucci)** (2009). [Review of *Darwinian Populations and Natural Selection*](https://ndpr.nd.edu/reviews/darwinian-populations-and-natural-selection/). *Notre Dame Philosophical Reviews*, 15 August 2009.

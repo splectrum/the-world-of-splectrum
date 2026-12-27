@@ -70,4 +70,4 @@ summary: "James Lovelock was a British scientist who proposed that living things
 
 ---
 
-See also: [Life: definitions](/positioning/subjects/l/life/definitions/)
+See also: [Life and alive](/positioning/subjects/l/life/life-and-alive/)

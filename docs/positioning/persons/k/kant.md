@@ -120,4 +120,4 @@ summary: "Immanuel Kant was a German philosopher who asked what makes knowledge 
 
 ---
 
-See also: [The critical branch](/positioning/subjects/m/metaphysics/the-critical-branch/) · [Cognition in core philosophy](/positioning/subjects/c/cognition/philosophy/core/) · [Definitions of life](/positioning/subjects/l/life/definitions/)
+See also: [The critical branch](/positioning/subjects/m/metaphysics/the-critical-branch/) · [Cognition in core philosophy](/positioning/subjects/c/cognition/philosophy/core/) · [Life and cognition](/positioning/subjects/l/life/life-and-cognition/)

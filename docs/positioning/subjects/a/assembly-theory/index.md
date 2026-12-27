@@ -23,4 +23,4 @@ It is under active dispute. [Hector Zenil](/positioning/persons/z/zenil/) and co
 - [Is it new?](/positioning/subjects/a/assembly-theory/is-it-new/) — whether the index is a form of compression: the objection of Zenil and colleagues, and the replies; what *selection* means in the theory, and what other scientists see in it.
 - [Kolmogorov](/positioning/persons/k/kolmogorov/) — the measure of complexity on which the dispute over compression turns.
 - [Mineral evolution](/positioning/subjects/m/mineral-evolution/) — Hazen's account of how the kinds of minerals multiplied.
-- [Definitions of life](/positioning/subjects/l/life/definitions/) — where Walker's distinction between *life* and *alive* stands among others.
+- [Life and alive](/positioning/subjects/l/life/life-and-alive/) — Walker's distinction between *life* and *alive*, and how life changes the world it lives in.

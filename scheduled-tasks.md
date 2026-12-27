@@ -4,7 +4,7 @@ Plan work and research tracking. Drafted posts are not tracked here (`process/dr
 
 ## Recurring reviews
 
-- **Ongoing housekeeping** — `plan/housekeeping/what-is-left.md` (2026-12-25): what is left after the rework of the person and subject pages, in small batches: the pages still to rework, small slips, the sections not yet reviewed for tone of voice, and how a batch goes. Beside it `points-for-jules.md`: wording on the seed, rings, glossary and posts that the pages below no longer support, and the choices that are Jules's, one point at a time.
+- **Ongoing housekeeping** — `plan/housekeeping/what-is-left.md` (2026-12-25): what is left after the rework of the person and subject pages, in small batches: the pages still to rework, small slips, the sections not yet reviewed for tone of voice, and how a batch goes. Beside it `points-for-jules.md`: wording on the seed, rings and glossary that the pages below no longer support, and the choices that are Jules's, one point at a time.
 
 - **Person housekeeping** (`process/person-housekeeping.md`) — the recurring upkeep; persons come along with their subject, the most relied on get a round of their own (Jules, 2026-12-16). Open checks of quotations and sources: `plan/person-housekeeping/queue.md`; how the work runs in the background: `plan/person-housekeeping/background-plan.md`.
   - **Subject housekeeping** — `process/subject-housekeeping.md` (2026-12-16). Next: evolution with Darwinism, in slices by story. Open from the Whitehead pilot: the core-values ring credits him with "the privacy of each occasion's subjective aim", which nothing below backs; back *subjective aim* on Philosophy of organism from a checked source when that subject comes up.

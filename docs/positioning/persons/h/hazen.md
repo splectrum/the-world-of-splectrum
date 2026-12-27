@@ -42,6 +42,8 @@ summary: "Robert Hazen is an American mineralogist who tells how the minerals of
 
 **Minerals and the origin of life.** The molecules of life mostly occur in only one of two mirror-image forms, like a left and a right hand. Some faces of calcite crystals attract the left-handed form of an amino acid more, and others the right-handed one, Hazen and his colleagues found ([2001](#hazen-2001)). Minerals, they suggest, may therefore have helped to give life its one-handed molecules.
 
+**No sharp line.** Life arose, for Hazen, in a series of steps. To name the point at which such a growing system becomes alive is "intrinsically arbitrary", and he would rather give each step a name of its own ([*Genesis*](#hazen-2005), 2005).
+
 ---
 
 ## Criticism
@@ -56,6 +58,7 @@ summary: "Robert Hazen is an American mineralogist who tells how the minerals of
 
 - <span id="hatert-2021"></span>**Hatert, Frédéric**, Stuart J. Mills, Frank C. Hawthorne and Mike S. Rumsey (2021). [A comment on "An evolutionary system of mineralogy"](https://doi.org/10.2138/am-2021-7590). *American Mineralogist* 106(1): 150–153.
 - <span id="hazen-2001"></span>**Hazen, Robert M.**, Timothy R. Filley and Glenn A. Goodfriend (2001). [Selective adsorption of L- and D-amino acids on calcite: implications for biochemical homochirality](https://doi.org/10.1073/pnas.101085998). *Proceedings of the National Academy of Sciences* 98(10): 5487–5490.
+- <span id="hazen-2005"></span>**Hazen, Robert M.** (2005). *Genesis: The Scientific Quest for Life's Origin*. Washington, DC: Joseph Henry Press.
 - <span id="hazen-2007"></span>**Hazen, Robert M.**, Patrick L. Griffin, James M. Carothers and [Jack W. Szostak](https://en.wikipedia.org/wiki/Jack_W._Szostak) (2007). [Functional information and the emergence of biocomplexity](https://doi.org/10.1073/pnas.0701744104). *Proceedings of the National Academy of Sciences* 104(suppl. 1): 8574–8581.
 - <span id="hazen-2008"></span>**Hazen, Robert M.**, Dominic Papineau, Wouter Bleeker, Robert T. Downs, John M. Ferry, Timothy J. McCoy, Dimitri A. Sverjensky and Hexiong Yang (2008). [Mineral evolution](https://doi.org/10.2138/am.2008.2955). *American Mineralogist* 93(11–12): 1693–1720.
 - <span id="hazen-2010"></span>**Hazen, Robert M.** and [Niles Eldredge](/positioning/persons/e/eldredge/) (2010a). [Themes and variations in complex systems](https://doi.org/10.2113/gselements.6.1.43). *Elements* 6(1): 43–46.

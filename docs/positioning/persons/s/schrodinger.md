@@ -38,7 +38,7 @@ summary: "Erwin Schrödinger was an Austrian physicist who gave quantum mechanic
 
 **The aperiodic crystal.** Schrödinger supposed that the hereditary material is a large molecule whose parts do not simply repeat. A common crystal is like wallpaper, with the same pattern again and again; this one is like a tapestry by Raphael. In the order of its parts lies, for him, a *code-script*, which holds the plan of the living being. After finding the structure of DNA with James Watson, Crick wrote to Schrödinger that the book had influenced them both ([Rob Phillips](#phillips-2021)).
 
-**Negative entropy** is Schrödinger's name for the order that a living being draws from its surroundings. Things left to themselves fall into disorder, and *entropy*, for him, measures this. Matter is alive when it goes on "doing something" for longer than lifeless matter would, he held, and it can do so because it takes up order: "What an organism feeds upon is negative entropy." In a later note he added that among physicists he would have spoken of *free energy*. Other answers are told under [definitions of life](/positioning/subjects/l/life/definitions/).
+**Negative entropy** is Schrödinger's name for the order that a living being draws from its surroundings. Things left to themselves fall into disorder, and *entropy*, for him, measures this. Matter is alive when it goes on "doing something" for longer than lifeless matter would, he held, and it can do so because it takes up order: "What an organism feeds upon is negative entropy." In a later note he added that among physicists he would have spoken of *free energy*. Other accounts that start from energy are told under [life and energy](/positioning/subjects/l/life/life-and-energy/).
 
 ---
 

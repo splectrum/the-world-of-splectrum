@@ -48,7 +48,7 @@ summary: "Mark Bedau is an American philosopher who asks how a whole can be some
 
 **Supple adaptation** is the ability of a population to go on finding new answers to new conditions. It is Bedau's explanation of why the hallmarks go together ([1996](#bedau-1996), [1998](#bedau-1998)). A thermostat reacts to a change, but always in the same way. A living population finds answers that did not exist before. This is for Bedau the primary form of life. A single animal is alive because it belongs to such a population or comes from one, as a mule does. He does not offer this as a definition that every organism must meet, but as the best explanation of the hallmarks.
 
-**How far life reaches.** An economy, a chemical network or a population of clay crystals would deserve to be called alive if it adapted in this way ([1998](#bedau-1998)). Such adapting systems can, he holds, be more or less alive, though a flea is for him no less alive than a cow. The other definitions are told under [definitions of life](/positioning/subjects/l/life/definitions/).
+**How far life reaches.** An economy, a chemical network or a population of clay crystals would deserve to be called alive if it adapted in this way ([1998](#bedau-1998)). Such adapting systems can, he holds, be more or less alive, though a flea is for him no less alive than a cow. Other accounts that start from evolution are told under [life and evolution](/positioning/subjects/l/life/life-and-evolution/).
 
 ---
 

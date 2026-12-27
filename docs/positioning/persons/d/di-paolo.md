@@ -24,7 +24,7 @@ Di Paolo works within [enactivism](/positioning/subjects/e/enactivism/), the vie
 
 **Sense-making** is the way a living being finds meaning in its surroundings, because it can fare well or badly. The idea is [Varela](/positioning/persons/v/varela/)'s. Di Paolo holds that it needs both self-production and adaptivity ([2005](#di-paolo-2005)).
 
-**Agency.** An agent is a being that regulates its dealings with the world for its own sake ([2005](#di-paolo-2005)).
+**Agency.** An agent is a being that regulates its dealings with the world for its own sake ([2005](#di-paolo-2005)). Whatever lives meets this, he holds with Xabier Barandiaran and Marieke Rohde ([2009](#barandiaran-2009)); the three conditions they name are told under [life and cognition](/positioning/subjects/l/life/life-and-cognition/#to-act).
 
 **Precariousness** means that the processes which make up a living thing would stop if they did not keep one another going ([De Jaegher and Di Paolo](#de-jaegher-2007), 2007).
 
@@ -60,6 +60,7 @@ Di Paolo works within [enactivism](/positioning/subjects/e/enactivism/), the vie
 
 ## References
 
+- <span id="barandiaran-2009"></span>**Barandiaran, Xabier E.**, Ezequiel Di Paolo and Marieke Rohde (2009). [Defining agency: individuality, normativity, asymmetry, and spatio-temporality in action](https://doi.org/10.1177/1059712309343819). *Adaptive Behavior* 17(5): 367–386. [Authors' version](https://sindominio.net/xabier/textos/defining_agency/).
 - <span id="clark-1994"></span>**[Clark, Andy](/positioning/persons/c/clark-a/)** and Josefa Toribio (1994). [Doing without representing?](https://doi.org/10.1007/BF01063896) *Synthese* 101(3): 401–431.
 - <span id="de-jaegher-2007"></span>**De Jaegher, Hanne** and Ezequiel Di Paolo (2007). [Participatory sense-making: an enactive approach to social cognition](https://doi.org/10.1007/s11097-007-9076-9). *Phenomenology and the Cognitive Sciences* 6(4): 485–507.
 - <span id="de-jaegher-2010"></span>**De Jaegher, Hanne**, Ezequiel Di Paolo and [Shaun Gallagher](https://en.wikipedia.org/wiki/Shaun_Gallagher) (2010). [Can social interaction constitute social cognition?](https://doi.org/10.1016/j.tics.2010.06.009) *Trends in Cognitive Sciences* 14(10): 441–447.

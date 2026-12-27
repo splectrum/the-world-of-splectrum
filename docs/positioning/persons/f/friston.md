@@ -58,6 +58,8 @@ summary: "Karl Friston is a British neuroscientist who holds that brains, and al
 
 **A statistical border is not a real one.** The Markov blanket is a tool of calculation, object [Jelle Bruineberg and others](#bruineberg-2022) (2022). From the mathematics alone it does not follow that this is where a living thing or a mind ends.
 
+**It takes in too much.** If the principle covers pendulum clocks too, warn [Michael Kirchhoff and Tom Froese](#kirchhoff-2017) (2017), who otherwise build on it, nothing is left to tell life from what is not alive.
+
 **The evidence for predictive coding is mixed**, found [Kevin Walsh and others](#walsh-2020) (2020) when they went through the measurements of the brain.
 
 **False alarms in brain images.** Common programs for brain imaging, SPM among them, found activity where there was none far more often than they should, showed [Anders Eklund and others](#eklund-2016) (2016) for one widely used kind of test.
@@ -81,6 +83,7 @@ summary: "Karl Friston is a British neuroscientist who holds that brains, and al
 - <span id="friston-2012b"></span>**Friston, Karl** and others (2012b). [Dopamine, affordance and active inference](https://doi.org/10.1371/journal.pcbi.1002327). *PLoS Computational Biology* 8(1): e1002327.
 - <span id="friston-2013"></span>**Friston, Karl** (2013). [Life as we know it](https://doi.org/10.1098/rsif.2013.0475). *Journal of the Royal Society Interface* 10(86): 20130475.
 - <span id="friston-2023"></span>**Friston, Karl** and others (2023). [The free energy principle made simpler but not too simple](https://arxiv.org/abs/2201.06387). *Physics Reports* 1024: 1–29.
+- <span id="kirchhoff-2017"></span>**Kirchhoff, Michael D.** and Tom Froese (2017). [Where there is life there is mind: in support of a strong life-mind continuity thesis](https://doi.org/10.3390/e19040169). *Entropy* 19(4): 169.
 - <span id="little-2013"></span>**Little, Daniel Ying-Jeh** and Friedrich Tobias Sommer (2013). [Maximal mutual information, not minimal entropy, for escaping the "Dark Room"](https://doi.org/10.1017/S0140525X12002415). *Behavioral and Brain Sciences* 36(3): 220–221.
 - <span id="rao-1999"></span>**[Rao, Rajesh P. N.](https://en.wikipedia.org/wiki/Rajesh_P._N._Rao)** and Dana H. Ballard (1999). [Predictive coding in the visual cortex: a functional interpretation of some extra-classical receptive-field effects](https://doi.org/10.1038/4580). *Nature Neuroscience* 2(1): 79–87.
 - <span id="schultz-1997"></span>**[Schultz, Wolfram](https://en.wikipedia.org/wiki/Wolfram_Schultz)**, Peter Dayan and P. Read Montague (1997). [A neural substrate of prediction and reward](https://doi.org/10.1126/science.275.5306.1593). *Science* 275(5306): 1593–1599.
@@ -88,4 +91,4 @@ summary: "Karl Friston is a British neuroscientist who holds that brains, and al
 
 ---
 
-See also: [Life: the definitions](/positioning/subjects/l/life/definitions/) · [Cognition and biology](/positioning/subjects/c/cognition/philosophy/biology/)
+See also: [Life and cognition](/positioning/subjects/l/life/life-and-cognition/) · [Cognition and biology](/positioning/subjects/c/cognition/philosophy/biology/)

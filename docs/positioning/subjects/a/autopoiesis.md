@@ -44,7 +44,7 @@ The word *autopoiesis* is made from Greek, *auto* = self, *poiesis* = making: wh
 
 **Closure and the outside world.** The theory has been charged with solipsism on the ground of this closure ([Whitaker](#whitaker-2003)). A system whose operations refer only to itself, it is also objected, cannot take in anything new. Its defenders answer that closure concerns the organisation, and that a perturbation comes from real surroundings. A related objection is told under [constructivism](/positioning/subjects/c/constructivism/).
 
-**Life and cognition.** For [Michel Bitbol and Pier Luigi Luisi](#bitbol-2004) (2004) autopoiesis is necessary for life but not sufficient, and cognition is more than self-production.
+**Life and cognition.** For [Michel Bitbol and Pier Luigi Luisi](#bitbol-2004) (2004) autopoiesis is necessary for life but not sufficient, and cognition is more than self-production. A bubble of fatty molecules can take in a substance and make more of itself from it, and is still not alive. What life needs as well is at least the lowest form of cognition, which for them is metabolism.
 
 **Purpose.** With Andreas Weber, Varela came to hold that a being that has to keep itself going has a purpose of its own, and that things have meaning for it ([2002](#weber-2002)); Maturana did not. [Mario Villalobos and Dave Ward](#villalobos-2015) (2015) side with Maturana: from the closed circle of processes alone no purpose follows.
 

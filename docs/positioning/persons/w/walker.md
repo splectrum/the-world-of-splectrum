@@ -40,7 +40,7 @@ summary: "Sara Imari Walker is an American theoretical physicist and astrobiolog
 
 ## Life and being alive
 
-**Life and alive.** With Michael Lachmann ([2019](#lachmann-2019)) she calls *life* the long process that gathers the information needed to make what could not come about otherwise, and counts what it makes as life too. *Alive* is whatever is carrying out that process now ([2023a](#walker-2023a)). A sofa is not alive, but it belongs to life, since there could be none in a world in which nothing had ever lived. A dead cat too is no longer alive and still belongs to life. Other ways of drawing the line are told under [definitions of life](/positioning/subjects/l/life/definitions/).
+**Life and alive.** With Michael Lachmann ([2019](#lachmann-2019)) she calls *life* the long process that gathers the information needed to make what could not come about otherwise, and counts what it makes as life too. *Alive* is whatever is carrying out that process now ([2023a](#walker-2023a)). A sofa is not alive, but it belongs to life, since there could be none in a world in which nothing had ever lived. A dead cat too is no longer alive and still belongs to life. How living things change the world they live in is told under [life and alive](/positioning/subjects/l/life/life-and-alive/).
 
 **Lineages.** What evolves is a line of descent and not a single being: "We are lineages, not individuals" ([2023a](#walker-2023a)).
 

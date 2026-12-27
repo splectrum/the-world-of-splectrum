@@ -18,7 +18,7 @@ Provenance marks:
 
 To work out how a neutral meta subject (keyword doorway) for **life** should be shaped: the field's material on what life is, including the field's own stretches of "living" beyond the cellular case, gathered and organised so the diversity becomes visible, in the field's voice, with SPLectrum-inspired categorisation. Origin of life is one part of it.
 
-**Where it stands (2026-12-23).** Built 2026-11-07: the landing `/positioning/subjects/l/life/` (the word across its homes, with pointers to existing pages) and its first page, *Definitions of life* (one sense of the word, sorted by what each definition goes by, with those who decline and the questions across the families, "how far the word reaches" among them). The post *Life, Alive or What?* (2026-11-08) is out. Since then: the coverage report (`life-coverage.md`, 2026-12-22) with its improvement plan (below) and the backing check (§ 6.9, 2026-12-23). Next: which homes get pages and which persons are discussed (`homes-of-life-research.md`), then origin of life as its own subsection (§ 6.9a).
+**Where it stands (2026-12-23).** Built 2026-11-07: the landing `/positioning/subjects/l/life/` (the word across its homes, with pointers to existing pages) and its first page, *Definitions of life* (one sense of the word, sorted by what each definition goes by, with those who decline and the questions across the families, "how far the word reaches" among them). The post *Life, Alive or What?* (2026-11-08) is out. Since then: the coverage report (`life-coverage.md`, 2026-12-22) with its improvement plan (below) and the backing check (§ 6.9, 2026-12-23). On 2026-12-27 *Definitions of life* was split (Jules): beside it now stand *Life and energy*, *Life as organisation*, *Life and evolution* (how life evolves as an entity) and *Life and alive* (how it evolves the context it exists in; Gaia, the biosphere, minerals and technology are told there). The same day *Life and cognition* and *Beginning and end* were written, and the landing became one sequence (§ 6.11); notes: `beginning-of-life-research.md`, `end-of-life-research.md`, `life-and-cognition-research.md`. Next: the philosophy angle, and which persons are discussed (`homes-of-life-research.md`).
 
 ### 6.3 The author's suspicion
 
@@ -81,6 +81,15 @@ Who earns a person page is a collaborative decision, not settled by this list.
 - Open: whether the two origin-of-life posts go ahead before the origin-of-life subsection (the doorway itself now exists).
 - Open: whether to restore the 2026-10-05 sequencing dependency to `plan/evolution-follow-on/evolution-follow-on.md`.
 
+### 6.11 The cut into pages (Jules, 2026-12-27)
+
+The landing's *Elsewhere on the site* goes: what is told elsewhere belongs to an angle on life, and the angle fits on an existing page or gets a new one.
+
+- **Beginning and end** (first): the origin of life and a life as a course from birth to death, joined; life as a whole (origin, extinction) and a single life (birth, ageing, death). Takes in the religious and non-Western accounts of § 6.9a, and the word carried over to stars and civilisations.
+- **Life and cognition** (first): signs, knowing, agency; biosemiotics, autopoiesis, basal cognition. *Agency* moves there from *Definitions of life*.
+- **The philosophy angle** (later): *The life lived* (philosophy of life, vitalism, life from the inside) and *How to live* (existentialism, the good life, meaning in life, philosophy as a way of life). Backing: `homes-of-life-research.md` B1–B8, A4–A5, and steps 3, 4 and 7 below.
+- **Left for later:** life and power (biopolitics); Husserl's lifeworld is not an angle on life.
+
 ## Improvement plan from the coverage check (2026-12-22; to be done, Jules; filed for review)
 
 From `plan/life/life-coverage.md` (deep research). Recorded as the report gives it; reviewed with Jules before each step is built.
@@ -92,7 +101,7 @@ Each step names the page or subsection and what it would hold. The order runs fr
 - **A way of living:** Hadot on continental philosophy; eudaimonia on the ethics subject; *buen vivir* on indigenous voices; *iiná* on the indigenous North America page; ubuntu and Tempels's vital force.
 - **The living world:** Lovelock, Margulis, Latour, Stengers and cosmopolitics for Gaia; E. O. Wilson's biophilia.
 - **Life made:** complex adaptive systems, Langton, Bedau and von Neumann; Levin's xenobots.
-- **Other traditions:** rebirth on the Buddhists page.
+- **Other traditions:** rebirth is told on *Beginning and end* (accounts of what follows death), and on *A way of life* (metaphilosophy) for the Yogasūtra.
 
 **Step 2: one line on *Definitions of life*.** Add a pointer from its scope sentence to the hub's lived senses, so that a reader who arrives there finds them.
 
@@ -100,7 +109,7 @@ Each step names the page or subsection and what it would hold. The order runs fr
 
 **Step 4 (use side): "Meaning in life and ways of living" page.** The SEP's families (supernaturalist, subjectivist, objectivist, hybrid, nihilist) and the *in*/*of* distinction. The African vital-force and communal theories, linked to ubuntu and Tempels. Philosophy as a way of life (Hadot). Eudaimonia. *Buen vivir* and *yangsheng* as ways of living in other traditions.
 
-**Step 5 (use side): "The living world" page, the homes note's A3 home.** Biosphere history (Suess, Vernadsky). Gaia, its teleology charge, and Gaia 2.0 with the Anthropocene. Then the value positions in the field's own words: biocentrism, land ethic, deep ecology, reverence for life. This takes Gaia out of the boundary-case slot on *Definitions*, which then points here.
+**Step 5 (use side): "The living world" page, the homes note's A3 home.** *(2026-12-27: biosphere, Gaia and its objections now stand on Life and alive; what is left is Gaia 2.0, the Anthropocene and the value positions.)* Biosphere history (Suess, Vernadsky). Gaia, its teleology charge, and Gaia 2.0 with the Anthropocene. Then the value positions in the field's own words: biocentrism, land ethic, deep ecology, reverence for life. This takes Gaia out of the boundary-case slot on *Definitions*, which then points here.
 
 **Step 6 (use side): "Life in other traditions" page.** Breath, blood, water, rebirth and eternal life, arranged by tradition as the *Encyclopedia of Religion* arranges them. *Sheng* and *yangsheng*, *prāṇa* and *jīva*, vital force. This is also the material that § 6.9a's broad origin subsection draws on.
 

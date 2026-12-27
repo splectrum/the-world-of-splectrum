@@ -46,7 +46,7 @@ lastmod: 2026-12-24
 
 **Information in biology.** Genes really carry information, Maynard Smith argued in [2000](#maynard-smith-2000), and he saw a likeness to words. No necessary link joins the form of a gene to its effect, just as none joins a word to its meaning, and selection has shaped what genes do. Any link may look arbitrary if enough causes lie in between, objected [Peter Godfrey-Smith](#godfrey-smith-2000a).
 
-**What life is.** In [*The Problems of Biology*](#maynard-smith-1986) (1986) he reports the suggestion that whatever multiplies, varies and inherits is alive. These are the properties that natural selection needs. Other answers are told under [definitions of life](/positioning/subjects/l/life/definitions/).
+**What life is.** In [*The Problems of Biology*](#maynard-smith-1986) (1986) he reports the suggestion that whatever multiplies, varies and inherits is alive. These are the properties that natural selection needs. Other accounts of this kind are told under [life and evolution](/positioning/subjects/l/life/life-and-evolution/).
 
 ---
 

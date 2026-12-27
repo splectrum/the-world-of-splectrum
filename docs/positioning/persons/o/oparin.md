@@ -30,7 +30,7 @@ summary: "Alexander Oparin was a Soviet biochemist who argued that life arose fr
 
 **Selection before life.** The drops that took up substances fastest and lasted longest, he argued, won out over the others ([1957](#oparin-1957), 400; [Adams](#adams-1990)).
 
-**Metabolism first.** Metabolism is for him "that form of the motion of matter which is characteristic of life" ([1957](#oparin-1957), 87); Other answers are told under [definitions of life](/positioning/subjects/l/life/definitions/). He rejected the idea that one molecule with all the marks of life, a first gene, came together by chance ([1957](#oparin-1957), 95–96).
+**Metabolism first.** Metabolism is for him "that form of the motion of matter which is characteristic of life" ([1957](#oparin-1957), 87). He rejected the idea that one molecule with all the marks of life, a first gene, came together by chance ([1957](#oparin-1957), 95–96). Other accounts of this kind are told under [life and energy](/positioning/subjects/l/life/life-and-energy/).
 
 **The Oparin–Haldane hypothesis** is the later name for the idea that life arose from organic substances gathered on the early Earth. [Haldane](/positioning/persons/h/haldane/) proposed it separately in 1929 ([1929](#haldane-1929); [Carlos Mariscal](#mariscal-2026)), and in 1963 granted that Oparin had been first ([Sidney Fox](#fox-1965), ed.). [Stanley Miller's experiment](#miller-1953) of 1953, which produced amino acids, tested it.
 

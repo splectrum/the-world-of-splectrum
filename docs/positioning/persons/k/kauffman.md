@@ -32,7 +32,7 @@ summary: "Stuart Kauffman is an American biologist who argues that much of the o
 
 **Autocatalytic sets.** Life may have begun with a group of molecules in which each is made with the help of another member. None can copy itself, but the group can keep itself going ([1986](#kauffman-1986)). If there are enough kinds of molecule, Kauffman argues, such a set is almost bound to form, so that life did not have to wait for a molecule that copies itself. [Manfred Eigen](/positioning/persons/e/eigen/) and others reached similar ideas more or less independently ([2012](#hordijk-2012)). Pieces of RNA that form such sets by themselves have since been made in the laboratory ([Vaidya and others](#vaidya-2012), 2012). The rival proposals are told under [chemical evolution](/positioning/subjects/e/evolution/chemical-evolution/).
 
-**Autonomous agents.** A bacterium that swims towards sugar acts on its own behalf. For this, Kauffman proposes, a thing must be able to reproduce itself and to do at least one thermodynamic work cycle, as an engine does ([*Investigations*](#kauffman-2000), 2000). He offers this tentatively as a [definition of life](/positioning/subjects/l/life/definitions/) ([2003](#kauffman-2003)). [Carlos Gershenson](#gershenson-nd) objects that mules and worker ants are alive and have no young.
+**Autonomous agents.** A bacterium that swims towards sugar acts on its own behalf. For this, Kauffman proposes, a thing must be able to reproduce itself and to do at least one thermodynamic work cycle, as an engine does ([*Investigations*](#kauffman-2000), 2000). He offers this tentatively as a definition of life ([2003](#kauffman-2003)). [Carlos Gershenson](#gershenson-nd) objects that mules and worker ants are alive and have no young.
 
 ---
 

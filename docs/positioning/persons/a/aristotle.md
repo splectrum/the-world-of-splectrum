@@ -50,7 +50,7 @@ summary: "Aristotle was the Greek philosopher who studied nearly everything his 
 
 ## Living things
 
-**The soul as the form of a living body.** The soul is not a second thing beside the body. It is what makes the body a living one: if an eye were an animal, sight would be its soul ([*On the Soul*](#aristotle-1931) II.1). To feed itself, to perceive, to move and to think are ways of being alive, and any one of them is enough. Plants have only the first, with growth and decay ([*On the Soul*](#aristotle-1931) II.2).
+**The soul as the form of a living body.** The soul is not a second thing beside the body. It is what makes the body a living one: if an eye were an animal, sight would be its soul ([*On the Soul*](#aristotle-1931) II.1). To feed itself, to perceive, to move and to think are ways of being alive, and any one of them is enough. Plants have only the first, with growth and decay ([*On the Soul*](#aristotle-1931) II.2). They do not perceive; animals do, and whatever perceives also feeds itself (II.3, II.12).
 
 **The study of animals.** Aristotle compared animals in detail, sorted them by large kinds, such as those with and those without blood, and explained their parts by what they do. It is the first systematic and comprehensive study of animals ([Lennox and Leunissen](#lennox-2026)). Kinds of animal are for him eternal ([Bodnar](#bodnar-2023)).
 
@@ -100,7 +100,7 @@ summary: "Aristotle was the Greek philosopher who studied nearly everything his 
 - <span id="aristotle-1928c"></span>**Aristotle**. [*Posterior Analytics*](https://archive.org/details/worksofaristotle01arisuoft), II.16, II.19. Trans. G. R. G. Mure, in J. A. Smith and W. D. Ross (eds), *The Works of Aristotle*, vol. 1. Oxford: Clarendon Press, 1928.
 - <span id="aristotle-1928d"></span>**Aristotle**. [*Prior Analytics*](https://archive.org/details/worksofaristotle01arisuoft), I.1. Trans. A. J. Jenkinson, in J. A. Smith and W. D. Ross (eds), *The Works of Aristotle*, vol. 1. Oxford: Clarendon Press, 1928.
 - <span id="aristotle-1930"></span>**Aristotle**. [*Physics*](https://archive.org/details/worksofaristotle02aris), II.3, II.8, III.1. Trans. R. P. Hardie and R. K. Gaye, in J. A. Smith and W. D. Ross (eds), *The Works of Aristotle*, vol. 2. Oxford: Clarendon Press, 1930.
-- <span id="aristotle-1931"></span>**Aristotle**. *De Anima*, II.1–2. Trans. J. A. Smith, in J. A. Smith and W. D. Ross (eds), *The Works of Aristotle*, vol. 3. Oxford: Clarendon Press, 1931.
+- <span id="aristotle-1931"></span>**Aristotle**. *De Anima*, II. Trans. J. A. Smith, in J. A. Smith and W. D. Ross (eds), *The Works of Aristotle*, vol. 3. Oxford: Clarendon Press, 1931.
 - <span id="bodnar-2023"></span>**Bodnar, Istvan** (2023). [Aristotle's natural philosophy](https://plato.stanford.edu/entries/aristotle-natphil/). *Stanford Encyclopedia of Philosophy* (first published 26 May 2006; substantive revision 24 April 2023).
 - <span id="cohen-2025"></span>**Cohen, S. Marc** and C. D. C. Reeve (2025). [Aristotle's metaphysics](https://plato.stanford.edu/entries/aristotle-metaphysics/). *Stanford Encyclopedia of Philosophy* (first published 8 October 2000; substantive revision 24 January 2025).
 - <span id="falcon-2023"></span>**Falcon, Andrea** (2023). [Aristotle on causality](https://plato.stanford.edu/entries/aristotle-causality/). *Stanford Encyclopedia of Philosophy* (first published 11 January 2006; substantive revision 7 March 2023).
