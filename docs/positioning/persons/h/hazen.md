@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-27
 title: "Robert Hazen (1948–)"
 description: "Robert Hazen, mineralogist: mineral evolution, life and minerals, sorting minerals by origin, and the law of increasing functional information."
 summary: "Robert Hazen is an American mineralogist who tells how the minerals of the Earth came about one after another, many of them with the help of life."

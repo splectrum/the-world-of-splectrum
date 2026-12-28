@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-27
+lastmod: 2026-12-25
 title: "Natural Philosophy"
 description: "Philosophy as the study of nature: the first Greeks, Aristotle, Ibn Sīnā, Bacon and Newton, how the name became physics, and the calls to revive it."
 ---

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-27
 title: "Peter Godfrey-Smith (1965–)"
 description: "Peter Godfrey-Smith: Darwinian populations, reproducers, minds and environments, the octopus, how experience arose, and signals."
 summary: "Peter Godfrey-Smith is an Australian philosopher of biology who studies how evolution works and how minds arose, in the octopus as well as in us."

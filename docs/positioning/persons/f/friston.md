@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-27
 title: "Karl Friston (1959–)"
 description: "Karl Friston: the free energy principle, predictive coding, active inference, the Markov blanket, brain imaging methods, and what critics object."
 summary: "Karl Friston is a British neuroscientist who holds that brains, and all living things, keep themselves going by avoiding surprise."

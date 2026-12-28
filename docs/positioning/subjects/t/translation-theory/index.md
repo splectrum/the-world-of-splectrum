@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-26
+lastmod: 2026-12-25
 title: "Translation theory"
 description: "Translation theory: word for word or sense for sense, domestication and foreignisation, equivalence, purpose, the untranslatable and machines."
 index_name: "Translation theory"
