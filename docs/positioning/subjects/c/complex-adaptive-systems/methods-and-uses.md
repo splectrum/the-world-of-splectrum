@@ -73,7 +73,7 @@ Agents and their connections can be treated as a *network* of nodes and links, a
 
 ## Artificial life
 
-[Christopher Langton](/positioning/persons/l/langton/) proposed to study "life-as-it-could-be" by making systems that behave like living things ([1989](#langton-1989)), and gave **artificial life** its name. [Tom Ray](https://en.wikipedia.org/wiki/Thomas_S._Ray)'s *Tierra* ([1991](#ray-1991)) is a world of programs that copy themselves and compete for computer time and memory, in which parasites arose that had not been written in. Whether any artificial world goes on producing novelty as life does (*open-ended evolution*) is an open question: no program, Tierra included, had clearly shown it, wrote [Mark Bedau](/positioning/persons/b/bedau/) in [1998](#bedau-1998). Whether such programs could be alive is told on [Langton's page](/positioning/persons/l/langton/).
+[Christopher Langton](/positioning/persons/l/langton/) proposed to study "life-as-it-could-be" by making systems that behave like living things ([1989](#langton-1989)), and gave **artificial life** its name. [Tom Ray](https://en.wikipedia.org/wiki/Thomas_S._Ray)'s *Tierra* ([1991](#ray-1991)) is a world of programs that copy themselves and compete for computer time and memory, in which parasites arose that had not been written in. Whether any artificial world goes on producing novelty as life does (*open-ended evolution*) is an open question: no program, Tierra included, had clearly shown it, wrote [Mark Bedau](/positioning/persons/b/bedau/) in [1998](#bedau-1998). Whether such programs could be alive is told under [life as organisation](/positioning/subjects/l/life/life-as-organisation/#artificial-life).
 
 ---
 

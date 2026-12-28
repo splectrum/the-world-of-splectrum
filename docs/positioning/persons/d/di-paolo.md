@@ -24,7 +24,7 @@ Di Paolo works within [enactivism](/positioning/subjects/e/enactivism/), the vie
 
 **Sense-making** is the way a living being finds meaning in its surroundings, because it can fare well or badly. The idea is [Varela](/positioning/persons/v/varela/)'s. Di Paolo holds that it needs both self-production and adaptivity ([2005](#di-paolo-2005)).
 
-**Agency.** An agent is a being that regulates its dealings with the world for its own sake ([2005](#di-paolo-2005)). Whatever lives meets this, he holds with Xabier Barandiaran and Marieke Rohde ([2009](#barandiaran-2009)); the three conditions they name are told under [life and cognition](/positioning/subjects/l/life/life-and-cognition/#to-act).
+**Agency.** An agent is a being that regulates its dealings with the world for its own sake ([2005](#di-paolo-2005)). Whatever lives meets this, he holds with Xabier Barandiaran and Marieke Rohde ([2009](#barandiaran-2009)); the three conditions they name are told under [definitions of life](/positioning/subjects/l/life/definitions/#agency).
 
 **Precariousness** means that the processes which make up a living thing would stop if they did not keep one another going ([De Jaegher and Di Paolo](#de-jaegher-2007), 2007).
 

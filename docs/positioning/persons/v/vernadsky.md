@@ -20,7 +20,7 @@ summary: "Vladimir Vernadsky was a Russian mineralogist and geochemist who saw a
 
 **The biosphere** is the outer layer of the earth in which there is life, taken as one whole: not an accident on the planet but part of how it works ([*Biosfera*](#vernadsky-1926), 1926). The word is [Eduard Suess](#suess-1875)'s; Vernadsky made it a scientific concept. His idea reached the West by way of Paris and of [Hutchinson](/positioning/persons/h/hutchinson/) at Yale ([Jonathan Oldfield and Denis Shaw](#oldfield-2013)); [Lovelock](/positioning/persons/l/lovelock/) later credited him with the modern meaning of the word ([1988](#lovelock-1988)); and [Juri Lotman](#lotman-1984) named the *semiosphere* after it ([Semiotics](/positioning/subjects/s/semiotics/)).
 
-**Living matter** is all organisms taken together, measured by weight, chemical make-up and energy. Vernadsky preferred it to "life", a word tied to religion and philosophy ([*La Géochimie*](#vernadsky-1924), 1924; [Oldfield and Shaw](#oldfield-2006)).
+**Living matter** is all organisms taken together, measured by weight, chemical make-up and energy. Vernadsky preferred it to "life", a word tied to religion and philosophy ([*La Géochimie*](#vernadsky-1924), 1924; [Oldfield and Shaw](#oldfield-2006)). How living things change the planet is told under [life and alive](/positioning/subjects/l/life/life-and-alive/#life-and-the-planet).
 
 **Life makes its surroundings.** Living things catch the sun's energy and turn it into chemical energy. The main gases of the air, oxygen, nitrogen and carbon dioxide, come from them, he held, and life affects the history of almost every element in the crust ([Fedoseyev](#fedoseyev-1976)).
 

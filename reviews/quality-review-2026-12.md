@@ -12,6 +12,10 @@ What is where:
 - `quality-review-2026-12/scores.md`: all 567 pages, worst first;
 - `quality-review-2026-12/slice-01.md` to `slice-15.md`: the briefing per slice, each with its scores, patterns, simple fixes, accuracy flags, three things that matter most, notes on the rubric and one benchmark.
 
+## Scored again since the full run
+
+- **2026-12-28, Life** after its rework: eleven pages and *Cognition as a property of life* (`quality-review-2026-12/slice-L.md`). All twelve fine, the Life pages at a mean of 4.73. The table now holds 576 pages: 411 fine, 150 targeted, 15 repair; the subject pages go from 4.38 to 4.40. The figures below are those of the full run and stay as they were.
+
 ## The full run (567 pages, rubric v2, `main` of 2026-12-27)
 
 The whole layer: 379 persons and 188 subject pages, read in 15 slices of 31 to 43 pages, each a subject bundle with the persons its pages discuss, plus the 33 calibration pages. Every reader's verdict matched the rule on every page.

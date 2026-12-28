@@ -37,7 +37,7 @@ Paths under `docs/positioning/subjects/`. The site review's own findings on thes
 
 ## Repairs from the quality review of 2026-12-27 (11)
 
-Pages the quality review (`submissions/quality-review-2026-12.md`) put at *repair* that were not on this list. Its other four repairs are above: critiques of progress, historical time, the URI landing and the URI syntax. Mean of aspects 1–7 on its 1–5 rubric; the slice briefing has the detail.
+Pages the quality review (`reviews/quality-review-2026-12.md`) put at *repair* that were not on this list. Its other four repairs are above: critiques of progress, historical time, the URI landing and the URI syntax. Mean of aspects 1–7 on its 1–5 rubric; the slice briefing has the detail.
 
 | Mean | Page | Main faults |
 |---|---|---|

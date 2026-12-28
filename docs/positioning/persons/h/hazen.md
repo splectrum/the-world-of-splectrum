@@ -42,7 +42,7 @@ summary: "Robert Hazen is an American mineralogist who tells how the minerals of
 
 **Minerals and the origin of life.** The molecules of life mostly occur in only one of two mirror-image forms, like a left and a right hand. Some faces of calcite crystals attract the left-handed form of an amino acid more, and others the right-handed one, Hazen and his colleagues found ([2001](#hazen-2001)). Minerals, they suggest, may therefore have helped to give life its one-handed molecules.
 
-**No sharp line.** Life arose, for Hazen, in a series of steps. To name the point at which such a growing system becomes alive is "intrinsically arbitrary", and he would rather give each step a name of its own ([*Genesis*](#hazen-2005), 2005).
+**No sharp line.** Life arose, for Hazen, in a series of steps. To name the point at which such a growing system becomes alive is "intrinsically arbitrary", and he would rather give each step a name of its own ([*Genesis*](#hazen-2005), 2005). Whether there is such a line is told under [definitions of life](/positioning/subjects/l/life/definitions/#one-or-many-sharp-or-gradual).
 
 ---
 

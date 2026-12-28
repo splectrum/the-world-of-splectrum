@@ -35,7 +35,7 @@ The word *cognition* has no agreed definition: narrow uses, which keep it close 
 
 **[Language and thought](/positioning/subjects/l/language/language-and-thought/)** asks whether people who speak different languages think differently.
 
-**[Animals and cells](/positioning/subjects/c/cognition/philosophy/biology/)**: how far does cognition reach? [Basal cognition](/positioning/subjects/b/basal-cognition/) studies it in living things without nerves, [autopoiesis](/positioning/subjects/a/autopoiesis/) starts from how a cell makes itself, [biosemiotics](/positioning/subjects/b/biosemiotics/) speaks of signs, and [animal communication](/positioning/subjects/l/language/biology/animal-communication/) of what animals signal to one another.
+**[Animals and cells](/positioning/subjects/c/cognition/philosophy/biology/)**: how far does cognition reach? [Basal cognition](/positioning/subjects/b/basal-cognition/) studies it in living things without nerves, [autopoiesis](/positioning/subjects/a/autopoiesis/) starts from how a cell makes itself, [biosemiotics](/positioning/subjects/b/biosemiotics/) speaks of signs, and [animal communication](/positioning/subjects/l/language/biology/animal-communication/) of what animals signal to one another. What life itself is, is asked under [life](/positioning/subjects/l/life/).
 
 **Machines**: can one think? [Turing](/positioning/persons/t/turing/) proposed the *Turing test* in place of the question, and [Searle](/positioning/persons/s/searle/)'s *Chinese room* argues that running a program is not enough for understanding.
 

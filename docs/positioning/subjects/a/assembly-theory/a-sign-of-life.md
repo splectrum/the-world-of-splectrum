@@ -23,7 +23,7 @@ A *biosignature* is a sign by which life can be recognised. Assembly theory prop
 
 **Life elsewhere.** The test does not presuppose the chemistry of life on Earth: it asks only how many steps a molecule needs and whether there are many copies of it. Its authors therefore propose it for the search for life on other worlds ([2021](#marshall-2021)).
 
-**Atmospheres of planets.** From the light of a distant planet one can sometimes tell which gases surround it. Instead of looking for one gas that betrays life, [Sara Walker and others](#walker-2026) (2026, a preprint) propose to count how few steps are needed to build all the molecules of an atmosphere together from the bonds present. In a first comparison the Earth is ahead of Venus, which has about the same kinds of bonds but fewer kinds of molecules. Whether there is a value above which there must be life remains to be shown, they write.
+**Atmospheres of planets.** From the light of a distant planet one can sometimes tell which gases surround it. Instead of looking for one gas that betrays life, [Sara Walker and others](#walker-2026) (2026, a preprint) propose to count how few steps are needed to build all the molecules of an atmosphere together from the bonds present. In a first comparison the Earth is ahead of Venus, which has about the same kinds of bonds but fewer kinds of molecules. Whether there is a value above which there must be life remains to be shown, they write. An older proposal, to look for gases that would not last together without life, is told under [life and energy](/positioning/subjects/l/life/life-and-energy/#signs-of-life-in-the-air).
 
 ---
 

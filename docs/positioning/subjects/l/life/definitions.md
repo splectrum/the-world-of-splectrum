@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-27
+lastmod: 2026-12-28
 title: "Definitions of Life"
 description: "Definitions of life: lists of properties, substance, energy, organisation, evolution, the NASA definition, agency, and whether life can be defined at all."
 ---
@@ -15,9 +15,9 @@ What separates what is alive from what is not? The question is practical for tho
 
 ## Lists of properties
 
-**What living things do.** Schoolbooks give a list: living things feed, grow, move, reproduce and respond to what touches them. [Aristotle](/positioning/persons/a/aristotle/) understood by life "self-nutrition and growth (with its correlative decay)" ([*De Anima*](#aristotle-1931) II.1). [Ernst Mayr](/positioning/persons/m/mayr/) ([1982](#mayr-1982)) named eight hallmarks, and [Daniel Koshland](#koshland-2002) (2002) seven *pillars*, meant to hold for life elsewhere too.
+**The marks of life.** Schoolbooks give a list: living things feed, grow, move, reproduce and respond to what touches them. [Aristotle](/positioning/persons/a/aristotle/) understood by life "self-nutrition and growth (with its correlative decay)" ([*De Anima*](#aristotle-1931) II.1). [Ernst Mayr](/positioning/persons/m/mayr/) ([1982](#mayr-1982)) named eight hallmarks, and [Daniel Koshland](#koshland-2002) (2002) seven *pillars*, meant to hold for life elsewhere too.
 
-**Against the lists.** Lifeless things can have each of the marks, and the list does not say why they come together, objects [Mark Bedau](/positioning/persons/b/bedau/) ([1998](#bedau-1998)).
+**Bedau's objection.** Lifeless things can have each of the marks, and the list does not say why they come together, objects [Mark Bedau](/positioning/persons/b/bedau/) ([1998](#bedau-1998)).
 
 ---
 
@@ -53,11 +53,11 @@ On one family of definitions, life is what multiplies, passes on its changes and
 
 ## Information
 
-Living things carry instructions, in their genes and elsewhere. For [Sara Imari Walker](/positioning/persons/w/walker/) and [Paul Davies](#walker-2013) (2013) the mark of life is *information* that takes control of the matter that carries it. What DNA does, for example, depends on the whole cell.
+Living things carry instructions, in their genes and elsewhere. For [Sara Imari Walker](/positioning/persons/w/walker/) and [Paul Davies](#walker-2013) (2013) the mark of life is *information* that takes control of the matter that carries it. So what DNA does depends for them on the whole cell.
 
 ---
 
-## Answering to the surroundings
+## Adjustment to the surroundings
 
 For [Herbert Spencer](/positioning/persons/s/spencer/) ([1864](#spencer-1864)) life is "the continuous adjustment of internal relations to external relations": what lives answers to what is around it.
 
@@ -65,7 +65,17 @@ For [Herbert Spencer](/positioning/persons/s/spencer/) ([1864](#spencer-1864)) l
 
 ## Agency
 
-On another family of definitions, what lives acts, and does not only have things happen to it. [Kant](/positioning/persons/k/kant/) called life the capacity to act from an inner principle. For [Stuart Kauffman](/positioning/persons/k/kauffman/) acting on one's own behalf may be a definition of life, and for [Karl Friston](/positioning/persons/f/friston/) whatever has a boundary between inside and outside will seem to act on the world. See [life and cognition](/positioning/subjects/l/life/life-and-cognition/#to-act).
+On another family of definitions, what lives acts, and does not only have things happen to it.
+
+**The inner principle.** [Immanuel Kant](/positioning/persons/k/kant/) ([1786](#kant-1786)) called life the capacity of a substance to determine itself to act from an inner principle, and concluded that matter as such is lifeless.
+
+**Autonomous agents.** For [Stuart Kauffman](/positioning/persons/k/kauffman/) ([2003](#kauffman-2003)) an autonomous agent acts on its own behalf: it can reproduce itself and do at least one cycle of work, as an engine does. All free-living organisms are such agents, he holds, and this may be a definition of life.
+
+**Minimal agency.** Three things make an agent, hold [Xabier Barandiaran, Ezequiel Di Paolo and Marieke Rohde](#barandiaran-2009) (2009). It marks itself off from its surroundings. It is the one that does something, and not only the one to which something happens. And what it does can go well or badly by a measure of its own. Whatever lives meets these conditions, they conclude.
+
+**Okasha's objection.** Very often *agency* seems "no more than a fancy synonym" for the way in which living things adjust to what they meet, finds [Samir Okasha](#ball-2026) (2026). To say that they are agents is one thing, he holds, and to say that they behave *as if* they were is another.
+
+Whether to live is also to know is told under [cognition as a property of life](/positioning/subjects/c/cognition/philosophy/biology/).
 
 ---
 
@@ -79,28 +89,32 @@ On another family of definitions, what lives acts, and does not only have things
 
 ## Can life be defined?
 
-**It cannot.** One can describe life but not define it, held [Claude Bernard](#bernard-1878) (1878). Many definitions, he found, take life to come from a principle of life, and so define life by life.
+**Description and definition.** One can describe life but not define it, held [Claude Bernard](#bernard-1878) (1878). Many definitions, he found, take life to come from a principle of life, and so define life by life.
 
-**Not yet.** Before anyone knew of molecules, nobody could have said what water is; one could only name its properties. We are in the same position with life, argue [Carol Cleland and Christopher Chyba](#cleland-2002) (2002). What is missing, they hold, is a theory. [Cleland](#cleland-2012) (2012) has argued since that such a theory needs more examples than the one on earth, and that a definition made too early may keep us from recognising life of another kind.
+**The comparison with water.** Before anyone knew of molecules, nobody could have said what water is; one could only name its properties. We are in the same position with life, argue [Carol Cleland and Christopher Chyba](#cleland-2002) (2002). What is missing, they hold, is a theory. [Cleland](#cleland-2012) (2012) has argued since that such a theory needs more examples than the one on earth, and that a definition made too early may keep us from recognising life of another kind.
 
-**No need.** [Édouard Machery](#machery-2012) (2012) sees a dilemma. If *life* is the everyday word, no definition will fit how people use it; if it is a word of science, it can perhaps be defined, but there is no point in doing so. To [Jack Szostak](#szostak-2012) (2012) definitions have contributed nothing to the study of how life began.
+**Machery's dilemma.** [Édouard Machery](#machery-2012) (2012) sees a dilemma. If *life* is the everyday word, no definition will fit how people use it; if it is a word of science, it can perhaps be defined, but there is no point in doing so. To [Jack Szostak](#szostak-2012) (2012) definitions have contributed nothing to the study of how life began.
 
-**In defence.** [Kelly Smith](#smith-2016) (2016) finds the demand for perfect definitions mistaken and sees no real alternative to defining. [Tarja Knuuttila and Andrea Loettgers](#knuuttila-2017) (2017) hold that definitions do more than sort things: they guide the search for life. For [Steven Benner](#benner-2010) (2010) every definition rests on a theory, and whoever plans a mission to Mars uses one, knowingly or not.
+**Defences of definition.** [Kelly Smith](#smith-2016) (2016) finds the demand for perfect definitions mistaken and sees no real alternative to defining. [Tarja Knuuttila and Andrea Loettgers](#knuuttila-2017) (2017) hold that definitions do more than sort things: they guide the search for life. For [Steven Benner](#benner-2010) (2010) every definition rests on a theory, and whoever plans a mission to Mars uses one, knowingly or not.
 
 ---
 
 ## References
 
 - <span id="aristotle-1931"></span>**[Aristotle](/positioning/persons/a/aristotle/)**. *De Anima*, II.1–2. Trans. J. A. Smith, in J. A. Smith and W. D. Ross (eds), *The Works of Aristotle*, vol. 3. Oxford: Clarendon Press, 1931.
+- <span id="ball-2026"></span>**[Ball, Philip](https://en.wikipedia.org/wiki/Philip_Ball)** (2026). [Is life just different?](https://www.quantamagazine.org/is-life-just-different-20260708/) *Quanta Magazine*, 8 July 2026. With remarks by Samir Okasha.
+- <span id="barandiaran-2009"></span>**Barandiaran, Xabier E.**, [Ezequiel Di Paolo](/positioning/persons/d/di-paolo/) and Marieke Rohde (2009). [Defining agency: individuality, normativity, asymmetry, and spatio-temporality in action](https://doi.org/10.1177/1059712309343819). *Adaptive Behavior* 17(5): 367–386. [Authors' version](https://sindominio.net/xabier/textos/defining_agency/).
 - <span id="bedau-1998"></span>**[Bedau, Mark A.](/positioning/persons/b/bedau/)** (1998). [Four puzzles about life](https://doi.org/10.1162/106454698568486). *Artificial Life* 4(2): 125–140.
 - <span id="bender-2026"></span>**Bender, Reed**, Karina Kofman, [Blaise Agüera y Arcas](https://en.wikipedia.org/wiki/Blaise_Ag%C3%BCera_y_Arcas) and [Michael Levin](/positioning/persons/l/levin/) (2026). [What lives? A meta-analysis of diverse opinions on the definition of life](https://doi.org/10.1007/s13752-026-00544-9). *Biological Theory*. Open copy: [arXiv preprint](https://arxiv.org/abs/2505.15849).
 - <span id="benner-2010"></span>**[Benner, Steven A.](https://en.wikipedia.org/wiki/Steven_A._Benner)** (2010). [Defining life](https://doi.org/10.1089/ast.2010.0524). *Astrobiology* 10(10): 1021–1030. Open copy: [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC3005285/).
-- <span id="bernard-1878"></span>**[Bernard, Claude](https://en.wikipedia.org/wiki/Claude_Bernard)** (1878). *Leçons sur les phénomènes de la vie communs aux animaux et aux végétaux*, vol. 1. Linked: the [second edition](https://archive.org/details/leonssurlesph01bern), Paris: J.-B. Baillière et fils, 1885, which follows the first.
+- <span id="bernard-1878"></span>**[Bernard, Claude](https://en.wikipedia.org/wiki/Claude_Bernard)** (1878). [*Leçons sur les phénomènes de la vie communs aux animaux et aux végétaux*](https://archive.org/details/leonssurlesp01bern), vol. 1. Paris: J.-B. Baillière.
 - <span id="cleland-2002"></span>**[Cleland, Carol E.](https://en.wikipedia.org/wiki/Carol_Cleland)** and [Christopher F. Chyba](https://en.wikipedia.org/wiki/Christopher_Chyba) (2002). [Defining 'life'](https://doi.org/10.1023/A:1020503324273). *Origins of Life and Evolution of the Biosphere* 32(4): 387–393.
 - <span id="cleland-2012"></span>**[Cleland, Carol E.](https://en.wikipedia.org/wiki/Carol_Cleland)** (2012). [Life without definitions](https://doi.org/10.1007/s11229-011-9879-7). *Synthese* 185(1): 125–144.
 - <span id="engels-1878"></span>**[Engels, Friedrich](https://en.wikipedia.org/wiki/Friedrich_Engels)** (1878). *Anti-Dühring*. Leipzig. Quoted from [*Anti-Dühring: Herr Eugen Dühring's Revolution in Science*](https://www.marxists.org/archive/marx/works/1877/anti-duhring/index.htm), tr. Emile Burns from the 1894 edition. Progress Publishers, 1947.
 - <span id="hazen-2005"></span>**[Hazen, Robert M.](/positioning/persons/h/hazen/)** (2005). *Genesis: The Scientific Quest for Life's Origin*. Washington, DC: Joseph Henry Press.
 - <span id="joyce-1994"></span>**[Joyce, Gerald](https://en.wikipedia.org/wiki/Gerald_Joyce)** (1994). Foreword. In David W. Deamer and Gail R. Fleischaker (eds), *Origins of Life: The Central Concepts*, xi–xii. Boston: Jones and Bartlett.
+- <span id="kant-1786"></span>**[Kant, Immanuel](/positioning/persons/k/kant/)** (1786). *Metaphysische Anfangsgründe der Naturwissenschaft*. Riga: Johann Friedrich Hartknoch. AA IV.
+- <span id="kauffman-2003"></span>**[Kauffman, Stuart A.](/positioning/persons/k/kauffman/)** (2003). [The adjacent possible](https://www.edge.org/conversation/stuart_a_kauffman-the-adjacent-possible). *Edge*, 9 November 2003.
 - <span id="knuuttila-2017"></span>**Knuuttila, Tarja** and Andrea Loettgers (2017). [What are definitions of life good for? Transdisciplinary and other definitions in astrobiology](https://doi.org/10.1007/s10539-017-9600-4). *Biology & Philosophy* 32(6): 1185–1203. Open access.
 - <span id="koshland-2002"></span>**[Koshland, Daniel E.](https://en.wikipedia.org/wiki/Daniel_E._Koshland_Jr.)** (2002). [The seven pillars of life](https://doi.org/10.1126/science.1068489). *Science* 295(5563): 2215–2216.
 - <span id="machery-2012"></span>**[Machery, Édouard](https://en.wikipedia.org/wiki/Edouard_Machery)** (2012). [Why I stopped worrying about the definition of life… and why you should as well](https://doi.org/10.1007/s11229-011-9880-1). *Synthese* 185(1): 145–164.

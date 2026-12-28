@@ -7,6 +7,8 @@
 What Jules set, 2026-12-27:
 
 - **What is reviewed.** Persons and subjects (`docs/positioning/persons/`, `docs/positioning/subjects/`), as **supporting information** for the rest of the site.
+- **Judged in the context of the site** (Jules, 2026-12-28). The reviewer first understands the aims and aspirations of the site, from the site project report (`reviews/site-project-report.md`), and then judges the content of the pages against them. Content that falls outside is reported item by item; Jules has it removed, or approves it as an exception.
+- **One consistent knowledge base** (Jules, 2026-12-28). Subjects and persons are crosslinked, so that together they form the layer on which the site is built. Judged in both directions: what a page points to, and what points to it.
 - **An independent layer.** Persons and subjects form an independent layer on which the site is built. They reference each other and external sources, and nothing else.
 - **The reference mechanism is strictly followed:**
   - no link up to a SPLectrum-side page;
@@ -23,7 +25,7 @@ What Jules set, 2026-12-27:
   - **Dangling persons and subjects:** pages the site does not yet need.
 - **What counts as site need.**
   - Counted: the blog, seed, reality and Real Life.
-  - Not counted: the rings (`docs/positioning/seed/`, `close-affinity/`, `wider-landscape/`). They are out of scope here, and are reported as a tier of their own.
+  - Read for the aims, not counted in the tiers: the rings (`docs/positioning/seed/`, `close-affinity/`, `wider-landscape/`). They show what the site takes from the field and where it stands close to it (Jules, 2026-12-28). In the tiers they stay a group of their own, and they are not themselves reviewed here.
   - Kept apart, not counted: engineering, the bottom row and the top row.
   - Upcoming need, not live: the drafts (`docs/_posts/` future-dated).
 
@@ -53,6 +55,7 @@ python3 -I process/reviews/linkmap.py <scratch-dir>
 The script writes:
 - `linkmap.json`: per page, the inbound links counted by source group;
 - `tiers.md`: the tiers;
+- `crosslinks.md`: per subject, the subjects and persons it links to and whether they link back, and what links to it without an answer;
 - `refchecks.md`: links leaving the layer, broken layer links, and half-state candidates.
 
 It also writes `slugs.md`, every person slug with its title, for same-surname checks; the slice reader gets the list.
@@ -61,18 +64,21 @@ Grouping slices by strand, and the tier-2 counts, still need a reader's judgemen
 
 Before a slice runs, give it the script output for its pages: half-state candidates, See also counts, and names with a page used without a link. The reader then judges the mechanics rather than gathering them.
 
-### 2. Context: the project picture and the demand map (one Fable reader)
+### 2. Context: the demand map (one Fable reader)
 
-The reader reads the counted surfaces in full: seed, reality, Real Life, and the published posts, plus a skim of the drafts. It does not read the rings or the layer itself. It returns:
+The site project report gives the aims and the themes. For the strands under review the reader then goes to the pages the report names for those themes, and reads them in full. It returns:
 
-1. **The project picture**, about 250 words.
-2. **What the site asks of the layer**, by rough weight.
-3. **A demand map by strand.** Per person or subject: what the site uses it for and where. Each is marked [page], [ext] (an external link only) or [none]. Names used without a link, and borrowed vocabulary used without a name, count as demand.
-4. **Subject gaps and person gaps**, with weight: light, recurring or load-bearing.
-5. **Upcoming need** from the drafts.
-6. **Notes on the method.**
+1. **What the site asks of the layer**, by rough weight.
+2. **A demand map by strand.** Per person or subject: what the site uses it for and where. Each is marked [page], [ext] (an external link only) or [none]. Names used without a link, and borrowed vocabulary used without a name, count as demand.
+3. **Subject gaps and person gaps**, with weight: light, recurring or load-bearing.
+4. **Notes on the method.**
 
-The picture and the map go into every slice brief. Redo this phase when the site has moved on. Otherwise reuse the last one, saved with the review note.
+The reader also takes what earlier reviews found for these pages:
+- `reviews/layer-review-2026-12.md`: the needs and gaps already found for the strand and for the layer;
+- `reviews/quality-review-2026-12/scores.md`: the rows of the pages, with the slice briefing that covers them (simple fixes and accuracy flags already raised);
+- `reviews/site-review-2026-12-24.md`: for the site's own pages that lean on the strand, the findings still open (grep by page).
+
+The report's sections *From Jules* and *The project in a page*, its themes for the strand, and the map go into every slice brief.
 
 ### 3. Slices (one Fable reader per strand)
 
@@ -93,9 +99,11 @@ Each slice gets the brief below.
 
 ### 4. Synthesis (main conversation)
 
-Collect the slice briefings into one note in `submissions/`, in the same briefing shape for the layer as a whole. Route the findings:
+Collect the slice briefings into one note in `reviews/`, in the same briefing shape for the layer as a whole. Route the findings:
 - **Gaps** go to a research round, and to the keyword-doorways inventory where they are doorway material.
 - **Dangling cases** go to Jules, for discussion.
+- **Items outside the brief** go to Jules, who has each removed or approves it. Nothing is removed before that. An approval is noted with its date in the review note, and later briefs carry it under *What is already known*.
+- **Crosslinks** to add are Claude's to apply, saying what was done. Where two subjects tell the same idea, the choice of which one keeps it is brought to Jules.
 - **Reference-mechanism and register fixes** are Claude's to apply, saying what was done.
 - **Person-page findings** go into the person-housekeeping queue.
 
@@ -111,16 +119,23 @@ Collect the slice briefings into one note in `submissions/`, in the same briefin
 > - `process/backing-flows-down.md`, `process/keyword-doorways.md` (meta subjects; the inventory).
 > - `tone-of-voice/standards.md` § Linking.
 >
-> **The project.** [The project picture and "what the site asks of the layer", from phase 2.]
+> **The project.** [From the site project report: *From Jules*, *The project in a page*, and the themes for this strand. From phase 2: what the site asks of the layer.]
 >
-> **Your strand.** [The pages, with a path to the script's page list for the strand (lastmod, words, inbound per tier, site source files) and to `slugs.md`. A starting list of site needs from the demand map, which the reader extends and checks, and the biggest consumer pages, to be read in full. The script's mechanical output for the strand. What is already known, so it is not re-reported: the person-housekeeping queue's flags for these pages and earlier review decisions.]
+> **Your strand.** [The pages, with a path to the script's page list for the strand (lastmod, words, inbound per tier, site source files) and to `slugs.md`. A starting list of site needs from the demand map, which the reader extends and checks, and the biggest consumer pages, to be read in full. The script's mechanical output for the strand. What is already known, so it is not re-reported: the person-housekeeping queue's flags for these pages, what the earlier reviews in `reviews/` found on them and still stands, and earlier decisions.]
 >
 > **What to do:**
 > 1. **Read the site side of the strand.** Read the source pages, and grep the posts, seed, reality and Real Life for the strand's names and ideas; a name used without a link counts. Drafts are upcoming need, kept separate. Note what the site *uses* each page or idea for.
-> 2. **Read every page of the strand in full.** Per page: does the overview carry the headlines, broad and current? Does it back what the site uses? Is there detail that is neither overview nor useful depth? Check register and the reference mechanism. Check **say it once** (`process/page-structure.md`): an idea or dispute is told on one page, the subject where one holds it, and the person page gives the headline and a short summary and points there. Report an idea told in full in two places, a person page that lacks the headline of an idea a subject tells about them, and a point the site leans on that neither page carries.
-> 3. **Check the reference mechanism by grep.** Internal links resolve. Nothing leaves the layer except external sources. Look for half-states, and for names with a page mentioned without a link where a link is expected. Check See also against the rules, and the index entries.
-> 4. **Subject gaps.** Territory the site leans on that no subject in the strand holds. Check `docs/positioning/subjects/` first, then the keyword-doorways inventory and `plan/` (grep), to mark each gap *planned* or *new*.
-> 5. **Dangling.** Apply the tiers; for a subject, say what weight it carries inside the layer, as for persons. For each dangling page, one line: what it holds, what in the site or the drafts could come to need it, and what weight it carries inside the layer. Give the case, not a verdict.
+> 2. **Judge the content in the context of the site.** Place every content item (each idea under its own header or bold label) in one of three groups:
+>    - **Needed:** a page of the site leans on it, or it serves an aim or a direction of the site. Name the page or the aim.
+>    - **Main idea:** the site does not use it, but it is a headline of the subject, and the wide view would be wrong without it. Say why in one line.
+>    - **Outside:** neither of these.
+>
+>    What seems to be missing is put to the same test.
+> 3. **Read every page of the strand in full.** Per page: does the overview carry the headlines, broad and current? Does it back what the site uses? Is there detail that is neither overview nor useful depth? Check register and the reference mechanism. Check **say it once** (`process/page-structure.md`): an idea or dispute is told on one page, the subject where one holds it, and the person page gives the headline and a short summary and points there. Report an idea told in full in two places, a person page that lacks the headline of an idea a subject tells about them, and a point the site leans on that neither page carries.
+> 4. **Check the crosslinking.** Start from the script's `crosslinks.md`. Does the strand form one consistent whole with the other subjects and with the persons? Look for pages that speak of the same idea without a link, in both directions; for a neighbouring subject that is not named at all; for an idea told in two subjects, and which of the two should tell it; and for pages that contradict each other. Read the neighbour's page before judging. Not every link needs an answer: a link is due where the text speaks of the idea that the other page tells.
+> 5. **Check the reference mechanism by grep.** Internal links resolve. Nothing leaves the layer except external sources. Look for half-states, and for names with a page mentioned without a link where a link is expected. Check See also against the rules, and the index entries.
+> 6. **Subject gaps.** Territory the site leans on that no subject in the strand holds. Check `docs/positioning/subjects/` first, then the keyword-doorways inventory and `plan/` (grep), to mark each gap *planned* or *new*.
+> 7. **Dangling.** Apply the tiers; for a subject, say what weight it carries inside the layer, as for persons. For each dangling page, one line: what it holds, what in the site or the drafts could come to need it, and what weight it carries inside the layer. Give the case, not a verdict.
 >
 > Do not research or check facts against sources. Flag what looks wrong or unbacked, and move on. Findings that are systemic by page age are reported once, as counts with two or three examples, not page by page: See also against the 2026-11-25 rule, page-voice closers on May pages, award lists.
 >
@@ -129,9 +144,11 @@ Collect the slice briefings into one note in `submissions/`, in the same briefin
 > 2. **What the site asks of it, and whether it delivers:** a table with these columns: site need · where the site uses it · backed? (yes / partly / no) · where it should live.
 > 3. **Gaps:** subject gaps first, then person gaps. Each has a weight (light / recurring / load-bearing) and is marked planned or new.
 > 4. **Dangling:** in groups, one line per page, giving the layer weight and the possible future need. End each group with a one-line read of it.
-> 5. **The layer's health in the strand:** overview breadth, detail to trim, register, reference mechanism. Only real findings, each with its file and a short exact quote.
-> 6. **The three things that matter most.**
-> 7. **Notes on this brief:** what helped, what got in the way, what to change.
+> 5. **Outside the brief:** a table of the items in the third group: item · page · why it falls outside · what would be lost without it · whether another page tells it · what links to it. Above it, how many items fell in each of the three groups. Give the case, not a verdict.
+> 6. **Crosslinking:** links to add and overlaps to settle, each with both pages and the idea they share.
+> 7. **The layer's health in the strand:** overview breadth, detail to trim, register, reference mechanism. Only real findings, each with its file and a short exact quote.
+> 8. **The three things that matter most.**
+> 9. **Notes on this brief:** what helped, what got in the way, what to change.
 
 ## Tuning log
 
@@ -151,3 +168,7 @@ Collect the slice briefings into one note in `submissions/`, in the same briefin
   - Systemic findings are reported as counts.
   - Pages are assigned to strands by body links.
   - Open, for Jules: whether a subject bundle counts as needed one hop through a site-linked meta subject. The Darwinism bundle is dangling by the rule, yet it backs the evolution hub's biology and 19 persons.
+- **2026-12-28, after the cold review of the Life subject** (Jules).
+  - The Life review ran on the quality template, which leaves the site side out. Its readers asked for more pages, and none of them saw that *Life and cognition* largely repeats the Cognition subject.
+  - Added: content judged in the context of the site, with items outside it reported for removal or approval; crosslinking in both directions, with `crosslinks.md` from the script; the rings are read for the aims.
+- **2026-12-28, Life, the first subject held against the site project report** (`reviews/life-review-2026-12.md`; two readers). What worked: the demand map made without seeing the pages, and the count of words outside per page. Proposed, not yet decided: a fourth group *told elsewhere*, since on a meta subject retelling a neighbour is the commoner finding; the question "one concern, at this size?" per page before the items; a rule for entries from other traditions, which the test for a main idea cannot settle one by one; the crosslinks script per page and not only per bundle.

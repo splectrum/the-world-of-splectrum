@@ -10,7 +10,7 @@ Reviewer report of 2026-12-25 on three pages under `docs/positioning/subjects/d/
 | Darwinism the-mechanism | rewrite |
 | Darwinism common-descent | light |
 
-**State of the findings of `submissions/site-review-2026-12-24.md`, run 2d-1, on these pages.** Fixed: N2 (three domains), N25. Still open: N42 (survival of the fittest told three times), N43 (mech:36, units of selection under "Common misunderstandings"), N39 and N40 (the hub: no link to the Evolution doorway, nothing on the word or on 1859 to 1900, a heading on the landing), P10.
+**State of the findings of `reviews/site-review-2026-12-24.md`, run 2d-1, on these pages.** Fixed: N2 (three domains), N25. Still open: N42 (survival of the fittest told three times), N43 (mech:36, units of selection under "Common misunderstandings"), N39 and N40 (the hub: no link to the Evolution doorway, nothing on the word or on 1859 to 1900, a heading on the landing), P10.
 
 
 ---

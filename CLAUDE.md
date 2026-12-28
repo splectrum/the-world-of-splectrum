@@ -33,6 +33,8 @@ The site is a Jekyll site under `docs/` (live at https://splectrum.world). This 
 ## Reviews
 
 - `process/reviews/README.md` — review templates for whole parts of the site (frame, phases, brief, briefing shape, tuning log); `process/reviews/persons-and-subjects.md` the first (pilot).
+- `reviews/` — the most recent review of each part of the site (`reviews/README.md`), used as supporting information for the next.
+- `reviews/site-project-report.md` — the site as a project: content, aims, ambitions; every review takes it into account. Its template: `process/reviews/site-project-report.md`.
 
 ## Agents
 

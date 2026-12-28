@@ -58,7 +58,7 @@ In the order agreed for the review:
 5. **Engineering** (57).
 6. **Blog** (78 posts): report only.
 
-On rings, seed and reality, wording that interprets goes to Jules one point at a time. The findings of the site review on these sections are in `submissions/site-review-2026-12-24.md`, parts 2a to 2c.
+On rings, seed and reality, wording that interprets goes to Jules one point at a time. The findings of the site review on these sections are in `reviews/site-review-2026-12-24.md`, parts 2a to 2c.
 
 ## 5. Not checked at the source
 

@@ -10,6 +10,7 @@
   - the reference rules in `tone-of-voice/standards.md` § Linking.
 - **Not scored here: whether a page carries what the rest of the site leans on.** That is the layer review (`persons-and-subjects.md`), which reads the site side. The two reviews are kept apart so that each stays one reading.
 - **No source checks.** Accuracy is scored on signals from reading: dates, inferred slots, quotations attached to the wrong claim, contradictions with other layer pages found by grep. A flag goes to a research round.
+- **Taken into account:** `reviews/site-project-report.md` for what the site is about; the last scores and briefings in `reviews/quality-review-2026-12/`, for the main conversation to compare with, not shown to the reader before scoring.
 - **Models.** Woese (a scientist) and Saussure (a thinker), named in `process/page-structure.md`, are the anchor for a 5.
 
 ## The rubric
@@ -49,7 +50,7 @@ Within a verdict, pages are ordered by the number of aspects below 5, then by th
    - `plan/housekeeping/tools/check.py` for summary length, description length, references missing or unused, and repeated sentences on person pages.
 2. **Calibration slice** (one Fable reader, about 35–45k words). The two models, plus pages across the range: persons and subjects, reworked and not, landings and pieces. Compare the scores with earlier readings where they exist, without showing those readings to the reader. Tune the anchors if needed.
 3. **Slices** (one Fable reader each, at most about 45k words; about 16 for the whole layer). Group pages by strand so that say it once and the link network can be judged within a slice. Persons go with their subjects. Every slice gets the two models as anchors.
-4. **Synthesis** (main conversation). Gather the slices into one note in `submissions/`. The note gives:
+4. **Synthesis** (main conversation). Gather the slices into one note in `reviews/`. The note gives:
    - aspect averages across the layer, and per strand;
    - the verdict distribution;
    - the pages by verdict, worst first;
@@ -59,6 +60,8 @@ Within a verdict, pages are ordered by the number of aspects below 5, then by th
    - repairs go into `plan/housekeeping/pages-to-rework.md`;
    - simple fixes are applied, saying what was done;
    - accuracy flags go to a research round.
+
+5. **Keep the table current** (Jules, 2026-12-28). When a page or a subject has been reworked, it is scored again by a reader who is told neither of the rework nor of earlier scores. Its rows in `reviews/quality-review-2026-12/scores.md` are replaced, new pages are added, pages that are gone are taken out, and the totals are worked out from the rows. The briefing is kept beside the table.
 
 ## The slice brief
 
@@ -84,6 +87,14 @@ Within a verdict, pages are ordered by the number of aspects below 5, then by th
 
 ## Tuning log
 
+- **2026-12-28, Life scored again** (twelve pages, one reader; `slice-L.md`). All fine. Proposed, not yet decided: whether a thinker linked to a person page also needs a work on the page (aspect 7 has two readings, and the verdict of *The life lived* hangs on it); no point off where the statement follows the example at once (aspect 3); a title that covers the page's concern (aspect 1); which page tells an idea that is a piece's own title (aspect 6). `plan/housekeeping/tools/check.py` takes person pages only.
+
+- **2026-12-27, the Life subject** (ten pages, two readers). A second reader, who was not told the first scores, gave the same verdict on seven pages and "targeted fixes" on three the first had passed: scores differ by a point between readers, and a point can change a verdict. Three rules added for the pieces of a meta subject, which the rubric did not cover:
+  - *Aspect 6, which page tells.* Where a piece of a meta subject and a standalone subject share an idea, the standalone subject tells it; the piece gives the headline, what the idea says about its own topic, and a pointer.
+  - *Aspect 4, length and concern.* A piece has a single concern. Past about 1,500 words, or with more than one concern, ask whether it is more than one page.
+  - *Aspect 1, the opening of a piece.* It says what the page asks and why it is a question, without its landing. Where the idea comes from and who carries it is said under each idea.
+
+- **2026-12-27, after the full run.** Jules: a label is a neutral name, not a claim, and this holds for *Criticism* labels too. Aspect 3 counts them.
 - **2026-12-27, calibration** (33 pages, one Fable reader, blind to the 12-25 screening).
   - The scale holds at the top: Saussure 5.00, Woese 4.88. It separates at the bottom, where it agrees with the 12-25 screening on the subjects both read: *Critiques of progress* is the worst in both; *The mechanism*, *The word*, Git and Kafka need targeted fixes; the Darwinism landing and psychoanalysis are fine.
   - The middle is flat: 26 of 33 fine. That is why ordering within a verdict now goes by the number of aspects below 5.

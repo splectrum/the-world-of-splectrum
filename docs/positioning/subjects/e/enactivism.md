@@ -28,7 +28,7 @@ summary: "Enactivism is the view that a mind does not make an inner picture of a
 
 ## Life and mind
 
-The form of enactivism that ties mind to life is often called *autopoietic enactivism*. Thompson rejects the name, since self-production is for him only the case of the single cell. The general idea is **autonomy**: a living thing is a network of processes that keep one another going ([Thompson](#thompson-2018), 2018).
+The form of enactivism that ties mind to life is often called *autopoietic enactivism*. Thompson rejects the name, since self-production is for him only the case of the single cell. The general idea is **autonomy**: a living thing is a network of processes that keep one another going ([Thompson](#thompson-2018), 2018). Other accounts of life as a way of being organised are told under [life as organisation](/positioning/subjects/l/life/life-as-organisation/).
 
 **Sense-making.** What a living being needs gives its surroundings a meaning. Sugar is food only because there is a bacterium that can live on it ([Thompson](#thompson-2011), 2011a). The idea goes back to a talk that Varela gave in 1981 ([Hutto](#hutto-iep)).
 

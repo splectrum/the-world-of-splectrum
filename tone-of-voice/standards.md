@@ -31,7 +31,7 @@ Score each criterion 1–5 using Google PQ anchors. Comments are where the revie
 
 ### Model pages
 
-Passages the site review of 2026-12-24 (`submissions/site-review-2026-12-24.md`) found to do what the rules ask, one or two per page type, each with what it models. Point to them when writing or reviewing a page of that type. A model stays a model only while the page stays as it is: when a listed page is reworked, check its line here in the same round.
+Passages the site review of 2026-12-24 (`reviews/site-review-2026-12-24.md`) found to do what the rules ask, one or two per page type, each with what it models. Point to them when writing or reviewing a page of that type. A model stays a model only while the page stays as it is: when a listed page is reworked, check its line here in the same round.
 
 - **Person pages** (Jules, 2026-12-24): the whole page is the model. Woese (`persons/w/woese.md`) for a scientist: what he found, how, and what it changed, in plain words with few quotations. Saussure (`persons/s/saussure.md`) for a thinker: each idea under its usual name, stated before its example, criticism kept to what shapes how he is read.
 - **Subject pages.** The Evolution doorway: *Progress and direction*, *Darwin on both sides* and the paragraph after it, for a dispute over a text: the text quoted against, for and both together, then its two readers, no ruling; *Economic change* for attribution by work and year throughout. *Category theory of language* l.38–48: a dispute in both sides' own words, the wider field placed after it. Thermodynamics, *Information and computation* l.36–42: a dispute by work and year, the conceding party quoted.

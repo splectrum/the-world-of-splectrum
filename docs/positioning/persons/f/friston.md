@@ -91,4 +91,4 @@ summary: "Karl Friston is a British neuroscientist who holds that brains, and al
 
 ---
 
-See also: [Life and cognition](/positioning/subjects/l/life/life-and-cognition/) · [Cognition and biology](/positioning/subjects/c/cognition/philosophy/biology/)
+See also: [Cognition and biology](/positioning/subjects/c/cognition/philosophy/biology/)

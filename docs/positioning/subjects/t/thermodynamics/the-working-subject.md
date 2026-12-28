@@ -47,7 +47,7 @@ Chemists use thermodynamics to find out whether a reaction can go, engineers to 
 
 ## A thermodynamics of life?
 
-That cells keep to the laws of thermodynamics is one thing; whether these laws can say what life *is*, or why it arose, is another, and disputed.
+That cells keep to the laws of thermodynamics is one thing; whether these laws can say what life *is*, or why it arose, is another, and disputed. Accounts of life that start from energy are told under [life and energy](/positioning/subjects/l/life/life-and-energy/).
 
 **Negative entropy.** Living things keep up their order by feeding on "negative entropy", wrote [Erwin Schrödinger](/positioning/persons/s/schrodinger/) ([1944](#schrodinger-1944)); in a later note he said that among physicists he would have spoken of free energy. Linus Pauling found his thermodynamics vague ([Phillips](#phillips-2021), 2021).
 

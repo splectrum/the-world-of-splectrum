@@ -6,6 +6,7 @@ Usage: python3 -I process/reviews/linkmap.py <out-dir>   (run from the repo root
 Writes to <out-dir>:
   linkmap.json        one row per person/subject page: lastmod, words, inbound counts per source group
   tiers.md            persons and subject bundles by tier, readable
+  crosslinks.md       per subject bundle: subjects and persons linked to, whether they link back, and unanswered inbound links
   slugs.md            person slug -> title, for same-surname checks
   refchecks.md        reference mechanism: links leaving the layer, broken layer links,
                       external (Wikipedia/SEP) links on a name that has a person page (half-states; check by hand)
@@ -108,6 +109,25 @@ with open(os.path.join(out, 'tiers.md'), 'w') as f:
         bt[t].append(f"{k.split('/')[-2]} ({len(xs)}p, {sum(x['words'] for x in xs)}w)")
     for t in sorted(bt):
         f.write(f'## Subject bundles, {t}: {len(bt[t])}\n\n' + ', '.join(sorted(bt[t])) + '\n\n')
+
+# Crosslinks: a subject bundle (hub and pieces, first folder under the letter) or a person is one node.
+def node(u):
+    return '/'.join(u.split('/')[:5]) + '/'
+
+pairs = collections.defaultdict(set)
+for u, row in ((r['url'], r) for r in rows):
+    for g in ('person', 'subject'):
+        for p in inb[u][g]:
+            if node(url(p)) != node(u):
+                pairs[node(url(p))].add(node(u))
+short = lambda us: ', '.join(sorted(('p:' if '/persons/' in x else '') + x.split('/')[-2] for x in us)) or 'none'
+with open(os.path.join(out, 'crosslinks.md'), 'w') as f:
+    f.write('# Crosslinks per subject bundle\n\nPersons are marked p:. Candidates to read, not faults: a link needs no answer '
+            'unless the other page speaks of the same idea.\n\n')
+    for s in sorted({node(r['url']) for r in rows if r['kind'] == 'subject'}):
+        to, fro = pairs[s], {a for a, bs in pairs.items() if s in bs}
+        f.write(f"## {s.split('/')[-2]}\n\n- Both ways: {short(to & fro)}\n- Links to, no link back: {short(to - fro)}\n"
+                f"- Linked from, not answered: {short(fro - to)}\n\n")
 
 names = {}
 for r in rows:

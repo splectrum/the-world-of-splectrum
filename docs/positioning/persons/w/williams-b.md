@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-27
 title: "Bernard Williams (1929–2003)"
 description: "Bernard Williams, British moral philosopher: integrity, internal reasons, moral luck, thick concepts, the morality system, truthfulness, political realism."
 summary: "Bernard Williams was a British philosopher who argued that ethical life is richer than any theory of morality."
@@ -21,6 +21,8 @@ summary: "Bernard Williams was a British philosopher who argued that ethical lif
 **The critique of utilitarianism.** Utilitarianism asks which outcome is best and, Williams objects, cannot say why it matters *who* acts. In one of Williams's examples ([1973](#williams-1973)) a captain offers to spare nineteen of twenty prisoners if a visitor, Jim, shoots one of them himself. In another George, a chemist opposed to chemical weapons, is offered a post developing them, which will otherwise go to someone more zealous. Williams does not say that the utilitarian answers are wrong. He says that they miss something. If only results count, I am answerable for what others do and I fail to prevent just as much as for what I do; he called this *negative responsibility*.
 
 **Integrity.** What it misses is *integrity*, the wholeness of a person whose acts come from their own deep commitments. To demand that George drop his whenever the sum comes out differently turns him into a channel through which everybody's wishes flow. Williams later called such commitments *ground projects*: they give a person a reason to go on living ([1981](#williams-1981)). Impartial morality, he argued, can also ask for a thought where none belongs. A man who can save only one of two people, and stops to ask whether he may save his wife, has had "one thought too many".
+
+**The tedium of immortality.** Some desires a person has only if they are to live on, such as the desire for food. Others give them a reason to live on at all, and these Williams calls *categorical desires*. A death that cuts them short is a misfortune. But whoever lived for ever would in the end lose them, and boredom would set in, so it is good that we are mortal ([1973](#williams-1973c), as told by [Luper](#luper-2026)). The question is told under [the end of life](/positioning/subjects/l/life/the-end-of-life/).
 
 **Conflicts of obligation.** When two obligations conflict, the one that is not followed does not disappear, and it is rational to regret it ([1965](#williams-1973b)). He and Michael Stocker took such regret to show that values are of different kinds ([Mason](#mason-2023)), a question told under [pluralism](/positioning/subjects/p/pluralism/the-dimensions/). With [Isaiah Berlin](/positioning/persons/b/berlin/) he argued ([1994](#berlin-1994)) that when no value always comes first, reason can still have something to say in the single case.
 
@@ -58,12 +60,14 @@ summary: "Bernard Williams was a British philosopher who argued that ethical lif
 
 - <span id="berlin-1994"></span>**[Berlin, Isaiah](/positioning/persons/b/berlin/)** and Bernard Williams (1994). [Pluralism and liberalism: a reply](https://berlin.wolf.ox.ac.uk/published_works/singles/ReplytoCrowder.pdf). *Political Studies* 42(2): 306–309.
 - <span id="korsgaard-1986"></span>**[Korsgaard, Christine](https://en.wikipedia.org/wiki/Christine_Korsgaard)** (1986). [Skepticism about practical reason](https://doi.org/10.2307/2026464). *The Journal of Philosophy* 83(1): 5–25.
+- <span id="luper-2026"></span>**Luper, Steven** (2026). [Death](https://plato.stanford.edu/entries/death/). *Stanford Encyclopedia of Philosophy* (first published 22 May 2002; revised 28 July 2026).
 - <span id="mason-2023"></span>**Mason, Elinor** (2023). [Value pluralism](https://plato.stanford.edu/entries/value-pluralism/). *Stanford Encyclopedia of Philosophy* (first published 20 June 2006; substantive revision 4 June 2023).
 - <span id="mcdowell-1995"></span>**[McDowell, John](https://en.wikipedia.org/wiki/John_McDowell)** (1995). [Might there be external reasons?](https://doi.org/10.1017/CBO9780511621086.006) In J. E. J. Altham and Ross Harrison (eds), *World, Mind, and Ethics: Essays on the Ethical Philosophy of Bernard Williams*. Cambridge: Cambridge University Press, 68–85.
 - <span id="rorty-2002"></span>**[Rorty, Richard](/positioning/persons/r/rorty/)** (2002). [To the sunlit uplands](https://www.lrb.co.uk/the-paper/v24/n21/richard-rorty/to-the-sunlit-uplands). *London Review of Books* 24(21).
 - <span id="williams-1972"></span>**Williams, Bernard** (1972). *Morality: An Introduction to Ethics*. Cambridge: Cambridge University Press.
 - <span id="williams-1973"></span>**Williams, Bernard** (1973a). A critique of utilitarianism. In [J. J. C. Smart](https://en.wikipedia.org/wiki/J._J._C._Smart) and Bernard Williams, [*Utilitarianism: For and Against*](https://doi.org/10.1017/CBO9780511840852). Cambridge: Cambridge University Press.
 - <span id="williams-1973b"></span>**Williams, Bernard** (1973b). Ethical consistency (1965). In [*Problems of the Self*](https://doi.org/10.1017/CBO9780511621253). Cambridge: Cambridge University Press, 166–186.
+- <span id="williams-1973c"></span>**Williams, Bernard** (1973c). The Makropulos case: reflections on the tedium of immortality. In [*Problems of the Self*](https://doi.org/10.1017/CBO9780511621253). Cambridge: Cambridge University Press, 82–100.
 - <span id="williams-1976"></span>**Williams, Bernard** and [Thomas Nagel](/positioning/persons/n/nagel/) (1976). [Moral luck](https://doi.org/10.1093/aristoteliansupp/50.1.115). *Proceedings of the Aristotelian Society*, Supplementary Volume 50: 115–152.
 - <span id="williams-1981"></span>**Williams, Bernard** (1981). [*Moral Luck*](https://doi.org/10.1017/CBO9781139165860). Cambridge: Cambridge University Press. Includes "Persons, character and morality", "Moral luck" and "Internal and external reasons".
 - <span id="williams-1985"></span>**Williams, Bernard** (1985). *Ethics and the Limits of Philosophy*. London: Fontana.

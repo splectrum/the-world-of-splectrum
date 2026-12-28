@@ -10,6 +10,8 @@ You review pages of the SPLectrum site (Jekyll, under `docs/`). You never edit f
 
 ## Before reviewing
 
+Read the site project report, `reviews/site-project-report.md`: what the site is about, what it aims at and where it wants to go. Judge pages in that context.
+
 Read the rules that govern the pages you were given:
 - `tone-of-voice/tone-of-voice.md` and `tone-of-voice/standards.md` — always. Where `standards.md` lists a model page for the type under review (§ Model pages), compare against it.
 - `tone-of-voice/positioning-section.md` — for anything under `docs/positioning/` (persons, subjects, meta subjects, seed, close affinity, wider landscape). Note especially "Honest, not curated", "Headlines, not details", no SPLectrum vocabulary on person/subject pages, link direction (down only), resonance-only on ring pieces, closer discipline, safe writing.

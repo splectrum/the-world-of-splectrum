@@ -20,7 +20,7 @@ The word *autopoiesis* is made from Greek, *auto* = self, *poiesis* = making: wh
 
 ## The theory
 
-**Autopoiesis.** A living system is a network of processes that continuously produces the components that in turn produce the network. In a cell, molecules form the membrane, and the membrane holds the molecules together so that they can go on forming it. For Maturana and Varela this is both necessary and sufficient for being alive ([1980](#maturana-1980)).
+**Autopoiesis.** A living system is a network of processes that continuously produces the components that in turn produce the network. In a cell, molecules form the membrane, and the membrane holds the molecules together so that they can go on forming it. For Maturana and Varela this is both necessary and sufficient for being alive ([1980](#maturana-1980)). Other accounts of this kind are told under [life as organisation](/positioning/subjects/l/life/life-as-organisation/).
 
 **Operational closure** means that the processes of a system depend on each other and together make it a unit; Varela ([1979](#varela-1979)) spoke of *organizational closure*. Autopoiesis is the special case in which the system produces its own components. On the theory nothing outside can determine the operations of such a system; outside events can only *perturb* it. This is not isolation. The system is materially and energetically open; closure is at the level of organisation, not exchange. A cell imports molecules and exports waste, but its metabolic organisation refers only to itself.
 

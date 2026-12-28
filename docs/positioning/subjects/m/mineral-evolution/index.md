@@ -26,11 +26,11 @@ The authors name three things that brought forth new species. **Concentration**:
 
 ## Life and minerals
 
-The nonliving world is no mere stage for life, Hazen writes: "The actors renovated their theater along the way" ([2010](#hazen-2010b)). The clearest case is oxygen: microbes set it free (the **Great Oxidation Event**), and the surface of the earth rusted.
+The nonliving world is no mere stage for life, Hazen writes: "The actors renovated their theater along the way" ([2010](#hazen-2010b)). The clearest case is oxygen: microbes set it free (the **Great Oxidation Event**), and the surface of the earth rusted. What else life has made of the planet is told under [life and alive](/positioning/subjects/l/life/life-and-alive/#life-and-the-planet).
 
 In 2008 the authors thought that most minerals may go back to life, directly or indirectly. [Hazen and Shaunna Morrison](#hazen-2022) (2022) then went through the ways in which each of more than five thousand species can arise: life has a part in almost half, about a third arise through life alone, and water has a part in four of five.
 
-The influence may also run from minerals to life. On some accounts of how life began, a planet must have gone through some of these stages first ([2008](#hazen-2008)). Hazen and colleagues found in 2001 that some faces of calcite crystals hold more of the left-handed form of an amino acid and others more of the right-handed one, which may bear on how life began (told on [Hazen's page](/positioning/persons/h/hazen/)). A planet's minerals might also show whether it has had life ([Hazen](#hazen-2010b), 2010).
+The influence may also run from minerals to life. On some accounts of how life began, a planet must have gone through some of these stages first ([2008](#hazen-2008)). Hazen and colleagues found in 2001 that some faces of calcite crystals hold more of the left-handed form of an amino acid and others more of the right-handed one, which may bear on how life began (told on [Hazen's page](/positioning/persons/h/hazen/)). The proposals on how life began are told under [how life began](/positioning/subjects/l/life/how-life-began/). A planet's minerals might also show whether it has had life ([Hazen](#hazen-2010b), 2010).
 
 ---
 

@@ -2,7 +2,8 @@
 
 ## Where
 
-- **`submissions/`** — captures of discussion and discussion findings not yet placed: an idea from the author, a review synthesis, a capture before research. One file per piece of work.
+- **`submissions/`** — captures of discussion and discussion findings not yet placed: an idea from the author, a capture before research. One file per piece of work.
+- **`reviews/`** — the most recent review of each part of the site, supporting information for the next (`reviews/README.md`; Jules, 2026-12-28). A new run replaces the old one, also when its findings are worked off.
 - **`plan/<topic>/`** — plan documents and research notes for a topic being built. One folder per topic, named in `scheduled-tasks.md`.
 - **Improvement reports** from deep research (Jules, 2026-12-22) live in their topic's folder: `plan/<topic>/<subject>-coverage.md` for a built meta subject, `<subject>-scoping.md` for a planned one, the research notes behind them in `plan/<topic>/deep-research/`; the subjects audit and the missing-subjects report in `plan/subjects/`. Each report's improvement plan goes into the meta subject's own plan file, to be done. A folder sorted by origin (one run, one agent, one date) beside the topic folders is not kept (2026-12-23).
 - Research notes and captures stand alone (`process/working-rules.md` § Working documents). The only linking layer is `scheduled-tasks.md`.
