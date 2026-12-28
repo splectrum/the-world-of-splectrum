@@ -32,6 +32,7 @@ The results of reviews live in `reviews/`, the most recent one of each kind (Jul
 | The site as a project: content, aims, ambitions (a report, not a review) | `site-project-report.md` | first run 2026-12-28 |
 | Persons and subjects: what the site needs from the layer | `persons-and-subjects.md` | pilot, 2026-12-27: tested on the evolution strand, tuned |
 | Persons and subjects: quality of each page, scored per aspect | `persons-and-subjects-quality.md` | pilot, 2026-12-27: calibration |
+| The collection of subjects: which stand alone, which are a subsection, which are displayed | `collection-of-subjects.md` | first run 2026-12-28 |
 | Seed and reality (SPLectrum's own voice) | — | planned |
 | Rings: seed ring, close affinity, wider landscape | — | planned |
 | Top row and Real Life (home, About, HAICC, P2P, the 101) | — | planned |
