@@ -22,7 +22,7 @@ What Darwin explained is now called [evolution](/positioning/subjects/e/evolutio
 
 **Artificial selection.** Breeders keep the animals that have what they want and breed from them, and small differences add up over generations. In this way all the breeds of domestic pigeon came from the rock pigeon. Darwin begins with this in the *Origin*, since it shows on a small scale what selection can do.
 
-**Natural selection and the struggle for existence.** In nature no one chooses. But, as Darwin found in 1838 on reading [Thomas Malthus](/positioning/persons/m/malthus/) on population, more living things are born than can live. Those with a helpful difference have a better chance of surviving and leaving young, and their young tend to inherit the difference. *Struggle* is meant in a wide sense: a plant at the edge of a desert struggles against drought, and living things depend on one another in many ways. From 1868, and in the *Origin* from the [fifth edition](#darwin-1869) (1869), Darwin also used [Herbert Spencer](/positioning/persons/s/spencer/)'s phrase *survival of the fittest*, which Wallace had recommended to him ([1866](#darwin-1866)). More is told under [the mechanism](/positioning/subjects/d/darwinism/the-mechanism/).
+**Natural selection and the struggle for existence.** In nature no one chooses. But, as Darwin found in 1838 on reading [Thomas Malthus](/positioning/persons/m/malthus/) on population, more living things are born than can live. Those with a helpful difference have a better chance of surviving and leaving young, and their young tend to inherit the difference. *Struggle* is meant in a wide sense: a plant at the edge of a desert struggles against drought, and living things depend on one another in many ways. How he came to use [Herbert Spencer](/positioning/persons/s/spencer/)'s phrase *survival of the fittest* is told under [the mechanism](/positioning/subjects/d/darwinism/the-mechanism/).
 
 **Gradual change.** Selection works on many small differences, so that species change slowly and by degrees, a view later called *gradualism*. Even an eye can arise in this way, if each step was of use to its owner, and among living animals there are eyes of every degree. Darwin named two findings that would destroy his theory: a complex organ that could not have been formed by "numerous, successive, slight modifications", and a structure formed for the exclusive good of another species ([*Origin*](#darwin-1859), ch. VI). The second bears on [mutualism](/positioning/subjects/m/mutualism/biology/).
 
@@ -40,19 +40,13 @@ What Darwin explained is now called [evolution](/positioning/subjects/e/evolutio
 
 **Divergence of character.** Descendants that differ can live in more ways and places than descendants that are all alike. Selection therefore favours difference, and one kind becomes many.
 
-**Homology.** The human hand, the leg of the horse, the paddle of the porpoise and the wing of the bat are built on the same pattern, though they do quite different work. Descent from a common ancestor explains this. The likeness of embryos, and of neighbouring species on neighbouring islands, such as the mocking-thrushes of the Galápagos, is explained in the same way.
-
-**The entangled bank.** The *Origin* closes with the picture of a bank covered with plants, birds, insects and worms, all different and all dependent on each other, and all produced by laws that are still at work.
+**Homology.** The human hand, the leg of the horse, the paddle of the porpoise and the wing of the bat are built on the same pattern, though they do quite different work. Descent from a common ancestor explains this. The likeness of embryos, and of neighbouring species on neighbouring islands, such as the mocking-thrushes of the Galápagos, is explained in the same way. The *Origin* closes with a picture of what has come of all this: a bank covered with plants, birds, insects and worms, all different and all dependent on each other, and all produced by laws that are still at work.
 
 ---
 
 ## Inheritance
 
-How features are inherited Darwin did not know, and said so.
-
-**Use and disuse.** He believed that the effects of using or not using an organ could be passed on, as [Jean-Baptiste Lamarck](/positioning/persons/l/lamarck/) had, but gave them a smaller part than selection.
-
-**Pangenesis.** To explain heredity he offered this hypothesis in 1868: all parts of the body give off tiny grains, *gemmules*, which gather in the reproductive cells ([*Variation*](#darwin-1868)). The hypothesis did not last. How natural selection was joined to genetics is told under [integration with genetics](/positioning/subjects/d/darwinism/integration-with-genetics/).
+**Pangenesis.** How features are inherited Darwin did not know, and said so. He believed, as [Jean-Baptiste Lamarck](/positioning/persons/l/lamarck/) had, that the effects of using or not using an organ could be passed on, but gave them a smaller part than selection. To explain heredity he offered this hypothesis in 1868: all parts of the body give off tiny grains, *gemmules*, which gather in the reproductive cells ([*Variation*](#darwin-1868)). The hypothesis did not last. How natural selection was joined to genetics is told under [integration with genetics](/positioning/subjects/d/darwinism/integration-with-genetics/).
 
 ---
 
@@ -64,7 +58,7 @@ How features are inherited Darwin did not know, and said so.
 
 **The moral sense.** Any animal that lives with others and feels with them would, once its intellect had grown enough, acquire a conscience, though not necessarily ours. Darwin noted that care for the weak lets them have children too, and thought this harmful to the race, but held that to refuse help would cost "the noblest part of our nature" ([*Descent*](#darwin-1871), vol. 1). What others made of such passages is told under [social Darwinism](/positioning/subjects/d/darwinism/social-darwinism/).
 
-**Language.** Languages and species, Darwin observed, both develop gradually, and the proofs for this are "curiously the same". On the origin of articulate language he refers to [August Schleicher](/positioning/persons/s/schleicher/). He also supposed that human ancestors used musical tones in courtship before they could speak, an idea that [Tecumseh Fitch](/positioning/persons/f/fitch/) has taken up as *musical protolanguage*.
+**Language.** Languages and species, Darwin observed, both develop gradually, and the proofs for this are "curiously the same" ([*Descent*](#darwin-1871), vol. 1). On the origin of articulate language he refers to [August Schleicher](/positioning/persons/s/schleicher/). He also supposed that human ancestors used musical tones in courtship before they could speak, an idea that [Tecumseh Fitch](/positioning/persons/f/fitch/) has taken up as *musical protolanguage*.
 
 **The expression of emotions.** Expressions too have a history, and are shared in part with other animals. Some come from habits that were once useful, some are the direct effect of the nerves, and some are simply the opposite of another expression: a dog that greets its master does with its whole body the reverse of what an angry dog does (*antithesis*). The chief human expressions are the same all over the world ([*The Expression of the Emotions*](#darwin-1872), 1872).
 
@@ -76,14 +70,13 @@ How features are inherited Darwin did not know, and said so.
 
 **Design.** The botanist [Asa Gray](#gray-1860) suggested that the variations themselves might be guided by a designer. Darwin [answered](#darwin-1868) that nobody thinks the variations with which pigeon breeders work were arranged for their purposes, so that there is no reason to think it of those in nature.
 
-**Female choice and the human mind.** Wallace did not accept that females choose by beauty ([1889](#wallace-1889)), and held that selection alone could not have produced the human mind ([1870](#wallace-1870)).
+**Wallace's limits to selection.** On two points Wallace parted from Darwin. The ornaments of males come from their vigour, he held, and not from a choice that females make by beauty ([1889](#wallace-1889)). And selection alone could not have produced the human brain, which was in his view guided by "a superior intelligence" ([1870](#wallace-1870)). Darwin saw no need for this, as is told on [Wallace's page](/positioning/persons/w/wallace/).
 
 ---
 
 ## References
 
 - <span id="darwin-1859"></span>**Darwin, Charles** (1859). [*On the Origin of Species by Means of Natural Selection, or the Preservation of Favoured Races in the Struggle for Life*](https://darwin-online.org.uk/content/frameset?itemID=F373&viewtype=text&pageseq=1). London: John Murray.
-- <span id="darwin-1866"></span>**Darwin, Charles** (1866). [Letter to A. R. Wallace, 5 July 1866](https://www.darwinproject.ac.uk/view/letters/DCP-LETT-5145). Darwin Correspondence Project, letter no. 5145.
 - <span id="darwin-1868"></span>**Darwin, Charles** (1868). *The Variation of Animals and Plants under Domestication*, 2 vols ([vol. 1](https://darwin-online.org.uk/converted/published/1868_Variation_F877/1868_Variation_F877.1.html), [vol. 2](https://darwin-online.org.uk/converted/published/1868_Variation_F877/1868_Variation_F877.2.html)). London: John Murray.
 - <span id="darwin-1869"></span>**Darwin, Charles** (1869). [*On the Origin of Species by Means of Natural Selection, or the Preservation of Favoured Races in the Struggle for Life*](https://darwin-online.org.uk/content/frameset?itemID=F387&viewtype=text&pageseq=1), 5th edition. London: John Murray.
 - <span id="darwin-1871"></span>**Darwin, Charles** (1871). *The Descent of Man, and Selection in Relation to Sex*, [vol. 1](https://darwin-online.org.uk/content/frameset?itemID=F937.1&viewtype=text&pageseq=1) and [vol. 2](https://darwin-online.org.uk/content/frameset?itemID=F937.2&viewtype=text&pageseq=1). London: John Murray.

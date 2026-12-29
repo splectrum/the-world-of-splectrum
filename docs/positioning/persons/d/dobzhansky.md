@@ -12,7 +12,7 @@ summary: "Theodosius Dobzhansky was a Ukrainian-American geneticist who joined t
 
 {% include person-summary.html %}
 
-[Dobzhansky](https://en.wikipedia.org/wiki/Theodosius_Dobzhansky) was born in Nemyriv, Ukraine, in 1900, and studied in Kiev. In 1927 he went to New York to work with the geneticist T. H. Morgan, and soon after moved with him to California. He was professor at Columbia University from 1940 to 1962, then at the Rockefeller Institute, and finally taught at Davis, California. He died there in 1975. [Richard Lewontin](/positioning/persons/l/lewontin/) was his student.
+[Dobzhansky](https://en.wikipedia.org/wiki/Theodosius_Dobzhansky) was born in Nemyriv, Ukraine, in 1900, and studied in Kiev. In 1927 he went to New York to work with the geneticist [T. H. Morgan](/positioning/persons/m/morgan/), and soon after moved with him to California. He was professor at Columbia University from 1940 to 1962, then at the Rockefeller Institute, and finally taught at Davis, California. [Richard Lewontin](/positioning/persons/l/lewontin/) was his student. He died in 1975.
 
 ---
 
@@ -32,11 +32,9 @@ summary: "Theodosius Dobzhansky was a Ukrainian-American geneticist who joined t
 
 **Isolating mechanisms** is Dobzhansky's name for whatever keeps species from exchanging genes ([1937](#dobzhansky-1937); [Francisco Ayala and Walter Fitch](#ayala-1997)). They may live in different places, or not mate with each other. Or their offspring die, or are sterile.
 
-**The biological species concept.** A species is for Dobzhansky a group whose members can breed with one another, but not with other such groups ([1935](#dobzhansky-1935)). [Ernst Mayr](/positioning/persons/m/mayr/) gave this its best-known form in 1942.
+**The biological species concept.** A species is for Dobzhansky a group whose members can breed with one another, but not with other such groups ([1935](#dobzhansky-1935)). [Ernst Mayr](/positioning/persons/m/mayr/) gave this its best-known form ([1942](#mayr-1942)).
 
-**Allopatric speciation** is the forming of a new species where populations are cut off from one another, by a mountain or by the sea. While they are apart they change in different ways, and when they meet again their offspring may be sterile ([Coyne](#coyne-2016)).
-
-**The Dobzhansky–Muller model** explains how the hybrids of two species can be sterile, although selection works against sterility. Two populations that live apart change in different genes. Each change does no harm where it arises. Only when they meet, in the hybrid, do they not fit together. Dobzhansky tested this in 1936 on two kinds of *Drosophila pseudoobscura* ([Coyne](#coyne-2016)). William Bateson had had the thought before him, in 1909.
+**The Dobzhansky–Muller model** explains how the hybrids of two species can be sterile, although selection works against sterility. New species mostly arise where populations are cut off from one another, by a mountain or by the sea (*allopatric speciation*, told under [Mayr](/positioning/persons/m/mayr/)). While they are apart they change in different genes. Each change does no harm where it arises. Only when they meet, in the hybrid, do they not fit together. Dobzhansky tested this in 1936 on two kinds of *Drosophila pseudoobscura* ([Coyne](#coyne-2016)). [William Bateson](/positioning/persons/b/bateson-w/) had had the thought before him, in 1909, and H. J. Muller later worked it out further ([H. Allen Orr](#orr-1996), 1996).
 
 ---
 
@@ -50,7 +48,7 @@ summary: "Theodosius Dobzhansky was a Ukrainian-American geneticist who joined t
 
 ## Criticism
 
-**Most variation is not held by selection.** Against the balance view, later data on whole genomes favour Muller's side, concluded [Charlesworth and others](#charlesworth-2016) (2016): selection keeps several forms of a gene only in a small minority of cases.
+**The outcome of the balance debate.** Against the balance view, later data on whole genomes favour Muller's side, concluded [Charlesworth and others](#charlesworth-2016) (2016): selection keeps several forms of a gene only in a small minority of cases.
 
 ---
 
@@ -64,3 +62,5 @@ summary: "Theodosius Dobzhansky was a Ukrainian-American geneticist who joined t
 - <span id="dobzhansky-1948"></span>**Dobzhansky, Theodosius** (1948). [Genetics of natural populations. XVI. Altitudinal and seasonal changes produced by natural selection in certain populations of *Drosophila pseudoobscura* and *Drosophila persimilis*](https://doi.org/10.1093/genetics/33.2.158). *Genetics* 33(2): 158–176.
 - <span id="dobzhansky-1973"></span>**Dobzhansky, Theodosius** (1973). [Nothing in biology makes sense except in the light of evolution](https://doi.org/10.2307/4444260). *The American Biology Teacher* 35(3): 125–129.
 - <span id="lewontin-1966"></span>**[Lewontin, Richard C.](/positioning/persons/l/lewontin/)** and John L. Hubby (1966). [A molecular approach to the study of genic heterozygosity in natural populations. II. Amount of variation and degree of heterozygosity in natural populations of *Drosophila pseudoobscura*](https://doi.org/10.1093/genetics/54.2.595). *Genetics* 54(2): 595–609.
+- <span id="mayr-1942"></span>**[Mayr, Ernst](/positioning/persons/m/mayr/)** (1942). *Systematics and the Origin of Species from the Viewpoint of a Zoologist*. New York: Columbia University Press.
+- <span id="orr-1996"></span>**Orr, H. Allen** (1996). [Dobzhansky, Bateson, and the genetics of speciation](https://doi.org/10.1093/genetics/144.4.1331). *Genetics* 144(4): 1331–1335.

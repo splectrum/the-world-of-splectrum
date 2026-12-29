@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-29
 title: "David Deutsch (1953–)"
 description: "David Deutsch: the universal quantum computer, the Church–Turing–Deutsch principle, many worlds, constructor theory and good explanations."
 summary: "David Deutsch is a British physicist who described a universal quantum computer, and holds that physics should say which changes are possible and which are not."
@@ -18,15 +18,13 @@ summary: "David Deutsch is a British physicist who described a universal quantum
 
 ## Computation
 
-**The universal quantum computer.** [Alan Turing](/positioning/persons/t/turing/)'s machine is in one definite state at every step. Deutsch described a machine that can be in many states at once (*superposition*), and that can do whatever any quantum computer can ([1985](#deutsch-1985)). [Paul Benioff](#benioff-1980) (1980) and [Richard Feynman](/positioning/persons/f/feynman/) ([1982](#feynman-1982)) had gone before. In Deutsch's view Benioff's model still worked like an ordinary computer, and Feynman's was a simulator and not a computer that can be programmed ([1985](#deutsch-1985)).
+**The universal quantum computer.** [Alan Turing](/positioning/persons/t/turing/)'s machine is in one definite state at every step. Deutsch described a machine that can be in many states at once (*superposition*), and that can do whatever any quantum computer can ([1985](#deutsch-1985)). [Paul Benioff](#benioff-1980) (1980) and [Richard Feynman](/positioning/persons/f/feynman/) ([1982](#feynman-1982)) had gone before. In Deutsch's view Benioff's model still worked like an ordinary computer, and Feynman's was a simulator and not a computer that can be programmed ([1985](#deutsch-1985)). Later he showed that one kind of basic step (*quantum gate*), used often enough, is all that is needed to build any such machine ([1989](#deutsch-1989)).
 
 **The Church–Turing–Deutsch principle.** Turing asked what a person can work out by rule. Deutsch asked what nature can compute ([Jack Copeland](#copeland-2023)). His principle says that "every finitely realizable physical system can be perfectly simulated by a universal model computing machine operating by finite means" ([1985](#deutsch-1985)). He himself called it the *Church–Turing principle*. The quantum computer, he argued, is such a machine, though he gave no proof ([Copeland](#copeland-2023)).
 
-**Quantum parallelism** is the working of one run on many inputs at once. Only one result can be read. If a task is split into parts that all run at once, he showed, no time is saved on average. The gain lies in special cases ([1985](#deutsch-1985)).
+**Quantum parallelism.** A quantum computer can work on many inputs in one run, but when the run is over only one result can be read. What use is it then to have worked on all of them? If a task is simply split into parts that run at once, Deutsch showed, no time is saved on average. The gain lies in special cases ([1985](#deutsch-1985)).
 
-**Deutsch's algorithm** asks whether two values are equal. A quantum computer can tell by asking once instead of twice. In 1985 this worked only half the time. With Richard Jozsa he then gave a method for long lists (the *Deutsch–Jozsa algorithm*) that is always right, and far faster than any classical method that is always right ([1992](#deutsch-1992)).
-
-**Quantum networks.** One kind of gate is enough to build any quantum computer ([1989](#deutsch-1989)).
+**Deutsch's algorithm** is such a case. Take a function with two possible inputs, and ask only whether it gives the same output for both. An ordinary computer has to try both inputs. The quantum computer needs one run, because it is asked how the two outputs compare and not what they are. At first the method gave an answer only half the time ([1985](#deutsch-1985)). With Richard Jozsa Deutsch extended it to any number of inputs, so that it is always right, and far faster than any ordinary method that is always right (*Deutsch–Jozsa algorithm*, [1992](#deutsch-1992)).
 
 ---
 
@@ -36,23 +34,19 @@ summary: "David Deutsch is a British physicist who described a universal quantum
 
 **Probability as betting.** A reasonable person who accepts quantum theory without its rule of probability (the *Born rule*) will still bet by the usual probabilities, he argued ([1999](#deutsch-1999)). Defenders of many worlds, David Wallace among them, use this to say what probability can mean if all results occur. More is told under [David Wallace](/positioning/persons/w/wallace-d/).
 
-**It from qubit.** Against [John Wheeler](/positioning/persons/w/wheeler/)'s idea that physics can be derived from information, Deutsch holds that what counts as computable is itself settled by the laws of physics ([2004](#deutsch-2004)).
+**Information and physics.** [John Wheeler](/positioning/persons/w/wheeler/) thought that physics can be derived from information. For Deutsch it is the other way round. What a computer can do depends on what the laws of physics allow, and so these laws settle even what counts as computable ([2004](#deutsch-2004)).
 
 **Constructor theory** is his proposal that the laws of physics should say which changes are possible, which are not, and why, instead of what will happen from a given start. A *constructor* brings about a change and can do so again, as a catalyst does ([2013](#deutsch-2013)). With Chiara Marletto he built a theory of information on it ([2015](#deutsch-2015)).
 
-**Four strands.** Quantum theory, evolution, computation and [Karl Popper](/positioning/persons/p/popper/)'s theory of knowledge explain one another, he argues ([*The Fabric of Reality*](#deutsch-1997), 1997).
-
-**Good explanations.** All progress, on his account, comes from the search for good explanations, and need have no end ([*The Beginning of Infinity*](#deutsch-2011), 2011).
+**Good explanations.** To predict what will happen is for Deutsch not enough; science should say why. From [Karl Popper](/positioning/persons/p/popper/) he takes the view that knowledge grows by guesses that are open to criticism. Popper's theory of knowledge, quantum theory, evolution and computation explain one another, he argues, and together they give one picture of the world ([*The Fabric of Reality*](#deutsch-1997), 1997). All progress comes on his account from the search for good explanations, and need have no end ([*The Beginning of Infinity*](#deutsch-2011), 2011).
 
 ---
 
 ## Criticism
 
-**A quantum computer needs only one universe.** It takes fewer and cleverer steps, not more, argued [Andrew Steane](#steane-2003) (2003).
+**Many worlds and computing.** Does a quantum computer need many worlds? One is enough, argued [Andrew Steane](#steane-2003) (2003). The machine does not do more calculations at once, but gets by with fewer, because it can handle how things are related without working out each of them. [Michael Cuffaro](#cuffaro-2012) (2012) adds that there is a kind of quantum computer (the *cluster-state* computer) that the story of parallel worlds does not fit.
 
-**Separate worlds cannot always be found.** In one kind of quantum computer there are none to pick out, argued [Michael Cuffaro](#cuffaro-2012) (2012).
-
-**The Church–Turing thesis needs no physics.** It is about rules that a person can follow, argued [Christopher Timpson](#timpson-2013) (2013).
+**The Church–Turing thesis and physics.** Turing's thesis is about rules that a person can follow, argued [Christopher Timpson](#timpson-2013) (2013). It says nothing about what nature can do, and so Deutsch's principle is a different claim and not the physical ground of the old one.
 
 ---
 

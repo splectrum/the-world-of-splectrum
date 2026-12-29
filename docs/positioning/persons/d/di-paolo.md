@@ -1,9 +1,9 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-29
 title: "Ezequiel Di Paolo (1970–)"
 description: "Ezequiel Di Paolo: the enactive view of mind, adaptivity and sense-making, agency, participatory sense-making, linguistic bodies and habits."
-summary: "Ezequiel Di Paolo is an Argentine-born researcher for whom mind arises in what a living being does to keep itself going, alone and together with others."
+summary: "Ezequiel Di Paolo is an Argentine-born cognitive scientist for whom mind arises in what a living being does to keep itself going, alone and together with others."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Di Paolo
@@ -20,41 +20,37 @@ summary: "Ezequiel Di Paolo is an Argentine-born researcher for whom mind arises
 
 Di Paolo works within [enactivism](/positioning/subjects/e/enactivism/), the view that the mind is not a picture of the world inside the head, but arises as a living being acts in its world.
 
-**Adaptivity** is the ability of a living being to notice that it is nearing its limits, and to act on this ([2005](#di-paolo-2005)). That it keeps producing itself (*autopoiesis*) is not enough, Di Paolo argued, for that is all or nothing: organisms "live as long as they don't die". Only with adaptivity can one speak of stress, fatigue or illness.
+**Sense-making** is the way a living being finds meaning in its surroundings, because it can fare well or badly there. The idea is [Varela](/positioning/persons/v/varela/)'s, who tied it to the fact that a living being keeps producing itself (*autopoiesis*). A living being is in this sense *precarious*: the processes that make it up would stop if they did not keep one another going ([De Jaegher and Di Paolo](#de-jaegher-2007), 2007).
 
-**Sense-making** is the way a living being finds meaning in its surroundings, because it can fare well or badly. The idea is [Varela](/positioning/persons/v/varela/)'s. Di Paolo holds that it needs both self-production and adaptivity ([2005](#di-paolo-2005)).
+**Adaptivity** is what Di Paolo adds. Self-production is all or nothing, he argued: organisms "live as long as they don't die". If that were all, nothing could be better or worse for them. A living being must also be able to notice that it is nearing its limits, and to act on this. Only then can one speak of stress, fatigue or illness ([2005](#di-paolo-2005)).
 
-**Agency.** An agent is a being that regulates its dealings with the world for its own sake ([2005](#di-paolo-2005)). Whatever lives meets this, he holds with Xabier Barandiaran and Marieke Rohde ([2009](#barandiaran-2009)); the three conditions they name are told under [definitions of life](/positioning/subjects/l/life/definitions/#agency).
+**Agency.** A being that makes sense of its surroundings also does something about them. An *agent* regulates its dealings with the world for its own sake ([2005](#di-paolo-2005)). A machine with feedback reaches a goal too, but the goal is not its own, Di Paolo holds with [Hans Jonas](/positioning/persons/j/jonas/) ([2003](#di-paolo-2003)). The three conditions for agency that he named with Xabier Barandiaran and Marieke Rohde ([2009](#barandiaran-2009)) are told under [definitions of life](/positioning/subjects/l/life/definitions/#agency).
 
-**Precariousness** means that the processes which make up a living thing would stop if they did not keep one another going ([De Jaegher and Di Paolo](#de-jaegher-2007), 2007).
+**Habits.** Is everything that a living being does for the sake of staying alive? Someone who wears coloured glasses for some days comes to see normally again, though nothing threatens their life. Against [Ross Ashby](/positioning/persons/a/ashby/), who explained adaptation by survival, Di Paolo suggests that living beings also keep up a way of life. He tried this out on simulated robots, which learned to find a light again after their sensors had been swapped ([2003](#di-paolo-2003)).
 
-**Habits.** Staying alive does not explain all adaptation, Di Paolo objects to [Ross Ashby](/positioning/persons/a/ashby/). Living beings, he suggests, also keep up a way of life. Someone who wears coloured glasses for some days comes to see normally again, though nothing threatens their life ([2003](#di-paolo-2003)).
+**Sensorimotor schemes.** With Barandiaran and Thomas Buhrmann he later built on this. Our practised ways of dealing with things, such as grasping a cup, they call *sensorimotor schemes*. For them these hold one another up, much as the processes in a cell do. They explain perceiving and acting by such schemes, without inner representations ([*Sensorimotor Life*](#di-paolo-2017), 2017).
 
-**Purpose in machines.** A machine with feedback reaches a goal, but the goal is not its own. In this Di Paolo follows [Hans Jonas](/positioning/persons/j/jonas/) ([2003](#di-paolo-2003)).
+**Life–mind continuity** is the idea that life and mind have the same basic form. Yet it is a long way from a single cell to human thinking. If the way has not been found so far, [Tom Froese and Di Paolo](#froese-2009) argue (2009), that is mainly because research has looked at single beings. On their account life with others has to come in.
 
-**Life–mind continuity** is the idea that life and mind have the same basic form. If it has not yet led from simple life to human thinking, [Tom Froese and Di Paolo](#froese-2009) argue (2009), that is mainly because one looked at single beings. Life with others must come in.
-
-**Sensorimotor agency.** With Thomas Buhrmann and Xabier Barandiaran he explains perceiving and acting without inner representations. An agent is here an organised network of *sensorimotor schemes*, practised ways of dealing with things ([*Sensorimotor Life*](#di-paolo-2017), 2017).
-
-**Against the free-energy principle.** The principle, developed by [Karl Friston](/positioning/persons/f/friston/), assumes a system that settles into a steady state, argue Di Paolo, Evan Thompson and Randall Beer. But a living being changes even the rules by which it changes ([2022](#di-paolo-2022)).
+**The free-energy principle** of [Karl Friston](/positioning/persons/f/friston/) says that living things keep down what is surprising to them. Some want to join it with enactivism. Di Paolo, Evan Thompson and Randall Beer object that it assumes a system that settles into a steady state, while a living being changes even the rules by which it changes ([2022](#di-paolo-2022)). The debate is told under [enactivism](/positioning/subjects/e/enactivism/).
 
 ---
 
 ## Between people
 
-**Participatory sense-making** is, for De Jaegher and Di Paolo, the making of meaning between people, in their dealings with each other and not inside one head alone. These dealings can take on a life of their own: two people in a narrow corridor keep stepping to the same side, though both want to get past. Meaning can arise in them that neither would have reached alone, while each stays an agent ([De Jaegher and Di Paolo](#de-jaegher-2007), 2007).
+**Participatory sense-making** is, for Hanne De Jaegher and Di Paolo, the making of meaning between people, in their dealings with each other and not inside one head alone. These dealings can take on a life of their own: two people in a narrow corridor keep stepping to the same side, though both want to get past. Meaning can arise in them that neither would have reached alone, while each stays an agent ([De Jaegher and Di Paolo](#de-jaegher-2007), 2007).
 
-**Interaction in social understanding.** Dealing with others, they argue, can be more than the setting in which we understand them. It can make understanding possible, or be part of it ([De Jaegher, Di Paolo and Gallagher](#de-jaegher-2010), 2010).
+**Understanding others.** How do we know what another person feels or wants? The usual answers look into the head of the one who tries to understand. Dealing with others can be more than the setting in which this happens, De Jaegher and Di Paolo argue with Shaun Gallagher. It can make understanding possible, or be part of it ([2010](#de-jaegher-2010)).
 
-**Linguistic bodies.** Language, on this account, is not something added on top of other abilities but a way of having a body, among others who have it too ([Di Paolo, Cuffari and De Jaegher](#di-paolo-2018), 2018).
+**Linguistic bodies.** Can such an account reach language? With De Jaegher and Elena Cuffari Di Paolo tries to go there step by step, from life through movement and dealings with others. Language is then not an ability added on top of the rest. It is one more way of having a body, which we take on among others who already speak ([2018](#di-paolo-2018)).
 
 ---
 
 ## Criticism
 
-**Studying single minds has not been shown to fall short**, argued [Søren Overgaard and John Michael](#overgaard-2015) (2015), against those who put interaction first.
+**Single minds and interaction.** Whoever puts interaction first must hold that the study of single minds falls short. This has not been shown, argued [Søren Overgaard and John Michael](#overgaard-2015) (2015).
 
-**Some thinking needs representations.** To think about what is absent one needs something in the mind that stands for it (an *inner representation*), argued [Andy Clark and Josefa Toribio](#clark-1994) (1994). Critics therefore doubt that the enactive account reaches up to human thinking. More is told under [enactivism](/positioning/subjects/e/enactivism/).
+**Thinking of what is absent.** To think about what is absent one needs something in the mind that stands for it (an *inner representation*), argued [Andy Clark and Josefa Toribio](#clark-1994) (1994). They wrote before Di Paolo, against all who would do without representations. What he and others answer is told under [enactivism](/positioning/subjects/e/enactivism/).
 
 ---
 
@@ -71,7 +67,3 @@ Di Paolo works within [enactivism](/positioning/subjects/e/enactivism/), the vie
 - <span id="di-paolo-2022"></span>**Di Paolo, Ezequiel A.**, [Evan Thompson](https://en.wikipedia.org/wiki/Evan_Thompson) and Randall Beer (2022). [Laying down a forking path: tensions between enaction and the free energy principle](https://doi.org/10.33735/phimisci.2022.9187). *Philosophy and the Mind Sciences* 3.
 - <span id="froese-2009"></span>**Froese, Tom** and Ezequiel A. Di Paolo (2009). [Sociality and the life–mind continuity thesis](https://doi.org/10.1007/s11097-009-9140-8). *Phenomenology and the Cognitive Sciences* 8(4): 439–463.
 - <span id="overgaard-2015"></span>**Overgaard, Søren** and John Michael (2015). [The interactive turn in social cognition research: a critique](https://doi.org/10.1080/09515089.2013.827109). *Philosophical Psychology* 28(2): 160–183.
-
----
-
-See also: [Enactivism](/positioning/subjects/e/enactivism/) · [Varela](/positioning/persons/v/varela/)

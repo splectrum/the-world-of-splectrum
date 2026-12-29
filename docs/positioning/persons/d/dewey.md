@@ -18,11 +18,11 @@ summary: "John Dewey was an American pragmatist philosopher for whom knowing is 
 
 ## Experience and nature
 
-**Experience as interaction.** Experience goes on between a living being and its physical and social surroundings. The living being acts, and undergoes what follows from its acts ([1917](#dewey-1917)). The colour or charm of a thing is neither in the thing alone nor in the one who perceives it, but belongs to the interaction in which both take part ([*Experience and Nature*](#dewey-1925), 1925). Late in life, with Arthur Bentley in *Knowing and the Known* (1949), he called such relations *transactions*.
+**Experience as interaction.** Experience goes on between a living being and its physical and social surroundings. The living being acts, and undergoes what follows from its acts ([1917](#dewey-1917)). The colour or charm of a thing is neither in the thing alone nor in the one who perceives it, but belongs to the interaction in which both take part ([*Experience and Nature*](#dewey-1925), 1925). Late in life, with Arthur Bentley in [*Knowing and the Known*](#dewey-1949) (1949), he called such relations *transactions*.
 
 **The critique of the reflex arc.** Psychology took behaviour to be a stimulus followed by a response (the *reflex arc*). For Dewey the two are phases of one activity. When a child reaches for a candle, the activity begins with the act of seeing and not with a bare sensation of light ([1896](#dewey-1896)). The paper belongs to the beginnings of *functionalism*, the Chicago school of psychology, which asks what mental processes are for.
 
-**Existence as event.** "Every existence is an event", writes Dewey in [*Experience and Nature*](#dewey-1925). Things are processes, some more stable and some more precarious. This connects him with [process philosophy](/positioning/subjects/p/process-philosophy/).
+**Existence as event.** "Every existence is an event", writes Dewey in [*Experience and Nature*](#dewey-1925). Things are processes, some more stable and some more precarious. How such a view was worked out by others is told under [process philosophy](/positioning/subjects/p/process-philosophy/).
 
 ---
 
@@ -54,7 +54,7 @@ summary: "John Dewey was an American pragmatist philosopher for whom knowing is 
 
 ## Art
 
-**Art as experience.** Aesthetic experience is ordinary experience at its most complete. Much of what we live through is broken off or drifts by. But sometimes an experience runs its course and comes to fulfilment, and then we speak of *an* experience. The *aesthetic* is present in every complete experience, and art makes it clearer and more intense. Art therefore belongs with ordinary life and should not be shut up in museums ([*Art as Experience*](#dewey-1934), 1934; [Leddy and Puolakka](#leddy-2025)). Its place in the history of aesthetics is told under [the counter-current](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/).
+**Art as experience.** Sometimes an experience runs its course and comes to fulfilment, a meal or a conversation for example, and then we speak of *an* experience. In every such experience there is for Dewey something aesthetic, and art makes it clearer and more intense. He therefore objected to a view that shuts art up in museums, away from ordinary life ([*Art as Experience*](#dewey-1934), 1934; [Leddy and Puolakka](#leddy-2025)). More is told under [the counter-current](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/).
 
 ---
 
@@ -80,6 +80,7 @@ summary: "John Dewey was an American pragmatist philosopher for whom knowing is 
 - <span id="dewey-1934"></span>**Dewey, John** (1934). *Art as Experience*. New York: Minton, Balch.
 - <span id="dewey-1938"></span>**Dewey, John** (1938). *Logic: The Theory of Inquiry*. New York: Henry Holt.
 - <span id="dewey-1941"></span>**Dewey, John** (1941). [Propositions, warranted assertibility, and truth](https://doi.org/10.2307/2017978). *The Journal of Philosophy* 38(7): 169–186.
+- <span id="dewey-1949"></span>**Dewey, John** and [Arthur F. Bentley](https://en.wikipedia.org/wiki/Arthur_F._Bentley) (1949). *Knowing and the Known*. Boston: Beacon Press.
 - <span id="festenstein-2023"></span>**Festenstein, Matthew** (2023). [Dewey's Political Philosophy](https://plato.stanford.edu/entries/dewey-political/). *Stanford Encyclopedia of Philosophy* (first published 9 February 2005; substantive revision 9 February 2023).
 - <span id="field-iep"></span>**Field, Richard** (n.d.). [John Dewey](https://iep.utm.edu/john-dewey/). *Internet Encyclopedia of Philosophy*.
 - <span id="hildebrand-2024"></span>**Hildebrand, David** (2024). [John Dewey](https://plato.stanford.edu/entries/dewey/). *Stanford Encyclopedia of Philosophy* (first published 1 November 2018; substantive revision 31 March 2024).

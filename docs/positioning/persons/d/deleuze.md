@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-29
 title: "Gilles Deleuze (1925–1995)"
 description: "Gilles Deleuze, philosopher of difference: difference before identity, the virtual, multiplicity, the rhizome, assemblage, and the making of concepts."
 summary: "Gilles Deleuze was a French philosopher for whom difference comes first, and what we call a thing is made by differences and always in the making."
@@ -26,13 +26,15 @@ summary: "Gilles Deleuze was a French philosopher for whom difference comes firs
 
 **The virtual and the actual.** The *virtual* is for Deleuze a real part of the world: a field of differences that can develop in many ways. It becomes *actual* when it takes a definite form. It is not the merely possible, which does not exist, and becomes real only when existence is added to it ([1966](#deleuze-1966)). What is actual need not resemble the virtual from which it came ([1956](#deleuze-1956); [1968a](#deleuze-1968)). An image that Deleuze takes from Bergson is white light. If all colours are gathered by a lens into one point, the light holds them together with all their differences ([Smith, Protevi and Voss](#smith-2022)).
 
-**Immanence** means that nothing outside the world or above it is needed to explain it. Deleuze called his own work a philosophy of *immanence*. With it goes the *univocity of being*, which he finds in Spinoza ([1968b](#deleuze-1968b)): being is said in one and the same sense of everything there is, of God and of a flea ([seminar of 1974](#deleuze-1974)). What it is said of is difference ([Smith, Protevi and Voss](#smith-2022)).
+**Immanence** means that nothing outside the world or above it is needed to explain it. In [Spinoza](/positioning/persons/s/spinoza/) Deleuze finds such a philosophy: all there is lies on one level, the *plane of immanence* ([*IEP*](#iep-deleuze)). With it goes the *univocity of being*, which he also finds there ([1968b](#deleuze-1968b)): being is said in one and the same sense of everything there is, of God and of a flea ([seminar of 1974](#deleuze-1974)). What it is said of is difference ([Smith, Protevi and Voss](#smith-2022)).
 
 ---
 
 ## With Guattari
 
 **Desiring-production.** Desire has mostly been understood as the lack of something. For Deleuze and Guattari desire lacks nothing. It produces, in nature and in society as well as in the mind ([*Anti-Oedipus*](#deleuze-1972), 1972). This goes against the psychoanalysis of [Freud](/positioning/persons/f/freud/). There, Deleuze said, the unconscious is a theatre in which the family drama of Oedipus is played over and over. For him it is a factory ([*ABC Primer*](#deleuze-parnet-1996), letter D).
+
+**The body without organs** is an expression that they take from the writer Antonin Artaud ([1972](#deleuze-1972)). An organism is a body in which every organ has its fixed task. But a body can do and feel more than its organisation allows. The *body without organs* is, roughly, this store of other ways in which it could be moved and affected ([Smith, Protevi and Voss](#smith-2022)).
 
 **Assemblage** (in French *agencement*) is a whole made of things of different kinds that work together, such as bodies, statements and places. What we desire, Deleuze explains, is always such a whole. Somebody who wants a dress does not want the dress alone, but the life in which it would be worn ([*ABC Primer*](#deleuze-parnet-1996), letter D).
 
@@ -50,17 +52,17 @@ summary: "Gilles Deleuze was a French philosopher for whom difference comes firs
 
 **Conceptual personae.** In a philosophy there is often a figure who does the thinking in it, and who is not the philosopher himself. Deleuze and Guattari call it a *conceptual persona*. An example is the *idiot*. In Descartes this is the untaught person who can still be certain of "I think" ([*IEP*](#iep-deleuze)). In a [lecture](#deleuze-1987) of 1987 Deleuze describes another, from the novels of Dostoevsky: somebody who has to act at once, and stops, because there is a more urgent question and he does not know which. [Isabelle Stengers](/positioning/persons/s/stengers/) has taken up this second idiot.
 
-**Cinema.** In two books of 1983 and 1985 Deleuze distinguishes two kinds of film ([1983](#deleuze-1983)). Before the Second World War, time is mostly seen through movement and action. After it there are films that show time directly.
+**Cinema.** In two books ([1983](#deleuze-1983); [1985](#deleuze-1985)) Deleuze distinguishes two kinds of film. Before the Second World War, time is mostly seen through movement and action. After it there are films that show time directly.
 
-**The fold and the event.** In his book on [Leibniz](/positioning/persons/l/leibniz/) ([1988](#deleuze-1988)) folding is the basic form of what exists, and a person is the outside folded in. [Alfred North Whitehead](/positioning/persons/w/whitehead/) is for Deleuze the great successor of Leibniz. For Whitehead everything is an event, and even the Great Pyramid is something that goes on happening ([1987b](#deleuze-1987-whitehead)). Deleuze is counted among the later readers of Whitehead in [process philosophy](/positioning/subjects/p/process-philosophy/).
+**The fold and the event.** In his book on [Leibniz](/positioning/persons/l/leibniz/) ([1988](#deleuze-1988)) folding is the basic form of what exists, and a person is the outside folded in ([*IEP*](#iep-deleuze)). [Alfred North Whitehead](/positioning/persons/w/whitehead/) is for Deleuze the great successor of Leibniz. For Whitehead everything is an event, and even the Great Pyramid is something that goes on happening ([1987b](#deleuze-1987-whitehead)). Deleuze is counted among the later readers of Whitehead in [process philosophy](/positioning/subjects/p/process-philosophy/).
 
 ---
 
 ## Criticism
 
-[Alain Badiou](#badiou-1997) (1997) objected that Deleuze wants to think the many and ends with the One, since for him all things are expressions of a single being. [Jon Roffe](#roffe-2012) (2012) answers that Badiou wrongly treats actual things as a mere surface.
+**The One and the many.** [Alain Badiou](#badiou-1997) (1997) objected that Deleuze wants to think the many and ends with the One, since for him all things are expressions of a single being. [Jon Roffe](#roffe-2012) (2012) answers that Badiou wrongly treats actual things as a mere surface.
 
-For [Peter Hallward](#hallward-2006) (2006) the emphasis on the virtual leads out of the actual world and gives little help to those who want to change it. [John Protevi](#protevi-2007) (2007) replies that Hallward leaves out the processes between the virtual and the actual, such as the growth of an embryo or the coming of a storm, which are for Deleuze the model cases.
+**The virtual and politics.** For [Peter Hallward](#hallward-2006) (2006) the emphasis on the virtual leads out of the actual world and gives little help to those who want to change it. [John Protevi](#protevi-2007) (2007) replies that Hallward leaves out the processes between the virtual and the actual, such as the growth of an embryo or the coming of a storm, which are for Deleuze the model cases.
 
 ---
 
@@ -77,6 +79,7 @@ For [Peter Hallward](#hallward-2006) (2006) the emphasis on the virtual leads ou
 - <span id="deleuze-1975"></span>**Deleuze, Gilles** (1975). [Seminar of 18 November 1975](https://deleuze.cla.purdue.edu/wp-content/uploads/2023/02/1975-I-1-Il-Senso-in-Meno-01a-English-Update_1.pdf). The Deleuze Seminars, Purdue University.
 - <span id="deleuze-1980"></span>**Deleuze, Gilles** and [Félix Guattari](https://en.wikipedia.org/wiki/F%C3%A9lix_Guattari) (1980). *Mille plateaux: Capitalisme et schizophrénie 2*. Paris: Éditions de Minuit. English: *A Thousand Plateaus: Capitalism and Schizophrenia*, tr. Brian Massumi. Minneapolis: University of Minnesota Press, 1987.
 - <span id="deleuze-1983"></span>**Deleuze, Gilles** (1983). *Cinéma 1: L'image-mouvement*. English: *Cinema 1: The Movement-Image*, tr. Hugh Tomlinson and Barbara Habberjam. Minneapolis: University of Minnesota Press, 1986.
+- <span id="deleuze-1985"></span>**Deleuze, Gilles** (1985). *Cinéma 2: L'image-temps*. Paris: Éditions de Minuit. English: *Cinema 2: The Time-Image*, tr. Hugh Tomlinson and Robert Galeta. Minneapolis: University of Minnesota Press, 1989.
 - <span id="deleuze-1987"></span>**Deleuze, Gilles** (1987a). [What is a creative act?](https://deleuze.cla.purdue.edu/seminar/what-is-a-creative-act-17-march-1987) Lecture, 17 March 1987. The Deleuze Seminars, Purdue University.
 - <span id="deleuze-1987-whitehead"></span>**Deleuze, Gilles** (1987b). [Seminar of 10 March 1987, on Leibniz and Whitehead](https://deleuze.cla.purdue.edu/wp-content/uploads/2019/12/12a-GD-Leibniz10March1987-English-Revision-2024-1.pdf). The Deleuze Seminars, Purdue University.
 - <span id="deleuze-1988"></span>**Deleuze, Gilles** (1988). *Le Pli: Leibniz et le baroque*. Paris: Éditions de Minuit. English: *The Fold: Leibniz and the Baroque*, tr. Tom Conley. Minneapolis: University of Minnesota Press, 1993.

@@ -18,11 +18,11 @@ summary: "Donald Davidson was an American philosopher who tied together meaning,
 
 ## Action and mind
 
-**Reasons are causes.** To give the reason for an action is to name a wish and a belief of the one who acts (*primary reason*), Davidson argued in ["Actions, reasons, and causes"](#davidson-1963) (1963). But one may have a reason, and act, and yet not act for that reason. The word *because* must therefore mean that this reason caused the action. With this he went against the followers of [Ludwig Wittgenstein](/positioning/persons/w/wittgenstein/), for whom reasons and causes are two different things.
+**Reasons as causes.** To give the reason for an action is to name a wish and a belief of the one who acts (*primary reason*), Davidson argued in ["Actions, reasons, and causes"](#davidson-1963) (1963). But one may have a reason, and act, and yet not act for that reason. The word *because* must therefore mean that this reason caused the action. With this he went against the followers of [Ludwig Wittgenstein](/positioning/persons/w/wittgenstein/), for whom reasons and causes are two different things.
 
-**One action, many descriptions.** One and the same action can be described in several ways, Davidson held, and is intentional only under some of them ([1963](#davidson-1963)). Whoever turns on the light may, without knowing it, also warn a burglar.
+**Action under a description.** Whoever turns on the light may, without knowing it, also warn a burglar. These are not two actions but one, described in two ways, and it is intentional only under the first ([1963](#davidson-1963)). So the same event can be spoken of in terms of reasons and in quite other terms, which matters for what follows.
 
-**Events** exist just as things do, Davidson argued ([1967b](#davidson-1967b)). From "Jones buttered the toast in the bathroom, at midnight" it follows that Jones buttered the toast. This is easy to explain if the sentence speaks of an event, and says of it where and when it took place.
+**Events.** If one event can have several descriptions, there must be events, just as there are things ([1967b](#davidson-1967b)). Davidson argued this from the way we speak. From "Jones buttered the toast in the bathroom, at midnight" it follows that Jones buttered the toast. This is easy to explain if the sentence speaks of an event, and says of it where and when it took place.
 
 **Anomalous monism** is the view that every mental event is also a physical event, although no strict laws join the mental to the physical ([1970](#davidson-1970)). Davidson came to it from three claims that seem to clash. Mental events cause physical ones. Where there are cause and effect, there is a strict law. And there are no strict laws that join mental and physical events. All three can be true, he argued, if a mental event is a physical event described in another way. The laws are missing because we ascribe beliefs to people by asking what is reasonable, and physics knows no such standard.
 
@@ -38,31 +38,31 @@ summary: "Donald Davidson was an American philosopher who tied together meaning,
 
 **The principle of charity** says that we must take others to be mostly right, by our own lights, and to be consistent ([1973](#davidson-1973)). For Davidson this is not kindness. Without it nobody could be interpreted at all. A form of the principle is already found in Quine.
 
-**No such thing as a language.** We understand each other without sharing a fixed set of rules, Davidson argued in ["A nice derangement of epitaphs"](#davidson-1986) (1986). The title comes from a lady in a comedy who mixes up hard words, and who meant a nice arrangement of epithets. We understand her all the same. We come to a talk with one theory of how the other speaks (*prior theory*), and make another as we listen (*passing theory*). So there is no such thing as a language, he concluded, "not if a language is anything like what many philosophers and linguists have supposed".
+**Language without shared rules.** Must two people share a fixed set of rules in order to understand each other? Davidson argued in ["A nice derangement of epitaphs"](#davidson-1986) (1986) that they need not. The title comes from a lady in a comedy who mixes up hard words, and who meant a nice arrangement of epithets. We understand her all the same. We come to a talk with one theory of how the other speaks (*prior theory*), and make another as we listen (*passing theory*). So there is no such thing as a language, he concluded, "not if a language is anything like what many philosophers and linguists have supposed".
 
-**Metaphor.** The words of a metaphor mean only what they literally mean, Davidson held in ["What metaphors mean"](#davidson-1978) (1978). There is no second, hidden meaning. A metaphor makes us notice something.
+**Metaphor.** Is there a second, hidden meaning behind the words of a metaphor? In ["What metaphors mean"](#davidson-1978) (1978) Davidson denied it: the words mean only what they literally mean. What a metaphor does is make us notice something.
 
 ---
 
 ## Thought, world and truth
 
-**Against conceptual schemes.** It is often said that people of other ages or cultures live in a different scheme of concepts. The idea makes no sense, Davidson argued in ["On the very idea of a conceptual scheme"](#davidson-1974) (1974). If we can interpret the others, there is no need to speak of two schemes. If we cannot, we have no reason to think that they are speaking at all, and so "there is no ground for speaking of two". With this falls, for him, the division between a scheme and a content that it orders. He called it the third and perhaps last dogma of empiricism, after the two that Quine had named. One of his targets was [Thomas Kuhn](/positioning/persons/k/kuhn/), for whom scientists before and after a revolution work, in a sense, in different worlds.
+**Conceptual schemes.** It is often said that people of other ages or cultures live in a different scheme of concepts. The idea makes no sense, Davidson argued in ["On the very idea of a conceptual scheme"](#davidson-1974) (1974). If we can interpret the others, there is no need to speak of two schemes. If we cannot, we have no reason to think that they are speaking at all, and so none to speak of two schemes. With this falls, for him, the division between a scheme and a content that it orders. He called it the third and perhaps last dogma of empiricism, after the two that Quine had named. One of his targets was [Thomas Kuhn](/positioning/persons/k/kuhn/), for whom scientists before and after a revolution work, in a sense, in different worlds.
 
-**Thought needs speech.** To have a belief one must know that beliefs can be wrong, and this only those can know who interpret others, Davidson argued ([1975](#davidson-1975)). Animals without language therefore have no beliefs in the strict sense, though they may have a mental life.
+**Thought and language.** To have a belief one must know that beliefs can be wrong, and this only those can know who interpret others, Davidson argued ([1975](#davidson-1975)). Animals without language therefore have, for him, no beliefs in the strict sense.
 
 **Triangulation.** What a thought is about is settled only where two creatures react to each other and to the same thing, Davidson held ([1982](#davidson-1982)). For this reason knowledge of oneself, of others and of the world depend on one another ([1991](#davidson-1991)). So the sceptic is wrong, he concluded: we cannot be mistaken about nearly everything.
 
-**Truth cannot be defined.** It is too basic for this, Davidson held. One can only show how it hangs together with meaning and belief ([2005](#davidson-2005)). [Richard Rorty](/positioning/persons/r/rorty/) took up his thoughts on truth for his pragmatism, but Davidson did not count himself a pragmatist ([Jeff Malpas](#malpas-2023)).
+**The indefinability of truth.** What truth is, Davidson did not try to say in a definition. It is too basic for this, he held, and one can only show how it hangs together with meaning and belief ([2005](#davidson-2005)). [Richard Rorty](/positioning/persons/r/rorty/) took up his thoughts on truth for his pragmatism, but Davidson did not count himself a pragmatist ([Jeff Malpas](#malpas-2023)).
 
 ---
 
 ## Criticism
 
-**The mental does no work.** If only physical laws are strict, an event causes something only by what is physical in it, objected [Ted Honderich](#honderich-1982) (1982) and later [Jaegwon Kim](#kim-1993). Causes are single events, however one describes them, Davidson answered ([1993](#davidson-1993)). Kim's argument is told on [his page](/positioning/persons/k/kim/).
+**The charge of epiphenomenalism.** If only physical laws are strict, an event causes something only by what is physical in it, objected [Ted Honderich](#honderich-1982) (1982) and later [Jaegwon Kim](#kim-1993). That it is also a wish or a belief would then make no difference. Causes are single events, however one describes them, Davidson answered ([1993](#davidson-1993)). Kim's argument is told on [his page](/positioning/persons/k/kim/).
 
-**A language is learnt bit by bit**, and this holism cannot explain, objected [Michael Dummett](#dummett-1975) (1975).
+**The learning of a language.** A language is learnt bit by bit. But if every word has its meaning only within the whole, one would have to know the whole before one could understand any part, objected [Michael Dummett](#dummett-1975) (1975).
 
-**Two ways of counting can both be right**, answered [Hilary Putnam](#putnam-1987b) (1987) to the argument against conceptual schemes. One person counts three things in a small world. Another counts seven, since for that person the sums of things are things too. Their exchange is told under [the disputes about pluralism](/positioning/subjects/p/pluralism/the-disputes/).
+**Conceptual relativity.** Two ways of counting can both be right, answered [Hilary Putnam](#putnam-1987b) (1987) to the argument against conceptual schemes. One person counts three things in a small world. Another counts seven, since for that person the sums of things are things too. Their exchange is told under [the disputes about pluralism](/positioning/subjects/p/pluralism/the-disputes/).
 
 ---
 

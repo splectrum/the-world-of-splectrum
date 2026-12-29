@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-29
 title: "Louis de Broglie (1892–1987)"
 description: "Louis de Broglie, the French physicist of matter waves: the de Broglie wavelength, the pilot wave and the double solution."
 summary: "Louis de Broglie was a French physicist who proposed that every moving particle has a wave, as light has."
@@ -18,33 +18,29 @@ summary: "Louis de Broglie was a French physicist who proposed that every moving
 
 ## Matter waves
 
-**Matter waves.** Every moving particle has a wave, de Broglie proposed ([thesis](#broglie-1924), 1924). This is the *de Broglie hypothesis*. It turned round an argument of [Einstein](/positioning/persons/e/einstein/)'s, that light, known as a wave, also behaves like particles ([1905](#einstein-1905a)).
+**The de Broglie hypothesis.** Light was known as a wave, and [Einstein](/positioning/persons/e/einstein/) had argued that it also behaves like particles ([1905](#einstein-1905a)). De Broglie turned this round: every moving particle, he proposed, also has a wave ([thesis](#broglie-1924), 1924). Matter, like light, has then to be described both as particle and as wave (*wave–particle duality*).
 
-**The de Broglie wavelength** is Planck's constant divided by the particle's momentum: the faster or heavier the particle, the shorter its wave. For ordinary things it is far too short to notice; for an electron in an atom it is about the size of the atom.
+**The de Broglie wavelength** tells how long such a wave is: Planck's constant divided by the particle's momentum. The faster or heavier the particle, the shorter its wave. For ordinary things it is far too short to notice. For an electron in an atom it is about the size of the atom, and so there it matters.
 
-**Wave–particle duality.** Matter, like light, he held, has to be described both as particle and as wave ([1924](#broglie-1924)).
+**Standing waves in the atom.** [Bohr](/positioning/persons/b/bohr/) had allowed the electron only certain orbits in the atom, without giving a reason. The wave supplied one. A whole number of waves must fit round the orbit, de Broglie argued, or the wave does not close on itself ([1924](#broglie-1924)).
 
-**Standing waves in the atom.** [Bohr](/positioning/persons/b/bohr/) had allowed the electron only certain orbits in the atom, without giving a reason. A whole number of waves, de Broglie argued, must fit round the orbit, or the wave does not close on itself ([1924](#broglie-1924)).
-
-**Found by experiment.** In 1923 he predicted that electrons passing through a narrow opening would spread as light does ([Bacciagaluppi and Valentini](#bacciagaluppi-2009)). In 1927 [Davisson and Germer](#davisson-1927) saw this spreading, *electron diffraction*, with a crystal of nickel, and [George Paget Thomson and Alexander Reid](#thomson-1927) with a thin film. [Schrödinger](/positioning/persons/s/schrodinger/), inspired by de Broglie as he said himself, had by then found the equation for these waves ([1926](#schrodinger-1926)).
+**Electron diffraction.** If electrons have waves, they should spread behind a narrow opening as light does. De Broglie predicted this in 1923 ([Bacciagaluppi and Valentini](#bacciagaluppi-2009)). In 1927 [Davisson and Germer](#davisson-1927) saw it with a crystal of nickel, and [George Paget Thomson and Alexander Reid](#thomson-1927) with a thin film. [Schrödinger](/positioning/persons/s/schrodinger/), inspired by de Broglie as he said himself, had by then found the equation for these waves ([1926](#schrodinger-1926)).
 
 ---
 
 ## The pilot wave
 
-**The pilot wave.** In 1927, in a paper and at the Solvay conference, he proposed that a particle always has a definite place and that a wave guides it. On this theory all is determined; chance comes in because we do not know where the particle started ([1927](#broglie-1927); [Guido Bacciagaluppi and Antony Valentini](#bacciagaluppi-2009)). [Bohm](/positioning/persons/b/bohm/) found the idea again in 1951, and it is now called the *de Broglie–Bohm theory*.
+**The pilot wave.** How can one thing be both particle and wave? In 1927, in a paper and at the Solvay conference, de Broglie proposed that there are both: the particle always has a definite place, and a wave guides it. On this theory all is determined; chance comes in because we do not know where the particle started ([1927](#broglie-1927); [Guido Bacciagaluppi and Antony Valentini](#bacciagaluppi-2009)). [Bohm](/positioning/persons/b/bohm/) found the idea again in 1951, and it is now called the *de Broglie–Bohm theory*.
 
-**The double solution** is what he had really wanted: the particle as a very concentrated spot in a wave of its own, in ordinary space. The pilot wave was for him a stopgap ([Bacciagaluppi and Valentini](#bacciagaluppi-2009)).
-
-**Giving it up, and coming back.** He dropped the pilot wave within a year or so. In 1951 Bohm sent him a draft of his paper; soon after, de Broglie took up the double solution again, with Jean-Pierre Vigier, and still found the pilot wave alone not enough ([Aurélien Drezet and Benjamin Stock](#drezet-2021)).
+**The double solution** is what he had really wanted: the particle as a very concentrated spot in a wave of its own, in ordinary space. The pilot wave was for him a stopgap, and he dropped it within a year or so ([Bacciagaluppi and Valentini](#bacciagaluppi-2009)). In 1951 Bohm sent him a draft of his paper. Soon after, de Broglie took up the double solution again, with Jean-Pierre Vigier, and still found the pilot wave alone not enough ([Aurélien Drezet and Benjamin Stock](#drezet-2021)).
 
 ---
 
 ## Criticism
 
-**It fails for collisions.** [Pauli](/positioning/persons/p/pauli/) objected in 1927 that the theory cannot handle a particle that gives up energy in a collision. How well de Broglie answered is disputed ([Bacciagaluppi and Valentini](#bacciagaluppi-2009); [Sheldon Goldstein](#goldstein-2025)).
+**Pauli's objection.** The theory cannot handle a particle that gives up energy in a collision, [Pauli](/positioning/persons/p/pauli/) objected at the conference of 1927. De Broglie answered him there. For [Sheldon Goldstein](#goldstein-2025) he did so very poorly; [Bacciagaluppi and Valentini](#bacciagaluppi-2009) judge the answer more kindly.
 
-**It leaves an empty wave.** Part of the wave is where the particle is not, and de Broglie himself was troubled by the question what becomes of it. This was one of three doubts of his own that, [Bacciagaluppi and Valentini](#bacciagaluppi-2009) argue, weighed more with him than Pauli's objection.
+**The empty wave.** Part of the wave is where the particle is not, and de Broglie himself was troubled by the question what becomes of it. This was one of three doubts of his own that, [Bacciagaluppi and Valentini](#bacciagaluppi-2009) argue, weighed more with him than Pauli's objection.
 
 ---
 

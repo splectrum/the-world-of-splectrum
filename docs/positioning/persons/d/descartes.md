@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-29
 title: "René Descartes (1596–1650)"
 description: "René Descartes: methodic doubt, the cogito, clear and distinct ideas, mind–body dualism, the mechanical philosophy and analytic geometry."
 summary: "René Descartes was a French philosopher and mathematician who looked for a certainty that no doubt can shake, and took mind and body for two different kinds of thing."
@@ -12,21 +12,21 @@ summary: "René Descartes was a French philosopher and mathematician who looked 
 
 {% include person-summary.html %}
 
-[Descartes](https://plato.stanford.edu/entries/descartes/) was born in 1596 at La Haye in Touraine and was taught by the Jesuits at La Flèche. He took a degree in law, served as a soldier, and from 1628 lived in the Netherlands for twenty years. In 1633, when he heard that [Galileo Galilei](/positioning/persons/g/galileo/) had been condemned, he held back his book [*The World*](#descartes-1664). The [*Discourse on the Method*](#descartes-1637) appeared in 1637, the [*Meditations*](#descartes-1641) in 1641 and the [*Principles of Philosophy*](#descartes-1644) in 1644. He died in Stockholm in 1650. With [Baruch Spinoza](/positioning/persons/s/spinoza/) and [Gottfried Wilhelm Leibniz](/positioning/persons/l/leibniz/) he is usually counted among the *rationalists*.
+[Descartes](https://plato.stanford.edu/entries/descartes/) was born in 1596 at La Haye in Touraine and was taught by the Jesuits at La Flèche. He took a degree in law, served as a soldier, and from 1628 lived in the Netherlands for twenty years. In 1633, when he heard that [Galileo Galilei](/positioning/persons/g/galileo/) had been condemned, he held back his book [*The World*](#descartes-1664). The [*Discourse on the Method*](#descartes-1637) appeared in 1637, the [*Meditations*](#descartes-1641) in 1641 and the [*Principles of Philosophy*](#descartes-1644) in 1644. With [Baruch Spinoza](/positioning/persons/s/spinoza/) and [Gottfried Wilhelm Leibniz](/positioning/persons/l/leibniz/) he is usually counted among the *rationalists*. He died in Stockholm in 1650.
 
 ---
 
 ## Certainty
 
-**Methodic doubt** is to set aside, once in life, every opinion that can be doubted at all. The senses sometimes deceive, Descartes argued, what I now see I might be dreaming, and a powerful deceiver might mislead me even in arithmetic ([1641](#descartes-1641)). Doubt was for him a method and not his own position: he was looking for solid ground. He also mentions that he might be mad, but sets this aside. What this means was later disputed between [Michel Foucault](/positioning/persons/f/foucault/) and [Jacques Derrida](/positioning/persons/d/derrida/).
+**Methodic doubt** is to set aside, once in life, every opinion that can be doubted at all. The senses sometimes deceive, Descartes argued, what I now see I might be dreaming, and a powerful deceiver might mislead me even in arithmetic ([1641](#descartes-1641)). Doubt was for him a method and not his own position: he was looking for solid ground. That he might be mad he mentions and sets aside, about which [Michel Foucault](/positioning/persons/f/foucault/) and Jacques Derrida later disputed, as is told on Foucault's page.
 
-**The cogito.** While I doubt, I exist. "I think, therefore I am" (*cogito, ergo sum*) is for Descartes the first thing of which one can be certain ([1637](#descartes-1637)). In the *Meditations* he says only "I am, I exist". This certainty is not derived from a general rule, he told his critics, but each of us sees it directly.
+**The cogito.** While I doubt, I exist. "I think, therefore I am", in Latin *cogito, ergo sum*, is for Descartes the first thing of which one can be certain ([1637](#descartes-1637)). In the *Meditations* he says only "I am, I exist". This certainty is not derived from a general rule, he told his critics, but each of us sees it directly.
 
 **Clear and distinct ideas.** What I perceive very clearly and distinctly is true, Descartes held. God vouches for this rule, since a perfect being would not deceive. That there is a God he argued from an idea: I am finite and still have the idea of an *infinite* being, and this cannot come from myself.
 
-**Innate ideas.** The ideas of God, mind and extension are not learnt, Descartes held, but innate. He did not mean that a child already thinks them. It has a disposition for them, as gout runs in some families ([1648](#descartes-1648)). What others made of this is told under [nativism](/positioning/subjects/n/nativism/) ([Jerry Samet](#samet-2019)).
+**Innate ideas.** The ideas of God, mind and extension are not learnt, Descartes held, but innate. He did not mean that a child already thinks them. It has a disposition for them, as gout runs in some families ([1648](#descartes-1648)). What others made of this ([Jerry Samet](#samet-2019)) is told under [nativism](/positioning/subjects/n/nativism/).
 
-**Ideas stand between us and things.** I can know what is outside me only by the ideas that I have of it, Descartes wrote in 1642 ([*Œuvres*](#adam-1897), III 474). What reaches our eyes need not resemble the thing seen, he held in the *Optics* ([1637](#descartes-1637)), just as words do not resemble what they mean.
+**The way of ideas.** I can know what is outside me only by the ideas that I have of it, Descartes wrote in 1642 ([*Œuvres*](#adam-1897), III 474). What reaches our eyes need not resemble the thing seen, he held in the *Optics* ([1637](#descartes-1637)), just as words do not resemble what they mean. Between the mind and the things there are thus always ideas, and whether they can be trusted becomes a question.
 
 ---
 
@@ -44,9 +44,9 @@ summary: "René Descartes was a French philosopher and mathematician who looked 
 
 **The mechanical philosophy** explains everything in the world of bodies by the size, shape and movement of parts of matter ([1644](#descartes-1644)). To be matter is for Descartes nothing but to be extended, and his whole physics, he wrote in 1638, is nothing other than geometry ([*Œuvres*](#adam-1897), II 268). So there is no empty space for him, and colours and warmth as we feel them are only in us. Bodies go on moving in a straight line unless something acts on them, he held, and whirls of fine matter carry the planets (*vortices*). Purposes have no place in physics for him. [Isaac Newton](/positioning/persons/n/newton/)'s physics later took the place of his.
 
-**Bodies are known by the mind** and not by the senses, Descartes argued ([1641](#descartes-1641)). A piece of wax that melts loses its smell, colour and shape, and still we know it as the same wax. What we grasp is something extended that can change.
+**The piece of wax.** A piece of wax that melts loses its smell, colour and shape, and still we know it as the same wax. By which sense do we know this? By none, Descartes argued, since all that the senses showed has changed. What we grasp is something extended that can change, and we grasp it with the mind ([1641](#descartes-1641)).
 
-**Animals as machines.** Animals do everything as a clock does, Descartes held, without thinking. The human body too is a machine for him, whose heart beats without the mind. Whether he denied animals all feeling is disputed.
+**Animals as machines.** Animals do everything as a clock does, Descartes held, without thinking. The human body too is a machine for him, whose heart beats without the mind. His followers took him to deny animals all feeling, and some scholars now question this ([Hatfield](#hatfield-2023)).
 
 **Language as the test of thought.** A machine in human shape could be told from a human being by two signs, Descartes argued ([1637](#descartes-1637), part V). It could not put words together so as to answer whatever is said to it. And it would fail in some tasks, since it needs a separate device for each, while reason serves on every occasion.
 
@@ -54,15 +54,13 @@ summary: "René Descartes was a French philosopher and mathematician who looked 
 
 ## Method and mathematics
 
-**The four rules** are to accept only what is evident, to divide every problem into parts, to go from the simple to the complex, and to leave nothing out ([1637](#descartes-1637), part II).
-
-**Works planned by one mind** are often more perfect than those on which many have worked, Descartes held, whether buildings, cities or laws ([1637](#descartes-1637), part II).
+**The four rules.** Buildings, cities and laws that one mind has planned are often more perfect than those on which many have worked, Descartes held. So he would not patch up what he had been taught, but build his knowledge anew, by four rules: to accept only what is evident, to divide every problem into parts, to go from the simple to the complex, and to leave nothing out ([1637](#descartes-1637), part II).
 
 **The provisional morality** is a set of rules to live by as long as doubt lasts ([1637](#descartes-1637), part III). One of them is to be firm once one has decided. Whoever is lost in a forest should walk straight on, and not wander about.
 
 **The tree of philosophy.** Philosophy is like a tree, Descartes wrote in the letter that opens the French edition of the *Principles* of 1647 ([1644](#descartes-1644)). Its root is [metaphysics](/positioning/subjects/m/metaphysics/), its trunk is physics, and its branches are the other sciences, above all medicine, mechanics and morals. As one picks fruit from the ends of the branches, he added, so the use of philosophy comes from the sciences that are learnt last. More is told under [natural philosophy](/positioning/subjects/m/metaphilosophy/natural-philosophy/).
 
-**Analytic geometry** treats figures by means of equations. Descartes's *Geometry* ([1637](#descartes-1637)) made it possible by turning geometrical problems into algebra.
+**Analytic geometry** treats figures by means of equations. Descartes's *Geometry* ([1637](#descartes-1637)) made it possible: a line of any sort can be described by an equation that relates its points to other lines. He did not mean to put algebra in the place of geometry, which was for him the basic science ([Hatfield](#hatfield-2023)).
 
 ---
 
@@ -70,13 +68,13 @@ summary: "René Descartes was a French philosopher and mathematician who looked 
 
 **The Cartesian circle.** God is to vouch for what I see clearly, but that there is a God I know only because I see it clearly, objected [Antoine Arnauld](#arnauld-1641) (1641). God is needed only for what I remember having seen clearly, Descartes answered, and not for what I see now.
 
-**Doubt cannot be complete.** We cannot begin with complete doubt, but only with the beliefs that we have, objected [Charles Sanders Peirce](#peirce-1868) (1868). And whether something is true should be judged by a community, and not by each person alone.
+**Peirce on doubt.** We cannot begin with complete doubt, but only with the beliefs that we have, objected [Charles Sanders Peirce](#peirce-1868) (1868). And whether something is true should be judged by a community, and not by each person alone.
 
-**Mind and body are not two things.** To speak of them so is a *category mistake*, objected [Gilbert Ryle](#ryle-1949) (1949), who called Descartes's picture *the ghost in the machine*. [Baruch Spinoza](/positioning/persons/s/spinoza/) had already held that there is only one substance.
+**The category mistake.** To speak of mind and body as two things is a *category mistake*, objected [Gilbert Ryle](#ryle-1949) (1949), like looking for the university beside its colleges and libraries. Descartes's picture he called *the ghost in the machine*. [Baruch Spinoza](/positioning/persons/s/spinoza/) had already held that there is only one substance.
 
-**We are not first a subject over against a world**, objected [Martin Heidegger](/positioning/persons/h/heidegger/), but already live in one. [Maurice Merleau-Ponty](/positioning/persons/m/merleau-ponty/) set the lived body against the body as a machine.
+**Being in the world.** Descartes begins with an "I" that is certain of itself and must then find its way to a world. But we already live in a world, objected [Martin Heidegger](/positioning/persons/h/heidegger/) ([1927](#heidegger-1927)). [Maurice Merleau-Ponty](/positioning/persons/m/merleau-ponty/) ([1945](#merleau-ponty-1945)) set against the body as a machine the body as we live it.
 
-**The mind is no mirror.** The picture of the mind as a mirror of the world goes back to Descartes, argued [Richard Rorty](#rorty-1979) (1979), who wanted to give it up.
+**The mirror of nature.** The picture of the mind as a mirror of the world goes back to Descartes, argued [Richard Rorty](#rorty-1979) (1979), who wanted to give it up.
 
 ---
 
@@ -91,6 +89,8 @@ summary: "René Descartes was a French philosopher and mathematician who looked 
 - <span id="descartes-1649"></span>**Descartes, René** (1649). *Les Passions de l'âme*. Paris: Henry Le Gras. AT XI.
 - <span id="descartes-1664"></span>**Descartes, René** (1664). *Le Monde, ou Traité de la lumière* and *L'Homme* (the *Treatise on Man*), published after his death. AT XI.
 - <span id="hatfield-2023"></span>**[Hatfield, Gary](https://en.wikipedia.org/wiki/Gary_Hatfield)** (2023). [René Descartes](https://plato.stanford.edu/entries/descartes/). *Stanford Encyclopedia of Philosophy* (first published 3 December 2008; substantive revision 23 October 2023).
+- <span id="heidegger-1927"></span>**[Heidegger, Martin](/positioning/persons/h/heidegger/)** (1927). *Sein und Zeit*. Halle: Max Niemeyer. In English: *Being and Time*, tr. John Macquarrie and Edward Robinson. London: SCM Press, 1962.
+- <span id="merleau-ponty-1945"></span>**[Merleau-Ponty, Maurice](/positioning/persons/m/merleau-ponty/)** (1945). *Phénoménologie de la perception*. Paris: Gallimard. English: *Phenomenology of Perception*, tr. Colin Smith. London: Routledge & Kegan Paul, 1962.
 - <span id="peirce-1868"></span>**[Peirce, Charles S.](/positioning/persons/p/peirce/)** (1868). [Some consequences of four incapacities](https://en.wikisource.org/wiki/The_Journal_of_Speculative_Philosophy/Volume_2/Number_3/Some_Consequences_of_Four_Incapacities). *Journal of Speculative Philosophy* 2(3): 140–157.
 - <span id="rorty-1979"></span>**[Rorty, Richard](/positioning/persons/r/rorty/)** (1979). *Philosophy and the Mirror of Nature*. Princeton: Princeton University Press.
 - <span id="ryle-1949"></span>**[Ryle, Gilbert](/positioning/persons/r/ryle/)** (1949). *The Concept of Mind*. London: Hutchinson.

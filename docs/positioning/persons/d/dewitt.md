@@ -12,33 +12,31 @@ summary: "Bryce DeWitt was an American physicist who worked on the quantum theor
 
 {% include person-summary.html %}
 
-[DeWitt](https://en.wikipedia.org/wiki/Bryce_DeWitt) was born in California in 1923 and took his doctorate at Harvard in 1950, on the quantum theory of gravity. He worked at the University of North Carolina from 1956 and at the University of Texas at Austin from the early 1970s, where [David Deutsch](/positioning/persons/d/deutsch/) also worked for some years. He married the physicist Cécile Morette and died in Austin in 2004 ([Steven Weinberg](#weinberg-2008)).
+[DeWitt](https://en.wikipedia.org/wiki/Bryce_DeWitt) was born in California in 1923 and took his doctorate at Harvard in 1950, on the quantum theory of gravity. He worked at the University of North Carolina from 1956 and at the University of Texas at Austin from the early 1970s. He died in Austin in 2004 ([Steven Weinberg](#weinberg-2008)).
 
 ---
 
 ## Many worlds
 
-**The many-worlds interpretation** is the name DeWitt gave to [Everett](/positioning/persons/e/everett/)'s theory ([Wikipedia](https://en.wikipedia.org/wiki/Many-worlds_interpretation)). A measurement in quantum mechanics seems to pick one result out of several. On this reading all of them happen, each in its own world, and the universe keeps splitting into worlds that cannot observe each other ([*Quantum mechanics and reality*](#dewitt-1970), 1970; [Jeffrey Barrett](#barrett-2023)). Nothing need be added to the mathematics, he held, which itself yields this reading. In 1957 he had still objected: "I simply do not branch" ([Barrett](#barrett-2023)). With Neill Graham he published the collection that first printed Everett's long thesis ([1973](#dewitt-1973)), seventeen years after it was written.
+**The many-worlds interpretation** is the reading of quantum mechanics that DeWitt drew from [Everett](/positioning/persons/e/everett/)'s theory. A measurement in quantum mechanics seems to pick one result out of several. On this reading all of them happen, each in its own world, and the universe keeps splitting into worlds that cannot observe each other ([*Quantum mechanics and reality*](#dewitt-1970), 1970; [Jeffrey Barrett](#barrett-2023)). Nothing need be added to the mathematics, he held, which itself yields this reading. In 1957 he had still objected: "I simply do not branch" ([Barrett](#barrett-2023)). With Neill Graham he published the collection in which Everett's long thesis was first printed ([1973](#dewitt-1973)), and so the theory came to be known.
 
 ---
 
 ## Quantum gravity
 
-**The Wheeler-DeWitt equation** is a quantum equation for the shape of space as a whole. Its *wave function*, which in quantum mechanics gives the odds of what is found, ranges over every shape space could have ([1967a](#dewitt-1967)). DeWitt formed the basic ideas with [Wheeler](/positioning/persons/w/wheeler/) ([Kip Thorne](#thorne-2019)). Much of its form was already in earlier work, [Blum, Rickles and Thébault](#blum-2026) find. What DeWitt added, they argue, was above all a rule for calculating with its solutions, though not a well-defined one, and that is a main reason why it bears his name. He himself preferred the covariant theory (below), and said in 1997 that the equation should be "confined to the dustbin of history" ([Blum, Rickles and Thébault](#blum-2026)).
+**The Wheeler-DeWitt equation** is a quantum equation for the shape of space as a whole. Its *wave function*, which in quantum mechanics gives the odds of what is found, ranges over every shape space could have ([1967a](#dewitt-1967)). DeWitt formed the basic ideas with [Wheeler](/positioning/persons/w/wheeler/) ([Kip Thorne](#thorne-2019)). Much of its form was already in earlier work, and what DeWitt added was above all a rule for calculating with its solutions ([Blum, Rickles and Thébault](#blum-2026)). He himself preferred the covariant theory (below), and said in 1997 that the equation should be "confined to the dustbin of history" ([Blum, Rickles and Thébault](#blum-2026)).
 
-**The problem of time.** The equation contains no time. How anything can then change is an open question ([Steven Weinstein and Dean Rickles](#weinstein-2024)).
+**The problem of time.** The equation contains no time. In general relativity time is no fixed background but a part of what the theory describes, and when the theory is turned into a quantum theory it drops out of the equation. How anything can then change is an open question ([Steven Weinstein and Dean Rickles](#weinstein-2024)).
 
-**The covariant theory** treats space and time together, without singling out time. Taking up work by [Feynman](/positioning/persons/f/feynman/), he had by the end of 1965 the rules for calculating it to every order of approximation ([1967b](#dewitt-1967b)). The same rules apply to the fields of particle physics. His lectures of 1963 also gave the now standard definition of the *effective action*, which sums up the quantum effects on a field ([Weinberg](#weinberg-2008)).
-
-**Quantum field theory in curved spacetime.** He also studied how quantum fields behave against a curved space and time taken as given ([1975](#dewitt-1975)).
+**The covariant theory** treats space and time together, without singling out time. Taking up work by [Feynman](/positioning/persons/f/feynman/), he had by the end of 1965 the rules for calculating it to every order of approximation ([1967b](#dewitt-1967b)). The same rules apply to the fields of particle physics. In the same field, he also studied how quantum fields behave against a curved space and time taken as given ([1975](#dewitt-1975)). His lectures of 1963 gave the now standard definition of the *effective action*, which sums up the quantum effects on a field ([Weinberg](#weinberg-2008)).
 
 ---
 
 ## Criticism
 
-**Mathematics does not say what there is.** The mathematics alone cannot yield an account of the world, [Barrett](#barrett-2023) objects, and Everett, he adds, was never committed to worlds that cannot observe each other.
+**The reading and the mathematics.** The mathematics alone cannot yield an account of the world, [Barrett](#barrett-2023) objects, and Everett, he adds, was never committed to worlds that cannot observe each other.
 
-**The universe does not keep splitting.** [Lev Vaidman](#vaidman-2026), who defends many worlds, rejects the picture of a universe that keeps splitting.
+**The splitting picture.** [Lev Vaidman](#vaidman-2026), who defends many worlds, rejects the picture of a universe that keeps splitting. It has been justly criticised, he writes: it keeps a kind of collapse, the continual splitting, and adds to it a multitude of worlds that cannot observe one another. How the theory was developed without it is told under [Everett](/positioning/persons/e/everett/).
 
 ---
 

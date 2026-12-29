@@ -176,8 +176,7 @@ Wording on Jules's own pages (posts, seed, rings, reality, language, vocabulary)
 ## Choices on person pages
 
 - **Left out under *Ideas first*.** Say if one should return: Tajfel (harassment), Smolin and Trivers (Epstein), Hymes (harassment allegations), Lakatos (Éva Izsák), Boas (the six Greenland Inuit), Searle (title withdrawn, 2019), Hume (the racist footnote), Kant (the antisemitic remarks).
-- **Kept, though it could go**: Turing (conviction and pardon), Spengler (the vote for Hitler), de Man (the wartime articles, three sentences).
-- **Cutting**: no source for the year of birth, 1961. Drop the dates or keep it?
+- **Kept, though it could go**: Turing (conviction and pardon), Spengler (the vote for Hitler), de Man (the wartime articles, two sentences).
 - **The Gould article of 1988** is linked on the Gould and Kropotkin pages to a copy on marxists.org that shows no permission.
 - **Who gets a page?** Asked so far: F. W. J. Schelling (the address collides with Thomas Schelling), Ian Hacking, Dehaene (or his story moved to *Process models of the brain*), Śāntideva, Tsongkhapa, Nida, Toury, Venuti, Steiner, Berman; from the metaphilosophy pages al-Fārābī, Ibn Sīnā, al-Ghazālī, Ibn Rushd, Plotinus, Epicurus, Zhu Xi, Confucius, Laozi, the Buddha. The other candidates are in `plan/person-housekeeping/candidates.md`.
 

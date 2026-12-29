@@ -1,9 +1,9 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-29
 title: "W. Ford Doolittle (1941–)"
 description: "W. Ford Doolittle: genes passing sideways among microbes, no single tree of life, Gaia, selection by lasting and selfish DNA."
-summary: "W. Ford Doolittle is a biologist who argued that microbes pass genes to one another so often that no single tree of life can show their history."
+summary: "W. Ford Doolittle is an American-born Canadian biochemist who argued that microbes pass genes to one another so often that no single tree of life can show their history."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Doolittle
@@ -12,39 +12,33 @@ summary: "W. Ford Doolittle is a biologist who argued that microbes pass genes t
 
 {% include person-summary.html %}
 
-[Doolittle](https://en.wikipedia.org/wiki/Ford_Doolittle) was born in Urbana, Illinois, in 1941. He studied at Harvard and took his doctorate at Stanford in 1967. Since 1971 he has been at Dalhousie University in Halifax, where he is now emeritus. He was made a Fellow of the Royal Society in 2012.
+[Doolittle](https://en.wikipedia.org/wiki/Ford_Doolittle) was born in Urbana, Illinois, in 1941. He studied at Harvard and took his doctorate at Stanford in 1967. Since 1971 he has been at Dalhousie University in Halifax, where he is now emeritus. In 1975, with Linda Bonen, he gave evidence from a red alga that chloroplasts, the parts of plant and algal cells that catch light, were once bacteria ([1975](#doolittle-1975)).
 
 ---
 
 ## The tree of life
 
-**Horizontal gene transfer.** Microbes get genes not only from their parents but also from unrelated organisms. So different genes give different family trees. If this is neither rare nor limited to special genes, he argued, "the history of life cannot properly be represented as a tree" ([1999](#doolittle-1999)). Only a small share of a microbe's genes may have come straight down from the last common ancestor ([with Tyler Brunet](#doolittle-2016), 2016). See [Woese](/positioning/persons/w/woese/).
+**Horizontal gene transfer.** Microbes get genes not only from their parents but also from unrelated organisms. So different genes give different family trees. If this is neither rare nor limited to special genes, Doolittle argued, "the history of life cannot properly be represented as a tree" ([1999](#doolittle-1999)). Only a small share of a microbe's genes may have come straight down from the last common ancestor ([with Tyler Brunet](#doolittle-2016), 2016). The tree that he doubted had been drawn from a single kind of molecule by [Carl Woese](/positioning/persons/w/woese/).
 
-**Darwin's tree is a hypothesis.** [Darwin](/positioning/persons/d/darwin/) explained why living things fall into groups within groups by a branching descent. That this is tree-like all the way down was assumed and never shown, Doolittle and [Eric Bapteste](#doolittle-2007) held (2007). For bacteria and archaea, Doolittle argued, it is false ([2009](#doolittle-2009)).
+**The tree of life as a hypothesis.** [Darwin](/positioning/persons/d/darwin/) explained why living things fall into groups within groups by a branching descent. That this is tree-like all the way down was assumed and never shown, Doolittle and [Eric Bapteste](#doolittle-2007) held (2007). For bacteria and archaea, Doolittle argued, it is false ([2009](#doolittle-2009)). There need not be one picture for all of life: different ones suit different organisms, scales and purposes, which the two call *pattern pluralism* ([2007](#doolittle-2007)).
 
-**Pattern pluralism.** Different pictures of relationship, he and Bapteste argued, suit different organisms, scales and purposes, and there need not be one for all ([2007](#doolittle-2007)).
-
-**Common ancestry stays.** Opponents of evolution should take no comfort from this ([2009](#doolittle-2009)). To have common ancestry, he argues, is not the same as to have one common ancestor ([2016](#doolittle-2016)). See [common descent](/positioning/subjects/d/darwinism/common-descent/).
+**Common ancestry without one tree.** Does this put evolution in doubt? Its opponents should take no comfort from it, Doolittle writes ([2009](#doolittle-2009)). Living things can have ancestors in common without all coming from one common ancestor ([2016](#doolittle-2016)). How this bears on Darwin's theory is told under [common descent](/positioning/subjects/d/darwinism/common-descent/).
 
 ---
 
 ## Selection
 
-**Against Gaia.** *Gaia* is [Lovelock](/positioning/persons/l/lovelock/)'s idea that life keeps the Earth fit for itself. Natural selection cannot produce such a system, Doolittle objected in [1981](#doolittle-1981): why should organisms that help to keep the Earth fit leave more offspring than others? ([Richard Boyle](#boyle-2025)).
+**Gaia and natural selection.** *Gaia* is [Lovelock](/positioning/persons/l/lovelock/)'s idea that life keeps the Earth fit for itself. Natural selection cannot produce such a system, Doolittle objected in [1981](#doolittle-1981): why should organisms that help to keep the Earth fit leave more offspring than others? ([Richard Boyle](#boyle-2025)).
 
 **Selection by lasting.** Things can also be selected because they last, Doolittle argues, without having offspring. What is selected may then be a process, such as the cycling of an element, while the organisms that carry it out change: "It's the song not the singer" ([with Andrew Inkpen](#doolittle-2018), 2018). In this way he has come to look for a Darwinian Gaia ([Boyle](#boyle-2025)).
 
-**Selfish DNA.** Stretches of DNA can spread within a genome without doing anything for the organism ([with Carmen Sapienza](#doolittle-1980), 1980).
-
-**Junk DNA.** The ENCODE project called most of the human genome functional. Activity on a stretch of DNA, he answered, does not show that it has a function ([2013](#doolittle-2013)).
-
-**Chloroplasts.** With Linda Bonen he gave evidence from a red alga that chloroplasts, the parts of plant and algal cells that catch light, were once bacteria ([1975](#doolittle-1975)).
+**Selfish DNA and junk DNA.** Not all of a genome need be of use to the organism. Stretches of DNA can spread within it simply because they are good at being copied, Doolittle argued ([with Carmen Sapienza](#doolittle-1980), 1980). When the ENCODE project later called most of the human genome functional, he answered in the same spirit: activity on a stretch of DNA does not show that it has a function ([2013](#doolittle-2013)).
 
 ---
 
 ## Criticism
 
-**A central trend of descent remains.** [Pere Puigbò and co-authors](#puigbo-2009) compared thousands of gene trees (2009). Transfer makes the old tree of life out of date, they agree, but about a hundred genes found almost everywhere still show a central trend of descent. Doolittle doubts that this is a tree of cells or species ([2016](#doolittle-2016)).
+**The central trend of descent.** [Pere Puigbò and co-authors](#puigbo-2009) compared thousands of gene trees (2009). Transfer makes the old tree of life out of date, they agree, but about a hundred genes found almost everywhere still show a central trend of descent. Doolittle doubts that this is a tree of cells or species ([2016](#doolittle-2016)).
 
 ---
 

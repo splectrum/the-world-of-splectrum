@@ -50,3 +50,14 @@ Paths under `docs/positioning/`; persons by name.
 | Three functions of the symbol; the debate at Davos | Cassirer, `subjects/s/symbolic-forms` |
 | The debate of Buddhapālita, Bhāviveka and Candrakīrti | Candrakīrti, `subjects/m/madhyamaka` |
 | Blind variation and evolutionary epistemology | Campbell, `subjects/e/evolution/science-and-knowledge` |
+| Fame in the brain and the global workspace | Dennett, Baars |
+| Splitting worlds, with the objections of Barrett and Vaidman | DeWitt, Everett |
+| The Wheeler–DeWitt equation and the problem of time | DeWitt, Wheeler |
+| Pauli's objection to the pilot wave | de Broglie, Pauli |
+| The Darwinian objection to Gaia | Dawkins, Doolittle, Lovelock, `subjects/l/life/life-and-alive` |
+| Morgan's fruit flies against the mutation theory | de Vries, Morgan |
+| Experts and citizens: Lippmann and the shoe | Dewey, `subjects/p/pragmatism` |
+| Sperber's objection to memes | Dawkins, `subjects/d/darwinism/cultural-extensions` |
+| The coloured glasses: adaptation beyond survival | Di Paolo, Ashby |
+| Putnam's three or seven objects | Davidson, Putnam, `subjects/p/pluralism/the-disputes` |
+| De Man on Benjamin's broken vessel | de Man, `subjects/t/translation-theory/the-original-and-the-untranslatable` |

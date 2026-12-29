@@ -1,9 +1,9 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-29
 title: "Jacques Derrida (1930–2004)"
 description: "Jacques Derrida, French philosopher of deconstruction: the metaphysics of presence, writing and the trace, différance, iterability, justice, translation."
-summary: "Jacques Derrida was a French philosopher whose way of reading, deconstruction, shows how texts depend on what they push aside, and how meaning is never final."
+summary: "Jacques Derrida was a French philosopher whose way of reading, deconstruction, sets out to show how texts depend on what they push aside, and that meaning is never final."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Derrida
@@ -18,37 +18,25 @@ summary: "Jacques Derrida was a French philosopher whose way of reading, deconst
 
 ## Presence and difference
 
-**The metaphysics of presence.** Western philosophy, in Derrida's reading, keeps returning to something thought to be simple, pure and fully present, and treats everything else as derived from it or as a decline. The consciousness that is present to itself is one such origin, and the spoken word that seems to be one with its thought is another. That reason and living speech are ranked first he calls *logocentrism* ([Reynolds](#reynolds-iep)), a word that comes from [Ludwig Klages](https://en.wikipedia.org/wiki/Logocentrism). He speaks of a closure of this [metaphysics](/positioning/subjects/m/metaphysics/), whose limits can be drawn, and not of its end.
+**The metaphysics of presence.** Western philosophy, in Derrida's reading, keeps returning to something thought to be simple, pure and fully present, and treats everything else as derived from it or as a decline. The consciousness that is present to itself is one such origin. The spoken word that seems to be one with its thought is another, and that reason and living speech are ranked first he calls *logocentrism* ([Reynolds](#reynolds-iep)). He speaks of a closure of this [metaphysics](/positioning/subjects/m/metaphysics/), whose limits can be drawn, and not of its end.
 
-**Writing.** According to Derrida, philosophers since [Plato](/positioning/persons/p/plato/) have ranked speech above writing. [Ferdinand de Saussure](/positioning/persons/s/saussure/) still called writing a sign of the spoken sign, although by his own account a sign has its value only through its differences from others. Derrida replies that every sign refers to further signs, so that all language is in this sense a kind of writing. This writing within language he calls *archewriting* ([*Of Grammatology*](#derrida-1967)).
-
-**The trace.** A sign is what it is only by not being the others, and so carries their *trace*. There is no first sign from which all meaning comes, and no absolute origin of meaning.
-
-**The supplement.** A *supplement* is an addition that can also take the place of what it is added to. Rousseau spoke of writing in this way, as a supplement to speech. If something can be replaced by an addition, Derrida concludes, it was never complete in itself ([*Of Grammatology*](#derrida-1967)).
-
-**Différance.** Signs mean something through their differences, and what they mean is always put off, since each refers on to others. Derrida's word for both is *différance*. It joins two meanings of the French *différer*, to differ and to defer. It sounds like *différence*, and the change can only be seen in writing ([1968](#derrida-1968)).
-
-**Presence in Husserl.** [Edmund Husserl](/positioning/persons/h/husserl/) wanted to found knowledge on what is given to consciousness as present. But his own analysis of time shows that the present always holds on to what has just passed. There is thus a difference within the present itself, and nothing is given as purely present ([*Speech and Phenomena*](#derrida-1967c); [Lawlor](#lawlor-2021)).
+**Writing and the trace.** Against this picture Derrida sets writing, which philosophers since [Plato](/positioning/persons/p/plato/) have, he argues, ranked below speech. Every sign, a spoken one too, is what it is only by not being the others, and so carries their *trace*. In this sense all language is a kind of writing, and for Derrida no first sign is left from which all meaning comes ([*Of Grammatology*](#derrida-1967)). That meaning arises from differences and is always put off is what his word *différance* says ([1968](#derrida-1968)). How he argues this from [Saussure](/positioning/persons/s/saussure/), Rousseau and [Husserl](/positioning/persons/h/husserl/) is told under [deconstruction](/positioning/subjects/d/deconstruction/).
 
 ---
 
 ## Deconstruction
 
-**A way of reading.** [Deconstruction](/positioning/subjects/d/deconstruction/) is done on particular texts, of Plato, Rousseau, Saussure or Husserl. It follows each to the point where what the text does no longer agrees with what it says. In "Plato's Pharmacy" ([1972b](#derrida-1972b)), for example, Derrida follows the word *pharmakon*, which means both remedy and poison and which Plato uses of writing. He denied that deconstruction is a method, or could be made into one ([1983](#derrida-1983)).
-
-**Overturning and displacing.** The great oppositions of philosophy, such as speech and writing or nature and culture, are never neutral, since one side always ranks above the other. The reading sets out to show that the higher side depends on the lower. It first overturns the order. But to stop there would only repeat it the other way round, and so the opposition itself is changed as well ([1972a](#derrida-1972)).
+**A way of reading.** Deconstruction is done on particular texts. It follows each to the point where what the text does no longer agrees with what it says. In "Plato's Pharmacy" ([1972b](#derrida-1972b)), for example, Derrida follows the word *pharmakon*, which means both remedy and poison and which Plato uses of writing. He denied that deconstruction is a method, or could be made into one ([1983](#derrida-1983)). The two steps it often takes are told under [deconstruction](/positioning/subjects/d/deconstruction/).
 
 **Inherited concepts.** Whoever criticises metaphysics has to use its language. Even [Friedrich Nietzsche](/positioning/persons/n/nietzsche/), [Sigmund Freud](/positioning/persons/f/freud/) and [Martin Heidegger](/positioning/persons/h/heidegger/) worked with concepts inherited from it ([1966](#derrida-1966)). Deconstruction therefore works from within.
 
-**The missing centre.** A structure was always thought with a centre that holds it together and is itself outside the play of its parts. If there is no such centre, the play of meaning has no fixed limit. Derrida argues this from the work of [Claude Lévi-Strauss](/positioning/persons/l/levi-strauss/), in a lecture given in Baltimore in [1966](#derrida-1966). Whoever sets history aside to describe structures, he adds, can think of a new structure only as a sudden break, a catastrophe. The lecture is often taken as the beginning of poststructuralism in the United States. Who else is counted among the poststructuralists is told under [structuralism](/positioning/subjects/s/structuralism/).
+**Bricolage.** [Claude Lévi-Strauss](/positioning/persons/l/levi-strauss/) had contrasted the engineer, who plans from the start, with the tinkerer (*bricoleur*), who works with what is at hand. For Derrida the engineer is a myth, because nobody makes everything from nothing ([1966](#derrida-1966)). In thinking too, we work with what we find.
 
-**The engineer and the tinkerer.** Lévi-Strauss had contrasted the engineer, who plans from the start, with the tinkerer (*bricoleur*), who works with what is at hand. For Derrida the engineer is a myth, because nobody makes everything from nothing ([1966](#derrida-1966)).
+**Structure without a centre.** The lecture in which he said this, given in Baltimore in [1966](#derrida-1966), is often taken as the beginning of poststructuralism in the United States. A structure had always been thought with a centre that holds it together, he argued there, and without one the play of meaning has no fixed limit. He also saw a difficulty for structuralism. Whoever sets history aside to describe structures can think of a new structure only as a sudden break, a catastrophe. More is told under [structuralism](/positioning/subjects/s/structuralism/).
 
-**Iterability.** A mark must be readable without its author, and must therefore be repeatable. What can be repeated can be repeated in another context, and so no context fixes its meaning for good. This holds for speech as well as for writing. [J. L. Austin](/positioning/persons/a/austin-jl/) had left aside words spoken on a stage or in jest. For Derrida they show what holds of every utterance, that it works only because it can be repeated ([1972a](#derrida-1972)).
+**Iterability.** A mark must be readable without its author, and must therefore be repeatable. What can be repeated can be repeated in another context, and so no context fixes its meaning for good ([1972a](#derrida-1972)). In this sense Derrida later explained his best-known sentence, "There is nothing outside the text": nothing is outside *context* ([1988](#derrida-1988b)). He drew on [J. L. Austin](/positioning/persons/a/austin-jl/)'s account of what we do with words, and [John Searle](/positioning/persons/s/searle/) replied for Austin. Their exchange is told under [deconstruction](/positioning/subjects/d/deconstruction/).
 
-**"There is nothing outside the text"** (*il n'y a pas de hors-texte*). The sentence was often taken to mean that only language exists. Derrida said that it means that nothing is outside *context* ([1988](#derrida-1988b)).
-
-**Metaphor.** Philosophy would like to define metaphor from outside, but it does so with words that are themselves metaphors ([1971](#derrida-1971); [Driscoll](#driscoll-2020)). [Paul Ricoeur](/positioning/persons/r/ricoeur/) answered him.
+**Metaphor.** Philosophy would like to define metaphor from outside, but it does so with words that are themselves metaphors ([1971](#derrida-1971); [Driscoll](#driscoll-2020)). Even its driest concepts, on this view, carry an old picture within them. What [Paul Ricoeur](/positioning/persons/r/ricoeur/) answered is told on his page.
 
 **Translation.** Translation is always necessary and never completed. Derrida reads this, with [Walter Benjamin](/positioning/persons/b/benjamin/), in the name *Babel*, a proper name that has to be translated and cannot be ([1985](#derrida-1985); [Putt](#putt-2015)). The original itself is for him in debt: it calls for translation, and lives on only by changing ([Rafael Silva](#silva-2016), 2016). More is told under [the original and the untranslatable](/positioning/subjects/t/translation-theory/the-original-and-the-untranslatable/).
 
@@ -56,31 +44,27 @@ summary: "Jacques Derrida was a French philosopher whose way of reading, deconst
 
 ## Ethics and politics
 
-**Justice and law.** Law can be deconstructed, since it was made. Justice, Derrida argues, cannot, and he even says that deconstruction *is* justice. A just decision needs rules but cannot consist in applying them, or it would be a calculation and not a decision. It has to pass through what no rule decides, the *undecidable* ([1990](#derrida-1990)).
+**Justice and law.** Law can be deconstructed, since it was made. Justice, Derrida argues, cannot, and he even says that deconstruction *is* justice ([1990](#derrida-1990)). For a just decision cannot consist in applying a rule. The argument, and the doubts about it, are told under [deconstruction](/positioning/subjects/d/deconstruction/).
 
 **The gift, forgiveness and hospitality** share one pattern: what makes them possible also makes them impossible in pure form. To forgive only what is forgivable is easy, and to forgive the unforgivable seems impossible, yet only this would deserve the name. Hospitality rests on the idea of an unconditional welcome that no host can carry out ([Reynolds](#reynolds-iep)). Derrida had written on [Emmanuel Levinas](/positioning/persons/l/levinas/) early on, with sympathy and at a distance ([1964](#derrida-1964)), and came back to him later on hospitality ([Lawlor](#lawlor-2021)).
 
-**Hauntology.** What exists is never simply present, but is haunted by what is past and what is still to come. The word sounds in French almost like *ontology*. In this sense the promise of justice in [Karl Marx](/positioning/persons/m/marx/) survives as a "democracy to come" ([*Specters of Marx*](#derrida-1993), 1993).
+**Hauntology.** What exists is never simply present, but is haunted by what is past and what is still to come. The word sounds in French almost like *ontology*. In this sense a promise of justice, which Derrida finds in [Karl Marx](/positioning/persons/m/marx/), still haunts us. He calls what it points to a "democracy to come" ([*Specters of Marx*](#derrida-1993), 1993).
 
 ---
 
 ## What philosophy is
 
-**A question that stays open.** For Derrida the nature of philosophy itself is always in question in philosophy ([Joll](#joll-iep)). When its traditions can no longer talk to each other, he wrote, one may doubt whether the one word still names one thing ([Glendinning](#glendinning-2006)).
+**The name of philosophy.** What philosophy is remains for Derrida always a question within philosophy ([Joll](#joll-iep)). When its traditions can no longer talk to each other, he wrote, one may doubt whether the one word still names one thing ([Glendinning](#glendinning-2006)).
 
-**Philosophy and China.** On a visit in 2001 Derrida said that China has no philosophy, only thought. The remark survives only in Chinese, and can also be read as "China doesn't have philosophy, but it does however have thought", which [Zhang](#zhang-2019) takes to be what he meant. In an interview printed the same year he held that philosophy is a particular tradition, tied to a Greek beginning and to European languages, and that thought elsewhere has equal dignity without being called by that name ([Zheng](#zheng-2021)). The remark became part of the debate over the legitimacy of Chinese philosophy.
+**Philosophy and China.** On a visit in 2001 Derrida said that China has no philosophy, only thought, and the remark became part of the debate over the legitimacy of Chinese philosophy. He did not mean it as a lower rank. Philosophy is a particular tradition, he held in an interview printed the same year, tied to a Greek beginning and to European languages, and thought elsewhere has equal dignity without being called by that name ([Zheng](#zheng-2021); [Zhang](#zhang-2019)).
 
 ---
 
 ## Criticism
 
-**Austin and speech acts.** [John Searle](/positioning/persons/s/searle/) ([1977](#searle-1977)) replied to Derrida's reading of [J. L. Austin](/positioning/persons/a/austin-jl/) that Austin had set non-serious uses of language aside only for the purposes of his inquiry. Derrida answered at length ([1977](#derrida-1977)); the exchange is told under [deconstruction](/positioning/subjects/d/deconstruction/). Searle also held that a system of differences does contain presences and absences, so that nothing follows against presence ([1983](#searle-1983b)).
+**The use of reason.** A total critique of reason uses the reason it attacks, objects [Jürgen Habermas](/positioning/persons/h/habermas/) ([1985](#habermas-1985)). This, with Searle's objections and the doubts of [Richard Rorty](/positioning/persons/r/rorty/) about the political use of deconstruction, is told under [deconstruction](/positioning/subjects/d/deconstruction/).
 
-**Reason against reason.** For [Jürgen Habermas](/positioning/persons/h/habermas/) ([1985](#habermas-1985)) a total critique of reason uses the reason it attacks. By treating philosophy as a kind of literature, he says, Derrida hides this contradiction, and the critique loses its edge.
-
-**Pragmatism.** [Richard Rorty](/positioning/persons/r/rorty/) welcomed Derrida's view of language, but thought the search for what makes meaning possible at all needless, and the political use of deconstruction small beside practical reforms ([Mouffe](#mouffe-1996), 1996).
-
-**Hermeneutics.** Whoever talks with others must have the good will to understand them, said [Hans-Georg Gadamer](/positioning/persons/g/gadamer/) when the two met in Paris in 1981. Derrida doubted that we ever know in a dialogue that we have been perfectly understood. The encounter is told under [hermeneutics](/positioning/subjects/h/hermeneutics/the-ontological-turn/).
+**The encounter with Gadamer.** Whoever talks with others must have the good will to understand them, said [Hans-Georg Gadamer](/positioning/persons/g/gadamer/) when the two met in Paris in 1981. Derrida doubted that we ever know in a dialogue that we have been perfectly understood. The encounter is told under [hermeneutics](/positioning/subjects/h/hermeneutics/the-ontological-turn/).
 
 ---
 
@@ -95,7 +79,6 @@ summary: "Jacques Derrida was a French philosopher whose way of reading, deconst
 - <span id="derrida-1971"></span>**Derrida, Jacques** (1971). La mythologie blanche. *Poétique* 5. Collected in *Marges de la philosophie*. Paris: Éditions de Minuit, 1972. English: "White Mythology", in *Margins of Philosophy*, tr. Alan Bass. Chicago: University of Chicago Press, 1982.
 - <span id="derrida-1972"></span>**Derrida, Jacques** (1972a). Signature événement contexte. Collected in *Marges de la philosophie*. Paris: Éditions de Minuit, 1972. English: "Signature Event Context", in *Margins of Philosophy*, tr. Alan Bass. Chicago: University of Chicago Press, 1982.
 - <span id="derrida-1972b"></span>**Derrida, Jacques** (1972b). *La dissémination*. Paris: Éditions du Seuil. English: *Dissemination*, tr. Barbara Johnson. Chicago: University of Chicago Press, 1981. Contains "Plato's Pharmacy" and "The Double Session".
-- <span id="derrida-1977"></span>**Derrida, Jacques** (1977). Limited Inc a b c... *Glyph* 2. Collected in *Limited Inc* (1988).
 - <span id="derrida-1983"></span>**Derrida, Jacques** (1983). Letter to a Japanese friend, tr. David Wood and Andrew Benjamin. In [David Wood](https://en.wikipedia.org/wiki/David_Wood_(philosopher)) and Robert Bernasconi (eds), *Derrida and Différance*, 1–5. Evanston: Northwestern University Press, 1988.
 - <span id="derrida-1985"></span>**Derrida, Jacques** (1985). "Des Tours de Babel", tr. Joseph F. Graham. In Joseph F. Graham (ed.), *Difference in Translation*. Ithaca: Cornell University Press.
 - <span id="derrida-1988b"></span>**Derrida, Jacques** (1988). *Limited Inc*, ed. Gerald Graff, tr. Samuel Weber and Jeffrey Mehlman. Evanston: Northwestern University Press.
@@ -106,11 +89,8 @@ summary: "Jacques Derrida was a French philosopher whose way of reading, deconst
 - <span id="habermas-1985"></span>**[Habermas, Jürgen](/positioning/persons/h/habermas/)** (1985). *Der philosophische Diskurs der Moderne: Zwölf Vorlesungen*. Frankfurt am Main: Suhrkamp. English: *The Philosophical Discourse of Modernity: Twelve Lectures*, tr. Frederick G. Lawrence. Cambridge, MA: MIT Press, 1987.
 - <span id="joll-iep"></span>**Joll, Nicholas** (2010). [Metaphilosophy](https://iep.utm.edu/con-meta/). *Internet Encyclopedia of Philosophy* (first published 17 November 2010, last revised 1 August 2017).
 - <span id="lawlor-2021"></span>**[Lawlor, Leonard](https://en.wikipedia.org/wiki/Leonard_Lawlor)** (2021). [Jacques Derrida](https://plato.stanford.edu/entries/derrida/). *Stanford Encyclopedia of Philosophy* (first published 22 November 2006; substantive revision 27 August 2021).
-- <span id="mouffe-1996"></span>**[Mouffe, Chantal](https://en.wikipedia.org/wiki/Chantal_Mouffe)** (ed.) (1996). *Deconstruction and Pragmatism*. New York: Routledge. The debate of 1993 between Derrida and Rorty.
 - <span id="putt-2015"></span>**Putt, B. Keith** (2015). [Traduire c'est trahir—peut-être: Ricoeur and Derrida on the (in)fidelity of translation](https://doi.org/10.5195/errs.2015.283). *Études Ricoeuriennes / Ricoeur Studies* 6(1): 7–24.
 - <span id="reynolds-iep"></span>**Reynolds, Jack** (n.d.). [Jacques Derrida](https://iep.utm.edu/jacques-derrida/). *Internet Encyclopedia of Philosophy*.
-- <span id="searle-1977"></span>**[Searle, John R.](/positioning/persons/s/searle/)** (1977). Reiterating the differences: a reply to Derrida. *Glyph* 1.
-- <span id="searle-1983b"></span>**[Searle, John R.](/positioning/persons/s/searle/)** (1983). [The word turned upside down](https://www.nybooks.com/articles/1983/10/27/the-word-turned-upside-down/). *The New York Review of Books*, 27 October 1983.
 - <span id="silva-2016"></span>**Silva, Rafael Guimarães Tavares** (2016). [Tornos de Babel: Benjamin e Derrida](https://doi.org/10.17851/1982-3053.10.19.147-161). *Arquivo Maaravi* 10(19): 147–161.
 - <span id="zhang-2019"></span>**Zhang, Yijing** (2019). [Is logos a proper noun? Or, is Aristotelian logic translatable into Chinese?](https://www.radicalphilosophy.com/article/is-logos-a-proper-noun), tr. Sophie Eager. *Radical Philosophy* 204: 23–32.
 - <span id="zheng-2021"></span>**Zheng Jiadong** 郑家栋 (2021). [《"中国哲学"的牟宗三时代》导论](https://www.rujiazg.com/article/26813) (introduction to *The Mou Zongsan Era of "Chinese Philosophy"*). *Zhongguo wenzhe yanjiu tongxun* 中国文哲研究通讯 31(2), Taipei, June 2021; online at Rujia wang, 2023.
