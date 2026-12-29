@@ -50,7 +50,7 @@ summary: "F. William Lawvere was an American mathematician who proposed category
 
 **Metric spaces as categories.** A space with distances, a *metric space*, is itself a kind of category, in which a number takes the place of the arrows between two points ([1973](#lawvere-1973)). The way from A through B to C is never shorter than the way straight from A to C. This has the form of the rule for joining arrows. The way there need not be as long as the way back. Such spaces are now called *Lawvere metric spaces*, and belong to [enriched category theory](/positioning/subjects/c/ct/enriched-category-theory/). In [1986](#lawvere-1986) he drew attention to a construction of John Isbell's, now called *Isbell conjugation*, as a first step towards the duality of space and quantity.
 
-**Probabilistic mappings.** An arrow can also stand for chance: it then says not where one arrives but how probable each place is. Lawvere set this out in a manuscript of [1962](#lawvere-1962). It stands at the beginning of the work told under [probability and entropy](/positioning/subjects/c/ct/probability-and-entropy/).
+**Probabilistic mappings.** An arrow can also stand for chance: it then says not where one arrives but how probable each place is. Lawvere set this out in a manuscript of [1962](#lawvere-1962). It stands at the beginning of the work told under [category theory of probability and entropy](/positioning/subjects/c/ct/probability-and-entropy/).
 
 ---
 

@@ -24,9 +24,9 @@ Where set theory begins with elements and their membership, category theory begi
 
 - **[Enriched category theory](/positioning/subjects/c/ct/enriched-category-theory/)** — categories whose arrows carry values from a chosen base: truth values (orderings), distances (Lawvere's metric spaces, 1973), probabilities. Its origins in the 1960s and Kelly's book (1982), the enriched Yoneda lemma, and Isbell conjugation with its fixed points, the nucleus.
 
-## Probability and entropy
+## Category theory of probability and entropy
 
-- **[Probability and entropy](/positioning/subjects/c/ct/probability-and-entropy/)** — random processes as arrows (Lawvere, Giry), Markov categories for statistics (Fritz), Shannon entropy as the only well-behaved measure of information loss (Baez, Fritz and Leinster), and magnitude, a size of categories that meets diversity and entropy (Leinster).
+- **[Category theory of probability and entropy](/positioning/subjects/c/ct/probability-and-entropy/)** — random processes as the arrows of a category, the rules of probability and statistics told in terms of copying and discarding, entropy as the information lost along an arrow, and magnitude, a measure of size that meets the diversity of species.
 
 ## Higher categories
 
@@ -44,7 +44,7 @@ Category theory is now a common tool across mathematics and theoretical computer
 
 **Logic and computer science.** Logical operations become categorical constructions, the quantifiers as adjoint functors (Lawvere). [Joachim Lambek](#lambek-1980) ([1980](#lambek-1980); with P. J. Scott, [1986](#lambek-1986)) showed that typed lambda calculus and intuitionistic proofs share the equational theory of cartesian closed categories, a link sometimes called the Curry–Howard–Lambek correspondence. [Eugenio Moggi](#moggi-1989) used monads to structure the semantics of programming languages ([1989](#moggi-1989), [1991](#moggi-1991)), Philip Wadler carried them into functional programs, and Haskell has used them for input and output since 1996; its [library](#haskell-base) calls the monad "a concept from a branch of mathematics known as category theory", adding that a programmer had best "think of a monad as an abstract datatype of actions".
 
-**Probability and statistics.** Random processes as arrows, Markov categories, and entropy characterised from the arrows: see [probability and entropy](/positioning/subjects/c/ct/probability-and-entropy/).
+**Probability and statistics.** Random processes as arrows, Markov categories, and entropy characterised from the arrows: see [category theory of probability and entropy](/positioning/subjects/c/ct/probability-and-entropy/).
 
 **Physics.** [Michael Atiyah](#atiyah-1988) axiomatised topological quantum field theories in 1988 on the model of homology theories, which he describes as functors; [John Baez](#baez-1995) and [James Dolan](#baez-1995) proposed (1995) to describe extended theories as higher functors out of a free higher category, the cobordism hypothesis, which would classify them. [Samson Abramsky](#abramsky-2004) and [Bob Coecke](#abramsky-2004) recast quantum mechanics in 2004 in terms of "compact closed categories with biproducts", which led to the ZX-calculus for qubits (Coecke and Ross Duncan) and the diagrammatic textbook [*Picturing Quantum Processes*](#coecke-2017) ([Coecke](#coecke-2017) and [Aleks Kissinger](#coecke-2017), 2017).
 

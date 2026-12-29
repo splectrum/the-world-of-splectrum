@@ -15,6 +15,7 @@ What is where:
 ## Scored again since the full run
 
 - **2026-12-28, Life** after its rework: eleven pages and *Cognition as a property of life* (`quality-review-2026-12/slice-L.md`). All twelve fine, the Life pages at a mean of 4.73. The table now holds 576 pages: 411 fine, 150 targeted, 15 repair; the subject pages go from 4.38 to 4.40. The figures below are those of the full run and stay as they were.
+- **2026-12-29, Flow** added as ninth aspect. Ten pages have a mark for it so far. *James Hutton*, *Category Theory of Probability and Entropy* and *Life and Energy* were rewritten and scored whole, and are fine; *Life and Evolution* now needs targeted fixes.
 
 ## The full run (567 pages, rubric v2, `main` of 2026-12-27)
 
