@@ -24,7 +24,7 @@ What life is, is asked mostly by the sciences, together with the philosophy of b
 - **[Definitions of life](/positioning/subjects/l/life/definitions/)**: what separates what is alive from what is not. The kinds of definition, from lists of properties to the NASA definition and *agency*; whether the line is sharp or gradual; and whether it can be defined at all.
 - **[Life and energy](/positioning/subjects/l/life/life-and-energy/)**: what keeps a living thing going. Metabolism, *negative entropy*, order that needs a supply, and how a living thing differs from a flame.
 - **[Life as organisation](/positioning/subjects/l/life/life-as-organisation/)**: a living thing makes the parts of which it is made. Kant's *organised beings*, *vitalism*, *autopoiesis*, Rosen's closed circle, and whether life could be made of something else.
-- **[Life and evolution](/positioning/subjects/l/life/life-and-evolution/)**: life as what evolves. The population and the single being, mules and viruses, and whether evolution goes on without end.
+- **[Life and evolution](/positioning/subjects/l/life/life-and-evolution/)**: life as what evolves. The population and the single being, mules and viruses, whether evolution goes on without end, and whether life has to be made of chemistry.
 
 Whether to live is already to know is told under [cognition as a property of life](/positioning/subjects/c/cognition/philosophy/biology/).
 

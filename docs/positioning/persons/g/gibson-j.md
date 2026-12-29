@@ -46,7 +46,7 @@ summary: "James J. Gibson was an American psychologist who argued that an animal
 
 ## Criticism
 
-**It explains nothing until we know what can be picked up**, [Jerry Fodor and Zenon Pylyshyn](#fodor-1981) argued. That a painting is a Leonardo is not, they say, a property of the light; we infer it ([Pablo Covarrubias](#covarrubias-2022)). [Michael Turvey and others](#turvey-1981) answered that laws of the environment set the limit.
+**It explains nothing until we know what can be picked up**, [Jerry Fodor and Zenon Pylyshyn](#fodor-1981) argued. That a painting is a Leonardo is not, they say, a property of the light; we infer it ([Pablo Covarrubias](#covarrubias-2022)). [Michael Turvey and others](#turvey-1981) answered that laws of the environment set the limit. The objections and the answers are told under [ecological psychology](/positioning/subjects/e/ecological-psychology/#is-the-light-enough).
 
 **He underrated the task.** Perceiving needs far more complex processing than he saw, [David Marr](#marr-1982) argued. [William Warren](#warren-2012) replies that *direct* does not mean simple: it means that we are aware of the world, not of a picture of it.
 

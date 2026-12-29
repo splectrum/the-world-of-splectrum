@@ -5,7 +5,7 @@ date: 2026-12-27
 
 # All scores, quality review 2026-12
 
-Every person and subject page, worst first: verdict, then the number of aspects 1–7 below 5, then the mean of 1–7. Aspects: 1 front matter, opening and form; 2 breadth; 3 clarity; 4 proportion; 5 neutral voice; 6 say it once and scope; 7 references and links; 8 accuracy signals (not in the verdict); 9 flow, added 2026-12-29. **Only ten pages have a mark for flow**; for all others (–) the verdict and the mean leave it out, so *fine* there says nothing about flow. On six of the ten only flow was added and the other marks are the earlier ones; *Hutton*, *Category Theory of Probability and Entropy* and *Life and Energy* were scored whole after their rewrite, and *Life and Evolution* as it stood (slice F). **Kept current** (Jules, 2026-12-28): a page that is reworked and scored again gets a new row in place of the old. Slice L is Life with *Cognition as a property of life*, 2026-12-28; all other rows are of 2026-12-27. Now 576 pages: 410 fine, 151 targeted, 15 repair. Slice 00 is the calibration; the briefing per slice is `slice-NN.md` beside this file, the calibration in `../quality-review-2026-12.md`. Paths under `docs/positioning/`.
+Every person and subject page, worst first: verdict, then the number of aspects 1–7 below 5, then the mean of 1–7. Aspects: 1 front matter, opening and form; 2 breadth; 3 clarity; 4 proportion; 5 neutral voice; 6 say it once and scope; 7 references and links; 8 accuracy signals (not in the verdict); 9 flow, added 2026-12-29. **Only thirteen pages have a mark for flow**; for all others (–) the verdict and the mean leave it out, so *fine* there says nothing about flow. On six of the thirteen only flow was added and the other marks are the earlier ones; *Hutton*, *Category Theory of Probability and Entropy*, *Life and Energy*, *Life and Evolution* and *Ecological Psychology* were scored whole after their rewrite, and *Life as Organisation* and *Enactivism* as they stood (slice F). **Kept current** (Jules, 2026-12-28): a page that is reworked and scored again gets a new row in place of the old. Slice L is Life with *Cognition as a property of life*, 2026-12-28; all other rows are of 2026-12-27. Now 576 pages: 409 fine, 152 targeted, 15 repair. Slice 00 is the calibration; the briefing per slice is `slice-NN.md` beside this file, the calibration in `../quality-review-2026-12.md`. Paths under `docs/positioning/`.
 
 | Page | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | Mean | Verdict | Slice | Main fault |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -28,6 +28,7 @@ Every person and subject page, worst first: verdict, then the number of aspects 
 | subjects/c/ct/index | 3 | 4 | 3 | 3 | 4 | 4 | 4 | 4 | – | 3.57 | targeted | 09 | Half-converted landing: each header repeats as a bullet; "Where it lives now" lists unexplained terms and institutional detail. |
 | subjects/c/cosmopolitics | 4 | 3 | 3 | 4 | 4 | 3 | 4 | 5 | – | 3.57 | targeted | 12 | One thinker's ideas under "Main ideas", no objection, and Stengers's later books, which belong on her page. |
 | subjects/d/darwinism/the-mechanism | 4 | 4 | 4 | 4 | 3 | 3 | 4 | 5 | – | 3.71 | targeted | 00 | "Darwin's central insight", "As a shorthand it misleads"; no-goal told twice |
+| subjects/e/enactivism | 4 | 5 | 3 | 4 | 4 | 4 | 4 | 4 | 3 | 3.88 | targeted | F | Objection labels are claims ("It is behaviourism again."); *Life and mind* reads as a glossary. |
 | subjects/k/kafka/index | 4 | 5 | 3 | 3 | 3 | 3 | 3 | 3 | – | 3.43 | targeted | 00 | "reshaped how … systems are built"; jargon; unsourced quotation |
 | subjects/e/evolution/evolutionary-computation | 4 | 3 | 3 | 5 | 3 | 4 | 3 | 5 | – | 3.57 | targeted | 01 | Thin: no artificial life or uses; five works named without entries; last section is the page's own argument. |
 | subjects/e/evolution/the-criterion | 3 | 4 | 3 | 5 | 3 | 3 | 4 | 5 | – | 3.57 | targeted | 01 | Title and opening never name the subject plainly; the last section retells four sibling pieces in page voice. |
@@ -58,6 +59,7 @@ Every person and subject page, worst first: verdict, then the number of aspects 
 | subjects/a/aesthetics-in-philosophy/the-counter-current | 4 | 4 | 4 | 3 | 5 | 4 | 5 | 5 | – | 4.14 | targeted | 11 | Fifteen quotations with letter and page numbers; title is an image; Adorno missing. |
 | subjects/x/xpath/index | 3 | 4 | 4 | 5 | 4 | 4 | 5 | 5 | – | 4.14 | targeted | 15 | Landing in the old form: separate Pages and Persons lists; intro and Origin retell both pieces. |
 | subjects/b/basal-cognition | 4 | 5 | 4 | 3 | 4 | 5 | 4 | 4 | – | 4.14 | targeted | 15 | Replication histories and publication apparatus in the text; "the deflationary reading" has no author. |
+| subjects/l/life/life-as-organisation | 5 | 4 | 4 | 4 | 5 | 5 | 4 | 4 | 3 | 4.25 | targeted | F | Starts anew at Vitalism, Self-making and Closure; three blocks are notes (Organismic biology, Vitalism, The chemoton). |
 | persons/m/mcneill | 4 | 5 | 3 | 4 | 5 | 5 | 3 | 5 | – | 4.14 | targeted | 00 | Labels hide ideas ("Against a background"); labels "manuscript", "lab page" |
 | subjects/l/language/linguistics/psycholinguistics | 4 | 3 | 4 | 3 | 5 | 5 | 5 | 4 | – | 4.14 | targeted | 02 | One-sentence introduction; parsing, lexical access and acquisition absent; a quarter of the body is quotation. |
 | persons/h/hockett | 5 | 4 | 3 | 5 | 4 | 3 | 5 | 4 | – | 4.14 | targeted | 09 | Design features and both criticisms told in full here and under What makes a language; label "The main ones." |
@@ -89,7 +91,6 @@ Every person and subject page, worst first: verdict, then the number of aspects 
 | persons/h/humboldt | 5 | 4 | 3 | 5 | 4 | 4 | 5 | 5 | – | 4.29 | targeted | 14 | Four labels are claims ("Language forms thought.", "Understanding is never complete."); inner form of language not named. |
 | subjects/a/avro/index | 3 | 4 | 4 | 5 | 5 | 4 | 5 | 4 | – | 4.29 | targeted | 14 | Old landing form with a separate "Pages" list; use and the tag contrast told again on the pieces. |
 | subjects/d/domain-specific-languages/the-pattern-beyond-software | 5 | 4 | 3 | 4 | 5 | 5 | 4 | 4 | – | 4.29 | targeted | 14 | Sections open with anecdote before the idea; labels "Iverson." and "Dijkstra." name persons; 1911 Britannica as source. |
-| subjects/l/life/life-and-evolution | 5 | 4 | 4 | 4 | 5 | 5 | 5 | 4 | 3 | 4.38 | targeted | F | The mule, viruses and open-ended evolution go from author to author; the last section is three entries side by side. |
 | subjects/l/language/formal-languages/index | 5 | 5 | 4 | 3 | 5 | 4 | 5 | 4 | – | 4.43 | targeted | 02 | Quotation-heavy entries: three Backus quotes, a source's hedge quoted twice, "as Etsuko Oishi quotes them". |
 | subjects/m/metaphilosophy/index | 4 | 3 | 4 | 5 | 5 | 5 | 5 | 4 | – | 4.43 | targeted | 03 | The set has no entry on method today (intuitions, thought experiments, experimental philosophy) or on progress. |
 | subjects/m/metaphilosophy/beyond-words | 5 | 5 | 3 | 4 | 5 | 5 | 4 | 5 | – | 4.43 | targeted | 03 | Three headers are images: "The Way and the net", "Not this, not this", "The ladder". |
@@ -236,6 +237,7 @@ Every person and subject page, worst first: verdict, then the number of aspects 
 | subjects/r/rasa | 4 | 5 | 4 | 4 | 5 | 5 | 4 | 4 | – | 4.43 | fine | 15 | Image header "A play as a dish"; two disputes over scholarly detail; "Vedanta" links to Śaṅkara. |
 | subjects/l/life/life-and-alive | 4 | 5 | 4 | 5 | 4 | 4 | 5 | 5 | – | 4.43 | fine | L | Title names one idea of five; that idea is told twice (assembly theory). |
 | subjects/l/life/how-to-live | 5 | 5 | 4 | 4 | 4 | 5 | 4 | 4 | – | 4.43 | fine | L | Unnamed objector; Frankl through a secondary source only. |
+| subjects/l/life/life-and-evolution | 4 | 4 | 4 | 5 | 5 | 5 | 5 | 3 | 4 | 4.50 | fine | F | *Self-sustaining* explained wrongly, the tree block weakly joined (corrected after the reading). |
 | persons/m/mayr | 5 | 5 | 5 | 4 | 4 | 5 | 4 | 5 | 4 | 4.50 | fine | 00 | "fits badly", "The pair became standard."; two works both "1959" |
 | persons/o/ong | 5 | 5 | 4 | 4 | 5 | 4 | 5 | 5 | – | 4.57 | fine | 00 | Criticism runs long on a study that "does not name Ong" |
 | subjects/d/darwinism/index | 5 | 5 | 4 | 5 | 5 | 4 | 4 | 5 | – | 4.57 | fine | 00 | "Pages" list in note form; See also by affinity |
@@ -443,9 +445,7 @@ Every person and subject page, worst first: verdict, then the number of aspects 
 | persons/s/spengler | 5 | 5 | 4 | 5 | 5 | 5 | 4 | 5 | – | 4.71 | fine | 13 | "Truth belongs to a Culture." is a claim label; Toynbee's objection has no work behind it. |
 | persons/t/toynbee | 5 | 5 | 4 | 4 | 5 | 5 | 5 | 5 | – | 4.71 | fine | 13 | Four criticisms, two by unnamed "critics" and accusers; labels are claims ("The scheme comes first."). |
 | persons/l/lovelock | 5 | 4 | 4 | 5 | 5 | 5 | 5 | 5 | – | 4.71 | fine | 14 | Objection labels are claims ("A metaphor, not a mechanism."); later work (climate warnings, Novacene) is absent. |
-| subjects/e/enactivism | 5 | 5 | 4 | 4 | 5 | 5 | 5 | 4 | – | 4.71 | fine | 14 | Objections take nearly half the page; two headers are images ("Seeing as something we do", "Minds without content"). |
 | subjects/s/semiotics | 4 | 5 | 5 | 4 | 5 | 5 | 5 | 5 | – | 4.71 | fine | 14 | Opening leans on the summary; Hjelmslev carries five section numbers; "is disputed" with no side. |
-| subjects/e/ecological-psychology | 5 | 5 | 4 | 5 | 4 | 5 | 5 | 5 | – | 4.71 | fine | 14 | "and for this Gibson had no place" is page voice; two headers are images. |
 | persons/g/gibson-e | 5 | 5 | 4 | 4 | 5 | 5 | 5 | 5 | – | 4.71 | fine | 14 | Criticism labels are whole sentences; the visual-cliff dispute is carried in study-level detail. |
 | persons/l/luhmann | 5 | 5 | 5 | 5 | 4 | 5 | 4 | 5 | – | 4.71 | fine | 14 | "The account here follows ... where no other source is named": the page talks about itself; ideas lack citations. |
 | persons/k/kelly | 5 | 5 | 5 | 5 | 4 | 5 | 4 | 4 | – | 4.71 | fine | 15 | No link to constructivism; encyclopedia.com cited inline outside References; first-person "I" under Sociality. |
@@ -561,8 +561,8 @@ Every person and subject page, worst first: verdict, then the number of aspects 
 | subjects/y/yogacara | 5 | 5 | 5 | 4 | 5 | 5 | 5 | 5 | – | 4.86 | fine | 15 | Two authorship disputes with no side named ("Whether there were two Vasubandhus is disputed"). |
 | subjects/l/life/index | 4 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | – | 4.86 | fine | L | Cognition pointer is a loose sentence, not an entry. |
 | subjects/l/life/definitions | 5 | 5 | 5 | 5 | 5 | 5 | 4 | 4 | – | 4.86 | fine | L | Joyce's quotations stand beside the 1994 link, not beside their source. |
-| subjects/l/life/life-as-organisation | 5 | 5 | 4 | 5 | 5 | 5 | 5 | 5 | – | 4.86 | fine | L | Entelechy opens on the experiment, not the idea. |
 | subjects/l/life/the-life-lived | 5 | 5 | 5 | 5 | 5 | 5 | 4 | 4 | – | 4.86 | fine | L | Canguilhem linked to Wikipedia in the body, own work absent. |
+| subjects/e/ecological-psychology | 5 | 5 | 4 | 5 | 5 | 5 | 5 | 4 | 5 | 4.88 | fine | F | Three sentences unclear (corrected after the reading); Warren 2012 not open to check. |
 | persons/g/goethe | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 4 | 4.88 | fine | 01 | Clean. |
 | persons/s/saussure | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | – | 5.00 | fine | 00 | None |
 | persons/e/eigen | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | – | 5.00 | fine | 01 | Clean. |

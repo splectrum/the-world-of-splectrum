@@ -11,8 +11,10 @@
 - **Not scored here: whether a page carries what the rest of the site leans on.** That is the layer review (`persons-and-subjects.md`), which reads the site side. The two reviews are kept apart so that each stays one reading.
 - **No source checks.** Accuracy is scored on signals from reading: dates, inferred slots, quotations attached to the wrong claim, contradictions with other layer pages found by grep. A flag goes to a research round.
 - **Taken into account:** `reviews/site-project-report.md` for what the site is about; the last scores and briefings in `reviews/quality-review-2026-12/`, for the main conversation to compare with, not shown to the reader before scoring.
+- **The models are read as copies**, in `reviews/models/`, so that the measure stays the same when a live page changes. A copy is not edited; its `README.md` says which version it is.
 - **Model for flow:** Castoriadis (Jules, 2026-12-29); Hutton shows a page rewritten to it.
-- **Models.** Woese (a scientist) and Saussure (a thinker), named in `process/page-structure.md`, are the anchor for a 5.
+- **Models.** Woese (a scientist) and Saussure (a thinker), named in `process/page-structure.md`, are the anchor for a 5; for a subject on one page it is *Ecological psychology* (Jules, 2026-12-29). A page within a subject and a landing have no model yet.
+- **The criteria are frozen during a full run**, so that the first pages are measured as the last. What is noticed on the way goes into the tuning log for the next round.
 
 ## The rubric
 
@@ -79,7 +81,7 @@ Within a verdict, pages are ordered by the number of aspects below 5, then by th
 
 > You score person and subject pages of the SPLectrum site on the quality of each page on its own terms. Read-only. Return a briefing inline. Repo root: the working copy of the-world-of-splectrum.
 >
-> **Read first, whole:** `process/page-structure.md` (§ Person page, Conventions, § Subject page: the rules; they win where another line differs), `tone-of-voice/positioning-section.md` (voice, headlines not details, closers, See also, never fill a slot by inference), `tone-of-voice/tone-of-voice.md` § Four guiding moves and Craft habits, `tone-of-voice/standards.md` § Linking. Then read the two models, `docs/positioning/persons/w/woese.md` and `docs/positioning/persons/s/saussure.md`: they are the 5. For *Flow* read `docs/positioning/persons/c/castoriadis.md`.
+> **Read first, whole:** `process/page-structure.md` (§ Person page, Conventions, § Subject page: the rules; they win where another line differs), `tone-of-voice/positioning-section.md` (voice, headlines not details, closers, See also, never fill a slot by inference), `tone-of-voice/tone-of-voice.md` § Four guiding moves and Craft habits, `tone-of-voice/standards.md` § Linking. Then read the two models, `reviews/models/person-woese.md` and `reviews/models/person-saussure.md`: they are the 5. For *Flow* read `reviews/models/person-castoriadis.md`, and for a subject `reviews/models/subject-ecological-psychology.md`, which is the 5 for a subject on one page.
 >
 > **The rubric.** [The rubric table, *Aspect 9 in use*, the anchors and the verdict rule above, verbatim.]
 >
@@ -100,7 +102,7 @@ Within a verdict, pages are ordered by the number of aspects below 5, then by th
 ## Tuning log
 
 - **2026-12-29, flow across the page** (Jules, on *Life and Energy*: "overall flow (across paragraphs) is not really great"). Two readers had given the page a 4 for flow, or better, since the anchors count notes and heavy blocks. The test of first sentences was added and the page rewritten.
-- **2026-12-29, subjects** (Jules, on *Probability and Entropy*: the title left out its subject, and the page read "as persons rather than subject topics"). Flow for subject pages and landings added; the title of a piece names its subject (abbreviation allowed); an example may open a block; the three rules for pieces of 2026-12-27 moved from this log into the table, since the slice brief quotes only the table and what stands under it. Open: models for a subject page, a piece and a landing; both models for a 5 are persons.
+- **2026-12-29, subjects** (Jules, on *Probability and Entropy*: the title left out its subject, and the page read "as persons rather than subject topics"). Flow for subject pages and landings added; the title of a piece names its subject (abbreviation allowed); an example may open a block; the three rules for pieces of 2026-12-27 moved from this log into the table, since the slice brief quotes only the table and what stands under it. Model for a subject on one page: *Ecological psychology*, rewritten the same day. Open: models for a piece and a landing.
 - **2026-12-29, Flow added as aspect 9** (Jules, comparing Hutton with Castoriadis). The eight aspects gave Kenneth Burke 5 throughout, though his page reads like a glossary, and Hutton the same mean as Castoriadis. Tested before it was added: two readers scored six person pages, one with Hutton before its rewrite and one after, neither told of it. On the five pages both read they gave the same mark for Flow: Castoriadis 5, Goethe 4, Mayr 4, Burke 3, Beauvoir 2. Hutton had 3 before and 5 after. *No note style* and *no loose last sentence* moved here from aspect 3. **The scores in `reviews/quality-review-2026-12/scores.md` are from before this aspect**: a verdict of *fine* there says nothing about flow.
 - **2026-12-28, Life scored again** (twelve pages, one reader; `slice-L.md`). All fine. Proposed, not yet decided: whether a thinker linked to a person page also needs a work on the page (aspect 7 has two readings, and the verdict of *The life lived* hangs on it); no point off where the statement follows the example at once (aspect 3); a title that covers the page's concern (aspect 1); which page tells an idea that is a piece's own title (aspect 6). `plan/housekeeping/tools/check.py` takes person pages only.
 

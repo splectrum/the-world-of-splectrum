@@ -28,7 +28,7 @@ Standard structure for positioning person and subject pages. Use these as templa
 - **Before a page is reworked**, every passage on the site that links to it (posts, rings, reference pages) is read in full and listed with what it expects to find here; after the rework the list is checked again. Detail that another page relies on is not cut.
 - **References and links matter.** Every contribution is tied to its work in *References* and linked to the subject and person pages it bears on.
 
-Models: [Woese](/docs/positioning/persons/w/woese.md) for a scientist, [Saussure](/docs/positioning/persons/s/saussure.md) for a thinker.
+Models: [Woese](/docs/positioning/persons/w/woese.md) for a scientist, [Saussure](/docs/positioning/persons/s/saussure.md) for a thinker. The versions that count as the model are kept as copies in `reviews/models/`.
 
 ### Conventions across person pages
 
@@ -66,7 +66,7 @@ It is written in outside voice, the subject on its own terms (`tone-of-voice/pos
 7. **References** (as pages are touched; 2026-12-21): the works the page names, in the form of *References at the bottom of the page* below
 8. **See also**: the only link section at the end — no separate Persons list; persons are linked in the body where the page discusses them (Wikipedia for external, internal for persons with pages). Only pages in direct relation to what this page says, never links found by looking for neighbours, and not pages the body already links. If nothing relates directly, there is no See also. Within-positioning only — subjects and persons. No SPLectrum-side or blog links. The criteria are in `tone-of-voice/positioning-section.md` § See also on person/subject pages
 
-Reference: [Domain-Specific Languages](/docs/positioning/subjects/d/domain-specific-languages/index.md)
+Model for a subject on one page: [Ecological psychology](/docs/positioning/subjects/e/ecological-psychology.md) (Jules, 2026-12-29), kept as a copy in `reviews/models/`. Reference for a technical subject: [Domain-Specific Languages](/docs/positioning/subjects/d/domain-specific-languages/index.md)
 
 ### A subject with pages (Jules, 2026-12-20, revised 2026-12-27)
 
