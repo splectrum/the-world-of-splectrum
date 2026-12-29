@@ -1,9 +1,9 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-29
 title: "Hannah Arendt (1906–1975)"
-description: "Hannah Arendt: plurality, labour, work and action, natality, power, totalitarianism, the banality of evil, and judging from where others stand."
-summary: "Hannah Arendt was a German-born political thinker who asked what people do when they act together, and what happens to them under total rule."
+description: "Hannah Arendt: plurality, labour, work and action, natality, power, revolution, the right to have rights, totalitarianism, the banality of evil, judging."
+summary: "Hannah Arendt was a German-born American political thinker who asked what people do when they act together, and what happens to them under total rule."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Arendt
@@ -20,7 +20,7 @@ summary: "Hannah Arendt was a German-born political thinker who asked what peopl
 
 **Plurality** is the fact that people are many and no two the same: "Men, not Man, live on the earth" ([*The Human Condition*](#arendt-1958), 1958). Politics rests on this, Arendt held. Because we are equal, we can understand one another. Because each of us is different, we need speech and action to do it.
 
-**Labour, work, action.** *Labour* keeps the body alive, and what it makes is soon used up. *Work* makes the lasting things of a shared world, such as houses and tables. *Action* goes on directly between people, who show in it who they are. Action ranks highest for her ([1958](#arendt-1958)).
+**Labour, work, action.** Philosophers had long ranked contemplation above everything people do, and so, Arendt argued, had lost sight of the differences within doing itself. There are three. *Labour* keeps the body alive, and what it makes is soon used up. *Work* makes the lasting things of a shared world, such as houses and tables. *Action* goes on directly between people, who show in it who they are. Action ranks highest for her ([1958](#arendt-1958)).
 
 **Natality** is the fact that with every birth someone comes who can begin something new. This, for her, is what freedom is, and it shows in acting with others ([1958](#arendt-1958)).
 
@@ -28,25 +28,31 @@ summary: "Hannah Arendt was a German-born political thinker who asked what peopl
 
 **Power**, for Arendt, is not rule over others. It corresponds to "the human ability not just to act but to act in concert" ([*On Violence*](#arendt-1970), 1970). It arises where people act together and goes when they part.
 
+**Revolution** is for her the clearest case of such acting: people leave their private lives and found something new together. She set the American Revolution, which founded a free constitution, above the French, and found the same beginning in the councils that sprang up in Paris in 1871, in Russia and in Hungary in 1956. In a federation of such councils, she proposed, citizens could take part in government themselves instead of only choosing those who govern ([*On Revolution*](#arendt-1963b), 1963; [Tatjana Tömmel and Maurizio Passerin d'Entrèves](#tommel-2024)).
+
 **Public and private.** In the household people serve the needs of life. In public they appear before one another as equals. In modern times, she argued, economic housekeeping has filled the public space, where it does not belong. She calls this the rise of the *social* ([1958](#arendt-1958)).
 
 ---
 
 ## Evil and judgment
 
-**Totalitarianism** is a new form of government, she argued, which rules by terror and ideology. In the camps it tried to make human beings superfluous ([*The Origins of Totalitarianism*](#arendt-1951), 1951).
+**The right to have rights.** Between the wars millions of people in Europe became stateless. Human rights were said to belong to everyone, Arendt observed, but when these people had nothing left except that they were human, nobody protected them. Before any other right, she concluded, comes the right to belong to a community that grants rights at all ([*The Origins of Totalitarianism*](#arendt-1951), 1951, chapter 9).
+
+**Totalitarianism**, of which the same book tells, is for her not a harsher tyranny but a new form of government. A tyrant wants obedience. Total rule wants to remake people, in the name of a law of nature or of history that explains everything. Its followers are lonely and uprooted people who no longer tell fact from fiction. Its centre is the camp, where terror tries to turn human beings into bundles of reactions and to make them superfluous ([1951](#arendt-1951); [Tömmel and d'Entrèves](#tommel-2024)).
 
 **The banality of evil** is her phrase for what she saw in Adolf Eichmann at his trial in 1961: no demon, but a man who did not think about what he was doing. It speaks of the doer and not of the deeds, and was not meant as a theory of evil. She held him fully responsible and supported the death sentence ([*Eichmann in Jerusalem*](#arendt-1963a), 1963).
 
-**Judging.** To judge, for her, is to try to see a matter from where others stand. She built this on [Kant](/positioning/persons/k/kant/)'s "enlarged mentality" ([1982](#arendt-1982)). The part of [*The Life of the Mind*](#arendt-1978) on judging was never written.
+**Thinking.** Could it be, she asked after the trial, that thinking keeps people from doing evil? Thinking is for her a silent dialogue of me with myself. It gives no rules. But it loosens the rules one had taken over, and whoever keeps up this dialogue must be able to live with themselves afterwards ([*The Life of the Mind*](#arendt-1978), 1978; [Tömmel and d'Entrèves](#tommel-2024)).
+
+**Judging.** When the usual rules have failed, one must judge the single case without them. To do so, for Arendt, is to try to see a matter from where others stand. She built this on [Kant](/positioning/persons/k/kant/)'s "enlarged mentality" ([1982](#arendt-1982)). She died before she could write the part of *The Life of the Mind* that was to deal with it.
 
 ---
 
 ## Criticism
 
-**Eichmann was no thoughtless clerk.** He was a fanatical antisemite, argued [David Cesarani](#cesarani-2004), [Deborah Lipstadt](#lipstadt-2011) and [Bettina Stangneth](#stangneth-2011), and Arendt took him for a bureaucrat.
+**Eichmann's convictions.** Eichmann was a fanatical antisemite, argued [David Cesarani](#cesarani-2004), [Deborah Lipstadt](#lipstadt-2011) and [Bettina Stangneth](#stangneth-2011), and Arendt took him for a bureaucrat. She had not written that he merely followed orders, answer [Tömmel and d'Entrèves](#tommel-2024): he was for her no mere cog, but a man who sent people to their death with zeal, though not out of hatred.
 
-**Social questions are political questions.** Whether something is a private or economic matter is itself argued over in politics, objected several readers, Seyla Benhabib among them ([Tömmel and d'Entrèves](#tommel-2024)). [Jürgen Habermas](#habermas-1977) held that no modern society can have a politics freed from social policy.
+**The social and the political.** Whether something is a private or economic matter is itself argued over in politics, objected several readers, Seyla Benhabib among them ([Tömmel and d'Entrèves](#tommel-2024)). [Jürgen Habermas](#habermas-1977) held that no modern society can have a politics freed from social policy.
 
 ---
 
@@ -55,6 +61,7 @@ summary: "Hannah Arendt was a German-born political thinker who asked what peopl
 - <span id="arendt-1951"></span>**Arendt, Hannah** (1951). *The Origins of Totalitarianism*. New York: Harcourt, Brace.
 - <span id="arendt-1958"></span>**Arendt, Hannah** (1958). [*The Human Condition*](https://doi.org/10.7208/chicago/9780226924571.001.0001). Chicago: University of Chicago Press (linked: the second edition, 1998).
 - <span id="arendt-1963a"></span>**Arendt, Hannah** (1963). *Eichmann in Jerusalem: A Report on the Banality of Evil*. New York: Viking.
+- <span id="arendt-1963b"></span>**Arendt, Hannah** (1963). *On Revolution*. New York: Viking.
 - <span id="arendt-1970"></span>**Arendt, Hannah** (1970). *On Violence*. New York: Harcourt, Brace & World.
 - <span id="arendt-1978"></span>**Arendt, Hannah** (1978). *The Life of the Mind*, ed. Mary McCarthy, 2 vols. New York: Harcourt Brace Jovanovich.
 - <span id="arendt-1982"></span>**Arendt, Hannah** (1982). [*Lectures on Kant's Political Philosophy*](https://doi.org/10.7208/chicago/9780226231785.001.0001), ed. Ronald Beiner. Chicago: University of Chicago Press.

@@ -21,7 +21,7 @@ Individual thinkers referenced across the positioning section, each with a short
 - [Alexander, Samuel (1859–1938)](/positioning/persons/a/alexander-s/) · philosopher<span class="kw">{% include person-summary.html of="a/alexander-s" %}</span>
 - [Anderson, Benedict (1936–2015)](/positioning/persons/a/anderson-b/) · political scientist, historian<span class="kw">{% include person-summary.html of="a/anderson-b" %}</span>
 - [Anderson, Philip (1923–2020)](/positioning/persons/a/anderson/) · physicist<span class="kw">{% include person-summary.html of="a/anderson" %}</span>
-- [Aquinas, Thomas (1225–1274)](/positioning/persons/a/aquinas/) · theologian, philosopher<span class="kw">{% include person-summary.html of="a/aquinas" %}</span>
+- [Aquinas, Thomas (c. 1225–1274)](/positioning/persons/a/aquinas/) · theologian, philosopher<span class="kw">{% include person-summary.html of="a/aquinas" %}</span>
 - [Arendt, Hannah (1906–1975)](/positioning/persons/a/arendt/) · political theorist<span class="kw">{% include person-summary.html of="a/arendt" %}</span>
 - [Aristotle (384–322 BCE)](/positioning/persons/a/aristotle/) · philosopher<span class="kw">{% include person-summary.html of="a/aristotle" %}</span>
 - [Arthur, W. Brian (1945–)](/positioning/persons/a/arthur/) · economist<span class="kw">{% include person-summary.html of="a/arthur" %}</span>

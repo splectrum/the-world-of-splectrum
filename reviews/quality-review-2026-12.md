@@ -16,6 +16,7 @@ What is where:
 
 - **2026-12-28, Life** after its rework: eleven pages and *Cognition as a property of life* (`quality-review-2026-12/slice-L.md`). All twelve fine, the Life pages at a mean of 4.73. The table now holds 576 pages: 411 fine, 150 targeted, 15 repair; the subject pages go from 4.38 to 4.40. The figures below are those of the full run and stay as they were.
 - **2026-12-29, Flow** added as ninth aspect. Thirteen pages have a mark for it so far. *James Hutton*, *Category Theory of Probability and Entropy*, *Life and Energy*, *Life and Evolution* and *Ecological Psychology* were rewritten and scored whole, and are fine; *Life as Organisation* and *Enactivism* now need targeted fixes.
+- **2026-12-29, persons in batches, letter by letter** (Jules). *A* (13 pages): first reading 7 fine and 6 targeted fixes; after the repairs a second, blind reading found all 13 fine, Flow 4 or 5 on each. Still open there: self-organisation (Ashby), memory (Augustine), official and long-distance nationalism (Benedict Anderson), the argument of Broad against Alexander, a source for Abhinavagupta's dates. For Jules: ideas told at equal length on two pages (the growing block on Alexander and Broad; two ways to a general theory of systems on Ashby and Bertalanffy). Next: B, on Jules's word.
 
 ## The full run (567 pages, rubric v2, `main` of 2026-12-27)
 

@@ -1,14 +1,14 @@
 ---
 layout: default
-lastmod: 2026-12-24
-title: "Thomas Aquinas (1225–1274)"
-description: "Thomas Aquinas: faith and reason, the five ways, essence and existence, analogy, the soul as form of the body, natural law, happiness, and beauty."
-summary: "Thomas Aquinas was a Dominican theologian and philosopher of the thirteenth century who brought the thought of Aristotle together with Christian teaching."
+lastmod: 2026-12-29
+title: "Thomas Aquinas (c. 1225–1274)"
+description: "Thomas Aquinas: faith and reason, the five ways, essence and existence, the soul as form of the body, knowledge, natural law, virtue and happiness."
+summary: "Thomas Aquinas was an Italian Dominican theologian and philosopher of the thirteenth century who brought the thought of Aristotle together with Christian teaching."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Aquinas
 
-# Thomas Aquinas (1225–1274)
+# Thomas Aquinas (c. 1225–1274)
 
 {% include person-summary.html %}
 
@@ -16,13 +16,9 @@ summary: "Thomas Aquinas was a Dominican theologian and philosopher of the thirt
 
 ---
 
-## Faith and reason
+## Reason and revelation
 
-**Aristotle and Christian teaching.** Aquinas took over the framework of [Aristotle](/positioning/persons/a/aristotle/), whose works had only lately become known in full in the Latin West, and held that faith can only gain from philosophy ([Robert Pasnau](#pasnau-2022)). [Alasdair MacIntyre](/positioning/persons/m/macintyre/) sees in him the model of a thinker who brings two rival traditions together, those of [Augustine](/positioning/persons/a/augustine/) and Aristotle.
-
-**Faith and reason** cannot contradict each other, Aquinas held, since both come from God. That God exists, is one and is perfect can for him be shown by reason. The Trinity, and that God became a human being, are known, he held, by revelation alone. Where a philosopher contradicts the faith, reason must in his view have made a mistake somewhere ([*Summa contra Gentiles*](#aquinas-1923), book I).
-
-**Sacred doctrine**, or theology founded on revelation, stands beside philosophy as a science of its own ([*Summa*](#aquinas-1947) I, q. 1). It uses philosophy to make its own teaching clearer, and not to prove the faith. The other sciences are for him its handmaids. Natural reason should serve faith, he wrote, since "grace does not destroy nature but perfects it".
+**Faith and reason.** The works of [Aristotle](/positioning/persons/a/aristotle/) had only lately become known in full in the Latin West. Could a Christian accept them? Aquinas took over their framework, and held that faith can only gain from philosophy ([Robert Pasnau](#pasnau-2022)). The two cannot contradict each other, he argued, since both come from God. That God exists, is one and is perfect can for him be shown by reason. The Trinity, and that God became a human being, are known, he held, by revelation alone. Where a philosopher contradicts the faith, reason must in his view have made a mistake somewhere ([*Summa contra Gentiles*](#aquinas-1923), book I). Theology founded on revelation, *sacred doctrine*, is therefore a science of its own beside philosophy. It uses philosophy to make its own teaching clearer, and not to prove the faith: "grace does not destroy nature but perfects it" ([*Summa*](#aquinas-1947) I, q. 1).
 
 ---
 
@@ -40,7 +36,9 @@ summary: "Thomas Aquinas was a Dominican theologian and philosopher of the thirt
 
 ## Nature and the soul
 
-**The soul is the form of the living body**, that which makes it a living body, Aquinas held with Aristotle ([*Summa*](#aquinas-1947) I, q. 76). A human being is therefore not a soul that uses a body, but both together. The human soul can think without an organ of the body, he argued, and so it can go on when the body dies. Every person has an intellect of their own. This he defended in [*On the Unity of the Intellect*](#aquinas-1954b) against [Ibn Rushd](https://en.wikipedia.org/wiki/Averroes) (Averroes), for whom all human beings share one.
+**The soul as form of the body.** The soul is what makes a body a living one, Aquinas held with Aristotle ([*Summa*](#aquinas-1947) I, q. 76). A human being is therefore not a soul that uses a body, but both together. The human soul can think without an organ of the body, he argued, and so it can go on when the body dies. Every person has an intellect of their own. This he defended in [*On the Unity of the Intellect*](#aquinas-1954b) against [Ibn Rushd](https://en.wikipedia.org/wiki/Averroes) (Averroes), for whom all human beings share one.
+
+**Knowledge from the senses.** If the soul is the form of a body, it is no surprise that knowing begins with the body. All our concepts come from what the senses give, Aquinas held, and none is born with us ([*Summa*](#aquinas-1947) I, q. 84). But the senses show only this dog and that one. The intellect draws from them what is common to all, *dog* as such, and this he calls *abstraction* (q. 85; [Pasnau](#pasnau-2022)).
 
 **Natural philosophy** has as its subject whatever can move or change (*ens mobile*, movable being), Aquinas wrote in his commentary on Aristotle's [*Physics*](#aquinas-1954). More is told under [natural philosophy](/positioning/subjects/m/metaphilosophy/natural-philosophy/).
 
@@ -48,7 +46,9 @@ summary: "Thomas Aquinas was a Dominican theologian and philosopher of the thirt
 
 ## How to live
 
-**Natural law** is for Aquinas the share that beings with reason have in the *eternal law*, by which God guides the world ([*Summa*](#aquinas-1947) I-II, q. 91). Its first rule is that "good is to be done and pursued, and evil is to be avoided" (q. 94). For Aquinas, what is good for human beings can be seen from what they strive for by nature: to stay alive, to raise children, to know the truth and to live together. Later forms are told by [Mark Murphy](#murphy-2025).
+**Natural law** is for Aquinas the share that beings with reason have in the *eternal law*, by which God guides the world ([*Summa*](#aquinas-1947) I-II, q. 91). Its first rule is that "good is to be done and pursued, and evil is to be avoided" (q. 94). For Aquinas, what is good for human beings can be seen from what they strive for by nature: to stay alive, to raise children, to know the truth and to live together.
+
+**The virtues** are the settled dispositions by which a person lives well. Aquinas keeps the four of the ancients, prudence, justice, courage and temperance. Prudence, good judgement in what to do, bears the others: without it courage would be mere daring. To them he adds faith, hope and love, which are given by God and which he ranks higher ([*Summa*](#aquinas-1947) I-II, qq. 61–65; [Pasnau](#pasnau-2022)).
 
 **Happiness** that is complete is found only in seeing God, and so not in this life, Aquinas held ([*Summa*](#aquinas-1947) I-II, q. 3). The happiness that can be had here is incomplete.
 
@@ -58,9 +58,9 @@ summary: "Thomas Aquinas was a Dominican theologian and philosopher of the thirt
 
 ## Criticism
 
-**A series of causes needs no first member.** Whoever has explained each member of a series has explained the series, objects a speaker in the [*Dialogues concerning Natural Religion*](#hume-1779) (1779) of [David Hume](/positioning/persons/h/hume/). The speaker is answering a later argument of this kind, by Samuel Clarke, and means causes that follow one another in time, not causes that act together.
+**The infinite series of causes.** Whoever has explained each member of a series has explained the series, objects a speaker in the [*Dialogues concerning Natural Religion*](#hume-1779) (1779) of [David Hume](/positioning/persons/h/hume/). The speaker is answering a later argument of this kind, by Samuel Clarke, and means causes that follow one another in time, not causes that act together.
 
-**What people strive for does not show what they ought to do**, critics of natural law object, and people do not all strive for the same. [Murphy](#murphy-2025) reports both objections and the answers to them.
+**From inclination to obligation.** From what is the case nothing follows about what ought to be, it is objected to natural law, after Hume; so what people strive for by nature cannot show what they should do. On one reading of Aquinas he does not derive the one from the other: whoever acts already grasps certain things as good, and natural law starts from there ([Mark Murphy](#murphy-2025)).
 
 ---
 

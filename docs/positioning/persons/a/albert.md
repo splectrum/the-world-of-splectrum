@@ -18,7 +18,7 @@ summary: "David Albert is an American philosopher of physics who asks why time h
 
 ## The arrow of time
 
-**The Past Hypothesis** says that the universe began in a state of very low entropy ([*Time and Chance*](#albert-2000), 2000). *Entropy* is, roughly, disorder. If one counts the possible states, entropy should grow towards the future. But by the same count it should also have been higher in the past, and this is false. A special beginning must therefore be assumed, Albert argues. [Ludwig Boltzmann](/positioning/persons/b/boltzmann/) and others had seen that something of the kind is needed, and Albert gave it its name ([Craig Callender](#callender-2026)).
+**The Past Hypothesis** says that the universe began in a state of very low entropy ([*Time and Chance*](#albert-2000), 2000). *Entropy* is, roughly, disorder. There are far more disordered states than ordered ones, so a system will most probably move towards disorder. But by the same count it should also have come from disorder, and this is false. A special beginning must therefore be assumed, Albert argues. [Ludwig Boltzmann](/positioning/persons/b/boltzmann/) and others had seen that something of the kind is needed, and Albert gave it its name ([Craig Callender](#callender-2026)).
 
 **The Statistical Postulate** says that all the exact states of the atoms that fit what we see on the large scale count as equally likely ([2000](#albert-2000)). Together with the Past Hypothesis it explains for Albert why entropy grows.
 
@@ -32,25 +32,25 @@ summary: "David Albert is an American philosopher of physics who asks why time h
 
 ## Quantum mechanics
 
-**The measurement problem.** By its equation quantum mechanics predicts a mixture of results for a measurement, and yet we always find one. In [*Quantum Mechanics and Experience*](#albert-1992) (1992) Albert set out three answers: there is more in the world than the wave function (*hidden variables*), the wave function *collapses*, or all results occur (*many worlds*).
+**The measurement problem.** By its equation quantum mechanics predicts for a measurement a combination of all the possible results, a *superposition*, and yet we always find one. In [*Quantum Mechanics and Experience*](#albert-1992) (1992) Albert set out three answers: there is more in the world than the wave function (*hidden variables*), the wave function *collapses*, or all results occur (*many worlds*).
 
 **Wave function realism** is the view, defended by Albert, that the wave function is a real thing, a kind of field in a space of very many dimensions ([2013](#albert-2013); [2023](#albert-2023)). The space of three dimensions in which we seem to live comes out of it, on Albert's view.
 
 **Many minds.** Suppose that the wave function never collapses. Then one can still say that every observer has endlessly many minds, each of which finds one result, by chance. Albert and Loewer proposed this in [1988](#albert-1988), as a way to give probabilities a place in the theory of [Hugh Everett](/positioning/persons/e/everett/).
 
-**Probability in many worlds.** If all results of a measurement occur, what does it mean that one is more probable? [David Deutsch](/positioning/persons/d/deutsch/) and [David Wallace](/positioning/persons/w/wallace-d/) argue that a rational person would have to bet by the usual probabilities. This tells us what we would do if we believed in branching worlds, Albert objected ([2010](#albert-2010)), while the question is whether we have reason to believe in them. The argument and Wallace's reply are told on his page.
+**Probability in many worlds.** If all results of a measurement occur, what does it mean that one is more probable? [David Deutsch](/positioning/persons/d/deutsch/) and David Wallace argue that a rational person would have to bet by the usual probabilities. This tells us what we would do if we believed in branching worlds, Albert objected ([2010](#albert-2010)), while the question is whether we have reason to believe in them. The argument and Wallace's reply are told on [Wallace's page](/positioning/persons/w/wallace-d/).
 
 ---
 
 ## Criticism
 
-**The argument from records goes in a circle.** We trust our records because of the special beginning, and we believe in this beginning because of our records, objected [Huggett](#huggett-2002) (2002). One could take the Past Hypothesis as something that all knowledge presupposes, he added, but he left open whether this is acceptable.
+**The circularity objection.** We trust our records because of the special beginning, and we believe in this beginning because of our records, objected [Huggett](#huggett-2002) (2002). One could take the Past Hypothesis as something that all knowledge presupposes, he added, but he left open whether this is acceptable.
 
-**The jolts of GRW theory do not make entropy grow.** In computer simulations they did not lead a system that was moving towards lower entropy back to the usual behaviour, found [Michael te Vrugt and others](#te-vrugt-2021) (2021).
+**GRW jolts in simulation.** In computer simulations the jolts of GRW theory did not lead a system that was moving towards lower entropy back to the usual behaviour, found [Michael te Vrugt and others](#te-vrugt-2021) (2021).
 
-**The Mentaculus claims too much.** That one could derive every science from it goes too far for many ([Callender](#callender-2026)). Other objections to the Past Hypothesis are told under [the laws and the reduction](/positioning/subjects/t/thermodynamics/the-laws-and-the-reduction/).
+**The reach of the Mentaculus.** Can one set of laws and probabilities really give economics and biology as well? For many philosophers this claims too much, reports [Callender](#callender-2026). Other objections to the Past Hypothesis are told under [the laws and the reduction](/positioning/subjects/t/thermodynamics/the-laws-and-the-reduction/).
 
-**Wave function realism is set against too few rivals.** Albert discusses only one other account of what exists, objects [David Baker](#baker-2015) (2015), though there are many that avoid some or all of its difficulties. Among them is that of [Wallace](/positioning/persons/w/wallace-d/), for whom the quantum state describes properties of regions of ordinary space.
+**The rivals of wave function realism.** Albert discusses only one other account of what exists, objects [David Baker](#baker-2015) (2015), though there are many that avoid some or all of its difficulties. Among them is that of [Wallace](/positioning/persons/w/wallace-d/), for whom the quantum state describes properties of regions of ordinary space.
 
 ---
 

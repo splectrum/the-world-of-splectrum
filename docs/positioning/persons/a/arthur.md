@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "W. Brian Arthur (1945–)"
 description: "W. Brian Arthur, economist: increasing returns, lock-in, the El Farol problem, complexity economics and combinatorial evolution."
-summary: "W. Brian Arthur is an economist who studies what follows when success makes further success easier, and an economy that is never at rest but always in the making."
+summary: "W. Brian Arthur is a Belfast-born economist who studies what follows when success makes further success easier, and an economy that is never at rest but always in the making."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Arthur
@@ -18,7 +18,9 @@ summary: "W. Brian Arthur is an economist who studies what follows when success 
 
 ## How one thing gets ahead
 
-**Increasing returns**, or *positive feedback*, means that what is ahead gets further ahead. Economists had mostly assumed *diminishing returns*. The best places for dams are used first, each further one brings less, and in the end the market settles into one balance, an *equilibrium*. This still largely holds for farming and mining, says Arthur. But for much that is made with knowledge the first piece costs very much and each further one less, the makers learn as they go, and a thing becomes more useful as more people use it (*network effects*). Then there are several possible balances, and nothing guarantees the best ([1990](#arthur-1990)). The case had been known since the nineteenth century ([2021](#arthur-2021)). Arthur modelled how one of the outcomes comes to be chosen.
+**Increasing returns**, or *positive feedback*, means that what is ahead gets further ahead. Economists had mostly assumed *diminishing returns*. The best places for dams are used first, each further one brings less, and in the end the market settles into one balance, an *equilibrium*. This still largely holds for farming and mining, says Arthur ([1990](#arthur-1990)).
+
+**Multiple equilibria.** For much that is made with knowledge it is otherwise. The first piece costs very much and each further one less, the makers learn as they go, and a thing becomes more useful as more people use it (*network effects*). Then there are several possible balances, and nothing guarantees the best ([1990](#arthur-1990)). This had been known since the nineteenth century ([2021](#arthur-2021)). Arthur modelled how one of the outcomes comes to be chosen.
 
 **Lock-in** is the state of a market in which one technology has got so far ahead that the others have no chance any more ([1989](#arthur-1989)). Suppose that two compete, and that each gets better the more it is used. If a few more people happen to choose the first at the beginning, it improves, and then others choose it as well. Everyone may have chosen sensibly, and the result can still be worse for all.
 
@@ -30,7 +32,7 @@ summary: "W. Brian Arthur is an economist who studies what follows when success 
 
 **Complexity economics** is Arthur's name for the study of an economy that is always in the making and need not be in equilibrium ([1999](#arthur-1999)). People are for him not all-knowing, and often it is not even clear what their problem is. They act on their ideas of a situation, and their actions change the situation, so that they have to adapt again. Standard economics is for Arthur the special case in which this has come to rest ([2021](#arthur-2021)). The wider field is told under [complex adaptive systems](/positioning/subjects/c/complex-adaptive-systems/).
 
-**The El Farol problem** asks what to do when the right choice depends on what everyone else expects ([1994](#arthur-1994b)). A hundred people think each week about going to a bar, which is pleasant if fewer than sixty come. If all expect it to be empty, all go, and if all expect it to be full, nobody goes. No reasoning gives an answer that would be right for everyone. People work instead with rules of thumb, says Arthur, and keep the one that has lately worked best. He calls this *inductive reasoning*. That people can work out only so much is known as *bounded rationality*. In his computer model about sixty come on average, although each keeps changing the rule.
+**The El Farol problem** asks what to do when the right choice depends on what everyone else expects ([1994](#arthur-1994b)). A hundred people think each week about going to a bar, which is pleasant if fewer than sixty come. If all expect it to be empty, all go, and if all expect it to be full, nobody goes. No reasoning gives an answer that would be right for everyone. People work instead with rules of thumb, says Arthur, and keep the one that has lately worked best. He calls this *inductive reasoning*, the reasoning of people who can work out only so much (*bounded rationality*). In his computer model about sixty come on average, although each keeps changing the rule.
 
 **The Santa Fe Artificial Stock Market**, made with [John Holland](/positioning/persons/h/holland/) and others, is a stock exchange in a computer, in which the traders learn in this way ([1997](#arthur-1997)). If they change their rules slowly, prices are those of the textbook. If they change them faster, there are small bubbles and crashes. Prices then differ from those of the textbook by two or three per cent, Arthur notes ([2021](#arthur-2021)).
 
@@ -38,11 +40,9 @@ summary: "W. Brian Arthur is an economist who studies what follows when success 
 
 ## How technology evolves
 
-**Combinatorial evolution.** New technologies are made by combining existing ones, and then serve as parts for further ones ([*The Nature of Technology*](#arthur-2009), 2009). In this sense technology builds itself out of itself, as a coral reef does, with people as the small animals that do the work. With Wolfgang Polak he let a computer join simple circuits at random and keep those that were useful ([2006](#arthur-2006)). Complicated circuits came about only where simpler ones had come first.
+**Combinatorial evolution.** New technologies are made by combining existing ones, and then serve as parts for further ones ([*The Nature of Technology*](#arthur-2009), 2009). In this sense technology builds itself out of itself, as a coral reef does, with people as the small animals that do the work. With Wolfgang Polak he let a computer join simple circuits at random and keep those that were useful ([2006](#arthur-2006)). Complicated circuits came about only where simpler ones had come first. What can come next therefore depends on what is there already. [Stuart Kauffman](/positioning/persons/k/kauffman/) calls this next step the *adjacent possible*, and Arthur took up the term: combination, he writes, has a large adjacent possible, and can therefore make large leaps ([2026](#arthur-2026)).
 
 **Combination and Darwin.** Improvements to a technology come about much as in [Darwin](/positioning/persons/d/darwin/)'s theory, by variants of which the better ones remain. A radically new technology does not, says Arthur. Radar was not a radio that had been changed little by little. It joined a need, to find aircraft far away, with an effect, that they throw back radio waves ([2007](#arthur-2007)). The "base mechanism" of technology, he says, "is not Darwinian" ([2019](#arthur-2019)). The two ways can also work together ([2026](#arthur-2026)). The wider question is told under [the evolution of technology](/positioning/subjects/e/evolution/technology/).
-
-**The adjacent possible** is [Stuart Kauffman](/positioning/persons/k/kauffman/)'s name for what is one step away from what already exists. Arthur has taken up the term: combination, he writes, has a large adjacent possible, and can therefore make large leaps ([2026](#arthur-2026)).
 
 ---
 
