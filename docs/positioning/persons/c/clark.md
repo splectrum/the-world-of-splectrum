@@ -22,13 +22,11 @@ summary: "James Clark is a British programmer who helped make XML and other comm
 
 **Simplicity.** A markup language, he argued, must be kept small. The trouble with SGML, he wrote while XML was being made, is "the huge weight of hundreds of little features", and the group had to be "absolutely fanatical" about leaving them out ([1996](#clark-1996)). XML, he said later, "isn't going to win any prizes for technical elegance", but was simple enough to be widely accepted ([interview](#kim-2001), 2001).
 
-**XSLT**, which he edited, is a language for turning one XML document into another, such as a web page ([1999b](#clark-1999b)).
+**DSSSL and XSLT.** Markup says what the parts of a text are, not how they should look. For that another language is needed. For SGML documents this is *DSSSL*, an international standard of which he wrote most. Its counterpart for XML grew into *XSLT*, which he edited: a language for turning one XML document into another, such as a web page ([biography](#clark-bio); [1999b](#clark-1999b)).
 
 **[XPath](/positioning/subjects/x/xpath/)** is a way of pointing to places inside an XML document, written like a file path. He edited it with [DeRose](/positioning/persons/d/derose/) ([1999a](#clark-1999)).
 
 **RELAX NG** is a *schema* language: it says which elements a kind of document may have, and in what order. It joined his own language, TREX, with Murata Makoto's RELAX ([2001](#clark-2001)). It does only this one job, checking a document's structure, and rests on a piece of mathematics, the theory of tree automata ([design](#clark-design)). The W3C's own schema language he called "very complicated" ([interview](#kim-2001)).
-
-**DSSSL**, most of which he wrote, is the international standard for changing the form and layout of SGML documents; XSLT grew out of its counterpart for XML ([biography](#clark-bio)).
 
 ---
 

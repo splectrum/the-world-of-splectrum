@@ -34,7 +34,9 @@ summary: "Francis Crick was an English biologist who with James Watson found the
 
 **Wobble** is the looseness with which the third base of a codon pairs with the transfer RNA ([1966](#crick-1966)). One transfer RNA can therefore serve several codons. This is one reason why the code can be *degenerate*: several codons stand for the same amino acid.
 
-**The frozen accident** is the idea that the genetic code was settled by chance and then could no longer change ([1968](#crick-1968)). So many proteins came to depend on it that any change would have been deadly, or at least a great disadvantage. This would explain why nearly all living things use the same code, though it could have been another. The idea was not Crick's alone, as he says himself. Against it stood the view that each codon belongs to its amino acid because their shapes fit, and he named [Carl Woese](/positioning/persons/w/woese/) as its main defender. In that case, Crick writes, the code is not *arbitrary*, and if life began again, some features of the code would come back. He believed neither view wholly. As the code grew, he thought, like amino acids got like codons, since this disturbed the early proteins least.
+**The frozen accident** is the idea that the genetic code was settled by chance and then could no longer change ([1968](#crick-1968)). So many proteins came to depend on it that any change would have been deadly, or at least a great disadvantage. This would explain why nearly all living things use the same code, though it could have been another. The idea was not Crick's alone, as he says himself.
+
+**The fit between codon and amino acid.** Against chance stood the view that each codon belongs to its amino acid because their shapes fit, and he named [Carl Woese](/positioning/persons/w/woese/) as its main defender. In that case, Crick writes, the code is not *arbitrary*, and if life began again, some features of the code would come back. He believed neither view wholly. As the code grew, he thought, like amino acids got like codons, since this disturbed the early proteins least.
 
 **Directed panspermia** is the idea that life was sent to the earth on purpose by intelligent beings elsewhere. Crick and Leslie Orgel ([1973](#crick-1973)) called it possible, and the evidence not enough to judge how probable it is. Crick set it out for general readers in [*Life Itself*](#crick-1981) (1981).
 
@@ -48,7 +50,7 @@ summary: "Francis Crick was an English biologist who with James Watson found the
 
 **The astonishing hypothesis** is that the whole mental life of a person is the work of nerve cells. Your joys and sorrows, your memories and your sense of who you are "are in fact no more than the behavior of a vast assembly of nerve cells" ([1994](#crick-1994), quoted by [Siegel and Callaway](#siegel-2004)). Crick saw no need for any force in life or mind that is not material.
 
-**Against neural Darwinism.** [Gerald Edelman](/positioning/persons/e/edelman/) held that groups of nerve cells are selected, first in the growing brain and then by experience, as living things are in evolution. Crick found no useful likeness between the two ([1989](#crick-1989)). Nearly every theory of nerve networks, he objected, has connections that become stronger or weaker, and he would rather speak of groups being formed.
+**Against neural Darwinism.** [Gerald Edelman](/positioning/persons/e/edelman/) held that groups of nerve cells are selected, first in the growing brain and then by experience, as living things are in evolution. Crick found no useful likeness between the two ([1989](#crick-1989)). Nearly every theory of nerve networks, he objected, has connections that become stronger or weaker, and he would rather speak of groups being formed. Edelman's side is told on [his page](/positioning/persons/e/edelman/).
 
 ---
 
@@ -58,7 +60,7 @@ summary: "Francis Crick was an English biologist who with James Watson found the
 
 **Information as a figure of speech.** Crick had given *information* one narrow meaning. As molecular biology went on to use it, Sahotra Sarkar held in 1996, the word is a figure of speech that passes for a concept, and it misleads about what biology can explain ([Artiga](#artiga-2024)).
 
-**How frozen the code is.** More than twenty small departures from the common code have been found, so that a change is not always deadly. The code is also good at making errors harmless, which speaks for selection. [Eugene Koonin and Artem Novozhilov](#koonin-2009) (2009) expect the answer in some mixture of accident and selection.
+**How frozen the code is.** More than twenty small departures from the common code have been found, so that a change is not always deadly. The code is also good at making errors harmless, which is taken to speak for selection. [Eugene Koonin and Artem Novozhilov](#koonin-2009) (2009) expect the answer in some mixture of accident and selection.
 
 **The dogma today.** In [1970](#crick-1970) Crick himself named a disease of sheep, scrapie, that might bring a surprise. It is now put down to *prions*, proteins that make others take on their own faulty shape. What they pass on is a shape and not an order, notes [Matthew Cobb](#cobb-2017) (2017), and no case is known in which the order of a protein was written back into DNA.
 

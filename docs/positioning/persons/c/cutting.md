@@ -1,14 +1,14 @@
 ---
 layout: default
 lastmod: 2026-12-24
-title: "Doug Cutting (1961–)"
+title: "Doug Cutting"
 description: "Doug Cutting, American software engineer: the Lucene search library, the Nutch web search engine, Hadoop for very large data and Avro."
 summary: "Doug Cutting is an American software engineer who has built widely used open-source tools for searching text and handling large amounts of data."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Cutting
 
-# Doug Cutting (1961–)
+# Doug Cutting
 
 {% include person-summary.html %}
 

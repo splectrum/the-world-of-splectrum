@@ -94,7 +94,7 @@ Individual thinkers referenced across the positioning section, each with a short
 - [Crick, Francis (1916–2004)](/positioning/persons/c/crick/) · molecular biologist<span class="kw">{% include person-summary.html of="c/crick" %}</span>
 - [Croce, Benedetto (1866–1952)](/positioning/persons/c/croce/) · philosopher<span class="kw">{% include person-summary.html of="c/croce" %}</span>
 - [Cronin, Lee (1973–)](/positioning/persons/c/cronin/) · chemist<span class="kw">{% include person-summary.html of="c/cronin" %}</span>
-- [Cutting, Doug (1961–)](/positioning/persons/c/cutting/) · software engineer<span class="kw">{% include person-summary.html of="c/cutting" %}</span>
+- [Cutting, Doug](/positioning/persons/c/cutting/) · software engineer<span class="kw">{% include person-summary.html of="c/cutting" %}</span>
 
 ## D
 

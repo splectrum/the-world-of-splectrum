@@ -12,7 +12,7 @@ summary: "William Connolly was an American political theorist who asked how peop
 
 {% include person-summary.html %}
 
-[Connolly](https://en.wikipedia.org/wiki/William_E._Connolly) was born in Flint, Michigan, in 1938, the son of a trade unionist. He studied at the University of Michigan and taught in Ohio, in Massachusetts and, from 1985, at Johns Hopkins University in Baltimore. He died there in 2026.
+[Connolly](https://en.wikipedia.org/wiki/William_E._Connolly) was born in Flint, Michigan, in 1938, the son of a trade unionist. He studied at the University of Michigan and taught in Ohio, in Massachusetts and, from 1985, at Johns Hopkins University in Baltimore. He died in 2026.
 
 ---
 
@@ -24,7 +24,7 @@ summary: "William Connolly was an American political theorist who asked how peop
 
 **Agonistic respect** is respect between opponents who each grant that their own deepest belief can be contested, and that they need the other. It asks for more than tolerance. Connolly applied it to himself. He did not believe in a god, and wrote that there is much to be said for this, but that it can probably never be proved ([1999b](#connolly-1999b)).
 
-**Agonism** is the family of theories for which conflict belongs to democracy and is not a fault in it. Beside Connolly, [Chantal Mouffe](https://en.wikipedia.org/wiki/Chantal_Mouffe) is another well-known name in it.
+With this he belongs to *agonism*, the family of theories for which conflict is a part of democracy and not a fault in it. How his version differs from others is told under [the one and the many](/positioning/subjects/p/political-philosophy/the-one-and-the-many/).
 
 ---
 
@@ -34,9 +34,7 @@ summary: "William Connolly was an American political theorist who asked how peop
 
 **The politics of becoming** is the process by which a new identity comes into being that turns out differently from what anybody had planned ([1996](#connolly-1996)). The existing ideas of justice, such as those of [John Rawls](/positioning/persons/r/rawls/), are for Connolly not enough to judge it, because they only know the identities that are already there. What it asks for is *critical responsiveness*, an openness to movements that are still taking shape.
 
-**The critique of secularism.** Connolly does not want a religious state, but he criticises the demand that people leave their faith at home when they enter public life ([*Why I Am Not a Secularist*](#connolly-1999a), 1999). This demand, he holds, keeps believers and unbelievers from speaking about what matters most to them.
-
-**Deep pluralism** is Connolly's name for a public life into which people bring their faiths, instead of leaving them at home ([*Pluralism*](#connolly-2005a), 2005).
+**The critique of secularism.** Connolly does not want a religious state, but he criticises the demand that people leave their faith at home when they enter public life ([*Why I Am Not a Secularist*](#connolly-1999a), 1999). This demand, he holds, keeps believers and unbelievers from speaking about what matters most to them. A public life into which people bring their faiths he later calls *deep pluralism* ([*Pluralism*](#connolly-2005a), 2005).
 
 **Militant pluralism** is openness to others, joined with firmness against those who want to shut them out. Connolly's example ([2010a](#connolly-2010)) was an imam who wanted to build a Muslim centre in New York, open to all faiths, near the site of the World Trade Center, and who did not give way when he was pressed to go somewhere else.
 
@@ -56,7 +54,7 @@ summary: "William Connolly was an American political theorist who asked how peop
 
 **Those who are certain.** Whoever truly believes that they have the truth cannot grant that this belief is open to doubt, objects [Antonio Vázquez-Arroyo](#vazquez-arroyo-2004) (2004). Whoever does grant it has already become a liberal. Connolly had written that not everybody need do so, and that it is enough if many do.
 
-**Between unequals.** Opponents can only respect each other in this way if they are about equally strong, says [the same critic](#vazquez-arroyo-2004). And most often, the critic adds, they are not.
+**Between unequals.** Opponents can only respect each other in this way if they are about equally strong, says [Vázquez-Arroyo](#vazquez-arroyo-2004) too. And most often they are not, in his view.
 
 **Strict believers.** Connolly pictures strict believers as people who must always defend themselves against others, writes [Kathleen Roberts Skerrett](#skerrett-2007) (2007), who answers him as a Christian. She finds this overdrawn. For her a belief is strong because one cannot live without it.
 

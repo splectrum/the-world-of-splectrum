@@ -1,0 +1,52 @@
+# Ideas told on two pages
+
+Ideas that two or more pages tell at about the same length, collected while the person pages go through the quality review letter by letter (from 2026-12-29). For housekeeping later (Jules, 2026-12-29): nothing here is changed during the review itself. The rule is "say it once": one page carries the idea, the other keeps a sentence and points to it. The last column is a proposal; which page carries an idea is for Jules. New finds are added with each letter, and a line leaves the list when it is done.
+
+Paths under `docs/positioning/`; persons by name.
+
+## With a proposal
+
+| Idea | Told on | Proposed to carry it |
+|---|---|---|
+| The growing block theory of time and where it comes from | Alexander, Broad | Broad |
+| Two ways to a general theory of systems | Ashby, Bertalanffy | Bertalanffy |
+| Language as dialogue (dialogic word, heteroglossia, double voice, speech genres) | Bakhtin, `subjects/d/dialogism` | Dialogism |
+| Reversible computing, Maxwell's demon, Earman and Norton's objection | Bennett, Landauer | Bennett |
+| Relations as pieces of string | F. H. Bradley, Broad | Bradley (has the reply too) |
+
+## Seen, no proposal yet
+
+| Idea | Told on |
+|---|---|
+| The *Echo* model | Bedau, Holland |
+| *Élan vital* and Julian Huxley's *élan locomotif* | Bergson, Julian Huxley |
+| "The feminine" in Levinas | Beauvoir, Levinas |
+| Boltzmann brains | Boltzmann, Carroll, Eddington |
+| The H-theorem, molecular chaos and the past hypothesis (the two objections are shortened on his page already) | Boltzmann, `subjects/t/thermodynamics/the-laws-and-the-reduction` |
+| EPR and Bohr's reply; Bell's theorem, in one sentence the same | Bohr, Einstein, Bell |
+| The Copenhagen interpretation as a later construction | Bohr, Heisenberg |
+| Matrix mechanics and the commutation relation | Born, Heisenberg |
+| Bell on non-locality in Bohm's theory | Bohm, Bell |
+| Feedback presupposes a device; Rosen's objection | Bertalanffy, Wiener, Robert Rosen |
+| Dual inheritance | Boyd, Richerson, `subjects/d/darwinism/cultural-extensions`, `subjects/e/evolution/cultural-evolution` |
+| Conformist and prestige bias | Boyd, Henrich |
+| Cultural group selection | Boyd, Richerson |
+| Models of culture: Sober's objection and the reply | Boyd, `subjects/d/darwinism/cultural-extensions` |
+| Formal concepts and the return to structuralism | Tai-Danae Bradley, Terilla, Gastaldi |
+| Texts as an enriched category | Tai-Danae Bradley, Vlassopoulos |
+| The fall of British emergentism | Broad, Alexander, C. Lloyd Morgan, `subjects/e/emergence/the-principals` |
+| Leslie White's objection to Boas | Boas, Leslie White |
+| The comparative method, with the masks | Boas, `subjects/p/philosophy-of-history/deep-time-and-evolution` |
+| Left-wing Sellarsians | Brandom, Sellars |
+| Crick against neural Darwinism | Crick, Edelman, `subjects/c/cognition/neuroscience/process-models` |
+| Massive modularity and the approach of evolutionary psychology | Cosmides, Tooby, Sperber, `subjects/d/darwinism/cultural-extensions` |
+| The dark room (credited to different people) | Andy Clark, Friston |
+| Dennett's comparison of the hard problem with life, and Chalmers's answer | Chalmers, Dennett |
+| Searle and Chalmers on the brain as the cause of consciousness | Chalmers, Searle |
+| Weak and strong emergence | Chalmers, `subjects/e/emergence/the-sortings` |
+| The work of art in the mind: Kemp's objection | Croce, Collingwood, `subjects/a/aesthetics-in-philosophy/the-counter-current` |
+| Assembly index and copies; minerals above the threshold | Cronin, Sara Walker, `subjects/a/assembly-theory/` |
+| The elimination of metaphysics; linguistic frameworks | Carnap, `subjects/m/metaphysics/the-deflationary-branch` |
+| Three functions of the symbol; the debate at Davos | Cassirer, `subjects/s/symbolic-forms` |
+| The debate of Buddhapālita, Bhāviveka and Candrakīrti | Candrakīrti, `subjects/m/madhyamaka` |
+| Blind variation and evolutionary epistemology | Campbell, `subjects/e/evolution/science-and-knowledge` |

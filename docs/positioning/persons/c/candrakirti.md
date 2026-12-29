@@ -18,39 +18,37 @@ Almost nothing is known of [Candrakīrti](https://plato.stanford.edu/entries/mad
 
 ## Method
 
-**No argument of one's own.** A follower of the [Middle Way](/positioning/subjects/m/madhyamaka/), he held, should not put forward an independent proof, since such a person holds no rival position ([*Prasannapadā*](#candrakirti-1903), on verse 1.1). One uses only what the opponent admits and shows where it leads. This reduction to unwanted consequences is *prasaṅga*, and Tibetans later named the approach *Prāsaṅgika* ([Richard Hayes](#hayes-2023)). To someone who holds that things come from something other than themselves, for instance, one answers that a sprout could then as well come from glowing coals as from a seed ([Arnold](#arnold-madhyamaka)).
+***Prasaṅga*** is the reduction of a view to consequences that its holder cannot accept. A follower of the [Middle Way](/positioning/subjects/m/madhyamaka/) should argue only in this way, for Candrakīrti, and put forward no independent proof, since such a person holds no rival position ([*Prasannapadā*](#candrakirti-1903), on verse 1.1). Suppose somebody says that things come from something other than themselves. One answers that a sprout could then as well come from glowing coals as from a seed ([Dan Arnold](#arnold-madhyamaka)). With this he defended an earlier commentator, Buddhapālita, against Bhāviveka, who had asked for formal proofs. Tibetans later named the approach *Prāsaṅgika* after it ([Richard Hayes](#hayes-2023)).
 
-**Against Bhāviveka.** In this way he defended an earlier commentator, Buddhapālita, against Bhāviveka, who demanded independent proofs. This defence opens the *Prasannapadā*.
+**The means of knowledge.** Behind Bhāviveka's demand stood the logic of Dignāga, which asks first by what means we know. Candrakīrti did not take this over ([Arnold](#arnold-madhyamaka)). The means of knowledge and what is known are established only in dependence on each other, he argued, and so neither can be the ground for the other ([*Prasannapadā*](#candrakirti-1903), on 1.1).
 
 ---
 
 ## The two truths
 
-**Ordinary and ultimate.** Everything, he held, has two natures, one, the *ultimate*, seen by those who see rightly and one seen by people whose sight ignorance clouds ([*Madhyamakāvatāra*](#candrakirti-1911) 6.23; [Sonam Thakchoe](#thakchoe-2022)). *Ordinary* or *conventional truth* (saṃvṛti) still has right and wrong: what healthy senses perceive is true for the world, and a mirage is not (6.24–25).
+**Conventional and ultimate truth.** Everything has for Candrakīrti two natures: an *ultimate* one, seen by those who see rightly, and a *conventional* one (saṃvṛti), seen by people whose sight is clouded by ignorance ([*Madhyamakāvatāra*](#candrakirti-1911) 6.23; [Sonam Thakchoe](#thakchoe-2022)). Conventional truth still has right and wrong. What healthy senses perceive is true for the world, and a mirage is not (6.24–25).
 
-**Knowing and the known.** The means of knowledge and their objects are, he argued, established only in dependence on each other ([*Prasannapadā*](#candrakirti-1903), on 1.3).
+**The analysis of the chariot.** How can one speak rightly of a thing that cannot be found when one looks for it? A chariot is not its parts, nor something beside them. Yet because of the parts people rightly speak of a chariot. So it is with a person ([*Madhyamakāvatāra*](#candrakirti-1911) 6.151 onwards).
 
-**The emptiness of emptiness.** *Emptiness* means that nothing has a nature of its own, and this holds of emptiness too ([Thakchoe](#thakchoe-2022)). One who clings to it is like a customer who is told "I have nothing to sell" and asks to buy some of that nothing ([*Prasannapadā*](#candrakirti-1903), on 13.8).
+**The emptiness of emptiness.** That nothing has a nature of its own is called *emptiness*. It would be easy to take emptiness itself for what really exists behind things. But for Candrakīrti it too has no nature of its own ([Thakchoe](#thakchoe-2022)). One who clings to it is like a customer who is told "I have nothing to sell" and asks to buy some of that nothing ([*Prasannapadā*](#candrakirti-1903), on 13.8).
 
-**The chariot.** A thing cannot be found when one looks for it, he argued, yet one may rightly speak of it. A chariot is not its parts, nor something beside them; yet because of the parts people rightly speak of a chariot. So it is with a person ([*Madhyamakāvatāra*](#candrakirti-1911) 6.151 onwards).
-
-**Not a nihilist.** A follower of the Middle Way, he held, is not someone who simply denies everything. Two people accuse a thief, one who saw the theft and one who did not. They say the same words, but only one speaks knowing. So it is with the denier and the follower of the Middle Way ([*Prasannapadā*](#candrakirti-1903), on 18.7).
+**The charge of nihilism.** Does the Middle Way then simply deny everything? Candrakīrti answers with a story. Two people accuse a thief, one who saw the theft and one who did not. They say the same words, but only one speaks knowing. So it is with the follower of the Middle Way and the denier ([*Prasannapadā*](#candrakirti-1903), on 18.7).
 
 ---
 
-## Against the "mind only" school
+## The "mind only" school
 
-**Outer objects and mind.** The [Yogācāra](/positioning/subjects/y/yogacara/) school was read by him as holding that only mind exists. An eye disease makes one see hairs that are not there; but if awareness needed no object, a healthy person looking at the same spot would see them too ([*Madhyamakāvatāra*](#candrakirti-1911) 6.54–55). In ordinary life, he held, both mind and outer things exist, and in the last resort neither does (6.91–92). Where the Buddha says that all is mind, he took it as a remedy for certain listeners and not as literally true (6.94 onwards).
+**Outer objects and mind.** The [Yogācāra](/positioning/subjects/y/yogacara/) school was read by him as holding that only mind exists. An eye disease makes one see hairs that are not there. But if awareness needed no object, he objects, a healthy person looking at the same spot would see them too ([*Madhyamakāvatāra*](#candrakirti-1911) 6.54–55). In ordinary life both mind and outer things exist for him, and in the last resort neither does (6.91–92). Where the Buddha says that all is mind, he took it as a remedy for certain listeners and not as literally true (6.94 onwards).
 
-**The storehouse consciousness.** That school's deep store of mind was, he held, taught only as a first step, to those whom emptiness would frighten (6.42–43). Its defenders, he reports, make it the seed of everything, much as others make God the cause of all, except that God does not change and the store does (before 6.47).
+**The storehouse consciousness.** That school's deep store of mind was in his view taught only as a first step, to those whom emptiness would frighten (6.42–43). Its defenders, he reports, make it the seed of everything, much as others make God the cause of all, except that God does not change and the store does (before 6.47).
 
 ---
 
 ## Criticism
 
-**Cavil.** In Indian debate, to attack without stating a view of one's own counted as cavil, mere attack (*vitaṇḍā*). Bhāviveka had wanted to spare the school this charge, and blamed Buddhapālita, whom Candrakīrti defends, for inviting it ([Hayes](#hayes-2023)).
+**Attack without a view.** In Indian debate, to attack without stating a view of one's own counted as cavil (*vitaṇḍā*). Bhāviveka's criticism of Buddhapālita turned on this point ([Hayes](#hayes-2023)), and Candrakīrti defended the way of arguing that Bhāviveka had criticised. The debate is told under [Madhyamaka](/positioning/subjects/m/madhyamaka/).
 
-**Ordinary usage left unexamined.** Refusing to analyse common ways of speaking leaves his project open to the charge of incoherence, [Arnold](#arnold-madhyamaka) has argued.
+**The standing of ordinary usage.** Candrakīrti refuses to analyse common ways of speaking any further. This can reasonably be thought to leave his project open to charges of incoherence, [Arnold](#arnold-madhyamaka) finds.
 
 ---
 

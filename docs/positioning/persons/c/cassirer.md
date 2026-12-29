@@ -18,45 +18,33 @@ summary: "Ernst Cassirer was a German philosopher who studied how people give sh
 
 ## Symbols and culture
 
-**Symbolic forms** are the different ways in which the human mind gives shape to what it meets ([*The Philosophy of Symbolic Forms*](#cassirer-1923), 1923–29). Language, myth, religion, art and science are such forms. Each makes a world of its own, Cassirer held, and none can be derived from another. "The critique of reason becomes a critique of culture", he wrote: [Immanuel Kant](/positioning/persons/k/kant/) had asked how science is possible, and Cassirer asked this of all the forms. More is told under [symbolic forms](/positioning/subjects/s/symbolic-forms/).
+**Symbolic forms** are the different ways in which the human mind gives shape to what it meets ([*The Philosophy of Symbolic Forms*](#cassirer-1923), 1923–29). Language, myth, religion, art and science are such forms. Each makes a world of its own, and none can be derived from another. [Immanuel Kant](/positioning/persons/k/kant/) had asked how science is possible, and Cassirer asks this of all the forms. So "the critique of reason becomes a critique of culture" ([1923](#cassirer-1923), volume 1).
 
-**Three functions of the symbol.** Symbols work in three ways, Cassirer held. In *expression*, which rules in myth, things are felt as threatening or kind, and a name is one with what it names. In *representation*, which rules in language, there are lasting things in space and time. In *pure signification*, which rules in science, there are only relations ([Michael Friedman](#friedman-2022)).
+**Three functions of the symbol.** What makes the forms different is how symbols work in them. In myth they *express*, and a name is one with what it names. In language they *represent* lasting things in space and time. In science they only *signify*, and what is left are relations ([Michael Friedman](#friedman-2022)). Art too grew out of myth, on his account. A volume on it was planned but did not appear ([Anthony Jensen](#jensen-cassirer)), and it was [Susanne Langer](/positioning/persons/l/langer/) who built a theory of art on the symbolic forms.
 
-**Animal symbolicum.** The human being is the animal that lives in symbols, Cassirer held in [*An Essay on Man*](#cassirer-1944) (1944). He started from the biologist [Jakob von Uexküll](/positioning/persons/v/von-uexkull/), for whom an animal is bound to its world by what it perceives and what it does. In human beings, Cassirer held, a third thing stands between the two: a system of symbols. An animal reacts to a signal. A symbol has a meaning, and can be used when the thing itself is not there. His example is Helen Keller, deaf and blind, who suddenly understood that everything has a name.
+**Animal symbolicum.** The human being is the animal that lives in symbols ([*An Essay on Man*](#cassirer-1944), 1944). Cassirer came to this from the biologist [Jakob von Uexküll](/positioning/persons/v/von-uexkull/), for whom an animal is bound to its world by what it perceives and what it does. In human beings, Cassirer adds, a third thing stands between the two, a system of symbols. It lets them think of what is not there.
 
-**Myth** is not bad science, but a world with its own space, time and causes, Cassirer held. In it a part has the power of the whole ([1923](#cassirer-1923), volume 2).
+**Myth** is for Cassirer not bad science, but a world with its own space, time and causes, in which a part has the power of the whole ([1923](#cassirer-1923), volume 2). It is also never simply over. In his last book, [*The Myth of the State*](#cassirer-1946) (1946), he argues that with modern means myth can be awakened and steered, as the National Socialists had done.
 
-**Art** is one of the forms, and for Cassirer it developed out of myth. A volume on it was planned but did not appear. [Susanne Langer](/positioning/persons/l/langer/) built a theory of art on his symbolic forms.
-
-**The cultural sciences.** We perceive not only things, Cassirer argued, but also expression: feelings, and the meanings that things have in a culture ([Friedman](#friedman-2022)). Here history and the study of culture find their evidence, as the sciences of nature have theirs in the perception of things ([*The Logic of the Cultural Sciences*](#cassirer-1942), 1942).
+**The cultural sciences.** Are history and the study of culture less certain than the sciences of nature? Only if we perceive nothing but things, Cassirer answers. But we perceive expression too: feelings, and the meanings that things have in a culture. The sciences of culture find their evidence there, as the sciences of nature find theirs in the perception of things, and neither has the better claim ([*The Logic of the Cultural Sciences*](#cassirer-1942), 1942; [Friedman](#friedman-2022)).
 
 ---
 
 ## Science and philosophy
 
-**Substance and function.** It was long held that we form a concept by leaving out what particular things do not share. This is not how science works, Cassirer argued in [*Substance and Function*](#cassirer-1910) (1910). Its concepts are rules that relate cases to one another, as a mathematical *function* does. Science has thus moved, for him, from *substances*, things with fixed properties, to relations.
+**Substance and function.** It was long held that we form a concept by leaving out what particular things do not share. This is not how science works, Cassirer argues in [*Substance and Function*](#cassirer-1910) (1910). Its concepts are rules that relate cases to one another, as a mathematical *function* does. Science has thus moved, for him, from *substances*, things with fixed properties, to relations. With this he took in the new logic and mathematics of his time, and went beyond his teacher Cohen. From 1921 science itself was for him only one symbolic form among others ([Friedman](#friedman-2022)).
 
-**Beyond Cohen.** With the new logic and mathematics of his time Cassirer went beyond his teacher. From 1921 science was for him only one symbolic form among others ([Friedman](#friedman-2022)).
+**The history of thought.** Philosophy does not tell the sciences what to do, but tries to understand them, Cassirer wrote in 1907 ([Jeremy Heis](#heis-2026)). So he began as a historian. [*The Problem of Knowledge*](#cassirer-1906) follows modern thought from the beginnings of mathematical science to Kant, as the story of how philosophy became aware of what that science rests on ([Friedman](#friedman-2022)). In [*The Philosophy of the Enlightenment*](#cassirer-1932) (1932) he defended reason and the rights of the individual, shortly before Hitler came to power.
 
-**Philosophy and the sciences.** His own, *critical* philosophy "does not seek to direct the sciences but to understand them", Cassirer wrote in 1907 ([Jeremy Heis](#heis-2026)).
-
-**The history of philosophy.** Cassirer told the history of the problem of knowledge in the volumes of [*The Problem of Knowledge*](#cassirer-1906). In [*The Philosophy of the Enlightenment*](#cassirer-1932) (1932) he defended reason and the rights of the individual, shortly before Hitler came to power.
-
----
-
-## Myth, politics and Davos
-
-**The myth of the state.** Myth is never simply over, Cassirer held in his last book ([1946](#cassirer-1946)). With modern means it can be awakened and steered, as the National Socialists had done.
-
-**The debate at Davos.** In 1929 Cassirer and [Martin Heidegger](/positioning/persons/h/heidegger/) debated in the Swiss Alps what a human being is. The neo-Kantians, Heidegger objected, never ask what it means to be. For him human beings are finite in all that they know. In mathematics and morality, Cassirer answered, they reach what holds for everybody ([Peter Gordon](#gordon-2010)). Later many said that Heidegger had won ([Heis](#heis-2026)).
+**The debate at Davos.** In 1929 Cassirer and [Martin Heidegger](/positioning/persons/h/heidegger/) debated in the Swiss Alps what a human being is. For Heidegger human beings are finite in all that they know. In mathematics and morality, Cassirer answered, they reach what holds for everybody ([Peter Gordon](#gordon-2010)). Later many said that Heidegger had won ([Heis](#heis-2026)). More is told under [symbolic forms](/positioning/subjects/s/symbolic-forms/).
 
 ---
 
 ## Criticism
 
-**The forms cannot be equal if science stands highest.** Each form is to be measured by its own standard, Cassirer held, and yet science, he wrote, "may be regarded as the highest and most characteristic attainment of human culture" ([1944](#cassirer-1944)). For [Samantha Matherne](#matherne-2021) (2021) the forms cannot be reduced to one another, but do not all bring us equally far towards freedom. Whether Cassirer himself reconciles the equality of the forms with the high place of science remains open, finds [Katherina Kinzel](#kinzel-2024) (2024).
+**The standing of science among the forms.** Each form is to be measured by its own standard, Cassirer held, and yet science, he wrote, "may be regarded as the highest and most characteristic attainment of human culture" ([1944](#cassirer-1944)). For [Samantha Matherne](#matherne-2021) (2021) the forms cannot be reduced to one another, but do not all bring us equally far towards freedom. Whether Cassirer himself reconciles the equality of the forms with the high place of science remains open, finds [Katherina Kinzel](#kinzel-2024) (2024).
 
-**His picture of culture is too innocent**, found [Edward Skidelsky](#skidelsky-2008) (2008). "Who now shares Cassirer's faith in the humanizing power of art or the liberating power of science?" he asked (quoted by [Anthony Jensen](#jensen-cassirer)).
+**Trust in culture.** Cassirer's picture of culture is too innocent, found [Edward Skidelsky](#skidelsky-2008) (2008). "Who now shares Cassirer's faith in the humanizing power of art or the liberating power of science?" (quoted by [Jensen](#jensen-cassirer)).
 
 ---
 

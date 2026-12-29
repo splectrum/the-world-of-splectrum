@@ -5,6 +5,7 @@ Written 2026-12-25, when the site-wide rework of the person and subject pages wa
 Beside this file:
 
 - `pages-to-rework.md`: the pages, with their faults, heaviest first.
+- `ideas-on-two-pages.md`: ideas that two or more pages tell at the same length, with a proposal for the page that carries them; filled during the quality review, done later.
 - `points-for-jules.md`: wording on Jules's own pages, choices, and sources to ask for.
 - `darwinism-review.md`: the review of three Darwinism pages, ready to be applied.
 - `notes/`: the checked facts for pages that are still on the list. A note goes when its page is done.

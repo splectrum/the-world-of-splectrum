@@ -18,37 +18,35 @@ summary: "Benedetto Croce was an Italian philosopher and historian for whom to h
 
 ## Art
 
-**Intuition is expression.** Whoever really sees something in the mind, Croce held, has already given it form, and whoever says they have great thoughts but cannot express them has none. Painting it or writing it down comes after, to keep it and pass it on ([*Aesthetic*](#croce-1902), 1902). The spectator, he held, makes the work again in the mind ([1902](#croce-1902)). [R. G. Collingwood](/positioning/persons/c/collingwood/) took the theory further.
+**Intuition as expression.** Many people believe that they have great thoughts and only lack the words for them. If they had the thoughts, Croce answers, they would have the words. To have an *intuition*, to see something clearly in the mind, is already to have given it form. Painting it or writing it down comes after, to keep it and pass it on ([*Aesthetic*](#croce-1902), 1902). The spectator then makes the work again in the mind: whoever judges Dante is for that moment one with him ([1902](#croce-1902)). [R. G. Collingwood](/positioning/persons/c/collingwood/) took the theory further.
 
-**Art and language are one,** since to speak is already to give form. The theory of art and general linguistics are therefore for him one science ([1902](#croce-1902)).
+**The reach of art.** If every intuition is an expression, art is not cut off from ordinary life. Between what anybody sees and what the artist sees there is for Croce only a difference of degree. Earlier thinkers had missed the nature of art, he thought, because they made of it a special function, "a sort of ... aristocratic club" (quoted by [Gary Kemp](#kemp-2021)). Speech belongs here too, since to speak is to give form. The theory of art and general linguistics are therefore for him one science ([1902](#croce-1902)).
 
-**Art is everywhere.** Between the intuition of everyday life and that of the artist there is only a difference of degree ([1902](#croce-1902)).
+**Beauty and genres.** What remains to be asked of a work is whether the expression has succeeded. Beauty is for Croce successful expression, or better, expression and nothing more, and the ugly is expression that fails. To know that something is a tragedy or a landscape does not help here. Such *genres* are useful for ordering a library, he held, but not for judging a work ([1902](#croce-1902)).
 
-**Beauty** is for him successful expression, or better, expression and nothing more. The ugly is for him expression that fails ([1902](#croce-1902)).
-
-**Against genres.** Tragedy, comedy and landscape, he held, are useful for ordering a library, but no help in judging a work ([1902](#croce-1902)).
-
-**Lyrical intuition.** What holds an intuition together, he held, is a feeling, and so art is always *lyrical* ([*Breviary*](#croce-1913), 1913). Later he added that art is also *universal* ([Gary Kemp](#kemp-2021)).
+**Lyrical intuition.** Later Croce asked what makes one whole of an intuition, and answered that it is a feeling. Art is therefore always *lyrical* ([*Breviary*](#croce-1913), 1913). During the First World War he went a step further. In every utterance of a poet, he wrote in 1917, lies "the whole of human destiny", and so art is also *universal* (quoted by [Richard Bellamy and Kemp](#bellamy-2026)).
 
 ---
 
 ## Spirit and history
 
-**The four forms of spirit**, the core of his *Philosophy of Spirit*, are for Croce the aesthetic, the logical, the economic and the ethical, whose values are beauty, truth, usefulness and goodness. Each later one needs those before it. The aesthetic comes first and needs none: intuition is the first form of knowledge. The forms are distinct and not opposites, as he held against [Hegel](/positioning/persons/h/hegel/) ([1907](#croce-1907)).
+**The four forms of spirit** are the activities of the mind, and the core of his *Philosophy of Spirit*. They are the aesthetic, the logical, the economic and the ethical, and their values are beauty, truth, usefulness and goodness. Each later one needs those before it. The aesthetic needs none, and so intuition is the first form of knowledge. In [Hegel](/positioning/persons/h/hegel/) the mind moves forward by opposites. Croce objects that these four are not opposed to one another, but only distinct ([1907](#croce-1907)).
 
-**Pseudo-concepts** is Croce's name for the concepts of science: useful, but not knowledge in the full sense ([1909](#croce-1909a)).
+**Pseudo-concepts** is Croce's name for the concepts of science and mathematics. A concept in the full sense, such as beauty or truth, is for him both universal and concrete. *Heat* is concrete, but does not hold of everything. *Number* holds of everything, but nothing in experience is just a number. Such concepts are made because they are convenient. They are useful, he concludes, but do not give knowledge in the full sense ([1909](#croce-1909a); [Bellamy and Kemp](#bellamy-2026)).
 
-**All history is contemporary history.** "Every true history is contemporary history", Croce wrote ([1917](#croce-1917)): an interest of today sends us to the past. Without it, he held, history is mere *chronicle* ([1917](#croce-1917)). See [philosophy of history](/positioning/subjects/p/philosophy-of-history/).
+**Contemporary history.** Documents and dates by themselves are only a *chronicle*, and the past in them is dead. It comes alive when somebody thinks it through again, and what moves them to do so is an interest of today. In this sense "every true history is contemporary history" ([1917](#croce-1917)). More on such views is told under [philosophy of history](/positioning/subjects/p/philosophy-of-history/).
 
-**History as the story of liberty.** What people freely think and do makes history, he argued ([1938](#croce-1938)). He did not mean that freedom is bound to grow ([Richard Bellamy and Kemp](#bellamy-2026)).
+**Historicism.** Philosophy does not stand outside this. It arises within history, Croce came to hold, and it is complete only when it thinks about particular facts, as history does. In this sense he regarded philosophy and history as one ([Bellamy and Kemp](#bellamy-2026)).
+
+**The history of liberty.** Croce had at first trusted that history has a reason of its own, which gives what people do its moral worth. Against fascism this was no longer enough for him. History, he now wrote, is the history of liberty: it is made by what people freely think and do ([1938](#croce-1938)). He did not mean that freedom is bound to grow ([Bellamy and Kemp](#bellamy-2026)).
 
 ---
 
 ## Criticism
 
-**A work in the mind cannot be compared.** If the work is only in the mind, my Botticelli and yours can never be set side by side, objected [Kemp](#kemp-2021). Croce himself had held that whoever judges Dante becomes, for that moment, one with him ([1902](#croce-1902)).
+**The work in the mind.** If the work is only in the mind, my Botticelli and yours can never be compared, objects [Kemp](#kemp-2021), and nobody could be said to understand it better than another. Croce himself disowned this consequence. The same objection has been made to Collingwood, as told under [the counter-current](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/).
 
-**Struggle is left out.** [Antonio Gramsci](https://en.wikipedia.org/wiki/Antonio_Gramsci) held that Croce rightly drew attention to culture and consent, but left the struggle between classes out of his histories ([James Martin](#martin-2023)).
+**The struggle between classes.** [Antonio Gramsci](https://en.wikipedia.org/wiki/Antonio_Gramsci) held that Croce rightly drew attention to culture and consent, but left the struggle between classes out of his histories ([James Martin](#martin-2023)).
 
 ---
 
@@ -66,4 +64,4 @@ summary: "Benedetto Croce was an Italian philosopher and historian for whom to h
 
 ---
 
-See also: [The counter-current](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/)
+See also: [The standing of aesthetics in philosophy](/positioning/subjects/a/aesthetics-in-philosophy/)
