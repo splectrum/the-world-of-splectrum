@@ -28,7 +28,7 @@ summary: "Robert Brandom is an American philosopher who explains what we mean by
 
 ## Practice
 
-**Normative pragmatics** is the other half of his theory. To use concepts is to do something that can be done rightly or wrongly, and what we mean is to be explained from this doing ([2018](#brandom-2018)). He starts from the *game of giving and asking for reasons*, in Sellars's phrase. He sees himself in the line of the [pragmatists](/positioning/subjects/p/pragmatism/), though *experience*, a central word for William James and [John Dewey](/positioning/persons/d/dewey/), is "not one of his words" ([Legg and Hookway](#legg-2024)).
+**Normative pragmatics** is the other half of his theory. To use concepts is to do something that can be done rightly or wrongly, and what we mean is to be explained from this doing ([2018](#brandom-2018)). He starts from the *game of giving and asking for reasons*, in Sellars's phrase. He sees himself in the line of the [pragmatists](/positioning/subjects/p/pragmatism/), though *experience*, a central word for [William James](/positioning/persons/j/james/) and [John Dewey](/positioning/persons/d/dewey/), is "not one of his words" ([Legg and Hookway](#legg-2024)).
 
 **Commitment and entitlement.** Whoever claims something takes on a *commitment*. They allow others to repeat the claim, and have to give reasons if they are asked for them in a suitable way. If the reasons are good they are *entitled* to it ([2010](#brandom-2010)). Two claims are *incompatible* if commitment to the one rules out entitlement to the other. In his example, one cannot be entitled to say both that one will work in the office all day and that one will drive a friend to the airport that afternoon.
 
@@ -42,7 +42,7 @@ summary: "Robert Brandom is an American philosopher who explains what we mean by
 
 ## Reading Hegel
 
-**Norms and recognition.** [*A Spirit of Trust*](#brandom-2019) (2019) reads [Georg Wilhelm Friedrich Hegel](/positioning/persons/h/hegel/)'s *Phenomenology of Spirit* as a theory of norms. Authority and responsibility exist, on this reading, only where people recognise them in one another. The world itself, Brandom adds, does not depend on this, and could have its structure without any subjects.
+**Norms and recognition.** [*A Spirit of Trust*](#brandom-2019) (2019) reads [Georg Wilhelm Friedrich Hegel](/positioning/persons/h/hegel/)'s *Phenomenology of Spirit* as a theory of norms. Recognition, as told above, is the thought he finds in it: authority and responsibility exist only where people grant them to one another. The world itself, Brandom adds, does not depend on this, and could have its structure without any subjects.
 
 **Recollection** is reasoning that looks back. Brandom's model is a judge in case law ([2014](#brandom-2014), [2019](#brandom-2019)). The judge justifies a decision by telling the earlier ones as if one norm had been implicit in them all along, and is now better understood. Later judges will judge this decision in the same way. Norms are in this way found and made at once ([Houlgate](#houlgate-2020)).
 
@@ -54,7 +54,7 @@ summary: "Robert Brandom is an American philosopher who explains what we mean by
 
 **How meanings combine.** Inferential roles cannot be meanings, argue [Jerry Fodor and Ernest Lepore](#fodor-2001) (2001), because they do not combine as meanings do. We understand phrases that we have never heard, since their meaning is built from the meanings of the parts. Brandom [answers](#brandom-2008) that the meanings of complex expressions are settled by those of simpler ones all the same, though not each by its own parts alone ([Jackman](#jackman-2026)).
 
-**Correct inference needs meaning.** Which inferences are correct cannot be said without already using what the words mean, objects [Alex Oliver](#oliver-2000) (2000).
+**The circularity objection.** Which inferences are correct cannot be said without already using what the words mean, objects [Alex Oliver](#oliver-2000) (2000).
 
 **The place of experience.** On Brandom's account somebody who responds reliably and has the concepts counts as an observer, even if they cannot appeal to what they experience to justify their report, objects John McDowell ([2010](#weiss-2010); [O'Shea](#oshea-2010)). Brandom replies in the same volume, *Reading Brandom*, that he does not see why there could be no such observers, though we are not of this kind.
 

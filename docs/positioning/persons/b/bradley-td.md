@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Tai-Danae Bradley"
 description: "Tai-Danae Bradley: category theory and language, texts and their continuations, formal concepts, a return to structuralism, and magnitude."
-summary: "Tai-Danae Bradley is a mathematician who uses category theory, the mathematics of things and the arrows between them, to study language."
+summary: "Tai-Danae Bradley is an American mathematician who uses category theory, the mathematics of things and the arrows between them, to study language."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Tai-Danae Bradley
@@ -12,25 +12,25 @@ summary: "Tai-Danae Bradley is a mathematician who uses category theory, the mat
 
 {% include person-summary.html %}
 
-[Bradley](https://www.math3ma.com/about) studied mathematics and physics at the City College of New York and took her doctorate at the CUNY Graduate Center in 2020 under [John Terilla](/positioning/persons/t/terilla/). She then worked at X, Google's research laboratory, and is now a research mathematician at the company SandboxAQ. She is a visiting research professor at The Master's University in California, and co-founded and directs the Math3ma Institute. On her blog Math3ma and in *Topology* ([with Bryson and Terilla](#bradley-2020b), 2020) she also explains mathematics to learners.
+[Bradley](https://www.math3ma.com/about) studied mathematics and physics at the City College of New York and took her doctorate at the CUNY Graduate Center in 2020 under [John Terilla](/positioning/persons/t/terilla/). She then worked at X, Google's research laboratory, and is now a research mathematician at the company SandboxAQ. On her blog Math3ma and in *Topology* ([with Bryson and Terilla](#bradley-2020b), 2020) she also explains mathematics to learners.
 
 ---
 
 ## Language
 
-**Language as an enriched category.** A *category*, the basic notion of [category theory](/positioning/subjects/c/ct/), is a collection of things with arrows between them. Here the things are texts, and an arrow leads from a text to every longer text that contains it. Each arrow carries the probability that the one goes on as the other. A category whose arrows carry such values is called *enriched* ([with Vlassopoulos](#bradley-2021a), 2021; [with Terilla and Vlassopoulos](#bradley-2022), 2022).
+**Language as an enriched category.** A *category*, the basic notion of [category theory](/positioning/subjects/c/ct/), is a collection of things with arrows between them. Here the things are texts, and an arrow leads from a text to every longer text that contains it. Each arrow carries the probability that the one goes on as the other. A category whose arrows carry such values is called *enriched* ([with Vlassopoulos](#bradley-2021a), 2021; [with Terilla and Vlassopoulos](#bradley-2022), 2022). More is told under [category theory of language](/positioning/subjects/c/ct/category-theory-of-language/).
 
 **Meaning as all the ways a text can go on.** Each text is replaced by the whole of its continuations with their probabilities, its *profile*, and there the authors look for meaning. The step is called the *Yoneda embedding* ([2022](#bradley-2022)). The word *red*, in her example, is known by all the expressions it occurs in ([2021c](#bradley-2021c)).
 
 **Combining meanings.** From what is known of *big* and of *yellow*, a simple operation gives a third profile. It rates "big yellow sun" high and "big yellow ruby" low ([Joseph Howlett](#howlett-2025)).
 
-**Structure found, not proposed.** She and her co-authors did not propose a model of language, she says. They looked at the texts that language models learn from, and asked what structure is there ([2025b](#bradley-2025b)).
+**What the mathematics describes.** She and her co-authors did not propose a model of language, she says. They looked at the texts that language models learn from, and asked what structure is there ([2025b](#bradley-2025b)).
 
 ---
 
 ## Structure and meaning
 
-**Formal concepts.** A *formal concept* is a class of things together with all that they share, each fixing the other. With Juan Luis Gastaldi and Terilla she showed how such classes come out of a table of words and their contexts, for example the vowels ([2024](#bradley-2024)). In category theory these classes are the *nucleus* of the table. More is told under [category theory of language](/positioning/subjects/c/ct/category-theory-of-language/#formal-concepts-from-the-nucleus).
+**Formal concepts.** A *formal concept* is a class of things together with all that they share, each fixing the other. With Juan Luis Gastaldi and Terilla she showed how such classes come out of a table of letters or words and the contexts in which they occur: among the letters, for example, the vowels ([2024](#bradley-2024)).
 
 **A return to structuralism.** The three argue that this speaks for "a return to a structuralist approach to language" ([2024](#bradley-2024)). For [structuralism](/positioning/subjects/s/structuralism/), meaning lies in the relations among the parts of a language. It is not agreed that syntax holds meaning, Bradley grants, and she does not know what happens inside language models ([Howlett](#howlett-2025)).
 
@@ -40,15 +40,13 @@ summary: "Tai-Danae Bradley is a mathematician who uses category theory, the mat
 
 **Statistics with quantum mathematics.** If one looks at only one part of a set of linked probabilities, what tied it to the rest is lost. Written as a quantum state, the part keeps a trace of it ([2020a](#bradley-2020a)). With Miles Stoudenmire and Terilla she used such states to model sequences ([2020c](#bradley-2020c)).
 
-**Magnitude** is [Tom Leinster](#leinster-2021)'s measure of the size of a category. For the texts of a language model, she and Juan Pablo Vigneaux showed, it is a sum of *entropies*, one for each beginning of a text, plus the number of possible outputs ([2025a](#bradley-2025a)).
-
-**The product rule.** Shannon's entropy, she showed, obeys a form of the rule for the derivative of a product ([2021b](#bradley-2021b)).
+**Magnitude** is [Tom Leinster](#leinster-2021)'s measure of the size of a category. For the texts of a language model, she and Juan Pablo Vigneaux showed, it is a sum of *entropies*, one for each beginning of a text, plus the number of possible outputs ([2025a](#bradley-2025a)). That entropy has a place in this part of mathematics she had shown before: it obeys a form of the rule by which one finds the derivative of a product ([2021b](#bradley-2021b)).
 
 ---
 
 ## Criticism
 
-**Form alone gives no meaning**, argued [Emily Bender and Alexander Koller](#bender-2020) (2020): a system trained only on text cannot learn what the words are about. The [article of 2024](#bradley-2024) argues against this view.
+**Form and meaning.** Form alone gives no meaning, argued [Emily Bender and Alexander Koller](#bender-2020) (2020): a system trained only on text cannot learn what the words are about. The [article of 2024](#bradley-2024) argues against this view, since much structure can be found in the relations among the expressions themselves.
 
 ---
 

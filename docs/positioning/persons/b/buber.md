@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-29
 title: "Martin Buber (1878–1965)"
 description: "Martin Buber, philosopher of dialogue: I and Thou, the I-It, the between, the eternal Thou, Hasidism and two peoples in one land."
 summary: "Martin Buber was an Austrian-born Jewish philosopher of dialogue, for whom a person becomes an I only in meeting a Thou."
@@ -12,51 +12,37 @@ summary: "Martin Buber was an Austrian-born Jewish philosopher of dialogue, for 
 
 {% include person-summary.html %}
 
-[Buber](https://plato.stanford.edu/entries/buber/) was born in Vienna in 1878, grew up with his grandparents in Lemberg (now Lviv) and took his doctorate in Vienna in 1904. He taught at Frankfurt from 1923 and gave up the post in 1933, before the Nazis could dismiss him as a Jew, and then organised Jewish adult education. In 1938 he moved to Jerusalem, where he was a professor at the Hebrew University until 1951. He died there in 1965 ([Michael Zank and Zachary Braiterman](#zank-2026); [Sarah Scott](#scott-iep)).
+[Buber](https://plato.stanford.edu/entries/buber/) was born in Vienna in 1878, grew up with his grandparents in Lemberg (now Lviv) and took his doctorate in Vienna in 1904. He taught at Frankfurt from 1923 and gave up the post in 1933, before the Nazis could dismiss him as a Jew, and then organised Jewish adult education. With [Franz Rosenzweig](https://en.wikipedia.org/wiki/Franz_Rosenzweig) he began a new German translation of the Hebrew Bible, which he finished alone. In 1938 he moved to Jerusalem, where he was a professor at the Hebrew University until 1951. He died there in 1965 ([Michael Zank and Zachary Braiterman](#zank-2026); [Sarah Scott](#scott-iep)).
 
 ---
 
 ## I and Thou
 
-**I-It and I-Thou** are, for Buber, two ways of standing towards what one meets. In *I-It* I experience something, use it and classify it. In *I-Thou* I meet someone with my whole being. The difference lies in the way of relating, not in what is met: a person can be an It, and a tree a Thou ([*I and Thou*](#buber-1923), 1923; [Maurice Friedman](#friedman-1955)).
+**I-It and I-Thou.** There are for Buber two ways of standing towards what one meets. In *I-It* I experience something, use it and classify it. In *I-Thou* I meet someone with my whole being. The difference lies in how one relates and not in what one meets: a person can be an It, and a tree a Thou ([*I and Thou*](#buber-1923), 1923; [Maurice Friedman](#friedman-1955)). Nobody can live without the It, and every Thou becomes an It again. But whoever lives only with the It is for Buber not fully human.
 
-**The I comes to be in the relation.** There is, he held, no finished self that then enters relations. "I become through my relation to the Thou," he wrote, and "All real living is meeting" ([1923](#buber-1923)).
+**The self in relation.** We usually think that there is first a person, who then enters into relations. Buber turns this round: "I become through my relation to the Thou" ([1923](#buber-1923)). What happens in a meeting is therefore neither in me nor in you, but *between* us ([*Between Man and Man*](#buber-1947a), 1947). Others had thought that there is no I without a You ([Zank and Braiterman](#zank-2026)). To one of them, [Hermann Cohen](/positioning/persons/c/cohen/), Buber's debt is explicit ([Scott Edgar](#edgar-2024)).
 
-**Debt to Cohen.** He was not the only one to say that there is no I without a You ([Zank and Braiterman](#zank-2026)), and his debt to [Hermann Cohen](/positioning/persons/c/cohen/) is explicit ([Scott Edgar](#edgar-2024)).
+**Distance and confirmation.** A relation needs two who are not the same. One must first set the other apart, as something in its own right, before one can turn to it. Animals, Buber held, do not do this. And since people are not fixed in what they are, they need others to confirm them in what they are and may become. To do so one must also live through the situation from the other's side, without giving up one's own. This he called *inclusion* ([Scott](#scott-iep)). Friends do it for each other. A teacher does it for the pupil, but the pupil does not do it for the teacher.
 
-**Mutuality.** In a full relation each acts on the other, he held, though teaching and healing are not equal on both sides ([Maurice Friedman](#friedman-1955); [Sarah Scott](#scott-iep)).
-
-**Every Thou becomes an It.** The meeting, he held, always passes. I-It is no evil, he held, for nobody could live without it, but whoever lives only in it is not fully human ([1923](#buber-1923); [Friedman](#friedman-1955)).
-
-**The between.** What happens in a meeting, he held, is not inside me or inside you but between us ([*Between Man and Man*](#buber-1947a), 1947).
-
-**The eternal Thou** is Buber's name for God, the one Thou that by its nature cannot become an It. God, he held, can be addressed, not described, and every meeting with a Thou also touches him. Buber rejected the mystic's merging with God, since a relation needs two ([1923](#buber-1923)).
+**The eternal Thou** is Buber's name for God, the one Thou that by its nature cannot become an It. God can be addressed but not described, and in every meeting with a Thou we also touch God. The mystic wants to become one with God. Buber rejected this, since a relation needs two ([1923](#buber-1923)).
 
 ---
 
 ## People and community
 
-**Distance and relation.** One can relate only to what one has first set apart as something on its own, he argued ([Scott](#scott-iep)).
+**Community.** Is the single person real, or society? For Buber neither is, but people in relation. Only those who can say Thou to one another can truly say We ([1947](#buber-1947a)). So he argued for a society built upwards from small communities, and saw in the kibbutz an attempt that did not fail ([*Paths in Utopia*](#buber-1949), 1949). The same thought stands behind his Zionism. For him it was first of all a renewal of Jewish culture, and he argued for one state shared by Jews and Arabs ([Zank and Braiterman](#zank-2026)).
 
-**Confirmation.** People, he held, need others to confirm them in what they are and may become. To confirm another one must live through a situation from the other's side without giving up one's own, which he called *inclusion* ([Scott](#scott-iep)).
-
-**Community.** What is real, for him, is neither the single person nor the mass but people in relation; only those who can say Thou to one another can truly say We ([1947](#buber-1947a)). In *Paths in Utopia* he argued for a society built from small communities upwards, and saw the kibbutz as an attempt that did not fail ([1949](#buber-1949); [Zank and Braiterman](#zank-2026)).
-
-**Hasidism** is a Jewish religious movement. In its tales he found holiness in everyday life, and he retold many of them ([*Tales of the Hasidim*](#buber-1947b), 1947–48).
-
-**The Bible.** With [Franz Rosenzweig](https://en.wikipedia.org/wiki/Franz_Rosenzweig) he began a new German translation of the Hebrew Bible in 1925, and finished it in 1961 ([Scott](#scott-iep)).
-
-**Cultural Zionism.** His Zionism was one of culture, and *binational*: he argued for a state shared by Jews and Arabs ([Zank and Braiterman](#zank-2026)).
+**Hasidism** is a Jewish religious movement that began in eastern Europe in the eighteenth century. In its tales, many of which he retold, Buber found holiness in the midst of everyday life, and not away from it ([*Tales of the Hasidim*](#buber-1947b), 1947–48).
 
 ---
 
 ## Criticism
 
-**The relation is not mutual.** The other person comes first and has a claim on me that I do not have on them, [Levinas](/positioning/persons/l/levinas/) objected ([Poirié](#poirie-1987), 1987). Buber answered that an other so far off leaves me alone again ([Scott](#scott-iep)).
+**Asymmetry.** Is the relation really the same from both sides? The other person comes first, and has a claim on me that I do not have on them, objected [Emmanuel Levinas](/positioning/persons/l/levinas/) ([François Poirié](#poirie-1987), 1987). Buber answered that an other so far above me cannot be reached, and that I am left as alone as before ([Scott](#scott-iep)).
 
-**The I-It is made too poor.** Rosenzweig objected that so thin an It is no real counterpart to the Thou ([Zank and Braiterman](#zank-2026)).
+**The standing of the It.** Buber left so little to the It that it is no real counterpart to the Thou, objected Rosenzweig ([Zank and Braiterman](#zank-2026)).
 
-**He read Hasidism from its tales only.** Gershom Scholem objected that Buber passed over its theoretical writings, which turn away from the world more than the tales do ([Zank and Braiterman](#zank-2026)).
+**The reading of Hasidism.** Buber read the tales and passed over the theoretical writings, objected Gershom Scholem. In these the movement turns away from the world much more than in the tales ([Zank and Braiterman](#zank-2026)).
 
 ---
 

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-29
 title: "Simon Blackburn (1944–)"
 description: "Simon Blackburn: projectivism and quasi-realism in ethics, moral truth, the Frege–Geach problem and the argument from supervenience."
 summary: "Simon Blackburn is a British philosopher who holds that to call something wrong is to voice an attitude, and that we may speak of moral truth all the same."
@@ -18,33 +18,33 @@ summary: "Simon Blackburn is a British philosopher who holds that to call someth
 
 ## Ethics
 
-**Projectivism** is the view that we colour the world with our feelings and then take the colour for a property of things, an idea he takes from [Hume](/positioning/persons/h/hume/) ([1984](#blackburn-1984)).
-
-**Expressivism** is the view that someone who calls an act wrong does not describe it but voices an attitude to it ([2023](#blackburn-2023)). It goes back to the emotivists before him, and he shares it with [Gibbard](/positioning/persons/g/gibbard/).
+**Projectivism and expressivism.** What do we do when we call an act wrong? We seem to state a fact about it. But [David Hume](/positioning/persons/h/hume/) had thought that we colour the world with our feelings, and then take the colour for a property of things. Blackburn takes this up (*projectivism*, [1984](#blackburn-1984)). To call an act wrong is then not to describe it, but to voice an attitude to it (*expressivism*). The emotivists had said so before him, and [Allan Gibbard](/positioning/persons/g/gibbard/) says so too ([2023](#blackburn-2023)).
 
 **Quasi-realism** is his view that, starting from attitudes, one may still speak of what is *true*, *false* or *known* in ethics, but must earn the right to do so ([1993](#blackburn-1993); [*Ruling Passions*](#blackburn-1998), 1998). For him it is earned within ethics itself: we can doubt our own attitudes, and may find that some would not survive improvement ([1998](#blackburn-1998)). Quasi-realism, he insisted, is not make-believe, as if we spoke of duties while knowing there are none ([1993](#blackburn-1993)).
 
-**Minimalism about truth.** "It is true that cruelty is wrong" says, for him, no more than "cruelty is wrong". Nor, he holds, is cruelty wrong only because we disapprove: we condemn it also where people approve of it, and saying so is itself a moral judgement ([1998](#blackburn-1998)).
+**Minimalism about truth.** "It is true that cruelty is wrong" says, for him, no more than "cruelty is wrong" ([1998](#blackburn-1998)). So whoever may say the second may also say the first.
+
+**Mind-independence.** If wrong is what we disapprove of, would cruelty stop being wrong if we came to like it? No, Blackburn answers. We condemn it also where people approve of it, and to say so is itself a moral judgement, made from the attitudes we have ([1998](#blackburn-1998)).
 
 ---
 
 ## Arguments
 
-**The Frege–Geach problem**, named after Frege and Peter Geach, is this: if moral words voice attitudes, what do they mean in a sentence that does not call anything wrong? "If lying is wrong, telling your little brother to lie is wrong" condemns nothing yet. His answer: whoever says it approves of joining the two attitudes, disapproving of lying and disapproving of telling a brother to lie ([1984](#blackburn-1984)). We have the word "wrong", and not just "boo", because we want to reason ([2023](#blackburn-2023)).
+**The Frege–Geach problem**, named after [Gottlob Frege](/positioning/persons/f/frege/) and Peter Geach, is this: if moral words voice attitudes, what do they mean in a sentence that does not call anything wrong? "If lying is wrong, telling your little brother to lie is wrong" condemns nothing yet. His answer: whoever says it approves of joining the two attitudes, disapproving of lying and disapproving of telling a brother to lie ([1984](#blackburn-1984)). We have the word "wrong", and not just "boo", because we want to reason ([2023](#blackburn-2023)).
 
 **Supervenience.** Moral qualities *supervene* on an act's other qualities: two acts alike in all else cannot differ in that one is good and the other bad. A realist about moral facts, he argued, can hardly say why. But if moral judgement is a guide for choosing, it is clear: a guide that treated like cases unlike would be useless ([1984](#blackburn-1984); [1993](#blackburn-1993); [Mark van Roojen](#van-roojen-2023)).
 
-**Beyond ethics** he treats cause, necessity and probability in the same way. [Price](/positioning/persons/p/price-h/) goes further, to all talk, a step Blackburn resists ([van Roojen](#van-roojen-2023)).
+**Beyond ethics** he treats cause, necessity and probability in the same way. [Huw Price](/positioning/persons/p/price-h/) goes further, to all talk, a step Blackburn resists ([van Roojen](#van-roojen-2023)).
 
 ---
 
 ## Criticism
 
-**It collapses into realism.** If "true" and "fact" say so little, what still divides the two sides? [Crispin Wright](#wright-1988) pressed the question, and [James Dreier](#dreier-2004) named it *creeping minimalism*. Blackburn answers that what counts is how one gets there: from attitudes, not from facts ([2023](#blackburn-2023)).
+**Creeping minimalism.** If "true" and "fact" say so little, what still divides Blackburn from the realist? [Crispin Wright](#wright-1988) pressed the question, and [James Dreier](#dreier-2004) named it *creeping minimalism*. Blackburn answers that what counts is how one gets there: from attitudes, not from facts ([2023](#blackburn-2023)).
 
-**A contradiction, not a clash of attitudes.** Someone who breaks the inference about lying contradicts themselves, and does not merely have attitudes that fit badly together, Bob Hale, van Roojen and others have objected ([van Roojen](#van-roojen-2023)).
+**The logic of attitudes.** Someone who accepts that lying is wrong, accepts the conditional above, and still denies that telling a brother to lie is wrong contradicts themselves, and does not merely have attitudes that fit badly together, Bob Hale, van Roojen and others have objected ([van Roojen](#van-roojen-2023)).
 
-**No room for one's own deepest errors.** On his view no one could think their own deepest convictions wrong, though they can think this of others, [Andy Egan](#egan-2007) argued. Blackburn answered that this does not follow ([2009](#blackburn-2009)).
+**Deep moral error.** On his view no one could think their own deepest convictions wrong, though they can think this of others, [Andy Egan](#egan-2007) argued. Blackburn answered that this does not follow ([2009](#blackburn-2009)).
 
 ---
 

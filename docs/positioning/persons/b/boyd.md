@@ -18,15 +18,9 @@ summary: "Robert Boyd is an American anthropologist who studies how people inher
 
 ## Learning from others
 
-**Dual inheritance** is the view that people inherit genes from their parents and culture from those they learn from, and that both change over time and act on each other. Boyd and Richerson studied culture with the mathematics of population genetics ([1985](#boyd-1985)), as [Luigi Luca Cavalli-Sforza and Marcus Feldman](#cavalli-sforza-1981) had begun to do. In this way Boyd and Richerson carried *population thinking* over to culture: they ask what the ways in which single people learn add up to in a whole population. More is told under [Richerson](/positioning/persons/r/richerson/).
+**Dual inheritance** is the view that people inherit genes from their parents and culture from those they learn from, and that both change over time and act on each other. Boyd and Richerson studied culture with the mathematics of population genetics ([1985](#boyd-1985)), as [Luigi Luca Cavalli-Sforza and Marcus Feldman](#cavalli-sforza-1981) had begun to do. In this way Boyd and Richerson carried *population thinking* over to culture: they ask what the ways in which single people learn add up to in a whole population. More is told under [cultural evolution](/positioning/subjects/e/evolution/cultural-evolution/).
 
-**Models of culture** are needed, Boyd and Richerson answer [Elliott Sober](/positioning/persons/s/sober/), because we are not all good at working out in our heads what comes of many small preferences in a large population ([Tim Lewens and Andrew Buskell](#lewens-2023)).
-
-**Content bias** is the tendency to take over some things rather than others because of what they are, for example because they are more attractive ([1985](#boyd-1985)).
-
-**Conformist bias** is a heightened tendency to do what most people around us do. With [Joseph Henrich](/positioning/persons/h/henrich/), Boyd showed with a model that it keeps a common custom steady in a group and keeps groups different ([1998](#henrich-1998)).
-
-**Prestige bias** is the tendency to copy those whom others look up to. It pays, Boyd and Richerson argue, because it is much easier to see who does well than how they do it ([Lewens and Buskell](#lewens-2023); [Henrich and Gil-White](#henrich-2001), 2001).
+**Learning biases.** We do not copy just anything from anyone. Some things are taken over because of what they are, for example because they are more attractive (*content bias*, called *direct bias* in the book of [1985](#boyd-1985)). Others are taken over because most people around us do them (*conformist bias*). With [Joseph Henrich](/positioning/persons/h/henrich/), Boyd showed with a model that this second bias keeps a common custom steady in a group and keeps groups different ([1998](#henrich-1998)). And we copy those whom others look up to (*prestige bias*, [Henrich and Gil-White](#henrich-2001), 2001). This pays, they argue, because it is much easier to see who does well than how they do it.
 
 **Guided variation** is the change people make to what they have learned before they pass it on ([1985](#boyd-1985)). So in culture, what is acquired in a lifetime is inherited.
 
@@ -44,9 +38,11 @@ summary: "Robert Boyd is an American anthropologist who studies how people inher
 
 ## Criticism
 
-**Group selection is not needed for what people do**, argued [Steven Pinker](/positioning/persons/p/pinker/) ([2012](#pinker-2012)). It is needed, he held, only where a trait harms its bearer and helps the group. In the discussion of the essay, Boyd and Mathew answered that selection among groups can also shape a group where no one pays such a price.
+**The use of models.** Models show how an idea spreads once people prefer it, but what one wants to know is why they prefer it, objected [Elliott Sober](/positioning/persons/s/sober/). Boyd and Richerson answer that the models are needed all the same. We are not all good at working out in our heads what comes of many small preferences in a large population ([Tim Lewens and Andrew Buskell](#lewens-2023)).
 
-**People decide more for themselves.** Kim Sterelny, Ruth Mace and Paul Seabright, in comments printed in Boyd's book of [2018](#boyd-2018), held that he does not give people enough credit for making informed decisions. Boyd answered that choice matters, but that people's basic beliefs come from those around them.
+**The need for group selection.** Group selection is not needed to explain what people do, argued [Steven Pinker](/positioning/persons/p/pinker/) ([2012](#pinker-2012)). It is needed, he held, only where a trait harms its bearer and helps the group. In the discussion of the essay, Boyd and Mathew answered that selection among groups can also shape a group where no one pays such a price.
+
+**Informed choice.** Kim Sterelny, Ruth Mace and Paul Seabright, in comments printed in Boyd's book of [2018](#boyd-2018), held that he does not give people enough credit for making informed decisions. Boyd answered that choice matters, but that people's basic beliefs come from those around them.
 
 ---
 
@@ -67,4 +63,4 @@ summary: "Robert Boyd is an American anthropologist who studies how people inher
 
 ---
 
-See also: [Cultural extensions of Darwinism](/positioning/subjects/d/darwinism/cultural-extensions/) · [Cultural Evolution](/positioning/subjects/e/evolution/cultural-evolution/)
+See also: [Cultural extensions of Darwinism](/positioning/subjects/d/darwinism/cultural-extensions/)

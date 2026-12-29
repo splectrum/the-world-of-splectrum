@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-29
 title: "Bhartṛhari (c. 5th century CE)"
 description: "Bhartṛhari, Indian grammarian and philosopher: the Vākyapadīya, the word as ultimate reality, the sentence as the unit of meaning, and sphoṭa."
 summary: "Bhartṛhari was an Indian grammarian and philosopher of language, around the fifth century, for whom reality itself has the nature of the word and no awareness is free of language."
@@ -16,37 +16,33 @@ Little is known of [Bhartṛhari](https://en.wikipedia.org/wiki/Bhart%E1%B9%9Bha
 
 ---
 
-## Word and world
+## The sentence
 
-**The word-principle** (*śabdatattva*) is the one reality, Brahman, understood as having the nature of the word. It has, he held, no beginning or end, and the world unfolds from it as things ([VP](#bhartrhari-1977) 1.1). Words and the things they mean are, for him, both its transformations. The doctrine is usually called *śabdabrahman* ([Deshpande](#deshpande-2020)).
+**The sentence as the unit of meaning.** Earlier grammarians built sentences from words, and words from stems and endings. Bhartṛhari turns this round. What we speak and understand is the whole sentence, and its parts are only got by taking it apart. They are, in Deshpande's words, "useful fictions": they help those who learn the language, but in the act of speaking they are not there ([Deshpande](#deshpande-2020); VP 2.10). So its meaning too is not added up from the meanings of words. It comes at once, in a flash of understanding (*pratibhā*).
 
-**Grammar as philosophy.** The study of grammar becomes in his work an account of language, knowledge and reality ([Stephanie Theodorou](#theodorou-iep)); grammar, the verses say, is the door to liberation (VP 1.14).
+***Sphoṭa*.** But sounds come one after another, and each is gone when the next is heard. How can they give us something whole? They do not carry the meaning, Bhartṛhari answers. They only reveal what carries it: the word or sentence as one undivided thing, the *sphoṭa*. It has no order in time, and seems to have one because the sounds do (VP 1.49; [Keating](#keating-2025)). The term is older. For Patañjali it meant the fixed sounds of a word, as against the way in which someone happens to utter them ([Deshpande](#deshpande-2020)).
 
-**No thought without words.** There is, he held, no awareness that is not shot through with language (VP 1.131–132). So for him, unlike the [Buddhists](https://en.wikipedia.org/wiki/Buddhist_logico-epistemology), there is no pure perception that comes before words ([Theodorou](#theodorou-iep)).
-
-**Words mean concepts.** For the grammarians from Bhartṛhari on, in Deshpande's account, a word means what the mind projects, whether or not such a thing exists: their example is a hare's horn. Whether a sentence is true and whether it has a meaning are for them two things ([Deshpande](#deshpande-2020)).
-
-**Universals.** The word *cow* is the same each time it is said, and so, he held, there is something common to all its utterances, a *universal* of the word, beside that of the thing ([Marco Ferrante](#ferrante-2025); VP 3.1).
+**Universals.** Two people say *cow*, one fast and one slowly, and both have said the same word. There must then be something common to all its utterances, Bhartṛhari holds, a *universal* of the word. He sets it beside the universal of the thing, which is common to all cows ([Marco Ferrante](#ferrante-2025); VP 3.1).
 
 ---
 
-## The sentence
+## Word and world
 
-**The sentence comes first.** What we speak and understand, he held, is the whole sentence. Words, stems and endings are got by taking it apart, as grammarians do; they are, in Deshpande's words, "useful fictions", helpful for teaching but no real parts ([Deshpande](#deshpande-2020); VP 2.10).
+**Language in all awareness.** Can we perceive a thing before we have a word for it? The [Buddhist logicians](https://en.wikipedia.org/wiki/Buddhist_logico-epistemology) thought so: for them perception is at first free of concepts. Bhartṛhari denies it. No awareness is without language, which runs all through it (VP 1.131–132; [Stephanie Theodorou](#theodorou-iep)).
 
-**The flash of understanding** (*pratibhā*) is how, on his account, we grasp the meaning of a sentence: at once, and not by adding up its words ([Deshpande](#deshpande-2020)).
+**What a word means** is for him, and for the grammarians after him, something in the mind. We understand the words "a hare's horn", though there is no such thing. Whether a sentence has a meaning and whether it is true are therefore two questions. Deshpande sees in this a middle way between schools for which words stand for things outside and the Buddhists, for whom they stand only for what we make up ([Deshpande](#deshpande-2020)).
 
-***Sphoṭa*** is the word or sentence as one whole, which carries the meaning. The sounds, he held, come one after another and are gone; they only reveal it. The *sphoṭa* itself, on his account, has no order in time, and seems to have one because the sounds do (VP 1.49; [Keating](#keating-2025)). Patañjali had used the term before him, for the fixed sounds of a word ([Deshpande](#deshpande-2020)).
+**The word-principle** (*śabdatattva*) goes furthest. *Brahman*, the one reality behind all things, has for Bhartṛhari itself the nature of the word. It has no beginning or end, and both words and the things they mean are its transformations ([VP](#bhartrhari-1977) 1.1; [Deshpande](#deshpande-2020)). The doctrine is usually called *śabdabrahman*. It changes what grammar is for. If reality is of the nature of the word, to study language is to come nearer to it, and so the verses call grammar the door to liberation (VP 1.14). With this, Theodorou notes, he gives the older study of grammar a religious aim ([Theodorou](#theodorou-iep)).
 
 ---
 
 ## Criticism and interpretation
 
-**Letters are enough.** The sounds of a word themselves give its meaning, and no *sphoṭa* is needed, [Śaṅkara](/positioning/persons/s/sankara/) argued, without naming him.
+**The objection to the *sphoṭa*.** Is a further whole needed besides the sounds? No, answers [Śaṅkara](/positioning/persons/s/sankara/) ([1.3.28](#sankara-1890)), without naming him: a word is nothing but its letters in their order.
 
-**Words have meanings of their own.** The schools of [Mīmāṃsā](https://en.wikipedia.org/wiki/M%C4%ABm%C4%81%E1%B9%83s%C4%81) and [Nyāya](https://en.wikipedia.org/wiki/Nyaya), and later grammarians too, explain the meaning of a sentence from its words, which expect one another, fit together and stand near one another ([Deshpande](#deshpande-2020)).
+**Meaning built from words.** The schools of [Mīmāṃsā](https://en.wikipedia.org/wiki/M%C4%ABm%C4%81%E1%B9%83s%C4%81) and [Nyāya](https://en.wikipedia.org/wiki/Nyaya), and later grammarians too, kept to the words. We understand a sentence, they hold, because its words expect one another, fit together in sense and stand near one another ([Deshpande](#deshpande-2020)).
 
-**How to read him** is disputed: as holding that language is the only reality, or, with Jan Houben, as showing the limits of formal analysis rather than arguing against any one position ([Keating](#keating-2025)).
+**The reading of the *Vākyapadīya*** is disputed. Some take it to teach that language is the only reality. For Jan Houben it shows the limits of every formal analysis, and does not argue for one position against the others ([Keating](#keating-2025)).
 
 ---
 
@@ -56,6 +52,7 @@ Little is known of [Bhartṛhari](https://en.wikipedia.org/wiki/Bhart%E1%B9%9Bha
 - <span id="deshpande-2020"></span>**Deshpande, Madhav** (2020). [Language and testimony in classical Indian philosophy](https://plato.stanford.edu/entries/language-india/). *Stanford Encyclopedia of Philosophy* (first published 20 August 2010; substantive revision 13 June 2020). With a [chronology](https://plato.stanford.edu/entries/language-india/chronology.html).
 - <span id="ferrante-2025"></span>**Ferrante, Marco** (2025). [Bhartṛhari on linguistic universals and the problem of regress](https://doi.org/10.1007/s11407-025-09411-x). *International Journal of Hindu Studies* 30(1): 131–150.
 - <span id="keating-2025"></span>**Keating, Malcolm** (2025). [The literal–nonliteral distinction in classical Indian philosophy](https://plato.stanford.edu/entries/literal-nonliteral-india/). *Stanford Encyclopedia of Philosophy* (first published 26 November 2016; substantive revision 15 January 2025).
+- <span id="sankara-1890"></span>**[Śaṅkara](/positioning/persons/s/sankara/)**. *Brahmasūtrabhāṣya*, cited by adhyāya, pāda and sūtra. [*The Vedânta-Sûtras with the Commentary by Śaṅkarâkârya*, Part I](https://archive.org/details/vedntasutrastr01bdar), tr. George Thibaut. Oxford: Clarendon Press, 1890.
 - <span id="theodorou-iep"></span>**Theodorou, Stephanie** (n.d.). [Bhartrihari (c. 450–510 C.E.)](https://iep.utm.edu/bhartrihari/). *Internet Encyclopedia of Philosophy*.
 
 ---

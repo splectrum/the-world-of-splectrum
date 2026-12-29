@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-29
 title: "Kenneth Burke (1897–1993)"
 description: "Kenneth Burke, American rhetorician: language as symbolic action, dramatism and the pentad, identification, terministic screens, the scapegoat."
 summary: "Kenneth Burke was an American critic and rhetorician who held that to speak or write is to act, and studied human doings as one studies a play."
@@ -16,45 +16,29 @@ summary: "Kenneth Burke was an American critic and rhetorician who held that to 
 
 ---
 
-## Language
+## Language and action
 
-**Symbolic action.** To speak or write, Burke held, is to do something: words answer a situation and take a stand towards it, "the dancing of an attitude" ([*The Philosophy of Literary Form*](#burke-1941), 1941).
+**Symbolic action.** We say that words describe things. For Burke to speak or write is first of all to do something: words answer a situation and take a stand towards it. He calls this "the dancing of an attitude" ([*The Philosophy of Literary Form*](#burke-1941), 1941). Literature does so too. Proverbs name situations that keep coming back, and help us to meet them. In the same way novels and plays are "equipment for living".
 
-**Literature as equipment for living.** Works of literature, in his view, do what proverbs do: they name situations that keep coming back and offer a way to meet them ([1941](#burke-1941)).
+**The symbol-using animal.** What sets human beings apart, Burke held, is that they use symbols, and misuse them. With symbols comes the word *not*, which nature does not have: a thing is what it is, and only in language can one say what it is not. Burke therefore calls the human being "inventor of the negative". Commands and morals rest on it, since they say what one shall not do ([1966](#burke-1966); [Rueckert](#rueckert-n)).
 
-**The symbol-using animal.** Man, he wrote, is the animal that uses and misuses symbols, "inventor of the negative": to say what something is implies what it is not ([1966](#burke-1966)).
+**Dramatism** is his way of studying what people do. Things only move, but people act, and so one should study them as one studies a play ([Clarke Rountree](#rountree-2010)). A full account of a deed answers five questions, the *pentad*: what was done (*act*), where and when (*scene*), by whom (*agent*), by what means (*agency*) and why (*purpose*). Whoever leaves one out, or explains everything by one, gets another story. Philosophies differ in just this, he argued. Materialism explains by the scene, idealism by the agent and pragmatism by the means ([*A Grammar of Motives*](#burke-1945), 1945).
 
----
-
-## Drama
-
-**Dramatism** is his method of studying what people do as one studies a play. Things only move, he held, but people act ([Clarke Rountree](#rountree-2010)).
-
-**The pentad.** A full account of a deed, for Burke, says what was done (*act*), where and when (*scene*), by whom (*agent*), by what means (*agency*) and why (*purpose*). A *ratio* is how two of these fit, as an act fits its scene. Each philosophy, he argued, puts one first: materialism the scene, idealism the agent, pragmatism the agency, mysticism the purpose, realism the act ([1945](#burke-1945)).
-
----
-
-## Ways of seeing
-
-**A terministic screen** is a set of terms taken as a filter. Every such set, Burke held, draws attention to some things and away from others: any selection of reality must in some circumstances be a deflection of it ([*A Grammar of Motives*](#burke-1945), 1945; [*Language as Symbolic Action*](#burke-1966), 1966).
-
-**Perspective by incongruity** puts together words that do not usually go together, so as to see a thing afresh ([*Permanence and Change*](#burke-1935), 1935; [Jeremy Cox](#cox-2023)).
-
-**Trained incapacity** is a blindness that comes from one's own training. Burke took the phrase from [Veblen](/positioning/persons/v/veblen/) and widened it from business to everyone: "one's very abilities can function as blindnesses" ([Erin Wais](#wais-2005)).
+**Terministic screens.** The words with which we describe the world are also a filter. Every set of terms draws attention to some things and so away from others ([*Language as Symbolic Action*](#burke-1966), 1966). What one has learned can blind one in this way. Burke calls this *trained incapacity*, a phrase he took from [Thorstein Veblen](/positioning/persons/v/veblen/). Chickens that have learned to come to a bell for food also come when it calls them to be punished ([Erin Wais](#wais-2005)). As a remedy he proposed *perspective by incongruity*: putting together words that do not usually go together, so as to see a thing afresh ([*Permanence and Change*](#burke-1935), 1935; [Jeremy Cox](#cox-2023)).
 
 ---
 
 ## Persuasion
 
-**Identification.** A speaker, Burke argued, persuades by showing that speaker and hearers share something, as when a politician tells farmers that he grew up on a farm himself ([*A Rhetoric of Motives*](#burke-1950), 1950). Its counterpart is *division*: to join one group is to be set apart from another.
+**Identification.** How does a speaker win people over? For Burke less by arguments than by showing that they have something in common, as when a politician tells farmers that he grew up on a farm himself ([*A Rhetoric of Motives*](#burke-1950), 1950). People need this because they are divided. And whoever joins one group is by the same step set apart from another.
 
-**The scapegoat.** A group, Burke argued, hands its own ills to a victim and is united by driving it out. He read Hitler's *Mein Kampf* in this way ([1941](#burke-1941); [1945](#burke-1945)).
+**The scapegoat.** A group can also be joined against someone. It hands its own ills to a victim, and is united by driving it out. Burke showed this in an essay of 1939 on Hitler's *Mein Kampf*, in which the Jews are given this part ([1941](#burke-1941)).
 
 ---
 
 ## Criticism
 
-**Life is only like a drama.** Bernard Brock and Herbert Simons took dramatism as a metaphor. Burke held that it is meant literally, since people do act ([Rountree](#rountree-2010)).
+**Dramatism: literal or metaphor.** Is life a drama, or only like one? Bernard Brock and Herbert Simons took dramatism as a metaphor. Burke held that it is meant literally. We do treat people as beings who act: a scientist argues with colleagues, but never with the objects of an experiment ([Rountree](#rountree-2010)).
 
 ---
 

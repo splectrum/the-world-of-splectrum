@@ -12,7 +12,7 @@ summary: "Franz Boas was a German-American anthropologist who held that each peo
 
 {% include person-summary.html %}
 
-[Boas](https://en.wikipedia.org/wiki/Franz_Boas) was born in Minden, Westphalia, in 1858, and took his doctorate in physics at Kiel in 1881. In 1883 he travelled to Baffin Island and lived for a year among the Inuit. In 1887 he settled in the United States, where he later studied above all the peoples of the North Pacific coast. From 1899 he was professor at Columbia University in New York. Among his students were Alfred Kroeber, [Edward Sapir](/positioning/persons/s/sapir/), Ruth Benedict, Margaret Mead and Zora Neale Hurston. He died in New York in 1942.
+[Boas](https://en.wikipedia.org/wiki/Franz_Boas) was born in Minden, Westphalia, in 1858, and took his doctorate in physics at Kiel in 1881. In 1883 he travelled to Baffin Island and lived for a year among the Inuit. In 1887 he settled in the United States, where he later studied above all the peoples of the North Pacific coast. From 1899 he was professor at Columbia University in New York. Among his students were Alfred Kroeber, [Edward Sapir](/positioning/persons/s/sapir/), Ruth Benedict, Margaret Mead and Zora Neale Hurston. He worked in all four fields into which anthropology in the United States is still often divided: the human body, language, archaeology and living peoples. He died in New York in 1942.
 
 ---
 
@@ -22,27 +22,25 @@ summary: "Franz Boas was a German-American anthropologist who held that each peo
 
 **Historical particularism** is the name that [Marvin Harris](#harris-1968) gave to Boas's approach in 1968. Boas wanted to study a custom within the whole culture of the people who have it, and to follow how it has spread among their neighbours ([1896](#boas-1896)). Only then should one compare. In 1896 he still accepted that there are laws by which culture grows. In 1932 he expected no more than vague ones, which would be of little help ([Leslie White](#white-1963)).
 
-**Cultures in the plural.** Boas spoke of *cultures*, where others had spoken of one culture that peoples have more or less of. Civilisation "is not something absolute", he wrote, "but … is relative, and … our ideas and conceptions are true only so far as our civilization goes" ([1887](#boas-1887)). His student Melville Herskovits later called this *cultural relativism*.
+**Cultural relativism.** Boas spoke of *cultures*, where others had spoken of one culture that peoples have more or less of. Civilisation "is not something absolute", he wrote, "but … is relative, and … our ideas and conceptions are true only so far as our civilization goes" ([1887](#boas-1887)). Through his student Melville Herskovits this became known as *cultural relativism* ([Maria Baghramian and J. Adam Carter](#baghramian-2025)).
 
-**The four fields** of anthropology are *physical anthropology*, which studies the human body, *linguistics*, *archaeology*, and *ethnology*, which studies living peoples. Boas worked in all of them, and in the United States they are still often taught together.
-
-**Texts.** Boas wrote down many tales of the peoples he visited, in their own languages, and translated them. One of them, "The War of the Ghosts", became known through the experiments on memory of [Frederic Bartlett](/positioning/persons/b/bartlett/).
+**Texts.** To know a people from its own history one needs what its members say themselves. So Boas wrote down many of their tales in their own languages, and translated them. One of them, "The War of the Ghosts", became known through the experiments on memory of [Frederic Bartlett](/positioning/persons/b/bartlett/).
 
 ---
 
 ## Language
 
-**Each language in its own terms.** The grammar of a language should be described by the forms that the language itself uses, and not by those of Latin or English, Boas held in the [*Handbook of American Indian Languages*](#boas-1911b) (1911). It should read, he wrote, as though "an intelligent Indian" had analysed the forms of his own speech. The view of [Wilhelm von Humboldt](/positioning/persons/h/humboldt/), for whom each language holds a view of the world, he took up only in part.
+**Describing a language.** The grammar of a language should be described by the forms that the language itself uses, and not by those of Latin or English, Boas held in the [*Handbook of American Indian Languages*](#boas-1911b) (1911). It should read, he wrote, as though "an intelligent Indian" had analysed the forms of his own speech.
 
-**Languages divide the world differently.** What one language calls by one word, another calls by several unrelated ones ([1911b](#boas-1911b)). English has *lake*, *river* and *rain*, where another language might speak each time of water. The language of the Eskimo, as he called the Inuit, has separate words for snow on the ground, falling snow, drifting snow and a snowdrift. The well-known example of the many words for snow goes back to this passage.
+**Classification in language.** What one language calls by one word, another calls by several unrelated ones ([1911b](#boas-1911b)). English has *lake*, *river* and *rain*, where another language might speak each time of water. The language of the Eskimo, as he called the Inuit, has separate words for snow on the ground, falling snow, drifting snow and a snowdrift. The well-known example of the many words for snow goes back to this passage.
 
-**Language does not fix thought.** A language is shaped by the culture of its speakers rather than the culture by the language, Boas held ([1911b](#boas-1911b)). Sapir, in 1929, and [Benjamin Lee Whorf](/positioning/persons/w/whorf/) saw this differently, as is told under [language and thought](/positioning/subjects/l/language/language-and-thought/).
+**Language and thought.** A language is shaped by the culture of its speakers rather than the culture by the language, Boas held ([1911b](#boas-1911b)). Sapir, in 1929, and [Benjamin Lee Whorf](/positioning/persons/w/whorf/) saw this differently, as is told under [language and thought](/positioning/subjects/l/language/language-and-thought/).
 
 ---
 
 ## Race
 
-**Race and mind.** That some peoples have achieved more than others does not show that they are more gifted, Boas argued in [*The Mind of Primitive Man*](#boas-1911a) (1911). What a people achieves depends for him on its history and not on its race. The differences between races are small, he held, compared with those between the people within each of them. He did not reject the concept of race itself.
+**Race and mind.** That some peoples have achieved more than others does not show that they are more gifted, Boas argued in [*The Mind of Primitive Man*](#boas-1911a) (1911). What a people achieves depends for him on its history and not on its race. The differences between races are small, he held, compared with those between the people within each of them.
 
 **The immigrant study.** Boas and his helpers measured nearly 18,000 immigrants in New York and their children ([1911](#boas-1910)). The heads of children who were born in America differed in form from those of their parents. The form of the head had been thought to be a fixed mark of race. It is not, he concluded.
 
@@ -50,14 +48,15 @@ summary: "Franz Boas was a German-American anthropologist who held that each peo
 
 ## Criticism
 
-**He held back a science of culture.** Boas was unwilling to generalise, and his stand against evolution did anthropology great harm, objected [Leslie White](/positioning/persons/w/white-l/) ([1963](#white-1963)).
+**The refusal to generalise.** Can a science only collect? Boas was unwilling to generalise, and his stand against theories of cultural evolution did anthropology great harm, objected [Leslie White](/positioning/persons/w/white-l/) ([1963](#white-1963)).
 
-**The effect on the heads was very small**, objected [Corey Sparks and Richard Jantz](#sparks-2002) (2002) after calculating the immigrant study anew. [Clarence Gravlee, Russell Bernard and William Leonard](#gravlee-2003) (2003) did so too, and concluded that in general "Boas got it right".
+**The immigrant study recalculated.** The effect on the heads was very small, objected [Corey Sparks and Richard Jantz](#sparks-2002) (2002) after calculating the immigrant study anew. [Clarence Gravlee, Russell Bernard and William Leonard](#gravlee-2003) (2003) did so too, and concluded that in general "Boas got it right".
 
 ---
 
 ## References
 
+- <span id="baghramian-2025"></span>**Baghramian, Maria** and J. Adam Carter (2025). [Relativism](https://plato.stanford.edu/entries/relativism/). *Stanford Encyclopedia of Philosophy* (first published 11 September 2015; substantive revision 10 January 2025).
 - <span id="boas-1887"></span>**Boas, Franz** (1887). [Museums of ethnology and their classification](https://archive.org/details/jstor-1762958). *Science* 9(228): 587–589.
 - <span id="boas-1896"></span>**Boas, Franz** (1896). [The limitations of the comparative method of anthropology](https://doi.org/10.1126/science.4.103.901). *Science* 4(103): 901–908.
 - <span id="boas-1910"></span>**Boas, Franz** (1910–12). *Changes in Bodily Form of Descendants of Immigrants*. Washington: Government Printing Office ([final report](https://archive.org/details/cu31924029900184), 1911); New York: Columbia University Press, 1912.

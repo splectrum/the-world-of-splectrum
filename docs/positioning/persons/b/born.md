@@ -12,13 +12,13 @@ summary: "Max Born was a German physicist who argued that the wave of quantum th
 
 {% include person-summary.html %}
 
-[Born](https://en.wikipedia.org/wiki/Max_Born) was born in Breslau, now Wrocław, in 1882. He took his doctorate at Göttingen in 1907, taught in Berlin and Frankfurt, and became professor at Göttingen in 1921. Heisenberg, [Pauli](/positioning/persons/p/pauli/), Jordan, Fermi, Oppenheimer and Maria Goeppert-Mayer worked with him there. As a Jew he was forced to leave Germany in 1933. He went to Cambridge and was professor at Edinburgh from 1936 to 1953. He received the Nobel Prize in 1954, above all for the probability interpretation of quantum theory, and died in Göttingen in 1970.
+[Born](https://en.wikipedia.org/wiki/Max_Born) was born in Breslau, now Wrocław, in 1882. He took his doctorate at Göttingen in 1907, taught in Berlin and Frankfurt, and became professor at Göttingen in 1921. [Werner Heisenberg](/positioning/persons/h/heisenberg/), [Wolfgang Pauli](/positioning/persons/p/pauli/), Jordan, Fermi, Oppenheimer and Maria Goeppert-Mayer worked with him there. As a Jew he was forced to leave Germany in 1933. He went to Cambridge and was professor at Edinburgh from 1936 to 1953. He received the Nobel Prize in 1954, above all for the probability interpretation of quantum theory, and died in Göttingen in 1970.
 
 ---
 
 ## Quantum mechanics
 
-**Matrix mechanics** is the form of quantum mechanics in which quantities such as the position of an electron are not numbers but tables of numbers. In 1925 [Heisenberg](/positioning/persons/h/heisenberg/) gave Born the paper that began it, and Born saw that such tables were what mathematicians call *matrices*. With Pascual Jordan, and then with both, he worked the theory out ([1925](#born-1925); [1926c](#born-1926c); [1955](#born-1955)).
+**Matrix mechanics** is the form of quantum mechanics in which quantities such as the position of an electron are not numbers but tables of numbers. In 1925 Heisenberg gave Born the paper that began it, and Born saw that such tables were what mathematicians call *matrices*. With Pascual Jordan, and then with Jordan and Heisenberg together, he worked the theory out ([1925](#born-1925); [1926c](#born-1926c); [1955](#born-1955)).
 
 **The commutation relation.** For position and momentum, the order of multiplying matters, and the difference is fixed by Planck's constant. Born found the rule, partly by guessing, and he and Jordan proved it ([1955](#born-1955)).
 
@@ -26,25 +26,21 @@ summary: "Max Born was a German physicist who argued that the wave of quantum th
 
 **Against a smeared-out electron.** [Schrödinger](/positioning/persons/s/schrodinger/) took the wave for charge spread out in space. Born could not accept this, since particles can be counted one by one and their tracks photographed ([1955](#born-1955)).
 
----
-
-## Chance
-
-**Chance and causality.** Even older physics cannot foresee everything, Born held, since the smallest error at the start grows with time. Its strict determinism is "an illusion" ([1955](#born-1955)). Chance is "a more fundamental conception than causality" ([*Natural Philosophy of Cause and Chance*](#born-1949), 1949).
+**Chance and causality.** Even older physics cannot foresee everything, Born held, since the smallest error at the start grows with time. Its strict determinism is "an illusion" ([1955](#born-1955)). Whether a cause has had its effect can itself be judged only by observations, and these are always subject to chance. So chance is for him "a more fundamental conception than causality" ([*Natural Philosophy of Cause and Chance*](#born-1949), 1949).
 
 ---
 
 ## Matter
 
-**The Born–Oppenheimer approximation.** Nuclei are far heavier than electrons and move far more slowly. So one can calculate the electrons as if the nuclei stood still ([with Robert Oppenheimer](#born-1927), 1927).
+**The Born–Oppenheimer approximation.** Nuclei are far heavier than electrons and move far more slowly. So one can calculate the electrons as if the nuclei stood still, and then the motion of the nuclei by itself. Without this a molecule would be far too hard to calculate ([with Robert Oppenheimer](#born-1927), 1927).
 
-**Crystal lattices.** He studied how the atoms in a crystal vibrate ([1915](#born-1915); [with Kun Huang](#born-1954), 1954).
+**Crystal lattices.** How does a solid body hold heat and bend under pressure? Born sought the answer in its atoms, which stand in a regular pattern and swing about their places, each pulling on its neighbours. From these vibrations he derived what can be measured on the whole crystal ([1915](#born-1915); [with Kun Huang](#born-1954), 1954).
 
 ---
 
 ## Criticism
 
-**God does not play dice.** Einstein wrote to Born in 1926: "I, at any rate, am convinced that He is not playing at dice" ([*The Born–Einstein Letters*](#born-1971)). He did not dispute the formulas but this reading of them, and its account of what is real. Born answered that determinism was already an illusion in older physics, and that *particle* now means what stays the same in all the ways a thing appears ([1955](#born-1955)).
+**The debate with Einstein.** Einstein wrote to Born in 1926: "I, at any rate, am convinced that He is not playing at dice" ([*The Born–Einstein Letters*](#born-1971)). He did not dispute the formulas but this reading of them, and its account of what is real. Born answered that determinism was already an illusion in older physics, and that one can still speak of particles. An object, he said, is what stays the same in all its aspects, and in this sense the idea of a particle can be kept ([1955](#born-1955)).
 
 ---
 

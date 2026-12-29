@@ -26,7 +26,7 @@ summary: "David Bohm was an American-born physicist who showed that quantum mech
 
 **The quantum potential** is Bohm's own way of putting the influence of the wave, as a further force on the particle. It depends on the form of the wave and not on its strength. He and Basil Hiley compared this to a ship steered by radio, and spoke of *active information* ([Passon](#passon-2004)). Others hold that the theory does not need this force ([Goldstein](#goldstein-2025)). The full account is [*The Undivided Universe*](#bohm-1993) (1993), by Bohm and Hiley.
 
-**De Broglie came first.** [Louis de Broglie](/positioning/persons/d/de-broglie/) had put forward the theory in 1927 and given it up. Bohm found it again without knowing this, and learned of it from the answers to his draft in 1951 ([Drezet and Stock](#drezet-2021)). [Wolfgang Pauli](/positioning/persons/p/pauli/) had raised an objection against de Broglie, about collisions in which energy is given up, and Bohm answered it in 1952.
+**De Broglie's pilot wave.** [Louis de Broglie](/positioning/persons/d/de-broglie/) had put forward the theory in 1927, and gave it up after objections. Bohm found it again without knowing this, and learned of it from the answers to his draft in 1951 ([Drezet and Stock](#drezet-2021)). He then worked out what de Broglie had left open: how a measurement looks in the theory.
 
 ---
 
@@ -52,13 +52,13 @@ summary: "David Bohm was an American-born physicist who showed that quantum mech
 
 ## Dialogue
 
-**Dialogue** is a conversation without task or agenda, in which a group of twenty to forty people pays attention to how it thinks ([*Dialogue: a proposal*](#bohm-1991), 1991, with Donald Factor and Peter Garrett). Nobody has to agree. With time a shared meaning may appear, "a river of meaning flowing around and through the participants".
+**Dialogue** is a conversation without task or agenda, in which a group of twenty to forty people pays attention to how it thinks ([*Dialogue: a proposal*](#bohm-1991), 1991, with Donald Factor and Peter Garrett). Nobody has to agree, and yet with time a shared meaning may appear. The word itself, from Greek *dia*, "through", and *logos*, "meaning", gives its authors the image of "a river of meaning flowing around and through the participants".
 
 ---
 
 ## Criticism
 
-**The same in another language.** Since no experiment can decide between them, Bohm only repeats the usual theory in other words, said [Werner Heisenberg](/positioning/persons/h/heisenberg/) ([1955](#heisenberg-1955)). [Bell](#bell-1982) saw a gain in it: it shows that no experiment forces us to give up determinism, or to bring in the observer (both quoted by [Goldstein](#goldstein-2025)).
+**Empirical equivalence.** Since no experiment can decide between them, Bohm only repeats the usual theory in other words, said [Werner Heisenberg](/positioning/persons/h/heisenberg/) ([1955](#heisenberg-1955)). [Bell](#bell-1982) saw a gain in it: it shows that no experiment forces us to give up determinism, or to bring in the observer (both quoted by [Goldstein](#goldstein-2025)).
 
 **Relativity.** If one thing depends at the same moment on another, there must be a *same moment* for the whole world, the objection runs, and relativity has none. The theory goes against the spirit of relativity, wrote [Michael Redhead](#redhead-1992) (1992), though its results can be made to agree with it.
 
@@ -84,7 +84,3 @@ summary: "David Bohm was an American-born physicist who showed that quantum mech
 - <span id="heisenberg-1955"></span>**[Heisenberg, Werner](/positioning/persons/h/heisenberg/)** (1955). The development of the interpretation of the quantum theory. In Wolfgang Pauli (ed.), *Niels Bohr and the Development of Physics*, 12–29. New York: McGraw-Hill.
 - <span id="passon-2004"></span>**Passon, Oliver** (2004). [Why isn't every physicist a Bohmian?](https://arxiv.org/abs/quant-ph/0412119) arXiv:quant-ph/0412119.
 - <span id="redhead-1992"></span>**[Redhead, Michael](https://en.wikipedia.org/wiki/Michael_Redhead)** (1992). [David Bohm (1917–1992)](https://doi.org/10.1038/360107a0). *Nature* 360: 107.
-
----
-
-See also: [Process philosophy](/positioning/subjects/p/process-philosophy/)

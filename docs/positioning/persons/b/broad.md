@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "C. D. Broad (1887–1971)"
 description: "C. D. Broad, philosopher: emergence and trans-ordinal laws, the mathematical archangel, sense-data, the growing block theory of time, and free will."
-summary: "C. D. Broad was a Cambridge philosopher who asked whether a whole can have properties that nobody could deduce from its parts, and what it is for time to pass."
+summary: "C. D. Broad was an English philosopher who asked whether a whole can have properties that nobody could deduce from its parts, and what it is for time to pass."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Broad
@@ -20,7 +20,7 @@ summary: "C. D. Broad was a Cambridge philosopher who asked whether a whole can 
 
 **Mechanism and its alternatives.** How does the behaviour of a whole depend on its parts? In *The Mind and Its Place in Nature* ([1925](#broad-1925), ch. II) Broad distinguishes three answers for living things. In *substantial vitalism* they contain something found nowhere else, a special force of life. In *biological mechanism* they are like a clock: whoever knows the parts and their arrangement can work out what the whole does. In *emergent vitalism* the behaviour depends entirely on the parts and their arrangement, and yet cannot be worked out from them. He rejects the first, and on the whole prefers the third to the second.
 
-**Emergence.** A property of a whole is *emergent* if it could not, even in theory, be deduced from the most complete knowledge of the parts by themselves or in other wholes ([1925](#broad-1925), p. 61). One has to meet with the whole to know it. Earlier writers in this line, such as John Stuart Mill, [Samuel Alexander](/positioning/persons/a/alexander-s/) and [C. Lloyd Morgan](/positioning/persons/m/morgan-cl/), are now grouped with Broad as the *British emergentists*. In him the view reached its most developed form ([O'Connor](#oconnor-2020)). It is compared with other views under [emergence](/positioning/subjects/e/emergence/).
+**Emergence.** A property of a whole is *emergent* if it could not, even in theory, be deduced from the most complete knowledge of the parts by themselves or in other wholes ([1925](#broad-1925), p. 61). One has to meet with the whole to know it. Earlier writers in this line, such as John Stuart Mill, [Samuel Alexander](/positioning/persons/a/alexander-s/) and [C. Lloyd Morgan](/positioning/persons/m/morgan-cl/), are now grouped with Broad as the *British emergentists*. In [O'Connor](#oconnor-2020)'s judgement the view reached its most developed form in him. It is compared with other views under [emergence](/positioning/subjects/e/emergence/).
 
 **Trans-ordinal laws.** If there is emergence, says Broad, nature is built in levels ([1925](#broad-1925), pp. 77–79). *Intra-ordinal* laws hold within one level. *Trans-ordinal* laws join one level to the next: when these parts are arranged in this way, this property appears. Such a law cannot be explained by others and can only be found by meeting with a case, but it is as good a law as any.
 
@@ -48,9 +48,11 @@ summary: "C. D. Broad was a Cambridge philosopher who asked whether a whole can 
 
 ## Philosophy
 
-**Critical and speculative philosophy.** *Critical* philosophy examines the basic concepts and beliefs that science and daily life take for granted. *Speculative* philosophy seeks a view of the world as a whole ([1924](#broad-1924)). The two words were later carried over to the [philosophy of history](/positioning/subjects/p/philosophy-of-history/).
+**Critical and speculative philosophy.** *Critical* philosophy examines the basic concepts and beliefs that science and daily life take for granted. *Speculative* philosophy seeks a view of the world as a whole ([1924](#broad-1924)).
 
 **Relations.** [F. H. Bradley](/positioning/persons/b/bradley/) had argued that a relation must itself be related to the things it joins, and so on without end. Broad replied that this treats a relation as if it were one more thing, like a bit of string that has to be tied to what it holds together ([1933](#broad-1933), p. 85).
+
+**Ethics.** Is there one mark by which every right action can be known? Utilitarians hold that there is: it brings about the most good. Broad did not think that this can be sustained, and against hedonism he held that other things than pleasure are good in themselves. His own work was above all to order the possible theories, and to bring out what each takes for granted ([*Five Types of Ethical Theory*](#broad-1930), 1930; [Gustavsson](#gustavsson-2021)).
 
 **Free will.** Broad doubted that the freedom which responsibility needs is possible (*free will pessimism*). To be responsible, it is not enough that we could have acted differently *if* we had wanted. We should need a choice that is not settled by what went before, and yet is ours and not chance. This, he thinks, can hardly be made sense of ([1934](#broad-1934); [Gustavsson](#gustavsson-2021)).
 
@@ -71,6 +73,7 @@ summary: "C. D. Broad was a Cambridge philosopher who asked whether a whole can 
 - <span id="broad-1923"></span>**Broad, C. D.** (1923). [*Scientific Thought*](https://archive.org/details/scientificthough00broauoft). London: Kegan Paul, Trench, Trubner. Quoted from the New York printing (Harcourt, Brace, 1923).
 - <span id="broad-1924"></span>**Broad, C. D.** (1924). Critical and speculative philosophy. In J. H. Muirhead (ed.), *Contemporary British Philosophy*, first series. London: Allen & Unwin.
 - <span id="broad-1925"></span>**Broad, C. D.** (1925). [*The Mind and Its Place in Nature*](https://archive.org/details/dli.bengal.10689.8832). The Tarner Lectures. London: Kegan Paul, Trench, Trubner (linked: a later printing).
+- <span id="broad-1930"></span>**Broad, C. D.** (1930). *Five Types of Ethical Theory*. London: Kegan Paul, Trench, Trubner.
 - <span id="broad-1933"></span>**Broad, C. D.** (1933–38). *Examination of McTaggart's Philosophy*, 2 vols. Cambridge: Cambridge University Press.
 - <span id="broad-1934"></span>**Broad, C. D.** (1934). Determinism, indeterminism, and libertarianism. Inaugural lecture, Cambridge. Reprinted in *Ethics and the History of Philosophy*. London: Routledge & Kegan Paul, 1952.
 - <span id="broad-1959"></span>**Broad, C. D.** (1959). A reply to my critics. In Paul Arthur Schilpp (ed.), [*The Philosophy of C. D. Broad*](https://archive.org/details/philosophyofcdbr00schi), 711–830. New York: Tudor. See pp. 766–767.

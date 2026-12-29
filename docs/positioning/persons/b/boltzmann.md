@@ -1,9 +1,9 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-29
 title: "Ludwig Boltzmann (1844–1906)"
 description: "Ludwig Boltzmann, physicist: entropy as a count of arrangements, the H-theorem, the second law as a law of probability, and the arrow of time."
-summary: "Ludwig Boltzmann was an Austrian physicist who explained heat, and why it flows only one way, by the motion of countless molecules."
+summary: "Ludwig Boltzmann was an Austrian physicist who sought to explain heat, and why it flows only one way, by the motion of countless molecules."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Boltzmann
@@ -22,8 +22,6 @@ summary: "Ludwig Boltzmann was an Austrian physicist who explained heat, and why
 
 **The Maxwell–Boltzmann distribution.** In a gas in equilibrium the speeds of the molecules are spread in one definite way. Maxwell had found it in 1860. Boltzmann extended it to gases under outside forces such as gravity and to molecules of several atoms ([Uffink](#uffink-2024)). It follows that a column of gas in equilibrium is equally warm at every height, which he defended against Loschmidt.
 
-**The Boltzmann equation** ([1872](#boltzmann-1872)) is a *transport equation*: it describes how the numbers of molecules at each speed change through collisions, also in a gas that is not yet in equilibrium.
-
 **Atoms as pictures.** Boltzmann defended atoms against Mach and against *energeticists* such as [Wilhelm Ostwald](https://en.wikipedia.org/wiki/Wilhelm_Ostwald), who wanted to do physics with energy alone. No science does without hypotheses, he argued, and one should judge them by what they achieve ([Uffink](#uffink-2024)). Atoms were for him a picture of reality and not a dogma ([lectures on gases](#boltzmann-1896)). Jean Perrin's experiments on Brownian motion, which followed a theory of [Albert Einstein](/positioning/persons/e/einstein/), later settled the question in favour of atoms.
 
 ---
@@ -32,7 +30,7 @@ summary: "Ludwig Boltzmann was an Austrian physicist who explained heat, and why
 
 **The second law.** Heat passes from the hot to the cold and gases mix, and neither ever undoes itself. This is the *second law of thermodynamics*. *Entropy* is the quantity in which the law is stated: in a system left to itself it never falls. Boltzmann asked how this follows from the motion of molecules.
 
-**The H-theorem** ([1872](#boltzmann-1872)). Collisions can only lower a certain quantity, later called *H*, until Maxwell's distribution is reached. With the sign reversed it behaves as entropy does. Boltzmann took this for a proof of the second law from mechanics.
+**The H-theorem.** He first described how the numbers of molecules at each speed change through collisions, also in a gas that is not yet in equilibrium (the *Boltzmann equation*, [1872](#boltzmann-1872)). From this it follows that collisions can only lower a certain quantity, later called *H*, until Maxwell's distribution is reached. With the sign reversed it behaves as entropy does. Boltzmann took this for a proof of the second law from mechanics.
 
 **Molecular chaos** (*Stosszahlansatz*). The proof assumes that molecules about to collide are independent of each other. This independence holds before a collision and not after it. So it is this assumption, and not the laws of motion, that makes the result run one way in time ([Uffink](#uffink-2024)). [Samuel Burbury](#burbury-1894) and George Bryan brought this out in 1894.
 
@@ -40,29 +38,21 @@ summary: "Ludwig Boltzmann was an Austrian physicist who explained heat, and why
 
 **The second law as a law of probability.** It is not impossible for entropy to fall; the probability is "only extremely small" ([1895](#boltzmann-1895)). For two gases in a tenth of a litre to separate again by chance, one would have to wait a time beyond all imagining ([lectures on gases](#boltzmann-1896), 1896–98).
 
+**Life and entropy.** What do living things live on? They do not struggle for matter or for energy, of which there is plenty, but for entropy, as he put it (today one would say *low* entropy), which becomes available as energy passes from the hot Sun to the cold Earth ([*Populäre Schriften*](#boltzmann-1905), 1905).
+
 ---
 
 ## The direction of time
 
-**The reversibility objection.** The laws of motion hold equally in both directions of time. If all the velocities in a mixed gas were reversed, it would separate again. How then can entropy always rise, asked [Loschmidt](#loschmidt-1876) (1876)? Boltzmann replied that such states exist, but are extremely few compared with those that lead to mixing ([1877a](#boltzmann-1877a)).
-
-**The recurrence objection.** A closed mechanical system must at some time come back near to where it started, by the *recurrence theorem* of [Henri Poincaré](/positioning/persons/p/poincare/). [Ernst Zermelo](/positioning/persons/z/zermelo/) ([1896](#zermelo-1896)) concluded that entropy cannot rise for ever. Boltzmann granted the theorem and replied that the time needed is too long ever to matter ([1896](#boltzmann-1896b)).
+**Reversibility and recurrence.** The laws of motion hold equally in both directions of time. If all the velocities in a mixed gas were reversed, it would separate again. How then can entropy always rise, asked [Loschmidt](#loschmidt-1876) (1876)? Boltzmann replied that such states exist, but are extremely few ([1877a](#boltzmann-1877a)). [Ernst Zermelo](/positioning/persons/z/zermelo/) ([1896](#zermelo-1896)) objected that a closed mechanical system must at some time come back near to where it started. Boltzmann granted it, and replied that the time needed is too long ever to matter ([1896](#boltzmann-1896b)). How the dispute went on is told under [the laws and the reduction](/positioning/subjects/t/thermodynamics/the-laws-and-the-reduction/).
 
 **The arrow of time.** The *arrow of time* is the difference between past and future, which the laws of motion do not have. For Boltzmann it comes from the start: the world is still on its way from a very improbable state to more probable ones. By the count alone, entropy should have been higher in the past as well, and so a special beginning has to be assumed. That the universe began with very low entropy is now called the *Past Hypothesis*, a name given by [David Albert](/positioning/persons/a/albert/) ([2000](#albert-2000); [Callender](#callender-2026)). Boltzmann also weighed a second account, as a speculation: the universe as a whole is in equilibrium, and we live in a region that by chance is not, a *fluctuation*. Beings in such a region would call the less probable direction the past ([lectures on gases](#boltzmann-1896)).
-
----
-
-## Life and entropy
-
-**What life lives on.** Living things do not struggle for matter or for energy, of which there is plenty, but for entropy, as he put it (today one would say *low* entropy), which becomes available as energy passes from the hot Sun to the cold Earth ([*Populäre Schriften*](#boltzmann-1905), 1905). Where everything is equally warm, no life and no intelligence can exist.
 
 ---
 
 ## Criticism
 
 **Boltzmann brains.** Small chance deviations are far more frequent than large ones. If our world were a chance fluctuation, we should find just enough order for us to exist and no more, objected [Arthur Eddington](/positioning/persons/e/eddington/) ([1931](#eddington-1931)). In its later form the argument says that a single brain with false memories, a *Boltzmann brain*, would be far more probable than a whole world. [Sean Carroll](/positioning/persons/c/carroll/) ([2017](#carroll-2017)) uses it to rule out theories in which such brains would be the rule.
-
-**The reply to Loschmidt.** For [Jos Uffink](#uffink-2024) the reply does not suffice. A state and its reverse should be equally probable, so that whoever dismisses the one as too improbable must dismiss the other as well. Where the direction comes from is still discussed, as told under [the laws and the reduction](/positioning/subjects/t/thermodynamics/the-laws-and-the-reduction/).
 
 ---
 
