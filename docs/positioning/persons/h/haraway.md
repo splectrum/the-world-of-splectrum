@@ -1,8 +1,8 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-29
 title: "Donna Haraway (1944–)"
-description: "Donna Haraway: situated knowledges and the god-trick, stories in science, the cyborg, companion species, sympoiesis and making kin."
+description: "Donna Haraway, theorist of science: situated knowledges and the god-trick, stories in science, the cyborg, companion species, sympoiesis and making kin."
 summary: "Donna Haraway is an American theorist of science, trained as a biologist, who holds that whoever knows, knows from somewhere, and that the lines between human, animal and machine are not fixed."
 ---
 
@@ -18,35 +18,35 @@ summary: "Donna Haraway is an American theorist of science, trained as a biologi
 
 ## Knowledge
 
-**Situated knowledges.** For Haraway, whoever knows something knows it from somewhere, with a body and a history. To claim to see everything from nowhere is the *god-trick*. A person who says where they see from can be held to account, and objectivity, she argued, comes from joining such partial views ([1988](#haraway-1988); [Heidi Grasswick](#grasswick-2026)).
+**Situated knowledges.** Whoever knows something knows it from somewhere, Haraway holds, with a body and a history. To claim to see everything from nowhere is the *god-trick*. A person who says where they see from can be held to account for what they say. Objectivity, she argued, comes from joining such partial views, and not from rising above them ([1988](#haraway-1988); [Heidi Grasswick](#grasswick-2026)).
 
-**Against relativism too.** To call all views equal is also a way of being nowhere, she argued. Relativism and the god-trick, on this view, both let the knower escape responsibility ([Elizabeth Anderson](#anderson-2024)).
+**Relativism** is for her no way out. To call all views equal is also to be nowhere in particular. Like the god-trick, it frees the knower from having to answer for what they see ([Elizabeth Anderson](#anderson-2024)).
 
-**The view from below** is not innocent either, she argued: the oppressed do not see truly just by being oppressed, and seeing from below has to be learnt. Still, she prefers their view, since they are the least likely to deny that knowledge is open to criticism ([1988](#haraway-1988)).
+**The view from below.** Should one then trust those who are oppressed to see best? Their view is not innocent either, Haraway argued, and to see from below has to be learnt. Still she prefers it, since those who see from there are the least likely to deny that knowledge is open to criticism ([1988](#haraway-1988)).
 
-**Stories in science.** The study of apes and monkeys, she argued, also tells stories about sex, race and nature ([*Primate Visions*](#haraway-1989), 1989). The book also shows how feminist women in the field changed it: a method of Jeanne Altmann's made it possible to study what females did among themselves ([Carla Fehr and Letitia Meynell](#fehr-2024)). She does not dismiss the science, and praises what feminist scientists achieved by its own standards ([Anderson](#anderson-2024)).
+**Primatology and its stories.** The study of apes and monkeys, she argued, also tells stories about sex, race and nature ([*Primate Visions*](#haraway-1989), 1989). When women entered the field the stories changed. Jeanne Altmann, for example, worked out a method of observing that made visible what the females did among themselves ([Carla Fehr and Letitia Meynell](#fehr-2024)). Haraway does not dismiss the science for this. She praises what feminist scientists achieved in it by its own standards ([Anderson](#anderson-2024)).
 
 ---
 
 ## Living together
 
-**The cyborg** is a being that is part organism and part machine, and we are such beings already, she says ([1985](#haraway-1985)). For her the borders between human and animal, living being and machine, and the physical and non-physical no longer hold. So people can join by affinity rather than by a shared nature.
+**The cyborg** is a being that is part organism and part machine, and we are such beings already, Haraway says ([1985](#haraway-1985)). Three borders no longer hold for her: between human and animal, between living being and machine, and between what is physical and what is not, as in signals and programs. She wrote this for a journal that had asked what was to become of socialist feminism. A movement need not rest on something that all women are by nature, she answered. People can also join by *affinity*, because they choose to stand together.
 
-**Companion species** is her name for beings that have made each other what they are, as dogs and people have ([2003](#haraway-2003); [2008](#haraway-2008)). Her word *naturecultures* says that nature and culture cannot be taken apart.
+**Companion species** is her name for beings that have made each other what they are, as dogs and people have ([2003](#haraway-2003); [2008](#haraway-2008)). Neither was there first, complete, and then met the other. In such a history nature and culture cannot be taken apart, and so she writes them as one word, *naturecultures*.
 
-**Sympoiesis** means "making-with": living things do not make themselves, but one another ([*Staying with the Trouble*](#haraway-2016), 2016). She takes the word from Beth Dempster, and sets it beside [autopoiesis](/positioning/subjects/a/autopoiesis/), self-making. She also takes up [Stengers](/positioning/persons/s/stengers/)'s [cosmopolitics](/positioning/subjects/c/cosmopolitics/), the question of how different worlds can live together without one standard to rank them.
+**Sympoiesis** means "making-with". Living things do not make themselves, she holds, but one another ([*Staying with the Trouble*](#haraway-2016), 2016). She takes the word from Beth Dempster, and sets it beside [autopoiesis](/positioning/subjects/a/autopoiesis/), which means self-making.
 
-**The Chthulucene** is her name, set beside the "Anthropocene", for a time past, present and to come in which humans are only one of many powers of the earth ([2015](#haraway-2015)). She formed it from the name of a spider, with the Greek for "of the earth" in mind ([2016](#haraway-2016b)).
+**The Chthulucene** is her name for a time, past, present and to come, in which humans are only one of many powers of the earth ([2015](#haraway-2015)). The word has the Greek for "of the earth" in it. She sets it beside the *Anthropocene*, the age named after human beings. How are so many beings to live together, without one standard to rank them? Haraway here takes up the *cosmopolitics* of [Isabelle Stengers](/positioning/persons/s/stengers/), told under [cosmopolitics](/positioning/subjects/c/cosmopolitics/).
 
-**Make kin, not babies.** Kin should mean more than family by descent and should take in other species, she wrote, and there should be fewer people ([2015](#haraway-2015)).
+**Making kin.** "Make kin, not babies" is Haraway's slogan ([2015](#haraway-2015)). Kin should mean more than family by descent, and take in other species too. And there should in time be fewer people.
 
 ---
 
 ## Criticism
 
-**It amounts to a wish for fewer people.** Her late work wishes for fewer humans more than it wishes to end capitalism, and evades the harm done by population control, [Sophie Lewis](#lewis-2017) argued. Haraway grants that some hear racism in the slogan ([2016](#haraway-2016)).
+**The number of people.** Haraway's late work wishes for fewer humans more than for an end to capitalism, objected [Sophie Lewis](#lewis-2017) (2017), and passes over the harm that population control has done. Haraway grants that some hear racism in the slogan ([2016](#haraway-2016)).
 
-**Faults excused in advance.** [Matt Cartmill](#cartmill-1991) complained that *Primate Visions* excuses its own faults by presenting them as deliberate art.
+**The style of *Primate Visions*.** The book excuses its own faults in advance by presenting them as deliberate art, complained [Matt Cartmill](#cartmill-1991) (1991).
 
 ---
 
@@ -64,7 +64,6 @@ summary: "Donna Haraway is an American theorist of science, trained as a biologi
 - <span id="haraway-2008"></span>**Haraway, Donna J.** (2008). [*When Species Meet*](https://archive.org/details/whenspeciesmeet0000hara). Minneapolis: University of Minnesota Press.
 - <span id="haraway-2015"></span>**Haraway, Donna** (2015). [Anthropocene, Capitalocene, Plantationocene, Chthulucene: making kin](https://doi.org/10.1215/22011919-3615934). *Environmental Humanities* 6(1): 159–165.
 - <span id="haraway-2016"></span>**Haraway, Donna J.** (2016). [*Staying with the Trouble: Making Kin in the Chthulucene*](https://doi.org/10.1215/9780822373780). Durham: Duke University Press.
-- <span id="haraway-2016b"></span>**Haraway, Donna** (2016). [Tentacular thinking: Anthropocene, Capitalocene, Chthulucene](https://www.e-flux.com/journal/75/67125/tentacular-thinking-anthropocene-capitalocene-chthulucene/). *e-flux journal* 75.
 - <span id="lewis-2017"></span>**[Lewis, Sophie](https://en.wikipedia.org/wiki/Sophie_Lewis)** (2017). [Cthulhu plays no role for me](https://viewpointmag.com/2017/05/08/cthulhu-plays-no-role-for-me/). *Viewpoint Magazine*, 8 May 2017.
 
 ---

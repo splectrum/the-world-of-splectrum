@@ -1,9 +1,9 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-29
 title: "Jürgen Habermas (1929–2026)"
 description: "Jürgen Habermas, philosopher and social theorist: communicative action, the public sphere, discourse ethics, lifeworld and system, and democracy."
-summary: "Jürgen Habermas was a German philosopher and social theorist who found reason in how people talk with each other in order to be understood, and built on this an ethics and a theory of democracy."
+summary: "Jürgen Habermas was a German philosopher and social theorist for whom reason lies in how people talk with each other in order to be understood, and who built on this an ethics and a theory of democracy."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Habermas
@@ -18,11 +18,9 @@ summary: "Jürgen Habermas was a German philosopher and social theorist who foun
 
 ## Reason in conversation
 
-**Communicative action** is action in which people come to an agreement by giving reasons ([*The Theory of Communicative Action*](#habermas-1981), 1981). In *strategic* action each only pursues their own success.
+**Communicative action** is action in which people come to an agreement by giving reasons ([*The Theory of Communicative Action*](#habermas-1981), 1981). In *strategic* action each only pursues their own success. The capacity to give and to weigh reasons in this way he calls *communicative rationality*. Adorno and Max Horkheimer had criticised a reason that only looks for the best means to an end. Reason, Habermas answered, is more than that.
 
-**Communicative rationality** is the capacity to give and to weigh reasons in talking with others. Adorno and Max Horkheimer had criticised a reason that only looks for the best means to an end. Reason, Habermas answered, is more than that.
-
-**Validity claims.** Whoever says something in order to be understood claims three things, Habermas held: that it is true, that it is right to say it, and that it is sincerely meant. Each claim can be questioned, and then calls for reasons.
+**Validity claims.** Whoever says something in order to be understood claims three things, Habermas held: that it is true, that it is right to say it, and that it is sincerely meant. Each claim can be questioned, and then calls for reasons. The study of what speakers must take for granted in this way he first called *universal pragmatics*, and later *formal pragmatics*.
 
 **The ideal speech situation** is the standard by which a conversation can be judged (from 1971 on; [Max Cherem](#cherem-iep)). Nobody is shut out, all have the same chance to speak, all mean what they say, and nothing counts but the better reasons. No real conversation meets this standard. But whoever argues seriously already presupposes it, Habermas held.
 
@@ -40,21 +38,21 @@ summary: "Jürgen Habermas was a German philosopher and social theorist who foun
 
 **Deliberative democracy** is democracy in which laws come out of public debate. A law is legitimate for Habermas if all citizens could agree to it in a free and open debate, which must itself be ordered by law ([*Between Facts and Norms*](#habermas-1992), 1992). So it is not enough that a majority wants it.
 
-**Legitimation.** That citizens put up with an order does not make it legitimate, Habermas held against [Niklas Luhmann](/positioning/persons/l/luhmann/) ([1971](#habermas-1971)). It must be possible to justify it to them.
+**Constitutional patriotism.** What can hold the citizens of a state together, if not that they belong to one nation? Their attachment to the constitution and its principles, Habermas answered, for they themselves give it to each other and go on interpreting it. The term is Dolf Sternberger's, from 1979. Habermas took it up in the debates of 1986 about the German past, and later applied the thought to the European Union ([James Gordon Finlayson and Dafydd Huw Rees](#finlayson-2023)).
+
+**Religion in public debate.** Habermas had at first expected that in modern societies religion would give way to discussion. From 2001 on he thought differently. Believers may bring their religious reasons into public debate, he held, and other citizens may learn from them. Only in parliaments, courts and offices must such reasons be translated into a language that all can share ([Finlayson and Rees](#finlayson-2023)). Nor is it enough that citizens put up with an order, Habermas held against [Niklas Luhmann](/positioning/persons/l/luhmann/) ([1971](#habermas-1971)). It must be possible to justify it to them.
 
 ---
 
 ## Society and critique
 
-**Lifeworld and system.** The *lifeworld* is the background of shared meanings and habits from which people understand each other. Markets and administrations form the *system*, which runs on money and power and needs no such understanding. Habermas took the first idea from Husserl and [Alfred Schutz](/positioning/persons/s/schutz/), but found that Schutz had narrowed it to culture ([1981](#habermas-1981)).
-
-**The colonisation of the lifeworld.** The system does harm, Habermas argued, where it takes over what needs mutual understanding, such as education or health care ([James Gordon Finlayson and Dafydd Huw Rees](#finlayson-2023)).
+**Lifeworld and system.** The *lifeworld* is the background of shared meanings and habits from which people understand each other. Markets and administrations form the *system*, which runs on money and power and needs no such understanding. Habermas took the first idea from Husserl and [Alfred Schutz](/positioning/persons/s/schutz/), but found that Schutz had narrowed it to culture ([1981](#habermas-1981)). The system does harm, he argued, where it takes over what needs mutual understanding, such as education. This he called the *colonisation of the lifeworld* ([Finlayson and Rees](#finlayson-2023)).
 
 **Knowledge and interests.** Knowledge serves three interests, Habermas held in [*Knowledge and Human Interests*](#habermas-1968) (1968): to control nature, to understand each other, and to become free. His model for the third is [psychoanalysis](/positioning/subjects/p/psychoanalysis/). There people come to see what has been driving them without their knowledge, and are freed by this.
 
 **The critique of ideology** uncovers how power has distorted what people take for granted. Whoever only interprets a tradition from inside cannot see this, Habermas objected to [Hans-Georg Gadamer](/positioning/persons/g/gadamer/) ([1970](#habermas-1977)). Critique must bring the distortion to light, he held, as an analyst does with a patient. Gadamer answered that no critique stands outside all tradition ([Jeff Malpas](#malpas-2026)). More is told under [hermeneutics: the ontological turn and the disputes](/positioning/subjects/h/hermeneutics/the-ontological-turn/).
 
-**Modernity as an unfinished project.** The Enlightenment has to be corrected and not given up, Habermas argued in [*The Philosophical Discourse of Modernity*](#habermas-1985) (1985). He turned there against [Friedrich Nietzsche](/positioning/persons/n/nietzsche/), [Martin Heidegger](/positioning/persons/h/heidegger/), [Jacques Derrida](/positioning/persons/d/derrida/) and [Michel Foucault](/positioning/persons/f/foucault/). Whoever attacks reason as a whole, he held, has to use it in the attack, and so contradicts himself ([Gary Aylesworth](#aylesworth-2015)).
+**Modernity as an unfinished project.** The Enlightenment has to be corrected and not given up, Habermas argued in [*The Philosophical Discourse of Modernity*](#habermas-1985) (1985). He turned there against [Friedrich Nietzsche](/positioning/persons/n/nietzsche/), [Martin Heidegger](/positioning/persons/h/heidegger/), [Jacques Derrida](/positioning/persons/d/derrida/) and [Michel Foucault](/positioning/persons/f/foucault/). Whoever attacks reason as a whole, he held, has to use it in the attack, and so contradicts in speaking what he says (a *performative contradiction*, [Gary Aylesworth](#aylesworth-2015)).
 
 ---
 
@@ -62,9 +60,9 @@ summary: "Jürgen Habermas was a German philosopher and social theorist who foun
 
 **Consensus against difference.** There are many ways of speaking, each with rules of its own (*language games*). Whoever aims at agreement forces them under one, objected [Jean-François Lyotard](#lyotard-1979a) (1979).
 
-**No universal standards.** There is only the conversation of a community, and no standard above it, objected [Richard Rorty](/positioning/persons/r/rorty/) ([Edward Grippe](#grippe-iep)).
+**Standards above the conversation.** There is only the conversation of a community, and no standard above it, objected [Richard Rorty](/positioning/persons/r/rorty/) ([Edward Grippe](#grippe-iep)).
 
-**Others before language.** People are with each other before they speak, in the body and in perception, objects [Dan Zahavi](#zahavi-2001) (2001). So language, he argues, cannot be the foundation of all that is shared.
+**Being with others before language.** People are with each other before they speak, in the body and in perception, objects [Dan Zahavi](#zahavi-2001) (2001). So language, he argues, cannot be the foundation of all that is shared.
 
 ---
 
@@ -88,3 +86,7 @@ summary: "Jürgen Habermas was a German philosopher and social theorist who foun
 - <span id="malpas-2026"></span>**[Malpas, Jeff](https://en.wikipedia.org/wiki/Jeff_Malpas)** (2026). [Hans-Georg Gadamer](https://plato.stanford.edu/entries/gadamer/). *Stanford Encyclopedia of Philosophy* (first published 3 March 2003; substantive revision 17 November 2026).
 - <span id="overgaard-2009"></span>**Overgaard, Søren** and [Dan Zahavi](/positioning/persons/z/zahavi/) (2009). [Phenomenological sociology](https://doi.org/10.1007/978-1-137-01976-9_4). In Michael Hviid Jacobsen (ed.), *Encountering the Everyday: An Introduction to the Sociologies of the Unnoticed*, 93–115. Basingstoke: Palgrave Macmillan.
 - <span id="zahavi-2001"></span>**[Zahavi, Dan](/positioning/persons/z/zahavi/)** (2001). [Beyond empathy: phenomenological approaches to intersubjectivity](https://cfs.ku.dk/staff/zahavi-publications/Zahavi_JCS_8_5-7.pdf). *Journal of Consciousness Studies* 8(5–7): 151–167.
+
+---
+
+See also: [Political philosophy](/positioning/subjects/p/political-philosophy/)

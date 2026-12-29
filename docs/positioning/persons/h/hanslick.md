@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-29
 title: "Eduard Hanslick (1825–1904)"
 description: "Eduard Hanslick, Austrian music critic: formalism, tonally moving forms, the musically beautiful, absolute music, Brahms against Wagner."
 summary: "Eduard Hanslick was an Austrian music critic who held that the beauty of music lies in the tones and how they are joined, not in feelings."
@@ -16,39 +16,33 @@ summary: "Eduard Hanslick was an Austrian music critic who held that the beauty 
 
 ---
 
-## Music
+## The musically beautiful
 
-**[Formalism](/positioning/subjects/l/language/music-and-meaning/formalism-and-expression/)** about music is the view that its beauty and meaning lie in the music itself. It is commonly traced to his [*On the Musically Beautiful*](#hanslick-1854) (1854) ([Wilfing and Landerer](#wilfing-iep)).
+**[Formalism](/positioning/subjects/l/language/music-and-meaning/formalism-and-expression/)** about music is the view that its beauty and meaning lie in the music itself. It is commonly traced to Hanslick's [*On the Musically Beautiful*](#hanslick-1854) (1854), though others, such as Johann Friedrich Herbart, had held similar views before him ([Matteo Ravasio](#ravasio-2025)). The beauty of a piece, he held, lies in its tones and in how they are joined, and in nothing outside them.
 
-**The musically beautiful.** The beauty of music, Hanslick held, lies in the tones and how they are joined, and in nothing outside them ([1854](#hanslick-1854)).
+**Tonally moving forms** (*tönend bewegte Formen*) are what music contains, on his account: forms made of moving sound. He compares them with an arabesque, a pattern of winding lines, that comes alive before us and keeps changing. The forms are not empty, since a mind has shaped itself in them. Form and content are therefore one in music ([1854](#hanslick-1854)).
 
-**Tonally moving forms** (*tönend bewegte Formen*) are, he held, what music contains: forms made of moving sound, like an arabesque that comes alive and keeps changing. They are not empty, since mind shapes itself in them: for him form and content are one ([1854](#hanslick-1854)).
+**Music and feeling.** Most writers on music in his time held that it is there to arouse feelings or to represent them. Hanslick grants that music often moves us. But this is not its purpose, he argues, and how strongly a piece moves us does not measure its worth. To represent a definite feeling is beyond music altogether. Hope is hope only through the thought of something better to come, and sadness through the thought of a happiness that is lost. Music cannot state such thoughts ([1854](#hanslick-1854)).
 
-**Against the aesthetics of feeling.** Music often moves us, he granted, but to arouse feelings is not its purpose, and to represent them is not its content. So the feeling it stirs, he concluded, does not measure its worth ([1854](#hanslick-1854)).
+**The movement of a feeling** is what music can show: that it is fast or slow, strong or weak, swelling or fading. But the same movement can belong to love and to anger. Hanslick's example is an opera by Gluck, in which Orpheus laments that he has lost Eurydice. The tune would suit just as well the words that he has found her. A writer of Gluck's own time, Boyé, had already remarked on this ([1854](#hanslick-1854); [Ravasio](#ravasio-2025)).
 
-**Feelings need thoughts.** Hope, Hanslick argued, is hope only through the idea of something better to come, sadness through the idea of a lost happiness. So music, which cannot state such ideas, cannot represent a definite feeling ([1854](#hanslick-1854); [Matteo Ravasio](#ravasio-2025)).
-
-**What music can show** is, for him, only the movement of a feeling: fast or slow, strong or weak, swelling or fading. The same movement can belong to love and to anger ([1854](#hanslick-1854)).
-
-**The same tune, opposite words.** In Gluck's opera Orpheus laments that he has lost Eurydice. The tune would suit as well the words that he has found her, a contemporary of Gluck had remarked, and Hanslick took this over in the second edition of his book, 1858, to show that a tune fixes no definite feeling ([digital edition](#hanslick-1854); [Ravasio](#ravasio-2025)).
-
-**Absolute music** is instrumental music, without words or story; the term is first known from Wagner, in 1846 ([Ravasio](#ravasio-2025)). Only this, Hanslick held, is pure music: what it cannot do, music as such cannot do ([1854](#hanslick-1854)).
-
-**Two ways of listening.** One can follow how the music unfolds, or only bathe in its effect, which he called *pathological*, meaning passive ([Wilfing and Landerer](#wilfing-iep)).
+**Two ways of listening.** One can follow with the mind how the music unfolds, and this is for Hanslick the way to hear its beauty. Or one can only bathe in its effect. The second he called *pathological*, by which he meant that the listener is passive ([Wilfing and Landerer](#wilfing-iep)).
 
 ---
 
-## Brahms and Wagner
+## Music alone and with words
 
-As a critic, in what is called the *War of the Romantics*, he sided with Brahms against Wagner's music drama and Liszt's *programme music*, which follows a story or a poem, though he praised parts of Wagner's operas ([Wilfing and Landerer](#wilfing-iep)). Wagner attacked him by name in 1869, in antisemitic terms ([*Das Judenthum in der Musik*](#wagner-1869)).
+**Absolute music** is music for instruments, without words or a story. Only this is for Hanslick pure music. Whatever it cannot do, he argued, music as such cannot do, and where a song seems to say more, it is the words that say it ([1854](#hanslick-1854)).
+
+**Brahms and Wagner.** In the *War of the Romantics*, as the quarrel is now called, Hanslick the critic stood on the side of Brahms. On the other side were Wagner's *music drama*, in which the music serves the action, and Liszt's *programme music*, which follows a story or a poem. Yet he praised parts of Wagner's operas ([Wilfing and Landerer](#wilfing-iep)). Wagner attacked him in antisemitic terms in [1869](#wagner-1869).
 
 ---
 
 ## Criticism
 
-**Gluck's tune is too handy an example.** Music that is clearly anguished would not suit happy words in that way, [Ravasio](#ravasio-2025) objects.
+**The example from Gluck.** The tune of Orpheus is a handy choice, objects [Ravasio](#ravasio-2025). Music that is clearly anguished would not suit happy words in this way.
 
-**Music can be sad.** [Peter Kivy](#kivy-1980), who renewed formalism, argued that music can be sad without anyone's feeling sad, since it moves as a sad person does; Hanslick, in his view, had stopped short of that ([Wilfing and Landerer](#wilfing-iep)).
+**Sadness in the music.** Music can be sad without anybody feeling sad, argued [Peter Kivy](#kivy-1980) (1980), who renewed formalism. We hear it as sad because it moves in the way a sad person does. Hanslick had stopped short of this, in his view ([Wilfing and Landerer](#wilfing-iep)).
 
 ---
 

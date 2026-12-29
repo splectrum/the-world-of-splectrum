@@ -22,35 +22,31 @@ summary: "Robert Hazen is an American mineralogist who tells how the minerals of
 
 **Life and minerals.** Many minerals exist only because there is life. When living things set oxygen free, more than 2,500 new kinds became possible ([2010b](#hazen-2010b)). Hazen and Shaunna Morrison later counted for each kind in what ways it can arise ([2022](#hazen-2022)). By their count life has a part in almost half, but only about a third arise through life alone. Water has a part in four of five.
 
-**In what sense evolution.** By *evolution* Hazen and his colleagues mean change over time, with growing variety. They do not mean evolution as Darwin described it, since minerals neither mutate nor compete ([2008](#hazen-2008)). How far the word fits is told under [mineral evolution: the word](/positioning/subjects/e/evolution/mineral-evolution/).
-
-**Complex systems compared.** With [Niles Eldredge](/positioning/persons/e/eldredge/) he compared chemical elements, minerals, languages, tools and living things ([2010a](#hazen-2010)). In all of them, they find, the number of kinds grows.
+**In what sense evolution.** By *evolution* Hazen and his colleagues mean change over time, with growing variety. They do not mean evolution as Darwin described it, since minerals neither mutate nor compete ([2008](#hazen-2008)). With [Niles Eldredge](/positioning/persons/e/eldredge/) he also compared chemical elements, minerals, languages, tools and living things ([2010a](#hazen-2010)). In all of them, they find, the number of kinds grows. How far the word fits is told under [mineral evolution: the word](/positioning/subjects/e/evolution/mineral-evolution/).
 
 **Mineral ecology** studies how minerals are spread over the Earth ([Grethe Hystad, Robert Downs and Hazen](#hystad-2015), 2015). A few are found almost everywhere, while a third of all are known from only one or two places. From this one can estimate how many are still undiscovered, as linguists do with the rare words in a text.
 
-**Sorting minerals by their origin.** The official list sorts minerals by what they consist of and how their atoms are arranged. Hazen wants a second way of sorting beside it, by how a mineral came about, which he calls the *evolutionary system of mineralogy* ([2019](#hazen-2019b)). A diamond from an old star and a diamond from deep in the Earth are then two kinds.
+**Sorting minerals by their origin.** The official list sorts minerals by what they consist of and how their atoms are arranged. Hazen wants a second way of sorting beside it, by how a mineral came about, which he calls the *evolutionary system of mineralogy* ([2019](#hazen-2019b)). A diamond from an old star and a diamond from deep in the Earth are then two kinds. The authors of the official list objected that Hazen's comparison of the two ways of sorting was in part unfair ([Hatert and others](#hatert-2021), 2021). The exchange is told under [mineral evolution](/positioning/subjects/m/mineral-evolution/).
 
 ---
 
 ## Information and life
 
-**Functional information** measures how rare the arrangements are that do a certain job ([2007](#hazen-2007), with Jack Szostak and others). A thing can be put together in very many ways, and only a few of them may work. The fewer they are, the more functional information there is in those that do.
+**Functional information** measures how rare the arrangements are that do a certain job ([2007](#hazen-2007), with Jack Szostak, who had introduced it in 2003, and others). A thing can be put together in very many ways, and only a few of them may work. The fewer they are, the more functional information there is in those that do.
 
-**The law of increasing functional information** says that this quantity grows in every system in which many different arrangements come about, and some of them are kept because they work or simply because they last ([Michael Wong, Hazen and others](#wong-2023), 2023). For its authors it holds of stars and minerals as well as of life, and Darwin's natural selection is one case of it. For minerals, Hazen and Wong added in [2024b](#hazen-2024b), the growth comes near a limit, while in life it seems to be open ([2023](#wong-2023)).
+**The law of increasing functional information** says that this quantity grows in every system in which many different arrangements come about, and some of them are kept because they work or simply because they last ([Michael Wong, Hazen and others](#wong-2023), 2023). For its authors it holds of stars and minerals as well as of life, and Darwin's natural selection is one case of it. For minerals, Hazen and Wong added in [2024b](#hazen-2024b), the growth comes near a limit. In life it seems to be open ([2023](#wong-2023)). More is told under [mineral evolution: the word](/positioning/subjects/e/evolution/mineral-evolution/).
 
 **Complex minerals without life.** In [assembly theory](/positioning/subjects/a/assembly-theory/) a high *assembly index*, a count of the steps needed to build a molecule, is a sign of life if the molecule is found in many copies. Hazen and others calculated high values for groups of atoms in some rare minerals, and concluded that a high value alone is no sure sign of life ([2024a](#hazen-2024)). [Leroy Cronin](/positioning/persons/c/cronin/), [Sara Walker](/positioning/persons/w/walker/) and others replied that the limit above which they take the index as a sign of life holds only for organic molecules on which it has been measured. The debate is told under [a sign of life?](/positioning/subjects/a/assembly-theory/a-sign-of-life/)
 
 **Minerals and the origin of life.** The molecules of life mostly occur in only one of two mirror-image forms, like a left and a right hand. Some faces of calcite crystals attract the left-handed form of an amino acid more, and others the right-handed one, Hazen and his colleagues found ([2001](#hazen-2001)). Minerals, they suggest, may therefore have helped to give life its one-handed molecules.
 
-**No sharp line.** Life arose, for Hazen, in a series of steps. To name the point at which such a growing system becomes alive is "intrinsically arbitrary", and he would rather give each step a name of its own ([*Genesis*](#hazen-2005), 2005). Whether there is such a line is told under [definitions of life](/positioning/subjects/l/life/definitions/#one-or-many-sharp-or-gradual).
+**The line between lifeless and living.** Life arose, for Hazen, in a series of steps. To name the point at which such a growing system becomes alive is "intrinsically arbitrary", and he would rather give each step a name of its own ([*Genesis*](#hazen-2005), 2005). Whether there is such a line is told under [definitions of life](/positioning/subjects/l/life/definitions/#one-or-many-sharp-or-gradual).
 
 ---
 
 ## Criticism
 
-**Nobody has shown that evolution has a direction**, objected [Meredith Root-Bernstein](#root-bernstein-2024) (2024) to the law of 2023: bacteria are among the most successful living things of all, and they have stayed simple. To speak of *selection for* something suggests, she added, that somebody has an aim. [Wong, Hazen and the others](#wong-2024) answered that complex things can arise while simple ones remain, and that information is no more an agent than mass is.
-
-**Hazen describes the official list wrongly** in part, objected [Frédéric Hatert and others](#hatert-2021) (2021), although for them the new way of sorting can stand beside it.
+**A direction in evolution.** Nobody has shown that evolution has a direction, objected [Meredith Root-Bernstein](#root-bernstein-2024) (2024) to the law of 2023. Bacteria are among the most successful living things of all, and they have stayed simple. To speak of *selection for* something suggests, she added, that somebody has an aim. [Wong, Hazen and the others](#wong-2024) answered that complex things can arise while simple ones remain, and that information is no more an agent than mass is.
 
 ---
 

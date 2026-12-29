@@ -193,7 +193,7 @@ Individual thinkers referenced across the positioning section, each with a short
 {: .roster}
 
 - [Habermas, Jürgen (1929–2026)](/positioning/persons/h/habermas/) · philosopher, social theorist<span class="kw">{% include person-summary.html of="h/habermas" %}</span>
-- [Haldane, J. B. S. (1892–1964)](/positioning/persons/h/haldane/) · geneticist, polymath<span class="kw">{% include person-summary.html of="h/haldane" %}</span>
+- [Haldane, J. B. S. (1892–1964)](/positioning/persons/h/haldane/) · geneticist<span class="kw">{% include person-summary.html of="h/haldane" %}</span>
 - [Hamilton, W. D. (1936–2000)](/positioning/persons/h/hamilton/) · evolutionary biologist<span class="kw">{% include person-summary.html of="h/hamilton" %}</span>
 - [Hanslick, Eduard (1825–1904)](/positioning/persons/h/hanslick/) · music critic, aesthetician<span class="kw">{% include person-summary.html of="h/hanslick" %}</span>
 - [Haraway, Donna (1944–)](/positioning/persons/h/haraway/) · theorist of science and technology<span class="kw">{% include person-summary.html of="h/haraway" %}</span>
@@ -206,7 +206,7 @@ Individual thinkers referenced across the positioning section, each with a short
 - [Hegel, Georg Wilhelm Friedrich (1770–1831)](/positioning/persons/h/hegel/) · philosopher<span class="kw">{% include person-summary.html of="h/hegel" %}</span>
 - [Heidegger, Martin (1889–1976)](/positioning/persons/h/heidegger/) · philosopher<span class="kw">{% include person-summary.html of="h/heidegger" %}</span>
 - [Heisenberg, Werner (1901–1976)](/positioning/persons/h/heisenberg/) · physicist<span class="kw">{% include person-summary.html of="h/heisenberg" %}</span>
-- [Henrich, Joseph](/positioning/persons/h/henrich/) · anthropologist<span class="kw">{% include person-summary.html of="h/henrich" %}</span>
+- [Henrich, Joseph (1968–)](/positioning/persons/h/henrich/) · anthropologist<span class="kw">{% include person-summary.html of="h/henrich" %}</span>
 - [Henry, Michel (1922–2002)](/positioning/persons/h/henry/) · philosopher<span class="kw">{% include person-summary.html of="h/henry" %}</span>
 - [Heraclitus (c. 535–c. 475 BCE)](/positioning/persons/h/heraclitus/) · philosopher<span class="kw">{% include person-summary.html of="h/heraclitus" %}</span>
 - [Hilbert, David (1862–1943)](/positioning/persons/h/hilbert/) · mathematician<span class="kw">{% include person-summary.html of="h/hilbert" %}</span>

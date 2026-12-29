@@ -2,8 +2,8 @@
 layout: default
 lastmod: 2026-12-24
 title: "Stephen Hawking (1942–2018)"
-description: "Stephen Hawking: singularities, Hawking radiation, the information paradox, the no-boundary proposal, the three arrows of time, and \"philosophy is dead\"."
-summary: "Stephen Hawking was an English physicist who studied black holes and the beginning of the universe."
+description: "Stephen Hawking, physicist: singularities, Hawking radiation, the information paradox, the no-boundary proposal, arrows of time, and \"philosophy is dead\"."
+summary: "Stephen Hawking was an English physicist who calculated that black holes radiate, and who asked whether and how the universe began."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Hawking
@@ -22,7 +22,7 @@ summary: "Stephen Hawking was an English physicist who studied black holes and t
 
 **The no-boundary proposal** says that the universe is finite and yet has no edge at which it began ([1983](#hartle-1983), with James Hartle). Near the beginning time is treated as if it were a fourth direction of space (*imaginary time*). The universe is then closed in itself, like the surface of the Earth, which is finite and has no edge either. In this way, Hawking hoped, the laws of physics alone would settle how the universe began. In ordinary time it still has a beginning.
 
-**Galaxies from tiny fluctuations.** In the very early universe, which many think grew extremely fast (*inflation*), small quantum fluctuations could grow into the differences from which galaxies later formed. Hawking was among those who calculated this in 1982 ([Bernard Carr and others](#carr-2019)).
+**The seeds of galaxies.** In the very early universe, which many think grew extremely fast (*inflation*), small quantum fluctuations could grow into the differences from which galaxies later formed. Hawking was among those who calculated this in 1982 ([Bernard Carr and others](#carr-2019)).
 
 ---
 
@@ -30,11 +30,11 @@ summary: "Stephen Hawking was an English physicist who studied black holes and t
 
 **The area theorem** says that the surface of a black hole's horizon, the border from behind which nothing returns, can never shrink ([1971](#hawking-1971)). It holds as long as quantum effects are left out. With [James Bardeen and Brandon Carter](#bardeen-1973) (1973) he set out *four laws of black hole mechanics*, which match the laws of thermodynamics one by one.
 
-**Hawking radiation.** Black holes radiate like any hot body, Hawking calculated in [1974](#hawking-1974), and the smaller they are, the hotter. [Jacob Bekenstein](#bekenstein-1973) had proposed that the surface of the horizon measures the *entropy* of the black hole, its disorder. Hawking had doubted this, since a thing with entropy has a temperature and would have to radiate. His own calculation then showed that it does. The entropy of a black hole is called the *Bekenstein–Hawking entropy*. By radiating a black hole loses mass and in the end presumably vanishes. The radiation has not been observed. More is told under [black holes](/positioning/subjects/t/thermodynamics/black-holes/).
+**Hawking radiation.** Black holes radiate like any hot body, Hawking calculated in [1974](#hawking-1974), and the smaller they are, the hotter. [Jacob Bekenstein](#bekenstein-1973) had proposed that the surface of the horizon measures the *entropy* of the black hole, its disorder. In Moscow in 1973 Yakov Zel'dovich and Alexei Starobinsky told Hawking that a black hole that rotates should give off particles. Hawking had doubted Bekenstein's proposal, since a thing with entropy has a temperature and would have to radiate. His own calculation then showed that it does. What followed from this is told under [black holes](/positioning/subjects/t/thermodynamics/black-holes/).
 
-**The information paradox** is the question what becomes of the information about all that fell into a black hole. By Hawking's calculation the radiation tells nothing about it. When the hole has gone, the information seems to be gone too, and quantum mechanics does not allow this. Quantum mechanics must therefore be changed, Hawking concluded in [1976](#hawking-1976). In 2004 he gave this up ([2005](#hawking-2005)), and he paid a bet that he had made with the physicist John Preskill. Whether the information gets out, and how, is still disputed.
+**The information paradox.** A black hole that radiates shrinks, and by Hawking's calculation nothing in the radiation tells what fell in. Quantum mechanics does not allow such a loss of information. It must therefore be changed, Hawking concluded in [1976](#hawking-1976). In 2004 he gave this up and held that the information gets out after all ([2005](#hawking-2005)). The paradox and the answers to it are told there too.
 
-**Primordial black holes** are black holes, some of them much smaller than stars, that could have formed in the early universe. Hawking was among the first to propose them, in 1971 ([Carr and others](#carr-2019)).
+**Primordial black holes.** Today black holes form when large stars collapse. In the early universe, Hawking proposed in 1971, much smaller ones could have formed as well ([Carr and others](#carr-2019)). It is only for such small ones that the radiation would be strong.
 
 ---
 
@@ -42,15 +42,15 @@ summary: "Stephen Hawking was an English physicist who studied black holes and t
 
 **The three arrows of time.** Disorder grows (the *thermodynamic* arrow), we remember the past and not the future (the *psychological* arrow), and the universe expands (the *cosmological* arrow). Hawking asked why all three point the same way ([1988](#hawking-1988); [1993](#hawking-1993)). The second follows from the first, he held, since whatever stores a memory adds to the disorder. The first and the third agree for us, he argued, because only a universe that is expanding is fit for intelligent life.
 
-**The arrow does not turn round.** At first Hawking held that disorder would decrease, and the arrow of time turn round, if the universe ever contracted. Don Page and Raymond Laflamme convinced him that it would not, and he later called his first view his greatest mistake in physics ([1996](#hawking-1996)).
+**The arrow in a shrinking universe.** At first Hawking held that disorder would decrease, and the arrow of time turn round, if the universe ever contracted. Don Page and Raymond Laflamme convinced him that it would not, and he later called his first view his greatest mistake in physics ([1996](#hawking-1996)).
 
-**The chronology protection conjecture** says that the laws of physics prevent journeys into the past. Hawking put it forward in [1992](#hawking-1992). He did not claim to have proved it.
+**The chronology protection conjecture** says that the laws of physics prevent journeys into the past. General relativity by itself seems to leave room for them. Wherever a path back in time is about to open, Hawking argued, quantum effects grow so strong that they may close it ([1992](#hawking-1992)). He did not claim to have proved it.
 
 ---
 
 ## Philosophy
 
-**"Philosophy is dead"**, since it "has not kept up with modern developments in science, particularly physics", Hawking wrote with Leonard Mlodinow in [*The Grand Design*](#hawking-2010) (2010). In [1988](#hawking-1988) he had only regretted that the philosophers had "not been able to keep up with the advance of scientific theories". The replies are told under [philosophy and the sciences](/positioning/subjects/m/metaphilosophy/philosophy-and-the-sciences/).
+**"Philosophy is dead"**, since it "has not kept up with modern developments in science, particularly physics", Hawking wrote with Leonard Mlodinow in [*The Grand Design*](#hawking-2010) (2010). In [1988](#hawking-1988) he had only regretted that the philosophers had "not been able to keep up with the advance of scientific theories". [Carlo Rovelli](/positioning/persons/r/rovelli/) answered that to deny philosophy is to do philosophy ([2018](#rovelli-2018)). Other replies are told under [philosophy and the sciences](/positioning/subjects/m/metaphilosophy/philosophy-and-the-sciences/).
 
 **Model-dependent realism** is the view, in the same book, that we only ever have models of the world. If two models fit what we observe equally well, neither can be called the true one. "There is no picture- or theory-independent concept of reality" (quoted by [John Moffat](#moffat-2011)).
 
@@ -58,9 +58,7 @@ summary: "Stephen Hawking was an English physicist who studied black holes and t
 
 ## Criticism
 
-**The beginning remains unexplained.** The no-boundary proposal does not say why the universe was so smooth when it began, while its end, in black holes, is not, objected Penrose ([1996](#hawking-1996); [John Leslie](#leslie-1996)). For Hawking the smoothness follows from his proposal, and need not be laid down as a rule of its own, as Penrose does.
-
-**To deny philosophy is to do philosophy**, objected [Carlo Rovelli](/positioning/persons/r/rovelli/) ([2018](#rovelli-2018)).
+**The smooth beginning.** The no-boundary proposal does not say why the universe was so smooth when it began, while its end, in black holes, is not, objected Penrose ([1996](#hawking-1996); [John Leslie](#leslie-1996)). For Hawking the smoothness follows from his proposal, and need not be laid down as a rule of its own, as Penrose does.
 
 ---
 

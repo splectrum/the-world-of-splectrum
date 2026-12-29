@@ -58,7 +58,7 @@ For Kant one is free in giving oneself the law. Fichte adds that nobody becomes 
 
 **The absolute.** If all is one in the absolute, how do the many things come out of it? In the *Phenomenology* Hegel mocks an absolute that is the night in which all cows are black, usually taken as aimed at Schelling; Bowie holds that it does not fit him, since Schelling wanted to turn this night into day.
 
-**How to read Hegel.** For [Robert Pippin](https://en.wikipedia.org/wiki/Robert_B._Pippin) Hegel carries on Kant's question of what makes it possible for something to be an object for us (the *non-metaphysical* reading); Robert Stern and others hold that he is saying what there is (the *revised metaphysical* reading; [Paul Redding](#redding-2025)). Either way, German idealism is not George Berkeley's view that there are only minds and what they perceive: mind here is activity, and being and thinking are not to be separated ([Guyer and Horstmann](#guyer-horstmann-2026)).
+**How to read Hegel.** For [Robert Pippin](https://en.wikipedia.org/wiki/Robert_B._Pippin) Hegel completes Kant's critique of the older metaphysics (the *non-metaphysical* reading); Robert Stern and others hold that he is saying what there is (the *revised metaphysical* reading; [Paul Redding](#redding-2025)). Either way, German idealism is not George Berkeley's view that there are only minds and what they perceive: mind here is activity, and being and thinking are not to be separated ([Guyer and Horstmann](#guyer-horstmann-2026)).
 
 ---
 

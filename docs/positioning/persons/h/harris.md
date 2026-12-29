@@ -20,9 +20,7 @@ summary: "Zellig Harris was an American linguist who described a language by the
 
 **The distributional method.** Harris sorted the elements of a language, from sounds to words, by the surroundings in which they occur. Those that occur in the same surroundings belong together ([*Methods in Structural Linguistics*](#harris-1951), 1951). A description of this kind, he held, is complete without history or meaning ([1954](#harris-1954); [Mikael Brunila and Jack LaViolette](#brunila-2022)). In this he worked in the line of Leonard Bloomfield, told under [linguistics](/positioning/subjects/l/language/linguistics/), and through him, [Magnus Sahlgren](#sahlgren-2008) holds, of [Saussure](/positioning/persons/s/saussure/).
 
-**Meaning and surroundings.** The more two words differ in meaning, he held, the more their surroundings will tend to differ ([1954](#harris-1954)). *Oculist* and *eye-doctor* occur in nearly the same surroundings, *oculist* and *lawyer* only in part.
-
-**The distributional hypothesis** says that words in similar contexts tend to have similar meanings. It is usually traced to Harris, and linguists such as Joos and Firth put forward forms of it too ([Daniel Jurafsky and James Martin](#jurafsky-2026)). Today's *word embeddings*, lists of numbers learnt from the contexts of each word, are built on it. What kind of meaning this gives is told under [structuralism](/positioning/subjects/s/structuralism/).
+**The distributional hypothesis** says that words in similar contexts tend to have similar meanings. The more two words differ in meaning, Harris held, the more their surroundings will tend to differ ([1954](#harris-1954)). *Oculist* and *eye-doctor* occur in nearly the same surroundings, *oculist* and *lawyer* only in part. The hypothesis is usually traced to him, and linguists such as Joos and Firth put forward forms of it too ([Daniel Jurafsky and James Martin](#jurafsky-2026)). Today's *word embeddings*, lists of numbers learnt from the contexts of each word, are built on it. What kind of meaning this gives is told under [structuralism](/positioning/subjects/s/structuralism/).
 
 **Metalanguage.** A *metalanguage* is a language used to describe a language. Every other science, Harris argued, can describe its object in ordinary language; linguistics cannot step outside language, and so a language has to contain its own metalanguage ([*A Theory of Language and Information*](#harris-1991), 1991).
 
@@ -30,25 +28,25 @@ summary: "Zellig Harris was an American linguist who described a language by the
 
 ## Beyond the word
 
-**Transformations** are for Harris relations between sets of sentences that differ in form while the same words fit both, such as *the dog chased the cat* and *the cat was chased by the dog* ([1957](#harris-1957)). Chomsky turned them into rules that derive one structure from another.
-
 **Discourse analysis** applies the method to texts longer than a sentence, to get at what they say ([1952](#harris-1952)). It was here that he came to transformations ([Bruce Nevin](#nevin-1992)).
+
+**Transformations** are for Harris relations between sets of sentences that differ in form while the same words fit both, such as *the dog chased the cat* and *the cat was chased by the dog* ([1957](#harris-1957)). Chomsky turned them into rules that derive one structure from another.
 
 **Operators and arguments.** Some words require others, as a verb needs its nouns. A sentence is built up by such dependence ([*Mathematical Structures of Language*](#harris-1968), 1968). His later grammar built on this is known as *operator grammar* ([Nevin](#nevin-1992)). [Lambek](/positioning/persons/l/lambek/) saw his own *pregroup grammar* as already implicit in Harris's work ([2008](#lambek-2008)).
 
-**Sublanguages.** A science has a part of the language to itself, with a grammar of its own. With co-authors he analysed that of immunology ([1989](#harris-1989)).
+**Information.** Not every combination of words is equally likely. Each limit on what can be combined, Harris held, adds something to what is said, and so it is in these departures from equal likelihood that a language carries its information ([1991](#harris-1991)).
 
-**Information.** Not every combination of words is equally likely, and in these departures from equal likelihood, he held, meaning is carried ([1991](#harris-1991)).
+**Sublanguages.** A science uses only a part of the language, and this part has a grammar of its own. There the limits are narrower than in ordinary speech, and what the science says can be read off from them. With co-authors Harris worked this out for immunology ([1989](#harris-1989)).
 
 ---
 
 ## Criticism
 
-**The hypothesis does not say which surroundings count.** As a claim about method the distributional hypothesis is strong, but its basis in meaning is weak, [Magnus Sahlgren](#sahlgren-2008) judged (2008): it does not say what kind of surroundings count, nor what kind of difference in meaning they show.
+**The basis in meaning.** As a claim about method the distributional hypothesis is strong, but its basis in meaning is weak, [Magnus Sahlgren](#sahlgren-2008) judged (2008): it does not say what kind of surroundings count, nor what kind of difference in meaning they show.
 
-**Speakers vary.** Harris supposed that the speech of one person or community is usually uniform. [William Labov](#labov-1966) found so much variation within single speakers in New York that this could not be assumed (1966, as quoted by [Brunila and LaViolette](#brunila-2022)).
+**Variation.** Harris supposed that the speech of one person or community is usually uniform. [William Labov](#labov-1966) found so much variation within single speakers in New York that this could not be assumed (1966, as quoted by [Brunila and LaViolette](#brunila-2022)).
 
-**The mind is left out.** Harris took utterances as his data and showed little interest in psychology. [Chomsky](/positioning/persons/c/chomsky/) reacted strongly against this ([Barbara Scholz and others](#scholz-2026)), holding that the main subject of linguistics is a capacity of the human mind.
+**The mind of the speaker.** Harris took utterances as his data and showed little interest in psychology. [Chomsky](/positioning/persons/c/chomsky/) reacted strongly against this ([Barbara Scholz and others](#scholz-2026)), holding that the main subject of linguistics is a capacity of the human mind.
 
 ---
 

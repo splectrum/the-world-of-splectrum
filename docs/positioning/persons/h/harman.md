@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-29
 title: "Gilbert Harman (1938–2021)"
 description: "Gilbert Harman, American philosopher: moral relativism, moral facts that explain nothing, and inference to the best explanation."
 summary: "Gilbert Harman was an American philosopher who held that what someone ought to do depends on an agreement they have joined, and who studied how people actually reason."
@@ -18,37 +18,35 @@ summary: "Gilbert Harman was an American philosopher who held that what someone 
 
 ## Morality
 
-**Moral relativism.** To say that someone *ought* to do something, he argued, is to say that they have reasons that move them. They are likely to have such reasons only if they have joined, without saying so, in an agreement with others. So the judgement holds only within that agreement, which the speaker shares ([1975](#harman-1975); [Chris Gowans](#gowans-2026)).
+**Moral relativism.** To say that someone *ought* to do something, Harman argued, implies that they have reasons that move them. They are likely to have such reasons only if they have joined, without saying so, in an agreement with others. So the judgement holds only within that agreement, which the speaker shares ([1975](#harman-1975); [Chris Gowans](#gowans-2026)). Later he put it more widely. "It is wrong" is to be understood as wrong in relation to a certain moral framework ([1996](#harman-1996), in a debate with Judith Jarvis Thomson).
 
-**Inner judgements** say that a person ought, or ought not, to do something, and so take the person to have reasons for it. His relativism of 1975 covers only these. A hired killer whom no moral reason moves may still be called a criminal; to say that the killer *ought* not to kill would, on his account, misuse the words ([Loren Lomasky](#lomasky-1979)).
+**Inner judgements** are those that say of a person that they ought, or ought not, to do something. The relativism of 1975 covers only these. A hired killer whom no moral reason moves may still be called a criminal. But to say that the killer *ought* not to kill would, on Harman's account, misuse the word ([Loren Lomasky](#lomasky-1979)).
 
-**Morality as a bargain.** The agreement, he held, is struck between strong and weak. All gain from a rule against harm, but the strong gain little from a rule to help. This explains, he argued, why not harming counts for more with us than helping ([1975](#harman-1975); [Lomasky](#lomasky-1979)).
+**Morality as a bargain.** The agreement is struck between strong and weak, Harman held. All of them gain from a rule against harm, but the strong gain little from a rule to help. This explains, he argued, why not harming counts for more with us than helping ([1975](#harman-1975); [Lomasky](#lomasky-1979)).
 
-**Frameworks.** Later he put it more widely: "it is wrong" is to be understood as wrong in relation to a certain moral framework ([1996](#harman-1996), in a debate with Judith Jarvis Thomson).
-
-**Moral facts explain nothing.** Moral facts, Harman argued, are not needed to explain what we observe. When a physicist sees a track in a cloud chamber and believes that a proton is there, the best explanation of the belief includes the proton. The belief that it is wrong to set a cat on fire is, he held, explained by one's upbringing and psychology, with no need for the wrongness ([*The Nature of Morality*](#harman-1977), 1977; [Michael Ridge](#ridge-2025)).
+**Moral explanations.** Moral facts are not needed to explain what we observe, Harman argued ([*The Nature of Morality*](#harman-1977), 1977). When a physicist sees a track in a cloud chamber and believes that a proton is there, the best explanation of the belief includes the proton. Someone who sees youths set a cat on fire believes that it is wrong. This belief can be explained by how the person was brought up and how they think, whether or not there is such a thing as wrongness ([Michael Ridge](#ridge-2025)).
 
 ---
 
 ## Reasoning and mind
 
-**Inference to the best explanation.** From the fact that a hypothesis would explain the evidence better than any other, we infer that it is true. The name is his, though [Peirce](/positioning/persons/p/peirce/)'s *abduction* is older. Inference from many cases to all is, he argued, a special case of it ([1965](#harman-1965); [Kenneth Aizawa](#aizawa-2025)).
+**Inference to the best explanation.** From the fact that a hypothesis would explain the evidence better than any other, we infer that it is true. The name is Harman's, though the *abduction* of [Peirce](/positioning/persons/p/peirce/) is older. Inference from many cases to all is, he argued, a special case of it ([1965](#harman-1965); [Kenneth Aizawa](#aizawa-2025)).
 
-**Logic is not a theory of reasoning.** Logic, he argued, says what follows from what, not what to believe. When a conclusion cannot be accepted, one may give up a premise instead ([1986](#harman-1986); [Florian Steinberger](#steinberger-2022)).
+**Logic and reasoning** are for Harman two different things. Logic says what follows from what, and not what to believe. Suppose that my beliefs lead to a conclusion that I cannot accept. Logic does not tell me to accept it, since I may as well give up one of the beliefs that led to it ([1986](#harman-1986); [Florian Steinberger](#steinberger-2022)).
 
-**Transparency of experience.** Attending to our own experience, he argued, we find only features of the things experienced: look at a tree and try to attend to your experience of it ([1990](#harman-1990); [William Lycan](#lycan-2023)).
+**The transparency of experience.** Look at a tree, Harman suggests, and try to attend to your experience of it. You will find only features of the tree. We are not aware of any properties of the experience itself, he concluded, but only of what it presents to us. For him this removes an objection to *functionalism*, the view that a state of mind is what it is by what it does ([1990](#harman-1990); [William Lycan](#lycan-2023)).
 
-**Situationism.** Experiments suggest that small things in a situation decide how people behave. So, he concluded, people may not have traits such as compassion in the wide sense, and there may be "no such thing as character" ([1999](#harman-1999); [Christian Miller](#miller-2023)). John Doris argued likewise ([2002](#doris-2002)).
+**Situationism** is the view that how people behave depends more on the situation than on their character. In experiments in social psychology small things in the situation decided whether people helped. Most people may therefore not have a trait such as compassion in the wide sense, Harman concluded, and there may be "no such thing as character" ([1999](#harman-1999); [Christian Miller](#miller-2023)). John Doris argued in a similar way ([2002](#doris-2002)).
 
 ---
 
 ## Criticism
 
-**Moral facts do explain.** Had Hitler not been depraved, he would not have acted as he did, so the depravity helps to explain the acts, [Nicholas Sturgeon](#sturgeon-1985) answered.
+**The explanation of acts.** Moral facts do explain something, answered [Nicholas Sturgeon](#sturgeon-1985) (1985). Had Hitler not been depraved, he would not have acted as he did, and so his depravity helps to explain what he did.
 
-**"Ought" reaches further.** Many hold that a moral judgement applies to a person whether or not the person is moved by it ([Gowans](#gowans-2026)). To Harman the sentence "Hitler ought not to have done it" sounds odd, because Hitler was beyond the reach of such reasons. It sounds too weak because of the enormity of the deed, not because he was beyond reach, [Lomasky](#lomasky-1979) wrote.
+**The reach of "ought".** Many hold that a moral judgement applies to a person whether or not it moves them ([Gowans](#gowans-2026)). "Hitler ought not to have done it" sounds odd, on Harman's account, because Hitler was beyond the reach of such reasons. It only sounds too weak for the enormity of the deed, objected [Lomasky](#lomasky-1979).
 
-**The experiments show less.** They may not show that people lack compassion ([Miller](#miller-2023)).
+**The best of a bad lot.** The explanation we find best may be the best only of those that we have thought of, and all of these may be false, objected [Bas van Fraassen](/positioning/persons/v/van-fraassen/) to inference to the best explanation. More is told on his page.
 
 ---
 

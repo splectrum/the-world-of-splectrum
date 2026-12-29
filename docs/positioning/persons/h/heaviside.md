@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-29
 title: "Oliver Heaviside (1850–1925)"
 description: "Oliver Heaviside, self-taught English physicist: Maxwell's equations as we know them, vector analysis, the operational calculus and the Heaviside layer."
 summary: "Oliver Heaviside was a self-taught English physicist who gave the theory of electricity and magnetism the form in which it is taught today."
@@ -22,7 +22,7 @@ summary: "Oliver Heaviside was a self-taught English physicist who gave the theo
 
 **The flow of energy.** In 1884 Heaviside worked out that the energy of a current does not run inside the wire: it travels in the field around it and enters the wire from the side. John Poynting had found this shortly before, which Heaviside did not know ([Hunt](#hunt-2012)).
 
-**The telegraph equation** describes a signal travelling along a cable. William Thomson's theory had a signal seeping through; Heaviside added leakage and the effect of a current on itself (*self-induction*), and found that signals can also travel as waves ([Hunt](#hunt-2012)).
+**The telegraph equation** describes a signal travelling along a cable. In William Thomson's theory a signal only spreads along the cable, as heat does along a bar. Heaviside added leakage and the effect of a current on itself (*self-induction*), and found that signals can also travel as waves ([Hunt](#hunt-2012)).
 
 **The distortionless line** is a line on which a signal keeps its shape, so that speech is not blurred. More *inductance*, the way a circuit resists a change of current, reduces the blur, he argued; it can be added by coils at regular distances. William Preece of the Post Office held inductance to be the enemy. Later practice bore Heaviside out ([Hunt](#hunt-2012)). The words *inductance* and *impedance* are his ([Christopher Donaghy-Spargo and Alex Yakovlev](#donaghy-spargo-2018)).
 
@@ -32,19 +32,17 @@ summary: "Oliver Heaviside was a self-taught English physicist who gave the theo
 
 ## Mathematics
 
-**Vector analysis** is a way of calculating with quantities that have size and direction. From 1883 he made it by dropping the *quaternions*, a four-part kind of number, that Peter Guthrie Tait defended. [Gibbs](/positioning/persons/g/gibbs/) had, independently, come to nearly the same a few years earlier, in notes printed for his students; the dot and cross signs are Gibbs's ([Hunt](#hunt-2012)).
+**Vector analysis** is a way of calculating with quantities that have size and direction. Peter Guthrie Tait championed *quaternions* for this, a kind of number with four parts. From 1883 Heaviside did without them and kept only what he needed, against Tait's protest. [Gibbs](/positioning/persons/g/gibbs/) had, independently, come to nearly the same a few years earlier, in notes printed for his students; the dot and cross signs are Gibbs's ([Hunt](#hunt-2012)).
 
-**The operational calculus** writes the operation "rate of change" as a letter, *p*, and treats it as a number, so that a hard equation becomes simple algebra. He gave no strict proof that this was allowed: "Shall I refuse my dinner because I do not fully understand the process of digestion?" ([*Electromagnetic Theory*](#heaviside-1893), vol. 2). Thomas Bromwich later gave a proof ([MacTutor](#oconnor-2003)); today the *Laplace transform* does the same work ([Donaghy-Spargo and Yakovlev](#donaghy-spargo-2018)).
-
-**The step function** is zero before a given moment and one after it, like a switch turned on ([*Electromagnetic Theory*](#heaviside-1893), vol. 2, 1899).
+**The operational calculus** writes the operation "rate of change" as a letter, *p*, and treats it as a number, so that a hard equation becomes simple algebra. He gave no strict proof that this was allowed: "Shall I refuse my dinner because I do not fully understand the process of digestion?" ([*Electromagnetic Theory*](#heaviside-1893), vol. 2). Thomas Bromwich later gave a proof ([MacTutor](#oconnor-2003)). Today the *Laplace transform* does the same work ([Donaghy-Spargo and Yakovlev](#donaghy-spargo-2018)). For a switch that is turned on, Heaviside used a function that is zero before a given moment and one after it. It is now called the *Heaviside step function*.
 
 ---
 
 ## Criticism
 
-**An equation cut loose from its theory has no meaning**, [Pierre Duhem](#duhem-1902) objected, against a reading of Maxwell he ascribed to Heaviside, Hertz and others, which kept only the equations ([Roger Ariew](#ariew-2026)).
+**Equations without their theory.** An equation cut loose from the theory it belongs to has no meaning, objected [Pierre Duhem](#duhem-1902) (1902). Heaviside, Hertz and others, as he saw it, had kept Maxwell's equations and dropped the reasoning behind them ([Roger Ariew](#ariew-2026)).
 
-**The potentials may be more than an aid to calculation.** In the [Aharonov–Bohm effect](/positioning/persons/b/bohm/) electrons are affected by a magnetic field though there is none where they pass. One reading is that the potentials are real; this is disputed ([John Dougherty](#dougherty-2025)).
+**The reality of the potentials.** For Heaviside the potentials only helped in calculating. In the *Aharonov–Bohm effect*, told on [David Bohm](/positioning/persons/b/bohm/)'s page, electrons are affected by a magnetic field though there is none where they pass. On one reading this shows that the potentials are real, and more than such a help ([John Dougherty](#dougherty-2025)).
 
 ---
 

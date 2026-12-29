@@ -30,7 +30,6 @@ Paths under `docs/positioning/`; persons by name.
 | Feedback presupposes a device; Rosen's objection | Bertalanffy, Wiener, Robert Rosen |
 | Dual inheritance | Boyd, Richerson, `subjects/d/darwinism/cultural-extensions`, `subjects/e/evolution/cultural-evolution` |
 | Conformist and prestige bias | Boyd, Henrich |
-| Cultural group selection | Boyd, Richerson |
 | Models of culture: Sober's objection and the reply | Boyd, `subjects/d/darwinism/cultural-extensions` |
 | Formal concepts and the return to structuralism | Tai-Danae Bradley, Terilla, Gastaldi |
 | Texts as an enriched category | Tai-Danae Bradley, Vlassopoulos |
@@ -47,7 +46,7 @@ Paths under `docs/positioning/`; persons by name.
 | The work of art in the mind: Kemp's objection | Croce, Collingwood, `subjects/a/aesthetics-in-philosophy/the-counter-current` |
 | Assembly index and copies; minerals above the threshold | Cronin, Sara Walker, `subjects/a/assembly-theory/` |
 | The elimination of metaphysics; linguistic frameworks | Carnap, `subjects/m/metaphysics/the-deflationary-branch` |
-| Three functions of the symbol; the debate at Davos | Cassirer, `subjects/s/symbolic-forms` |
+| Three functions of the symbol; the debate at Davos | Cassirer, Heidegger, `subjects/s/symbolic-forms` |
 | The debate of Buddhapālita, Bhāviveka and Candrakīrti | Candrakīrti, `subjects/m/madhyamaka` |
 | Blind variation and evolutionary epistemology | Campbell, `subjects/e/evolution/science-and-knowledge` |
 | Fame in the brain and the global workspace | Dennett, Baars |
@@ -105,3 +104,27 @@ Paths under `docs/positioning/`; persons by name.
 | Reflective equilibrium | Goodman, Rawls |
 | The undefinability of truth | Gödel, Tarski |
 | Proto-cognition | Godfrey-Smith, `subjects/c/cognition/philosophy/biology` |
+| Haldane's cost of selection, with Maynard Smith's objection | Haldane, Maynard Smith |
+| The Oparin–Haldane hypothesis | Haldane, Oparin, `subjects/e/evolution/chemical-evolution` |
+| The War of the Romantics | Hanslick, `subjects/l/language/music-and-meaning/formalism-and-expression` |
+| Habermas against Gadamer | Habermas, Gadamer, `subjects/h/hermeneutics/the-ontological-turn` |
+| Legitimacy, Habermas against Luhmann | Habermas, Luhmann |
+| Zahavi on being with others before language | Habermas, Zahavi |
+| Penrose on the smooth beginning, and the singularity theorems | Hawking, Penrose |
+| "Philosophy is dead" | Hawking, `subjects/m/metaphilosophy/philosophy-and-the-sciences` |
+| Hayek's cultural evolution, with Vanberg's objection | Hayek, `subjects/e/evolution/economic-change` |
+| Hayek on emergence (1964) | Hayek, `subjects/e/emergence/under-other-names` |
+| Sen on the justice of outcomes | Hayek, Sen |
+| Vector analysis | Heaviside, Gibbs |
+| The dialectic, determinate negation, sublation, the rational and the actual | Hegel, `subjects/g/german-idealism` |
+| The end of art | Hegel, `subjects/a/aesthetics-in-philosophy/the-subordination-arc` |
+| Hegel on history | Hegel, `subjects/p/philosophy-of-history/the-speculative-tradition` |
+| Carnap on "The Nothing itself nothings" | Heidegger, Carnap, `subjects/m/metaphysics/the-disclosive-branch` |
+| Being toward death | Heidegger, `subjects/l/life/the-end-of-life` |
+| Cumulative culture; culture leading genes | Henrich, Richerson |
+| Cultural group selection; conformist transmission | Henrich, Boyd, Richerson, `subjects/e/evolution/cultural-evolution` |
+| Mineral ecology, sorting by origin | Hazen, `subjects/m/mineral-evolution` |
+| The law of 2023, with Root-Bernstein's objection | Hazen, `subjects/e/evolution/mineral-evolution` |
+| The theological turn | Henry, `subjects/p/phenomenology` |
+| Zahavi's objection to Henry | Henry, Zahavi |
+| The decision problem | Hilbert, Turing, `subjects/l/language/formal-languages` |

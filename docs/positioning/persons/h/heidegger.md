@@ -12,7 +12,7 @@ summary: "Martin Heidegger was a German philosopher who asked what it means to b
 
 {% include person-summary.html %}
 
-[Heidegger](https://plato.stanford.edu/entries/heidegger/) was born in Messkirch in south-west Germany in 1889. He studied theology, the sciences and mathematics in Freiburg before he settled on philosophy, and in 1919 became the assistant of [Edmund Husserl](/positioning/persons/h/husserl/). In Marburg (1923–28) [Hans-Georg Gadamer](/positioning/persons/g/gadamer/), [Hans Jonas](/positioning/persons/j/jonas/) and [Hannah Arendt](/positioning/persons/a/arendt/) were among his students. In 1928 he took Husserl's chair in Freiburg. He was rector there in 1933–34, joined the Nazi Party in May 1933, stayed a member until the end of the regime, and never publicly and explicitly renounced his support ([Mark Wrathall](#wrathall-2025)). His anti-Semitism is documented in his *Black Notebooks*, and how far it touches his philosophy is disputed. After the war he was not allowed to teach until 1949. He died in Freiburg in 1976.
+[Heidegger](https://plato.stanford.edu/entries/heidegger/) was born in Messkirch in south-west Germany in 1889. He studied theology, the sciences and mathematics in Freiburg before he settled on philosophy, and in 1919 became the assistant of [Edmund Husserl](/positioning/persons/h/husserl/). In Marburg (1923–28) [Hans-Georg Gadamer](/positioning/persons/g/gadamer/), [Hans Jonas](/positioning/persons/j/jonas/) and [Hannah Arendt](/positioning/persons/a/arendt/) were among his students. In 1928 he took Husserl's chair in Freiburg. He was rector there in 1933–34, joined the Nazi Party in May 1933, stayed a member until the end of the regime, and never publicly and explicitly renounced his support ([Mark Wrathall](#wrathall-2025)). His anti-Semitism is documented in his *Black Notebooks*, and scholars disagree sharply about how far it reaches into his philosophy. After the war he was not allowed to teach until 1949. He died in Freiburg in 1976.
 
 ---
 
@@ -34,7 +34,7 @@ summary: "Martin Heidegger was a German philosopher who asked what it means to b
 
 **Disclosure** (*Erschlossenheit*) means that the world is always already open to us, before we look at anything in particular. It is so through mood, through understanding and through *discourse* (*Rede*), in which we tell the things of our world apart. This openness belongs, for Heidegger, to what we are.
 
-**Being-toward-death and authenticity.** Death is for Heidegger not only the event at the end, but a possibility with which we live all the time. Nobody can take it over for another. Whoever faces it can own their finite life and its choices (*authenticity*).
+**Being-toward-death and authenticity.** Death is for Heidegger not only the event at the end, but a possibility with which we live all the time. Nobody can take it over for another. Whoever faces it can own their finite life and its choices (*authenticity*). Other views are told under [the end of life](/positioning/subjects/l/life/the-end-of-life/).
 
 **Temporality** is the unity of future, past and present in which we exist. We are always ahead of ourselves, always come from somewhere, and are always with something now. This unity is for Heidegger the meaning of Dasein's being. The time of clocks is derived from it, he argued.
 
@@ -46,7 +46,7 @@ summary: "Martin Heidegger was a German philosopher who asked what it means to b
 
 ## Truth and the history of being
 
-**Truth as unconcealment** (*aletheia*) means that things must first have come into the open. Only then can a statement agree with them, Heidegger argued. He did not deny that true statements agree with how things are. Ernst Tugendhat objected that with this the opposition between true and false is lost ([Wrathall](#wrathall-2025)).
+**Truth as unconcealment** (*aletheia*) means that things must first have come into the open. Only then can a statement agree with them, Heidegger argued. He did not deny that true statements agree with how things are. But unconcealment has no opposite as the true has the false, objected [Ernst Tugendhat](#tugendhat-1967) (1967), and so it should not be called truth ([Wrathall](#wrathall-2025)).
 
 **The turn** (*die Kehre*) is the name for a change in his thinking after *Being and Time*. He no longer began with Dasein, but asked how being itself shows and hides itself in the course of history. How deep the change went, and whether there was one at all, is disputed ([Lee Braver](#braver-2021), 2021).
 
@@ -54,13 +54,13 @@ summary: "Martin Heidegger was a German philosopher who asked what it means to b
 
 **The end of philosophy.** Philosophy is metaphysics, Heidegger held, and it comes to its end by being completed in the sciences ([1964](#heidegger-1964)). What remains is a task for thinking that is no longer philosophy. In ["The Age of the World Picture"](#heidegger-1938) (1938) he had argued that since Descartes the human being is taken as the centre, and the world is grasped as a picture before it. Other views are told under [the end of philosophy](/positioning/subjects/m/metaphilosophy/the-end-of-philosophy/).
 
-**Not an existentialist.** [Jean-Paul Sartre](/positioning/persons/s/sartre/) drew on *Being and Time* for his *existentialism*. Heidegger kept his distance from it. Sartre's principle that existence comes before essence, he objected, only reverses an old statement of metaphysics, and so stays within it ([1947](#heidegger-1947)).
+**Existentialism and humanism.** [Jean-Paul Sartre](/positioning/persons/s/sartre/) drew on *Being and Time* for his *existentialism*. Heidegger kept his distance from it. Sartre's principle that existence comes before essence, he objected, only reverses an old statement of metaphysics, and so stays within it ([1947](#heidegger-1947)).
 
 ---
 
 ## Art, language, technology
 
-**The work of art opens a world**, Heidegger held in ["The Origin of the Work of Art"](#heidegger-1935) (1935–36). It lets people see for the first time how things stand for them, and so truth happens in it. He argued against an aesthetics that begins with the feelings of a subject before something beautiful ([Thomson](#thomson-2024), 2024). More is told under [the counter-current](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/).
+**The work of art.** A work of art opens a world, Heidegger held in ["The Origin of the Work of Art"](#heidegger-1935) (1935–36). It lets people see for the first time how things stand for them, and so truth happens in it. He argued against an aesthetics that begins with the feelings of a subject before something beautiful ([Thomson](#thomson-2024), 2024). More is told under [the counter-current](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/).
 
 **Language** is for the later Heidegger not a tool, but that in which things first show themselves: "the house of Being" ([*Letter on Humanism*](#heidegger-1947), 1947). In *Being and Time* language still rested on a meaning that was there before the words. Later he held that without language there is no understanding of being, and that poetry shows most clearly what language does.
 
@@ -70,9 +70,9 @@ summary: "Martin Heidegger was a German philosopher who asked what it means to b
 
 ## Criticism
 
-**A misuse of words.** The sentences of metaphysics say nothing, objected [Rudolf Carnap](#carnap-1932) (1932). His example is Heidegger's "The Nothing itself nothings" ([1929](#heidegger-1929)), which uses *nothing* as if it were the name of a thing.
+**The word *nothing*.** The sentences of metaphysics say nothing, objected [Rudolf Carnap](#carnap-1932) (1932). His example is Heidegger's "The Nothing itself nothings" ([1929](#heidegger-1929)), which uses *nothing* as if it were the name of a thing. More is told under [the disclosive branch](/positioning/subjects/m/metaphysics/the-disclosive-branch/).
 
-**Some truths hold for everyone.** In a debate in Davos in 1929 Heidegger stressed that human beings are finite in all they know. [Ernst Cassirer](/positioning/persons/c/cassirer/) answered that in mathematics and morality they reach what is valid always and for everyone ([Peter Gordon](#gordon-2010), 2010).
+**The Davos debate.** In a debate in Davos in 1929 Heidegger stressed that human beings are finite in all they know. [Ernst Cassirer](/positioning/persons/c/cassirer/) answered that in mathematics and morality they reach what is valid always and for everyone ([Peter Gordon](#gordon-2010), 2010).
 
 ---
 
@@ -92,6 +92,7 @@ summary: "Martin Heidegger was a German philosopher who asked what it means to b
 - <span id="heidegger-1964"></span>**Heidegger, Martin** (1964). La fin de la philosophie et la tâche de la pensée. In *Kierkegaard vivant*. Paris: Gallimard, 1966. German: "Das Ende der Philosophie und die Aufgabe des Denkens", in *Zur Sache des Denkens*. Tübingen: Max Niemeyer, 1969. Quoted from "The end of philosophy and the task of thinking", tr. Joan Stambaugh, in [David Farrell Krell](https://en.wikipedia.org/wiki/David_Farrell_Krell) (ed.), *Basic Writings*. New York: Harper & Row, 1977.
 - <span id="thomson-2000"></span>**Thomson, Iain** (2000). [Ontotheology? Understanding Heidegger's *Destruktion* of metaphysics](https://doi.org/10.1080/096725500750039291). *International Journal of Philosophical Studies* 8(3): 297–327.
 - <span id="thomson-2024"></span>**Thomson, Iain** (2024). [Heidegger's aesthetics](https://plato.stanford.edu/entries/heidegger-aesthetics/). *Stanford Encyclopedia of Philosophy* (first published 4 February 2010; substantive revision 3 April 2024).
+- <span id="tugendhat-1967"></span>**[Tugendhat, Ernst](https://en.wikipedia.org/wiki/Ernst_Tugendhat)** (1967). [*Der Wahrheitsbegriff bei Husserl und Heidegger*](https://doi.org/10.1515/9783111523071). Berlin: de Gruyter.
 - <span id="wrathall-2025"></span>**[Wrathall, Mark](https://en.wikipedia.org/wiki/Mark_Wrathall)** (2025). [Martin Heidegger](https://plato.stanford.edu/entries/heidegger/). *Stanford Encyclopedia of Philosophy* (first published 31 January 2025).
 
 ---

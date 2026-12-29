@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-29
 title: "David Hilbert (1862–1943)"
 description: "David Hilbert: the axiomatic method, the 23 problems, Hilbert's program and the finitary standpoint, the decision problem, formalism and Hilbert space."
 summary: "David Hilbert was a German mathematician who wanted to put all of mathematics on a safe basis of axioms, and to prove that they never lead to a contradiction."
@@ -22,7 +22,7 @@ summary: "David Hilbert was a German mathematician who wanted to put all of math
 
 **Consistency and independence.** Hilbert showed how to prove that axioms do not contradict one another, by finding things for which they are true. He read the terms of geometry as speaking of numbers. If arithmetic is free of contradiction, geometry is so too. In the same way one shows that an axiom does not follow from the others: one finds things for which the others are true and it is not. The axiom of parallels is an example ([Patricia Blanchette](#blanchette-2024)).
 
-**To be consistent is to exist.** If a concept leads to no contradiction, then what it describes exists in the sense of mathematics, Hilbert held ([1900](#hilbert-1900)).
+**Consistency and existence.** What does it take for a number or a figure to exist? If a concept leads to no contradiction, then what it describes exists in the sense of mathematics, Hilbert held ([1900](#hilbert-1900)).
 
 **The 23 problems.** In Paris in [1900](#hilbert-1900) Hilbert set out problems on which mathematicians should work in the new century. The second asks for a proof that arithmetic is free of contradiction. The sixth asks for axioms for physics, and first of all for probability and mechanics. [Andrei Kolmogorov](/positioning/persons/k/kolmogorov/) later gave those for probability. The tenth asks for a procedure that tells whether an equation can be solved in whole numbers. Every problem can be solved, Hilbert was convinced: "in mathematics there is no *ignorabimus*", no "we shall never know".
 
@@ -32,7 +32,7 @@ summary: "David Hilbert was a German mathematician who wanted to put all of math
 
 **Hilbert's program** was to make mathematics safe without giving up any of it ([1922](#hilbert-1922); [Richard Zach](#zach-2023)). First, all of mathematics is to be written as formulas with fixed rules. Then one is to prove, by simple means that nobody doubts, that the rules never lead to a contradiction. Such a proof is called a *consistency proof*. In this way the infinite could be kept, which [L. E. J. Brouwer](/positioning/persons/b/brouwer/) wanted to restrict. "From the paradise that Cantor has created for us, no one shall drive us out" ([1926](#hilbert-1926)).
 
-**The finitary standpoint** says what the simple means are: those that deal only with signs one can survey, such as strokes in a row. Sentences about such signs Hilbert called *real*. Those about the infinite he called *ideal*, and they are added because they make mathematics simpler and more complete ([Zach](#zach-2023)). He never said exactly which means count as finitary.
+**The finitary standpoint** says what the simple means are: those that deal only with signs one can survey, such as strokes in a row. Sentences about such signs Hilbert called *real*. Those about the infinite he called *ideal*, and they are added because they make mathematics simpler and more complete ([Zach](#zach-2023)). Which means count as finitary he never said exactly, and later writers have proposed different answers.
 
 **Proof theory** is the study of proofs as mathematical objects of their own. Hilbert founded it for his program, and also called it *metamathematics*. In [1936](#gentzen-1936) Gerhard Gentzen proved that arithmetic is free of contradiction, but by means that go beyond arithmetic itself.
 
@@ -44,21 +44,23 @@ summary: "David Hilbert was a German mathematician who wanted to put all of math
 
 ## Mathematics
 
-**Hilbert space** is a space that can have infinitely many dimensions, and in which one can still measure lengths and angles. It grew out of Hilbert's work on equations between functions, and the name was given by others. [John von Neumann](/positioning/persons/v/von-neumann/) made it the basis of quantum mechanics.
+**Hilbert space** is a space that can have infinitely many dimensions, and in which one can still measure lengths and angles. It grew out of Hilbert's work on equations between functions ([1912](#hilbert-1912)), and the name was given by others. [John von Neumann](/positioning/persons/v/von-neumann/) made it the basis of quantum mechanics.
 
-**The basis theorem.** *Invariants* are expressions made from the coefficients of an algebraic form. They keep their value when the form is rewritten in other variables in certain ways. In 1888 Hilbert proved that all of them can be built from finitely many. Paul Gordan had shown this only for the simplest forms, by calculating them. Hilbert showed only that such expressions exist, and not how to find them, which was unusual at the time ([John O'Connor and Edmund Robertson](#oconnor-2014)).
+**The finiteness of invariants.** *Invariants* are expressions made from the coefficients of an algebraic form. They keep their value when the form is rewritten in other variables in certain ways. In 1888 Hilbert proved that all of them can be built from finitely many ([1890](#hilbert-1890)). Behind it stands what is now called *Hilbert's basis theorem*: however many polynomials one takes, all of them follow from finitely many. Paul Gordan had shown the finiteness only for forms in two variables, by calculating them. Hilbert showed only that such expressions exist, and not how to find them, which was unusual at the time ([John O'Connor and Edmund Robertson](#oconnor-2014)).
+
+**The foundations of physics.** Physics too should be built from axioms, Hilbert held. In November 1915, while [Albert Einstein](/positioning/persons/e/einstein/) was finishing the general theory of relativity, Hilbert derived equations for gravitation from a single principle ([1915](#hilbert-1915)). The quantity from which he started is now called the *Einstein–Hilbert action*. The theory itself he always credited to Einstein.
 
 ---
 
 ## Criticism
 
-**An axiom is a true thought about something given**, objected [Frege](/positioning/persons/f/frege/) ([1980](#frege-1980)). One therefore cannot read its words now in one way and now in another. Nor does it follow, he held, that something exists because its concept has no contradiction. Hilbert's notion of consistency is the one used today, but Frege's objections were passed over rather than answered ([Blanchette](#blanchette-2024)).
+**The nature of axioms.** An axiom is a true thought about something given, objected [Frege](/positioning/persons/f/frege/) in letters of 1899 and 1900 ([1980](#frege-1980)). One therefore cannot read its words now in one way and now in another. Nor does it follow, he held, that something exists because its concept has no contradiction. Hilbert's notion of consistency is the one used today, but Frege's objections were passed over rather than answered ([Blanchette](#blanchette-2024)).
 
-**Mathematics is a construction of the mind**, and not a system of signs, objected [Brouwer](/positioning/persons/b/brouwer/), on whose page the dispute is told.
+**Intuitionism.** Mathematics is a construction of the mind, and not a system of signs, objected [Brouwer](/positioning/persons/b/brouwer/). That the signs never lead to a contradiction does not make what they say true. The dispute is told on his page.
 
-**The proof runs in a circle.** To show that arithmetic is free of contradiction Hilbert already used a principle of arithmetic, *induction*, objected [Henri Poincaré](/positioning/persons/p/poincare/) to his first sketch of 1904 ([Zach](#zach-2023)).
+**The use of induction.** To show that arithmetic is free of contradiction Hilbert already used a principle of arithmetic, *induction*, objected [Henri Poincaré](/positioning/persons/p/poincare/) to his first sketch of 1904 ([Zach](#zach-2023)).
 
-**A consistent system that contains arithmetic cannot prove its own consistency**, as [Kurt Gödel](/positioning/persons/g/godel/) showed in [1931](#godel-1931). This is generally taken to mean that Hilbert's program cannot be carried out as he had planned it ([Zach](#zach-2023)).
+**Gödel's second incompleteness theorem.** A consistent system that contains arithmetic cannot prove its own consistency, as [Kurt Gödel](/positioning/persons/g/godel/) showed in [1931](#godel-1931). This is generally taken to mean that Hilbert's program cannot be carried out as he had planned it ([Zach](#zach-2023)).
 
 ---
 
@@ -71,7 +73,10 @@ summary: "David Hilbert was a German mathematician who wanted to put all of math
 - <span id="gentzen-1936"></span>**[Gentzen, Gerhard](https://en.wikipedia.org/wiki/Gerhard_Gentzen)** (1936). [Die Widerspruchsfreiheit der reinen Zahlentheorie](https://doi.org/10.1007/BF01565428). *Mathematische Annalen* 112: 493–565.
 - <span id="godel-1931"></span>**[Gödel, Kurt](/positioning/persons/g/godel/)** (1931). [Über formal unentscheidbare Sätze der Principia Mathematica und verwandter Systeme I](https://doi.org/10.1007/BF01700692). *Monatshefte für Mathematik und Physik* 38: 173–198.
 - <span id="hilbert-1899"></span>**Hilbert, David** (1899). [Grundlagen der Geometrie](https://archive.org/details/grundlagendergeo00hilb). In *Festschrift zur Feier der Enthüllung des Gauss-Weber-Denkmals in Göttingen*, 1–92. Leipzig: Teubner. English: [*The Foundations of Geometry*](https://www.gutenberg.org/ebooks/17384), tr. E. J. Townsend. Chicago: Open Court, 1902.
+- <span id="hilbert-1890"></span>**Hilbert, David** (1890). [Über die Theorie der algebraischen Formen](https://doi.org/10.1007/BF01208503). *Mathematische Annalen* 36: 473–534.
 - <span id="hilbert-1900"></span>**Hilbert, David** (1900). [Mathematische Probleme](https://de.wikisource.org/wiki/Mathematische_Probleme). *Nachrichten von der Königlichen Gesellschaft der Wissenschaften zu Göttingen, Mathematisch-Physikalische Klasse*: 253–297. English: [Mathematical problems](https://doi.org/10.1090/S0002-9904-1902-00923-3), tr. [Mary Winston Newson](https://en.wikipedia.org/wiki/Mary_Frances_Winston_Newson), *Bulletin of the American Mathematical Society* 8(10) (1902): 437–479. Quoted from the [transcription by D. Joyce](https://mathcs.clarku.edu/~djoyce/hilbert/problems.html), Clark University.
+- <span id="hilbert-1912"></span>**Hilbert, David** (1912). *Grundzüge einer allgemeinen Theorie der linearen Integralgleichungen*. Leipzig: Teubner. Papers of 1904–10.
+- <span id="hilbert-1915"></span>**Hilbert, David** (1915). Die Grundlagen der Physik (Erste Mitteilung). *Nachrichten von der Königlichen Gesellschaft der Wissenschaften zu Göttingen, Mathematisch-Physikalische Klasse* 1915: 395–407.
 - <span id="hilbert-1922"></span>**Hilbert, David** (1922). [Neubegründung der Mathematik. Erste Mitteilung](https://doi.org/10.1007/BF02940589). *Abhandlungen aus dem Mathematischen Seminar der Universität Hamburg* 1: 157–177.
 - <span id="hilbert-1926"></span>**Hilbert, David** (1926). [Über das Unendliche](https://doi.org/10.1007/BF01206605). *Mathematische Annalen* 95: 161–190. Quoted from the [Göttingen State and University Library scan](https://gdz.sub.uni-goettingen.de/id/PPN235181684_0095), p. 170. Quoted in the page's own English.
 - <span id="hilbert-1928"></span>**Hilbert, David** (1928a). [Die Grundlagen der Mathematik](https://doi.org/10.1007/BF02940602). *Abhandlungen aus dem Mathematischen Seminar der Universität Hamburg* 6: 65–85. English: "The foundations of mathematics", in Jean van Heijenoort (ed.), *From Frege to Gödel*, 464–479. Cambridge, MA: Harvard University Press, 1967. The "formula game" passage (p. 475) quoted as in Zach (2023).
