@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-29
 title: "Manfred Eigen (1927–2019)"
 description: "Manfred Eigen, German physical chemist: fast reactions, selection among molecules, the error threshold and the hypercycle."
 summary: "Manfred Eigen was a German chemist who measured very fast reactions, and later asked how selection among molecules could lead to life."
@@ -18,29 +18,29 @@ summary: "Manfred Eigen was a German chemist who measured very fast reactions, a
 
 ## Fast reactions
 
-**Relaxation methods** time a reaction by disturbing a mixture that has come to rest and measuring how fast it returns to rest. Reactions could until then be timed down to about a thousandth of a second. Eigen disturbed mixtures with sound, an electric pulse or sudden warming, and so reached a billionth of a second ([Jäckle and others](#jackle-2018); [Nobel presentation speech](#nobel-speech-1967)).
+**Relaxation methods** time a reaction by disturbing it. A mixture that has come to rest is thrown out of balance for a moment, and one measures how fast it returns. Before, one had to mix two substances and watch, and nothing faster than about a thousandth of a second could be timed. Eigen disturbed the mixture with sound, an electric pulse or sudden warming, and reached a billionth of a second ([Jäckle and others](#jackle-2018); [Nobel presentation speech](#nobel-speech-1967)). Many reactions in living cells are as fast as this.
 
 ---
 
 ## The origin of life
 
-**Selection among molecules.** Selection, he argued, does not need living things. Where molecules copy themselves, make errors in copying and compete for the same building blocks, those that copy best take over, and he set this out in equations for how fast they copy ([1971](#eigen-1971)).
+**Selection among molecules.** Eigen asked how the order in living things could have begun before there were any. Selection does not need living things, he argued. Where molecules copy themselves, make errors in copying and compete for the same building blocks, those that copy best take over. He set this out in equations for how fast they copy ([1971](#eigen-1971)). Its place among other views is told under [chemical evolution](/positioning/subjects/e/evolution/chemical-evolution/).
 
-**The error threshold** is the length beyond which a molecule's information is lost through copying errors. Each copy has errors, and a longer molecule has more, so for a given rate of errors there is a limit ([1971](#eigen-1971); [Natalia Szostak and others](#szostak-2016)).
+**The quasispecies.** Where copying makes many errors, there is never one best molecule by itself. Around it forms a cloud of variants, which keep arising from one another. Eigen and Peter Schuster called this cloud a *quasispecies*, and argued that selection acts on the cloud as a whole ([1977](#eigen-1977)). The concept has since been used for viruses that make many errors in copying ([Esteban Domingo and Celia Perales](#domingo-2019)).
 
-**Eigen's paradox.** To copy a long molecule well, enzymes are needed; to code for these enzymes, a long molecule is needed, so neither could come first ([Szostak and others](#szostak-2016)).
+**The error threshold** is the length beyond which the information in a molecule is lost. Each copy has errors, and a longer molecule has more of them. At a given rate of errors there is therefore a greatest length up to which selection can still keep the good copies ([1971](#eigen-1971); [Natalia Szostak and others](#szostak-2016)).
 
-**The quasispecies** is the cloud of variants around a most frequent molecule that forms where copying makes many errors; selection, he argued, acts on the cloud. He worked this out with Peter Schuster ([1977](#eigen-1977)), and it has since been used for viruses whose copying makes many errors ([Esteban Domingo and Celia Perales](#domingo-2019)).
+**Eigen's paradox** follows from this. A long molecule can be copied well only with the help of enzymes. But the plan for such enzymes takes a long molecule. Neither, it seems, could have come first ([Szostak and others](#szostak-2016)).
 
-**The hypercycle** is a ring of short molecules, each of which copies itself and helps the next to be copied. It was his way out of the paradox: together, he argued, they can hold more information than one could. He put it forward in 1971 and worked it out with Schuster from 1977 ([1971](#eigen-1971); [1977](#eigen-1977); [1979](#eigen-1979)). In [Kauffman](/positioning/persons/k/kauffman/)'s autocatalytic sets, by contrast, no member need copy itself.
+**The hypercycle** is Eigen's way out of the paradox. Several short molecules form a ring, in which each copies itself and also helps the next to be copied. None of them is longer than the threshold allows, and none can drive the others out, since each depends on the rest. Together they can hold more information than one could alone. Eigen put this forward in [1971](#eigen-1971) and worked it out with Schuster ([1977](#eigen-1977); [1979](#eigen-1979)). In the *autocatalytic sets* of [Stuart Kauffman](/positioning/persons/k/kauffman/) the molecules also make one another, but no single one has to copy itself.
 
-**Evolution machines.** His group built machines that run evolution fast in the laboratory, to make molecules with wanted properties, and he helped found firms that used them ([Jäckle and others](#jackle-2018)).
+**Directed evolution.** What the theory describes can also be put to use. Eigen's group built machines in which molecules are copied with errors and selected over and over, until they have a wanted property. He helped to found firms that worked with this ([Jäckle and others](#jackle-2018)).
 
 ---
 
 ## Criticism
 
-**The hypercycle is open to parasites.** Helping the next molecule costs something and brings the helper nothing, so selection will not keep the help, and molecules that take it and give none will spread, [Maynard Smith](/positioning/persons/m/maynard-smith/) objected ([1979](#maynard-smith-1979); [Szostak and others](#szostak-2016)). Later models answer that molecules spread out in space, or shut in compartments, resist such parasites at least in part ([Szostak and others](#szostak-2016)).
+**The parasite problem.** To help the next molecule in the ring costs something and brings the helper nothing. So selection will not keep the help, objected [John Maynard Smith](/positioning/persons/m/maynard-smith/) ([1979](#maynard-smith-1979)), and molecules that take help and give none will spread. Later models answer that the ring can hold out, at least in part, if the molecules are spread over a surface or shut in small compartments, where parasites do not reach all the others ([Szostak and others](#szostak-2016)).
 
 ---
 
@@ -58,4 +58,4 @@ summary: "Manfred Eigen was a German chemist who measured very fast reactions, a
 
 ---
 
-See also: [Evolution](/positioning/subjects/e/evolution/) · [Chemical evolution](/positioning/subjects/e/evolution/chemical-evolution/)
+See also: [Evolution](/positioning/subjects/e/evolution/)

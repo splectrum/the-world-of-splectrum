@@ -61,3 +61,11 @@ Paths under `docs/positioning/`; persons by name.
 | The coloured glasses: adaptation beyond survival | Di Paolo, Ashby |
 | Putnam's three or seven objects | Davidson, Putnam, `subjects/p/pluralism/the-disputes` |
 | De Man on Benjamin's broken vessel | de Man, `subjects/t/translation-theory/the-original-and-the-untranslatable` |
+| Mach's principle | Einstein, Mach |
+| Principle and constructive theories | Einstein, `subjects/t/thermodynamics/index` |
+| Punctuated equilibria, stasis and allopatric speciation | Eldredge, Gould, `subjects/d/darwinism/after-the-synthesis` |
+| Species sorting | Eldredge, Vrba |
+| Wigner's friend | Everett, Wigner, `subjects/r/relational-quantum-mechanics` |
+| Unlimited semiosis | Eco, Peirce, `subjects/s/semiotics` |
+| Selection among molecules | Eigen, `subjects/e/evolution/chemical-evolution` |
+| The dynamic core as a snapshot | Baars, `subjects/c/cognition/neuroscience/process-models` |

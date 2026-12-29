@@ -12,7 +12,7 @@ summary: "Hugh Everett was an American physicist who proposed that in quantum me
 
 {% include person-summary.html %}
 
-[Everett](https://en.wikipedia.org/wiki/Hugh_Everett_III) was born in Washington in 1930. He studied chemical engineering, and took his doctorate in physics at Princeton in 1957, under [John Wheeler](/positioning/persons/w/wheeler/). Wheeler had taken a long draft of the thesis to [Niels Bohr](/positioning/persons/b/bohr/) in Copenhagen in 1956, without success, and insisted on a much shorter version. Everett himself met Bohr in 1959, and could not win him over ([Peter Byrne](#byrne-2007)). From 1956 he worked on military planning at the Pentagon, and later in firms of his own. He died in 1982.
+[Everett](https://en.wikipedia.org/wiki/Hugh_Everett_III) was born in Washington in 1930. He studied chemical engineering, and took his doctorate in physics at Princeton in 1957, under [John Wheeler](/positioning/persons/w/wheeler/). The thesis is the short version of a longer text, which Wheeler had shown to [Niels Bohr](/positioning/persons/b/bohr/) in Copenhagen without winning him over ([Peter Byrne](#byrne-2007)). From 1956 he worked on military planning at the Pentagon, and later in firms of his own. He died in 1982.
 
 ---
 
@@ -20,13 +20,13 @@ summary: "Hugh Everett was an American physicist who proposed that in quantum me
 
 **The measurement problem.** In the usual theory a system changes in two ways. Left alone it follows an equation, and all possible results are still open. When it is measured, it jumps to one of them, the *collapse*. But the theory does not say what counts as a measurement, Everett objected, and the observer is made of the same stuff as everything else ([1973](#everett-1973)).
 
-**The observer in the room** is Everett's example of this. Somebody measures something in a closed room and finds a result. Somebody else, outside, works out the state of the whole room by the equation, and in it all results are still there. Was it then decided only when the door was opened? The usual theory fails, Everett concluded, as soon as there is more than one observer ([1973](#everett-1973), written in 1956). [Eugene Wigner](/positioning/persons/w/wigner/) published a similar case in 1961, and it is now called *Wigner's friend*.
+**The observer in the room** is Everett's example of this. Somebody measures something in a closed room and finds a result. Somebody else, outside, works out the state of the whole room by the equation, and in it all results are still there. Was it then decided only when the door was opened? The usual theory fails, Everett concluded, as soon as there is more than one observer ([1973](#everett-1973), written in 1956). [Eugene Wigner](/positioning/persons/w/wigner/) published a similar case in 1961, and it is now called *Wigner's friend*. What other theories make of it is told under [relational quantum mechanics](/positioning/subjects/r/relational-quantum-mechanics/).
 
-**No collapse.** Everett's answer is that the equation always holds and for everything, observers and instruments included. One can then speak of the state of the whole universe, the *universal wave function*. He called this theory *pure wave mechanics* ([Jeffrey Barrett](#barrett-2023)).
+**Pure wave mechanics.** Everett's answer is that the equation always holds and for everything, observers and instruments included. One can then speak of the state of the whole universe, the *universal wave function*. As nothing is left in it but the wave and its equation, he called the theory *pure wave mechanics* ([Jeffrey Barrett](#barrett-2023)).
 
-**The relative state.** The parts of a whole have in general no state of their own, Everett held. One can only say in what state one part is *relative to* a given state of the rest ([1957](#everett-1957)). This is also Everett's answer to the case of the closed room. The observer outside is right that nothing has jumped. The one inside has a definite result, but only relative to one part of the whole, and relative to another part the other result. In neither part does the observer notice anything of the other result.
+**The relative state.** The parts of a whole have in general no state of their own, Everett held. One can only say in what state one part is *relative to* a given state of the rest ([1957](#everett-1957)). This is also Everett's answer to the case of the closed room. The observer outside is right that nothing has jumped. The one inside has a definite result, but only relative to one term of the state of the whole, and relative to another term the other result. In neither does the observer notice anything of the other result.
 
-**All branches are real.** The parts of the whole that belong to different results are called *branches*. None of them is more real than the rest, Everett held ([1957](#everett-1957)). His reason was that they could in principle still act on one another ([Barrett](#barrett-2023)).
+**Branches.** The terms of the whole state that belong to different results are called *branches*. None of them is more real than the rest, Everett held ([1957](#everett-1957)). His reason was that they could in principle still act on one another ([Barrett](#barrett-2023)).
 
 **Probability.** The theory as a whole knows no chance. But in a typical branch, Everett argued, the record of many measurements looks random and shows the frequencies that quantum mechanics predicts ([1957](#everett-1957)). To an observer it therefore looks as if chance ruled. In this way, he thought, his theory brings together [Albert Einstein](/positioning/persons/e/einstein/), who did not want chance in the laws, and Bohr ([1973](#everett-1973)).
 
@@ -40,11 +40,11 @@ summary: "Hugh Everett was an American physicist who proposed that in quantum me
 
 ## Criticism
 
-**If everything happens, nothing is more probable than anything else.** How can there be probability if all results occur? For [Lev Vaidman](#vaidman-2026) this is perhaps the most serious difficulty. The answers and the replies to them are told under [David Wallace](/positioning/persons/w/wallace-d/).
+**The meaning of probability.** How can there be probability if all results occur? For [Lev Vaidman](#vaidman-2026) this is perhaps the most serious difficulty. The answers and the replies to them are told under [David Wallace](/positioning/persons/w/wallace-d/).
 
-**It is not clear how the whole divides into branches.** This is the *preferred basis problem*. For Everett any way of dividing would do ([Barrett](#barrett-2023)). This is ambiguous, objected [H. Dieter Zeh](/positioning/persons/z/zeh/) ([1970](#zeh-1970)). Many now think that *decoherence* answers it, the process by which the surroundings of a large thing keep its different results from interfering with one another ([Vaidman](#vaidman-2026)).
+**The preferred basis problem** is the question how the whole divides into branches. It can be divided in many ways, and in most of them the branches do not look like the world we know. For Everett any way of dividing would do ([Barrett](#barrett-2023)). This is ambiguous, objected [H. Dieter Zeh](/positioning/persons/z/zeh/) ([1970](#zeh-1970)). Many now think that *decoherence* answers it, the process by which the surroundings of a large thing keep its different results from interfering with one another ([Vaidman](#vaidman-2026)).
 
-**The theory assumes too many worlds.** Nothing is added to the theory, its defenders answer, but something is taken away, the collapse ([Vaidman](#vaidman-2026)).
+**The number of worlds.** Critics object with *Ockham's razor*, the rule that one should not assume more things than necessary, and here is a vast number of worlds that nobody can observe. One can save on laws as well as on things, answers [Vaidman](#vaidman-2026). The theory, he says, keeps all the laws of quantum mechanics except the collapse, for him the most problematic of them.
 
 ---
 
@@ -56,8 +56,4 @@ summary: "Hugh Everett was an American physicist who proposed that in quantum me
 - <span id="everett-1957"></span>**Everett, Hugh, III** (1957). ["Relative state" formulation of quantum mechanics](https://doi.org/10.1103/RevModPhys.29.454). *Reviews of Modern Physics* 29(3): 454–462.
 - <span id="everett-1973"></span>**Everett, Hugh, III** (1973). [The theory of the universal wave function](https://www.pbs.org/wgbh/nova/manyworlds/pdf/dissertation.pdf). In [Bryce S. DeWitt](/positioning/persons/d/dewitt/) and Neill Graham (eds), *The Many-Worlds Interpretation of Quantum Mechanics*, 3–140. Princeton: Princeton University Press. Written in 1956.
 - <span id="vaidman-2026"></span>**[Vaidman, Lev](https://en.wikipedia.org/wiki/Lev_Vaidman)** (2026). [Many-worlds interpretation of quantum mechanics](https://plato.stanford.edu/entries/qm-manyworlds/). *Stanford Encyclopedia of Philosophy* (first published 24 March 2002; substantive revision 17 June 2026).
-- <span id="zeh-1970"></span>**[Zeh, H. Dieter](/positioning/persons/z/zeh/)** (1970). [On the interpretation of measurement in quantum theory](https://doi.org/10.1007/BF00708656). *Foundations of Physics* 1(1): 69–76. Quoted from the [author's copy](https://www.thp.uni-koeln.de/gravitation/zeh/FP70.pdf).
-
----
-
-See also: [Relational quantum mechanics](/positioning/subjects/r/relational-quantum-mechanics/)
+- <span id="zeh-1970"></span>**[Zeh, H. Dieter](/positioning/persons/z/zeh/)** (1970). [On the interpretation of measurement in quantum theory](https://doi.org/10.1007/BF00708656). *Foundations of Physics* 1(1): 69–76. [Author's copy](https://www.thp.uni-koeln.de/gravitation/zeh/FP70.pdf).

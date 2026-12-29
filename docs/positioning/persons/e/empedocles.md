@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-29
 title: "Empedocles (c. 494–c. 434 BCE)"
 description: "Empedocles: four roots of all things, Love and Strife, why nothing is born or dies, living things from parts, and like known by like."
 summary: "Empedocles was a Greek poet and philosopher of Sicily for whom everything is a mixture of earth, water, air and fire, joined by Love and parted by Strife."
@@ -12,37 +12,35 @@ summary: "Empedocles was a Greek poet and philosopher of Sicily for whom everyth
 
 {% include person-summary.html %}
 
-[Empedocles](https://en.wikipedia.org/wiki/Empedocles) lived in Acragas in Sicily in the fifth century BCE and died, according to Aristotle, at sixty. He is said to have been a doctor, a democrat and a worker of wonders, much of it a story spun from his own verses ([Scarlett Kingsley and Richard Parry](#kingsley-2024)). He wrote in verse, *On Nature* and *Purifications*, which some scholars take to be one poem ([Kingsley and Parry](#kingsley-2024)). About 550 lines are left, some on a papyrus published in [1999](#martin-1999).
+[Empedocles](https://en.wikipedia.org/wiki/Empedocles) lived in Acragas in Sicily in the fifth century BCE and died, according to Aristotle, at sixty. He is said to have been a doctor, a democrat and a worker of wonders, much of it a story spun from his own verses ([Scarlett Kingsley and Richard Parry](#kingsley-2024)). He wrote in verse, and two titles are known, *On Nature* and *Purifications*. Only fragments are left, some of them on a papyrus published in [1999](#martin-1999). Whether they come from one poem or two, and how what he says of nature fits with what he says of the soul, is debated ([Kingsley and Parry](#kingsley-2024)).
 
 ---
 
 ## Nature
 
-**The four roots.** All things, he held, consist of earth, water, air and fire. He called them *roots* and gave them the names of gods; *elements* is the later word. [Aristotle](#aristotle-1928b) says he was the first to speak of four.
+**The four roots.** All things, for Empedocles, consist of earth, water, air and fire. He called them *roots* and gave them the names of gods; *elements* is the later word. Earlier thinkers had mostly looked for one thing from which all others come. [Aristotle](#aristotle-1928b) says that Empedocles was the first to speak of four.
 
-**Nothing is born and nothing dies.** [Parmenides](/positioning/persons/p/parmenides/) had argued that what is cannot come to be or pass away. On [Patricia Curd](#curd-2020)'s account Empedocles granted this for the roots, but with four of them could still explain change: what we call birth and death is their mixing and coming apart ([John Burnet](#burnet-1920); [Curd](#curd-2020)). He is therefore counted among the [pluralists](/positioning/subjects/p/pluralism/).
+**Mixing and separation.** [Parmenides](/positioning/persons/p/parmenides/) had argued that what is cannot come to be or pass away. But plants and animals seem to do just that. Empedocles granted the argument for the roots, which always remain. What we call birth is their mixing, and what we call death their coming apart ([John Burnet](#burnet-1920); [Patricia Curd](#curd-2020)). With several roots he could thus explain change without anything new coming to be. He is therefore counted among the [pluralists](/positioning/subjects/p/pluralism/).
 
-**Love and Strife** are two forces, as lasting as the roots. Love joins what is unlike, and Strife drives it apart, so that like gathers with like ([Curd](#curd-2020)).
+**Love and Strife** are the two forces that mix and separate the roots. They last as long as the roots do. Love joins what is unlike, and Strife drives it apart, so that like gathers with like ([Curd](#curd-2020)). The two take turns. When Love has won, all is mixed into one *Sphere*. When Strife has won, all is separated, and then Love begins again. A world such as ours, with many different things in it, is found in between ([Kingsley and Parry](#kingsley-2024)).
 
-**The cosmic cycle.** Under Love all is mixed into one *Sphere*, under Strife all is separated, and so on in turn. Whether a world with living things arises once or twice in each turn is disputed ([Kingsley and Parry](#kingsley-2024)).
+**The first living things** came together from parts, as Empedocles tells it. Single limbs wandered about, heads without necks and arms without shoulders. Then they joined at random, and among what came of it were cattle with human faces ([Kingsley and Parry](#kingsley-2024)). In [Aristotle's report](#aristotle-1930) the combinations that happened to fit survived, and the others perished.
 
-**Living things from parts.** At first, in his account, there were single limbs that wandered about, heads without necks and arms without shoulders. Then they joined at random, giving creatures such as cattle with human faces ([Kingsley and Parry](#kingsley-2024)).
-
-**What fits survives.** In [Aristotle's report](#aristotle-1930), combinations that happened to fit survived, and the others perished. Aristotle himself rejects the view, since what happens by chance, he says, does not happen regularly. [Darwin](#darwin-1866) saw in Aristotle's passage natural selection foreshadowed, without naming Empedocles, and [David Sedley](#sedley-2016) reads the account as anticipating a kind of evolution by selection ([Kingsley and Parry](#kingsley-2024)).
+**Chance and survival.** Aristotle gives this report in order to reject it. Teeth grow in the right places nearly always, he says, and what happens by chance does not happen so regularly. Later readers found more in it. [Charles Darwin](#darwin-1866) saw natural selection foreshadowed in Aristotle's passage, without naming Empedocles. [David Sedley](#sedley-2016) too reads the account as anticipating a kind of evolution by selection ([Kingsley and Parry](#kingsley-2024)).
 
 ---
 
 ## Knowing and living
 
-**Like is known by like.** With the earth in us we see earth, with the fire in us fire. Things give off fine particles, *effluences*, that fit the openings, or pores, of the senses. We think above all with the blood around the heart, where, it seems, the four are most evenly mixed ([Kingsley and Parry](#kingsley-2024)).
+**Like is known by like.** With the earth in us we see earth, and with the fire in us fire. For this to happen the things must reach us. They give off fine particles, *effluences*, which enter through openings in our senses, or *pores*, if they are of the right size. We think above all with the blood around the heart, where, it seems, the four roots are most evenly mixed. To know is thus for Empedocles something that the body does, by the same mixing of roots as everything else ([Kingsley and Parry](#kingsley-2024)).
 
-**The wandering spirit.** In *Purifications* a spirit (*daimon*) that has shed blood is banished from the gods and must live through plants, animals and people. So, he taught, one should not kill or eat meat ([Kingsley and Parry](#kingsley-2024)).
+**The daimon and rebirth.** A *daimon* is a spirit that lives long among the gods. If it sheds blood, it is banished, and must live for a great length of time as plant, animal and human being, one after the other. Empedocles says that he is such an exile himself. So the animal that is killed for a meal may be a relative, and he taught that one should neither kill nor eat meat ([Kingsley and Parry](#kingsley-2024)).
 
 ---
 
 ## Criticism
 
-**No cause for the turn of the cycle.** Empedocles does not say why Love gives way to Strife and Strife to Love, objected Aristotle: he "mentions no cause of the change itself, except that things are so by nature" ([*Metaphysics*](#aristotle-1928b), III.4).
+**The cause of the cycle.** Why does Love give way to Strife, and Strife to Love? Empedocles does not say, objected Aristotle. He "mentions no cause of the change itself, except that things are so by nature" ([*Metaphysics*](#aristotle-1928b), III.4). Love and Strife explain what happens in each turn, but not why there are turns.
 
 ---
 
