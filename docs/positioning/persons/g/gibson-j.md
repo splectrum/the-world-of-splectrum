@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-29
 title: "James J. Gibson (1904–1979)"
 description: "James J. Gibson, American psychologist: direct perception, the optic array, invariants, optic flow, affordances and environment."
 summary: "James J. Gibson was an American psychologist who argued that an animal perceives its surroundings directly, as it moves about in them, and sees in them what it can do."
@@ -12,43 +12,37 @@ summary: "James J. Gibson was an American psychologist who argued that an animal
 
 {% include person-summary.html %}
 
-[Gibson](https://en.wikipedia.org/wiki/James_J._Gibson) was born in Ohio in 1904 and took his doctorate at Princeton in 1928, much influenced by Edwin Holt, a pupil of William James. At Smith College Kurt Koffka was his colleague. In the Second World War he worked on tests for choosing pilots ([Harry Heft](#heft-nd)). He went to Cornell in 1949 and died in 1979.
+[Gibson](https://en.wikipedia.org/wiki/James_J._Gibson) was born in Ohio in 1904 and took his doctorate at Princeton in 1928, much influenced by Edwin Holt, a pupil of William James. He taught at Smith College, where Kurt Koffka was his colleague. In the Second World War he worked on tests for choosing pilots ([Harry Heft](#heft-nd)). He went to Cornell in 1949 and died in 1979.
 
 ---
 
 ## Perception
 
-**The ecological approach** studies perception as something an animal does in its surroundings, not as a picture made in the head ([*The Ecological Approach to Visual Perception*](#gibson-1979), 1979). The school that grew from it is told under [ecological psychology](/positioning/subjects/e/ecological-psychology/).
+**Direct perception.** The image on the retina is small, flat and always changing. Many have therefore thought that the mind must work out from it what is really there. James Gibson denied this. The light around us already holds enough to tell an animal what is there, and perceiving is picking this up (*information pickup*; [*The Ecological Approach to Visual Perception*](#gibson-1979), 1979; [Harry Heft](#heft-nd)). To see is then something that an animal does as it moves about, and no picture is made in the head. The school that grew from this, and how these ideas hang together, is told under [ecological psychology](/positioning/subjects/e/ecological-psychology/).
 
-**Direct perception** is perceiving by picking up what is in the light, without working it out from a poor image. The light around us, he argued, already holds enough to tell us what is there ([Heft](#heft-nd); [Lorena Lobo and others](#lobo-2018)).
+**The ambient optic array** is what there is to be picked up. Light reaches every point from all sides, and the surfaces around give it an order. When the point moves, the order changes, but some things in it stay the same. These are the *invariants*. Two equal posts, for example, one near and one far, each cover the same amount of the texture of the ground, and so one can see that they are equal. The study of this order he called *ecological optics* ([1950](#gibson-1950); [Heft](#heft-nd)). In 1950 Gibson still started from the image on the retina. The optic array took its place in the years after ([Lorena Lobo and others](#lobo-2018)).
 
-**The ambient optic array** is the light that reaches a point from all sides, given an order by the surfaces around it. *Ecological optics* describes that order ([Lobo](#lobo-2018); [Heft](#heft-nd)).
+**Optic flow.** When we move forward, everything in view seems to stream outward from one point. This point is where we are heading. A pilot who lands an aeroplane can steer by it. Movement does not disturb seeing here, but tells the animal something that it could not see if it stood still ([Heft](#heft-nd)).
 
-**Invariants** are what stays the same in the changing light as we move. By picking these up, on his account, we perceive what is around us ([Heft](#heft-nd)).
+**Perceptual systems.** The senses had been treated as channels through which something flows in. For Gibson they are active: eyes, head and body search together, and a hand feels its way around a thing ([1966](#gibson-1966)). Whoever perceives the world in this way perceives themselves too, where they stand and how they move ([Lobo and others](#lobo-2018)).
 
-**Texture and size.** Two equal things cover an equal amount of the texture of the ground, near or far, so we can see that they are equal ([*The Perception of the Visual World*](#gibson-1950), 1950; [Heft](#heft-nd)). In that book the image on the retina was still his starting point ([Lobo](#lobo-2018)).
-
-**Optic flow** is the streaming of everything in view as we move, outward from the point we are heading for ([Heft](#heft-nd)).
-
-**Perceptual systems.** The senses, he argued, are not passive channels: eyes, head and body search together ([1966](#gibson-1966); [Lobo](#lobo-2018)). Perceiving and acting are for him one, and in perceiving the world we also perceive ourselves.
+**Perceptual learning.** If the light holds enough, what is there to learn? With his wife [Eleanor Gibson](/positioning/persons/g/gibson-e/) he answered that we learn to make finer distinctions (*differentiation*). Nothing is added to a poor input ([1955](#gibson-1955)). This became her subject, and is told on her page.
 
 ---
 
 ## The environment
 
-**The environment**, for an animal, consists of medium (air or water), substances (solid things) and the surfaces between them. Animal and environment make "an inseparable pair" ([1979](#gibson-1979); [Lobo](#lobo-2018)).
+**The environment** is not the world of physics, with its atoms and empty space. For an animal it consists of a *medium* in which it moves, air or water, of *substances*, and of the *surfaces* between them. For Gibson there is no environment without an animal that lives in it. The two make "an inseparable pair" ([1979](#gibson-1979); [Lobo and others](#lobo-2018)).
 
-**Affordances** are what the surroundings offer an animal, and they depend on the animal too: a seat is a seat only for legs of a certain length ([Heft](#heft-nd)). So what we see, as [Lobo and others](#lobo-2018) explain him, is not the height of a step in centimetres but whether we can climb it. The word is his own; the idea is close to Koffka's *demand character*, which he found too subjective ([Lobo](#lobo-2018)).
-
-**Perceptual learning**, he and his wife [Eleanor Gibson](/positioning/persons/g/gibson-e/) argued, is coming to make finer distinctions (*differentiation*), not adding to a poor input ([1955](#gibson-1955)).
+**Affordances** are what the surroundings offer an animal. A step affords climbing, and a seat affords sitting, but only for legs of a certain length ([Heft](#heft-nd)). So what we see first, he held, is not how high a step is in centimetres, but whether we can climb it ([Lobo and others](#lobo-2018)). An affordance is therefore neither only in the thing nor only in the animal. The word is Gibson's own. The idea is close to what [Kurt Koffka](https://en.wikipedia.org/wiki/Kurt_Koffka) had called the *demand character* of a thing, which Gibson found too subjective.
 
 ---
 
 ## Criticism
 
-**It explains nothing until we know what can be picked up**, [Jerry Fodor and Zenon Pylyshyn](#fodor-1981) argued. That a painting is a Leonardo is not, they say, a property of the light; we infer it ([Pablo Covarrubias](#covarrubias-2022)). [Michael Turvey and others](#turvey-1981) answered that laws of the environment set the limit. The objections and the answers are told under [ecological psychology](/positioning/subjects/e/ecological-psychology/#is-the-light-enough).
+**The limits of pickup.** That we pick something up explains nothing until it is said what can be picked up, argued [Jerry Fodor and Zenon Pylyshyn](#fodor-1981) (1981). Otherwise anything would count as picked up. That a painting is a Leonardo, they say, is no property of the light, and we infer it ([Pablo Covarrubias](#covarrubias-2022)). [Michael Turvey and others](#turvey-1981) answered that laws of the environment set the limit. The dispute is told under [ecological psychology](/positioning/subjects/e/ecological-psychology/#is-the-light-enough).
 
-**He underrated the task.** Perceiving needs far more complex processing than he saw, [David Marr](#marr-1982) argued. [William Warren](#warren-2012) replies that *direct* does not mean simple: it means that we are aware of the world, not of a picture of it.
+**The complexity of seeing.** Gibson came nearer than others to the right kind of theory, granted [David Marr](#marr-1982) (1982), but he greatly underrated how much calculation it takes to pick anything up. *Direct* does not mean simple, replies [William Warren](#warren-2012) (2012). It means that we are aware of the world, and not of a picture of it.
 
 ---
 
@@ -65,7 +59,3 @@ summary: "James J. Gibson was an American psychologist who argued that an animal
 - <span id="marr-1982"></span>**[Marr, David](https://en.wikipedia.org/wiki/David_Marr_(neuroscientist))** (1982). *Vision: A Computational Investigation into the Human Representation and Processing of Visual Information*. San Francisco: W. H. Freeman.
 - <span id="turvey-1981"></span>**[Turvey, M. T.](https://en.wikipedia.org/wiki/Michael_Turvey)**, R. E. Shaw, [E. S. Reed](https://en.wikipedia.org/wiki/Edward_S._Reed) and W. M. Mace (1981). [Ecological laws of perceiving and acting: in reply to Fodor and Pylyshyn (1981)](https://doi.org/10.1016/0010-0277%2881%2990002-0). *Cognition* 9(3): 237–304.
 - <span id="warren-2012"></span>**Warren, William H.** (2012). [Does this computational theory solve the right problem?](https://pmc.ncbi.nlm.nih.gov/articles/PMC3816718) *Perception* 41(9): 1053–1060.
-
----
-
-See also: [Enactivism](/positioning/subjects/e/enactivism/)

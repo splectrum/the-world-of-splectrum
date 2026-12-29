@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-29
 title: "Juan Luis Gastaldi"
 description: "Juan Luis Gastaldi, philosopher of language and formal science: structuralism behind word embeddings, types and tokenisation."
 summary: "Juan Luis Gastaldi is a philosopher who asks what the way computers handle language shows about language, and finds in it a hidden structure from which meaning comes."
@@ -18,31 +18,29 @@ summary: "Juan Luis Gastaldi is a philosopher who asks what the way computers ha
 
 ## Meaning and structure
 
-**The structuralist hypothesis**, as he calls it, is that the words around a word carry its meaning only because a hidden structure decides which meanings are possible. On this view units are not there first and then put together; they arise when a shapeless stream is cut up, sound and meaning at once ([2021a](#gastaldi-2021a)).
+**What word embeddings show.** A *word embedding* gives each word a list of numbers, learned from the words around it. Words with similar meanings receive similar numbers. For one well-known method this amounts to compressing a large table of words against their contexts, as [Omer Levy and Yoav Goldberg](#levy-2014) had shown. Gastaldi asks what theory of meaning follows from this success. The usual answer is that the meaning of a word is its use. His is [structuralism](/positioning/subjects/s/structuralism/), the line from [Ferdinand de Saussure](/positioning/persons/s/saussure/) and Louis Hjelmslev to [Zellig Harris](/positioning/persons/h/harris/) ([2021a](#gastaldi-2021a); [Harris](#harris-1954), 1954).
 
-**What word embeddings show.** A *word embedding* gives each word a list of numbers, learned from the words around it. For *word2vec*, a well-known method, this amounts to compressing a table of words against their contexts, as [Omer Levy and Yoav Goldberg](#levy-2014) showed. Gastaldi asks what theory of meaning follows. His answer is not the usual one, that meaning is use, but [structuralism](/positioning/subjects/s/structuralism/), from [Harris](/positioning/persons/h/harris/) back to [Saussure](/positioning/persons/s/saussure/) and Hjelmslev ([2021a](#gastaldi-2021a); [Harris](#harris-1954), 1954).
+**The structuralist hypothesis**, as he calls it, says why the neighbours of a word tell us something about its meaning. They do so only because a hidden structure decides which words can stand where. On this view there are no finished units that are then put together. Units arise when a shapeless stream is cut up, and sound and meaning are cut at once ([2021a](#gastaldi-2021a)). The wider argument is told under [category theory of language](/positioning/subjects/c/ct/category-theory-of-language/).
 
-**Game rather than tool.** Taking up [Wittgenstein](/positioning/persons/w/wittgenstein/)'s word, he calls language a *game*. It is less like a hammer, which each uses as they like, than like chess, where rules fix which moves count. Its rules are looser than those of chess, he adds, and play can make new ones ([2021a](#gastaldi-2021a)).
-
-**Paradigms as types.** A *paradigm* is a class of units that can replace one another in a place, such as *me*, *you* and *her*. In logic a *type* can be defined by what its members combine with. With Luc Pellissier he proposes to treat paradigms as such types ([2021b](#gastaldi-2021b)).
+**Language as a game.** One can think of words as tools that each speaker uses for their own ends. Gastaldi takes up another image, the *game* of [Ludwig Wittgenstein](/positioning/persons/w/wittgenstein/), and compares language to chess, where rules fix which moves count. What a piece is, one learns from the moves that it can make. The rules of language are looser than those of chess, he adds, and play can bring forth new ones ([2021a](#gastaldi-2021a)).
 
 ---
 
 ## Mathematics
 
-**Formal concepts.** A *formal concept* is a class of words together with the contexts they share, each fixing the other: the vowels among the letters, for instance. With [Bradley](/positioning/persons/b/bradley-td/) and [Terilla](/positioning/persons/t/terilla/) he draws such classes from a table of words and contexts, and the three argue that this supports a return to structuralism ([2024](#bradley-2024)). The mathematics is told under [category theory of language](/positioning/subjects/c/ct/category-theory-of-language/#formal-concepts-from-the-nucleus).
+**Paradigms as types.** A *paradigm* is a class of units that can replace one another in a place, such as *me*, *you* and *her*. It is a notion of the linguists. Logicians have a similar one, the *type*, which can be defined by what its members combine with. With Luc Pellissier Gastaldi proposes to treat paradigms as such types ([2021b](#gastaldi-2021b)). The structure of a language could then be written down in the form of a calculus, and would not remain hidden in a list of numbers.
 
-**Types and nuclei.** In a preprint with Samantha Jarvis, Thomas Seiller and Terilla, types from logic and *nuclei*, the structures in category theory that yield formal concepts, turn out, in their setting, to be the same objects ([2026a](#gastaldi-2026a)). The paper uses no language data.
+**Formal concepts** are another way to make the structure visible. A *formal concept* is a class of words together with the contexts that they share, and each of the two fixes the other. Among the letters the vowels are such a class. With [Tai-Danae Bradley](/positioning/persons/b/bradley-td/) and [John Terilla](/positioning/persons/t/terilla/) he draws such classes from a table of words and contexts ([2024](#bradley-2024)). A later preprint with Samantha Jarvis, Thomas Seiller and Terilla brings the two ways together. In the setting of that paper, which is pure mathematics, the types of logic and the structures behind formal concepts are the same objects ([2026a](#gastaldi-2026a)).
 
-**Tokenisation** is the cutting of text into the pieces a language model works with. With others he sets out the conditions under which this keeps the statistics of the text right ([2025](#gastaldi-2025)).
+**Tokenisation** is the cutting of text into the pieces with which a language model works. A model learns only from the pieces. With others Gastaldi asked whether the cutting spoils what is there to be learned, and set out the conditions under which the statistics of the text are kept ([2025](#gastaldi-2025)).
 
-**Signs and logic.** His doctorate argues that logic became mathematical by way of work on signs, with [Frege](/positioning/persons/f/frege/)'s project of a logic of content at its centre ([2014](#gastaldi-2014)).
+**Signs in the history of logic.** In the nineteenth century logic became a part of mathematics. His [doctorate](#gastaldi-2014) argues that this came about by way of work on signs. At its centre stands [Gottlob Frege](/positioning/persons/f/frege/), who wanted a logic of contents and not only of empty forms.
 
 ---
 
 ## Criticism
 
-**Form alone gives no meaning.** Meaning is the tie between words and what a speaker intends, so it cannot be learned from text alone, [Emily Bender and Alexander Koller](#bender-2020) argued in 2020 of language models in general. Gastaldi, Bradley and Terilla answer briefly that their mathematics supports the view that meaning cannot be separated from the formal structure of texts ([2024](#bradley-2024)).
+**Form and meaning.** Meaning is the tie between words and what a speaker intends, argued [Emily Bender and Alexander Koller](#bender-2020) (2020) of language models in general. It can therefore not be learned from text alone. Gastaldi, Bradley and Terilla answer briefly that their mathematics speaks for the other view, that meaning cannot be separated from the formal structure of texts ([2024](#bradley-2024)).
 
 ---
 

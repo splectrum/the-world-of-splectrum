@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Kurt Gödel (1906–1978)"
 description: "Kurt Gödel: the completeness and incompleteness theorems, Hilbert's program, the continuum hypothesis, Platonism, minds and machines, and time."
-summary: "Kurt Gödel was a logician who proved that no consistent formal system strong enough for arithmetic can settle every question that can be put in it."
+summary: "Kurt Gödel was an Austrian-born logician who proved that no consistent formal system strong enough for arithmetic can settle every question that can be put in it."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Gödel
@@ -24,11 +24,11 @@ summary: "Kurt Gödel was a logician who proved that no consistent formal system
 
 **Gödel numbering** is the device behind the proof. Every formula and every proof is given a number. Statements about proofs then become statements about numbers, and arithmetic can speak about itself ([Kennedy](#kennedy-2025)).
 
-**The second incompleteness theorem.** Such a system, if it is consistent, cannot prove its own consistency ([1931](#godel-1931)). Its consistency can still be proved by other means ([Panu Raatikainen](#raatikainen-2025)).
+**The second incompleteness theorem.** Such a system, if it is consistent, cannot prove its own consistency ([1931](#godel-1931)). A system in which one can trust must therefore be trusted for some other reason. Its consistency can still be proved by other means ([Panu Raatikainen](#raatikainen-2025)).
 
 **Hilbert's program.** [David Hilbert](/positioning/persons/h/hilbert/) wanted to show by simple and safe means that mathematics is free of contradictions. Gödel had set out to contribute to this. [John von Neumann](/positioning/persons/v/von-neumann/) concluded at once that the program could not be carried out: the safe means used until then were thought to be contained in the system, and the system cannot prove its own consistency. Gödel himself left open in 1931 that there might be safe means of another kind, and agreed only after some years ([Richard Zach](#zach-2023); [Kennedy](#kennedy-2025)).
 
-**Truth in arithmetic cannot be defined in arithmetic.** Gödel found this in 1930, on the way to his theorems, but did not publish it ([Raatikainen](#raatikainen-2025)). It is known as the theorem of [Alfred Tarski](/positioning/persons/t/tarski/).
+**The undefinability of truth.** Arithmetic can say of a formula that it can be proved. It cannot say of a formula that it is true. Gödel found this in 1930, on the way to his theorems, but did not publish it ([Raatikainen](#raatikainen-2025)). It is known as the theorem of [Alfred Tarski](/positioning/persons/t/tarski/).
 
 ---
 
@@ -36,7 +36,7 @@ summary: "Kurt Gödel was a logician who proved that no consistent formal system
 
 **The continuum hypothesis** says that no infinite set has a size between that of the whole numbers and that of the points on a line. Gödel showed that it can be added to the axioms of set theory without bringing in a contradiction that was not there before, and that the same holds for the *axiom of choice*, told under [Ernst Zermelo](/positioning/persons/z/zermelo/) ([1938](#godel-1938); [1940](#godel-1940)). For the proof he built a world of sets in which both are true (*constructible sets*). In 1963 [Paul Cohen](#cohen-1963) showed that neither follows from the other axioms, and so they are *independent* of them.
 
-**New axioms.** The continuum hypothesis is nevertheless either true or false, Gödel held, and new axioms should decide it ([1947](#godel-1947)). An axiom may also be accepted for its consequences, he wrote, as one accepts a theory in physics ([version of 1964](#godel-1947)). Whether the question has one answer is disputed ([Peter Koellner](#koellner-2013)).
+**New axioms.** The continuum hypothesis is nevertheless either true or false, Gödel held, and new axioms should decide it ([1947](#godel-1947)). An axiom may also be accepted for its consequences, he wrote, as one accepts a theory in physics ([version of 1964](#godel-1947)). Others hold that there are many worlds of sets, none of them the true one, and that the question then has no single answer ([Peter Koellner](#koellner-2013)).
 
 ---
 
@@ -44,7 +44,7 @@ summary: "Kurt Gödel was a logician who proved that no consistent formal system
 
 **Platonism.** Sets and concepts exist independently of us, Gödel held, and to assume them "is quite as legitimate as the assumption of physical bodies" ([1944](#godel-1944)). We know them, in his view, by an *intuition*: "we do have something like a perception also of the objects of set theory" ([1964](#godel-1947)). More is told under [mathematics as language](/positioning/subjects/l/language/formal-languages/mathematics-as-language/).
 
-**Mathematics is not syntax.** Mathematics does not follow from the rules of a language alone, Gödel argued ([1995b](#godel-1995b), written 1953–59). For him one must first show that such rules lead to no contradiction, and by the second theorem this needs more mathematics than the rules themselves give. He aimed at [Rudolf Carnap](/positioning/persons/c/carnap/). Whether this touches Carnap's view is disputed ([Hannes Leitgeb and André Carus](#leitgeb-2026)).
+**Mathematics and syntax.** Mathematics does not follow from the rules of a language alone, Gödel argued ([1995b](#godel-1995b), written 1953–59). For him one must first show that such rules lead to no contradiction, and by the second theorem this needs more mathematics than the rules themselves give. He aimed at [Rudolf Carnap](/positioning/persons/c/carnap/). Whether this touches Carnap's view is disputed ([Hannes Leitgeb and André Carus](#leitgeb-2026)).
 
 **Minds and machines.** From his theorems Gödel drew an either-or: either the human mind surpasses every finite machine, or there are problems of arithmetic that it can never solve ([1951](#godel-1995)). He believed the first, but knew that the theorems do not prove it ([Raatikainen](#raatikainen-2025)). [John Lucas](#lucas-1961) and [Roger Penrose](#penrose-1994) went further: for them the theorems alone show that the mind is no machine. This is told under [Penrose](/positioning/persons/p/penrose/).
 
@@ -60,9 +60,9 @@ summary: "Kurt Gödel was a logician who proved that no consistent formal system
 
 ## Criticism
 
-**Platonism leaves our knowledge unexplained**, objected [Paul Benacerraf](#benacerraf-1973) (1973). If numbers and sets act on nothing, how can we know anything about them?
+**Benacerraf's problem.** Platonism leaves our knowledge of mathematics unexplained, objected [Paul Benacerraf](#benacerraf-1973) (1973). We know of a tree because light comes from it to our eyes. If numbers and sets act on nothing, how can we know anything about them?
 
-**Time may pass all the same.** What holds in the rotating universe need not hold in ours, some object to the argument on time. Others object that time may pass even there ([Nicholas J. J. Smith](#smith-2024)).
+**The argument on time.** What holds in the rotating universe need not hold in ours, some object to the argument on time. Others object that time may pass even there ([Nicholas J. J. Smith](#smith-2024)).
 
 ---
 

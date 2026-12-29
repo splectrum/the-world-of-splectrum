@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-29
 title: "John J. Gumperz (1922–2013)"
 description: "John J. Gumperz, linguistic anthropologist: contextualization cues, interactional sociolinguistics, code-switching and the speech community."
 summary: "John J. Gumperz was a German-born American linguist and anthropologist who studied how people understand and misunderstand one another in talk."
@@ -18,41 +18,37 @@ summary: "John J. Gumperz was a German-born American linguist and anthropologist
 
 ## Talk
 
-**Interactional sociolinguistics** is the study of how people understand and misunderstand one another in talk across social groups, set out in [*Discourse Strategies*](#gumperz-1982) and [*Language and Social Identity*](#gumperz-1982b) (1982).
+**Contextualization cues** are small signals that show how words are to be taken, such as intonation, rhythm or a change of language. Speakers hardly notice them, and people who do not share them may misread each other ([1982a](#gumperz-1982); [Cynthia Gordon](#gordon-2021)). One case comes from a staff canteen at Heathrow in the 1970s. Indian and Pakistani women served there and offered "Gravy" with a falling tone. British customers expected a rising "Gravy?". What they heard was, as Deborah Tannen puts it, "This is gravy. Take it or leave it" ([Ben Zimmer](#zimmer-2013)). Each side thought the other rude, and neither knew why. The idea has a forerunner in the *metamessage* of [Gregory Bateson](/positioning/persons/b/bateson/) ([Levinson](#levinson-2015)).
 
-**Contextualization cues** are small signals, such as intonation, rhythm or a change of language, by which speakers show how their words are to be taken. People who do not share the signals may misread each other, he argued ([1982a](#gumperz-1982); [Cynthia Gordon](#gordon-2021)). One case, from the mid-1970s, is a staff canteen at Heathrow, where Indian and Pakistani women offered "Gravy" with a falling tone. British customers, used to a rising "Gravy?", heard, as Deborah Tannen puts it, "This is gravy. Take it or leave it" ([Ben Zimmer](#zimmer-2013)). The idea of the cue has a forerunner in [Bateson](/positioning/persons/b/bateson/)'s *metamessage* ([Levinson](#levinson-2015)).
+**Conversational inference** is the other side of this. A listener has to work out what is meant, and the words alone do not settle it. The cues help, together with what the listener takes the situation to be: a chat, a joke, an examination ([1982a](#gumperz-1982); [Gordon](#gordon-2021)). The study of talk in this way, above all between social groups, is called *interactional sociolinguistics*. Gumperz and others set it out in [*Language and Social Identity*](#gumperz-1982b) (1982).
 
-**Conversational inference** is how listeners work out what is meant, from such cues and from what they take the situation to be ([1982a](#gumperz-1982); [Gordon](#gordon-2021)).
+**Crosstalk and gatekeeping.** Misreading does the most harm where one side has power. A *gatekeeper* decides in a short interview who gets a job or a benefit. Immigrants are easily underrated there, Gumperz argued, because their cues are misread. This was the subject of the BBC film *Crosstalk*, for which he and others wrote the [background notes](#gumperz-1979) (1979; [Hanks and others](#hanks-nd)).
 
-**Crosstalk and gatekeeping.** A *gatekeeper*'s short interview can decide over a job or a benefit, and there, he argued, immigrants are easily underrated: the subject of the BBC film *Crosstalk*, for which he and others wrote the [background notes](#gumperz-1979) (1979; [Hanks and others](#hanks-nd); [Levinson](#levinson-2015)).
+**Linguistic relativity** is the idea that the language people speak shapes how they think. Gumperz carried it over from words and grammar to talk. If cues differ between groups, two people can speak the same language and still draw different meanings from the same words ([*Rethinking Linguistic Relativity*](#gumperz-1996), 1996; [Levinson](#levinson-2015)). The wider debate is told under [language and thought](/positioning/subjects/l/language/language-and-thought/).
 
 ---
 
 ## Languages and groups
 
-**The speech community** is for Gumperz made of people who talk with one another regularly and share norms of how to speak; they may use several languages. Their *verbal repertoire* is all the ways of speaking they have to choose from ([1968](#gumperz-1968)).
+**The speech community.** One might think that a community of speakers is made up of those who share a language. For Gumperz it is made up of people who talk with one another regularly and share norms of how to speak. They may use several languages. All the ways of speaking from which they can choose are their *verbal repertoire* ([1968](#gumperz-1968)).
 
-**Code-switching** is going from one language or dialect to another within one conversation. Gumperz argued that it has a purpose in the talk and is not random ([1982a](#gumperz-1982)).
+**Code-switching** is going from one language or dialect to another within one conversation. It had often been taken for carelessness or a lack of words. Gumperz argued that it has a purpose ([1982a](#gumperz-1982)). With Jan-Petter Blom he described how people in the Norwegian village of Hemnesberget use both a local dialect and standard Norwegian. *Situational* switching goes with a change of setting, as when a stranger joins. In *metaphorical* switching the setting stays the same, and the change itself says something, for example that the talk now turns to business ([1972](#blom-1972)).
 
-**Situational and metaphorical switching.** Jan-Petter Blom and Gumperz described the Norwegian village of Hemnesberget as using a local dialect and standard Norwegian. A *situational* change goes with a change of setting; a *metaphorical* one adds a meaning while the setting stays the same ([1972](#blom-1972)). Scholars have doubted that this is a true picture of a Norwegian community, [Helge Sandøy](#sandoy-2011) reports.
+**Dialect and social networks.** Who takes over whose way of speaking? In Khalapur, an Indian village of 31 castes, Gumperz found four dialects. People of different castes worked together every day, and yet kept their own. A dialect was passed on only between friends ([1958](#gumperz-1958)). The kind of tie counts, and not how often people meet. This brought the study of networks into sociolinguistics ([Levinson](#levinson-2015)).
 
-**Dialect and social networks.** In Khalapur, an Indian village of 31 castes, there were four dialects. Working together did not pass a dialect on; friendship did ([1958](#gumperz-1958)). [Levinson](#levinson-2015) credits him with bringing the promise of network analysis to sociolinguistics.
+**Convergence** is the growing alike of languages that are used side by side. In Kupwar, another Indian village, people had spoken several unrelated languages for centuries. Sentences in them came to be built in nearly the same way, so that one could be turned into another word by word. The words themselves stayed different, and with them the groups ([with Robert Wilson](#gumperz-1971), 1971).
 
-**Convergence.** In Kupwar, in India, languages used side by side every day grew alike in structure but kept their own words ([with Robert Wilson](#gumperz-1971), 1971).
-
-**The ethnography of communication**, the study of how a community uses speech, was the programme of [Dell Hymes](/positioning/persons/h/hymes/). Together they edited two collections that set it out ([1964](#gumperz-1964); [1972](#gumperz-1972)).
-
-**Linguistic relativity** is the idea that the language people speak shapes how they think. Gumperz carried it over to talk: if cues differ between groups, so do the meanings people draw from the same words. The idea is explored in [*Rethinking Linguistic Relativity*](#gumperz-1996), edited with Stephen Levinson (1996; [Levinson](#levinson-2015); [Language and thought](/positioning/subjects/l/language/language-and-thought/)).
+**The ethnography of communication** studies how a community uses speech: who may speak, when, and in what way. It was the programme of [Dell Hymes](/positioning/persons/h/hymes/), who edited two collections about it together with Gumperz ([1964](#gumperz-1964); [1972](#gumperz-1972)).
 
 ---
 
 ## Criticism
 
-**Misunderstanding is often a failure of goodwill.** What is often presented as a language problem is a breach of goodwill in talk: how much a native speaker will repair depends crucially on things other than language, [Rajendra Singh and others](#singh-1988) argued in 1988.
+**Goodwill.** A native speaker who wants to understand can repair a great deal. What passes for a problem of language is therefore often a lack of goodwill, argued [Rajendra Singh and others](#singh-1988) (1988). To speak of different cues can hide this.
 
-**The cue is shown more than defined.** His tools are mixed, and the notion is made clear by examples rather than analysis, [Levinson](#levinson-1997) wrote in 1997.
+**The definition of the cue.** Gumperz shows by examples what a cue is, and hardly analyses it, wrote [Stephen Levinson](#levinson-1997) (1997). Very different things fall under the word.
 
-**Convergence is not so neat.** Back in Kupwar, [Sonal Kulkarni-Joshi](#kulkarni-joshi-2016) (2016) found more variation and questioned the method of the study.
+**The villages revisited.** [Sonal Kulkarni-Joshi](#kulkarni-joshi-2016) (2016) went back to Kupwar. She found more variation than the study of 1971 reports, and questions its method. On the Norwegian village too it has been doubted that the picture is true, as [Helge Sandøy](#sandoy-2011) reports (2011).
 
 ---
 

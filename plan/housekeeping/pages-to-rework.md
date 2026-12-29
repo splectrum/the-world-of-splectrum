@@ -34,7 +34,7 @@ Paths under `docs/positioning/subjects/`. The site review's own findings on thes
 | 22 | g/git/the-object-model | Clear, terms glossed; small faults: packfiles, zlib unexplained, "makes integrity intrinsic", Torvalds' account without entry. |
 | 15 | d/darwinism/index | Sound hub; list form right; opening paragraph thin, repeats summary, no principal names beyond Darwin. |
 
-## Repairs from the quality review of 2026-12-27 (10)
+## Repairs from the quality review of 2026-12-27 (9)
 
 Pages the quality review (`reviews/quality-review-2026-12.md`) put at *repair* that were not on this list. Its other four repairs are above: critiques of progress, historical time, the URI landing and the URI syntax. Mean of aspects 1–7 on its 1–5 rubric; the slice briefing has the detail.
 
@@ -49,7 +49,6 @@ Pages the quality review (`reviews/quality-review-2026-12.md`) put at *repair* t
 | 4.00 | l/language/information/signals-and-codes | 33% quotation, "in the words of the entry" throughout; self-narration. |
 | 4.00 | c/ct/category-theory-of-language | 55 quoted passages, 30% of the words; paper titles and venues in the text. Plain wording largely on the person pages. |
 | 4.43 | p/pluralism/index | Introduction never says what pluralism is; entries narrate the pieces instead of naming ideas. |
-| 4.57 | persons: c/cronin | Three quarters of the body retells the assembly theory subject, an example word for word. Cut to headline, summary, pointer. |
 
 ## Subject pages that lost something in their rework (3)
 

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-29
 title: "Jay Garfield (1955–)"
 description: "Jay Garfield, philosopher: Nāgārjuna's Fundamental Wisdom of the Middle Way, emptiness, two truths, dialetheism and cross-cultural philosophy."
 summary: "Jay Garfield is an American philosopher who reads the Buddhist thinkers of India and Tibet as partners in present-day philosophy."
@@ -20,15 +20,17 @@ summary: "Jay Garfield is an American philosopher who reads the Buddhist thinker
 
 ***The Fundamental Wisdom of the Middle Way*** ([1995](#garfield-1995)) is his translation of the *Mūlamadhyamakakārikā*, the main work of [Nāgārjuna](/positioning/persons/n/nagarjuna/), with a philosophical commentary. With Geshe Ngawang Samten he also translated the great commentary on it by the Tibetan philosopher Tsongkhapa ([2006](#garfield-2006)). Nāgārjuna's school is told under [Madhyamaka](/positioning/subjects/m/madhyamaka/).
 
-**Emptiness** (*śūnyatā*) is on Garfield's reading the lack of *intrinsic existence*. Things do not exist by themselves, but in dependence on causes, on parts and on our concepts. Emptiness is not a lack of existence, and it is always emptiness *of* something, he explains after Tsongkhapa, as a room may be empty of elephants and not of people. To depend on other things is for him the only way to be real, and so Madhyamaka is no *nihilism*. It says how things exist, and not that they do not ([*Madhyamaka is not nihilism*](#garfield-nihilism)).
+**Emptiness** (*śūnyatā*) is on Garfield's reading the lack of *intrinsic existence*. Things do not exist by themselves, but in dependence on causes, on parts and on our concepts. Emptiness is not a lack of existence, and it is always emptiness *of* something, he says with Tsongkhapa. A room, for example, may be empty of elephants and not of people. To depend on other things is for him the only way to be real, and so Madhyamaka is no *nihilism*. It says how things exist, and not that they do not ([*Madhyamaka is not nihilism*](#garfield-nihilism)).
 
-**The emptiness of emptiness.** Emptiness too is empty: it is no deeper reality that lies under things ([Garfield and Priest](#garfield-2003), 2003). Garfield's commentary says the same of relations, with *inherent* for *intrinsic*: "Not only are compounded phenomena empty of inherent existence, but so is the relation among their constituents" (quoted by [Benson](#benson-2026)).
+**The emptiness of emptiness.** Emptiness too is empty: it is no deeper reality that lies under things ([Garfield and Priest](#garfield-2003), 2003). If it were such a reality, there would be one thing after all that exists by itself. That things are empty is therefore only another way of saying that they depend on one another.
 
 **The two truths.** Buddhist philosophers distinguish *conventional truth*, that of everyday life, from *ultimate truth*, that everything is empty. For Garfield conventional truth is really truth. That one drives on the left in Australia rests on agreement, and it is true. The two truths are not about two worlds. Whoever looks for the ultimate nature of things finds only that they have none, and is back among everyday things. That there is no hidden depth is perhaps the most important thing that Western philosophy can learn from Nāgārjuna, he and Priest think ([2003](#garfield-2003)).
 
+**The self and the person.** We are not selves, nor do we have any, Garfield argues in [*Losing Ourselves*](#garfield-2022) (2022), but we are persons. A *self* would be something that stands behind body and mind, owns them and stays the same. A *person* is made up of many things and exists through our habits and our life with others. To believe in the self makes us selfish, he holds. The arguments draw on [Candrakīrti](/positioning/persons/c/candrakirti/) and [David Hume](/positioning/persons/h/hume/) ([Evan Thompson](#thompson-2022)). Thompson himself, one of those whom the book criticises, objects that philosophers who speak of a self today mostly mean something much weaker.
+
 ---
 
-## Contradictions that are true
+## Dialetheism
 
 **Dialetheism** is the view that some contradictions are true. Graham Priest defends it for the limits of thought. Whoever draws such a limit must already think of what lies beyond it, a difficulty known from [Ludwig Wittgenstein](/positioning/persons/w/wittgenstein/).
 
@@ -50,13 +52,12 @@ summary: "Jay Garfield is an American philosopher who reads the Buddhist thinker
 
 **Argument or cure.** To read Nāgārjuna as a philosopher who proves doctrines is to miss him, objects [C. W. Huntington](#huntington-2007) (2007), since he says himself that he puts forward no thesis. What he wants is that we give up the wish for certainty. Garfield has [replied](#garfield-2008) (2008).
 
-**What is called philosophy.** Philosophy began with [Plato](/positioning/persons/p/plato/) and seeks the truth by argument, objects [Nicholas Tampio](#tampio-2016) (2016) to the article of 2016. Whoever gives the name to everything that is wise and good takes from philosophy what is its own.
+**What is called philosophy.** Philosophy began with [Plato](/positioning/persons/p/plato/) and seeks the truth by argument, objects [Nicholas Tampio](#tampio-2016) (2016) to the article. Whoever gives the name to everything that is wise and good takes from philosophy what is its own.
 
 ---
 
 ## References
 
-- <span id="benson-2026"></span>**Benson, Peter** (2026). [Helgoland by Carlo Rovelli](https://philosophynow.org/issues/175/Helgoland_by_Carlo_Rovelli). *Philosophy Now* 175.
 - <span id="deguchi-2013"></span>**Deguchi, Yasuo**, Jay L. Garfield and [Graham Priest](https://en.wikipedia.org/wiki/Graham_Priest) (2013a). [How we think Mādhyamikas think: a response to Tom Tillemans](https://doi.org/10.1353/pew.2013.0038). *Philosophy East and West* 63(3): 426–435.
 - <span id="deguchi-2013b"></span>**Deguchi, Yasuo**, Jay L. Garfield and [Graham Priest](https://en.wikipedia.org/wiki/Graham_Priest) (2013b). [Does a table have Buddha-nature?](https://doi.org/10.1353/pew.2013.0030) *Philosophy East and West* 63(3): 387–398.
 - <span id="garfield-1995"></span>**Garfield, Jay L.** (1995). [*The Fundamental Wisdom of the Middle Way: Nāgārjuna's Mūlamadhyamakakārikā*](https://doi.org/10.1093/oso/9780195103175.001.0001), translation and commentary. New York: Oxford University Press.
@@ -65,9 +66,11 @@ summary: "Jay Garfield is an American philosopher who reads the Buddhist thinker
 - <span id="garfield-2008"></span>**Garfield, Jay L.** (2008). [Turning a Madhyamaka trick: reply to Huntington](https://doi.org/10.1007/s10781-008-9045-9). *Journal of Indian Philosophy* 36(4): 507–527.
 - <span id="garfield-2015"></span>**Garfield, Jay L.** (2015). [*Engaging Buddhism: Why It Matters to Philosophy*](https://doi.org/10.1093/acprof:oso/9780190204334.001.0001). New York: Oxford University Press.
 - <span id="garfield-2016"></span>**Garfield, Jay L.** and [Bryan W. Van Norden](https://en.wikipedia.org/wiki/Bryan_W._Van_Norden) (2016). [If philosophy won't diversify, let's call it what it really is](https://www.nytimes.com/2016/05/11/opinion/if-philosophy-wont-diversify-lets-call-it-what-it-really-is.html). *The New York Times*, The Stone, 11 May 2016.
+- <span id="garfield-2022"></span>**Garfield, Jay L.** (2022). *Losing Ourselves: Learning to Live without a Self*. Princeton: Princeton University Press.
 - <span id="garfield-method"></span>**Garfield, Jay L.** [Two truths and method](https://jaygarfield.org/wp-content/uploads/2014/01/garfield_two_truths1.pdf). Author's copy.
 - <span id="garfield-nihilism"></span>**Garfield, Jay L.** [Madhyamaka is not nihilism](https://jaygarfield.org/wp-content/uploads/2014/01/garfield_nihilism1.pdf). Author's copy.
 - <span id="goodman-2015"></span>**Goodman, Charles** (2015). [Review of Jay L. Garfield, *Engaging Buddhism*](https://ndpr.nd.edu/reviews/engaging-buddhism-why-it-matters-to-philosophy/). *Notre Dame Philosophical Reviews*, 1 September 2015.
 - <span id="huntington-2007"></span>**Huntington, C. W., Jr.** (2007). [The nature of the Mādhyamika trick](https://doi.org/10.1007/s10781-007-9018-4). *Journal of Indian Philosophy* 35(2): 103–131.
 - <span id="tampio-2016"></span>**Tampio, Nicholas** (2016). [Not all things wise and good are philosophy](https://aeon.co/ideas/not-all-things-wise-and-good-are-philosophy). *Aeon*, 13 September 2016.
+- <span id="thompson-2022"></span>**[Thompson, Evan](https://en.wikipedia.org/wiki/Evan_Thompson)** (2022). [Review of *Losing Ourselves*](https://ndpr.nd.edu/reviews/losing-ourselves-learning-to-live-without-a-self/). *Notre Dame Philosophical Reviews*, 19 November 2022.
 - <span id="tillemans-2009"></span>**[Tillemans, Tom J. F.](https://en.wikipedia.org/wiki/Tom_Tillemans)** (2009). [How do Mādhyamikas think? Notes on Jay Garfield, Graham Priest, and paraconsistency](https://doi.org/10.1093/acprof:oso/9780195381559.003.0007). In *Pointing at the Moon*. New York: Oxford University Press, 83–97.

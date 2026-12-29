@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-29
 title: "Murray Gell-Mann (1929–2019)"
 description: "Murray Gell-Mann, physicist: strangeness, the Eightfold Way, quarks and colour, effective complexity, schemata, frozen accidents and decoherent histories."
 summary: "Murray Gell-Mann was an American physicist who brought order into the elementary particles, and later studied how complex things grow out of simple laws and chance."
@@ -18,15 +18,19 @@ summary: "Murray Gell-Mann was an American physicist who brought order into the 
 
 ## Order among the particles
 
+**The renormalisation group.** How strong is the charge of an electron? That depends on how close one looks, Gell-Mann and Francis Low showed in 1954. Empty space around the charge screens it, and the nearer one comes, the stronger it appears. Their equations say how such a quantity changes with the distance. Ernst Stueckelberg and André Petermann had found something similar a little earlier ([Jain and Wadia](#jain-2019)). The method later became important far beyond particle physics.
+
 **Strangeness** is a number that Gell-Mann gave to each particle in [1953](#gell-mann-1953), to explain why some new particles were easily made and yet lived long. The strong force, which makes them, leaves the sum of these numbers as it is. So it can make strange particles only several at a time, and cannot break up a single one. The weak force can, but it is slow. Tadao Nakano and Kazuhiko Nishijima found this independently ([Jain and Wadia](#jain-2019)).
 
 **The Eightfold Way** is the arrangement of the particles in families, among them families of eight and of ten, by a symmetry that mathematicians call SU(3) ([1961](#gell-mann-1961)). In one family of ten a place was empty. Gell-Mann predicted the particle that belonged there, the *omega-minus*, with its mass, and it was found in 1964. [Yuval Ne'eman](#neeman-1961) had found the scheme independently.
 
-**Quarks** are the parts of which protons, neutrons and similar particles consist. The families follow if there are three kinds of them, Gell-Mann showed in [1964](#gell-mann-1964). The name goes back to a line in *Finnegans Wake*. [George Zweig](#zweig-1964) had the same idea independently. Whether quarks exist was at first open. Gell-Mann called them mathematical, by which he meant, he said later, that they can never be seen singly (*confinement*; [conversation of 1997](https://www.webofstories.com/play/10667)). Zweig reads the papers of the time as doubting that they exist ([2010](#zweig-2010)). In the late 1960s experiments at Stanford showed small hard things inside the proton. [Richard Feynman](/positioning/persons/f/feynman/) called them *partons*, and they were later identified with quarks.
+**Quarks** are the parts of which protons, neutrons and similar particles consist. The families follow if there are three kinds of them, Gell-Mann showed in [1964](#gell-mann-1964). The name goes back to a line in *Finnegans Wake*. [George Zweig](#zweig-1964) had the same idea independently.
 
-**Colour** is a property of quarks, with three values, from which the strong force arises. It has nothing to do with seeing. Others had proposed such a property from 1964 on ([Greenberg](#greenberg-2008)). Yoichiro Nambu had taken it for the source of a force. Gell-Mann and Harald Fritzsch made this into a theory in 1972, in which *gluons* carry the force, and Heinrich Leutwyler joined them for the details ([1973](#fritzsch-1973); [Fritzsch](#fritzsch-2012)). The theory is called *quantum chromodynamics*. That quarks are nearly free when they are very close together (*asymptotic freedom*) was shown by others in 1973.
+**Whether quarks exist** was at first open. Gell-Mann called them mathematical, by which he meant, he said later, that they can never be seen singly (*confinement*). Zweig reads the papers of the time as doubting that they exist ([2010](#zweig-2010)). In the late 1960s experiments at Stanford showed small hard things inside the proton. [Richard Feynman](/positioning/persons/f/feynman/) called them *partons*, and they were later identified with quarks.
 
-**The V−A theory** gives one form to all processes of the weak force, by which particles decay. Gell-Mann proposed it with Feynman in [1958](#feynman-1958). George Sudarshan and Robert Marshak had it independently and earlier ([Jain and Wadia](#jain-2019)).
+**Colour** is a property of quarks, with three values, from which the strong force arises. It has nothing to do with seeing. Others had proposed such a property from 1964 on ([Greenberg](#greenberg-2008)). Gell-Mann and Harald Fritzsch made of it a theory in which *gluons* carry the force between the quarks, as light does between electric charges ([1973](#fritzsch-1973), with Heinrich Leutwyler; [Fritzsch](#fritzsch-2012)). It is called *quantum chromodynamics*. The force grows weak when quarks are very close together, as others showed in the same year, and so in fast collisions they behave almost as if they were free.
+
+**The V−A theory** gives one form to all processes of the weak force, by which particles decay. In 1957 experiments had shown that this force tells left from right, and the theory builds this in. Gell-Mann proposed it with Feynman in [1958](#feynman-1958). George Sudarshan and Robert Marshak had it independently and earlier ([Jain and Wadia](#jain-2019)).
 
 ---
 
@@ -36,11 +40,11 @@ summary: "Murray Gell-Mann was an American physicist who brought order into the 
 
 **Complex adaptive systems** are for Gell-Mann systems that find what is regular in what they meet, compress it into a *schema*, a kind of rule of thumb, and act on it. Several schemata compete, and those that do better remain. A child that learns, biological evolution and science all work in this way. [John Holland](/positioning/persons/h/holland/) thinks rather of many *adaptive agents* that act on one another.
 
-**Frozen accidents** are chance events whose outcomes last, and on which much is then built. Henry VIII became king of England because his elder brother died, and all the coins and documents with his name go back to that. The basic laws of physics are therefore not enough to explain the world, Gell-Mann holds. One must also know what has happened, and the accumulation of such accidents is what gives the world its effective complexity ([1995b](#gell-mann-1995b)).
+**Frozen accidents** are chance events whose outcomes last, and on which much is then built. Henry VIII became king of England because his elder brother died, and all the coins and documents with his name go back to that. The basic laws of physics are therefore not enough to explain the world, Gell-Mann holds. One must also know what has happened, and the accumulation of such accidents is what gives the world its effective complexity ([1995b](#gell-mann-1995b)). [Francis Crick](/positioning/persons/c/crick/) had used the same words in 1968 for the genetic code.
 
 ---
 
-## Quantum mechanics without an outside observer
+## Quantum mechanics
 
 **Decoherent histories**, or *consistent histories*, is an account of quantum mechanics that gives probabilities to whole courses of events, whether or not anything is measured ([Gell-Mann and Hartle](#gell-mann-1990), 1990). The usual account says what somebody will find who measures from outside, and there is nothing outside the universe. Two histories can have probabilities only if they no longer interfere with each other (*decoherence*). For large things this is nearly always so. A planet, for example, is constantly hit by the faint radiation that fills space. Observers are on this account systems inside the universe, which make use of what is regular in it. Robert Griffiths and Roland Omnès had begun this approach ([Griffiths](#griffiths-2024)), and the two authors also built on [Hugh Everett](/positioning/persons/e/everett/).
 
@@ -48,9 +52,9 @@ summary: "Murray Gell-Mann was an American physicist who brought order into the 
 
 ## Criticism
 
-**Regularities depend on interests.** What counts as a regularity depends on what one wants to know, objects [James McAllister](#mcallister-2003) (2003), so that effective complexity is no fixed quantity of a thing. Gell-Mann had granted that it depends in part on who describes the thing.
+**What counts as a regularity.** What counts as a regularity depends on what one wants to know, objects [James McAllister](#mcallister-2003) (2003), so that effective complexity is no fixed quantity of a thing. Gell-Mann had granted that it depends in part on who describes the thing.
 
-**Too many histories.** The same world can be divided into very many sets of histories that do not fit together, and the theory does not say in which of them we live, object [Fay Dowker and Adrian Kent](#dowker-1996) (1996). This would be a fault, answers [Griffiths](#griffiths-2024), only if there had to be one correct set.
+**The choice among sets of histories.** The same world can be divided into very many sets of histories that do not fit together, and the theory does not say in which of them we live, object [Fay Dowker and Adrian Kent](#dowker-1996) (1996). This would be a fault, answers [Griffiths](#griffiths-2024), only if there had to be one correct set.
 
 ---
 

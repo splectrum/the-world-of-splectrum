@@ -36,13 +36,13 @@ summary: "Nelson Goodman was an American philosopher who held that there is no s
 
 **Exemplification** is a second way of referring, in which a thing refers to a quality that it has itself. A tailor's sample refers in this way to its colour. A painting that expresses sadness is sad by metaphor, and refers to that sadness.
 
-**Notation.** The signs of a musical score are separate from one another, and one can always tell which sign it is. The score therefore fixes what counts as the work. It follows that a dull performance without mistakes is the work, and a brilliant one with a single wrong note is not. This is much disputed.
+**Notation.** The signs of a musical score are separate from one another, and one can always tell which sign it is. The score therefore fixes what counts as the work. It follows that a dull performance without mistakes is the work, and a brilliant one with a single wrong note is not. This has met with much objection ([Giovannelli](#giovannelli-2017)). Goodman granted that it goes against how people speak, but if one wrong note is allowed, he replied, one can go step by step from Beethoven to *Three Blind Mice*.
 
 **Density and repleteness.** In a picture there is always a possible mark between two marks (*density*), and so the smallest difference may count. The same line can be a tracing of the heartbeat or a mountain in a drawing by Hokusai. In the drawing far more of its features count, its thickness and its colour too. This is its *repleteness*.
 
-**Autographic and allographic arts.** An art is *autographic* if its works can be forged, as paintings can. Music is *allographic*: every correct performance is a genuine one.
+**Autographic and allographic arts.** Why can one forge a Rembrandt but not a symphony by Haydn? An art is *autographic* if its works can be forged, as paintings can. Music is *allographic*: every correct performance is a genuine one.
 
-**Art as a way of knowing.** The arts discover and enlarge our knowledge no less than the sciences do, and so the theory of art belongs to the theory of knowledge. In place of "What is art?" Goodman asks "When is art?": when does something work as a symbol in these ways?
+**Art as a way of knowing.** For Goodman the arts discover and enlarge our knowledge no less than the sciences do, and so the theory of art belongs to the theory of knowledge. In place of "What is art?" Goodman asks "When is art?": when does something work as a symbol in these ways?
 
 ---
 
@@ -50,7 +50,7 @@ summary: "Nelson Goodman was an American philosopher who held that there is no s
 
 **Worldmaking.** For Goodman two versions of the world can each be right and still not be reconciled with each other. There is no neutral world behind them by which to decide: "We cannot test a version by comparing it with a world undescribed, undepicted, unperceived" ([*Ways of Worldmaking*](#goodman-1978), 1978). Statements that conflict and are both true are true of different worlds, and these worlds are actual and not merely possible. They are not made from nothing. Worldmaking always starts from worlds that are already there, and makes them over. Goodman names five ways: taking apart and putting together, giving weight, ordering, leaving out and adding, and changing the shape ([de Donato](#donato-2009)).
 
-**Rightness.** Truth belongs only to statements. A picture or a piece of music can be right without being true, and truth is for Goodman one kind of rightness. Not every version will do. A right version has to fit the words and practices that have proved themselves, and be coherent and simple. False versions make no world. The outcome, he says, can perhaps be described as "a radical relativism under rigorous restraints".
+**Rightness.** For Goodman truth belongs only to statements. A picture or a piece of music can be right without being true, and truth is for Goodman one kind of rightness. Not every version will do. A right version has to fit the words and practices that have proved themselves, and be coherent and simple. False versions make no world. The outcome, he says, can perhaps be described as "a radical relativism under rigorous restraints".
 
 **Irrealism** is his name for the whole position. It does not say that nothing is real. It says that nothing can be said of a world apart from its versions, and that a reality beneath them would have no features and do no work ([1984](#goodman-1984); [Cohnitz and Rossberg](#cohnitz-2024)).
 
@@ -58,9 +58,9 @@ summary: "Nelson Goodman was an American philosopher who held that there is no s
 
 ## Criticism
 
-**Are things made too?** That versions are made is easy to accept, objected [Israel Scheffler](#scheffler-1979) (1979), but not that the things they refer to are made. Goodman replied ([1980](#goodman-1980)) that a version and its world do differ, but that this gives us no world apart from all versions. And to make something need not mean to shape a material: "not all making is a matter of molding mud".
+**The making of things.** That versions are made is easy to accept, objected [Israel Scheffler](#scheffler-1979) (1979), but not that the things they refer to are made. Goodman replied ([1980](#goodman-1980)) that a version and its world do differ, but that this gives us no world apart from all versions. And to make something need not mean to shape a material: "not all making is a matter of molding mud".
 
-**Did we make the stars?** If versions make worlds, have we made the stars too? In a sense yes, Goodman answered: we make the space and the time in which they have their place ([de Donato](#donato-2009)). We made the Big Dipper by grouping stars, held [Hilary Putnam](/positioning/persons/p/putnam/) ([1992](#putnam-1992)), who shared the pluralism, but we did not make the stars. For [Xavier de Donato](#donato-2009) (2009) this already assumes the division between natural and conventional kinds that is in dispute.
+**The making of the stars.** If versions make worlds, have we made the stars too? In a sense yes, Goodman answered: we make the space and the time in which they have their place ([de Donato](#donato-2009)). We made the Big Dipper by grouping stars, held [Hilary Putnam](/positioning/persons/p/putnam/) ([1992](#putnam-1992)), who shared the pluralism, but we did not make the stars. For [Xavier de Donato](#donato-2009) (2009) this already assumes the division between natural and conventional kinds that is in dispute.
 
 **Something to describe.** Every description needs something to work on, "the basic worldly dough", argued [Paul Boghossian](#boghossian-2006) (2006). The arguments are set among the wider ones under the [disputes](/positioning/subjects/p/pluralism/the-disputes/) of pluralism.
 

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-29
 title: "Johann Wolfgang von Goethe (1749–1832)"
 description: "Goethe as a thinker on nature and art: morphology, the archetypal plant, the primal phenomenon, the theory of colours, symbol and allegory."
 summary: "Johann Wolfgang von Goethe was the German poet of Faust who also studied nature, by looking and comparing, and saw living form as always in change."
@@ -18,29 +18,31 @@ summary: "Johann Wolfgang von Goethe was the German poet of Faust who also studi
 
 ## Nature
 
-**Morphology** is Goethe's word for the study of how living forms arise and change ([1817b](#goethe-1817b)). [Linnaeus](https://en.wikipedia.org/wiki/Carl_Linnaeus) had sorted plants by fixed outer marks. For Goethe nothing in a living being stands still, and what has formed is at once transformed again. He therefore prefers the German word *Bildung*, which means both the form and the forming.
+**Morphology** is Goethe's word for the study of how living forms arise and change ([1817b](#goethe-1817b)). [Linnaeus](https://en.wikipedia.org/wiki/Carl_Linnaeus) had sorted plants by fixed outer marks. For Goethe nothing in a living being stands still, and what has formed is at once transformed again. He therefore prefers the German word *Bildung*, which means both the form and the forming. [Oswald Spengler](/positioning/persons/s/spengler/) later used this way of looking for the history of cultures.
 
-**Delicate empiricism** is a late phrase of Goethe's for a looking that becomes so much one with the thing that it turns into theory ([*Maxims*](#goethe-maximen)). His method is to look at many cases, follow them as one series, and so come to see the pattern that they share ([Jensen](#jensen-iep)). The senses show only the outer forms, and the pattern has to be seen with the "eyes of the mind". For Goethe a single experiment proves nothing by itself. It has to be varied step by step, until the whole series gives an experience of a higher kind ([1823](#goethe-1823), written in 1792). [Oswald Spengler](/positioning/persons/s/spengler/) later used this way of looking for the history of cultures.
+**Delicate empiricism** is a late phrase of Goethe's for a looking that becomes so much one with the thing that it turns into theory ([*Maxims*](#goethe-maximen)). His method is to look at many cases, follow them as one series, and so come to see the pattern that they share ([Jensen](#jensen-iep)). The senses show only the outer forms, and the pattern has to be seen with the "eyes of the mind".
+
+**The series of experiments.** For Goethe a single experiment proves nothing by itself. It has to be varied step by step, until the whole series gives an experience of a higher kind ([1823](#goethe-1823), written in 1792).
+
+**How and what for.** Of living things Goethe asked how they come about, and not what they are for. To ask how the ox has come by its horns leads further than to ask why it has them, he told his secretary Eckermann ([Eckermann](#eckermann-1836), 20 February 1831).
 
 **The metamorphosis of plants.** For Goethe leaf, sepal, petal and stamen are one organ that changes step by step as the plant grows ([1790](#goethe-1790)). In a double rose, for example, there are petals where stamens would be. Goethe speaks of the growth of the single plant, and not of the descent of species ([Zgrzebnicka](#zgrzebnicka-2026)).
 
-**The archetypal plant** (*Urpflanze*) is the model by which all plants could be understood, and by which one could go on inventing plants that do not exist. In Italy in 1787 he still hoped to find it growing somewhere. When he sketched it for Schiller in 1794, Schiller said that this was no experience but an idea. Goethe answered that he was glad to have ideas without knowing it, and even to see them with his eyes ([1817a](#goethe-1817)).
+**Polarity and intensification** are for Goethe the two driving forces of all nature. By *polarity* things attract and repel each other, as the poles of a magnet do, and as light and dark do in his account of colour. By *intensification* they strive upward to higher forms, as the plant does on its way from the leaf to the flower ([Caisley](#caisley-2022)).
 
-**Intuitive understanding.** [Kant](/positioning/persons/k/kant/) had held that our understanding goes from the parts to the whole. An understanding that begins with the whole can be thought, but is not ours. Goethe claimed just such an understanding for the study of nature. He was encouraged in this by the *intuitive knowledge* of [Spinoza](/positioning/persons/s/spinoza/), whose thought that God and nature are one he shared ([Hennigfeld](#hennigfeld-2021)).
+**The archetypal plant** (*Urpflanze*) is the model by which all plants could be understood, and by which one could go on inventing plants that do not exist. In Italy in 1787 he still hoped to find it growing somewhere. When he sketched such a plant for Schiller in 1794, Schiller said that this was no experience but an idea. Goethe answered that he was glad to have ideas without knowing it, and even to see them with his eyes ([1817a](#goethe-1817)).
 
-**Polarity and intensification** are for him the two driving forces of all nature, attraction and repulsion on the one side, and a constant striving upward on the other ([Caisley](#caisley-2022)).
-
-**How, not why.** Science, he told his secretary Eckermann, should not ask what something is for. "How has the ox come by its horns?" leads further than "Why does it have them?" ([Eckermann](#eckermann-1836), 20 February 1831).
+**Intuitive understanding.** [Kant](/positioning/persons/k/kant/) had held that our understanding goes from the parts to the whole. An understanding that begins with the whole can be thought, but is not ours. Goethe claimed such a seeing of the whole for the study of nature. Already in 1786 the *intuitive knowledge* of which [Spinoza](/positioning/persons/s/spinoza/) speaks had given him courage to spend his life looking at things. He also shared Spinoza's thought that God and nature are one ([Hennigfeld](#hennigfeld-2021)).
 
 ---
 
 ## Colours
 
-**The theory of colours.** Colours arise for Goethe where light and dark meet ([1810](#goethe-1810)). Smoke in front of something dark looks blue, and in front of a light yellow or reddish. In the same way he explains the blue of the sky: by day we see the darkness behind it through bright air. [Isaac Newton](/positioning/persons/n/newton/) had taught that white light is composed of all the colours, and that a prism takes it apart. Goethe looked at a white wall through a prism, and it stayed white. Colour showed only where something dark stood beside something light. He kept mathematics out of this work.
+**The theory of colours.** Colours arise for Goethe where light and dark meet ([1810](#goethe-1810)). Smoke in front of something dark looks blue, and in front of a light yellow or reddish. In the same way he explains the blue of the sky: by day we see the darkness behind it through bright air. [Isaac Newton](/positioning/persons/n/newton/) had taught that white light is composed of all the colours, and that a prism takes it apart. Goethe looked at a white wall through a prism, and it stayed white. Colour showed only where something dark stood beside something light. Newton had reckoned with rays and angles. Goethe kept mathematics out of this work, and wanted only to say what anyone can see.
 
-**Colours made by the eye**, such as after-images, belong for him to the study of colour as much as those of the prism. After looking at a scarlet bodice he saw a sea-green one on a white wall. [Ludwig Wittgenstein](/positioning/persons/w/wittgenstein/) took up the *Theory of Colours* in his remarks on colour.
+**Physiological colours**, those that the eye itself makes, such as after-images, belong for him to the study of colour as much as those of the prism. After looking at a scarlet bodice he saw a sea-green one on a white wall. For Goethe the eye does not only receive colours. It answers one colour by calling up its opposite, and this is again a case of polarity.
 
-**The primal phenomenon** (*Urphänomen*) is the simplest case in which a law can be seen. For colour it is light, dark, and something cloudy between them. There one should stop: nothing is to be looked for behind the phenomena, since "they themselves are the teaching" ([*Maxims*](#goethe-maximen); [Meixner](#meixner-2022)).
+**The primal phenomenon** (*Urphänomen*) is the simplest case in which a law can be seen. For colour it is light, dark, and something cloudy between them (the *turbid medium*). There one should stop: nothing is to be looked for behind the phenomena, since "they themselves are the teaching" ([*Maxims*](#goethe-maximen); [Meixner](#meixner-2022)).
 
 ---
 
@@ -48,17 +50,19 @@ summary: "Johann Wolfgang von Goethe was the German poet of Faust who also studi
 
 **Symbol and allegory.** In *allegory* a poet has a thought and looks for an example of it, and what is meant can be said completely. In a *symbol* the poet sees something single, and in it something more general shows itself. One never comes to an end with it ([*Maxims*](#goethe-maximen)).
 
-**Weimar Classicism** is the name for the movement around Goethe and Schiller. Art, Goethe held, should bring drive and form into balance ([Jensen](#jensen-iep)). Schiller counted Goethe among the *naive* poets, who are at one with nature. The *sentimental* poets have lost it and seek it.
+**Weimar Classicism** is the name for the movement around Goethe and Schiller. When they were young, both had written of strong feeling that breaks all rules. Now they looked to the art of the Greeks, and art, Goethe held, should bring drive and form into balance ([Jensen](#jensen-iep)). For Schiller some poets are still at one with nature, and he called them *naive*. Others have lost it and seek it, and these are *sentimental* ([1795–96](#schiller-1795b)). Goethe he counted among the first.
 
-**Translation and world literature.** In the notes to the [*West-östlicher Divan*](#goethe-1819) (1819) he describes three kinds of translation. The first makes us acquainted with the foreign on our own terms, best in plain prose. The second makes the foreign over into one's own. The third and highest wants to be identical with the original, so that the translation does not merely stand in for the original but takes its place. From 1827 he spoke of a *world literature*, whose time was at hand, while national literature no longer meant much ([Eckermann](#eckermann-1836), January 1827). The discussion of translation in his time is told under [the foreign and the home](/positioning/subjects/t/translation-theory/the-foreign-and-the-home/).
+**Self-formation.** *Bildung*, Goethe's word for the forming of a plant, is also the word for the forming of a person. The hero of the novel *Wilhelm Meister's Apprenticeship* (1795–96) loves the theatre and wants to live for it. He becomes himself only when this love meets its opposite, the restraint of a settled society ([Jensen](#jensen-iep)). Jensen reads this by Goethe's idea of polarity: a person, too, reaches fullness only in the tension between two opposites. The novel became the model for a whole kind, the *Bildungsroman*.
 
-**Tolerance**, for Goethe, should be only a passing state and lead to recognition. "To tolerate means to insult" ([*Maxims*](#goethe-maximen)).
+**Translation and world literature.** In the notes to the [*West-östlicher Divan*](#goethe-1819) (1819) he describes three kinds of translation. The highest of them wants to be identical with the original. The three are told under [the foreign and the home](/positioning/subjects/t/translation-theory/the-foreign-and-the-home/). From 1827 he spoke of a *world literature*, whose time was at hand, while national literature no longer meant much ([Eckermann](#eckermann-1836), January 1827).
+
+**Tolerance.** To put up with what is different is not enough. Tolerance, for Goethe, should be a passing state and lead to recognition: "To tolerate means to insult" ([*Maxims*](#goethe-maximen)).
 
 ---
 
 ## Criticism
 
-The physicist [Hermann von Helmholtz](#helmholtz-1853) (1853) admired what Goethe had done for the study of living forms, and rejected the theory of colours. Newton can explain what Goethe saw through the prism. Goethe wanted to stay with what the senses show, but whoever wants to explain something, says Helmholtz, has to look for the forces behind it, which nobody sees.
+**Seeing and explaining.** The physicist [Hermann von Helmholtz](#helmholtz-1853) (1853) admired what Goethe had done for the study of living forms, and rejected the theory of colours. Newton can explain what Goethe saw through the prism. Goethe wanted to stay with what the senses show, but whoever wants to explain something, says Helmholtz, has to look for the forces behind it, which nobody sees. [Ludwig Wittgenstein](/positioning/persons/w/wittgenstein/) took up the *Theory of Colours* once more in his [remarks on colour](#wittgenstein-1977).
 
 ---
 
@@ -79,4 +83,6 @@ The physicist [Hermann von Helmholtz](#helmholtz-1853) (1853) admired what Goeth
 - <span id="hennigfeld-2021"></span>**Hennigfeld, Iris** (2021). [Anschauung, Anschauen (Intuition)](https://goethe-lexicon.pitt.edu/GL/article/view/49). *Goethe-Lexicon of Philosophical Concepts* 2.
 - <span id="jensen-iep"></span>**Jensen, Anthony K.** (n.d.). [Johann Wolfgang von Goethe](https://iep.utm.edu/goethe/). *Internet Encyclopedia of Philosophy*.
 - <span id="meixner-2022"></span>**Meixner, Sebastian** (2022). [Urphänomen](https://goethe-lexicon.pitt.edu/GL/article/view/46). *Goethe-Lexicon of Philosophical Concepts* 3.
+- <span id="schiller-1795b"></span>**[Schiller, Friedrich](/positioning/persons/s/schiller/)** (1795–96). *Über naive und sentimentalische Dichtung*. English: "On naïve and sentimental poetry", tr. Daniel O. Dahlstrom, in Daniel O. Dahlstrom and Walter Hinderer (eds), *Essays*. New York: Continuum, 1993.
+- <span id="wittgenstein-1977"></span>**[Wittgenstein, Ludwig](/positioning/persons/w/wittgenstein/)** (1977). *Remarks on Colour*, ed. G. E. M. Anscombe, tr. L. McAlister and M. Schaettle. Oxford: Blackwell.
 - <span id="zgrzebnicka-2026"></span>**Zgrzebnicka, Gabriela** (2026). [Metamorphose](https://goethe-lexicon.pitt.edu/GL/article/view/80). *Goethe-Lexicon of Philosophical Concepts* 5.

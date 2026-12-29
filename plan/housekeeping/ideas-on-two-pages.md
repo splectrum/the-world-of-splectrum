@@ -84,3 +84,24 @@ Paths under `docs/positioning/`; persons by name.
 | Sartre on the censor | Freud, Sartre |
 | The free energy principle, active inference and falsifiability | Friston, `subjects/c/cognition/neuroscience/process-models` |
 | The Markov blanket with its objections | Friston, `subjects/c/cognition/philosophy/biology` |
+| The fossil test of punctuated equilibrium (Hunt) | Gould, `subjects/d/darwinism/after-the-synthesis` |
+| Exaptation, with the feathers | Gould, Vrba |
+| Contingency against convergence | Gould, `subjects/e/evolution/progress-and-direction` |
+| The two meanings of uniformity in geology | Gould, Lyell |
+| The law of ancestral heredity | Galton, Pearson |
+| MacKenzie on eugenics and statistics | Galton, Pearson |
+| Eugenics, with the quotation of 1904 | Galton, `subjects/d/darwinism/social-darwinism` |
+| Species as individuals, with Kitcher's objection | Ghiselin, Hull |
+| The Frege–Geach problem | Gibbard, Blackburn |
+| Neutral theory (Hubbell) | Gause, MacArthur |
+| Formal concepts and tokenisation | Gastaldi, Bradley, Terilla, `subjects/c/ct/category-theory-of-language` |
+| Tillemans and Huntington on Garfield's reading | Garfield, `subjects/m/madhyamaka` |
+| The emptiness of emptiness | Garfield, Nāgārjuna |
+| Tampio on what is called philosophy | Garfield, `subjects/m/metaphilosophy/who-has-philosophy` |
+| Direct perception, the optic array and affordances | James Gibson, `subjects/e/ecological-psychology` |
+| Oddity and falsehood ("something red") | Grice, Austin |
+| Speaker meaning, with the driver's lights | Grice, `subjects/l/language/philosophy-of-language/how-words-mean` |
+| The making of the stars, with the same quotations | Goodman, `subjects/p/pluralism/the-disputes` |
+| Reflective equilibrium | Goodman, Rawls |
+| The undefinability of truth | Gödel, Tarski |
+| Proto-cognition | Godfrey-Smith, `subjects/c/cognition/philosophy/biology` |

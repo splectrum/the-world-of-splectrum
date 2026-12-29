@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Hans-Georg Gadamer (1900–2002)"
 description: "Hans-Georg Gadamer's philosophical hermeneutics: prejudice, tradition, effective history, the fusion of horizons, conversation, and truth in art."
-summary: "Hans-Georg Gadamer was a German philosopher who asked what happens to us whenever we understand something, and found that we always do so from within a tradition and in conversation."
+summary: "Hans-Georg Gadamer was a German philosopher who asked what happens to us whenever we understand something, and held that we always do so from within a tradition and in conversation."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Gadamer
@@ -12,7 +12,7 @@ summary: "Hans-Georg Gadamer was a German philosopher who asked what happens to 
 
 {% include person-summary.html %}
 
-[Gadamer](https://plato.stanford.edu/entries/gadamer/) was born in Marburg in 1900 and grew up in Breslau. He took his doctorate in Marburg in 1922 with a work on [Plato](/positioning/persons/p/plato/), and from 1923 studied with [Martin Heidegger](/positioning/persons/h/heidegger/), the strongest influence on his thought. He was professor in Leipzig from 1939, in Frankfurt from 1947, and in Heidelberg from 1949 to 1968. He never joined the Nazi Party, but he belonged to its teachers' union, and in 1933 signed a declaration for Hitler ([Jeff Malpas](#malpas-2026); [Lauren Swayne Barthold](#barthold-iep)). Whether he supported the regime or only accommodated himself is disputed. His main work, [*Truth and Method*](#gadamer-1960), appeared in 1960, when he was sixty. He died in Heidelberg in 2002.
+[Gadamer](https://plato.stanford.edu/entries/gadamer/) was born in Marburg in 1900 and grew up in Breslau. He took his doctorate in Marburg in 1922 with a work on [Plato](/positioning/persons/p/plato/), and from 1923 studied with [Martin Heidegger](/positioning/persons/h/heidegger/), the strongest influence on his thought. He was professor in Leipzig from 1939, in Frankfurt from 1947, and in Heidelberg from 1949 to 1968. His main work, [*Truth and Method*](#gadamer-1960), appeared in 1960, when he was sixty. He died in Heidelberg in 2002.
 
 ---
 
@@ -38,9 +38,9 @@ summary: "Hans-Georg Gadamer was a German philosopher who asked what happens to 
 
 **Conversation** is Gadamer's model for all understanding. In a real conversation neither partner leads; both are led by the matter they talk about. Whoever comes to an understanding in it is changed: the partners are "transformed into a communion in which we do not remain what we were" ([1960](#gadamer-1960)).
 
-**Question and answer.** To understand a text is to find the question to which it is an answer. That the question comes first Gadamer took from Plato's dialogues and from [R. G. Collingwood](/positioning/persons/c/collingwood/) ([Malpas](#malpas-2026)).
+**Question and answer.** To understand a text is to find the question to which it is an answer. That the question comes first Gadamer took from Plato's dialogues and from [R. G. Collingwood](/positioning/persons/c/collingwood/) ([Jeff Malpas](#malpas-2026)).
 
-**Language** is for Gadamer the medium in which we understand. "Being that can be understood is language" is his best-known sentence ([1960](#gadamer-1960)). One can read it strongly, as if language settled what can be understood at all, or modestly: whatever can be understood can be put into words. We have no view of the world outside language, he held, but the views that different languages give are open to one another.
+**Language** is for Gadamer the medium in which we understand. "Being that can be understood is language" is his best-known sentence ([1960](#gadamer-1960)). Whatever can be understood can be put into words. We have no view of the world outside language, he held, but the views that different languages give are open to one another.
 
 **Translation.** To translate is already to interpret: "Every translation is at the same time an interpretation", Gadamer wrote ([1960](#gadamer-1960)). More is told under [translation theory](/positioning/subjects/t/translation-theory/the-original-and-the-untranslatable/).
 
@@ -60,17 +60,16 @@ summary: "Hans-Georg Gadamer was a German philosopher who asked what happens to 
 
 ## Criticism
 
-**An interpretation can be wrong.** The meaning of a text is what the author meant, objected [Emilio Betti](#betti-1962) (1962) and [E. D. Hirsch](#hirsch-1967) (1967), and one can be mistaken about it. Gadamer, they held, cannot tell right from wrong. He answered Betti that he proposed no method, but described what is the case.
+**The author's meaning.** The meaning of a text is what the author meant, objected [Emilio Betti](#betti-1962) (1962) and [E. D. Hirsch](#hirsch-1967) (1967), and one can be mistaken about it. Gadamer, they held, cannot tell a right interpretation from a wrong one. He answered Betti that he proposed no method, but described what is the case.
 
-**Tradition can deceive.** Whoever trusts in tradition does not see where power has distorted it, objected [Jürgen Habermas](#habermas-1977) (1970). The critic too stands in a tradition, Gadamer answered, and can criticise it only from there.
+**The critique of ideology.** Whoever trusts in tradition does not see where power has distorted it, objected [Jürgen Habermas](#habermas-1977) (1970). The critic too stands in a tradition, Gadamer answered, and can criticise it only from there.
 
-**The good will to understand is not enough.** Whoever talks with others must have the good will to understand them, Gadamer said in Paris in 1981. Does this will not pass over the breaks and differences that an interpretation should leave open? So [Jacques Derrida](#derrida-1984) asked, in effect ([Jeff Malpas](#malpas-2026)). More is told under [the ontological turn and the disputes](/positioning/subjects/h/hermeneutics/the-ontological-turn/).
+**Derrida's question.** Whoever talks with others must have the good will to understand them, Gadamer said in Paris in 1981. Does this will not pass over the breaks and differences that an interpretation should leave open? So [Jacques Derrida](#derrida-1984) asked, in effect ([Jeff Malpas](#malpas-2026)). All three disputes are told in full under [the ontological turn and the disputes](/positioning/subjects/h/hermeneutics/the-ontological-turn/).
 
 ---
 
 ## References
 
-- <span id="barthold-iep"></span>**Barthold, Lauren Swayne** (n.d.). [Hans-Georg Gadamer](https://iep.utm.edu/gadamer/). *Internet Encyclopedia of Philosophy*.
 - <span id="betti-1962"></span>**[Betti, Emilio](https://en.wikipedia.org/wiki/Emilio_Betti)** (1962). *Die Hermeneutik als allgemeine Methodik der Geisteswissenschaften*. Tübingen: J. C. B. Mohr. English: [*Hermeneutics as a General Methodology of the Sciences of the Spirit*](https://doi.org/10.4324/9781003157236). Abingdon: Routledge, 2021.
 - <span id="davey-2023"></span>**Davey, Nicholas** and Cynthia Nielsen (2023). [Gadamer's aesthetics](https://plato.stanford.edu/entries/gadamer-aesthetics/). *Stanford Encyclopedia of Philosophy* (first published 13 June 2007; substantive revision 6 September 2023).
 - <span id="derrida-1984"></span>**[Derrida, Jacques](/positioning/persons/d/derrida/)** (1984). Bonnes volontés de puissance. *Revue internationale de philosophie* 38(151): 341–343. English: "Three Questions to Hans-Georg Gadamer", in Diane Michelfelder and Richard Palmer (eds), *Dialogue and Deconstruction: The Gadamer–Derrida Encounter*. Albany: State University of New York Press, 1989.

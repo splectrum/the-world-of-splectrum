@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-27
+lastmod: 2026-12-29
 title: "Peter Godfrey-Smith (1965–)"
 description: "Peter Godfrey-Smith: Darwinian populations, reproducers, minds and environments, the octopus, how experience arose, and signals."
 summary: "Peter Godfrey-Smith is an Australian philosopher of biology who studies how evolution works and how minds arose, in the octopus as well as in us."
@@ -18,29 +18,25 @@ summary: "Peter Godfrey-Smith is an Australian philosopher of biology who studie
 
 ## Evolution
 
-**Lewontin's recipe** is the list of three conditions that [Richard Lewontin](/positioning/persons/l/lewontin/) gave for evolution by natural selection: variation, heredity and differences in fitness. It is neither enough nor always needed, Godfrey-Smith argued: some cases meet the conditions and do not evolve, and some evolve without meeting them ([2007](#godfrey-smith-2007)).
+**The conditions of natural selection.** When does evolution by natural selection take place? [Richard Lewontin](/positioning/persons/l/lewontin/) had named three conditions: variation, heredity and differences in fitness. Some cases meet them and do not evolve, and others evolve without meeting them, Godfrey-Smith objected ([2007](#godfrey-smith-2007)).
 
-**Darwinian populations** are collections of things that can evolve by natural selection. They are so by degrees, from *paradigm* cases to *marginal* ones. It matters, for example, how faithfully the young take after their parents, and how far success depends on what an individual is like rather than on luck ([2009](#godfrey-smith-2009)).
+**Darwinian populations.** In place of a list of conditions he sets a scale. A *Darwinian population* is a collection of things that can evolve by natural selection. Such populations are so by degrees, from *paradigm* cases to *marginal* ones. It matters, for example, how faithfully the young take after their parents, and how far success depends on what an individual is like rather than on luck ([2009](#godfrey-smith-2009)). Culture is for him in the main a marginal case. How he argues for this is told under [the criterion](/positioning/subjects/e/evolution/the-criterion/).
 
-**Reproducers, not replicators.** *Replicators* are things of which copies are made. Selection needs no copying, he argues, only offspring that resemble their parents. Genes, on his account, are "late-comers" in evolution, products of the measures by which cells keep down conflict ([2009](#godfrey-smith-2009); [Massimo Pigliucci](#pigliucci-2009)).
+**Reproducers.** Many accounts of evolution begin with *replicators*, things of which copies are made, such as genes. Selection needs no copying, Godfrey-Smith argues. It is enough that there are parents and that their offspring resemble them. Genes are not where evolution began. On his account they are "late-comers", which arose as cells found ways to keep down conflict among their parts ([2009](#godfrey-smith-2009); [Massimo Pigliucci](#pigliucci-2009)).
 
 **Three kinds of reproducer.** A *simple* reproducer, like a bacterium, reproduces with its own machinery. A *collective* one is made of parts that reproduce themselves. A *scaffolded* one, like a virus, is reproduced by something else ([2009](#godfrey-smith-2009); [John Wilkins and Pierrick Bourrat](#wilkins-2022)).
 
-**Culture** is for him a marginal case in the main. "Darwinism is not likely to unify and transform the social sciences" ([2009](#godfrey-smith-2009)). Two of his reasons are these. Where people combine and rework what they learn from many sources, inheritance fades. And where power is unequal, success depends on position. He grants that some changes in culture are Darwinian.
-
-**Adaptationism** he splits into three claims: that selection is the strongest cause, that design is biology's great question and selection the answer, and that one should look for design first ([2001](#godfrey-smith-2001)).
+**Three kinds of adaptationism.** Biologists quarrel over whether every trait should be explained by what it is good for. Godfrey-Smith finds three different claims in this quarrel. The first says that selection is by far the strongest cause in evolution. The second says that design is the great question of biology, and that selection answers it. The third says only that it is good practice to look for design first ([2001](#godfrey-smith-2001)). One can hold any of them without the others, and so many disputes are not about one thing.
 
 ---
 
 ## Minds
 
-**The environmental complexity thesis** says that the function of cognition is to enable a living thing to deal with a complex environment ([1996](#godfrey-smith-1996)).
+**The environmental complexity thesis** says what cognition is for. A living thing in a simple and steady world could always do the same. Where the surroundings change in many ways, it pays to find out how things are and to act accordingly. The function of cognition, on this view, is to deal with a complex environment ([1996](#godfrey-smith-1996)). How far down does it then go? All known living things sense what happens and respond in a way that helps to keep them alive. This is already cognitive or *proto-cognitive* for him, and there is no sharp line around it ([2016b](#godfrey-smith-2016b)). Others who think so are named under [biology and cognition](/positioning/subjects/c/cognition/philosophy/biology/).
 
-**Cognition in all living things.** All known living things sense what happens and respond in a way that helps to keep them alive, he holds, and this is cognitive or *proto-cognitive*, with no sharp line around it ([2016b](#godfrey-smith-2016b)).
+**The octopus.** The last common ancestor of octopus and human being was probably a small worm-like animal. If both have minds today, these arose separately. That of the octopus is also built differently, for most of its nerve cells are in its arms. To meet an octopus, he writes, is probably the closest that we come to meeting an intelligent alien ([*Other Minds*](#godfrey-smith-2016), 2016a).
 
-**The octopus.** Octopuses and their relatives came to have minds separately from us, he argues. Theirs is also built differently: most of an octopus's nerve cells are in its arms ([*Other Minds*](#godfrey-smith-2016), 2016a).
-
-**Experience came gradually.** If felt experience is a matter of physical processes, it arose by degrees, he thinks, together with sensing and acting ([2020b](#godfrey-smith-2020b); [*Metazoa*](#godfrey-smith-2020), 2020).
+**Gradualism about experience.** Is there a first animal that felt something? If felt experience is a matter of physical processes, Godfrey-Smith thinks, there need not be one. It arose by degrees, together with sensing and acting, and there may be animals for which the question whether they feel has no plain answer ([2020b](#godfrey-smith-2020b); [*Metazoa*](#godfrey-smith-2020), 2020a).
 
 ---
 
@@ -56,7 +52,7 @@ summary: "Peter Godfrey-Smith is an Australian philosopher of biology who studie
 
 ## Criticism
 
-**Selection does not need reproduction.** Things can also be selected by lasting, without producing offspring, argue [Ford Doolittle](/positioning/persons/d/doolittle/), Frédéric Bouchard and others ([Wilkins and Bourrat](#wilkins-2022)).
+**Selection without reproduction.** Things can also be selected by lasting, without producing offspring, argue [Ford Doolittle](/positioning/persons/d/doolittle/), Frédéric Bouchard and others ([Wilkins and Bourrat](#wilkins-2022)). A clone of trees that spreads by its roots and stands for thousands of years does well without having young. On their view an account that requires reproduction is then too narrow.
 
 ---
 
@@ -80,4 +76,4 @@ summary: "Peter Godfrey-Smith is an Australian philosopher of biology who studie
 
 ---
 
-See also: [Evolution](/positioning/subjects/e/evolution/) · [Signals and codes](/positioning/subjects/l/language/information/signals-and-codes/)
+See also: [Evolution](/positioning/subjects/e/evolution/)

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-29
 title: "Galileo Galilei (1564–1642)"
 description: "Galileo Galilei: the book of nature, primary and secondary qualities, the telescope, the moving Earth, falling bodies, and his trial of 1633."
 summary: "Galileo Galilei was an Italian mathematician and physicist who studied motion by measuring it, turned the telescope to the sky, and defended the view that the Earth moves around the Sun."
@@ -18,9 +18,9 @@ summary: "Galileo Galilei was an Italian mathematician and physicist who studied
 
 ## Nature and mathematics
 
-**The book of nature.** Philosophy is written in the great book of the universe, and this is written in the language of mathematics, in triangles, circles and other figures, Galileo wrote in [*The Assayer*](#galilei-1623) (1623). Whoever does not know this language understands no word of it. He said this against an opponent for whom to do philosophy was to follow a famous author.
+**The book of nature.** Philosophy is written in the great book of the universe, and this is written in the language of mathematics, in triangles, circles and other figures, Galileo wrote in [*The Assayer*](#galilei-1623) (1623). Whoever does not know this language understands no word of it. He said this against an opponent for whom to do philosophy was to follow a famous author. The passage and its later life are told under [mathematics as language](/positioning/subjects/l/language/formal-languages/mathematics-as-language/).
 
-**Mathematician and philosopher.** In his time the mathematician calculated the movements of the heavens, and it was for the philosopher to say what they are. Galileo claimed both tasks ([David Marshall Miller](#miller-2025)). What does not fit the calculation, such as friction, must for him be deducted, as a merchant deducts the weight of the packing ([*Dialogue*](#galilei-1632), second day).
+**Mathematician and philosopher.** In his time the mathematician calculated the movements of the heavens, and it was for the philosopher to say what they are. Galileo claimed both tasks ([David Marshall Miller](#miller-2025)). A picture of the heavens that only gives the right numbers was not enough for him; he wanted to know how they really move.
 
 **Primary and secondary qualities.** A body must have a shape, a size and a place, and must be at rest or in motion, Galileo argued in [*The Assayer*](#galilei-1623). Tastes, smells and colours, he held, are only in the living being that senses them, and if it is taken away, they are gone. The first kind were later called *primary* qualities, and the second *secondary*. For [Alfred North Whitehead](/positioning/persons/w/whitehead/) nature was split in two by this, which he rejected as the *bifurcation of nature*.
 
@@ -42,25 +42,25 @@ summary: "Galileo Galilei was an Italian mathematician and physicist who studied
 
 ---
 
-## Motion
+## The two new sciences
+
+**The first new science** asks how solid bodies hold together and when they break. A small model of a ship or a machine may be strong, while a large one built in the same way falls to pieces under its own weight. For the weight grows faster than the strength. Large animals therefore need thicker bones than small ones, Galileo argued ([*Two New Sciences*](#galilei-1638), first and second day). The second new science is that of motion.
 
 **The law of falling bodies** says that the distance a body has fallen from rest grows with the square of the time ([*Two New Sciences*](#galilei-1638), third day). In twice the time it falls four times as far. Where nothing resists them, Galileo held, all bodies fall equally fast.
 
-**The two stones** are a thought experiment against the old view that heavy bodies fall faster ([*Two New Sciences*](#galilei-1638), first day). Tie a small stone to a large one. The small one, if it is slower, should hold the large one back. But the two together are heavier than the large one alone, and so should fall faster. The old view therefore contradicts itself, Galileo argued.
+**The argument of the two stones** is directed against the old view that heavy bodies fall faster ([*Two New Sciences*](#galilei-1638), first day). Tie a small stone to a large one. The small one, if it is slower, should hold the large one back. But the two together are heavier than the large one alone, and so should fall faster. The old view therefore contradicts itself, Galileo argued.
 
 **Inertia and projectiles.** On a level plane where nothing hinders it, a motion goes on for ever, Galileo held ([*Two New Sciences*](#galilei-1638), fourth day). If a ball leaves the plane, this even motion is joined with the fall, and the ball flies in a *parabola*. *Inertia* is not his word, and strictly his level plane follows the round Earth. In the first law of [Isaac Newton](/positioning/persons/n/newton/) the motion goes on in a straight line.
 
-**Experiment and reason.** Galileo's papers show that he made careful experiments, for example with balls that roll down a slope. In print he often argues without telling of a test, and in the [*Dialogue*](#galilei-1632) his spokesman is sure even "without experiment".
+**Experiment and reason.** Balls that roll down a slope fall slowly enough to be timed, and Galileo's papers hold the numbers of such tests. What does not fit the calculation, such as friction, must for him be deducted, as a merchant deducts the weight of the packing ([*Dialogue*](#galilei-1632), second day). In print he often argues without telling of a test. How much he owed to experiments has therefore been disputed. For Alexandre Koyré he trusted in mathematics more, as a follower of Plato. Stillman Drake and Thomas Settle point to his papers ([Miller](#miller-2025)).
 
 ---
 
 ## How he was read
 
-**A Platonist or an experimenter.** For Alexandre Koyré Galileo trusted in mathematics more than in experiments, as a follower of Plato. For Stillman Drake and Thomas Settle his papers show how much he owed to experiments ([Miller](#miller-2025)).
+**Feyerabend's reading.** Galileo went forward by breaking the rules of method, held [Paul Feyerabend](/positioning/persons/f/feyerabend/) ([1975](#feyerabend-1975)). The evidence of the day spoke against the moving Earth, and he won people over to it with rhetoric and with tricks. For Feyerabend this is no reproach: science would not have come so far otherwise.
 
-**He won by breaking the rules of method**, held [Paul Feyerabend](/positioning/persons/f/feyerabend/) ([1975](#feyerabend-1975)). For Feyerabend, Galileo won people over to the moving Earth against the evidence of the day, with rhetoric and with tricks.
-
-**Human beings were left outside nature.** With Galileo they become an "irrelevant spectator" of a mathematical world, wrote [Edwin Burtt](#burtt-1925) (1925). [Edmund Husserl](/positioning/persons/h/husserl/) ([1936](#husserl-1936)) argued that mathematics was then mistaken for nature itself. For [R. G. Collingwood](/positioning/persons/c/collingwood/) ([1945](#collingwood-1945)) Galileo's principle was that only what can be measured can be known, and so qualities and minds had to find a place outside nature.
+**The mathematisation of nature.** With Galileo human beings become an "irrelevant spectator" of a mathematical world, wrote [Edwin Burtt](#burtt-1925) (1925). [Edmund Husserl](/positioning/persons/h/husserl/) ([1936](#husserl-1936)) argued that mathematics was then mistaken for nature itself. For [R. G. Collingwood](/positioning/persons/c/collingwood/) ([1945](#collingwood-1945)) Galileo's principle was that only what can be measured can be known, and so qualities and minds had to find a place outside nature.
 
 ---
 
@@ -77,7 +77,3 @@ summary: "Galileo Galilei was an Italian mathematician and physicist who studied
 - <span id="galilei-1638"></span>**Galilei, Galileo** (1638). *Discorsi e dimostrazioni matematiche intorno a due nuove scienze*. Leiden: Elzevier. English: [*Dialogues Concerning Two New Sciences*](https://archive.org/details/dialoguesconcern00gali_0), tr. Henry Crew and Alfonso de Salvio. New York: Macmillan, 1914.
 - <span id="husserl-1936"></span>**[Husserl, Edmund](/positioning/persons/h/husserl/)** (1936). Die Krisis der europäischen Wissenschaften und die transzendentale Phänomenologie. *Philosophia* 1: 77–176. English: *The Crisis of European Sciences and Transcendental Phenomenology*, tr. David Carr. Evanston: Northwestern University Press, 1970.
 - <span id="miller-2025"></span>**Miller, David Marshall** (2025). [Galileo Galilei](https://plato.stanford.edu/entries/galileo/). *Stanford Encyclopedia of Philosophy* (first published 4 March 2005; substantive revision 17 December 2025).
-
----
-
-See also: [Philosophy of science](/positioning/subjects/p/philosophy-of-science/)

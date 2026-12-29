@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-29
 title: "Francis Galton (1822–1911)"
 description: "Francis Galton, polymath: regression to the mean, correlation, nature and nurture, twin studies, the biometric approach and eugenics."
 summary: "Francis Galton was an English polymath who made the differences between people a matter of measurement, and founded eugenics."
@@ -24,6 +24,8 @@ summary: "Francis Galton was an English polymath who made the differences betwee
 
 **Correlation** is the degree to which two things vary together. People with long arms mostly have long legs, but not always. Galton showed in [1888](#galton-1888) how one number can say how close such a tie is. He drew the values on a diagram, laid a straight line through them and took its slope. The tie comes about, he says, where two things have some of their causes in common. [Karl Pearson](/positioning/persons/p/pearson/) gave the number the formula that is used today ([1896](#pearson-1896)).
 
+**The judgement of a crowd.** At a cattle fair in Plymouth about 800 people guessed the weight of an ox. Galton looked at the tickets afterwards. The guess in the middle, with as many above it as below, was within one per cent of the true weight ([1907](#galton-1907)). A crowd can thus judge better than most of the people in it. For Galton this said something about democracy, and it is now known as the *wisdom of the crowd*.
+
 ---
 
 ## Measuring heredity and people
@@ -36,23 +38,25 @@ summary: "Francis Galton was an English polymath who made the differences betwee
 
 **The biometric approach** studies heredity by measurements on whole populations, without assuming how it works in the body. Galton began it, and Pearson and W. F. R. Weldon carried it on. How it came into conflict with the followers of Mendel is told under [integration with genetics](/positioning/subjects/d/darwinism/integration-with-genetics/).
 
-**The law of ancestral heredity** says how much each generation contributes on the average to a child: the two parents together a half, the four grandparents together a quarter, and so on ([1897](#galton-1897)). [Pearson](/positioning/persons/p/pearson/) later reworked it.
+**The law of ancestral heredity** says how much each generation contributes on the average to a child: the two parents together a half, the four grandparents together a quarter, and so on ([1897](#galton-1897)). [Pearson](/positioning/persons/p/pearson/) later reworked the law.
 
-**Fingerprints** can be used to recognise a person, Galton argued ([1892](#galton-1892)). They stay the same through life, differ from one person to the next, and can be sorted so that one can look them up. Others had used them before Galton, but his way of sorting them became the basis of later ones ([biography](https://mathshistory.st-andrews.ac.uk/DSB/Galton.pdf)).
+**Mental images.** Galton asked people by letter to call their breakfast table to mind and to say how clearly they saw it. Some saw it as if it were before them, and others saw nothing at all ([1883](#galton-1883)). He had already sent a long list of printed questions to scientists for his book of [1874](#galton-1874), and was among the first to study the mind by *questionnaire*.
+
+**Fingerprints** can be used to recognise a person, Galton argued ([1892](#galton-1892)). They stay the same through life, differ from one person to the next, and can be sorted so that one can look them up. Others had used them before Galton, but his way of sorting them became the basis of later ones.
 
 ---
 
 ## Eugenics
 
-**Eugenics** is Galton's word, from the Greek for *well born*. In [1883](#galton-1883) it stood for "the science of improving stock", in plants and animals as well as people. Later he defined it as the science of all influences that improve the inborn qualities of a race. "What Nature does blindly, slowly, and ruthlessly, man may do providently, quickly, and kindly", he wrote in [1904](#galton-1904). Families that he held to be gifted, he argued, should have more children, and others fewer. These two sides are called *positive* and *negative* eugenics, terms that [Caleb Saleeby](#saleeby-1909) had proposed some years before his book of 1909. At first Galton thought the positive side much more important, and in 1908 he called the negative one more pressing ([*Essays in Eugenics*](#galton-1909), 1909). What came of eugenics, forced sterilisation among it, is told under [social Darwinism](/positioning/subjects/d/darwinism/social-darwinism/).
+**Eugenics** is Galton's word, from the Greek for *well born*. In [1883](#galton-1883) it stood for "the science of improving stock", in plants and animals as well as people. Later he defined it as the science of all influences that improve the inborn qualities of a race. "What Nature does blindly, slowly, and ruthlessly, man may do providently, quickly, and kindly", he wrote in [1904](#galton-1904). Families that he held to be gifted, he argued, should have more children, and others fewer. These two sides are called *positive* and *negative* eugenics. What came of eugenics, forced sterilisation among it, is told under [social Darwinism](/positioning/subjects/d/darwinism/social-darwinism/).
 
 ---
 
 ## Criticism
 
-**Fame is no measure of talent.** Talent may be inherited, granted the sociologist [Charles Horton Cooley](#cooley-1897) (1897), but fame does not show it. All the writers whom Galton counts, he points out, had learnt to read as boys and had some good books.
+**Fame as a measure of talent.** Talent may be inherited, granted the sociologist [Charles Horton Cooley](#cooley-1897) (1897), but fame does not show it. All the writers whom Galton counts, he points out, had learnt to read as boys and had some good books.
 
-**The surroundings** should be improved, and above all the food of children, objected the physician Robert Hutchison when Galton gave his lecture on eugenics in 1904. There was not much wrong, he said, with the children as they are born. Galton [answered](#galton-1904) that heredity had been measured and such remarks were out of date.
+**Better surroundings.** What should be improved are the surroundings, and above all the food of children, objected the physician Robert Hutchison when Galton gave his lecture on eugenics in 1904. There was not much wrong, he said, with the children as they are born. Galton [answered](#galton-1904) that heredity had been measured and such remarks were out of date.
 
 **Eugenics and statistics.** For the sociologist [Donald MacKenzie](#mackenzie-1981) (1981) eugenics was not only Galton's reason for doing statistics, but shaped the methods themselves. For the geneticist [A. W. F. Edwards](#edwards-1981) (1981), who reviewed the book, this shows only that Galton thought like Galton.
 
@@ -72,8 +76,8 @@ summary: "Francis Galton was an English polymath who made the differences betwee
 - <span id="galton-1892"></span>**Galton, Francis** (1892). [*Finger Prints*](https://archive.org/details/b20444163). London: Macmillan.
 - <span id="galton-1897"></span>**Galton, Francis** (1897). [The average contribution of each several ancestor to the total heritage of the offspring](https://doi.org/10.1098/rspl.1897.0052). *Proceedings of the Royal Society of London* 61: 401–413.
 - <span id="galton-1904"></span>**Galton, Francis** (1904). Eugenics: its definition, scope and aims. With discussion, in [*Sociological Papers* 1904](https://archive.org/details/sociologicalpape01sociiala). London: Macmillan, 1905. Quoted from [*Essays in Eugenics*](#galton-1909), 35–43.
+- <span id="galton-1907"></span>**Galton, Francis** (1907). [Vox populi](https://doi.org/10.1038/075450a0). *Nature* 75: 450–451.
 - <span id="galton-1909"></span>**Galton, Francis** (1909). [*Essays in Eugenics*](https://archive.org/details/essaysineugenics00galt). London: Eugenics Education Society.
 - <span id="mackenzie-1981"></span>**[MacKenzie, Donald A.](https://en.wikipedia.org/wiki/Donald_Angus_MacKenzie)** (1981). *Statistics in Britain 1865–1930: The Social Construction of Scientific Knowledge*. Edinburgh: Edinburgh University Press.
 - <span id="pearson-1896"></span>**[Pearson, Karl](/positioning/persons/p/pearson/)** (1896). [Mathematical contributions to the theory of evolution. III. Regression, heredity, and panmixia](https://doi.org/10.1098/rsta.1896.0007). *Philosophical Transactions of the Royal Society of London, Series A* 187: 253–318.
-- <span id="saleeby-1909"></span>**Saleeby, C. W.** (1909). [*Parenthood and Race Culture: An Outline of Eugenics*](https://www.gutenberg.org/ebooks/42913). London: Cassell.
 - <span id="stigler-1997"></span>**[Stigler, Stephen M.](https://en.wikipedia.org/wiki/Stephen_Stigler)** (1997). [Regression towards the mean, historically considered](https://doi.org/10.1177/096228029700600202). *Statistical Methods in Medical Research* 6(2): 103–114.

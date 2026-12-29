@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-29
 title: "Paul Grice (1913–1988)"
 description: "Paul Grice: what speakers mean and what they imply, implicature, the Cooperative Principle and its maxims, and meaning as intention."
 summary: "Paul Grice was a British philosopher of language who asked how people mean more than their words say."
@@ -18,41 +18,41 @@ summary: "Paul Grice was a British philosopher of language who asked how people 
 
 ## Conversation
 
-**Implicature** is what a speaker gives to understand without saying it. "Are you going to Paul's party?" "I have to work." She has not said no, but she has let it be known ([Wayne Davis](#davis-2024)). Some implicatures are *conversational* and can be taken back ("but I may leave early"). Others are *conventional* and hang on a word, as in "the queen is English and *therefore* brave" ([Davis](#davis-2024)).
+**Implicature** is what a speaker gives to understand without saying it. "Are you going to Paul's party?" one person asks, and the other answers: "I have to work." The second speaker has not said that they are not coming, but has let it be known. Such an implicature is *conversational*. It hangs on the situation, and one can take it back by adding "but I shall come anyway". Others are *conventional* and hang on a word. Whoever calls someone English and *therefore* brave lets it be known that the one follows from the other ([Wayne Davis](#davis-2024)).
 
-**The Cooperative Principle** says that speakers are expected to contribute what the talk requires at that point. So, Grice held, we expect others to say enough and not too much, what is true, what is to the point, and to say it clearly: the *maxims* of Quantity, Quality, Relation and Manner ([1975](#grice-1975)). If someone plainly breaks one, as in irony, we look for what is meant instead. For him the maxims are not mere conventions but how reasonable people work together ([Davis](#davis-2024)).
+**The Cooperative Principle** explains how the hearer finds out what was implied. People who talk with each other expect that each contributes what the talk requires. Grice sets this out in *maxims*: say enough and not too much (*Quantity*), say what is true (*Quality*), say what is to the point (*Relation*), and say it clearly (*Manner*) ([1975](#grice-1975)). "I have to work" would not be to the point if it had nothing to do with the party, and so the hearer looks for the connection. Someone may also break a maxim openly, as in irony. The maxims are for Grice no mere conventions. Reasonable people who want to achieve something together would follow them anyway ([Davis](#davis-2024)).
 
-**Odd to say, yet true.** "It looks to me as if I see something red" sounds strange when nobody doubts it. It is not false for that, he argued; saying it merely implicates a doubt ([1961](#grice-1961); [Richard Grandy and Richard Warner](#grandy-2026)). So [Austin](/positioning/persons/a/austin-jl/), he objected, was too quick to pass from what would be odd to say to what is not true.
+**Oddity and falsehood.** "It looks to me as if I see something red" sounds strange when nobody doubts it. For Grice it is not false for that reason. To say it only implies a doubt, and what is odd here is the implicature ([1961](#grice-1961); [Richard Grandy and Richard Warner](#grandy-2026)). [J. L. Austin](/positioning/persons/a/austin-jl/) and others in Oxford, he objected, were too quick to pass from what one would not say to what is not true.
 
-**Grice's razor.** Where an implicature explains a use, he argued, the word needs no second meaning ([Davis](#davis-2024)).
+**Grice's razor** follows from this: senses are not to be multiplied beyond necessity. "You may have tea or coffee" is mostly taken to mean *not both*. Must *or* then have a second meaning beside the one it has in logic? It need not, since the hearer can work out *not both* from the situation ([Davis](#davis-2024)).
 
 ---
 
 ## Meaning
 
-**Natural and non-natural meaning.** Spots *mean* measles: that is natural meaning. What a person means he called *non-natural meaning*, now usually *speaker meaning*: the speaker wants to produce an effect in a hearer, partly by the hearer's recognising that wish ([1957](#grice-1957)). A driver flashes her lights so that you see that yours are off ([Grandy and Warner](#grandy-2026)).
+**Natural and non-natural meaning.** Spots *mean* measles, and nobody intends anything by them. This is *natural* meaning. People mean something in another way. At night a driver flashes her lights at you, and you see that yours are off. She wants you to believe this. She also wants you to see that she wants it, and to believe it for that reason. These three intentions together make up what Grice called *non-natural meaning* ([1957](#grice-1957); [Grandy and Warner](#grandy-2026)). It is now mostly called *speaker meaning*.
 
-**The Gricean program.** What words and sentences mean, he held, is to be explained by what speakers mean with them ([1968](#grice-1968); [Jeff Speaks](#speaks-2024)).
+**The Gricean program** goes on from there. If what speakers mean can be explained by what they intend, then what words and sentences mean can be explained by what speakers mean with them ([1968](#grice-1968); [Jeff Speaks](#speaks-2024)). Language would in the end rest on something in the mind. The program and its difficulties are told under [how words mean](/positioning/subjects/l/language/philosophy-of-language/how-words-mean/).
 
 ---
 
 ## Analysis and reason
 
-**The analytic–synthetic distinction.** With [P. F. Strawson](#grice-1956) Grice answered [Quine](/positioning/persons/q/quine/), who rejected any line between truths of meaning and truths of fact. People agree widely on which sentences are true by meaning alone, even in new cases, so it is unlikely, they argued, that there is nothing to the difference ([1956](#grice-1956); [Georges Rey](#rey-2026)). Any statement may be given up, they granted, but finding it false is one thing and changing a concept another.
+**The analytic–synthetic distinction.** Some sentences seem to be true by their meaning alone, such as "all bachelors are unmarried". [W. V. O. Quine](/positioning/persons/q/quine/) had denied that a line can be drawn between these and truths about the world. [Grice and P. F. Strawson](#grice-1956) answered him in 1956. People agree widely on which sentences are of the first kind, even in cases that they have never met before. It is then unlikely that there is nothing to the difference ([Georges Rey](#rey-2026)). Any statement may be given up, as Quine says, they granted. But to find it false is one thing, and to change the meaning of its words is another.
 
-**Reason and value.** In his late work he held that we understand one another as beings who act for reasons, and that science cannot do away with this ([Grandy and Warner](#grandy-2026)).
+**Reason and value.** We understand one another as beings who believe and want things and act for reasons. Could a future science of the brain replace this way of understanding? It could not, Grice argued in his late work. To ask whether we should give it up is already to ask for reasons. He warned against *scientism*, for which only scientific knowledge counts as knowledge ([Grandy and Warner](#grandy-2026)).
 
 ---
 
 ## Criticism
 
-**The conditions are not enough.** A speaker can meet all Grice's conditions while hiding a further intention, and then it is not open communication; each repair invites a new case ([Strawson](#strawson-1964); [Stephen Schiffer](#schiffer-1972)). Grice's remedy was to rule out hidden intentions ([Emma Borg and others](#borg-iep)).
+**Hidden intentions.** A speaker can have all three intentions and still hide a further one from the hearer. Then the two do not communicate openly, and this seems not to be what Grice had in mind ([Strawson](#strawson-1964), 1964). One can add a fourth intention, that the hearer should see this one too. But a new case can be found against that, and so on ([Stephen Schiffer](#schiffer-1972), 1972). Grice's remedy was simply to rule out hidden intentions ([Emma Borg and others](#borg-iep)).
 
-**Nobody reasons like that.** In ordinary talk hearers do not reason about speakers' minds in this way, [Ruth Millikan](#millikan-1984) objected. Grice meant a rational reconstruction, not a report of what goes on in the head ([Borg and others](#borg-iep)).
+**Psychological reality.** Hearers understand at once, and small children do so too. They surely do not reason about what the speaker intends that they should recognise, objected [Ruth Millikan](#millikan-1984) (1984). Grice's account is meant as a reconstruction, his defenders answer: it shows why it is reasonable to understand as we do, and does not report what goes on in the head ([Borg and others](#borg-iep)).
 
-**One principle is enough.** Relevance alone can do the work of all the maxims, argued [Sperber](/positioning/persons/s/sperber/) and Deirdre Wilson ([Davis](#davis-2024)).
+**Relevance.** The maxims are too many, argue [Dan Sperber](/positioning/persons/s/sperber/) and Deirdre Wilson ([1986](#sperber-1986)). Whatever is said raises the expectation that it is worth the trouble of understanding it. From this one principle, they hold, all the rest can be derived.
 
-**Talk is often not cooperative.** Pure cooperation is an ideal, and talk is often between rivals, others have argued, Steven Pinker among them ([Davis](#davis-2024)).
+**Cooperation as an ideal.** Talk is often between people who want different things, such as a policeman and a suspect. [Steven Pinker](/positioning/persons/p/pinker/) and others therefore object that pure cooperation is an ideal which real talk seldom meets ([Davis](#davis-2024)).
 
 ---
 
@@ -70,8 +70,9 @@ summary: "Paul Grice was a British philosopher of language who asked how people 
 - <span id="rey-2026"></span>**[Rey, Georges](https://en.wikipedia.org/wiki/Georges_Rey)** (2026). [The analytic/synthetic distinction](https://plato.stanford.edu/entries/analytic-synthetic/). *Stanford Encyclopedia of Philosophy* (first published 14 August 2003; substantive revision 1 June 2026).
 - <span id="schiffer-1972"></span>**[Schiffer, Stephen](https://en.wikipedia.org/wiki/Stephen_Schiffer)** (1972). *Meaning*. Oxford: Clarendon Press.
 - <span id="speaks-2024"></span>**Speaks, Jeff** (2024). [Theories of meaning](https://plato.stanford.edu/entries/meaning/). *Stanford Encyclopedia of Philosophy* (first published 26 January 2010; substantive revision 31 July 2024).
+- <span id="sperber-1986"></span>**[Sperber, Dan](/positioning/persons/s/sperber/)** and [Deirdre Wilson](https://en.wikipedia.org/wiki/Deirdre_Wilson) (1986). *Relevance: Communication and Cognition*. Oxford: Blackwell.
 - <span id="strawson-1964"></span>**[Strawson, P. F.](https://en.wikipedia.org/wiki/P._F._Strawson)** (1964). [Intention and convention in speech acts](https://doi.org/10.2307/2183301). *The Philosophical Review* 73(4): 439–460.
 
 ---
 
-See also: [How words mean](/positioning/subjects/l/language/philosophy-of-language/how-words-mean/) · [Linguistics](/positioning/subjects/l/language/linguistics/)
+See also: [Linguistics](/positioning/subjects/l/language/linguistics/)

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-29
 title: "Eleanor J. Gibson (1910–2002)"
 description: "Eleanor J. Gibson, psychologist of perceptual learning: learning as making finer distinctions, the visual cliff, affordances and reading."
 summary: "Eleanor J. Gibson was an American psychologist who studied how children learn to perceive, and held that they do so by making finer and finer distinctions."
@@ -18,35 +18,35 @@ summary: "Eleanor J. Gibson was an American psychologist who studied how childre
 
 ## Perceptual learning
 
-**Differentiation** is learning to perceive by making finer distinctions. What reaches the senses, she and James Gibson argued, already holds enough; we learn to find in it what matters, as a wine taster does ([1955](#gibson-1955); [*Principles of Perceptual Learning*](#gibson-1969), 1969).
+**Differentiation.** To somebody who knows nothing of wine, two wines taste the same. A wine taster tells them apart. Has the taster added something to what the tongue gives? Eleanor and James Gibson thought not. What reaches the senses already holds enough, and we learn to find in it what matters. To learn to perceive is to make finer distinctions ([1955](#gibson-1955); [*Principles of Perceptual Learning*](#gibson-1969), 1969).
 
-**Against enrichment.** *Enrichment* is the view that a poor input is filled out by associations, guesses or memories. Before two things can be linked to different names, she argued, they must already be told apart ([1966](#gibson-1966); [Pick](#pick-nd)).
+**Enrichment** is the view that they opposed. On this view the senses give us little, and we fill it out with associations, guesses or memories. Eleanor Gibson answered that this comes too late. Before two things can be linked to different names, they must already be told apart ([1966](#gibson-1966); [Anne Pick](#pick-nd)).
 
-**The scribble experiment.** In their experiment the Gibsons asked people to pick out one coiled line among many like it. All improved, though nobody told them what was right; adults managed it in about three rounds and ten-year-olds in five ([1955](#gibson-1955); [1966](#gibson-1966)).
+**The scribble experiment** put this to the test. People saw a coiled line and then had to pick it out among many like it. All improved, though nobody told them what was right. Adults managed it in about three rounds, and ten-year-olds in five. Nothing had been given to them that they could have added. They had only come to see how one scribble differs from another ([1955](#gibson-1955); [1966](#gibson-1966)).
 
-**Distinctive features and invariants** are what is learned, on her account: the features that set one thing apart from another, as with letters; what stays the same through change; and larger patterns ([1966](#gibson-1966)).
+**Distinctive features and invariants** are what is learned, on her account. *Distinctive features* set one thing apart from others, as an open side sets C apart from O. *Invariants* are what stays the same through change, as a face does when it turns. There are also larger patterns, such as words that are seen as one ([1966](#gibson-1966)).
 
 ---
 
 ## Development
 
-**The visual cliff** is a sheet of glass laid over a drop, built to test whether a baby or a young animal will cross it. Most crawling babies crossed the shallow side and not the deep one. Rats, goats, chicks and others, she and Walk reported, also avoided the drop as soon as they could move about ([with Richard Walk](#gibson-1960), 1960).
+**The visual cliff** is a sheet of glass laid over a drop. On one side a patterned cloth lies close under the glass, and on the other far below it. Will a baby crawl out over the deep side? Most crawling babies crossed the shallow side and not the deep one, although the glass would have carried them. Rats, goats, chicks and others also avoided the drop as soon as they could move about ([with Richard Walk](#gibson-1960), 1960). An animal does not first have to fall, she and Walk concluded, in order to avoid a drop.
 
-**Affordances**, a word of James Gibson's, are what the surroundings offer an animal. Children, she held, learn to see them for their own way of moving: babies who could walk hesitated before a waterbed, while crawlers went straight over it ([Pick](#pick-nd)).
+**Affordances**, a word of James Gibson's, are what the surroundings offer an animal. She asked how children learn to see them. In one study babies were led to a waterbed. Those who could walk hesitated before it, while those who still crawled went straight over it ([Pick](#pick-nd)). For her each saw what the ground offered to its own way of moving.
 
-**The ecological approach to development.** Babies, she held, are born with the means to find out about the world, not with a picture of it. Each new ability, such as crawling, opens new things to learn ([*An Ecological Approach to Perceptual Learning and Development*](#gibson-2000), 2000; [Pick](#pick-nd)).
+**The ecological approach to development.** Babies are not born with a picture of the world, she held, but with the means to find out about it. They look, reach and put things in their mouths. Each new ability, such as crawling, opens new things to learn, and what is learned leads on to new abilities ([*An Ecological Approach to Perceptual Learning and Development*](#gibson-2000), 2000; [Pick](#pick-nd)).
 
-**Reading.** Learning to read is, for her, in good part perceptual learning. A child learns to speak, to tell letters apart, to turn letters into sounds and then to take in larger units. Turning letters into sounds needs more than rote: the child must find the order in the system ([1965](#gibson-1965); [1966](#gibson-1966); [*The Psychology of Reading*](#gibson-1975), with Harry Levin, 1975).
+**Reading** is for her in good part perceptual learning. A child first learns to speak, then to tell letters apart, then to turn letters into sounds, and at last to take in larger units at a glance. Learning by rote is not enough for the third step, since the child must find the order in the system of spelling ([1965](#gibson-1965); [*The Psychology of Reading*](#gibson-1975), with Harry Levin, 1975).
 
 ---
 
 ## Criticism
 
-**Enrichment is not the only other choice.** One may instead learn to give different responses to things, [Leo Postman](#postman-1955) argued. She replied that such theories still add something to what is given ([1966](#gibson-1966)).
+**Response learning.** Enrichment is not the only other choice, objected [Leo Postman](#postman-1955) (1955). One may simply learn to give different responses to different things, and need not perceive them otherwise than before. She replied that such theories still add something to what is given ([1966](#gibson-1966)).
 
-**Learning does not carry over from one posture to the next.** Babies who judge a gap well when sitting may fall into it when crawling, [Karen Adolph](#adolph-2000) found, and what is learned in one posture, she holds, does not carry over to the next ([2020](#adolph-2020)). But [David Witherington and others](#witherington-2005) found that new walkers avoided the visual cliff even more than crawlers did.
+**The specificity of learning.** Do babies know a drop once and for all? [Karen Adolph](#adolph-2000) (2000) let the same babies reach across a gap, once sitting and once crawling. When they sat they judged it well, and when they crawled they fell in. What is learned in one posture does not carry over to the next, Adolph holds ([2020](#adolph-2020)). [David Witherington and others](#witherington-2005) (2005) found otherwise at the visual cliff: babies who had just begun to walk avoided it even more than those who crawled.
 
-**Avoiding a drop comes with weeks of crawling, and need not be fear.** Babies too young to crawl notice the drop: their heart slows, and they are no more upset than on the shallow side ([Joseph Campos and others](#campos-1970)). Avoiding it takes weeks of crawling, and Gibson herself did not hold that fear was needed ([Adolph and others](#adolph-2014)).
+**Fear of heights.** The visual cliff is often told as proof that babies are born with a fear of heights. Others doubt this reading. Babies too young to crawl do notice the drop: their heart slows. But they are upset less often than on the shallow side ([Joseph Campos and others](#campos-1970), 1970). Avoiding the drop comes with weeks of crawling. Gibson herself did not hold that fear was needed: a mountain goat, she wrote, simply does not step off ([Adolph and others](#adolph-2014), 2014).
 
 ---
 
