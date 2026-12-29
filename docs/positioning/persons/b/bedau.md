@@ -54,7 +54,7 @@ summary: "Mark Bedau is an American philosopher who asks how a whole can be some
 
 ## Criticism
 
-**An epistemic criterion.** [Jessica Wilson](/positioning/persons/w/wilson-jm/) counts Bedau's definition among those that explain the independence of the whole by what can be derived or predicted ([2024](#wilson-2024)). This alone, she argues, does not make a system weakly emergent in her own sense, which concerns the powers of the whole, though it may be so for other reasons. Bedau holds that the terms of his definition concern the things themselves ([1997a](#bedau-1997)).
+**An epistemic criterion.** [Jessica Wilson](/positioning/persons/w/wilson-jm/) counts Bedau's definition among those that explain the independence of the whole by what can be derived or predicted ([2024](#wilson-2024)). Her own weak emergence concerns the powers of the whole. That something cannot be derived does not yet show, she argues, that it is emergent in this sense. Bedau holds that the terms of his definition concern the things themselves ([1997a](#bedau-1997)).
 
 **What counts as a simulation?** That the pattern in the Game of Life runs for 1,103 steps is learnt by running it. That nothing new comes afterwards is learnt by looking at the figures that are left and thinking about them. Where running ends and a shorter way begins is therefore hard to say, objects [Alan Baker](#baker-2010) (2010), and as long as this is not settled the definition is in danger of being of no use. He does not rule out that it can be settled.
 

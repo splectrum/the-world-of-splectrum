@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Albert-László Barabási (1967–)"
 description: "Albert-László Barabási, physicist: scale-free networks, preferential attachment, hubs, robustness and vulnerability, and network medicine."
-summary: "Albert-László Barabási is a physicist who studies networks, and why in many of them a few points have so many of the links."
+summary: "Albert-László Barabási is a Romanian-born Hungarian-American physicist who studies networks, and why in many of them a few points have so many of the links."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Barabási
@@ -18,9 +18,7 @@ summary: "Albert-László Barabási is a physicist who studies networks, and why
 
 ## Networks with hubs
 
-**Network science** studies networks of every kind by the same means, from the cell to the web. Barabási's textbook, [*Network Science*](#barabasi-2016) (2016), can be read free online.
-
-**Scale-free networks** are networks in which most points have few links and a few, the *hubs*, have very many ([Barabási and Réka Albert](#barabasi-1999), 1999). The share of points with a given number of links falls slowly, by what is called a *power law*. No number of links is typical, and hence the name. A map of airlines looks like this, and a map of motorways does not ([*Network Science*](#barabasi-2016)). Barabási and Albert found this pattern among film actors who had played together, pages on the web, and papers that quote each other, and held that it does not depend on what the network consists of.
+**Scale-free networks.** Cells, the web and the films in which actors have played together can all be drawn as points joined by links, and *network science* studies them by the same means. Do they also have the same form? Many of them do, Barabási argued: they are *scale-free*, that is, most points have few links and a few, the *hubs*, have very many ([Barabási and Réka Albert](#barabasi-1999), 1999; [*Network Science*](#barabasi-2016), 2016). The share of points with a given number of links falls slowly, by what is called a *power law*. No number of links is typical, and hence the name. A map of airlines looks like this, and a map of motorways does not ([*Network Science*](#barabasi-2016)). Barabási and Albert held that the pattern does not depend on what the network consists of.
 
 **Random networks** are networks whose points are joined by chance, the older model of [Paul Erdős and Alfréd Rényi](#erdos-1959) (1959). In these every point has about the average number of links, and there are no hubs. *Small-world networks*, by [Duncan Watts and Steven Strogatz](#watts-1998) (1998), have a few long links that make all paths short, but they have no hubs either.
 
@@ -32,9 +30,9 @@ summary: "Albert-László Barabási is a physicist who studies networks, and why
 
 ## What follows from hubs
 
-**Robust and vulnerable.** A scale-free network bears accidents well and attacks badly ([Albert, Hawoong Jeong and Barabási](#albert-2000), 2000). In a computer model they removed five points in a hundred by lot, and the paths between the others stayed as short as before, since chance mostly hits small points. When they removed the five in a hundred with the most links, the paths became twice as long. A map of the internet's larger parts gave a similar result.
+**Error and attack tolerance.** A scale-free network bears accidents well and attacks badly ([Albert, Hawoong Jeong and Barabási](#albert-2000), 2000). In a computer model they removed five points in a hundred by lot, and the paths between the others stayed as short as before, since chance mostly hits small points. When they removed the five in a hundred with the most links, the paths became twice as long. A map of the internet's larger parts gave a similar result.
 
-**Epidemics.** In a scale-free network even a weak virus can spread ([Romualdo Pastor-Satorras and Alessandro Vespignani](#pastor-satorras-2001), 2001). If treatment goes mostly to the hubs, it may be stopped, as a model by [Zoltán Dezső and Barabási](#dezso-2002) (2002) shows.
+**Epidemics.** In a scale-free network even a weak virus can spread ([Romualdo Pastor-Satorras and Alessandro Vespignani](#pastor-satorras-2001), 2001). If treatment goes mostly to the hubs, the virus may be stopped, as a model by [Zoltán Dezső and Barabási](#dezso-2002) (2002) shows.
 
 **Network medicine** studies diseases as disturbances in the network that links genes, tissues and organs. A disease seldom comes from a fault in a single gene, Barabási and others hold ([2011](#barabasi-2011)). A map that joins diseases with a gene in common shows that many have a common origin. Most of the genes in question are not hubs in the network of proteins, but lie at its edge ([Kwang-Il Goh and others](#goh-2007), 2007).
 
@@ -42,9 +40,9 @@ summary: "Albert-László Barabási is a physicist who studies networks, and why
 
 ## Criticism
 
-**Scale-free networks may be rare.** Other curves can look almost the same as a power law, warned [Aaron Clauset, Cosma Shalizi and M. E. J. Newman](#clauset-2009) (2009), and proposed a stricter test. [Anna Broido and Clauset](#broido-2019) (2019) used such a test on nearly a thousand networks. Only four in a hundred gave the strongest evidence, and often another curve fitted as well or better. A pure power law belongs only to the simple model, Barabási [answered](#barabasi-2018b). In real networks, he holds, growth and preference make the hubs, and other causes bend the curve. The two sides mean different things by *scale-free*, finds [Petter Holme](#holme-2019) (2019): one an ideal, and the other the networks that there are.
+**How common scale-free networks are.** Other curves can look almost the same as a power law, warned [Aaron Clauset, Cosma Shalizi and M. E. J. Newman](#clauset-2009) (2009), and proposed a stricter test. [Anna Broido and Clauset](#broido-2019) (2019) used such a test on nearly a thousand networks. Only four in a hundred gave the strongest evidence, and often another curve fitted as well or better. A pure power law belongs only to the simple model, Barabási [answered](#barabasi-2018b). In real networks, he holds, growth and preference make the hubs, and other causes bend the curve. The two sides mean different things by *scale-free*, finds [Petter Holme](#holme-2019) (2019): one an ideal, and the other the networks that there are.
 
-**The middle of the internet has few links.** The machines in the middle of the internet are fast and have few links, and those with many links are at its edge, object [Lun Li, John Doyle and others](#li-2005) (2005). They map single machines, where Albert, Jeong and Barabási had mapped larger parts. If one of the machines at the edge fails, the whole goes on. Two networks can have the same number of links at each point and still be built quite differently, they show.
+**The structure of the internet.** The machines in the middle of the internet are fast and have few links, and those with many links are at its edge, object [Lun Li, John Doyle and others](#li-2005) (2005). Two networks can have the same number of links at each point and still be built quite differently, they show. They map single machines, where Albert, Jeong and Barabási had mapped larger parts. If one of the machines at the edge fails, the whole goes on.
 
 ---
 

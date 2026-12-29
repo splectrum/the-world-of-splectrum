@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-29
 title: "Alexander Gottlieb Baumgarten (1714–1762)"
 description: "Alexander Gottlieb Baumgarten, who named aesthetics: knowledge through the senses, extensive clarity, the poem and beauty."
 summary: "Alexander Gottlieb Baumgarten was a German philosopher who gave aesthetics its name and meant by it a science of knowing through the senses."
@@ -12,37 +12,31 @@ summary: "Alexander Gottlieb Baumgarten was a German philosopher who gave aesthe
 
 {% include person-summary.html %}
 
-[Baumgarten](https://en.wikipedia.org/wiki/Alexander_Gottlieb_Baumgarten) was born in Berlin in 1714, was orphaned as a child and studied at Halle, where the philosophy of Christian Wolff was then banned. He taught there and from 1740 was professor at Frankfurt an der Oder, where he died in 1762, aged 47 ([Paul Guyer](#guyer-2026)). Kant lectured for decades from his textbook [*Metaphysica*](#baumgarten-1739) (1739).
+[Baumgarten](https://en.wikipedia.org/wiki/Alexander_Gottlieb_Baumgarten) was born in Berlin in 1714, was orphaned as a child and studied at Halle, where the philosophy of Christian Wolff was then banned. He taught there, and from 1740 until his death in 1762 he was professor at Frankfurt an der Oder ([Paul Guyer](#guyer-2026)). His textbook, the [*Metaphysica*](#baumgarten-1739) (1739), was the one from which Kant lectured for decades.
 
 ---
 
 ## The new science
 
-**Aesthetics** is his name, from the Greek for what is perceived, for a science of what we perceive and imagine. Logic, he argued, is the science only of what is thought; what is perceived and imagined needs one too ([1735](#baumgarten-1735), § 116).
+**Aesthetics.** Logic teaches how to think well. But we also see, hear, remember and imagine, and for this there was no science. Baumgarten asked for one and gave it a name, from the Greek for what is perceived ([1735](#baumgarten-1735), § 116). In his [*Aesthetica*](#baumgarten-1750) (1750–58), which remained unfinished, he defines it as "the systematic knowledge of sensorial cognition". It takes in the theory of the arts, but is wider: a lower theory of knowledge beside logic, its older sister (§§ 1, 13).
 
-**Knowing through the senses.** His [*Aesthetica*](#baumgarten-1750) (1750–58) defines it as "the systematic knowledge of sensorial cognition", and also calls it the theory of the liberal arts, the lower theory of knowledge and the art of thinking beautifully (§ 1). It was left unfinished.
+**The standing of sensory knowledge.** Is that worthy of a philosopher? What the senses give is confused, it could be said, and confusion is the mother of error. A philosopher is a human being among others, Baumgarten answers, and does well not to think so large a part of human knowing foreign to him. And the confused leads on to the distinct, as dawn leads from night to noon ([*Aesthetica*](#baumgarten-1750), §§ 5–12).
 
-**Clear but confused.** Knowledge is *clear* when we recognise a thing, and still *confused*, in the terms he took from [Leibniz](/positioning/persons/l/leibniz/) and Wolff, when we cannot say by which marks. For him this is not simply a fault: a confused idea can hold more ([1735](#baumgarten-1735)).
+**Clear and confused knowledge.** The terms come from [Leibniz](/positioning/persons/l/leibniz/) and Christian Wolff. Knowledge is *clear* when we recognise a thing, and still *confused* when we cannot say by which marks. For them this is a lack that science makes good, by taking the marks apart. Baumgarten held that a confused idea has a merit of its own: it can hold more marks at once. This he called *extensive clarity* ([1735](#baumgarten-1735), §§ 16–19).
 
-**Extensive clarity** is the clearness an idea gains by holding more marks at once, not by taking them apart, as science does. Poems seek it, he argued, so a particular person or thing serves a poem better than a general idea ([1735](#baumgarten-1735), §§ 16–19).
+**The poem** is where this merit shows. A poem seeks fullness and not analysis, and so a particular person or thing serves it better than a general idea. Baumgarten calls it "perfect sensible discourse": speech whose images, order and words are as good as they can be for the senses. To stir feelings also belongs to it ([1735](#baumgarten-1735); [Guyer](#guyer-2026)).
 
-**A poem** is, for him, "perfect sensible discourse": speech whose images, order and words are as good as they can be for the senses. To stir feelings is therefore, he held, poetic ([1735](#baumgarten-1735); [Guyer](#guyer-2026)).
+**The analogue of reason.** By what do we know in this way? Reason sees distinctly how things hang together. Wit, memory, invention and taste see it too, but indistinctly. Baumgarten therefore calls them together the *analogue of reason*: they do on their own level what reason does on its own ([*Metaphysica*](#baumgarten-1739), 1739; [Guyer](#guyer-2026)).
 
-**Beauty.** The aim of aesthetics, he wrote, is "the perfection of sensible cognition as such, that is, beauty" (*Aesthetica* § 14, in Guyer's translation). Wolff had placed the perfection in the thing; for Baumgarten, Guyer explains, it lies also in the perceiving ([Guyer](#guyer-2026)).
-
-**The analogue of reason** is his name for wit, memory, invention, taste and the like, which together grasp how things hang together, though not distinctly ([*Metaphysica*](#baumgarten-1739), 1739; [Guyer](#guyer-2026)).
-
-**Not beneath a philosopher.** Such knowledge is a philosopher's business too, he answered: a philosopher is a human being among others. Nor is confusion only the mother of error, since confused knowledge can lead to distinct, as dawn leads from night to noon ([*Aesthetica*](#baumgarten-1750), §§ 5–12).
-
-**A lower knowledge.** He himself calls knowing through the senses *lower*, and logic its older sister ([*Aesthetica*](#baumgarten-1750), §§ 12–13).
+**Beauty** is the aim of the new science, "the perfection of sensible cognition as such" (*Aesthetica* § 14, in Guyer's translation). Wolff had placed perfection in the thing that is perceived. For Baumgarten, Guyer explains, it lies also in the perceiving, in what our own powers do ([Guyer](#guyer-2026)).
 
 ---
 
 ## Criticism
 
-**Taste cannot be a science.** Baumgarten hoped to bring the judging of beauty under principles of reason; in vain, [Kant](#kant-1781) wrote, since such rules come from experience.
+**Kant on a science of taste.** Baumgarten had hoped to bring the judging of beauty under principles of reason. [Kant](/positioning/persons/k/kant/) thought this in vain, since such rules are drawn from experience and cannot tell beforehand how we must judge ([1781](#kant-1781), A 21).
 
-**Beauty is not perfection seen confusedly.** If it were, the beautiful and the good would differ only in clearness, while a judgement of taste gives no knowledge of the object at all, [Kant](#kant-1790) argued. He names only "celebrated philosophers"; his translator takes him to mean Baumgarten.
+**Kant on beauty and perfection.** Nor is beauty, for Kant, a perfection seen confusedly. If it were, the beautiful would differ from the good only in being less clear. But a judgement of taste tells us nothing about what the thing is. It says how we feel in front of it ([1790](#kant-1790), § 15).
 
 ---
 

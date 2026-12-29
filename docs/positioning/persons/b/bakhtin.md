@@ -12,7 +12,7 @@ summary: "Mikhail Bakhtin was a Russian philosopher and literary theorist for wh
 
 {% include person-summary.html %}
 
-[Bakhtin](https://en.wikipedia.org/wiki/Mikhail_Bakhtin) was born in Oryol, south of Moscow, in 1895. From 1918 he belonged to a circle of friends in Nevel and Vitebsk, later in Leningrad, among them [Valentin Voloshinov](/positioning/persons/v/voloshinov/). About the time his book on Dostoevsky came out, in 1929, he was arrested, and he spent some years in exile in Kazakhstan. After the war he taught in Saransk, and in the 1960s young scholars rediscovered him. He died in Moscow in 1975.
+[Bakhtin](https://en.wikipedia.org/wiki/Mikhail_Bakhtin) was born in Oryol, south of Moscow, in 1895. From 1918 he belonged to a circle of friends in Nevel and Vitebsk, later in Leningrad, among them [Valentin Voloshinov](/positioning/persons/v/voloshinov/). Around the end of 1928 he was arrested. His book on Dostoevsky came out the next year, and he spent some years in exile in Kazakhstan. After the war he taught in Saransk, and in the 1960s young scholars rediscovered him. He died in Moscow in 1975.
 
 ---
 
@@ -22,9 +22,7 @@ summary: "Mikhail Bakhtin was a Russian philosopher and literary theorist for wh
 
 **The utterance and speech genres.** The unit of living speech is the *utterance*, something said by someone to someone, and not the sentence of grammar. That it is always directed to someone he calls its *addressivity*. Each field of life has its own relatively stable forms of utterance: the greeting, the order, the report. These are *speech genres*, and to speak is to use them ([an essay of the early 1950s](#bakhtin-1979b); [Brandist](#brandist-iep)).
 
-**Heteroglossia.** One language is made up of many: those of professions, generations, parties and social groups, each with its own view of the world. Bakhtin's example is a peasant who prays in one language, sings in another, speaks with his family in a third and tries to use an official one in a letter to the authorities. The novel is the genre that takes in this variety and makes an artistic whole of it ([1934–35](#bakhtin-1975)).
-
-**Double-voiced discourse.** A single utterance can carry two voices, as in parody, where the speaker uses someone else's words and lets the other's intention be heard along with their own. In a *hybrid construction* one utterance holds two manners of speech and two outlooks ([1934–35](#bakhtin-1975); [Tjupa](#tjupa-2013)).
+**Heteroglossia.** One language is made up of many: those of professions, generations, parties and social groups, each with its own view of the world. Bakhtin's example is a peasant who prays in one language, sings in another, speaks with his family in a third and tries to use an official one in a letter to the authorities. The novel is the genre that takes in this variety and makes an artistic whole of it ([1934–35](#bakhtin-1975)). A single utterance can carry two voices, as in parody, where the speaker uses someone else's words and lets the other's intention be heard along with their own. In a *hybrid construction* one utterance holds two manners of speech and two outlooks ([1934–35](#bakhtin-1975); [Tjupa](#tjupa-2013)).
 
 ---
 
@@ -50,9 +48,9 @@ summary: "Mikhail Bakhtin was a Russian philosopher and literary theorist for wh
 
 ## Authorship and criticism
 
-**Authorship.** Since the 1970s books by [Voloshinov](/positioning/persons/v/voloshinov/), among them [*Marxism and the Philosophy of Language*](#voloshinov-1929) (1929), and by Pavel Medvedev have often been credited to Bakhtin. He neither agreed nor objected. [Brandist](#brandist-iep) finds no concrete evidence that the named authors did not write them; others still ascribe them to Bakhtin, or to the circle as a whole.
+**Authorship.** Since the 1970s books by [Voloshinov](/positioning/persons/v/voloshinov/), among them [*Marxism and the Philosophy of Language*](#voloshinov-1929) (1929), and by Pavel Medvedev have often been credited to Bakhtin. [Brandist](#brandist-iep) finds no concrete evidence that the named authors did not write them. The question is told under [Dialogism](/positioning/subjects/d/dialogism/#the-authorship-question).
 
-**Can a text answer?** The philologist Mikhail Gasparov objected that a text cannot answer: whoever thinks they are in dialogue with it is looking into a mirror. Sergei Bocharov, Bakhtin's literary executor, replied that Bakhtin wrote as a philosopher, and not about Dostoevsky and Rabelais but with them as his material ([Emerson](#emerson-2016)).
+**Can a text answer?** Bakhtin speaks of reading as a dialogue. But a text says the same whatever one asks it, objected the philologist Mikhail Gasparov, and whoever thinks they are in dialogue with it is looking into a mirror. Bakhtin was defended with the answer that he wrote as a philosopher, with Dostoevsky and Rabelais as his material ([Caryl Emerson](#emerson-2016)).
 
 ---
 

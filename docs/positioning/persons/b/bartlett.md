@@ -20,9 +20,9 @@ summary: "Frederic Bartlett was a British psychologist who held that to remember
 
 **Reconstructive memory** means that to remember is to put the past together anew, and not to call up a stored copy. Bartlett set this out in [*Remembering*](#bartlett-1932) (1932). We build a memory, he argued, from what we already know, from a general feeling about the matter, which he called an *attitude*, and from a few details that stand out. Often the feeling comes first, and the details are put together so as to fit it. He compared it with a stroke in tennis: "I do not, as a matter of fact, produce something absolutely new, and I never merely repeat something old." He did not claim that memory is therefore always wrong ([Schacter and Addis](#schacter-2007)).
 
-**A schema** is for Bartlett the organised mass of past experience that works in whatever we do now. He took the word from the neurologist Henry Head, who had used it for our sense of posture, and did not much like it. To remember a single event, he held, one must be able to turn back upon one's own schemata, and here consciousness comes in. How exactly this is done he said he did not know.
+**A schema** is for Bartlett the organised mass of past experience that works in whatever we do now. The word, which he did not much like, came from the neurologist Henry Head, who had used it for our sense of posture. To remember a single event, he held, one must be able to turn back upon one's own schemata, and here consciousness comes in. How exactly this is done he said he did not know.
 
-**Effort after meaning** is Bartlett's phrase for what goes on in all perceiving: we try to connect what is given with something we know ([1916](#bartlett-1916)). To see something, for him, is already to fit it to what we know.
+**Effort after meaning** is Bartlett's phrase for what goes on in all perceiving: we try to connect what is given with something we know ([1916](#bartlett-1916)).
 
 ---
 
@@ -30,13 +30,9 @@ summary: "Frederic Bartlett was a British psychologist who held that to remember
 
 **Meaningful material.** Bartlett studied memory with stories, pictures and faces, and not with *nonsense syllables*. [Hermann Ebbinghaus](#ebbinghaus-1885) (1885), who began the science of memory, had used these so that nothing he already knew could help him. For Bartlett this took away the very thing to be studied ([1928](#bartlett-1928)).
 
-**Repeated reproduction** has one person tell the same story again after minutes, weeks or years. Bartlett followed an earlier experiment by Jean Philippe, who had people draw the same object from memory at intervals ([Brady Wagoner](#wagoner-2015)).
+**Repeated and serial reproduction.** *Repeated* reproduction has one person tell the same story again after minutes, weeks or years. Bartlett followed an earlier experiment by Jean Philippe, who had people draw the same object from memory at intervals ([Brady Wagoner](#wagoner-2015)). *Serial* reproduction passes a story from one person to the next, and each retells what the last one told, as in the children's game of whispers. The idea for this came from [Norbert Wiener](/positioning/persons/w/wiener/) ([Wagoner](#wagoner-2015)).
 
-**Serial reproduction** passes a story from one person to the next, and each retells what the last one told, as in the children's game of whispers. The idea for this came from [Norbert Wiener](/positioning/persons/w/wiener/), on a walk ([Wagoner](#wagoner-2015)).
-
-**Rationalisation** is Bartlett's word for how one person makes a strange story acceptable, by leaving out or explaining what puzzles them ([1928](#bartlett-1928)). His best-known example is "The War of the Ghosts", a Native American tale that he adapted from a translation by [Franz Boas](/positioning/persons/b/boas/). Readers in Cambridge made it shorter and more like the stories they knew. A "canoe" became a "boat", and when the tale was handed on, the ghosts soon dropped out of it ([1920](#bartlett-1920)).
-
-**Conventionalisation**, a word he took from Rivers, is what a whole group does with something foreign, until it fits the group's own ways ([1932](#bartlett-1932)).
+**Rationalisation** is Bartlett's word for how one person makes a strange story acceptable, by leaving out or explaining what puzzles them ([1928](#bartlett-1928)). His best-known example is "The War of the Ghosts", a Native American tale that he adapted from a translation by [Franz Boas](/positioning/persons/b/boas/). Readers in Cambridge made it shorter and more like the stories they knew. A "canoe" became a "boat", and when the tale was handed on, the ghosts soon dropped out of it ([1920](#bartlett-1920)). What one person does with a story, a whole group does with anything foreign, until it fits the group's own ways. This Bartlett called *conventionalisation*, a word he took from Rivers ([1932](#bartlett-1932)).
 
 **Memory and society.** What people remember, and how, follows the interests and institutions of their group, Bartlett argued in the second half of *Remembering*. But he resisted the idea that a group could itself have a memory. He had come to these questions from anthropology, in [*Psychology and Primitive Culture*](#bartlett-1923) (1923).
 
@@ -46,7 +42,7 @@ summary: "Frederic Bartlett was a British psychologist who held that to remember
 
 **Frames and scripts** carried the schema into computing. [Marvin Minsky](#minsky-1974) (1974) set his *frames*, structures of knowledge for typical situations, in the tradition of Bartlett's schema. A *script* is such a frame for a well-known course of events, such as a visit to a restaurant ([Roger Schank and Robert Abelson](#schank-1975), 1975). For [Wagoner](#wagoner-2017) (2017) the word had changed its sense on the way. By then, he writes, it stood for a store of knowledge in the head, the very notion that Bartlett had wanted to leave behind.
 
-**The misinformation effect**, found in later research on the same question, is that what one hears after an event changes how one remembers it. People saw a car stop at a stop sign, and were then asked a question that spoke of a yield sign. Later only 41 per cent chose the right sign, against 75 per cent of those who had not been misled ([Elizabeth Loftus and others](#loftus-1978), 1978, as reported in [an encyclopedia](#reconstructive-memory)).
+**The misinformation effect**, found in later research on the same question, is that what one hears after an event changes how one remembers it. People saw a car stop at a stop sign, and were then asked a question that spoke of a yield sign. Later they chose the right sign much less often than people who had not been misled ([Elizabeth Loftus and others](#loftus-1978), 1978).
 
 **Constructive episodic simulation** is the hypothesis that our memory for past events (*episodic memory*) builds them out of pieces, partly because the same system must also imagine the future, which never repeats the past exactly. [Daniel Schacter and Donna Rose Addis](#schacter-2007) (2007), who proposed it, start from Bartlett. Some errors of memory, they argue, are the price of this flexibility and not the sign of a fault. [Endel Tulving](/positioning/persons/t/tulving/) had already linked memory of the past with imagining the future.
 
@@ -54,11 +50,11 @@ summary: "Frederic Bartlett was a British psychologist who held that to remember
 
 ## Criticism
 
-**No statistics.** Bartlett gave only selected examples. Walter Kintsch, who introduced the reissue of 1995, called this the weakest side of the book. [Wagoner](#wagoner-2015) (2015), who quotes him, defends Bartlett: averages would have hidden how each person remade the story. When [Erik Bergman and Henry Roediger](#bergman-1999) (1999) repeated the experiment with "The War of the Ghosts" and counted, they found the same distortions, which grew with time.
+**The lack of statistics.** Bartlett gave only selected examples. Walter Kintsch, who introduced the reissue of 1995, called this the weakest side of the book. [Wagoner](#wagoner-2015) (2015), who quotes him, defends Bartlett: averages would have hidden how each person remade the story. When [Erik Bergman and Henry Roediger](#bergman-1999) (1999) repeated the experiment with "The War of the Ghosts" and counted, they found the same distortions, which grew with time.
 
-**Literal recall is possible.** People who are told to be strictly accurate invent little, found [Alan Gauld and Geoffrey Stephenson](#gauld-1967) (1967). Bartlett answered in an unpublished note that he had never thought literal recall impossible, only that it needs special conditions (quoted by [Wagoner](#wagoner-2015)).
+**Literal recall.** People who are told to be strictly accurate invent little, found [Alan Gauld and Geoffrey Stephenson](#gauld-1967) (1967). Bartlett answered in an unpublished note that he had never thought literal recall impossible, only that it needs special conditions (quoted by [Wagoner](#wagoner-2015)).
 
-**Too vague.** The schema was held to be too vague to guide experiments ([Collins](#collins-encyclopedia)), and by the time he died his leading students thought that it had failed ([William Brewer and Glenn Nakamura](#brewer-1984)).
+**The vagueness of the schema.** The schema was held to be too vague to guide experiments ([Collins](#collins-encyclopedia)), and by the time he died his leading students thought that it had failed ([William Brewer and Glenn Nakamura](#brewer-1984)).
 
 ---
 
@@ -76,7 +72,6 @@ summary: "Frederic Bartlett was a British psychologist who held that to remember
 - <span id="gauld-1967"></span>**Gauld, Alan** and Geoffrey M. Stephenson (1967). [Some experiments relating to Bartlett's theory of remembering](https://doi.org/10.1111/j.2044-8295.1967.tb01054.x). *British Journal of Psychology* 58(1–2): 39–49.
 - <span id="loftus-1978"></span>**[Loftus, Elizabeth F.](https://en.wikipedia.org/wiki/Elizabeth_Loftus)**, David G. Miller and Helen J. Burns (1978). [Semantic integration of verbal information into a visual memory](https://doi.org/10.1037/0278-7393.4.1.19). *Journal of Experimental Psychology: Human Learning and Memory* 4(1): 19–31.
 - <span id="minsky-1974"></span>**[Minsky, Marvin](https://en.wikipedia.org/wiki/Marvin_Minsky)** (1974). [A framework for representing knowledge](https://courses.media.mit.edu/2004spring/mas966/Minsky%201974%20Framework%20for%20knowledge.pdf). MIT Artificial Intelligence Laboratory, Memo 306.
-- <span id="reconstructive-memory"></span>**Reconstructive memory** (n.d.). [Reconstructive memory](https://www.encyclopedia.com/psychology/encyclopedias-almanacs-transcripts-and-maps/reconstructive-memory). *Learning and Memory*, on Encyclopedia.com. Revised by Daniel M. Bernstein.
 - <span id="rosa-biography"></span>**Rosa, Alberto** (n.d.). [Bartlett's intellectual biography](https://bio.lib.cam.ac.uk/special-collection/sir-frederic-bartlett-archive/introduction-bartlett/bartletts-intellectual). Sir Frederic Bartlett Archive, University of Cambridge.
 - <span id="schacter-2007"></span>**[Schacter, Daniel L.](https://en.wikipedia.org/wiki/Daniel_Schacter)** and Donna Rose Addis (2007). [The cognitive neuroscience of constructive memory: remembering the past and imagining the future](https://doi.org/10.1098/rstb.2007.2087). *Philosophical Transactions of the Royal Society B* 362(1481): 773–786.
 - <span id="schank-1975"></span>**[Schank, Roger C.](https://en.wikipedia.org/wiki/Roger_Schank)** and Robert P. Abelson (1975). [Scripts, plans and knowledge](https://ijcai.org/proceedings/1975/23). *Proceedings of the Fourth International Joint Conference on Artificial Intelligence*, 151–156.

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-29
 title: "Roland Barthes (1915–1980)"
 description: "Roland Barthes, French critic: myth, connotation, writing degree zero, the death of the author, S/Z and the punctum in photography."
 summary: "Roland Barthes was a French critic who read everyday culture and literature as systems of signs."
@@ -12,43 +12,39 @@ summary: "Roland Barthes was a French critic who read everyday culture and liter
 
 {% include person-summary.html %}
 
-[Barthes](https://en.wikipedia.org/wiki/Roland_Barthes) was born in Cherbourg in 1915. Tuberculosis and years in sanatoria kept him off the usual academic path; he taught abroad, did research in Paris, and from 1977 held a chair made for him at the Collège de France ([Philippe Dulac](#dulac-universalis)). He died in 1980 after being struck by a van.
+[Barthes](https://en.wikipedia.org/wiki/Roland_Barthes) was born in Cherbourg in 1915. Tuberculosis and years in sanatoria kept him off the usual academic path; he taught abroad, did research in Paris, and in 1976 was elected to a chair at the Collège de France ([Philippe Dulac](#dulac-universalis)). He died in 1980 after being struck by a van.
 
 ---
 
 ## Signs
 
-**Myth** is a second meaning laid on an ordinary sign, a "second-order semiological system" as he called it. He found it in wrestling, advertising, food and toys. On a magazine cover a black soldier salutes the French flag, and the picture says that France is a great empire that all serve. Myth, he argued, hides that it was made, and so passes off what is historical as natural ([*Mythologies*](#barthes-1957), 1957; [Patrizia Calefato](#calefato-2008); [Dulac](#dulac-universalis)).
+**Myth.** Why does so much that people have made pass for natural? Barthes looked for the answer in wrestling, advertising, food and toys. On a magazine cover a black soldier salutes the French flag. That is a plain picture, but it says something more: France is a great empire that all serve. Such a second meaning, laid on an ordinary sign, he called *myth*. It hides that it was made, he argued, and so passes off what is historical as nature ([*Mythologies*](#barthes-1957), 1957; [Patrizia Calefato](#calefato-2008)).
 
-**Connotation** is the meaning that rides on the first, plain one, the *denotation*; it is what makes myth work. He took the pair from [Hjelmslev](#hjelmslev-1943) and developed it ([*Elements of Semiology*](#barthes-1964), 1964).
+**Connotation** is the more general name that Barthes later gave to a second meaning of this kind. The first, plain meaning is the *denotation*. A photograph of a rose denotes a flower and can connote love. He took the pair of terms from [Louis Hjelmslev](#hjelmslev-1943) ([*Elements of Semiology*](#barthes-1964), 1964).
 
-**Semiology within linguistics.** [Saussure](/positioning/persons/s/saussure/) made linguistics one part of a general science of signs. Barthes turned this round: signs of any social depth always come with language, so semiology is a part of linguistics ([1964](#barthes-1964); [Dulac](#dulac-universalis)). He later called his hopes for a science of signs "un rêve euphorique de la scientificité", a happy dream of being scientific ([Dulac](#dulac-universalis)).
-
-**Fashion as a language.** He studied not clothes but fashion as magazines describe it, and read it as a language with a system of its own ([*The Fashion System*](#barthes-1967b), 1967; [Calefato](#calefato-2008)).
+**Semiology within linguistics.** [Saussure](/positioning/persons/s/saussure/) had made linguistics one part of a general science of signs. Barthes turned this round. Pictures, clothes and dishes get a definite meaning only when words come with them, he argued, and so semiology is a part of linguistics ([1964](#barthes-1964)). He showed it with fashion. He studied not the clothes, but what the magazines write about them, and read this as a language with a system of its own ([*The Fashion System*](#barthes-1967b), 1967). More is told under [semiotics](/positioning/subjects/s/semiotics/).
 
 ---
 
 ## Writing and reading
 
-**Writing degree zero** is a neutral, "white" writing, without the signs by which literature, he argued, shows that it is literature ([1953](#barthes-1953); [Dulac](#dulac-universalis)).
+**Writing degree zero.** Literature too gives a second message beside what it says: *this is literature*. Certain forms, such as the past tense of French novels, are there to announce it. Can one write without them? Barthes gave the name *degree zero* to a neutral, "white" writing that tries to ([*Writing Degree Zero*](#barthes-1953), 1953).
 
-**The structure of narrative.** Following Vladimir Propp, he tried to reduce a story to a series of basic functions, a project that he later mocked ([1966](#barthes-1966); [Dulac](#dulac-universalis)).
+**The structure of narrative.** What do all stories have in common? After the example of Vladimir Propp, who had studied Russian folk tales, Barthes first took a story apart into *functions*, the steps that carry it forward ([1966](#barthes-1966)). But some details carry nothing forward, such as a barometer on the wall in a tale by Flaubert. Their work, he argued, is to say *this is real*, and he called it the *reality effect* ([1968](#barthes-1968)).
 
-**The reality effect** is, on his account, the work of details that do nothing in the plot, such as a barometer in a tale of Flaubert's: they say that this is real ([1968](#barthes-1968)).
+**S/Z** gives up the search for one structure behind all stories. Barthes cuts a single story by Balzac into hundreds of pieces and follows five *codes* through them, among them the riddle that keeps us reading, the course of the action, and what everybody is supposed to know. A text of the usual kind, the *readerly*, is there to be consumed. A *writerly* text would let its readers take part in making it ([1970](#barthes-1970)).
 
-**The death of the author.** A text, he argued, is not to be explained by what its author meant. It is, he wrote, "a tissue of quotations drawn from the innumerable centres of culture", and its unity lies in the reader ([1967a](#barthes-1967a); [Edyta Lorek-Jezińska and others](#lorek-2020)).
+**The death of the author.** Who, then, decides what a text means? Not its author, Barthes argued. A text is "a tissue of quotations drawn from the innumerable centres of culture", which nobody owns. What holds it together is the one who reads it. To look for what the author wanted to say is to close the text ([1967a](#barthes-1967a)).
 
-**S/Z** cuts a story of Balzac's into hundreds of pieces ([Dulac](#dulac-universalis)) and follows five codes, or ways a text carries meaning, through it ([1970](#barthes-1970)).
+**Pleasure and bliss.** Reading is also something the body does. Barthes set the *pleasure* of a text that confirms us against the *bliss* (*jouissance*) of one that unsettles us, in which we lose our footing ([*The Pleasure of the Text*](#barthes-1973), 1973).
 
-**Pleasure and bliss.** He set the pleasure of an easy read against *jouissance*, a bliss in which the reader is lost ([*The Pleasure of the Text*](#barthes-1973), 1973).
-
-**Studium and punctum.** In a photograph the *studium* is the interest that culture teaches us to take; the *punctum* is the detail that wounds one viewer. The book in which he set this out also mourns his mother ([*Camera Lucida*](#barthes-1980), 1980).
+**Studium and punctum.** In his last book Barthes looks at photographs. Most of them interest him in the way that culture has taught him, and this he calls the *studium*. But now and then a detail, meant by nobody, wounds him: the *punctum*. He looks for it above all in a picture of his mother as a child, found after her death. What it is for him it need not be for anyone else ([*Camera Lucida*](#barthes-1980), 1980).
 
 ---
 
 ## Criticism
 
-**The author he attacks is partly his own making.** Barthes, Seán Burke argued, first had to make the author a king worth killing ([Lorek-Jezińska and others](#lorek-2020)).
+**The author as a construct.** Had anyone ever given the author the power that Barthes takes away? Seán Burke argued that Barthes first had to make the author into an all-powerful figure in order to do away with it ([Edyta Lorek-Jezińska and others](#lorek-2020)).
 
 ---
 
@@ -71,4 +67,4 @@ summary: "Roland Barthes was a French critic who read everyday culture and liter
 
 ---
 
-See also: [Semiotics](/positioning/subjects/s/semiotics/) · [Structuralism](/positioning/subjects/s/structuralism/)
+See also: [Structuralism](/positioning/subjects/s/structuralism/)

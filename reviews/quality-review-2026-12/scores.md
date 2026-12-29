@@ -5,7 +5,7 @@ date: 2026-12-27
 
 # All scores, quality review 2026-12
 
-Every person and subject page, worst first: verdict, then the number of aspects 1–7 below 5, then the mean of 1–7. Aspects: 1 front matter, opening and form; 2 breadth; 3 clarity; 4 proportion; 5 neutral voice; 6 say it once and scope; 7 references and links; 8 accuracy signals (not in the verdict); 9 flow, added 2026-12-29. **Only twenty-six pages have a mark for flow**; for all others (–) the verdict and the mean leave it out, so *fine* there says nothing about flow. On six of them only flow was added and the other marks are the earlier ones; *Hutton*, *Category Theory of Probability and Entropy*, *Life and Energy*, *Life and Evolution* and *Ecological Psychology* were scored whole after their rewrite, and *Life as Organisation* and *Enactivism* as they stood (slice F). The persons of letter A were repaired and scored whole on 2026-12-29 (slice A); corrections made after that reading are not in the marks. **Kept current** (Jules, 2026-12-28): a page that is reworked and scored again gets a new row in place of the old. Slice L is Life with *Cognition as a property of life*, 2026-12-28; all other rows are of 2026-12-27. Now 576 pages: 411 fine, 150 targeted, 15 repair. Slice 00 is the calibration; the briefing per slice is `slice-NN.md` beside this file, the calibration in `../quality-review-2026-12.md`. Paths under `docs/positioning/`.
+Every person and subject page, worst first: verdict, then the number of aspects 1–7 below 5, then the mean of 1–7. Aspects: 1 front matter, opening and form; 2 breadth; 3 clarity; 4 proportion; 5 neutral voice; 6 say it once and scope; 7 references and links; 8 accuracy signals (not in the verdict); 9 flow, added 2026-12-29. **Only 43 pages have a mark for flow**; for all others (–) the verdict and the mean leave it out, so *fine* there says nothing about flow. On six of them only flow was added and the other marks are the earlier ones; *Hutton*, *Category Theory of Probability and Entropy*, *Life and Energy*, *Life and Evolution* and *Ecological Psychology* were scored whole after their rewrite, and *Life as Organisation* and *Enactivism* as they stood (slice F). The persons of letter A were repaired and scored whole on 2026-12-29 (slice A), and so was the first half of B, *Baars* to *Berners-Lee* (slice B1); corrections made after those readings are not in the marks. **Kept current** (Jules, 2026-12-28): a page that is reworked and scored again gets a new row in place of the old. Slice L is Life with *Cognition as a property of life*, 2026-12-28; all other rows are of 2026-12-27. Now 576 pages: 418 fine, 144 targeted, 14 repair. Slice 00 is the calibration; the briefing per slice is `slice-NN.md` beside this file, the calibration in `../quality-review-2026-12.md`. Paths under `docs/positioning/`.
 
 | Page | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | Mean | Verdict | Slice | Main fault |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -15,12 +15,11 @@ Every person and subject page, worst first: verdict, then the number of aspects 
 | subjects/c/cognition/neuroscience/index | 2 | 2 | 4 | 5 | 5 | 3 | 3 | 5 | – | 3.43 | repair | 05 | Orphan stub: one bullet, no introduction, nothing links to it, description promises more than it holds. |
 | subjects/l/language/linguistics/functional-and-cognitive-linguistics | 5 | 3 | 3 | 2 | 4 | 5 | 3 | 4 | – | 3.57 | repair | 02 | Ideas listed, not explained; first section is Croft and Cruse quoted; six names link out with no work. |
 | subjects/c/cognition/philosophy/index | 2 | 3 | 4 | 5 | 5 | 3 | 3 | 5 | – | 3.57 | repair | 05 | Orphan stub: two bullets, no introduction, nothing links to it; repeats the cognition landing. |
-| subjects/c/ct/category-theory-of-language | 5 | 5 | 3 | 2 | 4 | 4 | 5 | 4 | 2 | 3.75 | repair | 09 | A report in quotations: 55 quoted passages, 30% of the words, with paper titles and venues in the text. |
 | subjects/l/language/philosophy-of-language/how-words-mean | 4 | 4 | 3 | 2 | 5 | 4 | 5 | 4 | – | 3.86 | repair | 02 | 34% quotation; every idea arrives through "X's Stanford Encyclopedia entry"; headers hide externalism, speech acts. |
+| subjects/c/ct/category-theory-of-language | 5 | 5 | 3 | 2 | 4 | 4 | 5 | 4 | 2 | 3.75 | repair | 09 | A report in quotations: 55 quoted passages, 30% of the words, with paper titles and venues in the text. |
 | subjects/l/language/formal-languages/mathematics-as-language | 5 | 5 | 3 | 2 | 4 | 4 | 5 | 4 | – | 4.00 | repair | 02 | 41% of the body is quotation; each position told in an encyclopedia's words, not the page's. |
 | subjects/l/language/formal-languages/natural-and-formal-languages | 5 | 5 | 3 | 2 | 4 | 4 | 5 | 4 | – | 4.00 | repair | 02 | 37% quotation; tells Frege's microscope in full, then says "It is told under Frege". |
 | subjects/l/language/information/signals-and-codes | 4 | 5 | 3 | 2 | 4 | 5 | 5 | 4 | – | 4.00 | repair | 02 | 33% quotation, "in the words of the entry" throughout; "The page follows that order". |
-| persons/b/beauvoir | 4 | 5 | 4 | 5 | 5 | 5 | 4 | 4 | 2 | 4.25 | repair | 00 | Most blocks are notes of one or two sentences; claim labels under Criticism. Before: The Other tied to the encyclopedia, not *The Second Sex* |
 | subjects/u/uri/the-syntax | 4 | 3 | 2 | 5 | 5 | 5 | 5 | 5 | – | 4.14 | repair | 08 | Note style throughout ("Required; begins with a letter."); no worked example; normalisation and reserved characters missing. |
 | subjects/p/pluralism/index | 2 | 5 | 5 | 5 | 5 | 5 | 4 | 5 | – | 4.43 | repair | 07 | Intro leans on the summary and never says what pluralism is; entries narrate the pieces instead of naming the ideas. |
 | persons/c/cronin | 5 | 5 | 5 | 5 | 5 | 2 | 5 | 4 | – | 4.57 | repair | 10 | Three quarters of the body retells the assembly theory subject, the redrum example word for word. |
@@ -28,12 +27,12 @@ Every person and subject page, worst first: verdict, then the number of aspects 
 | subjects/c/ct/index | 3 | 4 | 3 | 3 | 4 | 4 | 4 | 4 | – | 3.57 | targeted | 09 | Half-converted landing: each header repeats as a bullet; "Where it lives now" lists unexplained terms and institutional detail. |
 | subjects/c/cosmopolitics | 4 | 3 | 3 | 4 | 4 | 3 | 4 | 5 | – | 3.57 | targeted | 12 | One thinker's ideas under "Main ideas", no objection, and Stengers's later books, which belong on her page. |
 | subjects/d/darwinism/the-mechanism | 4 | 4 | 4 | 4 | 3 | 3 | 4 | 5 | – | 3.71 | targeted | 00 | "Darwin's central insight", "As a shorthand it misleads"; no-goal told twice |
-| subjects/e/enactivism | 4 | 5 | 3 | 4 | 4 | 4 | 4 | 4 | 3 | 3.88 | targeted | F | Objection labels are claims ("It is behaviourism again."); *Life and mind* reads as a glossary. |
 | subjects/k/kafka/index | 4 | 5 | 3 | 3 | 3 | 3 | 3 | 3 | – | 3.43 | targeted | 00 | "reshaped how … systems are built"; jargon; unsourced quotation |
 | subjects/e/evolution/evolutionary-computation | 4 | 3 | 3 | 5 | 3 | 4 | 3 | 5 | – | 3.57 | targeted | 01 | Thin: no artificial life or uses; five works named without entries; last section is the page's own argument. |
 | subjects/e/evolution/the-criterion | 3 | 4 | 3 | 5 | 3 | 3 | 4 | 5 | – | 3.57 | targeted | 01 | Title and opening never name the subject plainly; the last section retells four sibling pieces in page voice. |
 | subjects/d/darwinism/integration-with-genetics | 4 | 3 | 4 | 4 | 3 | 5 | 3 | 3 | – | 3.71 | targeted | 04 | Verdicts in page voice; Morgan's chromosome theory missing; biometrician debate thin; works without entries; unsourced DNA figures. |
 | subjects/k/kafka/streaming-and-ecosystem | 3 | 4 | 3 | 5 | 3 | 4 | 4 | 4 | – | 3.71 | targeted | 15 | Bullet-note form; promotional page voice ("the backbone", "central nervous system"); adoption unsourced. |
+| subjects/e/enactivism | 4 | 5 | 3 | 4 | 4 | 4 | 4 | 4 | 3 | 3.88 | targeted | F | Objection labels are claims ("It is behaviourism again."); *Life and mind* reads as a glossary. |
 | persons/g/gould | 5 | 4 | 4 | 4 | 4 | 3 | 4 | 5 | – | 4.00 | targeted | 04 | Punctuated equilibrium debate retold in full from the subject; "Gould made bolder claims"; claim header. |
 | subjects/a/assembly-theory/the-theory | 4 | 5 | 4 | 3 | 4 | 4 | 4 | 4 | – | 4.00 | targeted | 10 | Seventeen quotations and a year-by-year timeline; claim labels such as "An object has a size in time". |
 | subjects/a/aesthetics-in-philosophy/index | 4 | 4 | 3 | 4 | 4 | 4 | 5 | 5 | – | 4.00 | targeted | 11 | Both entry names are coinages, one a thesis ("subordination"), one an image; the introduction is three quotations. |
@@ -59,11 +58,11 @@ Every person and subject page, worst first: verdict, then the number of aspects 
 | subjects/a/aesthetics-in-philosophy/the-counter-current | 4 | 4 | 4 | 3 | 5 | 4 | 5 | 5 | – | 4.14 | targeted | 11 | Fifteen quotations with letter and page numbers; title is an image; Adorno missing. |
 | subjects/x/xpath/index | 3 | 4 | 4 | 5 | 4 | 4 | 5 | 5 | – | 4.14 | targeted | 15 | Landing in the old form: separate Pages and Persons lists; intro and Origin retell both pieces. |
 | subjects/b/basal-cognition | 4 | 5 | 4 | 3 | 4 | 5 | 4 | 4 | – | 4.14 | targeted | 15 | Replication histories and publication apparatus in the text; "the deflationary reading" has no author. |
-| subjects/l/life/life-as-organisation | 5 | 4 | 4 | 4 | 5 | 5 | 4 | 4 | 3 | 4.25 | targeted | F | Starts anew at Vitalism, Self-making and Closure; three blocks are notes (Organismic biology, Vitalism, The chemoton). |
 | persons/m/mcneill | 4 | 5 | 3 | 4 | 5 | 5 | 3 | 5 | – | 4.14 | targeted | 00 | Labels hide ideas ("Against a background"); labels "manuscript", "lab page" |
 | subjects/l/language/linguistics/psycholinguistics | 4 | 3 | 4 | 3 | 5 | 5 | 5 | 4 | – | 4.14 | targeted | 02 | One-sentence introduction; parsing, lexical access and acquisition absent; a quarter of the body is quotation. |
 | persons/h/hockett | 5 | 4 | 3 | 5 | 4 | 3 | 5 | 4 | – | 4.14 | targeted | 09 | Design features and both criticisms told in full here and under What makes a language; label "The main ones." |
 | subjects/s/structuralism | 4 | 5 | 3 | 3 | 5 | 4 | 5 | 4 | – | 4.14 | targeted | 15 | Two closing sections (Tesnière, distributional methods) out of scale and quotation-heavy; telegraphic lines ("Structural anthropology is Lévi-Strauss's"). |
+| subjects/l/life/life-as-organisation | 5 | 4 | 4 | 4 | 5 | 5 | 4 | 4 | 3 | 4.25 | targeted | F | Starts anew at Vitalism, Self-making and Closure; three blocks are notes (Organismic biology, Vitalism, The chemoton). |
 | subjects/m/metaphilosophy/a-way-of-life | 4 | 5 | 3 | 4 | 4 | 5 | 5 | 5 | – | 4.29 | targeted | 00 | Labels are images, example first; Hadot and Foucault without a header |
 | subjects/e/evolution/mineral-evolution | 5 | 4 | 3 | 4 | 5 | 5 | 4 | 4 | – | 4.29 | targeted | 01 | "The objections" says where they are cited, never what they were. |
 | subjects/e/evolution/stellar-evolution | 4 | 4 | 3 | 5 | 5 | 5 | 4 | 5 | – | 4.29 | targeted | 01 | Image header "The garden"; the Hertzsprung–Russell diagram is described but never named; Eddington's objection not stated. |
@@ -71,7 +70,6 @@ Every person and subject page, worst first: verdict, then the number of aspects 
 | subjects/m/metaphilosophy/argument-and-inquiry | 4 | 5 | 3 | 4 | 5 | 5 | 4 | 5 | – | 4.29 | targeted | 03 | Image labels with the story before the idea: "Is it an ox?", "As scholars talk", "Logic or grammar?". |
 | persons/d/descartes | 4 | 5 | 3 | 4 | 5 | 5 | 4 | 5 | – | 4.29 | targeted | 03 | Seven claim labels; "Bodies are known by the mind" hides the wax argument; two critics without works. |
 | persons/s/simpson | 4 | 3 | 4 | 5 | 5 | 5 | 4 | 4 | – | 4.29 | targeted | 04 | Taxonomy and "The Meaning of Evolution" missing; summary says "showed"; rests on an MA thesis. |
-| persons/b/bartlett | 5 | 5 | 4 | 4 | 5 | 3 | 4 | 4 | – | 4.29 | targeted | 05 | "Influence and later research": three paragraphs of other people's later work; anecdotal detail ("on a walk"). |
 | persons/z/zhuangzi | 4 | 4 | 3 | 5 | 5 | 5 | 4 | 4 | – | 4.29 | targeted | 05 | Stories without the idea they carry: "The happiness of fish … the two argue it out." |
 | subjects/t/translation-theory/the-foreign-and-the-home | 5 | 5 | 4 | 3 | 5 | 4 | 4 | 5 | – | 4.29 | targeted | 05 | Twenty-two entries walked person by person; detail nothing leans on (Jerome's accusation, Fayun 1143, reprint 1963). |
 | subjects/p/pluralism/the-dimensions | 5 | 5 | 3 | 4 | 5 | 4 | 4 | 5 | – | 4.29 | targeted | 07 | Note style: many ideas get one compressed sentence ("**Vocabularies.** For Rorty (1989) no vocabulary is closer to reality than another."). |
@@ -111,7 +109,6 @@ Every person and subject page, worst first: verdict, then the number of aspects 
 | persons/s/sebeok | 5 | 5 | 3 | 5 | 4 | 5 | 4 | 4 | – | 4.43 | targeted | 09 | Labels are claims ("Life and semiosis are coextensive:"); the Washoe rebuttal stands in page voice, sourced to Wikipedia. |
 | persons/b/bradley-td | 4 | 5 | 3 | 5 | 5 | 4 | 5 | 4 | – | 4.43 | targeted | 09 | Labels are claims ("Structure found, not proposed."); four current posts in the life; texts idea retold on three person pages. |
 | subjects/e/emergence/relation-with-mechanism | 5 | 5 | 4 | 5 | 5 | 3 | 4 | 5 | – | 4.43 | targeted | 10 | Retells weak and strong emergence, Kim's exclusion and universality, which sibling pieces also tell. |
-| persons/b/bedau | 5 | 5 | 4 | 4 | 5 | 3 | 5 | 5 | – | 4.43 | targeted | 10 | Weak emergence, its critics and the traffic jam told in full here and across five subject pieces. |
 | persons/k/kim | 5 | 5 | 4 | 5 | 5 | 3 | 4 | 5 | – | 4.43 | targeted | 10 | Exclusion argument told in full here, on the subject and on Wilson's page; critics split between pages. |
 | subjects/a/assembly-theory/is-it-new | 4 | 5 | 4 | 3 | 5 | 5 | 5 | 5 | – | 4.43 | targeted | 10 | Dispute told move by move; a paragraph of press quotations; image label "A telescope, not a laboratory". |
 | persons/n/newton | 4 | 5 | 4 | 3 | 5 | 5 | 5 | 4 | – | 4.43 | targeted | 10 | About twenty quoted passages, two in the life paragraph; priority quarrel and Keynes's verdict at length. |
@@ -134,7 +131,6 @@ Every person and subject page, worst first: verdict, then the number of aspects 
 | persons/m/marx | 5 | 5 | 3 | 4 | 5 | 5 | 5 | 5 | – | 4.57 | targeted | 03 | Six claim labels: "Philosophy ends by being made real.", "Capitalism overturns everything", all three criticisms. |
 | persons/n/neurath | 5 | 5 | 3 | 4 | 5 | 5 | 5 | 5 | – | 4.57 | targeted | 03 | Six claim labels ("Statements meet statements.") and a clipped style of colons and semicolons. |
 | persons/b/boyd | 5 | 5 | 4 | 5 | 5 | 3 | 5 | 5 | – | 4.57 | targeted | 04 | Dual inheritance, the biases and group selection told again on Richerson, Henrich and the subject. |
-| persons/b/baars | 5 | 5 | 5 | 4 | 5 | 3 | 5 | 5 | – | 4.57 | targeted | 05 | "In the brain" and "Criticism" retell Dehaene's model and its test, as process-models already does. |
 | persons/c/candrakirti | 5 | 5 | 3 | 5 | 5 | 4 | 5 | 4 | – | 4.57 | targeted | 05 | Five of eleven labels are claims or images ("Not a nihilist", "The chariot"); usual names come second. |
 | persons/t/tooby | 4 | 5 | 3 | 5 | 5 | 5 | 5 | 5 | – | 4.57 | targeted | 05 | Carrier of the joint theory, but states it in one sentence; note style, labels as claims. |
 | persons/d/dilthey | 5 | 5 | 5 | 5 | 4 | 3 | 5 | 5 | – | 4.57 | targeted | 06 | Four ideas told in full here and on the general turn, same quotation, same example; "the site's translation" in text. |
@@ -154,7 +150,6 @@ Every person and subject page, worst first: verdict, then the number of aspects 
 | persons/w/wilson-jm | 5 | 5 | 5 | 4 | 5 | 3 | 5 | 4 | – | 4.57 | targeted | 10 | Retells Kim's exclusion argument, the powers account and the Bedau exchange, all told on the subject. |
 | persons/d/deutsch | 5 | 5 | 3 | 5 | 4 | 5 | 5 | 5 | – | 4.57 | targeted | 10 | Note-style one-liners ("Quantum networks", "Four strands", "Good explanations"); three criticisms are bold claims with one line each. |
 | persons/r/rawls | 5 | 5 | 3 | 5 | 5 | 5 | 4 | 4 | – | 4.57 | targeted | 11 | All four criticism labels are full claims ("Nobody can choose without ties."); Beitz credited with no work. |
-| persons/b/baumgarten | 5 | 5 | 3 | 4 | 5 | 5 | 5 | 5 | – | 4.57 | targeted | 11 | One idea split over three thin entries; three labels are claims ("Taste cannot be a science."). |
 | persons/s/schutz | 5 | 5 | 3 | 4 | 5 | 5 | 5 | 5 | – | 4.57 | targeted | 11 | Note style ("The stranger. What a group takes for granted fails the newcomer"); life-world entry tells publication, not the idea. |
 | persons/s/stengers | 5 | 5 | 5 | 5 | 4 | 3 | 5 | 4 | – | 4.57 | targeted | 12 | "Practices side by side" stands almost word for word on cosmopolitics, which holds nothing more. |
 | persons/b/boas | 5 | 5 | 3 | 5 | 5 | 5 | 5 | 5 | – | 4.71 | targeted | 01 | Bold labels are claims ("Language does not fix thought."); "Cultures in the plural" hides cultural relativism. |
@@ -167,18 +162,16 @@ Every person and subject page, worst first: verdict, then the number of aspects 
 | persons/s/schiller | 5 | 5 | 5 | 5 | 5 | 3 | 5 | 5 | – | 4.71 | targeted | 11 | "Beauty comes before freedom" repeats the counter-current's Schiller passage almost word for word. |
 | subjects/p/phenomenology | 5 | 5 | 3 | 5 | 5 | 5 | 5 | 5 | – | 4.71 | targeted | 11 | The paragraph on others is a compressed list of positions; "constitution" and "transcendental idealism" named, not explained. |
 | persons/z/zeh | 5 | 5 | 3 | 5 | 5 | 5 | 5 | 5 | – | 4.71 | targeted | 13 | Labels are an example, claims or fragments: "The sugar molecule.", "Nothing is isolated.", "How fast." |
-| persons/b/bakhtin | 5 | 5 | 5 | 5 | 5 | 3 | 5 | 5 | – | 4.71 | targeted | 14 | Tells in full what Dialogism tells: speech genres, Wellek, Gasparov and Bocharov, authorship; several sentences word for word. |
 | persons/v/voloshinov | 5 | 5 | 3 | 5 | 5 | 5 | 5 | 5 | – | 4.71 | targeted | 14 | Authorship: "He neither agreed nor objected" reads as Voloshinov, means Bakhtin; claim labels; very terse entries. |
 | subjects/a/avro/schema-resolution | 5 | 5 | 5 | 5 | 3 | 5 | 5 | 4 | – | 4.71 | targeted | 14 | Page-voice verdicts and self-narration: "is what makes Avro distinctive", "this page gives the shape", "The contrast ... is sharp". |
 | persons/n/nagarjuna | 5 | 5 | 5 | 5 | 5 | 3 | 5 | 5 | – | 4.71 | targeted | 14 | Criticism, nihilism charge and verse 24.18 told here and under Madhyamaka, some sentences word for word. |
 | persons/v/varela | 5 | 5 | 5 | 5 | 5 | 3 | 5 | 5 | – | 4.71 | targeted | 14 | Autopoiesis, closure, enaction, sense-making and three objections told in full though two subjects tell them. |
-| persons/b/berger | 5 | 5 | 3 | 5 | 5 | 5 | 5 | 5 | – | 4.71 | targeted | 15 | One-sentence entries and claim labels ("Sociology without preaching.", a quotation as label); the idea is not stated. |
 | persons/b/burke-k | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 3 | 4.75 | targeted | 06 | Reads as a glossary: one-sentence definitions side by side. |
-| persons/b/berlin | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | – | 4.00 | fine | 07 | A slip on every aspect; the hedgehog and the fox missing; Crowder and Gray retold from the subject. |
 | subjects/e/evolution/economic-change | 4 | 4 | 4 | 4 | 4 | 5 | 4 | 3 | – | 4.14 | fine | 01 | One slip in six aspects; Hayek quotation "it creates reason" tied to no work; Penrose (1952) has no entry. |
 | subjects/h/hermeneutics/the-general-turn | 4 | 5 | 4 | 4 | 4 | 4 | 4 | 5 | – | 4.14 | fine | 06 | "This page tells of"; title and heading differ; a priority quarrel ("Was Schleiermacher the first?"); header "Schleiermacher". |
 | subjects/e/entropy/index | 4 | 4 | 4 | 4 | 5 | 4 | 4 | 4 | – | 4.14 | fine | 09 | Introduction and "The word" tell Clausius and Shannon twice; von Neumann anecdote; Rényi and relative entropy missing. |
 | subjects/m/metaphysics/beyond-the-western-frame | 4 | 4 | 4 | 4 | 4 | 5 | 4 | 4 | – | 4.14 | fine | 12 | "May one compare?" is about restating Nāgārjuna in logic, and ends "Garfield (2008) has replied." |
+| persons/b/bergson | 4 | 5 | 4 | 4 | 5 | 4 | 4 | 4 | 4 | 4.25 | fine | B1 | Many quotations, some heavy blocks, tool-making told twice. |
 | persons/g/ghiselin | 4 | 4 | 4 | 5 | 5 | 4 | 4 | 5 | – | 4.29 | fine | 00 | Mayr not named as predecessor; species as individuals told in full on Hull too |
 | subjects/e/evolution/civilisation-as-morphology | 4 | 4 | 4 | 5 | 4 | 4 | 5 | 5 | – | 4.29 | fine | 01 | Opening leans on the landing; Quigley's title and *Entwicklung* are each told twice. |
 | subjects/e/evolution/science-and-knowledge | 4 | 5 | 4 | 5 | 4 | 4 | 4 | 5 | – | 4.29 | fine | 01 | The two programmes are told in the opening and again as the last section; "carried the fullest apparatus" grades. |
@@ -233,7 +226,9 @@ Every person and subject page, worst first: verdict, then the number of aspects 
 | subjects/r/rasa | 4 | 5 | 4 | 4 | 5 | 5 | 4 | 4 | – | 4.43 | fine | 15 | Image header "A play as a dish"; two disputes over scholarly detail; "Vedanta" links to Śaṅkara. |
 | subjects/l/life/life-and-alive | 4 | 5 | 4 | 5 | 4 | 4 | 5 | 5 | – | 4.43 | fine | L | Title names one idea of five; that idea is told twice (assembly theory). |
 | subjects/l/life/how-to-live | 5 | 5 | 4 | 4 | 4 | 5 | 4 | 4 | – | 4.43 | fine | L | Unnamed objector; Frankl through a secondary source only. |
+| persons/b/berlin | 4 | 4 | 5 | 4 | 5 | 5 | 4 | 5 | 5 | 4.50 | fine | B1 | The hedgehog and the fox missing. |
 | persons/a/anderson-b | 4 | 4 | 4 | 5 | 4 | 5 | 5 | 4 | 5 | 4.50 | fine | A | Official and long-distance nationalism absent. |
+| persons/b/bartlett | 5 | 5 | 4 | 4 | 5 | 4 | 5 | 5 | 4 | 4.50 | fine | B1 | The section on later research is about other people's work. |
 | subjects/l/life/life-and-evolution | 4 | 4 | 4 | 5 | 5 | 5 | 5 | 3 | 4 | 4.50 | fine | F | *Self-sustaining* explained wrongly, the tree block weakly joined (corrected after the reading). |
 | persons/m/mayr | 5 | 5 | 5 | 4 | 4 | 5 | 4 | 5 | 4 | 4.50 | fine | 00 | "fits badly", "The pair became standard."; two works both "1959" |
 | persons/a/aquinas | 4 | 5 | 4 | 5 | 4 | 5 | 5 | 4 | 4 | 4.50 | fine | A | "The eternity of the world" has no second step. |
@@ -276,7 +271,6 @@ Every person and subject page, worst first: verdict, then the number of aspects 
 | persons/m/mendel | 4 | 5 | 5 | 4 | 5 | 4 | 5 | 4 | – | 4.57 | fine | 04 | Summary gives no nationality; naming details of the laws; Weldon and Bateson exchange told twice. |
 | persons/s/sumner | 5 | 5 | 5 | 4 | 4 | 4 | 5 | 4 | – | 4.57 | fine | 04 | "Sumner did not coin the word, as is often said"; Ward's objection repeats the subject. |
 | persons/w/williams | 5 | 5 | 4 | 4 | 5 | 4 | 5 | 5 | – | 4.57 | fine | 04 | Group selection paragraph is knotted; the sex-ratio test told twice here and on D. S. Wilson. |
-| persons/b/bergson | 5 | 5 | 4 | 4 | 4 | 5 | 5 | 5 | – | 4.57 | fine | 05 | Many short quotations; claim labels in Criticism ("The élan vital explains nothing."). |
 | persons/p/piaget | 5 | 5 | 5 | 4 | 5 | 4 | 4 | 5 | – | 4.57 | fine | 05 | No link to developmental psychology, which tells his stages; the infant-looking dispute told twice. |
 | persons/r/reid | 5 | 4 | 4 | 4 | 5 | 5 | 5 | 4 | – | 4.57 | fine | 05 | Image labels ("The brave officer", "Day and night"); "is debated" with no side named. |
 | subjects/t/translation-theory/the-original-and-the-untranslatable | 5 | 5 | 4 | 4 | 5 | 4 | 5 | 5 | – | 4.57 | fine | 05 | Claim labels ("De Man: there never was a whole"); Jakobson on poetry told again from the equivalence piece. |
@@ -289,7 +283,6 @@ Every person and subject page, worst first: verdict, then the number of aspects 
 | persons/r/renouvier | 5 | 5 | 5 | 4 | 4 | 4 | 5 | 5 | – | 4.57 | fine | 06 | "His influence on James" repeats James's page, with trivia; "It does not mean that things are made of relations" unascribed. |
 | subjects/h/hermeneutics/index | 5 | 4 | 5 | 5 | 5 | 4 | 4 | 5 | – | 4.57 | fine | 06 | No References; nothing after Rorty and Vattimo; the circle is told here and on both pieces. |
 | persons/g/gadamer | 4 | 5 | 5 | 4 | 5 | 4 | 5 | 5 | – | 4.57 | fine | 06 | Party question in the life, ending "is disputed"; six ideas and three disputes repeat the ontological turn. |
-| persons/b/barabasi | 4 | 4 | 4 | 5 | 5 | 5 | 5 | 5 | – | 4.57 | fine | 07 | Summary gives no nationality; controllability and bursts missing; criticism labels are claims ("Scale-free networks may be rare."). |
 | subjects/p/pluralism/the-disputes | 5 | 5 | 4 | 4 | 5 | 5 | 4 | 4 | – | 4.57 | fine | 07 | Two quotations and Putnam's objection tied to no work; Strauss "saw no difference" with no argument. |
 | subjects/t/thermodynamics/the-working-subject | 5 | 5 | 4 | 4 | 5 | 4 | 5 | 5 | – | 4.57 | fine | 08 | Naming and priority details (Rant, Gouy, Stodola; Helmholtz's name); Prigogine's critics spread over three pages. |
 | persons/g/gibbs | 5 | 5 | 4 | 4 | 5 | 4 | 5 | 5 | – | 4.57 | fine | 08 | Phase rule and chemical potential told in full here and on the working subject, with no pointer. |
@@ -310,11 +303,9 @@ Every person and subject page, worst first: verdict, then the number of aspects 
 | persons/s/scheler | 4 | 5 | 4 | 5 | 4 | 5 | 5 | 5 | – | 4.57 | fine | 11 | War and politics chronology in the life paragraph; "is one of its founders" and a claim label in page voice. |
 | persons/c/cohen | 5 | 4 | 4 | 5 | 5 | 4 | 5 | 4 | – | 4.57 | fine | 12 | "Cassirer's step beyond Cohen" repeats Cassirer's page; "Neo-Kantianism" defines the movement, not his idea. |
 | subjects/r/relational-quantum-mechanics | 5 | 5 | 5 | 4 | 4 | 5 | 4 | 5 | – | 4.57 | fine | 12 | Five objection threads, one with a reply chain to 2025; "The price is…" is the page's own verdict. |
-| persons/b/bell | 5 | 5 | 4 | 4 | 5 | 4 | 5 | 5 | – | 4.57 | fine | 12 | The sock example runs to some 190 words with figures; EPR is told on three person pages. |
 | subjects/p/philosophy-of-history/index | 4 | 5 | 4 | 5 | 5 | 4 | 5 | 4 | – | 4.57 | fine | 12 | Historicism, Croce and Nietzsche trail after the entries; Danto's example is told here and on the critical tradition. |
 | subjects/p/philosophy-of-history/the-critical-tradition | 4 | 5 | 5 | 4 | 5 | 5 | 4 | 4 | – | 4.57 | fine | 12 | The White–Ginzburg–Chartier exchange runs long; four dated names have no entry; Walsh rests on a blog post. |
 | subjects/p/philosophy-of-history/the-speculative-tradition | 4 | 5 | 5 | 4 | 5 | 5 | 4 | 5 | – | 4.57 | fine | 12 | "is disputed" twice with no side named; names link out to SEP beside the entry link. |
-| persons/b/benjamin | 5 | 5 | 4 | 5 | 5 | 4 | 4 | 4 | – | 4.57 | fine | 12 | Three translation ideas repeat the translation piece; the pointer sentence stands twice; quotations in "our own rendering". |
 | persons/d/deleuze | 5 | 4 | 5 | 4 | 5 | 5 | 4 | 5 | – | 4.57 | fine | 12 | Body without organs and plane of immanence are missing; a reception note sits in the life paragraph. |
 | persons/l/latour | 5 | 4 | 4 | 5 | 4 | 5 | 5 | 5 | – | 4.57 | fine | 12 | "Gaining allies." hides the Pasteur study; "Latour saw" takes his side; translation and Reassembling the Social missing. |
 | subjects/m/mutualism/social-and-economic-thought | 5 | 5 | 4 | 4 | 5 | 4 | 5 | 4 | – | 4.57 | fine | 13 | Proudhon's ideas and critics told here and in full on his page; small detail (Time Store, Spooner, 1845 vote). |
@@ -330,7 +321,6 @@ Every person and subject page, worst first: verdict, then the number of aspects 
 | subjects/a/avro/schemas-and-encoding | 5 | 4 | 5 | 4 | 5 | 5 | 4 | 4 | – | 4.57 | fine | 14 | Union index given as long, current specification says int; names, defaults and canonical form absent; zig-zag link label. |
 | persons/d/di-paolo | 5 | 5 | 4 | 5 | 5 | 4 | 4 | 5 | – | 4.57 | fine | 14 | See also repeats Enactivism and Varela, both linked in the body; several ideas retold from the subject. |
 | persons/g/garfield | 5 | 4 | 4 | 5 | 5 | 4 | 5 | 4 | – | 4.57 | fine | 14 | Tillemans and Huntington disputes told here and under Madhyamaka in the same words; commentary quoted from a book review. |
-| persons/b/barthes | 5 | 4 | 4 | 5 | 5 | 4 | 5 | 5 | – | 4.57 | fine | 14 | Readerly and writerly texts not named; entries terse; myth example repeated from Semiotics without a pointer. |
 | persons/e/eco | 5 | 4 | 4 | 5 | 5 | 4 | 5 | 5 | – | 4.57 | fine | 14 | Criticism labels are claims; "Ur-Fascism" and the perfect language absent; the lie definition repeated from Semiotics. |
 | persons/g/gibson-j | 5 | 5 | 4 | 5 | 5 | 4 | 4 | 5 | – | 4.57 | fine | 14 | See also Enactivism, which the page never mentions; optic-array sentence and both criticisms repeat the subject. |
 | persons/n/narkhede | 5 | 5 | 4 | 4 | 5 | 4 | 5 | 5 | – | 4.57 | fine | 15 | Event sourcing and exactly-once told with no pointer to the piece; "Some call this impossible" unnamed. |
@@ -340,8 +330,16 @@ Every person and subject page, worst first: verdict, then the number of aspects 
 | persons/j/jung | 5 | 5 | 4 | 4 | 5 | 5 | 4 | 5 | – | 4.57 | fine | 15 | Solar-phallus dispute told in edition detail with unclear "he"; shadow and individuation cited to a society's website. |
 | subjects/l/life/how-life-began | 5 | 4 | 4 | 5 | 4 | 5 | 5 | 5 | – | 4.57 | fine | L | Oparin, Haldane and Miller appear only as surnames in a pointer. |
 | subjects/c/cognition/philosophy/biology | 4 | 5 | 4 | 4 | 5 | 5 | 5 | 4 | – | 4.57 | fine | L | Three names for one page; a detail on Sober left unexplained. |
+| persons/b/barthes | 5 | 4 | 4 | 5 | 5 | 5 | 4 | 4 | 5 | 4.62 | fine | B1 | One objection only, at second hand. |
+| persons/b/bedau | 5 | 5 | 4 | 4 | 5 | 5 | 5 | 5 | 4 | 4.62 | fine | B1 | Long for its weight; the block on Wilson is dense. |
+| persons/b/bakhtin | 5 | 5 | 4 | 5 | 5 | 4 | 5 | 4 | 4 | 4.62 | fine | B1 | The ideas on language are told at like length on Dialogism. |
+| persons/b/barabasi | 5 | 5 | 4 | 5 | 4 | 5 | 5 | 4 | 4 | 4.62 | fine | B1 | First block heavy. Corrected since: a doubled example, a finding stated as fact. |
+| persons/b/bell | 5 | 5 | 4 | 5 | 5 | 5 | 4 | 5 | 4 | 4.62 | fine | B1 | Corrected since: how a pair of socks, and of particles, is tested. |
+| persons/b/benjamin | 5 | 4 | 4 | 5 | 5 | 5 | 5 | 4 | 4 | 4.62 | fine | B1 | Experience and the storyteller missing. Corrected since: the violence blocks. |
 | persons/a/albert | 5 | 5 | 4 | 4 | 5 | 5 | 5 | 4 | 4 | 4.62 | fine | A | Quantum blocks hard for a newcomer; corrected since. |
 | persons/a/anderson | 5 | 4 | 4 | 5 | 5 | 5 | 5 | 4 | 4 | 4.62 | fine | A | Gloss of valence bonds and Landau added since. |
+| persons/b/bateson-w | 5 | 5 | 4 | 4 | 5 | 5 | 5 | 5 | 4 | 4.62 | fine | B1 | First block heavy. Corrected since: counts of cases. |
+| persons/b/bateson | 5 | 5 | 5 | 5 | 4 | 5 | 4 | 4 | 4 | 4.62 | fine | B1 | Corrected since: Bateson named with his views, date of learning to learn. |
 | subjects/l/life/life-and-energy | 5 | 4 | 4 | 5 | 5 | 5 | 5 | 4 | 4 | 4.63 | fine | F | A few loose sentences and labels that were phrases (corrected after the reading); no pointer to energy in cells. |
 | persons/k/kant | 4 | 5 | 5 | 4 | 5 | 5 | 5 | 5 | – | 4.71 | fine | 00 | Summary: "found the answer", "derived duty"; three "disputed" with no side |
 | persons/l/lakatos | 5 | 5 | 5 | 4 | 4 | 5 | 5 | 5 | – | 4.71 | fine | 00 | "he left no answer"; the closing anecdote |
@@ -390,7 +388,6 @@ Every person and subject page, worst first: verdict, then the number of aspects 
 | persons/f/freud | 5 | 5 | 5 | 4 | 5 | 4 | 5 | 5 | – | 4.71 | fine | 06 | Five critics, Masson's charge without a reply; Popper–Grünbaum and Masson are told on psychoanalysis too. |
 | persons/r/ricoeur | 5 | 5 | 5 | 5 | 5 | 4 | 4 | 5 | – | 4.71 | fine | 06 | Four own works without publisher or edition, one of them quoted; suspicion and Bernstein told on the subject too. |
 | subjects/c/complex-adaptive-systems/methods-and-uses | 5 | 5 | 5 | 5 | 4 | 4 | 5 | 5 | – | 4.71 | fine | 07 | Increasing returns and Kauffman's gene networks told again from ideas-and-roots; "the field's best-known method". |
-| persons/b/bak | 5 | 5 | 4 | 5 | 5 | 4 | 5 | 5 | – | 4.71 | fine | 07 | Watkins's verdict told in full here and again on disputes-and-neighbours; criticism labels are claims ("Not everything is critical."). |
 | persons/b/bertalanffy | 5 | 5 | 4 | 5 | 5 | 4 | 5 | 5 | – | 4.71 | fine | 07 | "Two ways to a general theory" told on Ashby's page too; claim label "Feedback systems are not a separate kind." |
 | persons/g/gell-mann | 5 | 5 | 4 | 5 | 5 | 5 | 4 | 5 | – | 4.71 | fine | 07 | Criticism labels are claims ("Too many histories."); the 1997 conversation is an inline link, not an entry. |
 | persons/h/holling | 5 | 5 | 4 | 5 | 5 | 5 | 4 | 5 | – | 4.71 | fine | 07 | Criticism labels are claims; the 1996 work behind "engineering and ecological resilience" has no entry. |
@@ -400,14 +397,12 @@ Every person and subject page, worst first: verdict, then the number of aspects 
 | persons/v/von-neumann | 5 | 4 | 5 | 5 | 4 | 5 | 5 | 5 | – | 4.71 | fine | 07 | Expected utility missing, set theory only in the life; "This became the definitive form" unascribed. |
 | persons/g/goodman | 5 | 5 | 5 | 4 | 4 | 5 | 5 | 5 | – | 4.71 | fine | 07 | "This is much disputed." with no side named; claims in page voice ("Truth belongs only to statements."). |
 | subjects/t/thermodynamics/black-holes | 5 | 4 | 4 | 5 | 5 | 5 | 5 | 4 | – | 4.71 | fine | 08 | The holographic principle is absent; "Calculations since 2019" hides the usual name (islands). |
-| persons/b/bennett | 5 | 5 | 4 | 5 | 5 | 5 | 4 | 5 | – | 4.71 | fine | 08 | See also repeats two pages the body links; one bold claim label in Criticism. |
 | persons/b/boltzmann | 5 | 4 | 5 | 5 | 5 | 4 | 5 | 5 | – | 4.71 | fine | 08 | The ergodic hypothesis is missing; Uffink's reply to Loschmidt is told here, on Loschmidt and on the subject. |
 | persons/c/carroll | 5 | 4 | 4 | 5 | 5 | 5 | 5 | 5 | – | 4.71 | fine | 08 | His cosmology research (dark energy, modified gravity) is absent; loose last sentence "He calls such pictures speculative." |
 | persons/l/landauer | 5 | 5 | 4 | 5 | 5 | 4 | 5 | 5 | – | 4.71 | fine | 08 | Maxwell's demon stands as his own item though the argument is Bennett's; one bold claim label. |
 | persons/r/rovelli | 5 | 5 | 4 | 4 | 5 | 5 | 5 | 4 | – | 4.71 | fine | 08 | Three quoted fragments in a row under Traces; claim labels ("No time at the bottom."); Marseille post to check. |
 | persons/r/russell | 5 | 5 | 4 | 5 | 5 | 5 | 4 | 4 | – | 4.71 | fine | 08 | A bare external link to a letter in the body; "Against Bergson" gives no argument; one date to check. |
 | persons/s/sellars | 5 | 5 | 4 | 5 | 5 | 4 | 5 | 5 | – | 4.71 | fine | 08 | Reception on his page ("Sellars and Quine", "Left-wing and right-wing Sellarsians"); the myth of Jones sits under a claim. |
-| persons/b/berners-lee | 5 | 5 | 4 | 5 | 5 | 4 | 5 | 5 | – | 4.71 | fine | 08 | Two bold claims as labels ("Links may break."); "Cool URIs" retold from the subject with no pointer. |
 | persons/m/masinter | 5 | 5 | 5 | 4 | 5 | 4 | 5 | 5 | – | 4.71 | fine | 08 | Reads as a list of RFCs; URL, URN and URI are defined again though the subject tells them. |
 | persons/h/hilbert | 5 | 5 | 4 | 5 | 5 | 5 | 4 | 5 | – | 4.71 | fine | 09 | Criticism bolds are claims; Hilbert space and the basis theorem are tied to no work of his. |
 | persons/q/quine | 5 | 5 | 4 | 5 | 5 | 5 | 4 | 4 | – | 4.71 | fine | 09 | Several bolds are claims ("No single best theory."); the "physics" label links to philosophy of science. |
@@ -456,10 +451,12 @@ Every person and subject page, worst first: verdict, then the number of aspects 
 | subjects/s/symbolic-forms | 4 | 5 | 5 | 5 | 4 | 5 | 5 | 5 | – | 4.71 | fine | 15 | Opens on an example before naming the subject; "Unlike Cassirer, Goodman has no constituting mind" in page voice. |
 | subjects/l/life/the-course-of-a-life | 5 | 5 | 4 | 4 | 5 | 5 | 5 | 5 | – | 4.71 | fine | L | Ages of life never stated as an idea; side detail (vital heat, Soddy). |
 | subjects/l/life/the-end-of-life | 5 | 5 | 4 | 4 | 5 | 5 | 5 | 4 | – | 4.71 | fine | L | Four concerns on one page; cryptobiosis not defined. |
+| persons/b/beauvoir | 5 | 5 | 5 | 5 | 4 | 5 | 4 | 4 | 5 | 4.75 | fine | B1 | Corrected since: the comparison with Sartre, a work for Irigaray. |
+| persons/b/baars | 5 | 5 | 4 | 5 | 5 | 5 | 4 | 5 | 5 | 4.75 | fine | B1 | Corrected since: the workspace sentence, a reference for the Cartesian theatre. |
 | persons/a/arthur | 5 | 4 | 4 | 5 | 5 | 5 | 5 | 5 | 5 | 4.75 | fine | A | Predecessors on increasing returns unnamed. |
 | persons/a/austin-jl | 5 | 4 | 5 | 5 | 5 | 5 | 4 | 5 | 5 | 4.75 | fine | A | "Truth" (1950) missing; Reinach entry added since. |
-| subjects/c/ct/probability-and-entropy | 5 | 5 | 5 | 4 | 5 | 5 | 5 | 4 | 4 | 4.75 | fine | F | About 1,500 words; magnitude and diversity is a second concern the title does not name. |
 | persons/c/castoriadis | 5 | 4 | 5 | 5 | 5 | 5 | 4 | 4 | 5 | 4.75 | fine | 11 | Magma is missing; several ideas rest on one 1990 interview or on secondary articles. |
+| subjects/c/ct/probability-and-entropy | 5 | 5 | 5 | 4 | 5 | 5 | 5 | 4 | 4 | 4.75 | fine | F | About 1,500 words; magnitude and diversity is a second concern the title does not name. |
 | persons/w/woese | 5 | 5 | 5 | 4 | 5 | 5 | 5 | 5 | – | 4.86 | fine | 00 | Two honours in the life paragraph; "A biology beyond reductionism" named, not told |
 | persons/h/heidegger | 5 | 5 | 5 | 4 | 5 | 5 | 5 | 5 | – | 4.86 | fine | 00 | "Is disputed" twice with no side |
 | persons/d/darwin | 5 | 5 | 5 | 5 | 5 | 5 | 4 | 5 | – | 4.86 | fine | 00 | Three quotations with no link to their work |
@@ -483,7 +480,6 @@ Every person and subject page, worst first: verdict, then the number of aspects 
 | persons/l/locke | 5 | 5 | 5 | 4 | 5 | 5 | 5 | 5 | – | 4.86 | fine | 03 | Two bare "is disputed" (representative theory, rights or natural law first). |
 | persons/n/nagel | 5 | 5 | 4 | 5 | 5 | 5 | 5 | 4 | – | 4.86 | fine | 03 | "An illusion is an experience too." is a claim label; the 2026 prize and interview need a check. |
 | persons/n/nishida | 5 | 5 | 5 | 5 | 5 | 5 | 4 | 5 | – | 4.86 | fine | 03 | The essay "I and Thou" is named without an entry in References. |
-| persons/b/bateson-w | 5 | 5 | 5 | 4 | 5 | 5 | 5 | 4 | – | 4.86 | fine | 04 | Counts and dates beyond need: "886 cases", "583 male earwigs", "December 1921". |
 | persons/f/fisher | 5 | 5 | 4 | 5 | 5 | 5 | 5 | 5 | – | 4.86 | fine | 04 | The geometric model is told but not named ("Evolution by small steps"); "Large populations" hides the dispute with Wright. |
 | persons/h/haldane | 5 | 5 | 5 | 4 | 5 | 5 | 5 | 4 | – | 4.86 | fine | 04 | Many small entries; the two-brothers remark called "a legend", sourced to a modelling paper (to check). |
 | persons/h/hamilton | 5 | 5 | 4 | 5 | 5 | 5 | 5 | 5 | – | 4.86 | fine | 04 | "Beyond kin" hides its idea; "Other explanations of sex have been proposed as well." |
@@ -543,7 +539,6 @@ Every person and subject page, worst first: verdict, then the number of aspects 
 | persons/h/harman | 5 | 5 | 4 | 5 | 5 | 5 | 5 | 5 | – | 4.86 | fine | 13 | Claim labels ("Moral facts explain nothing."); last criticism has no argument. |
 | persons/f/fleck | 5 | 5 | 4 | 5 | 5 | 5 | 5 | 5 | – | 4.86 | fine | 13 | "Learning to see." is two clipped sentences under a label that is not the idea's name. |
 | persons/p/pavlov | 5 | 5 | 4 | 5 | 5 | 5 | 5 | 5 | – | 4.86 | fine | 13 | Claim labels ("Digestion under the nerves.", "Not a behaviourist."); otherwise clean. |
-| persons/b/bateson | 5 | 5 | 5 | 5 | 4 | 5 | 5 | 5 | – | 4.86 | fine | 13 | "Mind immanent in circuits" states his view flat, with no "he held" in the paragraph. |
 | persons/z/zurek | 5 | 5 | 4 | 5 | 5 | 5 | 5 | 5 | – | 4.86 | fine | 13 | "The word." and "Records can be overwritten." are not names of ideas. |
 | persons/c/cutting | 4 | 5 | 5 | 5 | 5 | 5 | 5 | 3 | – | 4.86 | fine | 14 | Birth year 1961 in title and index, not sourced on the page; life paragraph is one list sentence. |
 | persons/k/kleppmann | 4 | 5 | 5 | 5 | 5 | 5 | 5 | 4 | – | 4.86 | fine | 14 | Summary gives no nationality; otherwise clean. |
@@ -559,10 +554,15 @@ Every person and subject page, worst first: verdict, then the number of aspects 
 | subjects/l/life/index | 4 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | – | 4.86 | fine | L | Cognition pointer is a loose sentence, not an entry. |
 | subjects/l/life/definitions | 5 | 5 | 5 | 5 | 5 | 5 | 4 | 4 | – | 4.86 | fine | L | Joyce's quotations stand beside the 1994 link, not beside their source. |
 | subjects/l/life/the-life-lived | 5 | 5 | 5 | 5 | 5 | 5 | 4 | 4 | – | 4.86 | fine | L | Canguilhem linked to Wikipedia in the body, own work absent. |
+| persons/b/baumgarten | 5 | 5 | 5 | 5 | 4 | 5 | 5 | 5 | 5 | 4.88 | fine | B1 | Corrected since: two wordings in page voice. |
+| persons/b/berger | 5 | 5 | 4 | 5 | 5 | 5 | 5 | 5 | 5 | 4.88 | fine | B1 | Corrected since: the opening of the homeless mind. |
+| persons/b/bennett | 5 | 5 | 5 | 5 | 5 | 5 | 4 | 4 | 5 | 4.88 | fine | B1 | Corrected since: a reference for Oliver Penrose. |
+| persons/b/berners-lee | 5 | 5 | 5 | 5 | 4 | 5 | 5 | 5 | 5 | 4.88 | fine | B1 | Corrected since: his judgement on the Web stated as the page's. |
 | persons/a/ashby | 5 | 4 | 5 | 5 | 5 | 5 | 5 | 4 | 5 | 4.88 | fine | A | Self-organisation absent. |
 | persons/a/augustine | 5 | 4 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 4.88 | fine | A | Memory (Confessions X) missing. |
 | persons/a/arendt | 5 | 5 | 5 | 4 | 5 | 5 | 5 | 5 | 5 | 4.88 | fine | A | Reply to the critics on Eichmann added since. |
 | subjects/e/ecological-psychology | 5 | 5 | 4 | 5 | 5 | 5 | 5 | 4 | 5 | 4.88 | fine | F | Three sentences unclear (corrected after the reading); Warren 2012 not open to check. |
+| persons/b/bak | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 4 | 4 | 4.88 | fine | B1 | Last criticism block strings verdicts together; the critical brain block is loose. |
 | persons/g/goethe | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 4 | 4.88 | fine | 01 | Clean. |
 | persons/a/abhinavagupta | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 3 | 5 | 5.00 | fine | A | Life dates have no source; art section corrected against Lawrence and Sanderson. |
 | persons/s/saussure | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | – | 5.00 | fine | 00 | None |

@@ -1,8 +1,8 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-29
 title: "Peter L. Berger (1929–2017)"
-description: "Peter L. Berger, sociologist: the social construction of reality, the sacred canopy, the turn from secularisation to pluralism."
+description: "Peter L. Berger, sociologist: the social construction of reality, the homeless mind, the sacred canopy, and the turn from secularisation to pluralism."
 summary: "Peter L. Berger was an Austrian-born American sociologist who described how people make the society that then stands over against them, and what place religion has in it."
 ---
 
@@ -18,39 +18,31 @@ summary: "Peter L. Berger was an Austrian-born American sociologist who describe
 
 ## Society
 
-**[The social construction of reality](/positioning/subjects/s/social-construction-of-reality/).** What people do, he argued with [Thomas Luckmann](/positioning/persons/l/luckmann/), becomes a world that stands over against them, and their children take it in again: *externalisation*, *objectivation* and *internalisation* ([1966](#berger-1966)).
+**[The social construction of reality](/positioning/subjects/s/social-construction-of-reality/).** How can people be ruled by a society that they themselves have made? What people do, Berger argued with [Thomas Luckmann](/positioning/persons/l/luckmann/), hardens into habits and institutions (*externalisation*). These then stand over against them as a fact that nobody can wish away (*objectivation*), and children take them in again as *the* world (*internalisation*). The sociology of knowledge should therefore ask what everybody knows in daily life, and not only, as with [Max Scheler](/positioning/persons/s/scheler/), what thinkers think ([1966](#berger-1966)).
 
-**Knowledge of everyday life.** The sociology of knowledge, they argued, should ask what everybody knows, and not only, as with [Scheler](/positioning/persons/s/scheler/), what thinkers think ([1966](#berger-1966)).
+**The first wisdom of sociology** is for Berger that "things are not what they seem". Society is like a puppet theatre in which we hang on strings. But unlike puppets we can look up and see how we are moved, and this is a first step towards freedom. To show the strings is the sociologist's work. Which way people should then go is not for the sociologist, as such, to say ([*Invitation to Sociology*](#berger-1963), 1963).
 
-**"Things are not what they seem."** This he called the first wisdom of sociology: society, he wrote, is like a puppet theatre, but unlike puppets we can come to see the strings ([*Invitation to Sociology*](#berger-1963), 1963).
-
-**Sociology without preaching.** The sociologist, he held, describes and does not preach ([1963](#berger-1963)).
-
-**The homeless mind** is the name he gave, [with Brigitte Berger and Hansfried Kellner](#berger-1973) (1973), to the state of modern people, at home in no one world.
+**The homeless mind** is what modern life makes of the world people once took for granted, he argued with Brigitte Berger and Hansfried Kellner. Where one world used to take in everything, people now go back and forth all day between work, family and public life, each with its own rules. They are at home in none of these worlds wholly ([1973](#berger-1973)).
 
 ---
 
 ## Religion
 
-**The sacred canopy** is his image for religion: it sets the human order, he argued, within a sacred one and so shields it against terror and chaos ([*The Sacred Canopy*](#berger-1967), 1967).
+**The sacred canopy.** An order that people have made can also break down, and death and suffering threaten it. Religion, Berger argued, places the human order within a sacred one and so spreads a roof over it, a *canopy*, against chaos. The roof holds as long as the people around us share the faith and confirm it in what they say and do. He calls them its *plausibility structure* ([*The Sacred Canopy*](#berger-1967), 1967).
 
-**Plausibility structure** is the people around us who share a view of the world, and by sharing it make it seem real ([1967](#berger-1967)).
+**Methodological atheism.** To explain religion in this way is not to say that it is false. The sociologist treats it as something human beings have made, since nothing else can be studied by the means of sociology, and leaves open whether it is more than that ([1967](#berger-1967)).
 
-**Methodological atheism** means that the sociologist leaves open whether a religion is true and explains it as a human product ([1967](#berger-1967)).
+**Signals of transcendence.** Berger was himself a believer, and in a later book he asked the other question. A mother who comforts a frightened child at night says that everything is in order. If this world is all there is, he argued, she is not telling the truth. In such trust in an order, in play and in hope he saw signs, within everyday life, of something beyond it ([*A Rumor of Angels*](#berger-1969), 1969).
 
-**Secularisation, and why he gave it up.** He long shared the view that the more modern a society, the less religious. Later he argued that the facts did not bear this out: most of the world, he held, is as religious as ever, western Europe and an international educated class apart ([1999](#berger-1999); [2015](#berger-2015)). The old theory was still "not completely mistaken" ([2015](#berger-2015)).
+**The secularisation thesis** says that the more modern a society is, the less religious it will be. Berger long shared it, and later gave it up ([1999](#berger-1999)). Most of the world, he held, is as religious as ever, apart from western Europe and an international educated class. The thesis was still "not completely mistaken" ([2015](#berger-2015)).
 
-**Pluralism.** Modern life leads not to unbelief but to many beliefs side by side, he argued. Faith, he said, moves from fate to choice. Pluralism, he argued, changes not so much *what* people believe as *how*: without certainty ([2006](#berger-2006)).
-
-**Two pluralisms.** He distinguished two: many religions side by side, and religious ways of speaking beside a powerful secular one ([2015](#berger-2015)). This second kind, he held, is found within one person too ([*The Many Altars of Modernity*](#berger-2014), 2014; [Pollack](#pollack-2014)).
-
-**Signals of transcendence.** Order, play and hope point, he suggested, beyond the everyday world ([*A Rumor of Angels*](#berger-1969), 1969).
+**Pluralism** is what he put in its place. Modern life leads not to unbelief but to many beliefs side by side. What was once a fate becomes a choice, and what changes is less *what* people believe than *how*: without certainty ([2006](#berger-2006)). He later saw a second pluralism beside that of the religions. Everyone, believers too, also lives by a secular way of speaking: nobody flies an aeroplane by religious law ([*The Many Altars of Modernity*](#berger-2014), 2014; [2015](#berger-2015)).
 
 ---
 
 ## Criticism
 
-**Pluralism brings secularisation back.** If many beliefs side by side weaken certainty, modern life weakens religion after all, [Detlef Pollack](#pollack-2014) argued.
+**Pluralism and secularisation.** Has Berger really left the old thesis behind? If many beliefs side by side weaken certainty, then modern life weakens religion after all, [Detlef Pollack](#pollack-2014) (2014) argued.
 
 ---
 

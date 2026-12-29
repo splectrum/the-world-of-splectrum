@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-29
 title: "Walter Benjamin (1892–1940)"
 description: "Walter Benjamin: aura and mechanical reproduction, pure language and translation, constellations and allegory, the angel of history, and violence."
 summary: "Walter Benjamin was a German critic and philosopher who wrote on art in the age of photography and film, on translation, and against the belief in progress."
@@ -18,13 +18,13 @@ summary: "Walter Benjamin was a German critic and philosopher who wrote on art i
 
 ## Language and translation
 
-**Language is more than a means.** On what Benjamin calls the *bourgeois* view, words are signs that people have agreed on, with which one person tells another something. For him a being shows itself *in* its language and not *through* it ([1916](#benjamin-1916)). Everything has some share in language, he held, and human beings are those who give names.
+**Language as such.** On what Benjamin calls the *bourgeois* view, words are signs that people have agreed on, with which one person tells another something. For him a being shows itself *in* its language and not *through* it: what language gives is first of all itself, and not a message that could do without it ([1916](#benjamin-1916)). Everything has some share in language, he held, and human beings are those who give names.
 
-**Afterlife** (*Fortleben*). A work lives on in its translations, and changes in doing so, Benjamin held in ["The Task of the Translator"](#benjamin-1923) (1923). He did not mean this as an image: whatever has a history, he held, has a life. A translation is for him not there to pass on information. Certain works, he held, by their nature allow a translation and call for one.
+**Afterlife** (*Fortleben*). A work lives on in its translations, and changes in doing so, Benjamin held in ["The Task of the Translator"](#benjamin-1923) (1923). He did not mean this as an image: whatever has a history, he held, has a life. A translation is therefore not there to pass on information to people who cannot read the original. It is a new stage in the life of the work.
 
-**Pure language** is what all languages mean together and none of them can say alone ([1923](#benjamin-1923)). The German *Brot* and the French *pain* mean the same thing in different ways. As words they exclude each other, but the whole languages complete each other. All languages grow towards pure language, Benjamin held, "until the messianic end of their history". It would be a "creative word" that no longer has to tell anybody anything.
+**Pure language** is what all languages mean together and none of them can say alone ([1923](#benjamin-1923)). Two languages mean bread by different words and in different ways, and in this they complete each other. A translation lets one glimpse where all of them are heading.
 
-**The broken vessel.** A translation should fit the original as one shard of a vessel fits another, Benjamin held ([1923](#benjamin-1923)). It should not try to resemble the sense of the original, but take on its way of meaning. He therefore preferred translations that are as literal as possible. His ideal was the Bible with the translation written between the lines. More is told under [the original and the untranslatable](/positioning/subjects/t/translation-theory/the-original-and-the-untranslatable/).
+**Literal translation** follows from this. A translation should fit the original as one shard of a broken vessel fits another: not resemble its sense, but take on its way of meaning, as literally as possible ([1923](#benjamin-1923)). More is told under [the original and the untranslatable](/positioning/subjects/t/translation-theory/the-original-and-the-untranslatable/).
 
 ---
 
@@ -32,21 +32,21 @@ summary: "Walter Benjamin was a German critic and philosopher who wrote on art i
 
 **Aura** is what a work of art has because it exists only once and in one place ([*The Work of Art in the Age of Its Technological Reproducibility*](#benjamin-1935), 1935–39). Benjamin calls it the "unique appearance of a distance, however near it may be". When photography and film copy at will, he argued, the aura fades. Art, on his view, had its place in ritual at first, and now becomes a matter of politics. Fascism, he wrote, turns politics into a beautiful show, and communism answers by making art political.
 
-**The optical unconscious** is what a camera shows and the eye does not take in, as when the camera slows down a step or enlarges a detail ([1935–39](#benjamin-1935)). The way in which people perceive, Benjamin held, has a history.
+**The optical unconscious.** The new techniques do not only take something away. A camera that slows down a step or enlarges a detail shows what was always there and nobody had seen. Benjamin compares this with what psychoanalysis found in the slips of everyday life. How people perceive is for him not given by nature alone, but has a history, and film trains them for a new way of seeing ([1935–39](#benjamin-1935)).
 
-**Technology** is for Benjamin not the mastery of nature, but of the relation between nature and humanity ([*One-Way Street*](#benjamin-1928b), 1928).
+**Technology.** Is it the purpose of technology to master nature? That is what imperialists teach, Benjamin wrote after the First World War, in which the new techniques had been turned against human beings. One would not trust a teacher who said that the purpose of education is to master children. What should be mastered is the relation between nature and humanity ([*One-Way Street*](#benjamin-1928b), 1928).
 
 ---
 
 ## Criticism and philosophy
 
-**Criticism completes the work.** For the early German Romantics a critic does not judge a work from outside, but takes further what is in it, Benjamin argued in his [dissertation](#benjamin-1920).
+**The Romantic concept of criticism.** For the early German Romantics a critic does not judge a work from outside, but takes further what is in it, Benjamin argued in his [dissertation](#benjamin-1920). The measure lies in the work itself. So criticism need not follow fixed rules, as in classical aesthetics, nor give up all measure before the genius of the artist. This was for him their lasting gift to the modern idea of criticism ([Osborne and Charles](#osborne-2025)).
 
 **Constellation.** Ideas are to things as constellations are to stars, Benjamin wrote in the [*Origin of the German Trauerspiel*](#benjamin-1928a) (1928), his book on the German mourning plays of the seventeenth century. An idea is neither a concept of the things nor a law about them, but the pattern in which they belong together. An *origin* too is for him not a first moment, but like an eddy in the stream of becoming.
 
 **Allegory** was long held to be a lesser thing than the symbol. For Benjamin it has a truth of its own. The symbol, he held, shows for an instant a world redeemed, and allegory shows history as decay ([1928a](#benjamin-1928a)).
 
-**The *Arcades Project*** (*Das Passagen-Werk*) is his unfinished book on Paris in the nineteenth century, made up of quotations and notes ([1982](#benjamin-1982)). By a *dialectical image* he means one in which something past and the present suddenly come together, so that this past becomes legible now.
+**The *Arcades Project*** (*Das Passagen-Werk*) is his unfinished book on Paris in the nineteenth century, made up of quotations and notes ([1982](#benjamin-1982)). The arcades, covered streets of shops, had been the newest thing of their time, and in his own were falling into decay. In such leftovers Benjamin wanted to read what an age had dreamt of. This cannot be done at any moment. By a *dialectical image* he means one in which something past and the present suddenly come together, so that this past becomes legible now.
 
 ---
 
@@ -56,17 +56,17 @@ summary: "Walter Benjamin was a German critic and philosopher who wrote on art i
 
 **Homogeneous, empty time** is Benjamin's name for time as the belief in progress needs it: an empty line that is filled with one event after another. History, he held, is made in another time, the *now-time* (*Jetztzeit*), in which a moment of the past becomes alive again. In this way the French Revolution took up ancient Rome ([1940](#benjamin-1940)). More is told under [critiques of progress](/positioning/subjects/p/philosophy-of-history/critiques-of-progress/).
 
-**Mythic and divine violence.** *Mythic* violence makes law and keeps it up, and *divine* violence does away with it, Benjamin wrote in the ["Critique of Violence"](#benjamin-1921a) (1921). The German *Gewalt* also means force and authority.
+**Mythic and divine violence.** Violence is usually judged by its ends. But it is the state that decides which ends are lawful, and the state itself was set up by force. Benjamin therefore asked whether violence can be judged by itself, in the ["Critique of Violence"](#benjamin-1921a) (1921). The German word, *Gewalt*, also means force and authority. *Mythic* violence founds law or keeps it up, as in war and in the work of the police. *Divine* violence does away with law. It stands under justice, and human beings cannot know for certain where it is at work. An ordinary strike is for him still of the first kind, since those who strike want better terms. A general strike that wants no terms at all is a *pure means* without violence ([Peter Osborne and Matthew Charles](#osborne-2025)).
 
 ---
 
 ## Criticism
 
-**Art that serves only itself is not reactionary**, objected [Theodor Adorno](#adorno-1936) in a letter of 1936. Benjamin, he wrote, had too casually carried the magic of the aura over to it, and flatly called it counter-revolutionary.
+**Adorno on autonomous art.** Art that serves only itself need not be reactionary, objected [Theodor Adorno](#adorno-1936) in a letter of 1936. Benjamin, he wrote, had too casually carried the magic of the aura over to it, and flatly called it counter-revolutionary.
 
-**There never was a whole vessel**, objected [Paul de Man](/positioning/persons/d/de-man/) ([1985](#de-man-1985)). For de Man pure language exists only as a break that runs through all languages. More is told under [the original and the untranslatable](/positioning/subjects/t/translation-theory/the-original-and-the-untranslatable/).
+**De Man on pure language.** There never was a whole vessel, objected [Paul de Man](/positioning/persons/d/de-man/) ([1985](#de-man-1985)). For de Man pure language exists only as a break that runs through all languages. More is told under [the original and the untranslatable](/positioning/subjects/t/translation-theory/the-original-and-the-untranslatable/).
 
-**Divine violence could be used to justify even the Holocaust**, feared [Jacques Derrida](/positioning/persons/d/derrida/) ([1990](#derrida-1990)). He gave no evidence for this, one reply runs ([Peter Osborne and Matthew Charles](#osborne-2025)).
+**Derrida on divine violence.** A violence that stands above all law could be used to justify political violence, even the Holocaust, feared [Jacques Derrida](/positioning/persons/d/derrida/) ([1990](#derrida-1990)). He gives no evidence for this, Irving Wohlfarth answered (quoted by [Osborne and Charles](#osborne-2025)).
 
 ---
 

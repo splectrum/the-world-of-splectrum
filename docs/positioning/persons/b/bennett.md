@@ -12,7 +12,7 @@ summary: "Charles Bennett is an American physicist who studies what the laws of 
 
 {% include person-summary.html %}
 
-[Bennett](https://en.wikipedia.org/wiki/Charles_H._Bennett_(physicist)) was born in New York in 1943. He studied chemistry at Brandeis and took his doctorate at Harvard in 1971. Since the early 1970s he has worked at IBM Research. In 2026 he and Gilles Brassard were named for the Turing Award, the highest prize in computing ([IBM](#ibm-2026)).
+[Bennett](https://en.wikipedia.org/wiki/Charles_H._Bennett_(physicist)) was born in New York in 1943. He studied chemistry at Brandeis and took his doctorate at Harvard in 1970. Since the early 1970s he has worked at IBM Research. In 2026 he and Gilles Brassard were named for the Turing Award, the highest prize in computing ([IBM](#ibm-2026)).
 
 ---
 
@@ -20,7 +20,7 @@ summary: "Charles Bennett is an American physicist who studies what the laws of 
 
 **Reversible computing** is computing in which no information is lost. [Rolf Landauer](/positioning/persons/l/landauer/) had held that a computer must lose information in some steps, and that each loss gives off heat (*Landauer's principle*, [1961](#landauer-1961)). Bennett showed that every computation can be arranged so that nothing is lost: the machine keeps its in-between results, copies the answer, and runs backwards ([1973](#bennett-1973)). Then nothing forces it to give off a least amount of heat, if it works slowly enough ([2003](#bennett-2003)).
 
-**Maxwell's demon** is an imagined being that sorts fast and slow molecules and so seems to break the second law of thermodynamics. It can look at a molecule at no cost, Bennett argued. But it must clear its memory again and again. By Landauer's principle, he argued, this costs at least as much as the sorting has gained, and so the second law holds ([1982](#bennett-1982)). Before him most had put the cost in the looking. Oliver Penrose had given a similar argument in 1970. More is told under [information and computation](/positioning/subjects/t/thermodynamics/information-and-computation/).
+**Maxwell's demon** is an imagined being that sorts fast and slow molecules and so seems to break the second law of thermodynamics. It can look at a molecule at no cost, Bennett argued. But it must clear its memory again and again. By Landauer's principle, he argued, this costs at least as much as the sorting has gained, and so the second law holds ([1982](#bennett-1982)). Before him most had put the cost in the looking. Oliver Penrose had given a similar argument in [1970](#penrose-1970). More is told under [information and computation](/positioning/subjects/t/thermodynamics/information-and-computation/).
 
 ---
 
@@ -28,9 +28,7 @@ summary: "Charles Bennett is an American physicist who studies what the laws of 
 
 **Quantum cryptography.** Two people make a secret key by sending single particles of light. Whoever listens in disturbs them, and this can be noticed. So a law of physics keeps the secret, not a sum that is hard to do. With Brassard, Bennett set out the first practical method in [1984](#bennett-1984), known as *BB84*. The idea came from [Stephen Wiesner](#wiesner-1983), who had thought of money that cannot be forged, because measuring it disturbs it (printed 1983).
 
-**Quantum teleportation** carries the exact state of a particle over to another far away. It needs a linked (*entangled*) pair of particles and an ordinary message, so nothing goes faster than light. The first particle loses its state. Bennett, Brassard and four others described it in [1993](#bennett-1993).
-
-**Entanglement distillation.** From many weakly entangled pairs one can make fewer strongly entangled ones ([1996](#bennett-1996)).
+**Quantum teleportation** carries the exact state of a particle over to another far away. It needs a linked (*entangled*) pair of particles and an ordinary message, so nothing goes faster than light. The first particle loses its state. Bennett, Brassard and four others described it in [1993](#bennett-1993). For this the pair must be well entangled, and on the way it is easily disturbed. But from many weakly entangled pairs one can make fewer strongly entangled ones, Bennett and others showed ([1996](#bennett-1996)). This is called *entanglement distillation*.
 
 ---
 
@@ -42,7 +40,7 @@ summary: "Charles Bennett is an American physicist who studies what the laws of 
 
 ## Criticism
 
-**Landauer's principle does not save the second law**, objected [John Earman and John Norton](#earman-1999) (1999). If the demon obeys the second law anyway, nothing about information is needed. If it does not, the principle cannot stop it. Bennett granted that they make the point "with some justice", but held that the principle still corrects the belief that every act of handling information must cost energy ([2003](#bennett-2003)).
+**Landauer's principle and the second law.** The principle does not save the second law, objected [John Earman and John Norton](#earman-1999) (1999). If the demon obeys the second law anyway, nothing about information is needed. If it does not, the principle cannot stop it. Bennett granted that they make the point "with some justice", but held that the principle still corrects the belief that every act of handling information must cost energy ([2003](#bennett-2003)).
 
 ---
 
@@ -58,8 +56,5 @@ summary: "Charles Bennett is an American physicist who studies what the laws of 
 - <span id="earman-1999"></span>**[Earman, John](https://en.wikipedia.org/wiki/John_Earman)** and [John D. Norton](https://en.wikipedia.org/wiki/John_D._Norton) (1999). [Exorcist XIV: the wrath of Maxwell's demon. Part II. From Szilard to Landauer and beyond](https://doi.org/10.1016/S1355-2198%2898%2900026-4). *Studies in History and Philosophy of Modern Physics* 30(1): 1–40.
 - <span id="ibm-2026"></span>**IBM** (2026). [IBM Fellow and quantum pioneer Charles H. Bennett receives A.M. Turing Award](https://newsroom.ibm.com/2026-03-18-ibm-fellow-and-quantum-pioneer-charles-h-bennett-receives-a-m-turing-award-computings-highest-honor). Press release, 18 March 2026.
 - <span id="landauer-1961"></span>**[Landauer, Rolf](/positioning/persons/l/landauer/)** (1961). [Irreversibility and heat generation in the computing process](https://doi.org/10.1147/rd.53.0183). *IBM Journal of Research and Development* 5(3): 183–191.
+- <span id="penrose-1970"></span>**[Penrose, Oliver](https://en.wikipedia.org/wiki/Oliver_Penrose)** (1970). *Foundations of Statistical Mechanics: A Deductive Treatment*. Oxford: Pergamon.
 - <span id="wiesner-1983"></span>**[Wiesner, Stephen](https://en.wikipedia.org/wiki/Stephen_Wiesner)** (1983). [Conjugate coding](https://doi.org/10.1145/1008908.1008920). *ACM SIGACT News* 15(1): 78–88.
-
----
-
-See also: [Information and Computation](/positioning/subjects/t/thermodynamics/information-and-computation/) · [Kolmogorov](/positioning/persons/k/kolmogorov/)
