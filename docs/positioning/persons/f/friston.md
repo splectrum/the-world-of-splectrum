@@ -18,11 +18,9 @@ summary: "Karl Friston is a British neuroscientist who holds that brains, and al
 
 ## Images of the brain
 
-**Statistical parametric mapping** (*SPM*) asks at each point of a brain image whether the activity there follows the task that the person is doing, and draws a map of the results. Friston developed it with others ([1994](#friston-1994)). It is widely used.
+**Statistical parametric mapping** (*SPM*) asks at each point of a brain image whether the activity there follows the task that the person is doing, and draws a map of the results ([1994](#friston-1994)). Friston developed it with others. The question had been how to tell real activity from chance when one looks at many thousands of points at once. Common programs, SPM among them, did not always succeed. [Anders Eklund and others](#eklund-2016) (2016) showed that one widely used kind of test found activity where there was none far more often than it should.
 
-**Voxel-based morphometry** compares the anatomy of brains point by point ([John Ashburner and Friston](#ashburner-2000), 2000).
-
-**Dynamic causal modelling** infers which regions of the brain act on which others ([2003](#friston-2003)).
+**Comparing anatomy and connections.** A map shows where something happens, but not how it comes about. Two further methods go on from there. *Voxel-based morphometry* compares the anatomy of brains point by point ([John Ashburner and Friston](#ashburner-2000), 2000). *Dynamic causal modelling* infers which regions act on which others, by comparing models of how they might be connected ([2003](#friston-2003)).
 
 **The dysconnection hypothesis** says that in schizophrenia the trouble lies less in single regions of the brain than in the way they are connected. Friston proposed it with Chris Frith in [1995](#friston-1995).
 
@@ -36,7 +34,7 @@ summary: "Karl Friston is a British neuroscientist who holds that brains, and al
 
 **The generative model** is a model from which one can work out what the senses should report. The brain is such a model of its world, Friston holds ([2010](#friston-2010)). The thought goes back to Hermann von Helmholtz in the nineteenth century, for whom perceiving is an unconscious inference.
 
-**Predictive coding** is the idea that the brain guesses what will come. Higher levels send predictions down, and lower levels send back only what does not fit, the *prediction errors*. For Friston this is one way to keep free energy low. [Rajesh Rao and Dana Ballard](#rao-1999) proposed it for vision in 1999. Friston made it part of a theory of the whole cortex ([2005](#friston-2005)). As a general account of the mind it is called *predictive processing*, which [Andy Clark](/positioning/persons/c/clark-a/) and Jakob Hohwy developed. More is told under [process models of the brain](/positioning/subjects/c/cognition/neuroscience/process-models/).
+**Predictive coding** is the idea that the brain guesses what will come. Higher levels send predictions down, and lower levels send back only what does not fit, the *prediction errors*. For Friston this is one way to keep free energy low. [Rajesh Rao and Dana Ballard](#rao-1999) gave a model of it for the part of the cortex that deals with vision in 1999. Friston made it part of a theory of the whole cortex ([2005](#friston-2005)). As a general account of the mind it is called *predictive processing*, which [Andy Clark](/positioning/persons/c/clark-a/) and Jakob Hohwy developed. The measurements of the brain speak partly for it and partly not, found [Kevin Walsh and others](#walsh-2020) (2020). More is told under [process models of the brain](/positioning/subjects/c/cognition/neuroscience/process-models/).
 
 **Active inference** is the thought that acting, too, serves to keep free energy low. Either I change my model until it fits what I sense, which is perceiving. Or I act until I sense what I expected. Somebody who expects to be warm puts on a coat. For Friston and his colleagues one can explain behaviour in this way without speaking of rewards ([2009](#friston-2009)).
 
@@ -46,23 +44,17 @@ summary: "Karl Friston is a British neuroscientist who holds that brains, and al
 
 ## Life
 
-**The Markov blanket** is a border in the statistical sense. It is made up of states that stand between an inside and an outside, so that the two act on each other only through them. For Friston a cell with its membrane is an example. Whatever has such a border and lasts behaves as if it had a model of what is outside, Friston argues in ["Life as we know it"](#friston-2013) (2013). Life is for him therefore "an inevitable and emergent property" of such systems. Living systems "act on their environment", he writes there, "unlike a petrified stone".
+**The Markov blanket** is a border in the statistical sense, a notion that Friston took over from the computer scientist Judea Pearl. It is made up of states that stand between an inside and an outside, so that the two act on each other only through them. For Friston a cell with its membrane is an example. Whatever has such a border and lasts behaves as if it had a model of what is outside, Friston argues in ["Life as we know it"](#friston-2013) (2013). Life is for him therefore "an inevitable and emergent property" of such systems. Living systems "act on their environment", he writes there, "unlike a petrified stone".
 
 ---
 
 ## Criticism
 
-**The principle cannot be refuted.** As a mathematical statement it is "not falsifiable", Friston and his colleagues grant ([2023](#friston-2023)). What can be tested is each model that one builds with its help. What kind of statement the principle is remains unclear, object [Matteo Colombo and Cory Wright](#colombo-2021) (2021).
+**Falsifiability.** As a mathematical statement the free energy principle is "not falsifiable", Friston and his colleagues grant ([2023](#friston-2023)). What can be tested is each model that one builds with its help. What kind of statement the principle is remains unclear, object [Matteo Colombo and Cory Wright](#colombo-2021) (2021).
 
-**Whoever avoids surprise should stay in a dark room** where nothing happens, critics object. Why does no animal do this? Because it does not expect to be in the dark, answered [Friston, Christopher Thornton and Andy Clark](#friston-2012) (2012), and so the room itself would surprise it. [Daniel Little and Friedrich Sommer](#little-2013) (2013) find this answer unsatisfying. They propose another measure: how much an animal can learn.
+**The dark room problem.** Whoever avoids surprise should stay in a dark room where nothing happens, critics object. Why does no animal do this? Because it does not expect to be in the dark, answered [Friston, Christopher Thornton and Andy Clark](#friston-2012) (2012), and so the room itself would surprise it. [Daniel Little and Friedrich Sommer](#little-2013) (2013) find this answer unsatisfying. They propose another measure: how much an animal can learn.
 
-**A statistical border is not a real one.** The Markov blanket is a tool of calculation, object [Jelle Bruineberg and others](#bruineberg-2022) (2022). From the mathematics alone it does not follow that this is where a living thing or a mind ends.
-
-**It takes in too much.** If the principle covers pendulum clocks too, warn [Michael Kirchhoff and Tom Froese](#kirchhoff-2017) (2017), who otherwise build on it, nothing is left to tell life from what is not alive.
-
-**The evidence for predictive coding is mixed**, found [Kevin Walsh and others](#walsh-2020) (2020) when they went through the measurements of the brain.
-
-**False alarms in brain images.** Common programs for brain imaging, SPM among them, found activity where there was none far more often than they should, showed [Anders Eklund and others](#eklund-2016) (2016) for one widely used kind of test.
+**The reach of the Markov blanket.** The blanket is a tool of calculation, object [Jelle Bruineberg and others](#bruineberg-2022) (2022), and does not show where a living thing really ends. And if pendulum clocks have one too, it does not tell life from what is not alive, warn [Michael Kirchhoff and Tom Froese](#kirchhoff-2017) (2017). Both objections are told under [cognition and biology](/positioning/subjects/c/cognition/philosophy/biology/).
 
 ---
 
@@ -88,7 +80,3 @@ summary: "Karl Friston is a British neuroscientist who holds that brains, and al
 - <span id="rao-1999"></span>**[Rao, Rajesh P. N.](https://en.wikipedia.org/wiki/Rajesh_P._N._Rao)** and Dana H. Ballard (1999). [Predictive coding in the visual cortex: a functional interpretation of some extra-classical receptive-field effects](https://doi.org/10.1038/4580). *Nature Neuroscience* 2(1): 79–87.
 - <span id="schultz-1997"></span>**[Schultz, Wolfram](https://en.wikipedia.org/wiki/Wolfram_Schultz)**, Peter Dayan and P. Read Montague (1997). [A neural substrate of prediction and reward](https://doi.org/10.1126/science.275.5306.1593). *Science* 275(5306): 1593–1599.
 - <span id="walsh-2020"></span>**Walsh, Kevin S.**, David P. McGovern, [Andy Clark](/positioning/persons/c/clark-a/) and Redmond G. O'Connell (2020). [Evaluating the neurophysiological evidence for predictive processing as a model of perception](https://doi.org/10.1111/nyas.14321). *Annals of the New York Academy of Sciences* 1464(1): 242–268.
-
----
-
-See also: [Cognition and biology](/positioning/subjects/c/cognition/philosophy/biology/)

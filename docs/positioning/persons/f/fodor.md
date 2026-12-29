@@ -12,7 +12,7 @@ summary: "Jerry Fodor was an American philosopher for whom thinking is computati
 
 {% include person-summary.html %}
 
-[Fodor](https://iep.utm.edu/fodor/) was born in New York City in 1935. He studied at Columbia and took his doctorate at Princeton in 1960 under [Hilary Putnam](/positioning/persons/p/putnam/). He taught at MIT until 1986, then at the City University of New York, and from 1988 at Rutgers. With the psycholinguist Janet Dean Fodor, his wife, he also ran experiments on how speech is perceived. He died in New York in 2017.
+[Fodor](https://iep.utm.edu/fodor/) was born in New York City in 1935. He studied at Columbia and took his doctorate at Princeton in 1960 under [Hilary Putnam](/positioning/persons/p/putnam/). He taught at MIT until 1986, then at the City University of New York, and from 1988 at Rutgers. He also worked with psychologists on how sentences are understood. He died in New York in 2017.
 
 ---
 
@@ -32,13 +32,13 @@ summary: "Jerry Fodor was an American philosopher for whom thinking is computati
 
 **Mentalese.** The symbols form something like a language. It has a syntax, and the meaning of a whole depends on that of its parts and how they are put together (*compositionality*). It is not English or any other spoken language, and for Fodor it is not learned but inborn ([1975](#fodor-1975)). The idea goes back to the Middle Ages and earlier, and Fodor's book revived it ([Rescorla](#rescorla-2023)). How it is related to spoken language is told under [language and thought](/positioning/subjects/l/language/language-and-thought/).
 
-**Productivity and systematicity.** From a finite stock of parts we can form thoughts without end. And whoever can think that John loves Mary can also think that Mary loves John. A language of thought explains both, since the thoughts are put together from the same parts. Fodor and Zenon Pylyshyn argued that a neural network either carries out such a language or leaves this unexplained ([1988](#fodor-1988)). Whether networks can do it in another way is still disputed ([Rescorla](#rescorla-2023)).
+**Productivity and systematicity.** From a finite stock of parts we can form thoughts without end. And whoever can think that John loves Mary can also think that Mary loves John. A language of thought explains both, since the thoughts are put together from the same parts. Fodor and Zenon Pylyshyn argued that a neural network either carries out such a language or leaves this unexplained ([1988](#fodor-1988)). Defenders of networks answer that they can explain it in another way, without a language inside ([Rescorla](#rescorla-2023)).
 
-**The causal theory of content.** A symbol in the mind has its meaning through causal relations to what it stands for ([*Psychosemantics*](#fodor-1987), 1987).
+**The causal theory of content.** What makes a symbol in the mind mean *dog*? That dogs cause it to appear, Fodor answers ([*Psychosemantics*](#fodor-1987), 1987). But on a dark night a fox may cause it too, and yet it does not mean *dog or fox*. The two are not alike, he argues. A fox could not bring up the symbol if dogs did not, while dogs would do so without any foxes. The error depends on the right use, and not the other way round (*asymmetric dependence*; [Rives](#rives-iep)).
 
 **Against meaning holism.** By *meaning holism* the meaning of a symbol lies in its relations to all the others. If that were so, no two people would share a concept, argues Fodor with Ernest Lepore ([1992](#fodor-1992); [Rives](#rives-iep)). They also argue that meanings combine and the roles of words in inferences do not: what follows from *pet fish* does not simply follow from *pet* and *fish* ([Jackman](#jackman-2026)). Against [Robert Brandom](/positioning/persons/b/brandom/), for whom the meaning of a word is its role in inferences, they hold that he can say neither which inferences make up a meaning nor how meanings combine ([2001](#fodor-2001)).
 
-**Concept nativism.** To learn a concept one would have to form a hypothesis about what falls under it and test it. But to form the hypothesis one must already have the concept. So concepts that are not made up of others cannot be learned, and experience only triggers them ([1975](#fodor-1975)). Fodor was not always sure that they are therefore innate. In 1998 he thought that perhaps only the means of acquiring them are, and in 2008 he held that no concept at all is learned, not even a complex one ([Rives](#rives-iep)). In a debate with [Jean Piaget](/positioning/persons/p/piaget/) in 1975 he argued likewise that a richer logic cannot grow out of a poorer one ([Hakuta](#hakuta-1981)). The wider debate is told under [nativism](/positioning/subjects/n/nativism/).
+**Concept nativism.** To learn a concept one would have to form a hypothesis about what falls under it and test it. But to form the hypothesis one must already have the concept. So concepts that are not made up of others cannot be learned, and experience only triggers them ([1975](#fodor-1975)). In a debate with [Jean Piaget](/positioning/persons/p/piaget/) in 1975 he argued likewise that a richer logic cannot grow out of a poorer one ([Hakuta](#hakuta-1981)). How he changed the view later, and what others say to it, is told under [nativism](/positioning/subjects/n/nativism/).
 
 **Against direct perception.** [James J. Gibson](/positioning/persons/g/gibson-j/) held that we pick up directly what the surroundings offer. Fodor and Pylyshyn replied that this explains nothing as long as it is not said what can be picked up in this way, and that perceiving needs inference ([1981](#fodor-1981)). Gibson's approach is told under [ecological psychology](/positioning/subjects/e/ecological-psychology/).
 
@@ -46,7 +46,7 @@ summary: "Jerry Fodor was an American philosopher for whom thinking is computati
 
 ## The modularity of mind
 
-**Modules.** The senses and the faculty of language are *modules* ([*The Modularity of Mind*](#fodor-1983), 1983). Each deals with one restricted subject matter (*domain specificity*). Each works fast, automatically and closed off from most of what the person knows (*informational encapsulation*). In the Müller-Lyer illusion two equal lines look unequal, and still do so to someone who has measured them. Whether perception is really closed off in this way is disputed ([Robbins and Drayson](#robbins-2025)).
+**Modules.** The senses and the faculty of language are *modules* ([*The Modularity of Mind*](#fodor-1983), 1983). Each deals with one restricted subject matter (*domain specificity*). Each works fast, automatically and closed off from most of what the person knows (*informational encapsulation*). In the Müller-Lyer illusion two equal lines look unequal, and still do so to someone who has measured them. Critics point to experiments in which beliefs and wishes seem to change what people see. Others hold that they change only what people judge or attend to ([Robbins and Drayson](#robbins-2025)).
 
 **Central cognition.** What we decide to believe is not the work of a module, since anything we know may bear on it. Fodor therefore doubted that science would soon understand it: the more a process draws on everything, the less anybody understands it (his *First Law of the Nonexistence of Cognitive Science*, [1983](#fodor-1983)).
 
@@ -58,20 +58,19 @@ summary: "Jerry Fodor was an American philosopher for whom thinking is computati
 
 **The argument from selection-for.** The theory of natural selection cannot say, Fodor argues, which of two traits was selected for when the two always occur together. A breeder can choose between them, because a breeder has something in mind, while nature has nothing in mind. Were polar bears selected for being white, or for matching their surroundings? If the theory cannot tell, it does not explain why creatures have the traits they have ([2007](#fodor-2007); [2008](#fodor-2008); [*What Darwin Got Wrong*](#fodor-2010), 2010, with Massimo Piattelli-Palmarini). He did not doubt common descent.
 
-**The replies.** [Dennett](#dennett-2008) (2008) finds four false premises in the argument. [Elliott Sober](/positioning/persons/s/sober/), from whom the distinction between what is selected and what it is selected *for* comes ([1984](#sober-1984)), also [answered](#sober-2008) it. For [Peter Godfrey-Smith](/positioning/persons/g/godfrey-smith/) ([2010](#godfrey-smith-2010)) its opponent is not the biology that biologists practise.
+**The replies.** The distinction between what is selected and what it is selected *for* comes from [Elliott Sober](/positioning/persons/s/sober/) ([1984](#sober-1984)). To tell the two apart nobody needs to have anything in mind, he [answered](#sober-2008) (2008): one of the traits makes the difference to survival, and the other only goes along with it, and biologists can test which. [Dennett](#dennett-2008) (2008) finds four false premises in the argument. For [Peter Godfrey-Smith](/positioning/persons/g/godfrey-smith/) ([2010](#godfrey-smith-2010)) its opponent is not the biology that biologists practise.
 
 ---
 
 ## Criticism
 
-**The price of nativism.** Dennett, reviewing the book of 1975, found it hard to accept that concepts are not learned, and asked what the alternatives are ([1977](#dennett-1977)). For Putnam ([2015](#putnam-2015)) the decisive objection is that the innate language would have to be able to express everything that can ever be learned. How could early humans have come by a term such as *quantum potential*?
+**Putnam on inborn concepts.** For Putnam ([2015](#putnam-2015)) the decisive objection is that the innate language would have to be able to express everything that can ever be learned. How could early humans have come by a term such as *quantum potential*?
 
 ---
 
 ## References
 
 - <span id="bickle-2020"></span>**Bickle, John** (2020). [Multiple realizability](https://plato.stanford.edu/entries/multiple-realizability/). *Stanford Encyclopedia of Philosophy* (first published 23 November 1998; substantive revision 18 May 2020).
-- <span id="dennett-1977"></span>**[Dennett, Daniel C.](/positioning/persons/d/dennett/)** (1977). [Critical notice of Fodor, *The Language of Thought*](https://doi.org/10.1093/mind/LXXXVI.342.265). *Mind* 86(342): 265–280.
 - <span id="dennett-2008"></span>**Dennett, Daniel C.** (2008). [Fun and games in Fantasyland](https://doi.org/10.1111/j.1468-0017.2007.00325.x). *Mind & Language* 23(1): 25–31. Quoted from the [manuscript](https://dl.tufts.edu/concern/pdfs/cc08hs65d) in the Tufts Digital Library.
 - <span id="fodor-1968"></span>**Fodor, Jerry** (1968). *Psychological Explanation: An Introduction to the Philosophy of Psychology*. New York: Random House.
 - <span id="fodor-1974"></span>**Fodor, Jerry** (1974). [Special sciences (or: The disunity of science as a working hypothesis)](https://doi.org/10.1007/BF00485230). *Synthese* 28(2): 97–115.

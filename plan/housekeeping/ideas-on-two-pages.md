@@ -69,3 +69,18 @@ Paths under `docs/positioning/`; persons by name.
 | Unlimited semiosis | Eco, Peirce, `subjects/s/semiotics` |
 | Selection among molecules | Eigen, `subjects/e/evolution/chemical-evolution` |
 | The dynamic core as a snapshot | Baars, `subjects/c/cognition/neuroscience/process-models` |
+| The exchange between Lakatos and Feyerabend on method | Feyerabend, Lakatos |
+| Incommensurability, with *mass* as the example | Feyerabend, Kuhn |
+| The V−A theory | Feynman, Gell-Mann |
+| Price on the absorber theory | Feynman, Huw Price |
+| Particulate against blending inheritance | Fisher, Mendel |
+| Price's reading of the fundamental theorem | Fisher, George Price |
+| Putnam's objection to inborn concepts | Fodor, Putnam, `subjects/n/nativism` |
+| Fodor and Lepore against inferential roles | Fodor, Brandom |
+| Rules with *must* against cheater detection | Fodor, Cosmides |
+| Williams on human nature, and the answer by reason | Foot, Aristotle |
+| Sense and reference | Frege, `subjects/l/language/philosophy-of-language/how-words-mean` |
+| Popper and Grünbaum on psychoanalysis | Freud, `subjects/p/psychoanalysis` |
+| Sartre on the censor | Freud, Sartre |
+| The free energy principle, active inference and falsifiability | Friston, `subjects/c/cognition/neuroscience/process-models` |
+| The Markov blanket with its objections | Friston, `subjects/c/cognition/philosophy/biology` |

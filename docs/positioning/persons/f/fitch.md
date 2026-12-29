@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-29
 title: "W. Tecumseh Fitch (1963–)"
 description: "W. Tecumseh Fitch: language as many abilities, comparing species, the narrow and broad faculty, the descended larynx and musical protolanguage."
 summary: "W. Tecumseh Fitch is an American biologist who studies how language arose by comparing human beings with other living species."
@@ -18,11 +18,11 @@ summary: "W. Tecumseh Fitch is an American biologist who studies how language ar
 
 ## Language
 
-**Many components.** Language needs several abilities together, and none of them is enough alone, so he holds it fruitless to argue which one is its core. Most have parallels in other animals, though language as a whole is found only in humans ([*The Evolution of Language*](#fitch-2010), 2010; [2009a](#fitch-2009)). This calls for the *comparative method*, comparing living species.
+**The multi-component view.** Language needs several abilities together, and none of them is enough alone. So it is fruitless, Fitch holds, to argue which one is its core. Most of them have parallels in other animals, though language as a whole is found only in humans ([*The Evolution of Language*](#fitch-2010), 2010; [2009a](#fitch-2009)). One can therefore study its origin although words leave no fossils. By the *comparative method* one compares living species, and asks in which of them a certain ability is found and what it serves there.
 
-**The broad and the narrow faculty.** With Hauser and [Chomsky](/positioning/persons/c/chomsky/) he distinguished two senses of the *faculty of language*. The *broad faculty* (FLB) is everything language uses: hearing and speaking, concepts, and *recursion*, which builds endless expressions from a few elements. The *narrow faculty* (FLN) is what only humans have, and only for language. Their hypothesis was that this is recursion alone, and that it may have arisen for something else ([2002](#hauser-2002)).
+**The broad and the narrow faculty.** With Marc Hauser and [Noam Chomsky](/positioning/persons/c/chomsky/) he distinguished two senses of the *faculty of language*. The *broad faculty* (FLB) is everything language uses: hearing and speaking, concepts, and *recursion*, which builds endless expressions from a few elements. The *narrow faculty* (FLN) is what only humans have, and only for language. Their hypothesis was that this is recursion alone, and that it may have arisen for something else ([2002](#hauser-2002)).
 
-**The exchange with Pinker and Jackendoff.** [Steven Pinker and Ray Jackendoff](#pinker-2005) kept the distinction, but named the sound system, the forms of words and much about words as special too, and held that language evolved bit by bit for communication (2005). Fitch and his co-authors replied that their hypothesis concerned only the narrow faculty, whose contents must be found out and could be empty ([2005](#fitch-2005)). If hardly anything can be left in it, [the two answered](#jackendoff-2005), the distinction is of no use. See [nativism](/positioning/subjects/n/nativism/).
+**The exchange with Pinker and Jackendoff.** [Steven Pinker and Ray Jackendoff](#pinker-2005) kept the distinction, but named the sound system, the forms of words and much about words as special too, and held that language evolved bit by bit for communication (2005). Fitch and his co-authors replied that their hypothesis concerned only the narrow faculty, whose contents must be found out and could be empty ([2005](#fitch-2005)). If hardly anything can be left in it, [the two answered](#jackendoff-2005), the distinction is of no use. The wider dispute is told under [nativism](/positioning/subjects/n/nativism/).
 
 ---
 
@@ -30,23 +30,19 @@ summary: "W. Tecumseh Fitch is an American biologist who studies how language ar
 
 **The descended larynx.** A larynx low in the throat was thought to be found only in humans and to have evolved for speech. With David Reby he showed that red and fallow deer have one too. It makes the voice sound like that of a bigger animal, and this, they suggest, may be how it began in us ([2001](#fitch-2001)).
 
-**Speech-ready monkeys.** From X-ray films of living macaques he and his co-authors concluded that their throat and mouth could make enough different sounds for a spoken language. What they lack, on this view, is a brain that can control them ([2016](#fitch-2016)).
+**The vocal tract of monkeys.** From X-ray films of living macaques he and his co-authors concluded that their throat and mouth could make enough different sounds for a spoken language. What they lack, on this view, is a brain that can control them ([2016](#fitch-2016)).
 
-**Recursion in other species.** With Hauser he reported that tamarin monkeys learned a simple pattern of syllables but not a nested one ([2004](#fitch-2004)).
+**Recursion in other species.** Can animals learn a pattern in which one thing is nested in another, as a clause in a sentence? With Hauser Fitch reported that tamarin monkeys learned a simple pattern of syllables but not a nested one ([2004](#fitch-2004)). [Pierre Perruchet and Arnaud Rey](#perruchet-2005) (2005) objected that the test does not show this, since people solve it too without noticing the nesting. And [Timothy Gentner and others](#gentner-2006) (2006) found that starlings can learn such patterns, from which they conclude that the ability is not only human.
 
-**Dendrophilia** is his word for the human leaning to find tree-like structure in a sequence, of sounds for example ([2014](#fitch-2014)).
+**Dendrophilia**, love of trees, is Fitch's word for the human leaning to find tree-like structure in a sequence, of sounds for example ([2014](#fitch-2014)). We hear groups within groups where only one sound follows another, in music as well as in speech. Other animals, he supposes, do this hardly or not at all.
 
-**Musical protolanguage.** A *protolanguage* is a stage before full language. Theories begin with words (*lexical*), with gestures (*gestural*) or with song (*musical*), and no single one, he holds, is enough ([2010](#fitch-2010)). Of the three he has revived the musical one, [Darwin](/positioning/persons/d/darwin/)'s idea that learned, song-like sounds came first and meaning later ([2006](#fitch-2006); [2009b](#fitch-2009b)).
+**Musical protolanguage.** A *protolanguage* is a stage before full language. Some theories begin with words (*lexical*), others with gestures (*gestural*) or with song (*musical*), and no single one, Fitch holds, is enough ([2010](#fitch-2010)). He has revived the musical one, which goes back to [Charles Darwin](/positioning/persons/d/darwin/). On this account our ancestors first learned to make song-like sounds, as many birds do, and meaning came later ([2006](#fitch-2006); [2009b](#fitch-2009b)). This would explain why we can learn new sounds by hearing them, which other apes hardly can.
 
 ---
 
 ## Criticism
 
-**Monkeys cannot make all the vowels.** The monkey study, [Philip Lieberman](#lieberman-2017) replied, repeats a result of 1969: monkeys cannot make some basic vowels. Human speech, he held, needed a changed anatomy as well as a changed brain. Fitch and his co-authors [answered](#fitch-2017b) that monkeys had only not been seen to make these vowels, which does not show that they cannot.
-
-**The tamarin test does not show nesting.** People solve the task without using the nested structure, [Pierre Perruchet and Arnaud Rey](#perruchet-2005) found (2005).
-
-**Nesting is not only human.** Starlings can learn such patterns, [Timothy Gentner and others](#gentner-2006) found (2006), and they conclude that the ability is not only human.
+**Lieberman's objection.** The study of the macaques repeats a result of 1969, replied [Philip Lieberman](#lieberman-2017) (2017), Fitch's former teacher: monkeys cannot make some basic vowels, such as those in *see* and *do*. Human speech, he held, needed a changed anatomy as well as a changed brain. Fitch and his co-authors [answered](#fitch-2017b) that monkeys had only not been seen to make these vowels, which does not show that they cannot.
 
 ---
 

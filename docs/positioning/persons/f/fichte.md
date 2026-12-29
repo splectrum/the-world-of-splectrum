@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-29
 title: "Johann Gottlieb Fichte (1762–1814)"
 description: "Johann Gottlieb Fichte, German philosopher after Kant: the self-positing I, the three principles, striving and freedom, the summons, and recognition."
 summary: "Johann Gottlieb Fichte was a German philosopher who rebuilt Kant's philosophy from the activity of the I, for which freedom is a task that is never finished."
@@ -22,21 +22,25 @@ summary: "Johann Gottlieb Fichte was a German philosopher who rebuilt Kant's phi
 
 **Self-positing.** The first principle is an act: the I posits itself. The I is not a thing that is first there and then acts; its being and its act are one, which Fichte calls a *Tathandlung*, deed-act. To posit does not mean to create. It means to be aware of something, or to reflect on it ([Breazeale](#breazeale-2022)).
 
+**Intellectual intuition.** We know things because the senses give them to us. But how does the I know itself? Not by the senses, for it is present to itself directly, before anything that they give. This Fichte calls *intellectual intuition*. It never shows as such in everyday consciousness, but has to be presupposed to explain it. [Kant](/positioning/persons/k/kant/) had denied that human beings have such a thing. Fichte agreed as far as knowledge of outer objects goes. But he also used the name in other senses, for the philosopher's reflection on the I, and for our direct awareness of what we ought to do ([Breazeale](#breazeale-2022)).
+
 **The three principles.** The I posits itself. A not-I is opposed to the I. Within the I, a divisible I and a divisible not-I limit each other. The third answers the question how two opposites can be thought together: each takes up part of the field, and only as limited in this way is either of them something definite ([*Foundations*](#fichte-1794), §§1–3).
 
-**No I without a not-I.** The first principle speaks of the I alone, but every I that really exists is finite, and it can posit itself only as limited. "The Ego can not posit itself, can not be subject, without positing itself as determined through the Non-Ego. (No object, no subject.)" ([*Foundations*](#fichte-1794), in Kroeger's English of 1889). Fichte calls this limit, which the I does not produce but comes upon, the *Anstoß*, a check or impulse ([Breazeale](#breazeale-2022)).
+**The check** (*Anstoß*). The first principle speaks of the I alone, but every I that really exists is finite, and it can posit itself only as limited. "The Ego can not posit itself, can not be subject, without positing itself as determined through the Non-Ego. (No object, no subject.)" ([*Foundations*](#fichte-1794), in Kroeger's English of 1889). Fichte calls this limit, which the I does not produce but comes upon, the *Anstoß*, a check or impulse ([Breazeale](#breazeale-2022)).
 
-**Without the thing in itself.** Kant had placed behind our experience a thing in itself, which we cannot know. That something outside the mind should cause our sensations was for Fichte a notion that Kant's own principles forbid, and he gave it up. Experience of objects is explained from the necessary activity of the mind. What this leaves unexplained is why things have just the qualities they have ([Breazeale](#breazeale-2022)). Other critics of the thing in itself are told under [the critical branch](/positioning/subjects/m/metaphysics/the-critical-branch/) of metaphysics.
+**The thing in itself.** Kant had placed behind our experience a thing in itself, which we cannot know. That something outside the mind should cause our sensations was for Fichte a notion that Kant's own principles forbid, and he gave it up. Experience of objects is explained from the necessary activity of the mind. What this leaves unexplained is why things have just the qualities they have ([Breazeale](#breazeale-2022)). Other critics of the thing in itself are told under [the critical branch](/positioning/subjects/m/metaphysics/the-critical-branch/) of metaphysics.
 
-**Idealism and dogmatism.** Philosophy that starts from the thing in itself Fichte called *dogmatism*, and its most consistent form was for him the system of [Spinoza](/positioning/persons/s/spinoza/) ([*Foundations*](#fichte-1794)). Idealism starts from the I. Neither, he held, can refute the other from its own beginning, so the choice between them depends on what kind of person one is ([Breazeale](#breazeale-2022)).
+**Idealism and dogmatism.** Philosophy that starts from the thing in itself Fichte called *dogmatism*, and its most consistent form was for him the system of [Spinoza](/positioning/persons/s/spinoza/) ([*Foundations*](#fichte-1794)). Idealism starts from the I. Neither, he held, can refute the other from its own beginning, so the choice between them depends on what kind of person one is. All the same he denied that dogmatism can explain consciousness, or leave room for freedom ([Breazeale](#breazeale-2022)).
 
 ---
 
 ## Freedom
 
-**Striving and the primacy of the practical.** Reason could not know anything if it did not also will: *striving* (*Streben*) is the root of the I, and knowing depends on it. The I strives for full self-determination and never reaches it. Freedom itself cannot be proved. It has to be presupposed, and whoever begins with it must already be convinced of it on other than philosophical grounds ([Breazeale](#breazeale-2022)).
+**Striving and the primacy of the practical.** Reason could not know anything if it did not also will: *striving* (*Streben*) is the root of the I, and knowing depends on it. The I strives for full self-determination and never reaches it. Freedom itself, Fichte held, cannot be proved. It has to be presupposed, and whoever begins with it must already be convinced of it on other than philosophical grounds ([Breazeale](#breazeale-2022)).
 
 **The moral vocation.** The [*System of Ethics*](#fichte-1798) (1798) makes self-determination the principle of duty. I ought always to act by the law of self-sufficiency, which I give myself, and to change both nature and society by goals freely set. This is a task without end. [*The Vocation of Man*](#fichte-1800) (1800) put such thoughts before a wide public, leading from doubt through knowledge to faith.
+
+**God as the moral order.** Religious belief is justified only as far as it comes out of morality, Fichte argued in an essay of 1798. God has no existence apart from the moral order of the world. For this he was accused of atheism, and it cost him his post in Jena ([*Internet Encyclopedia of Philosophy*](#iep-fichte)).
 
 ---
 
@@ -48,23 +52,26 @@ summary: "Johann Gottlieb Fichte was a German philosopher who rebuilt Kant's phi
 
 ---
 
-## Language and nation
+## Politics and nation
+
+**The right to revolution.** In a [book on the French Revolution](#fichte-1793) (1793), published without his name, the young Fichte defended the principles of the revolutionaries and the right of a people to overthrow its order ([Breazeale](#breazeale-2022)). The same book attacks the Jews and denies them civil rights.
 
 **The *Addresses to the German Nation*.** The [lectures](#fichte-1808) (1808), given in Berlin under French occupation, call for a new national education and define a people by its language. [Dan Breazeale](#breazeale-2022) sees in them a cosmopolitan aim, and notes that they later came to count among the founding documents of German nationalism. [Arash Abizadeh](#abizadeh-2005) (2005) argues that their appeals to descent turn the nationalism of language into an ethnic one.
-
-Fichte's earlier [book on the French Revolution](#fichte-1793) (1793) contains a violent attack on the Jews, to whom it denies civil rights.
 
 ---
 
 ## Reception
 
-**German idealism.** With [Schelling](https://en.wikipedia.org/wiki/Friedrich_Wilhelm_Joseph_Schelling) and [Hegel](/positioning/persons/h/hegel/) Fichte belongs to [German idealism](/positioning/subjects/g/german-idealism/). Schelling began as his follower, and he and Hegel both came to criticise him. Schelling objected that nature is there in his philosophy only to be used ([Bowie](https://plato.stanford.edu/entries/schelling/)). Hegel ([1801](#hegel-1801)) held that the unity of subject and object remains on the side of the subject, so that *I = I* turns into *I ought to equal I*, and that Schelling succeeded where Fichte had failed. Kant disowned the *Wissenschaftslehre* in 1799, as an attempt to draw knowledge of objects from logic alone ([*Internet Encyclopedia of Philosophy*](https://iep.utm.edu/fichtejg/)).
+**German idealism.** With [Friedrich Schelling](/positioning/persons/s/schelling/) and [Hegel](/positioning/persons/h/hegel/) Fichte belongs to [German idealism](/positioning/subjects/g/german-idealism/). Schelling began as his follower, and he and Hegel both came to criticise him. Schelling objected that nature is there in his philosophy only to be used ([Andrew Bowie](#bowie-2025)). Hegel ([1801](#hegel-1801)) held that the unity of subject and object remains on the side of the subject, so that *I = I* turns into *I ought to equal I*, and that Schelling succeeded where Fichte had failed.
+
+**Kant's declaration.** Kant disowned the *Wissenschaftslehre* in 1799, as an attempt to draw knowledge of objects from logic alone ([*Internet Encyclopedia of Philosophy*](#iep-fichte)).
 
 ---
 
 ## References
 
 - <span id="abizadeh-2005"></span>**[Abizadeh, Arash](https://en.wikipedia.org/wiki/Arash_Abizadeh)** (2005). [Was Fichte an ethnic nationalist? On cultural nationalism and its double](https://www.profs-polisci.mcgill.ca/abizadeh/Fichte.htm). *History of Political Thought* 26(2): 334–359.
+- <span id="bowie-2025"></span>**Bowie, Andrew**. [Friedrich Wilhelm Joseph von Schelling](https://plato.stanford.edu/entries/schelling/). *Stanford Encyclopedia of Philosophy*.
 - <span id="breazeale-2022"></span>**Breazeale, Dan** (2022). [Johann Gottlieb Fichte](https://plato.stanford.edu/entries/johann-fichte/). *Stanford Encyclopedia of Philosophy* (first published 30 August 2001; substantive revision 18 February 2022).
 - <span id="fichte-1793"></span>**Fichte, Johann Gottlieb** (1793). *Beitrag zur Berichtigung der Urtheile des Publicums über die französische Revolution*.
 - <span id="fichte-1794"></span>**Fichte, Johann Gottlieb** (1794–95). [*Grundlage der gesammten Wissenschaftslehre*](https://archive.org/details/grundlagedergesa00fich). Leipzig: Christian Ernst Gabler. Quoted from [*The Science of Knowledge*](https://archive.org/details/thescienceofknow00fichuoft), tr. A. E. Kroeger. London: Trübner, 1889.
@@ -74,4 +81,5 @@ Fichte's earlier [book on the French Revolution](#fichte-1793) (1793) contains a
 - <span id="fichte-1800"></span>**Fichte, Johann Gottlieb** (1800). [*Die Bestimmung des Menschen*](https://archive.org/details/diebestimmungde00fichgoog). Berlin: Vossische Buchhandlung. English: [*The Vocation of Man*](https://archive.org/details/vocationmantrby00fichgoog), tr. William Smith. London: John Chapman, 1848.
 - <span id="fichte-1808"></span>**Fichte, Johann Gottlieb** (1808). [*Reden an die deutsche Nation*](https://archive.org/details/10015637). Berlin: Realschulbuchhandlung. English: [*Addresses to the German Nation*](https://archive.org/details/addressestothege00fichuoft), tr. R. F. Jones and G. H. Turnbull. Chicago: Open Court, 1922.
 - <span id="hegel-1801"></span>**[Hegel, Georg Wilhelm Friedrich](/positioning/persons/h/hegel/)** (1801). *Differenz des Fichte'schen und Schelling'schen Systems der Philosophie*. Jena: Seidler. English: *The Difference Between Fichte's and Schelling's System of Philosophy*, tr. H. S. Harris and Walter Cerf. Albany: State University of New York Press, 1977.
+- <span id="iep-fichte"></span>***Internet Encyclopedia of Philosophy***. [Johann Gottlieb Fichte](https://iep.utm.edu/fichtejg/).
 - <span id="iser-2026"></span>**Iser, Mattias** (2026). [Recognition](https://plato.stanford.edu/entries/recognition/). *Stanford Encyclopedia of Philosophy* (first published 23 August 2013; substantive revision 27 July 2026).

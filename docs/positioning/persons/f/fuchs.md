@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-29
 title: "Christopher A. Fuchs (1964–)"
 description: "Christopher A. Fuchs, physicist: QBism, quantum states as one person's expectations, the Born rule as a norm and participatory realism."
 summary: "Christopher A. Fuchs is an American physicist for whom a quantum state does not describe a thing, but says what one person expects to experience on acting on it."
@@ -12,53 +12,49 @@ summary: "Christopher A. Fuchs is an American physicist for whom a quantum state
 
 {% include person-summary.html %}
 
-[Fuchs](https://www.umb.edu/directory/christopherfuchs/) was born in Texas in 1964, studied at Austin with [John Wheeler](/positioning/persons/w/wheeler/) supervising his research, took a doctorate in New Mexico in 1996, and worked at Bell Laboratories and the Perimeter Institute before moving in 2015 to the University of Massachusetts Boston ([CV](#fuchs-cv); [Library of Congress](#loc-fuchs)).
+[Fuchs](https://www.umb.edu/directory/christopherfuchs/) was born in Texas in 1964. He studied at Austin, where [John Wheeler](/positioning/persons/w/wheeler/) supervised his research, and took his doctorate in New Mexico in 1996. He worked at Bell Laboratories and at the Perimeter Institute in Canada, and in 2015 moved to the University of Massachusetts Boston ([CV](#fuchs-cv); [Library of Congress](#loc-fuchs)).
 
 ---
 
 ## QBism
 
-**QBism** is the view that a quantum state does not describe a thing but says what one person expects to experience when they act on it. Quantum theory is then a manual for whoever has to bet on what will happen ([2010](#fuchs-2010); [Richard Healey](#healey-2026)). Fuchs developed it with Rüdiger Schack, later also David Mermin.
+**QBism** is the view that a quantum state does not describe a thing. It says what one person expects to experience when they act on it. Quantum theory is then a manual for whoever has to bet on what will happen, and not a picture of the world ([2010](#fuchs-2010); [Richard Healey](#healey-2026)). Fuchs developed the view with Rüdiger Schack, later also with David Mermin.
 
-**Quantum Bayesianism** was the stage before, with Carlton Caves and Schack: the probabilities of quantum theory are degrees of belief ([2002](#caves-2002)). Fuchs took the name *QBism* to mark that he went further than the three together ([2010](#fuchs-2010)).
+**From Quantum Bayesianism to QBism.** Fuchs, Schack and Carlton Caves had begun with the probabilities of quantum theory ([2002](#caves-2002)). These are usually taken as something in the world. For the three they are degrees of belief, as they had been for the statistician Bruno de Finetti, and different people may rightly have different ones. The same then holds for the state from which they are calculated. Fuchs and Schack went further: the result of a measurement, too, belongs to the one who makes it. To mark the step Fuchs took the name *QBism* ([2010](#fuchs-2010)).
 
-**No collapse.** In QBism a quantum state jumps at a measurement because somebody has learned something, not because anything jumps in the world ([Healey](#healey-2026)).
+**Measurement and collapse.** In the usual telling a quantum state jumps when something is measured (*collapse*), and nobody can say how. In QBism there is nothing to explain here. A measurement is any action of a person on the world, and its result is an experience of that person ([with Mermin and Schack](#fuchs-2014), 2014). The state jumps because somebody has learned something, not because anything jumps in the world ([Healey](#healey-2026)).
 
-**Measurement**, in QBism, is any action of a person on the world, and its result is that person's own experience ([with Mermin and Schack](#fuchs-2014), 2014).
+**Wigner's friend** is a thought experiment of [Eugene Wigner](/positioning/persons/w/wigner/). A friend measures in a closed room and has a result, while Wigner outside has none yet. Which of the two is right? Both, for Fuchs, Mermin and Schack, since a result belongs to the one who has it.
 
-**Wigner's friend** is a thought experiment: a friend measures in a closed room and has a result, while [Wigner](/positioning/persons/w/wigner/) outside has none yet. For Fuchs, Mermin and Schack this is no contradiction, since a result belongs to the one who has it ([2014](#fuchs-2014)).
+**Locality.** In the same way the three deal with two distant particles whose results match. Each person meets results only where they are, so nothing need travel from one particle to the other ([2014](#fuchs-2014)).
 
-**No action at a distance.** Each person meets results only where they are, they argued, so nothing need travel between two distant particles ([2014](#fuchs-2014)).
-
-**The Born rule**, which gives the probabilities, is for him not a law about things but a norm, added to the rules of probability: it says how a person's expectations about different measurements ought to fit together ([with Schack](#fuchs-2013), 2013).
+**The Born rule** gives the probabilities in quantum theory. If these are only somebody's expectations, why should anyone follow the rule? For Fuchs it is not a law about things but a norm. It says how a person's expectations about different measurements ought to fit together, as the rules of probability do for bets in general ([with Schack](#fuchs-2013), 2013). Whoever breaks it does not go against nature, but is badly advised.
 
 ---
 
 ## Reality
 
-**Participatory realism** is Fuchs's name for his own view and others near it, such as those of Bohr, Wheeler and Rovelli. They do not give up reality, he holds: reality is more than any view from outside can hold. In QBism, as for Wheeler, those who act in the world also help to make it. The name honours Wheeler's *participatory universe* ([2017](#fuchs-2017)).
+**Participatory realism** is Fuchs's name for his own view and others near it, such as those of [Niels Bohr](/positioning/persons/b/bohr/), Wheeler and Rovelli. These do not give up reality, he holds. Reality is more than any view from outside can hold, and those who act in the world also help to make it. The name honours Wheeler's *participatory universe* ([2017](#fuchs-2017)). From [William James](/positioning/persons/j/james/) Fuchs takes the thought that the world is still open: new being comes into it "in local spots and patches".
 
-**[William James](/positioning/persons/j/james/).** For Fuchs the world is still open: new being comes "in local spots and patches", a phrase he takes from James ([2017](#fuchs-2017)).
-
-**Beside [Rovelli](/positioning/persons/r/rovelli/).** For Fuchs a state belongs to an agent who expects something; in [relational quantum mechanics](/positioning/subjects/r/relational-quantum-mechanics/) a state is relative to any physical thing, and nobody need be there to expect anything. By Rovelli's account his paper of [1996](#rovelli-1996), with its stress on information, influenced QBism ([2025](#rovelli-2025)).
+**QBism and relational quantum mechanics.** For Fuchs a state belongs to somebody who expects something. In the [relational quantum mechanics](/positioning/subjects/r/relational-quantum-mechanics/) of [Carlo Rovelli](/positioning/persons/r/rovelli/) a state is relative to any physical thing, and nobody need be there to expect anything. By Rovelli's account his paper of [1996](#rovelli-1996), with its stress on information, influenced QBism ([2025](#rovelli-2025)).
 
 ---
 
 ## Quantum information
 
-**No broadcasting.** An unknown quantum state cannot be passed on to two receivers, even if each copy need only look right by itself ([with others](#barnum-1996), 1996).
+**The no-broadcasting theorem.** An unknown quantum state cannot be copied. That was known. Could one at least pass it on to two receivers, so that each copy looks right as long as it is looked at by itself? This is not possible either, Fuchs showed with others ([1996](#barnum-1996)). It sets quantum information apart from the ordinary kind, which can be sent to as many as one likes.
 
-**The Fuchs–van de Graaf inequalities** link two measures of how well two quantum states can be told apart ([1999](#fuchs-1999)).
+**Telling two states apart.** Two quantum states can be so alike that no measurement tells them apart with certainty. There are different measures of how well it can be done. The *Fuchs–van de Graaf inequalities* link two of them, so that from the one something follows for the other ([1999](#fuchs-1999)). They are used in quantum cryptography.
 
 ---
 
 ## Criticism
 
-**It is solipsism**, as if only one's own mind existed: a common first reaction, [Healey](#healey-2026) reports. Fuchs answered: "No agent, no outcome for sure, but that's not solipsism: For, no system, no outcome either!" ([2010](#fuchs-2010)).
+**The charge of solipsism.** If quantum theory speaks only of my own experiences, is there anybody else? A common first reaction is that QBism is *solipsism*, as if only one's own mind existed, [Healey](#healey-2026) reports. Fuchs answers: "No agent, no outcome for sure, but that's not solipsism: For, no system, no outcome either!" ([2010](#fuchs-2010)).
 
-**It explains nothing.** We want to know why sodium conducts, not why someone should expect it to, [Christopher Timpson](#timpson-2008) argued. Fuchs and Schack [answered](#fuchs-2015) that quantum theory explains as probability theory does. [Healey](#healey-2026) finds one problem left open: QBists cannot appeal to a real quantum state to explain anything.
+**Explanation.** We want to know why sodium conducts, and not why someone should expect it to, argued [Christopher Timpson](#timpson-2008) (2008). Fuchs and Schack [answered](#fuchs-2015) (2015) that quantum theory explains in the way that probability theory does. This leaves one problem open, finds [Healey](#healey-2026): QBists cannot appeal to a real quantum state to explain anything.
 
-**The states are real.** Whoever takes quantum theory as a guide should believe this, [Wayne Myrvold](#myrvold-2020) argues.
+**The reality of the state.** Whoever takes quantum theory as a guide, argues [Wayne Myrvold](#myrvold-2020) (2020), should also believe that its states are real. For what I do to a thing can only affect what I experience later by changing something in the thing. Schack does not accept this way of reasoning. For a QBist, no mechanism links what one does with what one then experiences ([Healey](#healey-2026)).
 
 ---
 

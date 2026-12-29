@@ -1,9 +1,9 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-29
 title: "Evelina Fedorenko (1980–)"
 description: "Evelina Fedorenko, MIT neuroscientist: the brain's language network, language apart from thought, and language for communication."
-summary: "Evelina Fedorenko is a Russian-born neuroscientist in the United States who studies the parts of the brain that work when we use language, and finds that they are not those we think with."
+summary: "Evelina Fedorenko is a Russian-born neuroscientist in the United States who studies the parts of the brain that work when we use language, and argues that they are not those we think with."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Fedorenko
@@ -20,39 +20,39 @@ summary: "Evelina Fedorenko is a Russian-born neuroscientist in the United State
 
 **The language network** is a set of areas in the left frontal and temporal lobes that work together whenever we understand or produce language, heard or read. The name is in general use and not her own ([2024](#fedorenko-2024b)).
 
-**Finding it person by person.** Its exact place differs from one brain to another, so averaging over people blurs it. Following Kanwisher's work on vision, she first finds the areas in each person, by comparing sentences with strings of nonsense words ([2010](#fedorenko-2010)).
+**Localising the network in each person.** The exact place of the network differs from one brain to another. If one averages over many people, as is often done, the picture is blurred, and areas for language seem to run into areas for other things. Following Kanwisher's work on vision, she first finds the areas in each person, by comparing what happens when they read sentences and when they read strings of nonsense words ([2010](#fedorenko-2010)). Only then does she ask what else these areas do.
 
-**It does only language**, she holds. In her studies sums, memory tasks, self-control and music leave these areas nearly silent ([2011](#fedorenko-2011)); on music other studies disagree, as told under [expectation, prediction and the brain](/positioning/subjects/l/language/music-and-meaning/expectation-prediction-and-the-brain/). Another network beside it works on hard tasks of every kind, the *multiple demand* network ([2013](#fedorenko-2013)).
+**Selectivity.** What the network does, Fedorenko holds, is language and nothing else. In her studies sums, memory tasks, self-control and music leave these areas nearly silent ([2011](#fedorenko-2011)). On music other studies disagree, as told under [expectation, prediction and the brain](/positioning/subjects/l/language/music-and-meaning/expectation-prediction-and-the-brain/). Another network beside it works on hard tasks of every kind, the *multiple demand* network ([2013](#fedorenko-2013)).
 
-**The same across languages.** She and her colleagues found the network at work in the same way in speakers of 45 languages from 12 families ([Saima Malik-Moraleda and others](#malik-moraleda-2022), 2022).
+**The network across languages.** Most studies of language in the brain had been done with speakers of English and a few related languages. With her colleagues Fedorenko tested speakers of 45 languages from 12 families, and found the network at work in the same way in all of them ([Saima Malik-Moraleda and others](#malik-moraleda-2022), 2022).
 
-**Words and grammar together.** No part of the network, they reported, answers more to grammar than to the meanings of words, against models that give grammar a place of its own ([2020](#fedorenko-2020)).
+**Grammar and word meaning.** Some models give grammar a place of its own in the brain, apart from the meanings of words. Fedorenko and her colleagues looked for such a place and did not find it. No part of the network, they reported, answers more to grammar than to meaning ([2020](#fedorenko-2020)). In the brain, as they see it, the two are worked out together.
 
 ---
 
 ## Language and thought
 
-**They come apart.** People who have lost almost all language through brain damage (*global aphasia*) can still [add and subtract](/positioning/subjects/l/language/formal-languages/mathematics-as-language/), solve logic problems and think about what others think, she and Rosemary Varley point out ([2016](#fedorenko-2016)). And some people with sound language have trouble reasoning. So language, she argues with Gibson and Piantadosi, is neither needed nor enough for thought ([2024](#fedorenko-2024b)).
+**The dissociation of language and thought.** People who have lost almost all language through brain damage (*global aphasia*) can still [add and subtract](/positioning/subjects/l/language/formal-languages/mathematics-as-language/), solve logic problems and think about what others think, Fedorenko and Rosemary Varley point out ([2016](#fedorenko-2016)). The other way round, some people whose language is sound have trouble reasoning. So language, Fedorenko argues with Gibson and Piantadosi, is neither needed nor enough for thought ([2024](#fedorenko-2024b)).
 
-**Language is for communication.** On their account we can think without language and use it to pass on what we think and know, so that knowledge grows from one generation to the next. Language, they write, reflects human thought rather than giving rise to it ([2024](#fedorenko-2024b)). They add that the two views, language for communication and language for thinking, do not exclude each other.
+**Language as a tool for communication.** If we do not need language to think, what is it for? On their account we can think without language and use it to pass on what we think and know, so that knowledge grows from one generation to the next. Language, they write, reflects human thought rather than giving rise to it ([2024](#fedorenko-2024b)). They add that the two views, language for communication and language for thinking, do not exclude each other.
 
-**An efficient code.** Languages, they argue, are efficient codes: easy to say, to learn and to understand, and robust against noise. [Chomsky](/positioning/persons/c/chomsky/) takes the many double meanings in language as a sign that it is not made for communication. They answer that double meanings are useful: short words can be used again, and the listener knows from the setting which is meant ([2024](#fedorenko-2024b)).
+**An efficient code.** A tool shows what it is made for, the three argue. Languages are easy to say, to learn and to understand, and one can follow them even through noise. This is what one would expect of something that serves to communicate. [Chomsky](/positioning/persons/c/chomsky/) takes the many double meanings in language as a sign that it is not made for communication. They answer that double meanings are useful: short words can be used again, and the listener knows from the setting which is meant ([2024](#fedorenko-2024b)).
 
 ---
 
 ## Language models
 
-**Models and the brain.** The best language models of 2021 could predict much of how the network responds to sentences, and the better a model guessed the next word, the closer the fit ([Martin Schrimpf and others](#schrimpf-2021)). The authors took this as evidence that the brain, too, works by predicting as it understands.
+**Models and the brain.** The best language models of 2021 could predict much of how the network responds to sentences, and the better a model guessed the next word, the closer the fit ([Martin Schrimpf and others](#schrimpf-2021)). The authors took this as evidence that the brain, too, understands by predicting what comes next.
 
-**Formal and functional competence.** Large language models are good at the rules of language (*formal competence*) and patchy at using it to understand and act in the world (*functional competence*), she and colleagues argued ([Kyle Mahowald and others](#mahowald-2024), 2024).
+**Formal and functional competence.** Large language models are good at the rules of language (*formal competence*) and patchy at using it to understand and act in the world (*functional competence*), argue Fedorenko and her colleagues ([Kyle Mahowald and others](#mahowald-2024), 2024). This, they argue, is what one would expect if language and thought are two things: a system can have the first without the second.
 
 ---
 
 ## Criticism
 
-**Language is not "for" anything.** It creates thoughts, mainly for talking with oneself, [Jeffrey Watumull](#watumull-2024) answered from [Chomsky](/positioning/persons/c/chomsky/)'s side.
+**The function of language.** [Jeffrey Watumull](#watumull-2024) (2024) answered from Chomsky's side. Language, he holds, is not "for" anything. What it does is to create thoughts, mainly for talking with oneself, and communication is something it can also be used for.
 
-**Prediction is not why models resemble the brain.** Models resemble the brain because they pick up many features of language, not because they predict, [Richard Antonello and Alexander Huth](#antonello-2024) argued.
+**Prediction and the fit with models.** That a model which predicts well also resembles the brain does not show that the brain predicts, argue [Richard Antonello and Alexander Huth](#antonello-2024) (2024). In learning to predict, a model picks up many features of language, and these may be what it shares with the brain.
 
 ---
 

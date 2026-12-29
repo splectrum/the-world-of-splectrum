@@ -12,7 +12,7 @@ summary: "R. A. Fisher was an English statistician and geneticist who helped to 
 
 {% include person-summary.html %}
 
-[Fisher](https://mathshistory.st-andrews.ac.uk/Biographies/Fisher/) was born in London in 1890 and studied mathematics at Cambridge. In 1919 he went to Rothamsted, an agricultural research station, to make sense of sixty-six years of records of crops and weather, and there he worked out his methods for planning experiments and for judging their results. [*The Genetical Theory of Natural Selection*](#fisher-1930) (1930) is his book on evolution. From 1933 he was Galton Professor of Eugenics in London, and from 1943 to 1957 professor of genetics at Cambridge. He died in Adelaide in 1962.
+[Fisher](https://mathshistory.st-andrews.ac.uk/Biographies/Fisher/) was born in London in 1890 and studied mathematics at Cambridge. In 1919 he went to Rothamsted, an agricultural research station, to make sense of the records of crops and weather that had been kept there for decades, and there he worked out his methods for planning experiments and for judging their results. [*The Genetical Theory of Natural Selection*](#fisher-1930) (1930) is his book on evolution. From 1933 he was Galton Professor of Eugenics in London, and from 1943 to 1957 professor of genetics at Cambridge. He died in Adelaide in 1962.
 
 ---
 
@@ -26,9 +26,9 @@ summary: "R. A. Fisher was an English statistician and geneticist who helped to 
 
 **The fundamental theorem of natural selection** says that selection goes as fast as there are inherited differences in fitness to work on. In Fisher's words, "The rate of increase in fitness of any organism at any time is equal to its genetic variance in fitness at that time" ([1930](#fisher-1930)). *Fitness* here is the number of offspring that one can expect to leave, and *genetic variance* measures how much the members of a population differ in this by inheritance. Living things do not become ever fitter all the same, says Fisher, because their surroundings get worse, and because their enemies and competitors improve as well. In [George Price](/positioning/persons/p/price/)'s reading ([1972](#price-1972b)) the theorem speaks only of the part of the change that is due to selection, and leaves out the rest.
 
-**Evolution by small steps.** The larger a chance change is, the less likely it is to be an improvement. Fisher compares this to a microscope that is nearly in focus. A large blind turn of the screws almost surely spoils the picture, and a very small one has an even chance of making it better. He therefore expected adaptation to come about by many small changes ([1930](#fisher-1930)).
+**The geometric model.** The larger a chance change is, the less likely it is to be an improvement. Fisher compares this to a microscope that is nearly in focus. A large blind turn of the screws almost surely spoils the picture, and a very small one has an even chance of making it better. He therefore expected adaptation to come about by many small changes ([1930](#fisher-1930)).
 
-**Large populations.** Selection is most effective in large populations, Fisher held, and chance changes in the frequency of genes, called *drift*, have little to do with evolution. Wright gave drift, small groups and the exchange between them an essential part. The two disagreed over this from the early 1930s, and were still arguing about it in the late 1940s ([Millstein](#millstein-2016)).
+**Selection and drift.** Selection is most effective in large populations, Fisher held, and chance changes in the frequency of genes, called *drift*, have little to do with evolution. Wright gave drift, small groups and the exchange between them an essential part. The two disagreed over this from the early 1930s, and were still arguing about it in the late 1940s ([Millstein](#millstein-2016)).
 
 ---
 
@@ -36,7 +36,7 @@ summary: "R. A. Fisher was an English statistician and geneticist who helped to 
 
 **Runaway selection** is Fisher's explanation of ornaments such as the peacock's tail. Darwin had said that the females choose them, and Fisher asked where this taste comes from. Suppose that a somewhat longer plume was once of some small use. Females that liked it had sons with longer plumes. If other females liked them too, these sons had many young, and handed on both the plume and the taste for it. So plume and taste "advance together", ever faster, until the plume costs the males too many lives ([1930](#fisher-1930)). The later theory is told under [the mechanism of selection](/positioning/subjects/d/darwinism/the-mechanism/).
 
-**Fisher's principle** explains why there are about as many males as females. Every child has one father and one mother. If there are few males, each of them has on average more young than a female has, and parents who have sons gain. Sons then become more common until the advantage is gone, and the other way round. The argument is older: Darwin had given it, and Carl Düsing had worked it out in the 1880s ([Edwards](#edwards-2000)). What Fisher added is that selection makes equal not the numbers but what parents spend on sons and on daughters ([Gardner](#gardner-2023)).
+**Fisher's principle** explains why there are about as many males as females. Every child has one father and one mother. If there are few males, each of them has on average more young than a female has, and parents who have sons gain. Sons then become more common until the advantage is gone, and the other way round. The argument is older: Darwin had given it, and Carl Düsing had worked it out in the 1880s ([Edwards](#edwards-2000)). In 1914 J. A. Cobb brought in what parents spend on sons and on daughters. What Fisher added is that selection makes equal this spending, and not the numbers ([Gardner](#gardner-2023)).
 
 **The advantage of sex.** With sexual reproduction, useful mutations that arise in different individuals can come together in one line. Without it most of them are lost ([1930](#fisher-1930)). This is now called the *Fisher–Muller hypothesis*.
 
@@ -46,15 +46,17 @@ summary: "R. A. Fisher was an English statistician and geneticist who helped to 
 
 ## Statistics
 
-**The test of significance** weighs whether a result could be due to chance. One supposes that nothing but chance is at work (the *null hypothesis*), and asks how often chance would give a result like this one or a stronger one. The answer is the *p-value*. If it is very small, either something rare has happened or more than chance is at work. Fisher's example is a lady who says that she can taste whether the tea or the milk was poured first ([1935](#fisher-1935)). By mere guessing she would sort eight cups rightly once in seventy times. He did not invent the *p*-value, but he set out how it is to be used ([Amrhein and others](#amrhein-2017)). He found it "convenient" to take notice of a result that chance gives no more than once in twenty times. This became a fixed rule in many sciences, which he had not meant.
+**The test of significance** weighs whether a result could be due to chance. One supposes that nothing but chance is at work (the *null hypothesis*), and asks how often chance would give a result like this one or a stronger one. The answer is the *p-value*. If it is very small, either something rare has happened or more than chance is at work. Fisher's example is a lady who says that she can taste whether the tea or the milk was poured first ([1935](#fisher-1935)). By mere guessing she would sort eight cups rightly once in seventy times.
 
-**Randomisation** means that chance decides which plot gets which treatment. If one half of a field has better soil, and the new manure goes there, nobody can tell which of the two made the wheat grow. Fisher was the first to make this a requirement for experiments, though Charles Sanders Peirce had already done it in 1885 ([Hall](#hall-2007)). He also advised changing several things at once, in all combinations, to see how they act on one another ([1935](#fisher-1935)).
+**The one-in-twenty level.** Fisher did not invent the *p*-value, but he set out how it is to be used ([Amrhein and others](#amrhein-2017)). He found it "convenient" to take notice of a result that chance gives no more than once in twenty times ([1925](#fisher-1925)). This became a fixed rule in many sciences, which he had not meant.
+
+**Randomisation** means that chance decides which plot gets which treatment. If one half of a field has better soil, and the new manure goes there, nobody can tell which of the two made the wheat grow. Fisher was the first to make this a requirement for experiments, though [Charles Sanders Peirce](/positioning/persons/p/peirce/) had already done it in 1885 ([Hall](#hall-2007)). He also advised changing several things at once, in all combinations (*factorial design*), to see how they act on one another ([1935](#fisher-1935)).
 
 **The analysis of variance**, which Fisher introduced at Rothamsted, divides the differences in a result by their sources. It says how much of them comes from the manure, how much from the soil, and how much from neither ([1925](#fisher-1925)).
 
 **Maximum likelihood** is a way of estimating an unknown value: choose the value under which the data that were found are most probable. Others had used the idea since the eighteenth century, and Fisher gave its general theory ([1922](#fisher-1922); [Stigler](#stigler-2007)).
 
-**Mendel's numbers.** In [1936](#fisher-1936) he showed that Mendel's counts lie closer to the expected ones than chance would hardly ever give. The discussion is told on [Mendel](/positioning/persons/m/mendel/)'s page.
+**Mendel's numbers.** By Fisher's calculation of [1936](#fisher-1936) Mendel's counts lie closer to the expected ones than chance would almost ever bring about. The discussion is told on [Mendel](/positioning/persons/m/mendel/)'s page.
 
 ---
 

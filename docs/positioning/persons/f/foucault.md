@@ -24,7 +24,7 @@ summary: "Michel Foucault was a French philosopher and historian who asked how w
 
 **The end of man.** Only about 1800, he argued in the same book, did the human being become at once the one who knows and the thing that is known. This figure, *man*, is therefore young, and may vanish again.
 
-**Archaeology** is Foucault's name for the study that digs out these rules, of which the speakers themselves know nothing ([*The Archaeology of Knowledge*](#foucault-1969), 1969). It describes one age after another, but does not say why one gave way to the next ([Gary Gutting and Johanna Oksala](#gutting-2026)).
+**Archaeology** is Foucault's name for the study that digs out these rules, of which the speakers themselves know nothing ([*The Archaeology of Knowledge*](#foucault-1969), 1969). The rules show themselves in a *discourse*, all that is said and written in a field such as medicine. Whoever wants to be heard there has to speak in a certain way and from a certain place. Archaeology describes one age after another, but does not say why one gave way to the next ([Gary Gutting and Johanna Oksala](#gutting-2026)).
 
 **Genealogy** traces how something that seems necessary today came about by small and accidental steps, and so could have been otherwise. Foucault took the name from [Friedrich Nietzsche](/positioning/persons/n/nietzsche/), and first used the method in [*Discipline and Punish*](#foucault-1975) (1975).
 
@@ -36,11 +36,11 @@ summary: "Michel Foucault was a French philosopher and historian who asked how w
 
 **The Panopticon** is a prison that Jeremy Bentham designed, with a tower in the middle. The prisoners never know whether somebody is looking, and so in the end they watch themselves. For Foucault it shows how discipline works ([1975](#foucault-1975)).
 
-**Productive power.** Power does not only forbid, Foucault held in [*The Will to Knowledge*](#foucault-1976) (1976). It brings forth knowledge, wishes and kinds of people. It has no centre, he held, and where there is power there is also resistance. His example is sexuality. The *repressive hypothesis* says that it was silenced and has to be set free. There was repression, he answered, but above all people were made to talk about it. [Herbert Marcuse](/positioning/persons/m/marcuse/), he said, gave repression too large a part ([1980](#foucault-1980)).
+**Productive power.** Power does not only forbid, Foucault held in [*The Will to Knowledge*](#foucault-1976) (1976). It brings forth knowledge, wishes and kinds of people. It has no centre, and where there is power there is also resistance. His example is sexuality. The *repressive hypothesis* says that it was silenced and has to be set free. There was repression, he answered, but above all people were made to talk about it. [Herbert Marcuse](/positioning/persons/m/marcuse/), he said, gave repression too large a part ([1980](#foucault-1980)).
 
 **Power and knowledge** (*pouvoir-savoir*). Whoever studies people sorts them and helps to govern them, and whoever governs them needs to know them. In the study of human beings the two therefore cannot be separated, Foucault held ([1975](#foucault-1975)).
 
-**Biopower** is Foucault's name for a power that looks after life, with figures on births, illness and deaths ([1976](#foucault-1976)). Kings, he held, had had the power to take life. Biopower has two sides, Foucault held: it trains the single body, and it steers a whole population.
+**Biopower** is Foucault's name for a power that looks after life, with figures on births, illness and deaths ([1976](#foucault-1976)). Kings, he held, had had the power to take life. Biopower has two sides: it trains the single body, and it steers a whole population.
 
 **Governmentality** is Foucault's name for the ways of reasoning by which people are governed (lectures of [1978](#foucault-2004) and [1979](#foucault-2004b)). To govern is for him to guide how people conduct themselves, and this is more than what a state does by its laws.
 
@@ -50,7 +50,7 @@ summary: "Michel Foucault was a French philosopher and historian who asked how w
 
 **Care of the self.** In Greek and Roman antiquity people worked on themselves to give their lives a form, as Foucault described in [*The Use of Pleasure*](#foucault-1984b) and [*The Care of the Self*](#foucault-1984c) (1984). People are therefore not only made by power, he held, but also make themselves. His disagreement with Pierre Hadot over Descartes is told under [a way of life](/positioning/subjects/m/metaphilosophy/a-way-of-life/).
 
-**Critique** is an attitude and not a doctrine, Foucault held in ["What Is Enlightenment?"](#foucault-1984) (1984), where he took up an essay by [Immanuel Kant](/positioning/persons/k/kant/). It examines the limits that seem to be set for us, and tries where one can go beyond them.
+**Critique** is an attitude and not a doctrine, Foucault held in ["What Is Enlightenment?"](#foucault-1984) (1984), where he took up an essay by [Immanuel Kant](/positioning/persons/k/kant/). It examines the limits that seem to be set for us, and tries out where one can go beyond them.
 
 **Justice and human nature.** Notions such as *justice* and *human nature* were formed within our own civilisation, Foucault held in a debate with [Noam Chomsky](/positioning/persons/c/chomsky/) in [1971](#chomsky-1971), and one cannot use them to justify a fight that is to overthrow its foundations.
 
@@ -58,11 +58,11 @@ summary: "Michel Foucault was a French philosopher and historian who asked how w
 
 ## Criticism
 
-**Descartes did not shut madness out.** Descartes sets aside the thought that he might be mad. For Foucault this was the moment when reason shut madness out ([1961](#foucault-1961)). With the powerful deceiver Descartes lets it in after all, objected [Jacques Derrida](/positioning/persons/d/derrida/) in 1963 ([1967](#derrida-1967b)): the "I think" holds even if I am mad.
+**Descartes and madness.** Descartes sets aside the thought that he might be mad. For Foucault this was the moment when reason shut madness out ([1961](#foucault-1961)). With the powerful deceiver Descartes lets it in after all, objected [Jacques Derrida](/positioning/persons/d/derrida/) in 1963 ([1967](#derrida-1967b)): the "I think" holds even if I am mad.
 
-**He gives no reason to resist.** If power makes people what they are, why fight it? To answer, one needs a measure of right and wrong, and Foucault does not give one, objected [Nancy Fraser](#fraser-1989) (1989). He uses such a measure without admitting it, objected [Jürgen Habermas](/positioning/persons/h/habermas/) ([1984](#habermas-1984)). His late work on ethics answers this indirectly, holds [Aurelia Armstrong](#armstrong-iep).
+**The measure of right and wrong.** If power makes people what they are, why fight it? To answer, one needs a measure of right and wrong, and Foucault does not give one, objected [Nancy Fraser](#fraser-1989) (1989). His late work on ethics answers this indirectly, holds [Aurelia Armstrong](#armstrong-iep). The debate, in which [Jürgen Habermas](/positioning/persons/h/habermas/) took part too, is told under [the genealogical branch](/positioning/subjects/m/metaphysics/the-genealogical-branch/) of metaphysics.
 
-**The evidence speaks against much of it**, objected historians to the *History of Madness*, among them [Erik Midelfort](#midelfort-1980) (1980) and [Lawrence Stone](#stone-1982) (1982). The mad were locked up in large numbers only in the nineteenth century, held Stone.
+**The historians on the *History of Madness*.** Much in the book does not agree with the evidence, objected historians, among them [Erik Midelfort](#midelfort-1980) (1980) and [Lawrence Stone](#stone-1982) (1982). The mad were locked up in large numbers only in the nineteenth century, held Stone, and not in the seventeenth.
 
 ---
 
@@ -84,10 +84,9 @@ summary: "Michel Foucault was a French philosopher and historian who asked how w
 - <span id="foucault-2004b"></span>**Foucault, Michel** (2004b). *Naissance de la biopolitique: Cours au Collège de France (1978–1979)*, ed. Michel Senellart. Paris: Gallimard/Seuil. Lectures given January to April 1979. English: [*The Birth of Biopolitics*](https://doi.org/10.1057/9780230594180), tr. Graham Burchell. Basingstoke: Palgrave Macmillan, 2008.
 - <span id="fraser-1989"></span>**[Fraser, Nancy](https://en.wikipedia.org/wiki/Nancy_Fraser)** (1989). [*Unruly Practices: Power, Discourse and Gender in Contemporary Social Theory*](https://archive.org/details/unrulypracticesp0000fras). Minneapolis: University of Minnesota Press. The essay on Foucault, "Foucault on modern power: empirical insights and normative confusions", first appeared in *Praxis International* in 1981.
 - <span id="gutting-2026"></span>**[Gutting, Gary](https://en.wikipedia.org/wiki/Gary_Gutting)** and Johanna Oksala (2026). [Michel Foucault](https://plato.stanford.edu/entries/foucault/). *Stanford Encyclopedia of Philosophy* (first published 2 April 2003; substantive revision 21 April 2026).
-- <span id="habermas-1984"></span>**[Habermas, Jürgen](/positioning/persons/h/habermas/)** (1984). [Genealogische Geschichtsschreibung: Über einige Aporien im machttheoretischen Denken Foucaults](https://www.merkur-zeitschrift.de/artikel/genealogische-geschichtsschreibung-a-mr-38-7-745/). *Merkur* 38(7), no. 429 (July 1984). English: ["The genealogical writing of history: on some aporias in Foucault's theory of power"](https://journals.uvic.ca/index.php/ctheory/article/view/14068), tr. Gregory Ostrander. *Canadian Journal of Political and Social Theory* 10(1–2): 1–9, 1986.
 - <span id="midelfort-1980"></span>**[Midelfort, H. C. Erik](https://en.wikipedia.org/wiki/H._C._Erik_Midelfort)** (1980). [Madness and civilization in early modern Europe: a reappraisal of Michel Foucault](https://doi.org/10.9783/9781512803990-011). In Barbara C. Malament (ed.), *After the Reformation: Essays in Honor of J. H. Hexter*, 247–266. Philadelphia: University of Pennsylvania Press.
 - <span id="stone-1982"></span>**[Stone, Lawrence](https://en.wikipedia.org/wiki/Lawrence_Stone)** (1982). [Madness](https://www.nybooks.com/articles/1982/12/16/madness/). *The New York Review of Books*, 16 December 1982.
 
 ---
 
-See also: [The genealogical branch](/positioning/subjects/m/metaphysics/the-genealogical-branch/) · [Critiques of progress](/positioning/subjects/p/philosophy-of-history/critiques-of-progress/) · [Power, critique and the radical traditions](/positioning/subjects/p/political-philosophy/power-critique-and-the-radical-traditions/)
+See also: [Critiques of progress](/positioning/subjects/p/philosophy-of-history/critiques-of-progress/) · [Power, critique and the radical traditions](/positioning/subjects/p/political-philosophy/power-critique-and-the-radical-traditions/)

@@ -28,7 +28,7 @@ summary: "Sigmund Freud was a Viennese neurologist who founded psychoanalysis: a
 
 **The treatment.** The patient says whatever comes into his mind (*free association*), and the analyst attends above all to what the patient finds unimportant or would rather not say ([1910](#freud-1910)). Something in the patient works against saying it (*resistance*). And he brings to the analyst feelings, tender and hostile, that come from much earlier (*transference*).
 
-**The third blow.** Copernicus showed that the earth is not the centre of the world, and [Charles Darwin](/positioning/persons/d/darwin/) that man comes from the animals. Psychoanalysis adds a third blow to our self-love, Freud wrote: the ego is not even master in its own house ([1917](#freud-1917)). For [Paul Ricoeur](#ricoeur-1965) he is, with [Karl Marx](/positioning/persons/m/marx/) and [Friedrich Nietzsche](/positioning/persons/n/nietzsche/), one of the *masters of suspicion*, for whom consciousness itself can deceive.
+**Three blows to human self-love.** Copernicus showed that the earth is not the centre of the world, and [Charles Darwin](/positioning/persons/d/darwin/) that man comes from the animals. Psychoanalysis adds a third blow to our self-love, Freud wrote: the ego is not even master in its own house ([1917](#freud-1917)). For [Paul Ricoeur](#ricoeur-1965) he is, with [Karl Marx](/positioning/persons/m/marx/) and [Friedrich Nietzsche](/positioning/persons/n/nietzsche/), one of the *masters of suspicion*, for whom consciousness itself can deceive.
 
 ---
 
@@ -36,7 +36,7 @@ summary: "Sigmund Freud was a Viennese neurologist who founded psychoanalysis: a
 
 **Infantile sexuality.** Sexuality does not begin at puberty but in infancy, Freud argued in [*Three Essays on the Theory of Sexuality*](#freud-1905a) (1905). In later editions he described the stages through which it passes, among them the *oral* and the *anal*. He called the energy of this drive *libido*.
 
-**The Oedipus complex.** A child, Freud held, wants one parent for itself and becomes the rival of the other. He described this in [1900](#freud-1900) with the story of King Oedipus, and gave it the name in 1910. Everyone has to get free of it, he held, and not everyone succeeds ([1917](#freud-1917)). That girls envy the boy his body (*penis envy*) is also part of his view. How women answered this is told under [psychoanalysis](/positioning/subjects/p/psychoanalysis/).
+**The Oedipus complex.** A child, Freud held, wants one parent for itself and becomes the rival of the other. He described this in [1900](#freud-1900) with the story of King Oedipus, and later gave it the name. Everyone has to get free of it, he held, and not everyone succeeds ([1917](#freud-1917)). That girls envy the boy his body (*penis envy*) is also part of his view. How women answered this is told under [psychoanalysis](/positioning/subjects/p/psychoanalysis/).
 
 **Id, ego and superego** are the three parts into which Freud divided the mind in [*The Ego and the Id*](#freud-1923) (1923). The *id* is the source of the drives. The *superego* is the voice of the parents, and later of society, within us. The *ego* has to deal with both and with the world. It is like a rider who must hold a stronger horse, he wrote, and who often has to go where the horse wants.
 
@@ -60,22 +60,19 @@ summary: "Sigmund Freud was a Viennese neurologist who founded psychoanalysis: a
 
 ## Criticism
 
-**No observation could refute it.** Psychoanalysis can explain any behaviour whatever, and so it is not a science, objected [Karl Popper](#popper-1963) (1963). It can be tested, answered [Adolf Grünbaum](#grunbaum-1984) (1984). But the analyst's sessions do not prove it, he held: what patients say there may be the effect of suggestion, and so may the cures.
+**Falsifiability.** Psychoanalysis can explain any behaviour whatever, and so it is not a science, objected [Karl Popper](#popper-1963) (1963). It can be tested, answered [Adolf Grünbaum](#grunbaum-1984) (1984). But the analyst's sessions do not prove it, he held: what patients say there may be the effect of suggestion, and so may the cures.
 
-**The censor must know what it hides**, objected [Jean-Paul Sartre](#sartre-1943) (1943), and so the riddle of deceiving oneself returns.
+**The censor.** To keep something back, the censor must know what it hides, objected [Jean-Paul Sartre](/positioning/persons/s/sartre/) ([1943](#sartre-1943)). Then there is again somebody within us who both knows and does not want to know. The riddle how one can deceive oneself is not solved, only moved.
 
-**Desire is no family theatre.** The unconscious does not play the story of Oedipus over and over, objected [Gilles Deleuze and Félix Guattari](#deleuze-1972) (1972). Desire produces, they held, in society as well as in the mind.
+**The social unconscious.** What Freud took for a private depth is the speech of society within us, objected [Valentin Voloshinov](#voloshinov-1927) (1927). What a patient cannot say is on this view what may not be said around him.
 
-**The unconscious is social.** What Freud took for a private depth is the speech of society within us, objected [Valentin Voloshinov](#voloshinov-1927) (1927).
-
-**He covered up real abuse.** At first Freud traced hysteria to real abuse in childhood (*seduction theory*), and then gave this up. In doing so he hid what had really happened to his patients, charged [Jeffrey Masson](#masson-1984) (1984).
+**The seduction theory.** At first Freud traced hysteria to real abuse in childhood, and then gave this up in favour of wishes and fantasies. Why he did so is disputed. This, and what Marcuse, Deleuze and Guattari and others made of him, is told under [psychoanalysis](/positioning/subjects/p/psychoanalysis/).
 
 ---
 
 ## References
 
 - <span id="breuer-1895"></span>**[Breuer, Josef](https://en.wikipedia.org/wiki/Josef_Breuer)** and Sigmund Freud (1895). [*Studien über Hysterie*](https://archive.org/details/b33951718). Leipzig and Vienna: Franz Deuticke. English: *Studies on Hysteria*.
-- <span id="deleuze-1972"></span>**[Deleuze, Gilles](/positioning/persons/d/deleuze/)** and [Félix Guattari](https://en.wikipedia.org/wiki/F%C3%A9lix_Guattari) (1972). *L'Anti-Œdipe: Capitalisme et schizophrénie 1*. Paris: Éditions de Minuit. English: *Anti-Oedipus: Capitalism and Schizophrenia*, tr. Robert Hurley, Mark Seem and Helen R. Lane. New York: Viking, 1977.
 - <span id="freud-1900"></span>**Freud, Sigmund** (1900). [*Die Traumdeutung*](https://archive.org/details/Freud_1900_Die_Traumdeutung_k). Leipzig and Vienna: Franz Deuticke (published November 1899). Quoted from [*The Interpretation of Dreams*](https://www.gutenberg.org/ebooks/66048), tr. A. A. Brill.
 - <span id="freud-1901"></span>**Freud, Sigmund** (1901). Zur Psychopathologie des Alltagslebens. *Monatsschrift für Psychiatrie und Neurologie* 10. As a book: [*Zur Psychopathologie des Alltagslebens*](https://archive.org/details/zurpsychopatholo1904freu). Berlin: S. Karger, 1904. Quoted from [*Psychopathology of Everyday Life*](https://www.gutenberg.org/ebooks/67332), tr. A. A. Brill. New York: Macmillan, 1914.
 - <span id="freud-1905a"></span>**Freud, Sigmund** (1905a). [*Drei Abhandlungen zur Sexualtheorie*](https://archive.org/details/39002010499599.med.yale.edu). Leipzig and Vienna: Franz Deuticke. English: [*Three Contributions to the Theory of Sex*](https://www.gutenberg.org/ebooks/14969), tr. A. A. Brill, 1920.
@@ -91,7 +88,6 @@ summary: "Sigmund Freud was a Viennese neurologist who founded psychoanalysis: a
 - <span id="freud-1936"></span>**[Freud, Anna](https://en.wikipedia.org/wiki/Anna_Freud)** (1936). *Das Ich und die Abwehrmechanismen*. Vienna: Internationaler Psychoanalytischer Verlag. English: *The Ego and the Mechanisms of Defence*, tr. Cecil Baines. London: Hogarth Press and the Institute of Psycho-Analysis, 1937.
 - <span id="grunbaum-1984"></span>**Grünbaum, Adolf** (1984). [*The Foundations of Psychoanalysis: A Philosophical Critique*](https://doi.org/10.1525/9780520907324). Berkeley: University of California Press.
 - <span id="marcuse-1955"></span>**[Marcuse, Herbert](/positioning/persons/m/marcuse/)** (1955). *Eros and Civilization: A Philosophical Inquiry into Freud*. Boston: Beacon Press.
-- <span id="masson-1984"></span>**[Masson, Jeffrey Moussaieff](https://en.wikipedia.org/wiki/Jeffrey_Moussaieff_Masson)** (1984). *The Assault on Truth: Freud's Suppression of the Seduction Theory*. New York: Farrar, Straus and Giroux.
 - <span id="popper-1963"></span>**[Popper, Karl](/positioning/persons/p/popper/)** (1963). *Conjectures and Refutations: The Growth of Scientific Knowledge*. London: Routledge and Kegan Paul.
 - <span id="ricoeur-1965"></span>**[Ricoeur, Paul](/positioning/persons/r/ricoeur/)** (1965). *De l'interprétation: Essai sur Freud*. Paris: Éditions du Seuil. English: *Freud and Philosophy: An Essay on Interpretation*, tr. Denis Savage. New Haven: Yale University Press, 1970.
 - <span id="sartre-1943"></span>**[Sartre, Jean-Paul](/positioning/persons/s/sartre/)** (1943). *L'Être et le néant*. Paris: Gallimard. English: *Being and Nothingness*, tr. [Hazel E. Barnes](https://en.wikipedia.org/wiki/Hazel_Barnes). New York: Philosophical Library, 1956.

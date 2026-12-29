@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-29
 title: "Ludwik Fleck (1896–1961)"
 description: "Ludwik Fleck, microbiologist: thought collectives and thought styles, and how a scientific fact arises, in his book of 1935."
 summary: "Ludwik Fleck was a Polish-Jewish microbiologist who argued that knowing is something people do together, and that a scientific fact grows within a group that thinks in the same style."
@@ -20,9 +20,11 @@ summary: "Ludwik Fleck was a Polish-Jewish microbiologist who argued that knowin
 
 **A thought collective** is a community of people who exchange ideas. Knowing, Fleck held, is a collective activity: nobody sees or thinks without what others have taught. Religion and politics have collectives too, and almost everybody belongs to several ([*Genesis and Development of a Scientific Fact*](#fleck-1935), 1935; [Sady](#sady-2025)).
 
-**A thought style** is the readiness, shared by a collective, to see and think in a certain direction: which problems count, what is evident, which methods serve. The members of a collective hardly notice their own style ([1935a](#fleck-1935); [Sady](#sady-2025)).
+**A thought style** is the readiness, shared by a collective, to see and think in a certain direction. It settles which problems count, what is evident and which methods serve. The members of a collective hardly notice their own style ([1935a](#fleck-1935); [Sady](#sady-2025)).
 
-**Learning to see.** A layperson in the laboratory sees chaos; training teaches the form ([1935b](#fleck-1935b), in [Sady](#sady-2025)). "We look with our own eyes, but we see with the eyes of the collective body" ([1947](#fleck-1947), in [Sady](#sady-2025)).
+**Learning to see.** A style is learned, and it reaches down into what one sees. A layperson who is brought into a laboratory sees only chaos. Training brings out the form that the expert sees at once, and with it the newcomer also takes over what the collective expects ([1935b](#fleck-1935b), in [Sady](#sady-2025)). "We look with our own eyes, but we see with the eyes of the collective body" ([1947](#fleck-1947), in [Sady](#sady-2025)).
+
+**How a style holds out.** What does not fit the style is at first not noticed, or left aside as unimportant. When it can no longer be passed over, one tries to show that it does not contradict the style after all ([1935a](#fleck-1935); [Sady](#sady-2025)). So a style is not given up because of a single finding.
 
 **Inner and outer circles.** Round a small circle of specialists (*esoteric*) lies a wide one of those who trust them (*exoteric*) ([1935a](#fleck-1935)). Popular books turn "it seems" into "it is a fact", and future scientists begin with them ([Sady](#sady-2025)).
 
@@ -30,13 +32,13 @@ summary: "Ludwik Fleck was a Polish-Jewish microbiologist who argued that knowin
 
 ## Facts
 
-**How a fact arises.** A fact, Fleck held, is not found ready: it grows as a collective works, misunderstands and corrects itself, and nobody foresees the result. Afterwards the winding road is remembered as a straight one. His case is syphilis and the Wassermann reaction, a blood test for it ([1935a](#fleck-1935); [Sady](#sady-2025)).
+**How a fact arises.** A fact, for Fleck, is not found ready. His case is syphilis and the Wassermann reaction, a blood test for it. Many people worked on the test, misunderstood one another, corrected themselves, and in the end had something that nobody had foreseen. Afterwards the winding road was remembered as a straight one ([1935a](#fleck-1935); [Sady](#sady-2025)).
 
-**Proto-ideas** are vague old ideas from which research usually starts, such as "syphilitic blood" long before the test ([1935a](#fleck-1935); [Sady](#sady-2025)).
+**Proto-ideas** are the vague old ideas from which research usually starts. Long before the test people had the idea of a *syphilis blood*, and long before Dalton there was talk of atoms. Such ideas are neither true nor false in today's sense. But they give the research a direction. One cannot begin with observations alone, Fleck holds, since somebody who knows nothing yet does not know what to look for ([1935a](#fleck-1935); [Sady](#sady-2025)).
 
 **Active and passive elements.** Knowledge, he held, has active elements, which the collective puts in, and passive ones, which then follow whether one likes it or not and are felt as objective reality. If oxygen is set at 16, hydrogen must come out at 1.008: the first is chosen, the second not ([1935a](#fleck-1935); [Sady](#sady-2025)).
 
-**Truth.** Within a style, Fleck held, a thought is true or false for everybody; between two styles it is no longer the same thought. So he denied that truth is relative ([1935a](#fleck-1935); [Sady](#sady-2025)). Sady nevertheless reads the position as "extremely anti-realistic": the style creates reality.
+**Truth within a style.** Within a style, Fleck held, a thought is true or false for everybody; between two styles it is no longer the same thought. So he denied that truth is relative ([1935a](#fleck-1935); [Sady](#sady-2025)). Sady nevertheless reads the position as "extremely anti-realistic": the style creates reality.
 
 **Incommensurability.** Old ideas, he wrote, are *incommensurable* with today's: they cannot be put in today's words ([Sady](#sady-2025)). Unlike [Kuhn](/positioning/persons/k/kuhn/), he saw meanings change all the time, not only in revolutions ([Eric Oberheim and Paul Hoyningen-Huene](#oberheim-2024)).
 
@@ -50,7 +52,7 @@ After the war the book was forgotten. In 1962 Kuhn's preface to [*The Structure 
 
 ## Criticism
 
-**A collective is not a mind.** The notion of a thought collective is misleading, since it makes a group work like "an individual mind writ large", [Kuhn](#kuhn-1979) objected.
+**The collective as a mind.** The notion of a thought collective is misleading, objected [Kuhn](#kuhn-1979) (1979), since it makes a group work like "an individual mind writ large".
 
 ---
 
