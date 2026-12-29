@@ -3,13 +3,19 @@ layout: default
 lastmod: 2026-12-24
 title: "Cognitive Science"
 description: "What is cognition? Symbols and rules, networks, the governor of a steam engine, body and world, guessing, or life itself: the accounts and their critics."
+index_name: "Cognitive science"
+field: "psychology, linguistics, computer science"
+home: "/positioning/subjects/c/cognition/"
+summary: "Cognitive science is the study of the mind by several fields together: psychology, linguistics, computer science, philosophy and the study of the brain."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Cognition](/positioning/subjects/c/cognition/) > Cognitive science
 
 # Cognitive Science
 
-Rooks can learn to drop stones into a tube of water, until the water rises and a floating worm comes within reach. Is this cognition? A journal put the question to eleven researchers ([Bayne and others](#bayne-2019), 2019), and they did not agree. Cecilia Heyes explained why. For some people the word means something close to human reasoning, and the rooks have not shown that. For others anything is cognitive that "handles information in an adaptive way and can be modelled usefully as a form of computation". Then the rooks have it, and so does a rat that presses a lever.
+{% include subject-summary.html %}
+
+Rooks can learn to drop stones into a tube of water, until the water rises and a floating worm comes within reach. Is this cognition? A journal put the question to eleven researchers ([Bayne and others](#bayne-2019), 2019), and they did not agree. Cecilia Heyes explained why. For some people the word means something close to human reasoning, and the rooks have not shown that. For others anything is cognitive that "handles information in an adaptive way and can be modelled usefully as a form of computation". Then the rooks have it, and so does a rat that presses a lever. Cognitive science has several accounts of what cognition is, and each has its critics.
 
 ---
 

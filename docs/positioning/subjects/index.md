@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-26
+lastmod: 2026-12-28
 title: "Subjects A–Z"
 description: "Movements, theories and themes of importance to SPLectrum, from domain-specific languages and phenomenology to relational quantum mechanics."
 ---
@@ -24,7 +24,7 @@ Click on the letter to expand the subjects with summaries.
 {: .roster}
 
 {% for p in group %}
-- [{{ p.index_name }}]({{ p.url }}) · {{ p.field }}<span class="kw">{{ p.summary | markdownify | remove: "<p>" | remove: "</p>" | strip }}</span>
+- [{{ p.index_name }}]({{ p.url }}) · {{ p.field }}{% if p.home %}{% assign h = subs | where: "url", p.home | first %} · under [{{ h.index_name }}]({{ h.url }}){% endif %}<span class="kw">{{ p.summary | markdownify | remove: "<p>" | remove: "</p>" | strip }}</span>
 {%- endfor %}
 {% endif %}{% endfor %}
 

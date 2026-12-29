@@ -4,7 +4,7 @@ The person and subject pages that still need work, heaviest first. From the scre
 
 The full screening, with the pages that scored under 25, is in git at fb0186bb (`submissions/rework-priority-2026-12-25.md`).
 
-## Subject pages not yet reworked (24)
+## Subject pages not yet reworked (23)
 
 Paths under `docs/positioning/subjects/`. The site review's own findings on these pages are in git at fb0186bb (`submissions/site-review-2026-12-24.md`, part 2d). Darwinism has its review ready: `darwinism-review.md`. *The word* was corrected in part since the screening. The last three are fine but for small touches.
 
@@ -25,7 +25,6 @@ Paths under `docs/positioning/subjects/`. The site review's own findings on thes
 | 38 | e/evolution/the-word | Dense dating and quotation detail; clever phrasing ("word's sponsor", "sat astride"); pointers to "next page"; translations paragraph unsourced; central dispute well named. |
 | 38 | u/uri/index | Landing with Origin, Pages, Persons headings and Persons list; RFC list bare; "organising idea" gloss; intro partly repeats summary. |
 | 36 | k/kafka/index | Page-voice significance ("reshaped", "general substrate", "seam between systems"); Pages and Persons headings; Persons list; origin detail; quotation unsourced. |
-| 34 | l/life/index | Hub landing with headings; one page plus link lists; questions instead of content; elsewhere list unexplained; no principal names in summary. |
 | 30 | g/git/ecosystem-and-adoption | Superlatives and ranking ("market leader", "dominant"); implementation list; reach section vague, unsourced thesis; thin. |
 | 30 | g/git/index | Pages and Persons headings on hub; Persons list repeats body; dated origin detail; otherwise plain and clear. |
 | 30 | x/xpath/the-model | Note style; "conceptual heart" page voice; node-set, sequence and context node not explained; no example with result. |

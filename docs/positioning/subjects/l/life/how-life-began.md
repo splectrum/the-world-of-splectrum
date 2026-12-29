@@ -3,13 +3,19 @@ layout: default
 lastmod: 2026-12-28
 title: "How Life Began"
 description: "How life began: spontaneous generation, Darwin's warm little pond, RNA, metabolism or bubbles first, panspermia, and accounts of creation."
+index_name: "Origin of life"
+field: "chemistry, biology"
+home: "/positioning/subjects/l/life/"
+summary: "The origin of life is the question of where the first living things came from, and how."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Life](/positioning/subjects/l/life/) > How life began
 
 # How Life Began
 
-Every living thing we know comes from another living thing. Then where did the first one come from? Science has several answers and no agreement yet. Some have held that life came from elsewhere, or that it never began. Many peoples tell of a creation.
+{% include subject-summary.html %}
+
+Every living thing we know comes from another living thing. Then where did the first one come from? Science, which calls this the question of the *origin of life*, has several answers and no agreement yet. Some have held that life came from elsewhere, or that it never began. Many peoples tell of a creation.
 
 ---
 

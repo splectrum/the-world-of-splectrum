@@ -14,12 +14,12 @@ Notes, reports and reviews of finished work are in git at fb0186bb.
 
 ## 1. Pages
 
-1. **24 subject pages not yet reworked** (`pages-to-rework.md`). None needs a full rewrite by its score, but the Darwinism review found one that does: *The mechanism*. Suggested batches:
+1. **23 subject pages not yet reworked** (`pages-to-rework.md`). None needs a full rewrite by its score, but the Darwinism review found one that does: *The mechanism*. Suggested batches:
    - Darwinism: *The mechanism*, *Common descent*, *Integration with genetics*, the landing. The review is ready for all but *Integration with genetics*.
    - Philosophy of history: *Critiques of progress*, *Historical time*.
    - Evolution: *Cosmic evolution*, *The criterion*, *Mineral evolution*, *Cultural evolution*, *The word*.
    - Kafka, Git, URI, XPath: eleven pages. All stay, since engineering leans on them. For Kafka and Git a light repair was proposed and not yet agreed. Check against the current versions: Kafka's queues and follower reads, Git 3.0 (SHA-256, reftable), the sale of Confluent to IBM, the adoption figures. With them a reference check of the four older Avro pages.
-   - The landings of *Life* and *Music and meaning*.
+   - The landing of *Music and meaning*.
 2. **74 person pages and 3 subject pages that lost something** (`pages-to-rework.md`). Beauvoir, Latour, Humboldt, Ghiselin and Di Paolo come first.
 3. **Pages with much quotation.** More than fifteen per cent of the text is quotation on 21 subject pages. Heaviest: *Mathematics as language* (41), *Natural and formal languages* (37), *Probability and entropy* (35), *How words mean* (34), *Signals and codes* (33), *Functional and cognitive linguistics* (31), *Category theory of language* (30), *Psycholinguistics* and *Mineral evolution* (27), *Enriched category theory* (26). Most were never screened for this.
 

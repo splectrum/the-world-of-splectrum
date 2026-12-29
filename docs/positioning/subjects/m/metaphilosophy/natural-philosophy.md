@@ -3,11 +3,17 @@ layout: default
 lastmod: 2026-12-25
 title: "Natural Philosophy"
 description: "Philosophy as the study of nature: the first Greeks, Aristotle, Ibn Sīnā, Bacon and Newton, how the name became physics, and the calls to revive it."
+index_name: "Natural philosophy"
+field: "philosophy, history of science"
+home: "/positioning/subjects/m/metaphilosophy/"
+summary: "Natural philosophy is the study of nature as a part of philosophy."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Metaphilosophy](/positioning/subjects/m/metaphilosophy/) > Natural philosophy
 
 # Natural Philosophy
+
+{% include subject-summary.html %}
 
 Why does anything come into being, change and pass away? For most of its history the study of nature was a part of philosophy, or the whole of it. In English it was called *natural philosophy*. Whether the sciences grew out of it or took its place is disputed. What it was for differed widely: peace of mind, release from rebirth, signs of the maker, useful inventions, or knowledge for its own sake.
 

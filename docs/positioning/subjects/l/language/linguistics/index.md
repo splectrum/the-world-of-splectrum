@@ -3,13 +3,19 @@ layout: default
 lastmod: 2026-12-21
 title: "Linguistics"
 description: "Linguistics, the study of language: its levels and divisions, and its streams, from structural and generative to functional, psycholinguistic and social."
+index_name: "Linguistics"
+field: "linguistics"
+home: "/positioning/subjects/l/language/"
+summary: "Linguistics is the scientific study of language: its sounds, its forms, its meanings and its use."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Language](/positioning/subjects/l/language/) > Linguistics
 
 # Linguistics
 
-Linguistics studies language as a science: its sounds, its forms, its meanings and its use. Linguists, following [Edward Sapir](#sapir-1921) and [Leonard Bloomfield](#bloomfield-1933), divide form, as the *Stanford Encyclopedia*'s [entry on the philosophy of linguistics](#scholz-2026) puts it, into the form of speech sounds (phonology), the form of words (morphology) and the form of sentences (syntax); meaning is the province of semantics, use that of pragmatics. Since [Saussure](/positioning/persons/s/saussure/) the field distinguishes the study of a language as it stands at a moment (synchronic) from the study of its history (diachronic). It also separates theoretical work from its application.
+{% include subject-summary.html %}
+
+Linguistics describes a language on several levels. Linguists, following [Edward Sapir](#sapir-1921) and [Leonard Bloomfield](#bloomfield-1933), divide form, as the *Stanford Encyclopedia*'s [entry on the philosophy of linguistics](#scholz-2026) puts it, into the form of speech sounds (phonology), the form of words (morphology) and the form of sentences (syntax); meaning is the province of semantics, use that of pragmatics. Since [Saussure](/positioning/persons/s/saussure/) the field distinguishes the study of a language as it stands at a moment (synchronic) from the study of its history (diachronic). It also separates theoretical work from its application.
 
 Its schools differ, on the *Stanford Encyclopedia*'s account, over what the object of study is: the entry's authors sort them, in what they call "an oversimplification", into those who study recorded utterances, those who explain language from other human capacities, thinking, communicating and interacting, and those who seek the intrinsic properties that make language what it is; "Many researchers—perhaps most—mix elements from each of the three approaches." Its schools and branches:
 

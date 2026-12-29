@@ -3,13 +3,19 @@ layout: default
 lastmod: 2026-12-21
 title: "Philosophy of Language"
 description: "Philosophy of language: how words mean and refer, what speakers do with them, translation, and other traditions' work on language."
+index_name: "Philosophy of language"
+field: "philosophy"
+home: "/positioning/subjects/l/language/"
+summary: "The philosophy of language asks what an expression means and what makes it mean that, how words reach the things they are about, what speakers do in saying something, and whether meaning can be carried from one language to another."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Language](/positioning/subjects/l/language/) > Philosophy of language
 
 # Philosophy of Language
 
-Philosophy of language asks how words mean: what an expression means and what makes it mean that, how words reach the things they are about, what speakers do in saying something, and whether meaning is determinate enough to be carried from one language to another. The name usually means one tradition. The *Internet Encyclopedia of Philosophy*'s [survey of the field](#wolf-iep) opens: "Those who use the term 'philosophy of language' typically use it to refer to work within the field of Anglo-American analytical philosophy and its roots in German and Austrian philosophy of the early twentieth century." Philosophers outside that tradition, the survey goes on, have their own views on the nature and use of language, and the border between the analytic and the continental "is becoming more porous with time". The survey tells the field's history from Frege and Russell through the linguistic turn to a contemporary field it sorts into theories emphasising truth conditions and theories emphasising use. Several of the other traditions' philosophies of language are held on this site as subjects of their own.
+{% include subject-summary.html %}
+
+The name *philosophy of language* usually means one tradition. The *Internet Encyclopedia of Philosophy*'s [survey of the field](#wolf-iep) opens: "Those who use the term 'philosophy of language' typically use it to refer to work within the field of Anglo-American analytical philosophy and its roots in German and Austrian philosophy of the early twentieth century." Philosophers outside that tradition, the survey goes on, have their own views on the nature and use of language, and the border between the analytic and the continental "is becoming more porous with time". The survey tells the field's history from Frege and Russell through the linguistic turn to a contemporary field it sorts into theories emphasising truth conditions and theories emphasising use. Several of the other traditions' philosophies of language are held on this site as subjects of their own.
 
 **[How words mean](/positioning/subjects/l/language/philosophy-of-language/how-words-mean/)**: the theories of meaning and reference: sense and reference, descriptions and names, meanings and the world, truth conditions, meaning as use, speech acts, what speakers mean, and the indeterminacy of translation.
 

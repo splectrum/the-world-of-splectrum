@@ -11,22 +11,31 @@
 - **Not scored here: whether a page carries what the rest of the site leans on.** That is the layer review (`persons-and-subjects.md`), which reads the site side. The two reviews are kept apart so that each stays one reading.
 - **No source checks.** Accuracy is scored on signals from reading: dates, inferred slots, quotations attached to the wrong claim, contradictions with other layer pages found by grep. A flag goes to a research round.
 - **Taken into account:** `reviews/site-project-report.md` for what the site is about; the last scores and briefings in `reviews/quality-review-2026-12/`, for the main conversation to compare with, not shown to the reader before scoring.
+- **Model for flow:** Castoriadis (Jules, 2026-12-29); Hutton shows a page rewritten to it.
 - **Models.** Woese (a scientist) and Saussure (a thinker), named in `process/page-structure.md`, are the anchor for a 5.
 
 ## The rubric
 
-Eight aspects, each scored 1–5.
+Nine aspects, each scored 1–5. The ninth, *Flow*, was added on 2026-12-29 (Jules: a page has to read in sentences, in short blocks of one idea).
 
 | # | Aspect | What a 5 looks like |
 |---|---|---|
 | 1 | **Front matter, opening and form** | `description` says what the page holds, at most 155 characters. `summary` says only who this is (nationality and field) or what the subject is, at most 50 words, with any view ascribed. Title and heading match. **Person:** a short biography (birth, training, posts, death), with no honours beyond one that tells who they were. **Subject:** the introduction names where it comes from, what it is about and who carries it, and works without the summary. **A piece** of a subject has no summary: it works without its landing. **A landing** is in the current form: header and summary per idea, linking its page; no separate Pages or Persons lists. |
 | 2 | **Breadth** | All the main ideas, the headlines, are there, including those SPLectrum does not use, and current. Nothing a reader would expect to find on a page about this person or subject is missing. A predecessor is named where the contribution builds on one (`process/page-structure.md` § Predecessors). On a landing, breadth is whether the set of ideas and pieces covers the subject. |
-| 3 | **Clarity** | Each idea stands under its usual name, not a claim or an image ("**Darwin's tree is a hypothesis.**" is a claim; "**The poisoned arrow**" is an image), and is stated plainly before any example. On a person page the unit is the bold term, defined in its first sentence; on a subject page it is the header. Technical terms are explained. Pronouns refer clearly. No note style, no loose last sentence, no clever phrasing that hides the point. |
-| 4 | **Proportion** | Little detail: no CV minutiae, award lists, timelines or edition apparatus, and no anecdote on a subject page. A dispute appears only where it serves the ideas, with both sides named and their arguments; "is disputed" with no side named counts here, once. Few quotations, judged by reading. Length fits the weight: the models run 900–1,200 words, and a person page past about 2,300 words needs its reason. |
+| 3 | **Clarity** | Each idea stands under its usual name, not a claim or an image ("**Darwin's tree is a hypothesis.**" is a claim; "**The poisoned arrow**" is an image), and is stated plainly before any example. On a person page the unit is the bold term, defined in its first sentence; on a subject page it is the header. The first sentence may lean on the block before it when the definition follows at once. Technical terms are explained. Pronouns refer clearly. No clever phrasing that hides the point. |
+| 4 | **Proportion** | Little detail: no CV minutiae, award lists, timelines or edition apparatus, and no anecdote on a subject page. A dispute appears only where it serves the ideas, with both sides named and their arguments; "is disputed" with no side named counts here, once. Few quotations, judged by reading. A page is not longer than its weight: the models run 900–1,200 words, and a person page past about 2,300 words needs its reason. Too little is not counted here but under 9. |
 | 5 | **Neutral voice** | The outside voice throughout. No SPLectrum vocabulary. A disputed claim is ascribed in every sentence that states it; settled science may be stated plainly. No verdicts, grading, assessments of importance or priority claims in the page's own voice. No self-narration ("This page gathers"), and no absence stated on nobody's authority ("he left no answer"). A closer appears only in its safe modes. An unascribed view in the summary is scored under 1, not here. |
 | 6 | **Say it once and scope** | An idea is told on one page, and once within a page: the subject tells it, and the person page gives the headline, a short summary and a pointer. Shared work has one carrier and one pointer. A person page telling an idea in full is no fault where no subject tells it beyond a summary. Within a subject each idea has one page. A person page covers the person and their work, not the tradition's afterlife. When two pages tell one thing, the mark goes to the page that should point, and the other is named. |
 | 7 | **References and links** | A References section ties each contribution, and each quotation, to its work. Internal links go where pages exist, and external links only where they don't (no half-states). Link labels name their targets. See also follows its rules: no siblings or neighbours by affinity. The page is listed in its index. No links leave the layer. Anchor and year-letter mismatches and reference order are simple fixes and cost no point. |
 | 8 | **Accuracy signals** | No date or slot filled by inference, no doubtful living status, quotations attached to the claims they were made about, nothing at odds with other layer pages. Without source checks this counts what reading would send to research: 4 means one or two facts to check, 3 an unsourced passage or quotation, 2 several. |
+| 9 | **Flow** | The page reads in sentences, in short blocks of one idea each. Within a block the sentences lead on from each other: what the idea is, what it answers or how the person came to it, what follows from it. A reader who does not know the field understands the idea from the block. Blocks follow on from each other where the ideas do. The person stays present in the text by what they saw, did, asked or answered, not by "she holds" after a sentence. A label may be a title or the start of the sentence. The blocks differ in length: none is massive, none a mere note, and none ends on a loose sentence. |
+
+**Aspect 9 in use.**
+- **A note** is a block that only names or defines, with no second step: not what it answers, nor how the person came to it, nor what follows. A short block with a second step is complete.
+- **Not notes:** a block that gives the headline and points to the page that tells it (aspect 6), and a criticism with its argument.
+- **Its anchors:** 5 reads continuously, with at most one short block; 4 flows, with a few blocks that are notes or heavy; 3 a third or more of the blocks are notes or make the reader stop, or complete blocks stand side by side without connection, like a glossary; 2 most of the page reads as a list of points; 1 is a list.
+- **The remedy for a note** is often to fold it into its neighbour, not to make it longer.
+- **Where to look:** the number of words per idea is a hint and no score. On Castoriadis, the model for flow, it runs from 37 to 92, with 62 in the middle.
 
 **Anchors, for every aspect:**
 - **5** meets the model standard;
@@ -35,13 +44,13 @@ Eight aspects, each scored 1–5.
 - **2** the aspect needs substantial repair;
 - **1** the page fails the aspect.
 
-**Verdict, from the lowest score of aspects 1–7.** Aspect 8 is reported beside the verdict and goes to research; it does not set the verdict.
-- **fine**: all aspects 4 or 5;
+**Verdict, from the lowest score of aspects 1–7 and 9.** Aspect 8 is reported beside the verdict and goes to research; it does not set the verdict.
+- **fine**: all of these 4 or 5;
 - **targeted fixes**: the lowest is 3;
 - **repair**: any aspect is 2;
 - **rewrite**: any aspect is 1.
 
-Within a verdict, pages are ordered by the number of aspects below 5, then by the mean of 1–7. Scores a point apart are not a firm order.
+Within a verdict, pages are ordered by the number of aspects below 5, then by the mean of 1–7 and 9. Scores a point apart are not a firm order.
 
 ## Phases
 
@@ -67,18 +76,18 @@ Within a verdict, pages are ordered by the number of aspects below 5, then by th
 
 > You score person and subject pages of the SPLectrum site on the quality of each page on its own terms. Read-only. Return a briefing inline. Repo root: the working copy of the-world-of-splectrum.
 >
-> **Read first, whole:** `process/page-structure.md` (§ Person page, Conventions, § Subject page: the rules; they win where another line differs), `tone-of-voice/positioning-section.md` (voice, headlines not details, closers, See also, never fill a slot by inference), `tone-of-voice/tone-of-voice.md` § Four guiding moves and Craft habits, `tone-of-voice/standards.md` § Linking. Then read the two models, `docs/positioning/persons/w/woese.md` and `docs/positioning/persons/s/saussure.md`: they are the 5.
+> **Read first, whole:** `process/page-structure.md` (§ Person page, Conventions, § Subject page: the rules; they win where another line differs), `tone-of-voice/positioning-section.md` (voice, headlines not details, closers, See also, never fill a slot by inference), `tone-of-voice/tone-of-voice.md` § Four guiding moves and Craft habits, `tone-of-voice/standards.md` § Linking. Then read the two models, `docs/positioning/persons/w/woese.md` and `docs/positioning/persons/s/saussure.md`: they are the 5. For *Flow* read `docs/positioning/persons/c/castoriadis.md`.
 >
 > **The rubric.** [The rubric table, the anchors and the verdict rule above, verbatim.]
 >
 > **Your pages.** [The list of files; the mechanics output for them (check.py, refchecks, slugs.md) by path.]
 >
-> **What to do.** Read each page in full and score the eight aspects. Grep the layer where an aspect needs it: say it once, half-states, contradictions, index entry. Judge by the rules, not by what the pages have in common. A clean page is a valid result; do not mark down to spread the scores. Do not check facts against sources: flag them.
+> **What to do.** Read each page in full and score the nine aspects. Grep the layer where an aspect needs it: say it once, half-states, contradictions, index entry. Judge by the rules, not by what the pages have in common. A clean page is a valid result; do not mark down to spread the scores. Do not check facts against sources: flag them.
 >
 > **Output: a briefing.** Plain and concrete, for Jules to read in a few minutes.
 > 1. **The slice in one paragraph:** its overall quality, and the one thing to know.
 > 2. **Aspect averages:** a table (aspect · mean · lowest page), with one line on what drives each.
-> 3. **Scores:** one row per page: page · scores 1–8 · mean · verdict · the main fault in at most 20 words, quoting the page where it helps.
+> 3. **Scores:** one row per page: page · scores 1–9 · mean · verdict · the main fault in at most 20 words, quoting the page where it helps.
 > 4. **Patterns:** per aspect where there is one, two or three examples with short exact quotes and the file.
 > 5. **Simple fixes:** punctuation, a doubled sentence, a broken label (nothing that touches wording or meaning), with file and exact text.
 > 6. **Accuracy flags:** with file and exact text.
@@ -87,6 +96,7 @@ Within a verdict, pages are ordered by the number of aspects below 5, then by th
 
 ## Tuning log
 
+- **2026-12-29, Flow added as aspect 9** (Jules, comparing Hutton with Castoriadis). The eight aspects gave Kenneth Burke 5 throughout, though his page reads like a glossary, and Hutton the same mean as Castoriadis. Tested before it was added: two readers scored six person pages, one with Hutton before its rewrite and one after, neither told of it. On the five pages both read they gave the same mark for Flow: Castoriadis 5, Goethe 4, Mayr 4, Burke 3, Beauvoir 2. Hutton had 3 before and 5 after. *No note style* and *no loose last sentence* moved here from aspect 3. **The scores in `reviews/quality-review-2026-12/scores.md` are from before this aspect**: a verdict of *fine* there says nothing about flow.
 - **2026-12-28, Life scored again** (twelve pages, one reader; `slice-L.md`). All fine. Proposed, not yet decided: whether a thinker linked to a person page also needs a work on the page (aspect 7 has two readings, and the verdict of *The life lived* hangs on it); no point off where the statement follows the example at once (aspect 3); a title that covers the page's concern (aspect 1); which page tells an idea that is a piece's own title (aspect 6). `plan/housekeeping/tools/check.py` takes person pages only.
 
 - **2026-12-27, the Life subject** (ten pages, two readers). A second reader, who was not told the first scores, gave the same verdict on seven pages and "targeted fixes" on three the first had passed: scores differ by a point between readers, and a point can change a verdict. Three rules added for the pieces of a meta subject, which the rubric did not cover:

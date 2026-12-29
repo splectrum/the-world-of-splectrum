@@ -122,7 +122,15 @@ One reader each: quantum mechanics beyond the relational interpretation; metaeth
 
 *Open for additions. Nothing above is resolved before this section has been filled.*
 
--
+- **What a subject is** (2026-12-28): "Subject should be what is recognised externally as a subject (i.e. a unit)", not a topic. This comes before the tests used above, and replaces the list in section 4.
+- **To be added to the subjects page** (2026-12-28, agreed): linguistics, philosophy of language, cognitive science, information theory, natural philosophy, cultural evolution, formal language theory, the origin of life. Recognised as well, but still without a page that treats the whole: AI, aesthetics, ontology. **Done for six (2026-12-28)**, each with its home shown: linguistics, philosophy of language, cognitive science, natural philosophy, cultural evolution, the origin of life. **Two wait for a page that treats the whole:** *information theory* (the page under Language has four short entries; the measure is told under Entropy, the channel under *Signals and codes*, and coding nowhere) and *formal language theory* (one paragraph on *Formal languages and computing*, which is about much more).
+- **Displayed now, but not really a unit** (2026-12-28; seen by Jules, left for later: "Let's only do the identified additions for the moment"):
+  - *Aesthetics in philosophy*: one question within aesthetics.
+  - *Mutualism*: two units under one word, in ecology and in social thought.
+  - *Entropy* and *Pluralism*: one concept or view followed through many fields; possible meta subjects.
+  - One thinker's concept or system: *Cosmopolitics* (the weakest), *Symbolic forms* (could stay), *Philosophy of organism* (a form of process philosophy).
+  - On the edge: *Mineral evolution*, a research programme largely of one group.
+  - Another name: *The social construction of reality* is a book; the unit is *social constructionism*.
 
 ## 8. Small things found on the way
 

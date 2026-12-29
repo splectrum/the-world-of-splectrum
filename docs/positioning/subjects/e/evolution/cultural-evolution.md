@@ -3,11 +3,17 @@ layout: default
 lastmod: 2026-12-24
 title: "Cultural Evolution"
 description: "Cultural evolution: dual inheritance and transmission biases, why memetics faltered, Sperber's cultural attraction, and cultural group selection's critics."
+index_name: "Cultural evolution"
+field: "anthropology, evolutionary biology"
+home: "/positioning/subjects/e/evolution/"
+summary: "The study of cultural evolution asks how what people learn from one another changes as it is passed on."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Evolution](/positioning/subjects/e/evolution/) > Cultural evolution
 
 # Cultural Evolution
+
+{% include subject-summary.html %}
 
 "Cultural evolution" names two different things. In nineteenth-century anthropology it meant the passage of societies through stages, the unfolding sense; since the 1980s it has meant, for most of the people who use it, the change of culturally transmitted traits in populations, the descent sense. The field that uses it in the second way agrees that culture evolves and disagrees, in the words of the *Stanford Encyclopedia of Philosophy*'s entry by [Tim Lewens and Andrew Buskell](#lewens-2023), about "precisely how theories of cultural evolution should be fashioned, and how they should be related to more traditional understandings of organic evolution."
 
