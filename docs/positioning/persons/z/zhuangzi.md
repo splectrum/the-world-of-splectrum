@@ -18,43 +18,39 @@ summary: "Zhuangzi was a Chinese thinker of the fourth century BCE, after whom o
 
 ## Skill
 
-**The skill stories** tell of craftsmen whose knowledge shows in what they do. Cook Ding has cut up oxen for nineteen years with one knife. He meets the ox with the spirit and no longer with the eyes, and the blade goes where there is room. At a hard place he slows down and takes care ([*Zhuangzi*](#zhuangzi-1889), ch. 3).
+**The skill stories** tell of craftsmen whose knowledge shows in what they do. Cook Ding has cut up oxen for nineteen years with one knife. He meets the ox with the spirit and no longer with the eyes, and the blade goes where there is room. At a hard place he slows down and takes care ([*Zhuangzi*](#zhuangzi-1889), ch. 3). Such action without forcing, which answers to what comes and has no fixed plan, is called *wu-wei* ([Coutinho](#coutinho-iep)).
 
-**What cannot be taught in words.** A wheelwright cannot pass on the feel for his work even to his son. Books, he says, are the dregs of the dead ([ch. 13](#zhuangzi-1889)).
-
-**The fish trap.** Words are a means, to be dropped once they have served. Once the fish is caught, the trap is forgotten, and once the meaning is grasped, the words ([ch. 26](#zhuangzi-1889)).
-
-***Wu-wei*** is acting without forcing: answering to what comes, without a fixed plan ([Coutinho](#coutinho-iep)).
+**Words and what they leave out.** A wheelwright cannot pass on the feel for his work even to his son. Books, he says, are the dregs of the dead ([ch. 13](#zhuangzi-1889)). Words, the book says, are a means, to be dropped once they have served. Once the fish is caught, the trap is forgotten, and once the meaning is grasped, the words ([ch. 26](#zhuangzi-1889)).
 
 ---
 
 ## Perspectives
 
-**The equality of things** (*Qiwulun*) is the title of chapter 2. What is "this" and what "that", it says, depends on where one stands, and there is no neutral judge. If two people disagree, who could decide? Anyone asked already agrees with one, the other, both or neither ([ch. 2](#zhuangzi-1889)).
+**The equality of things** (*Qiwulun*) is the title of chapter 2. What is "this" and what "that", it says, depends on where one stands, and there is no neutral judge. If two people disagree, who could decide? Anyone asked already agrees with one, the other, both or neither ([ch. 2](#zhuangzi-1889)). Every such view belongs to a way of choosing and acting, a *dao*, and there is more than one ([Hansen](#hansen-2024)).
 
-**The butterfly dream.** Zhuang Zhou dreams that he is a butterfly. On waking he does not know whether he dreamt the butterfly or the butterfly is dreaming him (ch. 2).
+**Dream and waking.** Zhuang Zhou dreams that he is a butterfly. On waking he does not know whether he dreamt the butterfly or the butterfly is dreaming him (ch. 2).
 
 **The frog in the well** stands for whoever takes a small view for the whole. It is proud of its well until a turtle tells it of the sea ([ch. 17](#zhuangzi-1889)).
 
-**The happiness of fish.** Watching fish from a bridge, Zhuang Zhou says that they are happy. Hui Shi asks how he can know, not being a fish, and the two argue it out (ch. 17).
+**The happiness of fish** is a story about how one can know. Watching fish from a bridge, Zhuang Zhou says that they are happy. Hui Shi asks how he can know, not being a fish. How do you know, Zhuang Zhou asks in return, not being me, that I do not know? ([ch. 17](#zhuangzi-1889))
 
 ---
 
 ## Living
 
-**Free wandering** is going about at ease, depending on nothing. Chapter 1 opens with a giant bird on a vast flight, and small creatures that laugh at it ([ch. 1](#zhuangzi-1889)).
+**Free wandering** is going about at ease, depending on nothing. Chapter 1 opens with a giant bird on a vast flight, and small creatures that laugh at it, since they know only short flights ([ch. 1](#zhuangzi-1889)).
 
 **The use of the useless.** What is of no use to others may live long because of it. Nobody fells a crooked tree, and so it grows old ([chs. 1 and 4](#zhuangzi-1889)).
 
-**Death as change.** Death is for him one more change, like the seasons. When his wife has died, Zhuang Zhou sings, for she has changed as the seasons change ([ch. 18](#zhuangzi-1889)).
+**Death as change.** When his wife has died, Zhuang Zhou sings. She has changed, he says, as the seasons change ([ch. 18](#zhuangzi-1889)).
 
 ---
 
 ## Criticism
 
-**He saw Heaven and not the human.** Zhuangzi was blinded by Heaven and did not know man, said [Xunzi](#xunzi-1928) (ch. 21).
+**Heaven and the human.** Zhuangzi was blinded by Heaven and did not know man, said [Xunzi](#xunzi-1928) (ch. 21). For Xunzi order comes from what people do, and not from nature.
 
-**Nothing could be condemned.** Whoever holds no judgement better than another would have to stay indifferent even to the worst wrongs: so runs an objection that Hansen reports, citing Bryan Van Norden. Hansen answers that the book pleads for tolerance, not for indifference ([Hansen](#hansen-2024)).
+**Judging wrongs.** Whoever holds no judgement better than another would have to stay indifferent even to the worst wrongs: so runs an objection that Hansen reports, citing Bryan Van Norden. Hansen answers that the book pleads for tolerance, not for indifference ([Hansen](#hansen-2024)).
 
 ---
 

@@ -18,19 +18,15 @@ summary: "David Wolpert is an American physicist who proves what learning, predi
 
 ## Learning and search
 
-**The No Free Lunch theorems.** Averaged over all possible problems, every algorithm does equally well, so one that does better on some does worse on others. He proved this for learning from data, measured on cases not yet seen ([1996](#wolpert-1996)), and, with William Macready, for search ([1997](#wolpert-1997)). He had published a first version of the result on learning in 1992, and Cullen Schaffer published another in 1994 ([Sterkenburg and Grünwald](#sterkenburg-2021)).
+**The No Free Lunch theorems.** Averaged over all possible problems, every algorithm does equally well, so one that does better on some does worse on others. Wolpert proved this for learning from data, measured on cases not yet seen ([1996](#wolpert-1996)), and, with William Macready, for search ([1997](#wolpert-1997)). Counting all problems equally is only a tool, he holds, and "in no sense" a recommendation. What counts is how well an algorithm fits the problems it meets. He sees in the theorems the *problem of induction* of [Hume](/positioning/persons/h/hume/), the doubt whether what has been seen tells us anything about what has not ([2020](#wolpert-2020)).
 
-**An algorithm must fit its problems.** Counting all problems equally is only a tool, Wolpert holds, and "in no sense" advice to do so. What counts, for him, is how well an algorithm fits the problems it meets. He sees in the theorems [Hume](/positioning/persons/h/hume/)'s *problem of induction* ([2020](#wolpert-2020)).
-
-**Stacked generalization** is letting a further model learn from the outputs of several ([1992](#wolpert-1992)).
+**Stacked generalization** does not choose one learning method but combines several. A further model learns from their outputs how to put them together ([1992](#wolpert-1992)).
 
 ---
 
 ## Physics of computation
 
-**The thermodynamics of computation** asks what computing must cost in energy. [Landauer](/positioning/persons/l/landauer/) had argued that erasing a bit costs at least a certain amount. The older theory, Wolpert points out, was built on the physics of systems in balance (*equilibrium*), while real computers work far from it. The newer physics of small fluctuating systems (*stochastic thermodynamics*) makes it possible to ask what a whole circuit or a Turing machine costs ([2019](#wolpert-2019)).
-
-**Waste depends on the starting states.** How much energy a process wastes depends on the states it is started from, he showed [with Kolchinsky](#kolchinsky-2017) (2017).
+**The thermodynamics of computation** asks what computing must cost in energy. [Landauer](/positioning/persons/l/landauer/) had argued that erasing a bit costs at least a certain amount of heat. The older theory, Wolpert points out, was built on the physics of systems in balance (*equilibrium*), while real computers work far from it. The newer physics of small fluctuating systems (*stochastic thermodynamics*) makes it possible to ask what a whole circuit or computer costs ([2019](#wolpert-2019)). How much energy a process wastes depends also on the states it is started from, he showed with Kolchinsky ([2017](#kolchinsky-2017)); more is told under [Kolchinsky](/positioning/persons/k/kolchinsky/).
 
 ---
 
@@ -38,13 +34,13 @@ summary: "David Wolpert is an American physicist who proves what learning, predi
 
 **The limits of inference.** Whatever observes, predicts or remembers, he argued, has the same mathematical form, an *inference device*. For each there is something it cannot infer, whatever the laws of physics, and two such devices that can be set up independently of each other cannot each infer the other. So even in a clockwork universe the future cannot always be predicted without error ([2008](#wolpert-2008)).
 
-**Semantic information.** With [Kolchinsky](/positioning/persons/k/kolchinsky/) he proposed that information means something to a system when the system needs it to go on existing, with no goal set from outside ([2018](#kolchinsky-2018)).
+**Semantic information.** With Kolchinsky he proposed that information means something to a system when the system needs it to go on existing, with no goal set from outside ([2018](#kolchinsky-2018)). More is told under [Kolchinsky](/positioning/persons/k/kolchinsky/).
 
 ---
 
 ## Criticism
 
-**Learning methods can be justified.** From the theorems it has been concluded that all learning methods are equally without justification. [Tom Sterkenburg and Peter Grünwald](#sterkenburg-2021) (2021) object that this treats a method as working from data alone. Many also ask for a model, and relative to that model they can be justified. An even average over all problems, they add, comes close to assuming that nothing can be learned.
+**The justification of learning methods.** From the theorems it has been concluded that all learning methods are equally without justification. [Tom Sterkenburg and Peter Grünwald](#sterkenburg-2021) (2021) object that this treats a method as working from data alone. Many methods also need a model, a set of assumptions about the data, and relative to that model they can be justified. An even average over all problems, they add, comes close to assuming that nothing can be learned.
 
 ---
 

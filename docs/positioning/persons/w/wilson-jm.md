@@ -24,15 +24,13 @@ summary: "Jessica Wilson is an American philosopher who asks how something can d
 
 **Powers** are what a property contributes to what happens. Because it is magnetic a magnet draws pins, and because it is heavy it falls. Wilson means no more by the word. Even whoever holds that properties are not made up of powers (a *categoricalist*) can accept this ([2015](#wilson-2015)).
 
-**Weak emergence** is having some of the powers of one's base and not all of them (a *proper subset* of powers). This is what makes the dependent thing distinct from its base. My thirst would have moved my hand even if it had rested on a somewhat different state of the brain, and what else that state can do makes no difference to what the thirst does. Weak emergence fits *physicalism*, the view that everything depends completely on the physical. She set the idea out in [1999](#wilson-1999). For physicalism, she argued there, it is too little that the mental never varies without the physical (*supervenience*). Every power of the mental must also be a power of its physical base. She credits Michael Watkins with the idea, and Sydney Shoemaker developed it at the same time ([2015](#wilson-2015)).
+**Weak emergence** is having some of the powers of one's base and not all of them (a *proper subset* of powers). This, for Wilson, is what makes the dependent thing distinct from its base. My thirst would have moved my hand even if it had rested on a somewhat different state of the brain, and what else that state can do makes no difference to what the thirst does. Weak emergence fits *physicalism*, the view that everything depends completely on the physical. She set the idea out in [1999](#wilson-1999). For physicalism, she argued there, it is too little that the mental never varies without the physical (*supervenience*). Every power of the mental must also be a power of its physical base. Sydney Shoemaker developed the idea at the same time ([2015](#wilson-2015)).
 
-**Strong emergence** is having at least one power that the base lacks. Physicalism would then be false. Many think this unscientific, and Wilson does not. Physicists, she answers, have assumed new forces before, when their calculations did not fit what was observed. Whether there is one that appears only in complex things is for her an open question.
+**Degrees of freedom** are the independent numbers that one needs to state the condition of a thing. Two balls that move freely need six for their places, and joined by a rod they need five. A large thing may lack degrees of freedom that its smallest parts have. This gives another way to say why the large thing is distinct from its parts ([2010a](#wilson-2010)).
 
-**Two forms, and no more.** These two are for Wilson the only ways in which something can be dependent and independent at once ([2024a](#wilson-2024)). How this stands beside other accounts is told under [the philosophical debate on emergence](/positioning/subjects/e/emergence/the-principals/).
+**Strong emergence** is having at least one power that the base lacks. Physicalism would then be false. Many think this unscientific, and Wilson does not. Physicists, she answers, have assumed new forces before, when their calculations did not fit what was observed. Whether there is one that appears only in complex things is for her an open question. Weak and strong emergence are for Wilson the only ways in which something can be dependent and independent at once ([2024a](#wilson-2024)). How this stands beside other accounts is told under [the philosophical debate on emergence](/positioning/subjects/e/emergence/the-principals/).
 
 **What is emergent.** Among complex systems, ordinary objects, consciousness and free will there are in her view cases that are plausibly weakly emergent. For free will she sees good reason to accept the strong kind. We experience ourselves as choosing freely, and may trust this experience as long as nothing speaks against it. The well-known experiments in which brain activity comes before the reported decision do not refute it, she argues, because the choice and the activity may begin together ([2024a](#wilson-2024)).
-
-**Degrees of freedom** are the independent numbers that one needs to state the condition of a thing. Two balls that move freely need six for their places, and joined by a rod they need five. A large thing may lack degrees of freedom that its smallest parts have, such as *spin*. This gives another way to say why the large thing is distinct from its parts ([2010a](#wilson-2010)).
 
 ---
 
@@ -44,15 +42,15 @@ summary: "Jessica Wilson is an American philosopher who asks how something can d
 
 **Hume's Dictum** is the principle that there are no necessary connections between distinct things. It comes from [David Hume](/positioning/persons/h/hume/), and many build on it. Wilson asks why one should believe it, and finds few good arguments ([2010b](#wilson-2010b)).
 
-**Against grounding.** Some philosophers explain dependence by one general relation, *grounding*. We need to know how one thing depends on another, answers Wilson, for instance whether as whole and part, or as red and scarlet. Once this has been said, there is no work left for grounding ([2014](#wilson-2014b)).
+**Grounding.** Some philosophers explain dependence by one general relation, *grounding*. We need to know how one thing depends on another, answers Wilson, for instance whether as whole and part, or as red and scarlet. Once this has been said, there is no work left for grounding ([2014](#wilson-2014b)).
 
 ---
 
 ## Criticism
 
-**Emergence or reduction.** If all the powers of the thirst belong to the brain too, asks [Alyssa Ney](#ney-2022) (2022), why call it something more? There is thirst, but on this account nothing in it goes beyond physics. Whoever denies the independence that things appear to have must give the reasons, replies [Wilson](#wilson-2024).
+**Emergence or reduction.** If all the powers of the thirst belong to the brain too, asks [Alyssa Ney](#ney-2022) (2022), why call it something more? There is thirst, she grants, but on this account nothing in it goes beyond physics. Whoever denies the independence that things appear to have must give the reasons, replies [Wilson](#wilson-2024).
 
-**Without counting powers.** That the hand is not moved twice can be seen without counting powers, holds [Karen Bennett](#bennett-2024) (2024). One asks whether the hand would still have moved if the thirst had been there without the state of the brain, or the state without the thirst.
+**Two causes of one effect.** That the hand is not moved twice can be seen without counting powers, holds [Karen Bennett](#bennett-2024) (2024). One asks whether the hand would still have moved if the thirst had been there without the state of the brain, or the state without the thirst.
 
 **Evidence for strong emergence.** For older theories of this kind there was never the slightest evidence, wrote [Brian McLaughlin](#mclaughlin-1992) (1992). In [2024](#mclaughlin-2024) he added that a force which belongs to a complicated whole would overturn our best physics, in which fields act on each other only at single points. This physics leaves the matter open, answers [Wilson](#wilson-2024b).
 

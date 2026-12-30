@@ -24,7 +24,7 @@ summary: "V. C. Wynne-Edwards was a British zoologist who held that animals keep
 
 **Conventional substitutes** are what animals compete for in place of food, "e.g. territory or social position" ([1959](#wynne-edwards-1959)). There are only so many territories, and those who get none go without young. So numbers, in his view, stop rising before hunger stops them.
 
-**Epideictic displays** are gatherings by which animals show one another how many they are. The word is Wynne-Edwards's own. It means literally "meant for display", and in Greek it also suggested the presenting of a sample ([F. W. Braestrup](#braestrup-1963), 1963). Starlings, for example, gather in great flocks in the evening before they roost. The more crowded it is, he held, the keener the contest. Then, on his account, some animals move away or fewer young are born, so that the display works like a census.
+**Epideictic displays** are gatherings by which animals show one another how many they are. The word, his own, means "meant for display". Starlings, for example, gather in great flocks in the evening before they roost. The more crowded it is, he held, the keener the contest. Then, on his account, some animals move away or fewer young are born, so that the display works like a census.
 
 ---
 
@@ -32,9 +32,7 @@ summary: "V. C. Wynne-Edwards was a British zoologist who held that animals keep
 
 **Group selection** is selection between groups, in which some last and others die out. Wynne-Edwards needed it to explain restraint, since a bird that goes without young loses by it while the others gain. A group that eats up its food dies out, he argued, and one that holds back lives on and takes its place. Where the good of the single animal and the future of the group conflict, group selection "is bound to win" (quoted by [Mark Borrello](#borrello-dsb)). He meant local groups within a species, and not the species as a whole.
 
-**The later version.** In 1978 he accepted the opinion of his critics that no believable model of such selection can be made ([1978](#wynne-edwards-1978)). In [*Evolution through Group Selection*](#wynne-edwards-1986) (1986) he returned to the idea. Now he held that selection between animals and selection between groups need not pull against each other. He had come to think that his theory agreed with the early models of [Sewall Wright](/positioning/persons/w/wright/). This version was not generally accepted either ([Borrello](#borrello-dsb)).
-
-**Multilevel selection** is the later theory of [David Sloan Wilson](/positioning/persons/w/wilson-ds/) and [Elliott Sober](#sober-1998) (1998). It does not assume that groups are adapted, but weighs in each case what is gained within a group against what is gained between groups. How the debate went on is told on David Sloan Wilson's page.
+**The later version.** In 1978 he accepted the opinion of his critics that no believable model of such selection can be made ([1978](#wynne-edwards-1978)). In [*Evolution through Group Selection*](#wynne-edwards-1986) (1986) he returned to the idea. Now he held that selection between animals and selection between groups need not pull against each other. He had come to think that his theory agreed with the early models of [Sewall Wright](/positioning/persons/w/wright/). This version was not generally accepted either ([Borrello](#borrello-dsb)). The thought returned in another form as *multilevel selection*, in the work of [David Sloan Wilson](/positioning/persons/w/wilson-ds/) and [Elliott Sober](#sober-1998) (1998), and is told on Wilson's page.
 
 ---
 
@@ -42,16 +40,15 @@ summary: "V. C. Wynne-Edwards was a British zoologist who held that animals keep
 
 **Subversion from within**, as [Richard Dawkins](#dawkins-1976) (1976) called it, is the spread of selfish animals inside a group that holds back. It is the usual objection. One animal that does not hold back will have more young than the others, and so will its young. Its kind would probably take over long before the group died out ([Samir Okasha](#okasha-2013)). [John Maynard Smith](#maynard-smith-1964) (1964) granted that behaviour may regulate numbers, but doubted that selection between groups could bring this about.
 
-**Possible but weak.** Something is an adaptation of a group only if groups were selected for it, argued [George C. Williams](#williams-1966) (1966). On this principle he and Wynne-Edwards agree. They differ about the facts. For Williams selection between groups is possible but nearly always too weak. And where the advantage of single animals or genes explains a behaviour, he held, this simpler explanation is to be preferred (*parsimony*).
+**The strength of group selection.** Something is an adaptation of a group only if groups were selected for it, argued [George C. Williams](#williams-1966) (1966). Wynne-Edwards agreed. But for Williams selection between groups is possible but nearly always too weak. And where the advantage of single animals or genes explains a behaviour, he held, this simpler explanation is to be preferred (*parsimony*).
 
-**Benefit and selection** were mixed up by both sides, finds the philosopher [Elisabeth Lloyd](#lloyd-2024). That something is good for a group, she argues, does not show that it evolved because groups were selected. Nor did the criticism show that groups cannot be selected, and later experiments, she notes, found that they can.
+**Two questions.** Both sides mixed up two questions, finds the philosopher [Elisabeth Lloyd](#lloyd-2024): whether groups are selected, and whether groups come to have adaptations of their own. The first can happen, she argues, without the second. So the criticism did not show that groups cannot be selected, and later experiments, she notes, found that they can.
 
 ---
 
 ## References
 
 - <span id="borrello-dsb"></span>**Borrello, Mark E.** [Wynne-Edwards, Vero Copner](https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/wynne-edwards-vero-copner). *Complete Dictionary of Scientific Biography*.
-- <span id="braestrup-1963"></span>**Braestrup, F. W.** (1963). [The functions of communal displays](https://pub.dof.dk/artikler/1223/download/doft-57-1963-133-142-the-functions-of-communal-displays). *Dansk Ornitologisk Forenings Tidsskrift* 57: 133–142.
 - <span id="dawkins-1976"></span>**[Dawkins, Richard](/positioning/persons/d/dawkins/)** (1976). *The Selfish Gene*. Oxford: Oxford University Press.
 - <span id="lack-1954"></span>**[Lack, David](https://en.wikipedia.org/wiki/David_Lack)** (1954). *The Natural Regulation of Animal Numbers*. Oxford: Clarendon Press.
 - <span id="lloyd-2024"></span>**[Lloyd, Elisabeth](https://en.wikipedia.org/wiki/Elisabeth_Lloyd)** (2024). [Units and levels of selection](https://plato.stanford.edu/entries/selection-units/). *Stanford Encyclopedia of Philosophy* (first published 22 August 2005; substantive revision 12 June 2024).
@@ -63,3 +60,7 @@ summary: "V. C. Wynne-Edwards was a British zoologist who held that animals keep
 - <span id="wynne-edwards-1962"></span>**Wynne-Edwards, V. C.** (1962). *Animal Dispersion in Relation to Social Behaviour*. Edinburgh: Oliver and Boyd.
 - <span id="wynne-edwards-1978"></span>**Wynne-Edwards, V. C.** (1978). Intrinsic population control: an introduction. In F. J. Ebling and D. M. Stoddart (eds), *Population Control by Social Behaviour*. London: Institute of Biology.
 - <span id="wynne-edwards-1986"></span>**Wynne-Edwards, V. C.** (1986). *Evolution Through Group Selection*. Oxford: Blackwell Scientific.
+
+---
+
+See also: [After the Synthesis](/positioning/subjects/d/darwinism/after-the-synthesis/)

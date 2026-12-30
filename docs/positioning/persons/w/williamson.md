@@ -18,47 +18,29 @@ summary: "Timothy Williamson is a British philosopher who starts from knowledge:
 
 ## Knowledge
 
-**Knowledge first.** Philosophers had tried to build knowledge out of belief, truth and something more. He turned this round: knowledge is not made of other things, and belief is to be explained by it ([*Knowledge and its Limits*](#williamson-2000), 2000). We understand trying, he argues, by the case where one succeeds, and in the same way believing by the case where one knows ([2024](#williamson-2024)). A mere belief is for him "a kind of botched knowing" ([2000](#williamson-2000)). He does not deny that whoever knows also believes.
+**Knowledge first.** Philosophers had tried to build knowledge out of belief, truth and something more. Williamson turned this round: knowledge is not made of other things, and belief is to be explained by it ([*Knowledge and its Limits*](#williamson-2000), 2000). We understand trying, he argues, by the case where one succeeds, and in the same way believing by the case where one knows ([2024](#williamson-2024)). A mere belief is for him "a kind of botched knowing" ([2000](#williamson-2000)). He does not deny that whoever knows also believes. Knowing is for him a mental state of its own, and animals and small children can be in it ([1995](#williamson-1995)). There is no single simple argument for this view, note [Jonathan Ichikawa and Matthias Steup](#ichikawa-2026): its case is what it manages to explain.
 
-**A state of mind.** Knowing is for him a mental state of its own, not a belief plus a fact outside, and animals and small children can be in it ([1995](#williamson-1995); [2024](#williamson-2024)).
+**Evidence and assertion.** Knowledge then explains other things. A person's evidence, Williamson argued, is all that the person knows, and nothing else (*E = K*; [2000](#williamson-2000)). And one should say that something is so, on Williamson's account, only if one knows it (the *knowledge rule of assertion*; [1996](#williamson-1996)). Against the first of these [Thomas Kelly](#kelly-2014) objects that experience may be evidence too, even where it gives no knowledge.
 
-**Evidence is knowledge** (*E = K*): on his account a person's evidence is all that the person knows, and nothing else ([Thomas Kelly](#kelly-2014)).
+**Anti-luminosity.** A state is *luminous* if whoever is in it can know that they are. Hardly any state of mind is, he argues. Someone wakes up freezing and warms very slowly until noon. There are moments when she still feels cold but cannot know it, for a moment later the belief that she is cold would be false ([2000](#williamson-2000); [Amia Srinivasan](#srinivasan-2015)).
 
-**The knowledge rule of assertion.** One should say that something is so, he argued, only if one knows it ([1996](#williamson-1996)).
-
-**Anti-luminosity.** Hardly any state of mind, he argues, is always open to the one who is in it. Someone wakes up freezing and warms very slowly until noon. There are moments when she still feels cold but cannot know it, for a moment later the belief that she is cold would be false ([2000](#williamson-2000); [Amia Srinivasan](#srinivasan-2015)).
+**Knowing how.** Against [Ryle](/positioning/persons/r/ryle/), for whom it is an ability and not the knowledge of a truth, Williamson and Jason Stanley argued that knowing how is a kind of knowing that: someone who knows how to ride a bicycle knows of some way that it is a way to ride ([2001](#stanley-2001)).
 
 ---
 
 ## Language and logic
 
-**Vagueness is ignorance.** There is an exact number of grains at which a heap stops being one, he holds, but we cannot know which. This is *epistemicism* ([*Vagueness*](#williamson-1994), 1994).
+**Epistemicism** is the view that vagueness is a kind of ignorance. There is an exact number of grains at which a heap stops being one, Williamson holds, but we cannot know which ([*Vagueness*](#williamson-1994), 1994). Critics ask how our loose use of a word could fix one exact number. Epistemicists answer that our decisions alone do not settle what words mean ([Roy Sorensen](#sorensen-2022)).
 
-**Knowing how.** Against [Ryle](/positioning/persons/r/ryle/), he and Jason Stanley argued that knowing how is a kind of knowing that: someone who knows how to ride a bicycle knows of some way that it is a way to ride ([2001](#stanley-2001)).
+**Charity** is the rule for understanding others. Where [Davidson](/positioning/persons/d/davidson/) would understand them so that they are mostly right, Williamson would understand them so that they know as much as possible ([2007](#williamson-2007)).
 
-**Charity** is the rule for understanding others. Where [Davidson](/positioning/persons/d/davidson/) would understand them so that they are mostly right, he would understand them so that they know as much as possible ([2007](#williamson-2007)).
-
-**Necessitism** says that everything there is exists necessarily, and so does everything there could be. On this view the child someone might have had is something, though not a living child ([*Modal Logic as Metaphysics*](#williamson-2013), 2013; [Christopher Menzel](#menzel-2025)).
+**Necessitism**, which he defends, says that everything there is exists necessarily, and so does everything there could be. On this view the child someone might have had is something, though not a living child ([*Modal Logic as Metaphysics*](#williamson-2013), 2013; [Christopher Menzel](#menzel-2025)).
 
 ---
 
 ## Philosophy
 
-**Anti-exceptionalism.** Most questions of philosophy, he argues, are about things and not about words or concepts, and philosophy comes to know in the ways we know elsewhere ([*The Philosophy of Philosophy*](#williamson-2007), 2007; [author's abstract](#williamson-2009); [Andrew Melnyk](#melnyk-2010)). He prefers the title "philosophy of philosophy" to "metaphilosophy", a word that to him suggests looking down on philosophy from above, as told under [metaphilosophy](/positioning/subjects/m/metaphilosophy/).
-
-**Thought experiments** need no special faculty of *intuition*, he argued: we judge what would be so, as we do every day ([2007](#williamson-2007)).
-
----
-
-## Criticism
-
-**No simple argument for knowledge first.** Its case is only what it manages to explain ([Jonathan Ichikawa and Matthias Steup](#ichikawa-2026)).
-
-**Experience may be evidence too**, even where it gives no knowledge, [Kelly](#kelly-2014) points out.
-
-**A miraculous sharp line.** To many it seems a miracle that our use of a word should fix one exact number. Epistemicists answer that our decisions alone do not settle what words mean ([Roy Sorensen](#sorensen-2022)).
-
-**The method is left open.** How reflection alone can find out truths about reality is not explained, [P. M. S. Hacker](#hacker-2009) objected.
+**Anti-exceptionalism.** Philosophy is on this view no exception among the sciences. Most questions of philosophy, Williamson argues, are about things and not about words or concepts, and philosophy comes to know in the ways we know elsewhere ([*The Philosophy of Philosophy*](#williamson-2007), 2007; [author's abstract](#williamson-2009); [Andrew Melnyk](#melnyk-2010)). Even thought experiments need, on his account, no special faculty of *intuition*: we judge what would be so, as we do every day ([2007](#williamson-2007)). How reflection alone can find out truths about reality is then not explained, [P. M. S. Hacker](#hacker-2009) objected. Williamson prefers the title "philosophy of philosophy" to "metaphilosophy", a word that to him suggests looking down on philosophy from above, as told under [metaphilosophy](/positioning/subjects/m/metaphilosophy/).
 
 ---
 

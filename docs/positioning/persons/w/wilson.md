@@ -20,9 +20,9 @@ summary: "Edward O. Wilson was an American biologist who studied ants, argued th
 
 **Chemical communication.** Ants signal to one another by scents (*pheromones*). In [1959](#wilson-1959) Wilson showed by experiment that the fire ant lays its trail from a gland at its sting.
 
-**Character displacement.** Two similar species differ more where they live together than where each lives alone, Wilson and William Brown observed ([1956](#brown-1956)).
+**Island biogeography.** With [Robert MacArthur](/positioning/persons/m/macarthur/), Wilson argued that the number of species on an island is a balance between those that arrive and those that die out ([1963](#macarthur-1963); [1967](#macarthur-1967)). With Daniel Simberloff he tested it on small mangrove islands ([1969](#simberloff-1969)). More is told under MacArthur.
 
-**Island biogeography.** With [Robert MacArthur](/positioning/persons/m/macarthur/), Wilson argued that the number of species on an island is a balance between those that arrive and those that die out ([1963](#macarthur-1963); [1967](#macarthur-1967)). With Daniel Simberloff he tested it on small mangrove islands ([1969](#simberloff-1969)).
+**Character displacement**, which he described with William Brown, means that two similar species differ more where they live together than where each lives alone ([1956](#brown-1956)).
 
 ---
 
@@ -30,37 +30,30 @@ summary: "Edward O. Wilson was an American biologist who studied ants, argued th
 
 **Sociobiology** is "the systematic study of the biological basis of all social behavior" ([*Sociobiology*](#wilson-1975), 1975). Social behaviour, Wilson argued, has been shaped by natural selection. The book draws on [Hamilton](/positioning/persons/h/hamilton/)'s *inclusive fitness*, which counts also the help given to relatives, and [Trivers](/positioning/persons/t/trivers/)'s *reciprocal altruism*. It ranges from corals and ants to apes, and its last chapter turns to people.
 
-**Human nature.** Aggression, sex roles and religion too, he proposed, have roots in evolution. Wilson thought the evidence overwhelming that genes have a part in some human behaviour, but he called many of his explanations preliminary ([1978](#wilson-1978)).
+**Human nature.** Aggression, sex roles and religion too, he proposed, have roots in evolution. Wilson thought the evidence overwhelming that genes have a part in some human behaviour, but he called many of his explanations preliminary ([1978](#wilson-1978)). With Charles Lumsden he argued that genes and culture shape each other (*gene–culture coevolution*; [1981](#lumsden-1981)).
 
-**Gene–culture coevolution.** With Charles Lumsden he argued that genes and culture shape each other, and that the genes keep culture "on a leash" ([1981](#lumsden-1981)).
-
-**Group selection.** Selection acts on groups as well as on individuals, Wilson held. Late in life he set selection among groups above kinship in the social insects ([*The Social Conquest of Earth*](#wilson-2012), 2012). The rival explanation is *kin selection*: helping relatives can spread, because they carry the same genes. By [2005](#wilson-2005) Wilson and Hölldobler saw group selection as what binds insect societies together, and kinship as perhaps more a result than a cause. With Martin Nowak and Corina Tarnita he argued that ordinary natural selection explains these societies more simply than kin selection does ([2010](#nowak-2010)). With [David Sloan Wilson](/positioning/persons/w/wilson-ds/) he set out selection at several levels ([2007](#wilson-2007)). The debate is told on [D. S. Wilson](/positioning/persons/w/wilson-ds/).
+**Group selection.** The societies of ants and bees, in which most members have no young of their own (*eusociality*), are often explained by *kin selection*: helping relatives can spread, because they carry the same genes. By [2005](#wilson-2005) Wilson and Hölldobler saw selection among groups as what binds these societies together, and kinship as perhaps more a result than a cause. With [David Sloan Wilson](/positioning/persons/w/wilson-ds/) he set out selection at several levels ([2007](#wilson-2007)). With Martin Nowak and Corina Tarnita he argued that ordinary natural selection explains insect societies more simply than kin selection does ([2010](#nowak-2010); [*The Social Conquest of Earth*](#wilson-2012), 2012). The debate that followed is told on D. S. Wilson's page.
 
 ---
 
 ## Knowledge and nature
 
-**Consilience** is the joining of knowledge. Facts and theories of different sciences link up, Wilson argued, and the humanities can join them ([1998](#wilson-1998)). The word comes from William Whewell.
+**Consilience**, a word of William Whewell's, is the joining of knowledge. Facts and theories of different sciences link up, Wilson argued, and the humanities can join them ([1998](#wilson-1998)).
 
 **Biophilia** is for Wilson people's "innate tendency to focus on life and lifelike processes" ([1984](#wilson-1984)). The word is older, and Wilson made it widely known.
 
-**Biodiversity** is the variety of living things. Wilson edited the volume *Biodiversity* ([1988](#wilson-1988)), and proposed leaving half of the Earth to nature ([*Half-Earth*](#wilson-2016), 2016).
+**Biodiversity** is the variety of living things. Wilson edited a volume of that name ([1988](#wilson-1988)), and proposed leaving half of the Earth to nature ([*Half-Earth*](#wilson-2016), 2016).
 
 ---
 
 ## Criticism
 
-**Sociobiology revives biological determinism**: it takes behaviour to be fixed by genes, and so the existing order to be given by nature, objected [a group of scientists, teachers, doctors and students](#allen-1975), among them [Stephen Jay Gould](/positioning/persons/g/gould/) and [Richard Lewontin](/positioning/persons/l/lewontin/) (1975). Wilson answered that he had said the opposite: what is so does not show what ought to be ([1975b](#wilson-1975b)).
-
-**The bold claims about people are not supported**, held [Philip Kitcher](/positioning/persons/k/kitcher/) ([1985](#kitcher-1985)). But the charge that Wilson held everything to be fixed by the genes is, for Kitcher, unfair.
-
-**The case against inclusive fitness rests on a misunderstanding**, replied [Patrick Abbot and 136 others](#abbot-2011) (2011). Inclusive fitness, they held, is as general as natural selection and well tested.
+**Biological determinism.** Sociobiology takes behaviour to be fixed by genes, and so the existing order to be given by nature, objected [a group of scientists, teachers, doctors and students](#allen-1975) (1975), among them [Stephen Jay Gould](/positioning/persons/g/gould/) and [Richard Lewontin](/positioning/persons/l/lewontin/). Wilson answered that he had said the opposite: what is so does not show what ought to be ([1975b](#wilson-1975b)). [Philip Kitcher](/positioning/persons/k/kitcher/) ([1985](#kitcher-1985)) found it unfair to say that Wilson held everything to be fixed by the genes, but judged that the bold claims about people are not supported. More is told under [after the Synthesis](/positioning/subjects/d/darwinism/after-the-synthesis/).
 
 ---
 
 ## References
 
-- <span id="abbot-2011"></span>**Abbot, Patrick** and 136 others (2011). [Inclusive fitness theory and eusociality](https://doi.org/10.1038/nature09831). *Nature* 471(7339): E1–E4.
 - <span id="allen-1975"></span>**Allen, Elizabeth**, Barbara Beckwith, Jon Beckwith and others, among them [Stephen Jay Gould](/positioning/persons/g/gould/) and [Richard Lewontin](/positioning/persons/l/lewontin/) (1975). [Against "Sociobiology"](https://www.nybooks.com/articles/1975/11/13/against-sociobiology/). *The New York Review of Books*, 13 November 1975.
 - <span id="brown-1956"></span>**Brown, William L., Jr.** and Edward O. Wilson (1956). [Character displacement](https://doi.org/10.2307/2411924). *Systematic Zoology* 5(2): 49–64.
 - <span id="holldobler-1990"></span>**[Hölldobler, Bert](https://en.wikipedia.org/wiki/Bert_H%C3%B6lldobler)** and Edward O. Wilson (1990). *The Ants*. Cambridge, MA: Belknap Press of Harvard University Press.

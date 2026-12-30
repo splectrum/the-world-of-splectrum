@@ -30,19 +30,17 @@ summary: "Ernst Zermelo was a German mathematician who gave set theory, on which
 
 ## Choosing without a rule
 
-**The axiom of choice** says that for any collection of sets, none of them empty and no two with a member in common, there is a set with exactly one member from each. [Russell](#russell-1919a) explained it with boots and socks. From endlessly many pairs of boots one can take one each by a rule: always the left. With socks no rule helps, since nothing tells the two apart. That there is still a set with one sock from each pair has to be assumed. Zermelo stated the principle in 1904, and made it an axiom in 1908. It is used everywhere in mathematics without hesitation, he said, and cannot be traced back to anything simpler.
+**The axiom of choice** says that for any collection of sets, none of them empty and no two with a member in common, there is a set with exactly one member from each. [Russell](#russell-1919a) explained it with boots and socks. From endlessly many pairs of boots one can take one each by a rule: always the left. With socks no rule helps, since nothing tells the two apart. That there is still a set with one sock from each pair has to be assumed. Zermelo stated the principle in 1904, and made it an axiom in 1908. It is used everywhere in mathematics without hesitation, he said, and cannot be traced back to anything simpler. One of its consequences is the *Banach–Tarski paradox* ([1924](#banach-1924)): a ball can be divided into a finite number of pieces that make two balls, each as large as the first. It is told under [Tarski](/positioning/persons/t/tarski/).
 
 **The well-ordering theorem** says that every set, however large, can be put in an order in which each part that is not empty has a first member. The numbers one, two, three and so on are in such an order already. With the negative numbers they are not, since there is no smallest. Georg Cantor had taken the theorem for a law of thought. Zermelo proved it in [1904](#zermelo-1904), by means of choice, and the two principles turned out to be equivalent ([Bell](#bell-jl-2021)).
 
-**Independence.** The axiom of choice can neither be refuted nor proved from the other axioms. [Kurt Gödel](/positioning/persons/g/godel/) showed in [1938](#godel-1938) that adding it brings in no contradiction that was not there before. Paul [Cohen](#cohen-1963) showed in 1963 that it does not follow from the others.
-
-**The Banach–Tarski paradox** says that, with choice, a ball can be divided into a finite number of pieces that make two balls of the same size as the first ([Stefan Banach and Alfred Tarski](#banach-1924), 1924).
+**Independence.** The axiom of choice can neither be refuted nor proved from the other axioms. [Kurt Gödel](/positioning/persons/g/godel/) showed in [1938](#godel-1938) that adding it brings in no contradiction that was not there before. [Paul Cohen](#cohen-1963) showed in 1963 that it does not follow from the others.
 
 ---
 
 ## Recurrence and the second law
 
-**The recurrence objection** says that no quantity which depends only on the state of a closed mechanical system can grow for ever, and so not *entropy* either ([1896a](#zermelo-1896)). By the second law of thermodynamics entropy never becomes less: heat goes from the warm to the cold and not back by itself. [Ludwig Boltzmann](/positioning/persons/b/boltzmann/) and others wanted to explain this from the motion of molecules. But by the *recurrence theorem* of [Henri Poincaré](/positioning/persons/p/poincare/) ([1890](#poincare-1890)) such a system comes back, again and again, as near as one likes to almost every state in which it has been. Either the law or the mechanical picture of heat has to be changed in principle, Zermelo concludes. He would sooner change the picture, since the law sums up a great deal of experience ([1896b](#zermelo-1896b)). Poincaré himself had drawn a similar conclusion in 1893 ([Uffink](#uffink-2007)).
+**The recurrence objection** says that in a closed mechanical system *entropy* cannot grow for ever ([1896a](#zermelo-1896)). By the second law of thermodynamics entropy never becomes less: heat goes from the warm to the cold and not back by itself. [Ludwig Boltzmann](/positioning/persons/b/boltzmann/) and others wanted to explain this from the motion of molecules. But by the *recurrence theorem* of [Henri Poincaré](/positioning/persons/p/poincare/) ([1890](#poincare-1890)) such a system comes back, again and again, as near as one likes to almost every state in which it has been. Either the law or the mechanical picture of heat has to be changed in principle, Zermelo concludes. He would sooner change the picture, since the law sums up a great deal of experience ([1896b](#zermelo-1896b)). Poincaré himself had drawn a similar conclusion in 1893 ([Uffink](#uffink-2007)).
 
 **Probability and direction.** Boltzmann [answered](#boltzmann-1896b) that the law holds only with overwhelming probability, and that the return takes longer than anybody can imagine. Zermelo granted that the return is far off. But why do we always see things go in the *one* direction? Probability, he argues, knows no before and after. If a rare state is probably followed by a more common one, a more common one probably also came before it. So whoever gets a direction out of it has put one in at the beginning ([1896b](#zermelo-1896b)). What is thought about this today is told in [the laws and the reduction](/positioning/subjects/t/thermodynamics/the-laws-and-the-reduction/).
 
@@ -50,7 +48,7 @@ summary: "Ernst Zermelo was a German mathematician who gave set theory, on which
 
 ## Chess
 
-**Zermelo's theorem** says that in chess one of three things is true: White can win whatever Black does, or Black can win whatever White does, or each can make sure of at least a draw ([1913](#zermelo-1913)). So a position has a value that does not depend on how good the players are. Only we do not know which of the three holds. If we knew, says Zermelo, chess would no longer be a game. This is usually taken as the first theorem of *game theory* ([Ulrich Schwalbe and Paul Walker](#schwalbe-2001), 2001), which von Neumann later built up.
+**Zermelo's theorem**, as it is now usually stated, says that in chess one of three things is true: White can win whatever Black does, or Black can win whatever White does, or each can make sure of at least a draw ([1913](#zermelo-1913)). So a position has a value that does not depend on how good the players are. Only we do not know which of the three holds. If we knew, says Zermelo, chess would no longer be a game. This is usually taken as the first theorem of *game theory* ([Ulrich Schwalbe and Paul Walker](#schwalbe-2001), 2001), which von Neumann later built up.
 
 ---
 
@@ -58,7 +56,7 @@ summary: "Ernst Zermelo was a German mathematician who gave set theory, on which
 
 **Choice without definition.** Whoever says that he picks, but gives no rule, has not defined what he gets, objected [Émile Borel](#borel-1905) (1905). Zermelo [replied](#zermelo-1908a) in 1908 that this is just why an axiom is needed: if a rule could be given, there would be no need of one.
 
-**Consistency.** Zermelo has not shown that his axioms are free of contradiction, objected [Poincaré](#poincare-1909) in 1909. He has built a wall to keep the intruders out, but has not looked whether there are some inside.
+**Consistency.** Zermelo has not shown that his axioms are free of contradiction, objected [Poincaré](#poincare-1909) in 1909. He has built a wall to keep the intruders out, Poincaré said, but has not looked whether there are some inside.
 
 **What a property is.** A property must be *definite*, says Zermelo in the axiom of separation, but he does not say exactly what this means. [Fraenkel](#fraenkel-1922) (1922) and [Skolem](#skolem-1923) (1923) found this too vague. Skolem made it exact, as Hermann Weyl had already done in 1910: a property is what can be put in the formal language of the theory. Zermelo found this too narrow ([Hallett](#hallett-2013)).
 

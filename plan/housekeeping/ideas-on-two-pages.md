@@ -358,3 +358,19 @@ Paths under `docs/positioning/`; persons by name.
 | Moral luck | Bernard Williams, Nagel |
 | Thick concepts | Bernard Williams, Murdoch |
 | The tedium of immortality | Bernard Williams, `subjects/l/life/the-end-of-life` |
+| Group selection, Williams's principle and test | George C. Williams, D. S. Wilson, Wynne-Edwards, `subjects/d/darwinism/after-the-synthesis` |
+| Nowak, Tarnita and Wilson against inclusive fitness | D. S. Wilson, Hamilton, Edward O. Wilson |
+| The sociobiology controversy | Edward O. Wilson, `subjects/d/darwinism/after-the-synthesis` |
+| Island biogeography | Edward O. Wilson, MacArthur |
+| The cost of sex | George C. Williams, Maynard Smith |
+| Causal exclusion, the pigeon | Jessica Wilson, Kim, `subjects/e/emergence/the-principals` |
+| Understanding is not a mental process | Wittgenstein, `subjects/c/cognition/philosophy/core` |
+| The sceptical reading of rule-following | Wittgenstein, Kripke |
+| Philosophy as activity and therapy | Wittgenstein, `subjects/m/metaphilosophy/making-thought-clear` |
+| The thermodynamics of computation, waste and starting states | Wolpert, Kolchinsky, `subjects/t/thermodynamics/information-and-computation` |
+| Semantic information | Wolpert, Kolchinsky |
+| Drift against selection in large populations | Wright, Fisher |
+| The self without distance | Zahavi, Henry |
+| Decoherence and the single result | Zeh, Zurek, `subjects/e/evolution/time-evolution` |
+| The recurrence objection | Zermelo, Boltzmann, Poincaré, `subjects/t/thermodynamics/the-laws-and-the-reduction` |
+| The fish trap and the wheelwright | Zhuangzi, `subjects/m/metaphilosophy/beyond-words` |

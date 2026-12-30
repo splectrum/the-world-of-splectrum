@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Stephen Wolfram (1959–)"
 description: "Stephen Wolfram, physicist and computer scientist: cellular automata, rule 30, four classes, computational irreducibility, and his physics project."
-summary: "Stephen Wolfram is a physicist and computer scientist who argues that very simple rules can bring forth behaviour as complicated as nature's."
+summary: "Stephen Wolfram is a British-American physicist and computer scientist who argues that very simple rules can bring forth behaviour as complicated as nature's."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Wolfram
@@ -18,9 +18,7 @@ summary: "Stephen Wolfram is a physicist and computer scientist who argues that 
 
 ## Simple programs
 
-**A cellular automaton** is a row or a grid of cells, each of which changes step by step by one rule that looks at its neighbours. [John von Neumann](/positioning/persons/v/von-neumann/) had used such a grid for a machine that copies itself. Wolfram's papers of the 1980s helped to make the growing work on them known in science ([Francesco Berto and Jacopo Tagliabue](#berto-2023)).
-
-**Elementary cellular automata** are the simplest of them: a single row, two colours, and a rule that looks only at the cell and its two neighbours ([1983](#wolfram-1983)). There are 256 such rules, and Wolfram gave them the numbers that are still used.
+**A cellular automaton** is a row or a grid of cells, each of which changes step by step by one rule that looks at its neighbours. [John von Neumann](/positioning/persons/v/von-neumann/) had used such a grid for a machine that copies itself. Wolfram's papers of the 1980s helped to make the growing work on them known in science ([Francesco Berto and Jacopo Tagliabue](#berto-2023)). The simplest of them, the *elementary* ones, are a single row in two colours, with a rule that looks only at the cell and its two neighbours ([1983](#wolfram-1983)). There are 256 such rules, and Wolfram gave them the numbers that are still used.
 
 **Simple programs** is Wolfram's name for systems with very simple rules, such as cellular automata. He proposes to study nature by means of them ([*A New Kind of Science*](#wolfram-2002), 2002). What looks complicated need not have a complicated cause, he argues: a simple rule and a simple beginning can be enough. *Rule 30*, begun with one black cell, gives a pattern that looks largely random, and its middle column did not repeat in a million steps. Most of what is complicated in nature, he holds, comes about in this way.
 
@@ -37,7 +35,7 @@ Wolfram sorted them by eye. For [Christopher Langton](/positioning/persons/l/lan
 
 ## Computation
 
-**Universal computation** is the ability to compute whatever any computer can compute. A system that has it is called *Turing-complete*. In [1984](#wolfram-1984) Wolfram supposed that automata of the fourth class have it. He then thought the elementary rules too simple for it, but in 1985 he conjectured that one of them, *rule 110*, has it too. [Matthew Cook](#cook-2004) (2004), who had worked for him, proved this. So even a very small rule can do what any computer can.
+**Universal computation** is the ability to compute whatever any computer can compute. A system that has it is called *Turing-complete*. In [1984](#wolfram-1984) Wolfram supposed that automata of the fourth class have it. At that time he thought the elementary rules too simple for it, but in 1985 he conjectured that one of them, *rule 110*, has it too. [Matthew Cook](#cook-2004) (2004), who had worked for him, proved this. So even a very small rule can do what any computer can.
 
 **Computational irreducibility** means that there is no short way to what a system will do: one has to follow it step by step ([1985](#wolfram-1985)). For a single planet circling a star a formula gives the place in a million years. For a system that can itself act as a universal computer, Wolfram argued, there is no such formula in general. He suggested that irreducibility is common in physics, also in systems that are not universal computers. It is not the same as chaos. In chaos prediction fails because the beginning is never known exactly. In an irreducible system everything may be known, and there is still no short way.
 
@@ -47,21 +45,21 @@ Wolfram sorted them by eye. For [Christopher Langton](/positioning/persons/l/lan
 
 ## The Wolfram Physics Project
 
-**The universe as a hypergraph.** A *hypergraph* is a net of points and relations, in which one relation may join more than two points. The universe is such a net, Wolfram has proposed since [2020](#wolfram-2020b), and one simple rule changes it by replacing small pieces by others, again and again ([project](https://www.wolframphysics.org/)). Space, he holds, is what the net looks like on a large scale, and time is the repeated use of the rule. The rule for our universe was not yet known, he wrote then.
+**The hypergraph model.** A *hypergraph* is a net of points and relations, in which one relation may join more than two points. The universe is such a net, Wolfram has proposed since [2020](#wolfram-2020b), and one simple rule changes it by replacing small pieces by others, again and again. Space, he holds, is what the net looks like on a large scale, and time is the repeated use of the rule. The rule for our universe was not yet known, he wrote then.
 
 **Causal invariance** means that the order in which the rule is applied makes no difference to which events cause which. From this Wolfram wants to derive the theory of relativity. [Jonathan Gorard](#gorard-2020) (2020) has derived equations of relativity for such nets, assuming, among other things, causal invariance and a constant number of dimensions.
 
-**The multiway graph** holds everything that can happen when the rule may be applied in different places. From it Wolfram wants to derive quantum mechanics ([2020](#wolfram-2020b)).
+**The multiway graph.** When the rule may be applied in different places, more than one thing can happen. Everything that can happen forms this graph, and from it Wolfram wants to derive quantum mechanics ([2020](#wolfram-2020b)). All possible rules, followed in all possible ways, together make up what he calls the *ruliad* ([2021](#wolfram-2021)).
 
 ---
 
 ## Criticism
 
-**No complicated thing explained.** As far as he could tell, objected the physicist [Steven Weinberg](#weinberg-2002) (2002), not one complicated thing in the real world is convincingly explained by Wolfram's computer experiments. And the principle of computational equivalence is for him too vague to be proved.
+**What the experiments explain.** As far as he could tell, objected the physicist [Steven Weinberg](#weinberg-2002) (2002), not one complicated thing in the real world is convincingly explained by Wolfram's computer experiments. And the principle of computational equivalence is for him too vague to be proved.
 
-**A coarser view can be enough.** Even where there is no short way, one can often predict something if one does not ask for every detail, found [Navot Israeli and Nigel Goldenfeld](#israeli-2004) (2004). They put several cells together and looked only at these blocks (*coarse-graining*). Many complicated rules then turned into simpler ones.
+**Coarse-graining.** Even where there is no short way, one can often predict something if one does not ask for every detail, found [Navot Israeli and Nigel Goldenfeld](#israeli-2004) (2004). They put several cells together and looked only at these blocks. Many complicated rules then turned into simpler ones.
 
-**Fitted to what is known.** The physics project is so pliable that it can be made to fit whatever one finds, objected the computer scientist Scott Aaronson. Gorard, who worked on the project with Wolfram, answered that for now it is indeed fitted to what is known, so that the search can be orderly later (both quoted by [Adam Becker](#becker-2020), 2020).
+**Testing the project.** The physics project is so pliable that it can be made to fit whatever one finds, objected the computer scientist Scott Aaronson. Gorard, who worked on the project with Wolfram, answered that for now it is indeed fitted to what is known, so that the search can be orderly later (both quoted by [Adam Becker](#becker-2020), 2020).
 
 ---
 
@@ -78,7 +76,8 @@ Wolfram sorted them by eye. For [Christopher Langton](/positioning/persons/l/lan
 - <span id="wolfram-1985"></span>**Wolfram, Stephen** (1985). [Undecidability and intractability in theoretical physics](https://doi.org/10.1103/PhysRevLett.54.735). *Physical Review Letters* 54(8): 735–738.
 - <span id="wolfram-2002"></span>**Wolfram, Stephen** (2002). [*A New Kind of Science*](https://www.wolframscience.com/nks/). Champaign, IL: Wolfram Media.
 - <span id="wolfram-2020b"></span>**Wolfram, Stephen** (2020). [Finally we may have a path to the fundamental theory of physics… and it's beautiful](https://writings.stephenwolfram.com/2020/04/finally-we-may-have-a-path-to-the-fundamental-theory-of-physics-and-its-beautiful/). *Stephen Wolfram Writings*, 14 April.
+- <span id="wolfram-2021"></span>**Wolfram, Stephen** (2021). [The concept of the ruliad](https://writings.stephenwolfram.com/2021/11/the-concept-of-the-ruliad/). *Stephen Wolfram Writings*, 10 November 2021.
 
 ---
 
-See also: [Complex adaptive systems: disputes and neighbours](/positioning/subjects/c/complex-adaptive-systems/disputes-and-neighbours/) · [Zenil](/positioning/persons/z/zenil/)
+See also: [Complex adaptive systems: disputes and neighbours](/positioning/subjects/c/complex-adaptive-systems/disputes-and-neighbours/)

@@ -18,7 +18,7 @@ summary: "David Wong is an American philosopher for whom there is more than one 
 
 ## Relativism and pluralism
 
-**Pluralistic relativism.** There is no single true morality, but there are also moralities that are not true. Wong defends this position between two others: *universalism*, which holds that only one morality is true, and the view that all are equally so. He calls it a moderate form of relativism or a strong form of [pluralism](/positioning/subjects/p/pluralism/) ([2023](#wong-2023)). It is relativism in the sense of his teacher Harman, and pluralism in that it holds both the basic values and the true moralities to be several ([Gowans](#gowans-2007)). The main statement is [*Natural Moralities*](#wong-2006) (2006). He compares a morality with a bridge: people build it, there are many good ways to do so, but not every bridge carries ([interview](#wong-interview)).
+**Pluralistic relativism.** There is no single true morality, but there are also moralities that are not true. Wong defends this position between two others: *universalism*, which holds that only one morality is true, and the view that all are equally so. He calls it a moderate form of relativism or a strong form of [pluralism](/positioning/subjects/p/pluralism/) ([2023](#wong-2023)). It is relativism in the sense of his teacher Harman, for whom what is right depends on the morality one shares, and pluralism in that it holds both the basic values and the true moralities to be several ([Gowans](#gowans-2007)). The main statement is [*Natural Moralities*](#wong-2006) (2006). He compares a morality with a bridge: people build it, there are many good ways to do so, but not every bridge carries ([interview](#wong-interview)).
 
 **The universal constraints.** What rules some moralities out comes from two sources. One is the *function of morality*: it promotes cooperation without relying on force, and brings order into a person's own motives. The other is *human nature*: people are partly self-interested and partly concerned for others, and they need close relationships. From this follow requirements that every adequate morality has to meet ([interview](#wong-interview); [Gowans](#gowans-2026)). *Reciprocity* is one: good is returned for good. *Justifiability to the governed* is another: that some people are subordinate to others must not be defended with falsehoods, such as that they are inferior by nature. The third is *accommodation*, below. Together they are too broad to leave only one morality.
 
@@ -40,8 +40,6 @@ summary: "David Wong is an American philosopher for whom there is more than one 
 
 **Comparative philosophy.** Wong lets Chinese philosophers take part in present debates. From [Zhuangzi](/positioning/persons/z/zhuangzi/) he takes the frog in the well, proud of its small world until it hears of the sea, as a warning against stopping too soon with one right answer. From Confucius he takes the thought that harmony is not agreement, and finds in it a Confucian ground for free speech: a minister who is to tell his ruler openly that he is wrong needs protection in doing so ([interview](#wong-interview)).
 
-He wrote the *Stanford Encyclopedia* entries on [comparative philosophy](#wong-2024) and on [Chinese ethics](#wong-2023b). The second reports a doubt about the Mohists. Their *jian ai*, inclusive care, was read by Mencius as equal concern for everyone, and some recent scholars question whether they meant care that is equal.
-
 ---
 
 ## Criticism
@@ -57,8 +55,6 @@ Gowans ([2007](#gowans-2007)) objects that one and the same morality can give di
 - <span id="wong-1984"></span>**Wong, David B.** (1984). [*Moral Relativity*](https://doi.org/10.1525/9780520335028). Berkeley: University of California Press.
 - <span id="wong-2006"></span>**Wong, David B.** (2006). [*Natural Moralities: A Defense of Pluralistic Relativism*](https://doi.org/10.1093/0195305396.001.0001). New York: Oxford University Press.
 - <span id="wong-2023"></span>**Wong, David B.** (2023a). [*Moral Relativism and Pluralism*](https://doi.org/10.1017/9781009043496). Cambridge: Cambridge University Press.
-- <span id="wong-2023b"></span>**Wong, David** (2023b). [Chinese ethics](https://plato.stanford.edu/entries/ethics-chinese/). *Stanford Encyclopedia of Philosophy* (first published 10 January 2008; substantive revision 10 August 2023).
-- <span id="wong-2024"></span>**Wong, David** (2024). [Comparative philosophy: Chinese and Western](https://plato.stanford.edu/entries/comparphil-chiwes/). *Stanford Encyclopedia of Philosophy* (first published 31 July 2001; substantive revision 5 September 2024).
 - <span id="wong-interview"></span>**Wong, David B.** (n.d.). [The pluralist](https://www.3-16am.co.uk/articles/the-pluralist). Interview by Richard Marshall. *3:16*.
 
 ---

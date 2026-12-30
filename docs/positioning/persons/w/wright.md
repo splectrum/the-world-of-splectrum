@@ -20,11 +20,9 @@ summary: "Sewall Wright was an American geneticist who helped to found the mathe
 
 **Population genetics** is the mathematical study of how the frequencies of genes change in populations. [Fisher](/positioning/persons/f/fisher/), [Haldane](/positioning/persons/h/haldane/) and Wright founded it in the 1920s and 1930s ([Samir Okasha](#okasha-2022)). Wright's main paper is "Evolution in Mendelian populations" ([1931](#wright-1931)). The wider history is told under [integration with genetics](/positioning/subjects/d/darwinism/integration-with-genetics/).
 
-**Genetic drift** is the change of a gene's frequency by chance. It happens in every generation, most strongly in small populations, and over many generations it can bring about large changes ([Roberta Millstein](#millstein-2016)). Wright gave it an essential part in evolution. He calculated how frequencies spread out under selection, mutation, migration and chance ([1931](#wright-1931)), and later used a *diffusion equation* for this ([1945](#wright-1945)).
+**Genetic drift** is the change of a gene's frequency by chance. It happens in every generation, most strongly in small populations, and over many generations it can bring about large changes ([Roberta Millstein](#millstein-2016)). Wright gave it an essential part in evolution. He calculated how frequencies spread out under selection, mutation, migration and chance ([1931](#wright-1931)).
 
-**The inbreeding coefficient** measures how far mating among relatives reduces the share of genes of which an individual carries two different forms. Wright extended it to divided populations (*F-statistics*) ([Robert Skipper](#skipper-dsb)).
-
-**Isolation by distance.** Since mates are found nearby, groups far apart can come to differ by chance where the local populations are small ([1943](#wright-1943); [Skipper](#skipper-dsb)).
+**The inbreeding coefficient** measures how far mating among relatives reduces the share of genes of which an individual carries two different forms. Wright extended it to divided populations, where it measures how far the parts differ from one another (*F-statistics*; [Robert Skipper](#skipper-dsb)). Since mates are found nearby, groups far apart can come to differ by chance where the local populations are small (*isolation by distance*; [1943](#wright-1943); [Skipper](#skipper-dsb)).
 
 ---
 
@@ -32,23 +30,19 @@ summary: "Sewall Wright was an American geneticist who helped to found the mathe
 
 **The adaptive landscape** is a picture in which all combinations of genes form a surface whose height is fitness. Selection takes a species up "to the nearest peak", but higher peaks may lie across valleys. The problem of evolution, for Wright, is how a species gets "from lower to higher peaks" ([1932](#wright-1932)).
 
-**The shifting balance theory** holds that a species can best reach a higher peak when it is divided into many small groups that sometimes interbreed. Drift moves a group off its peak, and selection takes it up another. If that one is higher, the group grows and draws the species after it ([1932](#wright-1932)).
-
-**Selection between groups.** The spread of the more successful groups Wright called *intergroup selection*, and he held it far more effective than selection within a group ([1932](#wright-1932)).
+**The shifting balance theory** holds that a species can best reach a higher peak when it is divided into many small groups that sometimes interbreed. First drift moves a group off its peak. Then selection takes it up another. And third, if that one is higher, the group grows and draws the species after it. This *intergroup selection* Wright held far more effective than selection within a group ([1932](#wright-1932)).
 
 ---
 
 ## Method
 
-**Path analysis**, now used in the social sciences ([Skipper](#skipper-dsb)), is a way of working out how strong causes are. A diagram of arrows shows what is supposed to cause what, and from the measured correlations one calculates the strength of each path ([1921](#wright-1921)).
+**Path analysis** is a way of working out how strong causes are. A diagram of arrows shows what is supposed to cause what, and from the measured correlations one calculates the strength of each path ([1921](#wright-1921)). It is now used in the social sciences too ([Skipper](#skipper-dsb)).
 
 ---
 
 ## Criticism
 
-**Selection works best in large populations**, held [R. A. Fisher](/positioning/persons/f/fisher/), against Wright's small groups ([Millstein](#millstein-2016)).
-
-**Drift is often not needed.** The first two steps of the shifting balance can happen, but the third meets serious obstacles, and few findings are explained better by the theory than by plain selection, argued [Jerry Coyne, Nicholas Barton and Michael Turelli](#coyne-1997) (1997). [Michael Wade and Charles Goodnight](#wade-1998) (1998) are more favourable: small local groups do die out and arise anew in nature, and drift within them can give selection more to work on.
+**The shifting balance.** [R. A. Fisher](/positioning/persons/f/fisher/) held, against Wright's small groups, that selection works best in large populations ([Millstein](#millstein-2016)). The first two steps of the shifting balance can happen, but the third meets serious obstacles, and few findings are explained better by the theory than by plain selection, argued [Jerry Coyne, Nicholas Barton and Michael Turelli](#coyne-1997) (1997). [Michael Wade and Charles Goodnight](#wade-1998) (1998) are more favourable: small local groups do die out and arise anew in nature, and drift within them can give selection more to work on.
 
 ---
 
@@ -63,7 +57,6 @@ summary: "Sewall Wright was an American geneticist who helped to found the mathe
 - <span id="wright-1931"></span>**Wright, Sewall** (1931). [Evolution in Mendelian populations](https://doi.org/10.1093/genetics/16.2.97). *Genetics* 16(2): 97–159.
 - <span id="wright-1932"></span>**Wright, Sewall** (1932). The roles of mutation, inbreeding, crossbreeding, and selection in evolution. *Proceedings of the Sixth International Congress of Genetics* 1: 356–366 ([facsimile](http://www.esp.org/books/6th-congress/facsimile/contents/6th-cong-p356-wright.pdf)).
 - <span id="wright-1943"></span>**Wright, Sewall** (1943). [Isolation by distance](https://doi.org/10.1093/genetics/28.2.114). *Genetics* 28(2): 114–138.
-- <span id="wright-1945"></span>**Wright, Sewall** (1945). [The differential equation of the distribution of gene frequencies](https://doi.org/10.1073/pnas.31.12.382). *Proceedings of the National Academy of Sciences* 31(12): 382–389.
 
 ---
 
