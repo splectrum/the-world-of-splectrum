@@ -342,3 +342,19 @@ Paths under `docs/positioning/`; persons by name.
 | Species sorting | Vrba, Eldredge |
 | Inner speech, the zone of proximal development | Vygotsky, Piaget, `subjects/d/developmental-psychology` |
 | Literacy among the Vai | Vygotsky, Ong |
+| Life and alive, technology as life | Walker, `subjects/l/life/life-and-alive`, `subjects/a/assembly-theory/the-theory` |
+| The disputes about the assembly index | Walker, Cronin, Zenil, `subjects/a/assembly-theory` |
+| The Born rule from decision theory | David Wallace, Deutsch, Albert, Huw Price, Everett |
+| Gibbs and Boltzmann in statistical mechanics | David Wallace, `subjects/t/thermodynamics/what-entropy-is` |
+| Gravity and entropy | David Wallace, Penrose |
+| Survival of the fittest | Alfred Russel Wallace, Spencer, `subjects/d/darwinism/social-darwinism` |
+| The Wheeler–DeWitt equation | Wheeler, DeWitt |
+| Nuclear fission | Wheeler, Bohr |
+| The energy law, general and specific evolution | White, `subjects/e/evolution/the-stage-schemes` |
+| Bifurcation of nature, misplaced concreteness, creativity | Whitehead, `subjects/p/philosophy-of-organism` |
+| Jonas and Bertalanffy on feedback | Wiener, Jonas, Bertalanffy |
+| Wigner's friend | Wigner, Everett, `subjects/r/relational-quantum-mechanics` |
+| The unreasonable effectiveness of mathematics | Wigner, `subjects/l/language/formal-languages/mathematics-as-language` |
+| Moral luck | Bernard Williams, Nagel |
+| Thick concepts | Bernard Williams, Murdoch |
+| The tedium of immortality | Bernard Williams, `subjects/l/life/the-end-of-life` |

@@ -20,13 +20,11 @@ summary: "Benjamin Lee Whorf was an American fire-insurance engineer and linguis
 
 **Linguistic relativity** is his principle that people with very different languages do not get the same picture of the world from the same facts. Nature does not come to us already divided into things and events, he held; "we dissect nature along lines laid down by our native languages" ([1940](#whorf-1940); [*Language, Thought, and Reality*](#whorf-1956), 212–214). In Hopi, he wrote, *lightning*, *wave* and *flame* are verbs, since they last so briefly, while in English they are nouns.
 
-**Grammar, not just words.** What matters, for Whorf, is what a language makes its speakers express every time they speak ([1956](#whorf-1956), 139; [Barbara Scholz and others](#scholz-2026)).
-
-**Snow.** English, he wrote, uses one word where an Eskimo language has several ([1940](#whorf-1940)). This grew into a popular tale of dozens of words, and missed his point, which was about grammar ([Scholz and others](#scholz-2026)).
+**Grammar and vocabulary.** What matters, for Whorf, is less a language's stock of words than what its grammar makes its speakers express every time they speak ([1956](#whorf-1956), 139; [Barbara Scholz and others](#scholz-2026)). One of his examples became famous in another form. English, he wrote, has one word for snow where an Eskimo language has several ([1940](#whorf-1940)). This grew into a popular tale of dozens of words, and the tale missed his point, which was about grammar ([Scholz and others](#scholz-2026)).
 
 **Hidden categories.** Some categories are marked on the word, as the English plural by *-s*: these are *overt*. Others, *covert* ones, show only in certain sentences, as English gender appears when one must choose *he* or *she*. These he called *cryptotypes* ([1945](#whorf-1945)).
 
-**Words guide action.** The name people give a situation, he held, guides how they act in it. Looking into fires, he found that people took care near full petrol drums but smoked near "empty" ones, which are more dangerous because they are full of vapour ([1941](#whorf-1941)).
+**Language and behaviour.** The name people give a situation, he held, guides how they act in it. Looking into fires, he found that people took care near full petrol drums but smoked near "empty" ones, which are more dangerous because they are full of vapour ([1941](#whorf-1941)).
 
 **The Sapir–Whorf hypothesis** is a later name. He himself spoke of a principle, and presented it as a fact, not a hypothesis ([Scholz and others](#scholz-2026)). Its strong and weak forms are told under [language and thought](/positioning/subjects/l/language/language-and-thought/).
 
@@ -34,19 +32,17 @@ summary: "Benjamin Lee Whorf was an American fire-insurance engineer and linguis
 
 ## Hopi and Maya
 
-**Standard Average European** is his name for the languages of Europe taken together, to set against Hopi ([1941](#whorf-1941)).
+**Hopi time.** Whorf set Hopi against the languages of Europe taken together, which he called *Standard Average European* ([1941](#whorf-1941)). For speakers of Hopi, he held, time is not a length that can be cut into pieces. English counts days as it counts people, *ten days*, *ten men*; Hopi says in effect "I left on the fifth day" ([1940](#whorf-1940); [1941](#whorf-1941)). He also wrote that Hopi contains no reference to "time" ([1956](#whorf-1956), 58).
 
-**Hopi time.** For speakers of Hopi, he held, time is not a length that can be cut into pieces. English counts days as it counts people, *ten days*, *ten men*; Hopi says in effect "I left on the fifth day" ([1940](#whorf-1940); [1941](#whorf-1941)). He went so far as to write that Hopi contains no reference to "time" ([1956](#whorf-1956), 58).
-
-**Maya writing** he held to be partly written by sound. [George Trager](#trager-1968) judged that his readings were wrong but his principle right.
+**Maya writing.** Whorf held that the writing of the Maya in part records sounds, which the leading authority of the time, J. E. S. Thompson, denied. [George Trager](#trager-1968) judged that Whorf's readings were wrong but his principle right.
 
 ---
 
 ## Criticism
 
-**Hopi does express time.** Hopi has tense, units such as days and months, and words for yesterday and tomorrow, [Ekkehart Malotki](#malotki-1983) argued, though its time is still not the same as ours ([Maria Baghramian and J. Adam Carter](#baghramian-2025); [Eugene Casad](#casad-1985)).
+**Time in Hopi.** Hopi has tense, units such as days and months, and words for yesterday and tomorrow, [Ekkehart Malotki](#malotki-1983) argued, though time in it is still not the same as in English ([Maria Baghramian and J. Adam Carter](#baghramian-2025); [Eugene Casad](#casad-1985)).
 
-**The evidence for an effect on thought is anecdotal.** What Whorf says of it rests on anecdotes, [John Lucy](#lucy-2005), who carries the work on, has said. His editor [John B. Carroll](#whorf-1956) judged in 1956 that the principle had so far been neither sufficiently shown nor refuted.
+**The evidence.** What Whorf says of an effect on thought rests on anecdotes, [John Lucy](#lucy-2005), who carries the work on, has said. Whorf's editor [John B. Carroll](#whorf-1956) judged in 1956 that the principle had so far been neither sufficiently shown nor refuted.
 
 ---
 

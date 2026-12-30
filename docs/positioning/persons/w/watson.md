@@ -18,13 +18,7 @@ summary: "John B. Watson was an American psychologist who held that psychology s
 
 ## Behaviourism
 
-**[Behaviourism](/positioning/subjects/b/behaviourism/)** is the view that psychology should study what people and animals do, not what goes on in their minds. Its goal, Watson argued, is "the prediction and control of behavior". Looking into one's own mind (*introspection*) is no method, since someone who finds something else there is only told that they are badly trained ([1913](#watson-1913)). One can study how a rat learns without asking what it feels, and so too with people.
-
-**Methodological behaviourism** is the later name for treating mental states as private and leaving them out of science ([George Graham](#graham-2023)). [Skinner](/positioning/persons/s/skinner/)'s radical behaviourism does not leave them out.
-
-**Stimulus and response.** Given the stimulus, psychology should predict the reaction; given the reaction, it should name the stimulus ([*Behaviorism*](#watson-1924), 1924–25).
-
-**Thinking** is, on his account, talking to oneself, *subvocal speech*: the habits of speech go on without sound ([1913](#watson-1913); [1924](#watson-1924)).
+**Behaviourism** is the view that psychology should study what people and animals do, not what goes on in their minds. The goal of psychology, Watson argued, is "the prediction and control of behavior": given the stimulus, it should foretell the reaction, and given the reaction, name the stimulus. Looking into one's own mind (*introspection*) is for him no method, since whoever finds something else there than the others is only told that they are badly trained ([1913](#watson-1913)). One can study how a rat learns without asking what it feels, he argued, and so too with people. Leaving mental states out of science in this way was later called *methodological* behaviourism ([George Graham](#graham-2023)). Thinking is for Watson talking to oneself, *subvocal speech*: the habits of speech go on without sound ([1924](#watson-1924)). The movement had begun before him, [Robert Wozniak](#wozniak-1997) has argued: objective methods were already forty years old. More is told under [behaviourism](/positioning/subjects/b/behaviourism/).
 
 ---
 
@@ -32,29 +26,15 @@ summary: "John B. Watson was an American psychologist who held that psychology s
 
 **Classical conditioning** ties a response to a new signal. From 1915 Watson took up the *conditioned reflex* studied by [Pavlov](/positioning/persons/p/pavlov/), in place of introspection ([1916](#watson-1916)), and later made it his main explanation of learning.
 
-**Three inborn emotions.** Fear, rage and love are inborn, he held ([with Rosalie Rayner](#watson-1920), 1920). A small child, on his account, fears only a loud sound and the loss of support; all other fears are learned ([1924](#watson-1924)).
+**Three inborn emotions.** Fear, rage and love are inborn, he held. A small child, on his account, fears only a loud sound and the loss of support; all other fears are learned ([1924](#watson-1924)).
 
-**Little Albert.** Watson and Rayner set out to show that a fear can be learned and can spread to similar things. A small boy who feared no animal saw a white rat while a steel bar was struck behind him. After seven such pairings he cried at the rat alone, and then at a rabbit, a dog and a fur coat too ([1920](#watson-1920)).
-
-**Unlearning a fear.** In 1924 [Mary Cover Jones](#jones-1924), advised by Watson, freed a boy, Peter, from his fear of a rabbit by bringing it nearer step by step while he ate.
+**Little Albert.** Watson and [Rosalie Rayner](#watson-1920) set out to show that a fear can be learned and can spread to similar things. A small boy who feared no animal saw a white rat while a steel bar was struck behind him. After seven such pairings he cried at the rat alone, and then at a rabbit, a dog and a fur coat too. The child left the hospital before anybody could try to remove the fear ([1920](#watson-1920)). The study is now widely held to have been poorly carried out ([Richard Littman](#littman-watson)), and it has often been misreported, by Watson himself too ([Ben Harris](#harris-1979), 1979). In 1924 [Mary Cover Jones](#jones-1924), advised by Watson, freed a boy, Peter, from his fear of a rabbit by bringing it nearer step by step while he ate.
 
 ---
 
 ## Upbringing
 
-**Environmentalism.** What people become is made by their surroundings, he held: no talent or temperament is inherited, and there are no human instincts. "Give me a dozen healthy infants", he wrote, and he would make any of them any kind of specialist, adding that he was going beyond his facts ([1924](#watson-1924)).
-
-**Bringing up children.** Parents, he advised, should hold back their affection: "Never hug and kiss them" ([*Psychological Care of Infant and Child*](#watson-1928), 1928).
-
----
-
-## Criticism
-
-**It harmed the child.** The experiment frightened a small child and left the fear in place ([1920](#watson-1920)).
-
-**Badly done and wrongly reported.** The study is now widely held to have been poorly carried out ([Richard Littman](#littman-watson)), and [Ben Harris](#harris-1979) (1979) showed how it has been misreported since, by Watson himself too.
-
-**Watson did not begin it alone.** Objective methods were already forty years old, and it took more than ten years for the movement to gain ground, [Robert Wozniak](#wozniak-1997) has argued.
+**Environmentalism.** What people become is made by their surroundings, he held: no talent or temperament is inherited, and there are no human instincts. "Give me a dozen healthy infants", he wrote, and he would make any of them any kind of specialist, adding that he was going beyond his facts ([1924](#watson-1924)). Parents, he advised, should hold back their affection: "Never hug and kiss them" ([*Psychological Care of Infant and Child*](#watson-1928), 1928).
 
 ---
 

@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "David Wheeler (1927–2004)"
 description: "David Wheeler, British computer scientist: the initial orders of the EDSAC, the subroutine and the Wheeler jump, compression and encryption."
-summary: "David Wheeler was a Cambridge computer scientist who worked out how one of the first computers could be programmed."
+summary: "David Wheeler was a British computer scientist who worked out how one of the first computers could be programmed."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Wheeler (David)
@@ -12,21 +12,19 @@ summary: "David Wheeler was a Cambridge computer scientist who worked out how on
 
 {% include person-summary.html %}
 
-[Wheeler](https://en.wikipedia.org/wiki/David_Wheeler_(computer_scientist)) was born in Birmingham in 1927, studied mathematics at Cambridge and joined [Maurice Wilkes](https://en.wikipedia.org/wiki/Maurice_Wilkes)'s group, which was building the EDSAC computer, in 1947. After his doctorate in 1951 he spent two years at the University of Illinois, then returned to Cambridge, where he became professor of computer science. He was elected to the Royal Society and died in 2004 ([IEEE Computer Society](#ieee-wheeler); [Computer History Museum](#chm-wheeler)).
+[Wheeler](https://en.wikipedia.org/wiki/David_Wheeler_(computer_scientist)) was born in Birmingham in 1927, studied mathematics at Cambridge and joined [Maurice Wilkes](https://en.wikipedia.org/wiki/Maurice_Wilkes)'s group, which was building the EDSAC computer, in 1947. After his doctorate in 1951 he spent two years at the University of Illinois, then returned to Cambridge, where he became professor of computer science and also worked on networks and security. He was elected to the Royal Society and died in 2004 ([IEEE Computer Society](#ieee-wheeler); [Computer History Museum](#chm-wheeler)).
 
 ---
 
 ## Programming the EDSAC
 
-**The initial orders** are the small program the machine started with. A programmer wrote one letter for each operation and an ordinary number for the place in the store; Wheeler's 31 orders, or instructions, read this and turned it into the binary the machine obeys ([Martin Richards](#richards-edsac)). They are often called the first *assembler* ([IEEE Computer Society](#ieee-wheeler); [Wikipedia](https://en.wikipedia.org/wiki/EDSAC)).
+**The initial orders** are the small program the machine started with. A programmer wrote one letter for each operation and an ordinary number for the place in the store, the memory; Wheeler's 31 orders, or instructions, read this and turned it into the binary the machine obeys ([Martin Richards](#richards-edsac)). The [IEEE Computer Society](#ieee-wheeler) calls this the first *assembly language*.
 
-**The subroutine** is a piece of program that does one task, such as taking a square root, and can be used in different programs ([1952](#wheeler-1952)). The idea was older: [Alan Turing](/positioning/persons/t/turing/) had discussed it in 1945 ([Wikipedia](https://en.wikipedia.org/wiki/Function_(computer_programming))). Wheeler is generally credited as the first to define it formally and use it ([Computer History Museum](#chm-wheeler)).
+**The subroutine** is a piece of program that does one task, such as taking a square root, and can be used in different programs ([1952](#wheeler-1952)). The idea was older: [Alan Turing](/positioning/persons/t/turing/) had discussed it in 1945. Wheeler is generally credited as the first to define it formally and use it ([Computer History Museum](#chm-wheeler)).
 
-**The Wheeler jump** is the way a subroutine finds its way back to the program that called it. The EDSAC could not remember from where it had jumped. So the calling program left its own address, and the subroutine wrote from it, at its own end, the order that would lead back ([Wikipedia](https://en.wikipedia.org/wiki/Wheeler_jump)).
+**The Wheeler jump** is the way a subroutine finds its way back to the program that called it. The EDSAC could not remember from where it had jumped. So the calling program left its own address, and the subroutine used this address to write, as its last order, the jump back ([1951](#wilkes-1951)).
 
-**The library** was a stock of ready-made subroutines. A second version of the initial orders, later in 1949, could change a piece of program while reading it in, so that it fitted anywhere in the store ([1950](#wheeler-1950); [Mark Smotherman](#smotherman-edsac)).
-
-**The first book on programming**, as it is often called, by Wilkes, Wheeler and Stanley Gill, set out the method and the library ([1951](#wilkes-1951); [IEEE Computer Society](#ieee-wheeler)).
+**The library** was a stock of ready-made subroutines. A second version of the initial orders, from August 1949, could change a piece of program while reading it in, so that it fitted anywhere in the store ([1950](#wheeler-1950); [Mark Smotherman](#smotherman-edsac)). Wilkes, Wheeler and Stanley Gill set out the method and the library in a book, *The Preparation of Programs for an Electronic Digital Computer* ([1951](#wilkes-1951)).
 
 ---
 
@@ -34,11 +32,9 @@ summary: "David Wheeler was a Cambridge computer scientist who worked out how on
 
 **Another level of indirection.** "All problems in computer science can be solved by another level of indirection": do not reach a thing directly, but by way of something that points to it. The saying is attributed to him, with the addition that this will usually create another problem ([Diomidis Spinellis](#spinellis-2007)).
 
-**The Burrows–Wheeler transform**, with Michael Burrows, reorders a text so that like letters tend to stand together, and can be undone. The text can then be packed smaller ([1994](#burrows-1994)); the compression program [bzip2](https://en.wikipedia.org/wiki/Bzip2) uses it.
+**The Burrows–Wheeler transform**, which he devised with Michael Burrows, reorders a text so that like letters tend to stand together, and can be undone. The text can then be packed smaller ([1994](#burrows-1994)); the compression program [bzip2](https://en.wikipedia.org/wiki/Bzip2) uses it.
 
-**The Tiny Encryption Algorithm**, with Roger Needham, is a cipher that takes only a few lines of program ([1995](#wheeler-1995)).
-
-**Machines and networks.** He also worked on later Cambridge computers, on a local network, the *Cambridge Ring*, and on security ([Computer History Museum](#chm-wheeler); [IEEE Computer Society](#ieee-wheeler)).
+**The Tiny Encryption Algorithm**, which he designed with Roger Needham, is a cipher that takes only a few lines of program ([1995](#wheeler-1995)).
 
 ---
 

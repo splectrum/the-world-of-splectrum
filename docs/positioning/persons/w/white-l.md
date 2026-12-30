@@ -18,13 +18,9 @@ summary: "Leslie White was an American anthropologist who argued that culture ev
 
 ## Culture and energy
 
-**The energy law.** "Other factors remaining constant, culture evolves as the amount of energy harnessed per capita per year is increased, or as the efficiency of the instrumental means of putting the energy to work is increased" ([*The Science of Culture*](#white-1949), 1949). He had first set the law out in [1943](#white-1943). He saw two great leaps: farming with herding, and then coal and oil ([1949](#white-1949)).
+**The energy law.** Culture advances, White argued, as people harness more energy per head, or make better use of it, as long as other things stay the same ([1943](#white-1943); [*The Science of Culture*](#white-1949), 1949). He saw two great leaps: farming with herding, and then coal and oil. The law speaks of the culture of humankind, not of single peoples, whose different surroundings can, he argued, be averaged out for the whole ([1949](#white-1949)).
 
 **Three layers of culture.** At the bottom, on his account, is technology, in the middle social systems, on top philosophies, that is ideas and beliefs. The lower, he held, determines the higher; the higher act back on it, but only condition it ([1949](#white-1949)).
-
-**Culture as a whole.** His law speaks of the culture of humankind, not of single peoples, whose different surroundings can, he argued, be averaged out for the whole ([1949](#white-1949)).
-
-**Evolution is not history.** History, he held, tells single events in their time and place; evolution tells how one form grows out of another, wherever it happens (1945, quoted in [Sahlins and Service](#sahlins-1960)).
 
 ---
 
@@ -32,23 +28,19 @@ summary: "Leslie White was an American anthropologist who argued that culture ev
 
 **The symbol** is a thing whose meaning is "bestowed upon it by those who use it". His example is holy water: no sense, he wrote, can tell it from other water. All human behaviour, he held, begins with symbols, and they made culture possible ([1940](#white-1940); [1949](#white-1949)).
 
-**Culturology** is the study of culture by its own laws rather than by psychology. He did much to make the word known ([*Encyclopedia of World Biography*](#ewb-white)).
-
-**The great man.** To explain history by great men leaves the great man himself unexplained, he argued in an essay on the Pharaoh Ikhnaton ([1949](#white-1949)).
+**Culturology** is the study of culture by its own laws rather than by psychology. To explain history by great men, White argued in an essay on the Pharaoh Ikhnaton, leaves the great man himself unexplained ([1949](#white-1949)). He did much to make the word *culturology* known ([*Encyclopedia of World Biography*](#ewb-white)).
 
 ---
 
 ## Allies and opponents
 
-**Against the Boasians.** [Boas](/positioning/persons/b/boas/)'s unwillingness to generalise worked against a science of culture, he argued, and his stand against evolution did anthropology great harm ([1963](#white-1963)). White brought evolution back into American anthropology, which under Boas's influence had turned away from it ([*Encyclopedia of World Biography*](#ewb-white)).
-
-**[Morgan](/positioning/persons/m/morgan-lh/)'s defender.** He revived Lewis Henry Morgan's evolutionary anthropology and edited *Ancient Society*.
+**Evolution and history.** History, White held, tells single events in their time and place; evolution tells how one form grows out of another, wherever it happens (1945, quoted in [Sahlins and Service](#sahlins-1960)). White argued that [Boas](/positioning/persons/b/boas/)'s unwillingness to generalise worked against a science of culture, and that Boas's stand against evolution did anthropology great harm ([1963](#white-1963)). White himself took up again the evolutionary anthropology of [Lewis Henry Morgan](/positioning/persons/m/morgan-lh/), and is credited with bringing evolution back (*neo-evolutionism*) into American anthropology, which under Boas's influence had turned away from it ([*Encyclopedia of World Biography*](#ewb-white)).
 
 ---
 
 ## Criticism
 
-**It passes over the differences between cultures.** White avoided them by treating culture as a whole, [Julian Steward](#steward-1955) objected. Steward's own *multilinear evolution* looks for parallels between cultures in like surroundings. [Marshall Sahlins and Elman Service](#sahlins-1960) distinguished *general* evolution, White's, from *specific*, Steward's. White welcomed this in his foreword to their book.
+**The differences between cultures.** White avoided the differences between cultures by treating culture as a whole, [Julian Steward](#steward-1955) objected. Steward's own *multilinear evolution* looks for parallels between cultures in like surroundings. [Marshall Sahlins and Elman Service](#sahlins-1960) distinguished *general* evolution, White's, from *specific*, Steward's. White welcomed this in his foreword to their book.
 
 ---
 

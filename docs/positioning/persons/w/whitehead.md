@@ -18,29 +18,27 @@ summary: "Alfred North Whitehead was a British mathematician and philosopher for
 
 ## The philosophy of organism
 
-**Actual occasions**, or *actual entities*, are for Whitehead what reality is made of: small events of becoming, and not things that stay the same. An occasion arises by growing together out of earlier ones (*concrescence*), and then is over. What lasts, such as a stone or a person, is a group of occasions in which a pattern is passed on (a *society*). He called his system the *philosophy of organism*, and it is one of the best-known forms of [process philosophy](/positioning/subjects/p/process-philosophy/). More is told under [the philosophy of organism](/positioning/subjects/p/philosophy-of-organism/).
+**Actual occasions**, or *actual entities*, are for Whitehead what reality is made of: small events of becoming, and not things that stay the same. An occasion arises by growing together out of earlier ones (*concrescence*), and then is over. But it is not lost: it stays as material for all that comes after it (*objective immortality*). What lasts, such as a stone or a person, is a group of occasions in which a pattern is passed on (a *society*). He called his system the *philosophy of organism*, and it is one of the best-known forms of [process philosophy](/positioning/subjects/p/process-philosophy/). More is told under [the philosophy of organism](/positioning/subjects/p/philosophy-of-organism/).
 
 **Prehension** is the way in which one occasion takes account of another. An occasion is nothing apart from what it takes up and how, Whitehead held, and so its relations make it what it is.
 
-**Creativity** is the principle that out of many things something new and single always arises. "The many become one, and are increased by one" ([1929b](#whitehead-1929)). The new occasion joins the many, and the process goes on. Together with the *many* and the *one* it makes up what Whitehead called the *Category of the Ultimate*, which all his other categories presuppose.
+**Creativity** is the principle that out of many things something new and single always arises. "The many become one, and are increased by one" ([1929b](#whitehead-1929)). The new occasion joins the many, and the process goes on. Together with the *many* and the *one*, creativity makes up what Whitehead called the *Category of the Ultimate*, which all his other categories presuppose.
 
-**Experience all the way down.** Every occasion has something like experience, Whitehead held, and not only those in a human life. Each has a *physical* side, by which it takes up what is already there, and a *mental* side, by which it takes up what is possible. Later readers call this view *panexperientialism*. "Consciousness presupposes experience, and not experience consciousness" ([1929b](#whitehead-1929)). Consciousness comes only late in the becoming of an occasion, and in most occasions it hardly counts.
-
-**Objective immortality.** An occasion ends when it is complete, but it is not lost, Whitehead held. It stays as material for all that comes after it.
+**Panexperientialism.** Every occasion has something like experience, Whitehead held, and not only those in a human life. Each has a *physical* side, by which it takes up what is already there, and a *mental* side, by which it takes up what is possible. "Consciousness presupposes experience, and not experience consciousness" ([1929b](#whitehead-1929)). Consciousness is for him only a late and rare form of it. The name *panexperientialism* is that of later readers.
 
 **Eternal objects** are pure possibilities, such as a colour or a shape, which can become real in many occasions. [Charles Hartshorne](https://en.wikipedia.org/wiki/Charles_Hartshorne), who shared much with him, disagreed: what is new did not exist beforehand as a finished possibility ([J. R. Hustwit](#hustwit-iep)).
 
-**God** is needed, Whitehead held, for there to be order in the world and anything new at all. God orders the possibilities (*primordial nature*), offers each occasion its first aim (*initial aim*), and takes up all that happens (*consequent nature*). He does not force the world but persuades it. God is no exception to the principles that hold for everything else, Whitehead wrote. From this came *process theology* ([Donald Viney](#viney-2026)).
+**God** is needed, Whitehead held, for there to be order in the world and anything new at all. God orders the possibilities (*primordial nature*), offers each occasion its first aim (*initial aim*), and takes up all that happens (*consequent nature*). God does not force the world but persuades it. God is no exception to the principles that hold for everything else, Whitehead wrote. From this account of God came *process theology* ([Donald Viney](#viney-2026)). [Donald Sherburne](#sherburne-1967) (1967) objected that this God does break the rules that hold for everything else, and that the system can do without one.
 
 ---
 
 ## Nature and science
 
-**The bifurcation of nature** is Whitehead's name for a split that he rejected ([*The Concept of Nature*](#whitehead-1920), 1920). On one side stands nature as physics describes it, with molecules and waves. On the other stands nature as we perceive it, with colours and sounds, which are then said to be only in the mind. The red of the sunset belongs to nature as much as the molecules do, he argued. Later he traced the split to the seventeenth century, to [Galileo Galilei](/positioning/persons/g/galileo/), [René Descartes](/positioning/persons/d/descartes/) and [John Locke](/positioning/persons/l/locke/) ([1925](#whitehead-1925)). *Natural philosophy* was his name for the study of nature that does not ask what the mind adds.
+**The bifurcation of nature** is Whitehead's name for a split that he rejected ([*The Concept of Nature*](#whitehead-1920), 1920). On one side stands nature as physics describes it, with molecules and waves. On the other stands nature as we perceive it, with colours and sounds, which are then said to be only in the mind. The red of the sunset belongs to nature as much as the molecules do, he argued. Later he traced the split to the seventeenth century, to [Galileo Galilei](/positioning/persons/g/galileo/), [René Descartes](/positioning/persons/d/descartes/) and [John Locke](/positioning/persons/l/locke/) ([1925](#whitehead-1925)).
 
 **The fallacy of misplaced concreteness** is to take something abstract for the concrete thing itself ([*Science and the Modern World*](#whitehead-1925), 1925). His example is matter as science since the seventeenth century had thought of it: a bit of stuff at one place at one moment (*simple location*). This is useful for physics, he held, but nothing real is like that. Modern philosophy, he held, took matter and mind, both abstractions, for what is most real, and since then has swung between accepting both, putting mind into matter, and putting matter into mind.
 
-**Evolution speaks against materialism.** If matter never changes, there is nothing that can evolve, Whitehead argued, but only bits of matter that are arranged in new ways ([1925](#whitehead-1925)). What evolves must therefore be organisms, down to the smallest.
+**Evolution and materialism.** If matter never changes, there is nothing that can evolve, Whitehead argued, but only bits of matter that are arranged in new ways ([1925](#whitehead-1925)). What evolves must therefore, he concluded, be organisms, down to the smallest.
 
 **The great refusal** is Whitehead's phrase for the part that what is not plays in art. What could have been and is not matters for what is, he held, and art brings this to light ([1925](#whitehead-1925)). [Herbert Marcuse](/positioning/persons/m/marcuse/) took up the phrase, and made it a protest against what is.
 
@@ -52,13 +50,7 @@ summary: "Alfred North Whitehead was a British mathematician and philosopher for
 
 **Principia Mathematica** ([1910–13](#whitehead-1910)) is the work in which Whitehead and Russell tried to derive mathematics from logic (*logicism*). A fourth volume, on geometry, was to be his, and never appeared ([Ronald Desmet and Andrew Irvine](#desmet-2022)).
 
-**Inert ideas** are ideas that are taught and never used, and Whitehead saw in them the main danger of education ([1929a](#whitehead-1929a)). Learning goes in cycles, he held. First comes the joy of discovery (*romance*), then exact knowledge (*precision*), and then its use (*generalisation*).
-
----
-
-## Criticism
-
-**The system does not need God.** The God of *Process and Reality* breaks the rules that hold there for everything else that is real, objected [Donald Sherburne](#sherburne-1967) (1967), and the system can do without one.
+**Education.** *Inert ideas* are ideas that are taught and never used, and Whitehead saw in them the main danger of education ([1929a](#whitehead-1929a)). Learning goes in cycles, he held. First comes the joy of discovery (*romance*), then exact knowledge (*precision*), and then its use (*generalisation*).
 
 ---
 

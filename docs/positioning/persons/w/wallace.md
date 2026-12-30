@@ -12,47 +12,33 @@ lastmod: 2026-12-24
 
 {% include person-summary.html %}
 
-[Wallace](https://en.wikipedia.org/wiki/Alfred_Russel_Wallace) was born near Usk in 1823, left school at about fourteen and worked as a surveyor. He collected in the Amazon from 1848 to 1852, losing most of it when his ship burned, and in the Malay Archipelago from 1854 to 1862, a journey told in [*The Malay Archipelago*](#wallace-1869) (1869). He never had a permanent post. He argued that land should belong to the nation, was president of the Land Nationalisation Society from 1881, and called himself a socialist from 1889 ([Charles Smith](#smith-n-d)). He died in 1913.
+[Wallace](https://en.wikipedia.org/wiki/Alfred_Russel_Wallace) was born near Usk in 1823, left school at about fourteen and worked as a surveyor. He collected in the Amazon from 1848 to 1852, losing most of his collection when his ship burned, and in the Malay Archipelago from 1854 to 1862, a journey told in [*The Malay Archipelago*](#wallace-1869) (1869). He never had a permanent post. He argued that land should belong to the nation, was president of the Land Nationalisation Society from 1881, and called himself a socialist from 1889 ([Charles Smith](#smith-n-d)). He died in 1913.
 
 ---
 
 ## Evolution
 
-**The Sarawak law.** New species appear near their closest relatives, in place and in time, Wallace found: "Every species has come into existence coincident both in space and time with a pre-existing closely allied species" ([1855](#wallace-1855)).
+**The Sarawak law.** New species appear near their closest relatives, in place and in time, Wallace proposed: "Every species has come into existence coincident both in space and time with a pre-existing closely allied species" ([1855](#wallace-1855)).
 
-**Natural selection.** Wallace came to the theory independently of Darwin. More animals are born than can live, he argued, and those best fitted to get food and escape enemies survive, so a variety can replace its parent species and move ever further from it. [Lyell](/positioning/persons/l/lyell/) and Joseph Hooker had his paper read with [Darwin](/positioning/persons/d/darwin/)'s at the Linnean Society in [1858](#wallace-1858). More is told under [Darwinism](/positioning/subjects/d/darwinism/).
+**Natural selection.** Wallace came to the theory independently of Darwin, when he recalled in a fever what [Malthus](/positioning/persons/m/malthus/) had written on what holds population down ([*My Life*](#wallace-1905), 1905). More animals are born than can live, he argued, and those best fitted to get food and escape enemies survive, so a variety can replace its parent species and move ever further from it. [Lyell](/positioning/persons/l/lyell/) and Joseph Hooker had his paper read with [Darwin](/positioning/persons/d/darwin/)'s at the Linnean Society in [1858](#wallace-1858). Later Wallace urged [Spencer](/positioning/persons/s/spencer/)'s phrase *survival of the fittest* on Darwin, since the word *selection* makes people think that Nature chooses ([1866](#wallace-1866)). More is told under [Darwinism](/positioning/subjects/d/darwinism/).
 
-**From Malthus.** In a fever he recalled what [Malthus](/positioning/persons/m/malthus/) had written on what holds population down. Without it, he said, he would probably not have hit upon the theory ([*My Life*](#wallace-1905), 1905).
-
-**Survival of the fittest.** He urged [Spencer](/positioning/persons/s/spencer/)'s phrase on Darwin, since the word *selection* makes people think that Nature chooses ([1866](#wallace-1866)).
-
-**Small differences are enough.** New species come from the small differences found in every generation, he held with Darwin. Against [Bateson](/positioning/persons/b/bateson-w/) he argued that large sudden changes play hardly any part ([1895](#wallace-1895)).
+**Small variations.** New species come from the small differences found in every generation, he held with Darwin. Against [Bateson](/positioning/persons/b/bateson-w/) he argued that large sudden changes play hardly any part ([1895](#wallace-1895)).
 
 ---
 
 ## Geography
 
-**The Wallace Line.** Between Bali and Lombok, only a narrow strait apart, the animals change from Asian to Australian, and the line runs on between Borneo and Celebes ([1863](#wallace-1863)). [Huxley](/positioning/persons/h/huxley/) gave it its name.
+**The Wallace Line.** Between Bali and Lombok, only a narrow strait apart, Wallace found, the animals change from Asian to Australian, and the line runs on between Borneo and Celebes ([1863](#wallace-1863)). [Huxley](/positioning/persons/h/huxley/) gave it its name.
 
-**Islands and their history.** Which animals live on an island shows what it was once joined to ([1863](#wallace-1863)). *Oceanic* islands were never joined to a continent, *continental* ones were ([*Island Life*](#wallace-1880), 1880).
-
-**Zoological regions.** He described six regions of the earth, each with its own animals, taking them over from [Philip Sclater](#sclater-1858) ([1876](#wallace-1876)).
+**Islands and their history.** Which animals live on an island shows, he argued, what it was once joined to ([1863](#wallace-1863)). *Oceanic* islands were never joined to a continent, *continental* ones were ([*Island Life*](#wallace-1880), 1880). In the same spirit he described six regions of the earth, each with its own animals, taking them over from [Philip Sclater](#sclater-1858) ([1876](#wallace-1876)).
 
 ---
 
 ## Selection and its limits
 
-**Warning colours.** Bright insects often taste bad. The colour, he argued, warns birds off, so selection can favour it ([1889](#wallace-1889)).
+**Colour and ornament.** Bright insects often taste bad. The colour, he argued, warns birds off, so selection can favour it ([1889](#wallace-1889)). But he rejected Darwin's view that ornaments arise because females choose them. They come, he held, from the vigour of the male ([1889](#wallace-1889)).
 
-**Against female choice.** He rejected Darwin's view that ornaments arise because females choose them. They come, he held, from the vigour of the male ([1889](#wallace-1889)).
-
-**The human mind.** In 1870 he held that selection could not explain the brain, the hand, the organs of speech or the naked skin, and that "a superior intelligence has guided the development of man" ([1870](#wallace-1870)). In 1889 he accepted, provisionally, that selection had formed the body, but not the gifts for mathematics, music and art ([1889](#wallace-1889)).
-
----
-
-## Criticism
-
-**The mind needs no outside guide.** Darwin wrote to him that he saw "no necessity for calling in an additional & proximate cause in regard to Man" ([1869](#darwin-1869)). The human powers of mind, he held, arose by the same processes as those of other animals ([1871](#darwin-1871)).
+**The human mind.** From 1869 he held that selection could not explain the brain, the hand, the organs of speech or the naked skin, and that "a superior intelligence has guided the development of man" ([1870](#wallace-1870)). Darwin answered him that he saw "no necessity for calling in an additional & proximate cause in regard to Man" ([1869](#darwin-1869)). For Darwin the human powers of mind arose by the same processes as those of other animals ([1871](#darwin-1871)). In 1889 Wallace accepted that selection had formed the body, but not the gifts for mathematics, music and art ([1889](#wallace-1889)).
 
 ---
 

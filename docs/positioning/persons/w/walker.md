@@ -12,39 +12,33 @@ summary: "Sara Imari Walker is an American theoretical physicist and astrobiolog
 
 {% include person-summary.html %}
 
-[Walker](https://search.asu.edu/profile/1731899) took her doctorate in physics at Dartmouth in 2010. Since 2013 she has taught at Arizona State University, where she is professor and deputy director of the Beyond Center. She also belongs to the Santa Fe Institute. After a NASA workshop in 2012 she joined forces with the chemist [Lee Cronin](/positioning/persons/c/cronin/). Assembly theory began in his group, and she has been a co-author of its papers since 2019, in journals since 2021. Her book [*Life As No One Knows It*](#walker-2024a) (2024) presents her views to general readers.
+[Walker](https://search.asu.edu/profile/1731899) took her doctorate in physics at Dartmouth in 2010. Since 2013 she has taught at Arizona State University, where she is professor and deputy director of the Beyond Center. She also belongs to the Santa Fe Institute. After a NASA workshop in 2012 she joined forces with the chemist [Lee Cronin](/positioning/persons/c/cronin/). Assembly theory began in his group, and she has been a co-author of its papers since 2019. Her book [*Life As No One Knows It*](#walker-2024a) (2024) presents her views to general readers.
 
 ---
 
 ## Information and the origin of life
 
-**The origin of life as a change in causation.** Walker and Paul Davies ([2013](#walker-2013)) propose that life began when information gained control over the matter that carries it. What a cause does then depends on its context (*context-dependent causation*). DNA alone does nothing, and what it does depends on the whole cell. This working of the whole on its parts they call *top-down causation*.
-
-**The hard problem of life.** How can information, which is nothing material, act on matter? Walker and Davies ([2016](#walker-2016)) give this question its name after the *hard problem of consciousness* of [David Chalmers](/positioning/persons/c/chalmers/).
+**The origin of life as a change in causation.** Walker and Paul Davies ([2013](#walker-2013)) propose that life began when information gained control over the matter that carries it. From then on what a cause does depends on its context (*context-dependent causation*). DNA does nothing by itself: what it does depends on the whole cell. This working of the whole on its parts they call *top-down causation*. How information, which is nothing material, can act on matter they call the *hard problem of life* ([2016](#walker-2016)), after the *hard problem of consciousness* of [David Chalmers](/positioning/persons/c/chalmers/).
 
 ---
 
 ## Assembly theory
 
-*Assembly theory* measures how much it takes to make an object. Cronin's group already looked for signs of life with it, and Walker came to it from the question of how life began ([Ball](#ball-2023)). It has [its own page](/positioning/subjects/a/assembly-theory/).
+*Assembly theory* measures how much it takes to make an object. Cronin's group already looked for signs of life with it, and Walker came to it from the question of how life began ([Ball](#ball-2023)). More is told under [assembly theory](/positioning/subjects/a/assembly-theory/).
 
-**Assembly index and copy number.** The *assembly index* is the smallest number of steps in which an object can be put together, when parts already made may be used again. The *copy number* is how many of the object there are. A complicated object may come about once by accident. If there are many copies, something must be making them, and that points to selection ([Sharma and others](#sharma-2023), 2023).
+**Assembly index and copy number.** The *assembly index* is the smallest number of steps in which an object can be put together, when parts already made may be used again. The *copy number* is how many of the object there are. A complicated object may come about once by accident. If there are many copies of it, something must be making them, [Sharma, Walker, Cronin and others](#sharma-2023) argue (2023), and that points for them to selection.
 
 **A biosignature** is a sign by which life can be recognised. Because assembly theory assumes no particular chemistry, it could show life of an unknown kind. In a test of [2021](#marshall-2021) only samples from living things contained molecules that needed more than about 15 steps. A lower number does not exclude life.
 
-**Time as an object.** An object carries the history needed to make it, and this belongs to it as its size does. Walker and Cronin therefore say that some objects are large in time as others are large in space ([2023b](#walker-2023b)). A computer could not exist soon after the beginning of the universe: first there had to be stars, metals, life and tools.
-
-**An open future.** For Walker the information for later things was not there at the beginning. It is "in the path", in the history by which they came about, and not in the initial conditions ([Ball](#ball-2023), 2023).
+**Time as an object.** An object, Walker and Cronin hold, carries the history needed to make it, and this belongs to it as its size does. Some objects are therefore large in time as others are large in space ([2023b](#walker-2023b)). A computer could not exist soon after the beginning of the universe: first there had to be stars, metals, life and tools. For Walker the information for later things was not there at the beginning. It is "in the path", in the history by which they came about, and not in the initial conditions ([Ball](#ball-2023), 2023).
 
 ---
 
 ## Life and being alive
 
-**Life and alive.** With Michael Lachmann ([2019](#lachmann-2019)) she calls *life* the long process that gathers the information needed to make what could not come about otherwise, and counts what it makes as life too. *Alive* is whatever is carrying out that process now ([2023a](#walker-2023a)). A sofa is not alive, but it belongs to life, since there could be none in a world in which nothing had ever lived. A dead cat too is no longer alive and still belongs to life. How living things change the world they live in is told under [life and alive](/positioning/subjects/l/life/life-and-alive/).
+**Life and alive.** With Michael Lachmann ([2019](#lachmann-2019)) she calls *life* the long process that gathers the information needed to make what could not come about otherwise, and counts what it makes as life too. *Alive* is whatever is carrying out that process now ([2023a](#walker-2023a)). A sofa is not alive, but it belongs to life, since there could be none in a world in which nothing had ever lived. What evolves is for Walker a line of descent and not a single being: "We are lineages, not individuals" ([2023a](#walker-2023a)). How living things change the world they live in is told under [life and alive](/positioning/subjects/l/life/life-and-alive/).
 
-**Lineages.** What evolves is a line of descent and not a single being: "We are lineages, not individuals" ([2023a](#walker-2023a)).
-
-**Technology as life.** Technology does not replace life: it "is life" ([2023a](#walker-2023a)). The wing, the eye and the satellite are inventions in one line. Artificial intelligence belongs to life in this sense, since it comes from the same line of descent, but she does not call it alive. Life and technology together form a *technosphere* that spans the planet ([2024c](#walker-2024c)).
+**Technology as life.** For Walker technology does not replace life: it "is life" ([2023a](#walker-2023a)). The wing, the eye and the satellite are for her inventions in one line. Artificial intelligence belongs to life in this sense, since it comes from the same line of descent, but she does not call it alive. Life and technology together form a *technosphere* that spans the planet ([2024c](#walker-2024c)).
 
 ---
 
@@ -54,9 +48,9 @@ summary: "Sara Imari Walker is an American theoretical physicist and astrobiolog
 
 **Is the measure new?** [Hector Zenil](/positioning/persons/z/zenil/) and others ([2024](#abrahao-2024)) hold that the assembly index is a known measure of how far a description can be compressed. Walker and her co-authors reply that it gives different results from such measures ([Kempes and others](#kempes-2025), 2025). The dispute goes on, as told under [is it new?](/positioning/subjects/a/assembly-theory/is-it-new/)
 
-**Selection.** For the biologist [Johannes Jaeger](#jaeger-2024) (2024) the theory can show that some things have been made more often than others, but not why. That need not have been natural selection.
+**Selection.** For the biologist [Johannes Jaeger](#jaeger-2024) (2024) the theory can show that some things have been made more often than others, but not why. What made them need not have been natural selection, he adds.
 
-**Steps and time.** The index counts steps and does not say how long they take. Philip Moriarty ([2026](#moriarty-2026)) therefore rejects the attempt of [Cronin and Walker](#cronin-2026) (2026) to connect it with physical time. Both papers are preprints.
+**Steps and time.** The index counts steps and does not say how long they take. In a preprint Philip Moriarty ([2026](#moriarty-2026)) therefore rejects the attempt of [Cronin and Walker](#cronin-2026) (2026) to connect it with physical time.
 
 ---
 
