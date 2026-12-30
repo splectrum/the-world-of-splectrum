@@ -18,31 +18,29 @@ summary: "George Price was an American chemist who came to biology in his fortie
 
 ## The equation
 
-**The Price equation** splits the change in the average of a trait into two parts. *Selection*: those with more of the trait may leave more offspring. *Transmission*: offspring may differ from their parents. In symbols: w̄Δz̄ = Cov(w, z) + E(wΔz), with *z* the trait, *w* the number of offspring, a bar for the average and Δ for the change ([1970](#price-1970); [Samir Okasha and Jun Otsuka](#okasha-2020)). Alan Robertson and others had the first part before him ([Frank](#frank-1995)).
+**The Price equation** splits the change in the average of a trait into two parts. *Selection*: those with more of the trait may leave more offspring. *Transmission*: offspring may differ from their parents. In symbols: w̄Δz̄ = Cov(w, z) + E(wΔz), with *z* the trait, *w* the number of offspring, a bar for the average and Δ for the change. *Cov*, the *covariance*, says how far two things go together, and *E* is again an average ([1970](#price-1970); [Samir Okasha and Jun Otsuka](#okasha-2020)). Alan Robertson and others had the first part before him ([Frank](#frank-1995)). The equation is not a model of how things work. It follows from the definitions of its terms and holds for any population ([Andy Gardner](#gardner-2020)).
 
-**True by definition.** It is not a model of how things work. It follows from the definitions of its terms and holds for any population ([Andy Gardner](#gardner-2020)).
+**Multilevel selection** is selection between groups and within them at the same time. Written for groups, the first part of the equation is selection between them, and the second can be split again to show selection within them ([1972a](#price-1972a); [Okasha and Otsuka](#okasha-2020)). The debate over group selection is told under [D. S. Wilson](/positioning/persons/w/wilson-ds/).
 
-**Multilevel selection** is selection between groups and within them at the same time. Written for groups, the first part of the equation is selection between them, and the second can be split again to show selection within them ([1972a](#price-1972a); [Okasha and Otsuka](#okasha-2020)); The debate over group selection is told under [D. S. Wilson](/positioning/persons/w/wilson-ds/).
-
-**Kinship as covariance.** With the equation [Hamilton](/positioning/persons/h/hamilton/) derived his rule of kin selection anew: what counts is that helper and helped tend to carry the same genes. The tendency can also be negative, and then *spite*, costly harm to another, can evolve, he argued, as Price also saw ([Hamilton](#hamilton-1970); [Frank](#frank-1995)).
+**Kinship and spite.** With the equation [Hamilton](/positioning/persons/h/hamilton/) derived his rule of kin selection anew: what counts is that helper and helped tend to carry the same genes. The tendency can also be negative, and then *spite*, costly harm to another, can evolve, he argued, as Price also saw ([Hamilton](#hamilton-1970); [Frank](#frank-1995)).
 
 ---
 
 ## Selection in general
 
-**A general theory of selection.** Picking things out of a set, and natural selection, where the offspring are new things, are for him cases of one idea. He hoped for a mathematical theory of every kind of selection, as [Shannon](/positioning/persons/s/shannon/) had given one of communication ([1995](#price-1995); [Frank](#frank-1995)). In this wide sense there can be selection without copying, as [Chrisantha Fernando and others](#fernando-2012) say of the groups of nerve cells in [Gerald Edelman](/positioning/persons/e/edelman/)'s theory.
+**A general theory of selection.** Picking things out of a set, and natural selection, where the offspring are new things, are for Price cases of one idea. He hoped for a mathematical theory of every kind of selection, as [Shannon](/positioning/persons/s/shannon/) had given one of communication ([1995](#price-1995); [Frank](#frank-1995)). In this wide sense there can be selection without copying, as [Chrisantha Fernando and others](#fernando-2012) say of the groups of nerve cells in [Gerald Edelman](/positioning/persons/e/edelman/)'s theory.
 
-**Fisher's theorem.** [Fisher](/positioning/persons/f/fisher/)'s "fundamental theorem" says that fitness rises at a rate equal to its genetic variance, and was read as saying that average fitness always rises. Price argued that it speaks only of the part of the change due to selection, with the surroundings held constant, and that so read it is exact ([1972b](#price-1972b); [Frank](#frank-1995)).
+**Fisher's theorem.** [Fisher](/positioning/persons/f/fisher/)'s "fundamental theorem" says that fitness rises at a rate equal to its genetic variance, that is, to how much the members of a population differ in it by their genes. It was read as saying that average fitness always rises. Price argued that it speaks only of the part of the change due to selection, with the surroundings held constant, and that so read it is exact ([1972b](#price-1972b); [Frank](#frank-1995)).
 
-**An evolutionarily stable strategy** is one against which, once nearly all follow it, no rare other can spread. With it one can explain why animals fight with restraint: holding back can pay the animal itself, given what the others do. Price's unpublished paper on antlers gave [Maynard Smith](/positioning/persons/m/maynard-smith/) the idea, and they published it together ([1973](#maynard-smith-1973); [Frank](#frank-1995)).
+**An evolutionarily stable strategy** is one against which, once nearly all follow it, no rare other can spread. With it one can explain why animals fight with restraint: holding back can pay the animal itself, given what the others do. Price's unpublished paper on antlers gave [Maynard Smith](/positioning/persons/m/maynard-smith/) the idea, and they published it together ([1973](#maynard-smith-1973); [Frank](#frank-1995)). It is told in full on Maynard Smith's page.
 
 ---
 
 ## Criticism
 
-**It says nothing new.** It is true of any change whatever, so it predicts nothing and may give an illusion of understanding, [Matthijs van Veelen](#van-veelen-2020) argues. [Andy Gardner](#gardner-2020), answering an earlier form of the objection, holds that its use is to say what selection is.
+**What the equation explains.** The equation is true of any change whatever, so it predicts nothing and may give an illusion of understanding, [Matthijs van Veelen](#van-veelen-2020) argues. [Andy Gardner](#gardner-2020), answering an earlier form of the objection, holds that its use is to say what selection is.
 
-**Its terms are not causes.** Selection and transmission stand for separate causes only if one assumes a model of the causes, [Okasha and Otsuka](#okasha-2020) argue.
+**Selection and transmission as causes.** Selection and transmission stand for separate causes only if one assumes a model of the causes, [Okasha and Otsuka](#okasha-2020) argue.
 
 ---
 

@@ -238,3 +238,27 @@ Paths under `docs/positioning/`; persons by name.
 | What infants know of hidden things | Piaget, `subjects/d/developmental-psychology` |
 | The baby and the marble | Piaget, `subjects/c/cognition/philosophy/biology` |
 | Evans and Levinson on language universals | Pinker, `subjects/n/nativism` |
+| The argument from flux | Plato, Heraclitus |
+| The self-refutation of Protagoras | Plato, `subjects/p/pluralism/the-disputes` |
+| Euthyphro's question | Plato, `subjects/e/ethics` |
+| Art as imitation, the ladder of love | Plato, `subjects/a/aesthetics-in-philosophy/the-subordination-arc` |
+| The recurrence objection | Poincaré, Zermelo, `subjects/t/thermodynamics/the-laws-and-the-reduction` |
+| Induction cannot be proved without induction | Poincaré, Hilbert |
+| Spontaneous order | Polanyi, Hayek, `subjects/e/emergence/under-other-names` |
+| Polycentric order | Polanyi, Ostrom |
+| The paradox of tolerance | Popper, `subjects/p/political-philosophy/the-one-and-the-many` |
+| Falsifiability and the exchange with Kuhn | Popper, Kuhn, `subjects/p/philosophy-of-science` |
+| Kaufmann on Popper's Hegel | Popper, Hegel |
+| Two descriptions of one wave | Huw Price, Feynman |
+| The weight of a branch | Huw Price, David Wallace |
+| Kinship as covariance | George Price, Hamilton |
+| Fisher's theorem | George Price, Fisher |
+| Dissipative structures | Prigogine, `subjects/t/thermodynamics/away-from-equilibrium`, shorter on five more subject pages |
+| Bricmont and Bishop on the arrow of time | Prigogine, `subjects/e/evolution/time-evolution` |
+| Anderson and Stein's doubt | Prigogine, Anderson, `subjects/t/thermodynamics/the-working-subject`, `subjects/e/emergence/relation-with-mechanism` |
+| Possession, collective force, the People's Bank | Proudhon, `subjects/m/mutualism/social-and-economic-thought` |
+| Marx against Proudhon | Proudhon, Marx |
+| Three objects or seven | Putnam, Davidson, `subjects/m/metaphysics/the-deflationary-branch`, `subjects/p/pluralism/the-dimensions` |
+| Twin Earth | Putnam, `subjects/l/language/philosophy-of-language/how-words-mean` |
+| The Big Dipper | Putnam, Goodman, `subjects/p/pluralism/the-disputes` |
+| The limit of inductive logic | Putnam, Carnap |

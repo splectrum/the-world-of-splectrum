@@ -18,37 +18,35 @@ summary: "Karl Popper was an Austrian-British philosopher for whom a theory is s
 
 ## Science
 
-**Falsifiability and the problem of demarcation.** Where does science end and something else begin? Popper called this the *problem of demarcation*. A theory is scientific, he answered, if it is *falsifiable*: some possible observation would contradict it. Einstein's theory could have been refuted by observations at an eclipse, while [Sigmund Freud](/positioning/persons/f/freud/) and Alfred Adler could explain any case whatever ([1963](#popper-1963)). Marxism had made predictions that could be tested. When they failed, he held, its followers saved it by reading it anew. The Vienna Circle had asked which statements have a meaning, and answered: those that can be *verified*. Popper rejected this ([Shea](#shea-iep)), and for him theories that are not scientific can still be enlightening ([Thornton](#thornton-2026)). Of [psychoanalysis](/positioning/subjects/p/psychoanalysis/) he said that it is untestable and yet full of interesting suggestions ([1963](#popper-1963)).
+**Falsifiability and the problem of demarcation.** Where does science end and something else begin? Popper called this the *problem of demarcation*. A theory is scientific, he answered, if it is *falsifiable*: some possible observation would contradict it. Einstein's theory could have been refuted by observations at an eclipse, while [Sigmund Freud](/positioning/persons/f/freud/) and Alfred Adler could explain any case whatever ([1963](#popper-1963)). Marxism had made predictions that could be tested. When they failed, he held, its followers saved it by reading it anew. The Vienna Circle had asked which statements have a meaning, and answered: those that can be *verified*. Popper rejected this ([Shea](#shea-iep)). His own line does not run between sense and nonsense, and theories that are not scientific, such as [psychoanalysis](/positioning/subjects/p/psychoanalysis/), can still be full of interesting suggestions ([Thornton](#thornton-2026)).
 
-**Conjectures and refutations.** Science does not begin with collecting observations and does not proceed by *induction* from them. It begins with a problem, guesses at a solution, and tries to refute the guess. What is wrong is eliminated, and new problems arise ([1963](#popper-1963); [1972](#popper-1972)).
-
-**Corroboration.** A theory that has stood up to severe tests is *corroborated*. It is not thereby proved, or even made more probable ([*Logic*](#popper-1934)).
+**Conjectures and refutations.** Science does not begin with collecting observations and does not proceed from them by *induction*, the step from the cases one has seen to all cases. It begins with a problem, guesses at a solution, and tries to refute the guess. What is wrong is eliminated, and new problems arise ([1963](#popper-1963); [1972](#popper-1972)). A theory that has stood up to severe tests is *corroborated*. It is not thereby proved, or even made more probable ([*Logic*](#popper-1934)).
 
 **The Duhem–Quine problem.** A failed prediction does not show by itself which of the assumptions used was wrong. Popper allows changing one of the auxiliary assumptions if this leads to new predictions that can be tested, and rejects changes made only to save a theory (*ad hoc*; [Shea](#shea-iep)).
 
 **Objectivity.** The statements on which a test rests are themselves accepted by decision. But others must be able to test them, and this is what makes science objective ([*Logic*](#popper-1934); [Thornton](#thornton-2026)).
 
-**Realism and truth.** Science tries to describe the world and is not, as *instrumentalism* holds, merely an instrument for prediction. Popper came to speak of truth without reserve through [Alfred Tarski](/positioning/persons/t/tarski/), who in the 1930s in Vienna explained to him his definition of truth. Popper understood it as agreement with the facts, a *correspondence theory* ([Watkins](#watkins-1997); [Thornton](#thornton-2026)).
+**Realism and truth.** Science tries to describe the world and is not, as *instrumentalism* holds, merely an instrument for prediction. Popper came to speak of truth without reserve through [Alfred Tarski](/positioning/persons/t/tarski/), who explained his definition of truth to Popper in Vienna in the 1930s. Popper understood it as agreement with the facts, a *correspondence theory* ([Watkins](#watkins-1997); [Thornton](#thornton-2026)).
 
-**Verisimilitude.** A false theory can be closer to the truth than another. On Popper's own definition of this no false theory is ever closer than another, as [Pavel Tichý](#tichy-1974) and [David Miller](#miller-1974) showed in 1974. Other definitions have been proposed since.
+**Verisimilitude.** A false theory can be closer to the truth than another. On Popper's own definition of this no false theory is ever closer than another, as [Pavel Tichý](#tichy-1974) and [David Miller](#miller-1974) showed in 1974.
+
+**Propensities.** Probability is for Popper a real tendency of an experimental arrangement to produce a certain result, so that a single event can have one ([1959](#popper-1959)). He meant this for quantum physics. Against its usual reading, the *Copenhagen interpretation* as he understood it, he held that chance there belongs to the things and not to the one who measures.
 
 **Critical rationalism.** Every view should be held open to criticism, one's own included, since we learn from mistakes. This is Popper's name for the attitude behind both his philosophy of science and his politics ([Gorton](#gorton-iep)).
-
-**Propensities.** Probability is for Popper a real tendency of an experimental arrangement to produce a certain result, so that a single event can have one ([1959](#popper-1959)). He meant this for quantum physics, whose Copenhagen interpretation he opposed.
-
-**Essentialism.** *Methodological essentialism* is his name for the view that science should find the hidden essence of things. He rejected it, and traced it to Plato ([Gorton](#gorton-iep)).
 
 ---
 
 ## Politics and history
 
-**The open society.** An open society lives by institutions that can be criticised and has governments that can be removed without bloodshed ([1945](#popper-1945)). A *closed* society shields its order from criticism. [Henri Bergson](/positioning/persons/b/bergson/) had set open and closed societies apart before him ([1932](#bergson-1932)); Popper notes that Bergson meant this in a religious sense and he himself in a rationalist one ([Leonelli](#leonelli-2025)). The defence of the closed society he traced to [Plato](/positioning/persons/p/plato/), [Hegel](/positioning/persons/h/hegel/) and [Marx](/positioning/persons/m/marx/).
+**The open society.** An open society lives by institutions that can be criticised and has governments that can be removed without bloodshed ([1945](#popper-1945)). A *closed* society shields its order from criticism. [Henri Bergson](/positioning/persons/b/bergson/) had set open and closed societies apart before him ([1932](#bergson-1932)); Popper notes that Bergson meant this in a religious sense and he himself in a rationalist one ([Leonelli](#leonelli-2025)).
+
+**Essentialism** is the view that science should find the hidden essence of things. Popper rejected it, and traced it to Plato as well ([Gorton](#gorton-iep)).
 
 **Piecemeal social engineering.** Society should be improved in steps small enough to learn from, and not remade according to a plan for the whole. Policy should first of all reduce suffering ([1945](#popper-1945); [Gorton](#gorton-iep)).
 
-**Historicism.** This is his name for the belief that history has laws from which its course can be foretold. It has none, he argued. He found the belief in Plato, and in modern times in Hegel and Marx ([Gorton](#gorton-iep)). The growth of knowledge shapes history, and we cannot know today what we shall know only tomorrow ([*The Poverty of Historicism*](#popper-1957), 1957). How he and others criticised the idea of progress in history is told under [critiques of progress](/positioning/subjects/p/philosophy-of-history/critiques-of-progress/).
+**Historicism.** This is his name for the belief that history has laws from which its course can be foretold. It has none, he argued. He found the belief, and with it the defence of the closed society, in [Plato](/positioning/persons/p/plato/), and in modern times in [Hegel](/positioning/persons/h/hegel/) and [Marx](/positioning/persons/m/marx/) ([Gorton](#gorton-iep)). The growth of knowledge shapes history, and we cannot know today what we shall know only tomorrow ([*The Poverty of Historicism*](#popper-1957), 1957). How he and others criticised the idea of progress in history is told under [critiques of progress](/positioning/subjects/p/philosophy-of-history/critiques-of-progress/).
 
-**The paradox of tolerance.** Unlimited tolerance leads to the end of tolerance. As long as intolerant views can be met by argument it would be unwise to suppress them, but a society should keep the right to do so ([1945](#popper-1945)).
+**The paradox of tolerance.** Unlimited tolerance leads to the end of tolerance. As long as intolerant views can be met by argument it would be unwise to suppress them, but a society should keep the right to do so ([1945](#popper-1945)). The replies are told under [the one and the many](/positioning/subjects/p/political-philosophy/the-one-and-the-many/).
 
 ---
 
@@ -58,7 +56,7 @@ summary: "Karl Popper was an Austrian-British philosopher for whom a theory is s
 
 **Evolutionary epistemology.** Knowledge grows by a kind of natural selection among hypotheses, by trial and the removal of error ([1972](#popper-1972)). An animal dies with its mistaken expectations, while we can "let our conjectures, our theories, die in our stead" ([1978](#popper-1978)). The name of this approach comes from [Donald Campbell](/positioning/persons/c/campbell/) ([1974](#campbell-1974)), who worked it out in his own way ([Bradie and Harms](#bradie-2020)). It is told under [science and knowledge](/positioning/subjects/e/evolution/science-and-knowledge/).
 
-**The standing of Darwinism.** In [1976](#popper-1976) he called the theory of natural selection a metaphysical research programme and not a testable theory. Two years later he took back that it cannot be tested, but still thought it worked as a research programme ([1978](#popper-1978)).
+**The standing of Darwinism.** In [1976](#popper-1976) he called the theory of natural selection not a testable theory but a *metaphysical research programme*, a frame that cannot itself be tested and yet guides research to theories that can. Two years later he took back that it cannot be tested, but still thought it worked as a research programme ([1978](#popper-1978)).
 
 ---
 
@@ -68,7 +66,7 @@ summary: "Karl Popper was an Austrian-British philosopher for whom a theory is s
 
 **Refutation and research programmes.** [Imre Lakatos](/positioning/persons/l/lakatos/) ([1978](#lakatos-1978)) objected that scientists protect the core of a theory by changing what surrounds it, and that without some principle of induction nothing connects passing tests with being reliable. He proposed to judge not single theories but *research programmes*, series of theories built round a core. Popper never dealt with the point about induction directly ([Watkins](#watkins-1997)). [Paul Feyerabend](/positioning/persons/f/feyerabend/), once his student, went further and rejected any fixed method. The debate is told under [philosophy of science](/positioning/subjects/p/philosophy-of-science/).
 
-**Plato, Hegel and Marx.** Classicists objected to his reading of Plato and found errors in it, but later writers still had to answer him ([Gorton](#gorton-iep)). [Walter Kaufmann](#kaufmann-1951) (1951) objected to the chapter on Hegel, and [Maurice Cornforth](#cornforth-1968) (1968) defended Marxism against him.
+**Plato, Hegel and Marx.** Classicists found errors in his reading of Plato ([Gorton](#gorton-iep)). His chapter on Hegel puts together a Hegel who is not in the texts, objected [Walter Kaufmann](#kaufmann-1951) (1951). And Marx never held much of what Popper attacked, answered [Maurice Cornforth](#cornforth-1968) (1968).
 
 ---
 

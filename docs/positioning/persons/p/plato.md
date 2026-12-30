@@ -12,19 +12,19 @@ summary: "Plato was the Athenian philosopher for whom behind the changing things
 
 {% include person-summary.html %}
 
-[Plato](https://iep.utm.edu/plato/) came of a noble family in Athens and was a follower of Socrates. When Socrates was put to death in 399 BCE he left the city. At about forty he travelled to Italy and Sicily, and on his return he founded [the Academy](https://en.wikipedia.org/wiki/Platonic_Academy), the school in which [Aristotle](/positioning/persons/a/aristotle/) studied. He died about 348. He wrote dialogues and never speaks in them himself. What he held must therefore be read out of what others say in them, mostly Socrates. The dialogues are usually sorted into early, middle and late ones.
+[Plato](https://iep.utm.edu/plato/) was born about 428 BCE into a noble family in Athens and was a follower of Socrates. When Socrates was put to death in 399 BCE he left the city. At about forty he travelled to Italy and Sicily, and on his return he founded [the Academy](https://en.wikipedia.org/wiki/Platonic_Academy), the school in which [Aristotle](/positioning/persons/a/aristotle/) studied. He died about 348. He wrote dialogues and never speaks in them himself. What he held must therefore be read out of what others say in them, mostly Socrates. The dialogues are usually sorted into early, middle and late ones.
 
 ---
 
 ## The Forms
 
-**The theory of Forms.** Beside the changing things that we see there are unchanging objects, which exist apart from them and which we grasp by thought. Beautiful things come and go, while beauty itself does not, and a thing is beautiful by sharing in it, by *participation* ([*Phaedo*](#plato-1914) 78c–79a, 100b–d; [*Parmenides*](#plato-1892e) 130b). For the many things that have one name Plato assumes one such *Form* ([*Republic*](#plato-1969) 596a). In the [*Symposium*](#plato-1892h) love climbs as on a ladder, from one beautiful body to all, to beautiful ways of living, to knowledge, and at last to beauty itself.
+**The theory of Forms.** Beside the changing things that we see there are unchanging objects, which exist apart from them and which we grasp by thought. Beautiful things come and go, while beauty itself does not, and a thing is beautiful by sharing in it, by *participation* ([*Phaedo*](#plato-1914) 78c–79a, 100b–d; [*Parmenides*](#plato-1892e) 130b). For the many things that have one name Plato assumes one such *Form* ([*Republic*](#plato-1969) 596a). In the [*Symposium*](#plato-1892h) love climbs as on a ladder (the *ladder of love*), from one beautiful body to all, to beautiful ways of living, to knowledge, and at last to beauty itself.
 
 **The argument from flux.** What always changes cannot be known, and so, if there is knowledge, something must remain. This, says Aristotle ([*Metaphysics*](#aristotle-1928b) I.6, XIII.4), is why Plato assumed the Forms, since he had learnt from the followers of [Heraclitus](/positioning/persons/h/heraclitus/) that everything we can perceive is in flux. In the [*Cratylus*](#plato-1926) Socrates reports Heraclitus as saying that one cannot step twice into the same river (402a), and argues that if everything changed in every way, nothing could be named or known (439d–440b; [*Theaetetus*](#plato-1921) 182c–183b).
 
-**The third man argument.** Each Form seems to call for a further one, so that there would not be one Form but endlessly many. If all large things are large through the Form of the large, and this Form is large as well, there must be a further Form for them all, and so on without end. Plato raises this objection himself, through the old [Parmenides](/positioning/persons/p/parmenides/) in the [*Parmenides*](#plato-1892e) (132a–b). Its name comes from Aristotle ([Rickless](#rickless-2026)). Whether Plato later changed the doctrine is disputed ([Kraut](#kraut-2026)).
+**The third man argument.** Each Form seems to call for a further one, so that there would not be one Form but endlessly many. If all large things are large through the Form of the large, and this Form is large as well, there must be a further Form for them all, and so on without end. Plato raises this objection himself, through the old [Parmenides](/positioning/persons/p/parmenides/) in the [*Parmenides*](#plato-1892e) (132a–b). Aristotle tells it of man: beside the many men and the Form of man there would be a third ([Rickless](#rickless-2026)).
 
-**The Form of the Good.** The Good is the highest of the Forms. It makes things knowable and gives the mind the power to know them, as the sun makes things visible and gives the eye the power to see ([*Republic*](#plato-1969) 508b–509b).
+**The Form of the Good.** The Good is the highest of the Forms. It makes things knowable and gives the mind the power to know them, as the sun makes things visible and gives the eye the power to see ([*Republic*](#plato-1969) 508b–509b). What we can grasp falls into four levels (the *divided line*): images, visible things, the objects of mathematics, which reasons from assumptions, and the Forms ([*Republic*](#plato-1969) 509d–511e).
 
 ---
 
@@ -34,13 +34,9 @@ summary: "Plato was the Athenian philosopher for whom behind the changing things
 
 **Knowledge and true opinion.** Someone may believe what is right by chance. Such opinions run away unless they are tied down by reasoning about why they are so, and only then are they knowledge ([*Meno*](#plato-1892d) 97–98). The [*Theaetetus*](#plato-1921) examines whether knowledge is true opinion with an account, and finds no satisfactory answer. The debate is told under [epistemology](/positioning/subjects/e/epistemology/).
 
-**The divided line.** What we can grasp falls into four levels: images, visible things, the objects of mathematics, which reasons from assumptions, and the Forms ([*Republic*](#plato-1969) 509d–511e).
+**The cave.** People without education are like prisoners in a cave who see only shadows on a wall and take them for the things themselves. One who is freed is at first blinded by the light, and only by degrees comes to see things as they are, and in the end the sun. Education is therefore not putting sight into blind eyes, but turning the whole soul round ([*Republic*](#plato-1969) 514–518). The way up is *dialectic*, reasoning by question and answer that goes to what each thing is, without relying on the senses ([*Republic*](#plato-1969) 532a–534b). It includes bringing many things under one Form and dividing them where the natural joints are ([*Phaedrus*](#plato-1892f) 265d–e).
 
-**The cave.** People without education are like prisoners in a cave who see only shadows on a wall and take them for the things themselves. One who is freed is at first blinded by the light, and only by degrees comes to see things as they are, and in the end the sun. Education is therefore not putting sight into blind eyes, but turning the whole soul round ([*Republic*](#plato-1969) 514–518).
-
-**Dialectic.** This is reasoning by question and answer that goes to what each thing is, without relying on the senses ([*Republic*](#plato-1969) 532a–534b). It includes bringing many things under one Form and dividing them where the natural joints are ([*Phaedrus*](#plato-1892f) 265d–e).
-
-**The self-refutation argument.** [Protagoras](https://en.wikipedia.org/wiki/Protagoras) held that what seems true to someone is true for that person. Plato's Socrates answers that he must then grant the truth of those who say that he is wrong ([*Theaetetus*](#plato-1921) 170e–171c). Whether the argument succeeds is much disputed ([Chappell and Verde](#chappell-2025)).
+**The self-refutation argument.** [Protagoras](https://en.wikipedia.org/wiki/Protagoras) held that what seems true to someone is true for that person. Plato's Socrates answers that he must then grant the truth of those who say that he is wrong ([*Theaetetus*](#plato-1921) 170e–171c). The replies are told under [the disputes about pluralism](/positioning/subjects/p/pluralism/the-disputes/).
 
 **Not-being and falsehood.** Parmenides had denied that one can speak of what is not. In the [*Sophist*](#plato-1892b) a visitor from Elea replies that whoever says that a thing *is not* large does not speak of the opposite of being, but only of something different from the large. One can therefore speak of what is not, and false statements are possible (241d, 257b–258e).
 
@@ -52,7 +48,7 @@ summary: "Plato was the Athenian philosopher for whom behind the changing things
 
 **Virtue as knowledge.** Whoever knows what is good will do it. Nobody willingly goes for what they think is bad, and so wrongdoing comes from ignorance ([*Protagoras*](#plato-1967a) 352b–358d). This is the view of Socrates in the early dialogues. The *Republic*, with its divided soul, makes room for acting against one's reason ([Brown](#brown-2017)).
 
-**The immortality of the soul.** In the [*Phaedo*](#plato-1914) Socrates argues for it on the day of his death. The soul must have existed before birth, since learning is recollection. It is like the unchanging things it knows, and it brings life, so that it cannot admit death.
+**The immortality of the soul.** In the [*Phaedo*](#plato-1914) Socrates argues for it on the day of his death. The soul must have existed before birth, since learning is recollection. It is like the unchanging things it knows. And it is what brings life, so that it cannot itself admit death.
 
 **The Euthyphro dilemma.** Is something holy because the gods love it, or do they love it because it is holy? If the second is true, to say that the gods love it does not say what holiness is ([*Euthyphro*](#plato-1914c) 10a–11a). In later [ethics](/positioning/subjects/e/ethics/) the question is asked of the good.
 
@@ -64,19 +60,19 @@ summary: "Plato was the Athenian philosopher for whom behind the changing things
 
 **The myth of the metals.** Each person is to do one kind of work, since people have different gifts and work will not wait (370a–c). The citizens are also to be told a "noble lie": all are brothers, but the god has mixed gold into those who are to rule, silver into their helpers, and iron and brass into farmers and craftsmen. Children move up or down according to the metal they show ([*Republic*](#plato-1969) 414b–415c). [Jacques Rancière](/positioning/persons/r/ranciere/) reads it as a story told to justify that craftsmen stay at their work.
 
-**The poets.** Art is imitation (*mimesis*) and stands far from the truth. A painted bed imitates a bed, which itself follows the Form of the bed. Tragedy also makes us enjoy feelings of which we should be ashamed. Apart from hymns to the gods and praise of good people, poetry must leave the city, unless someone can defend it ([*Republic*](#plato-1969) 596a–607c). Whether art has to do with truth and a good life has been asked ever since, as told under [the subordination of aesthetics](/positioning/subjects/a/aesthetics-in-philosophy/the-subordination-arc/).
+**Art as imitation** (*mimesis*). Art, for Plato, copies what is itself a copy, and so stands far from the truth. A painted bed imitates a bed, which itself follows the Form of the bed. Tragedy also makes us enjoy feelings of which we should be ashamed. Apart from hymns to the gods and praise of good people, poetry must leave the city, unless someone can defend it ([*Republic*](#plato-1969) 596a–607c). Whether art has to do with truth and a good life has been asked ever since, as told under [the subordination of aesthetics](/positioning/subjects/a/aesthetics-in-philosophy/the-subordination-arc/).
 
 ---
 
 ## The world
 
-**The Demiurge.** In the [*Timaeus*](#plato-1929) (28a–30a) the world is the work of a good craftsman who looks to an eternal model and brings order into what was without order. He does not create from nothing. The account is called only a likely one, and whether it is meant literally has been disputed since antiquity ([Zeyl and Sattler](#zeyl-2022)).
+**The Demiurge.** In the [*Timaeus*](#plato-1929) (28a–30a) the world is the work of a good craftsman who looks to an eternal model and brings order into what was without order. He does not create from nothing. Timaeus calls his account only a likely one ([Zeyl and Sattler](#zeyl-2022)).
 
 ---
 
 ## Words and writing
 
-**The correctness of names.** The [*Cratylus*](#plato-1892) asks whether the names of things are right by nature or by agreement. Socrates finds something in both answers, and concludes that it is better to learn from the things than from their names.
+**The correctness of names.** The [*Cratylus*](#plato-1926) asks whether the names of things are right by nature or by agreement. Socrates finds something in both answers, and concludes that it is better to learn from the things than from their names.
 
 **The critique of writing.** Writing will make people forgetful, since they rely on marks outside themselves, and will let them seem wise without being so. A written text cannot answer questions or defend itself ([*Phaedrus*](#plato-1892f) 274–275). Writing is there called a *pharmakon*, a word that means both remedy and poison. The reading that [Jacques Derrida](/positioning/persons/d/derrida/) built on this is told under [deconstruction](/positioning/subjects/d/deconstruction/).
 
@@ -88,7 +84,7 @@ summary: "Plato was the Athenian philosopher for whom behind the changing things
 
 **The true world.** [Friedrich Nietzsche](/positioning/persons/n/nietzsche/) ([1889](#nietzsche-1889)) saw in Plato the beginning of the belief in a true world behind the one we live in, a belief whose history he tells as that of an error.
 
-**The closed society.** [Karl Popper](/positioning/persons/p/popper/) ([1945](#popper-1945)) read the *Republic* as the plan of a society in which the individual counts only as a part ([Gorton](#gorton-iep)). [Eric Brown](#brown-2017) objects that the book also shows how a person becomes happy, but he too calls the city totalitarian.
+**The closed society.** [Karl Popper](/positioning/persons/p/popper/) ([1945](#popper-1945)) read the *Republic* as the plan of a society in which the individual counts only as a part ([Gorton](#gorton-iep)). [Eric Brown](#brown-2017) objects that the book also shows how a person becomes happy, though he too finds some of its features totalitarian.
 
 ---
 
@@ -96,11 +92,8 @@ summary: "Plato was the Athenian philosopher for whom behind the changing things
 
 - <span id="aristotle-1928b"></span>**[Aristotle](/positioning/persons/a/aristotle/)**. [*Metaphysics*](https://archive.org/details/worksofaristotle0008wdro_z2x3), I.6, I.9, XIII.4–5. Trans. W. D. Ross, in J. A. Smith and W. D. Ross (eds), *The Works of Aristotle*, vol. 8, 2nd edition. Oxford: Clarendon Press, 1928.
 - <span id="brown-2017"></span>**Brown, Eric** (2017). [Plato's ethics and politics in *The Republic*](https://plato.stanford.edu/entries/plato-ethics-politics/). *Stanford Encyclopedia of Philosophy*.
-- <span id="chappell-2025"></span>**Chappell, Sophie-Grace** and Francesco Verde (2025). [Plato on knowledge in the *Theaetetus*](https://plato.stanford.edu/entries/plato-theaetetus/). *Stanford Encyclopedia of Philosophy* (first published 7 May 2005; substantive revision 7 February 2025).
 - <span id="gorton-iep"></span>**Gorton, William** (n.d.). [Karl Popper: Political Philosophy](https://iep.utm.edu/popp-pol/). *Internet Encyclopedia of Philosophy*.
-- <span id="kraut-2026"></span>**Kraut, Richard** (2026). [Plato](https://plato.stanford.edu/entries/plato/). *Stanford Encyclopedia of Philosophy* (first published 20 March 2004; substantive revision 24 April 2026).
 - <span id="nietzsche-1889"></span>**[Nietzsche, Friedrich](/positioning/persons/n/nietzsche/)** (1889). *Götzen-Dämmerung*. Leipzig: C. G. Naumann. English: *Twilight of the Idols*. See [the translation](https://www.gutenberg.org/ebooks/52263) by Anthony M. Ludovici.
-- <span id="plato-1892"></span>**Plato**. [*Cratylus*](https://archive.org/details/b24750189_0001). Trans. [Benjamin Jowett](https://en.wikipedia.org/wiki/Benjamin_Jowett), in *The Dialogues of Plato*, 3rd edition, vol. 1. Oxford: Clarendon Press, 1892.
 - <span id="plato-1892b"></span>**Plato**. [*Sophist*](https://archive.org/details/b24750189_0004), 241d, 257b–258e. Trans. [Benjamin Jowett](https://en.wikipedia.org/wiki/Benjamin_Jowett), in *The Dialogues of Plato*, 3rd edition, vol. 4. Oxford: Clarendon Press, 1892.
 - <span id="plato-1892d"></span>**Plato**. [*Meno*](https://archive.org/details/b24750189_0002). Trans. [Benjamin Jowett](https://en.wikipedia.org/wiki/Benjamin_Jowett), in *The Dialogues of Plato*, 3rd edition, vol. 2. Oxford: Clarendon Press, 1892.
 - <span id="plato-1892e"></span>**Plato**. [*Parmenides*](https://archive.org/details/b24750189_0004). Trans. [Benjamin Jowett](https://en.wikipedia.org/wiki/Benjamin_Jowett), in *The Dialogues of Plato*, 3rd edition, vol. 4. Oxford: Clarendon Press, 1892.

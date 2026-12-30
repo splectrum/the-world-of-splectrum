@@ -12,15 +12,15 @@ summary: "Pierre-Joseph Proudhon was a French printer and social thinker who att
 
 {% include person-summary.html %}
 
-[Proudhon](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Proudhon,_Pierre_Joseph) was born in Besançon in 1809, a cooper's son. He had to leave school for want of money and became a printer. In 1838 a grant took him to Paris, where he wrote [*What Is Property?*](#proudhon-1840) (1840). After the revolution of 1848 he sat in the National Assembly. The next year he was sent to prison for articles against Louis Bonaparte, and he went on writing there. A later book drove him to Brussels for some years. He died near Paris in 1865.
+[Proudhon](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Proudhon,_Pierre_Joseph) was born in Besançon in 1809, a cooper's son. He had to leave school for want of money and became a printer. In 1838 a grant took him to Paris, where he wrote [*What Is Property?*](#proudhon-1840) (1840). After the revolution of 1848 he sat in the National Assembly. The next year he was sent to prison for articles against Louis Bonaparte, and he went on writing there. A later book drove him to Brussels for some years. He died in Paris in 1865.
 
 ---
 
 ## Property
 
-**Property and possession.** *Property*, as Proudhon attacks it, is the right to an income from what others use, such as the rent that a farmer pays to an owner who does nothing. Of this he says that "property is theft" ([1840](#proudhon-1840)). *Possession* is the use of what one lives in or works with, and he has nothing against it. In a theatre the seats belong to all, and yet the one I sit in is mine for as long as I sit there.
+**Property and possession.** *Property*, as Proudhon attacks it, is the right to an income from what others use, such as the rent that a farmer pays to an owner who does nothing. Of this he says that "property is theft" ([1840](#proudhon-1840)). *Possession* is the use of what one lives in or works with, and he has nothing against it. In a theatre the seats belong to all, he says with Cicero, and yet each person has the seat they sit in for as long as they sit there.
 
-**Collective force** is the force that people have together and that none of them has alone. Two hundred grenadiers set up the obelisk of Luxor in a few hours, and one man could not have done it in two hundred days. The employer pays each worker for the day. What their joint force brings he pays to nobody and keeps, and for Proudhon it is owed to all of them.
+**Collective force** is the force that people have together and that none of them has alone. Two hundred grenadiers set up the obelisk of Luxor in a few hours, and one man could not have done it in two hundred days. The employer pays each worker for the day. What their joint force brings he pays to nobody and keeps, and for Proudhon it is owed to all of them ([1840](#proudhon-1840)).
 
 **Economic contradictions**, or *antinomies*, are what Proudhon finds in every economic idea: each has a good and a bad side ([*System of Economic Contradictions*](#proudhon-1846), 1846). Property too lets some live on the work of others, and yet makes a person stronger and more careful, and holds the family together. That property is theft and that property is freedom can be shown equally well, he [wrote later](#proudhon-1849), and the two stand side by side.
 
@@ -32,7 +32,7 @@ summary: "Pierre-Joseph Proudhon was a French printer and social thinker who att
 
 **Exchange at cost** means that a thing should be sold for what it cost in time and outlay ([1840](#proudhon-1840)). In [1846](#proudhon-1846) he makes labour the measure by which products are exchanged, and calls this *constituted value*.
 
-**Free credit** means lending without interest. In 1849 Proudhon founded a *People's Bank*, in which people could exchange what they had made and borrow at no more than cost. Some 37,000 joined. Before it could open he was sentenced to prison, and he closed it and paid the money back.
+**Free credit** means lending without interest. In 1849 Proudhon founded a *People's Bank*, in which people could exchange what they had made and borrow at no more than cost. Some 37,000 joined. Before it could open he was sentenced to prison, and he closed it and paid the money back (the life of Proudhon in the English edition of [1840](#proudhon-1840)).
 
 **Workers' companies** are associations in which a railway, a mine or a factory belongs to all who work there, and not to rich owners or the state. They are Proudhon's answer for work that no single person can do ([*General Idea of the Revolution*](#proudhon-1851), 1851). Everyone has a share. Those in charge are elected, and pay goes by skill and responsibility.
 
@@ -44,7 +44,7 @@ summary: "Pierre-Joseph Proudhon was a French printer and social thinker who att
 
 **Federalism** is order by a pact ([*The Principle of Federation*](#proudhon-1863), 1863). Families, towns and countries bind themselves to certain tasks, equally on all sides, and keep the rest in their own hands. For Proudhon this is in politics what mutualism is in the economy.
 
-**Reform without force.** To change society by force would be a contradiction, Proudhon wrote to [Karl Marx](/positioning/persons/m/marx/) in [1846b](#proudhon-1846b). He warned him not to become the leader of a new intolerance. He himself would rather burn property by a slow fire than give it new strength by a massacre of the owners.
+**Reform without force.** To change society by force would be a contradiction, Proudhon wrote to [Karl Marx](/positioning/persons/m/marx/) in 1846 ([1846b](#proudhon-1846b)). He warned him not to become the leader of a new intolerance. He himself would rather burn property by a slow fire than give it new strength by a massacre of the owners.
 
 **The group as a real being.** "Everything that exists is grouped; everything that forms a group is one", Proudhon holds ([*The Philosophy of Progress*](#proudhon-1853), 1853). The more parts a group has and the more ties between them, the more real it is. A society too is therefore a being of its own, made up of the ties between its members.
 
@@ -52,9 +52,9 @@ summary: "Pierre-Joseph Proudhon was a French printer and social thinker who att
 
 ## Criticism
 
-**Exchange or production.** Fair exchange between single workers belongs to the small workshops of the past, [Marx](#marx-1847) answered in 1847. What property is, he added in 1865, one learns not from questions of law and will, but from how people stand to each other when they produce ([letter to Schweitzer](#marx-1865)). To change society by loans without interest is for him a "petty-bourgeois fantasy".
+**Exchange or production.** Fair exchange between single workers belongs to the small workshops of the past, [Marx](#marx-1847) answered in 1847. What property is, he added in 1865, one learns not from questions of law and will, but from how people stand to each other when they produce. To change society by loans without interest is for him a "petty-bourgeois fantasy" ([letter to Schweitzer](#marx-1865)).
 
-**Each person's part.** In common work nobody can say how much is due to whom, held [Kropotkin](#kropotkin-1892) (1892), and so it cannot be paid by the hour or by skill. Proudhon hated private property, he thinks, and kept it only because he believed that people need it as a protection against the state. What he kept was *possession*, Kropotkin wrote later ([1910](#kropotkin-1910)).
+**Each person's part.** In common work nobody can say how much is due to whom, held [Kropotkin](#kropotkin-1892) (1892), and so it cannot be paid by the hour or by skill.
 
 **The equality of women.** Proudhon did not count women among the equals who make contracts, and wanted them in the household. [Jenny d'Héricourt](#hericourt-1860) (1860) held him to his own words. Whoever has conscience, reason and freedom, and works, he had written, is a sacred person. Then let him prove that women have none of these, or respect them.
 
@@ -64,7 +64,7 @@ summary: "Pierre-Joseph Proudhon was a French printer and social thinker who att
 
 - <span id="hericourt-1860"></span>**[d'Héricourt, Jenny](https://en.wikipedia.org/wiki/Jenny_d%27H%C3%A9ricourt)** (1860). *La femme affranchie*. English: [*A Woman's Philosophy of Woman*](https://archive.org/details/awomansphilosop00hrgoog). New York: Carleton, 1864.
 - <span id="kropotkin-1892"></span>**[Kropotkin, Peter](/positioning/persons/k/kropotkin/)** (1892). *La Conquête du pain*. Paris: Tresse et Stock. English: [*The Conquest of Bread*](https://www.gutenberg.org/ebooks/23428).
-- <span id="kropotkin-1910"></span>**Kropotkin, Peter** (1910). [Anarchism](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Anarchism). *Encyclopædia Britannica*, 11th edition.
+- <span id="kropotkin-1910"></span>**[Kropotkin, Peter](/positioning/persons/k/kropotkin/)** (1910). [Anarchism](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Anarchism). *Encyclopædia Britannica*, 11th edition.
 - <span id="marx-1847"></span>**[Marx, Karl](/positioning/persons/m/marx/)** (1847). [*Misère de la philosophie: Réponse à la Philosophie de la misère de M. Proudhon*](https://archive.org/details/bub_gb_eCRQAAAAcAAJ). Paris: A. Frank; Brussels: C. G. Vogler. English: *The Poverty of Philosophy*.
 - <span id="marx-1865"></span>**[Marx, Karl](/positioning/persons/m/marx/)** (1865). [Letter to J. B. Schweitzer on Proudhon](https://www.marxists.org/archive/marx/works/1865/letters/65_01_24.htm), 24 January.
 - <span id="proudhon-1840"></span>**Proudhon, Pierre-Joseph** (1840). *Qu'est-ce que la propriété? ou Recherches sur le principe du droit et du gouvernement*. English: [*What is Property? An Inquiry into the Principle of Right and of Government*](https://www.gutenberg.org/ebooks/360).

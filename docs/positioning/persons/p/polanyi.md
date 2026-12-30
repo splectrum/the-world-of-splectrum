@@ -12,13 +12,15 @@ summary: "Michael Polanyi was a Hungarian-British chemist and philosopher who he
 
 {% include person-summary.html %}
 
-[Polanyi](https://en.wikipedia.org/wiki/Michael_Polanyi) was born in Budapest in 1891 into a Jewish family. He first became a doctor and then a chemist, and in Berlin studied crystals and the speed of chemical reactions. [Eugene Wigner](/positioning/persons/w/wigner/) took his doctorate with him there in 1925. In 1933 he left Germany for Manchester. A visit to the Soviet Union in 1935 turned him against the planning of science. In 1948 Manchester gave him a chair in social studies, because his main work had moved away from chemistry. He died in Northampton in 1976. The economist Karl Polanyi was his brother.
+[Polanyi](https://en.wikipedia.org/wiki/Michael_Polanyi) was born in Budapest in 1891 into a Jewish family. The economist Karl Polanyi was his brother. He first became a doctor and then a chemist, and in Berlin studied crystals and the speed of chemical reactions. [Eugene Wigner](/positioning/persons/w/wigner/) took his doctorate with him there in 1925. In 1933 he left Germany for Manchester. A visit to the Soviet Union in 1935 turned him against the planning of science. In 1948 Manchester gave him a chair in social studies, because his main work had moved away from chemistry. He died in Northampton in 1976.
 
 ---
 
 ## Knowing
 
-**Tacit knowledge** is knowledge that cannot be fully put into words. "We can know more than we can tell", Polanyi writes in [*The Tacit Dimension*](#polanyi-1966) (1966). We recognise a face among a thousand and cannot say by what. We ride a bicycle and cannot say how we keep upright. For him all knowledge is either tacit or rooted in tacit knowledge ([1966b](#polanyi-1966b)). This holds for science too. No rule, he argues, says how one finds a good idea, and none settles for certain whether it is right. What cannot be told is learnt by example, as an apprentice learns by watching the master. [Thomas Kuhn](/positioning/persons/k/kuhn/) named Polanyi in *The Structure of Scientific Revolutions* ([1962](#kuhn-1962)), because he too held that much of a scientist's success rests on tacit knowledge gained by practice. Polanyi in turn found his views confirmed in the book ([John Preston](#preston-2022)).
+**Tacit knowledge** is knowledge that cannot be fully put into words. "We can know more than we can tell", Polanyi writes in [*The Tacit Dimension*](#polanyi-1966) (1966a). We recognise a face among a thousand and cannot say by what. We ride a bicycle and cannot say how we keep upright. For him all knowledge is either tacit or rooted in tacit knowledge ([1966b](#polanyi-1966b)).
+
+**Tacit knowledge in science.** No rule, he argues, says how one finds a good idea, and none settles for certain whether it is right. What cannot be told is learnt by example, as an apprentice learns by watching the master. [Thomas Kuhn](/positioning/persons/k/kuhn/) named Polanyi in *The Structure of Scientific Revolutions* ([1962](#kuhn-1962)), because he too held that much of a scientist's success rests on tacit knowledge gained by practice. Polanyi in turn found his views confirmed in the book ([John Preston](#preston-2022)).
 
 **Focal and subsidiary awareness** are two ways of being aware of something. We attend *from* many clues, of which we are only subsidiarily aware, *to* what they mean together, and on this our attention is focal. The two exclude each other. A pianist who begins to attend to the fingers may have to stop. Subsidiary does not mean unconscious, Polanyi warns ([1965](#polanyi-1965)). He took the pattern from *Gestalt psychology*, for which we perceive a whole, and not its parts one by one.
 
@@ -38,9 +40,9 @@ summary: "Michael Polanyi was a Hungarian-British chemist and philosopher who he
 
 ## Science and society
 
-**The republic of science** is Polanyi's picture of how scientists work together without a plan ([1962](#polanyi-1962)). They are like people at a large jigsaw puzzle. Each sees what the others do, and takes the next step that this makes possible. To direct them from a centre, he warns, would bring science almost to a standstill. But not everything is allowed. A shared scientific opinion decides what is plausible and worth doing. Its authority rests on tradition, which also makes room for what is new. From about 1940 Polanyi had argued against [J. D. Bernal](#bernal-1939) (1939) and others, who wanted science to be organised for the needs of society. *Pure* research, for him, must be left free, and is quite different from *applied* research ([Márta Fehér](#feher-1996)).
+**The republic of science** is Polanyi's picture of how scientists work together without a plan ([1962](#polanyi-1962)). They are like people at a large jigsaw puzzle. Each sees what the others do, and takes the next step that this makes possible. To direct them from a centre, he warns, would bring science almost to a standstill. But not everything is allowed. A shared scientific opinion decides what is plausible and worth doing. Its authority rests on tradition, which also makes room for what is new. From about 1940 Polanyi had argued against [J. D. Bernal](#bernal-1939) (1939) and others, who wanted science to be organised for the needs of society. *Pure* research, for him, must be left free, and is quite different from *applied* research.
 
-**Spontaneous order** is order that comes from the mutual adjustment of many who each act by themselves. The market is for Polanyi only one case of it, as science is another. He used the term from 1948, and also spoke of *polycentric order* ([*The Logic of Liberty*](#polanyi-1951), 1951; [Struan Jacobs](#jacobs-1997)). Jacobs holds that he coined it, while [John Bladel](#bladel-2005) (2005) points to earlier uses. Today it is mostly linked with [Friedrich Hayek](/positioning/persons/h/hayek/). From *polycentric* a line leads to the work of [Elinor Ostrom](/positioning/persons/o/ostrom/) on how people govern what they share ([Paul Aligica and Vlad Tarko](#aligica-2012), 2012).
+**Spontaneous order** is order that comes from the mutual adjustment of many who each act by themselves. The market is for Polanyi only one case of it, as science is another. He used the term from 1948, and also spoke of *polycentric order* ([*The Logic of Liberty*](#polanyi-1951), 1951; [Struan Jacobs](#jacobs-1997)). Today it is mostly linked with [Friedrich Hayek](/positioning/persons/h/hayek/). From *polycentric* a line leads to the work of [Elinor Ostrom](/positioning/persons/o/ostrom/) on how people govern what they share ([Paul Aligica and Vlad Tarko](#aligica-2012), 2012).
 
 ---
 
@@ -50,11 +52,11 @@ summary: "Michael Polanyi was a Hungarian-British chemist and philosopher who he
 
 **How far awareness reaches.** Subsidiary awareness fits tools and probes, grants [Preston](#preston-2022) (2022). But Polanyi extends it even to events in our own brain, and there, Preston objects, the word "awareness" loses its meaning. He adds that what the one who knows cannot specify, somebody else may be able to.
 
-**Whether biology can be reduced** to physics and chemistry is a question for research and cannot be closed in advance, objected Ernest Nagel in 1967. That the lower level lacks the words of the higher does not show that it cannot explain it ([Richard Bube](#bube-1970)'s report).
+**The reduction of biology.** Whether biology can be reduced to physics and chemistry is a question for research and cannot be closed in advance, objected Ernest Nagel in 1967. That the lower level lacks the words of the higher does not show that it cannot explain it ([Richard Bube](#bube-1970)'s report).
 
-**A goal in the growth of living things.** Polanyi was perhaps the most important theorist of emergence in the middle of the century, writes [Clayton](#clayton-2002) (2002). But with fields that steer an organism towards its goal he took over too much from the *vitalism* of Hans Driesch.
+**A goal in the growth of living things.** With fields that steer an organism towards its goal, objects [Clayton](#clayton-2002) (2002), Polanyi took over too much from the [*vitalism*](/positioning/subjects/l/life/life-as-organisation/) of Hans Driesch, for whom life needs something that no machine has.
 
-**Pure and applied research.** [Fehér](#feher-1996) (1996) agrees with Polanyi against direction by the state, but calls his picture of science naive, since it assumes that pure and applied research can be kept apart.
+**Pure and applied research.** [Márta Fehér](#feher-1996) (1996) agrees with Polanyi against direction by the state. But she finds his picture of science naive, since pure and applied research cannot be kept apart.
 
 ---
 
@@ -62,7 +64,6 @@ summary: "Michael Polanyi was a Hungarian-British chemist and philosopher who he
 
 - <span id="aligica-2012"></span>**Aligica, Paul D.** and Vlad Tarko (2012). [Polycentricity: from Polanyi to Ostrom, and beyond](https://doi.org/10.1111/j.1468-0491.2011.01550.x). *Governance* 25(2): 237–262.
 - <span id="bernal-1939"></span>**[Bernal, J. D.](https://en.wikipedia.org/wiki/John_Desmond_Bernal)** (1939). *The Social Function of Science*. London: Routledge.
-- <span id="bladel-2005"></span>**Bladel, John P.** (2005). [Against Polanyi-centrism: Hayek and the re-emergence of "spontaneous order"](https://mises-media.s3.amazonaws.com/qjae8_4_2_4.pdf). *Quarterly Journal of Austrian Economics* 8(4).
 - <span id="bube-1970"></span>**Bube, Richard** (1970). Do life processes transcend physics and chemistry? *Journal of the American Scientific Affiliation* 22 (December): 125–127.
 - <span id="clayton-2002"></span>**[Clayton, Philip](https://en.wikipedia.org/wiki/Philip_Clayton_%28philosopher%29)** (2002). [Emergence, supervenience, and personal knowledge](https://polanyisociety.org/wp-content/uploads/2015/02/TAD29-3-pg8-19-pdf.pdf). *Tradition and Discovery* 29(3): 8–19.
 - <span id="feher-1996"></span>**Fehér, Márta** (1996). [Science and liberalism: Michael Polanyi on the freedom of science](https://www.kfki.hu/~cheminfo/polanyi/9601/science1.html). *Polanyiana* 5(1): 47–62.

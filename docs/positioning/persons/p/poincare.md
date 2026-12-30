@@ -18,43 +18,39 @@ summary: "Henri Poincaré was a French mathematician who founded the algebraic s
 
 ## Mathematics and mechanics
 
-**Topology** studies what stays the same when a shape is bent and stretched without tearing ([*Analysis situs*](#poincare-1895), 1895). He recorded the loops that can be drawn in a space in algebra, the *fundamental group* ([J. J. O'Connor and E. F. Robertson](#oconnor-2003)). He is regarded as the founder of *algebraic topology* (O'Connor and Robertson).
+**Topology** studies what stays the same when a shape is bent and stretched without tearing ([*Analysis situs*](#poincare-1895), 1895). Poincaré told shapes apart by the loops that can be drawn in them. On a ball every loop can be drawn together to a point, and on a ring some cannot. How the loops of a space combine can be put into algebra, as its *fundamental group*. With this he became the founder of *algebraic topology* ([J. J. O'Connor and E. F. Robertson](#oconnor-2003)).
 
-**The Poincaré conjecture.** In [1904](#poincare-1904) he asked whether a closed three-dimensional space in which every loop can be drawn together to a point is always, up to bending, a sphere. For surfaces, one dimension lower, this holds. Grigori Perelman proved in 2002 that it holds here too ([Gerhard Heinzmann and David Stump](#heinzmann-2026); O'Connor and Robertson).
+**The Poincaré conjecture.** In [1904](#poincare-1904) he asked whether a three-dimensional space that is finite and has no edge, and in which every loop can be drawn together to a point, is always, up to bending, a sphere. For surfaces, one dimension lower, this holds. Grigori Perelman proved in 2002 that it holds here too ([Gerhard Heinzmann and David Stump](#heinzmann-2026); [O'Connor and Robertson](#oconnor-2003)).
 
-**The three-body problem** is how three bodies move that attract each other. Poincaré showed that such a system cannot in general be shown to be stable ([1890](#poincare-1890); [Heinzmann and Stump](#heinzmann-2026)). Writing about chance in 1908, he said that small differences at the start may make very great ones at the end: "prediction becomes impossible" ([*Science and Method*](#poincare-1908)). Today such behaviour is called *chaos*. See [Lorenz](/positioning/persons/l/lorenz/).
+**The three-body problem** is how three bodies move that attract each other. Poincaré showed that such a system cannot in general be shown to be stable ([1890](#poincare-1890); [Heinzmann and Stump](#heinzmann-2026)). Writing about chance in 1908, he said that small differences at the start may make very great ones at the end: "prediction becomes impossible" ([*Science and Method*](#poincare-1908)). Today such behaviour is called *chaos*, and is told under [Edward Lorenz](/positioning/persons/l/lorenz/).
 
-**Recurrence theorem.** A mechanical system shut into a bounded space comes back, from almost every state, as near as one likes to where it was, again and again ([1890](#poincare-1890)). In 1893 he turned this against the mechanical account of the second law of thermodynamics, three years before [Zermelo](/positioning/persons/z/zermelo/) ([Jos Uffink](#uffink-2007)).
-
-**Fuchsian functions** repeat under a whole group of transformations. He found that these are the movements of a non-Euclidean geometry ([O'Connor and Robertson](#oconnor-2003); [1908](#poincare-1908)).
+**The recurrence theorem.** A mechanical system shut into a bounded space comes back, from almost every state, as near as one likes to where it was, again and again ([1890](#poincare-1890)). In 1893 he turned this against the attempt to explain by mechanics alone why *entropy*, roughly the disorder of a system, only grows, since in mechanics everything comes back. [Ernst Zermelo](/positioning/persons/z/zermelo/) made the same objection three years later ([Jos Uffink](#uffink-2007)). The answers to it are told under [the laws and the reduction](/positioning/subjects/t/thermodynamics/the-laws-and-the-reduction/).
 
 ---
 
 ## Conventions and relations
 
-**Conventionalism.** The axioms of geometry are for Poincaré neither known in advance nor found by experiment. They are *conventions*, guided by experience but not forced by it. One geometry is not truer than another, only more convenient, as the metric system is not truer than the old measures ([*Science and Hypothesis*](#poincare-1902), 1902). He imagined beings in a sphere that grows colder towards its edge, where everything shrinks with the cold: they would arrive at a non-Euclidean geometry.
+**Conventionalism.** The axioms of geometry are for Poincaré neither known in advance nor found by experiment. They are *conventions*, guided by experience but not forced by it. One geometry is not truer than another, only more convenient, as the metric system is not truer than the old measures ([*Science and Hypothesis*](#poincare-1902), 1902). He imagined beings in a sphere that grows colder towards its edge, where everything shrinks with the cold: they would arrive at a *non-Euclidean* geometry, one in which parallel lines do not behave as we learn at school.
 
-**Simultaneity.** We have no direct sense, he argued, that two distant events happen at the same time. We settle it by rules, chosen so that the laws come out simple ([1898](#poincare-1898)).
+**Simultaneity and relativity.** We have no direct sense, he argued, that two distant events happen at the same time. We settle it by rules, chosen so that the laws come out simple ([1898](#poincare-1898)). He also brought Hendrik Lorentz's theory of the electron into full agreement with the *principle of relativity*, by which the laws are the same for all who move steadily. Unlike [Albert Einstein](/positioning/persons/e/einstein/) he kept the older view of space and time ([1906](#poincare-1906); [Heinzmann and Stump](#heinzmann-2026)).
 
-**Relations.** When a theory falls, he argued, its equations may survive, because the relations they state are real. Science, for him, reaches these relations and not the things themselves ([1902](#poincare-1902)). [John Worrall](#worrall-1989) took this up as *structural realism* (1989).
-
-**Relativity.** He brought Lorentz's theory into full agreement with the principle of relativity, but kept the older view of space and time ([1906](#poincare-1906); [Heinzmann and Stump](#heinzmann-2026)). How much of special relativity is his is disputed. See [Einstein](/positioning/persons/e/einstein/).
+**Relations in science.** When a theory falls, he argued, its equations may survive, because the relations they state are real. Science, for him, reaches these relations and not the things themselves ([1902](#poincare-1902)). [John Worrall](#worrall-1989) took this up as *structural realism* (1989).
 
 ---
 
 ## Logic and invention
 
-**Intuition against logic.** Mathematics, he held, cannot be reduced to logic. *Mathematical induction*, the step from each number to the next, rests on the mind's power to repeat an act without end ([1902](#poincare-1902)). He objected that [Hilbert](/positioning/persons/h/hilbert/)'s first sketch (1904) of a proof that arithmetic is free of contradiction already used induction ([Richard Zach](#zach-2023)). [Brouwer](/positioning/persons/b/brouwer/) took up intuition in another way.
+**Intuition and logic.** Mathematics, he held, cannot be reduced to logic. *Mathematical induction*, the step from each number to the next, rests on the mind's power to repeat an act without end ([1902](#poincare-1902)). He objected that [Hilbert](/positioning/persons/h/hilbert/)'s first sketch (1904) of a proof that arithmetic is free of contradiction already used induction ([Richard Zach](#zach-2023)).
 
-**The vicious circle principle.** A thing may not be defined, Poincaré held, by means of a whole to which it already belongs; from such definitions the paradoxes come. [Russell](/positioning/persons/r/russell/) granted in 1906 that there was some truth in this, and built his theory of types on the principle. Poincaré offered no such theory ([Heinzmann and Stump](#heinzmann-2026)).
+**The vicious circle principle.** A thing may not be defined, Poincaré held, by means of a whole to which it already belongs; from such definitions the paradoxes of set theory come. [Russell](/positioning/persons/r/russell/) granted in 1906 that there was some truth in this, and built his theory of types on the principle ([Heinzmann and Stump](#heinzmann-2026)).
 
-**Sudden illumination.** Invention, he held, begins with hard work. Then comes a pause in which the work goes on without our knowing, then a sudden idea, then checking. The link between his Fuchsian functions and non-Euclidean geometry came to him as he stepped onto a bus at Coutances. A feeling for beauty, he suggested, sifts what reaches consciousness ([1908](#poincare-1908)).
+**Sudden illumination.** Invention, he held, begins with hard work. Then comes a pause in which the work goes on without our knowing, then a sudden idea, then checking. He had seen it in his own work on *Fuchsian functions*, which repeat under a whole group of movements, as a wave repeats when it is shifted. As he stepped onto a bus at Coutances it came to him that these are the movements of a non-Euclidean geometry. A feeling for beauty, he suggested, sifts what reaches consciousness ([1908](#poincare-1908)).
 
 ---
 
 ## Criticism
 
-**Conventions do not fit general relativity.** Most philosophers of space and time have held that conventions of measurement do not fit general relativity, and some now dispute this ([Heinzmann and Stump](#heinzmann-2026)).
+**Conventionalism and general relativity.** In general relativity the geometry of space and time depends on the matter in it. It seems therefore to be something we can measure and not something we choose, and most philosophers of space and time have held that Poincaré's view does not fit the theory. Patrick Duerr and James Read argue that there are readings of it that leave room for conventions ([Heinzmann and Stump](#heinzmann-2026)).
 
 ---
 
