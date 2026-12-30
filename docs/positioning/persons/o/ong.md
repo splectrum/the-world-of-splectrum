@@ -12,43 +12,37 @@ summary: "Walter J. Ong was an American Jesuit and scholar of literature who arg
 
 {% include person-summary.html %}
 
-[Ong](https://www.slu.edu/arts-and-sciences/ong-center/walter-ong.php) was born in Kansas City in 1912. He became a Jesuit in 1935, wrote his master's thesis on the poet Gerard Manley Hopkins under [Marshall McLuhan](https://en.wikipedia.org/wiki/Marshall_McLuhan), and became a priest in 1946. He took a doctorate at Harvard in 1955 on the logician Ramus, taught English at Saint Louis University and died in 2003 ([Andrew Ivers](#ivers-2003); [Thomas J. Farrell](#farrell-1983)).
+[Ong](https://www.slu.edu/arts-and-sciences/ong-center/walter-ong.php) was born in Kansas City in 1912. He became a Jesuit in 1935, wrote his master's thesis on the poet Gerard Manley Hopkins under [Marshall McLuhan](https://en.wikipedia.org/wiki/Marshall_McLuhan), and became a priest in 1946. He took a doctorate at Harvard in 1955 on the French logician Petrus Ramus, taught English at Saint Louis University and died in 2003 ([Andrew Ivers](#ivers-2003); [Thomas J. Farrell](#farrell-1983)).
 
 ---
 
 ## Orality
 
-**Primary orality** is the speech and thought of people who do not know writing at all. "Illiterate" would, he objected, name them by what they lack ([1987](#ong-1987)).
+**Primary orality** is the speech and thought of people who do not know writing at all. What is not written down must be remembered, Ong argued, and so their thought takes a form that is easy to say again: rhythm, set phrases, proverbs, repetition. It strings one statement after another, often with *and*, as the first chapter of Genesis does, and it holds on to what is already known ([*Orality and Literacy*](#ong-1982), 1982; [Albert Lord](#lord-1987)). Ong chose the word *oral* in place of "illiterate", which names a culture by what it lacks, and of "savage" or "prelogical", which set it below ours. Oral thought, he wrote, is as human as ours ([1987](#ong-1987)).
 
-**How oral cultures think.** What is not written down must be remembered, Ong argued, so thought takes a form that is easy to say again: rhythm, set phrases, proverbs, repetition. It adds one thing to the next, and it is conservative ([*Orality and Literacy*](#ong-1982), 1982; [Albert Lord](#lord-1987)).
-
-**"Oral", not "primitive".** The word was to replace others such as "savage" or "prelogical": oral thought, he wrote, is as human as ours ([1987](#ong-1987)).
-
-**Secondary orality** is his name for the world of telephone, radio and television: a world of speech again, but one that depends on writing and print ([1987](#ong-1987)).
-
-**Oral residue** is his name for habits of oral thought that live on long after writing has come, in school rhetoric for one ([1987](#ong-1987); [Lord](#lord-1987)).
+**Oral residue and secondary orality.** Orality does not end when writing comes. Habits of oral thought live on for a long time, in school rhetoric for one, and these Ong calls *oral residue*. *Secondary orality* is the new world of speech that came with telephone, radio and television. It fills the air with words again, but it could neither come about nor be kept going without writing and print ([1987](#ong-1987); [Lord](#lord-1987)).
 
 ---
 
 ## Writing and print
 
-**Writing is a technology that restructures thought.** Writing, Ong held, is made, not grown, and whoever has taken it in thinks differently even when speaking. Long analysis and science need it, he held, and so, following [Eric Havelock](#havelock-1983), does metaphysics, the question of being itself. Writing is not the only thing that changes thought, but for him it is the most far-reaching ([1982](#ong-1982); [1986](#ong-1986); [1987](#ong-1987)).
+**Writing as a technology.** Writing, Ong held, is made, not grown, and whoever has taken it in thinks differently even when speaking. Long analysis and science need it, he held, and so, following [Eric Havelock](#havelock-1983), does metaphysics, the question of being itself. Writing is not the only thing that changes thought, but for him it is the most far-reaching ([1982](#ong-1982); [1986](#ong-1986); [1987](#ong-1987)).
 
-**Print.** The logician Ramus set out arguments in charts, and Ong saw there the turn, with print, from spoken dispute to thought laid out for the eye ([*Ramus, Method, and the Decay of Dialogue*](#ong-1958), 1958; [Frank Kermode](#kermode-1968)).
+**Ramus and print.** In the sixteenth century Ramus, a teacher, set out arguments in charts. Ong saw there the turn from spoken dispute to thought laid out for the eye. A dispute runs in time, one speaker after the other. A chart shows the whole argument at once, side by side, as print does ([*Ramus, Method, and the Decay of Dialogue*](#ong-1958), 1958; [Frank Kermode](#kermode-1968)).
 
-**The word as presence.** For Ong the spoken word is a presence and opens what is within, while the printed word is only a surface ([*The Presence of the Word*](#ong-1967), 1967; [Kermode](#kermode-1968)). The Word of God, he wrote, is to be thought of as spoken ([1987](#ong-1987)).
+**The word as presence.** For Ong the spoken word makes a person present and lets one hear what is within, while the printed word is only a surface ([*The Presence of the Word*](#ong-1967), 1967; [Kermode](#kermode-1968)). The Word of God, he wrote, is to be thought of as spoken ([1987](#ong-1987)).
 
-**The writer's audience is always a fiction.** A writer, he argued, has no listeners present, so invents a role for the readers, which they then play ([1975](#ong-1975)).
+**The writer's audience.** A speaker has listeners there, who can answer. A writer has none, Ong argued, and so must invent a role for the readers, which they then play. In this sense the audience is always a fiction ([1975](#ong-1975)).
 
 ---
 
 ## Criticism
 
-**Schooling, not literacy.** Theories that writing changes thinking, [Vygotsky](/positioning/persons/v/vygotsky/)'s among them, were tested among the Vai of Liberia, where a script is learned outside school. [Sylvia Scribner and Michael Cole](#scribner-1981) (1981) found that schooling improved results on general tasks of thinking, while those who only knew the Vai script did no better than those who could not read; the script helped with particular skills ([Cole and Cole](#cole-2006)). Scribner and Cole's paper of 1978 does not name Ong, but concludes that "oral" and "literate" modes of thought are not useful descriptions of people living today ([1978](#scribner-1978)).
+**Literacy and schooling.** Theories that writing changes thinking, [Vygotsky](/positioning/persons/v/vygotsky/)'s among them, were tested among the Vai of Liberia, where a script is learned outside school. [Sylvia Scribner and Michael Cole](#scribner-1981) (1981) found that schooling improved results on general tasks of thinking, while those who only knew the Vai script did no better than those who could not read; the script helped with particular skills ([Cole and Cole](#cole-2006)). Already in 1978 they had concluded that "oral" and "literate" modes of thought are not useful descriptions of people living today ([1978](#scribner-1978)).
 
-**Orality is a theological idea.** The notion of a culture of sound comes from the Christian contrast of spirit and letter and from theologians' misreading of Hebrew philology, [Jonathan Sterne](#sterne-2011) argued against Ong by name.
+**Orality and theology.** The notion of a culture of sound comes from the Christian contrast of spirit and letter and from theologians' misreading of Hebrew philology, [Jonathan Sterne](#sterne-2011) argued against Ong.
 
-**Repetition also came from ritual.** In oral poetry the repetition Ong saw came at least in part from ritual, [Albert Lord](#lord-1987) suggested, though it helped memory too.
+**Repetition and ritual.** In oral poetry the repetition Ong saw came at least in part from ritual, [Albert Lord](#lord-1987) suggested, though it helped memory too.
 
 ---
 

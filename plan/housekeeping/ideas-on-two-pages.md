@@ -228,3 +228,13 @@ Paths under `docs/positioning/`; persons by name.
 | The aesthetic justification of the world, inverted Platonism | Nietzsche, `subjects/a/aesthetics-in-philosophy/the-counter-current` |
 | Scheler and MacIntyre against Nietzsche | Nietzsche, Scheler, MacIntyre |
 | A definite list of capabilities | Nussbaum, Sen |
+| The eternity of life | Oparin, Vernadsky |
+| Whether Parmenides set the problem for those after him | Parmenides, `subjects/p/pluralism/the-dimensions` |
+| What is not, as what is different | Parmenides, Plato |
+| The struggle of nations | Pearson, `subjects/d/darwinism/social-darwinism` |
+| The maxim, the diamond, the cable, the community of inquirers | Peirce, `subjects/p/pragmatism` |
+| Sign, object, interpretant; icon, index and symbol | Peirce, `subjects/s/semiotics` |
+| Penrose against the no-boundary proposal | Penrose, Hawking |
+| What infants know of hidden things | Piaget, `subjects/d/developmental-psychology` |
+| The baby and the marble | Piaget, `subjects/c/cognition/philosophy/biology` |
+| Evans and Levinson on language universals | Pinker, `subjects/n/nativism` |

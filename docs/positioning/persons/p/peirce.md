@@ -26,7 +26,7 @@ summary: "Charles Sanders Peirce was an American logician and philosopher who fo
 
 **Four ways to settle opinion.** One can cling to what one believes (*tenacity*), follow an *authority*, or go by what seems reasonable (*a priori*). The fourth way is science, which lets real things decide ([1877](#peirce-1877)). Only this way can correct itself, Peirce held.
 
-**The community of inquirers.** Truth is what all who inquire long enough would agree on in the end, Peirce held ([1878](#peirce-1878)). So no single person can be its judge, but only a community without fixed limits. Later he called this agreement a hope and not a certainty ([Catherine Legg and Christopher Hookway](#legg-2024)).
+**The community of inquirers.** Truth is what all who inquire long enough would agree on in the end, Peirce held ([1878](#peirce-1878)). So no single person can be its judge, but only a community without fixed limits. Later he called this agreement a hope and not a certainty ([Catherine Legg and Christopher Hookway](#legg-2024)). Nothing warrants that inquiry would end in one single system, objected [Willard Van Orman Quine](/positioning/persons/q/quine/) ([Legg and Hookway](#legg-2024)).
 
 **Fallibilism** is the view that any belief of ours may be wrong. For Peirce this is no reason to despair of knowledge, but a reason to go on asking: "Do not block the way of inquiry" ([Robert Burch](#burch-2021)).
 
@@ -36,11 +36,11 @@ summary: "Charles Sanders Peirce was an American logician and philosopher who fo
 
 **Sign, object, interpretant.** A sign stands for an object only by calling up a further sign, such as a thought in someone's mind. Peirce called this further sign the *interpretant* ([Albert Atkin](#atkin-2022)). Meaning is therefore a relation of three things and not of two. With [Ferdinand de Saussure](/positioning/persons/s/saussure/) he is one of the two sources of modern [semiotics](/positioning/subjects/s/semiotics/).
 
-**Semiosis** is Peirce's word for the working of signs. The interpretant is a sign in turn, and so on without end, he wrote in [1902](#peirce-1902). [Umberto Eco](/positioning/persons/e/eco/) called this *unlimited semiosis*. Whether Peirce kept the endless chain in his late work is disputed ([Atkin](#atkin-2022)).
+**Semiosis** is Peirce's word for the working of signs. The interpretant is a sign in turn, and so on without end, he wrote in [1902](#peirce-1902). [Umberto Eco](/positioning/persons/e/eco/) called this *unlimited semiosis*. Some readers find the endless chain only in his early work ([Atkin](#atkin-2022)).
 
 **Icon, index and symbol** are three ways in which a sign can stand for its object. An *icon* does it by likeness, as a portrait does, an *index* by a real connection, as a weathercock does, and a *symbol* by a rule or habit, as most words do ([1867](#peirce-1867); [Atkin](#atkin-2022)).
 
-**Signs without a human mind.** All thought is in signs, Peirce held ([1868](#peirce-1868)), and it does not need a brain ([1906](#peirce-1906)). It appears also in the work of bees and of crystals, he wrote. On this the study of signs in living nature later built ([biosemiotics](/positioning/subjects/b/biosemiotics/)).
+**Signs beyond the human mind.** All thought is in signs, Peirce held ([1868](#peirce-1868)), and it does not need a brain ([1906](#peirce-1906)). It appears also in the work of bees and of crystals, he wrote. On this the study of signs in living nature later built ([biosemiotics](/positioning/subjects/b/biosemiotics/)).
 
 **Type and token.** A *type* is a word or sign taken as one thing, and a *token* is each single occurrence of it ([1906](#peirce-1906)). The word *the* stands on a page some twenty times, and still it is one word.
 
@@ -50,9 +50,7 @@ summary: "Charles Sanders Peirce was an American logician and philosopher who fo
 
 **Abduction** is the inference from a surprising fact to a guess that would explain it. Deduction then draws out what follows from the guess, and induction tests it ([Robert Burch](#burch-2021)). For Peirce these are the three steps of science.
 
-**Perceiving is already interpreting.** There is no sharp line between perceiving something and inferring it, Peirce argued in [1903](#peirce-1903). A drawing of steps can be seen from above and then suddenly from below, although the lines stay the same. He called perceiving an extreme case of abduction, but one that is not under our control.
-
-**Things before sense-impressions.** What we experience first are things, Peirce held against [Karl Pearson](/positioning/persons/p/pearson/), and not sense-impressions ([1901](#peirce-1901)).
+**Perception and inference.** There is no sharp line between perceiving something and inferring it, Peirce argued in [1903](#peirce-1903). A drawing of steps can be seen from above and then suddenly from below, although the lines stay the same. He called perceiving an extreme case of abduction, but one that is not under our control. What we experience first are things, he held against [Karl Pearson](/positioning/persons/p/pearson/), and not sense-impressions ([1901](#peirce-1901)).
 
 **Quantifiers** are the signs for *every* and *some* in logic. Peirce and his student O. H. Mitchell introduced them in 1883, independently of [Gottlob Frege](/positioning/persons/f/frege/), who had done so in 1879 ([Albert Atkin](#atkin-iep)).
 
@@ -63,12 +61,6 @@ summary: "Charles Sanders Peirce was an American logician and philosopher who fo
 **Firstness, Secondness and Thirdness** are Peirce's three *categories*, the most general kinds under which everything falls ([1867](#peirce-1867), [1891](#peirce-1891)). *Firstness* is a quality taken by itself, such as red, *Secondness* is one thing meeting another, and *Thirdness* is what joins two things, such as a law, a habit or a sign.
 
 **An evolving cosmos.** The laws of nature are not eternal but have grown, like habits, Peirce argued ([1891](#peirce-1891)). At the beginning was chance, and chance is still real (*tychism*). Everything is continuous, he held (*synechism*), and matter is mind that has become stiff with habit. He distinguished three modes of evolution: by chance, by necessity and by love (*agapasm*, [1893](#peirce-1893)). More is told under [evolution in metaphysics](/positioning/subjects/e/evolution/metaphysics/).
-
----
-
-## Criticism
-
-**There need not be one best answer.** Nothing warrants that inquiry would end in one single system, objected [Willard Van Orman Quine](/positioning/persons/q/quine/) ([Legg and Hookway](#legg-2024)). [Richard Rorty](/positioning/persons/r/rorty/) wanted to do without any ideal end of inquiry.
 
 ---
 

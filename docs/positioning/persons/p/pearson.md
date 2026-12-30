@@ -28,11 +28,11 @@ summary: "Karl Pearson was a British statistician who gave statistics some of it
 
 ## Science as description
 
-**Science describes** and does not explain, Pearson held in [*The Grammar of Science*](#pearson-1892) (1892). What makes a science is its method and not its subject: to sort facts, see how they go together and say so briefly. A *law of nature* is for him a shorthand of this kind. The mind makes it rather than finds it, he held, and it says how things move, and not why.
+**Description.** Science describes and does not explain, Pearson held in [*The Grammar of Science*](#pearson-1892) (1892). What makes a science is its method and not its subject: to sort facts, see how they go together and say so briefly. A *law of nature* is for him a shorthand of this kind. The mind makes it rather than finds it, he held, and it says how things move, and not why.
 
 **Sense-impressions** are for him all that reaches us. He compares us to a clerk in a telephone exchange who has never been outside, and knows the callers only as voices. What science describes is the order in which such impressions come.
 
-**Correlation instead of cause.** In the third edition of the *Grammar* ([1911](#pearson-1911)) Pearson put correlation in place of cause. Nothing happens twice in exactly the same way, he argued, and so we never strictly find that the same cause has the same effect. What we find is that things go together more or less closely.
+**Correlation and cause.** In the third edition of the *Grammar* ([1911](#pearson-1911)) Pearson put correlation in place of cause. Nothing happens twice in exactly the same way, he argued, and so we never strictly find that the same cause has the same effect. What we find is that things go together more or less closely.
 
 ---
 
@@ -50,9 +50,9 @@ summary: "Karl Pearson was a British statistician who gave statistics some of it
 
 ## Criticism
 
-**Things come before sense-impressions.** What we see first are things, objected [Charles Sanders Peirce](/positioning/persons/p/peirce/) ([1901](#peirce-1901)), and only afterwards do we work out that there are sense-impressions. And if the mind makes the laws, he asked, how is it that things obey them?
+**Things and sense-impressions.** What we see first are things, objected [Charles Sanders Peirce](/positioning/persons/p/peirce/) ([1901](#peirce-1901)), and only afterwards do we work out that there are sense-impressions. And if the mind makes the laws, he asked, how is it that things obey them?
 
-**Was statistics made for eugenics?** For the sociologist [Donald MacKenzie](#mackenzie-1981) (1981) eugenics shaped the methods themselves (reported by [A. W. F. Edwards](#edwards-1981)). The historian [Eileen Magnello](#magnello-1999) (1999) disagrees. Pearson kept his laboratories for biometry and for eugenics apart, she shows, and used other methods for eugenics. [Theodore Porter](#porter-2008) (2008) stands between them: much of the work had nothing directly to do with eugenics, but it was never far below the surface.
+**Statistics and eugenics.** For the sociologist [Donald MacKenzie](#mackenzie-1981) (1981) eugenics shaped the methods themselves (reported by [A. W. F. Edwards](#edwards-1981)). The historian [Eileen Magnello](#magnello-1999) (1999) disagrees. Pearson kept his laboratories for biometry and for eugenics apart, she shows, and used other methods for eugenics. [Theodore Porter](#porter-2008) (2008) stands between them: much of the work had nothing directly to do with eugenics, but it was never far below the surface.
 
 ---
 

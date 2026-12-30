@@ -18,23 +18,19 @@ summary: "Parmenides was a Greek philosopher who argued in a poem that what is c
 
 ## The poem
 
-**The journey.** A young man rides to a goddess, who will teach him both the truth and what mortals believe ([B1](#parmenides-1920)).
+**The ways of inquiry.** A young man rides to a goddess, who will teach him both the truth and what mortals believe ([B1](#parmenides-1920)). She names two ways: one says that *it is*, the other that *it is not*. The second, she says, leads nowhere, for what is not can be neither known nor said ([B2](#parmenides-1920)); for it is the same thing that can be thought and that can be (B3). On [Russell](/positioning/persons/r/russell/)'s reading, and G. E. L. Owen's, this means that whatever we can think or speak of must exist ([1946](#russell-1946); [1960](#owen-1960)). Mortals mix the two ways (B6).
 
-**The ways of inquiry.** The goddess names two ways: one says that *it is*, the other that *it is not*. The second, she says, leads nowhere, for what is not can be neither known nor said ([B2](#parmenides-1920)); for it is the same thing that can be thought and that can be (B3). Mortals mix the two ways (B6).
-
-**Argument, not the senses.** The goddess tells him not to follow eye, ear and tongue out of habit, but to judge by argument ([B7](#parmenides-1920)).
+**Argument and the senses.** The goddess tells him not to follow eye, ear and tongue out of habit, but to judge by argument ([B7](#parmenides-1920)).
 
 **What is**, the goddess says, has not come to be and will not perish; it is whole, unmoving and complete ([B8](#parmenides-1920)). It could only have come from what is not, and that, she argues, cannot be thought; nor is there a reason why it should have begun later rather than sooner. Change, too, she says, is only a name that mortals have given. She likens what is to a well-rounded sphere.
 
-**The opinions of mortals.** The second part, once much the longer but mostly lost, explains the world from two forms, light and night, though the goddess calls the account deceptive. In it the moon shines with the light of the sun (B14–15), a claim he seems to have been the first to make among the early thinkers ([Patricia Curd](#curd-2020)). Why he added this part is a puzzle for readers.
+**The opinions of mortals.** The second part, once much the longer but mostly lost, explains the world from two forms, light and night, though the goddess calls the account deceptive. In it the moon shines with the light of the sun (B14–15), a claim he seems to have been the first to make among the early thinkers ([Patricia Curd](#curd-2020)).
 
 ---
 
 ## Readings
 
-**One thing or many.** He was long read as holding that only one unchanging thing exists and that the world of the senses is unreal ([W. K. C. Guthrie](#guthrie-1965)). Many scholars now doubt this. Curd reads him as saying that each thing that truly is must be of one kind, so that there may be many such things ([2020](#curd-2020); [Palmer](#palmer-2025)). [John Palmer](#palmer-2025) himself reads him as telling apart what must be, what cannot be, and what is but need not be, so that changing things may exist beside what must be.
-
-**What can be thought exists.** On [Russell](/positioning/persons/r/russell/)'s reading, and G. E. L. Owen's, he held that whatever we can think or speak of must exist ([1946](#russell-1946); [1960](#owen-1960)).
+**One thing or many.** He was long read as holding that only one unchanging thing exists and that the world of the senses is unreal ([W. K. C. Guthrie](#guthrie-1965)). This view, that there is only one thing, is called *monism*. Many scholars now doubt this. Curd reads him as saying that each thing that truly is must be of one kind, so that there may be many such things ([2020](#curd-2020); [Palmer](#palmer-2025)). [John Palmer](#palmer-2025) himself reads him as telling apart what must be, what cannot be, and what is but need not be, so that changing things may exist beside what must be.
 
 **After him.** On Curd's account Zeno and Melissus carried his arguments further, while [Empedocles](/positioning/persons/e/empedocles/), Anaxagoras and the atomists, among them [Democritus](/positioning/persons/d/democritus/), kept the rule that nothing comes from nothing and explained change by the mixing and moving of things that last ([2020](#curd-2020)). Palmer finds little ancient support for the view that he set their problem ([2025](#palmer-2025)).
 
@@ -42,9 +38,9 @@ summary: "Parmenides was a Greek philosopher who argued in a poem that what is c
 
 ## Criticism
 
-**What is not, is, in a way.** What is not is what is different from something, argued [Plato](/positioning/persons/p/plato/), who has a visitor from Elea lay hands on "father Parmenides" to say so ([*Sophist*](#plato-1892b) 241d, 257b–258e).
+**What is not.** In a way what is not also is, namely as what is different from something, argued [Plato](/positioning/persons/p/plato/), who has a visitor from Elea lay hands on "father Parmenides" to say so ([*Sophist*](#plato-1892b) 241d, 257b–258e).
 
-**The facts speak against him.** To believe that all is one and nothing moves, when one looks at the facts, seems next door to madness, wrote [Aristotle](/positioning/persons/a/aristotle/) of such views ([*On Generation and Corruption*](#aristotle-1922) 325a).
+**Argument and the facts.** The arguments seem to follow, but to believe them when one looks at the facts comes close to madness, wrote [Aristotle](/positioning/persons/a/aristotle/) of the view that all is one and nothing moves ([*On Generation and Corruption*](#aristotle-1922) 325a).
 
 ---
 

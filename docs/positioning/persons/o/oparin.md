@@ -18,39 +18,33 @@ summary: "Alexander Oparin was a Soviet biochemist who argued that life arose fr
 
 ## The origin of life
 
-**[Chemical evolution](/positioning/subjects/e/evolution/chemical-evolution/)** is the long chemistry that, for Oparin, came before the first living things: simple organic substances formed, grew more complex and gathered, until life came out of them ([1924](#oparin-1924); [1957](#oparin-1957); [Adams](#adams-1990)). Pasteur had shown that living things do not arise from dead matter today; this left open how the first arose.
+**Chemical evolution** is the long chemistry that, for Oparin, came before the first living things: simple organic substances formed, grew more complex and gathered, until life came out of them ([1924](#oparin-1924); [1957](#oparin-1957); [Adams](#adams-1990)). Pasteur had shown that living things do not arise from dead matter today; this left open how the first arose. And life does not arise anew now, Oparin argued, because whatever forms in this way now is eaten by what already lives ([1924](#oparin-1924); [Adams](#adams-1990)). More is told under [chemical evolution](/positioning/subjects/e/evolution/chemical-evolution/).
 
-**The first substances** came, on his account, from *hydrocarbons*, made when hot steam met compounds of metal and carbon. In his book of [1936](#oparin-1936) the early air was rich in hydrogen and had no free oxygen; in 1924 he had not yet assumed this ([Antonio Lazcano](#lazcano-2010)).
+**The eternity of life.** Oparin rejected the view that living and lifeless matter are eternally apart. Its clearest example was for him [Vernadsky](/positioning/persons/v/vernadsky/), who, he says, later gave it up ([1957](#oparin-1957), 48–50).
 
-**Why not today.** Life does not arise anew, he argued, because whatever forms in this way now is eaten by what already lives ([1924](#oparin-1924); [Adams](#adams-1990)).
+**The first substances** came, on his account, from *hydrocarbons*, made when hot steam met compounds of metal and carbon. In his book of [1936](#oparin-1936) the early air was rich in hydrogen and had no free oxygen ([Antonio Lazcano](#lazcano-2010)).
 
 **Heterotrophs first.** *Heterotrophs* live on ready-made organic substances. The first living things, he argued, were of this kind and lived without oxygen; making one's own food came later. All living things, he noted, can still take up such substances ([1957](#oparin-1957), 399–400).
 
-**Coacervates** are small drops that form in a solution of large molecules and take up substances from around them; H. G. Bungenberg de Jong had described them. Oparin took them as a model of what came before cells ([*The Origin of Life*](#oparin-1936), 1936; [Adams](#adams-1990)).
+**Coacervates** are small drops that form in a solution of large molecules and take up substances from around them; H. G. Bungenberg de Jong had described them. Oparin took them as a model of what came before cells ([*The Origin of Life*](#oparin-1936), 1936; [Adams](#adams-1990)). The drops that took up substances fastest and lasted longest, he argued, won out over the others ([1957](#oparin-1957), 400; [Adams](#adams-1990)).
 
-**Selection before life.** The drops that took up substances fastest and lasted longest, he argued, won out over the others ([1957](#oparin-1957), 400; [Adams](#adams-1990)).
-
-**Metabolism first.** Metabolism is for him "that form of the motion of matter which is characteristic of life" ([1957](#oparin-1957), 87). He rejected the idea that one molecule with all the marks of life, a first gene, came together by chance ([1957](#oparin-1957), 95–96). Other accounts of this kind are told under [life and energy](/positioning/subjects/l/life/life-and-energy/).
+**Metabolism first.** For Oparin metabolism, the steady exchange of substances with the surroundings, came before any molecule that could copy itself. Metabolism is for him "that form of the motion of matter which is characteristic of life" ([1957](#oparin-1957), 87). He rejected the idea that one molecule with all the marks of life, a first gene, came together by chance ([1957](#oparin-1957), 95–96). Other accounts of this kind are told under [life and energy](/positioning/subjects/l/life/life-and-energy/).
 
 **The Oparin–Haldane hypothesis** is the later name for the idea that life arose from organic substances gathered on the early Earth. [Haldane](/positioning/persons/h/haldane/) proposed it separately in 1929 ([1929](#haldane-1929); [Carlos Mariscal](#mariscal-2026)), and in 1963 granted that Oparin had been first ([Sidney Fox](#fox-1965), ed.). [Stanley Miller's experiment](#miller-1953) of 1953, which produced amino acids, tested it.
-
-**Life had a beginning.** Oparin rejected the view that living and lifeless matter are eternally apart. Its clearest example was for him [Vernadsky](/positioning/persons/v/vernadsky/), who, he says, later gave it up ([1957](#oparin-1957), 48–50).
 
 ---
 
 ## Science and the state
 
-From 1936 he put the theory in the terms of *dialectical materialism*, the official Soviet philosophy. In 1948 he backed Trofim Lysenko, who rejected genetics, and until 1955 ran biology at the Academy, where genetics was suppressed; more than 300 scientists signed for his removal ([Adams](#adams-1990)). Lysenko's doctrine is told under [Lamarck and the inheritance of acquired characters](/positioning/subjects/e/evolution/lamarck/).
+From 1936 Oparin put the theory in the terms of *dialectical materialism*, the official Soviet philosophy. In 1948 he backed Trofim Lysenko, who rejected genetics, and until 1955 ran biology at the Academy, where genetics was suppressed ([Adams](#adams-1990)). Lysenko's doctrine is told under [Lamarck and the inheritance of acquired characters](/positioning/subjects/e/evolution/lamarck/).
 
 ---
 
 ## Criticism
 
-**Coacervates do not lead to cells**, since they lack the membrane of a cell, [Lazcano](#lazcano-2010) has noted, and others could hardly repeat Oparin's experiments ([Adams](#adams-1990)).
+**The coacervate model.** Coacervates do not lead to cells, since they lack the membrane of a cell, [Lazcano](#lazcano-2010) has noted, and others could hardly repeat Oparin's experiments ([Adams](#adams-1990)).
 
-**The early air may have been less rich in hydrogen** than he supposed ([Lazcano](#lazcano-2010)).
-
-**Life began on minerals**, not in a solution, [Günter Wächtershäuser](#wachtershauser-1988) argued.
+**The early air and the place of origin.** The early air may have been less rich in hydrogen than Oparin supposed ([Lazcano](#lazcano-2010)). And life began on the surface of minerals, not in a solution, [Günter Wächtershäuser](#wachtershauser-1988) argued.
 
 ---
 

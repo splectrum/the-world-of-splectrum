@@ -22,7 +22,7 @@ summary: "Tomoko Ohta is a Japanese population geneticist who argued that many c
 
 **The nearly neutral theory** extends Kimura's: the fate of mutations between harmful and neutral depends on drift and selection together. Ohta set it out in the early 1970s, above all in a paper of [1973](#ohta-1973). Later she counted in mutations that are slightly favourable as well ([2002](#ohta-2002)).
 
-**Population size decides.** The same mutation can be as good as neutral in a small population and harmful in a large one. In a large population even weak selection prevails, and in the end the mutation is lost. In a small one chance outweighs selection, and the mutation may spread to the whole species. What decides is the strength of selection multiplied by the *effective population size*. This is the size of an idealised population in which drift would be as strong as in the real one. So where there are few animals, as when a new species splits off, molecules should change faster, Ohta concluded.
+**Population size.** The same mutation can be as good as neutral in a small population and harmful in a large one. In a large population even weak selection prevails, and in the end the mutation is lost. In a small one chance outweighs selection, and the mutation may spread to the whole species. What decides is the strength of selection multiplied by the *effective population size*. This is the size of an idealised population in which drift would be as strong as in the real one. So where there are few animals, as when a new species splits off, molecules should change faster, Ohta concluded.
 
 ---
 
@@ -30,7 +30,7 @@ summary: "Tomoko Ohta is a Japanese population geneticist who argued that many c
 
 **The generation-time effect** is that animals with short generations change faster per year than animals with long ones. One would expect this, since mutations come with each generation. Most of the DNA shows it, but proteins change at nearly the same rate per year (the *molecular clock*). Ohta's explanation goes back to a paper with Kimura of [1971](#ohta-1971). Animals with long generations mostly live in small populations, she argued, where more slightly harmful changes slip through. So they have fewer mutations per year, but more of these spread, and the two partly balance. In [1993](#ohta-1993) she tested this on genes of rodents, cattle and primates. Changes that leave the protein as it was had come three times as fast in rodents as in primates, and changes in the protein itself less than twice as fast, as her theory expects.
 
-**Polymorphism** is the variety within a species. It and the difference between species are two views of one process, Ohta held with Kimura: neutral mutations arise, drift, and are lost or spread to all ([1971](#kimura-1971)). But then large populations should be far more varied than small ones, and the difference found is much smaller than expected. This is now called *Lewontin's paradox* ([Vince Buffalo](#buffalo-2021), 2021). If many mutations are nearly neutral, Ohta argued, variety grows more slowly with the size of the population, since in a large one fewer of them escape selection. She and her co-authors name other explanations too ([2012](#akashi-2012)).
+**Polymorphism** is the variety within a species. The variety within a species and the difference between species are two views of one process, Ohta held with Kimura: neutral mutations arise, drift, and are lost or spread to all ([1971](#kimura-1971)). But then large populations should be far more varied than small ones, and the difference found is much smaller than expected. This is now called *Lewontin's paradox* ([Vince Buffalo](#buffalo-2021), 2021). If many mutations are nearly neutral, Ohta argued, variety grows more slowly with the size of the population, since in a large one fewer of them escape selection. She and her co-authors name other explanations too ([2012](#akashi-2012)).
 
 **Compensatory changes** are later changes that make good the harm of earlier ones. With them Ohta answered an early objection to her idea, that the genes would slowly decay if slightly harmful changes kept spreading. Her example is transfer RNA, which folds back on itself so that its two sides hold together pair by pair. If one side of a pair changes, the fit is a little worse, and a later change on the other side can restore it ([2020](#ohta-2020)).
 
@@ -40,9 +40,9 @@ summary: "Tomoko Ohta is a Japanese population geneticist who argued that many c
 
 ## Criticism
 
-**Not yet shown to be common.** Whether slightly harmful mutations are common still had to be found out, wrote [Kimura](#kimura-1991) in 1991, gene by gene and species by species.
+**The frequency of such mutations.** Whether slightly harmful mutations are common still had to be found out, wrote [Kimura](#kimura-1991) in 1991, gene by gene and species by species.
 
-**Harder to test.** [Roberta Millstein](#millstein-2016) (2026) finds the theory harder to test than the neutral theory and less useful as a first assumption (*null hypothesis*), though it may fit what is found better.
+**Testing the theory.** [Roberta Millstein](#millstein-2016) (2026) finds the theory harder to test than the neutral theory and less useful as a first assumption (*null hypothesis*), though it may fit what is found better.
 
 ---
 

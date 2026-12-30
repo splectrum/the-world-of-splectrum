@@ -12,7 +12,7 @@ summary: "Michael Oakeshott was an English philosopher who criticised the belief
 
 {% include person-summary.html %}
 
-[Oakeshott](https://plato.stanford.edu/entries/oakeshott/) was born in Kent in 1901. He studied history at Cambridge and became a fellow of his college there in 1925. After serving in the war he founded the *Cambridge Journal*. In 1951 he became professor of political science at the London School of Economics, after [Harold Laski](/positioning/persons/l/laski/). He retired in 1969 and died in 1990. He named [G. W. F. Hegel](/positioning/persons/h/hegel/) and [F. H. Bradley](/positioning/persons/b/bradley/) among those who influenced him.
+[Oakeshott](https://plato.stanford.edu/entries/oakeshott/) was born in Kent in 1901. He studied history at Cambridge and became a fellow of his college there in 1925. After serving in the army from 1940 to 1945 he founded the *Cambridge Journal*. In 1951 he became professor of political science at the London School of Economics, after [Harold Laski](/positioning/persons/l/laski/). He named [G. W. F. Hegel](/positioning/persons/h/hegel/) and [F. H. Bradley](/positioning/persons/b/bradley/) among those who influenced him. He retired in 1969 and died in 1990.
 
 ---
 
@@ -20,9 +20,7 @@ summary: "Michael Oakeshott was an English philosopher who criticised the belief
 
 **Modes of experience** are the different ways in which we make sense of the one world of experience ([*Experience and Its Modes*](#oakeshott-1933), 1933). History, science and practice are such modes. History wants to know the past for its own sake, science looks for what is regular and can be put in numbers, and practical life asks what to do. Each has its own test of what is true. So, he argues, none can prove another right or wrong, and none stands above the rest.
 
-**Irrelevance** (*ignoratio elenchi*) is Oakeshott's name for the mistake of arguing from one mode to another. If somebody searches the past for lessons, for example, this is practice and not history.
-
-**Philosophy** is for Oakeshott not a further mode. It asks what each of them takes for granted, and also what it itself takes for granted.
+**Irrelevance and philosophy.** To argue from one mode to another is a mistake that Oakeshott calls *irrelevance* (*ignoratio elenchi*). If somebody searches the past for lessons, for example, this is practice and not history. Philosophy is for Oakeshott not a further mode. It asks what each of them takes for granted, and also what it itself takes for granted.
 
 **The conversation of mankind** is Oakeshott's picture of how the modes meet ([1959](#oakeshott-1959)). They are voices that talk with one another, and he now adds the voice of poetry. A conversation is not an inquiry or an argument. Nobody wins it, it need not come to a result, and no voice has a right to rule over the others. [Richard Rorty](/positioning/persons/r/rorty/) took up the phrase for what he hoped philosophy would become ([1979](#rorty-1979)).
 
@@ -32,9 +30,9 @@ summary: "Michael Oakeshott was an English philosopher who criticised the belief
 
 **Technical and practical knowledge.** *Technical* knowledge can be put into rules and learnt from a book. *Practical* knowledge, which he also calls *traditional*, exists only in use. Every skilled activity needs both, Oakeshott argues ([1947](#oakeshott-1947)). A cookery book tells how much and how long, but nobody becomes a cook by it alone. A scientist too has practical knowledge, for example a feeling for which question is worth asking. [Roy Tseng](#tseng-1998) compares it with [Michael Polanyi](/positioning/persons/p/polanyi/)'s *tacit knowledge*.
 
-**Apprenticeship** is the way in which practical knowledge is gained. It "can neither be taught nor learned, but only imparted and acquired", Oakeshott writes, by staying close to somebody who is always practising it (quoted by [Colin Falck](#falck-1963)).
+**Apprenticeship** is the way in which practical knowledge is gained. Such knowledge "can neither be taught nor learned, but only imparted and acquired", Oakeshott writes, by staying close to somebody who is always practising it (quoted by [Colin Falck](#falck-1963)).
 
-**Rationalism in politics** is the belief that only technical knowledge is knowledge, so that politics can start afresh and follow a plan ([1947](#oakeshott-1947)). He does not reject reason itself. What cannot be written down counts for the rationalist as habit or prejudice. But the principles of such a plan, Oakeshott argues, are themselves only a summary of how some people have long lived. Rationalism has coloured the ideas of all parties, he holds, and even of [Friedrich Hayek](/positioning/persons/h/hayek/), who wrote against planning. "A plan to resist all planning may be better than its opposite, but it belongs to the same style of politics" (quoted by [Gene Callahan](#callahan-2009)).
+**Rationalism in politics** is the belief that only technical knowledge is knowledge, so that politics can start afresh and follow a plan ([1947](#oakeshott-1947)). What cannot be written down counts for the rationalist as habit or prejudice. But the principles of such a plan, Oakeshott argues, are themselves only a summary of how some people have long lived. He does not reject reason itself. Rationalism has coloured the ideas of all parties, he holds, and even of [Friedrich Hayek](/positioning/persons/h/hayek/), who wrote against planning. "A plan to resist all planning may be better than its opposite, but it belongs to the same style of politics" (quoted by [Gene Callahan](#callahan-2009)).
 
 ---
 
@@ -42,7 +40,7 @@ summary: "Michael Oakeshott was an English philosopher who criticised the belief
 
 **Intimations** are hints, in the way people already live, of what is still missing. Politics, Oakeshott argues, should follow them ([*Political Education*](#oakeshott-1951), 1951). Women got the vote, he says, not because somebody had proved a right that all human beings have, but because they had already been admitted in nearly everything else and the law no longer fitted ([Tseng](#tseng-1998)). For him politics has no final goal. It is like a ship on a "boundless and bottomless sea", and the task is to keep it afloat (quoted by [Tseng](#tseng-1998)).
 
-**Conservatism** is for Oakeshott a disposition and not a creed ([1956](#oakeshott-1956)). It means liking what is familiar and tried, such as an old friend or a tool that one's hand is used to. He is generally regarded as the most important modern conservative ([Andy Hamilton](#hamilton-2025)), and others call him a liberal.
+**Conservatism** is for Oakeshott a disposition and not a creed ([1956](#oakeshott-1956)). It means liking what is familiar and tried, such as an old friend or a tool that one's hand is used to. He is widely read as a conservative thinker for this ([Andy Hamilton](#hamilton-2025)).
 
 **Civil association and enterprise association** are two ways in which people can be joined ([*On Human Conduct*](#oakeshott-1975), 1975). An *enterprise association* has a common purpose, like a firm. A *civil association* has none, and its members are joined only by accepting the same laws. Such laws are like the hedges along a road in [Thomas Hobbes](/positioning/persons/h/hobbes/), which keep travellers on the way and do not tell them where to go. Real states are mixtures of the two. But one can leave a firm, and one cannot easily leave a state. A state that is run like an enterprise, he argues, therefore makes its citizens serve a purpose that they have not chosen ([Terry Nardin](#nardin-2024)).
 
@@ -50,9 +48,9 @@ summary: "Michael Oakeshott was an English philosopher who criticised the belief
 
 ## Criticism
 
-**Unjust traditions.** A tradition can itself be unjust, objected [Stanley Benn and Richard Peters](#benn-1959) (1959). Should people in South Africa have followed that of segregation? A tradition is not a fixed rule, answers [Tseng](#tseng-1998) in Oakeshott's defence, and those who live in it can tell what is good in it from what is bad.
+**Injustice in traditions.** A tradition can itself be unjust, objected [Stanley Benn and Richard Peters](#benn-1959) (1959). Should people in South Africa have followed that of segregation? A tradition is not a fixed rule, answers [Tseng](#tseng-1998) in Oakeshott's defence, and those who live in it can tell what is good in it from what is bad.
 
-**Why accept the laws?** If civil association has no purpose, nobody has a reason to accept its authority, objects [Perry Anderson](#anderson-1992) (1992). It also leaves out, he adds, the conflicts over right and wrong of which political life consists.
+**The authority of the laws.** If civil association has no purpose, nobody has a reason to accept its authority, objects [Perry Anderson](#anderson-1992) (1992). It also leaves out, he adds, the conflicts over right and wrong of which political life consists.
 
 ---
 

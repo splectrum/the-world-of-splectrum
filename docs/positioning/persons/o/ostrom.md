@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Elinor Ostrom (1933–2012)"
 description: "Elinor Ostrom, American political scientist: common-pool resources, the tragedy of the commons, eight design principles, polycentric governance."
-summary: "Elinor Ostrom was an American political scientist who showed that people can govern what they share by rules of their own, without the state or private property."
+summary: "Elinor Ostrom was an American political scientist who showed that people can govern what they share by rules of their own, without handing it to the state or to private owners."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Ostrom
@@ -41,7 +41,7 @@ For [*Governing the Commons*](#ostrom-1990) (1990) her group went through more t
 
 They are not a blueprint, and she thought later that *best practices* might have been a better name. [Michael Cox, Gwen Arnold and Sergio Villamayor-Tomás](#cox-2010) (2010) reviewed 91 studies and found the principles well supported. They divided three of them in two, which she adopted.
 
-**For all groups.** With [David Sloan Wilson](/positioning/persons/w/wilson-ds/) and Michael Cox she argued that the principles hold beyond shared resources, for groups of many kinds, because they follow from how cooperation evolves ([2013](#wilson-2013)).
+**Groups of other kinds.** With [David Sloan Wilson](/positioning/persons/w/wilson-ds/) and Michael Cox she argued that the principles hold beyond shared resources, for groups of many kinds, because they follow from how cooperation evolves ([2013](#wilson-2013)).
 
 ---
 
@@ -59,7 +59,7 @@ They are not a blueprint, and she thought later that *best practices* might have
 
 ## Criticism
 
-The geographer [David Harvey](#harvey-2011) (2011) objects that most of her cases are small, and that what works for a hundred users need not work for problems of a larger scale.
+**The question of scale.** The geographer [David Harvey](#harvey-2011) (2011) objects that most of her cases are small, and that what works for a hundred users need not work for problems of a larger scale.
 
 ---
 
@@ -78,4 +78,4 @@ The geographer [David Harvey](#harvey-2011) (2011) objects that most of her case
 - <span id="ostrom-2005"></span>**Ostrom, Elinor** (2005). [*Understanding Institutional Diversity*](https://muse.jhu.edu/book/64822). Princeton: Princeton University Press.
 - <span id="ostrom-2009"></span>**Ostrom, Elinor** (2009a). [Beyond markets and states: polycentric governance of complex economic systems](https://www.nobelprize.org/uploads/2018/06/ostrom_lecture.pdf). Prize lecture, Stockholm.
 - <span id="ostrom-2009b"></span>**Ostrom, Elinor** (2009b). [A polycentric approach for coping with climate change](https://doi.org/10.1596/1813-9450-5095). World Bank Policy Research Working Paper 5095.
-- <span id="wilson-2013"></span>**Wilson, David Sloan**, Elinor Ostrom and Michael E. Cox (2013). [Generalizing the core design principles for the efficacy of groups](https://doi.org/10.1016/j.jebo.2012.12.010). *Journal of Economic Behavior & Organization* 90 (supplement): S21–S32.
+- <span id="wilson-2013"></span>**[Wilson, David Sloan](/positioning/persons/w/wilson-ds/)**, Elinor Ostrom and Michael E. Cox (2013). [Generalizing the core design principles for the efficacy of groups](https://doi.org/10.1016/j.jebo.2012.12.010). *Journal of Economic Behavior & Organization* 90 (supplement): S21–S32.

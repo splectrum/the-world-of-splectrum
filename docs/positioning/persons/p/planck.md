@@ -12,7 +12,7 @@ summary: "Max Planck was a German physicist who brought the quantum into physics
 
 {% include person-summary.html %}
 
-[Planck](https://mathshistory.st-andrews.ac.uk/Biographies/Planck/) was born in Kiel in 1858 and grew up in Munich. He took his doctorate in 1879 on the second law of thermodynamics, and from 1889 until the later 1920s he taught in Berlin, where [Ernst Zermelo](/positioning/persons/z/zermelo/) was for a time his assistant and [Erwin Schrödinger](/positioning/persons/s/schrodinger/) his successor. He received the Nobel Prize for 1918, and was president of the Kaiser Wilhelm Society from 1930 to 1937. He died in Göttingen in 1947.
+[Planck](https://mathshistory.st-andrews.ac.uk/Biographies/Planck/) was born in Kiel in 1858 and grew up in Munich. He took his doctorate in 1879 on the second law of thermodynamics, and from 1889 until he retired in 1927 he taught in Berlin, where [Ernst Zermelo](/positioning/persons/z/zermelo/) was for a time his assistant and [Erwin Schrödinger](/positioning/persons/s/schrodinger/) his successor. He received the Nobel Prize for 1918, and was president of the Kaiser Wilhelm Society from 1930 to 1937. He died in Göttingen in 1947.
 
 ---
 
@@ -22,9 +22,9 @@ summary: "Max Planck was a German physicist who brought the quantum into physics
 
 **Energy quanta.** To derive his law, in [December 1900](#planck-1900), Planck used the method of [Ludwig Boltzmann](/positioning/persons/b/boltzmann/): a state is the more probable, the more ways there are in which it can come about. Ways can be counted only if energy is shared out in pieces. He therefore divided the energy of the vibrating bodies in the cavity into equal elements, each equal to *h* times the frequency ([1901](#planck-1901)). At high frequencies the elements are large and seldom to be had, which is why there is so little light at the shortest waves.
 
-**Planck's constant** (*h*). The size of the elements is set by a constant of nature that Planck called the *elementary quantum of action*. From his radiation law he worked out the mass of a molecule and the charge of the electron, and later measurements of the charge came close to his value.
+**Planck's constant** (*h*). The size of the elements is set by a constant of nature that Planck called the *elementary quantum of action*. From his radiation law he worked out the mass of a molecule and the charge of the electron, and later measurements of the charge came close to his value. Together with the speed of light and the constant of gravity, such constants give units of length, time and mass that do not depend on any particular body, and would hold for all times and even for other civilisations. Planck proposed them in [1899](#planck-1899), and they are now called *Planck units*.
 
-**What he meant by it.** Planck later called the step "an act of desperation", taken to reach a result (quoted by the historian [Helge Kragh](#kragh-2000)). [Thomas Kuhn](/positioning/persons/k/kuhn/) ([1978](#kuhn-1978)) argued that in 1900 he did not think that a vibrating body can have only certain energies, and that this break came with others from 1905. [Kragh](#kragh-2000) (2000) finds signs both for this and for the older view, that Planck meant the break from the start. Planck tried for years to fit *h* into the older physics. About 1908 he accepted that this cannot be done ([Kragh](#kragh-2000)), and in [1920](#planck-1920) he called the quantum something entirely new.
+**The break with the older physics.** Planck later called his division of energy "an act of desperation", taken to reach a result (quoted by the historian [Helge Kragh](#kragh-2000)). [Thomas Kuhn](/positioning/persons/k/kuhn/) ([1978](#kuhn-1978)) argued that in 1900 he did not think that a vibrating body can have only certain energies, and that this break came with others from 1905. [Kragh](#kragh-2000) (2000) finds signs both for this and for the older view, that Planck meant the break from the start. Planck tried for years to fit *h* into the older physics. About 1908 he accepted that this cannot be done ([Kragh](#kragh-2000)), and in [1920](#planck-1920) he called the quantum something entirely new.
 
 **Light quanta.** In [1905](#einstein-1905) [Albert Einstein](/positioning/persons/e/einstein/) went further and proposed that light itself consists of quanta. In 1913 Planck still named this as a case in which Einstein may have missed the target ([Straumann](#straumann-2005)). By 1920 he said that Einstein's equations had proved true in every way, and left open what light is ([Nobel lecture](#planck-1920)).
 
@@ -48,7 +48,7 @@ summary: "Max Planck was a German physicist who brought the quantum into physics
 
 **Causality.** Planck accepted the uncertainty relation of quantum mechanics, but not that it puts an end to causality ([1931](#planck-1931)). If a question about an atom has no definite answer, the question may be wrongly put. He expected a causal description to remain possible.
 
-**How new truths win.** A new truth in science seldom wins by convincing its opponents, he wrote in his [last years](#planck-1948). They die out, and a new generation grows up that is familiar with it.
+**Planck's principle.** A new truth in science seldom wins by convincing its opponents, he wrote in his [last years](#planck-1948). They die out, and a new generation grows up that is familiar with it.
 
 ---
 
@@ -59,6 +59,7 @@ summary: "Max Planck was a German physicist who brought the quantum into physics
 - <span id="kragh-2000"></span>**[Kragh, Helge](https://en.wikipedia.org/wiki/Helge_Kragh)** (2000). [Max Planck: the reluctant revolutionary](https://doi.org/10.1088/2058-7058/13/12/34). *Physics World* 13(12): 31–36.
 - <span id="kragh-2012"></span>**Kragh, Helge** (2012). [Preludes to dark energy: zero-point energy and vacuum speculations](https://doi.org/10.1007/s00407-011-0092-3). *Archive for History of Exact Sciences* 66(3): 199–240. Quoted from the [arXiv version](https://arxiv.org/abs/1111.4623).
 - <span id="kuhn-1978"></span>**[Kuhn, Thomas S.](/positioning/persons/k/kuhn/)** (1978). *Black-Body Theory and the Quantum Discontinuity, 1894–1912*. Oxford: Clarendon Press.
+- <span id="planck-1899"></span>**Planck, Max** (1899). Über irreversible Strahlungsvorgänge. *Sitzungsberichte der Königlich Preußischen Akademie der Wissenschaften zu Berlin* 5: 440–480.
 - <span id="planck-1900"></span>**Planck, Max** (1900). Zur Theorie des Gesetzes der Energieverteilung im Normalspectrum. *Verhandlungen der Deutschen Physikalischen Gesellschaft* 2: 237–245.
 - <span id="planck-1901"></span>**Planck, Max** (1901). [Ueber das Gesetz der Energieverteilung im Normalspectrum](https://doi.org/10.1002/andp.19013090310). *Annalen der Physik* 309(3): 553–563.
 - <span id="planck-1908"></span>**Planck, Max** (1908). Die Einheit des physikalischen Weltbildes. Lecture at Leiden. English: "The unity of the physical universe", in [*A Survey of Physics*](https://archive.org/details/planck-a-survey-of-physics), 1–41. London: Methuen, 1925.
