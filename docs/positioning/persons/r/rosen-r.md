@@ -12,39 +12,37 @@ summary: "Robert Rosen was an American theoretical biologist who studied how liv
 
 {% include person-summary.html %}
 
-[Rosen](https://web.archive.org/web/20100201044334/http://communications.medicine.dal.ca/connection/feb1999/rosen.htm) was born in Brooklyn in 1934, met category theory in a course by [Eilenberg](/positioning/persons/e/eilenberg/), took a doctorate at Chicago in 1959 under Nicolas Rashevsky, taught at Buffalo, and from 1975 to 1994 at Dalhousie University in Halifax. He died in December 1998 ([Dalhousie obituary](#dalhousie-1999); [reminiscences](#rosen-2006)).
+[Rosen](https://web.archive.org/web/20100201044334/http://communications.medicine.dal.ca/connection/feb1999/rosen.htm) was born in Brooklyn in 1934 and met category theory in a course by [Samuel Eilenberg](/positioning/persons/e/eilenberg/). He took his doctorate at Chicago in 1959 under Nicolas Rashevsky, taught at Buffalo, and from 1975 to 1994 at Dalhousie University in Halifax. He died in December 1998 ([Dalhousie obituary](#dalhousie-1999); [reminiscences](#rosen-2006)).
 
 ---
 
 ## Organisation
 
-**Relational biology**, a name and a start he had from Rashevsky, studies how a living thing is organised, not what it is made of: "throwing away the physics and keeping the organization" ([2006](#rosen-2006)).
+**Relational biology** studies how a living thing is organised and not what it is made of. Rosen had the name and a start from Rashevsky. The aim, as he put it, was "throwing away the physics and keeping the organization" ([2006](#rosen-2006)).
 
-**(M,R)-systems** (*metabolism–repair*, [1958](#rosen-1958a)) are his model of the cell. Enzymes turn food into what the cell needs, but enzymes wear out, so something must make them anew, and something must make that, without end. His answer is that the circle closes: what the cell's chemistry makes keeps its makers going ([Matteo Mossio, Giuseppe Longo and John Stewart](#mossio-2009); [Ivo Siekmann](#siekmann-2017)). By "repair" he means replacement, not the repair of DNA ([Athel Cornish-Bowden and María Luz Cárdenas](#cornish-bowden-2022)). He stated these systems in category theory, one of its earliest uses outside mathematics in [Siekmann](#siekmann-2017)'s judgement.
+**(M,R)-systems** (*metabolism–repair*, [1958](#rosen-1958a)) are his relational model of the cell. Enzymes turn food into what the cell needs, but enzymes wear out, so something must make them anew, and something must make that, without end. His answer is that the circle closes: what the cell's chemistry makes keeps its makers going ([Matteo Mossio, Giuseppe Longo and John Stewart](#mossio-2009); [Ivo Siekmann](#siekmann-2017)). By "repair" he means replacement, not the repair of DNA ([Athel Cornish-Bowden and María Luz Cárdenas](#cornish-bowden-2022)). He stated these systems in *category theory*, the mathematics of structures and of the ways in which one maps onto another. This was one of the earliest uses of that theory outside mathematics, in [Siekmann](#siekmann-2017)'s judgement.
 
 **Closed to efficient causation.** "A material system is an organism if, and only if, it is closed to efficient causation" ([*Life Itself*](#rosen-1991), 1991). The *efficient cause*, [Aristotle](/positioning/persons/a/aristotle/)'s term, is what makes or does: for Rosen, then, all that does the making in an organism is made inside it, though food comes from outside. The sentence defines the organism; readers such as Siekmann call it a definition of life (see [life as organisation](/positioning/subjects/l/life/life-as-organisation/)).
 
-**Simple and complex.** In Rosen's own sense, a system is *simple* if every model of it can be run by a computer, and *complex* if at least one cannot. Organisms, he held, are complex: they cannot be described as software to a machine ([2006](#rosen-2006); [Siekmann](#siekmann-2017)). An organism, he concluded, must therefore have a model that no computer can run. Whether this rules out artificial life is disputed: [Chu and Ho](#chu-2006) read him so, [Cárdenas and others](#cardenas-2010) do not.
+**Simple and complex.** In Rosen's own sense, a system is *simple* if every model of it can be run by a computer, and *complex* if at least one cannot. Organisms, he held, are complex: they cannot be described as software to a machine ([2006](#rosen-2006); [Siekmann](#siekmann-2017)).
 
-**Against mechanism.** Rosen denied that an organism is a kind of machine, but did not turn to vitalism: the choice between the two was for him a false one. *Life Itself*, he wrote, could have been subtitled "Why I am not a Mechanist" ([2006](#rosen-2006)).
+**Mechanism and vitalism.** Rosen denied that an organism is a kind of machine, but did not turn to vitalism, for which life needs something beyond matter: the choice between the two was for him a false one. *Life Itself*, he wrote, could have been subtitled "Why I am not a Mechanist" ([2006](#rosen-2006)).
 
 ---
 
 ## Anticipation and systems
 
-**Anticipatory systems** have a model of themselves or their surroundings and act now on what it says will come. Seeing a bear come from behind a tree, we leave at once: what moves us is not simply the sight but the forecast ([1979](#rosen-1979), in [Manfred Drack and David Pouvreau](#drack-2015b); [*Anticipatory Systems*](#rosen-1985), 1985). Feedback corrects what has already gone wrong; an anticipatory system acts before it does.
+**The modelling relation** is Rosen's account of how a model can tell us about a thing. In the thing one event causes another; in the model one statement follows from another. We put what we see into the terms of the model, draw a conclusion, and translate it back. If it agrees with what the thing then does, the one is a model of the other ([1985](#rosen-1985); [Siekmann](#siekmann-2017)).
 
-**Feedback systems are not a separate kind.** Against [Bertalanffy](/positioning/persons/b/bertalanffy/) he objected that the difference between dynamical systems and systems with feedback is "only one of emphasis" ([1969](#rosen-1969), in [Drack and Pouvreau](#drack-2015b)).
+**Anticipatory systems** have a model of themselves or their surroundings and act now on what it says will come. Seeing a bear come from behind a tree, we leave at once: what moves us is not simply the sight but the forecast ([1979](#rosen-1979), in [Manfred Drack and David Pouvreau](#drack-2015b); [*Anticipatory Systems*](#rosen-1985), 1985). Feedback corrects what has already gone wrong; an anticipatory system acts before it does. Systems with feedback are for Rosen no class apart from other systems that change over time ([1969](#rosen-1969)). The exchange about this is told on the page of [Ludwig von Bertalanffy](/positioning/persons/b/bertalanffy/).
 
 ---
 
 ## Criticism
 
-**The proof fails.** [Dominique Chu and Weng Kin Ho](#chu-2006) hold that his proof that an organism must have a model no computer can run is wrong; [A. H. Louie](#louie-2007), his pupil, answered that they use a wrong definition. [Mossio and others](#mossio-2009) wrote the closure down in a form a computer can run, and [Cárdenas and others](#cardenas-2010) reply that the question is not settled, and matters less than the closure itself.
+**The computability proof.** Rosen's proof that an organism must have a model which no computer can run is mistaken, hold [Dominique Chu and Weng Kin Ho](#chu-2006) (2006). They use a wrong definition, answered his pupil [A. H. Louie](#louie-2007) (2007). [Mossio and others](#mossio-2009) (2009) wrote the closure down in a form that a computer can run. For [Cárdenas and others](#cardenas-2010) (2010) the question is not settled, and matters less than the closure itself.
 
-**A hypothesis, not a result.** Closure does not follow from the (M,R)-systems and must be tested, [Siekmann](#siekmann-2017) holds.
-
-**Little used.** The work was hard to read as biology and hard to put to use, in [Mossio and others](#mossio-2009)' judgement.
+**Evidence and use.** That organisms are closed in Rosen's sense does not follow from the (M,R)-systems, and has to be tested, holds [Siekmann](#siekmann-2017) (2017). [Mossio and others](#mossio-2009) add that the work was hard to read as biology and hard to put to use.
 
 ---
 

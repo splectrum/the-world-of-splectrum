@@ -262,3 +262,25 @@ Paths under `docs/positioning/`; persons by name.
 | Twin Earth | Putnam, `subjects/l/language/philosophy-of-language/how-words-mean` |
 | The Big Dipper | Putnam, Goodman, `subjects/p/pluralism/the-disputes` |
 | The limit of inductive logic | Putnam, Carnap |
+| The indispensability argument | Quine, Putnam |
+| Gavagai; proof and conjecture | Quine, `subjects/l/language/philosophy-of-language/how-words-mean`, `subjects/t/translation-theory/the-original-and-the-untranslatable` |
+| Naturalised epistemology and Kim | Quine, Kim, `subjects/e/epistemology` |
+| Grice and Strawson on the analytic–synthetic distinction | Quine, Grice |
+| What Kafka is | Rao, Narkhede, Kreps |
+| The overlapping consensus | Rawls, `subjects/p/political-philosophy/the-one-and-the-many` |
+| The brave officer | Reid, Locke |
+| Night and day | Reid, Hume |
+| James's diary on free will | Renouvier, James |
+| Dual inheritance, population thinking, cumulative culture | Richerson, Boyd, `subjects/d/darwinism/cultural-extensions`, `subjects/e/evolution/cultural-evolution` |
+| Cultural group selection and Pinker's objection | Richerson, Boyd, `subjects/e/evolution/cultural-evolution` |
+| Gene-culture coevolution | Richerson, Henrich |
+| The hermeneutics of suspicion | Ricoeur, `subjects/h/hermeneutics/the-ontological-turn` |
+| Reciprocity against Levinas | Ricoeur, Levinas |
+| Philosophy with a capital P | Rorty, `subjects/m/metaphilosophy/the-end-of-philosophy` |
+| Closed to efficient causation | Robert Rosen, `subjects/l/life/life-as-organisation` |
+| Observers, stable facts and the added postulate | Rovelli, `subjects/r/relational-quantum-mechanics` |
+| Entropy relative to a coupling | Rovelli, `subjects/t/thermodynamics/what-entropy-is` |
+| Relations cannot be reduced | Russell, Leibniz, Bradley |
+| Unities | Russell, Bradley |
+| Descriptions, with Strawson and Donnellan | Russell, `subjects/l/language/philosophy-of-language/how-words-mean` |
+| The residue called philosophy | Russell, `subjects/m/metaphilosophy/philosophy-and-the-sciences` |

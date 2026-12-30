@@ -24,7 +24,7 @@ summary: "John Rawls was an American philosopher for whom a society is just if i
 
 **The two principles of justice** are what people would choose in the original position, Rawls argued ([1971](#rawls-1971)). The first gives everyone the same basic liberties, such as freedom of speech and conscience and the right to vote. The second allows social and economic inequalities only on two conditions. Positions must be open to all, and people with the same gifts and the same will to use them must have the same chances (*fair equality of opportunity*). And the inequalities must bring the greatest benefit to those who are worst off (*difference principle*). The first principle comes before the second, and fair chances come before the difference principle. So liberty may not be traded for wealth.
 
-**Undeserved talents.** Nobody deserves the family or the gifts with which they are born, Rawls held. Everybody should therefore gain from what the gifted earn. The difference principle is meant to secure this.
+**Talents and desert.** Nobody deserves the family or the gifts with which they are born, Rawls held. Everybody should therefore gain from what the gifted earn. The difference principle is meant to secure this.
 
 **Primary goods** are what every citizen needs, whatever they want in life: rights, liberties, chances, income and wealth, and what self-respect in society rests on ([1971](#rawls-1971)). By these goods, and not by happiness, Rawls measures who is worst off.
 
@@ -38,9 +38,9 @@ summary: "John Rawls was an American philosopher for whom a society is just if i
 
 ## Living with different beliefs
 
-**Political liberalism** asks how people can share a just state although they will always differ about religion and the good life ([*Political Liberalism*](#rawls-1993), 1993). This lasting difference is for Rawls no failure, but what comes about where people are free (*reasonable pluralism*). *A Theory of Justice* had assumed that all citizens would come to share one doctrine, and in this he saw a serious problem ([Henry Richardson](#richardson-iep)). Justice must therefore be "political, not metaphysical", he now held. It may not rest on any one doctrine, nor on a view of what a self is.
+**Political liberalism** asks how people can share a just state although they will always differ about religion and the good life ([*Political Liberalism*](#rawls-1993), 1993). This lasting difference is for Rawls no failure, but what comes about where people are free (*reasonable pluralism*). *A Theory of Justice* had assumed that all citizens would come to share one doctrine, and in this he saw a serious problem ([Henry Richardson](#richardson-iep)). Justice must therefore be "political, not metaphysical", he now held ([Richardson](#richardson-iep)). It may not rest on any one doctrine, nor on a view of what a self is.
 
-**The overlapping consensus.** Citizens support the same principles of justice, each for reasons of their own, out of their own religion or philosophy ([1993](#rawls-1993)). This is more than a truce (*modus vivendi*), which lasts only until one side grows stronger.
+**The overlapping consensus.** Citizens support the same principles of justice, each for reasons of their own, out of their own religion or philosophy ([1993](#rawls-1993)). This is more than a truce (*modus vivendi*), which lasts only until one side grows stronger. More is told under [the one and the many](/positioning/subjects/p/political-philosophy/the-one-and-the-many/).
 
 **Legitimacy and public reason.** Power is legitimate, Rawls held, if it follows a constitution whose essentials all citizens can reasonably be expected to endorse ([1993](#rawls-1993)). For him a state can be legitimate without being fully just. On basic questions officials and voters have a moral duty to give reasons that others too could accept (*public reason*).
 
@@ -50,19 +50,19 @@ summary: "John Rawls was an American philosopher for whom a society is just if i
 
 ## Criticism
 
-**To keep up a pattern the state must interfere without end** in what people freely do, objected [Robert Nozick](#nozick-1974) (1974). Just is for him whatever came about by just steps. Taxes that are known in advance are no such interference, Rawls answered in 1993 ([Eric Mack](#mack-2026)).
+**Patterns and liberty.** Whoever wants goods to be spread according to a pattern, such as the difference principle, must interfere without end in what people freely do, objected [Robert Nozick](#nozick-1974) (1974). Just is for him whatever came about by just steps. Taxes that are known in advance are no such interference, Rawls answered in 1993 ([Eric Mack](#mack-2026)).
 
-**Nobody can choose without ties.** The chooser behind the veil is an *unencumbered self*, which is there before its aims and ties, objected [Michael Sandel](#sandel-1982) (1982, [1984](#sandel-1984)). But we are made, he held, by our families and communities. More is told under [liberty and the self](/positioning/subjects/p/political-philosophy/liberty-and-the-self/).
+**The unencumbered self.** The chooser behind the veil is an *unencumbered self*, which is there before its aims and ties, objected [Michael Sandel](#sandel-1982) (1982, [1984](#sandel-1984)). But we are made, he held, by our families and communities. More is told under [liberty and the self](/positioning/subjects/p/political-philosophy/liberty-and-the-self/).
 
-**Equal goods do not make equal lives.** People need different amounts of primary goods to live equally well, objected [Amartya Sen](#sen-1979) (1979).
+**Goods and what people can do with them.** People need different amounts of primary goods to live equally well, objected [Amartya Sen](#sen-1979) (1979). Somebody who cannot walk, for instance, gets less out of the same income.
 
-**Justice between rich and poor should not stop at the border.** The country in which one is born is as undeserved as the class, objected [Charles Beitz](https://en.wikipedia.org/wiki/Charles_Beitz) and [Thomas Pogge](#pogge-1994) (1994).
+**Global justice.** From Rawls's own ideas [Thomas Pogge](#pogge-1994) (1994) drew demanding principles of justice between countries. Rawls did not follow him: the duty to help a burdened people has for him a target, and ends when that is reached ([1999](#rawls-1999); [Richardson](#richardson-iep)).
 
 ---
 
 ## References
 
-- <span id="dagger-2021"></span>**Dagger, Richard and David Lefkowitz** (2021). [Political obligation](https://plato.stanford.edu/entries/political-obligation/). *Stanford Encyclopedia of Philosophy*.
+- <span id="dagger-2021"></span>**Dagger, Richard** and David Lefkowitz (2021). [Political obligation](https://plato.stanford.edu/entries/political-obligation/). *Stanford Encyclopedia of Philosophy*.
 - <span id="mack-2026"></span>**Mack, Eric** (2026). [Robert Nozick's political philosophy](https://plato.stanford.edu/entries/nozick-political/). *Stanford Encyclopedia of Philosophy* (first published 22 June 2014; substantive revision 3 June 2026).
 - <span id="nozick-1974"></span>**[Nozick, Robert](https://en.wikipedia.org/wiki/Robert_Nozick)** (1974). *Anarchy, State, and Utopia*. New York: Basic Books.
 - <span id="pogge-1994"></span>**[Pogge, Thomas W.](https://en.wikipedia.org/wiki/Thomas_Pogge)** (1994). [An egalitarian law of peoples](https://doi.org/10.1111/j.1088-4963.1994.tb00011.x). *Philosophy & Public Affairs* 23(3): 195–224.

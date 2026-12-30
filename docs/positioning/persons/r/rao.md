@@ -12,7 +12,7 @@ summary: "Jun Rao is an engineer of distributed systems from China, working in t
 
 {% include person-summary.html %}
 
-[Rao](https://www.sjsu.edu/cs/community-and-events/cs-talks/spring-2023/rao.php) came from China to the United States for a doctorate at [Columbia University](https://doi.org/10.1145/342009.335449). He then spent more than ten years at IBM's Almaden research centre, on databases and distributed systems, and went to LinkedIn. In 2014 he co-founded Confluent, a company built around Kafka, with [Jay Kreps](/positioning/persons/k/kreps/) and [Neha Narkhede](/positioning/persons/n/narkhede/) ([Confluent](#confluent-2020); [biography](#sjsu-2023)).
+[Rao](https://www.sjsu.edu/cs/community-and-events/cs-talks/spring-2023/rao.php) came from China to the United States for a doctorate. He then spent more than ten years at IBM's Almaden research centre, on databases and distributed systems, and went to LinkedIn. In 2014 he co-founded Confluent, a company built around Kafka, with [Jay Kreps](/positioning/persons/k/kreps/) and [Neha Narkhede](/positioning/persons/n/narkhede/) ([Confluent](#confluent-2020); [biography](#sjsu-2023)).
 
 ---
 
@@ -22,7 +22,7 @@ summary: "Jun Rao is an engineer of distributed systems from China, working in t
 
 **In-sync replicas** are the copies of the log that keep up with the first, the *leader*. Kafka, Rao explained in 2013, keeps each part of its log (a *partition*) on several machines (*replication*). The leader takes all that is written, and the others copy it in the same order. A message counts as safe once every copy that is keeping up has it. One that fails is taken off the list until it has caught up again, and if the leader fails, one on the list takes over ([2013](#rao-2013)).
 
-**Not a majority vote.** Some systems wait until more than half of the copies (a *quorum*) have a message. Kafka waits for all that keep up, so with three copies it can lose two and go on, where a vote could lose only one. The price is that a slow copy holds things up, which the team accepted, since the machines stand in one data centre. Both methods, he wrote, were already known ([2013](#rao-2013)).
+**The choice against a majority vote.** Some systems wait until more than half of the copies (a *quorum*) have a message. Kafka waits for all that keep up, so with three copies it can lose two and go on, where a vote could lose only one. The price is that a slow copy holds things up, which the team accepted, since the machines stand in one data centre. Both methods, he wrote, were already known ([2013](#rao-2013)).
 
 ---
 

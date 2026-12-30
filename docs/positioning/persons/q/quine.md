@@ -22,13 +22,11 @@ summary: "Willard Van Orman Quine was an American philosopher for whom philosoph
 
 **Neurath's boat** is the image that he took for this from [Otto Neurath](/positioning/persons/n/neurath/). We rebuild our knowledge as sailors rebuild a ship at sea, "plank by plank while staying afloat in it" ([*Word and Object*](#quine-1960), 1960). There is no dry dock, and philosopher and scientist are in the same boat.
 
-**The analytic–synthetic distinction** divides truths that hold by the meaning of words alone, such as that all bachelors are unmarried, from truths that depend on the world. In ["Two dogmas of empiricism"](#quine-1951) (1951) Quine argued that nobody has made this line clear. Whoever explains it by *definition* or by *sameness of meaning* already presupposes what is to be explained. And even what we call analytic can be given up, for the same kinds of reasons as any other sentence. The belief in this distinction is the first of two that he called *dogmas of empiricism*. Later he allowed that a sentence may be called analytic if one learns that it is true by learning its words, but held that nothing much follows from this ([1991](#quine-1991)).
+**The analytic–synthetic distinction** divides truths that hold by the meaning of words alone, such as that all bachelors are unmarried, from truths that depend on the world. In ["Two dogmas of empiricism"](#quine-1951) (1951) Quine argued that nobody has made this line clear, not even [Carnap](/positioning/persons/c/carnap/), whose philosophy rests on it. Whoever explains it by *definition* or by *sameness of meaning* already presupposes what is to be explained. And even what we call analytic can be given up, for the same kinds of reasons as any other sentence. The belief in this distinction is the first of two that he called *dogmas of empiricism*. Later he allowed that a sentence may be called analytic if one learns that it is true by learning its words, but held that nothing much follows from this ([1991](#quine-1991)).
 
-**Reductionism** is the second dogma, the belief that each statement taken by itself can be tested by experience. For Quine it cannot, since every test involves many statements at once ([1951](#quine-1951)).
+**Holism, or the web of belief.** The second dogma is *reductionism*, the belief that each statement taken by itself can be tested by experience. For Quine it cannot, since every test involves many statements at once. Our beliefs hang together like a web and meet experience only as a whole, Quine held ([1951](#quine-1951)). When a prediction fails, we choose what to change. "Any statement can be held true come what may, if we make drastic enough adjustments elsewhere in the system", and "no statement is immune to revision". Logic and mathematics lie at the centre of the web, and so we hardly ever touch them.
 
-**Holism, or the web of belief.** Our beliefs hang together like a web and meet experience only as a whole, Quine held ([1951](#quine-1951)). When a prediction fails, we choose what to change. "Any statement can be held true come what may, if we make drastic enough adjustments elsewhere in the system", and "no statement is immune to revision". Logic and mathematics lie at the centre of the web, and so we hardly ever touch them.
-
-**The Duhem–Quine thesis** is the name for the first part of this thought, that a failed test does not tell which statement is wrong. [Pierre Duhem](#duhem-1906) had said it of [physics](/positioning/subjects/p/philosophy-of-science/) (1906), and Quine said it of all knowledge. That any statement can also be kept is Quine's alone ([Roger Ariew](#ariew-2026)).
+**The Duhem–Quine thesis** is the name for the first part of this thought, that a failed test does not tell which statement is wrong. [Pierre Duhem](#duhem-1906) had said it of physics (1906), and Quine said it of all knowledge. That any statement can also be kept is Quine's alone ([Roger Ariew](#ariew-2026)). More is told under [philosophy of science](/positioning/subjects/p/philosophy-of-science/).
 
 ---
 
@@ -40,7 +38,7 @@ summary: "Willard Van Orman Quine was an American philosopher for whom philosoph
 
 **Regimentation.** To see what a theory commits us to, one should rewrite it in simple logic, Quine held ([1960](#quine-1960)). This does not replace ordinary language, but makes it clearer for this purpose.
 
-**Against necessity.** Whether something belongs to a thing *necessarily* depends on how we describe the thing, Quine argued, and not on the thing itself ([1953](#quine-1953)). For him science has no need of such necessity, and the logic that deals with it (*modal logic*) is a mistake. [Saul Kripke](/positioning/persons/k/kripke/) later defended such necessity.
+**Necessity and modal logic.** Whether something belongs to a thing *necessarily* depends on how we describe the thing, Quine argued, and not on the thing itself ([1953](#quine-1953)). For him science has no need of such necessity, and the logic that deals with it (*modal logic*) is a mistake. [Saul Kripke](/positioning/persons/k/kripke/) later defended such necessity.
 
 ---
 
@@ -48,7 +46,7 @@ summary: "Willard Van Orman Quine was an American philosopher for whom philosoph
 
 **The indeterminacy of translation.** Different translations of a language can fit all that its speakers do and still disagree with one another, Quine argued in [*Word and Object*](#quine-1960) (1960). Nothing decides between them, and so there is for him no fact about which is the right one. This does not mean that translation fails: its measure is that conversation goes smoothly. More is told under [how words mean](/positioning/subjects/l/language/philosophy-of-language/how-words-mean/) and [the original and the untranslatable](/positioning/subjects/t/translation-theory/the-original-and-the-untranslatable/).
 
-**Ontological relativity**, also called the *inscrutability of reference*, means that what a word refers to can be asked only against the background of a language that one takes for granted ([1968](#quine-1968)). Somebody says *gavagai* when a rabbit runs past. The word may mean *rabbit* or *undetached rabbit part*, and nothing that he does will tell which. For Quine this holds for our own language too. Of this he thought that he had a proof. The indeterminacy of translation, which is about whole sentences, he later called a conjecture ([Peter Hylton and Gary Kemp](#hylton-2023)).
+**Ontological relativity**, also called the *inscrutability of reference*, means that what a word refers to can be asked only against the background of a language that one takes for granted ([1968](#quine-1968)). Somebody says *gavagai* when a rabbit runs past. The word may mean *rabbit* or *undetached rabbit part*, and nothing that he does will tell which. For Quine this holds for our own language too. He thought that he could prove it, while the indeterminacy of translation, which is about whole sentences, he later called a conjecture ([Peter Hylton and Gary Kemp](#hylton-2023)).
 
 **Learning a language.** Quine was a behaviourist about language: what we say about it has to rest on what can be observed in how people behave. But he did not deny that much is inborn. How much of it serves language alone is discussed under [nativism](/positioning/subjects/n/nativism/).
 
@@ -58,21 +56,15 @@ summary: "Willard Van Orman Quine was an American philosopher for whom philosoph
 
 **Naturalised epistemology.** Philosophers have tried in vain to justify science from outside, Quine argued in ["Epistemology naturalized"](#quine-1969) (1969). We should rather study how people get from the little that reaches their senses to a theory of the world. "Epistemology, or something like it, simply falls into place as a chapter of psychology and hence of natural science." More is told under [epistemology](/positioning/subjects/e/epistemology/).
 
-**Norms.** How we *should* form our beliefs is for Quine still a question, but a technical one: how does one best get at the truth? The normative is "naturalized, not dropped", he wrote ([Patrick Rysiew](#rysiew-2026)).
-
-**No single best theory.** We have no reason to suppose that one system of science must in the end be better than all others, Quine held against [Charles Sanders Peirce](/positioning/persons/p/peirce/) ([1960](#quine-1960); [Catherine Legg and Christopher Hookway](#legg-2024)).
+**Norms.** Quine sets aside whether our beliefs are justified, objected [Jaegwon Kim](#kim-1988) (1988) and [Hilary Putnam](#putnam-1982) (1982). For Quine it is still a question how we *should* form our beliefs, but a technical one: how does one best get at the truth? The normative is "naturalized, not dropped", he wrote ([Patrick Rysiew](#rysiew-2026)). Nor have we reason to suppose, he held against [Charles Sanders Peirce](/positioning/persons/p/peirce/), that one system of science must in the end be better than all others ([1960](#quine-1960); [Catherine Legg and Christopher Hookway](#legg-2024)).
 
 ---
 
 ## Criticism
 
-**The distinction is hardly empty.** People agree widely on which sentences are analytic, and so it is unlikely that there is nothing to it, objected [Paul Grice and P. F. Strawson](#grice-1956) (1956).
+**The analytic–synthetic distinction.** People agree widely on which sentences are analytic, and so it is unlikely that there is nothing to it, objected [Paul Grice and P. F. Strawson](#grice-1956) (1956).
 
-**How we think is not how we should think.** Quine sets aside the question of whether our beliefs are justified, objected [Jaegwon Kim](#kim-1988) (1988) and [Hilary Putnam](#putnam-1982) (1982).
-
-**Speakers know what they mean.** That a translation can be right or wrong we know from our own case, objected [John Searle](#searle-1987) (1987). 
-
-**Every theory goes beyond its evidence**, not only a theory of meaning, objected [Noam Chomsky](#chomsky-1969) (1969). He also found Quine's picture of how a language is learnt too thin. Quine answered that the choice between translations would stay open even if all the facts of nature were settled ([Ali Hossein Khani](#hossein-khani)).
+**Translation and meaning.** That a translation can be right or wrong we know from our own case, objected [John Searle](#searle-1987) (1987), since each of us knows what they mean by their own words. For [Noam Chomsky](#chomsky-1969) (1969) every theory goes beyond its evidence, in physics as much as in translation, and yet we do not say that in physics there is no fact of the matter. Quine answered that the choice between translations would stay open even if all the facts of nature were settled ([Ali Hossein Khani](#hossein-khani)).
 
 ---
 

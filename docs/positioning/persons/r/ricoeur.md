@@ -18,15 +18,15 @@ summary: "Paul Ricoeur was a French philosopher who held that we come to know ou
 
 ## Interpretation
 
-**The long route.** Ricoeur's subject is [hermeneutics](/positioning/subjects/h/hermeneutics/), the theory of interpretation. Who we are, he holds, cannot be found by looking inside. We understand ourselves only by a detour, through signs, symbols and texts. He calls this the *long route*. [Heidegger](/positioning/persons/h/heidegger/) had taken a short one, straight to the kind of being that understands ([George](#george-2025)). "The symbol gives rise to thought", he writes in [*The Symbolism of Evil*](#ricoeur-1960) (1960): people have spoken of evil as a stain or a burden long before there was a theory of it, and philosophy begins with what has already been said.
+**The long route.** Ricoeur's subject is [hermeneutics](/positioning/subjects/h/hermeneutics/), the theory of interpretation. Who we are, he holds, cannot be found by looking inside. We understand ourselves only by a detour, through signs, symbols and texts. He calls this the *long route*. [Heidegger](/positioning/persons/h/heidegger/) had taken a short one, straight to the kind of being that understands ([George](#george-2025)). "The symbol gives rise to thought", Ricoeur writes in [*The Symbolism of Evil*](#ricoeur-1960) (1960): people have spoken of evil as a stain or a burden long before there was a theory of it, and philosophy begins with what has already been said.
 
-**The hermeneutics of suspicion.** There are two kinds of interpretation. One wants to recover what a text or symbol says to us. The other suspects that a meaning hides something. This is the *hermeneutics of suspicion*, a phrase of Ricoeur's own ([Buzási](#buzasi-2022)). [Marx](/positioning/persons/m/marx/), [Nietzsche](/positioning/persons/n/nietzsche/) and [Freud](/positioning/persons/f/freud/) are the *masters of suspicion*, because for them consciousness itself can deceive. Ricoeur wants both kinds. False meanings must be seen through, so that one can listen again to what the symbols say ([1965](#ricoeur-1965)).
+**The hermeneutics of suspicion.** There are two kinds of interpretation. One wants to recover what a text or symbol says to us. The other suspects that a meaning hides something. This is the *hermeneutics of suspicion*, a phrase of Ricoeur's own ([Buzási](#buzasi-2022)). [Marx](/positioning/persons/m/marx/), [Nietzsche](/positioning/persons/n/nietzsche/) and [Freud](/positioning/persons/f/freud/) are the *masters of suspicion*, because for them consciousness itself can deceive. Ricoeur wants both kinds. False meanings must be seen through, so that one can listen again to what the symbols say, in what he calls a *second naivety* ([1965](#ricoeur-1965); [Buzási](#buzasi-2022)).
 
 **Freud as an interpreter.** [*Freud and Philosophy*](#ricoeur-1965) (1965) argues that [psychoanalysis](/positioning/subjects/p/psychoanalysis/) does two things at once. It explains by forces in the mind, and it interprets meanings, those of dreams above all. It cannot do without either.
 
 **Explaining and understanding** are often opposed, the one as the way of the natural sciences and the other as that of the humanities. For Ricoeur they need each other: one should explain more in order to understand better ([2000b](#ricoeur-2000b)).
 
-**Tradition and the critique of ideology.** Between [Hans-Georg Gadamer](/positioning/persons/g/gadamer/), for whom all understanding stands in a tradition, and [Jürgen Habermas](/positioning/persons/h/habermas/), who wants to criticise what tradition hands down, Ricoeur mediates. Criticism lives from a tradition of its own, which it interprets anew, and interpretation needs criticism ([1981](#ricoeur-1981); [Marcelo](#marcelo-2012)).
+**Tradition and the critique of ideology.** Between [Hans-Georg Gadamer](/positioning/persons/g/gadamer/), for whom all understanding stands in a tradition, and [Jürgen Habermas](/positioning/persons/h/habermas/), who wants to criticise what tradition hands down, Ricoeur mediates. Criticism lives from a tradition of its own, which it interprets anew, and interpretation needs criticism ([1981](#ricoeur-1981); [Marcelo](#marcelo-2012)). The dispute between the two is told under [the ontological turn](/positioning/subjects/h/hermeneutics/the-ontological-turn/).
 
 **The limits of structuralism.** [Structuralism](/positioning/subjects/s/structuralism/) studies language as a system of signs. As a method Ricoeur finds this good, but not as a philosophy, because it leaves out what speaking is: somebody says something about something to somebody ([1969](#ricoeur-1969)).
 
@@ -46,13 +46,11 @@ summary: "Paul Ricoeur was a French philosopher who held that we come to know ou
 
 ## The self
 
-**Idem and ipse.** Ricoeur uses two Latin words for two ways in which somebody remains the same person ([*Oneself as Another*](#ricoeur-1990), 1990). *Idem* is sameness, as a fingerprint stays the same. *Ipse* is selfhood: it is still I who answer for what I said. A promise shows the difference, since one can keep it although one's wishes and opinions have changed.
+**Idem and ipse.** Ricoeur uses two Latin words for two ways in which somebody remains the same person ([*Oneself as Another*](#ricoeur-1990), 1990). *Idem* is sameness, as a fingerprint stays the same. *Ipse* is selfhood: it is still I who answer for what I said. A promise shows the difference, since one can keep it although one's wishes and opinions have changed. Between the two stands *narrative identity*, which answers the question who somebody is by the story that the person and others tell of that life.
 
-**Narrative identity** stands between the two. It answers the question who somebody is by the story that the person and others tell of that life.
+**The capable human being** can speak, act, tell, and answer for what was done. That we can do this cannot be proved, but we trust in it. Ricoeur calls this trust *attestation* ([1990](#ricoeur-1990)). It is less than the certainty that [Descartes](/positioning/persons/d/descartes/) looked for.
 
-**The capable human being** can speak, act, tell, and answer for what was done. That we can do this cannot be proved, but we trust in it. Ricoeur calls this trust *attestation*. It is less than the certainty that [Descartes](/positioning/persons/d/descartes/) looked for.
-
-**Ethics.** His ethics has a single aim: a good life with and for others in just institutions. What is aimed at must also stand up to the question whether everybody could do so. In the end the single case has to be judged with *practical wisdom*, as a doctor or a judge does it. For [Emmanuel Levinas](/positioning/persons/l/levinas/) ethics begins with the claim that the other person makes on me. Ricoeur answers that such a claim can reach me only if it can awaken self-esteem in me, and that there is giving and taking between the two ([Sautereau](#sautereau-2013)).
+**The good life and the norm.** Ethics has for Ricoeur a single aim: a good life with and for others in just institutions ([1990](#ricoeur-1990)). This aim has to pass the test of a norm: could everybody act so? In the end the single case has to be judged with *practical wisdom*, as a doctor or a judge does it. For [Emmanuel Levinas](/positioning/persons/l/levinas/) ethics begins with the claim that the other person makes on me. Ricoeur answers that such a claim can reach me only if it can awaken self-esteem in me, and that there is giving and taking between the two ([Sautereau](#sautereau-2013)).
 
 ---
 
@@ -64,7 +62,7 @@ summary: "Paul Ricoeur was a French philosopher who held that we come to know ou
 
 ## Criticism
 
-**Do we live in stories?** It is not true that everybody lives life as a story, nor that everybody ought to, wrote [Galen Strawson](#strawson-2004) (2004). [Kristofer Arca](#arca-2018) (2018) answers for Ricoeur that he does not say that life feels like a story. We need stories because we cannot see ourselves directly.
+**Life as a story.** It is not true that everybody lives life as a story, nor that everybody ought to, wrote [Galen Strawson](#strawson-2004) (2004). [Kristofer Arca](#arca-2018) (2018) answers for Ricoeur that he does not say that life feels like a story. We need stories because we cannot see ourselves directly.
 
 **Suspicion and recovery.** How the two kinds of interpretation can be reconciled "must be shown and not simply affirmed", wrote [Richard Bernstein](#bernstein-2013) (2013). Ricoeur knew, he adds, that he had only outlined the task.
 
@@ -82,13 +80,13 @@ summary: "Paul Ricoeur was a French philosopher who held that we come to know ou
 - <span id="george-2025"></span>**George, Theodore** (2025). [Hermeneutics](https://plato.stanford.edu/entries/hermeneutics/). *Stanford Encyclopedia of Philosophy* (first published 9 December 2020; substantive revision 30 April 2025).
 - <span id="marcelo-2012"></span>**Marcelo, Gonçalo** (2012). [Making sense of the social](https://doi.org/10.5195/errs.2012.131). *Études Ricœuriennes / Ricœur Studies* 3(1): 67–85.
 - <span id="pellauer-2026"></span>**Pellauer, David**, Bernard Dauenhauer and Scott Davidson (2026). [Paul Ricoeur](https://plato.stanford.edu/entries/ricoeur/). *Stanford Encyclopedia of Philosophy* (first published 11 November 2002; substantive revision 5 January 2026).
-- <span id="ricoeur-1960"></span>**Ricoeur, Paul** (1960). *La Symbolique du mal*. English: *The Symbolism of Evil*.
+- <span id="ricoeur-1960"></span>**Ricoeur, Paul** (1960). *La Symbolique du mal*. Paris: Aubier. English: *The Symbolism of Evil*, tr. Emerson Buchanan. New York: Harper & Row, 1967.
 - <span id="ricoeur-1965"></span>**Ricoeur, Paul** (1965). *De l'interprétation: Essai sur Freud*. Paris: Éditions du Seuil. English: *Freud and Philosophy: An Essay on Interpretation*, tr. Denis Savage. New Haven: Yale University Press, 1970.
 - <span id="ricoeur-1969"></span>**Ricoeur, Paul** (1969). *Le Conflit des interprétations*. Paris: Éditions du Seuil.
-- <span id="ricoeur-1975"></span>**Ricoeur, Paul** (1975). *La Métaphore vive*. English: *The Rule of Metaphor*.
+- <span id="ricoeur-1975"></span>**Ricoeur, Paul** (1975). *La Métaphore vive*. Paris: Éditions du Seuil. English: *The Rule of Metaphor*, tr. Robert Czerny. Toronto: University of Toronto Press, 1977.
 - <span id="ricoeur-1981"></span>**Ricoeur, Paul** (1981). [*Hermeneutics and the Human Sciences*](https://doi.org/10.1017/CBO9781316534984), ed. and tr. John B. Thompson. Cambridge: Cambridge University Press (linked: the edition of 2016). With "Hermeneutics and the critique of ideology".
-- <span id="ricoeur-1983"></span>**Ricoeur, Paul** (1983–85). *Temps et récit*, 3 vols. English: *Time and Narrative*.
-- <span id="ricoeur-1990"></span>**Ricoeur, Paul** (1990). *Soi-même comme un autre*. English: *Oneself as Another*.
+- <span id="ricoeur-1983"></span>**Ricoeur, Paul** (1983–85). *Temps et récit*, 3 vols. Paris: Éditions du Seuil. English: *Time and Narrative*. Chicago: University of Chicago Press, 1984–88.
+- <span id="ricoeur-1990"></span>**Ricoeur, Paul** (1990). *Soi-même comme un autre*. Paris: Éditions du Seuil. English: *Oneself as Another*, tr. Kathleen Blamey. Chicago: University of Chicago Press, 1992.
 - <span id="ricoeur-2000"></span>**Ricoeur, Paul** (2000a). *La Mémoire, l'histoire, l'oubli*. Paris: Éditions du Seuil. English: *Memory, History, Forgetting*, tr. Kathleen Blamey and David Pellauer. Chicago: University of Chicago Press, 2004.
 - <span id="ricoeur-2000b"></span>**Ricoeur, Paul** (2000b). [Critique and conviction](https://www.kyotoprize.org/wp-content/uploads/2019/07/2000_C.pdf). Kyoto Prize commemorative lecture. Inamori Foundation.
 - <span id="ricoeur-2004"></span>**Ricoeur, Paul** (2004). *Sur la traduction*. Paris: Bayard. English: [*On Translation*](https://doi.org/10.4324/9780203003831), tr. Eileen Brennan. London: Routledge, 2006.

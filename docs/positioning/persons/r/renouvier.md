@@ -12,17 +12,15 @@ summary: "Charles Renouvier was a French philosopher who took over Kant's critic
 
 {% include person-summary.html %}
 
-[Renouvier](https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/renouvier-charles-bernard-1815-1903) was born in Montpellier in 1815. He studied mathematics and natural science at the École Polytechnique in Paris. In the revolution of 1848 he wrote a small book for schoolteachers on what a republic is ([1848](#renouvier-1848)). After Louis-Napoleon's coup at the end of 1851 he withdrew and gave himself up to philosophy. He never held a post at a university. With his friend François Pillon he brought out a journal, and he worked until the end. His last conversations were written down by Louis Prat ([1904](#renouvier-1904)). He died in Prades in 1903.
+[Renouvier](https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/renouvier-charles-bernard-1815-1903) was born in Montpellier in 1815. He studied mathematics and natural science at the École Polytechnique in Paris. In the revolution of 1848 he wrote a small book for schoolteachers on what a republic is ([1848](#renouvier-1848)). After Louis-Napoleon's coup at the end of 1851 he withdrew and gave himself up to philosophy. He never held a post at a university. With his friend François Pillon he brought out a journal. He died in Prades in 1903.
 
 ---
 
 ## What we can know
 
-**Neo-criticism** is his name for a philosophy that takes over the critical method of [Immanuel Kant](/positioning/persons/k/kant/), the question of what we can know, but not Kant's conclusions ([Boas](#boas-1967)).
+**Neo-criticism** is his name for a philosophy that takes over the critical method of [Immanuel Kant](/positioning/persons/k/kant/), the question of what we can know, but not Kant's conclusions ([Boas](#boas-1967)). For Kant we know things only as they appear to us, and what they are in themselves remains hidden. Renouvier strikes out what is hidden. What appears, the *phenomenon*, is not the appearance of something else, and nothing stands behind it ([first *Essai*](#renouvier-1854), 1854).
 
-**No thing in itself.** For Kant we know things only as they appear to us, and what they are in themselves remains hidden. Renouvier strikes out what is hidden. What appears, the *phenomenon*, is not the appearance of something else, and nothing stands behind it ([first *Essai*](#renouvier-1854), 1854).
-
-**Relation is the first category.** *Categories* are the most general concepts by which we know. Nothing is known by itself, Renouvier holds. Whoever says "I am" has not yet said anything, and has to add: a human being, or a mind, or a body. To know something is to know how it stands to something else, and so the most general law of all is relation ([first *Essai*](#renouvier-1854)). Number, place, time and cause are among those that follow. The last is personality, since all that is known is known by somebody. That relation comes first is said of what we can know. It does not mean that things are made of relations.
+**Relation as the first category.** *Categories* are the most general concepts by which we know. Nothing is known by itself, Renouvier holds. Whoever says "I am" has not yet said anything, and has to add: a human being, or a mind, or a body. To know something is to know how it stands to something else, and so the most general law of all is relation ([first *Essai*](#renouvier-1854)). Number, place, time and cause are among those that follow. The last category is personality, since all that is known is known by somebody. That relation comes first he says of what we can know, and not of what things are made of.
 
 **The law of number** says that whatever really exists exists in a definite number, and that nothing actually infinite exists. If all whole numbers were there at once, he argues in the [third *Essai*](#renouvier-1854), there would be as many squares as numbers, since each number has a square, and also fewer, since many numbers are not squares. That is a contradiction. It follows for Renouvier that the world had a beginning and space has a limit, and that a chain of causes must have a first member. So something can begin of itself.
 
@@ -32,19 +30,17 @@ summary: "Charles Renouvier was a French philosopher who took over Kant's critic
 
 ## Freedom
 
-**Free will.** An act of will, in Renouvier's definition, is an act of consciousness that presents itself as able "to be or not to be called up or continued" ([second *Essai*](#renouvier-1854), 1859). So freedom concerns our thoughts first of all, which one can hold on to or let go. For Kant freedom belonged to the hidden world of things in themselves. For Renouvier it works among the things that appear. That one could really have done otherwise can never be shown by experience, he admits.
+**Free will.** An act of will, in Renouvier's definition, is an act of consciousness that presents itself as able "to be or not to be called up or continued" ([second *Essai*](#renouvier-1854), 1859). So freedom concerns our thoughts first of all, which one can hold on to or let go. For Kant freedom belonged to the hidden world of things in themselves. For Renouvier it works among the things that appear. That one could really have done otherwise can never be shown by experience, he admits. In 1870, in a time of despair, [James](/positioning/persons/j/james/) read the second *Essai* and wrote in his diary: "My first act of free will shall be to believe in free will" ([1920](#james-1920)).
 
 **Certitude** lies not in the things but in the person who is certain, since one can doubt everything if one wants to. "Strictly speaking, there is no certitude; there are only men who are certain" (quoted by [Boas](#boas-1967)).
 
 **The choice between freedom and necessity.** Neither of the two is evident. If everything is necessary, he argues, the one who asserts freedom and the one who denies it are both bound to say so, and it makes no sense to look for the truth. So he chooses freedom, and holds that one has to choose it freely. Renouvier took this thought from his friend Jules Lequier ([Viney](#viney-lequyer)). Later he held that all systems of philosophy divide over a few such questions, for the infinite or the finite, for necessity or freedom. The answers form two opposed systems, and each of us has to choose between them ([1885–86](#renouvier-1885)).
 
-**His influence on James.** In 1870, in a time of despair, [James](/positioning/persons/j/james/) read what Renouvier says of free will and wrote in his diary: "My first act of free will shall be to believe in free will" ([1920](#james-1920)). He put Renouvier's definition in his own words: "the sustaining of a thought because I choose to when I might have other thoughts". Renouvier later printed papers by James in French, and James taught a course on the *Essais*. *Some Problems of Philosophy* is dedicated to Renouvier.
-
 ---
 
 ## Persons, morals and history
 
-**Personalism** is the name that he gave to his philosophy at the end ([1903](#renouvier-1903)). The person, as consciousness and will, is for him the ground of all knowledge, and he now called *personalism* the true name of what had been neo-criticism.
+**Personalism** is the name that he gave to his philosophy at the end ([1903](#renouvier-1903)). The person, as consciousness and will, is for him the ground of all knowledge.
 
 **A finite God.** If nothing actual is infinite, God is not infinite either. Renouvier thinks of a God who is limited in power and knowledge, and perfect in goodness and justice ([Gunn](#gunn-1922)). In his late books this God is the creator of the world ([Séailles](#seailles-1905)).
 
@@ -56,9 +52,9 @@ summary: "Charles Renouvier was a French philosopher who took over Kant's critic
 
 ## Criticism
 
-**The infinite.** The law of number is a decision about facts by concepts alone, objects [James](#james-1911) (1911), who owed Renouvier much. Stars can simply be there without end, one for each number. Only what has to be gone through step by step cannot be infinite. Nor are the squares a contradiction: for mathematicians *infinite* means just this, that a part can be matched one to one with the whole.
+**The infinite.** The law of number is a decision about facts by concepts alone, objects [James](#james-1911) (1911), who owed Renouvier much. Stars can simply be there without end, one for each number. Only what has to be gone through step by step cannot be infinite. Nor are the squares a contradiction, he adds: for mathematicians *infinite* means just this, that a part can be matched one to one with the whole.
 
-**Two sides only.** Not every philosophy falls on one of the two sides, objected [Gabriel Séailles](#seailles-1905) (1905). The division leaves out a third position, which leaves questions of origin alone, and which Renouvier himself had held earlier. And with a God who has made the world he goes beyond what appears to us, which he had not wanted to do.
+**The two opposed systems.** Not every philosophy falls on one of the two sides, objected [Gabriel Séailles](#seailles-1905) (1905). The division leaves out a third position, which leaves questions of origin alone, and which Renouvier himself had held earlier. And with a God who has made the world he goes beyond what appears to us, which he had not wanted to do.
 
 ---
 
@@ -74,6 +70,5 @@ summary: "Charles Renouvier was a French philosopher who took over Kant's critic
 - <span id="renouvier-1876"></span>**Renouvier, Charles** (1876). [*Uchronie (l'utopie dans l'histoire)*](https://archive.org/details/uchronielutopie01renogoog). Paris: Bureau de la Critique philosophique.
 - <span id="renouvier-1885"></span>**Renouvier, Charles** (1885–86). [*Esquisse d'une classification systématique des doctrines philosophiques*](https://archive.org/details/esquissedunecla00renogoog). Paris: Bureau de la Critique philosophique.
 - <span id="renouvier-1903"></span>**Renouvier, Charles** (1903). [*Le Personnalisme*](https://archive.org/details/lepersonnalisme00renogoog). Paris: Félix Alcan.
-- <span id="renouvier-1904"></span>**Renouvier, Charles** (1904). *Les Derniers Entretiens*, recorded by Louis Prat. Paris: Armand Colin.
 - <span id="seailles-1905"></span>**[Séailles, Gabriel](https://fr.wikipedia.org/wiki/Gabriel_S%C3%A9ailles)** (1905). [*La philosophie de Charles Renouvier*](https://archive.org/details/laphilosophiedec00sauoft). Paris: Félix Alcan.
 - <span id="viney-lequyer"></span>**Viney, Donald Wayne**. [Jules Lequyer](https://iep.utm.edu/lequyer/). *Internet Encyclopedia of Philosophy*.
